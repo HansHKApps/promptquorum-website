@@ -46,12 +46,7 @@ export const app: ToolRecord = {
     version: '0.34.0',
     versionSourceUrl: 'https://github.com/vllm-project/vllm-omni/releases/tag/v0.34.0',
   },
-  compare: {
-    openaiApi: true,
-    nvidiaGpu: true,
-    amdGpu: true,
-    distributed: true,
-  },
+  compare: { openaiApi: true, nvidiaGpu: true, amdGpu: true, distributed: true, },
   verdict: 'Best for teams already running vLLM who now need speech, image or video models; limited to Linux, to matching vLLM versions and to large GPU memory for bigger models.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

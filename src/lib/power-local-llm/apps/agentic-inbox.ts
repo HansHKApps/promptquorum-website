@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   },
   mcpSupport: true, // README documents an MCP server at /mcp for external AI tools to operate on a mailbox — verified 2026-09-18
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
-  compare: { toolUse: true },
+  compare: { toolUse: true, emailTools: true, mcp: true },
   lastVerifiedDate: '2026-12-14',
   lastUpstreamUpdate: '2026-04-23', // GitHub API (latest release or push, whichever is newer), read 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/cloudflare/agentic-inbox',

@@ -55,11 +55,83 @@ export interface CompareSegment {
 export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // At the Edge holds emerging protocols and unproven concepts — too heterogeneous for a like-for-like table, so no segments.
   'at-the-edge': [],
-  // Industry & Domain holds apps with no real competitors in the directory (a lone health companion so far) — nothing to compare like for like.
-  'industry-domain': [],
+  // Industry & Domain: health apps (a lone companion) have nothing to compare like for like; science & research and finance got group-guide segments on 2026-12-26.
+  'industry-domain': [
+    {
+      key: 'science-research',
+      label: 'Science & research',
+      subs: ['science-research'],
+      attributes: [
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
+        { key: 'pythonLibrary', label: 'Python library', kind: 'boolean' },
+        { key: 'noCode', label: 'No-code interface', kind: 'boolean' },
+        { key: 'gpuAccel', label: 'GPU acceleration', kind: 'boolean' },
+        { key: 'trainOwn', label: 'Train on your own data', kind: 'boolean' },
+        { key: 'pretrained', label: 'Pre-trained models included', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'finance',
+      label: 'Finance & trading',
+      subs: ['finance'],
+      attributes: [
+        { key: 'backtesting', label: 'Backtesting', kind: 'boolean' },
+        { key: 'liveTrading', label: 'Live trading / broker connections', kind: 'boolean' },
+        { key: 'paperTrading', label: 'Paper portfolio / simulation', kind: 'boolean' },
+        { key: 'scheduledReports', label: 'Scheduled reports', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+        { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
+      ],
+    },
+  ],
   // Groups added in taxonomy v2 (2026-11-01). Their tools are still compared inside the segments below, because a
   // segment selects tools by category key (subs), not by group; they get segments of their own once a pilot defines attributes.
-  'agents-automation': [],
+  'agents-automation': [
+    {
+      key: 'agent-memory',
+      label: 'Agent memory',
+      subs: ['agent-memory'],
+      attributes: [
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'captureHooks', label: 'Automatic capture via hooks', kind: 'boolean' },
+        { key: 'vectorSearch', label: 'Search by meaning (embeddings)', kind: 'boolean' },
+        { key: 'memoryViewer', label: 'Viewer or dashboard', kind: 'boolean' },
+        { key: 'teamSharing', label: 'Shared team memory', kind: 'boolean' },
+        { key: 'managedCloud', label: 'Managed cloud offering', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'mcp-servers-skills',
+      label: 'MCP servers & skills',
+      subs: ['mcp-servers-skills'],
+      attributes: [
+        { key: 'mcpServer', label: 'Runs as an MCP server', kind: 'boolean' },
+        { key: 'mcpGateway', label: 'Hosts or proxies other MCP servers', kind: 'boolean' },
+        { key: 'agentPlugin', label: 'Plugin for coding agents', kind: 'boolean' },
+        { key: 'cliTool', label: 'Command-line interface', kind: 'boolean' },
+        { key: 'webUi', label: 'Web UI', kind: 'boolean' },
+        { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'multi-agent-orchestration',
+      label: 'Multi-agent orchestration',
+      subs: ['multi-agent-orchestration'],
+      attributes: [
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
+        { key: 'webUi', label: 'Web UI', kind: 'boolean' },
+        { key: 'cliTool', label: 'Command-line interface', kind: 'boolean' },
+        { key: 'approvals', label: 'Approval steps for agent actions', kind: 'boolean' },
+        { key: 'worktrees', label: 'Parallel git worktrees', kind: 'boolean' },
+      ],
+    },
+  ],
   // Documents & Research — OCR & document parsing has a segment (2026-11-15, OpenDataLoader PDF + Docling + Marker + MinerU + Unstructured + Nutrient + Xberg).
   // Document chat, notes and search tools in this group are compared in the knowledge-retrieval segments (they select tools by category key, not by group).
   'documents-research': [
@@ -68,7 +140,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Writing, email and documents',
       subs: ['writing-email'],
       article: 'local-ai-writing-document-apps-compared',
-      tools: ['dossier', 'gptlocalhost', 'onlyoffice-docs', 'ranuts-document', 'reactive-resume', 'thunderai'],
+      tools: ['dossier', 'gptlocalhost', 'onlyoffice-docs', 'ranuts-document', 'reactive-resume', 'thunderai', 'agentic-inbox', 'flymd', 'genoffice', 'inbox-zero', 'inboxly', 'kerlig', 'lexicon', 'local-ai-mail', 'markra', 'oleafly', 'pagekin', 'reply-better-ai'],
       labelKey: 'segWriting',
       attributes: [
         { key: 'documentEditor', label: 'Edits office documents', kind: 'boolean' },
@@ -85,7 +157,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Chat with your data',
       subs: ['chat-with-data'],
       article: 'local-ai-chat-with-data-compared',
-      tools: ['chat2db', 'dux', 'grist', 'kangaroo', 'db-gpt', 'sqlbot'],
+      tools: ['chat2db', 'dux', 'grist', 'kangaroo', 'db-gpt', 'sqlbot', 'bambooai', 'libredb-studio', 'nocodb'],
       labelKey: 'segChatData',
       attributes: [
         { key: 'naturalQuery', label: 'Ask in plain language', kind: 'boolean' },
@@ -101,7 +173,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Translation',
       subs: ['translation'],
       article: 'local-ai-translation-apps-compared',
-      tools: ['rikai-translate', 'gamestringer', 'manga-image-translator', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate'],
+      tools: ['rikai-translate', 'gamestringer', 'manga-image-translator', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate', 'argos-translate', 'click-n-translate', 'dodari', 'kaman-ai-translator', 'lumina', 'miosub', 'on-device-ai-translator', 'opencreator', 'pdfmathtranslate-next', 'pyvideotrans', 'qtranslate', 'ratica', 'smartsub', 'sokuji', 'tomoru', 'translate-books-with-llms', 'transub', 'videolingo'],
       labelKey: 'segTranslation',
       attributes: [
         { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },
@@ -134,7 +206,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Cameras and smart home',
       subs: ['security-cameras-nvr'],
       article: 'local-ai-camera-smart-home-compared',
-      tools: ['blue-iris', 'camera-ui', 'clearcam', 'lightnvr', 'opennvr', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder'],
+      tools: ['blue-iris', 'camera-ui', 'clearcam', 'lightnvr', 'opennvr', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder', 'ambersight', 'fregata', 'keystone', 'mibee-nvr', 'nurby'],
       labelKey: 'segCameras',
       attributes: [
         { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },
@@ -146,7 +218,22 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       ],
     },
   ],
-  'llmops-security': [],
+  'llmops-security': [
+    {
+      key: 'privacy-guardrails',
+      label: 'Privacy & guardrails',
+      subs: ['privacy-pii', 'guardrails'],
+      attributes: [
+        { key: 'piiRedaction', label: 'Redacts personal data (PII)', kind: 'boolean' },
+        { key: 'promptInjection', label: 'Detects prompt injection', kind: 'boolean' },
+        { key: 'secretDetection', label: 'Detects secrets and API keys', kind: 'boolean' },
+        { key: 'proxyMode', label: 'Proxy in front of AI APIs', kind: 'boolean' },
+        { key: 'fileRedaction', label: 'Handles documents and PDFs', kind: 'boolean' },
+        { key: 'cliTool', label: 'Command-line interface', kind: 'boolean' },
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
+      ],
+    },
+  ],
   'hardware-edge': [],
   // Pilot category — attributes are proposals until each is confirmed against the tools' reviews.
   'voice-audio': [
@@ -185,6 +272,19 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
         { key: 'telephony', label: 'Phone / telephony', kind: 'boolean' },
       ],
     },
+    {
+      key: 'music-audio',
+      label: 'Music & audio production',
+      subs: ['music-audio'],
+      attributes: [
+        { key: 'dawPlugin', label: 'DAW plug-in', kind: 'boolean' },
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
+        { key: 'mobileApp', label: 'Mobile app', kind: 'boolean' },
+        { key: 'audioAnalysis', label: 'Analyses your audio to set parameters', kind: 'boolean' },
+        { key: 'musicGeneration', label: 'Generates music', kind: 'boolean' },
+        { key: 'midi', label: 'MIDI input or output', kind: 'boolean' },
+      ],
+    },
   ],
   // Pilot 2. Editing & upscaling (Real-ESRGAN, FunClip) is intentionally not a segment: two unrelated
   // tools with nothing in common to compare. Tools without their own review are not in the table.
@@ -194,7 +294,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'AI video editing',
       subs: ['video-editing'],
       article: 'local-ai-video-editing-compared',
-      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai', 'concat', 'hyperframes', 'shotcut', 'openscreen', 'the-anime-scripter', 'kdenlive', 'autoclip'],
+      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai', 'concat', 'hyperframes', 'shotcut', 'openscreen', 'the-anime-scripter', 'kdenlive', 'autoclip', 'baocut', 'cutawan', 'frameshift', 'funclip', 'moneyprinterturbo', 'reelsaw', 'vapourkit'],
       labelKey: 'segVideoEdit',
       attributes: [
         { key: 'timeline', label: 'Timeline editor', kind: 'boolean' },
@@ -211,7 +311,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],
       article: 'local-ai-photo-editing-upscaling-compared',
-      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg', 'calibraw', 'rembrandt', 'nextgenup', 'darktable', 'rapidraw'],
+      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg', 'calibraw', 'rembrandt', 'nextgenup', 'darktable', 'rapidraw', 'acdsee-photo-studio-ultimate', 'aftershoot', 'kokon', 'on1-photo-raw', 'photomator', 'rollfilm', 'snapotter', 'waifu2x-extension-gui', 'frameshift'],
       labelKey: 'segPhotoEdit',
       attributes: [
         { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
@@ -357,7 +457,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'AI browser sidebars',
       subs: ['browser-sidebars'],
       article: 'local-ai-browser-sidebars-compared',
-      tools: ['brave-leo', 'browseros', 'lastbrowser', 'pagegrok'],
+      tools: ['brave-leo', 'browseros', 'lastbrowser', 'pagegrok', 'lumabrowser', 'nanobrowser', 'nativemind', 'ollama-client', 'page-assist', 'tandem-browser', 'webbrain'],
       labelKey: 'segBrowserAi',
       attributes: [
         { key: 'fullBrowser', label: 'Complete browser', kind: 'boolean' },
@@ -429,6 +529,20 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
         { key: 'groupChats', label: 'Group chats', kind: 'boolean' },
       ],
     },
+    {
+      key: 'chat-app-bots',
+      label: 'Chat-app bots & support',
+      subs: ['chat-app-bots'],
+      attributes: [
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'localLlm', label: 'Works with local LLMs', kind: 'boolean' },
+        { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
+        { key: 'chatWidget', label: 'Website chat widget', kind: 'boolean' },
+        { key: 'sharedInbox', label: 'Shared inbox / tickets', kind: 'boolean' },
+        { key: 'summarize', label: 'Summaries', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
   ],
   // Pilot 6. A tool in several sub-categories appears in each matching segment. Prompt tooling/evals (1 tool) is folded into agent frameworks & SDKs.
   'code-development': [
@@ -485,6 +599,48 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
         { key: 'mcp', label: 'MCP support', kind: 'boolean' },
       ],
     },
+    {
+      key: 'code-review',
+      label: 'Code review',
+      subs: ['code-review'],
+      attributes: [
+        { key: 'prReview', label: 'Reviews pull requests', kind: 'boolean' },
+        { key: 'localDiffReview', label: 'Reviews local commits or diffs', kind: 'boolean' },
+        { key: 'ciPipeline', label: 'Runs in CI (e.g. GitHub Action)', kind: 'boolean' },
+        { key: 'securityScan', label: 'Security scanning', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'dev-tools',
+      label: 'Developer tools',
+      subs: ['dev-tools-testing-docs'],
+      attributes: [
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'cliTool', label: 'Command-line interface', kind: 'boolean' },
+        { key: 'webUi', label: 'Web UI', kind: 'boolean' },
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
+        { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
+        { key: 'codeContext', label: 'Prepares code as AI context', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'app-builders',
+      label: 'Prompt-to-app builders',
+      subs: ['prompt-to-app-builders'],
+      attributes: [
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'customEndpoint', label: 'OpenAI-compatible endpoints', kind: 'boolean' },
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
+        { key: 'webUi', label: 'Web UI', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+        { key: 'livePreview', label: 'Live app preview', kind: 'boolean' },
+        { key: 'oneClickDeploy', label: 'One-click deploy', kind: 'boolean' },
+      ],
+    },
   ],
   // Pilot 7 (last). Small group: datasets and model hubs have no reviewed tools. Tools that are mainly something else
   // (LoRAX, Mission Control, Plano, Second Me) appear here for the fine-tuning / observability features they document.
@@ -512,6 +668,35 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
         { key: 'openTelemetry', label: 'OpenTelemetry support', kind: 'boolean' },
         { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
         { key: 'localLlm', label: 'Works with local LLMs', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'training-frameworks',
+      label: 'Training frameworks',
+      subs: ['training-frameworks'],
+      attributes: [
+        { key: 'multiGpu', label: 'Multi-GPU training', kind: 'boolean' },
+        { key: 'modelParallel', label: 'Model / pipeline parallelism', kind: 'boolean' },
+        { key: 'federated', label: 'Federated learning', kind: 'boolean' },
+        { key: 'noCode', label: 'No-code interface', kind: 'boolean' },
+        { key: 'pythonLibrary', label: 'Python library', kind: 'boolean' },
+        { key: 'webUi', label: 'Web UI', kind: 'boolean' },
+        { key: 'cliTool', label: 'Command-line interface', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'data-labeling',
+      label: 'Data labeling & annotation',
+      subs: ['data-labeling'],
+      attributes: [
+        { key: 'labelImages', label: 'Image annotation', kind: 'boolean' },
+        { key: 'labelVideo', label: 'Video annotation', kind: 'boolean' },
+        { key: 'labelAudio', label: 'Audio annotation', kind: 'boolean' },
+        { key: 'labelText', label: 'Text annotation', kind: 'boolean' },
+        { key: 'autoLabel', label: 'Model-assisted labeling', kind: 'boolean' },
+        { key: 'multiUser', label: 'Multiple users', kind: 'boolean' },
+        { key: 'dockerDeploy', label: 'Docker / self-hosting', kind: 'boolean' },
+        { key: 'desktopApp', label: 'Desktop app', kind: 'boolean' },
       ],
     },
   ],

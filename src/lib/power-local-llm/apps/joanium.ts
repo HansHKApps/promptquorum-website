@@ -34,11 +34,9 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'Checked 2026-12-25: joanium.com/download offers Joanium.exe (Windows 10+, 64-bit), Joanium.dmg (macOS 11+, universal) and Joanium.AppImage (Linux x86_64), about 150-170 MB; the page states no code signing or notarization.',
-  compare: {
-    builtInEngine: false, // chat needs a cloud provider or Ollama / LM Studio
+  compare: { builtInEngine: false, // chat needs a cloud provider or Ollama / LM Studio
     ollama: true, // Docs/Providers.md lists Ollama and LM Studio as local providers
-    mcp: true,
-  },
+    mcp: true, },
   tagline: {
     en: 'Desktop AI assistant and scheduled-agent app for Windows, macOS and Linux that uses cloud models with your own keys or local models through Ollama and LM Studio; source-available, free for noncommercial use only',
     de: 'Desktop-KI-Assistent mit geplanten Agenten für Windows, macOS und Linux, der Cloud-Modelle mit eigenen Schlüsseln oder lokale Modelle über Ollama und LM Studio nutzt; source-available, nur nichtkommerziell kostenlos',

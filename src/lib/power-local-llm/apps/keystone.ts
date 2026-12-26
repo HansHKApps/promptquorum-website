@@ -35,6 +35,7 @@ export const app: ToolRecord = {
   installOn: ['mac', 'linux'],
   installEvidence: 'Checked 2026-12-25: install is a terminal setup (Docker Compose script, Proxmox or Debian command, or Homebrew tap plus setup and daemon commands on macOS 15+), then you adopt it in UniFi Protect; a Home Assistant OS app and Unraid Community Apps entry also exist; release v0.1.15 (2026-12-16) has no downloadable assets',
   pqReview: { date: '2026-12-25', version: '0.1.15', versionSourceUrl: 'https://github.com/seeARMS/keystone/releases/tag/v0.1.15' },
+  compare: { objectDetection: true, aiSummaries: true, localLlm: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/seeARMS/keystone/commits/main',

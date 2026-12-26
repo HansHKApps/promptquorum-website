@@ -50,6 +50,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://pypi.org/project/remembra/',
   },
   verdict: 'Best for developers who switch between coding agents and will self-host or accept a US cloud; limited by hosted storage being the default, no EU data region, an auth-off quick start and no valid published benchmark; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, captureHooks: true, vectorSearch: true, teamSharing: true, managedCloud: true, webUi: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // merges on main (release/night-20261225); latest PyPI package 0.17.8 (2026-11-11)
   lastUpstreamUpdateSource: 'https://github.com/remembra-ai/remembra/commits/main',

@@ -47,6 +47,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '4.3', versionSourceUrl: 'https://github.com/MouseLand/cellpose/releases/tag/v4.3' },
   // No compare segment exists for science-research or data-labeling in compare-schema.ts.
   verdict: 'Best for researchers who want ready-trained cell and nucleus segmentation on their own computer; limited by a Python-based install, memory needs for large images and an unsettled commercial-use question around models trained on CC-BY-NC data.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, pythonLibrary: true, gpuAccel: true, trainOwn: true, pretrained: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22', // release v4.3 and latest commit on main (GitHub API 2026-12-25)
   lastUpstreamUpdateSource: 'https://github.com/MouseLand/cellpose/releases/tag/v4.3',

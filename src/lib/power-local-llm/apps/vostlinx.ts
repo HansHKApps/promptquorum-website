@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق Mac ينظّم الملفات على لوحة ويبحث فيها بلغة طبيعية ويقرأ المستندات بصوت عالٍ، مع إجراء التحليل على جهازك',
     ko: '캔버스에서 파일을 정리하고 자연어로 검색하며 문서를 소리 내어 읽어 주는, 분석을 내 기기에서 처리하는 Mac 앱',
   },
+  compare: { voiceCloning: true, privateDocs: true, },
   reviewSlug: 'vostlinx-review',
   pqReview: {
     date: '2026-12-08',

@@ -54,7 +54,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'kition-review',
   // Comparison attributes: 'agents-automation' has no defined comparison segment yet (compare-schema.ts COMPARE_SEGMENTS), so left empty rather than guessed.
-  compare: {},
+  compare: {  },
   pqReview: {
     date: '2026-12-23',
     version: '0.2.9',

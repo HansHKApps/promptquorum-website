@@ -80,6 +80,8 @@ export const app: ToolRecord = {
       ko: ["ChatterMate를 만든 이유는 제가 본 챗봇 플랫폼들이 이미 있던 것에 AI를 끼워 넣고 있었기 때문입니다. 처음부터 AI를 중심으로 설계된 곳도, AI의 진짜 능력을 활용하는 곳도 없었습니다. ChatterMate는 AI 시대를 위해 만들었습니다. 빠르게 설정할 수 있고, 대부분의 일은 AI가 처리하며, 팀은 사람이 필요한 대화에 쓸 시간을 되찾습니다. 다른 사람이 다시 만들지 않아도 되도록 오픈 소스로 공개했습니다."],
     },
   },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, dockerDeploy: true, chatWidget: true, sharedInbox: true, localLlm: true },
   lastVerifiedDate: '2026-12-17',
   lastUpstreamUpdate: '2026-12-16', // release v1.0.43
   lastUpstreamUpdateSource: 'https://github.com/chattermate/chattermate.chat',

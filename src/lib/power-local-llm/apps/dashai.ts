@@ -39,6 +39,8 @@ export const app: ToolRecord = {
   reviewSlug: 'dashai-review',
   pqReview: { date: '2026-12-25', version: '0.11.0', versionSourceUrl: 'https://github.com/DashAISoftware/dashAI/releases/tag/v0.11.0' },
   verdict: 'Best for students and researchers who want free no-code training and local models with data kept on their machine; limited by CPU-only installers that need AVX2, with GPU use requiring pip or Docker.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, cliTool: true, noCode: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-06',
   lastUpstreamUpdateSource: 'https://github.com/DashAISoftware/dashAI/releases/tag/v0.11.0',

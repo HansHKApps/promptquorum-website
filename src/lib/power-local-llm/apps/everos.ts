@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'everos-review',
   pqReview: { date: '2026-12-25', version: '1.8.0', versionSourceUrl: 'https://github.com/EverMind-AI/EverOS/releases' },
-  compare: { localLlm: true, ollama: true, memory: true, mcp: true }, // README: any OpenAI-compatible provider or Ollama; everos-mcp
+  compare: { localLlm: true, ollama: true, memory: true, mcp: true, cliTool: true, dockerDeploy: true }, // README: any OpenAI-compatible provider or Ollama; everos-mcp
   verdict: 'Best for developers who want file-based memory shared across agents; limited by hosted default providers, keyword-only search with a single LLM key, no built-in authentication and benchmarks PromptQuorum did not check.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',

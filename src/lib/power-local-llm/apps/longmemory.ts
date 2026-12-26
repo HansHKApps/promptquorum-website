@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README on 2026-09-25; a missing key = not stated there, never false.
   // visualBuilder false — README's only UIs are a Next.js dashboard and a VS Code extension, neither is a drag-and-drop builder.
   // multiVector false — README describes SQLite-backed local-first storage plus a proprietary "Hydrograph" substrate, no pluggable vector-store backends documented.
-  compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true },
+  compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true, ollama: true },
   lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-12-12', // GitHub API (last push 2026-12-12; latest release V2.1.3 on 2026-12-10), read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/CaviraOSS/LongMemory',

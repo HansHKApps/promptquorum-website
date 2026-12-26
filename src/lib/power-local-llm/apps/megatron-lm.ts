@@ -32,6 +32,8 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://www.nvidia.com/en-us/about-nvidia/privacy-policy/', // NVIDIA Corporation, Santa Clara, CA
   pqReview: { date: '2026-12-25', version: '0.21.0', versionSourceUrl: 'https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0' },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, multiGpu: true, modelParallel: true, pythonLibrary: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/NVIDIA/Megatron-LM/commits/main',

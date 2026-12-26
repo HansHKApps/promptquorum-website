@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/vas3k/TaxHacker/commits/main',
   pqReview: { date: '2026-12-23', version: '0.8.5', versionSourceUrl: 'https://github.com/vas3k/TaxHacker/releases/tag/v0.8.5' },
   // Comparison attributes verified 2026-12-23 against the README: receipts and invoice PDFs, photos, bank statements, letters; OCR through the connected AI model; no bounding boxes or table output stated, so those keys stay out.
-  compare: { inputFormats: 'Receipt photos, invoice PDFs, bank statements', outputFormats: ['CSV'], ocr: true },
+  compare: { inputFormats: 'Receipt photos, invoice PDFs, bank statements', outputFormats: ['CSV'], ocr: true, ollama: true, dockerDeploy: true },
   tagline: {
     en: 'Self-hosted accounting app that reads receipt photos and invoice PDFs with an AI model you choose, including a local one, and files them in a searchable database; MIT licence',
     de: 'Selbst gehostete Buchhaltungs-App, die Belegfotos und Rechnungs-PDFs mit einem KI-Modell Ihrer Wahl liest, auch einem lokalen, und in einer durchsuchbaren Datenbank ablegt; MIT-Lizenz',

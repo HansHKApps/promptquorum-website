@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     ar: 'سجل ذاتي الاستضافة لاستدعاءات وكلاء الذكاء الاصطناعي مع التكلفة وحدود الإنفاق؛ الموافقة على الأفعال في النسخ المدفوعة',
     ko: 'AI 에이전트의 모델·도구 호출을 비용과 지출 상한과 함께 기록하는 자체 호스팅 도구. 작업 승인은 유료판',
   },
+  compare: { tracing: true, evaluations: true, promptManagement: true, openTelemetry: true, dockerDeploy: true, localLlm: true, cliTool: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'torrix-review',
   pqReview: {
     date: '2026-12-25',

@@ -48,6 +48,8 @@ export const app: ToolRecord = {
   reviewSlug: 'fed-biomed-review',
   pqReview: { version: '6.5.1', date: '2026-12-25', versionSourceUrl: 'https://github.com/fedbiomed/fedbiomed/releases/tag/v6.5.1' },
   verdict: 'Best for research consortia that want each data holder to control what runs on its data; needs command-line operation, and a pip-installed node has permissive security defaults that must be changed before real data.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, cliTool: true, federated: true, pythonLibrary: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23', // GitHub fedbiomed/fedbiomed develop: merged commits (release v6.5.1 of 2026-11-26 is older)
   lastUpstreamUpdateSource: 'https://github.com/fedbiomed/fedbiomed/commits/develop',

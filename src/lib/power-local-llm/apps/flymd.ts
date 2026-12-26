@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.4.5', versionSourceUrl: 'https://github.com/flyhunterl/flymd/releases/latest' },
   // Comparison attributes from the plugin sources and README on 2026-12-25; a missing key = not stated, never false.
   // localLlm is not set: no local model server is documented.
-  compare: { noteApp: 'FlyMD (own app)', semanticSearch: true, chatNotes: true }, // flymd-RAG extension (off by default, needs an embedding service) + AI assistant knowledge-base option
+  compare: { noteApp: 'FlyMD (own app)', semanticSearch: true, chatNotes: true, customEndpoint: true }, // flymd-RAG extension (off by default, needs an embedding service) + AI assistant knowledge-base option
   verdict: 'Best for people who want a small open-source Markdown editor with many extensions and treat its AI as an online service; limited by undocumented local model support, no privacy policy for the project server and an unnotarised macOS build.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-04', // newest commit on main, GitHub API, read 2026-12-25 (latest release v1.4.5: 2026-11-30)

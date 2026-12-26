@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'letta-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
-  compare: { memory: true },
+  compare: { memory: true, ollama: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-10-18', // GitHub release/last commit, read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/letta-ai/letta/commits',

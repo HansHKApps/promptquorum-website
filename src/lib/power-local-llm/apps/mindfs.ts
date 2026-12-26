@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'mindfs-review',
   // coding-assistants segment: the README documents multi-step agent sessions; no own local-model, IDE extension or completion support stated.
-  compare: { agentMode: true },
+  compare: { agentMode: true, webUi: true, cliTool: true },
   pqReview: {
     date: '2026-12-25',
     version: '0.6.0',

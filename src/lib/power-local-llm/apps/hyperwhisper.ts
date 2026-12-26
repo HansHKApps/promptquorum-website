@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق إملاء مجاني ومفتوح المصدر لأنظمة Mac وWindows وLinux ينسخ دون اتصال بنماذج Whisper وParakeet المحلية؛ مع مسارات سحابية اختيارية بمفاتيحك أو بأرصدة مدفوعة',
     ko: 'Mac, Windows, Linux용 무료 오픈소스 받아쓰기 앱. 로컬 Whisper와 Parakeet 모델로 오프라인 전사하며 자신의 키나 유료 크레딧으로 쓰는 선택형 클라우드 경로 제공',
   },
+  compare: { languages: 101, realtime: true, cpuUsable: true, apiServer: true, },
   reviewSlug: 'hyperwhisper-review',
   pqReview: { date: '2026-12-25', version: '2.53.0', versionSourceUrl: 'https://github.com/ray-amjad/hyperwhisper-app/releases' },
   verdict: 'Best for people who want free open-source offline dictation on Mac, Windows or Linux; optional cloud credits add a 6% fee and expire after 12 months, desktop crash reports are on by default, and the terms of service wording does not match the Apache-2.0 statement.',

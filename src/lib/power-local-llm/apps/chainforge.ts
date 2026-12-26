@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     ar: 'بيئة مرئية مفتوحة المصدر لمقارنة البرومبتات والنماذج وتقييم الإجابات؛ تعمل على حاسوبك مع واجهات سحابية أو Ollama',
     ko: '프롬프트와 모델을 비교하고 답변을 채점하는 오픈소스 시각 환경. 내 PC에서 실행하며 클라우드 API나 Ollama를 사용',
   },
+  compare: { localLlm: true, ollama: true, evaluations: true, dockerDeploy: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'chainforge-review',
   lastVerifiedDate: '2026-12-25',
 }

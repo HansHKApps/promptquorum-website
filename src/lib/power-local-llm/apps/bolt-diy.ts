@@ -48,6 +48,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/stackblitz-labs/bolt.diy/releases/tag/v1.0.3',
   },
   verdict: 'Best for prototyping web apps from prompts with a free choice of model provider, including Ollama or LM Studio; limited by a runtime loaded from stackblitz.com, separate commercial terms for WebContainers, maintenance-only development, and by PromptQuorum not having tested generated-app quality.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, desktopApp: true, webUi: true, livePreview: true },
   lastVerifiedDate: '2026-12-21',
   lastUpstreamUpdate: '2026-12-04', // GitHub API pushed_at 2026-12-04T22:45Z; latest release v1.0.3 2026-11-15
   lastUpstreamUpdateSource: 'https://github.com/stackblitz-labs/bolt.diy/commits/main (last push 2026-12-04; latest release v1.0.3, 2026-11-15)',

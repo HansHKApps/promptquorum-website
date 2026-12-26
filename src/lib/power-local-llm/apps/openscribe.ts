@@ -61,7 +61,7 @@ export const app: ToolRecord = {
     version: '0.1.1',
     versionSourceUrl: 'https://github.com/sammargolis/OpenScribe/releases/tag/v0.1.1',
   },
-  compare: {},
+  compare: {  },
   verdict: 'Best for clinicians, developers and researchers who want an open-source, MIT-licensed AI medical scribe they can inspect and self-host, with a documented local-only desktop path; limited by its early version (0.1.1), a mixed default that sends transcript text to a hosted model, no HIPAA compliance per the maker, notes that are drafts needing human review, and by PromptQuorum not having tested it.',
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-10-29',

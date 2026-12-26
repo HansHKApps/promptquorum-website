@@ -73,7 +73,7 @@ export const app: ToolRecord = {
   reviewSlug: 'orca-review',
   // Comparison attributes (coding-assistants segment): verified against orca.dev and the GitHub README on 2026-11-19;
   // a missing key means not stated there, never false.
-  compare: { agentMode: true },
+  compare: { agentMode: true, desktopApp: true, cliTool: true, worktrees: true },
   pqReview: {
     date: '2026-12-12',
     version: '1.4.308',

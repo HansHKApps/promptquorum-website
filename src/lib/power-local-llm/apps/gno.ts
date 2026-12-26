@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     ar: 'محرك بحث محلي مجاني بترخيص MIT للملاحظات والشيفرة وملفات PDF وOffice مع بحث هجين وإجابات موثّقة وخادم MCP، ويُثبَّت عبر Bun',
     ko: '노트·코드·PDF·Office 파일을 검색하는 MIT 라이선스 무료 로컬 검색 엔진. 하이브리드 검색, 출처 표시 답변, MCP 서버를 갖추고 Bun으로 설치',
   },
+  compare: { localLlm: true, multiFormat: true, citations: true, desktopApp: true, apiServer: true, privateDocs: true, },
   reviewSlug: 'gno-review',
   pqReview: { date: '2026-12-25', version: '2.23.0', versionSourceUrl: 'https://github.com/gmickel/gno/releases/tag/v2.23.0' },
   mcpSupport: true, // README lists an MCP server and one-command install into ten agent clients

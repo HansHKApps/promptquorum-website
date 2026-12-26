@@ -43,13 +43,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'kibitz-review',
   pqReview: { date: '2026-12-25', version: '0.0.9', versionSourceUrl: 'https://marketplace.visualstudio.com/items?itemName=kibitzsh.kibitz' },
-  compare: {
-    localLlm: false, // no local-model option documented; commentary runs through Claude or Codex
-    ollama: false,
-    vscode: true,
-    jetbrains: false, // only a VS Code extension and a CLI are published
-    autocomplete: false, // monitors sessions; no inline completion
-  },
+  compare: { localLlm: false, ollama: false, vscode: true, jetbrains: false, autocomplete: false, cliTool: true },
   verdict: 'Best for developers who already pay for Claude Code or Codex and want one readable view of several sessions; the commentary calls count against that plan, and the published packages (March 2026) are older than the repository. PromptQuorum has not tested it.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-02', // latest substantive commit (build fix); published packages date from 2026-03-01

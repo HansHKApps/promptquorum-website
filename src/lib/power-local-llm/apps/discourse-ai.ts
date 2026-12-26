@@ -29,6 +29,8 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://meta.discourse.org/tos',
   pqReview: { date: '2026-12-25', version: '2026.12.0', versionSourceUrl: 'https://github.com/discourse/discourse/releases/tag/v2026.12.0' },
   verdict: 'Worth it for existing Discourse forums with their own vLLM or llama.cpp server; check network access and tool calling first.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, dockerDeploy: true, summarize: true, localLlm: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/discourse/discourse/commits/main',

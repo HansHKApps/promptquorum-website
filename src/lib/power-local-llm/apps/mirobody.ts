@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/thetahealth/mirobody/releases',
   },
   verdict: 'Best for people who want to keep a personal or family health record on their own hardware and can run Docker; limited by a terminal setup, a cloud default in the quick start and no at-rest encryption yet for readings and genotypes. Not medical advice; accuracy not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, cliTool: true, dockerDeploy: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // newest default-branch commit; release 1.6.6 2026-12-17
   lastUpstreamUpdateSource: 'https://github.com/thetahealth/mirobody/commits/main',

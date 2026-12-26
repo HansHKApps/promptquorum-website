@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   reviewSlug: 'future-agi-review',
   pqReview: { date: '2026-12-25', version: '1.68.2', versionSourceUrl: 'https://github.com/future-agi/future-agi/releases/tag/v1.68.2' },
   // Comparison attributes from the README and INSTALLATION.md on 2026-12-25; a missing key = not stated, never false.
-  compare: { localLlm: true, dockerDeploy: true, tracing: true, evaluations: true, promptManagement: true, openTelemetry: true },
+  compare: { localLlm: true, dockerDeploy: true, tracing: true, evaluations: true, promptManagement: true, openTelemetry: true, promptInjection: true },
   verdict: 'Suits teams that want tracing, evals, simulation and a gateway in one self-hosted stack; turn telemetry off first if account emails must stay private, and check which features need the Enterprise key.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

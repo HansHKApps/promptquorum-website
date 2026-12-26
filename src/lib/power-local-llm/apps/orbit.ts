@@ -49,6 +49,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/schmitech/orbit/releases/tag/v2.3.8',
   },
   verdict: 'Best for developers and small teams that want one self-hosted OpenAI-compatible endpoint over their own data with a local Ollama model; limited by a server-style setup with no desktop installer and by default credentials in the tarball install that must be changed.',
+  compare: { openaiApi: true, localModels: true, localLlm: true, agents: true, dockerDeploy: true, apiServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/schmitech/orbit/releases/tag/v2.3.8',

@@ -39,6 +39,7 @@ export const app: ToolRecord = {
   reviewSlug: 'qtranslate-review',
   pqReview: { date: '2026-12-25', version: '1.5.0', versionSourceUrl: 'https://github.com/ahatem/QTranslate/releases/tag/v1.5.0' },
   verdict: 'Best for people who want a hotkey pop-up translator on any desktop and will pick their own engines; a fresh install uses Google, local AI needs setup, the Windows launcher has been reported unsigned, and PromptQuorum did not test it.',
+  compare: { localEngine: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-12', // newest feature/fix commits on develop (2026-12-12); release v1.5.0 is 2026-09-29
   lastUpstreamUpdateSource: 'https://github.com/ahatem/QTranslate/commits/develop',

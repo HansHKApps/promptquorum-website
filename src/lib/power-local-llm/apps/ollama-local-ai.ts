@@ -39,7 +39,7 @@ export const app: ToolRecord = {
     ko: '자체 Ollama 서버와 클라우드 AI용 Android 클라이언트 겸 LAN 라우터(이전 Ollama Local AI)',
   },
   // Comparison attributes: only what the listing or privacy policy states; a missing key = not stated.
-  compare: {},
+  compare: {  },
   hqCountry: 'DE', // developer address in the Play "About the developer" section, read 2026-12-13
   hqCountrySource: 'https://play.google.com/store/apps/details?id=com.llmproxy',
   lastVerifiedDate: '2026-12-13',

@@ -45,6 +45,8 @@ export const app: ToolRecord = {
   reviewSlug: 'daily-stock-analysis-review',
   pqReview: { date: '2026-12-25', version: '3.37.0', versionSourceUrl: 'https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0' },
   verdict: 'Best for readers who want automated watchlist research notes and will check the data themselves; the Mac download is not notarized, and model ratings are not investment advice.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, dockerDeploy: true, scheduledReports: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/ZhuLinsen/daily_stock_analysis/commits/main',

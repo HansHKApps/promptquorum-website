@@ -26,6 +26,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win'],
   installEvidence: 'GitHub release v0.9.0 (2026-12-15, pre-release) assets: Remiqora-Setup-0.9.0.exe, Remiqora-0.9.0-arm64.dmg; Linux runs from setup scripts. Unsigned. Checked 2026-12-25.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, musicGeneration: true, midi: true },
   lastUpstreamUpdate: '2026-12-15',
   lastUpstreamUpdateSource: 'https://github.com/inikolax/remiqora/releases/tag/v0.9.0',
   pqReview: { date: '2026-12-25', version: '0.9.0', versionSourceUrl: 'https://github.com/inikolax/remiqora/releases/tag/v0.9.0' },

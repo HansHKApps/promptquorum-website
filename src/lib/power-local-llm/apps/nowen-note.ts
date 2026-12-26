@@ -53,11 +53,7 @@ export const app: ToolRecord = {
     version: '1.6.6',
     versionSourceUrl: 'https://github.com/cropflre/nowen-note/releases/tag/v1.6.6',
   },
-  compare: {
-    noteApp: 'Nowen Note',
-    localLlm: true,
-    chatNotes: true,
-  },
+  compare: { noteApp: 'Nowen Note', localLlm: true, chatNotes: true, ollama: true, webUi: true },
   verdict: 'Best for people who can run a server and want notes and Office files together with local AI; change the default login and note the unsigned desktop builds.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-19',

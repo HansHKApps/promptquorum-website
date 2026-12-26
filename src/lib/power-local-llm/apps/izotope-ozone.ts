@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.izotope.com/pages/release-notes/ozone-advanced',
   },
   verdict: 'Best for producers and mastering engineers who want assisted mastering inside their DAW; limited by edition gates (component plug-ins, Stem EQ and Unlimiter only in Advanced), closed source and results PromptQuorum did not test.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dawPlugin: true, audioAnalysis: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-20',
   lastUpstreamUpdateSource: 'https://www.izotope.com/pages/release-notes/ozone-advanced',

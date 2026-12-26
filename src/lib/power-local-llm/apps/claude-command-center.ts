@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'claude-command-center-review',
   pqReview: { date: '2026-12-25', version: '7.10.0', versionSourceUrl: 'https://github.com/amirfish1/ccc/releases/tag/v7.10.0' },
   // coding-assistants segment: only agentMode is set (it spawns and steers coding agents); local-model use is qualified and left out.
-  compare: { agentMode: true },
+  compare: { agentMode: true, desktopApp: true, webUi: true, cliTool: true },
   verdict: 'Best for a developer who runs several coding agents on a personal machine and reads the security policy first; its security policy says there is no login and headless Claude runs skip permission prompts.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

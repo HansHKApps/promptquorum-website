@@ -59,7 +59,7 @@ export const app: ToolRecord = {
   mcpSupport: true, // README and site MCP page: Zotero MCP server for Claude Desktop, Claude Code, Cursor and other MCP clients
   // Comparison attributes (document-chat segment), re-verified 2026-12-23 against the README and papersgpt.com. multiFormat, desktopApp, dockerDeploy and apiServer stay
   // unset: the sources describe PDFs in a Zotero library only, the product is a plugin rather than an app, and no Docker or local API server is documented.
-  compare: { localLlm: true, citations: true },
+  compare: { localLlm: true, citations: true, ollama: true },
   reviewSlug: 'papersgpt-review',
   pqReview: {
     date: '2026-12-23',

@@ -40,6 +40,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق أندرويد مجاني للدردشة مع نماذج لغوية دون اتصال عبر llama.cpp، مع مستوى مدفوع اختياري',
     ko: 'llama.cpp 기반 오프라인 LLM 채팅을 위한 무료 안드로이드 앱, 선택적 프리미엄 등급 제공',
   },
+  compare: { offline: true, modelDownloads: true, visionInput: true, voice: true, localLlm: true, multiFormat: true },
   lastVerifiedDate: null,
   lastUpstreamUpdate: '2026-12-12', // Google Play updated-on (v26.12.3), read 2026-12-13
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ApexCreator.localaiapp',

@@ -45,6 +45,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.5.6', versionSourceUrl: 'https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6' },
   // Comparison attributes from the models guide on 2026-12-25; a missing key = not stated, never false.
   verdict: 'For novelists writing in Chinese or English who want a structured long-form workflow and their own model; no other writing languages.',
+  compare: { ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // newest commit on master, GitHub API (latest release v1.5.6: 2026-12-12)
   lastUpstreamUpdateSource: 'https://github.com/EthanYoQ/Pagekin/commits/master',

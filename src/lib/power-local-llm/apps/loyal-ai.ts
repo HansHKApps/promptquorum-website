@@ -52,7 +52,7 @@ export const app: ToolRecord = {
     ar: 'مساعد ذكاء اصطناعي شخصي مجاني بدعوة فقط لنظام Mac (وWindows بنسخة تجريبية) يشغّل بحسب المطوّر نماذجه الصغيرة الخاصة على حاسوبك للتعامل مع البريد والتقويم ومحاضر الاجتماعات والإملاء؛ كان يُسمّى سابقًا Underdog',
     ko: 'Mac용(Windows는 베타) 무료 초대제 개인 AI로, 개발사에 따르면 자체 소형 모델을 내 컴퓨터에서 실행해 이메일, 캘린더, 회의 노트, 받아쓰기를 처리합니다. 예전 이름은 Underdog입니다',
   },
-  compare: {}, // speech-to-text segment attributes not stated clearly on the pages read; missing key = not stated, never false
+  compare: {  }, // speech-to-text segment attributes not stated clearly on the pages read; missing key = not stated, never false
   mcpSupport: true, // terms name "local MCP" among the setup items the user turns on; not tested
   verdict: 'Best for Mac users who can get an invite and want a free assistant for email, calendar, meeting notes and dictation whose models, according to the maker, run on the computer; limited by invite-only access, closed source, an unclear release trail after 29 October 2026, non-commercial licences on the model weights, and privacy and security statements PromptQuorum could not check.',
   reviewSlug: 'loyal-ai-review',

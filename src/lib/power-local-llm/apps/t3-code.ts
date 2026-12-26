@@ -60,7 +60,7 @@ export const app: ToolRecord = {
     ko: '이미 사용 중인 Claude Code, Codex 같은 코딩 에이전트를 제어하는 무료 오픈소스(MIT) 데스크톱·웹·휴대폰 인터페이스로, 자체 모델은 없고 로컬 모델은 지원하지 않습니다',
   },
   // Comparison attributes: each value verified against the project's own README/FAQ on 2026-11-19; a missing key = not stated there.
-  compare: { localLlm: false, agentMode: true, mcp: true },
+  compare: { localLlm: false, agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true, worktrees: true },
   reviewSlug: 't3-code-review',
   pqReview: {
     date: '2026-12-23',

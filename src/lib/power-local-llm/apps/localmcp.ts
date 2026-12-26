@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   mcpSupport: true, // the app is an MCP server — App Store description, read 2026-10-24
   reviewSlug: 'localmcp-review',
   // Comparison attributes: none set (personal-assistants segment); the sources state no offline mode for the connected AI client, so nothing is claimed.
-  compare: {},
+  compare: {  },
   pqReview: {
     date: '2026-12-18',
     version: '2.0',

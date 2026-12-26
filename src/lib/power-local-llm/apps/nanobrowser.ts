@@ -56,7 +56,7 @@ export const app: ToolRecord = {
     ar: 'وكيل متصفح مجاني ومفتوح المصدر لمتصفحي Chrome وEdge يعمل في لوحة جانبية ويمكنه استخدام نماذج سحابية أو نماذج Ollama وLM Studio المحلية؛ يسأل قبل الإرسال أو الحذف أو الرفع.',
     ko: 'Chrome과 Edge용 무료 오픈소스 브라우저 에이전트로, 사이드 패널에서 작동하며 클라우드 모델이나 로컬 Ollama·LM Studio 모델을 사용할 수 있습니다. 제출, 전송, 삭제, 업로드 전에 확인을 요청합니다.',
   },
-  compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true }, // read from nanobrowser.ai docs and the README on 2026-11-20, re-read 2026-12-23; missing key = not stated, never false
+  compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true, fullBrowser: false, customEndpoint: true, agentMode: true }, // read from nanobrowser.ai docs and the README on 2026-11-20, re-read 2026-12-23; missing key = not stated, never false
   reviewSlug: 'nanobrowser-review',
   pqReview: {
     date: '2026-12-23',

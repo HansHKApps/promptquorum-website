@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.9.0', versionSourceUrl: 'https://github.com/tobi/qmd/releases/tag/v2.9.0' },
   mcpSupport: true,
   // Comparison attributes from the README, 2026-12-25; a missing key = not stated, never false.
-  compare: { localLlm: true, privateDocs: true },
+  compare: { localLlm: true, privateDocs: true, cliTool: true },
   verdict: 'Best for terminal users and coding-agent setups that need local search over Markdown notes and documents; limited by about 2 GB of model downloads, no graphical app and open issue reports.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-19',

@@ -49,6 +49,8 @@ export const app: ToolRecord = {
   },
   // No `compare` block: compare-schema.ts has no segment for the music-audio category.
   verdict: 'Best for musicians who want multi-instrument MIDI from recordings without uploading them, for non-commercial work; limited by the CC BY-NC model licence and, on Intel Macs, wrong GPU results in release 2.2.1.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, dawPlugin: true, midi: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/DamRsn/NeuralNote/commits/main',

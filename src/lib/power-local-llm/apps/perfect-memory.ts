@@ -57,6 +57,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28',
   },
   verdict: 'Best for people who want a searchable record of their screen and meetings and are willing to connect Ollama, LM Studio or Jan to keep AI answers on their machine; limited by a default AI path that goes through the maker\'s server to OpenAI, closed source, a licence for personal non-commercial use, no stated app version for Windows, no independent hands-on review found and privacy and security claims PromptQuorum could not check.',
+  compare: { localLlm: true },
   lastVerifiedDate: '2026-12-22',
   hqCountry: 'US',
   hqCountrySource: 'https://www.perfectmemory.ai/terms', // Perfect Memory LLC, Hillsboro, Oregon; Colorado law

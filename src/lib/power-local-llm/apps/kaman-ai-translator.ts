@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'kaman-ai-translator-review',
   pqReview: { date: '2026-12-25', version: '3.6.18', versionSourceUrl: 'https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases/tag/v3.6.18' },
   verdict: 'Best for Windows users who translate whole books between Persian, English, Arabic and French and want the choice of cloud providers or a local server; Windows only, unsigned installer, translation quality untested here.',
+  compare: { localEngine: true, documents: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-15',
   lastUpstreamUpdateSource: 'https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator/releases/tag/v3.6.18',

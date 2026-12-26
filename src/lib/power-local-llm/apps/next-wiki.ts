@@ -47,7 +47,7 @@ export const app: ToolRecord = {
     version: '0.9.4',
     versionSourceUrl: 'https://github.com/hugogu/next-wiki/releases/tag/v0.9.4',
   },
-  compare: { noteApp: 'next-wiki (its own wiki)', semanticSearch: true, chatNotes: true }, // README: hybrid keyword + semantic retrieval, Wiki AI chat
+  compare: { noteApp: 'next-wiki (its own wiki)', semanticSearch: true, chatNotes: true, mcp: true }, // README: hybrid keyword + semantic retrieval, Wiki AI chat
   verdict: 'Best for people who want to run their own wiki that also serves as agent memory and are comfortable with Docker; limited by an early 0.x release, default keys and passwords in the Compose file that must be changed, local model use only through a custom OpenAI-compatible endpoint, and a single maintainer.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-06', // release v0.9.4 and newest default-branch commit (GitHub API, read 2026-12-25)

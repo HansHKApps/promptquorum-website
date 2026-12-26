@@ -62,6 +62,8 @@ export const app: ToolRecord = {
     version: '0.5.2',
     versionSourceUrl: 'https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2',
   },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, desktopApp: true, webUi: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-11', // last commit on the default branch 2026-12-11T23:34Z (GitHub API, 2026-12-23); latest release v0.5.2 published 2026-11-28
   lastUpstreamUpdateSource: 'https://github.com/DayuanJiang/next-ai-draw-io (last commit 2026-12-11; latest release v0.5.2 2026-11-28)',

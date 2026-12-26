@@ -53,6 +53,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/wenlan-app/wenlan/releases/tag/v0.24.3',
   },
   verdict: 'Best for people who switch between several coding agents and want one cited memory kept locally; young and fast-moving, the Windows installer is unsigned, and turning on automatic Steep widens what the app reads and where text can go.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, vectorSearch: true, teamSharing: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/wenlan-app/wenlan/releases/tag/v0.24.3',

@@ -46,5 +46,6 @@ export const app: ToolRecord = {
     ko: '소형 ARM 보드와 PC용 자체 호스팅 카메라 녹화기. 내장 객체 감지는 브라우저에서 실행됩니다',
   },
   reviewSlug: 'mibee-nvr-review',
+  compare: { objectDetection: true, recording: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-25',
 }

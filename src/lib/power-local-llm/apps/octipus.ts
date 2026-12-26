@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     ar: 'مساحة عمل ذاتية الاستضافة لوكلاء الذكاء الاصطناعي للمشاريع والمستندات والأدوات، مع مسار محلي عبر Ollama (alpha)',
     ko: '프로젝트·문서·도구를 다루는 셀프 호스팅 AI 에이전트 작업 공간, Ollama로 로컬 AI 사용 가능(알파)',
   },
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, ollama: true, mcp: true, desktopApp: true, webUi: true, cliTool: true },
   reviewSlug: 'octipus-review',
   pqReview: { date: '2026-12-25', version: '0.8.0', versionSourceUrl: 'https://github.com/PatriceA/octipus/releases/tag/v0.8.0' },
   verdict: 'Best for people comfortable with servers who want a self-hosted, MIT-licensed agent workspace that can run on Ollama; limited by alpha status, installation from the moving main branch, no native Windows backend and a website install guide that lags behind the repository. PromptQuorum did not test it hands-on.',

@@ -46,6 +46,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.18.0', versionSourceUrl: 'https://github.com/bartolli/codanna/releases' },
   // No compare block: mcp-servers-skills and dev-tools-testing-docs have no comparison segment.
   verdict: 'Best for developers who want a local code index for a coding agent over stdio or the command line; limited by a placeholder login in --http mode, no login in --https mode (v0.18.0 source) and no Intel Mac builds after 0.17.0.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, cliTool: true, mcpServer: true, codeContext: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-22', // release v0.18.0 and newest commit on main
   lastUpstreamUpdateSource: 'https://github.com/bartolli/codanna/releases',

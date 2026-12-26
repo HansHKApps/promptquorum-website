@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'swarm-workspace-manager-review',
   pqReview: { date: '2026-12-25', version: '0.2.0', versionSourceUrl: 'https://github.com/splay-sh/splay/releases/tag/v0.2.0' },
-  compare: { agentMode: true },
+  compare: { agentMode: true, desktopApp: true, cliTool: true, worktrees: true },
   verdict: 'Best for Linux developers who already use terminal coding agents and want one place for worktrees and sessions; check that the features you want are in the release, because the website shows sandboxing that 0.2.0 does not contain. PromptQuorum has not tested it.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-13', // latest commit on main; release v0.2.0 on 2026-10-12

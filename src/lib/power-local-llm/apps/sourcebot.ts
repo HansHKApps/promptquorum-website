@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'sourcebot-review',
   pqReview: { date: '2026-12-25', version: '6.2.0', versionSourceUrl: 'https://github.com/sourcebot-dev/sourcebot/releases' },
-  compare: { localLlm: true, privateDocs: true, citations: true },
+  compare: { localLlm: true, privateDocs: true, citations: true, mcp: true, ollama: true, webUi: true, dockerDeploy: true },
   verdict: 'Best for teams that want one self-hosted search across many code repositories; limited by required activation, telemetry that no environment variable switches off, a five-user cap on the free Basic plan and a public repository that holds no application source.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23', // release v6.2.0

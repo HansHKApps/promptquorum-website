@@ -52,7 +52,7 @@ export const app: ToolRecord = {
     ar: 'وكيل متصفح مفتوح المصدر لـ Chrome وFirefox وEdge يمكنه استخدام Ollama أو LM Studio أو llama.cpp؛ الإعداد الافتراضي هو نموذج المطوّر المستضاف، لذا بدّل المزوّد لإبقاء طلبات النموذج على جهازك.',
     ko: 'Ollama, LM Studio, llama.cpp를 사용할 수 있는 Chrome·Firefox·Edge용 오픈소스 브라우저 에이전트입니다. 기본값은 개발자의 호스팅 모델이므로, 모델 요청을 로컬에 두려면 제공자를 바꿔야 합니다.',
   },
-  compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true }, // verified against the README on 2026-11-29; missing key = not stated, never false
+  compare: { localLlm: true, ollama: true, webBrowsing: true, memory: true, fullBrowser: false, agentMode: true }, // verified against the README on 2026-11-29; missing key = not stated, never false
   reviewSlug: 'webbrain-review',
   pqReview: {
     date: '2026-11-29',

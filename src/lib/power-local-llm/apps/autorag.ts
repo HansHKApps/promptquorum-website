@@ -55,11 +55,7 @@ export const app: ToolRecord = {
     version: '2.19.0',
     versionSourceUrl: 'https://github.com/Marker-Inc-Korea/AutoRAG/releases/tag/v2.19.0',
   },
-  compare: {
-    localLlm: true,
-    privateDocs: true,
-    citations: true,
-  },
+  compare: { localLlm: true, privateDocs: true, citations: true, ollama: true, cliTool: true },
   verdict: 'Best for developers who want an open-source search layer between their files and an AI agent; the required decision model is hosted until you change the configuration.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

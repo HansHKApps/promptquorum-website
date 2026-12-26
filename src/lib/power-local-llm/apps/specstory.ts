@@ -34,6 +34,8 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['mac', 'linux'],
   installEvidence: 'specstory.com/specstory-cli and repository README, checked 2026-12-25: `brew install specstory` or `curl -fsSL https://specstory.com/install.sh | sh` on macOS/Linux (incl. WSL); Windows uses binaries from GitHub releases; Cursor/VS Code install the extension from the editor.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { managedCloud: true },
   lastUpstreamUpdate: '2026-11-06',
   lastUpstreamUpdateSource: 'https://github.com/specstoryai/getspecstory/releases/tag/v2.17.0',
   pqReview: { date: '2026-12-25', version: '2.17.0', versionSourceUrl: 'https://github.com/specstoryai/getspecstory/releases/tag/v2.17.0' },

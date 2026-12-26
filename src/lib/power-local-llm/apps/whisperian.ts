@@ -40,7 +40,7 @@ export const app: ToolRecord = {
     ko: '내장 클라우드 서비스, 본인 API 키, 내려받은 로컬 모델을 쓰는 Android 음성 키보드 겸 플로팅 받아쓰기 버튼. 얼리 액세스 기간 무료',
   },
   reviewSlug: 'whisperian-review',
-  compare: {},
+  compare: {  },
   verdict: 'Best for Android users who want configurable dictation profiles and can switch to a local model; limited by cloud transcription in the built-in service, closed source, an undated end of free early access and accuracy PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-16',

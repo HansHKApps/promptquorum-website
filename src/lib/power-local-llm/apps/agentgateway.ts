@@ -53,11 +53,7 @@ export const app: ToolRecord = {
     version: '1.8.1',
     versionSourceUrl: 'https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1',
   },
-  compare: {
-    openaiApi: true,
-    localModels: true,
-    fallback: true,
-  },
+  compare: { openaiApi: true, localModels: true, fallback: true, ollama: true, webUi: true, cliTool: true, dockerDeploy: true },
   verdict: 'Best for teams that already run model servers or MCP tools and want one policy point; limited by a terminal-based setup, no prebuilt Intel Mac binary and authentication that has to be configured.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',

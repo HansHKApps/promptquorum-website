@@ -58,7 +58,7 @@ export const app: ToolRecord = {
     ko: '모든 계정을 하나의 받은편지함에 모아 AI 모델로 분류·검색·요약·답장 초안을 작성하는 Mac 메일 앱(베타)으로, 개발사에 따르면 모델은 Mac에서 실행되며 선택형 원격 모델은 변경 내역에 기재되어 있습니다',
   },
   // Comparison attributes from the maker's pages on 2026-12-22: searches the user's own mail (privateDocs), cites the messages it read (citations); other segment attributes not stated = left out, never false.
-  compare: { privateDocs: true, citations: true },
+  compare: { privateDocs: true, citations: true, emailTools: true, summarize: true, mcp: true },
   mcpSupport: true, // changelog 0.1.0-beta.5: Developer mode lets agents such as Codex or Claude work with your mail over MCP (off by default); not tested
   verdict: 'Best for Apple-silicon Mac users on macOS 15 or later who juggle several mail accounts (Gmail, iCloud, QQ Mail, 163 or any IMAP server) and want sorting, search by meaning, summaries and drafts from models that, per the maker, run on the Mac; limited by beta status, closed source, a one-time paid licence after a 15-day trial, app-password sign-in with no Outlook or Exchange yet, an initial model download of about 1.3 GB (2.3 GB more for the writing model), an optional remote model that only the changelog mentions, and no hands-on testing by PromptQuorum.',
   reviewSlug: 'inboxly-review',

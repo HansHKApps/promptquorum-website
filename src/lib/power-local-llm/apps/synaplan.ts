@@ -50,7 +50,7 @@ export const app: ToolRecord = {
   reviewSlug: 'synaplan-review',
   pqReview: { date: '2026-12-25', version: 'v6.4.1', versionSourceUrl: 'https://github.com/metadist/synaplan/releases/tag/v6.4.1' },
   // Comparison attributes from the README and docs on 2026-12-25; a missing key = not stated there, never false.
-  compare: { localLlm: true, multiFormat: true, citations: true, dockerDeploy: true, apiServer: true, multiUser: true, ollama: true, customEndpoint: true, fileChat: true, mcp: true, voice: true, visionInput: true },
+  compare: { localLlm: true, multiFormat: true, citations: true, dockerDeploy: true, apiServer: true, multiUser: true, ollama: true, customEndpoint: true, fileChat: true, mcp: true, voice: true, visionInput: true, chatWidget: true },
   verdict: 'Best for teams that want document answers on several channels and can run a multi-container stack; limited by the setup effort and a quickstart that can send first chats to a hosted demo.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   reviewSlug: 'mirli-review',
   pqReview: { version: '0.10.0', date: '2026-12-25', versionSourceUrl: 'https://github.com/mirli-ai/soundbox/releases' },
   // Comparison attributes from the README on 2026-12-25; a missing key = not stated there, never false.
-  compare: { voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true },
+  compare: { voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true, desktopApp: true, musicGeneration: true },
   mcpSupport: true,
   verdict: 'Best for people who want one local app for voices, music and effects and will read each model licence before selling output; audio quality was not tested by PromptQuorum and CPU-only generation is slow.',
   lastVerifiedDate: '2026-12-25',

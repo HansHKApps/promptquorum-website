@@ -50,6 +50,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.sonible.com/purelevel/',
   },
   verdict: 'Best for people mixing voices or dialogue in a Mac or Windows DAW who want one control instead of volume automation; limited by paid closed source, no Linux or standalone version and undocumented AI; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dawPlugin: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-20', // maker changelog: 1.1.0 dated 2026-10-20, read 2026-12-25
   lastUpstreamUpdateSource: 'https://www.sonible.com/purelevel/',

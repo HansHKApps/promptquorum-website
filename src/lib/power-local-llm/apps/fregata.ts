@@ -51,5 +51,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'fregata-review',
   verdict: 'Best for Apple Silicon Mac owners who want a native local camera recorder with Neural Engine detection and a one-time price; limited by a license heartbeat that cannot be disabled, 12 months of updates, no Intel support, and speed and privacy claims PromptQuorum did not test.',
+  compare: { objectDetection: true, recording: true, homeAssistant: true, homeKit: true },
   lastVerifiedDate: '2026-12-26',
 }

@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     zh: '免费开源应用，记录屏幕并用本地 Gemma 4 模型搜索；0.3.0 之前的版本存在安全漏洞',
     ko: '화면을 기록하고 로컬 Gemma 4 모델로 검색하는 무료 오픈소스 앱. 0.3.0 이전 버전에는 보안 문제가 있었음',
   },
+  compare: { localLlm: true, mcp: true, webUi: true, cliTool: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'screenmind-review',
   pqReview: {
     date: '2026-12-25',

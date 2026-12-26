@@ -47,7 +47,7 @@ export const app: ToolRecord = {
     version: '0.3.0',
     versionSourceUrl: 'https://github.com/pibotspace/PiBot/releases/tag/v0.3.0',
   },
-  compare: { localLlm: true, memory: true, toolUse: true }, // site/README: Ollama local models, memories, tool permission engine, read 2026-12-25
+  compare: { localLlm: true, memory: true, toolUse: true, ollama: true, desktopApp: true, approvals: true }, // site/README: Ollama local models, memories, tool permission engine, read 2026-12-25
   verdict: 'Best for technical users who want several AI Bots on their own computer with phone approvals and optional local Ollama models; limited by an unnamed maker, site pages that disagree on Windows command isolation, an iPhone beta, a release still marked in development and quality PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22', // last commit 2026-12-22; latest release v0.3.0 published 2026-12-18

@@ -48,7 +48,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/EpicenterHQ/epicenter/releases/tag/v7.11.0',
   },
   // Comparison attributes: only what the README states for the released line; a missing key = not established.
-  compare: {},
+  compare: {  },
   verdict: 'Best for people who want free dictation with a choice between local and cloud transcription; limited by a desktop installer from December 2025 that lags the documentation and by an open Linux crash report.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // newest commit to apps/whispering on main (GitHub API)

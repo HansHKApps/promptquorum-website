@@ -50,6 +50,7 @@ export const app: ToolRecord = {
   mcpSupport: false,
   // No compare block: AmberSight is not named in a compare-schema.ts segment tools list.
   verdict: 'Best for home users who want a self-hosted camera recorder with built-in AI detection on their own hardware; limited by a noncommercial-only license, no built-in AI on Intel Macs, recent-distribution requirements on Linux, an open default install until a user account is added, an unnamed maker and detection and privacy statements PromptQuorum could not check.',
+  compare: { objectDetection: true, recording: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/HuskerMinion/AmberSight/releases/tag/v0.13.22',

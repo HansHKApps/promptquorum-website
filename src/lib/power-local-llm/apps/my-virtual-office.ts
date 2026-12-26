@@ -50,6 +50,8 @@ export const app: ToolRecord = {
   },
   // No compare block: multi-agent-orchestration has no comparison segment in compare-schema.ts.
   verdict: 'Best for people who already run agent tools such as OpenClaw, Hermes or Codex and want to watch and answer them from one self-hosted page; the free demo stops at 3 agents, it has no passcode until you set one, no privacy policy or terms page was found, and PromptQuorum has not tested it.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, approvals: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // GitHub release v0.23.0
   lastUpstreamUpdateSource: 'https://github.com/eliautobot/my-virtual-office/releases',

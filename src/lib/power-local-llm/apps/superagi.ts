@@ -34,6 +34,7 @@ export const app: ToolRecord = {
     ko: '도구 통합을 지원하는 오픈소스 자율 에이전트 프레임워크',
   },
   reviewSlug: 'superagi-review', // dedicated PromptQuorum review — pinned to #1 in the article index
+  compare: { localLlm: true, multiAgent: true, memory: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2025-01-22', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
   lastUpstreamUpdateSource: 'https://github.com/TransformerOptimus/SuperAGI',

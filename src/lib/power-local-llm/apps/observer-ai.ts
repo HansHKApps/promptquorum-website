@@ -47,6 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'observer-ai-review',
   pqReview: { date: '2026-12-25', version: '3.4.2', versionSourceUrl: 'https://github.com/Roy3838/Observer/releases/tag/v3.4.2' },
   verdict: 'For people who want a watcher for screen or camera that can run a local model; plan around the free alert limits and read the privacy terms before using hosted models.',
+  compare: { localLlm: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/Roy3838/Observer/commits/main',

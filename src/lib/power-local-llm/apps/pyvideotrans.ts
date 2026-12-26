@@ -63,7 +63,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21',
   },
   // Comparison attributes (speech-to-text segment): verified against the project's own pages on 2026-11-20; a missing key = not stated there, never false.
-  compare: { cpuUsable: true, speakerLabels: true }, // home page: runs with or without an NVIDIA GPU; README: speaker diarization to tell speakers apart
+  compare: { cpuUsable: true, speakerLabels: true, subtitles: true, ollama: true }, // home page: runs with or without an NVIDIA GPU; README: speaker diarization to tell speakers apart
   verdict: 'Best for people who want one free tool that turns a spoken video into a subtitled, dubbed video in another language and can accept a Windows archive without a signature or a terminal setup on macOS and Linux; limited by default engines that send text to online services, setup that depends on separate model and GPU downloads, and by PromptQuorum not having tested translation or dubbing quality.',
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // GitHub API pushed_at 2026-12-23T02:00Z (commits and merged pull requests #1600-#1605 that day); latest release v4.21 published 2026-12-14 (API, 2026-12-23)

@@ -37,6 +37,8 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://suparagent.ai/terms',
   pqReview: { date: '2026-12-25', version: '0.8.17', versionSourceUrl: 'https://github.com/Anil-matcha/suparagent/releases/tag/v0.8.17' },
   // No compare block: multi-agent-orchestration is not part of a comparison segment in compare-schema.ts.
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, desktopApp: true, webUi: true, approvals: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/Anil-matcha/suparagent/commits/main',

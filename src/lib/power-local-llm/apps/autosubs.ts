@@ -47,11 +47,7 @@ export const app: ToolRecord = {
     version: '3.11.0',
     versionSourceUrl: 'https://github.com/tmoroney/auto-subs/releases/tag/v3.11.0',
   },
-  compare: {
-    languages: 1600,
-    speakerLabels: true,
-    cpuUsable: true,
-  },
+  compare: { languages: 1600, speakerLabels: true, cpuUsable: true, },
   verdict: 'Best for video editors who want local transcription sent straight into Resolve or Adobe tools; limited by translation, which for most target languages goes to Google Translate.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-13',

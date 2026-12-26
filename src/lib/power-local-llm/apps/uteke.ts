@@ -28,6 +28,8 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['mac', 'win', 'linux'],
   installEvidence: 'Checked 2026-12-25: README "Quick start": curl install script (macOS Apple Silicon, Linux), Homebrew, PowerShell script for Windows; release binaries.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, captureHooks: true, vectorSearch: true, managedCloud: true, webUi: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/codecoradev/uteke/commits/develop',
   pqReview: { date: '2026-12-25', version: '0.24.2', versionSourceUrl: 'https://github.com/codecoradev/uteke/releases/tag/v0.24.2' },

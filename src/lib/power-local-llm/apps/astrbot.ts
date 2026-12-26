@@ -33,7 +33,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/AstrBotDevs/AstrBot/commits/master',
   pqReview: { date: '2026-12-25', version: '4.30.5', versionSourceUrl: 'https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.5' },
-  compare: { localLlm: true, voice: true, toolUse: true },
+  compare: { localLlm: true, voice: true, toolUse: true, ollama: true, dockerDeploy: true },
   verdict: 'Best for people who want one self-hosted bot across many chat apps and will check its settings; usage metrics with the host name are on by default and the dashboard listens on all interfaces.',
   tagline: {
     en: 'Open-source agent chatbot platform for QQ, Telegram, Slack, Discord, WeChat and more; the README lists Ollama and LM Studio for local models',

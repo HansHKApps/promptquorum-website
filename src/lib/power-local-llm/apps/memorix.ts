@@ -44,6 +44,8 @@ export const app: ToolRecord = {
   reviewSlug: 'memorix-review',
   pqReview: { date: '2026-12-25', version: '2.5.0', versionSourceUrl: 'https://github.com/AVIDS2/memorix/releases/tag/v2.5.0' },
   verdict: 'Best for developers who switch between coding agents and want one local record of project decisions; limited by topic updates replacing earlier text and by agents or configured providers receiving recalled text; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, memoryViewer: true, webUi: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/AVIDS2/memorix/releases/tag/v2.5.0',

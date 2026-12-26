@@ -32,7 +32,7 @@ export const app: ToolRecord = {
   installOn: ['win', 'mac'],
   installEvidence: 'Release v2.3.1 assets VibeResearch-2.3.1-win-x64.zip, -mac-arm64.zip, -mac-x64.zip (about 250 MB, with sha256); README: unzip and double-click Start-VibeResearch.cmd / .command; not code-signed (SmartScreen / quarantine step). Linux: source install. checked 2026-12-25 (files not downloaded)',
   mcpSupport: true, // README: MCP server with 8 tools
-  compare: { localLlm: true, webSearch: true, privateDocs: true, citations: true }, // README_en + docs/model-access.md read 2026-12-25
+  compare: { localLlm: true, webSearch: true, privateDocs: true, citations: true, mcp: true, backtesting: true }, // README_en + docs/model-access.md read 2026-12-25
   lastUpstreamUpdate: '2026-12-18',
   lastUpstreamUpdateSource: 'https://github.com/simonlin1212/Vibe-Research/releases/tag/v2.3.1',
   pqReview: { date: '2026-12-25', version: '2.3.1', versionSourceUrl: 'https://github.com/simonlin1212/Vibe-Research/releases/tag/v2.3.1' },

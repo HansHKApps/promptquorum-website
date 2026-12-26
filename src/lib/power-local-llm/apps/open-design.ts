@@ -29,6 +29,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win'],
   installEvidence: 'github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4, checked 2026-12-25: mac arm64 and x64 .dmg (signed and notarized per release notes) and Windows x64 setup .exe (not signed); no Linux artifact.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, desktopApp: true, livePreview: true, customEndpoint: true },
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/nexu-io/open-design/commits/main',
   mcpSupport: true, // README: stdio MCP server; not tested

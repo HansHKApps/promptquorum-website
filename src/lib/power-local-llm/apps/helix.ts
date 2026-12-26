@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     version: '2.12.84',
     versionSourceUrl: 'https://github.com/helixml/helix/releases/tag/2.12.84',
   },
-  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, sandbox: true },
+  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, sandbox: true, desktopApp: true, webUi: true, cliTool: true },
   verdict: 'Best for teams that want many coding agents on their own servers with a review step before merge; limited by a required licence, demanding hardware and an hourly version check to the maker that is on by default.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',

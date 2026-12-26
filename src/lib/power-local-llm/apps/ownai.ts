@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق وكيل ذكاء اصطناعي شخصي لسطح المكتب وAndroid يستطيع تشغيل نموذج على الجهاز أو استخدام نماذج سحابية بالرصيد أو بمفتاحك؛ تمر المطالبات عبر وكيل المطوّر مع الرصيد فقط',
     ko: '기기에서 모델을 돌리거나 크레딧 또는 본인 키로 클라우드 모델을 쓸 수 있는 데스크톱·Android용 개인 AI 에이전트 앱. 프롬프트는 크레딧을 쓸 때만 개발사 프록시를 거침',
   },
+  compare: { localLlm: true, memory: true, toolUse: true, ollama: true, codeExecution: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'ownai-review',
   pqReview: {
     date: '2026-12-25',

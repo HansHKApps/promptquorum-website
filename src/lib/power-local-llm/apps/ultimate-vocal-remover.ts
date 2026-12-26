@@ -58,6 +58,8 @@ export const app: ToolRecord = {
     version: '6.0.3',
     versionSourceUrl: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3',
   },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-18', // release v6.0.3 published 2026-12-18T11:47Z and last push the same minute (GitHub API, 2026-12-23)
   lastUpstreamUpdateSource: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3',

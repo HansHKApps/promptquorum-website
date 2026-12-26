@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'Install help page and GitHub releases: .dmg (Apple silicon, macOS 26+), .exe (Windows x64/arm64), .deb and install script (Linux). Checked 2026-12-25 (not downloaded).',
-  compare: { realtime: true, speakerLabels: true, cpuUsable: true },
+  compare: { realtime: true, speakerLabels: true, cpuUsable: true, localEngine: true, subtitles: true },
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/ACAne0320/Tomoru/releases/tag/v0.3.2',
   pqReview: { date: '2026-12-25', version: '0.3.2', versionSourceUrl: 'https://github.com/ACAne0320/Tomoru/releases/tag/v0.3.2' },

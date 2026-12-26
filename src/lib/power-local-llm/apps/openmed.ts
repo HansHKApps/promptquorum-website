@@ -39,6 +39,8 @@ export const app: ToolRecord = {
   reviewSlug: 'openmed-review',
   pqReview: { date: '2026-12-25', version: 'v4.2.0', versionSourceUrl: 'https://github.com/maziyarpanahi/openmed/releases/tag/v4.2.0' },
   verdict: 'Best for developers who need local building blocks for clinical entity extraction and de-identification and can validate the output; limited by no compliance guarantee, residual redaction risk, model terms that vary and documentation that names a 4.3.0 release without a matching tag as read. Not medical or legal advice.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, piiRedaction: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/maziyarpanahi/openmed/commits/master',

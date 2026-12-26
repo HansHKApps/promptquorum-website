@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'مساعد صوتي للعبة Star Citizen وغيرها؛ الصوت محلي افتراضياً ونموذج اللغة سحابي',
     ko: 'Star Citizen 등 게임용 음성 코파일럿. 음성은 기본 로컬, 언어 모델은 기본 클라우드',
   },
+  compare: { customLlm: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'wingman-ai-review',
   pqReview: {
     date: '2026-12-25',

@@ -57,6 +57,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0',
   },
   verdict: 'Best for Apple Silicon Mac users who want a free, open-source, bot-free meeting notepad with a separate choice between on-device and cloud engines; limited by macOS-only Apple Silicon support, version numbers below 1.0 with eight releases in 17 days, a paid Humla Cloud for sync, and transcription, recap and privacy claims PromptQuorum could not check.',
+  compare: { speakerLabels: true, localLlm: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // newer of latest release v0.88.0 (2026-12-11) and repo pushed_at 2026-12-23 (GitHub API, read 2026-12-23)
   lastUpstreamUpdateSource: 'https://github.com/michaelwilhelmsen/humla',

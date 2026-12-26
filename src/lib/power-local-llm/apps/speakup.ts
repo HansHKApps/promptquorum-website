@@ -49,7 +49,7 @@ export const app: ToolRecord = {
     version: '1.0.36',
     versionSourceUrl: 'https://getspeakup.app/releases/',
   },
-  compare: {}, // the maker's pages state no value for this segment's attributes (languages given only as "30+ more" on Mac, 9 on iPhone)
+  compare: {  }, // the maker's pages state no value for this segment's attributes (languages given only as "30+ more" on Mac, 9 on iPhone)
   verdict: 'Best for Apple Silicon Mac and iPhone users who want simple on-device dictation for a one-time Mac fee; limited by closed source, no Windows or Android build yet and anonymous usage signals that the privacy policy says cannot currently be turned off.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

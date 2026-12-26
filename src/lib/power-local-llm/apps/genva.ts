@@ -49,6 +49,7 @@ export const app: ToolRecord = {
   lastVerifiedDate: '2026-12-11',
   lastUpstreamUpdate: '2026-11-22', // App Store: version 1.2.0 released 2026-11-22 (iTunes lookup currentVersionReleaseDate 2026-11-22T08:27Z), read 2026-12-11
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918',
+  compare: { videoGeneration: false }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; false only where the sources say so; missing key = not stated
   reviewSlug: 'genva-review',
   pqReview: {
     date: '2026-10-24',

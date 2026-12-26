@@ -40,6 +40,7 @@ export const app: ToolRecord = {
     zh: '由 AI 智能体查询数据库并生成报告的开源数据助手；没有内置登录',
     ko: 'AI 에이전트가 데이터베이스를 조회해 보고서를 만드는 오픈소스 데이터 어시스턴트, 내장 로그인 없음',
   },
+  compare: { naturalQuery: true, localLlm: true, databases: true, charts: true, ollama: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'db-gpt-review',
   pqReview: { date: '2026-12-25', version: '0.8.3', versionSourceUrl: 'https://github.com/eosphoros-ai/DB-GPT/releases/tag/v0.8.3' },
   verdict: 'Best for teams that want a broad self-hosted data-agent platform and can secure it themselves; limited by the missing built-in login and separate local-model configuration; not tested by PromptQuorum.',

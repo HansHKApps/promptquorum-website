@@ -45,6 +45,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق مجاني بترخيص AGPL-3.0 للعب الأدوار والدردشة مع الشخصيات على أندرويد وويندوز وماك ولينكس مع ذاكرة وكتب معرفة ومحادثات جماعية؛ نماذج محلية أو مفتاح API الخاص بك',
     ko: '기억, 로어북, 그룹 채팅을 갖춘 Android·Windows·macOS·Linux용 AGPL-3.0 무료 롤플레이·캐릭터 채팅 앱으로 로컬 모델 또는 내 API 키로 사용',
   },
+  compare: { lorebooks: true, groupChats: true, },
   reviewSlug: 'lettuceai-review',
   pqReview: { date: '2026-12-25', version: '2.2.7', versionSourceUrl: 'https://github.com/LettuceAI/app/releases/tag/desktop-release-2.2.7' },
   verdict: 'Best for adults who want a free roleplay app with long-term memory and group chats, using their own API key or a local model and checking the Pure Mode setting first; limited by the gap between the site\'s "no filters" wording and the Standard Pure Mode default, optional analytics, an Android build that exists only as an APK and unreviewed third-party Discovery cards.',

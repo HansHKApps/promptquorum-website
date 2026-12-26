@@ -33,6 +33,7 @@ export const app: ToolRecord = {
     ar: 'محرر كود ذكاء اصطناعي مفتوح المصدر مع دعم النماذج المحلية',
     ko: '로컬 모델을 지원하는 오픈소스 AI 코드 편집기',
   },
+  compare: { vscode: false, jetbrains: false, agentMode: true, autocomplete: true, },
   reviewSlug: 'pearai-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2025-05-20', // GitHub newest activity (release v1.8.9-Linux 2025-05-02), read 2026-12-12

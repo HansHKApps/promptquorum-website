@@ -51,10 +51,7 @@ export const app: ToolRecord = {
     version: '1.1.0',
     versionSourceUrl: 'https://github.com/ArcReel/ArcReel/releases',
   },
-  compare: {
-    videoGeneration: true,
-    extensions: true,
-  },
+  compare: { videoGeneration: true, extensions: true, },
   verdict: 'Best for creators who want an agent-assisted, reviewable path from story to short video; limited by remote model APIs that can bill as the default, a beta desktop app and an unsigned Windows installer.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

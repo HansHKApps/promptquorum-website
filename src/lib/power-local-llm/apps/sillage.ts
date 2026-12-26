@@ -40,6 +40,7 @@ export const app: ToolRecord = {
     ar: 'مساحة عمل MIT مجانية تشغّل Claude Code وCodex وOpenCode وغيرها جنبًا إلى جنب؛ النماذج المحلية عبر OpenCode فقط مع Ollama أو LM Studio أو vLLM',
     ko: 'Claude Code, Codex, OpenCode 등을 나란히 실행하는 무료 MIT 워크스페이스. 로컬 모델은 OpenCode와 Ollama·LM Studio·vLLM 조합으로만 가능',
   },
+  compare: { localLlm: true, ollama: true, agentMode: true, desktopApp: true, webUi: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'sillage-review',
   pqReview: { date: '2026-12-25', version: '0.63.1', versionSourceUrl: 'https://github.com/MarlBurroW/sillage/releases/tag/v0.63.1' },
   verdict: 'Best for developers who already run several coding agents and want one workspace without telemetry; local models work only through OpenCode, installers are unsigned and agents can reach the host\'s files.',

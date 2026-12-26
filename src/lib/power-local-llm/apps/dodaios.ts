@@ -49,7 +49,7 @@ export const app: ToolRecord = {
     version: '7.3.1',
     versionSourceUrl: 'https://github.com/Dodaios/Dodaios/releases/tag/v7.3.1',
   },
-  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true }, // site/README: Ollama and local OpenAI-compatible servers, agent runs, MCP servers, read 2026-12-25
+  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true, worktrees: true }, // site/README: Ollama and local OpenAI-compatible servers, agent runs, MCP servers, read 2026-12-25
   verdict: 'Best for developers who already use coding agents such as Claude Code or Codex and want briefs, worktrees and checked results in one free open-source app, with local Ollama for the assistant; limited by new chats starting with approvals off, an unsigned Windows installer and unnotarized Mac images, cloud-based coding agents, and quality PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // last commit to main 2026-12-25; latest release v7.3.1 published 2026-12-21

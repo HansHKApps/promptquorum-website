@@ -53,6 +53,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق سطح مكتب يقرأ ملفاتك ويقترح أسماءً ومجلدات يمكنك مراجعتها والتراجع عنها، ويضيف بحثًا دلاليًا ودردشة مع المستندات بنماذج llama.cpp محلية تعمل دون اتصال بعد التثبيت',
     ko: '파일 내용을 읽고 검토하고 되돌릴 수 있는 이름과 폴더를 제안하며, 설치 후 오프라인으로 작동하는 로컬 llama.cpp 모델로 시맨틱 검색과 문서 채팅까지 제공하는 데스크톱 앱입니다',
   },
+  compare: { localLlm: true, multiFormat: true, citations: true, desktopApp: true, privateDocs: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'stratosort-review',
   pqReview: {
     date: '2026-12-23',

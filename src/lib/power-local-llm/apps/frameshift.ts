@@ -4,7 +4,7 @@
 // GPL v3; Windows 10/11 x64 only; AI models download on demand; optional BRIA RMBG 3.0 / Fibo 2.0 Edit Turbo are CC BY-NC 4.0 (non-commercial, gated).
 // HQ flag: not set. The site shows only "© 2026 Gaurox"; no privacy policy, terms or imprint page exists to read; no country given.
 // Last upstream update: release v1.25.1, 2026-12-18 (GitHub) -> NOT stale.
-// Category compare: segment articles do not list FrameShift by name, so no `compare` block.
+// Category compare: listed in the video-editing and photo-editing topic comparisons (2026-12-26).
 
 import type { ToolRecord } from './types'
 
@@ -46,6 +46,7 @@ export const app: ToolRecord = {
   reviewSlug: 'frameshift-review',
   pqReview: { date: '2026-12-25', version: '1.25.1', versionSourceUrl: 'https://github.com/Gaurox/FrameShift/releases/tag/v1.25.1' },
   verdict: 'Best for Windows users who want everyday media tasks and local AI tools from the right-click menu; limited by Windows-only support, AI models that download after install, non-commercial BRIA options and no privacy or terms page.',
+  compare: { captions: true, upscaling: true, backgroundRemoval: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18', // release v1.25.1
   lastUpstreamUpdateSource: 'https://github.com/Gaurox/FrameShift/releases/tag/v1.25.1',

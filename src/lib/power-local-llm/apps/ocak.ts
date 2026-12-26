@@ -45,6 +45,7 @@ export const app: ToolRecord = {
     ar: 'محرك LLM وخادم واجهات برمجية مجاني بلغة Rust بنوى Vulkan خاصة به لويندوز ولينكس على x86-64، مع نقاط وصول على نمط OpenAI وAnthropic وصفحة ويب مدمجة',
     ko: '자체 Vulkan 커널을 갖춘 무료 Rust LLM 엔진 겸 API 서버. x86-64 Windows와 Linux용이며 OpenAI·Anthropic 방식 엔드포인트와 내장 웹 페이지 제공',
   },
+  compare: { openaiApi: true, nvidiaGpu: true, amdGpu: true, appleSilicon: false, cpuInference: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; false only where the sources say so; missing key = not stated
   reviewSlug: 'ocak-review',
   pqReview: {
     date: '2026-12-25',

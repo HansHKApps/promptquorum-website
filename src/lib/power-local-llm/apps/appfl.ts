@@ -44,6 +44,8 @@ export const app: ToolRecord = {
   reviewSlug: 'appfl-review',
   pqReview: { date: '2026-12-25', version: '1.12.0', versionSourceUrl: 'https://github.com/APPFL/APPFL/releases/tag/v1.12.0' },
   verdict: 'Best for research teams and engineers who write Python and want one framework to simulate and deploy federated learning; differential privacy and SSL are off in the basic FedAvg sample, the dependency stack is large, and PromptQuorum has not tested it.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, federated: true, pythonLibrary: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-16',
   lastUpstreamUpdateSource: 'https://github.com/APPFL/APPFL/commits/main',

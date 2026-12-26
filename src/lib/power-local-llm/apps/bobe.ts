@@ -34,6 +34,7 @@ export const app: ToolRecord = {
     ko: '무료 오픈소스 Mac AI 동반자, 로컬 또는 클라우드 모델',
   },
   reviewSlug: 'bobe-review', // dedicated PromptQuorum review — pinned to #1 in the article index
+  compare: { builtInEngine: false, ollama: true, mcp: true, voice: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-09', // GitHub last push (latest release v0.9.3, 2026-11-27), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/Sombrace/BoBe/releases',

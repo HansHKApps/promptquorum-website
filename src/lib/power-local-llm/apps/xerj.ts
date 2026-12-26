@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'xerj-review',
   pqReview: { date: '2026-12-25', version: '1.0.0-rc.107', versionSourceUrl: 'https://github.com/xerj-org/xerj/releases/tag/v1.0.0-rc.107' },
-  compare: { privateDocs: true, hybridSearch: true },
+  compare: { privateDocs: true, hybridSearch: true, webUi: true, cliTool: true },
   verdict: 'Best for letting coding agents search local files with one program; limited by release-candidate status, a closed-source facts model and hub review feedback that is on by default.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-13',

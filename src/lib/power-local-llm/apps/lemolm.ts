@@ -41,6 +41,7 @@ export const app: ToolRecord = {
     ar: 'ملعب لأجهزة Apple يشغّل نماذج قابلة للتنزيل على الجهاز ويعرض تفاصيل الأداء لكل رد؛ نموذجان مجانيان وفتح اثني عشر آخرين بدفعة واحدة',
     ko: 'Apple 기기에서 내려받은 모델을 실행하고 답변마다 성능 정보를 보여 주는 앱. 무료 모델 2개, 나머지 12개는 한 번 결제로 해제',
   },
+  compare: { offline: true, modelDownloads: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'lemolm-review',
   pqReview: { date: '2026-12-25', version: '1.8.0', versionSourceUrl: 'https://apps.apple.com/us/app/lemolm-local-llm-ai-chat/id6768808566' },
   verdict: 'Best for iPhone, iPad and Mac owners who want to compare small on-device models with per-reply timing and memory readings and will pay once if they need more; limited by two free downloadable models, a listing missing in some countries, an individual seller account and speed, offline and privacy claims PromptQuorum could not check.',

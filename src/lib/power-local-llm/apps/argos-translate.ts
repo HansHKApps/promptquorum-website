@@ -56,6 +56,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://pypi.org/project/argostranslate/',
   },
   verdict: 'Best for developers and technical users who want free, open-source translation that runs on their own machine through Python or the command line and who accept a terminal install, language packages that must be downloaded per language pair, a desktop GUI that is a separate package and a PyPI release from February 2026; PromptQuorum did not test translation quality or speed.',
+  compare: { localEngine: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-11-28', // GitHub: newer of latest release (PyPI 1.11.0, 2026-02-02) and last commit on the default branch (2026-11-28T14:49:35Z); read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/argosopentech/argos-translate',

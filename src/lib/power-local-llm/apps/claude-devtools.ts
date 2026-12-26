@@ -51,7 +51,7 @@ export const app: ToolRecord = {
   },
   // Observability segment. tracing: tool-call and subagent execution traces (README); dockerDeploy: Dockerfile + docker-compose.yml.
   // Evaluations, prompt management, OpenTelemetry and local-LLM support are not stated, so they are left unset.
-  compare: { tracing: true, dockerDeploy: true },
+  compare: { tracing: true, dockerDeploy: true, desktopApp: true, webUi: true },
   verdict: 'Best for Claude Code users who want to read, search and debug their own session logs in a desktop app; limited by being a log viewer that runs no model, and by a Docker setup whose server we found no login for, so bind it to 127.0.0.1.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-19',

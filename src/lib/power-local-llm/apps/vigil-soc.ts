@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   reviewSlug: 'vigil-soc-review',
   pqReview: { date: '2026-12-25', version: 'v1.4.1', versionSourceUrl: 'https://github.com/Vigil-SOC/vigil/releases/tag/v1.4.1' },
   // Only explicitly documented attributes; a missing key = not stated or not checked, never false.
-  compare: { localLlm: true, ollama: true, memory: true },
+  compare: { localLlm: true, ollama: true, memory: true, mcp: true, webUi: true, cliTool: true, approvals: true },
   verdict: 'Best for teams that already run security tools, can operate containers and want agent help on their own infrastructure; limited by developer-style setup, a model you must choose yourself and integrations the project says were not all run against a live instance.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // latest non-bot commit on main (GitHub API 2026-12-25); latest release v1.4.1 2026-12-18

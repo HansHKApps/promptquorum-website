@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق ملاحظات اجتماعات دون اتصال لأجهزة iPhone وAndroid ينفّذ التفريغ الصوتي والملخصات على الجهاز بحسب المطوّر؛ يُنصح بـ iPhone 14 أو أحدث وAndroid أبطأ',
     ko: 'iPhone·Android용 오프라인 회의 메모 앱으로, 개발사에 따르면 음성 인식과 요약이 기기에서 실행되며 iPhone 14 이상을 권장하고 Android는 더 느림',
   },
+  compare: { speakerLabels: true, },
   reviewSlug: 'viska-review',
   pqReview: { date: '2026-12-26', version: '1.9.0', versionSourceUrl: 'https://itunes.apple.com/lookup?id=6757442705' },
   mcpSupport: false,

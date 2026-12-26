@@ -45,6 +45,8 @@ export const app: ToolRecord = {
   reviewSlug: 'repomix-review',
   pqReview: { date: '2026-12-25', version: '1.19.0', versionSourceUrl: 'https://github.com/yamadashy/repomix/releases/tag/v1.19.0' },
   verdict: 'Best for developers who want a whole codebase in one file for a chat or local model; limited by no built-in model, an MCP server that reads any user-readable path without --sandbox, a website that processes uploads on the maker\'s servers and token savings PromptQuorum did not measure.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, cliTool: true, codeContext: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // last commit to main
   lastUpstreamUpdateSource: 'https://github.com/yamadashy/repomix/commits/main',

@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     ar: 'إضافة متصفح مفتوحة المصدر لـ Chrome وFirefox تتحدث عن الصفحات وملفات PDF والصور بنماذج تشغّلها في Ollama؛ لا تحديث منذ مارس 2026.',
     ko: 'Ollama에서 실행하는 모델로 웹페이지, PDF, 이미지에 대해 대화하는 Chrome·Firefox용 오픈소스 확장 프로그램입니다. 2026년 3월 이후 업데이트가 없습니다.',
   },
-  compare: { localLlm: true, ollama: true, webBrowsing: true }, // verified against the README on 2026-12-22; missing key = not stated, never false
+  compare: { localLlm: true, ollama: true, webBrowsing: true, fullBrowser: false, pageChat: true }, // verified against the README on 2026-12-22; missing key = not stated, never false
   reviewSlug: 'nativemind-review',
   pqReview: {
     date: '2026-12-22',

@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/altic-dev/FluidVoice/releases/latest',
   },
   verdict: 'Best for Mac users who want a free, open-source hotkey dictation tool whose speech recognition runs on the device; limited by macOS 15 as the minimum, a Windows and iPhone version that is still in beta, a closed-source local cleanup model, and speed and accuracy claims PromptQuorum could not check.',
+  compare: { languages: 99, realtime: true, speakerLabels: true },
   lastVerifiedDate: '2026-10-24',
   lastUpstreamUpdate: '2026-10-24', // newest default-branch commit (GitHub API, read 2026-10-24); latest stable release v1.6.12 published 2026-10-22
   lastUpstreamUpdateSource: 'https://github.com/altic-dev/FluidVoice/commits/main',

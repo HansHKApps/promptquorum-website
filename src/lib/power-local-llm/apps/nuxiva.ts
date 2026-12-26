@@ -47,6 +47,7 @@ export const app: ToolRecord = {
   },
   hqCountry: 'IT',
   hqCountrySource: 'https://nunziotech.com/terms',
+  compare: { localLlm: true, voice: true, toolUse: true, customLlm: true, },
   reviewSlug: 'nuxiva-review',
   // No compare block: no comparison segment in compare-schema.ts lists Nuxiva by name yet.
   pqReview: {

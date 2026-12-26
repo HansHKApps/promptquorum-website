@@ -4,7 +4,7 @@
 // release v1.2.0 and commit list. Apache-2.0 software; models not included (MiniMax-H3: not usable/showable in EU, UK, South Korea, US per README; Qwen-Image 2.1 non-commercial).
 // HQ flag: not set. The About page calls it "a personal, non-commercial project by DennySORA" and gives no company, address or country; no privacy policy or imprint page exists on the site.
 // Last upstream update: release v1.2.0, 2026-12-24 (GitHub) -> NOT stale.
-// Category compare: image-video-generation segment article does not list Phasyn Studio by name, so no `compare` block.
+// Category compare: only videoGeneration is set (2026-12-26); the other attributes are not stated in the sources.
 
 import type { ToolRecord } from './types'
 
@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     ar: 'استوديو Linux مجاني ومفتوح المصدر يُصيّر بحسب المطوّر لقطات رسوم متحركة بالصوت على بطاقة NVIDIA الخاصة بك؛ ويحتاج نحو 200 جيجابايت من ملفات النماذج ذات التراخيص الخاصة',
     ko: '제작자에 따르면 내 NVIDIA GPU에서 소리가 있는 애니메이션 샷을 렌더링하는 무료 오픈 소스 Linux 스튜디오. 별도 라이선스가 붙은 모델 파일 약 200GB 필요',
   },
+  compare: { videoGeneration: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'phasyn-studio-review',
   pqReview: { date: '2026-12-25', version: '1.2.0', versionSourceUrl: 'https://github.com/phasyn/phasyn-studio/releases/tag/v1.2.0' },
   verdict: 'Best for people who already run Linux with an NVIDIA card, have hundreds of gigabytes free and have read the model licenses; limited by Linux-only support, a personal one-maker project with several unfinished features, license terms that bar the H3 model in the EU, UK, South Korea and the US, and video quality and speed claims PromptQuorum could not check.',

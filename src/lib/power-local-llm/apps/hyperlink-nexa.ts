@@ -39,6 +39,7 @@ export const app: ToolRecord = {
     ko: '로컬 파일을 검색하고 질문에 답하는 온디바이스 AI 어시스턴트 — 2026년 Qualcomm에 인수됨',
   },
   lastVerifiedDate: null, // TODO: not yet founder-verified
+  compare: { localLlm: true, privateDocs: true, citations: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'hyperlink-nexa-review',
   upstreamStatus: { state: 'delisted' },
   lastUpstreamUpdate: '2025-12-12', // Hyperlink 1.1.1, official changelog (archived copy), read 2026-12-13

@@ -41,6 +41,7 @@ export const app: ToolRecord = {
     ar: 'حزمة Python مجانية تفتح صفحة دردشة محلية لنماذج Hugging Face؛ تعمل دون إنترنت بعد تنزيل واحد ولا تدعم GGUF',
     ko: 'Hugging Face 모델용 로컬 채팅 페이지를 여는 무료 Python 패키지. 한 번 내려받으면 오프라인 가능, GGUF 미지원',
   },
+  compare: { dockerDeploy: true, fileChat: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'uniquechat-review',
   pqReview: {
     date: '2026-12-25',

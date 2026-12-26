@@ -49,6 +49,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/GabrieleLozupone/kokon/releases/tag/v0.14.0',
   },
   verdict: 'Best for people with a 12 GB NVIDIA card or a 16 GB Apple Silicon Mac who want free private photo edits and can work within a non-commercial image licence; limited by the Qwen Research License on the default model, beta Mac and Linux builds, about 12 GB of first-run downloads, and quality PromptQuorum could not check.',
+  compare: { upscaling: true, objectRemoval: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-21', // GitHub Release v0.14.0 published 2026-12-21T18:53Z
   lastUpstreamUpdateSource: 'https://github.com/GabrieleLozupone/kokon/releases/tag/v0.14.0',

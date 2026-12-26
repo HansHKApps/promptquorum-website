@@ -37,6 +37,8 @@ export const app: ToolRecord = {
   mcpSupport: true, // ships wake-mcp, a read-only MCP server with five tools (README, wake.cool/docs/mcp)
   installEffort: 'installer',
   installEvidence: 'github.com/iAmCorey/Wake/releases/tag/v0.11.3, checked 2026-12-23: assets include Wake-0.11.3-macos.zip (macOS universal), wake_0.11.3_amd64.deb and wake_0.11.3_arm64.deb, wake-0.11.3-linux-amd64.tar.gz and -arm64.tar.gz (Linux, experimental) and wake-0.11.3-windows-x86_64.zip (Windows, experimental); wake-cli ships as separate binaries.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, desktopApp: true, cliTool: true },
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/iAmCorey/Wake/releases/tag/v0.11.3',
   pqReview: { date: '2026-12-23', version: '0.11.3', versionSourceUrl: 'https://github.com/iAmCorey/Wake/releases/tag/v0.11.3' },

@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'jcode-review',
   // coding-assistants segment, verified against repository source and docs on 2026-12-25; no VS Code/JetBrains/autocomplete stated.
-  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true },
+  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, cliTool: true },
   pqReview: {
     date: '2026-12-25',
     version: '1.11.7',

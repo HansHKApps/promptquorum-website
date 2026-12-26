@@ -48,6 +48,7 @@ export const app: ToolRecord = {
     ar: 'معرض ويب مستضاف ذاتيًا للصور والفيديو مع وسوم وبحث عن صور مشابهة وكشف الوجوه، يُشغَّل من ملف تنفيذي منزَّل أو عبر Docker؛ وتستخدم خطوة الذكاء الاصطناعي افتراضيًا الواجهة العامة api.home-gallery.org',
     ko: '태그, 유사 이미지 검색, 얼굴 감지를 갖춘 셀프 호스팅 사진·동영상 웹 갤러리로, 내려받은 바이너리 또는 Docker로 실행하며 AI 단계는 기본적으로 공개 API api.home-gallery.org를 사용합니다',
   },
+  compare: { privateDocs: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'home-gallery-review',
   pqReview: {
     date: '2026-12-22',

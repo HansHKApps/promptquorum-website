@@ -50,7 +50,7 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who want a recurring, self-hosted news digest and are comfortable editing YAML; limited by a default that points AI analysis and translation at a cloud model with Chinese output, hot lists that depend on a third-party API and web search that only works with DeepSeek; not tested by PromptQuorum.',
   // Comparison attributes: only values stated by the project; a missing key = not stated, never false.
-  compare: { localLlm: true, webSearch: true },
+  compare: { localLlm: true, webSearch: true, ollama: true, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18', // commits "update TrendRadar to v6.13.0, MCP to v5.0.0"
   lastUpstreamUpdateSource: 'https://github.com/sansan0/TrendRadar/commits/master',

@@ -50,6 +50,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/sgasser/pasteguard/releases',
   },
   verdict: 'Best for developers who can run a container and want one place to mask data before cloud AI calls; limited by a default scan that skips system and assistant text, pass-through endpoints, an experimental browser extension and no published accuracy figure; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, piiRedaction: true, secretDetection: true, proxyMode: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-21',
   lastUpstreamUpdateSource: 'https://github.com/sgasser/pasteguard/commits/main',

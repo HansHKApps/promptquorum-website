@@ -39,6 +39,8 @@ export const app: ToolRecord = {
   hqCountry: 'SI', // terms of use: governed by the law of Slovenia; privacy policy names the Slovenian Information Commissioner
   hqCountrySource: 'https://kwant.si/terms',
   pqReview: { date: '2026-12-25', version: '0.12.40', versionSourceUrl: 'https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.40' },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, desktopApp: true, webUi: true, cliTool: true, approvals: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.40',

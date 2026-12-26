@@ -8,7 +8,7 @@
 // Docs: macOS 15 or later; Windows and Linux support is in beta; Microsoft Store listing exists; mobile apps are beta (TestFlight, Google Play beta).
 // Built-in on-device transcription (Soniqo, Apple Speech, whisper.cpp .bin) needs an Apple Silicon Mac; not available on Windows, Linux or Intel Macs.
 // Local summaries via Ollama, LM Studio, Unsloth or Apple Intelligence (experimental). Cloud ("Pro") is $14/month or $140/year per docs.anarlog.so FAQ.
-// No hands-on testing by PromptQuorum. No `compare` block: the meeting-notes sub-category has no comparison segment defined for it.
+// No hands-on testing by PromptQuorum. `compare` set 2026-12-26 for the attributes the review supports.
 
 import type { ToolRecord } from './types'
 
@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'دفتر ملاحظات اجتماعات مفتوح المصدر بالذكاء الاصطناعي (كان يسمى Hyprnote) دون بوت في المكالمة، يسجّل على جهازك ويمكنه النسخ والتلخيص محليًا على Mac بمعالج Apple Silicon',
     ko: '회의에 봇이 참여하지 않는 오픈소스 AI 회의 노트 앱(이전 이름 Hyprnote)으로, 기기에서 녹음하며 Apple Silicon Mac에서는 전사와 요약도 로컬로 처리할 수 있습니다',
   },
+  compare: { localLlm: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'anarlog-review',
   pqReview: {
     date: '2026-10-24',

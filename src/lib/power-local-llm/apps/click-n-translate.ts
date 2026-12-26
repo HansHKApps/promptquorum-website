@@ -51,6 +51,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/jabrailkhalil/clickntranslate/releases/tag/v1.8.3',
   },
   verdict: "Best for people who want a free on-screen translator for games, images and apps and will check the engine setting before translating private text; limited by offline engines that need a separate download of unstated size, self-signed Windows and Mac builds and accuracy, offline and game-compatibility claims PromptQuorum could not check.",
+  compare: { localEngine: true, games: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-01', // GitHub release v1.8.3, read 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/jabrailkhalil/clickntranslate/releases/tag/v1.8.3',

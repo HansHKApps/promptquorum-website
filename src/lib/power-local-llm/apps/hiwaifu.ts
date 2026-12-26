@@ -51,6 +51,7 @@ export const app: ToolRecord = {
     version: '3.11.0',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.hiwaifu.app',
   },
+  compare: { lorebooks: true, groupChats: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-11-16', // Google Play "Updated on" 2026-11-16, read 2026-12-12
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.hiwaifu.app',

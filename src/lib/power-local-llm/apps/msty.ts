@@ -34,6 +34,7 @@ export const app: ToolRecord = {
     ko: '깔끔한 소비자 UX, 멀티 제공자 지원',
   },
   reviewSlug: 'msty-review', // dedicated PromptQuorum review — pinned to #1 in the article index
+  compare: { builtInEngine: true, ollama: true, mcp: true, fileChat: true, desktopApp: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-08', // official changelog, Msty Studio 3.0.2, read 2026-12-12
   lastUpstreamUpdateSource: 'https://msty.ai/changelog',

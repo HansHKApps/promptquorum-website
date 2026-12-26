@@ -32,7 +32,7 @@ export const app: ToolRecord = {
   // No HQ flag: no privacy policy, terms or imprint found on axolotl.ai.
   pqReview: { date: '2026-12-25', version: '0.22.0', versionSourceUrl: 'https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0' },
   // Comparison attributes: docs and README, 2026-12-25; a missing key = not stated, never false.
-  compare: { loraQlora: true, multiGpu: true, exportGguf: true, lowVram: true },
+  compare: { loraQlora: true, multiGpu: true, exportGguf: true, lowVram: true, cliTool: true, pythonLibrary: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/axolotl-ai-cloud/axolotl/commits/main',

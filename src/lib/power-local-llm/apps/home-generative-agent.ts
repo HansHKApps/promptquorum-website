@@ -51,6 +51,7 @@ export const app: ToolRecord = {
     ko: 'Home Assistant용 LangGraph 에이전트: 집과 대화하고, 일상 언어로 자동화를 만들고, 카메라를 분석합니다. Ollama 또는 클라우드 모델 지원',
   },
   mcpSupport: true, // README: extra tools can be added "through an MCP server or an integration that registers a Home Assistant LLM API"
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, },
   reviewSlug: 'home-generative-agent-review',
   pqReview: {
     date: '2026-12-18',

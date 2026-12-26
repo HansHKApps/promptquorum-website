@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/winfunc/opcode',
   mcpSupport: true, // README: MCP server management; not tested
   pqReview: { date: '2026-12-23', version: '0.2.0', versionSourceUrl: 'https://github.com/winfunc/opcode/releases/tag/v0.2.0' },
-  compare: { agentMode: true, mcp: true },
+  compare: { agentMode: true, mcp: true, desktopApp: true },
   tagline: {
     en: 'Free, open-source (AGPL-3.0) desktop GUI for the Claude Code CLI on macOS and Linux with session browsing, custom agents, usage tracking and MCP management; no model of its own, Claude Code calls Anthropic\'s cloud',
     de: 'Kostenlose Open-Source-Desktop-GUI (AGPL-3.0) für die Claude-Code-CLI unter macOS und Linux mit Sitzungsübersicht, eigenen Agenten, Nutzungsverfolgung und MCP-Verwaltung; kein eigenes Modell, Claude Code ruft die Cloud von Anthropic auf',

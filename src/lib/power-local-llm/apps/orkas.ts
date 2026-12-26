@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   reviewSlug: 'orkas-review',
   pqReview: { version: '3.5.1', date: '2026-12-25', versionSourceUrl: 'https://github.com/Orkas-AI/Orkas/releases' },
   // Comparison attributes from the README (local endpoints incl. Ollama; file changes and command execution; per-agent memory), 2026-12-25.
-  compare: { localLlm: true, ollama: true, codeExecution: true, memory: true },
+  compare: { localLlm: true, ollama: true, codeExecution: true, memory: true, desktopApp: true },
   verdict: 'Best for people who want several agents, including coding agents they already use, organized around projects; the installer needs a sign-in, so account-free local use means running from source.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

@@ -33,6 +33,8 @@ export const app: ToolRecord = {
   installEvidence: 'developers.chatwoot.com Docker guide: install Docker, download .env and docker-compose.production.yaml, set passwords, run `docker compose run --rm rails bundle exec rails db:chatwoot_prepare`, then `docker compose up -d` behind a reverse proxy; Ubuntu Linux VM script and cloud one-click options also documented; checked 2026-12-23',
   hqCountry: 'US',
   hqCountrySource: 'https://www.chatwoot.com/terms-of-service/',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dockerDeploy: true, chatWidget: true, sharedInbox: true },
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/chatwoot/chatwoot',
   pqReview: { date: '2026-12-23', version: '4.21.0', versionSourceUrl: 'https://github.com/chatwoot/chatwoot/releases/tag/v4.21.0' },

@@ -33,6 +33,7 @@ export const app: ToolRecord = {
     ar: 'TTS عالية الجودة وطبيعية الصوت',
     ko: '스타일 제어를 갖춘 고품질 자연스러운 TTS',
   },
+  compare: { cpuUsable: true, apiServer: false, },
   reviewSlug: 'styletts-2-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2024-08-10', // GitHub API (latest release or push, whichever is newer), read 2026-12-13

@@ -55,7 +55,7 @@ export const app: ToolRecord = {
     ar: 'مساعد بريد إلكتروني بالذكاء الاصطناعي لـ Gmail وOutlook يرتّب صندوق الوارد ويجهّز مسودات الردود بنبرتك؛ خدمة مستضافة مع تطبيق بريد اختياري وشيفرة يمكن استضافتها ذاتيًا.',
     ko: 'Gmail과 Outlook용 AI 이메일 어시스턴트로, 받은편지함을 분류하고 사용자의 말투로 답장 초안을 미리 작성합니다. 호스팅 서비스이며 선택형 이메일 앱과 직접 호스팅할 수 있는 소스 코드를 제공합니다.',
   },
-  compare: { localLlm: true, toolUse: true }, // verified against the README and docs/hosting/llm-setup on 2026-12-23; missing key = not stated, never false
+  compare: { localLlm: true, toolUse: true, emailTools: true, ollama: true }, // verified against the README and docs/hosting/llm-setup on 2026-12-23; missing key = not stated, never false
   reviewSlug: 'inbox-zero-review',
   pqReview: {
     date: '2026-12-23',

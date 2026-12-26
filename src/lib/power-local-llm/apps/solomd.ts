@@ -58,7 +58,7 @@ export const app: ToolRecord = {
   mcpSupport: true, // README: bundled solomd-mcp server for Claude Desktop, Cursor, Windsurf and Claude Code
   // Comparison attributes (notes segment), verified 2026-11-17 against the README: localLlm (auto-detects Ollama, LM Studio, Jan, vLLM, llama.cpp), chatNotes (Agent Panel,
   // "chat-with-vault"), semanticSearch (on-device semantic search over the vault) and citations ([[wikilink]] citations in the Agent Panel) are stated by the maker.
-  compare: { noteApp: 'SoloMD', localLlm: true, chatNotes: true, semanticSearch: true, citations: true },
+  compare: { noteApp: 'SoloMD', localLlm: true, chatNotes: true, semanticSearch: true, citations: true, ollama: true },
   reviewSlug: 'solomd-review',
   pqReview: {
     date: '2026-11-17',

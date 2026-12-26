@@ -46,6 +46,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://pypi.org/project/napari-chat-assistant/',
   },
   verdict: 'Best for napari users who want a local model to draft and run analysis steps they will check themselves; limited by its alpha status, a large default model, result verification that covers only small arrays, and accuracy and speed PromptQuorum did not test.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, desktopApp: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-02', // 3.0.0 upload on PyPI and release commit
   lastUpstreamUpdateSource: 'https://pypi.org/project/napari-chat-assistant/',

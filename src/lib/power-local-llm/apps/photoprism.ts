@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'مكتبة صور وفيديو مفتوحة المصدر ومستضافة ذاتيًا على خادمك، مع ذكاء اصطناعي مدمج يصنّف الصور ويتعرف على الوجوه محليًا، وتُثبَّت عبر Docker',
     ko: '내 서버에서 운영하는 셀프 호스팅 오픈소스 사진·동영상 라이브러리로, 내장 AI가 이미지에 라벨을 붙이고 얼굴을 로컬에서 인식하며 Docker로 설치합니다',
   },
+  compare: { localLlm: true, privateDocs: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'photoprism-review',
   pqReview: {
     date: '2026-10-24',

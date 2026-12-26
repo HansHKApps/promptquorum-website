@@ -49,6 +49,7 @@ export const app: ToolRecord = {
     ar: 'بوابة محلية مجانية ومفتوحة المصدر تتيح لـ Codex وClaude Code وغيرهما من أدوات البرمجة بالذكاء الاصطناعي استخدام نماذج أكثر من 40 مزوّدًا أو خادم محلي مثل Ollama، مع لوحة ويب؛ ولا تشغّل أي نموذج بنفسها.',
     ko: 'Codex, Claude Code 등 AI 코딩 도구가 40개 이상의 제공업체나 Ollama 같은 로컬 서버의 모델을 쓰게 해 주는 무료 오픈소스 로컬 게이트웨이로, 웹 대시보드를 제공하며 모델 자체는 실행하지 않습니다.',
   },
+  compare: { openaiApi: true, localModels: true, fallback: true, },
   reviewSlug: 'opencodex-review',
   pqReview: {
     date: '2026-12-25',

@@ -49,6 +49,8 @@ export const app: ToolRecord = {
   },
   // No `compare` block: compare-schema.ts has no segment for the music-audio category.
   verdict: 'Best for people who want to edit sung vocals note by note on their own computer and are ready to add a voicebank and engine files; limited by setup effort, per-voicebank terms and, on macOS, a Terminal step before first launch.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, midi: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/openutau/OpenUtau/releases',

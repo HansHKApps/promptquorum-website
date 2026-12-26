@@ -59,7 +59,7 @@ export const app: ToolRecord = {
     ar: 'إضافة Chrome مجانية ومفتوحة المصدر مع واجهة سطر أوامر، تتيح لوكيل البرمجة الذي تستخدمه بالفعل (Claude Code وCodex وCursor وOpenCode وغيرها) التحكم في متصفح Chrome الذي سجّلت الدخول إليه عبر اتصال محلي دون منفذ شبكة مفتوح؛ مع موافقات لكل موقع وسجل تدقيق محلي.',
     ko: '이미 쓰고 있는 코딩 에이전트(Claude Code, Codex, Cursor, OpenCode 등)가 열린 네트워크 포트 없이 로컬 연결로 로그인된 Chrome을 제어하게 해 주는 무료 오픈소스 Chrome 확장 프로그램과 CLI로, 사이트별 승인과 로컬 감사 로그를 제공합니다.',
   },
-  compare: { webBrowsing: true }, // verified against the README and buildverse.fun/tabpilot on 2026-12-23; missing key = not stated, never false
+  compare: { webBrowsing: true, cliTool: true }, // verified against the README and buildverse.fun/tabpilot on 2026-12-23; missing key = not stated, never false
   reviewSlug: 'tabpilot-review',
   pqReview: {
     date: '2026-12-23',

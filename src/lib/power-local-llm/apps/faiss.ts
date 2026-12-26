@@ -45,6 +45,7 @@ export const app: ToolRecord = {
     zh: '用于稠密向量相似度搜索和聚类的开源库',
     ko: '밀집 벡터의 유사도 검색과 클러스터링을 위한 오픈소스 라이브러리',
   },
+  compare: { apiServer: false, },
   reviewSlug: 'faiss-review',
   verdict: 'Suits developers who want vector search as a building block and keep documents and metadata themselves; not a vector database.',
 }

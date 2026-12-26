@@ -35,6 +35,7 @@ export const app: ToolRecord = {
     ar: 'نماذج لغوية محلية لـiOS وmacOS مع مستعرض نماذج',
     ko: '모델 탐색기가 있는 iOS 및 macOS용 로컬 LLM',
   },
+  compare: { offline: true, importModels: true, modelDownloads: true, visionInput: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'llm-farm-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: { date: '2026-12-13', version: '1.4.3', versionSourceUrl: 'https://github.com/guinmoon/LLMFarm/releases/tag/1.4.3' },
   lastVerifiedDate: null, // TODO: not derivable from source article

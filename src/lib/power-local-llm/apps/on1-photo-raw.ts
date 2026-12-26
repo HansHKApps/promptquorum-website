@@ -56,6 +56,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.on1.com/blog/on1-photo-raw-2027-1-free-update/',
   },
   verdict: 'Best for photographers who edit RAW files on a Mac or Windows PC and want AI noise reduction, resizing and masking inside one editor that, per the maker, runs its AI engines on the computer; limited by closed source, internet needed for installation and activation per the maker, cloud-only Restore AI and optional cloud rendering in the MAX edition, and result quality and speed that PromptQuorum could not check.',
+  compare: { upscaling: true, denoise: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-17', // ON1 Photo RAW 2027.1 free update blog post, read 2026-12-24
   lastUpstreamUpdateSource: 'https://www.on1.com/blog/on1-photo-raw-2027-1-free-update/',

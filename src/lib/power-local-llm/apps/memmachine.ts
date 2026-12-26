@@ -27,6 +27,8 @@ export const app: ToolRecord = {
   installEffort: 'terminal-setup',
   installOn: ['mac', 'win', 'linux'],
   installEvidence: 'Checked 2026-12-25: docs Quickstart: Docker and Docker Compose with ./memmachine-compose.sh; language and embedding model access required.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, vectorSearch: true, managedCloud: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/MemMachine/MemMachine/commits/main',
   pqReview: {"date": "2026-12-25", "version": "0.4.0", "versionSourceUrl": "https://github.com/MemMachine/MemMachine/releases/tag/v0.4.0"},

@@ -61,6 +61,7 @@ export const app: ToolRecord = {
     version: '3.3.10',
     versionSourceUrl: 'https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10',
   },
+  compare: { videoGeneration: false, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-22', // last commit on main 2026-12-22T15:59Z (GitHub API, 2026-12-23; pushed_at 2026-12-23T00:00Z); latest release v3.3.10 and npm 3.3.10 published 2026-12-14
   lastUpstreamUpdateSource: 'https://github.com/HaD0Yun/CozyClay (last commit on main 2026-12-22; latest release v3.3.10, 2026-12-14)',

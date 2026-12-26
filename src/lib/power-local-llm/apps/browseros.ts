@@ -58,6 +58,6 @@ export const app: ToolRecord = {
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { fullBrowser: true, pageChat: true, ollama: true, customEndpoint: true, agentMode: true, mcp: true },
   lastVerifiedDate: '2026-12-13',
-  lastUpstreamUpdate: '2026-10-05', // GitHub release v0.51.0 of the original BrowserOS
-  lastUpstreamUpdateSource: 'https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0',
+  lastUpstreamUpdate: '2026-12-25', // GitHub release browserclaw/v0.54.0.7 (BrowserOS neo v0.54.0), 2026-12-25, read 2026-12-26; tile version below is the original v0.51.0 (2026-10-05)
+  lastUpstreamUpdateSource: 'https://github.com/browseros-ai/BrowserOS/releases/tag/browserclaw%2Fv0.54.0.7',
 }

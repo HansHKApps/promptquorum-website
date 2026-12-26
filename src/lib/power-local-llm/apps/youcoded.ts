@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق مساعد ذكاء اصطناعي مجاني ومفتوح المصدر لسطح المكتب وAndroid، يعمل بخطتك الخاصة في Claude أو ChatGPT أو بمزوّدين آخرين أو بنموذج محلي',
     ko: '본인의 Claude 또는 ChatGPT 요금제, 다른 제공업체, 로컬 모델로 쓸 수 있는 데스크톱·Android용 무료 오픈소스 AI 어시스턴트 앱',
   },
+  compare: { localLlm: true, toolUse: true, },
   reviewSlug: 'youcoded-review',
   pqReview: { date: '2026-12-25', version: '1.3.6', versionSourceUrl: 'https://github.com/itsdestin/youcoded/releases/tag/v1.3.6' },
   // No compare block: YouCoded is not named in a segment of compare-schema.ts.

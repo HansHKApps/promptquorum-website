@@ -47,6 +47,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '3.9.0', versionSourceUrl: 'https://github.com/Gentleman-Programming/engram/releases/tag/v3.9.0' },
   // No compare segment exists for agent-memory, so no compare block.
   verdict: 'Best for developers who switch between coding agents and want one local store of decisions; limited by the connected agent possibly sending memories to its model provider and by Windows binaries that are not signed yet; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, memoryViewer: true, teamSharing: true, cliTool: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/Gentleman-Programming/engram/commits/main',

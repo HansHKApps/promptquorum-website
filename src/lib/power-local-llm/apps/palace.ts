@@ -44,6 +44,8 @@ export const app: ToolRecord = {
   reviewSlug: 'palace-review',
   pqReview: { date: '2026-12-25', version: 'v0.20.20', versionSourceUrl: 'https://github.com/AncientiCe/palace-rs/releases/tag/v0.20.20' },
   // No compare block: agent-memory and mcp-servers-skills have no segment in compare-schema.ts.
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, vectorSearch: true, teamSharing: true, cliTool: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/AncientiCe/palace-rs/releases/tag/v0.20.20',

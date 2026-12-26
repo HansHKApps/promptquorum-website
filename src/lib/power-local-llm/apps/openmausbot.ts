@@ -47,6 +47,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق دردشة مفتوح المصدر لسطح المكتب يشغّل فريقًا من روبوتات الذكاء الاصطناعي على وكلاء Claude أو Codex أو Grok الموجودين لديك، مع خيار النماذج المحلية',
     ko: '이미 가지고 있는 Claude, Codex, Grok 에이전트 위에서 AI 봇 팀을 운영하는 오픈소스 데스크톱 채팅 앱으로, 로컬 모델 옵션도 제공합니다',
   },
+  compare: { localLlm: true, voice: true, ollama: true, desktopApp: true, approvals: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'openmausbot-review',
   pqReview: {
     date: '2026-11-14',

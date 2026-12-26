@@ -41,7 +41,7 @@ export const app: ToolRecord = {
     ar: 'لوحة سكرم مفتوحة المصدر ومستضافة ذاتيًا يتولى فيها وكلاء الذكاء الاصطناعي المهام مع البشر، مع MCP ونقطة نموذج مخصصة؛ استخدم v0.24.0',
     ko: 'AI 에이전트가 사람과 함께 작업을 맡는 자체 호스팅 오픈소스 스크럼 보드. MCP와 사용자 지정 모델 주소 지원, v0.24.0 이상 권장',
   },
-  compare: { localLlm: true, codeExecution: true }, // custom base URL (docs name a local LLM); agents run in containers; missing key = not stated
+  compare: { localLlm: true, codeExecution: true, mcp: true, webUi: true }, // custom base URL (docs name a local LLM); agents run in containers; missing key = not stated
   mcpSupport: true,
   reviewSlug: 'paca-review',
   pqReview: { date: '2026-12-25', version: '0.24.0', versionSourceUrl: 'https://github.com/Paca-AI/paca/releases/tag/v0.24.0' },

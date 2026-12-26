@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.izotope.com/en/products/release-notes/neoverb-release-notes',
   },
   verdict: 'Best for producers who want help setting up a reverb inside their own DAW at a single-plug-in price; limited by closed source, a Sonoma cut-off in 1.5.0, an unstated trial length and sound quality PromptQuorum did not test.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dawPlugin: true, audioAnalysis: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-19',
   lastUpstreamUpdateSource: 'https://www.izotope.com/en/products/release-notes/neoverb-release-notes',

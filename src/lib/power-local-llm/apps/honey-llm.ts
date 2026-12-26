@@ -56,7 +56,7 @@ export const app: ToolRecord = {
   // "supporting page or section references". importModels, voice and visionInput stay unset: none is described.
   compare: { offline: true, modelDownloads: true, localLlm: true, multiFormat: true, citations: true },
   lastVerifiedDate: '2026-12-15',
-  lastUpstreamUpdate: '2026-10-01', // Google Play updated-on, re-read 2026-12-15 (still 1 Oct 2026, v3.5.0, 75 days: not stale)
+  lastUpstreamUpdate: '2026-12-17', // Google Play updated-on, re-read 2026-12-26 (17 Dec 2026, v3.6.0)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ronbee.honeyllm',
   reviewSlug: 'honey-llm-review',
   pqReview: {

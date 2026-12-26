@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'GitHub Releases v3.1.9 (2026-07-18) lists MioSub-win-x64-setup.exe, MioSub-mac-arm64.dmg, MioSub-mac-x64.dmg and MioSub-linux-x86_64.AppImage / -arm64.AppImage; the README quick start sends users to Releases. Checked 2026-12-22.',
-  compare: { cpuUsable: true, speakerLabels: true },
+  compare: { cpuUsable: true, speakerLabels: true, subtitles: true },
   lastUpstreamUpdate: '2026-07-18',
   lastUpstreamUpdateSource: 'https://github.com/corvo007/MioSub/releases/tag/v3.1.9',
   pqReview: { date: '2026-12-22', version: '3.1.9', versionSourceUrl: 'https://github.com/corvo007/MioSub/releases/tag/v3.1.9' },

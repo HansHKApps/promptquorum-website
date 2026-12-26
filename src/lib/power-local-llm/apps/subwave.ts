@@ -42,6 +42,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac'],
   installEvidence: 'getsubwave.com/download checked 2026-12-23: desktop app v0.17.1 (macOS .dmg, Windows .exe/.zip, Linux .deb/.rpm/.AppImage/.tar.gz); "The app can install a whole station on this computer. On a Mac it brings everything it needs; on Linux it uses the computer\'s Docker". README: `curl -fsSL https://cli.getsubwave.com | sh` plus `subwave setup`, or docker compose, for a single Linux host; iOS and Android listener apps in the stores.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, mobileApp: true },
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/perminder-klair/subwave/releases/tag/v1.39.0',
   pqReview: { date: '2026-12-23', version: '1.39.0', versionSourceUrl: 'https://github.com/perminder-klair/subwave/releases/tag/v1.39.0' },

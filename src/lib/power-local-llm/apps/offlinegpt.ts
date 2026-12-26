@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'offlinegpt-review',
   pqReview: { date: '2026-12-25', version: '1.3.1', versionSourceUrl: 'https://apps.apple.com/us/app/offlinegpt-offline-private/id6755918504' },
   verdict: 'Best for iPhone owners who want to try a free offline chat app and will check what the Premium subscription adds before paying; limited by unnamed models, an unclear Premium scope, a 2024-dated privacy page, other apps sharing the name and speed, offline and privacy claims PromptQuorum could not check.',
+  compare: { offline: true, modelDownloads: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-15', // App Store version history: 1.3.1
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/offlinegpt-offline-private/id6755918504',

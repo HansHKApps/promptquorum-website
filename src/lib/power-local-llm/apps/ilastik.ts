@@ -48,6 +48,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.4.2', versionSourceUrl: 'https://www.ilastik.org/download.html' },
   // No compare segment exists for science-research or data-labeling in compare-schema.ts.
   verdict: 'Best for researchers who want example-based image segmentation on their own computer; limited by memory needs for large 3D data, GPU builds that only help neural-network workflows and no privacy policy found on its site.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, noCode: true, gpuAccel: true, trainOwn: true, pretrained: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22', // latest substantive commit on main (GitHub API 2026-12-25); latest release 1.5.0b3 2026-12-04
   lastUpstreamUpdateSource: 'https://github.com/ilastik/ilastik/commits/main',

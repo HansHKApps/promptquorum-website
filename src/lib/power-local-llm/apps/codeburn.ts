@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'codeburn-review',
   pqReview: { date: '2026-12-25', version: '0.9.29', versionSourceUrl: 'https://github.com/getagentseal/codeburn/releases' },
   // observability segment: localLlm = local models are tracked as savings (docs/configuration.md model-savings).
-  compare: { localLlm: true },
+  compare: { localLlm: true, mcp: true, desktopApp: true, webUi: true, cliTool: true },
   mcpSupport: true, // README: local MCP server over stdio
   verdict: 'Best for developers who want a free local view of AI coding spend across several tools; limited by cost figures that are estimates at API list prices and by app telemetry that is on by default.',
   lastVerifiedDate: '2026-12-25',

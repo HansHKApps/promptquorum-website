@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   installEffort: 'terminal-setup',
   installEvidence: 'README "Get started in 5 minutes" (read 2026-12-23): git clone https://github.com/K-Dense-AI/k-dense-byok.git, cd k-dense-byok, optional cp .env.example .env, ./start.sh (start.cmd on Windows); first start installs dependencies, then the browser opens at http://localhost:3000. Needs Node.js 22+ (and Git for Windows on Windows). No installer; the latest GitHub release v0.15.0 lists no assets.',
   mcpSupport: true, // README: connect research tools through MCP
-  compare: { localLlm: true, webSearch: true, privateDocs: true }, // README + docs/local-models-ollama.md read 2026-12-23
+  compare: { localLlm: true, webSearch: true, privateDocs: true, ollama: true }, // README + docs/local-models-ollama.md read 2026-12-23
   lastUpstreamUpdate: '2026-10-16',
   lastUpstreamUpdateSource: 'https://github.com/K-Dense-AI/k-dense-byok/commits/main',
   pqReview: { date: '2026-12-23', version: '0.15.0', versionSourceUrl: 'https://github.com/K-Dense-AI/k-dense-byok/releases/tag/v0.15.0' },

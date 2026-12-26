@@ -48,6 +48,8 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://totalmemory.dev/privacy',
   pqReview: { date: '2026-12-25', version: '15.1.0', versionSourceUrl: 'https://github.com/vbcherepanov/total-agent-memory/releases/latest' },
   verdict: 'For developers who want coding agents to remember decisions locally over MCP; capture hooks write prompts and tool output to disk and redaction is not a guarantee.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, captureHooks: true, vectorSearch: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/vbcherepanov/total-agent-memory/releases',

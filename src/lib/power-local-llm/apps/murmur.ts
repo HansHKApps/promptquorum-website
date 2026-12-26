@@ -53,6 +53,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://apps.apple.com/us/app/id6776807467',
   },
   verdict: 'Best for creators who want fast, instrumental background tracks for clips from an iPhone and can try the free tier first; limited by closed source, a single independent developer, an iOS 26 minimum, a large first model download and music-quality and licensing claims PromptQuorum could not check.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mobileApp: true, musicGeneration: true },
   lastVerifiedDate: '2026-12-19',
   lastUpstreamUpdate: '2026-12-01', // App Store currentVersionReleaseDate 2026-12-01 (v2.2.11), read 2026-12-19
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6776807467',

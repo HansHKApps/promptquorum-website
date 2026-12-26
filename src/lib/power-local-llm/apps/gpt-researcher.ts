@@ -24,6 +24,7 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://gptr.dev', github: 'https://github.com/assafelovic/gpt-researcher' },
   installEffort: 'terminal-setup',
   installEvidence: 'README: git clone + pip, or docker compose; no desktop installer. checked 2026-12-18',
+  compare: { localLlm: true, ollama: true, webSearch: true, privateDocs: true, citations: true },
   lastUpstreamUpdate: '2026-12-16',
   lastUpstreamUpdateSource: 'https://github.com/assafelovic/gpt-researcher/releases',
   pqReview: { date: '2026-12-18', version: 'v3.8.1', versionSourceUrl: 'https://github.com/assafelovic/gpt-researcher/releases' },

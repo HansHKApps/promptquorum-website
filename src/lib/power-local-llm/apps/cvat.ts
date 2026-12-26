@@ -52,6 +52,8 @@ export const app: ToolRecord = {
   },
   hqCountry: 'US',
   hqCountrySource: 'https://www.cvat.ai/privacy',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dockerDeploy: true, labelImages: true, labelVideo: true, labelAudio: true, autoLabel: true, multiUser: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // last commit on develop (GitHub API, 2026-12-25); latest release 2.87.0 on 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/cvat-ai/cvat/commits/develop',

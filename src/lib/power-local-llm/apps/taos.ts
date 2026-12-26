@@ -40,11 +40,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'taos-review',
   pqReview: { date: '2026-12-25', version: '1.0.0-beta.63', versionSourceUrl: 'https://github.com/jaylfc/taOS/releases' },
-  compare: {
-    localLlm: true,
-    ollama: true,
-    memory: true,
-  },
+  compare: { localLlm: true, ollama: true, memory: true, mcp: true, webUi: true, cliTool: true },
   verdict: 'A beta web desktop for running several agents on your own server. Keep it on a trusted network and decide about the install ping.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22',

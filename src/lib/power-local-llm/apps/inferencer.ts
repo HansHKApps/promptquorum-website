@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://apps.apple.com/us/app/inferencer-local-ai-studio/id6749861443?platform=mac',
   },
   verdict: 'Best for Apple silicon Mac owners who want to run local AI models with token-level controls and a private server; limited by headline token features in the paid Professional plan, no stated software license, maker entity or release dates on the site, a Windows early preview, and speed and privacy claims PromptQuorum could not check.',
+  compare: { openaiApi: true, appleSilicon: true, distributed: true, builtInEngine: true, fileChat: true, offline: true, modelDownloads: true },
   lastVerifiedDate: '2026-12-26',
   lastUpstreamUpdate: '2026-12-15', // Mac App Store version history, 2.5.9 dated Dec 15; 2.5.10 listed as 3d ago without calendar date
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/inferencer-local-ai-studio/id6749861443?platform=mac',

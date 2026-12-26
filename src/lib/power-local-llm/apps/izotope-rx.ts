@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.izotope.com/pages/release-notes/rx-standard',
   },
   verdict: 'Best for editors and post-production teams who want machine-learning repair inside their own editor or DAW; limited by expensive Advanced-only modules, closed source and repair quality PromptQuorum did not test.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, dawPlugin: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-21',
   lastUpstreamUpdateSource: 'https://www.izotope.com/pages/release-notes/rx-standard',

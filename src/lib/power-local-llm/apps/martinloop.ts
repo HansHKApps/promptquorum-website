@@ -54,6 +54,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/Keesan12/martin-loop/releases/tag/v1.0.0',
   },
   verdict: 'Best for developers who already use Claude Code, Codex or Gemini CLI and want spend caps, verification and run records around each job; limited for local-model users because the maker does not yet claim that path as a finished coding worker.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-27', // GitHub release v1.0.0 / npm 1.0.0
   lastUpstreamUpdateSource: 'https://github.com/Keesan12/martin-loop/releases',

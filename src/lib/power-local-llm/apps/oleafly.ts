@@ -61,7 +61,7 @@ export const app: ToolRecord = {
     ko: 'LaTeX, Typst, Markdown 논문을 쓰는 오픈소스 데스크톱 편집기로, 개발자에 따르면 무료로 사용할 수 있으며(연결하는 AI 제공업체 요금은 별도) 자체 서버에서의 실시간 공동 작업, Git, Zotero, 선택형 AI 에이전트를 지원합니다',
   },
   mcpSupport: true, // README: local MCP server for outside AI clients, `oleafly mcp` over stdio, and MCP servers can be connected
-  compare: { localLlm: true },
+  compare: { localLlm: true, ollama: true, customEndpoint: true, mcp: true },
   reviewSlug: 'oleafly-review',
   pqReview: {
     date: '2026-12-23',

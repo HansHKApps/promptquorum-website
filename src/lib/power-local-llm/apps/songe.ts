@@ -46,6 +46,7 @@ export const app: ToolRecord = {
   reviewSlug: 'songe-review',
   pqReview: { date: '2026-12-25', version: '0.1.0a17', versionSourceUrl: 'https://pypi.org/project/songe/0.1.0a17/' },
   verdict: 'Best for developers running opencode, pi or another OpenAI-compatible agent on a local model with an Apple silicon or NVIDIA machine who want to experiment with learning from their own corrections; limited by alpha status, hours-long Deep Dreams, a measured table where the check refused five of six full runs, and default recording of conversations.',
+  compare: { loraQlora: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // commit on main 2026-12-25T11:38Z; latest PyPI upload 2026-12-01
   lastUpstreamUpdateSource: 'https://github.com/sous-labs/songe/commits/main',

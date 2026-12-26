@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   reviewSlug: 'intentkit-review', // dedicated PromptQuorum review — added 2026-09-19
   pqReview: { date: '2026-12-15', version: 'v4.0.12', versionSourceUrl: 'https://github.com/crestalnetwork/intentkit/releases/tag/v4.0.12' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
-  compare: { multiAgent: true },
+  compare: { multiAgent: true, mcp: true, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-12-14', // GitHub API: release v4.0.12 and last push both 2026-12-14, read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/crestalnetwork/intentkit',

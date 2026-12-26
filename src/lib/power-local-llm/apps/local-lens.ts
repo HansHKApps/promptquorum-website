@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'local-lens-review',
   pqReview: { date: '2026-12-25', version: '3.2.0', versionSourceUrl: 'https://github.com/ashesbloom/LocalLens/releases' },
-  compare: {}, // vision-ocr segment attributes are not stated by the project
+  compare: {  }, // vision-ocr segment attributes are not stated by the project
   verdict: 'Best for Windows and Apple Silicon users who want free on-device photo sorting by person, place and date; limited by no Linux or Intel Mac build, a macOS app that is not notarised, text about the library going to Claude when the LL Agent connector is used, and accuracy PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-12',

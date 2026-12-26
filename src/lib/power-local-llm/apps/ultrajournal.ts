@@ -52,6 +52,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-26', version: '3.2.0', versionSourceUrl: 'https://github.com/mailes/ultrajournal/releases/tag/v3.2.0-android' },
   mcpSupport: false,
   verdict: 'Best for people who want an account-free journal on Apple devices or Android that, per its maker, keeps entries on the device and adds local AI through two optional model downloads; limited by closed source, mismatched App Store and website versions when read, no published chip or memory minimum, no named company in the policy and privacy and speed claims PromptQuorum could not check.',
+  compare: { localLlm: true, semanticSearch: true },
   lastVerifiedDate: '2026-12-26',
   lastUpstreamUpdate: '2026-12-26',
   lastUpstreamUpdateSource: 'https://github.com/mailes/ultrajournal/releases/tag/v3.2.0-android',

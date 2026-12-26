@@ -59,7 +59,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes (agent-frameworks segment), each stated by the maker on 2026-11-19; a missing key = not stated there, never false.
   // multiAgent: README "orchestrates a team of AI agents", org chart and delegation; mcp: README "or your own MCP server".
-  compare: { multiAgent: true, mcp: true },
+  compare: { multiAgent: true, mcp: true, webUi: true, cliTool: true, approvals: true },
   verdict: 'Best for people who already run several coding or business agents and want one self-hosted dashboard for tasks, budgets and approvals; it ships no model, needs a terminal and Node.js 24.11 or newer, has no desktop installer, its terms describe telemetry for self-hosted installs, and PromptQuorum has not tested it.',
   reviewSlug: 'paperclip-review',
   pqReview: {

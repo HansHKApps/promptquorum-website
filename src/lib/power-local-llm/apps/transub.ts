@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'GitHub release v3.3.8 ships Transub-3.3.8-win.zip (unzip and run transub.exe per docs); Transub-Player releases ship a Windows setup.exe and a macOS arm64 dmg. Checked 2026-12-25 (not downloaded).',
-  compare: { cpuUsable: true },
+  compare: { cpuUsable: true, subtitles: true },
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/dlsandy/Transub/releases/tag/v3.3.8',
   pqReview: { date: '2026-12-25', version: '3.3.8', versionSourceUrl: 'https://github.com/dlsandy/Transub/releases/tag/v3.3.8' },

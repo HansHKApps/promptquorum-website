@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/zeraix/zeraix/releases/tag/v2.3.4',
   },
   verdict: 'Best for Apple Silicon Mac or Windows x64 users with about 16 GB of RAM who want an open-source desktop for local GGUF models with file and agent tools; limited by large model downloads, a README that still names an older release and optional cloud features that need a Google sign-in.',
+  compare: { builtInEngine: true, customEndpoint: true, mcp: true, localLlm: true, codeExecution: true, memory: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-19',
   lastUpstreamUpdateSource: 'https://github.com/zeraix/zeraix/releases/tag/v2.3.4',

@@ -41,6 +41,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق إملاء لأنظمة Mac وWindows وLinux وiPhone وAndroid؛ نماذج سحابية افتراضيًا، ونماذج Whisper وParakeet المجانية على الجهاز ووضع Local Only اختياريان',
     ko: 'Mac·Windows·Linux·iPhone·Android용 받아쓰기 앱. 기본은 클라우드 모델이며 무료 기기 내 Whisper·Parakeet 모델과 Local Only Mode는 선택',
   },
+  compare: { speakerLabels: true, },
   reviewSlug: 'spokenly-review',
   pqReview: { date: '2026-12-25', version: '2.36.17', versionSourceUrl: 'https://spokenly.app/releases/macos' },
   verdict: 'Best for people who want one dictation app on Mac, Windows, Linux, iPhone and Android and will download an on-device model and switch on Local Only Mode; limited by cloud models as the default, closed source, an operator named only in the Terms and accuracy that PromptQuorum did not test.',

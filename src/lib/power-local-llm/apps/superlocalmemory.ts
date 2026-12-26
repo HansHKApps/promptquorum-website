@@ -27,6 +27,8 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://www.superlocalmemory.com', github: 'https://github.com/qualixar/superlocalmemory' },
   installEffort: 'one-command',
   installEvidence: 'Checked 2026-12-25: README "Install": npm install -g superlocalmemory, or pipx / uv tool install; then slm setup.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, captureHooks: true, vectorSearch: true, memoryViewer: true, cliTool: true, mcpServer: true },
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/qualixar/superlocalmemory/releases/tag/v4.2.46',
   pqReview: { date: '2026-12-25', version: '4.2.46', versionSourceUrl: 'https://github.com/qualixar/superlocalmemory/releases/tag/v4.2.46' },
