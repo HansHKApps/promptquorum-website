@@ -13,8 +13,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-en.webp',
     title: 'Mac Mini M6 as Local AI Server: Always-On LLM, Whisper, RAG, Voice Assistant',
     seoTitle: 'Mac Mini M6 / M5 Pro as Local AI Server: 24/7',
-    intro: 'Apple announced the new Mac mini on August 25, 2026: the M6 chip (from $899, max 32GB unified memory) and the M5 Pro chip (from $1,699 with 24GB, up to 64GB; the cheapest 64GB model is $2,699). Both have been available since September 22, 2026. This guide covers hardware configuration, setup strategy, and cost-benefit analysis for running Ollama LLM, Whisper STT, a RAG pipeline, and a voice assistant stack as a quiet, always-on local AI server. Estimated power costs: $26-39/year electricity.',
-    metaDescription: 'Run always-on local AI server on the new Mac mini M6 or M5 Pro. Estimated 25–55W, about $26–39/year electricity (estimates, not measured). Ollama LLM, Whisper STT, RAG, voice assistant. Designed for continuous operation.',
+    intro: 'Apple announced the new Mac mini on August 25, 2026: the M6 chip (from $899, max 32GB unified memory) and the M5 Pro chip (from $1,699 with 24GB, up to 64GB; the cheapest 64GB model is $2,699). Both have been available since September 22, 2026. This guide covers hardware configuration, setup strategy, and cost-benefit analysis for running Ollama LLM, Whisper STT, a RAG pipeline, and a voice assistant stack as a quiet, always-on local AI server. Estimated power costs: $26-39/year electricity (20-30 W average).',
+    metaDescription: 'Run always-on local AI server on the new Mac mini M6 or M5 Pro. Estimated 25–55W, about $26–39/year electricity (20-30 W average; estimates, not measured). Ollama LLM, Whisper STT, RAG, voice assistant. Designed for continuous operation.',
     twitterDescription: 'Mac mini M5 Pro 64GB: a quiet local AI server. Always-on LLM + Whisper + RAG, estimated ~$35/year electricity. Full setup guide.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac mini local AI server',
     targetKeywords: ['Mac mini AI server', 'always-on LLM', 'home AI infrastructure', 'Ollama always-on', 'Mac mini M6 server', 'Mac mini M5 Pro server'],
-    leadAnswerBlock: '**A 64GB Mac mini M5 Pro starts at $2,699 (15-core CPU, 512GB SSD) and costs $3,199 with the 18-core CPU and 1TB (Apple US store, checked November 28, 2026, before tax); the $1,699 M5 Pro base has 24GB. Choose 64GB if you want to keep a 32B-class model loaded next to Whisper, RAG and a voice assistant. If an 8B model is enough, a 32GB Mac mini M6 ($1,499 with 512GB) costs $1,200 less and, by this guide\'s own size figures, should fit the same four services (an estimate, not tested). Power is estimated at 25-55W under LLM load and $26-39 a year. PromptQuorum has not measured this hardware.**',
+    leadAnswerBlock: '**A 64GB Mac mini M5 Pro starts at $2,699 (15-core CPU, 512GB SSD) and costs $3,199 with the 18-core CPU and 1TB (Apple US store, checked November 28, 2026, before tax); the $1,699 M5 Pro base has 24GB. Choose 64GB if you want to keep a 32B-class model loaded next to Whisper, RAG and a voice assistant. If an 8B model is enough, a 32GB Mac mini M6 ($1,499 with 512GB) costs $1,200 less and, by this guide\'s own size figures, should fit the same four services (an estimate, not tested). Power is estimated at 25-55W under LLM load and $26-39 a year (20-30 W average). PromptQuorum has not measured this hardware.**',
     nextStep: {
       text: 'Ready to set up Ollama on your Mac Mini M6 or M5 Pro? Here\'s the full installation guide.',
       label: 'Ollama on Mac — Setup Guide 2026 →',
@@ -35,12 +35,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Why is the new Mac mini a good local AI server?',
-        answer: 'It is small, quiet at idle (Apple lists 5 dBA) and draws an estimated 25-55W under LLM load, about $26-39 a year in electricity. A 64GB M5 Pro (from $2,699) has room for a 32B-class model plus Whisper, RAG and a voice assistant. With an 8B model, a 32GB M6 ($1,499 with 512GB) should be enough for the same services (estimate). Available since September 22, 2026.',
+        answer: 'It is small, quiet at idle (Apple lists 5 dBA) and draws an estimated 25-55W under LLM load, about $26-39 a year in electricity (20-30 W average). A 64GB M5 Pro (from $2,699) has room for a 32B-class model plus Whisper, RAG and a voice assistant. With an 8B model, a 32GB M6 ($1,499 with 512GB) should be enough for the same services (estimate). Available since September 22, 2026.',
         bullets: [
           'M5 Pro 64GB: from $2,699 (15-core, 512GB); $3,199 with 18-core and 1TB',
           'M6: from $899 (16GB); 32GB with 512GB is $1,499',
-          'Power: 25-55W expected (vs 300W+ GPU desktop)',
-          'Annual electricity: estimated $26-39 (vs $263-394 GPU)',
+          'Power: 25-55W expected (vs an assumed 200-300W GPU desktop)',
+          'Annual electricity: estimated $26-39 (20-30 W average; vs $263-394 GPU)',
           'Noise: Apple lists 5 dBA at idle; it publishes no figure under load',
           'REST API accessible from all LAN devices',
           'Cost-benefit analysis: see TCO section below',
@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Why the New Mac Mini (M6/M5 Pro) Is an Excellent AI Server',
         content: [
           'Apple announced the new Mac mini on August 25, 2026, with two chip options: the M6 (from $899, max 32GB unified memory) and the M5 Pro (from $1,699 with 24GB, up to 64GB). Both have been available since September 22, 2026. As a quiet, always-on local AI server, the 64GB M5 Pro (from $2,699) is the option if you want a 32B-class model loaded alongside Whisper, RAG, and a voice assistant. Estimated power draw under LLM load is 25-55W, against an assumed 200-300W for a desktop with an RTX 4070.',
-          'Estimated annual electricity cost: $26-39 for the Mac mini in mixed to light 8B use, against $263-394 for a desktop GPU system running at full load around the clock. These are different duty cycles, so do not read the gap as a like-for-like saving; the cost section compares both under the same assumption. This guide uses no independent benchmark data; power and performance figures are estimates based on Apple\'s published specs and prior Apple Silicon Mac mini generations, not PromptQuorum-measured results.',
+          'Estimated annual electricity cost: $26-39 (20-30 W average) for the Mac mini in mixed to light 8B use, against $263-394 for a desktop GPU system running at full load around the clock. These are different duty cycles, so do not read the gap as a like-for-like saving; the cost section compares both under the same assumption. This guide uses no independent benchmark data; power and performance figures are estimates based on Apple\'s published specs and prior Apple Silicon Mac mini generations, not PromptQuorum-measured results. Running at the full 25-55 W LLM load around the clock would cost about $33-72 a year.',
         ],
         tableFormat: true,
         columns: ['Property', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -78,7 +78,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Property': 'Hardware cost', 'Mac Mini M5 Pro': '64GB from $2,699', 'Desktop + RTX 4070': '$1,200+', 'Raspberry Pi 5': '$80' },
           { 'Property': 'Power (idle)', 'Mac Mini M5 Pro': '8W (est.)', 'Desktop + RTX 4070': '50W', 'Raspberry Pi 5': '5W' },
           { 'Property': 'Power (LLM load)', 'Mac Mini M5 Pro': '25-55W (est.)', 'Desktop + RTX 4070': '200-300W (assumed)', 'Raspberry Pi 5': 'N/A (too small)' },
-          { 'Property': 'Annual electricity', 'Mac Mini M5 Pro': '$26-39 (est., typical use)', 'Desktop + RTX 4070': '$263-394 (24/7 full load)', 'Raspberry Pi 5': '~$7' },
+          { 'Property': 'Annual electricity', 'Mac Mini M5 Pro': '$26-39 (est., 20-30 W avg.)', 'Desktop + RTX 4070': '$263-394 (24/7 full load)', 'Raspberry Pi 5': '~$7' },
           { 'Property': 'Noise level', 'Mac Mini M5 Pro': '5 dBA at idle (Apple)', 'Desktop + RTX 4070': 'Depends on the build', 'Raspberry Pi 5': 'Silent' },
           { 'Property': 'Max model size', 'Mac Mini M5 Pro': '32B; 70B Q4 only tightly', 'Desktop + RTX 4070': 'About 14B Q4 (12GB VRAM)', 'Raspberry Pi 5': '1-3B only' },
           { 'Property': 'Always-on reliability', 'Mac Mini M5 Pro': 'Not tested', 'Desktop + RTX 4070': 'Not tested', 'Raspberry Pi 5': 'Not tested' },
@@ -125,10 +125,10 @@ curl http://localhost:11434/api/version`,
         title: 'Step 2: Configure for Network Access',
         content: 'By default Ollama listens only on localhost. These settings open it to your LAN and configure multi-model caching.',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd ignores ~/.zshrc, so set the variables with launchctl (re-run after a reboot)
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -210,8 +210,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # Option 2: Cloudflare Tunnel (Web Access)
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.yourdomain.com
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.yourdomain.com
+# Before sharing the URL, add a Cloudflare Access policy: without it anyone can use your Ollama
+cloudflared tunnel run ai-server
 # Accessible at https://ai.yourdomain.com from anywhere`,
         codeLanguage: 'bash',
         note: 'Security: Never expose Ollama directly to the public internet without authentication. Ollama has no built-in auth. Use Tailscale, Cloudflare Tunnel with Access policies, or WireGuard VPN.',
@@ -226,7 +238,7 @@ cloudflared tunnel route dns ai-server ai.yourdomain.com
         title: 'Use Case 1: Family Home AI Server',
         content: [
           'Mac Mini sits in a closet running 24/7. Every device on the home network — phones, tablets, laptops — sends API requests to the same Ollama instance. Family of 4 with iPhones, iPads, and MacBooks all use it simultaneously.',
-          'iPhones use Shortcuts → POST to macmini.local:11434. MacBook users use Continue.dev or Raycast extensions. Set OLLAMA_NUM_PARALLEL=2 so two family members can chat simultaneously on Llama 3.1 8B.',
+          'iPhones use Shortcuts → POST to macmini.local:11434. MacBook users use Cline in VS Code or Raycast extensions. Set OLLAMA_NUM_PARALLEL=2 so two family members can chat simultaneously on Llama 3.1 8B.',
           'Four ChatGPT Plus subscriptions cost about $80/month ($960/year). A shared local server can take over some of those tasks, but local 8B models are not equivalent to ChatGPT.',
         ],
       },
@@ -234,13 +246,18 @@ cloudflared tunnel route dns ai-server ai.yourdomain.com
         id: 'usecases-rag',
         title: 'Use Case 2: Private RAG Document Q&A Server',
         content: 'Stack: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. All running on Mac Mini, accessible via LAN. Use cases: family documents, legal contracts, technical manuals, recipe library, medical records, research papers. Inference and search run on the Mac mini on your own network; individual tools can still check for updates.',
-        codeBlock: `# Install ChromaDB via Docker
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Index documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -258,8 +275,8 @@ vectordb = Chroma.from_documents(
         title: 'Use Case 3: Always-On Voice Assistant',
         content: [
           'Stack on Mac Mini: whisper.cpp for STT (Metal accelerated), Ollama Llama 3.1 8B for reasoning, Piper TTS for voice output, Wyoming protocol for Home Assistant integration.',
-          'Wake-word triggered via client devices (Apple HomePod via Home Assistant, or Raspberry Pi microphone arrays in each room). End-to-end latency has not been measured on this hardware; it depends on the models and settings you choose.',
-          'Estimated annual electricity: about $26-39. Voice processing runs on your own Mac (individual tools can still make network calls, such as update checks). Do not expect the electricity difference to a cloud assistant to pay for the hardware.',
+          'Wake-word triggered via client devices (Home Assistant Voice Preview Edition, or Raspberry Pi microphone arrays in each room). End-to-end latency has not been measured on this hardware; it depends on the models and settings you choose.',
+          'Estimated annual electricity: about $26-39 (20-30 W average). Voice processing runs on your own Mac (individual tools can still make network calls, such as update checks). Do not expect the electricity difference to a cloud assistant to pay for the hardware.',
         ],
         items: [
           'See detailed setup: [Build a Local Voice Assistant](/power-local-llm/build-local-voice-assistant)',
@@ -268,22 +285,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: 'Use Case 4: Private Coding Agent (IDE Integration)',
-        content: 'Configure Continue.dev to use the Mac Mini\'s API. DeepSeek Coder V2 at 16B runs through Ollama on the Mac mini, so model inference happens on your own hardware (extensions and editors can still send telemetry or check for updates; review their settings).',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'Configure the Cline extension for VS Code to use the Mac Mini\'s API. Continue.dev is no longer developed. The Cline team joined Replit on 16 December 2026 ([announcement](https://www.replit.com/news/replit-acquires-cline)); the open-source extension still works with a local Ollama. DeepSeek Coder V2 at 16B runs through Ollama on the Mac mini, so model inference happens on your own hardware (extensions and editors can still send telemetry or check for updates; review their settings).',
+        codeBlock: `# VS Code on your laptop: Cline extension > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           'No per-user model fee (GitHub Copilot Pro is listed at about $10/month per user); hardware and electricity still cost money',
           'Inference runs on your own hardware, not a cloud model service',
           'Can work without internet once models and extensions are installed and set up for offline use',
-          'Works with Continue.dev through the local API',
+          'Works with Cline through the local API',
         ],
       },
       monitoring: {
@@ -306,7 +318,7 @@ vectordb = Chroma.from_documents(
           'Ventilation: open space recommended — not an enclosed cabinet',
           'SSD endurance: check the endurance rating of your specific configuration; wear depends on your write volume',
         ],
-        note: 'Estimated annual electricity for mixed to 8B use: $26-39. These figures are estimates, not measurements.',
+        note: 'Estimated annual electricity for mixed to 8B use: $26-39 (20-30 W average). These figures are estimates, not measurements.',
         image: '',
         imageCaption: '',
       },
@@ -399,9 +411,9 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-de.webp',
     title: 'Mac Mini M6 als lokaler KI-Server: Always-On LLM, Whisper, RAG, Sprachassistent',
     seoTitle: 'Mac Mini M6 / M5 Pro als KI-Server: 24/7',
-    intro: 'Apple hat am 25. August 2026 den neuen Mac Mini vorgestellt: den M6-Chip (ab 1.049 €, max. 32 GB Unified Memory) und den M5-Pro-Chip (ab 1.999 € mit 24 GB, bis 64 GB; das günstigste 64-GB-Modell kostet 3.099 €). Beide sind seit dem 22. September 2026 erhältlich. Diese Anleitung behandelt Hardware-Konfiguration, Setup-Strategie und Kosten-Nutzen-Analyse für Ollama LLM, Whisper STT, RAG-Pipeline und Sprachassistent auf einem leisen, dauerhaft laufenden lokalen KI-Server. Geschätzte Stromkosten: ca. 53–79 €/Jahr.',
-    metaDescription: 'Lokaler KI-Server auf dem neuen Mac Mini M6 oder M5 Pro. Geschätzt 25–55 W, ca. 53–79 €/Jahr Strom (Schätzwerte). Ollama, Whisper, RAG, Sprachassistent.',
-    twitterDescription: 'Mac Mini M5 Pro 64 GB: ein leiser lokaler KI-Server. Always-On LLM + Whisper + RAG, geschätzt ca. 53–79 €/Jahr Strom. Vollständige Einrichtungsanleitung.',
+    intro: 'Apple hat am 25. August 2026 den neuen Mac Mini vorgestellt: den M6-Chip (ab 1.049 €, max. 32 GB Unified Memory) und den M5-Pro-Chip (ab 1.999 € mit 24 GB, bis 64 GB; das günstigste 64-GB-Modell kostet 3.099 €). Beide sind seit dem 22. September 2026 erhältlich. Diese Anleitung behandelt Hardware-Konfiguration, Setup-Strategie und Kosten-Nutzen-Analyse für Ollama LLM, Whisper STT, RAG-Pipeline und Sprachassistent auf einem leisen, dauerhaft laufenden lokalen KI-Server. Geschätzte Stromkosten: ca. 53–79 €/Jahr (Ø 20–30 W).',
+    metaDescription: 'Lokaler KI-Server auf dem neuen Mac Mini M6 oder M5 Pro. Geschätzt 25–55 W, ca. 53–79 €/Jahr Strom (Ø 20–30 W; Schätzwerte). Ollama, Whisper, RAG, Sprachassistent.',
+    twitterDescription: 'Mac Mini M5 Pro 64 GB: ein leiser lokaler KI-Server. Always-On LLM + Whisper + RAG, geschätzt ca. 53–79 €/Jahr Strom (Ø 20–30 W). Vollständige Einrichtungsanleitung.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
     ctaText: 'Mac Mini KI-Server läuft? Vergleichen Sie Ihre lokalen Llama- oder DeepSeek-Antworten mit GPT-4, Claude, Gemini und 22 weiteren Modellen in einem Dispatch mit PromptQuorum — prüfen Sie, ob Ihr selbst gehostetes Setup Cloud-Qualität liefert.',
@@ -412,7 +424,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini lokaler KI-Server',
     targetKeywords: ['Mac Mini KI-Server', 'Always-On LLM', 'lokale KI-Infrastruktur', 'Ollama dauerhaft', 'Mac Mini M6 Server', 'Mac Mini M5 Pro Server'],
-    leadAnswerBlock: '**Ein Mac Mini M5 Pro mit 64 GB kostet ab 3.099 € (15-Core-CPU, 512 GB SSD) und mit 18-Core-CPU und 1 TB 3.649 € (Apple Store Deutschland, geprüft am 28. November 2026, inkl. MwSt.); die M5-Pro-Basis für 1.999 € hat 24 GB. Wählen Sie 64 GB, wenn ein Modell der 32B-Klasse neben Whisper, RAG und Sprachassistent geladen bleiben soll. Reicht ein 8B-Modell, kostet ein Mac Mini M6 mit 32 GB (1.709 € mit 512 GB) 1.390 € weniger und sollte nach den Größenangaben dieses Leitfadens dieselben vier Dienste fassen (Schätzung, nicht getestet). Geschätzt: 25–55 W unter LLM-Last, ca. 53–79 € Strom pro Jahr bei 0,30 €/kWh. PromptQuorum hat diese Hardware nicht gemessen.**',
+    leadAnswerBlock: '**Ein Mac Mini M5 Pro mit 64 GB kostet ab 3.099 € (15-Core-CPU, 512 GB SSD) und mit 18-Core-CPU und 1 TB 3.649 € (Apple Store Deutschland, geprüft am 28. November 2026, inkl. MwSt.); die M5-Pro-Basis für 1.999 € hat 24 GB. Wählen Sie 64 GB, wenn ein Modell der 32B-Klasse neben Whisper, RAG und Sprachassistent geladen bleiben soll. Reicht ein 8B-Modell, kostet ein Mac Mini M6 mit 32 GB (1.709 € mit 512 GB) 1.390 € weniger und sollte nach den Größenangaben dieses Leitfadens dieselben vier Dienste fassen (Schätzung, nicht getestet). Geschätzt: 25–55 W unter LLM-Last, ca. 53–79 € Strom pro Jahr (Ø 20–30 W) bei 0,30 €/kWh. PromptQuorum hat diese Hardware nicht gemessen.**',
     nextStep: {
       text: 'Bereit, Ollama auf Ihrem Mac Mini M6 oder M5 Pro einzurichten? Hier ist der vollständige Installationsleitfaden.',
       label: 'Ollama auf Mac — Einrichtungsanleitung 2026 →',
@@ -421,12 +433,12 @@ uptime`,
     quickAnswerTop: {
       de: {
         question: 'Warum ist der neue Mac Mini ein guter lokaler KI-Server?',
-        answer: 'Er ist klein, im Leerlauf leise (Apple nennt 5 dBA) und braucht unter LLM-Last geschätzt 25–55 W, also ca. 53–79 € Strom im Jahr. Ein M5 Pro mit 64 GB (ab 3.099 €) bietet Platz für ein Modell der 32B-Klasse plus Whisper, RAG und Sprachassistent. Mit einem 8B-Modell sollte ein M6 mit 32 GB (1.709 € mit 512 GB) für dieselben Dienste genügen (Schätzung). Erhältlich seit dem 22. September 2026.',
+        answer: 'Er ist klein, im Leerlauf leise (Apple nennt 5 dBA) und braucht unter LLM-Last geschätzt 25–55 W, also ca. 53–79 € Strom im Jahr (Ø 20–30 W). Ein M5 Pro mit 64 GB (ab 3.099 €) bietet Platz für ein Modell der 32B-Klasse plus Whisper, RAG und Sprachassistent. Mit einem 8B-Modell sollte ein M6 mit 32 GB (1.709 € mit 512 GB) für dieselben Dienste genügen (Schätzung). Erhältlich seit dem 22. September 2026.',
         bullets: [
           'M5 Pro 64 GB: ab 3.099 € (15 Kerne, 512 GB); 3.649 € mit 18 Kernen und 1 TB',
           'M6: ab 1.049 € (16 GB); 32 GB mit 512 GB: 1.709 €',
-          'Stromverbrauch: 25–55 W erwartet (gegenüber 300 W+ GPU-Desktop)',
-          'Jahresstrom: geschätzt ca. 53–79 € bei 0,30 €/kWh',
+          'Stromverbrauch: 25–55 W erwartet (gegenüber angenommenen 200–300 W eines GPU-Desktops)',
+          'Jahresstrom: geschätzt ca. 53–79 € (Ø 20–30 W) bei 0,30 €/kWh',
           'Lautstärke: Apple nennt 5 dBA im Leerlauf und keinen Wert unter Last',
           'REST-API für alle Geräte im Heimnetz',
           'Kosten-Nutzen-Analyse: siehe TCO-Abschnitt unten',
@@ -452,7 +464,7 @@ uptime`,
         title: 'Warum der neue Mac Mini (M6/M5 Pro) ein ausgezeichneter KI-Server ist',
         content: [
           'Apple hat am 25. August 2026 den neuen Mac Mini vorgestellt: den M6 (ab 1.049 €, max. 32 GB Unified Memory) und den M5 Pro (ab 1.999 € mit 24 GB, bis 64 GB). Beide sind seit dem 22. September 2026 erhältlich. Als leiser, dauerhaft laufender lokaler KI-Server ist der M5 Pro mit 64 GB (ab 3.099 €) die Wahl, wenn ein Modell der 32B-Klasse neben Whisper, RAG und Sprachassistent geladen bleiben soll. Geschätzte Leistungsaufnahme unter LLM-Last: 25–55 W, gegenüber angenommenen 200–300 W bei einem Desktop mit RTX 4070.',
-          'Geschätzte jährliche Stromkosten: ca. 53–79 € für den Mac Mini bei gemischter bis leichter 8B-Nutzung, 526–788 € für ein Desktop-GPU-System, das rund um die Uhr unter Volllast läuft (jeweils 0,30 €/kWh). Das sind unterschiedliche Nutzungsprofile; die Differenz ist daher keine vergleichbare Ersparnis. Der Kostenabschnitt vergleicht beide unter derselben Annahme. Dieser Leitfaden nutzt keine unabhängigen Benchmarks; Strom- und Leistungsangaben sind Schätzungen auf Basis von Apples veröffentlichten Spezifikationen und früheren Apple-Silicon-Mac-Mini-Generationen, keine von PromptQuorum gemessenen Ergebnisse.',
+          'Geschätzte jährliche Stromkosten: ca. 53–79 € (Ø 20–30 W) für den Mac Mini bei gemischter bis leichter 8B-Nutzung, 526–788 € für ein Desktop-GPU-System, das rund um die Uhr unter Volllast läuft (jeweils 0,30 €/kWh). Das sind unterschiedliche Nutzungsprofile; die Differenz ist daher keine vergleichbare Ersparnis. Der Kostenabschnitt vergleicht beide unter derselben Annahme. Dieser Leitfaden nutzt keine unabhängigen Benchmarks; Strom- und Leistungsangaben sind Schätzungen auf Basis von Apples veröffentlichten Spezifikationen und früheren Apple-Silicon-Mac-Mini-Generationen, keine von PromptQuorum gemessenen Ergebnisse. Bei durchgehender LLM-Last von 25–55 W rund um die Uhr wären es etwa 66–145 € pro Jahr.',
         ],
         tableFormat: true,
         columns: ['Eigenschaft', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -460,7 +472,7 @@ uptime`,
           { 'Eigenschaft': 'Hardwarekosten', 'Mac Mini M5 Pro': '64 GB ab 3.099 €', 'Desktop + RTX 4070': 'ab 1.200 €', 'Raspberry Pi 5': 'ca. 80 €' },
           { 'Eigenschaft': 'Stromverbrauch (Leerlauf)', 'Mac Mini M5 Pro': '8 W (geschätzt)', 'Desktop + RTX 4070': '50 W', 'Raspberry Pi 5': '5 W' },
           { 'Eigenschaft': 'Stromverbrauch (LLM-Last)', 'Mac Mini M5 Pro': '25–55 W (geschätzt)', 'Desktop + RTX 4070': '200–300 W (Annahme)', 'Raspberry Pi 5': 'Nicht möglich' },
-          { 'Eigenschaft': 'Jahresstrom (0,30 €/kWh)', 'Mac Mini M5 Pro': '53–79 € (geschätzt, typisch)', 'Desktop + RTX 4070': '526–788 € (24/7 Volllast)', 'Raspberry Pi 5': 'ca. 13 €' },
+          { 'Eigenschaft': 'Jahresstrom (0,30 €/kWh)', 'Mac Mini M5 Pro': '53–79 € (geschätzt, Ø 20–30 W)', 'Desktop + RTX 4070': '526–788 € (24/7 Volllast)', 'Raspberry Pi 5': 'ca. 13 €' },
           { 'Eigenschaft': 'Lautstärke', 'Mac Mini M5 Pro': '5 dBA im Leerlauf (Apple)', 'Desktop + RTX 4070': 'Je nach Aufbau', 'Raspberry Pi 5': 'Geräuschlos' },
           { 'Eigenschaft': 'Max. Modellgröße', 'Mac Mini M5 Pro': '32B; 70B Q4 nur sehr knapp', 'Desktop + RTX 4070': 'ca. 14B Q4 (12 GB VRAM)', 'Raspberry Pi 5': 'Nur 1–3B' },
           { 'Eigenschaft': 'Dauerbetrieb-Zuverlässigkeit', 'Mac Mini M5 Pro': 'Nicht getestet', 'Desktop + RTX 4070': 'Nicht getestet', 'Raspberry Pi 5': 'Nicht getestet' },
@@ -507,10 +519,10 @@ curl http://localhost:11434/api/version`,
         title: 'Schritt 2: Netzwerkzugriff konfigurieren',
         content: 'Standardmäßig lauscht Ollama nur auf localhost. Diese Einstellungen öffnen es für das Heimnetz und konfigurieren Multi-Modell-Caching.',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd ignoriert ~/.zshrc: Variablen mit launchctl setzen (nach Neustart wiederholen)
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -590,8 +602,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # Option 2: Cloudflare Tunnel (Webzugriff)
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.meinedomain.de
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.meinedomain.de
+# Vor dem Teilen der URL eine Cloudflare-Access-Richtlinie anlegen, sonst kann jeder Ihr Ollama nutzen
+cloudflared tunnel run ai-server
 # Erreichbar unter https://ai.meinedomain.de von überall`,
         codeLanguage: 'bash',
         note: 'Sicherheitshinweis: Ollama niemals ohne Authentifizierung direkt ins Internet exponieren. Ollama hat keine eingebaute Auth. Tailscale, Cloudflare Tunnel mit Access-Richtlinien oder WireGuard VPN verwenden.',
@@ -606,7 +630,7 @@ cloudflared tunnel route dns ai-server ai.meinedomain.de
         title: 'Anwendungsfall 1: Heimischer Familien-KI-Server',
         content: [
           'Der Mac Mini steht in einem Schrank und läuft 24/7. Alle Geräte im Heimnetz — Smartphones, Tablets, Laptops — senden API-Anfragen an dieselbe Ollama-Instanz. Eine 4-köpfige Familie mit iPhones, iPads und MacBooks nutzt ihn gleichzeitig.',
-          'iPhones nutzen Shortcuts → POST an macmini.local:11434. MacBook-Nutzer verwenden Continue.dev oder Raycast-Erweiterungen. Mit OLLAMA_NUM_PARALLEL=2 können zwei Familienmitglieder gleichzeitig chatten.',
+          'iPhones nutzen Shortcuts → POST an macmini.local:11434. MacBook-Nutzer verwenden Cline in VS Code oder Raycast-Erweiterungen. Mit OLLAMA_NUM_PARALLEL=2 können zwei Familienmitglieder gleichzeitig chatten.',
           'Vier ChatGPT-Plus-Abos kosten in dieser Rechnung rund 80 €/Monat (960 €/Jahr, Annahme). Ein gemeinsamer lokaler Server kann einen Teil dieser Aufgaben übernehmen, lokale 8B-Modelle sind ChatGPT aber nicht gleichwertig.',
         ],
       },
@@ -614,13 +638,18 @@ cloudflared tunnel route dns ai-server ai.meinedomain.de
         id: 'usecases-rag',
         title: 'Anwendungsfall 2: Privater RAG-Dokumenten-Q&A-Server',
         content: 'Stack: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. Alles auf dem Mac Mini, über das Heimnetz erreichbar. Anwendungsfälle: Familiendokumente, Verträge, technische Handbücher, Rezeptbibliothek, medizinische Unterlagen, wissenschaftliche Arbeiten. Inferenz und Suche laufen auf dem Mac Mini in Ihrem eigenen Netzwerk; einzelne Tools können weiterhin nach Updates suchen.',
-        codeBlock: `# ChromaDB via Docker installieren
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Dokumente indizieren (Python)
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -638,8 +667,8 @@ vectordb = Chroma.from_documents(
         title: 'Anwendungsfall 3: Always-On-Sprachassistent',
         content: [
           'Stack auf Mac Mini: whisper.cpp für STT (Metal-beschleunigt), Ollama Llama 3.1 8B für Reasoning, Piper TTS für Sprachausgabe, Wyoming-Protokoll für Home-Assistant-Integration.',
-          'Wake-Word-Aktivierung über Client-Geräte (Apple HomePod via Home Assistant oder Raspberry-Pi-Mikrofon-Arrays). Die End-to-End-Latenz wurde auf dieser Hardware nicht gemessen; sie hängt von den gewählten Modellen und Einstellungen ab.',
-          'Geschätzter Jahresstrom: ca. 53–79 €. Die Sprachverarbeitung läuft auf Ihrem eigenen Mac (einzelne Tools können weiterhin Netzwerkzugriffe wie Update-Prüfungen ausführen). Rechnen Sie nicht damit, dass sich die Hardware gegenüber einem Cloud-Assistenten durch Einsparungen bezahlt macht.',
+          'Wake-Word-Aktivierung über Client-Geräte (Home Assistant Voice Preview Edition oder Raspberry-Pi-Mikrofon-Arrays). Die End-to-End-Latenz wurde auf dieser Hardware nicht gemessen; sie hängt von den gewählten Modellen und Einstellungen ab.',
+          'Geschätzter Jahresstrom: ca. 53–79 € (Ø 20–30 W). Die Sprachverarbeitung läuft auf Ihrem eigenen Mac (einzelne Tools können weiterhin Netzwerkzugriffe wie Update-Prüfungen ausführen). Rechnen Sie nicht damit, dass sich die Hardware gegenüber einem Cloud-Assistenten durch Einsparungen bezahlt macht.',
         ],
         items: [
           'Detaillierte Einrichtung: [Lokalen Sprachassistenten aufbauen](/de/power-local-llm/build-local-voice-assistant)',
@@ -648,22 +677,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: 'Anwendungsfall 4: Privater Coding-Agent (IDE-Integration)',
-        content: 'Konfigurieren Sie Continue.dev für die API des Mac Mini. DeepSeek Coder V2 mit 16B läuft über Ollama auf dem Mac Mini, die Modell-Inferenz findet also auf Ihrer eigenen Hardware statt (Erweiterungen und Editoren können weiterhin Telemetrie senden oder nach Updates suchen; prüfen Sie deren Einstellungen).',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'Konfigurieren Sie die VS-Code-Erweiterung Cline für die API des Mac Mini. Continue.dev wird nicht mehr weiterentwickelt. Das Cline-Team ging am 16. Dezember 2026 zu Replit ([Ankündigung](https://www.replit.com/news/replit-acquires-cline)); die Open-Source-Erweiterung funktioniert weiterhin mit einem lokalen Ollama. DeepSeek Coder V2 mit 16B läuft über Ollama auf dem Mac Mini, die Modell-Inferenz findet also auf Ihrer eigenen Hardware statt (Erweiterungen und Editoren können weiterhin Telemetrie senden oder nach Updates suchen; prüfen Sie deren Einstellungen).',
+        codeBlock: `# VS Code auf dem Laptop: Cline-Erweiterung > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           'Keine Modellgebühr pro Nutzer (GitHub Copilot Pro ist mit ca. 10 US-Dollar pro Nutzer und Monat ausgeschrieben); Hardware und Strom kosten weiterhin Geld',
           'Inferenz läuft auf Ihrer eigenen Hardware, nicht bei einem Cloud-Modelldienst',
           'Kann ohne Internet funktionieren, sobald Modelle und Erweiterungen installiert und für den Offline-Betrieb eingerichtet sind',
-          'Funktioniert mit Continue.dev über die lokale API',
+          'Funktioniert mit Cline über die lokale API',
         ],
       },
       monitoring: {
@@ -686,7 +710,7 @@ vectordb = Chroma.from_documents(
           'Belüftung: offener Aufstellort empfohlen — kein geschlossener Schrank',
           'SSD-Haltbarkeit: die Haltbarkeitsangabe Ihrer konkreten Konfiguration prüfen; der Verschleiß hängt vom Schreibvolumen ab',
         ],
-        note: 'Geschätzter Jahresstrom bei gemischter bis 8B-Nutzung: ca. 53–79 € (bei 0,30 €/kWh). Diese Werte sind Schätzungen, keine Messungen.',
+        note: 'Geschätzter Jahresstrom bei gemischter bis 8B-Nutzung: ca. 53–79 € (Ø 20–30 W; bei 0,30 €/kWh). Diese Werte sind Schätzungen, keine Messungen.',
         image: '',
         imageCaption: '',
       },
@@ -781,9 +805,9 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-fr.webp',
     title: 'Mac Mini M6 comme serveur IA local 2026 : LLM, Whisper, RAG, assistant vocal 24/7',
     seoTitle: 'Mac Mini M6 / M5 Pro Serveur IA Local : 24/7',
-    intro: 'Apple a annoncé le nouveau Mac Mini le 25 août 2026 : la puce M6 (à partir de 1 049 €, 32 Go de mémoire unifiée max.) et la puce M5 Pro (à partir de 1 999 € avec 24 Go, jusqu\'à 64 Go ; le modèle 64 Go le moins cher coûte 3 099 €). Les deux sont disponibles depuis le 22 septembre 2026. Ce guide couvre la configuration matérielle, l\'installation et l\'analyse coût-bénéfice d\'Ollama, Whisper STT, d\'un pipeline RAG et d\'un assistant vocal sur un serveur IA local discret et permanent. Coût électrique estimé : env. 44–66 €/an.',
-    metaDescription: 'Serveur IA local sur le nouveau Mac Mini M6 ou M5 Pro. Estimation : 25–55 W, env. 44–66 €/an d\'électricité. Ollama, Whisper, RAG et assistant vocal.',
-    twitterDescription: 'Mac Mini M5 Pro 64 Go : un serveur IA local discret. LLM + Whisper + RAG, env. 44–66 €/an d\'électricité (estimation). Guide complet.',
+    intro: 'Apple a annoncé le nouveau Mac Mini le 25 août 2026 : la puce M6 (à partir de 1 049 €, 32 Go de mémoire unifiée max.) et la puce M5 Pro (à partir de 1 999 € avec 24 Go, jusqu\'à 64 Go ; le modèle 64 Go le moins cher coûte 3 099 €). Les deux sont disponibles depuis le 22 septembre 2026. Ce guide couvre la configuration matérielle, l\'installation et l\'analyse coût-bénéfice d\'Ollama, Whisper STT, d\'un pipeline RAG et d\'un assistant vocal sur un serveur IA local discret et permanent. Coût électrique estimé : env. 44–66 €/an (moyenne 20–30 W).',
+    metaDescription: 'Serveur IA local sur le nouveau Mac Mini M6 ou M5 Pro. Estimation : 25–55 W, env. 44–66 €/an d\'électricité (moyenne 20–30 W). Ollama, Whisper, RAG et assistant vocal.',
+    twitterDescription: 'Mac Mini M5 Pro 64 Go : un serveur IA local discret. LLM + Whisper + RAG, env. 44–66 €/an d\'électricité (moyenne 20–30 W; estimation). Guide complet.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
     ctaText: 'Votre serveur Mac Mini IA est opérationnel ? Comparez les réponses de votre Llama ou DeepSeek local avec GPT-4, Claude, Gemini et 22 autres modèles en un seul envoi avec PromptQuorum — vérifiez que votre configuration auto-hébergée délivre une qualité cloud.',
@@ -794,7 +818,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini serveur IA local',
     targetKeywords: ['Mac Mini serveur IA', 'LLM always-on', 'infrastructure IA locale', 'Ollama permanent', 'Mac Mini M6 serveur', 'Mac Mini M5 Pro serveur'],
-    leadAnswerBlock: '**Un Mac Mini M5 Pro 64 Go coûte à partir de 3 099 € (CPU 15 cœurs, SSD 512 Go) et 3 649 € avec le CPU 18 cœurs et 1 To (Apple Store France, vérifié le 28 novembre 2026, TTC) ; la base M5 Pro à 1 999 € dispose de 24 Go. Choisissez 64 Go si un modèle de classe 32B doit rester chargé à côté de Whisper, du RAG et d\'un assistant vocal. Si un modèle 8B suffit, un Mac Mini M6 32 Go (1 709 € avec 512 Go) coûte 1 390 € de moins et, d\'après les tailles indiquées dans ce guide, devrait accueillir les mêmes quatre services (estimation non testée). Consommation estimée : 25–55 W en charge LLM, env. 44–66 € par an à 0,25 €/kWh. PromptQuorum n\'a pas mesuré ce matériel.**',
+    leadAnswerBlock: '**Un Mac Mini M5 Pro 64 Go coûte à partir de 3 099 € (CPU 15 cœurs, SSD 512 Go) et 3 649 € avec le CPU 18 cœurs et 1 To (Apple Store France, vérifié le 28 novembre 2026, TTC) ; la base M5 Pro à 1 999 € dispose de 24 Go. Choisissez 64 Go si un modèle de classe 32B doit rester chargé à côté de Whisper, du RAG et d\'un assistant vocal. Si un modèle 8B suffit, un Mac Mini M6 32 Go (1 709 € avec 512 Go) coûte 1 390 € de moins et, d\'après les tailles indiquées dans ce guide, devrait accueillir les mêmes quatre services (estimation non testée). Consommation estimée : 25–55 W en charge LLM, env. 44–66 € par an (moyenne 20–30 W) à 0,25 €/kWh. PromptQuorum n\'a pas mesuré ce matériel.**',
     nextStep: {
       text: 'Prêt à installer Ollama sur votre Mac Mini M6 ou M5 Pro ? Voici le guide d\'installation complet.',
       label: 'Ollama sur Mac — Guide d\'installation 2026 →',
@@ -803,12 +827,12 @@ uptime`,
     quickAnswerTop: {
       fr: {
         question: 'Pourquoi le nouveau Mac Mini est-il un bon serveur IA local ?',
-        answer: 'Il est compact, discret au repos (Apple indique 5 dBA) et consomme une puissance estimée à 25–55 W en charge LLM, soit env. 44–66 € d\'électricité par an. Un M5 Pro 64 Go (à partir de 3 099 €) laisse de la place pour un modèle de classe 32B avec Whisper, RAG et assistant vocal. Avec un modèle 8B, un M6 32 Go (1 709 € avec 512 Go) devrait suffire pour les mêmes services (estimation). Disponible depuis le 22 septembre 2026.',
+        answer: 'Il est compact, discret au repos (Apple indique 5 dBA) et consomme une puissance estimée à 25–55 W en charge LLM, soit env. 44–66 € d\'électricité par an (moyenne 20–30 W). Un M5 Pro 64 Go (à partir de 3 099 €) laisse de la place pour un modèle de classe 32B avec Whisper, RAG et assistant vocal. Avec un modèle 8B, un M6 32 Go (1 709 € avec 512 Go) devrait suffire pour les mêmes services (estimation). Disponible depuis le 22 septembre 2026.',
         bullets: [
           'M5 Pro 64 Go : dès 3 099 € (15 cœurs, 512 Go) ; 3 649 € en 18 cœurs et 1 To',
           'M6 : dès 1 049 € (16 Go) ; 32 Go avec 512 Go : 1 709 €',
-          'Consommation : 25–55 W attendue (contre 300 W+ PC avec GPU)',
-          'Électricité annuelle : estimée à env. 44–66 € à 0,25 €/kWh',
+          'Consommation : 25–55 W attendue (contre 200–300 W supposés pour un PC avec GPU)',
+          'Électricité annuelle : estimée à env. 44–66 € (moyenne 20–30 W) à 0,25 €/kWh',
           'Bruit : Apple indique 5 dBA au repos et aucune valeur en charge',
           'API REST accessible depuis tous les appareils du réseau local',
           'Analyse coût-bénéfice : voir la section TCO ci-dessous',
@@ -834,7 +858,7 @@ uptime`,
         title: 'Pourquoi le nouveau Mac Mini (M6/M5 Pro) est un excellent serveur IA',
         content: [
           'Apple a annoncé le nouveau Mac Mini le 25 août 2026 : le M6 (à partir de 1 049 €, 32 Go de mémoire unifiée max.) et le M5 Pro (à partir de 1 999 € avec 24 Go, jusqu\'à 64 Go). Les deux sont disponibles depuis le 22 septembre 2026. Pour un serveur IA local discret et permanent, le M5 Pro 64 Go (à partir de 3 099 €) est le choix si un modèle de classe 32B doit rester chargé à côté de Whisper, du RAG et d\'un assistant vocal. Consommation estimée en charge LLM : 25–55 W, contre 200–300 W supposés pour un PC avec RTX 4070.',
-          'Coût électrique annuel estimé : env. 44–66 € pour le Mac Mini en usage mixte à 8B léger, contre 438–657 € pour un PC avec GPU en pleine charge 24 h/24 (à 0,25 €/kWh). Les profils d\'usage diffèrent : l\'écart n\'est donc pas une économie à conditions égales. La section coûts compare les deux avec la même hypothèse. Ce guide n\'utilise aucun benchmark indépendant ; les chiffres de consommation et de performance sont des estimations basées sur les spécifications publiées par Apple et les générations précédentes de Mac Mini Apple Silicon, pas des résultats mesurés par PromptQuorum.',
+          'Coût électrique annuel estimé : env. 44–66 € (moyenne 20–30 W) pour le Mac Mini en usage mixte à 8B léger, contre 438–657 € pour un PC avec GPU en pleine charge 24 h/24 (à 0,25 €/kWh). Les profils d\'usage diffèrent : l\'écart n\'est donc pas une économie à conditions égales. La section coûts compare les deux avec la même hypothèse. Ce guide n\'utilise aucun benchmark indépendant ; les chiffres de consommation et de performance sont des estimations basées sur les spécifications publiées par Apple et les générations précédentes de Mac Mini Apple Silicon, pas des résultats mesurés par PromptQuorum. En charge LLM continue (25–55 W) 24 h/24, il faudrait compter environ 55–120 € par an.',
         ],
         tableFormat: true,
         columns: ['Propriété', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -842,7 +866,7 @@ uptime`,
           { 'Propriété': 'Coût matériel', 'Mac Mini M5 Pro': '64 Go dès 3 099 €', 'Desktop + RTX 4070': 'à partir de 1 200 €', 'Raspberry Pi 5': 'env. 80 €' },
           { 'Propriété': 'Consommation (repos)', 'Mac Mini M5 Pro': '8 W (estimé)', 'Desktop + RTX 4070': '50 W', 'Raspberry Pi 5': '5 W' },
           { 'Propriété': 'Consommation (LLM)', 'Mac Mini M5 Pro': '25–55 W (estimé)', 'Desktop + RTX 4070': '200–300 W (hypothèse)', 'Raspberry Pi 5': 'Impossible' },
-          { 'Propriété': 'Électricité annuelle (0,25 €/kWh)', 'Mac Mini M5 Pro': 'env. 44–66 € (usage type, estimé)', 'Desktop + RTX 4070': '438–657 € (pleine charge 24/7)', 'Raspberry Pi 5': 'env. 11 €' },
+          { 'Propriété': 'Électricité annuelle (0,25 €/kWh)', 'Mac Mini M5 Pro': 'env. 44–66 € (moy. 20–30 W, estimé)', 'Desktop + RTX 4070': '438–657 € (pleine charge 24/7)', 'Raspberry Pi 5': 'env. 11 €' },
           { 'Propriété': 'Niveau sonore', 'Mac Mini M5 Pro': '5 dBA au repos (Apple)', 'Desktop + RTX 4070': 'Selon la configuration', 'Raspberry Pi 5': 'Silencieux' },
           { 'Propriété': 'Taille de modèle max.', 'Mac Mini M5 Pro': '32B ; 70B Q4 de justesse', 'Desktop + RTX 4070': 'env. 14B Q4 (12 Go VRAM)', 'Raspberry Pi 5': '1–3B seulement' },
           { 'Propriété': 'Fiabilité 24/7', 'Mac Mini M5 Pro': 'Non testée', 'Desktop + RTX 4070': 'Non testée', 'Raspberry Pi 5': 'Non testée' },
@@ -889,10 +913,10 @@ curl http://localhost:11434/api/version`,
         title: 'Étape 2 : Configurer l\'accès réseau',
         content: 'Par défaut, Ollama n\'écoute que sur localhost. Ces paramètres l\'ouvrent au réseau local et configurent le cache multi-modèles.',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd ignore ~/.zshrc : definir les variables avec launchctl (a relancer apres redemarrage)
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -972,8 +996,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # Option 2 : Cloudflare Tunnel (accès web)
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ia.mondomaine.fr
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ia.mondomaine.fr
+# Avant de partager l\'URL, ajoutez une regle Cloudflare Access, sinon tout le monde peut utiliser Ollama
+cloudflared tunnel run ai-server
 # Accessible sur https://ia.mondomaine.fr de partout`,
         codeLanguage: 'bash',
         note: 'Sécurité : ne jamais exposer Ollama directement sur internet sans authentification. Ollama n\'a pas d\'authentification intégrée. Utiliser Tailscale, Cloudflare Tunnel avec des règles d\'accès, ou WireGuard VPN.',
@@ -988,7 +1024,7 @@ cloudflared tunnel route dns ai-server ia.mondomaine.fr
         title: 'Cas d\'usage 1 : Serveur IA familial',
         content: [
           'Le Mac Mini est installé dans un placard et fonctionne 24/7. Tous les appareils du réseau domestique — smartphones, tablettes, ordinateurs — envoient des requêtes API à la même instance Ollama. Une famille de 4 personnes avec iPhones, iPads et MacBooks l\'utilise simultanément.',
-          'Les iPhones utilisent Raccourcis → POST vers macmini.local:11434. Les utilisateurs MacBook utilisent Continue.dev ou les extensions Raycast. Avec OLLAMA_NUM_PARALLEL=2, deux membres de la famille peuvent discuter simultanément.',
+          'Les iPhones utilisent Raccourcis → POST vers macmini.local:11434. Les utilisateurs MacBook utilisent Cline dans VS Code ou les extensions Raycast. Avec OLLAMA_NUM_PARALLEL=2, deux membres de la famille peuvent discuter simultanément.',
           'Quatre abonnements ChatGPT Plus représentent ici environ 80 €/mois (960 €/an, hypothèse). Un serveur local partagé peut prendre en charge une partie de ces tâches, mais les modèles 8B locaux n\'équivalent pas à ChatGPT.',
         ],
       },
@@ -996,13 +1032,18 @@ cloudflared tunnel route dns ai-server ia.mondomaine.fr
         id: 'usecases-rag',
         title: 'Cas d\'usage 2 : Serveur RAG pour documents privés',
         content: 'Stack : Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. Tout fonctionne sur le Mac Mini, accessible via le réseau local. Cas d\'usage : documents familiaux, contrats, manuels techniques, recettes, dossiers médicaux, articles de recherche. L\'inférence et la recherche s\'exécutent sur le Mac Mini, dans votre propre réseau ; certains outils peuvent tout de même rechercher des mises à jour.',
-        codeBlock: `# Installer ChromaDB via Docker
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Indexer des documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -1020,8 +1061,8 @@ vectordb = Chroma.from_documents(
         title: 'Cas d\'usage 3 : Assistant vocal permanent',
         content: [
           'Stack sur Mac Mini : whisper.cpp pour la STT (accéléré Metal), Ollama Llama 3.1 8B pour le raisonnement, Piper TTS pour la synthèse vocale, protocole Wyoming pour l\'intégration Home Assistant.',
-          'Activation par mot de réveil via les appareils clients (Apple HomePod via Home Assistant, ou réseaux de micros sur Raspberry Pi). La latence de bout en bout n\'a pas été mesurée sur ce matériel ; elle dépend des modèles et réglages choisis.',
-          'Électricité annuelle estimée : env. 44–66 €. Le traitement vocal s\'exécute sur votre propre Mac (certains outils peuvent tout de même faire des appels réseau, par exemple pour les mises à jour). Ne comptez pas sur des économies face à un assistant cloud pour amortir le matériel.',
+          'Activation par mot de réveil via les appareils clients (Home Assistant Voice Preview Edition ou réseaux de micros sur Raspberry Pi). La latence de bout en bout n\'a pas été mesurée sur ce matériel ; elle dépend des modèles et réglages choisis.',
+          'Électricité annuelle estimée : env. 44–66 € (moyenne 20–30 W). Le traitement vocal s\'exécute sur votre propre Mac (certains outils peuvent tout de même faire des appels réseau, par exemple pour les mises à jour). Ne comptez pas sur des économies face à un assistant cloud pour amortir le matériel.',
         ],
         items: [
           'Configuration détaillée : [Créer un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant)',
@@ -1030,22 +1071,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: 'Cas d\'usage 4 : Agent de code privé (intégration IDE)',
-        content: 'Configurez Continue.dev pour utiliser l\'API du Mac Mini. DeepSeek Coder V2 (16B) tourne via Ollama sur le Mac Mini : l\'inférence du modèle a donc lieu sur votre propre matériel (extensions et éditeurs peuvent encore envoyer de la télémétrie ou chercher des mises à jour ; vérifiez leurs réglages).',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'Configurez l\'extension VS Code Cline pour utiliser l\'API du Mac Mini. Continue.dev n\'est plus développé. L\'équipe de Cline a rejoint Replit le 16 décembre 2026 ([annonce](https://www.replit.com/news/replit-acquires-cline)) ; l\'extension open source fonctionne toujours avec un Ollama local. DeepSeek Coder V2 (16B) tourne via Ollama sur le Mac Mini : l\'inférence du modèle a donc lieu sur votre propre matériel (extensions et éditeurs peuvent encore envoyer de la télémétrie ou chercher des mises à jour ; vérifiez leurs réglages).',
+        codeBlock: `# VS Code sur le portable : extension Cline > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           'Pas de frais de modèle par utilisateur (GitHub Copilot Pro est affiché à env. 10 dollars par utilisateur et par mois) ; le matériel et l\'électricité restent payants',
           'L\'inférence s\'exécute sur votre propre matériel, pas sur un service de modèles cloud',
           'Peut fonctionner sans Internet une fois les modèles et extensions installés et configurés pour le hors-ligne',
-          'Compatible avec Continue.dev via l\'API locale',
+          'Compatible avec Cline via l\'API locale',
         ],
       },
       monitoring: {
@@ -1068,7 +1104,7 @@ vectordb = Chroma.from_documents(
           'Ventilation : espace ouvert recommandé — pas dans une armoire fermée',
           'Endurance SSD : vérifiez la valeur d\'endurance de votre configuration ; l\'usure dépend du volume d\'écriture',
         ],
-        note: 'Coût électrique annuel estimé en usage mixte à 8B : env. 44–66 €. Ces chiffres sont des estimations, pas des mesures.',
+        note: 'Coût électrique annuel estimé en usage mixte à 8B : env. 44–66 € (moyenne 20–30 W). Ces chiffres sont des estimations, pas des mesures.',
         image: '',
         imageCaption: '',
       },
@@ -1161,9 +1197,9 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-ja.webp',
     title: 'Mac Mini M6をローカルAIサーバーとして活用 2026：LLM・Whisper・RAG・音声アシスタント常時稼働',
     seoTitle: 'Mac Mini M6/M5 Pro：24/7 AIサーバー',
-    intro: 'Appleは2026年8月25日、新型Mac Miniを発表しました。M6チップ（¥149,800から、最大32GBユニファイドメモリ）とM5 Proチップ（24GBで¥299,800から、最大64GB。64GBモデルは最安で¥479,800）です。どちらも2026年9月22日から発売されています。本ガイドでは、静かな常時稼働のローカルAIサーバーでOllama LLM・Whisper STT・RAGパイプライン・音声アシスタントを動かすためのハードウェア構成、セットアップ、費用対効果を解説します。推定電気代は年間約5,400〜8,100円です。',
-    metaDescription: '新型Mac Mini M6・M5 ProでローカルAIサーバーを構築。推定25～55W、年間電気代は約5,400～8,100円（推定値）。Ollama、Whisper、RAG、音声アシスタントの設定と5年間の費用比較。',
-    twitterDescription: 'Mac Mini M5 Pro 64GB：静かなローカルAIサーバー。LLM+Whisper+RAGを常時稼働、年間電気代は約5,400〜8,100円（推定）。完全ガイド。',
+    intro: 'Appleは2026年8月25日、新型Mac Miniを発表しました。M6チップ（¥149,800から、最大32GBユニファイドメモリ）とM5 Proチップ（24GBで¥299,800から、最大64GB。64GBモデルは最安で¥479,800）です。どちらも2026年9月22日から発売されています。本ガイドでは、静かな常時稼働のローカルAIサーバーでOllama LLM・Whisper STT・RAGパイプライン・音声アシスタントを動かすためのハードウェア構成、セットアップ、費用対効果を解説します。推定電気代は年間約5,400〜8,100円（平均20〜30W想定）です。',
+    metaDescription: '新型Mac Mini M6・M5 ProでローカルAIサーバーを構築。推定25～55W、年間電気代は約5,400～8,100円（平均20〜30W想定；推定値）。Ollama、Whisper、RAG、音声アシスタントの設定と5年間の費用比較。',
+    twitterDescription: 'Mac Mini M5 Pro 64GB：静かなローカルAIサーバー。LLM+Whisper+RAGを常時稼働、年間電気代は約5,400〜8,100円（平均20〜30W想定；推定）。完全ガイド。',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
     ctaText: 'Mac Mini AIサーバーを構築しましたか？PromptQuorumで、ローカルのLlamaまたはDeepSeekの回答をGPT-4、Claude、Geminiなど22のモデルと一括比較して、自己ホスト環境がクラウド品質を実現しているか検証しましょう。',
@@ -1174,7 +1210,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini ローカルAIサーバー',
     targetKeywords: ['Mac Mini AIサーバー', '常時稼働LLM', 'ローカルAIインフラ', 'Ollama常時稼働', 'Mac Mini M6 サーバー', 'Mac Mini M5 Pro サーバー'],
-    leadAnswerBlock: '**64GBのMac Mini M5 Proは¥479,800から（15コアCPU・512GB SSD）、18コアCPU・1TBは¥569,800です（Apple日本のオンラインストア、2026年11月28日確認、税込）。¥299,800のM5 Pro基本構成は24GBです。32Bクラスのモデルを、Whisper・RAG・音声アシスタントと同時に常駐させたい場合は64GBを選んでください。8Bモデルで十分なら、32GBのMac Mini M6（512GBで¥257,800）は¥222,000安く、本ガイドのサイズ目安では同じ4サービスが収まる見込みです（推定、未テスト）。消費電力はLLM負荷時25〜55W、電気代は31円/kWhで年間約5,400〜8,100円と推定します。PromptQuorumはこのハードウェアを計測していません。**',
+    leadAnswerBlock: '**64GBのMac Mini M5 Proは¥479,800から（15コアCPU・512GB SSD）、18コアCPU・1TBは¥569,800です（Apple日本のオンラインストア、2026年11月28日確認、税込）。¥299,800のM5 Pro基本構成は24GBです。32Bクラスのモデルを、Whisper・RAG・音声アシスタントと同時に常駐させたい場合は64GBを選んでください。8Bモデルで十分なら、32GBのMac Mini M6（512GBで¥257,800）は¥222,000安く、本ガイドのサイズ目安では同じ4サービスが収まる見込みです（推定、未テスト）。消費電力はLLM負荷時25〜55W、電気代は31円/kWhで年間約5,400〜8,100円（平均20〜30W想定）と推定します。PromptQuorumはこのハードウェアを計測していません。**',
     nextStep: {
       text: 'Mac Mini M6またはM5 ProにOllamaをセットアップする準備はできましたか？完全インストールガイドをご紹介します。',
       label: 'Mac上のOllama — セットアップガイド2026 →',
@@ -1183,12 +1219,12 @@ uptime`,
     quickAnswerTop: {
       ja: {
         question: 'なぜ新型Mac Miniはローカルの AIサーバーに向いているのか？',
-        answer: '小型で、アイドル時は静かです（Appleの公表値は5dBA）。LLM負荷時の消費電力は推定25〜55W、年間電気代は約5,400〜8,100円です。64GBのM5 Pro（¥479,800から）なら、32Bクラスのモデルに加えてWhisper・RAG・音声アシスタントを載せる余裕があります。8Bモデルなら、32GBのM6（512GBで¥257,800）で同じサービスが足りる見込みです（推定）。2026年9月22日から発売中。',
+        answer: '小型で、アイドル時は静かです（Appleの公表値は5dBA）。LLM負荷時の消費電力は推定25〜55W、年間電気代は約5,400〜8,100円（平均20〜30W想定）です。64GBのM5 Pro（¥479,800から）なら、32Bクラスのモデルに加えてWhisper・RAG・音声アシスタントを載せる余裕があります。8Bモデルなら、32GBのM6（512GBで¥257,800）で同じサービスが足りる見込みです（推定）。2026年9月22日から発売中。',
         bullets: [
           'M5 Pro 64GB：¥479,800から（15コア・512GB）。18コア・1TBは¥569,800',
           'M6：¥149,800から（16GB）。32GB・512GBは¥257,800',
-          '消費電力：25〜55W見込み（GPU搭載デスクトップの300W以上に対して）',
-          '年間電気代：推定約5,400〜8,100円（31円/kWh）',
+          '消費電力：25〜55W見込み（GPU搭載デスクトップの200〜300W（仮定）に対して）',
+          '年間電気代：推定約5,400〜8,100円（平均20〜30W想定；31円/kWh）',
           '騒音：Appleの公表値はアイドル時5dBA。負荷時の値は非公表',
           'REST APIでLAN内の全デバイスからアクセス可能',
           '費用対効果分析：下記TCOセクションを参照',
@@ -1214,7 +1250,7 @@ uptime`,
         title: '新型Mac Mini（M6/M5 Pro）が優れたAIサーバーである理由',
         content: [
           'Appleは2026年8月25日、新型Mac Miniを発表しました。M6（¥149,800から、最大32GBユニファイドメモリ）とM5 Pro（24GBで¥299,800から、最大64GB）です。どちらも2026年9月22日から発売されています。静かな常時稼働のローカルAIサーバーで、32Bクラスのモデルを Whisper・RAG・音声アシスタントと一緒に常駐させたいなら、64GBのM5 Pro（¥479,800から）が選択肢です。LLM負荷時の消費電力は推定25〜55Wで、RTX 4070搭載デスクトップは200〜300Wと仮定しています。',
-          '推定年間電気代は、混合利用から軽い8B利用のMac Miniで約5,400〜8,100円、24時間フル負荷のGPUデスクトップで約54,000〜81,000円です（31円/kWh）。使い方の前提が異なるため、この差を同条件の節約額と考えないでください。費用の章では同じ前提で比較します。本ガイドは独立したベンチマークを使用していません。消費電力・性能の数値は、Appleの公表仕様と過去のApple Silicon Mac Mini世代に基づく推定であり、PromptQuorumの計測結果ではありません。',
+          '推定年間電気代は、混合利用から軽い8B利用のMac Miniで約5,400〜8,100円（平均20〜30W想定）、24時間フル負荷のGPUデスクトップで約54,000〜81,000円です（31円/kWh）。使い方の前提が異なるため、この差を同条件の節約額と考えないでください。費用の章では同じ前提で比較します。本ガイドは独立したベンチマークを使用していません。消費電力・性能の数値は、Appleの公表仕様と過去のApple Silicon Mac Mini世代に基づく推定であり、PromptQuorumの計測結果ではありません。25〜55WのLLM負荷が24時間続く場合は、年間約6,800〜15,000円になります。',
         ],
         tableFormat: true,
         columns: ['項目', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -1222,7 +1258,7 @@ uptime`,
           { '項目': 'ハードウェアコスト', 'Mac Mini M5 Pro': '64GBは¥479,800から', 'Desktop + RTX 4070': '¥180,000以上', 'Raspberry Pi 5': '約¥12,000' },
           { '項目': 'アイドル消費電力', 'Mac Mini M5 Pro': '8W（推定）', 'Desktop + RTX 4070': '50W', 'Raspberry Pi 5': '5W' },
           { '項目': 'LLM負荷時消費電力', 'Mac Mini M5 Pro': '25〜55W（推定）', 'Desktop + RTX 4070': '200〜300W（仮定）', 'Raspberry Pi 5': '不可能' },
-          { '項目': '年間電気代（31円/kWh）', 'Mac Mini M5 Pro': '約5,400〜8,100円（通常利用・推定）', 'Desktop + RTX 4070': '約54,000〜81,000円（24時間フル負荷）', 'Raspberry Pi 5': '約1,400円' },
+          { '項目': '年間電気代（31円/kWh）', 'Mac Mini M5 Pro': '約5,400〜8,100円（平均20〜30W・推定）', 'Desktop + RTX 4070': '約54,000〜81,000円（24時間フル負荷）', 'Raspberry Pi 5': '約1,400円' },
           { '項目': '騒音レベル', 'Mac Mini M5 Pro': 'アイドル時5dBA（Apple）', 'Desktop + RTX 4070': '構成による', 'Raspberry Pi 5': '静音' },
           { '項目': '最大モデルサイズ', 'Mac Mini M5 Pro': '32B。70B Q4はぎりぎり', 'Desktop + RTX 4070': '14B Q4程度（VRAM 12GB）', 'Raspberry Pi 5': '1〜3Bのみ' },
           { '項目': '常時稼働信頼性', 'Mac Mini M5 Pro': '未テスト', 'Desktop + RTX 4070': '未テスト', 'Raspberry Pi 5': '未テスト' },
@@ -1269,10 +1305,10 @@ curl http://localhost:11434/api/version`,
         title: 'ステップ2：ネットワークアクセスの設定',
         content: 'デフォルトでOllamaはlocalhostのみでリッスンします。これらの設定でLANに開放し、マルチモデルキャッシュを設定します。',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchdは~/.zshrcを読まないため、launchctlで設定します（再起動後は再実行）
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -1352,8 +1388,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # Option 2: Cloudflare Tunnel（Webアクセス）
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.mydomain.com
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.mydomain.com
+# URLを共有する前にCloudflare Accessポリシーを追加してください。ないと誰でもOllamaを使えます
+cloudflared tunnel run ai-server
 # https://ai.mydomain.com からどこでもアクセス可能`,
         codeLanguage: 'bash',
         note: 'セキュリティ警告：Ollamaを認証なしに直接インターネットに公開しないでください。Ollamaには組み込み認証がありません。Tailscale、アクセスポリシー付きCloudflare Tunnel、またはWireGuard VPNを使用してください。',
@@ -1368,7 +1416,7 @@ cloudflared tunnel route dns ai-server ai.mydomain.com
         title: 'ユースケース1：家族共用ホームAIサーバー',
         content: [
           'Mac Miniを収納スペースに置いて24/7稼働させます。ホームネットワーク上のすべてのデバイス — スマートフォン、タブレット、ノートPC — が同じOllamaインスタンスにAPIリクエストを送信します。iPhone、iPad、MacBookを持つ4人家族が同時に利用できます。',
-          'iPhoneはショートカット → macmini.local:11434へのPOSTを使用。MacBookユーザーはContinue.devまたはRaycast拡張機能を使用。OLLAMA_NUM_PARALLEL=2の設定で、2人の家族メンバーが同時にチャットできます。',
+          'iPhoneはショートカット → macmini.local:11434へのPOSTを使用。MacBookユーザーはVS CodeのClineまたはRaycast拡張機能を使用。OLLAMA_NUM_PARALLEL=2の設定で、2人の家族メンバーが同時にチャットできます。',
           'ChatGPT Plus 4名分は、本試算では月額約¥12,000（年額約¥144,000、仮定）です。共有のローカルサーバーはその一部の作業を引き受けられますが、ローカルの8BモデルはChatGPTと同等ではありません。',
         ],
       },
@@ -1376,13 +1424,18 @@ cloudflared tunnel route dns ai-server ai.mydomain.com
         id: 'usecases-rag',
         title: 'ユースケース2：プライベートRAGドキュメントQ&Aサーバー',
         content: 'スタック：Ollama（Llama 3.1 8B）+ nomic-embed-text + ChromaDB。すべてMac Mini上で動作し、LAN経由でアクセス可能。用途：家族の書類、法的契約書、技術マニュアル、レシピライブラリ、医療記録、研究論文。推論と検索はMac Mini上で自分のネットワーク内で実行されます。ただし、個々のツールがアップデートを確認する場合があります。',
-        codeBlock: `# ChromaDBをDockerでインストール
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # ドキュメントのインデックス作成（Python）
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -1400,8 +1453,8 @@ vectordb = Chroma.from_documents(
         title: 'ユースケース3：常時稼働音声アシスタント',
         content: [
           'Mac Mini上のスタック：whisper.cpp（Metal加速でのSTT）、Ollama Llama 3.1 8B（推論）、Piper TTS（音声出力）、WyomingプロトコルによるHome Assistant連携。',
-          'クライアントデバイス（Home Assistant経由のApple HomePod、または各部屋のRaspberry Piマイクアレイ）からウェイクワードで起動します。このハードウェアでのエンドツーエンド遅延は計測していません。選ぶモデルと設定によって変わります。',
-          '推定年間電気代：約5,400〜8,100円。音声処理は自分のMac上で実行されます（個々のツールがアップデート確認などのネットワーク通信を行う場合があります）。クラウドアシスタントとの差額でハードウェア代を回収できるとは考えないでください。',
+          'クライアントデバイス（Home Assistant Voice Preview Edition、または各部屋のRaspberry Piマイクアレイ）からウェイクワードで起動します。このハードウェアでのエンドツーエンド遅延は計測していません。選ぶモデルと設定によって変わります。',
+          '推定年間電気代：約5,400〜8,100円（平均20〜30W想定）。音声処理は自分のMac上で実行されます（個々のツールがアップデート確認などのネットワーク通信を行う場合があります）。クラウドアシスタントとの差額でハードウェア代を回収できるとは考えないでください。',
         ],
         items: [
           '詳細なセットアップ：[ローカル音声アシスタントの構築](/ja/power-local-llm/build-local-voice-assistant)',
@@ -1410,22 +1463,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: 'ユースケース4：プライベートコーディングエージェント（IDE連携）',
-        content: 'Continue.devをMac MiniのAPIを使うように設定します。DeepSeek Coder V2（16B）はMac Mini上のOllamaで動くため、モデルの推論は自分のハードウェア上で行われます（拡張機能やエディタがテレメトリ送信や更新確認を行う場合があるので、設定を確認してください）。',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'VS Code拡張機能のClineをMac MiniのAPIを使うように設定します。Continue.devは開発が終了しています。Clineのチームは2026年12月16日にReplitに加わりましたが（[発表](https://www.replit.com/news/replit-acquires-cline)）、オープンソースの拡張機能は引き続きローカルのOllamaで使えます。DeepSeek Coder V2（16B）はMac Mini上のOllamaで動くため、モデルの推論は自分のハードウェア上で行われます（拡張機能やエディタがテレメトリ送信や更新確認を行う場合があるので、設定を確認してください）。',
+        codeBlock: `# ノートPCのVS Code：Cline拡張機能 > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           'ユーザーごとのモデル利用料は不要（GitHub Copilot Proの表示価格は1人あたり月約10米ドル）。ハードウェアと電気代はかかります',
           '推論はクラウドのモデルサービスではなく自分のハードウェア上で実行',
           'モデルと拡張機能をインストールしてオフライン用に設定すれば、インターネットなしでも動作できます',
-          'ローカルAPI経由でContinue.devと連携可能',
+          'ローカルAPI経由でClineと連携可能',
         ],
       },
       monitoring: {
@@ -1448,7 +1496,7 @@ vectordb = Chroma.from_documents(
           'ベンチレーション：開放されたスペース推奨 — 閉じた収納は不可',
           'SSD耐久性：お使いの構成の耐久性定格を確認してください。摩耗は書き込み量に依存します',
         ],
-        note: '混合利用から8B利用の推定年間電気代：約5,400〜8,100円。これらは推定値であり、実測値ではありません。',
+        note: '混合利用から8B利用の推定年間電気代：約5,400〜8,100円（平均20〜30W想定）。これらは推定値であり、実測値ではありません。',
         image: '',
         imageCaption: '',
       },
@@ -1541,9 +1589,9 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-zh.webp',
     title: 'Mac Mini M6作为本地AI服务器 2026：全天候LLM、Whisper、RAG与语音助手',
     seoTitle: 'Mac Mini M6/M5 Pro：24/7 AI服务器',
-    intro: 'Apple已于2026年8月25日发布新款Mac Mini：M6芯片（起售价$899，统一内存最高32GB）和M5 Pro芯片（24GB版起售价$1,699，最高64GB；最便宜的64GB机型为$2,699）。两者均已于2026年9月22日上市。本指南介绍如何在一台安静、全天候运行的本地AI服务器上运行Ollama LLM、Whisper STT、RAG管道与语音助手，包括硬件配置、设置方法和成本效益分析。预估年度电费：$26–39。',
-    metaDescription: '在新款Mac Mini M6或M5 Pro上配置本地AI服务器。预估功耗25～55W，年电费约$26–39（估算值）。涵盖Ollama、Whisper、RAG、语音助手的设置与5年成本比较。',
-    twitterDescription: 'Mac Mini M5 Pro 64GB：安静的本地AI服务器。LLM+Whisper+RAG全天候运行，预估年电费约$26–39（估算）。完整指南。',
+    intro: 'Apple已于2026年8月25日发布新款Mac Mini：M6芯片（起售价$899，统一内存最高32GB）和M5 Pro芯片（24GB版起售价$1,699，最高64GB；最便宜的64GB机型为$2,699）。两者均已于2026年9月22日上市。本指南介绍如何在一台安静、全天候运行的本地AI服务器上运行Ollama LLM、Whisper STT、RAG管道与语音助手，包括硬件配置、设置方法和成本效益分析。预估年度电费：$26–39（按平均20–30W）。',
+    metaDescription: '在新款Mac Mini M6或M5 Pro上配置本地AI服务器。预估功耗25～55W，年电费约$26–39（按平均20–30W；估算值）。涵盖Ollama、Whisper、RAG、语音助手的设置与5年成本比较。',
+    twitterDescription: 'Mac Mini M5 Pro 64GB：安静的本地AI服务器。LLM+Whisper+RAG全天候运行，预估年电费约$26–39（按平均20–30W；估算）。完整指南。',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
     ctaText: 'Mac Mini AI服务器已搭建完成？用PromptQuorum将您本地Llama或DeepSeek的回答与GPT-4、Claude、Gemini等22个模型一键对比——验证您的自托管方案是否达到云服务品质。',
@@ -1554,7 +1602,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini本地AI服务器',
     targetKeywords: ['Mac Mini AI服务器', '全天候LLM', '本地AI基础设施', 'Ollama常驻', 'Mac Mini M6服务器', 'Mac Mini M5 Pro服务器'],
-    leadAnswerBlock: '**64GB的Mac Mini M5 Pro起售价$2,699（15核CPU，512GB SSD），18核CPU加1TB版本为$3,199（Apple美国在线商店，2026年11月28日核对，不含税）；$1,699的M5 Pro基础版只有24GB。如果希望32B级模型与Whisper、RAG和语音助手同时常驻内存，请选64GB。如果8B模型就够用，32GB的Mac Mini M6（含512GB为$1,499）便宜$1,200，按本指南给出的模型大小估算，应能容纳同样的四项服务（估算，未经测试）。LLM负载下功耗估计25–55W，年电费约$26–39。PromptQuorum未实测过这款硬件。**',
+    leadAnswerBlock: '**64GB的Mac Mini M5 Pro起售价$2,699（15核CPU，512GB SSD），18核CPU加1TB版本为$3,199（Apple美国在线商店，2026年11月28日核对，不含税）；$1,699的M5 Pro基础版只有24GB。如果希望32B级模型与Whisper、RAG和语音助手同时常驻内存，请选64GB。如果8B模型就够用，32GB的Mac Mini M6（含512GB为$1,499）便宜$1,200，按本指南给出的模型大小估算，应能容纳同样的四项服务（估算，未经测试）。LLM负载下功耗估计25–55W，年电费约$26–39（按平均20–30W）。PromptQuorum未实测过这款硬件。**',
     nextStep: {
       text: '准备好在Mac Mini M6或M5 Pro上设置Ollama了吗？这是完整的安装指南。',
       label: 'Mac上的Ollama — 设置指南2026 →',
@@ -1563,12 +1611,12 @@ uptime`,
     quickAnswerTop: {
       zh: {
         question: '为什么新款Mac Mini适合作为本地AI服务器？',
-        answer: '它体积小，待机时安静（Apple标称5 dBA），LLM负载下功耗估计25–55W，年电费约$26–39。64GB的M5 Pro（$2,699起）可容纳32B级模型以及Whisper、RAG和语音助手。如果使用8B模型，32GB的M6（含512GB为$1,499）应足以运行同样的服务（估算）。2026年9月22日起已上市。',
+        answer: '它体积小，待机时安静（Apple标称5 dBA），LLM负载下功耗估计25–55W，年电费约$26–39（按平均20–30W）。64GB的M5 Pro（$2,699起）可容纳32B级模型以及Whisper、RAG和语音助手。如果使用8B模型，32GB的M6（含512GB为$1,499）应足以运行同样的服务（估算）。2026年9月22日起已上市。',
         bullets: [
           'M5 Pro 64GB：$2,699起（15核，512GB）；18核加1TB为$3,199',
           'M6：$899起（16GB）；32GB加512GB为$1,499',
-          '功耗：25–55W（相比GPU台式机300W以上）',
-          '年电费：预估$26–39（相比GPU的$263–394，按$0.15/kWh）',
+          '功耗：25–55W（相比GPU台式机假设的200–300W）',
+          '年电费：预估$26–39（按平均20–30W；相比GPU的$263–394，按$0.15/kWh）',
           '噪音：Apple标称待机5 dBA，未公布负载下数值',
           'REST API可供LAN内所有设备访问',
           '成本效益分析：见下方TCO部分',
@@ -1594,7 +1642,7 @@ uptime`,
         title: '为何新款Mac Mini（M6/M5 Pro）是理想的AI服务器',
         content: [
           'Apple已于2026年8月25日发布新款Mac Mini：M6（起售价$899，统一内存最高32GB）和M5 Pro（24GB版起售价$1,699，最高64GB）。两者均已于2026年9月22日上市。作为安静的全天候本地AI服务器，如果希望32B级模型与Whisper、RAG和语音助手同时常驻，可选64GB的M5 Pro（$2,699起）。LLM负载下功耗估计25–55W；RTX 4070台式机按200–300W假设。',
-          'Mac Mini在混合到轻度8B使用下，年电费约$26–39；GPU台式机全天24小时满载则为$263–394（按$0.15/kWh）。两者使用强度不同，因此不能把差额当作同等条件下的节省。成本章节按相同假设比较两者。本指南未使用独立基准测试数据；功耗与性能数据是基于Apple公布规格和以往Apple Silicon Mac Mini世代的估算，并非PromptQuorum实测结果。',
+          'Mac Mini在混合到轻度8B使用下，年电费约$26–39（按平均20–30W）；GPU台式机全天24小时满载则为$263–394（按$0.15/kWh）。两者使用强度不同，因此不能把差额当作同等条件下的节省。成本章节按相同假设比较两者。本指南未使用独立基准测试数据；功耗与性能数据是基于Apple公布规格和以往Apple Silicon Mac Mini世代的估算，并非PromptQuorum实测结果。如果全天持续处于25–55W的LLM负载，年电费约为$33–72。',
         ],
         tableFormat: true,
         columns: ['属性', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -1602,7 +1650,7 @@ uptime`,
           { '属性': '硬件成本', 'Mac Mini M5 Pro': '64GB版$2,699起', 'Desktop + RTX 4070': '$1,200起', 'Raspberry Pi 5': '$80' },
           { '属性': '待机功耗', 'Mac Mini M5 Pro': '8W（估算）', 'Desktop + RTX 4070': '50W', 'Raspberry Pi 5': '5W' },
           { '属性': 'LLM负载功耗', 'Mac Mini M5 Pro': '25–55W（估算）', 'Desktop + RTX 4070': '200–300W（假设）', 'Raspberry Pi 5': '无法运行' },
-          { '属性': '年度电费（$0.15/kWh）', 'Mac Mini M5 Pro': '$26–39（常规使用，估算）', 'Desktop + RTX 4070': '$263–394（全天满载）', 'Raspberry Pi 5': '约$7' },
+          { '属性': '年度电费（$0.15/kWh）', 'Mac Mini M5 Pro': '$26–39（平均20–30W，估算）', 'Desktop + RTX 4070': '$263–394（全天满载）', 'Raspberry Pi 5': '约$7' },
           { '属性': '噪音水平', 'Mac Mini M5 Pro': '待机5 dBA（Apple）', 'Desktop + RTX 4070': '取决于配置', 'Raspberry Pi 5': '静音' },
           { '属性': '最大模型尺寸', 'Mac Mini M5 Pro': '32B；70B Q4仅勉强', 'Desktop + RTX 4070': '约14B Q4（12GB显存）', 'Raspberry Pi 5': '仅1–3B' },
           { '属性': '全天候可靠性', 'Mac Mini M5 Pro': '未测试', 'Desktop + RTX 4070': '未测试', 'Raspberry Pi 5': '未测试' },
@@ -1649,10 +1697,10 @@ curl http://localhost:11434/api/version`,
         title: '第二步：配置网络访问',
         content: '默认情况下，Ollama仅监听localhost。这些设置将其开放到LAN并配置多模型缓存。',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd 不读取 ~/.zshrc，请用 launchctl 设置变量（重启后需重新执行）
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -1732,8 +1780,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # 方案2：Cloudflare Tunnel（Web访问）
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.yourdomain.com
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.yourdomain.com
+# 分享网址前请添加 Cloudflare Access 策略，否则任何人都能使用你的 Ollama
+cloudflared tunnel run ai-server
 # 从任何地方通过 https://ai.yourdomain.com 访问`,
         codeLanguage: 'bash',
         note: '安全警告：切勿将Ollama直接暴露在公网上而不加认证。Ollama没有内置认证。请使用Tailscale、带访问策略的Cloudflare Tunnel或WireGuard VPN。',
@@ -1748,7 +1808,7 @@ cloudflared tunnel route dns ai-server ai.yourdomain.com
         title: '场景一：家庭AI服务器',
         content: [
           'Mac Mini放在储物间24/7运行。家庭网络上的所有设备——手机、平板、笔记本——都向同一个Ollama实例发送API请求。4人家庭的iPhone、iPad和MacBook可同时使用。',
-          'iPhone使用快捷指令 → POST到macmini.local:11434。MacBook用户使用Continue.dev或Raycast扩展。设置OLLAMA_NUM_PARALLEL=2后，两位家庭成员可同时聊天。',
+          'iPhone使用快捷指令 → POST到macmini.local:11434。MacBook用户使用VS Code中的Cline或Raycast扩展。设置OLLAMA_NUM_PARALLEL=2后，两位家庭成员可同时聊天。',
           '四份ChatGPT Plus订阅约$80/月（$960/年）。共享的本地服务器可以分担其中部分任务，但本地8B模型并不等同于ChatGPT。',
         ],
       },
@@ -1756,13 +1816,18 @@ cloudflared tunnel route dns ai-server ai.yourdomain.com
         id: 'usecases-rag',
         title: '场景二：私有RAG文档问答服务器',
         content: '技术栈：Ollama（Llama 3.1 8B）+ nomic-embed-text + ChromaDB。全部运行在Mac Mini上，通过LAN访问。用途：家庭文档、法律合同、技术手册、食谱库、医疗记录、研究论文。推理和搜索在你自己网络内的Mac Mini上运行；个别工具仍可能检查更新。',
-        codeBlock: `# 通过Docker安装ChromaDB
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # 索引文档（Python）
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -1780,8 +1845,8 @@ vectordb = Chroma.from_documents(
         title: '场景三：全天候语音助手',
         content: [
           'Mac Mini上的技术栈：whisper.cpp（Metal加速STT）、Ollama Llama 3.1 8B（推理）、Piper TTS（语音输出）、Wyoming协议（Home Assistant集成）。',
-          '通过客户端设备（经Home Assistant的Apple HomePod，或各房间的Raspberry Pi麦克风阵列）用唤醒词触发。本硬件的端到端延迟未经实测，取决于所选模型和设置。',
-          '预估年电费约$26–39。语音处理在你自己的Mac上运行（个别工具仍可能进行联网请求，例如检查更新）。不要指望相对云端助手的电费差额能收回硬件成本。',
+          '通过客户端设备（Home Assistant Voice Preview Edition，或各房间的Raspberry Pi麦克风阵列）用唤醒词触发。本硬件的端到端延迟未经实测，取决于所选模型和设置。',
+          '预估年电费约$26–39（按平均20–30W）。语音处理在你自己的Mac上运行（个别工具仍可能进行联网请求，例如检查更新）。不要指望相对云端助手的电费差额能收回硬件成本。',
         ],
         items: [
           '详细设置指南：[构建本地语音助手](/zh/power-local-llm/build-local-voice-assistant)',
@@ -1790,22 +1855,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: '场景四：私有编程助手（IDE集成）',
-        content: '将Continue.dev配置为使用Mac Mini的API。DeepSeek Coder V2（16B）通过Mac Mini上的Ollama运行，因此模型推理在你自己的硬件上进行（扩展和编辑器仍可能发送遥测或检查更新，请检查它们的设置）。',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: '将 VS Code 扩展 Cline 配置为使用 Mac Mini 的 API。Continue.dev 已停止开发。Cline 团队于2026年12月16日加入 Replit（[公告](https://www.replit.com/news/replit-acquires-cline)），开源扩展仍可配合本地 Ollama 使用。DeepSeek Coder V2（16B）通过Mac Mini上的Ollama运行，因此模型推理在你自己的硬件上进行（扩展和编辑器仍可能发送遥测或检查更新，请检查它们的设置）。',
+        codeBlock: `# 笔记本上的 VS Code：Cline 扩展 > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           '无需按用户支付模型费用（GitHub Copilot Pro标价约每用户$10/月）；硬件和电费仍需支出',
           '推理在你自己的硬件上运行，而非云端模型服务',
           '在模型和扩展安装完毕并按离线方式设置后，可在无网络时使用',
-          '可通过本地API与Continue.dev配合使用',
+          '可通过本地API与Cline配合使用',
         ],
       },
       monitoring: {
@@ -1828,7 +1888,7 @@ vectordb = Chroma.from_documents(
           '通风：建议开放空间放置——不要放入密闭柜',
           'SSD耐久度：请查看你所选配置的耐久度额定值；磨损取决于写入量',
         ],
-        note: '混合到8B使用的预估年电费：$26–39。这些数据为估算值，并非实测结果。',
+        note: '混合到8B使用的预估年电费：$26–39（按平均20–30W）。这些数据为估算值，并非实测结果。',
         image: '',
         imageCaption: '',
       },
@@ -1921,9 +1981,9 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-es.webp',
     title: 'Mac Mini M6 como servidor de IA local: LLM, Whisper, RAG y asistente de voz 24/7',
     seoTitle: 'Mac Mini M6/M5 Pro como servidor de IA 24/7',
-    intro: 'Apple presentó el nuevo Mac Mini el 25 de agosto de 2026: el chip M6 (desde $899, hasta 32 GB de memoria unificada) y el chip M5 Pro (desde $1.699 con 24 GB, hasta 64 GB; el modelo de 64 GB más barato cuesta $2.699). Ambos están a la venta desde el 22 de septiembre de 2026. Esta guía repasa la configuración de hardware, la instalación y el análisis coste-beneficio para ejecutar Ollama LLM, Whisper STT, un pipeline RAG y un asistente de voz en un servidor de IA local silencioso y siempre activo. Coste eléctrico estimado: $26–39 al año.',
-    metaDescription: 'Un servidor de IA siempre activo en el nuevo Mac Mini M6 o M5 Pro: Estimado: 25–55 W, unos $26–39/año de luz (estimaciones, no medidas). Ollama, Whisper STT, RAG y asistente de voz. Diseñado para operación continua.',
-    twitterDescription: 'Mac Mini M5 Pro 64 GB: un servidor de IA local silencioso. LLM + Whisper + RAG siempre activo, unos $26–39/año estimados en electricidad. Guía completa.',
+    intro: 'Apple presentó el nuevo Mac Mini el 25 de agosto de 2026: el chip M6 (desde $899, hasta 32 GB de memoria unificada) y el chip M5 Pro (desde $1.699 con 24 GB, hasta 64 GB; el modelo de 64 GB más barato cuesta $2.699). Ambos están a la venta desde el 22 de septiembre de 2026. Esta guía repasa la configuración de hardware, la instalación y el análisis coste-beneficio para ejecutar Ollama LLM, Whisper STT, un pipeline RAG y un asistente de voz en un servidor de IA local silencioso y siempre activo. Coste eléctrico estimado: $26–39 al año (media de 20–30 W).',
+    metaDescription: 'Un servidor de IA siempre activo en el nuevo Mac Mini M6 o M5 Pro: Estimado: 25–55 W, unos $26–39/año de luz (media de 20–30 W; estimaciones, no medidas). Ollama, Whisper STT, RAG y asistente de voz. Diseñado para operación continua.',
+    twitterDescription: 'Mac Mini M5 Pro 64 GB: un servidor de IA local silencioso. LLM + Whisper + RAG siempre activo, unos $26–39/año estimados en electricidad (media de 20–30 W). Guía completa.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
     ctaText: '¿Ya tienes tu servidor de IA Mac Mini funcionando? Compara las respuestas de tu Llama o DeepSeek local con GPT-4, Claude, Gemini y otros 22 modelos en un solo envío con PromptQuorum — verifica que tu configuración autoalojada entrega respuestas de calidad cloud para tus casos de uso.',
@@ -1934,7 +1994,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini servidor de IA local',
     targetKeywords: ['Mac Mini servidor IA', 'LLM siempre activo', 'infraestructura IA local', 'Ollama siempre activo', 'Mac Mini M6 servidor', 'Mac Mini M5 Pro servidor'],
-    leadAnswerBlock: '**Un Mac Mini M5 Pro de 64 GB cuesta desde $2.699 (CPU de 15 núcleos, SSD de 512 GB) y $3.199 con CPU de 18 núcleos y 1 TB (Apple Store de EE. UU., consultado el 28 de noviembre de 2026, sin impuestos); la base M5 Pro de $1.699 tiene 24 GB. Elige 64 GB si quieres tener cargado un modelo de clase 32B junto con Whisper, RAG y un asistente de voz. Si te basta un modelo 8B, un Mac Mini M6 de 32 GB ($1.499 con 512 GB) cuesta $1.200 menos y, según las cifras de tamaño de esta guía, debería dar cabida a los mismos cuatro servicios (estimación sin probar). El consumo con carga LLM se estima en 25–55 W y la electricidad en $26–39 al año. PromptQuorum no ha medido este hardware.**',
+    leadAnswerBlock: '**Un Mac Mini M5 Pro de 64 GB cuesta desde $2.699 (CPU de 15 núcleos, SSD de 512 GB) y $3.199 con CPU de 18 núcleos y 1 TB (Apple Store de EE. UU., consultado el 28 de noviembre de 2026, sin impuestos); la base M5 Pro de $1.699 tiene 24 GB. Elige 64 GB si quieres tener cargado un modelo de clase 32B junto con Whisper, RAG y un asistente de voz. Si te basta un modelo 8B, un Mac Mini M6 de 32 GB ($1.499 con 512 GB) cuesta $1.200 menos y, según las cifras de tamaño de esta guía, debería dar cabida a los mismos cuatro servicios (estimación sin probar). El consumo con carga LLM se estima en 25–55 W y la electricidad en $26–39 al año (media de 20–30 W). PromptQuorum no ha medido este hardware.**',
     nextStep: {
       text: '¿Listo para configurar Ollama en tu Mac Mini M6 o M5 Pro? Aquí tienes la guía completa de instalación.',
       label: 'Ollama en Mac — Guía de configuración 2026 →',
@@ -1943,12 +2003,12 @@ uptime`,
     quickAnswerTop: {
       es: {
         question: '¿Por qué es el nuevo Mac Mini un buen servidor de IA local?',
-        answer: 'Es pequeño, silencioso en reposo (Apple indica 5 dBA) y consume unos 25–55 W estimados con carga LLM, alrededor de $26–39 al año en electricidad. Un M5 Pro de 64 GB (desde $2.699) tiene sitio para un modelo de clase 32B más Whisper, RAG y asistente de voz. Con un modelo 8B, un M6 de 32 GB ($1.499 con 512 GB) debería bastar para los mismos servicios (estimación). A la venta desde el 22 de septiembre de 2026.',
+        answer: 'Es pequeño, silencioso en reposo (Apple indica 5 dBA) y consume unos 25–55 W estimados con carga LLM, alrededor de $26–39 al año (media de 20–30 W) en electricidad. Un M5 Pro de 64 GB (desde $2.699) tiene sitio para un modelo de clase 32B más Whisper, RAG y asistente de voz. Con un modelo 8B, un M6 de 32 GB ($1.499 con 512 GB) debería bastar para los mismos servicios (estimación). A la venta desde el 22 de septiembre de 2026.',
         bullets: [
           'M5 Pro 64 GB: desde $2.699 (15 núcleos, 512 GB); $3.199 con 18 núcleos y 1 TB',
           'M6: desde $899 (16 GB); 32 GB con 512 GB cuesta $1.499',
-          'Consumo: 25–55 W previstos (frente a 300 W+ de un PC con GPU)',
-          'Electricidad anual: estimada en $26–39 (frente a $263–394 de una GPU)',
+          'Consumo: 25–55 W previstos (frente a los 200–300 W supuestos de un PC con GPU)',
+          'Electricidad anual: estimada en $26–39 (media de 20–30 W; frente a $263–394 de una GPU)',
           'Ruido: Apple indica 5 dBA en reposo y no publica ningún dato con carga',
           'API REST accesible desde todos los dispositivos de la LAN',
           'Análisis coste-beneficio: ver la sección de TCO más abajo',
@@ -1974,7 +2034,7 @@ uptime`,
         title: 'Por qué el nuevo Mac Mini (M6/M5 Pro) es un servidor de IA ideal',
         content: [
           'Apple presentó el nuevo Mac Mini el 25 de agosto de 2026: el M6 (desde $899, hasta 32 GB de memoria unificada) y el M5 Pro (desde $1.699 con 24 GB, hasta 64 GB). Ambos están a la venta desde el 22 de septiembre de 2026. Como servidor de IA local silencioso y siempre activo, el M5 Pro de 64 GB (desde $2.699) es la opción si quieres tener cargado un modelo de clase 32B junto con Whisper, RAG y un asistente de voz. El consumo estimado con carga LLM es de 25–55 W, frente a 200–300 W supuestos para un PC con RTX 4070.',
-          'Coste eléctrico anual estimado: $26–39 para el Mac Mini en uso mixto o con un 8B ligero, frente a $263–394 de un equipo de sobremesa con GPU a plena carga las 24 horas (a $0,15/kWh). Son perfiles de uso distintos, así que la diferencia no es un ahorro en igualdad de condiciones; el apartado de costes compara ambos con el mismo supuesto. Esta guía no usa benchmarks independientes; las cifras de consumo y rendimiento son estimaciones basadas en las especificaciones publicadas por Apple y en generaciones anteriores del Mac Mini con Apple Silicon, no resultados medidos por PromptQuorum.',
+          'Coste eléctrico anual estimado: $26–39 (media de 20–30 W) para el Mac Mini en uso mixto o con un 8B ligero, frente a $263–394 de un equipo de sobremesa con GPU a plena carga las 24 horas (a $0,15/kWh). Son perfiles de uso distintos, así que la diferencia no es un ahorro en igualdad de condiciones; el apartado de costes compara ambos con el mismo supuesto. Esta guía no usa benchmarks independientes; las cifras de consumo y rendimiento son estimaciones basadas en las especificaciones publicadas por Apple y en generaciones anteriores del Mac Mini con Apple Silicon, no resultados medidos por PromptQuorum. Con la carga LLM de 25–55 W las 24 horas serían unos $33–72 al año.',
         ],
         tableFormat: true,
         columns: ['Propiedad', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -1982,7 +2042,7 @@ uptime`,
           { 'Propiedad': 'Coste de hardware', 'Mac Mini M5 Pro': '64 GB desde $2.699', 'Desktop + RTX 4070': '$1.200+', 'Raspberry Pi 5': '$80' },
           { 'Propiedad': 'Consumo (reposo)', 'Mac Mini M5 Pro': '8 W (estimado)', 'Desktop + RTX 4070': '50 W', 'Raspberry Pi 5': '5 W' },
           { 'Propiedad': 'Consumo (carga LLM)', 'Mac Mini M5 Pro': '25–55 W (estimado)', 'Desktop + RTX 4070': '200–300 W (supuesto)', 'Raspberry Pi 5': 'N/A (demasiado pequeño)' },
-          { 'Propiedad': 'Electricidad anual', 'Mac Mini M5 Pro': '$26–39 (uso típico, estimado)', 'Desktop + RTX 4070': '$263–394 (plena carga 24/7)', 'Raspberry Pi 5': '~$7' },
+          { 'Propiedad': 'Electricidad anual', 'Mac Mini M5 Pro': '$26–39 (media 20–30 W, estimado)', 'Desktop + RTX 4070': '$263–394 (plena carga 24/7)', 'Raspberry Pi 5': '~$7' },
           { 'Propiedad': 'Nivel de ruido', 'Mac Mini M5 Pro': '5 dBA en reposo (Apple)', 'Desktop + RTX 4070': 'Según el montaje', 'Raspberry Pi 5': 'Silencioso' },
           { 'Propiedad': 'Tamaño máximo de modelo', 'Mac Mini M5 Pro': '32B; 70B Q4 muy justo', 'Desktop + RTX 4070': 'unos 14B Q4 (12 GB VRAM)', 'Raspberry Pi 5': 'Solo 1–3B' },
           { 'Propiedad': 'Fiabilidad siempre activo', 'Mac Mini M5 Pro': 'Sin probar', 'Desktop + RTX 4070': 'Sin probar', 'Raspberry Pi 5': 'Sin probar' },
@@ -2029,10 +2089,10 @@ curl http://localhost:11434/api/version`,
         title: 'Paso 2: Configurar el acceso en red',
         content: 'Por defecto, Ollama solo escucha en localhost. Estos ajustes lo abren a tu LAN y configuran el caché multi-modelo.',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd ignora ~/.zshrc: define las variables con launchctl (repite tras reiniciar)
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -2114,8 +2174,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # Opción 2: Cloudflare Tunnel (Acceso web)
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.tudominio.com
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.tudominio.com
+# Antes de compartir la URL, añade una política de Cloudflare Access; sin ella cualquiera puede usar tu Ollama
+cloudflared tunnel run ai-server
 # Accesible en https://ai.tudominio.com desde cualquier lugar`,
         codeLanguage: 'bash',
         note: 'Seguridad: nunca expongas Ollama directamente a internet sin autenticación. Ollama no tiene autenticación integrada. Usa Tailscale, Cloudflare Tunnel con políticas de acceso o WireGuard VPN.',
@@ -2130,7 +2202,7 @@ cloudflared tunnel route dns ai-server ai.tudominio.com
         title: 'Caso de uso 1: Servidor de IA familiar para el hogar',
         content: [
           'El Mac Mini está en un armario funcionando 24/7. Todos los dispositivos de la red doméstica — teléfonos, tabletas, portátiles — envían solicitudes API a la misma instancia de Ollama. Una familia de 4 personas con iPhones, iPads y MacBooks lo usan simultáneamente.',
-          'Los iPhone usan Atajos → POST a macmini.local:11434. Los usuarios de MacBook usan Continue.dev o extensiones de Raycast. Ajusta OLLAMA_NUM_PARALLEL=2 para que dos miembros de la familia puedan chatear simultáneamente con Llama 3.1 8B.',
+          'Los iPhone usan Atajos → POST a macmini.local:11434. Los usuarios de MacBook usan Cline en VS Code o extensiones de Raycast. Ajusta OLLAMA_NUM_PARALLEL=2 para que dos miembros de la familia puedan chatear simultáneamente con Llama 3.1 8B.',
           'Cuatro suscripciones a ChatGPT Plus cuestan unos $80/mes ($960/año). Un servidor local compartido puede asumir parte de esas tareas, pero los modelos 8B locales no equivalen a ChatGPT.',
         ],
       },
@@ -2138,13 +2210,18 @@ cloudflared tunnel route dns ai-server ai.tudominio.com
         id: 'usecases-rag',
         title: 'Caso de uso 2: Servidor privado de preguntas y respuestas sobre documentos con RAG',
         content: 'Pila: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. Todo ejecutándose en el Mac Mini, accesible desde la LAN. Casos de uso: documentos familiares, contratos legales, manuales técnicos, biblioteca de recetas, historial médico, artículos de investigación. La inferencia y la búsqueda se ejecutan en el Mac Mini dentro de tu propia red; algunas herramientas aún pueden buscar actualizaciones.',
-        codeBlock: `# Install ChromaDB via Docker
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Index documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -2162,8 +2239,8 @@ vectordb = Chroma.from_documents(
         title: 'Caso de uso 3: Asistente de voz siempre activo',
         content: [
           'Pila en Mac Mini: whisper.cpp para STT (acelerado con Metal), Ollama Llama 3.1 8B para el razonamiento, Piper TTS para la salida de voz, protocolo Wyoming para la integración con Home Assistant.',
-          'Activado por palabra de activación desde dispositivos cliente (Apple HomePod vía Home Assistant, o matrices de micrófonos con Raspberry Pi). La latencia de extremo a extremo no se ha medido en este hardware; depende de los modelos y ajustes que elijas.',
-          'Electricidad anual estimada: $26–39. El procesamiento de voz se ejecuta en tu propio Mac (algunas herramientas aún pueden hacer llamadas de red, por ejemplo para buscar actualizaciones). No cuentes con que la diferencia frente a un asistente en la nube pague el hardware.',
+          'Activado por palabra de activación desde dispositivos cliente (Home Assistant Voice Preview Edition o matrices de micrófonos con Raspberry Pi). La latencia de extremo a extremo no se ha medido en este hardware; depende de los modelos y ajustes que elijas.',
+          'Electricidad anual estimada: $26–39 (media de 20–30 W). El procesamiento de voz se ejecuta en tu propio Mac (algunas herramientas aún pueden hacer llamadas de red, por ejemplo para buscar actualizaciones). No cuentes con que la diferencia frente a un asistente en la nube pague el hardware.',
         ],
         items: [
           'Ver configuración detallada: [Crear un asistente de voz local](/es/power-local-llm/build-local-voice-assistant)',
@@ -2172,22 +2249,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: 'Caso de uso 4: Agente de código privado (integración con IDE)',
-        content: 'Configura Continue.dev para usar la API del Mac Mini. DeepSeek Coder V2 de 16B se ejecuta con Ollama en el Mac Mini, así que la inferencia del modelo ocurre en tu propio hardware (las extensiones y los editores aún pueden enviar telemetría o buscar actualizaciones; revisa sus ajustes).',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'Configura la extensión Cline de VS Code para usar la API del Mac Mini. Continue.dev ya no se desarrolla. El equipo de Cline se incorporó a Replit el 16 de diciembre de 2026 ([anuncio](https://www.replit.com/news/replit-acquires-cline)); la extensión de código abierto sigue funcionando con un Ollama local. DeepSeek Coder V2 de 16B se ejecuta con Ollama en el Mac Mini, así que la inferencia del modelo ocurre en tu propio hardware (las extensiones y los editores aún pueden enviar telemetría o buscar actualizaciones; revisa sus ajustes).',
+        codeBlock: `# VS Code en el portátil: extensión Cline > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           'Sin cuota de modelo por usuario (GitHub Copilot Pro figura a unos $10/mes por usuario); el hardware y la electricidad siguen costando dinero',
           'La inferencia se ejecuta en tu propio hardware, no en un servicio de modelos en la nube',
           'Puede funcionar sin internet una vez instalados los modelos y extensiones y configurados para uso sin conexión',
-          'Funciona con Continue.dev mediante la API local',
+          'Funciona con Cline mediante la API local',
         ],
       },
       monitoring: {
@@ -2210,7 +2282,7 @@ vectordb = Chroma.from_documents(
           'Ventilación: se recomienda espacio abierto — no colocar en un armario cerrado',
           'Durabilidad del SSD: consulta la clasificación de resistencia de tu configuración; el desgaste depende del volumen de escritura',
         ],
-        note: 'Electricidad anual estimada para uso mixto o con 8B: $26–39. Son estimaciones, no mediciones.',
+        note: 'Electricidad anual estimada para uso mixto o con 8B: $26–39 (media de 20–30 W). Son estimaciones, no mediciones.',
         image: '',
         imageCaption: '',
       },
@@ -2316,8 +2388,8 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-ar.webp',
     title: '⁨Mac Mini M6⁩ كخادم ذكاء اصطناعي محلي ⁨2026⁩: ⁨LLM⁩ و⁨Whisper⁩ و⁨RAG⁩ ومساعد صوتي ⁨24/7⁩',
     seoTitle: '⁨Mac Mini M6⁩/⁨M5 Pro⁩ خادم ذكاء محلي: ⁨24/7⁩',
-    intro: 'أعلنت Apple عن جهاز Mac Mini الجديد في 25 أغسطس 2026: شريحة M6 (بسعر يبدأ من 899 دولارًا، ذاكرة موحدة حتى 32 GB) وشريحة M5 Pro (بسعر يبدأ من 1,699 دولارًا مع 24 GB، وحتى 64 GB؛ وأرخص طراز بسعة 64 GB سعره 2,699 دولارًا). يتوفر كلاهما منذ 22 سبتمبر 2026. يغطي هذا الدليل تهيئة العتاد والإعداد وتحليل التكاليف والفوائد لتشغيل Ollama LLM وWhisper STT وخط معالجة RAG ومساعد صوتي على خادم ذكاء اصطناعي محلي هادئ ودائم التشغيل. تكلفة الكهرباء المقدَّرة: 26–39 دولارًا سنويًا.',
-    metaDescription: '⁨خادم ذكاء اصطناعي محلي دائم التشغيل على جهاز Mac Mini M6⁩ أو ⁨M5 Pro⁩ الجديد. ⁨25⁩–⁨55⁩ واط (تقديريًا)، نحو ⁨26⁩–⁨39⁩ دولارًا سنويًا (تقديرات وليست قياسات). ⁨Ollama⁩ و⁨Whisper STT⁩ و⁨RAG⁩ ومساعد صوتي. مصمم للتشغيل المتواصل.',
+    intro: 'أعلنت Apple عن جهاز Mac Mini الجديد في 25 أغسطس 2026: شريحة M6 (بسعر يبدأ من 899 دولارًا، ذاكرة موحدة حتى 32 GB) وشريحة M5 Pro (بسعر يبدأ من 1,699 دولارًا مع 24 GB، وحتى 64 GB؛ وأرخص طراز بسعة 64 GB سعره 2,699 دولارًا). يتوفر كلاهما منذ 22 سبتمبر 2026. يغطي هذا الدليل تهيئة العتاد والإعداد وتحليل التكاليف والفوائد لتشغيل Ollama LLM وWhisper STT وخط معالجة RAG ومساعد صوتي على خادم ذكاء اصطناعي محلي هادئ ودائم التشغيل. تكلفة الكهرباء المقدَّرة: 26–39 دولارًا سنويًا (بمتوسط 20–30 واط).',
+    metaDescription: '⁨خادم ذكاء اصطناعي محلي دائم التشغيل على جهاز Mac Mini M6⁩ أو ⁨M5 Pro⁩ الجديد. ⁨25⁩–⁨55⁩ واط (تقديريًا)، نحو ⁨26⁩–⁨39⁩ دولارًا سنويًا (بمتوسط 20–30 واط; تقديرات وليست قياسات). ⁨Ollama⁩ و⁨Whisper STT⁩ و⁨RAG⁩ ومساعد صوتي. مصمم للتشغيل المتواصل.',
     twitterDescription: '⁨Mac Mini M5 Pro⁩ بسعة ⁨64 GB⁩: خادم ذكاء اصطناعي محلي هادئ. ⁨LLM + Whisper + RAG⁩ دائم التشغيل مقابل نحو ⁨35⁩ دولارًا سنويًا من الكهرباء (تقدير). دليل إعداد كامل.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
@@ -2329,7 +2401,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini خادم ذكاء اصطناعي محلي',
     targetKeywords: ['Mac Mini خادم ذكاء اصطناعي', 'LLM دائم التشغيل', 'بنية تحتية للذكاء الاصطناعي المحلي', 'Ollama دائم التشغيل', 'Mac Mini M6 خادم', 'Mac Mini M5 Pro خادم'],
-    leadAnswerBlock: '**يبدأ سعر Mac Mini M5 Pro بسعة 64 GB من 2,699 دولارًا (CPU بـ 15 نواة، SSD بسعة 512 GB)، ويبلغ 3,199 دولارًا مع CPU بـ 18 نواة و1 TB (متجر Apple الأمريكي، تم التحقق في 28 نوفمبر 2026، قبل الضريبة)؛ أما فئة M5 Pro الأساسية بسعر 1,699 دولارًا فبذاكرة 24 GB. اختر 64 GB إذا أردت إبقاء نموذج من فئة 32B محمّلًا إلى جانب Whisper وRAG ومساعد صوتي. وإذا كان نموذج 8B يكفيك، فإن Mac Mini M6 بسعة 32 GB (1,499 دولارًا مع 512 GB) أرخص بـ 1,200 دولار، ووفق أرقام الأحجام في هذا الدليل يُفترض أن يستوعب الخدمات الأربع نفسها (تقدير غير مختبَر). يُقدَّر الاستهلاك تحت حمل LLM بين 25 و55 واط، والكهرباء بنحو 26–39 دولارًا سنويًا. لم تقِس PromptQuorum هذا العتاد.**',
+    leadAnswerBlock: '**يبدأ سعر Mac Mini M5 Pro بسعة 64 GB من 2,699 دولارًا (CPU بـ 15 نواة، SSD بسعة 512 GB)، ويبلغ 3,199 دولارًا مع CPU بـ 18 نواة و1 TB (متجر Apple الأمريكي، تم التحقق في 28 نوفمبر 2026، قبل الضريبة)؛ أما فئة M5 Pro الأساسية بسعر 1,699 دولارًا فبذاكرة 24 GB. اختر 64 GB إذا أردت إبقاء نموذج من فئة 32B محمّلًا إلى جانب Whisper وRAG ومساعد صوتي. وإذا كان نموذج 8B يكفيك، فإن Mac Mini M6 بسعة 32 GB (1,499 دولارًا مع 512 GB) أرخص بـ 1,200 دولار، ووفق أرقام الأحجام في هذا الدليل يُفترض أن يستوعب الخدمات الأربع نفسها (تقدير غير مختبَر). يُقدَّر الاستهلاك تحت حمل LLM بين 25 و55 واط، والكهرباء بنحو 26–39 دولارًا سنويًا (بمتوسط 20–30 واط). لم تقِس PromptQuorum هذا العتاد.**',
     nextStep: {
       text: 'هل أنت مستعد لإعداد Ollama على Mac Mini M6 أو M5 Pro لديك؟ إليك دليل التثبيت الكامل.',
       label: 'Ollama على Mac — دليل الإعداد 2026 ←',
@@ -2338,12 +2410,12 @@ uptime`,
     quickAnswerTop: {
       ar: {
         question: 'لماذا يُعد جهاز Mac Mini الجديد خادم ذكاء اصطناعي محلي جيدًا؟',
-        answer: 'الجهاز صغير وهادئ في الخمول (تذكر Apple ‏5 dBA)، ويُقدَّر استهلاكه تحت حمل LLM بين 25 و55 واط، أي نحو 26–39 دولارًا من الكهرباء سنويًا. يتسع M5 Pro بسعة 64 GB (بدءًا من 2,699 دولارًا) لنموذج من فئة 32B مع Whisper وRAG ومساعد صوتي. ومع نموذج 8B يُفترض أن يكفي M6 بسعة 32 GB (1,499 دولارًا مع 512 GB) للخدمات نفسها (تقدير). متوفر منذ 22 سبتمبر 2026.',
+        answer: 'الجهاز صغير وهادئ في الخمول (تذكر Apple ‏5 dBA)، ويُقدَّر استهلاكه تحت حمل LLM بين 25 و55 واط، أي نحو 26–39 دولارًا من الكهرباء سنويًا (بمتوسط 20–30 واط). يتسع M5 Pro بسعة 64 GB (بدءًا من 2,699 دولارًا) لنموذج من فئة 32B مع Whisper وRAG ومساعد صوتي. ومع نموذج 8B يُفترض أن يكفي M6 بسعة 32 GB (1,499 دولارًا مع 512 GB) للخدمات نفسها (تقدير). متوفر منذ 22 سبتمبر 2026.',
         bullets: [
           'M5 Pro بسعة 64 GB: من 2,699 دولارًا (15 نواة، 512 GB)؛ و3,199 دولارًا بـ 18 نواة و1 TB',
           'M6: من 899 دولارًا (16 GB)؛ و32 GB مع 512 GB بسعر 1,499 دولارًا',
-          'الاستهلاك المتوقع: 25–55 واط (مقابل 300 واط+ لجهاز PC بـ GPU)',
-          'الكهرباء السنوية التقديرية: 26–39 دولارًا (مقابل 263–394 دولارًا لـ GPU)',
+          'الاستهلاك المتوقع: 25–55 واط (مقابل 200–300 واط+ لجهاز PC بـ GPU)',
+          'الكهرباء السنوية التقديرية: 26–39 دولارًا (بمتوسط 20–30 واط; مقابل 263–394 دولارًا لـ GPU)',
           'الضجيج: تذكر Apple ‏5 dBA في الخمول ولا تنشر رقمًا تحت الحمل',
           'API REST يمكن الوصول إليه من جميع أجهزة الشبكة المحلية LAN',
           'تحليل التكاليف والفوائد: راجع قسم التكلفة الإجمالية أدناه',
@@ -2368,16 +2440,16 @@ uptime`,
         id: 'why',
         title: 'لماذا يُعد جهاز Mac Mini الجديد (M6/M5 Pro) خادم ذكاء اصطناعي مثاليًا',
         content: [
-          'أعلنت Apple عن جهاز Mac Mini الجديد في 25 أغسطس 2026: M6 (بسعر يبدأ من 899 دولارًا، ذاكرة موحدة حتى 32 GB) وM5 Pro (بسعر يبدأ من 1,699 دولارًا مع 24 GB، وحتى 64 GB). يتوفر كلاهما منذ 22 سبتمبر 2026. كخادم ذكاء اصطناعي محلي هادئ ودائم التشغيل، يكون M5 Pro بسعة 64 GB (بدءًا من 2,699 دولارًا) هو الخيار إذا أردت إبقاء نموذج من فئة 32B محمّلًا مع Whisper وRAG ومساعد صوتي. الاستهلاك المقدَّر تحت حمل LLM هو 25–55 واط، مقابل 200–300 واط مفترضة لجهاز مكتبي بـ RTX 4070.',
-          'تكلفة الكهرباء السنوية المقدَّرة: 26–39 دولارًا لجهاز Mac Mini في الاستخدام المختلط حتى الخفيف بنموذج 8B، مقابل 263–394 دولارًا لجهاز مكتبي بـ GPU يعمل بكامل الحمل على مدار الساعة (بسعر 0.15 دولار/ك.و.س). نمطا الاستخدام مختلفان، لذا ليس الفرق توفيرًا في ظروف متماثلة؛ ويقارن قسم التكاليف بينهما على الافتراض نفسه. لا يعتمد هذا الدليل على اختبارات أداء مستقلة؛ أرقام الاستهلاك والأداء تقديرية استنادًا إلى مواصفات Apple المنشورة وأجيال Mac Mini السابقة بشريحة Apple Silicon، وليست نتائج قاستها PromptQuorum.',
+          'أعلنت Apple عن جهاز Mac Mini الجديد في 25 أغسطس 2026: M6 (بسعر يبدأ من 899 دولارًا، ذاكرة موحدة حتى 32 GB) وM5 Pro (بسعر يبدأ من 1,699 دولارًا مع 24 GB، وحتى 64 GB). يتوفر كلاهما منذ 22 سبتمبر 2026. كخادم ذكاء اصطناعي محلي هادئ ودائم التشغيل، يكون M5 Pro بسعة 64 GB (بدءًا من 2,699 دولارًا) هو الخيار إذا أردت إبقاء نموذج من فئة 32B محمّلًا مع Whisper وRAG ومساعد صوتي. الاستهلاك المقدَّر تحت حمل LLM هو 25–55 واط، مقابل 200–200–300 واط مفترضة لجهاز مكتبي بـ RTX 4070.',
+          'تكلفة الكهرباء السنوية المقدَّرة: 26–39 دولارًا (بمتوسط 20–30 واط) لجهاز Mac Mini في الاستخدام المختلط حتى الخفيف بنموذج 8B، مقابل 263–394 دولارًا لجهاز مكتبي بـ GPU يعمل بكامل الحمل على مدار الساعة (بسعر 0.15 دولار/ك.و.س). نمطا الاستخدام مختلفان، لذا ليس الفرق توفيرًا في ظروف متماثلة؛ ويقارن قسم التكاليف بينهما على الافتراض نفسه. لا يعتمد هذا الدليل على اختبارات أداء مستقلة؛ أرقام الاستهلاك والأداء تقديرية استنادًا إلى مواصفات Apple المنشورة وأجيال Mac Mini السابقة بشريحة Apple Silicon، وليست نتائج قاستها PromptQuorum. أما التشغيل بحمل LLM كامل (25–55 واط) على مدار الساعة فيكلّف نحو 33–72 دولارًا سنويًا.',
         ],
         tableFormat: true,
         columns: ['الخاصية', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
         rows: [
           { 'الخاصية': 'تكلفة العتاد', 'Mac Mini M5 Pro': '64 GB من 2,699 دولارًا', 'Desktop + RTX 4070': '1,200 دولارًا+', 'Raspberry Pi 5': '80 دولارًا' },
           { 'الخاصية': 'الاستهلاك (خمول)', 'Mac Mini M5 Pro': '8 واط (تقديري)', 'Desktop + RTX 4070': '50 واط', 'Raspberry Pi 5': '5 واط' },
-          { 'الخاصية': 'الاستهلاك (حمل LLM)', 'Mac Mini M5 Pro': '25–55 واط (تقديري)', 'Desktop + RTX 4070': '200–300 واط (مفترض)', 'Raspberry Pi 5': 'غير متاح (صغير جدًا)' },
-          { 'الخاصية': 'الكهرباء السنوية', 'Mac Mini M5 Pro': '26–39 دولارًا (استخدام معتاد، تقدير)', 'Desktop + RTX 4070': '263–394 دولارًا (حمل كامل 24/7)', 'Raspberry Pi 5': '~7 دولارات' },
+          { 'الخاصية': 'الاستهلاك (حمل LLM)', 'Mac Mini M5 Pro': '25–55 واط (تقديري)', 'Desktop + RTX 4070': '200–200–300 واط (مفترض)', 'Raspberry Pi 5': 'غير متاح (صغير جدًا)' },
+          { 'الخاصية': 'الكهرباء السنوية', 'Mac Mini M5 Pro': '26–39 دولارًا (متوسط 20–30 واط، تقدير)', 'Desktop + RTX 4070': '263–394 دولارًا (حمل كامل 24/7)', 'Raspberry Pi 5': '~7 دولارات' },
           { 'الخاصية': 'مستوى الضجيج', 'Mac Mini M5 Pro': '5 dBA في الخمول (Apple)', 'Desktop + RTX 4070': 'حسب التجميعة', 'Raspberry Pi 5': 'صامت' },
           { 'الخاصية': 'أقصى حجم نموذج', 'Mac Mini M5 Pro': '32B؛ و70B Q4 بالكاد', 'Desktop + RTX 4070': 'نحو 14B Q4 (12 GB VRAM)', 'Raspberry Pi 5': '1–3B فقط' },
           { 'الخاصية': 'موثوقية دائم التشغيل', 'Mac Mini M5 Pro': 'غير مختبَرة', 'Desktop + RTX 4070': 'غير مختبَرة', 'Raspberry Pi 5': 'غير مختبَرة' },
@@ -2424,10 +2496,10 @@ curl http://localhost:11434/api/version`,
         title: 'الخطوة 2: تهيئة الوصول عبر الشبكة',
         content: 'افتراضيًا، يستمع Ollama على localhost فقط. تفتح هذه الإعدادات الوصول إلى شبكتك المحلية LAN وتهيّئ التخزين المؤقت متعدد النماذج.',
         codeBlock: `# Allow Ollama to listen on all interfaces (not just localhost)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd لا يقرأ ~/.zshrc لذا اضبط المتغيرات بواسطة launchctl (أعد التنفيذ بعد إعادة التشغيل)
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # Restart Ollama with new settings
 brew services restart ollama
@@ -2509,8 +2581,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # Opción 2: Cloudflare Tunnel (Acceso web)
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.tudominio.com
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.tudominio.com
+# قبل مشاركة الرابط أضف سياسة Cloudflare Access، وإلا يستطيع أي شخص استخدام Ollama
+cloudflared tunnel run ai-server
 # Accesible en https://ai.tudominio.com desde cualquier lugar`,
         codeLanguage: 'bash',
         note: 'الأمان: لا تعرّض Ollama مباشرةً للإنترنت دون مصادقة. لا يحتوي Ollama على مصادقة مدمجة. استخدم Tailscale أو Cloudflare Tunnel مع سياسات وصول أو WireGuard VPN.',
@@ -2525,7 +2609,7 @@ cloudflared tunnel route dns ai-server ai.tudominio.com
         title: 'حالة الاستخدام 1: خادم ذكاء اصطناعي عائلي للمنزل',
         content: [
           'يوجد Mac Mini في خزانة يعمل 24/7. جميع أجهزة الشبكة المنزلية — هواتف وأجهزة لوحية وحواسيب محمولة — ترسل طلبات API إلى نفس نسخة Ollama. عائلة من 4 أفراد بأجهزة iPhone وiPad وMacBook يستخدمونه في آنٍ واحد.',
-          'تستخدم أجهزة iPhone تطبيق Atajos ← POST إلى macmini.local:11434. يستخدم مستخدمو MacBook إضافات Continue.dev أو Raycast. اضبط OLLAMA_NUM_PARALLEL=2 حتى يتمكن فردان من العائلة من المحادثة في آنٍ واحد مع Llama 3.1 8B.',
+          'تستخدم أجهزة iPhone تطبيق Atajos ← POST إلى macmini.local:11434. يستخدم مستخدمو MacBook إضافة Cline في VS Code أو إضافات Raycast. اضبط OLLAMA_NUM_PARALLEL=2 حتى يتمكن فردان من العائلة من المحادثة في آنٍ واحد مع Llama 3.1 8B.',
           'تبلغ كلفة 4 اشتراكات ChatGPT Plus نحو 80 دولارًا/شهر (960 دولارًا/سنة). يمكن لخادم محلي مشترك تولّي جزء من هذه المهام، لكن نماذج 8B المحلية لا تعادل ChatGPT.',
         ],
       },
@@ -2533,13 +2617,18 @@ cloudflared tunnel route dns ai-server ai.tudominio.com
         id: 'usecases-rag',
         title: 'حالة الاستخدام 2: خادم خاص للأسئلة والأجوبة على المستندات باستخدام RAG',
         content: 'المنظومة: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. كل شيء يعمل على Mac Mini، يمكن الوصول إليه من الشبكة المحلية LAN. حالات الاستخدام: مستندات عائلية، عقود قانونية، أدلة تقنية، مكتبة وصفات، سجلات طبية، أوراق بحثية. يعمل الاستدلال والبحث على Mac Mini داخل شبكتك الخاصة؛ وقد تتحقق بعض الأدوات من التحديثات مع ذلك.',
-        codeBlock: `# Install ChromaDB via Docker
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Index documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -2557,8 +2646,8 @@ vectordb = Chroma.from_documents(
         title: 'حالة الاستخدام 3: مساعد صوتي دائم التشغيل',
         content: [
           'المنظومة على Mac Mini: whisper.cpp لـ STT (مُسرّع بـ Metal)، Ollama Llama 3.1 8B للاستدلال، Piper TTS لإخراج الصوت، بروتوكول Wyoming للتكامل مع Home Assistant.',
-          'يُفعّل بكلمة تنشيط من أجهزة العميل (Apple HomePod عبر Home Assistant، أو مصفوفات ميكروفونات Raspberry Pi). لم يُقَس زمن الاستجابة من الطرف إلى الطرف على هذا العتاد؛ فهو يعتمد على النماذج والإعدادات التي تختارها.',
-          'الكهرباء السنوية التقديرية: 26–39 دولارًا. تُعالَج الأصوات على جهاز Mac الخاص بك (وقد تُجري بعض الأدوات اتصالات شبكية مثل التحقق من التحديثات). لا تتوقع أن يغطي فرق التكلفة مقارنة بمساعد سحابي ثمن العتاد.',
+          'يُفعّل بكلمة تنشيط من أجهزة العميل (Home Assistant Voice Preview Edition، أو مصفوفات ميكروفونات Raspberry Pi). لم يُقَس زمن الاستجابة من الطرف إلى الطرف على هذا العتاد؛ فهو يعتمد على النماذج والإعدادات التي تختارها.',
+          'الكهرباء السنوية التقديرية: 26–39 دولارًا (بمتوسط 20–30 واط). تُعالَج الأصوات على جهاز Mac الخاص بك (وقد تُجري بعض الأدوات اتصالات شبكية مثل التحقق من التحديثات). لا تتوقع أن يغطي فرق التكلفة مقارنة بمساعد سحابي ثمن العتاد.',
         ],
         items: [
           'اطّلع على الإعداد التفصيلي: [إنشاء مساعد صوتي محلي](/ar/power-local-llm/build-local-voice-assistant)',
@@ -2567,22 +2656,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: 'حالة الاستخدام 4: وكيل برمجي خاص (التكامل مع IDE)',
-        content: 'هيّئ Continue.dev لاستخدام API الخاص بـ Mac Mini. يعمل DeepSeek Coder V2 بحجم 16B عبر Ollama على Mac Mini، لذا يجري استدلال النموذج على عتادك الخاص (قد تظل الإضافات والمحررات ترسل بيانات قياس أو تتحقق من التحديثات؛ راجع إعداداتها).',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'هيّئ إضافة Cline في VS Code لاستخدام API الخاص بـ Mac Mini. توقف تطوير Continue.dev. وانضم فريق Cline إلى Replit في 16 ديسمبر 2026 ([الإعلان](https://www.replit.com/news/replit-acquires-cline))، وما زالت الإضافة مفتوحة المصدر تعمل مع Ollama محلي. يعمل DeepSeek Coder V2 بحجم 16B عبر Ollama على Mac Mini، لذا يجري استدلال النموذج على عتادك الخاص (قد تظل الإضافات والمحررات ترسل بيانات قياس أو تتحقق من التحديثات؛ راجع إعداداتها).',
+        codeBlock: `# VS Code على الحاسوب المحمول: إضافة Cline ثم Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           'لا رسوم نماذج لكل مستخدم (يُعرض GitHub Copilot Pro بنحو 10 دولارات/شهر لكل مستخدم)؛ لكن العتاد والكهرباء ليسا مجانيين',
           'يعمل الاستدلال على عتادك الخاص وليس على خدمة نماذج سحابية',
           'يمكن أن يعمل دون إنترنت بعد تثبيت النماذج والإضافات وإعدادها للعمل دون اتصال',
-          'يعمل مع Continue.dev عبر واجهة API المحلية',
+          'يعمل مع Cline عبر واجهة API المحلية',
         ],
       },
       monitoring: {
@@ -2605,7 +2689,7 @@ vectordb = Chroma.from_documents(
           'التهوية: يُوصى بمساحة مفتوحة — لا تضعه في خزانة مغلقة',
           'متانة SSD: راجع تصنيف التحمل لتكوينك المحدد؛ يعتمد البلى على حجم الكتابة',
         ],
-        note: 'الكهرباء السنوية التقديرية للاستخدام المختلط حتى 8B: ‏26–39 دولارًا. هذه تقديرات وليست قياسات.',
+        note: 'الكهرباء السنوية التقديرية للاستخدام المختلط حتى 8B: ‏26–39 دولارًا (بمتوسط 20–30 واط). هذه تقديرات وليست قياسات.',
         image: '',
         imageCaption: '',
       },
@@ -2711,9 +2795,9 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-pt.webp',
     title: 'Mac Mini M6 como Servidor de IA Local: LLM, Whisper, RAG e Assistente de Voz 24/7',
     seoTitle: 'Mac Mini M6/M5 Pro como servidor de IA local 24/7',
-    intro: 'A Apple anunciou o novo Mac Mini em 25 de agosto de 2026: o chip M6 (a partir de $899, até 32 GB de memória unificada) e o chip M5 Pro (a partir de $1.699 com 24 GB, até 64 GB; o modelo de 64 GB mais barato custa $2.699). Ambos estão disponíveis desde 22 de setembro de 2026. Este guia cobre a configuração de hardware, a instalação e a análise de custo-benefício para executar Ollama LLM, Whisper STT, pipeline RAG e assistente de voz em um servidor de IA local silencioso e sempre ativo. Custo elétrico estimado: $26–39 por ano.',
-    metaDescription: 'Um servidor de IA sempre ativo no novo Mac Mini M6 ou M5 Pro: 25–55 W, $26–39/ano de energia. Ollama, Whisper STT, RAG e assistente de voz. Projetado para operação contínua.',
-    twitterDescription: 'Mac Mini M5 Pro 64 GB: um servidor de IA local silencioso. LLM + Whisper + RAG sempre ativo, cerca de $26–39/ano em energia (estimado). Guia completo.',
+    intro: 'A Apple anunciou o novo Mac Mini em 25 de agosto de 2026: o chip M6 (a partir de $899, até 32 GB de memória unificada) e o chip M5 Pro (a partir de $1.699 com 24 GB, até 64 GB; o modelo de 64 GB mais barato custa $2.699). Ambos estão disponíveis desde 22 de setembro de 2026. Este guia cobre a configuração de hardware, a instalação e a análise de custo-benefício para executar Ollama LLM, Whisper STT, pipeline RAG e assistente de voz em um servidor de IA local silencioso e sempre ativo. Custo elétrico estimado: $26–39 por ano (média de 20–30 W).',
+    metaDescription: 'Um servidor de IA sempre ativo no novo Mac Mini M6 ou M5 Pro: 25–55 W, $26–39/ano de energia (média de 20–30 W). Ollama, Whisper STT, RAG e assistente de voz. Projetado para operação contínua.',
+    twitterDescription: 'Mac Mini M5 Pro 64 GB: um servidor de IA local silencioso. LLM + Whisper + RAG sempre ativo, cerca de $26–39/ano em energia (média de 20–30 W; estimado). Guia completo.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
     ctaText: 'Já tem seu servidor de IA Mac Mini funcionando? Compare as respostas do seu Llama ou DeepSeek local com GPT-4, Claude, Gemini e outros 22 modelos em um único envio com o PromptQuorum — verifique se sua configuração autoalojada entrega respostas de qualidade nuvem para seus casos de uso.',
@@ -2724,7 +2808,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac Mini servidor de IA local',
     targetKeywords: ['Mac Mini servidor IA', 'LLM sempre ativo', 'infraestrutura IA local', 'Ollama sempre ativo', 'Mac Mini M6 servidor', 'Mac Mini M5 Pro servidor'],
-    leadAnswerBlock: '**Um Mac Mini M5 Pro de 64 GB custa a partir de $2.699 (CPU de 15 núcleos, SSD de 512 GB) e $3.199 com CPU de 18 núcleos e 1 TB (Apple Store dos EUA, consultada em 28 de novembro de 2026, sem impostos; os preços no Brasil são diferentes); a base M5 Pro de $1.699 tem 24 GB. Escolha 64 GB se quiser manter um modelo da classe 32B carregado junto com Whisper, RAG e um assistente de voz. Se um modelo 8B for suficiente, um Mac Mini M6 de 32 GB ($1.499 com 512 GB) custa $1.200 a menos e, pelos tamanhos informados neste guia, deve comportar os mesmos quatro serviços (estimativa não testada). O consumo sob carga LLM é estimado em 25–55 W e a energia em $26–39 por ano. A PromptQuorum não mediu este hardware.**',
+    leadAnswerBlock: '**Um Mac Mini M5 Pro de 64 GB custa a partir de $2.699 (CPU de 15 núcleos, SSD de 512 GB) e $3.199 com CPU de 18 núcleos e 1 TB (Apple Store dos EUA, consultada em 28 de novembro de 2026, sem impostos; os preços no Brasil são diferentes); a base M5 Pro de $1.699 tem 24 GB. Escolha 64 GB se quiser manter um modelo da classe 32B carregado junto com Whisper, RAG e um assistente de voz. Se um modelo 8B for suficiente, um Mac Mini M6 de 32 GB ($1.499 com 512 GB) custa $1.200 a menos e, pelos tamanhos informados neste guia, deve comportar os mesmos quatro serviços (estimativa não testada). O consumo sob carga LLM é estimado em 25–55 W e a energia em $26–39 por ano (média de 20–30 W). A PromptQuorum não mediu este hardware.**',
     nextStep: {
       text: 'Pronto para configurar o Ollama no seu Mac Mini M6 ou M5 Pro? Aqui está o guia completo de instalação.',
       label: 'Ollama no Mac — Guia de configuração 2026 →',
@@ -2733,12 +2817,12 @@ uptime`,
     quickAnswerTop: {
       pt: {
         question: 'Por que o novo Mac Mini é um bom servidor de IA local?',
-        answer: 'É pequeno, silencioso em repouso (a Apple informa 5 dBA) e consome, por estimativa, 25–55 W sob carga LLM, cerca de $26–39 por ano em energia. Um M5 Pro de 64 GB (a partir de $2.699) tem espaço para um modelo da classe 32B mais Whisper, RAG e assistente de voz. Com um modelo 8B, um M6 de 32 GB ($1.499 com 512 GB) deve bastar para os mesmos serviços (estimativa). Disponível desde 22 de setembro de 2026.',
+        answer: 'É pequeno, silencioso em repouso (a Apple informa 5 dBA) e consome, por estimativa, 25–55 W sob carga LLM, cerca de $26–39 por ano (média de 20–30 W) em energia. Um M5 Pro de 64 GB (a partir de $2.699) tem espaço para um modelo da classe 32B mais Whisper, RAG e assistente de voz. Com um modelo 8B, um M6 de 32 GB ($1.499 com 512 GB) deve bastar para os mesmos serviços (estimativa). Disponível desde 22 de setembro de 2026.',
         bullets: [
           'M5 Pro 64 GB: a partir de $2.699 (15 núcleos, 512 GB); $3.199 com 18 núcleos e 1 TB',
           'M6: a partir de $899 (16 GB); 32 GB com 512 GB custa $1.499',
-          'Consumo: 25–55 W esperados (vs 300 W+ de um PC com GPU)',
-          'Energia anual: estimada em $26–39 (vs $263–394 de uma GPU)',
+          'Consumo: 25–55 W esperados (vs 200–300 W presumidos de um PC com GPU)',
+          'Energia anual: estimada em $26–39 (média de 20–30 W; vs $263–394 de uma GPU)',
           'Ruído: a Apple informa 5 dBA em repouso e não publica valor sob carga',
           'API REST acessível de todos os dispositivos da LAN',
           'Análise de custo-benefício: veja a seção TCO abaixo',
@@ -2764,7 +2848,7 @@ uptime`,
         title: 'Por que o novo Mac Mini (M6/M5 Pro) é um servidor de IA ideal',
         content: [
           'A Apple anunciou o novo Mac Mini em 25 de agosto de 2026: o M6 (a partir de $899, até 32 GB de memória unificada) e o M5 Pro (a partir de $1.699 com 24 GB, até 64 GB). Ambos estão disponíveis desde 22 de setembro de 2026. Como servidor de IA local silencioso e sempre ativo, o M5 Pro de 64 GB (a partir de $2.699) é a opção se você quiser manter um modelo da classe 32B carregado junto com Whisper, RAG e um assistente de voz. O consumo estimado sob carga LLM é de 25–55 W, contra 200–300 W supostos para um PC com RTX 4070.',
-          'Custo elétrico anual estimado: $26–39 para o Mac Mini em uso misto até 8B leve, contra $263–394 de um desktop com GPU em carga total 24 horas por dia (a $0,15/kWh). São perfis de uso diferentes, então a diferença não é uma economia em condições iguais; a seção de custos compara os dois com a mesma premissa. Este guia não usa benchmarks independentes; os números de consumo e desempenho são estimativas baseadas nas especificações publicadas pela Apple e em gerações anteriores do Mac Mini com Apple Silicon, não resultados medidos pela PromptQuorum.',
+          'Custo elétrico anual estimado: $26–39 (média de 20–30 W) para o Mac Mini em uso misto até 8B leve, contra $263–394 de um desktop com GPU em carga total 24 horas por dia (a $0,15/kWh). São perfis de uso diferentes, então a diferença não é uma economia em condições iguais; a seção de custos compara os dois com a mesma premissa. Este guia não usa benchmarks independentes; os números de consumo e desempenho são estimativas baseadas nas especificações publicadas pela Apple e em gerações anteriores do Mac Mini com Apple Silicon, não resultados medidos pela PromptQuorum. Com a carga LLM de 25–55 W 24 horas por dia, seriam cerca de $33–72 por ano.',
         ],
         tableFormat: true,
         columns: ['Propriedade', 'Mac Mini M5 Pro', 'Desktop + RTX 4070', 'Raspberry Pi 5'],
@@ -2772,7 +2856,7 @@ uptime`,
           { 'Propriedade': 'Custo de hardware', 'Mac Mini M5 Pro': '64 GB a partir de $2.699', 'Desktop + RTX 4070': '$1.200+', 'Raspberry Pi 5': '$80' },
           { 'Propriedade': 'Consumo (repouso)', 'Mac Mini M5 Pro': '8 W (estimado)', 'Desktop + RTX 4070': '50 W', 'Raspberry Pi 5': '5 W' },
           { 'Propriedade': 'Consumo (carga LLM)', 'Mac Mini M5 Pro': '25–55 W (estimado)', 'Desktop + RTX 4070': '200–300 W (suposto)', 'Raspberry Pi 5': 'N/A (muito pequeno)' },
-          { 'Propriedade': 'Energia anual', 'Mac Mini M5 Pro': '$26–39 (uso típico, estimado)', 'Desktop + RTX 4070': '$263–394 (carga total 24/7)', 'Raspberry Pi 5': '~$7' },
+          { 'Propriedade': 'Energia anual', 'Mac Mini M5 Pro': '$26–39 (média 20–30 W, estimado)', 'Desktop + RTX 4070': '$263–394 (carga total 24/7)', 'Raspberry Pi 5': '~$7' },
           { 'Propriedade': 'Nível de ruído', 'Mac Mini M5 Pro': '5 dBA em repouso (Apple)', 'Desktop + RTX 4070': 'Depende da montagem', 'Raspberry Pi 5': 'Silencioso' },
           { 'Propriedade': 'Tamanho máximo de modelo', 'Mac Mini M5 Pro': '32B; 70B Q4 muito justo', 'Desktop + RTX 4070': 'cerca de 14B Q4 (12 GB VRAM)', 'Raspberry Pi 5': 'Apenas 1–3B' },
           { 'Propriedade': 'Confiabilidade sempre ativo', 'Mac Mini M5 Pro': 'Não testada', 'Desktop + RTX 4070': 'Não testada', 'Raspberry Pi 5': 'Não testada' },
@@ -2921,8 +3005,8 @@ uptime`,
     heroImage: '/images/mac-mini-m5-local-ai-server-overview-hero-ko.webp',
     title: 'Mac Mini M6를 로컬 AI 서버로 활용하기: 상시 구동 LLM, Whisper, RAG, 음성 어시스턴트',
     seoTitle: 'Mac Mini M6/M5 Pro 로컬 AI 서버: 24/7',
-    intro: 'Apple은 2026년 8월 25일 새로운 Mac Mini를 발표했습니다. M6 칩(899달러부터, 통합 메모리 최대 32GB)과 M5 Pro 칩(24GB 기준 1,699달러부터, 최대 64GB. 가장 저렴한 64GB 모델은 2,699달러)입니다. 두 모델 모두 2026년 9월 22일에 출시되었습니다. 이 가이드는 조용하고 상시 구동되는 로컬 AI 서버에서 Ollama LLM, Whisper STT, RAG 파이프라인, 음성 어시스턴트를 운영하기 위한 하드웨어 구성, 설정, 비용 분석을 다룹니다. 예상 연간 전기 요금은 약 $26–39입니다.',
-    metaDescription: '새로운 Mac Mini M6 또는 M5 Pro에서 상시 구동 로컬 AI 서버를 실행하세요. 추정 소비 전력 25–55W, 연간 전기 요금 약 $26–39(추정치, 실측 아님). Ollama LLM, Whisper STT, RAG, 음성 어시스턴트. 상시 구동을 염두에 두고 설계되었습니다.',
+    intro: 'Apple은 2026년 8월 25일 새로운 Mac Mini를 발표했습니다. M6 칩(899달러부터, 통합 메모리 최대 32GB)과 M5 Pro 칩(24GB 기준 1,699달러부터, 최대 64GB. 가장 저렴한 64GB 모델은 2,699달러)입니다. 두 모델 모두 2026년 9월 22일에 출시되었습니다. 이 가이드는 조용하고 상시 구동되는 로컬 AI 서버에서 Ollama LLM, Whisper STT, RAG 파이프라인, 음성 어시스턴트를 운영하기 위한 하드웨어 구성, 설정, 비용 분석을 다룹니다. 예상 연간 전기 요금은 약 $26–39(평균 20–30W 가정)입니다.',
+    metaDescription: '새로운 Mac Mini M6 또는 M5 Pro에서 상시 구동 로컬 AI 서버를 실행하세요. 추정 소비 전력 25–55W, 연간 전기 요금 약 $26–39(평균 20–30W 가정; 추정치, 실측 아님). Ollama LLM, Whisper STT, RAG, 음성 어시스턴트. 상시 구동을 염두에 두고 설계되었습니다.',
     twitterDescription: 'Mac mini M5 Pro 64GB: 조용한 로컬 AI 서버. 연간 전기 요금 약 $35(추정)로 상시 LLM + Whisper + RAG 운영. 전체 설정 가이드.',
     publishDate: '2026-05-15',
     dateModified: '2026-11-28',
@@ -2934,7 +3018,7 @@ uptime`,
     educationalLevel: 'Intermediate',
     primaryTerm: 'Mac mini 로컬 AI 서버',
     targetKeywords: ['Mac mini AI 서버', '상시 구동 LLM', '홈 AI 인프라', 'Ollama 상시 구동', 'Mac mini M6 서버', 'Mac mini M5 Pro 서버'],
-    leadAnswerBlock: '**64GB Mac mini M5 Pro는 2,699달러부터(15코어 CPU, 512GB SSD)이며 18코어 CPU와 1TB 구성은 3,199달러입니다(Apple 미국 스토어, 2026년 11월 28일 확인, 세전). 1,699달러의 M5 Pro 기본형은 24GB입니다. 32B급 모델을 Whisper, RAG, 음성 어시스턴트와 함께 계속 올려 두려면 64GB를 선택하십시오. 8B 모델로 충분하다면 32GB Mac mini M6(512GB 포함 1,499달러)가 1,200달러 저렴하며, 이 가이드의 용량 수치상 같은 네 가지 서비스를 담을 수 있을 것으로 보입니다(추정, 미검증). LLM 부하 시 소비 전력은 25-55W, 전기 요금은 연간 $26-39로 추정합니다. PromptQuorum은 이 하드웨어를 측정하지 않았습니다.**',
+    leadAnswerBlock: '**64GB Mac mini M5 Pro는 2,699달러부터(15코어 CPU, 512GB SSD)이며 18코어 CPU와 1TB 구성은 3,199달러입니다(Apple 미국 스토어, 2026년 11월 28일 확인, 세전). 1,699달러의 M5 Pro 기본형은 24GB입니다. 32B급 모델을 Whisper, RAG, 음성 어시스턴트와 함께 계속 올려 두려면 64GB를 선택하십시오. 8B 모델로 충분하다면 32GB Mac mini M6(512GB 포함 1,499달러)가 1,200달러 저렴하며, 이 가이드의 용량 수치상 같은 네 가지 서비스를 담을 수 있을 것으로 보입니다(추정, 미검증). LLM 부하 시 소비 전력은 25-55W, 전기 요금은 연간 $26-39(평균 20–30W 가정)로 추정합니다. PromptQuorum은 이 하드웨어를 측정하지 않았습니다.**',
     nextStep: {
       text: 'Mac Mini M6 또는 M5 Pro에 Ollama를 설정할 준비가 되셨습니까? 전체 설치 가이드를 확인하세요.',
       label: 'Mac용 Ollama — 설정 가이드 2026 →',
@@ -2943,12 +3027,12 @@ uptime`,
     quickAnswerTop: {
       ko: {
         question: '새로운 Mac mini가 로컬 AI 서버로 적합한 이유는 무엇입니까?',
-        answer: '크기가 작고 대기 시 조용하며(Apple 공개 수치 5 dBA), LLM 부하 시 소비 전력은 25-55W, 전기 요금은 연간 약 $26-39로 추정합니다. 64GB M5 Pro(2,699달러부터)는 32B급 모델과 Whisper, RAG, 음성 어시스턴트를 담을 여유가 있습니다. 8B 모델을 쓴다면 32GB M6(512GB 포함 1,499달러)로도 같은 서비스를 운영할 수 있을 것으로 보입니다(추정). 2026년 9월 22일부터 판매 중입니다.',
+        answer: '크기가 작고 대기 시 조용하며(Apple 공개 수치 5 dBA), LLM 부하 시 소비 전력은 25-55W, 전기 요금은 연간 약 $26-39(평균 20–30W 가정)로 추정합니다. 64GB M5 Pro(2,699달러부터)는 32B급 모델과 Whisper, RAG, 음성 어시스턴트를 담을 여유가 있습니다. 8B 모델을 쓴다면 32GB M6(512GB 포함 1,499달러)로도 같은 서비스를 운영할 수 있을 것으로 보입니다(추정). 2026년 9월 22일부터 판매 중입니다.',
         bullets: [
           'M5 Pro 64GB: 2,699달러부터(15코어, 512GB), 18코어·1TB는 3,199달러',
           'M6: 899달러부터(16GB), 32GB·512GB는 1,499달러',
-          '소비 전력: 25-55W (GPU 데스크톱 300W+ 대비)',
-          '연간 전기 요금: 예상 $26-39 (GPU 대비 $263-394)',
+          '소비 전력: 25-55W (GPU 데스크톱 가정치 200-300W 대비)',
+          '연간 전기 요금: 예상 $26-39(평균 20–30W 가정; GPU 대비 $263-394)',
           '소음: Apple 공개 수치는 대기 시 5 dBA이며 부하 시 수치는 없음',
           'LAN의 모든 기기에서 REST API 접근 가능',
           '비용 대비 효과 분석: 아래 TCO 섹션 참조',
@@ -2974,7 +3058,7 @@ uptime`,
         title: '새로운 Mac Mini(M6/M5 Pro)가 이상적인 AI 서버인 이유',
         content: [
           'Apple은 2026년 8월 25일 새로운 Mac Mini를 발표했습니다. M6(899달러부터, 통합 메모리 최대 32GB)와 M5 Pro(24GB 기준 1,699달러부터, 최대 64GB)입니다. 두 모델 모두 2026년 9월 22일에 출시되었습니다. 조용한 상시 구동 로컬 AI 서버에서 32B급 모델을 Whisper, RAG, 음성 어시스턴트와 함께 올려 두려면 64GB M5 Pro(2,699달러부터)가 선택지입니다. LLM 부하 시 추정 소비 전력은 25-55W이며, RTX 4070 데스크톱은 200-300W로 가정합니다.',
-          '추정 연간 전기 요금은 혼합 사용부터 가벼운 8B 사용까지의 Mac Mini가 $26-39, 24시간 최대 부하의 GPU 데스크톱이 $263-394입니다($0.15/kWh). 사용 조건이 다르므로 이 차이를 같은 조건의 절감액으로 보면 안 됩니다. 비용 항목에서는 같은 가정으로 비교합니다. 이 가이드는 독립 벤치마크를 사용하지 않았습니다. 전력 및 성능 수치는 Apple이 공개한 사양과 이전 Apple Silicon Mac mini 세대를 바탕으로 한 추정치이며 PromptQuorum의 실측 결과가 아닙니다.',
+          '추정 연간 전기 요금은 혼합 사용부터 가벼운 8B 사용까지의 Mac Mini가 $26-39(평균 20–30W 가정), 24시간 최대 부하의 GPU 데스크톱이 $263-394입니다($0.15/kWh). 사용 조건이 다르므로 이 차이를 같은 조건의 절감액으로 보면 안 됩니다. 비용 항목에서는 같은 가정으로 비교합니다. 이 가이드는 독립 벤치마크를 사용하지 않았습니다. 전력 및 성능 수치는 Apple이 공개한 사양과 이전 Apple Silicon Mac mini 세대를 바탕으로 한 추정치이며 PromptQuorum의 실측 결과가 아닙니다. 25–55W의 LLM 부하로 24시간 내내 구동하면 연간 약 $33–72입니다.',
         ],
         tableFormat: true,
         columns: ['항목', 'Mac Mini M5 Pro', '데스크톱 + RTX 4070', 'Raspberry Pi 5'],
@@ -2982,7 +3066,7 @@ uptime`,
           { '항목': '하드웨어 비용', 'Mac Mini M5 Pro': '64GB 2,699달러부터', '데스크톱 + RTX 4070': '$1,200+', 'Raspberry Pi 5': '$80' },
           { '항목': '대기 전력', 'Mac Mini M5 Pro': '8W (추정)', '데스크톱 + RTX 4070': '50W', 'Raspberry Pi 5': '5W' },
           { '항목': 'LLM 부하 전력', 'Mac Mini M5 Pro': '25-55W (추정)', '데스크톱 + RTX 4070': '200-300W (가정)', 'Raspberry Pi 5': '해당 없음 (성능 부족)' },
-          { '항목': '연간 전기 요금', 'Mac Mini M5 Pro': '$26-39 (일반 사용, 추정)', '데스크톱 + RTX 4070': '$263-394 (24시간 최대 부하)', 'Raspberry Pi 5': '~$7' },
+          { '항목': '연간 전기 요금', 'Mac Mini M5 Pro': '$26-39 (평균 20–30W, 추정)', '데스크톱 + RTX 4070': '$263-394 (24시간 최대 부하)', 'Raspberry Pi 5': '~$7' },
           { '항목': '소음 수준', 'Mac Mini M5 Pro': '대기 시 5 dBA (Apple)', '데스크톱 + RTX 4070': '구성에 따라 다름', 'Raspberry Pi 5': '무소음' },
           { '항목': '최대 모델 크기', 'Mac Mini M5 Pro': '32B, 70B Q4는 빠듯함', '데스크톱 + RTX 4070': '약 14B Q4 (12GB VRAM)', 'Raspberry Pi 5': '1-3B 전용' },
           { '항목': '상시 구동 안정성', 'Mac Mini M5 Pro': '미검증', '데스크톱 + RTX 4070': '미검증', 'Raspberry Pi 5': '미검증' },
@@ -3029,10 +3113,10 @@ curl http://localhost:11434/api/version`,
         title: '2단계: 네트워크 접근 구성',
         content: '기본적으로 Ollama는 localhost에서만 수신 대기합니다. 이 설정으로 LAN에 개방하고 멀티 모델 캐싱을 구성합니다.',
         codeBlock: `# Ollama가 모든 인터페이스에서 수신 대기하도록 허용 (localhost 제외)
-echo 'export OLLAMA_HOST=0.0.0.0:11434' >> ~/.zshrc
-echo 'export OLLAMA_MAX_LOADED_MODELS=3' >> ~/.zshrc
-echo 'export OLLAMA_KEEP_ALIVE=1h' >> ~/.zshrc
-source ~/.zshrc
+# launchd는 ~/.zshrc를 읽지 않으므로 launchctl로 설정합니다(재부팅 후 다시 실행)
+launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+launchctl setenv OLLAMA_MAX_LOADED_MODELS 3
+launchctl setenv OLLAMA_KEEP_ALIVE 1h
 
 # 새 설정으로 Ollama 재시작
 brew services restart ollama
@@ -3114,8 +3198,20 @@ curl http://macmini.tailnet.ts.net:11434/api/chat -d '{...}'
 
 # 옵션 2: Cloudflare Tunnel (웹 접근)
 brew install cloudflared
+cloudflared tunnel login
 cloudflared tunnel create ai-server
+# ~/.cloudflared/config.yml:
+#   tunnel: <Tunnel-UUID>
+#   credentials-file: /Users/<you>/.cloudflared/<Tunnel-UUID>.json
+#   ingress:
+#     - hostname: ai.yourdomain.com
+#       service: http://localhost:11434
+#       originRequest:
+#         httpHostHeader: localhost:11434
+#     - service: http_status:404
 cloudflared tunnel route dns ai-server ai.yourdomain.com
+# URL을 공유하기 전에 Cloudflare Access 정책을 추가하세요. 없으면 누구나 Ollama를 사용할 수 있습니다
+cloudflared tunnel run ai-server
 # 어디서나 https://ai.yourdomain.com으로 접근 가능`,
         codeLanguage: 'bash',
         note: '보안 주의: 인증 없이 Ollama를 공용 인터넷에 직접 노출하지 마십시오. Ollama에는 기본 인증 기능이 없습니다. Tailscale, Access 정책이 적용된 Cloudflare Tunnel, 또는 WireGuard VPN을 사용하십시오.',
@@ -3130,7 +3226,7 @@ cloudflared tunnel route dns ai-server ai.yourdomain.com
         title: '사용 사례 1: 가정용 AI 서버',
         content: [
           'Mac Mini를 24/7 상시 구동 상태로 수납장에 보관합니다. 홈 네트워크의 모든 기기(스마트폰, 태블릿, 노트북)가 동일한 Ollama 인스턴스에 API 요청을 보냅니다. iPhone, iPad, MacBook을 보유한 4인 가족이 동시에 사용합니다.',
-          'iPhone은 Shortcuts → macmini.local:11434로 POST 요청을 사용합니다. MacBook 사용자는 Continue.dev 또는 Raycast 확장 프로그램을 사용합니다. OLLAMA_NUM_PARALLEL=2로 설정하면 두 명의 가족 구성원이 Llama 3.1 8B에서 동시에 대화할 수 있습니다.',
+          'iPhone은 Shortcuts → macmini.local:11434로 POST 요청을 사용합니다. MacBook 사용자는 VS Code의 Cline 또는 Raycast 확장 프로그램을 사용합니다. OLLAMA_NUM_PARALLEL=2로 설정하면 두 명의 가족 구성원이 Llama 3.1 8B에서 동시에 대화할 수 있습니다.',
           'ChatGPT Plus 4개 구독은 약 $80/월($960/년)입니다. 공유 로컬 서버가 이 작업 일부를 맡을 수는 있지만 로컬 8B 모델은 ChatGPT와 동등하지 않습니다.',
         ],
       },
@@ -3138,13 +3234,18 @@ cloudflared tunnel route dns ai-server ai.yourdomain.com
         id: 'usecases-rag',
         title: '사용 사례 2: 개인 정보 보호 RAG 문서 Q&A 서버',
         content: '스택: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. 모두 Mac Mini에서 실행되며 LAN을 통해 접근 가능합니다. 사용 사례: 가족 문서, 법률 계약서, 기술 매뉴얼, 레시피 라이브러리, 의료 기록, 연구 논문. 추론과 검색은 사용자의 네트워크 안에 있는 Mac Mini에서 실행되며, 일부 도구는 여전히 업데이트를 확인할 수 있습니다.',
-        codeBlock: `# Docker로 ChromaDB 설치
-brew install --cask docker
-docker run -d -p 8000:8000 -v ~/chromadb:/data chromadb/chroma
+# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # 문서 인덱싱 (Python)
 from langchain_community.embeddings import OllamaEmbeddings
 from langchain_community.vectorstores import Chroma
+from langchain_community.document_loaders import PyPDFDirectoryLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+docs = PyPDFDirectoryLoader('./docs').load()
+splits = RecursiveCharacterTextSplitter(
+    chunk_size=1000, chunk_overlap=100
+).split_documents(docs)
 
 embeddings = OllamaEmbeddings(
     model="nomic-embed-text",
@@ -3162,8 +3263,8 @@ vectordb = Chroma.from_documents(
         title: '사용 사례 3: 상시 구동 음성 어시스턴트',
         content: [
           'Mac Mini의 스택: STT를 위한 whisper.cpp(Metal 가속), 추론을 위한 Ollama Llama 3.1 8B, 음성 출력을 위한 Piper TTS, Home Assistant 통합을 위한 Wyoming 프로토콜.',
-          '클라이언트 기기의 웨이크워드로 실행됩니다(Home Assistant를 통한 Apple HomePod 또는 Raspberry Pi 마이크 어레이). 이 하드웨어에서 엔드투엔드 지연 시간은 측정하지 않았으며, 선택한 모델과 설정에 따라 달라집니다.',
-          '예상 연간 전기 요금: $26-39. 음성 처리는 사용자의 Mac에서 실행됩니다(일부 도구는 업데이트 확인 같은 네트워크 호출을 할 수 있음). 클라우드 어시스턴트와의 비용 차이로 하드웨어 값을 회수할 것으로 기대하지 마십시오.',
+          '클라이언트 기기의 웨이크워드로 실행됩니다(Home Assistant Voice Preview Edition 또는 Raspberry Pi 마이크 어레이). 이 하드웨어에서 엔드투엔드 지연 시간은 측정하지 않았으며, 선택한 모델과 설정에 따라 달라집니다.',
+          '예상 연간 전기 요금: $26-39(평균 20–30W 가정). 음성 처리는 사용자의 Mac에서 실행됩니다(일부 도구는 업데이트 확인 같은 네트워크 호출을 할 수 있음). 클라우드 어시스턴트와의 비용 차이로 하드웨어 값을 회수할 것으로 기대하지 마십시오.',
         ],
         items: [
           '상세 설정 가이드: [로컬 음성 어시스턴트 구축](/ko/power-local-llm/build-local-voice-assistant)',
@@ -3172,22 +3273,17 @@ vectordb = Chroma.from_documents(
       usecaseCoding: {
         id: 'usecases-coding',
         title: '사용 사례 4: 개인 정보 보호 코딩 에이전트 (IDE 통합)',
-        content: 'Continue.dev가 Mac Mini의 API를 사용하도록 구성합니다. 16B DeepSeek Coder V2는 Mac Mini의 Ollama에서 실행되므로 모델 추론은 사용자의 하드웨어에서 이루어집니다(확장 프로그램과 편집기는 여전히 원격 측정 데이터를 보내거나 업데이트를 확인할 수 있으므로 설정을 확인하십시오).',
-        codeBlock: `// ~/.continue/config.json
-{
-  "models": [{
-    "title": "Mac Mini DeepSeek Coder",
-    "provider": "ollama",
-    "model": "deepseek-coder-v2:16b",
-    "apiBase": "http://macmini.local:11434"
-  }]
-}`,
-        codeLanguage: 'json',
+        content: 'VS Code 확장 Cline이 Mac Mini의 API를 사용하도록 구성합니다. Continue.dev는 더 이상 개발되지 않습니다. Cline 팀은 2026년 12월 16일 Replit에 합류했으며([발표](https://www.replit.com/news/replit-acquires-cline)), 오픈 소스 확장은 로컬 Ollama와 계속 작동합니다. 16B DeepSeek Coder V2는 Mac Mini의 Ollama에서 실행되므로 모델 추론은 사용자의 하드웨어에서 이루어집니다(확장 프로그램과 편집기는 여전히 원격 측정 데이터를 보내거나 업데이트를 확인할 수 있으므로 설정을 확인하십시오).',
+        codeBlock: `# 노트북의 VS Code: Cline 확장 > Settings
+API Provider: Ollama
+Base URL:     http://macmini.local:11434
+Model:        deepseek-coder-v2:16b`,
+        codeLanguage: 'bash',
         items: [
           '사용자당 모델 요금 없음(GitHub Copilot Pro는 사용자당 약 $10/월로 표시됨). 하드웨어와 전기 비용은 듭니다',
           '추론은 클라우드 모델 서비스가 아닌 사용자의 하드웨어에서 실행',
           '모델과 확장 프로그램을 설치하고 오프라인용으로 설정하면 인터넷 없이도 작동할 수 있음',
-          '로컬 API를 통해 Continue.dev와 함께 사용 가능',
+          '로컬 API를 통해 Cline과 함께 사용 가능',
         ],
       },
       monitoring: {
@@ -3210,7 +3306,7 @@ vectordb = Chroma.from_documents(
           '통풍: 개방된 공간 권장 — 밀폐된 캐비닛 내부 설치 지양',
           'SSD 내구성: 사용 중인 구성의 내구성 등급을 확인하세요. 마모는 쓰기량에 따라 달라집니다',
         ],
-        note: '혼합 사용부터 8B 사용까지의 예상 연간 전기 요금: $26-39. 추정치이며 실측 데이터가 아닙니다.',
+        note: '혼합 사용부터 8B 사용까지의 예상 연간 전기 요금: $26-39(평균 20–30W 가정). 추정치이며 실측 데이터가 아닙니다.',
         image: '',
         imageCaption: '',
       },
