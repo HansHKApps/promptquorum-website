@@ -13,7 +13,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-en.webp',
     title: 'Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup',
     seoTitle: 'Best Local Vision Models 2026: Gemma 4, Qwen3-VL & Ollama',
     intro:
@@ -72,13 +71,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'What are the best local vision models to run with Ollama in 2026?',
         answer:
-          'The best local vision model for Ollama in 2026 is **Gemma 4** (`ollama pull gemma4`) for general image understanding. Use **Qwen3-VL**, **Qwen3.5** or **Qwen3.8** for document OCR and multilingual text, and **Moondream 2** or **Qwen3.5 2B** on hardware under 4 GB.',
+          'The best local vision model for Ollama in 2026 is **Gemma 4** (`ollama pull gemma4:e4b-it-q4_K_M`) for general image understanding. Use **Qwen3-VL**, **Qwen3.5** or **Qwen3.8** for document OCR and multilingual text, and **Moondream 2** or **Qwen3.5 2B** on hardware under 4 GB.',
         bullets: [
           'Under 4 GB VRAM → Qwen3.5 2B (2.7–3.1 GB), Qwen3-VL 2B (1.9 GB) or Moondream 2 (1.7 GB): fast, limited on complex images and dense text.',
           '6–8 GB VRAM → Gemma 4 E4B (6.6 GB as gemma4:e4b-it-q4_K_M), Qwen3-VL 8B (6.2 GB) or Qwen3.5 9B (6.6–7.6 GB): the best balance of quality and hardware fit.',
           '16–24 GB VRAM → Gemma 4 26B A4B (16–19 GB), Gemma 4 31B (19–20 GB), Qwen3.8 27B (18 GB) or Qwen3-VL 32B (21 GB): near-cloud quality on documents and photos.',
           'Apple M-series: 96 GB+ → Llama 3.2 Vision 90B (55 GB); 128 GB → Qwen3.5 122B (81 GB); Qwen3-VL 235B needs 143 GB.',
-          'Setup: `ollama pull gemma4:e4b`, then `ollama run gemma4:e4b "Describe this image: ./photo.jpg"` (put the image path in the prompt).',
+          'Setup: `ollama pull gemma4:e4b-it-q4_K_M`, then `ollama run gemma4:e4b-it-q4_K_M "Describe this image: ./photo.jpg"` (put the image path in the prompt).',
           'Best for OCR: Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — strongest on text extraction from documents.',
           'Best for UI / screenshots: InternVL 2.5 (community GGUF), or Gemma 4 when you also need tool calling.',
         ],
@@ -92,8 +91,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'en',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Install Ollama', text: 'Download from ollama.com for macOS, Linux, or Windows. Installation takes under 2 minutes.' },
-        { '@type': 'HowToStep', position: 2, name: 'Pull a vision model', text: 'ollama pull gemma4:e4b (6.6–9.5 GB download) for 8 GB cards, ollama pull qwen3-vl:8b (6.2 GB) for OCR, or ollama pull moondream (1.8B, 1.7 GB) for low-VRAM setups.' },
-        { '@type': 'HowToStep', position: 3, name: 'Run from the CLI', text: 'ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg" — put the image path inside the prompt; ollama run has no --image flag.' },
+        { '@type': 'HowToStep', position: 2, name: 'Pull a vision model', text: 'ollama pull gemma4:e4b-it-q4_K_M (6.6 GB download) for 8 GB cards, ollama pull qwen3-vl:8b (6.2 GB) for OCR, or ollama pull moondream (1.8B, 1.7 GB) for low-VRAM setups.' },
+        { '@type': 'HowToStep', position: 3, name: 'Run from the CLI', text: 'ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg" — put the image path inside the prompt; ollama run has no --image flag.' },
         { '@type': 'HowToStep', position: 4, name: 'Use the HTTP API', text: 'POST to http://localhost:11434/api/generate with the image as a base64-encoded string in the images array. Add a JSON schema in the format field to get structured output.' },
         { '@type': 'HowToStep', position: 5, name: 'Python example', text: 'Use the requests library with base64 encoding — see code block below.' },
       ],
@@ -398,15 +397,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama is the easiest way to run local vision models. Once Ollama is installed, vision models work with a single pull command and accept images via a file path in the CLI prompt or the HTTP API.',
         items: [
           '**Step 1 — Install Ollama:** Download from ollama.com for macOS, Linux, or Windows. Installation takes under 2 minutes.',
-          '**Step 2 — Pull a vision model:** `ollama pull gemma4:e4b` (6.6–9.5 GB download) for 8 GB cards, `ollama pull qwen3-vl:8b` (6.2 GB) for OCR, or `ollama pull moondream` (1.8B, 1.7 GB) for low-VRAM setups.',
-          '**Step 3 — Run from the CLI:** `ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg"` — put the image path inside the prompt; `ollama run` has no `--image` flag.',
+          '**Step 2 — Pull a vision model:** `ollama pull gemma4:e4b-it-q4_K_M` (6.6 GB download) for 8 GB cards, `ollama pull qwen3-vl:8b` (6.2 GB) for OCR, or `ollama pull moondream` (1.8B, 1.7 GB) for low-VRAM setups.',
+          '**Step 3 — Run from the CLI:** `ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg"` — put the image path inside the prompt; `ollama run` has no `--image` flag.',
           '**Step 4 — Use the HTTP API:** POST to `http://localhost:11434/api/generate` with the image as a base64-encoded string in the `images` array. Add a JSON schema in the `format` field to get structured output.',
           '**Step 5 — Python example:** Use the `requests` library with base64 encoding — see code block below.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -427,7 +426,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-en.svg',
         imageCaption:
-          'Ollama vision setup: install, pull gemma4:e4b, run via CLI or API at localhost:11434, receive text.',
+          'Ollama vision setup: install, pull gemma4:e4b-it-q4_K_M, run via CLI or API at localhost:11434, receive text.',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -450,7 +449,7 @@ print(result)`,
         items: [
           '**Scene description:** "What is in this photo?" — objects, people, activities, setting, mood.',
           '**Product cataloguing:** Feed product photos with a prompt template like "Describe this product: color, shape, material, condition." Useful for e-commerce inventory without cloud APIs.',
-          '**Accessibility:** Generate alt text for images at scale. Accurate enough for accessibility compliance on standard product photos.',
+          '**Accessibility:** Generate alt text for images at scale.',
           '**Best models:** Gemma 4 12B or 26B A4B for general photo Q&A. Qwen3.5 4B or LLaVA 1.6 7B for volume processing where speed matters more than accuracy.',
           '**Speed consideration:** Speed depends on model, GPU and description length — benchmark a 20-image sample on your own hardware before committing to a batch of thousands.',
         ],
@@ -513,7 +512,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -718,7 +717,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'What is the best local vision model for 8 GB VRAM?',
-            a: 'Gemma 4 E4B (6.6–9.5 GB download) for general use, or Qwen3-VL 8B (6.2 GB) if document OCR or multilingual text is the primary need. Both are available via Ollama with a single pull command. Qwen3.5 9B (6.6–7.6 GB) is a third option.',
+            a: 'Gemma 4 E4B (6.6 GB as gemma4:e4b-it-q4_K_M) for general use, or Qwen3-VL 8B (6.2 GB) if document OCR or multilingual text is the primary need. Both are available via Ollama with a single pull command. Qwen3.5 9B (6.6–7.6 GB) is a third option.',
           },
           {
             q: 'LLaVA vs MiniCPM-V — which is better for OCR?',
@@ -796,7 +795,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-de.webp',
     title: 'Beste lokale Vision-Modelle 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal-Setup',
     seoTitle: 'Beste lokale Vision-Modelle 2026: Gemma 4 & Qwen3-VL',
     intro:
@@ -812,13 +810,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       de: {
         question: 'Welche lokalen Vision-Modelle laufen am besten mit Ollama im Jahr 2026?',
         answer:
-          'Das beste lokale Vision-Modell für Ollama ist 2026 **Gemma 4** (`ollama pull gemma4`) für allgemeines Bildverständnis. Für Dokument-OCR und mehrsprachigen Text eignen sich **Qwen3-VL**, **Qwen3.5** oder **Qwen3.8**, auf Hardware unter 4 GB **Moondream 2** oder **Qwen3.5 2B**.',
+          'Das beste lokale Vision-Modell für Ollama ist 2026 **Gemma 4** (`ollama pull gemma4:e4b-it-q4_K_M`) für allgemeines Bildverständnis. Für Dokument-OCR und mehrsprachigen Text eignen sich **Qwen3-VL**, **Qwen3.5** oder **Qwen3.8**, auf Hardware unter 4 GB **Moondream 2** oder **Qwen3.5 2B**.',
         bullets: [
           'Unter 4 GB VRAM → Qwen3.5 2B (2,7–3,1 GB), Qwen3-VL 2B (1,9 GB) oder Moondream 2 (1,7 GB): schnell, aber begrenzt bei komplexen Bildern und dichtem Text.',
           '6–8 GB VRAM → Gemma 4 E4B (6,6 GB als gemma4:e4b-it-q4_K_M), Qwen3-VL 8B (6,2 GB) oder Qwen3.5 9B (6,6–7,6 GB): beste Balance aus Qualität und Hardware-Bedarf.',
           '16–24 GB VRAM → Gemma 4 26B A4B (16–19 GB), Gemma 4 31B (19–20 GB), Qwen3.8 27B (18 GB) oder Qwen3-VL 32B (21 GB): Qualität nahe an Cloud-Modellen bei Dokumenten und Fotos.',
           'Apple M-Series: 96 GB+ → Llama 3.2 Vision 90B (55 GB); 128 GB → Qwen3.5 122B (81 GB); Qwen3-VL 235B braucht 143 GB.',
-          'Setup: `ollama pull gemma4:e4b`, dann `ollama run gemma4:e4b "Beschreibe dieses Bild: ./foto.jpg"` (Bildpfad im Prompt angeben).',
+          'Setup: `ollama pull gemma4:e4b-it-q4_K_M`, dann `ollama run gemma4:e4b-it-q4_K_M "Beschreibe dieses Bild: ./foto.jpg"` (Bildpfad im Prompt angeben).',
           'Beste OCR-Leistung: Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — am stärksten bei der Textextraktion aus Dokumenten.',
           'Beste UI/Screenshot-Analyse: InternVL 2.5 (Community-GGUF) oder Gemma 4, wenn zusätzlich Tool Calling gebraucht wird.',
         ],
@@ -832,8 +830,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'de',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Ollama installieren', text: 'Download von ollama.com für macOS, Linux oder Windows. Installation unter 2 Minuten.' },
-        { '@type': 'HowToStep', position: 2, name: 'Modell herunterladen', text: 'ollama pull gemma4:e4b (6,6–9,5 GB Download) für 8-GB-Karten, ollama pull qwen3-vl:8b (6,2 GB) für OCR oder ollama pull moondream (1,8B, 1,7 GB) für VRAM-beschränkte Systeme.' },
-        { '@type': 'HowToStep', position: 3, name: 'Über CLI nutzen', text: 'ollama run gemma4:e4b "Was ist auf diesem Bild? /pfad/zum/foto.jpg" — den Bildpfad im Prompt angeben; ollama run hat kein --image-Flag.' },
+        { '@type': 'HowToStep', position: 2, name: 'Modell herunterladen', text: 'ollama pull gemma4:e4b-it-q4_K_M (6,6 GB Download) für 8-GB-Karten, ollama pull qwen3-vl:8b (6,2 GB) für OCR oder ollama pull moondream (1,8B, 1,7 GB) für VRAM-beschränkte Systeme.' },
+        { '@type': 'HowToStep', position: 3, name: 'Über CLI nutzen', text: 'ollama run gemma4:e4b-it-q4_K_M "Was ist auf diesem Bild? /pfad/zum/foto.jpg" — den Bildpfad im Prompt angeben; ollama run hat kein --image-Flag.' },
         { '@type': 'HowToStep', position: 4, name: 'HTTP-API nutzen', text: 'POST an http://localhost:11434/api/generate mit dem Bild als Base64-String im images-Array. Mit einem JSON-Schema im Feld format erhalten Sie strukturierte Ausgaben.' },
         { '@type': 'HowToStep', position: 5, name: 'Python-Beispiel', text: 'requests-Bibliothek mit Base64-Kodierung verwenden – siehe Code-Block unten.' },
       ],
@@ -988,15 +986,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollama ist der einfachste Weg, lokale Vision-Modelle auszuführen. Nach der Installation funktionieren Vision-Modelle mit einem einzigen Pull-Befehl.',
         items: [
           '**Schritt 1 — Ollama installieren:** Download von ollama.com für macOS, Linux oder Windows. Installation unter 2 Minuten.',
-          '**Schritt 2 — Modell herunterladen:** `ollama pull gemma4:e4b` (6,6–9,5 GB Download) für 8-GB-Karten, `ollama pull qwen3-vl:8b` (6,2 GB) für OCR oder `ollama pull moondream` (1,8B, 1,7 GB) für VRAM-beschränkte Systeme.',
-          '**Schritt 3 — Über CLI nutzen:** `ollama run gemma4:e4b "Was ist auf diesem Bild? /pfad/zum/foto.jpg"` — den Bildpfad im Prompt angeben; `ollama run` hat kein `--image`-Flag.',
+          '**Schritt 2 — Modell herunterladen:** `ollama pull gemma4:e4b-it-q4_K_M` (6,6 GB Download) für 8-GB-Karten, `ollama pull qwen3-vl:8b` (6,2 GB) für OCR oder `ollama pull moondream` (1,8B, 1,7 GB) für VRAM-beschränkte Systeme.',
+          '**Schritt 3 — Über CLI nutzen:** `ollama run gemma4:e4b-it-q4_K_M "Was ist auf diesem Bild? /pfad/zum/foto.jpg"` — den Bildpfad im Prompt angeben; `ollama run` hat kein `--image`-Flag.',
           '**Schritt 4 — HTTP-API nutzen:** POST an `http://localhost:11434/api/generate` mit dem Bild als Base64-String im `images`-Array. Mit einem JSON-Schema im Feld `format` erhalten Sie strukturierte Ausgaben.',
           '**Schritt 5 — Python-Beispiel:** `requests`-Bibliothek mit Base64-Kodierung verwenden – siehe Code-Block unten.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -1017,7 +1015,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-de.svg',
         imageCaption:
-          'Ollama-Vision-Setup: installieren, gemma4:e4b laden, per CLI oder API (localhost:11434) ausführen, Text erhalten.',
+          'Ollama-Vision-Setup: installieren, gemma4:e4b-it-q4_K_M laden, per CLI oder API (localhost:11434) ausführen, Text erhalten.',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -1103,7 +1101,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -1259,7 +1257,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Was ist das beste lokale Vision-Modell für 8 GB VRAM?',
-            a: 'Gemma 4 E4B (6,6–9,5 GB Download) für den allgemeinen Einsatz oder Qwen3-VL 8B (6,2 GB), wenn Dokument-OCR oder mehrsprachiger Text im Vordergrund steht. Beide sind über Ollama mit einem einzigen Pull-Befehl verfügbar. Qwen3.5 9B (6,6–7,6 GB) ist eine dritte Option.',
+            a: 'Gemma 4 E4B (6,6 GB als gemma4:e4b-it-q4_K_M) für den allgemeinen Einsatz oder Qwen3-VL 8B (6,2 GB), wenn Dokument-OCR oder mehrsprachiger Text im Vordergrund steht. Beide sind über Ollama mit einem einzigen Pull-Befehl verfügbar. Qwen3.5 9B (6,6–7,6 GB) ist eine dritte Option.',
           },
           {
             q: 'LLaVA vs. MiniCPM-V – welches ist besser für OCR?',
@@ -1345,7 +1343,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-fr.webp',
     title: 'Meilleurs modèles de vision locaux 2026 : Gemma 4, Qwen3-VL, LLaVA & configuration Ollama',
     seoTitle: 'Meilleurs modèles vision locaux 2026 : Gemma 4, Qwen3-VL',
     intro:
@@ -1404,13 +1401,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       fr: {
         question: 'Quels sont les meilleurs modèles de vision locaux à utiliser avec Ollama en 2026 ?',
         answer:
-          'Le meilleur modèle de vision local pour Ollama en 2026 est **Gemma 4** (`ollama pull gemma4`) pour la compréhension générale d\'images. Utilisez **Qwen3-VL**, **Qwen3.5** ou **Qwen3.8** pour l\'OCR de documents et le texte multilingue, et **Moondream 2** ou **Qwen3.5 2B** sur du matériel sous 4 Go.',
+          'Le meilleur modèle de vision local pour Ollama en 2026 est **Gemma 4** (`ollama pull gemma4:e4b-it-q4_K_M`) pour la compréhension générale d\'images. Utilisez **Qwen3-VL**, **Qwen3.5** ou **Qwen3.8** pour l\'OCR de documents et le texte multilingue, et **Moondream 2** ou **Qwen3.5 2B** sur du matériel sous 4 Go.',
         bullets: [
           'Moins de 4 Go de VRAM → Qwen3.5 2B (2,7–3,1 Go), Qwen3-VL 2B (1,9 Go) ou Moondream 2 (1,7 Go) : rapides, limités sur les images complexes et le texte dense.',
           '6–8 Go de VRAM → Gemma 4 E4B (6,6 Go avec gemma4:e4b-it-q4_K_M), Qwen3-VL 8B (6,2 Go) ou Qwen3.5 9B (6,6–7,6 Go) : le meilleur équilibre entre qualité et matériel.',
           '16–24 Go de VRAM → Gemma 4 26B A4B (16–19 Go), Gemma 4 31B (19–20 Go), Qwen3.8 27B (18 Go) ou Qwen3-VL 32B (21 Go) : qualité proche du cloud sur documents et photos.',
           'Apple M-Series : 96 Go+ → Llama 3.2 Vision 90B (55 Go) ; 128 Go → Qwen3.5 122B (81 Go) ; Qwen3-VL 235B exige 143 Go.',
-          'Configuration : `ollama pull gemma4:e4b`, puis `ollama run gemma4:e4b "Décris cette image : ./photo.jpg"` (placez le chemin de l\'image dans le prompt).',
+          'Configuration : `ollama pull gemma4:e4b-it-q4_K_M`, puis `ollama run gemma4:e4b-it-q4_K_M "Décris cette image : ./photo.jpg"` (placez le chemin de l\'image dans le prompt).',
           'Meilleur OCR : Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — les plus solides pour extraire le texte de documents.',
           'Meilleur pour UI/captures d\'écran : InternVL 2.5 (GGUF communautaire), ou Gemma 4 si vous avez aussi besoin de l\'appel d\'outils.',
         ],
@@ -1424,8 +1421,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'fr',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Installer Ollama', text: 'Téléchargez depuis ollama.com pour macOS, Linux ou Windows. Installation en moins de 2 minutes.' },
-        { '@type': 'HowToStep', position: 2, name: 'Télécharger un modèle', text: 'ollama pull gemma4:e4b (6,6–9,5 Go à télécharger) pour les cartes de 8 Go, ollama pull qwen3-vl:8b (6,2 Go) pour l\'OCR, ou ollama pull moondream (1,8B, 1,7 Go) pour les configs limitées en VRAM.' },
-        { '@type': 'HowToStep', position: 3, name: 'Utiliser via CLI', text: 'ollama run gemma4:e4b "Qu\'y a-t-il dans cette image ? /chemin/photo.jpg" — placez le chemin de l\'image dans le prompt ; ollama run n\'a pas d\'option --image.' },
+        { '@type': 'HowToStep', position: 2, name: 'Télécharger un modèle', text: 'ollama pull gemma4:e4b-it-q4_K_M (6,6 Go à télécharger) pour les cartes de 8 Go, ollama pull qwen3-vl:8b (6,2 Go) pour l\'OCR, ou ollama pull moondream (1,8B, 1,7 Go) pour les configs limitées en VRAM.' },
+        { '@type': 'HowToStep', position: 3, name: 'Utiliser via CLI', text: 'ollama run gemma4:e4b-it-q4_K_M "Qu\'y a-t-il dans cette image ? /chemin/photo.jpg" — placez le chemin de l\'image dans le prompt ; ollama run n\'a pas d\'option --image.' },
         { '@type': 'HowToStep', position: 4, name: 'Utiliser l\'API HTTP', text: 'POST vers http://localhost:11434/api/generate avec l\'image encodée en base64 dans le tableau images. Ajoutez un schéma JSON dans le champ format pour obtenir une sortie structurée.' },
         { '@type': 'HowToStep', position: 5, name: 'Exemple Python', text: 'Utiliser la bibliothèque requests avec l\'encodage base64 — voir le bloc de code ci-dessous.' },
       ],
@@ -1580,15 +1577,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollama est la façon la plus simple d\'exécuter des modèles de vision locaux. Après installation, les modèles de vision fonctionnent avec une seule commande pull.',
         items: [
           '**Étape 1 — Installer Ollama :** Téléchargez depuis ollama.com pour macOS, Linux ou Windows. Installation en moins de 2 minutes.',
-          '**Étape 2 — Télécharger un modèle :** `ollama pull gemma4:e4b` (6,6–9,5 Go à télécharger) pour les cartes de 8 Go, `ollama pull qwen3-vl:8b` (6,2 Go) pour l\'OCR, ou `ollama pull moondream` (1,8B, 1,7 Go) pour les configs limitées en VRAM.',
-          '**Étape 3 — Utiliser via CLI :** `ollama run gemma4:e4b "Qu\'y a-t-il dans cette image ? /chemin/photo.jpg"` — placez le chemin de l\'image dans le prompt ; `ollama run` n\'a pas d\'option `--image`.',
+          '**Étape 2 — Télécharger un modèle :** `ollama pull gemma4:e4b-it-q4_K_M` (6,6 Go à télécharger) pour les cartes de 8 Go, `ollama pull qwen3-vl:8b` (6,2 Go) pour l\'OCR, ou `ollama pull moondream` (1,8B, 1,7 Go) pour les configs limitées en VRAM.',
+          '**Étape 3 — Utiliser via CLI :** `ollama run gemma4:e4b-it-q4_K_M "Qu\'y a-t-il dans cette image ? /chemin/photo.jpg"` — placez le chemin de l\'image dans le prompt ; `ollama run` n\'a pas d\'option `--image`.',
           '**Étape 4 — Utiliser l\'API HTTP :** POST vers `http://localhost:11434/api/generate` avec l\'image encodée en base64 dans le tableau `images`. Ajoutez un schéma JSON dans le champ `format` pour obtenir une sortie structurée.',
           '**Étape 5 — Exemple Python :** Utiliser la bibliothèque `requests` avec l\'encodage base64 — voir le bloc de code ci-dessous.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -1609,7 +1606,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-fr.svg',
         imageCaption:
-          'Configuration vision Ollama : installer, télécharger gemma4:e4b, exécuter en CLI ou via l\'API (localhost:11434).',
+          'Configuration vision Ollama : installer, télécharger gemma4:e4b-it-q4_K_M, exécuter en CLI ou via l\'API (localhost:11434).',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -1695,7 +1692,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -1851,7 +1848,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Quel est le meilleur modèle de vision local pour 8 Go de VRAM ?',
-            a: 'Gemma 4 E4B (6,6–9,5 Go à télécharger) pour l\'usage général, ou Qwen3-VL 8B (6,2 Go) si l\'OCR de documents ou le texte multilingue est le besoin principal. Les deux sont disponibles via Ollama avec une seule commande pull. Qwen3.5 9B (6,6–7,6 Go) est une troisième option.',
+            a: 'Gemma 4 E4B (6,6 Go avec gemma4:e4b-it-q4_K_M) pour l\'usage général, ou Qwen3-VL 8B (6,2 Go) si l\'OCR de documents ou le texte multilingue est le besoin principal. Les deux sont disponibles via Ollama avec une seule commande pull. Qwen3.5 9B (6,6–7,6 Go) est une troisième option.',
           },
           {
             q: 'LLaVA vs MiniCPM-V — lequel est meilleur pour l\'OCR ?',
@@ -1929,7 +1926,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-ja.webp',
     title: 'ベストローカルビジョンモデル2026：Gemma 4・Qwen3-VL・LLaVA & Ollamaマルチモーダルセットアップ',
     seoTitle: 'ローカルVLMおすすめ2026：Gemma 4・Qwen3-VL',
     intro:
@@ -1988,13 +1984,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       ja: {
         question: '2026年にOllamaで使えるベストなローカルビジョンモデルは？',
         answer:
-          '2026年にOllamaで使うベストなローカルビジョンモデルは、一般的な画像理解なら**Gemma 4**（`ollama pull gemma4`）です。ドキュメントOCRと多言語テキストには**Qwen3-VL**、**Qwen3.5**、**Qwen3.8**、4GB未満のハードウェアでは**Moondream 2**または**Qwen3.5 2B**を使います。',
+          '2026年にOllamaで使うベストなローカルビジョンモデルは、一般的な画像理解なら**Gemma 4**（`ollama pull gemma4:e4b-it-q4_K_M`）です。ドキュメントOCRと多言語テキストには**Qwen3-VL**、**Qwen3.5**、**Qwen3.8**、4GB未満のハードウェアでは**Moondream 2**または**Qwen3.5 2B**を使います。',
         bullets: [
           '4GB未満のVRAM → Qwen3.5 2B（2.7〜3.1GB）、Qwen3-VL 2B（1.9GB）、Moondream 2（1.7GB）：高速だが、複雑な画像や密なテキストは苦手。',
           '6〜8GBのVRAM → Gemma 4 E4B（gemma4:e4b-it-q4_K_Mは6.6GB）、Qwen3-VL 8B（6.2GB）、Qwen3.5 9B（6.6〜7.6GB）：品質とハードウェア適合のバランスが最良。',
           '16〜24GBのVRAM → Gemma 4 26B A4B（16〜19GB）、Gemma 4 31B（19〜20GB）、Qwen3.8 27B（18GB）、Qwen3-VL 32B（21GB）：ドキュメントと写真でクラウドに近い品質。',
           'Apple M-Series：96GB以上 → Llama 3.2 Vision 90B（55GB）、128GB → Qwen3.5 122B（81GB）。Qwen3-VL 235Bは143GBが必要。',
-          'セットアップ：`ollama pull gemma4:e4b` → `ollama run gemma4:e4b "Describe this image: ./photo.jpg"`（画像パスはプロンプト内に記述）。',
+          'セットアップ：`ollama pull gemma4:e4b-it-q4_K_M` → `ollama run gemma4:e4b-it-q4_K_M "Describe this image: ./photo.jpg"`（画像パスはプロンプト内に記述）。',
           'OCR精度：Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — ドキュメントからのテキスト抽出に最強。',
           'UI/スクリーンショット：InternVL 2.5（コミュニティGGUF）、またはツール呼び出しも必要ならGemma 4。',
         ],
@@ -2008,8 +2004,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'ja',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Ollamaをインストール', text: 'macOS・Linux・Windows用をollama.comからダウンロード。インストールは2分以内。' },
-        { '@type': 'HowToStep', position: 2, name: 'ビジョンモデルをダウンロード', text: '8GBカードにはollama pull gemma4:e4b（6.6〜9.5GBダウンロード）、OCRにはollama pull qwen3-vl:8b（6.2GB）、VRAMが少ない場合はollama pull moondream（1.8B、1.7GB）。' },
-        { '@type': 'HowToStep', position: 3, name: 'CLIで使用', text: 'ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg" — 画像パスはプロンプト内に記述します。ollama runに--imageフラグはありません。' },
+        { '@type': 'HowToStep', position: 2, name: 'ビジョンモデルをダウンロード', text: '8GBカードにはollama pull gemma4:e4b-it-q4_K_M（6.6GBダウンロード）、OCRにはollama pull qwen3-vl:8b（6.2GB）、VRAMが少ない場合はollama pull moondream（1.8B、1.7GB）。' },
+        { '@type': 'HowToStep', position: 3, name: 'CLIで使用', text: 'ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg" — 画像パスはプロンプト内に記述します。ollama runに--imageフラグはありません。' },
         { '@type': 'HowToStep', position: 4, name: 'HTTP APIで使用', text: 'http://localhost:11434/api/generateにPOSTし、images配列にBase64エンコードされた画像を含める。formatフィールドにJSONスキーマを追加すると構造化出力を得られます。' },
         { '@type': 'HowToStep', position: 5, name: 'Pythonの例', text: 'Base64エンコーディングでrequestsライブラリを使用 — 以下のコードブロックを参照。' },
       ],
@@ -2164,15 +2160,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollamaはローカルビジョンモデルを実行する最も簡単な方法です。インストール後、単一のpullコマンドでビジョンモデルが利用可能になります。',
         items: [
           '**ステップ1 — Ollamaをインストール：** macOS・Linux・Windows用をollama.comからダウンロード。インストールは2分以内。',
-          '**ステップ2 — ビジョンモデルをダウンロード：** 8GBカードには`ollama pull gemma4:e4b`（6.6〜9.5GBダウンロード）、OCRには`ollama pull qwen3-vl:8b`（6.2GB）、VRAMが少ない場合は`ollama pull moondream`（1.8B、1.7GB）。',
-          '**ステップ3 — CLIで使用：** `ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg"` — 画像パスはプロンプト内に記述します。`ollama run`に`--image`フラグはありません。',
+          '**ステップ2 — ビジョンモデルをダウンロード：** 8GBカードには`ollama pull gemma4:e4b-it-q4_K_M`（6.6GBダウンロード）、OCRには`ollama pull qwen3-vl:8b`（6.2GB）、VRAMが少ない場合は`ollama pull moondream`（1.8B、1.7GB）。',
+          '**ステップ3 — CLIで使用：** `ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg"` — 画像パスはプロンプト内に記述します。`ollama run`に`--image`フラグはありません。',
           '**ステップ4 — HTTP APIで使用：** `http://localhost:11434/api/generate`にPOSTし、`images`配列にBase64エンコードされた画像を含める。`format`フィールドにJSONスキーマを追加すると構造化出力を得られます。',
           '**ステップ5 — Pythonの例：** Base64エンコーディングで`requests`ライブラリを使用 — 以下のコードブロックを参照。',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -2193,7 +2189,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-ja.svg',
         imageCaption:
-          'Ollamaビジョンモデルの設定手順：インストール、gemma4:e4bの取得、CLIまたはAPIで実行。',
+          'Ollamaビジョンモデルの設定手順：インストール、gemma4:e4b-it-q4_K_Mの取得、CLIまたはAPIで実行。',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -2279,7 +2275,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -2435,7 +2431,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: '8GB VRAMに最適なローカルビジョンモデルは？',
-            a: '一般使用にはGemma 4 E4B（6.6〜9.5GBダウンロード）、ドキュメントOCRや多言語テキストが主な用途ならQwen3-VL 8B（6.2GB）。両方ともOllamaで単一コマンドで利用可能です。Qwen3.5 9B（6.6〜7.6GB）が3つ目の選択肢です。',
+            a: '一般使用にはGemma 4 E4B（gemma4:e4b-it-q4_K_Mは6.6GB）、ドキュメントOCRや多言語テキストが主な用途ならQwen3-VL 8B（6.2GB）。両方ともOllamaで単一コマンドで利用可能です。Qwen3.5 9B（6.6〜7.6GB）が3つ目の選択肢です。',
           },
           {
             q: 'LLaVA vs MiniCPM-V — OCRにはどちらが優れていますか？',
@@ -2513,7 +2509,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-zh.webp',
     title: '2026年最佳本地视觉模型：Gemma 4、Qwen3-VL、LLaVA与Ollama多模态配置',
     seoTitle: '2026年最佳本地视觉模型：Gemma 4与Qwen3-VL',
     intro:
@@ -2564,13 +2559,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       zh: {
         question: '2026年哪些本地视觉模型最适合与Ollama配合使用？',
         answer:
-          '2026年Ollama上最佳本地视觉模型是**Gemma 4**（`ollama pull gemma4`），适合通用图像理解。文档OCR和多语言文本请用**Qwen3-VL**、**Qwen3.5**或**Qwen3.8**；4 GB以下的硬件请用**Moondream 2**或**Qwen3.5 2B**。',
+          '2026年Ollama上最佳本地视觉模型是**Gemma 4**（`ollama pull gemma4:e4b-it-q4_K_M`），适合通用图像理解。文档OCR和多语言文本请用**Qwen3-VL**、**Qwen3.5**或**Qwen3.8**；4 GB以下的硬件请用**Moondream 2**或**Qwen3.5 2B**。',
         bullets: [
           '4 GB VRAM以下 → Qwen3.5 2B（2.7–3.1 GB）、Qwen3-VL 2B（1.9 GB）或Moondream 2（1.7 GB）：速度快，但复杂图像和密集文本能力有限。',
           '6–8 GB VRAM → Gemma 4 E4B（gemma4:e4b-it-q4_K_M为6.6 GB）、Qwen3-VL 8B（6.2 GB）或Qwen3.5 9B（6.6–7.6 GB）：质量与硬件的最佳平衡。',
           '16–24 GB VRAM → Gemma 4 26B A4B（16–19 GB）、Gemma 4 31B（19–20 GB）、Qwen3.8 27B（18 GB）或Qwen3-VL 32B（21 GB）：文档和照片质量接近云端。',
           'Apple M系列：96 GB以上 → Llama 3.2 Vision 90B（55 GB）；128 GB → Qwen3.5 122B（81 GB）；Qwen3-VL 235B需要143 GB。',
-          '配置：`ollama pull gemma4:e4b`，然后 `ollama run gemma4:e4b "Describe this image: ./photo.jpg"`（图像路径写在提示中）。',
+          '配置：`ollama pull gemma4:e4b-it-q4_K_M`，然后 `ollama run gemma4:e4b-it-q4_K_M "Describe this image: ./photo.jpg"`（图像路径写在提示中）。',
           'OCR最强：Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6——文档文本提取最强。',
           'UI/截图最佳：InternVL 2.5（社区GGUF），需要工具调用时选Gemma 4。',
         ],
@@ -2584,8 +2579,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'zh-Hans',
       step: [
         { '@type': 'HowToStep', position: 1, name: '—安装Ollama', text: '从ollama.com下载macOS、Linux或Windows版本。安装时间不超过2分钟。' },
-        { '@type': 'HowToStep', position: 2, name: '—拉取视觉模型', text: '8 GB显卡用 ollama pull gemma4:e4b（下载6.6–9.5 GB），OCR用 ollama pull qwen3-vl:8b（6.2 GB），低VRAM时用 ollama pull moondream（1.8B，1.7 GB）。' },
-        { '@type': 'HowToStep', position: 3, name: '—通过CLI使用', text: 'ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg"——图像路径写在提示内；ollama run 没有 --image 参数。' },
+        { '@type': 'HowToStep', position: 2, name: '—拉取视觉模型', text: '8 GB显卡用 ollama pull gemma4:e4b-it-q4_K_M（下载6.6 GB），OCR用 ollama pull qwen3-vl:8b（6.2 GB），低VRAM时用 ollama pull moondream（1.8B，1.7 GB）。' },
+        { '@type': 'HowToStep', position: 3, name: '—通过CLI使用', text: 'ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg"——图像路径写在提示内；ollama run 没有 --image 参数。' },
         { '@type': 'HowToStep', position: 4, name: '—使用HTTP API', text: 'POST到http://localhost:11434/api/generate，在images数组中包含Base64编码的图像。在format字段中加入JSON schema可获得结构化输出。' },
         { '@type': 'HowToStep', position: 5, name: '—Python示例', text: '使用requests库进行Base64编码——见下方代码块。' },
       ],
@@ -2740,15 +2735,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollama是运行本地视觉模型最简单的方式。安装后，视觉模型通过单条pull命令即可使用，支持CLI和HTTP API。',
         items: [
           '**步骤1——安装Ollama：** 从ollama.com下载macOS、Linux或Windows版本。安装时间不超过2分钟。',
-          '**步骤2——拉取视觉模型：** 8 GB显卡用 `ollama pull gemma4:e4b`（下载6.6–9.5 GB），OCR用 `ollama pull qwen3-vl:8b`（6.2 GB），低VRAM时用 `ollama pull moondream`（1.8B，1.7 GB）。',
-          '**步骤3——通过CLI使用：** `ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg"`——图像路径写在提示内；`ollama run` 没有 `--image` 参数。',
+          '**步骤2——拉取视觉模型：** 8 GB显卡用 `ollama pull gemma4:e4b-it-q4_K_M`（下载6.6 GB），OCR用 `ollama pull qwen3-vl:8b`（6.2 GB），低VRAM时用 `ollama pull moondream`（1.8B，1.7 GB）。',
+          '**步骤3——通过CLI使用：** `ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg"`——图像路径写在提示内；`ollama run` 没有 `--image` 参数。',
           '**步骤4——使用HTTP API：** POST到`http://localhost:11434/api/generate`，在`images`数组中包含Base64编码的图像。在`format`字段中加入JSON schema可获得结构化输出。',
           '**步骤5——Python示例：** 使用`requests`库进行Base64编码——见下方代码块。',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -2769,7 +2764,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-zh.svg',
         imageCaption:
-          'Ollama视觉模型配置流程：安装、拉取gemma4:e4b、通过CLI或API运行并获得文本输出。',
+          'Ollama视觉模型配置流程：安装、拉取gemma4:e4b-it-q4_K_M、通过CLI或API运行并获得文本输出。',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -2792,7 +2787,7 @@ print(result)`,
         items: [
           '**场景描述：** "这张照片里有什么？"——物体、人物、活动、环境、氛围。',
           '**产品目录化：** 用提示模板处理产品照片："描述此产品：颜色、形状、材质、状态。"适用于无需云端API的电商库存管理。',
-          '**无障碍访问：** 大规模为图像生成alt文本。对标准产品照片，准确度足以满足无障碍合规要求。',
+          '**无障碍访问：** 大规模为图像生成alt文本。',
           '**最佳模型：** Gemma 4 12B或26B A4B（通用照片问答）；Qwen3.5 4B或LLaVA 1.6 7B（速度比精度更重要的大批量处理）。',
           '**速度参考：** 速度取决于模型、GPU和描述长度——在处理数千张之前，请先在自己的硬件上用20张图像样本做基准测试。',
         ],
@@ -2855,7 +2850,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -3011,7 +3006,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: '8 GB VRAM的最佳本地视觉模型是什么？',
-            a: '通用使用选Gemma 4 E4B（下载6.6–9.5 GB）；若主要需求是文档OCR或多语言文本，则选Qwen3-VL 8B（6.2 GB）。两者均可通过Ollama单条命令获取。Qwen3.5 9B（6.6–7.6 GB）是第三种选择。',
+            a: '通用使用选Gemma 4 E4B（gemma4:e4b-it-q4_K_M为6.6 GB）；若主要需求是文档OCR或多语言文本，则选Qwen3-VL 8B（6.2 GB）。两者均可通过Ollama单条命令获取。Qwen3.5 9B（6.6–7.6 GB）是第三种选择。',
           },
           {
             q: 'LLaVA与MiniCPM-V——哪个OCR效果更好？',
@@ -3089,7 +3084,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-es.webp',
     title: 'Mejores modelos de visión locales 2026: Gemma 4, Qwen3-VL, LLaVA y Ollama multimodal',
     seoTitle: 'Mejores modelos de visión locales 2026: Gemma 4 y Qwen3-VL',
     intro:
@@ -3148,13 +3142,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       es: {
         question: '¿Cuáles son los mejores modelos de visión locales para usar con Ollama en 2026?',
         answer:
-          'El mejor modelo de visión local para Ollama en 2026 es **Gemma 4** (`ollama pull gemma4`) para la comprensión general de imágenes. Usa **Qwen3-VL**, **Qwen3.5** o **Qwen3.8** para OCR de documentos y texto multilingüe, y **Moondream 2** o **Qwen3.5 2B** con hardware de menos de 4 GB.',
+          'El mejor modelo de visión local para Ollama en 2026 es **Gemma 4** (`ollama pull gemma4:e4b-it-q4_K_M`) para la comprensión general de imágenes. Usa **Qwen3-VL**, **Qwen3.5** o **Qwen3.8** para OCR de documentos y texto multilingüe, y **Moondream 2** o **Qwen3.5 2B** con hardware de menos de 4 GB.',
         bullets: [
           'Menos de 4 GB de VRAM → Qwen3.5 2B (2.7–3.1 GB), Qwen3-VL 2B (1.9 GB) o Moondream 2 (1.7 GB): rápidos, pero limitados con imágenes complejas y texto denso.',
           '6–8 GB de VRAM → Gemma 4 E4B (6.6 GB como gemma4:e4b-it-q4_K_M), Qwen3-VL 8B (6.2 GB) o Qwen3.5 9B (6.6–7.6 GB): el mejor equilibrio entre calidad y hardware.',
           '16–24 GB de VRAM → Gemma 4 26B A4B (16–19 GB), Gemma 4 31B (19–20 GB), Qwen3.8 27B (18 GB) o Qwen3-VL 32B (21 GB): calidad cercana a la nube en documentos y fotografías.',
           'Apple M-series: 96 GB+ → Llama 3.2 Vision 90B (55 GB); 128 GB → Qwen3.5 122B (81 GB); Qwen3-VL 235B necesita 143 GB.',
-          'Configuración: `ollama pull gemma4:e4b`, luego `ollama run gemma4:e4b "Describe esta imagen: ./foto.jpg"` (incluye la ruta de la imagen en el prompt).',
+          'Configuración: `ollama pull gemma4:e4b-it-q4_K_M`, luego `ollama run gemma4:e4b-it-q4_K_M "Describe esta imagen: ./foto.jpg"` (incluye la ruta de la imagen en el prompt).',
           'Mejor para OCR: Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — lo más fuerte en extracción de texto de documentos.',
           'Mejor para UI / capturas de pantalla: InternVL 2.5 (GGUF de la comunidad), o Gemma 4 si además necesitas tool calling.',
         ],
@@ -3168,8 +3162,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'es',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Instalar Ollama', text: 'Descarga desde ollama.com para macOS, Linux o Windows. La instalación tarda menos de 2 minutos.' },
-        { '@type': 'HowToStep', position: 2, name: 'Descargar un modelo de visión', text: 'ollama pull gemma4:e4b (6.6–9.5 GB de descarga) para tarjetas de 8 GB, ollama pull qwen3-vl:8b (6.2 GB) para OCR, o ollama pull moondream (1.8B, 1.7 GB) para configuraciones con poca VRAM.' },
-        { '@type': 'HowToStep', position: 3, name: 'Usar desde la CLI', text: 'ollama run gemma4:e4b "¿Qué hay en esta imagen? /ruta/a/foto.jpg" — incluye la ruta de la imagen dentro del prompt; ollama run no tiene un flag --image.' },
+        { '@type': 'HowToStep', position: 2, name: 'Descargar un modelo de visión', text: 'ollama pull gemma4:e4b-it-q4_K_M (6.6 GB de descarga) para tarjetas de 8 GB, ollama pull qwen3-vl:8b (6.2 GB) para OCR, o ollama pull moondream (1.8B, 1.7 GB) para configuraciones con poca VRAM.' },
+        { '@type': 'HowToStep', position: 3, name: 'Usar desde la CLI', text: 'ollama run gemma4:e4b-it-q4_K_M "¿Qué hay en esta imagen? /ruta/a/foto.jpg" — incluye la ruta de la imagen dentro del prompt; ollama run no tiene un flag --image.' },
         { '@type': 'HowToStep', position: 4, name: 'Usar la API HTTP', text: 'Haz un POST a http://localhost:11434/api/generate con la imagen como cadena en Base64 en el array images. Añade un esquema JSON en el campo format para obtener salida estructurada.' },
         { '@type': 'HowToStep', position: 5, name: 'Ejemplo en Python', text: 'Usa la biblioteca requests con codificación Base64 — ver el bloque de código a continuación.' },
       ],
@@ -3474,15 +3468,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollama es la forma más sencilla de ejecutar modelos de visión locales. Una vez instalado Ollama, los modelos de visión funcionan con un único comando pull y aceptan imágenes mediante la CLI o la API HTTP.',
         items: [
           '**Paso 1 — Instalar Ollama:** Descarga desde ollama.com para macOS, Linux o Windows. La instalación tarda menos de 2 minutos.',
-          '**Paso 2 — Descargar un modelo de visión:** `ollama pull gemma4:e4b` (6.6–9.5 GB de descarga) para tarjetas de 8 GB, `ollama pull qwen3-vl:8b` (6.2 GB) para OCR, o `ollama pull moondream` (1.8B, 1.7 GB) para configuraciones con poca VRAM.',
-          '**Paso 3 — Usar desde la CLI:** `ollama run gemma4:e4b "¿Qué hay en esta imagen? /ruta/a/foto.jpg"` — incluye la ruta de la imagen dentro del prompt; `ollama run` no tiene un flag `--image`.',
+          '**Paso 2 — Descargar un modelo de visión:** `ollama pull gemma4:e4b-it-q4_K_M` (6.6 GB de descarga) para tarjetas de 8 GB, `ollama pull qwen3-vl:8b` (6.2 GB) para OCR, o `ollama pull moondream` (1.8B, 1.7 GB) para configuraciones con poca VRAM.',
+          '**Paso 3 — Usar desde la CLI:** `ollama run gemma4:e4b-it-q4_K_M "¿Qué hay en esta imagen? /ruta/a/foto.jpg"` — incluye la ruta de la imagen dentro del prompt; `ollama run` no tiene un flag `--image`.',
           '**Paso 4 — Usar la API HTTP:** Haz un POST a `http://localhost:11434/api/generate` con la imagen como cadena en Base64 en el array `images`. Añade un esquema JSON en el campo `format` para obtener salida estructurada.',
           '**Paso 5 — Ejemplo en Python:** Usa la biblioteca `requests` con codificación Base64 — ver el bloque de código a continuación.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -3503,7 +3497,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-es.svg',
         imageCaption:
-          'Configuración de visión en Ollama: instalar, descargar gemma4:e4b, ejecutar por CLI o API (localhost:11434).',
+          'Configuración de visión en Ollama: instalar, descargar gemma4:e4b-it-q4_K_M, ejecutar por CLI o API (localhost:11434).',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -3526,7 +3520,7 @@ print(result)`,
         items: [
           '**Descripción de escenas:** "¿Qué hay en esta foto?" — objetos, personas, actividades, entorno, ambiente.',
           '**Catalogación de productos:** Procesa fotos de productos con una plantilla de prompt como "Describe este producto: color, forma, material, estado." Útil para inventario de comercio electrónico sin APIs en la nube.',
-          '**Accesibilidad:** Genera texto alternativo para imágenes a escala. Con precisión suficiente para el cumplimiento de accesibilidad en fotos de productos estándar.',
+          '**Accesibilidad:** Genera texto alternativo para imágenes a escala.',
           '**Mejores modelos:** Gemma 4 12B o 26B A4B para Q&A general sobre fotos. Qwen3.5 4B o LLaVA 1.6 7B para procesamiento en volumen donde la velocidad importa más que la precisión.',
           '**Consideración de velocidad:** La velocidad depende del modelo, la GPU y la longitud de la descripción — prueba una muestra de 20 imágenes en tu propio hardware antes de comprometerte con un lote de miles.',
         ],
@@ -3589,7 +3583,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -3794,7 +3788,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: '¿Cuál es el mejor modelo de visión local para 8 GB de VRAM?',
-            a: 'Gemma 4 E4B (6.6–9.5 GB de descarga) para uso general, o Qwen3-VL 8B (6.2 GB) si el OCR de documentos o el texto multilingüe es la necesidad principal. Ambos están disponibles vía Ollama con un único comando pull. Qwen3.5 9B (6.6–7.6 GB) es una tercera opción.',
+            a: 'Gemma 4 E4B (6.6 GB como gemma4:e4b-it-q4_K_M) para uso general, o Qwen3-VL 8B (6.2 GB) si el OCR de documentos o el texto multilingüe es la necesidad principal. Ambos están disponibles vía Ollama con un único comando pull. Qwen3.5 9B (6.6–7.6 GB) es una tercera opción.',
           },
           {
             q: 'LLaVA vs MiniCPM-V — ¿cuál es mejor para OCR?',
@@ -3884,7 +3878,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-pt.webp',
     title: 'Melhores modelos de visão locais 2026: Gemma 4, Qwen3-VL, LLaVA e Ollama multimodal',
     seoTitle: 'Melhores modelos de visão locais 2026: Gemma 4 e Qwen3-VL',
     intro:
@@ -3943,13 +3936,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       pt: {
         question: 'Quais são os melhores modelos de visão locais para usar com Ollama em 2026?',
         answer:
-          'O melhor modelo de visão local para Ollama em 2026 é o **Gemma 4** (`ollama pull gemma4`) para compreensão geral de imagens. Use **Qwen3-VL**, **Qwen3.5** ou **Qwen3.8** para OCR de documentos e texto multilíngue, e **Moondream 2** ou **Qwen3.5 2B** em hardware com menos de 4 GB.',
+          'O melhor modelo de visão local para Ollama em 2026 é o **Gemma 4** (`ollama pull gemma4:e4b-it-q4_K_M`) para compreensão geral de imagens. Use **Qwen3-VL**, **Qwen3.5** ou **Qwen3.8** para OCR de documentos e texto multilíngue, e **Moondream 2** ou **Qwen3.5 2B** em hardware com menos de 4 GB.',
         bullets: [
           'Menos de 4 GB de VRAM → Qwen3.5 2B (2.7–3.1 GB), Qwen3-VL 2B (1.9 GB) ou Moondream 2 (1.7 GB): rápidos, mas limitados com imagens complexas e texto denso.',
           '6–8 GB de VRAM → Gemma 4 E4B (6.6 GB como gemma4:e4b-it-q4_K_M), Qwen3-VL 8B (6.2 GB) ou Qwen3.5 9B (6.6–7.6 GB): melhor equilíbrio entre qualidade e hardware.',
           '16–24 GB de VRAM → Gemma 4 26B A4B (16–19 GB), Gemma 4 31B (19–20 GB), Qwen3.8 27B (18 GB) ou Qwen3-VL 32B (21 GB): qualidade próxima à da nuvem em documentos e fotografias.',
           'Apple M-series: 96 GB+ → Llama 3.2 Vision 90B (55 GB); 128 GB → Qwen3.5 122B (81 GB); o Qwen3-VL 235B exige 143 GB.',
-          'Configuração: `ollama pull gemma4:e4b`, depois `ollama run gemma4:e4b "Descreva esta imagem: ./foto.jpg"` (coloque o caminho da imagem no prompt).',
+          'Configuração: `ollama pull gemma4:e4b-it-q4_K_M`, depois `ollama run gemma4:e4b-it-q4_K_M "Descreva esta imagem: ./foto.jpg"` (coloque o caminho da imagem no prompt).',
           'Melhor para OCR: Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — forte na extração de texto de documentos.',
           'Melhor para UI / capturas de tela: InternVL 2.5 (GGUF da comunidade) ou Gemma 4 quando você também precisa de chamada de ferramentas (tool calling).',
         ],
@@ -3963,8 +3956,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'pt-BR',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Instalar o Ollama', text: 'Baixe em ollama.com para macOS, Linux ou Windows. A instalação leva menos de 2 minutos.' },
-        { '@type': 'HowToStep', position: 2, name: 'Baixar um modelo de visão', text: 'ollama pull gemma4:e4b (download de 6.6–9.5 GB) para placas de 8 GB, ollama pull qwen3-vl:8b (6.2 GB) para OCR, ou ollama pull moondream (1.8B, 1.7 GB) para configurações com pouca VRAM.' },
-        { '@type': 'HowToStep', position: 3, name: 'Usar via CLI', text: 'ollama run gemma4:e4b "O que há nesta imagem? /caminho/para/foto.jpg" — coloque o caminho da imagem dentro do prompt; o ollama run não tem a flag --image.' },
+        { '@type': 'HowToStep', position: 2, name: 'Baixar um modelo de visão', text: 'ollama pull gemma4:e4b-it-q4_K_M (download de 6.6 GB) para placas de 8 GB, ollama pull qwen3-vl:8b (6.2 GB) para OCR, ou ollama pull moondream (1.8B, 1.7 GB) para configurações com pouca VRAM.' },
+        { '@type': 'HowToStep', position: 3, name: 'Usar via CLI', text: 'ollama run gemma4:e4b-it-q4_K_M "O que há nesta imagem? /caminho/para/foto.jpg" — coloque o caminho da imagem dentro do prompt; o ollama run não tem a flag --image.' },
         { '@type': 'HowToStep', position: 4, name: 'Usar a API HTTP', text: 'Faça um POST para http://localhost:11434/api/generate com a imagem como string em Base64 no array images. Adicione um esquema JSON no campo format para obter saída estruturada.' },
         { '@type': 'HowToStep', position: 5, name: 'Exemplo em Python', text: 'Use a biblioteca requests com codificação Base64 — veja o bloco de código abaixo.' },
       ],
@@ -4269,15 +4262,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollama é a forma mais simples de executar modelos de visão locais. Uma vez instalado, os modelos de visão funcionam com um único comando pull e aceitam imagens via CLI ou a API HTTP.',
         items: [
           '**Passo 1 — Instalar o Ollama:** Baixe em ollama.com para macOS, Linux ou Windows. A instalação leva menos de 2 minutos.',
-          '**Passo 2 — Baixar um modelo de visão:** `ollama pull gemma4:e4b` (download de 6.6–9.5 GB) para placas de 8 GB, `ollama pull qwen3-vl:8b` (6.2 GB) para OCR, ou `ollama pull moondream` (1.8B, 1.7 GB) para configurações com pouca VRAM.',
-          '**Passo 3 — Usar via CLI:** `ollama run gemma4:e4b "O que há nesta imagem? /caminho/para/foto.jpg"` — coloque o caminho da imagem dentro do prompt; o `ollama run` não tem a flag `--image`.',
+          '**Passo 2 — Baixar um modelo de visão:** `ollama pull gemma4:e4b-it-q4_K_M` (download de 6.6 GB) para placas de 8 GB, `ollama pull qwen3-vl:8b` (6.2 GB) para OCR, ou `ollama pull moondream` (1.8B, 1.7 GB) para configurações com pouca VRAM.',
+          '**Passo 3 — Usar via CLI:** `ollama run gemma4:e4b-it-q4_K_M "O que há nesta imagem? /caminho/para/foto.jpg"` — coloque o caminho da imagem dentro do prompt; o `ollama run` não tem a flag `--image`.',
           '**Passo 4 — Usar a API HTTP:** Faça um POST para `http://localhost:11434/api/generate` com a imagem como string em Base64 no array `images`. Adicione um esquema JSON no campo `format` para obter saída estruturada.',
           '**Passo 5 — Exemplo em Python:** Use a biblioteca `requests` com codificação Base64 — veja o bloco de código abaixo.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -4298,7 +4291,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-pt.svg',
         imageCaption:
-          'Configuração de visão no Ollama: instalar, baixar gemma4:e4b, executar por CLI ou API (localhost:11434).',
+          'Configuração de visão no Ollama: instalar, baixar gemma4:e4b-it-q4_K_M, executar por CLI ou API (localhost:11434).',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -4321,7 +4314,7 @@ print(result)`,
         items: [
           '**Descrição de cenas:** "O que há nesta foto?" — objetos, pessoas, atividades, ambiente, atmosfera.',
           '**Catalogação de produtos:** Processe fotos de produtos com um template de prompt como "Descreva este produto: cor, forma, material, estado." Útil para inventário de e-commerce sem APIs na nuvem.',
-          '**Acessibilidade:** Gere texto alternativo para imagens em escala. Com precisão suficiente para conformidade de acessibilidade em fotos de produtos padrão.',
+          '**Acessibilidade:** Gere texto alternativo para imagens em escala.',
           '**Melhores modelos:** Gemma 4 12B ou 26B A4B para Q&A geral sobre fotos. Qwen3.5 4B ou LLaVA 1.6 7B para processamento em volume, quando a velocidade importa mais do que a precisão.',
           '**Consideração de velocidade:** A velocidade depende do modelo, da GPU e do tamanho da descrição — teste uma amostra de 20 imagens no seu próprio hardware antes de se comprometer com um lote de milhares.',
         ],
@@ -4384,7 +4377,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -4589,7 +4582,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Qual é o melhor modelo de visão local para 8 GB de VRAM?',
-            a: 'Gemma 4 E4B (download de 6.6–9.5 GB) para uso geral, ou Qwen3-VL 8B (6.2 GB) se OCR de documentos ou texto multilíngue for a necessidade principal. Ambos estão disponíveis via Ollama com um único comando pull. O Qwen3.5 9B (6.6–7.6 GB) é uma terceira opção.',
+            a: 'Gemma 4 E4B (6.6 GB como gemma4:e4b-it-q4_K_M) para uso geral, ou Qwen3-VL 8B (6.2 GB) se OCR de documentos ou texto multilíngue for a necessidade principal. Ambos estão disponíveis via Ollama com um único comando pull. O Qwen3.5 9B (6.6–7.6 GB) é uma terceira opção.',
           },
           {
             q: 'LLaVA vs MiniCPM-V — qual é melhor para OCR?',
@@ -4680,7 +4673,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-ar.webp',
     title: 'أفضل نماذج الرؤية المحلية 2026: Gemma 4 وQwen3-VL وLLaVA وإعداد Ollama متعدد الوسائط',
     seoTitle: 'أفضل نماذج الرؤية المحلية 2026: Gemma 4 وQwen3-VL',
     intro:
@@ -4739,13 +4731,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       ar: {
         question: 'ما أفضل نماذج الرؤية المحلية للتشغيل مع Ollama في 2026؟',
         answer:
-          'أفضل نموذج رؤية محلي لـ Ollama في 2026 هو **Gemma 4** (`ollama pull gemma4`) لفهم الصور عموماً. استخدم **Qwen3-VL** أو **Qwen3.5** أو **Qwen3.8** لاستخراج النصوص من المستندات والنصوص متعددة اللغات، واستخدم **Moondream 2** أو **Qwen3.5 2B** على العتاد الأقل من 4 غيغابايت.',
+          'أفضل نموذج رؤية محلي لـ Ollama في 2026 هو **Gemma 4** (`ollama pull gemma4:e4b-it-q4_K_M`) لفهم الصور عموماً. استخدم **Qwen3-VL** أو **Qwen3.5** أو **Qwen3.8** لاستخراج النصوص من المستندات والنصوص متعددة اللغات، واستخدم **Moondream 2** أو **Qwen3.5 2B** على العتاد الأقل من 4 غيغابايت.',
         bullets: [
           'أقل من 4 غيغابايت VRAM → Qwen3.5 2B (2.7–3.1 غيغابايت) أو Qwen3-VL 2B (1.9 غيغابايت) أو Moondream 2 (1.7 غيغابايت): سريعة، لكنها محدودة مع الصور المعقدة والنصوص الكثيفة.',
           '6–8 غيغابايت VRAM → Gemma 4 E4B (6.6 غيغابايت بصيغة gemma4:e4b-it-q4_K_M) أو Qwen3-VL 8B (6.2 غيغابايت) أو Qwen3.5 9B (6.6–7.6 غيغابايت): أفضل توازن بين الجودة والمتطلبات.',
           '16–24 غيغابايت VRAM → Gemma 4 26B A4B (16–19 غيغابايت) أو Gemma 4 31B (19–20 غيغابايت) أو Qwen3.8 27B (18 غيغابايت) أو Qwen3-VL 32B (21 غيغابايت): جودة قريبة من السحابة في المستندات والصور.',
           'Apple M-series: 96 غيغابايت فأكثر → Llama 3.2 Vision 90B (55 غيغابايت)؛ 128 غيغابايت → Qwen3.5 122B (81 غيغابايت)؛ أما Qwen3-VL 235B فيحتاج إلى 143 غيغابايت.',
-          'الإعداد: `ollama pull gemma4:e4b` ثم `ollama run gemma4:e4b "Describe this image: ./photo.jpg"` (ضع مسار الصورة داخل الموجّه).',
+          'الإعداد: `ollama pull gemma4:e4b-it-q4_K_M` ثم `ollama run gemma4:e4b-it-q4_K_M "Describe this image: ./photo.jpg"` (ضع مسار الصورة داخل الموجّه).',
           'الأفضل لاستخراج النصوص: Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — الأقوى في استخراج النصوص من المستندات.',
           'الأفضل لواجهة المستخدم ولقطات الشاشة: InternVL 2.5 (بناء مجتمعي بصيغة GGUF)، أو Gemma 4 عند الحاجة أيضاً إلى استدعاء الأدوات.',
         ],
@@ -4759,8 +4751,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'ar',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'تثبيت Ollama', text: 'قم بالتنزيل من ollama.com لنظام macOS أو Linux أو Windows. يستغرق التثبيت أقل من دقيقتين.' },
-        { '@type': 'HowToStep', position: 2, name: 'سحب نموذج رؤية', text: 'ollama pull gemma4:e4b (تنزيل 6.6–9.5 غيغابايت) لبطاقات 8 غيغابايت، أو ollama pull qwen3-vl:8b (6.2 غيغابايت) لاستخراج النصوص، أو ollama pull moondream (1.8B، 1.7 غيغابايت) للأجهزة ذات VRAM المحدود.' },
-        { '@type': 'HowToStep', position: 3, name: 'الاستخدام من سطر الأوامر', text: 'ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg" — ضع مسار الصورة داخل الموجّه؛ فالأمر ollama run لا يحتوي على خيار --image.' },
+        { '@type': 'HowToStep', position: 2, name: 'سحب نموذج رؤية', text: 'ollama pull gemma4:e4b-it-q4_K_M (تنزيل 6.6 غيغابايت) لبطاقات 8 غيغابايت، أو ollama pull qwen3-vl:8b (6.2 غيغابايت) لاستخراج النصوص، أو ollama pull moondream (1.8B، 1.7 غيغابايت) للأجهزة ذات VRAM المحدود.' },
+        { '@type': 'HowToStep', position: 3, name: 'الاستخدام من سطر الأوامر', text: 'ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg" — ضع مسار الصورة داخل الموجّه؛ فالأمر ollama run لا يحتوي على خيار --image.' },
         { '@type': 'HowToStep', position: 4, name: 'استخدام HTTP API', text: 'أرسل طلب POST إلى http://localhost:11434/api/generate مع الصورة كسلسلة مُرمَّزة بـ Base64 في مصفوفة images. أضف مخطط JSON في الحقل format للحصول على مخرجات منظمة.' },
         { '@type': 'HowToStep', position: 5, name: 'مثال Python', text: 'استخدم مكتبة requests مع ترميز Base64 — انظر مقطع الكود أدناه.' },
       ],
@@ -5065,15 +5057,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'برنامج Ollama هو أيسر طريقة لتشغيل نماذج الرؤية المحلية. بمجرد تثبيت Ollama، تعمل نماذج الرؤية بأمر سحب واحد وتقبل الصور عبر مسار ملف داخل الموجّه في سطر الأوامر أو عبر واجهة HTTP API.',
         items: [
           '**الخطوة 1 — تثبيت Ollama:** قم بالتنزيل من ollama.com لنظام macOS أو Linux أو Windows. يستغرق التثبيت أقل من دقيقتين.',
-          '**الخطوة 2 — سحب نموذج رؤية:** `ollama pull gemma4:e4b` (تنزيل 6.6–9.5 غيغابايت) لبطاقات 8 غيغابايت، أو `ollama pull qwen3-vl:8b` (6.2 غيغابايت) لاستخراج النصوص، أو `ollama pull moondream` (1.8B، 1.7 غيغابايت) للأجهزة ذات VRAM المحدود.',
-          '**الخطوة 3 — الاستخدام من سطر الأوامر:** `ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg"` — ضع مسار الصورة داخل الموجّه؛ فالأمر `ollama run` لا يحتوي على خيار `--image`.',
+          '**الخطوة 2 — سحب نموذج رؤية:** `ollama pull gemma4:e4b-it-q4_K_M` (تنزيل 6.6 غيغابايت) لبطاقات 8 غيغابايت، أو `ollama pull qwen3-vl:8b` (6.2 غيغابايت) لاستخراج النصوص، أو `ollama pull moondream` (1.8B، 1.7 غيغابايت) للأجهزة ذات VRAM المحدود.',
+          '**الخطوة 3 — الاستخدام من سطر الأوامر:** `ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg"` — ضع مسار الصورة داخل الموجّه؛ فالأمر `ollama run` لا يحتوي على خيار `--image`.',
           '**الخطوة 4 — استخدام HTTP API:** أرسل طلب POST إلى `http://localhost:11434/api/generate` مع الصورة كسلسلة مُرمَّزة بـ Base64 في مصفوفة `images`. أضف مخطط JSON في الحقل `format` للحصول على مخرجات منظمة.',
           '**الخطوة 5 — مثال Python:** استخدم مكتبة `requests` مع ترميز Base64 — انظر مقطع الكود أدناه.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -5094,7 +5086,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-ar.svg',
         imageCaption:
-          'إعداد نماذج الرؤية في Ollama: التثبيت وسحب gemma4:e4b والتشغيل عبر CLI أو API (localhost:11434).',
+          'إعداد نماذج الرؤية في Ollama: التثبيت وسحب gemma4:e4b-it-q4_K_M والتشغيل عبر CLI أو API (localhost:11434).',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -5117,7 +5109,7 @@ print(result)`,
         items: [
           '**وصف المشاهد:** "ما الذي في هذه الصورة؟" — الأشياء والأشخاص والأنشطة والبيئة والمزاج.',
           '**فهرسة المنتجات:** معالجة صور المنتجات بقالب موجّه مثل "صِف هذا المنتج: اللون، الشكل، المادة، الحالة." مفيد للمخزون في التجارة الإلكترونية دون واجهات برمجية سحابية.',
-          '**إمكانية الوصول:** توليد النص البديل (alt text) للصور على نطاق واسع. دقة كافية لمتطلبات إمكانية الوصول في صور المنتجات القياسية.',
+          '**إمكانية الوصول:** توليد النص البديل (alt text) للصور على نطاق واسع.',
           '**أفضل النماذج:** Gemma 4 12B أو 26B A4B للأسئلة العامة على الصور. Qwen3.5 4B أو LLaVA 1.6 7B لمعالجة الصور بحجم كبير حيث تكون السرعة أهم من الدقة.',
           '**اعتبارات السرعة:** تعتمد السرعة على النموذج ومعالج الرسومات وطول الوصف — اختبر عينة من 20 صورة على عتادك الخاص قبل الالتزام بدفعة من آلاف الصور.',
         ],
@@ -5180,7 +5172,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -5385,7 +5377,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'ما أفضل نموذج رؤية محلي لـ 8 غيغابايت VRAM؟',
-            a: 'Gemma 4 E4B (تنزيل 6.6–9.5 غيغابايت) للاستخدام العام، أو Qwen3-VL 8B (6.2 غيغابايت) إذا كان استخراج نصوص المستندات أو النصوص متعددة اللغات هو الحاجة الرئيسية. كلاهما متاح عبر Ollama بأمر pull واحد. وQwen3.5 9B (6.6–7.6 غيغابايت) خيار ثالث.',
+            a: 'Gemma 4 E4B (6.6 غيغابايت بصيغة gemma4:e4b-it-q4_K_M) للاستخدام العام، أو Qwen3-VL 8B (6.2 غيغابايت) إذا كان استخراج نصوص المستندات أو النصوص متعددة اللغات هو الحاجة الرئيسية. كلاهما متاح عبر Ollama بأمر pull واحد. وQwen3.5 9B (6.6–7.6 غيغابايت) خيار ثالث.',
           },
           {
             q: 'LLaVA مقابل MiniCPM-V — أيهما أفضل لاستخراج النصوص؟',
@@ -5462,7 +5454,6 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     dateModified: '2026-12-12',
     next_refresh_due: '2027-06-12',
     theme: 'Voice, Speech & Multimodal',
-    heroImage: '/images/local-vision-models-llava-ollama-2026-overview-hero-ko.webp',
     title: '최고의 로컬 비전 모델 2026: Gemma 4, Qwen3-VL, LLaVA 및 Ollama 멀티모달 설정 가이드',
     seoTitle: '로컬 VLM 순위 2026: Gemma 4, Qwen3-VL',
     intro:
@@ -5521,13 +5512,13 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       ko: {
         question: '2026년 Ollama에서 사용하기에 가장 좋은 로컬 비전 모델은 무엇입니까?',
         answer:
-          '2026년 Ollama에서 일반적인 이미지 이해에 가장 좋은 로컬 비전 모델은 **Gemma 4**(`ollama pull gemma4`)입니다. 문서 OCR과 다국어 텍스트에는 **Qwen3-VL**, **Qwen3.5** 또는 **Qwen3.8**을, 4 GB 미만의 하드웨어에서는 **Moondream 2** 또는 **Qwen3.5 2B**를 사용하십시오.',
+          '2026년 Ollama에서 일반적인 이미지 이해에 가장 좋은 로컬 비전 모델은 **Gemma 4**(`ollama pull gemma4:e4b-it-q4_K_M`)입니다. 문서 OCR과 다국어 텍스트에는 **Qwen3-VL**, **Qwen3.5** 또는 **Qwen3.8**을, 4 GB 미만의 하드웨어에서는 **Moondream 2** 또는 **Qwen3.5 2B**를 사용하십시오.',
         bullets: [
           'VRAM 4 GB 미만 → Qwen3.5 2B (2.7–3.1 GB), Qwen3-VL 2B (1.9 GB) 또는 Moondream 2 (1.7 GB): 빠르지만 복잡한 이미지와 빽빽한 텍스트에는 한계.',
           'VRAM 6~8 GB → Gemma 4 E4B (gemma4:e4b-it-q4_K_M는 6.6 GB), Qwen3-VL 8B (6.2 GB) 또는 Qwen3.5 9B (6.6–7.6 GB): 품질과 하드웨어 균형이 최고.',
           'VRAM 16~24 GB → Gemma 4 26B A4B (16–19 GB), Gemma 4 31B (19–20 GB), Qwen3.8 27B (18 GB) 또는 Qwen3-VL 32B (21 GB): 문서와 사진에서 클라우드에 근접한 품질.',
           'Apple M-series: 96 GB 이상 → Llama 3.2 Vision 90B (55 GB), 128 GB → Qwen3.5 122B (81 GB). Qwen3-VL 235B는 143 GB가 필요합니다.',
-          '설정: `ollama pull gemma4:e4b` 후 `ollama run gemma4:e4b "Describe this image: ./photo.jpg"` (이미지 경로를 프롬프트에 포함).',
+          '설정: `ollama pull gemma4:e4b-it-q4_K_M` 후 `ollama run gemma4:e4b-it-q4_K_M "Describe this image: ./photo.jpg"` (이미지 경로를 프롬프트에 포함).',
           'OCR 최고: Qwen3.8 27B ≈ Qwen3-VL 8B ≈ Qwen3.5 9B > Gemma 4 > MiniCPM-V > LLaVA 1.6 — 문서 텍스트 추출에 가장 강함.',
           'UI/스크린샷 최고: InternVL 2.5 (커뮤니티 GGUF), 또는 도구 호출(tool calling)도 필요하다면 Gemma 4.',
         ],
@@ -5541,8 +5532,8 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
       inLanguage: 'ko',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Ollama 설치', text: 'macOS, Linux 또는 Windows용 파일을 ollama.com에서 다운로드하십시오. 설치에 2분 미만이 소요됩니다.' },
-        { '@type': 'HowToStep', position: 2, name: '비전 모델 다운로드', text: '8 GB 그래픽카드에는 ollama pull gemma4:e4b (다운로드 6.6–9.5 GB), OCR에는 ollama pull qwen3-vl:8b (6.2 GB), VRAM이 적은 환경에는 ollama pull moondream (1.8B, 1.7 GB).' },
-        { '@type': 'HowToStep', position: 3, name: 'CLI에서 사용', text: 'ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg" — 이미지 경로를 프롬프트 안에 넣으십시오. ollama run에는 --image 플래그가 없습니다.' },
+        { '@type': 'HowToStep', position: 2, name: '비전 모델 다운로드', text: '8 GB 그래픽카드에는 ollama pull gemma4:e4b-it-q4_K_M (다운로드 6.6 GB), OCR에는 ollama pull qwen3-vl:8b (6.2 GB), VRAM이 적은 환경에는 ollama pull moondream (1.8B, 1.7 GB).' },
+        { '@type': 'HowToStep', position: 3, name: 'CLI에서 사용', text: 'ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg" — 이미지 경로를 프롬프트 안에 넣으십시오. ollama run에는 --image 플래그가 없습니다.' },
         { '@type': 'HowToStep', position: 4, name: 'HTTP API 사용', text: 'http://localhost:11434/api/generate에 POST 요청을 보내고 images 배열에 Base64 인코딩된 이미지 문자열을 포함시키십시오. format 필드에 JSON 스키마를 추가하면 구조화된 출력을 받을 수 있습니다.' },
         { '@type': 'HowToStep', position: 5, name: 'Python 예제', text: 'Base64 인코딩과 함께 requests 라이브러리 사용 — 아래 코드 블록을 참조하십시오.' },
       ],
@@ -5847,15 +5838,15 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           'Ollama는 로컬 비전 모델을 실행하는 가장 간편한 방법입니다. Ollama를 설치하면 비전 모델이 단일 pull 명령어로 동작하며 CLI 프롬프트에 넣은 파일 경로나 HTTP API를 통해 이미지를 받을 수 있습니다.',
         items: [
           '**1단계 — Ollama 설치:** macOS, Linux 또는 Windows용 파일을 ollama.com에서 다운로드하십시오. 설치에 2분 미만이 소요됩니다.',
-          '**2단계 — 비전 모델 다운로드:** 8 GB 그래픽카드에는 `ollama pull gemma4:e4b` (다운로드 6.6–9.5 GB), OCR에는 `ollama pull qwen3-vl:8b` (6.2 GB), VRAM이 적은 환경에는 `ollama pull moondream` (1.8B, 1.7 GB).',
-          '**3단계 — CLI에서 사용:** `ollama run gemma4:e4b "What is in this image? /path/to/photo.jpg"` — 이미지 경로를 프롬프트 안에 넣으십시오. `ollama run`에는 `--image` 플래그가 없습니다.',
+          '**2단계 — 비전 모델 다운로드:** 8 GB 그래픽카드에는 `ollama pull gemma4:e4b-it-q4_K_M` (다운로드 6.6 GB), OCR에는 `ollama pull qwen3-vl:8b` (6.2 GB), VRAM이 적은 환경에는 `ollama pull moondream` (1.8B, 1.7 GB).',
+          '**3단계 — CLI에서 사용:** `ollama run gemma4:e4b-it-q4_K_M "What is in this image? /path/to/photo.jpg"` — 이미지 경로를 프롬프트 안에 넣으십시오. `ollama run`에는 `--image` 플래그가 없습니다.',
           '**4단계 — HTTP API 사용:** `http://localhost:11434/api/generate`에 POST 요청을 보내고 `images` 배열에 Base64 인코딩된 이미지 문자열을 포함시키십시오. `format` 필드에 JSON 스키마를 추가하면 구조화된 출력을 받을 수 있습니다.',
           '**5단계 — Python 예제:** Base64 인코딩과 함께 `requests` 라이브러리 사용 — 아래 코드 블록을 참조하십시오.',
         ],
         codeBlock: `import base64
 import requests
 
-def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b") -> str:
+def ask_vision_model(image_path: str, prompt: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
 
@@ -5876,7 +5867,7 @@ print(result)`,
         codeLanguage: 'python',
         image: '/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-ko.svg',
         imageCaption:
-          'Ollama 비전 모델 설정: 설치, gemma4:e4b 가져오기, CLI 또는 API(localhost:11434)로 실행.',
+          'Ollama 비전 모델 설정: 설치, gemma4:e4b-it-q4_K_M 가져오기, CLI 또는 API(localhost:11434)로 실행.',
       },
       useCaseOcr: {
         id: 'use-case-ocr',
@@ -5899,7 +5890,7 @@ print(result)`,
         items: [
           '**장면 설명:** "이 사진에 무엇이 있습니까?" — 객체, 사람, 활동, 환경, 분위기.',
           '**제품 카탈로그 작성:** 프롬프트 템플릿으로 제품 사진 처리: "이 제품을 설명하십시오: 색상, 형태, 소재, 상태." 클라우드 API 없이 전자상거래 재고 관리에 유용.',
-          '**접근성:** 이미지에 대한 대체 텍스트를 대규모로 생성합니다. 표준 제품 사진의 접근성 컴플라이언스에 충분한 정확도를 제공합니다.',
+          '**접근성:** 이미지에 대한 대체 텍스트를 대규모로 생성합니다.',
           '**최적 모델:** 일반 사진 질의응답에는 Gemma 4 12B 또는 26B A4B. 정확도보다 속도가 중요한 대량 처리에는 Qwen3.5 4B 또는 LLaVA 1.6 7B.',
           '**속도 고려사항:** 속도는 모델, GPU, 설명 길이에 따라 달라집니다 — 수천 건을 일괄 처리하기 전에 사용 중인 하드웨어에서 이미지 20장 샘플로 먼저 벤치마크하십시오.',
         ],
@@ -5962,7 +5953,7 @@ def extract_frames(video_path: str, output_dir: str, fps: int = 1) -> list[str]:
         if f.endswith(".jpg")
     ])
 
-def analyze_frame(image_path: str, model: str = "gemma4:e4b") -> str:
+def analyze_frame(image_path: str, model: str = "gemma4:e4b-it-q4_K_M") -> str:
     with open(image_path, "rb") as f:
         image_b64 = base64.b64encode(f.read()).decode("utf-8")
     response = requests.post(
@@ -6167,7 +6158,7 @@ print("\n".join(f"[{i+1}초] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'VRAM 8 GB에 최적인 로컬 비전 모델은 무엇입니까?',
-            a: '범용 사용에는 Gemma 4 E4B(다운로드 6.6–9.5 GB), 문서 OCR이나 다국어 텍스트가 주요 요구 사항이라면 Qwen3-VL 8B(6.2 GB). 두 모델 모두 단일 pull 명령어로 Ollama에서 사용 가능합니다. Qwen3.5 9B(6.6–7.6 GB)가 세 번째 옵션입니다.',
+            a: '범용 사용에는 Gemma 4 E4B(gemma4:e4b-it-q4_K_M는 6.6 GB), 문서 OCR이나 다국어 텍스트가 주요 요구 사항이라면 Qwen3-VL 8B(6.2 GB). 두 모델 모두 단일 pull 명령어로 Ollama에서 사용 가능합니다. Qwen3.5 9B(6.6–7.6 GB)가 세 번째 옵션입니다.',
           },
           {
             q: 'LLaVA vs MiniCPM-V — OCR에는 어느 것이 더 낫습니까?',

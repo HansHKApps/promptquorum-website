@@ -97,7 +97,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           bullets: [
             'Llama 3.2 3B: 総合最優秀、RAM 4 GB、2 GBダウンロード — ここから始めよう',
             'Phi-4 Mini 3.8B: 低RAMに最適（RAM 2.5 GB、MMLU 68%、HumanEval 70%）',
-            'Gemma 4 E2B: CPU上で比較的高速な2Bモデル、128Kコンテキスト',
+            'Gemma 4 E2B: CPU上で動作する2Bモデル、128Kコンテキスト',
             'Llama 3.1 8B: 最良の7B/8Bオールラウンダー、HumanEval 72%、RAM 5.5 GB',
             'Qwen3 8B: 多言語用途に最適、119言語をネイティブサポート',
             'Llama 3.2 1B: RAM 2 GB以下に最適、ダウンロード約1.3 GB',
@@ -339,8 +339,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Model': 'Qwen3 8B', 'RAM': '5.2 GB', 'Speed (CPU)': '10-18 tok/s', 'Context': '32K (131K YaRN)', 'Best For': 'Multilingual' },
           ],
           columns: ['Model', 'RAM', 'Speed (CPU)', 'Context', 'Best For'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-en.webp',
-          imageCaption: 'Five beginner local LLM models compared by RAM, CPU inference speed, context window, and use case -- specs from model cards and Ollama\'s library; speeds are rough estimates, not PromptQuorum measurements. Llama 3.2 3B is the recommended first model; Gemma 4 E2B is among the faster options at ~5 GB RAM.',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -787,8 +785,6 @@ schema: {
             { 'Modelo': 'Qwen3 8B', 'RAM': '5,2 GB', 'Velocidad (CPU)': '10-18 tok/s', 'Contexto': '32K (131K YaRN)', 'Mejor para': 'Multilingüe, codificación' },
           ],
           columns: ['Modelo', 'RAM', 'Velocidad (CPU)', 'Contexto', 'Mejor para'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-es.webp',
-          imageCaption: 'Cinco modelos LLM locales para principiantes comparados por RAM, velocidad de inferencia CPU, ventana de contexto y caso de uso -- datos según las fichas de los modelos y la biblioteca de Ollama; las velocidades son estimaciones aproximadas, no mediciones de PromptQuorum. Llama 3.2 3B es el primer modelo recomendado; Gemma 4 E2B es de las opciones más rápidas con ~5 GB de RAM.',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -1182,7 +1178,7 @@ schema: {
           title: '#3 Google Gemma 4 E2B -- نموذج 2B بسياق 128K',
           content: [
             '**Gemma 4 E2B هو نموذج 2B المحدّث من Google ويعمل بالاعتماد على CPU فقط.** يحسّن Gemma 4 E2B الأجيال السابقة من Gemma بشكل كبير: تتوسع نافذة السياق من 8K (Gemma 2) إلى 128K رمز، مما يزيل قيداً مهماً لمهام المستندات.',
-            'يناسب Gemma 4 E2B الأجهزة ذات 8 GB من RAM أو أكثر عندما تكون سرعة الاستجابة هي الأهم، أو كنموذج اختبار للتحقق من إعداد LLM المحلي لديك. حجم تنزيله في Ollama هو 4.6 GB بصيغة Q4_K_M (تذكر المكتبة 4.6-7.5 GB بحسب الإصدار)، لذا على الأجهزة ذات 4 GB اختر Llama 3.2 3B (2 GB) أو Llama 3.2 1B.',
+            'يناسب Gemma 4 E2B الأجهزة ذات 8 GB من RAM أو أكثر عندما تريد نافذة سياق طويلة، أو كنموذج اختبار للتحقق من إعداد LLM المحلي لديك. حجم تنزيله في Ollama هو 4.6 GB بصيغة Q4_K_M (تذكر المكتبة 4.6-7.5 GB بحسب الإصدار)، لذا على الأجهزة ذات 4 GB اختر Llama 3.2 3B (2 GB) أو Llama 3.2 1B.',
           ],
           rows: [
             { 'المواصفة': 'المعاملات', 'القيمة': '2B' },
@@ -1241,8 +1237,6 @@ schema: {
             { 'النموذج': 'Qwen3 8B', 'RAM': '5.2 GB', 'السرعة (CPU)': '10-18 tok/s', 'السياق': '32K (131K مع YaRN)', 'الأفضل لـ': 'تعدد اللغات' },
           ],
           columns: ['النموذج', 'RAM', 'السرعة (CPU)', 'السياق', 'الأفضل لـ'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-ar.webp',
-          imageCaption: 'خمسة نماذج LLM محلية للمبتدئين مقارنة حسب RAM وسرعة الاستدلال على CPU ونافذة السياق وحالة الاستخدام -- المواصفات وفق بطاقات النماذج ومكتبة Ollama؛ السرعات تقديرات تقريبية وليست قياسات من PromptQuorum. Llama 3.2 3B هو النموذج الأول الموصى به؛ Gemma 4 E2B يحتاج إلى نحو 5 GB من RAM.',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -1628,7 +1622,7 @@ schema: {
           title: '#3 Google Gemma 4 E2B -- Modelo 2B com contexto de 128K',
           content: [
             '**O Gemma 4 E2B é o modelo 2B atualizado do Google que roda apenas em CPU.** Em relação a gerações anteriores, a janela de contexto passa de 8K (Gemma 2) para 128K tokens, o que remove uma limitação importante em tarefas com documentos.',
-            'O Gemma 4 E2B é indicado para máquinas com 8 GB de RAM ou mais quando a velocidade de resposta é o mais importante, ou como modelo de teste para conferir sua configuração local. O download no Ollama é de 4,6 GB em Q4_K_M (a biblioteca lista 4,6-7,5 GB conforme a variante); em máquinas de 4 GB, prefira o Llama 3.2 3B (2 GB) ou o Llama 3.2 1B.',
+            'O Gemma 4 E2B é indicado para máquinas com 8 GB de RAM ou mais quando você quer uma janela de contexto longa, ou como modelo de teste para conferir sua configuração local. O download no Ollama é de 4,6 GB em Q4_K_M (a biblioteca lista 4,6-7,5 GB conforme a variante); em máquinas de 4 GB, prefira o Llama 3.2 3B (2 GB) ou o Llama 3.2 1B.',
           ],
           rows: [
             { 'Especificação': 'Parâmetros', 'Valor': '2B' },
@@ -1687,8 +1681,6 @@ schema: {
             { 'Modelo': 'Qwen3 8B', 'RAM': '5,2 GB', 'Velocidade (CPU)': '10-18 tok/s', 'Contexto': '32K (131K YaRN)', 'Melhor para': 'Multilíngue' },
           ],
           columns: ['Modelo', 'RAM', 'Velocidade (CPU)', 'Contexto', 'Melhor para'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-pt.webp',
-          imageCaption: 'Cinco modelos LLM locais para iniciantes comparados por RAM, velocidade de inferência em CPU, janela de contexto e caso de uso -- dados conforme as fichas dos modelos e a biblioteca do Ollama; as velocidades são estimativas aproximadas, não medições da PromptQuorum. O Llama 3.2 3B é o primeiro modelo recomendado.',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -1941,7 +1933,7 @@ schema: {
           columns: ['Modell', 'Parameter', 'Download', 'Am besten für'],
           rows: [
             { 'Modell': 'Llama 3.2 1B', 'Parameter': '1B', 'Download': '~1,3 GB', 'Am besten für': 'Höchstens 2 GB RAM; kleinste brauchbare Option' },
-            { 'Modell': 'Gemma 4 E2B', 'Parameter': '2B', 'Download': '~4,6 GB', 'Am besten für': 'Eher schnell; ab 8 GB RAM' },
+            { 'Modell': 'Gemma 4 E2B', 'Parameter': '2B', 'Download': '~4,6 GB', 'Am besten für': '128K Kontext; ab 8 GB RAM' },
             { 'Modell': 'Qwen3.5 2B', 'Parameter': '2B', 'Download': '2,7–3,1 GB', 'Am besten für': 'Zum Ausprobieren, 256K Kontext' },
             { 'Modell': 'Llama 3.2 3B', 'Parameter': '3B', 'Download': '~2 GB', 'Am besten für': 'Bestes Einsteigermodell insgesamt' },
           ],
@@ -2026,7 +2018,7 @@ schema: {
           title: '#3 Google Gemma 4 E2B – 2B-Modell mit 128K Kontext',
           content: [
             '**Gemma 4 E2B ist Googles aktualisiertes 2B-Modell das rein auf der CPU läuft.** Gemma 4 E2B verbessert frühere Gemma-Generationen erheblich: Das Kontextfenster wird von 8K (Gemma 2) auf 128K Tokens erweitert, wodurch eine wesentliche Einschränkung für Dokumentenaufgaben entfällt.',
-            'Gemma 4 E2B eignet sich für Maschinen mit 8 GB RAM oder mehr, wenn die Antwortgeschwindigkeit am wichtigsten ist, oder als Testmodell, um die lokale LLM-Einrichtung zu überprüfen. Der Ollama-Download umfasst 4,6 GB bei Q4_K_M (die Bibliothek nennt je nach Variante 4,6–7,5 GB); auf Maschinen mit 4 GB wählen Sie stattdessen Llama 3.2 3B (2 GB) oder Llama 3.2 1B.',
+            'Gemma 4 E2B eignet sich für Maschinen mit 8 GB RAM oder mehr, wenn Sie ein langes Kontextfenster möchten, oder als Testmodell, um die lokale LLM-Einrichtung zu überprüfen. Der Ollama-Download umfasst 4,6 GB bei Q4_K_M (die Bibliothek nennt je nach Variante 4,6–7,5 GB); auf Maschinen mit 4 GB wählen Sie stattdessen Llama 3.2 3B (2 GB) oder Llama 3.2 1B.',
           ],
           rows: [
             { 'Spezifikation': 'Parameter', 'Wert': '2B' },
@@ -2085,8 +2077,6 @@ schema: {
             { 'Modell': 'Qwen3 8B', 'RAM': '5,2 GB', 'Geschwindigkeit (CPU)': '10–18 Tok/s', 'Kontext': '32K (131K YaRN)', 'Einsatzgebiet': 'Mehrsprachigkeit' },
           ],
           columns: ['Modell', 'RAM', 'Geschwindigkeit (CPU)', 'Kontext', 'Einsatzgebiet'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-de.webp',
-          imageCaption: 'Fünf Einsteiger-LLM-Modelle im Vergleich nach RAM, CPU-Inferenzgeschwindigkeit, Kontextfenster und Anwendungsfall – Angaben laut Modellkarten und Ollama-Bibliothek; Geschwindigkeiten sind grobe Schätzwerte, nicht von PromptQuorum gemessen. Llama 3.2 3B ist das empfohlene erste Modell; Gemma 4 E2B braucht ~5 GB RAM.',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -2216,7 +2206,7 @@ schema: {
             },
             {
               q: 'Ist der Einsatz lokaler LLMs für den deutschen Mittelstand geeignet?',
-              a: 'Ja – lokale LLMs via Ollama können für KMU mit sensiblen Geschäftsdaten eine Option sein. Kein Datentransfer an Cloud-APIs kann einzelne Compliance-Fragen vereinfachen (z. B. Auftragsverarbeitung für die Inferenzebene); die Gesamtbewertung hängt von Ihrer Verarbeitung ab. Niedrigere laufende Kosten sind möglich, hängen aber von Hardware und Nutzung ab. Für den Mittelstand empfiehlt sich Llama 3.1 8B für allgemeines englisches Reasoning oder Qwen3 8B für mehrsprachige und Coding-Workflows. Lokal ausgeführte, versionierte Modelle können die Dokumentation im Rahmen von IT-Sicherheitskonzepten (z. B. nach BSI IT-Grundschutz) erleichtern; sie ersetzen keine eigene Prüfung. Dies ist keine Rechtsberatung.',
+              a: 'Ja – lokale LLMs via Ollama können für KMU mit sensiblen Geschäftsdaten eine Option sein. Kein Datentransfer an Cloud-APIs kann einzelne Compliance-Fragen vereinfachen (z. B. Auftragsverarbeitung für die Inferenzebene); die Gesamtbewertung hängt von Ihrer Verarbeitung ab. Niedrigere laufende Kosten sind möglich, hängen aber von Hardware und Nutzung ab. Für den Mittelstand empfiehlt sich Llama 3.1 8B für allgemeines englisches Reasoning oder Qwen3 8B für mehrsprachige Workflows. Lokal ausgeführte, versionierte Modelle können die Dokumentation im Rahmen von IT-Sicherheitskonzepten (z. B. nach BSI IT-Grundschutz) erleichtern; sie ersetzen keine eigene Prüfung. Dies ist keine Rechtsberatung.',
             },
             {
               q: 'Wie lange dauert das Herunterladen dieser Modelle?',
@@ -2300,7 +2290,7 @@ schema: {
           { '@type': 'Question', name: 'Welches Modell sollte ich für nicht-englische Sprachen verwenden?', acceptedAnswer: { '@type': 'Answer', text: 'Qwen3 8B unterstützt nativ 119 Sprachen, darunter Chinesisch, Japanisch, Koreanisch, Arabisch und alle wichtigen europäischen Sprachen. Laut Community-Berichten benötigt sein Tokenizer bei nicht-englischen Texten tendenziell weniger Tokens als der von Llama; die Ergebnisse variieren je nach Text.' } },
           { '@type': 'Question', name: 'Sind diese Modelle sicher für die Verwendung mit privaten Daten?', acceptedAnswer: { '@type': 'Answer', text: 'Die Inferenz läuft auf Ihrer eigenen Hardware, daher werden Prompts nicht an eine Cloud-API gesendet; Ollama kann für Modell-Downloads und Update-Prüfungen weiterhin das Netzwerk nutzen, sofern Sie dies nicht deaktivieren. Bei sensiblen Daten vermeidet das die Weitergabe von Prompts an einen Cloud-Anbieter, ist aber keine Compliance-Garantie.' } },
           { '@type': 'Question', name: 'Muss ich bei der Verwendung lokaler LLMs die DSGVO beachten?', acceptedAnswer: { '@type': 'Answer', text: 'Lokale Inferenz via Ollama sendet Prompts nicht an einen externen Cloud-Anbieter, wodurch sich die Frage nach einer Auftragsverarbeitung (Art. 28 DSGVO) für die Inferenzebene verringern kann; ob Ihre Verarbeitung insgesamt DSGVO-konform ist, hängt von Rechtsgrundlage, technischen und organisatorischen Maßnahmen und Zweck ab. Es empfiehlt sich, Modellname, Version und Lizenz zu dokumentieren. Dies ist keine Rechtsberatung; fragen Sie im Zweifel Ihren Datenschutzbeauftragten. Für die sauberste EU-Herkunftsnarrative bietet Mistral AI (Frankreich) Apache-2.0-lizenzierte Modelle, wobei die aktuellen Mistral-Small-Versionen (24B+) weit über dem RAM-Bereich dieser Seite liegen. Für regulierte EU-Sektoren wie Gesundheitswesen und Finanzdienstleistungen sind Llama 3.1 8B und Qwen3 8B in diesem 4–8-GB-Bereich die praktikableren Empfehlungen.' } },
-          { '@type': 'Question', name: 'Ist der Einsatz lokaler LLMs für den deutschen Mittelstand geeignet?', acceptedAnswer: { '@type': 'Answer', text: 'Ja – lokale LLMs via Ollama können für KMU mit sensiblen Geschäftsdaten eine Option sein. Kein Datentransfer an Cloud-APIs kann einzelne Compliance-Fragen vereinfachen (z. B. Auftragsverarbeitung für die Inferenzebene); die Gesamtbewertung hängt von Ihrer Verarbeitung ab. Niedrigere laufende Kosten sind möglich, hängen aber von Hardware und Nutzung ab. Für den Mittelstand empfiehlt sich Llama 3.1 8B für allgemeines englisches Reasoning oder Qwen3 8B für mehrsprachige und Coding-Workflows. Lokal ausgeführte, versionierte Modelle können die Dokumentation im Rahmen von IT-Sicherheitskonzepten (z. B. nach BSI IT-Grundschutz) erleichtern; sie ersetzen keine eigene Prüfung. Dies ist keine Rechtsberatung.' } },
+          { '@type': 'Question', name: 'Ist der Einsatz lokaler LLMs für den deutschen Mittelstand geeignet?', acceptedAnswer: { '@type': 'Answer', text: 'Ja – lokale LLMs via Ollama können für KMU mit sensiblen Geschäftsdaten eine Option sein. Kein Datentransfer an Cloud-APIs kann einzelne Compliance-Fragen vereinfachen (z. B. Auftragsverarbeitung für die Inferenzebene); die Gesamtbewertung hängt von Ihrer Verarbeitung ab. Niedrigere laufende Kosten sind möglich, hängen aber von Hardware und Nutzung ab. Für den Mittelstand empfiehlt sich Llama 3.1 8B für allgemeines englisches Reasoning oder Qwen3 8B für mehrsprachige Workflows. Lokal ausgeführte, versionierte Modelle können die Dokumentation im Rahmen von IT-Sicherheitskonzepten (z. B. nach BSI IT-Grundschutz) erleichtern; sie ersetzen keine eigene Prüfung. Dies ist keine Rechtsberatung.' } },
           { '@type': 'Question', name: 'Wie lange dauert das Herunterladen dieser Modelle?', acceptedAnswer: { '@type': 'Answer', text: 'Bei einer 100-Mbit/s-Verbindung: Llama 3.2 1B (1,3 GB) ~2 Minuten. Gemma 4 E2B (4,6 GB) ~6 Minuten. Llama 3.2 3B (2 GB) ~3 Minuten. Phi-4 Mini (2,5 GB) ~3 Minuten. Llama 3.1 8B (~5 GB) und Qwen3 8B (~5,2 GB) je ~6–7 Minuten. Modelle werden nach dem ersten Download zwischengespeichert – nachfolgende Starts beginnen in Sekunden.' } },
           { '@type': 'Question', name: 'Kann ich mehrere Modelle auf derselben Maschine betreiben?', acceptedAnswer: { '@type': 'Answer', text: 'Ja – alle fünf können gleichzeitig auf der Festplatte koexistieren. Planen Sie 15–20 GB ein, wenn Sie alle fünf installieren. Ollama lädt jeweils ein Modell und entlädt es nach 5 Minuten Inaktivität.' } },
           { '@type': 'Question', name: 'Gibt es ein neueres Qwen-Modell als die hier verglichenen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. PromptQuorum hat Qwen4-35B-A3B nicht getestet.' } },
@@ -2480,7 +2470,7 @@ schema: {
           title: '#3 Google Gemma 4 E2B — Un modèle 2B avec 128K de contexte',
           content: [
             '**Gemma 4 E2B est le modèle 2B mis à jour de Google qui tourne uniquement sur CPU.** La fenêtre de contexte passe de 8K (Gemma 2) à 128K tokens.',
-            'Gemma 4 E2B convient aux machines avec 8 Go de RAM ou plus quand la rapidité de réponse prime, ou comme modèle de test pour vérifier votre configuration. Son téléchargement Ollama est de 4,6 Go en Q4_K_M (la bibliothèque indique 4,6 à 7,5 Go selon la variante) ; sur une machine de 4 Go, choisissez plutôt Llama 3.2 3B (2 Go) ou Llama 3.2 1B.',
+            'Gemma 4 E2B convient aux machines avec 8 Go de RAM ou plus quand vous voulez une longue fenêtre de contexte, ou comme modèle de test pour vérifier votre configuration. Son téléchargement Ollama est de 4,6 Go en Q4_K_M (la bibliothèque indique 4,6 à 7,5 Go selon la variante) ; sur une machine de 4 Go, choisissez plutôt Llama 3.2 3B (2 Go) ou Llama 3.2 1B.',
           ],
           rows: [
             { 'Spécification': 'Paramètres', 'Valeur': '2B' },
@@ -2539,8 +2529,6 @@ schema: {
             { 'Modèle': 'Qwen3 8B', 'RAM': '5.2 Go', 'Vitesse (CPU)': '10–18 tok/s', 'Contexte': '32K (131K YaRN)', 'Idéal pour': 'Multilingue' },
           ],
           columns: ['Modèle', 'RAM', 'Vitesse (CPU)', 'Contexte', 'Idéal pour'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-fr.webp',
-          imageCaption: 'Cinq modèles LLM débutants comparés par RAM, vitesse d\'inférence CPU, fenêtre de contexte et cas d\'usage — données issues des fiches de modèles et de la bibliothèque Ollama ; les vitesses sont des estimations approximatives, non des mesures de PromptQuorum. Llama 3.2 3B est le premier modèle recommandé ; Gemma 4 E2B demande environ 5 Go de RAM.',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -2769,11 +2757,11 @@ schema: {
       theme: '入門',
       title: '2026年初心者向けローカルLLM：4GB & 8GB RAM完全比較ガイド（Llama、Phi、Gemma、Qwen）',
       seoTitle: '初心者向けローカルLLM 2026：Llama、Phi、Gemma、Qwen',
-      intro: '2026年の初心者向けローカルLLMベスト5は、Meta Llama 3.2 3B、Microsoft Phi-4 Mini、Google Gemma 4 E2B、Meta Llama 3.1 8B、Qwen3 8Bです。すべて4〜8 GBのRAMで動作します。Llama 3.2 3Bは2.5 GB RAMで25〜45トークン/秒。Phi-4 Miniは2.5 GB RAMで68% MMLU・70% HumanEvalを達成。Gemma 4 E2Bは~5 GBで動作し、このリストの中では比較的高速な選択肢です。',
+      intro: '2026年の初心者向けローカルLLMベスト5は、Meta Llama 3.2 3B、Microsoft Phi-4 Mini、Google Gemma 4 E2B、Meta Llama 3.1 8B、Qwen3 8Bです。すべて4〜8 GBのRAMで動作します。Llama 3.2 3Bは2.5 GB RAMで25〜45トークン/秒。Phi-4 Miniは2.5 GB RAMで68% MMLU・70% HumanEvalを達成。Gemma 4 E2Bは~5 GBで動作し、128Kの長いコンテキストを扱えます。',
       leadAnswerBlock: '**2026年の初心者向けローカルLLMベスト5はLlama 3.2 3B、Phi-4 Mini 3.8B、Gemma 4 E2B、Llama 3.1 8B、Qwen3 8Bです。4〜8 GB RAMで動作し、Ollamaコマンド1つで起動できます。**',
-      metaDescription: '初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。',
+      metaDescription: '初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、128Kコンテキスト）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。',
       heroImage: '/images/best-beginner-local-llm-models-3b-vs-7b-hero-ja.webp',
-      twitterDescription: '比較評価：Llama 3.2 3B（2.5GB・25-45トークン/秒）、Phi-4 Mini（2.5GB・優れた推論）、Gemma 4 E2B（~5GB・比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。初心者向けLLM5つ 2026。',
+      twitterDescription: '比較評価：Llama 3.2 3B（2.5GB・25-45トークン/秒）、Phi-4 Mini（2.5GB・優れた推論）、Gemma 4 E2B（~5GB・128Kコンテキスト）、Llama 3.1 8B、Qwen3 8B。初心者向けLLM5つ 2026。',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       readTime: '9分で読める',
@@ -2787,7 +2775,7 @@ schema: {
         { label: '初心者向けモデルの選び方', anchor: '#how-to-choose-a-beginner-model' },
         { label: '#1 Llama 3.2 3B — 総合的に最適な入門モデル', anchor: '#llama-3-2-3b' },
         { label: '#2 Phi-4 Mini — 低RAM向けの最良モデル', anchor: '#phi-4-mini' },
-        { label: '#3 Gemma 4 E2B — 比較的高速な2Bモデル', anchor: '#gemma-3-2b' },
+        { label: '#3 Gemma 4 E2B — 128Kコンテキストの2Bモデル', anchor: '#gemma-3-2b' },
         { label: '#4 Llama 3.1 8B — 最良の7B/8Bオールラウンダー', anchor: '#llama-3-3-8b' },
         { label: '#5 Qwen3 8B — 多言語対応に最適', anchor: '#qwen3-8b' },
         { label: '全モデル比較表', anchor: '#full-comparison' },
@@ -2807,7 +2795,7 @@ schema: {
           bullets: [
             'Llama 3.2 3B: 総合最優秀、RAM 4 GB、2 GBダウンロード — ここから始めよう',
             'Phi-4 Mini 3.8B: 低RAMに最適（RAM 2.5 GB、MMLU 68%、HumanEval 70%）',
-            'Gemma 4 E2B: CPU上で比較的高速な2Bモデル、128Kコンテキスト',
+            'Gemma 4 E2B: CPU上で動作する2Bモデル、128Kコンテキスト',
             'Llama 3.1 8B: 最良の7B/8Bオールラウンダー、HumanEval 72%、RAM 5.5 GB',
             'Qwen3 8B: 多言語用途に最適、119言語をネイティブサポート',
             'Llama 3.2 1B: RAM 2 GB以下に最適、ダウンロード約1.3 GB',
@@ -2820,13 +2808,13 @@ schema: {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: '2026年の初心者向けベストローカルLLMは、Llama 3.2 3B（4 GB RAM、総合最優秀）、Phi-4 Mini 3.8B（2.5 GB RAM、低RAMで最高の推論）、Gemma 4 E2B（CPU上で比較的高速な選択肢）の3つです — すべてOllamaの1コマンドでインストール可能、GPUは不要です。' },
+            { type: 'one-sentence', text: '2026年の初心者向けベストローカルLLMは、Llama 3.2 3B（4 GB RAM、総合最優秀）、Phi-4 Mini 3.8B（2.5 GB RAM、低RAMで最高の推論）、Gemma 4 E2B（128Kの長いコンテキスト）の3つです — すべてOllamaの1コマンドでインストール可能、GPUは不要です。' },
             { type: 'plain-terms', text: 'これらのモデルはすべて、通常のRAMを使ってノートPCまたはデスクトップで完全にローカル動作します — クラウドサブスクリプションもGPUも不要です。「1B」「7B」はパラメータ数（モデルのサイズ）を意味します。小さいほど高速でRAM消費が少なく、大きいほど賢いがRAMが多く必要です。まずLlama 3.2 3Bから始めましょう：2 GBダウンロード、4 GB RAMで動作します。' },
           ],
           items: [
             '総合的に最良の入門モデル：**Llama 3.2 3B** — 2 GBダウンロード、4 GB RAMで動作、サイズに対して優れた指示追従性能。',
             '低RAM（4 GB以下）に最適：**Phi-4 Mini 3.8B** — Microsoftの小型モデルで推論・コーディングに強い（68% MMLU、70% HumanEval、わずか2.5 GB RAM）。',
-            '比較的高速な2Bモデル：**Gemma 4 E2B** — Googleの更新モデルで128KコンテキストにてCPU上で動作（コンテキストはGemma 2の8Kから大幅拡張）。',
+            '長いコンテキストの2Bモデル：**Gemma 4 E2B** — Googleの更新モデルで128KコンテキストにてCPU上で動作（コンテキストはGemma 2の8Kから大幅拡張）。',
             '最良の7B/8Bオールラウンダー：**Llama 3.1 8B** — HumanEval 72%、RAM約5.5 GB、このサイズでの現在の定番モデル（2023〜2024年のMistral 7Bという古い推奨を置き換え）。',
             '多言語用途に最適：**Qwen3 8B** — HumanEval 57.3%、MMLUはLlama 3.1 8Bと同等かそれ以上、119言語にネイティブ対応。',
             '**7B Q4の目安**：Q4_K_Mの8BモデルはおよそRAM 5〜5.5 GBを必要とします——4ビットで10億パラメータあたり約0.6〜0.7 GB。',
@@ -2839,7 +2827,7 @@ schema: {
           columns: ['モデル', 'パラメータ数', 'ダウンロード', '最適用途'],
           rows: [
             { 'モデル': 'Llama 3.2 1B', 'パラメータ数': '1B', 'ダウンロード': '約1.3 GB', '最適用途': 'RAM 2 GB以下・最小の実用的な選択肢' },
-            { 'モデル': 'Gemma 4 E2B', 'パラメータ数': '2B', 'ダウンロード': '約4.6 GB', '最適用途': '比較的高速・RAM 8 GB以上' },
+            { 'モデル': 'Gemma 4 E2B', 'パラメータ数': '2B', 'ダウンロード': '約4.6 GB', '最適用途': '長いコンテキスト・RAM 8 GB以上' },
             { 'モデル': 'Qwen3.5 2B', 'パラメータ数': '2B', 'ダウンロード': '2.7–3.1 GB', '最適用途': '試す価値あり・256Kコンテキスト' },
             { 'モデル': 'Llama 3.2 3B', 'パラメータ数': '3B', 'ダウンロード': '約2 GB', '最適用途': '初心者向け総合ベスト' },
           ],
@@ -2921,9 +2909,9 @@ schema: {
         },
         gemma2: {
           id: 'gemma-3-2b',
-          title: '#3 Google Gemma 4 E2B — 比較的高速な2Bモデル',
+          title: '#3 Google Gemma 4 E2B — 128Kコンテキストの2Bモデル',
           content: [
-            '**Gemma 4 E2BはGoogleの更新された2Bモデルで、CPUのみの推論で比較的高速な選択肢の一つです。** Gemma 4 E2Bは以前のGemma世代を大幅に改善：コンテキストウィンドウが8K（Gemma 2）から128Kトークンに拡大し、文書タスクの主要な制限が解消されました。',
+            '**Gemma 4 E2BはGoogleの更新された2Bモデルで、128Kの長いコンテキストを使いたいときの選択肢です。** Gemma 4 E2Bは以前のGemma世代を大幅に改善：コンテキストウィンドウが8K（Gemma 2）から128Kトークンに拡大し、文書タスクの主要な制限が解消されました。',
             'Gemma 4 E2Bは、応答速度を最優先したい8 GB以上のRAMのマシンや、ローカルLLMのセットアップを確認するテストモデルとして適しています。Ollamaでのダウンロードは4.6 GB（Q4_K_M、ライブラリではバリアントにより4.6〜7.5 GB）なので、4 GBのマシンではLlama 3.2 3B（2 GB）またはLlama 3.2 1Bを選んでください。',
           ],
           rows: [
@@ -2983,8 +2971,6 @@ schema: {
             { 'モデル': 'Qwen3 8B', 'RAM': '5.2 GB', '速度（CPU）': '10〜18トークン/秒', 'コンテキスト': '32K（YaRNで131K）', '最適用途': '多言語' },
           ],
           columns: ['モデル', 'RAM', '速度（CPU）', 'コンテキスト', '最適用途'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-ja.webp',
-          imageCaption: '5つの初心者向けローカルLLMをRAM・CPU推論速度・コンテキストウィンドウ・ユースケースで比較——仕様はモデルカードとOllamaライブラリに基づきます。速度は大まかな推定値で、PromptQuorumの測定値ではありません。Llama 3.2 3Bが推奨の最初のモデル；Gemma 4 E2Bは~5 GBで比較的高速な選択肢。',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -3133,7 +3119,7 @@ schema: {
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Meta Llama 3.2 3B', 'description': '2.5 GB RAM。25〜45トークン/秒CPU。128Kコンテキスト。総合的に最良の入門モデル。ollama run llama3.2:3b' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Microsoft Phi-4 Mini 3.8B', 'description': '2.5 GB RAM。30〜50トークン/秒CPU。128Kコンテキスト。68% MMLU、70% HumanEval。低RAMで最良の推論モデル。ollama run phi4-mini' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Google Gemma 4 E2B', 'description': '~5 GB RAM。CPU対応。128Kコンテキスト。比較的高速な2Bモデル。ollama run gemma4:e2b' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Google Gemma 4 E2B', 'description': '~5 GB RAM。CPU対応。128Kコンテキスト。長いコンテキスト向けの2Bモデル。ollama run gemma4:e2b' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Llama 3.1 8B', 'description': '5.5 GB RAM。10〜18トークン/秒CPU。128Kコンテキスト。HumanEval 72%。最良の7B/8Bオールラウンダー。ollama run llama3.1:8b' },
           { '@type': 'ListItem', 'position': 5, 'name': 'Qwen3 8B', 'description': '5.2 GB RAM。10〜18トークン/秒CPU。32K（YaRNで131K）コンテキスト。多言語対応に最適。ollama run qwen3:8b' },
         ],
@@ -3338,7 +3324,7 @@ schema: {
           title: '#3 Google Gemma 4 E2B — 128K上下文的2B模型',
           content: [
             '**Gemma 4 E2B是谷歌更新的2B模型，可仅用CPU运行。** Gemma 4 E2B相比早期Gemma系列有重大改进：上下文窗口从Gemma 2的8K扩展到128K词元，消除了文档任务的主要限制。',
-            'Gemma 4 E2B适合内存8 GB及以上、最看重响应速度的机器，或作为验证本地LLM设置的测试模型。它在Ollama上的下载为4.6 GB（Q4_K_M，库中各变体为4.6–7.5 GB），因此4 GB内存的机器请改选Llama 3.2 3B（2 GB）或Llama 3.2 1B。',
+            'Gemma 4 E2B适合内存8 GB及以上、需要长上下文窗口的机器，或作为验证本地LLM设置的测试模型。它在Ollama上的下载为4.6 GB（Q4_K_M，库中各变体为4.6–7.5 GB），因此4 GB内存的机器请改选Llama 3.2 3B（2 GB）或Llama 3.2 1B。',
           ],
           rows: [
             { '规格': '参数量', '值': '2B' },
@@ -3397,8 +3383,6 @@ schema: {
             { '模型': 'Qwen3 8B', 'RAM': '5.2 GB', '速度（CPU）': '10–18词/秒', '上下文': '32K（YaRN可达131K）', '最适用途': '多语言' },
           ],
           columns: ['模型', 'RAM', '速度（CPU）', '上下文', '最适用途'],
-          image: '/images/best-beginner-local-llm-models-comparison-table-hero-zh.webp',
-          imageCaption: '五款初学者本地LLM模型按内存、CPU推理速度、上下文窗口和用途对比——规格依据模型卡和Ollama库；速度为粗略估计，并非PromptQuorum的实测值。Llama 3.2 3B是推荐的首选模型；Gemma 4 E2B需要约5 GB内存。',
         },
         newerModels: {
           id: 'newer-small-models',
@@ -3788,7 +3772,7 @@ schema: {
         title: '#3 Google Gemma 4 E2B -- 128K 컨텍스트를 갖춘 2B 모델',
         content: [
           '**Gemma 4 E2B는 Google의 업데이트된 2B 모델로, CPU만으로도 실행됩니다.** Gemma 4 E2B는 이전 Gemma 세대 대비 크게 개선되었습니다: 컨텍스트 윈도우가 8K(Gemma 2)에서 128K 토큰으로 확장되어 문서 작업의 주요 제한이 해소되었습니다.',
-          'Gemma 4 E2B는 응답 속도가 가장 중요한 RAM 8 GB 이상의 기기나, 로컬 LLM 설정을 확인하는 테스트 모델로 적합합니다. Ollama 다운로드는 Q4_K_M 기준 4.6 GB이며(라이브러리에는 변형에 따라 4.6-7.5 GB로 표시), RAM 4 GB 기기에서는 Llama 3.2 3B(2 GB) 또는 Llama 3.2 1B를 선택하십시오.',
+          'Gemma 4 E2B는 긴 컨텍스트 창이 필요한 RAM 8 GB 이상의 기기나, 로컬 LLM 설정을 확인하는 테스트 모델로 적합합니다. Ollama 다운로드는 Q4_K_M 기준 4.6 GB이며(라이브러리에는 변형에 따라 4.6-7.5 GB로 표시), RAM 4 GB 기기에서는 Llama 3.2 3B(2 GB) 또는 Llama 3.2 1B를 선택하십시오.',
         ],
         rows: [
           { '사양': '파라미터', '값': '2B' },
@@ -3847,8 +3831,6 @@ schema: {
           { '모델': 'Qwen3 8B', 'RAM': '5.2 GB', '속도 (CPU)': '10-18 tok/s', '컨텍스트': '32K (YaRN 131K)', '최적 용도': '다국어' },
         ],
         columns: ['모델', 'RAM', '속도 (CPU)', '컨텍스트', '최적 용도'],
-        image: '/images/best-beginner-local-llm-models-comparison-table-hero-ko.webp',
-        imageCaption: '초보자용 로컬 LLM 5개 모델을 RAM, CPU 추론 속도, 컨텍스트 윈도우, 사용 사례별로 비교 -- 사양은 모델 카드와 Ollama 라이브러리 기준이며, 속도는 대략적인 추정치로 PromptQuorum이 측정한 값이 아닙니다. Llama 3.2 3B가 추천 첫 번째 모델; Gemma 4 E2B는 ~5 GB RAM을 사용합니다.',
       },
       newerModels: {
         id: 'newer-small-models',
