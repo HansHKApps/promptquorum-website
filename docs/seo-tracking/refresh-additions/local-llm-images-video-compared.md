@@ -423,3 +423,77 @@
 - ${READ('ko')}에 읽은 README: [ComfyUI](https://github.com/comfyanonymous/ComfyUI), [ComfyUI 프런트엔드](https://github.com/Comfy-Org/ComfyUI_frontend), [Fooocus](https://github.com/lllyasviel/Fooocus), [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [Draw Things 커뮤니티 저장소](https://g
 - 유지보수 안내의 마지막 업데이트 날짜를 ${READ('ko')}에 읽은 페이지: ${QUIET_SOURCES('ko')}.
 - [Invideo 대 로컬 AI 영상](/ko/power-local-llm/local-ai-video-generation-vs-cloud) — Wan 2.2, LTX-2, HunyuanVideo 같은 로컬 영상 모델을 클라우드 영상 서비스와 비교합니다.
+
+## 2026-12-26 (vs d80767b259eb0293a1d19513acab6b855d33b416)
+- [Local AI Photo Library Apps Compared: Kinds, Search and Platforms](/power-local-llm/local-ai-photo-libraries-compared) — the same comparison for apps that organize and search your photos.
+- [Best Local AI Image Generator Apps: 8 Picks for Windows, Mac and Linux](/power-local-llm/best-local-image-generation-apps) — a separate list with its own picks for local image generation.
+- [Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac](/power-local-llm/best-local-photo-editing-upscaling-apps) — a separate list with its own picks for photo editing and upscaling.
+- [Best Local AI Photo Library Apps: 8 Picks for Organizing and Searching Photos](/power-local-llm/best-local-ai-photo-libraries) — a separate list with its own picks for organizing and searching photos.
+- [Best Local AI Video Generator Apps: 8 Picks for Windows, Mac and Linux](/power-local-llm/best-local-video-generation-apps) — a separate list with its own picks for local video generation.
+- [Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling](/power-local-llm/best-local-ai-video-editing-apps) — a separate list with its own picks for video editing with local AI.
+- [Best Local Subtitle and Dubbing Apps: 8 Picks for Video Translation](/power-local-llm/best-local-subtitle-dubbing-apps) — a separate list with its own picks for subtitles and dubbing.
+- [Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs](/power-local-llm/best-local-ocr-apps) — a separate list with its own picks for turning scans, screenshots and PDFs into text.
+- [Lokale KI-Fotoverwaltung im Vergleich: Arten, Suche und Plattformen](/de/power-local-llm/local-ai-photo-libraries-compared) — derselbe Vergleich für Apps, die Fotos ordnen und durchsuchen.
+- [Beste lokale KI-Bildgenerator-Apps: 8 Empfehlungen für Windows, Mac und Linux](/de/power-local-llm/best-local-image-generation-apps) — eine eigene Liste mit eigenen Empfehlungen für die lokale Bildgenerierung.
+- [Beste lokale KI-Apps für Fotobearbeitung und Upscaling: 8 Empfehlungen für PC und Mac](/de/power-local-llm/best-local-photo-editing-upscaling-apps) — eine eigene Liste mit eigenen Empfehlungen für Fotobearbeitung und Upscaling.
+- [Beste lokale KI-Fotoverwaltung: 8 Empfehlungen zum Ordnen und Durchsuchen von Fotos](/de/power-local-llm/best-local-ai-photo-libraries) — eine eigene Liste mit eigenen Empfehlungen für das Ordnen und Durchsuchen von Fotos.
+- [Beste lokale KI-Videogenerator-Apps: 8 Empfehlungen für Windows, Mac und Linux](/de/power-local-llm/best-local-video-generation-apps) — eine eigene Liste mit eigenen Empfehlungen für die lokale Videogenerierung.
+- [Beste lokale KI-Videoschnitt-Apps: 8 Empfehlungen für Schnitt, Untertitel und Hochskalierung](/de/power-local-llm/best-local-ai-video-editing-apps) — eine eigene Liste mit eigenen Empfehlungen für den Videoschnitt mit lokaler KI.
+- [Beste lokale Untertitel- und Dubbing-Apps: 8 Empfehlungen für Video-Übersetzung](/de/power-local-llm/best-local-subtitle-dubbing-apps) — eine eigene Liste mit eigenen Empfehlungen für Untertitel und Dubbing.
+- [Beste lokale OCR-Apps: 8 Empfehlungen für Scans, Screenshots und PDFs](/de/power-local-llm/best-local-ocr-apps) — eine eigene Liste mit eigenen Empfehlungen für das Umwandeln von Scans, Screenshots und PDFs in Text.
+- [Photothèques IA locales comparées : types, recherche et plateformes](/fr/power-local-llm/local-ai-photo-libraries-compared) — la même comparaison pour les applications qui classent et recherchent vos photos.
+- [Meilleurs générateurs d’images IA locaux : 8 applications pour Windows, Mac et Linux](/fr/power-local-llm/best-local-image-generation-apps) — une liste distincte avec ses propres choix pour la génération d'images en local.
+- [Meilleures applications d’IA locale pour retoucher et agrandir ses photos : 8 choix pour PC et Mac](/fr/power-local-llm/best-local-photo-editing-upscaling-apps) — une liste distincte avec ses propres choix pour la retouche et l'agrandissement de photos.
+- [Meilleures photothèques IA locales : 8 choix pour classer et rechercher vos photos](/fr/power-local-llm/best-local-ai-photo-libraries) — une liste distincte avec ses propres choix pour le classement et la recherche de photos.
+- [Meilleurs générateurs de vidéo IA locaux : 8 applications pour Windows, Mac et Linux](/fr/power-local-llm/best-local-video-generation-apps) — une liste distincte avec ses propres choix pour la génération de vidéo en local.
+- [Meilleures applications de montage vidéo avec IA locale : 8 choix pour couper, sous-titrer et agrandir](/fr/power-local-llm/best-local-ai-video-editing-apps) — une liste distincte avec ses propres choix pour le montage vidéo avec IA locale.
+- [Meilleures applications locales de sous-titrage et de doublage : 8 choix pour vos vidéos](/fr/power-local-llm/best-local-subtitle-dubbing-apps) — une liste distincte avec ses propres choix pour le sous-titrage et le doublage.
+- [Meilleures applications OCR locales : 8 choix pour scans, captures d’écran et PDF](/fr/power-local-llm/best-local-ocr-apps) — une liste distincte avec ses propres choix pour la conversion de scans, de captures d'écran et de PDF en texte.
+- [Bibliotecas de fotos con IA local comparadas: tipos, búsqueda y plataformas](/es/power-local-llm/local-ai-photo-libraries-compared) — la misma comparación para las apps que organizan y buscan tus fotos.
+- [Mejores generadores de imágenes con IA local: 8 apps para Windows, Mac y Linux](/es/power-local-llm/best-local-image-generation-apps) — una lista aparte con sus propias opciones para la generación local de imágenes.
+- [Mejores apps de IA local para editar y ampliar fotos: 8 opciones para PC y Mac](/es/power-local-llm/best-local-photo-editing-upscaling-apps) — una lista aparte con sus propias opciones para la edición y ampliación de fotos.
+- [Mejores apps de biblioteca de fotos con IA local: 8 opciones para organizar y buscar fotos](/es/power-local-llm/best-local-ai-photo-libraries) — una lista aparte con sus propias opciones para organizar y buscar fotos.
+- [Mejores apps locales de generación de video con IA: 8 opciones para Windows, Mac y Linux](/es/power-local-llm/best-local-video-generation-apps) — una lista aparte con sus propias opciones para la generación local de video.
+- [Mejores apps de edición de video con IA local: 8 opciones para cortar, subtitular y escalar](/es/power-local-llm/best-local-ai-video-editing-apps) — una lista aparte con sus propias opciones para la edición de video con IA local.
+- [Mejores apps locales de subtítulos y doblaje: 8 opciones para traducir video](/es/power-local-llm/best-local-subtitle-dubbing-apps) — una lista aparte con sus propias opciones para los subtítulos y el doblaje.
+- [Mejores apps de OCR locales: 8 opciones para escaneos, capturas y PDF](/es/power-local-llm/best-local-ocr-apps) — una lista aparte con sus propias opciones para convertir escaneos, capturas de pantalla y PDF en texto.
+- [ローカルAI写真管理アプリ比較：種類・顔検索・対応環境の違い](/ja/power-local-llm/local-ai-photo-libraries-compared) — 写真を整理・検索するアプリについての同様の比較。
+- [ローカル画像生成AIアプリおすすめ8選：Windows・Mac・Linux向け](/ja/power-local-llm/best-local-image-generation-apps) — ローカル画像生成について、独自のおすすめを載せた別のリスト。
+- [ローカルAI写真編集・アップスケールアプリおすすめ8選：PC・Mac向け](/ja/power-local-llm/best-local-photo-editing-upscaling-apps) — 写真編集とアップスケールについて、独自のおすすめを載せた別のリスト。
+- [ローカルAIで写真を整理・検索するアプリおすすめ8選](/ja/power-local-llm/best-local-ai-photo-libraries) — 写真の整理と検索について、独自のおすすめを載せた別のリスト。
+- [ローカル動画生成AIアプリおすすめ8選：Windows・Mac・Linux向け](/ja/power-local-llm/best-local-video-generation-apps) — ローカル動画生成について、独自のおすすめを載せた別のリスト。
+- [ローカルAIで使える動画編集アプリおすすめ8選：カット・字幕・アップスケール](/ja/power-local-llm/best-local-ai-video-editing-apps) — ローカルAIでの動画編集について、独自のおすすめを載せた別のリスト。
+- [動画の字幕作成・吹き替えアプリおすすめ8選｜自分のパソコンで動画を翻訳](/ja/power-local-llm/best-local-subtitle-dubbing-apps) — 字幕作成と吹き替えについて、独自のおすすめを載せた別のリスト。
+- [ローカルOCRアプリおすすめ8選：スキャン・スクリーンショット・PDF向け](/ja/power-local-llm/best-local-ocr-apps) — スキャン・スクリーンショット・PDFのテキスト化について、独自のおすすめを載せた別のリスト。
+- [本地 AI 照片库对比：类型、人脸搜索与平台的区别](/zh/power-local-llm/local-ai-photo-libraries-compared)——针对整理和搜索照片的应用所做的同类对比。
+- [本地 AI 图像生成应用推荐 8 款：适合 Windows、Mac 和 Linux](/zh/power-local-llm/best-local-image-generation-apps)——一份单独的清单，针对本地图像生成给出独立推荐。
+- [本地 AI 照片编辑与画质放大应用推荐 8 款：适合 PC 和 Mac](/zh/power-local-llm/best-local-photo-editing-upscaling-apps)——一份单独的清单，针对照片编辑与画质放大给出独立推荐。
+- [最佳本地AI照片库应用：8款整理与搜索照片的工具推荐](/zh/power-local-llm/best-local-ai-photo-libraries)——一份单独的清单，针对照片整理与搜索给出独立推荐。
+- [本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 8 个选择](/zh/power-local-llm/best-local-video-generation-apps)——一份单独的清单，针对本地视频生成给出独立推荐。
+- [最佳本地 AI 视频剪辑应用：8款剪辑、字幕与画质放大工具推荐](/zh/power-local-llm/best-local-ai-video-editing-apps)——一份单独的清单，针对本地AI视频剪辑给出独立推荐。
+- [最佳本地字幕与配音应用：8款视频字幕生成与翻译配音工具推荐](/zh/power-local-llm/best-local-subtitle-dubbing-apps)——一份单独的清单，针对字幕与配音给出独立推荐。
+- [本地 OCR 应用推荐：8 款适合扫描件、截图和 PDF 的选择](/zh/power-local-llm/best-local-ocr-apps)——一份单独的清单，针对扫描件、截图和PDF转文字给出独立推荐。
+- [Bibliotecas de fotos com IA local comparadas: tipos, busca e plataformas](/pt/power-local-llm/local-ai-photo-libraries-compared) — a mesma comparação para apps que organizam e buscam suas fotos.
+- [Melhores geradores de imagens com IA local: 8 apps para Windows, Mac e Linux](/pt/power-local-llm/best-local-image-generation-apps) — uma lista à parte com opções próprias para a geração local de imagens.
+- [Melhores apps de IA local para editar e ampliar fotos: 8 opções para PC e Mac](/pt/power-local-llm/best-local-photo-editing-upscaling-apps) — uma lista à parte com opções próprias para a edição e ampliação de fotos.
+- [Melhores apps de biblioteca de fotos com IA local: 8 opções para organizar e buscar fotos](/pt/power-local-llm/best-local-ai-photo-libraries) — uma lista à parte com opções próprias para organizar e buscar fotos.
+- [Melhores apps locais de geração de vídeo com IA: 8 opções para Windows, Mac e Linux](/pt/power-local-llm/best-local-video-generation-apps) — uma lista à parte com opções próprias para a geração local de vídeo.
+- [Melhores apps de edição de vídeo com IA local: 8 opções para cortar, legendar e ampliar](/pt/power-local-llm/best-local-ai-video-editing-apps) — uma lista à parte com opções próprias para a edição de vídeo com IA local.
+- [Melhores apps locais de legendas e dublagem: 8 opções para traduzir vídeos](/pt/power-local-llm/best-local-subtitle-dubbing-apps) — uma lista à parte com opções próprias para legendas e dublagem.
+- [Melhores apps de OCR locais: 8 opções para digitalizações, capturas de tela e PDF](/pt/power-local-llm/best-local-ocr-apps) — uma lista à parte com opções próprias para transformar digitalizações, capturas de tela e PDFs em texto.
+- [مقارنة تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: الأنواع والبحث والمنصات](/ar/power-local-llm/local-ai-photo-libraries-compared) — المقارنة نفسها لتطبيقات تنظيم الصور والبحث فيها.
+- [أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي: 8 خيارات لأنظمة Windows وMac وLinux](/ar/power-local-llm/best-local-image-generation-apps) — قائمة منفصلة بخياراتها الخاصة لتوليد الصور محليًا.
+- [أفضل تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة الكمبيوتر وMac](/ar/power-local-llm/best-local-photo-editing-upscaling-apps) — قائمة منفصلة بخياراتها الخاصة لتحرير الصور ورفع دقتها.
+- [أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 8 خيارات لتنظيم الصور والبحث فيها](/ar/power-local-llm/best-local-ai-photo-libraries) — قائمة منفصلة بخياراتها الخاصة لتنظيم الصور والبحث فيها.
+- [أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 8 خيارات لأنظمة Windows وMac وLinux](/ar/power-local-llm/best-local-video-generation-apps) — قائمة منفصلة بخياراتها الخاصة لتوليد الفيديو محليًا.
+- [أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 8 خيارات للقص والترجمة المصاحبة ورفع الدقة](/ar/power-local-llm/best-local-ai-video-editing-apps) — قائمة منفصلة بخياراتها الخاصة لتحرير الفيديو بالذكاء الاصطناعي المحلي.
+- [أفضل تطبيقات الترجمة النصية والدبلجة المحلية: 8 خيارات لترجمة الفيديو على جهازك](/ar/power-local-llm/best-local-subtitle-dubbing-apps) — قائمة منفصلة بخياراتها الخاصة للترجمة النصية والدبلجة.
+- [أفضل تطبيقات OCR المحلية: 8 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF](/ar/power-local-llm/best-local-ocr-apps) — قائمة منفصلة بخياراتها الخاصة لتحويل المسح الضوئي ولقطات الشاشة وملفات PDF إلى نص.
+- [로컬 AI 사진 관리 앱 비교: 종류, 얼굴 검색, 플랫폼](/ko/power-local-llm/local-ai-photo-libraries-compared) — 사진을 정리하고 검색하는 앱에 대한 같은 비교.
+- [로컬 AI 이미지 생성 앱 추천 8선: Windows, Mac, Linux용](/ko/power-local-llm/best-local-image-generation-apps) — 로컬 이미지 생성을 위한 자체 추천이 담긴 별도 목록.
+- [로컬 AI 사진 편집·업스케일링 앱 추천 8선: PC·Mac용](/ko/power-local-llm/best-local-photo-editing-upscaling-apps) — 사진 편집·업스케일링을 위한 자체 추천이 담긴 별도 목록.
+- [로컬 AI 사진 관리 앱 추천: 사진 정리·검색 8선](/ko/power-local-llm/best-local-ai-photo-libraries) — 사진 정리·검색을 위한 자체 추천이 담긴 별도 목록.
+- [로컬 AI 영상 생성 앱 추천 8선: Windows, Mac, Linux용](/ko/power-local-llm/best-local-video-generation-apps) — 로컬 영상 생성을 위한 자체 추천이 담긴 별도 목록.
+- [로컬 AI 동영상 편집 앱 추천 8선: 컷 편집·자막·업스케일](/ko/power-local-llm/best-local-ai-video-editing-apps) — 로컬 AI 영상 편집을 위한 자체 추천이 담긴 별도 목록.
+- [로컬 자막·더빙 앱 추천: 내 컴퓨터에서 영상 자막과 번역 더빙 8선](/ko/power-local-llm/best-local-subtitle-dubbing-apps) — 자막·더빙을 위한 자체 추천이 담긴 별도 목록.
+- [로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용](/ko/power-local-llm/best-local-ocr-apps) — 스캔·스크린샷·PDF의 텍스트 변환을 위한 자체 추천이 담긴 별도 목록.
