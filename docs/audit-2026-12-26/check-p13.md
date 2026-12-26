@@ -65,3 +65,13 @@ Refresh integrity: N/A (audit fix, not a refresh run). No CRITICAL or HIGH findi
 
 - local-ai-workstation-build-guide.ts L199 and L261: "22B-33B" still lumps 22B with 33B.
 - Same file, ko L4253: "카드이며, ... 경계선이며," reads better as "경계선이고".
+
+# Round 2 check (commit 83c117211), final
+
+**Verdict: PASS** - both open items are closed.
+
+- F0537: FIXED. ja body and ko note now give 273 GB/s as Framework's figure; all 9 locales agree.
+- F0539: FIXED. image, imageCaption and imageAlt removed in all 9 whisper blocks; 9 webp and 9 SVG platform-winner files deleted. No tracked file outside docs/audit-2026-12-26 references them; all other image paths in the article exist.
+- Both changed .ts files parse with 0 errors; test:article-skin passes.
+- Risk-checker on the changed passages: Risk gate: PASS (10/10), no findings. Refresh integrity: N/A (audit fix).
+- No held page (seo-holdout.json) or control page (protected-pages.json) is in the net diff against origin/main.
