@@ -54,7 +54,7 @@ export const app: ToolRecord = {
   reviewSlug: 'ai-file-sorter-review',
   pqReview: {
     date: '2026-10-28',
-    version: 'v1.9.2',
+    version: 'v2.1.2',
     versionSourceUrl: 'https://github.com/hyperfield/ai-file-sorter/releases',
   },
   verdict: 'Best for people with cluttered Downloads, scan, screenshot or archive folders who want AI-proposed folders and file names they can review, dry-run and undo, with a local model by default; limited by undocumented RAM needs for the local models, no OCR for scanned PDFs, unsigned macOS builds, a one-sentence privacy statement, and no hands-on testing by PromptQuorum.',

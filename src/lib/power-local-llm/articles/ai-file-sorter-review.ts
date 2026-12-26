@@ -43,10 +43,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'organize downloads folder with ai',
       'ai file sorter privacy undo',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, released 14 August 2026) is a free, AGPL-3.0 desktop app for Windows, macOS and Linux that suggests folders and new names for messy files, using a local language model by default or, if you choose, your own OpenAI or Gemini account.** It changes nothing until you confirm in a review window, and the README documents a dry run and an undo. PromptQuorum has not run it.',
+      '**AI File Sorter (v2.1.2, released 8 December 2026) is a free, AGPL-3.0 desktop app for Windows, macOS and Linux that suggests folders and new names for messy files, using a local language model by default or, if you choose, your own OpenAI or Gemini account.** It changes nothing until you confirm in a review window, and the README documents a dry run and an undo. PromptQuorum has not run it.',
     quickAnswerTop: {
       en: {
         question: 'Does AI File Sorter work offline without uploading files?',
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Per its README and FAQ, yes when you pick a built-in or custom local model: files, file names, images and metadata stay on your computer and no telemetry is sent. Choosing ChatGPT, Gemini or a custom endpoint needs the internet and your own API account. PromptQuorum has not inspected network traffic.',
         bullets: [
           'Free, AGPL-3.0; installers for Windows 10 or later, macOS and Linux on [filesorter.app](https://filesorter.app/download/).',
-          'Local models: Gemma 3 4B IT, Gemma 1.1 7B and Mistral 7B, or your own GGUF file.',
+          'Local models: Qwen3.5 4B by default and Gemma models, or your own GGUF file.',
           'Nothing moves until you click Confirm & Sort; a dry run and Edit > Undo last run exist.',
           'Reads PDF, Office and text files, and pictures with a visual model; audio and video are renamed from embedded tags.',
           'No RAM figure is documented for the local models; the FAQ says about 6 GB of video memory speeds up image scanning.',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the latest release, v1.9.2, came out on 14 August 2026 and the GitHub repository received a push on 19 October 2026, so no stale-project warning applies.',
+          'Maintenance: the latest release, v2.1.2, came out on 8 December 2026 and the GitHub repository received a push on 25 December 2026, so no stale-project warning applies.',
           'Maker: the website credits HF Studio; the source is on GitHub under the user hyperfield.',
           'Cost: the core app is free; a separate Windows right-click extension is a paid Microsoft Store add-on, and donations are optional.',
           'Scope: it sorts and renames files; it is not a chat app, and the project lists duplicate detection and OCR for scanned PDFs as planned, not available.',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Privacy policy', 'How to get it': 'No page on the website; a [one-sentence statement](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) is linked from the Microsoft Store listing' },
           { 'Option': 'Source code', 'How to get it': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Version reviewed: v1.9.2, published on 14 August 2026 per the GitHub release; the Microsoft Store listing shows the same update date. The GitHub release lists no downloadable files, so installers come from the website, the Store and SourceForge. No terminal is needed; building from source requires a C++ toolchain and Qt 6.',
+        note: 'Latest version: v2.1.2, published on 8 December 2026 per the GitHub release, which also adds a smaller Light edition that connects to your own AI setup. The GitHub release lists no downloadable files, so installers come from the website, the Store and SourceForge. No terminal is needed; building from source requires a C++ toolchain and Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -201,9 +201,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A language model reads file names, folder context and, where supported, file contents, and proposes the category and the new name; the model can be local or remote.**',
         ],
         items: [
-          '**Local text models.** Gemma 3 4B IT, Gemma 1.1 7B and Mistral 7B are built-in choices, and you can register your own GGUF file; they run on an embedded llama.cpp runtime.',
+          '**Local text models.** Qwen3.5 4B is the default since version 2.0.0 and Gemma models remain available; new Mistral downloads are no longer offered, though existing Mistral 7B setups keep working. You can also register your own GGUF file; models run on an embedded llama.cpp runtime.',
           '**Documents.** PDF, Word, Excel, PowerPoint, OpenDocument and plain-text formats are read and passed to the selected model; legacy .doc, .xls and .ppt files are not supported.',
-          '**Pictures.** Two built-in visual backends, Gemma 3 4B IT as the default and LLaVA 1.6 Mistral 7B, each needing a model file and a matching mmproj file; custom visual models work the same way.',
+          '**Pictures.** Since version 2.0.0, Qwen3.5 4B is the default for image analysis; a visual model needs a model file and a matching mmproj file, and custom visual models work the same way.',
           '**Audio and video.** Only embedded metadata is used; the FAQ says whole videos are not sent to a vision model.',
           '**Remote options.** ChatGPT with your own OpenAI key, Gemini with your own key, or a custom OpenAI-compatible endpoint such as LM Studio, Ollama or a gateway; the README says keys are stored in the app\'s local config.ini.',
           '**Learning.** Approved decisions are reused as hints in later runs; the README says this does not train or change the model.',
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competitors and Alternatives',
         content: [
-          'The directory has two other local file and image tools with a review, neither of which renames and moves files the same way.',
+          'The directory has three other local file and image tools with a review, neither of which renames and moves files the same way.',
         ],
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
@@ -377,10 +377,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'download-ordner mit ki aufräumen',
       'ai file sorter datenschutz rückgängig',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, veröffentlicht am 14. August 2026) ist eine kostenlose Desktop-App unter AGPL-3.0 für Windows, macOS und Linux, die für unordentliche Dateien Ordner und neue Namen vorschlägt, standardmäßig mit einem lokalen Sprachmodell oder, wenn Sie es wählen, mit Ihrem eigenen OpenAI- oder Gemini-Konto.** Sie ändert nichts, bevor Sie in einem Prüffenster bestätigen, und die README beschreibt einen Probelauf und eine Rückgängig-Funktion. PromptQuorum hat die App nicht ausgeführt.',
+      '**AI File Sorter (v2.1.2, veröffentlicht am 8. Dezember 2026) ist eine kostenlose Desktop-App unter AGPL-3.0 für Windows, macOS und Linux, die für unordentliche Dateien Ordner und neue Namen vorschlägt, standardmäßig mit einem lokalen Sprachmodell oder, wenn Sie es wählen, mit Ihrem eigenen OpenAI- oder Gemini-Konto.** Sie ändert nichts, bevor Sie in einem Prüffenster bestätigen, und die README beschreibt einen Probelauf und eine Rückgängig-Funktion. PromptQuorum hat die App nicht ausgeführt.',
     quickAnswerTop: {
       de: {
         question: 'Läuft AI File Sorter offline, ohne Dateien hochzuladen?',
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laut README und FAQ ja, wenn Sie ein eingebautes oder eigenes lokales Modell wählen: Dateien, Dateinamen, Bilder und Metadaten bleiben auf Ihrem Computer, und es wird keine Telemetrie gesendet. ChatGPT, Gemini oder ein eigener Endpunkt benötigen Internet und Ihr eigenes API-Konto. PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
         bullets: [
           'Kostenlos, AGPL-3.0; Installer für Windows 10 oder neuer, macOS und Linux auf [filesorter.app](https://filesorter.app/download/).',
-          'Lokale Modelle: Gemma 3 4B IT, Gemma 1.1 7B und Mistral 7B oder Ihre eigene GGUF-Datei.',
+          'Lokale Modelle: standardmäßig Qwen3.5 4B sowie Gemma-Modelle, oder Ihre eigene GGUF-Datei.',
           'Nichts wird verschoben, bevor Sie auf Confirm & Sort klicken; ein Probelauf und Edit > Undo last run sind vorhanden.',
           'Liest PDF-, Office- und Textdateien sowie Bilder mit einem visuellen Modell; Audio und Video werden anhand eingebetteter Tags umbenannt.',
           'Für die lokalen Modelle ist kein RAM-Wert dokumentiert; laut FAQ beschleunigen etwa 6 GB Grafikspeicher das Scannen von Bildern.',
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Das neueste Release, v1.9.2, erschien am 14. August 2026, und das GitHub-Repository erhielt am 19. Oktober 2026 einen Push; eine Warnung vor einem veralteten Projekt entfällt daher.',
+          'Pflege: Das neueste Release, v2.1.2, erschien am 8. Dezember 2026, und das GitHub-Repository erhielt am 25. Dezember 2026 einen Push; eine Warnung vor einem veralteten Projekt entfällt daher.',
           'Hersteller: Die Website nennt HF Studio; der Quellcode liegt auf GitHub beim Nutzer hyperfield.',
           'Kosten: Die Kern-App ist kostenlos; eine separate Windows-Erweiterung für das Kontextmenü ist ein kostenpflichtiges Zusatzangebot im Microsoft Store, Spenden sind freiwillig.',
           'Umfang: Sie sortiert und benennt Dateien um; sie ist keine Chat-App, und das Projekt führt Duplikaterkennung und OCR für gescannte PDFs als geplant, nicht als verfügbar auf.',
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Datenschutzerklärung', 'Bezug': 'Keine Seite auf der Website; eine [Erklärung aus einem Satz](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) ist im Microsoft-Store-Eintrag verlinkt' },
           { 'Option': 'Quellcode', 'Bezug': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Geprüfte Version: v1.9.2, laut GitHub-Release am 14. August 2026 veröffentlicht; der Microsoft-Store-Eintrag zeigt dasselbe Aktualisierungsdatum. Das GitHub-Release enthält keine herunterladbaren Dateien, die Installer stammen daher von der Website, aus dem Store und von SourceForge. Ein Terminal ist nicht nötig; der Bau aus dem Quellcode erfordert eine C++-Toolchain und Qt 6.',
+        note: 'Neueste Version: v2.1.2, laut GitHub-Release am 8. Dezember 2026 veröffentlicht; dazu kommt eine kleinere Light-Edition, die sich mit Ihrem eigenen KI-Setup verbindet. Das GitHub-Release enthält keine herunterladbaren Dateien, die Installer stammen daher von der Website, aus dem Store und von SourceForge. Ein Terminal ist nicht nötig; der Bau aus dem Quellcode erfordert eine C++-Toolchain und Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -535,9 +535,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein Sprachmodell liest Dateinamen, Ordnerkontext und, wo unterstützt, Dateiinhalte und schlägt Kategorie und neuen Namen vor; das Modell kann lokal oder entfernt laufen.**',
         ],
         items: [
-          '**Lokale Textmodelle.** Gemma 3 4B IT, Gemma 1.1 7B und Mistral 7B sind eingebaute Auswahlmöglichkeiten, und Sie können eine eigene GGUF-Datei registrieren; sie laufen auf einer eingebetteten llama.cpp-Laufzeit.',
+          '**Lokale Textmodelle.** Seit Version 2.0.0 ist Qwen3.5 4B der Standard, Gemma-Modelle bleiben verfügbar; neue Mistral-Downloads werden nicht mehr angeboten, bestehende Mistral-7B-Setups laufen weiter. Sie können auch eine eigene GGUF-Datei registrieren; die Modelle laufen auf einer eingebetteten llama.cpp-Laufzeit.',
           '**Dokumente.** PDF-, Word-, Excel-, PowerPoint-, OpenDocument- und Klartextformate werden gelesen und an das gewählte Modell übergeben; ältere .doc-, .xls- und .ppt-Dateien werden nicht unterstützt.',
-          '**Bilder.** Zwei eingebaute visuelle Backends, Gemma 3 4B IT als Standard und LLaVA 1.6 Mistral 7B, die jeweils eine Modelldatei und eine passende mmproj-Datei benötigen; eigene visuelle Modelle funktionieren genauso.',
+          '**Bilder.** Seit Version 2.0.0 ist Qwen3.5 4B der Standard für die Bildanalyse; ein visuelles Modell benötigt eine Modelldatei und eine passende mmproj-Datei, eigene visuelle Modelle funktionieren genauso.',
           '**Audio und Video.** Es werden nur eingebettete Metadaten verwendet; laut FAQ werden ganze Videos nicht an ein Bildmodell gesendet.',
           '**Entfernte Optionen.** ChatGPT mit Ihrem eigenen OpenAI-Schlüssel, Gemini mit Ihrem eigenen Schlüssel oder ein eigener OpenAI-kompatibler Endpunkt wie LM Studio, Ollama oder ein Gateway; laut README werden Schlüssel in der lokalen config.ini der App gespeichert.',
           '**Lernen.** Bestätigte Entscheidungen werden in späteren Läufen als Hinweise wiederverwendet; laut README trainiert oder verändert das das Modell nicht.',
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Wettbewerber und Alternativen',
         content: [
-          'Das Verzeichnis enthält zwei weitere lokale Datei- und Bildwerkzeuge mit Rezension, von denen keines Dateien auf dieselbe Weise umbenennt und verschiebt.',
+          'Das Verzeichnis enthält drei weitere lokale Datei- und Bildwerkzeuge mit Rezension, von denen keines Dateien auf dieselbe Weise umbenennt und verschiebt.',
         ],
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
@@ -679,10 +679,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ordenar la carpeta de descargas con ia',
       'ai file sorter privacidad deshacer',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, publicada el 14 de agosto de 2026) es una aplicación de escritorio gratuita con licencia AGPL-3.0 para Windows, macOS y Linux que sugiere carpetas y nombres nuevos para archivos desordenados, por defecto con un modelo de lenguaje local o, si lo eliges, con tu propia cuenta de OpenAI o Gemini.** No cambia nada hasta que confirmas en una ventana de revisión, y el README documenta una simulación y una función de deshacer. PromptQuorum no la ha ejecutado.',
+      '**AI File Sorter (v2.1.2, publicada el 8 de diciembre de 2026) es una aplicación de escritorio gratuita con licencia AGPL-3.0 para Windows, macOS y Linux que sugiere carpetas y nombres nuevos para archivos desordenados, por defecto con un modelo de lenguaje local o, si lo eliges, con tu propia cuenta de OpenAI o Gemini.** No cambia nada hasta que confirmas en una ventana de revisión, y el README documenta una simulación y una función de deshacer. PromptQuorum no la ha ejecutado.',
     quickAnswerTop: {
       es: {
         question: '¿AI File Sorter funciona sin conexión y sin subir archivos?',
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Según su README y sus preguntas frecuentes, sí cuando eliges un modelo local integrado o propio: archivos, nombres, imágenes y metadatos se quedan en tu equipo y no se envía telemetría. ChatGPT, Gemini o un endpoint personalizado requieren internet y tu propia cuenta de API. PromptQuorum no ha inspeccionado el tráfico de red.',
         bullets: [
           'Gratuita, AGPL-3.0; instaladores para Windows 10 o posterior, macOS y Linux en [filesorter.app](https://filesorter.app/download/).',
-          'Modelos locales: Gemma 3 4B IT, Gemma 1.1 7B y Mistral 7B, o tu propio archivo GGUF.',
+          'Modelos locales: Qwen3.5 4B por defecto y modelos Gemma, o tu propio archivo GGUF.',
           'Nada se mueve hasta que pulsas Confirm & Sort; existen una simulación y Edit > Undo last run.',
           'Lee archivos PDF, de Office y de texto, e imágenes con un modelo visual; el audio y el vídeo se renombran con las etiquetas incrustadas.',
           'No hay una cifra de RAM documentada para los modelos locales; las preguntas frecuentes dicen que unos 6 GB de memoria de vídeo aceleran el análisis de imágenes.',
@@ -731,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la última versión, v1.9.2, salió el 14 de agosto de 2026 y el repositorio de GitHub recibió un push el 19 de octubre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: la última versión, v2.1.2, salió el 8 de diciembre de 2026 y el repositorio de GitHub recibió un push el 25 de diciembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado.',
           'Responsable: el sitio web menciona a HF Studio; el código fuente está en GitHub bajo el usuario hyperfield.',
           'Coste: la aplicación base es gratuita; una extensión de Windows para el menú contextual es un complemento de pago de Microsoft Store, y las donaciones son opcionales.',
           'Alcance: ordena y renombra archivos; no es una aplicación de chat, y el proyecto indica que la detección de duplicados y el OCR de PDF escaneados están previstos, no disponibles.',
@@ -768,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': 'No hay página en el sitio web; una [declaración de una frase](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) está enlazada desde la ficha de Microsoft Store' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Versión revisada: v1.9.2, publicada el 14 de agosto de 2026 según la versión de GitHub; la ficha de Microsoft Store muestra la misma fecha de actualización. La versión de GitHub no incluye archivos descargables, así que los instaladores vienen del sitio web, de la Store y de SourceForge. No hace falta terminal; compilar desde el código fuente requiere una cadena de herramientas de C++ y Qt 6.',
+        note: 'Última versión: v2.1.2, publicada el 8 de diciembre de 2026 según la versión de GitHub, que añade además una edición Light más pequeña que se conecta a tu propia configuración de IA. La versión de GitHub no incluye archivos descargables, así que los instaladores vienen del sitio web, de la Store y de SourceForge. No hace falta terminal; compilar desde el código fuente requiere una cadena de herramientas de C++ y Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -837,9 +837,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un modelo de lenguaje lee los nombres de archivo, el contexto de las carpetas y, cuando es compatible, el contenido de los archivos, y propone la categoría y el nombre nuevo; el modelo puede ser local o remoto.**',
         ],
         items: [
-          '**Modelos de texto locales.** Gemma 3 4B IT, Gemma 1.1 7B y Mistral 7B son opciones integradas, y puedes registrar tu propio archivo GGUF; se ejecutan en un runtime llama.cpp incorporado.',
+          '**Modelos de texto locales.** Desde la versión 2.0.0, Qwen3.5 4B es el predeterminado y los modelos Gemma siguen disponibles; ya no se ofrecen nuevas descargas de Mistral, aunque las instalaciones existentes de Mistral 7B siguen funcionando. También puedes registrar tu propio archivo GGUF; los modelos se ejecutan en un runtime llama.cpp incorporado.',
           '**Documentos.** Los formatos PDF, Word, Excel, PowerPoint, OpenDocument y texto plano se leen y se pasan al modelo seleccionado; los archivos antiguos .doc, .xls y .ppt no son compatibles.',
-          '**Imágenes.** Dos backends visuales integrados, Gemma 3 4B IT por defecto y LLaVA 1.6 Mistral 7B, que necesitan cada uno un archivo de modelo y un archivo mmproj correspondiente; los modelos visuales personalizados funcionan igual.',
+          '**Imágenes.** Desde la versión 2.0.0, Qwen3.5 4B es el predeterminado para analizar imágenes; un modelo visual necesita un archivo de modelo y un mmproj correspondiente, y los modelos visuales personalizados funcionan igual.',
           '**Audio y vídeo.** Solo se usan los metadatos incrustados; las preguntas frecuentes dicen que los vídeos completos no se envían a un modelo de visión.',
           '**Opciones remotas.** ChatGPT con tu propia clave de OpenAI, Gemini con tu propia clave, o un endpoint personalizado compatible con OpenAI como LM Studio, Ollama o una pasarela; según el README, las claves se guardan en el config.ini local de la aplicación.',
           '**Aprendizaje.** Las decisiones aprobadas se reutilizan como pistas en ejecuciones posteriores; según el README, esto no entrena ni modifica el modelo.',
@@ -886,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Competidores y alternativas',
         content: [
-          'El directorio incluye otras dos herramientas locales de archivos e imágenes con reseña, y ninguna renombra ni mueve archivos del mismo modo.',
+          'El directorio incluye otras tres herramientas locales de archivos e imágenes con reseña, y ninguna renombra ni mueve archivos del mismo modo.',
         ],
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
@@ -981,10 +981,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ranger le dossier téléchargements avec ia',
       'ai file sorter confidentialité annuler',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (v1.9.2, publiée le 14 août 2026) est une application de bureau gratuite sous licence AGPL-3.0, pour Windows, macOS et Linux, qui propose des dossiers et de nouveaux noms pour des fichiers en désordre, par défaut avec un modèle de langage local ou, si vous le choisissez, avec votre propre compte OpenAI ou Gemini.** Elle ne modifie rien avant votre confirmation dans une fenêtre de relecture, et le README décrit un essai à blanc et une annulation. PromptQuorum ne l’a pas exécutée.',
+      '**AI File Sorter (v2.1.2, publiée le 8 décembre 2026) est une application de bureau gratuite sous licence AGPL-3.0, pour Windows, macOS et Linux, qui propose des dossiers et de nouveaux noms pour des fichiers en désordre, par défaut avec un modèle de langage local ou, si vous le choisissez, avec votre propre compte OpenAI ou Gemini.** Elle ne modifie rien avant votre confirmation dans une fenêtre de relecture, et le README décrit un essai à blanc et une annulation. PromptQuorum ne l’a pas exécutée.',
     quickAnswerTop: {
       fr: {
         question: 'AI File Sorter fonctionne-t-il hors ligne, sans envoyer de fichiers ?',
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Selon son README et sa FAQ, oui avec un modèle local intégré ou personnalisé : fichiers, noms, images et métadonnées restent sur votre ordinateur et aucune télémétrie n’est envoyée. ChatGPT, Gemini ou un point d’accès personnalisé exigent Internet et votre propre compte API. PromptQuorum n’a pas inspecté le trafic réseau.',
         bullets: [
           'Gratuit, AGPL-3.0 ; installateurs pour Windows 10 ou plus récent, macOS et Linux sur [filesorter.app](https://filesorter.app/download/).',
-          'Modèles locaux : Gemma 3 4B IT, Gemma 1.1 7B et Mistral 7B, ou votre propre fichier GGUF.',
+          'Modèles locaux : Qwen3.5 4B par défaut et modèles Gemma, ou votre propre fichier GGUF.',
           'Rien ne bouge avant le clic sur Confirm & Sort ; un essai à blanc et Edit > Undo last run existent.',
           'Lit les PDF, fichiers Office et textes, et les images avec un modèle visuel ; l’audio et la vidéo sont renommés d’après les balises intégrées.',
           'Aucune valeur de RAM n’est documentée pour les modèles locaux ; la FAQ indique qu’environ 6 Go de mémoire vidéo accélèrent l’analyse des images.',
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la dernière version, v1.9.2, est sortie le 14 août 2026 et le dépôt GitHub a reçu un push le 19 octobre 2026 ; aucun avertissement de projet abandonné ne s’applique.',
+          'Maintenance : la dernière version, v2.1.2, est sortie le 8 décembre 2026 et le dépôt GitHub a reçu un push le 25 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.',
           'Éditeur : le site mentionne HF Studio ; le code source est sur GitHub chez l’utilisateur hyperfield.',
           'Coût : l’application de base est gratuite ; une extension Windows pour le menu contextuel est un module payant du Microsoft Store, et les dons sont facultatifs.',
           'Périmètre : elle trie et renomme des fichiers ; ce n’est pas une application de chat, et le projet classe la détection de doublons et l’OCR des PDF numérisés comme prévus, pas disponibles.',
@@ -1070,7 +1070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Politique de confidentialité', 'Comment l’obtenir': 'Aucune page sur le site ; une [déclaration d’une phrase](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) est liée depuis la fiche Microsoft Store' },
           { 'Option': 'Code source', 'Comment l’obtenir': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Version testée : v1.9.2, publiée le 14 août 2026 selon la version GitHub ; la fiche Microsoft Store affiche la même date de mise à jour. La version GitHub ne propose aucun fichier à télécharger : les installateurs viennent du site, du Store et de SourceForge. Aucun terminal n’est nécessaire ; la compilation depuis le code source exige une chaîne d’outils C++ et Qt 6.',
+        note: 'Dernière version : v2.1.2, publiée le 8 décembre 2026 selon la version GitHub, qui ajoute aussi une édition Light plus petite, connectée à votre propre installation d’IA. La version GitHub ne propose aucun fichier à télécharger : les installateurs viennent du site, du Store et de SourceForge. Aucun terminal n’est nécessaire ; la compilation depuis le code source exige une chaîne d’outils C++ et Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -1139,9 +1139,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Un modèle de langage lit les noms de fichiers, le contexte des dossiers et, quand c’est pris en charge, le contenu des fichiers, puis propose la catégorie et le nouveau nom ; le modèle peut être local ou distant.**',
         ],
         items: [
-          '**Modèles de texte locaux.** Gemma 3 4B IT, Gemma 1.1 7B et Mistral 7B sont des choix intégrés, et vous pouvez enregistrer votre propre fichier GGUF ; ils s’exécutent sur un runtime llama.cpp embarqué.',
+          '**Modèles de texte locaux.** Depuis la version 2.0.0, Qwen3.5 4B est le modèle par défaut et les modèles Gemma restent disponibles ; Mistral n’est plus proposé en nouveau téléchargement, mais les installations Mistral 7B existantes continuent de fonctionner. Vous pouvez aussi enregistrer votre propre fichier GGUF ; les modèles s’exécutent sur un runtime llama.cpp embarqué.',
           '**Documents.** Les formats PDF, Word, Excel, PowerPoint, OpenDocument et texte brut sont lus et transmis au modèle sélectionné ; les anciens fichiers .doc, .xls et .ppt ne sont pas pris en charge.',
-          '**Images.** Deux moteurs visuels intégrés, Gemma 3 4B IT par défaut et LLaVA 1.6 Mistral 7B, qui exigent chacun un fichier de modèle et un fichier mmproj correspondant ; les modèles visuels personnalisés fonctionnent de la même façon.',
+          '**Images.** Depuis la version 2.0.0, Qwen3.5 4B est le modèle par défaut pour l’analyse d’images ; un modèle visuel exige un fichier de modèle et un fichier mmproj correspondant, et les modèles visuels personnalisés fonctionnent de la même façon.',
           '**Audio et vidéo.** Seules les métadonnées intégrées sont utilisées ; la FAQ indique que les vidéos entières ne sont pas envoyées à un modèle de vision.',
           '**Options distantes.** ChatGPT avec votre propre clé OpenAI, Gemini avec votre propre clé, ou un point d’accès personnalisé compatible OpenAI comme LM Studio, Ollama ou une passerelle ; selon le README, les clés sont stockées dans le fichier config.ini local de l’application.',
           '**Apprentissage.** Les décisions validées sont réutilisées comme indices lors des exécutions suivantes ; selon le README, cela n’entraîne ni ne modifie le modèle.',
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concurrents et alternatives',
         content: [
-          'Le répertoire compte deux autres outils locaux pour fichiers et images ayant un test, dont aucun ne renomme ni ne déplace les fichiers de la même façon.',
+          'Le répertoire compte trois autres outils locaux pour fichiers et images ayant un test, dont aucun ne renomme ni ne déplace les fichiers de la même façon.',
         ],
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
@@ -1283,10 +1283,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ダウンロードフォルダー ai 整理',
       'ai file sorter プライバシー 元に戻す',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter（v1.9.2、2026年8月14日リリース）は、Windows・macOS・Linux向けの無料のAGPL-3.0デスクトップアプリで、散らかったファイルにフォルダーと新しい名前を提案します。標準ではローカルの言語モデルを使い、希望すれば自分のOpenAIまたはGeminiアカウントも使えます。** レビュー画面で確定するまで何も変更されず、READMEにはドライラン（試し実行）と元に戻す機能が記載されています。PromptQuorumは実行していません。',
+      '**AI File Sorter（v2.1.2、2026年12月8日リリース）は、Windows・macOS・Linux向けの無料のAGPL-3.0デスクトップアプリで、散らかったファイルにフォルダーと新しい名前を提案します。標準ではローカルの言語モデルを使い、希望すれば自分のOpenAIまたはGeminiアカウントも使えます。** レビュー画面で確定するまで何も変更されず、READMEにはドライラン（試し実行）と元に戻す機能が記載されています。PromptQuorumは実行していません。',
     quickAnswerTop: {
       ja: {
         question: 'AI File Sorterはファイルをアップロードせずオフラインで動きますか？',
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'READMEとFAQによれば、内蔵または自作のローカルモデルを選んだ場合は動きます。ファイル、ファイル名、画像、メタデータはPC内にとどまり、テレメトリーも送信されません。ChatGPT、Gemini、カスタムエンドポイントを選ぶとインターネットと自分のAPIアカウントが必要です。PromptQuorumはネットワーク通信を調べていません。',
         bullets: [
           '無料でAGPL-3.0。Windows 10以降、macOS、Linux用のインストーラーを[filesorter.app](https://filesorter.app/download/)で提供。',
-          'ローカルモデルはGemma 3 4B IT、Gemma 1.1 7B、Mistral 7B、または自分のGGUFファイル。',
+          'ローカルモデルは標準のQwen3.5 4BとGemmaモデル、または自分のGGUFファイル。',
           'Confirm & Sortをクリックするまで何も移動せず、ドライランとEdit > Undo last runがあります。',
           'PDF、Office、テキストを読み、視覚モデルで画像も解析。音声と動画は埋め込みタグから改名します。',
           'ローカルモデル向けのRAMの目安は記載なし。FAQでは、約6 GBのビデオメモリで画像スキャンが速くなるとされています。',
@@ -1335,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：最新リリースv1.9.2は2026年8月14日に公開され、GitHubリポジトリには2026年10月19日にプッシュがあったため、放置プロジェクトの警告は該当しません。',
+          'メンテナンス：最新リリースv2.1.2は2026年12月8日に公開され、GitHubリポジトリには2026年12月25日にプッシュがあったため、放置プロジェクトの警告は該当しません。',
           '提供元：公式サイトにはHF Studioと記載されており、ソースコードはGitHubのユーザーhyperfieldにあります。',
           '費用：本体は無料です。Windowsの右クリック拡張はMicrosoft Storeの有料アドオンで、寄付は任意です。',
           '対象範囲：ファイルの整理と改名が目的でチャットアプリではありません。重複ファイルの検出とスキャンPDFのOCRは、プロジェクト側で「提供済み」ではなく「予定」とされています。',
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'プライバシーポリシー', '入手方法': '公式サイトにページはなく、Microsoft Storeの掲載ページから[1文だけの声明](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt)にリンクされている' },
           { '項目': 'ソースコード', '入手方法': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: '確認したバージョンはv1.9.2で、GitHubのリリースによると2026年8月14日の公開です。Microsoft Storeの掲載ページにも同じ更新日が表示されています。GitHubのリリースにはダウンロード用ファイルがなく、インストーラーは公式サイト、ストア、SourceForgeから入手します。ターミナルは不要ですが、ソースからビルドするにはC++のツールチェーンとQt 6が必要です。',
+        note: '最新版はv2.1.2で、GitHubのリリースによると2026年12月8日の公開です。自分のAI環境に接続する小型のLight版も追加されました。GitHubのリリースにはダウンロード用ファイルがなく、インストーラーは公式サイト、ストア、SourceForgeから入手します。ターミナルは不要ですが、ソースからビルドするにはC++のツールチェーンとQt 6が必要です。',
       },
       requirements: {
         id: 'requirements',
@@ -1441,9 +1441,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**言語モデルがファイル名、フォルダーの文脈、対応する場合はファイルの内容を読み取り、カテゴリーと新しい名前を提案します。モデルはローカルでもリモートでも構いません。**',
         ],
         items: [
-          '**ローカルのテキストモデル。** Gemma 3 4B IT、Gemma 1.1 7B、Mistral 7Bが内蔵の選択肢で、自分のGGUFファイルも登録できます。これらは組み込みのllama.cppランタイム上で動作します。',
+          '**ローカルのテキストモデル。** バージョン2.0.0以降はQwen3.5 4Bが標準で、Gemmaモデルも引き続き使えます。Mistralの新規ダウンロードは提供されませんが、既存のMistral 7B環境はそのまま動きます。自分のGGUFファイルも登録でき、組み込みのllama.cppランタイム上で動作します。',
           '**文書。** PDF、Word、Excel、PowerPoint、OpenDocument、プレーンテキストを読み取って選択中のモデルに渡します。古い.doc、.xls、.pptは非対応です。',
-          '**画像。** 内蔵の視覚バックエンドは2つで、標準のGemma 3 4B ITとLLaVA 1.6 Mistral 7Bです。どちらもモデルファイルと対応するmmprojファイルが必要で、カスタムの視覚モデルも同じ仕組みで使えます。',
+          '**画像。** バージョン2.0.0以降、画像解析の標準はQwen3.5 4Bです。視覚モデルにはモデルファイルと対応するmmprojファイルが必要で、カスタムの視覚モデルも同じ仕組みで使えます。',
           '**音声と動画。** 使うのは埋め込みメタデータだけで、FAQによれば動画全体が視覚モデルに送られることはありません。',
           '**リモートの選択肢。** 自分のOpenAIキーでのChatGPT、自分のキーでのGemini、またはLM Studio、Ollama、ゲートウェイなどのOpenAI互換カスタムエンドポイントを使えます。READMEによれば、キーはアプリのローカルなconfig.iniに保存されます。',
           '**学習。** 承認した判断は、以後の実行でヒントとして再利用されます。READMEによれば、モデルの学習や変更は行いません。',
@@ -1490,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '競合と代替ツール',
         content: [
-          'ディレクトリには、レビュー済みのローカルのファイル・画像ツールがほかに2つありますが、どちらも同じ方法でファイルを改名・移動するわけではありません。',
+          'ディレクトリには、レビュー済みのローカルのファイル・画像ツールがほかに3つありますが、どちらも同じ方法でファイルを改名・移動するわけではありません。',
         ],
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
@@ -1585,10 +1585,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'organizar a pasta de downloads com ia',
       'ai file sorter privacidade desfazer',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**O AI File Sorter (v1.9.2, lançada em 14 de agosto de 2026) é um aplicativo de desktop gratuito, com licença AGPL-3.0, para Windows, macOS e Linux que sugere pastas e novos nomes para arquivos bagunçados, por padrão com um modelo de linguagem local ou, se você escolher, com a sua própria conta da OpenAI ou do Gemini.** Ele não altera nada até você confirmar em uma janela de revisão, e o README documenta uma simulação e a função de desfazer. A PromptQuorum não o executou.',
+      '**O AI File Sorter (v2.1.2, lançada em 8 de dezembro de 2026) é um aplicativo de desktop gratuito, com licença AGPL-3.0, para Windows, macOS e Linux que sugere pastas e novos nomes para arquivos bagunçados, por padrão com um modelo de linguagem local ou, se você escolher, com a sua própria conta da OpenAI ou do Gemini.** Ele não altera nada até você confirmar em uma janela de revisão, e o README documenta uma simulação e a função de desfazer. A PromptQuorum não o executou.',
     quickAnswerTop: {
       pt: {
         question: 'O AI File Sorter funciona offline, sem enviar arquivos?',
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Segundo o README e as perguntas frequentes, sim, quando você escolhe um modelo local integrado ou próprio: arquivos, nomes, imagens e metadados ficam no seu computador e nenhuma telemetria é enviada. ChatGPT, Gemini ou um endpoint personalizado exigem internet e a sua própria conta de API. A PromptQuorum não inspecionou o tráfego de rede.',
         bullets: [
           'Gratuito, AGPL-3.0; instaladores para Windows 10 ou superior, macOS e Linux em [filesorter.app](https://filesorter.app/download/).',
-          'Modelos locais: Gemma 3 4B IT, Gemma 1.1 7B e Mistral 7B, ou o seu próprio arquivo GGUF.',
+          'Modelos locais: Qwen3.5 4B por padrão e modelos Gemma, ou o seu próprio arquivo GGUF.',
           'Nada é movido até você clicar em Confirm & Sort; existem uma simulação e Edit > Undo last run.',
           'Lê PDF, arquivos do Office e de texto, e imagens com um modelo visual; áudio e vídeo são renomeados pelas tags incorporadas.',
           'Não há valor de RAM documentado para os modelos locais; as perguntas frequentes dizem que cerca de 6 GB de memória de vídeo aceleram a análise de imagens.',
@@ -1637,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a versão mais recente, v1.9.2, saiu em 14 de agosto de 2026 e o repositório do GitHub recebeu um push em 19 de outubro de 2026, portanto não se aplica nenhum aviso de projeto abandonado.',
+          'Manutenção: a versão mais recente, v2.1.2, saiu em 8 de dezembro de 2026 e o repositório do GitHub recebeu um push em 25 de dezembro de 2026, portanto não se aplica nenhum aviso de projeto abandonado.',
           'Responsável: o site cita a HF Studio; o código-fonte está no GitHub, no usuário hyperfield.',
           'Custo: o aplicativo principal é gratuito; uma extensão do Windows para o menu de contexto é um complemento pago da Microsoft Store, e as doações são opcionais.',
           'Escopo: ele organiza e renomeia arquivos; não é um aplicativo de chat, e o projeto lista a detecção de duplicatas e o OCR de PDFs digitalizados como planejados, não disponíveis.',
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Política de privacidade', 'Onde obter': 'Não há página no site; uma [declaração de uma frase](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) está vinculada na página da Microsoft Store' },
           { 'Opção': 'Código-fonte', 'Onde obter': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'Versão analisada: v1.9.2, publicada em 14 de agosto de 2026 segundo a versão do GitHub; a página da Microsoft Store mostra a mesma data de atualização. A versão do GitHub não lista arquivos para baixar, então os instaladores vêm do site, da Store e do SourceForge. Não é preciso terminal; compilar a partir do código-fonte exige uma cadeia de ferramentas C++ e o Qt 6.',
+        note: 'Versão mais recente: v2.1.2, publicada em 8 de dezembro de 2026 segundo a versão do GitHub, que também acrescenta uma edição Light menor, que se conecta à sua própria configuração de IA. A versão do GitHub não lista arquivos para baixar, então os instaladores vêm do site, da Store e do SourceForge. Não é preciso terminal; compilar a partir do código-fonte exige uma cadeia de ferramentas C++ e o Qt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -1743,9 +1743,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Um modelo de linguagem lê os nomes dos arquivos, o contexto das pastas e, onde há suporte, o conteúdo dos arquivos, e propõe a categoria e o novo nome; o modelo pode ser local ou remoto.**',
         ],
         items: [
-          '**Modelos de texto locais.** Gemma 3 4B IT, Gemma 1.1 7B e Mistral 7B são opções integradas, e você pode registrar o seu próprio arquivo GGUF; eles rodam em um runtime llama.cpp incorporado.',
+          '**Modelos de texto locais.** Desde a versão 2.0.0, o Qwen3.5 4B é o padrão e os modelos Gemma continuam disponíveis; novos downloads do Mistral não são mais oferecidos, mas instalações existentes do Mistral 7B continuam funcionando. Você também pode registrar o seu próprio arquivo GGUF; os modelos rodam em um runtime llama.cpp incorporado.',
           '**Documentos.** Os formatos PDF, Word, Excel, PowerPoint, OpenDocument e texto simples são lidos e repassados ao modelo selecionado; os arquivos antigos .doc, .xls e .ppt não têm suporte.',
-          '**Imagens.** Dois backends visuais integrados, Gemma 3 4B IT como padrão e LLaVA 1.6 Mistral 7B, cada um exigindo um arquivo de modelo e um arquivo mmproj correspondente; modelos visuais personalizados funcionam da mesma forma.',
+          '**Imagens.** Desde a versão 2.0.0, o Qwen3.5 4B é o padrão para a análise de imagens; um modelo visual exige um arquivo de modelo e um mmproj correspondente, e modelos visuais personalizados funcionam da mesma forma.',
           '**Áudio e vídeo.** Só os metadados incorporados são usados; as perguntas frequentes dizem que vídeos inteiros não são enviados a um modelo de visão.',
           '**Opções remotas.** ChatGPT com a sua própria chave da OpenAI, Gemini com a sua própria chave, ou um endpoint personalizado compatível com a OpenAI, como LM Studio, Ollama ou um gateway; segundo o README, as chaves ficam no config.ini local do aplicativo.',
           '**Aprendizado.** As decisões aprovadas são reaproveitadas como dicas em execuções futuras; segundo o README, isso não treina nem altera o modelo.',
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Concorrentes e alternativas',
         content: [
-          'O diretório tem outras duas ferramentas locais de arquivos e imagens com análise, e nenhuma delas renomeia e move arquivos do mesmo jeito.',
+          'O diretório tem outras três ferramentas locais de arquivos e imagens com análise, e nenhuma delas renomeia e move arquivos do mesmo jeito.',
         ],
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
@@ -1887,10 +1887,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ترتيب مجلد التنزيلات بالذكاء الاصطناعي',
       'ai file sorter الخصوصية والتراجع',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter (الإصدار v1.9.2، صدر في 14 أغسطس 2026) تطبيق سطح مكتب مجاني بترخيص AGPL-3.0 لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء جديدة للملفات غير المنظمة، افتراضيًا بنموذج لغوي محلي أو، إن اخترت ذلك، بحسابك الخاص في OpenAI أو Gemini.** لا يغيّر شيئًا قبل أن تؤكد في نافذة المراجعة، ويوثّق ملف README تشغيلًا تجريبيًا وخاصية للتراجع. لم تشغّله PromptQuorum.',
+      '**AI File Sorter (الإصدار v2.1.2، صدر في 8 ديسمبر 2026) تطبيق سطح مكتب مجاني بترخيص AGPL-3.0 لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء جديدة للملفات غير المنظمة، افتراضيًا بنموذج لغوي محلي أو، إن اخترت ذلك، بحسابك الخاص في OpenAI أو Gemini.** لا يغيّر شيئًا قبل أن تؤكد في نافذة المراجعة، ويوثّق ملف README تشغيلًا تجريبيًا وخاصية للتراجع. لم تشغّله PromptQuorum.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل AI File Sorter دون اتصال ودون رفع الملفات؟',
@@ -1898,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'وفق ملف README والأسئلة الشائعة، نعم عند اختيار نموذج محلي مدمج أو مخصص: تبقى الملفات وأسماؤها والصور والبيانات الوصفية على حاسوبك ولا تُرسل أي بيانات قياس. أما ChatGPT أو Gemini أو نقطة وصول مخصصة فتتطلب الإنترنت وحساب API خاصًا بك. لم تفحص PromptQuorum حركة الشبكة.',
         bullets: [
           'مجاني بترخيص AGPL-3.0؛ مثبّتات لنظام Windows 10 أو أحدث وmacOS وLinux على [filesorter.app](https://filesorter.app/download/).',
-          'نماذج محلية: Gemma 3 4B IT وGemma 1.1 7B وMistral 7B، أو ملف GGUF الخاص بك.',
+          'نماذج محلية: Qwen3.5 4B افتراضيًا ونماذج Gemma، أو ملف GGUF الخاص بك.',
           'لا يُنقل شيء حتى تنقر على Confirm & Sort؛ ويوجد تشغيل تجريبي وEdit > Undo last run.',
           'يقرأ ملفات PDF وOffice والنصوص، والصور عبر نموذج بصري؛ ويُعاد تسمية الصوت والفيديو من الوسوم المضمّنة.',
           'لا توجد قيمة موثّقة للذاكرة RAM للنماذج المحلية؛ وتقول الأسئلة الشائعة إن نحو 6 GB من ذاكرة الفيديو تسرّع فحص الصور.',
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدر أحدث إصدار، v1.9.2، في 14 أغسطس 2026، وتلقّى مستودع GitHub عملية دفع في 19 أكتوبر 2026، لذلك لا ينطبق تحذير المشروع المهجور.',
+          'الصيانة: صدر أحدث إصدار، v2.1.2، في 8 ديسمبر 2026، وتلقّى مستودع GitHub عملية دفع في 25 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المهجور.',
           'الجهة المطوّرة: يذكر الموقع HF Studio؛ والمصدر البرمجي على GitHub لدى المستخدم hyperfield.',
           'التكلفة: التطبيق الأساسي مجاني؛ أما إضافة قائمة النقر بزر الفأرة الأيمن في Windows فهي إضافة مدفوعة في Microsoft Store، والتبرعات اختيارية.',
           'النطاق: يفرز الملفات ويعيد تسميتها؛ وهو ليس تطبيق محادثة، ويصنّف المشروع اكتشاف التكرارات وOCR لملفات PDF الممسوحة ضوئيًا على أنهما مخطَّطان وليسا متاحين.',
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': 'لا توجد صفحة على الموقع؛ و[بيان من جملة واحدة](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt) مرتبط من صفحة Microsoft Store' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: 'الإصدار المراجَع: v1.9.2، صدر في 14 أغسطس 2026 وفق إصدار GitHub؛ وتعرض صفحة Microsoft Store تاريخ التحديث نفسه. لا يتضمن إصدار GitHub ملفات للتنزيل، لذا تأتي المثبّتات من الموقع ومن المتجر ومن SourceForge. لا حاجة إلى طرفية؛ أما البناء من الشيفرة المصدرية فيتطلب أدوات C++ وQt 6.',
+        note: 'أحدث إصدار: v2.1.2، صدر في 8 ديسمبر 2026 وفق إصدار GitHub، ويضيف أيضًا نسخة Light أصغر تتصل بإعداد الذكاء الاصطناعي الخاص بك. لا يتضمن إصدار GitHub ملفات للتنزيل، لذا تأتي المثبّتات من الموقع ومن المتجر ومن SourceForge. لا حاجة إلى طرفية؛ أما البناء من الشيفرة المصدرية فيتطلب أدوات C++ وQt 6.',
       },
       requirements: {
         id: 'requirements',
@@ -2045,9 +2045,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**يقرأ نموذج لغوي أسماء الملفات وسياق المجلدات، وحيث يُدعم يقرأ محتوى الملفات، ثم يقترح الفئة والاسم الجديد؛ ويمكن أن يكون النموذج محليًا أو بعيدًا.**',
         ],
         items: [
-          '**نماذج النص المحلية.** Gemma 3 4B IT وGemma 1.1 7B وMistral 7B خيارات مدمجة، ويمكنك تسجيل ملف GGUF الخاص بك؛ وتعمل على بيئة تشغيل llama.cpp مضمّنة.',
+          '**نماذج النص المحلية.** منذ الإصدار 2.0.0 أصبح Qwen3.5 4B هو الافتراضي ولا تزال نماذج Gemma متاحة؛ ولم تعد تُقدَّم تنزيلات Mistral جديدة، لكن إعدادات Mistral 7B الحالية تستمر في العمل. ويمكنك تسجيل ملف GGUF الخاص بك؛ وتعمل النماذج على بيئة تشغيل llama.cpp مضمّنة.',
           '**المستندات.** تُقرأ صيغ PDF وWord وExcel وPowerPoint وOpenDocument والنص العادي وتُمرَّر إلى النموذج المحدد؛ أما ملفات .doc و.xls و.ppt القديمة فغير مدعومة.',
-          '**الصور.** واجهتان بصريتان مدمجتان، هما Gemma 3 4B IT افتراضيًا وLLaVA 1.6 Mistral 7B، وتحتاج كل منهما إلى ملف نموذج وملف mmproj مطابق؛ وتعمل النماذج البصرية المخصصة بالطريقة نفسها.',
+          '**الصور.** منذ الإصدار 2.0.0 أصبح Qwen3.5 4B الافتراضي لتحليل الصور؛ ويحتاج النموذج البصري إلى ملف نموذج وملف mmproj مطابق، وتعمل النماذج البصرية المخصصة بالطريقة نفسها.',
           '**الصوت والفيديو.** تُستخدم البيانات الوصفية المضمّنة فقط؛ وتقول الأسئلة الشائعة إن مقاطع الفيديو الكاملة لا تُرسل إلى نموذج رؤية.',
           '**الخيارات البعيدة.** ChatGPT بمفتاح OpenAI الخاص بك، أو Gemini بمفتاحك الخاص، أو نقطة وصول مخصصة متوافقة مع OpenAI مثل LM Studio أو Ollama أو بوابة؛ ويقول README إن المفاتيح تُخزَّن في ملف config.ini المحلي للتطبيق.',
           '**التعلّم.** تُعاد الاستفادة من القرارات المعتمدة كتلميحات في التشغيلات اللاحقة؛ ويقول README إن ذلك لا يدرّب النموذج ولا يغيّره.',
@@ -2094,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'المنافسون والبدائل',
         content: [
-          'يضم الدليل أداتين محليتين أخريين للملفات والصور لهما مراجعة، ولا تعيد أي منهما تسمية الملفات ونقلها بالطريقة نفسها.',
+          'يضم الدليل ثلاث أدوات محلية أخرى للملفات والصور لها مراجعة، ولا تعيد أي منها تسمية الملفات ونقلها بالطريقة نفسها.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
@@ -2189,10 +2189,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '用 ai 整理下载文件夹',
       'ai file sorter 隐私 撤销',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter（v1.9.2，2026 年 8 月 14 日发布）是一款适用于 Windows、macOS 和 Linux 的免费 AGPL-3.0 桌面应用，可为杂乱的文件建议文件夹和新名称，默认使用本地语言模型，也可按你的选择使用你自己的 OpenAI 或 Gemini 账号。** 在你于审核窗口中确认之前，它不会更改任何内容，README 记载了试运行和撤销功能。PromptQuorum 未运行过该应用。',
+      '**AI File Sorter（v2.1.2，2026 年 12 月 8 日发布）是一款适用于 Windows、macOS 和 Linux 的免费 AGPL-3.0 桌面应用，可为杂乱的文件建议文件夹和新名称，默认使用本地语言模型，也可按你的选择使用你自己的 OpenAI 或 Gemini 账号。** 在你于审核窗口中确认之前，它不会更改任何内容，README 记载了试运行和撤销功能。PromptQuorum 未运行过该应用。',
     quickAnswerTop: {
       zh: {
         question: 'AI File Sorter 能离线运行且不上传文件吗？',
@@ -2200,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '根据 README 和 FAQ，选择内置或自定义本地模型时可以：文件、文件名、图片和元数据都留在你的电脑上，也不会发送遥测数据。选择 ChatGPT、Gemini 或自定义端点则需要联网和你自己的 API 账号。PromptQuorum 未检查网络流量。',
         bullets: [
           '免费，AGPL-3.0；Windows 10 及更高版本、macOS 和 Linux 的安装包见 [filesorter.app](https://filesorter.app/download/)。',
-          '本地模型：Gemma 3 4B IT、Gemma 1.1 7B 和 Mistral 7B，或你自己的 GGUF 文件。',
+          '本地模型：默认 Qwen3.5 4B 及 Gemma 模型，或你自己的 GGUF 文件。',
           '点击 Confirm & Sort 之前不会移动任何文件；提供试运行和 Edit > Undo last run。',
           '可读取 PDF、Office 和文本文件，配合视觉模型还能分析图片；音频和视频根据内嵌标签重命名。',
           '本地模型没有文档化的内存（RAM）要求；FAQ 称约 6 GB 显存可加快图片扫描。',
@@ -2241,7 +2241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：最新版本 v1.9.2 于 2026 年 8 月 14 日发布，GitHub 仓库在 2026 年 10 月 19 日有推送，因此不适用“项目已停更”警告。',
+          '维护情况：最新版本 v2.1.2 于 2026 年 12 月 8 日发布，GitHub 仓库在 2026 年 12 月 25 日有推送，因此不适用“项目已停更”警告。',
           '开发方：官网署名 HF Studio；源代码位于 GitHub 用户 hyperfield 名下。',
           '费用：核心应用免费；Windows 右键菜单扩展是 Microsoft Store 中的付费附加组件，捐赠为自愿。',
           '范围：用于整理和重命名文件，不是聊天应用；项目将重复文件检测和扫描版 PDF 的 OCR 列为“计划中”，而非已提供。',
@@ -2278,7 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '选项': '隐私政策', '获取方式': '官网没有专门页面；Microsoft Store 页面链接了一份[仅一句话的声明](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt)' },
           { '选项': '源代码', '获取方式': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: '评测版本：v1.9.2，据 GitHub 发布页于 2026 年 8 月 14 日发布；Microsoft Store 页面显示相同的更新日期。GitHub 发布页没有可下载文件，安装包来自官网、应用商店和 SourceForge。无需终端；从源代码构建则需要 C++ 工具链和 Qt 6。',
+        note: '最新版本为 v2.1.2，据 GitHub 发布页于 2026 年 12 月 8 日发布，并新增体积更小的 Light 版，可连接你自己的 AI 环境。GitHub 发布页没有可下载文件，安装包来自官网、应用商店和 SourceForge。无需终端；从源代码构建则需要 C++ 工具链和 Qt 6。',
       },
       requirements: {
         id: 'requirements',
@@ -2347,9 +2347,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**语言模型读取文件名、文件夹上下文，以及（在支持时）文件内容，然后建议类别和新名称；模型可以在本地运行，也可以在远程运行。**',
         ],
         items: [
-          '**本地文本模型。** Gemma 3 4B IT、Gemma 1.1 7B 和 Mistral 7B 是内置选项，你也可以注册自己的 GGUF 文件；它们运行在内嵌的 llama.cpp 运行时上。',
+          '**本地文本模型。** 自 2.0.0 版起默认使用 Qwen3.5 4B，Gemma 模型仍可用；不再提供新的 Mistral 下载，但已有的 Mistral 7B 环境仍可使用。你也可以注册自己的 GGUF 文件；模型运行在内嵌的 llama.cpp 运行时上。',
           '**文档。** 读取 PDF、Word、Excel、PowerPoint、OpenDocument 和纯文本格式并交给所选模型；旧版 .doc、.xls 和 .ppt 文件不受支持。',
-          '**图片。** 内置两个视觉后端：默认的 Gemma 3 4B IT 和 LLaVA 1.6 Mistral 7B，各自需要一个模型文件和对应的 mmproj 文件；自定义视觉模型的用法相同。',
+          '**图片。** 自 2.0.0 版起，图像分析默认使用 Qwen3.5 4B；视觉模型需要模型文件和对应的 mmproj 文件，自定义视觉模型用法相同。',
           '**音频和视频。** 只使用内嵌元数据；据 FAQ，整段视频不会发送给视觉模型。',
           '**远程选项。** 使用你自己 OpenAI 密钥的 ChatGPT、使用你自己密钥的 Gemini，或 LM Studio、Ollama、网关等兼容 OpenAI 的自定义端点；据 README，密钥保存在应用本地的 config.ini 中。',
           '**学习。** 已批准的决定会在之后的运行中作为提示被复用；据 README，这不会训练或改变模型。',
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '竞品与替代方案',
         content: [
-          '目录中还有两款已有评测的本地文件和图片工具，但它们都不以同样的方式重命名和移动文件。',
+          '目录中还有三款已有评测的本地文件和图片工具，但它们都不以同样的方式重命名和移动文件。',
         ],
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
@@ -2491,10 +2491,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '다운로드 폴더 ai 정리',
       'ai file sorter 개인정보 실행 취소',
     ],
-    current_models_mentioned: ['Gemma 3 4B IT', 'Gemma 1.1 7B', 'Mistral 7B', 'LLaVA 1.6 Mistral 7B'],
+    current_models_mentioned: ['Qwen3.5 4B', 'Gemma'],
     current_hardware_mentioned: ['NVIDIA CUDA', 'Vulkan', 'Apple Metal'],
     leadAnswerBlock:
-      '**AI File Sorter(v1.9.2, 2026년 8월 14일 출시)는 Windows, macOS, Linux용 무료 AGPL-3.0 데스크톱 앱으로, 흩어진 파일에 폴더와 새 이름을 제안하며 기본적으로 로컬 언어 모델을 사용하고 원하면 본인의 OpenAI 또는 Gemini 계정도 사용할 수 있습니다.** 검토 창에서 확인하기 전에는 아무것도 바꾸지 않으며, README에는 시험 실행과 실행 취소 기능이 기재되어 있습니다. PromptQuorum은 실행해 보지 않았습니다.',
+      '**AI File Sorter(v2.1.2, 2026년 12월 8일 출시)는 Windows, macOS, Linux용 무료 AGPL-3.0 데스크톱 앱으로, 흩어진 파일에 폴더와 새 이름을 제안하며 기본적으로 로컬 언어 모델을 사용하고 원하면 본인의 OpenAI 또는 Gemini 계정도 사용할 수 있습니다.** 검토 창에서 확인하기 전에는 아무것도 바꾸지 않으며, README에는 시험 실행과 실행 취소 기능이 기재되어 있습니다. PromptQuorum은 실행해 보지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'AI File Sorter는 파일을 올리지 않고 오프라인으로 동작하나요?',
@@ -2502,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README와 FAQ에 따르면 내장 또는 사용자 지정 로컬 모델을 선택했을 때는 그렇습니다. 파일, 파일 이름, 이미지, 메타데이터가 컴퓨터에 남고 텔레메트리도 전송되지 않습니다. ChatGPT, Gemini, 사용자 지정 엔드포인트를 선택하면 인터넷과 본인의 API 계정이 필요합니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다.',
         bullets: [
           '무료이며 AGPL-3.0입니다. Windows 10 이상, macOS, Linux용 설치 파일은 [filesorter.app](https://filesorter.app/download/)에 있습니다.',
-          '로컬 모델은 Gemma 3 4B IT, Gemma 1.1 7B, Mistral 7B이며 본인의 GGUF 파일도 쓸 수 있습니다.',
+          '로컬 모델은 기본값 Qwen3.5 4B와 Gemma 모델이며, 본인의 GGUF 파일도 쓸 수 있습니다.',
           'Confirm & Sort를 누르기 전에는 아무것도 이동하지 않으며, 시험 실행과 Edit > Undo last run이 있습니다.',
           'PDF, Office, 텍스트 파일과 시각 모델을 쓴 이미지를 읽고, 오디오와 비디오는 내장 태그로 이름을 바꿉니다.',
           '로컬 모델의 RAM 요구량은 문서화되어 있지 않으며, FAQ는 약 6 GB의 비디오 메모리가 이미지 스캔을 빠르게 한다고 설명합니다.',
@@ -2543,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 최신 릴리스 v1.9.2는 2026년 8월 14일에 나왔고 GitHub 저장소에는 2026년 10월 19일에 푸시가 있었으므로, 방치된 프로젝트 경고는 해당하지 않습니다.',
+          '유지 관리: 최신 릴리스 v2.1.2는 2026년 12월 8일에 나왔고 GitHub 저장소에는 2026년 12월 25일에 푸시가 있었으므로, 방치된 프로젝트 경고는 해당하지 않습니다.',
           '개발사: 웹사이트에는 HF Studio가 표기되어 있으며, 소스 코드는 GitHub의 hyperfield 사용자 아래에 있습니다.',
           '비용: 핵심 앱은 무료입니다. Windows 우클릭 확장은 Microsoft Store의 유료 부가 기능이며 기부는 선택 사항입니다.',
           '범위: 파일을 정리하고 이름을 바꾸는 도구이며 채팅 앱이 아닙니다. 프로젝트는 중복 파일 감지와 스캔 PDF의 OCR을 제공 중이 아닌 계획 중으로 분류합니다.',
@@ -2580,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '옵션': '개인정보 처리방침', '입수 방법': '웹사이트에는 페이지가 없고, Microsoft Store 등록 정보에서 [한 문장짜리 설명](https://cdn.storeedgefd.dsx.mp.microsoft.com/eus2/privacy-policy-storage/92877400/00013788018020998399/1152921505700233027/privacy_policy_c70aeb11-d00c-4729-8362-6322790ef497.txt)으로 연결됨' },
           { '옵션': '소스 코드', '입수 방법': '[github.com/hyperfield/ai-file-sorter](https://github.com/hyperfield/ai-file-sorter)' },
         ],
-        note: '확인한 버전은 v1.9.2이며 GitHub 릴리스에 따르면 2026년 8월 14일에 공개되었고, Microsoft Store 등록 정보에도 같은 업데이트 날짜가 표시됩니다. GitHub 릴리스에는 내려받을 파일이 없어 설치 파일은 웹사이트, 스토어, SourceForge에서 받습니다. 터미널은 필요 없으며, 소스에서 빌드하려면 C++ 툴체인과 Qt 6가 필요합니다.',
+        note: '최신 버전은 v2.1.2이며 GitHub 릴리스에 따르면 2026년 12월 8일에 공개되었고, 본인의 AI 환경에 연결하는 더 작은 Light 에디션도 추가되었습니다. GitHub 릴리스에는 내려받을 파일이 없어 설치 파일은 웹사이트, 스토어, SourceForge에서 받습니다. 터미널은 필요 없으며, 소스에서 빌드하려면 C++ 툴체인과 Qt 6가 필요합니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2649,9 +2649,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**언어 모델이 파일 이름, 폴더 맥락, 지원되는 경우 파일 내용을 읽고 카테고리와 새 이름을 제안하며, 모델은 로컬 또는 원격일 수 있습니다.**',
         ],
         items: [
-          '**로컬 텍스트 모델.** Gemma 3 4B IT, Gemma 1.1 7B, Mistral 7B가 내장 선택지이며 본인의 GGUF 파일도 등록할 수 있습니다. 내장된 llama.cpp 런타임에서 실행됩니다.',
+          '**로컬 텍스트 모델.** 2.0.0 버전부터 Qwen3.5 4B가 기본이며 Gemma 모델도 계속 쓸 수 있습니다. Mistral 신규 다운로드는 더 이상 제공되지 않지만 기존 Mistral 7B 환경은 계속 동작합니다. 본인의 GGUF 파일도 등록할 수 있으며 내장된 llama.cpp 런타임에서 실행됩니다.',
           '**문서.** PDF, Word, Excel, PowerPoint, OpenDocument, 일반 텍스트 형식을 읽어 선택한 모델에 전달하며, 오래된 .doc, .xls, .ppt 파일은 지원하지 않습니다.',
-          '**이미지.** 내장 시각 백엔드는 기본인 Gemma 3 4B IT와 LLaVA 1.6 Mistral 7B 두 가지이며, 각각 모델 파일과 짝이 되는 mmproj 파일이 필요합니다. 사용자 지정 시각 모델도 같은 방식으로 동작합니다.',
+          '**이미지.** 2.0.0 버전부터 이미지 분석의 기본 모델은 Qwen3.5 4B입니다. 시각 모델에는 모델 파일과 짝이 되는 mmproj 파일이 필요하며, 사용자 지정 시각 모델도 같은 방식으로 동작합니다.',
           '**오디오와 비디오.** 내장 메타데이터만 사용하며, FAQ에 따르면 비디오 전체를 비전 모델로 보내지 않습니다.',
           '**원격 선택지.** 본인의 OpenAI 키로 쓰는 ChatGPT, 본인의 키로 쓰는 Gemini, 또는 LM Studio, Ollama, 게이트웨이 같은 OpenAI 호환 사용자 지정 엔드포인트가 있습니다. README에 따르면 키는 앱의 로컬 config.ini에 저장됩니다.',
           '**학습.** 승인한 결정은 이후 실행에서 힌트로 재사용되며, README에 따르면 모델을 학습시키거나 바꾸지 않습니다.',
@@ -2698,7 +2698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '경쟁 제품과 대안',
         content: [
-          '디렉터리에는 리뷰가 있는 다른 로컬 파일·이미지 도구가 두 가지 더 있지만, 어느 쪽도 같은 방식으로 파일 이름을 바꾸고 이동하지는 않습니다.',
+          '디렉터리에는 리뷰가 있는 다른 로컬 파일·이미지 도구가 세 가지 더 있지만, 어느 것도 같은 방식으로 파일 이름을 바꾸고 이동하지는 않습니다.',
         ],
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [
