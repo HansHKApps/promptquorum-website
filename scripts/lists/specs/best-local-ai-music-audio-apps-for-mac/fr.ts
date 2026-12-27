@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de musique et d’audio en IA locale pour Mac : 8 choix pour chansons, stems et plug-ins',
+  title: 'Meilleures applications de musique et d’audio en IA locale pour Mac : 9 choix pour chansons, stems et plug-ins',
   seoTitle: 'Meilleures applications de musique en IA locale pour Mac',
-  metaDescription: 'Huit applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.',
-  twitterDescription: 'Quelle application d’IA locale choisir sur Mac pour créer de la musique, séparer des stems ou réparer l’audio ? Huit applications selon la puce, la version de macOS et le format de plug-in, avec prix et licence tirés des fiches.',
-  intro: 'Huit applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer l’audio avec une IA locale sur Mac : {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} et {app:openutau}. Cette liste concerne le Mac ; elle classe donc selon la puce, la version de macOS et selon qu’une application a sa propre fenêtre ou fonctionne comme plug-in dans votre logiciel de musique, et la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) donne le panorama complet. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications Mac marquées music-audio ou stem-separation-cleanup.',
+  metaDescription: 'Neuf applications de musique et d’audio en IA locale pour Mac : Remiqora, AudioSmith, Ultimate Vocal Remover. Puce, macOS, plug-in, prix, licence.',
+  twitterDescription: 'Quelle application d’IA locale choisir sur Mac pour créer de la musique, séparer des stems ou réparer l’audio ? Neuf applications selon la puce, la version de macOS et le format de plug-in, avec prix et licence tirés des fiches.',
+  intro: 'Neuf applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer l’audio avec une IA locale sur Mac : {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} et {app:openutau}. Cette liste concerne le Mac ; elle classe donc selon la puce, la version de macOS et selon qu’une application a sa propre fenêtre ou fonctionne comme plug-in dans votre logiciel de musique, et la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) donne le panorama complet. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications Mac marquées music-audio ou stem-separation-cleanup.',
   audience: 'Utilisateurs de Mac qui veulent créer de la musique, séparer des stems ou réparer des enregistrements avec des modèles qui tournent sur leur propre Mac',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de musique en IA locale pour Mac',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de musique et d’audio en IA locale sont choisies pour le Mac selon la puce, la version de macOS et la tâche, avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Neuf applications de musique et d’audio en IA locale sont choisies pour le Mac selon la puce, la version de macOS et la tâche, avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'Ces applications font leur travail sur votre propre Mac plutôt que sur un service web. La séparation de stems découpe une chanson terminée en parties comme la voix et la batterie, et un plug-in fonctionne à l’intérieur de votre logiciel de musique. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».',
     items: [
-      'Créer des chansons sur Apple silicon : {app:remiqora}, ou {app:audiosmith} comme studio réservé au Mac. Sur un Mac Intel : {app:mirli}.',
+      'Créer des chansons sur Apple silicon : {app:remiqora}, ou {app:audiosmith} comme studio réservé au Mac. Sur un Mac Intel : {app:mirli}. {app:waveprompt} ajoute des boucles et des phrases chantées sur Apple silicon.',
       'Séparer des stems : {app:ultimate-vocal-remover}, qui indique des versions Apple silicon et Intel.',
       'Plug-ins pour votre logiciel de musique : {app:neuralnote} (audio vers MIDI), {app:neural-amp-modeler} (amplis de guitare) et {app:izotope-rx} (réparation payante).',
       'Une voix chantée à partir de notes que vous écrivez : {app:openutau}.',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: 'Quelle application pour quel Mac et quelle tâche',
     text: '**Vérifiez d’abord la puce de votre Mac, puis choisissez selon la tâche.** Les éditeurs indiquent eux-mêmes leurs limites, chaque ligne ci-dessous nomme l’application à essayer en premier, et la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) couvre les téléphones et les autres ordinateurs.',
     items: [
-      '**Des chansons à partir d’un texte sur un Mac Apple silicon :** {app:remiqora}. **Un studio réservé au Mac qui fait aussi de la voix et sépare les voix de la musique :** {app:audiosmith}.',
+      '**Des chansons à partir d’un texte sur un Mac Apple silicon :** {app:remiqora}. **Un studio réservé au Mac qui fait aussi de la voix et sépare les voix de la musique :** {app:audiosmith}. **Des boucles et des phrases chantées en plus des chansons, sur Apple silicon :** {app:waveprompt}.',
       '**Un Mac Intel :** {app:mirli} pour la musique et {app:ultimate-vocal-remover} pour les stems, qui indiquent tous deux une version Intel ; {app:neuralnote} a aussi un installateur Intel, mais son README précise qu’il n’y utilise que le processeur.',
       '**Séparer une chanson en stems :** {app:ultimate-vocal-remover}. {app:remiqora} sépare des pistes en quatre stems dans son propre studio.',
       '**Des plug-ins dans votre logiciel de musique :** {app:neuralnote} transforme un enregistrement en MIDI, {app:neural-amp-modeler} modélise des amplis de guitare, et {app:izotope-rx} (payant) répare bruit et réverbération.',
@@ -77,6 +77,13 @@ export const copy: ListCopy = {
       skip: 'Passez votre chemin si vous ne voulez que de la musique ou si vous ne voulez pas lire les licences des modèles une par une : selon le README, certains modèles sont limités selon le chiffre d’affaires ou non commerciaux, et un modèle dont la licence ne peut pas être établie est traité comme non commercial. Le site précise aussi que l’application vérifie les mises à jour une fois par jour, ce que vous pouvez désactiver dans les réglages.',
     },
     {
+      slug: 'waveprompt',
+      role: 'Application gratuite de texte en musique pour Mac Apple silicon',
+      bestFor: 'Boucles, phrases chantées et chansons à partir d’un texte',
+      why: '**WavePrompt est une application gratuite qui crée des boucles, des phrases chantées et des chansons à partir d’un texte sur un Mac Apple silicon.** [Le site de l’éditeur](https://www.discodsp.com/waveprompt/) indique macOS 14 ou plus récent sur une puce M1 ou plus récente, 16 Go de mémoire et environ 10 Go d’espace disque libre, dit qu’elle fonctionne hors ligne après le premier téléchargement de modèle, et mentionne des fichiers WAV, AAC et MIDI.',
+      skip: 'Passez votre chemin si vous avez un Mac Intel ou moins de 16 Go de mémoire, car [le site de l’éditeur](https://www.discodsp.com/waveprompt/) dit que les Mac Intel ne sont pas pris en charge et demande 16 Go. Selon l’éditeur, les poids du modèle YuE2 par défaut sont sous CC BY-NC 4.0, les modèles facultatifs ont leurs propres licences et aucune licence n’est indiquée pour l’application elle-même ; lisez-les avant de vendre une chanson.',
+    },
+    {
       slug: 'neuralnote',
       role: 'Plug-in gratuit audio vers MIDI en AU et VST3',
       bestFor: 'Enregistrements vers MIDI dans votre logiciel de musique',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 8선',
-  seoTitle: 'Mac용 로컬 AI 음악·오디오 앱 추천: 8선 비교',
-  metaDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 8개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 칩, macOS 버전, 플러그인 형식별 8개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.',
-  intro: 'Mac에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다. {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx}, {app:openutau}입니다. 이 목록은 Mac 전용이므로 칩, macOS 버전, 그리고 앱이 독립 창으로 쓰이는지 음악 소프트웨어 안의 플러그인으로 쓰이는지에 따라 정리했습니다. 다른 기기는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Mac 앱 {N}개가 모두 실려 있습니다.',
+  title: 'Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 9선',
+  seoTitle: 'Mac용 로컬 AI 음악·오디오 앱 추천: 9선 비교',
+  metaDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 9개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 칩, macOS 버전, 플러그인 형식별 9개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.',
+  intro: 'Mac에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx}, {app:openutau}입니다. 이 목록은 Mac 전용이므로 칩, macOS 버전, 그리고 앱이 독립 창으로 쓰이는지 음악 소프트웨어 안의 플러그인으로 쓰이는지에 따라 정리했습니다. 다른 기기는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Mac 앱 {N}개가 모두 실려 있습니다.',
   audience: '자신의 Mac에서 실행되는 모델로 음악을 만들고 스템을 분리하거나 녹음을 복원하려는 Mac 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Mac용 로컬 AI 음악 앱',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 로컬 AI 음악·오디오 앱 8개를 칩, macOS 버전, 작업에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 로컬 AI 음악·오디오 앱 9개를 칩, macOS 버전, 작업에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '이 앱들은 웹 서비스가 아니라 사용자의 Mac에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬, 드럼 같은 부분으로 나누는 것이고, 플러그인은 음악 소프트웨어 안에서 실행됩니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
-      'Apple silicon에서 곡 생성: {app:remiqora}, 또는 Mac 전용 스튜디오인 {app:audiosmith}. Intel Mac에서는 {app:mirli}.',
+      'Apple silicon에서 곡 생성: {app:remiqora}, 또는 Mac 전용 스튜디오인 {app:audiosmith}. Intel Mac에서는 {app:mirli}. {app:waveprompt}는 Apple silicon에서 루프와 보컬 구절을 더합니다.',
       '스템 분리: {app:ultimate-vocal-remover}, Apple silicon과 Intel 버전을 제공합니다.',
       '음악 소프트웨어용 플러그인: {app:neuralnote}(오디오를 MIDI로), {app:neural-amp-modeler}(기타 앰프), {app:izotope-rx}(유료 복원).',
       '직접 쓴 음표로 노래하는 목소리: {app:openutau}.',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: 'Mac과 작업에 맞는 앱 고르기',
     text: '**먼저 Mac의 칩을 확인한 다음 작업에 따라 고르십시오.** 각 앱의 제한은 개발자가 직접 밝히고 있으며, 아래 각 줄은 먼저 써 볼 앱을 알려 줍니다. 휴대폰과 다른 컴퓨터는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오.',
     items: [
-      '**Apple silicon Mac에서 텍스트로 곡 만들기:** {app:remiqora}. **음성도 만들고 음악에서 목소리를 분리하는 Mac 전용 스튜디오:** {app:audiosmith}.',
+      '**Apple silicon Mac에서 텍스트로 곡 만들기:** {app:remiqora}. **음성도 만들고 음악에서 목소리를 분리하는 Mac 전용 스튜디오:** {app:audiosmith}. **Apple silicon에서 곡뿐 아니라 루프와 보컬 구절까지:** {app:waveprompt}.',
       '**Intel Mac:** 음악은 {app:mirli}, 스템은 {app:ultimate-vocal-remover}이며 둘 다 Intel 버전을 제공합니다. {app:neuralnote}도 Intel용 설치 파일이 있지만 README에 따르면 그곳에서는 프로세서만 사용합니다.',
       '**곡을 스템으로 나누기:** {app:ultimate-vocal-remover}. {app:remiqora}는 자체 스튜디오 안에서 트랙을 네 개의 스템으로 나눕니다.',
       '**음악 소프트웨어 안의 플러그인:** {app:neuralnote}는 녹음을 MIDI로 바꾸고, {app:neural-amp-modeler}는 기타 앰프를 모델링하며, {app:izotope-rx}(유료)는 노이즈와 잔향을 복원합니다.',
@@ -77,6 +77,13 @@ export const copy: ListCopy = {
       skip: '음악만 원하거나 모델 라이선스를 하나씩 읽고 싶지 않다면 건너뛰십시오. README에 따르면 일부 모델은 매출에 따른 제한이 있거나 비상업용이며, 라이선스를 확인할 수 없는 모델은 비상업용으로 취급됩니다. 사이트는 앱이 하루에 한 번 업데이트를 확인하며 설정에서 끌 수 있다고도 밝힙니다.',
     },
     {
+      slug: 'waveprompt',
+      role: 'Apple silicon Mac용 무료 텍스트 음악 생성 앱',
+      bestFor: '텍스트로 루프, 보컬 구절, 곡 만들기',
+      why: '**WavePrompt는 Apple silicon Mac에서 텍스트 프롬프트로 루프, 보컬 구절, 곡을 만드는 무료 앱입니다.** [개발자 사이트](https://www.discodsp.com/waveprompt/)는 M1 이상에서 macOS 14 이상, 16 GB 메모리, 약 10 GB의 여유 디스크 공간을 안내하고, 처음 모델을 내려받은 뒤에는 오프라인으로 동작한다고 밝히며, WAV, AAC, MIDI 파일을 안내합니다.',
+      skip: 'Intel Mac을 쓰거나 메모리가 16 GB 미만이라면 건너뛰십시오. [개발자 사이트](https://www.discodsp.com/waveprompt/)는 Intel Mac을 지원하지 않는다고 밝히고 16 GB를 요구합니다. 개발자에 따르면 기본 YuE2 모델의 가중치는 CC BY-NC 4.0이고 선택 모델에는 각자의 라이선스가 있으며 앱 자체의 라이선스는 밝혀져 있지 않으니, 곡을 판매하기 전에 확인하십시오.',
+    },
+    {
       slug: 'neuralnote',
       role: 'AU와 VST3로 쓰는 무료 오디오-MIDI 플러그인',
       bestFor: '음악 소프트웨어에서 녹음을 MIDI로',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

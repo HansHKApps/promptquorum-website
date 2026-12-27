@@ -156,6 +156,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "Music on an NVIDIA card"
     },
     {
+      "slug": "waveprompt",
+      "bestFor": "Loops, vocal phrases and songs from text"
+    },
+    {
       "slug": "yovoice",
       "bestFor": "Voice, speech and music in one app"
     },
@@ -188,6 +192,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mirli",
       "bestFor": "Musik auf einer NVIDIA-Karte"
+    },
+    {
+      "slug": "waveprompt",
+      "bestFor": "Loops, Gesangsphrasen und Songs aus Text"
     },
     {
       "slug": "yovoice",
@@ -224,6 +232,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "Musique sur une carte NVIDIA"
     },
     {
+      "slug": "waveprompt",
+      "bestFor": "Boucles, phrases chantées et chansons à partir d’un texte"
+    },
+    {
       "slug": "yovoice",
       "bestFor": "Voix, parole et musique dans une seule application"
     },
@@ -256,6 +268,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mirli",
       "bestFor": "NVIDIAカードで音楽"
+    },
+    {
+      "slug": "waveprompt",
+      "bestFor": "テキストからループ、歌唱フレーズ、曲"
     },
     {
       "slug": "yovoice",
@@ -292,6 +308,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "NVIDIA 显卡上做音乐"
     },
     {
+      "slug": "waveprompt",
+      "bestFor": "根据文字生成循环片段、人声乐句和歌曲"
+    },
+    {
       "slug": "yovoice",
       "bestFor": "一个应用里做声音、语音和音乐"
     },
@@ -324,6 +344,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mirli",
       "bestFor": "Música en una tarjeta NVIDIA"
+    },
+    {
+      "slug": "waveprompt",
+      "bestFor": "Bucles, frases cantadas y canciones a partir de un texto"
     },
     {
       "slug": "yovoice",
@@ -360,6 +384,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "Música em uma placa NVIDIA"
     },
     {
+      "slug": "waveprompt",
+      "bestFor": "Loops, frases cantadas e músicas a partir de um texto"
+    },
+    {
       "slug": "yovoice",
       "bestFor": "Voz, fala e música em um só app"
     },
@@ -392,6 +420,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mirli",
       "bestFor": "الموسيقى على بطاقة NVIDIA"
+    },
+    {
+      "slug": "waveprompt",
+      "bestFor": "مقاطع متكررة وعبارات غنائية وأغانٍ من نص"
     },
     {
       "slug": "yovoice",
@@ -428,6 +460,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "NVIDIA 카드에서 음악"
     },
     {
+      "slug": "waveprompt",
+      "bestFor": "텍스트로 루프, 보컬 구절, 곡 만들기"
+    },
+    {
       "slug": "yovoice",
       "bestFor": "한 앱에서 음성, 목소리, 음악"
     },
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Music and Audio Apps for Windows: 8 Picks by Graphics Card and Plug-In Format`,
-    seoTitle: `Best Local AI Music and Audio Apps for Windows: 8 Picks`,
-    intro: `Eight apps cover the main ways to make music, split stems or repair audio with local AI on a Windows PC: ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('yovoice', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('neural-amp-modeler', 'en')}, ${reviewLink('izotope-rx', 'en')} and ${reviewLink('openutau', 'en')}. This list is for Windows, so it sorts by graphics card, installer and plug-in format; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged music-audio or stem-separation-cleanup.`,
-    metaDescription: `Eight local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
-    twitterDescription: `Which local AI app should you pick for music, stems or audio repair on a Windows PC? Eight apps by graphics card and plug-in format, with price and licence from the app records.`,
+    title: `Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format`,
+    seoTitle: `Best Local AI Music and Audio Apps for Windows: 9 Picks`,
+    intro: `Nine apps cover the main ways to make music, split stems or repair audio with local AI on a Windows PC: ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('yovoice', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('neural-amp-modeler', 'en')}, ${reviewLink('izotope-rx', 'en')} and ${reviewLink('openutau', 'en')}. This list is for Windows, so it sorts by graphics card, installer and plug-in format; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged music-audio or stem-separation-cleanup.`,
+    metaDescription: `Nine local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
+    twitterDescription: `Which local AI app should you pick for music, stems or audio repair on a Windows PC? Nine apps by graphics card and plug-in format, with price and licence from the app records.`,
     audience: `Windows users who want to generate music, split stems or repair recordings with models that run on their own PC`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -503,12 +539,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: Free Stem Splitter With an Installer for Each Graphics Card`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: Free Song Studio With Stems for NVIDIA Cards`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: Free Studio With a CUDA Path and a Processor Fallback`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: Free Text-to-Music App for Windows With an RTX or Arc GPU`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: Free Voice and Music Studio With CPU, CUDA and Vulkan Builds`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: Free Sound Remover With a Beta Windows App`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: Free Guitar Amp Plug-In in VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Paid Audio Repair With VST3, AAX and ARA Plug-Ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Free Editor for Sung Voices on Windows`, anchor: 'pick-openutau' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Graphics Card, Installer, Plug-In Format and Licence`, anchor: 'how-to-choose' },
       { label: `All ${N} Music and Audio Apps for Windows in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,12 +560,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight local AI music and audio apps are picked for Windows by graphics card, installer and plug-in format, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine local AI music and audio apps are picked for Windows by graphics card, installer and plug-in format, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `These apps do their work on your own PC instead of on a web service. A graphics card (GPU) makes some of them practical, a plug-in runs inside your music software, and stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.` },
         ],
         items: [
           `Split stems: ${reviewLink('ultimate-vocal-remover', 'en')}, with a Windows installer for each type of graphics card.`,
-          `Generate songs on an NVIDIA card: ${reviewLink('remiqora', 'en')} and ${reviewLink('mirli', 'en')}; ${reviewLink('yovoice', 'en')} adds speech and voice tools.`,
+          `Generate songs on an NVIDIA card: ${reviewLink('remiqora', 'en')} and ${reviewLink('mirli', 'en')}; ${reviewLink('yovoice', 'en')} adds speech and voice tools. ${reviewLink('waveprompt', 'en')} adds loops and vocal phrases (RTX 30 or newer, or Intel Arc).`,
           `Remove a sound you describe: ${reviewLink('audioghost-ai', 'en')}, which has a beta Windows app.`,
           `Plug-ins: ${reviewLink('neural-amp-modeler', 'en')} (guitar amps) and ${reviewLink('izotope-rx', 'en')} (paid repair); a sung voice from notes you write: ${reviewLink('openutau', 'en')}.`,
           `Speech apps for Windows (text to speech, dictation) are different jobs and have their own lists.`,
@@ -540,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**Check your graphics card first, then pick by job.** The makers state their own limits, each line below names the app to try first, and the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) covers phones and other computers.`,
         items: [
           `**Splitting a song into stems:** ${reviewLink('ultimate-vocal-remover', 'en')}, which lists Windows 10 and 11 installers for NVIDIA, AMD Radeon and Intel Arc cards and one for computers with no supported card, where it runs on the processor.`,
-          `**Songs from a text prompt on an NVIDIA card:** ${reviewLink('remiqora', 'en')} (RTX 20-series or newer) or ${reviewLink('mirli', 'en')}; with an AMD or Intel card, Mirli’s README says it runs on the processor unless you set a Vulkan option.`,
+          `**Songs from a text prompt on an NVIDIA card:** ${reviewLink('remiqora', 'en')} (RTX 20-series or newer) or ${reviewLink('mirli', 'en')}; with an AMD or Intel card, Mirli’s README says it runs on the processor unless you set a Vulkan option. **Loops and vocal phrases as well as songs, on an NVIDIA RTX 30-series or Intel Arc card:** ${reviewLink('waveprompt', 'en')}.`,
           `**One studio for voice, speech and music:** ${reviewLink('yovoice', 'en')}, which lists CPU, NVIDIA CUDA and experimental Vulkan builds for Windows.`,
           `**Removing a sound you describe:** ${reviewLink('audioghost-ai', 'en')}; its README lists an NVIDIA card with 6 GB or more of video memory for the Small model.`,
           `**Plug-ins inside your music software:** ${reviewLink('neural-amp-modeler', 'en')} models guitar amps (VST3), ${reviewLink('izotope-rx', 'en')} (paid) repairs noise and reverb, ${reviewLink('neuralnote', 'en')} turns a recording into MIDI, and ${reviewLink('sonible-smarteq', 'en')} is a paid equalizer plug-in that lists VST3 and AAX.`,
@@ -573,6 +610,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli is a free app that makes music, sound effects and speech with open-weight models on your own PC.** Its [README](https://github.com/mirli-ai/soundbox) lists a Windows 10 and 11 (x64) installer, CUDA on NVIDIA cards with a few GB of video memory for the verified models and about 10 GB for MiniMax Music 3, and the processor on AMD and Intel cards unless you set a Vulkan option; [the maker’s site](https://mirli.app) says it works offline after setup.`,
           `${factsLine('mirli', 'en', LABELS.en)}`,
           `Skip it if you want a signed installer: the README says the Windows installer is not signed yet, so the first launch asks you to confirm. It also marks some models as limited by revenue or as non-commercial and treats a model whose licence it cannot establish as non-commercial, and the site says the app makes a daily update check that you can turn off in Settings.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: Free Text-to-Music App for Windows With an RTX or Arc GPU`,
+        content: [
+          `**WavePrompt is a free app that makes loops, vocal phrases and songs from a text prompt on a Windows PC.** [The maker’s site](https://www.discodsp.com/waveprompt/) lists Windows 10 (version 2004) or 11 in 64-bit, 16 GB of RAM, about 10 GB of free disk and an NVIDIA GeForce RTX 30 series or newer card with 12 GB of video memory or an Intel Arc GPU, and says it works offline after the first model download.`,
+          `${factsLine('waveprompt', 'en', LABELS.en)}`,
+          `Skip it if your PC has neither of those graphics cards, because the maker says WavePrompt then runs on the processor, which it calls much slower; its [version history](https://www.discodsp.com/changelog/waveprompt/) adds that NVIDIA cards with less than 11 GB of video memory use an Intel Arc GPU or the processor instead. The maker says the default YuE2 weights are CC BY-NC 4.0 and no licence for the app itself is stated, so read the licences before you sell a song.`,
         ],
       },
       pick_yovoice: {
@@ -622,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -706,8 +752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Music and Audio Apps for Windows: 8 Picks by Graphics Card and Plug-In Format`,
-      description: `Eight local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
+      headline: `Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format`,
+      description: `Nine local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -727,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps for Windows: 8 Picks by Graphics Card and Plug-In Format`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -739,11 +785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Musik- und Audio-Apps für Windows: 8 Empfehlungen nach Grafikkarte und Plug-in-Format`,
-    seoTitle: `Beste lokale KI-Musik- und Audio-Apps für Windows: 8 Tipps`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('yovoice', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('neural-amp-modeler', 'de')}, ${reviewLink('izotope-rx', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
-    metaDescription: `Acht lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
-    twitterDescription: `Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Acht Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.`,
+    title: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format`,
+    seoTitle: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Tipps`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('yovoice', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('neural-amp-modeler', 'de')}, ${reviewLink('izotope-rx', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
+    metaDescription: `Neun lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
+    twitterDescription: `Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Neun Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Windows-Nutzer, die mit Modellen auf dem eigenen PC Musik erzeugen, Stems trennen oder Aufnahmen reparieren möchten`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -780,12 +826,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: Kostenloser Stem-Trenner mit Installationspaket für jede Grafikkarte`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: Kostenloses Song-Studio mit Stems für NVIDIA-Karten`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: Kostenloses Studio mit CUDA-Weg und Prozessor-Ausweichlösung`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: Kostenlose Text-zu-Musik-App für Windows mit RTX- oder Arc-GPU`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: Kostenloses Stimm- und Musikstudio mit CPU-, CUDA- und Vulkan-Versionen`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: Kostenloser Klangentferner mit Beta-App für Windows`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: Kostenloses Gitarrenverstärker-Plug-in als VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Kostenpflichtige Audio-Reparatur mit VST3-, AAX- und ARA-Plug-ins`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Kostenloser Editor für Gesangsstimmen unter Windows`, anchor: 'pick-openutau' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Grafikkarte, Installationspaket, Plug-in-Format und Lizenz wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Musik- und Audio-Apps für Windows im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -800,12 +847,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diese Apps erledigen ihre Arbeit auf Ihrem eigenen PC statt bei einem Webdienst. Eine Grafikkarte (GPU) macht manche von ihnen erst praktikabel, ein Plug-in läuft innerhalb Ihrer Musiksoftware, und Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
           `Stems trennen: ${reviewLink('ultimate-vocal-remover', 'de')}, mit einem Windows-Installationspaket für jeden Grafikkartentyp.`,
-          `Songs auf einer NVIDIA-Karte erzeugen: ${reviewLink('remiqora', 'de')} und ${reviewLink('mirli', 'de')}; ${reviewLink('yovoice', 'de')} ergänzt Sprach- und Stimmwerkzeuge.`,
+          `Songs auf einer NVIDIA-Karte erzeugen: ${reviewLink('remiqora', 'de')} und ${reviewLink('mirli', 'de')}; ${reviewLink('yovoice', 'de')} ergänzt Sprach- und Stimmwerkzeuge. ${reviewLink('waveprompt', 'de')} ergänzt Loops und Gesangsphrasen (RTX 30 oder neuer oder Intel Arc).`,
           `Einen beschriebenen Klang entfernen: ${reviewLink('audioghost-ai', 'de')}, mit einer Beta-App für Windows.`,
           `Plug-ins: ${reviewLink('neural-amp-modeler', 'de')} (Gitarrenverstärker) und ${reviewLink('izotope-rx', 'de')} (kostenpflichtige Reparatur); eine Gesangsstimme aus Noten, die Sie schreiben: ${reviewLink('openutau', 'de')}.`,
           `Sprach-Apps für Windows (Text-to-Speech, Diktat) sind andere Aufgaben und haben eigene Listen.`,
@@ -817,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**Prüfen Sie zuerst Ihre Grafikkarte und wählen Sie dann nach Aufgabe.** Die Hersteller nennen ihre Grenzen selbst, jede Zeile unten nennt die App, die Sie zuerst ausprobieren sollten, und die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) deckt Smartphones und andere Computer ab.`,
         items: [
           `**Einen Song in Stems trennen:** ${reviewLink('ultimate-vocal-remover', 'de')}, mit Installationspaketen für Windows 10 und 11 für NVIDIA-, AMD-Radeon- und Intel-Arc-Karten und einem für Computer ohne unterstützte Karte, auf denen es auf dem Prozessor läuft.`,
-          `**Songs aus einem Textprompt auf einer NVIDIA-Karte:** ${reviewLink('remiqora', 'de')} (RTX 20-Serie oder neuer) oder ${reviewLink('mirli', 'de')}; bei einer AMD- oder Intel-Karte läuft Mirli laut README auf dem Prozessor, sofern Sie keine Vulkan-Option setzen.`,
+          `**Songs aus einem Textprompt auf einer NVIDIA-Karte:** ${reviewLink('remiqora', 'de')} (RTX 20-Serie oder neuer) oder ${reviewLink('mirli', 'de')}; bei einer AMD- oder Intel-Karte läuft Mirli laut README auf dem Prozessor, sofern Sie keine Vulkan-Option setzen. **Loops und Gesangsphrasen sowie Songs auf einer NVIDIA-Karte der RTX-30-Serie oder einer Intel-Arc-Karte:** ${reviewLink('waveprompt', 'de')}.`,
           `**Ein Studio für Stimme, Sprache und Musik:** ${reviewLink('yovoice', 'de')}, das für Windows CPU-, NVIDIA-CUDA- und experimentelle Vulkan-Versionen nennt.`,
           `**Einen beschriebenen Klang entfernen:** ${reviewLink('audioghost-ai', 'de')}; laut README nennt es eine NVIDIA-Karte mit 6 GB oder mehr Grafikspeicher für das Modell Small.`,
           `**Plug-ins in Ihrer Musiksoftware:** ${reviewLink('neural-amp-modeler', 'de')} bildet Gitarrenverstärker nach (VST3), ${reviewLink('izotope-rx', 'de')} (kostenpflichtig) repariert Rauschen und Hall, ${reviewLink('neuralnote', 'de')} wandelt eine Aufnahme in MIDI um, und ${reviewLink('sonible-smarteq', 'de')} ist ein kostenpflichtiges Equalizer-Plug-in, das VST3 und AAX nennt.`,
@@ -850,6 +897,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli ist eine kostenlose App, die mit Open-Weight-Modellen auf Ihrem eigenen PC Musik, Soundeffekte und Sprache erzeugt.** Die [README](https://github.com/mirli-ai/soundbox) nennt ein Installationspaket für Windows 10 und 11 (x64), CUDA auf NVIDIA-Karten mit einigen GB Grafikspeicher für die geprüften Modelle und etwa 10 GB für MiniMax Music 3 sowie den Prozessor bei AMD- und Intel-Karten, sofern Sie keine Vulkan-Option setzen; die [Website des Herstellers](https://mirli.app) sagt, dass sie nach der Einrichtung offline arbeitet.`,
           `${factsLine('mirli', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie ein signiertes Installationspaket wollen: Laut README ist das Windows-Installationspaket noch nicht signiert, sodass der erste Start eine Bestätigung verlangt. Außerdem kennzeichnet die README manche Modelle als umsatzabhängig begrenzt oder nicht kommerziell und behandelt ein Modell, dessen Lizenz sie nicht klären kann, als nicht kommerziell; die Website sagt zudem, dass die App einmal täglich nach Updates fragt, was Sie in den Einstellungen abschalten können.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: Kostenlose Text-zu-Musik-App für Windows mit RTX- oder Arc-GPU`,
+        content: [
+          `**WavePrompt ist eine kostenlose App, die auf einem Windows-PC aus einem Textprompt Loops, Gesangsphrasen und Songs erzeugt.** Die [Website des Herstellers](https://www.discodsp.com/waveprompt/) nennt Windows 10 (Version 2004) oder 11 in 64 Bit, 16 GB Arbeitsspeicher, etwa 10 GB freien Speicherplatz und eine NVIDIA GeForce RTX der 30er-Serie oder neuer mit 12 GB Grafikspeicher oder eine Intel-Arc-GPU und sagt, dass die App nach dem ersten Modell-Download offline arbeitet.`,
+          `${factsLine('waveprompt', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Ihr PC keine dieser Grafikkarten hat, denn laut Hersteller läuft WavePrompt dann auf dem Prozessor, was er als deutlich langsamer bezeichnet; die [Versionshistorie](https://www.discodsp.com/changelog/waveprompt/) ergänzt, dass NVIDIA-Karten mit weniger als 11 GB Grafikspeicher stattdessen eine Intel-Arc-GPU oder den Prozessor nutzen. Laut Hersteller stehen die Gewichte des Standardmodells YuE2 unter CC BY-NC 4.0 und eine Lizenz für die App selbst ist nicht angegeben; lesen Sie die Lizenzen, bevor Sie einen Song verkaufen.`,
         ],
       },
       pick_yovoice: {
@@ -899,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -983,8 +1039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Musik- und Audio-Apps für Windows: 8 Empfehlungen nach Grafikkarte und Plug-in-Format`,
-      description: `Acht lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
+      headline: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format`,
+      description: `Neun lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1004,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps für Windows: 8 Empfehlungen nach Grafikkarte und Plug-in-Format`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1016,11 +1072,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de musique et d’audio en IA locale pour Windows : 8 choix selon la carte graphique et le format de plug-in`,
+    title: `Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in`,
     seoTitle: `Meilleures applis musique et audio IA locale pour Windows`,
-    intro: `Huit applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer de l’audio avec une IA locale sur un PC Windows : ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('yovoice', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')}, ${reviewLink('izotope-rx', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vise Windows, elle classe donc selon la carte graphique, l’installateur et le format de plug-in ; la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans l’annuaire, et le tableau final recense les ${N} applications Windows classées music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Huit applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
-    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou la réparation audio sur un PC Windows ? Huit applications selon la carte graphique et le format de plug-in, avec prix et licence tirés des fiches.`,
+    intro: `Neuf applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer de l’audio avec une IA locale sur un PC Windows : ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('yovoice', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')}, ${reviewLink('izotope-rx', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vise Windows, elle classe donc selon la carte graphique, l’installateur et le format de plug-in ; la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans l’annuaire, et le tableau final recense les ${N} applications Windows classées music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Neuf applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
+    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou la réparation audio sur un PC Windows ? Neuf applications selon la carte graphique et le format de plug-in, avec prix et licence tirés des fiches.`,
     audience: `Utilisateurs de Windows qui veulent créer de la musique, séparer des stems ou réparer des enregistrements avec des modèles exécutés sur leur propre PC`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1057,12 +1113,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: Séparateur de stems gratuit avec un installateur pour chaque carte graphique`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: Studio de chansons gratuit avec stems pour cartes NVIDIA`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: Studio gratuit avec voie CUDA et repli sur le processeur`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: Application gratuite de texte en musique pour Windows avec GPU RTX ou Arc`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: Studio gratuit de voix et de musique avec versions processeur, CUDA et Vulkan`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: Suppresseur de sons gratuit avec une application Windows en bêta`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuit d’ampli de guitare en VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Réparation audio payante avec plug-ins VST3, AAX et ARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Éditeur gratuit de voix chantées sous Windows`, anchor: 'pick-openutau' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la carte graphique, l’installateur, le format de plug-in et la licence`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de musique et d’audio pour Windows de l’annuaire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1077,12 +1134,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de musique et d’audio en IA locale sont choisies pour Windows selon la carte graphique, l’installateur et le format de plug-in, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applications de musique et d’audio en IA locale sont choisies pour Windows selon la carte graphique, l’installateur et le format de plug-in, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Ces applications font leur travail sur votre propre PC plutôt que sur un service web. Une carte graphique (GPU) rend certaines d’entre elles praticables, un plug-in fonctionne à l’intérieur de votre logiciel de musique, et la séparation de stems découpe un morceau fini en parties comme la voix et la batterie. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
           `Séparer des stems : ${reviewLink('ultimate-vocal-remover', 'fr')}, avec un installateur Windows pour chaque type de carte graphique.`,
-          `Créer des chansons sur une carte NVIDIA : ${reviewLink('remiqora', 'fr')} et ${reviewLink('mirli', 'fr')} ; ${reviewLink('yovoice', 'fr')} ajoute des outils de parole et de voix.`,
+          `Créer des chansons sur une carte NVIDIA : ${reviewLink('remiqora', 'fr')} et ${reviewLink('mirli', 'fr')} ; ${reviewLink('yovoice', 'fr')} ajoute des outils de parole et de voix. ${reviewLink('waveprompt', 'fr')} ajoute des boucles et des phrases chantées (RTX 30 ou plus récente, ou Intel Arc).`,
           `Retirer un son que vous décrivez : ${reviewLink('audioghost-ai', 'fr')}, qui propose une application Windows en bêta.`,
           `Plug-ins : ${reviewLink('neural-amp-modeler', 'fr')} (amplis de guitare) et ${reviewLink('izotope-rx', 'fr')} (réparation payante) ; une voix chantée à partir de notes que vous écrivez : ${reviewLink('openutau', 'fr')}.`,
           `Les applications de parole pour Windows (synthèse vocale, dictée) sont d’autres tâches et ont leurs propres listes.`,
@@ -1094,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**Vérifiez d’abord votre carte graphique, puis choisissez selon la tâche.** Les éditeurs indiquent eux-mêmes leurs limites, chaque ligne ci-dessous nomme l’application à essayer en premier, et la [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) couvre les téléphones et les autres ordinateurs.`,
         items: [
           `**Séparer un morceau en stems :** ${reviewLink('ultimate-vocal-remover', 'fr')}, qui indique des installateurs pour Windows 10 et 11 destinés aux cartes NVIDIA, AMD Radeon et Intel Arc, et un pour les ordinateurs sans carte prise en charge, où il fonctionne sur le processeur.`,
-          `**Des chansons à partir d’un texte sur une carte NVIDIA :** ${reviewLink('remiqora', 'fr')} (RTX série 20 ou plus récente) ou ${reviewLink('mirli', 'fr')} ; avec une carte AMD ou Intel, le README de Mirli dit qu’il fonctionne sur le processeur, sauf si vous activez une option Vulkan.`,
+          `**Des chansons à partir d’un texte sur une carte NVIDIA :** ${reviewLink('remiqora', 'fr')} (RTX série 20 ou plus récente) ou ${reviewLink('mirli', 'fr')} ; avec une carte AMD ou Intel, le README de Mirli dit qu’il fonctionne sur le processeur, sauf si vous activez une option Vulkan. **Des boucles et des phrases chantées en plus des chansons, sur une carte NVIDIA série RTX 30 ou Intel Arc :** ${reviewLink('waveprompt', 'fr')}.`,
           `**Un studio pour la voix, la parole et la musique :** ${reviewLink('yovoice', 'fr')}, qui indique pour Windows des versions pour le processeur, NVIDIA CUDA et un Vulkan expérimental.`,
           `**Retirer un son que vous décrivez :** ${reviewLink('audioghost-ai', 'fr')} ; son README indique une carte NVIDIA avec 6 Go ou plus de mémoire vidéo pour le modèle Small.`,
           `**Plug-ins dans votre logiciel de musique :** ${reviewLink('neural-amp-modeler', 'fr')} modélise des amplis de guitare (VST3), ${reviewLink('izotope-rx', 'fr')} (payant) répare le bruit et la réverbération, ${reviewLink('neuralnote', 'fr')} transforme un enregistrement en MIDI, et ${reviewLink('sonible-smarteq', 'fr')} est un plug-in d’égaliseur payant qui indique VST3 et AAX.`,
@@ -1127,6 +1184,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli est une application gratuite qui crée de la musique, des effets sonores et de la parole avec des modèles à poids ouverts sur votre propre PC.** Son [README](https://github.com/mirli-ai/soundbox) indique un installateur Windows 10 et 11 (x64), CUDA sur les cartes NVIDIA avec quelques Go de mémoire vidéo pour les modèles vérifiés et environ 10 Go pour MiniMax Music 3, et le processeur sur les cartes AMD et Intel sauf si vous activez une option Vulkan ; [le site de l’éditeur](https://mirli.app) dit qu’elle fonctionne hors ligne après la configuration.`,
           `${factsLine('mirli', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous voulez un installateur signé : selon le README, l’installateur Windows n’est pas encore signé, si bien que le premier lancement demande une confirmation. Il marque aussi certains modèles comme limités par le chiffre d’affaires ou non commerciaux et traite comme non commercial un modèle dont il ne peut pas établir la licence, et le site précise que l’application fait une vérification quotidienne des mises à jour que vous pouvez désactiver dans les réglages.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: Application gratuite de texte en musique pour Windows avec GPU RTX ou Arc`,
+        content: [
+          `**WavePrompt est une application gratuite qui crée des boucles, des phrases chantées et des chansons à partir d’un texte sur un PC Windows.** [Le site de l’éditeur](https://www.discodsp.com/waveprompt/) indique Windows 10 (version 2004) ou 11 en 64 bits, 16 Go de RAM, environ 10 Go d’espace disque libre et une carte NVIDIA GeForce RTX série 30 ou plus récente avec 12 Go de mémoire vidéo ou un GPU Intel Arc, et dit qu’elle fonctionne hors ligne après le premier téléchargement de modèle.`,
+          `${factsLine('waveprompt', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si votre PC n’a aucune de ces cartes graphiques, car l’éditeur dit que WavePrompt fonctionne alors sur le processeur, qu’il juge bien plus lent ; son [historique des versions](https://www.discodsp.com/changelog/waveprompt/) ajoute que les cartes NVIDIA avec moins de 11 Go de mémoire vidéo utilisent à la place un GPU Intel Arc ou le processeur. Selon l’éditeur, les poids du modèle YuE2 par défaut sont sous CC BY-NC 4.0 et aucune licence n’est indiquée pour l’application elle-même ; lisez les licences avant de vendre une chanson.`,
         ],
       },
       pick_yovoice: {
@@ -1176,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1260,8 +1326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de musique et d’audio en IA locale pour Windows : 8 choix selon la carte graphique et le format de plug-in`,
-      description: `Huit applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
+      headline: `Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in`,
+      description: `Neuf applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1281,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale pour Windows : 8 choix selon la carte graphique et le format de plug-in`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1293,11 +1359,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows向けローカルAI音楽・オーディオアプリおすすめ8選｜グラフィックスカードとプラグイン形式で選ぶ`,
-    seoTitle: `Windows向けローカルAI音楽アプリ8選｜作曲・ステム分離`,
-    intro: `WindowsパソコンでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の8つのアプリでほぼカバーできます。${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('yovoice', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストはWindows向けなので、グラフィックスカード、インストーラー、プラグイン形式で整理しています。ほかの端末は[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたWindowsアプリ${N}件をすべて載せています。`,
-    metaDescription: `Windows向けローカルAI音楽・オーディオアプリ8つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
-    twitterDescription: `Windows PCで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。グラフィックスカードとプラグイン形式別に8つを紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ`,
+    seoTitle: `Windows向けローカルAI音楽アプリ9選｜作曲・ステム分離`,
+    intro: `WindowsパソコンでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の9つのアプリでほぼカバーできます。${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('yovoice', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストはWindows向けなので、グラフィックスカード、インストーラー、プラグイン形式で整理しています。ほかの端末は[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたWindowsアプリ${N}件をすべて載せています。`,
+    metaDescription: `Windows向けローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
+    twitterDescription: `Windows PCで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。グラフィックスカードとプラグイン形式別に9つを紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `自分のパソコン上で動くモデルで、音楽の生成、ステム分離、録音の補修をしたいWindowsユーザー`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1334,12 +1400,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: グラフィックスカードごとにインストーラーがある無料のステム分離ツール`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: NVIDIAカード向けの、ステム分離つき無料の曲制作スタジオ`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: CUDAに対応し、CPUでも動く無料スタジオ`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: RTXまたはArc GPU搭載のWindows向け無料テキスト音楽生成アプリ`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: CPU、CUDA、Vulkanの各ビルドがある無料の声と音楽のスタジオ`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: ベータ版のWindowsアプリがある、無料の音の除去ツール`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: VST3形式の無料ギターアンププラグイン`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: VST3・AAX・ARAのプラグインがある有料の音声補修ソフト`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Windowsで使える、歌声を作る無料エディター`, anchor: 'pick-openutau' },
-      { label: `8つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
       { label: `グラフィックスカード、インストーラー、プラグイン形式、ライセンスで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向け音楽・オーディオアプリ全${N}件`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1354,12 +1421,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ローカルAIの音楽・オーディオアプリ8つを、グラフィックスカード、インストーラー、プラグイン形式でWindows向けに選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。` },
+          { type: 'one-sentence', text: `ローカルAIの音楽・オーディオアプリ9つを、グラフィックスカード、インストーラー、プラグイン形式でWindows向けに選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。` },
           { type: 'plain-terms', text: `これらのアプリはWebサービスではなく、お使いのパソコン上で処理します。グラフィックスカード（GPU）があると実用的になるものがあり、プラグインは音楽ソフトの中で動き、ステム分離は完成した曲をボーカルやドラムなどのパートに分けます。オンラインの選択肢を持つアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
           `ステムを分ける：${reviewLink('ultimate-vocal-remover', 'ja')}。グラフィックスカードの種類ごとにWindows用インストーラーがあります。`,
-          `NVIDIAカードで曲を生成：${reviewLink('remiqora', 'ja')}と${reviewLink('mirli', 'ja')}。${reviewLink('yovoice', 'ja')}は音声と声のツールも備えています。`,
+          `NVIDIAカードで曲を生成：${reviewLink('remiqora', 'ja')}と${reviewLink('mirli', 'ja')}。${reviewLink('yovoice', 'ja')}は音声と声のツールも備えています。${reviewLink('waveprompt', 'ja')}はループと歌唱フレーズも作れます（RTX 30以降またはIntel Arc）。`,
           `言葉で指定した音を取り除く：${reviewLink('audioghost-ai', 'ja')}。ベータ版のWindowsアプリがあります。`,
           `プラグイン：${reviewLink('neural-amp-modeler', 'ja')}（ギターアンプ）と${reviewLink('izotope-rx', 'ja')}（有料の補修）。自分で書いた音符から歌声：${reviewLink('openutau', 'ja')}。`,
           `Windows向けの音声アプリ（読み上げ、ディクテーション）は別の作業で、専用のリストがあります。`,
@@ -1371,7 +1438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**まずグラフィックスカードを確認し、次に作業内容で選びます。**各開発元が自社の制限を公開しています。下の各行は最初に試すアプリを示し、スマートフォンやほかのパソコンは[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)で扱っています。`,
         items: [
           `**曲をステムに分ける：**${reviewLink('ultimate-vocal-remover', 'ja')}。NVIDIA、AMD Radeon、Intel Arc向けのWindows 10・11用インストーラーと、対応カードがないパソコン向けのインストーラー（CPUで動作）が掲載されています。`,
-          `**NVIDIAカードでテキストから曲を作る：**${reviewLink('remiqora', 'ja')}（RTX 20シリーズ以降）または${reviewLink('mirli', 'ja')}。AMDやIntelのカードでは、MirliのREADMEによるとVulkanのオプションを設定しない限りCPUで動きます。`,
+          `**NVIDIAカードでテキストから曲を作る：**${reviewLink('remiqora', 'ja')}（RTX 20シリーズ以降）または${reviewLink('mirli', 'ja')}。AMDやIntelのカードでは、MirliのREADMEによるとVulkanのオプションを設定しない限りCPUで動きます。**NVIDIA RTX 30シリーズまたはIntel Arcのカードで曲に加えてループや歌唱フレーズも作る：**${reviewLink('waveprompt', 'ja')}。`,
           `**声、音声、音楽を一つのスタジオで：**${reviewLink('yovoice', 'ja')}。Windows向けにCPU、NVIDIA CUDA、試験的なVulkanの各ビルドが掲載されています。`,
           `**言葉で指定した音を取り除く：**${reviewLink('audioghost-ai', 'ja')}。READMEにはSmallモデル用に6GB以上のビデオメモリを備えたNVIDIAカードが掲載されています。`,
           `**音楽ソフト内のプラグイン：**${reviewLink('neural-amp-modeler', 'ja')}はギターアンプをモデル化（VST3）、${reviewLink('izotope-rx', 'ja')}（有料）はノイズと残響を補修、${reviewLink('neuralnote', 'ja')}は録音をMIDIに変換し、${reviewLink('sonible-smarteq', 'ja')}はVST3とAAXを掲載する有料のイコライザープラグインです。`,
@@ -1404,6 +1471,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirliは、オープンウェイトのモデルでお使いのパソコン上で音楽、効果音、音声を作る無料アプリです。**[README](https://github.com/mirli-ai/soundbox)にはWindows 10・11（x64）用インストーラー、NVIDIAカードでのCUDA（検証済みモデルには数GBのビデオメモリ、MiniMax Music 3には約10GB）、AMDやIntelのカードではVulkanのオプションを設定しない限りCPUで動くことが掲載されています。[開発元のサイト](https://mirli.app)は、セットアップ後はオフラインで動くと述べています。`,
           `${factsLine('mirli', 'ja', LABELS.ja)}`,
           `署名済みのインストーラーを求める場合は見送ってください。READMEによるとWindows用インストーラーはまだ署名されておらず、初回起動時に確認を求められます。また、一部のモデルは収益による制限つきまたは非商用で、ライセンスを確定できないモデルは非商用として扱われます。サイトによると、アプリは1日1回更新を確認し、設定でオフにできます。`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: RTXまたはArc GPU搭載のWindows向け無料テキスト音楽生成アプリ`,
+        content: [
+          `**WavePromptは、Windowsパソコンでテキストのプロンプトからループ、歌唱フレーズ、曲を作る無料アプリです。**[開発元のサイト](https://www.discodsp.com/waveprompt/)には、64ビット版のWindows 10（バージョン2004）または11、16GBのRAM、約10GBの空きディスク容量、12GBのビデオメモリを持つNVIDIA GeForce RTX 30シリーズ以降のカードまたはIntel Arc GPUが掲載され、最初のモデルのダウンロード後はオフラインで動くと述べています。`,
+          `${factsLine('waveprompt', 'ja', LABELS.ja)}`,
+          `どちらのグラフィックスカードもない場合は見送ってください。開発元によるとその場合WavePromptはCPUで動き、これは大幅に遅いとされています。[バージョン履歴](https://www.discodsp.com/changelog/waveprompt/)には、ビデオメモリが11GB未満のNVIDIAカードではIntel Arc GPUまたはCPUが使われると追記されています。開発元によると標準のYuE2モデルの重みはCC BY-NC 4.0で、アプリ自体のライセンスは示されていないため、曲を販売する前にライセンスを確認してください。`,
         ],
       },
       pick_yovoice: {
@@ -1453,7 +1529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨アプリの比較`,
+        title: `9つの推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1537,8 +1613,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルAI音楽・オーディオアプリおすすめ8選｜グラフィックスカードとプラグイン形式で選ぶ`,
-      description: `Windows向けローカルAI音楽・オーディオアプリ8つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
+      headline: `Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ`,
+      description: `Windows向けローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1558,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAI音楽・オーディオアプリおすすめ8選｜グラフィックスカードとプラグイン形式で選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1570,11 +1646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows 本地AI音乐与音频应用推荐：8款按显卡和插件格式挑选的选择`,
-    seoTitle: `Windows 本地AI音乐与音频应用：作曲分轨8款`,
-    intro: `下面8款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('yovoice', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')}、${reviewLink('izotope-rx', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 ${N} 款 Windows 应用。`,
-    metaDescription: `本文介绍8款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
-    twitterDescription: `在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？8款应用按显卡和插件格式介绍，价格与许可证来自应用记录。`,
+    title: `Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择`,
+    seoTitle: `Windows 本地AI音乐与音频应用：作曲分轨9款`,
+    intro: `下面9款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('yovoice', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')}、${reviewLink('izotope-rx', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 ${N} 款 Windows 应用。`,
+    metaDescription: `本文介绍9款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
+    twitterDescription: `在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按显卡和插件格式介绍，价格与许可证来自应用记录。`,
     audience: `想用在自己电脑上运行的模型生成音乐、分离分轨或修复录音的 Windows 用户`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1611,12 +1687,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: 为每种显卡提供安装包的免费分轨工具`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: 面向 NVIDIA 显卡、带分轨的免费歌曲工作室`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: 支持 CUDA、也可回退到 CPU 的免费工作室`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: 面向配备 RTX 或 Arc GPU 的 Windows 的免费文字生成音乐应用`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: 提供 CPU、CUDA 和 Vulkan 版本的免费声音与音乐工作室`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: 带测试版 Windows 应用的免费声音去除工具`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: VST3 格式的免费吉他音箱插件`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: 提供 VST3、AAX 和 ARA 插件的付费音频修复软件`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Windows 上用于制作歌声的免费编辑器`, anchor: 'pick-openutau' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按显卡、安装包、插件格式和许可证选择`, anchor: 'how-to-choose' },
       { label: `目录中的全部 ${N} 款 Windows 音乐与音频应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1631,12 +1708,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `8款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `9款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。` },
           { type: 'plain-terms', text: `这些应用在你自己的电脑上完成工作，而不是在网络服务上。显卡（GPU）让其中一些应用变得实用，插件在你的音乐软件里运行，分轨则把一首成品歌曲拆成人声和鼓等部分。有些应用还提供在线选项，所以请查看“运行方式”一列。` },
         ],
         items: [
           `分离分轨：${reviewLink('ultimate-vocal-remover', 'zh')}，为每种显卡类型提供 Windows 安装包。`,
-          `NVIDIA 显卡上生成歌曲：${reviewLink('remiqora', 'zh')} 和 ${reviewLink('mirli', 'zh')}；${reviewLink('yovoice', 'zh')} 还提供语音和声音工具。`,
+          `NVIDIA 显卡上生成歌曲：${reviewLink('remiqora', 'zh')} 和 ${reviewLink('mirli', 'zh')}；${reviewLink('yovoice', 'zh')} 还提供语音和声音工具。 ${reviewLink('waveprompt', 'zh')} 还能生成循环片段和人声乐句（RTX 30 或更新，或 Intel Arc）。`,
           `去掉你描述的声音：${reviewLink('audioghost-ai', 'zh')}，有测试版 Windows 应用。`,
           `插件：${reviewLink('neural-amp-modeler', 'zh')}（吉他音箱）和 ${reviewLink('izotope-rx', 'zh')}（付费修复）；用你写的音符生成歌声：${reviewLink('openutau', 'zh')}。`,
           `Windows 上的语音应用（文字转语音、听写）是另一类任务，有各自的列表。`,
@@ -1648,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**先确认你的显卡，再按任务挑选。**各开发者会说明自己的限制，下面每一行给出建议先试的应用，手机和其他电脑请看[全平台列表](/zh/power-local-llm/best-local-ai-music-audio-apps)。`,
         items: [
           `**把歌曲拆成分轨：**${reviewLink('ultimate-vocal-remover', 'zh')}，列出了面向 NVIDIA、AMD Radeon、Intel Arc 显卡的 Windows 10 和 11 安装包，以及面向没有受支持显卡的电脑的安装包（在 CPU 上运行）。`,
-          `**NVIDIA 显卡上根据文字生成歌曲：**${reviewLink('remiqora', 'zh')}（RTX 20 系列或更新）或 ${reviewLink('mirli', 'zh')}；用 AMD 或 Intel 显卡时，Mirli 的 README 说除非设置 Vulkan 选项，否则在 CPU 上运行。`,
+          `**NVIDIA 显卡上根据文字生成歌曲：**${reviewLink('remiqora', 'zh')}（RTX 20 系列或更新）或 ${reviewLink('mirli', 'zh')}；用 AMD 或 Intel 显卡时，Mirli 的 README 说除非设置 Vulkan 选项，否则在 CPU 上运行。 **在 NVIDIA RTX 30 系列或 Intel Arc 显卡上除歌曲外还生成循环片段和人声乐句：**${reviewLink('waveprompt', 'zh')}。`,
           `**一个工作室里做声音、语音和音乐：**${reviewLink('yovoice', 'zh')}，为 Windows 列出了 CPU、NVIDIA CUDA 和实验性 Vulkan 版本。`,
           `**去掉你描述的声音：**${reviewLink('audioghost-ai', 'zh')}；其 README 为 Small 模型列出显存 6 GB 或以上的 NVIDIA 显卡。`,
           `**音乐软件里的插件：**${reviewLink('neural-amp-modeler', 'zh')} 模拟吉他音箱（VST3），${reviewLink('izotope-rx', 'zh')}（付费）修复噪声和混响，${reviewLink('neuralnote', 'zh')} 把录音转成 MIDI，${reviewLink('sonible-smarteq', 'zh')} 是列出 VST3 和 AAX 的付费均衡器插件。`,
@@ -1681,6 +1758,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli 是一款免费应用，用开放权重模型在你自己的电脑上生成音乐、音效和语音。** 它的 [README](https://github.com/mirli-ai/soundbox) 列出 Windows 10 和 11（x64）安装包，NVIDIA 显卡上使用 CUDA（已验证的模型需要几 GB 显存，MiniMax Music 3 约需 10 GB），AMD 和 Intel 显卡则在 CPU 上运行，除非设置 Vulkan 选项；[开发者网站](https://mirli.app)说设置完成后可离线运行。`,
           `${factsLine('mirli', 'zh', LABELS.zh)}`,
           `如果你想要已签名的安装包，请跳过：README 说 Windows 安装包尚未签名，所以首次启动会要求你确认。它还把部分模型标为受收入限制或仅限非商业，并把无法确认许可证的模型按非商业处理；网站还说应用每天会检查一次更新，你可以在设置中关闭。`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: 面向配备 RTX 或 Arc GPU 的 Windows 的免费文字生成音乐应用`,
+        content: [
+          `**WavePrompt 是一款免费应用，可在 Windows 电脑上根据文字提示生成循环片段、人声乐句和歌曲。** [开发者网站](https://www.discodsp.com/waveprompt/)列出 64 位 Windows 10（2004 版）或 11、16 GB 内存、约 10 GB 可用磁盘空间，以及显存 12 GB 的 NVIDIA GeForce RTX 30 系列或更新显卡，或 Intel Arc GPU，并说首次下载模型后可离线运行。`,
+          `${factsLine('waveprompt', 'zh', LABELS.zh)}`,
+          `如果你的电脑没有这两类显卡，请跳过：开发者称此时 WavePrompt 在 CPU 上运行，并称其慢得多；其[版本记录](https://www.discodsp.com/changelog/waveprompt/)补充说，显存不足 11 GB 的 NVIDIA 显卡会改用 Intel Arc GPU 或 CPU。开发者称默认的 YuE2 模型权重为 CC BY-NC 4.0，应用本身的许可证未说明，出售歌曲前请先阅读许可证。`,
         ],
       },
       pick_yovoice: {
@@ -1730,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `9 款推荐应用对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1814,8 +1900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地AI音乐与音频应用推荐：8款按显卡和插件格式挑选的选择`,
-      description: `本文介绍8款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
+      headline: `Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择`,
+      description: `本文介绍9款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1835,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地AI音乐与音频应用推荐：8款按显卡和插件格式挑选的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -1847,11 +1933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de música y audio con IA local para Windows: 8 opciones según la tarjeta gráfica y el formato de plug-in`,
+    title: `Mejores apps de música y audio con IA local para Windows: 9 opciones según la tarjeta gráfica y el formato de plug-in`,
     seoTitle: `Mejores apps de música y audio con IA local para Windows`,
-    intro: `Ocho apps cubren las principales formas de crear música, separar stems o reparar audio con IA local en un PC con Windows: ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('yovoice', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('neural-amp-modeler', 'es')}, ${reviewLink('izotope-rx', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista es para Windows, así que ordena por tarjeta gráfica, instalador y formato de plug-in; la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) ofrece un panorama más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps de Windows etiquetadas music-audio o stem-separation-cleanup.`,
-    metaDescription: `Ocho apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
-    twitterDescription: `¿Qué app de IA local elegir para música, stems o reparación de audio en un PC con Windows? Ocho apps según la tarjeta gráfica y el formato de plug-in, con precio y licencia de los registros de las apps.`,
+    intro: `Nueve apps cubren las principales formas de crear música, separar stems o reparar audio con IA local en un PC con Windows: ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('yovoice', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('neural-amp-modeler', 'es')}, ${reviewLink('izotope-rx', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista es para Windows, así que ordena por tarjeta gráfica, instalador y formato de plug-in; la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) ofrece un panorama más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps de Windows etiquetadas music-audio o stem-separation-cleanup.`,
+    metaDescription: `Nueve apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
+    twitterDescription: `¿Qué app de IA local elegir para música, stems o reparación de audio en un PC con Windows? Nueve apps según la tarjeta gráfica y el formato de plug-in, con precio y licencia de los registros de las apps.`,
     audience: `Usuarios de Windows que quieren crear música, separar stems o reparar grabaciones con modelos que se ejecutan en su propio PC`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1888,12 +1974,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: Separador de stems gratuito con un instalador para cada tarjeta gráfica`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: Estudio de canciones gratuito con stems para tarjetas NVIDIA`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: Estudio gratuito con vía CUDA y recurso al procesador`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: App gratuita de texto a música para Windows con GPU RTX o Arc`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: Estudio gratuito de voz y música con versiones para procesador, CUDA y Vulkan`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: Eliminador de sonidos gratuito con una app de Windows en beta`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuito de amplificador de guitarra en VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Reparación de audio de pago con plug-ins VST3, AAX y ARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Editor gratuito de voces cantadas en Windows`, anchor: 'pick-openutau' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elegir según la tarjeta gráfica, el instalador, el formato de plug-in y la licencia`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de música y audio para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1908,12 +1995,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de música y audio con IA local elegidas para Windows según la tarjeta gráfica, el instalador y el formato de plug-in, con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de música y audio con IA local elegidas para Windows según la tarjeta gráfica, el instalador y el formato de plug-in, con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `Estas apps hacen su trabajo en tu propio PC en lugar de en un servicio web. Una tarjeta gráfica (GPU) hace prácticas a algunas de ellas, un plug-in funciona dentro de tu software de música y la separación de stems divide una canción terminada en partes como la voz y la batería. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
           `Separar stems: ${reviewLink('ultimate-vocal-remover', 'es')}, con un instalador de Windows para cada tipo de tarjeta gráfica.`,
-          `Crear canciones en una tarjeta NVIDIA: ${reviewLink('remiqora', 'es')} y ${reviewLink('mirli', 'es')}; ${reviewLink('yovoice', 'es')} añade herramientas de habla y voz.`,
+          `Crear canciones en una tarjeta NVIDIA: ${reviewLink('remiqora', 'es')} y ${reviewLink('mirli', 'es')}; ${reviewLink('yovoice', 'es')} añade herramientas de habla y voz. ${reviewLink('waveprompt', 'es')} añade bucles y frases cantadas (RTX 30 o más reciente, o Intel Arc).`,
           `Eliminar un sonido que describes: ${reviewLink('audioghost-ai', 'es')}, que tiene una app de Windows en beta.`,
           `Plug-ins: ${reviewLink('neural-amp-modeler', 'es')} (amplificadores de guitarra) e ${reviewLink('izotope-rx', 'es')} (reparación de pago); una voz cantada a partir de notas que escribes: ${reviewLink('openutau', 'es')}.`,
           `Las apps de habla para Windows (texto a voz, dictado) son otras tareas y tienen sus propias listas.`,
@@ -1925,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**Revisa primero tu tarjeta gráfica y luego elige según la tarea.** Los desarrolladores indican sus propios límites, cada línea de abajo nombra la app que conviene probar primero, y la [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) cubre teléfonos y otros ordenadores.`,
         items: [
           `**Separar una canción en stems:** ${reviewLink('ultimate-vocal-remover', 'es')}, que indica instaladores para Windows 10 y 11 para tarjetas NVIDIA, AMD Radeon e Intel Arc y uno para equipos sin tarjeta compatible, donde funciona con el procesador.`,
-          `**Canciones a partir de un texto en una tarjeta NVIDIA:** ${reviewLink('remiqora', 'es')} (RTX serie 20 o más reciente) o ${reviewLink('mirli', 'es')}; con una tarjeta AMD o Intel, el README de Mirli dice que funciona con el procesador salvo que actives una opción de Vulkan.`,
+          `**Canciones a partir de un texto en una tarjeta NVIDIA:** ${reviewLink('remiqora', 'es')} (RTX serie 20 o más reciente) o ${reviewLink('mirli', 'es')}; con una tarjeta AMD o Intel, el README de Mirli dice que funciona con el procesador salvo que actives una opción de Vulkan. **Bucles y frases cantadas además de canciones, en una tarjeta NVIDIA serie RTX 30 o Intel Arc:** ${reviewLink('waveprompt', 'es')}.`,
           `**Un estudio para voz, habla y música:** ${reviewLink('yovoice', 'es')}, que indica para Windows versiones para el procesador, NVIDIA CUDA y un Vulkan experimental.`,
           `**Eliminar un sonido que describes:** ${reviewLink('audioghost-ai', 'es')}; su README indica una tarjeta NVIDIA con 6 GB o más de memoria de vídeo para el modelo Small.`,
           `**Plug-ins dentro de tu software de música:** ${reviewLink('neural-amp-modeler', 'es')} modela amplificadores de guitarra (VST3), ${reviewLink('izotope-rx', 'es')} (de pago) repara ruido y reverberación, ${reviewLink('neuralnote', 'es')} convierte una grabación en MIDI y ${reviewLink('sonible-smarteq', 'es')} es un plug-in de ecualizador de pago que indica VST3 y AAX.`,
@@ -1958,6 +2045,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli es una app gratuita que crea música, efectos de sonido y habla con modelos de pesos abiertos en tu propio PC.** Su [README](https://github.com/mirli-ai/soundbox) indica un instalador para Windows 10 y 11 (x64), CUDA en tarjetas NVIDIA con unos pocos GB de memoria de vídeo para los modelos verificados y cerca de 10 GB para MiniMax Music 3, y el procesador en tarjetas AMD e Intel salvo que actives una opción de Vulkan; [el sitio del desarrollador](https://mirli.app) dice que funciona sin conexión tras la configuración.`,
           `${factsLine('mirli', 'es', LABELS.es)}`,
           `Descártala si quieres un instalador firmado: según el README, el instalador de Windows aún no está firmado, así que el primer arranque pide confirmación. También marca algunos modelos como limitados por ingresos o no comerciales y trata como no comercial un modelo cuya licencia no puede establecer, y el sitio dice que la app hace una comprobación diaria de actualizaciones que puedes desactivar en los ajustes.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: App gratuita de texto a música para Windows con GPU RTX o Arc`,
+        content: [
+          `**WavePrompt es una app gratuita que crea bucles, frases cantadas y canciones a partir de un texto en un PC con Windows.** [El sitio del desarrollador](https://www.discodsp.com/waveprompt/) indica Windows 10 (versión 2004) u 11 de 64 bits, 16 GB de RAM, unos 10 GB de disco libre y una tarjeta NVIDIA GeForce RTX serie 30 o más reciente con 12 GB de memoria de vídeo o una GPU Intel Arc, y dice que funciona sin conexión tras la primera descarga de modelos.`,
+          `${factsLine('waveprompt', 'es', LABELS.es)}`,
+          `Descártala si tu PC no tiene ninguna de esas tarjetas gráficas, porque el desarrollador dice que WavePrompt funciona entonces con el procesador, que describe como mucho más lento; su [historial de versiones](https://www.discodsp.com/changelog/waveprompt/) añade que las tarjetas NVIDIA con menos de 11 GB de memoria de vídeo usan en su lugar una GPU Intel Arc o el procesador. Según el desarrollador, los pesos del modelo YuE2 predeterminado son CC BY-NC 4.0 y no se indica ninguna licencia para la app en sí; lee las licencias antes de vender una canción.`,
         ],
       },
       pick_yovoice: {
@@ -2007,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2091,8 +2187,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de música y audio con IA local para Windows: 8 opciones según la tarjeta gráfica y el formato de plug-in`,
-      description: `Ocho apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
+      headline: `Mejores apps de música y audio con IA local para Windows: 9 opciones según la tarjeta gráfica y el formato de plug-in`,
+      description: `Nueve apps de música y audio con IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli y más. Tarjeta gráfica, plug-in, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2112,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local para Windows: 8 opciones según la tarjeta gráfica y el formato de plug-in`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local para Windows: 9 opciones según la tarjeta gráfica y el formato de plug-in`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -2124,11 +2220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de música e áudio com IA local para Windows: 8 opções por placa de vídeo e formato de plug-in`,
+    title: `Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in`,
     seoTitle: `Melhores apps de música e áudio com IA local para Windows`,
-    intro: `Oito apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um PC com Windows: ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('yovoice', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')}, ${reviewLink('izotope-rx', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista é para Windows, então ordena por placa de vídeo, instalador e formato de plug-in; a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os ${N} apps de Windows marcados como music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Oito apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
-    twitterDescription: `Qual app de IA local escolher para música, stems ou reparo de áudio em um PC com Windows? Oito apps por placa de vídeo e formato de plug-in, com preço e licença dos registros dos apps.`,
+    intro: `Nove apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um PC com Windows: ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('yovoice', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')}, ${reviewLink('izotope-rx', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista é para Windows, então ordena por placa de vídeo, instalador e formato de plug-in; a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os ${N} apps de Windows marcados como music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Nove apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
+    twitterDescription: `Qual app de IA local escolher para música, stems ou reparo de áudio em um PC com Windows? Nove apps por placa de vídeo e formato de plug-in, com preço e licença dos registros dos apps.`,
     audience: `Usuários de Windows que querem criar música, separar stems ou reparar gravações com modelos que rodam no próprio PC`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2165,12 +2261,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: Separador de stems gratuito com um instalador para cada placa de vídeo`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: Estúdio de músicas gratuito com stems para placas NVIDIA`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: Estúdio gratuito com caminho CUDA e alternativa no processador`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: App gratuito de texto para música no Windows com GPU RTX ou Arc`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: Estúdio gratuito de voz e música com versões para processador, CUDA e Vulkan`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: Removedor de sons gratuito com app de Windows em beta`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratuito de amplificador de guitarra em VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: Reparo de áudio pago com plug-ins VST3, AAX e ARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Editor gratuito de vozes cantadas no Windows`, anchor: 'pick-openutau' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolher por placa de vídeo, instalador, formato de plug-in e licença`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de música e áudio para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2185,12 +2282,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de música e áudio com IA local escolhidos para Windows por placa de vídeo, instalador e formato de plug-in, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de música e áudio com IA local escolhidos para Windows por placa de vídeo, instalador e formato de plug-in, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Estes apps fazem o trabalho no seu próprio PC em vez de em um serviço web. Uma placa de vídeo (GPU) torna alguns deles práticos, um plug-in roda dentro do seu software de música e a separação de stems divide uma música pronta em partes como voz e bateria. Alguns apps também oferecem opções on-line, então confira a coluna «Execução».` },
         ],
         items: [
           `Separar stems: ${reviewLink('ultimate-vocal-remover', 'pt')}, com um instalador de Windows para cada tipo de placa de vídeo.`,
-          `Criar músicas em uma placa NVIDIA: ${reviewLink('remiqora', 'pt')} e ${reviewLink('mirli', 'pt')}; o ${reviewLink('yovoice', 'pt')} acrescenta ferramentas de fala e voz.`,
+          `Criar músicas em uma placa NVIDIA: ${reviewLink('remiqora', 'pt')} e ${reviewLink('mirli', 'pt')}; o ${reviewLink('yovoice', 'pt')} acrescenta ferramentas de fala e voz. O ${reviewLink('waveprompt', 'pt')} acrescenta loops e frases cantadas (RTX 30 ou mais nova, ou Intel Arc).`,
           `Remover um som que você descreve: ${reviewLink('audioghost-ai', 'pt')}, que tem um app de Windows em beta.`,
           `Plug-ins: ${reviewLink('neural-amp-modeler', 'pt')} (amplificadores de guitarra) e ${reviewLink('izotope-rx', 'pt')} (reparo pago); uma voz cantada a partir de notas que você escreve: ${reviewLink('openutau', 'pt')}.`,
           `Apps de fala para Windows (texto para fala, ditado) são outras tarefas e têm listas próprias.`,
@@ -2202,7 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**Confira primeiro a sua placa de vídeo e depois escolha pela tarefa.** Os desenvolvedores indicam os próprios limites, cada linha abaixo nomeia o app para testar primeiro, e a [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) cobre celulares e outros computadores.`,
         items: [
           `**Separar uma música em stems:** ${reviewLink('ultimate-vocal-remover', 'pt')}, que indica instaladores para Windows 10 e 11 para placas NVIDIA, AMD Radeon e Intel Arc e um para computadores sem placa compatível, em que ele roda no processador.`,
-          `**Músicas a partir de um texto em uma placa NVIDIA:** ${reviewLink('remiqora', 'pt')} (RTX série 20 ou mais nova) ou ${reviewLink('mirli', 'pt')}; com uma placa AMD ou Intel, o README do Mirli diz que ele roda no processador, a menos que você ative uma opção do Vulkan.`,
+          `**Músicas a partir de um texto em uma placa NVIDIA:** ${reviewLink('remiqora', 'pt')} (RTX série 20 ou mais nova) ou ${reviewLink('mirli', 'pt')}; com uma placa AMD ou Intel, o README do Mirli diz que ele roda no processador, a menos que você ative uma opção do Vulkan. **Loops e frases cantadas além de músicas, em uma placa NVIDIA série RTX 30 ou Intel Arc:** ${reviewLink('waveprompt', 'pt')}.`,
           `**Um estúdio para voz, fala e música:** ${reviewLink('yovoice', 'pt')}, que indica para Windows versões para o processador, NVIDIA CUDA e um Vulkan experimental.`,
           `**Remover um som que você descreve:** ${reviewLink('audioghost-ai', 'pt')}; o README dele indica uma placa NVIDIA com 6 GB ou mais de memória de vídeo para o modelo Small.`,
           `**Plug-ins dentro do seu software de música:** ${reviewLink('neural-amp-modeler', 'pt')} modela amplificadores de guitarra (VST3), ${reviewLink('izotope-rx', 'pt')} (pago) repara ruído e reverberação, ${reviewLink('neuralnote', 'pt')} transforma uma gravação em MIDI e ${reviewLink('sonible-smarteq', 'pt')} é um plug-in de equalizador pago que indica VST3 e AAX.`,
@@ -2235,6 +2332,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**O Mirli é um app gratuito que cria música, efeitos sonoros e fala com modelos de pesos abertos no seu próprio PC.** O [README](https://github.com/mirli-ai/soundbox) indica um instalador para Windows 10 e 11 (x64), CUDA em placas NVIDIA com alguns GB de memória de vídeo para os modelos verificados e cerca de 10 GB para o MiniMax Music 3, e o processador em placas AMD e Intel, a menos que você ative uma opção do Vulkan; [o site do desenvolvedor](https://mirli.app) diz que ele funciona off-line após a configuração.`,
           `${factsLine('mirli', 'pt', LABELS.pt)}`,
           `Pule se você quer um instalador assinado: segundo o README, o instalador de Windows ainda não é assinado, então a primeira abertura pede confirmação. Ele também marca alguns modelos como limitados por receita ou não comerciais e trata como não comercial um modelo cuja licença não consegue estabelecer, e o site diz que o app faz uma verificação diária de atualizações que você pode desativar nas configurações.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: App gratuito de texto para música no Windows com GPU RTX ou Arc`,
+        content: [
+          `**O WavePrompt é um app gratuito que cria loops, frases cantadas e músicas a partir de um texto em um PC com Windows.** [O site do desenvolvedor](https://www.discodsp.com/waveprompt/) indica Windows 10 (versão 2004) ou 11 de 64 bits, 16 GB de RAM, cerca de 10 GB de disco livre e uma placa NVIDIA GeForce RTX série 30 ou mais nova com 12 GB de memória de vídeo ou uma GPU Intel Arc, e diz que ele funciona off-line após o primeiro download de modelos.`,
+          `${factsLine('waveprompt', 'pt', LABELS.pt)}`,
+          `Pule se o seu PC não tem nenhuma dessas placas de vídeo, porque o desenvolvedor diz que o WavePrompt então roda no processador, que ele chama de muito mais lento; o [histórico de versões](https://www.discodsp.com/changelog/waveprompt/) acrescenta que placas NVIDIA com menos de 11 GB de memória de vídeo usam no lugar uma GPU Intel Arc ou o processador. Segundo o desenvolvedor, os pesos do modelo YuE2 padrão são CC BY-NC 4.0 e nenhuma licença é indicada para o app em si; leia as licenças antes de vender uma música.`,
         ],
       },
       pick_yovoice: {
@@ -2284,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2368,8 +2474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de música e áudio com IA local para Windows: 8 opções por placa de vídeo e formato de plug-in`,
-      description: `Oito apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
+      headline: `Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in`,
+      description: `Nove apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2389,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local para Windows: 8 opções por placa de vídeo e formato de plug-in`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -2401,11 +2507,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
-    seoTitle: `أفضل 8 تطبيقات موسيقى وصوت محلية لنظام Windows`,
-    intro: `ثمانية تطبيقات تغطي أهم طرق إنشاء الموسيقى أو فصل المسارات أو إصلاح الصوت بالذكاء الاصطناعي المحلي على حاسوب Windows: ${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('yovoice', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('openutau', 'ar')}. هذه القائمة لنظام Windows، لذلك ترتّب التطبيقات حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة؛ وتعرض [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) صورة أوسع. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Windows الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
-    metaDescription: `ثمانية تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
-    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار على حاسوب Windows للموسيقى أو فصل المسارات أو إصلاح الصوت؟ ثمانية تطبيقات حسب بطاقة الرسوميات وصيغة الإضافة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
+    seoTitle: `أفضل 9 تطبيقات موسيقى وصوت محلية لنظام Windows`,
+    intro: `تسعة تطبيقات تغطي أهم طرق إنشاء الموسيقى أو فصل المسارات أو إصلاح الصوت بالذكاء الاصطناعي المحلي على حاسوب Windows: ${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('yovoice', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('openutau', 'ar')}. هذه القائمة لنظام Windows، لذلك ترتّب التطبيقات حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة؛ وتعرض [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) صورة أوسع. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Windows الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
+    metaDescription: `تسعة تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
+    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار على حاسوب Windows للموسيقى أو فصل المسارات أو إصلاح الصوت؟ تسعة تطبيقات حسب بطاقة الرسوميات وصيغة الإضافة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `مستخدمو Windows الذين يريدون إنشاء الموسيقى أو فصل المسارات أو إصلاح التسجيلات بنماذج تعمل على حاسوبهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2442,12 +2548,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: أداة مجانية لفصل المسارات بمثبّت لكل بطاقة رسوميات`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: استوديو أغانٍ مجاني مع مسارات لبطاقات NVIDIA`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: استوديو مجاني بمسار CUDA وبديل على المعالج`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: تطبيق مجاني لتحويل النص إلى موسيقى على Windows مع وحدة RTX أو Arc`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: استوديو مجاني للصوت والموسيقى بإصدارات للمعالج وCUDA وVulkan`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: أداة مجانية لإزالة الأصوات بتطبيق Windows تجريبي`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: إضافة مجانية لمضخم الغيتار بصيغة VST3`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: إصلاح صوت مدفوع بإضافات VST3 وAAX وARA`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: محرر مجاني للأصوات المغنّاة على Windows`, anchor: 'pick-openutau' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة والترخيص`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الموسيقى والصوت لنظام Windows في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2462,12 +2569,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي اختيرت لنظام Windows حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة، مع السعر والمنصات والترخيص من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي اختيرت لنظام Windows حسب بطاقة الرسوميات والمثبّت وصيغة الإضافة، مع السعر والمنصات والترخيص من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `تؤدي هذه التطبيقات عملها على حاسوبك بدل خدمة ويب. تجعل بطاقة الرسوميات (GPU) بعضها عمليًا، وتعمل الإضافة داخل برنامج الموسيقى لديك، ويقسّم فصل المسارات أغنية جاهزة إلى أجزاء مثل الصوت والطبول. وتقدّم بعض التطبيقات خيارات عبر الإنترنت أيضًا، فراجع عمود «التشغيل».` },
         ],
         items: [
           `فصل المسارات: ${reviewLink('ultimate-vocal-remover', 'ar')}، بمثبّت لنظام Windows لكل نوع من بطاقات الرسوميات.`,
-          `إنشاء الأغاني على بطاقة NVIDIA: ${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')}؛ ويضيف ${reviewLink('yovoice', 'ar')} أدوات للكلام والصوت.`,
+          `إنشاء الأغاني على بطاقة NVIDIA: ${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')}؛ ويضيف ${reviewLink('yovoice', 'ar')} أدوات للكلام والصوت. ويضيف ${reviewLink('waveprompt', 'ar')} مقاطع متكررة وعبارات غنائية (RTX 30 فأحدث أو Intel Arc).`,
           `إزالة صوت تصفه: ${reviewLink('audioghost-ai', 'ar')}، وله تطبيق Windows تجريبي.`,
           `الإضافات: ${reviewLink('neural-amp-modeler', 'ar')} (مضخمات الغيتار) و${reviewLink('izotope-rx', 'ar')} (إصلاح مدفوع)؛ وصوت مغنّى من نوتات تكتبها: ${reviewLink('openutau', 'ar')}.`,
           `تطبيقات الكلام لنظام Windows (تحويل النص إلى كلام والإملاء) مهام مختلفة ولها قوائمها الخاصة.`,
@@ -2479,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**تحقق من بطاقة الرسوميات أولًا، ثم اختر حسب المهمة.** يذكر المطوّرون حدودهم بأنفسهم، ويسمّي كل سطر أدناه التطبيق الذي تجرّبه أولًا، وتغطي [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) الهواتف والحواسيب الأخرى.`,
         items: [
           `**فصل أغنية إلى مسارات:** ${reviewLink('ultimate-vocal-remover', 'ar')}، ويذكر مثبّتات لنظام Windows 10 و11 لبطاقات NVIDIA وAMD Radeon وIntel Arc، ومثبّتًا للحواسيب التي بلا بطاقة مدعومة، حيث يعمل على المعالج.`,
-          `**أغانٍ من نص على بطاقة NVIDIA:** ${reviewLink('remiqora', 'ar')} (RTX من السلسلة 20 فأحدث) أو ${reviewLink('mirli', 'ar')}؛ ومع بطاقة AMD أو Intel يقول ملف README الخاص بـ Mirli إنه يعمل على المعالج ما لم تضبط خيار Vulkan.`,
+          `**أغانٍ من نص على بطاقة NVIDIA:** ${reviewLink('remiqora', 'ar')} (RTX من السلسلة 20 فأحدث) أو ${reviewLink('mirli', 'ar')}؛ ومع بطاقة AMD أو Intel يقول ملف README الخاص بـ Mirli إنه يعمل على المعالج ما لم تضبط خيار Vulkan. **مقاطع متكررة وعبارات غنائية إلى جانب الأغاني على بطاقة NVIDIA من السلسلة RTX 30 أو Intel Arc:** ${reviewLink('waveprompt', 'ar')}.`,
           `**استوديو واحد للصوت والكلام والموسيقى:** ${reviewLink('yovoice', 'ar')}، ويذكر لنظام Windows إصدارات للمعالج وNVIDIA CUDA وVulkan التجريبي.`,
           `**إزالة صوت تصفه:** ${reviewLink('audioghost-ai', 'ar')}؛ ويذكر ملف README الخاص به بطاقة NVIDIA بذاكرة فيديو 6 غيغابايت أو أكثر لنموذج Small.`,
           `**إضافات داخل برنامج الموسيقى لديك:** ${reviewLink('neural-amp-modeler', 'ar')} يحاكي مضخمات الغيتار (VST3)، و${reviewLink('izotope-rx', 'ar')} (مدفوع) يُصلح الضجيج والصدى، و${reviewLink('neuralnote', 'ar')} يحوّل التسجيل إلى MIDI، و${reviewLink('sonible-smarteq', 'ar')} إضافة معادل مدفوعة تذكر VST3 وAAX.`,
@@ -2512,6 +2619,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli تطبيق مجاني يُنشئ الموسيقى والمؤثرات الصوتية والكلام بنماذج مفتوحة الأوزان على حاسوبك.** يذكر ملف [README](https://github.com/mirli-ai/soundbox) مثبّتًا لنظام Windows 10 و11 (x64)، وتقنية CUDA على بطاقات NVIDIA بذاكرة فيديو من بضعة غيغابايت للنماذج المتحقق منها ونحو 10 غيغابايت لـ MiniMax Music 3، والمعالج على بطاقات AMD وIntel ما لم تضبط خيار Vulkan؛ ويقول [موقع المطوّر](https://mirli.app) إنه يعمل دون اتصال بعد الإعداد.`,
           `${factsLine('mirli', 'ar', LABELS.ar)}`,
           `تجاوزه إذا أردت مثبّتًا موقّعًا: يذكر README أن مثبّت Windows غير موقّع بعد، لذا يطلب التشغيل الأول تأكيدك. ويصنّف أيضًا بعض النماذج على أنها محدودة بالإيرادات أو غير تجارية، ويعامل النموذج الذي لا يستطيع تحديد ترخيصه على أنه غير تجاري، ويقول الموقع إن التطبيق يتحقق يوميًا من التحديثات ويمكنك إيقاف ذلك من الإعدادات.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: تطبيق مجاني لتحويل النص إلى موسيقى على Windows مع وحدة RTX أو Arc`,
+        content: [
+          `**WavePrompt تطبيق مجاني يُنشئ مقاطع متكررة وعبارات غنائية وأغانيَ من نص على حاسوب Windows.** يذكر [موقع المطوّر](https://www.discodsp.com/waveprompt/) نظام Windows 10 (الإصدار 2004) أو 11 بنسخة 64 بت، و16 غيغابايت من الذاكرة العشوائية ونحو 10 غيغابايت من المساحة الحرة على القرص، وبطاقة NVIDIA GeForce RTX من السلسلة 30 فأحدث بذاكرة فيديو 12 غيغابايت أو وحدة Intel Arc، ويقول إنه يعمل دون اتصال بعد التنزيل الأول للنماذج.`,
+          `${factsLine('waveprompt', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا لم يكن في حاسوبك إحدى هاتين البطاقتين، لأن المطوّر يقول إن WavePrompt يعمل حينئذٍ على المعالج الذي يصفه بأنه أبطأ بكثير؛ ويضيف [سجل الإصدارات](https://www.discodsp.com/changelog/waveprompt/) أن بطاقات NVIDIA ذات ذاكرة الفيديو الأقل من 11 غيغابايت تستخدم بدلًا منها وحدة Intel Arc أو المعالج. يقول المطوّر إن أوزان نموذج YuE2 الافتراضي بترخيص CC BY-NC 4.0 ولا يُذكر ترخيص للتطبيق نفسه، فاقرأ التراخيص قبل بيع أي أغنية.`,
         ],
       },
       pick_yovoice: {
@@ -2561,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2645,8 +2761,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
-      description: `ثمانية تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
+      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`,
+      description: `تسعة تطبيقات موسيقى وصوت محلية لنظام Windows: Ultimate Vocal Remover وRemiqora وMirli وغيرها. قارن بطاقة الرسوميات وصيغة الإضافة والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2666,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات حسب بطاقة الرسوميات وصيغة الإضافة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },
@@ -2678,11 +2794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 8선`,
-    seoTitle: `Windows용 로컬 AI 음악·오디오 앱 추천: 8선`,
-    intro: `Windows PC에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다. ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('yovoice', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 Windows 전용이므로 그래픽 카드, 설치 파일, 플러그인 형식에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Windows 앱 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `Windows용 로컬 AI 음악·오디오 앱 8개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
-    twitterDescription: `Windows PC에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 그래픽 카드와 플러그인 형식별 8개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.`,
+    title: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선`,
+    seoTitle: `Windows용 로컬 AI 음악·오디오 앱 추천: 9선`,
+    intro: `Windows PC에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('yovoice', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 Windows 전용이므로 그래픽 카드, 설치 파일, 플러그인 형식에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Windows 앱 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `Windows용 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
+    twitterDescription: `Windows PC에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 그래픽 카드와 플러그인 형식별 9개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.`,
     audience: `자신의 PC에서 실행되는 모델로 음악을 만들고 스템을 분리하거나 녹음을 복원하려는 Windows 사용자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2719,12 +2835,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('ultimate-vocal-remover').name}: 그래픽 카드마다 설치 파일이 있는 무료 스템 분리 앱`, anchor: 'pick-ultimate-vocal-remover' },
       { label: `${toolOf('remiqora').name}: NVIDIA 카드용 무료 작곡 스튜디오(스템 포함)`, anchor: 'pick-remiqora' },
       { label: `${toolOf('mirli').name}: CUDA 경로와 프로세서 대체 경로가 있는 무료 스튜디오`, anchor: 'pick-mirli' },
+      { label: `${toolOf('waveprompt').name}: RTX 또는 Arc GPU가 있는 Windows용 무료 텍스트 음악 생성 앱`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('yovoice').name}: CPU, CUDA, Vulkan 버전이 있는 무료 음성·음악 스튜디오`, anchor: 'pick-yovoice' },
       { label: `${toolOf('audioghost-ai').name}: 베타 Windows 앱이 있는 무료 소리 제거 앱`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('neural-amp-modeler').name}: VST3 형식의 무료 기타 앰프 플러그인`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('izotope-rx').name}: VST3, AAX, ARA 플러그인을 갖춘 유료 오디오 복원 소프트웨어`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('openutau').name}: Windows에서 쓰는 무료 노래 목소리 편집기`, anchor: 'pick-openutau' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
       { label: `그래픽 카드, 설치 파일, 플러그인 형식, 라이선스로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 음악·오디오 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2739,12 +2856,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows용 로컬 AI 음악·오디오 앱 8개를 그래픽 카드, 설치 파일, 플러그인 형식에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Windows용 로컬 AI 음악·오디오 앱 9개를 그래픽 카드, 설치 파일, 플러그인 형식에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `이 앱들은 웹 서비스가 아니라 사용자의 PC에서 작업을 처리합니다. 그래픽 카드(GPU)가 있으면 실용적인 앱이 있고, 플러그인은 음악 소프트웨어 안에서 실행되며, 스템 분리는 완성된 곡을 보컬, 드럼 같은 부분으로 나누는 것입니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.` },
         ],
         items: [
           `스템 분리: ${reviewLink('ultimate-vocal-remover', 'ko')}, 그래픽 카드 종류마다 Windows용 설치 파일이 있습니다.`,
-          `NVIDIA 카드에서 곡 생성: ${reviewLink('remiqora', 'ko')}와 ${reviewLink('mirli', 'ko')}. ${reviewLink('yovoice', 'ko')}는 음성과 목소리 도구를 더합니다.`,
+          `NVIDIA 카드에서 곡 생성: ${reviewLink('remiqora', 'ko')}와 ${reviewLink('mirli', 'ko')}. ${reviewLink('yovoice', 'ko')}는 음성과 목소리 도구를 더합니다. ${reviewLink('waveprompt', 'ko')}는 루프와 보컬 구절을 더합니다(RTX 30 이상 또는 Intel Arc).`,
           `말로 설명한 소리 제거: ${reviewLink('audioghost-ai', 'ko')}, 베타 Windows 앱이 있습니다.`,
           `플러그인: ${reviewLink('neural-amp-modeler', 'ko')}(기타 앰프)와 ${reviewLink('izotope-rx', 'ko')}(유료 복원). 직접 쓴 음표로 노래하는 목소리: ${reviewLink('openutau', 'ko')}.`,
           `Windows용 음성 앱(텍스트 음성 변환, 받아쓰기)은 다른 작업이며 각각 전용 목록이 있습니다.`,
@@ -2756,7 +2873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**먼저 그래픽 카드를 확인한 다음 작업에 따라 고르십시오.** 각 앱의 제한은 개발자가 직접 밝히고 있으며, 아래 각 줄은 먼저 써 볼 앱을 알려 줍니다. 휴대폰과 다른 컴퓨터는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오.`,
         items: [
           `**곡을 스템으로 나누기:** ${reviewLink('ultimate-vocal-remover', 'ko')}. NVIDIA, AMD Radeon, Intel Arc 카드용 Windows 10, 11 설치 파일과, 지원되는 카드가 없는 컴퓨터를 위해 프로세서에서 실행되는 설치 파일을 안내합니다.`,
-          `**NVIDIA 카드에서 텍스트로 곡 만들기:** ${reviewLink('remiqora', 'ko')}(RTX 20 시리즈 이상) 또는 ${reviewLink('mirli', 'ko')}. AMD나 Intel 카드에서는 Mirli README에 따르면 Vulkan 옵션을 설정하지 않는 한 프로세서에서 실행됩니다.`,
+          `**NVIDIA 카드에서 텍스트로 곡 만들기:** ${reviewLink('remiqora', 'ko')}(RTX 20 시리즈 이상) 또는 ${reviewLink('mirli', 'ko')}. AMD나 Intel 카드에서는 Mirli README에 따르면 Vulkan 옵션을 설정하지 않는 한 프로세서에서 실행됩니다. **NVIDIA RTX 30 시리즈 또는 Intel Arc 카드에서 곡뿐 아니라 루프와 보컬 구절까지:** ${reviewLink('waveprompt', 'ko')}.`,
           `**음성, 목소리, 음악을 한 스튜디오에서:** ${reviewLink('yovoice', 'ko')}, Windows용으로 CPU, NVIDIA CUDA, 실험적 Vulkan 버전을 안내합니다.`,
           `**말로 설명한 소리 제거:** ${reviewLink('audioghost-ai', 'ko')}. README는 Small 모델에 비디오 메모리 6 GB 이상의 NVIDIA 카드를 명시합니다.`,
           `**음악 소프트웨어 안의 플러그인:** ${reviewLink('neural-amp-modeler', 'ko')}는 기타 앰프를 모델링하고(VST3), ${reviewLink('izotope-rx', 'ko')}(유료)는 노이즈와 잔향을 복원하며, ${reviewLink('neuralnote', 'ko')}는 녹음을 MIDI로 바꾸고, ${reviewLink('sonible-smarteq', 'ko')}는 VST3와 AAX를 명시한 유료 이퀄라이저 플러그인입니다.`,
@@ -2789,6 +2906,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mirli는 오픈 웨이트 모델로 사용자의 PC에서 음악, 효과음, 음성을 만드는 무료 앱입니다.** [README](https://github.com/mirli-ai/soundbox)는 Windows 10, 11(x64) 설치 파일, 검증된 모델에는 몇 GB의 비디오 메모리를 쓰는 NVIDIA 카드의 CUDA(MiniMax Music 3는 약 10 GB), 그리고 Vulkan 옵션을 설정하지 않는 한 AMD와 Intel 카드에서는 프로세서를 안내하며, [개발자 사이트](https://mirli.app)는 설정 후 오프라인으로 동작한다고 밝힙니다.`,
           `${factsLine('mirli', 'ko', LABELS.ko)}`,
           `서명된 설치 파일을 원한다면 건너뛰십시오. README에 따르면 Windows 설치 파일은 아직 서명되지 않아 첫 실행 때 확인을 요구합니다. 또한 일부 모델은 매출에 따른 제한이 있거나 비상업용이며, 라이선스를 확인할 수 없는 모델은 비상업용으로 취급됩니다. 사이트는 앱이 하루에 한 번 업데이트를 확인하며 설정에서 끌 수 있다고도 밝힙니다.`,
+        ],
+      },
+      pick_waveprompt: {
+        id: 'pick-waveprompt',
+        title: `${toolOf('waveprompt').name}: RTX 또는 Arc GPU가 있는 Windows용 무료 텍스트 음악 생성 앱`,
+        content: [
+          `**WavePrompt는 Windows PC에서 텍스트 프롬프트로 루프, 보컬 구절, 곡을 만드는 무료 앱입니다.** [개발자 사이트](https://www.discodsp.com/waveprompt/)는 64비트 Windows 10(버전 2004) 또는 11, 16 GB RAM, 약 10 GB의 여유 디스크 공간, 비디오 메모리 12 GB의 NVIDIA GeForce RTX 30 시리즈 이상 카드 또는 Intel Arc GPU를 안내하고, 처음 모델을 내려받은 뒤에는 오프라인으로 동작한다고 밝힙니다.`,
+          `${factsLine('waveprompt', 'ko', LABELS.ko)}`,
+          `두 그래픽 카드가 모두 없다면 건너뛰십시오. 개발자에 따르면 이때 WavePrompt는 프로세서에서 실행되며 훨씬 느리다고 합니다. [버전 기록](https://www.discodsp.com/changelog/waveprompt/)에는 비디오 메모리가 11 GB 미만인 NVIDIA 카드는 Intel Arc GPU나 프로세서를 대신 쓴다고 덧붙여 있습니다. 개발자에 따르면 기본 YuE2 모델의 가중치는 CC BY-NC 4.0이고 앱 자체의 라이선스는 밝혀져 있지 않으니, 곡을 판매하기 전에 라이선스를 확인하십시오.`,
         ],
       },
       pick_yovoice: {
@@ -2838,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 9개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2922,8 +3048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 8선`,
-      description: `Windows용 로컬 AI 음악·오디오 앱 8개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
+      headline: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선`,
+      description: `Windows용 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2943,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows' },
       ],
     },
   },

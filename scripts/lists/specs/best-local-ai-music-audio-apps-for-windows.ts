@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-music-audio-apps-for-windows/ko'
 // Picks chosen for Windows: graphics card (NVIDIA CUDA, AMD, Intel, processor only), installer type and signing notes, VST3/AAX plug-in format (no AU on Windows); each read on the maker's own page on 2026-12-26.
 // AudioSmith is Mac-only and not on this list. Speech apps (text to speech, voice cloning, dictation) have their own lists; this page stays on music, stems, audio repair and sung voices.
 export const en: ListCopy = {
-  title: 'Best Local AI Music and Audio Apps for Windows: 8 Picks by Graphics Card and Plug-In Format',
-  seoTitle: 'Best Local AI Music and Audio Apps for Windows: 8 Picks',
-  metaDescription: 'Eight local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.',
-  twitterDescription: 'Which local AI app should you pick for music, stems or audio repair on a Windows PC? Eight apps by graphics card and plug-in format, with price and licence from the app records.',
-  intro: 'Eight apps cover the main ways to make music, split stems or repair audio with local AI on a Windows PC: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} and {app:openutau}. This list is for Windows, so it sorts by graphics card, installer and plug-in format; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged music-audio or stem-separation-cleanup.',
+  title: 'Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format',
+  seoTitle: 'Best Local AI Music and Audio Apps for Windows: 9 Picks',
+  metaDescription: 'Nine local AI music and audio apps for Windows: Ultimate Vocal Remover, Remiqora, Mirli and more. Graphics card, plug-in format, price and licence.',
+  twitterDescription: 'Which local AI app should you pick for music, stems or audio repair on a Windows PC? Nine apps by graphics card and plug-in format, with price and licence from the app records.',
+  intro: 'Nine apps cover the main ways to make music, split stems or repair audio with local AI on a Windows PC: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} and {app:openutau}. This list is for Windows, so it sorts by graphics card, installer and plug-in format; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged music-audio or stem-separation-cleanup.',
   audience: 'Windows users who want to generate music, split stems or repair recordings with models that run on their own PC',
   readTime: '7 min read',
   primaryTerm: 'local AI music apps for Windows',
@@ -35,11 +35,11 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI music and audio apps are picked for Windows by graphics card, installer and plug-in format, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine local AI music and audio apps are picked for Windows by graphics card, installer and plug-in format, with price, platforms and licence read from each app’s directory record.',
     plain: 'These apps do their work on your own PC instead of on a web service. A graphics card (GPU) makes some of them practical, a plug-in runs inside your music software, and stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.',
     items: [
       'Split stems: {app:ultimate-vocal-remover}, with a Windows installer for each type of graphics card.',
-      'Generate songs on an NVIDIA card: {app:remiqora} and {app:mirli}; {app:yovoice} adds speech and voice tools.',
+      'Generate songs on an NVIDIA card: {app:remiqora} and {app:mirli}; {app:yovoice} adds speech and voice tools. {app:waveprompt} adds loops and vocal phrases (RTX 30 or newer, or Intel Arc).',
       'Remove a sound you describe: {app:audioghost-ai}, which has a beta Windows app.',
       'Plug-ins: {app:neural-amp-modeler} (guitar amps) and {app:izotope-rx} (paid repair); a sung voice from notes you write: {app:openutau}.',
       'Speech apps for Windows (text to speech, dictation) are different jobs and have their own lists.',
@@ -50,7 +50,7 @@ export const en: ListCopy = {
     text: '**Check your graphics card first, then pick by job.** The makers state their own limits, each line below names the app to try first, and the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) covers phones and other computers.',
     items: [
       '**Splitting a song into stems:** {app:ultimate-vocal-remover}, which lists Windows 10 and 11 installers for NVIDIA, AMD Radeon and Intel Arc cards and one for computers with no supported card, where it runs on the processor.',
-      '**Songs from a text prompt on an NVIDIA card:** {app:remiqora} (RTX 20-series or newer) or {app:mirli}; with an AMD or Intel card, Mirli’s README says it runs on the processor unless you set a Vulkan option.',
+      '**Songs from a text prompt on an NVIDIA card:** {app:remiqora} (RTX 20-series or newer) or {app:mirli}; with an AMD or Intel card, Mirli’s README says it runs on the processor unless you set a Vulkan option. **Loops and vocal phrases as well as songs, on an NVIDIA RTX 30-series or Intel Arc card:** {app:waveprompt}.',
       '**One studio for voice, speech and music:** {app:yovoice}, which lists CPU, NVIDIA CUDA and experimental Vulkan builds for Windows.',
       '**Removing a sound you describe:** {app:audioghost-ai}; its README lists an NVIDIA card with 6 GB or more of video memory for the Small model.',
       '**Plug-ins inside your music software:** {app:neural-amp-modeler} models guitar amps (VST3), {app:izotope-rx} (paid) repairs noise and reverb, {app:neuralnote} turns a recording into MIDI, and {app:sonible-smarteq} is a paid equalizer plug-in that lists VST3 and AAX.',
@@ -79,6 +79,13 @@ export const en: ListCopy = {
       bestFor: 'Music on an NVIDIA card',
       why: '**Mirli is a free app that makes music, sound effects and speech with open-weight models on your own PC.** Its [README](https://github.com/mirli-ai/soundbox) lists a Windows 10 and 11 (x64) installer, CUDA on NVIDIA cards with a few GB of video memory for the verified models and about 10 GB for MiniMax Music 3, and the processor on AMD and Intel cards unless you set a Vulkan option; [the maker’s site](https://mirli.app) says it works offline after setup.',
       skip: 'Skip it if you want a signed installer: the README says the Windows installer is not signed yet, so the first launch asks you to confirm. It also marks some models as limited by revenue or as non-commercial and treats a model whose licence it cannot establish as non-commercial, and the site says the app makes a daily update check that you can turn off in Settings.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'Free Text-to-Music App for Windows With an RTX or Arc GPU',
+      bestFor: 'Loops, vocal phrases and songs from text',
+      why: '**WavePrompt is a free app that makes loops, vocal phrases and songs from a text prompt on a Windows PC.** [The maker’s site](https://www.discodsp.com/waveprompt/) lists Windows 10 (version 2004) or 11 in 64-bit, 16 GB of RAM, about 10 GB of free disk and an NVIDIA GeForce RTX 30 series or newer card with 12 GB of video memory or an Intel Arc GPU, and says it works offline after the first model download.',
+      skip: 'Skip it if your PC has neither of those graphics cards, because the maker says WavePrompt then runs on the processor, which it calls much slower; its [version history](https://www.discodsp.com/changelog/waveprompt/) adds that NVIDIA cards with less than 11 GB of video memory use an Intel Arc GPU or the processor instead. The maker says the default YuE2 weights are CC BY-NC 4.0 and no licence for the app itself is stated, so read the licences before you sell a song.',
     },
     {
       slug: 'yovoice',
@@ -117,7 +124,7 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

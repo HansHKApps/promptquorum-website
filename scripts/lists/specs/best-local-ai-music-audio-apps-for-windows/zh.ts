@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地AI音乐与音频应用推荐：8款按显卡和插件格式挑选的选择',
-  seoTitle: 'Windows 本地AI音乐与音频应用：作曲分轨8款',
-  metaDescription: '本文介绍8款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。',
-  twitterDescription: '在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？8款应用按显卡和插件格式介绍，价格与许可证来自应用记录。',
-  intro: '下面8款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:ultimate-vocal-remover}、{app:remiqora}、{app:mirli}、{app:yovoice}、{app:audioghost-ai}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 {N} 款 Windows 应用。',
+  title: 'Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择',
+  seoTitle: 'Windows 本地AI音乐与音频应用：作曲分轨9款',
+  metaDescription: '本文介绍9款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。',
+  twitterDescription: '在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按显卡和插件格式介绍，价格与许可证来自应用记录。',
+  intro: '下面9款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:ultimate-vocal-remover}、{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:yovoice}、{app:audioghost-ai}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 {N} 款 Windows 应用。',
   audience: '想用在自己电脑上运行的模型生成音乐、分离分轨或修复录音的 Windows 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Windows 本地AI音乐应用',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '9款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: '这些应用在你自己的电脑上完成工作，而不是在网络服务上。显卡（GPU）让其中一些应用变得实用，插件在你的音乐软件里运行，分轨则把一首成品歌曲拆成人声和鼓等部分。有些应用还提供在线选项，所以请查看“运行方式”一列。',
     items: [
       '分离分轨：{app:ultimate-vocal-remover}，为每种显卡类型提供 Windows 安装包。',
-      'NVIDIA 显卡上生成歌曲：{app:remiqora} 和 {app:mirli}；{app:yovoice} 还提供语音和声音工具。',
+      'NVIDIA 显卡上生成歌曲：{app:remiqora} 和 {app:mirli}；{app:yovoice} 还提供语音和声音工具。 {app:waveprompt} 还能生成循环片段和人声乐句（RTX 30 或更新，或 Intel Arc）。',
       '去掉你描述的声音：{app:audioghost-ai}，有测试版 Windows 应用。',
       '插件：{app:neural-amp-modeler}（吉他音箱）和 {app:izotope-rx}（付费修复）；用你写的音符生成歌声：{app:openutau}。',
       'Windows 上的语音应用（文字转语音、听写）是另一类任务，有各自的列表。',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**先确认你的显卡，再按任务挑选。**各开发者会说明自己的限制，下面每一行给出建议先试的应用，手机和其他电脑请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。',
     items: [
       '**把歌曲拆成分轨：**{app:ultimate-vocal-remover}，列出了面向 NVIDIA、AMD Radeon、Intel Arc 显卡的 Windows 10 和 11 安装包，以及面向没有受支持显卡的电脑的安装包（在 CPU 上运行）。',
-      '**NVIDIA 显卡上根据文字生成歌曲：**{app:remiqora}（RTX 20 系列或更新）或 {app:mirli}；用 AMD 或 Intel 显卡时，Mirli 的 README 说除非设置 Vulkan 选项，否则在 CPU 上运行。',
+      '**NVIDIA 显卡上根据文字生成歌曲：**{app:remiqora}（RTX 20 系列或更新）或 {app:mirli}；用 AMD 或 Intel 显卡时，Mirli 的 README 说除非设置 Vulkan 选项，否则在 CPU 上运行。 **在 NVIDIA RTX 30 系列或 Intel Arc 显卡上除歌曲外还生成循环片段和人声乐句：**{app:waveprompt}。',
       '**一个工作室里做声音、语音和音乐：**{app:yovoice}，为 Windows 列出了 CPU、NVIDIA CUDA 和实验性 Vulkan 版本。',
       '**去掉你描述的声音：**{app:audioghost-ai}；其 README 为 Small 模型列出显存 6 GB 或以上的 NVIDIA 显卡。',
       '**音乐软件里的插件：**{app:neural-amp-modeler} 模拟吉他音箱（VST3），{app:izotope-rx}（付费）修复噪声和混响，{app:neuralnote} 把录音转成 MIDI，{app:sonible-smarteq} 是列出 VST3 和 AAX 的付费均衡器插件。',
@@ -68,6 +68,13 @@ export const copy: ListCopy = {
       bestFor: 'NVIDIA 显卡上做音乐',
       why: '**Mirli 是一款免费应用，用开放权重模型在你自己的电脑上生成音乐、音效和语音。** 它的 [README](https://github.com/mirli-ai/soundbox) 列出 Windows 10 和 11（x64）安装包，NVIDIA 显卡上使用 CUDA（已验证的模型需要几 GB 显存，MiniMax Music 3 约需 10 GB），AMD 和 Intel 显卡则在 CPU 上运行，除非设置 Vulkan 选项；[开发者网站](https://mirli.app)说设置完成后可离线运行。',
       skip: '如果你想要已签名的安装包，请跳过：README 说 Windows 安装包尚未签名，所以首次启动会要求你确认。它还把部分模型标为受收入限制或仅限非商业，并把无法确认许可证的模型按非商业处理；网站还说应用每天会检查一次更新，你可以在设置中关闭。',
+    },
+    {
+      slug: 'waveprompt',
+      role: '面向配备 RTX 或 Arc GPU 的 Windows 的免费文字生成音乐应用',
+      bestFor: '根据文字生成循环片段、人声乐句和歌曲',
+      why: '**WavePrompt 是一款免费应用，可在 Windows 电脑上根据文字提示生成循环片段、人声乐句和歌曲。** [开发者网站](https://www.discodsp.com/waveprompt/)列出 64 位 Windows 10（2004 版）或 11、16 GB 内存、约 10 GB 可用磁盘空间，以及显存 12 GB 的 NVIDIA GeForce RTX 30 系列或更新显卡，或 Intel Arc GPU，并说首次下载模型后可离线运行。',
+      skip: '如果你的电脑没有这两类显卡，请跳过：开发者称此时 WavePrompt 在 CPU 上运行，并称其慢得多；其[版本记录](https://www.discodsp.com/changelog/waveprompt/)补充说，显存不足 11 GB 的 NVIDIA 显卡会改用 Intel Arc GPU 或 CPU。开发者称默认的 YuE2 模型权重为 CC BY-NC 4.0，应用本身的许可证未说明，出售歌曲前请先阅读许可证。',
     },
     {
       slug: 'yovoice',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
