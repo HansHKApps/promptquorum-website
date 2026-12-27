@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 8 Empfehlungen nach Grafikkarte und Plug-in-Format',
-  seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 8 Tipps',
-  metaDescription: 'Acht lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.',
-  twitterDescription: 'Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Acht Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} und {app:openutau}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
+  title: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Empfehlungen nach Grafikkarte und Plug-in-Format',
+  seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Windows: 9 Tipps',
+  metaDescription: 'Neun lokale KI-Musik- und Audio-Apps für Windows: Ultimate Vocal Remover, Remiqora, Mirli u. a. Grafikkarte, Plug-in-Format, Preis und Lizenz.',
+  twitterDescription: 'Welche lokale KI-App passt auf Ihren Windows-PC, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Neun Apps nach Grafikkarte und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} und {app:openutau}. Diese Liste gilt für Windows und sortiert deshalb nach Grafikkarte, Installationspaket und Plug-in-Format; die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Windows-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
   audience: 'Windows-Nutzer, die mit Modellen auf dem eigenen PC Musik erzeugen, Stems trennen oder Aufnahmen reparieren möchten',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'lokale KI-Musik-Apps für Windows',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun lokale KI-Musik- und Audio-Apps, für Windows nach Grafikkarte, Installationspaket und Plug-in-Format ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diese Apps erledigen ihre Arbeit auf Ihrem eigenen PC statt bei einem Webdienst. Eine Grafikkarte (GPU) macht manche von ihnen erst praktikabel, ein Plug-in läuft innerhalb Ihrer Musiksoftware, und Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Stems trennen: {app:ultimate-vocal-remover}, mit einem Windows-Installationspaket für jeden Grafikkartentyp.',
-      'Songs auf einer NVIDIA-Karte erzeugen: {app:remiqora} und {app:mirli}; {app:yovoice} ergänzt Sprach- und Stimmwerkzeuge.',
+      'Songs auf einer NVIDIA-Karte erzeugen: {app:remiqora} und {app:mirli}; {app:yovoice} ergänzt Sprach- und Stimmwerkzeuge. {app:waveprompt} ergänzt Loops und Gesangsphrasen (RTX 30 oder neuer oder Intel Arc).',
       'Einen beschriebenen Klang entfernen: {app:audioghost-ai}, mit einer Beta-App für Windows.',
       'Plug-ins: {app:neural-amp-modeler} (Gitarrenverstärker) und {app:izotope-rx} (kostenpflichtige Reparatur); eine Gesangsstimme aus Noten, die Sie schreiben: {app:openutau}.',
       'Sprach-Apps für Windows (Text-to-Speech, Diktat) sind andere Aufgaben und haben eigene Listen.',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**Prüfen Sie zuerst Ihre Grafikkarte und wählen Sie dann nach Aufgabe.** Die Hersteller nennen ihre Grenzen selbst, jede Zeile unten nennt die App, die Sie zuerst ausprobieren sollten, und die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) deckt Smartphones und andere Computer ab.',
     items: [
       '**Einen Song in Stems trennen:** {app:ultimate-vocal-remover}, mit Installationspaketen für Windows 10 und 11 für NVIDIA-, AMD-Radeon- und Intel-Arc-Karten und einem für Computer ohne unterstützte Karte, auf denen es auf dem Prozessor läuft.',
-      '**Songs aus einem Textprompt auf einer NVIDIA-Karte:** {app:remiqora} (RTX 20-Serie oder neuer) oder {app:mirli}; bei einer AMD- oder Intel-Karte läuft Mirli laut README auf dem Prozessor, sofern Sie keine Vulkan-Option setzen.',
+      '**Songs aus einem Textprompt auf einer NVIDIA-Karte:** {app:remiqora} (RTX 20-Serie oder neuer) oder {app:mirli}; bei einer AMD- oder Intel-Karte läuft Mirli laut README auf dem Prozessor, sofern Sie keine Vulkan-Option setzen. **Loops und Gesangsphrasen sowie Songs auf einer NVIDIA-Karte der RTX-30-Serie oder einer Intel-Arc-Karte:** {app:waveprompt}.',
       '**Ein Studio für Stimme, Sprache und Musik:** {app:yovoice}, das für Windows CPU-, NVIDIA-CUDA- und experimentelle Vulkan-Versionen nennt.',
       '**Einen beschriebenen Klang entfernen:** {app:audioghost-ai}; laut README nennt es eine NVIDIA-Karte mit 6 GB oder mehr Grafikspeicher für das Modell Small.',
       '**Plug-ins in Ihrer Musiksoftware:** {app:neural-amp-modeler} bildet Gitarrenverstärker nach (VST3), {app:izotope-rx} (kostenpflichtig) repariert Rauschen und Hall, {app:neuralnote} wandelt eine Aufnahme in MIDI um, und {app:sonible-smarteq} ist ein kostenpflichtiges Equalizer-Plug-in, das VST3 und AAX nennt.',
@@ -68,6 +68,13 @@ export const copy: ListCopy = {
       bestFor: 'Musik auf einer NVIDIA-Karte',
       why: '**Mirli ist eine kostenlose App, die mit Open-Weight-Modellen auf Ihrem eigenen PC Musik, Soundeffekte und Sprache erzeugt.** Die [README](https://github.com/mirli-ai/soundbox) nennt ein Installationspaket für Windows 10 und 11 (x64), CUDA auf NVIDIA-Karten mit einigen GB Grafikspeicher für die geprüften Modelle und etwa 10 GB für MiniMax Music 3 sowie den Prozessor bei AMD- und Intel-Karten, sofern Sie keine Vulkan-Option setzen; die [Website des Herstellers](https://mirli.app) sagt, dass sie nach der Einrichtung offline arbeitet.',
       skip: 'Verzichten Sie darauf, wenn Sie ein signiertes Installationspaket wollen: Laut README ist das Windows-Installationspaket noch nicht signiert, sodass der erste Start eine Bestätigung verlangt. Außerdem kennzeichnet die README manche Modelle als umsatzabhängig begrenzt oder nicht kommerziell und behandelt ein Modell, dessen Lizenz sie nicht klären kann, als nicht kommerziell; die Website sagt zudem, dass die App einmal täglich nach Updates fragt, was Sie in den Einstellungen abschalten können.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'Kostenlose Text-zu-Musik-App für Windows mit RTX- oder Arc-GPU',
+      bestFor: 'Loops, Gesangsphrasen und Songs aus Text',
+      why: '**WavePrompt ist eine kostenlose App, die auf einem Windows-PC aus einem Textprompt Loops, Gesangsphrasen und Songs erzeugt.** Die [Website des Herstellers](https://www.discodsp.com/waveprompt/) nennt Windows 10 (Version 2004) oder 11 in 64 Bit, 16 GB Arbeitsspeicher, etwa 10 GB freien Speicherplatz und eine NVIDIA GeForce RTX der 30er-Serie oder neuer mit 12 GB Grafikspeicher oder eine Intel-Arc-GPU und sagt, dass die App nach dem ersten Modell-Download offline arbeitet.',
+      skip: 'Verzichten Sie darauf, wenn Ihr PC keine dieser Grafikkarten hat, denn laut Hersteller läuft WavePrompt dann auf dem Prozessor, was er als deutlich langsamer bezeichnet; die [Versionshistorie](https://www.discodsp.com/changelog/waveprompt/) ergänzt, dass NVIDIA-Karten mit weniger als 11 GB Grafikspeicher stattdessen eine Intel-Arc-GPU oder den Prozessor nutzen. Laut Hersteller stehen die Gewichte des Standardmodells YuE2 unter CC BY-NC 4.0 und eine Lizenz für die App selbst ist nicht angegeben; lesen Sie die Lizenzen, bevor Sie einen Song verkaufen.',
     },
     {
       slug: 'yovoice',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

@@ -1589,6 +1589,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'openutau-review',
   'autosubs-review',
   'neuralnote-review',
+  'waveprompt-review',
   'vieneu-tts-review',
   'nodetool-review',
   'ohmyshot-review',

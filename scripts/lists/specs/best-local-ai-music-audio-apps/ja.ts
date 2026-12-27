@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIで使える音楽・オーディオアプリおすすめ8選｜作曲・ステム分離・音声補修',
-  seoTitle: 'ローカルAI音楽・音声アプリおすすめ8選｜作曲・ステム分離',
-  metaDescription: '音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える8つのローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: '音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く8つのアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の8つのアプリでカバーできます。{app:remiqora}、{app:mirli}、{app:murmur}、{app:ultimate-vocal-remover}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup}、{app:openutau}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAIで使える音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・音声補修',
+  seoTitle: 'ローカルAI音楽・音声アプリおすすめ9選｜作曲・ステム分離',
+  metaDescription: '音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える9つのローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: '音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く9つのアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の9つのアプリでカバーできます。{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup}、{app:openutau}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた{N}個のアプリをすべて載せています。',
   audience: '自分のパソコンやスマートフォンで、音楽の生成、ステム分離、録音のノイズ除去をしたい音楽制作者、ポッドキャスター、動画制作者',
   readTime: '7分で読める',
   primaryTerm: 'ローカルAI音楽アプリ',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '音楽の生成からステム分離、録音の補修まで、用途別に選んだ8つのローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '音楽の生成からステム分離、録音の補修まで、用途別に選んだ9つのローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'これらのアプリは、ウェブサービスではなく自分のパソコンやスマートフォンの上で処理を行います。ステム分離は、完成した曲をボーカルやドラムなどのパートに分けることです。オンラインの機能を任意で使えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
-      '音楽を生成する：パソコンなら{app:remiqora}か{app:mirli}、iPhoneなら{app:murmur}。',
+      '音楽を生成する：パソコンなら{app:remiqora}か{app:mirli}、iPhoneなら{app:murmur}。{app:waveprompt}はMacまたはWindowsパソコンでループと歌唱フレーズも作れます。',
       'ステムを分離する：無料のデスクトップアプリ{app:ultimate-vocal-remover}。',
       '音声を補修する：{app:izotope-rx}（有料）、{app:audioghost-ai}、Androidなら{app:nextgenup}。',
       '自分で書いた音符から歌声を作る：{app:openutau}。',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: '用途別に選ぶアプリ',
     text: '**まず必要な作業で選び、次にプラットフォームで選びます。** 各行は、最初に試すべきアプリを示しています。',
     items: [
-      '**WindowsまたはMacで、ボーカル入りやインストゥルメンタルの曲を作る：**{app:remiqora}。',
+      '**WindowsまたはMacで、ボーカル入りやインストゥルメンタルの曲を作る：**{app:remiqora}。**MacまたはWindowsパソコンで曲に加えてループや歌唱フレーズも作る：**{app:waveprompt}。',
       '**音楽、効果音、音声を1つのアプリで：**{app:mirli}。',
       '**iPhoneでインストゥルメンタル音楽を作る：**{app:murmur}。',
       '**曲を無料でステムに分ける：**{app:ultimate-vocal-remover}。',
@@ -64,6 +64,13 @@ export const copy: ListCopy = {
       bestFor: '1つで複数の音声用途に',
       why: '**Mirli（旧Soundbox）は、オープンウェイトのモデルで音楽、効果音、音声を自分のパソコン上で作る無料のアプリです。** [README](https://github.com/mirli-ai/soundbox)には、Windows、macOS、Linux向けのビルド、ACE-Step 1.5 Turboなどの音楽モデル、ステム分離、ボイスクローン、ローカルのHTTP API、MCPサーバーが挙げられています。READMEによると、MITライセンスはアプリ本体を対象とし、各モデルにはそれぞれ別のライセンスがあります。',
       skip: '音楽だけが欲しい場合や、モデルのライセンスを1つずつ確認したくない場合は見送ってください。READMEは一部のモデルを売上規模による制限付き、または非商用と示しています。また、任意のホスト型サービスには自分のElevenLabsまたはfalのキーが必要だと書かれています。',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'MacとWindowsで使える無料テキスト音楽生成アプリ',
+      bestFor: 'デスクトップでループ、歌唱フレーズ、曲',
+      why: '**WavePromptは、Apple silicon MacまたはWindowsパソコンでテキストのプロンプトからループ、歌唱フレーズ、曲を作る無料のデスクトップアプリです。**[開発元のサイト](https://www.discodsp.com/waveprompt/)は、どちらのシステムでも16GBのメモリと約10GBの空きディスク容量を求め、WindowsではNVIDIA RTX 30シリーズのカードまたはIntel Arc GPUを挙げ、最初のモデルのダウンロード後はオフラインで動くと述べています。',
+      skip: 'スマートフォン向けアプリ、IntelのMac、Linux版を求める場合は見送ってください。開発元が挙げているのはApple silicon MacとWindowsパソコンだけです。開発元によると標準のYuE2モデルの重みはCC BY-NC 4.0で、任意のモデルには個別のライセンスがあり、アプリ自体のライセンスは示されていないため、曲を販売する前に確認してください。',
     },
     {
       slug: 'murmur',
@@ -109,7 +116,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

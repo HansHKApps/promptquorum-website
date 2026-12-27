@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 8선',
-  seoTitle: 'Windows용 로컬 AI 음악·오디오 앱 추천: 8선',
-  metaDescription: 'Windows용 로컬 AI 음악·오디오 앱 8개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.',
-  twitterDescription: 'Windows PC에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 그래픽 카드와 플러그인 형식별 8개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.',
-  intro: 'Windows PC에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다. {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx}, {app:openutau}입니다. 이 목록은 Windows 전용이므로 그래픽 카드, 설치 파일, 플러그인 형식에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Windows 앱 {N}개가 모두 실려 있습니다.',
+  title: 'Windows용 로컬 AI 음악·오디오 앱 추천: 그래픽 카드와 플러그인 형식으로 고르는 9선',
+  seoTitle: 'Windows용 로컬 AI 음악·오디오 앱 추천: 9선',
+  metaDescription: 'Windows용 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 그래픽 카드, 플러그인 형식, 가격으로 비교합니다.',
+  twitterDescription: 'Windows PC에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 그래픽 카드와 플러그인 형식별 9개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.',
+  intro: 'Windows PC에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx}, {app:openutau}입니다. 이 목록은 Windows 전용이므로 그래픽 카드, 설치 파일, 플러그인 형식에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Windows 앱 {N}개가 모두 실려 있습니다.',
   audience: '자신의 PC에서 실행되는 모델로 음악을 만들고 스템을 분리하거나 녹음을 복원하려는 Windows 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Windows용 로컬 AI 음악 앱',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows용 로컬 AI 음악·오디오 앱 8개를 그래픽 카드, 설치 파일, 플러그인 형식에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Windows용 로컬 AI 음악·오디오 앱 9개를 그래픽 카드, 설치 파일, 플러그인 형식에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '이 앱들은 웹 서비스가 아니라 사용자의 PC에서 작업을 처리합니다. 그래픽 카드(GPU)가 있으면 실용적인 앱이 있고, 플러그인은 음악 소프트웨어 안에서 실행되며, 스템 분리는 완성된 곡을 보컬, 드럼 같은 부분으로 나누는 것입니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
       '스템 분리: {app:ultimate-vocal-remover}, 그래픽 카드 종류마다 Windows용 설치 파일이 있습니다.',
-      'NVIDIA 카드에서 곡 생성: {app:remiqora}와 {app:mirli}. {app:yovoice}는 음성과 목소리 도구를 더합니다.',
+      'NVIDIA 카드에서 곡 생성: {app:remiqora}와 {app:mirli}. {app:yovoice}는 음성과 목소리 도구를 더합니다. {app:waveprompt}는 루프와 보컬 구절을 더합니다(RTX 30 이상 또는 Intel Arc).',
       '말로 설명한 소리 제거: {app:audioghost-ai}, 베타 Windows 앱이 있습니다.',
       '플러그인: {app:neural-amp-modeler}(기타 앰프)와 {app:izotope-rx}(유료 복원). 직접 쓴 음표로 노래하는 목소리: {app:openutau}.',
       'Windows용 음성 앱(텍스트 음성 변환, 받아쓰기)은 다른 작업이며 각각 전용 목록이 있습니다.',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**먼저 그래픽 카드를 확인한 다음 작업에 따라 고르십시오.** 각 앱의 제한은 개발자가 직접 밝히고 있으며, 아래 각 줄은 먼저 써 볼 앱을 알려 줍니다. 휴대폰과 다른 컴퓨터는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오.',
     items: [
       '**곡을 스템으로 나누기:** {app:ultimate-vocal-remover}. NVIDIA, AMD Radeon, Intel Arc 카드용 Windows 10, 11 설치 파일과, 지원되는 카드가 없는 컴퓨터를 위해 프로세서에서 실행되는 설치 파일을 안내합니다.',
-      '**NVIDIA 카드에서 텍스트로 곡 만들기:** {app:remiqora}(RTX 20 시리즈 이상) 또는 {app:mirli}. AMD나 Intel 카드에서는 Mirli README에 따르면 Vulkan 옵션을 설정하지 않는 한 프로세서에서 실행됩니다.',
+      '**NVIDIA 카드에서 텍스트로 곡 만들기:** {app:remiqora}(RTX 20 시리즈 이상) 또는 {app:mirli}. AMD나 Intel 카드에서는 Mirli README에 따르면 Vulkan 옵션을 설정하지 않는 한 프로세서에서 실행됩니다. **NVIDIA RTX 30 시리즈 또는 Intel Arc 카드에서 곡뿐 아니라 루프와 보컬 구절까지:** {app:waveprompt}.',
       '**음성, 목소리, 음악을 한 스튜디오에서:** {app:yovoice}, Windows용으로 CPU, NVIDIA CUDA, 실험적 Vulkan 버전을 안내합니다.',
       '**말로 설명한 소리 제거:** {app:audioghost-ai}. README는 Small 모델에 비디오 메모리 6 GB 이상의 NVIDIA 카드를 명시합니다.',
       '**음악 소프트웨어 안의 플러그인:** {app:neural-amp-modeler}는 기타 앰프를 모델링하고(VST3), {app:izotope-rx}(유료)는 노이즈와 잔향을 복원하며, {app:neuralnote}는 녹음을 MIDI로 바꾸고, {app:sonible-smarteq}는 VST3와 AAX를 명시한 유료 이퀄라이저 플러그인입니다.',
@@ -68,6 +68,13 @@ export const copy: ListCopy = {
       bestFor: 'NVIDIA 카드에서 음악',
       why: '**Mirli는 오픈 웨이트 모델로 사용자의 PC에서 음악, 효과음, 음성을 만드는 무료 앱입니다.** [README](https://github.com/mirli-ai/soundbox)는 Windows 10, 11(x64) 설치 파일, 검증된 모델에는 몇 GB의 비디오 메모리를 쓰는 NVIDIA 카드의 CUDA(MiniMax Music 3는 약 10 GB), 그리고 Vulkan 옵션을 설정하지 않는 한 AMD와 Intel 카드에서는 프로세서를 안내하며, [개발자 사이트](https://mirli.app)는 설정 후 오프라인으로 동작한다고 밝힙니다.',
       skip: '서명된 설치 파일을 원한다면 건너뛰십시오. README에 따르면 Windows 설치 파일은 아직 서명되지 않아 첫 실행 때 확인을 요구합니다. 또한 일부 모델은 매출에 따른 제한이 있거나 비상업용이며, 라이선스를 확인할 수 없는 모델은 비상업용으로 취급됩니다. 사이트는 앱이 하루에 한 번 업데이트를 확인하며 설정에서 끌 수 있다고도 밝힙니다.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'RTX 또는 Arc GPU가 있는 Windows용 무료 텍스트 음악 생성 앱',
+      bestFor: '텍스트로 루프, 보컬 구절, 곡 만들기',
+      why: '**WavePrompt는 Windows PC에서 텍스트 프롬프트로 루프, 보컬 구절, 곡을 만드는 무료 앱입니다.** [개발자 사이트](https://www.discodsp.com/waveprompt/)는 64비트 Windows 10(버전 2004) 또는 11, 16 GB RAM, 약 10 GB의 여유 디스크 공간, 비디오 메모리 12 GB의 NVIDIA GeForce RTX 30 시리즈 이상 카드 또는 Intel Arc GPU를 안내하고, 처음 모델을 내려받은 뒤에는 오프라인으로 동작한다고 밝힙니다.',
+      skip: '두 그래픽 카드가 모두 없다면 건너뛰십시오. 개발자에 따르면 이때 WavePrompt는 프로세서에서 실행되며 훨씬 느리다고 합니다. [버전 기록](https://www.discodsp.com/changelog/waveprompt/)에는 비디오 메모리가 11 GB 미만인 NVIDIA 카드는 Intel Arc GPU나 프로세서를 대신 쓴다고 덧붙여 있습니다. 개발자에 따르면 기본 YuE2 모델의 가중치는 CC BY-NC 4.0이고 앱 자체의 라이선스는 밝혀져 있지 않으니, 곡을 판매하기 전에 라이선스를 확인하십시오.',
     },
     {
       slug: 'yovoice',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

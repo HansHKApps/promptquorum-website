@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地AI音乐与音频应用推荐：8款适合作曲、分轨和插件的选择',
-  seoTitle: 'Mac 本地AI音乐与音频应用：作曲、分轨8款推荐',
-  metaDescription: '本文介绍8款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。',
-  twitterDescription: '在 Mac 上生成音乐、分轨或修复音频，该选哪款本地AI应用？8款应用按芯片、macOS 版本和插件格式介绍，价格与许可证来自应用记录。',
-  intro: '下面8款应用涵盖了在 Mac 上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:remiqora}、{app:audiosmith}、{app:ultimate-vocal-remover}、{app:mirli}、{app:neuralnote}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Mac，所以按芯片、macOS 版本，以及应用是独立窗口还是音乐软件里的插件来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签、支持 Mac 的全部 {N} 款应用。',
+  title: 'Mac 本地AI音乐与音频应用推荐：9款适合作曲、分轨和插件的选择',
+  seoTitle: 'Mac 本地AI音乐与音频应用：作曲、分轨9款推荐',
+  metaDescription: '本文介绍9款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。',
+  twitterDescription: '在 Mac 上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按芯片、macOS 版本和插件格式介绍，价格与许可证来自应用记录。',
+  intro: '下面9款应用涵盖了在 Mac 上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:remiqora}、{app:audiosmith}、{app:ultimate-vocal-remover}、{app:mirli}、{app:waveprompt}、{app:neuralnote}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Mac，所以按芯片、macOS 版本，以及应用是独立窗口还是音乐软件里的插件来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签、支持 Mac 的全部 {N} 款应用。',
   audience: '想用在自己 Mac 上运行的模型生成音乐、分离分轨或修复录音的 Mac 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Mac 本地AI音乐应用',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这8款适合 Mac 的本地AI音乐与音频应用按芯片、macOS 版本和用途挑选，价格、平台和许可证来自各应用的目录记录。',
+    one: '这9款适合 Mac 的本地AI音乐与音频应用按芯片、macOS 版本和用途挑选，价格、平台和许可证来自各应用的目录记录。',
     plain: '这些应用在你自己的 Mac 上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分，插件则在你的音乐软件里运行。有些应用还提供在线选项，所以请查看“运行方式”一列。',
     items: [
-      'Apple silicon 上生成歌曲：{app:remiqora}，或 Mac 专用工作室 {app:audiosmith}。Intel Mac 上：{app:mirli}。',
+      'Apple silicon 上生成歌曲：{app:remiqora}，或 Mac 专用工作室 {app:audiosmith}。Intel Mac 上：{app:mirli}。 {app:waveprompt} 在 Apple silicon 上还能生成循环片段和人声乐句。',
       '分离分轨：{app:ultimate-vocal-remover}，列出了 Apple silicon 和 Intel 版本。',
       '音乐软件里的插件：{app:neuralnote}（音频转 MIDI）、{app:neural-amp-modeler}（吉他音箱）和 {app:izotope-rx}（付费修复）。',
       '用你写的音符生成歌声：{app:openutau}。',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: '按 Mac 和任务选择应用',
     text: '**先确认 Mac 的芯片，再按任务选择。** 各应用的限制由开发者自己说明，下面每一行都给出建议先试的应用；手机和其他电脑请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。',
     items: [
-      '**Apple silicon 的 Mac 上根据文字提示生成歌曲：**{app:remiqora}。**同时能做语音并把人声从音乐中分离的 Mac 专用工作室：**{app:audiosmith}。',
+      '**Apple silicon 的 Mac 上根据文字提示生成歌曲：**{app:remiqora}。**同时能做语音并把人声从音乐中分离的 Mac 专用工作室：**{app:audiosmith}。 **在 Apple silicon 上除歌曲外还生成循环片段和人声乐句：**{app:waveprompt}。',
       '**Intel Mac：**音乐用 {app:mirli}，分轨用 {app:ultimate-vocal-remover}，两者都列出了 Intel 版本；{app:neuralnote} 也有 Intel 安装包，但其 README 说明它在那里只用处理器。',
       '**把歌曲分成分轨：**{app:ultimate-vocal-remover}。{app:remiqora} 在自己的工作室里把音轨分成四个分轨。',
       '**音乐软件里的插件：**{app:neuralnote} 把录音转成 MIDI，{app:neural-amp-modeler} 为吉他音箱建模，{app:izotope-rx}（付费）修复噪声和混响。',
@@ -77,6 +77,13 @@ export const copy: ListCopy = {
       skip: '如果你只想要音乐，或不想逐个核对模型许可证，请跳过：README 把部分模型标为按营收设限或仅限非商业用途，并把无法确认许可证的模型按非商业处理。网站还说明应用每天检查一次更新，可在设置中关闭。',
     },
     {
+      slug: 'waveprompt',
+      role: '面向 Apple silicon Mac 的免费文字生成音乐应用',
+      bestFor: '根据文字生成循环片段、人声乐句和歌曲',
+      why: '**WavePrompt 是一款免费应用，可在 Apple silicon Mac 上根据文字提示生成循环片段、人声乐句和歌曲。** [开发者网站](https://www.discodsp.com/waveprompt/)列出 M1 或更新芯片上的 macOS 14 或更高版本、16 GB 内存和约 10 GB 可用磁盘空间，说首次下载模型后可离线运行，并列出 WAV、AAC 和 MIDI 文件。',
+      skip: '如果你用的是 Intel Mac 或内存不足 16 GB，请跳过：[开发者网站](https://www.discodsp.com/waveprompt/)说不支持 Intel Mac，并要求 16 GB。开发者称默认的 YuE2 模型权重为 CC BY-NC 4.0，可选模型有各自的许可证，应用本身的许可证未说明，出售歌曲前请先阅读。',
+    },
+    {
       slug: 'neuralnote',
       role: '免费的音频转 MIDI 插件，提供 AU 和 VST3',
       bestFor: '在音乐软件里把录音转成 MIDI',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

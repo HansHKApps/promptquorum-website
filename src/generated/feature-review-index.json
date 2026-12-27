@@ -5014,6 +5014,11 @@
     "urlSlug": "neuralnote-review",
     "url": "/power-local-llm/neuralnote-review"
   },
+  "waveprompt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "waveprompt-review",
+    "url": "/power-local-llm/waveprompt-review"
+  },
   "vieneu-tts": {
     "cluster": "power-local-llm",
     "urlSlug": "vieneu-tts-review",

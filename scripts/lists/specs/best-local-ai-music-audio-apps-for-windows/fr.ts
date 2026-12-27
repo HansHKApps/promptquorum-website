@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de musique et d’audio en IA locale pour Windows : 8 choix selon la carte graphique et le format de plug-in',
+  title: 'Meilleures applications de musique et d’audio en IA locale pour Windows : 9 choix selon la carte graphique et le format de plug-in',
   seoTitle: 'Meilleures applis musique et audio IA locale pour Windows',
-  metaDescription: 'Huit applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.',
-  twitterDescription: 'Quelle application d’IA locale choisir pour la musique, les stems ou la réparation audio sur un PC Windows ? Huit applications selon la carte graphique et le format de plug-in, avec prix et licence tirés des fiches.',
-  intro: 'Huit applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer de l’audio avec une IA locale sur un PC Windows : {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} et {app:openutau}. Cette liste vise Windows, elle classe donc selon la carte graphique, l’installateur et le format de plug-in ; la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans l’annuaire, et le tableau final recense les {N} applications Windows classées music-audio ou stem-separation-cleanup.',
+  metaDescription: 'Neuf applications de musique et d’audio en IA locale pour Windows : Ultimate Vocal Remover, Remiqora, Mirli. Carte graphique, plug-in, prix, licence.',
+  twitterDescription: 'Quelle application d’IA locale choisir pour la musique, les stems ou la réparation audio sur un PC Windows ? Neuf applications selon la carte graphique et le format de plug-in, avec prix et licence tirés des fiches.',
+  intro: 'Neuf applications couvrent les principales façons de créer de la musique, de séparer des stems ou de réparer de l’audio avec une IA locale sur un PC Windows : {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} et {app:openutau}. Cette liste vise Windows, elle classe donc selon la carte graphique, l’installateur et le format de plug-in ; la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans l’annuaire, et le tableau final recense les {N} applications Windows classées music-audio ou stem-separation-cleanup.',
   audience: 'Utilisateurs de Windows qui veulent créer de la musique, séparer des stems ou réparer des enregistrements avec des modèles exécutés sur leur propre PC',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de musique en IA locale pour Windows',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de musique et d’audio en IA locale sont choisies pour Windows selon la carte graphique, l’installateur et le format de plug-in, avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Neuf applications de musique et d’audio en IA locale sont choisies pour Windows selon la carte graphique, l’installateur et le format de plug-in, avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'Ces applications font leur travail sur votre propre PC plutôt que sur un service web. Une carte graphique (GPU) rend certaines d’entre elles praticables, un plug-in fonctionne à l’intérieur de votre logiciel de musique, et la séparation de stems découpe un morceau fini en parties comme la voix et la batterie. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Séparer des stems : {app:ultimate-vocal-remover}, avec un installateur Windows pour chaque type de carte graphique.',
-      'Créer des chansons sur une carte NVIDIA : {app:remiqora} et {app:mirli} ; {app:yovoice} ajoute des outils de parole et de voix.',
+      'Créer des chansons sur une carte NVIDIA : {app:remiqora} et {app:mirli} ; {app:yovoice} ajoute des outils de parole et de voix. {app:waveprompt} ajoute des boucles et des phrases chantées (RTX 30 ou plus récente, ou Intel Arc).',
       'Retirer un son que vous décrivez : {app:audioghost-ai}, qui propose une application Windows en bêta.',
       'Plug-ins : {app:neural-amp-modeler} (amplis de guitare) et {app:izotope-rx} (réparation payante) ; une voix chantée à partir de notes que vous écrivez : {app:openutau}.',
       'Les applications de parole pour Windows (synthèse vocale, dictée) sont d’autres tâches et ont leurs propres listes.',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**Vérifiez d’abord votre carte graphique, puis choisissez selon la tâche.** Les éditeurs indiquent eux-mêmes leurs limites, chaque ligne ci-dessous nomme l’application à essayer en premier, et la [liste pour tous les appareils](/power-local-llm/best-local-ai-music-audio-apps) couvre les téléphones et les autres ordinateurs.',
     items: [
       '**Séparer un morceau en stems :** {app:ultimate-vocal-remover}, qui indique des installateurs pour Windows 10 et 11 destinés aux cartes NVIDIA, AMD Radeon et Intel Arc, et un pour les ordinateurs sans carte prise en charge, où il fonctionne sur le processeur.',
-      '**Des chansons à partir d’un texte sur une carte NVIDIA :** {app:remiqora} (RTX série 20 ou plus récente) ou {app:mirli} ; avec une carte AMD ou Intel, le README de Mirli dit qu’il fonctionne sur le processeur, sauf si vous activez une option Vulkan.',
+      '**Des chansons à partir d’un texte sur une carte NVIDIA :** {app:remiqora} (RTX série 20 ou plus récente) ou {app:mirli} ; avec une carte AMD ou Intel, le README de Mirli dit qu’il fonctionne sur le processeur, sauf si vous activez une option Vulkan. **Des boucles et des phrases chantées en plus des chansons, sur une carte NVIDIA série RTX 30 ou Intel Arc :** {app:waveprompt}.',
       '**Un studio pour la voix, la parole et la musique :** {app:yovoice}, qui indique pour Windows des versions pour le processeur, NVIDIA CUDA et un Vulkan expérimental.',
       '**Retirer un son que vous décrivez :** {app:audioghost-ai} ; son README indique une carte NVIDIA avec 6 Go ou plus de mémoire vidéo pour le modèle Small.',
       '**Plug-ins dans votre logiciel de musique :** {app:neural-amp-modeler} modélise des amplis de guitare (VST3), {app:izotope-rx} (payant) répare le bruit et la réverbération, {app:neuralnote} transforme un enregistrement en MIDI, et {app:sonible-smarteq} est un plug-in d’égaliseur payant qui indique VST3 et AAX.',
@@ -68,6 +68,13 @@ export const copy: ListCopy = {
       bestFor: 'Musique sur une carte NVIDIA',
       why: '**Mirli est une application gratuite qui crée de la musique, des effets sonores et de la parole avec des modèles à poids ouverts sur votre propre PC.** Son [README](https://github.com/mirli-ai/soundbox) indique un installateur Windows 10 et 11 (x64), CUDA sur les cartes NVIDIA avec quelques Go de mémoire vidéo pour les modèles vérifiés et environ 10 Go pour MiniMax Music 3, et le processeur sur les cartes AMD et Intel sauf si vous activez une option Vulkan ; [le site de l’éditeur](https://mirli.app) dit qu’elle fonctionne hors ligne après la configuration.',
       skip: 'Passez votre chemin si vous voulez un installateur signé : selon le README, l’installateur Windows n’est pas encore signé, si bien que le premier lancement demande une confirmation. Il marque aussi certains modèles comme limités par le chiffre d’affaires ou non commerciaux et traite comme non commercial un modèle dont il ne peut pas établir la licence, et le site précise que l’application fait une vérification quotidienne des mises à jour que vous pouvez désactiver dans les réglages.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'Application gratuite de texte en musique pour Windows avec GPU RTX ou Arc',
+      bestFor: 'Boucles, phrases chantées et chansons à partir d’un texte',
+      why: '**WavePrompt est une application gratuite qui crée des boucles, des phrases chantées et des chansons à partir d’un texte sur un PC Windows.** [Le site de l’éditeur](https://www.discodsp.com/waveprompt/) indique Windows 10 (version 2004) ou 11 en 64 bits, 16 Go de RAM, environ 10 Go d’espace disque libre et une carte NVIDIA GeForce RTX série 30 ou plus récente avec 12 Go de mémoire vidéo ou un GPU Intel Arc, et dit qu’elle fonctionne hors ligne après le premier téléchargement de modèle.',
+      skip: 'Passez votre chemin si votre PC n’a aucune de ces cartes graphiques, car l’éditeur dit que WavePrompt fonctionne alors sur le processeur, qu’il juge bien plus lent ; son [historique des versions](https://www.discodsp.com/changelog/waveprompt/) ajoute que les cartes NVIDIA avec moins de 11 Go de mémoire vidéo utilisent à la place un GPU Intel Arc ou le processeur. Selon l’éditeur, les poids du modèle YuE2 par défaut sont sous CC BY-NC 4.0 et aucune licence n’est indiquée pour l’application elle-même ; lisez les licences avant de vendre une chanson.',
     },
     {
       slug: 'yovoice',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

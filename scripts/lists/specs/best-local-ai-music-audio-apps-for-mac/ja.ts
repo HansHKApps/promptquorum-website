@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAI音楽・オーディオアプリおすすめ8選｜作曲・ステム分離・プラグイン',
-  seoTitle: 'Mac向けローカルAI音楽アプリおすすめ8選｜作曲・ステム分離',
-  metaDescription: 'Macで音楽の生成、ステム分離、音声補修ができるローカルAIアプリ8つを紹介します。Remiqora、AudioSmithなどをチップ、macOS、プラグイン形式、価格、ライセンスで比較します。',
-  twitterDescription: 'Macで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。チップ、macOSのバージョン、プラグイン形式別に8つを紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: 'MacでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の8つのアプリでほぼカバーできます。{app:remiqora}、{app:audiosmith}、{app:ultimate-vocal-remover}、{app:mirli}、{app:neuralnote}、{app:neural-amp-modeler}、{app:izotope-rx}、{app:openutau}です。このリストはMac向けなので、チップ、macOSのバージョン、独立したウィンドウで使うアプリか音楽ソフト内のプラグインかで整理しています。ほかの端末は[全デバイス向けリスト](/power-local-llm/best-local-ai-music-audio-apps)を参照してください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたMac対応アプリ{N}個をすべて載せています。',
+  title: 'Mac向けローカルAI音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・プラグイン',
+  seoTitle: 'Mac向けローカルAI音楽アプリおすすめ9選｜作曲・ステム分離',
+  metaDescription: 'Macで音楽の生成、ステム分離、音声補修ができるローカルAIアプリ9つを紹介します。Remiqora、AudioSmithなどをチップ、macOS、プラグイン形式、価格、ライセンスで比較します。',
+  twitterDescription: 'Macで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。チップ、macOSのバージョン、プラグイン形式別に9つを紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: 'MacでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の9つのアプリでほぼカバーできます。{app:remiqora}、{app:audiosmith}、{app:ultimate-vocal-remover}、{app:mirli}、{app:waveprompt}、{app:neuralnote}、{app:neural-amp-modeler}、{app:izotope-rx}、{app:openutau}です。このリストはMac向けなので、チップ、macOSのバージョン、独立したウィンドウで使うアプリか音楽ソフト内のプラグインかで整理しています。ほかの端末は[全デバイス向けリスト](/power-local-llm/best-local-ai-music-audio-apps)を参照してください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたMac対応アプリ{N}個をすべて載せています。',
   audience: '自分のMac上で動くモデルで、音楽の生成、ステム分離、録音の補修をしたいMacユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Mac ローカルAI音楽アプリ',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けのローカルAI音楽・オーディオアプリ8つを、チップ、macOSのバージョン、作業内容で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'Mac向けのローカルAI音楽・オーディオアプリ9つを、チップ、macOSのバージョン、作業内容で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'これらのアプリは、Webサービスではなくお使いのMac上で処理を行います。ステム分離は完成した曲をボーカルやドラムなどのパートに分けることで、プラグインは音楽ソフトの中で動きます。オンラインの選択肢を持つアプリもあるため、「動作環境」の列を確認してください。',
     items: [
-      'Apple siliconで曲を生成：{app:remiqora}、またはMac専用スタジオの{app:audiosmith}。IntelのMacでは{app:mirli}。',
+      'Apple siliconで曲を生成：{app:remiqora}、またはMac専用スタジオの{app:audiosmith}。IntelのMacでは{app:mirli}。{app:waveprompt}はApple siliconでループと歌唱フレーズも作れます。',
       'ステムを分ける：{app:ultimate-vocal-remover}。Apple silicon版とIntel版が掲載されています。',
       '音楽ソフト内のプラグイン：{app:neuralnote}（音声からMIDI）、{app:neural-amp-modeler}（ギターアンプ）、{app:izotope-rx}（有料の補修）。',
       '自分で書いた音符から歌声を作る：{app:openutau}。',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: 'Macと作業内容に合わせて選ぶアプリ',
     text: '**まずMacのチップを確認し、次に作業内容で選びます。** 各アプリの制限は開発元が示しており、各行は最初に試すべきアプリを挙げています。スマートフォンやほかのパソコンは[全デバイス向けリスト](/power-local-llm/best-local-ai-music-audio-apps)を参照してください。',
     items: [
-      '**Apple siliconのMacでテキストから曲を作る：**{app:remiqora}。**音声も扱い、音楽から声を分けるMac専用スタジオ：**{app:audiosmith}。',
+      '**Apple siliconのMacでテキストから曲を作る：**{app:remiqora}。**音声も扱い、音楽から声を分けるMac専用スタジオ：**{app:audiosmith}。**Apple siliconで曲に加えてループや歌唱フレーズも作る：**{app:waveprompt}。',
       '**IntelのMac：**音楽は{app:mirli}、ステム分離は{app:ultimate-vocal-remover}で、どちらもIntel版が掲載されています。{app:neuralnote}にもIntel用インストーラーがありますが、READMEによるとプロセッサーのみで動きます。',
       '**曲をステムに分ける：**{app:ultimate-vocal-remover}。{app:remiqora}は自分のスタジオ内でトラックを4つのステムに分けます。',
       '**音楽ソフト内のプラグイン：**{app:neuralnote}は録音をMIDIに変換し、{app:neural-amp-modeler}はギターアンプをモデル化し、{app:izotope-rx}（有料）はノイズと残響を補修します。',
@@ -77,6 +77,13 @@ export const copy: ListCopy = {
       skip: '音楽だけが欲しい場合や、モデルのライセンスを1つずつ読みたくない場合は見送ってください。READMEによると、一部のモデルは売上による制限や非商用の扱いで、ライセンスを確認できなかったモデルは非商用として扱われます。サイトには、アプリが1日1回更新を確認し、設定でオフにできるとも書かれています。',
     },
     {
+      slug: 'waveprompt',
+      role: 'Apple silicon Mac向けの無料テキスト音楽生成アプリ',
+      bestFor: 'テキストからループ、歌唱フレーズ、曲',
+      why: '**WavePromptは、Apple silicon Mac上でテキストのプロンプトからループ、歌唱フレーズ、曲を作る無料アプリです。**[開発元のサイト](https://www.discodsp.com/waveprompt/)には、M1以降のmacOS 14以降、16GBのメモリ、約10GBの空きディスク容量が掲載され、最初のモデルのダウンロード後はオフラインで動くと述べ、WAV、AAC、MIDIのファイルが挙げられています。',
+      skip: 'IntelのMacをお使いの場合や、メモリが16GB未満の場合は見送ってください。[開発元のサイト](https://www.discodsp.com/waveprompt/)はIntel Macに対応しないと述べ、16GBを求めています。開発元によると標準のYuE2モデルの重みはCC BY-NC 4.0で、任意のモデルには個別のライセンスがあり、アプリ自体のライセンスは示されていないため、曲を販売する前に確認してください。',
+    },
+    {
       slug: 'neuralnote',
       role: 'AUとVST3で使える無料の音声→MIDIプラグイン',
       bestFor: '音楽ソフト内で録音をMIDIに',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。',
   },
   how: {

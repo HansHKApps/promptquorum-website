@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-ai-music-audio-apps/ko'
 // List #26 (wave 1): music and audio. Question answered: "which local app do I pick to generate music, clean up audio or separate stems?"
 // Speech to text and text to speech have their own lists (best-offline-speech-to-text-apps, best-local-text-to-speech-apps); voice cloning is a later list.
 export const en: ListCopy = {
-  title: 'Best Local AI Music and Audio Apps: 8 Picks for Songs, Stems and Cleanup',
+  title: 'Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup',
   seoTitle: 'Best Local AI Music and Audio Apps for Songs and Stems',
-  metaDescription: 'Eight local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.',
-  twitterDescription: 'Which local AI app should you pick for music, stems or audio cleanup? Eight apps that run on your own device, by job and platform, with price and licence from the app records.',
-  intro: 'Eight apps cover most ways to make music, split stems or clean up audio with local AI on your own device: {app:remiqora}, {app:mirli}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} and {app:openutau}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged music-audio or stem-separation-cleanup.',
+  metaDescription: 'Nine local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.',
+  twitterDescription: 'Which local AI app should you pick for music, stems or audio cleanup? Nine apps that run on your own device, by job and platform, with price and licence from the app records.',
+  intro: 'Nine apps cover most ways to make music, split stems or clean up audio with local AI on your own device: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} and {app:openutau}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged music-audio or stem-separation-cleanup.',
   audience: 'Musicians, podcasters and video makers who want to generate music, separate stems or clean up recordings on their own computer or phone',
   readTime: '7 min read',
   primaryTerm: 'local AI music apps',
@@ -34,10 +34,10 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.',
     plain: 'These apps do their work on your own computer or phone instead of on a web service. Stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.',
     items: [
-      'Generate music: {app:remiqora} or {app:mirli} on a computer, {app:murmur} on an iPhone.',
+      'Generate music: {app:remiqora} or {app:mirli} on a computer, {app:murmur} on an iPhone. {app:waveprompt} adds loops and vocal phrases on a Mac or Windows PC.',
       'Separate stems: {app:ultimate-vocal-remover}, a free desktop app.',
       'Clean up audio: {app:izotope-rx} (paid), {app:audioghost-ai}, or {app:nextgenup} on Android.',
       'A sung voice from notes you write: {app:openutau}.',
@@ -48,7 +48,7 @@ export const en: ListCopy = {
     title: 'Which App for Which Job',
     text: '**Pick by the job you need done first, then by platform.** Each line names the app to try first.',
     items: [
-      '**Songs, with vocals or instrumentals, on a Windows or Mac computer:** {app:remiqora}.',
+      '**Songs, with vocals or instrumentals, on a Windows or Mac computer:** {app:remiqora}. **Loops and vocal phrases as well as songs, on a Mac or Windows PC:** {app:waveprompt}.',
       '**Music, sound effects and speech in one app:** {app:mirli}.',
       '**Instrumental music on an iPhone:** {app:murmur}.',
       '**Splitting a song into stems for free:** {app:ultimate-vocal-remover}.',
@@ -74,6 +74,13 @@ export const en: ListCopy = {
       bestFor: 'One app for several audio jobs',
       why: '**Mirli, formerly Soundbox, is a free app that makes music, sound effects and speech with open-weight models on your own computer.** Its [README](https://github.com/mirli-ai/soundbox) lists Windows, macOS and Linux builds, music models such as ACE-Step 1.5 Turbo, stem separation, voice cloning, a local HTTP API and an MCP server. The README says the MIT licence covers the app and that every model carries its own licence.',
       skip: 'Skip it if you only want music, or if you do not want to check model licences one by one: the README marks some models as limited by revenue or as non-commercial. It also says optional hosted services need your own ElevenLabs or fal key.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'Free Text-to-Music App for Mac and Windows',
+      bestFor: 'Loops, vocal phrases and songs on a desktop',
+      why: '**WavePrompt is a free desktop app that makes loops, vocal phrases and songs from a text prompt on an Apple silicon Mac or a Windows PC.** [The maker’s site](https://www.discodsp.com/waveprompt/) asks for 16 GB of memory and about 10 GB of free disk on both systems, lists an NVIDIA RTX 30 series card or an Intel Arc GPU for Windows, and says it works offline after the first model download.',
+      skip: 'Skip it if you want a phone app, an Intel Mac or a Linux version, because the maker lists only Apple silicon Macs and Windows PCs. The maker says the default YuE2 weights are CC BY-NC 4.0, the optional models have their own licences and no licence for the app itself is stated, so read them before you sell a song.',
     },
     {
       slug: 'murmur',
@@ -119,7 +126,7 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

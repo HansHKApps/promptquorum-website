@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Musik- und Audio-Apps für den Mac: 8 Empfehlungen für Songs, Stems und Plug-ins',
-  seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für den Mac: 8 Tipps',
-  metaDescription: 'Acht lokale KI-Musik- und Audio-Apps für Ihren Mac: Remiqora, AudioSmith, Ultimate Vocal Remover u. a. Chip, macOS, Plug-in-Format, Preis und Lizenz.',
-  twitterDescription: 'Welche lokale KI-App passt auf Ihren Mac, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Acht Apps nach Chip, macOS-Version und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} und {app:openutau}. Diese Liste gilt für den Mac und sortiert deshalb nach Chip, macOS-Version und danach, ob eine App ein eigenes Fenster hat oder als Plug-in in Ihrer Musiksoftware läuft; die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
+  title: 'Beste lokale KI-Musik- und Audio-Apps für den Mac: 9 Empfehlungen für Songs, Stems und Plug-ins',
+  seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für den Mac: 9 Tipps',
+  metaDescription: 'Neun lokale KI-Musik- und Audio-Apps für Ihren Mac: Remiqora, AudioSmith, Ultimate Vocal Remover u. a. Chip, macOS, Plug-in-Format, Preis und Lizenz.',
+  twitterDescription: 'Welche lokale KI-App passt auf Ihren Mac, um Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren? Neun Apps nach Chip, macOS-Version und Plug-in-Format, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Musik zu erzeugen, Stems zu trennen oder Audio zu reparieren: {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} und {app:openutau}. Diese Liste gilt für den Mac und sortiert deshalb nach Chip, macOS-Version und danach, ob eine App ein eigenes Fenster hat oder als Plug-in in Ihrer Musiksoftware läuft; die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
   audience: 'Mac-Nutzer, die mit Modellen auf dem eigenen Mac Musik erzeugen, Stems trennen oder Aufnahmen reparieren möchten',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'lokale KI-Musik-Apps für den Mac',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht lokale KI-Musik- und Audio-Apps, für den Mac nach Chip, macOS-Version und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun lokale KI-Musik- und Audio-Apps, für den Mac nach Chip, macOS-Version und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Mac statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug, und ein Plug-in läuft innerhalb Ihrer Musiksoftware. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
-      'Songs auf Apple Silicon erzeugen: {app:remiqora}, oder {app:audiosmith} als reines Mac-Studio. Auf einem Intel-Mac: {app:mirli}.',
+      'Songs auf Apple Silicon erzeugen: {app:remiqora}, oder {app:audiosmith} als reines Mac-Studio. Auf einem Intel-Mac: {app:mirli}. {app:waveprompt} ergänzt Loops und Gesangsphrasen auf Apple Silicon.',
       'Stems trennen: {app:ultimate-vocal-remover}, mit Versionen für Apple Silicon und Intel.',
       'Plug-ins für Ihre Musiksoftware: {app:neuralnote} (Audio zu MIDI), {app:neural-amp-modeler} (Gitarrenverstärker) und {app:izotope-rx} (kostenpflichtige Reparatur).',
       'Eine Gesangsstimme aus Noten, die Sie schreiben: {app:openutau}.',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: 'Welche App für welchen Mac und welche Aufgabe',
     text: '**Prüfen Sie zuerst den Chip Ihres Macs und wählen Sie dann nach Aufgabe.** Die Hersteller nennen ihre Grenzen selbst, jede Zeile unten nennt die App, die Sie zuerst ausprobieren sollten, und die [Liste für alle Geräte](/power-local-llm/best-local-ai-music-audio-apps) deckt Smartphones und andere Computer ab.',
     items: [
-      '**Songs aus einem Textprompt auf einem Mac mit Apple Silicon:** {app:remiqora}. **Ein reines Mac-Studio, das auch Sprache erzeugt und Stimmen von Musik trennt:** {app:audiosmith}.',
+      '**Songs aus einem Textprompt auf einem Mac mit Apple Silicon:** {app:remiqora}. **Ein reines Mac-Studio, das auch Sprache erzeugt und Stimmen von Musik trennt:** {app:audiosmith}. **Loops und Gesangsphrasen sowie Songs auf Apple Silicon:** {app:waveprompt}.',
       '**Ein Intel-Mac:** {app:mirli} für Musik und {app:ultimate-vocal-remover} für Stems, die beide eine Intel-Version nennen; {app:neuralnote} hat ebenfalls ein Intel-Installationspaket, läuft dort laut README aber nur auf dem Prozessor.',
       '**Einen Song in Stems trennen:** {app:ultimate-vocal-remover}. {app:remiqora} trennt Spuren im eigenen Studio in vier Stems.',
       '**Plug-ins in Ihrer Musiksoftware:** {app:neuralnote} wandelt eine Aufnahme in MIDI um, {app:neural-amp-modeler} bildet Gitarrenverstärker nach, und {app:izotope-rx} (kostenpflichtig) repariert Rauschen und Hall.',
@@ -77,6 +77,13 @@ export const copy: ListCopy = {
       skip: 'Verzichten Sie darauf, wenn Sie nur Musik wollen oder Modelllizenzen nicht einzeln lesen möchten: Laut README sind manche Modelle umsatzabhängig begrenzt oder nicht kommerziell, und ein Modell, dessen Lizenz sich nicht klären lässt, gilt als nicht kommerziell. Die Website sagt außerdem, dass die App einmal täglich nach Updates fragt, was Sie in den Einstellungen abschalten können.',
     },
     {
+      slug: 'waveprompt',
+      role: 'Kostenlose Text-zu-Musik-App für Macs mit Apple Silicon',
+      bestFor: 'Loops, Gesangsphrasen und Songs aus Text',
+      why: '**WavePrompt ist eine kostenlose App, die auf einem Mac mit Apple Silicon aus einem Textprompt Loops, Gesangsphrasen und Songs erzeugt.** Die [Website des Herstellers](https://www.discodsp.com/waveprompt/) nennt macOS 14 oder neuer auf einem M1 oder neueren Chip, 16 GB Arbeitsspeicher und etwa 10 GB freien Speicherplatz, sagt, dass die App nach dem ersten Modell-Download offline arbeitet, und führt WAV-, AAC- und MIDI-Dateien auf.',
+      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac oder weniger als 16 GB Arbeitsspeicher haben, denn die [Website des Herstellers](https://www.discodsp.com/waveprompt/) sagt, dass Intel-Macs nicht unterstützt werden, und verlangt 16 GB. Laut Hersteller stehen die Gewichte des Standardmodells YuE2 unter CC BY-NC 4.0, die optionalen Modelle haben eigene Lizenzen und eine Lizenz für die App selbst ist nicht angegeben; lesen Sie diese, bevor Sie einen Song verkaufen.',
+    },
+    {
       slug: 'neuralnote',
       role: 'Kostenloses Audio-zu-MIDI-Plug-in als AU und VST3',
       bestFor: 'Aufnahmen als MIDI in Ihrer Musiksoftware',
@@ -106,7 +113,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

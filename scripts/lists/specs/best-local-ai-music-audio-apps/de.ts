@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Musik- und Audio-Apps: 8 Empfehlungen für Songs, Stems und Bereinigung',
+  title: 'Beste lokale KI-Musik- und Audio-Apps: 9 Empfehlungen für Songs, Stems und Bereinigung',
   seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Songs und Stems',
-  metaDescription: 'Acht lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Acht Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: {app:remiqora}, {app:mirli}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} und {app:openutau}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
+  metaDescription: 'Neun lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Neun Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} und {app:openutau}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
   audience: 'Musiker, Podcaster und Videoproduzenten, die auf dem eigenen Computer oder Smartphone Musik erzeugen, Stems trennen oder Aufnahmen bereinigen möchten',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'lokale KI-Musik-Apps',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Computer oder Smartphone statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
-      'Musik erzeugen: {app:remiqora} oder {app:mirli} am Computer, {app:murmur} auf dem iPhone.',
+      'Musik erzeugen: {app:remiqora} oder {app:mirli} am Computer, {app:murmur} auf dem iPhone. {app:waveprompt} ergänzt Loops und Gesangsphrasen auf einem Mac oder Windows-PC.',
       'Stems trennen: {app:ultimate-vocal-remover}, eine kostenlose Desktop-App.',
       'Audio bereinigen: {app:izotope-rx} (kostenpflichtig), {app:audioghost-ai} oder {app:nextgenup} unter Android.',
       'Eine Singstimme aus selbst geschriebenen Noten: {app:openutau}.',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: 'Welche App für welche Aufgabe',
     text: '**Wählen Sie zuerst nach der Aufgabe, dann nach der Plattform.** Jede Zeile nennt die App, die Sie zuerst ausprobieren sollten.',
     items: [
-      '**Songs mit Gesang oder als Instrumental auf einem Windows- oder Mac-Computer:** {app:remiqora}.',
+      '**Songs mit Gesang oder als Instrumental auf einem Windows- oder Mac-Computer:** {app:remiqora}. **Loops und Gesangsphrasen sowie Songs auf einem Mac oder Windows-PC:** {app:waveprompt}.',
       '**Musik, Soundeffekte und Sprache in einer App:** {app:mirli}.',
       '**Instrumentalmusik auf dem iPhone:** {app:murmur}.',
       '**Einen Song kostenlos in Stems zerlegen:** {app:ultimate-vocal-remover}.',
@@ -64,6 +64,13 @@ export const copy: ListCopy = {
       bestFor: 'Eine App für mehrere Audio-Aufgaben',
       why: '**Mirli, früher Soundbox, ist eine kostenlose App, die Musik, Soundeffekte und Sprache mit Modellen mit offenen Gewichten auf Ihrem eigenen Computer erzeugt.** Die [README](https://github.com/mirli-ai/soundbox) führt Builds für Windows, macOS und Linux, Musikmodelle wie ACE-Step 1.5 Turbo, Stem-Trennung, Stimmklonen, eine lokale HTTP-API und einen MCP-Server auf. Laut README deckt die MIT-Lizenz die App ab, während jedes Modell eine eigene Lizenz trägt.',
       skip: 'Verzichten Sie darauf, wenn Sie nur Musik wollen oder Modelllizenzen nicht einzeln prüfen möchten: Die README kennzeichnet einige Modelle als umsatzabhängig begrenzt oder als nicht kommerziell. Sie sagt außerdem, dass optionale gehostete Dienste einen eigenen ElevenLabs- oder fal-Schlüssel brauchen.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'Kostenlose Text-zu-Musik-App für Mac und Windows',
+      bestFor: 'Loops, Gesangsphrasen und Songs am Desktop',
+      why: '**WavePrompt ist eine kostenlose Desktop-App, die auf einem Mac mit Apple Silicon oder einem Windows-PC aus einem Textprompt Loops, Gesangsphrasen und Songs erzeugt.** Die [Website des Herstellers](https://www.discodsp.com/waveprompt/) verlangt auf beiden Systemen 16 GB Arbeitsspeicher und etwa 10 GB freien Speicherplatz, nennt für Windows eine NVIDIA-Karte der RTX-30-Serie oder eine Intel-Arc-GPU und sagt, dass die App nach dem ersten Modell-Download offline arbeitet.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine Handy-App, einen Intel-Mac oder eine Linux-Version suchen, denn der Hersteller nennt nur Macs mit Apple Silicon und Windows-PCs. Laut Hersteller stehen die Gewichte des Standardmodells YuE2 unter CC BY-NC 4.0, die optionalen Modelle haben eigene Lizenzen und eine Lizenz für die App selbst ist nicht angegeben; lesen Sie diese, bevor Sie einen Song verkaufen.',
     },
     {
       slug: 'murmur',
@@ -109,7 +116,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

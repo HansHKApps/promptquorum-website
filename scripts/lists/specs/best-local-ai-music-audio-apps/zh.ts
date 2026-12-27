@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地AI音乐与音频应用：8款适合作曲、分轨和音频修复的应用推荐',
-  seoTitle: '最佳本地AI音乐与音频应用：作曲、分轨、修复8款推荐',
-  metaDescription: '本文介绍8款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。',
-  twitterDescription: '音乐、分轨或音频清理该选哪款本地AI应用？8款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。',
-  intro: '下面8款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：{app:remiqora}、{app:mirli}、{app:murmur}、{app:ultimate-vocal-remover}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup} 和 {app:openutau}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 {N} 款应用。',
+  title: '最佳本地AI音乐与音频应用：9款适合作曲、分轨和音频修复的应用推荐',
+  seoTitle: '最佳本地AI音乐与音频应用：作曲、分轨、修复9款推荐',
+  metaDescription: '本文介绍9款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。',
+  twitterDescription: '音乐、分轨或音频清理该选哪款本地AI应用？9款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。',
+  intro: '下面9款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup} 和 {app:openutau}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 {N} 款应用。',
   audience: '想在自己的电脑或手机上生成音乐、分离分轨或清理录音的音乐人、播客作者和视频创作者',
   readTime: '阅读约7分钟',
   primaryTerm: '本地AI音乐应用',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。',
+    one: '9款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。',
     plain: '这些应用在你自己的电脑或手机上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分。有些应用还提供可选的在线功能，请查看“运行方式”一列。',
     items: [
-      '生成音乐：电脑上用 {app:remiqora} 或 {app:mirli}，iPhone 上用 {app:murmur}。',
+      '生成音乐：电脑上用 {app:remiqora} 或 {app:mirli}，iPhone 上用 {app:murmur}。 {app:waveprompt} 在 Mac 或 Windows 电脑上还能生成循环片段和人声乐句。',
       '分离分轨：{app:ultimate-vocal-remover}，免费的桌面应用。',
       '清理音频：{app:izotope-rx}（付费）、{app:audioghost-ai}，Android 上用 {app:nextgenup}。',
       '用自己写的音符合成歌声：{app:openutau}。',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: '按用途选择应用',
     text: '**先按要完成的工作选择，再按平台选择。** 每一行都给出了最先值得一试的应用。',
     items: [
-      '**在 Windows 或 Mac 电脑上生成带人声或纯音乐的歌曲：**{app:remiqora}。',
+      '**在 Windows 或 Mac 电脑上生成带人声或纯音乐的歌曲：**{app:remiqora}。 **在 Mac 或 Windows 电脑上除歌曲外还生成循环片段和人声乐句：**{app:waveprompt}。',
       '**音乐、音效和语音合在一个应用里：**{app:mirli}。',
       '**在 iPhone 上生成纯音乐：**{app:murmur}。',
       '**免费把歌曲拆成分轨：**{app:ultimate-vocal-remover}。',
@@ -64,6 +64,13 @@ export const copy: ListCopy = {
       bestFor: '一个应用完成多项音频工作',
       why: '**Mirli（原名 Soundbox）是一款免费应用，用开放权重模型在你自己的电脑上生成音乐、音效和语音。** 它的 [README](https://github.com/mirli-ai/soundbox) 列出了 Windows、macOS 和 Linux 版本，ACE-Step 1.5 Turbo 等音乐模型，分轨分离、声音克隆、本地 HTTP API 和 MCP 服务器。README 说明 MIT 许可证只覆盖应用本身，每个模型都有自己的许可证。',
       skip: '如果你只想要音乐，或不想逐个核对模型许可证，请跳过：README 把部分模型标为按营收设限或仅限非商业用途。它还说明，可选的托管服务需要你自己的 ElevenLabs 或 fal 密钥。',
+    },
+    {
+      slug: 'waveprompt',
+      role: '适用于 Mac 和 Windows 的免费文字生成音乐应用',
+      bestFor: '在桌面端生成循环片段、人声乐句和歌曲',
+      why: '**WavePrompt 是一款免费桌面应用，可在 Apple silicon Mac 或 Windows 电脑上根据文字提示生成循环片段、人声乐句和歌曲。** [开发者网站](https://www.discodsp.com/waveprompt/)要求两个系统都有 16 GB 内存和约 10 GB 可用磁盘空间，在 Windows 上列出 NVIDIA RTX 30 系列显卡或 Intel Arc GPU，并说首次下载模型后可离线运行。',
+      skip: '如果你想要手机应用、Intel Mac 或 Linux 版本，请跳过：开发者只列出 Apple silicon Mac 和 Windows 电脑。开发者称默认的 YuE2 模型权重为 CC BY-NC 4.0，可选模型有各自的许可证，应用本身的许可证未说明，出售歌曲前请先阅读。',
     },
     {
       slug: 'murmur',
@@ -109,7 +116,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

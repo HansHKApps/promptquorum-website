@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 8선',
-  seoTitle: '로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 8선',
-  metaDescription: '내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 8개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.',
-  twitterDescription: '음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 8개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 8개로 해결됩니다. {app:remiqora}, {app:mirli}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup}, {app:openutau}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 {N}개 앱이 모두 있습니다.',
+  title: '로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 9선',
+  seoTitle: '로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 9선',
+  metaDescription: '내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 9개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.',
+  twitterDescription: '음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 9개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 9개로 해결됩니다. {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup}, {app:openutau}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 {N}개 앱이 모두 있습니다.',
   audience: '자신의 컴퓨터나 스마트폰에서 음악을 만들거나 스템을 분리하거나 녹음을 정리하려는 음악 제작자, 팟캐스터, 영상 제작자',
   readTime: '7분 읽기',
   primaryTerm: '로컬 AI 음악 앱',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 8개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
+    one: '음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 9개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
     plain: '이 앱들은 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬과 드럼 같은 부분으로 나누는 일입니다. 온라인 기능을 선택적으로 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
-      '음악 생성: 컴퓨터에서는 {app:remiqora} 또는 {app:mirli}, iPhone에서는 {app:murmur}.',
+      '음악 생성: 컴퓨터에서는 {app:remiqora} 또는 {app:mirli}, iPhone에서는 {app:murmur}. {app:waveprompt}는 Mac 또는 Windows PC에서 루프와 보컬 구절을 더합니다.',
       '스템 분리: 무료 데스크톱 앱 {app:ultimate-vocal-remover}.',
       '오디오 정리: {app:izotope-rx}(유료), {app:audioghost-ai}, Android에서는 {app:nextgenup}.',
       '직접 쓴 음표로 노래하는 목소리 만들기: {app:openutau}.',
@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     title: '용도별로 고르는 앱',
     text: '**먼저 필요한 작업으로 고르고, 그다음 플랫폼으로 고르십시오.** 각 줄은 가장 먼저 써 볼 앱을 알려 드립니다.',
     items: [
-      '**Windows 또는 Mac에서 보컬이 있는 곡이나 연주곡 만들기:** {app:remiqora}.',
+      '**Windows 또는 Mac에서 보컬이 있는 곡이나 연주곡 만들기:** {app:remiqora}. **Mac 또는 Windows PC에서 곡뿐 아니라 루프와 보컬 구절까지:** {app:waveprompt}.',
       '**음악, 효과음, 음성을 한 앱에서:** {app:mirli}.',
       '**iPhone에서 연주곡 만들기:** {app:murmur}.',
       '**곡을 무료로 스템으로 나누기:** {app:ultimate-vocal-remover}.',
@@ -64,6 +64,13 @@ export const copy: ListCopy = {
       bestFor: '한 앱으로 여러 오디오 작업',
       why: '**Mirli(예전 이름 Soundbox)는 오픈 웨이트 모델로 음악, 효과음, 음성을 내 컴퓨터에서 만드는 무료 앱입니다.** [README](https://github.com/mirli-ai/soundbox)에는 Windows, macOS, Linux 빌드, ACE-Step 1.5 Turbo 같은 음악 모델, 스템 분리, 음성 복제, 로컬 HTTP API, MCP 서버가 나와 있습니다. README에 따르면 MIT 라이선스는 앱에 적용되고, 모델마다 별도의 라이선스가 있습니다.',
       skip: '음악만 필요하거나 모델 라이선스를 하나씩 확인하고 싶지 않다면 건너뛰십시오. README는 일부 모델을 매출 규모에 따라 제한되거나 비상업용으로 표시합니다. 또 선택 사항인 호스팅 서비스에는 본인의 ElevenLabs 또는 fal 키가 필요하다고 밝힙니다.',
+    },
+    {
+      slug: 'waveprompt',
+      role: 'Mac과 Windows용 무료 텍스트 음악 생성 앱',
+      bestFor: '데스크톱에서 루프, 보컬 구절, 곡 만들기',
+      why: '**WavePrompt는 Apple silicon Mac 또는 Windows PC에서 텍스트 프롬프트로 루프, 보컬 구절, 곡을 만드는 무료 데스크톱 앱입니다.** [개발자 사이트](https://www.discodsp.com/waveprompt/)는 두 시스템 모두 16 GB 메모리와 약 10 GB의 여유 디스크 공간을 요구하고, Windows에서는 NVIDIA RTX 30 시리즈 카드 또는 Intel Arc GPU를 안내하며, 처음 모델을 내려받은 뒤에는 오프라인으로 동작한다고 밝힙니다.',
+      skip: '휴대폰 앱, Intel Mac, Linux 버전을 원한다면 건너뛰십시오. 개발자는 Apple silicon Mac과 Windows PC만 안내합니다. 개발자에 따르면 기본 YuE2 모델의 가중치는 CC BY-NC 4.0이고 선택 모델에는 각자의 라이선스가 있으며 앱 자체의 라이선스는 밝혀져 있지 않으니, 곡을 판매하기 전에 확인하십시오.',
     },
     {
       slug: 'murmur',
@@ -109,7 +116,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

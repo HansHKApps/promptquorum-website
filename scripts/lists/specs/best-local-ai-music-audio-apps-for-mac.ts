@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-music-audio-apps-for-mac/ko'
 // Picks chosen for the Mac: chip (Apple silicon vs Intel), macOS version, app or AU/VST3 plug-in, signing notes; each read on the maker's own page on 2026-12-26.
 // Speech apps (text to speech, voice cloning, dictation) have their own lists; this page stays on music, stems, audio repair and sung voices.
 export const en: ListCopy = {
-  title: 'Best Local AI Music and Audio Apps for Mac: 8 Picks for Songs, Stems and Plug-Ins',
-  seoTitle: 'Best Local AI Music and Audio Apps for Mac: 8 Picks',
-  metaDescription: 'Eight local AI music and audio apps for your Mac: Remiqora, AudioSmith, Ultimate Vocal Remover and more. Chip, macOS, plug-in format, price and licence.',
-  twitterDescription: 'Which local AI app should you pick for music, stems or audio repair on a Mac? Eight apps by chip, macOS version and plug-in format, with price and licence from the app records.',
-  intro: 'Eight apps cover the main ways to make music, split stems or repair audio with local AI on a Mac: {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} and {app:openutau}. This list is for the Mac, so it sorts by chip, macOS version and whether an app has its own window or runs as a plug-in in your music software; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged music-audio or stem-separation-cleanup.',
+  title: 'Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins',
+  seoTitle: 'Best Local AI Music and Audio Apps for Mac: 9 Picks',
+  metaDescription: 'Nine local AI music and audio apps for your Mac: Remiqora, AudioSmith, Ultimate Vocal Remover and more. Chip, macOS, plug-in format, price and licence.',
+  twitterDescription: 'Which local AI app should you pick for music, stems or audio repair on a Mac? Nine apps by chip, macOS version and plug-in format, with price and licence from the app records.',
+  intro: 'Nine apps cover the main ways to make music, split stems or repair audio with local AI on a Mac: {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} and {app:openutau}. This list is for the Mac, so it sorts by chip, macOS version and whether an app has its own window or runs as a plug-in in your music software; the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged music-audio or stem-separation-cleanup.',
   audience: 'Mac users who want to generate music, split stems or repair recordings with models that run on their own Mac',
   readTime: '7 min read',
   primaryTerm: 'local AI music apps for Mac',
@@ -35,10 +35,10 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI music and audio apps are picked for the Mac by chip, macOS version and job, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine local AI music and audio apps are picked for the Mac by chip, macOS version and job, with price, platforms and licence read from each app’s directory record.',
     plain: 'These apps do their work on your own Mac instead of on a web service. Stem separation splits a finished song into parts such as vocals and drums, and a plug-in runs inside your music software. Some apps also offer online options, so check the Runs column.',
     items: [
-      'Generate songs on Apple silicon: {app:remiqora}, or {app:audiosmith} as a Mac-only studio. On an Intel Mac: {app:mirli}.',
+      'Generate songs on Apple silicon: {app:remiqora}, or {app:audiosmith} as a Mac-only studio. On an Intel Mac: {app:mirli}. {app:waveprompt} adds loops and vocal phrases on Apple silicon.',
       'Split stems: {app:ultimate-vocal-remover}, which lists Apple silicon and Intel builds.',
       'Plug-ins for your music software: {app:neuralnote} (audio to MIDI), {app:neural-amp-modeler} (guitar amps) and {app:izotope-rx} (paid repair).',
       'A sung voice from notes you write: {app:openutau}.',
@@ -49,7 +49,7 @@ export const en: ListCopy = {
     title: 'Which App for Which Mac and Which Job',
     text: '**Check your Mac’s chip first, then pick by job.** The makers state their own limits, each line below names the app to try first, and the [list for every device](/power-local-llm/best-local-ai-music-audio-apps) covers phones and other computers.',
     items: [
-      '**Songs from a text prompt on an Apple silicon Mac:** {app:remiqora}. **A Mac-only studio that also makes speech and separates voices from music:** {app:audiosmith}.',
+      '**Songs from a text prompt on an Apple silicon Mac:** {app:remiqora}. **A Mac-only studio that also makes speech and separates voices from music:** {app:audiosmith}. **Loops and vocal phrases as well as songs, on Apple silicon:** {app:waveprompt}.',
       '**An Intel Mac:** {app:mirli} for music and {app:ultimate-vocal-remover} for stems, which both list an Intel build; {app:neuralnote} also has an Intel installer, but its README says it runs on the processor there.',
       '**Splitting a song into stems:** {app:ultimate-vocal-remover}. {app:remiqora} splits tracks into four stems inside its own studio.',
       '**Plug-ins inside your music software:** {app:neuralnote} turns a recording into MIDI, {app:neural-amp-modeler} models guitar amps, and {app:izotope-rx} (paid) repairs noise and reverb.',
@@ -88,6 +88,13 @@ export const en: ListCopy = {
       skip: 'Skip it if you only want music or do not want to read model licences one by one: the README marks some models as limited by revenue or as non-commercial and treats a model whose licence it cannot establish as non-commercial. The site also says the app makes a daily update check that you can turn off in Settings.',
     },
     {
+      slug: 'waveprompt',
+      role: 'Free Text-to-Music App for Apple Silicon Macs',
+      bestFor: 'Loops, vocal phrases and songs from text',
+      why: '**WavePrompt is a free app that makes loops, vocal phrases and songs from a text prompt on an Apple silicon Mac.** [The maker’s site](https://www.discodsp.com/waveprompt/) lists macOS 14 or later on an M1 or newer, 16 GB of memory and about 10 GB of free disk, says it works offline after the first model download, and lists WAV, AAC and MIDI files.',
+      skip: 'Skip it if you have an Intel Mac or less than 16 GB of memory, because [the maker’s site](https://www.discodsp.com/waveprompt/) says Intel Macs are not supported and asks for 16 GB. The maker says the default YuE2 model’s weights are CC BY-NC 4.0 and the optional models have their own licences, and no licence for the app itself is stated, so read them before you sell a song.',
+    },
+    {
       slug: 'neuralnote',
       role: 'Free Audio-to-MIDI Plug-In in AU and VST3',
       bestFor: 'Recordings to MIDI in your music software',
@@ -117,7 +124,7 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

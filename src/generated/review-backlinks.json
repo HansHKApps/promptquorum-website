@@ -2971,6 +2971,9 @@
   "miosub": [
     "transub"
   ],
+  "mirli": [
+    "waveprompt"
+  ],
   "mirobody": [
     "openmed"
   ],
@@ -4255,7 +4258,8 @@
   "remiqora": [
     "audioghost-ai",
     "neuralnote",
-    "openutau"
+    "openutau",
+    "waveprompt"
   ],
   "remynd": [
     "palace",
@@ -5234,7 +5238,8 @@
     "kition",
     "remiqora",
     "subwave",
-    "voicestudio"
+    "voicestudio",
+    "waveprompt"
   ],
   "zed": [
     "lithe",

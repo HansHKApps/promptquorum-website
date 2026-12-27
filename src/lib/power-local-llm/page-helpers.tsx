@@ -1938,6 +1938,7 @@ const HUB_THEMES: Array<{
       'nomily-review',
       'vieneu-tts-review',
       'neuralnote-review',
+      'waveprompt-review',
       'autosubs-review',
       'openutau-review',
       'vexa-review',
