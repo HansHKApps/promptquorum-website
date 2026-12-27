@@ -938,6 +938,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'openutau': 'openutau',
   'autosubs': 'autosubs',
   'neuralnote': 'neuralnote',
+  'waveprompt': 'waveprompt',
   'vieneu-tts': 'vieneu-tts',
   'nodetool': 'nodetool',
   'ohmyshot': 'ohmyshot',

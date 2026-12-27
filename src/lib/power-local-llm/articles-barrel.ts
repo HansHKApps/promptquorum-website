@@ -1257,6 +1257,7 @@ import { article as a_manga_image_translator_review } from './articles/manga-ima
 import { article as a_openutau_review } from './articles/openutau-review'
 import { article as a_autosubs_review } from './articles/autosubs-review'
 import { article as a_neuralnote_review } from './articles/neuralnote-review'
+import { article as a_waveprompt_review } from './articles/waveprompt-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 import { article as a_nodetool_review } from './articles/nodetool-review'
 import { article as a_ohmyshot_review } from './articles/ohmyshot-review'
@@ -2769,6 +2770,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'openutau-review': a_openutau_review,
   'autosubs-review': a_autosubs_review,
   'neuralnote-review': a_neuralnote_review,
+  'waveprompt-review': a_waveprompt_review,
   'vieneu-tts-review': a_vieneu_tts_review,
   'nodetool-review': a_nodetool_review,
   'ohmyshot-review': a_ohmyshot_review,

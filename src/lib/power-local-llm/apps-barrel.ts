@@ -1019,6 +1019,7 @@ import { app as app_manga_image_translator } from './apps/manga-image-translator
 import { app as app_openutau } from './apps/openutau'
 import { app as app_autosubs } from './apps/autosubs'
 import { app as app_neuralnote } from './apps/neuralnote'
+import { app as app_waveprompt } from './apps/waveprompt'
 import { app as app_vieneu_tts } from './apps/vieneu-tts'
 import { app as app_nodetool } from './apps/nodetool'
 import { app as app_ohmyshot } from './apps/ohmyshot'
@@ -2244,6 +2245,7 @@ export const localAiApps: ToolRecord[] = [
   app_openutau,
   app_autosubs,
   app_neuralnote,
+  app_waveprompt,
   app_vieneu_tts,
   app_nodetool,
   app_ohmyshot,
