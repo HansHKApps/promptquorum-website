@@ -64,8 +64,25 @@ async function readAskHansTotals(): Promise<AskHansTotals> {
   return { requests: n('requests'), answers: n('answers'), opens: n('opens'), power: n('power'), since: typeof h.since === 'string' ? h.since : null }
 }
 
+/** Empty value for keepLastGood: only `answers` has a committed floor. */
+const emptyAskHansTotals = (floor: Record<string, number | string | null> | undefined): AskHansTotals => ({
+  requests: 0,
+  answers: Number(floor?.answers ?? 0),
+  opens: 0,
+  power: 0,
+  since: null,
+})
+
 /** Never shows a failed read as zero: on a Redis error it returns the last good totals (see lastGood.ts). */
-// Shared 5-minute server cache: every homepage view and /askhans view used to cost Redis a read (quota exhausted 2026-11-22). A throw is never cached.
+// Shared 5-minute server cache for /askhans and its API: every view used to cost Redis a read (quota exhausted 2026-11-22). A throw is never cached.
 const readAskHansTotalsCached = unstable_cache(readAskHansTotals, ['askhans-totals'], { revalidate: 300, tags: ['askhans-usage'] })
-export const getAskHansTotals = (): Promise<AskHansTotals> =>
-  keepLastGood('askhans:totals', readAskHansTotalsCached, (floor) => ({ requests: 0, answers: Number(floor?.answers ?? 0), opens: 0, power: 0, since: null }))
+export const getAskHansTotals = (): Promise<AskHansTotals> => keepLastGood('askhans:totals', readAskHansTotalsCached, emptyAskHansTotals)
+
+/**
+ * Same totals, refreshed once a day. For the statically rendered homepage (9 locales): the lowest `revalidate` among the
+ * caches a page reads becomes that page's ISR interval, so the 5-minute cache above made `/` and every locale home
+ * regenerate every 5 minutes. The homepage tile also refreshes in the browser from /api/askhans/totals (5-minute cache above),
+ * so the server-rendered number is only the starting value. Own cache key, same tag, so `revalidateTag('askhans-usage')` clears both.
+ */
+const readAskHansTotalsDailyCached = unstable_cache(readAskHansTotals, ['askhans-totals-daily'], { revalidate: 86400, tags: ['askhans-usage'] })
+export const getAskHansTotalsDaily = (): Promise<AskHansTotals> => keepLastGood('askhans:totals', readAskHansTotalsDailyCached, emptyAskHansTotals)
