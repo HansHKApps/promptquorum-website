@@ -74,6 +74,7 @@ export const SMART_HOME_SLUG_TO_KEY: Record<string, string> = {
   'best-smart-thermostats-local-ai':          'best-smart-thermostats-local-ai-2027',
   'best-zigbee-thread-dongles-2027':               'best-zigbee-thread-dongles-2027',
   'best-smart-home-hubs-2027':                     'best-smart-home-hubs-2027',
+  'home-assistant-green-successor':                'home-assistant-green-successor',
   'nvidia-jetson-orin-nano-smart-home-review':     'nvidia-jetson-orin-nano-smart-home-review',
   'best-energy-monitoring-smart-plugs':       'best-energy-monitoring-smart-plugs-2027',
 }

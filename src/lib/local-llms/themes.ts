@@ -23,6 +23,7 @@ export const llmThemes: LLMTheme[] = [
       'local-llm-one-click-installers',
       'troubleshooting-local-llm-setup',
       'local-llm-security-privacy-checklist',
+      'is-lm-studio-safe',
       'local-llm-limitations',
       'qwen-local-deployment-guide',
       'run-qwen-locally-guide',

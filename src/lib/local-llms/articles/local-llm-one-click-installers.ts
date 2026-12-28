@@ -239,6 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- how to use the API exposed by Ollama (11434) and LM Studio (1234) in Python and Node.js',
             '[Prompt Engineering for Local LLMs](https://www.promptquorum.com/local-llms/prompt-engineering-for-local-models) -- optimize prompts for models running through Ollama or LM Studio',
             '[Chain-of-Thought Prompting](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting) -- reasoning technique that works well with local models',
+            '[Is LM Studio Safe? Privacy, Security Flaws and Settings](/local-llms/is-lm-studio-safe) -- privacy policy, six fixed security flaws and the settings to check before you install',
           ],
         },
         faqSection: {
@@ -524,6 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[API compatible con OpenAI para LLM local](/es/local-llms/local-llm-openai-compatible-api) — cómo usar la API expuesta por Ollama (11434) y LM Studio (1234) en Python y Node.js',
             '[Prompt Engineering para LLMs locales](https://www.promptquorum.com/local-llms/prompt-engineering-for-local-models) — optimiza prompts para modelos ejecutándose a través de Ollama o LM Studio',
             '[Prompting de cadena de pensamiento](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting) — técnica de razonamiento que funciona bien con modelos locales',
+            '[¿Es seguro LM Studio? Privacidad, fallos de seguridad y ajustes](/es/local-llms/is-lm-studio-safe) — política de privacidad, seis fallos de seguridad corregidos y los ajustes que conviene revisar antes de instalar',
           ],
         },
         faqSection: {
@@ -809,6 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[واجهة API متوافقة مع OpenAI لـ LLM محلي](/ar/local-llms/local-llm-openai-compatible-api) — كيفية استخدام API المعروضة من Ollama (11434) وLM Studio (1234) في Python وNode.js',
             '[هندسة الموجّهات لنماذج LLM المحلية](https://www.promptquorum.com/ar/local-llms/prompt-engineering-for-local-models) — حسّن الموجّهات للنماذج التي تعمل عبر Ollama أو LM Studio',
             '[الموجّهات بسلسلة التفكير](https://www.promptquorum.com/ar/prompt-engineering/chain-of-thought-prompting) — تقنية استدلال تعمل جيداً مع النماذج المحلية',
+            '[هل LM Studio آمن؟ الخصوصية والثغرات الأمنية والإعدادات](/ar/local-llms/is-lm-studio-safe) — سياسة الخصوصية والثغرات الأمنية الست التي أُصلحت والإعدادات التي تُراجع قبل التثبيت',
           ],
         },
         faqSection: {
@@ -1105,6 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Segurança e privacidade em LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) -- verifique o tráfego de rede',
             '[Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- comparação direta dos dois',
             '[API compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- use a API em Python e Node.js',
+            '[O LM Studio é seguro? Privacidade, falhas e configurações](/pt/local-llms/is-lm-studio-safe) -- política de privacidade, seis falhas de segurança corrigidas e as configurações a verificar antes de instalar',
           ],
         },
         faqSection: {
@@ -1374,6 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Lokale LLM OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api) -- verwenden Sie die API, die von Ollama, LM Studio oder Jan AI in Python, Node.js und JavaScript bereitgestellt wird',
             '[Lokale LLM Sicherheit und Datenschutz Checkliste](/de/local-llms/local-llm-security-privacy-checklist) -- prüfen Sie den ausgehenden Datenverkehr, überprüfen Sie Model-Herkunft und sichern Sie Netzwerkzugriff für alle vier Tools',
             '[Fehlerbehebung beim Setup lokaler LLMs](/de/local-llms/troubleshooting-local-llm-setup) -- beheben Sie Port-Konflikte, GPU-Erkennung und Out-of-Memory-Fehler für alle vier Tools',
+            '[Ist LM Studio sicher? Datenschutz, Lücken, Einstellungen](/de/local-llms/is-lm-studio-safe) -- Datenschutzerklärung, sechs behobene Sicherheitslücken und die Einstellungen, die Sie vor der Installation prüfen sollten',
           ],
         },
         faqSection: {
@@ -1657,6 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[API LLM local compatible OpenAI](/fr/local-llms/local-llm-openai-compatible-api) -- utilisez l\'API exposée par Ollama, LM Studio ou Jan AI en Python, Node.js et JavaScript',
             '[Checklist de sécurité et de confidentialité LLM local](/fr/local-llms/local-llm-security-privacy-checklist) -- vérifiez le trafic sortant, vérifiez la provenance du modèle et sécurisez l\'accès réseau pour tous les quatre outils',
             '[Résolution des problèmes d\'installation de LLM local](/fr/local-llms/troubleshooting-local-llm-setup) -- résolvez les conflits de port, les défaillances de détection GPU et les erreurs de mémoire insuffisante pour tous les quatre outils',
+            '[LM Studio est-il sûr ? Confidentialité, failles et réglages](/fr/local-llms/is-lm-studio-safe) -- politique de confidentialité, six failles corrigées et réglages à vérifier avant l\'installation',
           ],
         },
         faqSection: {
@@ -1940,6 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[ローカルLLM OpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) -- Ollama、LM Studio、Jan AIが公開するAPIをPython、Node.js、JavaScriptで利用',
             '[ローカルLLMセキュリティとプライバシーチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist) -- 4つのツール全部の送信トラフィック確認、モデル出所確認、ネットワークアクセス保護',
             '[ローカルLLMセットアップトラブルシューティング](/ja/local-llms/troubleshooting-local-llm-setup) -- 4つのツール全部のポート競合、GPU検出失敗、メモリ不足エラーの修正',
+            '[LM Studioは安全？プライバシー・脆弱性・設定を解説](/ja/local-llms/is-lm-studio-safe) -- プライバシーポリシー、修正済みの6件の脆弱性、インストール前に確認したい設定',
           ],
         },
         faqSection: {
@@ -2223,6 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[本地LLM OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- 在Python、Node.js和JavaScript中使用Ollama、LM Studio或Jan AI公开的API',
             '[本地LLM安全和隐私检查清单](/zh/local-llms/local-llm-security-privacy-checklist) -- 为所有4个工具检查出站流量、验证模型来源和保护网络访问',
             '[本地LLM设置故障排除](/zh/local-llms/troubleshooting-local-llm-setup) -- 解决所有4个工具的端口冲突、GPU检测和内存不足错误',
+            '[LM Studio 安全吗？隐私、安全漏洞与设置](/zh/local-llms/is-lm-studio-safe) -- 隐私政策、六个已修复的安全漏洞，以及安装前应检查的设置',
           ],
         },
         faqSection: {
@@ -2508,6 +2516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- Python 및 Node.js에서 Ollama (11434) 및 LM Studio (1234)가 노출하는 API 사용 방법',
             '[로컬 LLM을 위한 프롬프트 엔지니어링](https://www.promptquorum.com/local-llms/prompt-engineering-for-local-models) -- Ollama 또는 LM Studio를 통해 실행되는 모델을 위한 프롬프트 최적화',
             '[사고 연쇄 프롬프팅](https://www.promptquorum.com/prompt-engineering/chain-of-thought-prompting) -- 로컬 모델에 잘 작동하는 추론 기법',
+            '[LM Studio는 안전합니까? 개인정보, 보안 취약점, 설정](/ko/local-llms/is-lm-studio-safe) -- 개인정보 처리방침, 수정된 보안 취약점 6건, 설치 전에 확인할 설정',
           ],
         },
         faqSection: {
