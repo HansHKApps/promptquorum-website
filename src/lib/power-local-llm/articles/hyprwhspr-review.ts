@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr types what you say into any Linux app, using speech models on your own hardware.** **Its automatic setup picks Cohere Transcribe, which covers 14 languages, so check yours before accepting the default.**',
+    leadAnswerBlock: '**hyprwhspr types what you say into any Linux app, using speech models on your own hardware.** **Its automatic setup picks Cohere Transcribe, which covers 14 languages; other languages can use a different model such as Whisper.**',
     quickAnswerTop: {
       en: {
         question: 'Which model does the hyprwhspr auto setup install?',
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr tippt Gesprochenes in jede Linux-App und nutzt dafür Sprachmodelle auf Ihrer eigenen Hardware.** **Das automatische Setup wählt Cohere Transcribe mit 14 Sprachen, prüfen Sie also Ihre Sprache, bevor Sie den Standard übernehmen.**',
+    leadAnswerBlock: '**hyprwhspr tippt Gesprochenes in jede Linux-App und nutzt dafür Sprachmodelle auf Ihrer eigenen Hardware.** **Das automatische Setup wählt Cohere Transcribe mit 14 Sprachen; für andere Sprachen passt ein anderes Modell wie Whisper.**',
     quickAnswerTop: {
       de: {
         question: 'Welches Modell installiert das Auto-Setup von hyprwhspr?',
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr saisit votre voix dans toute application Linux avec des modèles exécutés sur votre matériel.** **Son installation automatique choisit Cohere Transcribe, qui couvre 14 langues : vérifiez la vôtre avant d’accepter.**',
+    leadAnswerBlock: '**hyprwhspr saisit votre voix dans toute application Linux avec des modèles exécutés sur votre matériel.** **Son installation automatique choisit Cohere Transcribe, qui couvre 14 langues ; d’autres langues peuvent utiliser un autre modèle comme Whisper.**',
     quickAnswerTop: {
       fr: {
         question: 'Quel modèle l’installation automatique de hyprwhspr met-elle en place ?',
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr escribe lo que dice en cualquier aplicación de Linux con modelos que se ejecutan en su propio equipo.** **Su configuración automática elige Cohere Transcribe, que cubre 14 idiomas: compruebe el suyo antes de aceptar.**',
+    leadAnswerBlock: '**hyprwhspr escribe lo que dice en cualquier aplicación de Linux con modelos que se ejecutan en su propio equipo.** **Su instalación automática elige Cohere Transcribe, que cubre 14 idiomas; otros idiomas pueden usar otro modelo, como Whisper.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué modelo instala la configuración automática de hyprwhspr?',
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr digita o que você fala em qualquer aplicativo do Linux com modelos que rodam no seu próprio hardware.** **A configuração automática escolhe o Cohere Transcribe, que cobre 14 idiomas: confira o seu antes de aceitar.**',
+    leadAnswerBlock: '**hyprwhspr digita o que você fala em qualquer aplicativo do Linux com modelos que rodam no seu próprio hardware.** **A instalação automática escolhe o Cohere Transcribe, que cobre 14 idiomas; outros idiomas podem usar outro modelo, como o Whisper.**',
     quickAnswerTop: {
       pt: {
         question: 'Que modelo a configuração automática do hyprwhspr instala?',
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhsprは手元のハードウェアで動く音声モデルを使い、話した内容をLinuxのアプリに入力します。** **自動設定は14言語対応のCohere Transcribeを選ぶため、既定のまま進める前に対応言語を確認してください。**',
+    leadAnswerBlock: '**hyprwhsprは手元のハードウェアで動く音声モデルを使い、話した内容をLinuxのアプリに入力します。** **自動セットアップは14言語に対応するCohere Transcribeを選び、ほかの言語にはWhisperなど別のモデルを使えます。**',
     quickAnswerTop: {
       ja: {
         question: 'hyprwhsprの自動設定はどのモデルを入れますか。',
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     targetKeywords: ['hyprwhspr 评测', 'hyprwhspr 支持语言', 'linux 听写 wayland', 'hyprland 语音转文字', '本地 whisper 听写'],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr 使用在你自己硬件上运行的语音模型，把你说的话输入任意 Linux 应用。** **它的自动配置选择仅覆盖 14 种语言的 Cohere Transcribe，接受默认设置前请确认你的语言。**',
+    leadAnswerBlock: '**hyprwhspr 使用在你自己硬件上运行的语音模型，把你说的话输入任意 Linux 应用。** **自动安装会选用支持 14 种语言的 Cohere Transcribe；其他语言可改用 Whisper 等其他模型。**',
     quickAnswerTop: {
       zh: {
         question: 'hyprwhspr 自动配置会安装哪个模型？',
@@ -1924,7 +1924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**يكتب hyprwhspr ما تقوله في أي تطبيق على Linux باستخدام نماذج صوتية تعمل على جهازك.** **لكن الإعداد التلقائي يختار Cohere Transcribe الذي يغطي 14 لغة، فتحقق من لغتك قبل قبول الإعداد الافتراضي.**',
+    leadAnswerBlock: '**يكتب hyprwhspr ما تقوله في أي تطبيق على Linux باستخدام نماذج صوتية تعمل على جهازك.** **يختار الإعداد التلقائي Cohere Transcribe الذي يدعم 14 لغة، ويمكن للغات الأخرى استخدام نموذج مختلف مثل Whisper.**',
     quickAnswerTop: {
       ar: {
         question: 'أي نموذج يثبّته الإعداد التلقائي في hyprwhspr؟',
@@ -2188,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Whisper', 'Parakeet', 'Cohere Transcribe', 'Qwen3-ASR'],
     current_hardware_mentioned: ['NVIDIA'],
-    leadAnswerBlock: '**hyprwhspr는 사용자의 하드웨어에서 실행되는 음성 모델로 말한 내용을 Linux 앱에 입력합니다.** **자동 설정은 14개 언어만 다루는 Cohere Transcribe를 고르므로, 기본값을 받기 전에 사용할 언어를 확인하시기 바랍니다.**',
+    leadAnswerBlock: '**hyprwhspr는 사용자의 하드웨어에서 실행되는 음성 모델로 말한 내용을 Linux 앱에 입력합니다.** **자동 설정은 14개 언어를 지원하는 Cohere Transcribe를 고르며, 다른 언어는 Whisper 같은 다른 모델을 쓸 수 있습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'hyprwhspr 자동 설정은 어떤 모델을 설치합니까?',

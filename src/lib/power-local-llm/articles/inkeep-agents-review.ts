@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents is a visual and TypeScript agent builder that you can self-host with Docker.** **Its license is source-available, not a standard open-source license: you may not use it to let customers or community users build or manage their own agents.**',
+    leadAnswerBlock: '**Inkeep Agents is a visual and TypeScript agent builder that you can self-host with Docker.** **It uses a source-available license with supplemental terms that apply if you offer an agent builder to others.**',
     quickAnswerTop: {
       en: {
         question: 'Can Inkeep Agents run with a local model?',
@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents ist ein visueller und in TypeScript nutzbarer Agent-Builder, den Sie mit Docker selbst hosten können.** **Die Lizenz ist source-available, keine übliche Open-Source-Lizenz: Sie dürfen damit Kunden oder Community-Nutzer keine eigenen Agenten bauen oder verwalten lassen.**',
+    leadAnswerBlock: '**Inkeep Agents ist ein visueller und in TypeScript nutzbarer Agent-Builder, den Sie mit Docker selbst hosten können.** **Es steht unter einer Source-available-Lizenz mit Zusatzbedingungen, die gelten, wenn Sie anderen einen Agent Builder anbieten.**',
     quickAnswerTop: {
       de: {
         question: 'Läuft Inkeep Agents mit einem lokalen Modell?',
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents est un créateur d’agents visuel et TypeScript que vous pouvez héberger vous-même avec Docker.** **Sa licence est « source-available », et non une licence open source classique : vous ne pouvez pas vous en servir pour laisser des clients ou une communauté créer ou gérer leurs propres agents.**',
+    leadAnswerBlock: '**Inkeep Agents est un créateur d’agents visuel et TypeScript que vous pouvez héberger vous-même avec Docker.** **Elle utilise une licence source-available avec des conditions supplémentaires qui s’appliquent si vous proposez un agent builder à des tiers.**',
     quickAnswerTop: {
       fr: {
         question: 'Inkeep Agents fonctionne-t-il avec un modèle local ?',
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents es un creador de agentes visual y en TypeScript que puedes alojar tú mismo con Docker.** **Su licencia es de código disponible, no una licencia de código abierto habitual: no puedes usarlo para que clientes o una comunidad creen o gestionen sus propios agentes.**',
+    leadAnswerBlock: '**Inkeep Agents es un creador de agentes visual y en TypeScript que puedes alojar tú mismo con Docker.** **Usa una licencia source-available con condiciones suplementarias que se aplican si ofreces un constructor de agentes a terceros.**',
     quickAnswerTop: {
       es: {
         question: '¿Funciona Inkeep Agents con un modelo local?',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**O Inkeep Agents é um criador de agentes visual e em TypeScript que você pode hospedar com Docker.** **A licença é de código disponível, não uma licença open source comum: você não pode usá-lo para que clientes ou uma comunidade criem ou gerenciem os próprios agentes.**',
+    leadAnswerBlock: '**O Inkeep Agents é um criador de agentes visual e em TypeScript que você pode hospedar com Docker.** **Usa uma licença source-available com termos suplementares que valem se você oferecer um construtor de agentes a terceiros.**',
     quickAnswerTop: {
       pt: {
         question: 'O Inkeep Agents funciona com um modelo local?',
@@ -1568,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agentsは、画面上でもTypeScriptでも組め、Dockerで自前ホストできるエージェント作成ツールです。** **ライセンスは一般的なオープンソースではなくソース公開型で、顧客やコミュニティ利用者が自分のエージェントを作成・管理できる形では使えません。**',
+    leadAnswerBlock: '**Inkeep Agentsは、画面上でもTypeScriptでも組め、Dockerで自前ホストできるエージェント作成ツールです。** **ライセンスはソース公開型で、他者にエージェントビルダーを提供する場合に適用される補足条件があります。**',
     quickAnswerTop: {
       ja: {
         question: 'Inkeep Agentsはローカルモデルで動きますか？',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents 是一款支持可视化和 TypeScript 两种方式、可用 Docker 自托管的智能体构建器。** **它的许可证属于源码可见类型，并非常见的开源许可证：不得用它让客户或社区用户创建、管理他们自己的智能体。**',
+    leadAnswerBlock: '**Inkeep Agents 是一款支持可视化和 TypeScript 两种方式、可用 Docker 自托管的智能体构建器。** **它采用源码可见许可，并附有补充条款，适用于向他人提供智能体构建器的情形。**',
     quickAnswerTop: {
       zh: {
         question: 'Inkeep Agents 能用本地模型吗？',
@@ -2154,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents أداة لبناء الوكلاء مرئياً أو بلغة TypeScript، ويمكنك استضافتها عبر Docker.** **ترخيصها من نوع «المصدر المتاح» وليس ترخيصاً مفتوح المصدر معتاداً: لا يجوز استخدامها لتمكين العملاء أو أفراد المجتمع من إنشاء وكلائهم أو إدارتهم.**',
+    leadAnswerBlock: '**Inkeep Agents أداة لبناء الوكلاء مرئياً أو بلغة TypeScript، ويمكنك استضافتها عبر Docker.** **يستخدم ترخيصًا متاح المصدر مع شروط إضافية تسري إذا قدّمت أداة بناء وكلاء للآخرين.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل Inkeep Agents مع نموذج محلي؟',
@@ -2447,7 +2447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Inkeep Agents는 화면 편집과 TypeScript를 모두 지원하고 Docker로 직접 호스팅할 수 있는 에이전트 빌더입니다.** **라이선스는 일반적인 오픈소스가 아닌 소스 공개형으로, 고객이나 커뮤니티 사용자가 자신의 에이전트를 만들거나 관리하게 하는 용도로는 쓸 수 없습니다.**',
+    leadAnswerBlock: '**Inkeep Agents는 화면 편집과 TypeScript를 모두 지원하고 Docker로 직접 호스팅할 수 있는 에이전트 빌더입니다.** **소스 공개형 라이선스를 쓰며, 다른 사람에게 에이전트 빌더를 제공할 때 적용되는 추가 약관이 있습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'Inkeep Agents는 로컬 모델로 동작합니까?',

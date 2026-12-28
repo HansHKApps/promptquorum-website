@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi (version 1.2.2, released 25 December 2026) is a free, AGPL-3.0 inference engine for NVIDIA, some AMD and CPU setups, installed from a terminal.** **Its project page says a company that uses it commercially needs a paid license, while the repository ties the paid license to closed products and hosted services, so read both before using it at work.**',
+    leadAnswerBlock: '**Kindi (version 1.2.2, released 25 December 2026) is a free, AGPL-3.0 inference engine for NVIDIA, some AMD and CPU setups, installed from a terminal.** **Its project page describes a paid license for commercial company use, while the repository ties the paid license to closed products and hosted services, so check both sources for work use.**',
     quickAnswerTop: {
       en: {
         question: 'Can I use Kindi at work for free?',
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi (Version 1.2.2, veröffentlicht am 25. Dezember 2026) ist eine kostenlose Inferenz-Engine unter AGPL-3.0 für NVIDIA-, einige AMD- und CPU-Systeme, die über das Terminal installiert wird.** **Laut Projektseite braucht ein Unternehmen bei kommerzieller Nutzung eine kostenpflichtige Lizenz, während das Repository die Bezahllizenz an geschlossene Produkte und gehostete Dienste knüpft; lesen Sie daher beide Angaben, bevor Sie Kindi beruflich einsetzen.**',
+    leadAnswerBlock: '**Kindi (Version 1.2.2, veröffentlicht am 25. Dezember 2026) ist eine kostenlose Inferenz-Engine unter AGPL-3.0 für NVIDIA-, einige AMD- und CPU-Systeme, die über das Terminal installiert wird.** **Die Projektseite beschreibt eine bezahlte Lizenz für die kommerzielle Nutzung in Firmen, das Repository bindet sie an geschlossene Produkte und gehostete Dienste; für den Einsatz im Beruf beide Quellen prüfen.**',
     quickAnswerTop: {
       de: {
         question: 'Kann ich Kindi im Job kostenlos nutzen?',
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi (versión 1.2.2, publicada el 25 de diciembre de 2026) es un motor de inferencia gratuito con licencia AGPL-3.0 para equipos con NVIDIA, algunas AMD y solo CPU, que se instala desde la terminal.** **Su página del proyecto dice que una empresa que lo use comercialmente necesita una licencia de pago, mientras que el repositorio limita la licencia de pago a productos cerrados y servicios alojados; lee ambas antes de usarlo en el trabajo.**',
+    leadAnswerBlock: '**Kindi (versión 1.2.2, publicada el 25 de diciembre de 2026) es un motor de inferencia gratuito con licencia AGPL-3.0 para equipos con NVIDIA, algunas AMD y solo CPU, que se instala desde la terminal.** **Su página de proyecto describe una licencia de pago para el uso comercial en empresas, mientras que el repositorio la vincula a productos cerrados y servicios alojados; consulta ambas fuentes para uso laboral.**',
     quickAnswerTop: {
       es: {
         question: '¿Puedo usar Kindi gratis en el trabajo?',
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi (version 1.2.2, publiée le 25 décembre 2026) est un moteur d’inférence gratuit sous licence AGPL-3.0 pour des configurations NVIDIA, certaines AMD et processeur seul, installé depuis un terminal.** **Sa page de projet indique qu’une entreprise qui l’utilise commercialement a besoin d’une licence payante, alors que le dépôt réserve la licence payante aux produits fermés et aux services hébergés : lisez les deux avant de l’utiliser au travail.**',
+    leadAnswerBlock: '**Kindi (version 1.2.2, publiée le 25 décembre 2026) est un moteur d’inférence gratuit sous licence AGPL-3.0 pour des configurations NVIDIA, certaines AMD et processeur seul, installé depuis un terminal.** **Sa page de projet décrit une licence payante pour l’usage commercial en entreprise, tandis que le dépôt la relie aux produits fermés et services hébergés ; consultez les deux sources pour un usage professionnel.**',
     quickAnswerTop: {
       fr: {
         question: 'Puis-je utiliser Kindi gratuitement au travail ?',
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi（バージョン1.2.2、2026年12月25日公開）は、NVIDIA、一部のAMD、CPUで使える無料のAGPL-3.0推論エンジンで、ターミナルからインストールします。** **プロジェクトページは商用利用する企業には有料ライセンスが必要と説明していますが、リポジトリは有料ライセンスをクローズドな製品とホスト型サービスに結び付けています。仕事で使う前に両方を確認してください。**',
+    leadAnswerBlock: '**Kindi（バージョン1.2.2、2026年12月25日公開）は、NVIDIA、一部のAMD、CPUで使える無料のAGPL-3.0推論エンジンで、ターミナルからインストールします。** **プロジェクトページには企業の商用利用向けの有料ライセンスが記載され、リポジトリではクローズド製品やホスト型サービス向けとされています。業務で使う場合は両方を確認してください。**',
     quickAnswerTop: {
       ja: {
         question: 'Kindiは仕事でも無料で使えますか？',
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**O Kindi (versão 1.2.2, lançada em 25 de dezembro de 2026) é um motor de inferência gratuito, sob AGPL-3.0, para configurações com NVIDIA, algumas AMD e só CPU, instalado pelo terminal.** **A página do projeto diz que uma empresa que o use comercialmente precisa de uma licença paga, enquanto o repositório limita a licença paga a produtos fechados e serviços hospedados; leia as duas antes de usá-lo no trabalho.**',
+    leadAnswerBlock: '**O Kindi (versão 1.2.2, lançada em 25 de dezembro de 2026) é um motor de inferência gratuito, sob AGPL-3.0, para configurações com NVIDIA, algumas AMD e só CPU, instalado pelo terminal.** **A página do projeto descreve uma licença paga para uso comercial em empresas, enquanto o repositório a liga a produtos fechados e serviços hospedados; consulte as duas fontes para uso profissional.**',
     quickAnswerTop: {
       pt: {
         question: 'Posso usar o Kindi de graça no trabalho?',
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi (الإصدار 1.2.2، صدر في 25 ديسمبر 2026) محرك استدلال مجاني بترخيص AGPL-3.0 لأنظمة NVIDIA وبعض أنظمة AMD والمعالج وحده، ويُثبَّت من الطرفية.** **تقول صفحة المشروع إن الشركة التي تستخدمه تجاريًا تحتاج ترخيصًا مدفوعًا، بينما يقصر المستودع الترخيص المدفوع على المنتجات المغلقة والخدمات المستضافة، فاقرأ الصيغتين قبل استخدامه في العمل.**',
+    leadAnswerBlock: '**Kindi (الإصدار 1.2.2، صدر في 25 ديسمبر 2026) محرك استدلال مجاني بترخيص AGPL-3.0 لأنظمة NVIDIA وبعض أنظمة AMD والمعالج وحده، ويُثبَّت من الطرفية.** **تصف صفحة المشروع ترخيصًا مدفوعًا للاستخدام التجاري في الشركات، بينما يربطه المستودع بالمنتجات المغلقة والخدمات المستضافة، فراجع المصدرين عند الاستخدام في العمل.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يمكنني استخدام Kindi في العمل مجانًا؟',
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi（1.2.2 版，2026 年 12 月 25 日发布）是免费的 AGPL-3.0 推理引擎，适用于 NVIDIA、部分 AMD 和纯 CPU 环境，通过终端安装。** **其项目页面称商业使用的公司需要付费许可证，而仓库则把付费许可证限定于闭源产品和托管服务，因此在工作中使用前请把两处都读一遍。**',
+    leadAnswerBlock: '**Kindi（1.2.2 版，2026 年 12 月 25 日发布）是免费的 AGPL-3.0 推理引擎，适用于 NVIDIA、部分 AMD 和纯 CPU 环境，通过终端安装。** **项目页面描述了面向企业商业使用的付费许可，而代码仓库将付费许可与闭源产品和托管服务相关联；工作中使用前请核对两处说明。**',
     quickAnswerTop: {
       zh: {
         question: '在工作中可以免费使用 Kindi 吗？',
@@ -2982,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AMD Radeon',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Kindi(버전 1.2.2, 2026년 12월 25일 공개)는 NVIDIA, 일부 AMD, CPU 환경에서 쓸 수 있는 무료 AGPL-3.0 추론 엔진이며 터미널에서 설치합니다.** **프로젝트 페이지는 상업적으로 쓰는 기업에 유료 라이선스가 필요하다고 하지만, 저장소는 유료 라이선스를 비공개 제품과 호스팅 서비스에 한정하므로 업무에 쓰기 전에 두 설명을 모두 읽으십시오.**',
+    leadAnswerBlock: '**Kindi(버전 1.2.2, 2026년 12월 25일 공개)는 NVIDIA, 일부 AMD, CPU 환경에서 쓸 수 있는 무료 AGPL-3.0 추론 엔진이며 터미널에서 설치합니다.** **프로젝트 페이지는 기업의 상업적 사용에 유료 라이선스를 안내하고 저장소는 이를 비공개 제품과 호스팅 서비스에 연결하므로, 업무 사용 전 두 곳을 모두 확인하세요.**',
     quickAnswerTop: {
       ko: {
         question: 'Kindi를 업무에서 무료로 써도 될까요?',

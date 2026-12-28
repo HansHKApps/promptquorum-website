@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld Studio is a workstation that trains, edits and exports Gaussian splat scenes on your own computer.** **It needs an NVIDIA graphics card, and the ready-made Windows build is paid while the source code is free.**',
+    leadAnswerBlock: '**LichtFeld Studio is a workstation that trains, edits and exports Gaussian splat scenes on your own computer.** **The source code is free, the ready-made Windows build is a paid download, and an NVIDIA graphics card is required.**',
     quickAnswerTop: {
       en: {
         question: 'Is LichtFeld Studio free?',
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld Studio ist ein Arbeitsplatz, der Gaussian-Splat-Szenen auf dem eigenen Rechner trainiert, bearbeitet und exportiert.** **Nötig ist eine NVIDIA-Grafikkarte; der fertige Windows-Build ist kostenpflichtig, der Quellcode dagegen frei.**',
+    leadAnswerBlock: '**LichtFeld Studio ist ein Arbeitsplatz, der Gaussian-Splat-Szenen auf dem eigenen Rechner trainiert, bearbeitet und exportiert.** **Der Quellcode ist frei, der fertige Windows-Build ist ein kostenpflichtiger Download, und eine NVIDIA-Grafikkarte ist nötig.**',
     quickAnswerTop: {
       de: {
         question: 'Ist LichtFeld Studio kostenlos?',
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld Studio est un atelier qui entraîne, retouche et exporte des scènes en Gaussian splats sur votre ordinateur.** **Il faut une carte graphique NVIDIA ; le build Windows prêt à l’emploi est payant, le code source gratuit.**',
+    leadAnswerBlock: '**LichtFeld Studio est un atelier qui entraîne, retouche et exporte des scènes en Gaussian splats sur votre ordinateur.** **Le code source est libre, le build Windows prêt à l’emploi est payant, et une carte graphique NVIDIA est requise.**',
     quickAnswerTop: {
       fr: {
         question: 'LichtFeld Studio est-il gratuit ?',
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld Studio es una estación de trabajo que entrena, edita y exporta escenas de Gaussian splats en tu propio ordenador.** **Necesita una tarjeta NVIDIA; la versión de Windows lista para usar es de pago y el código fuente es gratuito.**',
+    leadAnswerBlock: '**LichtFeld Studio es una estación de trabajo que entrena, edita y exporta escenas de Gaussian splats en tu propio ordenador.** **El código fuente es libre, la compilación lista para Windows es de pago y se necesita una tarjeta gráfica NVIDIA.**',
     quickAnswerTop: {
       es: {
         question: '¿LichtFeld Studio es gratis?',
@@ -1488,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**O LichtFeld Studio é uma estação que treina, edita e exporta cenas em Gaussian splats no seu computador.** **Ele exige placa de vídeo NVIDIA; a versão pronta para Windows é paga e o código-fonte é gratuito.**',
+    leadAnswerBlock: '**O LichtFeld Studio é uma estação que treina, edita e exporta cenas em Gaussian splats no seu computador.** **O código-fonte é livre, a build pronta para Windows é paga e é preciso uma placa de vídeo NVIDIA.**',
     quickAnswerTop: {
       pt: {
         question: 'O LichtFeld Studio é gratuito?',
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld StudioはGaussian Splatのシーンを自分のPCで学習、編集、書き出しできる作業環境です。** **NVIDIAのグラフィックカードが必要で、すぐ使えるWindows版は有料、ソースコードは無料です。**',
+    leadAnswerBlock: '**LichtFeld StudioはGaussian Splatのシーンを自分のPCで学習、編集、書き出しできる作業環境です。** **ソースコードは無料で、すぐ使えるWindowsビルドは有料ダウンロードです。NVIDIAのグラフィックスカードが必要です。**',
     quickAnswerTop: {
       ja: {
         question: 'LichtFeld Studioは無料ですか。',
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld Studio 是一个在自己电脑上训练、编辑和导出 Gaussian Splat 场景的工作站。** **它需要 NVIDIA 显卡；现成的 Windows 版本收费，源代码免费。**',
+    leadAnswerBlock: '**LichtFeld Studio 是一个在自己电脑上训练、编辑和导出 Gaussian Splat 场景的工作站。** **源代码免费，现成的 Windows 构建版为付费下载，并且需要 NVIDIA 显卡。**',
     quickAnswerTop: {
       zh: {
         question: 'LichtFeld Studio 免费吗？',
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**‏LichtFeld Studio محطة عمل تدرّب مشاهد Gaussian splats وتحررها وتصدّرها على حاسوبك.** **تحتاج إلى بطاقة رسوميات NVIDIA؛ ونسخة Windows الجاهزة مدفوعة بينما الشيفرة المصدرية مجانية.**',
+    leadAnswerBlock: '**‏LichtFeld Studio محطة عمل تدرّب مشاهد Gaussian splats وتحررها وتصدّرها على حاسوبك.** **الشيفرة المصدرية مجانية، وإصدار ويندوز الجاهز تنزيل مدفوع، وتلزم بطاقة رسوميات NVIDIA.**',
     quickAnswerTop: {
       ar: {
         question: 'هل LichtFeld Studio مجاني؟',
@@ -2864,7 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 20-series',
       'NVIDIA GTX 16-series',
     ],
-    leadAnswerBlock: '**LichtFeld Studio는 Gaussian Splat 장면을 내 컴퓨터에서 학습, 편집, 내보내는 작업 환경입니다.** **NVIDIA 그래픽 카드가 필요하며, 바로 쓰는 Windows판은 유료이고 소스 코드는 무료입니다.**',
+    leadAnswerBlock: '**LichtFeld Studio는 Gaussian Splat 장면을 내 컴퓨터에서 학습, 편집, 내보내는 작업 환경입니다.** **소스 코드는 무료이고, 바로 쓰는 Windows 빌드는 유료 다운로드이며, NVIDIA 그래픽 카드가 필요합니다.**',
     quickAnswerTop: {
       ko: {
         question: 'LichtFeld Studio는 무료입니까?',

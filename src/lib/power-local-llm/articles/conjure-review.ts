@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure (version 2.1.0, listed on the App Store as updated on 22 October 2026) is a free iPhone and iPad app that, per its maker, runs Stable Diffusion XL on the device.** The App Store page adds three facts the website does not lead with: a 2.5 GB download, iOS or iPadOS 18.6 or later and an 18+ age rating.',
+    leadAnswerBlock: '**Conjure (version 2.1.0, listed on the App Store as updated on 22 October 2026) is a free iPhone and iPad app that, per its maker, runs Stable Diffusion XL on the device.** The App Store page lists a 2.5 GB download, iOS or iPadOS 18.6 or later and an 18+ age rating.',
     quickAnswerTop: {
       en: {
         question: 'What do I need to run Conjure?',
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure (Version 2.1.0, im App Store am 22. Oktober 2026 aktualisiert) ist eine kostenlose iPhone- und iPad-App, die laut Hersteller Stable Diffusion XL auf dem Gerät ausführt.** Der App-Store-Eintrag nennt drei Angaben, die die Website nicht hervorhebt: 2,5 GB Download, iOS oder iPadOS 18.6 oder neuer und eine Altersfreigabe ab 18.',
+    leadAnswerBlock: '**Conjure (Version 2.1.0, im App Store am 22. Oktober 2026 aktualisiert) ist eine kostenlose iPhone- und iPad-App, die laut Hersteller Stable Diffusion XL auf dem Gerät ausführt.** Die App-Store-Seite nennt einen 2,5-GB-Download, iOS oder iPadOS 18.6 oder neuer und eine Altersfreigabe ab 18.',
     quickAnswerTop: {
       de: {
         question: 'Was brauche ich, um Conjure auszuführen?',
@@ -844,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure (versión 2.1.0, actualizada según App Store el 22 de octubre de 2026) es una app gratuita para iPhone y iPad que, según su desarrollador, ejecuta Stable Diffusion XL en el dispositivo.** La ficha de App Store añade tres datos que la web no destaca: una descarga de 2.5 GB, iOS o iPadOS 18.6 o superior y una clasificación por edad 18+.',
+    leadAnswerBlock: '**Conjure (versión 2.1.0, actualizada según App Store el 22 de octubre de 2026) es una app gratuita para iPhone y iPad que, según su desarrollador, ejecuta Stable Diffusion XL en el dispositivo.** La página de App Store indica una descarga de 2,5 GB, iOS o iPadOS 18.6 o posterior y una clasificación de edad 18+.',
     quickAnswerTop: {
       es: {
         question: '¿Qué necesito para ejecutar Conjure?',
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure (version 2.1.0, indiquée sur l’App Store comme mise à jour le 22 octobre 2026) est une application gratuite pour iPhone et iPad qui, selon son éditeur, exécute Stable Diffusion XL sur l’appareil.** La fiche App Store ajoute trois éléments que le site ne met pas en avant : un téléchargement de 2.5 GB, iOS ou iPadOS 18.6 ou plus récent et une classification d’âge 18+.',
+    leadAnswerBlock: '**Conjure (version 2.1.0, indiquée sur l’App Store comme mise à jour le 22 octobre 2026) est une application gratuite pour iPhone et iPad qui, selon son éditeur, exécute Stable Diffusion XL sur l’appareil.** La page App Store indique un téléchargement de 2,5 Go, iOS ou iPadOS 18.6 ou plus récent et une classification 18+.',
     quickAnswerTop: {
       fr: {
         question: 'De quoi ai-je besoin pour utiliser Conjure ?',
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure（バージョン2.1.0、App Storeでは2026年10月22日更新と表示）は、開発元によるとStable Diffusion XLを端末上で実行する無料のiPhone/iPadアプリです。** App Storeの掲載には、公式サイトが前面に出していない3点があります。ダウンロード容量2.5GB、iOS/iPadOS 18.6以降、年齢区分18+です。',
+    leadAnswerBlock: '**Conjure（バージョン2.1.0、App Storeでは2026年10月22日更新と表示）は、開発元によるとStable Diffusion XLを端末上で実行する無料のiPhone/iPadアプリです。** App Storeのページには、2.5 GBのダウンロード、iOS/iPadOS 18.6以降、18+の年齢区分が記載されています。',
     quickAnswerTop: {
       ja: {
         question: 'Conjureの動作には何が必要ですか？',
@@ -1942,7 +1942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**O Conjure (versão 2.1.0, atualizada segundo a App Store em 22 de outubro de 2026) é um app gratuito para iPhone e iPad que, segundo o desenvolvedor, executa o Stable Diffusion XL no aparelho.** A página da App Store acrescenta três dados que o site não destaca: download de 2.5 GB, iOS ou iPadOS 18.6 ou superior e classificação etária 18+.',
+    leadAnswerBlock: '**O Conjure (versão 2.1.0, atualizada segundo a App Store em 22 de outubro de 2026) é um app gratuito para iPhone e iPad que, segundo o desenvolvedor, executa o Stable Diffusion XL no aparelho.** A página da App Store indica um download de 2,5 GB, iOS ou iPadOS 18.6 ou posterior e classificação etária 18+.',
     quickAnswerTop: {
       pt: {
         question: 'O que preciso para executar o Conjure?',
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure (الإصدار 2.1.0، المدرج في App Store كمحدَّث في 22 أكتوبر 2026) تطبيق مجاني لـ iPhone وiPad يشغّل Stable Diffusion XL على الجهاز بحسب الشركة المطوّرة.** وتضيف صفحة App Store ثلاث معلومات لا يبرزها الموقع: حجم تنزيل 2.5 GB، ونظام iOS أو iPadOS بإصدار 18.6 أو أحدث، وتصنيفًا عمريًا +18.',
+    leadAnswerBlock: '**Conjure (الإصدار 2.1.0، المدرج في App Store كمحدَّث في 22 أكتوبر 2026) تطبيق مجاني لـ iPhone وiPad يشغّل Stable Diffusion XL على الجهاز بحسب الشركة المطوّرة.** تذكر صفحة App Store تنزيلًا بحجم 2.5 جيجابايت، وiOS أو iPadOS 18.6 أو أحدث، وتصنيفًا عمريًا +18.',
     quickAnswerTop: {
       ar: {
         question: 'ما الذي أحتاجه لتشغيل Conjure؟',
@@ -2674,7 +2674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure（版本 2.1.0，App Store 显示更新于 2026 年 10 月 22 日）是一款免费的 iPhone 和 iPad 应用，据开发者称，它在设备上运行 Stable Diffusion XL。** App Store 页面多出官网没有突出的三点：2.5GB 的下载大小、iOS 或 iPadOS 18.6 及以上，以及 18+ 年龄分级。',
+    leadAnswerBlock: '**Conjure（版本 2.1.0，App Store 显示更新于 2026 年 10 月 22 日）是一款免费的 iPhone 和 iPad 应用，据开发者称，它在设备上运行 Stable Diffusion XL。** App Store 页面列出了 2.5 GB 的下载大小、iOS 或 iPadOS 18.6 及以上，以及 18+ 的年龄分级。',
     quickAnswerTop: {
       zh: {
         question: '运行 Conjure 需要什么？',
@@ -3040,7 +3040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad Pro M1',
       'iPad Air M1',
     ],
-    leadAnswerBlock: '**Conjure(버전 2.1.0, App Store에 2026년 10월 22일 업데이트로 표시)는 제작사에 따르면 기기에서 Stable Diffusion XL을 실행하는 무료 iPhone·iPad 앱입니다.** App Store 페이지에는 웹사이트가 앞세우지 않는 세 가지가 있습니다. 다운로드 용량 2.5GB, iOS 또는 iPadOS 18.6 이상, 18+ 연령 등급입니다.',
+    leadAnswerBlock: '**Conjure(버전 2.1.0, App Store에 2026년 10월 22일 업데이트로 표시)는 제작사에 따르면 기기에서 Stable Diffusion XL을 실행하는 무료 iPhone·iPad 앱입니다.** App Store 페이지에는 2.5GB 다운로드, iOS/iPadOS 18.6 이상, 18+ 연령 등급이 표시되어 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Conjure를 실행하려면 무엇이 필요합니까?',
