@@ -2,6 +2,8 @@
 // All 5-language route wrappers call into here — metadata + JSON-LD + JSX in one place.
 // All pages are noindex/nofollow in Phase 1 (PROMPT_BITES_PUBLISHED_SLUGS is empty).
 
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import type { Metadata } from 'next'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
 import { notFound } from 'next/navigation'
@@ -192,12 +194,12 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {buildVideoObjects(slug).map((v) => (
         <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
-      <PromptBitesPostClient
+      <TopLinksProvider items={getTopLinks('prompt-bites', slug, lang)}><PromptBitesPostClient
         slug={slug}
         lang={lang}
         {...narrowArticleData(articleData, lang)}
         siblingTitles={resolveSiblingTitles((article as any).siblingBites, lang)}
-      />
+      /></TopLinksProvider>
     </>
   )
 }

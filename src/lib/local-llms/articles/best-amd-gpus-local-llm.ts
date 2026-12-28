@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) competes with NVIDIA\'s data-center GPUs and is bought for servers, not desktops.** Ollama\'s ROCm list includes Instinct cards, and ROCm was built around them, so support is broader than for consumer Radeon.',
           'The MI300X carries 192 GB of HBM3 memory per accelerator (AMD specification), which suits very large models in one box. For a single-user machine, Radeon RX or Radeon AI PRO cards are the relevant AMD choice.',
-          'For server and cloud decisions, see [Enterprise GPU Server Buying Guide](/local-llms/enterprise-gpu-server-buying-guide-2026) and [Cloud GPU Rental Comparison](/local-llms/cloud-gpu-rental-comparison).',
+          'For server and cloud decisions, see [Enterprise GPU Server Buying Guide](/local-llms/enterprise-gpu-server-buying-guide) and [Cloud GPU Rental Comparison](/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) compite con las GPUs de centro de datos de NVIDIA y se compra para servidores, no para sobremesa.** La lista ROCm de Ollama incluye tarjetas Instinct, y ROCm se diseñó en torno a ellas, así que su soporte es más amplio que el de las Radeon de consumo.',
           'La MI300X lleva 192 GB de memoria HBM3 por acelerador (especificación de AMD), lo que sirve para modelos muy grandes en un solo equipo. Para un equipo de un solo usuario, las Radeon RX o Radeon AI PRO son las opciones AMD relevantes.',
-          'Para decisiones de servidor y nube, consulta la [Guía de compra de servidores GPU empresariales](/es/local-llms/enterprise-gpu-server-buying-guide-2026) y la [Comparativa de alquiler de GPU en la nube](/es/local-llms/cloud-gpu-rental-comparison).',
+          'Para decisiones de servidor y nube, consulta la [Guía de compra de servidores GPU empresariales](/es/local-llms/enterprise-gpu-server-buying-guide) y la [Comparativa de alquiler de GPU en la nube](/es/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -1141,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**تنافس AMD Instinct (MI300X وMI350X) وحدات NVIDIA لمراكز البيانات، وتُشترى للخوادم لا لمكاتب العمل.** تتضمن قائمة ROCm لدى Ollama بطاقات Instinct، وقد بُني ROCm حولها، لذا فدعمها أوسع من بطاقات Radeon الاستهلاكية.',
           'يحمل MI300X ذاكرة HBM3 بسعة 192 GB لكل مسرّع (مواصفات AMD)، وهذا يناسب النماذج الكبيرة جدًا في جهاز واحد. أما لجهاز بمستخدم واحد فالخيارات ذات الصلة من AMD هي Radeon RX أو Radeon AI PRO.',
-          'لقرارات الخوادم والسحابة راجع [دليل شراء خوادم GPU للمؤسسات](/ar/local-llms/enterprise-gpu-server-buying-guide-2026) و[مقارنة تأجير GPU السحابي](/ar/local-llms/cloud-gpu-rental-comparison).',
+          'لقرارات الخوادم والسحابة راجع [دليل شراء خوادم GPU للمؤسسات](/ar/local-llms/enterprise-gpu-server-buying-guide) و[مقارنة تأجير GPU السحابي](/ar/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -1555,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O AMD Instinct (MI300X, MI350X) concorre com as GPUs de data center da NVIDIA e é comprado para servidores, não para a mesa de trabalho.** A lista de ROCm do Ollama inclui placas Instinct, e o ROCm foi construído em torno delas, então o suporte é mais amplo do que o das Radeon de consumo.',
           'O MI300X traz 192 GB de memória HBM3 por acelerador (especificação da AMD), o que serve para modelos muito grandes em um único equipamento. Para uma máquina de um único usuário, as opções AMD relevantes são as Radeon RX ou Radeon AI PRO.',
-          'Para decisões de servidor e nuvem, veja o [Guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide-2026) e a [Comparação de aluguel de GPU na nuvem](/pt/local-llms/cloud-gpu-rental-comparison).',
+          'Para decisões de servidor e nuvem, veja o [Guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide) e a [Comparação de aluguel de GPU na nuvem](/pt/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) konkurriert mit NVIDIAs Rechenzentrums-GPUs und wird für Server gekauft, nicht für den Schreibtisch.** Ollamas ROCm-Liste enthält Instinct-Karten, und ROCm wurde um sie herum gebaut; die Unterstützung ist daher breiter als bei Radeon-Consumer-Karten.',
           'Die MI300X trägt 192 GB HBM3-Speicher pro Beschleuniger (AMD-Spezifikation), was für sehr große Modelle in einem Gehäuse passt. Für einen Einzelplatz-Rechner sind Radeon RX oder Radeon AI PRO die relevanten AMD-Optionen.',
-          'Für Server- und Cloud-Entscheidungen siehe den [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide-2026) und den [Vergleich von Cloud-GPU-Mieten](/de/local-llms/cloud-gpu-rental-comparison).',
+          'Für Server- und Cloud-Entscheidungen siehe den [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide) und den [Vergleich von Cloud-GPU-Mieten](/de/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct (MI300X, MI350X) concurrence les GPU de datacenter de NVIDIA et s\'achète pour des serveurs, pas pour un bureau.** La liste ROCm d\'Ollama inclut des cartes Instinct, et ROCm a été conçu autour d\'elles : leur prise en charge est donc plus large que celle des Radeon grand public.',
           'Le MI300X embarque 192 Go de mémoire HBM3 par accélérateur (spécification AMD), ce qui convient à de très grands modèles dans un seul boîtier. Pour une machine mono-utilisateur, les Radeon RX ou Radeon AI PRO sont les options AMD pertinentes.',
-          'Pour les choix de serveur et de cloud, voir le [Guide d\'achat de serveurs GPU d\'entreprise](/fr/local-llms/enterprise-gpu-server-buying-guide-2026) et le [Comparatif de location de GPU cloud](/fr/local-llms/cloud-gpu-rental-comparison).',
+          'Pour les choix de serveur et de cloud, voir le [Guide d\'achat de serveurs GPU d\'entreprise](/fr/local-llms/enterprise-gpu-server-buying-guide) et le [Comparatif de location de GPU cloud](/fr/local-llms/cloud-gpu-rental-comparison).',
         ],
       },
       mistakes: {
@@ -2824,7 +2824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct（MI300X、MI350X）はNVIDIAのデータセンターGPUと競合する製品で、デスクトップ用ではなくサーバー用に購入します。** OllamaのROCmリストにはInstinctカードが含まれ、ROCmもInstinctを中心に作られているため、一般向けRadeonより対応は広くなっています。',
           'MI300Xはアクセラレータ1基あたり192 GBのHBM3メモリを搭載しており（AMD仕様）、非常に大きなモデルを1台に収めるのに向いています。1人で使うマシンなら、関係するAMDの選択肢はRadeon RXまたはRadeon AI PROです。',
-          'サーバーやクラウドの判断については、[エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide-2026)と[クラウドGPUレンタル比較](/ja/local-llms/cloud-gpu-rental-comparison)を参照してください。',
+          'サーバーやクラウドの判断については、[エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide)と[クラウドGPUレンタル比較](/ja/local-llms/cloud-gpu-rental-comparison)を参照してください。',
         ],
       },
       mistakes: {
@@ -3250,7 +3250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct（MI300X、MI350X）与NVIDIA的数据中心GPU竞争，面向服务器而非桌面采购。** Ollama的ROCm列表包含Instinct显卡，ROCm也是围绕它们构建的，因此支持范围比消费级Radeon更广。',
           'MI300X每个加速器配备192 GB HBM3内存（AMD规格），适合在单台机器中运行超大模型。对于单人使用的机器，相关的AMD选择是Radeon RX或Radeon AI PRO。',
-          '服务器和云端决策请参阅[企业GPU服务器选购指南](/zh/local-llms/enterprise-gpu-server-buying-guide-2026)和[云GPU租用对比](/zh/local-llms/cloud-gpu-rental-comparison)。',
+          '服务器和云端决策请参阅[企业GPU服务器选购指南](/zh/local-llms/enterprise-gpu-server-buying-guide)和[云GPU租用对比](/zh/local-llms/cloud-gpu-rental-comparison)。',
         ],
       },
       mistakes: {
@@ -3691,7 +3691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AMD Instinct(MI300X, MI350X)는 NVIDIA의 데이터센터 GPU와 경쟁하는 제품으로, 데스크톱이 아니라 서버용으로 구매합니다.** Ollama의 ROCm 목록에는 Instinct 카드가 포함되어 있고 ROCm 자체가 이들을 중심으로 만들어졌으므로, 소비자용 Radeon보다 지원 범위가 넓습니다.',
           'MI300X는 가속기당 192 GB의 HBM3 메모리를 탑재하며(AMD 사양), 매우 큰 모델을 한 대에서 돌리는 데 적합합니다. 1인용 머신이라면 해당되는 AMD 선택지는 Radeon RX 또는 Radeon AI PRO입니다.',
-          '서버와 클라우드 결정에 대해서는 [기업용 GPU 서버 구매 가이드](/ko/local-llms/enterprise-gpu-server-buying-guide-2026)와 [클라우드 GPU 임대 비교](/ko/local-llms/cloud-gpu-rental-comparison)를 참고하십시오.',
+          '서버와 클라우드 결정에 대해서는 [기업용 GPU 서버 구매 가이드](/ko/local-llms/enterprise-gpu-server-buying-guide)와 [클라우드 GPU 임대 비교](/ko/local-llms/cloud-gpu-rental-comparison)를 참고하십시오.',
         ],
       },
       mistakes: {

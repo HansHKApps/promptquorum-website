@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpod suits work where you need a GPU for hours or days, or an endpoint that sits idle between bursts.**',
         items: [
           '**Good fit:** fine-tuning runs, experiments with 7B–32B models, and batch jobs billed only while they run. See [best cloud GPU for fine-tuning under $1 per hour](/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
-          '**Good fit:** an inference API on Serverless with the vLLM worker when traffic is bursty. For production-scale server choices, see [enterprise LLM inference servers](/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
+          '**Good fit:** an inference API on Serverless with the vLLM worker when traffic is bursty. For production-scale server choices, see [enterprise LLM inference servers](/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim).',
           '**Limited:** always-on endpoints, where active workers bill continuously and a dedicated Pod may be simpler.',
           '**Poor fit:** workloads with sensitive personal data on Community Cloud, or anything that needs refundable prepaid balances.',
         ],
@@ -577,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpod eignet sich für Arbeit, bei der Sie eine GPU für Stunden oder Tage brauchen, oder für einen Endpoint, der zwischen Lastspitzen ungenutzt bleibt.**',
         items: [
           '**Gut geeignet:** Fine-Tuning-Läufe, Experimente mit 7B–32B-Modellen und Batch-Jobs, die nur während der Laufzeit abgerechnet werden. Siehe [beste Cloud-GPU für Fine-Tuning unter 1 Dollar pro Stunde](/de/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
-          '**Gut geeignet:** eine Inferenz-API auf Serverless mit dem vLLM-Worker bei schwankendem Traffic. Zur Serverwahl im Produktionsmaßstab siehe [Enterprise-LLM-Inferenzserver](/de/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
+          '**Gut geeignet:** eine Inferenz-API auf Serverless mit dem vLLM-Worker bei schwankendem Traffic. Zur Serverwahl im Produktionsmaßstab siehe [Enterprise-LLM-Inferenzserver](/de/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim).',
           '**Eingeschränkt:** dauerhaft laufende Endpoints, bei denen aktive Worker fortlaufend abgerechnet werden und ein dedizierter Pod einfacher sein kann.',
           '**Schlecht geeignet:** Workloads mit sensiblen personenbezogenen Daten in der Community Cloud oder alles, was erstattbares Prepaid-Guthaben braucht.',
         ],
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpod convient aux travaux qui demandent un GPU pendant des heures ou des jours, ou à un endpoint qui reste inactif entre deux rafales.**',
         items: [
           '**Bon choix :** exécutions de fine-tuning, expériences avec des modèles 7B–32B et traitements par lots facturés uniquement pendant leur exécution. Voir [le meilleur GPU cloud pour le fine-tuning à moins de 1 $ par heure](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
-          '**Bon choix :** une API d\'inférence sur Serverless avec le worker vLLM quand le trafic est irrégulier. Pour les serveurs à l\'échelle de la production, voir [les serveurs d\'inférence LLM pour l\'entreprise](/fr/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
+          '**Bon choix :** une API d\'inférence sur Serverless avec le worker vLLM quand le trafic est irrégulier. Pour les serveurs à l\'échelle de la production, voir [les serveurs d\'inférence LLM pour l\'entreprise](/fr/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim).',
           '**Limité :** les endpoints toujours actifs, où les workers actifs sont facturés en continu et où un Pod dédié peut être plus simple.',
           '**Mauvais choix :** les charges contenant des données personnelles sensibles sur Community Cloud, ou tout ce qui exige des soldes prépayés remboursables.',
         ],
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpod encaja en trabajos que necesitan una GPU durante horas o días, o en un endpoint que queda inactivo entre ráfagas.**',
         items: [
           '**Buen ajuste:** ejecuciones de fine-tuning, experimentos con modelos de 7B–32B y trabajos por lotes facturados solo mientras se ejecutan. Consulta la [mejor GPU en la nube para fine-tuning por menos de $1 la hora](/es/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
-          '**Buen ajuste:** una API de inferencia en Serverless con el worker de vLLM cuando el tráfico llega a ráfagas. Para elegir servidores a escala de producción, consulta los [servidores de inferencia LLM empresariales](/es/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
+          '**Buen ajuste:** una API de inferencia en Serverless con el worker de vLLM cuando el tráfico llega a ráfagas. Para elegir servidores a escala de producción, consulta los [servidores de inferencia LLM empresariales](/es/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim).',
           '**Limitado:** endpoints siempre activos, donde los workers activos se facturan de forma continua y un Pod dedicado puede ser más sencillo.',
           '**Mal ajuste:** cargas con datos personales sensibles en Community Cloud, o cualquier caso que requiera saldos prepagados reembolsables.',
         ],
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpodは、数時間から数日GPUが必要な作業や、断続的なアクセスの合間にアイドルになるエンドポイントに向いています。**',
         items: [
           '**向いている用途：** ファインチューニング、7B〜32Bモデルの実験、実行中だけ課金されるバッチジョブ。[1時間1ドル未満で借りるファインチューニング向けクラウドGPU](/ja/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)をご覧ください。',
-          '**向いている用途：** トラフィックが断続的な場合の、vLLMワーカーを使ったServerless上の推論API。本番規模のサーバー選びは、[エンタープライズ向けLLM推論サーバー](/ja/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026)をご覧ください。',
+          '**向いている用途：** トラフィックが断続的な場合の、vLLMワーカーを使ったServerless上の推論API。本番規模のサーバー選びは、[エンタープライズ向けLLM推論サーバー](/ja/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim)をご覧ください。',
           '**限定的：** 常時稼働のエンドポイント。アクティブワーカーは継続課金されるため、専用のPodのほうが簡単な場合があります。',
           '**不向き：** Community Cloudでの機微な個人データの処理、または返金可能なプリペイド残高が必要な用途。',
         ],
@@ -2013,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpod 适合需要 GPU 连续用几小时或几天的工作，或是在两次突发请求之间闲置的端点。**',
         items: [
           '**适合：** 微调任务、7B–32B 模型的实验，以及只在运行期间计费的批处理任务。参见[每小时低于 $1 的最佳微调云 GPU](/zh/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)。',
-          '**适合：** 流量突发时，在 Serverless 上用 vLLM 工作节点提供推理 API。生产规模的服务器选择，请参阅[企业级 LLM 推理服务器](/zh/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026)。',
+          '**适合：** 流量突发时，在 Serverless 上用 vLLM 工作节点提供推理 API。生产规模的服务器选择，请参阅[企业级 LLM 推理服务器](/zh/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim)。',
           '**有限适用：** 常驻端点，因为活跃工作节点会持续计费，专用 Pod 可能更简单。',
           '**不适合：** 在 Community Cloud 上处理敏感个人数据的工作负载，或任何需要可退款预付余额的场景。',
         ],
@@ -2372,7 +2372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Runpod는 GPU가 몇 시간에서 며칠 필요한 작업, 또는 요청 사이에 유휴 상태인 엔드포인트에 적합합니다.**',
         items: [
           '**적합:** 파인튜닝 실행, 7B–32B 모델 실험, 실행 중에만 과금되는 배치 작업. [시간당 $1 미만 파인튜닝용 클라우드 GPU](/ko/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)를 참고하십시오.',
-          '**적합:** 트래픽이 불규칙할 때 vLLM 워커를 사용하는 Serverless 추론 API. 프로덕션 규모의 서버 선택은 [엔터프라이즈 LLM 추론 서버](/ko/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026)를 참고하십시오.',
+          '**적합:** 트래픽이 불규칙할 때 vLLM 워커를 사용하는 Serverless 추론 API. 프로덕션 규모의 서버 선택은 [엔터프라이즈 LLM 추론 서버](/ko/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim)를 참고하십시오.',
           '**제한적:** 상시 가동 엔드포인트. 액티브 워커는 계속 과금되므로 전용 Pod가 더 간단할 수 있습니다.',
           '**부적합:** Community Cloud에서 민감한 개인정보를 다루는 워크로드, 또는 환불 가능한 선불 잔액이 필요한 경우.',
         ],
@@ -2731,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**A Runpod serve para trabalhos em que você precisa de uma GPU por horas ou dias, ou de um endpoint que fica ocioso entre rajadas.**',
         items: [
           '**Boa opção:** rodadas de fine-tuning, experimentos com modelos de 7B–32B e jobs em lote cobrados apenas enquanto rodam. Veja [melhor GPU na nuvem para fine-tuning por menos de US$ 1 por hora](/pt/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
-          '**Boa opção:** uma API de inferência no Serverless com o worker vLLM quando o tráfego é em rajadas. Para escolhas de servidor em escala de produção, veja [servidores de inferência de LLM para empresas](/pt/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
+          '**Boa opção:** uma API de inferência no Serverless com o worker vLLM quando o tráfego é em rajadas. Para escolhas de servidor em escala de produção, veja [servidores de inferência de LLM para empresas](/pt/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim).',
           '**Limitada:** endpoints sempre ativos, em que os workers ativos cobram continuamente e um Pod dedicado pode ser mais simples.',
           '**Opção ruim:** cargas com dados pessoais sensíveis no Community Cloud, ou qualquer caso que exija saldos pré-pagos reembolsáveis.',
         ],
@@ -3090,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**تناسب Runpod الأعمال التي تحتاج فيها GPU لساعات أو أيام، أو نقطة نهاية تبقى خاملة بين الدفعات.**',
         items: [
           '**ملاءمة جيدة:** جولات الضبط الدقيق، وتجارب نماذج 7B–32B، والمهام الدفعية التي تُفوتر أثناء تشغيلها فقط. راجع [أفضل GPU سحابية للضبط الدقيق بأقل من $1 في الساعة](/ar/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour).',
-          '**ملاءمة جيدة:** واجهة API للاستدلال على Serverless مع عامل vLLM عندما تكون الحركة متقطعة. ولخيارات الخوادم على نطاق الإنتاج، راجع [خوادم استدلال LLM للمؤسسات](/ar/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim-2026).',
+          '**ملاءمة جيدة:** واجهة API للاستدلال على Serverless مع عامل vLLM عندما تكون الحركة متقطعة. ولخيارات الخوادم على نطاق الإنتاج، راجع [خوادم استدلال LLM للمؤسسات](/ar/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim).',
           '**ملاءمة محدودة:** نقاط النهاية الدائمة التشغيل، حيث يُفوتر العمّال النشطون باستمرار وقد يكون Pod مخصص أبسط.',
           '**ملاءمة ضعيفة:** الأحمال التي تتضمن بيانات شخصية حساسة على Community Cloud، أو أي شيء يحتاج رصيدًا مدفوعًا مسبقًا قابلًا للاسترداد.',
         ],

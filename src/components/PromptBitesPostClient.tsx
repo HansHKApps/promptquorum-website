@@ -1,5 +1,6 @@
 'use client'
 
+import { TopLinks } from '@/components/TopLinks'
 import { useState, useMemo, Fragment } from 'react'
 import { usePathname } from 'next/navigation'
 import { AuthorByline } from '@/components/AuthorByline'
@@ -611,6 +612,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
             />
           </div>
         )}
+        <TopLinks lang={lang} />
 
         {/* Last updated date */}
         {((article as any).dateModified ?? (article as any).publishDate) && (

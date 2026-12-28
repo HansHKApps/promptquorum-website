@@ -281,7 +281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory 2026](/directory) — the full catalog of local AI tools this article belongs to, including LLaMA-Factory\'s directory entry.',
           '[Unsloth Review 2026](/power-local-llm/unsloth-review) — a dedicated review of the closest alternative fine-tuning tool, covering LLMs, diffusion, TTS, and embedding models through a desktop app.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/local-llms/best-llm-fine-tuning-framework-2026) — a direct comparison of local fine-tuning frameworks against cloud fine-tuning APIs.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/local-llms/best-llm-fine-tuning-framework) — a direct comparison of local fine-tuning frameworks against cloud fine-tuning APIs.',
           '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) — a deeper look at the LoRA technique LLaMA-Factory and other tools use to fine-tune efficiently.',
         ],
       },
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory 2026](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich LLaMA-Factorys Directory-Eintrag.',
           '[Unsloth Review 2026](/de/power-local-llm/unsloth-review) — eine dedizierte Review der nächstliegenden alternativen Fine-Tuning-Lösung, die LLMs, Diffusion, TTS und Embedding-Modelle über eine Desktop-App abdeckt.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/de/local-llms/best-llm-fine-tuning-framework-2026) — ein direkter Vergleich lokaler Fine-Tuning-Frameworks gegenüber Cloud-Fine-Tuning-APIs.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/de/local-llms/best-llm-fine-tuning-framework) — ein direkter Vergleich lokaler Fine-Tuning-Frameworks gegenüber Cloud-Fine-Tuning-APIs.',
           '[Fine-Tuning Local LLMs with LoRA](/de/local-llms/fine-tuning-local-llms-lora) — ein tieferer Blick auf die LoRA-Technik, die LLaMA-Factory und andere Tools zum effizienten Fine-Tuning nutzen.',
         ],
       },
@@ -837,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory 2026](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, incluant la fiche de LLaMA-Factory dans le répertoire.',
           '[Unsloth Review 2026](/fr/power-local-llm/unsloth-review) — une review dédiée de l\'alternative de fine-tuning la plus proche, couvrant les LLM, la diffusion, le TTS et les modèles d\'embedding via une app de bureau.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/fr/local-llms/best-llm-fine-tuning-framework-2026) — une comparaison directe des frameworks de fine-tuning local face aux API de fine-tuning cloud.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/fr/local-llms/best-llm-fine-tuning-framework) — une comparaison directe des frameworks de fine-tuning local face aux API de fine-tuning cloud.',
           '[Fine-Tuning Local LLMs with LoRA](/fr/local-llms/fine-tuning-local-llms-lora) — un regard plus approfondi sur la technique LoRA que LLaMA-Factory et d\'autres outils utilisent pour un fine-tuning efficace.',
         ],
       },
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory 2026](/ja/directory) — LLaMA-Factoryのディレクトリ掲載情報を含む、この記事が属するローカルAIツールの完全なカタログ。',
           '[Unslothレビュー2026](/ja/power-local-llm/unsloth-review) — デスクトップアプリを通じてLLM・拡散モデル・TTS・埋め込みモデルをカバーする、最も近い代替ファインチューニングツールの専用レビュー。',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/ja/local-llms/best-llm-fine-tuning-framework-2026) — ローカルファインチューニングフレームワークとクラウドファインチューニングAPIを直接比較する記事。',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/ja/local-llms/best-llm-fine-tuning-framework) — ローカルファインチューニングフレームワークとクラウドファインチューニングAPIを直接比較する記事。',
           '[Fine-Tuning Local LLMs with LoRA](/ja/local-llms/fine-tuning-local-llms-lora) — LLaMA-Factoryや他のツールが効率的なファインチューニングに使用するLoRA技術を深掘りする記事。',
         ],
       },
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地LLM软件目录2026](/zh/directory) — 本文所属的完整本地AI工具目录，包括LLaMA-Factory自己的目录词条。',
           '[Unsloth评测2026](/zh/power-local-llm/unsloth-review) — 对最接近的替代微调工具的专门评测，涵盖通过桌面应用进行的LLM、扩散模型、TTS和嵌入模型微调。',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/zh/local-llms/best-llm-fine-tuning-framework-2026) — 将本地微调框架与云端微调API进行直接对比的文章。',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/zh/local-llms/best-llm-fine-tuning-framework) — 将本地微调框架与云端微调API进行直接对比的文章。',
           '[Fine-Tuning Local LLMs with LoRA](/zh/local-llms/fine-tuning-local-llms-lora) — 深入介绍LLaMA-Factory和其他工具用于高效微调的LoRA技术。',
         ],
       },
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Directorio de Software LLM Local 2026](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluyendo la ficha de LLaMA-Factory en el directorio.',
           '[Review de Unsloth 2026](/es/power-local-llm/unsloth-review) — una review dedicada de la alternativa de fine-tuning más cercana, que cubre LLM, difusión, TTS y modelos de embedding mediante una app de escritorio.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/es/local-llms/best-llm-fine-tuning-framework-2026) — una comparación directa de frameworks de fine-tuning local frente a APIs de fine-tuning en la nube.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/es/local-llms/best-llm-fine-tuning-framework) — una comparación directa de frameworks de fine-tuning local frente a APIs de fine-tuning en la nube.',
           '[Fine-Tuning Local LLMs with LoRA](/es/local-llms/fine-tuning-local-llms-lora) — una mirada más profunda a la técnica LoRA que LLaMA-Factory y otras herramientas usan para un fine-tuning eficiente.',
         ],
       },
@@ -1949,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Diretório de Software de LLM Local 2026](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a ficha do LLaMA-Factory no diretório.',
           '[Análise do Unsloth 2026](/pt/power-local-llm/unsloth-review) — uma análise dedicada da alternativa de fine-tuning mais próxima, cobrindo LLMs, difusão, TTS e modelos de embedding via um app de desktop.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/pt/local-llms/best-llm-fine-tuning-framework-2026) — uma comparação direta de frameworks de fine-tuning local contra APIs de fine-tuning em nuvem.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/pt/local-llms/best-llm-fine-tuning-framework) — uma comparação direta de frameworks de fine-tuning local contra APIs de fine-tuning em nuvem.',
           '[Fine-Tuning Local LLMs with LoRA](/pt/local-llms/fine-tuning-local-llms-lora) — um olhar mais profundo sobre a técnica LoRA que o LLaMA-Factory e outras ferramentas usam para fazer fine-tuning de forma eficiente.',
         ],
       },
@@ -2227,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[دليل برمجيات النماذج اللغوية المحلية 2026](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك بطاقة LLaMA-Factory في الدليل.',
           '[مراجعة Unsloth 2026](/ar/power-local-llm/unsloth-review) — مراجعة مخصصة لأقرب بديل لأداة الضبط، تغطي النماذج اللغوية والانتشار وتحويل النص إلى كلام ونماذج التضمين عبر تطبيق سطح مكتب.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/ar/local-llms/best-llm-fine-tuning-framework-2026) — مقارنة مباشرة بين أطر عمل الضبط المحلية وواجهات برمجة تطبيقات الضبط السحابية.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/ar/local-llms/best-llm-fine-tuning-framework) — مقارنة مباشرة بين أطر عمل الضبط المحلية وواجهات برمجة تطبيقات الضبط السحابية.',
           '[Fine-Tuning Local LLMs with LoRA](/ar/local-llms/fine-tuning-local-llms-lora) — نظرة أعمق على تقنية LoRA التي تستخدمها LLaMA-Factory وأدوات أخرى للضبط بكفاءة.',
         ],
       },
@@ -2505,7 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — LLaMA-Factory의 디렉터리 항목을 포함해 이 글이 속한 로컬 AI 도구의 전체 카탈로그.',
           '[Unsloth 리뷰 2026](/ko/power-local-llm/unsloth-review) — 데스크톱 앱을 통해 LLM·디퓨전·TTS·임베딩 모델을 다루는, 가장 가까운 대안 파인튜닝 도구에 대한 전용 리뷰.',
-          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/ko/local-llms/best-llm-fine-tuning-framework-2026) — 로컬 파인튜닝 프레임워크와 클라우드 파인튜닝 API를 직접 비교하는 글.',
+          '[Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud](/ko/local-llms/best-llm-fine-tuning-framework) — 로컬 파인튜닝 프레임워크와 클라우드 파인튜닝 API를 직접 비교하는 글.',
           '[Fine-Tuning Local LLMs with LoRA](/ko/local-llms/fine-tuning-local-llms-lora) — LLaMA-Factory와 다른 도구들이 효율적인 파인튜닝을 위해 사용하는 LoRA 기법을 더 깊이 다루는 글.',
         ],
       },

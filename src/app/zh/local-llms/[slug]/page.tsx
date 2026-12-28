@@ -1,3 +1,5 @@
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { LocalLLMsPostClient } from '@/components/LocalLLMsPostClient'
@@ -136,11 +138,11 @@ export default async function ZhLocalLLMsArticlePage({ params }: PageProps) {
   return (
     <>
       <LocalLLMArticleJsonLd slug={slug} articleKey={key} lang="zh" />
-      <LocalLLMsPostClient
+      <TopLinksProvider items={getTopLinks('local-llms', slug, 'zh')}><LocalLLMsPostClient
         slug={slug}
         initialLang="zh"
         {...await reviewPageProps('local-llms', slug, 'zh', narrowArticleData(llmContent[key], 'zh'))}
-      />
+      /></TopLinksProvider>
     </>
   )
 }

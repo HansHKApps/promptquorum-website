@@ -9,6 +9,7 @@
 //     required prop — this component never imports the smartHomeContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
+import { TopLinks } from '@/components/TopLinks'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
@@ -1101,6 +1102,7 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
+        <TopLinks lang={lang} />
         {videosFor(slug, 'afterIntro', lang).map((v) => (
           <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}

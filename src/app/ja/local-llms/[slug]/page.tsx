@@ -1,3 +1,5 @@
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { LocalLLMsPostClient } from '@/components/LocalLLMsPostClient'
@@ -136,11 +138,11 @@ export default async function JaLocalLLMsArticlePage({ params }: PageProps) {
   return (
     <>
       <LocalLLMArticleJsonLd slug={slug} articleKey={key} lang="ja" />
-      <LocalLLMsPostClient
+      <TopLinksProvider items={getTopLinks('local-llms', slug, 'ja')}><LocalLLMsPostClient
         slug={slug}
         initialLang="ja"
         {...await reviewPageProps('local-llms', slug, 'ja', narrowArticleData(llmContent[key], 'ja'))}
-      />
+      /></TopLinksProvider>
     </>
   )
 }

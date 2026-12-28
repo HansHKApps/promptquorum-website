@@ -9,6 +9,7 @@
 //     required prop — this component never imports the balconySolarContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
+import { TopLinks } from '@/components/TopLinks'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
@@ -943,6 +944,7 @@ function BalconySolarPostContent({ slug, lang, articleData, availableLangs }: Pr
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
+        <TopLinks lang={lang} />
 
         {/* Affiliate disclosure — neutral third-party-link notice */}
         {article.affiliateDisclosure && (

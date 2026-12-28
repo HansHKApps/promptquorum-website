@@ -1,3 +1,5 @@
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { AppLink as Link } from '@/components/AppLink'
@@ -201,7 +203,7 @@ export default async function PromptEngineeringArticlePage({ params }: PageProps
   return (
     <>
       <PEArticleJsonLd slug={slug} articleKey={key} lang={selectedLang} />
-      <PromptEngineeringPostClient slug={slug} initialLang={selectedLang} {...narrowArticleData(peContent[key], selectedLang)} />
+      <TopLinksProvider items={getTopLinks('prompt-engineering', slug, selectedLang)}><PromptEngineeringPostClient slug={slug} initialLang={selectedLang} {...narrowArticleData(peContent[key], selectedLang)} /></TopLinksProvider>
     </>
   )
 }

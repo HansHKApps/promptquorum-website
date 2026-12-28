@@ -12,6 +12,8 @@
 // Coming Soon and the hub renders the category grid with placeholder links. Content lands
 // in a later phase; translations + the noindex flip happen after that.
 
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import { ogLocale } from '@/lib/i18n/constants'
 import { stripInlineMarkdown } from '@/components/hub-template/emphasis'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
@@ -349,7 +351,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {itemListSchemas.map((schema, i) => (
         <script key={`itemlist-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
-      <BalconySolarPostClient slug={slug} lang={lang} {...narrowArticleData(articleData, lang)} />
+      <TopLinksProvider items={getTopLinks('balcony-solar', slug, lang)}><BalconySolarPostClient slug={slug} lang={lang} {...narrowArticleData(articleData, lang)} /></TopLinksProvider>
     </>
   )
 }

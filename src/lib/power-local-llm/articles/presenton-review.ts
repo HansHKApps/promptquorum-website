@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Private question answering over your documents; produces answers, not decks',
           },
           {
-            App: '[h2oGPT](/power-local-llm/h2ogpt-review-2026)',
+            App: '[h2oGPT](/power-local-llm/h2ogpt-review)',
             Platforms: 'macOS, Windows, Linux, web',
             'Price / license': 'Free / Apache 2.0',
             'Key difference': 'Document chat interface; not built around slide output',
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM Review](/power-local-llm/anythingllm-review) — a document chat workspace for desktop and Docker.',
           '[PrivateGPT Review](/power-local-llm/privategpt-review) — private question answering over your own documents.',
-          '[h2oGPT Review](/power-local-llm/h2ogpt-review-2026) — a document chat interface.',
+          '[h2oGPT Review](/power-local-llm/h2ogpt-review) — a document chat interface.',
           '[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.',
           '[GenOffice Review](/power-local-llm/genoffice-review) — a free open-source desktop office suite for Word, Excel and PowerPoint files; its AI calls go to a cloud provider by default.',
         ],
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Private Fragen an Ihre Dokumente; liefert Antworten, keine Präsentationen',
           },
           {
-            App: '[h2oGPT](/de/power-local-llm/h2ogpt-review-2026)',
+            App: '[h2oGPT](/de/power-local-llm/h2ogpt-review)',
             Plattformen: 'macOS, Windows, Linux, Web',
             'Preis / Lizenz': 'Kostenlos / Apache 2.0',
             'Wichtigster Unterschied': 'Oberfläche für Dokumenten-Chat; nicht auf Folienausgabe ausgelegt',
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM-Rezension](/de/power-local-llm/anythingllm-review) — ein Arbeitsbereich für Dokumenten-Chat auf Desktop und Docker.',
           '[PrivateGPT-Rezension](/de/power-local-llm/privategpt-review) — private Fragen an Ihre eigenen Dokumente.',
-          '[h2oGPT-Rezension](/de/power-local-llm/h2ogpt-review-2026) — eine Oberfläche für Dokumenten-Chat.',
+          '[h2oGPT-Rezension](/de/power-local-llm/h2ogpt-review) — eine Oberfläche für Dokumenten-Chat.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge.',
           '[GenOffice Rezension](/de/power-local-llm/genoffice-review) — eine kostenlose, quelloffene Desktop-Office-Suite für Word-, Excel- und PowerPoint-Dateien; die KI-Aufrufe gehen standardmäßig an einen Cloud-Anbieter.',
         ],
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Preguntas privadas sobre tus documentos; da respuestas, no presentaciones',
           },
           {
-            App: '[h2oGPT](/es/power-local-llm/h2ogpt-review-2026)',
+            App: '[h2oGPT](/es/power-local-llm/h2ogpt-review)',
             Plataformas: 'macOS, Windows, Linux, web',
             'Precio / licencia': 'Gratis / Apache 2.0',
             'Diferencia clave': 'Interfaz de chat con documentos; no está pensada para generar diapositivas',
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de AnythingLLM](/es/power-local-llm/anythingllm-review) — un espacio de chat con documentos para escritorio y Docker.',
           '[Reseña de PrivateGPT](/es/power-local-llm/privategpt-review) — preguntas privadas sobre tus propios documentos.',
-          '[Reseña de h2oGPT](/es/power-local-llm/h2ogpt-review-2026) — una interfaz de chat con documentos.',
+          '[Reseña de h2oGPT](/es/power-local-llm/h2ogpt-review) — una interfaz de chat con documentos.',
           '[Directorio de software de LLM local](/es/directory) — el catálogo completo de herramientas de IA local.',
           '[Reseña de GenOffice](/es/power-local-llm/genoffice-review) — una suite ofimática de escritorio gratuita y de código abierto para archivos de Word, Excel y PowerPoint; las llamadas de IA van por defecto a un proveedor en la nube.',
         ],
@@ -1101,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Questions privées sur vos documents ; produit des réponses, pas des présentations',
           },
           {
-            Application: '[h2oGPT](/fr/power-local-llm/h2ogpt-review-2026)',
+            Application: '[h2oGPT](/fr/power-local-llm/h2ogpt-review)',
             Plateformes: 'macOS, Windows, Linux, web',
             'Prix / licence': 'Gratuit / Apache 2.0',
             'Différence clé': 'Interface de chat avec documents ; non conçue pour produire des diapositives',
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Avis sur AnythingLLM](/fr/power-local-llm/anythingllm-review) — un espace de chat avec documents pour bureau et Docker.',
           '[Avis sur PrivateGPT](/fr/power-local-llm/privategpt-review) — des questions privées sur vos propres documents.',
-          '[Avis sur h2oGPT](/fr/power-local-llm/h2ogpt-review-2026) — une interface de chat avec documents.',
+          '[Avis sur h2oGPT](/fr/power-local-llm/h2ogpt-review) — une interface de chat avec documents.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
           '[Test de GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau gratuite et open source pour les fichiers Word, Excel et PowerPoint ; les appels IA vont par défaut vers un fournisseur cloud.',
         ],
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '自分の文書への非公開の質問応答で、出力は回答でありスライドではありません',
           },
           {
-            'アプリ': '[h2oGPT](/ja/power-local-llm/h2ogpt-review-2026)',
+            'アプリ': '[h2oGPT](/ja/power-local-llm/h2ogpt-review)',
             '対応プラットフォーム': 'macOS、Windows、Linux、Web',
             '価格／ライセンス': '無料／Apache 2.0',
             '主な違い': '文書チャット用のインターフェースで、スライド出力を想定していません',
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLMレビュー](/ja/power-local-llm/anythingllm-review) — デスクトップとDockerで使える文書チャットのワークスペース。',
           '[PrivateGPTレビュー](/ja/power-local-llm/privategpt-review) — 自分の文書に対する非公開の質問応答。',
-          '[h2oGPTレビュー](/ja/power-local-llm/h2ogpt-review-2026) — 文書チャット用のインターフェース。',
+          '[h2oGPTレビュー](/ja/power-local-llm/h2ogpt-review) — 文書チャット用のインターフェース。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。',
           '[GenOfficeレビュー](/ja/power-local-llm/genoffice-review) — Word、Excel、PowerPointファイルを扱う無料のオープンソースのデスクトップオフィススイート。AI呼び出しは標準ではクラウドのプロバイダーに送られます。',
         ],
@@ -1645,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Perguntas privadas sobre seus documentos; gera respostas, não apresentações',
           },
           {
-            App: '[h2oGPT](/pt/power-local-llm/h2ogpt-review-2026)',
+            App: '[h2oGPT](/pt/power-local-llm/h2ogpt-review)',
             Plataformas: 'macOS, Windows, Linux, web',
             'Preço / licença': 'Grátis / Apache 2.0',
             'Diferença principal': 'Interface de chat com documentos; não foi feita para gerar slides',
@@ -1701,7 +1701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do AnythingLLM](/pt/power-local-llm/anythingllm-review) — um espaço de chat com documentos para desktop e Docker.',
           '[Análise do PrivateGPT](/pt/power-local-llm/privategpt-review) — perguntas privadas sobre seus próprios documentos.',
-          '[Análise do h2oGPT](/pt/power-local-llm/h2ogpt-review-2026) — uma interface de chat com documentos.',
+          '[Análise do h2oGPT](/pt/power-local-llm/h2ogpt-review) — uma interface de chat com documentos.',
           '[Diretório de software para LLMs locais](/pt/directory) — o catálogo completo de ferramentas de IA local.',
           '[Análise do GenOffice](/pt/power-local-llm/genoffice-review) — uma suíte de escritório para desktop gratuita e de código aberto para arquivos do Word, Excel e PowerPoint; as chamadas de IA vão por padrão a um provedor na nuvem.',
         ],
@@ -1920,7 +1920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأبرز': 'أسئلة خاصة عن مستنداتك؛ ينتج إجابات لا عروضًا تقديمية',
           },
           {
-            'التطبيق': '[h2oGPT](/ar/power-local-llm/h2ogpt-review-2026)',
+            'التطبيق': '[h2oGPT](/ar/power-local-llm/h2ogpt-review)',
             'المنصات': 'macOS وWindows وLinux وويب',
             'السعر / الرخصة': 'مجاني / Apache 2.0',
             'الفرق الأبرز': 'واجهة للدردشة مع المستندات؛ لم تُصمَّم لإنتاج الشرائح',
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة AnythingLLM](/ar/power-local-llm/anythingllm-review) — مساحة للدردشة مع المستندات لسطح المكتب وDocker.',
           '[مراجعة PrivateGPT](/ar/power-local-llm/privategpt-review) — أسئلة خاصة عن مستنداتك الخاصة.',
-          '[مراجعة h2oGPT](/ar/power-local-llm/h2ogpt-review-2026) — واجهة للدردشة مع المستندات.',
+          '[مراجعة h2oGPT](/ar/power-local-llm/h2ogpt-review) — واجهة للدردشة مع المستندات.',
           '[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية.',
           '[مراجعة GenOffice](/ar/power-local-llm/genoffice-review) — حزمة مكتبية مجانية ومفتوحة المصدر لسطح المكتب لملفات Word وExcel وPowerPoint؛ تذهب استدعاءات الذكاء الاصطناعي افتراضيًا إلى مزوّد سحابي.',
         ],
@@ -2177,7 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '价格 / 许可证': '免费 / Apache 2.0',
             '主要区别': '对自有文档进行私密问答；输出的是回答，而非演示文稿',
           },
-          { '应用': '[h2oGPT](/zh/power-local-llm/h2ogpt-review-2026)', '平台': 'macOS、Windows、Linux、网页', '价格 / 许可证': '免费 / Apache 2.0', '主要区别': '文档对话界面，并非围绕幻灯片输出设计' },
+          { '应用': '[h2oGPT](/zh/power-local-llm/h2ogpt-review)', '平台': 'macOS、Windows、Linux、网页', '价格 / 许可证': '免费 / Apache 2.0', '主要区别': '文档对话界面，并非围绕幻灯片输出设计' },
         ],
         note: 'PromptQuorum 目录中尚无其他幻灯片生成器，因此这里列出的是最接近的基于文档的工具；请在各应用自己的条目中确认当前的价格、许可证和平台。',
       },
@@ -2214,7 +2214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM 评测](/zh/power-local-llm/anythingllm-review) — 适用于桌面和 Docker 的文档对话工作区。',
           '[PrivateGPT 评测](/zh/power-local-llm/privategpt-review) — 对你自己的文档进行私密问答。',
-          '[h2oGPT 评测](/zh/power-local-llm/h2ogpt-review-2026) — 一款文档对话界面。',
+          '[h2oGPT 评测](/zh/power-local-llm/h2ogpt-review) — 一款文档对话界面。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具完整目录。',
           '[GenOffice评测](/zh/power-local-llm/genoffice-review) — 免费开源的桌面办公套件，可处理 Word、Excel 和 PowerPoint 文件；AI 调用默认发送到云端服务商。',
         ],
@@ -2430,7 +2430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '자신의 문서에 대한 비공개 질의응답이며 결과물은 답변이지 프레젠테이션이 아닙니다',
           },
           {
-            '앱': '[h2oGPT](/ko/power-local-llm/h2ogpt-review-2026)',
+            '앱': '[h2oGPT](/ko/power-local-llm/h2ogpt-review)',
             '플랫폼': 'macOS, Windows, Linux, 웹',
             '가격 / 라이선스': '무료 / Apache 2.0',
             '핵심 차이점': '문서 채팅 인터페이스이며 슬라이드 출력을 목적으로 하지 않습니다',
@@ -2480,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM 리뷰](/ko/power-local-llm/anythingllm-review) — 데스크톱과 Docker에서 쓰는 문서 채팅 워크스페이스.',
           '[PrivateGPT 리뷰](/ko/power-local-llm/privategpt-review) — 자신의 문서에 대한 비공개 질의응답.',
-          '[h2oGPT 리뷰](/ko/power-local-llm/h2ogpt-review-2026) — 문서 채팅 인터페이스.',
+          '[h2oGPT 리뷰](/ko/power-local-llm/h2ogpt-review) — 문서 채팅 인터페이스.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 전체 목록.',
           '[GenOffice 리뷰](/ko/power-local-llm/genoffice-review) — Word, Excel, PowerPoint 파일을 다루는 무료 오픈소스 데스크톱 오피스 제품군으로, AI 호출은 기본적으로 클라우드 제공자로 전송됩니다.',
         ],

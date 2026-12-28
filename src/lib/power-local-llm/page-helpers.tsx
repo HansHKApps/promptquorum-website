@@ -2,6 +2,8 @@
 // Both the EN and locale-prefixed app routes (/de/, /fr/, /ja/, /zh/) call into here so
 // the metadata + JSON-LD + page JSX logic lives in exactly one place.
 
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import { buildVideoObjects } from '@/lib/videos/registry'
 import { localeVideos, localeVideoObjects } from '@/lib/videos/locale-videos'
 import { DIRECTORY_VIDEOS, videoObjects } from '@/data/site-videos'
@@ -493,7 +495,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {buildVideoObjects(slug).map((v) => (
         <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
-      <PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} {...reviewProps} />
+      <TopLinksProvider items={getTopLinks('power-local-llm', slug, lang)}><PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} {...reviewProps} /></TopLinksProvider>
     </>
   )
 }

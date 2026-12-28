@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         content: '**nanobot can be compared with other self-hosted agent frameworks like AutoGPT, Open Interpreter, agent-zero, and CrewAI — its main differentiator is combining persistent memory, MCP tools, multi-agent delegation, and chat-app integrations in one framework rather than specializing in just one of those.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': 'One of the earliest autonomous-agent frameworks, focused on goal-driven task chains', 'Link': '[AutoGPT review](/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': 'One of the earliest autonomous-agent frameworks, focused on goal-driven task chains', 'Link': '[AutoGPT review](/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'Lets a model execute code locally to complete tasks, popular for its simplicity', 'Link': '[Open Interpreter review](/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': 'Self-hosted, Docker-based general-purpose agent framework with a persistent environment', 'Link': '[agent-zero review](/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': 'Multi-agent orchestration framework focused on role-based agent teams', 'Link': '[CrewAI review](/power-local-llm/crewai-review)' },
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[AutoGPT Review](/power-local-llm/autogpt-local-review-2026) — one of the earliest goal-driven autonomous agent frameworks, for comparison against nanobot\'s memory-and-tools approach.',
+          '[AutoGPT Review](/power-local-llm/autogpt-local-review) — one of the earliest goal-driven autonomous agent frameworks, for comparison against nanobot\'s memory-and-tools approach.',
           '[Open Interpreter Review](/power-local-llm/open-interpreter-review) — a free, open-source tool that lets a model execute code locally to complete tasks.',
           '[CrewAI Review](/power-local-llm/crewai-review) — a multi-agent orchestration framework focused on role-based agent teams.',
           '[Local LLM Software Directory 2026](/directory) — the full catalog of local AI tools this article belongs to.',
@@ -582,7 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wettbewerber und Alternativen',
         content: '**nanobot lässt sich mit anderen selbst gehosteten Agent-Frameworks wie AutoGPT, Open Interpreter, agent-zero und CrewAI vergleichen — sein wichtigstes Unterscheidungsmerkmal ist, dauerhaftes Gedächtnis, MCP-Tools, Multi-Agent-Delegation und Chat-App-Integrationen in einem Framework zu vereinen, statt sich auf nur eines davon zu spezialisieren.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': 'Eines der frühesten autonomen Agent-Frameworks, fokussiert auf zielgerichtete Aufgabenketten', 'Link': '[AutoGPT Review](/de/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': 'Eines der frühesten autonomen Agent-Frameworks, fokussiert auf zielgerichtete Aufgabenketten', 'Link': '[AutoGPT Review](/de/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'Lässt ein Modell lokal Code ausführen, um Aufgaben zu erledigen, beliebt wegen seiner Einfachheit', 'Link': '[Open Interpreter Review](/de/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': 'Selbst gehostetes, Docker-basiertes Allzweck-Agent-Framework mit dauerhafter Umgebung', 'Link': '[agent-zero Review](/de/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': 'Multi-Agent-Orchestrierungs-Framework mit Fokus auf rollenbasierte Agenten-Teams', 'Link': '[CrewAI Review](/de/power-local-llm/crewai-review)' },
@@ -631,7 +631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[AutoGPT Review](/de/power-local-llm/autogpt-local-review-2026) — eines der frühesten zielgerichteten autonomen Agent-Frameworks, zum Vergleich mit nanobots Gedächtnis-und-Tools-Ansatz.',
+          '[AutoGPT Review](/de/power-local-llm/autogpt-local-review) — eines der frühesten zielgerichteten autonomen Agent-Frameworks, zum Vergleich mit nanobots Gedächtnis-und-Tools-Ansatz.',
           '[Open Interpreter Review](/de/power-local-llm/open-interpreter-review) — ein kostenloses, quelloffenes Tool, das ein Modell lokal Code ausführen lässt, um Aufgaben zu erledigen.',
           '[CrewAI Review](/de/power-local-llm/crewai-review) — ein Multi-Agent-Orchestrierungs-Framework mit Fokus auf rollenbasierte Agenten-Teams.',
           '[Local LLM Software Directory 2026](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört.',
@@ -900,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         content: '**nanobot peut être comparé à d\'autres frameworks d\'agent auto-hébergés comme AutoGPT, Open Interpreter, agent-zero et CrewAI — son principal élément différenciateur est de combiner mémoire persistante, outils MCP, délégation multi-agents et intégrations de chat en un seul framework plutôt que de se spécialiser dans un seul de ces aspects.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': 'L\'un des premiers frameworks d\'agent autonome, axé sur des chaînes de tâches orientées objectifs', 'Link': '[Avis AutoGPT](/fr/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': 'L\'un des premiers frameworks d\'agent autonome, axé sur des chaînes de tâches orientées objectifs', 'Link': '[Avis AutoGPT](/fr/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'Permet à un modèle d\'exécuter du code localement pour accomplir des tâches, apprécié pour sa simplicité', 'Link': '[Avis Open Interpreter](/fr/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': 'Framework d\'agent généraliste auto-hébergé, basé sur Docker, avec environnement persistant', 'Link': '[Avis agent-zero](/fr/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': 'Framework d\'orchestration multi-agents axé sur des équipes d\'agents par rôle', 'Link': '[Avis CrewAI](/fr/power-local-llm/crewai-review)' },
@@ -949,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Avis AutoGPT](/fr/power-local-llm/autogpt-local-review-2026) — l\'un des premiers frameworks d\'agent autonome orienté objectifs, pour comparaison avec l\'approche mémoire-et-outils de nanobot.',
+          '[Avis AutoGPT](/fr/power-local-llm/autogpt-local-review) — l\'un des premiers frameworks d\'agent autonome orienté objectifs, pour comparaison avec l\'approche mémoire-et-outils de nanobot.',
           '[Avis Open Interpreter](/fr/power-local-llm/open-interpreter-review) — un outil gratuit et open source qui permet à un modèle d\'exécuter du code localement pour accomplir des tâches.',
           '[Avis CrewAI](/fr/power-local-llm/crewai-review) — un framework d\'orchestration multi-agents axé sur des équipes d\'agents par rôle.',
           '[Répertoire de logiciels LLM locaux 2026](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article.',
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         content: '**nanobot puede compararse con otros frameworks de agentes autoalojados como AutoGPT, Open Interpreter, agent-zero y CrewAI — su principal diferenciador es combinar memoria persistente, herramientas MCP, delegación multiagente e integraciones de chat en un solo framework en lugar de especializarse en solo uno de esos aspectos.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': 'Uno de los primeros frameworks de agente autónomo, centrado en cadenas de tareas orientadas a objetivos', 'Link': '[Reseña de AutoGPT](/es/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': 'Uno de los primeros frameworks de agente autónomo, centrado en cadenas de tareas orientadas a objetivos', 'Link': '[Reseña de AutoGPT](/es/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'Permite que un modelo ejecute código localmente para completar tareas, popular por su sencillez', 'Link': '[Reseña de Open Interpreter](/es/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': 'Framework de agente de propósito general autoalojado y basado en Docker, con entorno persistente', 'Link': '[Reseña de agent-zero](/es/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': 'Framework de orquestación multiagente centrado en equipos de agentes por roles', 'Link': '[Reseña de CrewAI](/es/power-local-llm/crewai-review)' },
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de AutoGPT](/es/power-local-llm/autogpt-local-review-2026) — uno de los primeros frameworks de agente autónomo orientado a objetivos, para comparar con el enfoque de memoria y herramientas de nanobot.',
+          '[Reseña de AutoGPT](/es/power-local-llm/autogpt-local-review) — uno de los primeros frameworks de agente autónomo orientado a objetivos, para comparar con el enfoque de memoria y herramientas de nanobot.',
           '[Reseña de Open Interpreter](/es/power-local-llm/open-interpreter-review) — una herramienta gratuita y de código abierto que permite a un modelo ejecutar código localmente para completar tareas.',
           '[Reseña de CrewAI](/es/power-local-llm/crewai-review) — un framework de orquestación multiagente centrado en equipos de agentes por roles.',
           '[Directorio de software LLM local 2026](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo.',
@@ -1536,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         content: '**O nanobot pode ser comparado a outros frameworks de agentes auto-hospedados como AutoGPT, Open Interpreter, agent-zero e CrewAI — seu principal diferencial é combinar memória persistente, ferramentas MCP, delegação multiagente e integrações de chat em um único framework, em vez de se especializar em apenas um desses aspectos.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': 'Um dos primeiros frameworks de agente autônomo, focado em cadeias de tarefas orientadas a objetivos', 'Link': '[Análise do AutoGPT](/pt/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': 'Um dos primeiros frameworks de agente autônomo, focado em cadeias de tarefas orientadas a objetivos', 'Link': '[Análise do AutoGPT](/pt/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'Permite que um modelo execute código localmente para completar tarefas, popular pela simplicidade', 'Link': '[Análise do Open Interpreter](/pt/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': 'Framework de agente de propósito geral auto-hospedado e baseado em Docker, com ambiente persistente', 'Link': '[Análise do agent-zero](/pt/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': 'Framework de orquestração multiagente focado em equipes de agentes por função', 'Link': '[Análise do CrewAI](/pt/power-local-llm/crewai-review)' },
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Análise do AutoGPT](/pt/power-local-llm/autogpt-local-review-2026) — um dos primeiros frameworks de agente autônomo orientado a objetivos, para comparação com a abordagem de memória e ferramentas do nanobot.',
+          '[Análise do AutoGPT](/pt/power-local-llm/autogpt-local-review) — um dos primeiros frameworks de agente autônomo orientado a objetivos, para comparação com a abordagem de memória e ferramentas do nanobot.',
           '[Análise do Open Interpreter](/pt/power-local-llm/open-interpreter-review) — uma ferramenta gratuita e de código aberto que permite a um modelo executar código localmente para completar tarefas.',
           '[Análise do CrewAI](/pt/power-local-llm/crewai-review) — um framework de orquestração multiagente focado em equipes de agentes por função.',
           '[Diretório de Software LLM Local 2026](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence.',
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合・代替ツール',
         content: '**nanobotは、AutoGPT、Open Interpreter、agent-zero、CrewAIなど他のセルフホスト型エージェントフレームワークと比較できる。主な差別化要因は、いずれか一つに特化するのではなく、永続メモリ・MCPツール・マルチエージェント委任・チャットアプリ連携を一つのフレームワークに統合している点である。**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': '目標駆動型のタスクチェーンに焦点を当てた、最初期の自律エージェントフレームワークの一つ', 'Link': '[AutoGPTレビュー](/ja/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': '目標駆動型のタスクチェーンに焦点を当てた、最初期の自律エージェントフレームワークの一つ', 'Link': '[AutoGPTレビュー](/ja/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'モデルにローカルでコードを実行させてタスクを完了させる、シンプルさで人気のツール', 'Link': '[Open Interpreterレビュー](/ja/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': '永続環境を備えた、Dockerベースのセルフホスト型汎用エージェントフレームワーク', 'Link': '[agent-zeroレビュー](/ja/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': '役割ベースのエージェントチームに焦点を当てたマルチエージェントオーケストレーションフレームワーク', 'Link': '[CrewAIレビュー](/ja/power-local-llm/crewai-review)' },
@@ -1903,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[AutoGPTレビュー](/ja/power-local-llm/autogpt-local-review-2026) — nanobotのメモリ＆ツール型アプローチと比較するための、最初期の目標駆動型自律エージェントフレームワーク。',
+          '[AutoGPTレビュー](/ja/power-local-llm/autogpt-local-review) — nanobotのメモリ＆ツール型アプローチと比較するための、最初期の目標駆動型自律エージェントフレームワーク。',
           '[Open Interpreterレビュー](/ja/power-local-llm/open-interpreter-review) — モデルにローカルでコードを実行させてタスクを完了させる、無料・オープンソースツール。',
           '[CrewAIレビュー](/ja/power-local-llm/crewai-review) — 役割ベースのエージェントチームに焦点を当てたマルチエージェントオーケストレーションフレームワーク。',
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — 本記事が属するローカルAIツールの全カタログ。',
@@ -2172,7 +2172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         content: '**nanobot可与AutoGPT、Open Interpreter、agent-zero和CrewAI等其他自托管智能体框架相比较 — 它的主要差异化在于将持久记忆、MCP工具、多智能体委派和聊天应用集成整合在一个框架内，而不是只专精其中一项。**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': '最早的自主智能体框架之一，专注于目标驱动的任务链', 'Link': '[AutoGPT评测](/zh/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': '最早的自主智能体框架之一，专注于目标驱动的任务链', 'Link': '[AutoGPT评测](/zh/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': '让模型在本地执行代码以完成任务，因简单易用而流行', 'Link': '[Open Interpreter评测](/zh/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': '基于Docker的自托管通用智能体框架，具备持久化环境', 'Link': '[agent-zero评测](/zh/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': '专注于基于角色的智能体团队的多智能体编排框架', 'Link': '[CrewAI评测](/zh/power-local-llm/crewai-review)' },
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[AutoGPT评测](/zh/power-local-llm/autogpt-local-review-2026) — 最早的目标驱动型自主智能体框架之一，可与nanobot的记忆加工具方案作比较。',
+          '[AutoGPT评测](/zh/power-local-llm/autogpt-local-review) — 最早的目标驱动型自主智能体框架之一，可与nanobot的记忆加工具方案作比较。',
           '[Open Interpreter评测](/zh/power-local-llm/open-interpreter-review) — 一款免费开源工具，让模型在本地执行代码以完成任务。',
           '[CrewAI评测](/zh/power-local-llm/crewai-review) — 专注于基于角色的智能体团队的多智能体编排框架。',
           '[本地LLM软件目录2026](/zh/directory) — 本文所属的本地AI工具完整目录。',
@@ -2490,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         content: '**يمكن مقارنة nanobot بأطر عمل وكيل أخرى مستضافة ذاتيًا مثل AutoGPT وOpen Interpreter وagent-zero وCrewAI — يتمثل عامل تمايزه الرئيسي في الجمع بين الذاكرة الدائمة وأدوات MCP والتفويض متعدد الوكلاء وتكاملات الدردشة في إطار عمل واحد بدلًا من التخصص في واحد منها فقط.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': 'أحد أوائل أطر عمل الوكلاء المستقلين، يركز على سلاسل مهام موجهة بالأهداف', 'Link': '[مراجعة AutoGPT](/ar/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': 'أحد أوائل أطر عمل الوكلاء المستقلين، يركز على سلاسل مهام موجهة بالأهداف', 'Link': '[مراجعة AutoGPT](/ar/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': 'يتيح لنموذج تنفيذ الكود محليًا لإنجاز المهام، وهو شائع لبساطته', 'Link': '[مراجعة Open Interpreter](/ar/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': 'إطار عمل وكيل عام الغرض مستضاف ذاتيًا ومبني على Docker مع بيئة دائمة', 'Link': '[مراجعة agent-zero](/ar/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': 'إطار عمل لتنسيق الوكلاء المتعددين يركز على فرق وكلاء قائمة على الأدوار', 'Link': '[مراجعة CrewAI](/ar/power-local-llm/crewai-review)' },
@@ -2539,7 +2539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة AutoGPT](/ar/power-local-llm/autogpt-local-review-2026) — أحد أوائل أطر عمل الوكلاء المستقلين الموجهة بالأهداف، للمقارنة مع نهج الذاكرة والأدوات في nanobot.',
+          '[مراجعة AutoGPT](/ar/power-local-llm/autogpt-local-review) — أحد أوائل أطر عمل الوكلاء المستقلين الموجهة بالأهداف، للمقارنة مع نهج الذاكرة والأدوات في nanobot.',
           '[مراجعة Open Interpreter](/ar/power-local-llm/open-interpreter-review) — أداة مجانية ومفتوحة المصدر تتيح لنموذج تنفيذ الكود محليًا لإنجاز المهام.',
           '[مراجعة CrewAI](/ar/power-local-llm/crewai-review) — إطار عمل لتنسيق الوكلاء المتعددين يركز على فرق وكلاء قائمة على الأدوار.',
           '[دليل برمجيات النماذج اللغوية المحلية 2026](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال.',
@@ -2808,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 제품 및 대안',
         content: '**nanobot은 AutoGPT, Open Interpreter, agent-zero, CrewAI 같은 다른 셀프호스팅 에이전트 프레임워크와 비교할 수 있습니다 — 주요 차별점은 이들 중 하나에만 특화하는 대신 영구 메모리, MCP 도구, 멀티 에이전트 위임, 채팅 앱 연동을 하나의 프레임워크에 결합한다는 점입니다.**',
         rows: [
-          { 'Tool': 'AutoGPT', 'Best known for': '목표 지향적 작업 체인에 초점을 맞춘 최초기 자율 에이전트 프레임워크 중 하나', 'Link': '[AutoGPT 리뷰](/ko/power-local-llm/autogpt-local-review-2026)' },
+          { 'Tool': 'AutoGPT', 'Best known for': '목표 지향적 작업 체인에 초점을 맞춘 최초기 자율 에이전트 프레임워크 중 하나', 'Link': '[AutoGPT 리뷰](/ko/power-local-llm/autogpt-local-review)' },
           { 'Tool': 'Open Interpreter', 'Best known for': '모델이 로컬에서 코드를 실행해 작업을 완료하게 하며, 단순함으로 인기', 'Link': '[Open Interpreter 리뷰](/ko/power-local-llm/open-interpreter-review)' },
           { 'Tool': 'agent-zero', 'Best known for': '영구 환경을 갖춘 Docker 기반 셀프호스팅 범용 에이전트 프레임워크', 'Link': '[agent-zero 리뷰](/ko/power-local-llm/agent-zero-review)' },
           { 'Tool': 'CrewAI', 'Best known for': '역할 기반 에이전트 팀에 초점을 맞춘 멀티 에이전트 오케스트레이션 프레임워크', 'Link': '[CrewAI 리뷰](/ko/power-local-llm/crewai-review)' },
@@ -2857,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[AutoGPT 리뷰](/ko/power-local-llm/autogpt-local-review-2026) — nanobot의 메모리·도구 접근 방식과 비교할 수 있는 최초기 목표 지향적 자율 에이전트 프레임워크.',
+          '[AutoGPT 리뷰](/ko/power-local-llm/autogpt-local-review) — nanobot의 메모리·도구 접근 방식과 비교할 수 있는 최초기 목표 지향적 자율 에이전트 프레임워크.',
           '[Open Interpreter 리뷰](/ko/power-local-llm/open-interpreter-review) — 모델이 로컬에서 코드를 실행해 작업을 완료하게 해주는 무료 오픈소스 도구.',
           '[CrewAI 리뷰](/ko/power-local-llm/crewai-review) — 역할 기반 에이전트 팀에 초점을 맞춘 멀티 에이전트 오케스트레이션 프레임워크.',
           '[로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그.',

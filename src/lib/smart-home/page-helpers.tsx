@@ -12,6 +12,8 @@
 // see published.ts. The Coming-Soon renderer below stays as a safety net for any new
 // slug added to the registry before its content lands.
 
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import { ogLocale } from '@/lib/i18n/constants'
 import { stripInlineMarkdown } from '@/components/hub-template/emphasis'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
@@ -364,7 +366,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {itemListSchemas.map((schema, i) => (
         <script key={`itemlist-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       ))}
-      <SmartHomePostClient slug={slug} lang={lang} {...narrowArticleData(articleData, lang)} />
+      <TopLinksProvider items={getTopLinks('smart-home', slug, lang)}><SmartHomePostClient slug={slug} lang={lang} {...narrowArticleData(articleData, lang)} /></TopLinksProvider>
     </>
   )
 }

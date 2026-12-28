@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Orcah Studio Review](/power-local-llm/orcah-studio-review) — video search for Mac and Docker.",
           "[Upscayl Review](/power-local-llm/upscayl-review) — a desktop image upscaler.",
           "[Local Image, Video and Vision Tools Compared](/power-local-llm/local-llm-images-video-compared) — the category comparison.",
-          "[Local AI App Directory](/power-local-llm/local-llm-software-directory) — more local AI tools."
+          "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
     },
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Orcah-Studio-Rezension](/de/power-local-llm/orcah-studio-review) — Videosuche für Mac und Docker.",
           "[Upscayl-Rezension](/de/power-local-llm/upscayl-review) — ein Desktop-Bild-Upscaler.",
           "[Lokale Bild-, Video- und Vision-Tools im Vergleich](/de/power-local-llm/local-llm-images-video-compared) — der Kategorievergleich.",
-          "[Verzeichnis lokaler KI-Apps](/de/power-local-llm/local-llm-software-directory) — weitere Tools für lokale KI."
+          "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Tools für lokale KI."
         ]
       }
     }
@@ -1626,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Reseña de Orcah Studio](/es/power-local-llm/orcah-studio-review) — búsqueda de vídeo para Mac y Docker.",
           "[Reseña de Upscayl](/es/power-local-llm/upscayl-review) — un escalador de imágenes de escritorio.",
           "[Herramientas locales de imagen, vídeo y visión comparadas](/es/power-local-llm/local-llm-images-video-compared) — la comparativa de la categoría.",
-          "[Directorio de apps de IA local](/es/power-local-llm/local-llm-software-directory) — más herramientas de IA local."
+          "[Directorio de apps de IA local](/es/directory) — más herramientas de IA local."
         ]
       }
     }
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test d’Orcah Studio](/fr/power-local-llm/orcah-studio-review) — recherche vidéo pour Mac et Docker.",
           "[Test d’Upscayl](/fr/power-local-llm/upscayl-review) — un agrandisseur d’images de bureau.",
           "[Outils locaux d’image, vidéo et vision comparés](/fr/power-local-llm/local-llm-images-video-compared) — la comparaison de la catégorie.",
-          "[Répertoire des apps d’IA locale](/fr/power-local-llm/local-llm-software-directory) — d’autres outils d’IA locale."
+          "[Répertoire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
     }
@@ -2660,7 +2660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Orcah Studioレビュー](/ja/power-local-llm/orcah-studio-review) — MacとDocker向けの動画検索。",
           "[Upscaylレビュー](/ja/power-local-llm/upscayl-review) — デスクトップ向け画像拡大ツール。",
           "[ローカルAIの画像・動画・ビジョンツール比較](/ja/power-local-llm/local-llm-images-video-compared) — カテゴリ比較。",
-          "[ローカルAIアプリディレクトリ](/ja/power-local-llm/local-llm-software-directory) — ほかのローカルAIツール。"
+          "[ローカルAIアプリディレクトリ](/ja/directory) — ほかのローカルAIツール。"
         ]
       }
     }
@@ -3177,7 +3177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Orcah Studio](/pt/power-local-llm/orcah-studio-review) — busca de vídeo para Mac e Docker.",
           "[Análise do Upscayl](/pt/power-local-llm/upscayl-review) — um ampliador de imagens para desktop.",
           "[Ferramentas locais de imagem, vídeo e visão comparadas](/pt/power-local-llm/local-llm-images-video-compared) — a comparação da categoria.",
-          "[Diretório de apps de IA local](/pt/power-local-llm/local-llm-software-directory) — mais ferramentas de IA local."
+          "[Diretório de apps de IA local](/pt/directory) — mais ferramentas de IA local."
         ]
       }
     }
@@ -3694,7 +3694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مراجعة Orcah Studio](/ar/power-local-llm/orcah-studio-review) — بحث في الفيديو لأجهزة Mac وDocker.",
           "[مراجعة Upscayl](/ar/power-local-llm/upscayl-review) — أداة تكبير صور للحاسوب المكتبي.",
           "[مقارنة أدوات الصور والفيديو والرؤية المحلية](/ar/power-local-llm/local-llm-images-video-compared) — مقارنة الفئة.",
-          "[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/power-local-llm/local-llm-software-directory) — مزيد من أدوات الذكاء الاصطناعي المحلي."
+          "[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory) — مزيد من أدوات الذكاء الاصطناعي المحلي."
         ]
       }
     }
@@ -4211,7 +4211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Orcah Studio 评测](/zh/power-local-llm/orcah-studio-review) — 适用于 Mac 和 Docker 的视频搜索。",
           "[Upscayl 评测](/zh/power-local-llm/upscayl-review) — 桌面图像放大工具。",
           "[本地图像、视频与视觉工具对比](/zh/power-local-llm/local-llm-images-video-compared) — 该类别的对比。",
-          "[本地 AI 应用目录](/zh/power-local-llm/local-llm-software-directory) — 更多本地 AI 工具。"
+          "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
         ]
       }
     }
@@ -4728,7 +4728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Orcah Studio 리뷰](/ko/power-local-llm/orcah-studio-review) — Mac과 Docker용 영상 검색.",
           "[Upscayl 리뷰](/ko/power-local-llm/upscayl-review) — 데스크톱 이미지 확대 도구.",
           "[로컬 이미지·영상·비전 도구 비교](/ko/power-local-llm/local-llm-images-video-compared) — 카테고리 비교.",
-          "[로컬 AI 앱 디렉터리](/ko/power-local-llm/local-llm-software-directory) — 더 많은 로컬 AI 도구."
+          "[로컬 AI 앱 디렉터리](/ko/directory) — 더 많은 로컬 AI 도구."
         ]
       }
     }

@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Best Mini PC for Local LLM](/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4 compared with AMD mini PCs',
           '[Best eGPU for Ollama on a MacBook](/prompt-bites/best-egpu-ollama-macbook) — why eGPUs do not help Apple Silicon LLM inference',
-          '[Apple Silicon vs. NVIDIA GPU for Local LLMs](/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — when a discrete GPU beats a Mac mini',
+          '[Apple Silicon vs. NVIDIA GPU for Local LLMs](/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — when a discrete GPU beats a Mac mini',
         ],
       },
     },
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Bester Mini-PC für lokale LLMs](/de/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4 im Vergleich zu AMD-Mini-PCs',
           '[Beste eGPU für Ollama auf einem MacBook](/de/prompt-bites/best-egpu-ollama-macbook) — warum eGPUs Apple Silicon nicht helfen',
-          '[Apple Silicon vs. NVIDIA-GPU für lokale LLMs](/de/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — wann eine diskrete GPU den Mac Mini schlägt',
+          '[Apple Silicon vs. NVIDIA-GPU für lokale LLMs](/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — wann eine diskrete GPU den Mac Mini schlägt',
         ],
       },
     },
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Meilleur mini-PC pour LLM local](/fr/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4 comparé aux mini-PC AMD',
           '[Meilleur eGPU pour Ollama sur MacBook](/fr/prompt-bites/best-egpu-ollama-macbook) — pourquoi les eGPU n\'aident pas Apple Silicon',
-          '[Apple Silicon vs GPU NVIDIA pour LLM locaux](/fr/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — quand un GPU discret bat le Mac mini',
+          '[Apple Silicon vs GPU NVIDIA pour LLM locaux](/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — quand un GPU discret bat le Mac mini',
         ],
       },
     },
@@ -953,7 +953,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[ローカルLLM向けベストミニPC](/ja/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4とAMDミニPCの比較',
           '[MacBook用Ollamaに最適なeGPU](/ja/prompt-bites/best-egpu-ollama-macbook) — eGPUがApple Siliconに効かない理由',
-          '[Apple Silicon対NVIDIA GPU（ローカルLLM）](/ja/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — ディスクリートGPUがMac Miniに勝る場合',
+          '[Apple Silicon対NVIDIA GPU（ローカルLLM）](/ja/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — ディスクリートGPUがMac Miniに勝る場合',
         ],
       },
     },
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[本地LLM最佳迷你PC](/zh/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4与AMD迷你PC对比',
           '[MacBook Ollama最佳eGPU](/zh/prompt-bites/best-egpu-ollama-macbook) — 为什么eGPU对Apple Silicon无效',
-          '[Apple Silicon对比NVIDIA GPU（本地LLM）](/zh/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — 何时独立GPU胜过Mac Mini',
+          '[Apple Silicon对比NVIDIA GPU（本地LLM）](/zh/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — 何时独立GPU胜过Mac Mini',
         ],
       },
     },
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Melhor mini PC para LLM local](/pt/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4 comparado com mini PCs AMD',
           '[Melhor eGPU para Ollama em um MacBook](/pt/prompt-bites/best-egpu-ollama-macbook) — por que as eGPUs não ajudam a inferência LLM no Apple Silicon',
-          '[Apple Silicon vs. GPU NVIDIA para LLMs locais](/pt/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — quando uma GPU discreta supera o Mac mini',
+          '[Apple Silicon vs. GPU NVIDIA para LLMs locais](/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — quando uma GPU discreta supera o Mac mini',
         ],
       },
     },
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Mejor mini PC para LLM local](/es/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4 comparado con mini PCs AMD',
           '[Mejor eGPU para Ollama en un MacBook](/es/prompt-bites/best-egpu-ollama-macbook) — por qué las eGPU no ayudan a la inferencia LLM en Apple Silicon',
-          '[Apple Silicon vs. GPU NVIDIA para LLMs locales](/es/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — cuándo una GPU discreta supera al Mac mini',
+          '[Apple Silicon vs. GPU NVIDIA para LLMs locales](/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — cuándo una GPU discreta supera al Mac mini',
         ],
       },
     },
@@ -1905,7 +1905,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[أفضل mini PC للنماذج اللغوية المحلية](/ar/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4 مقارنة بـ mini PCs من AMD',
           '[أفضل eGPU لـ Ollama على MacBook](/ar/prompt-bites/best-egpu-ollama-macbook) — لماذا لا تساعد eGPU في استدلال النماذج اللغوية على Apple Silicon',
-          '[⁨Apple Silicon⁩ مقابل ⁨NVIDIA GPU⁩ للنماذج المحلية](/ar/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — متى تتفوق بطاقة منفصلة على Mac mini',
+          '[⁨Apple Silicon⁩ مقابل ⁨NVIDIA GPU⁩ للنماذج المحلية](/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — متى تتفوق بطاقة منفصلة على Mac mini',
         ],
       },
     },
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[로컬 LLM을 위한 최고의 미니 PC](/ko/prompt-bites/best-mini-pc-for-local-llm) — Mac Mini M4와 AMD 미니 PC 비교',
           '[MacBook용 Ollama를 위한 최고의 eGPU](/ko/prompt-bites/best-egpu-ollama-macbook) — Apple Silicon에서 LLM 추론에 eGPU가 도움이 되지 않는 이유',
-          '[로컬 LLM용 Apple Silicon 대 NVIDIA GPU](/ko/local-llms/apple-silicon-vs-nvidia-gpu-local-llm) — 독립 GPU가 Mac mini보다 나은 경우',
+          '[로컬 LLM용 Apple Silicon 대 NVIDIA GPU](/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — 독립 GPU가 Mac mini보다 나은 경우',
         ],
       },
     },

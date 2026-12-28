@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Desktop chat app for local and cloud models',
           },
           {
-            'App': '[LibreChat](/power-local-llm/librechat-review-2026)',
+            'App': '[LibreChat](/power-local-llm/librechat-review)',
             'Platforms': 'Web (self-hosted)',
             'Price / license': 'Free / MIT',
             'Key difference': 'Self-hosted multi-model chat with team features',
@@ -292,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Enchanted Review](/power-local-llm/enchanted-review) — a minimal macOS and iOS client for Ollama.',
           '[Msty Review](/power-local-llm/msty-review) — a cross-platform chat app for local and cloud models.',
-          '[LibreChat Review](/power-local-llm/librechat-review-2026) — a self-hosted multi-model chat interface.',
+          '[LibreChat Review](/power-local-llm/librechat-review) — a self-hosted multi-model chat interface.',
           '[Reins Review](/power-local-llm/reins-review) — an iPhone, iPad and Mac app with server and on-device modes.',
           '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the broader iPhone roundup.',
           '[Local LLM Software Directory](/directory) — the full catalog, including OpenClient\'s entry.',
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wesentlicher Unterschied': 'Desktop-Chat-App für lokale und Cloud-Modelle',
           },
           {
-            'App': '[LibreChat](/de/power-local-llm/librechat-review-2026)',
+            'App': '[LibreChat](/de/power-local-llm/librechat-review)',
             'Plattformen': 'Web (selbst gehostet)',
             'Preis / Lizenz': 'Kostenlos / MIT',
             'Wesentlicher Unterschied': 'Selbst gehosteter Multi-Modell-Chat mit Teamfunktionen',
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Enchanted-Rezension](/de/power-local-llm/enchanted-review) — ein minimaler macOS- und iOS-Client für Ollama.',
           '[Msty-Rezension](/de/power-local-llm/msty-review) — eine plattformübergreifende Chat-App für lokale und Cloud-Modelle.',
-          '[LibreChat-Rezension](/de/power-local-llm/librechat-review-2026) — eine selbst gehostete Multi-Modell-Chat-Oberfläche.',
+          '[LibreChat-Rezension](/de/power-local-llm/librechat-review) — eine selbst gehostete Multi-Modell-Chat-Oberfläche.',
           '[Reins-Rezension](/de/power-local-llm/reins-review) — App für iPhone, iPad und Mac mit Server- und Gerätemodus.',
           '[Die besten lokalen LLM-Apps für das iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — der breitere iPhone-Überblick.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog samt Eintrag zu OpenClient.',
@@ -856,7 +856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'App de chat de escritorio para modelos locales y en la nube',
           },
           {
-            'App': '[LibreChat](/es/power-local-llm/librechat-review-2026)',
+            'App': '[LibreChat](/es/power-local-llm/librechat-review)',
             'Plataformas': 'Web (autoalojado)',
             'Precio / licencia': 'Gratis / MIT',
             'Diferencia clave': 'Chat multimodelo autoalojado con funciones de equipo',
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análisis de Enchanted](/es/power-local-llm/enchanted-review) — un cliente mínimo de macOS e iOS para Ollama.',
           '[Análisis de Msty](/es/power-local-llm/msty-review) — una app de chat multiplataforma para modelos locales y en la nube.',
-          '[Análisis de LibreChat](/es/power-local-llm/librechat-review-2026) — una interfaz de chat multimodelo autoalojada.',
+          '[Análisis de LibreChat](/es/power-local-llm/librechat-review) — una interfaz de chat multimodelo autoalojada.',
           '[Análisis de Reins](/es/power-local-llm/reins-review) — app para iPhone, iPad y Mac con modo servidor y modo local.',
           '[Las mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el repaso más amplio para iPhone.',
           '[Directorio de software de LLM locales](/es/directory) — el catálogo completo, con la ficha de OpenClient.',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Appli de chat de bureau pour modèles locaux et cloud',
           },
           {
-            'Application': '[LibreChat](/fr/power-local-llm/librechat-review-2026)',
+            'Application': '[LibreChat](/fr/power-local-llm/librechat-review)',
             'Plateformes': 'Web (auto-hébergé)',
             'Prix / licence': 'Gratuit / MIT',
             'Différence clé': 'Chat multi-modèles auto-hébergé avec fonctions d\'équipe',
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Avis Enchanted](/fr/power-local-llm/enchanted-review) — un client macOS et iOS minimal pour Ollama.',
           '[Avis Msty](/fr/power-local-llm/msty-review) — une appli de chat multiplateforme pour modèles locaux et cloud.',
-          '[Avis LibreChat](/fr/power-local-llm/librechat-review-2026) — une interface de chat multi-modèles auto-hébergée.',
+          '[Avis LibreChat](/fr/power-local-llm/librechat-review) — une interface de chat multi-modèles auto-hébergée.',
           '[Avis Reins](/fr/power-local-llm/reins-review) — app iPhone, iPad et Mac avec modes serveur et local.',
           '[Les meilleures applis de LLM locaux pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le panorama plus large pour iPhone.',
           '[Annuaire des logiciels de LLM locaux](/fr/directory) — le catalogue complet, avec la fiche d\'OpenClient.',
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': 'ローカルとクラウドのモデル向けデスクトップチャット',
           },
           {
-            'アプリ': '[LibreChat](/ja/power-local-llm/librechat-review-2026)',
+            'アプリ': '[LibreChat](/ja/power-local-llm/librechat-review)',
             'プラットフォーム': 'Web(セルフホスト)',
             '価格 / ライセンス': '無料 / MIT',
             '主な違い': 'チーム機能付きのセルフホスト型マルチモデルチャット',
@@ -1511,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Enchantedレビュー](/ja/power-local-llm/enchanted-review) — Ollama向けの最小限のmacOS・iOSクライアント。',
           '[Mstyレビュー](/ja/power-local-llm/msty-review) — ローカルとクラウドのモデル向けのクロスプラットフォームのチャットアプリ。',
-          '[LibreChatレビュー](/ja/power-local-llm/librechat-review-2026) — セルフホスト型のマルチモデルチャット画面。',
+          '[LibreChatレビュー](/ja/power-local-llm/librechat-review) — セルフホスト型のマルチモデルチャット画面。',
           '[Reinsレビュー](/ja/power-local-llm/reins-review) — サーバーと端末の両モードを持つiPhone・iPad・Mac向けアプリ。',
           '[2026年版 iPhone向けローカルLLMアプリ ベスト](/ja/power-local-llm/best-local-llm-apps-iphone) — iPhone向けのより広い比較。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — OpenClientの掲載を含む全カタログ。',
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'App de chat para desktop com modelos locais e na nuvem',
           },
           {
-            'App': '[LibreChat](/pt/power-local-llm/librechat-review-2026)',
+            'App': '[LibreChat](/pt/power-local-llm/librechat-review)',
             'Plataformas': 'Web (auto-hospedado)',
             'Preço / licença': 'Grátis / MIT',
             'Diferença principal': 'Chat multimodelo auto-hospedado com recursos de equipe',
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um cliente mínimo de macOS e iOS para Ollama.',
           '[Análise do Msty](/pt/power-local-llm/msty-review) — um app de chat multiplataforma para modelos locais e na nuvem.',
-          '[Análise do LibreChat](/pt/power-local-llm/librechat-review-2026) — uma interface de chat multimodelo auto-hospedada.',
+          '[Análise do LibreChat](/pt/power-local-llm/librechat-review) — uma interface de chat multimodelo auto-hospedada.',
           '[Análise do Reins](/pt/power-local-llm/reins-review) — app para iPhone, iPad e Mac com modo servidor e modo local.',
           '[Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama mais amplo para iPhone.',
           '[Diretório de software de LLM local](/pt/directory) — o catálogo completo, com a página do OpenClient.',
@@ -2032,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الرئيسي': 'تطبيق دردشة لسطح المكتب للنماذج المحلية والسحابية',
           },
           {
-            'التطبيق': '[LibreChat](/ar/power-local-llm/librechat-review-2026)',
+            'التطبيق': '[LibreChat](/ar/power-local-llm/librechat-review)',
             'المنصات': 'ويب (استضافة ذاتية)',
             'السعر / الترخيص': 'مجاني / MIT',
             'الفرق الرئيسي': 'دردشة متعددة النماذج بالاستضافة الذاتية مع ميزات للفرق',
@@ -2094,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — عميل بسيط لنظامي macOS وiOS لـ Ollama.',
           '[مراجعة Msty](/ar/power-local-llm/msty-review) — تطبيق دردشة متعدد المنصات للنماذج المحلية والسحابية.',
-          '[مراجعة LibreChat](/ar/power-local-llm/librechat-review-2026) — واجهة دردشة متعددة النماذج بالاستضافة الذاتية.',
+          '[مراجعة LibreChat](/ar/power-local-llm/librechat-review) — واجهة دردشة متعددة النماذج بالاستضافة الذاتية.',
           '[مراجعة Reins](/ar/power-local-llm/reins-review) — تطبيق لـ iPhone وiPad وMac بوضعي الخادم والجهاز.',
           '[أفضل تطبيقات النماذج اللغوية المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — نظرة أوسع على تطبيقات iPhone.',
           '[دليل برامج النماذج اللغوية المحلية](/ar/directory) — الفهرس الكامل، ويشمل صفحة OpenClient.',
@@ -2323,7 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '面向本地和云端模型的桌面聊天应用',
           },
           {
-            '应用': '[LibreChat](/zh/power-local-llm/librechat-review-2026)',
+            '应用': '[LibreChat](/zh/power-local-llm/librechat-review)',
             '平台': 'Web（自托管）',
             '价格 / 许可证': '免费 / MIT',
             '主要区别': '带团队功能的自托管多模型聊天',
@@ -2385,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 Ollama 的极简 macOS 和 iOS 客户端。',
           '[Msty 评测](/zh/power-local-llm/msty-review) — 面向本地和云端模型的跨平台聊天应用。',
-          '[LibreChat 评测](/zh/power-local-llm/librechat-review-2026) — 自托管的多模型聊天界面。',
+          '[LibreChat 评测](/zh/power-local-llm/librechat-review) — 自托管的多模型聊天界面。',
           '[Reins 评测](/zh/power-local-llm/reins-review) — 带服务器和设备端两种模式的 iPhone、iPad、Mac 应用。',
           '[2026 年最佳 iPhone 本地大模型应用](/zh/power-local-llm/best-local-llm-apps-iphone) — 更全面的 iPhone 应用盘点。',
           '[本地大模型软件目录](/zh/directory) — 完整目录，包含 OpenClient 的条目。',
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이': '로컬·클라우드 모델용 데스크톱 채팅 앱',
           },
           {
-            '앱': '[LibreChat](/ko/power-local-llm/librechat-review-2026)',
+            '앱': '[LibreChat](/ko/power-local-llm/librechat-review)',
             '플랫폼': '웹(셀프 호스팅)',
             '가격 / 라이선스': '무료 / MIT',
             '핵심 차이': '팀 기능이 있는 셀프 호스팅 멀티 모델 채팅',
@@ -2686,7 +2686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — Ollama용 최소형 macOS·iOS 클라이언트.',
           '[Msty 리뷰](/ko/power-local-llm/msty-review) — 로컬·클라우드 모델용 크로스 플랫폼 채팅 앱.',
-          '[LibreChat 리뷰](/ko/power-local-llm/librechat-review-2026) — 셀프 호스팅 멀티 모델 채팅 인터페이스.',
+          '[LibreChat 리뷰](/ko/power-local-llm/librechat-review) — 셀프 호스팅 멀티 모델 채팅 인터페이스.',
           '[Reins 리뷰](/ko/power-local-llm/reins-review) — 서버 모드와 기기 모드를 갖춘 iPhone, iPad, Mac 앱.',
           '[2026년 iPhone용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-iphone) — iPhone용 더 넓은 비교.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — OpenClient 항목을 포함한 전체 카탈로그.',

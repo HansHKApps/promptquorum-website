@@ -1,3 +1,5 @@
+import { TopLinksProvider } from '@/components/TopLinks'
+import { getTopLinks } from '@/lib/top-links'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { PromptEngineeringPostClient } from '@/components/PromptEngineeringPostClient'
@@ -77,11 +79,11 @@ export default async function EsPromptEngineeringArticlePage({ params }: PagePro
   return (
     <>
       <PEArticleJsonLd slug={slug} articleKey={key} lang="ar" />
-      <PromptEngineeringPostClient
+      <TopLinksProvider items={getTopLinks('prompt-engineering', slug, 'ar')}><PromptEngineeringPostClient
         slug={slug}
         initialLang="ar"
         {...narrowArticleData(peContent[key], "ar")}
-      />
+      /></TopLinksProvider>
     </>
   )
 }

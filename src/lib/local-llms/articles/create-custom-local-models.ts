@@ -471,7 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) -- Step-by-step LoRA training.',
-          '[Best LLM Fine-Tuning Frameworks](/local-llms/best-llm-fine-tuning-framework-2026) -- Compare Unsloth, Axolotl and others.',
+          '[Best LLM Fine-Tuning Frameworks](/local-llms/best-llm-fine-tuning-framework) -- Compare Unsloth, Axolotl and others.',
           '[Quantization for Local Models](/local-llms/llm-quantization-explained) -- What Q4_K_M and other formats mean.',
           '[Ollama Command Guide](/local-llms/ollama-command-guide) -- Every Ollama command in one place.',
           '[Best Local RAG Tools](/local-llms/best-local-rag-tools) -- Add documents without retraining.',
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Fine-tuning de LLM locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) -- Entrenamiento LoRA paso a paso.',
-          '[Mejores frameworks de fine-tuning](/es/local-llms/best-llm-fine-tuning-framework-2026) -- Comparativa de Unsloth, Axolotl y otros.',
+          '[Mejores frameworks de fine-tuning](/es/local-llms/best-llm-fine-tuning-framework) -- Comparativa de Unsloth, Axolotl y otros.',
           '[Cuantización de modelos locales](/es/local-llms/llm-quantization-explained) -- Qué significan Q4_K_M y otros formatos.',
           '[Guía de comandos de Ollama](/es/local-llms/ollama-command-guide) -- Todos los comandos de Ollama en un lugar.',
           '[Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) -- Añadir documentos sin reentrenar.',
@@ -1453,7 +1453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[الضبط الدقيق لنماذج LLM المحلية باستخدام LoRA](/ar/local-llms/fine-tuning-local-llms-lora) -- تدريب LoRA خطوة بخطوة.',
-          '[أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026) -- مقارنة Unsloth وAxolotl وغيرهما.',
+          '[أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework) -- مقارنة Unsloth وAxolotl وغيرهما.',
           '[تكميم النماذج المحلية](/ar/local-llms/llm-quantization-explained) -- معنى Q4_K_M وصيغ أخرى.',
           '[دليل أوامر Ollama](/ar/local-llms/ollama-command-guide) -- كل أوامر Ollama في مكان واحد.',
           '[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) -- إضافة مستندات دون إعادة تدريب.',
@@ -1944,7 +1944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Fine-tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) -- Treinamento LoRA passo a passo.',
-          '[Melhores frameworks de fine-tuning](/pt/local-llms/best-llm-fine-tuning-framework-2026) -- Comparativo de Unsloth, Axolotl e outros.',
+          '[Melhores frameworks de fine-tuning](/pt/local-llms/best-llm-fine-tuning-framework) -- Comparativo de Unsloth, Axolotl e outros.',
           '[Quantização de modelos locais](/pt/local-llms/llm-quantization-explained) -- O que significam Q4_K_M e outros formatos.',
           '[Guia de comandos do Ollama](/pt/local-llms/ollama-command-guide) -- Todos os comandos do Ollama em um lugar.',
           '[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) -- Adicionar documentos sem retreinar.',
@@ -2435,7 +2435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Lokale LLMs mit LoRA feinabstimmen](/de/local-llms/fine-tuning-local-llms-lora) -- LoRA-Training Schritt für Schritt.',
-          '[Beste Frameworks für LLM-Fine-Tuning](/de/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth, Axolotl und weitere im Vergleich.',
+          '[Beste Frameworks für LLM-Fine-Tuning](/de/local-llms/best-llm-fine-tuning-framework) -- Unsloth, Axolotl und weitere im Vergleich.',
           '[Quantisierung für lokale Modelle](/de/local-llms/llm-quantization-explained) -- Was Q4_K_M und andere Formate bedeuten.',
           '[Ollama-Befehlsübersicht](/de/local-llms/ollama-command-guide) -- Alle Ollama-Befehle an einem Ort.',
           '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) -- Dokumente ohne erneutes Training einbinden.',
@@ -2926,7 +2926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Fine-tuning de LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) -- Entraînement LoRA pas à pas.',
-          '[Meilleurs frameworks de fine-tuning](/fr/local-llms/best-llm-fine-tuning-framework-2026) -- Comparatif Unsloth, Axolotl et autres.',
+          '[Meilleurs frameworks de fine-tuning](/fr/local-llms/best-llm-fine-tuning-framework) -- Comparatif Unsloth, Axolotl et autres.',
           '[Quantification des modèles locaux](/fr/local-llms/llm-quantization-explained) -- Ce que signifient Q4_K_M et les autres formats.',
           '[Guide des commandes Ollama](/fr/local-llms/ollama-command-guide) -- Toutes les commandes Ollama au même endroit.',
           '[Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) -- Ajouter des documents sans réentraîner.',
@@ -3417,7 +3417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[LoRAでローカルLLMをファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora) -- LoRA学習をステップごとに解説。',
-          '[LLMファインチューニングフレームワーク比較](/ja/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth、Axolotlなどを比較。',
+          '[LLMファインチューニングフレームワーク比較](/ja/local-llms/best-llm-fine-tuning-framework) -- Unsloth、Axolotlなどを比較。',
           '[ローカルモデルの量子化](/ja/local-llms/llm-quantization-explained) -- Q4_K_Mなどの形式の意味。',
           '[Ollamaコマンドガイド](/ja/local-llms/ollama-command-guide) -- Ollamaのコマンドを一覧で。',
           '[ローカルRAGツール比較](/ja/local-llms/best-local-rag-tools) -- 再学習なしで文書を追加。',
@@ -3908,7 +3908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[用 LoRA 微调本地 LLM](/zh/local-llms/fine-tuning-local-llms-lora) -- LoRA 训练分步说明。',
-          '[最佳 LLM 微调框架](/zh/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth、Axolotl 等对比。',
+          '[最佳 LLM 微调框架](/zh/local-llms/best-llm-fine-tuning-framework) -- Unsloth、Axolotl 等对比。',
           '[本地模型的量化](/zh/local-llms/llm-quantization-explained) -- Q4_K_M 等格式的含义。',
           '[Ollama 命令指南](/zh/local-llms/ollama-command-guide) -- 所有 Ollama 命令集中查看。',
           '[最佳本地 RAG 工具](/zh/local-llms/best-local-rag-tools) -- 无需重新训练即可加入文档。',
@@ -4399,7 +4399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 글',
         items: [
           '[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) -- LoRA 학습 단계별 안내.',
-          '[최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026) -- Unsloth, Axolotl 등 비교.',
+          '[최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework) -- Unsloth, Axolotl 등 비교.',
           '[로컬 모델 양자화](/ko/local-llms/llm-quantization-explained) -- Q4_K_M 등 형식의 의미.',
           '[Ollama 명령어 가이드](/ko/local-llms/ollama-command-guide) -- Ollama 명령어 모음.',
           '[최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) -- 재학습 없이 문서 추가.',

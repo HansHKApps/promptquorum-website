@@ -321,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'One flat price, on device only',
           },
           {
-            'App': '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)',
             'Platforms': 'Shut down',
             'Price': 'Not available',
             'Model access': 'Not available',
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source, on-device-by-default alternative.',
           '[Private LLM Review](/power-local-llm/private-llm-review) — a $4.99 flat-price, fully on-device Apple app with 140+ curated models.',
-          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.",
+          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.",
           '[SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — a comparison of self-hosted roleplay front ends.',
           '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone) — the full iPhone app roundup for context on where Chapper fits.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local-LLM tools across platforms.',
@@ -796,7 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wesentlicher Unterschied': 'Ein Festpreis, nur auf dem Gerät',
           },
           {
-            'App': '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plattformen': 'Eingestellt',
             'Preis': 'Nicht verfügbar',
             'Modellzugriff': 'Nicht verfügbar',
@@ -949,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene, standardmäßig On-Device-Alternative.',
           '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine 5,99-€-Festpreis-App, vollständig On-Device mit 140+ kuratierten Modellen.',
-          "[Backyard-AI-Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
+          "[Backyard-AI-Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — ein Vergleich selbst gehosteter Rollenspiel-Frontends.',
           '[Die besten Local-LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) — der vollständige iPhone-App-Überblick zur Einordnung von Chapper.',
           '[Das vollständige Local-LLM-Software-Verzeichnis](/de/directory) — ein breiteres Verzeichnis von Local-LLM-Tools über alle Plattformen hinweg.',
@@ -1271,7 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Un precio fijo, solo en el dispositivo',
           },
           {
-            'App': '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plataformas': 'Cerrado',
             'Precio': 'No disponible',
             'Acceso a modelos': 'No disponible',
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análisis de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una alternativa gratuita, de código abierto y en el dispositivo por defecto.',
           '[Análisis de Private LLM](/es/power-local-llm/private-llm-review) — una app de Apple con precio fijo de 5,99 €, totalmente en el dispositivo, con más de 140 modelos curados.',
-          "[Análisis de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.",
+          "[Análisis de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.",
           '[SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — una comparación de interfaces de roleplay autoalojadas.',
           '[Las mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone) — el resumen completo de apps para iPhone que da contexto sobre dónde encaja Chapper.',
           '[El directorio completo de software de LLM local](/es/directory) — un directorio más amplio de herramientas de LLM local en todas las plataformas.',
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Un prix fixe, uniquement sur l’appareil',
           },
           {
-            'Appli': '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'Appli': '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plateformes': 'Fermé',
             'Prix': 'Non disponible',
             'Accès aux modèles': 'Non disponible',
@@ -1899,7 +1899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une alternative gratuite, open source et locale par défaut.',
           '[Avis Private LLM](/fr/power-local-llm/private-llm-review) — une application Apple à prix fixe de 5,99 €, entièrement locale, avec plus de 140 modèles sélectionnés.',
-          "[Avis Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.",
+          "[Avis Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
           '[SillyTavern vs. Agnai vs. RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — une comparaison d\'interfaces de roleplay auto-hébergées.',
           '[Les meilleures applications LLM local pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone) — le comparatif complet des applications iPhone pour situer Chapper.',
           '[L\'annuaire complet des logiciels LLM locaux](/fr/directory) — un annuaire plus large d\'outils LLM local sur toutes les plateformes.',
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '単一価格で端末上のみ',
           },
           {
-            'アプリ': '[Backyard AI（終了）](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'アプリ': '[Backyard AI（終了）](/ja/power-local-llm/backyard-ai-review-local-roleplay)',
             '対応プラットフォーム': '終了',
             '価格': '利用不可',
             'モデルアクセス': '利用不可',
@@ -2374,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — 無料でオープンソース、標準でオンデバイスの代替アプリ。',
           '[Private LLMレビュー](/ja/power-local-llm/private-llm-review) — 定額¥800で完全オンデバイス、140以上の厳選モデルを備えたAppleアプリ。',
-          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.",
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
           '[SillyTavern vs. Agnai vs. RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — セルフホストのロールプレイ用フロントエンドの比較。',
           '[2026年版iPhone向けおすすめローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone) — Chapperの位置づけを把握するための、iPhoneアプリの総まとめ。',
           '[ローカルLLMソフトウェア完全ディレクトリ](/ja/directory) — 全プラットフォームにわたるローカルLLMツールのより広いディレクトリ。',
@@ -2696,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Um preço fixo, só no aparelho',
           },
           {
-            'App': '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plataformas': 'Encerrado',
             'Preço': 'Indisponível',
             'Acesso a modelos': 'Indisponível',
@@ -2849,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — uma alternativa gratuita, de código aberto e no dispositivo por padrão.',
           '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — um app da Apple com preço fixo de R$ 29,90, totalmente no dispositivo, com mais de 140 modelos curados.',
-          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.",
+          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.",
           '[SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — uma comparação de interfaces de roleplay auto-hospedadas.',
           '[Os melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) — o panorama completo de apps para iPhone para entender onde o Chapper se encaixa.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de LLM local em todas as plataformas.',
@@ -3171,7 +3171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الجوهري': 'سعر ثابت واحد، على الجهاز فقط',
           },
           {
-            'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)',
             'المنصات': 'متوقف',
             'السعر': 'غير متاح',
             'الوصول إلى النماذج': 'غير متاح',
@@ -3324,7 +3324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — بديل مجاني ومفتوح المصدر وعلى الجهاز افتراضيًا.',
           '[مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — تطبيق Apple بسعر ثابت 4.99 دولارًا، يعمل بالكامل على الجهاز، مع أكثر من 140 نموذجًا منسقًا.',
-          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
+          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[SillyTavern vs. Agnai vs. RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — مقارنة بين واجهات لعب الأدوار المستضافة ذاتيًا.',
           '[أفضل تطبيقات LLM المحلية لآيفون في 2026](/ar/power-local-llm/best-local-llm-apps-iphone) — الاستعراض الكامل لتطبيقات آيفون لمعرفة موقع Chapper بينها.',
           '[الدليل الكامل لبرمجيات LLM المحلية](/ar/directory) — دليل أوسع لأدوات LLM المحلية عبر جميع المنصات.',
@@ -3646,7 +3646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '关键区别': '单一价格，仅设备端',
           },
           {
-            '应用': '[Backyard AI（已停运）](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            '应用': '[Backyard AI（已停运）](/zh/power-local-llm/backyard-ai-review-local-roleplay)',
             '平台': '已停运',
             '价格': '不可用',
             '模型访问方式': '不可用',
@@ -3799,7 +3799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review)——一款免费、开源、默认设备端运行的替代方案。',
           '[Private LLM评测](/zh/power-local-llm/private-llm-review)——一款固定价4.99美元、完全设备端运行、拥有140多个精选模型的Apple应用。',
-          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.",
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.",
           '[SillyTavern vs. Agnai vs. RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)——自托管角色扮演前端的比较。',
           '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)——完整的iPhone应用汇总,帮助了解Chapper的定位。',
           '[完整的本地LLM软件目录](/zh/directory)——涵盖所有平台的更广泛本地LLM工具目录。',
@@ -4121,7 +4121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '단일 가격, 기기 내 전용',
           },
           {
-            '앱': '[Backyard AI(서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            '앱': '[Backyard AI(서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)',
             '플랫폼': '종료',
             '가격': '이용 불가',
             '모델 접근 방식': '이용 불가',
@@ -4274,7 +4274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 무료, 오픈소스이며 기본적으로 온디바이스인 대안 앱.',
           '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 고정가 4.99달러로 완전 온디바이스 실행이 가능하며 140개 이상의 엄선된 모델을 갖춘 Apple 앱.',
-          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
+          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 자체 호스팅 롤플레이 프론트엔드 비교.',
           '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone) — Chapper의 위치를 파악하기 위한 iPhone 앱 전체 정리.',
           '[로컬 LLM 소프트웨어 완전 디렉터리](/ko/directory) — 모든 플랫폼에 걸친 더 폭넓은 로컬 LLM 도구 디렉터리.',

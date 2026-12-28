@@ -9,6 +9,7 @@
 //     this component never imports the powerLLMContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
+import { TopLinks } from '@/components/TopLinks'
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
@@ -1674,6 +1675,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
             {renderInlineLinks(article.intro, lang)}
           </p>
         )}
+        <TopLinks lang={lang} />
         {videosFor(slug, 'afterIntro', lang).map((v) => (
           <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}

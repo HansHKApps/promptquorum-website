@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install",
         "content": "**Know who makes it, what the agent may do on your computer and which features reach outside it.**",
         "items": [
-          "**Name:** Nous Research offers its own download called Hermes Desktop with [Hermes Agent](/power-local-llm/hermes-agent-review-2026). This page covers the community app, now named Hermes One.",
+          "**Name:** Nous Research offers its own download called Hermes Desktop with [Hermes Agent](/power-local-llm/hermes-agent-review). This page covers the community app, now named Hermes One.",
           "**Agent access:** the toolsets include terminal, files, code execution and a browser. Start with a test folder and no sensitive accounts.",
           "**Account and wallets:** the [repository design notes](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md) describe an optional sign-in that syncs profiles with cloud agents, and Ethereum wallets on the Base network. The privacy page we read mentions neither.",
           "**Keys:** by default, API keys are stored in the plain-text file `~/.hermes/.env`.",
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Is Hermes One?",
         "content": [
           "**Hermes One is a graphical front end for Hermes Agent, an agent that keeps memory, writes reusable skills and can work on a schedule.** On first launch you choose a local installation in `~/.hermes` or a remote Hermes API server.",
-          "The app itself runs no models. Answers come from a cloud provider or from a local server that you operate. The agent behaviour comes from the upstream project, covered in our [Hermes Agent](/power-local-llm/hermes-agent-review-2026) review."
+          "The app itself runs no models. Answers come from a cloud provider or from a local server that you operate. The agent behaviour comes from the upstream project, covered in our [Hermes Agent](/power-local-llm/hermes-agent-review) review."
         ]
       },
       "getIt": {
@@ -306,7 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Tool": "[Hermes Agent](/power-local-llm/hermes-agent-review-2026)",
+            "Tool": "[Hermes Agent](/power-local-llm/hermes-agent-review)",
             "Platforms": "macOS, Windows, Linux",
             "License": "MIT",
             "Key difference": "The upstream agent itself, with its own command line"
@@ -369,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Related Reading",
         "items": [
-          "[Hermes Agent Review](/power-local-llm/hermes-agent-review-2026)",
+          "[Hermes Agent Review](/power-local-llm/hermes-agent-review)",
           "[OpenWork Review](/power-local-llm/openwork-review)",
           "[OpenClaw Review](/power-local-llm/openclaw-review)",
           "[Local AI App Directory](/directory)"
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vor der Installation",
         "content": "**Klären Sie, wer die App baut, was der Agent auf Ihrem Rechner darf und welche Funktionen nach außen gehen.**",
         "items": [
-          "**Name:** Nous Research bietet zu [Hermes Agent](/de/power-local-llm/hermes-agent-review-2026) einen eigenen Download namens Hermes Desktop an. Diese Seite behandelt die Community-App, die jetzt Hermes One heißt.",
+          "**Name:** Nous Research bietet zu [Hermes Agent](/de/power-local-llm/hermes-agent-review) einen eigenen Download namens Hermes Desktop an. Diese Seite behandelt die Community-App, die jetzt Hermes One heißt.",
           "**Zugriff des Agenten:** Zu den Werkzeugen gehören Terminal, Dateien, Codeausführung und Browser. Beginnen Sie mit einem Testordner ohne sensible Konten.",
           "**Konto und Wallets:** Die [Entwurfsnotizen im Repository](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md) beschreiben eine optionale Anmeldung, die Profile mit Cloud-Agenten synchronisiert, sowie Ethereum-Wallets im Base-Netzwerk. Die gelesene Datenschutzseite erwähnt beides nicht.",
           "**Schlüssel:** Standardmäßig liegen API-Schlüssel im Klartext in `~/.hermes/.env`.",
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist Hermes One?",
         "content": [
           "**Hermes One ist eine grafische Oberfläche für Hermes Agent, einen Agenten mit Gedächtnis, wiederverwendbaren Skills und geplanten Aufgaben.** Beim ersten Start wählen Sie eine lokale Installation in `~/.hermes` oder einen entfernten Hermes-API-Server.",
-          "Die App führt selbst keine Modelle aus. Antworten kommen von einem Cloud-Anbieter oder einem lokalen Server, den Sie betreiben. Das Verhalten des Agenten stammt aus dem Ursprungsprojekt, siehe unseren Test zu [Hermes Agent](/de/power-local-llm/hermes-agent-review-2026)."
+          "Die App führt selbst keine Modelle aus. Antworten kommen von einem Cloud-Anbieter oder einem lokalen Server, den Sie betreiben. Das Verhalten des Agenten stammt aus dem Ursprungsprojekt, siehe unseren Test zu [Hermes Agent](/de/power-local-llm/hermes-agent-review)."
         ]
       },
       "getIt": {
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Tool": "[Hermes Agent](/de/power-local-llm/hermes-agent-review-2026)",
+            "Tool": "[Hermes Agent](/de/power-local-llm/hermes-agent-review)",
             "Plattformen": "macOS, Windows, Linux",
             "Lizenz": "MIT",
             "Hauptunterschied": "Der Agent selbst mit eigener Kommandozeile"
@@ -798,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Hermes Agent im Test](/de/power-local-llm/hermes-agent-review-2026)",
+          "[Hermes Agent im Test](/de/power-local-llm/hermes-agent-review)",
           "[OpenWork im Test](/de/power-local-llm/openwork-review)",
           "[OpenClaw im Test](/de/power-local-llm/openclaw-review)",
           "[Verzeichnis lokaler KI-Apps](/de/directory)"
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer",
         "content": "**Sachez qui la développe, ce que l’agent peut faire sur votre machine et quelles fonctions sortent vers l’extérieur.**",
         "items": [
-          "**Nom :** Nous Research propose avec [Hermes Agent](/fr/power-local-llm/hermes-agent-review-2026) son propre téléchargement appelé Hermes Desktop. Cette page traite de l’app communautaire, désormais nommée Hermes One.",
+          "**Nom :** Nous Research propose avec [Hermes Agent](/fr/power-local-llm/hermes-agent-review) son propre téléchargement appelé Hermes Desktop. Cette page traite de l’app communautaire, désormais nommée Hermes One.",
           "**Accès de l’agent :** les outils comprennent terminal, fichiers, exécution de code et navigateur. Commencez avec un dossier de test et sans compte sensible.",
           "**Compte et portefeuilles :** les [notes de conception du dépôt](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md) décrivent une connexion facultative qui synchronise les profils avec des agents cloud, et des portefeuilles Ethereum sur le réseau Base. La page de confidentialité lue ne mentionne ni l’un ni l’autre.",
           "**Clés :** par défaut, les clés d’API sont stockées en clair dans `~/.hermes/.env`.",
@@ -952,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce que Hermes One ?",
         "content": [
           "**Hermes One est une interface graphique pour Hermes Agent, un agent qui garde une mémoire, écrit des compétences réutilisables et peut travailler selon un calendrier.** Au premier lancement, vous choisissez une installation locale dans `~/.hermes` ou un serveur d’API Hermes distant.",
-          "L’app n’exécute elle-même aucun modèle. Les réponses viennent d’un fournisseur cloud ou d’un serveur local que vous gérez. Le comportement de l’agent vient du projet d’origine, traité dans notre avis sur [Hermes Agent](/fr/power-local-llm/hermes-agent-review-2026)."
+          "L’app n’exécute elle-même aucun modèle. Les réponses viennent d’un fournisseur cloud ou d’un serveur local que vous gérez. Le comportement de l’agent vient du projet d’origine, traité dans notre avis sur [Hermes Agent](/fr/power-local-llm/hermes-agent-review)."
         ]
       },
       "getIt": {
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Outil": "[Hermes Agent](/fr/power-local-llm/hermes-agent-review-2026)",
+            "Outil": "[Hermes Agent](/fr/power-local-llm/hermes-agent-review)",
             "Plateformes": "macOS, Windows, Linux",
             "Licence": "MIT",
             "Différence clé": "L’agent lui-même, avec sa ligne de commande"
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Avis Hermes Agent](/fr/power-local-llm/hermes-agent-review-2026)",
+          "[Avis Hermes Agent](/fr/power-local-llm/hermes-agent-review)",
           "[Avis OpenWork](/fr/power-local-llm/openwork-review)",
           "[Avis OpenClaw](/fr/power-local-llm/openclaw-review)",
           "[Annuaire des applications d’IA locale](/fr/directory)"
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar",
         "content": "**Conviene saber quién la hace, qué puede hacer el agente en tu equipo y qué funciones salen fuera.**",
         "items": [
-          "**Nombre:** Nous Research ofrece con [Hermes Agent](/es/power-local-llm/hermes-agent-review-2026) su propia descarga llamada Hermes Desktop. Esta página trata la app comunitaria, hoy llamada Hermes One.",
+          "**Nombre:** Nous Research ofrece con [Hermes Agent](/es/power-local-llm/hermes-agent-review) su propia descarga llamada Hermes Desktop. Esta página trata la app comunitaria, hoy llamada Hermes One.",
           "**Acceso del agente:** las herramientas incluyen terminal, archivos, ejecución de código y navegador. Empieza con una carpeta de prueba y sin cuentas sensibles.",
           "**Cuenta y monederos:** las [notas de diseño del repositorio](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md) describen un inicio de sesión opcional que sincroniza perfiles con agentes en la nube, y monederos de Ethereum en la red Base. La página de privacidad leída no menciona ninguno.",
           "**Claves:** por defecto, las claves de API se guardan en texto plano en `~/.hermes/.env`.",
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Qué es Hermes One?",
         "content": [
           "**Hermes One es una interfaz gráfica para Hermes Agent, un agente que guarda memoria, escribe habilidades reutilizables y puede trabajar con horarios.** En el primer arranque eliges instalación local en `~/.hermes` o un servidor de API Hermes remoto.",
-          "La app no ejecuta modelos por sí misma. Las respuestas vienen de un proveedor en la nube o de un servidor local que tú gestionas. El comportamiento del agente procede del proyecto original, tratado en nuestra reseña de [Hermes Agent](/es/power-local-llm/hermes-agent-review-2026)."
+          "La app no ejecuta modelos por sí misma. Las respuestas vienen de un proveedor en la nube o de un servidor local que tú gestionas. El comportamiento del agente procede del proyecto original, tratado en nuestra reseña de [Hermes Agent](/es/power-local-llm/hermes-agent-review)."
         ]
       },
       "getIt": {
@@ -1457,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Herramienta": "[Hermes Agent](/es/power-local-llm/hermes-agent-review-2026)",
+            "Herramienta": "[Hermes Agent](/es/power-local-llm/hermes-agent-review)",
             "Plataformas": "macOS, Windows, Linux",
             "Licencia": "MIT",
             "Diferencia clave": "El propio agente, con su línea de comandos"
@@ -1520,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lecturas relacionadas",
         "items": [
-          "[Reseña de Hermes Agent](/es/power-local-llm/hermes-agent-review-2026)",
+          "[Reseña de Hermes Agent](/es/power-local-llm/hermes-agent-review)",
           "[Reseña de OpenWork](/es/power-local-llm/openwork-review)",
           "[Reseña de OpenClaw](/es/power-local-llm/openclaw-review)",
           "[Directorio de apps de IA local](/es/directory)"
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar",
         "content": "**Saiba quem faz o app, o que o agente pode fazer no seu computador e quais funções saem dele.**",
         "items": [
-          "**Nome:** a Nous Research oferece, junto do [Hermes Agent](/pt/power-local-llm/hermes-agent-review-2026), um download próprio chamado Hermes Desktop. Esta página trata do app comunitário, hoje chamado Hermes One.",
+          "**Nome:** a Nous Research oferece, junto do [Hermes Agent](/pt/power-local-llm/hermes-agent-review), um download próprio chamado Hermes Desktop. Esta página trata do app comunitário, hoje chamado Hermes One.",
           "**Acesso do agente:** as ferramentas incluem terminal, arquivos, execução de código e navegador. Comece com uma pasta de teste e sem contas sensíveis.",
           "**Conta e carteiras:** as [notas de projeto do repositório](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md) descrevem um login opcional que sincroniza perfis com agentes na nuvem e carteiras Ethereum na rede Base. A página de privacidade lida não cita nenhum dos dois.",
           "**Chaves:** por padrão, as chaves de API ficam em texto puro em `~/.hermes/.env`.",
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que é o Hermes One?",
         "content": [
           "**O Hermes One é uma interface gráfica para o Hermes Agent, um agente que guarda memória, cria habilidades reutilizáveis e pode trabalhar por agendamento.** Na primeira execução você escolhe instalação local em `~/.hermes` ou um servidor de API Hermes remoto.",
-          "O app não roda modelos por conta própria. As respostas vêm de um provedor na nuvem ou de um servidor local mantido por você. O comportamento do agente vem do projeto original, tratado na nossa análise do [Hermes Agent](/pt/power-local-llm/hermes-agent-review-2026)."
+          "O app não roda modelos por conta própria. As respostas vêm de um provedor na nuvem ou de um servidor local mantido por você. O comportamento do agente vem do projeto original, tratado na nossa análise do [Hermes Agent](/pt/power-local-llm/hermes-agent-review)."
         ]
       },
       "getIt": {
@@ -1818,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Ferramenta": "[Hermes Agent](/pt/power-local-llm/hermes-agent-review-2026)",
+            "Ferramenta": "[Hermes Agent](/pt/power-local-llm/hermes-agent-review)",
             "Plataformas": "macOS, Windows, Linux",
             "Licença": "MIT",
             "Diferença principal": "O próprio agente, com linha de comando"
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Leituras relacionadas",
         "items": [
-          "[Análise do Hermes Agent](/pt/power-local-llm/hermes-agent-review-2026)",
+          "[Análise do Hermes Agent](/pt/power-local-llm/hermes-agent-review)",
           "[Análise do OpenWork](/pt/power-local-llm/openwork-review)",
           "[Análise do OpenClaw](/pt/power-local-llm/openclaw-review)",
           "[Diretório de apps de IA local](/pt/directory)"
@@ -2022,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "インストール前の確認",
         "content": "**誰が作っているか、エージェントがPCで何をできるか、どの機能が外部と通信するかを確認してください。**",
         "items": [
-          "**名称：** Nous Researchは[Hermes Agent](/ja/power-local-llm/hermes-agent-review-2026)向けにHermes Desktopという独自のダウンロードも提供しています。本ページは現在Hermes Oneと呼ばれる有志版が対象です。",
+          "**名称：** Nous Researchは[Hermes Agent](/ja/power-local-llm/hermes-agent-review)向けにHermes Desktopという独自のダウンロードも提供しています。本ページは現在Hermes Oneと呼ばれる有志版が対象です。",
           "**エージェントの権限：** ツールには端末、ファイル、コード実行、ブラウザが含まれます。テスト用フォルダーから始め、重要なアカウントはつながないでください。",
           "**アカウントとウォレット：** [リポジトリの設計メモ](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md)には、プロフィールをクラウド側エージェントと同期する任意のログインと、BaseネットワークのEthereumウォレットが記載されています。読んだプライバシーページはどちらにも触れていません。",
           "**キー：** 既定ではAPIキーは`~/.hermes/.env`に平文で保存されます。",
@@ -2035,7 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Hermes Oneとは",
         "content": [
           "**Hermes OneはHermes Agentの画面操作版です。エージェントは記憶を保持し、再利用できるスキルを作り、予定に沿って動けます。** 初回起動時に`~/.hermes`へのローカル導入か、リモートのHermes APIサーバー接続を選びます。",
-          "アプリ自体はモデルを実行しません。回答はクラウド事業者か、自分で動かすローカルサーバーから得ます。エージェントの挙動は元プロジェクト由来で、当サイトの[Hermes Agent](/ja/power-local-llm/hermes-agent-review-2026)レビューで扱っています。日本語版の[README](https://github.com/fathah/hermes-desktop/blob/main/README.ja-JP.md)もあります。"
+          "アプリ自体はモデルを実行しません。回答はクラウド事業者か、自分で動かすローカルサーバーから得ます。エージェントの挙動は元プロジェクト由来で、当サイトの[Hermes Agent](/ja/power-local-llm/hermes-agent-review)レビューで扱っています。日本語版の[README](https://github.com/fathah/hermes-desktop/blob/main/README.ja-JP.md)もあります。"
         ]
       },
       "getIt": {
@@ -2179,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "ツール": "[Hermes Agent](/ja/power-local-llm/hermes-agent-review-2026)",
+            "ツール": "[Hermes Agent](/ja/power-local-llm/hermes-agent-review)",
             "対応OS": "macOS, Windows, Linux",
             "ライセンス": "MIT",
             "主な違い": "エージェント本体。コマンドラインを持つ"
@@ -2242,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "関連記事",
         "items": [
-          "[Hermes Agentレビュー](/ja/power-local-llm/hermes-agent-review-2026)",
+          "[Hermes Agentレビュー](/ja/power-local-llm/hermes-agent-review)",
           "[OpenWorkレビュー](/ja/power-local-llm/openwork-review)",
           "[OpenClawレビュー](/ja/power-local-llm/openclaw-review)",
           "[ローカルAIアプリ一覧](/ja/directory)"
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装前须知",
         "content": "**先弄清开发者是谁、智能体能在电脑上做什么，以及哪些功能会连接外部。**",
         "items": [
-          "**名称：** Nous Research 为 [Hermes Agent](/zh/power-local-llm/hermes-agent-review-2026) 提供自己的名为 Hermes Desktop 的下载。本页讨论的是现名 Hermes One 的社区应用。",
+          "**名称：** Nous Research 为 [Hermes Agent](/zh/power-local-llm/hermes-agent-review) 提供自己的名为 Hermes Desktop 的下载。本页讨论的是现名 Hermes One 的社区应用。",
           "**智能体权限：** 工具包括终端、文件、代码执行和浏览器。请先用测试文件夹，不要接入敏感账户。",
           "**账户与钱包：** [仓库中的设计说明](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md)描述了一个可选登录功能，可将配置与云端智能体同步，以及 Base 网络上的以太坊钱包。我们读到的隐私页面两者都未提及。",
           "**密钥：** 默认情况下，API 密钥以明文保存在 `~/.hermes/.env`。",
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Hermes One 是什么？",
         "content": [
           "**Hermes One 是 Hermes Agent 的图形前端。该智能体能保存记忆、编写可复用技能并按计划执行任务。** 首次启动时可选择安装到本地 `~/.hermes`，或连接远程 Hermes API 服务器。",
-          "应用本身不运行模型。回答来自云服务商或您自行运行的本地服务器。智能体的行为来自上游项目，详见我们的 [Hermes Agent](/zh/power-local-llm/hermes-agent-review-2026) 评测。项目还提供中文 README。"
+          "应用本身不运行模型。回答来自云服务商或您自行运行的本地服务器。智能体的行为来自上游项目，详见我们的 [Hermes Agent](/zh/power-local-llm/hermes-agent-review) 评测。项目还提供中文 README。"
         ]
       },
       "getIt": {
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "工具": "[Hermes Agent](/zh/power-local-llm/hermes-agent-review-2026)",
+            "工具": "[Hermes Agent](/zh/power-local-llm/hermes-agent-review)",
             "平台": "macOS, Windows, Linux",
             "许可证": "MIT",
             "主要区别": "智能体本体，自带命令行"
@@ -2603,7 +2603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[Hermes Agent 评测](/zh/power-local-llm/hermes-agent-review-2026)",
+          "[Hermes Agent 评测](/zh/power-local-llm/hermes-agent-review)",
           "[OpenWork 评测](/zh/power-local-llm/openwork-review)",
           "[OpenClaw 评测](/zh/power-local-llm/openclaw-review)",
           "[本地 AI 应用目录](/zh/directory)"
@@ -2744,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل التثبيت",
         "content": "**اعرف من يطوّره، وما يستطيع الوكيل فعله على جهازك، وأي الميزات تتصل بالخارج.**",
         "items": [
-          "**الاسم:** تقدّم Nous Research مع [Hermes Agent](/ar/power-local-llm/hermes-agent-review-2026) تنزيلًا خاصًا بها باسم Hermes Desktop. تتناول هذه الصفحة التطبيق المجتمعي الذي صار اسمه Hermes One.",
+          "**الاسم:** تقدّم Nous Research مع [Hermes Agent](/ar/power-local-llm/hermes-agent-review) تنزيلًا خاصًا بها باسم Hermes Desktop. تتناول هذه الصفحة التطبيق المجتمعي الذي صار اسمه Hermes One.",
           "**صلاحيات الوكيل:** تشمل الأدوات الطرفية والملفات وتنفيذ الشيفرة والمتصفح. ابدأ بمجلد تجريبي ودون حسابات حساسة.",
           "**الحساب والمحافظ:** تصف [ملاحظات التصميم في المستودع](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md) تسجيل دخول اختياريًا يزامن الملفات الشخصية مع وكلاء سحابيين، ومحافظ Ethereum على شبكة Base. ولا تذكر صفحة الخصوصية التي قرأناها أيًا منهما.",
           "**المفاتيح:** تُحفظ مفاتيح API افتراضيًا نصًا صريحًا في `~/.hermes/.env`.",
@@ -2757,7 +2757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما هو Hermes One؟",
         "content": [
           "**Hermes One واجهة رسومية لوكيل Hermes Agent الذي يحتفظ بالذاكرة ويكتب مهارات قابلة لإعادة الاستخدام ويعمل وفق جدول.** عند التشغيل الأول تختار تثبيتًا محليًا في `~/.hermes` أو خادم Hermes API بعيدًا.",
-          "التطبيق نفسه لا يشغّل النماذج. تأتي الإجابات من مزوّد سحابي أو من خادم محلي تديره. أما سلوك الوكيل فمن المشروع الأصلي، وتجده في مراجعتنا لـ [Hermes Agent](/ar/power-local-llm/hermes-agent-review-2026)."
+          "التطبيق نفسه لا يشغّل النماذج. تأتي الإجابات من مزوّد سحابي أو من خادم محلي تديره. أما سلوك الوكيل فمن المشروع الأصلي، وتجده في مراجعتنا لـ [Hermes Agent](/ar/power-local-llm/hermes-agent-review)."
         ]
       },
       "getIt": {
@@ -2901,7 +2901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "الأداة": "[Hermes Agent](/ar/power-local-llm/hermes-agent-review-2026)",
+            "الأداة": "[Hermes Agent](/ar/power-local-llm/hermes-agent-review)",
             "المنصات": "macOS, Windows, Linux",
             "الرخصة": "MIT",
             "الفرق الأساسي": "الوكيل نفسه بواجهة سطر أوامر"
@@ -2964,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "قراءات ذات صلة",
         "items": [
-          "[مراجعة Hermes Agent](/ar/power-local-llm/hermes-agent-review-2026)",
+          "[مراجعة Hermes Agent](/ar/power-local-llm/hermes-agent-review)",
           "[مراجعة OpenWork](/ar/power-local-llm/openwork-review)",
           "[مراجعة OpenClaw](/ar/power-local-llm/openclaw-review)",
           "[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory)"
@@ -3105,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "설치 전 확인",
         "content": "**누가 만드는지, 에이전트가 컴퓨터에서 무엇을 할 수 있는지, 어떤 기능이 외부와 연결되는지 확인하십시오.**",
         "items": [
-          "**이름:** Nous Research는 [Hermes Agent](/ko/power-local-llm/hermes-agent-review-2026)용으로 Hermes Desktop이라는 자체 다운로드도 제공합니다. 이 페이지는 현재 Hermes One으로 불리는 커뮤니티 앱을 다룹니다.",
+          "**이름:** Nous Research는 [Hermes Agent](/ko/power-local-llm/hermes-agent-review)용으로 Hermes Desktop이라는 자체 다운로드도 제공합니다. 이 페이지는 현재 Hermes One으로 불리는 커뮤니티 앱을 다룹니다.",
           "**에이전트 권한:** 도구에는 터미널, 파일, 코드 실행, 브라우저가 포함됩니다. 테스트 폴더로 시작하고 민감한 계정은 연결하지 마십시오.",
           "**계정과 지갑:** [저장소의 설계 노트](https://github.com/fathah/hermes-desktop/tree/v0.8.0/lat.md)에는 프로필을 클라우드 에이전트와 동기화하는 선택형 로그인과 Base 네트워크의 이더리움 지갑이 설명되어 있습니다. 읽은 개인정보 페이지에는 둘 다 언급이 없습니다.",
           "**키:** 기본적으로 API 키는 `~/.hermes/.env`에 평문으로 저장됩니다.",
@@ -3118,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Hermes One란?",
         "content": [
           "**Hermes One은 Hermes Agent의 그래픽 화면입니다. 이 에이전트는 기억을 유지하고, 재사용 스킬을 만들고, 일정에 따라 작업할 수 있습니다.** 첫 실행 때 `~/.hermes` 로컬 설치 또는 원격 Hermes API 서버 중 하나를 선택합니다.",
-          "앱 자체는 모델을 실행하지 않습니다. 답변은 클라우드 제공업체나 직접 운영하는 로컬 서버에서 옵니다. 에이전트의 동작은 원 프로젝트에서 오며 [Hermes Agent](/ko/power-local-llm/hermes-agent-review-2026) 리뷰에서 다룹니다."
+          "앱 자체는 모델을 실행하지 않습니다. 답변은 클라우드 제공업체나 직접 운영하는 로컬 서버에서 옵니다. 에이전트의 동작은 원 프로젝트에서 오며 [Hermes Agent](/ko/power-local-llm/hermes-agent-review) 리뷰에서 다룹니다."
         ]
       },
       "getIt": {
@@ -3262,7 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "도구": "[Hermes Agent](/ko/power-local-llm/hermes-agent-review-2026)",
+            "도구": "[Hermes Agent](/ko/power-local-llm/hermes-agent-review)",
             "플랫폼": "macOS, Windows, Linux",
             "라이선스": "MIT",
             "주요 차이": "에이전트 본체, 자체 명령줄 제공"
@@ -3325,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "관련 글",
         "items": [
-          "[Hermes Agent 리뷰](/ko/power-local-llm/hermes-agent-review-2026)",
+          "[Hermes Agent 리뷰](/ko/power-local-llm/hermes-agent-review)",
           "[OpenWork 리뷰](/ko/power-local-llm/openwork-review)",
           "[OpenClaw 리뷰](/ko/power-local-llm/openclaw-review)",
           "[로컬 AI 앱 디렉터리](/ko/directory)"

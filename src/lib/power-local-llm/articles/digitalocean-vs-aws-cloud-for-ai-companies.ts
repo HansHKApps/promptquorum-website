@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Best GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm) — parts and pricing for owning hardware instead of renting cloud GPUs.',
           '[Local AI Workstation Build Guide](/power-local-llm/local-ai-workstation-build-guide) — full build guide for a local AI machine, the buy-side alternative to every provider on this page.',
-          '[Best Web Hosting 2026](/power-local-llm/best-web-hosting-2026) — a separate comparison for website hosting, not AI/GPU cloud compute.',
+          '[Best Web Hosting 2026](/power-local-llm/best-web-hosting) — a separate comparison for website hosting, not AI/GPU cloud compute.',
           '[best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) — wider provider comparison; see also the [Vultr, DigitalOcean and UpCloud GPU comparison](/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm) — Teile und Preise für eigene Hardware statt Cloud-GPU-Miete.',
           '[Local-AI-Workstation-Bauleitfaden](/de/power-local-llm/local-ai-workstation-build-guide) — vollständiger Bauleitfaden für eine lokale KI-Maschine, die Kaufalternative zu jedem Anbieter auf dieser Seite.',
-          '[Best Web Hosting 2026](/de/power-local-llm/best-web-hosting-2026) — ein separater Vergleich für Website-Hosting, nicht für KI-/GPU-Cloud-Rechenleistung.',
+          '[Best Web Hosting 2026](/de/power-local-llm/best-web-hosting) — ein separater Vergleich für Website-Hosting, nicht für KI-/GPU-Cloud-Rechenleistung.',
           '[beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — breiterer Anbietervergleich; siehe auch den [Vergleich der GPU-Angebote von Vultr, DigitalOcean und UpCloud](/de/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm) — pièces et prix pour posséder son matériel plutôt que louer des GPU cloud.',
           '[Guide de montage d\'une station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide) — guide de montage complet pour une machine IA locale, l\'alternative achat à chaque fournisseur de cette page.',
-          '[Best Web Hosting 2026](/fr/power-local-llm/best-web-hosting-2026) — un comparatif séparé pour l\'hébergement de site web, pas le calcul cloud IA/GPU.',
+          '[Best Web Hosting 2026](/fr/power-local-llm/best-web-hosting) — un comparatif séparé pour l\'hébergement de site web, pas le calcul cloud IA/GPU.',
           '[meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — comparatif plus large des fournisseurs ; voir aussi le [comparatif GPU de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -2856,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm) — piezas y precios para ser propietario de hardware en lugar de alquilar GPU en la nube.',
           '[Guía de armado de una estación de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide) — guía completa de armado para una máquina de IA local, la alternativa de compra a cada proveedor de esta página.',
-          '[Best Web Hosting 2026](/es/power-local-llm/best-web-hosting-2026) — una comparativa separada para hosting de sitios web, no cómputo cloud de IA/GPU.',
+          '[Best Web Hosting 2026](/es/power-local-llm/best-web-hosting) — una comparativa separada para hosting de sitios web, no cómputo cloud de IA/GPU.',
           '[mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — comparación más amplia de proveedores; consulta también la [comparativa de GPU de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -3563,7 +3563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Guia de Compra de GPU para LLMs Locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — peças e preços para ter hardware próprio em vez de alugar GPU em nuvem.',
           '[Guia de Montagem de Workstation de IA Local](/pt/power-local-llm/local-ai-workstation-build-guide) — guia de montagem completo para uma máquina de IA local, a alternativa de compra a cada provedor desta página.',
-          '[Best Web Hosting 2026](/pt/power-local-llm/best-web-hosting-2026) — um comparativo separado para hospedagem de sites, não computação de nuvem de IA/GPU.',
+          '[Best Web Hosting 2026](/pt/power-local-llm/best-web-hosting) — um comparativo separado para hospedagem de sites, não computação de nuvem de IA/GPU.',
           '[melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — comparação mais ampla de provedores; veja também o [comparativo de GPU da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -4270,7 +4270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm) — 完全なクラウドプラットフォームの上に構築するのではなく、自社ハードウェアを所有するための部品と価格。',
           '[ローカルAIワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide) — ローカルAIマシンの完全な構築ガイド。このページのすべてのプロバイダーに対する購入代替案。',
-          '[Best Web Hosting 2026](/ja/power-local-llm/best-web-hosting-2026) — AI/GPUクラウド計算ではなく、Webサイトホスティングのための別の比較。',
+          '[Best Web Hosting 2026](/ja/power-local-llm/best-web-hosting) — AI/GPUクラウド計算ではなく、Webサイトホスティングのための別の比較。',
           '[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — より幅広いプロバイダー比較。あわせて[Vultr・DigitalOcean・UpCloudのGPU比較](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)もご覧ください。',
         ],
       },
@@ -4977,7 +4977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地 LLM GPU 购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm) — 拥有自有硬件而非租用云 GPU 的零件和价格。',
           '[本地 AI 工作站搭建指南](/zh/power-local-llm/local-ai-workstation-build-guide) — 本地 AI 主机的完整搭建指南，是本页所有服务商的购买替代方案。',
-          '[Best Web Hosting 2026](/zh/power-local-llm/best-web-hosting-2026) — 一篇独立的网站托管对比文章，而非 AI/GPU 云算力对比。',
+          '[Best Web Hosting 2026](/zh/power-local-llm/best-web-hosting) — 一篇独立的网站托管对比文章，而非 AI/GPU 云算力对比。',
           '[最佳云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers) — 更广泛的提供商对比;另见[Vultr、DigitalOcean和UpCloud的GPU对比](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。',
         ],
       },
@@ -5684,7 +5684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm) — قطع وأسعار لامتلاك أجهزتكم الخاصة بدلاً من استئجار GPU سحابية.',
           '[دليل بناء محطة عمل ذكاء اصطناعي محلية](/ar/power-local-llm/local-ai-workstation-build-guide) — دليل بناء كامل لجهاز ذكاء اصطناعي محلي، البديل الشرائي لكل مزود في هذه الصفحة.',
-          '[Best Web Hosting 2026](/ar/power-local-llm/best-web-hosting-2026) — مقارنة منفصلة لاستضافة المواقع، وليست لحوسبة الذكاء الاصطناعي/GPU السحابية.',
+          '[Best Web Hosting 2026](/ar/power-local-llm/best-web-hosting) — مقارنة منفصلة لاستضافة المواقع، وليست لحوسبة الذكاء الاصطناعي/GPU السحابية.',
           '[أفضل مزودي وحدات معالجة الرسومات السحابية](/ar/power-local-llm/best-cloud-gpu-providers) — مقارنة أوسع بين المزودين؛ راجع أيضًا [مقارنة وحدات GPU لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -6391,7 +6391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm) — 클라우드 GPU를 대여하는 대신 자체 하드웨어를 소유하기 위한 부품과 가격.',
           '[로컬 AI 워크스테이션 조립 가이드](/ko/power-local-llm/local-ai-workstation-build-guide) — 로컬 AI 머신을 위한 완전한 조립 가이드, 이 페이지의 모든 제공업체에 대한 구매 대안.',
-          '[Best Web Hosting 2026](/ko/power-local-llm/best-web-hosting-2026) — AI/GPU 클라우드 컴퓨팅이 아니라 웹사이트 호스팅을 위한 별도의 비교입니다.',
+          '[Best Web Hosting 2026](/ko/power-local-llm/best-web-hosting) — AI/GPU 클라우드 컴퓨팅이 아니라 웹사이트 호스팅을 위한 별도의 비교입니다.',
           '[최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 더 폭넓은 제공업체 비교. [Vultr, DigitalOcean, UpCloud GPU 비교](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)도 함께 참고하십시오.',
         ],
       },

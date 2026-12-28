@@ -1,5 +1,6 @@
 'use client'
 
+import { TopLinks } from '@/components/TopLinks'
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { LocaleVideos } from '@/components/LocaleVideos'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
@@ -1071,6 +1072,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
             {renderLinks(article.intro)}
           </p>
         )}
+        <TopLinks lang={lang} />
         {videosFor(slug, 'afterIntro', lang).map((v) => (
           <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}

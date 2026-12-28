@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica vs. Other Agent Orchestration Tools',
         content: 'Multica sits in a broader category of tools for running or coordinating autonomous AI agents. Here is how it differs from four other tools PromptQuorum has reviewed in the same space — see the [Local LLM Software Directory](/directory) for the full catalog.',
         items: [
-          '**[AutoGPT](/power-local-llm/autogpt-local-review-2026)** — a single autonomous-agent framework that plans and executes its own multi-step goals; Multica does not plan goals itself, it assigns and tracks work performed by separate agent CLIs like Claude Code, so the two solve different problems (autonomous goal-chasing vs. human-directed task assignment).',
+          '**[AutoGPT](/power-local-llm/autogpt-local-review)** — a single autonomous-agent framework that plans and executes its own multi-step goals; Multica does not plan goals itself, it assigns and tracks work performed by separate agent CLIs like Claude Code, so the two solve different problems (autonomous goal-chasing vs. human-directed task assignment).',
           '**[CrewAI](/power-local-llm/crewai-review)** — a Python library/framework for building your own multi-agent systems in code; Multica is a ready-made workspace with a UI and dashboard, not a library you write agent logic against.',
           '**[Open Interpreter](/power-local-llm/open-interpreter-review)** — a single local agent that executes code directly on your machine through natural-language instructions; Multica does not execute code itself, it coordinates and reviews work done by whichever agent CLI (potentially including tools like Open Interpreter) you assign a task to.',
           '**[Aider](/power-local-llm/aider-review)** — a terminal-based AI pair-programming tool for one developer working with one model at a time; Multica can assign work to Aider-style CLI tools as one of its 26 supported agents but adds team-level assignment, tracking, and review on top.',
@@ -252,7 +252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Local LLM Software Directory 2026](/directory) — the full catalog of local AI tools this article belongs to, including Multica\'s directory entry.',
-          '[AutoGPT Local Review](/power-local-llm/autogpt-local-review-2026) — a dedicated look at a single autonomous-agent framework, the closest philosophical contrast to Multica\'s human-directed assignment model.',
+          '[AutoGPT Local Review](/power-local-llm/autogpt-local-review) — a dedicated look at a single autonomous-agent framework, the closest philosophical contrast to Multica\'s human-directed assignment model.',
           '[CrewAI Review](/power-local-llm/crewai-review) — the code-first, library-based alternative for teams that want to build custom multi-agent logic instead of using a ready-made workspace.',
           '[Aider Review](/power-local-llm/aider-review) — a terminal-based single-developer pair-programming tool, one of the agent-CLI types Multica can assign work to.',
         ],
@@ -447,7 +447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica vs. andere Agenten-Orchestrierungs-Tools',
         content: 'Multica gehört zu einer breiteren Kategorie von Tools zum Ausführen oder Koordinieren autonomer KI-Agenten. So unterscheidet es sich von vier weiteren Tools, die PromptQuorum im selben Bereich besprochen hat — das vollständige Verzeichnis finden Sie im [Local LLM Software Directory](/de/directory).',
         items: [
-          '**[AutoGPT](/de/power-local-llm/autogpt-local-review-2026)** — ein einzelnes autonomes Agenten-Framework, das eigene mehrstufige Ziele plant und ausführt; Multica plant keine Ziele selbst, sondern weist Arbeit separaten Agenten-CLIs wie Claude Code zu und verfolgt sie — beide lösen unterschiedliche Probleme (autonome Zielverfolgung vs. menschengesteuerte Aufgabenzuweisung).',
+          '**[AutoGPT](/de/power-local-llm/autogpt-local-review)** — ein einzelnes autonomes Agenten-Framework, das eigene mehrstufige Ziele plant und ausführt; Multica plant keine Ziele selbst, sondern weist Arbeit separaten Agenten-CLIs wie Claude Code zu und verfolgt sie — beide lösen unterschiedliche Probleme (autonome Zielverfolgung vs. menschengesteuerte Aufgabenzuweisung).',
           '**[CrewAI](/de/power-local-llm/crewai-review)** — eine Python-Bibliothek/ein Framework zum Bauen eigener Multi-Agenten-Systeme im Code; Multica ist ein fertiger Arbeitsbereich mit Oberfläche und Dashboard, keine Bibliothek, gegen die Sie Agentenlogik schreiben.',
           '**[Open Interpreter](/de/power-local-llm/open-interpreter-review)** — ein einzelner lokaler Agent, der Code über natürlichsprachliche Anweisungen direkt auf Ihrer Maschine ausführt; Multica führt selbst keinen Code aus, sondern koordiniert und prüft Arbeit, die vom jeweils zugewiesenen Agenten-CLI (möglicherweise auch Tools wie Open Interpreter) erledigt wird.',
           '**[Aider](/de/power-local-llm/aider-review)** — ein terminalbasiertes KI-Pair-Programming-Tool für eine Entwicklerin mit einem Modell zur Zeit; Multica kann Aider-artigen CLI-Tools als einen seiner 26 unterstützten Agenten Arbeit zuweisen, fügt aber Zuweisung, Verfolgung und Prüfung auf Teamebene hinzu.',
@@ -509,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Local LLM Software Directory 2026](/de/directory) — das vollständige Verzeichnis lokaler KI-Tools, zu dem dieser Artikel gehört, inklusive Multicas Eintrag.',
-          '[AutoGPT Local Review](/de/power-local-llm/autogpt-local-review-2026) — ein eigener Blick auf ein einzelnes autonomes Agenten-Framework, der philosophisch stärkste Kontrast zu Multicas menschengesteuertem Zuweisungsmodell.',
+          '[AutoGPT Local Review](/de/power-local-llm/autogpt-local-review) — ein eigener Blick auf ein einzelnes autonomes Agenten-Framework, der philosophisch stärkste Kontrast zu Multicas menschengesteuertem Zuweisungsmodell.',
           '[CrewAI Review](/de/power-local-llm/crewai-review) — die code-first, bibliotheksbasierte Alternative für Teams, die eigene Multi-Agenten-Logik statt eines fertigen Arbeitsbereichs bauen möchten.',
           '[Aider Review](/de/power-local-llm/aider-review) — ein terminalbasiertes Pair-Programming-Tool für eine Entwicklerin, einer der Agenten-CLI-Typen, denen Multica Arbeit zuweisen kann.',
         ],
@@ -704,7 +704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica face aux autres outils d\'orchestration d\'agents',
         content: 'Multica appartient à une catégorie plus large d\'outils pour exécuter ou coordonner des agents IA autonomes. Voici en quoi il diffère de quatre autres outils que PromptQuorum a évalués dans le même domaine — consultez le [Répertoire des logiciels LLM locaux](/fr/directory) pour le catalogue complet.',
         items: [
-          '**[AutoGPT](/fr/power-local-llm/autogpt-local-review-2026)** — un framework d\'agent autonome unique qui planifie et exécute ses propres objectifs multi-étapes ; Multica ne planifie pas d\'objectifs lui-même, il assigne et suit du travail réalisé par des CLI d\'agents distinctes comme Claude Code — les deux résolvent des problèmes différents (poursuite autonome d\'objectifs contre assignation de tâches dirigée par l\'humain).',
+          '**[AutoGPT](/fr/power-local-llm/autogpt-local-review)** — un framework d\'agent autonome unique qui planifie et exécute ses propres objectifs multi-étapes ; Multica ne planifie pas d\'objectifs lui-même, il assigne et suit du travail réalisé par des CLI d\'agents distinctes comme Claude Code — les deux résolvent des problèmes différents (poursuite autonome d\'objectifs contre assignation de tâches dirigée par l\'humain).',
           '**[CrewAI](/fr/power-local-llm/crewai-review)** — une bibliothèque/framework Python pour construire ses propres systèmes multi-agents en code ; Multica est un espace de travail prêt à l\'emploi avec interface et tableau de bord, pas une bibliothèque contre laquelle écrire de la logique d\'agent.',
           '**[Open Interpreter](/fr/power-local-llm/open-interpreter-review)** — un agent local unique qui exécute du code directement sur votre machine via des instructions en langage naturel ; Multica n\'exécute pas de code lui-même, il coordonne et révise le travail réalisé par la CLI d\'agent assignée (potentiellement y compris des outils comme Open Interpreter).',
           '**[Aider](/fr/power-local-llm/aider-review)** — un outil de pair-programming IA en ligne de commande pour un développeur travaillant avec un modèle à la fois ; Multica peut assigner du travail à des outils CLI de type Aider comme l\'un de ses 26 agents pris en charge, mais y ajoute l\'assignation, le suivi et la révision au niveau de l\'équipe.',
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'À lire aussi',
         items: [
           '[Répertoire des logiciels LLM locaux 2026](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, incluant l\'entrée de Multica.',
-          '[Avis AutoGPT Local](/fr/power-local-llm/autogpt-local-review-2026) — un regard dédié sur un framework d\'agent autonome unique, le contraste philosophique le plus net avec le modèle d\'assignation dirigée par l\'humain de Multica.',
+          '[Avis AutoGPT Local](/fr/power-local-llm/autogpt-local-review) — un regard dédié sur un framework d\'agent autonome unique, le contraste philosophique le plus net avec le modèle d\'assignation dirigée par l\'humain de Multica.',
           '[Avis CrewAI](/fr/power-local-llm/crewai-review) — l\'alternative code-first, basée sur une bibliothèque, pour les équipes qui veulent construire leur propre logique multi-agents plutôt que d\'utiliser un espace de travail prêt à l\'emploi.',
           '[Avis Aider](/fr/power-local-llm/aider-review) — un outil de pair-programming en ligne de commande pour un développeur seul, l\'un des types de CLI d\'agents auxquels Multica peut assigner du travail.',
         ],
@@ -961,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica対他のエージェント管理ツール',
         content: 'Multicaは、自律的なAIエージェントを実行・調整するツールという、より広いカテゴリに属しています。PromptQuorumが同分野でレビューした他の4つのツールとの違いは以下の通りです — 完全なカタログは[ローカルLLMソフトウェアディレクトリ](/ja/directory)を参照してください。',
         items: [
-          '**[AutoGPT](/ja/power-local-llm/autogpt-local-review-2026)** — 独自の多段階目標を計画・実行する単一の自律エージェントフレームワーク。Multica自体は目標を計画せず、Claude Codeのような個別のエージェントCLIが行った作業を割り当て・追跡する — 両者は異なる問題(自律的な目標追求 対 人間主導のタスク割り当て)を解決する。',
+          '**[AutoGPT](/ja/power-local-llm/autogpt-local-review)** — 独自の多段階目標を計画・実行する単一の自律エージェントフレームワーク。Multica自体は目標を計画せず、Claude Codeのような個別のエージェントCLIが行った作業を割り当て・追跡する — 両者は異なる問題(自律的な目標追求 対 人間主導のタスク割り当て)を解決する。',
           '**[CrewAI](/ja/power-local-llm/crewai-review)** — コードで独自のマルチエージェントシステムを構築するためのPythonライブラリ/フレームワーク。Multicaはエージェントロジックを書き込む対象のライブラリではなく、UIとダッシュボードを備えた既製のワークスペース。',
           '**[Open Interpreter](/ja/power-local-llm/open-interpreter-review)** — 自然言語の指示を通じて自分のマシン上で直接コードを実行する単一のローカルエージェント。Multica自体はコードを実行せず、割り当てられたエージェントCLI(Open Interpreterのようなツールを含む可能性がある)が行った作業を調整・レビューする。',
           '**[Aider](/ja/power-local-llm/aider-review)** — 一度に1つのモデルで作業する1人の開発者向けの、ターミナルベースのAIペアプログラミングツール。Multicaは、26種類の対応エージェントの1つとしてAiderのようなCLIツールに作業を割り当てられるが、その上にチームレベルの割り当て・追跡・レビューを追加する。',
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — Multicaのディレクトリエントリーを含む、本記事が属するローカルAIツールの完全なカタログ。',
-          '[AutoGPT Localレビュー](/ja/power-local-llm/autogpt-local-review-2026) — 単一の自律エージェントフレームワークを深掘りする記事で、人間主導の割り当てモデルであるMulticaとの思想的な対比が最も鮮明。',
+          '[AutoGPT Localレビュー](/ja/power-local-llm/autogpt-local-review) — 単一の自律エージェントフレームワークを深掘りする記事で、人間主導の割り当てモデルであるMulticaとの思想的な対比が最も鮮明。',
           '[CrewAIレビュー](/ja/power-local-llm/crewai-review) — 既製のワークスペースではなく、独自のマルチエージェントロジックを構築したいチーム向けの、コード中心・ライブラリベースの代替手段。',
           '[Aiderレビュー](/ja/power-local-llm/aider-review) — 1人の開発者向けのターミナルベースのペアプログラミングツールで、Multicaが作業を割り当てられるエージェントCLIの一種。',
         ],
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica与其他智能体编排工具对比',
         content: 'Multica属于运行或协调自主AI智能体这一更广泛的工具类别。以下是它与PromptQuorum在同一领域评测过的另外四款工具的区别——完整目录请参阅[本地LLM软件目录](/zh/directory)。',
         items: [
-          '**[AutoGPT](/zh/power-local-llm/autogpt-local-review-2026)** ——一个自行规划并执行多步骤目标的单体自主智能体框架;Multica本身不规划目标,而是为Claude Code等独立的智能体CLI分配并追踪工作——两者解决的是不同的问题(自主追逐目标 对比 人类主导的任务分配)。',
+          '**[AutoGPT](/zh/power-local-llm/autogpt-local-review)** ——一个自行规划并执行多步骤目标的单体自主智能体框架;Multica本身不规划目标,而是为Claude Code等独立的智能体CLI分配并追踪工作——两者解决的是不同的问题(自主追逐目标 对比 人类主导的任务分配)。',
           '**[CrewAI](/zh/power-local-llm/crewai-review)** ——一个用代码构建自定义多智能体系统的Python库/框架;Multica是一个带有界面和仪表盘的现成工作台,而非供你编写智能体逻辑的库。',
           '**[Open Interpreter](/zh/power-local-llm/open-interpreter-review)** ——一个通过自然语言指令直接在你机器上执行代码的单体本地智能体;Multica本身不执行代码,而是协调并审查被分配任务的智能体CLI(可能包括Open Interpreter这类工具)所完成的工作。',
           '**[Aider](/zh/power-local-llm/aider-review)** ——一个面向单个开发者、一次使用一个模型的终端AI结对编程工具;Multica可以将工作分配给Aider这类CLI工具,作为其支持的26种智能体之一,但在此基础上增加了团队层面的分配、追踪和审查。',
@@ -1280,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[2026本地LLM软件目录](/zh/directory) ——本文所属的本地AI工具完整目录,包含Multica的目录条目。',
-          '[AutoGPT本地评测](/zh/power-local-llm/autogpt-local-review-2026) ——对单体自主智能体框架的专门解读,在理念上与Multica的人类主导分配模式形成最鲜明的对比。',
+          '[AutoGPT本地评测](/zh/power-local-llm/autogpt-local-review) ——对单体自主智能体框架的专门解读,在理念上与Multica的人类主导分配模式形成最鲜明的对比。',
           '[CrewAI评测](/zh/power-local-llm/crewai-review) ——面向希望自行构建多智能体逻辑、而非使用现成工作台的团队的代码优先、基于库的替代方案。',
           '[Aider评测](/zh/power-local-llm/aider-review) ——面向单个开发者的终端结对编程工具,是Multica可以分配任务的智能体CLI类型之一。',
         ],
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica frente a otras herramientas de orquestación de agentes',
         content: 'Multica se ubica en una categoría más amplia de herramientas para ejecutar o coordinar agentes de IA autónomos. Así se diferencia de otras cuatro herramientas que PromptQuorum ha reseñado en el mismo espacio — consulte el [Directorio de Software LLM Local](/es/directory) para el catálogo completo.',
         items: [
-          '**[AutoGPT](/es/power-local-llm/autogpt-local-review-2026)** — un marco de agente autónomo único que planifica y ejecuta sus propios objetivos de varios pasos; Multica no planifica objetivos por sí mismo, sino que asigna y sigue el trabajo realizado por CLI de agentes independientes como Claude Code, así que ambos resuelven problemas distintos (persecución autónoma de objetivos frente a asignación de tareas dirigida por humanos).',
+          '**[AutoGPT](/es/power-local-llm/autogpt-local-review)** — un marco de agente autónomo único que planifica y ejecuta sus propios objetivos de varios pasos; Multica no planifica objetivos por sí mismo, sino que asigna y sigue el trabajo realizado por CLI de agentes independientes como Claude Code, así que ambos resuelven problemas distintos (persecución autónoma de objetivos frente a asignación de tareas dirigida por humanos).',
           '**[CrewAI](/es/power-local-llm/crewai-review)** — una biblioteca/marco de Python para construir sus propios sistemas multiagente en código; Multica es un espacio de trabajo listo para usar con interfaz y panel, no una biblioteca contra la que escribir lógica de agentes.',
           '**[Open Interpreter](/es/power-local-llm/open-interpreter-review)** — un único agente local que ejecuta código directamente en su máquina mediante instrucciones en lenguaje natural; Multica no ejecuta código por sí mismo, sino que coordina y revisa el trabajo realizado por la CLI de agente que se le asigne a una tarea (potencialmente incluyendo herramientas como Open Interpreter).',
           '**[Aider](/es/power-local-llm/aider-review)** — una herramienta de programación en pareja con IA basada en terminal para un desarrollador que trabaja con un modelo a la vez; Multica puede asignar trabajo a herramientas CLI tipo Aider como uno de sus 26 agentes compatibles, pero añade asignación, seguimiento y revisión a nivel de equipo por encima.',
@@ -1537,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Directorio de Software LLM Local 2026](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluyendo la entrada de Multica.',
-          '[Reseña de AutoGPT Local](/es/power-local-llm/autogpt-local-review-2026) — una mirada dedicada a un único marco de agente autónomo, el contraste filosófico más cercano al modelo de asignación dirigida por humanos de Multica.',
+          '[Reseña de AutoGPT Local](/es/power-local-llm/autogpt-local-review) — una mirada dedicada a un único marco de agente autónomo, el contraste filosófico más cercano al modelo de asignación dirigida por humanos de Multica.',
           '[Reseña de CrewAI](/es/power-local-llm/crewai-review) — la alternativa basada en código y biblioteca para equipos que quieren construir su propia lógica multiagente en lugar de usar un espacio de trabajo listo para usar.',
           '[Reseña de Aider](/es/power-local-llm/aider-review) — una herramienta de programación en pareja basada en terminal para un solo desarrollador, uno de los tipos de CLI de agentes a los que Multica puede asignar trabajo.',
         ],
@@ -1732,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica vs. outras ferramentas de orquestração de agentes',
         content: 'O Multica se encaixa em uma categoria mais ampla de ferramentas para executar ou coordenar agentes de IA autônomos. Veja como ele difere de outras quatro ferramentas que a PromptQuorum analisou no mesmo espaço — veja o [Diretório de Software LLM Local](/pt/directory) para o catálogo completo.',
         items: [
-          '**[AutoGPT](/pt/power-local-llm/autogpt-local-review-2026)** — um framework de agente autônomo único que planeja e executa seus próprios objetivos em várias etapas; o Multica não planeja objetivos por conta própria, ele atribui e acompanha trabalho feito por CLIs de agentes separadas como o Claude Code, então os dois resolvem problemas diferentes (busca autônoma de objetivos versus atribuição de tarefas dirigida por humanos).',
+          '**[AutoGPT](/pt/power-local-llm/autogpt-local-review)** — um framework de agente autônomo único que planeja e executa seus próprios objetivos em várias etapas; o Multica não planeja objetivos por conta própria, ele atribui e acompanha trabalho feito por CLIs de agentes separadas como o Claude Code, então os dois resolvem problemas diferentes (busca autônoma de objetivos versus atribuição de tarefas dirigida por humanos).',
           '**[CrewAI](/pt/power-local-llm/crewai-review)** — uma biblioteca/framework Python para construir seus próprios sistemas multiagente em código; o Multica é um workspace pronto para uso, com interface e painel, não uma biblioteca contra a qual você escreve lógica de agentes.',
           '**[Open Interpreter](/pt/power-local-llm/open-interpreter-review)** — um único agente local que executa código diretamente na sua máquina por meio de instruções em linguagem natural; o Multica não executa código por conta própria, ele coordena e revisa o trabalho feito pela CLI de agente atribuída a uma tarefa (potencialmente incluindo ferramentas como o Open Interpreter).',
           '**[Aider](/pt/power-local-llm/aider-review)** — uma ferramenta de programação em pares com IA baseada em terminal para um desenvolvedor trabalhando com um modelo por vez; o Multica pode atribuir trabalho a ferramentas de CLI do tipo Aider como um de seus 26 agentes compatíveis, mas acrescenta atribuição, acompanhamento e revisão no nível da equipe.',
@@ -1794,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Diretório de Software LLM Local 2026](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada do Multica.',
-          '[Análise do AutoGPT Local](/pt/power-local-llm/autogpt-local-review-2026) — um olhar dedicado a um único framework de agente autônomo, o contraste filosófico mais próximo do modelo de atribuição dirigida por humanos do Multica.',
+          '[Análise do AutoGPT Local](/pt/power-local-llm/autogpt-local-review) — um olhar dedicado a um único framework de agente autônomo, o contraste filosófico mais próximo do modelo de atribuição dirigida por humanos do Multica.',
           '[Análise do CrewAI](/pt/power-local-llm/crewai-review) — a alternativa baseada em código e biblioteca para equipes que querem construir sua própria lógica multiagente em vez de usar um workspace pronto.',
           '[Análise do Aider](/pt/power-local-llm/aider-review) — uma ferramenta de programação em pares baseada em terminal para um único desenvolvedor, um dos tipos de CLI de agentes aos quais o Multica pode atribuir trabalho.',
         ],
@@ -1989,7 +1989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica مقابل أدوات تنسيق الوكلاء الأخرى',
         content: 'يندرج Multica ضمن فئة أوسع من أدوات تشغيل أو تنسيق وكلاء الذكاء الاصطناعي المستقلة. إليك كيف يختلف عن أربع أدوات أخرى راجعتها PromptQuorum في المجال نفسه — راجع [دليل برمجيات نماذج اللغة الكبيرة المحلية](/ar/directory) للاطلاع على الكتالوج الكامل.',
         items: [
-          '**[AutoGPT](/ar/power-local-llm/autogpt-local-review-2026)** — إطار عمل لوكيل مستقل واحد يخطط لأهدافه متعددة الخطوات وينفذها بنفسه؛ لا يخطط Multica للأهداف بنفسه، بل يُسند العمل الذي تنجزه واجهات سطر أوامر منفصلة للوكلاء مثل Claude Code ويتابعه — فكلاهما يحل مشكلة مختلفة (سعي مستقل للأهداف مقابل إسناد مهام موجّه بشريًا).',
+          '**[AutoGPT](/ar/power-local-llm/autogpt-local-review)** — إطار عمل لوكيل مستقل واحد يخطط لأهدافه متعددة الخطوات وينفذها بنفسه؛ لا يخطط Multica للأهداف بنفسه، بل يُسند العمل الذي تنجزه واجهات سطر أوامر منفصلة للوكلاء مثل Claude Code ويتابعه — فكلاهما يحل مشكلة مختلفة (سعي مستقل للأهداف مقابل إسناد مهام موجّه بشريًا).',
           '**[CrewAI](/ar/power-local-llm/crewai-review)** — مكتبة/إطار عمل بلغة Python لبناء أنظمة متعددة الوكلاء خاصة بك في الكود؛ Multica مساحة عمل جاهزة بواجهة ولوحة تحكم، وليست مكتبة تكتب منطق الوكلاء بمقابلها.',
           '**[Open Interpreter](/ar/power-local-llm/open-interpreter-review)** — وكيل محلي واحد ينفّذ الكود مباشرة على جهازك عبر تعليمات بلغة طبيعية؛ لا ينفّذ Multica الكود بنفسه، بل ينسّق ويراجع العمل الذي تنجزه واجهة سطر أوامر الوكيل المسندة إليها المهمة (وقد تشمل أدوات مثل Open Interpreter نفسها).',
           '**[Aider](/ar/power-local-llm/aider-review)** — أداة برمجة زوجية بالذكاء الاصطناعي قائمة على الطرفية لمطوّر واحد يعمل بنموذج واحد في كل مرة؛ يمكن لـMultica إسناد العمل إلى أدوات سطر أوامر شبيهة بـAider كأحد وكلائه الـ26 المدعومين، لكنه يضيف فوق ذلك الإسناد والمتابعة والمراجعة على مستوى الفريق.',
@@ -2051,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[دليل برمجيات نماذج اللغة الكبيرة المحلية 2026](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك إدراج Multica.',
-          '[مراجعة AutoGPT المحلي](/ar/power-local-llm/autogpt-local-review-2026) — نظرة مخصصة على إطار عمل وكيل مستقل واحد، وهو التناقض الفلسفي الأقرب لنموذج الإسناد الموجّه بشريًا في Multica.',
+          '[مراجعة AutoGPT المحلي](/ar/power-local-llm/autogpt-local-review) — نظرة مخصصة على إطار عمل وكيل مستقل واحد، وهو التناقض الفلسفي الأقرب لنموذج الإسناد الموجّه بشريًا في Multica.',
           '[مراجعة CrewAI](/ar/power-local-llm/crewai-review) — البديل القائم على الكود والمكتبة للفرق التي تريد بناء منطق متعدد الوكلاء خاص بها بدلًا من استخدام مساحة عمل جاهزة.',
           '[مراجعة Aider](/ar/power-local-llm/aider-review) — أداة برمجة زوجية قائمة على الطرفية لمطوّر واحد، وهي أحد أنواع واجهات سطر أوامر الوكلاء التي يمكن لـMultica إسناد العمل إليها.',
         ],
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Multica 대 다른 에이전트 관리 도구',
         content: 'Multica는 자율 AI 에이전트를 실행하거나 조율하는 더 넓은 범주의 도구에 속한다. PromptQuorum이 같은 영역에서 리뷰한 다른 네 가지 도구와 어떻게 다른지 살펴보자 — 전체 카탈로그는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)를 참고하라.',
         items: [
-          '**[AutoGPT](/ko/power-local-llm/autogpt-local-review-2026)** — 스스로 다단계 목표를 계획하고 실행하는 단일 자율 에이전트 프레임워크; Multica 자체는 목표를 계획하지 않고 Claude Code 같은 별도 에이전트 CLI가 수행한 작업을 배정·추적한다 — 둘은 서로 다른 문제(자율적 목표 추구 대 인간 주도 작업 배정)를 해결한다.',
+          '**[AutoGPT](/ko/power-local-llm/autogpt-local-review)** — 스스로 다단계 목표를 계획하고 실행하는 단일 자율 에이전트 프레임워크; Multica 자체는 목표를 계획하지 않고 Claude Code 같은 별도 에이전트 CLI가 수행한 작업을 배정·추적한다 — 둘은 서로 다른 문제(자율적 목표 추구 대 인간 주도 작업 배정)를 해결한다.',
           '**[CrewAI](/ko/power-local-llm/crewai-review)** — 코드로 자체 멀티 에이전트 시스템을 구축하는 Python 라이브러리/프레임워크; Multica는 에이전트 로직을 작성해 넣는 라이브러리가 아니라 UI와 대시보드를 갖춘 완성형 워크스페이스다.',
           '**[Open Interpreter](/ko/power-local-llm/open-interpreter-review)** — 자연어 지시를 통해 사용자의 기기에서 직접 코드를 실행하는 단일 로컬 에이전트; Multica 자체는 코드를 실행하지 않고, 작업이 배정된 에이전트 CLI(경우에 따라 Open Interpreter 같은 도구도 포함될 수 있음)가 수행한 작업을 조율하고 검토한다.',
           '**[Aider](/ko/power-local-llm/aider-review)** — 한 번에 한 모델로 작업하는 개발자 한 명을 위한 터미널 기반 AI 페어 프로그래밍 도구; Multica는 지원하는 26종 에이전트 중 하나로 Aider 같은 CLI 도구에 작업을 배정할 수 있지만, 그 위에 팀 차원의 배정·추적·검토 기능을 더한다.',
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[2026 로컬 LLM 소프트웨어 디렉터리](/ko/directory) — Multica의 디렉터리 항목을 포함해 이 글이 속한 로컬 AI 도구 전체 카탈로그.',
-          '[AutoGPT 로컬 리뷰](/ko/power-local-llm/autogpt-local-review-2026) — 단일 자율 에이전트 프레임워크를 다룬 전용 리뷰로, Multica의 인간 주도 배정 모델과 철학적으로 가장 뚜렷하게 대비된다.',
+          '[AutoGPT 로컬 리뷰](/ko/power-local-llm/autogpt-local-review) — 단일 자율 에이전트 프레임워크를 다룬 전용 리뷰로, Multica의 인간 주도 배정 모델과 철학적으로 가장 뚜렷하게 대비된다.',
           '[CrewAI 리뷰](/ko/power-local-llm/crewai-review) — 완성형 워크스페이스 대신 자체 멀티 에이전트 로직을 구축하고 싶은 팀을 위한 코드 중심의 라이브러리 기반 대안.',
           '[Aider 리뷰](/ko/power-local-llm/aider-review) — 개발자 한 명을 위한 터미널 기반 페어 프로그래밍 도구로, Multica가 작업을 배정할 수 있는 에이전트 CLI 유형 중 하나.',
         ],
