@@ -2555,11 +2555,11 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "oriveo-review",
-        "title": "Oriveo Review: Bring-Your-Own-Key Multi-Model AI Chat",
-        "url": "/power-local-llm/oriveo-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 20,
@@ -17334,14 +17334,6 @@
         "tier": "about"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "weaviate-review",
-        "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
-        "url": "/power-local-llm/weaviate-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
         "cluster": "local-llms",
         "slug": "best-vector-database-2026",
         "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
@@ -17372,6 +17364,14 @@
         "url": "/power-local-llm/txtai-embedded-vector-database-review",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-rag-frameworks-for-mac",
+        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 25,
