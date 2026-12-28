@@ -3489,6 +3489,7 @@
   ],
   "open-wispr": [
     "arara-voice",
+    "heynixi",
     "voxkey",
     "writher"
   ],
@@ -4637,6 +4638,7 @@
     "dictate-keyboard",
     "enviouswispr",
     "futo-voice-input",
+    "heynixi",
     "hitoku-draft",
     "hovor",
     "hyperwhisper",
@@ -5046,6 +5048,7 @@
     "dictus-desktop",
     "enviouswispr",
     "freeflow",
+    "heynixi",
     "hitoku-draft",
     "holdspeak",
     "hovor",
@@ -5127,6 +5130,7 @@
   "weesper-neon-flow": [
     "amical",
     "dictaflow",
+    "heynixi",
     "sprich",
     "univocal"
   ],

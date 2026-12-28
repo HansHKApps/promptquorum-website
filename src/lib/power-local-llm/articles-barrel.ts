@@ -918,6 +918,7 @@ import { article as a_avibe_review } from './articles/avibe-review'
 import { article as a_dagu_review } from './articles/dagu-review'
 import { article as a_compunity_review } from './articles/compunity-review'
 import { article as a_dictaflow_review } from './articles/dictaflow-review'
+import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
 import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
 import { article as a_ilastik_review } from './articles/ilastik-review'
@@ -2431,6 +2432,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'dagu-review': a_dagu_review,
   'compunity-review': a_compunity_review,
   'dictaflow-review': a_dictaflow_review,
+  'heynixi-review': a_heynixi_review,
   'martinloop-review': a_martinloop_review,
   'vigil-soc-review': a_vigil_soc_review,
   'ilastik-review': a_ilastik_review,

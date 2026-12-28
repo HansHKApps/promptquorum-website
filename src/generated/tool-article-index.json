@@ -6275,6 +6275,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "waveprompt-review",
         "title": "WavePrompt Review: Free, but Needs 16 GB RAM, 10 GB Disk",
         "url": "/power-local-llm/waveprompt-review",
@@ -6336,17 +6344,9 @@
         "url": "/power-local-llm/best-local-ai-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-chat-apps-for-linux",
-        "title": "Best Local AI Chat Apps for Linux: 8 Picks for Flatpak, AppImage and Docker",
-        "url": "/power-local-llm/best-local-ai-chat-apps-for-linux",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 572,
+    "totalCount": 573,
     "capped": true
   },
   "Piper TTS": {
@@ -20040,6 +20040,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
@@ -20102,17 +20110,9 @@
         "url": "/power-local-llm/best-local-ai-chat-apps-offline",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-chat-apps",
-        "title": "Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser",
-        "url": "/power-local-llm/best-local-ai-chat-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 603,
+    "totalCount": 604,
     "capped": true
   },
   "Qdrant": {
@@ -25089,6 +25089,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-dictation-apps-compared",
         "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
         "url": "/power-local-llm/local-ai-dictation-apps-compared",
@@ -25126,17 +25134,9 @@
         "url": "/power-local-llm/freeflow-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hitoku-draft-review",
-        "title": "Hitoku Draft Is Apple Silicon Only: Build the GPL-3.0 Source or Get the Download",
-        "url": "/power-local-llm/hitoku-draft-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Superwhisper": {
@@ -25489,6 +25489,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "openwhisper-review",
         "title": "OpenWhisper Review: Which Features Send Data Out",
         "url": "/power-local-llm/openwhisper-review",
@@ -25512,7 +25520,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "LocalText2Voice": {
@@ -29005,6 +29013,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictaflow-review",
         "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
         "url": "/power-local-llm/dictaflow-review",
@@ -29020,7 +29036,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Whispy": {
@@ -34213,6 +34229,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "HeyNixi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "MartinLoop": {
@@ -50493,6 +50523,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-28",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "waveprompt-review",
         "title": "WavePrompt Review: Free, but Needs 16 GB RAM, 10 GB Disk",
         "url": "/power-local-llm/waveprompt-review",
@@ -50554,17 +50592,9 @@
         "url": "/power-local-llm/dontkeep-review",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "keysay-review",
-        "title": "KeySay Review: Full Access and Daily Free Minutes",
-        "url": "/power-local-llm/keysay-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 1066,
+    "totalCount": 1067,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
