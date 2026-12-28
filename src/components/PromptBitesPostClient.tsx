@@ -244,7 +244,7 @@ function GoDeeper({ parentArticle, siblingBites, siblingTitles, lang }: {
 // 2026-09-13 auditing the same bug class in the directory's review links).
 // External links (http/https) and same-page anchors (#...) are left as-is.
 function localizeHref(url: string, lang: Language): string {
-  if (lang === 'en' || !url.startsWith('/') || url.startsWith(`/${lang}/`)) return url
+  if (lang === 'en' || !url.startsWith('/') || /^\/(de|fr|ja|zh|es|pt|ar|ko)([\/#?]|$)/.test(url)) return url
   if (url.includes('#')) {
     const [basePath, anchor] = url.split('#')
     return `/${lang}${basePath}#${anchor}`

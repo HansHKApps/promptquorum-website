@@ -729,7 +729,7 @@ function renderInlineLinksNoBold(text: string, lang: Language = 'en', codeDone =
       }
       // Internal links: use Next.js Link with language path prefix
       let finalUrl = url
-      if (lang !== 'en' && url.startsWith('/') && !url.startsWith('/author/') && !url.includes('?lang=') && !url.startsWith(`/${lang}/`)) {
+      if (lang !== 'en' && url.startsWith('/') && !url.startsWith('/author/') && !url.includes('?lang=') && !/^\/(de|fr|ja|zh|es|pt|ar|ko)([\/#?]|$)/.test(url)) {
         // Prepend language prefix before anchor fragment (#) if present
         if (url.includes('#')) {
           const [basePath, anchor] = url.split('#')
@@ -1110,7 +1110,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, slug, isGlossary, te
               return (
                 <li key={i} className="flex gap-3 text-text-secondary">
                   <span className={`flex-shrink-0 w-2 h-2 rounded-full mt-2 ${colors.dot}`} />
-                  <span className="leading-relaxed">{renderInlineLinks(itemText)}</span>
+                  <span className="leading-relaxed">{renderInlineLinks(itemText, lang)}</span>
                 </li>
               );
             })}
@@ -1131,7 +1131,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, slug, isGlossary, te
                   {i + 1}
                 </span>
                 <div className="leading-relaxed pt-0.5">
-                  <span className="font-semibold">{renderInlineLinks(title)}</span>
+                  <span className="font-semibold">{renderInlineLinks(title, lang)}</span>
                   {whyItMatters && (
                     <>
                       <br />

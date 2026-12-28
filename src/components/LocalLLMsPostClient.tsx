@@ -311,7 +311,7 @@ function renderInlineLinksNoBold(
       }
       // Internal links: use Next.js Link with language path prefix
       let finalUrl = url
-      if (lang !== 'en' && url.startsWith('/') && !url.startsWith('/author/') && !url.includes('?lang=') && !url.startsWith(`/${lang}/`)) {
+      if (lang !== 'en' && url.startsWith('/') && !url.startsWith('/author/') && !url.includes('?lang=') && !/^\/(de|fr|ja|zh|es|pt|ar|ko)([\/#?]|$)/.test(url)) {
         if (url.includes('#')) {
           const [basePath, anchor] = url.split('#')
           finalUrl = `/${lang}${basePath}#${anchor}`
