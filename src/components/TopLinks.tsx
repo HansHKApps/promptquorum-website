@@ -28,7 +28,7 @@ export function TopLinks({ lang }: { lang: string }) {
   return (
     <nav aria-label={HEADING[lang] ?? HEADING.en} className="my-4">
       <p className="text-sm font-semibold text-text-primary mb-2">{HEADING[lang] ?? HEADING.en}</p>
-      <ul className="grid gap-3 sm:grid-cols-3">
+      <ul className="grid gap-3 sm:grid-cols-3 items-start">
         {items.map((item) => (
           <li key={item.href}>
             <Link

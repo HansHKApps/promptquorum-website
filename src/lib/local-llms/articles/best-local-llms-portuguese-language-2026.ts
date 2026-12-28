@@ -1324,7 +1324,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura relacionada',
         items: [
           '[Conformidade com a LGPD usando LLMs locais (Brasil 2026)](/pt/local-llms/local-llm-lgpd-compliance-brazil) — Como os LLMs locais simplificam a conformidade de dados com a LGPD',
-          '[Melhores LLMs locais para português do Brasil — Versão em Português](/pt/local-llms/best-local-llms-portuguese-language)',
           '[LLMs locais multilíngues](/pt/local-llms/multilingual-local-llms) — Guia para rodar LLMs em vários idiomas',
           '[O que são LLMs locais?](/pt/local-llms/what-are-local-llms)',
           '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama)',

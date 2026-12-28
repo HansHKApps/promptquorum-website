@@ -3676,7 +3676,6 @@ schema: {
             '[Melhor GPU para Inferência de LLM Local Abaixo de $500 (2026)](/pt/local-llms/best-gpu-for-llm-inference-under-500) -- RTX 4060 Ti 16 GB vs RX 7900 GRE: classificadas por tok/sec por dólar.',
             '[Melhor Montagem de Estação de Trabalho de IA para LLM Local (2026)](/pt/power-local-llm/best-workstation-build-local-ai) -- Lista completa de componentes para inferência 70B: GPU, CPU, RAM, PSU.',
             '[Requisitos de Hardware Local do DeepSeek v3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) -- VRAM mínima para rodar o DeepSeek v3 completo e as variantes quantizadas.',
-            '[Local LLM Hardware Guide(English)](/local-llms/local-llm-hardware-guide) — versão em inglês deste guia',
             '[Melhor modelo de raciocínio local 2026: DeepSeek-R1 Distills classificados](/pt/local-llms/best-local-reasoning-model-deepseek-r1) — Qual distill DeepSeek-R1 se adapta ao seu nível de hardware — 7B a 70B — com benchmarks e configuração do Ollama.',
             '[MRAM e Computação em Memória: O próximo salto para IA em dispositivo?](/pt/local-llms/mram-in-memory-computing-local-ai) -- MRAM e computação em memória para IA',
             '[Alugar uma GPU na nuvem por hora](/pt/power-local-llm/best-cloud-gpu-providers) -- Provedores de aluguel de GPU comparados, para testar uma placa maior antes de comprar.',

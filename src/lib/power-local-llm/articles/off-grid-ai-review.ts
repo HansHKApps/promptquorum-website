@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['App', 'Platforms', 'Price', 'Key difference'],
         rows: [
-          { 'App': '**[Off Grid AI](/power-local-llm/off-grid-ai-review)**', 'Platforms': 'iOS/Android/macOS/Windows/Linux', 'Price': 'Free (Pro optional)', 'Key difference': 'Open core, five platforms, local API on desktop.' },
+          { 'App': '**Off Grid AI**', 'Platforms': 'iOS/Android/macOS/Windows/Linux', 'Price': 'Free (Pro optional)', 'Key difference': 'Open core, five platforms, local API on desktop.' },
           { 'App': '**[Private LLM](/power-local-llm/private-llm-review)**', 'Platforms': 'iPhone/iPad/Mac', 'Price': '$4.99 one-time', 'Key difference': 'Closed source, Apple-only, curated model catalog.' },
           { 'App': '**[PocketPal AI](/power-local-llm/pocketpal-ai-review)**', 'Platforms': 'iOS/Android', 'Price': 'Free', 'Key difference': 'Open source (MIT), mobile-only, no desktop app.' },
           { 'App': '**[Enclave AI](/power-local-llm/enclave-ai-review)**', 'Platforms': 'iPhone/iPad/Mac', 'Price': 'Free (IAP)', 'Key difference': 'Apple-only local chat app; compare model libraries directly.' },
@@ -572,7 +572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['App', 'Plattformen', 'Preis', 'Wichtigster Unterschied'],
         rows: [
-          { 'App': '**[Off Grid AI](/de/power-local-llm/off-grid-ai-review)**', 'Plattformen': 'iOS/Android/macOS/Windows/Linux', 'Preis': 'Kostenlos (Pro optional)', 'Wichtigster Unterschied': 'Open Core, fünf Plattformen, lokale API am Desktop.' },
+          { 'App': '**Off Grid AI**', 'Plattformen': 'iOS/Android/macOS/Windows/Linux', 'Preis': 'Kostenlos (Pro optional)', 'Wichtigster Unterschied': 'Open Core, fünf Plattformen, lokale API am Desktop.' },
           { 'App': '**[Private LLM](/de/power-local-llm/private-llm-review)**', 'Plattformen': 'iPhone/iPad/Mac', 'Preis': '4,99 $ einmalig', 'Wichtigster Unterschied': 'Closed Source, nur Apple, kuratierter Modellkatalog.' },
           { 'App': '**[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)**', 'Plattformen': 'iOS/Android', 'Preis': 'Kostenlos', 'Wichtigster Unterschied': 'Open Source (MIT), nur mobil, keine Desktop-App.' },
           { 'App': '**[Enclave AI](/de/power-local-llm/enclave-ai-review)**', 'Plattformen': 'iPhone/iPad/Mac', 'Preis': 'Kostenlos (In-App-Käufe)', 'Wichtigster Unterschied': 'Lokale Chat-App nur für Apple-Geräte; Modellbibliotheken direkt vergleichen.' },
@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Application', 'Plateformes', 'Prix', 'Différence clé'],
         rows: [
-          { 'Application': '**[Off Grid AI](/fr/power-local-llm/off-grid-ai-review)**', 'Plateformes': 'iOS/Android/macOS/Windows/Linux', 'Prix': 'Gratuit (Pro facultatif)', 'Différence clé': 'Open core, cinq plateformes, API locale sur bureau.' },
+          { 'Application': '**Off Grid AI**', 'Plateformes': 'iOS/Android/macOS/Windows/Linux', 'Prix': 'Gratuit (Pro facultatif)', 'Différence clé': 'Open core, cinq plateformes, API locale sur bureau.' },
           { 'Application': '**[Private LLM](/fr/power-local-llm/private-llm-review)**', 'Plateformes': 'iPhone/iPad/Mac', 'Prix': '4,99 $ une fois', 'Différence clé': 'Code fermé, Apple uniquement, catalogue de modèles sélectionnés.' },
           { 'Application': '**[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)**', 'Plateformes': 'iOS/Android', 'Prix': 'Gratuit', 'Différence clé': 'Open source (MIT), mobile uniquement, pas d\'application de bureau.' },
           { 'Application': '**[Enclave AI](/fr/power-local-llm/enclave-ai-review)**', 'Plateformes': 'iPhone/iPad/Mac', 'Prix': 'Gratuit (achats intégrés)', 'Différence clé': 'Application de chat local réservée aux appareils Apple ; comparez directement les bibliothèques de modèles.' },
@@ -1234,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['App', 'Plataformas', 'Precio', 'Diferencia clave'],
         rows: [
-          { 'App': '**[Off Grid AI](/es/power-local-llm/off-grid-ai-review)**', 'Plataformas': 'iOS/Android/macOS/Windows/Linux', 'Precio': 'Gratis (Pro opcional)', 'Diferencia clave': 'Open core, cinco plataformas, API local en escritorio.' },
+          { 'App': '**Off Grid AI**', 'Plataformas': 'iOS/Android/macOS/Windows/Linux', 'Precio': 'Gratis (Pro opcional)', 'Diferencia clave': 'Open core, cinco plataformas, API local en escritorio.' },
           { 'App': '**[Private LLM](/es/power-local-llm/private-llm-review)**', 'Plataformas': 'iPhone/iPad/Mac', 'Precio': '4,99 USD una vez', 'Diferencia clave': 'Código cerrado, solo Apple, catálogo de modelos curado.' },
           { 'App': '**[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)**', 'Plataformas': 'iOS/Android', 'Precio': 'Gratis', 'Diferencia clave': 'Código abierto (MIT), solo móvil, sin app de escritorio.' },
           { 'App': '**[Enclave AI](/es/power-local-llm/enclave-ai-review)**', 'Plataformas': 'iPhone/iPad/Mac', 'Precio': 'Gratis (compras dentro de la app)', 'Diferencia clave': 'App de chat local solo para dispositivos Apple; compara directamente las bibliotecas de modelos.' },
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['App', 'Plataformas', 'Preço', 'Diferença-chave'],
         rows: [
-          { 'App': '**[Off Grid AI](/pt/power-local-llm/off-grid-ai-review)**', 'Plataformas': 'iOS/Android/macOS/Windows/Linux', 'Preço': 'Grátis (Pro opcional)', 'Diferença-chave': 'Open core, cinco plataformas, API local no desktop.' },
+          { 'App': '**Off Grid AI**', 'Plataformas': 'iOS/Android/macOS/Windows/Linux', 'Preço': 'Grátis (Pro opcional)', 'Diferença-chave': 'Open core, cinco plataformas, API local no desktop.' },
           { 'App': '**[Private LLM](/pt/power-local-llm/private-llm-review)**', 'Plataformas': 'iPhone/iPad/Mac', 'Preço': 'US$ 4,99 uma vez', 'Diferença-chave': 'Código fechado, só Apple, catálogo de modelos curado.' },
           { 'App': '**[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)**', 'Plataformas': 'iOS/Android', 'Preço': 'Grátis', 'Diferença-chave': 'Código aberto (MIT), só móvel, sem app para desktop.' },
           { 'App': '**[Enclave AI](/pt/power-local-llm/enclave-ai-review)**', 'Plataformas': 'iPhone/iPad/Mac', 'Preço': 'Grátis (compras no app)', 'Diferença-chave': 'App de chat local só para dispositivos Apple; compare as bibliotecas de modelos diretamente.' },
@@ -1896,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['アプリ', 'プラットフォーム', '価格', '主な違い'],
         rows: [
-          { 'アプリ': '**[Off Grid AI](/ja/power-local-llm/off-grid-ai-review)**', 'プラットフォーム': 'iOS/Android/macOS/Windows/Linux', '価格': '無料（Proは任意）', '主な違い': 'オープンコア、5プラットフォーム、デスクトップにローカルAPI。' },
+          { 'アプリ': '**Off Grid AI**', 'プラットフォーム': 'iOS/Android/macOS/Windows/Linux', '価格': '無料（Proは任意）', '主な違い': 'オープンコア、5プラットフォーム、デスクトップにローカルAPI。' },
           { 'アプリ': '**[Private LLM](/ja/power-local-llm/private-llm-review)**', 'プラットフォーム': 'iPhone/iPad/Mac', '価格': '$4.99（買い切り）', '主な違い': 'クローズドソース、Apple専用、厳選モデルのカタログ。' },
           { 'アプリ': '**[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)**', 'プラットフォーム': 'iOS/Android', '価格': '無料', '主な違い': 'オープンソース（MIT）、モバイル専用、デスクトップ版なし。' },
           { 'アプリ': '**[Enclave AI](/ja/power-local-llm/enclave-ai-review)**', 'プラットフォーム': 'iPhone/iPad/Mac', '価格': '無料（アプリ内課金あり）', '主な違い': 'Apple端末専用のローカルチャットアプリ。モデルライブラリを直接比較。' },
@@ -2227,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['应用', '平台', '价格', '关键区别'],
         rows: [
-          { '应用': '**[Off Grid AI](/zh/power-local-llm/off-grid-ai-review)**', '平台': 'iOS/Android/macOS/Windows/Linux', '价格': '免费（Pro可选）', '关键区别': '开放核心，五个平台，桌面端含本地API。' },
+          { '应用': '**Off Grid AI**', '平台': 'iOS/Android/macOS/Windows/Linux', '价格': '免费（Pro可选）', '关键区别': '开放核心，五个平台，桌面端含本地API。' },
           { '应用': '**[Private LLM](/zh/power-local-llm/private-llm-review)**', '平台': 'iPhone/iPad/Mac', '价格': '$4.99一次性', '关键区别': '闭源，仅限Apple，精选模型目录。' },
           { '应用': '**[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)**', '平台': 'iOS/Android', '价格': '免费', '关键区别': '开源（MIT），仅限移动端，无桌面版。' },
           { '应用': '**[Enclave AI](/zh/power-local-llm/enclave-ai-review)**', '平台': 'iPhone/iPad/Mac', '价格': '免费（含应用内购买）', '关键区别': '仅限 Apple 设备的本地聊天应用；可直接对比模型库。' },
@@ -2558,7 +2558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['التطبيق', 'المنصات', 'السعر', 'الفرق الرئيسي'],
         rows: [
-          { 'التطبيق': '**[Off Grid AI](/ar/power-local-llm/off-grid-ai-review)**', 'المنصات': 'iOS/Android/macOS/Windows/Linux', 'السعر': 'مجاني (Pro اختياري)', 'الفرق الرئيسي': 'نواة مفتوحة، خمس منصات، وAPI محلية على سطح المكتب.' },
+          { 'التطبيق': '**Off Grid AI**', 'المنصات': 'iOS/Android/macOS/Windows/Linux', 'السعر': 'مجاني (Pro اختياري)', 'الفرق الرئيسي': 'نواة مفتوحة، خمس منصات، وAPI محلية على سطح المكتب.' },
           { 'التطبيق': '**[Private LLM](/ar/power-local-llm/private-llm-review)**', 'المنصات': 'iPhone/iPad/Mac', 'السعر': '4.99 دولارات مرة واحدة', 'الفرق الرئيسي': 'مغلق المصدر، لأجهزة Apple فقط، وفهرس نماذج منتقى.' },
           { 'التطبيق': '**[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)**', 'المنصات': 'iOS/Android', 'السعر': 'مجاني', 'الفرق الرئيسي': 'مفتوح المصدر (MIT)، للجوال فقط، بلا تطبيق لسطح المكتب.' },
           { 'التطبيق': '**[Enclave AI](/ar/power-local-llm/enclave-ai-review)**', 'المنصات': 'iPhone/iPad/Mac', 'السعر': 'مجاني (مع مشتريات داخل التطبيق)', 'الفرق الرئيسي': 'تطبيق دردشة محلي لأجهزة Apple فقط؛ قارن مكتبات النماذج مباشرة.' },
@@ -2889,7 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['앱', '플랫폼', '가격', '핵심 차이'],
         rows: [
-          { '앱': '**[Off Grid AI](/ko/power-local-llm/off-grid-ai-review)**', '플랫폼': 'iOS/Android/macOS/Windows/Linux', '가격': '무료(Pro 선택)', '핵심 차이': '오픈 코어, 다섯 플랫폼, 데스크톱에 로컬 API.' },
+          { '앱': '**Off Grid AI**', '플랫폼': 'iOS/Android/macOS/Windows/Linux', '가격': '무료(Pro 선택)', '핵심 차이': '오픈 코어, 다섯 플랫폼, 데스크톱에 로컬 API.' },
           { '앱': '**[Private LLM](/ko/power-local-llm/private-llm-review)**', '플랫폼': 'iPhone/iPad/Mac', '가격': '$4.99 일시불', '핵심 차이': '비공개 소스, Apple 전용, 큐레이션된 모델 카탈로그.' },
           { '앱': '**[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)**', '플랫폼': 'iOS/Android', '가격': '무료', '핵심 차이': '오픈소스(MIT), 모바일 전용, 데스크톱 앱 없음.' },
           { '앱': '**[Enclave AI](/ko/power-local-llm/enclave-ai-review)**', '플랫폼': 'iPhone/iPad/Mac', '가격': '무료(인앱 구매 있음)', '핵심 차이': 'Apple 기기 전용 로컬 채팅 앱. 모델 라이브러리를 직접 비교.' },

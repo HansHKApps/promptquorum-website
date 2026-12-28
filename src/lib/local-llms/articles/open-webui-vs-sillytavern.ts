@@ -478,7 +478,6 @@ schema: {
             '[Lokales LLM vs. Cloud-API](/de/local-llms/local-llms-vs-cloud-apis) — Wann lokale Modelle und wann Cloud-APIs die bessere Wahl sind.',
             '[Beste lokale LLMs für kreatives Schreiben](/de/local-llms/best-local-llms-for-creative-writing) — Top-Modelle für Fiktion, Charakterschreiben und Rollenspiel.',
             '[Lokaler LLM-Entwickler-Stack](/de/local-llms/local-llm-developer-stack) — Vollständiger 3-stufiger Stack für den Aufbau auf Ihrem lokalen LLM-Frontend.',
-            '[Open WebUI vs SillyTavern](/local-llms/open-webui-vs-sillytavern) — Diese Seite (Englisch).',
           ],
         },
         sources: {
@@ -705,7 +704,6 @@ schema: {
             '[LLM local vs API cloud](/fr/local-llms/local-llms-vs-cloud-apis) — Quand choisir les modèles locaux ou les API cloud.',
             '[Meilleurs LLM locaux pour l\'écriture créative](/fr/local-llms/best-local-llms-for-creative-writing) — Modèles recommandés pour la fiction, les personnages et le roleplay.',
             '[Stack LLM local pour développeurs](/fr/local-llms/local-llm-developer-stack) — Stack complet en 3 niveaux (CLI → API → production).',
-            '[Open WebUI vs SillyTavern](/local-llms/open-webui-vs-sillytavern) — Cette page (anglais).',
           ],
         },
         sources: {

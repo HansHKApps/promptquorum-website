@@ -392,7 +392,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura relacionada',
         items: [
           '[Melhores LLMs Locais para Português Brasileiro (2026)](/pt/local-llms/best-local-llms-portuguese-language) — Quais modelos lidam com PT-BR e como rodá-los',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[Checklist de Segurança e Privacidade de LLM Local](/pt/local-llms/local-llm-security-privacy-checklist) — Como proteger uma implementação de IA local',
           '[Conformidade Corporativa: GDPR, HIPAA, SOC2](/pt/local-llms/enterprise-compliance-local-llms) — Como os LLMs locais se enquadram em outros marcos regulatórios',
           '[O que são LLMs locais?](/pt/local-llms/what-are-local-llms)',
@@ -618,7 +617,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Lektüre',
         items: [
           '[Beste lokale LLMs für brasilianisches Portugiesisch (2026)](/de/local-llms/best-local-llms-portuguese-language) — Welche Modelle mit PT-BR umgehen und wie man sie betreibt',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[Checkliste für Sicherheit und Datenschutz lokaler LLMs](/de/local-llms/local-llm-security-privacy-checklist) — Härtung einer lokalen KI-Bereitstellung',
           '[Unternehmens-Compliance: GDPR, HIPAA, SOC2](/de/local-llms/enterprise-compliance-local-llms) — Wie lokale LLMs zu anderen regulatorischen Rahmen passen',
@@ -845,7 +843,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Mejores LLMs locales para portugués brasileño (2026)](/es/local-llms/best-local-llms-portuguese-language) — Qué modelos manejan PT-BR y cómo ejecutarlos',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[Lista de verificación de seguridad y privacidad de LLM local](/es/local-llms/local-llm-security-privacy-checklist) — Cómo proteger un despliegue de IA local',
           '[Cumplimiento empresarial: GDPR, HIPAA, SOC2](/es/local-llms/enterprise-compliance-local-llms) — Cómo los LLMs locales encajan en otros marcos regulatorios',
@@ -1071,7 +1068,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Meilleurs LLM locaux pour le portugais brésilien (2026)](/fr/local-llms/best-local-llms-portuguese-language) — Quels modèles gèrent le PT-BR et comment les exécuter',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[Checklist de sécurité et de confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist) — Renforcer un déploiement d\'IA locale',
           '[Conformité d\'entreprise : RGPD, HIPAA, SOC2](/fr/local-llms/enterprise-compliance-local-llms) — Comment les LLM locaux s\'inscrivent dans d\'autres cadres réglementaires',
@@ -1297,7 +1293,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[ブラジルポルトガル語向けの最良のローカルLLM（2026）](/ja/local-llms/best-local-llms-portuguese-language) — どのモデルがPT-BRに対応し、どう実行するか',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[ローカルLLMのセキュリティとプライバシーのチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist) — ローカルAI導入の堅牢化',
           '[エンタープライズコンプライアンス：GDPR、HIPAA、SOC2](/ja/local-llms/enterprise-compliance-local-llms) — ローカルLLMが他の規制枠組みにどう対応するか',
@@ -1523,7 +1518,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[面向巴西葡萄牙语的最佳本地 LLM（2026）](/zh/local-llms/best-local-llms-portuguese-language) — 哪些模型能处理 PT-BR以及如何运行它们',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[本地 LLM 安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist) — 加固本地 AI 部署',
           '[企业合规：GDPR、HIPAA、SOC2](/zh/local-llms/enterprise-compliance-local-llms) — 本地 LLM 如何对应其他监管框架',
@@ -1749,7 +1743,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[أفضل نماذج LLM المحلية للبرتغالية البرازيلية (2026)](/ar/local-llms/best-local-llms-portuguese-language) — أي النماذج تتعامل مع PT-BR وكيفية تشغيلها',
-          '[Local AI and LGPD — English Version](/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[قائمة تحقق أمان وخصوصية LLM المحلي](/ar/local-llms/local-llm-security-privacy-checklist) — تعزيز نشر الذكاء الاصطناعي المحلي',
           '[الامتثال المؤسسي: GDPR وHIPAA وSOC2](/ar/local-llms/enterprise-compliance-local-llms) — كيف تتوافق نماذج LLM المحلية مع أطر تنظيمية أخرى',
@@ -1975,7 +1968,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[브라질 포르투갈어를 위한 최고의 로컬 LLM (2026)](/ko/local-llms/best-local-llms-portuguese-language) — 어떤 모델이 PT-BR을 처리하며 어떻게 실행하는가',
-          '[Local AI and LGPD — English Version](/ko/local-llms/local-llm-lgpd-compliance-brazil)',
           '[IA Local e LGPD — Versão em Português](/pt/local-llms/local-llm-lgpd-compliance-brazil)',
           '[로컬 LLM 보안 및 개인정보 보호 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) — 로컬 AI 배포 강화하기',
           '[엔터프라이즈 규정 준수: GDPR, HIPAA, SOC2](/ko/local-llms/enterprise-compliance-local-llms) — 로컬 LLM이 다른 규제 프레임워크에 어떻게 대응하는가',

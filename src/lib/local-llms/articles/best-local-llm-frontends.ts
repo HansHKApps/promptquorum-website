@@ -3341,7 +3341,6 @@ schema: {
             '[API local de LLM compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- Como usar a API diretamente do código.',
             '[LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- Integrações com o VS Code.',
             `[Diretório de software para LLMs locais](/pt/directory) -- ${TOTAL_APP_COUNT} ferramentas entre runtimes, apps desktop, RAG, programação e agentes, cada uma com descrição, licença e link.`,
-            '[Best Local LLM Frontends (English)](/local-llms/best-local-llm-frontends) — versão em inglês deste guia',
             '[Hollama](/pt/power-local-llm/hollama-review) — Pequena interface de chat de código aberto para Ollama e servidores compatíveis com OpenAI: navegador, app de desktop ou Docker.',
             '[Ollama Client](/pt/power-local-llm/ollama-client-review) — Extensão de navegador MIT gratuita para Chrome, Edge, Brave e Firefox que conversa com modelos locais do Ollama, LM Studio ou llama.cpp, com arquivos, RAG e pesquisa na web opcional.',
             '[Alpaca](/pt/power-local-llm/alpaca-review) — Cliente de chat de desktop GNOME gratuito e de código aberto (GPL-3.0) para o Ollama e APIs de nuvem, instalado como Flatpak pelo Flathub.',

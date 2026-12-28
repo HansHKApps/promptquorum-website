@@ -22,12 +22,20 @@ type Meta = Record<string, string[]>
 const PLAN: Record<string, string[]> = plan
 const META: Record<string, Meta> = { en, de, fr, ja, zh, es, pt, ar, ko }
 
+// Vary the wording: about half of the source pages show the part of the title before the subtitle.
+function cardTitle(title: string, key: string): string {
+  const short = title.split(/[:：]| [—–|] | \(|（/)[0].trim()
+  let hash = 0
+  for (const ch of key) hash = (hash * 31 + ch.charCodeAt(0)) | 0
+  return hash % 2 !== 0 && short.length >= 10 ? short : title
+}
+
 export function getTopLinks(cluster: string, slug: string, lang: string): TopLink[] {
   const meta = META[lang]
   if (!meta) return []
   const prefix = lang === 'en' ? '' : `/${lang}`
   return (PLAN[`/${cluster}/${slug}`] ?? []).flatMap((path) => {
     const entry = meta[path]
-    return entry ? [{ href: `${prefix}${path}`, title: entry[0], image: entry[1] }] : []
+    return entry ? [{ href: `${prefix}${path}`, title: cardTitle(entry[0], `${cluster}/${slug}>${path}`), image: entry[1] }] : []
   })
 }

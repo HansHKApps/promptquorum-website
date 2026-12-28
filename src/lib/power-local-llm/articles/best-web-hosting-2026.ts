@@ -586,7 +586,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Cloud-GPU-Anbieter in der EU im DSGVO-Kontext vergleichen](/de/local-llms/eu-cloud-gpu-gdpr) — Hetzner, IONOS GPU Cloud und andere EU-native GPU-Anbieter für KI-Workloads, unabhängig vom Webhosting.',
           '[Cloud-GPU-Miete allgemein vergleichen](/de/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies) — Runpod, Lambda Labs und Vast.ai nach Stundenpreis, Verfügbarkeit und Einrichtungszeit.',
-          '[Die globale Seite mit geprüften Webhosting-Preisen ansehen](/de/power-local-llm/best-web-hosting) — das weltweite Gegenstück zu dieser Deutschland-Seite.',
         ],
       },
     },
@@ -906,7 +905,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures Complémentaires',
         items: [
           '[Comparer la location de GPU cloud pour l\'inférence IA](/fr/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies) — Runpod, Lambda Labs et Vast.ai sur le tarif horaire, la disponibilité et le temps de mise en place, un produit différent de l\'hébergement web.',
-          '[Voir la page mondiale des prix d\'hébergement vérifiés](/fr/power-local-llm/best-web-hosting) — l\'équivalent mondial de cette page pour le marché français.',
         ],
       },
     },
