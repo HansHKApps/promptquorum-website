@@ -560,16 +560,6 @@
     },
     {
       "wave": 2,
-      "cluster": "smart-home",
-      "edit": "/smart-home/geekom-a9-max-local-ai-review",
-      "hold": "/smart-home/best-local-security-cameras-2027",
-      "editImpr28d": 4247,
-      "holdImpr28d": 4628,
-      "editClicks28d": 72,
-      "holdClicks28d": 59
-    },
-    {
-      "wave": 2,
       "cluster": "power-local-llm",
       "edit": "/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
       "hold": "/power-local-llm/modly-review",
@@ -607,6 +597,20 @@
       "holdImpr28d": 8040,
       "editClicks28d": 93,
       "holdClicks28d": 37
+    }
+  ],
+  "endedPairs": [
+    {
+      "wave": 2,
+      "cluster": "smart-home",
+      "edit": "/smart-home/geekom-a9-max-local-ai-review",
+      "hold": "/smart-home/best-local-security-cameras-2027",
+      "editImpr28d": 4247,
+      "holdImpr28d": 4628,
+      "editClicks28d": 72,
+      "holdClicks28d": 59,
+      "ended": "2026-12-28",
+      "endedReason": "Owner ended this pair: HOLD page /smart-home/best-local-security-cameras-2027 was edited (third-party camera lookup link added). The pair no longer measures anything; its EDIT page is excluded from the comparison too."
     }
   ]
 }
