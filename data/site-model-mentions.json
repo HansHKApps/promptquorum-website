@@ -2,17 +2,36 @@
   {
     "file": "src/lib/prompt-engineering/articles/ai-code-review.ts",
     "models": [
-      "Devstral Small 24B",
+      "Devstral Small 2",
       "Llama 4 Scout"
     ]
   },
   {
     "file": "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts",
     "models": [
-      "Claude Opus 5",
-      "GPT-5.5",
-      "Gemini 3.1 Pro",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "GPT-6.2 Sol",
+      "Gemini 3.1 Pro Preview",
       "Llama 3.3 70B"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-engineering/articles/prompt-engineering-setup-small-teams.ts",
+    "models": [
+      "Claude Haiku 5.5",
+      "Claude Sonnet 5.5",
+      "GPT-6 Luna",
+      "GPT-6.2 Sol",
+      "Gemini 4 Carbon"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-engineering/articles/how-to-write-a-system-prompt.ts",
+    "models": [
+      "Claude Opus 4.6",
+      "Claude Opus 5",
+      "GPT-6.3 Astra"
     ]
   },
   {
@@ -24,55 +43,37 @@
     ]
   },
   {
+    "file": "src/lib/prompt-engineering/articles/system-prompt-vs-user-prompt.ts",
+    "models": [
+      "Claude Sonnet 5.6",
+      "GPT-6.3 Astra",
+      "Gemini 3.8 Flash"
+    ]
+  },
+  {
     "file": "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
     "models": [
       "Claude Haiku 5.5",
       "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
       "GPT-6 Luna",
       "GPT-6.2 Sol",
+      "GPT-6.3 Astra",
       "Gemini 3.5 Flash-Lite",
       "Gemini 3.8 Flash",
-      "Gemini 4 Argon",
+      "Gemini 4 Carbon",
       "Llama 3.1 8B"
     ]
   },
   {
     "file": "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
     "models": [
-      "Claude Opus 5",
-      "DeepSeek-V4",
-      "GPT-5.6",
-      "Gemini 3.1 Pro",
-      "Llama 3.1 8B",
-      "Qwen3.6"
-    ]
-  },
-  {
-    "file": "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "models": [
-      "ChatGPT",
-      "Claude Fable 5.2",
-      "Claude Haiku 5.5",
       "Claude Opus 5.5",
-      "Claude Sonnet 5.5",
       "DeepSeek-V4",
-      "GPT-4o",
-      "GPT-6 Luna",
-      "GPT-6.1 Terra",
-      "GPT-6.2 Astra",
-      "GPT-6.2 Sol",
-      "Gemini 4 Argon",
+      "GPT-6.3 Astra",
       "Gemini 4 Carbon",
-      "Gemini 4 Hydrogen",
-      "Gemini 4 Neon",
-      "Gemma 4",
-      "Grok 4.7",
-      "Llama 4 Scout",
-      "Mistral Large 4",
-      "Muse Glimmer 30B",
-      "Perplexity",
-      "Phi-4",
-      "Qwen3.8-27B"
+      "Qwen3 8B",
+      "Qwen3.8"
     ]
   },
   {
@@ -80,12 +81,12 @@
     "models": [
       "Claude Opus 5.5",
       "DeepSeek-V4",
-      "GPT-6.2 Astra",
-      "Gemini 4 Argon",
+      "GPT-6.3 Astra",
+      "Gemini 4 Carbon",
       "Llama 3.1 8B",
       "Mistral Large 4",
       "Mistral Small 4",
-      "Qwen3.6"
+      "Qwen4-35B-A3B"
     ]
   },
   {
@@ -105,7 +106,7 @@
   {
     "file": "src/lib/prompt-engineering/articles/prompt-chaining.ts",
     "models": [
-      "claude-sonnet-4-6"
+      "claude-sonnet-5-5"
     ]
   },
   {
@@ -114,9 +115,9 @@
       "Claude Opus 5.5",
       "Claude Sonnet 5.5",
       "GPT-6 Luna",
-      "GPT-6.2 Astra",
       "GPT-6.2 Sol",
-      "Gemini 4 Argon"
+      "GPT-6.3 Astra",
+      "Gemini 4 Carbon"
     ]
   },
   {
@@ -130,7 +131,7 @@
       "GPT-6.2 Sol",
       "Gemini 3.5 Flash-Lite",
       "Gemini 3.8 Flash",
-      "Gemini 4 Argon",
+      "Gemini 4 Carbon",
       "Llama 4 Scout"
     ]
   },
@@ -138,30 +139,24 @@
     "file": "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
     "models": [
       "Claude Opus 5.5",
-      "GPT-6.2 Astra",
-      "Gemini 4 Argon"
+      "GPT-6.3 Astra",
+      "Gemini 4 Carbon"
     ]
   },
   {
     "file": "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
     "models": [
-      "Claude Opus 5",
       "DeepSeek-R1",
-      "Doubao",
-      "ERNIE 4.0",
-      "GPT-5.6",
-      "Gemini 3.1 Pro",
-      "Mistral Large 2",
-      "Qwen2.5",
-      "Z.ai GLM-4"
+      "DeepSeek-V3",
+      "OpenAI o1"
     ]
   },
   {
     "file": "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts",
     "models": [
       "Claude Sonnet 5.5",
-      "GPT-6.2 Astra",
-      "Gemini 4 Argon"
+      "GPT-6.3 Astra",
+      "Gemini 4 Carbon"
     ]
   },
   {
@@ -183,33 +178,28 @@
     ]
   },
   {
-    "file": "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts",
-    "models": [
-      "DeepSeek V4 Flash",
-      "DeepSeek V4 Pro",
-      "GLM-5.3",
-      "Kimi K3",
-      "Mistral Large 3",
-      "Qwen3.8-27B",
-      "gpt-oss-120b"
-    ]
-  },
-  {
     "file": "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
     "models": [
       "Gemma 3 1B",
       "Gemma 4 E2B",
       "Llama 3.2 3B",
       "Phi-4 Mini",
+      "Qwen2.5-Coder 3B",
       "Qwen3 1.7B",
       "Qwen3 4B",
-      "Qwen3.5 2B"
+      "Qwen3.5 2B",
+      "Qwen4"
     ]
   },
   {
     "file": "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
     "models": [
-      "Qwen3 14B"
+      "Gemma 4 31B",
+      "Llama 4",
+      "MedGemma",
+      "Qwen3 14B",
+      "Qwen3.6 27B",
+      "gpt-oss-20b"
     ]
   },
   {
@@ -220,6 +210,21 @@
       "Llama 3.2 3B",
       "Phi-4 Mini",
       "Qwen3 0.6B"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts",
+    "models": [
+      "Claude Haiku 5.5",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5",
+      "Claude Sonnet 5.6",
+      "GPT-5.6 Luna",
+      "GPT-5.6 Sol",
+      "GPT-5.6 Terra",
+      "Gemini 3.8 Flash",
+      "Gemini 4 Argon",
+      "Gemini 4 Carbon"
     ]
   },
   {
@@ -240,16 +245,21 @@
   {
     "file": "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
     "models": [
+      "Gemma 4 12B",
       "Llama 3.1 8B",
       "Llama 3.2 3B",
-      "Phi-3.5-mini",
-      "Qwen3 14B"
+      "Llama 3.3 70B",
+      "Qwen3 14B",
+      "Qwen3.5 27B",
+      "Qwen3.5 9B",
+      "gpt-oss 20B"
     ]
   },
   {
     "file": "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
     "models": [
       "Llama 3.1 8B",
+      "Llama 3.3 70B",
       "Qwen3 14B",
       "Qwen3 32B",
       "Qwen3-30B-A3B",
@@ -257,14 +267,12 @@
     ]
   },
   {
-    "file": "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts",
+    "file": "src/lib/prompt-bites/articles/best-local-llm-customer-support-chatbot.ts",
     "models": [
-      "Claude Sonnet 5",
-      "GPT-5.6 Luna",
-      "GPT-5.6 Sol",
-      "GPT-5.6 Terra",
-      "Gemini 3.8 Flash",
-      "Gemini 4 Argon"
+      "Gemma 4 12B",
+      "IBM Granite 4.0 H-Small",
+      "Qwen3.5 9B",
+      "gpt-oss-20b"
     ]
   },
   {
@@ -282,28 +290,23 @@
     ]
   },
   {
-    "file": "src/lib/prompt-bites/articles/local-ai-trend-2027-small-language-models.ts",
-    "models": [
-      "Gemma 4 E2B",
-      "Gemma 4 E4B",
-      "Qwen3.5 0.8B",
-      "Qwen3.5 4B",
-      "Qwen3.5 9B"
-    ]
-  },
-  {
     "file": "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts",
     "models": [
       "Llama 3.1 8B",
-      "Mistral Small 3.1 24B",
+      "Ministral 3 14B",
+      "Mistral Small 3 24B",
+      "Mistral Small 3.2 24B",
       "Mistral Small 4",
-      "Qwen3 14B"
+      "Qwen3 14B",
+      "Qwen3.5 9B"
     ]
   },
   {
     "file": "src/lib/prompt-bites/articles/ollama-mlx-apple-silicon.ts",
     "models": [
-      "Qwen3.5-35B-A3B"
+      "Qwen3.5-35B-A3B",
+      "gemma4",
+      "qwen3.8"
     ]
   },
   {
@@ -314,6 +317,31 @@
       "Phi-4",
       "Qwen3 8B",
       "Rinna 3.6B"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-bites/articles/best-windows-laptop-local-llm-under-1500.ts",
+    "models": [
+      "gpt-oss:20b",
+      "llama3.3:70b",
+      "qwen3:14b",
+      "qwen3:30b",
+      "qwen3:8b"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
+    "models": [
+      "Amazon Ergo",
+      "DeepSeek V4 Flash",
+      "DeepSeek V4 Pro",
+      "DeepSeek V4.1 Flash",
+      "GLM-5.3",
+      "Kimi K3.1 Pro",
+      "Mistral Large 3",
+      "Qwen3.8-27B",
+      "Qwen4-35B-A3B",
+      "gpt-oss-120b"
     ]
   },
   {
@@ -347,7 +375,9 @@
     "models": [
       "Gemma 4 12B",
       "Gemma 4 E4B",
+      "Granite 4.1 8B",
       "Llama 3.1 8B",
+      "Ministral 3 8B",
       "Qwen 3.5 4B",
       "Qwen 3.5 9B",
       "Qwen3 4B",
@@ -366,14 +396,14 @@
   {
     "file": "src/lib/prompt-bites/articles/vram-for-70b-model.ts",
     "models": [
-      "Llama 3 70B"
+      "Llama 3.3 70B"
     ]
   },
   {
     "file": "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts",
     "models": [
       "BGE-M3",
-      "EmbeddingGemma",
+      "EmbeddingGemma 2",
       "Qwen3-Embedding",
       "all-minilm",
       "mxbai-embed-large",
@@ -383,8 +413,12 @@
   {
     "file": "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts",
     "models": [
+      "Gemma 4",
       "Hunyuan-MT-7B",
+      "Hy-MT2 1.8B/7B/30B-A3B",
+      "PLaMo 3 Translate 0.8B/2B/8B/31B",
       "Qwen3 8B/14B/32B",
+      "Qwen3.5 0.8B-35B",
       "TranslateGemma 4B/12B/27B"
     ]
   },
@@ -396,7 +430,8 @@
       "Qwen3-Coder-30B-A3B",
       "Qwen3.5 9B",
       "Qwen3.6 35B-A3B",
-      "Qwen3.8-27B"
+      "Qwen3.8-27B",
+      "Qwen4-35B-A3B"
     ]
   },
   {
@@ -422,6 +457,7 @@
     "models": [
       "Devstral Small 2 24B",
       "Gemma 4 12B",
+      "Mellum2.1 12B",
       "Ornith 9B",
       "Qwen2.5-Coder 14B",
       "Qwen3.8 27B"
@@ -446,9 +482,8 @@
   {
     "file": "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
     "models": [
-      "Llama 3.3 70B",
-      "Qwen3.6 27B",
-      "Qwen3.6 35B",
+      "Qwen3.8 27B",
+      "Qwen4 35B-A3B",
       "gpt-oss-120b",
       "gpt-oss-20b"
     ]
@@ -465,9 +500,12 @@
     "file": "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
     "models": [
       "DeepSeek-Coder-V2-Lite",
+      "Gemma 4 12B",
+      "Ministral 3 14B",
       "Phi-4",
       "Qwen2.5-Coder 14B",
-      "Qwen3 14B"
+      "Qwen3 14B",
+      "Qwen3.5 9B"
     ]
   },
   {
@@ -483,7 +521,10 @@
   {
     "file": "src/lib/prompt-bites/articles/best-local-llm-macbook-air-no-egpu.ts",
     "models": [
-      "Qwen3 8B"
+      "gpt-oss:20b",
+      "qwen3.5:4b",
+      "qwen3.5:9b",
+      "qwen3.6:27b"
     ]
   },
   {
@@ -497,7 +538,9 @@
     "file": "src/lib/prompt-bites/articles/how-much-ram-for-7b-model.ts",
     "models": [
       "Llama 3.1 8B",
-      "Mistral 7B"
+      "Llama 3.2 3B",
+      "Mistral 7B v0.3",
+      "Qwen2.5 14B"
     ]
   },
   {
@@ -513,15 +556,28 @@
   {
     "file": "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
     "models": [
+      "GLM-4.7-Flash",
+      "Gemma 3 12B",
+      "Gemma 4 12B",
       "Llama 3.1 8B",
-      "Qwen3-30B-A3B"
+      "Muse Glimmer 1.5",
+      "Qwen 3.5 9B",
+      "Qwen3-30B-A3B",
+      "Qwen3-Coder 30B",
+      "Qwen4-35B-A3B",
+      "gpt-oss 20B"
     ]
   },
   {
-    "file": "src/lib/prompt-bites/articles/local-ai-trend-2027-local-agentic-ai.ts",
+    "file": "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
     "models": [
+      "Gemma 4 12B",
+      "Gemma 4 E2B",
       "Gemma 4 E4B",
-      "Nemotron 3.5 Lightning",
+      "Kanana-2 1.3B",
+      "Kanana-2 3B",
+      "Qwen3.5 0.8B",
+      "Qwen3.5 4B",
       "Qwen3.5 9B"
     ]
   },
@@ -552,11 +608,35 @@
     ]
   },
   {
+    "file": "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
+    "models": [
+      "Llama 3 8B",
+      "Llama 3.1 8B",
+      "Phi-4-mini",
+      "Qwen3 4B",
+      "Qwen3 8B",
+      "Qwen3.5 4B",
+      "Qwen3.5 9B"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-bites/articles/mac-mini-m4-local-llm.ts",
+    "models": [
+      "qwen2.5",
+      "qwen3",
+      "qwen3.6"
+    ]
+  },
+  {
     "file": "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts",
     "models": [
+      "DeepSeek-R1 1.5B",
+      "Gemma 4 E2B",
       "Llama 3.2 1B",
       "Llama 3.2 3B",
-      "Qwen3 1.7B"
+      "Qwen2.5 1.5B",
+      "Qwen3 1.7B",
+      "Qwen3 4B"
     ]
   },
   {
@@ -571,17 +651,23 @@
   {
     "file": "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
     "models": [
-      "DeepSeek-R1 7B",
-      "Gemma 4",
-      "Llama 3.2 3B"
+      "deepseek-r1:8b",
+      "gemma4:12b",
+      "llama3.2:3b",
+      "qwen2.5-coder:7b",
+      "qwen3.5:9b",
+      "qwen4:35b-a3b"
     ]
   },
   {
     "file": "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
     "models": [
       "Gemma 4 26B-A4B",
+      "Gemma 4 31B",
+      "Llama 3.3 70B",
       "Qwen3.6-35B-A3B",
-      "Qwen3.8-27B"
+      "Qwen3.8-27B",
+      "Qwen4-35B-A3B"
     ]
   },
   {
@@ -597,10 +683,11 @@
   {
     "file": "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
     "models": [
-      "Gemma 2B",
+      "LFM2.5-1.2B-JP",
+      "Llama-3-ELYZA-JP-8B",
       "Phi-4",
-      "Qwen3 4B",
-      "Qwen3 8B",
+      "Qwen3.5 4B",
+      "Qwen3.5 9B",
       "Rinna 3.6B",
       "TinyLlama"
     ]
@@ -631,7 +718,9 @@
   {
     "file": "src/lib/prompt-bites/articles/local-ai-trend-2027-no-code-fine-tuning.ts",
     "models": [
+      "H2O LLM Studio",
       "LLaMA Board",
+      "Unsloth Desktop",
       "Unsloth Studio"
     ]
   },
@@ -654,6 +743,14 @@
     ]
   },
   {
+    "file": "src/lib/prompt-bites/articles/q4-k-m-vs-q8-0.ts",
+    "models": [
+      "Llama 3 8B",
+      "Llama 3.1 8B",
+      "Qwen3.5 9B"
+    ]
+  },
+  {
     "file": "src/lib/prompt-bites/articles/deepseek-r1-distill-vram-cheatsheet.ts",
     "models": [
       "DeepSeek-R1-Distill-Llama-70B",
@@ -672,6 +769,7 @@
       "Qwen3-Coder-30B-A3B",
       "Qwen3-Coder-Next",
       "Qwen3.6-35B-A3B",
+      "Qwen4-35B-A3B",
       "gpt-oss-120b",
       "gpt-oss-20b"
     ]
@@ -680,9 +778,14 @@
     "file": "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
     "models": [
       "Qwen3 0.6B",
+      "Qwen3 235B",
       "Qwen3 32B",
       "Qwen3 8B",
-      "Qwen3-30B-A3B"
+      "Qwen3-30B-A3B",
+      "Qwen3.5",
+      "Qwen3.6",
+      "Qwen3.8",
+      "Qwen4"
     ]
   },
   {
@@ -691,7 +794,17 @@
       "Llama 4 Scout",
       "Qwen2.5-Coder 14B",
       "Qwen3 14B",
-      "Qwen3 8B"
+      "Qwen3 30B",
+      "Qwen3 8B",
+      "Qwen3.5"
+    ]
+  },
+  {
+    "file": "src/lib/prompt-bites/articles/local-ai-trend-local-agentic-ai.ts",
+    "models": [
+      "Gemma 4 E4B",
+      "Nemotron 3.5 Lightning",
+      "Qwen3.5 9B"
     ]
   },
   {
@@ -704,39 +817,137 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/mem0-review.ts",
+    "models": [
+      "llama3.1",
+      "nomic-embed-text"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/openscreen-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/rag-assistant-for-zotero-review.ts",
+    "models": [
+      "Qwen3"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-llm-code-review-ci-cd.ts",
     "models": [
-      "DeepSeek-V3",
       "Qwen2.5-Coder 7B",
       "Qwen3-Coder 30B"
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/pagegrok-review.ts",
+    "models": [
+      "LM Studio",
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/chordvox-review.ts",
+    "models": [
+      "Paraformer",
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/claude-mem-review.ts",
+    "models": [
+      "Claude"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/vexa-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/fed-biomed-review.ts",
+    "models": [
+      "PyTorch",
+      "scikit-learn"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/starcat-review.ts",
+    "models": [
+      "Qwen3.5 4B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/basic-memory-review.ts",
+    "models": [
+      "Local FastEmbed embedding model bge-small-en-v1.5 by default; the chat model is whatever your MCP client uses"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/maxun-review.ts",
+    "models": [
+      "llama3.2"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/ai-file-sorter-review.ts",
     "models": [
-      "Gemma 1.1 7B",
-      "Gemma 3 4B IT",
-      "LLaVA 1.6 Mistral 7B",
-      "Mistral 7B"
+      "Gemma",
+      "Qwen3.5 4B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/librefang-review.ts",
+    "models": [
+      "Gemma 4"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
     "models": [
-      "DeepSeek-R1",
+      "DeepSeek V4",
+      "Gemma 4",
       "Llama 3.3 70B",
-      "Mistral Large",
-      "Phi-3.5 Mini 3.8B",
-      "Qwen2.5 7B",
-      "Qwen3 32B"
+      "Mistral Large 4",
+      "Qwen3.5 4B",
+      "Qwen3.5 9B",
+      "Qwen3.8 27B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/stenoai-review.ts",
+    "models": [
+      "Gemma 4",
+      "Parakeet",
+      "Whisper"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts",
     "models": [
-      "DeepSeek Coder 33B",
-      "Qwen2.5-Coder 14B",
-      "Qwen2.5-Coder 7B"
+      "Devstral Small 2 24B",
+      "Qwen3 8B",
+      "Qwen3.8 27B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hindsight-review.ts",
+    "models": [
+      "Claude",
+      "GPT",
+      "Gemma",
+      "Llama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/lightning-pose-review.ts",
+    "models": [
+      "Mighty Mouse"
     ]
   },
   {
@@ -748,13 +959,18 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/dictus-desktop-review.ts",
+    "models": [
+      "Llama 3.2",
+      "Parakeet",
+      "Qwen2.5",
+      "Whisper"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
     "models": [
-      "BAAI/bge-small-en-v1.5",
-      "Llama 3.1 8B",
-      "Phi-4 Mini",
-      "all-MiniLM-L6-v2",
-      "nomic-embed-text v1.5"
+      "all-MiniLM-L6-v2"
     ]
   },
   {
@@ -777,6 +993,12 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/audiototext-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-vision-models-llava-ollama-2026.ts",
     "models": [
       "Gemma 4 (E2B, E4B, 12B, 26B A4B, 31B)",
@@ -794,11 +1016,47 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/audioghost-ai-review.ts",
+    "models": [
+      "SAM-Audio"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/nurby-review.ts",
+    "models": [
+      "Ollama",
+      "YOLO"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pibot-review.ts",
+    "models": [
+      "Claude Code",
+      "Codex",
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/toshllm-review.ts",
+    "models": [
+      "Gemma",
+      "Llama",
+      "Qwen",
+      "gpt-oss"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/ensu-review.ts",
     "models": [
       "Gemma 4",
       "LFM2.5",
       "Qwen 3.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/gptme-review.ts",
+    "models": [
+      "llama3.1"
     ]
   },
   {
@@ -814,6 +1072,38 @@
       "Llama 3.1",
       "Llama 3.3",
       "Qwen2.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/clearcam-review.ts",
+    "models": [
+      "AdaFace",
+      "OpenCLIP",
+      "Qwen3-VL",
+      "YOLOv9"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/plinth-review.ts",
+    "models": [
+      "GGUF models",
+      "Gemma",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/dive-review.ts",
+    "models": [
+      "Anthropic",
+      "ChatGPT",
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/talk-dat-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
     ]
   },
   {
@@ -844,17 +1134,14 @@
   {
     "file": "src/lib/power-local-llm/articles/screenpipe-review.ts",
     "models": [
-      "GPT-6 Luna"
+      "GPT-6.2",
+      "Gemini 4"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
     "models": [
-      "DeepSeek-V3",
-      "GLM-4.7 32B",
-      "Gemma 4 27B",
-      "Llama 3.3 70B",
-      "Qwen3 32B",
+      "Gemma 4 26B",
       "Qwen3-Coder 30B"
     ]
   },
@@ -874,11 +1161,53 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/ratica-review.ts",
+    "models": [
+      "Gemma"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/memmy-agent-review.ts",
+    "models": [
+      "Claude",
+      "DeepSeek",
+      "GPT"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "models": [
+      "FLUX",
+      "MiniMax H3",
+      "Qwen Image",
+      "Stable Diffusion",
+      "Wan 2.2",
+      "Z-Image"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/new-api-review.ts",
+    "models": [
+      "Claude",
+      "DeepSeek",
+      "GPT",
+      "Gemini",
+      "Qwen"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/styletts-2-review.ts",
     "models": [
       "Bark",
+      "Kokoro",
       "StyleTTS 2",
       "XTTS v2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/viseron-review.ts",
+    "models": [
+      "YOLO"
     ]
   },
   {
@@ -902,13 +1231,19 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/compunity-review.ts",
+    "models": [
+      "Qwen3-Embedding",
+      "Qwen3-VL"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
     "models": [
       "Codestral 22B",
       "DeepSeek-V3",
       "Qwen2.5-Coder 7B",
-      "Qwen3-Coder 30B",
-      "nomic-embed-text v1.5"
+      "Qwen3-Coder 30B"
     ]
   },
   {
@@ -920,6 +1255,41 @@
       "Mistral",
       "Phi",
       "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/scanly-review.ts",
+    "models": [
+      "PaddleOCR PP-OCRv6"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/paddleocr-review.ts",
+    "models": [
+      "PP-OCRv6",
+      "PaddleOCR-VL-1.8"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/grux-ai-review.ts",
+    "models": [
+      "Grux Local 2B",
+      "Grux Local 4B",
+      "Grux Local 9B",
+      "Qwen 3.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/grimoire-review.ts",
+    "models": [
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/vllm-omni-review.ts",
+    "models": [
+      "Qwen3-Omni-30B",
+      "Z-Image-Turbo"
     ]
   },
   {
@@ -951,8 +1321,40 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/baocut-review.ts",
+    "models": [
+      "MOSS",
+      "Qwen3-ASR",
+      "Qwen3-TTS",
+      "Whisper large-v3"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/mcp-memory-service-review.ts",
+    "models": [
+      "Local ONNX embedding model installed with the sqlite extra; optional OpenAI-compatible endpoint, including Ollama, for quality scoring"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/orkas-review.ts",
+    "models": [
+      "Claude",
+      "DeepSeek",
+      "GPT",
+      "Gemini",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/ranuts-document-review.ts",
+    "models": [
+      "Qwen3"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/handy-review.ts",
     "models": [
+      "Cohere Transcribe",
       "Parakeet",
       "Whisper"
     ]
@@ -962,7 +1364,9 @@
     "models": [
       "ControlNet 1.0",
       "ControlNet 1.1",
+      "FLUX.1",
       "IP-Adapter",
+      "Qwen-Image",
       "Stable Diffusion 1.5",
       "Stable Diffusion 3.5 Large",
       "Stable Diffusion XL 1.0",
@@ -970,11 +1374,34 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/spokenly-review.ts",
+    "models": [
+      "Cohere Transcribe",
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/agentmemory-review.ts",
+    "models": [
+      "all-MiniLM-L6-v2",
+      "qwen3:8b"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/humla-review.ts",
     "models": [
       "Community-1",
       "Nemotron 3",
+      "Parakeet",
       "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/feeds-fun-review.ts",
+    "models": [
+      "gpt-4o-mini-2024-07-18",
+      "mistralai/ministral-3-3b"
     ]
   },
   {
@@ -983,6 +1410,16 @@
       "Kokoro",
       "Llama 3.2 3B",
       "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/tomoru-review.ts",
+    "models": [
+      "Cohere Transcribe",
+      "Hy-MT3",
+      "Index-Translate",
+      "Qwen3-ASR",
+      "SenseVoice"
     ]
   },
   {
@@ -1006,17 +1443,48 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/pdfmathtranslate-next-review.ts",
+    "models": [
+      "gemma2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/abu-review.ts",
+    "models": [
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/voltip-review.ts",
+    "models": [
+      "Ollama",
+      "Paraformer",
+      "Qwen3-ASR",
+      "SenseVoice"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
     "models": [
-      "LLaVA",
-      "Qwen-VL",
-      "SmolVLM"
+      "DeepSeek",
+      "Gemma",
+      "Llama",
+      "Mistral",
+      "Phi",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/claude-command-center-review.ts",
+    "models": [
+      "Claude"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
     "models": [
       "Coqui TTS",
+      "Gemma 4 12B",
       "Gemma 4 31B",
       "Gemma 4 E4B",
       "Moondream 2",
@@ -1027,6 +1495,38 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/verdict-review.ts",
+    "models": [
+      "Clef 2",
+      "Decider 27B v1.3",
+      "Decider Flash v1.3"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/audiobud-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hyprwhspr-review.ts",
+    "models": [
+      "Cohere Transcribe",
+      "Parakeet",
+      "Qwen3-ASR",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/orange-data-mining-review.ts",
+    "models": [
+      "Harrier",
+      "MiniLM",
+      "Qwen3 Embedding"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "models": [
       "Gemma 3 4B",
@@ -1034,6 +1534,13 @@
       "Llama 3.3 70B",
       "Ministral 3 8B",
       "Qwen3 32B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/aurora-sre-review.ts",
+    "models": [
+      "Llama 3.1",
+      "Qwen 2.5"
     ]
   },
   {
@@ -1048,13 +1555,59 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/tabpilot-review.ts",
+    "models": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "OpenCode"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/lonelynathan-review.ts",
+    "models": [
+      "llama3.2:3b"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
     "models": [
       "DeepSeek",
       "Gemma",
+      "Granite",
       "Llama",
       "Mistral",
+      "Phi",
       "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/the-anime-scripter-review.ts",
+    "models": [
+      "RIFE",
+      "YOLOv9"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/transub-review.ts",
+    "models": [
+      "Cohere Transcribe",
+      "Sakura",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/whisper-mate-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/shiyin-review.ts",
+    "models": [
+      "Qwen3-ASR",
+      "Whisper"
     ]
   },
   {
@@ -1077,7 +1630,9 @@
       "Llama 3.3 70B",
       "Qwen3 32B",
       "Qwen3-Coder 30B",
-      "Qwen3.6 27B"
+      "Qwen3.6 27B",
+      "Qwen3.8 27B",
+      "gpt-oss 20B"
     ]
   },
   {
@@ -1088,10 +1643,59 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/lichtfeld-studio-review.ts",
+    "models": [
+      "AnyCalib",
+      "Depth Anything 3",
+      "LLMDet",
+      "SAM 2.1"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/superlocalmemory-review.ts",
+    "models": [
+      "EmbeddingGemma",
+      "Gemma",
+      "nomic-embed-text"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/cvat-review.ts",
+    "models": [
+      "SAM 2",
+      "SAM 3",
+      "YOLO v7"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pdfmathtranslate-review.ts",
+    "models": [
+      "gemma2"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/spiritbox-ultimate-review.ts",
     "models": [
       "GPT-OSS 20B",
-      "Qwen"
+      "Qwen3-14B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/unbagrnd-review.ts",
+    "models": [
+      "BiRefNet",
+      "IS-Net",
+      "Silueta",
+      "U2-Net"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/manga-image-translator-review.ts",
+    "models": [
+      "M2M100",
+      "NLLB",
+      "Qwen2",
+      "Sugoi"
     ]
   },
   {
@@ -1106,16 +1710,13 @@
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
+    "file": "src/lib/power-local-llm/articles/yogurt-review.ts",
     "models": [
-      "GLM-4.7 32B",
-      "Gemma 4 27B",
-      "Llama 3.2 3B",
-      "Llama 3.3 70B",
-      "Llama 4 Scout",
-      "Qwen3 32B",
-      "Qwen3-Coder 30B",
-      "Qwen3.6 27B"
+      "Gemma 4",
+      "Parakeet",
+      "Qwen3",
+      "Whisper",
+      "gpt-oss"
     ]
   },
   {
@@ -1133,9 +1734,12 @@
     "file": "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
     "models": [
       "Gemma 4 E2B",
+      "Granite 4.1 3B",
       "Llama 3.2 1B",
+      "Llama 3.2 3B",
+      "Ministral 3 3B",
       "Phi-4 Mini",
-      "Qwen3 1.7B",
+      "Qwen3.5 4B",
       "SmolLM 2 1.7B"
     ]
   },
@@ -1155,6 +1759,100 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/gno-review.ts",
+    "models": [
+      "Qwen3",
+      "Qwen3-Embedding-0.6B",
+      "Qwen3-Reranker-0.6B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/masscode-review.ts",
+    "models": [
+      "LM Studio",
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/chocky-review.ts",
+    "models": [
+      "Gemma 3n E2B",
+      "MedGemma",
+      "Ministral 3 3B",
+      "Qwen2.5 Coder",
+      "Qwen3 0.6B",
+      "Qwen3 1.7B",
+      "Qwen3 4B",
+      "Qwen3.5 4B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/phosphene-review.ts",
+    "models": [
+      "FLUX.2 klein",
+      "Ideogram 4",
+      "LTX-2.5",
+      "MiniMax H3",
+      "Qwen-Image-Edit",
+      "Qwen3-TTS",
+      "YuE2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/omni-review.ts",
+    "models": [
+      "jina-decision-v1",
+      "jina-embeddings-v5.1-omni-nano",
+      "jina-ocr-v1"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/diffusionbear-review.ts",
+    "models": [
+      "Bria FIBO 2.0 Edit Turbo",
+      "FLUX.1 schnell",
+      "FLUX.2 Klein",
+      "FLUX.3 Klein",
+      "Krea 2 Turbo",
+      "Ming-Image 0.2 Design",
+      "Qwen-Image 2.1",
+      "RMBG-3.0",
+      "SDXL",
+      "Z-Image Turbo"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/devo-review.ts",
+    "models": [
+      "DeepSeek",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/peekaboo-review.ts",
+    "models": [
+      "llama3.1"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/zoneminder-review.ts",
+    "models": [
+      "YOLO11s"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/olla-review.ts",
+    "models": [
+      "Llama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/chatty-mini-review.ts",
+    "models": [
+      "SmolLM2-360M"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/best-local-tts-raspberry-pi.ts",
     "models": [
       "Coqui TTS",
@@ -1165,14 +1863,46 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/guaardvark-review.ts",
+    "models": [
+      "CogVideoX",
+      "FLUX",
+      "Gemma",
+      "HunyuanVideo",
+      "LTX",
+      "MiniMax H3",
+      "Wan 2.2"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
     "models": [
-      "Gemma 3 4B",
-      "Llama 3.2 3B",
-      "Phi-4 Mini",
-      "Qwen3 1.7B",
+      "Gemma 4 E4B",
+      "Qwen3.5 4B",
+      "Qwen3.5 9B",
       "mxbai-embed-large",
       "nomic-embed-text"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
+    "models": [
+      "GLM-4.7-Flash",
+      "Gemma 4 26B",
+      "Llama 3.2 3B",
+      "Llama 3.3 70B",
+      "Llama 4 Scout",
+      "Qwen3 32B",
+      "Qwen3-Coder 30B",
+      "Qwen3.5 4B",
+      "Qwen3.6 27B",
+      "Qwen3.8 27B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/label-studio-review.ts",
+    "models": [
+      "SAM 2"
     ]
   },
   {
@@ -1184,12 +1914,21 @@
   {
     "file": "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
     "models": [
-      "Gemma 3 4B",
       "Llama 3.2 3B",
       "Phi-4 Mini",
-      "Qwen3 1.7B",
+      "Qwen3.5 2B",
+      "Qwen3.5 4B",
+      "bge-m3",
       "mxbai-embed-large",
       "nomic-embed-text"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hex-review.ts",
+    "models": [
+      "Parakeet",
+      "Qwen3-ASR",
+      "Whisper"
     ]
   },
   {
@@ -1203,6 +1942,12 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/whisperian-review.ts",
+    "models": [
+      "Parakeet"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/localmind-review.ts",
     "models": [
       "DeepSeek R1",
@@ -1212,14 +1957,23 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/llm-d-review.ts",
+    "models": [
+      "Qwen3-1.7B",
+      "Qwen3-32B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/draggy-review.ts",
+    "models": [
+      "llama.cpp"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/chaterminal-review.ts",
     "models": [
       "DeepSeek",
-      "Gemma",
-      "Llama",
-      "Mistral",
-      "Phi",
-      "Qwen"
+      "Stable Diffusion"
     ]
   },
   {
@@ -1247,8 +2001,16 @@
     "models": [
       "Whisper base",
       "Whisper large-v3",
+      "Whisper large-v3-turbo",
       "Whisper tiny",
-      "distil-large-v3"
+      "distil-large-v3",
+      "distil-large-v3.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/claude-devtools-review.ts",
+    "models": [
+      "Claude Code"
     ]
   },
   {
@@ -1262,9 +2024,30 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/devoxxgenie-review.ts",
+    "models": [
+      "qwen2.5-coder:7b",
+      "starcoder2:3b"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/aquavoice-review.ts",
     "models": [
       "Avalon 1.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/algernon-review.ts",
+    "models": [
+      "Ollama",
+      "qwen2.5-coder"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/writher-review.ts",
+    "models": [
+      "faster-whisper",
+      "llama3.1:8b"
     ]
   },
   {
@@ -1286,23 +2069,27 @@
       "Gemma 3n E2B",
       "Gemma 4 E2B",
       "Gemma 4 E4B",
+      "Granite 4.2 3B",
       "Llama 3.2 3B",
+      "Ministral 3 3B",
       "Phi-4 Mini",
       "Qwen3 0.6B",
       "Qwen3 1.7B",
       "Qwen3 4B",
+      "Qwen3.5 0.8B",
+      "Qwen3.5 2B",
+      "Qwen3.5 4B",
       "SmolLM2 1.7B"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
     "models": [
-      "Gemma 4 E2B",
       "Llama 3.2 3B",
-      "Llama 3.3 70B",
       "Phi-4 Mini",
-      "Qwen 3.6 27B",
+      "Qwen3 14B",
       "Qwen3 8B",
+      "Qwen3.8 27B",
       "gpt-oss 20B"
     ]
   },
@@ -1323,12 +2110,67 @@
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts",
+    "file": "src/lib/power-local-llm/articles/wenlan-review.ts",
     "models": [
-      "Llama 4 Scout",
-      "Mistral 7B",
-      "Qwen2.5 7B",
-      "Qwen3.6"
+      "Qwen3.5 4B",
+      "Qwen3.5 9B",
+      "bge-base-en-v1.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/rapidocr-review.ts",
+    "models": [
+      "PP-OCRv6"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hermes-router-review.ts",
+    "models": [
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/quo-review.ts",
+    "models": [
+      "Gemma",
+      "Llama",
+      "Phi",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pinvou-agent-review.ts",
+    "models": [
+      "DeepSeek",
+      "Kimi",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/flyx-review.ts",
+    "models": [
+      "Gemma 4",
+      "Nemotron-H",
+      "Qwen3.5",
+      "Qwen3.8",
+      "gpt-oss"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pretype-review.ts",
+    "models": [
+      "Gemma",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/flide-review.ts",
+    "models": [
+      "Gemma 4",
+      "Qwen2.5",
+      "Qwen3",
+      "Qwen3.5",
+      "Qwen4"
     ]
   },
   {
@@ -1339,12 +2181,43 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/muesli-review.ts",
+    "models": [
+      "Gemma",
+      "Parakeet",
+      "Qwen3 ASR",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/kindi-review.ts",
+    "models": [
+      "Bonsai",
+      "DeepSeek",
+      "Nemotron",
+      "Qwen"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/pocketpal-ai-review.ts",
     "models": [
-      "Danube 3",
-      "Gemma 2",
-      "Phi",
+      "Gemma",
+      "LFM",
+      "Ministral",
       "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/phasyn-studio-review.ts",
+    "models": [
+      "MiniMax-H3",
+      "Qwen-Image 2.1"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/heard-review.ts",
+    "models": [
+      "Kokoro"
     ]
   },
   {
@@ -1363,12 +2236,16 @@
       "Coqui TTS",
       "Llama 3.1 8B",
       "Ministral 3 8B",
+      "Parakeet TDT 0.6B v3",
       "Phi-4",
       "Phi-4-mini 3.8B",
       "Piper TTS",
+      "Voxtral Mini 3B",
       "Whisper base",
       "Whisper small",
-      "whisper.cpp large-v3"
+      "coqui-tts",
+      "whisper.cpp large-v3",
+      "whisper.cpp large-v3-turbo"
     ]
   },
   {
@@ -1382,10 +2259,22 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/pocket-tank-review.ts",
+    "models": [
+      "gemma4:26b"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/openwhispr-review.ts",
     "models": [
       "Parakeet",
       "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/nox-review.ts",
+    "models": [
+      "Llama 3"
     ]
   },
   {
@@ -1408,12 +2297,58 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/memanto-review.ts",
+    "models": [
+      "nomic-embed-text",
+      "qwen2.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/dodaios-review.ts",
+    "models": [
+      "Claude Code",
+      "Codex",
+      "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/orbit-review.ts",
+    "models": [
+      "gemma4:e2b",
+      "nomic-embed-text"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/zmninjang-review.ts",
+    "models": [
+      "Gemini Nano",
+      "Llama 3.2 3B",
+      "Qwen3 4B",
+      "Qwen3 8B"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/perfect-memory-review.ts",
     "models": [
       "ChatGPT",
+      "GPT-5.6",
       "Jan",
       "LM Studio",
       "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/cicada-review.ts",
+    "models": [
+      "Ling"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/gaia-review.ts",
+    "models": [
+      "DeepSeek",
+      "Gemini",
+      "Qwen"
     ]
   },
   {
@@ -1423,6 +2358,34 @@
       "Nemotron",
       "Parakeet",
       "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/speakup-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/nextcloud-assistant-review.ts",
+    "models": [
+      "Gemma 4 E4B",
+      "OLMo 3 7B",
+      "Qwen 3.5 9B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/minuspod-review.ts",
+    "models": [
+      "qwen3:14b",
+      "qwen3:8b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/omit-redact-review.ts",
+    "models": [
+      "GLiNER2"
     ]
   },
   {
@@ -1436,6 +2399,20 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/codanna-review.ts",
+    "models": [
+      "AllMiniLML6V2",
+      "MultilingualE5Small"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/openviking-review.ts",
+    "models": [
+      "qwen3-embedding:0.6b",
+      "qwen3.5:4b"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts",
     "models": [
       "FLUX 3 Image Klein",
@@ -1446,9 +2423,11 @@
       "FLUX.2 klein 4B",
       "HiDream-O1",
       "Qwen-Image",
+      "Qwen-Image-2.1",
       "Qwen-Image-2512",
       "Qwen-Image-Edit",
-      "Stable Diffusion 3.5"
+      "Stable Diffusion 3.5",
+      "Z-Image Turbo"
     ]
   },
   {
@@ -1464,6 +2443,15 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/loors-review.ts",
+    "models": [
+      "Anthropic",
+      "GGUF models",
+      "Ollama",
+      "OpenAI"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
     "models": [
       "Qwen 3.6 27B",
@@ -1472,6 +2460,19 @@
       "Qwen3 14B",
       "Qwen3 32B",
       "Qwen3 8B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/voibe-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/knownote-review.ts",
+    "models": [
+      "Ollama",
+      "multilingual-e5-small"
     ]
   },
   {
@@ -1488,20 +2489,50 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/beetroot-review.ts",
+    "models": [
+      "qwen3:8b"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
     "models": [
-      "Llama 4 Scout",
-      "Mistral 7B",
-      "Phi-3.5 Mini 3.8B",
-      "Qwen2.5 7B",
-      "Qwen3.6"
+      "Mistral Small 3.2 24B",
+      "Qwen3.6 27B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/codex-cli-review.ts",
+    "models": [
+      "gpt-oss"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/arara-voice-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/rollfilm-review.ts",
+    "models": [
+      "CLIP",
+      "SegFormer"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/voquill-review.ts",
+    "models": [
+      "Whisper"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/iimagine-desktop-review.ts",
     "models": [
       "Gemma 4",
-      "Kokoro"
+      "Kokoro",
+      "Qwen 3"
     ]
   },
   {
@@ -1513,6 +2544,22 @@
       "Microsoft Lens Turbo",
       "Ming-Image-0.1-Design",
       "Qwen Image Edit 2511",
+      "Z-Image"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/amuse-review.ts",
+    "models": [
+      "ACE-Step v1.5",
+      "FLUX.2 Klein",
+      "FLUX.3 Klein",
+      "Gemma 4",
+      "HunyuanVideo 1.5",
+      "LTX-2.5",
+      "Qwen 3.8",
+      "Qwen Image",
+      "Stable Diffusion 3.5",
+      "Wan 2.2",
       "Z-Image"
     ]
   },
@@ -1534,7 +2581,7 @@
     "file": "src/lib/power-local-llm/articles/on-device-ai-review.ts",
     "models": [
       "DeepSeek",
-      "Gemma 4",
+      "Gemma 3",
       "Llama 3",
       "Mistral",
       "Phi-4",
@@ -1554,6 +2601,45 @@
       "Gemini Flash",
       "LM Studio",
       "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/llmkube-review.ts",
+    "models": [
+      "phi-4-mini"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/oh-my-ppt-review.ts",
+    "models": [
+      "qwen2.5-coder:14b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "models": [
+      "Gemma 4",
+      "Granite 4.2",
+      "LFM2",
+      "MiniCPM5",
+      "Ministral 3",
+      "Phi-4 mini",
+      "SmolLM3",
+      "gpt-oss"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/qmd-review.ts",
+    "models": [
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/nodetool-review.ts",
+    "models": [
+      "GGUF models",
+      "MLX models",
+      "Ollama models"
     ]
   },
   {
@@ -1578,6 +2664,24 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/upscayl-review.ts",
+    "models": [
+      "HFA2k",
+      "Real-ESRGAN",
+      "Remacri",
+      "UltraSharp"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/vapourkit-review.ts",
+    "models": [
+      "AnimeJaNai",
+      "DirectML",
+      "NCNN Vulkan",
+      "TensorRT"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/lm-playground-review.ts",
     "models": [
       "DeepSeek-R1 Distill",
@@ -1593,10 +2697,46 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/youcoded-review.ts",
+    "models": [
+      "GPT-OSS",
+      "Gemma",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/talkify-review.ts",
+    "models": [
+      "Apple SpeechAnalyzer",
+      "Whisper large-v3-turbo"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/blurt-review.ts",
+    "models": [
+      "Gemma",
+      "Qwen3-ASR",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hovor-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/chainforge-review.ts",
+    "models": [
+      "Gemma",
+      "Llama",
+      "Qwen"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/replace-github-copilot-with-local-llm.ts",
     "models": [
-      "Codestral 22B",
-      "DeepSeek-V3",
       "Qwen2.5-Coder 7B",
       "Qwen3-Coder 30B"
     ]
@@ -1619,6 +2759,28 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/captain-memo-review.ts",
+    "models": [
+      "voyage-4-nano"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/opencompass-review.ts",
+    "models": [
+      "DeepSeek",
+      "Gemma",
+      "Llama",
+      "Mistral",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/paperless-ngx-review.ts",
+    "models": [
+      "Llama"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/nanobrowser-review.ts",
     "models": [
       "LM Studio",
@@ -1629,7 +2791,6 @@
     "file": "src/lib/power-local-llm/articles/local-llm-email-and-calendar-automation.ts",
     "models": [
       "Llama 3.3 70B",
-      "Mistral Small 4",
       "Phi-4 Mini",
       "Qwen3 14B"
     ]
@@ -1640,6 +2801,12 @@
       "Llama 3.3 70B",
       "Ministral 3 8B",
       "Qwen3 8B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/lean-ctx-review.ts",
+    "models": [
+      "No model included; works with the model your AI tool uses, and its proxy can be pointed at Ollama or vLLM"
     ]
   },
   {
@@ -1654,14 +2821,40 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/talat-review.ts",
+    "models": [
+      "Ollama",
+      "Qwen"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts",
     "models": [
-      "BAAI/bge-m3",
-      "BAAI/bge-small-en-v1.5",
-      "Llama 3.1 8B",
-      "Qwen3 14B",
-      "mxbai-embed-large",
-      "nomic-embed-text v1.5"
+      "all-MiniLM-L6-v2",
+      "mxbai-embed-large"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/codewhale-review.ts",
+    "models": [
+      "DeepSeek"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/mirobody-review.ts",
+    "models": [
+      "GLM-OCR",
+      "MiniCPM5",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/dashai-review.ts",
+    "models": [
+      "Llama",
+      "Mistral",
+      "Qwen",
+      "Stable Diffusion"
     ]
   },
   {
@@ -1690,6 +2883,12 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/screenmind-review.ts",
+    "models": [
+      "Gemma 4"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/krita-ai-diffusion-review.ts",
     "models": [
       "Flux 2",
@@ -1703,13 +2902,21 @@
     "file": "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
     "models": [
       "Chatterbox",
-      "Chatterbox Multilingual v3",
-      "Piper"
+      "Chatterbox Multilingual V3",
+      "Chatterbox-Nano",
+      "Chatterbox-Turbo",
+      "F5-TTS",
+      "Kitten TTS",
+      "Kokoro",
+      "Piper 1.9.1"
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/pocketllm-lite-review.ts",
+    "file": "src/lib/power-local-llm/articles/frameshift-review.ts",
     "models": [
+      "BRIA RMBG 3.0",
+      "RIFE",
+      "Real-ESRGAN",
       "Whisper"
     ]
   },
@@ -1734,13 +2941,62 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/memo-ai-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/kraken-review.ts",
+    "models": [
+      "PP-OCRv6"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/calibraw-review.ts",
+    "models": [
+      "BiRefNet",
+      "Big-LaMa",
+      "FLUX.2 Klein",
+      "SAM 2.1"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/alzeo-review.ts",
+    "models": [
+      "Gemma",
+      "Mistral",
+      "Nemotron",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/marimo-review.ts",
+    "models": [
+      "CodeLlama",
+      "Llama 3.1",
+      "Qwen"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/llava-review.ts",
     "models": [
+      "Gemma 3",
       "LLaVA",
       "LLaVA-1.5",
       "LLaVA-NeXT",
+      "LLaVA-OneVision",
       "Llama 3.2 Vision",
-      "Qwen2.5-VL"
+      "Qwen2.5-VL",
+      "Qwen3-VL"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/observer-ai-review.ts",
+    "models": [
+      "OneJev",
+      "Qwen3.5"
     ]
   },
   {
@@ -1749,6 +3005,13 @@
       "DeepSeek-R1-Distill-Qwen",
       "Llama 3.2",
       "Qwen3"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/paperwise-review.ts",
+    "models": [
+      "minicpm-v",
+      "qwen3:8b"
     ]
   },
   {
@@ -1765,12 +3028,51 @@
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/ollama-local-ai-review.ts",
+    "file": "src/lib/power-local-llm/articles/inferpal-review.ts",
     "models": [
-      "Gemma",
-      "Llama 3",
-      "Mistral",
-      "Phi",
+      "Gemma 4 12B",
+      "Granite 4.2 8B",
+      "Qwen3.8 27B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hob-review.ts",
+    "models": [
+      "Gemma 4",
+      "Qwen3-VL",
+      "gpt-oss"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/tts-webui-review.ts",
+    "models": [
+      "AudioGen",
+      "Bark",
+      "Kokoro",
+      "MusicGen",
+      "Tortoise",
+      "XTTSv2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/cellpose-review.ts",
+    "models": [
+      "Cellpose-SAM",
+      "CellposeDINO",
+      "DINOv3"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/reme-review.ts",
+    "models": [
+      "Default configuration uses qwen3.7-plus through an OpenAI-compatible interface; other backends including Ollama are registered"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/zeraix-review.ts",
+    "models": [
+      "Gemma 4",
+      "LFM2.5",
       "Qwen"
     ]
   },
@@ -1785,9 +3087,9 @@
   {
     "file": "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
     "models": [
-      "Llama 3.2 3B",
-      "Phi-4 Mini",
-      "Qwen3 8B",
+      "Qwen3.5 2B",
+      "Qwen3.5 4B",
+      "Qwen3.5 9B",
       "bge-m3",
       "mxbai-embed-large",
       "nomic-embed-text"
@@ -1819,6 +3121,7 @@
       "DeepSeek-V3",
       "DeepSeek-V4-Flash",
       "DeepSeek-V4-Pro",
+      "DeepSeek-V4.1-Flash",
       "Llama 3.1",
       "Llama 3.3",
       "Qwen2.5",
@@ -1847,6 +3150,12 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/mibee-nvr-review.ts",
+    "models": [
+      "YOLO11"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/private-llm-review.ts",
     "models": [
       "DeepSeek-R1 Distill",
@@ -1863,13 +3172,35 @@
   {
     "file": "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
     "models": [
+      "Gemma 3",
       "Gemma 4",
+      "Kokoro",
       "Llama",
-      "Mistral",
       "Phi-4",
-      "Qwen 3.5",
       "Qwen3",
-      "Stable Diffusion XL"
+      "SmolVLM",
+      "Stable Diffusion XL",
+      "Whisper",
+      "Z-Image-Turbo"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/knovum-review.ts",
+    "models": [
+      "Qwen3",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/inference-gateway-review.ts",
+    "models": [
+      "Llama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/morphik-core-review.ts",
+    "models": [
+      "Qwen"
     ]
   },
   {
@@ -1882,9 +3213,32 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/tierlm-review.ts",
+    "models": [
+      "Gemma",
+      "Llama",
+      "Qwen",
+      "gpt-oss"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/xtts-v2-review.ts",
     "models": [
       "XTTS v2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/bisheng-review.ts",
+    "models": [
+      "DeepSeek",
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/agno-review.ts",
+    "models": [
+      "Llama 3.1",
+      "gpt-oss"
     ]
   },
   {
@@ -1905,13 +3259,23 @@
       "LLaVA",
       "Llama 3.1",
       "Mistral-7B",
-      "SigLIP"
+      "SigLIP",
+      "SmolVLM"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/linkwarden-review.ts",
     "models": [
       "phi3:mini-4k"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pandrator-review.ts",
+    "models": [
+      "BreezeTTS 2",
+      "Kokoro-82M",
+      "Qwen3-TTS",
+      "XTTS v2"
     ]
   },
   {
@@ -1924,13 +3288,27 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/roborev-review.ts",
+    "models": [
+      "GLM-5.1"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/yovoice-review.ts",
     "models": [
       "ACE-Step",
+      "Audio8 TTS",
+      "CosyVoice 3",
       "IndexTTS",
       "Kokoro",
       "Qwen3-TTS",
       "XTTS v2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/dictivo-review.ts",
+    "models": [
+      "Whisper"
     ]
   },
   {
@@ -1950,6 +3328,18 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/remembra-review.ts",
+    "models": [
+      "nomic-embed-text"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/papyrus-review.ts",
+    "models": [
+      "Qwen VL"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/lm-studio-vs-jan-vs-gpt4all-2026.ts",
     "models": [
       "Gemma 4 E2B",
@@ -1959,11 +3349,19 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/nosignal-ai-review.ts",
+    "models": [
+      "Qwen3.5 4B",
+      "Qwen3.5 9B"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/return-editor-review.ts",
     "models": [
       "Bielik 11B v3",
       "GPT-OSS 20B",
       "Granite 4.1 8B",
+      "Qwen3.5 35B-A3B",
       "Qwen3.5 9B"
     ]
   },
@@ -1977,9 +3375,48 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/open-assistant-review.ts",
+    "models": [
+      "Llama 3.1"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/usecomputer-review.ts",
+    "models": [
+      "Claude",
+      "GPT"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts",
+    "models": [
+      "High Fidelity",
+      "Recover",
+      "Redefine",
+      "Standard 2",
+      "Standard Max",
+      "Wonder"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/litgpt-review.ts",
+    "models": [
+      "Llama 3.2",
+      "Phi-2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/uteke-review.ts",
+    "models": [
+      "EmbeddingGemma"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/ollama-vision-models-review.ts",
     "models": [
+      "GLM-OCR",
       "Gemma 3",
+      "Gemma 4",
       "Granite 3.2 Vision",
       "LLaVA",
       "Llama 3.2 Vision",
@@ -1988,7 +3425,8 @@
       "Mistral Small 3.1",
       "Moondream",
       "Qwen2.5-VL",
-      "Qwen3-VL"
+      "Qwen3-VL",
+      "Qwen3.5"
     ]
   },
   {
@@ -1998,6 +3436,12 @@
       "Kokoro-82M",
       "Piper",
       "XTTS v2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/lmcache-review.ts",
+    "models": [
+      "Qwen3-8B"
     ]
   },
   {
@@ -2011,6 +3455,13 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/sourceweft-review.ts",
+    "models": [
+      "OpenAI-compatible endpoints",
+      "OpenRouter"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/best-local-llm-apps-iphone-2026.ts",
     "models": [
       "Gemma 3 4B",
@@ -2021,6 +3472,16 @@
       "Qwen3 1.7B",
       "Qwen3.5 4B",
       "SmolLM 2 1.7B"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/nobodywho-chat-review.ts",
+    "models": [
+      "Gemma 4",
+      "Granite 4.1",
+      "LFM2.5",
+      "Ministral 3",
+      "Qwen3.5"
     ]
   },
   {
@@ -2041,6 +3502,14 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/memos-review.ts",
+    "models": [
+      "DeepSeek",
+      "GPT",
+      "Qwen"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "models": [
       "DeepSeek V4.1 Flash",
@@ -2056,11 +3525,30 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/vocello-review.ts",
+    "models": [
+      "Qwen3-TTS"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/opentypeless-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-ai-geetmark-review.ts",
     "models": [
       "Hugging Face models",
       "LoRA",
       "Stable Diffusion"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/uniquechat-review.ts",
+    "models": [
+      "SmolLM2-135M-Instruct",
+      "SmolVLM-256M-Instruct"
     ]
   },
   {
@@ -2074,13 +3562,30 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/kokon-review.ts",
+    "models": [
+      "Qwen-Image 2.1 Turbo",
+      "Qwen3-VL"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/mimvox-review.ts",
+    "models": [
+      "Chatterbox",
+      "OmniVoice",
+      "Qwen3-TTS",
+      "VoxCPM2",
+      "Whisper"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
     "models": [
       "Gemma 4 31B",
-      "Hermes 4 70B",
-      "Kimi K2.6",
+      "Hermes 4.3 36B",
+      "Kimi K3",
       "Llama 3.3 70B",
-      "Qwen3.6 27B"
+      "Qwen3.8-27B"
     ]
   },
   {
@@ -2092,19 +3597,37 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/vocalinux-review.ts",
+    "models": [
+      "Parakeet",
+      "VOSK",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/trendradar-review.ts",
+    "models": [
+      "DeepSeek"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/localmcp-review.ts",
     "models": [
       "Apple Intelligence"
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/opensubs-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/liquid-apollo-review.ts",
     "models": [
-      "GPT-6.2 Astra",
-      "LFM2-1.2B",
-      "LFM2-2.6B",
-      "LFM2-350M",
-      "LFM2-700M",
+      "GPT-6.2 Sol",
+      "LFM3-1.7B",
+      "LFM3-VL-2B",
       "Llama 4 Scout"
     ]
   },
@@ -2116,6 +3639,17 @@
       "Whisper medium",
       "Whisper small",
       "Whisper tiny"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/alh-pro-review.ts",
+    "models": [
+      "BiRefNet",
+      "Demucs",
+      "RIFE",
+      "Real-CUGAN",
+      "Real-ESRGAN",
+      "waifu2x"
     ]
   },
   {
@@ -2131,30 +3665,71 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/vanta-client-review.ts",
+    "models": [
+      "Apple Intelligence"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/kibitz-review.ts",
+    "models": [
+      "Claude",
+      "GPT-4o"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/blorple-review.ts",
+    "models": [
+      "Gemma 3",
+      "Llama 3.2",
+      "Qwen3",
+      "SmolLM2",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/sdai-review.ts",
+    "models": [
+      "PrismML Bonsai Image 4B",
+      "SDXL",
+      "Stable Diffusion 1.5"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/joanium-review.ts",
+    "models": [
+      "LM Studio",
+      "Ollama"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts",
     "models": [
+      "CogVideoX",
+      "HunyuanVideo 1.5",
       "Idefics",
       "LLaVA",
-      "Stable Diffusion"
+      "LTX-2.3",
+      "Stable Diffusion",
+      "Wan2.2"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts",
     "models": [
-      "BAAI/bge-code-v1",
       "BAAI/bge-large-en-v1.5",
-      "BAAI/bge-large-zh-v1.5",
       "BAAI/bge-m3",
-      "OpenAI text-embedding-3-large",
-      "Qwen3-Embedding-4B",
-      "Qwen3-Embedding-8B",
-      "all-MiniLM-L6-v2",
       "gte-large",
       "jina-embeddings-v3",
       "mxbai-embed-large-v1",
       "nomic-embed-text-v2",
-      "snowflake-arctic-embed-l-v2.0",
-      "voyage-code-3"
+      "snowflake-arctic-embed-l-v2.0"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/openadapt-review.ts",
+    "models": [
+      "OpenAdapt-Veto-4B-r6"
     ]
   },
   {
@@ -2163,6 +3738,24 @@
       "Ollama",
       "Piper",
       "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/xerj-review.ts",
+    "models": [
+      "all-MiniLM-L6-v2"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/skyvern-review.ts",
+    "models": [
+      "gemma4"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/codecompanion-nvim-review.ts",
+    "models": [
+      "Qwen"
     ]
   },
   {
@@ -2177,6 +3770,12 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/mcphub-review.ts",
+    "models": [
+      "text-embedding-3-small"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/open-llm-vtuber-review.ts",
     "models": [
       "Faster-Whisper",
@@ -2187,17 +3786,32 @@
   {
     "file": "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
     "models": [
-      "Gemma 3 12B",
       "Llama 3.1 8B",
       "Llama 3.2 3B",
       "Mistral 7B",
-      "Qwen3 8B"
+      "Qwen3 8B",
+      "Qwen3.6-35B-A3B",
+      "gpt-oss:20b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/claude-real-video-review.ts",
+    "models": [
+      "Claude",
+      "Whisper"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/browser-use-review.ts",
     "models": [
       "Ollama"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/jestype-review.ts",
+    "models": [
+      "Moonshine",
+      "Parakeet"
     ]
   },
   {
@@ -2212,16 +3826,85 @@
     "models": [
       "Bielik",
       "Gemma 4",
-      "LFM2.5",
+      "LFM 2.5",
+      "LFM 3",
       "LLaMA 3.2",
-      "Qwen 3",
-      "Qwen2.5"
+      "Qwen 2.5",
+      "Qwen 3"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/vocamac-review.ts",
+    "models": [
+      "Apple Speech",
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/sayit-review.ts",
+    "models": [
+      "Cohere Transcribe 2",
+      "Fun-ASR",
+      "Qwen3-ASR",
+      "SenseVoice"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/speechpulse-review.ts",
+    "models": [
+      "Parakeet V3",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/hitoku-draft-review.ts",
+    "models": [
+      "Gemma 4",
+      "Parakeet",
+      "Qwen3-ASR",
+      "Qwen3.5",
+      "WhisperKit"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/llm-router-review.ts",
+    "models": [
+      "Bielik"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/zettabrain-rag-review.ts",
+    "models": [
+      "nomic-embed-text",
+      "phi4-mini"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/mirli-review.ts",
+    "models": [
+      "ACE-Step 1.5",
+      "Chatterbox",
+      "Kokoro",
+      "Stable Audio 3.0"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/keystone-review.ts",
+    "models": [
+      "qwen3.5:4b",
+      "qwen3.5:9b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/digup-review.ts",
+    "models": [
+      "EmbeddingGemma 2"
     ]
   },
   {
     "file": "src/lib/power-local-llm/articles/local-rag-on-your-pdfs-step-by-step.ts",
     "models": [
-      "Mistral Small 4",
       "Phi-4 Mini",
       "Qwen3 8B",
       "nomic-embed-text-v1.5"
@@ -2242,6 +3925,7 @@
     "models": [
       "FLUX.1 dev",
       "FLUX.1 schnell",
+      "FLUX.2 klein 4B",
       "Stable Diffusion 1.5",
       "Stable Diffusion 2.1",
       "Stable Diffusion 3 Medium",
@@ -2249,6 +3933,13 @@
       "Stable Diffusion 3.5 Large Turbo",
       "Stable Diffusion 3.5 Medium",
       "Stable Diffusion XL 1.0"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/nomily-review.ts",
+    "models": [
+      "Ollama",
+      "SenseVoice"
     ]
   },
   {
@@ -2265,22 +3956,80 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/dossier-review.ts",
+    "models": [
+      "qwen2.5:7b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/ltx-desktop-review.ts",
+    "models": [
+      "LTX 2.3",
+      "LTX 2.5"
+    ]
+  },
+  {
     "file": "src/lib/power-local-llm/articles/local-ai-mail-review.ts",
     "models": [
       "Google Gemini"
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/murmur-review.ts",
+    "file": "src/lib/power-local-llm/articles/dreamshift-review.ts",
     "models": [
-      "Magenta RT",
-      "Orpheus"
+      "Antigravity",
+      "Claude Code",
+      "Codex"
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/meetini-review.ts",
+    "file": "src/lib/power-local-llm/articles/synthadoc-review.ts",
     "models": [
-      "OpenAI"
+      "Gemini Flash",
+      "Ollama",
+      "qwen3.5:4b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pmetal-review.ts",
+    "models": [
+      "MLX",
+      "Qwen3"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/murmur-review.ts",
+    "models": [
+      "Magenta RT",
+      "Orpheus",
+      "Stable Audio 3 Medium"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/papra-review.ts",
+    "models": [
+      "Optional: a model you choose through Ollama, LM Studio, vLLM or a cloud provider"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/diction-review.ts",
+    "models": [
+      "Parakeet",
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/docling-studio-review.ts",
+    "models": [
+      "Docling",
+      "granite-embedding-reranker-english-r2",
+      "granite4.1:3b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/memmachine-review.ts",
+    "models": [
+      "Needs a language model and an embedding model; documented providers include OpenAI, Amazon Bedrock, Ollama and OpenAI-compatible endpoints"
     ]
   },
   {
@@ -2288,6 +4037,26 @@
     "models": [
       "ElevenLabs Eleven v4",
       "Kokoro-82M"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/napari-chat-assistant-review.ts",
+    "models": [
+      "nemotron-cascade-2:30b",
+      "qwen2.5:7b"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/bankmcp-review.ts",
+    "models": [
+      "Qwen"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/opennvr-review.ts",
+    "models": [
+      "YOLOX-tiny",
+      "granite4:micro"
     ]
   },
   {
@@ -2326,11 +4095,38 @@
     ]
   },
   {
+    "file": "src/lib/power-local-llm/articles/higress-review.ts",
+    "models": [
+      "Ollama",
+      "vLLM"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/pictopy-review.ts",
+    "models": [
+      "FaceNet",
+      "SigLIP2",
+      "YOLOv11"
+    ]
+  },
+  {
+    "file": "src/lib/power-local-llm/articles/riffado-review.ts",
+    "models": [
+      "Whisper"
+    ]
+  },
+  {
+    "file": "src/lib/local-llms/articles/create-custom-local-models.ts",
+    "models": [
+      "Qwen3-8B"
+    ]
+  },
+  {
     "file": "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
     "models": [
       "Apple AFM 3 Cloud Pro",
+      "Apple AFM 3 Core",
       "Apple AFM 3 Core Advanced",
-      "Apple AFM Core",
       "Gemma",
       "Google Gemini",
       "Llama",
@@ -2343,21 +4139,27 @@
       "DeepSeek-R1",
       "DeepSeek-R1-Distill-Qwen-14B",
       "DeepSeek-R1-Distill-Qwen-32B",
-      "DeepSeek-V4-Flash",
-      "DeepSeek-V4-Pro"
+      "DeepSeek-V4-Pro",
+      "DeepSeek-V4.1-Flash"
     ]
   },
   {
     "file": "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
     "models": [
+      "BitNet b1.58 2B4T",
+      "DeepSeek-R1-Distill 1.5B",
       "Gemma 4 E2B",
       "Llama 3.2 3B",
+      "Mistral 7B",
+      "Phi-3 Mini 3.8B",
       "Phi-4-mini 3.8B",
+      "Qwen2.5 1.5B",
       "Qwen3 0.6B",
       "Qwen3 1.7B",
       "Qwen3 4B",
       "Qwen3 8B",
       "Qwen3.5 0.8B",
+      "Qwen3.5 27B",
       "Qwen3.5 2B",
       "Qwen3.5 4B"
     ]
@@ -2368,9 +4170,10 @@
       "DeepSeek",
       "GLM",
       "Gemma",
-      "Kimi K2",
+      "Kimi",
       "Llama",
       "Mistral",
+      "Muse",
       "OLMo",
       "Phi",
       "Qwen",
@@ -2405,7 +4208,10 @@
       "Qwen3-VL 30B-A3B",
       "Qwen3-VL 32B",
       "Qwen3-VL 4B",
-      "Qwen3-VL 8B"
+      "Qwen3-VL 8B",
+      "Qwen3.5",
+      "Qwen3.6",
+      "Qwen4-35B-A3B"
     ]
   },
   {
@@ -2422,9 +4228,15 @@
   {
     "file": "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts",
     "models": [
+      "MLX Whisper",
+      "Parakeet TDT 0.6B v3",
       "Whisper large-v3",
+      "Whisper large-v3-turbo",
       "Whisper small",
-      "Whisper tiny"
+      "Whisper tiny",
+      "WhisperKit",
+      "distil-large-v3",
+      "faster-whisper"
     ]
   },
   {
@@ -2475,11 +4287,9 @@
   {
     "file": "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts",
     "models": [
-      "DeepSeek 67B",
       "DeepSeek-R1-Distill-Llama-70B",
       "Llama 3.1 8B",
       "Llama 3.3 70B",
-      "Mixtral 8x22B",
       "Qwen2.5-72B"
     ]
   },
@@ -2494,7 +4304,8 @@
       "Nemotron 3.5 Lightning",
       "Phi-4-mini",
       "Qwen2.5-Coder 7B",
-      "Qwen3.8-27B"
+      "Qwen3.8-27B",
+      "Qwen4-35B-A3B"
     ]
   },
   {
@@ -2503,8 +4314,10 @@
       "DeepSeek-R1 distills",
       "Devstral Small 2 24B",
       "Dolphin 3.0",
+      "Flint",
       "GLM-5.3",
       "Gemma 4",
+      "Inkling 2 Mini",
       "Kimi K2.6",
       "Kimi K2.7 Code",
       "Laguna XS 2.1",
@@ -2515,6 +4328,7 @@
       "Nemotron 3.5 Super",
       "Phi-4 Mini",
       "Qwen3.8-27B",
+      "Qwen4-35B-A3B",
       "gpt-oss:120b",
       "gpt-oss:20b",
       "qwen3-coder:30b",
@@ -2528,43 +4342,39 @@
       "Gemma 4 31B",
       "Ministral 3 8B",
       "Mistral Small 3.2 24B",
+      "Mistral Small 4 119B A6B",
       "Qwen3.5 9B",
-      "Qwen3.8-27B"
+      "Qwen3.8-27B",
+      "Qwen4-35B-A3B"
     ]
   },
   {
     "file": "src/lib/local-llms/articles/best-cpu-only-llm.ts",
     "models": [
       "DeepSeek-R1 7B",
+      "Gemma 4 26B A4B",
       "Gemma 4 E2B",
+      "Gemma 4 E4B",
       "Llama 3.2 3B",
       "Phi-4 Mini",
-      "Qwen3 8B"
-    ]
-  },
-  {
-    "file": "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026.ts",
-    "models": [
-      "DeepSeek-V3",
-      "Llama 3.3 70B",
-      "Qwen2.5-72B",
-      "Qwen2.5-Coder 32B"
+      "Qwen3 30B-A3B",
+      "Qwen3 8B",
+      "Qwen3.5 4B",
+      "gpt-oss 20B"
     ]
   },
   {
     "file": "src/lib/local-llms/articles/text-generation-webui-vs-vllm-vs-llamacpp.ts",
     "models": [
+      "Llama 3.1 8B",
       "Llama 3.2 3B",
-      "Llama 4 Scout",
       "Mistral 7B",
-      "Phi-3 3.8B",
       "Qwen3 8B"
     ]
   },
   {
     "file": "src/lib/local-llms/articles/qwen-local-gdpr-setup-guide-2026.ts",
     "models": [
-      "Llama 4 Scout",
       "Qwen2.5-Coder 14B",
       "Qwen3 14B",
       "Qwen3 8B"
@@ -2576,20 +4386,24 @@
       "Llama 3.1 8B",
       "Llama 3.3 70B",
       "Ministral 3 8B",
-      "Phi-4",
-      "Whisper large-v3"
+      "Phi-4"
     ]
   },
   {
     "file": "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
     "models": [
+      "Gemma 4 12B",
       "Gemma 4 E2B",
+      "Gemma 4 E4B",
       "Llama 3.1 8B",
       "Llama 3.2 1B",
       "Llama 3.2 3B",
       "Mistral 7B",
       "Phi-4 Mini 3.8B",
-      "Qwen3 8B"
+      "Qwen3 8B",
+      "Qwen3.5",
+      "Qwen3.8 27B",
+      "Qwen4-35B-A3B"
     ]
   },
   {
@@ -2607,11 +4421,11 @@
   {
     "file": "src/lib/local-llms/articles/xinference-llama-qwen-chatglm-mistral.ts",
     "models": [
-      "ChatGLM4 9B",
+      "GLM-4 9B",
       "Llama 3.1 8B Instruct",
       "Llama 3.3 70B Instruct",
       "Mistral 7B Instruct v0.3",
-      "Mixtral 8x22B Instruct",
+      "Mixtral 8x7B Instruct",
       "Qwen2.5 72B Instruct",
       "Qwen3 8B"
     ]
@@ -2632,9 +4446,12 @@
     "file": "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
     "models": [
       "DeepSeek-V4.1-Flash-1017",
-      "Kimi K2.6",
+      "Kimi K3",
       "Llama 4 Scout",
+      "Mistral Small",
       "Qwen 3.6 35B-A3B",
+      "Qwen3.8-27B",
+      "Qwen4-35B-A3B",
       "gpt-oss:20b"
     ]
   },
@@ -2649,24 +4466,6 @@
     ]
   },
   {
-    "file": "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
-    "models": [
-      "DeepSeek-R1",
-      "DeepSeek-R1-0528-Qwen3-8B",
-      "DeepSeek-R1-Distill-Llama-70B",
-      "DeepSeek-R1-Distill-Llama-8B",
-      "DeepSeek-R1-Distill-Qwen-1.5B",
-      "DeepSeek-R1-Distill-Qwen-14B",
-      "DeepSeek-R1-Distill-Qwen-32B",
-      "DeepSeek-R1-Distill-Qwen-7B",
-      "DeepSeek-V4-Flash",
-      "DeepSeek-V4-Pro",
-      "GPT-6 Luna",
-      "GPT-6.2 Sol",
-      "OpenAI o1-mini"
-    ]
-  },
-  {
     "file": "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts",
     "models": [
       "Llama 3.1 8B",
@@ -2674,7 +4473,7 @@
       "Mixtral 8x7B",
       "Phi-4",
       "Qwen3 14B",
-      "Qwen3 32B"
+      "Qwen3.6 27B"
     ]
   },
   {
@@ -2708,6 +4507,35 @@
     ]
   },
   {
+    "file": "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai.ts",
+    "models": [
+      "DeepSeek-V3",
+      "Llama 3.3 70B",
+      "Qwen2.5-72B",
+      "Qwen2.5-Coder 32B"
+    ]
+  },
+  {
+    "file": "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
+    "models": [
+      "DeepSeek-R1",
+      "DeepSeek-R1-0528-Qwen3-8B",
+      "DeepSeek-R1-Distill-Llama-70B",
+      "DeepSeek-R1-Distill-Llama-8B",
+      "DeepSeek-R1-Distill-Qwen-1.5B",
+      "DeepSeek-R1-Distill-Qwen-14B",
+      "DeepSeek-R1-Distill-Qwen-32B",
+      "DeepSeek-R1-Distill-Qwen-7B",
+      "DeepSeek-V4-Flash",
+      "DeepSeek-V4-Pro",
+      "GPT-6 Luna",
+      "GPT-6.2 Sol",
+      "OpenAI o1-mini",
+      "Qwen3-32B",
+      "Qwen3-8B"
+    ]
+  },
+  {
     "file": "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts",
     "models": [
       "LLaVA 7B",
@@ -2725,14 +4553,16 @@
       "Qwen3.5-9B",
       "Qwen3.6-27B",
       "Qwen3.6-35B-A3B",
-      "Qwen3.8-27B"
+      "Qwen3.8-27B",
+      "Qwen3.8-Flash-Next",
+      "Qwen4-35B-A3B"
     ]
   },
   {
     "file": "src/lib/local-llms/articles/local-llm-hardware-guide.ts",
     "models": [
       "DeepSeek-R1",
-      "Devstral Small 24B",
+      "Devstral Small 2 (24B)",
       "GLM-5.3",
       "Gemma 3 4B",
       "Kimi K2.6/K2.7 Code",
@@ -2744,6 +4574,14 @@
       "Qwen3 8B/14B/32B",
       "Qwen3.6 27B",
       "Qwen3.8 27B"
+    ]
+  },
+  {
+    "file": "src/lib/local-llms/articles/local-llm-workstation-build.ts",
+    "models": [
+      "Llama 3.3 70B",
+      "gpt-oss 120b",
+      "gpt-oss 20b"
     ]
   },
   {
@@ -2776,21 +4614,12 @@
   {
     "file": "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts",
     "models": [
+      "Gemma 4",
       "Llama 3.1 8B",
       "Llama 3.3 70B",
       "Ministral 3 8B",
-      "Phi-4"
-    ]
-  },
-  {
-    "file": "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts",
-    "models": [
-      "Codestral 22B",
-      "Devstral Small 24B",
-      "Kimi K2.6",
-      "Qwen3 8B",
-      "Qwen3.8-27B",
-      "gpt-oss:20b"
+      "Phi-4",
+      "Qwen3.5-35B-A3B"
     ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "models": [
     {
       "company": "Supersonic Labs",
@@ -705,6 +705,18 @@
       "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html",
       "verified_date": "2026-07-13",
       "notes": "Amazon's own Bedrock documentation. Nova 2 Lite/Sonic are the current generation; Nova Lite/Micro/Pro/Premier/Sonic/Canvas/Reel (v1) still listed as available."
+    },
+    {
+      "company": "Amazon",
+      "family": "Ergo",
+      "model": "Ergo-1.0",
+      "type": "open-weight",
+      "release_date": "2026-12-01",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "verified_date": "2026-12-27",
+      "notes": "Open-weight MoE agentic coding model; 1.1T total / 55B active parameters; 1M token context window; June 2026 knowledge cutoff. Weights available on Hugging Face (Amazon-FMR/Ergo). Confirmed on official Bedrock model card 2026-12-27."
     },
     {
       "company": "Amazon",

@@ -1,12 +1,9 @@
 {
-  "Devstral Small 24B": [
-    "src/lib/prompt-engineering/articles/ai-code-review.ts",
-    "src/lib/local-llms/articles/local-llm-hardware-guide.ts",
-    "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts"
+  "Devstral Small 2": [
+    "src/lib/prompt-engineering/articles/ai-code-review.ts"
   ],
   "Llama 4 Scout": [
     "src/lib/prompt-engineering/articles/ai-code-review.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
     "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
@@ -14,48 +11,64 @@
     "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
     "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts",
-    "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts",
-    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
     "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts",
     "src/lib/power-local-llm/articles/liquid-apollo-review.ts",
     "src/lib/local-llms/articles/70b-models-consumer-hardware.ts",
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
-    "src/lib/local-llms/articles/text-generation-webui-vs-vllm-vs-llamacpp.ts",
-    "src/lib/local-llms/articles/qwen-local-gdpr-setup-guide-2026.ts",
     "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts",
     "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
   ],
-  "Claude Opus 5": [
+  "Claude Opus 5.5": [
     "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts",
-    "src/lib/prompt-engineering/articles/single-prompt-method.ts",
+    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
     "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
-    "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
-    "src/lib/blog/blogContent.ts"
+    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
+    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
+    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
+    "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/prompt-bites/articles/best-llm-right-now.ts",
+    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts"
   ],
-  "GPT-5.5": [
+  "Claude Sonnet 5.5": [
+    "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts",
+    "src/lib/prompt-engineering/articles/prompt-engineering-setup-small-teams.ts",
+    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
+    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
+    "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts"
+  ],
+  "GPT-6.2 Sol": [
+    "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts",
+    "src/lib/prompt-engineering/articles/prompt-engineering-setup-small-teams.ts",
+    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
+    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
+    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/power-local-llm/articles/liquid-apollo-review.ts",
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
+  ],
+  "Gemini 3.1 Pro Preview": [
     "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts"
-  ],
-  "Gemini 3.1 Pro": [
-    "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts",
-    "src/lib/prompt-engineering/articles/single-prompt-method.ts",
-    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
-    "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
-    "src/lib/blog/blogContent.ts"
   ],
   "Llama 3.3 70B": [
     "src/lib/prompt-engineering/articles/how-to-test-prompts-across-models.ts",
-    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
+    "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
+    "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
+    "src/lib/prompt-bites/articles/vram-for-70b-model.ts",
+    "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
     "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
     "src/lib/power-local-llm/articles/best-vpn-ai-privacy-local-llm-2026.ts",
-    "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
     "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
     "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "src/lib/power-local-llm/articles/sillytavern-vs-agnai-vs-risuai-roleplay.ts",
     "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
-    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
     "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
     "src/lib/power-local-llm/articles/local-llm-email-and-calendar-automation.ts",
     "src/lib/power-local-llm/articles/best-nas-storage-local-ai-models-2026.ts",
@@ -71,83 +84,88 @@
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
     "src/lib/local-llms/articles/llm-quantization-explained.ts",
     "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts",
-    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026.ts",
     "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
     "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts",
     "src/lib/local-llms/articles/how-much-unified-memory-for-local-llm.ts",
     "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts",
+    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai.ts",
     "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts",
+    "src/lib/local-llms/articles/local-llm-workstation-build.ts",
     "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
   ],
-  "GPT-5.6": [
-    "src/lib/prompt-engineering/articles/single-prompt-method.ts",
-    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
-    "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
-    "src/lib/blog/blogContent.ts"
-  ],
   "Claude Haiku 5.5": [
+    "src/lib/prompt-engineering/articles/prompt-engineering-setup-small-teams.ts",
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
     "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts",
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
   ],
-  "Claude Opus 5.5": [
-    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
-    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
-    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
-    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
-    "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/prompt-bites/articles/best-llm-right-now.ts",
-    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts"
-  ],
   "GPT-6 Luna": [
+    "src/lib/prompt-engineering/articles/prompt-engineering-setup-small-teams.ts",
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
     "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/power-local-llm/articles/screenpipe-review.ts",
     "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts",
     "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
-  "GPT-6.2 Sol": [
+  "Gemini 4 Carbon": [
+    "src/lib/prompt-engineering/articles/prompt-engineering-setup-small-teams.ts",
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
+    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
+    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
     "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
+    "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
+    "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
+  ],
+  "Claude Opus 4.6": [
+    "src/lib/prompt-engineering/articles/how-to-write-a-system-prompt.ts"
+  ],
+  "Claude Opus 5": [
+    "src/lib/prompt-engineering/articles/how-to-write-a-system-prompt.ts",
+    "src/lib/prompt-engineering/articles/single-prompt-method.ts",
+    "src/lib/blog/blogContent.ts"
+  ],
+  "GPT-6.3 Astra": [
+    "src/lib/prompt-engineering/articles/how-to-write-a-system-prompt.ts",
+    "src/lib/prompt-engineering/articles/system-prompt-vs-user-prompt.ts",
+    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
+    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
+    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
+    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
+    "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
+    "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts"
+  ],
+  "GPT-5.6": [
+    "src/lib/prompt-engineering/articles/single-prompt-method.ts",
+    "src/lib/blog/blogContent.ts",
+    "src/lib/power-local-llm/articles/perfect-memory-review.ts"
+  ],
+  "Gemini 3.1 Pro": [
+    "src/lib/prompt-engineering/articles/single-prompt-method.ts",
+    "src/lib/blog/blogContent.ts"
+  ],
+  "Claude Sonnet 5.6": [
+    "src/lib/prompt-engineering/articles/system-prompt-vs-user-prompt.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
+  ],
+  "Gemini 3.8 Flash": [
+    "src/lib/prompt-engineering/articles/system-prompt-vs-user-prompt.ts",
+    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
+    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
   ],
   "Gemini 3.5 Flash-Lite": [
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts"
   ],
-  "Gemini 3.8 Flash": [
-    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
-    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts"
-  ],
-  "Gemini 4 Argon": [
-    "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
-    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
-    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
-    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
-    "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
-    "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/prompt-bites/articles/best-llm-right-now.ts"
-  ],
   "Llama 3.1 8B": [
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
-    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
     "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
     "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
     "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
@@ -158,11 +176,11 @@
     "src/lib/prompt-bites/articles/qwen-14b-vs-llama-8b.ts",
     "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
     "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
     "src/lib/prompt-bites/articles/radeon-6800m-local-llm.ts",
-    "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
+    "src/lib/prompt-bites/articles/q4-k-m-vs-q8-0.ts",
     "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
-    "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts",
     "src/lib/power-local-llm/articles/local-ai-workstation-build-guide.ts",
     "src/lib/power-local-llm/articles/private-llm-review.ts",
     "src/lib/power-local-llm/articles/lm-studio-vs-jan-vs-gpt4all-2026.ts",
@@ -171,6 +189,7 @@
     "src/lib/local-llms/articles/mac-mini-m5-local-ai-server.ts",
     "src/lib/local-llms/articles/llm-quantization-explained.ts",
     "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts",
+    "src/lib/local-llms/articles/text-generation-webui-vs-vllm-vs-llamacpp.ts",
     "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
     "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
     "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts",
@@ -182,147 +201,13 @@
   ],
   "DeepSeek-V4": [
     "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
     "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
     "src/lib/prompt-bites/articles/is-deepseek-gdpr-safe.ts"
   ],
-  "Qwen3.6": [
-    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
-    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
-    "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts",
-    "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts",
-    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
-    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts"
-  ],
-  "ChatGPT": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/power-local-llm/articles/perfect-memory-review.ts"
-  ],
-  "Claude Fable 5.2": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "Claude Sonnet 5.5": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
-    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
-    "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts"
-  ],
-  "GPT-4o": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/blog/blogContent.ts"
-  ],
-  "GPT-6.1 Terra": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "GPT-6.2 Astra": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
-    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
-    "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
-    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
-    "src/lib/prompt-engineering/articles/best-tools-structured-output.ts",
-    "src/lib/prompt-engineering/articles/prompts-to-repeatable-workflows.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/prompt-bites/articles/best-llm-right-now.ts",
-    "src/lib/power-local-llm/articles/liquid-apollo-review.ts"
-  ],
-  "Gemini 4 Carbon": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "Gemini 4 Hydrogen": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "Gemini 4 Neon": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "Gemma 4": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-private-rag.ts",
-    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
-    "src/lib/prompt-bites/articles/which-ollama-models-support-vision.ts",
-    "src/lib/power-local-llm/articles/ensu-review.ts",
-    "src/lib/power-local-llm/articles/iimagine-desktop-review.ts",
-    "src/lib/power-local-llm/articles/secret-ai-review.ts",
-    "src/lib/power-local-llm/articles/on-device-ai-review.ts",
-    "src/lib/power-local-llm/articles/lm-playground-review.ts",
-    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
-    "src/lib/power-local-llm/articles/private-mind-review.ts",
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
-  ],
-  "Grok 4.7": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "Mistral Large 4": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
-  ],
-  "Muse Glimmer 30B": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
-  ],
-  "Perplexity": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts"
-  ],
-  "Phi-4": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/best-japanese-language-models-local.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
-    "src/lib/prompt-bites/articles/best-ollama-models-rtx-3060-12gb.ts",
-    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
-    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
-    "src/lib/power-local-llm/articles/secret-ai-review.ts",
-    "src/lib/power-local-llm/articles/on-device-ai-review.ts",
-    "src/lib/power-local-llm/articles/private-llm-review.ts",
-    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
-    "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
-    "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts",
-    "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts",
-    "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
-  ],
-  "Qwen3.8-27B": [
-    "src/lib/prompt-engineering/articles/knowledge-cutoffs-and-geo.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts",
-    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/prompt-bites/articles/best-qwen-model-for-coding.ts",
-    "src/lib/prompt-bites/articles/best-korean-language-models-local.ts",
-    "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
-    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
-    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
-    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
-    "src/lib/local-llms/articles/70b-models-consumer-hardware.ts",
-    "src/lib/local-llms/articles/best-local-llms-2026.ts",
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
-    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
-    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts",
-    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
-    "src/lib/local-llms/articles/run-qwen-locally-guide-2026.ts",
-    "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts"
-  ],
-  "Mistral Small 4": [
-    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
-    "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts",
-    "src/lib/power-local-llm/articles/local-llm-email-and-calendar-automation.ts",
-    "src/lib/power-local-llm/articles/local-rag-on-your-pdfs-step-by-step.ts"
-  ],
   "Qwen3 8B": [
+    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
     "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
     "src/lib/prompt-bites/articles/best-models-amd-5700x-3070ti.ts",
     "src/lib/prompt-bites/articles/best-local-llm-6gb-vram.ts",
@@ -330,25 +215,25 @@
     "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
     "src/lib/prompt-bites/articles/is-qwen-gdpr-compliant.ts",
     "src/lib/prompt-bites/articles/rtx-4060-vs-rtx-3060-12gb.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-macbook-air-no-egpu.ts",
     "src/lib/prompt-bites/articles/fine-tuning-7b-model-locally-hardware.ts",
     "src/lib/prompt-bites/articles/qwen-14b-vs-llama-8b.ts",
     "src/lib/prompt-bites/articles/best-ollama-models-rtx-3060-12gb.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
     "src/lib/prompt-bites/articles/radeon-6800m-local-llm.ts",
-    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
     "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
     "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
     "src/lib/prompt-bites/articles/can-local-llm-help-gdpr.ts",
+    "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts",
     "src/lib/power-local-llm/articles/best-vpn-ai-privacy-local-llm-2026.ts",
     "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
     "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
     "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
     "src/lib/power-local-llm/articles/chat-with-1000-pdfs-locally.ts",
+    "src/lib/power-local-llm/articles/zmninjang-review.ts",
     "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
     "src/lib/power-local-llm/articles/replace-zapier-with-local-ai-agents.ts",
     "src/lib/power-local-llm/articles/best-nas-storage-local-ai-models-2026.ts",
     "src/lib/power-local-llm/articles/local-ai-workstation-build-guide.ts",
-    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/power-local-llm/articles/lm-studio-vs-jan-vs-gpt4all-2026.ts",
     "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
@@ -361,42 +246,110 @@
     "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
     "src/lib/local-llms/articles/xinference-llama-qwen-chatglm-mistral.ts",
     "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-coding.ts",
-    "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts"
+    "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
-  "claude-sonnet-4-6": [
+  "Qwen3.8": [
+    "src/lib/prompt-engineering/articles/write-better-code-with-ai.ts",
+    "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts",
+    "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
+    "src/lib/power-local-llm/articles/flyx-review.ts"
+  ],
+  "Mistral Large 4": [
+    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
+    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
+  ],
+  "Mistral Small 4": [
+    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
+    "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts"
+  ],
+  "Qwen4-35B-A3B": [
+    "src/lib/prompt-engineering/articles/how-llms-actually-work.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
+    "src/lib/prompt-bites/articles/best-qwen-model-for-coding.ts",
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
+    "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
+    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts",
+    "src/lib/local-llms/articles/run-qwen-vl-locally-2026.ts",
+    "src/lib/local-llms/articles/best-local-llms-2026.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
+    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
+    "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
+    "src/lib/local-llms/articles/run-qwen-locally-guide-2026.ts"
+  ],
+  "GPT-6.2 Astra": [
+    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/prompt-bites/articles/best-llm-right-now.ts"
+  ],
+  "Gemini 4 Argon": [
+    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/prompt-bites/articles/best-llm-right-now.ts"
+  ],
+  "Gemma 4": [
+    "src/lib/prompt-engineering/articles/zero-shot-vs-few-shot.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-2027-private-rag.ts",
+    "src/lib/prompt-bites/articles/which-ollama-models-support-vision.ts",
+    "src/lib/power-local-llm/articles/librefang-review.ts",
+    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
+    "src/lib/power-local-llm/articles/stenoai-review.ts",
+    "src/lib/power-local-llm/articles/ensu-review.ts",
+    "src/lib/power-local-llm/articles/yogurt-review.ts",
+    "src/lib/power-local-llm/articles/flyx-review.ts",
+    "src/lib/power-local-llm/articles/flide-review.ts",
+    "src/lib/power-local-llm/articles/iimagine-desktop-review.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts",
+    "src/lib/power-local-llm/articles/secret-ai-review.ts",
+    "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "src/lib/power-local-llm/articles/lm-playground-review.ts",
+    "src/lib/power-local-llm/articles/screenmind-review.ts",
+    "src/lib/power-local-llm/articles/hob-review.ts",
+    "src/lib/power-local-llm/articles/zeraix-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts",
+    "src/lib/power-local-llm/articles/nobodywho-chat-review.ts",
+    "src/lib/power-local-llm/articles/private-mind-review.ts",
+    "src/lib/power-local-llm/articles/hitoku-draft-review.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
+  ],
+  "claude-sonnet-5-5": [
     "src/lib/prompt-engineering/articles/prompt-chaining.ts"
+  ],
+  "Claude Fable 5.2": [
+    "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
   ],
   "DeepSeek-R1": [
     "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
     "src/lib/prompt-bites/articles/is-deepseek-gdpr-safe.ts",
-    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
   ],
-  "Doubao": [
-    "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts"
-  ],
-  "ERNIE 4.0": [
-    "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts"
-  ],
-  "Mistral Large 2": [
+  "DeepSeek-V3": [
     "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
-    "src/lib/local-llms/articles/70b-models-consumer-hardware.ts"
-  ],
-  "Qwen2.5": [
-    "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts",
-    "src/lib/power-local-llm/articles/on-device-ai-translator-review.ts",
-    "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
+    "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
+    "src/lib/prompt-bites/articles/is-deepseek-gdpr-safe.ts",
+    "src/lib/prompt-bites/articles/deepseek-r1-distill-vram-cheatsheet.ts",
+    "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/power-local-llm/articles/private-llm-review.ts",
-    "src/lib/power-local-llm/articles/private-mind-review.ts"
+    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
+    "src/lib/power-local-llm/articles/continue-dev-vs-cline-vs-aider-local.ts",
+    "src/lib/power-local-llm/articles/best-local-coding-models-2026.ts",
+    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai.ts"
   ],
-  "Z.ai GLM-4": [
+  "OpenAI o1": [
     "src/lib/prompt-engineering/articles/geopolitics-and-ai.ts"
   ],
   "Qwen2.5-Coder 14B": [
@@ -406,7 +359,6 @@
     "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
     "src/lib/prompt-bites/articles/qwen-coder-vs-deepseek-coder.ts",
     "src/lib/prompt-bites/articles/can-local-llm-help-gdpr.ts",
-    "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts",
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
     "src/lib/local-llms/articles/qwen-local-gdpr-setup-guide-2026.ts"
   ],
@@ -415,7 +367,6 @@
     "src/lib/prompt-bites/articles/best-local-llm-6gb-vram.ts",
     "src/lib/prompt-bites/articles/best-qwen-model-for-coding.ts",
     "src/lib/power-local-llm/articles/local-llm-code-review-ci-cd.ts",
-    "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts",
     "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
     "src/lib/power-local-llm/articles/replace-github-copilot-with-local-llm.ts",
     "src/lib/power-local-llm/articles/continue-dev-vs-cline-vs-aider-local.ts",
@@ -425,6 +376,7 @@
   ],
   "Qwen3-Coder 30B": [
     "src/lib/prompt-bites/articles/best-models-amd-5700x-3070ti.ts",
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
     "src/lib/prompt-bites/articles/qwen-coder-vs-deepseek-coder.ts",
     "src/lib/power-local-llm/articles/local-llm-code-review-ci-cd.ts",
     "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
@@ -437,45 +389,34 @@
   ],
   "Phi-4-mini": [
     "src/lib/prompt-bites/articles/best-local-llm-6gb-vram.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
     "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
     "src/lib/local-llms/articles/best-local-llms-2026.ts"
   ],
   "Qwen3.5 4B": [
     "src/lib/prompt-bites/articles/best-local-llm-6gb-vram.ts",
     "src/lib/prompt-bites/articles/best-local-llm-apps-japan-android.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-small-language-models.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
+    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
     "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
+    "src/lib/power-local-llm/articles/starcat-review.ts",
+    "src/lib/power-local-llm/articles/ai-file-sorter-review.ts",
+    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
+    "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
+    "src/lib/power-local-llm/articles/chocky-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
+    "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
+    "src/lib/power-local-llm/articles/wenlan-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
+    "src/lib/power-local-llm/articles/nosignal-ai-review.ts",
     "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-iphone-2026.ts",
     "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
+    "src/lib/local-llms/articles/best-cpu-only-llm.ts",
     "src/lib/local-llms/articles/small-local-llm-models.ts"
-  ],
-  "DeepSeek V4 Flash": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts"
-  ],
-  "DeepSeek V4 Pro": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts"
-  ],
-  "GLM-5.3": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts",
-    "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts",
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
-    "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
-  ],
-  "Kimi K3": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts",
-    "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts"
-  ],
-  "Mistral Large 3": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts",
-    "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts"
-  ],
-  "gpt-oss-120b": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-frontier-desktop-ai.ts",
-    "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
-    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
-    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts",
-    "src/lib/local-llms/articles/70b-models-consumer-hardware.ts"
   ],
   "Gemma 3 1B": [
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
@@ -487,11 +428,11 @@
   "Gemma 4 E2B": [
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
     "src/lib/prompt-bites/articles/best-ollama-models-cpu-only.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-small-language-models.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
+    "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts",
     "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
     "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
-    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
     "src/lib/power-local-llm/articles/local-ai-app-non-technical-users.ts",
     "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts",
     "src/lib/power-local-llm/articles/lm-studio-vs-jan-vs-gpt4all-2026.ts",
@@ -507,20 +448,20 @@
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
     "src/lib/prompt-bites/articles/best-ollama-models-cpu-only.ts",
     "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
+    "src/lib/prompt-bites/articles/how-much-ram-for-7b-model.ts",
     "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts",
-    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
     "src/lib/power-local-llm/articles/on-device-llm-review.ts",
     "src/lib/power-local-llm/articles/jarvis-mac-review.ts",
     "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
+    "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
     "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
-    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
     "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
     "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
+    "src/lib/power-local-llm/articles/zmninjang-review.ts",
     "src/lib/power-local-llm/articles/mobile-llm-models-phi4-gemma-smollm.ts",
     "src/lib/power-local-llm/articles/replace-zapier-with-local-ai-agents.ts",
     "src/lib/power-local-llm/articles/local-ai-app-non-technical-users.ts",
-    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-android-2026.ts",
     "src/lib/power-local-llm/articles/private-llm-review.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-iphone-2026.ts",
@@ -535,17 +476,14 @@
   "Phi-4 Mini": [
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
     "src/lib/prompt-bites/articles/best-ollama-models-cpu-only.ts",
-    "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
     "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
     "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
-    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
     "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
     "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
     "src/lib/power-local-llm/articles/local-ai-app-non-technical-users.ts",
     "src/lib/power-local-llm/articles/local-llm-email-and-calendar-automation.ts",
     "src/lib/power-local-llm/articles/voice-assistant-local-mobile-offline.ts",
-    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-android-2026.ts",
     "src/lib/power-local-llm/articles/lm-studio-vs-jan-vs-gpt4all-2026.ts",
     "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
@@ -557,13 +495,14 @@
     "src/lib/local-llms/articles/how-much-unified-memory-for-local-llm.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
   ],
+  "Qwen2.5-Coder 3B": [
+    "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts"
+  ],
   "Qwen3 1.7B": [
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
     "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts",
     "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
-    "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
-    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
-    "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
+    "src/lib/power-local-llm/articles/chocky-review.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
     "src/lib/power-local-llm/articles/mobile-llm-models-phi4-gemma-smollm.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-android-2026.ts",
@@ -574,8 +513,11 @@
   "Qwen3 4B": [
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
     "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
-    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
+    "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts",
+    "src/lib/power-local-llm/articles/chocky-review.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
+    "src/lib/power-local-llm/articles/zmninjang-review.ts",
     "src/lib/power-local-llm/articles/local-ai-app-non-technical-users.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-android-2026.ts",
     "src/lib/power-local-llm/articles/private-llm-review.ts",
@@ -583,8 +525,39 @@
   ],
   "Qwen3.5 2B": [
     "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
+    "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
+    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
     "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
     "src/lib/local-llms/articles/small-local-llm-models.ts"
+  ],
+  "Qwen4": [
+    "src/lib/prompt-bites/articles/best-ollama-models-4gb-vram.ts",
+    "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
+    "src/lib/power-local-llm/articles/flide-review.ts"
+  ],
+  "Gemma 4 31B": [
+    "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
+    "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
+    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
+    "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
+    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
+    "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
+    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
+    "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
+    "src/lib/local-llms/articles/best-local-llms-business-writing.ts"
+  ],
+  "Llama 4": [
+    "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
+    "src/lib/power-local-llm/articles/secret-ai-review.ts",
+    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
+  ],
+  "MedGemma": [
+    "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
+    "src/lib/power-local-llm/articles/chocky-review.ts"
   ],
   "Qwen3 14B": [
     "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
@@ -597,9 +570,9 @@
     "src/lib/prompt-bites/articles/radeon-6800m-local-llm.ts",
     "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
     "src/lib/prompt-bites/articles/can-local-llm-help-gdpr.ts",
+    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
     "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
     "src/lib/power-local-llm/articles/local-llm-email-and-calendar-automation.ts",
-    "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts",
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
     "src/lib/local-llms/articles/qwen-local-gdpr-setup-guide-2026.ts",
     "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts",
@@ -607,20 +580,50 @@
     "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts",
     "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts"
   ],
+  "Qwen3.6 27B": [
+    "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
+    "src/lib/prompt-bites/articles/qwen-coder-vs-deepseek-coder.ts",
+    "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
+    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
+    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
+    "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts",
+    "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
+  ],
+  "gpt-oss-20b": [
+    "src/lib/prompt-bites/articles/best-local-llm-legal-medical-privacy.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-customer-support-chatbot.ts",
+    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
+    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts"
+  ],
   "Qwen3 0.6B": [
     "src/lib/prompt-bites/articles/best-ollama-models-cpu-only.ts",
     "src/lib/prompt-bites/articles/can-you-run-rag-on-2gb-ram.ts",
     "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
+    "src/lib/power-local-llm/articles/chocky-review.ts",
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
     "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts"
+  ],
+  "Claude Opus 5.6": [
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
+  ],
+  "Claude Sonnet 5": [
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
+  ],
+  "GPT-5.6 Luna": [
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
+  ],
+  "GPT-5.6 Sol": [
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
+  ],
+  "GPT-5.6 Terra": [
+    "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts"
   ],
   "Qwen3 32B": [
     "src/lib/prompt-bites/articles/best-local-llm-32gb-unified-memory-mac.ts",
     "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
     "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
-    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
-    "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
     "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
@@ -630,20 +633,32 @@
     "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts",
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
     "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts",
-    "src/lib/local-llms/articles/how-much-unified-memory-for-local-llm.ts",
-    "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts"
+    "src/lib/local-llms/articles/how-much-unified-memory-for-local-llm.ts"
   ],
   "Llama-3-ELYZA-JP-8B": [
-    "src/lib/prompt-bites/articles/best-local-llm-apps-japan-android.ts"
+    "src/lib/prompt-bites/articles/best-local-llm-apps-japan-android.ts",
+    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts"
   ],
   "Qwen3.5 9B": [
     "src/lib/prompt-bites/articles/best-local-llm-apps-japan-android.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-small-language-models.ts",
+    "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-customer-support-chatbot.ts",
+    "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts",
     "src/lib/prompt-bites/articles/best-qwen-model-for-coding.ts",
+    "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
     "src/lib/prompt-bites/articles/qwen-14b-vs-llama-8b.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-local-agentic-ai.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
     "src/lib/prompt-bites/articles/local-ai-trend-2027-private-rag.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
+    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
     "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
+    "src/lib/prompt-bites/articles/q4-k-m-vs-q8-0.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-local-agentic-ai.ts",
+    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
+    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
+    "src/lib/power-local-llm/articles/wenlan-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
+    "src/lib/power-local-llm/articles/nosignal-ai-review.ts",
     "src/lib/power-local-llm/articles/return-editor-review.ts",
     "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
     "src/lib/local-llms/articles/best-local-llms-business-writing.ts"
@@ -653,8 +668,37 @@
     "src/lib/prompt-bites/articles/best-japanese-language-models-local.ts",
     "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts"
   ],
-  "Phi-3.5-mini": [
-    "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts"
+  "Gemma 4 12B": [
+    "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-customer-support-chatbot.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-coding-12gb-vram.ts",
+    "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
+    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
+    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
+    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
+    "src/lib/power-local-llm/articles/inferpal-review.ts",
+    "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
+    "src/lib/local-llms/articles/best-local-llms-2026.ts",
+    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
+    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
+    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts"
+  ],
+  "Qwen3.5 27B": [
+    "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts"
+  ],
+  "gpt-oss 20B": [
+    "src/lib/prompt-bites/articles/how-much-vram-for-local-llm.ts",
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
+    "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
+    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
+    "src/lib/local-llms/articles/best-cpu-only-llm.ts"
   ],
   "Qwen3-30B-A3B": [
     "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
@@ -662,21 +706,20 @@
     "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
     "src/lib/power-local-llm/articles/chat-with-1000-pdfs-locally.ts"
   ],
-  "Claude Sonnet 5": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts"
+  "gpt-oss-120b": [
+    "src/lib/prompt-bites/articles/strix-halo-ollama-vulkan.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
+    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
+    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts",
+    "src/lib/local-llms/articles/70b-models-consumer-hardware.ts"
   ],
-  "GPT-5.6 Luna": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts"
-  ],
-  "GPT-5.6 Sol": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts"
-  ],
-  "GPT-5.6 Terra": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-cloud-subsidy-collapse.ts"
+  "IBM Granite 4.0 H-Small": [
+    "src/lib/prompt-bites/articles/best-local-llm-customer-support-chatbot.ts"
   ],
   "Qwen3.5-35B-A3B": [
     "src/lib/prompt-bites/articles/mlx-vs-ollama-vs-llamacpp.ts",
-    "src/lib/prompt-bites/articles/ollama-mlx-apple-silicon.ts"
+    "src/lib/prompt-bites/articles/ollama-mlx-apple-silicon.ts",
+    "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
   ],
   "Jev": [
     "src/lib/prompt-bites/articles/julia-1-vs-jev.ts"
@@ -687,30 +730,27 @@
   "mmBERT-small": [
     "src/lib/prompt-bites/articles/julia-1-vs-jev.ts"
   ],
-  "Gemma 4 E4B": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-small-language-models.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-local-agentic-ai.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
-    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
-    "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
-    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
-    "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts",
-    "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
-    "src/lib/power-local-llm/articles/best-local-llm-apps-iphone-2026.ts",
-    "src/lib/power-local-llm/articles/local-ai-on-iphone-guide.ts",
-    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
-    "src/lib/local-llms/articles/small-local-llm-models.ts"
-  ],
-  "Qwen3.5 0.8B": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-small-language-models.ts",
-    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
-    "src/lib/local-llms/articles/small-local-llm-models.ts"
-  ],
-  "Mistral Small 3.1 24B": [
+  "Ministral 3 14B": [
     "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts",
-    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
+    "src/lib/prompt-bites/articles/best-14b-models-coding.ts"
+  ],
+  "Mistral Small 3 24B": [
+    "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts",
+    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
+    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts"
+  ],
+  "Mistral Small 3.2 24B": [
+    "src/lib/prompt-bites/articles/mistral-small-24b-vs-qwen-14b-vs-llama-8b.ts",
+    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
+    "src/lib/local-llms/articles/best-local-llms-business-writing.ts"
+  ],
+  "gemma4": [
+    "src/lib/prompt-bites/articles/ollama-mlx-apple-silicon.ts",
+    "src/lib/power-local-llm/articles/skyvern-review.ts"
+  ],
+  "qwen3.8": [
+    "src/lib/prompt-bites/articles/ollama-mlx-apple-silicon.ts"
   ],
   "CyberAgent CALM3-22B": [
     "src/lib/prompt-bites/articles/best-japanese-language-models-local.ts"
@@ -718,67 +758,214 @@
   "ELYZA-7B": [
     "src/lib/prompt-bites/articles/best-japanese-language-models-local.ts"
   ],
-  "Gemma 4 12B": [
-    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-coding-12gb-vram.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
-    "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
-    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
-    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
-    "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
-    "src/lib/local-llms/articles/best-local-llms-2026.ts",
-    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
-    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts"
+  "Phi-4": [
+    "src/lib/prompt-bites/articles/best-japanese-language-models-local.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
+    "src/lib/prompt-bites/articles/best-ollama-models-rtx-3060-12gb.ts",
+    "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts",
+    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
+    "src/lib/power-local-llm/articles/secret-ai-review.ts",
+    "src/lib/power-local-llm/articles/on-device-ai-review.ts",
+    "src/lib/power-local-llm/articles/private-llm-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
+    "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts",
+    "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts",
+    "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
   ],
-  "Qwen 3.5 4B": [
-    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts"
+  "gpt-oss:20b": [
+    "src/lib/prompt-bites/articles/best-windows-laptop-local-llm-under-1500.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-macbook-air-no-egpu.ts",
+    "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
+    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
+    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
-  "Qwen 3.5 9B": [
-    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts"
+  "llama3.3:70b": [
+    "src/lib/prompt-bites/articles/best-windows-laptop-local-llm-under-1500.ts"
+  ],
+  "qwen3:14b": [
+    "src/lib/prompt-bites/articles/best-windows-laptop-local-llm-under-1500.ts",
+    "src/lib/power-local-llm/articles/minuspod-review.ts"
+  ],
+  "qwen3:30b": [
+    "src/lib/prompt-bites/articles/best-windows-laptop-local-llm-under-1500.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
+  ],
+  "qwen3:8b": [
+    "src/lib/prompt-bites/articles/best-windows-laptop-local-llm-under-1500.ts",
+    "src/lib/power-local-llm/articles/agentmemory-review.ts",
+    "src/lib/power-local-llm/articles/minuspod-review.ts",
+    "src/lib/power-local-llm/articles/beetroot-review.ts",
+    "src/lib/power-local-llm/articles/paperwise-review.ts"
+  ],
+  "Amazon Ergo": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts"
+  ],
+  "DeepSeek V4 Flash": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts"
+  ],
+  "DeepSeek V4 Pro": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts"
   ],
   "DeepSeek V4.1 Flash": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
     "src/lib/prompt-bites/articles/convert-ollama-model-to-mlx.ts",
     "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts",
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts"
   ],
+  "GLM-5.3": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
+    "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
+  ],
+  "Kimi K3.1 Pro": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts"
+  ],
+  "Mistral Large 3": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
+    "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts"
+  ],
+  "Qwen3.8-27B": [
+    "src/lib/prompt-bites/articles/local-ai-trend-frontier-desktop-ai.ts",
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/prompt-bites/articles/best-qwen-model-for-coding.ts",
+    "src/lib/prompt-bites/articles/best-korean-language-models-local.ts",
+    "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
+    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
+    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
+    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
+    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
+    "src/lib/local-llms/articles/70b-models-consumer-hardware.ts",
+    "src/lib/local-llms/articles/best-local-llms-2026.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
+    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts",
+    "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
+    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
+    "src/lib/local-llms/articles/run-qwen-locally-guide-2026.ts"
+  ],
+  "ChatGPT": [
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
+    "src/lib/power-local-llm/articles/dive-review.ts",
+    "src/lib/power-local-llm/articles/perfect-memory-review.ts"
+  ],
+  "GPT-6.1 Terra": [
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
+  ],
+  "Gemini 4 Hydrogen": [
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
+  ],
+  "Gemini 4 Neon": [
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
+  ],
+  "Grok 4.7": [
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
+  ],
+  "Muse Glimmer 30B": [
+    "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts"
+  ],
+  "Gemma 4 E4B": [
+    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
+    "src/lib/prompt-bites/articles/local-ai-trend-local-agentic-ai.ts",
+    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
+    "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
+    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
+    "src/lib/power-local-llm/articles/nextcloud-assistant-review.ts",
+    "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts",
+    "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
+    "src/lib/power-local-llm/articles/best-local-llm-apps-iphone-2026.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-iphone-guide.ts",
+    "src/lib/local-llms/articles/best-cpu-only-llm.ts",
+    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
+    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
+    "src/lib/local-llms/articles/small-local-llm-models.ts"
+  ],
+  "Granite 4.1 8B": [
+    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
+    "src/lib/power-local-llm/articles/return-editor-review.ts"
+  ],
+  "Ministral 3 8B": [
+    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
+    "src/lib/power-local-llm/articles/best-vpn-ai-privacy-local-llm-2026.ts",
+    "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
+    "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
+    "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
+    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
+    "src/lib/power-local-llm/articles/best-nas-storage-local-ai-models-2026.ts",
+    "src/lib/power-local-llm/articles/local-ai-workstation-build-guide.ts",
+    "src/lib/local-llms/articles/ollama-on-mac-apple-silicon-setup-2026.ts",
+    "src/lib/local-llms/articles/mac-mini-m5-local-ai-server.ts",
+    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
+    "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
+    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
+    "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts",
+    "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
+  ],
+  "Qwen 3.5 4B": [
+    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts"
+  ],
+  "Qwen 3.5 9B": [
+    "src/lib/prompt-bites/articles/best-local-llm-under-8b-realtime-chat.ts",
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
+    "src/lib/power-local-llm/articles/nextcloud-assistant-review.ts"
+  ],
   "Llama 3": [
     "src/lib/prompt-bites/articles/convert-ollama-model-to-mlx.ts",
+    "src/lib/power-local-llm/articles/nox-review.ts",
     "src/lib/power-local-llm/articles/on-device-ai-review.ts",
-    "src/lib/power-local-llm/articles/mlc-chat-review.ts",
-    "src/lib/power-local-llm/articles/ollama-local-ai-review.ts"
+    "src/lib/power-local-llm/articles/mlc-chat-review.ts"
   ],
   "Mistral": [
     "src/lib/prompt-bites/articles/convert-ollama-model-to-mlx.ts",
     "src/lib/power-local-llm/articles/pocket-ai-review.ts",
+    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
     "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
-    "src/lib/power-local-llm/articles/chaterminal-review.ts",
     "src/lib/power-local-llm/articles/chapper-review.ts",
     "src/lib/power-local-llm/articles/secret-ai-review.ts",
     "src/lib/power-local-llm/articles/on-device-ai-review.ts",
     "src/lib/power-local-llm/articles/toolneuron-review.ts",
-    "src/lib/power-local-llm/articles/ollama-local-ai-review.ts",
-    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/opencompass-review.ts",
+    "src/lib/power-local-llm/articles/dashai-review.ts",
+    "src/lib/power-local-llm/articles/alzeo-review.ts",
     "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts",
     "src/lib/local-llms/articles/llm-quantization-explained.ts"
   ],
   "Qwen3.5": [
-    "src/lib/prompt-bites/articles/convert-ollama-model-to-mlx.ts"
-  ],
-  "Llama 3 70B": [
-    "src/lib/prompt-bites/articles/vram-for-70b-model.ts"
+    "src/lib/prompt-bites/articles/convert-ollama-model-to-mlx.ts",
+    "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
+    "src/lib/prompt-bites/articles/can-local-llm-help-gdpr.ts",
+    "src/lib/power-local-llm/articles/flyx-review.ts",
+    "src/lib/power-local-llm/articles/flide-review.ts",
+    "src/lib/power-local-llm/articles/observer-ai-review.ts",
+    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts",
+    "src/lib/power-local-llm/articles/nobodywho-chat-review.ts",
+    "src/lib/power-local-llm/articles/hitoku-draft-review.ts",
+    "src/lib/local-llms/articles/run-qwen-vl-locally-2026.ts",
+    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts"
   ],
   "BGE-M3": [
     "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts",
     "src/lib/power-local-llm/articles/chat-with-1000-pdfs-locally.ts"
   ],
-  "EmbeddingGemma": [
+  "EmbeddingGemma 2": [
     "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts",
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-private-rag.ts"
+    "src/lib/power-local-llm/articles/digup-review.ts"
   ],
   "Qwen3-Embedding": [
-    "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts"
+    "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts",
+    "src/lib/power-local-llm/articles/compunity-review.ts"
   ],
   "all-minilm": [
     "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts"
@@ -792,16 +979,31 @@
   ],
   "nomic-embed-text": [
     "src/lib/prompt-bites/articles/best-embedding-model-local-rag.ts",
+    "src/lib/power-local-llm/articles/mem0-review.ts",
+    "src/lib/power-local-llm/articles/superlocalmemory-review.ts",
     "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
     "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
-    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts"
+    "src/lib/power-local-llm/articles/memanto-review.ts",
+    "src/lib/power-local-llm/articles/orbit-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts",
+    "src/lib/power-local-llm/articles/remembra-review.ts",
+    "src/lib/power-local-llm/articles/zettabrain-rag-review.ts"
   ],
   "Hunyuan-MT-7B": [
+    "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts"
+  ],
+  "Hy-MT2 1.8B/7B/30B-A3B": [
+    "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts"
+  ],
+  "PLaMo 3 Translate 0.8B/2B/8B/31B": [
     "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts"
   ],
   "Qwen3 8B/14B/32B": [
     "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
+  ],
+  "Qwen3.5 0.8B-35B": [
+    "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts"
   ],
   "TranslateGemma 4B/12B/27B": [
     "src/lib/prompt-bites/articles/best-local-llm-for-translation.ts"
@@ -850,41 +1052,38 @@
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
-  "DeepSeek-V3": [
-    "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
-    "src/lib/prompt-bites/articles/is-deepseek-gdpr-safe.ts",
-    "src/lib/prompt-bites/articles/deepseek-r1-distill-vram-cheatsheet.ts",
-    "src/lib/power-local-llm/articles/local-llm-code-review-ci-cd.ts",
-    "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
-    "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
-    "src/lib/power-local-llm/articles/replace-github-copilot-with-local-llm.ts",
-    "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
-    "src/lib/power-local-llm/articles/continue-dev-vs-cline-vs-aider-local.ts",
-    "src/lib/power-local-llm/articles/best-local-coding-models-2026.ts",
-    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026.ts"
-  ],
   "Devstral Small 2 24B": [
     "src/lib/prompt-bites/articles/best-local-llm-coding-12gb-vram.ts",
+    "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts",
     "src/lib/local-llms/articles/best-local-llms-2026.ts",
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
     "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
+  ],
+  "Mellum2.1 12B": [
+    "src/lib/prompt-bites/articles/best-local-llm-coding-12gb-vram.ts"
   ],
   "Ornith 9B": [
     "src/lib/prompt-bites/articles/best-local-llm-coding-12gb-vram.ts"
   ],
   "Qwen3.8 27B": [
     "src/lib/prompt-bites/articles/best-local-llm-coding-12gb-vram.ts",
+    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
     "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
+    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
+    "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts",
     "src/lib/power-local-llm/articles/local-vision-models-llava-ollama-2026.ts",
+    "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
+    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
+    "src/lib/power-local-llm/articles/inferpal-review.ts",
     "src/lib/power-local-llm/articles/replace-grammarly-notion-ai-with-local.ts",
+    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts",
     "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
   "DeepSeek-R1 7B": [
     "src/lib/prompt-bites/articles/rtx-4060-vs-rtx-3060-12gb.ts",
-    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
     "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
     "src/lib/local-llms/articles/best-cpu-only-llm.ts",
     "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts"
@@ -903,21 +1102,8 @@
   "MiniLM-L6-v2": [
     "src/lib/prompt-bites/articles/can-you-run-rag-on-2gb-ram.ts"
   ],
-  "Qwen3.6 27B": [
-    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
-    "src/lib/prompt-bites/articles/qwen-coder-vs-deepseek-coder.ts",
-    "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
-    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
-    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
-    "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
-  ],
-  "Qwen3.6 35B": [
+  "Qwen4 35B-A3B": [
     "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts"
-  ],
-  "gpt-oss-20b": [
-    "src/lib/prompt-bites/articles/best-open-source-alternatives-to-chatgpt-plus.ts",
-    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts"
   ],
   "DeepSeek-Coder-V2-Lite": [
     "src/lib/prompt-bites/articles/best-14b-models-coding.ts",
@@ -935,39 +1121,98 @@
   "Solar Open 100B": [
     "src/lib/prompt-bites/articles/best-korean-language-models-local.ts"
   ],
-  "Mistral 7B": [
-    "src/lib/prompt-bites/articles/how-much-ram-for-7b-model.ts",
-    "src/lib/power-local-llm/articles/ai-file-sorter-review.ts",
-    "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts",
-    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
-    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts",
-    "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
-    "src/lib/local-llms/articles/text-generation-webui-vs-vllm-vs-llamacpp.ts",
-    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
-    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts"
+  "qwen3.5:4b": [
+    "src/lib/prompt-bites/articles/best-local-llm-macbook-air-no-egpu.ts",
+    "src/lib/power-local-llm/articles/openviking-review.ts",
+    "src/lib/power-local-llm/articles/keystone-review.ts",
+    "src/lib/power-local-llm/articles/synthadoc-review.ts"
+  ],
+  "qwen3.5:9b": [
+    "src/lib/prompt-bites/articles/best-local-llm-macbook-air-no-egpu.ts",
+    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
+    "src/lib/power-local-llm/articles/keystone-review.ts"
+  ],
+  "qwen3.6:27b": [
+    "src/lib/prompt-bites/articles/best-local-llm-macbook-air-no-egpu.ts"
+  ],
+  "Mistral 7B v0.3": [
+    "src/lib/prompt-bites/articles/how-much-ram-for-7b-model.ts"
+  ],
+  "Qwen2.5 14B": [
+    "src/lib/prompt-bites/articles/how-much-ram-for-7b-model.ts"
   ],
   "Llama 3 8B": [
-    "src/lib/prompt-bites/articles/qwen-14b-vs-llama-8b.ts"
+    "src/lib/prompt-bites/articles/qwen-14b-vs-llama-8b.ts",
+    "src/lib/prompt-bites/articles/best-quantization-6gb-vram.ts",
+    "src/lib/prompt-bites/articles/q4-k-m-vs-q8-0.ts"
   ],
-  "Nemotron 3.5 Lightning": [
-    "src/lib/prompt-bites/articles/local-ai-trend-2027-local-agentic-ai.ts",
-    "src/lib/local-llms/articles/best-local-llms-2026.ts",
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
+  "GLM-4.7-Flash": [
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
+    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts",
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts"
   ],
-  "Gemma 4 31B": [
-    "src/lib/prompt-bites/articles/best-local-llm-document-summarization.ts",
-    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
-    "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
-    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
-    "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts",
-    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
-    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
-    "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
-    "src/lib/local-llms/articles/best-local-llms-business-writing.ts"
+  "Gemma 3 12B": [
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts",
+    "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
+    "src/lib/local-llms/articles/how-much-unified-memory-for-local-llm.ts"
+  ],
+  "Muse Glimmer 1.5": [
+    "src/lib/prompt-bites/articles/ollama-128k-context-models.ts"
+  ],
+  "Kanana-2 1.3B": [
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts"
+  ],
+  "Kanana-2 3B": [
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts"
+  ],
+  "Qwen3.5 0.8B": [
+    "src/lib/prompt-bites/articles/local-ai-trend-small-language-models.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
+    "src/lib/local-llms/articles/small-local-llm-models.ts"
   ],
   "Mistral Nemo 12B": [
     "src/lib/prompt-bites/articles/best-ollama-models-rtx-3060-12gb.ts"
+  ],
+  "EmbeddingGemma": [
+    "src/lib/prompt-bites/articles/local-ai-trend-2027-private-rag.ts",
+    "src/lib/power-local-llm/articles/superlocalmemory-review.ts",
+    "src/lib/power-local-llm/articles/uteke-review.ts"
+  ],
+  "qwen2.5": [
+    "src/lib/prompt-bites/articles/mac-mini-m4-local-llm.ts",
+    "src/lib/power-local-llm/articles/memanto-review.ts"
+  ],
+  "qwen3": [
+    "src/lib/prompt-bites/articles/mac-mini-m4-local-llm.ts"
+  ],
+  "qwen3.6": [
+    "src/lib/prompt-bites/articles/mac-mini-m4-local-llm.ts"
+  ],
+  "DeepSeek-R1 1.5B": [
+    "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts"
+  ],
+  "Qwen2.5 1.5B": [
+    "src/lib/prompt-bites/articles/local-llm-raspberry-pi-5.ts",
+    "src/lib/power-local-llm/articles/on-device-llm-review.ts",
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts"
+  ],
+  "deepseek-r1:8b": [
+    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts"
+  ],
+  "gemma4:12b": [
+    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts"
+  ],
+  "llama3.2:3b": [
+    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
+    "src/lib/power-local-llm/articles/lonelynathan-review.ts"
+  ],
+  "qwen2.5-coder:7b": [
+    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts",
+    "src/lib/power-local-llm/articles/devoxxgenie-review.ts"
+  ],
+  "qwen4:35b-a3b": [
+    "src/lib/prompt-bites/articles/best-ollama-models-right-now.ts"
   ],
   "Gemma 4 26B-A4B": [
     "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
@@ -978,12 +1223,12 @@
     "src/lib/prompt-bites/articles/best-rtx-4090-setup-70b-models.ts",
     "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
+    "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
     "src/lib/local-llms/articles/run-qwen-locally-guide-2026.ts"
   ],
   "LLaVA": [
     "src/lib/prompt-bites/articles/which-ollama-models-support-vision.ts",
-    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
     "src/lib/power-local-llm/articles/llava-review.ts",
     "src/lib/power-local-llm/articles/idefics-review.ts",
     "src/lib/power-local-llm/articles/ollama-vision-models-review.ts",
@@ -1002,27 +1247,38 @@
   ],
   "Qwen3-VL": [
     "src/lib/prompt-bites/articles/which-ollama-models-support-vision.ts",
-    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
+    "src/lib/power-local-llm/articles/clearcam-review.ts",
+    "src/lib/power-local-llm/articles/compunity-review.ts",
+    "src/lib/power-local-llm/articles/llava-review.ts",
+    "src/lib/power-local-llm/articles/hob-review.ts",
+    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts",
+    "src/lib/power-local-llm/articles/kokon-review.ts"
   ],
-  "Gemma 2B": [
+  "LFM2.5-1.2B-JP": [
     "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts"
   ],
   "TinyLlama": [
     "src/lib/prompt-bites/articles/run-local-llm-on-xperia-japan.ts"
   ],
+  "Kimi K3": [
+    "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts",
+    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
+    "src/lib/local-llms/articles/how-much-vram-local-llm.ts"
+  ],
   "MiniMax H3": [
     "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts",
+    "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "src/lib/power-local-llm/articles/phosphene-review.ts",
+    "src/lib/power-local-llm/articles/guaardvark-review.ts",
     "src/lib/power-local-llm/articles/local-ai-video-generation-vs-cloud.ts"
   ],
-  "Qwen3.8": [
-    "src/lib/prompt-bites/articles/best-china-compliant-local-llm.ts"
-  ],
-  "Gemma 3 12B": [
-    "src/lib/prompt-bites/articles/best-local-llm-16gb-ram-laptop.ts",
-    "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
-    "src/lib/local-llms/articles/how-much-unified-memory-for-local-llm.ts"
+  "H2O LLM Studio": [
+    "src/lib/prompt-bites/articles/local-ai-trend-2027-no-code-fine-tuning.ts"
   ],
   "LLaMA Board": [
+    "src/lib/prompt-bites/articles/local-ai-trend-2027-no-code-fine-tuning.ts"
+  ],
+  "Unsloth Desktop": [
     "src/lib/prompt-bites/articles/local-ai-trend-2027-no-code-fine-tuning.ts"
   ],
   "Unsloth Studio": [
@@ -1042,81 +1298,292 @@
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
-  "GLM-4.7-Flash": [
-    "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts"
-  ],
   "Qwen3-Coder-Next": [
     "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts",
     "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
-  "Gemma 1.1 7B": [
-    "src/lib/power-local-llm/articles/ai-file-sorter-review.ts"
+  "Qwen3 235B": [
+    "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts"
   ],
-  "Gemma 3 4B IT": [
-    "src/lib/power-local-llm/articles/ai-file-sorter-review.ts"
+  "Qwen3.6": [
+    "src/lib/prompt-bites/articles/can-you-run-qwen3-on-ollama.ts",
+    "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts",
+    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts",
+    "src/lib/local-llms/articles/run-qwen-vl-locally-2026.ts"
   ],
-  "LLaVA 1.6 Mistral 7B": [
-    "src/lib/power-local-llm/articles/ai-file-sorter-review.ts"
+  "Qwen3 30B": [
+    "src/lib/prompt-bites/articles/can-local-llm-help-gdpr.ts"
   ],
-  "Mistral Large": [
-    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
-    "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
-    "src/lib/power-local-llm/articles/sillytavern-vs-agnai-vs-risuai-roleplay.ts",
-    "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts"
+  "Nemotron 3.5 Lightning": [
+    "src/lib/prompt-bites/articles/local-ai-trend-local-agentic-ai.ts",
+    "src/lib/local-llms/articles/best-local-llms-2026.ts",
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
   ],
-  "Phi-3.5 Mini 3.8B": [
-    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
-    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
-    "src/lib/power-local-llm/articles/replace-zapier-with-local-ai-agents.ts"
+  "GPT-4o": [
+    "src/lib/blog/blogContent.ts",
+    "src/lib/power-local-llm/articles/kibitz-review.ts"
   ],
-  "Qwen2.5 7B": [
-    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts",
-    "src/lib/power-local-llm/articles/best-ai-marketing-software-enterprise-2026.ts",
-    "src/lib/power-local-llm/articles/enterprise-chatbot-deployment-helpdesk-hr-bots.ts",
-    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts"
+  "llama3.1": [
+    "src/lib/power-local-llm/articles/mem0-review.ts",
+    "src/lib/power-local-llm/articles/gptme-review.ts",
+    "src/lib/power-local-llm/articles/peekaboo-review.ts"
   ],
-  "DeepSeek Coder 33B": [
-    "src/lib/power-local-llm/articles/best-ai-coding-tools-comparison-2026.ts"
-  ],
-  "Ministral 3 8B": [
-    "src/lib/power-local-llm/articles/best-vpn-ai-privacy-local-llm-2026.ts",
-    "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
-    "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
-    "src/lib/power-local-llm/articles/best-gpu-buying-guide-local-llm-2026.ts",
-    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
-    "src/lib/power-local-llm/articles/best-nas-storage-local-ai-models-2026.ts",
-    "src/lib/power-local-llm/articles/local-ai-workstation-build-guide.ts",
-    "src/lib/local-llms/articles/ollama-on-mac-apple-silicon-setup-2026.ts",
-    "src/lib/local-llms/articles/mac-mini-m5-local-ai-server.ts",
-    "src/lib/local-llms/articles/best-local-llms-business-writing.ts",
-    "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
-    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
-    "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts",
-    "src/lib/local-llms/articles/mlx-vs-ollama-vs-llama-cpp-mac.ts"
-  ],
-  "BAAI/bge-small-en-v1.5": [
-    "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
-    "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts"
-  ],
-  "all-MiniLM-L6-v2": [
-    "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
-  ],
-  "nomic-embed-text v1.5": [
-    "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
-    "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
-    "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts"
-  ],
-  "Hy-MT2": [
-    "src/lib/power-local-llm/articles/on-device-ai-translator-review.ts"
+  "Whisper": [
+    "src/lib/power-local-llm/articles/openscreen-review.ts",
+    "src/lib/power-local-llm/articles/chordvox-review.ts",
+    "src/lib/power-local-llm/articles/vexa-review.ts",
+    "src/lib/power-local-llm/articles/stenoai-review.ts",
+    "src/lib/power-local-llm/articles/dictus-desktop-review.ts",
+    "src/lib/power-local-llm/articles/audiototext-review.ts",
+    "src/lib/power-local-llm/articles/talk-dat-review.ts",
+    "src/lib/power-local-llm/articles/subtitle-edit-review.ts",
+    "src/lib/power-local-llm/articles/handy-review.ts",
+    "src/lib/power-local-llm/articles/spokenly-review.ts",
+    "src/lib/power-local-llm/articles/humla-review.ts",
+    "src/lib/power-local-llm/articles/jarvis-mac-review.ts",
+    "src/lib/power-local-llm/articles/audiobud-review.ts",
+    "src/lib/power-local-llm/articles/hyprwhspr-review.ts",
+    "src/lib/power-local-llm/articles/transub-review.ts",
+    "src/lib/power-local-llm/articles/whisper-mate-review.ts",
+    "src/lib/power-local-llm/articles/shiyin-review.ts",
+    "src/lib/power-local-llm/articles/yogurt-review.ts",
+    "src/lib/power-local-llm/articles/hex-review.ts",
+    "src/lib/power-local-llm/articles/anarlog-review.ts",
+    "src/lib/power-local-llm/articles/muesli-review.ts",
+    "src/lib/power-local-llm/articles/openwhispr-review.ts",
+    "src/lib/power-local-llm/articles/fluidvoice-review.ts",
+    "src/lib/power-local-llm/articles/speakup-review.ts",
+    "src/lib/power-local-llm/articles/llm-hub-review.ts",
+    "src/lib/power-local-llm/articles/voibe-review.ts",
+    "src/lib/power-local-llm/articles/arara-voice-review.ts",
+    "src/lib/power-local-llm/articles/voquill-review.ts",
+    "src/lib/power-local-llm/articles/blurt-review.ts",
+    "src/lib/power-local-llm/articles/hovor-review.ts",
+    "src/lib/power-local-llm/articles/frameshift-review.ts",
+    "src/lib/power-local-llm/articles/memo-ai-review.ts",
+    "src/lib/power-local-llm/articles/buzz-captions-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/knovum-review.ts",
+    "src/lib/power-local-llm/articles/voicebox-review.ts",
+    "src/lib/power-local-llm/articles/dictivo-review.ts",
+    "src/lib/power-local-llm/articles/opentypeless-review.ts",
+    "src/lib/power-local-llm/articles/mimvox-review.ts",
+    "src/lib/power-local-llm/articles/vocalinux-review.ts",
+    "src/lib/power-local-llm/articles/opensubs-review.ts",
+    "src/lib/power-local-llm/articles/blorple-review.ts",
+    "src/lib/power-local-llm/articles/home-assistant-assist-review.ts",
+    "src/lib/power-local-llm/articles/claude-real-video-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-voice-audio-compared.ts",
+    "src/lib/power-local-llm/articles/vocamac-review.ts",
+    "src/lib/power-local-llm/articles/speechpulse-review.ts",
+    "src/lib/power-local-llm/articles/diction-review.ts",
+    "src/lib/power-local-llm/articles/speechbrain-review.ts",
+    "src/lib/power-local-llm/articles/riffado-review.ts",
+    "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts"
   ],
   "Qwen3": [
+    "src/lib/power-local-llm/articles/rag-assistant-for-zotero-review.ts",
     "src/lib/power-local-llm/articles/on-device-ai-translator-review.ts",
+    "src/lib/power-local-llm/articles/ranuts-document-review.ts",
+    "src/lib/power-local-llm/articles/yogurt-review.ts",
     "src/lib/power-local-llm/articles/lyonesse-review.ts",
+    "src/lib/power-local-llm/articles/gno-review.ts",
+    "src/lib/power-local-llm/articles/flide-review.ts",
     "src/lib/power-local-llm/articles/on-device-ai-review.ts",
     "src/lib/power-local-llm/articles/fullmoon-review.ts",
     "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/knovum-review.ts",
+    "src/lib/power-local-llm/articles/blorple-review.ts",
+    "src/lib/power-local-llm/articles/pmetal-review.ts",
     "src/lib/local-llms/articles/llm-quantization-explained.ts"
+  ],
+  "LM Studio": [
+    "src/lib/power-local-llm/articles/pagegrok-review.ts",
+    "src/lib/power-local-llm/articles/local-operator-review.ts",
+    "src/lib/power-local-llm/articles/masscode-review.ts",
+    "src/lib/power-local-llm/articles/perfect-memory-review.ts",
+    "src/lib/power-local-llm/articles/presenton-review.ts",
+    "src/lib/power-local-llm/articles/nanobrowser-review.ts",
+    "src/lib/power-local-llm/articles/joanium-review.ts"
+  ],
+  "Ollama": [
+    "src/lib/power-local-llm/articles/pagegrok-review.ts",
+    "src/lib/power-local-llm/articles/nurby-review.ts",
+    "src/lib/power-local-llm/articles/pibot-review.ts",
+    "src/lib/power-local-llm/articles/dive-review.ts",
+    "src/lib/power-local-llm/articles/grimoire-review.ts",
+    "src/lib/power-local-llm/articles/local-operator-review.ts",
+    "src/lib/power-local-llm/articles/abu-review.ts",
+    "src/lib/power-local-llm/articles/voltip-review.ts",
+    "src/lib/power-local-llm/articles/masscode-review.ts",
+    "src/lib/power-local-llm/articles/algernon-review.ts",
+    "src/lib/power-local-llm/articles/hermes-router-review.ts",
+    "src/lib/power-local-llm/articles/dodaios-review.ts",
+    "src/lib/power-local-llm/articles/perfect-memory-review.ts",
+    "src/lib/power-local-llm/articles/loors-review.ts",
+    "src/lib/power-local-llm/articles/knownote-review.ts",
+    "src/lib/power-local-llm/articles/presenton-review.ts",
+    "src/lib/power-local-llm/articles/nanobrowser-review.ts",
+    "src/lib/power-local-llm/articles/talat-review.ts",
+    "src/lib/power-local-llm/articles/joanium-review.ts",
+    "src/lib/power-local-llm/articles/home-assistant-assist-review.ts",
+    "src/lib/power-local-llm/articles/open-llm-vtuber-review.ts",
+    "src/lib/power-local-llm/articles/browser-use-review.ts",
+    "src/lib/power-local-llm/articles/nomily-review.ts",
+    "src/lib/power-local-llm/articles/synthadoc-review.ts",
+    "src/lib/power-local-llm/articles/higress-review.ts"
+  ],
+  "Paraformer": [
+    "src/lib/power-local-llm/articles/chordvox-review.ts",
+    "src/lib/power-local-llm/articles/voltip-review.ts"
+  ],
+  "Parakeet": [
+    "src/lib/power-local-llm/articles/chordvox-review.ts",
+    "src/lib/power-local-llm/articles/stenoai-review.ts",
+    "src/lib/power-local-llm/articles/dictus-desktop-review.ts",
+    "src/lib/power-local-llm/articles/talk-dat-review.ts",
+    "src/lib/power-local-llm/articles/subtitle-edit-review.ts",
+    "src/lib/power-local-llm/articles/handy-review.ts",
+    "src/lib/power-local-llm/articles/spokenly-review.ts",
+    "src/lib/power-local-llm/articles/humla-review.ts",
+    "src/lib/power-local-llm/articles/audiobud-review.ts",
+    "src/lib/power-local-llm/articles/hyprwhspr-review.ts",
+    "src/lib/power-local-llm/articles/whisper-mate-review.ts",
+    "src/lib/power-local-llm/articles/yogurt-review.ts",
+    "src/lib/power-local-llm/articles/hex-review.ts",
+    "src/lib/power-local-llm/articles/whisperian-review.ts",
+    "src/lib/power-local-llm/articles/anarlog-review.ts",
+    "src/lib/power-local-llm/articles/muesli-review.ts",
+    "src/lib/power-local-llm/articles/openwhispr-review.ts",
+    "src/lib/power-local-llm/articles/fluidvoice-review.ts",
+    "src/lib/power-local-llm/articles/speakup-review.ts",
+    "src/lib/power-local-llm/articles/arara-voice-review.ts",
+    "src/lib/power-local-llm/articles/hovor-review.ts",
+    "src/lib/power-local-llm/articles/memo-ai-review.ts",
+    "src/lib/power-local-llm/articles/vocalinux-review.ts",
+    "src/lib/power-local-llm/articles/jestype-review.ts",
+    "src/lib/power-local-llm/articles/vocamac-review.ts",
+    "src/lib/power-local-llm/articles/hitoku-draft-review.ts",
+    "src/lib/power-local-llm/articles/diction-review.ts"
+  ],
+  "Claude": [
+    "src/lib/power-local-llm/articles/claude-mem-review.ts",
+    "src/lib/power-local-llm/articles/hindsight-review.ts",
+    "src/lib/power-local-llm/articles/memmy-agent-review.ts",
+    "src/lib/power-local-llm/articles/new-api-review.ts",
+    "src/lib/power-local-llm/articles/orkas-review.ts",
+    "src/lib/power-local-llm/articles/claude-command-center-review.ts",
+    "src/lib/power-local-llm/articles/usecomputer-review.ts",
+    "src/lib/power-local-llm/articles/kibitz-review.ts",
+    "src/lib/power-local-llm/articles/claude-real-video-review.ts"
+  ],
+  "PyTorch": [
+    "src/lib/power-local-llm/articles/fed-biomed-review.ts"
+  ],
+  "scikit-learn": [
+    "src/lib/power-local-llm/articles/fed-biomed-review.ts"
+  ],
+  "Local FastEmbed embedding model bge-small-en-v1.5 by default; the chat model is whatever your MCP client uses": [
+    "src/lib/power-local-llm/articles/basic-memory-review.ts"
+  ],
+  "llama3.2": [
+    "src/lib/power-local-llm/articles/maxun-review.ts",
+    "src/lib/power-local-llm/articles/nekoni-review.ts"
+  ],
+  "Gemma": [
+    "src/lib/power-local-llm/articles/ai-file-sorter-review.ts",
+    "src/lib/power-local-llm/articles/hindsight-review.ts",
+    "src/lib/power-local-llm/articles/toshllm-review.ts",
+    "src/lib/power-local-llm/articles/plinth-review.ts",
+    "src/lib/power-local-llm/articles/ratica-review.ts",
+    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
+    "src/lib/power-local-llm/articles/llamatik-review.ts",
+    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
+    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
+    "src/lib/power-local-llm/articles/superlocalmemory-review.ts",
+    "src/lib/power-local-llm/articles/llm-farm-review.ts",
+    "src/lib/power-local-llm/articles/guaardvark-review.ts",
+    "src/lib/power-local-llm/articles/localmind-review.ts",
+    "src/lib/power-local-llm/articles/quo-review.ts",
+    "src/lib/power-local-llm/articles/pretype-review.ts",
+    "src/lib/power-local-llm/articles/muesli-review.ts",
+    "src/lib/power-local-llm/articles/pocketpal-ai-review.ts",
+    "src/lib/power-local-llm/articles/chapper-review.ts",
+    "src/lib/power-local-llm/articles/locally-ai-review.ts",
+    "src/lib/power-local-llm/articles/llm-hub-review.ts",
+    "src/lib/power-local-llm/articles/toolneuron-review.ts",
+    "src/lib/power-local-llm/articles/youcoded-review.ts",
+    "src/lib/power-local-llm/articles/blurt-review.ts",
+    "src/lib/power-local-llm/articles/chainforge-review.ts",
+    "src/lib/power-local-llm/articles/opencompass-review.ts",
+    "src/lib/power-local-llm/articles/alzeo-review.ts",
+    "src/lib/power-local-llm/articles/tierlm-review.ts",
+    "src/lib/power-local-llm/articles/memoryai-review.ts",
+    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
+    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  ],
+  "DeepSeek V4": [
+    "src/lib/power-local-llm/articles/best-local-llms-customer-support-call-centers-enterprise.ts"
+  ],
+  "GPT": [
+    "src/lib/power-local-llm/articles/hindsight-review.ts",
+    "src/lib/power-local-llm/articles/memmy-agent-review.ts",
+    "src/lib/power-local-llm/articles/new-api-review.ts",
+    "src/lib/power-local-llm/articles/orkas-review.ts",
+    "src/lib/power-local-llm/articles/usecomputer-review.ts",
+    "src/lib/power-local-llm/articles/memos-review.ts"
+  ],
+  "Llama": [
+    "src/lib/power-local-llm/articles/hindsight-review.ts",
+    "src/lib/power-local-llm/articles/toshllm-review.ts",
+    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
+    "src/lib/power-local-llm/articles/llamatik-review.ts",
+    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
+    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
+    "src/lib/power-local-llm/articles/olla-review.ts",
+    "src/lib/power-local-llm/articles/localmind-review.ts",
+    "src/lib/power-local-llm/articles/quo-review.ts",
+    "src/lib/power-local-llm/articles/chapper-review.ts",
+    "src/lib/power-local-llm/articles/locally-ai-review.ts",
+    "src/lib/power-local-llm/articles/llm-hub-review.ts",
+    "src/lib/power-local-llm/articles/toolneuron-review.ts",
+    "src/lib/power-local-llm/articles/chainforge-review.ts",
+    "src/lib/power-local-llm/articles/opencompass-review.ts",
+    "src/lib/power-local-llm/articles/paperless-ngx-review.ts",
+    "src/lib/power-local-llm/articles/dashai-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/inference-gateway-review.ts",
+    "src/lib/power-local-llm/articles/tierlm-review.ts",
+    "src/lib/power-local-llm/articles/memoryai-review.ts",
+    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
+    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  ],
+  "Mighty Mouse": [
+    "src/lib/power-local-llm/articles/lightning-pose-review.ts"
+  ],
+  "Llama 3.2": [
+    "src/lib/power-local-llm/articles/dictus-desktop-review.ts",
+    "src/lib/power-local-llm/articles/lm-playground-review.ts",
+    "src/lib/power-local-llm/articles/fullmoon-review.ts",
+    "src/lib/power-local-llm/articles/litgpt-review.ts",
+    "src/lib/power-local-llm/articles/blorple-review.ts"
+  ],
+  "Qwen2.5": [
+    "src/lib/power-local-llm/articles/dictus-desktop-review.ts",
+    "src/lib/power-local-llm/articles/on-device-ai-translator-review.ts",
+    "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
+    "src/lib/power-local-llm/articles/flide-review.ts",
+    "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
+    "src/lib/power-local-llm/articles/private-llm-review.ts"
+  ],
+  "all-MiniLM-L6-v2": [
+    "src/lib/power-local-llm/articles/local-ai-app-with-built-in-rag.ts",
+    "src/lib/power-local-llm/articles/agentmemory-review.ts",
+    "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts",
+    "src/lib/power-local-llm/articles/xerj-review.ts"
+  ],
+  "Hy-MT2": [
+    "src/lib/power-local-llm/articles/on-device-ai-translator-review.ts"
   ],
   "TranslateGemma": [
     "src/lib/power-local-llm/articles/on-device-ai-translator-review.ts",
@@ -1131,6 +1598,7 @@
   ],
   "FLUX.1 schnell": [
     "src/lib/power-local-llm/articles/stableswarmui-review.ts",
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts",
     "src/lib/power-local-llm/articles/comfyui-review.ts",
     "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts",
     "src/lib/power-local-llm/articles/invokeai-review.ts",
@@ -1146,12 +1614,14 @@
     "src/lib/power-local-llm/articles/krita-ai-diffusion-review.ts",
     "src/lib/power-local-llm/articles/layla-review.ts",
     "src/lib/power-local-llm/articles/invokeai-review.ts",
+    "src/lib/power-local-llm/articles/sdai-review.ts",
     "src/lib/power-local-llm/articles/stable-diffusion-review.ts"
   ],
   "Stable Diffusion 3.5": [
     "src/lib/power-local-llm/articles/stableswarmui-review.ts",
     "src/lib/power-local-llm/articles/comfyui-review.ts",
-    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
+    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts"
   ],
   "Stable Diffusion XL 1.0": [
     "src/lib/power-local-llm/articles/stableswarmui-review.ts",
@@ -1192,35 +1662,132 @@
   "SmolVLM 2.2B": [
     "src/lib/power-local-llm/articles/local-vision-models-llava-ollama-2026.ts"
   ],
+  "SAM-Audio": [
+    "src/lib/power-local-llm/articles/audioghost-ai-review.ts"
+  ],
+  "YOLO": [
+    "src/lib/power-local-llm/articles/nurby-review.ts",
+    "src/lib/power-local-llm/articles/viseron-review.ts"
+  ],
+  "Claude Code": [
+    "src/lib/power-local-llm/articles/pibot-review.ts",
+    "src/lib/power-local-llm/articles/tabpilot-review.ts",
+    "src/lib/power-local-llm/articles/claude-devtools-review.ts",
+    "src/lib/power-local-llm/articles/dodaios-review.ts",
+    "src/lib/power-local-llm/articles/dreamshift-review.ts"
+  ],
+  "Codex": [
+    "src/lib/power-local-llm/articles/pibot-review.ts",
+    "src/lib/power-local-llm/articles/tabpilot-review.ts",
+    "src/lib/power-local-llm/articles/dodaios-review.ts",
+    "src/lib/power-local-llm/articles/dreamshift-review.ts"
+  ],
+  "Qwen": [
+    "src/lib/power-local-llm/articles/toshllm-review.ts",
+    "src/lib/power-local-llm/articles/plinth-review.ts",
+    "src/lib/power-local-llm/articles/new-api-review.ts",
+    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
+    "src/lib/power-local-llm/articles/llamatik-review.ts",
+    "src/lib/power-local-llm/articles/orkas-review.ts",
+    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
+    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
+    "src/lib/power-local-llm/articles/llm-farm-review.ts",
+    "src/lib/power-local-llm/articles/devo-review.ts",
+    "src/lib/power-local-llm/articles/localmind-review.ts",
+    "src/lib/power-local-llm/articles/quo-review.ts",
+    "src/lib/power-local-llm/articles/pinvou-agent-review.ts",
+    "src/lib/power-local-llm/articles/pretype-review.ts",
+    "src/lib/power-local-llm/articles/friedrichai-review.ts",
+    "src/lib/power-local-llm/articles/kindi-review.ts",
+    "src/lib/power-local-llm/articles/pocketpal-ai-review.ts",
+    "src/lib/power-local-llm/articles/chapper-review.ts",
+    "src/lib/power-local-llm/articles/locally-ai-review.ts",
+    "src/lib/power-local-llm/articles/gaia-review.ts",
+    "src/lib/power-local-llm/articles/qmd-review.ts",
+    "src/lib/power-local-llm/articles/youcoded-review.ts",
+    "src/lib/power-local-llm/articles/chainforge-review.ts",
+    "src/lib/power-local-llm/articles/opencompass-review.ts",
+    "src/lib/power-local-llm/articles/talat-review.ts",
+    "src/lib/power-local-llm/articles/mirobody-review.ts",
+    "src/lib/power-local-llm/articles/dashai-review.ts",
+    "src/lib/power-local-llm/articles/zeno-review.ts",
+    "src/lib/power-local-llm/articles/alzeo-review.ts",
+    "src/lib/power-local-llm/articles/marimo-review.ts",
+    "src/lib/power-local-llm/articles/zeraix-review.ts",
+    "src/lib/power-local-llm/articles/morphik-core-review.ts",
+    "src/lib/power-local-llm/articles/tierlm-review.ts",
+    "src/lib/power-local-llm/articles/bisheng-review.ts",
+    "src/lib/power-local-llm/articles/memos-review.ts",
+    "src/lib/power-local-llm/articles/memoryai-review.ts",
+    "src/lib/power-local-llm/articles/codecompanion-nvim-review.ts",
+    "src/lib/power-local-llm/articles/bankmcp-review.ts",
+    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
+    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  ],
+  "gpt-oss": [
+    "src/lib/power-local-llm/articles/toshllm-review.ts",
+    "src/lib/power-local-llm/articles/yogurt-review.ts",
+    "src/lib/power-local-llm/articles/flyx-review.ts",
+    "src/lib/power-local-llm/articles/codex-cli-review.ts",
+    "src/lib/power-local-llm/articles/secret-ai-review.ts",
+    "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "src/lib/power-local-llm/articles/hob-review.ts",
+    "src/lib/power-local-llm/articles/tierlm-review.ts",
+    "src/lib/power-local-llm/articles/agno-review.ts",
+    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  ],
   "LFM2.5": [
     "src/lib/power-local-llm/articles/ensu-review.ts",
     "src/lib/power-local-llm/articles/lm-playground-review.ts",
-    "src/lib/power-local-llm/articles/private-mind-review.ts"
+    "src/lib/power-local-llm/articles/zeraix-review.ts",
+    "src/lib/power-local-llm/articles/nobodywho-chat-review.ts"
   ],
   "Qwen 3.5": [
     "src/lib/power-local-llm/articles/ensu-review.ts",
-    "src/lib/power-local-llm/articles/lm-playground-review.ts",
-    "src/lib/power-local-llm/articles/off-grid-ai-review.ts"
+    "src/lib/power-local-llm/articles/grux-ai-review.ts",
+    "src/lib/power-local-llm/articles/lm-playground-review.ts"
   ],
   "DeepSeek-V4 Pro": [
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts"
   ],
   "Llama 3.1": [
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
+    "src/lib/power-local-llm/articles/aurora-sre-review.ts",
+    "src/lib/power-local-llm/articles/marimo-review.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/power-local-llm/articles/idefics-review.ts"
+    "src/lib/power-local-llm/articles/agno-review.ts",
+    "src/lib/power-local-llm/articles/idefics-review.ts",
+    "src/lib/power-local-llm/articles/open-assistant-review.ts"
   ],
   "Llama 3.3": [
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts"
   ],
+  "AdaFace": [
+    "src/lib/power-local-llm/articles/clearcam-review.ts"
+  ],
+  "OpenCLIP": [
+    "src/lib/power-local-llm/articles/clearcam-review.ts"
+  ],
+  "YOLOv9": [
+    "src/lib/power-local-llm/articles/clearcam-review.ts",
+    "src/lib/power-local-llm/articles/the-anime-scripter-review.ts"
+  ],
+  "GGUF models": [
+    "src/lib/power-local-llm/articles/plinth-review.ts",
+    "src/lib/power-local-llm/articles/tokforge-review.ts",
+    "src/lib/power-local-llm/articles/friedrichai-review.ts",
+    "src/lib/power-local-llm/articles/loors-review.ts",
+    "src/lib/power-local-llm/articles/nodetool-review.ts"
+  ],
+  "Anthropic": [
+    "src/lib/power-local-llm/articles/dive-review.ts",
+    "src/lib/power-local-llm/articles/loors-review.ts"
+  ],
   "Gemma 2 2B": [
     "src/lib/power-local-llm/articles/on-device-llm-review.ts"
   ],
   "Qwen2.5 0.5B": [
-    "src/lib/power-local-llm/articles/on-device-llm-review.ts"
-  ],
-  "Qwen2.5 1.5B": [
     "src/lib/power-local-llm/articles/on-device-llm-review.ts"
   ],
   "SmolLM2 360M": [
@@ -1233,6 +1800,7 @@
     "src/lib/power-local-llm/articles/local-tts-voice-cloning-piper-coqui-xtts.ts",
     "src/lib/power-local-llm/articles/styletts-2-review.ts",
     "src/lib/power-local-llm/articles/best-tts-for-ollama.ts",
+    "src/lib/power-local-llm/articles/tts-webui-review.ts",
     "src/lib/power-local-llm/articles/best-local-tts-nvidia-gpu.ts",
     "src/lib/power-local-llm/articles/best-local-tts-mac.ts",
     "src/lib/power-local-llm/articles/bark-tts-review.ts"
@@ -1245,7 +1813,8 @@
     "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts"
   ],
   "F5-TTS": [
-    "src/lib/power-local-llm/articles/local-tts-voice-cloning-piper-coqui-xtts.ts"
+    "src/lib/power-local-llm/articles/local-tts-voice-cloning-piper-coqui-xtts.ts",
+    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts"
   ],
   "Kokoro TTS": [
     "src/lib/power-local-llm/articles/local-tts-voice-cloning-piper-coqui-xtts.ts"
@@ -1272,18 +1841,22 @@
     "src/lib/power-local-llm/articles/best-local-tts-raspberry-pi.ts",
     "src/lib/power-local-llm/articles/best-local-tts-nvidia-gpu.ts",
     "src/lib/power-local-llm/articles/xtts-v2-review.ts",
+    "src/lib/power-local-llm/articles/pandrator-review.ts",
     "src/lib/power-local-llm/articles/yovoice-review.ts",
     "src/lib/power-local-llm/articles/best-local-tts-mac.ts",
     "src/lib/power-local-llm/articles/coqui-tts-review.ts",
     "src/lib/power-local-llm/articles/bark-tts-review.ts"
   ],
-  "GLM-4.7 32B": [
-    "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts"
+  "GPT-6.2": [
+    "src/lib/power-local-llm/articles/screenpipe-review.ts"
   ],
-  "Gemma 4 27B": [
+  "Gemini 4": [
+    "src/lib/power-local-llm/articles/screenpipe-review.ts"
+  ],
+  "Gemma 4 26B": [
     "src/lib/power-local-llm/articles/autonomous-local-agents-actually-work.ts",
-    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts"
+    "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
+    "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts"
   ],
   "DeepSpeech": [
     "src/lib/power-local-llm/articles/openvoiceos-review.ts"
@@ -1300,138 +1873,143 @@
   "en_US-lessac-medium": [
     "src/lib/power-local-llm/articles/piper-tts-review.ts"
   ],
+  "DeepSeek": [
+    "src/lib/power-local-llm/articles/memmy-agent-review.ts",
+    "src/lib/power-local-llm/articles/new-api-review.ts",
+    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
+    "src/lib/power-local-llm/articles/orkas-review.ts",
+    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
+    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
+    "src/lib/power-local-llm/articles/llm-farm-review.ts",
+    "src/lib/power-local-llm/articles/devo-review.ts",
+    "src/lib/power-local-llm/articles/chaterminal-review.ts",
+    "src/lib/power-local-llm/articles/pinvou-agent-review.ts",
+    "src/lib/power-local-llm/articles/kindi-review.ts",
+    "src/lib/power-local-llm/articles/locally-ai-review.ts",
+    "src/lib/power-local-llm/articles/gaia-review.ts",
+    "src/lib/power-local-llm/articles/on-device-ai-review.ts",
+    "src/lib/power-local-llm/articles/opencompass-review.ts",
+    "src/lib/power-local-llm/articles/codewhale-review.ts",
+    "src/lib/power-local-llm/articles/bisheng-review.ts",
+    "src/lib/power-local-llm/articles/memos-review.ts",
+    "src/lib/power-local-llm/articles/memoryai-review.ts",
+    "src/lib/power-local-llm/articles/trendradar-review.ts",
+    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts",
+    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts"
+  ],
+  "FLUX": [
+    "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "src/lib/power-local-llm/articles/guaardvark-review.ts"
+  ],
+  "Qwen Image": [
+    "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts"
+  ],
+  "Stable Diffusion": [
+    "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "src/lib/power-local-llm/articles/chaterminal-review.ts",
+    "src/lib/power-local-llm/articles/dashai-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-geetmark-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts"
+  ],
+  "Wan 2.2": [
+    "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "src/lib/power-local-llm/articles/guaardvark-review.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts",
+    "src/lib/power-local-llm/articles/openmontage-review.ts"
+  ],
+  "Z-Image": [
+    "src/lib/power-local-llm/articles/stability-matrix-review.ts",
+    "src/lib/power-local-llm/articles/radiant-canvas.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts",
+    "src/lib/power-local-llm/articles/krita-ai-diffusion-review.ts"
+  ],
+  "Gemini": [
+    "src/lib/power-local-llm/articles/new-api-review.ts",
+    "src/lib/power-local-llm/articles/orkas-review.ts",
+    "src/lib/power-local-llm/articles/gaia-review.ts"
+  ],
+  "Kokoro": [
+    "src/lib/power-local-llm/articles/styletts-2-review.ts",
+    "src/lib/power-local-llm/articles/best-tts-for-ollama.ts",
+    "src/lib/power-local-llm/articles/jarvis-mac-review.ts",
+    "src/lib/power-local-llm/articles/tokforge-review.ts",
+    "src/lib/power-local-llm/articles/best-local-tts-raspberry-pi.ts",
+    "src/lib/power-local-llm/articles/heard-review.ts",
+    "src/lib/power-local-llm/articles/llm-hub-review.ts",
+    "src/lib/power-local-llm/articles/iimagine-desktop-review.ts",
+    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
+    "src/lib/power-local-llm/articles/tts-webui-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/best-local-tts-nvidia-gpu.ts",
+    "src/lib/power-local-llm/articles/voicebox-review.ts",
+    "src/lib/power-local-llm/articles/yovoice-review.ts",
+    "src/lib/power-local-llm/articles/mirli-review.ts"
+  ],
   "Chatterbox": [
     "src/lib/power-local-llm/articles/best-tts-for-ollama.ts",
     "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
     "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts",
     "src/lib/power-local-llm/articles/best-local-tts-nvidia-gpu.ts",
-    "src/lib/power-local-llm/articles/voicebox-review.ts"
-  ],
-  "Kokoro": [
-    "src/lib/power-local-llm/articles/best-tts-for-ollama.ts",
-    "src/lib/power-local-llm/articles/jarvis-mac-review.ts",
-    "src/lib/power-local-llm/articles/tokforge-review.ts",
-    "src/lib/power-local-llm/articles/best-local-tts-raspberry-pi.ts",
-    "src/lib/power-local-llm/articles/llm-hub-review.ts",
-    "src/lib/power-local-llm/articles/iimagine-desktop-review.ts",
-    "src/lib/power-local-llm/articles/best-local-tts-nvidia-gpu.ts",
     "src/lib/power-local-llm/articles/voicebox-review.ts",
-    "src/lib/power-local-llm/articles/yovoice-review.ts"
+    "src/lib/power-local-llm/articles/mimvox-review.ts",
+    "src/lib/power-local-llm/articles/mirli-review.ts"
   ],
   "Piper": [
     "src/lib/power-local-llm/articles/best-tts-for-ollama.ts",
     "src/lib/power-local-llm/articles/elevenlabs-vs-local-tts-piper-xtts.ts",
     "src/lib/power-local-llm/articles/best-local-tts-raspberry-pi.ts",
     "src/lib/power-local-llm/articles/piper-vs-kokoro-tts.ts",
-    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
     "src/lib/power-local-llm/articles/best-local-tts-mac.ts",
     "src/lib/power-local-llm/articles/home-assistant-assist-review.ts"
   ],
-  "Parakeet": [
-    "src/lib/power-local-llm/articles/subtitle-edit-review.ts",
-    "src/lib/power-local-llm/articles/handy-review.ts",
-    "src/lib/power-local-llm/articles/anarlog-review.ts",
-    "src/lib/power-local-llm/articles/openwhispr-review.ts",
-    "src/lib/power-local-llm/articles/fluidvoice-review.ts"
-  ],
   "Qwen3 ASR": [
-    "src/lib/power-local-llm/articles/subtitle-edit-review.ts"
-  ],
-  "Whisper": [
     "src/lib/power-local-llm/articles/subtitle-edit-review.ts",
-    "src/lib/power-local-llm/articles/handy-review.ts",
-    "src/lib/power-local-llm/articles/humla-review.ts",
-    "src/lib/power-local-llm/articles/jarvis-mac-review.ts",
-    "src/lib/power-local-llm/articles/anarlog-review.ts",
-    "src/lib/power-local-llm/articles/openwhispr-review.ts",
-    "src/lib/power-local-llm/articles/fluidvoice-review.ts",
-    "src/lib/power-local-llm/articles/llm-hub-review.ts",
-    "src/lib/power-local-llm/articles/pocketllm-lite-review.ts",
-    "src/lib/power-local-llm/articles/buzz-captions-review.ts",
-    "src/lib/power-local-llm/articles/voicebox-review.ts",
-    "src/lib/power-local-llm/articles/home-assistant-assist-review.ts",
-    "src/lib/power-local-llm/articles/local-llm-voice-audio-compared.ts",
-    "src/lib/power-local-llm/articles/speechbrain-review.ts",
-    "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts"
+    "src/lib/power-local-llm/articles/muesli-review.ts"
   ],
   "Codestral 22B": [
     "src/lib/power-local-llm/articles/local-coding-llm-without-internet.ts",
-    "src/lib/power-local-llm/articles/replace-github-copilot-with-local-llm.ts",
     "src/lib/power-local-llm/articles/continue-dev-vs-cline-vs-aider-local.ts",
     "src/lib/power-local-llm/articles/best-local-coding-models-2026.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-coding.ts",
-    "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts"
-  ],
-  "DeepSeek": [
-    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
-    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
-    "src/lib/power-local-llm/articles/llm-farm-review.ts",
-    "src/lib/power-local-llm/articles/chaterminal-review.ts",
-    "src/lib/power-local-llm/articles/locally-ai-review.ts",
-    "src/lib/power-local-llm/articles/on-device-ai-review.ts",
-    "src/lib/power-local-llm/articles/memoryai-review.ts",
-    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts",
-    "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts"
-  ],
-  "Gemma": [
-    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
-    "src/lib/power-local-llm/articles/llamatik-review.ts",
-    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
-    "src/lib/power-local-llm/articles/llm-farm-review.ts",
-    "src/lib/power-local-llm/articles/localmind-review.ts",
-    "src/lib/power-local-llm/articles/chaterminal-review.ts",
-    "src/lib/power-local-llm/articles/chapper-review.ts",
-    "src/lib/power-local-llm/articles/locally-ai-review.ts",
-    "src/lib/power-local-llm/articles/llm-hub-review.ts",
-    "src/lib/power-local-llm/articles/toolneuron-review.ts",
-    "src/lib/power-local-llm/articles/ollama-local-ai-review.ts",
-    "src/lib/power-local-llm/articles/memoryai-review.ts",
-    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
-    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
-  ],
-  "Llama": [
-    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
-    "src/lib/power-local-llm/articles/llamatik-review.ts",
-    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
-    "src/lib/power-local-llm/articles/localmind-review.ts",
-    "src/lib/power-local-llm/articles/chaterminal-review.ts",
-    "src/lib/power-local-llm/articles/chapper-review.ts",
-    "src/lib/power-local-llm/articles/locally-ai-review.ts",
-    "src/lib/power-local-llm/articles/llm-hub-review.ts",
-    "src/lib/power-local-llm/articles/toolneuron-review.ts",
-    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
-    "src/lib/power-local-llm/articles/memoryai-review.ts",
-    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
-    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+    "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
   "Phi": [
     "src/lib/power-local-llm/articles/pocket-ai-review.ts",
     "src/lib/power-local-llm/articles/llamatik-review.ts",
+    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts",
+    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
     "src/lib/power-local-llm/articles/llm-farm-review.ts",
-    "src/lib/power-local-llm/articles/chaterminal-review.ts",
-    "src/lib/power-local-llm/articles/pocketpal-ai-review.ts",
-    "src/lib/power-local-llm/articles/ollama-local-ai-review.ts",
+    "src/lib/power-local-llm/articles/quo-review.ts",
     "src/lib/power-local-llm/articles/memoryai-review.ts",
     "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
   ],
-  "Qwen": [
-    "src/lib/power-local-llm/articles/pocket-ai-review.ts",
-    "src/lib/power-local-llm/articles/llamatik-review.ts",
-    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts",
-    "src/lib/power-local-llm/articles/spiritbox-ultimate-review.ts",
-    "src/lib/power-local-llm/articles/llm-farm-review.ts",
-    "src/lib/power-local-llm/articles/localmind-review.ts",
-    "src/lib/power-local-llm/articles/chaterminal-review.ts",
-    "src/lib/power-local-llm/articles/friedrichai-review.ts",
-    "src/lib/power-local-llm/articles/pocketpal-ai-review.ts",
-    "src/lib/power-local-llm/articles/chapper-review.ts",
-    "src/lib/power-local-llm/articles/locally-ai-review.ts",
-    "src/lib/power-local-llm/articles/zeno-review.ts",
-    "src/lib/power-local-llm/articles/ollama-local-ai-review.ts",
-    "src/lib/power-local-llm/articles/memoryai-review.ts",
-    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts",
-    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  "PaddleOCR PP-OCRv6": [
+    "src/lib/power-local-llm/articles/scanly-review.ts"
+  ],
+  "PP-OCRv6": [
+    "src/lib/power-local-llm/articles/paddleocr-review.ts",
+    "src/lib/power-local-llm/articles/rapidocr-review.ts",
+    "src/lib/power-local-llm/articles/kraken-review.ts"
+  ],
+  "PaddleOCR-VL-1.8": [
+    "src/lib/power-local-llm/articles/paddleocr-review.ts"
+  ],
+  "Grux Local 2B": [
+    "src/lib/power-local-llm/articles/grux-ai-review.ts"
+  ],
+  "Grux Local 4B": [
+    "src/lib/power-local-llm/articles/grux-ai-review.ts"
+  ],
+  "Grux Local 9B": [
+    "src/lib/power-local-llm/articles/grux-ai-review.ts"
+  ],
+  "Qwen3-Omni-30B": [
+    "src/lib/power-local-llm/articles/vllm-omni-review.ts"
+  ],
+  "Z-Image-Turbo": [
+    "src/lib/power-local-llm/articles/vllm-omni-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts"
   ],
   "Nvidia Parakeet": [
     "src/lib/power-local-llm/articles/macwhisper-review.ts"
@@ -1444,11 +2022,11 @@
   ],
   "Whisper large-v3": [
     "src/lib/power-local-llm/articles/macwhisper-review.ts",
+    "src/lib/power-local-llm/articles/baocut-review.ts",
     "src/lib/power-local-llm/articles/faster-whisper-review.ts",
     "src/lib/power-local-llm/articles/whisper-cpp-review.ts",
     "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts",
     "src/lib/local-llms/articles/mac-mini-m5-local-ai-server.ts",
-    "src/lib/local-llms/articles/m5-pro-max-llm-benchmarks-2026.ts",
     "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts"
   ],
   "Whisper small": [
@@ -1459,28 +2037,49 @@
   ],
   "SmolVLM": [
     "src/lib/power-local-llm/articles/llamatik-review.ts",
-    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts"
-  ],
-  "LM Studio": [
-    "src/lib/power-local-llm/articles/local-operator-review.ts",
-    "src/lib/power-local-llm/articles/perfect-memory-review.ts",
-    "src/lib/power-local-llm/articles/presenton-review.ts",
-    "src/lib/power-local-llm/articles/nanobrowser-review.ts"
-  ],
-  "Ollama": [
-    "src/lib/power-local-llm/articles/local-operator-review.ts",
-    "src/lib/power-local-llm/articles/perfect-memory-review.ts",
-    "src/lib/power-local-llm/articles/presenton-review.ts",
-    "src/lib/power-local-llm/articles/nanobrowser-review.ts",
-    "src/lib/power-local-llm/articles/home-assistant-assist-review.ts",
-    "src/lib/power-local-llm/articles/open-llm-vtuber-review.ts",
-    "src/lib/power-local-llm/articles/browser-use-review.ts"
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/idefics-review.ts"
   ],
   "llama.cpp": [
-    "src/lib/power-local-llm/articles/local-operator-review.ts"
+    "src/lib/power-local-llm/articles/local-operator-review.ts",
+    "src/lib/power-local-llm/articles/draggy-review.ts"
   ],
   "vLLM": [
-    "src/lib/power-local-llm/articles/local-operator-review.ts"
+    "src/lib/power-local-llm/articles/local-operator-review.ts",
+    "src/lib/power-local-llm/articles/higress-review.ts"
+  ],
+  "MOSS": [
+    "src/lib/power-local-llm/articles/baocut-review.ts"
+  ],
+  "Qwen3-ASR": [
+    "src/lib/power-local-llm/articles/baocut-review.ts",
+    "src/lib/power-local-llm/articles/tomoru-review.ts",
+    "src/lib/power-local-llm/articles/voltip-review.ts",
+    "src/lib/power-local-llm/articles/hyprwhspr-review.ts",
+    "src/lib/power-local-llm/articles/shiyin-review.ts",
+    "src/lib/power-local-llm/articles/hex-review.ts",
+    "src/lib/power-local-llm/articles/blurt-review.ts",
+    "src/lib/power-local-llm/articles/sayit-review.ts",
+    "src/lib/power-local-llm/articles/hitoku-draft-review.ts"
+  ],
+  "Qwen3-TTS": [
+    "src/lib/power-local-llm/articles/baocut-review.ts",
+    "src/lib/power-local-llm/articles/phosphene-review.ts",
+    "src/lib/power-local-llm/articles/pandrator-review.ts",
+    "src/lib/power-local-llm/articles/voicebox-review.ts",
+    "src/lib/power-local-llm/articles/yovoice-review.ts",
+    "src/lib/power-local-llm/articles/vocello-review.ts",
+    "src/lib/power-local-llm/articles/mimvox-review.ts"
+  ],
+  "Local ONNX embedding model installed with the sqlite extra; optional OpenAI-compatible endpoint, including Ollama, for quality scoring": [
+    "src/lib/power-local-llm/articles/mcp-memory-service-review.ts"
+  ],
+  "Cohere Transcribe": [
+    "src/lib/power-local-llm/articles/handy-review.ts",
+    "src/lib/power-local-llm/articles/spokenly-review.ts",
+    "src/lib/power-local-llm/articles/tomoru-review.ts",
+    "src/lib/power-local-llm/articles/hyprwhspr-review.ts",
+    "src/lib/power-local-llm/articles/transub-review.ts"
   ],
   "ControlNet 1.0": [
     "src/lib/power-local-llm/articles/controlnet-review.ts"
@@ -1488,8 +2087,17 @@
   "ControlNet 1.1": [
     "src/lib/power-local-llm/articles/controlnet-review.ts"
   ],
+  "FLUX.1": [
+    "src/lib/power-local-llm/articles/controlnet-review.ts",
+    "src/lib/power-local-llm/articles/fooocus-review.ts"
+  ],
   "IP-Adapter": [
     "src/lib/power-local-llm/articles/controlnet-review.ts"
+  ],
+  "Qwen-Image": [
+    "src/lib/power-local-llm/articles/controlnet-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts",
+    "src/lib/power-local-llm/articles/invokeai-review.ts"
   ],
   "Stable Diffusion 3.5 Large": [
     "src/lib/power-local-llm/articles/controlnet-review.ts",
@@ -1504,6 +2112,24 @@
   ],
   "Nemotron 3": [
     "src/lib/power-local-llm/articles/humla-review.ts"
+  ],
+  "gpt-4o-mini-2024-07-18": [
+    "src/lib/power-local-llm/articles/feeds-fun-review.ts"
+  ],
+  "mistralai/ministral-3-3b": [
+    "src/lib/power-local-llm/articles/feeds-fun-review.ts"
+  ],
+  "Hy-MT3": [
+    "src/lib/power-local-llm/articles/tomoru-review.ts"
+  ],
+  "Index-Translate": [
+    "src/lib/power-local-llm/articles/tomoru-review.ts"
+  ],
+  "SenseVoice": [
+    "src/lib/power-local-llm/articles/tomoru-review.ts",
+    "src/lib/power-local-llm/articles/voltip-review.ts",
+    "src/lib/power-local-llm/articles/sayit-review.ts",
+    "src/lib/power-local-llm/articles/nomily-review.ts"
   ],
   "ElevenLabs Eleven v4": [
     "src/lib/power-local-llm/articles/elevenlabs-vs-local-tts-piper-xtts.ts",
@@ -1533,8 +2159,9 @@
     "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
     "src/lib/power-local-llm/articles/invokeai-review.ts"
   ],
-  "Qwen-VL": [
-    "src/lib/power-local-llm/articles/localai-apexcreator-review.ts"
+  "gemma2": [
+    "src/lib/power-local-llm/articles/pdfmathtranslate-next-review.ts",
+    "src/lib/power-local-llm/articles/pdfmathtranslate-review.ts"
   ],
   "Moondream 2": [
     "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts"
@@ -1547,16 +2174,36 @@
     "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts",
     "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts"
   ],
+  "Clef 2": [
+    "src/lib/power-local-llm/articles/verdict-review.ts"
+  ],
+  "Decider 27B v1.3": [
+    "src/lib/power-local-llm/articles/verdict-review.ts"
+  ],
+  "Decider Flash v1.3": [
+    "src/lib/power-local-llm/articles/verdict-review.ts"
+  ],
+  "Harrier": [
+    "src/lib/power-local-llm/articles/orange-data-mining-review.ts"
+  ],
+  "MiniLM": [
+    "src/lib/power-local-llm/articles/orange-data-mining-review.ts"
+  ],
+  "Qwen3 Embedding": [
+    "src/lib/power-local-llm/articles/orange-data-mining-review.ts"
+  ],
   "Gemma 3 4B": [
     "src/lib/power-local-llm/articles/best-mac-for-local-ai-2026.ts",
     "src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts",
-    "src/lib/power-local-llm/articles/local-llm-with-logseq-and-joplin.ts",
-    "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
     "src/lib/power-local-llm/articles/mobile-llm-models-phi4-gemma-smollm.ts",
     "src/lib/power-local-llm/articles/voice-assistant-local-mobile-offline.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-android-2026.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-iphone-2026.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
+  ],
+  "Qwen 2.5": [
+    "src/lib/power-local-llm/articles/aurora-sre-review.ts",
+    "src/lib/power-local-llm/articles/private-mind-review.ts"
   ],
   "Dolphin 3.0 Mistral": [
     "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts"
@@ -1569,23 +2216,99 @@
     "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
     "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
     "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
+    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
     "src/lib/power-local-llm/articles/uncensored-llm-models.ts",
     "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts"
+  ],
+  "Mistral Large": [
+    "src/lib/power-local-llm/articles/uncensored-local-llm-creative-writing-ethics.ts",
+    "src/lib/power-local-llm/articles/sillytavern-vs-agnai-vs-risuai-roleplay.ts",
+    "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts"
+  ],
+  "Cursor": [
+    "src/lib/power-local-llm/articles/tabpilot-review.ts"
+  ],
+  "OpenCode": [
+    "src/lib/power-local-llm/articles/tabpilot-review.ts"
+  ],
+  "Granite": [
+    "src/lib/power-local-llm/articles/arbiter-local-ai-chat-review.ts"
+  ],
+  "RIFE": [
+    "src/lib/power-local-llm/articles/the-anime-scripter-review.ts",
+    "src/lib/power-local-llm/articles/frameshift-review.ts",
+    "src/lib/power-local-llm/articles/alh-pro-review.ts"
+  ],
+  "Sakura": [
+    "src/lib/power-local-llm/articles/transub-review.ts"
   ],
   "GLM-4.7 Flash": [
     "src/lib/power-local-llm/articles/local-ai-agents-with-mcp.ts",
     "src/lib/power-local-llm/articles/local-ai-agents-business-workflows-eu-compliance.ts"
   ],
   "OmniVoice": [
-    "src/lib/power-local-llm/articles/voicestudio-review.ts"
+    "src/lib/power-local-llm/articles/voicestudio-review.ts",
+    "src/lib/power-local-llm/articles/mimvox-review.ts"
   ],
   "whisper.cpp": [
     "src/lib/power-local-llm/articles/voicestudio-review.ts",
     "src/lib/power-local-llm/articles/buzz-captions-review.ts"
   ],
+  "AnyCalib": [
+    "src/lib/power-local-llm/articles/lichtfeld-studio-review.ts"
+  ],
+  "Depth Anything 3": [
+    "src/lib/power-local-llm/articles/lichtfeld-studio-review.ts"
+  ],
+  "LLMDet": [
+    "src/lib/power-local-llm/articles/lichtfeld-studio-review.ts"
+  ],
+  "SAM 2.1": [
+    "src/lib/power-local-llm/articles/lichtfeld-studio-review.ts",
+    "src/lib/power-local-llm/articles/calibraw-review.ts"
+  ],
+  "SAM 2": [
+    "src/lib/power-local-llm/articles/cvat-review.ts",
+    "src/lib/power-local-llm/articles/label-studio-review.ts"
+  ],
+  "SAM 3": [
+    "src/lib/power-local-llm/articles/cvat-review.ts"
+  ],
+  "YOLO v7": [
+    "src/lib/power-local-llm/articles/cvat-review.ts"
+  ],
   "GPT-OSS 20B": [
     "src/lib/power-local-llm/articles/spiritbox-ultimate-review.ts",
     "src/lib/power-local-llm/articles/return-editor-review.ts"
+  ],
+  "Qwen3-14B": [
+    "src/lib/power-local-llm/articles/spiritbox-ultimate-review.ts"
+  ],
+  "BiRefNet": [
+    "src/lib/power-local-llm/articles/unbagrnd-review.ts",
+    "src/lib/power-local-llm/articles/calibraw-review.ts",
+    "src/lib/power-local-llm/articles/alh-pro-review.ts"
+  ],
+  "IS-Net": [
+    "src/lib/power-local-llm/articles/unbagrnd-review.ts"
+  ],
+  "Silueta": [
+    "src/lib/power-local-llm/articles/unbagrnd-review.ts"
+  ],
+  "U2-Net": [
+    "src/lib/power-local-llm/articles/unbagrnd-review.ts"
+  ],
+  "M2M100": [
+    "src/lib/power-local-llm/articles/manga-image-translator-review.ts"
+  ],
+  "NLLB": [
+    "src/lib/power-local-llm/articles/manga-image-translator-review.ts"
+  ],
+  "Qwen2": [
+    "src/lib/power-local-llm/articles/manga-image-translator-review.ts"
+  ],
+  "Sugoi": [
+    "src/lib/power-local-llm/articles/manga-image-translator-review.ts"
   ],
   "LLaMA": [
     "src/lib/power-local-llm/articles/llm-farm-review.ts"
@@ -1596,10 +2319,12 @@
   ],
   "Apple Intelligence": [
     "src/lib/power-local-llm/articles/lyonesse-review.ts",
-    "src/lib/power-local-llm/articles/localmcp-review.ts"
+    "src/lib/power-local-llm/articles/localmcp-review.ts",
+    "src/lib/power-local-llm/articles/vanta-client-review.ts"
   ],
   "Apple Speech": [
-    "src/lib/power-local-llm/articles/lyonesse-review.ts"
+    "src/lib/power-local-llm/articles/lyonesse-review.ts",
+    "src/lib/power-local-llm/articles/vocamac-review.ts"
   ],
   "FluidAudio": [
     "src/lib/power-local-llm/articles/lyonesse-review.ts"
@@ -1610,6 +2335,14 @@
   "Qwen2-VL": [
     "src/lib/power-local-llm/articles/lyonesse-review.ts",
     "src/lib/local-llms/articles/run-qwen-vl-locally-2026.ts"
+  ],
+  "Granite 4.1 3B": [
+    "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts"
+  ],
+  "Ministral 3 3B": [
+    "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
+    "src/lib/power-local-llm/articles/chocky-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts"
   ],
   "SmolLM 2 1.7B": [
     "src/lib/power-local-llm/articles/best-local-ai-app-low-end-pc.ts",
@@ -1622,18 +2355,105 @@
   "NexaML inference engine": [
     "src/lib/power-local-llm/articles/hyperlink-nexa-review.ts"
   ],
-  "GGUF models": [
-    "src/lib/power-local-llm/articles/tokforge-review.ts",
-    "src/lib/power-local-llm/articles/friedrichai-review.ts"
-  ],
   "MNN models": [
     "src/lib/power-local-llm/articles/tokforge-review.ts"
+  ],
+  "Qwen3-Embedding-0.6B": [
+    "src/lib/power-local-llm/articles/gno-review.ts"
+  ],
+  "Qwen3-Reranker-0.6B": [
+    "src/lib/power-local-llm/articles/gno-review.ts"
+  ],
+  "Gemma 3n E2B": [
+    "src/lib/power-local-llm/articles/chocky-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts"
+  ],
+  "Qwen2.5 Coder": [
+    "src/lib/power-local-llm/articles/chocky-review.ts"
+  ],
+  "FLUX.2 klein": [
+    "src/lib/power-local-llm/articles/phosphene-review.ts"
+  ],
+  "Ideogram 4": [
+    "src/lib/power-local-llm/articles/phosphene-review.ts"
+  ],
+  "LTX-2.5": [
+    "src/lib/power-local-llm/articles/phosphene-review.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts"
+  ],
+  "Qwen-Image-Edit": [
+    "src/lib/power-local-llm/articles/phosphene-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
+  ],
+  "YuE2": [
+    "src/lib/power-local-llm/articles/phosphene-review.ts"
+  ],
+  "jina-decision-v1": [
+    "src/lib/power-local-llm/articles/omni-review.ts"
+  ],
+  "jina-embeddings-v5.1-omni-nano": [
+    "src/lib/power-local-llm/articles/omni-review.ts"
+  ],
+  "jina-ocr-v1": [
+    "src/lib/power-local-llm/articles/omni-review.ts"
+  ],
+  "Bria FIBO 2.0 Edit Turbo": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts"
+  ],
+  "FLUX.2 Klein": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts",
+    "src/lib/power-local-llm/articles/radiant-canvas.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts",
+    "src/lib/power-local-llm/articles/calibraw-review.ts",
+    "src/lib/power-local-llm/articles/invokeai-review.ts"
+  ],
+  "FLUX.3 Klein": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts",
+    "src/lib/power-local-llm/articles/amuse-review.ts"
+  ],
+  "Krea 2 Turbo": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts"
+  ],
+  "Ming-Image 0.2 Design": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts"
+  ],
+  "Qwen-Image 2.1": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts",
+    "src/lib/power-local-llm/articles/phasyn-studio-review.ts"
+  ],
+  "RMBG-3.0": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts"
+  ],
+  "SDXL": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts",
+    "src/lib/power-local-llm/articles/sdai-review.ts"
+  ],
+  "Z-Image Turbo": [
+    "src/lib/power-local-llm/articles/diffusionbear-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
+  ],
+  "YOLO11s": [
+    "src/lib/power-local-llm/articles/zoneminder-review.ts"
+  ],
+  "SmolLM2-360M": [
+    "src/lib/power-local-llm/articles/chatty-mini-review.ts"
   ],
   "espeak-ng": [
     "src/lib/power-local-llm/articles/best-local-tts-raspberry-pi.ts"
   ],
-  "llama3.2": [
-    "src/lib/power-local-llm/articles/nekoni-review.ts"
+  "CogVideoX": [
+    "src/lib/power-local-llm/articles/guaardvark-review.ts",
+    "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts"
+  ],
+  "HunyuanVideo": [
+    "src/lib/power-local-llm/articles/guaardvark-review.ts"
+  ],
+  "LTX": [
+    "src/lib/power-local-llm/articles/guaardvark-review.ts"
+  ],
+  "bge-m3": [
+    "src/lib/power-local-llm/articles/local-llm-with-obsidian-2026.ts",
+    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts"
   ],
   "Command A+": [
     "src/lib/power-local-llm/articles/sillytavern-vs-agnai-vs-risuai-roleplay.ts",
@@ -1642,8 +2462,16 @@
   "DeepSeek R1": [
     "src/lib/power-local-llm/articles/localmind-review.ts"
   ],
+  "Qwen3-1.7B": [
+    "src/lib/power-local-llm/articles/llm-d-review.ts"
+  ],
+  "Qwen3-32B": [
+    "src/lib/power-local-llm/articles/llm-d-review.ts",
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
+  ],
   "Kokoro-82M": [
     "src/lib/power-local-llm/articles/piper-vs-kokoro-tts.ts",
+    "src/lib/power-local-llm/articles/pandrator-review.ts",
     "src/lib/power-local-llm/articles/best-local-tts-mac.ts",
     "src/lib/power-local-llm/articles/kokoro-vs-elevenlabs.ts"
   ],
@@ -1665,51 +2493,82 @@
   "AnimateDiff-Lightning": [
     "src/lib/power-local-llm/articles/animatediff-video-generation-guide-2026.ts"
   ],
+  "Whisper large-v3-turbo": [
+    "src/lib/power-local-llm/articles/faster-whisper-review.ts",
+    "src/lib/power-local-llm/articles/talkify-review.ts",
+    "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
+  ],
   "Whisper tiny": [
     "src/lib/power-local-llm/articles/faster-whisper-review.ts",
     "src/lib/power-local-llm/articles/whisper-cpp-review.ts",
     "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
   ],
   "distil-large-v3": [
+    "src/lib/power-local-llm/articles/faster-whisper-review.ts",
+    "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
+  ],
+  "distil-large-v3.5": [
     "src/lib/power-local-llm/articles/faster-whisper-review.ts"
+  ],
+  "starcoder2:3b": [
+    "src/lib/power-local-llm/articles/devoxxgenie-review.ts"
   ],
   "Avalon 1.5": [
     "src/lib/power-local-llm/articles/aquavoice-review.ts"
+  ],
+  "qwen2.5-coder": [
+    "src/lib/power-local-llm/articles/algernon-review.ts"
+  ],
+  "faster-whisper": [
+    "src/lib/power-local-llm/articles/writher-review.ts",
+    "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
+  ],
+  "llama3.1:8b": [
+    "src/lib/power-local-llm/articles/writher-review.ts"
   ],
   "FLUX.2": [
     "src/lib/power-local-llm/articles/comfyui-review.ts"
   ],
   "Gemini Nano": [
-    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts"
+    "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
+    "src/lib/power-local-llm/articles/zmninjang-review.ts"
   ],
-  "Gemma 3n E2B": [
+  "Granite 4.2 3B": [
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts"
   ],
   "SmolLM2 1.7B": [
     "src/lib/power-local-llm/articles/local-ai-on-android-guide.ts",
     "src/lib/power-local-llm/articles/best-local-llm-apps-android-2026.ts"
   ],
-  "Qwen 3.6 27B": [
-    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts",
-    "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
-    "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
-  ],
-  "gpt-oss 20B": [
-    "src/lib/power-local-llm/articles/easiest-local-ai-app-windows-mac-linux.ts"
-  ],
   "Soniqo": [
     "src/lib/power-local-llm/articles/anarlog-review.ts"
   ],
-  "Danube 3": [
+  "bge-base-en-v1.5": [
+    "src/lib/power-local-llm/articles/wenlan-review.ts"
+  ],
+  "Kimi": [
+    "src/lib/power-local-llm/articles/pinvou-agent-review.ts",
+    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  ],
+  "Nemotron-H": [
+    "src/lib/power-local-llm/articles/flyx-review.ts"
+  ],
+  "Bonsai": [
+    "src/lib/power-local-llm/articles/kindi-review.ts"
+  ],
+  "Nemotron": [
+    "src/lib/power-local-llm/articles/kindi-review.ts",
+    "src/lib/power-local-llm/articles/fluidvoice-review.ts",
+    "src/lib/power-local-llm/articles/alzeo-review.ts"
+  ],
+  "LFM": [
     "src/lib/power-local-llm/articles/pocketpal-ai-review.ts"
   ],
-  "Gemma 2": [
-    "src/lib/power-local-llm/articles/pocketpal-ai-review.ts",
-    "src/lib/power-local-llm/articles/private-llm-review.ts"
+  "Ministral": [
+    "src/lib/power-local-llm/articles/pocketpal-ai-review.ts"
   ],
-  "FLUX.1": [
-    "src/lib/power-local-llm/articles/fooocus-review.ts"
+  "MiniMax-H3": [
+    "src/lib/power-local-llm/articles/phasyn-studio-review.ts"
   ],
   "Juggernaut XL v8 (Rundiffusion)": [
     "src/lib/power-local-llm/articles/fooocus-review.ts"
@@ -1720,9 +2579,22 @@
   "realisticStockPhoto v2.0": [
     "src/lib/power-local-llm/articles/fooocus-review.ts"
   ],
+  "Parakeet TDT 0.6B v3": [
+    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
+    "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
+  ],
   "Phi-4-mini 3.8B": [
     "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts",
     "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts"
+  ],
+  "Voxtral Mini 3B": [
+    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts"
+  ],
+  "coqui-tts": [
+    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts"
+  ],
+  "whisper.cpp large-v3-turbo": [
+    "src/lib/power-local-llm/articles/build-local-voice-assistant-2026.ts"
   ],
   "BGE-reranker-v2-m3": [
     "src/lib/power-local-llm/articles/chat-with-1000-pdfs-locally.ts"
@@ -1731,18 +2603,39 @@
     "src/lib/power-local-llm/articles/chat-with-1000-pdfs-locally.ts",
     "src/lib/power-local-llm/articles/local-rag-on-your-pdfs-step-by-step.ts"
   ],
+  "gemma4:26b": [
+    "src/lib/power-local-llm/articles/pocket-tank-review.ts"
+  ],
   "Apple Foundation Models": [
     "src/lib/power-local-llm/articles/chapper-review.ts",
     "src/lib/power-local-llm/articles/local-ai-on-iphone-guide.ts"
   ],
+  "gemma4:e2b": [
+    "src/lib/power-local-llm/articles/orbit-review.ts"
+  ],
   "Jan": [
     "src/lib/power-local-llm/articles/perfect-memory-review.ts"
+  ],
+  "Ling": [
+    "src/lib/power-local-llm/articles/cicada-review.ts"
   ],
   "Fluid-1": [
     "src/lib/power-local-llm/articles/fluidvoice-review.ts"
   ],
-  "Nemotron": [
-    "src/lib/power-local-llm/articles/fluidvoice-review.ts"
+  "OLMo 3 7B": [
+    "src/lib/power-local-llm/articles/nextcloud-assistant-review.ts"
+  ],
+  "GLiNER2": [
+    "src/lib/power-local-llm/articles/omit-redact-review.ts"
+  ],
+  "AllMiniLML6V2": [
+    "src/lib/power-local-llm/articles/codanna-review.ts"
+  ],
+  "MultilingualE5Small": [
+    "src/lib/power-local-llm/articles/codanna-review.ts"
+  ],
+  "qwen3-embedding:0.6b": [
+    "src/lib/power-local-llm/articles/openviking-review.ts"
   ],
   "FLUX 3 Image Klein": [
     "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
@@ -1755,19 +2648,16 @@
     "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
   ],
   "FLUX.2 klein 4B": [
-    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
+    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts",
+    "src/lib/power-local-llm/articles/stable-diffusion-review.ts"
   ],
   "HiDream-O1": [
     "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
   ],
-  "Qwen-Image": [
-    "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts",
-    "src/lib/power-local-llm/articles/invokeai-review.ts"
-  ],
-  "Qwen-Image-2512": [
+  "Qwen-Image-2.1": [
     "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
   ],
-  "Qwen-Image-Edit": [
+  "Qwen-Image-2512": [
     "src/lib/power-local-llm/articles/local-ai-image-generation-vs-cloud.ts"
   ],
   "Whisper base (74M)": [
@@ -1791,34 +2681,46 @@
   "distil-large-v3 (~756M)": [
     "src/lib/power-local-llm/articles/local-whisper-stt-comparison.ts"
   ],
+  "OpenAI": [
+    "src/lib/power-local-llm/articles/loors-review.ts"
+  ],
+  "Qwen 3.6 27B": [
+    "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
+    "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
+  ],
   "Qwen2.5-72B": [
     "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
     "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts",
-    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026.ts"
+    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai.ts"
   ],
   "Qwen2.5-Coder 32B": [
     "src/lib/power-local-llm/articles/qwen-local-deployment-complete-guide-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
-    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026.ts"
+    "src/lib/local-llms/articles/alibaba-cloud-vs-tencent-cloud-gpu-ai.ts"
+  ],
+  "multilingual-e5-small": [
+    "src/lib/power-local-llm/articles/knownote-review.ts"
   ],
   "Dolphin 3.0": [
     "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
     "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
   ],
-  "Mistral Small 3 24B": [
-    "src/lib/power-local-llm/articles/best-local-llm-creative-writing.ts",
-    "src/lib/power-local-llm/articles/local-llm-prompts-for-fiction-writers.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts"
+  "CLIP": [
+    "src/lib/power-local-llm/articles/rollfilm-review.ts"
+  ],
+  "SegFormer": [
+    "src/lib/power-local-llm/articles/rollfilm-review.ts"
+  ],
+  "Qwen 3": [
+    "src/lib/power-local-llm/articles/iimagine-desktop-review.ts",
+    "src/lib/power-local-llm/articles/private-mind-review.ts"
   ],
   "ERNIE-Image": [
     "src/lib/power-local-llm/articles/radiant-canvas.ts"
-  ],
-  "FLUX.2 Klein": [
-    "src/lib/power-local-llm/articles/radiant-canvas.ts",
-    "src/lib/power-local-llm/articles/invokeai-review.ts"
   ],
   "Krea 2": [
     "src/lib/power-local-llm/articles/radiant-canvas.ts"
@@ -1832,9 +2734,16 @@
   "Qwen Image Edit 2511": [
     "src/lib/power-local-llm/articles/radiant-canvas.ts"
   ],
-  "Z-Image": [
-    "src/lib/power-local-llm/articles/radiant-canvas.ts",
-    "src/lib/power-local-llm/articles/krita-ai-diffusion-review.ts"
+  "ACE-Step v1.5": [
+    "src/lib/power-local-llm/articles/amuse-review.ts"
+  ],
+  "HunyuanVideo 1.5": [
+    "src/lib/power-local-llm/articles/amuse-review.ts",
+    "src/lib/power-local-llm/articles/local-ai-video-generation-vs-cloud.ts",
+    "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts"
+  ],
+  "Qwen 3.8": [
+    "src/lib/power-local-llm/articles/amuse-review.ts"
   ],
   "DeepSeek R1 0528": [
     "src/lib/power-local-llm/articles/secret-ai-review.ts"
@@ -1842,19 +2751,18 @@
   "LFM2.5 VL": [
     "src/lib/power-local-llm/articles/secret-ai-review.ts"
   ],
-  "Llama 4": [
-    "src/lib/power-local-llm/articles/secret-ai-review.ts",
-    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
-  ],
   "MiniCPM 5": [
     "src/lib/power-local-llm/articles/secret-ai-review.ts"
   ],
   "Qwen3.5 VL": [
     "src/lib/power-local-llm/articles/secret-ai-review.ts"
   ],
-  "gpt-oss": [
-    "src/lib/power-local-llm/articles/secret-ai-review.ts",
-    "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
+  "Gemma 3": [
+    "src/lib/power-local-llm/articles/on-device-ai-review.ts",
+    "src/lib/power-local-llm/articles/llava-review.ts",
+    "src/lib/power-local-llm/articles/off-grid-ai-review.ts",
+    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts",
+    "src/lib/power-local-llm/articles/blorple-review.ts"
   ],
   "AI on Device 3B (2-bit)": [
     "src/lib/power-local-llm/articles/ai-on-device-review.ts"
@@ -1863,7 +2771,43 @@
     "src/lib/power-local-llm/articles/presenton-review.ts"
   ],
   "Gemini Flash": [
-    "src/lib/power-local-llm/articles/presenton-review.ts"
+    "src/lib/power-local-llm/articles/presenton-review.ts",
+    "src/lib/power-local-llm/articles/synthadoc-review.ts"
+  ],
+  "phi-4-mini": [
+    "src/lib/power-local-llm/articles/llmkube-review.ts"
+  ],
+  "qwen2.5-coder:14b": [
+    "src/lib/power-local-llm/articles/oh-my-ppt-review.ts"
+  ],
+  "Granite 4.2": [
+    "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "src/lib/local-llms/articles/best-local-llms-2026.ts"
+  ],
+  "LFM2": [
+    "src/lib/power-local-llm/articles/pocketbot-review.ts"
+  ],
+  "MiniCPM5": [
+    "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "src/lib/power-local-llm/articles/mirobody-review.ts"
+  ],
+  "Ministral 3": [
+    "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "src/lib/power-local-llm/articles/lm-playground-review.ts",
+    "src/lib/power-local-llm/articles/nobodywho-chat-review.ts"
+  ],
+  "Phi-4 mini": [
+    "src/lib/power-local-llm/articles/pocketbot-review.ts",
+    "src/lib/power-local-llm/articles/lm-playground-review.ts"
+  ],
+  "SmolLM3": [
+    "src/lib/power-local-llm/articles/pocketbot-review.ts"
+  ],
+  "MLX models": [
+    "src/lib/power-local-llm/articles/nodetool-review.ts"
+  ],
+  "Ollama models": [
+    "src/lib/power-local-llm/articles/nodetool-review.ts"
   ],
   "Gemma 3n E2B / E4B": [
     "src/lib/power-local-llm/articles/mobile-llm-models-phi4-gemma-smollm.ts"
@@ -1876,28 +2820,57 @@
   "SmolLM 3 3B": [
     "src/lib/power-local-llm/articles/mobile-llm-models-phi4-gemma-smollm.ts"
   ],
+  "HFA2k": [
+    "src/lib/power-local-llm/articles/upscayl-review.ts"
+  ],
+  "Real-ESRGAN": [
+    "src/lib/power-local-llm/articles/upscayl-review.ts",
+    "src/lib/power-local-llm/articles/frameshift-review.ts",
+    "src/lib/power-local-llm/articles/alh-pro-review.ts"
+  ],
+  "Remacri": [
+    "src/lib/power-local-llm/articles/upscayl-review.ts"
+  ],
+  "UltraSharp": [
+    "src/lib/power-local-llm/articles/upscayl-review.ts"
+  ],
+  "AnimeJaNai": [
+    "src/lib/power-local-llm/articles/vapourkit-review.ts"
+  ],
+  "DirectML": [
+    "src/lib/power-local-llm/articles/vapourkit-review.ts"
+  ],
+  "NCNN Vulkan": [
+    "src/lib/power-local-llm/articles/vapourkit-review.ts"
+  ],
+  "TensorRT": [
+    "src/lib/power-local-llm/articles/vapourkit-review.ts"
+  ],
   "DeepSeek-R1 Distill": [
     "src/lib/power-local-llm/articles/lm-playground-review.ts",
     "src/lib/power-local-llm/articles/private-llm-review.ts"
   ],
   "GPT-OSS": [
-    "src/lib/power-local-llm/articles/lm-playground-review.ts"
+    "src/lib/power-local-llm/articles/lm-playground-review.ts",
+    "src/lib/power-local-llm/articles/youcoded-review.ts"
   ],
   "Granite 4": [
-    "src/lib/power-local-llm/articles/lm-playground-review.ts"
-  ],
-  "Llama 3.2": [
-    "src/lib/power-local-llm/articles/lm-playground-review.ts",
-    "src/lib/power-local-llm/articles/fullmoon-review.ts"
-  ],
-  "Ministral 3": [
     "src/lib/power-local-llm/articles/lm-playground-review.ts"
   ],
   "Nemotron 3 Nano": [
     "src/lib/power-local-llm/articles/lm-playground-review.ts"
   ],
-  "Phi-4 mini": [
-    "src/lib/power-local-llm/articles/lm-playground-review.ts"
+  "Apple SpeechAnalyzer": [
+    "src/lib/power-local-llm/articles/talkify-review.ts"
+  ],
+  "Phi-3.5 Mini 3.8B": [
+    "src/lib/power-local-llm/articles/replace-zapier-with-local-ai-agents.ts"
+  ],
+  "voyage-4-nano": [
+    "src/lib/power-local-llm/articles/captain-memo-review.ts"
+  ],
+  "No model included; works with the model your AI tool uses, and its proxy can be pointed at Ollama or vLLM": [
+    "src/lib/power-local-llm/articles/lean-ctx-review.ts"
   ],
   "Whisper Medium": [
     "src/lib/power-local-llm/articles/voice-assistant-local-mobile-offline.ts"
@@ -1906,16 +2879,15 @@
     "src/lib/power-local-llm/articles/voice-assistant-local-mobile-offline.ts"
   ],
   "WhisperKit": [
-    "src/lib/power-local-llm/articles/voice-assistant-local-mobile-offline.ts"
+    "src/lib/power-local-llm/articles/voice-assistant-local-mobile-offline.ts",
+    "src/lib/power-local-llm/articles/hitoku-draft-review.ts",
+    "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
   ],
-  "BAAI/bge-m3": [
-    "src/lib/power-local-llm/articles/anythingllm-vs-privategpt-vs-openwebui-rag.ts",
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
+  "GLM-OCR": [
+    "src/lib/power-local-llm/articles/mirobody-review.ts",
+    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
   ],
   "Gemma 4 12B Unified": [
-    "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts"
-  ],
-  "Gemma 4 26B": [
     "src/lib/power-local-llm/articles/google-ai-edge-gallery-review.ts"
   ],
   "Flux 2": [
@@ -1924,8 +2896,26 @@
   "Illustrious": [
     "src/lib/power-local-llm/articles/krita-ai-diffusion-review.ts"
   ],
-  "Chatterbox Multilingual v3": [
+  "Chatterbox Multilingual V3": [
+    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
+    "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts"
+  ],
+  "Chatterbox-Nano": [
+    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
+    "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts"
+  ],
+  "Chatterbox-Turbo": [
+    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts",
+    "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts"
+  ],
+  "Kitten TTS": [
     "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts"
+  ],
+  "Piper 1.9.1": [
+    "src/lib/power-local-llm/articles/piper-vs-chatterbox-tts.ts"
+  ],
+  "BRIA RMBG 3.0": [
+    "src/lib/power-local-llm/articles/frameshift-review.ts"
   ],
   "Chunky Lemon Cookie 11B": [
     "src/lib/power-local-llm/articles/backyard-ai-review-local-roleplay-2026.ts"
@@ -1954,25 +2944,63 @@
   "Psyonic-Cetacean Ultra 20B": [
     "src/lib/power-local-llm/articles/backyard-ai-review-local-roleplay-2026.ts"
   ],
+  "Big-LaMa": [
+    "src/lib/power-local-llm/articles/calibraw-review.ts"
+  ],
+  "CodeLlama": [
+    "src/lib/power-local-llm/articles/marimo-review.ts"
+  ],
   "LLaVA-1.5": [
     "src/lib/power-local-llm/articles/llava-review.ts"
   ],
   "LLaVA-NeXT": [
     "src/lib/power-local-llm/articles/llava-review.ts"
   ],
+  "LLaVA-OneVision": [
+    "src/lib/power-local-llm/articles/llava-review.ts"
+  ],
+  "OneJev": [
+    "src/lib/power-local-llm/articles/observer-ai-review.ts"
+  ],
   "DeepSeek-R1-Distill-Qwen": [
     "src/lib/power-local-llm/articles/fullmoon-review.ts"
+  ],
+  "minicpm-v": [
+    "src/lib/power-local-llm/articles/paperwise-review.ts"
+  ],
+  "Granite 4.2 8B": [
+    "src/lib/power-local-llm/articles/inferpal-review.ts"
+  ],
+  "AudioGen": [
+    "src/lib/power-local-llm/articles/tts-webui-review.ts"
+  ],
+  "MusicGen": [
+    "src/lib/power-local-llm/articles/tts-webui-review.ts"
+  ],
+  "Tortoise": [
+    "src/lib/power-local-llm/articles/tts-webui-review.ts"
+  ],
+  "XTTSv2": [
+    "src/lib/power-local-llm/articles/tts-webui-review.ts"
+  ],
+  "Cellpose-SAM": [
+    "src/lib/power-local-llm/articles/cellpose-review.ts"
+  ],
+  "CellposeDINO": [
+    "src/lib/power-local-llm/articles/cellpose-review.ts"
+  ],
+  "DINOv3": [
+    "src/lib/power-local-llm/articles/cellpose-review.ts"
+  ],
+  "Default configuration uses qwen3.7-plus through an OpenAI-compatible interface; other backends including Ollama are registered": [
+    "src/lib/power-local-llm/articles/reme-review.ts"
   ],
   "Faster Whisper": [
     "src/lib/power-local-llm/articles/buzz-captions-review.ts"
   ],
-  "bge-m3": [
-    "src/lib/power-local-llm/articles/local-llm-personal-knowledge-base-2026.ts"
-  ],
   "DeepSeek-V4-Flash": [
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
-    "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
     "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-V4-Pro": [
@@ -1981,17 +3009,12 @@
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
     "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
+  "DeepSeek-V4.1-Flash": [
+    "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
+    "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts"
+  ],
   "Qwen2.5-Math": [
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts"
-  ],
-  "Chatterbox Multilingual V3": [
-    "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts"
-  ],
-  "Chatterbox-Nano": [
-    "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts"
-  ],
-  "Chatterbox-Turbo": [
-    "src/lib/power-local-llm/articles/chatterbox-vs-elevenlabs.ts"
   ],
   "CogVideo": [
     "src/lib/power-local-llm/articles/openmontage-review.ts"
@@ -2005,8 +3028,11 @@
   "Wan 2.1": [
     "src/lib/power-local-llm/articles/openmontage-review.ts"
   ],
-  "Wan 2.2": [
-    "src/lib/power-local-llm/articles/openmontage-review.ts"
+  "YOLO11": [
+    "src/lib/power-local-llm/articles/mibee-nvr-review.ts"
+  ],
+  "Gemma 2": [
+    "src/lib/power-local-llm/articles/private-llm-review.ts"
   ],
   "Llama2 7B Layla": [
     "src/lib/power-local-llm/articles/layla-review.ts"
@@ -2036,11 +3062,19 @@
   "phi3:mini-4k": [
     "src/lib/power-local-llm/articles/linkwarden-review.ts"
   ],
-  "Qwen3-TTS": [
-    "src/lib/power-local-llm/articles/voicebox-review.ts",
-    "src/lib/power-local-llm/articles/yovoice-review.ts"
+  "BreezeTTS 2": [
+    "src/lib/power-local-llm/articles/pandrator-review.ts"
+  ],
+  "GLM-5.1": [
+    "src/lib/power-local-llm/articles/roborev-review.ts"
   ],
   "ACE-Step": [
+    "src/lib/power-local-llm/articles/yovoice-review.ts"
+  ],
+  "Audio8 TTS": [
+    "src/lib/power-local-llm/articles/yovoice-review.ts"
+  ],
+  "CosyVoice 3": [
     "src/lib/power-local-llm/articles/yovoice-review.ts"
   ],
   "IndexTTS": [
@@ -2056,14 +3090,46 @@
     "src/lib/power-local-llm/articles/invokeai-review.ts",
     "src/lib/power-local-llm/articles/stable-diffusion-review.ts"
   ],
+  "Qwen VL": [
+    "src/lib/power-local-llm/articles/papyrus-review.ts"
+  ],
   "Bielik 11B v3": [
     "src/lib/power-local-llm/articles/return-editor-review.ts"
   ],
-  "Granite 4.1 8B": [
+  "Qwen3.5 35B-A3B": [
     "src/lib/power-local-llm/articles/return-editor-review.ts"
   ],
-  "Gemma 3": [
-    "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
+  "Mistral 7B": [
+    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts",
+    "src/lib/power-local-llm/articles/best-laptop-for-local-llm.ts",
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts",
+    "src/lib/local-llms/articles/text-generation-webui-vs-vllm-vs-llamacpp.ts",
+    "src/lib/local-llms/articles/best-beginner-local-llm-models.ts",
+    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts"
+  ],
+  "Qwen2.5 7B": [
+    "src/lib/power-local-llm/articles/best-ai-hr-software-enterprise-2026.ts"
+  ],
+  "High Fidelity": [
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts"
+  ],
+  "Recover": [
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts"
+  ],
+  "Redefine": [
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts"
+  ],
+  "Standard 2": [
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts"
+  ],
+  "Standard Max": [
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts"
+  ],
+  "Wonder": [
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts"
+  ],
+  "Phi-2": [
+    "src/lib/power-local-llm/articles/litgpt-review.ts"
   ],
   "Granite 3.2 Vision": [
     "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
@@ -2078,11 +3144,26 @@
   "Moondream": [
     "src/lib/power-local-llm/articles/ollama-vision-models-review.ts"
   ],
+  "Qwen3-8B": [
+    "src/lib/power-local-llm/articles/lmcache-review.ts",
+    "src/lib/local-llms/articles/create-custom-local-models.ts",
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
+  ],
+  "OpenAI-compatible endpoints": [
+    "src/lib/power-local-llm/articles/sourceweft-review.ts"
+  ],
+  "OpenRouter": [
+    "src/lib/power-local-llm/articles/sourceweft-review.ts"
+  ],
+  "Granite 4.1": [
+    "src/lib/power-local-llm/articles/nobodywho-chat-review.ts"
+  ],
   "MobileCLIP S2": [
     "src/lib/power-local-llm/articles/ente-photos-review.ts"
   ],
   "Qwen3.8-Flash-Next": [
-    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts"
+    "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
+    "src/lib/local-llms/articles/run-qwen-locally-guide-2026.ts"
   ],
   "Hugging Face models": [
     "src/lib/power-local-llm/articles/local-ai-geetmark-review.ts"
@@ -2090,20 +3171,17 @@
   "LoRA": [
     "src/lib/power-local-llm/articles/local-ai-geetmark-review.ts"
   ],
-  "Stable Diffusion": [
-    "src/lib/power-local-llm/articles/local-ai-geetmark-review.ts",
-    "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts"
+  "SmolLM2-135M-Instruct": [
+    "src/lib/power-local-llm/articles/uniquechat-review.ts"
   ],
-  "Hermes 4 70B": [
-    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts"
+  "SmolVLM-256M-Instruct": [
+    "src/lib/power-local-llm/articles/uniquechat-review.ts"
   ],
-  "Kimi K2.6": [
-    "src/lib/power-local-llm/articles/local-llm-screenwriting-and-novel-drafting.ts",
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
-    "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
-    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-coding.ts",
-    "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts"
+  "Qwen-Image 2.1 Turbo": [
+    "src/lib/power-local-llm/articles/kokon-review.ts"
+  ],
+  "VoxCPM2": [
+    "src/lib/power-local-llm/articles/mimvox-review.ts"
   ],
   "Tacotron2": [
     "src/lib/power-local-llm/articles/coqui-tts-review.ts",
@@ -2112,23 +3190,26 @@
   "VITS": [
     "src/lib/power-local-llm/articles/coqui-tts-review.ts"
   ],
-  "LFM2-1.2B": [
+  "VOSK": [
+    "src/lib/power-local-llm/articles/vocalinux-review.ts"
+  ],
+  "LFM3-1.7B": [
     "src/lib/power-local-llm/articles/liquid-apollo-review.ts"
   ],
-  "LFM2-2.6B": [
-    "src/lib/power-local-llm/articles/liquid-apollo-review.ts"
-  ],
-  "LFM2-350M": [
-    "src/lib/power-local-llm/articles/liquid-apollo-review.ts"
-  ],
-  "LFM2-700M": [
+  "LFM3-VL-2B": [
     "src/lib/power-local-llm/articles/liquid-apollo-review.ts"
   ],
   "Whisper medium": [
     "src/lib/power-local-llm/articles/whisper-cpp-review.ts"
   ],
-  "HunyuanVideo 1.5": [
-    "src/lib/power-local-llm/articles/local-ai-video-generation-vs-cloud.ts"
+  "Demucs": [
+    "src/lib/power-local-llm/articles/alh-pro-review.ts"
+  ],
+  "Real-CUGAN": [
+    "src/lib/power-local-llm/articles/alh-pro-review.ts"
+  ],
+  "waifu2x": [
+    "src/lib/power-local-llm/articles/alh-pro-review.ts"
   ],
   "Kling 3.0": [
     "src/lib/power-local-llm/articles/local-ai-video-generation-vs-cloud.ts"
@@ -2145,22 +3226,22 @@
   "Wan 2.2 (T2V-A14B, I2V-A14B, TI2V-5B)": [
     "src/lib/power-local-llm/articles/local-ai-video-generation-vs-cloud.ts"
   ],
-  "BAAI/bge-code-v1": [
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
+  "SmolLM2": [
+    "src/lib/power-local-llm/articles/blorple-review.ts"
+  ],
+  "PrismML Bonsai Image 4B": [
+    "src/lib/power-local-llm/articles/sdai-review.ts"
+  ],
+  "LTX-2.3": [
+    "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts"
+  ],
+  "Wan2.2": [
+    "src/lib/power-local-llm/articles/local-llm-images-video-compared.ts"
   ],
   "BAAI/bge-large-en-v1.5": [
     "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
   ],
-  "BAAI/bge-large-zh-v1.5": [
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
-  ],
-  "OpenAI text-embedding-3-large": [
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
-  ],
-  "Qwen3-Embedding-4B": [
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
-  ],
-  "Qwen3-Embedding-8B": [
+  "BAAI/bge-m3": [
     "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
   ],
   "gte-large": [
@@ -2178,8 +3259,11 @@
   "snowflake-arctic-embed-l-v2.0": [
     "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
   ],
-  "voyage-code-3": [
-    "src/lib/power-local-llm/articles/best-embedding-models-local-rag-2026.ts"
+  "OpenAdapt-Veto-4B-r6": [
+    "src/lib/power-local-llm/articles/openadapt-review.ts"
+  ],
+  "text-embedding-3-small": [
+    "src/lib/power-local-llm/articles/mcphub-review.ts"
   ],
   "Faster-Whisper": [
     "src/lib/power-local-llm/articles/open-llm-vtuber-review.ts"
@@ -2187,17 +3271,42 @@
   "sherpa-onnx": [
     "src/lib/power-local-llm/articles/open-llm-vtuber-review.ts"
   ],
+  "Moonshine": [
+    "src/lib/power-local-llm/articles/jestype-review.ts"
+  ],
   "XTTS-v2": [
     "src/lib/power-local-llm/articles/local-llm-voice-audio-compared.ts"
   ],
   "Bielik": [
+    "src/lib/power-local-llm/articles/private-mind-review.ts",
+    "src/lib/power-local-llm/articles/llm-router-review.ts"
+  ],
+  "LFM 2.5": [
+    "src/lib/power-local-llm/articles/private-mind-review.ts"
+  ],
+  "LFM 3": [
     "src/lib/power-local-llm/articles/private-mind-review.ts"
   ],
   "LLaMA 3.2": [
     "src/lib/power-local-llm/articles/private-mind-review.ts"
   ],
-  "Qwen 3": [
-    "src/lib/power-local-llm/articles/private-mind-review.ts"
+  "Cohere Transcribe 2": [
+    "src/lib/power-local-llm/articles/sayit-review.ts"
+  ],
+  "Fun-ASR": [
+    "src/lib/power-local-llm/articles/sayit-review.ts"
+  ],
+  "Parakeet V3": [
+    "src/lib/power-local-llm/articles/speechpulse-review.ts"
+  ],
+  "phi4-mini": [
+    "src/lib/power-local-llm/articles/zettabrain-rag-review.ts"
+  ],
+  "ACE-Step 1.5": [
+    "src/lib/power-local-llm/articles/mirli-review.ts"
+  ],
+  "Stable Audio 3.0": [
+    "src/lib/power-local-llm/articles/mirli-review.ts"
   ],
   "Stable Diffusion 2.1": [
     "src/lib/power-local-llm/articles/stable-diffusion-review.ts"
@@ -2222,9 +3331,25 @@
   "StarCoder 2 15B": [
     "src/lib/power-local-llm/articles/best-local-coding-models-2026.ts"
   ],
+  "qwen2.5:7b": [
+    "src/lib/power-local-llm/articles/dossier-review.ts",
+    "src/lib/power-local-llm/articles/napari-chat-assistant-review.ts"
+  ],
+  "LTX 2.3": [
+    "src/lib/power-local-llm/articles/ltx-desktop-review.ts"
+  ],
+  "LTX 2.5": [
+    "src/lib/power-local-llm/articles/ltx-desktop-review.ts"
+  ],
   "Google Gemini": [
     "src/lib/power-local-llm/articles/local-ai-mail-review.ts",
     "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts"
+  ],
+  "Antigravity": [
+    "src/lib/power-local-llm/articles/dreamshift-review.ts"
+  ],
+  "MLX": [
+    "src/lib/power-local-llm/articles/pmetal-review.ts"
   ],
   "Magenta RT": [
     "src/lib/power-local-llm/articles/murmur-review.ts"
@@ -2232,8 +3357,32 @@
   "Orpheus": [
     "src/lib/power-local-llm/articles/murmur-review.ts"
   ],
-  "OpenAI": [
-    "src/lib/power-local-llm/articles/meetini-review.ts"
+  "Stable Audio 3 Medium": [
+    "src/lib/power-local-llm/articles/murmur-review.ts"
+  ],
+  "Optional: a model you choose through Ollama, LM Studio, vLLM or a cloud provider": [
+    "src/lib/power-local-llm/articles/papra-review.ts"
+  ],
+  "Docling": [
+    "src/lib/power-local-llm/articles/docling-studio-review.ts"
+  ],
+  "granite-embedding-reranker-english-r2": [
+    "src/lib/power-local-llm/articles/docling-studio-review.ts"
+  ],
+  "granite4.1:3b": [
+    "src/lib/power-local-llm/articles/docling-studio-review.ts"
+  ],
+  "Needs a language model and an embedding model; documented providers include OpenAI, Amazon Bedrock, Ollama and OpenAI-compatible endpoints": [
+    "src/lib/power-local-llm/articles/memmachine-review.ts"
+  ],
+  "nemotron-cascade-2:30b": [
+    "src/lib/power-local-llm/articles/napari-chat-assistant-review.ts"
+  ],
+  "YOLOX-tiny": [
+    "src/lib/power-local-llm/articles/opennvr-review.ts"
+  ],
+  "granite4:micro": [
+    "src/lib/power-local-llm/articles/opennvr-review.ts"
   ],
   "DeepSeek R1 Distill Qwen 32B abliterated": [
     "src/lib/power-local-llm/articles/uncensored-llm-models.ts"
@@ -2280,19 +3429,37 @@
   "wav2vec 2.0": [
     "src/lib/power-local-llm/articles/speechbrain-review.ts"
   ],
+  "FaceNet": [
+    "src/lib/power-local-llm/articles/pictopy-review.ts"
+  ],
+  "SigLIP2": [
+    "src/lib/power-local-llm/articles/pictopy-review.ts"
+  ],
+  "YOLOv11": [
+    "src/lib/power-local-llm/articles/pictopy-review.ts"
+  ],
   "Apple AFM 3 Cloud Pro": [
+    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts"
+  ],
+  "Apple AFM 3 Core": [
     "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts"
   ],
   "Apple AFM 3 Core Advanced": [
     "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts"
   ],
-  "Apple AFM Core": [
-    "src/lib/local-llms/articles/apple-on-device-ai-vs-local-llms.ts"
+  "BitNet b1.58 2B4T": [
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts"
+  ],
+  "DeepSeek-R1-Distill 1.5B": [
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts"
+  ],
+  "Phi-3 Mini 3.8B": [
+    "src/lib/local-llms/articles/fastest-local-llms-low-end-pcs.ts"
   ],
   "GLM": [
     "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
   ],
-  "Kimi K2": [
+  "Muse": [
     "src/lib/local-llms/articles/open-weight-vs-open-source-ai-models.ts"
   ],
   "OLMo": [
@@ -2302,7 +3469,8 @@
     "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts"
   ],
   "Gemma 4 26B A4B": [
-    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts"
+    "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts",
+    "src/lib/local-llms/articles/best-cpu-only-llm.ts"
   ],
   "Midnight-Rose-70B": [
     "src/lib/local-llms/articles/best-local-llms-for-creative-writing.ts"
@@ -2336,24 +3504,32 @@
   "Qwen3-VL 4B": [
     "src/lib/local-llms/articles/run-qwen-vl-locally-2026.ts"
   ],
+  "Mistral Large 2": [
+    "src/lib/local-llms/articles/70b-models-consumer-hardware.ts"
+  ],
   "Qwen2.5 72B": [
     "src/lib/local-llms/articles/70b-models-consumer-hardware.ts"
+  ],
+  "MLX Whisper": [
+    "src/lib/local-llms/articles/apple-silicon-whisper-metal-benchmark.ts"
   ],
   "DeepSeek-V4.1-Flash-1017": [
     "src/lib/local-llms/articles/qwen-local-deployment-guide-2026.ts",
     "src/lib/local-llms/articles/how-much-vram-local-llm.ts"
   ],
-  "DeepSeek 67B": [
-    "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts"
-  ],
-  "Mixtral 8x22B": [
-    "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts"
-  ],
-  "Granite 4.2": [
-    "src/lib/local-llms/articles/best-local-llms-2026.ts"
-  ],
   "DeepSeek-R1 distills": [
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
+  ],
+  "Flint": [
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
+  ],
+  "Inkling 2 Mini": [
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
+  ],
+  "Kimi K2.6": [
+    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
+    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
+    "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
   "Laguna XS 2.1": [
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
@@ -2368,33 +3544,21 @@
   "gpt-oss:120b": [
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts"
   ],
-  "gpt-oss:20b": [
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
-    "src/lib/local-llms/articles/how-much-vram-local-llm.ts",
-    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
-    "src/lib/local-llms/articles/best-budget-gpus-local-llm.ts",
-    "src/lib/local-llms/articles/best-local-llms-for-coding.ts",
-    "src/lib/local-llms/articles/local-llms-for-coding-workflows.ts"
-  ],
   "qwen3-coder:30b": [
     "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
     "src/lib/local-llms/articles/best-local-llms-for-coding.ts"
   ],
-  "qwen3:30b": [
-    "src/lib/local-llms/articles/top-open-source-models-ollama.ts",
-    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
-  ],
-  "Mistral Small 3.2 24B": [
+  "Mistral Small 4 119B A6B": [
     "src/lib/local-llms/articles/best-local-llms-business-writing.ts"
   ],
-  "Phi-3 3.8B": [
-    "src/lib/local-llms/articles/text-generation-webui-vs-vllm-vs-llamacpp.ts"
+  "Qwen3 30B-A3B": [
+    "src/lib/local-llms/articles/best-cpu-only-llm.ts"
   ],
   "DeepSeek Coder V2 16B": [
     "src/lib/local-llms/articles/apple-silicon-vs-nvidia-gpu-local-llm.ts"
   ],
-  "ChatGLM4 9B": [
+  "GLM-4 9B": [
     "src/lib/local-llms/articles/xinference-llama-qwen-chatglm-mistral.ts"
   ],
   "Llama 3.1 8B Instruct": [
@@ -2406,20 +3570,26 @@
   "Mistral 7B Instruct v0.3": [
     "src/lib/local-llms/articles/xinference-llama-qwen-chatglm-mistral.ts"
   ],
-  "Mixtral 8x22B Instruct": [
+  "Mixtral 8x7B Instruct": [
     "src/lib/local-llms/articles/xinference-llama-qwen-chatglm-mistral.ts"
   ],
   "Qwen2.5 72B Instruct": [
     "src/lib/local-llms/articles/xinference-llama-qwen-chatglm-mistral.ts"
   ],
+  "Mistral Small": [
+    "src/lib/local-llms/articles/how-much-vram-local-llm.ts"
+  ],
   "Qwen 3.6 35B-A3B": [
     "src/lib/local-llms/articles/how-much-vram-local-llm.ts"
   ],
-  "OpenAI o1-mini": [
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
-  ],
   "Mixtral 8x7B": [
     "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts"
+  ],
+  "Mistral Small 3.1 24B": [
+    "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts"
+  ],
+  "OpenAI o1-mini": [
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "LLaVA 7B": [
     "src/lib/local-llms/articles/apple-silicon-local-llm-guide-2026.ts"
@@ -2433,6 +3603,9 @@
   "Qwen3.6-27B": [
     "src/lib/local-llms/articles/run-qwen-locally-guide-2026.ts"
   ],
+  "Devstral Small 2 (24B)": [
+    "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
+  ],
   "Kimi K2.6/K2.7 Code": [
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
   ],
@@ -2441,5 +3614,11 @@
   ],
   "Mistral Small 3.1 24B / Small 4": [
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
+  ],
+  "gpt-oss 120b": [
+    "src/lib/local-llms/articles/local-llm-workstation-build.ts"
+  ],
+  "gpt-oss 20b": [
+    "src/lib/local-llms/articles/local-llm-workstation-build.ts"
   ]
 }
