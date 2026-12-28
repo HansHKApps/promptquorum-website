@@ -65,7 +65,7 @@ jobs:
           node scripts/inline-button-report.mjs --umami --launch "$LAUNCH" --out inline-button-report.md --json inline-button-report.json
           cat inline-button-report.md >> "$GITHUB_STEP_SUMMARY"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: steps.window.outputs.skip != 'true'
         with:
           name: inline-button-report
