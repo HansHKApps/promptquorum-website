@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'when-should-you-use-constrained-prompting',
           title: 'Quando você deve usar constrained prompting?',
           content: [
-            '**Você deve usar constrained prompting sempre que a correção e a consistência sejam mais importantes do que a máxima criatividade.**. Veja também: [Zero-Shot vs. Few-Shot Prompting](/pt/prompt-engineering/zero-shot-vs-few-shot).',
+            '**Você deve usar constrained prompting sempre que a correção e a consistência sejam mais importantes do que a máxima criatividade.** Veja também: [Zero-Shot vs. Few-Shot Prompting](/pt/prompt-engineering/zero-shot-vs-few-shot).',
             'Os casos de uso típicos incluem:',
           ],
           items: [
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-does-promptquorum-support-constrained-prompting',
           title: 'Como o PromptQuorum suporta o constrained prompting?',
           content: [
-            '**O PromptQuorum é uma ferramenta de despacho de IA multi-modelo projetada para trabalhar bem com constrained prompting, permitindo que você defina, salve e reutilize frameworks de prompts estruturados.**. Veja também: [O Framework SPECS](/pt/prompt-engineering/specs-framework).',
+            '**O PromptQuorum é uma ferramenta de despacho de IA multi-modelo projetada para trabalhar bem com constrained prompting, permitindo que você defina, salve e reutilize frameworks de prompts estruturados.** Veja também: [O Framework SPECS](/pt/prompt-engineering/specs-framework).',
             'No PromptQuorum você pode:',
           ],
           items: [

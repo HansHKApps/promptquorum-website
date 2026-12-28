@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Qué es una biblioteca de prompts (y qué no es)?',
           content: [
             '**Una biblioteca de prompts es un repositorio estructurado de prompts, cada uno con un propósito definido, entradas y salida esperada; no es solo una larga lista de prompts interesantes copiados de internet.**',
-            'Cada entrada debe leerse más como una pequeña herramienta que como un fragmento de texto. Piénsalo como una tarjeta de receta: una persona prueba la plantilla del prompt con 3–5 entradas reales, documenta lo que funciona y la publica para el equipo. Un registro de prompt útil típicamente incluye:. Consulta también: [Cómo optimizar prompts](/es/prompt-engineering/fundamentals-of-prompt-optimization).',
+            'Cada entrada debe leerse más como una pequeña herramienta que como un fragmento de texto. Piénsalo como una tarjeta de receta: una persona prueba la plantilla del prompt con 3–5 entradas reales, documenta lo que funciona y la publica para el equipo. Consulta también: [Cómo optimizar prompts](/es/prompt-engineering/fundamentals-of-prompt-optimization). Un registro de prompt útil típicamente incluye:',
           ],
           items: [
             'Un título claro ("Resumir entrevistas con partes interesadas en riesgos y acciones").',
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Por qué debería tu equipo construir una biblioteca de prompts?',
           content: [
             '**Una biblioteca de prompts ahorra tiempo, reduce la variabilidad entre personas y te da un lugar seguro para refinar prompts en lugar de perderlos en registros de chat privados.**',
-            'Cuando un colega descubre el enfoque correcto de chain-of-thought para una tarea, ese conocimiento desaparece sin una biblioteca. Con una, se acumula. Beneficios típicos:. Consulta también: [Chain-of-Thought Prompting](/es/prompt-engineering/chain-of-thought-prompting).',
+            'Cuando un colega descubre el enfoque correcto de chain-of-thought para una tarea, ese conocimiento desaparece sin una biblioteca. Con una, se acumula. Consulta también: [Chain-of-Thought Prompting](/es/prompt-engineering/chain-of-thought-prompting). Beneficios típicos:',
           ],
           items: [
             'Velocidad: Las personas empiezan desde una plantilla probada, no desde una caja en blanco.',
@@ -1323,7 +1323,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ما هي مكتبة التعليمات (وما ليست كذلك)؟',
           content: [
             '**مكتبة التعليمات هي مستودع منظم للتعليمات، كل منها بغرض محدد ومدخلات ومخرجات متوقعة؛ ليست مجرد قائمة طويلة من التعليمات المثيرة المنسوخة من الإنترنت.**',
-            'يجب أن تُقرأ كل إدخال أشبه بأداة صغيرة من قطعة نصية. فكِّر فيه كبطاقة وصفة: يختبر شخص قالب التعليمة مع 3 إلى 5 مدخلات حقيقية، يوثِّق ما يجدي ويُنشره للفريق. سجل التعليمة المفيد يتضمن عادةً:. انظر أيضًا: [كيفية تحسين الموجّهات](/ar/prompt-engineering/fundamentals-of-prompt-optimization).',
+            'يجب أن تُقرأ كل إدخال أشبه بأداة صغيرة من قطعة نصية. فكِّر فيه كبطاقة وصفة: يختبر شخص قالب التعليمة مع 3 إلى 5 مدخلات حقيقية، يوثِّق ما يجدي ويُنشره للفريق. انظر أيضًا: [كيفية تحسين الموجّهات](/ar/prompt-engineering/fundamentals-of-prompt-optimization). سجل التعليمة المفيد يتضمن عادةً:',
           ],
           items: [
             'عنوان واضح ("تلخيص مقابلات أصحاب المصلحة في المخاطر والإجراءات").',
@@ -1349,7 +1349,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'لماذا يجب على فريقك بناء مكتبة تعليمات؟',
           content: [
             '**مكتبة التعليمات توفِّر الوقت وتُقلِّل التباين بين الأشخاص وتمنحك مكانًا آمنًا لتحسين التعليمات بدلًا من فقدانها في سجلات المحادثة الخاصة.**',
-            'حين يكتشف زميل النهج الصحيح لسلسلة التفكير لمهمة ما، هذه المعرفة تختفي بدون مكتبة. معها، تتراكم. الفوائد النموذجية:. انظر أيضًا: [توجيه سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting).',
+            'حين يكتشف زميل النهج الصحيح لسلسلة التفكير لمهمة ما، هذه المعرفة تختفي بدون مكتبة. معها، تتراكم. انظر أيضًا: [توجيه سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting). الفوائد النموذجية:',
           ],
           items: [
             'السرعة: يبدأ الناس من قالب مختبر، لا من صندوق فارغ.',
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'O que é uma biblioteca de prompts (e o que não é)?',
           content: [
             '**Uma biblioteca de prompts é um repositório estruturado de prompts, cada um com um propósito definido, entradas e saída esperada; não é apenas uma longa lista de prompts interessantes copiados da internet.**',
-            'Cada entrada deve ser lida mais como uma pequena ferramenta do que como um trecho de texto. Pense nisso como um cartão de receita: uma pessoa testa o modelo de prompt com 3–5 entradas reais, documenta o que funciona e publica para a equipe. Um registro de prompt útil normalmente inclui:. Veja também: [Como otimizar prompts](/pt/prompt-engineering/fundamentals-of-prompt-optimization).',
+            'Cada entrada deve ser lida mais como uma pequena ferramenta do que como um trecho de texto. Pense nisso como um cartão de receita: uma pessoa testa o modelo de prompt com 3–5 entradas reais, documenta o que funciona e publica para a equipe. Veja também: [Como otimizar prompts](/pt/prompt-engineering/fundamentals-of-prompt-optimization). Um registro de prompt útil normalmente inclui:',
           ],
           items: [
             'Um título claro ("Resumir entrevistas com partes interessadas em riscos e ações").',
@@ -1681,7 +1681,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Por que sua equipe deveria construir uma biblioteca de prompts?',
           content: [
             '**Uma biblioteca de prompts economiza tempo, reduz a variabilidade entre pessoas e oferece um lugar seguro para refinar prompts em vez de perdê-los em registros de chat privados.**',
-            'Quando um colega descobre a abordagem correta de chain-of-thought para uma tarefa, esse conhecimento desaparece sem uma biblioteca. Com uma, ele se acumula. Benefícios típicos:. Veja também: [Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting).',
+            'Quando um colega descobre a abordagem correta de chain-of-thought para uma tarefa, esse conhecimento desaparece sem uma biblioteca. Com uma, ele se acumula. Veja também: [Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting). Benefícios típicos:',
           ],
           items: [
             'Velocidade: as pessoas começam a partir de um modelo testado, não de uma caixa em branco.',
@@ -3330,7 +3330,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '팀이 프롬프트 라이브러리를 구축해야 하는 이유는 무엇입니까?',
           content: [
             '**프롬프트 라이브러리는 시간을 절약하고, 사람 간의 변동성을 줄이며, 개인 채팅 기록에서 프롬프트를 잃는 대신 다듬을 수 있는 안전한 장소를 제공합니다.**',
-            '동료가 작업에 대한 올바른 chain-of-thought 접근 방식을 발견하면, 라이브러리 없이는 그 지식이 사라집니다. 라이브러리가 있으면 축적됩니다. 일반적인 이점:. 함께 보기: [Chain-of-Thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting).',
+            '동료가 작업에 대한 올바른 chain-of-thought 접근 방식을 발견하면, 라이브러리 없이는 그 지식이 사라집니다. 라이브러리가 있으면 축적됩니다. 함께 보기: [Chain-of-Thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting). 일반적인 이점:',
           ],
           items: [
             '속도: 사람들이 빈 박스가 아닌 검증된 템플릿에서 시작합니다.',

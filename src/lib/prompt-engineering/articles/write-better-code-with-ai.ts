@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-inject-coding-rules-as-persistent-instructions',
           title: 'Cómo inyectar reglas de programación como instrucciones persistentes',
           content: [
-            '**Las reglas — conjuntos cortos de instrucciones explícitas en prompts de sistema o configuración del proyecto — hacen que las herramientas de programación con IA sean consistentes entre sesiones.** Las herramientas modernas (Cursor, GitHub Copilot, Claude Code) admiten reglas a nivel de proyecto que persisten en todas las interacciones. Ejemplos de reglas eficaces:. Consulta también: [Persona Prompting](/es/prompt-engineering/persona-prompting).',
+            '**Las reglas — conjuntos cortos de instrucciones explícitas en prompts de sistema o configuración del proyecto — hacen que las herramientas de programación con IA sean consistentes entre sesiones.** Las herramientas modernas (Cursor, GitHub Copilot, Claude Code) admiten reglas a nivel de proyecto que persisten en todas las interacciones. Consulta también: [Persona Prompting](/es/prompt-engineering/persona-prompting). Ejemplos de reglas eficaces:',
           ],
           items: [
             'Usa siempre TypeScript en modo estricto. Sin tipo `any`.',
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-inject-coding-rules-as-persistent-instructions',
           title: 'كيف تُدخل قواعد البرمجة كتعليمات دائمة',
           content: [
-            '**القواعد — مجموعات قصيرة من التعليمات الصريحة في طلبات النظام أو إعداد المشروع — تجعل أدوات البرمجة بالذكاء الاصطناعي متسقة عبر الجلسات.** الأدوات الحديثة (Cursor وGitHub Copilot وClaude Code) تدعم القواعد على مستوى المشروع التي تستمر عبر جميع التفاعلات. أمثلة على قواعد فعّالة:. انظر أيضًا: [توجيه الشخصية](/ar/prompt-engineering/persona-prompting).',
+            '**القواعد — مجموعات قصيرة من التعليمات الصريحة في طلبات النظام أو إعداد المشروع — تجعل أدوات البرمجة بالذكاء الاصطناعي متسقة عبر الجلسات.** الأدوات الحديثة (Cursor وGitHub Copilot وClaude Code) تدعم القواعد على مستوى المشروع التي تستمر عبر جميع التفاعلات. انظر أيضًا: [توجيه الشخصية](/ar/prompt-engineering/persona-prompting). أمثلة على قواعد فعّالة:',
           ],
           items: [
             'استخدم دائمًا TypeScript في الوضع الصارم. لا نوع `any`.',

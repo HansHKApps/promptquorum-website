@@ -2693,7 +2693,7 @@ schema: {
           id: 'hybrid',
           title: 'Abordagem híbrida: combinando técnicas',
           content: [
-            '**Os melhores resultados vêm da combinação das três técnicas.**. Veja também: [Quanta VRAM para um LLM local? Tabelas de 7B a 70B](/pt/local-llms/how-much-vram-local-llm).',
+            '**Os melhores resultados vêm da combinação das três técnicas.** Veja também: [Quanta VRAM para um LLM local? Tabelas de 7B a 70B](/pt/local-llms/how-much-vram-local-llm).',
             '**Cenário 1: 70B em uma única RTX 4090 (24 GB)**',
             '- Quantize para Q4 (cerca de 43 GB)',
             '- Faça offload de uns 19 GB ou mais para a RAM do sistema',
