@@ -12,6 +12,7 @@ import ar from './meta.ar.json'
 import ko from './meta.ko.json'
 import intext from './intext.json'
 import auto from './auto.json'
+import variants from './variants.json'
 
 export interface TopLink {
   href: string
@@ -41,6 +42,9 @@ const POINTERS: Record<string, string[]> = {
   ko: ['관련 가이드: [{t}]', '함께 보기: [{t}]', '다음으로 읽을 글: [{t}]', '비슷한 주제: [{t}]'],
 }
 
+// Extra wordings for the most linked targets, so one anchor text does not repeat on hundreds of pages.
+const VARIANTS: Record<string, Record<string, string>[]> = variants
+
 function hashOf(key: string): number {
   let hash = 0
   for (const ch of key) hash = (hash * 31 + ch.charCodeAt(0)) | 0
@@ -67,8 +71,13 @@ export function getTopLinks(cluster: string, slug: string, lang: string): TopLin
   const sentence: TopLink[] = own?.[lang] ? [{ href: `${prefix}${own.to}`, title: own[lang], sentence: true }] : []
   const to = own ? undefined : AUTO[`/${cluster}/${slug}`]
   if (to && meta[to] && POINTERS[lang]) {
-    const pointer = POINTERS[lang][hashOf(`${cluster}/${slug}`) % POINTERS[lang].length]
-    sentence.push({ href: `${prefix}${to}`, title: pointer.replace('{t}', () => shortTitle(meta[to][0])), sentence: true })
+    const hash = hashOf(`${cluster}/${slug}`)
+    const extra = VARIANTS[to] ?? []
+    // Choice 0 uses the target's own title; the others use the extra wordings.
+    const choice = hash % (extra.length + 1)
+    const pointer = POINTERS[lang][hash % POINTERS[lang].length]
+    const title = choice > 0 ? extra[choice - 1][lang] : pointer.replace('{t}', () => shortTitle(meta[to][0]))
+    sentence.push({ href: `${prefix}${to}`, title, sentence: true })
   }
   const cards: TopLink[] = (PLAN[`/${cluster}/${slug}`] ?? []).flatMap((path) => {
     const entry = meta[path]
