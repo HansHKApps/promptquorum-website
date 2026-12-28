@@ -184,8 +184,12 @@ function extractFromArticleFile(filePath) {
   if (!content) return null
   const slug = path.basename(filePath, '.ts')
 
-  const enIdx = content.search(/\ben:\s*\{/)
-  if (enIdx === -1) return null
+  // Search from `export const article` on: some pages declare locale-keyed helper constants
+  // (`en: { ... }`) above the article, and the first `en: {` in the file would be that constant.
+  const articleStart = Math.max(0, content.search(/export const article\b/))
+  const enRel = content.slice(articleStart).search(/\ben:\s*\{/)
+  if (enRel === -1) return null
+  const enIdx = articleStart + enRel
   const enBlock = extractBracedBlock(content, enIdx)
   if (!enBlock) return null
 

@@ -2,9 +2,7 @@
 
 import { createContext, useContext, type ReactNode } from 'react'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
 import type { TopLink } from '@/lib/top-links'
-import intext from '@/lib/top-links/intext.json'
 
 const TopLinksContext = createContext<TopLink[]>([])
 
@@ -27,20 +25,15 @@ export function TopLinksProvider({ items, children }: { items: TopLink[]; childr
 // The first cards sit near the top; long articles show the rest at the end.
 const TOP_CARDS = 6
 
-// Hand-written sentence with a text link near the top of the busiest pages, keyed by English path.
-const INTEXT = intext as Record<string, Record<string, string>>
-
-function InTextLink({ lang }: { lang: string }) {
-  // The pathname carries the language prefix for every locale except English.
-  const path = (usePathname() ?? '').replace(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/)/, '')
-  const entry = INTEXT[path]
-  const match = entry?.[lang]?.match(/^(.*)\[(.+)\](.*)$/)
+// Sentence with a text link near the top of busy pages; comes from the server with the cards.
+function InTextLink() {
+  const entry = useContext(TopLinksContext).find((item) => item.sentence)
+  const match = entry?.title.match(/^(.*)\[(.+)\](.*)$/)
   if (!entry || !match) return null
-  const prefix = lang === 'en' ? '' : `/${lang}`
   return (
     <p className="my-4 text-base leading-relaxed text-text-primary">
       {match[1]}
-      <Link href={`${prefix}${entry.to}`} prefetch={false} className="underline" data-umami-event="top-link" data-umami-event-kind="in-text">
+      <Link href={entry.href} prefetch={false} className="underline" data-umami-event="top-link" data-umami-event-kind="in-text">
         {match[2]}
       </Link>
       {match[3]}
@@ -48,17 +41,22 @@ function InTextLink({ lang }: { lang: string }) {
   )
 }
 
+// Cards only; the sentence is rendered separately.
+function useCards(): TopLink[] {
+  return useContext(TopLinksContext).filter((item) => !item.sentence)
+}
+
 export function TopLinks({ lang }: { lang: string }) {
   return (
     <>
-      <InTextLink lang={lang} />
-      <Cards lang={lang} items={useContext(TopLinksContext).slice(0, TOP_CARDS)} />
+      <InTextLink />
+      <Cards lang={lang} items={useCards().slice(0, TOP_CARDS)} />
     </>
   )
 }
 
 export function MoreLinks({ lang }: { lang: string }) {
-  return <Cards lang={lang} items={useContext(TopLinksContext).slice(TOP_CARDS)} />
+  return <Cards lang={lang} items={useCards().slice(TOP_CARDS)} />
 }
 
 function Cards({ lang, items }: { lang: string; items: TopLink[] }) {
