@@ -1667,6 +1667,7 @@ https://www.promptquorum.com/power-local-llm/vultr-digitalocean-upcloud-gpu-clou
 https://www.promptquorum.com/power-local-llm/wafflenote-review
 https://www.promptquorum.com/power-local-llm/waifu2x-extension-gui-review
 https://www.promptquorum.com/power-local-llm/wake-review
+https://www.promptquorum.com/power-local-llm/waveprompt-review
 https://www.promptquorum.com/power-local-llm/weaviate-review
 https://www.promptquorum.com/power-local-llm/web-search-mcp-review
 https://www.promptquorum.com/power-local-llm/webbrain-review
