@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny is a free, open-source Android agent with on-device memory, built by one developer.** **The [Google Play app of the same name](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=en) works differently: it is a subscription, and your messages go through the maker\'s server to a hosted model.**',
+    leadAnswerBlock: '**Jenny is a free, open-source Android agent with on-device memory, built by one developer.** **The free GitHub APK can be pointed at your own Ollama or LM Studio server; the Google Play app of the same name is a separate subscription product.**',
     quickAnswerTop: {
       en: {
         question: 'Which Jenny should I install if I want to stay local?',
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny ist ein kostenloser Open-Source-Agent für Android mit Gedächtnis auf dem Gerät, gebaut von einem einzelnen Entwickler.** **Die [gleichnamige Google-Play-App](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=de) funktioniert anders: Sie ist ein Abo, und Ihre Nachrichten laufen über den Server des Entwicklers zu einem gehosteten Modell.**',
+    leadAnswerBlock: '**Jenny ist ein kostenloser Open-Source-Agent für Android mit Gedächtnis auf dem Gerät, gebaut von einem einzelnen Entwickler.** **Die kostenlose GitHub-APK lässt sich auf Ihren eigenen Ollama- oder LM-Studio-Server richten; die gleichnamige Google-Play-App ist ein eigenes Abo-Produkt.**',
     quickAnswerTop: {
       de: {
         question: 'Welche Jenny sollte ich installieren, wenn alles lokal bleiben soll?',
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny es un agente para Android gratuito y de código abierto, con memoria en el dispositivo, creado por un solo desarrollador.** **La [app del mismo nombre en Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=es) funciona de otra forma: es una suscripción y tus mensajes pasan por el servidor del desarrollador hasta un modelo alojado.**',
+    leadAnswerBlock: '**Jenny es un agente para Android gratuito y de código abierto, con memoria en el dispositivo, creado por un solo desarrollador.** **El APK gratuito de GitHub puede apuntar a tu propio servidor Ollama o LM Studio; la app de Google Play del mismo nombre es un producto de suscripción aparte.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué Jenny instalo si quiero que todo sea local?',
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny est un agent Android gratuit et open source, à mémoire locale, développé par une seule personne.** **L’[application du même nom sur Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=fr) fonctionne autrement : c’est un abonnement, et vos messages passent par le serveur du développeur jusqu’à un modèle hébergé.**',
+    leadAnswerBlock: '**Jenny est un agent Android gratuit et open source, à mémoire locale, développé par une seule personne.** **L’APK gratuit de GitHub peut être dirigé vers votre propre serveur Ollama ou LM Studio ; l’appli Google Play du même nom est un produit par abonnement distinct.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle Jenny installer pour rester en local ?',
@@ -1286,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jennyは端末内に記憶を持つ、無料でオープンソースのAndroidエージェントで、1人の開発者が作っています。** **[同名のGoogle Playアプリ](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ja)は仕組みが異なり、定期購入制で、メッセージは開発者のサーバーを通ってクラウドのモデルに送られます。**',
+    leadAnswerBlock: '**Jennyは端末内に記憶を持つ、無料でオープンソースのAndroidエージェントで、1人の開発者が作っています。** **GitHubの無料APKは自分のOllamaやLM Studioサーバーに接続できます。同名のGoogle Playアプリは別のサブスクリプション製品です。**',
     quickAnswerTop: {
       ja: {
         question: 'ローカルで使いたい場合、どちらを入れるべきですか？',
@@ -1598,7 +1598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**O Jenny é um agente para Android grátis e de código aberto, com memória no aparelho, criado por um único desenvolvedor.** **O [app de mesmo nome no Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=pt-BR) funciona de outro jeito: é uma assinatura, e suas mensagens passam pelo servidor do desenvolvedor até um modelo hospedado.**',
+    leadAnswerBlock: '**O Jenny é um agente para Android grátis e de código aberto, com memória no aparelho, criado por um único desenvolvedor.** **O APK gratuito do GitHub pode apontar para o seu próprio servidor Ollama ou LM Studio; o app do Google Play com o mesmo nome é um produto por assinatura separado.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual Jenny instalar para manter tudo local?',
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny وكيل مجاني مفتوح المصدر لنظام Android بذاكرة على الجهاز، يطوّره شخص واحد.** **أما [التطبيق الذي يحمل الاسم نفسه على Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ar) فيعمل بطريقة مختلفة: إنه اشتراك، وتمر رسائلك عبر خادم المطوّر إلى نموذج مستضاف.**',
+    leadAnswerBlock: '**Jenny وكيل مجاني مفتوح المصدر لنظام Android بذاكرة على الجهاز، يطوّره شخص واحد.** **يمكن توجيه ملف APK المجاني على GitHub إلى خادم Ollama أو LM Studio الخاص بك، أما تطبيق Google Play بالاسم نفسه فهو منتج اشتراك منفصل.**',
     quickAnswerTop: {
       ar: {
         question: 'أي نسخة أثبّت إذا أردت البقاء محليًا؟',
@@ -2222,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny 是一款免费开源、记忆保存在设备上的 Android 智能体，由一名开发者制作。** **[Google Play 上的同名应用](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=zh-CN)机制不同：它是订阅服务，你的消息经开发者服务器发送到云端托管模型。**',
+    leadAnswerBlock: '**Jenny 是一款免费开源、记忆保存在设备上的 Android 智能体，由一名开发者制作。** **GitHub 上的免费 APK 可指向你自己的 Ollama 或 LM Studio 服务器；同名的 Google Play 应用是单独的订阅产品。**',
     quickAnswerTop: {
       zh: {
         question: '想保持本地，应该装哪个？',
@@ -2534,7 +2534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny는 기기에 기억을 저장하는 무료 오픈소스 Android 에이전트이며, 개발자 한 명이 만듭니다.** **[같은 이름의 Google Play 앱](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ko)은 방식이 다릅니다. 구독제이며 메시지가 개발자 서버를 거쳐 호스팅 모델로 전달됩니다.**',
+    leadAnswerBlock: '**Jenny는 기기에 기억을 저장하는 무료 오픈소스 Android 에이전트이며, 개발자 한 명이 만듭니다.** **GitHub의 무료 APK는 내 Ollama나 LM Studio 서버로 연결할 수 있으며, 같은 이름의 Google Play 앱은 별도의 구독 제품입니다.**',
     quickAnswerTop: {
       ko: {
         question: '로컬로 쓰려면 어느 쪽을 설치해야 합니까?',

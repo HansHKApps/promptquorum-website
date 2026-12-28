@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer.** **It is early-stage software maintained by one person, and it includes no chat model: you connect a local server such as Ollama or a cloud API.**',
+    leadAnswerBlock: '**KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer.** **It is a young project from a single maintainer, and you connect your own chat model: a local server such as Ollama or a cloud API.**',
     quickAnswerTop: {
       en: {
         question: 'Does KnowNote work offline?',
@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote ist eine kostenlose Desktop-App, die aus Ihren Dokumenten antwortet und zu jeder Antwort die Textstelle zeigt.** **Die Software ist in einem frühen Stadium, wird von einer Person gepflegt und enthält kein Chat-Modell: Sie verbinden einen lokalen Server wie Ollama oder eine Cloud-API.**',
+    leadAnswerBlock: '**KnowNote ist eine kostenlose Desktop-App, die aus Ihren Dokumenten antwortet und zu jeder Antwort die Textstelle zeigt.** **Es ist ein junges Projekt eines einzelnen Maintainers, und Sie verbinden Ihr eigenes Chatmodell: einen lokalen Server wie Ollama oder eine Cloud-API.**',
     quickAnswerTop: {
       de: {
         question: 'Funktioniert KnowNote offline?',
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote es una app de escritorio gratuita que responde a partir de tus documentos y muestra el pasaje de cada respuesta.** **Es un software en fase temprana, mantenido por una persona, y no incluye modelo de chat: conectas un servidor local como Ollama o una API en la nube.**',
+    leadAnswerBlock: '**KnowNote es una app de escritorio gratuita que responde a partir de tus documentos y muestra el pasaje de cada respuesta.** **Es un proyecto joven de un único mantenedor, y conectas tu propio modelo de chat: un servidor local como Ollama o una API en la nube.**',
     quickAnswerTop: {
       es: {
         question: '¿Funciona KnowNote sin conexión?',
@@ -999,7 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote est une application de bureau gratuite qui répond à partir de vos documents et montre le passage derrière chaque réponse.** **C’est un logiciel jeune, maintenu par une seule personne, sans modèle de chat : vous branchez un serveur local comme Ollama ou une API cloud.**',
+    leadAnswerBlock: '**KnowNote est une application de bureau gratuite qui répond à partir de vos documents et montre le passage derrière chaque réponse.** **C’est un jeune projet porté par un seul mainteneur, et vous connectez votre propre modèle de chat : un serveur local comme Ollama ou une API cloud.**',
     quickAnswerTop: {
       fr: {
         question: 'KnowNote fonctionne-t-il hors ligne ?',
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNoteは手元の文書から回答し、根拠の箇所を示す無料デスクトップアプリです。** **開発者1人が保守する初期段階のソフトで、チャットモデルは含まれず、OllamaなどのローカルサーバーかクラウドAPIを接続します。**',
+    leadAnswerBlock: '**KnowNoteは手元の文書から回答し、根拠の箇所を示す無料デスクトップアプリです。** **1人のメンテナーによる発展途上のプロジェクトで、チャットモデルはOllamaなどのローカルサーバーやクラウドAPIを自分で接続します。**',
     quickAnswerTop: {
       ja: {
         question: 'KnowNoteはオフラインで使えますか。',
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**O KnowNote é um app de desktop gratuito que responde a partir dos seus documentos e mostra o trecho de cada resposta.** **É um software em fase inicial, mantido por uma pessoa, e não traz modelo de chat: você conecta um servidor local como o Ollama ou uma API na nuvem.**',
+    leadAnswerBlock: '**O KnowNote é um app de desktop gratuito que responde a partir dos seus documentos e mostra o trecho de cada resposta.** **É um projeto jovem de um único mantenedor, e você conecta o seu próprio modelo de chat: um servidor local como o Ollama ou uma API em nuvem.**',
     quickAnswerTop: {
       pt: {
         question: 'O KnowNote funciona offline?',
@@ -1893,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote تطبيق سطح مكتب مجاني يجيب من مستنداتك ويعرض المقطع وراء كل إجابة.** **وهو برنامج في مرحلة مبكرة يشرف عليه شخص واحد ولا يتضمن نموذج محادثة: توصل خادمًا محليًا مثل Ollama أو واجهة API سحابية.**',
+    leadAnswerBlock: '**KnowNote تطبيق سطح مكتب مجاني يجيب من مستنداتك ويعرض المقطع وراء كل إجابة.** **هو مشروع ناشئ يشرف عليه مطوّر واحد، وتربط به نموذج الدردشة الخاص بك: خادمًا محليًا مثل Ollama أو واجهة سحابية.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل KnowNote دون اتصال؟',
@@ -2191,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote 是一款免费桌面应用，根据你的文档回答问题，并显示每个回答依据的段落。** **它是由一个人维护的早期软件，不含聊天模型：需要连接 Ollama 等本地服务器或云端 API。**',
+    leadAnswerBlock: '**KnowNote 是一款免费桌面应用，根据你的文档回答问题，并显示每个回答依据的段落。** **这是由一位维护者开发的早期项目，聊天模型需自行连接，例如 Ollama 之类的本地服务器或云端 API。**',
     quickAnswerTop: {
       zh: {
         question: 'KnowNote 能离线使用吗？',
@@ -2489,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote는 내 문서를 바탕으로 답하고 답변마다 근거 구절을 보여 주는 무료 데스크톱 앱입니다.** **한 사람이 관리하는 초기 단계 소프트웨어이며 채팅 모델이 없어 Ollama 같은 로컬 서버나 클라우드 API를 연결해야 합니다.**',
+    leadAnswerBlock: '**KnowNote는 내 문서를 바탕으로 답하고 답변마다 근거 구절을 보여 주는 무료 데스크톱 앱입니다.** **한 명의 메인테이너가 만드는 초기 단계 프로젝트이며, 채팅 모델은 Ollama 같은 로컬 서버나 클라우드 API로 직접 연결합니다.**',
     quickAnswerTop: {
       ko: {
         question: 'KnowNote는 오프라인에서 작동합니까?',

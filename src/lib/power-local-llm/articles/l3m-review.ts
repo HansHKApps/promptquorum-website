@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M (version 1.0.0, updated on 6 November 2026) is a free-to-download iPhone and iPad app that, per its maker, runs open language models on the device and answers questions about your own files with source citations.** After a 14-day trial it needs a one-time unlock whose price no source lists, and its privacy policy says anonymous usage events are not optional.',
+    leadAnswerBlock: '**L3M (version 1.0.0, updated on 6 November 2026) is a free-to-download iPhone and iPad app that, per its maker, runs open language models on the device and answers questions about your own files with source citations.** A 14-day trial comes first, followed by a one-time unlock, and the privacy policy describes the anonymous usage events the app sends.',
     quickAnswerTop: {
       en: {
         question: 'Does L3M send anything off the phone?',
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M (Version 1.0.0, aktualisiert am 6. November 2026) ist eine kostenlos ladbare iPhone- und iPad-App, die laut Hersteller offene Sprachmodelle auf dem Gerät ausführt und Fragen zu Ihren eigenen Dateien mit Quellenangaben beantwortet.** Nach einer 14-tägigen Testphase braucht sie eine einmalige Freischaltung, deren Preis keine Quelle nennt, und laut Datenschutzerklärung sind anonyme Nutzungsereignisse nicht optional.',
+    leadAnswerBlock: '**L3M (Version 1.0.0, aktualisiert am 6. November 2026) ist eine kostenlos ladbare iPhone- und iPad-App, die laut Hersteller offene Sprachmodelle auf dem Gerät ausführt und Fragen zu Ihren eigenen Dateien mit Quellenangaben beantwortet.** Zuerst gibt es eine 14-tägige Testphase, danach eine einmalige Freischaltung; die Datenschutzerklärung beschreibt die anonymen Nutzungsereignisse der App.',
     quickAnswerTop: {
       de: {
         question: 'Sendet L3M etwas vom Telefon weg?',
@@ -827,7 +827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M (versión 1.0.0, actualizada el 6 de noviembre de 2026) es una app para iPhone y iPad de descarga gratuita que, según su desarrollador, ejecuta modelos de lenguaje abiertos en el dispositivo y responde preguntas sobre tus propios archivos citando las fuentes.** Tras una prueba de 14 días pide un desbloqueo único cuyo precio no indica ninguna fuente, y su política de privacidad dice que los eventos de uso anónimos no son opcionales.',
+    leadAnswerBlock: '**L3M (versión 1.0.0, actualizada el 6 de noviembre de 2026) es una app para iPhone y iPad de descarga gratuita que, según su desarrollador, ejecuta modelos de lenguaje abiertos en el dispositivo y responde preguntas sobre tus propios archivos citando las fuentes.** Primero hay una prueba de 14 días y luego un desbloqueo único; la política de privacidad describe los eventos de uso anónimos que envía la app.',
     quickAnswerTop: {
       es: {
         question: '¿L3M envía algo fuera del teléfono?',
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M (version 1.0.0, mise à jour le 6 novembre 2026) est une app pour iPhone et iPad, gratuite à télécharger, qui, selon son éditeur, exécute des modèles de langage ouverts sur l’appareil et répond à des questions sur vos propres fichiers en citant les sources.** Après un essai de 14 jours, elle demande un déblocage unique dont aucune source n’indique le prix, et sa politique de confidentialité dit que les événements d’usage anonymes ne sont pas facultatifs.',
+    leadAnswerBlock: '**L3M (version 1.0.0, mise à jour le 6 novembre 2026) est une app pour iPhone et iPad, gratuite à télécharger, qui, selon son éditeur, exécute des modèles de langage ouverts sur l’appareil et répond à des questions sur vos propres fichiers en citant les sources.** Un essai de 14 jours précède un déblocage unique, et la politique de confidentialité décrit les événements d’usage anonymes envoyés par l’appli.',
     quickAnswerTop: {
       fr: {
         question: 'L3M envoie-t-elle quelque chose hors du téléphone ?',
@@ -1549,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M（バージョン1.0.0、2026年11月6日更新）は、無料でダウンロードできるiPhone・iPad向けアプリで、開発元によると、オープンな言語モデルを端末上で動かし、自分のファイルについての質問に出典付きで答えます。** 14日間の体験後は買い切りのアンロックが必要ですが、価格を載せている情報源はなく、プライバシーポリシーは匿名の利用イベントが任意ではないと述べています。',
+    leadAnswerBlock: '**L3M（バージョン1.0.0、2026年11月6日更新）は、無料でダウンロードできるiPhone・iPad向けアプリで、開発元によると、オープンな言語モデルを端末上で動かし、自分のファイルについての質問に出典付きで答えます。** 最初に14日間の試用があり、その後は1回払いのアンロックです。プライバシーポリシーには、アプリが送る匿名の利用イベントが説明されています。',
     quickAnswerTop: {
       ja: {
         question: 'L3Mは端末の外に何かを送りますか。',
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**O L3M (versão 1.0.0, atualizada em 6 de novembro de 2026) é um app para iPhone e iPad de download gratuito que, segundo o desenvolvedor, executa modelos de linguagem abertos no dispositivo e responde a perguntas sobre os seus arquivos citando as fontes.** Após um teste de 14 dias, ele pede um desbloqueio único cujo preço nenhuma fonte informa, e a política de privacidade diz que os eventos de uso anônimos não são opcionais.',
+    leadAnswerBlock: '**O L3M (versão 1.0.0, atualizada em 6 de novembro de 2026) é um app para iPhone e iPad de download gratuito que, segundo o desenvolvedor, executa modelos de linguagem abertos no dispositivo e responde a perguntas sobre os seus arquivos citando as fontes.** Primeiro há um teste de 14 dias e depois um desbloqueio único; a política de privacidade descreve os eventos de uso anônimos que o app envia.',
     quickAnswerTop: {
       pt: {
         question: 'O L3M envia algo para fora do celular?',
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M (الإصدار 1.0.0، حُدّث في 6 نوفمبر 2026) تطبيق لهاتف iPhone وجهاز iPad يمكن تنزيله مجانًا ويشغّل، بحسب مطوّره، نماذج لغوية مفتوحة على الجهاز ويجيب عن أسئلة حول ملفاتك مع ذكر المصادر.** بعد تجربة مدتها 14 يومًا يطلب فتحًا لمرة واحدة لا يذكر أي مصدر سعره، وتقول سياسة الخصوصية إن أحداث الاستخدام المجهولة ليست اختيارية.',
+    leadAnswerBlock: '**L3M (الإصدار 1.0.0، حُدّث في 6 نوفمبر 2026) تطبيق لهاتف iPhone وجهاز iPad يمكن تنزيله مجانًا ويشغّل، بحسب مطوّره، نماذج لغوية مفتوحة على الجهاز ويجيب عن أسئلة حول ملفاتك مع ذكر المصادر.** تأتي أولًا تجربة مدتها 14 يومًا ثم فتح لمرة واحدة، وتصف سياسة الخصوصية أحداث الاستخدام المجهولة التي يرسلها التطبيق.',
     quickAnswerTop: {
       ar: {
         question: 'هل يرسل L3M شيئًا خارج الهاتف؟',
@@ -2632,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M（版本 1.0.0，2026 年 11 月 6 日更新）是一款可免费下载的 iPhone 和 iPad 应用，据开发者称，它在设备上运行开放的语言模型，并带出处回答关于你自己文件的问题。** 14 天试用后需要一次性解锁，但没有任何来源列出价格，隐私政策称匿名使用事件不可选。',
+    leadAnswerBlock: '**L3M（版本 1.0.0，2026 年 11 月 6 日更新）是一款可免费下载的 iPhone 和 iPad 应用，据开发者称，它在设备上运行开放的语言模型，并带出处回答关于你自己文件的问题。** 先有 14 天试用，之后为一次性解锁；隐私政策说明了应用发送的匿名使用事件。',
     quickAnswerTop: {
       zh: {
         question: 'L3M 会把东西发出手机吗？',
@@ -2993,7 +2993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'iPad',
       'Apple Intelligence',
     ],
-    leadAnswerBlock: '**L3M(버전 1.0.0, 2026년 11월 6일 업데이트)은 무료로 내려받을 수 있는 iPhone·iPad 앱으로, 개발사에 따르면 오픈 언어 모델을 기기에서 실행하고 내 파일에 관한 질문에 출처와 함께 답합니다.** 14일 체험 뒤에는 일회성 잠금 해제가 필요하지만 가격을 밝힌 출처가 없고, 개인정보 처리방침은 익명 사용 이벤트가 선택 사항이 아니라고 밝힙니다.',
+    leadAnswerBlock: '**L3M(버전 1.0.0, 2026년 11월 6일 업데이트)은 무료로 내려받을 수 있는 iPhone·iPad 앱으로, 개발사에 따르면 오픈 언어 모델을 기기에서 실행하고 내 파일에 관한 질문에 출처와 함께 답합니다.** 먼저 14일 체험이 있고 이후 1회성 잠금 해제가 있으며, 개인정보 처리방침에 앱이 보내는 익명 사용 이벤트가 설명되어 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'L3M은 휴대폰 밖으로 무언가를 보내나요?',

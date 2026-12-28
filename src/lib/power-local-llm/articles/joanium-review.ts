@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium (version 2026.1225.0) is a desktop AI assistant that works with cloud models using your own API keys or with local models through Ollama or LM Studio.** **It is source-available under a noncommercial licence, so business use needs a separate paid licence from the developer.**',
+      leadAnswerBlock: '**Joanium (version 2026.1225.0) is a desktop AI assistant that works with cloud models using your own API keys or with local models through Ollama or LM Studio.** **It is source-available under a noncommercial licence, and business use is licensed separately by the developer.**',
       quickAnswerTop: {
         en: {
           question: 'What do I need to run Joanium?',
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium (Version 2026.1225.0) ist ein KI-Assistent für den Desktop, der mit Cloud-Modellen über eigene API-Schlüssel oder mit lokalen Modellen über Ollama oder LM Studio arbeitet.** **Er ist unter einer nichtkommerziellen Lizenz source-available; für geschäftliche Nutzung braucht es eine separate kostenpflichtige Lizenz des Entwicklers.**',
+      leadAnswerBlock: '**Joanium (Version 2026.1225.0) ist ein KI-Assistent für den Desktop, der mit Cloud-Modellen über eigene API-Schlüssel oder mit lokalen Modellen über Ollama oder LM Studio arbeitet.** **Es ist source-available unter einer nichtkommerziellen Lizenz; die geschäftliche Nutzung lizenziert der Entwickler separat.**',
       quickAnswerTop: {
         de: {
           question: 'Was brauche ich, um Joanium zu nutzen?',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium (versión 2026.1225.0) es un asistente de IA de escritorio que funciona con modelos en la nube mediante tus propias claves de API o con modelos locales a través de Ollama o LM Studio.** **Su código está disponible bajo una licencia no comercial, así que el uso empresarial necesita una licencia de pago aparte del desarrollador.**',
+      leadAnswerBlock: '**Joanium (versión 2026.1225.0) es un asistente de IA de escritorio que funciona con modelos en la nube mediante tus propias claves de API o con modelos locales a través de Ollama o LM Studio.** **Es source-available con una licencia no comercial, y el uso empresarial lo licencia aparte el desarrollador.**',
       quickAnswerTop: {
         es: {
           question: '¿Qué necesito para usar Joanium?',
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium (version 2026.1225.0) est un assistant d’IA de bureau qui fonctionne avec des modèles cloud via vos propres clés API ou avec des modèles locaux via Ollama ou LM Studio.** **Son code est disponible sous une licence non commerciale ; un usage professionnel exige une licence payante distincte auprès du développeur.**',
+      leadAnswerBlock: '**Joanium (version 2026.1225.0) est un assistant d’IA de bureau qui fonctionne avec des modèles cloud via vos propres clés API ou avec des modèles locaux via Ollama ou LM Studio.** **Il est source-available sous une licence non commerciale, et l’usage professionnel est licencié séparément par le développeur.**',
       quickAnswerTop: {
         fr: {
           question: 'De quoi ai-je besoin pour utiliser Joanium ?',
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium（バージョン2026.1225.0）は、自分のAPIキーによるクラウドモデル、またはOllamaやLM Studio経由のローカルモデルで動くデスクトップAIアシスタントです。** **ソースは非商用ライセンスのsource-availableで、業務での利用には開発者との別途有償ライセンスが必要です。**',
+      leadAnswerBlock: '**Joanium（バージョン2026.1225.0）は、自分のAPIキーによるクラウドモデル、またはOllamaやLM Studio経由のローカルモデルで動くデスクトップAIアシスタントです。** **非商用ライセンスのソース公開型で、業務利用は開発者が別途ライセンスします。**',
       quickAnswerTop: {
         ja: {
           question: 'Joaniumを動かすには何が必要ですか？',
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**O Joanium (versão 2026.1225.0) é um assistente de IA de desktop que funciona com modelos na nuvem usando suas próprias chaves de API ou com modelos locais via Ollama ou LM Studio.** **O código é source-available sob uma licença não comercial, então o uso empresarial exige uma licença paga separada do desenvolvedor.**',
+      leadAnswerBlock: '**O Joanium (versão 2026.1225.0) é um assistente de IA de desktop que funciona com modelos na nuvem usando suas próprias chaves de API ou com modelos locais via Ollama ou LM Studio.** **É source-available sob uma licença não comercial, e o uso empresarial é licenciado separadamente pelo desenvolvedor.**',
       quickAnswerTop: {
         pt: {
           question: 'O que preciso para usar o Joanium?',
@@ -1986,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium (الإصدار 2026.1225.0) مساعد ذكاء اصطناعي لسطح المكتب يعمل مع نماذج سحابية بمفاتيح API الخاصة بك أو مع نماذج محلية عبر Ollama أو LM Studio.** **شيفرته متاحة بترخيص غير تجاري (source-available)، لذا يحتاج الاستخدام التجاري إلى ترخيص مدفوع منفصل من المطوّر.**',
+      leadAnswerBlock: '**Joanium (الإصدار 2026.1225.0) مساعد ذكاء اصطناعي لسطح المكتب يعمل مع نماذج سحابية بمفاتيح API الخاصة بك أو مع نماذج محلية عبر Ollama أو LM Studio.** **هو متاح المصدر بترخيص غير تجاري، ويرخّص المطوّر الاستخدام التجاري بشكل منفصل.**',
       quickAnswerTop: {
         ar: {
           question: 'ماذا أحتاج لتشغيل Joanium؟',
@@ -2298,7 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium（2026.1225.0 版）是一款桌面 AI 助手，可使用你自己的 API 密钥连接云端模型，或通过 Ollama 或 LM Studio 使用本地模型。** **它以非商用许可证提供源代码（source-available），商业使用需要向开发者另行购买付费许可证。**',
+      leadAnswerBlock: '**Joanium（2026.1225.0 版）是一款桌面 AI 助手，可使用你自己的 API 密钥连接云端模型，或通过 Ollama 或 LM Studio 使用本地模型。** **它以非商业许可提供源码，商业使用由开发者另行授权。**',
       quickAnswerTop: {
         zh: {
           question: '运行 Joanium 需要什么？',
@@ -2610,7 +2610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'macOS 11 or later',
         'Linux x86_64',
       ],
-      leadAnswerBlock: '**Joanium(버전 2026.1225.0)은 자신의 API 키로 클라우드 모델을 쓰거나 Ollama 또는 LM Studio를 통해 로컬 모델을 쓰는 데스크톱 AI 어시스턴트입니다.** **소스는 비상업적 라이선스의 source-available이며, 업무 용도로 쓰려면 개발자의 별도 유료 라이선스가 필요합니다.**',
+      leadAnswerBlock: '**Joanium(버전 2026.1225.0)은 자신의 API 키로 클라우드 모델을 쓰거나 Ollama 또는 LM Studio를 통해 로컬 모델을 쓰는 데스크톱 AI 어시스턴트입니다.** **비상업 라이선스의 소스 공개형이며, 업무용 사용은 개발자가 별도로 라이선스합니다.**',
       quickAnswerTop: {
         ko: {
           question: 'Joanium을 실행하려면 무엇이 필요합니까?',

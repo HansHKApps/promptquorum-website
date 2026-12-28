@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra is a self-hosted workflow engine under the Apache 2.0 license that can call a local model through Ollama.** **Before using its AI Copilot, add your own provider or switch the hosted free tier off.**',
+    leadAnswerBlock: '**Kestra is a self-hosted workflow engine under the Apache 2.0 license that can call a local model through Ollama.** **Its AI Copilot can use your own provider, and the hosted free tier is optional and can be switched off.**',
     quickAnswerTop: {
       en: {
         question: 'Can Kestra use a local AI model?',
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra ist eine selbst gehostete Workflow-Engine unter Apache 2.0, die über Ollama ein lokales Modell ansprechen kann.** **Tragen Sie vor der Nutzung des AI Copilot einen eigenen Anbieter ein oder schalten Sie das gehostete Gratiskontingent ab.**',
+    leadAnswerBlock: '**Kestra ist eine selbst gehostete Workflow-Engine unter Apache 2.0, die über Ollama ein lokales Modell ansprechen kann.** **Der KI-Copilot kann Ihren eigenen Anbieter nutzen; die gehostete Gratisstufe ist optional und lässt sich abschalten.**',
     quickAnswerTop: {
       de: {
         question: 'Kann Kestra ein lokales KI-Modell nutzen?',
@@ -799,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra es un motor de flujos autoalojado con licencia Apache 2.0 que puede usar un modelo local mediante Ollama.** **Antes de usar su AI Copilot, añade tu propio proveedor o desactiva el nivel gratuito alojado.**',
+    leadAnswerBlock: '**Kestra es un motor de flujos autoalojado con licencia Apache 2.0 que puede usar un modelo local mediante Ollama.** **Su Copilot de IA puede usar tu propio proveedor, y el nivel gratuito alojado es opcional y se puede desactivar.**',
     quickAnswerTop: {
       es: {
         question: '¿Puede Kestra usar un modelo de IA local?',
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra est un moteur de workflows auto-hébergé sous licence Apache 2.0, capable d’appeler un modèle local via Ollama.** **Avant d’utiliser son AI Copilot, ajoutez votre propre fournisseur ou désactivez le palier gratuit hébergé.**',
+    leadAnswerBlock: '**Kestra est un moteur de workflows auto-hébergé sous licence Apache 2.0, capable d’appeler un modèle local via Ollama.** **Son Copilot IA peut utiliser votre propre fournisseur, et l’offre gratuite hébergée est facultative et peut être désactivée.**',
     quickAnswerTop: {
       fr: {
         question: 'Kestra peut-il utiliser un modèle d’IA local ?',
@@ -1485,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**KestraはApache 2.0ライセンスのセルフホスト型ワークフローエンジンで、Ollama経由でローカルモデルを呼び出せます。** **AI Copilotを使う前に、自分のプロバイダーを登録するか、ホスト型の無料枠を無効にしてください。**',
+    leadAnswerBlock: '**KestraはApache 2.0ライセンスのセルフホスト型ワークフローエンジンで、Ollama経由でローカルモデルを呼び出せます。** **AIコパイロットは自分のプロバイダーを使え、ホスト型の無料枠は任意で、オフにできます。**',
     quickAnswerTop: {
       ja: {
         question: 'KestraでローカルのAIモデルは使えますか。',
@@ -1828,7 +1828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra é um motor de fluxos auto-hospedado sob licença Apache 2.0 que pode usar um modelo local via Ollama.** **Antes de usar o AI Copilot, adicione seu próprio provedor ou desligue o nível gratuito hospedado.**',
+    leadAnswerBlock: '**Kestra é um motor de fluxos auto-hospedado sob licença Apache 2.0 que pode usar um modelo local via Ollama.** **O Copilot de IA pode usar o seu próprio provedor, e o nível gratuito hospedado é opcional e pode ser desativado.**',
     quickAnswerTop: {
       pt: {
         question: 'O Kestra pode usar um modelo de IA local?',
@@ -2171,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra محرّك سير عمل مستضاف ذاتيًا برخصة Apache 2.0 ويمكنه استدعاء نموذج محلي عبر Ollama.** **قبل استخدام AI Copilot أضف مزوّدك الخاص أو عطّل الطبقة المجانية المستضافة.**',
+    leadAnswerBlock: '**Kestra محرّك سير عمل مستضاف ذاتيًا برخصة Apache 2.0 ويمكنه استدعاء نموذج محلي عبر Ollama.** **يمكن لمساعد Copilot استخدام مزوّدك الخاص، والمستوى المجاني المستضاف اختياري ويمكن إيقافه.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يستطيع Kestra استخدام نموذج ذكاء اصطناعي محلي؟',
@@ -2514,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra 是采用 Apache 2.0 许可证的自托管工作流引擎，可通过 Ollama 调用本地模型。** **使用 AI Copilot 之前，请添加自己的模型提供方，或关闭托管的免费额度。**',
+    leadAnswerBlock: '**Kestra 是采用 Apache 2.0 许可证的自托管工作流引擎，可通过 Ollama 调用本地模型。** **其 AI Copilot 可使用你自己的提供商，托管的免费层是可选的，也可以关闭。**',
     quickAnswerTop: {
       zh: {
         question: 'Kestra 能使用本地 AI 模型吗？',
@@ -2857,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kestra는 Apache 2.0 라이선스의 셀프 호스팅 워크플로 엔진으로 Ollama를 통해 로컬 모델을 호출할 수 있습니다.** **AI Copilot을 쓰기 전에 직접 모델 제공자를 추가하거나 호스팅 무료 구간을 끄십시오.**',
+    leadAnswerBlock: '**Kestra는 Apache 2.0 라이선스의 셀프 호스팅 워크플로 엔진으로 Ollama를 통해 로컬 모델을 호출할 수 있습니다.** **AI 코파일럿은 내 제공업체를 쓸 수 있고, 호스팅 무료 단계는 선택 사항이며 끌 수 있습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'Kestra에서 로컬 AI 모델을 쓸 수 있습니까?',

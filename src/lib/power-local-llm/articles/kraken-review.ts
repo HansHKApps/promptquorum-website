@@ -37,7 +37,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken is an Apache-2.0 command-line and Python tool for automatic text recognition of historical and non-Latin documents.** **It is not a point-and-click scanner app: you chain commands and choose models.**',
+    leadAnswerBlock: '**Kraken is an Apache-2.0 command-line and Python tool for automatic text recognition of historical and non-Latin documents.** **It works through commands and models you choose yourself, so you can match the recognition model to your material.**',
     quickAnswerTop: {
       en: {
         question: 'Does Kraken run on Windows?',
@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken ist ein Kommandozeilen- und Python-Werkzeug unter Apache-2.0 für die Texterkennung historischer und nichtlateinischer Dokumente.** **Es ist keine Scan-App zum Klicken: Sie verketten Befehle und wählen Modelle.**',
+    leadAnswerBlock: '**Kraken ist ein Kommandozeilen- und Python-Werkzeug unter Apache-2.0 für die Texterkennung historischer und nichtlateinischer Dokumente.** **Es arbeitet mit Befehlen und Modellen, die Sie selbst wählen, sodass Sie das Erkennungsmodell auf Ihr Material abstimmen können.**',
     quickAnswerTop: {
       de: {
         question: 'Läuft Kraken unter Windows?',
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken est un outil en ligne de commande et en Python sous Apache-2.0 pour reconnaître le texte de documents historiques et non latins.** **Ce n’est pas une application de scan à la souris : on enchaîne des commandes et on choisit des modèles.**',
+    leadAnswerBlock: '**Kraken est un outil en ligne de commande et en Python sous Apache-2.0 pour reconnaître le texte de documents historiques et non latins.** **Il fonctionne par commandes et avec des modèles que vous choisissez, ce qui permet d’adapter la reconnaissance à vos documents.**',
     quickAnswerTop: {
       fr: {
         question: 'Kraken fonctionne-t-il sous Windows ?',
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken es una herramienta de línea de comandos y Python bajo Apache-2.0 para reconocer texto en documentos históricos y no latinos.** **No es una app de escaneo con botones: encadenas comandos y eliges modelos.**',
+    leadAnswerBlock: '**Kraken es una herramienta de línea de comandos y Python bajo Apache-2.0 para reconocer texto en documentos históricos y no latinos.** **Funciona con comandos y con modelos que eliges tú, así que puedes ajustar el modelo de reconocimiento a tu material.**',
     quickAnswerTop: {
       es: {
         question: '¿Kraken funciona en Windows?',
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**O Kraken é uma ferramenta de linha de comando e Python sob Apache-2.0 para reconhecer texto em documentos históricos e não latinos.** **Não é um app de digitalização com botões: você encadeia comandos e escolhe modelos.**',
+    leadAnswerBlock: '**O Kraken é uma ferramenta de linha de comando e Python sob Apache-2.0 para reconhecer texto em documentos históricos e não latinos.** **Funciona por comandos e com modelos que você escolhe, então dá para adequar o modelo de reconhecimento ao seu material.**',
     quickAnswerTop: {
       pt: {
         question: 'O Kraken roda no Windows?',
@@ -1560,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Krakenは、歴史資料や非ラテン文字の文書を読み取る、Apache-2.0のコマンドライン兼Pythonツールです。** **クリック操作のスキャンアプリではなく、コマンドをつなぎ、モデルを選んで使います。**',
+    leadAnswerBlock: '**Krakenは、歴史資料や非ラテン文字の文書を読み取る、Apache-2.0のコマンドライン兼Pythonツールです。** **コマンドと自分で選ぶモデルで動作するため、資料に合わせて認識モデルを選べます。**',
     quickAnswerTop: {
       ja: {
         question: 'KrakenはWindowsで動きますか？',
@@ -1851,7 +1851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken 是采用 Apache-2.0 的命令行与 Python 工具，用于识别历史文献和非拉丁文字。** **它不是点选式扫描软件：你需要串联命令并选择模型。**',
+    leadAnswerBlock: '**Kraken 是采用 Apache-2.0 的命令行与 Python 工具，用于识别历史文献和非拉丁文字。** **它通过命令和你自己选择的模型工作，因此可以让识别模型匹配你的资料。**',
     quickAnswerTop: {
       zh: {
         question: 'Kraken 能在 Windows 上运行吗？',
@@ -2142,7 +2142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken أداة سطر أوامر وPython برخصة Apache-2.0 للتعرف على النص في الوثائق التاريخية وغير اللاتينية.** **ليس تطبيق مسح بالأزرار: تربط الأوامر وتختار النماذج.**',
+    leadAnswerBlock: '**Kraken أداة سطر أوامر وPython برخصة Apache-2.0 للتعرف على النص في الوثائق التاريخية وغير اللاتينية.** **يعمل عبر الأوامر ونماذج تختارها بنفسك، فيمكنك مطابقة نموذج التعرّف مع موادك.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل Kraken على Windows؟',
@@ -2433,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PP-OCRv6',
     ],
     current_hardware_mentioned: [],
-    leadAnswerBlock: '**Kraken은 역사 문헌과 비라틴 문자 문서를 인식하는 Apache-2.0 명령줄·Python 도구입니다.** **클릭식 스캔 앱이 아니라 명령을 이어 쓰고 모델을 고르는 방식입니다.**',
+    leadAnswerBlock: '**Kraken은 역사 문헌과 비라틴 문자 문서를 인식하는 Apache-2.0 명령줄·Python 도구입니다.** **명령어와 직접 고른 모델로 동작하므로 자료에 맞는 인식 모델을 선택할 수 있습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'Kraken은 Windows에서 실행됩니까?',
