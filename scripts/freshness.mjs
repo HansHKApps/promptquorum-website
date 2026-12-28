@@ -277,8 +277,13 @@ function parseFlexibleDate(raw) {
 // whether keys are bare or quoted.
 const LOCALES = ['de', 'fr', 'es', 'ja', 'zh', 'pt', 'ar', 'ko']
 const _blockCache = new Map()
-function splitLocaleBlocks(src) {
-  if (_blockCache.has(src)) return _blockCache.get(src)
+function splitLocaleBlocks(fullSrc) {
+  if (_blockCache.has(fullSrc)) return _blockCache.get(fullSrc)
+  // Only look after `export const article`: generated list pages and some hand-written guides declare
+  // locale-keyed helper constants (LABELS, PICKS, ...) above the article, and the first `en: {` in the
+  // file would then be that constant (no dates), not the article's English block.
+  const articleStart = fullSrc.search(/export const article\b/)
+  const src = articleStart > 0 ? fullSrc.slice(articleStart) : fullSrc
   const re = /\n( {2,4})["']?(en|de|fr|es|ja|zh|pt|ar|ko)["']?:\s*\{/g
   const hits = []
   let m
@@ -291,7 +296,7 @@ function splitLocaleBlocks(src) {
     if (!(h.loc in blocks)) blocks[h.loc] = src.slice(h.end, i + 1 < hits.length ? hits[i + 1].start : src.length)
   })
   _blockCache.clear()
-  _blockCache.set(src, blocks)
+  _blockCache.set(fullSrc, blocks)
   return blocks
 }
 
