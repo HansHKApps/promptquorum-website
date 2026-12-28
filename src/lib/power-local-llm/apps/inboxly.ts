@@ -1,5 +1,5 @@
 // Local AI App Directory — Inboxly by ActNow: Mac mail client (beta) that sorts, searches, summarises, translates and drafts with AI models that run on the Mac by default (layer: desktop mail client with on-device AI)
-// Added 2026-12-22 from the owner's list (not hands-on tested). Review: inboxly-review. No maker outreach; no founder-review badge.
+// Added 2026-12-22 from the owner's list (not hands-on tested). Review: inboxly-review. 2026-12-28: the maker (York, ActNow, relayed by the owner) sent no corrections for Inboxly; founder-reviewed on the owner's instruction. Re-checked 2026-12-28: 0.1.0-beta.15 (Dec 20, 2026) is still the newest changelog entry.
 // Sources read 2026-12-22 (actnow.dev, fetched directly): /inboxly (home, "0.1.0-beta.15", Dec 20, 2026), /inboxly/changelog (0.1.0-beta.1 Oct 23, 2026 to beta.15 Dec 20, 2026), /pricing, /download/inboxly,
 //   /docs/inboxly + /accounts-and-mail + /local-ai-and-search + /shortcuts-and-faq, /docs/installation, /docs/privacy-and-models, /help/activation, /legal/privacy ("Last updated: December 18, 2026"),
 //   /legal/terms ("Last updated: November 17, 2026"), /legal/refunds.
@@ -17,7 +17,7 @@
 //   ("in US dollars", terms). Seller named in terms/refunds: "ActionNow, LLC". Licence: proprietary ("licensed, not sold"); no public source repository (the open-source ActNow apps are AudioSmith and VoxtMini).
 // - HQ: UNSET. Terms and refund policy name ActionNow, LLC but no country, address or governing law; privacy policy names no controller address; footer says only "© 2026 ActNow". Ask Hans.
 // - Compare: privateDocs (searches the user's own mail), citations (Ask your mailbox cites the messages it read; Today's brief links each line to its mail). Other segment attributes not stated = left out.
-// Last upstream update: 2026-12-20 (0.1.0-beta.15, changelog) -> 2 days before today, NOT stale.
+// Last upstream update: 2026-12-20 (0.1.0-beta.15, changelog; re-checked 2026-12-28) -> 8 days before today, NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -62,5 +62,6 @@ export const app: ToolRecord = {
   mcpSupport: true, // changelog 0.1.0-beta.5: Developer mode lets agents such as Codex or Claude work with your mail over MCP (off by default); not tested
   verdict: 'Best for Apple-silicon Mac users on macOS 15 or later who juggle several mail accounts (Gmail, iCloud, QQ Mail, 163 or any IMAP server) and want sorting, search by meaning, summaries and drafts from models that, per the maker, run on the Mac; limited by beta status, closed source, a one-time paid licence after a 15-day trial, app-password sign-in with no Outlook or Exchange yet, an initial model download of about 1.3 GB (2.3 GB more for the writing model), an optional remote model that only the changelog mentions, and no hands-on testing by PromptQuorum.',
   reviewSlug: 'inboxly-review',
-  lastVerifiedDate: '2026-12-22',
+  founderReviewedDate: '2026-12-28', // maker (York, ActNow) thanked for the review and sent no corrections (2026-12-28); badge set on the owner's instruction
+  lastVerifiedDate: '2026-12-28',
 }

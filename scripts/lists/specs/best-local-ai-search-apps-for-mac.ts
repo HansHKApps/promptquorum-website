@@ -84,8 +84,8 @@ export const en: ListCopy = {
       slug: 'refto',
       role: 'A Mac Library for Saved References',
       bestFor: 'Images, PDFs and web pages in one library',
-      why: '**Refto keeps images, videos, audio, PDFs, documents and web pages in one library on your Mac and finds them by what they show and say.** [The maker’s site](https://refto.one) lists macOS 15 or later on Apple silicon, says the AI runs on the Mac, and publishes an MCP endpoint, an API and a browser extension for saving pages.',
-      skip: 'Skip it if you want a free app or run an older macOS: the site says Refto is free for a trial period on each Mac and then a one-time purchase. The start page states no licence and does not describe network use, so read the maker’s privacy information before you index sensitive files.',
+      why: '**Refto keeps images, videos, audio, PDFs, documents and web pages in one library on your Mac and finds them by what they show and say.** [The maker’s site](https://refto.one) lists macOS 15 or later on Apple silicon, says the AI runs on the Mac by default, and publishes an MCP endpoint, an API and a browser extension for saving pages.',
+      skip: 'Skip it if you want a free app or run an older macOS: the site says Refto is free for a trial period on each Mac and then a one-time purchase. The start page states no licence, and the maker’s [privacy policy](https://refto.one/privacy) describes an optional Cloud AI (beta) that, once you turn it on, sends scaled-down copies of the items you choose to a cloud service, so read it before you index sensitive files.',
     },
     {
       slug: 'autorag',

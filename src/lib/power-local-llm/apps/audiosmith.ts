@@ -11,7 +11,8 @@
 // PRICE: free (maker site: "Free and open source (AGPL-3.0)"); the maker's other apps (Inboxly, Pik, Dicta) are paid, AudioSmith is not.
 // VERSION: 0.5.4 stable (maker changelog 2026-12-20; GitHub release entry 2026-12-23, DMG attached). 0.5.0 (2026-12-16) was the first stable release (README, maker).
 // HQ FLAG: NOT set. The terms and refund policy name "ActionNow, LLC, the company behind ActNow"; no page read (privacy, terms, refunds, press, footer) gives an address, country or governing law.
-// Stale warning is OFF (last upstream update 2026-12-23).
+// Stale warning is OFF (last upstream update 2026-12-25: README commit, GitHub API 2026-12-28; newest release v0.5.4 of 2026-12-23).
+// 2026-12-28: second founder round (York, ActNow, via the owner): the maker thanked for the review and sent no corrections for this page; review's fromTheMaker note records the round; founderReviewDates [2026-12-24, 2026-12-28].
 // compare (text-to-speech segment, verified 2026-12-22 against README and maker site): voiceCloning true ("clones and designs voices"); apiServer true (OpenAI-compatible API on 127.0.0.1:3901/v1).
 // Not set on purpose: languages (many models with different language sets; no single count), streaming (README: /ws/tts streams speech and one model streams, but not stated for the app as a whole), cpuUsable (Apple silicon GPU/MLX only).
 
@@ -52,7 +53,8 @@ export const app: ToolRecord = {
     ar: 'استوديو صوتي مجاني ومفتوح المصدر لنظام Mac يشغّل، بحسب مطوّره، نماذج تحويل النص إلى كلام واستنساخ الصوت والدبلجة والتفريغ النصي وتوليد الموسيقى على الجهاز نفسه',
     ko: '개발자에 따르면 음성 합성, 음성 복제, 더빙, 받아쓰기, 음악 생성 모델을 Mac에서 직접 실행하는 무료 오픈소스 Mac 음성 스튜디오',
   },
-  founderReviewedDate: '2026-12-24', // maker sent corrections to the published review and a maker comment; applied; owner instruction
+  founderReviewedDate: '2026-12-28', // second round 2026-12-28 (maker re-reviewed, no corrections for this page; owner instruction); first round 2026-12-24: corrections + maker comment applied
+  founderReviewDates: ['2026-12-24', '2026-12-28'],
   founder: {
     who: {
       en: "York, maker of AudioSmith (ActNow)",
@@ -113,13 +115,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'audiosmith-review',
   pqReview: {
-    date: '2026-12-24',
+    date: '2026-12-28',
     version: '0.5.4',
     versionSourceUrl: 'https://actnow.dev/audiosmith/changelog',
   },
   // Comparison attributes (text-to-speech segment): each value read from the README and maker site on 2026-12-22; a missing key = not stated, never false.
   compare: { voiceCloning: true, apiServer: true, desktopApp: true, musicGeneration: true },
-  lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API 2026-12-24: v0.5.4 release published 2026-12-23T15:26:56Z, pushed_at 2026-12-23; maker changelog dates 0.5.4 to 2026-12-20
-  lastUpstreamUpdateSource: 'https://github.com/hehehai/AudioSmith/releases/tag/v0.5.4',
+  lastVerifiedDate: '2026-12-28',
+  lastUpstreamUpdate: '2026-12-25', // GitHub API 2026-12-28: last push/commit 2026-12-25 (README); newest release v0.5.4 published 2026-12-23T15:26:56Z; maker changelog dates 0.5.4 to 2026-12-20
+  lastUpstreamUpdateSource: 'https://github.com/hehehai/AudioSmith/commits/main',
 }
