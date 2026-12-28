@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-is-constrained-prompting',
           title: 'Was ist Constrained Prompting?',
           content: [
-            '**Constrained Prompting bedeutet, explizite Regeln über Inhalt, Struktur, Länge und Verhalten direkt im Prompt zu definieren.** Statt einer lockeren Anweisung wie „fasse das zusammen" legen Sie zulässige Formate, erforderliche Felder, verbotene Themen und Validierungsregeln fest.',
+            '**Constrained Prompting bedeutet, explizite Regeln über Inhalt, Struktur, Länge und Verhalten direkt im Prompt zu definieren.** Statt einer lockeren Anweisung wie „fasse das zusammen" legen Sie zulässige Formate, erforderliche Felder, verbotene Themen und Validierungsregeln fest. Siehe auch: [Was ist Prompt Engineering?](/de/prompt-engineering/what-is-prompt-engineering).',
             'Constraints können Ausgabeschemas (wie JSON mit festen Schlüsseln), Wortlimits, Tonanforderungen und Sicherheitsrestriktionen wie „stelle keine medizinischen Diagnosen" enthalten. Indem Sie diese Regeln als Teil des Prompts verankern, reduzieren Sie Mehrdeutigkeit und vereinfachen die Integration des Modells in produktive Arbeitsabläufe.',
           ],
           snippets: [
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'which-constraint-types-can-you-use',
           title: 'Arten von Constraints, die Sie nutzen können',
           content: [
-            '**Sie können Prompts entlang mehrerer Dimensionen einschränken: Struktur, Inhalt, Stil, Länge und Sicherheit.** Je präziser Sie sind, desto konsistenter werden die Ausgaben.',
+            '**Sie können Prompts entlang mehrerer Dimensionen einschränken: Struktur, Inhalt, Stil, Länge und Sicherheit.** Je präziser Sie sind, desto konsistenter werden die Ausgaben. Siehe auch: [Das RTF-Framework](/de/prompt-engineering/rtf-framework).',
             'Häufige Constraint-Typen sind:',
           ],
           items: [
@@ -511,7 +511,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'when-should-you-use-constrained-prompting',
           title: 'Wann Sie Constrained Prompting einsetzen sollten',
           content: [
-            '**Sie sollten Constrained Prompting immer dann einsetzen, wenn Korrektheit und Konsistenz wichtiger sind als maximale Kreativität.** Dies gilt besonders in operativen, analytischen und regulierten Kontexten.',
+            '**Sie sollten Constrained Prompting immer dann einsetzen, wenn Korrektheit und Konsistenz wichtiger sind als maximale Kreativität.** Dies gilt besonders in operativen, analytischen und regulierten Kontexten. Siehe auch: [Zero-Shot vs. Few-Shot Prompting](/de/prompt-engineering/zero-shot-vs-few-shot).',
             'Typische Anwendungsfälle sind:',
           ],
           items: [
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-does-promptquorum-support-constrained-prompting',
           title: 'Wie PromptQuorum Constrained Prompting unterstützt',
           content: [
-            '**PromptQuorum ist ein Multi-Model-KI-Dispatch-Tool, das speziell für die Zusammenarbeit mit Constrained Prompting konzipiert ist – indem Sie strukturierte Prompt-Frameworks definieren, speichern und wiederverwenden können.** Sie können Constraints mit Frameworks wie SPECS, RTF oder Googles Prompting Guide verbinden und sie an mehrere Modelle gleichzeitig versenden.',
+            '**PromptQuorum ist ein Multi-Model-KI-Dispatch-Tool, das speziell für die Zusammenarbeit mit Constrained Prompting konzipiert ist – indem Sie strukturierte Prompt-Frameworks definieren, speichern und wiederverwenden können.** Sie können Constraints mit Frameworks wie [SPECS](/de/prompt-engineering/specs-framework), RTF oder Googles Prompting Guide verbinden und sie an mehrere Modelle gleichzeitig versenden.',
             'In PromptQuorum können Sie:',
           ],
           items: [
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'when-should-you-use-constrained-prompting',
           title: 'متى تستخدم الموجّهات المقيّدة؟',
           content: [
-            '**استخدم الموجّهات المقيّدة كلما كانت الدقة والاتساق أهم من الإبداع الأقصى.** ينطبق هذا بشكل خاص في السياقات التشغيلية والتحليلية والمنظّمة.',
+            '**استخدم الموجّهات المقيّدة كلما كانت الدقة والاتساق أهم من الإبداع الأقصى.** ينطبق هذا بشكل خاص في السياقات التشغيلية والتحليلية والمنظّمة. انظر أيضًا: [التوجيه الصفري مقابل التوجيه بأمثلة قليلة](/ar/prompt-engineering/zero-shot-vs-few-shot).',
             'تشمل حالات الاستخدام النموذجية:',
           ],
           items: [
@@ -1529,7 +1529,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-is-constrained-prompting',
           title: 'O que é o constrained prompting?',
           content: [
-            '**O constrained prompting significa adicionar regras explícitas sobre conteúdo, estrutura, comprimento e comportamento diretamente em seu prompt.** Em vez de uma instrução vaga como "resuma isso", você especifica formatos permitidos, campos obrigatórios, tópicos proibidos e regras de validação.',
+            '**O constrained prompting significa adicionar regras explícitas sobre conteúdo, estrutura, comprimento e comportamento diretamente em seu prompt.** Em vez de uma instrução vaga como "resuma isso", você especifica formatos permitidos, campos obrigatórios, tópicos proibidos e regras de validação. Veja também: [O que é Prompt Engineering?](/pt/prompt-engineering/what-is-prompt-engineering).',
             'As restrições podem incluir esquemas de saída (como JSON com chaves fixas), limites de palavras, requisitos de tom e restrições de segurança como "não forneça diagnósticos médicos". Ao tornar essas regras parte do prompt, você reduz a ambiguidade e facilita a integração do modelo em workflows de produção.',
           ],
           snippets: [
@@ -1560,7 +1560,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'which-constraint-types-can-you-use',
           title: 'Quais tipos de restrições você pode usar?',
           content: [
-            '**Você pode restringir prompts em várias dimensões: estrutura, conteúdo, estilo, comprimento e segurança.** Quanto mais preciso você for, mais consistentes serão as saídas.',
+            '**Você pode restringir prompts em várias dimensões: estrutura, conteúdo, estilo, comprimento e segurança.** Quanto mais preciso você for, mais consistentes serão as saídas. Veja também: [O Framework RTF](/pt/prompt-engineering/rtf-framework).',
             'Os tipos comuns de restrições incluem:',
           ],
           items: [
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'when-should-you-use-constrained-prompting',
           title: 'Quando você deve usar constrained prompting?',
           content: [
-            '**Você deve usar constrained prompting sempre que a correção e a consistência sejam mais importantes do que a máxima criatividade.**',
+            '**Você deve usar constrained prompting sempre que a correção e a consistência sejam mais importantes do que a máxima criatividade.**. Veja também: [Zero-Shot vs. Few-Shot Prompting](/pt/prompt-engineering/zero-shot-vs-few-shot).',
             'Os casos de uso típicos incluem:',
           ],
           items: [
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-does-promptquorum-support-constrained-prompting',
           title: 'Como o PromptQuorum suporta o constrained prompting?',
           content: [
-            '**O PromptQuorum é uma ferramenta de despacho de IA multi-modelo projetada para trabalhar bem com constrained prompting, permitindo que você defina, salve e reutilize frameworks de prompts estruturados.**',
+            '**O PromptQuorum é uma ferramenta de despacho de IA multi-modelo projetada para trabalhar bem com constrained prompting, permitindo que você defina, salve e reutilize frameworks de prompts estruturados.**. Veja também: [O Framework SPECS](/pt/prompt-engineering/specs-framework).',
             'No PromptQuorum você pode:',
           ],
           items: [
@@ -1903,7 +1903,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'what-is-constrained-prompting',
       title: 'Qu\'est-ce que le prompting avec contraintes ?',
       content: [
-        'Le prompting avec contraintes signifie indiquer au modèle exactement comment forcer sa réponse dans un schéma prédéfini. Au lieu de demander : « Qu\'en penses-tu ? », vous demandez : « Réponds en JSON avec les champs : { sentiment: "positif"|"négatif"|"neutre", confiance: 0–1, raison: string } ».',
+        'Le prompting avec contraintes signifie indiquer au modèle exactement comment forcer sa réponse dans un schéma prédéfini. Au lieu de demander : « Qu\'en penses-tu ? », vous demandez : « Réponds en JSON avec les champs : { sentiment: "positif"|"négatif"|"neutre", confiance: 0–1, raison: string } ». Voir aussi : [Qu\'est-ce que le Prompt Engineering ?](/fr/prompt-engineering/what-is-prompt-engineering).',
         'Les contraintes opèrent à trois niveaux :',
         '1. **Niveau format** : force le modèle à utiliser JSON, XML, Markdown, CSV, ou tout autre format structuré.',
         '2. **Niveau schéma** : impose une structure précise et des types (nombres, énumérés, listes imbriquées).',
@@ -1983,7 +1983,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'when-should-you-use-constrained-prompting',
       title: 'Quand utiliser le prompting avec contraintes',
       content: [
-        'Le prompting avec contraintes est idéal pour les cas où votre application dépend d\'une structure de sortie prévisible.',
+        'Le prompting avec contraintes est idéal pour les cas où votre application dépend d\'une structure de sortie prévisible. Voir aussi : [Zero-Shot vs. Few-Shot Prompting](/fr/prompt-engineering/zero-shot-vs-few-shot).',
         'Cas d\'usage appropriés :'
       ],
       numberedItems: [
@@ -2222,7 +2222,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'what-is-constrained-prompting',
       title: '制約付きプロンプティングとは',
       content: [
-        '制約付きプロンプティングは、モデルに出力スキーマを明確に強制することです。「どう思いますか？」と聞く代わりに、「JSONで返してください。フィールド構成：{ sentiment: "positive"|"negative"|"neutral", confidence: 0–1, reason: string }」と指定します。',
+        '制約付きプロンプティングは、モデルに出力スキーマを明確に強制することです。「どう思いますか？」と聞く代わりに、「JSONで返してください。フィールド構成：{ sentiment: "positive"|"negative"|"neutral", confidence: 0–1, reason: string }」と指定します。関連ガイド：[プロンプトエンジニアリングとは？](/ja/prompt-engineering/what-is-prompt-engineering)。',
         '制約は3つのレベルで機能します。',
         '1. **フォーマットレベル**：JSON、XML、Markdown、CSVなど特定の形式を強制',
         '2. **スキーマレベル**：正確な構造と型を定義（数値、列挙型、ネストされたリスト）',
@@ -2641,7 +2641,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'what-is-constrained-prompting',
       title: '什么是受限提示',
       content: [
-        '受限提示是指明确强制模型输出架构。与其问"你的想法是什么？"，你指定"以JSON返回。字段结构：{ sentiment: "positive"|"negative"|"neutral", confidence: 0–1, reason: string }"。',
+        '受限提示是指明确强制模型输出架构。与其问"你的想法是什么？"，你指定"以JSON返回。字段结构：{ sentiment: "positive"|"negative"|"neutral", confidence: 0–1, reason: string }"。另请参阅：[什么是提示工程？](/zh/prompt-engineering/what-is-prompt-engineering)。',
         '约束在三个层级运作：',
         '1. **格式层**：强制JSON、XML、Markdown、CSV等特定格式',
         '2. **架构层**：定义精确结构和类型（数字、枚举、嵌套列表）',

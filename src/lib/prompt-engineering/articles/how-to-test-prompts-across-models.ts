@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**1. Formato de salida explícito.** Especifica un schema JSON, etiquetas XML o estructura markdown en el prompt del sistema. Evita "devuelve el resultado en tu formato preferido" — cada modelo tiene un valor predeterminado diferente.',
           '**2. Separa el prompt del sistema del mensaje del usuario.** Usa el prompt del sistema para rol, constraints y schema de salida. Usa el mensaje del usuario para la solicitud real. Los modelos tratan estas entradas de forma diferente — mezclarlas reduce la portabilidad entre proveedores.',
           '**3. Evita frases específicas de un modelo.** Expresiones como «Como IA GPT-4» o «Eres Claude» atan el prompt a un modelo y pueden confundir a otro. Describe la tarea, no el modelo.',
-          '**4. Usa ejemplos few-shot.** Proporciona 2–3 ejemplos de pares entrada/salida que cubran casos límite. Los modelos que ignoran las instrucciones verbales a menudo siguen patrones demostrados.',
+          '**4. Usa ejemplos few-shot.** Proporciona 2–3 ejemplos de pares entrada/salida que cubran casos límite. Los modelos que ignoran las instrucciones verbales a menudo siguen patrones demostrados. Consulta también: [Zero-Shot vs. Few-Shot Prompting](/es/prompt-engineering/zero-shot-vs-few-shot).',
           '**5. Valida la salida contra el schema.** Analiza la salida JSON programáticamente y compruébala contra tu schema. No confíes en la inspección visual — las llaves malformadas y los campos requeridos faltantes pasan la revisión visual pero rompen los pipelines downstream.',
         ],
         callouts: [
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**1. Formato de saída explícito.** Especifique um schema JSON, tags XML ou estrutura markdown no prompt do sistema. Evite "retorne o resultado no seu formato preferido" — cada modelo tem um padrão diferente.',
           '**2. Separe o prompt do sistema da mensagem do usuário.** Use o prompt do sistema para função, restrições e schema de saída. Use a mensagem do usuário para a solicitação real. Os modelos tratam essas entradas de forma diferente — misturá-las reduz a portabilidade entre provedores.',
           '**3. Evite frases específicas de um modelo.** Expressões como "Como uma IA GPT-4" ou "Você é o Claude" prendem o prompt a um modelo e podem confundir outro. Descreva a tarefa, não o modelo.',
-          '**4. Use exemplos few-shot.** Forneça 2–3 exemplos de pares entrada/saída que cubram casos limítrofes. Modelos que ignoram instruções verbais frequentemente seguem padrões demonstrados.',
+          '**4. Use exemplos few-shot.** Forneça 2–3 exemplos de pares entrada/saída que cubram casos limítrofes. Modelos que ignoram instruções verbais frequentemente seguem padrões demonstrados. Veja também: [Zero-Shot vs. Few-Shot Prompting](/pt/prompt-engineering/zero-shot-vs-few-shot).',
           '**5. Valide a saída contra o schema.** Analise a saída JSON programaticamente e verifique contra seu schema. Não confie na inspeção visual — chaves malformadas e campos obrigatórios faltando passam pela revisão visual, mas quebram os pipelines subsequentes.',
         ],
         callouts: [
@@ -2350,7 +2350,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**1. تنسيق مخرجات صريح.** حدد schema JSON أو علامات XML أو بنية markdown في برومبت النظام. تجنب "أعد النتيجة بتنسيقك المفضل" — لكل نموذج قيمة افتراضية مختلفة.',
           '**2. افصل برومبت النظام عن رسالة المستخدم.** استخدم برومبت النظام للدور والقيود وschema المخرجات. استخدم رسالة المستخدم للطلب الفعلي. تعامل النماذج مع هذه المدخلات بشكل مختلف — دمجها يُقلل من قابلية النقل بين المزودين.',
           '**3. تجنّب العبارات الخاصة بنموذج.** عبارات مثل «بصفتك GPT-4» أو «أنت Claude» تربط البرومبت بنموذج واحد وقد تربك غيره. صِف المهمة لا النموذج.',
-          '**4. استخدم أمثلة few-shot.** قدّم 2–3 أمثلة من أزواج الإدخال/الإخراج التي تغطي الحالات الحدية. النماذج التي تتجاهل التعليمات اللفظية كثيراً ما تتبع الأنماط الموضحة.',
+          '**4. استخدم أمثلة few-shot.** قدّم 2–3 أمثلة من أزواج الإدخال/الإخراج التي تغطي الحالات الحدية. النماذج التي تتجاهل التعليمات اللفظية كثيراً ما تتبع الأنماط الموضحة. انظر أيضًا: [التوجيه الصفري مقابل التوجيه بأمثلة قليلة](/ar/prompt-engineering/zero-shot-vs-few-shot).',
           '**5. تحقق من المخرجات مقابل schema.** حلّل مخرجات JSON برمجياً وتحقق منها مقابل schema الخاص بك. لا تعتمد على الفحص البصري — الأقواس المشوهة والحقول المطلوبة المفقودة تجتاز المراجعة البصرية لكنها تُعطّل pipelines الدفق السفلي.',
         ],
         callouts: [

@@ -888,7 +888,7 @@ schema: {
           id: 'cost',
           title: 'Quanto custa cada abordagem?',
           content: [
-            '**A Nuvem é mais barata abaixo de cerca de 20–30M tokens/mês. O local é mais barato acima disso.** Nuvem: preços de tabela em dezembro de 2026, GPT-5.6 Terra $2 de entrada / $12 de saída e Claude Sonnet 5 $2 / $10 por 1M de tokens, supondo 75% de entrada e 25% de saída. Local: apenas a GPU, uma RTX 4090 usada (cerca de $2.800–3.500, preços pedidos nos EUA, dezembro de 2026) diluída em 3 anos mais cerca de $17 de energia por mês. A uma velocidade estimada de 80–100 tokens/s, uma placa gera no máximo cerca de 210–260M tokens de saída por mês sem parar.',
+            '**A Nuvem é mais barata abaixo de cerca de 20–30M tokens/mês. O local é mais barato acima disso.** Nuvem: preços de tabela em dezembro de 2026, GPT-5.6 Terra $2 de entrada / $12 de saída e Claude Sonnet 5 $2 / $10 por 1M de tokens, supondo 75% de entrada e 25% de saída. Local: apenas a GPU, uma RTX 4090 usada (cerca de $2.800–3.500, preços pedidos nos EUA, dezembro de 2026) diluída em 3 anos mais cerca de $17 de energia por mês. A uma velocidade estimada de 80–100 tokens/s, uma placa gera no máximo cerca de 210–260M tokens de saída por mês sem parar. Veja também: [Hardware para LLM Local](/pt/local-llms/local-llm-hardware-guide).',
           ],
           columns: ['Volume mensal', 'Nuvem (GPT-5.6 Terra)', 'Nuvem (Claude Sonnet 5)', 'Local (amortizado)'],
           rows: [
@@ -903,7 +903,7 @@ schema: {
           title: 'Privacidade e conformidade: qual é melhor?',
           content: [
             '**Os agentes locais mantêm prompts e respostas na sua máquina quando o modelo roda localmente.** Os agentes na Nuvem enviam cada prompt e resposta aos servidores do provedor (OpenAI, Anthropic), sujeitos às suas políticas de retenção de dados. Verifique a telemetria e as verificações de atualização de cada ferramenta.',
-            '**LGPD (Brasil):** A Lei nº 13.709/2018 exige base legal para o tratamento de dados pessoais. Usar APIs na nuvem com dados pessoais requer contratos de processamento com os provedores e atenção às regras de transferência internacional (art. 33 da LGPD). Um modelo local remove essa relação com o operador na etapa de inferência, mas a conformidade geral continua dependendo da base legal, das medidas de segurança e, quando exigido, de um relatório de impacto. Isto é informação geral, não aconselhamento jurídico.',
+            '**LGPD (Brasil):** A Lei nº 13.709/2018 exige base legal para o tratamento de dados pessoais. Usar APIs na nuvem com dados pessoais requer contratos de processamento com os provedores e atenção às regras de transferência internacional (art. 33 da LGPD). Um modelo local remove essa relação com o operador na etapa de inferência, mas a conformidade geral continua dependendo da base legal, das medidas de segurança e, quando exigido, de um relatório de impacto. Isto é informação geral, não aconselhamento jurídico. Veja também: [IA Local Privada para Empresas](/pt/local-llms/private-local-ai-for-business).',
             '**HIPAA (EUA) / dados regulamentados:** Dados de saúde regulamentados e dados financeiros sob SOC2 podem ser mais fáceis de controlar com agentes locais. A Anthropic Claude não treina com seus dados (conforme sua política). A OpenAI oferece planos empresariais com isolamento de dados. Nenhum elimina a transferência de dados em si.',
           ],
         },
@@ -966,7 +966,7 @@ schema: {
           content: [
             '**Brasil / LGPD:** A Lei Geral de Proteção de Dados estabelece condições para o tratamento de dados pessoais. Agentes na Nuvem exigem contratos de processamento de dados com provedores estrangeiros e atenção às regras de transferência internacional (art. 33 da LGPD). Um modelo local pode reduzir o que é enviado a terceiros, mas a conformidade de uma implantação depende da sua própria avaliação.',
             '**UE/Portugal:** O Artigo 28 do RGPD exige um acordo de tratamento de dados com qualquer provedor na nuvem que trate dados pessoais por sua conta, e transferências para provedores americanos precisam de um mecanismo de transferência válido, como as Cláusulas Contratuais Padrão. Um modelo local remove a relação de subcontratante na etapa de inferência, mas não torna por si só uma implantação conforme.',
-            '**Japão:** A APPI estabelece condições para o tratamento de dados pessoais, incluindo transferências ao exterior. Um modelo local pode reduzir o que é enviado a terceiros, mas o atendimento da APPI por uma implantação depende da sua própria avaliação.',
+            '**Japão:** A APPI estabelece condições para o tratamento de dados pessoais, incluindo transferências ao exterior. Um modelo local pode reduzir o que é enviado a terceiros, mas o atendimento da APPI por uma implantação depende da sua própria avaliação. Veja também: [Ollama Versão Mais Recente 2026](/pt/local-llms/top-open-source-models-ollama).',
             '**China:** Agentes na Nuvem de provedores americanos (OpenAI, Anthropic) não estão disponíveis diretamente. A Lei de Segurança de Dados da China de 2021 estabelece obrigações no tratamento de dados; executar localmente um modelo como Qwen3 ou DeepSeek não estabelece conformidade por si só, então consulte assessoria jurídica local.',
           ],
         },
@@ -1844,7 +1844,7 @@ schema: {
           content: [
             '**日本:** 個人情報保護法(APPI)は、海外移転を含む個人データの取り扱いに条件を定めています。ローカルモデルは第三者に送信される情報を減らせますが、構成がAPPIを満たすかどうかはご自身の評価によります。METI(経済産業省)のAI事業者ガイドラインなども参考になります。',
             '**アジア太平洋(データ越境):** APAC各国にはデータの越境移転に関する規則があり、ローカルエージェントはクラウドに送るデータを減らす選択肢になります。要件は国と業種によって異なるため、各国の規則を個別に確認してください。',
-            '**エンタープライズ導入:** 大型金融機関、医療グループ、製造業では、Localエージェント + 監視(Prometheus, Grafana)でオンプレミス運用する例があります。コンプライアンスはツールの選択だけでは確保できず、組織としての評価が必要です。',
+            '**エンタープライズ導入:** 大型金融機関、医療グループ、製造業では、Localエージェント + 監視(Prometheus, Grafana)でオンプレミス運用する例があります。コンプライアンスはツールの選択だけでは確保できず、組織としての評価が必要です。関連ガイド：[Ollama最新バージョン2026](/ja/local-llms/top-open-source-models-ollama)。',
           ],
         },
         faqSection: {
@@ -2121,7 +2121,7 @@ schema: {
           content: [
             '**中国(数据安全法):** 中国2021年《数据安全法》对数据处理提出了义务。美国云端AI供应商(OpenAI、Anthropic)在中国无法直接获取。在本地运行Qwen3或DeepSeek等模型本身并不等于合规，请咨询当地法律顾问。',
             '**亚太地区(数据跨境):** 新加坡、日本、澳大利亚和东南亚多国对数据跨境传输有相关规则；本地代理可以减少发送到云端的数据，但各国、各行业要求不同，请逐一核实。',
-            '**企业部署(多地区):** 银行、保险、医疗集团和律师事务所有跨地区使用本地代理并配合Prometheus/Grafana监控的做法。合规不能仅靠工具选择实现，仍需机构自身评估。',
+            '**企业部署(多地区):** 银行、保险、医疗集团和律师事务所有跨地区使用本地代理并配合Prometheus/Grafana监控的做法。合规不能仅靠工具选择实现，仍需机构自身评估。另请参阅：[Ollama最新版本2026](/zh/local-llms/top-open-source-models-ollama)。',
           ],
         },
         faqSection: {

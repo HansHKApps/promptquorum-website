@@ -994,7 +994,7 @@ schema: {
             '- Llama 3.1 8B: "Velocidade = distância / tempo = 100 km / 2 horas = 50 km/h." Mostra o procedimento -- melhor para depuração.',
             '- Mistral: "100 km em 2 horas equivale a 50 km/h." Conciso e correto.',
             '- Qwen3: "O trem percorre 100 km em 2 horas, portanto velocidade = 50 km/h." Estruturado e correto.',
-            'Os três produzem respostas corretas; Llama 3.1 8B mostra os passos de raciocínio -- útil para tarefas de programação e análise.',
+            'Os três produzem respostas corretas; Llama 3.1 8B mostra os passos de raciocínio -- útil para tarefas de programação e análise. Veja também: [Melhores LLMs locais para programar em 2026](/pt/local-llms/best-local-llms-for-coding).',
           ],
         },
         reasoning: {
@@ -1025,7 +1025,7 @@ schema: {
           title: 'Quais são as melhores alternativas econômicas abaixo de 4 GB de VRAM?',
           content: [
             '**Se você tem 8 GB de VRAM, use um modelo 7B -- não reduza para Phi 2.7B ou TinyLlama, a menos que 4 GB seja seu limite absoluto.**',
-            '**Phi 2.7B (Microsoft):** 4 GB de VRAM, 20 tok/s. Surpreendentemente capaz para 2.7B -- 45% MATH, 55% seguimento de instruções. Limitações: apenas inglês, raciocínio fraco.',
+            '**Phi 2.7B (Microsoft):** 4 GB de VRAM, 20 tok/s. Surpreendentemente capaz para 2.7B -- 45% MATH, 55% seguimento de instruções. Limitações: apenas inglês, raciocínio fraco. Veja também: [Q4 vs Q5 vs Q8](/pt/local-llms/quantization-levels-comparison).',
             '**Veredicto:** Sempre escolha um modelo 7B (Llama 3.1 8B, Mistral ou Qwen3) em vez de um modelo 2.7B quando houver 8 GB de VRAM disponíveis. A diferença de qualidade é substancial.',
           ],
         },

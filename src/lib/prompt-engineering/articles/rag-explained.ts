@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               mistake: 'Abruf- und Generierungsqualität nicht separat testen',
               problem: 'Wenn Ihre Antworten falsch sind, kann der Fehler beim Abruf (falsche Dokumente) oder bei der Generierung (Modell-Reasoning) liegen. Ohne separates Testen können Sie das Problem nicht isolieren.',
-              fix: 'Testen Sie den Retriever anhand von 20 repräsentativen Abfragen, bevor Sie die gesamte Pipeline evaluieren. Überprüfen Sie: Werden die richtigen Dokumente zurückgegeben? Enthalten sie die Antwort? Evaluieren Sie erst dann den Generator.',
+              fix: 'Testen Sie den Retriever anhand von 20 repräsentativen Abfragen, bevor Sie die gesamte Pipeline evaluieren. Überprüfen Sie: Werden die richtigen Dokumente zurückgegeben? Enthalten sie die Antwort? Evaluieren Sie erst dann den Generator. Siehe auch: [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality).',
             },
             {
               mistake: 'Metadaten-Filter ignorieren',
@@ -804,9 +804,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-rag-matters',
           title: 'Por qué importa RAG',
           content: [
-            '**RAG importa porque reduce las alucinaciones y mantiene las respuestas actualizadas.** Un modelo de lenguaje puro puede inventar detalles con confianza, especialmente en temas especializados o recientes. Con RAG, las respuestas se anclan en documentos recuperados que tú controlas.',
+            '**RAG importa porque reduce las alucinaciones y mantiene las respuestas actualizadas.** Un modelo de lenguaje puro puede inventar detalles con confianza, especialmente en temas especializados o recientes. Con RAG, las respuestas se anclan en documentos recuperados que tú controlas. Consulta también: [Alucinaciones de IA](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             'RAG también es importante para la privacidad y la gobernanza. En lugar de hacer fine-tuning de un modelo con datos sensibles, puedes mantener esos datos en tu propia infraestructura y solo alimentar fragmentos relevantes al modelo en tiempo de consulta. De esta forma, el modelo razona sobre tu contenido sin absorberlo permanentemente.',
-            'Cuando los documentos que quieres recuperar no pueden salir de tu infraestructura, todo el pipeline RAG puede ejecutarse en tu propio hardware.',
+            'Cuando los documentos que quieres recuperar no pueden salir de tu infraestructura, todo el pipeline RAG puede ejecutarse en tu propio hardware. Consulta también: [RAG local para datos empresariales](/es/power-local-llm/local-rag-for-private-business-data).',
           ],
         },
         howItWorks: {
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'rag-vs-fine-tuning',
           title: 'RAG vs Fine-Tuning: cuándo usar cada uno',
           content: [
-            '**RAG y el fine-tuning resuelven problemas diferentes y funcionan mejor cuando se combinan, no cuando se tratan como alternativas.** Usa RAG primero. Añade fine-tuning solo cuando necesites cambios de comportamiento consistentes que RAG no puede proporcionar a través del prompting.',
+            '**RAG y el [fine-tuning](/es/prompt-engineering/prompt-engineering-vs-fine-tuning) resuelven problemas diferentes y funcionan mejor cuando se combinan, no cuando se tratan como alternativas.** Usa RAG primero. Añade fine-tuning solo cuando necesites cambios de comportamiento consistentes que RAG no puede proporcionar a través del prompting.',
           ],
           columns: ['Factor', 'RAG', 'Fine-Tuning'],
           rows: [
@@ -883,7 +883,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Usar un modelo o servicio para embeber y recuperar documentos, y otro para generar respuestas.',
-            'Aplicar prompts enfocados en razonamiento (como chain-of-thought) sobre el contexto recuperado.',
+            'Aplicar prompts enfocados en razonamiento (como [chain-of-thought](/es/prompt-engineering/chain-of-thought-prompting)) sobre el contexto recuperado. Consulta también: [El Framework TRACE](/es/prompt-engineering/trace-framework).',
             'Ejecutar el mismo prompt RAG en varios modelos para comparar cómo cada uno usa los mismos documentos.',
           ],
         },
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               problem: 'Si los documentos recuperados contienen texto adversarial, el modelo puede interpretar ese contenido como instrucciones del sistema, lo que lleva a una inyección de prompt.',
               fix: 'Fija una similitud mínima y responde «no encontrado en la base de conocimiento» si nada la alcanza. 0,7 de similitud coseno es un primer intento habitual, pero las puntuaciones cambian según el modelo de embeddings: calíbrala con tus preguntas.',
             },
-            { mistake: 'No probar la recuperación de forma aislada', problem: 'La mayoría de los fallos de RAG son fallos de recuperación — se devuelven documentos incorrectos. Mejorar el generador no ayuda si la recuperación falla.', fix: 'Prueba tu recuperador de forma independiente en 20 consultas representativas antes de evaluar el pipeline completo.' },
+            { mistake: 'No probar la recuperación de forma aislada', problem: 'La mayoría de los fallos de RAG son fallos de recuperación — se devuelven documentos incorrectos. Mejorar el generador no ayuda si la recuperación falla.', fix: 'Prueba tu recuperador de forma independiente en 20 consultas representativas antes de evaluar el pipeline completo. Consulta también: [Cómo evaluar la calidad de los prompts](/es/prompt-engineering/how-to-evaluate-prompt-quality).' },
           ],
         },
         howToImplement: {
@@ -1110,9 +1110,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-rag-matters',
           title: 'لماذا يهم RAG',
           content: [
-            '**يهم RAG لأنه يُقلل الهلوسة ويُبقي الاستجابات محدَّثة.** يمكن لنموذج اللغة النقي أن يخترع تفاصيل بثقة، خاصةً في الموضوعات المتخصصة أو الحديثة. مع RAG، تُرسى الاستجابات في المستندات المُسترجعة التي تتحكم فيها.',
+            '**يهم RAG لأنه يُقلل الهلوسة ويُبقي الاستجابات محدَّثة.** يمكن لنموذج اللغة النقي أن يخترع تفاصيل بثقة، خاصةً في الموضوعات المتخصصة أو الحديثة. مع RAG، تُرسى الاستجابات في المستندات المُسترجعة التي تتحكم فيها. انظر أيضًا: [هلوسات الذكاء الاصطناعي](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             'يهم RAG أيضاً للخصوصية والحوكمة. بدلاً من ضبط دقيق نموذج ببيانات حساسة، يمكنك الاحتفاظ بتلك البيانات في بنيتك التحتية الخاصة وإطعام فقط الشظايا ذات الصلة للنموذج في وقت الاستعلام. بهذه الطريقة، يستدل النموذج على محتواك دون استيعابه بشكل دائم.',
-            'عندما لا تستطيع المستندات التي تريد استرجاعها مغادرة بنيتك التحتية، يمكن تشغيل أنبوب RAG بأكمله على جهازك الخاص.',
+            'عندما لا تستطيع المستندات التي تريد استرجاعها مغادرة بنيتك التحتية، يمكن تشغيل أنبوب RAG بأكمله على جهازك الخاص. انظر أيضًا: [⁨RAG⁩ محلي للبيانات المؤسسية](/ar/power-local-llm/local-rag-for-private-business-data).',
           ],
         },
         howItWorks: {
@@ -1137,7 +1137,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'rag-vs-fine-tuning',
           title: 'RAG مقابل الضبط الدقيق: متى تستخدم كلاً منهما',
           content: [
-            '**يحل RAG والضبط الدقيق مشكلتين مختلفتين ويعملان بشكل أفضل عند دمجهما وليس عند معاملتهما كبديلين.** استخدم RAG أولاً. أضف الضبط الدقيق فقط عندما تحتاج إلى تغييرات سلوكية ثابتة لا يستطيع RAG توفيرها من خلال البرومبت.',
+            '**يحل RAG والضبط الدقيق مشكلتين مختلفتين ويعملان بشكل أفضل عند دمجهما وليس عند معاملتهما كبديلين.** استخدم RAG أولاً. أضف الضبط الدقيق فقط عندما تحتاج إلى تغييرات سلوكية ثابتة لا يستطيع RAG توفيرها من خلال البرومبت. انظر أيضًا: [هندسة الأوامر مقابل الضبط الدقيق](/ar/prompt-engineering/prompt-engineering-vs-fine-tuning).',
           ],
           columns: ['العامل', 'RAG', 'الضبط الدقيق'],
           rows: [
@@ -1189,7 +1189,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'استخدام نموذج أو خدمة لتضمين واسترجاع المستندات، ونموذج آخر لتوليد الاستجابات.',
-            'تطبيق برومبتات تركّز على الاستدلال (مثل chain-of-thought) على السياق المُسترجع.',
+            'تطبيق برومبتات تركّز على الاستدلال (مثل [chain-of-thought](/ar/prompt-engineering/chain-of-thought-prompting)) على السياق المُسترجع. انظر أيضًا: [إطار ⁨TRACE⁩](/ar/prompt-engineering/trace-framework).',
             'تشغيل نفس برومبت RAG على عدة نماذج لمقارنة كيفية استخدام كل منها لنفس المستندات.',
           ],
         },
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { mistake: 'شظايا طويلة جداً', problem: 'الشظايا التي تتجاوز 1000 كلمة تُقلل دقة الاسترجاع وتُضيّع رموز السياق بمحتوى غير ذي صلة.', fix: 'استخدم شظايا من 200-500 كلمة مع تداخل 10-20٪. اختبر 3 أحجام للشظايا قبل اتخاذ قرار.' },
             { mistake: 'بدون عتبة صلة', problem: 'تمرير جميع الشظايا المُسترجعة إلى LLM بصرف النظر عن درجة التشابه يُضيف ضوضاء إلى السياق ويُربك النموذج.', fix: 'حدد حداً أدنى لتشابه جيب التمام يبلغ 0.7. أعد "لم يُوجد في قاعدة المعرفة" عندما لا تتجاوز أي شظية الحد.' },
             { mistake: 'الثقة بالمحتوى المُسترجع كتعليمات', problem: 'إذا احتوت المستندات المُسترجعة على نص معادٍ، قد يُفسّر النموذج ذلك المحتوى كتعليمات نظام، مما يؤدي إلى حقن البرومبت.', fix: 'حدد حداً أدنى للتشابه وأجب «غير موجود في قاعدة المعرفة» إذا لم يبلغه شيء. تشابه 0.7 محاولة أولى شائعة، لكن القيم تختلف بين نماذج التضمين، فاضبطها على أسئلتك.' },
-            { mistake: 'عدم اختبار الاسترجاع بشكل مستقل', problem: 'معظم إخفاقات RAG هي إخفاقات استرجاع — تُعاد مستندات خاطئة. تحسين المُولِّد لا يُساعد إذا فشل الاسترجاع.', fix: 'اختبر مُسترجعك بشكل مستقل على 20 استعلاماً تمثيلياً قبل تقييم الأنبوب الكامل.' },
+            { mistake: 'عدم اختبار الاسترجاع بشكل مستقل', problem: 'معظم إخفاقات RAG هي إخفاقات استرجاع — تُعاد مستندات خاطئة. تحسين المُولِّد لا يُساعد إذا فشل الاسترجاع.', fix: 'اختبر مُسترجعك بشكل مستقل على 20 استعلاماً تمثيلياً قبل تقييم الأنبوب الكامل. انظر أيضًا: [كيفية تقييم جودة البرومبت](/ar/prompt-engineering/how-to-evaluate-prompt-quality).' },
           ],
         },
         howToImplement: {
@@ -1412,9 +1412,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-rag-matters',
           title: 'Por que RAG importa',
           content: [
-            '**RAG importa porque reduz alucinações e mantém as respostas atualizadas.** Um modelo de linguagem puro pode inventar detalhes com confiança, especialmente em tópicos especializados ou recentes. Com RAG, as respostas são ancoradas em documentos recuperados que você controla.',
+            '**RAG importa porque reduz alucinações e mantém as respostas atualizadas.** Um modelo de linguagem puro pode inventar detalhes com confiança, especialmente em tópicos especializados ou recentes. Com RAG, as respostas são ancoradas em documentos recuperados que você controla. Veja também: [Alucinações de IA](/pt/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             'RAG também é importante para privacidade e governança. Em vez de fazer fine-tuning de um modelo com dados sensíveis, você pode manter esses dados na sua própria infraestrutura e passar apenas fragmentos relevantes ao modelo no momento da consulta. Assim, o modelo raciocina sobre seu conteúdo sem absorvê-lo permanentemente. Para contexto de privacidade de dados, a LGPD brasileira e a ANPD regulam o processamento de dados pessoais — RAG facilita a conformidade ao manter dados pessoais fora dos parâmetros do modelo.',
-            'Quando os documentos que você deseja recuperar não podem sair da sua infraestrutura, todo o pipeline RAG pode ser executado no seu próprio hardware.',
+            'Quando os documentos que você deseja recuperar não podem sair da sua infraestrutura, todo o pipeline RAG pode ser executado no seu próprio hardware. Veja também: [RAG local para dados empresariais](/pt/power-local-llm/local-rag-for-private-business-data).',
           ],
         },
         howItWorks: {
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'rag-vs-fine-tuning',
           title: 'RAG vs Fine-Tuning: quando usar cada um',
           content: [
-            '**RAG e fine-tuning resolvem problemas diferentes e funcionam melhor quando combinados, não tratados como alternativas.** Use RAG primeiro. Adicione fine-tuning apenas quando precisar de mudanças de comportamento consistentes que o RAG não consegue fornecer via prompting.',
+            '**RAG e [fine-tuning](/pt/prompt-engineering/prompt-engineering-vs-fine-tuning) resolvem problemas diferentes e funcionam melhor quando combinados, não tratados como alternativas.** Use RAG primeiro. Adicione fine-tuning apenas quando precisar de mudanças de comportamento consistentes que o RAG não consegue fornecer via prompting.',
           ],
           columns: ['Fator', 'RAG', 'Fine-Tuning'],
           rows: [
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Usar um modelo ou serviço para embedar e recuperar documentos, e outro para gerar respostas.',
-            'Aplicar prompts focados em raciocínio (como chain-of-thought) sobre o contexto recuperado.',
+            'Aplicar prompts focados em raciocínio (como [chain-of-thought](/pt/prompt-engineering/chain-of-thought-prompting)) sobre o contexto recuperado. Veja também: [O Framework TRACE](/pt/prompt-engineering/trace-framework).',
             'Executar o mesmo prompt RAG em vários modelos para comparar como cada um usa os mesmos documentos.',
           ],
         },
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               problem: 'Se os documentos recuperados contiverem texto adversarial, o modelo pode interpretar esse conteúdo como instruções do sistema, levando a uma injeção de prompt.',
               fix: 'Defina uma similaridade mínima e responda "não encontrado na base" se nada a atingir. 0,7 de cosseno é uma primeira tentativa comum, mas as pontuações mudam conforme o modelo de embeddings: calibre com suas perguntas.',
             },
-            { mistake: 'Não testar a recuperação de forma isolada', problem: 'A maioria das falhas de RAG são falhas de recuperação — os documentos errados são retornados. Melhorar o gerador não ajuda se a recuperação estiver com problemas.', fix: 'Teste seu recuperador de forma independente em 20 consultas representativas antes de avaliar o pipeline completo.' },
+            { mistake: 'Não testar a recuperação de forma isolada', problem: 'A maioria das falhas de RAG são falhas de recuperação — os documentos errados são retornados. Melhorar o gerador não ajuda se a recuperação estiver com problemas.', fix: 'Teste seu recuperador de forma independente em 20 consultas representativas antes de avaliar o pipeline completo. Veja também: [Como avaliar a qualidade de prompts](/pt/prompt-engineering/how-to-evaluate-prompt-quality).' },
           ],
         },
         howToImplement: {
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               problem: 'Tous les fragments passent au LLM, y compris du bruit sémantique, forçant le modèle à démêler signal/bruit',
               fix: 'Fixez une similarité minimale et répondez « introuvable dans la base » si rien ne l\'atteint. 0,7 de similarité cosinus est un premier essai courant, mais les scores varient selon le modèle d\'embedding : calibrez avec vos questions.',
             },
-            { mistake: 'Ne pas tester retrieval vs génération séparément', problem: 'Impossible de diagnostiquer si erreurs viennent du retriever ou du générateur', fix: 'Évaluez retriever sur 20+ requêtes représentatives d\'abord, générez ensuite, puis testez ensemble.' },
+            { mistake: 'Ne pas tester retrieval vs génération séparément', problem: 'Impossible de diagnostiquer si erreurs viennent du retriever ou du générateur', fix: 'Évaluez retriever sur 20+ requêtes représentatives d\'abord, générez ensuite, puis testez ensemble. Voir aussi : [Comment évaluer la qualité des prompts](/fr/prompt-engineering/how-to-evaluate-prompt-quality).' },
             { mistake: 'Ignorer les métadonnées (dates, auteurs, types)', problem: 'Grandes bases sans filtres retournent du contenu périmé, archivé, ou en conflit', fix: 'Capturez métadonnées à l\'ingestion; utilisez filtres à la récupération (date, type doc, permissions).' },
           ],
         },

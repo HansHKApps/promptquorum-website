@@ -1174,7 +1174,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Cómo escribir prompts para tareas de enseñanza',
           content: [
             '**Un prompt docente estructurado (curso, materia, objetivo, conocimientos previos, tiempo y formato) produce un borrador mucho más útil; uno sin estructura da un texto genérico que exige mucha revisión. Revisa siempre la salida antes de la clase.**',
-            'El prompt engineering es la práctica de crear instrucciones precisas y estructuradas que guíen la salida de la IA. Para los docentes, la diferencia entre una salida de IA útil e inútil está casi siempre en la especificidad del prompt, no en la capacidad del modelo.',
+            'El [prompt engineering](/es/prompt-engineering/what-is-prompt-engineering) es la práctica de crear instrucciones precisas y estructuradas que guíen la salida de la IA. Para los docentes, la diferencia entre una salida de IA útil e inútil está casi siempre en la especificidad del prompt, no en la capacidad del modelo.',
           ],
           snippets: [
             { type: 'in-plain-terms', text: 'Piensa en los prompts de IA como recetas: los prompts vagos ("haz algo delicioso") producen resultados inconsistentes; los prompts detallados ("hornea un pastel de chocolate a 175°C durante 35 minutos con chocolate negro") producen resultados fiables.' },
@@ -1559,7 +1559,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'كيفية كتابة برومبتات لمهام التدريس',
           content: [
             '**البرومبت المنظم (الصف والمادة والهدف والمعرفة السابقة والوقت وصيغة المخرج) يعطي مسودة أقرب بكثير للاستخدام؛ والبرومبت غير المنظم يعطي نصاً عاماً يحتاج تعديلاً كبيراً. راجع كل مخرج قبل الحصة.**',
-            'هندسة البرومبت هي ممارسة إنشاء تعليمات دقيقة ومنظمة تُرشد مخرجات الذكاء الاصطناعي. للمعلمين، الفرق بين مخرج ذكاء اصطناعي مفيد وغير مفيد يكمن تقريباً دائماً في تحديد البرومبت وليس في قدرة النموذج.',
+            'هندسة البرومبت هي ممارسة إنشاء تعليمات دقيقة ومنظمة تُرشد مخرجات الذكاء الاصطناعي. للمعلمين، الفرق بين مخرج ذكاء اصطناعي مفيد وغير مفيد يكمن تقريباً دائماً في تحديد البرومبت وليس في قدرة النموذج. انظر أيضًا: [ما هي هندسة الطلبات؟](/ar/prompt-engineering/what-is-prompt-engineering).',
           ],
           snippets: [
             { type: 'in-plain-terms', text: 'فكّر في برومبتات الذكاء الاصطناعي كوصفات: البرومبتات الغامضة ("اصنع شيئاً لذيذاً") تُنتج نتائج غير متسقة؛ البرومبتات المفصّلة ("اخبز كعكة شوكولاتة على 175 درجة لمدة 35 دقيقة بشوكولاتة داكنة") تُنتج نتائج موثوقة.' },
@@ -3222,7 +3222,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '如何为教学任务编写提示词',
           content: [
             '**结构化提示词的五个要素产生可预测的、高质量的教学AI输出：** 角色（「你是一位有15年经验的高中化学教师」）、目标（「创建一个关于分子键的引入课程」）、学生背景（「适合11年级，包括2名有学习障碍的学生」）、约束条件（「避免方程——侧重概念」）和输出格式（「Markdown大纲，包括引入钩子、主要概念、检查理解问题」）。',
-            '不含这五个要素的提示词导致通用、不适用的输出。例如，「为生物学创建一个课程」可能产生一个包含26个科目的100页教材。「为11年级生物学创建一个90分钟的课程，关于光合作用，包括15分钟的动手活动、概念检查问题和差异化练习集（高级和基础读者版本）」产生有针对性的、立即可用的教学资源。',
+            '不含这五个要素的提示词导致通用、不适用的输出。例如，「为生物学创建一个课程」可能产生一个包含26个科目的100页教材。「为11年级生物学创建一个90分钟的课程，关于光合作用，包括15分钟的动手活动、概念检查问题和差异化练习集（高级和基础读者版本）」产生有针对性的、立即可用的教学资源。另请参阅：[什么是提示工程？](/zh/prompt-engineering/what-is-prompt-engineering)。',
             '整个学年使用一致的提示词框架,能让学生知道预期、输出保持一致,并把AI使用变成教学流程的一部分。',
           ],
         },

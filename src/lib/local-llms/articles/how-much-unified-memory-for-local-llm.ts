@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**16GB:** apenas modelos de 7–8B (Llama 3.1 8B Q4 = ~5GB). Muito restrito para uso regular.',
           '**36GB:** 13B com conforto. 32B Q4 no limite (20GB + 8GB para o macOS = 28GB). Mínimo recomendado.',
           '**64GB:** 32B Q5 com conforto. 70B Q3 no limite. Deve cobrir os tamanhos de modelo deste guia pelos próximos um ou dois anos, se os modelos continuarem crescendo no ritmo atual.',
-          '**128GB:** 70B Q5 com conforto. Mais margem para contexto e vários modelos.',
+          '**128GB:** [70B Q5](/pt/local-llms/running-70b-models-apple-silicon-m5-max) com conforto. Mais margem para contexto e vários modelos.',
           'Você não pode atualizar a memória depois da compra — compre o máximo que puder pagar.',
         ],
       },

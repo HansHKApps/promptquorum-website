@@ -2403,7 +2403,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       howToChoose: {
         id: 'how-to-choose',
         title: 'كيف تختار البيئة المناسبة لمهمتك',
-        content: '**اختر البيئة بناءً على طبيعة مهمتك الأساسية وميزانيتك ومتطلبات الخصوصية.**',
+        content: '**اختر البيئة بناءً على طبيعة مهمتك الأساسية وميزانيتك ومتطلبات الخصوصية.**. انظر أيضًا: [كيفية تقييم جودة البرومبت](/ar/prompt-engineering/how-to-evaluate-prompt-quality). انظر أيضًا: [مراجعة Cline](/ar/power-local-llm/cline-review). انظر أيضًا: [مراجعة Aider](/ar/power-local-llm/aider-review).',
         numberedItems: [
           '**إذا كنت تكتب الكود أساساً:** ابدأ بـ Grok Build (من $8 شهرياً) أو VS Code + Cline (مجاني).',
           '**لاختبار GPT سريعاً:** استخدم OpenAI Playground.',

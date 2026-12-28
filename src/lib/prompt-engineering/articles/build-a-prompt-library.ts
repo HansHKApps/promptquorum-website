@@ -551,7 +551,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Was ist eine Prompt-Bibliothek?',
       content: [
         'Eine Prompt-Bibliothek ist eine strukturierte, durchsuchbare Sammlung von Prompts, die Ihr Team als eine centrale Quelle der Wahrheit verwaltet. Jeder Prompt ist ein Datensatz mit Metadaten (Titel, Besitzer, Version, Tags, getestete Modelle), nicht nur Text in einem Dokument.',
-        'Die Bibliothek lebt irgendwo — in einem Git-Repo, einer Notion-Datenbank, Airtable, einer Google Sheet oder einer Prompt-Management-Plattform wie PromptHub. Das Wichtigste: Sie ist durchsuchbar, versioniert und mit Team-Zugriff geteilt.',
+        'Die Bibliothek lebt irgendwo — in einem Git-Repo, einer Notion-Datenbank, Airtable, einer Google Sheet oder einer Prompt-Management-Plattform wie PromptHub. Das Wichtigste: Sie ist durchsuchbar, versioniert und mit Team-Zugriff geteilt. Siehe auch: [So optimierst du Prompts](/de/prompt-engineering/fundamentals-of-prompt-optimization).',
         'Das Ziel: Ihr Team spart Zeit (Prompts nicht neu erfinden), onboardet schneller (neue Mitarbeiter nutzen bewährte Prompts statt bei null anzufangen), und verhindert Qualitätsverlust (schlechte Prompts werden aussortiert, gute werden verbessert).',
       ],
       callouts: [
@@ -822,7 +822,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       content: 'Versionierung ist das Rückgrat einer funktionierenden Bibliothek. Ohne explizite Versionen passiert folgendes: Jemand ändert einen Prompt, bricht unbeabsichtigt ein Production System, und niemand weiß warum.',
       items: [
         '**v1.0**: Erste stabile Version. Production ready. Hat getestete Ergebnisse.',
-        '**v1.1**: Minor-Verbesserung. Gleiche Logik, bessere Ergebnisse (z.B. "v1.1: +2 Examples zur Halluzination-Reduktion").',
+        '**v1.1**: Minor-Verbesserung. Gleiche Logik, bessere Ergebnisse (z.B. "v1.1: +2 Examples zur Halluzination-Reduktion"). Siehe auch: [Prompts über mehrere Modelle testen](/de/prompt-engineering/how-to-test-prompts-across-models).',
         '**v2.0**: Major-Überarbitung. Änderung der Logik, Input-Variablen, oder Output-Format. Große Versionen sind selten.',
         '**Change Notes**: Immer dokumentieren WAS sich geändert hat ("Bessere Customer Tone durch Style Guide hinzufügt") — nicht nur "updated".',
         '**Rollback-Möglich**: Keep alte Versionen zugänglich. Wenn v1.1 besser nicht läuft, rollback zu v1.0.',
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Qué es una biblioteca de prompts (y qué no es)?',
           content: [
             '**Una biblioteca de prompts es un repositorio estructurado de prompts, cada uno con un propósito definido, entradas y salida esperada; no es solo una larga lista de prompts interesantes copiados de internet.**',
-            'Cada entrada debe leerse más como una pequeña herramienta que como un fragmento de texto. Piénsalo como una tarjeta de receta: una persona prueba la plantilla del prompt con 3–5 entradas reales, documenta lo que funciona y la publica para el equipo. Un registro de prompt útil típicamente incluye:',
+            'Cada entrada debe leerse más como una pequeña herramienta que como un fragmento de texto. Piénsalo como una tarjeta de receta: una persona prueba la plantilla del prompt con 3–5 entradas reales, documenta lo que funciona y la publica para el equipo. Un registro de prompt útil típicamente incluye:. Consulta también: [Cómo optimizar prompts](/es/prompt-engineering/fundamentals-of-prompt-optimization).',
           ],
           items: [
             'Un título claro ("Resumir entrevistas con partes interesadas en riesgos y acciones").',
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Por qué debería tu equipo construir una biblioteca de prompts?',
           content: [
             '**Una biblioteca de prompts ahorra tiempo, reduce la variabilidad entre personas y te da un lugar seguro para refinar prompts en lugar de perderlos en registros de chat privados.**',
-            'Cuando un colega descubre el enfoque correcto de chain-of-thought para una tarea, ese conocimiento desaparece sin una biblioteca. Con una, se acumula. Beneficios típicos:',
+            'Cuando un colega descubre el enfoque correcto de chain-of-thought para una tarea, ese conocimiento desaparece sin una biblioteca. Con una, se acumula. Beneficios típicos:. Consulta también: [Chain-of-Thought Prompting](/es/prompt-engineering/chain-of-thought-prompting).',
           ],
           items: [
             'Velocidad: Las personas empiezan desde una plantilla probada, no desde una caja en blanco.',
@@ -1080,7 +1080,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           numberedItems: [
             'Empieza con casos de uso reales y de alto valor: Elige 3–5 tareas repetitivas donde la IA ya ayuda (resúmenes de reuniones, respuestas de soporte, comentarios de revisión de código, borradores de campaña).',
             'Captura los prompts que ya funcionan: Durante una a dos semanas, cada vez que obtengas un gran resultado, guárdalo en una sección de "bandeja de entrada". Céntrate solo en prompts usados más de una vez con salida consistentemente buena.',
-            'Normaliza en una plantilla estándar: Reescribe cada buen prompt con título claro, objetivo, cuerpo del prompt, marcadores de posición, etiquetas, propietario y versión.',
+            'Normaliza en una plantilla estándar: Reescribe cada buen prompt con título claro, objetivo, cuerpo del prompt, marcadores de posición, etiquetas, propietario y versión. Consulta también: [Controla la salida](/es/prompt-engineering/control-the-output).',
             'Organiza por tarea, no por modelo: Agrupa los prompts por lo que te ayudan a hacer (resumir, planificar, analizar, generar, revisar código). Los detalles del modelo pertenecen a los metadatos.',
             'Añade propiedad y revisión mínima: Asigna una persona responsable de cada categoría. Revisan prompts nuevos o modificados rápidamente para claridad y adecuación antes de marcarlos como "Aprobado".',
             'Revisa y poda regularmente: En una cadencia mensual, observa los patrones de uso, los prompts raramente usados, y los lugares donde la gente sigue editando el mismo prompt ad-hoc.',
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Versiona los prompts explícitamente: Usa un esquema simple como v1.0 – v1.1. Añade una nota de cambio de una línea (ej. "v1.1 – añadido formato de salida JSON; reducidas alucinaciones para fechas").',
-            'Adjunta casos de prueba a los prompts importantes: Para prompts de alto impacto, mantén 3–5 entradas de prueba y patrones de salida esperados. Después de editar o cambiar modelos, ejecuta esas pruebas.',
+            'Adjunta casos de prueba a los prompts importantes: Para prompts de alto impacto, mantén 3–5 entradas de prueba y patrones de salida esperados. Después de editar o cambiar modelos, ejecuta esas pruebas. Consulta también: [Cómo probar prompts entre modelos](/es/prompt-engineering/how-to-test-prompts-across-models).',
             'Rastrea el uso y los comentarios: Incluso un simple sistema de "estrellas" o comentario te ayuda a ver qué prompts funcionan y cuáles necesitan atención.',
             'Planifica para la reversión: Siempre mantén la versión anterior accesible para que puedas revertir si es necesario.',
             'Retira los prompts intencionalmente: Cuando un prompt está desactualizado, márcalo como Obsoleto y explica por qué, para que la gente sepa no usarlo.',
@@ -1323,7 +1323,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ما هي مكتبة التعليمات (وما ليست كذلك)؟',
           content: [
             '**مكتبة التعليمات هي مستودع منظم للتعليمات، كل منها بغرض محدد ومدخلات ومخرجات متوقعة؛ ليست مجرد قائمة طويلة من التعليمات المثيرة المنسوخة من الإنترنت.**',
-            'يجب أن تُقرأ كل إدخال أشبه بأداة صغيرة من قطعة نصية. فكِّر فيه كبطاقة وصفة: يختبر شخص قالب التعليمة مع 3 إلى 5 مدخلات حقيقية، يوثِّق ما يجدي ويُنشره للفريق. سجل التعليمة المفيد يتضمن عادةً:',
+            'يجب أن تُقرأ كل إدخال أشبه بأداة صغيرة من قطعة نصية. فكِّر فيه كبطاقة وصفة: يختبر شخص قالب التعليمة مع 3 إلى 5 مدخلات حقيقية، يوثِّق ما يجدي ويُنشره للفريق. سجل التعليمة المفيد يتضمن عادةً:. انظر أيضًا: [كيفية تحسين الموجّهات](/ar/prompt-engineering/fundamentals-of-prompt-optimization).',
           ],
           items: [
             'عنوان واضح ("تلخيص مقابلات أصحاب المصلحة في المخاطر والإجراءات").',
@@ -1349,7 +1349,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'لماذا يجب على فريقك بناء مكتبة تعليمات؟',
           content: [
             '**مكتبة التعليمات توفِّر الوقت وتُقلِّل التباين بين الأشخاص وتمنحك مكانًا آمنًا لتحسين التعليمات بدلًا من فقدانها في سجلات المحادثة الخاصة.**',
-            'حين يكتشف زميل النهج الصحيح لسلسلة التفكير لمهمة ما، هذه المعرفة تختفي بدون مكتبة. معها، تتراكم. الفوائد النموذجية:',
+            'حين يكتشف زميل النهج الصحيح لسلسلة التفكير لمهمة ما، هذه المعرفة تختفي بدون مكتبة. معها، تتراكم. الفوائد النموذجية:. انظر أيضًا: [توجيه سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting).',
           ],
           items: [
             'السرعة: يبدأ الناس من قالب مختبر، لا من صندوق فارغ.',
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           numberedItems: [
             'ابدأ بحالات الاستخدام الحقيقية عالية القيمة: اختَر 3 إلى 5 مهام متكررة حيث الذكاء الاصطناعي يساعد بالفعل (ملخصات الاجتماعات وردود الدعم وتعليقات مراجعة الكود ومسودات الحملات).',
             'التقط التعليمات التي تجدي بالفعل: خلال أسبوع إلى أسبوعين، في كل مرة تحصل فيها على نتيجة رائعة، احفظها في قسم "صندوق الوارد". ركِّز فقط على التعليمات المستخدمة أكثر من مرة بمخرجات جيدة باستمرار.',
-            'طبِّعها في قالب قياسي: أعِد كتابة كل تعليمة جيدة بعنوان واضح وهدف وجسم تعليمة وعناصر نائبة وعلامات ومالك ونسخة.',
+            'طبِّعها في قالب قياسي: أعِد كتابة كل تعليمة جيدة بعنوان واضح وهدف وجسم تعليمة وعناصر نائبة وعلامات ومالك ونسخة. انظر أيضًا: [التحكم في المخرجات](/ar/prompt-engineering/control-the-output).',
             'نظِّم حسب المهمة وليس النموذج: جمِّع التعليمات حسب ما تساعدك على القيام به (تلخيص وتخطيط وتحليل وتوليد ومراجعة كود). تفاصيل النموذج تنتمي إلى معادن البيانات.',
             'أضف ملكية ومراجعة دنيا: عيِّن شخصًا مسؤولًا لكل فئة. يراجع التعليمات الجديدة أو المعدَّلة بسرعة للوضوح والملاءمة قبل وضع علامة "معتمدة".',
             'راجع واقلِّص بانتظام: في دورة شهرية، انظر إلى أنماط الاستخدام والتعليمات نادرة الاستخدام والأماكن التي يواصل الناس تعديل نفس التعليمة بشكل مخصص.',
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'أصدِر التعليمات نسخًا صراحةً: استخدم مخططًا بسيطًا مثل v1.0 إلى v1.1. أضف ملاحظة تغيير من سطر واحد (مثل "v1.1 – أضيف تنسيق مخرجات JSON؛ قُلِّلت الهلوسة للتواريخ").',
-            'أرفق حالات اختبار بالتعليمات المهمة: للتعليمات عالية التأثير، احتفظ بـ 3 إلى 5 مدخلات اختبار وأنماط مخرجات متوقعة. بعد التحرير أو تغيير النماذج، شغِّل تلك الاختبارات.',
+            'أرفق حالات اختبار بالتعليمات المهمة: للتعليمات عالية التأثير، احتفظ بـ 3 إلى 5 مدخلات اختبار وأنماط مخرجات متوقعة. بعد التحرير أو تغيير النماذج، شغِّل تلك الاختبارات. انظر أيضًا: [كيفية اختبار البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models).',
             'تتبَّع الاستخدام والتغذية الراجعة: حتى نظام "نجوم" أو تعليق بسيط يساعدك على رؤية التعليمات التي تجدي وأيها يحتاج اهتمامًا.',
             'خطِّط للتراجع: احتفظ دائمًا بالإصدار السابق في متناول اليد حتى تتمكن من التراجع إذا لزم.',
             'اسحب التعليمات بقصد: حين تكون تعليمة ما قديمة، ضَعْ عليها علامة متقادمة واشرح لماذا، حتى يعرف الناس عدم استخدامها.',
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'O que é uma biblioteca de prompts (e o que não é)?',
           content: [
             '**Uma biblioteca de prompts é um repositório estruturado de prompts, cada um com um propósito definido, entradas e saída esperada; não é apenas uma longa lista de prompts interessantes copiados da internet.**',
-            'Cada entrada deve ser lida mais como uma pequena ferramenta do que como um trecho de texto. Pense nisso como um cartão de receita: uma pessoa testa o modelo de prompt com 3–5 entradas reais, documenta o que funciona e publica para a equipe. Um registro de prompt útil normalmente inclui:',
+            'Cada entrada deve ser lida mais como uma pequena ferramenta do que como um trecho de texto. Pense nisso como um cartão de receita: uma pessoa testa o modelo de prompt com 3–5 entradas reais, documenta o que funciona e publica para a equipe. Um registro de prompt útil normalmente inclui:. Veja também: [Como otimizar prompts](/pt/prompt-engineering/fundamentals-of-prompt-optimization).',
           ],
           items: [
             'Um título claro ("Resumir entrevistas com partes interessadas em riscos e ações").',
@@ -1681,7 +1681,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Por que sua equipe deveria construir uma biblioteca de prompts?',
           content: [
             '**Uma biblioteca de prompts economiza tempo, reduz a variabilidade entre pessoas e oferece um lugar seguro para refinar prompts em vez de perdê-los em registros de chat privados.**',
-            'Quando um colega descobre a abordagem correta de chain-of-thought para uma tarefa, esse conhecimento desaparece sem uma biblioteca. Com uma, ele se acumula. Benefícios típicos:',
+            'Quando um colega descobre a abordagem correta de chain-of-thought para uma tarefa, esse conhecimento desaparece sem uma biblioteca. Com uma, ele se acumula. Benefícios típicos:. Veja também: [Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting).',
           ],
           items: [
             'Velocidade: as pessoas começam a partir de um modelo testado, não de uma caixa em branco.',
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           numberedItems: [
             'Comece com casos de uso reais e de alto valor: Escolha 3–5 tarefas repetitivas onde a IA já ajuda (resumos de reuniões, respostas de suporte, comentários de revisão de código, rascunhos de campanha).',
             'Capture os prompts que já funcionam: Durante uma a duas semanas, sempre que obtiver um ótimo resultado, salve-o em uma seção de "caixa de entrada". Concentre-se apenas em prompts usados mais de uma vez com saída consistentemente boa.',
-            'Normalize em um modelo padrão: Reescreva cada bom prompt com título claro, objetivo, corpo do prompt, marcadores de posição, tags, responsável e versão.',
+            'Normalize em um modelo padrão: Reescreva cada bom prompt com título claro, objetivo, corpo do prompt, marcadores de posição, tags, responsável e versão. Veja também: [Controle a saída](/pt/prompt-engineering/control-the-output).',
             'Organize por tarefa, não por modelo: Agrupe os prompts pelo que eles ajudam você a fazer (resumir, planejar, analisar, gerar, revisar código). Os detalhes do modelo pertencem aos metadados.',
             'Adicione responsabilidade e revisão mínima: Atribua uma pessoa responsável por cada categoria. Ela revisa prompts novos ou alterados rapidamente quanto à clareza e adequação antes de marcá-los como "Aprovado".',
             'Revise e pode regularmente: Em uma cadência mensal, observe os padrões de uso, prompts raramente usados e lugares onde as pessoas continuam editando o mesmo prompt ad hoc.',
@@ -1856,7 +1856,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Versione prompts explicitamente: Use um esquema simples como v1.0 – v1.1. Adicione uma nota de alteração de uma linha (ex: "v1.1 – adicionado formato de saída JSON; reduzidas alucinações para datas").',
-            'Anexe casos de teste a prompts importantes: Para prompts de alto impacto, mantenha 3–5 entradas de teste e padrões de saída esperados. Após editar ou alterar modelos, execute esses testes.',
+            'Anexe casos de teste a prompts importantes: Para prompts de alto impacto, mantenha 3–5 entradas de teste e padrões de saída esperados. Após editar ou alterar modelos, execute esses testes. Veja também: [Como testar prompts entre modelos](/pt/prompt-engineering/how-to-test-prompts-across-models).',
             'Rastreie uso e feedback: Até mesmo um simples sistema de "estrelas" ou comentário ajuda a ver quais prompts funcionam e quais precisam de atenção.',
             'Planeje para reversão: Sempre mantenha a versão anterior acessível para que você possa reverter se necessário.',
             'Retire prompts intencionalmente: Quando um prompt estiver desatualizado, marque-o como Obsoleto e explique o motivo, para que as pessoas saibam não usá-lo.',
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Qu\'est-ce qu\'une bibliothèque de prompts ?',
       content: [
         'Une bibliothèque de prompts est une collection structurée et consultable de prompts que votre équipe gère comme une source unique de vérité. Chaque prompt est un enregistrement avec métadonnées (titre, propriétaire, version, étiquettes, modèles testés), pas juste du texte dans un document.',
-        'La bibliothèque vit quelque part — dans un repo Git, une base de données Notion, Airtable, une Google Sheet ou une plateforme de gestion de prompts comme PromptHub. L\'important : elle est consultable, versionnée et partagée avec l\'accès de l\'équipe.',
+        'La bibliothèque vit quelque part — dans un repo Git, une base de données Notion, Airtable, une Google Sheet ou une plateforme de gestion de prompts comme PromptHub. L\'important : elle est consultable, versionnée et partagée avec l\'accès de l\'équipe. Voir aussi : [Fondamentaux de l\'optimisation des prompts](/fr/prompt-engineering/fundamentals-of-prompt-optimization).',
         'L\'objectif : votre équipe gagne du temps (les prompts ne sont pas réinventés), intègre plus vite (les nouveaux arrivants utilisent les meilleurs prompts au lieu de commencer à zéro), et évite la dérive de qualité (les mauvais prompts sont éliminés, les bons sont améliorés).',
       ],
       callouts: [
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       content: 'La versioning est la colonne vertébrale d\'une bibliothèque qui fonctionne. Sans versions explicites, voici ce qui se passe : quelqu\'un change un prompt, casse accidentellement un système de production, et personne ne sait pourquoi.',
       items: [
         '**v1.0** : première version stable. Production ready. Résultats testés.',
-        '**v1.1** : amélioration mineure. Même logique, meilleurs résultats (par exemple « v1.1 : +2 exemples pour réduire l\'hallucination »).',
+        '**v1.1** : amélioration mineure. Même logique, meilleurs résultats (par exemple « v1.1 : +2 exemples pour réduire l\'hallucination »). Voir aussi : [Tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models).',
         '**v2.0** : refonte majeure. Changement de logique, variables d\'entrée, ou format de sortie. Les grandes versions sont rares.',
         '**Notes de changement** : toujours documenter CE QUI a changé (« Meilleur ton client par ajout d\'un guide de style ») — pas juste « mis à jour ».',
         '**Retour possible** : gardez les anciennes versions accessibles. Si v1.1 ne fonctionne pas mieux, retournez à v1.0.',
@@ -2425,7 +2425,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'プロンプトライブラリとは',
       content: [
         'プロンプトライブラリは、チームが唯一の情報源として管理する構造化・検索可能なプロンプト集約です。各プロンプトはドキュメントではなく、メタデータ（タイトル、所有者、バージョン、タグ、テスト済みモデル）付きのレコードです。',
-        'ライブラリはどこかに存在します — Git リポジトリ、Notion、Airtable、Google Sheet、または PromptHub のような管理プラットフォーム。重要：検索可能、バージョン管理可能、チームアクセス可能であること。',
+        'ライブラリはどこかに存在します — Git リポジトリ、Notion、Airtable、Google Sheet、または PromptHub のような管理プラットフォーム。重要：検索可能、バージョン管理可能、チームアクセス可能であること。関連ガイド：[プロンプト最適化の基礎](/ja/prompt-engineering/fundamentals-of-prompt-optimization)。',
         '目標：チームが時間を節約（プロンプトの再発明なし）、素早くオンボード（新規者が最初からテスト済みプロンプトを使用）、品質低下を防止（悪いプロンプトは廃止、良いものは改善）。',
       ],
       callouts: [
@@ -2863,7 +2863,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: '什么是提示词库？',
       content: [
         '提示词库是您的团队作为唯一信息源管理的结构化、可搜索的提示词集合。每个提示词都是带有元数据（标题、所有者、版本、标签、已测试模型）的记录，不只是文档中的文本。',
-        '库可以存储在任何地方——Git仓库、Notion、Airtable、Google Sheet或 PromptHub 等管理平台。关键：它是可搜索的、有版本管理的、团队可访问的。',
+        '库可以存储在任何地方——Git仓库、Notion、Airtable、Google Sheet或 PromptHub 等管理平台。关键：它是可搜索的、有版本管理的、团队可访问的。另请参阅：[如何优化提示词](/zh/prompt-engineering/fundamentals-of-prompt-optimization)。',
         '目标：团队节省时间（不重新发明提示词）、快速入职（新员工使用已验证的提示词而不是从零开始）、防止质量下降（坏提示词被排除，好的被改进）。',
       ],
       callouts: [
@@ -3303,7 +3303,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '프롬프트 라이브러리란 무엇입니까(그리고 무엇이 아닙니까)?',
           content: [
             '**프롬프트 라이브러리는 각각 정의된 목적, 입력값 및 예상 출력을 갖춘 프롬프트의 구조화된 저장소입니다. 인터넷에서 복사한 흥미로운 프롬프트의 긴 목록이 아닙니다.**',
-            '각 항목은 텍스트 조각이 아닌 작은 도구처럼 읽혀야 합니다. 레시피 카드처럼 생각하십시오. 한 사람이 3~5개의 실제 입력값으로 프롬프트 템플릿을 테스트하고, 효과적인 것을 문서화하여 팀에 게시합니다. 유용한 프롬프트 레코드에는 일반적으로 다음이 포함됩니다.',
+            '각 항목은 텍스트 조각이 아닌 작은 도구처럼 읽혀야 합니다. 레시피 카드처럼 생각하십시오. 한 사람이 3~5개의 실제 입력값으로 프롬프트 템플릿을 테스트하고, 효과적인 것을 문서화하여 팀에 게시합니다. 유용한 프롬프트 레코드에는 일반적으로 다음이 포함됩니다. 함께 보기: [프롬프트 최적화 방법](/ko/prompt-engineering/fundamentals-of-prompt-optimization).',
           ],
           items: [
             '명확한 제목("이해관계자 인터뷰를 위험과 액션으로 요약하기").',
@@ -3330,7 +3330,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '팀이 프롬프트 라이브러리를 구축해야 하는 이유는 무엇입니까?',
           content: [
             '**프롬프트 라이브러리는 시간을 절약하고, 사람 간의 변동성을 줄이며, 개인 채팅 기록에서 프롬프트를 잃는 대신 다듬을 수 있는 안전한 장소를 제공합니다.**',
-            '동료가 작업에 대한 올바른 chain-of-thought 접근 방식을 발견하면, 라이브러리 없이는 그 지식이 사라집니다. 라이브러리가 있으면 축적됩니다. 일반적인 이점:',
+            '동료가 작업에 대한 올바른 chain-of-thought 접근 방식을 발견하면, 라이브러리 없이는 그 지식이 사라집니다. 라이브러리가 있으면 축적됩니다. 일반적인 이점:. 함께 보기: [Chain-of-Thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting).',
           ],
           items: [
             '속도: 사람들이 빈 박스가 아닌 검증된 템플릿에서 시작합니다.',
@@ -3395,7 +3395,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           numberedItems: [
             '실제 고가치 사용 사례로 시작하십시오: AI가 이미 도움이 되는 반복적인 작업 3~5개를 선택하십시오(회의 요약, 지원 응답, 코드 검토 댓글, 캠페인 초안).',
             '이미 효과적인 프롬프트를 수집하십시오: 1~2주 동안 훌륭한 결과를 얻을 때마다 수신함 섹션에 저장하십시오. 일관되게 좋은 출력으로 두 번 이상 사용된 프롬프트에만 집중하십시오.',
-            '표준 템플릿으로 정규화하십시오: 각 좋은 프롬프트를 명확한 제목, 목표, 프롬프트 본문, 플레이스홀더, 태그, 담당자, 버전으로 다시 작성하십시오.',
+            '표준 템플릿으로 정규화하십시오: 각 좋은 프롬프트를 명확한 제목, 목표, 프롬프트 본문, 플레이스홀더, 태그, 담당자, 버전으로 다시 작성하십시오. 함께 보기: [AI 출력 제어](/ko/prompt-engineering/control-the-output).',
             '모델이 아닌 작업별로 구성하십시오: 프롬프트를 수행하는 작업(요약, 계획, 분석, 생성, 코드 검토)별로 그룹화하십시오. 모델 세부 정보는 메타데이터에 속합니다.',
             '소유권 및 최소 검토를 추가하십시오: 각 카테고리에 책임자를 한 명 지정하십시오. 승인됨으로 표시하기 전에 새 프롬프트나 수정된 프롬프트를 명확성과 적합성을 위해 신속히 검토합니다.',
             '정기적으로 검토하고 정리하십시오: 월별 주기로 사용 패턴, 거의 사용되지 않는 프롬프트, 사람들이 같은 프롬프트를 임시로 계속 편집하는 곳을 살펴보십시오.',
@@ -3506,7 +3506,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             '프롬프트를 명시적으로 버전 관리하십시오: v1.0 - v1.1과 같은 간단한 스키마를 사용하십시오. 한 줄 변경 메모를 추가하십시오(예: "v1.1 - JSON 출력 형식 추가됨; 날짜에 대한 환각 감소").',
-            '중요한 프롬프트에 테스트 케이스를 첨부하십시오: 영향이 큰 프롬프트의 경우 3~5개의 테스트 입력값과 예상 출력 패턴을 유지하십시오. 편집하거나 모델을 변경한 후 해당 테스트를 실행하십시오.',
+            '중요한 프롬프트에 테스트 케이스를 첨부하십시오: 영향이 큰 프롬프트의 경우 3~5개의 테스트 입력값과 예상 출력 패턴을 유지하십시오. 편집하거나 모델을 변경한 후 해당 테스트를 실행하십시오. 함께 보기: [여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models).',
             '사용량과 피드백을 추적하십시오: 간단한 별점 시스템이나 댓글로도 어떤 프롬프트가 효과적이고 어떤 것이 주의가 필요한지 파악하는 데 도움이 됩니다.',
             '롤백을 계획하십시오: 필요할 때 되돌릴 수 있도록 항상 이전 버전을 유지하십시오.',
             '의도적으로 프롬프트를 폐기하십시오: 프롬프트가 오래되면 폐기됨으로 표시하고 이유를 설명하여 사람들이 사용하지 않도록 하십시오.',

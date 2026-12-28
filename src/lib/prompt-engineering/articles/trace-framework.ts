@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: 'Warum das TRACE Framework wichtig ist',
           content: [
-            '**Das TRACE Framework ist wertvoll, weil es blindes Vertrauen in Modell-Outputs reduziert, indem es den Reasoning-Pfad explizit macht.** Wenn das Modell jeden Schritt erklärt, können Sie Missverständnisse, schwache Annahmen oder Lücken in der Logik früh erkennen.',
+            '**Das TRACE Framework ist wertvoll, weil es blindes Vertrauen in Modell-Outputs reduziert, indem es den Reasoning-Pfad explizit macht.** Wenn das Modell jeden Schritt erklärt, können Sie Missverständnisse, schwache Annahmen oder Lücken in der Logik früh erkennen. Siehe auch: [Chain-of-Thought Prompting](/de/prompt-engineering/chain-of-thought-prompting).',
             'Das ist besonders nützlich, wenn:',
           ],
           items: [
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: 'Was sind die fünf TRACE Schritte?',
           content: [
-            '**Ein guter TRACE Prompt sagt dem Modell genau, was es in jedem Stadium tun soll, damit die Reasoning-Spur über Tasks und Modelle hinweg konsistent ist.** Sie können dies in eine Nachricht packen und die Schritte trotzdem klar halten.',
+            '**Ein guter TRACE Prompt sagt dem Modell genau, was es in jedem Stadium tun soll, damit die Reasoning-Spur über Tasks und Modelle hinweg konsistent ist.** Sie können dies in eine Nachricht packen und die Schritte trotzdem klar halten. Siehe auch: [Zero-Shot vs. Few-Shot Prompting](/de/prompt-engineering/zero-shot-vs-few-shot).',
             'Typische Definitionen der Stadien:',
           ],
           items: [
@@ -426,9 +426,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Du solltest das TRACE Framework mit anderen Frameworks kombinieren, indem du jedes einer Phase deines Workflows zuordnest: TRACE für Reasoning, andere für Entwurf oder Formatierung.** Ein praktisches Muster ist:',
           ],
           items: [
-            'Nutze ein generierungsorientiertes Framework (etwa Single Step, CO-STAR oder CRAFT) um Inhalte oder Optionen zu entwerfen.',
+            'Nutze ein generierungsorientiertes Framework (etwa Single Step, [CO-STAR](/de/prompt-engineering/co-star-framework) oder CRAFT) um Inhalte oder Optionen zu entwerfen.',
             'Wechsle zu TRACE, wenn du Wahlmöglichkeiten analysieren, Annahmen validieren oder eine Entscheidung begründen musst.',
-            'Optional beende mit einem Spezifikations-Framework (etwa SPECS), wenn das Endergebnis einer strikten Struktur oder einem Schema entsprechen muss.',
+            'Optional beende mit einem Spezifikations-Framework (etwa SPECS), wenn das Endergebnis einer strikten Struktur oder einem Schema entsprechen muss. Siehe auch: [RISEN-Framework](/de/prompt-engineering/risen-framework).',
           ],
           columns: ['Framework', 'Am besten für', 'TRACE kombinieren wenn'],
           rows: [
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: 'Por qué importa el Framework TRACE',
           content: [
-            '**El Framework TRACE importa porque reduce la confianza ciega en los outputs del modelo al hacer explícita la ruta de razonamiento.** Cuando el modelo explica cada etapa, puedes detectar requisitos mal interpretados, suposiciones débiles o brechas en la lógica temprano.',
+            '**El Framework TRACE importa porque reduce la confianza ciega en los outputs del modelo al hacer explícita la ruta de razonamiento.** Cuando el modelo explica cada etapa, puedes detectar requisitos mal interpretados, suposiciones débiles o brechas en la lógica temprano. Consulta también: [Chain-of-Thought Prompting](/es/prompt-engineering/chain-of-thought-prompting).',
             'Esto es especialmente útil cuando:',
           ],
           items: [
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: '¿Cuáles son las cinco etapas TRACE?',
           content: [
-            '**Un buen prompt TRACE le dice al modelo exactamente qué hacer en cada etapa para que el rastro de razonamiento sea consistente entre tareas y modelos.** Puedes comprimir esto en un mensaje mientras mantienes los pasos claros.',
+            '**Un buen prompt TRACE le dice al modelo exactamente qué hacer en cada etapa para que el rastro de razonamiento sea consistente entre tareas y modelos.** Puedes comprimir esto en un mensaje mientras mantienes los pasos claros. Consulta también: [Zero-Shot vs. Few-Shot Prompting](/es/prompt-engineering/zero-shot-vs-few-shot).',
             'Definiciones típicas de las etapas:',
           ],
           items: [
@@ -688,9 +688,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Debes combinar el Framework TRACE con otros frameworks asignando TRACE a la fase de razonamiento y usando otros frameworks para redacción o formateo.** Un patrón práctico es:',
           ],
           items: [
-            'Usa un framework orientado a la generación (por ejemplo CO-STAR o CRAFT) para redactar contenido u opciones.',
+            'Usa un framework orientado a la generación (por ejemplo [CO-STAR](/es/prompt-engineering/co-star-framework) o CRAFT) para redactar contenido u opciones.',
             'Cambia a TRACE cuando necesites analizar elecciones, validar suposiciones o justificar una decisión.',
-            'Usa RISEN si necesitas mejorar iterativamente un borrador en lugar de razonar a través de un nuevo problema.',
+            'Usa [RISEN](/es/prompt-engineering/risen-framework) si necesitas mejorar iterativamente un borrador en lugar de razonar a través de un nuevo problema.',
             'Opcionalmente termina con un framework de especificación (como SPECS) si el resultado final debe seguir una estructura o esquema estricto.',
           ],
           columns: ['Framework', 'Mejor Para', 'Combinar con TRACE cuando'],
@@ -869,7 +869,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: 'لماذا يهم إطار TRACE',
           content: [
-            '**إطار TRACE مهم لأنه يقلل الثقة العمياء في مخرجات النموذج بجعل مسار الاستدلال صريحًا.** عندما يشرح النموذج كل مرحلة، يمكنك اكتشاف المتطلبات المُفسَّرة بشكل خاطئ والافتراضات الضعيفة والثغرات في المنطق مبكرًا.',
+            '**إطار TRACE مهم لأنه يقلل الثقة العمياء في مخرجات النموذج بجعل مسار الاستدلال صريحًا.** عندما يشرح النموذج كل مرحلة، يمكنك اكتشاف المتطلبات المُفسَّرة بشكل خاطئ والافتراضات الضعيفة والثغرات في المنطق مبكرًا. انظر أيضًا: [توجيه سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting).',
             'هذا مفيد بشكل خاص عندما:',
           ],
           items: [
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: 'ما هي المراحل الخمس لـ TRACE؟',
           content: [
-            '**يخبر طلب TRACE الجيد النموذج بما يجب فعله بالضبط في كل مرحلة حتى يكون أثر الاستدلال متسقًا عبر المهام والنماذج.** يمكنك ضغط هذا في رسالة واحدة مع الحفاظ على وضوح الخطوات.',
+            '**يخبر طلب TRACE الجيد النموذج بما يجب فعله بالضبط في كل مرحلة حتى يكون أثر الاستدلال متسقًا عبر المهام والنماذج.** يمكنك ضغط هذا في رسالة واحدة مع الحفاظ على وضوح الخطوات. انظر أيضًا: [التوجيه الصفري مقابل التوجيه بأمثلة قليلة](/ar/prompt-engineering/zero-shot-vs-few-shot).',
             'التعريفات النموذجية للمراحل:',
           ],
           items: [
@@ -950,9 +950,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**يجب الجمع بين إطار TRACE وأطر أخرى بتعيين TRACE لمرحلة الاستدلال واستخدام أطر أخرى للصياغة أو التنسيق.** نمط عملي هو:',
           ],
           items: [
-            'استخدم إطارًا موجهًا نحو التوليد (مثل CO-STAR أو CRAFT) لصياغة المحتوى أو الخيارات.',
+            'استخدم إطارًا موجهًا نحو التوليد (مثل [CO-STAR](/ar/prompt-engineering/co-star-framework) أو CRAFT) لصياغة المحتوى أو الخيارات.',
             'انتقل إلى TRACE عندما تحتاج إلى تحليل الاختيارات أو التحقق من الافتراضات أو تبرير قرار.',
-            'استخدم RISEN إذا كنت بحاجة إلى تحسين مسودة بشكل تكراري بدلًا من الاستدلال على مشكلة جديدة.',
+            'استخدم [RISEN](/ar/prompt-engineering/risen-framework) إذا كنت بحاجة إلى تحسين مسودة بشكل تكراري بدلًا من الاستدلال على مشكلة جديدة.',
             'اختياريًا اختتم بإطار مواصفات (مثل SPECS) إذا كانت النتيجة النهائية يجب أن تتبع بنية أو مخطط صارم.',
           ],
           columns: ['الإطار', 'الأفضل لـ', 'الجمع مع TRACE عندما'],
@@ -1130,7 +1130,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: 'Por que o Framework TRACE é importante',
           content: [
-            '**O Framework TRACE é importante porque reduz a confiança cega nos outputs do modelo ao tornar explícito o caminho do raciocínio.** Quando o modelo explica cada etapa, você pode identificar requisitos mal interpretados, premissas fracas ou lacunas na lógica com antecedência.',
+            '**O Framework TRACE é importante porque reduz a confiança cega nos outputs do modelo ao tornar explícito o caminho do raciocínio.** Quando o modelo explica cada etapa, você pode identificar requisitos mal interpretados, premissas fracas ou lacunas na lógica com antecedência. Veja também: [Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting).',
             'Isso é especialmente útil quando:',
           ],
           items: [
@@ -1143,7 +1143,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: 'Quais são as cinco etapas do TRACE?',
           content: [
-            '**Um bom prompt TRACE diz ao modelo exatamente o que fazer em cada etapa para que o rastro de raciocínio seja consistente entre tarefas e modelos.** Você pode compactar isso em uma mensagem enquanto mantém os passos claros.',
+            '**Um bom prompt TRACE diz ao modelo exatamente o que fazer em cada etapa para que o rastro de raciocínio seja consistente entre tarefas e modelos.** Você pode compactar isso em uma mensagem enquanto mantém os passos claros. Veja também: [Zero-Shot vs. Few-Shot Prompting](/pt/prompt-engineering/zero-shot-vs-few-shot).',
             'Definições típicas das etapas:',
           ],
           items: [
@@ -1211,9 +1211,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Você deve combinar o Framework TRACE com outros frameworks atribuindo cada um a uma fase do seu fluxo de trabalho: TRACE para raciocínio, outros para rascunho ou formatação.** Um padrão prático é:',
           ],
           items: [
-            'Use um framework orientado à geração (por exemplo, CO-STAR ou CRAFT) para rascunhar conteúdo ou opções.',
+            'Use um framework orientado à geração (por exemplo, [CO-STAR](/pt/prompt-engineering/co-star-framework) ou CRAFT) para rascunhar conteúdo ou opções.',
             'Mude para o TRACE quando precisar analisar escolhas, validar premissas ou justificar uma decisão.',
-            'Use o RISEN se precisar melhorar iterativamente um rascunho em vez de raciocinar sobre um novo problema.',
+            'Use o [RISEN](/pt/prompt-engineering/risen-framework) se precisar melhorar iterativamente um rascunho em vez de raciocinar sobre um novo problema.',
             'Opcionalmente, conclua com um framework de especificação (como o SPECS) se o resultado final precisar seguir uma estrutura ou esquema estrito.',
           ],
           columns: ['Framework', 'Melhor Para', 'Combinar com TRACE quando'],
@@ -1384,7 +1384,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: 'Pourquoi le Framework TRACE importe',
           content: [
-            '**Le Framework TRACE réduit la confiance aveugle envers les modèles en rendant le raisonnement explicite.** Vous pouvez ainsi détecter les erreurs de logique ou les fausses hypothèses plus facilement.',
+            '**Le Framework TRACE réduit la confiance aveugle envers les modèles en rendant le raisonnement explicite.** Vous pouvez ainsi détecter les erreurs de logique ou les fausses hypothèses plus facilement. Voir aussi : [Chain-of-Thought Prompting](/fr/prompt-engineering/chain-of-thought-prompting).',
           ],
           items: [
             'Prises de décision critiques basées sur les outputs du modèle.',
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: 'Quelles sont les cinq étapes du Framework TRACE ?',
           content: [
-            '**Un bon prompt TRACE définit précisément ce que le modèle doit faire à chaque étape.** Vous pouvez regrouper ces étapes en un seul message ou les séparer selon vos besoins.',
+            '**Un bon prompt TRACE définit précisément ce que le modèle doit faire à chaque étape.** Vous pouvez regrouper ces étapes en un seul message ou les séparer selon vos besoins. Voir aussi : [Zero-Shot vs. Few-Shot Prompting](/fr/prompt-engineering/zero-shot-vs-few-shot).',
           ],
           items: [
             'Penser : Clarifier la tâche, lister les variables clés, identifier les ambiguïtés.',
@@ -1462,9 +1462,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Associez TRACE à d\'autres frameworks en alignant chacun à une phase de votre workflow : TRACE pour le raisonnement, autres pour la génération.** Par exemple :',
           ],
           items: [
-            'Utiliser Single Step ou CO-STAR pour générer du contenu initial.',
+            'Utiliser Single Step ou [CO-STAR](/fr/prompt-engineering/co-star-framework) pour générer du contenu initial.',
             'Passer à TRACE pour valider la logique et les assomptions.',
-            'Finir optionnellement avec SPECS pour formater le résultat selon un schéma strict.',
+            'Finir optionnellement avec SPECS pour formater le résultat selon un schéma strict. Voir aussi : [Framework RISEN](/fr/prompt-engineering/risen-framework).',
           ],
           columns: ['Framework', 'Idéal pour', 'Combiner avec TRACE quand'],
           rows: [
@@ -1640,7 +1640,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: 'なぜTRACEが重要なのか',
           content: [
-            '**TRACEは思考プロセスを透明にすることで、AIの出力に対する盲信を減らします。** 各ステップを見ることで、不正確な理解や論理的な穴を早期に発見できます。',
+            '**TRACEは思考プロセスを透明にすることで、AIの出力に対する盲信を減らします。** 各ステップを見ることで、不正確な理解や論理的な穴を早期に発見できます。関連ガイド：[Chain-of-Thoughtプロンプティング](/ja/prompt-engineering/chain-of-thought-prompting)。',
           ],
           items: [
             'ビジネス判断や技術判断をAI出力に基づいて下す場合',
@@ -1652,7 +1652,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: 'TRACEの5つの段階とは？',
           content: [
-            '**良いTRACEプロンプトは、各ステップで「何をすべきか」を明確に定義し、モデルが一貫した思考プロセスを辿るようにします。** 一度のメッセージで全ステップを実行させることも、段階ごとに分割することもできます。',
+            '**良いTRACEプロンプトは、各ステップで「何をすべきか」を明確に定義し、モデルが一貫した思考プロセスを辿るようにします。** 一度のメッセージで全ステップを実行させることも、段階ごとに分割することもできます。関連ガイド：[ゼロショット vs. フューショットプロンプティング](/ja/prompt-engineering/zero-shot-vs-few-shot)。',
             '各段階の詳細：',
           ],
           items: [
@@ -1731,9 +1731,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**TRACEは他の生成型フレームワークと組み合わせることで、初期生成から最終判定まで一貫した品質を確保できます。**',
           ],
           items: [
-            'Single StepやCO-STARで初期内容を生成 → TRACEで推論を検証',
+            'Single Stepや[CO-STAR](/ja/prompt-engineering/co-star-framework)で初期内容を生成 → TRACEで推論を検証',
             'TRACEで判断の根拠を明確化 → SPECSで最終フォーマット統一',
-            'RISENで複数回改稿 → TRACEで最終的なロジック検証',
+            '[RISEN](/ja/prompt-engineering/risen-framework)で複数回改稿 → TRACEで最終的なロジック検証',
           ],
           columns: ['フレームワーク', '最適な用途', 'TRACEと組み合わせる場面'],
           rows: [
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-trace-matters',
           title: '为什么TRACE很重要',
           content: [
-            '**TRACE通过让推理过程透明，减少对AI输出的盲目信任。** 看得到每一步，你就能发现假设有误、逻辑跳跃或隐藏的错误。',
+            '**TRACE通过让推理过程透明，减少对AI输出的盲目信任。** 看得到每一步，你就能发现假设有误、逻辑跳跃或隐藏的错误。另请参阅：[链式思维提示词](/zh/prompt-engineering/chain-of-thought-prompting)。',
           ],
           items: [
             '你需要基于AI输出做出重要的商业或技术决策',
@@ -1921,7 +1921,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'five-stages',
           title: 'TRACE的五个阶段是什么？',
           content: [
-            '**好的TRACE提示词会明确定义每个步骤，让模型的回答结构保持一致。** 你可以在一个长提示词中包含所有步骤，也可以分步发送。',
+            '**好的TRACE提示词会明确定义每个步骤，让模型的回答结构保持一致。** 你可以在一个长提示词中包含所有步骤，也可以分步发送。另请参阅：[零样本与少样本提示对比](/zh/prompt-engineering/zero-shot-vs-few-shot)。',
           ],
           items: [
             '思考：明确任务、列出关键变量、指出有歧义的地方',
@@ -2001,7 +2001,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**TRACE最好和其他框架组合，形成「生成→验证→定型」的完整工作流。**',
           ],
           items: [
-            '初稿生成：用Single Step或CO-STAR快速生成初版',
+            '初稿生成：用Single Step或[CO-STAR](/zh/prompt-engineering/co-star-framework)快速生成初版',
             '逻辑验证：用TRACE深入审视推理是否严密、假设是否合理',
             '最终定型：如果输出需要特定格式（JSON、表格等），用SPECS来标准化',
           ],

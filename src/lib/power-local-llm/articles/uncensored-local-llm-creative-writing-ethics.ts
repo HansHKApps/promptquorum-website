@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Uncensored bedeutet nicht unsteuerbar. Uncensored-Modelle folgen weiterhin der Prompt-Struktur, respektieren Wortgrenzen, halten die Charakterstimme aufrecht und reagieren auf Überarbeitungsanweisungen. Der Unterschied ist, dass sie keine unaufgeforderten Inhaltshinweise hinzufügen, moralisch dunkle Richtungen ablehnen oder mittendrin aus der Rolle fallen, um darauf hinzuweisen, dass eine Szene Schaden darstellt. Verwende strukturierte Prompts aus den Belletristik-Schreib-Vorlagen wie bei jedem anderen Modell — der System-Prompt-zu-User-Prompt-Unterschied ist wichtiger als das Uncensored-Level des Modells.',
+            text: 'Uncensored bedeutet nicht unsteuerbar. Uncensored-Modelle folgen weiterhin der Prompt-Struktur, respektieren Wortgrenzen, halten die Charakterstimme aufrecht und reagieren auf Überarbeitungsanweisungen. Der Unterschied ist, dass sie keine unaufgeforderten Inhaltshinweise hinzufügen, moralisch dunkle Richtungen ablehnen oder mittendrin aus der Rolle fallen, um darauf hinzuweisen, dass eine Szene Schaden darstellt. Verwende strukturierte Prompts aus den Belletristik-Schreib-Vorlagen wie bei jedem anderen Modell — der System-Prompt-zu-User-Prompt-Unterschied ist wichtiger als das Uncensored-Level des Modells. Siehe auch: [System Prompt vs User Prompt](/de/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference).',
           },
         ],
         items: [
@@ -4027,7 +4027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'بدون قيود لا تعني غير قابلة للتحكم. النماذج بدون قيود تتبع بنية الموجّهات وتحترم حدود الكلمات وتحافظ على صوت الشخصيات وتستجيب لتعليمات المراجعة. الفرق أنها لا تضيف تحذيرات محتوى غير مطلوبة، لا ترفض الاتجاهات الأخلاقية المظلمة ولا تكسر الشخصية للإشارة إلى أن مشهدًا يمثل أذى. استخدم موجّهات منظمة من قوالب كتابة الخيال كما تفعل مع أي نموذج آخر — التمييز بين system prompt و user prompt أهم من مستوى إزالة القيود في النموذج.',
+            text: 'بدون قيود لا تعني غير قابلة للتحكم. النماذج بدون قيود تتبع بنية الموجّهات وتحترم حدود الكلمات وتحافظ على صوت الشخصيات وتستجيب لتعليمات المراجعة. الفرق أنها لا تضيف تحذيرات محتوى غير مطلوبة، لا ترفض الاتجاهات الأخلاقية المظلمة ولا تكسر الشخصية للإشارة إلى أن مشهدًا يمثل أذى. استخدم موجّهات منظمة من قوالب كتابة الخيال كما تفعل مع أي نموذج آخر — التمييز بين system prompt و user prompt أهم من مستوى إزالة القيود في النموذج. انظر أيضًا: [System Prompt مقابل User Prompt](/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference).',
           },
         ],
         items: [

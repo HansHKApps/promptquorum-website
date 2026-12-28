@@ -223,7 +223,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: 'Verwandte Anleitungen',
       items: [
-        '[Wie viel VRAM braucht man für ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm) — VRAM-Tabelle für alle Modellgrößen',
+        '[Wie viel VRAM braucht man für ein lokales LLM?](/de/prompt-bites/how-much-vram-for-local-llm) — VRAM-Tabelle für alle Modellgrößen. Siehe auch: [RTX 3090 für lokale LLMs 2026](/de/power-local-llm/rtx-3090-local-llm-buy-or-rent).',
         '[Günstigste Wege, ein 70B-Modell lokal zu betreiben](/de/prompt-bites/cheapest-way-to-run-70b-model-locally) — Preis und Tempo je Option im Vergleich',
         '[Lokaler LLM Hardware-Leitfaden](/de/local-llms/local-llm-hardware-guide) — vollständiger Leitfaden für 70B-fähige Hardware',
         '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) — welche 70B-Modelle den Hardwarepreis wert sind',
@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: 'Guides connexes',
       items: [
-        '[De combien de VRAM avez-vous besoin pour un LLM local ?](/fr/prompt-bites/how-much-vram-for-local-llm) — tableau VRAM pour toutes les tailles de modèles',
+        '[De combien de VRAM avez-vous besoin pour un LLM local ?](/fr/prompt-bites/how-much-vram-for-local-llm) — tableau VRAM pour toutes les tailles de modèles. Voir aussi : [RTX 3090 pour LLM local en 2026](/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent).',
         '[Les options les moins chères pour un 70B en local](/fr/prompt-bites/cheapest-way-to-run-70b-model-locally) — prix et vitesse de chaque option',
         '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — guide complet pour les configurations capables de 70B',
         '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) — quels modèles 70B valent le coût matériel',
@@ -379,7 +379,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: '関連ガイド',
       items: [
-        '[ローカルLLMに必要なVRAM量は？](/ja/prompt-bites/how-much-vram-for-local-llm) — 全モデルサイズのVRAM早見表',
+        '[ローカルLLMに必要なVRAM量は？](/ja/prompt-bites/how-much-vram-for-local-llm) — 全モデルサイズのVRAM早見表。関連ガイド：[ローカルLLM向けRTX 3090](/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent)。',
         '[70Bモデルをローカルで安く動かす方法](/ja/prompt-bites/cheapest-way-to-run-70b-model-locally) — 選択肢ごとの価格と速度',
         '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — 70B対応構成の完全ガイド',
         '[ベストローカルLLM 2026](/ja/local-llms/best-local-llms) — ハードウェアコストに見合う70Bモデル',
@@ -457,7 +457,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: '相关指南',
       items: [
-        '[本地LLM需要多少VRAM？](/zh/prompt-bites/how-much-vram-for-local-llm) — 所有模型大小的VRAM快速参考表',
+        '[本地LLM需要多少VRAM？](/zh/prompt-bites/how-much-vram-for-local-llm) — 所有模型大小的VRAM快速参考表。另请参阅：[2026年本地LLM用RTX 3090](/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent)。',
         '[本地运行70B模型的省钱方案](/zh/prompt-bites/cheapest-way-to-run-70b-model-locally) — 各方案的价格与速度对比',
         '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — 70B级别配置完整指南',
         '[2026年最佳本地LLMs](/zh/local-llms/best-local-llms) — 哪些70B模型值得硬件成本',
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: 'Guias Relacionados',
       items: [
-        '[Quanto VRAM Você Precisa para um LLM Local?](/pt/prompt-bites/how-much-vram-for-local-llm) — tabela de VRAM para todos os tamanhos de modelo',
+        '[Quanto VRAM Você Precisa para um LLM Local?](/pt/prompt-bites/how-much-vram-for-local-llm) — tabela de VRAM para todos os tamanhos de modelo. Veja também: [RTX 3090 para LLM local em 2026](/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent).',
         '[As formas mais baratas de rodar um 70B localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally) — preço e velocidade de cada opção',
         '[Guia de Hardware LLM Local](/pt/local-llms/local-llm-hardware-guide) — guia completo para configurações capazes de 70B',
         '[Melhores LLMs Locais 2026](/pt/local-llms/best-local-llms) — quais modelos 70B valem o custo do hardware',
@@ -637,7 +637,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: 'Guías Relacionadas',
       items: [
-        '[¿Cuánta VRAM Necesitas para un LLM Local?](/es/prompt-bites/how-much-vram-for-local-llm) — tabla de VRAM para todos los tamaños de modelo',
+        '[¿Cuánta VRAM Necesitas para un LLM Local?](/es/prompt-bites/how-much-vram-for-local-llm) — tabla de VRAM para todos los tamaños de modelo. Consulta también: [RTX 3090 para LLM local en 2026](/es/power-local-llm/rtx-3090-local-llm-buy-or-rent).',
         '[Las formas más baratas de ejecutar un 70B en local](/es/prompt-bites/cheapest-way-to-run-70b-model-locally) — precio y velocidad de cada opción',
         '[Guía de Hardware LLM Local](/es/local-llms/local-llm-hardware-guide) — guía completa para configuraciones capaces de 70B',
         '[Mejores LLMs Locales 2026](/es/local-llms/best-local-llms) — qué modelos 70B valen el costo del hardware',
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: 'أدلة ذات صلة',
       items: [
-        '[كم تحتاج من VRAM لتشغيل نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm) — جدول VRAM لجميع أحجام النماذج',
+        '[كم تحتاج من VRAM لتشغيل نموذج LLM محلي؟](/ar/prompt-bites/how-much-vram-for-local-llm) — جدول VRAM لجميع أحجام النماذج. انظر أيضًا: [بطاقة RTX 3090 لتشغيل نماذج LLM محليًا في 2026](/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent).',
         '[أرخص الطرق لتشغيل نموذج 70B محليًا](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally) — سعر كل خيار وسرعته',
         '[دليل أجهزة LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — الدليل الكامل لتكوينات قادرة على 70B',
         '[أفضل LLMs المحلية 2026](/ar/local-llms/best-local-llms) — أي نماذج 70B تستحق تكلفة الأجهزة',
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       id: 'related-articles',
       title: '관련 가이드',
       items: [
-        '[로컬 LLM에 VRAM이 얼마나 필요한가?](/ko/prompt-bites/how-much-vram-for-local-llm) — 모든 모델 크기의 VRAM 참조 표',
+        '[로컬 LLM에 VRAM이 얼마나 필요한가?](/ko/prompt-bites/how-much-vram-for-local-llm) — 모든 모델 크기의 VRAM 참조 표. 함께 보기: [2026년 로컬 LLM용 RTX 3090](/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent).',
         '[70B 모델을 로컬에서 저렴하게 실행하는 방법](/ko/prompt-bites/cheapest-way-to-run-70b-model-locally) — 선택지별 가격과 속도',
         '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 70B 지원 구성을 위한 완전한 가이드',
         '[2026년 최고의 로컬 LLMs](/ko/local-llms/best-local-llms) — 하드웨어 비용에 가치 있는 70B 모델',

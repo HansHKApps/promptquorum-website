@@ -2467,7 +2467,7 @@ schema: {
           content: [
             '**A quantização converte os pesos do modelo de 16 bits (FP16) para inteiros de 4 ou 8 bits, reduzindo a RAM em 50–75% com apenas 1–3% de perda de qualidade no Q4_K_M.** Um modelo de linguagem grande armazena seu conhecimento aprendido como bilhões de pesos numéricos. Por padrão, eles são armazenados como números de ponto flutuante de 16 bits (FP16) — dois bytes por peso. Um modelo 7B tem 7 bilhões de pesos, portanto o tamanho do arquivo FP16 é de aproximadamente 14 GB.',
             'A quantização substitui esses floats de 16 bits por inteiros de menor precisão. Na quantização de 4 bits, cada peso usa 0,5 bytes em vez de 2 — reduzindo a memória para ~3,5 GB apenas para os pesos. Com overhead de metadados, um modelo 7B quantizado para Q4_K_M tem aproximadamente 4,5 GB.',
-            'Isso importa para inferência local porque o hardware de consumo tem RAM limitada. Sem quantização, um modelo 7B requer 16 GB de RAM para ser executado. Com quantização Q4_K_M, o mesmo modelo roda com 6 GB de RAM, tornando-o acessível na maioria dos laptops modernos.',
+            'Isso importa para inferência local porque o hardware de consumo tem RAM limitada. Sem quantização, um modelo 7B requer 16 GB de RAM para ser executado. Com quantização Q4_K_M, o mesmo modelo roda com 6 GB de RAM, tornando-o acessível na maioria dos laptops modernos. Veja também: [LLM Local em um Notebook](/pt/local-llms/local-llm-on-laptop).',
           ],
         },
         whatIsQ4KM: {
@@ -2587,7 +2587,7 @@ schema: {
           content: [
             '**GGUF (GPT-Generated Unified Format) é o padrão de arquivo único para pesos de LLM quantizados, contendo pesos do modelo, metadados e tokenizador — usado pelo Ollama, LM Studio e llama.cpp.** Foi criado pelo projeto llama.cpp e substitui o formato GGML mais antigo.',
             'Um arquivo GGUF contém: os pesos quantizados do modelo, todos os metadados do modelo (arquitetura, tokenizador, comprimento de contexto) e um número de versão do formato. Esse design autocontido significa que um único arquivo `.gguf` é tudo que é necessário para executar o modelo — sem arquivos de tokenizador separados, sem JSON de configuração.',
-            'A partir de agosto de 2026, GGUF é o formato padrão para Ollama, LM Studio, Jan AI e GPT4All. O nível de quantização faz parte do nome do arquivo: `Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf` é um GGUF quantizado Q4_K_M do Llama 3.1 8B.',
+            'A partir de agosto de 2026, GGUF é o formato padrão para Ollama, LM Studio, Jan AI e GPT4All. O nível de quantização faz parte do nome do arquivo: `Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf` é um GGUF quantizado Q4_K_M do Llama 3.1 8B. Veja também: [Baixar e instalar o Ollama no macOS, Windows e Linux](/pt/local-llms/how-to-install-ollama).',
           ],
         },
         ramSavings: {
@@ -2693,7 +2693,7 @@ schema: {
           id: 'hybrid',
           title: 'Abordagem híbrida: combinando técnicas',
           content: [
-            '**Os melhores resultados vêm da combinação das três técnicas.**',
+            '**Os melhores resultados vêm da combinação das três técnicas.**. Veja também: [Quanta VRAM para um LLM local? Tabelas de 7B a 70B](/pt/local-llms/how-much-vram-local-llm).',
             '**Cenário 1: 70B em uma única RTX 4090 (24 GB)**',
             '- Quantize para Q4 (cerca de 43 GB)',
             '- Faça offload de uns 19 GB ou mais para a RAM do sistema',
@@ -3131,7 +3131,7 @@ schema: {
           id: 'layer-splitting',
           title: 'Layer Splitting: Modellgewichte auf mehrere GPUs aufteilen',
           content: [
-            '**Layer Splitting verteilt Modellschichten über mehrere GPUs und ermöglicht so Inference mit Modellen, die den VRAM einer einzelnen GPU überschreiten.** Zwei RTX 4090 mit je 24 GB ergeben kombinierte 48 GB VRAM.',
+            '**Layer Splitting verteilt Modellschichten über mehrere GPUs und ermöglicht so Inference mit Modellen, die den VRAM einer einzelnen GPU überschreiten.** Zwei RTX 4090 mit je 24 GB ergeben kombinierte 48 GB VRAM. Siehe auch: [Multi-GPU Lokale LLMs 2026](/de/local-llms/multi-gpu-local-llms).',
             'Für Llama 3.3 70B Q4_K_M (etwa 43 GB) über zwei RTX 4090: Die Schichten werden auf beide GPUs verteilt, für Kontext bleibt wenig Platz. Das ist schneller als Offloading (Tempo von PromptQuorum nicht getestet), braucht aber ausreichend PCIe-Bandbreite zwischen den GPUs.',
           ],
           codeBlock: '# vLLM: ein 4-Bit-Modell (AWQ) auf 2 GPUs verteilen\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: Schichten werden auf alle sichtbaren GPUs verteilt\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
@@ -3856,7 +3856,7 @@ schema: {
           id: 'layer-splitting',
           title: 'Layer splitting : répartir les poids du modèle sur plusieurs GPU',
           content: [
-            '**Le layer splitting distribue les couches du modèle sur plusieurs GPU, permettant une inférence avec des modèles dépassant le VRAM d\'un seul GPU.** Deux RTX 4090 de 24 GB chacune donnent 48 GB de VRAM combinés.',
+            '**Le layer splitting distribue les couches du modèle sur plusieurs GPU, permettant une inférence avec des modèles dépassant le VRAM d\'un seul GPU.** Deux RTX 4090 de 24 GB chacune donnent 48 GB de VRAM combinés. Voir aussi : [Multi-GPU LLMs Locaux 2026](/fr/local-llms/multi-gpu-local-llms).',
             'Pour Llama 3.3 70B Q4_K_M (environ 43 GB) sur deux RTX 4090 : les couches sont réparties entre les deux GPU, avec peu de place pour le contexte. C\'est plus rapide que l\'offloading (vitesse non testée par PromptQuorum), mais demande une bande passante PCIe suffisante entre les GPU.',
           ],
           codeBlock: '# vLLM : répartir un modèle 4 bits (AWQ) sur 2 GPU\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp : les couches sont réparties sur tous les GPU visibles\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
@@ -4487,7 +4487,7 @@ schema: {
           content: [
             '**GGUF（GPT-Generated Unified Format）は、ローカル推論用の量子化LLM重みを保存するためのファイル形式です。** llama.cpプロジェクトによって作成され、古いGGML形式の置き換えです。',
             'GGUFファイルには以下が含まれます：量子化されたモデルの重み、すべてのモデルメタデータ（アーキテクチャ、トークナイザー、コンテキスト長）、およびフォーマットバージョン番号。このスタンドアロン設計により、単一の`.gguf`ファイルがモデルを実行するために必要なすべてです -- 別のトークナイザーファイルや設定JSONは不要です。',
-            '2026年8月の時点で、GGUFはOllama、LM Studio、Jan AI、GPT4Allの標準形式です。`ollama pull llama3.1:8b`を実行すると、Ollamaは内部的にGGUFファイルをダウンロードします。LM Studioがモデルファイルサイズを表示する場合、それはGGUFファイルサイズです。',
+            '2026年8月の時点で、GGUFはOllama、LM Studio、Jan AI、GPT4Allの標準形式です。`ollama pull llama3.1:8b`を実行すると、Ollamaは内部的にGGUFファイルをダウンロードします。LM Studioがモデルファイルサイズを表示する場合、それはGGUFファイルサイズです。関連ガイド：[Ollama のダウンロードとインストール](/ja/local-llms/how-to-install-ollama)。',
             '量子化レベルはファイル名の一部です：`Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf`はLlama 3.1 8BのQ4_K_M量子化GGUFです。',
           ],
           image: '/images/gguf-format-structure-ja.svg',
@@ -4563,7 +4563,7 @@ schema: {
           id: 'layer-splitting',
           title: 'レイヤースプリッティング：モデルの重みを複数のGPUに分散',
           content: [
-            '**レイヤースプリッティングは、モデルレイヤーを複数のGPUに分散させ、単一GPUのVRAMを超えるモデルでの推論を可能にします。** 2台のRTX 4090（各24GB）で合計48GBのVRAMが得られます。',
+            '**レイヤースプリッティングは、モデルレイヤーを複数のGPUに分散させ、単一GPUのVRAMを超えるモデルでの推論を可能にします。** 2台のRTX 4090（各24GB）で合計48GBのVRAMが得られます。関連ガイド：[マルチGPU ローカルLLMs 2026](/ja/local-llms/multi-gpu-local-llms)。',
             '2台のRTX 4090でLlama 3.3 70B Q4_K_M（約43GB）を実行する場合、レイヤーは両方のGPUに分割され、コンテキスト用の余裕はわずかです。オフロードより高速です（速度はPromptQuorum未検証）が、GPU間に十分なPCIe帯域幅が必要です。',
           ],
           codeBlock: '# vLLM：4ビット（AWQ）モデルを2基のGPUに分割\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp：レイヤーは認識された全GPUに分割されます\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
@@ -5193,7 +5193,7 @@ schema: {
           content: [
             '**GGUF（GPT生成统一格式）是用于本地推理存储量化LLM权重的文件格式。** 由llama.cpp项目创建，取代了较旧的GGML格式。',
             'GGUF文件包含：量化的模型权重、所有模型元数据（架构、分词器、上下文长度）和格式版本号。这种自包含设计意味着单个`.gguf`文件是运行模型所需的全部内容----无需单独的分词器文件，无需配置JSON。',
-            '截至2026年8月，GGUF是Ollama、LM Studio、Jan AI和GPT4All的标准格式。运行`ollama pull llama3.1:8b`时，Ollama内部下载GGUF文件。LM Studio显示模型文件大小时，这些就是GGUF文件大小。',
+            '截至2026年8月，GGUF是Ollama、LM Studio、Jan AI和GPT4All的标准格式。运行`ollama pull llama3.1:8b`时，Ollama内部下载GGUF文件。LM Studio显示模型文件大小时，这些就是GGUF文件大小。另请参阅：[下载并安装 Ollama](/zh/local-llms/how-to-install-ollama)。',
             '量化级别是文件名的一部分：`Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf`是Llama 3.1 8B的Q4_K_M量化GGUF。',
           ],
           image: '/images/gguf-format-structure-zh.svg',
@@ -5269,7 +5269,7 @@ schema: {
           id: 'layer-splitting',
           title: '层分割：跨多个GPU分布模型权重',
           content: [
-            '**层分割将模型层分布到多个GPU，使推理可以使用超过单个GPU VRAM的模型。** 两块各24GB的RTX 4090组合起来有48GB VRAM。',
+            '**层分割将模型层分布到多个GPU，使推理可以使用超过单个GPU VRAM的模型。** 两块各24GB的RTX 4090组合起来有48GB VRAM。另请参阅：[多GPU本地LLMs 2026](/zh/local-llms/multi-gpu-local-llms)。',
             '在两块RTX 4090上运行Llama 3.3 70B Q4_K_M（约43GB）时，层会分配到两块GPU上，留给上下文的空间很少。这比卸载快（速度未经PromptQuorum测试），但需要GPU之间有足够的PCIe带宽。',
           ],
           codeBlock: '# vLLM：将4位（AWQ）模型分到2块GPU\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp：层会分配到所有可见的GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',

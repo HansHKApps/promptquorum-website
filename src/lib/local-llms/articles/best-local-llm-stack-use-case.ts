@@ -1051,7 +1051,7 @@ for filename, review in reviews:
         writing: {
           id: 'writing',
           content: [
-            '**Melhor stack: Ollama + OpenWebUI + editor Markdown**',
+            '**Melhor stack: [Ollama](/pt/local-llms/how-to-install-ollama) + [OpenWebUI](/pt/local-llms/open-webui-vs-sillytavern) + editor Markdown**',
             'Por que este stack: OpenWebUI tem a melhor UX de chat. Não requer código. A flexibilidade da janela de contexto (4K-32K) supera o LM Studio para escrita de texto longo. Mais econômico que APIs de nuvem para escritores.',
           ],
           numberedItems: [
@@ -1077,7 +1077,7 @@ for filename, review in reviews:
           id: 'rag',
           content: [
             '**Melhor stack: LlamaIndex + Ollama/vLLM + Qdrant**',
-            'Por que este stack: LlamaIndex tem as melhores abstrações de RAG para Python. Qdrant é rápido, eficiente em memória e fácil de configurar localmente. Sem dependências de nuvem.',
+            'Por que este stack: [LlamaIndex](/pt/local-llms/local-rag) tem as melhores abstrações de RAG para Python. Qdrant é rápido, eficiente em memória e fácil de configurar localmente. Sem dependências de nuvem.',
           ],
           numberedItems: [
             'Instale dependências: `pip install llama-index qdrant-client`.',
