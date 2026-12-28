@@ -817,6 +817,8 @@ Title tags appear in Google search results, browser tabs, and AI engine citation
 
 **The purpose of a headline (owner, 2026-12-28):** it makes people want to read the article. It raises interest and curiosity in a positive way. It never offends the reader, and it never offends the maker or developer: makers and developers read our pages, and they must be able to share a page about their product with pride. Keep it positive.
 
+**The nugget is a gold nugget (owner, 2026-12-28):** a unique technical feature, a standout capability (for example a unique recording feature) or the use the product is best for. It is something good the reader wants to find, never a problem or a gap. "The only" and "the best for X" need a verifiable basis or a scope (`docs/PAGE_UPDATER.md` Step 0.4).
+
 **Rules**
 0. **Interest, not offence.** Ask two questions before commit: "Would a reader of the search results want to click this?" and "Would the maker be happy to share this page?" Both must be yes. Name the real strength, feature or use the reader gets; honest limits and risks are written in the body, calmly and with source and date, never as the headline.
 1. **The H1 says something positive and useful about the subject**: what it does, what the reader gets, who it fits, what it costs when that is good news. It names the product and the page type first.
