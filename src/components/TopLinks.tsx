@@ -22,8 +22,18 @@ export function TopLinksProvider({ items, children }: { items: TopLink[]; childr
   return <TopLinksContext.Provider value={items}>{children}</TopLinksContext.Provider>
 }
 
+// The first cards sit near the top; long articles show the rest at the end.
+const TOP_CARDS = 6
+
 export function TopLinks({ lang }: { lang: string }) {
-  const items = useContext(TopLinksContext)
+  return <Cards lang={lang} items={useContext(TopLinksContext).slice(0, TOP_CARDS)} />
+}
+
+export function MoreLinks({ lang }: { lang: string }) {
+  return <Cards lang={lang} items={useContext(TopLinksContext).slice(TOP_CARDS)} />
+}
+
+function Cards({ lang, items }: { lang: string; items: TopLink[] }) {
   if (items.length === 0) return null
   return (
     <nav aria-label={HEADING[lang] ?? HEADING.en} className="my-4">

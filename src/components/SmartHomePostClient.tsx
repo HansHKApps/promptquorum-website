@@ -9,7 +9,7 @@
 //     required prop — this component never imports the smartHomeContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
-import { TopLinks } from '@/components/TopLinks'
+import { MoreLinks, TopLinks } from '@/components/TopLinks'
 import { useState, useRef, useEffect, useMemo, Fragment } from 'react'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
@@ -1265,6 +1265,7 @@ function SmartHomePostContent({ slug, lang, articleData, availableLangs }: Props
               </>
             )
           })()}
+          <MoreLinks lang={lang} />
         </article>
 
         {/* Marketing CTA suppressed cluster-wide until /smart-home launches publicly. */}

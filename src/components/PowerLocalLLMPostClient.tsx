@@ -9,7 +9,7 @@
 //     this component never imports the powerLLMContent barrel.
 //   - LanguageSwitcher omitted in this iteration; cluster ships noindex until launch.
 
-import { TopLinks } from '@/components/TopLinks'
+import { MoreLinks, TopLinks } from '@/components/TopLinks'
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
@@ -1956,6 +1956,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
               </>
             )
           })()}
+          <MoreLinks lang={lang} />
         </article>
 
         {/* Internal next-step cards: keeps readers on-site after the last

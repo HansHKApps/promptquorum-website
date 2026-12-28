@@ -1,6 +1,6 @@
 'use client'
 
-import { TopLinks } from '@/components/TopLinks'
+import { MoreLinks, TopLinks } from '@/components/TopLinks'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AskHansBannerSlot, AskHansBannerPanels } from '@/components/ask-hans-banner/AskHansBanner'
 import { withCodeSpans } from '@/lib/withCodeSpans'
@@ -2059,6 +2059,7 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
               </>
             )
           })()}
+          <MoreLinks lang={lang} />
         </article>
 
         {/* Footer CTA */}

@@ -1,6 +1,6 @@
 'use client'
 
-import { TopLinks } from '@/components/TopLinks'
+import { MoreLinks, TopLinks } from '@/components/TopLinks'
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
 import { LocaleVideos } from '@/components/LocaleVideos'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
@@ -1260,6 +1260,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
               </>
             )
           })()}
+          <MoreLinks lang={lang} />
         </article>
 
         {(article as any)?.nextStep?.text && (

@@ -1,6 +1,6 @@
 'use client'
 
-import { TopLinks } from '@/components/TopLinks'
+import { MoreLinks, TopLinks } from '@/components/TopLinks'
 import { useState, useMemo, Fragment } from 'react'
 import { usePathname } from 'next/navigation'
 import { AuthorByline } from '@/components/AuthorByline'
@@ -754,6 +754,7 @@ function PromptBitesPostClientInner({ slug, lang, articleData, availableLangs, s
         {/* Go deeper */}
         <GoDeeper parentArticle={parentArticle} siblingBites={siblingBites} siblingTitles={siblingTitles} lang={lang} />
 
+        <MoreLinks lang={lang} />
         {/* Back to hub */}
         <div className="mt-8 pt-8 border-t border-primary/10">
           <Link
