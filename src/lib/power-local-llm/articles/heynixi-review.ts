@@ -6,7 +6,7 @@
 // Closed source per the maker's email. No founder badge (no maker approval of the text).
 import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
-import type { LLMArticle } from '@/lib/local-llm/types'
+import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {

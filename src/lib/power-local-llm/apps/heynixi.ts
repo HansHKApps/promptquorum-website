@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   engine: 'both',
   license: 'Proprietary (closed source)', // maker's email 2026-12-28; no licence or terms page found
   price: 'free', // "Nixi's dictation is free with no word limit"; no paid tier found (heynixi.app, 2026-12-28)
-  hardware: 'Windows: 64-bit Windows 10 or 11, about 4 GB free disk, 8 GB RAM recommended, GPU optional; Mac: Apple silicon (M1 or later)',
+  hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // heynixi.app: 8 GB memory recommended, about 4 GB free disk, graphics card optional (Windows); Mac: Apple silicon
   stars: null,
   addedDate: '2026-12-28',
   status: 'listed',
