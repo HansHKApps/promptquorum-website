@@ -144,6 +144,7 @@ https://www.promptquorum.com/local-llms/how-much-vram-local-llm
 https://www.promptquorum.com/local-llms/how-to-install-lm-studio
 https://www.promptquorum.com/local-llms/how-to-install-ollama
 https://www.promptquorum.com/local-llms/hp-z2-mini-g1a-local-ai-workstation
+https://www.promptquorum.com/local-llms/is-lm-studio-safe
 https://www.promptquorum.com/local-llms/laptop-vs-desktop-local-llm
 https://www.promptquorum.com/local-llms/llamacpp-vs-ollama-vs-vllm
 https://www.promptquorum.com/local-llms/llm-quantization-explained
@@ -1946,6 +1947,7 @@ https://www.promptquorum.com/smart-home/history-of-smart-home-technology
 https://www.promptquorum.com/smart-home/home-as-energy-microgrid
 https://www.promptquorum.com/smart-home/home-assistant-energy-dashboard-guide
 https://www.promptquorum.com/smart-home/home-assistant-getting-started
+https://www.promptquorum.com/smart-home/home-assistant-green-successor
 https://www.promptquorum.com/smart-home/home-assistant-ollama-integration
 https://www.promptquorum.com/smart-home/home-assistant-vs-alexa-vs-google
 https://www.promptquorum.com/smart-home/home-digital-twin-explained
