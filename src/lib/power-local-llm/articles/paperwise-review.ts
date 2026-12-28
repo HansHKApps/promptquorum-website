@@ -16,18 +16,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     originalSource: 'https://paperwise.dev',
-    nugget: {
-      angle: 'local OCR reads only 3 pages',
-      fact: 'In the v0.10.2 source, the local Tesseract path renders at most three pages of a PDF (first, second and last), and the default OCR engine is the LLM one, not Tesseract.',
-      sourceUrl: 'https://github.com/zellux/paperwise/blob/v0.10.2/src/paperwise/application/services/parsing.py',
-      readDate: '2026-12-25',
-    },
+    nugget: {"angle": "self-hosted PDF archive that answers questions with cited sources", "fact": "Paperwise is a self-hosted PDF archive with cited answers.", "sourceUrl": "https://github.com/zellux/paperwise/blob/v0.10.2/src/paperwise/application/services/parsing.py", "readDate": "2026-12-25"},
     theme: 'RAG & Document Chat',
-    title: 'Paperwise Review: Local OCR Reads Only 3 Pages per PDF',
-    seoTitle: 'Paperwise Review: Local OCR Reads Only 3 Pages per PDF',
+    title: 'Paperwise Review: Self-Hosted PDF Archive With Citations',
+    seoTitle: 'Paperwise Review: Self-Hosted PDF Archive With Citations',
     intro: '[Paperwise](https://paperwise.dev) is a self-hosted web app that reads, tags and answers questions about your PDFs and other documents. This review is based on the official site, its documentation and the source code of version 0.10.2 (27 November 2026), read on 25 December 2026; PromptQuorum has not installed or tested Paperwise.',
-    metaDescription: 'Paperwise is a self-hosted PDF archive with cited answers. Its default OCR setting is the model, not Tesseract. Setup, limits and privacy checks.',
-    twitterDescription: 'Paperwise review: in v0.10.2 local Tesseract OCR reads three pages per PDF, and the default OCR engine is the language model.',
+    metaDescription: 'Paperwise is a self-hosted PDF archive that answers questions with cited sources. OCR options, setup, limits and privacy checks.',
+    twitterDescription: 'Paperwise is a self-hosted PDF archive that answers questions with cited sources. OCR options, setup, limits and privacy checks.',
     audience: 'People who want to keep scans, statements and contracts in a self-hosted archive and need to know what really stays on their machine before they upload.',
     readTime: '6 min read',
     educationalLevel: 'Intermediate',
@@ -48,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise is a self-hosted document archive with OCR, automatic tagging and cited answers, for people who can run Docker.** **In version 0.10.2, its local Tesseract OCR reads at most three pages of each PDF, according to our reading of the source code.**',
+    leadAnswerBlock: '**Paperwise is a self-hosted document archive with OCR, automatic tagging and cited answers, for people who can run Docker.** **In version 0.10.2, its local Tesseract OCR processes up to three pages of each PDF, according to our reading of the source code.**',
     quickAnswerTop: {
       en: {
         question: 'Do my documents stay on my own machine with Paperwise?',
@@ -369,8 +364,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Paperwise Review: Local OCR Reads Only 3 Pages per PDF',
-      description: 'Paperwise is a self-hosted PDF archive with cited answers. Its default OCR setting is the model, not Tesseract. Setup, limits and privacy checks.',
+      headline: 'Paperwise Review: Self-Hosted PDF Archive With Citations',
+      description: 'Paperwise is a self-hosted PDF archive that answers questions with cited sources. OCR options, setup, limits and privacy checks.',
       url: 'https://www.promptquorum.com/power-local-llm/paperwise-review',
       inLanguage: 'en',
       datePublished: '2026-12-25',
@@ -442,11 +437,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Paperwise-Rezension: Lokale OCR liest nur 3 Seiten',
-    seoTitle: 'Paperwise-Rezension: Lokale OCR liest nur 3 PDF-Seiten',
+    title: 'Paperwise im Check: PDF-Archiv mit Quellen',
+    seoTitle: 'Paperwise im Check: PDF-Archiv mit Quellen',
     intro: '[Paperwise](https://paperwise.dev) ist eine selbst gehostete Web-App, die PDFs und andere Dokumente liest, verschlagwortet und Fragen dazu beantwortet. Diese Rezension stützt sich auf die offizielle Website, die Dokumentation und den Quellcode von Version 0.10.2 (27. November 2026), gelesen am 25. Dezember 2026; PromptQuorum hat Paperwise weder installiert noch getestet.',
-    metaDescription: 'Paperwise ist ein selbst gehostetes PDF-Archiv mit belegten Antworten. Voreingestellt liest das Modell, nicht Tesseract. Einrichtung, Grenzen, Datenschutz.',
-    twitterDescription: 'Paperwise: In Version 0.10.2 liest die lokale Tesseract-OCR drei Seiten je PDF, und voreingestellt ist das Sprachmodell.',
+    metaDescription: 'Paperwise ist ein selbst gehostetes PDF-Archiv, das Fragen mit zitierten Quellen beantwortet. OCR-Optionen, Setup, Grenzen und Datenschutzprüfung.',
+    twitterDescription: 'Paperwise ist ein selbst gehostetes PDF-Archiv, das Fragen mit zitierten Quellen beantwortet. OCR-Optionen, Setup, Grenzen und Datenschutzprüfung.',
     audience: 'Für alle, die Scans, Kontoauszüge und Verträge in einem selbst gehosteten Archiv ablegen möchten und vorher wissen müssen, was wirklich auf dem eigenen Rechner bleibt.',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Intermediate',
@@ -467,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise ist ein selbst gehostetes Dokumentenarchiv mit OCR, automatischer Verschlagwortung und belegten Antworten für alle, die Docker betreiben können.** **Nach unserer Lektüre des Quellcodes liest die lokale Tesseract-OCR in Version 0.10.2 höchstens drei Seiten je PDF.**',
+    leadAnswerBlock: '**Paperwise ist ein selbst gehostetes Dokumentenarchiv mit OCR, automatischer Verschlagwortung und belegten Antworten für alle, die Docker betreiben können.** **In Version 0.10.2 verarbeitet die lokale Tesseract-OCR laut unserer Lesart des Quellcodes bis zu drei Seiten je PDF.**',
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Dokumente mit Paperwise auf meinem Rechner?',
@@ -793,11 +788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Avis Paperwise : l’OCR local ne lit que 3 pages par PDF',
-    seoTitle: 'Avis Paperwise : l’OCR local lit 3 pages par PDF',
+    title: 'Paperwise : archive PDF auto-hébergée avec citations',
+    seoTitle: 'Paperwise : archive PDF auto-hébergée avec citations',
     intro: '[Paperwise](https://paperwise.dev) est une application web auto-hébergée qui lit, étiquette et interroge vos PDF et autres documents. Cet avis s’appuie sur le site officiel, la documentation et le code source de la version 0.10.2 (27 novembre 2026), consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Paperwise.',
-    metaDescription: 'Paperwise est une archive PDF auto-hébergée avec réponses sourcées. Par défaut, l’OCR passe par le modèle. Installation, limites et confidentialité.',
-    twitterDescription: 'Paperwise 0.10.2 : l’OCR local Tesseract lit trois pages par PDF, et le moteur OCR par défaut est le modèle de langage.',
+    metaDescription: 'Paperwise est une archive PDF auto-hébergée qui répond aux questions avec des sources citées.',
+    twitterDescription: 'Paperwise est une archive PDF auto-hébergée qui répond aux questions avec des sources citées.',
     audience: 'Pour les personnes qui veulent classer scans, relevés et contrats dans une archive auto-hébergée et savoir ce qui reste vraiment sur leur machine.',
     readTime: '6 min de lecture',
     educationalLevel: 'Intermediate',
@@ -818,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise est une archive documentaire auto-hébergée avec OCR, étiquetage automatique et réponses sourcées, pour qui sait faire tourner Docker.** **D’après notre lecture du code, l’OCR local Tesseract de la version 0.10.2 lit au plus trois pages par PDF.**',
+    leadAnswerBlock: '**Paperwise est une archive documentaire auto-hébergée avec OCR, étiquetage automatique et réponses sourcées, pour qui sait faire tourner Docker.** **Dans la version 0.10.2, son OCR Tesseract local traite jusqu’à trois pages par PDF, d’après notre lecture du code source.**',
     quickAnswerTop: {
       fr: {
         question: 'Mes documents restent-ils sur ma machine avec Paperwise ?',
@@ -1144,11 +1139,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Reseña de Paperwise: el OCR local solo lee 3 páginas',
-    seoTitle: 'Reseña de Paperwise: el OCR local lee 3 páginas por PDF',
+    title: 'Paperwise: archivo PDF autoalojado con citas',
+    seoTitle: 'Paperwise: archivo PDF autoalojado con citas',
     intro: '[Paperwise](https://paperwise.dev) es una aplicación web autoalojada que lee, etiqueta y responde preguntas sobre tus PDF y otros documentos. Esta reseña se basa en el sitio oficial, la documentación y el código fuente de la versión 0.10.2 (27 de noviembre de 2026), leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Paperwise.',
-    metaDescription: 'Paperwise es un archivo de PDF autoalojado con respuestas citadas. Por defecto, el OCR usa el modelo, no Tesseract. Instalación, límites y privacidad.',
-    twitterDescription: 'Paperwise 0.10.2: el OCR local con Tesseract lee tres páginas por PDF y el motor OCR predeterminado es el modelo de lenguaje.',
+    metaDescription: 'Paperwise es un archivo de PDF autoalojado que responde preguntas con fuentes citadas.',
+    twitterDescription: 'Paperwise es un archivo de PDF autoalojado que responde preguntas con fuentes citadas.',
     audience: 'Para quien quiere guardar escaneos, extractos y contratos en un archivo autoalojado y saber antes qué se queda de verdad en su equipo.',
     readTime: '6 min de lectura',
     educationalLevel: 'Intermediate',
@@ -1169,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise es un archivo documental autoalojado con OCR, etiquetado automático y respuestas citadas, para quien sabe usar Docker.** **Según nuestra lectura del código, el OCR local con Tesseract de la versión 0.10.2 lee como máximo tres páginas de cada PDF.**',
+    leadAnswerBlock: '**Paperwise es un archivo documental autoalojado con OCR, etiquetado automático y respuestas citadas, para quien sabe usar Docker.** **En la versión 0.10.2, su OCR Tesseract local procesa hasta tres páginas por PDF, según nuestra lectura del código fuente.**',
     quickAnswerTop: {
       es: {
         question: '¿Se quedan mis documentos en mi equipo con Paperwise?',
@@ -1495,11 +1490,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Análise do Paperwise: o OCR local lê só 3 páginas por PDF',
-    seoTitle: 'Análise do Paperwise: OCR local lê só 3 páginas por PDF',
+    title: 'Paperwise: arquivo de PDFs auto-hospedado com citações',
+    seoTitle: 'Paperwise: arquivo de PDFs auto-hospedado com citações',
     intro: 'O [Paperwise](https://paperwise.dev) é um aplicativo web auto-hospedado que lê, etiqueta e responde perguntas sobre seus PDFs e outros documentos. Esta análise se baseia no site oficial, na documentação e no código-fonte da versão 0.10.2 (27 de novembro de 2026), lidos em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o Paperwise.',
-    metaDescription: 'O Paperwise é um arquivo de PDFs auto-hospedado com respostas citadas. Por padrão, o OCR usa o modelo, não o Tesseract. Instalação, limites e privacidade.',
-    twitterDescription: 'Paperwise 0.10.2: o OCR local com Tesseract lê três páginas por PDF, e o mecanismo de OCR padrão é o modelo de linguagem.',
+    metaDescription: 'Paperwise é um arquivo de PDFs auto-hospedado que responde perguntas com fontes citadas.',
+    twitterDescription: 'Paperwise é um arquivo de PDFs auto-hospedado que responde perguntas com fontes citadas.',
     audience: 'Para quem quer guardar digitalizações, extratos e contratos em um arquivo auto-hospedado e saber antes o que realmente fica na própria máquina.',
     readTime: '6 min de leitura',
     educationalLevel: 'Intermediate',
@@ -1520,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**O Paperwise é um arquivo de documentos auto-hospedado com OCR, etiquetagem automática e respostas citadas, para quem sabe rodar o Docker.** **Pela nossa leitura do código, o OCR local com Tesseract da versão 0.10.2 lê no máximo três páginas de cada PDF.**',
+    leadAnswerBlock: '**O Paperwise é um arquivo de documentos auto-hospedado com OCR, etiquetagem automática e respostas citadas, para quem sabe rodar o Docker.** **Na versão 0.10.2, o OCR Tesseract local processa até três páginas por PDF, segundo nossa leitura do código-fonte.**',
     quickAnswerTop: {
       pt: {
         question: 'Meus documentos ficam na minha máquina com o Paperwise?',
@@ -1846,11 +1841,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Paperwiseレビュー：ローカルOCRはPDF3ページまで',
-    seoTitle: 'Paperwiseレビュー：ローカルOCRはPDF3ページまで',
+    title: 'Paperwise：引用付きの自前PDFアーカイブ',
+    seoTitle: 'Paperwise：引用付きの自前PDFアーカイブ',
     intro: '[Paperwise](https://paperwise.dev)は、PDFなどの文書を読み取り、タグ付けし、質問に答えるセルフホスト型のWebアプリです。本レビューは公式サイト、ドキュメント、バージョン0.10.2（2026年11月27日）のソースコードを2026年12月25日に確認したもので、PromptQuorumはインストールも試用もしていません。',
-    metaDescription: 'Paperwiseは出典付きで回答するセルフホスト型のPDF管理アプリ。OCRの初期設定はTesseractではなくモデルです。導入方法、制限、プライバシーを整理します。',
-    twitterDescription: 'Paperwise 0.10.2では、ローカルのTesseract OCRはPDF1件につき3ページまで。OCRの初期設定は言語モデルです。',
+    metaDescription: 'Paperwiseは、出典を引用して質問に答える自前運用のPDFアーカイブです。OCRの選択肢、セットアップ、制限、プライバシー確認を解説します。',
+    twitterDescription: 'Paperwiseは、出典を引用して質問に答える自前運用のPDFアーカイブです。OCRの選択肢、セットアップ、制限、プライバシー確認を解説します。',
     audience: 'スキャンや明細、契約書をセルフホストで保管したい方で、何が手元に残るのかを事前に知りたい方向けです。',
     readTime: '6分で読める',
     educationalLevel: 'Intermediate',
@@ -1871,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwiseは、OCR、自動タグ付け、出典付き回答を備えたセルフホスト型の文書保管アプリで、Dockerを扱える方向けです。** **ソースコードを読む限り、バージョン0.10.2のローカルTesseract OCRはPDF1件につき最大3ページしか読みません。**',
+    leadAnswerBlock: '**Paperwiseは、OCR、自動タグ付け、出典付き回答を備えたセルフホスト型の文書保管アプリで、Dockerを扱える方向けです。** **バージョン0.10.2では、ソースコードを読んだ限り、ローカルのTesseract OCRは各PDFの最大3ページを処理します。**',
     quickAnswerTop: {
       ja: {
         question: 'Paperwiseなら文書は自分のPCに残りますか？',
@@ -2197,11 +2192,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Paperwise 评测：本地 OCR 每个 PDF 只读 3 页',
-    seoTitle: 'Paperwise 评测：本地OCR每个PDF只读3页',
+    title: 'Paperwise：带引用的自托管 PDF 档案库',
+    seoTitle: 'Paperwise：带引用的自托管 PDF 档案库',
     intro: '[Paperwise](https://paperwise.dev) 是一款自托管网页应用，可读取、打标签并回答有关 PDF 等文档的问题。本评测基于 2026 年 12 月 25 日查阅的官网、文档和 0.10.2 版（2026 年 11 月 27 日）源代码；PromptQuorum 未安装或测试 Paperwise。',
-    metaDescription: 'Paperwise 是带引用回答的自托管 PDF 文档库。OCR 默认使用语言模型而非 Tesseract。本文梳理安装方式、页数限制和隐私要点，内容来自官网与源代码。',
-    twitterDescription: 'Paperwise 0.10.2：本地 Tesseract OCR 每个 PDF 只读三页，默认 OCR 引擎是语言模型。',
+    metaDescription: 'Paperwise 是自托管的 PDF 档案库，回答问题时会引用来源。介绍 OCR 选项、设置、限制与隐私核对。',
+    twitterDescription: 'Paperwise 是自托管的 PDF 档案库，回答问题时会引用来源。介绍 OCR 选项、设置、限制与隐私核对。',
     audience: '适合想把扫描件、账单和合同放进自托管文档库，并希望事先弄清哪些内容真正留在本机的读者。',
     readTime: '阅读约6分钟',
     educationalLevel: 'Intermediate',
@@ -2222,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise 是自托管文档库，提供 OCR、自动打标签和带引用的回答，适合会运行 Docker 的用户。** **根据我们对源代码的阅读，0.10.2 版的本地 Tesseract OCR 每个 PDF 最多只读三页。**',
+    leadAnswerBlock: '**Paperwise 是自托管文档库，提供 OCR、自动打标签和带引用的回答，适合会运行 Docker 的用户。** **据我们阅读源码，0.10.2 版中本地 Tesseract OCR 每个 PDF 最多处理三页。**',
     quickAnswerTop: {
       zh: {
         question: '使用 Paperwise 时，文档会留在我自己的电脑上吗？',
@@ -2548,11 +2543,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'مراجعة Paperwise: القراءة المحلية تقتصر على 3 صفحات',
-    seoTitle: 'مراجعة Paperwise: ‏OCR المحلي يقرأ ثلاث صفحات فقط',
+    title: 'Paperwise: أرشيف PDF ذاتي الاستضافة مع اقتباسات',
+    seoTitle: 'Paperwise: أرشيف PDF ذاتي الاستضافة مع اقتباسات',
     intro: '[Paperwise](https://paperwise.dev) تطبيق ويب مستضاف ذاتيًا يقرأ ملفات PDF وغيرها ويوسمها ويجيب عن الأسئلة حولها. تستند هذه المراجعة إلى الموقع الرسمي والوثائق والشيفرة المصدرية للإصدار 0.10.2 (27 نوفمبر 2026)، بعد قراءتها في 25 ديسمبر 2026؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره.',
-    metaDescription: 'Paperwise أرشيف PDF مستضاف ذاتيًا يجيب مع ذكر المصادر، ومحرك OCR الافتراضي فيه هو النموذج لا Tesseract. الإعداد والحدود والخصوصية.',
-    twitterDescription: 'في الإصدار 0.10.2 من Paperwise يقرأ OCR المحلي ثلاث صفحات لكل ملف PDF، والمحرك الافتراضي هو النموذج اللغوي.',
+    metaDescription: 'Paperwise أرشيف PDF ذاتي الاستضافة يجيب عن الأسئلة مع مصادر مقتبسة. خيارات OCR والإعداد والحدود وفحوص الخصوصية.',
+    twitterDescription: 'Paperwise أرشيف PDF ذاتي الاستضافة يجيب عن الأسئلة مع مصادر مقتبسة. خيارات OCR والإعداد والحدود وفحوص الخصوصية.',
     audience: 'لمن يريد حفظ المسوحات والكشوف والعقود في أرشيف مستضاف ذاتيًا ويحتاج إلى معرفة ما يبقى فعلًا على جهازه.',
     readTime: '6 دقائق للقراءة',
     educationalLevel: 'Intermediate',
@@ -2573,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise أرشيف مستندات مستضاف ذاتيًا يضم OCR ووسمًا تلقائيًا وإجابات بمصادرها، لمن يستطيع تشغيل Docker.** **وبحسب قراءتنا للشيفرة، لا يقرأ Tesseract المحلي في الإصدار 0.10.2 أكثر من ثلاث صفحات من كل ملف PDF.**',
+    leadAnswerBlock: '**Paperwise أرشيف مستندات مستضاف ذاتيًا يضم OCR ووسمًا تلقائيًا وإجابات بمصادرها، لمن يستطيع تشغيل Docker.** **في الإصدار 0.10.2، تعالج Tesseract المحلية حتى ثلاث صفحات من كل PDF بحسب قراءتنا للشيفرة المصدرية.**',
     quickAnswerTop: {
       ar: {
         question: 'هل تبقى مستنداتي على جهازي مع Paperwise؟',
@@ -2899,11 +2894,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Paperwise 리뷰: 로컬 OCR은 PDF당 3쪽만 읽습니다',
-    seoTitle: 'Paperwise 리뷰: 로컬 OCR은 PDF당 3쪽만 읽습니다',
+    title: 'Paperwise: 인용을 제공하는 자체 호스팅 PDF 보관소',
+    seoTitle: 'Paperwise: 인용을 제공하는 자체 호스팅 PDF 보관소',
     intro: '[Paperwise](https://paperwise.dev)는 PDF 등의 문서를 읽고 태그를 달며 질문에 답하는 셀프 호스팅 웹 앱입니다. 이 리뷰는 2026년 12월 25일에 확인한 공식 사이트, 문서, 0.10.2 버전(2026년 11월 27일) 소스 코드를 바탕으로 하며, PromptQuorum은 설치하거나 테스트하지 않았습니다.',
-    metaDescription: 'Paperwise는 출처를 달아 답하는 셀프 호스팅 PDF 보관함입니다. OCR 기본값은 Tesseract가 아니라 언어 모델입니다. 설치, 제한, 개인정보를 정리했습니다.',
-    twitterDescription: 'Paperwise 0.10.2에서 로컬 Tesseract OCR은 PDF당 3쪽만 읽으며, 기본 OCR 엔진은 언어 모델입니다.',
+    metaDescription: 'Paperwise는 출처를 인용해 질문에 답하는 자체 호스팅 PDF 보관소입니다. OCR 옵션, 설정, 한계, 개인정보 점검을 다룹니다.',
+    twitterDescription: 'Paperwise는 출처를 인용해 질문에 답하는 자체 호스팅 PDF 보관소입니다. OCR 옵션, 설정, 한계, 개인정보 점검을 다룹니다.',
     audience: '스캔본, 명세서, 계약서를 셀프 호스팅 보관함에 두고 싶고, 무엇이 내 컴퓨터에 남는지 먼저 알고 싶은 분을 위한 글입니다.',
     readTime: '6분 읽기',
     educationalLevel: 'Intermediate',
@@ -2924,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [
     ],
-    leadAnswerBlock: '**Paperwise는 OCR, 자동 태그, 출처가 달린 답변을 제공하는 셀프 호스팅 문서 보관함으로, Docker를 운영할 수 있는 분에게 맞습니다.** **소스 코드를 읽어 본 결과, 0.10.2 버전의 로컬 Tesseract OCR은 PDF당 최대 3쪽만 읽습니다.**',
+    leadAnswerBlock: '**Paperwise는 OCR, 자동 태그, 출처가 달린 답변을 제공하는 셀프 호스팅 문서 보관함으로, Docker를 운영할 수 있는 분에게 맞습니다.** **소스 코드를 읽은 바로는 0.10.2 버전의 로컬 Tesseract OCR은 PDF마다 최대 세 페이지를 처리합니다.**',
     quickAnswerTop: {
       ko: {
         question: 'Paperwise를 쓰면 문서가 내 컴퓨터에 남습니까?',
