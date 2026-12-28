@@ -1,0 +1,38 @@
+
+## 2026-12-28 (vs HEAD)
+- Latest stable version read: 0.1.1, released on 21 December 2026; the changelog also lists beta 0.1.2-beta.1 from 24 December 2026.
+- [Dicta Recorder on the App Store](https://apps.apple.com/app/id6833270634)
+- As read on 28 December 2026, the early-bird price is $5.99 for 2 Macs or $7.99 for 3 Macs, paid once with updates included; the developer shows $8.99 as the regular price. Each Mac has a 15-day free trial. Dicta Recorder for iPhone is free on the App Store and needs iOS 17 or later.
+- [Dicta Recorder on the App Store](https://apps.apple.com/app/id6833270634) — price and requirements of the iPhone app.
+- Gelesene aktuelle stabile Version: 0.1.1, veröffentlicht am 21. Dezember 2026; der Changelog nennt außerdem die Beta 0.1.2-beta.1 vom 24. Dezember 2026.
+- [Dicta Recorder im App Store](https://apps.apple.com/app/id6833270634)
+- Stand 28. Dezember 2026 beträgt der Early-Bird-Preis 5,99 $ für 2 Macs oder 7,99 $ für 3 Macs, einmal bezahlt und mit Updates; als regulären Preis nennt der Entwickler 8,99 $. Jeder Mac hat 15 Tage Testzeit. Dicta Recorder für das iPhone ist kostenlos im App Store erhältlich und braucht iOS 17 oder 
+- [Dicta Recorder im App Store](https://apps.apple.com/app/id6833270634) — Preis und Voraussetzungen der iPhone-App.
+- Última versión estable leída: 0.1.1, publicada el 21 de diciembre de 2026; el changelog lista además la beta 0.1.2-beta.1 del 24 de diciembre de 2026.
+- [Dicta Recorder en la App Store](https://apps.apple.com/app/id6833270634)
+- Según lo leído el 28 de diciembre de 2026, el precio de lanzamiento es $5.99 por 2 Mac o $7.99 por 3 Mac, pago único con actualizaciones incluidas; el desarrollador muestra $8.99 como precio normal. Cada Mac tiene 15 días de prueba. Dicta Recorder para iPhone es gratis en la App Store y requiere iOS
+- [Dicta Recorder en la App Store](https://apps.apple.com/app/id6833270634) — precio y requisitos de la app de iPhone.
+- Dernière version stable lue : 0.1.1, sortie le 21 décembre 2026 ; le changelog liste aussi la bêta 0.1.2-beta.1 du 24 décembre 2026.
+- [Dicta Recorder sur l’App Store](https://apps.apple.com/app/id6833270634)
+- D’après la lecture du 28 décembre 2026, le prix de lancement est de 5,99 $ pour 2 Mac ou 7,99 $ pour 3 Mac, payé une fois, mises à jour comprises ; le développeur affiche 8,99 $ comme prix normal. Chaque Mac a 15 jours d’essai. Dicta Recorder pour iPhone est gratuit sur l’App Store et exige iOS 17 o
+- [Dicta Recorder sur l’App Store](https://apps.apple.com/app/id6833270634) — prix et prérequis de l’appli iPhone.
+- 確認した最新の安定版は0.1.1で、2026年12月21日に公開されました。変更履歴には2026年12月24日のベータ版0.1.2-beta.1も載っています。
+- [App StoreのDicta Recorder](https://apps.apple.com/app/id6833270634)
+- 2026年12月28日に確認した時点で、早期割引価格は2台で5.99ドル、3台で7.99ドルの買い切りで、アップデート込みです。開発元は通常価格として8.99ドルを表示しています。各Macに15日間の無料試用があります。iPhone向けのDicta RecorderはApp Storeで無料で、iOS 17以降が必要です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- [App StoreのDicta Recorder](https://apps.apple.com/app/id6833270634) — iPhoneアプリの価格と動作要件。
+- 已核对的最新稳定版本：0.1.1，发布于 2026年12月21日；更新日志还列出 2026年12月24日的测试版 0.1.2-beta.1。
+- [App Store 上的 Dicta Recorder](https://apps.apple.com/app/id6833270634)
+- 截至 2026年12月28日查阅时，早鸟价为 2 台 Mac $5.99、3 台 Mac $7.99，一次付费并含更新；开发者将 $8.99 列为常规价。每台 Mac 有 15 天免费试用。iPhone 版 Dicta Recorder 可在 App Store 免费获取，需要 iOS 17 或更高版本。
+- [App Store 上的 Dicta Recorder](https://apps.apple.com/app/id6833270634) — iPhone 应用的价格和系统要求。
+- Última versão estável lida: 0.1.1, lançada em 21 de dezembro de 2026; o changelog também lista o beta 0.1.2-beta.1 de 24 de dezembro de 2026.
+- [Dicta Recorder na App Store](https://apps.apple.com/app/id6833270634)
+- Conforme lido em 28 de dezembro de 2026, o preço de lançamento é US$ 5,99 por 2 Macs ou US$ 7,99 por 3 Macs, pago uma vez e com atualizações incluídas; o desenvolvedor mostra US$ 8,99 como preço normal. Cada Mac tem 15 dias de teste. O Dicta Recorder para iPhone é gratuito na App Store e exige iOS 1
+- [Dicta Recorder na App Store](https://apps.apple.com/app/id6833270634) — preço e requisitos do app para iPhone.
+- أحدث إصدار مستقر قرأناه: 0.1.1، صدر في 21 ديسمبر 2026؛ ويسرد سجل التغييرات أيضًا الإصدار التجريبي 0.1.2-beta.1 بتاريخ 24 ديسمبر 2026.
+- [Dicta Recorder على App Store](https://apps.apple.com/app/id6833270634)
+- بحسب ما قرأناه في 28 ديسمبر 2026، سعر الإطلاق $5.99 لجهازي ماك أو $7.99 لثلاثة أجهزة، يُدفع مرة واحدة ويشمل التحديثات؛ ويعرض المطوّر $8.99 سعرًا عاديًا. لكل جهاز ماك تجربة مجانية 15 يومًا. Dicta Recorder لآيفون مجاني على App Store ويتطلب iOS 17 أو أحدث.
+- [Dicta Recorder على App Store](https://apps.apple.com/app/id6833270634) — سعر تطبيق آيفون ومتطلباته.
+- 확인한 최신 안정 버전은 0.1.1이며 2026년 12월 21일에 출시되었습니다. 변경 내역에는 2026년 12월 24일의 베타 0.1.2-beta.1도 나와 있습니다.
+- [App Store의 Dicta Recorder](https://apps.apple.com/app/id6833270634)
+- 2026년 12월 28일에 확인한 기준으로 얼리버드 가격은 Mac 2대 5.99달러, 3대 7.99달러이며 한 번 결제하면 업데이트가 포함됩니다. 개발사는 정가로 8.99달러를 표시합니다. Mac마다 15일 무료 체험이 있습니다. iPhone용 Dicta Recorder는 App Store에서 무료이며 iOS 17 이상이 필요합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- [App Store의 Dicta Recorder](https://apps.apple.com/app/id6833270634) — iPhone 앱의 가격과 요구 사항.

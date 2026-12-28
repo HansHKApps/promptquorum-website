@@ -73,8 +73,8 @@ export const copy: ListCopy = {
       slug: 'refto',
       role: 'Mac-Bibliothek für gespeicherte Quellen',
       bestFor: 'Bilder, PDFs und Webseiten in einer Bibliothek',
-      why: '**Refto hält Bilder, Videos, Audio, PDFs, Dokumente und Webseiten in einer Bibliothek auf Ihrem Mac und findet sie danach, was sie zeigen und sagen.** Die [Website des Herstellers](https://refto.one) nennt macOS 15 oder neuer auf Apple Silicon, sagt, dass die KI auf dem Mac läuft, und veröffentlicht einen MCP-Endpunkt, eine API und eine Browser-Erweiterung zum Speichern von Seiten.',
-      skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose App wollen oder ein älteres macOS nutzen: Laut Website ist Refto für eine Testzeit auf jedem Mac kostenlos und danach ein Einmalkauf. Die Startseite nennt keine Lizenz und beschreibt die Netzwerknutzung nicht; lesen Sie daher die Datenschutzangaben des Herstellers, bevor Sie sensible Dateien indizieren.',
+      why: '**Refto hält Bilder, Videos, Audio, PDFs, Dokumente und Webseiten in einer Bibliothek auf Ihrem Mac und findet sie danach, was sie zeigen und sagen.** Die [Website des Herstellers](https://refto.one) nennt macOS 15 oder neuer auf Apple Silicon, sagt, dass die KI standardmäßig auf dem Mac läuft, und veröffentlicht einen MCP-Endpunkt, eine API und eine Browser-Erweiterung zum Speichern von Seiten.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose App wollen oder ein älteres macOS nutzen: Laut Website ist Refto für eine Testzeit auf jedem Mac kostenlos und danach ein Einmalkauf. Die Startseite nennt keine Lizenz, und die [Datenschutzerklärung](https://refto.one/privacy) des Herstellers beschreibt eine optionale Cloud AI (Beta), die nach dem Einschalten verkleinerte Kopien der gewählten Inhalte an einen Cloud-Dienst sendet; lesen Sie sie, bevor Sie sensible Dateien indizieren.',
     },
     {
       slug: 'autorag',
