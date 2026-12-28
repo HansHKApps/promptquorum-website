@@ -1,3 +1,4 @@
+import { unstable_cache } from 'next/cache'
 import {
   UMAMI_API_BASE,
   UMAMI_DEFAULT_WEBSITE_ID,
@@ -44,5 +45,27 @@ export async function getUmamiStat(): Promise<UmamiStat | null> {
     return lastGood
   } catch {
     return lastGood
+  }
+}
+
+/** Throws instead of returning null, so unstable_cache never stores "no value" for a whole day (a throw is never cached). */
+async function readUmamiStatOrThrow(): Promise<UmamiStat> {
+  const stat = await getUmamiStat()
+  if (!stat) throw new Error('umami: no stat available')
+  return stat
+}
+
+const readUmamiStatDailyCached = unstable_cache(readUmamiStatOrThrow, ['umami-stat-daily'], { revalidate: 86400, tags: ['umami-stat'] })
+
+/**
+ * Same number as getUmamiStat(), refreshed once a day. For the statically rendered homepage only: the fetch above
+ * revalidates hourly, and the lowest revalidate a page reads becomes its ISR interval, so using it directly held every
+ * locale home at 1h. /partners and /api/stats/umami keep calling getUmamiStat() (hourly).
+ */
+export async function getUmamiStatDaily(): Promise<UmamiStat | null> {
+  try {
+    return await readUmamiStatDailyCached()
+  } catch {
+    return null
   }
 }
