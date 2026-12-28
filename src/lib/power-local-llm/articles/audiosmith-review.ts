@@ -2,6 +2,7 @@
 // Slug: audiosmith-review
 // Companion to: voicebox-review, voicestudio-review, mlx-audio-review, univocal-review
 // 2026-12-24: maker reply (York, ActNow) applied: stable status, word-level timestamps + subtitle export, Spanish UI; fromTheMaker added; founder-reviewed (owner instruction).
+// 2026-12-28: second founder round (York, ActNow) via the owner: the maker thanked for the review and sent no corrections for this page; fromTheMaker notes the round; founderReviewDates [2026-12-24, 2026-12-28]. Re-checked upstream: last push 2026-12-25 (README commit), newest release v0.5.4 of 2026-12-23 (GitHub API) => last-update date 2026-12-25, no stale warning.
 // Facts read 2026-12-22 from actnow.dev/audiosmith (home, changelog, download page, legal/privacy updated 2026-12-18, legal/terms, legal/refunds), the GitHub repository hehehai/AudioSmith (README, GitHub API: licence AGPL-3.0, last push 2026-12-20, Releases list at that date = prereleases; v0.5.4 stable entry dated 2026-12-23 read 2026-12-24) .
 // Not hands-on tested, no network capture. Last upstream update 2026-12-23 (GitHub release entry and last push) => under 90 days: no stale warning.
 // HQ flag NOT set: terms and refund policy name ActionNow, LLC but no page gives an address, country or governing law.
@@ -191,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last upstream update",
-            "AudioSmith": "23 December 2026"
+            "AudioSmith": "25 December 2026"
           },
           {
             "Attribute": "Type",
@@ -415,7 +416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "From the Maker",
         "content": [
-          "York of ActNow replied to this review with corrections on the release status, features and interface languages; they are applied. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "York of ActNow replied to this review with corrections on the release status, features and interface languages; they are applied. On 28 December 2026 York wrote again and sent no further corrections for this page. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
           "“I built AudioSmith because I wanted voice work to run on my own Mac, without uploading recordings or paying per character. It is for podcasters, audiobook authors and video makers, and for developers who need speech on localhost. What it does best is take a whole job from start to finish: a book becomes an M4B with chapters, or a video is dubbed in each speaker's own cloned voice. It is free and open source, and I keep working on speed and on more natural voices.”"
         ],
         "note": "— York (ActNow), maker of AudioSmith"
@@ -446,7 +447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is AudioSmith still maintained?",
-            "a": "The maker’s changelog dates version 0.5.4, a stable release, to 20 December 2026, and the last upstream activity we found is its GitHub release entry of 23 December 2026, so no stale-project warning applies."
+            "a": "The maker’s changelog dates version 0.5.4, a stable release, to 20 December 2026, and the last upstream activity we found is a commit to its GitHub repository on 25 December 2026 (the latest release entry there is dated 23 December 2026), so no stale-project warning applies."
           }
         ]
       },
@@ -665,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Upstream-Update",
-            "AudioSmith": "23. Dezember 2026"
+            "AudioSmith": "25. Dezember 2026"
           },
           {
             "Merkmal": "Typ",
@@ -889,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Vom Entwickler",
         "content": [
-          "York von ActNow hat auf diese Übersicht mit Korrekturen zum Release-Stand, zu Funktionen und zu den Oberflächensprachen geantwortet; sie sind eingearbeitet. Die folgende Notiz gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "York von ActNow hat auf diese Übersicht mit Korrekturen zum Release-Stand, zu Funktionen und zu den Oberflächensprachen geantwortet; sie sind eingearbeitet. Am 28. Dezember 2026 hat York sich erneut gemeldet und für diese Seite keine weiteren Korrekturen geschickt. Die folgende Notiz gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
           "„Ich habe AudioSmith gebaut, weil ich wollte, dass Sprachproduktion auf meinem eigenen Mac läuft, ohne Aufnahmen hochzuladen oder pro Zeichen zu bezahlen. Es ist für Podcaster, Hörbuchautoren und Videomacher gedacht und für Entwickler, die Sprachfunktionen auf localhost brauchen. Am besten ist es darin, eine ganze Aufgabe von Anfang bis Ende zu erledigen: Aus einem Buch wird ein M4B mit Kapiteln, oder ein Video wird mit der geklonten Stimme jeder sprechenden Person synchronisiert. Es ist kostenlos und quelloffen, und ich arbeite weiter an der Geschwindigkeit und an natürlicheren Stimmen.“"
         ],
         "note": "— York (ActNow), Entwickler von AudioSmith"
@@ -920,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wird AudioSmith noch gepflegt?",
-            "a": "Der Changelog des Entwicklers datiert die stabile Version 0.5.4 auf den 20. Dezember 2026, und die letzte Aktivität, die wir gefunden haben, ist ihr Release-Eintrag auf GitHub vom 23. Dezember 2026; eine Warnung vor einem ruhenden Projekt entfällt daher."
+            "a": "Der Changelog des Entwicklers datiert die stabile Version 0.5.4 auf den 20. Dezember 2026, und die letzte Aktivität, die wir gefunden haben, ist ein Commit in ihrem GitHub-Repository vom 25. Dezember 2026 (der neueste Release-Eintrag dort stammt vom 23. Dezember 2026); eine Warnung vor einem ruhenden Projekt entfällt daher."
           }
         ]
       },
@@ -1139,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización upstream",
-            "AudioSmith": "23 de diciembre de 2026"
+            "AudioSmith": "25 de diciembre de 2026"
           },
           {
             "Atributo": "Tipo",
@@ -1363,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Del desarrollador",
         "content": [
-          "York, de ActNow, respondió a esta reseña con correcciones sobre el estado de las versiones, las funciones y los idiomas de la interfaz; ya están aplicadas. La nota siguiente son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
+          "York, de ActNow, respondió a esta reseña con correcciones sobre el estado de las versiones, las funciones y los idiomas de la interfaz; ya están aplicadas. El 28 de diciembre de 2026, York volvió a escribir y no envió más correcciones para esta página. La nota siguiente son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
           "“Creé AudioSmith porque quería que el trabajo de voz se ejecutara en mi propio Mac, sin subir grabaciones ni pagar por carácter. Es para podcasters, autores de audiolibros y creadores de vídeo, y para desarrolladores que necesitan voz en localhost. Lo que mejor hace es completar un trabajo de principio a fin: un libro se convierte en un M4B con capítulos, o un vídeo se dobla con la voz clonada de cada hablante. Es gratuito y de código abierto, y sigo trabajando en la velocidad y en voces más naturales.”"
         ],
         "note": "— York (ActNow), desarrollador de AudioSmith"
@@ -1394,7 +1395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿AudioSmith sigue recibiendo mantenimiento?",
-            "a": "El registro de cambios del desarrollador fecha la versión estable 0.5.4 el 20 de diciembre de 2026, y la última actividad que encontramos es su publicación en GitHub del 23 de diciembre de 2026, por lo que no se aplica ninguna advertencia de proyecto inactivo."
+            "a": "El registro de cambios del desarrollador fecha la versión estable 0.5.4 el 20 de diciembre de 2026, y la última actividad que encontramos es un commit en su repositorio de GitHub del 25 de diciembre de 2026 (la publicación más reciente allí es del 23 de diciembre de 2026), por lo que no se aplica ninguna advertencia de proyecto inactivo."
           }
         ]
       },
@@ -1613,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Dernière mise à jour amont",
-            "AudioSmith": "23 décembre 2026"
+            "AudioSmith": "25 décembre 2026"
           },
           {
             "Attribut": "Type",
@@ -1837,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Le mot du développeur",
         "content": [
-          "York, d’ActNow, a répondu à cet avis avec des corrections sur l’état des versions, les fonctions et les langues de l’interface ; elles sont intégrées. La note ci-dessous reprend les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
+          "York, d’ActNow, a répondu à cet avis avec des corrections sur l’état des versions, les fonctions et les langues de l’interface ; elles sont intégrées. Le 28 décembre 2026, York a écrit de nouveau et n’a envoyé aucune autre correction pour cette page. La note ci-dessous reprend les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
           "“J’ai créé AudioSmith parce que je voulais que le travail vocal s’exécute sur mon propre Mac, sans envoyer d’enregistrements ni payer au caractère. Il s’adresse aux podcasteurs, aux auteurs de livres audio et aux vidéastes, ainsi qu’aux développeurs qui ont besoin de la voix sur localhost. Ce qu’il fait le mieux, c’est mener un travail complet du début à la fin : un livre devient un M4B avec chapitres, ou une vidéo est doublée avec la voix clonée de chaque intervenant. Il est gratuit et open source, et je continue à travailler sur la vitesse et sur des voix plus naturelles.”"
         ],
         "note": "— York (ActNow), développeur d’AudioSmith"
@@ -1868,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmith est-il toujours maintenu ?",
-            "a": "Le journal des modifications de l’éditeur date la version stable 0.5.4 du 20 décembre 2026, et la dernière activité trouvée est sa publication sur GitHub du 23 décembre 2026 ; aucun avertissement de projet à l’arrêt ne s’applique donc."
+            "a": "Le journal des modifications de l’éditeur date la version stable 0.5.4 du 20 décembre 2026, et la dernière activité trouvée est un commit dans son dépôt GitHub du 25 décembre 2026 (la dernière publication y date du 23 décembre 2026) ; aucun avertissement de projet à l’arrêt ne s’applique donc."
           }
         ]
       },
@@ -2087,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終アップストリーム更新",
-            "AudioSmith": "2026年12月23日"
+            "AudioSmith": "2026年12月25日"
           },
           {
             "項目": "種類",
@@ -2311,7 +2312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "開発者から",
         "content": [
-          "ActNowのYork氏から、このレビューに対してリリース状況、機能、インターフェース言語の修正が寄せられ、反映しました。以下は開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
+          "ActNowのYork氏から、このレビューに対してリリース状況、機能、インターフェース言語の修正が寄せられ、反映しました。York氏から2026年12月28日に再度連絡があり、このページへの追加の修正はありませんでした。以下は開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
           "“AudioSmithを作ったのは、録音をアップロードしたり文字数ごとに料金を払ったりせずに、音声の作業を自分のMacで実行したかったからです。ポッドキャスター、オーディオブックの著者、動画制作者、そしてlocalhostで音声機能を必要とする開発者に向けたアプリです。いちばん得意なのは、ひとつの仕事を最初から最後まで仕上げることです。本は章付きのM4Bになり、動画は話者それぞれのクローン音声で吹き替えられます。無料のオープンソースで、速度の向上とより自然な声のための開発を続けています。”"
         ],
         "note": "— York氏（ActNow）、AudioSmith開発者"
@@ -2342,7 +2343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmithは今もメンテナンスされていますか？",
-            "a": "開発元の変更履歴では安定版の0.5.4は2026年12月20日付で、確認できた直近の動きは2026年12月23日のGitHubリリース登録です。そのため、更新停止の警告は当てはまりません。"
+            "a": "開発元の変更履歴では安定版の0.5.4は2026年12月20日付で、確認できた直近の動きは2026年12月25日のGitHubリポジトリへのコミットです（最新のリリース登録は2026年12月23日付）。そのため、更新停止の警告は当てはまりません。"
           }
         ]
       },
@@ -2561,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "上游最近更新",
-            "AudioSmith": "2026 年 12 月 23 日"
+            "AudioSmith": "2026 年 12 月 25 日"
           },
           {
             "属性": "类型",
@@ -2785,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "开发者的话",
         "content": [
-          "ActNow 的 York 就本评测发来了关于版本状态、功能和界面语言的更正，均已采纳。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
+          "ActNow 的 York 就本评测发来了关于版本状态、功能和界面语言的更正，均已采纳。York 于 2026 年 12 月 28 日再次来信，未对本页提出新的更正。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
           "“我开发 AudioSmith，是因为我希望语音工作能在自己的 Mac 上完成，不用上传录音，也不用按字符付费。它面向播客创作者、有声书作者和视频制作者，也面向需要在 localhost 上使用语音功能的开发者。它最擅长的是把一整项工作从头做到尾：一本书变成带章节的 M4B，或者一段视频用每位说话人自己的克隆声音完成配音。它免费且开源，我也在持续改进速度，让声音更自然。”"
         ],
         "note": "— York（ActNow），AudioSmith 开发者"
@@ -2816,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmith 还在维护吗？",
-            "a": "开发者的更新日志把稳定版 0.5.4 的日期记为 2026 年 12 月 20 日，我们查到的最近动态是它在 GitHub 上 2026 年 12 月 23 日的发布记录，因此不适用项目停更警告。"
+            "a": "开发者的更新日志把稳定版 0.5.4 的日期记为 2026 年 12 月 20 日，我们查到的最近动态是它在 GitHub 仓库 2026 年 12 月 25 日的一次提交（最新的发布记录日期为 2026 年 12 月 23 日），因此不适用项目停更警告。"
           }
         ]
       },
@@ -3035,7 +3036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização upstream",
-            "AudioSmith": "23 de dezembro de 2026"
+            "AudioSmith": "25 de dezembro de 2026"
           },
           {
             "Atributo": "Tipo",
@@ -3259,7 +3260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Do desenvolvedor",
         "content": [
-          "York, da ActNow, respondeu a esta análise com correções sobre o status das versões, as funções e os idiomas da interface; elas foram aplicadas. A nota abaixo são as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
+          "York, da ActNow, respondeu a esta análise com correções sobre o status das versões, as funções e os idiomas da interface; elas foram aplicadas. Em 28 de dezembro de 2026, York escreveu de novo e não enviou mais correções para esta página. A nota abaixo são as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
           "“Criei o AudioSmith porque queria que o trabalho de voz rodasse no meu próprio Mac, sem enviar gravações nem pagar por caractere. Ele é para podcasters, autores de audiolivros e criadores de vídeo, e para desenvolvedores que precisam de voz em localhost. O que ele faz melhor é levar um trabalho inteiro do começo ao fim: um livro vira um M4B com capítulos, ou um vídeo é dublado com a voz clonada de cada falante. É gratuito e de código aberto, e continuo trabalhando na velocidade e em vozes mais naturais.”"
         ],
         "note": "— York (ActNow), desenvolvedor do AudioSmith"
@@ -3290,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O AudioSmith ainda recebe manutenção?",
-            "a": "O registro de alterações do desenvolvedor data a versão estável 0.5.4 de 20 de dezembro de 2026, e a atividade mais recente que encontramos é o lançamento dela no GitHub em 23 de dezembro de 2026, então nenhum aviso de projeto parado se aplica."
+            "a": "O registro de alterações do desenvolvedor data a versão estável 0.5.4 de 20 de dezembro de 2026, e a atividade mais recente que encontramos é um commit no repositório dela no GitHub em 25 de dezembro de 2026 (o lançamento mais recente ali é de 23 de dezembro de 2026), então nenhum aviso de projeto parado se aplica."
           }
         ]
       },
@@ -3509,7 +3510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "آخر تحديث من المصدر",
-            "AudioSmith": "23 ديسمبر 2026"
+            "AudioSmith": "25 ديسمبر 2026"
           },
           {
             "السمة": "النوع",
@@ -3733,7 +3734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "من المطوّر",
         "content": [
-          "ردّ York من ActNow على هذه المراجعة بتصحيحات حول حالة الإصدارات والميزات ولغات الواجهة، وقد طُبّقت. الملاحظة التالية هي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
+          "ردّ York من ActNow على هذه المراجعة بتصحيحات حول حالة الإصدارات والميزات ولغات الواجهة، وقد طُبّقت. وفي 28 ديسمبر 2026 كتب York مرة أخرى ولم يرسل تصحيحات إضافية لهذه الصفحة. الملاحظة التالية هي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
           "“بنيتُ AudioSmith لأنني أردت أن يعمل الإنتاج الصوتي على جهاز Mac الخاص بي، دون رفع التسجيلات أو الدفع مقابل كل حرف. وهو موجّه لصانعي البودكاست ومؤلفي الكتب الصوتية ومنتجي الفيديو، وللمطورين الذين يحتاجون إلى خدمات الكلام على localhost. وأفضل ما يفعله هو إنجاز المهمة كاملة من البداية إلى النهاية: يتحول الكتاب إلى ملف M4B بفصول، أو يُدبلَج الفيديو بالصوت المستنسخ لكل متحدث. وهو مجاني ومفتوح المصدر، وأواصل العمل على السرعة وعلى أصوات أكثر طبيعية.”"
         ],
         "note": "— York (ActNow)، مطوّر AudioSmith"
@@ -3764,7 +3765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل ما زال AudioSmith يُصان؟",
-            "a": "يؤرّخ سجل تغييرات المطوّر الإصدار المستقر 0.5.4 بيوم 20 ديسمبر 2026، وأحدث نشاط وجدناه هو تسجيل إصداره على GitHub بتاريخ 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف."
+            "a": "يؤرّخ سجل تغييرات المطوّر الإصدار المستقر 0.5.4 بيوم 20 ديسمبر 2026، وأحدث نشاط وجدناه هو إيداع (commit) في مستودعه على GitHub بتاريخ 25 ديسمبر 2026 (وأحدث إصدار هناك مؤرَّخ في 23 ديسمبر 2026)، فلا ينطبق تحذير المشروع المتوقف."
           }
         ]
       },
@@ -3983,7 +3984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "마지막 업스트림 업데이트",
-            "AudioSmith": "2026년 12월 23일"
+            "AudioSmith": "2026년 12월 25일"
           },
           {
             "항목": "유형",
@@ -4207,7 +4208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "개발자의 말",
         "content": [
-          "ActNow의 York가 이 리뷰에 대해 출시 상태, 기능, 인터페이스 언어에 관한 정정을 보내 와 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "ActNow의 York가 이 리뷰에 대해 출시 상태, 기능, 인터페이스 언어에 관한 정정을 보내 와 반영했습니다. 2026년 12월 28일에 York가 다시 연락했으며 이 페이지에 대한 추가 정정은 없었습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
           "“AudioSmith를 만든 이유는 녹음을 업로드하거나 글자 수만큼 비용을 내지 않고 제 Mac에서 음성 작업을 하고 싶었기 때문입니다. 팟캐스터, 오디오북 저자, 영상 제작자, 그리고 localhost에서 음성 기능이 필요한 개발자를 위한 앱입니다. 가장 잘하는 일은 작업 하나를 처음부터 끝까지 마치는 것입니다. 책은 챕터가 있는 M4B가 되고, 영상은 화자마다 복제한 본인의 목소리로 더빙됩니다. 무료 오픈소스이며, 속도와 더 자연스러운 목소리를 위해 계속 작업하고 있습니다.”"
         ],
         "note": "— York(ActNow), AudioSmith 개발자"
@@ -4238,7 +4239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmith는 지금도 유지 관리되고 있습니까?",
-            "a": "개발자의 변경 내역은 안정 버전 0.5.4의 날짜를 2026년 12월 20일로 표기하며, 확인된 가장 최근 활동은 2026년 12월 23일의 GitHub 릴리스 등록이므로 활동 중단 프로젝트 경고는 해당되지 않습니다."
+            "a": "개발자의 변경 내역은 안정 버전 0.5.4의 날짜를 2026년 12월 20일로 표기하며, 확인된 가장 최근 활동은 2026년 12월 25일의 GitHub 저장소 커밋(최신 릴리스 등록은 2026년 12월 23일)이므로 활동 중단 프로젝트 경고는 해당되지 않습니다."
           }
         ]
       },

@@ -1,0 +1,201 @@
+
+## 2026-12-28 (vs HEAD)
+- Last updated December 28, 2026
+- Refto is a Mac app from the maker ActNow that keeps images, videos, audio, PDFs, documents and web pages in one local library and finds them by what they show and say. According to the maker, the AI models run on the Mac by default and your files, their index and the model output stay there unless y
+- Refto is a Mac beta app that finds images, videos and PDFs by content. Per the maker, AI runs on the Mac; Cloud AI is optional. Price and privacy checked.
+- Refto review: Mac beta app that finds images, videos, audio and PDFs by content with AI models that, per the maker, run on the Mac by default, with optional Cloud AI. Not hands-on tested.
+- Mac users on Apple silicon who collect images, videos, audio and PDFs, want to find them by describing them with AI that runs on the Mac by default, and need the price, model, privacy and beta facts, including the optional Cloud AI.
+- **Refto is a Mac app (beta, Apple silicon, macOS 15 or later) that keeps images, videos, audio, PDFs, documents and web pages in a local library and finds them by what they show and say; according to the maker, the AI models run on the Mac by default and files, index and model output stay there unle
+- Yes by default, according to the maker. The privacy policy says the models that understand the library (search by what a picture shows, the text in images and PDFs, what is said in a video) run on the Mac, and that files, their index and what the models make of them stay there. The one exception is 
+- Closed source; 15-day free trial on each Mac, then a one-time licence. Cloud AI is optional and uses prepaid credits.
+- Latest release read: 0.1.0-beta.22, published on 28 December 2026.
+- Refto is a Mac beta app that finds your images, videos, audio, PDFs and web pages by what they show and say, using AI models that, according to the maker, run on your Mac by default.
+- You collect items into a library, Refto downloads its models once and indexes them, and you search by describing an item, dropping in a picture or typing words found inside it. According to the maker, nothing is uploaded unless you turn on the optional Cloud AI; the privacy policy lists trial and li
+- Beta 0.1.0-beta.22 (28 December 2026) for Apple silicon Macs on macOS 15 or later; Windows is listed as in development.
+- According to the policy, the optional Cloud AI (beta) is off until you sign in, accept a notice and turn it on; it uses prepaid credits and sends only scaled-down copies of the items you choose, not the originals.
+- Optional beta, off by default; uses credits
+- Beta; sign-in, notice, credits; off by default
+- **According to the maker, files, their index and what the models make of them stay on the Mac, and the Mac app has no analytics; the one exception is the optional Cloud AI (beta).** The privacy policy lists the cases in which the app goes online; PromptQuorum did not inspect network traffic or verif
+- Cloud AI (optional, beta): the policy says it is off until you sign in to a Refto account in the app, accept the Cloud AI notice and turn it on. According to the policy, it then sends only the items you choose, through the maker's server, to Alibaba Cloud Model Studio: images scaled to 512 pixels wi
+- According to the maker, yes once the models are downloaded: search runs on the Mac and only the links you collect need the internet. The first start needs a connection for the model download, and the trial and licence are checked with the maker about once a week; the terms say the app keeps working 
+- Does Refto upload my files to the cloud?
+- Not by default, according to the maker: the AI runs on the Mac, and files, index and model output stay there. Since 0.1.0-beta.22 (28 December 2026) an optional Cloud AI (beta) can analyse items you choose. According to the policy, it is off until you sign in, accept the notice and turn it on, uses 
+- The reservations: it is beta software the terms provide as is, the installer needs a free account, there is no Windows or Intel Mac build, the maker names no models, the trial and licence checks contact the maker weekly, the privacy and local-processing statements are the maker's own, the optional C
+- [Privacy policy](https://refto.one/privacy) — what stays on the Mac, when the app goes online and what Cloud AI sends.
+- [Local AI and visual search docs](https://refto.one/app/docs/local-ai-and-search) — model packs, search modes and Cloud AI.
+- Refto ist eine Mac-App des Entwicklers ActNow, die Bilder, Videos, Audiodateien, PDFs, Dokumente und Webseiten in einer lokalen Bibliothek bündelt und nach dem findet, was sie zeigen und sagen. Laut Hersteller laufen die KI-Modelle standardmäßig auf dem Mac, und Ihre Dateien, deren Index und die Mod
+- Refto ist eine Mac-Beta-App, die Bilder, Videos und PDFs nach Inhalt findet. Laut Hersteller läuft die KI auf dem Mac, Cloud AI optional. Preis geprüft.
+- Refto im Test: Mac-Beta-App, die Bilder, Videos, Audio und PDFs nach Inhalt findet; laut Hersteller läuft die KI standardmäßig auf dem Mac, Cloud AI optional. Nicht praktisch getestet.
+- Mac-Nutzer mit Apple Silicon, die Bilder, Videos, Audiodateien und PDFs sammeln, sie per Beschreibung mit einer KI wiederfinden wollen, die standardmäßig auf dem Mac läuft, und Fakten zu Preis, Modell, Datenschutz, Beta-Status und zur optionalen Cloud AI brauchen.
+- **Refto ist eine Mac-App (Beta, Apple Silicon, macOS 15 oder neuer), die Bilder, Videos, Audiodateien, PDFs, Dokumente und Webseiten in einer lokalen Bibliothek bündelt und nach dem findet, was sie zeigen und sagen; laut Hersteller laufen die KI-Modelle standardmäßig auf dem Mac, und Dateien, Index 
+- Ja, standardmäßig und laut Hersteller. Die Datenschutzerklärung sagt, die Modelle, die die Bibliothek verstehen (Suche nach dem Bildinhalt, Text in Bildern und PDFs, gesprochene Worte in Videos), liefen auf dem Mac, und Dateien, ihr Index und das, was die Modelle daraus machen, blieben dort. Die ein
+- Closed Source; 15 Tage kostenlos testen pro Mac, danach eine einmalige Lizenz. Cloud AI ist optional und verbraucht vorausbezahlte Credits.
+- Zuletzt gelesenes Release: 0.1.0-beta.22 vom 28. Dezember 2026.
+- Refto ist eine Mac-Beta-App, die Ihre Bilder, Videos, Audiodateien, PDFs und Webseiten nach dem findet, was sie zeigen und sagen, mit KI-Modellen, die laut Hersteller standardmäßig auf Ihrem Mac laufen.
+- Sie sammeln Inhalte in einer Bibliothek, Refto lädt seine Modelle einmalig und indiziert sie, und Sie suchen, indem Sie einen Inhalt beschreiben, ein Bild hineinziehen oder Wörter eintippen, die darin vorkommen. Laut Hersteller wird nichts hochgeladen, solange Sie die optionale Cloud AI nicht einsch
+- Beta 0.1.0-beta.22 (28. Dezember 2026) für Macs mit Apple Silicon ab macOS 15; Windows ist als in Entwicklung aufgeführt.
+- Laut Richtlinie ist die optionale Cloud AI (Beta) aus, bis Sie sich anmelden, einen Hinweis akzeptieren und sie einschalten; sie verbraucht vorausbezahlte Credits und sendet nur verkleinerte Kopien der gewählten Inhalte, nicht die Originale.
+- Release 28. Dezember 2026
+- Optional (Beta), standardmäßig aus; Credits
+- Beta; Anmeldung, Hinweis, Credits; standardmäßig aus
+- **Laut Hersteller bleiben Dateien, ihr Index und das, was die Modelle daraus machen, auf dem Mac, und die Mac-App enthält keine Analytics; die einzige Ausnahme ist die optionale Cloud AI (Beta).** Die Datenschutzerklärung führt die Fälle auf, in denen die App online geht; PromptQuorum hat den Netzwe
+- Cloud AI (optional, Beta): Laut Richtlinie ist sie aus, bis Sie sich in der App bei einem Refto-Konto anmelden, den Cloud-AI-Hinweis akzeptieren und sie einschalten. Laut Richtlinie sendet sie dann nur die von Ihnen gewählten Inhalte über den Server des Herstellers an Alibaba Cloud Model Studio: auf
+- Laut Hersteller ja, sobald die Modelle geladen sind: Die Suche läuft auf dem Mac, und nur die Links, die Sie sammeln, brauchen Internet. Der erste Start braucht eine Verbindung für den Modell-Download, und Test und Lizenz werden etwa einmal pro Woche beim Hersteller geprüft; laut Nutzungsbedingungen
+- Lädt Refto meine Dateien in die Cloud hoch?
+- Standardmäßig nicht, laut Hersteller: Die KI läuft auf dem Mac, und Dateien, Index und Modellergebnisse bleiben dort. Seit 0.1.0-beta.22 (28. Dezember 2026) kann eine optionale Cloud AI (Beta) von Ihnen gewählte Inhalte analysieren. Laut Richtlinie ist sie aus, bis Sie sich anmelden, den Hinweis akz
+- Die Vorbehalte: Es ist Beta-Software, die laut Nutzungsbedingungen ohne Gewähr bereitgestellt wird, der Installer braucht ein kostenloses Konto, es gibt keinen Windows- oder Intel-Mac-Build, der Hersteller nennt keine Modelle, Test- und Lizenzprüfungen kontaktieren den Hersteller wöchentlich, die Au
+- [Datenschutzerklärung](https://refto.one/privacy) — was auf dem Mac bleibt, wann die App online geht und was Cloud AI sendet.
+- [Doku zu lokaler KI und visueller Suche](https://refto.one/app/docs/local-ai-and-search) — Modellpakete, Suchmodi und Cloud AI.
+- Refto es una app para Mac del desarrollador ActNow que reúne imágenes, vídeos, audios, PDF, documentos y páginas web en una biblioteca local y los encuentra por lo que muestran y dicen. Según el desarrollador, los modelos de IA se ejecutan por defecto en el Mac y tus archivos, su índice y lo que gen
+- Refto es una app beta para Mac que encuentra imágenes, vídeos y PDF por contenido; según el desarrollador, la IA se ejecuta en el Mac. Cloud AI, opcional.
+- Reseña de Refto: app beta para Mac que encuentra imágenes, vídeos, audios y PDF por contenido; según el desarrollador, la IA corre por defecto en el Mac, Cloud AI opcional. Sin pruebas prácticas.
+- Usuarios de Mac con Apple silicon que reúnen imágenes, vídeos, audios y PDF, quieren encontrarlos describiéndolos con una IA que se ejecuta por defecto en el Mac y necesitan los datos de precio, modelos, privacidad, estado beta y la Cloud AI opcional.
+- **Refto es una app para Mac (beta, Apple silicon, macOS 15 o posterior) que reúne imágenes, vídeos, audios, PDF, documentos y páginas web en una biblioteca local y los encuentra por lo que muestran y dicen; según el desarrollador, los modelos de IA se ejecutan por defecto en el Mac y los archivos, e
+- Sí, por defecto y según el desarrollador. La política de privacidad dice que los modelos que entienden la biblioteca (búsqueda por lo que muestra una imagen, el texto en imágenes y PDF, lo que se dice en un vídeo) se ejecutan en el Mac, y que los archivos, su índice y lo que generan los modelos se q
+- Código cerrado; 15 días de prueba gratuita en cada Mac y después una licencia de pago único. Cloud AI es opcional y consume créditos de prepago.
+- Última versión leída: 0.1.0-beta.22, publicada el 28 de diciembre de 2026.
+- Refto es una app beta para Mac que encuentra tus imágenes, vídeos, audios, PDF y páginas web por lo que muestran y dicen, con modelos de IA que, según el desarrollador, se ejecutan por defecto en tu Mac.
+- Reúnes elementos en una biblioteca, Refto descarga sus modelos una vez y los indexa, y buscas describiendo un elemento, soltando una imagen o escribiendo palabras que aparecen dentro. Según el desarrollador, no se sube nada salvo que actives la Cloud AI opcional; la política de privacidad enumera la
+- Beta 0.1.0-beta.22 (28 de diciembre de 2026) para Mac con Apple silicon y macOS 15 o posterior; Windows figura como en desarrollo.
+- Según la política, la Cloud AI opcional (beta) está desactivada hasta que inicias sesión, aceptas un aviso y la activas; consume créditos de prepago y envía solo copias reducidas de los elementos que eliges, no los originales.
+- Versión del 28 de diciembre de 2026
+- Opcional (beta), desactivada; usa créditos
+- Lo que dice el desarrollador
+- Beta; inicio de sesión, aviso, créditos; desactivada
+- **Según el desarrollador, los archivos, su índice y lo que generan los modelos se quedan en el Mac, y la app para Mac no incluye analítica; la única excepción es la Cloud AI opcional (beta).** La política de privacidad enumera los casos en que la app se conecta; PromptQuorum no inspeccionó el tráfic
+- Cloud AI (opcional, beta): según la política, está desactivada hasta que inicias sesión en una cuenta de Refto en la app, aceptas el aviso de Cloud AI y la activas. Según la política, entonces envía solo los elementos que eliges, a través del servidor del desarrollador, a Alibaba Cloud Model Studio:
+- Según el desarrollador, sí una vez descargados los modelos: la búsqueda se ejecuta en el Mac y solo los enlaces que guardas necesitan internet. El primer arranque necesita conexión para descargar los modelos, y la prueba y la licencia se comprueban con el desarrollador una vez por semana aproximadam
+- ¿Refto sube mis archivos a la nube?
+- Por defecto no, según el desarrollador: la IA se ejecuta en el Mac y los archivos, el índice y lo que generan los modelos se quedan allí. Desde la 0.1.0-beta.22 (28 de diciembre de 2026), una Cloud AI opcional (beta) puede analizar los elementos que elijas. Según la política, está desactivada hasta 
+- Las reservas: es software beta que los términos ofrecen tal cual, el instalador requiere una cuenta gratuita, no hay versión para Windows ni para Mac con Intel, el desarrollador no nombra los modelos, las comprobaciones de prueba y licencia contactan con él cada semana, las afirmaciones de privacida
+- [Política de privacidad](https://refto.one/privacy) — qué permanece en el Mac, cuándo se conecta la app y qué envía Cloud AI.
+- [Documentación de IA local y búsqueda visual](https://refto.one/app/docs/local-ai-and-search) — paquetes de modelos, modos de búsqueda y Cloud AI.
+- Refto est une appli Mac de l’éditeur ActNow qui réunit images, vidéos, fichiers audio, PDF, documents et pages web dans une bibliothèque locale et les retrouve par ce qu’ils montrent et disent. Selon l’éditeur, les modèles d’IA s’exécutent par défaut sur le Mac et vos fichiers, leur index et les rés
+- Refto est une appli Mac en bêta qui retrouve images, vidéos et PDF par leur contenu ; selon l’éditeur, l’IA s’exécute sur le Mac. Cloud AI est facultative.
+- Test de Refto : appli Mac en bêta qui retrouve images, vidéos, audio et PDF par leur contenu ; selon l’éditeur, l’IA tourne par défaut sur le Mac, Cloud AI facultative. Non testée en pratique.
+- Utilisateurs de Mac avec Apple silicon qui rassemblent images, vidéos, fichiers audio et PDF, veulent les retrouver en les décrivant avec une IA qui s’exécute par défaut sur le Mac et ont besoin des faits sur le prix, les modèles, la confidentialité, le statut bêta et la Cloud AI facultative.
+- **Refto est une appli Mac (bêta, Apple silicon, macOS 15 ou ultérieur) qui réunit images, vidéos, fichiers audio, PDF, documents et pages web dans une bibliothèque locale et les retrouve par ce qu’ils montrent et disent ; selon l’éditeur, les modèles d’IA s’exécutent par défaut sur le Mac et les fic
+- Oui, par défaut et selon l’éditeur. La politique de confidentialité indique que les modèles qui comprennent la bibliothèque (recherche par ce que montre une image, texte dans les images et les PDF, paroles d’une vidéo) s’exécutent sur le Mac, et que les fichiers, leur index et ce que les modèles en 
+- Code fermé ; 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique. Cloud AI est facultative et consomme des crédits prépayés.
+- Dernière version lue : 0.1.0-beta.22, publiée le 28 décembre 2026.
+- Refto est une appli Mac en bêta qui retrouve vos images, vidéos, fichiers audio, PDF et pages web par ce qu’ils montrent et disent, avec des modèles d’IA qui, selon l’éditeur, s’exécutent par défaut sur votre Mac.
+- Vous rassemblez des éléments dans une bibliothèque, Refto télécharge ses modèles une fois et les indexe, et vous cherchez en décrivant un élément, en déposant une image ou en tapant des mots qu’il contient. Selon l’éditeur, rien n’est envoyé en ligne sauf si vous activez la Cloud AI facultative ; la
+- Bêta 0.1.0-beta.22 (28 décembre 2026) pour les Mac Apple silicon sous macOS 15 ou ultérieur ; Windows est indiqué comme en développement.
+- Selon la politique, la Cloud AI facultative (bêta) est désactivée tant que vous ne vous connectez pas, n’acceptez pas un avis et ne l’activez pas ; elle consomme des crédits prépayés et n’envoie que des copies réduites des éléments choisis, pas les originaux.
+- Version du 28 décembre 2026
+- Facultative (bêta), désactivée ; crédits
+- Bêta ; connexion, avis, crédits ; désactivée par défaut
+- **Selon l’éditeur, les fichiers, leur index et ce que les modèles en tirent restent sur le Mac, et l’appli Mac ne contient aucune analyse d’usage ; la seule exception est la Cloud AI facultative (bêta).** La politique de confidentialité énumère les cas où l’appli se connecte ; PromptQuorum n’a pas i
+- Cloud AI (facultative, bêta) : selon la politique, elle est désactivée tant que vous ne vous connectez pas à un compte Refto dans l’appli, n’acceptez pas l’avis Cloud AI et ne l’activez pas. Selon la politique, elle n’envoie alors que les éléments que vous choisissez, via le serveur de l’éditeur, à 
+- Selon l’éditeur, oui une fois les modèles téléchargés : la recherche s’exécute sur le Mac et seuls les liens que vous enregistrez ont besoin d’internet. Le premier lancement exige une connexion pour télécharger les modèles, et l’essai et la licence sont vérifiés auprès de l’éditeur environ une fois 
+- Refto envoie-t-elle mes fichiers dans le cloud ?
+- Pas par défaut, selon l’éditeur : l’IA s’exécute sur le Mac, et les fichiers, l’index et les résultats des modèles y restent. Depuis la 0.1.0-beta.22 (28 décembre 2026), une Cloud AI facultative (bêta) peut analyser les éléments que vous choisissez. Selon la politique, elle est désactivée tant que v
+- Les réserves : c’est un logiciel bêta que les conditions fournissent tel quel, l’installeur exige un compte gratuit, il n’existe pas de version Windows ni Mac Intel, l’éditeur ne nomme pas les modèles, les vérifications d’essai et de licence contactent l’éditeur chaque semaine, les affirmations sur 
+- [Politique de confidentialité](https://refto.one/privacy) — ce qui reste sur le Mac, quand l’appli se connecte et ce qu’envoie Cloud AI.
+- [Documentation IA locale et recherche visuelle](https://refto.one/app/docs/local-ai-and-search) — packs de modèles, modes de recherche et Cloud AI.
+- Reftoは、メーカーActNowが提供するMacアプリで、画像、動画、音声、PDF、文書、ウェブページを1つのローカルライブラリにまとめ、写っている内容や話している内容で探せます。メーカーによると、AIモデルは標準でMac上で動作し、ファイル、そのインデックス、モデルの出力は、任意機能のCloud AI（ベータ）をオンにしない限りMacに残ります。Cloud AIは選んだアイテムの縮小コピーを送信し、元のファイルは送りません。Apple silicon向けのベータ版で、15日間の無料試用のあとは買い切りライセンスです。このレビューではモデル、プライバシー、価格、制限を扱います。
+- ReftoはMac向けのベータ版アプリで、画像・動画・PDFを内容で検索します。メーカーによるとAIはMac上で動作し、Cloud AIは任意です。価格とプライバシーを確認済み。
+- Reftoレビュー：画像・動画・音声・PDFを内容で探すMacのベータ版アプリ。メーカーによるとAIモデルは標準でMac上で動作し、Cloud AIは任意。実機検証なし。
+- 画像、動画、音声、PDFを集めていて、標準でMac上で動作するAIを使い、内容を説明して探したいApple silicon搭載Macのユーザーで、価格、モデル、プライバシー、ベータ版の事実と任意のCloud AIについて知りたい方。
+- **Reftoは、画像、動画、音声、PDF、文書、ウェブページをローカルライブラリにまとめ、写っている内容や話している内容で探せるMacアプリ（ベータ版、Apple silicon、macOS 15以降）です。メーカーによると、AIモデルは標準でMac上で動作し、ファイル、インデックス、モデルの出力は、任意機能のCloud AI（ベータ）をオンにしない限りMacに残ります。** 標準のモデルパックは約1.3 GBで、アプリはクローズドソースです。15日間の無料試用のあとは買い切りで購入します。メーカーによると、Cloud AIは2026年12月28日のベータ22で追加され、前払いのクレジットを
+- はい、標準ではメーカーによるとMac上で動作します。プライバシーポリシーは、ライブラリを理解するモデル（画像の内容による検索、画像やPDF内の文字、動画内の音声）はMac上で動作し、ファイル、そのインデックス、モデルが生成した内容はMacに残ると説明しています。唯一の例外は、2026年12月28日に追加された任意機能のCloud AI（ベータ）です。サインインして通知に同意し、オンにするまでは無効で、オンにすると、ポリシーによれば選んだアイテムの縮小コピーだけを送信します。モデルはHugging Faceまたはそのミラーから一度だけダウンロードされ、標準のBasicパックは約1.3 GBです。
+- クローズドソース。各Macで15日間無料で試用でき、その後は買い切りライセンスです。Cloud AIは任意で、前払いのクレジットを消費します。
+- 確認した最新リリース：2026年12月28日公開の0.1.0-beta.22。
+- Reftoは、画像、動画、音声、PDF、ウェブページを写っている内容や話している内容で探すMacのベータ版アプリで、メーカーによるとAIモデルは標準でMac上で動作します。
+- アイテムをライブラリに集めると、Reftoがモデルを一度ダウンロードしてインデックスを作成します。アイテムの内容を説明する、画像をドロップする、中に含まれる言葉を入力するといった方法で探せます。メーカーによると、任意のCloud AIをオンにしない限り何もアップロードされず、プライバシーポリシーは、試用・ライセンスの確認、アップデート、モデルのダウンロード、保存したページの取得、Cloud AIをアプリがオンラインになる場合として挙げています。
+- macOS 15以降のApple silicon搭載Mac向けのベータ版0.1.0-beta.22（2026年12月28日）。Windowsは開発中と記載されています。
+- ポリシーによると、任意のCloud AI（ベータ）は、サインインして通知に同意し、オンにするまで無効です。前払いのクレジットを消費し、選んだアイテムの縮小コピーだけを送信し、元のファイルは送りません。
+- ベータ。サインイン、通知、クレジット。初期状態はオフ
+- **メーカーによると、ファイル、そのインデックス、モデルが生成した内容はMacに残り、Mac版アプリに解析機能はありません。例外は任意のCloud AI（ベータ）だけです。** プライバシーポリシーにはアプリがオンラインになる場合が列挙されています。PromptQuorumは通信内容を検査しておらず、これらの説明も検証していません。
+- Cloud AI（任意、ベータ）：ポリシーによると、アプリでReftoアカウントにサインインし、Cloud AIの通知に同意してオンにするまでは無効です。ポリシーによると、オンにすると選んだアイテムだけがメーカーのサーバー経由でAlibaba Cloud Model Studioに送られます。送られるのは、EXIFとGPSの情報を除いて長辺512ピクセルに縮小した画像、動画の数フレーム、短いテキスト抜粋、タグ名、そして（オフにしない限り）ファイル名です。ポリシーによると、元のファイルとファイルパスは送られず、中国本土のアカウントはAlibaba Cloudの北京リージョン、それ以外はシンガポー
+- メーカーによると、モデルをダウンロードしたあとは使えます。検索はMac上で動作し、インターネットが必要なのは収集するリンクだけです。初回起動時はモデルのダウンロードに接続が必要で、試用とライセンスは週に1回ほどメーカーで確認されます。利用規約によると、ライセンス確認のあとは接続なしで最大30日間動作します。Cloud AIをオンにした場合は接続が必要です。
+- Reftoはファイルをクラウドにアップロードしますか？
+- メーカーによると、標準ではアップロードしません。AIはMac上で動作し、ファイル、インデックス、モデルの出力はMacに残ります。0.1.0-beta.22（2026年12月28日）以降は、任意のCloud AI（ベータ）で選んだアイテムを解析できます。ポリシーによると、サインインして通知に同意し、オンにするまでは無効で、前払いのクレジットを消費し、送るのは縮小コピー（512ピクセルの画像、動画のフレーム、テキスト抜粋）だけで、元のファイルは送りません。オンにする前にプライバシーポリシーをお読みください。
+- 留意点：利用規約は現状有姿で提供されるベータ版ソフトウェアとしていること、インストーラーのダウンロードに無料アカウントが必要なこと、WindowsおよびIntel Mac向けのビルドがないこと、メーカーがモデル名を挙げていないこと、試用とライセンスの確認でメーカーと毎週通信すること、プライバシーとローカル処理に関する説明はメーカー自身のものであること、任意のCloud AIはオンにすると選んだアイテムの縮小コピーをクラウドサービスに送ること、そしてPromptQuorumが実機で検証していないことです。
+- [プライバシーポリシー](https://refto.one/privacy) — Mac上に残るもの、アプリがオンラインになる場合、Cloud AIが送るもの。
+- [ローカルAIとビジュアル検索のドキュメント](https://refto.one/app/docs/local-ai-and-search) — モデルパック、検索方法、Cloud AI。
+- Refto 是开发方 ActNow 推出的 Mac 应用，把图片、视频、音频、PDF、文档和网页集中在一个本地资源库中，按内容（画面和语音）查找。据开发方介绍，AI 模型默认在 Mac 上运行，你的文件、索引和模型输出会留在本机，除非你开启可选的 Cloud AI（测试版）；它会发送你所选项目的缩小副本，从不发送原始文件。它是面向 Apple 芯片的测试版，提供 15 天免费试用，之后为一次性付费授权。本文涵盖模型、隐私、价格和限制。
+- Refto 是 Mac 测试版应用，按内容查找图片、视频和 PDF，据开发方介绍 AI 在 Mac 上运行；Cloud AI 为可选。已核对价格与隐私。
+- Refto 评测：按内容查找图片、视频、音频和 PDF 的 Mac 测试版应用，据开发方介绍 AI 模型默认在 Mac 上运行，另有可选的 Cloud AI。未实际测试。
+- 使用 Apple 芯片 Mac、收集图片、视频、音频和 PDF，希望借助默认在 Mac 上运行的 AI、通过描述内容来找回它们，并需要价格、模型、隐私、测试版状态以及可选 Cloud AI 等事实的用户。
+- **Refto 是一款 Mac 应用（测试版，Apple 芯片，macOS 15 或更高版本），把图片、视频、音频、PDF、文档和网页集中在本地资源库中，按其画面和语音内容查找；据开发方介绍，AI 模型默认在 Mac 上运行，文件、索引和模型输出会留在本机，除非你开启可选的 Cloud AI（测试版）。** 默认模型包约 1.3 GB，应用为闭源软件，15 天免费试用后需一次性购买。据开发方介绍，Cloud AI 于 2026 年 12 月 28 日随测试版 22 加入，消耗预付积分，只发送你所选项目的缩小副本。本文依据开发方的页面和文档，并非实际测试。
+- 是的，默认如此，据开发方介绍。隐私政策称，理解资源库的模型（按画面内容搜索、识别图片和 PDF 中的文字、识别视频中的语音）在 Mac 上运行，文件、其索引以及模型生成的内容都留在 Mac 上。唯一的例外是 2026 年 12 月 28 日加入的可选 Cloud AI（测试版）：在你登录、接受提示并开启之前它是关闭的，开启后据政策只发送你所选项目的缩小副本。模型只需从 Hugging Face 或其镜像下载一次；默认的 Basic 包约 1.3 GB。
+- 闭源；每台 Mac 可免费试用 15 天，之后为一次性授权。Cloud AI 为可选功能，消耗预付积分。
+- 已读取的最新版本：0.1.0-beta.22，发布于 2026 年 12 月 28 日。
+- Refto 是一款 Mac 测试版应用，按画面和语音内容查找图片、视频、音频、PDF 和网页；据开发方介绍，其 AI 模型默认在你的 Mac 上运行。
+- 你把内容收集到资源库中，Refto 一次性下载模型并建立索引；你可以描述内容、拖入图片或输入其中出现的文字来搜索。据开发方介绍，除非你开启可选的 Cloud AI，否则不会上传任何内容；隐私政策把试用与授权检查、更新、下载模型、获取你保存的网页以及 Cloud AI 列为应用联网的情形。
+- 测试版 0.1.0-beta.22（2026 年 12 月 28 日），适用于 macOS 15 或更高版本的 Apple 芯片 Mac；Windows 版列为开发中。
+- 政策称，可选的 Cloud AI（测试版）在你登录、接受提示并开启之前保持关闭；它消耗预付积分，只发送所选项目的缩小副本，不发送原件。
+- **据开发方介绍，文件、其索引和模型生成的内容都留在 Mac 上，Mac 应用也没有分析统计；唯一的例外是可选的 Cloud AI（测试版）。** 隐私政策列出了应用联网的情形；PromptQuorum 未检查网络流量，也未核实这些说法。
+- Cloud AI（可选，测试版）：政策称，在你于应用中登录 Refto 账户、接受 Cloud AI 提示并开启之前，它一直关闭。政策称，开启后只有你选择的项目会经由开发方的服务器发送到 Alibaba Cloud Model Studio：去除 EXIF 和 GPS 信息、长边缩小到 512 像素的图片，少量视频帧，简短的文本摘录，你的标签名称，以及（除非你关闭）文件名。政策还称，原始文件和文件路径从不发送，中国大陆账户使用阿里云北京区域，其他账户使用新加坡区域，分析会消耗预付积分。
+- 据开发方介绍，模型下载完成后可以：搜索在 Mac 上运行，只有你收集的链接需要联网。首次启动需要联网下载模型，试用与授权大约每周与开发方核对一次；据条款，授权检查后应用在无网络的情况下最多可继续运行 30 天。若开启 Cloud AI，则需要联网。
+- 据开发方介绍，默认不会：AI 在 Mac 上运行，文件、索引和模型输出都留在本机。自 0.1.0-beta.22（2026 年 12 月 28 日）起，可选的 Cloud AI（测试版）可以分析你选择的项目。据政策，在你登录、接受提示并开启之前它是关闭的，会消耗预付积分，只发送缩小副本（512 像素图片、视频帧、文本摘录），从不发送原始文件。开启前请先阅读隐私政策。
+- 需要注意：条款称这是按现状提供的测试版软件；下载安装包需要免费账户；没有 Windows 或 Intel Mac 版本；开发方没有给出模型名称；试用与授权检查每周都会联系开发方；隐私和本地处理的说法出自开发方自己；可选的 Cloud AI 一旦开启，会把所选项目的缩小副本发送到云服务；PromptQuorum 没有实际测试该应用。
+- [隐私政策](https://refto.one/privacy) — 哪些内容留在 Mac 上，应用何时联网，以及 Cloud AI 会发送什么。
+- [本地 AI 与视觉搜索文档](https://refto.one/app/docs/local-ai-and-search) — 模型包、搜索方式与 Cloud AI。
+- O Refto é um app para Mac do desenvolvedor ActNow que reúne imagens, vídeos, áudios, PDFs, documentos e páginas da web em uma biblioteca local e os encontra pelo que mostram e dizem. Segundo o desenvolvedor, os modelos de IA rodam por padrão no Mac e seus arquivos, o índice deles e o resultado dos m
+- O Refto é um app beta para Mac que encontra imagens, vídeos e PDFs pelo conteúdo; segundo o desenvolvedor, a IA roda no Mac. O Cloud AI é opcional.
+- Análise do Refto: app beta para Mac que encontra imagens, vídeos, áudios e PDFs pelo conteúdo; segundo o desenvolvedor, a IA roda no Mac por padrão, Cloud AI opcional. Sem teste prático.
+- Usuários de Mac com Apple silicon que reúnem imagens, vídeos, áudios e PDFs, querem encontrá-los descrevendo o conteúdo, com uma IA que roda por padrão no Mac, e precisam dos fatos sobre preço, modelos, privacidade, status beta e o Cloud AI opcional.
+- **O Refto é um app para Mac (beta, Apple silicon, macOS 15 ou posterior) que reúne imagens, vídeos, áudios, PDFs, documentos e páginas da web em uma biblioteca local e os encontra pelo que mostram e dizem; segundo o desenvolvedor, os modelos de IA rodam por padrão no Mac e arquivos, índice e resulta
+- Sim, por padrão e segundo o desenvolvedor. A política de privacidade diz que os modelos que entendem a biblioteca (busca pelo que uma imagem mostra, texto em imagens e PDFs, fala em vídeos) rodam no Mac, e que os arquivos, o índice e o que os modelos produzem ficam lá. A única exceção é o recurso op
+- Código fechado; 15 dias de teste gratuito em cada Mac e depois uma licença única. O Cloud AI é opcional e consome créditos pré-pagos.
+- Última versão lida: 0.1.0-beta.22, publicada em 28 de dezembro de 2026.
+- O Refto é um app beta para Mac que encontra suas imagens, vídeos, áudios, PDFs e páginas da web pelo que mostram e dizem, com modelos de IA que, segundo o desenvolvedor, rodam por padrão no seu Mac.
+- Você reúne itens em uma biblioteca, o Refto baixa seus modelos uma vez e os indexa, e você busca descrevendo um item, soltando uma imagem ou digitando palavras que aparecem nele. Segundo o desenvolvedor, nada é enviado, a menos que você ative o Cloud AI opcional; a política de privacidade cita as ve
+- Beta 0.1.0-beta.22 (28 de dezembro de 2026) para Macs com Apple silicon e macOS 15 ou posterior; o Windows aparece como em desenvolvimento.
+- Segundo a política, o Cloud AI opcional (beta) fica desativado até você entrar na conta, aceitar um aviso e ativá-lo; ele consome créditos pré-pagos e envia apenas cópias reduzidas dos itens escolhidos, não os originais.
+- Versão de 28 de dezembro de 2026
+- Opcional (beta), desativado; usa créditos
+- O que o desenvolvedor diz
+- Beta; login, aviso, créditos; desativado por padrão
+- **Segundo o desenvolvedor, arquivos, índice e o que os modelos produzem ficam no Mac, e o app para Mac não tem análise de uso; a única exceção é o Cloud AI opcional (beta).** A política de privacidade lista os casos em que o app se conecta; a PromptQuorum não inspecionou o tráfego de rede nem verifi
+- Cloud AI (opcional, beta): segundo a política, fica desativado até você entrar em uma conta Refto no app, aceitar o aviso do Cloud AI e ativá-lo. Segundo a política, aí envia apenas os itens que você escolhe, pelo servidor do desenvolvedor, ao Alibaba Cloud Model Studio: imagens reduzidas a 512 pixe
+- Segundo o desenvolvedor, sim, depois de baixar os modelos: a busca roda no Mac e só os links que você salva precisam de internet. A primeira abertura precisa de conexão para baixar os modelos, e o teste e a licença são verificados com o desenvolvedor cerca de uma vez por semana; segundo os termos, o
+- O Refto envia meus arquivos para a nuvem?
+- Por padrão não, segundo o desenvolvedor: a IA roda no Mac, e arquivos, índice e resultado dos modelos ficam lá. Desde a 0.1.0-beta.22 (28 de dezembro de 2026), um Cloud AI opcional (beta) pode analisar os itens que você escolher. Segundo a política, ele fica desativado até você entrar na conta, acei
+- As ressalvas: é software beta que os termos fornecem no estado em que se encontra, o instalador exige uma conta gratuita, não há versão para Windows nem para Macs Intel, o desenvolvedor não nomeia os modelos, as verificações de teste e licença contatam o desenvolvedor toda semana, as afirmações sobr
+- [Política de privacidade](https://refto.one/privacy) — o que fica no Mac, quando o app se conecta e o que o Cloud AI envia.
+- [Documentação de IA local e busca visual](https://refto.one/app/docs/local-ai-and-search) — pacotes de modelos, modos de busca e Cloud AI.
+- Refto تطبيق Mac من المطوّر ActNow يجمع الصور ومقاطع الفيديو والملفات الصوتية وملفات PDF والمستندات وصفحات الويب في مكتبة محلية واحدة ويجدها بحسب ما تعرضه وتقوله. بحسب المطوّر، تعمل نماذج الذكاء الاصطناعي على الـ Mac افتراضيًا، وتبقى ملفاتك وفهرسها ومخرجات النماذج عليه ما لم تُفعّل ميزة Cloud AI الاخ
+- Refto تطبيق Mac تجريبي يجد الصور والفيديو وملفات PDF بحسب المحتوى، بذكاء اصطناعي يعمل بحسب المطوّر على الـ Mac؛ وCloud AI اختيارية. السعر والخصوصية.
+- مراجعة Refto: تطبيق Mac تجريبي يجد الصور والفيديو والصوت وPDF بحسب المحتوى بنماذج تعمل بحسب المطوّر على الـ Mac افتراضيًا، مع Cloud AI اختيارية. دون اختبار عملي.
+- مستخدمو Mac بمعالج Apple silicon الذين يجمعون الصور والفيديو والصوت وملفات PDF ويريدون العثور عليها بوصف محتواها بذكاء اصطناعي يعمل افتراضيًا على الـ Mac، ويحتاجون إلى حقائق السعر والنماذج والخصوصية وحالة النسخة التجريبية وميزة Cloud AI الاختيارية.
+- **Refto تطبيق Mac (إصدار تجريبي، Apple silicon، نظام macOS 15 أو أحدث) يجمع الصور ومقاطع الفيديو والملفات الصوتية وملفات PDF والمستندات وصفحات الويب في مكتبة محلية ويجدها بحسب ما تعرضه وتقوله؛ بحسب المطوّر، تعمل نماذج الذكاء الاصطناعي على الـ Mac افتراضيًا وتبقى الملفات والفهرس ومخرجات النماذج عليه 
+- نعم، افتراضيًا وبحسب المطوّر. تقول سياسة الخصوصية إن النماذج التي تفهم المكتبة (البحث بما تعرضه الصورة، والنص داخل الصور وملفات PDF، والكلام في الفيديو) تعمل على الـ Mac، وإن الملفات وفهرسها وما تنتجه النماذج تبقى عليه. والاستثناء الوحيد هو ميزة Cloud AI الاختيارية (تجريبية) التي أُضيفت في 28 ديسمبر
+- مغلق المصدر؛ تجربة مجانية 15 يومًا على كل Mac ثم ترخيص لمرة واحدة. Cloud AI اختيارية وتستهلك أرصدة مدفوعة مسبقًا.
+- آخر إصدار قُرئ: 0.1.0-beta.22 المنشور في 28 ديسمبر 2026.
+- Refto تطبيق Mac تجريبي يجد صورك ومقاطع الفيديو والملفات الصوتية وملفات PDF وصفحات الويب بحسب ما تعرضه وتقوله، بنماذج ذكاء اصطناعي تعمل بحسب المطوّر افتراضيًا على جهاز Mac لديك.
+- تجمع العناصر في مكتبة، فينزّل Refto نماذجه مرة واحدة ويفهرسها، وتبحث بوصف العنصر أو بإسقاط صورة أو بكتابة كلمات تظهر داخله. بحسب المطوّر لا يُرفع شيء ما لم تُفعّل ميزة Cloud AI الاختيارية؛ وتذكر سياسة الخصوصية فحوص التجربة والترخيص والتحديثات وتنزيل النماذج وجلب الصفحات التي تحفظها وCloud AI بوصفها 
+- إصدار تجريبي 0.1.0-beta.22 (28 ديسمبر 2026) لأجهزة Mac بمعالج Apple silicon ونظام macOS 15 أو أحدث؛ نسخة Windows مدرجة قيد التطوير.
+- بحسب السياسة، ميزة Cloud AI الاختيارية (تجريبية) معطّلة حتى تسجّل الدخول وتقبل الإشعار وتفعّلها؛ وتستهلك أرصدة مدفوعة مسبقًا ولا ترسل سوى نسخ مصغّرة من العناصر المختارة، لا الأصول.
+- اختيارية (تجريبية)، معطّلة افتراضيًا؛ بأرصدة
+- تجريبية؛ تسجيل دخول وإشعار وأرصدة؛ معطّلة افتراضيًا
+- **بحسب المطوّر، تبقى الملفات وفهرسها وما تنتجه النماذج على الـ Mac، ولا يتضمن تطبيق Mac أي تحليلات؛ والاستثناء الوحيد هو ميزة Cloud AI الاختيارية (تجريبية).** تسرد سياسة الخصوصية الحالات التي يتصل فيها التطبيق بالإنترنت؛ ولم تفحص PromptQuorum حركة الشبكة ولم تتحقق من هذه التصريحات.
+- Cloud AI (اختيارية، تجريبية): بحسب السياسة، تظل معطّلة حتى تسجّل الدخول إلى حساب Refto داخل التطبيق وتقبل إشعار Cloud AI وتفعّلها. وبحسب السياسة ترسل عندها العناصر التي تختارها فقط، عبر خادم المطوّر، إلى Alibaba Cloud Model Studio: صورًا مصغّرة إلى 512 بكسل دون بيانات EXIF أو GPS، وبضعة إطارات من ال
+- بحسب المطوّر، نعم بعد تنزيل النماذج: يعمل البحث على الـ Mac ولا تحتاج الإنترنت إلا الروابط التي تجمعها. يحتاج التشغيل الأول إلى اتصال لتنزيل النماذج، ويُفحص الترخيص والتجربة لدى المطوّر مرة أسبوعيًا تقريبًا؛ وتقول الشروط إن التطبيق يواصل العمل حتى 30 يومًا دون اتصال بعد فحص الترخيص. أما Cloud AI فتح
+- هل يرفع Refto ملفاتي إلى السحابة؟
+- ليس افتراضيًا، بحسب المطوّر: يعمل الذكاء الاصطناعي على الـ Mac وتبقى الملفات والفهرس ومخرجات النماذج عليه. ومنذ الإصدار 0.1.0-beta.22 (28 ديسمبر 2026) يمكن لميزة Cloud AI الاختيارية (تجريبية) تحليل العناصر التي تختارها. وبحسب السياسة هي معطّلة حتى تسجّل الدخول وتقبل الإشعار وتفعّلها، وتستهلك أرصدة م
+- التحفظات: هو برنامج تجريبي تقدّمه الشروط كما هو، ويحتاج المثبّت إلى حساب مجاني، ولا توجد نسخة لـ Windows أو لأجهزة Mac بمعالج Intel، ولا يذكر المطوّر أسماء النماذج، وفحوص التجربة والترخيص تتصل بالمطوّر أسبوعيًا، وتصريحات الخصوصية والمعالجة المحلية من المطوّر نفسه، وميزة Cloud AI الاختيارية ترسل بعد 
+- [سياسة الخصوصية](https://refto.one/privacy) — ما يبقى على الـ Mac ومتى يتصل التطبيق وما ترسله Cloud AI.
+- [وثائق الذكاء الاصطناعي المحلي والبحث المرئي](https://refto.one/app/docs/local-ai-and-search) — حزم النماذج وأنماط البحث وCloud AI.
+- Refto는 개발사 ActNow의 Mac 앱으로, 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 하나의 로컬 라이브러리에 모아 보이는 내용과 말하는 내용으로 찾아 줍니다. 개발사에 따르면 AI 모델은 기본적으로 Mac에서 실행되며, 파일, 색인, 모델 출력은 선택 기능인 Cloud AI(베타)를 켜지 않는 한 Mac에 남습니다. Cloud AI는 선택한 항목의 축소 사본을 전송하며 원본 파일은 전송하지 않습니다. Apple silicon용 베타이며 15일 무료 체험 뒤 1회 결제 라이선스를 구매합니다. 이 리뷰는 모델, 개인
+- Refto는 이미지·영상·PDF를 내용으로 찾는 Mac 베타 앱으로, 개발사에 따르면 AI가 Mac에서 실행되며 Cloud AI는 선택 사항입니다. 가격·개인정보 확인.
+- Refto 리뷰: 이미지, 영상, 오디오, PDF를 내용으로 찾는 Mac 베타 앱. 개발사에 따르면 AI 모델은 기본적으로 Mac에서 실행되며 Cloud AI는 선택 사항입니다. 직접 테스트하지 않았습니다.
+- 이미지, 영상, 오디오, PDF를 모으고 기본적으로 Mac에서 실행되는 AI로 내용을 설명해 찾고 싶은 Apple silicon Mac 사용자로, 가격, 모델, 개인정보, 베타 상태와 선택 기능인 Cloud AI에 대한 사실이 필요한 분.
+- **Refto는 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 로컬 라이브러리에 모아 보이는 내용과 말하는 내용으로 찾아 주는 Mac 앱(베타, Apple silicon, macOS 15 이상)입니다. 개발사에 따르면 AI 모델은 기본적으로 Mac에서 실행되며, 파일, 색인, 모델 출력은 선택 기능인 Cloud AI(베타)를 켜지 않는 한 Mac에 남습니다.** 기본 모델 팩은 약 1.3 GB이고 앱은 비공개 소스이며, 15일 무료 체험 뒤 1회 결제로 구매합니다. 개발사에 따르면 Cloud AI는 2026년 12월 28일 
+- 개발사에 따르면 기본적으로 그렇습니다. 개인정보 처리방침은 라이브러리를 이해하는 모델(이미지에 보이는 내용으로 검색, 이미지와 PDF 안의 글자, 영상 속 음성)이 Mac에서 실행되며, 파일, 색인, 모델이 만든 결과는 Mac에 남는다고 설명합니다. 유일한 예외는 2026년 12월 28일에 추가된 선택 기능 Cloud AI(베타)입니다. 로그인하고 안내에 동의한 뒤 켤 때까지는 꺼져 있으며, 켜면 방침에 따라 선택한 항목의 축소 사본만 전송합니다. 모델은 Hugging Face 또는 그 미러에서 한 번 내려받으며, 기본 Basic 
+- 비공개 소스이며 Mac마다 15일 무료 체험 뒤 1회 결제 라이선스를 구매합니다. Cloud AI는 선택 사항이며 선불 크레딧을 사용합니다.
+- 확인한 최신 릴리스: 2026년 12월 28일 공개된 0.1.0-beta.22.
+- Refto는 이미지, 영상, 오디오, PDF, 웹 페이지를 보이는 내용과 말하는 내용으로 찾는 Mac 베타 앱으로, 개발사에 따르면 AI 모델은 기본적으로 사용자의 Mac에서 실행됩니다.
+- 항목을 라이브러리에 모으면 Refto가 모델을 한 번 내려받아 색인을 만들고, 항목을 설명하거나 이미지를 끌어다 놓거나 그 안에 있는 단어를 입력해 검색합니다. 개발사에 따르면 선택 기능인 Cloud AI를 켜지 않는 한 아무것도 업로드되지 않으며, 개인정보 처리방침은 체험·라이선스 확인, 업데이트, 모델 다운로드, 저장한 페이지 가져오기, Cloud AI를 앱이 온라인에 연결되는 경우로 나열합니다.
+- macOS 15 이상 Apple silicon Mac용 베타 0.1.0-beta.22(2026년 12월 28일)이며 Windows는 개발 중으로 표시됩니다.
+- 방침에 따르면 선택 기능인 Cloud AI(베타)는 로그인하고 안내에 동의한 뒤 켤 때까지 꺼져 있으며, 선불 크레딧을 사용하고 선택한 항목의 축소 사본만 전송하며 원본은 보내지 않습니다.
+- **개발사에 따르면 파일, 색인, 모델이 만든 결과는 Mac에 남으며 Mac 앱에는 분석 도구가 없습니다. 유일한 예외는 선택 기능인 Cloud AI(베타)입니다.** 개인정보 처리방침은 앱이 온라인에 연결되는 경우를 나열합니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았고 이 설명을 검증하지 않았습니다.
+- Cloud AI(선택, 베타): 방침에 따르면 앱에서 Refto 계정에 로그인하고 Cloud AI 안내에 동의한 뒤 켤 때까지는 꺼져 있습니다. 방침에 따르면 켜면 선택한 항목만 개발사 서버를 거쳐 Alibaba Cloud Model Studio로 전송됩니다. 전송되는 것은 EXIF와 GPS 정보를 제거하고 긴 변을 512픽셀로 줄인 이미지, 영상의 몇몇 프레임, 짧은 텍스트 발췌, 태그 이름, 그리고 끄지 않은 경우 파일 이름입니다. 방침에 따르면 원본 파일과 파일 경로는 전송되지 않고, 중국 본토 계정은 Alibaba Cloud
+- 개발사에 따르면 모델을 내려받은 뒤에는 동작합니다. 검색은 Mac에서 실행되며 인터넷이 필요한 것은 수집하는 링크뿐입니다. 처음 실행할 때는 모델 다운로드를 위해 연결이 필요하고, 체험과 라이선스는 일주일에 한 번가량 개발사에서 확인됩니다. 이용약관에 따르면 라이선스 확인 뒤에는 연결 없이 최대 30일 동안 계속 동작합니다. Cloud AI를 켜면 연결이 필요합니다.
+- Refto는 내 파일을 클라우드에 업로드합니까?
+- 개발사에 따르면 기본적으로는 그렇지 않습니다. AI는 Mac에서 실행되며 파일, 색인, 모델 출력은 Mac에 남습니다. 0.1.0-beta.22(2026년 12월 28일)부터는 선택 기능인 Cloud AI(베타)로 선택한 항목을 분석할 수 있습니다. 방침에 따르면 로그인하고 안내에 동의한 뒤 켤 때까지 꺼져 있으며, 선불 크레딧을 사용하고 축소 사본(512픽셀 이미지, 영상 프레임, 텍스트 발췌)만 전송하며 원본 파일은 전송하지 않습니다. 켜기 전에 개인정보 처리방침을 읽어 보시기 바랍니다.
+- 유의할 점: 이용약관이 있는 그대로 제공되는 베타 소프트웨어로 설명하고, 설치 파일에 무료 계정이 필요하며, Windows와 Intel Mac용 빌드가 없고, 개발사가 모델 이름을 밝히지 않으며, 체험·라이선스 확인이 매주 개발사와 통신하고, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이며, 선택 기능인 Cloud AI를 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송되고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다.
+- [개인정보 처리방침](https://refto.one/privacy) — Mac에 남는 것, 앱이 온라인에 연결되는 경우, Cloud AI가 보내는 것.
+- [로컬 AI와 시각 검색 문서](https://refto.one/app/docs/local-ai-and-search) — 모델 팩, 검색 방식, Cloud AI.

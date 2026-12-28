@@ -1,0 +1,47 @@
+
+## 2026-12-28 (vs HEAD)
+- **VoxtMini is a free voice input app for macOS that, according to its documentation, runs local models by default and inserts the result at the cursor of the app you are using.** It can transcribe, translate and rewrite, the source is Apache-2.0, and the latest release read is 0.1.2 from 25 December
+- Latest release read: 0.1.2, 25 December 2026; last commit 28 December 2026.
+- Latest release read: 0.1.2, published on 25 December 2026; last commit 28 December 2026.
+- The reservations: it is a 0.1.2 release, it needs an Apple silicon Mac, the dictation languages named in the documentation are English, Chinese and Japanese, and the project's own page lists some Apple and remote paths as not yet checked on a real Mac. Its privacy statements are the project's own an
+- [Releases](https://github.com/hehehai/VoxtMini/releases) — version 0.1.2.
+- **VoxtMini ist eine kostenlose Spracheingabe-App für macOS, die laut Dokumentation standardmäßig lokale Modelle nutzt und das Ergebnis am Cursor der aktiven App einfügt.** Sie kann transkribieren, übersetzen und umschreiben, der Quellcode steht unter Apache-2.0, und die zuletzt gelesene Version ist 
+- Zuletzt gelesene Version: 0.1.2, 25. Dezember 2026; letzter Commit 28. Dezember 2026.
+- Zuletzt gelesene Version: 0.1.2, veröffentlicht am 25. Dezember 2026; letzter Commit 28. Dezember 2026.
+- Die Vorbehalte: Es ist ein Release 0.1.2, es erfordert einen Mac mit Apple Silicon, die in der Dokumentation genannten Diktatsprachen sind Englisch, Chinesisch und Japanisch, und die Seite des Projekts selbst führt einige Apple- und Remote-Pfade als noch nicht auf einem echten Mac geprüft auf. Die D
+- [Releases](https://github.com/hehehai/VoxtMini/releases) — Version 0.1.2.
+- **VoxtMini es una app gratuita de entrada de voz para macOS que, según su documentación, usa modelos locales por defecto e inserta el resultado en el cursor de la app que estás usando.** Puede transcribir, traducir y reescribir, el código es Apache-2.0 y la última versión leída es la 0.1.2 del 25 de
+- Última versión leída: 0.1.2, 25 de diciembre de 2026; último commit 28 de diciembre de 2026.
+- Última versión leída: 0.1.2, publicada el 25 de diciembre de 2026; último commit 28 de diciembre de 2026.
+- Las reservas: es una versión 0.1.2, requiere un Mac con Apple silicon, los idiomas de dictado nombrados en la documentación son inglés, chino y japonés, y la propia página del proyecto indica que algunas rutas de Apple y remotas aún no se han comprobado en un Mac real. Sus declaraciones de privacida
+- [Releases](https://github.com/hehehai/VoxtMini/releases) — versión 0.1.2.
+- **VoxtMini est une appli gratuite de saisie vocale pour macOS qui, selon sa documentation, utilise des modèles locaux par défaut et insère le résultat au curseur de l’appli que vous utilisez.** Elle peut transcrire, traduire et réécrire, le code est sous Apache-2.0 et la dernière version lue est la 
+- Dernière version lue : 0.1.2, 25 décembre 2026 ; dernier commit 28 décembre 2026.
+- Dernière version lue : 0.1.2, publiée le 25 décembre 2026 ; dernier commit 28 décembre 2026.
+- Les réserves : c’est une version 0.1.2, elle demande un Mac Apple silicon, les langues de dictée citées dans la documentation sont l’anglais, le chinois et le japonais, et la page du projet signale elle-même certains chemins Apple et distants comme non encore vérifiés sur un vrai Mac. Ses déclaratio
+- [Releases](https://github.com/hehehai/VoxtMini/releases) — version 0.1.2.
+- **VoxtMiniは、ドキュメントによれば既定でローカルモデルを使い、結果を使用中のアプリのカーソル位置に入力する、macOS向けの無料の音声入力アプリです。** 文字起こし、翻訳、書き換えができ、ソースはApache-2.0で、確認した最新リリースは2026年12月25日公開の0.1.2です。このレビューはリポジトリとWebサイトに基づいており、実機テストはしていません。
+- 確認した最新リリース：0.1.2（2026年12月25日）。最新コミットは2026年12月28日です。
+- 確認した最新リリース：0.1.2（2026年12月25日公開）。最新コミットは2026年12月28日です。
+- 注意点：バージョンは0.1.2で、Apple siliconのMacが必要です。ドキュメントで音声入力の言語として挙げられているのは英語、中国語、日本語で、プロジェクト自身のページにはAppleやリモート経由の一部がまだ実機で確認されていないとあります。プライバシーに関する記述はプロジェクト自身のもので、通信の検査では確認していません。
+- [リリース](https://github.com/hehehai/VoxtMini/releases) — バージョン0.1.2。
+- **据其文档介绍，VoxtMini 是一款免费的 macOS 语音输入应用，默认运行本地模型，并把结果插入你正在使用的应用的光标处。** 它可以转录、翻译和改写，源码为 Apache-2.0，我们查阅的最新版本是 2026年12月25日发布的 0.1.2。本评测依据代码仓库和网站，未做实机测试。
+- 查阅的最新版本：0.1.2，2026年12月25日；最近一次提交为 2026年12月28日。
+- 查阅的最新版本：0.1.2，发布于 2026年12月25日；最近一次提交为 2026年12月28日。
+- 需要注意：它是 0.1.2 版本，需要 Apple 芯片 Mac；文档中列出的听写语言是英语、中文和日语；项目自己的页面还把 Apple 和远程服务的部分路径列为尚未在真机上验证。其隐私说明来自项目自身，我们没有通过检查流量来验证。
+- [发布页](https://github.com/hehehai/VoxtMini/releases) — 0.1.2 版本。
+- **O VoxtMini é um app gratuito de entrada de voz para macOS que, segundo a documentação, usa modelos locais por padrão e insere o resultado no cursor do app que você está usando.** Ele pode transcrever, traduzir e reescrever, o código é Apache-2.0 e a última versão lida é a 0.1.2, de 25 de dezembro 
+- Última versão lida: 0.1.2, 25 de dezembro de 2026; último commit 28 de dezembro de 2026.
+- Última versão lida: 0.1.2, publicada em 25 de dezembro de 2026; último commit 28 de dezembro de 2026.
+- As ressalvas: é uma versão 0.1.2, exige um Mac com Apple silicon, os idiomas de ditado citados na documentação são inglês, chinês e japonês, e a própria página do projeto lista alguns caminhos da Apple e remotos como ainda não verificados em um Mac real. As declarações de privacidade são do próprio 
+- [Releases](https://github.com/hehehai/VoxtMini/releases) — versão 0.1.2.
+- **VoxtMini تطبيق مجاني للإدخال الصوتي على macOS يشغّل، بحسب وثائقه، نماذج محلية افتراضيًا ويدرج النتيجة عند مؤشر التطبيق الذي تستخدمه.** يمكنه التفريغ والترجمة وإعادة الصياغة، وشيفرته بترخيص Apache-2.0، وآخر إصدار اطلعنا عليه هو 0.1.2 بتاريخ 25 ديسمبر 2026. تعتمد هذه المراجعة على المستودع والموقعين،
+- آخر إصدار اطلعنا عليه: 0.1.2، 25 ديسمبر 2026؛ وآخر إيداع في 28 ديسمبر 2026.
+- آخر إصدار اطلعنا عليه: 0.1.2، نُشر في 25 ديسمبر 2026؛ وآخر إيداع في 28 ديسمبر 2026.
+- التحفظات: هو إصدار 0.1.2، ويتطلب ماك بمعالج أبل سيليكون، ولغات الإملاء المذكورة في الوثائق هي الإنجليزية والصينية واليابانية، وتدرج صفحة المشروع نفسه بعض مسارات أبل والخدمات البعيدة على أنها لم تُفحص بعد على ماك حقيقي. وتصريحات الخصوصية صادرة عن المشروع نفسه ولم يُتحقق منها بفحص حركة الشبكة.
+- [الإصدارات](https://github.com/hehehai/VoxtMini/releases) — الإصدار 0.1.2.
+- **VoxtMini는 문서에 따르면 기본으로 로컬 모델을 쓰고 결과를 사용 중인 앱의 커서 위치에 넣어 주는 macOS용 무료 음성 입력 앱입니다.** 받아쓰기, 번역, 다시 쓰기를 할 수 있고 소스는 Apache-2.0이며, 확인한 최신 릴리스는 2026년 12월 25일에 공개된 0.1.2입니다. 이 리뷰는 저장소와 웹사이트를 바탕으로 하며 직접 테스트하지 않았습니다.
+- 확인한 최신 릴리스: 0.1.2(2026년 12월 25일), 마지막 커밋은 2026년 12월 28일입니다.
+- 확인한 최신 릴리스: 0.1.2(2026년 12월 25일 공개), 마지막 커밋은 2026년 12월 28일입니다.
+- 유의점: 0.1.2 버전이며 Apple 실리콘 Mac이 필요합니다. 문서에 언급된 받아쓰기 언어는 영어, 중국어, 일본어이고, 프로젝트 자체 페이지에는 Apple 및 원격 경로 일부를 아직 실제 Mac에서 확인하지 않았다고 나와 있습니다. 개인정보 관련 설명은 프로젝트 자체의 것이며 트래픽 검사로 확인하지 않았습니다.
+- [릴리스](https://github.com/hehehai/VoxtMini/releases) — 버전 0.1.2.

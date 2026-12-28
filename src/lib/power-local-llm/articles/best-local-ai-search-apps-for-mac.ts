@@ -579,9 +579,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: A Mac Library for Saved References`,
         content: [
-          `**Refto keeps images, videos, audio, PDFs, documents and web pages in one library on your Mac and finds them by what they show and say.** [The maker’s site](https://refto.one) lists macOS 15 or later on Apple silicon, says the AI runs on the Mac, and publishes an MCP endpoint, an API and a browser extension for saving pages.`,
+          `**Refto keeps images, videos, audio, PDFs, documents and web pages in one library on your Mac and finds them by what they show and say.** [The maker’s site](https://refto.one) lists macOS 15 or later on Apple silicon, says the AI runs on the Mac by default, and publishes an MCP endpoint, an API and a browser extension for saving pages.`,
           `${factsLine('refto', 'en', LABELS.en)}`,
-          `Skip it if you want a free app or run an older macOS: the site says Refto is free for a trial period on each Mac and then a one-time purchase. The start page states no licence and does not describe network use, so read the maker’s privacy information before you index sensitive files.`,
+          `Skip it if you want a free app or run an older macOS: the site says Refto is free for a trial period on each Mac and then a one-time purchase. The start page states no licence, and the maker’s [privacy policy](https://refto.one/privacy) describes an optional Cloud AI (beta) that, once you turn it on, sends scaled-down copies of the items you choose to a cloud service, so read it before you index sensitive files.`,
         ],
       },
       pick_autorag: {
@@ -856,9 +856,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: Mac-Bibliothek für gespeicherte Quellen`,
         content: [
-          `**Refto hält Bilder, Videos, Audio, PDFs, Dokumente und Webseiten in einer Bibliothek auf Ihrem Mac und findet sie danach, was sie zeigen und sagen.** Die [Website des Herstellers](https://refto.one) nennt macOS 15 oder neuer auf Apple Silicon, sagt, dass die KI auf dem Mac läuft, und veröffentlicht einen MCP-Endpunkt, eine API und eine Browser-Erweiterung zum Speichern von Seiten.`,
+          `**Refto hält Bilder, Videos, Audio, PDFs, Dokumente und Webseiten in einer Bibliothek auf Ihrem Mac und findet sie danach, was sie zeigen und sagen.** Die [Website des Herstellers](https://refto.one) nennt macOS 15 oder neuer auf Apple Silicon, sagt, dass die KI standardmäßig auf dem Mac läuft, und veröffentlicht einen MCP-Endpunkt, eine API und eine Browser-Erweiterung zum Speichern von Seiten.`,
           `${factsLine('refto', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine kostenlose App wollen oder ein älteres macOS nutzen: Laut Website ist Refto für eine Testzeit auf jedem Mac kostenlos und danach ein Einmalkauf. Die Startseite nennt keine Lizenz und beschreibt die Netzwerknutzung nicht; lesen Sie daher die Datenschutzangaben des Herstellers, bevor Sie sensible Dateien indizieren.`,
+          `Verzichten Sie darauf, wenn Sie eine kostenlose App wollen oder ein älteres macOS nutzen: Laut Website ist Refto für eine Testzeit auf jedem Mac kostenlos und danach ein Einmalkauf. Die Startseite nennt keine Lizenz, und die [Datenschutzerklärung](https://refto.one/privacy) des Herstellers beschreibt eine optionale Cloud AI (Beta), die nach dem Einschalten verkleinerte Kopien der gewählten Inhalte an einen Cloud-Dienst sendet; lesen Sie sie, bevor Sie sensible Dateien indizieren.`,
         ],
       },
       pick_autorag: {
@@ -1133,9 +1133,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: Une bibliothèque Mac pour les références enregistrées`,
         content: [
-          `**Refto réunit images, vidéos, audio, PDF, documents et pages web dans une bibliothèque sur votre Mac et les retrouve par ce qu’ils montrent et disent.** [Le site de l’éditeur](https://refto.one) indique macOS 15 ou ultérieur sur puce Apple, précise que l’IA tourne sur le Mac et publie un point d’accès MCP, une API et une extension de navigateur pour enregistrer des pages.`,
+          `**Refto réunit images, vidéos, audio, PDF, documents et pages web dans une bibliothèque sur votre Mac et les retrouve par ce qu’ils montrent et disent.** [Le site de l’éditeur](https://refto.one) indique macOS 15 ou ultérieur sur puce Apple, précise que l’IA tourne par défaut sur le Mac et publie un point d’accès MCP, une API et une extension de navigateur pour enregistrer des pages.`,
           `${factsLine('refto', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application gratuite ou si votre macOS est plus ancien : selon le site, Refto est gratuit pendant une période d’essai sur chaque Mac, puis s’achète une fois. La page d’accueil n’indique aucune licence et ne décrit pas l’usage du réseau ; lisez donc les informations de confidentialité de l’éditeur avant d’indexer des fichiers sensibles.`,
+          `Passez votre chemin si vous voulez une application gratuite ou si votre macOS est plus ancien : selon le site, Refto est gratuit pendant une période d’essai sur chaque Mac, puis s’achète une fois. La page d’accueil n’indique aucune licence, et la [politique de confidentialité](https://refto.one/privacy) de l’éditeur décrit une Cloud AI facultative (bêta) qui, une fois activée, envoie des copies réduites des éléments choisis à un service cloud ; lisez-la avant d’indexer des fichiers sensibles.`,
         ],
       },
       pick_autorag: {
@@ -1410,9 +1410,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: 保存した資料のためのMacライブラリ`,
         content: [
-          `**Reftoは、画像、動画、音声、PDF、書類、Webページを自分のMac上の1つのライブラリにまとめ、写っているものや語られている内容から探せます。** [提供元のサイト](https://refto.one)にはAppleシリコンのmacOS 15以降と記載され、AIはMac上で動くとあり、MCPエンドポイント、API、ページ保存用のブラウザ拡張機能が公開されています。`,
+          `**Reftoは、画像、動画、音声、PDF、書類、Webページを自分のMac上の1つのライブラリにまとめ、写っているものや語られている内容から探せます。** [提供元のサイト](https://refto.one)にはAppleシリコンのmacOS 15以降と記載され、AIは標準でMac上で動くとあり、MCPエンドポイント、API、ページ保存用のブラウザ拡張機能が公開されています。`,
           `${factsLine('refto', 'ja', LABELS.ja)}`,
-          `無料のアプリが欲しい場合や、古いmacOSを使っている場合は避けてください。サイトによると、Macごとに試用期間は無料で、その後は買い切りです。トップページにはライセンスの記載がなく、ネットワーク利用の説明もないため、機密性のあるファイルを索引に入れる前に提供元のプライバシー情報を確認してください。`,
+          `無料のアプリが欲しい場合や、古いmacOSを使っている場合は避けてください。サイトによると、Macごとに試用期間は無料で、その後は買い切りです。トップページにはライセンスの記載がなく、[プライバシーポリシー](https://refto.one/privacy)には、オンにすると選んだアイテムの縮小コピーをクラウドサービスに送る任意のCloud AI（ベータ）が説明されています。機密性のあるファイルを索引に入れる前にお読みください。`,
         ],
       },
       pick_autorag: {
@@ -1687,9 +1687,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: 用于保存资料的 Mac 资料库`,
         content: [
-          `**Refto 把图片、视频、音频、PDF、文档和网页集中放进你 Mac 上的一个资料库，并按内容所呈现和所讲述的内容来查找。**[开发者官网](https://refto.one)列出 Apple 芯片上的 macOS 15 及以上，称 AI 在 Mac 上运行，并公开了 MCP 端点、API 和用于保存网页的浏览器扩展。`,
+          `**Refto 把图片、视频、音频、PDF、文档和网页集中放进你 Mac 上的一个资料库，并按内容所呈现和所讲述的内容来查找。**[开发者官网](https://refto.one)列出 Apple 芯片上的 macOS 15 及以上，称 AI 默认在 Mac 上运行，并公开了 MCP 端点、API 和用于保存网页的浏览器扩展。`,
           `${factsLine('refto', 'zh', LABELS.zh)}`,
-          `想要免费应用，或使用较旧 macOS 的人请跳过：官网称每台 Mac 有一段免费试用期，之后需一次性购买。首页没有写明许可证，也没有说明联网用途，所以在索引敏感文件前，请先阅读开发者的隐私说明。`,
+          `想要免费应用，或使用较旧 macOS 的人请跳过：官网称每台 Mac 有一段免费试用期，之后需一次性购买。首页没有写明许可证，[隐私政策](https://refto.one/privacy)则说明了可选的 Cloud AI（测试版）：开启后会把你所选项目的缩小副本发送到云服务。索引敏感文件前，请先阅读。`,
         ],
       },
       pick_autorag: {
@@ -1964,9 +1964,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: Una biblioteca para Mac con referencias guardadas`,
         content: [
-          `**Refto reúne imágenes, vídeos, audio, PDF, documentos y páginas web en una biblioteca en tu Mac y los encuentra por lo que muestran y dicen.** [El sitio del desarrollador](https://refto.one) indica macOS 15 o posterior con chip Apple, dice que la IA funciona en el Mac y publica un punto de conexión MCP, una API y una extensión del navegador para guardar páginas.`,
+          `**Refto reúne imágenes, vídeos, audio, PDF, documentos y páginas web en una biblioteca en tu Mac y los encuentra por lo que muestran y dicen.** [El sitio del desarrollador](https://refto.one) indica macOS 15 o posterior con chip Apple, dice que la IA funciona por defecto en el Mac y publica un punto de conexión MCP, una API y una extensión del navegador para guardar páginas.`,
           `${factsLine('refto', 'es', LABELS.es)}`,
-          `Descártala si quieres una app gratuita o usas un macOS anterior: según el sitio, Refto es gratuita durante un periodo de prueba en cada Mac y después se compra una vez. La página de inicio no indica licencia ni describe el uso de la red, así que lee la información de privacidad del desarrollador antes de indexar archivos sensibles.`,
+          `Descártala si quieres una app gratuita o usas un macOS anterior: según el sitio, Refto es gratuita durante un periodo de prueba en cada Mac y después se compra una vez. La página de inicio no indica licencia, y la [política de privacidad](https://refto.one/privacy) del desarrollador describe una Cloud AI opcional (beta) que, una vez activada, envía copias reducidas de los elementos elegidos a un servicio en la nube; léela antes de indexar archivos sensibles.`,
         ],
       },
       pick_autorag: {
@@ -2241,9 +2241,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: Uma biblioteca para Mac com referências salvas`,
         content: [
-          `**O Refto reúne imagens, vídeos, áudio, PDFs, documentos e páginas web em uma biblioteca no seu Mac e os acha pelo que mostram e dizem.** [O site do desenvolvedor](https://refto.one) indica macOS 15 ou posterior com chip Apple, diz que a IA roda no Mac e publica um endpoint MCP, uma API e uma extensão de navegador para salvar páginas.`,
+          `**O Refto reúne imagens, vídeos, áudio, PDFs, documentos e páginas web em uma biblioteca no seu Mac e os acha pelo que mostram e dizem.** [O site do desenvolvedor](https://refto.one) indica macOS 15 ou posterior com chip Apple, diz que a IA roda no Mac por padrão e publica um endpoint MCP, uma API e uma extensão de navegador para salvar páginas.`,
           `${factsLine('refto', 'pt', LABELS.pt)}`,
-          `Pule se você quer um app gratuito ou usa um macOS mais antigo: segundo o site, o Refto é gratuito por um período de teste em cada Mac e depois é uma compra única. A página inicial não indica licença nem descreve o uso da rede, então leia as informações de privacidade do desenvolvedor antes de indexar arquivos sensíveis.`,
+          `Pule se você quer um app gratuito ou usa um macOS mais antigo: segundo o site, o Refto é gratuito por um período de teste em cada Mac e depois é uma compra única. A página inicial não indica licença, e a [política de privacidade](https://refto.one/privacy) do desenvolvedor descreve o recurso opcional Cloud AI (beta), que, depois de ativado, envia cópias reduzidas dos itens escolhidos a um serviço em nuvem; leia-a antes de indexar arquivos sensíveis.`,
         ],
       },
       pick_autorag: {
@@ -2518,9 +2518,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: مكتبة على Mac للمراجع المحفوظة`,
         content: [
-          `**يحفظ Refto الصور والفيديو والصوت وملفات PDF والمستندات وصفحات الويب في مكتبة واحدة على Mac ويعثر عليها بما تعرضه وتقوله.** يذكر [موقع المطوّر](https://refto.one) macOS 15 أو أحدث على Apple silicon، ويقول إن الذكاء الاصطناعي يعمل على Mac، وينشر نقطة وصول MCP وواجهة API وإضافة متصفح لحفظ الصفحات.`,
+          `**يحفظ Refto الصور والفيديو والصوت وملفات PDF والمستندات وصفحات الويب في مكتبة واحدة على Mac ويعثر عليها بما تعرضه وتقوله.** يذكر [موقع المطوّر](https://refto.one) macOS 15 أو أحدث على Apple silicon، ويقول إن الذكاء الاصطناعي يعمل على Mac افتراضيًا، وينشر نقطة وصول MCP وواجهة API وإضافة متصفح لحفظ الصفحات.`,
           `${factsLine('refto', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت تطبيقًا مجانيًا أو كنت تستخدم macOS أقدم: يقول الموقع إن Refto مجاني خلال فترة تجريبية على كل جهاز Mac ثم شراء لمرة واحدة. لا تذكر الصفحة الرئيسية رخصة ولا تصف استخدام الشبكة، فاقرأ معلومات الخصوصية لدى المطوّر قبل فهرسة ملفات حساسة.`,
+          `تجاوزه إن أردت تطبيقًا مجانيًا أو كنت تستخدم macOS أقدم: يقول الموقع إن Refto مجاني خلال فترة تجريبية على كل جهاز Mac ثم شراء لمرة واحدة. لا تذكر الصفحة الرئيسية رخصة، وتصف [سياسة الخصوصية](https://refto.one/privacy) لدى المطوّر ميزة Cloud AI الاختيارية (تجريبية) التي ترسل بعد تفعيلها نسخًا مصغّرة من العناصر التي تختارها إلى خدمة سحابية، فاقرأها قبل فهرسة ملفات حساسة.`,
         ],
       },
       pick_autorag: {
@@ -2795,9 +2795,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-refto',
         title: `${toolOf('refto').name}: 저장한 자료를 위한 Mac 라이브러리`,
         content: [
-          `**Refto는 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 Mac의 라이브러리 하나에 모아 두고 그 내용과 말한 내용으로 찾아 줍니다.** [개발사 사이트](https://refto.one)는 Apple 실리콘의 macOS 15 이상을 명시하고, AI가 Mac에서 실행된다고 밝히며, MCP 엔드포인트, API, 페이지 저장용 브라우저 확장을 공개합니다.`,
+          `**Refto는 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 Mac의 라이브러리 하나에 모아 두고 그 내용과 말한 내용으로 찾아 줍니다.** [개발사 사이트](https://refto.one)는 Apple 실리콘의 macOS 15 이상을 명시하고, AI가 기본적으로 Mac에서 실행된다고 밝히며, MCP 엔드포인트, API, 페이지 저장용 브라우저 확장을 공개합니다.`,
           `${factsLine('refto', 'ko', LABELS.ko)}`,
-          `무료 앱을 원하거나 오래된 macOS를 쓰면 건너뛰십시오. 사이트에 따르면 Refto는 Mac마다 체험 기간 동안 무료이고 그 뒤에는 1회 구매입니다. 시작 페이지는 라이선스를 밝히지 않고 네트워크 사용도 설명하지 않으므로, 민감한 파일을 색인하기 전에 개발사의 개인정보 안내를 읽으십시오.`,
+          `무료 앱을 원하거나 오래된 macOS를 쓰면 건너뛰십시오. 사이트에 따르면 Refto는 Mac마다 체험 기간 동안 무료이고 그 뒤에는 1회 구매입니다. 시작 페이지는 라이선스를 밝히지 않으며, 개발사의 [개인정보 처리방침](https://refto.one/privacy)에는 켜면 선택한 항목의 축소 사본을 클라우드 서비스로 보내는 선택 기능 Cloud AI(베타)가 설명되어 있으므로, 민감한 파일을 색인하기 전에 읽으십시오.`,
         ],
       },
       pick_autorag: {
