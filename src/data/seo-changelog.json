@@ -144874,5 +144874,68 @@
       "t14": "2027-01-09",
       "t28": "2027-01-23"
     }
+  },
+  {
+    "id": "38fd91c7-57fc-4c19-b7b6-ece393a3ccdc",
+    "slug": "/local-llms/is-lm-studio-safe",
+    "date": "2026-12-28T20:37:00.359Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "(new page)",
+        "new": "Is LM Studio Safe? Privacy, Flaws and Settings (2026)"
+      }
+    ],
+    "reason": "New page for the query 'is lm studio safe' (brief 2026-12-28); existing checklist page ranks for it",
+    "queries": [
+      "is lm studio safe",
+      "lm studio safe",
+      "is lm studio safe to use",
+      "lm studio privacy"
+    ],
+    "angle": "six 2026 security flaws were fixed, but the changelog only says security hardening",
+    "baseline": {
+      "position": 2.55,
+      "impressions": 491,
+      "clicks": 2,
+      "ctr": 0.004073319755600814,
+      "period": "28d GSC pull 2026-12-28, query is lm studio safe (served by the checklist page)"
+    },
+    "deployedAt": "2026-12-28",
+    "measure": {
+      "t14": "2027-01-11",
+      "t28": "2027-01-25"
+    }
+  },
+  {
+    "id": "327c97d6-fc16-47a0-8cf0-93a6d43a8c0f",
+    "slug": "/smart-home/home-assistant-green-successor",
+    "date": "2026-12-28T20:37:00.480Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "(new page)",
+        "new": "Home Assistant Green Successor 2027: Wait or Buy Now?"
+      }
+    ],
+    "reason": "New page for 'home assistant green nachfolger' / alternative (brief 2026-12-28); queries served so far by best-smart-home-hubs-2027",
+    "queries": [
+      "home assistant green nachfolger",
+      "home assistant green alternative",
+      "alternative zu home assistant green"
+    ],
+    "angle": "no successor is announced, only reported for 2027",
+    "baseline": {
+      "position": 8.48,
+      "impressions": 574,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d GSC pull 2026-12-28, query home assistant green nachfolger (served by best-smart-home-hubs-2027)"
+    },
+    "deployedAt": "2026-12-28",
+    "measure": {
+      "t14": "2027-01-11",
+      "t28": "2027-01-25"
+    }
   }
 ]
