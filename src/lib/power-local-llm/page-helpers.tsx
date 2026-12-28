@@ -2170,6 +2170,7 @@ const HUB_THEMES: Array<{
       'sprich-review',
       'weesper-neon-flow-review',
       'dictaflow-review',
+      'heynixi-review',
       'weesper-transcribe-review',
       'whispy-review',
       'sablate-review',

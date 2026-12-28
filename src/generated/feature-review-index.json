@@ -3319,6 +3319,11 @@
     "urlSlug": "dictaflow-review",
     "url": "/power-local-llm/dictaflow-review"
   },
+  "heynixi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "heynixi-review",
+    "url": "/power-local-llm/heynixi-review"
+  },
   "martinloop": {
     "cluster": "power-local-llm",
     "urlSlug": "martinloop-review",

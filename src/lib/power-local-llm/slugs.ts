@@ -1084,6 +1084,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'dagu-review': 'dagu-review',
   'compunity-review': 'compunity-review',
   'dictaflow-review': 'dictaflow-review',
+  'heynixi-review': 'heynixi-review',
   'martinloop-review': 'martinloop-review',
   'vigil-soc-review': 'vigil-soc-review',
   'ilastik-review': 'ilastik-review',

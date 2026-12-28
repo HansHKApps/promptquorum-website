@@ -1250,6 +1250,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'dagu-review',
   'compunity-review',
   'dictaflow-review',
+  'heynixi-review',
   'martinloop-review',
   'vigil-soc-review',
   'ilastik-review',

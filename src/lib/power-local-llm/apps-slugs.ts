@@ -600,6 +600,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'dagu': 'dagu',
   'compunity': 'compunity',
   'dictaflow': 'dictaflow',
+  'heynixi': 'heynixi',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',
