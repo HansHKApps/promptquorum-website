@@ -286,11 +286,12 @@ A price inside a nugget follows the price rules of the run (§ UPDATE RULE at th
 
 **App reviews** also follow `docs/NAME_SEARCH_TITLES.md` (five research questions, fact file per app, title patterns, "Before you install" section). Protected pages and the title-change table below still apply.
 
-- Prefer the contrarian angle when the facts carry it: "Who Should Not Use <Name>", "Skip <Name> If <condition>", "Before You Choose <Name>: <drawback>".
+- **Contrarian angles ("Who Should Not Use", "Skip ... If", "Before You Choose ...: drawback") are NOT used in titles (owner rule 2026-12-28).** The drawback or risk goes into the body (a "Before you install" section or the first screen) with source and date. The title stays positive and plain, see `docs/GEO_WRITING_GUIDELINES.md` Rule 2d-bis.
 - Say what to use instead, and when the product is the right choice.
 - No "hidden", "secret", "scam" or "dangerous" without proof. No claim of testing unless we tested.
 - Vary the formula. Choose it from the page's facts, not from the last page written.
 - The name stays in the title so it matches the search. The nugget comes with it.
+- **The title must pass the reader test of `docs/GEO_WRITING_GUIDELINES.md` Rule 2d-bis (owner rule 2026-12-28, HARD):** positive, plain, not a question, no negative nugget, no finding about how the maker's pages are organised. The nugget is answered in the body and the description, not as a negative H1. Report "H1 reader test: pass" with the H1.
 - The description gives a second fact.
 - **No nugget: keep the current title. Never manufacture one.**
 - Every locale: same fact, natural wording, checked against that language's own queries. Follow `docs/geo-translation.md`.
