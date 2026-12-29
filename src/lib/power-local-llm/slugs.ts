@@ -1646,4 +1646,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'viska-review': 'viska-review',
   'vocatim-review': 'vocatim-review',
   'ygor-review': 'ygor-review',
+  'why-local-llm-refuses-harmless-requests': 'why-local-llm-refuses-harmless-requests',
 }

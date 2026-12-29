@@ -32020,6 +32020,24 @@
         "ko"
       ],
       "images": []
+    },
+    "why-local-llm-refuses-harmless-requests": {
+      "dateModified": "2026-12-29",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-29",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
     }
   },
   "prompt-bites": {
@@ -34341,6 +34359,24 @@
       "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "areUncensoredModelsSafeToDownload": {
+      "dateModified": "2026-12-29",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-29",
       "hasSections": true,
       "langs": [
         "en",
