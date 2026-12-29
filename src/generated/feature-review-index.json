@@ -5029,6 +5029,11 @@
     "urlSlug": "waveprompt-review",
     "url": "/power-local-llm/waveprompt-review"
   },
+  "crisp-video": {
+    "cluster": "power-local-llm",
+    "urlSlug": "crisp-video-review",
+    "url": "/power-local-llm/crisp-video-review"
+  },
   "vieneu-tts": {
     "cluster": "power-local-llm",
     "urlSlug": "vieneu-tts-review",

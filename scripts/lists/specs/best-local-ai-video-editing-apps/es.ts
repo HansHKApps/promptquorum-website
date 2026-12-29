@@ -1,34 +1,35 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de edición de video con IA local: 8 opciones para cortar, subtitular y escalar',
-  seoTitle: 'Mejores apps para editar video con IA local: 8 opciones',
-  metaDescription: 'Ocho apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.',
-  twitterDescription: '¿Qué app elegir para editar video con IA local? Ocho opciones para cortar, subtitular, crear clips cortos y escalar, con precio y licencia tomados de los registros.',
-  intro: 'Ocho apps cubren la mayoría de las formas de cortar, subtitular, limpiar y escalar video con IA local en tu propio equipo: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video} y {app:davinci-resolve-studio}. Esta lista te dice cuál elegir según tu sistema operativo, tu tarjeta gráfica y la tarea. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como edición de video.',
+  title: 'Mejores apps de edición de video con IA local: 9 opciones para cortar, subtitular y escalar',
+  seoTitle: 'Mejores apps para editar video con IA local: 9 opciones',
+  metaDescription: 'Nueve apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.',
+  twitterDescription: '¿Qué app elegir para editar video con IA local? Nueve opciones para cortar, subtitular, crear clips cortos y escalar, con precio y licencia tomados de los registros.',
+  intro: 'Nueve apps cubren la mayoría de las formas de cortar, subtitular, limpiar y escalar video con IA local en tu propio equipo: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} y {app:davinci-resolve-studio}. Esta lista te dice cuál elegir según tu sistema operativo, tu tarjeta gráfica y la tarea. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como edición de video.',
   audience: 'Personas que quieren cortar, subtitular, limpiar o escalar video en su propio equipo y necesitan una app que encaje con su sistema operativo, su tarjeta gráfica y su presupuesto',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de edición de video con IA local',
   targetKeywords: ['editor de video con ia sin conexión', 'editor de video ia local', 'editor de video gratis con ia', 'editor de video open source con ia', 'escalar video con ia', 'subtítulos automáticos video', 'video largo a clips cortos', 'upscaler de video gratis'],
-  leadAnswerBlock: '**Elige según la tarea. Para cortar y subtitular, empieza por Kdenlive (gratis) o Concat (gratis, también en Android). AutoClip convierte videos largos en clips con subtítulos, Vapourkit escala gratis en Windows y Linux, y DaVinci Resolve Studio y Topaz Video son las opciones de pago.**',
+  leadAnswerBlock: '**Elige según la tarea. Para cortar y subtitular, empieza por Kdenlive (gratis) o Concat (gratis, también en Android). AutoClip convierte videos largos en clips con subtítulos, Vapourkit escala gratis en Windows y Linux, y DaVinci Resolve Studio, Topaz Video y Crisp Video son las opciones de pago.**',
   quickAnswer: {
     question: '¿Qué app elegir para editar video con IA local en mi propio equipo?',
     answer: 'Depende de la tarea y de tu tarjeta gráfica. Kdenlive y Concat son los editores gratuitos con subtítulos locales, AutoClip crea clips cortos a partir de videos largos, y Vapourkit y Topaz Video escalan y limpian el material. DaVinci Resolve Studio es la suite de pago con herramientas de Neural Engine.',
     bullets: [
       'Editor gratuito en Windows, macOS y Linux: Kdenlive. Editor gratuito que también funciona en Android: Concat.',
       'Video largo en clips cortos con subtítulos: AutoClip. Grabaciones de pantalla con subtítulos locales: OpenScreen.',
-      'Escalar o restaurar material: Vapourkit (gratis, Windows y Linux), FrameShift (gratis, Windows) o Topaz Video (de pago, Windows y Mac).',
+      'Escalar o restaurar material: Vapourkit (gratis, Windows y Linux), FrameShift (gratis, Windows) o Topaz Video (de pago, Windows y Mac). Restaurar material antiguo con pago único: Crisp Video (Windows y Mac).',
       'Color, audio y herramientas de Neural Engine en una sola suite: DaVinci Resolve Studio (de pago).',
     ],
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de edición de video elegidas por tarea y plataforma; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
+    one: 'Nueve apps de edición de video elegidas por tarea y plataforma; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
     plain: 'Aquí, editar video significa cortar el material, añadir subtítulos, limpiarlo y escalarlo. «Local» quiere decir que la app hace ese trabajo en tu propio equipo en lugar de enviarlo a un servicio web. Algunas apps también ofrecen modelos en la nube o renderizado en la nube, así que revisa la columna «Ejecución».',
     items: [
       'Editores gratuitos con línea de tiempo: {app:kdenlive} (Windows, macOS, Linux) y {app:concat} (también Android).',
       'Video largo en clips con subtítulos: {app:autoclip}. Grabaciones de pantalla con subtítulos locales: {app:openscreen}.',
       'Escalar y limpiar: {app:vapourkit} (gratis), {app:frameshift} (gratis, Windows) o {app:topaz-video} (de pago).',
+      'Restaurar video antiguo con pago único: {app:crisp-video} (Windows y Mac, copia gratuita para probar).',
       'Suite completa con herramientas de Neural Engine: {app:davinci-resolve-studio} (de pago).',
       'Crear un video nuevo a partir de un prompt de texto es otra tarea; consulta la guía de imagen y video en «Lecturas relacionadas».',
     ],
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Grabaciones largas cortadas en clips con subtítulos:** {app:autoclip}.',
       '**Grabaciones de pantalla y demos de producto con subtítulos locales:** {app:openscreen}.',
       '**Escalar y limpiar:** {app:vapourkit} (gratis, Windows y Linux), {app:frameshift} (gratis, Windows, desde el menú contextual) o {app:topaz-video} (de pago, Windows y Mac).',
+      '**Restaurar video antiguo o de baja resolución con pago único:** {app:crisp-video} (Windows y Mac, con copia gratuita para probar).',
       '**Una suite de pago para color, audio y edición con herramientas de Neural Engine:** {app:davinci-resolve-studio}.',
       '**Una lista más acotada:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) y [apps de código abierto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
@@ -97,6 +99,13 @@ export const copy: ListCopy = {
       skip: 'Descártalo si quieres una herramienta gratuita o sin suscripción: Vapourkit y FrameShift escalan sin coste. Elige el renderizado local si el material debe quedarse en tu equipo, porque la página del desarrollador presenta el renderizado en la nube como una opción.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Ampliación y restauración de pago único para Mac y Windows',
+      bestFor: 'Restaurar video antiguo, pago único',
+      why: '**Crisp Video es una app de escritorio para Mac y Windows que amplía, reduce el ruido y restaura video con modelos de IA en tu propio equipo, y edita clips en una línea de tiempo.** [La página del desarrollador](https://crispvideo.app/es/) menciona ampliación con Real-ESRGAN, cámara lenta y movimiento más fluido con RIFE, reparación de polvo, un modo generativo Max solo para Mac y una copia gratuita sin cuenta, y su [página de precios](https://crispvideo.app/pricing/) describe Pro como una compra única.',
+      skip: 'Descártalo si necesitas una herramienta totalmente gratuita: según la página [Gratis o Pro](https://crispvideo.app/es/gratis-o-pro/) del desarrollador, la copia gratuita corta el video mejorado con IA a 15 segundos por exportación y añade una marca pequeña, y según su [página de Windows](https://crispvideo.app/windows/), el ampliador con IA necesita una tarjeta gráfica compatible con Vulkan. Max es solo para Mac y necesita 48 GB de memoria para video.',
+    },
+    {
       slug: 'davinci-resolve-studio',
       role: 'Suite de pago con herramientas de Neural Engine',
       bestFor: 'Color, audio y herramientas de IA en una suite',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
@@ -146,8 +155,8 @@ export const copy: ListCopy = {
     title: 'Preguntas frecuentes',
     faqs: [
       { q: '¿Cuál es la mejor app de edición de video con IA local?', a: 'Depende de la tarea. Kdenlive o Concat para cortar y subtitular gratis en un equipo, AutoClip para clips cortos a partir de un video largo, Vapourkit (gratis) o Topaz Video (de pago) para escalar, y DaVinci Resolve Studio para una suite de pago con herramientas de Neural Engine.' },
-      { q: '¿Cuáles de estas apps son gratuitas?', a: 'Kdenlive, Concat, AutoClip, OpenScreen, FrameShift y Vapourkit figuran como gratuitas. Topaz Video y DaVinci Resolve Studio son de pago. Consulta cada reseña para ver las partes opcionales de pago y las licencias de modelos que limitan el uso comercial.' },
-      { q: '¿Cuáles funcionan en Mac?', a: 'Kdenlive, Concat, OpenScreen, Topaz Video y DaVinci Resolve Studio indican macOS, y el README de AutoClip menciona los Mac con Apple silicon. Vapourkit y FrameShift no indican ninguna versión para macOS; la tabla final muestra las plataformas de cada app etiquetada.' },
+      { q: '¿Cuáles de estas apps son gratuitas?', a: 'Kdenlive, Concat, AutoClip, OpenScreen, FrameShift y Vapourkit figuran como gratuitas. Topaz Video y DaVinci Resolve Studio son de pago. Consulta cada reseña para ver las partes opcionales de pago y las licencias de modelos que limitan el uso comercial. Crisp Video tiene una copia gratuita y un Pro de pago único.' },
+      { q: '¿Cuáles funcionan en Mac?', a: 'Kdenlive, Concat, OpenScreen, Topaz Video y DaVinci Resolve Studio indican macOS, y el README de AutoClip menciona los Mac con Apple silicon. Vapourkit y FrameShift no indican ninguna versión para macOS; la tabla final muestra las plataformas de cada app etiquetada. Crisp Video también indica macOS, con Apple silicon y macOS 14 o posterior.' },
       { q: '¿Cuáles añaden subtítulos a un video?', a: 'La documentación de Kdenlive nombra VOSK y Whisper, el README de Concat describe subtítulos automáticos generados en tu equipo, AutoClip incrusta subtítulos en sus clips, la documentación de OpenScreen describe subtítulos creados en local con whisper.cpp, y el README de FrameShift describe archivos de subtítulos creados con Whisper en local. Los detalles están en la reseña de cada app.' },
       { q: '¿Cuáles escalan o limpian video?', a: 'Vapourkit y FrameShift son gratuitas y escalan video con modelos de IA en tu propio equipo, Topaz Video menciona escalado, reducción de ruido e interpolación, y DaVinci Resolve Studio cita Super Scale entre sus herramientas de Neural Engine. Las páginas de los desarrolladores describen estas funciones; PromptQuorum no comparó los resultados.' },
       { q: '¿Un editor de video es lo mismo que un generador de video?', a: 'No. Un editor trabaja con material que ya tienes; un generador crea clips nuevos a partir de un prompt de texto o de imagen. La generación tiene su propia guía y su propia lista, enlazadas en «Lecturas relacionadas».' },

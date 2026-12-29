@@ -1,34 +1,35 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地 AI 视频剪辑应用：8款剪辑、字幕与画质放大工具推荐',
+  title: '最佳本地 AI 视频剪辑应用：9款剪辑、字幕与画质放大工具推荐',
   seoTitle: '本地 AI 视频剪辑应用推荐：剪辑、字幕、画质放大',
-  metaDescription: '精选8款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。',
-  twitterDescription: '想用本地 AI 编辑视频，该选哪款应用？按剪辑、字幕、短视频切片和画质放大推荐8款，价格与许可证来自应用记录。',
-  intro: '下面8款应用覆盖了在自己电脑上用本地 AI 剪辑、加字幕、清理和放大视频的大部分方式：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video} 和 {app:davinci-resolve-studio}。本页告诉你，按操作系统、显卡和具体任务该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末的表格列出了所有带视频剪辑标签的 {N} 款应用。',
+  metaDescription: '精选9款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。',
+  twitterDescription: '想用本地 AI 编辑视频，该选哪款应用？按剪辑、字幕、短视频切片和画质放大推荐9款，价格与许可证来自应用记录。',
+  intro: '下面9款应用覆盖了在自己电脑上用本地 AI 剪辑、加字幕、清理和放大视频的大部分方式：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video} 和 {app:davinci-resolve-studio}。本页告诉你，按操作系统、显卡和具体任务该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末的表格列出了所有带视频剪辑标签的 {N} 款应用。',
   audience: '想在自己电脑上剪辑、加字幕、清理或放大视频，并需要一款适合自己操作系统、显卡和预算的应用的用户',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 视频剪辑应用',
   targetKeywords: ['本地 AI 视频剪辑', '离线 AI 视频剪辑软件', '免费 AI 视频剪辑软件', '开源视频剪辑软件', '视频画质放大 免费', '视频自动加字幕 离线', '长视频切成短视频', '视频超分辨率软件'],
-  leadAnswerBlock: '**按任务来选。在电脑上剪辑并加字幕，先看 Kdenlive（免费）或 Concat（免费，也支持 Android）。AutoClip 把长视频切成带字幕的短片段，Vapourkit 在 Windows 和 Linux 上免费放大画质，DaVinci Resolve Studio 和 Topaz Video 是付费选项。**',
+  leadAnswerBlock: '**按任务来选。在电脑上剪辑并加字幕，先看 Kdenlive（免费）或 Concat（免费，也支持 Android）。AutoClip 把长视频切成带字幕的短片段，Vapourkit 在 Windows 和 Linux 上免费放大画质，DaVinci Resolve Studio、Topaz Video 和 Crisp Video 是付费选项。**',
   quickAnswer: {
     question: '想用本地 AI 在自己电脑上编辑视频，该选哪款应用？',
     answer: '取决于任务和显卡。Kdenlive 和 Concat 是可在本地生成字幕的免费剪辑软件，AutoClip 把长视频切成短片段，Vapourkit 和 Topaz Video 用于放大和清理画面。DaVinci Resolve Studio 是带 Neural Engine 工具的付费套件。',
     bullets: [
       'Windows、macOS、Linux 上的免费剪辑软件：Kdenlive。也能在 Android 上运行的免费剪辑软件：Concat。',
       '把长视频切成带字幕的短片段：AutoClip。带本地字幕的屏幕录制：OpenScreen。',
-      '放大或修复画面：Vapourkit（免费，Windows 和 Linux）、FrameShift（免费，Windows）或 Topaz Video（付费，Windows 和 Mac）。',
+      '放大或修复画面：Vapourkit（免费，Windows 和 Linux）、FrameShift（免费，Windows）或 Topaz Video（付费，Windows 和 Mac）。以一次性价格修复老视频：Crisp Video（Windows 和 Mac）。',
       '把调色、音频和 Neural Engine 工具集于一体的套件：DaVinci Resolve Studio（付费）。',
     ],
   },
   tldr: {
     title: '核心要点',
-    one: '按任务和平台挑选8款视频剪辑应用，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '按任务和平台挑选9款视频剪辑应用，价格、平台和许可证均读取自各应用的目录记录。',
     plain: '这里的视频剪辑指剪切素材、添加字幕、清理画面和放大画质。“本地”表示应用在你自己的电脑上完成这些工作，而不是交给网络服务。部分应用也提供云端模型或云端渲染，请查看“运行方式”一列。',
     items: [
       '带时间线的免费剪辑软件：{app:kdenlive}（Windows、macOS、Linux）和 {app:concat}（也支持 Android）。',
       '把长视频切成带字幕的片段：{app:autoclip}。带本地字幕的屏幕录制：{app:openscreen}。',
       '放大与清理：{app:vapourkit}（免费）、{app:frameshift}（免费，Windows）或 {app:topaz-video}（付费）。',
+      '以一次性价格修复老视频：{app:crisp-video}（Windows 和 Mac，可先用免费版试用）。',
       '带 Neural Engine 工具的专业套件：{app:davinci-resolve-studio}（付费）。',
       '根据文字提示生成全新视频是另一类任务，请参阅“相关阅读”中的图像与视频指南。',
     ],
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**把长录像切成带字幕的片段：**{app:autoclip}。',
       '**带本地字幕的屏幕录制和产品演示：**{app:openscreen}。',
       '**放大与清理：**{app:vapourkit}（免费，Windows 和 Linux）、{app:frameshift}（免费，Windows，通过右键菜单）或 {app:topaz-video}（付费，Windows 和 Mac）。',
+      '**以一次性价格修复老视频或低分辨率视频：**{app:crisp-video}（Windows 和 Mac，可先用免费版试用）。',
       '**带 Neural Engine 工具、用于调色、音频和剪辑的付费套件：**{app:davinci-resolve-studio}。',
       '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-video-editing-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
@@ -97,6 +99,13 @@ export const copy: ListCopy = {
       skip: '如果你想要免费工具或不想订阅，可以跳过：Vapourkit 和 FrameShift 可免费放大。如果素材必须留在你的电脑上，请选择本地渲染，因为开发者页面把云端渲染列为一个选项。',
     },
     {
+      slug: 'crisp-video',
+      role: '适用于 Mac 和 Windows 的买断制视频放大与修复软件',
+      bestFor: '修复老视频、一次性付费',
+      why: '**Crisp Video 是适用于 Mac 和 Windows 的桌面应用，用在你自己电脑上运行的 AI 模型放大、降噪并修复视频，还能在时间线上剪辑片段。**[开发者网站](https://crispvideo.app/)列出了用 Real-ESRGAN 放大、用 RIFE 做慢动作和更流畅的运动、除尘修复、仅限 Mac 的生成式 Max 模式，以及无需账号的免费版，[价格页面](https://crispvideo.app/pricing/)把 Pro 描述为一次性购买。',
+      skip: '如果你需要完全免费的工具，可以跳过：开发者的[免费版与 Pro 对比页面](https://crispvideo.app/free-vs-pro/)说明，免费版把 AI 增强视频限制在每次导出 15 秒，并加上小标记；[Windows 页面](https://crispvideo.app/windows/)说明，在 Windows 上 AI 放大需要支持 Vulkan 的显卡。Max 仅限 Mac，处理视频需要 48 GB 内存。',
+    },
+    {
       slug: 'davinci-resolve-studio',
       role: '带 Neural Engine 工具的付费套件',
       bestFor: '调色、音频和 AI 工具合一',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -146,8 +155,8 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '最好的本地 AI 视频剪辑应用是哪款？', a: '取决于任务。在电脑上免费剪辑并加字幕用 Kdenlive 或 Concat，把长视频切成短片段用 AutoClip，放大画质用 Vapourkit（免费）或 Topaz Video（付费），需要带 Neural Engine 工具的付费套件则选 DaVinci Resolve Studio。' },
-      { q: '这些应用中哪些是免费的？', a: 'Kdenlive、Concat、AutoClip、OpenScreen、FrameShift 和 Vapourkit 登记为免费。Topaz Video 和 DaVinci Resolve Studio 是付费的。可选的付费部分以及限制商用的模型许可证，请查看各应用的评测。' },
-      { q: '哪些应用可以在 Mac 上使用？', a: 'Kdenlive、Concat、OpenScreen、Topaz Video 和 DaVinci Resolve Studio 列出了 macOS，AutoClip 的 README 列出了 Apple 芯片 Mac。Vapourkit 和 FrameShift 没有列出 macOS 版本；文末表格显示了每款带标签应用的平台。' },
+      { q: '这些应用中哪些是免费的？', a: 'Kdenlive、Concat、AutoClip、OpenScreen、FrameShift 和 Vapourkit 登记为免费。Topaz Video 和 DaVinci Resolve Studio 是付费的。可选的付费部分以及限制商用的模型许可证，请查看各应用的评测。Crisp Video 有免费版和一次性付费的 Pro 版。' },
+      { q: '哪些应用可以在 Mac 上使用？', a: 'Kdenlive、Concat、OpenScreen、Topaz Video 和 DaVinci Resolve Studio 列出了 macOS，AutoClip 的 README 列出了 Apple 芯片 Mac。Vapourkit 和 FrameShift 没有列出 macOS 版本；文末表格显示了每款带标签应用的平台。Crisp Video 也列出了 macOS，需要 Apple silicon 和 macOS 14 或更新版本。' },
       { q: '哪些应用可以给视频加字幕？', a: 'Kdenlive 的文档提到 VOSK 和 Whisper，Concat 的 README 介绍在你本机生成的自动字幕，AutoClip 会把字幕烧录进片段，OpenScreen 的文档介绍用 whisper.cpp 在本地生成的字幕，FrameShift 的 README 介绍用本地 Whisper 生成的字幕文件。详情见各应用的评测。' },
       { q: '哪些应用可以放大或清理视频？', a: 'Vapourkit 和 FrameShift 是免费的，用你自己电脑上的 AI 模型放大视频；Topaz Video 列出了放大、降噪和插帧，DaVinci Resolve Studio 把 Super Scale 列在它的 Neural Engine 工具中。这些功能由各开发者页面说明，PromptQuorum 没有比较实际效果。' },
       { q: '视频剪辑软件和视频生成工具是一回事吗？', a: '不是。剪辑软件处理你已有的素材；生成工具根据文字或图像提示生成全新的片段。生成方面有单独的指南和列表，链接见“相关阅读”。' },

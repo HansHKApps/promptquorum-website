@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-video-editing-apps-for-windows/ko'
 // Picks chosen for Windows: installer and signing, Windows version, GPU backend (CUDA, DirectML, TensorRT, Vulkan), Arm support, price model and where the AI runs; each checked on the maker's own page on 2026-12-26.
 // Mac-only apps are left out; OpenScreen, BaoCut, VideoProc Converter AI and The Anime Scripter appear in "which" or in the table only. Generators, a render framework and a Docker-hosted service are excluded from the table.
 export const en: ListCopy = {
-  title: 'Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling',
-  seoTitle: 'Best Local AI Video Editing Apps for Windows: 8 Picks',
-  metaDescription: 'Eight Windows video editing apps with local AI for captions, clips and upscaling: Shotcut, Kdenlive, DaVinci Resolve Studio. GPU, price, licence.',
-  twitterDescription: 'Which video editing app should you pick on Windows? Eight apps for captions, short clips and upscaling with local AI, by GPU, Windows version and price, with facts from the app records.',
-  intro: 'Eight apps cover the main ways to cut, caption and enhance video with local AI on Windows: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:concat}, {app:frameshift}, {app:vapourkit} and {app:topaz-video}. This list is for Windows only, so it looks at installers, Windows versions, GPU backends and whether a build is signed; for every operating system see the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged video editing.',
+  title: 'Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling',
+  seoTitle: 'Best Local AI Video Editing Apps for Windows: 9 Picks',
+  metaDescription: 'Nine Windows video editing apps with local AI for captions, clips and upscaling: Shotcut, Kdenlive, DaVinci Resolve Studio. GPU, price, licence.',
+  twitterDescription: 'Which video editing app should you pick on Windows? Nine apps for captions, short clips and upscaling with local AI, by GPU, Windows version and price, with facts from the app records.',
+  intro: 'Nine apps cover the main ways to cut, caption and enhance video with local AI on Windows: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:concat}, {app:frameshift}, {app:vapourkit}, {app:topaz-video} and {app:crisp-video}. This list is for Windows only, so it looks at installers, Windows versions, GPU backends and whether a build is signed; for every operating system see the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged video editing.',
   audience: 'Windows users who want to cut, caption, clip or upscale video with local AI and need an app that fits their GPU, Windows version and budget',
   readTime: '8 min read',
   primaryTerm: 'local ai video editing apps for windows',
@@ -24,7 +24,7 @@ export const en: ListCopy = {
   leadAnswerBlock: '**Start with Shotcut or Kdenlive: both are free, open-source editors with Windows installers and speech-to-text subtitles. Pick DaVinci Resolve Studio for a paid suite with Neural Engine tools, AutoClip for short clips, and Vapourkit or Topaz Video for upscaling.**',
   quickAnswer: {
     question: 'Which video editing app should I pick on Windows for local AI?',
-    answer: 'It depends on your GPU, your Windows version and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite, AutoClip and Concat cut and caption clips, FrameShift and Vapourkit upscale on your own GPU, and Topaz Video is the paid enhancer.',
+    answer: 'It depends on your GPU, your Windows version and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite, AutoClip and Concat cut and caption clips, FrameShift and Vapourkit upscale on your own GPU, and Topaz Video and Crisp Video enhance footage.',
     bullets: [
       'Free editor with an installer, a portable zip and an Arm build: Shotcut. Free editor with installable and standalone builds: Kdenlive.',
       'Paid suite with Neural Engine tools: DaVinci Resolve Studio.',
@@ -35,11 +35,12 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight Windows video editing apps are picked by installer, Windows version, GPU backend, price and job, with platforms, price and licence read from each app’s directory record.',
+    one: 'Nine Windows video editing apps are picked by installer, Windows version, GPU backend, price and job, with platforms, price and licence read from each app’s directory record.',
     plain: 'Video editing here means cutting footage, adding captions, making short clips and enhancing quality. “Local” means the app does that work on your own PC instead of a web service. Some apps also offer cloud models or cloud rendering, so check the Runs column.',
     items: [
       'Free editors with speech-to-text subtitles: {app:shotcut} (installer, portable zip and Arm build) and {app:kdenlive} (installable and standalone builds).',
       'Paid suite: {app:davinci-resolve-studio}. Paid enhancer: {app:topaz-video}.',
+      'Restoring old video for a one-time price: {app:crisp-video} (free copy to try).',
       'Long video into clips: {app:autoclip}. Free beta editor with on-device captions: {app:concat}.',
       'Free upscalers that use your GPU: {app:frameshift} and {app:vapourkit}.',
       'Check your GPU and the signing status first: AutoClip and Concat say their Windows builds are unsigned, and Topaz Video lists a dedicated GPU with 6 GB of VRAM as its minimum.',
@@ -55,6 +56,7 @@ export const en: ListCopy = {
       '**Long recordings cut into captioned clips:** {app:autoclip}.',
       '**Upscaling and restoring video on your own GPU:** {app:frameshift} or {app:vapourkit}, and {app:the-anime-scripter} for anime footage, whose desktop app is free on DirectML, NCNN and CPU and asks for a sponsorship to unlock its other GPU backends, while its open-source command-line tool has all of them.',
       '**A paid enhancer with a stated GPU requirement:** {app:topaz-video} lists a dedicated GPU with 6 GB of VRAM, or {app:videoproc-converter-ai}, whose maker lists Intel QSV, NVIDIA CUDA and NVENC, AMD and Vulkan acceleration and a minimum of an integrated or dedicated GPU with OpenGL 3.3 support.',
+      '**Restoring old or low-resolution video for a one-time price:** {app:crisp-video} (free copy to try; the AI upscaler needs graphics that support Vulkan).',
       '**An editor that Claude Code or Codex CLI operates for you:** {app:baocut}, which needs a signed-in agent engine such as one of them and your own ffmpeg, and whose README lists unsigned CPU, CUDA and Vulkan packages for Windows and says GPU inference has not been tested on hardware.',
       '**Another operating system or condition:** the [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) and [open-source](/power-local-llm/best-local-ai-video-editing-apps-open-source) video editing lists.',
     ],
@@ -116,9 +118,16 @@ export const en: ListCopy = {
       why: '**Topaz Video is a paid enhancer for Windows and Mac.** [The maker’s page](https://www.topazlabs.com/topaz-video) lists upscaling, denoising, frame interpolation and stabilization, describes local rendering in which files stay on your computer and a cloud rendering option that uses credits, and shows subscription plans billed monthly or annually; the maker’s [1.8.0 release post](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) marks some models as cloud-only. The [system requirements](https://docs.topazlabs.com/topaz-video/system-requirements) list Windows 10, 16 GB of RAM and a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM as the minimum, and say the app needs internet access for activation, model downloads, updates and cloud rendering.',
       skip: 'Skip it if you want a free tool, do not want a subscription or have only integrated graphics: the requirements page says very few processes run at a usable speed without a dedicated graphics card.',
     },
+    {
+      slug: 'crisp-video',
+      role: 'Pay-Once Video Upscaler and Restorer for Windows',
+      bestFor: 'Restoring old video, one-time price',
+      why: '**Crisp Video is a desktop app that upscales, denoises and restores video with AI models on your Windows PC, and edits clips on a timeline.** [The maker’s site](https://crispvideo.app/) lists upscaling with Real-ESRGAN, slow motion and smooth motion with RIFE, dust repair and a free copy that needs no account, and its [pricing page](https://crispvideo.app/pricing/) describes Pro as a one-time purchase.',
+      skip: 'Skip it if you need a fully free tool or have graphics without Vulkan: the maker’s [Windows page](https://crispvideo.app/windows/) says the AI upscaler needs graphics that support Vulkan and that without it Crisp makes a standard upscale, not AI, and its [free vs Pro page](https://crispvideo.app/free-vs-pro/) says the free copy stops AI-enhanced video at 15 seconds per export and adds a small mark.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -160,9 +169,9 @@ export const en: ListCopy = {
   faq: {
     title: 'Frequently Asked Questions',
     faqs: [
-      { q: 'What is the best local AI video editing app for Windows?', a: 'It depends on your GPU and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite, AutoClip makes captioned clips, FrameShift and Vapourkit upscale on your own GPU, and Topaz Video is the paid enhancer. The picks above give the reason for each.' },
-      { q: 'Do I need an NVIDIA GPU for these video editing apps?', a: 'Not for all of them. According to the makers, Kdenlive’s GPU speech recognition needs a GPU supporting CUDA, Vapourkit lists TensorRT for NVIDIA 16-series or newer and DirectML for AMD, Intel or NVIDIA GPUs with DirectX 12 support, FrameShift upscales through DirectML with a CPU fallback, Shotcut’s release notes describe a Vulkan GPU option for speech to text, and Topaz Video lists a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM.' },
-      { q: 'Which of these Windows video editing apps are free?', a: 'Shotcut’s website download, Kdenlive, AutoClip, Concat, FrameShift and Vapourkit are listed as free, while Shotcut’s Microsoft Store copy is a paid option, according to its lead developer. Concat’s README sets an earnings limit only for closed-source products built on its code, not for using the app, the FrameShift README gives its optional BRIA weights non-commercial terms, and the Vapourkit documentation says most included models are CC BY-NC-SA 4.0, a non-commercial licence. DaVinci Resolve Studio and Topaz Video are paid, and Topaz Video is sold by subscription.' },
+      { q: 'What is the best local AI video editing app for Windows?', a: 'It depends on your GPU and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite, AutoClip makes captioned clips, FrameShift and Vapourkit upscale on your own GPU, and Topaz Video and Crisp Video enhance footage. The picks above give the reason for each.' },
+      { q: 'Do I need an NVIDIA GPU for these video editing apps?', a: 'Not for all of them. According to the makers, Kdenlive’s GPU speech recognition needs a GPU supporting CUDA, Vapourkit lists TensorRT for NVIDIA 16-series or newer and DirectML for AMD, Intel or NVIDIA GPUs with DirectX 12 support, FrameShift upscales through DirectML with a CPU fallback, Shotcut’s release notes describe a Vulkan GPU option for speech to text, and Topaz Video lists a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM. Crisp Video’s Windows page lists graphics that support Vulkan for its AI upscaler.' },
+      { q: 'Which of these Windows video editing apps are free?', a: 'Shotcut’s website download, Kdenlive, AutoClip, Concat, FrameShift and Vapourkit are listed as free, while Shotcut’s Microsoft Store copy is a paid option, according to its lead developer. Concat’s README sets an earnings limit only for closed-source products built on its code, not for using the app, the FrameShift README gives its optional BRIA weights non-commercial terms, and the Vapourkit documentation says most included models are CC BY-NC-SA 4.0, a non-commercial licence. DaVinci Resolve Studio and Topaz Video are paid, and Topaz Video is sold by subscription. Crisp Video has a free copy and a one-time paid Pro.' },
       { q: 'Which of these apps run on Windows on Arm?', a: 'Shotcut’s download page lists an Arm installer and a zip. Concat’s README says Arm builds are paused, and the AutoClip, FrameShift and Vapourkit READMEs list x64 only. For Kdenlive, DaVinci Resolve Studio and Topaz Video, open the maker’s page and check.' },
       { q: 'Does local AI video editing on Windows need the internet?', a: 'Usually once: the apps download speech models, and some download extra files, on first use, and after that the local steps can run without a connection. The Runs column shows Local or Hybrid, and a Hybrid app can also use online services. To check your own setup, switch Wi-Fi off after the download and run one job.' },
       { q: 'Are Premiere Pro, Clipchamp or CapCut on this list?', a: 'No. This list covers apps that have a PromptQuorum review in the directory, and Adobe’s and Microsoft’s editors and CapCut do not have one, so PromptQuorum has no facts on them and makes no comparison.' },

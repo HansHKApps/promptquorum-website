@@ -1425,6 +1425,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'autosubs-review': 'autosubs-review',
   'neuralnote-review': 'neuralnote-review',
   'waveprompt-review': 'waveprompt-review',
+  'crisp-video-review': 'crisp-video-review',
   'vieneu-tts-review': 'vieneu-tts-review',
   'nodetool-review': 'nodetool-review',
   'ohmyshot-review': 'ohmyshot-review',

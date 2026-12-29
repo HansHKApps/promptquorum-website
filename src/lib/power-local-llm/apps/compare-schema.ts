@@ -294,7 +294,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'AI video editing',
       subs: ['video-editing'],
       article: 'local-ai-video-editing-compared',
-      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai', 'concat', 'hyperframes', 'shotcut', 'openscreen', 'the-anime-scripter', 'kdenlive', 'autoclip', 'baocut', 'cutawan', 'frameshift', 'funclip', 'moneyprinterturbo', 'reelsaw', 'vapourkit'],
+      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai', 'crisp-video', 'concat', 'hyperframes', 'shotcut', 'openscreen', 'the-anime-scripter', 'kdenlive', 'autoclip', 'baocut', 'cutawan', 'frameshift', 'funclip', 'moneyprinterturbo', 'reelsaw', 'vapourkit'],
       labelKey: 'segVideoEdit',
       attributes: [
         { key: 'timeline', label: 'Timeline editor', kind: 'boolean' },
