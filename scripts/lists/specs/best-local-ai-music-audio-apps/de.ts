@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Musik- und Audio-Apps: 9 Empfehlungen für Songs, Stems und Bereinigung',
+  title: 'Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung',
   seoTitle: 'Beste lokale KI-Musik- und Audio-Apps für Songs und Stems',
-  metaDescription: 'Neun lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Neun Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Neun Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} und {app:openutau}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
+  metaDescription: 'Zehn lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Zehn Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Zehn Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} und {app:openutau}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.',
   audience: 'Musiker, Podcaster und Videoproduzenten, die auf dem eigenen Computer oder Smartphone Musik erzeugen, Stems trennen oder Aufnahmen bereinigen möchten',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'lokale KI-Musik-Apps',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Computer oder Smartphone statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Musik erzeugen: {app:remiqora} oder {app:mirli} am Computer, {app:murmur} auf dem iPhone. {app:waveprompt} ergänzt Loops und Gesangsphrasen auf einem Mac oder Windows-PC.',
       'Stems trennen: {app:ultimate-vocal-remover}, eine kostenlose Desktop-App.',
+      'Stems im Browser-Tab trennen: {app:separatevocals}, eine Web-App mit kostenlosem Standard-Modus bis 5 Minuten.',
       'Audio bereinigen: {app:izotope-rx} (kostenpflichtig), {app:audioghost-ai} oder {app:nextgenup} unter Android.',
       'Eine Singstimme aus selbst geschriebenen Noten: {app:openutau}.',
       'Sprach-Apps (Text-to-Speech, Transkription) sind andere Aufgaben und haben eigene Listen.',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Musik, Soundeffekte und Sprache in einer App:** {app:mirli}.',
       '**Instrumentalmusik auf dem iPhone:** {app:murmur}.',
       '**Einen Song kostenlos in Stems zerlegen:** {app:ultimate-vocal-remover}.',
+      '**Einen Song im Browser in Gesang und Instrumental trennen, ohne etwas zu installieren:** {app:separatevocals}.',
       '**Einen in Worten beschriebenen Klang entfernen oder isolieren:** {app:audioghost-ai}.',
       '**Rauschen, Hall und Dialog in einem Editor oder Plug-in reparieren:** {app:izotope-rx}.',
       '**Vocal-Splitter und Audio-Bereinigung auf einem Android-Smartphone:** {app:nextgenup}.',
@@ -87,6 +89,13 @@ export const copy: ListCopy = {
       skip: 'Verzichten Sie darauf, wenn Sie neue Musik erzeugen statt eine vorhandene Aufnahme zu trennen wollen oder Stems ohne Lizenzprüfung veröffentlichen möchten: Laut README deckt die MIT-Lizenz nur den App-Code ab, und jedes Community-Modell behält seine eigene Lizenz.',
     },
     {
+      slug: 'separatevocals',
+      role: 'Kostenloses Browser-Tool zum Entfernen von Gesang',
+      bestFor: 'Gesang entfernen ohne Installation',
+      why: '**SeparateVocals ist eine Web-App, die einen Song oder ein Video in Gesang und Instrumental trennt; laut Hersteller läuft der kostenlose Standard-Modus in Ihrem Browser-Tab, ohne dass das Audio hochgeladen wird.** Die [Website des Herstellers](https://separatevocals.com) nennt kostenlose Standard-Titel bis 5 Minuten, einen optionalen kostenpflichtigen Cloud-Modus Enhanced HD mit 4 Stems und einen Changelog mit v1.5 vom 17. Dezember 2026.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine installierbare App oder kostenloses Trennen von Titeln über 5 Minuten wollen: Längere Titel brauchen ein Abo, 4 Stems den kostenpflichtigen Cloud-Modus, der Ihre Datei hochlädt, und die Seiten nennen weder Firma noch Land.',
+    },
+    {
       slug: 'audioghost-ai',
       role: 'Einen beschriebenen Klang entfernen oder isolieren',
       bestFor: 'Einen Klang isolieren oder entfernen',
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

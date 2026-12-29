@@ -6291,6 +6291,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voxtmini-review",
         "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
         "url": "/power-local-llm/voxtmini-review",
@@ -6336,17 +6344,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 573,
+    "totalCount": 574,
     "capped": true
   },
   "Piper TTS": {
@@ -13039,14 +13039,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-ai-chat-apps",
-        "title": "Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser",
-        "url": "/power-local-llm/best-local-ai-chat-apps",
-        "dateModified": "2026-12-26",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 135,
+    "totalCount": 136,
     "capped": true
   },
   "FluidVoice": {
@@ -13516,7 +13516,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14894,10 +14894,18 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -14932,7 +14940,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "Skales": {
@@ -15675,6 +15683,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "timesheetme-review",
         "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
         "url": "/power-local-llm/timesheetme-review",
@@ -15694,6 +15710,14 @@
         "slug": "best-local-ai-meeting-notes-apps-open-source",
         "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-music-audio-apps",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
+        "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
@@ -15728,25 +15752,9 @@
         "url": "/power-local-llm/best-local-voice-cloning-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dontkeep-review",
-        "title": "DontKeep Review: When Chats Vanish and What Needs iOS 26",
-        "url": "/power-local-llm/dontkeep-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "keysay-review",
-        "title": "KeySay Review: Full Access and Daily Free Minutes",
-        "url": "/power-local-llm/keysay-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 184,
+    "totalCount": 186,
     "capped": true
   },
   "DoodleNote": {
@@ -36496,7 +36504,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -36534,7 +36542,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36986,7 +36994,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -41210,7 +41218,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41264,7 +41272,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41326,7 +41334,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47176,7 +47184,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47300,7 +47308,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47338,13 +47346,35 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
     ],
     "totalCount": 4,
+    "capped": false
+  },
+  "SeparateVocals": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-music-audio-apps",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
+        "url": "/power-local-llm/best-local-ai-music-audio-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Crisp Video": {
@@ -48572,10 +48602,18 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -48594,7 +48632,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Autohand Code CLI": {
@@ -49358,7 +49396,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50743,6 +50781,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "separatevocals-review",
+        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
+        "url": "/power-local-llm/separatevocals-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "timesheetme-review",
         "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
         "url": "/power-local-llm/timesheetme-review",
@@ -50756,17 +50802,9 @@
         "url": "/power-local-llm/voxtmini-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "heynixi-review",
-        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
-        "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
-        "tier": "about"
       }
     ],
-    "totalCount": 1070,
+    "totalCount": 1071,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -52344,7 +52382,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"

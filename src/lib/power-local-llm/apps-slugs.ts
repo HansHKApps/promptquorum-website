@@ -941,6 +941,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'autosubs': 'autosubs',
   'neuralnote': 'neuralnote',
   'waveprompt': 'waveprompt',
+  'separatevocals': 'separatevocals',
   'crisp-video': 'crisp-video',
   'vieneu-tts': 'vieneu-tts',
   'nodetool': 'nodetool',

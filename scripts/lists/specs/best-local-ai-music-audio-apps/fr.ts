@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de musique et d’audio en IA locale : 9 choix pour chansons, stems et nettoyage',
+  title: 'Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage',
   seoTitle: 'Meilleures applications de musique et d’audio en IA locale',
-  metaDescription: 'Neuf applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.',
-  twitterDescription: 'Quelle application d’IA locale choisir pour la musique, les stems ou le nettoyage audio ? Neuf applications qui tournent sur votre appareil, par tâche et plateforme, avec prix et licence tirés des fiches.',
-  intro: 'Neuf applications couvrent la plupart des façons de créer de la musique, de séparer des stems ou de nettoyer de l’audio avec une IA locale sur votre propre appareil : {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} et {app:openutau}. Cette liste vous dit laquelle choisir pour des chansons, des stems ou des travaux de réparation. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche du répertoire de chaque application, et le tableau final présente les {N} applications portant le tag music-audio ou stem-separation-cleanup.',
+  metaDescription: 'Dix applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.',
+  twitterDescription: 'Quelle application d’IA locale choisir pour la musique, les stems ou le nettoyage audio ? Dix applications qui tournent sur votre appareil, par tâche et plateforme, avec prix et licence tirés des fiches.',
+  intro: 'Dix applications couvrent la plupart des façons de créer de la musique, de séparer des stems ou de nettoyer de l’audio avec une IA locale sur votre propre appareil : {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} et {app:openutau}. Cette liste vous dit laquelle choisir pour des chansons, des stems ou des travaux de réparation. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche du répertoire de chaque application, et le tableau final présente les {N} applications portant le tag music-audio ou stem-separation-cleanup.',
   audience: 'Musiciens, podcasteurs et créateurs de vidéos qui veulent générer de la musique, séparer des stems ou nettoyer des enregistrements sur leur ordinateur ou leur téléphone',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de musique en IA locale',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applications d’IA locale pour la musique et l’audio, choisies par tâche, de la génération de musique à la séparation des stems et au nettoyage d’enregistrements, avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Dix applications d’IA locale pour la musique et l’audio, choisies par tâche, de la génération de musique à la séparation des stems et au nettoyage d’enregistrements, avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'Ces applications font leur travail sur votre propre ordinateur ou téléphone plutôt que sur un service web. La séparation des stems découpe un morceau terminé en parties comme le chant et la batterie. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Générer de la musique : {app:remiqora} ou {app:mirli} sur ordinateur, {app:murmur} sur iPhone. {app:waveprompt} ajoute des boucles et des phrases chantées sur un Mac ou un PC Windows.',
       'Séparer les stems : {app:ultimate-vocal-remover}, une application de bureau gratuite.',
+      'Séparer des pistes dans un onglet : {app:separatevocals}, une application web avec un mode Standard gratuit jusqu’à 5 minutes.',
       'Nettoyer l’audio : {app:izotope-rx} (payante), {app:audioghost-ai} ou {app:nextgenup} sur Android.',
       'Une voix chantée à partir de notes que vous écrivez : {app:openutau}.',
       'Les applications vocales (synthèse vocale, transcription) sont d’autres tâches et ont leurs propres listes.',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Musique, effets sonores et voix dans une seule application :** {app:mirli}.',
       '**De la musique instrumentale sur iPhone :** {app:murmur}.',
       '**Séparer gratuitement un morceau en stems :** {app:ultimate-vocal-remover}.',
+      '**Séparer une chanson en voix et instrumental dans un navigateur, sans rien installer :** {app:separatevocals}.',
       '**Retirer ou isoler un son décrit avec des mots :** {app:audioghost-ai}.',
       '**Réparer bruit, réverbération et dialogues dans un éditeur ou un plug-in :** {app:izotope-rx}.',
       '**Séparateur de voix et nettoyage audio sur un téléphone Android :** {app:nextgenup}.',
@@ -87,6 +89,13 @@ export const copy: ListCopy = {
       skip: 'Passez votre chemin si vous voulez générer de la musique nouvelle plutôt que séparer un enregistrement existant, ou si vous comptez publier des stems sans vérifier les licences : d’après le README, la licence MIT ne couvre que le code de l’application, et chaque modèle communautaire garde sa propre licence.',
     },
     {
+      slug: 'separatevocals',
+      role: 'Outil gratuit dans le navigateur pour retirer la voix',
+      bestFor: 'Retirer la voix sans rien installer',
+      why: '**SeparateVocals est une application web qui sépare une chanson ou une vidéo en voix et instrumental ; d’après l’éditeur, son mode Standard gratuit tourne dans votre onglet sans envoyer l’audio.** [Le site de l’éditeur](https://separatevocals.com) indique des morceaux Standard gratuits jusqu’à 5 minutes, un mode cloud payant en option, Enhanced HD, avec 4 pistes, et un journal des modifications avec la v1.5 datée du 17 décembre 2026.',
+      skip: 'Passez votre chemin si vous voulez une application à installer ou séparer gratuitement des morceaux de plus de 5 minutes : les morceaux plus longs demandent un abonnement, les 4 pistes le mode cloud payant qui envoie votre fichier, et les pages ne nomment ni société ni pays.',
+    },
+    {
       slug: 'audioghost-ai',
       role: 'Retirer ou isoler un son que vous décrivez',
       bestFor: 'Isoler ou retirer un son',
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

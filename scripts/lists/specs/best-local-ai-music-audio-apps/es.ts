@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de música y audio con IA local: 9 opciones para canciones, stems y limpieza',
+  title: 'Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza',
   seoTitle: 'Mejores apps de IA local para música, audio y stems',
-  metaDescription: 'Nueve apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.',
-  twitterDescription: '¿Qué app de IA local elegir para música, stems o limpieza de audio? Nueve apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.',
-  intro: 'Nueve apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} y {app:openutau}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps con la etiqueta music-audio o stem-separation-cleanup.',
+  metaDescription: 'Diez apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.',
+  twitterDescription: '¿Qué app de IA local elegir para música, stems o limpieza de audio? Diez apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.',
+  intro: 'Diez apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup} y {app:openutau}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps con la etiqueta music-audio o stem-separation-cleanup.',
   audience: 'Músicos, podcasters y creadores de video que quieren generar música, separar stems o limpiar grabaciones en su propio equipo o teléfono',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de música con IA local',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.',
+    one: 'Diez apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.',
     plain: 'Estas apps hacen su trabajo en tu propio equipo o teléfono en lugar de en un servicio web. La separación de stems divide una canción terminada en partes como la voz y la batería. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».',
     items: [
       'Generar música: {app:remiqora} o {app:mirli} en un equipo, {app:murmur} en un iPhone. {app:waveprompt} añade bucles y frases cantadas en un Mac o un PC con Windows.',
       'Separar stems: {app:ultimate-vocal-remover}, una app de escritorio gratuita.',
+      'Separar pistas en una pestaña del navegador: {app:separatevocals}, una aplicación web con modo Standard gratuito hasta 5 minutos.',
       'Limpiar audio: {app:izotope-rx} (de pago), {app:audioghost-ai} o {app:nextgenup} en Android.',
       'Una voz cantada a partir de notas que escribes: {app:openutau}.',
       'Las apps de voz (texto a voz, transcripción) son otras tareas y tienen sus propias listas.',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Música, efectos de sonido y voz en una sola app:** {app:mirli}.',
       '**Música instrumental en un iPhone:** {app:murmur}.',
       '**Separar una canción en stems gratis:** {app:ultimate-vocal-remover}.',
+      '**Separar una canción en voz e instrumental en el navegador, sin instalar nada:** {app:separatevocals}.',
       '**Quitar o aislar un sonido que describes con palabras:** {app:audioghost-ai}.',
       '**Reparar ruido, reverberación y diálogos en un editor o plug-in:** {app:izotope-rx}.',
       '**Separador de voz y limpieza de audio en un teléfono Android:** {app:nextgenup}.',
@@ -87,6 +89,13 @@ export const copy: ListCopy = {
       skip: 'Descártala si quieres generar música nueva en lugar de separar una grabación existente, o si piensas publicar stems sin revisar licencias: según el README, la licencia MIT cubre solo el código de la app y cada modelo de la comunidad conserva su propia licencia.',
     },
     {
+      slug: 'separatevocals',
+      role: 'Herramienta gratuita en el navegador para quitar la voz',
+      bestFor: 'Quitar la voz sin instalar nada',
+      why: '**SeparateVocals es una aplicación web que separa una canción o un vídeo en voz e instrumental, y el fabricante dice que su modo Standard gratuito funciona en tu pestaña sin subir el audio.** [El sitio del fabricante](https://separatevocals.com) indica canciones Standard gratis de hasta 5 minutos, un modo en la nube de pago y opcional, Enhanced HD, con 4 pistas, y un registro de cambios con la v1.5 del 17 de diciembre de 2026.',
+      skip: 'Descártala si quieres una aplicación instalable o separar gratis canciones de más de 5 minutos: las más largas requieren una suscripción, las 4 pistas el modo en la nube de pago que sube tu archivo, y las páginas no nombran empresa ni país.',
+    },
+    {
       slug: 'audioghost-ai',
       role: 'Quitar o aislar un sonido que describes',
       bestFor: 'Aislar o quitar un sonido',
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

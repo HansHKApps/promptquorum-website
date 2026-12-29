@@ -1022,6 +1022,7 @@ import { app as app_openutau } from './apps/openutau'
 import { app as app_autosubs } from './apps/autosubs'
 import { app as app_neuralnote } from './apps/neuralnote'
 import { app as app_waveprompt } from './apps/waveprompt'
+import { app as app_separatevocals } from './apps/separatevocals'
 import { app as app_crisp_video } from './apps/crisp-video'
 import { app as app_vieneu_tts } from './apps/vieneu-tts'
 import { app as app_nodetool } from './apps/nodetool'
@@ -2252,6 +2253,7 @@ export const localAiApps: ToolRecord[] = [
   app_autosubs,
   app_neuralnote,
   app_waveprompt,
+  app_separatevocals,
   app_crisp_video,
   app_vieneu_tts,
   app_nodetool,

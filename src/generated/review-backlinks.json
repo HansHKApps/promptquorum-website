@@ -419,7 +419,8 @@
     "whispaste"
   ],
   "audioghost-ai": [
-    "minuspod"
+    "minuspod",
+    "separatevocals"
   ],
   "audioscript": [
     "minuspod"
@@ -3201,6 +3202,9 @@
     "openflowkit",
     "penecho"
   ],
+  "nextgenup": [
+    "separatevocals"
+  ],
   "nocobase": [
     "budibase",
     "tooljet",
@@ -4884,6 +4888,7 @@
     "neural-amp-modeler",
     "neuralnote",
     "openutau",
+    "separatevocals",
     "sonible-pure-level",
     "sonible-pure-unmask",
     "sonible-smartchain",

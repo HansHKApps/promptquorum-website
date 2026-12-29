@@ -164,6 +164,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "Stem separation"
     },
     {
+      "slug": "separatevocals",
+      "bestFor": "Vocal removal with nothing to install"
+    },
+    {
       "slug": "audioghost-ai",
       "bestFor": "Isolating or removing one sound"
     },
@@ -200,6 +204,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ultimate-vocal-remover",
       "bestFor": "Stem-Trennung"
+    },
+    {
+      "slug": "separatevocals",
+      "bestFor": "Gesang entfernen ohne Installation"
     },
     {
       "slug": "audioghost-ai",
@@ -240,6 +248,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "Séparation des stems"
     },
     {
+      "slug": "separatevocals",
+      "bestFor": "Retirer la voix sans rien installer"
+    },
+    {
       "slug": "audioghost-ai",
       "bestFor": "Isoler ou retirer un son"
     },
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ultimate-vocal-remover",
       "bestFor": "ステム分離"
+    },
+    {
+      "slug": "separatevocals",
+      "bestFor": "インストール不要のボーカル除去"
     },
     {
       "slug": "audioghost-ai",
@@ -316,6 +332,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "分轨分离"
     },
     {
+      "slug": "separatevocals",
+      "bestFor": "无需安装的人声消除"
+    },
+    {
       "slug": "audioghost-ai",
       "bestFor": "提取或去除某个声音"
     },
@@ -352,6 +372,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ultimate-vocal-remover",
       "bestFor": "Separación de stems"
+    },
+    {
+      "slug": "separatevocals",
+      "bestFor": "Quitar la voz sin instalar nada"
     },
     {
       "slug": "audioghost-ai",
@@ -392,6 +416,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "Separação de stems"
     },
     {
+      "slug": "separatevocals",
+      "bestFor": "Remover a voz sem instalar nada"
+    },
+    {
       "slug": "audioghost-ai",
       "bestFor": "Isolar ou remover um som"
     },
@@ -428,6 +456,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ultimate-vocal-remover",
       "bestFor": "فصل المسارات"
+    },
+    {
+      "slug": "separatevocals",
+      "bestFor": "إزالة الغناء دون تثبيت"
     },
     {
       "slug": "audioghost-ai",
@@ -468,6 +500,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
       "bestFor": "스템 분리"
     },
     {
+      "slug": "separatevocals",
+      "bestFor": "설치 없는 보컬 제거"
+    },
+    {
       "slug": "audioghost-ai",
       "bestFor": "특정 소리 분리·제거"
     },
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup`,
+    title: `Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup`,
     seoTitle: `Best Local AI Music and Audio Apps for Songs and Stems`,
-    intro: `Nine apps cover most ways to make music, split stems or clean up audio with local AI on your own device: ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('murmur', 'en')}, ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('izotope-rx', 'en')}, ${reviewLink('nextgenup', 'en')} and ${reviewLink('openutau', 'en')}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged music-audio or stem-separation-cleanup.`,
-    metaDescription: `Nine local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
-    twitterDescription: `Which local AI app should you pick for music, stems or audio cleanup? Nine apps that run on your own device, by job and platform, with price and licence from the app records.`,
+    intro: `Ten apps cover most ways to make music, split stems or clean up audio with local AI on your own device: ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('murmur', 'en')}, ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('separatevocals', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('izotope-rx', 'en')}, ${reviewLink('nextgenup', 'en')} and ${reviewLink('openutau', 'en')}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged music-audio or stem-separation-cleanup.`,
+    metaDescription: `Ten local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
+    twitterDescription: `Which local AI app should you pick for music, stems or audio cleanup? Ten apps that run on your own device, by job and platform, with price and licence from the app records.`,
     audience: `Musicians, podcasters and video makers who want to generate music, separate stems or clean up recordings on their own computer or phone`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -541,11 +577,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: Free Text-to-Music App for Mac and Windows`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: iPhone App for Instrumental Music`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: Free Desktop App for Stem Separation`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: Free Browser Tool for Vocal Removal`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: Remove or Keep a Sound You Describe`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: Paid Audio Repair for Noise, Reverb and Dialogue`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: Free Android App With Vocal Splitter and Audio Cleaning`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Free Editor for Sung Voices`, anchor: 'pick-openutau' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Music and Audio Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,12 +597,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `These apps do their work on your own computer or phone instead of on a web service. Stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.` },
         ],
         items: [
           `Generate music: ${reviewLink('remiqora', 'en')} or ${reviewLink('mirli', 'en')} on a computer, ${reviewLink('murmur', 'en')} on an iPhone. ${reviewLink('waveprompt', 'en')} adds loops and vocal phrases on a Mac or Windows PC.`,
           `Separate stems: ${reviewLink('ultimate-vocal-remover', 'en')}, a free desktop app.`,
+          `Separate stems in a browser tab: ${reviewLink('separatevocals', 'en')}, a web app with a free Standard mode up to 5 minutes.`,
           `Clean up audio: ${reviewLink('izotope-rx', 'en')} (paid), ${reviewLink('audioghost-ai', 'en')}, or ${reviewLink('nextgenup', 'en')} on Android.`,
           `A sung voice from notes you write: ${reviewLink('openutau', 'en')}.`,
           `Speech apps (text to speech, transcription) are different jobs and have their own lists.`,
@@ -580,6 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Music, sound effects and speech in one app:** ${reviewLink('mirli', 'en')}.`,
           `**Instrumental music on an iPhone:** ${reviewLink('murmur', 'en')}.`,
           `**Splitting a song into stems for free:** ${reviewLink('ultimate-vocal-remover', 'en')}.`,
+          `**Splitting a song into vocals and instrumental in a browser, with nothing to install:** ${reviewLink('separatevocals', 'en')}.`,
           `**Removing or keeping one sound you describe in words:** ${reviewLink('audioghost-ai', 'en')}.`,
           `**Noise, reverb and dialogue repair in an editor or plug-in:** ${reviewLink('izotope-rx', 'en')}.`,
           `**Vocal splitter and audio cleaning on an Android phone:** ${reviewLink('nextgenup', 'en')}.`,
@@ -633,6 +672,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want to generate new music instead of splitting an existing recording, or if you plan to publish stems without checking licences: the README says the MIT licence covers the app code only and that each community model keeps its own licence.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: Free Browser Tool for Vocal Removal`,
+        content: [
+          `**SeparateVocals is a web app that splits a song or video into vocals and instrumental, and the maker says its free Standard mode runs in your browser tab without uploading the audio.** [The maker’s site](https://separatevocals.com) lists free Standard tracks up to 5 minutes, an optional paid Enhanced HD cloud mode with 4 stems, and a changelog with v1.5 dated 17 December 2026.`,
+          `${factsLine('separatevocals', 'en', LABELS.en)}`,
+          `Skip it if you want an installable app or free splitting of tracks longer than 5 minutes: longer tracks need a subscription, 4 stems need the paid cloud mode that uploads your file, and the pages name no company or country.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: Remove or Keep a Sound You Describe`,
@@ -671,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -753,8 +801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup`,
-      description: `Nine local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
+      headline: `Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup`,
+      description: `Ten local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -774,7 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps: 9 Picks for Songs, Stems and Cleanup`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -786,11 +834,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Musik- und Audio-Apps: 9 Empfehlungen für Songs, Stems und Bereinigung`,
+    title: `Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung`,
     seoTitle: `Beste lokale KI-Musik- und Audio-Apps für Songs und Stems`,
-    intro: `Neun Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('murmur', 'de')}, ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('izotope-rx', 'de')}, ${reviewLink('nextgenup', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
-    metaDescription: `Neun lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
-    twitterDescription: `Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Neun Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Zehn Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('murmur', 'de')}, ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('separatevocals', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('izotope-rx', 'de')}, ${reviewLink('nextgenup', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
+    metaDescription: `Zehn lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
+    twitterDescription: `Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Zehn Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Musiker, Podcaster und Videoproduzenten, die auf dem eigenen Computer oder Smartphone Musik erzeugen, Stems trennen oder Aufnahmen bereinigen möchten`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -829,11 +877,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: Kostenlose Text-zu-Musik-App für Mac und Windows`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: iPhone-App für Instrumentalmusik`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: Kostenlose Desktop-App für die Stem-Trennung`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: Kostenloses Browser-Tool zum Entfernen von Gesang`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: Einen beschriebenen Klang entfernen oder isolieren`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: Kostenpflichtige Audio-Reparatur für Rauschen, Hall und Dialog`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: Kostenlose Android-App mit Vocal-Splitter und Audio-Bereinigung`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Kostenloser Editor für Singstimmen`, anchor: 'pick-openutau' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Musik- und Audio-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -848,12 +897,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Computer oder Smartphone statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
           `Musik erzeugen: ${reviewLink('remiqora', 'de')} oder ${reviewLink('mirli', 'de')} am Computer, ${reviewLink('murmur', 'de')} auf dem iPhone. ${reviewLink('waveprompt', 'de')} ergänzt Loops und Gesangsphrasen auf einem Mac oder Windows-PC.`,
           `Stems trennen: ${reviewLink('ultimate-vocal-remover', 'de')}, eine kostenlose Desktop-App.`,
+          `Stems im Browser-Tab trennen: ${reviewLink('separatevocals', 'de')}, eine Web-App mit kostenlosem Standard-Modus bis 5 Minuten.`,
           `Audio bereinigen: ${reviewLink('izotope-rx', 'de')} (kostenpflichtig), ${reviewLink('audioghost-ai', 'de')} oder ${reviewLink('nextgenup', 'de')} unter Android.`,
           `Eine Singstimme aus selbst geschriebenen Noten: ${reviewLink('openutau', 'de')}.`,
           `Sprach-Apps (Text-to-Speech, Transkription) sind andere Aufgaben und haben eigene Listen.`,
@@ -868,6 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Musik, Soundeffekte und Sprache in einer App:** ${reviewLink('mirli', 'de')}.`,
           `**Instrumentalmusik auf dem iPhone:** ${reviewLink('murmur', 'de')}.`,
           `**Einen Song kostenlos in Stems zerlegen:** ${reviewLink('ultimate-vocal-remover', 'de')}.`,
+          `**Einen Song im Browser in Gesang und Instrumental trennen, ohne etwas zu installieren:** ${reviewLink('separatevocals', 'de')}.`,
           `**Einen in Worten beschriebenen Klang entfernen oder isolieren:** ${reviewLink('audioghost-ai', 'de')}.`,
           `**Rauschen, Hall und Dialog in einem Editor oder Plug-in reparieren:** ${reviewLink('izotope-rx', 'de')}.`,
           `**Vocal-Splitter und Audio-Bereinigung auf einem Android-Smartphone:** ${reviewLink('nextgenup', 'de')}.`,
@@ -921,6 +972,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie neue Musik erzeugen statt eine vorhandene Aufnahme zu trennen wollen oder Stems ohne Lizenzprüfung veröffentlichen möchten: Laut README deckt die MIT-Lizenz nur den App-Code ab, und jedes Community-Modell behält seine eigene Lizenz.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: Kostenloses Browser-Tool zum Entfernen von Gesang`,
+        content: [
+          `**SeparateVocals ist eine Web-App, die einen Song oder ein Video in Gesang und Instrumental trennt; laut Hersteller läuft der kostenlose Standard-Modus in Ihrem Browser-Tab, ohne dass das Audio hochgeladen wird.** Die [Website des Herstellers](https://separatevocals.com) nennt kostenlose Standard-Titel bis 5 Minuten, einen optionalen kostenpflichtigen Cloud-Modus Enhanced HD mit 4 Stems und einen Changelog mit v1.5 vom 17. Dezember 2026.`,
+          `${factsLine('separatevocals', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine installierbare App oder kostenloses Trennen von Titeln über 5 Minuten wollen: Längere Titel brauchen ein Abo, 4 Stems den kostenpflichtigen Cloud-Modus, der Ihre Datei hochlädt, und die Seiten nennen weder Firma noch Land.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: Einen beschriebenen Klang entfernen oder isolieren`,
@@ -959,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1041,8 +1101,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Musik- und Audio-Apps: 9 Empfehlungen für Songs, Stems und Bereinigung`,
-      description: `Neun lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
+      headline: `Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung`,
+      description: `Zehn lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1062,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps: 9 Empfehlungen für Songs, Stems und Bereinigung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1074,11 +1134,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de musique et d’audio en IA locale : 9 choix pour chansons, stems et nettoyage`,
+    title: `Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage`,
     seoTitle: `Meilleures applications de musique et d’audio en IA locale`,
-    intro: `Neuf applications couvrent la plupart des façons de créer de la musique, de séparer des stems ou de nettoyer de l’audio avec une IA locale sur votre propre appareil : ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('murmur', 'fr')}, ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('izotope-rx', 'fr')}, ${reviewLink('nextgenup', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vous dit laquelle choisir pour des chansons, des stems ou des travaux de réparation. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche du répertoire de chaque application, et le tableau final présente les ${N} applications portant le tag music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Neuf applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
-    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou le nettoyage audio ? Neuf applications qui tournent sur votre appareil, par tâche et plateforme, avec prix et licence tirés des fiches.`,
+    intro: `Dix applications couvrent la plupart des façons de créer de la musique, de séparer des stems ou de nettoyer de l’audio avec une IA locale sur votre propre appareil : ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('murmur', 'fr')}, ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('separatevocals', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('izotope-rx', 'fr')}, ${reviewLink('nextgenup', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vous dit laquelle choisir pour des chansons, des stems ou des travaux de réparation. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche du répertoire de chaque application, et le tableau final présente les ${N} applications portant le tag music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Dix applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
+    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou le nettoyage audio ? Dix applications qui tournent sur votre appareil, par tâche et plateforme, avec prix et licence tirés des fiches.`,
     audience: `Musiciens, podcasteurs et créateurs de vidéos qui veulent générer de la musique, séparer des stems ou nettoyer des enregistrements sur leur ordinateur ou leur téléphone`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1117,11 +1177,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: Application gratuite de texte en musique pour Mac et Windows`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: Application iPhone pour la musique instrumentale`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: Application de bureau gratuite pour séparer les stems`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: Outil gratuit dans le navigateur pour retirer la voix`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: Retirer ou isoler un son que vous décrivez`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: Réparation audio payante pour le bruit, la réverbération et les dialogues`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: Application Android gratuite avec séparateur de voix et nettoyage audio`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Éditeur gratuit pour voix chantées`, anchor: 'pick-openutau' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de musique et d’audio du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1136,12 +1197,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applications d’IA locale pour la musique et l’audio, choisies par tâche, de la génération de musique à la séparation des stems et au nettoyage d’enregistrements, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix applications d’IA locale pour la musique et l’audio, choisies par tâche, de la génération de musique à la séparation des stems et au nettoyage d’enregistrements, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Ces applications font leur travail sur votre propre ordinateur ou téléphone plutôt que sur un service web. La séparation des stems découpe un morceau terminé en parties comme le chant et la batterie. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
           `Générer de la musique : ${reviewLink('remiqora', 'fr')} ou ${reviewLink('mirli', 'fr')} sur ordinateur, ${reviewLink('murmur', 'fr')} sur iPhone. ${reviewLink('waveprompt', 'fr')} ajoute des boucles et des phrases chantées sur un Mac ou un PC Windows.`,
           `Séparer les stems : ${reviewLink('ultimate-vocal-remover', 'fr')}, une application de bureau gratuite.`,
+          `Séparer des pistes dans un onglet : ${reviewLink('separatevocals', 'fr')}, une application web avec un mode Standard gratuit jusqu’à 5 minutes.`,
           `Nettoyer l’audio : ${reviewLink('izotope-rx', 'fr')} (payante), ${reviewLink('audioghost-ai', 'fr')} ou ${reviewLink('nextgenup', 'fr')} sur Android.`,
           `Une voix chantée à partir de notes que vous écrivez : ${reviewLink('openutau', 'fr')}.`,
           `Les applications vocales (synthèse vocale, transcription) sont d’autres tâches et ont leurs propres listes.`,
@@ -1156,6 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Musique, effets sonores et voix dans une seule application :** ${reviewLink('mirli', 'fr')}.`,
           `**De la musique instrumentale sur iPhone :** ${reviewLink('murmur', 'fr')}.`,
           `**Séparer gratuitement un morceau en stems :** ${reviewLink('ultimate-vocal-remover', 'fr')}.`,
+          `**Séparer une chanson en voix et instrumental dans un navigateur, sans rien installer :** ${reviewLink('separatevocals', 'fr')}.`,
           `**Retirer ou isoler un son décrit avec des mots :** ${reviewLink('audioghost-ai', 'fr')}.`,
           `**Réparer bruit, réverbération et dialogues dans un éditeur ou un plug-in :** ${reviewLink('izotope-rx', 'fr')}.`,
           `**Séparateur de voix et nettoyage audio sur un téléphone Android :** ${reviewLink('nextgenup', 'fr')}.`,
@@ -1209,6 +1272,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez générer de la musique nouvelle plutôt que séparer un enregistrement existant, ou si vous comptez publier des stems sans vérifier les licences : d’après le README, la licence MIT ne couvre que le code de l’application, et chaque modèle communautaire garde sa propre licence.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: Outil gratuit dans le navigateur pour retirer la voix`,
+        content: [
+          `**SeparateVocals est une application web qui sépare une chanson ou une vidéo en voix et instrumental ; d’après l’éditeur, son mode Standard gratuit tourne dans votre onglet sans envoyer l’audio.** [Le site de l’éditeur](https://separatevocals.com) indique des morceaux Standard gratuits jusqu’à 5 minutes, un mode cloud payant en option, Enhanced HD, avec 4 pistes, et un journal des modifications avec la v1.5 datée du 17 décembre 2026.`,
+          `${factsLine('separatevocals', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application à installer ou séparer gratuitement des morceaux de plus de 5 minutes : les morceaux plus longs demandent un abonnement, les 4 pistes le mode cloud payant qui envoie votre fichier, et les pages ne nomment ni société ni pays.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: Retirer ou isoler un son que vous décrivez`,
@@ -1247,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1329,8 +1401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de musique et d’audio en IA locale : 9 choix pour chansons, stems et nettoyage`,
-      description: `Neuf applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
+      headline: `Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage`,
+      description: `Dix applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1350,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale : 9 choix pour chansons, stems et nettoyage`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1362,11 +1434,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `ローカルAIで使える音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・音声補修`,
-    seoTitle: `ローカルAI音楽・音声アプリおすすめ9選｜作曲・ステム分離`,
-    intro: `音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の9つのアプリでカバーできます。${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('murmur', 'ja')}、${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('nextgenup', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた${N}個のアプリをすべて載せています。`,
-    metaDescription: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える9つのローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
-    twitterDescription: `音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く9つのアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修`,
+    seoTitle: `ローカルAI音楽・音声アプリおすすめ10選｜作曲・ステム分離`,
+    intro: `音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の10のアプリでカバーできます。${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('murmur', 'ja')}、${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('separatevocals', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('nextgenup', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた${N}個のアプリをすべて載せています。`,
+    metaDescription: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える10のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
+    twitterDescription: `音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く10のアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `自分のパソコンやスマートフォンで、音楽の生成、ステム分離、録音のノイズ除去をしたい音楽制作者、ポッドキャスター、動画制作者`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1405,11 +1477,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: MacとWindowsで使える無料テキスト音楽生成アプリ`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: インストゥルメンタル音楽を作るiPhoneアプリ`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: ステム分離向けの無料デスクトップアプリ`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: ブラウザで使える無料のボーカル除去ツール`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: 言葉で指定した音を取り除く・取り出す`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: ノイズ・残響・会話の補修向け有料ツール`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: ボーカル分離と音声クリーニング付きの無料Androidアプリ`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: 歌声合成向けの無料エディタ`, anchor: 'pick-openutau' },
-      { label: `9つの候補の比較`, anchor: 'picks-table' },
+      { label: `10の候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の音楽・オーディオアプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1424,12 +1497,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `音楽の生成からステム分離、録音の補修まで、用途別に選んだ9つのローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `音楽の生成からステム分離、録音の補修まで、用途別に選んだ10のローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `これらのアプリは、ウェブサービスではなく自分のパソコンやスマートフォンの上で処理を行います。ステム分離は、完成した曲をボーカルやドラムなどのパートに分けることです。オンラインの機能を任意で使えるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
           `音楽を生成する：パソコンなら${reviewLink('remiqora', 'ja')}か${reviewLink('mirli', 'ja')}、iPhoneなら${reviewLink('murmur', 'ja')}。${reviewLink('waveprompt', 'ja')}はMacまたはWindowsパソコンでループと歌唱フレーズも作れます。`,
           `ステムを分離する：無料のデスクトップアプリ${reviewLink('ultimate-vocal-remover', 'ja')}。`,
+          `ブラウザのタブでステムを分離する：${reviewLink('separatevocals', 'ja')}。5分まで無料のStandardモードがあるWebアプリ。`,
           `音声を補修する：${reviewLink('izotope-rx', 'ja')}（有料）、${reviewLink('audioghost-ai', 'ja')}、Androidなら${reviewLink('nextgenup', 'ja')}。`,
           `自分で書いた音符から歌声を作る：${reviewLink('openutau', 'ja')}。`,
           `音声合成や文字起こしのアプリは別の用途で、それぞれ専用のリストがあります。`,
@@ -1444,6 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**音楽、効果音、音声を1つのアプリで：**${reviewLink('mirli', 'ja')}。`,
           `**iPhoneでインストゥルメンタル音楽を作る：**${reviewLink('murmur', 'ja')}。`,
           `**曲を無料でステムに分ける：**${reviewLink('ultimate-vocal-remover', 'ja')}。`,
+          `**インストールなしでブラウザから曲をボーカルと伴奏に分ける：**${reviewLink('separatevocals', 'ja')}。`,
           `**言葉で指定した音を取り除く、または取り出す：**${reviewLink('audioghost-ai', 'ja')}。`,
           `**エディタやプラグインでノイズ、残響、会話を補修する：**${reviewLink('izotope-rx', 'ja')}。`,
           `**Androidスマートフォンでボーカル分離と音声クリーニング：**${reviewLink('nextgenup', 'ja')}。`,
@@ -1497,6 +1572,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `既存の録音の分離ではなく新しい音楽を生成したい場合や、ライセンスを確認せずにステムを公開するつもりの場合は見送ってください。READMEによると、MITライセンスはアプリのコードだけを対象とし、コミュニティのモデルはそれぞれ独自のライセンスを持ちます。`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: ブラウザで使える無料のボーカル除去ツール`,
+        content: [
+          `**SeparateVocalsは曲や動画をボーカルとインストゥルメンタルに分けるWebアプリで、メーカーによれば無料のStandardモードは音声をアップロードせずブラウザのタブ内で動きます。** [メーカーのサイト](https://separatevocals.com)には、5分までのStandardモードの無料利用、4ステムに対応する有料でオプションのクラウドモードEnhanced HD、2026年12月17日付のv1.5を載せた更新履歴があります。`,
+          `${factsLine('separatevocals', 'ja', LABELS.ja)}`,
+          `インストールするアプリが欲しい場合や、5分を超える曲を無料で分けたい場合は見送ってください。それより長い曲にはサブスクリプションが必要で、4ステムにはファイルをアップロードする有料のクラウドモードが必要です。また各ページは会社名も国も示していません。`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: 言葉で指定した音を取り除く・取り出す`,
@@ -1535,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `9つの候補の比較`,
+        title: `10の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1617,8 +1701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIで使える音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・音声補修`,
-      description: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える9つのローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
+      headline: `ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修`,
+      description: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える10のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1638,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIで使える音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・音声補修`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1650,11 +1734,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `最佳本地AI音乐与音频应用：9款适合作曲、分轨和音频修复的应用推荐`,
-    seoTitle: `最佳本地AI音乐与音频应用：作曲、分轨、修复9款推荐`,
-    intro: `下面9款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('murmur', 'zh')}、${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('izotope-rx', 'zh')}、${reviewLink('nextgenup', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 ${N} 款应用。`,
-    metaDescription: `本文介绍9款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
-    twitterDescription: `音乐、分轨或音频清理该选哪款本地AI应用？9款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。`,
+    title: `最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐`,
+    seoTitle: `最佳本地AI音乐与音频应用：作曲、分轨、修复10款推荐`,
+    intro: `下面10款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('murmur', 'zh')}、${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('separatevocals', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('izotope-rx', 'zh')}、${reviewLink('nextgenup', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 ${N} 款应用。`,
+    metaDescription: `本文介绍10款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
+    twitterDescription: `音乐、分轨或音频清理该选哪款本地AI应用？10款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。`,
     audience: `想在自己的电脑或手机上生成音乐、分离分轨或清理录音的音乐人、播客作者和视频创作者`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1693,11 +1777,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: 适用于 Mac 和 Windows 的免费文字生成音乐应用`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: 在 iPhone 上生成纯音乐的应用`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: 免费的分轨分离桌面应用`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: 免费的浏览器人声消除工具`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: 去除或提取你用文字描述的声音`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: 付费的噪声、混响和对白修复软件`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: 免费的 Android 应用，带人声分离和音频清理`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: 免费的歌声合成编辑器`, anchor: 'pick-openutau' },
-      { label: `9款推荐应用对比`, anchor: 'picks-table' },
+      { label: `10款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款音乐与音频应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1712,12 +1797,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `10款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `这些应用在你自己的电脑或手机上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分。有些应用还提供可选的在线功能，请查看“运行方式”一列。` },
         ],
         items: [
           `生成音乐：电脑上用 ${reviewLink('remiqora', 'zh')} 或 ${reviewLink('mirli', 'zh')}，iPhone 上用 ${reviewLink('murmur', 'zh')}。 ${reviewLink('waveprompt', 'zh')} 在 Mac 或 Windows 电脑上还能生成循环片段和人声乐句。`,
           `分离分轨：${reviewLink('ultimate-vocal-remover', 'zh')}，免费的桌面应用。`,
+          `在浏览器标签页内分轨：${reviewLink('separatevocals', 'zh')}，一款 5 分钟以内可免费使用 Standard 模式的网页应用。`,
           `清理音频：${reviewLink('izotope-rx', 'zh')}（付费）、${reviewLink('audioghost-ai', 'zh')}，Android 上用 ${reviewLink('nextgenup', 'zh')}。`,
           `用自己写的音符合成歌声：${reviewLink('openutau', 'zh')}。`,
           `语音类应用（文字转语音、转写）是另外的用途，各有专门的列表。`,
@@ -1732,6 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**音乐、音效和语音合在一个应用里：**${reviewLink('mirli', 'zh')}。`,
           `**在 iPhone 上生成纯音乐：**${reviewLink('murmur', 'zh')}。`,
           `**免费把歌曲拆成分轨：**${reviewLink('ultimate-vocal-remover', 'zh')}。`,
+          `**无需安装，在浏览器中把歌曲分成人声和伴奏：**${reviewLink('separatevocals', 'zh')}。`,
           `**去除或提取用文字描述的某个声音：**${reviewLink('audioghost-ai', 'zh')}。`,
           `**在编辑器或插件里修复噪声、混响和对白：**${reviewLink('izotope-rx', 'zh')}。`,
           `**在 Android 手机上做人声分离和音频清理：**${reviewLink('nextgenup', 'zh')}。`,
@@ -1785,6 +1872,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想生成新音乐而不是拆分现有录音，或打算不核对许可证就发布分轨，请跳过：按 README 所说，MIT 许可证只覆盖应用代码，社区模型各自保留自己的许可证。`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: 免费的浏览器人声消除工具`,
+        content: [
+          `**SeparateVocals 是一款把歌曲或视频分成人声和伴奏的网页应用，厂商称其免费的 Standard 模式在你的浏览器标签页内运行，不上传音频。** [厂商网站](https://separatevocals.com)列出了 5 分钟以内免费的 Standard 模式、提供 4 轨的可选付费云端模式 Enhanced HD，以及标注日期为 2026年12月17日 的 v1.5 更新日志。`,
+          `${factsLine('separatevocals', 'zh', LABELS.zh)}`,
+          `如果你想要可安装的应用，或想免费分离超过 5 分钟的歌曲，请跳过：更长的歌曲需要订阅，4 轨需要会上传文件的付费云端模式，而且页面没有写明公司和国家。`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: 去除或提取你用文字描述的声音`,
@@ -1823,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `9款推荐应用对比`,
+        title: `10款推荐应用对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1905,8 +2001,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地AI音乐与音频应用：9款适合作曲、分轨和音频修复的应用推荐`,
-      description: `本文介绍9款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
+      headline: `最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐`,
+      description: `本文介绍10款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1926,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地AI音乐与音频应用：9款适合作曲、分轨和音频修复的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1938,11 +2034,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de música y audio con IA local: 9 opciones para canciones, stems y limpieza`,
+    title: `Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza`,
     seoTitle: `Mejores apps de IA local para música, audio y stems`,
-    intro: `Nueve apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('murmur', 'es')}, ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('izotope-rx', 'es')}, ${reviewLink('nextgenup', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta music-audio o stem-separation-cleanup.`,
-    metaDescription: `Nueve apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
-    twitterDescription: `¿Qué app de IA local elegir para música, stems o limpieza de audio? Nueve apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.`,
+    intro: `Diez apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('murmur', 'es')}, ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('separatevocals', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('izotope-rx', 'es')}, ${reviewLink('nextgenup', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta music-audio o stem-separation-cleanup.`,
+    metaDescription: `Diez apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
+    twitterDescription: `¿Qué app de IA local elegir para música, stems o limpieza de audio? Diez apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.`,
     audience: `Músicos, podcasters y creadores de video que quieren generar música, separar stems o limpiar grabaciones en su propio equipo o teléfono`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1981,11 +2077,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: App gratuita de texto a música para Mac y Windows`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: App para iPhone de música instrumental`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: App de escritorio gratuita para separar stems`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: Herramienta gratuita en el navegador para quitar la voz`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: Quitar o aislar un sonido que describes`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: Reparación de audio de pago para ruido, reverberación y diálogos`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: App gratuita para Android con separador de voz y limpieza de audio`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Editor gratuito para voces cantadas`, anchor: 'pick-openutau' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de música y audio del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2000,12 +2097,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `Estas apps hacen su trabajo en tu propio equipo o teléfono en lugar de en un servicio web. La separación de stems divide una canción terminada en partes como la voz y la batería. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
           `Generar música: ${reviewLink('remiqora', 'es')} o ${reviewLink('mirli', 'es')} en un equipo, ${reviewLink('murmur', 'es')} en un iPhone. ${reviewLink('waveprompt', 'es')} añade bucles y frases cantadas en un Mac o un PC con Windows.`,
           `Separar stems: ${reviewLink('ultimate-vocal-remover', 'es')}, una app de escritorio gratuita.`,
+          `Separar pistas en una pestaña del navegador: ${reviewLink('separatevocals', 'es')}, una aplicación web con modo Standard gratuito hasta 5 minutos.`,
           `Limpiar audio: ${reviewLink('izotope-rx', 'es')} (de pago), ${reviewLink('audioghost-ai', 'es')} o ${reviewLink('nextgenup', 'es')} en Android.`,
           `Una voz cantada a partir de notas que escribes: ${reviewLink('openutau', 'es')}.`,
           `Las apps de voz (texto a voz, transcripción) son otras tareas y tienen sus propias listas.`,
@@ -2020,6 +2118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Música, efectos de sonido y voz en una sola app:** ${reviewLink('mirli', 'es')}.`,
           `**Música instrumental en un iPhone:** ${reviewLink('murmur', 'es')}.`,
           `**Separar una canción en stems gratis:** ${reviewLink('ultimate-vocal-remover', 'es')}.`,
+          `**Separar una canción en voz e instrumental en el navegador, sin instalar nada:** ${reviewLink('separatevocals', 'es')}.`,
           `**Quitar o aislar un sonido que describes con palabras:** ${reviewLink('audioghost-ai', 'es')}.`,
           `**Reparar ruido, reverberación y diálogos en un editor o plug-in:** ${reviewLink('izotope-rx', 'es')}.`,
           `**Separador de voz y limpieza de audio en un teléfono Android:** ${reviewLink('nextgenup', 'es')}.`,
@@ -2073,6 +2172,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres generar música nueva en lugar de separar una grabación existente, o si piensas publicar stems sin revisar licencias: según el README, la licencia MIT cubre solo el código de la app y cada modelo de la comunidad conserva su propia licencia.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: Herramienta gratuita en el navegador para quitar la voz`,
+        content: [
+          `**SeparateVocals es una aplicación web que separa una canción o un vídeo en voz e instrumental, y el fabricante dice que su modo Standard gratuito funciona en tu pestaña sin subir el audio.** [El sitio del fabricante](https://separatevocals.com) indica canciones Standard gratis de hasta 5 minutos, un modo en la nube de pago y opcional, Enhanced HD, con 4 pistas, y un registro de cambios con la v1.5 del 17 de diciembre de 2026.`,
+          `${factsLine('separatevocals', 'es', LABELS.es)}`,
+          `Descártala si quieres una aplicación instalable o separar gratis canciones de más de 5 minutos: las más largas requieren una suscripción, las 4 pistas el modo en la nube de pago que sube tu archivo, y las páginas no nombran empresa ni país.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: Quitar o aislar un sonido que describes`,
@@ -2111,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2193,8 +2301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de música y audio con IA local: 9 opciones para canciones, stems y limpieza`,
-      description: `Nueve apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
+      headline: `Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza`,
+      description: `Diez apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2214,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local: 9 opciones para canciones, stems y limpieza`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2226,11 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de música e áudio com IA local: 9 opções para músicas, stems e limpeza`,
+    title: `Melhores apps de música e áudio com IA local: 10 opções para músicas, stems e limpeza`,
     seoTitle: `Melhores apps de IA local para música, áudio e stems`,
-    intro: `Nove apps cobrem a maioria das formas de criar música, separar stems ou limpar áudio com IA local no seu próprio dispositivo: ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('murmur', 'pt')}, ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('izotope-rx', 'pt')}, ${reviewLink('nextgenup', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista diz qual você deve escolher para músicas, para stems ou para trabalhos de reparo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps com a etiqueta music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Nove apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
-    twitterDescription: `Qual app de IA local escolher para música, stems ou limpeza de áudio? Nove apps que rodam no seu próprio dispositivo, por tarefa e plataforma, com preço e licença dos registros.`,
+    intro: `Dez apps cobrem a maioria das formas de criar música, separar stems ou limpar áudio com IA local no seu próprio dispositivo: ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('murmur', 'pt')}, ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('separatevocals', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('izotope-rx', 'pt')}, ${reviewLink('nextgenup', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista diz qual você deve escolher para músicas, para stems ou para trabalhos de reparo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps com a etiqueta music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Dez apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
+    twitterDescription: `Qual app de IA local escolher para música, stems ou limpeza de áudio? Dez apps que rodam no seu próprio dispositivo, por tarefa e plataforma, com preço e licença dos registros.`,
     audience: `Músicos, podcasters e criadores de vídeo que querem gerar música, separar stems ou limpar gravações no próprio computador ou celular`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2269,11 +2377,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: App gratuito de texto para música no Mac e no Windows`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: App para iPhone de música instrumental`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: App de desktop gratuito para separar stems`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: Ferramenta grátis no navegador para remover a voz`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: Remover ou isolar um som que você descreve`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: Reparo de áudio pago para ruído, reverberação e diálogos`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: App gratuito para Android com separador de voz e limpeza de áudio`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Editor gratuito para vozes cantadas`, anchor: 'pick-openutau' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de música e áudio do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2288,12 +2397,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de IA local para música e áudio, escolhidos por tarefa, de gerar música a separar stems e limpar gravações, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez apps de IA local para música e áudio, escolhidos por tarefa, de gerar música a separar stems e limpar gravações, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Esses apps fazem o trabalho no seu próprio computador ou celular, em vez de em um serviço web. A separação de stems divide uma música pronta em partes como voz e bateria. Alguns apps também oferecem opções online, então confira a coluna «Execução».` },
         ],
         items: [
           `Gerar música: ${reviewLink('remiqora', 'pt')} ou ${reviewLink('mirli', 'pt')} no computador, ${reviewLink('murmur', 'pt')} no iPhone. O ${reviewLink('waveprompt', 'pt')} acrescenta loops e frases cantadas em um Mac ou PC com Windows.`,
           `Separar stems: ${reviewLink('ultimate-vocal-remover', 'pt')}, um app de desktop gratuito.`,
+          `Separar faixas em uma aba do navegador: ${reviewLink('separatevocals', 'pt')}, um app web com modo Standard gratuito até 5 minutos.`,
           `Limpar áudio: ${reviewLink('izotope-rx', 'pt')} (pago), ${reviewLink('audioghost-ai', 'pt')} ou ${reviewLink('nextgenup', 'pt')} no Android.`,
           `Uma voz cantada a partir de notas que você escreve: ${reviewLink('openutau', 'pt')}.`,
           `Apps de fala (texto para fala, transcrição) são outras tarefas e têm listas próprias.`,
@@ -2308,6 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Música, efeitos sonoros e voz em um só app:** ${reviewLink('mirli', 'pt')}.`,
           `**Música instrumental no iPhone:** ${reviewLink('murmur', 'pt')}.`,
           `**Separar uma música em stems de graça:** ${reviewLink('ultimate-vocal-remover', 'pt')}.`,
+          `**Separar uma música em voz e instrumental no navegador, sem instalar nada:** ${reviewLink('separatevocals', 'pt')}.`,
           `**Remover ou isolar um som que você descreve com palavras:** ${reviewLink('audioghost-ai', 'pt')}.`,
           `**Reparar ruído, reverberação e diálogos em um editor ou plug-in:** ${reviewLink('izotope-rx', 'pt')}.`,
           `**Separador de voz e limpeza de áudio em um celular Android:** ${reviewLink('nextgenup', 'pt')}.`,
@@ -2361,6 +2472,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se você quer gerar música nova em vez de separar uma gravação existente, ou se pretende publicar stems sem conferir licenças: segundo o README, a licença MIT cobre só o código do app, e cada modelo da comunidade mantém a própria licença.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: Ferramenta grátis no navegador para remover a voz`,
+        content: [
+          `**O SeparateVocals é um app web que separa uma música ou um vídeo em voz e instrumental, e o fabricante diz que o modo Standard gratuito roda na sua aba sem enviar o áudio.** [O site do fabricante](https://separatevocals.com) lista músicas Standard grátis de até 5 minutos, um modo em nuvem pago e opcional, o Enhanced HD, com 4 faixas, e um registro de alterações com a v1.5 de 17 de dezembro de 2026.`,
+          `${factsLine('separatevocals', 'pt', LABELS.pt)}`,
+          `Pule se você quer um app instalável ou separar de graça músicas com mais de 5 minutos: as mais longas exigem assinatura, as 4 faixas exigem o modo em nuvem pago que envia o seu arquivo, e as páginas não informam empresa nem país.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: Remover ou isolar um som que você descreve`,
@@ -2399,7 +2519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2481,8 +2601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de música e áudio com IA local: 9 opções para músicas, stems e limpeza`,
-      description: `Nove apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
+      headline: `Melhores apps de música e áudio com IA local: 10 opções para músicas, stems e limpeza`,
+      description: `Dez apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2502,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local: 9 opções para músicas, stems e limpeza`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local: 10 opções para músicas, stems e limpeza`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2514,11 +2634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 9 خيارات للأغاني والمسارات وتنظيف الصوت`,
-    seoTitle: `أفضل 9 تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي`,
-    intro: `تغطي تسعة تطبيقات معظم طرق إنتاج الموسيقى أو فصل المسارات أو تنظيف الصوت بالذكاء الاصطناعي المحلي على جهازك: ${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('murmur', 'ar')} و${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('nextgenup', 'ar')} و${reviewLink('openutau', 'ar')}. تخبرك هذه القائمة أيّها تختار للأغاني أو لفصل المسارات أو لأعمال الإصلاح. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
-    metaDescription: `تسعة تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
-    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار للموسيقى أو فصل المسارات أو تنظيف الصوت؟ تسعة تطبيقات تعمل على جهازك حسب المهمة والمنصة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 10 خيارات للأغاني والمسارات وتنظيف الصوت`,
+    seoTitle: `أفضل 10 تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي`,
+    intro: `تغطي عشرة تطبيقات معظم طرق إنتاج الموسيقى أو فصل المسارات أو تنظيف الصوت بالذكاء الاصطناعي المحلي على جهازك: ${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('murmur', 'ar')} و${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('separatevocals', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('nextgenup', 'ar')} و${reviewLink('openutau', 'ar')}. تخبرك هذه القائمة أيّها تختار للأغاني أو لفصل المسارات أو لأعمال الإصلاح. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
+    metaDescription: `عشرة تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
+    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار للموسيقى أو فصل المسارات أو تنظيف الصوت؟ عشرة تطبيقات تعمل على جهازك حسب المهمة والمنصة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `الموسيقيون ومقدمو البودكاست وصنّاع الفيديو الذين يريدون إنتاج الموسيقى أو فصل المسارات أو تنظيف التسجيلات على حاسوبهم أو هاتفهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2557,11 +2677,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: تطبيق مجاني لتحويل النص إلى موسيقى على Mac وWindows`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: تطبيق iPhone للموسيقى بلا غناء`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: تطبيق مكتبي مجاني لفصل المسارات`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: أداة مجانية في المتصفح لإزالة الغناء`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: إزالة صوت تصفه أو عزله`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: إصلاح صوتي مدفوع للضجيج والصدى والحوار`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: تطبيق Android مجاني مع فاصل للصوت البشري وتنظيف الصوت`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: محرر مجاني للأصوات المغنّاة`, anchor: 'pick-openutau' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `مقارنة الخيارات العشرة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الموسيقى والصوت الـ ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2576,12 +2697,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات ذكاء اصطناعي محلي للموسيقى والصوت، اخترناها حسب المهمة، من إنتاج الموسيقى إلى فصل المسارات وتنظيف التسجيلات، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `عشرة تطبيقات ذكاء اصطناعي محلي للموسيقى والصوت، اخترناها حسب المهمة، من إنتاج الموسيقى إلى فصل المسارات وتنظيف التسجيلات، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `تنجز هذه التطبيقات عملها على حاسوبك أو هاتفك بدل خدمة على الويب. يقسّم فصل المسارات أغنية جاهزة إلى أجزاء مثل الغناء والطبول. تقدّم بعض التطبيقات أيضًا خيارات عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
           `إنتاج الموسيقى: ${reviewLink('remiqora', 'ar')} أو ${reviewLink('mirli', 'ar')} على الحاسوب، و${reviewLink('murmur', 'ar')} على iPhone. ويضيف ${reviewLink('waveprompt', 'ar')} مقاطع متكررة وعبارات غنائية على Mac أو حاسوب Windows.`,
           `فصل المسارات: ${reviewLink('ultimate-vocal-remover', 'ar')}، تطبيق مكتبي مجاني.`,
+          `فصل المسارات في تبويب المتصفح: ${reviewLink('separatevocals', 'ar')}، تطبيق ويب بوضع Standard مجاني حتى 5 دقائق.`,
           `تنظيف الصوت: ${reviewLink('izotope-rx', 'ar')} (مدفوع) أو ${reviewLink('audioghost-ai', 'ar')} أو ${reviewLink('nextgenup', 'ar')} على Android.`,
           `صوت مغنّى من نوتات تكتبها: ${reviewLink('openutau', 'ar')}.`,
           `تطبيقات الكلام (تحويل النص إلى كلام، والتفريغ النصي) مهام مختلفة ولكل منها قائمته.`,
@@ -2596,6 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**الموسيقى والمؤثرات الصوتية والكلام في تطبيق واحد:** ${reviewLink('mirli', 'ar')}.`,
           `**موسيقى بلا غناء على iPhone:** ${reviewLink('murmur', 'ar')}.`,
           `**فصل أغنية إلى مسارات مجانًا:** ${reviewLink('ultimate-vocal-remover', 'ar')}.`,
+          `**فصل أغنية إلى غناء وموسيقى مصاحبة في المتصفح دون تثبيت أي شيء:** ${reviewLink('separatevocals', 'ar')}.`,
           `**إزالة صوت تصفه بالكلمات أو عزله:** ${reviewLink('audioghost-ai', 'ar')}.`,
           `**إصلاح الضجيج والصدى والحوار في محرر أو إضافة:** ${reviewLink('izotope-rx', 'ar')}.`,
           `**فاصل الصوت وتنظيف الصوت على هاتف Android:** ${reviewLink('nextgenup', 'ar')}.`,
@@ -2649,6 +2772,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت توليد موسيقى جديدة بدل فصل تسجيل موجود، أو كنت تنوي نشر المسارات دون مراجعة التراخيص: بحسب README يغطي ترخيص MIT شيفرة التطبيق فقط، ويحتفظ كل نموذج مجتمعي بترخيصه الخاص.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: أداة مجانية في المتصفح لإزالة الغناء`,
+        content: [
+          `**SeparateVocals تطبيق ويب يفصل أغنية أو فيديو إلى غناء وموسيقى مصاحبة، وتقول الجهة المطوّرة إن وضع Standard المجاني يعمل داخل تبويب متصفحك دون رفع الصوت.** يذكر [موقع الجهة المطوّرة](https://separatevocals.com) أغاني Standard مجانية حتى 5 دقائق، ووضعًا سحابيًا مدفوعًا واختياريًا هو Enhanced HD بأربعة مسارات، وسجل تغييرات فيه الإصدار v1.5 بتاريخ 17 ديسمبر 2026.`,
+          `${factsLine('separatevocals', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا كنت تريد تطبيقًا يُثبَّت أو فصل أغانٍ أطول من 5 دقائق مجانًا: فالأطول تحتاج إلى اشتراك، و4 مسارات تحتاج إلى الوضع السحابي المدفوع الذي يرفع ملفك، ولا تذكر الصفحات شركة ولا دولة.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: إزالة صوت تصفه أو عزله`,
@@ -2687,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات العشرة`,
         content: `اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2769,8 +2901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 9 خيارات للأغاني والمسارات وتنظيف الصوت`,
-      description: `تسعة تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
+      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 10 خيارات للأغاني والمسارات وتنظيف الصوت`,
+      description: `عشرة تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2790,7 +2922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 9 خيارات للأغاني والمسارات وتنظيف الصوت`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 10 خيارات للأغاني والمسارات وتنظيف الصوت`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2802,11 +2934,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 9선`,
-    seoTitle: `로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 9선`,
-    intro: `내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 9개로 해결됩니다. ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('murmur', 'ko')}, ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('nextgenup', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 ${N}개 앱이 모두 있습니다.`,
-    metaDescription: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 9개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
-    twitterDescription: `음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 9개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선`,
+    seoTitle: `로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 10선`,
+    intro: `내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 10개로 해결됩니다. ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('murmur', 'ko')}, ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('separatevocals', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('nextgenup', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 ${N}개 앱이 모두 있습니다.`,
+    metaDescription: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 10개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
+    twitterDescription: `음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 10개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `자신의 컴퓨터나 스마트폰에서 음악을 만들거나 스템을 분리하거나 녹음을 정리하려는 음악 제작자, 팟캐스터, 영상 제작자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2845,11 +2977,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('waveprompt').name}: Mac과 Windows용 무료 텍스트 음악 생성 앱`, anchor: 'pick-waveprompt' },
       { label: `${toolOf('murmur').name}: 연주곡을 만드는 iPhone 앱`, anchor: 'pick-murmur' },
       { label: `${toolOf('ultimate-vocal-remover').name}: 스템 분리를 위한 무료 데스크톱 앱`, anchor: 'pick-ultimate-vocal-remover' },
+      { label: `${toolOf('separatevocals').name}: 브라우저에서 쓰는 무료 보컬 제거 도구`, anchor: 'pick-separatevocals' },
       { label: `${toolOf('audioghost-ai').name}: 말로 설명한 소리를 없애거나 따로 뽑기`, anchor: 'pick-audioghost-ai' },
       { label: `${toolOf('izotope-rx').name}: 노이즈, 잔향, 대사 보정용 유료 오디오 복원 도구`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: 보컬 분리와 오디오 정리가 있는 무료 Android 앱`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: 노래하는 목소리를 만드는 무료 편집기`, anchor: 'pick-openutau' },
-      { label: `추천 9개 비교`, anchor: 'picks-table' },
+      { label: `추천 10개 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 음악·오디오 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2864,12 +2997,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 9개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.` },
+          { type: 'one-sentence', text: `음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 10개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.` },
           { type: 'plain-terms', text: `이 앱들은 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬과 드럼 같은 부분으로 나누는 일입니다. 온라인 기능을 선택적으로 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.` },
         ],
         items: [
           `음악 생성: 컴퓨터에서는 ${reviewLink('remiqora', 'ko')} 또는 ${reviewLink('mirli', 'ko')}, iPhone에서는 ${reviewLink('murmur', 'ko')}. ${reviewLink('waveprompt', 'ko')}는 Mac 또는 Windows PC에서 루프와 보컬 구절을 더합니다.`,
           `스템 분리: 무료 데스크톱 앱 ${reviewLink('ultimate-vocal-remover', 'ko')}.`,
+          `브라우저 탭에서 스템 분리: ${reviewLink('separatevocals', 'ko')}, 5분까지 무료인 Standard 모드가 있는 웹 앱.`,
           `오디오 정리: ${reviewLink('izotope-rx', 'ko')}(유료), ${reviewLink('audioghost-ai', 'ko')}, Android에서는 ${reviewLink('nextgenup', 'ko')}.`,
           `직접 쓴 음표로 노래하는 목소리 만들기: ${reviewLink('openutau', 'ko')}.`,
           `음성 앱(텍스트 음성 변환, 받아쓰기)은 다른 용도이며 각각 전용 목록이 있습니다.`,
@@ -2884,6 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**음악, 효과음, 음성을 한 앱에서:** ${reviewLink('mirli', 'ko')}.`,
           `**iPhone에서 연주곡 만들기:** ${reviewLink('murmur', 'ko')}.`,
           `**곡을 무료로 스템으로 나누기:** ${reviewLink('ultimate-vocal-remover', 'ko')}.`,
+          `**설치 없이 브라우저에서 곡을 보컬과 반주로 나누기:** ${reviewLink('separatevocals', 'ko')}.`,
           `**말로 설명한 소리를 없애거나 따로 뽑기:** ${reviewLink('audioghost-ai', 'ko')}.`,
           `**편집기나 플러그인에서 노이즈, 잔향, 대사 보정하기:** ${reviewLink('izotope-rx', 'ko')}.`,
           `**Android 스마트폰에서 보컬 분리와 오디오 정리:** ${reviewLink('nextgenup', 'ko')}.`,
@@ -2937,6 +3072,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `기존 녹음을 나누는 대신 새 음악을 만들고 싶거나 라이선스를 확인하지 않고 스템을 공개할 생각이라면 건너뛰십시오. README에 따르면 MIT 라이선스는 앱 코드에만 적용되고, 커뮤니티 모델은 각자의 라이선스를 유지합니다.`,
         ],
       },
+      pick_separatevocals: {
+        id: 'pick-separatevocals',
+        title: `${toolOf('separatevocals').name}: 브라우저에서 쓰는 무료 보컬 제거 도구`,
+        content: [
+          `**SeparateVocals는 곡이나 영상을 보컬과 반주로 나누는 웹 앱이며, 제작사에 따르면 무료 Standard 모드는 오디오를 업로드하지 않고 브라우저 탭 안에서 실행됩니다.** [제작사 사이트](https://separatevocals.com)에는 5분까지의 Standard 무료 이용, 4스템을 지원하는 선택형 유료 클라우드 모드 Enhanced HD, 2026년 12월 17일자 v1.5가 적힌 변경 내역이 있습니다.`,
+          `${factsLine('separatevocals', 'ko', LABELS.ko)}`,
+          `설치형 앱을 원하거나 5분이 넘는 곡을 무료로 나누고 싶다면 건너뛰십시오. 더 긴 곡에는 구독이 필요하고, 4스템에는 파일을 업로드하는 유료 클라우드 모드가 필요하며, 각 페이지는 회사나 국가를 밝히지 않습니다.`,
+        ],
+      },
       pick_audioghost_ai: {
         id: 'pick-audioghost-ai',
         title: `${toolOf('audioghost-ai').name}: 말로 설명한 소리를 없애거나 따로 뽑기`,
@@ -2975,7 +3119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       picksTable: {
         id: 'picks-table',
-        title: `추천 9개 비교`,
+        title: `추천 10개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3057,8 +3201,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 9선`,
-      description: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 9개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
+      headline: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선`,
+      description: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 10개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3078,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },

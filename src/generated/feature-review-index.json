@@ -5029,6 +5029,11 @@
     "urlSlug": "waveprompt-review",
     "url": "/power-local-llm/waveprompt-review"
   },
+  "separatevocals": {
+    "cluster": "power-local-llm",
+    "urlSlug": "separatevocals-review",
+    "url": "/power-local-llm/separatevocals-review"
+  },
   "crisp-video": {
     "cluster": "power-local-llm",
     "urlSlug": "crisp-video-review",

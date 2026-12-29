@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIで使える音楽・オーディオアプリおすすめ9選｜作曲・ステム分離・音声補修',
-  seoTitle: 'ローカルAI音楽・音声アプリおすすめ9選｜作曲・ステム分離',
-  metaDescription: '音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える9つのローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: '音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く9つのアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の9つのアプリでカバーできます。{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup}、{app:openutau}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修',
+  seoTitle: 'ローカルAI音楽・音声アプリおすすめ10選｜作曲・ステム分離',
+  metaDescription: '音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える10のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: '音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く10のアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の10のアプリでカバーできます。{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:separatevocals}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup}、{app:openutau}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた{N}個のアプリをすべて載せています。',
   audience: '自分のパソコンやスマートフォンで、音楽の生成、ステム分離、録音のノイズ除去をしたい音楽制作者、ポッドキャスター、動画制作者',
   readTime: '7分で読める',
   primaryTerm: 'ローカルAI音楽アプリ',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '音楽の生成からステム分離、録音の補修まで、用途別に選んだ9つのローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '音楽の生成からステム分離、録音の補修まで、用途別に選んだ10のローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'これらのアプリは、ウェブサービスではなく自分のパソコンやスマートフォンの上で処理を行います。ステム分離は、完成した曲をボーカルやドラムなどのパートに分けることです。オンラインの機能を任意で使えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '音楽を生成する：パソコンなら{app:remiqora}か{app:mirli}、iPhoneなら{app:murmur}。{app:waveprompt}はMacまたはWindowsパソコンでループと歌唱フレーズも作れます。',
       'ステムを分離する：無料のデスクトップアプリ{app:ultimate-vocal-remover}。',
+      'ブラウザのタブでステムを分離する：{app:separatevocals}。5分まで無料のStandardモードがあるWebアプリ。',
       '音声を補修する：{app:izotope-rx}（有料）、{app:audioghost-ai}、Androidなら{app:nextgenup}。',
       '自分で書いた音符から歌声を作る：{app:openutau}。',
       '音声合成や文字起こしのアプリは別の用途で、それぞれ専用のリストがあります。',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**音楽、効果音、音声を1つのアプリで：**{app:mirli}。',
       '**iPhoneでインストゥルメンタル音楽を作る：**{app:murmur}。',
       '**曲を無料でステムに分ける：**{app:ultimate-vocal-remover}。',
+      '**インストールなしでブラウザから曲をボーカルと伴奏に分ける：**{app:separatevocals}。',
       '**言葉で指定した音を取り除く、または取り出す：**{app:audioghost-ai}。',
       '**エディタやプラグインでノイズ、残響、会話を補修する：**{app:izotope-rx}。',
       '**Androidスマートフォンでボーカル分離と音声クリーニング：**{app:nextgenup}。',
@@ -87,6 +89,13 @@ export const copy: ListCopy = {
       skip: '既存の録音の分離ではなく新しい音楽を生成したい場合や、ライセンスを確認せずにステムを公開するつもりの場合は見送ってください。READMEによると、MITライセンスはアプリのコードだけを対象とし、コミュニティのモデルはそれぞれ独自のライセンスを持ちます。',
     },
     {
+      slug: 'separatevocals',
+      role: 'ブラウザで使える無料のボーカル除去ツール',
+      bestFor: 'インストール不要のボーカル除去',
+      why: '**SeparateVocalsは曲や動画をボーカルとインストゥルメンタルに分けるWebアプリで、メーカーによれば無料のStandardモードは音声をアップロードせずブラウザのタブ内で動きます。** [メーカーのサイト](https://separatevocals.com)には、5分までのStandardモードの無料利用、4ステムに対応する有料でオプションのクラウドモードEnhanced HD、2026年12月17日付のv1.5を載せた更新履歴があります。',
+      skip: 'インストールするアプリが欲しい場合や、5分を超える曲を無料で分けたい場合は見送ってください。それより長い曲にはサブスクリプションが必要で、4ステムにはファイルをアップロードする有料のクラウドモードが必要です。また各ページは会社名も国も示していません。',
+    },
+    {
       slug: 'audioghost-ai',
       role: '言葉で指定した音を取り除く・取り出す',
       bestFor: '特定の音の分離・除去',
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 9선',
-  seoTitle: '로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 9선',
-  metaDescription: '내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 9개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.',
-  twitterDescription: '음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 9개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 9개로 해결됩니다. {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup}, {app:openutau}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 {N}개 앱이 모두 있습니다.',
+  title: '로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선',
+  seoTitle: '로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 10선',
+  metaDescription: '내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 10개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.',
+  twitterDescription: '음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 10개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 10개로 해결됩니다. {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup}, {app:openutau}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 {N}개 앱이 모두 있습니다.',
   audience: '자신의 컴퓨터나 스마트폰에서 음악을 만들거나 스템을 분리하거나 녹음을 정리하려는 음악 제작자, 팟캐스터, 영상 제작자',
   readTime: '7분 읽기',
   primaryTerm: '로컬 AI 음악 앱',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 9개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
+    one: '음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 10개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
     plain: '이 앱들은 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬과 드럼 같은 부분으로 나누는 일입니다. 온라인 기능을 선택적으로 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
       '음악 생성: 컴퓨터에서는 {app:remiqora} 또는 {app:mirli}, iPhone에서는 {app:murmur}. {app:waveprompt}는 Mac 또는 Windows PC에서 루프와 보컬 구절을 더합니다.',
       '스템 분리: 무료 데스크톱 앱 {app:ultimate-vocal-remover}.',
+      '브라우저 탭에서 스템 분리: {app:separatevocals}, 5분까지 무료인 Standard 모드가 있는 웹 앱.',
       '오디오 정리: {app:izotope-rx}(유료), {app:audioghost-ai}, Android에서는 {app:nextgenup}.',
       '직접 쓴 음표로 노래하는 목소리 만들기: {app:openutau}.',
       '음성 앱(텍스트 음성 변환, 받아쓰기)은 다른 용도이며 각각 전용 목록이 있습니다.',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**음악, 효과음, 음성을 한 앱에서:** {app:mirli}.',
       '**iPhone에서 연주곡 만들기:** {app:murmur}.',
       '**곡을 무료로 스템으로 나누기:** {app:ultimate-vocal-remover}.',
+      '**설치 없이 브라우저에서 곡을 보컬과 반주로 나누기:** {app:separatevocals}.',
       '**말로 설명한 소리를 없애거나 따로 뽑기:** {app:audioghost-ai}.',
       '**편집기나 플러그인에서 노이즈, 잔향, 대사 보정하기:** {app:izotope-rx}.',
       '**Android 스마트폰에서 보컬 분리와 오디오 정리:** {app:nextgenup}.',
@@ -87,6 +89,13 @@ export const copy: ListCopy = {
       skip: '기존 녹음을 나누는 대신 새 음악을 만들고 싶거나 라이선스를 확인하지 않고 스템을 공개할 생각이라면 건너뛰십시오. README에 따르면 MIT 라이선스는 앱 코드에만 적용되고, 커뮤니티 모델은 각자의 라이선스를 유지합니다.',
     },
     {
+      slug: 'separatevocals',
+      role: '브라우저에서 쓰는 무료 보컬 제거 도구',
+      bestFor: '설치 없는 보컬 제거',
+      why: '**SeparateVocals는 곡이나 영상을 보컬과 반주로 나누는 웹 앱이며, 제작사에 따르면 무료 Standard 모드는 오디오를 업로드하지 않고 브라우저 탭 안에서 실행됩니다.** [제작사 사이트](https://separatevocals.com)에는 5분까지의 Standard 무료 이용, 4스템을 지원하는 선택형 유료 클라우드 모드 Enhanced HD, 2026년 12월 17일자 v1.5가 적힌 변경 내역이 있습니다.',
+      skip: '설치형 앱을 원하거나 5분이 넘는 곡을 무료로 나누고 싶다면 건너뛰십시오. 더 긴 곡에는 구독이 필요하고, 4스템에는 파일을 업로드하는 유료 클라우드 모드가 필요하며, 각 페이지는 회사나 국가를 밝히지 않습니다.',
+    },
+    {
       slug: 'audioghost-ai',
       role: '말로 설명한 소리를 없애거나 따로 뽑기',
       bestFor: '특정 소리 분리·제거',
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

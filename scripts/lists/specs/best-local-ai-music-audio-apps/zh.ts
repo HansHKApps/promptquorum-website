@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地AI音乐与音频应用：9款适合作曲、分轨和音频修复的应用推荐',
-  seoTitle: '最佳本地AI音乐与音频应用：作曲、分轨、修复9款推荐',
-  metaDescription: '本文介绍9款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。',
-  twitterDescription: '音乐、分轨或音频清理该选哪款本地AI应用？9款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。',
-  intro: '下面9款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup} 和 {app:openutau}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 {N} 款应用。',
+  title: '最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐',
+  seoTitle: '最佳本地AI音乐与音频应用：作曲、分轨、修复10款推荐',
+  metaDescription: '本文介绍10款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。',
+  twitterDescription: '音乐、分轨或音频清理该选哪款本地AI应用？10款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。',
+  intro: '下面10款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:separatevocals}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup} 和 {app:openutau}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 {N} 款应用。',
   audience: '想在自己的电脑或手机上生成音乐、分离分轨或清理录音的音乐人、播客作者和视频创作者',
   readTime: '阅读约7分钟',
   primaryTerm: '本地AI音乐应用',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。',
+    one: '10款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。',
     plain: '这些应用在你自己的电脑或手机上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分。有些应用还提供可选的在线功能，请查看“运行方式”一列。',
     items: [
       '生成音乐：电脑上用 {app:remiqora} 或 {app:mirli}，iPhone 上用 {app:murmur}。 {app:waveprompt} 在 Mac 或 Windows 电脑上还能生成循环片段和人声乐句。',
       '分离分轨：{app:ultimate-vocal-remover}，免费的桌面应用。',
+      '在浏览器标签页内分轨：{app:separatevocals}，一款 5 分钟以内可免费使用 Standard 模式的网页应用。',
       '清理音频：{app:izotope-rx}（付费）、{app:audioghost-ai}，Android 上用 {app:nextgenup}。',
       '用自己写的音符合成歌声：{app:openutau}。',
       '语音类应用（文字转语音、转写）是另外的用途，各有专门的列表。',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**音乐、音效和语音合在一个应用里：**{app:mirli}。',
       '**在 iPhone 上生成纯音乐：**{app:murmur}。',
       '**免费把歌曲拆成分轨：**{app:ultimate-vocal-remover}。',
+      '**无需安装，在浏览器中把歌曲分成人声和伴奏：**{app:separatevocals}。',
       '**去除或提取用文字描述的某个声音：**{app:audioghost-ai}。',
       '**在编辑器或插件里修复噪声、混响和对白：**{app:izotope-rx}。',
       '**在 Android 手机上做人声分离和音频清理：**{app:nextgenup}。',
@@ -87,6 +89,13 @@ export const copy: ListCopy = {
       skip: '如果你想生成新音乐而不是拆分现有录音，或打算不核对许可证就发布分轨，请跳过：按 README 所说，MIT 许可证只覆盖应用代码，社区模型各自保留自己的许可证。',
     },
     {
+      slug: 'separatevocals',
+      role: '免费的浏览器人声消除工具',
+      bestFor: '无需安装的人声消除',
+      why: '**SeparateVocals 是一款把歌曲或视频分成人声和伴奏的网页应用，厂商称其免费的 Standard 模式在你的浏览器标签页内运行，不上传音频。** [厂商网站](https://separatevocals.com)列出了 5 分钟以内免费的 Standard 模式、提供 4 轨的可选付费云端模式 Enhanced HD，以及标注日期为 2026年12月17日 的 v1.5 更新日志。',
+      skip: '如果你想要可安装的应用，或想免费分离超过 5 分钟的歌曲，请跳过：更长的歌曲需要订阅，4 轨需要会上传文件的付费云端模式，而且页面没有写明公司和国家。',
+    },
+    {
       slug: 'audioghost-ai',
       role: '去除或提取你用文字描述的声音',
       bestFor: '提取或去除某个声音',
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

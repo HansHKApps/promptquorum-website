@@ -1943,6 +1943,7 @@ const HUB_THEMES: Array<{
       'vieneu-tts-review',
       'neuralnote-review',
       'waveprompt-review',
+      'separatevocals-review',
       'autosubs-review',
       'openutau-review',
       'vexa-review',
