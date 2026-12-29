@@ -315,6 +315,24 @@
       ],
       "images": []
     },
+    "moe-vs-small-models-low-memory": {
+      "dateModified": "2026-12-29",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-29",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-llm-limitations": {
       "dateModified": "2026-12-13",
       "lastFactChecked": null,

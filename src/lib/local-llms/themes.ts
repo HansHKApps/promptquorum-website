@@ -41,6 +41,7 @@ export const llmThemes: LLMTheme[] = [
       '70b-models-consumer-hardware',
       'best-7b-models-consumer-hardware',
       'fastest-local-llms-low-end-pcs',
+      'moe-vs-small-models-low-memory',
       'best-cpu-only-llm',
       'double-local-llm-speed',
       'local-llm-power-consumption',

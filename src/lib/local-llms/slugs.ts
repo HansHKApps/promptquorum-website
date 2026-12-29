@@ -15,6 +15,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-llm-security-privacy-checklist': 'local-llm-security-privacy-checklist',
   'is-lm-studio-safe': 'is-lm-studio-safe',
   'local-llm-limitations':               'local-llm-limitations',
+  'moe-vs-small-models-low-memory': 'moe-vs-small-models-low-memory',
 
   // Best Local LLM Models 2026
   'best-local-llms':                 'best-local-llms-2026',

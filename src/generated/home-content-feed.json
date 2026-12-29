@@ -7858,6 +7858,87 @@
   },
   {
     "lang": "en",
+    "title": "Big and Squeezed or Small and Sharp? Local LLMs for Small Computers (2026)",
+    "excerpt": "Pick a local LLM for 8, 16 or 24 GB: a start-pick table with real file sizes, MoE vs small-model trade-offs, offloading speeds and a source for each claim.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "de",
+    "title": "Groß und gequetscht oder klein und scharf? Lokale LLMs für kleine Rechner (2026)",
+    "excerpt": "Lokales LLM für 8, 16 oder 24 GB wählen: Tabelle mit Startempfehlungen, echten Dateigrößen, MoE-Abwägung, Offloading-Tempo und Quelle je Aussage.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/de/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "fr",
+    "title": "Grand et comprimé ou petit et affûté ? LLM locaux pour petits ordinateurs (2026)",
+    "excerpt": "Choisir un LLM local pour 8, 16 ou 24 Go : tableau de départ, tailles de fichiers réelles, MoE ou petit modèle, vitesses avec offloading, sources.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/fr/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ja",
+    "title": "大きく圧縮するか、小さく鋭くか？ 小さなPC向けローカルLLM（2026）",
+    "excerpt": "8・16・24 GBに合うローカルLLMの選び方。実ファイルサイズ付きの開始モデル表、MoEと小型モデルの比較、オフロード時の速度、各項目の出典を整理しました。",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ja/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "zh",
+    "title": "大而压缩，还是小而精悍？适合小电脑的本地大模型（2026）",
+    "excerpt": "8、16、24 GB 本地大模型选择指南：含真实文件大小的起步表、MoE 与小模型取舍、卸载后的速度，以及每条结论的来源。",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/zh/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "es",
+    "title": "¿Grande y comprimido o pequeño y afilado? LLM locales para equipos modestos (2026)",
+    "excerpt": "Elegir un LLM local para 8, 16 o 24 GB: tabla de partida con tamaños reales, MoE frente a modelos pequeños, velocidad con offloading y fuentes.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/es/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "pt",
+    "title": "Grande e espremido ou pequeno e afiado? LLMs locais para computadores modestos (2026)",
+    "excerpt": "Escolha um LLM local para 8, 16 ou 24 GB: tabela inicial com tamanhos reais, MoE versus modelo pequeno, velocidade com offloading e fonte de cada dado.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/pt/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ar",
+    "title": "كبير ومضغوط أم صغير وحاد؟ نماذج LLM محلية للحواسيب المحدودة (2026)",
+    "excerpt": "اختيار نموذج LLM محلي لذاكرة 8 أو 16 أو 24 GB: جدول اختيارات البداية بأحجام ملفات حقيقية، المقارنة بين MoE والنموذج الصغير، السرعة مع التفريغ، ومصدر لكل معلومة.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ar/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ko",
+    "title": "크게 압축할까, 작고 날카롭게 갈까? 작은 컴퓨터를 위한 로컬 LLM(2026)",
+    "excerpt": "8·16·24 GB에 맞는 로컬 LLM 고르기: 실제 파일 크기가 담긴 시작 모델 표, MoE와 소형 모델 비교, 오프로딩 속도, 항목별 출처를 정리했습니다.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ko/local-llms/moe-vs-small-models-low-memory",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "en",
     "title": "Local LLM vs Cloud API: When to Use Each (2026 Trade-offs)",
     "excerpt": "Local LLM limits vs cloud APIs: quality, speed, memory, context length, live data and setup. Trade-off table on which tasks stay local and which go cloud.",
     "publishDate": "2026-04-04",
