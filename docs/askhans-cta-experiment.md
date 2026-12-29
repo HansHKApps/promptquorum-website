@@ -31,7 +31,7 @@ Every event carries: experiment id, variant, language, device (mobile/desktop), 
 | `ask_hans_session_end` | window closed / page left after ≥1 answer: sums of conversations, questions, active seconds (for averages). | "Yes" |
 | `ask_hans_consent_choice` | the consent step was answered (`yes`/`no`). Lets the dashboard check that the consent share is equal across variants. | none |
 
-No double counting: all counters live under `askhans:exp:<id>`, separate from the existing `askhans:*` keys (`/api/ask/event` is unchanged). The one existing Umami event with a clashing name (`ask_hans_button_click` from the floating pill) is suppressed while the experiment is on, because the experiment sends the same name with more properties (including `source_page`).
+No double counting: all counters live under `askhans:exp:<id>`, separate from the existing `askhans:*` keys (`/api/ask/event` is unchanged). The one existing Umami event with a clashing name (`ask_hans_button_click` from the floating pill) is suppressed while the experiment is on, because the experiment sends the same name with more properties. Since 2026-12-29 no experiment event sends `source_page` (Umami records the URL), and `ask_hans_button_impression` sends only `variant`.
 
 Privacy: no IP, no text, no visitor or session ID anywhere (client or server). Only aggregated counters per variant, language, device type and page category; the IP is only hashed with a salt as a short-lived rate-limit key. Nothing is written to browser storage (pre-check for the privacy paragraph, 2026-11-13). Server whitelists every field. The privacy policy paragraph (9 locales) is a separate branch and must ship with this one.
 

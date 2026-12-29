@@ -22,7 +22,7 @@ function StudyHat() {
 /** Anonymous click counters: Umami event (like ask_hans_button_click) + a plain Redis total shown by `npm run academy:stats`. */
 function trackLauncherClick(): void {
   try {
-    window.umami?.track('academy_launcher_click', { source_page: window.location.pathname })
+    window.umami?.track('academy_launcher_click')
   } catch {
     /* tracking must never block opening the Academy */
   }

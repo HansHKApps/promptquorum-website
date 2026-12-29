@@ -14,7 +14,7 @@ interface AboutTrackedLinkProps {
 export function AboutTrackedLink({ href, via, className, external, children }: AboutTrackedLinkProps) {
   const track = () => {
     try {
-      window.umami?.track('about_cta_click', { via, source_page: window.location.pathname })
+      window.umami?.track('about_cta_click', { via })
     } catch {
       // analytics must never block navigation
     }

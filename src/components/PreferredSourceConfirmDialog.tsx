@@ -14,31 +14,29 @@ import { PREFERRED_SOURCE_URL, PREFERRED_SOURCE_CONFIRM_COPY, trackPrefSource, t
 export function PreferredSourceConfirmDialog({
   surface,
   lang,
-  sourcePage,
   dir,
   onClose,
 }: {
   surface: PrefSourceSurface
   lang: Language
-  sourcePage: string | null
   dir?: 'rtl'
   onClose: () => void
 }) {
   const c = PREFERRED_SOURCE_CONFIRM_COPY[lang] ?? PREFERRED_SOURCE_CONFIRM_COPY.en
 
   useEffect(() => {
-    trackPrefSource('confirm_shown', { surface, lang, source_page: sourcePage })
+    trackPrefSource('confirm_shown', { surface, lang })
     // Fire once, when the dialog mounts — not on every re-render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const cancel = (via: 'cancel_button' | 'backdrop') => {
-    trackPrefSource('cancelled', { surface, lang, source_page: sourcePage, via })
+    trackPrefSource('cancelled', { surface, lang, via })
     onClose()
   }
 
   const confirm = () => {
-    trackPrefSource('confirmed', { surface, lang, source_page: sourcePage })
+    trackPrefSource('confirmed', { surface, lang })
     window.open(PREFERRED_SOURCE_URL, 'GoogleFavorites', 'width=600,height=700,resizable=yes,scrollbars=yes')
     onClose()
   }

@@ -4,10 +4,9 @@ import { useState } from 'react'
 
 interface CopyButtonProps {
   text: string
-  sourcePage?: string
 }
 
-export function CopyButton({ text, sourcePage }: CopyButtonProps) {
+export function CopyButton({ text }: CopyButtonProps) {
   const [copied, setCopied] = useState(false)
 
   const handleCopy = async () => {
@@ -17,9 +16,7 @@ export function CopyButton({ text, sourcePage }: CopyButtonProps) {
 
       // Fire Umami event
       if (typeof window !== 'undefined' && (window as any).umami) {
-        (window as any).umami.track('code_copy', {
-          source_page: sourcePage || window.location.pathname,
-        })
+        (window as any).umami.track('code_copy')
       }
 
       // Reset after 2 seconds
@@ -31,9 +28,7 @@ export function CopyButton({ text, sourcePage }: CopyButtonProps) {
 
       // Fire Umami event for attempted copy
       if (typeof window !== 'undefined' && (window as any).umami) {
-        (window as any).umami.track('code_copy_attempt', {
-          source_page: sourcePage || window.location.pathname,
-        })
+        (window as any).umami.track('code_copy_attempt')
       }
 
       // Reset after 2 seconds

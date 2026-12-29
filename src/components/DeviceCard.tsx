@@ -25,7 +25,7 @@ function trackDeviceClick(d: Device, lang: string, placement: string, c: Click) 
   try {
     const path = typeof window !== 'undefined' ? window.location.pathname : ''
     ;(window as unknown as { umami?: { track: (n: string, p: Record<string, unknown>) => void } }).umami?.track('affiliate_click', {
-      destination_domain: `go/${d.key}`, product_category: d.offer, product_name: d.name, price_range: 'n/a', source_page: path, language: lang,
+      destination_domain: `go/${d.key}`, product_category: d.offer, product_name: d.name, price_range: 'n/a', language: lang,
       partner: `go/${d.key}`, product: d.name.slice(0, 80), placement, page: path, has_tag: false, route_step: 'device', program: 'none',
       button_format: c.format, page_format: `${path}|${c.format}`, page_tag: `${path}|notag`,
       ...localeAndCluster(path || '/'),

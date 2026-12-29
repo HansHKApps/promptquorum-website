@@ -23,7 +23,7 @@ export type GrowthKind = 'share_card' | 'challenge_shared' | 'challenge_landed' 
 export function trackGrowth(kind: GrowthKind): void {
   void fetch('/api/academy/event', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ type: 'growth', kind }) }).catch(() => {})
   try {
-    window.umami?.track(`academy_${kind}`, { source_page: window.location.pathname })
+    window.umami?.track(`academy_${kind}`)
   } catch {
     /* tracking never blocks sharing */
   }

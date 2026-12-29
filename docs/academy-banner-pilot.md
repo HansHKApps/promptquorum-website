@@ -23,7 +23,7 @@ Our own advertising for PromptQuorum Academy on 50 article page groups (English 
 ## Events (Umami, cookieless, no free text; sent through `sendWhenUmamiReady`)
 | Event | When | Props |
 |---|---|---|
-| `academy_banner_view` | once per page view at >= 50% visible for >= 1 s | `placement` (top/mid40/mid70/left/right), `variant`, `shape` (728/468/320/160x600), `cluster`, `locale`, `page`, `device` (+ `is_test` for the owner's own clicks) |
+| `academy_banner_view` | once per page view at >= 50% visible for >= 1 s | `variant` only since 2026-12-29 (placement, shape, cluster, locale, page, device and `is_test` are no longer sent on views; use Umami's URL / device filters). Per-placement view counts are therefore no longer available; click rows keep the full set |
 | `academy_banner_click` | click on the banner | same |
 | `academy_banner_open` | the Academy window was closed and a banner opened it (`AcademyRoot`) | `placement`, `variant`, `cluster`, `locale`, `page`, `device` (no shape) |
 

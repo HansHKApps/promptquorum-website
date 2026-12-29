@@ -71,6 +71,10 @@ export function affBannerProps(ctx: AffBannerContext): Record<string, string | n
 export function trackAffBanner(event: AffBannerEvent, ctx: AffBannerContext, click?: AffBannerClick): void {
   try {
     const props = affBannerProps(ctx)
+    if (event === 'aff_banner_view') {
+      window.umami?.track(event, { cell: ctx.cell }) // views carry one property only; the URL is recorded by Umami
+      return
+    }
     Object.assign(props, testClickProps()) // is_test only for Hans's own browser (?pqtest=1); absent for everyone else
     if (click) {
       Object.assign(props, {

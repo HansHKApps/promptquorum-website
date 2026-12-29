@@ -36,8 +36,8 @@ await page.evaluate(() => document.querySelector('[data-aff-banner]').scrollInto
 await page.waitForTimeout(2200)
 const views = (await events()).filter(([n]) => n === 'aff_banner_view')
 ok(views.length === 1, `exactly one aff_banner_view after 1 s in view (got ${views.length})`)
+ok(views[0] && JSON.stringify(Object.keys(views[0][1])) === '["cell"]', 'view event carries only the cell property (the URL is recorded by Umami)')
 const SPEC = ['banner_id', 'cell', 'format', 'merchant_count', 'placement', 'phase', 'category', 'locale', 'cluster', 'page', 'device']
-ok(views[0] && SPEC.every((k) => k in views[0][1]), 'view event carries all spec props')
 const link = banner.locator('a').first()
 const [popup] = await Promise.all([ctx.waitForEvent('page', { timeout: 15000 }).catch(() => null), link.click()])
 const clicks = (await events()).filter(([n]) => n === 'aff_banner_click')

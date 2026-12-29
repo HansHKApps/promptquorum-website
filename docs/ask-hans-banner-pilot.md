@@ -18,7 +18,7 @@ Our own advertising for Ask Hans on 50 article page groups (English path + 8 loc
 - Variants A-D, 13/13/12/12. A = the published Ask Hans promo wording; B-D are new placeholder wording until the owner confirms. No "free", no superlatives, no accuracy claims (same rules as the promo copy).
 
 ## Events (Umami, cookieless, no free text)
-`ask_hans_banner_view` (>= 50% visible for >= 1 s), `ask_hans_banner_click`, `ask_hans_banner_open` (window was closed and a banner opened it; counted in `AskHansRoot`, no shape). Props as the Academy events (`placement`, `variant`, `shape`, `cluster`, `locale`, `page`, `device`). Distinct from `ask_hans_promo_*`.
+`ask_hans_banner_view` (>= 50% visible for >= 1 s), `ask_hans_banner_click`, `ask_hans_banner_open` (window was closed and a banner opened it; counted in `AskHansRoot`, no shape). Props as the Academy events; since 2026-12-29 the view event sends only `variant` (click and open keep `placement`, `variant`, `shape`, `cluster`, `locale`, `page`, `device`). Distinct from `ask_hans_promo_*`.
 
 ## Reading the results
 `node scripts/ask-hans-banner-report.mjs --input counts.json [--end YYYY-MM-DD] [--out report.md]` (same format and winner rule as the Academy report; only `--input` is wired). Cells under 1,000 views and 20 clicks are "not enough data" and never ranked. Run length: 4 weeks from the deploy date.

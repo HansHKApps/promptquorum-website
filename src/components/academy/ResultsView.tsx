@@ -167,7 +167,7 @@ export function ResultsView({ tx, lang, programme, update }: { tx: AcademyCopy; 
   const sharedFile = (kind: 'certificate' | 'documentation' | 'image') => {
     postEvent({ type: 'share_file', kind })
     try {
-      window.umami?.track('academy_share_file', { kind, source_page: window.location.pathname })
+      window.umami?.track('academy_share_file', { kind })
     } catch {
       /* tracking never blocks sharing */
     }

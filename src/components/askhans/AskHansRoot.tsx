@@ -271,7 +271,7 @@ export function AskHansRoot() {
 
   const send = useCallback(
     async (text: string, consentValue: ConsentRecord | null) => {
-      window.umami?.track('ask_hans_question', { source_page: window.location.pathname })
+      window.umami?.track('ask_hans_question')
       sessionQuestions.current += 1
       const conv = active ?? newConversation()
       const history = toApiMessages(conv.messages)
@@ -607,7 +607,7 @@ export function AskHansRoot() {
           ref={logoRef}
           onOpen={() => {
             // With the button experiment on, the same event name is sent (with variant props) by useCta: not twice.
-            if (!CTA_EXPERIMENT_ENABLED) window.umami?.track('ask_hans_button_click', { source_page: window.location.pathname })
+            if (!CTA_EXPERIMENT_ENABLED) window.umami?.track('ask_hans_button_click')
             ctaVia.current = 'floating'
             openWindow()
           }}

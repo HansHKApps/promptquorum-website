@@ -265,7 +265,6 @@ function PushPromptBannerInner() {
     try {
       window.umami?.track('push_prompt_allow', {
         visitor_type: visitorTypeRef.current,
-        source_page: pathname,
         lang,
       })
     } catch {
@@ -288,7 +287,6 @@ function PushPromptBannerInner() {
           result: optedIn ? 'granted' : 'not_granted',
           browser_permission:
             typeof Notification !== 'undefined' ? Notification.permission : 'unavailable',
-          source_page: pathname,
           lang,
         })
       } catch {

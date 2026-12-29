@@ -17,16 +17,16 @@ Both env vars are build-time (`NEXT_PUBLIC_*`): changing them needs a deploy. Ru
 
 | Event | When | Props |
 |---|---|---|
-| `<target>_promo_view` | once per page view when >= 50% of the slot is visible for >= 1 s. `<target>` = `ask_hans`, `power_mode`, `directory`, `mcp` (e.g. `ask_hans_promo_view`) | `target`, `placement`, `variant`, `cluster`, `locale`, `page`, `device` |
+| `<target>_promo_view` | once per page view when >= 50% of the slot is visible for >= 1 s. `<target>` = `ask_hans`, `power_mode`, `directory`, `mcp` (e.g. `ask_hans_promo_view`) | `placement` only (since 2026-12-29) |
 | `<target>_promo_click` | CTA click, all four targets (e.g. `mcp_promo_click`) | same |
 | `ask_hans_promo_open`, `power_mode_promo_open` | Ask Hans / Power Mode window actually opened by a slot (not when already open); counted for every visitor, whatever their Ask Hans consent choice | `target`, `placement`, `source`, `cluster`, `locale`, `page`, `device` |
 | `directory_promo_landing`, `mcp_promo_landing` | arrival on `/directory` or `/mcp-stats` (all locales) with `via=promo_<target>_<placement>` in the URL, once per page view. Needed because Umami's path metric drops the query string. Fixed 2026-11-19 — see "Landing-event fix" below | `target`, `placement`, `locale`, `page` (the landing page, not the page that held the slot) |
-| `ask_hans_question` (existing) | a question was submitted in Ask Hans | `source_page` |
-| `power_report_started` | a Power Mode report was started | `process` (fixed id), `source_page`, `locale` |
+| `ask_hans_question` (existing) | a question was submitted in Ask Hans | none (page = Umami URL) |
+| `power_report_started` | a Power Mode report was started | `process` (fixed id), `locale` |
 | `power_report_completed` | a report finished and was shown | same |
-| `directory_app_view` | an app drawer was opened in the Directory | `app` (public tool slug), `via` (only if the URL has `?via=promo_<target>_<placement>`), `referrer_path` (same-site path only, no query), `source_page`, `locale` |
+| `directory_app_view` | an app drawer was opened in the Directory | `app` (public tool slug) only (since 2026-12-29; `via`, `referrer_path`, `locale` are no longer sent) |
 
-`source_page` is the full path including the locale prefix (`/de/local-llms/...`). Retention and first-touch tracking are NOT enabled (owner decision).
+The page of an event is Umami's own URL dimension (full path including the locale prefix, `/de/local-llms/...`); no `source_page` property is sent. Retention and first-touch tracking are NOT enabled (owner decision).
 
 **Downstream**
 | Target | Where to read it |
@@ -67,7 +67,7 @@ Report by locale only where a cell has >= 100 slot views; the rest is pooled and
 Fifth target next to Directory, Ask Hans, Power Mode and MCP. The slot opens the Academy window in place (like Ask Hans), it does not navigate and it starts nothing: no program, no generation call.
 - **Copy:** `PROMO_COPY[lang].academy`, 9 locales; headline "Learn local AI with a program built for you.", CTA "Open Academy". No "free", no forbidden Academy words (diploma, certified, accredited, official, graduate, qualification; spec section 18).
 - **Events:** `academy_promo_view`, `academy_promo_click` (same props as the other targets), `academy_promo_open` (the window was closed and the slot opened it; props `target`, `placement`, `source`, `cluster`, `locale`, `page`, `device`). Source string `promo_academy_<placement>`.
-- **Usage (adoption) event:** `academy_programme_started` (props: `source_page`), sent when a program was generated in the Academy window, from any page. No subject or text. Per page group it gives usage per 1,000 page views, treated vs control, like `ask_hans_question`.
+- **Usage (adoption) event:** `academy_programme_started` (no props; page = Umami URL), sent when a program was generated in the Academy window, from any page. No subject or text. Per page group it gives usage per 1,000 page views, treated vs control, like `ask_hans_question`.
 - **Groups:** 8 prompt-engineering pages (2 per placement P1-P4), none used by Ask Hans or as a control: ai-code-review, the-single-step-prompt-method (P1), chain-of-thought-prompting, specs-framework (P2), prompt-chaining, geopolitics-and-ai (P3), self-consistency-prompting, how-to-test-prompts-across-models (P4). Each has its own control (see `PILOT_CONTROLS`), paired by rank on EN impressions (28 days to 2026-11-22). The top pairs match well (1,479 vs 1,163; 1,014 vs 820; 902 vs 736), the lower pairs are loose (400 vs 206 at the bottom). Judged pooled over placements; plan: 8 weeks from the deploy date, like Ask Hans. With only 8 groups the verdict is a screen, not proof.
 - **Not in the Academy target:** hubs (P5 stays as is), local-llms and power-local-llm pages (topic fit is weaker).
 - **Report:** `npm run promo:report` reads the Academy events like the others (cell `academy`, open rate, no landing metric).
