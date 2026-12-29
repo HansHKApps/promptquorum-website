@@ -592,6 +592,7 @@ https://www.promptquorum.com/power-local-llm/cowork-os-review
 https://www.promptquorum.com/power-local-llm/cozyclay-review
 https://www.promptquorum.com/power-local-llm/crawl4ai-review
 https://www.promptquorum.com/power-local-llm/crewai-review
+https://www.promptquorum.com/power-local-llm/crisp-video-review
 https://www.promptquorum.com/power-local-llm/crush-review
 https://www.promptquorum.com/power-local-llm/ctranslate2-review
 https://www.promptquorum.com/power-local-llm/cua-review
@@ -736,6 +737,7 @@ https://www.promptquorum.com/power-local-llm/geniex-review
 https://www.promptquorum.com/power-local-llm/genkit-review
 https://www.promptquorum.com/power-local-llm/genoffice-review
 https://www.promptquorum.com/power-local-llm/genva-review
+https://www.promptquorum.com/power-local-llm/ghosty-notes-review
 https://www.promptquorum.com/power-local-llm/github-copilot-cli-review
 https://www.promptquorum.com/power-local-llm/gno-review
 https://www.promptquorum.com/power-local-llm/gomodel-review
