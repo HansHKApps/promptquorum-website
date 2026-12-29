@@ -188,6 +188,7 @@ https://www.promptquorum.com/local-llms/mcp-vs-api-explained
 https://www.promptquorum.com/local-llms/minisforum-ms-s1-max-local-ai-workstation
 https://www.promptquorum.com/local-llms/mlx-vs-ollama-vs-llama-cpp-mac
 https://www.promptquorum.com/local-llms/mobile-local-llms
+https://www.promptquorum.com/local-llms/moe-vs-small-models-low-memory
 https://www.promptquorum.com/local-llms/mram-in-memory-computing-local-ai
 https://www.promptquorum.com/local-llms/multi-gpu-local-llms
 https://www.promptquorum.com/local-llms/multilingual-local-llms
@@ -1562,6 +1563,7 @@ https://www.promptquorum.com/power-local-llm/thunai-edge-review
 https://www.promptquorum.com/power-local-llm/thunderai-review
 https://www.promptquorum.com/power-local-llm/tierlm-review
 https://www.promptquorum.com/power-local-llm/tiledesk-review
+https://www.promptquorum.com/power-local-llm/timesheetme-review
 https://www.promptquorum.com/power-local-llm/tina-review
 https://www.promptquorum.com/power-local-llm/tokforge-review
 https://www.promptquorum.com/power-local-llm/tolaria-review
@@ -1691,6 +1693,7 @@ https://www.promptquorum.com/power-local-llm/whispering-review
 https://www.promptquorum.com/power-local-llm/whisperstream-review
 https://www.promptquorum.com/power-local-llm/whisperx-review
 https://www.promptquorum.com/power-local-llm/whispy-review
+https://www.promptquorum.com/power-local-llm/why-local-llm-refuses-harmless-requests
 https://www.promptquorum.com/power-local-llm/willow-inference-server-review
 https://www.promptquorum.com/power-local-llm/windmill-review
 https://www.promptquorum.com/power-local-llm/windsurf-review
@@ -1721,6 +1724,7 @@ https://www.promptquorum.com/pq-apps
 https://www.promptquorum.com/privacy
 https://www.promptquorum.com/prompt-bites
 https://www.promptquorum.com/prompt-bites/ai-model-knowledge-cutoff-dates
+https://www.promptquorum.com/prompt-bites/are-uncensored-models-safe-to-download
 https://www.promptquorum.com/prompt-bites/best-14b-models-coding
 https://www.promptquorum.com/prompt-bites/best-ai-text-to-speech-for-content-creators
 https://www.promptquorum.com/prompt-bites/best-budget-ai-laptop-under-1000
