@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 915,
+    "totalCount": 916,
     "capped": true
   },
   "llama.cpp": {
@@ -11593,6 +11593,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "moe-vs-small-models-low-memory",
+        "title": "Big and Squeezed or Small and Sharp? Local LLMs for Small Computers (2026)",
+        "url": "/local-llms/moe-vs-small-models-low-memory",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
@@ -11654,17 +11662,9 @@
         "url": "/local-llms/fine-tuning-local-llms-lora",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "future-of-local-llms",
-        "title": "Local LLM Trends 2026–2027: 5 Key Predictions for Enterprise Adoption and On-Device AI",
-        "url": "/local-llms/future-of-local-llms",
-        "dateModified": "2026-11-28",
-        "tier": "about"
       }
     ],
-    "totalCount": 25,
+    "totalCount": 26,
     "capped": true
   },
   "LLaMA-Factory": {
@@ -15746,7 +15746,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 182,
+    "totalCount": 183,
     "capped": true
   },
   "DoodleNote": {
@@ -52508,6 +52508,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "moe-vs-small-models-low-memory",
+        "title": "Big and Squeezed or Small and Sharp? Local LLMs for Small Computers (2026)",
+        "url": "/local-llms/moe-vs-small-models-low-memory",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "keysay-review",
         "title": "KeySay Review: Full Access and Daily Free Minutes",
@@ -52554,17 +52562,9 @@
         "url": "/local-llms/local-ai-engines-compared",
         "dateModified": "2026-12-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swiftlm-review",
-        "title": "SwiftLM Review: Native Swift MLX Inference Server for Apple Silicon",
-        "url": "/power-local-llm/swiftlm-review",
-        "dateModified": "2026-12-19",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "ScreenMind": {
@@ -54502,6 +54502,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "moe-vs-small-models-low-memory",
+        "title": "Big and Squeezed or Small and Sharp? Local LLMs for Small Computers (2026)",
+        "url": "/local-llms/moe-vs-small-models-low-memory",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
@@ -54566,7 +54574,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "ScribeKit": {
