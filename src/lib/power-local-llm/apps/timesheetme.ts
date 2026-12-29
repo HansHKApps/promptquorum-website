@@ -1,5 +1,5 @@
 // Local AI App Directory — TimesheetMe: automatic timesheet app for Mac and Windows with a built-in fine-tuned 1.2B model that runs on the user's own computer (layer: desktop, personal assistants)
-// Added 2026-12-29 after an email from the maker to hello@promptquorum.com (sent from the product address). No founder badge (no maker approval of the text). Fact file: docs/name-search-facts/timesheetme.md. No hands-on test.
+// Added 2026-12-29 after an email from the maker to hello@promptquorum.com (sent from the product address). Founder badge + maker note added 2026-12-29 (maker approved the review by email). Fact file: docs/name-search-facts/timesheetme.md. No hands-on test.
 // Facts read 2026-12-29 from timesheetme.com (home, /download, /pricing, /local-ai-timesheet, /security, /about, /privacy-policy updated 2026-12-17, /terms updated 2026-11-11,
 // /timesheetme-works-seamlessly-on-pc-mac, /timesheet-app-mac, /dayflow-alternative) and the Hugging Face model repo TimesheetMe/timesheetme-lfm2.5-1.2b-release (README, LICENSE, file tree; repo last modified 2026-12-08).
 // Locality: site, security page, privacy policy and terms all say screenshots, activity data and timesheets are processed and stored on the user's computer by a model that runs there, with nothing sent to a cloud AI provider;
@@ -53,6 +53,54 @@ export const app: ToolRecord = {
   compare: { localLlm: true },
   reviewSlug: 'timesheetme-review',
   verdict: 'Best for Mac or Windows users who bill by the hour and want timesheet entries drafted by a model built into the app, with one customer free; limited by closed source, a model licensed only for use inside the app, a paid Pro plan for more customers, and accuracy figures the maker measured itself on synthetic data that PromptQuorum did not test.',
+  founderReviewedDate: '2026-12-29', // maker wrote back the same day that the review is fair and clear and asked for the badge (first round, explicit approval)
+  founder: {
+    who: {
+      en: "Chris Ellwood, maker of TimesheetMe",
+      de: "Chris Ellwood, Entwickler von TimesheetMe",
+      fr: "Chris Ellwood, développeur de TimesheetMe",
+      es: "Chris Ellwood, desarrollador de TimesheetMe",
+      pt: "Chris Ellwood, desenvolvedor do TimesheetMe",
+      ja: "Chris Ellwood氏、TimesheetMe開発者",
+      zh: "Chris Ellwood，TimesheetMe 开发者",
+      ar: "Chris Ellwood، مطوّر TimesheetMe",
+      ko: "Chris Ellwood, TimesheetMe 개발자",
+    },
+    providedDate: '2026-12-29',
+    why: {
+      en: "I bill by the hour and I always forget to start timers. So I made an app with no timer. It looks at my screen and writes the timesheet, and nothing goes to a cloud.",
+      de: "Ich rechne nach Stunden ab und vergesse immer, den Timer zu starten. Also habe ich eine App ohne Timer gebaut. Sie sieht auf meinen Bildschirm und schreibt den Stundenzettel, und nichts geht in eine Cloud.",
+      fr: "Je facture à l’heure et j’oublie toujours de lancer un chronomètre. J’ai donc créé une application sans chronomètre. Elle regarde mon écran et rédige la feuille de temps, et rien ne part dans un cloud.",
+      es: "Facturo por horas y siempre me olvido de poner en marcha el temporizador. Así que hice una app sin temporizador. Mira mi pantalla y redacta la hoja de horas, y nada va a ninguna nube.",
+      pt: "Eu cobro por hora e sempre esqueço de iniciar o cronômetro. Então criei um app sem cronômetro. Ele olha para a minha tela e redige a planilha de horas, e nada vai para a nuvem.",
+      ja: "私は時間単位で請求していますが、タイマーを 開始するのをいつも忘れてしまいます。そこでタイマーのないアプリを作りました。画面を見てタイムシートを書いてくれて、クラウドには何も送られません。",
+      zh: "我按小时计费，却总是忘记启动计时器。所以我做了一款没有计时器的应用。它会查看我的屏幕并写出工时表，没有任何内容会上传到云端。",
+      ar: "أحاسب عملائي بالساعة وأنسى دائمًا تشغيل المؤقّت. لذلك صنعتُ تطبيقًا بلا مؤقّت. يراقب شاشتي ويكتب سجل الساعات، ولا يذهب شيء إلى أي سحابة.",
+      ko: "저는 시간 단위로 청구하는데 타이머 켜는 것을 늘 잊어버립니다. 그래서 타이머 없는 앱을 만들었습니다. 화면을 보고 근무 시간 기록을 작성해 주며, 클라우드로 나가는 것은 아무것도 없습니다.",
+    },
+    pullQuote: {
+      en: "I bill by the hour and I always forget to start timers. So I made an app with no timer. It looks at my screen and writes the timesheet, and nothing goes to a cloud.",
+      de: "Ich rechne nach Stunden ab und vergesse immer, den Timer zu starten. Also habe ich eine App ohne Timer gebaut. Sie sieht auf meinen Bildschirm und schreibt den Stundenzettel, und nichts geht in eine Cloud.",
+      fr: "Je facture à l’heure et j’oublie toujours de lancer un chronomètre. J’ai donc créé une application sans chronomètre. Elle regarde mon écran et rédige la feuille de temps, et rien ne part dans un cloud.",
+      es: "Facturo por horas y siempre me olvido de poner en marcha el temporizador. Así que hice una app sin temporizador. Mira mi pantalla y redacta la hoja de horas, y nada va a ninguna nube.",
+      pt: "Eu cobro por hora e sempre esqueço de iniciar o cronômetro. Então criei um app sem cronômetro. Ele olha para a minha tela e redige a planilha de horas, e nada vai para a nuvem.",
+      ja: "私は時間単位で請求していますが、タイマーを 開始するのをいつも忘れてしまいます。そこでタイマーのないアプリを作りました。画面を見てタイムシートを書いてくれて、クラウドには何も送られません。",
+      zh: "我按小时计费，却总是忘记启动计时器。所以我做了一款没有计时器的应用。它会查看我的屏幕并写出工时表，没有任何内容会上传到云端。",
+      ar: "أحاسب عملائي بالساعة وأنسى دائمًا تشغيل المؤقّت. لذلك صنعتُ تطبيقًا بلا مؤقّت. يراقب شاشتي ويكتب سجل الساعات، ولا يذهب شيء إلى أي سحابة.",
+      ko: "저는 시간 단위로 청구하는데 타이머 켜는 것을 늘 잊어버립니다. 그래서 타이머 없는 앱을 만들었습니다. 화면을 보고 근무 시간 기록을 작성해 주며, 클라우드로 나가는 것은 아무것도 없습니다.",
+    },
+    fullQuote: {
+      en: ["I bill by the hour and I always forget to start timers. So I made an app with no timer. It looks at my screen and writes the timesheet, and nothing goes to a cloud."],
+      de: ["Ich rechne nach Stunden ab und vergesse immer, den Timer zu starten. Also habe ich eine App ohne Timer gebaut. Sie sieht auf meinen Bildschirm und schreibt den Stundenzettel, und nichts geht in eine Cloud."],
+      fr: ["Je facture à l’heure et j’oublie toujours de lancer un chronomètre. J’ai donc créé une application sans chronomètre. Elle regarde mon écran et rédige la feuille de temps, et rien ne part dans un cloud."],
+      es: ["Facturo por horas y siempre me olvido de poner en marcha el temporizador. Así que hice una app sin temporizador. Mira mi pantalla y redacta la hoja de horas, y nada va a ninguna nube."],
+      pt: ["Eu cobro por hora e sempre esqueço de iniciar o cronômetro. Então criei um app sem cronômetro. Ele olha para a minha tela e redige a planilha de horas, e nada vai para a nuvem."],
+      ja: ["私は時間単位で請求していますが、タイマーを 開始するのをいつも忘れてしまいます。そこでタイマーのないアプリを作りました。画面を見てタイムシートを書いてくれて、クラウドには何も送られません。"],
+      zh: ["我按小时计费，却总是忘记启动计时器。所以我做了一款没有计时器的应用。它会查看我的屏幕并写出工时表，没有任何内容会上传到云端。"],
+      ar: ["أحاسب عملائي بالساعة وأنسى دائمًا تشغيل المؤقّت. لذلك صنعتُ تطبيقًا بلا مؤقّت. يراقب شاشتي ويكتب سجل الساعات، ولا يذهب شيء إلى أي سحابة."],
+      ko: ["저는 시간 단위로 청구하는데 타이머 켜는 것을 늘 잊어버립니다. 그래서 타이머 없는 앱을 만들었습니다. 화면을 보고 근무 시간 기록을 작성해 주며, 클라우드로 나가는 것은 아무것도 없습니다."],
+    },
+  },
   lastVerifiedDate: '2026-12-29',
   lastUpstreamUpdate: '2026-12-23', // Last-Modified of TimesheetMe.msix and TimesheetMe.zip (HTTP HEAD 2026-12-29); no version number published
   lastUpstreamUpdateSource: 'https://timesheetme.com/download/ (TimesheetMe.msix and TimesheetMe.zip, Last-Modified 2026-12-23)',
