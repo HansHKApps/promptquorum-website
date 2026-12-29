@@ -1,27 +1,34 @@
 // VoxtMini Review: free Mac voice input with local-first MLX models, Apache-2.0 source, optional remote services
 // Slug: voxtmini-review
-// Facts read 2026-12-22 from the GitHub repository (README, docs/how-it-works.md, CHANGELOG.md, LICENSE, releases, API), actnow.dev (VoxtMini page, download page, privacy policy, terms). Not hands-on tested, no network capture. Re-read 2026-12-28 after the maker's correction (releases and CHANGELOG.md): release 0.1.2 of 2026-12-25 (prompts shown read-only and editable by layer; clock-time fix for Chinese), 0.1.1 of 2026-12-24 (Rapid-MLX preset).
-// Stale-project warning is OFF (release 0.1.2 on 2026-12-25, last commit 2026-12-28). HQ flag unset: the terms name ActionNow, LLC but no country.
+// Facts read 2026-12-22 from the GitHub repository (README, docs/how-it-works.md, CHANGELOG.md, LICENSE, releases, API), actnow.dev (VoxtMini page, download page, privacy policy, terms). Not hands-on tested, no network capture. Re-read 2026-12-28 and 2026-12-29 (full claim re-check, claim-check file docs/seo-tracking/claim-checks/power-local-llm--voxtmini-review.md) after the maker's correction (releases and CHANGELOG.md): release 0.1.2 of 2026-12-25 (prompts shown read-only and editable by layer; clock-time fix for Chinese), 0.1.1 of 2026-12-24 (Rapid-MLX preset).
+// Stale-project warning is OFF (release 0.1.2 on 2026-12-25, last commit 2026-12-29: main carries a source commit titled 0.1.3 that has no GitHub release yet and is not on the maker's page, so the review still names release 0.1.2). HQ flag unset: the terms name ActionNow, LLC but no country.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    "originalSource": "https://actnow.dev/voxtmini",
+    "nugget": {
+      "angle": "voice input in any Mac app",
+      "fact": "Press a shortcut in any app, speak, and the text appears where your cursor is; Transcribe, Translate and Rewrite run on local models by default and the code is free under Apache-2.0.",
+      "sourceUrl": "https://actnow.dev/voxtmini",
+      "readDate": "2026-12-29"
+    },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-en.webp",
     "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
-    "seoTitle": "VoxtMini Review: Free Local Voice Input for Mac",
+    "seoTitle": "VoxtMini Review: Free Local Voice Input for Your Mac",
     "intro": "VoxtMini is a free voice input app for Macs with Apple silicon. You press a shortcut, speak, and the text appears at the cursor; it can also translate and rewrite. According to the project, local models are the default and remote services are optional. This review covers licence, privacy limits and alternatives.",
     "metaDescription": "VoxtMini is a free Mac voice input app with local-first MLX models, Apache-2.0 source and optional remote services. Sources checked, not hands-on tested.",
     "twitterDescription": "VoxtMini review: free Mac voice input with local-first models, translate and rewrite, optional remote services. Sources checked, not hands-on tested.",
     "audience": "Mac users with Apple silicon who want free voice input that also translates and rewrites, with local models as the default according to the project, and who want to know which settings send data to a remote service.",
-    "readTime": "5 min read",
+    "readTime": "6 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -43,9 +50,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache-2.0 source and free to use; Apple silicon and macOS 15 or later.",
           "Local models by default (Qwen3-ASR, Whisper, Qwen3.5 on MLX); remote services and Ollama or LM Studio are optional.",
           "The project says it has no account, no analytics and no VoxtMini server; downloading from actnow.dev needs a free ActNow account.",
-          "Latest release read: 0.1.2, 25 December 2026; last commit 28 December 2026."
+          "Latest release read: 0.1.2, 25 December 2026; last commit 29 December 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -114,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Optional remote services per feature: OpenAI, Anthropic, Gemini, DeepSeek and others, or Ollama and LM Studio on your Mac.",
           "Free and open source; needs a Mac with Apple silicon and macOS 15 or later.",
           "Dictation in English, Chinese and Japanese according to the documentation; translation into English, Chinese or Japanese.",
-          "Latest release read: 0.1.2, published on 25 December 2026; last commit 28 December 2026."
+          "Latest release read: 0.1.2, published on 25 December 2026; last commit 29 December 2026."
         ]
       },
       "getIt": {
@@ -173,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last commit",
-            "VoxtMini": "28 December 2026"
+            "VoxtMini": "29 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -352,17 +359,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-de.webp",
     "title": "VoxtMini Test: Kostenlose Spracheingabe für den Mac mit lokalen Modellen",
-    "seoTitle": "VoxtMini Test: Lokale Spracheingabe für den Mac",
+    "seoTitle": "VoxtMini Test: Kostenlose lokale Spracheingabe für den Mac",
     "intro": "VoxtMini ist eine kostenlose Spracheingabe-App für Macs mit Apple Silicon. Sie drücken ein Tastenkürzel, sprechen, und der Text erscheint am Cursor; die App kann auch übersetzen und umschreiben. Laut Projekt sind lokale Modelle der Standard und Remote-Dienste optional. Der Test behandelt Lizenz, Datenschutzgrenzen und Alternativen.",
     "metaDescription": "VoxtMini ist eine kostenlose Spracheingabe-App für den Mac mit lokalen MLX-Modellen, Apache-2.0-Quellcode und optionalen Remote-Diensten. Quellen geprüft.",
     "twitterDescription": "VoxtMini im Test: kostenlose Spracheingabe für den Mac mit lokalen Modellen, Übersetzen und Umschreiben, optionale Remote-Dienste. Nicht praktisch getestet.",
     "audience": "Mac-Nutzer mit Apple Silicon, die eine kostenlose Spracheingabe mit Übersetzen und Umschreiben suchen, laut Projekt mit lokalen Modellen als Standard, und die wissen wollen, welche Einstellungen Daten an einen Remote-Dienst senden.",
-    "readTime": "5 Min. Lesezeit",
+    "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -384,9 +391,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache-2.0-Quellcode und kostenlos nutzbar; Apple Silicon und macOS 15 oder neuer.",
           "Standardmäßig lokale Modelle (Qwen3-ASR, Whisper, Qwen3.5 auf MLX); Remote-Dienste sowie Ollama oder LM Studio sind optional.",
           "Laut Projekt gibt es kein Konto, keine Analyse und keinen VoxtMini-Server; der Download von actnow.dev erfordert ein kostenloses ActNow-Konto.",
-          "Zuletzt gelesene Version: 0.1.2, 25. Dezember 2026; letzter Commit 28. Dezember 2026."
+          "Zuletzt gelesene Version: 0.1.2, 25. Dezember 2026; letzter Commit 29. Dezember 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -455,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Optionale Remote-Dienste pro Funktion: OpenAI, Anthropic, Gemini, DeepSeek und andere, oder Ollama und LM Studio auf Ihrem Mac.",
           "Kostenlos und Open Source; erfordert einen Mac mit Apple Silicon und macOS 15 oder neuer.",
           "Diktat auf Englisch, Chinesisch und Japanisch laut Dokumentation; Übersetzung ins Englische, Chinesische oder Japanische.",
-          "Zuletzt gelesene Version: 0.1.2, veröffentlicht am 25. Dezember 2026; letzter Commit 28. Dezember 2026."
+          "Zuletzt gelesene Version: 0.1.2, veröffentlicht am 25. Dezember 2026; letzter Commit 29. Dezember 2026."
         ]
       },
       "getIt": {
@@ -514,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letzter Commit",
-            "VoxtMini": "28. Dezember 2026"
+            "VoxtMini": "29. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -693,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-es.webp",
@@ -703,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "VoxtMini es una app gratuita de entrada de voz para Mac con modelos MLX locales, código Apache-2.0 y servicios remotos opcionales. Fuentes revisadas.",
     "twitterDescription": "Reseña de VoxtMini: entrada de voz gratuita para Mac con modelos locales, traducir y reescribir, servicios remotos opcionales. Sin pruebas prácticas.",
     "audience": "Usuarios de Mac con Apple silicon que quieren entrada de voz gratuita que también traduzca y reescriba, con modelos locales por defecto según el proyecto, y que quieren saber qué ajustes envían datos a un servicio remoto.",
-    "readTime": "5 min de lectura",
+    "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -725,9 +732,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Código Apache-2.0 y uso gratuito; Apple silicon y macOS 15 o posterior.",
           "Modelos locales por defecto (Qwen3-ASR, Whisper, Qwen3.5 en MLX); los servicios remotos y Ollama o LM Studio son opcionales.",
           "Según el proyecto, no hay cuenta, ni analítica, ni servidor de VoxtMini; descargar desde actnow.dev requiere una cuenta ActNow gratuita.",
-          "Última versión leída: 0.1.2, 25 de diciembre de 2026; último commit 28 de diciembre de 2026."
+          "Última versión leída: 0.1.2, 25 de diciembre de 2026; último commit 29 de diciembre de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -796,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Servicios remotos opcionales por función: OpenAI, Anthropic, Gemini, DeepSeek y otros, u Ollama y LM Studio en tu Mac.",
           "Gratuita y de código abierto; requiere un Mac con Apple silicon y macOS 15 o posterior.",
           "Dictado en inglés, chino y japonés según la documentación; traducción al inglés, chino o japonés.",
-          "Última versión leída: 0.1.2, publicada el 25 de diciembre de 2026; último commit 28 de diciembre de 2026."
+          "Última versión leída: 0.1.2, publicada el 25 de diciembre de 2026; último commit 29 de diciembre de 2026."
         ]
       },
       "getIt": {
@@ -855,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Último commit",
-            "VoxtMini": "28 de diciembre de 2026"
+            "VoxtMini": "29 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -1034,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-fr.webp",
@@ -1044,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "VoxtMini est une appli gratuite de saisie vocale pour Mac avec modèles MLX locaux, code Apache-2.0 et services distants facultatifs. Sources vérifiées.",
     "twitterDescription": "Test de VoxtMini : saisie vocale gratuite pour Mac avec modèles locaux, traduire et réécrire, services distants facultatifs. Sans essai pratique.",
     "audience": "Utilisateurs de Mac Apple silicon qui veulent une saisie vocale gratuite qui traduit et réécrit aussi, avec des modèles locaux par défaut selon le projet, et qui veulent savoir quels réglages envoient des données à un service distant.",
-    "readTime": "5 min de lecture",
+    "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -1066,9 +1073,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Code Apache-2.0 et utilisation gratuite ; Apple silicon et macOS 15 ou plus récent.",
           "Modèles locaux par défaut (Qwen3-ASR, Whisper, Qwen3.5 sur MLX) ; les services distants et Ollama ou LM Studio sont facultatifs.",
           "Selon le projet, il n’y a ni compte, ni analytique, ni serveur VoxtMini ; le téléchargement depuis actnow.dev demande un compte ActNow gratuit.",
-          "Dernière version lue : 0.1.2, 25 décembre 2026 ; dernier commit 28 décembre 2026."
+          "Dernière version lue : 0.1.2, 25 décembre 2026 ; dernier commit 29 décembre 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -1137,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Services distants facultatifs par fonction : OpenAI, Anthropic, Gemini, DeepSeek et d’autres, ou Ollama et LM Studio sur votre Mac.",
           "Gratuite et open source ; demande un Mac Apple silicon et macOS 15 ou plus récent.",
           "Dictée en anglais, chinois et japonais selon la documentation ; traduction vers l’anglais, le chinois ou le japonais.",
-          "Dernière version lue : 0.1.2, publiée le 25 décembre 2026 ; dernier commit 28 décembre 2026."
+          "Dernière version lue : 0.1.2, publiée le 25 décembre 2026 ; dernier commit 29 décembre 2026."
         ]
       },
       "getIt": {
@@ -1196,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Dernier commit",
-            "VoxtMini": "28 décembre 2026"
+            "VoxtMini": "29 décembre 2026"
           },
           {
             "Attribut": "Licence",
@@ -1375,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-ja.webp",
@@ -1385,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "VoxtMiniはローカル優先のMLXモデルとApache-2.0ソースを備えたMac向け無料音声入力アプリで、リモートサービスは任意です。出典を確認済みで、実機テストはしていません。",
     "twitterDescription": "VoxtMiniレビュー：ローカル優先モデルで動くMac向け無料音声入力。翻訳と書き換えに対応し、リモートサービスは任意。実機テストなし。",
     "audience": "Apple siliconのMacで、翻訳や書き換えもできる無料の音声入力を探していて、プロジェクトによると既定がローカルモデルであること、どの設定でデータがリモートサービスに送られるかを知りたい方向けです。",
-    "readTime": "読了5分",
+    "readTime": "読了6分",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -1407,9 +1414,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache-2.0ソースで無料。Apple siliconとmacOS 15以降が必要です。",
           "既定はローカルモデル（MLX上のQwen3-ASR、Whisper、Qwen3.5）。リモートサービスやOllama、LM Studioは任意です。",
           "プロジェクトによると、アカウント、アナリティクス、VoxtMini用サーバーはありません。actnow.devからのダウンロードには無料のActNowアカウントが必要です。",
-          "確認した最新リリース：0.1.2（2026年12月25日）。最新コミットは2026年12月28日です。"
+          "確認した最新リリース：0.1.2（2026年12月25日）。最新コミットは2026年12月29日です。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -1478,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "機能ごとに選べる任意のリモートサービス：OpenAI、Anthropic、Gemini、DeepSeekなど。Mac上のOllamaやLM Studioも使えます。",
           "無料のオープンソースです。Apple siliconのMacとmacOS 15以降が必要です。",
           "ドキュメントによると、音声入力は英語・中国語・日本語に対応し、翻訳先は英語・中国語・日本語です。",
-          "確認した最新リリース：0.1.2（2026年12月25日公開）。最新コミットは2026年12月28日です。"
+          "確認した最新リリース：0.1.2（2026年12月25日公開）。最新コミットは2026年12月29日です。"
         ]
       },
       "getIt": {
@@ -1537,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最新コミット",
-            "VoxtMini": "2026年12月28日"
+            "VoxtMini": "2026年12月29日"
           },
           {
             "項目": "ライセンス",
@@ -1716,17 +1723,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-zh.webp",
     "title": "VoxtMini 评测：使用本地模型的 Mac 免费语音输入",
-    "seoTitle": "VoxtMini 评测：Mac 本地语音输入，免费，Apache-2.0",
+    "seoTitle": "VoxtMini 评测：Mac 本地语音输入，免费开源",
     "intro": "VoxtMini 是适用于 Apple 芯片 Mac 的免费语音输入应用。按下快捷键说话，文字就出现在光标处，还能翻译和改写。据项目介绍，默认使用本地模型，远程服务可选。本评测涵盖许可证、隐私限制和同类工具。",
     "metaDescription": "VoxtMini 是免费的 Mac 语音输入应用，默认使用 MLX 本地模型，源码为 Apache-2.0，远程服务可选。已核对来源，未做实机测试。",
     "twitterDescription": "VoxtMini 评测：默认本地模型的 Mac 免费语音输入，可翻译和改写，远程服务可选。已核对来源，未做实机测试。",
     "audience": "使用 Apple 芯片 Mac、想要既能翻译又能改写的免费语音输入，据项目介绍默认使用本地模型，并想知道哪些设置会把数据发送到远程服务的用户。",
-    "readTime": "阅读约5分钟",
+    "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -1748,9 +1755,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache-2.0 源码，免费使用；需要 Apple 芯片和 macOS 15 或更高版本。",
           "默认使用本地模型（MLX 上的 Qwen3-ASR、Whisper、Qwen3.5）；远程服务以及 Ollama、LM Studio 为可选。",
           "据项目介绍，没有账号、没有统计分析，也没有 VoxtMini 自己的服务器；从 actnow.dev 下载需要免费的 ActNow 账号。",
-          "查阅的最新版本：0.1.2，2026年12月25日；最近一次提交为 2026年12月28日。"
+          "查阅的最新版本：0.1.2，2026年12月25日；最近一次提交为 2026年12月29日。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -1819,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "按功能选择的可选远程服务：OpenAI、Anthropic、Gemini、DeepSeek 等，或你 Mac 上的 Ollama 和 LM Studio。",
           "免费开源；需要 Apple 芯片 Mac 和 macOS 15 或更高版本。",
           "据文档，听写支持英语、中文和日语；可翻译成英语、中文或日语。",
-          "查阅的最新版本：0.1.2，发布于 2026年12月25日；最近一次提交为 2026年12月28日。"
+          "查阅的最新版本：0.1.2，发布于 2026年12月25日；最近一次提交为 2026年12月29日。"
         ]
       },
       "getIt": {
@@ -1878,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最近提交",
-            "VoxtMini": "2026年12月28日"
+            "VoxtMini": "2026年12月29日"
           },
           {
             "属性": "许可证",
@@ -2057,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-pt.webp",
@@ -2067,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "O VoxtMini é um app gratuito de entrada de voz para Mac com modelos MLX locais, código Apache-2.0 e serviços remotos opcionais. Fontes verificadas.",
     "twitterDescription": "Análise do VoxtMini: entrada de voz gratuita para Mac com modelos locais, traduzir e reescrever, serviços remotos opcionais. Sem teste prático.",
     "audience": "Usuários de Mac com Apple silicon que querem entrada de voz gratuita que também traduza e reescreva, com modelos locais como padrão segundo o projeto, e que querem saber quais configurações enviam dados a um serviço remoto.",
-    "readTime": "5 min de leitura",
+    "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -2089,9 +2096,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Código Apache-2.0 e uso gratuito; Apple silicon e macOS 15 ou posterior.",
           "Modelos locais por padrão (Qwen3-ASR, Whisper, Qwen3.5 em MLX); serviços remotos e Ollama ou LM Studio são opcionais.",
           "Segundo o projeto, não há conta, análise de uso nem servidor do VoxtMini; baixar em actnow.dev exige uma conta ActNow gratuita.",
-          "Última versão lida: 0.1.2, 25 de dezembro de 2026; último commit 28 de dezembro de 2026."
+          "Última versão lida: 0.1.2, 25 de dezembro de 2026; último commit 29 de dezembro de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -2160,7 +2167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Serviços remotos opcionais por recurso: OpenAI, Anthropic, Gemini, DeepSeek e outros, ou Ollama e LM Studio no seu Mac.",
           "Gratuito e de código aberto; exige um Mac com Apple silicon e macOS 15 ou posterior.",
           "Ditado em inglês, chinês e japonês segundo a documentação; tradução para inglês, chinês ou japonês.",
-          "Última versão lida: 0.1.2, publicada em 25 de dezembro de 2026; último commit 28 de dezembro de 2026."
+          "Última versão lida: 0.1.2, publicada em 25 de dezembro de 2026; último commit 29 de dezembro de 2026."
         ]
       },
       "getIt": {
@@ -2219,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Último commit",
-            "VoxtMini": "28 de dezembro de 2026"
+            "VoxtMini": "29 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2398,17 +2405,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-ar.webp",
     "title": "مراجعة VoxtMini: إدخال صوتي مجاني لماك بنماذج محلية",
-    "seoTitle": "مراجعة VoxtMini: إدخال صوتي محلي لماك",
+    "seoTitle": "مراجعة VoxtMini: إدخال صوتي محلي مجاني لنظام ماك",
     "intro": "VoxtMini تطبيق مجاني للإدخال الصوتي على أجهزة ماك بمعالج أبل سيليكون. تضغط اختصارًا وتتحدث فيظهر النص عند المؤشر، ويمكنه أيضًا الترجمة وإعادة الصياغة. بحسب المشروع تُستخدم النماذج المحلية افتراضيًا والخدمات البعيدة اختيارية. تغطي هذه المراجعة الترخيص وحدود الخصوصية والبدائل.",
     "metaDescription": "VoxtMini تطبيق مجاني للإدخال الصوتي على ماك بنماذج MLX محلية أولًا وشيفرة Apache-2.0 وخدمات بعيدة اختيارية. تم التحقق من المصادر دون اختبار عملي.",
     "twitterDescription": "مراجعة VoxtMini: إدخال صوتي مجاني لماك بنماذج محلية أولًا مع الترجمة وإعادة الصياغة وخدمات بعيدة اختيارية. دون اختبار عملي.",
     "audience": "مستخدمو ماك بمعالج أبل سيليكون الراغبون في إدخال صوتي مجاني يترجم ويعيد الصياغة أيضًا، بنماذج محلية افتراضيًا بحسب المشروع، والراغبون في معرفة الإعدادات التي ترسل البيانات إلى خدمة بعيدة.",
-    "readTime": "قراءة 5 دقائق",
+    "readTime": "قراءة 6 دقائق",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -2430,9 +2437,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "شيفرة Apache-2.0 واستخدام مجاني؛ يتطلب أبل سيليكون وmacOS 15 أو أحدث.",
           "نماذج محلية افتراضيًا (Qwen3-ASR وWhisper وQwen3.5 على MLX)؛ والخدمات البعيدة وOllama وLM Studio اختيارية.",
           "يقول المشروع إنه لا حساب ولا تحليلات ولا خادم خاصًا بـ VoxtMini؛ والتنزيل من actnow.dev يتطلب حساب ActNow مجانيًا.",
-          "آخر إصدار اطلعنا عليه: 0.1.2، 25 ديسمبر 2026؛ وآخر إيداع في 28 ديسمبر 2026."
+          "آخر إصدار اطلعنا عليه: 0.1.2، 25 ديسمبر 2026؛ وآخر إيداع في 29 ديسمبر 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -2501,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "خدمات بعيدة اختيارية لكل ميزة: OpenAI وAnthropic وGemini وDeepSeek وغيرها، أو Ollama وLM Studio على جهاز ماك لديك.",
           "مجاني ومفتوح المصدر؛ يتطلب ماك بمعالج أبل سيليكون وmacOS 15 أو أحدث.",
           "الإملاء بالإنجليزية والصينية واليابانية بحسب الوثائق؛ والترجمة إلى الإنجليزية أو الصينية أو اليابانية.",
-          "آخر إصدار اطلعنا عليه: 0.1.2، نُشر في 25 ديسمبر 2026؛ وآخر إيداع في 28 ديسمبر 2026."
+          "آخر إصدار اطلعنا عليه: 0.1.2، نُشر في 25 ديسمبر 2026؛ وآخر إيداع في 29 ديسمبر 2026."
         ]
       },
       "getIt": {
@@ -2560,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر إيداع",
-            "VoxtMini": "28 ديسمبر 2026"
+            "VoxtMini": "29 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2739,7 +2746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/voxtmini-review-hero-ko.webp",
@@ -2749,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "VoxtMini는 로컬 우선 MLX 모델과 Apache-2.0 소스를 갖춘 Mac용 무료 음성 입력 앱이며 원격 서비스는 선택입니다. 출처 확인, 직접 테스트 없음.",
     "twitterDescription": "VoxtMini 리뷰: 로컬 우선 모델의 Mac용 무료 음성 입력, 번역·다시 쓰기, 원격 서비스는 선택. 출처 확인, 직접 테스트 없음.",
     "audience": "번역과 다시 쓰기도 되는 무료 음성 입력을 찾는 Apple 실리콘 Mac 사용자로, 프로젝트에 따르면 기본값이 로컬 모델이며 어떤 설정이 원격 서비스로 데이터를 보내는지 알고 싶은 분을 위한 글입니다.",
-    "readTime": "5분 읽기",
+    "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "voxtmini review",
@@ -2771,9 +2778,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Apache-2.0 소스, 무료 사용. Apple 실리콘과 macOS 15 이상이 필요합니다.",
           "기본은 로컬 모델(MLX의 Qwen3-ASR, Whisper, Qwen3.5)이며 원격 서비스와 Ollama, LM Studio는 선택입니다.",
           "프로젝트에 따르면 계정, 분석 도구, VoxtMini 전용 서버가 없습니다. actnow.dev에서 내려받으려면 무료 ActNow 계정이 필요합니다.",
-          "확인한 최신 릴리스: 0.1.2(2026년 12월 25일), 마지막 커밋은 2026년 12월 28일입니다."
+          "확인한 최신 릴리스: 0.1.2(2026년 12월 25일), 마지막 커밋은 2026년 12월 29일입니다."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -2842,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "기능별로 고르는 선택형 원격 서비스: OpenAI, Anthropic, Gemini, DeepSeek 등, 또는 Mac의 Ollama와 LM Studio.",
           "무료 오픈소스이며 Apple 실리콘 Mac과 macOS 15 이상이 필요합니다.",
           "문서에 따르면 받아쓰기는 영어, 중국어, 일본어를 지원하고 번역 대상은 영어, 중국어, 일본어입니다.",
-          "확인한 최신 릴리스: 0.1.2(2026년 12월 25일 공개), 마지막 커밋은 2026년 12월 28일입니다."
+          "확인한 최신 릴리스: 0.1.2(2026년 12월 25일 공개), 마지막 커밋은 2026년 12월 29일입니다."
         ]
       },
       "getIt": {
@@ -2901,7 +2908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "마지막 커밋",
-            "VoxtMini": "2026년 12월 28일"
+            "VoxtMini": "2026년 12월 29일"
           },
           {
             "항목": "라이선스",

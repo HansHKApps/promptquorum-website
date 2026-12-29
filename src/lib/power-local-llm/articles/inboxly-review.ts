@@ -2235,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do Inboxly: app de e-mail para Mac com IA local para organizar, buscar e redigir",
     "seoTitle": "Análise do Inboxly: e-mail para Mac com busca de IA local",
     "intro": "O Inboxly é um app de e-mail para Mac do desenvolvedor ActNow que reúne Gmail, iCloud, QQ Mail, 163 e qualquer conta IMAP em uma única caixa de entrada e organiza, busca, resume, traduz e redige e-mails com IA. Segundo o desenvolvedor, os modelos rodam no Mac por padrão e o Inboxly nunca envia seus e-mails; o registro de alterações também documenta um modelo remoto opcional. É um beta para Apple silicon com 15 dias de teste gratuito e uma licença paga única. Esta análise cobre IA, privacidade, contas, preço e limites.",
-    "metaDescription": "O Inboxly é um beta de e-mail para Mac cuja IA, segundo o desenvolvedor, roda por padrão no Mac. Contas, preço e privacidade verificados.",
+    "metaDescription": "O Inboxly é um app de e-mail beta para Mac cuja IA, segundo o desenvolvedor, roda por padrão no Mac. Contas, preço e política de privacidade verificados.",
     "twitterDescription": "Análise do Inboxly: beta de e-mail para Mac que organiza, busca e redige com modelos de IA que, segundo o desenvolvedor, rodam no Mac; modelo remoto opcional no registro de alterações. Sem teste prático.",
     "audience": "Usuários de Mac com Apple silicon e várias contas de e-mail que querem organizar, buscar e redigir com IA sem um serviço de e-mail na nuvem e precisam dos fatos sobre contas, modelos, privacidade, preço e status beta.",
     "readTime": "6 min de leitura",

@@ -36,3 +36,39 @@
 - [App Store의 Dicta Recorder](https://apps.apple.com/app/id6833270634)
 - 2026년 12월 28일에 확인한 기준으로 얼리버드 가격은 Mac 2대 5.99달러, 3대 7.99달러이며 한 번 결제하면 업데이트가 포함됩니다. 개발사는 정가로 8.99달러를 표시합니다. Mac마다 15일 무료 체험이 있습니다. iPhone용 Dicta Recorder는 App Store에서 무료이며 iOS 17 이상이 필요합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
 - [App Store의 Dicta Recorder](https://apps.apple.com/app/id6833270634) — iPhone 앱의 가격과 요구 사항.
+
+## 2026-12-29 (vs HEAD)
+- meeting notes without a bot on the call
+- Dicta records the meeting app's audio and your microphone on your Mac, so nobody else sees a bot join, and the maker says transcription, speakers, summaries, chat and translation run on the Mac's GPU.
+- **Download Dicta from the developer's site after signing in with a free ActNow account.** According to the developer, the models are downloaded once (about 8 GB for the recommended set) and shared with the other ActNow apps.
+- As read on 29 December 2026, the early-bird price is $5.99 for 2 Macs or $7.99 for 3 Macs, paid once with updates included; the developer shows $8.99 as the regular price. Each Mac has a 15-day free trial. Dicta Recorder for iPhone is free on the App Store and needs iOS 17 or later.
+- Licence checks send the code, app version, Mac name, model identifier, macOS version and a hashed hardware ID to actnow.dev about weekly, according to the policy; for free trials the policy lists the app version, a hashed Mac ID, a hashed IP address, the start and last check-in times, and the countr
+- Dicta von ActNow ist eine kostenpflichtige Mac-App für Meeting-Aufnahmen, Transkripte und Zusammenfassungen mit Modellen auf dem Mac, laut Entwickler.
+- **Laden Sie Dicta von der Website des Entwicklers, nachdem Sie sich mit einem kostenlosen ActNow-Konto angemeldet haben.** Laut Entwickler werden die Modelle einmal geladen (etwa 8 GB für die empfohlenen) und mit den anderen ActNow-Apps geteilt.
+- Stand 29. Dezember 2026 beträgt der Early-Bird-Preis 5,99 $ für 2 Macs oder 7,99 $ für 3 Macs, einmal bezahlt und mit Updates; als regulären Preis nennt der Entwickler 8,99 $. Jeder Mac hat 15 Tage Testzeit. Dicta Recorder für das iPhone ist kostenlos im App Store erhältlich und braucht iOS 17 oder 
+- Laut Erklärung senden Lizenzprüfungen etwa wöchentlich Code, App-Version, Mac-Name, Modellkennung, macOS-Version und eine gehashte Hardware-ID an actnow.dev; für Testphasen nennt die Erklärung App-Version, eine gehashte Mac-ID, eine gehashte IP-Adresse, Start- und letzten Prüfzeitpunkt sowie Land un
+- Dicta de ActNow es una app de pago para Mac: graba reuniones y crea transcripciones y resúmenes con modelos que, según el desarrollador, corren en el Mac.
+- **Descarga Dicta desde el sitio del desarrollador tras iniciar sesión con una cuenta ActNow gratuita.** Según el desarrollador, los modelos se descargan una vez (unos 8 GB los recomendados) y se comparten con las otras apps de ActNow.
+- Según lo leído el 29 de diciembre de 2026, el precio de lanzamiento es $5.99 por 2 Mac o $7.99 por 3 Mac, pago único con actualizaciones incluidas; el desarrollador muestra $8.99 como precio normal. Cada Mac tiene 15 días de prueba. Dicta Recorder para iPhone es gratis en la App Store y requiere iOS
+- Según la política, las comprobaciones de licencia envían cada semana, aproximadamente, el código, la versión de la app, el nombre del Mac, el identificador del modelo, la versión de macOS y un ID de hardware con hash a actnow.dev; para las pruebas gratuitas, la política menciona la versión de la app
+- Dicta d’ActNow : appli Mac payante qui enregistre les réunions et rédige transcriptions et résumés ; les modèles tournent sur le Mac, selon le développeur.
+- **Téléchargez Dicta depuis le site du développeur après vous être connecté avec un compte ActNow gratuit.** D’après le développeur, les modèles sont téléchargés une seule fois (environ 8 Go pour ceux recommandés) et partagés avec les autres applis ActNow.
+- D’après la lecture du 29 décembre 2026, le prix de lancement est de 5,99 $ pour 2 Mac ou 7,99 $ pour 3 Mac, payé une fois, mises à jour comprises ; le développeur affiche 8,99 $ comme prix normal. Chaque Mac a 15 jours d’essai. Dicta Recorder pour iPhone est gratuit sur l’App Store et exige iOS 17 o
+- Selon la politique, les contrôles de licence envoient environ chaque semaine le code, la version de l’appli, le nom du Mac, l’identifiant du modèle, la version de macOS et un ID matériel haché à actnow.dev ; pour les essais gratuits, la politique cite la version de l’appli, un ID du Mac haché, une a
+- **無料のActNowアカウントでサインインしたうえで、開発元のサイトからDictaをダウンロードします。** 開発元によると、モデルは一度だけダウンロードされ（推奨モデルで約8GB）、ほかのActNowアプリと共有されます。
+- 2026年12月29日に確認した時点で、早期割引価格は2台で5.99ドル、3台で7.99ドルの買い切りで、アップデート込みです。開発元は通常価格として8.99ドルを表示しています。各Macに15日間の無料試用があります。iPhone向けのDicta RecorderはApp Storeで無料で、iOS 17以降が必要です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- ポリシーによると、ライセンス確認ではコード、アプリのバージョン、Mac名、モデル識別子、macOSのバージョン、ハッシュ化したハードウェアIDが約週1回actnow.devに送られます。無料試用については、アプリのバージョン、ハッシュ化したMacの識別子、ハッシュ化したIPアドレス、開始日時と最後の確認日時、国とネットワークがポリシーに挙げられています。
+- Dicta (ActNow) 评测：Mac 本地生成会议纪要
+- ActNow 的 Dicta 是付费 Mac 应用，据开发者称，它用在 Mac 上运行的模型录制会议，并生成转写和摘要。已核对其官网公开资料。
+- **用免费的 ActNow 账号登录后，从开发者网站下载 Dicta。** 据开发者所述，模型只下载一次（推荐模型约 8 GB），并与 ActNow 的其他应用共享。
+- 截至 2026年12月29日查阅时，早鸟价为 2 台 Mac $5.99、3 台 Mac $7.99，一次付费并含更新；开发者将 $8.99 列为常规价。每台 Mac 有 15 天免费试用。iPhone 版 Dicta Recorder 可在 App Store 免费获取，需要 iOS 17 或更高版本。
+- 据政策所述，授权检查约每周一次，会把授权码、应用版本、Mac 名称、型号标识、macOS 版本和经哈希处理的硬件 ID 发送到 actnow.dev；对于免费试用，政策列出应用版本、经哈希处理的 Mac 标识、经哈希处理的 IP 地址、开始时间和最近一次检查时间，以及国家和网络。
+- **Baixe o Dicta no site do desenvolvedor depois de entrar com uma conta ActNow gratuita.** Segundo o desenvolvedor, os modelos são baixados uma vez (cerca de 8 GB os recomendados) e compartilhados com os outros apps da ActNow.
+- Conforme lido em 29 de dezembro de 2026, o preço de lançamento é US$ 5,99 por 2 Macs ou US$ 7,99 por 3 Macs, pago uma vez e com atualizações incluídas; o desenvolvedor mostra US$ 8,99 como preço normal. Cada Mac tem 15 dias de teste. O Dicta Recorder para iPhone é gratuito na App Store e exige iOS 1
+- Segundo a política, as verificações de licença enviam, cerca de uma vez por semana, o código, a versão do app, o nome do Mac, o identificador do modelo, a versão do macOS e um ID de hardware com hash para actnow.dev; para os testes gratuitos, a política lista a versão do app, um ID do Mac com hash, 
+- **نزّل Dicta من موقع المطوّر بعد تسجيل الدخول بحساب ActNow مجاني.** بحسب المطوّر، تُنزَّل النماذج مرة واحدة (نحو 8 جيجابايت للنماذج الموصى بها) وتُشارَك مع تطبيقات ActNow الأخرى.
+- بحسب ما قرأناه في 29 ديسمبر 2026، سعر الإطلاق $5.99 لجهازي ماك أو $7.99 لثلاثة أجهزة، يُدفع مرة واحدة ويشمل التحديثات؛ ويعرض المطوّر $8.99 سعرًا عاديًا. لكل جهاز ماك تجربة مجانية 15 يومًا. Dicta Recorder لآيفون مجاني على App Store ويتطلب iOS 17 أو أحدث.
+- بحسب السياسة، ترسل فحوص الترخيص نحو مرة أسبوعيًا الرمز وإصدار التطبيق واسم الجهاز ومعرّف الطراز وإصدار macOS ومعرّف عتاد مشفّرًا بالتجزئة إلى actnow.dev؛ وفي التجارب المجانية تذكر السياسة إصدار التطبيق ومعرّف الـ Mac المشفّر بالتجزئة وعنوان IP مشفّرًا بالتجزئة ووقتي البدء وآخر فحص والبلد والشبكة.
+- **무료 ActNow 계정으로 로그인한 뒤 개발사 사이트에서 Dicta를 내려받습니다.** 개발사에 따르면 모델은 한 번만 내려받으며(권장 모델은 약 8GB) 다른 ActNow 앱과 공유됩니다.
+- 2026년 12월 29일에 확인한 기준으로 얼리버드 가격은 Mac 2대 5.99달러, 3대 7.99달러이며 한 번 결제하면 업데이트가 포함됩니다. 개발사는 정가로 8.99달러를 표시합니다. Mac마다 15일 무료 체험이 있습니다. iPhone용 Dicta Recorder는 App Store에서 무료이며 iOS 17 이상이 필요합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- 정책에 따르면 라이선스 확인은 약 주 1회 코드, 앱 버전, Mac 이름, 모델 식별자, macOS 버전, 해시된 하드웨어 ID를 actnow.dev로 보내며, 무료 체험에 대해서는 앱 버전, 해시된 Mac 식별자, 해시된 IP 주소, 시작 시각과 마지막 확인 시각, 국가와 네트워크를 정책이 명시합니다.
