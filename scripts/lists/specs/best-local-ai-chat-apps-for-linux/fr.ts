@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de chat IA locales pour Linux : 8 choix pour Flatpak, AppImage et Docker',
+  title: 'Meilleures applications de chat IA locales pour Linux : 9 choix pour Flatpak, AppImage et Docker',
   seoTitle: 'Meilleures applications de chat IA locales pour Linux',
-  metaDescription: 'Huit applis de chat IA locales pour Linux : Jan, Alpaca, Newelle, Cherry Studio, DeepChat, Chatbox, PyGPT, Open WebUI et leurs modes d’installation.',
-  twitterDescription: 'Quelle application de chat IA locale choisir sous Linux ? Huit applications selon le mode d’installation (Flatpak, .deb, AppImage, Snap, pip, Docker), avec prix, plateformes et licence tirés des fiches.',
-  intro: 'Huit applications couvrent les principales façons de discuter avec un modèle d’IA local sur un poste Linux ou un serveur domestique : {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:pygpt} et {app:open-webui}. Cette liste porte sur les applications de chat sous Linux ; chaque choix indique donc les modes d’installation documentés par son éditeur (Flatpak, .deb, .rpm, AppImage, Snap, pip ou Docker) et ce que l’éditeur dit des pilotes et du bac à sable. Pour une application par tâche sous Linux, consultez la [liste Linux toutes tâches](/power-local-llm/best-local-ai-apps-for-linux), et pour tous les systèmes la [liste des applications de chat](/power-local-llm/best-local-ai-chat-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications de chat dont la fiche mentionne Linux.',
+  metaDescription: 'Neuf applis de chat IA locales pour Linux : Jan, Alpaca, Newelle, Chatbox, GreenCube, PyGPT, Open WebUI et d’autres, avec leurs modes d’installation.',
+  twitterDescription: 'Quelle application de chat IA locale choisir sous Linux ? Neuf applications selon le mode d’installation (Flatpak, .deb, AppImage, Snap, pip, Docker), avec prix, plateformes et licence tirés des fiches.',
+  intro: 'Neuf applications couvrent les principales façons de discuter avec un modèle d’IA local sur un poste Linux ou un serveur domestique : {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:greencube}, {app:pygpt} et {app:open-webui}. Cette liste porte sur les applications de chat sous Linux ; chaque choix indique donc les modes d’installation documentés par son éditeur (Flatpak, .deb, .rpm, AppImage, Snap, pip ou Docker) et ce que l’éditeur dit des pilotes et du bac à sable. Pour une application par tâche sous Linux, consultez la [liste Linux toutes tâches](/power-local-llm/best-local-ai-apps-for-linux), et pour tous les systèmes la [liste des applications de chat](/power-local-llm/best-local-ai-chat-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications de chat dont la fiche mentionne Linux.',
   audience: 'Utilisateurs de Linux qui veulent discuter avec un modèle d’IA local et qui regardent le mode d’installation : Flatpak, .deb, AppImage, Snap, pip ou Docker',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de chat IA locales pour Linux',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de chat IA locales pour Linux, choisies selon le mode d’installation et le moteur ; les formats de paquet viennent des éditeurs, et le prix, les plateformes et la licence des fiches du répertoire.',
+    one: 'Neuf applications de chat IA locales pour Linux, choisies selon le mode d’installation et le moteur ; les formats de paquet viennent des éditeurs, et le prix, les plateformes et la licence des fiches du répertoire.',
     plain: 'Une application de chat est la fenêtre où vous parlez à un modèle. Sous Linux, les applications arrivent en Flatpak, en paquet .deb ou .rpm, en AppImage, en Snap, en paquet pip ou en image Docker ; la ligne d’installation de chaque choix compte donc. « Local » signifie que le modèle tourne sur votre ordinateur ou votre serveur, et certaines applications se connectent aussi à des modèles hébergés, d’où l’intérêt de la colonne Exécution.',
     items: [
       'Une application qui exécute les modèles elle-même : {app:jan}. Un client Ollama en Flatpak : {app:alpaca}. Chat avec voix, documents et outils : {app:newelle}.',
       'Versions AppImage, .deb ou .rpm : {app:cherry-studio}, {app:deepchat} et {app:chatbox}. Snap, AppImage ou pip : {app:pygpt}.',
+      'Une appli gratuite sous licence MIT avec son propre moteur, en AppImage ou .deb : {app:greencube}.',
       'Une page de chat web pour un serveur : {app:open-webui}, avec Docker, pip ou une application de bureau.',
       'Les remarques sur le GPU et le bac à sable varient selon l’application ; les choix citent chaque éditeur, et cette page ne fixe aucun minimum.',
       'Les applications de chat par licence ou par lieu d’exécution ont leurs propres listes, liées dans la section suivante.',
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**Une application de chat qui exécute les modèles elle-même et s’installe depuis Flathub, en .deb ou en AppImage :** {app:jan}.',
       '**Un Flatpak de Flathub qui parle à Ollama :** {app:alpaca}. **Un Flatpak avec chat vocal, documents et outils :** {app:newelle}.',
       '**Un AppImage, .deb ou .rpm sous Ubuntu, Debian ou Fedora :** {app:cherry-studio} pour les agents, les serveurs MCP et les bases de connaissances, {app:deepchat} pour gérer des modèles Ollama dans une fenêtre, {app:chatbox} pour un client simple.',
+      '**Une appli gratuite sous licence MIT avec moteur intégré, en AppImage ou .deb :** {app:greencube}.',
       '**Un Snap, un AppImage ou une installation pip :** {app:pygpt}.',
       '**Une page de chat pour un serveur domestique ou une équipe, avec Docker ou pip :** {app:open-webui}.',
       '**Applications de chat par licence ou par lieu d’exécution :** les listes des [applications de chat open source](/power-local-llm/best-local-ai-chat-apps-open-source) et des [applications de chat hors ligne](/power-local-llm/best-local-ai-chat-apps-offline). **Un autre système :** les listes pour [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) et [Android](/power-local-llm/best-local-llm-apps-android).',
@@ -90,6 +92,13 @@ export const copy: ListCopy = {
       skip: 'Passez votre chemin si vous voulez connaître le type de paquet avant de télécharger : le README cite un AppImage pour x64, alors que la [dernière page de version](https://github.com/chatboxai/chatbox/releases/latest) liste des paquets .deb pour x86_64 et arm64 ; ouvrez les versions et prenez le fichier qui correspond à votre système.',
     },
     {
+      slug: 'greencube',
+      role: 'Appli gratuite sous licence MIT avec moteur intégré, en AppImage ou .deb',
+      bestFor: 'Une appli gratuite avec moteur intégré',
+      why: '**GreenCube est une application d’IA de bureau gratuite, sous licence MIT, pour Windows et Linux, et d’après le site de l’éditeur, une fois l’IA téléchargée, elle fonctionne entièrement hors ligne.** C’est ce que dit la [page sur vos données](https://greencube.app/your-data) ; la [page de téléchargement](https://greencube.app/download) indique 8 Go de mémoire et aucune carte graphique nécessaire, le [dépôt](https://github.com/greencube-ai/greencube) porte la licence MIT, et la [version v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) propose un AppImage et un paquet .deb pour Linux.',
+      skip: 'Passez votre chemin si vous avez besoin du courriel, de Google ou des réservations sous Linux : selon la [page des connexions](https://greencube.app/connections) de l’éditeur, ces fonctions n’y sont pas encore prêtes. Le premier lancement télécharge aussi un modèle de quelques Go, et un interrupteur facultatif de recherche web utilise Internet ; consultez donc la colonne « Exécution ».',
+    },
+    {
       slug: 'pygpt',
       role: 'Assistant de bureau avec installation Snap, AppImage et pip',
       bestFor: 'Snap, AppImage ou pip',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -150,9 +159,9 @@ export const copy: ListCopy = {
       { q: 'Lesquelles de ces applications de chat s’installent en Flatpak ?', a: 'Alpaca et Newelle s’installent depuis Flathub selon leurs README, et le guide Linux de Jan présente le Flatpak de Flathub comme la voie recommandée. L’application de bureau d’Open WebUI liste le Flatpak parmi ses paquets Linux. Cherry Studio, DeepChat et Chatbox citent plutôt des fichiers AppImage, .deb ou .rpm.' },
       { q: 'Ai-je besoin d’Ollama pour utiliser ces applications de chat ?', a: 'Cela dépend de l’application. Jan exécute les modèles avec son propre moteur, Newelle peut exécuter des modèles locaux avec Llama.cpp ou Ollama, DeepChat gère les téléchargements Ollama, et le README d’Alpaca la présente comme un client Ollama. Chatbox et Open WebUI se connectent surtout à Ollama ou à un autre serveur ou une clé. La [liste Linux toutes tâches](/power-local-llm/best-local-ai-apps-for-linux) traite Ollama lui-même.' },
       { q: 'Ces applications de chat exigent-elles un GPU ou des pilotes particuliers ?', a: 'Cela dépend de l’application, et les éditeurs ne le formulent pas pareil. Le guide de Jan cite le pilote NVIDIA avec un moteur CUDA 13 fourni et un repli Vulkan, et la documentation d’Open WebUI décrit des images CUDA qui demandent le NVIDIA Container Toolkit et indique qu’il n’y a pas d’image ROCm. Les autres pages lues pour cette liste ne donnent aucune étape de pilote, et cette page ne fixe aucun minimum.' },
-      { q: 'Ces applications de chat fonctionnent-elles sous Wayland et X11 ?', a: 'Les pages d’éditeurs lues pour cette liste ne mentionnent la prise en charge de Wayland ou de X11 pour aucun des huit choix ; cette page n’affirme donc rien dans un sens ni dans l’autre. Consultez la documentation ou le suivi d’anomalies du projet pour votre session de bureau avant de compter sur une fonction comme les raccourcis globaux.' },
+      { q: 'Ces applications de chat fonctionnent-elles sous Wayland et X11 ?', a: 'Les pages d’éditeurs lues pour cette liste ne mentionnent la prise en charge de Wayland ou de X11 pour aucun des neuf choix ; cette page n’affirme donc rien dans un sens ni dans l’autre. Consultez la documentation ou le suivi d’anomalies du projet pour votre session de bureau avant de compter sur une fonction comme les raccourcis globaux.' },
       { q: 'Comment ces applications de chat se mettent-elles à jour sous Linux ?', a: 'Cela dépend de la voie choisie. Le Flatpak de Jan se met à jour via Flathub, son AppImage dispose d’un programme de mise à jour et son .deb demande un fichier plus récent ; le README de PyGPT décrit sudo snap refresh pour le Snap. Consultez la page de l’éditeur pour la voie que vous avez choisie.' },
-      { q: 'Ces applications de chat pour Linux sont-elles gratuites ?', a: 'Les huit sont indiquées comme gratuites dans les fiches du répertoire, et le tableau affiche chaque licence. Selon la page de licence d’Open WebUI, sa licence depuis la v0.6.6 n’est pas une licence open source approuvée par l’OSI, et les modèles qu’une application télécharge ont leurs propres licences. Consultez chaque avis pour les éventuelles parties payantes facultatives, comme des services hébergés.' },
+      { q: 'Ces applications de chat pour Linux sont-elles gratuites ?', a: 'Les neuf sont indiquées comme gratuites dans les fiches du répertoire, et le tableau affiche chaque licence. Selon la page de licence d’Open WebUI, sa licence depuis la v0.6.6 n’est pas une licence open source approuvée par l’OSI, et les modèles qu’une application télécharge ont leurs propres licences. Consultez chaque avis pour les éventuelles parties payantes facultatives, comme des services hébergés.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page à la date de rédaction, et aucun lien ici ne rapporte de commission.' },
     ],
   },

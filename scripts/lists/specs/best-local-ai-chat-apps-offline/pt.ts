@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de chat de IA local offline: 8 opções que seus criadores dizem funcionar sem internet',
-  seoTitle: 'Melhores apps de chat de IA local offline: 8 opções',
-  metaDescription: 'Oito apps de chat de IA local que, segundo seus criadores, funcionam offline após baixar o modelo: Ensu, Jan, Erudi, Hob, Private Mind e mais três.',
-  twitterDescription: 'Qual app de chat de IA local funciona sem internet? Oito opções, cada uma com a declaração do criador sobre o uso offline e o que ainda precisa de conexão.',
-  intro: 'Oito apps de chat de IA local dizem nas páginas dos próprios criadores que funcionam sem conexão com a internet depois que o modelo está no dispositivo: {app:ensu}, {app:jan}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} e {app:nativ}. “Offline” aqui é a declaração de cada criador, citada ou parafraseada e linkada na opção, e o PromptQuorum não a testou. Cada opção também diz o que ainda precisa de conexão, como o download do modelo, as atualizações do app, a busca na web opcional ou os provedores na nuvem. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os {N} apps de chat cujo registro diz que rodam localmente.',
+  title: 'Melhores apps de chat de IA local offline: 9 opções que seus criadores dizem funcionar sem internet',
+  seoTitle: 'Melhores apps de chat de IA local offline: 9 opções',
+  metaDescription: 'Nove apps de chat de IA local que, segundo seus criadores, funcionam offline após baixar o modelo: Ensu, Jan, GreenCube, Erudi, Hob e mais quatro.',
+  twitterDescription: 'Qual app de chat de IA local funciona sem internet? Nove opções, cada uma com a declaração do criador sobre o uso offline e o que ainda precisa de conexão.',
+  intro: 'Nove apps de chat de IA local dizem nas páginas dos próprios criadores que funcionam sem conexão com a internet depois que o modelo está no dispositivo: {app:ensu}, {app:jan}, {app:greencube}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} e {app:nativ}. “Offline” aqui é a declaração de cada criador, citada ou parafraseada e linkada na opção, e o PromptQuorum não a testou. Cada opção também diz o que ainda precisa de conexão, como o download do modelo, as atualizações do app, a busca na web opcional ou os provedores na nuvem. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os {N} apps de chat cujo registro diz que rodam localmente.',
   audience: 'Pessoas que querem um app de chat para modelos de IA locais que continue funcionando sem conexão com a internet depois de baixar o modelo e querem saber o que os criadores dizem sobre isso',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de chat de IA local offline',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Para um app de chat que, segundo o criador, funciona offline depois de baixar o modelo, comece pelo Ensu no celular ou no computador, ou pelo Jan ou Erudi no desktop. Cada opção precisa de conexão para baixar o modelo, e algumas também para atualizações ou busca na web.**',
   quickAnswer: {
     question: 'Qual é o melhor app de chat de IA local offline?',
-    answer: 'Depende do seu dispositivo e do que o criador diz sobre o uso offline. O Ensu roda um modelo baixado no celular e no computador, Jan, Erudi e Hob são apps de desktop, Private Mind e Google AI Edge Gallery rodam em celulares e o Nativ é para Macs com Apple Silicon. Os oito precisam de conexão pelo menos uma vez, para baixar um modelo.',
+    answer: 'Depende do seu dispositivo e do que o criador diz sobre o uso offline. O Ensu roda um modelo baixado no celular e no computador, Jan, Erudi e Hob são apps de desktop, Private Mind e Google AI Edge Gallery rodam em celulares e o Nativ é para Macs com Apple Silicon. Os nove precisam de conexão pelo menos uma vez, para baixar um modelo.',
     bullets: [
       'Um app para celular e computador: Ensu. O Llamatik cobre ainda Android, iOS, Mac, Windows, Linux e a web.',
       'Chat no desktop: Jan, ou Erudi para conversar com seus documentos, ou Hob para trabalhar com seus arquivos.',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Resumo',
-    one: 'Oito apps de chat de IA local que, segundo seus criadores, funcionam offline quando o modelo já está no dispositivo, com cada declaração linkada e o que ainda precisa de conexão.',
+    one: 'Nove apps de chat de IA local que, segundo seus criadores, funcionam offline quando o modelo já está no dispositivo, com cada declaração linkada e o que ainda precisa de conexão.',
     plain: 'Um app de chat offline roda um modelo que já está salvo no seu dispositivo, então conversar não precisa da rede. O download desse modelo precisa de conexão, e às vezes também atualizações, busca na web, ferramentas conectadas e provedores na nuvem. “Offline” nesta página é a declaração do criador, não um teste do PromptQuorum.',
     items: [
       'Celular e computador: {app:ensu}, e {app:llamatik} para Android, iOS, Mac, Windows, Linux e a web.',
       'Desktop: {app:jan} e {app:erudi} para chat e documentos, {app:hob} para trabalhar com seus arquivos.',
+      'Desktop no Windows e no Linux: {app:greencube}, gratuito e com licença MIT.',
       'Celular: {app:private-mind} e {app:google-ai-edge-gallery}. Mac com Apple Silicon: {app:nativ}.',
       'O que ainda precisa de conexão varia por app: o download do modelo em todos e, em alguns, atualizações, busca na web, skills a partir de uma URL ou provedores na nuvem.',
       'Apps de chat por licença ou para Linux têm suas próprias listas, linkadas na próxima seção.',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Um app para celular e computador, sem conta:** {app:ensu}.',
       '**Um app de chat de desktop com um grande catálogo de modelos:** {app:jan}. **Um app de desktop que também conversa com seus documentos:** {app:erudi}.',
+      '**Um app de desktop gratuito para Windows ou Linux:** {app:greencube}.',
       '**Um assistente de desktop que trabalha com seus arquivos:** {app:hob}.',
       '**Um app para celular, em iOS ou Android:** {app:private-mind} para chat com perguntas sobre documentos, {app:google-ai-edge-gallery} para os modelos do Google no dispositivo.',
       '**Um app para celular, desktop e navegador:** {app:llamatik}. **Um Mac com Apple Silicon:** {app:nativ}.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: 'Um app de chat de desktop com catálogo de modelos',
       why: '**O Jan é um app de chat de desktop gratuito que seu README descreve como uma alternativa de código aberto ao ChatGPT que funciona totalmente offline no seu computador.** Segundo o [README](https://github.com/janhq/jan), você baixa modelos como Llama, Gemma e Qwen do Hugging Face e tudo roda localmente quando você quer.',
       skip: 'Pule se o chat nunca pode chegar a um modelo hospedado: o mesmo README cita conexões opcionais com OpenAI, Anthropic, Mistral, Groq, MiniMax e outros, então offline significa usar um modelo baixado. O próprio download do modelo precisa de conexão.',
+    },
+    {
+      slug: 'greencube',
+      role: 'App de desktop para Windows e Linux que funciona offline após o primeiro download',
+      bestFor: 'Um app de desktop gratuito para Windows e Linux',
+      why: '**O GreenCube é um app de IA de desktop gratuito, com licença MIT, para Windows e Linux, e segundo o site do fabricante, depois de baixar a IA uma vez, ele funciona totalmente offline.** Quem diz isso é a [página dos seus dados](https://greencube.app/your-data); a [página de download](https://greencube.app/download) indica 8 GB de memória e que não é preciso placa de vídeo, o [repositório](https://github.com/greencube-ai/greencube) tem a licença MIT e a [versão v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) traz um AppImage e um pacote .deb para Linux.',
+      skip: 'Deixe de lado se você precisa de e-mail, Google ou reservas no Linux: segundo a [página de conexões](https://greencube.app/connections) do fabricante, isso ainda não está pronto lá. A primeira execução também baixa um modelo de alguns GB e uma chave opcional de pesquisa na web usa a internet; por isso, veja a coluna “Execução”.',
     },
     {
       slug: 'erudi',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique no nome para abrir a resenha do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: 'Esses apps de chat funcionam mesmo sem conexão com a internet?', a: 'A página de cada criador diz que sim, uma vez que o modelo está no dispositivo, e cada opção cita ou parafraseia essa declaração. O PromptQuorum não a testou; desligue a conexão depois do download se quiser confirmar. Downloads, atualizações e recursos opcionais como a busca na web continuam usando conexão.' },
       { q: 'Preciso de internet para baixar o modelo?', a: 'Sim, pelo menos uma vez. O FAQ do Ensu diz que o modelo é baixado na primeira abertura, o site do Private Mind diz que é preciso conexão para o download inicial do modelo e o FAQ do Hob diz que você precisa de uma para baixar o Hob e o modelo. Depois disso, os criadores dizem que o chat funciona offline.' },
       { q: 'Quais desses apps funcionam em um celular?', a: 'Ensu, Private Mind, Llamatik e Google AI Edge Gallery citam iOS ou Android, e o Nativ também tem um app móvel, segundo o site. Para listas de apps de chat para celular, veja as listas de [iPhone](/power-local-llm/best-local-llm-apps-iphone) e [Android](/power-local-llm/best-local-llm-apps-android).' },
-      { q: 'Esses apps de chat offline são de código aberto?', a: 'Os oito mostram uma licença de código aberto nos registros do diretório: Ensu (AGPL-3.0), Jan (Apache 2.0 com um pedido de atribuição), Erudi, Hob, Private Mind, Llamatik e Nativ (MIT) e Google AI Edge Gallery (Apache 2.0). O site do Private Mind diz ainda que o próprio app é de código aberto. A [lista de apps de chat de código aberto](/power-local-llm/best-local-ai-chat-apps-open-source) traz os detalhes das licenças.' },
+      { q: 'Esses apps de chat offline são de código aberto?', a: 'Os nove mostram uma licença de código aberto nos registros do diretório: Ensu (AGPL-3.0), Jan (Apache 2.0 com um pedido de atribuição), Erudi, Hob, Private Mind, Llamatik e Nativ (MIT) e Google AI Edge Gallery (Apache 2.0). O site do Private Mind diz ainda que o próprio app é de código aberto. A [lista de apps de chat de código aberto](/power-local-llm/best-local-ai-chat-apps-open-source) traz os detalhes das licenças.' },
       { q: 'Meu chat é privado quando uso um app offline?', a: 'Os criadores fazem declarações de privacidade, por exemplo a Ente diz que não coleta nem transmite o que você digita e a página do Erudi diz que seus dados nunca saem da sua máquina; o PromptQuorum não as verificou. Recursos online opcionais e atualizações usam a rede, então leia o que cada criador informa.' },
       { q: 'Como posso conferir se um app funciona offline?', a: 'Baixe o modelo, depois desligue a conexão, por exemplo com o modo avião, e envie uma mensagem. Se você receber uma resposta, o chat não depende da rede nessa etapa; downloads, atualizações e ferramentas web são à parte. É uma verificação simples feita por você, não um teste do PromptQuorum.' },
       { q: 'O PromptQuorum ganha dinheiro com esses links?', a: 'O PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão.' },

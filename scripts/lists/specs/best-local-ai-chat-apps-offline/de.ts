@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-KI-Chat-Apps für lokale Modelle: 8 Empfehlungen, die laut Hersteller ohne Internet laufen',
-  seoTitle: 'Beste Offline-Chat-Apps für lokale KI: 8 Empfehlungen',
-  metaDescription: 'Acht Chat-Apps für lokale KI, die laut Hersteller nach dem Modell-Download offline laufen: Ensu, Jan, Erudi, Hob, Private Mind, Llamatik und zwei weitere.',
-  twitterDescription: 'Welche Chat-App für lokale KI funktioniert ohne Internet? Acht Empfehlungen, jeweils mit der Offline-Aussage des Herstellers und dem, was noch eine Verbindung braucht.',
-  intro: 'Acht Chat-Apps für lokale KI sagen auf den eigenen Seiten ihrer Hersteller, dass sie ohne Internetverbindung arbeiten, sobald ein Modell auf dem Gerät liegt: {app:ensu}, {app:jan}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} und {app:nativ}. „Offline“ ist hier die Aussage des jeweiligen Herstellers, bei der Empfehlung zitiert oder sinngemäß wiedergegeben und verlinkt; PromptQuorum hat sie nicht getestet. Jede Empfehlung nennt auch, was weiterhin eine Verbindung braucht, etwa den Modell-Download, App-Updates, die optionale Websuche oder Cloud-Anbieter. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle {N} Chat-Apps, deren Eintrag sagt, dass sie lokal laufen.',
+  title: 'Beste Offline-KI-Chat-Apps für lokale Modelle: 9 Empfehlungen, die laut Hersteller ohne Internet laufen',
+  seoTitle: 'Beste Offline-Chat-Apps für lokale KI: 9 Empfehlungen',
+  metaDescription: 'Neun Chat-Apps für lokale KI, die laut Hersteller nach dem Modell-Download offline laufen: Ensu, Jan, GreenCube, Erudi, Hob, Llamatik und drei weitere.',
+  twitterDescription: 'Welche Chat-App für lokale KI funktioniert ohne Internet? Neun Empfehlungen, jeweils mit der Offline-Aussage des Herstellers und dem, was noch eine Verbindung braucht.',
+  intro: 'Neun Chat-Apps für lokale KI sagen auf den eigenen Seiten ihrer Hersteller, dass sie ohne Internetverbindung arbeiten, sobald ein Modell auf dem Gerät liegt: {app:ensu}, {app:jan}, {app:greencube}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} und {app:nativ}. „Offline“ ist hier die Aussage des jeweiligen Herstellers, bei der Empfehlung zitiert oder sinngemäß wiedergegeben und verlinkt; PromptQuorum hat sie nicht getestet. Jede Empfehlung nennt auch, was weiterhin eine Verbindung braucht, etwa den Modell-Download, App-Updates, die optionale Websuche oder Cloud-Anbieter. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle {N} Chat-Apps, deren Eintrag sagt, dass sie lokal laufen.',
   audience: 'Menschen, die eine Chat-App für lokale KI-Modelle suchen, die nach dem Download des Modells ohne Internetverbindung weiterarbeitet, und wissen möchten, was die Hersteller dazu sagen',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'Offline-KI-Chat-Apps für lokale Modelle',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Für eine Chat-App, die laut Hersteller nach dem Modell-Download offline arbeitet, beginnen Sie mit Ensu auf Smartphone oder Computer oder mit Jan oder Erudi auf dem Desktop. Jede Empfehlung braucht einmal eine Verbindung für den Modell-Download, manche auch für Updates, Websuche oder Cloud-Anbieter.**',
   quickAnswer: {
     question: 'Welche ist die beste Offline-Chat-App für lokale KI?',
-    answer: 'Das hängt von Ihrem Gerät ab und davon, was der Hersteller zur Offline-Nutzung sagt. Ensu führt ein heruntergeladenes Modell auf Smartphone und Computer aus, Jan, Erudi und Hob sind Desktop-Apps, Private Mind und Google AI Edge Gallery laufen auf Smartphones, und Nativ ist für Macs mit Apple Silicon. Alle acht brauchen mindestens einmal eine Verbindung, um ein Modell herunterzuladen.',
+    answer: 'Das hängt von Ihrem Gerät ab und davon, was der Hersteller zur Offline-Nutzung sagt. Ensu führt ein heruntergeladenes Modell auf Smartphone und Computer aus, Jan, Erudi und Hob sind Desktop-Apps, Private Mind und Google AI Edge Gallery laufen auf Smartphones, und Nativ ist für Macs mit Apple Silicon. Alle neun brauchen mindestens einmal eine Verbindung, um ein Modell herunterzuladen.',
     bullets: [
       'Eine App für Smartphone und Computer: Ensu. Llamatik deckt zusätzlich Android, iOS, Mac, Windows, Linux und das Web ab.',
       'Chat auf dem Desktop: Jan, oder Erudi zum Chatten mit Ihren Dokumenten, oder Hob für die Arbeit an Ihren Dateien.',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Chat-Apps für lokale KI, die laut ihren Herstellern offline arbeiten, sobald ein Modell auf dem Gerät liegt, mit verlinkter Aussage und der Angabe, was weiterhin eine Verbindung braucht.',
+    one: 'Neun Chat-Apps für lokale KI, die laut ihren Herstellern offline arbeiten, sobald ein Modell auf dem Gerät liegt, mit verlinkter Aussage und der Angabe, was weiterhin eine Verbindung braucht.',
     plain: 'Eine Offline-Chat-App führt ein Modell aus, das schon auf Ihrem Gerät gespeichert ist; zum Chatten braucht sie das Netz dann nicht. Der Download dieses Modells braucht eine Verbindung, und das kann auch für Updates, Websuche, verbundene Werkzeuge und Cloud-Anbieter gelten. „Offline“ ist auf dieser Seite die Aussage des Herstellers, kein Test von PromptQuorum.',
     items: [
       'Smartphone und Computer: {app:ensu}, dazu {app:llamatik} für Android, iOS, Mac, Windows, Linux und das Web.',
       'Desktop: {app:jan} und {app:erudi} für Chat und Dokumente, {app:hob} für die Arbeit an Ihren Dateien.',
+      'Desktop unter Windows und Linux: {app:greencube}, kostenlos und unter MIT-Lizenz.',
       'Smartphone: {app:private-mind} und {app:google-ai-edge-gallery}. Mac mit Apple Silicon: {app:nativ}.',
       'Was noch eine Verbindung braucht, unterscheidet sich je App: der Modell-Download bei allen, bei manchen auch Updates, Websuche, Skills von einer URL oder Cloud-Anbieter.',
       'Chat-Apps nach Lizenz oder für Linux haben eigene Listen, die im nächsten Abschnitt verlinkt sind.',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Eine App für Smartphone und Computer, ohne Konto:** {app:ensu}.',
       '**Eine Desktop-Chat-App mit großem Modellkatalog:** {app:jan}. **Eine Desktop-App, die auch mit Ihren Dokumenten chattet:** {app:erudi}.',
+      '**Eine kostenlose Desktop-App für Windows oder Linux:** {app:greencube}.',
       '**Ein Desktop-Assistent, der an Ihren Dateien arbeitet:** {app:hob}.',
       '**Eine Smartphone-App für iOS oder Android:** {app:private-mind} für Chat mit Fragen an Dokumente, {app:google-ai-edge-gallery} für Googles Modelle auf dem Gerät.',
       '**Eine App für Smartphone, Desktop und Browser:** {app:llamatik}. **Ein Mac mit Apple Silicon:** {app:nativ}.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: 'Eine Desktop-Chat-App mit Modellkatalog',
       why: '**Jan ist eine kostenlose Desktop-Chat-App, die ihre README als Open-Source-Alternative zu ChatGPT beschreibt, die vollständig offline auf Ihrem Computer läuft.** Laut [README](https://github.com/janhq/jan) laden Sie Modelle wie Llama, Gemma und Qwen von Hugging Face herunter, und alles laufe lokal, wenn Sie das wollen.',
       skip: 'Verzichten Sie darauf, wenn der Chat nie ein gehostetes Modell erreichen darf: Dieselbe README nennt optionale Verbindungen zu OpenAI, Anthropic, Mistral, Groq, MiniMax und weiteren, offline heißt also, ein heruntergeladenes Modell zu nutzen. Der Modell-Download selbst braucht eine Verbindung.',
+    },
+    {
+      slug: 'greencube',
+      role: 'Desktop-App für Windows und Linux, die nach dem ersten Download offline läuft',
+      bestFor: 'Kostenlose Desktop-App für Windows und Linux',
+      why: '**GreenCube ist eine kostenlose Desktop-KI-App unter MIT-Lizenz für Windows und Linux, und laut der Seite des Herstellers funktioniert sie nach dem einmaligen Herunterladen der KI vollständig offline.** Das sagt die [Datenseite](https://greencube.app/your-data); die [Download-Seite](https://greencube.app/download) nennt 8 GB Arbeitsspeicher und keine Grafikkarte als nötig, das [Repository](https://github.com/greencube-ai/greencube) trägt die MIT-Lizenz, und die [Version v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) listet ein Linux-AppImage und ein .deb-Paket.',
+      skip: 'Verzichten Sie darauf, wenn Sie unter Linux E-Mail, Google oder Buchungen brauchen: Laut [Verbindungsseite](https://greencube.app/connections) des Herstellers sind diese dort noch nicht fertig. Beim ersten Start wird außerdem ein Modell von einigen GB geladen, und ein optionaler Schalter für die Websuche nutzt das Internet; prüfen Sie daher die Spalte „Ausführung“.',
     },
     {
       slug: 'erudi',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: 'Funktionieren diese Chat-Apps wirklich ohne Internetverbindung?', a: 'Die eigene Seite jedes Herstellers sagt das, sobald ein Modell auf dem Gerät liegt, und jede Empfehlung zitiert oder gibt diese Aussage sinngemäß wieder. PromptQuorum hat sie nicht getestet; schalten Sie nach dem Download Ihre Verbindung ab, wenn Sie es bestätigen wollen. Downloads, Updates und optionale Funktionen wie die Websuche nutzen weiterhin eine Verbindung.' },
       { q: 'Brauche ich Internet, um das Modell herunterzuladen?', a: 'Ja, mindestens einmal. Laut Ensu-FAQ wird das Modell beim ersten Start geladen, die Website von Private Mind sagt, für den ersten Modell-Download sei eine Verbindung nötig, und die Hob-FAQ sagt, man brauche eine, um Hob und sein Modell herunterzuladen. Danach arbeitet der Chat laut den Herstellern offline.' },
       { q: 'Welche dieser Apps laufen auf dem Smartphone?', a: 'Ensu, Private Mind, Llamatik und Google AI Edge Gallery nennen iOS oder Android, und laut Website hat auch Nativ eine mobile App. Listen mit Smartphone-Chat-Apps finden Sie unter [iPhone](/power-local-llm/best-local-llm-apps-iphone) und [Android](/power-local-llm/best-local-llm-apps-android).' },
-      { q: 'Sind diese Offline-Chat-Apps Open Source?', a: 'Alle acht führen in den Verzeichniseinträgen eine Open-Source-Lizenz: Ensu (AGPL-3.0), Jan (Apache 2.0 mit Bitte um Namensnennung), Erudi, Hob, Private Mind, Llamatik und Nativ (MIT) sowie Google AI Edge Gallery (Apache 2.0). Die Website von Private Mind sagt zudem, die App selbst sei Open Source. Die [Liste der Open-Source-Chat-Apps](/power-local-llm/best-local-ai-chat-apps-open-source) nennt die Lizenzdetails.' },
+      { q: 'Sind diese Offline-Chat-Apps Open Source?', a: 'Alle neun führen in den Verzeichniseinträgen eine Open-Source-Lizenz: Ensu (AGPL-3.0), Jan (Apache 2.0 mit Bitte um Namensnennung), Erudi, Hob, Private Mind, Llamatik und Nativ (MIT) sowie Google AI Edge Gallery (Apache 2.0). Die Website von Private Mind sagt zudem, die App selbst sei Open Source. Die [Liste der Open-Source-Chat-Apps](/power-local-llm/best-local-ai-chat-apps-open-source) nennt die Lizenzdetails.' },
       { q: 'Bleibt mein Chat privat, wenn ich eine Offline-App nutze?', a: 'Die Hersteller machen Aussagen zum Datenschutz, etwa sagt Ente, es erhebe oder übertrage nicht, was Sie eintippen, und die Seite von Erudi sagt, Ihre Daten verließen nie Ihren Rechner; PromptQuorum hat das nicht überprüft. Optionale Online-Funktionen und Updates nutzen das Netz, lesen Sie daher, was jeder Hersteller nennt.' },
       { q: 'Wie kann ich prüfen, ob eine App offline funktioniert?', a: 'Laden Sie das Modell herunter, schalten Sie dann die Verbindung ab, zum Beispiel mit dem Flugmodus, und senden Sie eine Nachricht. Kommt eine Antwort, hängt der Chat für diesen Schritt nicht vom Netz ab; Downloads, Updates und Web-Werkzeuge sind etwas anderes. Das ist eine einfache eigene Prüfung, kein Test, den PromptQuorum durchgeführt hat.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },

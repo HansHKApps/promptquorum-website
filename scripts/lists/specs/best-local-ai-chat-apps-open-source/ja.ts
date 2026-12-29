@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI向けオープンソースのチャットアプリおすすめ8選：ライセンスを明記',
-  seoTitle: 'オープンソースのローカルAIチャットアプリおすすめ8選',
-  metaDescription: '提供元のリポジトリでライセンスを確認した、オープンソースのローカルAIチャットアプリ8本を紹介。Jan、AnythingLLM、LibreChat、Hollama、Chatbox ほか3本。',
-  twitterDescription: 'どのオープンソースのローカルAIチャットアプリを選ぶ？ライセンス系統（MIT、Apache 2.0、GPL、AGPL）と用途で選んだ8本。各ライセンスは提供元のリポジトリで確認しています。',
-  intro: '一般的なオープンソースライセンスでコードを公開し、ローカルモデルと会話できるチャットアプリが8本あります。{app:jan}、{app:anythingllm}、{app:librechat}、{app:hollama}、{app:chatbox}、{app:cherry-studio}、{app:ensu}、{app:libre-webui}です。このリストはチャットアプリだけを扱うため、各推奨に提供元のリポジトリが示すライセンス、アプリの形態（デスクトップアプリ、スマートフォンアプリ、セルフホストのサーバー）、そのライセンス系統が求めることを記載しています。用途を問わないオープンソースアプリは[無料・オープンソースのローカルAIアプリおすすめ](/power-local-llm/best-free-open-source-local-ai-apps)、ライセンスを問わないチャットアプリは[チャットアプリ一覧](/power-local-llm/best-local-ai-chat-apps)をご覧ください。価格、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表にはディレクトリのオープンソースのチャットアプリ{N}本をすべて載せています。',
+  title: 'ローカルAI向けオープンソースのチャットアプリおすすめ9選：ライセンスを明記',
+  seoTitle: 'オープンソースのローカルAIチャットアプリおすすめ9選',
+  metaDescription: '提供元のリポジトリでライセンスを確認した、オープンソースのローカルAIチャットアプリ9本を紹介。Jan、AnythingLLM、GreenCube、LibreChat、Hollama、Chatbox ほか3本。',
+  twitterDescription: 'どのオープンソースのローカルAIチャットアプリを選ぶ？ライセンス系統（MIT、Apache 2.0、GPL、AGPL）と用途で選んだ9本。各ライセンスは提供元のリポジトリで確認しています。',
+  intro: '一般的なオープンソースライセンスでコードを公開し、ローカルモデルと会話できるチャットアプリが9本あります。{app:jan}、{app:anythingllm}、{app:greencube}、{app:librechat}、{app:hollama}、{app:chatbox}、{app:cherry-studio}、{app:ensu}、{app:libre-webui}です。このリストはチャットアプリだけを扱うため、各推奨に提供元のリポジトリが示すライセンス、アプリの形態（デスクトップアプリ、スマートフォンアプリ、セルフホストのサーバー）、そのライセンス系統が求めることを記載しています。用途を問わないオープンソースアプリは[無料・オープンソースのローカルAIアプリおすすめ](/power-local-llm/best-free-open-source-local-ai-apps)、ライセンスを問わないチャットアプリは[チャットアプリ一覧](/power-local-llm/best-local-ai-chat-apps)をご覧ください。価格、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表にはディレクトリのオープンソースのチャットアプリ{N}本をすべて載せています。',
   audience: 'コードがオープンソースライセンスで公開されているローカルAIモデル用のチャットアプリを探していて、各アプリのライセンスと形態（デスクトップ、スマートフォン、セルフホスト）を知りたい方',
   readTime: '8分で読める',
   primaryTerm: 'オープンソースのローカルAIチャットアプリ',
@@ -24,10 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ライセンス系統と形態で選んだオープンソースのローカルAIチャットアプリ8本です。各ライセンスは提供元のリポジトリで確認し、価格、プラットフォーム、更新日はアプリ記録から取得しています。',
+    one: 'ライセンス系統と形態で選んだオープンソースのローカルAIチャットアプリ9本です。各ライセンスは提供元のリポジトリで確認し、価格、プラットフォーム、更新日はアプリ記録から取得しています。',
     plain: '「オープンソース」とは、提供元がコードを一般的なライセンスで公開していることです。MITとApache 2.0は寛容型で、GPLとAGPLはコピーレフト型であり、配布するバージョン（AGPLの場合はネットワークサービスとして運用するバージョンも）のソースコードを共有するよう求めます。ライセンスはコードが監査されたかどうかを示さず、アプリがダウンロードするモデルには別のライセンスがあります。',
     items: [
       '独自エンジンまたは文書機能を持つデスクトップアプリ：{app:jan}（Apache 2.0）と{app:anythingllm}（MIT）。',
+      'WindowsとLinux向けで独自エンジンを持つMITライセンスのデスクトップアプリ：{app:greencube}。',
       'セルフホストのチャットページ：{app:librechat}（MIT）と{app:libre-webui}（Apache 2.0）。既存のモデルサーバー向けの小さなクライアント：{app:hollama}（MIT）。',
       'コピーレフト型のアプリ：{app:chatbox}（GPL-3.0）、{app:cherry-studio}（AGPL-3.0）、{app:ensu}（リポジトリはAGPL-3.0）。',
       'ライセンスがOSI承認でないアプリ（Open WebUIは自身のライセンスページによる）は推奨に含めていません。',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**まず求める形態で選び、次にライセンス系統が求めることで選んでください。** 以下の各行に最初に試すアプリを挙げ、表にはディレクトリのオープンソースのチャットアプリすべてのライセンスを示しています。',
     items: [
       '**モデルを自分で動かし、寛容型ライセンスのデスクトップアプリ：**{app:jan}。',
+      '**独自エンジンを持ち、寛容なMITライセンスのWindows／Linux向けデスクトップアプリ：**{app:greencube}。',
       '**デスクトップアプリまたはDockerで、自分の文書に質問する：**{app:anythingllm}。',
       '**複数人向けのセルフホストのチャットページ：**ログイン方式と管理パネルなら{app:librechat}、Ollamaを標準経路とするワークスペースなら{app:libre-webui}。',
       '**OllamaまたはOpenAI系サーバー向けの小さなクライアント：**{app:hollama}。GPL-3.0のデスクトップクライアントがよければ{app:chatbox}。',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: '自分の文書への質問',
       why: '**AnythingLLMは文書ワークフローを内蔵した無料のチャットアプリで、リポジトリには標準的なMITライセンスがあります。**[README](https://github.com/Mintplex-Labs/anything-llm)には、Mac、Windows、Linux向けのデスクトップアプリ、Docker版、CPUまたはGPUでローカルモデルを動かすエンジン、多数のクラウドプロバイダーへの対応、標準のベクトルデータベースとしてLanceDBが書かれています。',
       skip: 'デスクトップアプリでアカウントと権限が必要なら見送ってください。READMEは、マルチユーザー対応、カスタム権限、埋め込みチャットウィジェットをDocker版のみとしています。また、テレメトリーは匿名で無効にでき、外部のモデルやデータベースを使うとそのプロバイダーに接続するとも書かれています。',
+    },
+    {
+      slug: 'greencube',
+      role: 'WindowsとLinuxで使える独自エンジン内蔵の無料MITアプリ',
+      bestFor: '独自エンジンを持つ許諾範囲の広いデスクトップアプリ',
+      why: '**GreenCubeはWindowsとLinux向けの、MITライセンスの無料デスクトップAIアプリで、提供元のサイトによると、AIを一度ダウンロードした後は完全にオフラインで動作します。** これは[データのページ](https://greencube.app/your-data)に書かれており、[ダウンロードページ](https://greencube.app/download)は8GBのメモリを挙げてグラフィックスカードは不要としていて、[リポジトリ](https://github.com/greencube-ai/greencube)はMITライセンスで、[v0.1.58のリリース](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)にはLinux用のAppImageと.debパッケージが並んでいます。',
+      skip: 'LinuxでメールやGoogle、予約機能が必要な場合は見送ってください。提供元の[接続のページ](https://greencube.app/connections)によると、これらはLinuxではまだ準備ができていません。初回起動では数GBのモデルをダウンロードし、任意のWeb検索スイッチはインターネットを使うので、「動作環境」の列を確認してください。',
     },
     {
       slug: 'librechat',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録によります。',
   },
   how: {

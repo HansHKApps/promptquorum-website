@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 채팅 앱 추천: 라이선스를 밝힌 8가지',
-  seoTitle: '오픈소스 로컬 AI 채팅 앱 추천: 라이선스별 8가지',
-  metaDescription: '제작사 저장소에서 라이선스를 확인한 오픈소스 로컬 AI 채팅 앱 8개를 소개합니다. Jan, AnythingLLM, LibreChat, Hollama, Chatbox 외 3개.',
-  twitterDescription: '어떤 오픈소스 로컬 AI 채팅 앱을 고를까요? 라이선스 계열(MIT, Apache 2.0, GPL, AGPL)과 용도별로 고른 앱 8개이며, 각 라이선스는 제작사 저장소에서 확인했습니다.',
-  intro: '일반적인 오픈소스 라이선스로 코드를 공개하고 로컬 모델과 대화하는 채팅 앱은 8개입니다. {app:jan}, {app:anythingllm}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu}, {app:libre-webui}입니다. 이 목록은 채팅 앱만 다루므로, 각 추천에는 제작사 저장소가 밝힌 라이선스, 앱의 형태(데스크톱 앱, 스마트폰 앱, 자체 호스팅 서버), 그 라이선스 계열이 요구하는 사항을 적었습니다. 용도를 가리지 않는 오픈소스 앱은 [무료 오픈소스 로컬 AI 앱 추천](/power-local-llm/best-free-open-source-local-ai-apps)을, 라이선스와 무관한 채팅 앱은 [채팅 앱 목록](/power-local-llm/best-local-ai-chat-apps)을 참고하십시오. 가격, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 오픈소스 채팅 앱 {N}개를 모두 실었습니다.',
+  title: '오픈소스 로컬 AI 채팅 앱 추천: 라이선스를 밝힌 9가지',
+  seoTitle: '오픈소스 로컬 AI 채팅 앱 추천: 라이선스별 9가지',
+  metaDescription: '제작사 저장소에서 라이선스를 확인한 오픈소스 로컬 AI 채팅 앱 9개를 소개합니다. Jan, AnythingLLM, GreenCube, LibreChat, Hollama, Chatbox 외 3개.',
+  twitterDescription: '어떤 오픈소스 로컬 AI 채팅 앱을 고를까요? 라이선스 계열(MIT, Apache 2.0, GPL, AGPL)과 용도별로 고른 앱 9개이며, 각 라이선스는 제작사 저장소에서 확인했습니다.',
+  intro: '일반적인 오픈소스 라이선스로 코드를 공개하고 로컬 모델과 대화하는 채팅 앱은 9개입니다. {app:jan}, {app:anythingllm}, {app:greencube}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu}, {app:libre-webui}입니다. 이 목록은 채팅 앱만 다루므로, 각 추천에는 제작사 저장소가 밝힌 라이선스, 앱의 형태(데스크톱 앱, 스마트폰 앱, 자체 호스팅 서버), 그 라이선스 계열이 요구하는 사항을 적었습니다. 용도를 가리지 않는 오픈소스 앱은 [무료 오픈소스 로컬 AI 앱 추천](/power-local-llm/best-free-open-source-local-ai-apps)을, 라이선스와 무관한 채팅 앱은 [채팅 앱 목록](/power-local-llm/best-local-ai-chat-apps)을 참고하십시오. 가격, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 오픈소스 채팅 앱 {N}개를 모두 실었습니다.',
   audience: '코드가 오픈소스 라이선스로 공개된 로컬 AI 모델용 채팅 앱을 찾으며, 각 앱의 라이선스와 형태(데스크톱, 스마트폰, 자체 호스팅)를 알고 싶은 사용자',
   readTime: '8분 읽기',
   primaryTerm: '오픈소스 로컬 AI 채팅 앱',
@@ -24,10 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '라이선스 계열과 형태로 고른 오픈소스 로컬 AI 채팅 앱 8개이며, 각 라이선스는 제작사 저장소에서 확인했고 가격, 플랫폼, 업데이트 날짜는 앱 기록에서 가져왔습니다.',
+    one: '라이선스 계열과 형태로 고른 오픈소스 로컬 AI 채팅 앱 9개이며, 각 라이선스는 제작사 저장소에서 확인했고 가격, 플랫폼, 업데이트 날짜는 앱 기록에서 가져왔습니다.',
     plain: '“오픈소스”는 제작사가 코드를 일반적인 라이선스로 공개한다는 뜻입니다. MIT와 Apache 2.0은 허용형이고, GPL과 AGPL은 카피레프트로서 배포하는 버전(AGPL은 네트워크 서비스로 운영하는 버전도)의 소스 코드를 공유하라고 요구합니다. 라이선스는 코드가 감사를 받았는지 알려 주지 않으며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다.',
     items: [
       '자체 엔진이나 문서 기능이 있는 데스크톱 앱: {app:jan}(Apache 2.0)과 {app:anythingllm}(MIT).',
+      'Windows와 Linux용으로 자체 엔진을 갖춘 MIT 라이선스 데스크톱 앱: {app:greencube}.',
       '자체 호스팅 채팅 페이지: {app:librechat}(MIT)과 {app:libre-webui}(Apache 2.0). 이미 있는 모델 서버용 작은 클라이언트: {app:hollama}(MIT).',
       '카피레프트 앱: {app:chatbox}(GPL-3.0), {app:cherry-studio}(AGPL-3.0), {app:ensu}(저장소는 AGPL-3.0).',
       '라이선스가 OSI 승인을 받지 못한 앱(Open WebUI는 자체 라이선스 페이지 기준)은 추천에 넣지 않았습니다.',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**먼저 원하는 형태를 고르고, 그다음 라이선스 계열이 요구하는 사항을 보십시오.** 아래 각 줄에는 가장 먼저 써 볼 앱을 적었고, 표에는 디렉터리의 모든 오픈소스 채팅 앱의 라이선스가 나옵니다.',
     items: [
       '**모델을 직접 실행하며 허용형 라이선스인 데스크톱 앱:** {app:jan}.',
+      '**자체 엔진이 있고 허용적인 MIT 라이선스를 쓰는 Windows·Linux용 데스크톱 앱:** {app:greencube}.',
       '**데스크톱 앱이나 Docker로 내 문서에 질문하기:** {app:anythingllm}.',
       '**여러 사람이 쓰는 자체 호스팅 채팅 페이지:** 로그인 방식과 관리 패널은 {app:librechat}, Ollama를 기본 경로로 하는 작업 공간은 {app:libre-webui}.',
       '**Ollama나 OpenAI 방식 서버용 작은 클라이언트:** {app:hollama}. GPL-3.0 데스크톱 클라이언트를 원하면 {app:chatbox}.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: '내 문서에 대한 질문',
       why: '**AnythingLLM은 문서 작업 흐름이 내장된 무료 채팅 앱이며, 저장소에 표준 MIT 라이선스가 있습니다.** [README](https://github.com/Mintplex-Labs/anything-llm)에는 Mac, Windows, Linux용 데스크톱 앱, Docker 버전, CPU나 GPU에서 로컬 모델을 실행하는 엔진, 다수의 클라우드 제공업체 지원, 기본 벡터 데이터베이스인 LanceDB가 적혀 있습니다.',
       skip: '데스크톱 앱에서 계정과 역할이 필요하다면 건너뛰십시오. README는 다중 사용자 지원, 사용자 지정 역할, 삽입형 채팅 위젯을 Docker 버전 전용으로 표시합니다. 또한 원격 측정은 익명이며 끌 수 있고, 외부 모델이나 데이터베이스를 쓰면 해당 제공업체에 연결된다고 적혀 있습니다.',
+    },
+    {
+      slug: 'greencube',
+      role: 'Windows·Linux용 자체 엔진 무료 MIT 앱',
+      bestFor: '자체 엔진이 있는 허용적 라이선스의 데스크톱 앱',
+      why: '**GreenCube는 Windows와 Linux용 MIT 라이선스의 무료 데스크톱 AI 앱이며, 제작사 사이트에 따르면 AI를 한 번 내려받은 뒤에는 완전히 오프라인으로 동작합니다.** 이 내용은 [데이터 페이지](https://greencube.app/your-data)에 나와 있고, [다운로드 페이지](https://greencube.app/download)는 메모리 8GB를 안내하며 그래픽 카드가 필요 없다고 밝히고, [저장소](https://github.com/greencube-ai/greencube)는 MIT 라이선스이며, [v0.1.58 릴리스](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)에는 Linux용 AppImage와 .deb 패키지가 올라 있습니다.',
+      skip: 'Linux에서 이메일, Google, 예약 기능이 필요하다면 건너뛰세요. 제작사의 [연결 페이지](https://greencube.app/connections)는 이 기능들이 Linux에서는 아직 준비되지 않았다고 밝힙니다. 첫 실행에서는 수 GB 모델을 내려받고, 선택 사항인 웹 검색 스위치는 인터넷을 사용하므로 “실행 방식” 열을 확인하세요.',
     },
     {
       slug: 'librechat',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

@@ -14,11 +14,11 @@ import { copy as ko } from './best-local-ai-chat-apps-offline/ko'
 // Every pick also says what still needs a connection (model download, updates, optional web search or cloud providers).
 // Chat only; no Mac, iPhone or Android sub-list for chat apps (owner rule), so the picks mix systems on purpose.
 export const en: ListCopy = {
-  title: 'Best Offline Local AI Chat Apps: 8 Picks Whose Makers Say They Work Without Internet',
-  seoTitle: 'Best Offline Local AI Chat Apps: 8 Picks to Download',
-  metaDescription: 'Eight local AI chat apps whose makers say they work offline once the model is downloaded: Ensu, Jan, Erudi, Hob, Private Mind, Llamatik and two more.',
-  twitterDescription: 'Which local AI chat app works without internet? Eight picks, each with the maker’s own offline statement quoted or paraphrased, and what still needs a connection.',
-  intro: 'Eight local AI chat apps say on their makers’ own pages that they work without an internet connection once a model is on the device: {app:ensu}, {app:jan}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} and {app:nativ}. “Offline” here is each maker’s statement, quoted or paraphrased and linked on the pick, and PromptQuorum did not test it. Each pick also names what still needs a connection, such as the model download, app updates, optional web search or cloud providers. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} chat apps whose record says they run locally.',
+  title: 'Best Offline Local AI Chat Apps: 9 Picks Whose Makers Say They Work Without Internet',
+  seoTitle: 'Best Offline Local AI Chat Apps: 9 Picks to Download',
+  metaDescription: 'Nine local AI chat apps whose makers say they work offline once the model is downloaded: Ensu, Jan, GreenCube, Erudi, Hob, Llamatik and three more.',
+  twitterDescription: 'Which local AI chat app works without internet? Nine picks, each with the maker’s own offline statement quoted or paraphrased, and what still needs a connection.',
+  intro: 'Nine local AI chat apps say on their makers’ own pages that they work without an internet connection once a model is on the device: {app:ensu}, {app:jan}, {app:greencube}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} and {app:nativ}. “Offline” here is each maker’s statement, quoted or paraphrased and linked on the pick, and PromptQuorum did not test it. Each pick also names what still needs a connection, such as the model download, app updates, optional web search or cloud providers. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} chat apps whose record says they run locally.',
   audience: 'People who want a chat app for local AI models that keeps working without an internet connection after the model is downloaded, and want to know what the makers say about it',
   readTime: '8 min read',
   primaryTerm: 'offline local AI chat apps',
@@ -26,7 +26,7 @@ export const en: ListCopy = {
   leadAnswerBlock: '**For a chat app its maker says works offline after the model download, start with Ensu on a phone or computer, or Jan or Erudi on a desktop. Every pick needs a connection to download the model, and some also for updates, web search or cloud providers.**',
   quickAnswer: {
     question: 'What is the best offline local AI chat app?',
-    answer: 'It depends on your device and on what the maker says about offline use. Ensu runs a downloaded model on phone and computer, Jan, Erudi and Hob are desktop apps, Private Mind and Google AI Edge Gallery run on phones, and Nativ is for Apple Silicon Macs. All eight need a connection at least once, to download a model.',
+    answer: 'It depends on your device and on what the maker says about offline use. Ensu runs a downloaded model on phone and computer, Jan, Erudi and Hob are desktop apps, Private Mind and Google AI Edge Gallery run on phones, and Nativ is for Apple Silicon Macs. All nine need a connection at least once, to download a model.',
     bullets: [
       'One app on phone and computer: Ensu. Llamatik also covers Android, iOS, Mac, Windows, Linux and the web.',
       'Desktop chat: Jan, or Erudi for chatting with your documents, or Hob for working on your files.',
@@ -37,11 +37,12 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI chat apps whose makers say they work offline once a model is on the device, with each statement linked and what still needs a connection named.',
+    one: 'Nine local AI chat apps whose makers say they work offline once a model is on the device, with each statement linked and what still needs a connection named.',
     plain: 'An offline chat app runs a model that is already saved on your device, so chatting does not need the network. The download of that model needs a connection, and so can updates, web search, connected tools and cloud providers. “Offline” on this page is the maker’s statement, not a PromptQuorum test.',
     items: [
       'Phone and computer: {app:ensu}, with {app:llamatik} across Android, iOS, Mac, Windows, Linux and the web.',
       'Desktop: {app:jan} and {app:erudi} for chat and documents, {app:hob} for work on your files.',
+      'Windows and Linux desktop: {app:greencube}, free and MIT-licensed.',
       'Phone: {app:private-mind} and {app:google-ai-edge-gallery}. Mac with Apple Silicon: {app:nativ}.',
       'What still needs a connection differs per app: the model download for all, and for some updates, web search, skills from a URL or cloud providers.',
       'Chat apps by licence or for Linux have their own lists, linked in the next section.',
@@ -53,6 +54,7 @@ export const en: ListCopy = {
     items: [
       '**One app on phone and computer, with no account:** {app:ensu}.',
       '**A desktop chat app with a large model catalog:** {app:jan}. **A desktop app that also chats with your documents:** {app:erudi}.',
+      '**A free desktop app for Windows or Linux:** {app:greencube}.',
       '**A desktop assistant that works on your files:** {app:hob}.',
       '**A phone app, on iOS or Android:** {app:private-mind} for chat with document questions, {app:google-ai-edge-gallery} for Google’s on-device models.',
       '**One app across phone, desktop and browser:** {app:llamatik}. **A Mac with Apple Silicon:** {app:nativ}.',
@@ -73,6 +75,13 @@ export const en: ListCopy = {
       bestFor: 'A desktop chat app with a model catalog',
       why: '**Jan is a free desktop chat app, and its README describes it as an open-source alternative to ChatGPT that “runs 100% offline on your computer”.** The [README](https://github.com/janhq/jan) says you can download models such as Llama, Gemma and Qwen from Hugging Face and that “everything runs locally when you want it to”.',
       skip: 'Skip it if the chat must never reach a hosted model: the same README lists optional connections to OpenAI, Anthropic, Mistral, Groq, MiniMax and others, so offline means using a model you downloaded. The model download itself needs a connection.',
+    },
+    {
+      slug: 'greencube',
+      role: 'Desktop App for Windows and Linux That Works Offline After the First Download',
+      bestFor: 'A free desktop app for Windows and Linux',
+      why: '**GreenCube is a free desktop AI app under the MIT licence for Windows and Linux, and its own site says that after it downloads the AI once, it works fully offline.** The [your-data page](https://greencube.app/your-data) says that, the [download page](https://greencube.app/download) lists 8 GB of memory and says no graphics card is needed, the [repository](https://github.com/greencube-ai/greencube) carries the MIT licence, and the [v0.1.58 release](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) lists a Linux AppImage and a .deb package.',
+      skip: 'Skip it if you need email, Google or bookings on Linux: the maker’s [connections page](https://greencube.app/connections) says these are not ready there yet. The first run also downloads a model of a few GB and an optional web search switch uses the internet, so check the Runs column.',
     },
     {
       slug: 'erudi',
@@ -118,7 +127,7 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -163,7 +172,7 @@ export const en: ListCopy = {
       { q: 'Do these chat apps really work without an internet connection?', a: 'Each maker’s own page says so once a model is on the device, and each pick quotes or paraphrases that statement. PromptQuorum did not test it, so turn off your connection after the download if you want to confirm it. Downloads, updates and optional features such as web search still use a connection.' },
       { q: 'Do I need internet to download the model?', a: 'Yes, at least once. Ensu’s FAQ says the model downloads on first launch, Private Mind’s site says a connection is needed for the initial model download, and Hob’s FAQ says you need one to download Hob and its model. After that the makers say the chat works offline.' },
       { q: 'Which of these apps work on a phone?', a: 'Ensu, Private Mind, Llamatik and Google AI Edge Gallery name iOS or Android, and Nativ also has a mobile app according to its site. For lists of phone chat apps, see the [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android) lists.' },
-      { q: 'Are these offline chat apps open source?', a: 'All eight list an open-source licence in the directory records: Ensu (AGPL-3.0), Jan (Apache 2.0 with an attribution request), Erudi, Hob, Private Mind, Llamatik and Nativ (MIT) and Google AI Edge Gallery (Apache 2.0). Private Mind’s site also says the app itself is open source. The [open-source chat apps list](/power-local-llm/best-local-ai-chat-apps-open-source) has the licence detail.' },
+      { q: 'Are these offline chat apps open source?', a: 'All nine list an open-source licence in the directory records: Ensu (AGPL-3.0), Jan (Apache 2.0 with an attribution request), Erudi, Hob, Private Mind, Llamatik and Nativ (MIT) and Google AI Edge Gallery (Apache 2.0). Private Mind’s site also says the app itself is open source. The [open-source chat apps list](/power-local-llm/best-local-ai-chat-apps-open-source) has the licence detail.' },
       { q: 'Is my chat private when I use an offline app?', a: 'The makers make privacy statements, for example Ente says it does not collect or transmit what you type and Erudi’s page says your data never leaves your machine, and PromptQuorum did not verify them. Optional online features and updates do use the network, so read what each maker lists.' },
       { q: 'How can I check that an app works offline?', a: 'Download the model, then turn off the connection, for example with airplane mode, and send a message. If you get an answer, the chat does not depend on the network for that step; downloads, updates and web tools are separate. This is a simple self-check, not a test PromptQuorum ran.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },

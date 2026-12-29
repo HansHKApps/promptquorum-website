@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux용 로컬 AI 채팅 앱 추천: Flatpak, AppImage, Docker로 고르는 8가지',
-  seoTitle: 'Linux용 로컬 AI 채팅 앱 추천: 설치 방식별 8가지',
-  metaDescription: 'Linux용 로컬 AI 채팅 앱 8개를 설치 방식별로 정리했습니다. Jan, Alpaca, Newelle, Cherry Studio, DeepChat 등을 소개합니다.',
-  twitterDescription: 'Linux에서 로컬 AI 채팅 앱을 고른다면? 설치 방식(Flatpak, .deb, AppImage, Snap, pip, Docker)별로 고른 앱 8개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
-  intro: 'Linux 데스크톱이나 가정용 서버에서 로컬 AI 모델과 대화하는 주요 방법은 앱 8개로 정리됩니다. {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:pygpt}, {app:open-webui}입니다. 이 목록은 Linux의 채팅 앱만 다루므로, 각 추천에는 제작사가 문서로 밝힌 설치 방법(Flatpak, .deb, .rpm, AppImage, Snap, pip, Docker)과 드라이버 및 샌드박스에 대한 제작사의 설명을 적었습니다. Linux에서 용도별로 앱 하나씩 고르려면 [Linux용 전체 용도 목록](/power-local-llm/best-local-ai-apps-for-linux)을, 모든 시스템을 보려면 [채팅 앱 목록](/power-local-llm/best-local-ai-chat-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록에 Linux가 있는 채팅 앱 {N}개를 모두 실었습니다.',
+  title: 'Linux용 로컬 AI 채팅 앱 추천: Flatpak, AppImage, Docker로 고르는 9가지',
+  seoTitle: 'Linux용 로컬 AI 채팅 앱 추천: 설치 방식별 9가지',
+  metaDescription: 'Linux용 로컬 AI 채팅 앱 9개를 설치 방식별로 정리했습니다. Jan, Alpaca, Newelle, Cherry Studio, DeepChat 등을 소개합니다.',
+  twitterDescription: 'Linux에서 로컬 AI 채팅 앱을 고른다면? 설치 방식(Flatpak, .deb, AppImage, Snap, pip, Docker)별로 고른 앱 9개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
+  intro: 'Linux 데스크톱이나 가정용 서버에서 로컬 AI 모델과 대화하는 주요 방법은 앱 9개로 정리됩니다. {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:greencube}, {app:pygpt}, {app:open-webui}입니다. 이 목록은 Linux의 채팅 앱만 다루므로, 각 추천에는 제작사가 문서로 밝힌 설치 방법(Flatpak, .deb, .rpm, AppImage, Snap, pip, Docker)과 드라이버 및 샌드박스에 대한 제작사의 설명을 적었습니다. Linux에서 용도별로 앱 하나씩 고르려면 [Linux용 전체 용도 목록](/power-local-llm/best-local-ai-apps-for-linux)을, 모든 시스템을 보려면 [채팅 앱 목록](/power-local-llm/best-local-ai-chat-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록에 Linux가 있는 채팅 앱 {N}개를 모두 실었습니다.',
   audience: '로컬 AI 모델과 대화하고 싶으며 설치 방식(Flatpak, .deb, AppImage, Snap, pip, Docker)을 중요하게 보는 Linux 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Linux용 로컬 AI 채팅 앱',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Linux용 로컬 AI 채팅 앱 8개를 설치 방식과 엔진으로 골랐으며, 패키지 형식은 각 제작사의 설명을, 가격, 플랫폼, 라이선스는 앱 기록을 따릅니다.',
+    one: 'Linux용 로컬 AI 채팅 앱 9개를 설치 방식과 엔진으로 골랐으며, 패키지 형식은 각 제작사의 설명을, 가격, 플랫폼, 라이선스는 앱 기록을 따릅니다.',
     plain: '채팅 앱은 모델과 대화하는 창입니다. Linux에서는 앱이 Flatpak, .deb 또는 .rpm 패키지, AppImage, Snap, pip 패키지, Docker 이미지 중 하나로 제공되므로 각 추천의 설치 줄이 중요합니다. “로컬”은 모델이 내 컴퓨터나 서버에서 실행된다는 뜻이며, 호스팅 모델에도 연결되는 앱이 있으므로 실행 방식 열을 확인하십시오.',
     items: [
       '모델을 직접 실행하는 앱: {app:jan}. Flatpak 형태의 Ollama 클라이언트: {app:alpaca}. 음성, 문서, 도구가 있는 채팅: {app:newelle}.',
       'AppImage, .deb, .rpm 빌드: {app:cherry-studio}, {app:deepchat}, {app:chatbox}. Snap, AppImage, pip: {app:pygpt}.',
+      '자체 엔진이 있는 MIT 라이선스 무료 앱, AppImage 또는 .deb: {app:greencube}.',
       '서버용 웹 채팅 페이지: {app:open-webui}(Docker, pip, 데스크톱 앱).',
       'GPU와 샌드박스 관련 안내는 앱마다 다르며, 추천에는 각 제작사의 설명을 인용했고 이 페이지는 최소 사양을 정하지 않습니다.',
       '라이선스별, 실행 위치별 채팅 앱은 별도 목록이 있으며 다음 섹션에서 연결했습니다.',
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**모델을 직접 실행하며 Flathub, .deb, AppImage로 설치할 수 있는 채팅 앱:** {app:jan}.',
       '**Ollama와 연결되는 Flathub의 Flatpak:** {app:alpaca}. **음성 채팅, 문서, 도구가 있는 Flatpak:** {app:newelle}.',
       '**Ubuntu, Debian, Fedora에서 쓰는 AppImage, .deb, .rpm:** 에이전트, MCP 서버, 지식 베이스는 {app:cherry-studio}, 창에서 Ollama 모델을 관리하려면 {app:deepchat}, 단순한 클라이언트는 {app:chatbox}.',
+      '**자체 엔진이 있는 MIT 라이선스 무료 앱을 AppImage나 .deb로 설치하려면:** {app:greencube}.',
       '**Snap, AppImage 또는 pip 설치:** {app:pygpt}.',
       '**가정용 서버나 팀을 위한 채팅 페이지(Docker 또는 pip):** {app:open-webui}.',
       '**라이선스별, 실행 위치별 채팅 앱:** [오픈소스 채팅 앱](/power-local-llm/best-local-ai-chat-apps-open-source)과 [오프라인 채팅 앱](/power-local-llm/best-local-ai-chat-apps-offline) 목록. **다른 시스템:** [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone), [Android](/power-local-llm/best-local-llm-apps-android) 목록.',
@@ -90,6 +92,13 @@ export const copy: ListCopy = {
       skip: '내려받기 전에 패키지 종류를 확실히 알고 싶다면 건너뛰십시오. README는 x64용 AppImage를 언급하지만, [최신 릴리스 페이지](https://github.com/chatboxai/chatbox/releases/latest)에는 x86_64와 arm64용 .deb 패키지가 나와 있으므로, 릴리스를 열어 내 시스템에 맞는 파일을 고르십시오.',
     },
     {
+      slug: 'greencube',
+      role: '자체 엔진을 갖춘 무료 MIT 앱, AppImage와 .deb 제공',
+      bestFor: '자체 엔진이 있는 무료 앱',
+      why: '**GreenCube는 Windows와 Linux용 MIT 라이선스의 무료 데스크톱 AI 앱이며, 제작사 사이트에 따르면 AI를 한 번 내려받은 뒤에는 완전히 오프라인으로 동작합니다.** 이 내용은 [데이터 페이지](https://greencube.app/your-data)에 나와 있고, [다운로드 페이지](https://greencube.app/download)는 메모리 8GB를 안내하며 그래픽 카드가 필요 없다고 밝히고, [저장소](https://github.com/greencube-ai/greencube)는 MIT 라이선스이며, [v0.1.58 릴리스](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)에는 Linux용 AppImage와 .deb 패키지가 올라 있습니다.',
+      skip: 'Linux에서 이메일, Google, 예약 기능이 필요하다면 건너뛰세요. 제작사의 [연결 페이지](https://greencube.app/connections)는 이 기능들이 Linux에서는 아직 준비되지 않았다고 밝힙니다. 첫 실행에서는 수 GB 모델을 내려받고, 선택 사항인 웹 검색 스위치는 인터넷을 사용하므로 “실행 방식” 열을 확인하세요.',
+    },
+    {
       slug: 'pygpt',
       role: 'Snap, AppImage, pip로 설치하는 데스크톱 어시스턴트',
       bestFor: 'Snap, AppImage, pip 중 선택',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -150,9 +159,9 @@ export const copy: ListCopy = {
       { q: '이 채팅 앱 중 Flatpak으로 설치할 수 있는 것은 무엇입니까?', a: 'Alpaca와 Newelle은 각 README에 따르면 Flathub에서 설치하며, Jan의 Linux 안내도 Flathub의 Flatpak을 권장 방법으로 부릅니다. Open WebUI의 데스크톱 앱은 Linux 패키지 가운데 Flatpak을 꼽습니다. Cherry Studio, DeepChat, Chatbox는 AppImage, .deb, .rpm 파일을 안내합니다.' },
       { q: '이 채팅 앱을 쓰려면 Ollama가 필요합니까?', a: '앱마다 다릅니다. Jan은 자체 엔진으로 모델을 실행하고, Newelle은 Llama.cpp나 Ollama로 로컬 모델을 실행할 수 있으며, DeepChat은 Ollama 다운로드를 관리하고, Alpaca의 README는 Ollama 클라이언트라고 설명합니다. Chatbox와 Open WebUI는 주로 Ollama나 다른 서버, 키에 연결합니다. Ollama 자체는 [Linux용 전체 용도 목록](/power-local-llm/best-local-ai-apps-for-linux)에서 다룹니다.' },
       { q: '이 채팅 앱에 GPU나 특별한 드라이버가 필요합니까?', a: '앱마다 다르며 제작사의 표현도 서로 다릅니다. Jan의 안내는 NVIDIA 드라이버와 함께 제공되는 CUDA 13 엔진, Vulkan 대체를 언급하고, Open WebUI의 문서는 NVIDIA Container Toolkit이 필요한 CUDA 이미지를 설명하며 ROCm 이미지는 없다고 합니다. 이 목록을 위해 읽은 다른 페이지에는 드라이버 단계가 없으며, 이 페이지는 최소 사양을 정하지 않습니다.' },
-      { q: '이 채팅 앱은 Wayland와 X11에서 동작합니까?', a: '이 목록을 위해 읽은 제작사 페이지에는 8개 추천 중 어느 것도 Wayland나 X11 지원을 밝힌 곳이 없으므로, 이 페이지도 어느 쪽으로든 단정하지 않습니다. 전역 단축키 같은 기능에 의존하기 전에 각 프로젝트의 문서나 이슈 트래커에서 내 데스크톱 세션을 확인하십시오.' },
+      { q: '이 채팅 앱은 Wayland와 X11에서 동작합니까?', a: '이 목록을 위해 읽은 제작사 페이지에는 9개 추천 중 어느 것도 Wayland나 X11 지원을 밝힌 곳이 없으므로, 이 페이지도 어느 쪽으로든 단정하지 않습니다. 전역 단축키 같은 기능에 의존하기 전에 각 프로젝트의 문서나 이슈 트래커에서 내 데스크톱 세션을 확인하십시오.' },
       { q: '이 채팅 앱은 Linux에서 어떻게 업데이트합니까?', a: '설치 방법에 따라 다릅니다. Jan의 Flatpak은 Flathub로 업데이트되고, AppImage에는 업데이트 기능이 있으며, .deb에는 더 새로운 파일이 필요합니다. PyGPT의 README는 Snap에 sudo snap refresh를 안내합니다. 선택한 방법의 업데이트 절차는 제작사 페이지에서 확인하십시오.' },
-      { q: '이 Linux용 채팅 앱은 무료입니까?', a: '8개 모두 디렉터리 기록에는 무료로 올라 있으며, 표에는 각 라이선스가 표시됩니다. Open WebUI의 라이선스 페이지는 v0.6.6부터의 라이선스가 OSI가 승인한 오픈소스가 아니라고 밝히며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다. 호스팅 서비스 같은 선택적 유료 부분은 각 리뷰에서 확인하십시오.' },
+      { q: '이 Linux용 채팅 앱은 무료입니까?', a: '9개 모두 디렉터리 기록에는 무료로 올라 있으며, 표에는 각 라이선스가 표시됩니다. Open WebUI의 라이선스 페이지는 v0.6.6부터의 라이선스가 OSI가 승인한 오픈소스가 아니라고 밝히며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다. 호스팅 서비스 같은 선택적 유료 부분은 각 리뷰에서 확인하십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
   },
