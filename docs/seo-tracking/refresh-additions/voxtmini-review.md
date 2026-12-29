@@ -45,3 +45,31 @@
 - 확인한 최신 릴리스: 0.1.2(2026년 12월 25일 공개), 마지막 커밋은 2026년 12월 28일입니다.
 - 유의점: 0.1.2 버전이며 Apple 실리콘 Mac이 필요합니다. 문서에 언급된 받아쓰기 언어는 영어, 중국어, 일본어이고, 프로젝트 자체 페이지에는 Apple 및 원격 경로 일부를 아직 실제 Mac에서 확인하지 않았다고 나와 있습니다. 개인정보 관련 설명은 프로젝트 자체의 것이며 트래픽 검사로 확인하지 않았습니다.
 - [릴리스](https://github.com/hehehai/VoxtMini/releases) — 버전 0.1.2.
+
+## 2026-12-29 (vs HEAD)
+- https://actnow.dev/voxtmini
+- voice input in any Mac app
+- Press a shortcut in any app, speak, and the text appears where your cursor is; Transcribe, Translate and Rewrite run on local models by default and the code is free under Apache-2.0.
+- https://actnow.dev/voxtmini
+- VoxtMini Review: Free Local Voice Input for Your Mac
+- Latest release read: 0.1.2, 25 December 2026; last commit 29 December 2026.
+- Latest release read: 0.1.2, published on 25 December 2026; last commit 29 December 2026.
+- VoxtMini Test: Kostenlose lokale Spracheingabe für den Mac
+- Zuletzt gelesene Version: 0.1.2, 25. Dezember 2026; letzter Commit 29. Dezember 2026.
+- Zuletzt gelesene Version: 0.1.2, veröffentlicht am 25. Dezember 2026; letzter Commit 29. Dezember 2026.
+- Última versión leída: 0.1.2, 25 de diciembre de 2026; último commit 29 de diciembre de 2026.
+- Última versión leída: 0.1.2, publicada el 25 de diciembre de 2026; último commit 29 de diciembre de 2026.
+- Dernière version lue : 0.1.2, 25 décembre 2026 ; dernier commit 29 décembre 2026.
+- Dernière version lue : 0.1.2, publiée le 25 décembre 2026 ; dernier commit 29 décembre 2026.
+- 確認した最新リリース：0.1.2（2026年12月25日）。最新コミットは2026年12月29日です。
+- 確認した最新リリース：0.1.2（2026年12月25日公開）。最新コミットは2026年12月29日です。
+- VoxtMini 评测：Mac 本地语音输入，免费开源
+- 查阅的最新版本：0.1.2，2026年12月25日；最近一次提交为 2026年12月29日。
+- 查阅的最新版本：0.1.2，发布于 2026年12月25日；最近一次提交为 2026年12月29日。
+- Última versão lida: 0.1.2, 25 de dezembro de 2026; último commit 29 de dezembro de 2026.
+- Última versão lida: 0.1.2, publicada em 25 de dezembro de 2026; último commit 29 de dezembro de 2026.
+- مراجعة VoxtMini: إدخال صوتي محلي مجاني لنظام ماك
+- آخر إصدار اطلعنا عليه: 0.1.2، 25 ديسمبر 2026؛ وآخر إيداع في 29 ديسمبر 2026.
+- آخر إصدار اطلعنا عليه: 0.1.2، نُشر في 25 ديسمبر 2026؛ وآخر إيداع في 29 ديسمبر 2026.
+- 확인한 최신 릴리스: 0.1.2(2026년 12월 25일), 마지막 커밋은 2026년 12월 29일입니다.
+- 확인한 최신 릴리스: 0.1.2(2026년 12월 25일 공개), 마지막 커밋은 2026년 12월 29일입니다.

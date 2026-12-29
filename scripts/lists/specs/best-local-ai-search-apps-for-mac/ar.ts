@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'autorag',
       role: 'وكيل بحث واحد للملفات والبريد والدردشات',
       bestFor: 'الملفات مع أرشيفات البريد والدردشة',
-      why: '**AutoRAG وكيل بحث برخصة Apache-2.0 يجيب عن أسئلة حول ملفاتك وبريدك ودردشاتك مع ذكر المصادر، ويعمل تطبيق Dazzi المكتبي التابع له على أجهزة Mac.** يذكر [موقع Dazzi](https://dazziapp.com/) macOS 13 أو أحدث على Apple silicon، ويقرأ ملفات PDF بتعرّف ضوئي محلي على الحروف وملفات Office وMarkdown وبريد Apple Mail وThunderbird وأرشيفات من أدوات مثل Slack، ويتيح استخدام نماذج Dazzi أو مفتاح API الخاص بك أو نقطة وصول محلية من Ollama أو متوافقة مع OpenAI.',
+      why: '**AutoRAG وكيل بحث برخصة Apache-2.0 يجيب عن أسئلة حول ملفاتك وبريدك ودردشاتك مع ذكر المصادر، ويعمل تطبيق Dazzi المكتبي التابع له على أجهزة Mac.** يذكر [موقع Dazzi](https://dazziapp.com/) macOS 13 أو أحدث على Apple silicon، ويقرأ ملفات PDF وملفات Office وMarkdown وبريد Apple Mail وThunderbird وأرشيفات من أدوات مثل Slack، ويتيح استخدام نماذج Dazzi أو مفتاح API الخاص بك أو نقطة وصول محلية من Ollama أو متوافقة مع OpenAI.',
       skip: 'تجاوزه إن أردت أن يبقى كل شيء على Mac دون إعداد: يقول الموقع إن استعلامك والمقاطع المسترجعة تذهب إلى مزوّد النماذج الذي تختاره، ويصنّف عمود التشغيل AutoRAG على أنه هجين. يثبّت [المستودع](https://github.com/Marker-Inc-Korea/AutoRAG) نسخة سطر الأوامر عبر npm أو Bun ولا يذكر رخصة لتطبيق Dazzi نفسه.',
     },
     {

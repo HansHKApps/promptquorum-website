@@ -2292,7 +2292,7 @@
         "slug": "voxtmini-review",
         "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
         "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -6275,6 +6275,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+        "url": "/power-local-llm/refto-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voxtmini-review",
+        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+        "url": "/power-local-llm/voxtmini-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -6320,33 +6344,9 @@
         "url": "/power-local-llm/best-local-ai-apps-for-ipad",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-linux",
-        "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
-        "url": "/power-local-llm/best-local-ai-apps-for-linux",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-raspberry-pi",
-        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
-        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-windows",
-        "title": "Best Local AI Apps for Windows: 8 Picks for Chat, Images, Voice and Code",
-        "url": "/power-local-llm/best-local-ai-apps-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 574,
+    "totalCount": 573,
     "capped": true
   },
   "Piper TTS": {
@@ -8312,7 +8312,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "ComfyUI": {
@@ -12891,18 +12891,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "heard-review",
-        "title": "Heard Review: Free Means Building It From Source",
-        "url": "/power-local-llm/heard-review",
-        "dateModified": "2026-12-25",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "audiosmith-review",
-        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
-        "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-24",
+        "slug": "heard-review",
+        "title": "Heard Review: Free Means Building It From Source",
+        "url": "/power-local-llm/heard-review",
+        "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
@@ -13249,6 +13249,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-text-to-speech-apps-open-source",
         "title": "Best Open-Source Text-to-Speech Apps: 8 Picks by Licence, From MIT to AGPL",
         "url": "/power-local-llm/best-local-text-to-speech-apps-open-source",
@@ -13260,14 +13268,6 @@
         "slug": "local-ai-dictation-apps-compared",
         "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
         "url": "/power-local-llm/local-ai-dictation-apps-compared",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-speech-to-text-apps-compared",
-        "title": "Local AI Speech-to-Text Apps Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-speech-to-text-apps-compared",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
@@ -15253,10 +15253,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-dictation-apps-compared",
-        "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
-        "url": "/power-local-llm/local-ai-dictation-apps-compared",
-        "dateModified": "2026-12-26",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
         "tier": "mentioned"
       }
     ],
@@ -18386,7 +18386,7 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-24",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -25832,7 +25832,7 @@
         "slug": "dicta-actnow-review",
         "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
         "url": "/power-local-llm/dicta-actnow-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -29154,7 +29154,7 @@
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
         "url": "/power-local-llm/refto-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -50585,9 +50585,41 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dicta-actnow-review",
+        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+        "url": "/power-local-llm/dicta-actnow-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ghosty-notes-review",
         "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
         "url": "/power-local-llm/ghosty-notes-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+        "url": "/power-local-llm/refto-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voxtmini-review",
+        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+        "url": "/power-local-llm/voxtmini-review",
         "dateModified": "2026-12-29",
         "tier": "about"
       },
@@ -50620,38 +50652,6 @@
         "slug": "askbotty-review",
         "title": "AskBotty Review: 3 Free Messages a Day, iOS 18 Needed",
         "url": "/power-local-llm/askbotty-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "basil-review",
-        "title": "Basil Needs iOS 26 and Caps Free Use at 60 Minutes a Month",
-        "url": "/power-local-llm/basil-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cabin-ai-review",
-        "title": "Cabin AI Review: Free Offline AI Chat for iPhone",
-        "url": "/power-local-llm/cabin-ai-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "clearminutes-review",
-        "title": "Clearminutes Review: Free Meeting Notes With AI Summaries",
-        "url": "/power-local-llm/clearminutes-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "conjure-review",
-        "title": "Conjure Review: Local AI Images on iPhone and iPad",
-        "url": "/power-local-llm/conjure-review",
         "dateModified": "2026-12-26",
         "tier": "about"
       }

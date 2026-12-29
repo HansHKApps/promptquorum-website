@@ -1,7 +1,7 @@
 // Refto Review: Mac app (beta) that finds images, videos, audio, PDFs and web pages by content with AI models that, per the maker, run on the Mac
 // Slug: refto-review
 // Facts read 2026-12-22 from refto.one (home, pricing, download page, changelog, privacy policy "Last updated December 18, 2026", terms "Last updated November 22, 2026", about, docs: overview, local-ai-and-search, install-and-updates, for-agents) and actnow.dev. Re-read 2026-12-28 after the maker's correction (changelog, download page, privacy policy and terms, both "Last updated December 28, 2026"): optional Cloud AI (beta) added in 0.1.0-beta.22.
-// Stale-project warning is OFF: release 0.1.0-beta.22 on 2026-12-28 (the review date). No HQ flag: terms name the seller ActionNow, LLC but no country, address or governing law; the footer says only "Made by hehehai".
+// Stale-project warning is OFF: release 0.1.0-beta.23 on 2026-12-28 (download page and changelog re-read 2026-12-29: beta.23, 42.1 MB, prices and Cloud AI text unchanged; beta.23 adds plugin features, no Cloud AI change). No HQ flag: terms name the seller ActionNow, LLC but no country, address or governing law; the footer says only "Made by hehehai".
 // Locality 'hybrid' since 2026-12-28: the maker says the models run on the Mac by default and files, index and model output stay there; the optional Cloud AI (beta, off until sign-in + notice + switch-on, prepaid credits) sends scaled-down copies (512 px images, video keyframes, text excerpts) via the maker to Alibaba Cloud Model Studio, never the originals (privacy policy). Prices are in USD as printed ("Prices are in US dollars", terms); de/fr/es/ja/pt/ko carry the currency fallback note in the FAQ.
 // Not a chat or LLM-chat app, so no platform roundup entry (intake step 4b covers iPhone and Android chat apps; Refto is a Mac app).
 
@@ -10,20 +10,27 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    "originalSource": "https://refto.one",
+    "nugget": {
+      "angle": "find a file by what it shows or says",
+      "fact": "Refto keeps images, videos, audio, PDFs, documents and web pages in one library on your Mac and finds them by what they show and say, with the AI models running on the Mac by default.",
+      "sourceUrl": "https://refto.one/about",
+      "readDate": "2026-12-29"
+    },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-en.webp",
     "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
-    "seoTitle": "Refto Review: On-Device AI Search for Mac",
+    "seoTitle": "Refto Review: AI Search for Images, Videos and PDFs on Mac",
     "intro": "Refto is a Mac app from the maker ActNow that keeps images, videos, audio, PDFs, documents and web pages in one local library and finds them by what they show and say. According to the maker, the AI models run on the Mac by default and your files, their index and the model output stay there unless you turn on the optional Cloud AI (beta), which sends scaled-down copies of the items you choose, never the original files. It is a beta for Apple silicon with a 15-day free trial and a one-time paid licence. This review covers models, privacy, price and limits.",
     "metaDescription": "Refto is a Mac beta app that finds images, videos and PDFs by content. Per the maker, AI runs on the Mac; Cloud AI is optional. Price and privacy checked.",
     "twitterDescription": "Refto review: Mac beta app that finds images, videos, audio and PDFs by content with AI models that, per the maker, run on the Mac by default, with optional Cloud AI. Not hands-on tested.",
     "audience": "Mac users on Apple silicon who collect images, videos, audio and PDFs, want to find them by describing them with AI that runs on the Mac by default, and need the price, model, privacy and beta facts, including the optional Cloud AI.",
-    "readTime": "6 min read",
+    "readTime": "10 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -44,9 +51,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Closed source; 15-day free trial on each Mac, then a one-time licence. Cloud AI is optional and uses prepaid credits.",
           "macOS 15 or later on Apple silicon (M1 or later); Windows is listed as in development.",
-          "Latest release read: 0.1.0-beta.22, published on 28 December 2026."
+          "Latest release read: 0.1.0-beta.23, published on 28 December 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -107,11 +114,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "You collect items into a library, Refto downloads its models once and indexes them, and you search by describing an item, dropping in a picture or typing words found inside it. According to the maker, nothing is uploaded unless you turn on the optional Cloud AI; the privacy policy lists trial and licence checks, updates, model downloads, fetching the pages you save and Cloud AI as the times the app goes online."
+            "text": "You collect items into a library, Refto downloads its models once and indexes them, and you search by describing an item, dropping in a picture or typing words found inside it. According to the maker, nothing is uploaded unless you turn on the optional Cloud AI; the privacy policy lists trial and licence checks, updates, model downloads, fetching the pages you save, anonymous plugin install counts (which you can turn off) and Cloud AI as the times the app goes online."
           }
         ],
         "items": [
-          "Beta 0.1.0-beta.22 (28 December 2026) for Apple silicon Macs on macOS 15 or later; Windows is listed as in development.",
+          "Beta 0.1.0-beta.23 (28 December 2026) for Apple silicon Macs on macOS 15 or later; Windows is listed as in development.",
           "According to the policy, the optional Cloud AI (beta) is off until you sign in, accept a notice and turn it on; it uses prepaid credits and sends only scaled-down copies of the items you choose, not the originals.",
           "Closed source; 15-day free trial on each Mac, then a one-time licence listed at $12.99 for 2 Macs or $16.99 for 3 Macs, updates included.",
           "The default model pack is about 1.3 GB, with optional speech-to-text and vision packs; the maker says search works offline once the models are downloaded.",
@@ -170,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Refto": "0.1.0-beta.22 (beta)"
+            "Refto": "0.1.0-beta.23 (beta)"
           },
           {
             "Attribute": "Released",
@@ -219,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Models and Search",
         "content": [
           "**Refto organises its on-device AI into three packs: Basic (about 1.3 GB, the default), Search (about 0.7 GB more, adds speech-to-text) and Vision (about 1.7 GB more, an optional vision-language model).** According to the docs, the Basic pack uses Apple Vision, which is built into macOS, plus a multimodal embedding model; the maker recommends 16 GB or more of memory if you enable the Search pack.",
-          "The maker names no individual models, and PromptQuorum did not install the app or run them. The terms say each downloaded model has its own licence, shown in the app settings."
+          "The maker's Mac documentation names no individual models (its changelog names three, but only for the Windows engine that is still in development), and PromptQuorum did not install the app or run them. The terms say each downloaded model has its own licence, shown in the app settings."
         ],
         "columns": [
           "Part",
@@ -260,7 +267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy, Network and Agents",
         "content": [
-          "**According to the maker, files, their index and what the models make of them stay on the Mac, and the Mac app has no analytics; the one exception is the optional Cloud AI (beta).** The privacy policy lists the cases in which the app goes online; PromptQuorum did not inspect network traffic or verify these statements."
+          "**According to the maker, files, their index and what the models make of them stay on the Mac, and the Mac app has no analytics beyond anonymous plugin install counts, which you can turn off; the one exception is the optional Cloud AI (beta).** The privacy policy lists the cases in which the app goes online; PromptQuorum did not inspect network traffic or verify these statements."
         ],
         "items": [
           "Trial and licence: the app contacts the maker about once a week, sending its version, the Mac's name and model, the macOS version and a hashed hardware identifier; the policy says nothing about your files or how you use the app is sent.",
@@ -342,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Refto suits Apple-silicon Mac users on macOS 15 or later who collect images, videos, audio and PDFs, want to find them by describing them, and accept a closed-source beta with a one-time licence after a 15-day trial.",
-          "The reservations: it is beta software the terms provide as is, the installer needs a free account, there is no Windows or Intel Mac build, the maker names no models, the trial and licence checks contact the maker weekly, the privacy and local-processing statements are the maker's own, the optional Cloud AI sends scaled-down copies of chosen items to a cloud service once you turn it on, and PromptQuorum did not test the app hands-on."
+          "The reservations: it is beta software the terms provide as is, the installer needs a free account, there is no Windows or Intel Mac build, the maker's Mac pages name no models, the trial and licence checks contact the maker weekly, the privacy and local-processing statements are the maker's own, the optional Cloud AI sends scaled-down copies of chosen items to a cloud service once you turn it on, and PromptQuorum did not test the app hands-on."
         ]
       },
       "sources": {
@@ -376,7 +383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-de.webp",
@@ -386,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Refto ist eine Mac-Beta-App, die Bilder, Videos und PDFs nach Inhalt findet. Laut Hersteller läuft die KI auf dem Mac, Cloud AI optional. Preis geprüft.",
     "twitterDescription": "Refto im Test: Mac-Beta-App, die Bilder, Videos, Audio und PDFs nach Inhalt findet; laut Hersteller läuft die KI standardmäßig auf dem Mac, Cloud AI optional. Nicht praktisch getestet.",
     "audience": "Mac-Nutzer mit Apple Silicon, die Bilder, Videos, Audiodateien und PDFs sammeln, sie per Beschreibung mit einer KI wiederfinden wollen, die standardmäßig auf dem Mac läuft, und Fakten zu Preis, Modell, Datenschutz, Beta-Status und zur optionalen Cloud AI brauchen.",
-    "readTime": "6 Min. Lesezeit",
+    "readTime": "10 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -407,9 +414,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Closed Source; 15 Tage kostenlos testen pro Mac, danach eine einmalige Lizenz. Cloud AI ist optional und verbraucht vorausbezahlte Credits.",
           "macOS 15 oder neuer auf Apple Silicon (M1 oder neuer); Windows ist als in Entwicklung aufgeführt.",
-          "Zuletzt gelesenes Release: 0.1.0-beta.22 vom 28. Dezember 2026."
+          "Zuletzt gelesenes Release: 0.1.0-beta.23 vom 28. Dezember 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -470,11 +477,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Sie sammeln Inhalte in einer Bibliothek, Refto lädt seine Modelle einmalig und indiziert sie, und Sie suchen, indem Sie einen Inhalt beschreiben, ein Bild hineinziehen oder Wörter eintippen, die darin vorkommen. Laut Hersteller wird nichts hochgeladen, solange Sie die optionale Cloud AI nicht einschalten; die Datenschutzerklärung nennt Test- und Lizenzprüfungen, Updates, Modell-Downloads, den Abruf gespeicherter Webseiten und Cloud AI als die Fälle, in denen die App online geht."
+            "text": "Sie sammeln Inhalte in einer Bibliothek, Refto lädt seine Modelle einmalig und indiziert sie, und Sie suchen, indem Sie einen Inhalt beschreiben, ein Bild hineinziehen oder Wörter eintippen, die darin vorkommen. Laut Hersteller wird nichts hochgeladen, solange Sie die optionale Cloud AI nicht einschalten; die Datenschutzerklärung nennt Test- und Lizenzprüfungen, Updates, Modell-Downloads, den Abruf gespeicherter Webseiten, anonyme Zählungen von Plugin-Installationen (abschaltbar) und Cloud AI als die Fälle, in denen die App online geht."
           }
         ],
         "items": [
-          "Beta 0.1.0-beta.22 (28. Dezember 2026) für Macs mit Apple Silicon ab macOS 15; Windows ist als in Entwicklung aufgeführt.",
+          "Beta 0.1.0-beta.23 (28. Dezember 2026) für Macs mit Apple Silicon ab macOS 15; Windows ist als in Entwicklung aufgeführt.",
           "Laut Richtlinie ist die optionale Cloud AI (Beta) aus, bis Sie sich anmelden, einen Hinweis akzeptieren und sie einschalten; sie verbraucht vorausbezahlte Credits und sendet nur verkleinerte Kopien der gewählten Inhalte, nicht die Originale.",
           "Closed Source; 15 Tage kostenlos testen pro Mac, danach eine einmalige Lizenz, die mit 12,99 $ für 2 Macs oder 16,99 $ für 3 Macs angegeben ist, Updates inklusive.",
           "Das Standard-Modellpaket ist etwa 1,3 GB groß, dazu optionale Pakete für Spracherkennung und Bildverständnis; laut Hersteller funktioniert die Suche offline, sobald die Modelle geladen sind.",
@@ -533,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Refto": "0.1.0-beta.22 (Beta)"
+            "Refto": "0.1.0-beta.23 (Beta)"
           },
           {
             "Merkmal": "Veröffentlicht",
@@ -582,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelle und Suche",
         "content": [
           "**Refto gliedert seine KI auf dem Gerät in drei Pakete: Basic (etwa 1,3 GB, Standard), Search (etwa 0,7 GB zusätzlich, ergänzt Spracherkennung) und Vision (etwa 1,7 GB zusätzlich, ein optionales Bild-Sprach-Modell).** Laut Dokumentation nutzt das Basic-Paket Apple Vision, das in macOS eingebaut ist, plus ein multimodales Embedding-Modell; bei aktiviertem Search-Paket empfiehlt der Hersteller mindestens 16 GB Arbeitsspeicher.",
-          "Der Hersteller nennt keine einzelnen Modelle, und PromptQuorum hat die App weder installiert noch die Modelle ausgeführt. Laut Nutzungsbedingungen hat jedes geladene Modell eine eigene Lizenz, die in den App-Einstellungen angezeigt wird."
+          "Die Mac-Dokumentation des Herstellers nennt keine einzelnen Modelle (sein Änderungsprotokoll nennt drei, aber nur für die noch in Entwicklung befindliche Windows-Engine), und PromptQuorum hat die App weder installiert noch die Modelle ausgeführt. Laut Nutzungsbedingungen hat jedes geladene Modell eine eigene Lizenz, die in den App-Einstellungen angezeigt wird."
         ],
         "columns": [
           "Teil",
@@ -623,7 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz, Netzwerk und Agenten",
         "content": [
-          "**Laut Hersteller bleiben Dateien, ihr Index und das, was die Modelle daraus machen, auf dem Mac, und die Mac-App enthält keine Analytics; die einzige Ausnahme ist die optionale Cloud AI (Beta).** Die Datenschutzerklärung führt die Fälle auf, in denen die App online geht; PromptQuorum hat den Netzwerkverkehr nicht geprüft und diese Aussagen nicht verifiziert."
+          "**Laut Hersteller bleiben Dateien, ihr Index und das, was die Modelle daraus machen, auf dem Mac, und die Mac-App enthält keine Analytics außer anonymen Zählungen von Plugin-Installationen, die sich abschalten lassen; die einzige Ausnahme ist die optionale Cloud AI (Beta).** Die Datenschutzerklärung führt die Fälle auf, in denen die App online geht; PromptQuorum hat den Netzwerkverkehr nicht geprüft und diese Aussagen nicht verifiziert."
         ],
         "items": [
           "Test und Lizenz: Die App kontaktiert den Hersteller etwa einmal pro Woche und sendet Version, Namen und Modell des Macs, die macOS-Version und eine gehashte Hardware-Kennung; laut Erklärung wird nichts über Ihre Dateien oder Ihre Nutzung gesendet.",
@@ -705,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Refto eignet sich für Mac-Nutzer mit Apple Silicon ab macOS 15, die Bilder, Videos, Audiodateien und PDFs sammeln, sie per Beschreibung wiederfinden wollen und eine Closed-Source-Beta mit einmaliger Lizenz nach 15 Tagen Testphase akzeptieren.",
-          "Die Vorbehalte: Es ist Beta-Software, die laut Nutzungsbedingungen ohne Gewähr bereitgestellt wird, der Installer braucht ein kostenloses Konto, es gibt keinen Windows- oder Intel-Mac-Build, der Hersteller nennt keine Modelle, Test- und Lizenzprüfungen kontaktieren den Hersteller wöchentlich, die Aussagen zu Datenschutz und lokaler Verarbeitung stammen vom Hersteller selbst, die optionale Cloud AI sendet nach dem Einschalten verkleinerte Kopien gewählter Inhalte an einen Cloud-Dienst, und PromptQuorum hat die App nicht praktisch getestet."
+          "Die Vorbehalte: Es ist Beta-Software, die laut Nutzungsbedingungen ohne Gewähr bereitgestellt wird, der Installer braucht ein kostenloses Konto, es gibt keinen Windows- oder Intel-Mac-Build, die Mac-Seiten des Herstellers nennen keine Modelle, Test- und Lizenzprüfungen kontaktieren den Hersteller wöchentlich, die Aussagen zu Datenschutz und lokaler Verarbeitung stammen vom Hersteller selbst, die optionale Cloud AI sendet nach dem Einschalten verkleinerte Kopien gewählter Inhalte an einen Cloud-Dienst, und PromptQuorum hat die App nicht praktisch getestet."
         ]
       },
       "sources": {
@@ -739,17 +746,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-es.webp",
     "title": "Reseña de Refto: búsqueda con IA en el dispositivo para imágenes, vídeos y PDF en Mac",
-    "seoTitle": "Reseña de Refto: búsqueda con IA en Mac",
+    "seoTitle": "Reseña de Refto: búsqueda con IA de imágenes y PDF en Mac",
     "intro": "Refto es una app para Mac del desarrollador ActNow que reúne imágenes, vídeos, audios, PDF, documentos y páginas web en una biblioteca local y los encuentra por lo que muestran y dicen. Según el desarrollador, los modelos de IA se ejecutan por defecto en el Mac y tus archivos, su índice y lo que generan los modelos se quedan allí salvo que actives la función opcional Cloud AI (beta), que envía copias reducidas de los elementos que eliges, nunca los archivos originales. Es una beta para Apple silicon con 15 días de prueba gratuita y una licencia de pago único. Esta reseña cubre modelos, privacidad, precio y límites.",
     "metaDescription": "Refto es una app beta para Mac que encuentra imágenes, vídeos y PDF por contenido; según el desarrollador, la IA se ejecuta en el Mac. Cloud AI, opcional.",
     "twitterDescription": "Reseña de Refto: app beta para Mac que encuentra imágenes, vídeos, audios y PDF por contenido; según el desarrollador, la IA corre por defecto en el Mac, Cloud AI opcional. Sin pruebas prácticas.",
     "audience": "Usuarios de Mac con Apple silicon que reúnen imágenes, vídeos, audios y PDF, quieren encontrarlos describiéndolos con una IA que se ejecuta por defecto en el Mac y necesitan los datos de precio, modelos, privacidad, estado beta y la Cloud AI opcional.",
-    "readTime": "6 min de lectura",
+    "readTime": "10 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -770,9 +777,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Código cerrado; 15 días de prueba gratuita en cada Mac y después una licencia de pago único. Cloud AI es opcional y consume créditos de prepago.",
           "macOS 15 o posterior en Apple silicon (M1 o posterior); Windows figura como en desarrollo.",
-          "Última versión leída: 0.1.0-beta.22, publicada el 28 de diciembre de 2026."
+          "Última versión leída: 0.1.0-beta.23, publicada el 28 de diciembre de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -833,11 +840,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Reúnes elementos en una biblioteca, Refto descarga sus modelos una vez y los indexa, y buscas describiendo un elemento, soltando una imagen o escribiendo palabras que aparecen dentro. Según el desarrollador, no se sube nada salvo que actives la Cloud AI opcional; la política de privacidad enumera las comprobaciones de prueba y licencia, las actualizaciones, la descarga de modelos, la obtención de las páginas que guardas y la Cloud AI como los casos en que la app se conecta."
+            "text": "Reúnes elementos en una biblioteca, Refto descarga sus modelos una vez y los indexa, y buscas describiendo un elemento, soltando una imagen o escribiendo palabras que aparecen dentro. Según el desarrollador, no se sube nada salvo que actives la Cloud AI opcional; la política de privacidad enumera las comprobaciones de prueba y licencia, las actualizaciones, la descarga de modelos, la obtención de las páginas que guardas, los recuentos anónimos de instalaciones de plugins (que puedes desactivar) y la Cloud AI como los casos en que la app se conecta."
           }
         ],
         "items": [
-          "Beta 0.1.0-beta.22 (28 de diciembre de 2026) para Mac con Apple silicon y macOS 15 o posterior; Windows figura como en desarrollo.",
+          "Beta 0.1.0-beta.23 (28 de diciembre de 2026) para Mac con Apple silicon y macOS 15 o posterior; Windows figura como en desarrollo.",
           "Según la política, la Cloud AI opcional (beta) está desactivada hasta que inicias sesión, aceptas un aviso y la activas; consume créditos de prepago y envía solo copias reducidas de los elementos que eliges, no los originales.",
           "Código cerrado; 15 días de prueba gratuita en cada Mac y después una licencia de pago único indicada en 12,99 $ para 2 Mac o 16,99 $ para 3 Mac, con actualizaciones incluidas.",
           "El paquete de modelos por defecto ocupa unos 1,3 GB, con paquetes opcionales de voz a texto y de visión; el desarrollador dice que la búsqueda funciona sin conexión una vez descargados los modelos.",
@@ -896,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Refto": "0.1.0-beta.22 (beta)"
+            "Refto": "0.1.0-beta.23 (beta)"
           },
           {
             "Atributo": "Publicada",
@@ -945,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos y búsqueda",
         "content": [
           "**Refto organiza su IA en el dispositivo en tres paquetes: Basic (unos 1,3 GB, por defecto), Search (unos 0,7 GB más, añade voz a texto) y Vision (unos 1,7 GB más, un modelo de visión y lenguaje opcional).** Según la documentación, el paquete Basic usa Apple Vision, integrado en macOS, y un modelo de embeddings multimodal; el desarrollador recomienda 16 GB o más de memoria si activas el paquete Search.",
-          "El desarrollador no nombra modelos concretos y PromptQuorum no instaló la app ni ejecutó los modelos. Según los términos, cada modelo descargado tiene su propia licencia, que se muestra en los ajustes de la app."
+          "La documentación del desarrollador para Mac no nombra modelos concretos (su registro de cambios nombra tres, pero solo para el motor de Windows, que sigue en desarrollo) y PromptQuorum no instaló la app ni ejecutó los modelos. Según los términos, cada modelo descargado tiene su propia licencia, que se muestra en los ajustes de la app."
         ],
         "columns": [
           "Parte",
@@ -986,7 +993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad, red y agentes",
         "content": [
-          "**Según el desarrollador, los archivos, su índice y lo que generan los modelos se quedan en el Mac, y la app para Mac no incluye analítica; la única excepción es la Cloud AI opcional (beta).** La política de privacidad enumera los casos en que la app se conecta; PromptQuorum no inspeccionó el tráfico de red ni verificó estas afirmaciones."
+          "**Según el desarrollador, los archivos, su índice y lo que generan los modelos se quedan en el Mac, y la app para Mac no incluye analítica salvo recuentos anónimos de instalaciones de plugins que puedes desactivar; la única excepción es la Cloud AI opcional (beta).** La política de privacidad enumera los casos en que la app se conecta; PromptQuorum no inspeccionó el tráfico de red ni verificó estas afirmaciones."
         ],
         "items": [
           "Prueba y licencia: la app contacta con el desarrollador una vez por semana aproximadamente y envía su versión, el nombre y el modelo del Mac, la versión de macOS y un identificador de hardware con hash; según la política, no se envía nada sobre tus archivos ni sobre cómo usas la app.",
@@ -1068,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Refto encaja con usuarios de Mac con Apple silicon y macOS 15 o posterior que reúnen imágenes, vídeos, audios y PDF, quieren encontrarlos describiéndolos y aceptan una beta de código cerrado con licencia única tras 15 días de prueba.",
-          "Las reservas: es software beta que los términos ofrecen tal cual, el instalador requiere una cuenta gratuita, no hay versión para Windows ni para Mac con Intel, el desarrollador no nombra los modelos, las comprobaciones de prueba y licencia contactan con él cada semana, las afirmaciones de privacidad y de procesamiento local son suyas, la Cloud AI opcional envía copias reducidas de los elementos elegidos a un servicio en la nube una vez que la activas y PromptQuorum no probó la app en la práctica."
+          "Las reservas: es software beta que los términos ofrecen tal cual, el instalador requiere una cuenta gratuita, no hay versión para Windows ni para Mac con Intel, las páginas del desarrollador para Mac no nombran los modelos, las comprobaciones de prueba y licencia contactan con él cada semana, las afirmaciones de privacidad y de procesamiento local son suyas, la Cloud AI opcional envía copias reducidas de los elementos elegidos a un servicio en la nube una vez que la activas y PromptQuorum no probó la app en la práctica."
         ]
       },
       "sources": {
@@ -1102,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-fr.webp",
@@ -1112,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Refto est une appli Mac en bêta qui retrouve images, vidéos et PDF par leur contenu ; selon l’éditeur, l’IA s’exécute sur le Mac. Cloud AI est facultative.",
     "twitterDescription": "Test de Refto : appli Mac en bêta qui retrouve images, vidéos, audio et PDF par leur contenu ; selon l’éditeur, l’IA tourne par défaut sur le Mac, Cloud AI facultative. Non testée en pratique.",
     "audience": "Utilisateurs de Mac avec Apple silicon qui rassemblent images, vidéos, fichiers audio et PDF, veulent les retrouver en les décrivant avec une IA qui s’exécute par défaut sur le Mac et ont besoin des faits sur le prix, les modèles, la confidentialité, le statut bêta et la Cloud AI facultative.",
-    "readTime": "6 min de lecture",
+    "readTime": "10 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -1133,9 +1140,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Code fermé ; 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique. Cloud AI est facultative et consomme des crédits prépayés.",
           "macOS 15 ou ultérieur sur Apple silicon (M1 ou ultérieur) ; Windows est indiqué comme en développement.",
-          "Dernière version lue : 0.1.0-beta.22, publiée le 28 décembre 2026."
+          "Dernière version lue : 0.1.0-beta.23, publiée le 28 décembre 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -1196,11 +1203,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Vous rassemblez des éléments dans une bibliothèque, Refto télécharge ses modèles une fois et les indexe, et vous cherchez en décrivant un élément, en déposant une image ou en tapant des mots qu’il contient. Selon l’éditeur, rien n’est envoyé en ligne sauf si vous activez la Cloud AI facultative ; la politique de confidentialité cite les vérifications d’essai et de licence, les mises à jour, le téléchargement des modèles, la récupération des pages enregistrées et la Cloud AI comme les cas où l’appli se connecte."
+            "text": "Vous rassemblez des éléments dans une bibliothèque, Refto télécharge ses modèles une fois et les indexe, et vous cherchez en décrivant un élément, en déposant une image ou en tapant des mots qu’il contient. Selon l’éditeur, rien n’est envoyé en ligne sauf si vous activez la Cloud AI facultative ; la politique de confidentialité cite les vérifications d’essai et de licence, les mises à jour, le téléchargement des modèles, la récupération des pages enregistrées, les comptages anonymes d’installations de plugins (désactivables) et la Cloud AI comme les cas où l’appli se connecte."
           }
         ],
         "items": [
-          "Bêta 0.1.0-beta.22 (28 décembre 2026) pour les Mac Apple silicon sous macOS 15 ou ultérieur ; Windows est indiqué comme en développement.",
+          "Bêta 0.1.0-beta.23 (28 décembre 2026) pour les Mac Apple silicon sous macOS 15 ou ultérieur ; Windows est indiqué comme en développement.",
           "Selon la politique, la Cloud AI facultative (bêta) est désactivée tant que vous ne vous connectez pas, n’acceptez pas un avis et ne l’activez pas ; elle consomme des crédits prépayés et n’envoie que des copies réduites des éléments choisis, pas les originaux.",
           "Code fermé ; 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique indiquée à 12,99 $ pour 2 Mac ou 16,99 $ pour 3 Mac, mises à jour incluses.",
           "Le pack de modèles par défaut pèse environ 1,3 Go, avec des packs optionnels de reconnaissance vocale et de vision ; l’éditeur dit que la recherche fonctionne hors ligne une fois les modèles téléchargés.",
@@ -1259,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribut": "Version",
-            "Refto": "0.1.0-beta.22 (bêta)"
+            "Refto": "0.1.0-beta.23 (bêta)"
           },
           {
             "Attribut": "Publiée",
@@ -1308,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modèles et recherche",
         "content": [
           "**Refto répartit son IA sur l’appareil en trois packs : Basic (environ 1,3 Go, par défaut), Search (environ 0,7 Go de plus, ajoute la reconnaissance vocale) et Vision (environ 1,7 Go de plus, un modèle vision-langage optionnel).** Selon la documentation, le pack Basic utilise Apple Vision, intégré à macOS, et un modèle d’embeddings multimodal ; l’éditeur recommande 16 Go de mémoire ou plus si vous activez le pack Search.",
-          "L’éditeur ne nomme aucun modèle et PromptQuorum n’a ni installé l’appli ni exécuté les modèles. Selon les conditions, chaque modèle téléchargé a sa propre licence, affichée dans les réglages de l’appli."
+          "La documentation de l’éditeur pour Mac ne nomme aucun modèle (son journal des modifications en nomme trois, mais seulement pour le moteur Windows, encore en développement) et PromptQuorum n’a ni installé l’appli ni exécuté les modèles. Selon les conditions, chaque modèle téléchargé a sa propre licence, affichée dans les réglages de l’appli."
         ],
         "columns": [
           "Élément",
@@ -1349,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité, réseau et agents",
         "content": [
-          "**Selon l’éditeur, les fichiers, leur index et ce que les modèles en tirent restent sur le Mac, et l’appli Mac ne contient aucune analyse d’usage ; la seule exception est la Cloud AI facultative (bêta).** La politique de confidentialité énumère les cas où l’appli se connecte ; PromptQuorum n’a pas inspecté le trafic réseau ni vérifié ces affirmations."
+          "**Selon l’éditeur, les fichiers, leur index et ce que les modèles en tirent restent sur le Mac, et l’appli Mac ne contient aucune analyse d’usage, hormis des comptages anonymes d’installations de plugins que vous pouvez désactiver ; la seule exception est la Cloud AI facultative (bêta).** La politique de confidentialité énumère les cas où l’appli se connecte ; PromptQuorum n’a pas inspecté le trafic réseau ni vérifié ces affirmations."
         ],
         "items": [
           "Essai et licence : l’appli contacte l’éditeur environ une fois par semaine et envoie sa version, le nom et le modèle du Mac, la version de macOS et un identifiant matériel haché ; selon la politique, rien sur vos fichiers ni sur votre usage n’est envoyé.",
@@ -1431,7 +1438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Refto convient aux utilisateurs de Mac Apple silicon sous macOS 15 ou ultérieur qui rassemblent images, vidéos, fichiers audio et PDF, veulent les retrouver en les décrivant et acceptent une bêta à code fermé, avec licence unique après 15 jours d’essai.",
-          "Les réserves : c’est un logiciel bêta que les conditions fournissent tel quel, l’installeur exige un compte gratuit, il n’existe pas de version Windows ni Mac Intel, l’éditeur ne nomme pas les modèles, les vérifications d’essai et de licence contactent l’éditeur chaque semaine, les affirmations sur la confidentialité et le traitement local sont celles de l’éditeur, la Cloud AI facultative envoie des copies réduites des éléments choisis à un service cloud dès que vous l’activez, et PromptQuorum n’a pas testé l’appli en pratique."
+          "Les réserves : c’est un logiciel bêta que les conditions fournissent tel quel, l’installeur exige un compte gratuit, il n’existe pas de version Windows ni Mac Intel, les pages de l’éditeur pour Mac ne nomment pas les modèles, les vérifications d’essai et de licence contactent l’éditeur chaque semaine, les affirmations sur la confidentialité et le traitement local sont celles de l’éditeur, la Cloud AI facultative envoie des copies réduites des éléments choisis à un service cloud dès que vous l’activez, et PromptQuorum n’a pas testé l’appli en pratique."
         ]
       },
       "sources": {
@@ -1465,17 +1472,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-ja.webp",
     "title": "Refto レビュー：Macで画像・動画・PDFを探す端末内AI検索",
-    "seoTitle": "Refto レビュー：Macの端末内AI検索",
+    "seoTitle": "Refto レビュー：Macで画像・動画・PDFをAI検索",
     "intro": "Reftoは、メーカーActNowが提供するMacアプリで、画像、動画、音声、PDF、文書、ウェブページを1つのローカルライブラリにまとめ、写っている内容や話している内容で探せます。メーカーによると、AIモデルは標準でMac上で動作し、ファイル、そのインデックス、モデルの出力は、任意機能のCloud AI（ベータ）をオンにしない限りMacに残ります。Cloud AIは選んだアイテムの縮小コピーを送信し、元のファイルは送りません。Apple silicon向けのベータ版で、15日間の無料試用のあとは買い切りライセンスです。このレビューではモデル、プライバシー、価格、制限を扱います。",
     "metaDescription": "ReftoはMac向けのベータ版アプリで、画像・動画・PDFを内容で検索します。メーカーによるとAIはMac上で動作し、Cloud AIは任意です。価格とプライバシーを確認済み。",
     "twitterDescription": "Reftoレビュー：画像・動画・音声・PDFを内容で探すMacのベータ版アプリ。メーカーによるとAIモデルは標準でMac上で動作し、Cloud AIは任意。実機検証なし。",
     "audience": "画像、動画、音声、PDFを集めていて、標準でMac上で動作するAIを使い、内容を説明して探したいApple silicon搭載Macのユーザーで、価格、モデル、プライバシー、ベータ版の事実と任意のCloud AIについて知りたい方。",
-    "readTime": "6分で読める",
+    "readTime": "10分で読める",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -1496,9 +1503,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "クローズドソース。各Macで15日間無料で試用でき、その後は買い切りライセンスです。Cloud AIは任意で、前払いのクレジットを消費します。",
           "Apple silicon（M1以降）のmacOS 15以降が必要です。Windowsは開発中と記載されています。",
-          "確認した最新リリース：2026年12月28日公開の0.1.0-beta.22。"
+          "確認した最新リリース：2026年12月28日公開の0.1.0-beta.23。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -1559,11 +1566,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "アイテムをライブラリに集めると、Reftoがモデルを一度ダウンロードしてインデックスを作成します。アイテムの内容を説明する、画像をドロップする、中に含まれる言葉を入力するといった方法で探せます。メーカーによると、任意のCloud AIをオンにしない限り何もアップロードされず、プライバシーポリシーは、試用・ライセンスの確認、アップデート、モデルのダウンロード、保存したページの取得、Cloud AIをアプリがオンラインになる場合として挙げています。"
+            "text": "アイテムをライブラリに集めると、Reftoがモデルを一度ダウンロードしてインデックスを作成します。アイテムの内容を説明する、画像をドロップする、中に含まれる言葉を入力するといった方法で探せます。メーカーによると、任意のCloud AIをオンにしない限り何もアップロードされず、プライバシーポリシーは、試用・ライセンスの確認、アップデート、モデルのダウンロード、保存したページの取得、プラグインのインストール数の匿名集計（オフにできます）、Cloud AIをアプリがオンラインになる場合として挙げています。"
           }
         ],
         "items": [
-          "macOS 15以降のApple silicon搭載Mac向けのベータ版0.1.0-beta.22（2026年12月28日）。Windowsは開発中と記載されています。",
+          "macOS 15以降のApple silicon搭載Mac向けのベータ版0.1.0-beta.23（2026年12月28日）。Windowsは開発中と記載されています。",
           "ポリシーによると、任意のCloud AI（ベータ）は、サインインして通知に同意し、オンにするまで無効です。前払いのクレジットを消費し、選んだアイテムの縮小コピーだけを送信し、元のファイルは送りません。",
           "クローズドソース。各Macで15日間無料で試用でき、その後は2台用$12.99または3台用$16.99と記載された買い切りライセンスで、アップデートは含まれます。",
           "標準のモデルパックは約1.3 GBで、音声認識と画像理解のオプションパックがあります。メーカーによると、モデルをダウンロードしたあとは検索をオフラインで使えます。",
@@ -1622,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Refto": "0.1.0-beta.22（ベータ）"
+            "Refto": "0.1.0-beta.23（ベータ）"
           },
           {
             "項目": "公開日",
@@ -1671,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "モデルと検索",
         "content": [
           "**Reftoは端末内AIを3つのパックに分けています。Basic（約1.3 GB、標準）、Search（約0.7 GB追加、音声認識を追加）、Vision（約1.7 GB追加、オプションの視覚言語モデル）です。** ドキュメントによると、BasicパックにはmacOSに組み込まれたApple Visionとマルチモーダルの埋め込みモデルが含まれ、Searchパックを有効にする場合、メーカーは16 GB以上のメモリを推奨しています。",
-          "メーカーは個々のモデル名を挙げておらず、PromptQuorumはアプリをインストールしてモデルを動かしてはいません。利用規約によると、ダウンロードされる各モデルには固有のライセンスがあり、アプリの設定に表示されます。"
+          "メーカーのMac向け資料は個々のモデル名を挙げておらず（変更履歴には3つのモデル名がありますが、開発中のWindows版エンジン向けのみです）、PromptQuorumはアプリをインストールしてモデルを動かしてはいません。利用規約によると、ダウンロードされる各モデルには固有のライセンスがあり、アプリの設定に表示されます。"
         ],
         "columns": [
           "項目",
@@ -1712,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシー、通信、エージェント",
         "content": [
-          "**メーカーによると、ファイル、そのインデックス、モデルが生成した内容はMacに残り、Mac版アプリに解析機能はありません。例外は任意のCloud AI（ベータ）だけです。** プライバシーポリシーにはアプリがオンラインになる場合が列挙されています。PromptQuorumは通信内容を検査しておらず、これらの説明も検証していません。"
+          "**メーカーによると、ファイル、そのインデックス、モデルが生成した内容はMacに残り、Mac版アプリに解析機能はなく、あるのは任意でオフにできるプラグインのインストール数の匿名集計だけです。例外は任意のCloud AI（ベータ）だけです。** プライバシーポリシーにはアプリがオンラインになる場合が列挙されています。PromptQuorumは通信内容を検査しておらず、これらの説明も検証していません。"
         ],
         "items": [
           "試用とライセンス：アプリは週に1回ほどメーカーと通信し、アプリのバージョン、Macの名前とモデル、macOSのバージョン、ハッシュ化したハードウェア識別子を送ります。ポリシーによると、ファイルや使い方に関する情報は送られません。",
@@ -1794,7 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Reftoは、macOS 15以降のApple silicon搭載Macで画像、動画、音声、PDFを集め、内容を説明して探したい人に向いています。クローズドソースのベータ版と、15日間の試用後の買い切りライセンスを受け入れられる人が対象です。",
-          "留意点：利用規約は現状有姿で提供されるベータ版ソフトウェアとしていること、インストーラーのダウンロードに無料アカウントが必要なこと、WindowsおよびIntel Mac向けのビルドがないこと、メーカーがモデル名を挙げていないこと、試用とライセンスの確認でメーカーと毎週通信すること、プライバシーとローカル処理に関する説明はメーカー自身のものであること、任意のCloud AIはオンにすると選んだアイテムの縮小コピーをクラウドサービスに送ること、そしてPromptQuorumが実機で検証していないことです。"
+          "留意点：利用規約は現状有姿で提供されるベータ版ソフトウェアとしていること、インストーラーのダウンロードに無料アカウントが必要なこと、WindowsおよびIntel Mac向けのビルドがないこと、メーカーのMac向けページがモデル名を挙げていないこと、試用とライセンスの確認でメーカーと毎週通信すること、プライバシーとローカル処理に関する説明はメーカー自身のものであること、任意のCloud AIはオンにすると選んだアイテムの縮小コピーをクラウドサービスに送ること、そしてPromptQuorumが実機で検証していないことです。"
         ]
       },
       "sources": {
@@ -1828,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-zh.webp",
@@ -1838,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Refto 是 Mac 测试版应用，按内容查找图片、视频和 PDF，据开发方介绍 AI 在 Mac 上运行；Cloud AI 为可选。已核对价格与隐私。",
     "twitterDescription": "Refto 评测：按内容查找图片、视频、音频和 PDF 的 Mac 测试版应用，据开发方介绍 AI 模型默认在 Mac 上运行，另有可选的 Cloud AI。未实际测试。",
     "audience": "使用 Apple 芯片 Mac、收集图片、视频、音频和 PDF，希望借助默认在 Mac 上运行的 AI、通过描述内容来找回它们，并需要价格、模型、隐私、测试版状态以及可选 Cloud AI 等事实的用户。",
-    "readTime": "阅读约6分钟",
+    "readTime": "阅读约10分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -1859,9 +1866,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "闭源；每台 Mac 可免费试用 15 天，之后为一次性授权。Cloud AI 为可选功能，消耗预付积分。",
           "需要 Apple 芯片（M1 或更新）上的 macOS 15 或更高版本；Windows 版列为开发中。",
-          "已读取的最新版本：0.1.0-beta.22，发布于 2026 年 12 月 28 日。"
+          "已读取的最新版本：0.1.0-beta.23，发布于 2026 年 12 月 28 日。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -1922,11 +1929,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "你把内容收集到资源库中，Refto 一次性下载模型并建立索引；你可以描述内容、拖入图片或输入其中出现的文字来搜索。据开发方介绍，除非你开启可选的 Cloud AI，否则不会上传任何内容；隐私政策把试用与授权检查、更新、下载模型、获取你保存的网页以及 Cloud AI 列为应用联网的情形。"
+            "text": "你把内容收集到资源库中，Refto 一次性下载模型并建立索引；你可以描述内容、拖入图片或输入其中出现的文字来搜索。据开发方介绍，除非你开启可选的 Cloud AI，否则不会上传任何内容；隐私政策把试用与授权检查、更新、下载模型、获取你保存的网页、可关闭的插件安装匿名计数以及 Cloud AI 列为应用联网的情形。"
           }
         ],
         "items": [
-          "测试版 0.1.0-beta.22（2026 年 12 月 28 日），适用于 macOS 15 或更高版本的 Apple 芯片 Mac；Windows 版列为开发中。",
+          "测试版 0.1.0-beta.23（2026 年 12 月 28 日），适用于 macOS 15 或更高版本的 Apple 芯片 Mac；Windows 版列为开发中。",
           "政策称，可选的 Cloud AI（测试版）在你登录、接受提示并开启之前保持关闭；它消耗预付积分，只发送所选项目的缩小副本，不发送原件。",
           "闭源；每台 Mac 免费试用 15 天，之后为一次性授权，标价 2 台 $12.99 或 3 台 $16.99，含更新。",
           "默认模型包约 1.3 GB，另有可选的语音转文字和视觉包；开发方称模型下载完成后可离线搜索。",
@@ -1985,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "属性": "版本",
-            "Refto": "0.1.0-beta.22（测试版）"
+            "Refto": "0.1.0-beta.23（测试版）"
           },
           {
             "属性": "发布日期",
@@ -2034,7 +2041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "模型与搜索",
         "content": [
           "**Refto 把本机 AI 分为三个包：Basic（约 1.3 GB，默认）、Search（再增加约 0.7 GB，加入语音转文字）和 Vision（再增加约 1.7 GB，可选的视觉语言模型）。** 据文档，Basic 包使用 macOS 内置的 Apple Vision 以及一个多模态嵌入模型；启用 Search 包时，开发方建议 16 GB 或更大内存。",
-          "开发方没有给出具体模型名称，PromptQuorum 也没有安装应用或运行这些模型。条款称，每个下载的模型都有各自的许可证，可在应用设置中查看。"
+          "开发方的 Mac 文档没有给出具体模型名称（其更新日志只为仍在开发中的 Windows 引擎列出了三个模型），PromptQuorum 也没有安装应用或运行这些模型。条款称，每个下载的模型都有各自的许可证，可在应用设置中查看。"
         ],
         "columns": [
           "部分",
@@ -2075,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私、网络与智能体",
         "content": [
-          "**据开发方介绍，文件、其索引和模型生成的内容都留在 Mac 上，Mac 应用也没有分析统计；唯一的例外是可选的 Cloud AI（测试版）。** 隐私政策列出了应用联网的情形；PromptQuorum 未检查网络流量，也未核实这些说法。"
+          "**据开发方介绍，文件、其索引和模型生成的内容都留在 Mac 上，Mac 应用除可关闭的插件安装匿名计数外没有分析统计；唯一的例外是可选的 Cloud AI（测试版）。** 隐私政策列出了应用联网的情形；PromptQuorum 未检查网络流量，也未核实这些说法。"
         ],
         "items": [
           "试用与授权：应用大约每周联系一次开发方，发送应用版本、Mac 的名称和型号、macOS 版本以及经哈希处理的硬件标识；政策称不会发送关于你的文件或使用方式的任何信息。",
@@ -2157,7 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Refto 适合使用 macOS 15 或更高版本的 Apple 芯片 Mac 用户：他们收集图片、视频、音频和 PDF，想通过描述内容找回它们，并能接受闭源测试版，以及 15 天试用后的一次性授权。",
-          "需要注意：条款称这是按现状提供的测试版软件；下载安装包需要免费账户；没有 Windows 或 Intel Mac 版本；开发方没有给出模型名称；试用与授权检查每周都会联系开发方；隐私和本地处理的说法出自开发方自己；可选的 Cloud AI 一旦开启，会把所选项目的缩小副本发送到云服务；PromptQuorum 没有实际测试该应用。"
+          "需要注意：条款称这是按现状提供的测试版软件；下载安装包需要免费账户；没有 Windows 或 Intel Mac 版本；开发方的 Mac 页面没有给出模型名称；试用与授权检查每周都会联系开发方；隐私和本地处理的说法出自开发方自己；可选的 Cloud AI 一旦开启，会把所选项目的缩小副本发送到云服务；PromptQuorum 没有实际测试该应用。"
         ]
       },
       "sources": {
@@ -2191,17 +2198,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-pt.webp",
     "title": "Análise do Refto: busca com IA no dispositivo para imagens, vídeos e PDFs no Mac",
-    "seoTitle": "Análise do Refto: busca com IA no Mac",
+    "seoTitle": "Análise do Refto: busca com IA de imagens e PDFs no Mac",
     "intro": "O Refto é um app para Mac do desenvolvedor ActNow que reúne imagens, vídeos, áudios, PDFs, documentos e páginas da web em uma biblioteca local e os encontra pelo que mostram e dizem. Segundo o desenvolvedor, os modelos de IA rodam por padrão no Mac e seus arquivos, o índice deles e o resultado dos modelos ficam lá, a menos que você ative o recurso opcional Cloud AI (beta), que envia cópias reduzidas dos itens que você escolhe, nunca os arquivos originais. É uma versão beta para Apple silicon, com 15 dias de teste gratuito e uma licença paga única. Esta análise cobre modelos, privacidade, preço e limites.",
     "metaDescription": "O Refto é um app beta para Mac que encontra imagens, vídeos e PDFs pelo conteúdo; segundo o desenvolvedor, a IA roda no Mac. O Cloud AI é opcional.",
     "twitterDescription": "Análise do Refto: app beta para Mac que encontra imagens, vídeos, áudios e PDFs pelo conteúdo; segundo o desenvolvedor, a IA roda no Mac por padrão, Cloud AI opcional. Sem teste prático.",
     "audience": "Usuários de Mac com Apple silicon que reúnem imagens, vídeos, áudios e PDFs, querem encontrá-los descrevendo o conteúdo, com uma IA que roda por padrão no Mac, e precisam dos fatos sobre preço, modelos, privacidade, status beta e o Cloud AI opcional.",
-    "readTime": "6 min de leitura",
+    "readTime": "10 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -2222,9 +2229,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Código fechado; 15 dias de teste gratuito em cada Mac e depois uma licença única. O Cloud AI é opcional e consome créditos pré-pagos.",
           "macOS 15 ou posterior em Apple silicon (M1 ou posterior); o Windows aparece como em desenvolvimento.",
-          "Última versão lida: 0.1.0-beta.22, publicada em 28 de dezembro de 2026."
+          "Última versão lida: 0.1.0-beta.23, publicada em 28 de dezembro de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -2285,11 +2292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Você reúne itens em uma biblioteca, o Refto baixa seus modelos uma vez e os indexa, e você busca descrevendo um item, soltando uma imagem ou digitando palavras que aparecem nele. Segundo o desenvolvedor, nada é enviado, a menos que você ative o Cloud AI opcional; a política de privacidade cita as verificações de teste e licença, as atualizações, o download de modelos, a obtenção das páginas que você salva e o Cloud AI como os casos em que o app se conecta."
+            "text": "Você reúne itens em uma biblioteca, o Refto baixa seus modelos uma vez e os indexa, e você busca descrevendo um item, soltando uma imagem ou digitando palavras que aparecem nele. Segundo o desenvolvedor, nada é enviado, a menos que você ative o Cloud AI opcional; a política de privacidade cita as verificações de teste e licença, as atualizações, o download de modelos, a obtenção das páginas que você salva, as contagens anônimas de instalações de plugins (que você pode desativar) e o Cloud AI como os casos em que o app se conecta."
           }
         ],
         "items": [
-          "Beta 0.1.0-beta.22 (28 de dezembro de 2026) para Macs com Apple silicon e macOS 15 ou posterior; o Windows aparece como em desenvolvimento.",
+          "Beta 0.1.0-beta.23 (28 de dezembro de 2026) para Macs com Apple silicon e macOS 15 ou posterior; o Windows aparece como em desenvolvimento.",
           "Segundo a política, o Cloud AI opcional (beta) fica desativado até você entrar na conta, aceitar um aviso e ativá-lo; ele consome créditos pré-pagos e envia apenas cópias reduzidas dos itens escolhidos, não os originais.",
           "Código fechado; 15 dias de teste gratuito em cada Mac e depois uma licença única, indicada em US$ 12,99 para 2 Macs ou US$ 16,99 para 3 Macs, com atualizações incluídas.",
           "O pacote de modelos padrão tem cerca de 1,3 GB, com pacotes opcionais de fala para texto e de visão; o desenvolvedor diz que a busca funciona offline depois de baixar os modelos.",
@@ -2348,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Refto": "0.1.0-beta.22 (beta)"
+            "Refto": "0.1.0-beta.23 (beta)"
           },
           {
             "Atributo": "Publicada",
@@ -2397,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos e busca",
         "content": [
           "**O Refto organiza a IA no dispositivo em três pacotes: Basic (cerca de 1,3 GB, padrão), Search (cerca de 0,7 GB a mais, adiciona fala para texto) e Vision (cerca de 1,7 GB a mais, um modelo opcional de visão e linguagem).** Segundo a documentação, o pacote Basic usa o Apple Vision, integrado ao macOS, e um modelo de embeddings multimodal; o desenvolvedor recomenda 16 GB ou mais de memória se você ativar o pacote Search.",
-          "O desenvolvedor não nomeia modelos individuais, e a PromptQuorum não instalou o app nem executou os modelos. Segundo os termos, cada modelo baixado tem a própria licença, mostrada nos ajustes do app."
+          "A documentação do desenvolvedor para Mac não nomeia modelos individuais (o registro de alterações nomeia três, mas só para o mecanismo do Windows, ainda em desenvolvimento), e a PromptQuorum não instalou o app nem executou os modelos. Segundo os termos, cada modelo baixado tem a própria licença, mostrada nos ajustes do app."
         ],
         "columns": [
           "Parte",
@@ -2438,7 +2445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade, rede e agentes",
         "content": [
-          "**Segundo o desenvolvedor, arquivos, índice e o que os modelos produzem ficam no Mac, e o app para Mac não tem análise de uso; a única exceção é o Cloud AI opcional (beta).** A política de privacidade lista os casos em que o app se conecta; a PromptQuorum não inspecionou o tráfego de rede nem verificou essas afirmações."
+          "**Segundo o desenvolvedor, arquivos, índice e o que os modelos produzem ficam no Mac, e o app para Mac não tem análise de uso além de contagens anônimas de instalações de plugins, que você pode desativar; a única exceção é o Cloud AI opcional (beta).** A política de privacidade lista os casos em que o app se conecta; a PromptQuorum não inspecionou o tráfego de rede nem verificou essas afirmações."
         ],
         "items": [
           "Teste e licença: o app contata o desenvolvedor cerca de uma vez por semana e envia a versão, o nome e o modelo do Mac, a versão do macOS e um identificador de hardware com hash; segundo a política, nada sobre seus arquivos ou seu uso é enviado.",
@@ -2520,7 +2527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Refto serve para usuários de Mac com Apple silicon e macOS 15 ou posterior que reúnem imagens, vídeos, áudios e PDFs, querem encontrá-los descrevendo o conteúdo e aceitam um beta de código fechado, com licença única após 15 dias de teste.",
-          "As ressalvas: é software beta que os termos fornecem no estado em que se encontra, o instalador exige uma conta gratuita, não há versão para Windows nem para Macs Intel, o desenvolvedor não nomeia os modelos, as verificações de teste e licença contatam o desenvolvedor toda semana, as afirmações sobre privacidade e processamento local são dele, o Cloud AI opcional envia cópias reduzidas dos itens escolhidos a um serviço em nuvem depois de ativado e a PromptQuorum não testou o app na prática."
+          "As ressalvas: é software beta que os termos fornecem no estado em que se encontra, o instalador exige uma conta gratuita, não há versão para Windows nem para Macs Intel, as páginas do desenvolvedor para Mac não nomeiam os modelos, as verificações de teste e licença contatam o desenvolvedor toda semana, as afirmações sobre privacidade e processamento local são dele, o Cloud AI opcional envia cópias reduzidas dos itens escolhidos a um serviço em nuvem depois de ativado e a PromptQuorum não testou o app na prática."
         ]
       },
       "sources": {
@@ -2554,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-ar.webp",
@@ -2564,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "metaDescription": "Refto تطبيق Mac تجريبي يجد الصور والفيديو وملفات PDF بحسب المحتوى، بذكاء اصطناعي يعمل بحسب المطوّر على الـ Mac؛ وCloud AI اختيارية. السعر والخصوصية.",
     "twitterDescription": "مراجعة Refto: تطبيق Mac تجريبي يجد الصور والفيديو والصوت وPDF بحسب المحتوى بنماذج تعمل بحسب المطوّر على الـ Mac افتراضيًا، مع Cloud AI اختيارية. دون اختبار عملي.",
     "audience": "مستخدمو Mac بمعالج Apple silicon الذين يجمعون الصور والفيديو والصوت وملفات PDF ويريدون العثور عليها بوصف محتواها بذكاء اصطناعي يعمل افتراضيًا على الـ Mac، ويحتاجون إلى حقائق السعر والنماذج والخصوصية وحالة النسخة التجريبية وميزة Cloud AI الاختيارية.",
-    "readTime": "6 دقائق للقراءة",
+    "readTime": "10 دقائق للقراءة",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -2585,9 +2592,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مغلق المصدر؛ تجربة مجانية 15 يومًا على كل Mac ثم ترخيص لمرة واحدة. Cloud AI اختيارية وتستهلك أرصدة مدفوعة مسبقًا.",
           "يتطلب macOS 15 أو أحدث على Apple silicon (M1 أو أحدث)؛ نسخة Windows مدرجة قيد التطوير.",
-          "آخر إصدار قُرئ: 0.1.0-beta.22 المنشور في 28 ديسمبر 2026."
+          "آخر إصدار قُرئ: 0.1.0-beta.23 المنشور في 28 ديسمبر 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -2648,11 +2655,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "تجمع العناصر في مكتبة، فينزّل Refto نماذجه مرة واحدة ويفهرسها، وتبحث بوصف العنصر أو بإسقاط صورة أو بكتابة كلمات تظهر داخله. بحسب المطوّر لا يُرفع شيء ما لم تُفعّل ميزة Cloud AI الاختيارية؛ وتذكر سياسة الخصوصية فحوص التجربة والترخيص والتحديثات وتنزيل النماذج وجلب الصفحات التي تحفظها وCloud AI بوصفها الحالات التي يتصل فيها التطبيق بالإنترنت."
+            "text": "تجمع العناصر في مكتبة، فينزّل Refto نماذجه مرة واحدة ويفهرسها، وتبحث بوصف العنصر أو بإسقاط صورة أو بكتابة كلمات تظهر داخله. بحسب المطوّر لا يُرفع شيء ما لم تُفعّل ميزة Cloud AI الاختيارية؛ وتذكر سياسة الخصوصية فحوص التجربة والترخيص والتحديثات وتنزيل النماذج وجلب الصفحات التي تحفظها وعدّ عمليات تثبيت الإضافات المجهول (يمكن إيقافه) وCloud AI بوصفها الحالات التي يتصل فيها التطبيق بالإنترنت."
           }
         ],
         "items": [
-          "إصدار تجريبي 0.1.0-beta.22 (28 ديسمبر 2026) لأجهزة Mac بمعالج Apple silicon ونظام macOS 15 أو أحدث؛ نسخة Windows مدرجة قيد التطوير.",
+          "إصدار تجريبي 0.1.0-beta.23 (28 ديسمبر 2026) لأجهزة Mac بمعالج Apple silicon ونظام macOS 15 أو أحدث؛ نسخة Windows مدرجة قيد التطوير.",
           "بحسب السياسة، ميزة Cloud AI الاختيارية (تجريبية) معطّلة حتى تسجّل الدخول وتقبل الإشعار وتفعّلها؛ وتستهلك أرصدة مدفوعة مسبقًا ولا ترسل سوى نسخ مصغّرة من العناصر المختارة، لا الأصول.",
           "مغلق المصدر؛ تجربة مجانية 15 يومًا على كل Mac ثم ترخيص لمرة واحدة بسعر مُدرج هو $12.99 لجهازي Mac أو $16.99 لثلاثة أجهزة، مع التحديثات.",
           "حزمة النماذج الافتراضية بحجم 1.3 GB تقريبًا مع حزمتين اختياريتين للتحويل من الكلام إلى نص والرؤية؛ يقول المطوّر إن البحث يعمل دون اتصال بعد تنزيل النماذج.",
@@ -2711,7 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخاصية": "الإصدار",
-            "Refto": "0.1.0-beta.22 (تجريبي)"
+            "Refto": "0.1.0-beta.23 (تجريبي)"
           },
           {
             "الخاصية": "تاريخ النشر",
@@ -2760,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "النماذج والبحث",
         "content": [
           "**ينظّم Refto الذكاء الاصطناعي على الجهاز في ثلاث حزم: Basic (حوالي 1.3 GB، الافتراضية)، وSearch (حوالي 0.7 GB إضافية، تضيف التحويل من الكلام إلى نص)، وVision (حوالي 1.7 GB إضافية، نموذج رؤية ولغة اختياري).** بحسب الوثائق، تستخدم حزمة Basic خدمة Apple Vision المدمجة في macOS مع نموذج تضمينات متعدد الوسائط؛ ويوصي المطوّر بذاكرة 16 GB أو أكثر عند تفعيل حزمة Search.",
-          "لا يذكر المطوّر أسماء نماذج بعينها، ولم تثبّت PromptQuorum التطبيق ولم تشغّل النماذج. تقول الشروط إن لكل نموذج منزَّل رخصته الخاصة التي تظهر في إعدادات التطبيق."
+          "لا تذكر وثائق المطوّر الخاصة بنظام Mac أسماء نماذج بعينها (يذكر سجل التغييرات ثلاثة، لكن لمحرّك Windows الذي ما زال قيد التطوير فقط)، ولم تثبّت PromptQuorum التطبيق ولم تشغّل النماذج. تقول الشروط إن لكل نموذج منزَّل رخصته الخاصة التي تظهر في إعدادات التطبيق."
         ],
         "columns": [
           "الجزء",
@@ -2801,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والشبكة والوكلاء",
         "content": [
-          "**بحسب المطوّر، تبقى الملفات وفهرسها وما تنتجه النماذج على الـ Mac، ولا يتضمن تطبيق Mac أي تحليلات؛ والاستثناء الوحيد هو ميزة Cloud AI الاختيارية (تجريبية).** تسرد سياسة الخصوصية الحالات التي يتصل فيها التطبيق بالإنترنت؛ ولم تفحص PromptQuorum حركة الشبكة ولم تتحقق من هذه التصريحات."
+          "**بحسب المطوّر، تبقى الملفات وفهرسها وما تنتجه النماذج على الـ Mac، ولا يتضمن تطبيق Mac أي تحليلات سوى عدّ مجهول لعمليات تثبيت الإضافات يمكن إيقافه؛ والاستثناء الوحيد هو ميزة Cloud AI الاختيارية (تجريبية).** تسرد سياسة الخصوصية الحالات التي يتصل فيها التطبيق بالإنترنت؛ ولم تفحص PromptQuorum حركة الشبكة ولم تتحقق من هذه التصريحات."
         ],
         "items": [
           "التجربة والترخيص: يتصل التطبيق بالمطوّر مرة أسبوعيًا تقريبًا ويرسل إصداره واسم الـ Mac وطرازه وإصدار macOS ومعرّف عتاد مُجزَّأ (hash)؛ وتقول السياسة إنه لا يُرسل شيء عن ملفاتك أو طريقة استخدامك.",
@@ -2883,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Refto مستخدمي Mac بمعالج Apple silicon ونظام macOS 15 أو أحدث ممن يجمعون الصور والفيديو والصوت وملفات PDF ويريدون العثور عليها بوصف محتواها، ويقبلون إصدارًا تجريبيًا مغلق المصدر مع ترخيص لمرة واحدة بعد تجربة مدتها 15 يومًا.",
-          "التحفظات: هو برنامج تجريبي تقدّمه الشروط كما هو، ويحتاج المثبّت إلى حساب مجاني، ولا توجد نسخة لـ Windows أو لأجهزة Mac بمعالج Intel، ولا يذكر المطوّر أسماء النماذج، وفحوص التجربة والترخيص تتصل بالمطوّر أسبوعيًا، وتصريحات الخصوصية والمعالجة المحلية من المطوّر نفسه، وميزة Cloud AI الاختيارية ترسل بعد تفعيلها نسخًا مصغّرة من العناصر المختارة إلى خدمة سحابية، ولم تختبر PromptQuorum التطبيق عمليًا."
+          "التحفظات: هو برنامج تجريبي تقدّمه الشروط كما هو، ويحتاج المثبّت إلى حساب مجاني، ولا توجد نسخة لـ Windows أو لأجهزة Mac بمعالج Intel، ولا تذكر صفحات المطوّر الخاصة بنظام Mac أسماء النماذج، وفحوص التجربة والترخيص تتصل بالمطوّر أسبوعيًا، وتصريحات الخصوصية والمعالجة المحلية من المطوّر نفسه، وميزة Cloud AI الاختيارية ترسل بعد تفعيلها نسخًا مصغّرة من العناصر المختارة إلى خدمة سحابية، ولم تختبر PromptQuorum التطبيق عمليًا."
         ]
       },
       "sources": {
@@ -2917,17 +2924,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/refto-review-hero-ko.webp",
     "title": "Refto 리뷰: Mac에서 이미지·영상·PDF를 찾는 기기 내 AI 검색",
-    "seoTitle": "Refto 리뷰: Mac 기기 내 AI 검색",
+    "seoTitle": "Refto 리뷰: Mac에서 이미지·PDF를 찾는 AI 검색",
     "intro": "Refto는 개발사 ActNow의 Mac 앱으로, 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 하나의 로컬 라이브러리에 모아 보이는 내용과 말하는 내용으로 찾아 줍니다. 개발사에 따르면 AI 모델은 기본적으로 Mac에서 실행되며, 파일, 색인, 모델 출력은 선택 기능인 Cloud AI(베타)를 켜지 않는 한 Mac에 남습니다. Cloud AI는 선택한 항목의 축소 사본을 전송하며 원본 파일은 전송하지 않습니다. Apple silicon용 베타이며 15일 무료 체험 뒤 1회 결제 라이선스를 구매합니다. 이 리뷰는 모델, 개인정보, 가격, 한계를 다룹니다.",
     "metaDescription": "Refto는 이미지·영상·PDF를 내용으로 찾는 Mac 베타 앱으로, 개발사에 따르면 AI가 Mac에서 실행되며 Cloud AI는 선택 사항입니다. 가격·개인정보 확인.",
     "twitterDescription": "Refto 리뷰: 이미지, 영상, 오디오, PDF를 내용으로 찾는 Mac 베타 앱. 개발사에 따르면 AI 모델은 기본적으로 Mac에서 실행되며 Cloud AI는 선택 사항입니다. 직접 테스트하지 않았습니다.",
     "audience": "이미지, 영상, 오디오, PDF를 모으고 기본적으로 Mac에서 실행되는 AI로 내용을 설명해 찾고 싶은 Apple silicon Mac 사용자로, 가격, 모델, 개인정보, 베타 상태와 선택 기능인 Cloud AI에 대한 사실이 필요한 분.",
-    "readTime": "6분 읽기",
+    "readTime": "10분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Refto review",
@@ -2948,9 +2955,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "비공개 소스이며 Mac마다 15일 무료 체험 뒤 1회 결제 라이선스를 구매합니다. Cloud AI는 선택 사항이며 선불 크레딧을 사용합니다.",
           "Apple silicon(M1 이상)의 macOS 15 이상이 필요하며 Windows는 개발 중으로 표시됩니다.",
-          "확인한 최신 릴리스: 2026년 12월 28일 공개된 0.1.0-beta.22."
+          "확인한 최신 릴리스: 2026년 12월 28일 공개된 0.1.0-beta.23."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-29"
       }
     },
     "toc": [
@@ -3011,11 +3018,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "항목을 라이브러리에 모으면 Refto가 모델을 한 번 내려받아 색인을 만들고, 항목을 설명하거나 이미지를 끌어다 놓거나 그 안에 있는 단어를 입력해 검색합니다. 개발사에 따르면 선택 기능인 Cloud AI를 켜지 않는 한 아무것도 업로드되지 않으며, 개인정보 처리방침은 체험·라이선스 확인, 업데이트, 모델 다운로드, 저장한 페이지 가져오기, Cloud AI를 앱이 온라인에 연결되는 경우로 나열합니다."
+            "text": "항목을 라이브러리에 모으면 Refto가 모델을 한 번 내려받아 색인을 만들고, 항목을 설명하거나 이미지를 끌어다 놓거나 그 안에 있는 단어를 입력해 검색합니다. 개발사에 따르면 선택 기능인 Cloud AI를 켜지 않는 한 아무것도 업로드되지 않으며, 개인정보 처리방침은 체험·라이선스 확인, 업데이트, 모델 다운로드, 저장한 페이지 가져오기, 플러그인 설치 수의 익명 집계(끌 수 있음), Cloud AI를 앱이 온라인에 연결되는 경우로 나열합니다."
           }
         ],
         "items": [
-          "macOS 15 이상 Apple silicon Mac용 베타 0.1.0-beta.22(2026년 12월 28일)이며 Windows는 개발 중으로 표시됩니다.",
+          "macOS 15 이상 Apple silicon Mac용 베타 0.1.0-beta.23(2026년 12월 28일)이며 Windows는 개발 중으로 표시됩니다.",
           "방침에 따르면 선택 기능인 Cloud AI(베타)는 로그인하고 안내에 동의한 뒤 켤 때까지 꺼져 있으며, 선불 크레딧을 사용하고 선택한 항목의 축소 사본만 전송하며 원본은 보내지 않습니다.",
           "비공개 소스이며 Mac마다 15일 무료 체험 뒤 1회 결제 라이선스를 구매합니다. 2대용 $12.99 또는 3대용 $16.99로 표시되어 있고 업데이트가 포함됩니다.",
           "기본 모델 팩은 약 1.3 GB이며 음성 인식과 비전 선택 팩이 있습니다. 개발사는 모델을 내려받은 뒤에는 검색이 오프라인으로 동작한다고 밝힙니다.",
@@ -3074,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Refto": "0.1.0-beta.22(베타)"
+            "Refto": "0.1.0-beta.23(베타)"
           },
           {
             "항목": "공개일",
@@ -3123,7 +3130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "모델과 검색",
         "content": [
           "**Refto는 기기 내 AI를 세 가지 팩으로 나눕니다. Basic(약 1.3 GB, 기본), Search(약 0.7 GB 추가, 음성 인식 포함), Vision(약 1.7 GB 추가, 선택 사항인 비전-언어 모델)입니다.** 문서에 따르면 Basic 팩은 macOS에 내장된 Apple Vision과 멀티모달 임베딩 모델을 사용하며, Search 팩을 켜면 개발사는 16 GB 이상의 메모리를 권장합니다.",
-          "개발사는 개별 모델 이름을 밝히지 않으며 PromptQuorum은 앱을 설치하거나 모델을 실행하지 않았습니다. 이용약관에 따르면 내려받는 각 모델에는 고유한 라이선스가 있으며 앱 설정에 표시됩니다."
+          "개발사의 Mac용 문서는 개별 모델 이름을 밝히지 않으며(변경 내역에는 아직 개발 중인 Windows 엔진용으로만 세 가지가 나옵니다) PromptQuorum은 앱을 설치하거나 모델을 실행하지 않았습니다. 이용약관에 따르면 내려받는 각 모델에는 고유한 라이선스가 있으며 앱 설정에 표시됩니다."
         ],
         "columns": [
           "부분",
@@ -3164,7 +3171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보, 네트워크, 에이전트",
         "content": [
-          "**개발사에 따르면 파일, 색인, 모델이 만든 결과는 Mac에 남으며 Mac 앱에는 분석 도구가 없습니다. 유일한 예외는 선택 기능인 Cloud AI(베타)입니다.** 개인정보 처리방침은 앱이 온라인에 연결되는 경우를 나열합니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았고 이 설명을 검증하지 않았습니다."
+          "**개발사에 따르면 파일, 색인, 모델이 만든 결과는 Mac에 남으며 Mac 앱에는 끌 수 있는 플러그인 설치 수의 익명 집계 외에 분석 도구가 없습니다. 유일한 예외는 선택 기능인 Cloud AI(베타)입니다.** 개인정보 처리방침은 앱이 온라인에 연결되는 경우를 나열합니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았고 이 설명을 검증하지 않았습니다."
         ],
         "items": [
           "체험과 라이선스: 앱은 일주일에 한 번가량 개발사와 통신하며 앱 버전, Mac의 이름과 모델, macOS 버전, 해시 처리한 하드웨어 식별자를 보냅니다. 방침에 따르면 파일이나 사용 방식에 관한 정보는 보내지 않습니다.",
@@ -3246,7 +3253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Refto는 macOS 15 이상의 Apple silicon Mac에서 이미지, 영상, 오디오, PDF를 모으고 내용을 설명해 찾고 싶으며, 비공개 소스 베타와 15일 체험 뒤 1회 결제 라이선스를 받아들일 수 있는 사용자에게 맞습니다.",
-          "유의할 점: 이용약관이 있는 그대로 제공되는 베타 소프트웨어로 설명하고, 설치 파일에 무료 계정이 필요하며, Windows와 Intel Mac용 빌드가 없고, 개발사가 모델 이름을 밝히지 않으며, 체험·라이선스 확인이 매주 개발사와 통신하고, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이며, 선택 기능인 Cloud AI를 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송되고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다."
+          "유의할 점: 이용약관이 있는 그대로 제공되는 베타 소프트웨어로 설명하고, 설치 파일에 무료 계정이 필요하며, Windows와 Intel Mac용 빌드가 없고, 개발사의 Mac용 페이지가 모델 이름을 밝히지 않으며, 체험·라이선스 확인이 매주 개발사와 통신하고, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이며, 선택 기능인 Cloud AI를 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송되고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다."
         ]
       },
       "sources": {

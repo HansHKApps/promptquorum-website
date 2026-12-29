@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'autorag',
       role: 'Un agente de búsqueda para archivos, correo y chats',
       bestFor: 'Archivos más archivos de correo y chats',
-      why: '**AutoRAG es un agente de búsqueda con licencia Apache-2.0 que responde preguntas sobre tus archivos, correo y chats citando las fuentes, y su app de escritorio Dazzi funciona en Mac.** [El sitio de Dazzi](https://dazziapp.com/) indica macOS 13 o posterior con chip Apple, lee PDF con OCR local, archivos de Office, Markdown, correo de Apple Mail y Thunderbird y archivos de herramientas como Slack, y permite usar los modelos de Dazzi, tu propia clave de API o un punto de conexión local de Ollama o compatible con OpenAI.',
+      why: '**AutoRAG es un agente de búsqueda con licencia Apache-2.0 que responde preguntas sobre tus archivos, correo y chats citando las fuentes, y su app de escritorio Dazzi funciona en Mac.** [El sitio de Dazzi](https://dazziapp.com/) indica macOS 13 o posterior con chip Apple, lee PDF, archivos de Office, Markdown, correo de Apple Mail y Thunderbird y archivos de herramientas como Slack, y permite usar los modelos de Dazzi, tu propia clave de API o un punto de conexión local de Ollama o compatible con OpenAI.',
       skip: 'Descártala si quieres que todo se quede en el Mac sin configurar nada: el sitio dice que tu consulta y los fragmentos recuperados van al proveedor de modelos que elijas, y la columna «Ejecución» clasifica AutoRAG como híbrida. [El repositorio](https://github.com/Marker-Inc-Korea/AutoRAG) instala la versión de línea de comandos con npm o Bun y no indica licencia para la app Dazzi en sí.',
     },
     {

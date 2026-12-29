@@ -137,3 +137,54 @@
 - يؤرّخ سجل تغييرات المطوّر الإصدار المستقر 0.5.4 بيوم 20 ديسمبر 2026، وأحدث نشاط وجدناه هو إيداع (commit) في مستودعه على GitHub بتاريخ 25 ديسمبر 2026 (وأحدث إصدار هناك مؤرَّخ في 23 ديسمبر 2026)، فلا ينطبق تحذير المشروع المتوقف.
 - ActNow의 York가 이 리뷰에 대해 출시 상태, 기능, 인터페이스 언어에 관한 정정을 보내 와 반영했습니다. 2026년 12월 28일에 York가 다시 연락했으며 이 페이지에 대한 추가 정정은 없었습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.
 - 개발자의 변경 내역은 안정 버전 0.5.4의 날짜를 2026년 12월 20일로 표기하며, 확인된 가장 최근 활동은 2026년 12월 25일의 GitHub 저장소 커밋(최신 릴리스 등록은 2026년 12월 23일)이므로 활동 중단 프로젝트 경고는 해당되지 않습니다.
+
+## 2026-12-29 (vs HEAD)
+- https://actnow.dev/audiosmith
+- one free Mac app from text to dubbed video
+- AudioSmith turns text into speech, clones and designs voices, gives a story a cast, reads a book into an M4B and dubs a video into another language, all on your Mac, and the app is free under AGPL-3.0.
+- https://actnow.dev/audiosmith
+- AudioSmith Review: Free Local Voice Studio for Mac
+- AudioSmith review: free open-source Mac voice studio for text to speech, voice cloning, dubbing and music. Models, licences and limits read, not tested.
+- A local MCP server with more than 60 tools, according to the README, and an OpenAI-compatible API on 127.0.0.1 port 3901 for scripts and AI agents.
+- **The maker says speech is made and recognised on your Mac and that the engine never connects to the network.** Its [README](https://github.com/hehehai/AudioSmith) adds that the app needs no account and works offline once models are downloaded, and the [ActNow privacy policy](https://actnow.dev/lega
+- **The app still uses the network for a few things, according to the README.** These are model downloads from Hugging Face or a mirror, ffmpeg and yt-dlp when you download them, videos from links you paste, a daily update check against actnow.dev, feedback you choose to send, and a cloud writing or t
+- [ActNow privacy policy](https://actnow.dev/legal/privacy) — data handling, update checks, last updated 26 December 2026.
+- AudioSmith Review: kostenloses quelloffenes Mac-Sprachstudio für Sprachausgabe, Stimmklonen, Synchronisation und Musik. Lizenzen gelesen, nicht getestet.
+- Ein lokaler MCP-Server mit mehr als 60 Werkzeugen laut README und eine OpenAI-kompatible API auf 127.0.0.1 Port 3901 für Skripte und KI-Agenten.
+- **Laut Entwickler wird Sprache auf Ihrem Mac erzeugt und erkannt, und die Engine baut nie eine Verbindung zum Netzwerk auf.** Die [README](https://github.com/hehehai/AudioSmith) ergänzt, dass die App kein Konto braucht und nach dem Herunterladen der Modelle offline funktioniert; die [ActNow-Datensch
+- **Laut README nutzt die App das Netzwerk dennoch für einige Dinge.** Dazu gehören Modell-Downloads von Hugging Face oder einem Spiegelserver, ffmpeg und yt-dlp, wenn Sie sie herunterladen, Videos von eingefügten Links, eine tägliche Update-Prüfung bei actnow.dev, Feedback, das Sie selbst senden, sow
+- [ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) — Datenverarbeitung, Update-Prüfungen, zuletzt aktualisiert am 26. Dezember 2026.
+- Reseña de AudioSmith: estudio de voz gratuito y de código abierto para Mac: texto a voz, clonación, doblaje y música. Licencias leídas, no probadas.
+- Un servidor MCP local con más de 60 herramientas, según el README, y una API compatible con OpenAI en 127.0.0.1, puerto 3901, para scripts y agentes de IA.
+- **El desarrollador dice que la voz se genera y se reconoce en tu Mac y que el motor nunca se conecta a la red.** Su [README](https://github.com/hehehai/AudioSmith) añade que la app no necesita cuenta y funciona sin conexión una vez descargados los modelos, y la [política de privacidad de ActNow](htt
+- **Según el README, la app sí usa la red para algunas cosas.** Son las descargas de modelos desde Hugging Face o un espejo, ffmpeg y yt-dlp cuando los descargas, vídeos de enlaces que pegas, una comprobación diaria de actualizaciones en actnow.dev, comentarios que decides enviar y un proveedor en la 
+- [Política de privacidad de ActNow](https://actnow.dev/legal/privacy) — tratamiento de datos, comprobaciones de actualización, última actualización el 26 de diciembre de 2026.
+- Avis AudioSmith : studio vocal gratuit et local pour Mac
+- Avis AudioSmith : studio vocal open source gratuit pour Mac : synthèse vocale, clonage, doublage et musique. Modèles, licences et limites lus, non testés.
+- Un serveur MCP local de plus de 60 outils, selon le README, et une API compatible OpenAI sur 127.0.0.1, port 3901, pour les scripts et les agents d’IA.
+- **L’éditeur affirme que la parole est produite et reconnue sur votre Mac et que le moteur ne se connecte jamais au réseau.** Son [README](https://github.com/hehehai/AudioSmith) ajoute que l’appli n’exige aucun compte et fonctionne hors ligne une fois les modèles téléchargés, et la [politique de conf
+- **Selon le README, l’appli utilise tout de même le réseau pour quelques opérations.** Il s’agit des téléchargements de modèles depuis Hugging Face ou un miroir, de ffmpeg et yt-dlp lorsque vous les téléchargez, des vidéos issues de liens que vous collez, d’une vérification quotidienne des mises à jo
+- [Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) — traitement des données, vérifications de mise à jour, dernière mise à jour le 26 décembre 2026.
+- スクリプトやAIエージェント向けの、READMEによると60個を超えるツールを持つローカルMCPサーバーと、127.0.0.1のポート3901で動くOpenAI互換API。
+- **開発元は、音声はMac上で生成・認識され、エンジンはネットワークに接続しないとしています。** [README](https://github.com/hehehai/AudioSmith)には、アプリにアカウントは不要で、モデルをダウンロードした後はオフラインで動作するとあります。また、[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy)（2026年12月26日更新）には、アプリは声、録音、結果をMac上に保持し、利用データ、クラッシュレポート、識別子を収集しないと書かれています。私たちはこれらの記載を検証しておらず、ネットワーク通信
+- **READMEによると、それでもアプリはいくつかの場面でネットワークを使います。** Hugging Faceまたはそのミラーからのモデルのダウンロード、ダウンロードを選んだ場合のffmpegとyt-dlp、貼り付けたリンクの動画、actnow.devへの1日1回の更新確認、ユーザーが送ると選んだフィードバック、そして設定した場合に限る文章作成や翻訳のクラウド事業者です。設定により、文章作成支援と翻訳をローカルモデルだけに限定できます。AI電話エージェントであるCalls機能には自分のTwilioアカウントと公開トンネルが必要です。
+- [ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy) — データの扱い、更新確認、2026年12月26日更新。
+- AudioSmith 评测：免费开源的 Mac 语音工作室，支持文字转语音、声音克隆、配音和音乐生成。已阅读其模型、许可证与使用限制，未做实测。
+- 一个据 README 含 60 多个工具的本地 MCP 服务器，以及监听 127.0.0.1 端口 3901 的 OpenAI 兼容 API，供脚本和 AI 代理使用。
+- **开发者称语音在你的 Mac 上生成和识别，引擎从不连接网络。** [README](https://github.com/hehehai/AudioSmith) 补充说，应用无需账号，模型下载后可离线使用；[ActNow 隐私政策](https://actnow.dev/legal/privacy)（最后更新于 2026 年 12 月 26 日）称这些应用把声音、录音和结果保留在你的 Mac 上，不收集使用数据、崩溃报告或标识符。我们未测试这些说法，也未抓取网络流量。
+- **据 README，应用仍会在少数情况下使用网络。** 包括从 Hugging Face 或其镜像下载模型、在你下载时获取 ffmpeg 和 yt-dlp、处理你粘贴的链接中的视频、每天向 actnow.dev 检查一次更新、你主动发送的反馈，以及仅在你自行设置后才使用的云端写作或翻译服务。有一项设置可把写作辅助和翻译限制为本地模型。通话（Calls）功能是 AI 电话代理，需要你自己的 Twilio 账号和一个公共隧道。
+- [ActNow 隐私政策](https://actnow.dev/legal/privacy) — 数据处理、更新检查，最后更新于 2026 年 12 月 26 日。
+- Análise do AudioSmith: estúdio de voz gratuito e de código aberto para Mac: texto para voz, clonagem, dublagem e música. Licenças lidas, não testadas.
+- Um servidor MCP local com mais de 60 ferramentas, segundo o README, e uma API compatível com a OpenAI em 127.0.0.1, porta 3901, para scripts e agentes de IA.
+- **O desenvolvedor diz que a fala é gerada e reconhecida no seu Mac e que o motor nunca se conecta à rede.** O [README](https://github.com/hehehai/AudioSmith) acrescenta que o app não exige conta e funciona offline depois que os modelos são baixados, e a [política de privacidade da ActNow](https://ac
+- **Segundo o README, o app ainda usa a rede para algumas coisas.** São elas: downloads de modelos do Hugging Face ou de um espelho, ffmpeg e yt-dlp quando você os baixa, vídeos de links que você cola, uma verificação diária de atualizações em actnow.dev, feedback que você escolhe enviar e um provedor
+- [Política de privacidade da ActNow](https://actnow.dev/legal/privacy) — tratamento de dados, verificações de atualização, última atualização em 26 de dezembro de 2026.
+- مراجعة AudioSmith: استوديو صوتي مجاني ومفتوح المصدر لـ Mac لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والموسيقى. قرأنا النماذج والتراخيص دون اختبار.
+- خادم MCP محلي بأكثر من 60 أداة بحسب README وواجهة API متوافقة مع OpenAI على العنوان 127.0.0.1 والمنفذ 3901 للنصوص البرمجية ووكلاء الذكاء الاصطناعي.
+- **يقول المطوّر إن الكلام يُولَّد ويُعرَّف على جهاز Mac الخاص بك وإن المحرك لا يتصل بالشبكة أبدًا.** ويضيف [README](https://github.com/hehehai/AudioSmith) أن التطبيق لا يحتاج إلى حساب ويعمل دون إنترنت بعد تنزيل النماذج، وتقول [سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) (آخر تحديث في 26 دي
+- **بحسب README، يستخدم التطبيق الشبكة مع ذلك في أمور قليلة.** وهي تنزيل النماذج من Hugging Face أو من مرآة له، وتنزيل ffmpeg وyt-dlp عندما تنزّلهما، ومقاطع الفيديو من الروابط التي تلصقها، وفحص يومي للتحديثات لدى actnow.dev، والملاحظات التي تختار إرسالها، ومزوّد كتابة أو ترجمة سحابي فقط إذا أعددته. وي
+- [سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) — معالجة البيانات وفحوص التحديث، آخر تحديث في 26 ديسمبر 2026.
+- 스크립트와 AI 에이전트를 위한 README 기준 도구 60개 이상의 로컬 MCP 서버와 127.0.0.1 포트 3901의 OpenAI 호환 API.
+- **개발자는 음성이 Mac에서 생성·인식되며 엔진이 네트워크에 연결하지 않는다고 밝힙니다.** [README](https://github.com/hehehai/AudioSmith)는 앱에 계정이 필요 없고 모델을 내려받은 뒤에는 오프라인으로 작동한다고 덧붙이며, [ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy)(2026년 12월 26일 최종 업데이트)은 앱이 목소리, 녹음, 결과를 Mac에 보관하고 사용 데이터, 충돌 보고서, 식별자를 수집하지 않는다고 밝힙니다. 저희는 이 설명들을 테스
+- **README에 따르면 앱은 그래도 몇 가지 경우에 네트워크를 사용합니다.** Hugging Face 또는 미러에서 모델 내려받기, 사용자가 내려받을 때의 ffmpeg와 yt-dlp, 붙여 넣은 링크의 영상, actnow.dev에 대한 하루 한 번의 업데이트 확인, 사용자가 직접 보내기로 한 피드백, 그리고 사용자가 설정한 경우에 한한 글쓰기·번역용 클라우드 제공업체입니다. 설정 하나로 글쓰기 지원과 번역을 로컬 모델로만 제한할 수 있습니다. AI 전화 에이전트인 Calls 기능은 본인의 Twilio 계정과 공개 터널이 필요합니다
+- [ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy) — 데이터 처리, 업데이트 확인, 2026년 12월 26일 최종 업데이트.
