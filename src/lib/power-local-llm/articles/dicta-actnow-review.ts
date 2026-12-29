@@ -78,6 +78,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -297,6 +301,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "York of ActNow sent this note on 29 December 2026. It is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "“Dicta is for people who want a written record of a meeting without inviting a bot to the call. It transcribes, tells speakers apart and writes the summary with models that run on the Mac. You try it for 15 days, then buy it once; there is no subscription.”"
+        ],
+        "note": "— York (ActNow), maker of Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -426,6 +439,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativen",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -647,6 +664,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "York von ActNow hat diese Notiz am 29. Dezember 2026 geschickt. Sie gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "„Dicta ist für Menschen, die ein schriftliches Protokoll ihrer Besprechung wollen, ohne einen Bot in den Call einzuladen. Die App transkribiert, unterscheidet die Sprechenden und schreibt die Zusammenfassung mit Modellen, die auf dem Mac laufen. Sie testen 15 Tage lang und kaufen dann einmalig; es gibt kein Abo.“"
+        ],
+        "note": "— York (ActNow), Entwickler von Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
@@ -776,6 +802,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Del desarrollador",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -997,6 +1027,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del desarrollador",
+        "content": [
+          "York, de ActNow, envió esta nota el 29 de diciembre de 2026. Son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
+          "“Dicta es para quienes quieren un registro escrito de una reunión sin invitar a un bot a la llamada. Transcribe, distingue a los participantes y escribe el resumen con modelos que se ejecutan en el Mac. Lo pruebas durante 15 días y luego lo compras una sola vez; no hay suscripción.”"
+        ],
+        "note": "— York (ActNow), desarrollador de Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1126,6 +1165,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Le mot du développeur",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -1347,6 +1390,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du développeur",
+        "content": [
+          "York, d’ActNow, a envoyé cette note le 29 décembre 2026. Ce sont les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
+          "“Dicta s’adresse à ceux qui veulent un compte rendu écrit d’une réunion sans inviter un bot à l’appel. Elle transcrit, distingue les intervenants et rédige le résumé avec des modèles qui tournent sur le Mac. Vous l’essayez pendant 15 jours, puis vous l’achetez une seule fois ; il n’y a pas d’abonnement.”"
+        ],
+        "note": "— York (ActNow), développeur de Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1476,6 +1528,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "代替候補",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "開発者から",
+        "anchor": "from-the-maker"
       },
       {
         "label": "よくある質問",
@@ -1697,6 +1753,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者から",
+        "content": [
+          "ActNowのYork氏が2026年12月29日にこのメモを送ってくれました。開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
+          "“Dictaは、通話にボットを招かずに会議の文字記録を残したい人のためのアプリです。文字起こし、話者の区別、要約の作成を、Mac上で動作するモデルで行います。15日間お試しいただき、その後は買い切りで購入できます。サブスクリプションはありません。”"
+        ],
+        "note": "— York氏（ActNow）、Dicta開発者"
+      },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -1826,6 +1891,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "同类工具",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
       },
       {
         "label": "常见问题",
@@ -2047,6 +2116,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "ActNow 的 York 于 2026 年 12 月 29 日发来这段说明。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
+          "“Dicta 适合想要留下会议文字记录、又不想邀请机器人加入通话的人。它用在 Mac 上运行的模型完成转写、区分说话人并生成摘要。你可以先试用 15 天，之后一次性买断，没有订阅。”"
+        ],
+        "note": "— York（ActNow），Dicta 开发者"
+      },
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2176,6 +2254,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Do desenvolvedor",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -2397,6 +2479,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do desenvolvedor",
+        "content": [
+          "York, da ActNow, enviou esta nota em 29 de dezembro de 2026. São as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
+          "“O Dicta é para quem quer um registro escrito de uma reunião sem convidar um bot para a chamada. Ele transcreve, distingue os falantes e escreve o resumo com modelos que rodam no Mac. Você testa por 15 dias e depois compra uma única vez; não há assinatura.”"
+        ],
+        "note": "— York (ActNow), desenvolvedor do Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -2526,6 +2617,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "البدائل",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
       },
       {
         "label": "الأسئلة الشائعة",
@@ -2747,6 +2842,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "أرسل York من ActNow هذه الملاحظة في 29 ديسمبر 2026. وهي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
+          "“Dicta موجَّه لمن يريد سجلًا مكتوبًا للاجتماع دون دعوة روبوت إلى المكالمة. يفرّغ الصوت نصًّا، ويميّز بين المتحدثين، ويكتب الملخص بنماذج تعمل على جهاز Mac. تجرّبه 15 يومًا ثم تشتريه مرة واحدة؛ ولا يوجد اشتراك.”"
+        ],
+        "note": "— York (ActNow)، مطوّر Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -2876,6 +2980,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "대안",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
       },
       {
         "label": "자주 묻는 질문",
@@ -3096,6 +3204,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격": "무료 요금제, 유료 Pro"
           }
         ]
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "ActNow의 York 님이 2026년 12월 29일에 이 메모를 보내 주셨습니다. 개발자 본인의 말씀이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "“Dicta는 통화에 봇을 초대하지 않고 회의 기록을 글로 남기고 싶은 분들을 위한 앱입니다. Mac에서 실행되는 모델로 받아쓰기, 화자 구분, 요약 작성을 처리합니다. 15일 동안 사용해 본 뒤 한 번만 구매하시면 되며, 구독은 없습니다.”"
+        ],
+        "note": "— York(ActNow), Dicta 개발자"
       },
       "faq": {
         "id": "faq",
