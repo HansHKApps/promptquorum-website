@@ -11,6 +11,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
+    originalSource: 'https://github.com/greencube-ai/greencube/releases/tag/v0.1.58',
+    nugget: {
+      angle: 'Linux build lacks the email, Google and bookings connections',
+      fact: 'The maker’s connections page says that on Linux, connecting Google, email and bookings is not ready yet, so the Linux build of version 0.1.58 does less than the Windows build.',
+      sourceUrl: 'https://greencube.app/connections',
+      readDate: '2026-12-29',
+    },
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-30',
     dateModified: '2026-12-29',
