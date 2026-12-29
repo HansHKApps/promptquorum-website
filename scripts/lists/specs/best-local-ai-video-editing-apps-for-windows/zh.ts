@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 视频剪辑应用推荐：8 款适合字幕、短片和画质放大的选择',
-  seoTitle: 'Windows 本地 AI 视频剪辑应用推荐：8 款字幕与短片',
-  metaDescription: '8 款 Windows 视频剪辑应用，用本地 AI 做字幕、短片和画质放大：Shotcut、Kdenlive、DaVinci Resolve Studio 等。含 GPU、价格与许可证。',
-  twitterDescription: '在 Windows 上剪辑视频该选哪款应用？8 款可用本地 AI 做字幕、短片和画质放大的应用，按 GPU、Windows 版本和价格对比，数据来自应用记录。',
-  intro: '8 款应用基本涵盖了在 Windows 上用本地 AI 剪辑、加字幕和提升视频质量的主要方式：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:concat}、{app:frameshift}、{app:vapourkit} 和 {app:topaz-video}。本页只针对 Windows，因此重点看安装包、Windows 版本、GPU 后端，以及构建版本是否签名；所有系统的选择见[全平台视频剪辑榜单](/power-local-llm/best-local-ai-video-editing-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了全部 {N} 款带有视频剪辑标签的 Windows 应用。',
+  title: 'Windows 本地 AI 视频剪辑应用推荐：9 款适合字幕、短片和画质放大的选择',
+  seoTitle: 'Windows 本地 AI 视频剪辑应用推荐：9 款字幕与短片',
+  metaDescription: '9 款 Windows 视频剪辑应用，用本地 AI 做字幕、短片和画质放大：Shotcut、Kdenlive、DaVinci Resolve Studio 等。含 GPU、价格与许可证。',
+  twitterDescription: '在 Windows 上剪辑视频该选哪款应用？9 款可用本地 AI 做字幕、短片和画质放大的应用，按 GPU、Windows 版本和价格对比，数据来自应用记录。',
+  intro: '9 款应用基本涵盖了在 Windows 上用本地 AI 剪辑、加字幕和提升视频质量的主要方式：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:concat}、{app:frameshift}、{app:vapourkit}、{app:topaz-video} 和 {app:crisp-video}。本页只针对 Windows，因此重点看安装包、Windows 版本、GPU 后端，以及构建版本是否签名；所有系统的选择见[全平台视频剪辑榜单](/power-local-llm/best-local-ai-video-editing-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了全部 {N} 款带有视频剪辑标签的 Windows 应用。',
   audience: '想在 Windows 上用本地 AI 剪辑、加字幕、切短片或放大画质，并需要与自己的 GPU、Windows 版本和预算相匹配的应用的用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 本地 AI 视频剪辑应用',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**先从 Shotcut 或 Kdenlive 开始：两者都是免费开源编辑器，有 Windows 安装包，并能用语音模型自动生成字幕。想要带 Neural Engine 工具的付费套件选 DaVinci Resolve Studio，做短片选 AutoClip，放大画质选 Vapourkit 或 Topaz Video。**',
   quickAnswer: {
     question: '在 Windows 上用本地 AI 剪辑视频，应该选哪款应用？',
-    answer: '取决于 GPU、Windows 版本和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是付费套件，AutoClip 和 Concat 用来切短片并加字幕，FrameShift 和 Vapourkit 用你自己的 GPU 放大画质，Topaz Video 是付费的画质增强工具。',
+    answer: '取决于 GPU、Windows 版本和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是付费套件，AutoClip 和 Concat 用来切短片并加字幕，FrameShift 和 Vapourkit 用你自己的 GPU 放大画质，Topaz Video 和 Crisp Video 用来提升画质。',
     bullets: [
       '提供安装包、便携 zip 和 Arm 版本的免费编辑器：Shotcut。提供安装版和独立版的免费编辑器：Kdenlive。',
       '带 Neural Engine 工具的付费套件：DaVinci Resolve Studio。',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装包、Windows 版本、GPU 后端、价格和任务挑选了 8 款 Windows 视频剪辑应用，平台、价格和许可证均读取自各应用的目录记录。',
+    one: '按安装包、Windows 版本、GPU 后端、价格和任务挑选了 9 款 Windows 视频剪辑应用，平台、价格和许可证均读取自各应用的目录记录。',
     plain: '这里的视频剪辑指剪切素材、添加字幕、制作短片和提升画质。“本地”指应用在你自己的电脑上完成这些工作，而不是交给网络服务。部分应用还提供云端模型或云端渲染，请查看“运行方式”一列。',
     items: [
       '可用语音识别生成字幕的免费编辑器：{app:shotcut}（安装包、便携 zip 和 Arm 版本）和 {app:kdenlive}（安装版和独立版）。',
       '付费套件：{app:davinci-resolve-studio}。付费画质增强工具：{app:topaz-video}。',
+      '以一次性价格修复老视频：{app:crisp-video}（可先用免费版试用）。',
       '长视频切短片：{app:autoclip}。在本机生成字幕的免费测试版编辑器：{app:concat}。',
       '使用 GPU 的免费放大工具：{app:frameshift} 和 {app:vapourkit}。',
       '先确认你的 GPU 和签名情况：AutoClip 和 Concat 称其 Windows 版本未签名，Topaz Video 把 6 GB 显存的独立 GPU 列为最低要求。',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**把长录像切成带字幕的短片：**{app:autoclip}。',
       '**用自己的 GPU 放大和修复视频：**{app:frameshift} 或 {app:vapourkit}；处理动漫素材可看 {app:the-anime-scripter}，其桌面应用在 DirectML、NCNN 和 CPU 上免费，其他 GPU 后端需要赞助才能解锁，而它的开源命令行工具则包含全部后端。',
       '**注明 GPU 要求的付费增强工具：**{app:topaz-video} 列出了 6 GB 显存的独立 GPU；或 {app:videoproc-converter-ai}，其厂商列出了 Intel QSV、NVIDIA CUDA 和 NVENC、AMD 与 Vulkan 加速，并把支持 OpenGL 3.3 的集成或独立 GPU 列为最低要求。',
+      '**以一次性价格修复老视频或低分辨率视频：**{app:crisp-video}（可先用免费版试用；AI 放大需要支持 Vulkan 的显卡）。',
       '**由 Claude Code 或 Codex CLI 替你操作的编辑器：**{app:baocut}，它需要已登录的智能体引擎（如这两者之一）和你自己安装的 ffmpeg，其 README 列出了 Windows 的 CPU、CUDA 和 Vulkan 未签名安装包，并说明 GPU 推理尚未在硬件上测试。',
       '**其他系统或条件：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) 和[开源](/power-local-llm/best-local-ai-video-editing-apps-open-source)视频剪辑榜单。',
     ],
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Topaz Video 是适用于 Windows 和 Mac 的付费画质增强工具。**[厂商页面](https://www.topazlabs.com/topaz-video)列出了放大、降噪、帧插值和防抖，介绍了文件保留在你电脑上的本地渲染和使用积分的云端渲染选项，并给出按月或按年计费的订阅方案；厂商的 [1.8.0 发布帖](https://community.topazlabs.com/t/topaz-video-1-8-0/106153)把部分模型标为仅限云端。[系统要求](https://docs.topazlabs.com/topaz-video/system-requirements)把 Windows 10、16 GB 内存和 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU 列为最低配置，并称该应用在激活、下载模型、更新和云端渲染时需要联网。',
       skip: '如果你想要免费工具、不想订阅，或只有集成显卡就不适合：系统要求页面称，没有独立显卡时，很少有处理能以可用的速度运行。',
     },
+    {
+      slug: 'crisp-video',
+      role: '适用于 Windows 的买断制视频放大与修复软件',
+      bestFor: '修复老视频、一次性付费',
+      why: '**Crisp Video 是桌面应用，用在你自己 Windows 电脑上运行的 AI 模型放大、降噪并修复视频，还能在时间线上剪辑片段。**[厂商网站](https://crispvideo.app/)列出了用 Real-ESRGAN 放大、用 RIFE 做慢动作和更流畅的运动、除尘修复，以及无需账号的免费版，[价格页面](https://crispvideo.app/pricing/)把 Pro 描述为一次性购买。',
+      skip: '如果你需要完全免费的工具，或显卡不支持 Vulkan，可以跳过：[Windows 页面](https://crispvideo.app/windows/)说明，AI 放大需要支持 Vulkan 的显卡，否则只做标准放大，不使用 AI；[免费版与 Pro 对比页面](https://crispvideo.app/free-vs-pro/)说明，免费版把 AI 增强视频限制在每次导出 15 秒，并加上小标记。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
@@ -149,9 +158,9 @@ export const copy: ListCopy = {
   faq: {
     title: '常见问题',
     faqs: [
-      { q: 'Windows 上最好的本地 AI 视频剪辑应用是什么？', a: '取决于你的 GPU 和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是付费套件，AutoClip 制作带字幕的短片，FrameShift 和 Vapourkit 用你自己的 GPU 放大画质，Topaz Video 是付费的画质增强工具。上面的推荐分别给出了理由。' },
-      { q: '这些视频剪辑应用需要 NVIDIA GPU 吗？', a: '并非都需要。据厂商说明，Kdenlive 的 GPU 语音识别需要支持 CUDA 的 GPU，Vapourkit 为 NVIDIA 16 系列或更新的显卡列出 TensorRT，并为支持 DirectX 12 的 AMD、Intel 或 NVIDIA GPU 列出 DirectML，FrameShift 通过 DirectML 放大并可回退到 CPU，Shotcut 的发布说明介绍了用于语音转文字的 Vulkan GPU 选项，Topaz Video 列出了 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU。' },
-      { q: '这些 Windows 视频剪辑应用中哪些是免费的？', a: 'Shotcut（官网下载）、Kdenlive、AutoClip、Concat、FrameShift 和 Vapourkit 被记录为免费，但 Shotcut 的 Microsoft Store 版本据其主要开发者称是付费选项。Concat 的 README 只对基于其代码的闭源产品设定收入上限，使用应用本身不受此限，FrameShift 的 README 为其可选的 BRIA 权重规定了非商业条款，Vapourkit 的文档称其内置模型大多采用非商业的 CC BY-NC-SA 4.0 许可证。DaVinci Resolve Studio 和 Topaz Video 是付费的，Topaz Video 按订阅出售。' },
+      { q: 'Windows 上最好的本地 AI 视频剪辑应用是什么？', a: '取决于你的 GPU 和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是付费套件，AutoClip 制作带字幕的短片，FrameShift 和 Vapourkit 用你自己的 GPU 放大画质，Topaz Video 和 Crisp Video 用来提升画质。上面的推荐分别给出了理由。' },
+      { q: '这些视频剪辑应用需要 NVIDIA GPU 吗？', a: '并非都需要。据厂商说明，Kdenlive 的 GPU 语音识别需要支持 CUDA 的 GPU，Vapourkit 为 NVIDIA 16 系列或更新的显卡列出 TensorRT，并为支持 DirectX 12 的 AMD、Intel 或 NVIDIA GPU 列出 DirectML，FrameShift 通过 DirectML 放大并可回退到 CPU，Shotcut 的发布说明介绍了用于语音转文字的 Vulkan GPU 选项，Topaz Video 列出了 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU。Crisp Video 的 Windows 页面写明，AI 放大需要支持 Vulkan 的显卡。' },
+      { q: '这些 Windows 视频剪辑应用中哪些是免费的？', a: 'Shotcut（官网下载）、Kdenlive、AutoClip、Concat、FrameShift 和 Vapourkit 被记录为免费，但 Shotcut 的 Microsoft Store 版本据其主要开发者称是付费选项。Concat 的 README 只对基于其代码的闭源产品设定收入上限，使用应用本身不受此限，FrameShift 的 README 为其可选的 BRIA 权重规定了非商业条款，Vapourkit 的文档称其内置模型大多采用非商业的 CC BY-NC-SA 4.0 许可证。DaVinci Resolve Studio 和 Topaz Video 是付费的，Topaz Video 按订阅出售。Crisp Video 有免费版和一次性付费的 Pro 版。' },
       { q: '这些应用中哪些能在 Windows on Arm 上运行？', a: 'Shotcut 的下载页面列出了 Arm 安装包和 zip。Concat 的 README 称 Arm 版本的构建已暂停，AutoClip、FrameShift 和 Vapourkit 的 README 只列出 x64。Kdenlive、DaVinci Resolve Studio 和 Topaz Video 请打开厂商页面核对。' },
       { q: '在 Windows 上用本地 AI 剪辑视频需要联网吗？', a: '通常只需要一次：应用首次使用时会下载语音模型，有时还会下载其他文件，之后本地步骤可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，混合型应用也可能使用在线服务。要检查自己的设置，请在下载后关闭 Wi-Fi 并运行一项任务。' },
       { q: 'Premiere Pro、Clipchamp 或 CapCut 在这个榜单里吗？', a: '不在。本榜单只涵盖目录中拥有 PromptQuorum 评测的应用，Adobe 和微软的编辑器以及 CapCut 没有评测，所以 PromptQuorum 没有它们的资料，也不做比较。' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 동영상 편집 앱 추천 8선: 자막, 클립, 업스케일',
-  seoTitle: 'Mac용 로컬 AI 동영상 편집 앱 8선: 자막과 클립',
-  metaDescription: '자막, 클립 만들기, 업스케일을 로컬 AI로 처리하는 Mac용 동영상 편집 앱 8개를 소개합니다. Shotcut, Kdenlive, DaVinci Resolve Studio 등. 가격과 라이선스.',
-  twitterDescription: 'Mac에서 동영상을 편집하려면 어떤 앱을 골라야 할까요? 자막, 짧은 클립, 업스케일을 로컬 AI로 처리하는 앱 8개를 macOS 빌드, 칩, 가격별로 앱 기록의 정보와 함께 소개합니다.',
-  intro: 'Mac에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 화질을 높이는 주요 방법은 다음 8개 앱으로 대부분 다룰 수 있습니다: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:videoproc-converter-ai}. 이 목록은 Mac 전용이므로 macOS 빌드, Apple silicon과 Intel, 각 앱의 설치 방법을 살펴봅니다. 모든 운영체제는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 동영상 편집 태그가 붙은 Mac 앱 {N}개가 모두 나옵니다.',
+  title: 'Mac용 로컬 AI 동영상 편집 앱 추천 9선: 자막, 클립, 업스케일',
+  seoTitle: 'Mac용 로컬 AI 동영상 편집 앱 9선: 자막과 클립',
+  metaDescription: '자막, 클립 만들기, 업스케일을 로컬 AI로 처리하는 Mac용 동영상 편집 앱 9개를 소개합니다. Shotcut, Kdenlive, DaVinci Resolve Studio 등. 가격과 라이선스.',
+  twitterDescription: 'Mac에서 동영상을 편집하려면 어떤 앱을 골라야 할까요? 자막, 짧은 클립, 업스케일을 로컬 AI로 처리하는 앱 9개를 macOS 빌드, 칩, 가격별로 앱 기록의 정보와 함께 소개합니다.',
+  intro: 'Mac에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 화질을 높이는 주요 방법은 다음 9개 앱으로 대부분 다룰 수 있습니다: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video}, {app:videoproc-converter-ai}. 이 목록은 Mac 전용이므로 macOS 빌드, Apple silicon과 Intel, 각 앱의 설치 방법을 살펴봅니다. 모든 운영체제는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 동영상 편집 태그가 붙은 Mac 앱 {N}개가 모두 나옵니다.',
   audience: 'Mac에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 클립을 만들거나 업스케일하려 하며 칩, macOS 버전, 예산에 맞는 앱이 필요한 분',
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 로컬 AI 동영상 편집 앱',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'macOS 빌드, 칩, 가격, 작업 내용에 따라 Mac용 동영상 편집 앱 8개를 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
+    one: 'macOS 빌드, 칩, 가격, 작업 내용에 따라 Mac용 동영상 편집 앱 9개를 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
     plain: '여기서 동영상 편집은 영상을 자르고, 자막을 넣고, 짧은 클립을 만들고, 화질을 높이는 일을 뜻합니다. “로컬”은 웹 서비스가 아니라 사용자의 Mac에서 그 작업을 처리한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 함께 제공하는 앱도 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '음성 인식 자막을 지원하는 무료 편집기: {app:shotcut}(유니버설 빌드)와 {app:kdenlive}(Apple silicon·Intel 설치 파일).',
       '제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트: {app:davinci-resolve-studio}. 유료 화질 개선 도구: {app:topaz-video}와 {app:videoproc-converter-ai}.',
+      '오래된 영상을 한 번 결제 가격으로 복원: {app:crisp-video}(Apple silicon, 무료 버전으로 체험 가능).',
       '긴 영상을 클립으로: {app:autoclip}. 화면 녹화: {app:openscreen}. 직접 로그인하는 클라우드 코딩 에이전트와 함께 쓰는 편집기: {app:baocut}.',
       '먼저 칩을 확인하십시오. AutoClip의 데스크톱 앱과 BaoCut의 패키지는 Apple silicon을 대상으로 합니다.',
       '텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. “관련 글”의 영상 생성 목록을 참고하십시오.',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Mac에서 녹화하는 튜토리얼과 제품 데모:** {app:openscreen}.',
       '**직접 로그인하는 클라우드 코딩 에이전트(Claude Code나 Codex CLI)와 함께 쓰고 로컬 받아쓰기 옵션이 있는 편집기:** {app:baocut}.',
       '**더 선명하고, 더 크고, 더 부드러운 영상:** {app:topaz-video} 또는 {app:videoproc-converter-ai}, Apple silicon에서 애니메이션 영상은 {app:the-anime-scripter}.',
+      '**오래된 영상이나 저해상도 영상을 한 번 결제 가격으로 복원:** {app:crisp-video}(macOS 14 이상의 Apple silicon, 무료 버전으로 체험 가능).',
       '**다른 운영체제나 조건:** [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)와 [오픈소스](/power-local-llm/best-local-ai-video-editing-apps-open-source) 동영상 편집 목록.',
     ],
   },
@@ -98,6 +100,13 @@ export const copy: ListCopy = {
       skip: '무료 도구를 원하거나 구독이 싫다면 맞지 않습니다. [제작사의 시스템 요구 사항 페이지](https://docs.topazlabs.com/topaz-video/system-requirements)는 Mac 최소 사양으로 macOS 13, M 시리즈 프로세서, 16 GB RAM을 제시하며 Intel 기반 Mac은 현재 지원되지 않는다고 밝힙니다.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Mac용 한 번 결제 영상 확대·복원 앱',
+      bestFor: '오래된 영상 복원, 한 번 결제 가격',
+      why: '**Crisp Video는 내 Mac에서 AI 모델로 영상을 확대하고 노이즈를 줄이고 복원하며 타임라인에서 클립도 편집하는 데스크톱 앱입니다.** [제작사 사이트](https://crispvideo.app/)에는 Apple silicon(M1 이상)과 macOS 14 이상, Real-ESRGAN 기반 확대, RIFE 기반 슬로모션과 더 부드러운 움직임, 먼지 제거, 생성형 Max 모드, 계정이 필요 없는 무료 버전이 나와 있고, [가격 페이지](https://crispvideo.app/pricing/)는 Pro를 한 번 결제하는 구매로 설명합니다.',
+      skip: 'Intel Mac을 쓰거나 완전히 무료인 도구가 필요하다면 건너뛰십시오. 제작사는 Apple silicon을 요구하며, [무료와 Pro 비교 페이지](https://crispvideo.app/free-vs-pro/)에 따르면 무료 버전은 AI로 개선한 영상을 내보내기 1회당 15초에서 멈추고 작은 표시를 넣습니다. Max에는 영상 48 GB, 사진 16 GB 메모리가 필요합니다.',
+    },
+    {
       slug: 'videoproc-converter-ai',
       role: '무료 체험이 있는 유료 화질 개선·변환 앱',
       bestFor: '업스케일, 부드러운 프레임, 변환',
@@ -106,7 +115,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Mac에서 가장 좋은 로컬 AI 동영상 편집 앱은 무엇입니까?', a: '칩과 작업에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트이며, AutoClip은 Apple silicon에서 자막 클립을 만들고, Topaz Video와 VideoProc Converter AI는 화질을 개선합니다. 각 앱의 이유는 위 추천 항목에 있습니다.' },
       { q: '이 동영상 편집 앱 중 Intel Mac에서 실행되는 것은 무엇입니까?', a: '제작사에 따르면 Kdenlive에는 Intel용 설치 파일이 있고, Shotcut은 macOS 유니버설 빌드를 제공하며, Concat의 README는 Intel 빌드를 언급합니다. AutoClip의 데스크톱 앱과 BaoCut의 패키지는 Apple silicon을 대상으로 합니다. 나머지 추천 앱은 제작사 페이지를 열어 칩을 확인하십시오.' },
-      { q: '이 Mac용 동영상 편집 앱 중 무료인 것은 무엇입니까?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut, OpenScreen이 무료로 기록되어 있으며, BaoCut의 라이선스는 소스 공개(source-available)이고 오픈소스가 아닙니다. DaVinci Resolve Studio, Topaz Video, VideoProc Converter AI는 유료이며 VideoProc은 무료 체험을 제공합니다. 선택적인 유료 부분은 각 리뷰에서 확인하십시오.' },
+      { q: '이 Mac용 동영상 편집 앱 중 무료인 것은 무엇입니까?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut, OpenScreen이 무료로 기록되어 있으며, BaoCut의 라이선스는 소스 공개(source-available)이고 오픈소스가 아닙니다. DaVinci Resolve Studio, Topaz Video, VideoProc Converter AI는 유료이며 VideoProc은 무료 체험을 제공합니다. 선택적인 유료 부분은 각 리뷰에서 확인하십시오. Crisp Video에는 무료 버전과 한 번 결제하는 유료 Pro가 있습니다.' },
       { q: 'Mac에서 로컬 AI 동영상 편집을 하려면 인터넷이 필요합니까?', a: '대개 한 번입니다. 앱은 첫 실행 때 음성 모델과 때로는 추가 파일을 내려받고, 그 뒤에는 로컬 단계를 연결 없이 실행할 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 직접 확인하려면 다운로드 후 Wi-Fi를 끄고 작업 하나를 실행해 보십시오.' },
       { q: 'Final Cut Pro, iMovie, CapCut은 이 목록에 있습니까?', a: '없습니다. 이 목록은 디렉터리에 PromptQuorum 리뷰가 있는 앱만 다루며, Apple의 편집기와 CapCut에는 리뷰가 없으므로 PromptQuorum은 이들에 대한 정보가 없고 비교도 하지 않습니다.' },
       { q: '편집기의 AI가 내 Mac에서 실행되는지 클라우드에서 실행되는지 어떻게 알 수 있습니까?', a: '제작사 페이지와 “실행 방식” 열을 읽은 뒤 시험해 보십시오. AI 단계에 크레딧 카운터나 계정 로그인이 있다면 확인해 볼 단서이며, [Topaz Video 페이지](https://www.topazlabs.com/topaz-video)도 클라우드 모드의 크레딧을 설명합니다. Wi-Fi를 끄면 멈추는 단계는 연결이 필요합니다.' },

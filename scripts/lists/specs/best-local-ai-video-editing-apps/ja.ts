@@ -1,34 +1,35 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIで使える動画編集アプリおすすめ8選：カット・字幕・アップスケール',
-  seoTitle: '動画編集向けローカルAIアプリ8選：カット・字幕・高画質化',
-  metaDescription: 'カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ8本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。',
-  twitterDescription: 'ローカルAIで動画を編集するなら、どのアプリを選ぶべきでしょうか。カット、字幕、ショートクリップ、アップスケールの用途別に8本を、アプリ記録の価格とライセンス付きで紹介します。',
-  intro: 'カット、字幕付け、クリーンアップ、アップスケールを自分のパソコン上のローカルAIで行う方法は、次の8本のアプリでほぼカバーできます：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:davinci-resolve-studio}。このリストは、お使いのOS、グラフィックスカード、やりたい作業に合わせてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いた{N}個のアプリすべてを載せています。',
+  title: 'ローカルAIで使える動画編集アプリおすすめ9選：カット・字幕・アップスケール',
+  seoTitle: '動画編集向けローカルAIアプリ9選：カット・字幕・高画質化',
+  metaDescription: 'カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ9本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。',
+  twitterDescription: 'ローカルAIで動画を編集するなら、どのアプリを選ぶべきでしょうか。カット、字幕、ショートクリップ、アップスケールの用途別に9本を、アプリ記録の価格とライセンス付きで紹介します。',
+  intro: 'カット、字幕付け、クリーンアップ、アップスケールを自分のパソコン上のローカルAIで行う方法は、次の9本のアプリでほぼカバーできます：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video}、{app:davinci-resolve-studio}。このリストは、お使いのOS、グラフィックスカード、やりたい作業に合わせてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いた{N}個のアプリすべてを載せています。',
   audience: '自分のパソコンで動画のカット、字幕付け、クリーンアップ、アップスケールを行いたく、OS、グラフィックスカード、予算に合うアプリを探している方',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI動画編集アプリ',
   targetKeywords: ['動画編集 ローカルAI', 'オフライン 動画編集 AI', '動画編集 無料 AI ソフト', 'オープンソース 動画編集ソフト', '動画 アップスケール 無料', '動画 自動字幕 オフライン', '長尺動画 ショート切り抜き', '動画 高画質化 ソフト'],
-  leadAnswerBlock: '**作業内容で選びます。パソコンでカットと字幕付けをするなら、まずKdenlive（無料）かConcat（無料、Androidにも対応）です。長い動画を字幕付きクリップにするならAutoClip、WindowsとLinuxで無料のアップスケールならVapourkitを選びます。有料の選択肢はDaVinci Resolve StudioとTopaz Videoです。**',
+  leadAnswerBlock: '**作業内容で選びます。パソコンでカットと字幕付けをするなら、まずKdenlive（無料）かConcat（無料、Androidにも対応）です。長い動画を字幕付きクリップにするならAutoClip、WindowsとLinuxで無料のアップスケールならVapourkitを選びます。有料の選択肢はDaVinci Resolve Studio、Topaz Video、Crisp Videoです。**',
   quickAnswer: {
     question: 'ローカルAIで自分のパソコンの動画を編集するなら、どのアプリを選ぶべきですか。',
     answer: '作業内容とグラフィックスカードによって変わります。KdenliveとConcatはローカルで字幕を作れる無料のエディターで、AutoClipは長い動画から短いクリップを作り、VapourkitとTopaz Videoは映像のアップスケールとクリーンアップに使います。DaVinci Resolve StudioはNeural Engineのツールを備えた有料スイートです。',
     bullets: [
       'Windows、macOS、Linuxの無料エディター：Kdenlive。Androidでも動く無料エディター：Concat。',
       '長い動画を字幕付きの短いクリップに：AutoClip。ローカルで字幕を作れる画面録画：OpenScreen。',
-      '映像のアップスケールや修復：Vapourkit（無料、WindowsとLinux）、FrameShift（無料、Windows）、Topaz Video（有料、WindowsとMac）。',
+      '映像のアップスケールや修復：Vapourkit（無料、WindowsとLinux）、FrameShift（無料、Windows）、Topaz Video（有料、WindowsとMac）。古い映像を買い切り価格で復元：Crisp Video（WindowsとMac）。',
       'カラー、オーディオ、Neural Engineのツールを1つにまとめたスイート：DaVinci Resolve Studio（有料）。',
     ],
   },
   tldr: {
     title: '重要ポイント',
-    one: '動画編集アプリ8本を作業内容とプラットフォームで選び、価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '動画編集アプリ9本を作業内容とプラットフォームで選び、価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'ここでの動画編集とは、映像のカット、字幕の追加、クリーンアップ、アップスケールのことです。「ローカル」とは、Webサービスに送らず、自分のパソコン上でアプリが作業を行うという意味です。クラウドモデルやクラウドレンダリングを選べるアプリもあるため、「動作環境」列を確認してください。',
     items: [
       'タイムライン付きの無料エディター：{app:kdenlive}（Windows、macOS、Linux）と{app:concat}（Androidにも対応）。',
       '長い動画を字幕付きクリップに：{app:autoclip}。ローカルで字幕を作れる画面録画：{app:openscreen}。',
       'アップスケールとクリーンアップ：{app:vapourkit}（無料）、{app:frameshift}（無料、Windows）、{app:topaz-video}（有料）。',
+      '古い動画を買い切り価格で復元：{app:crisp-video}（WindowsとMac、無料版で試せます）。',
       'Neural Engineのツールを備えたスイート：{app:davinci-resolve-studio}（有料）。',
       'テキストのプロンプトから新しい動画を作るのは別の作業です。「関連記事」の画像・動画ガイドを参照してください。',
     ],
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**長い録画を字幕付きクリップに切り出す：**{app:autoclip}。',
       '**ローカルで字幕を作れる画面録画と製品デモ：**{app:openscreen}。',
       '**アップスケールとクリーンアップ：**{app:vapourkit}（無料、WindowsとLinux）、{app:frameshift}（無料、Windows、右クリックメニューから）、{app:topaz-video}（有料、WindowsとMac）。',
+      '**古い動画や低解像度の動画を買い切り価格で復元：**{app:crisp-video}（WindowsとMac、無料版で試せます）。',
       '**Neural Engineのツールを備えた、カラー、オーディオ、編集のための有料スイート：**{app:davinci-resolve-studio}。',
       '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-video-editing-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
@@ -97,6 +99,13 @@ export const copy: ListCopy = {
       skip: '無料のツールがほしい場合やサブスクリプションを避けたい場合は見送ってください。VapourkitとFrameShiftは無料でアップスケールできます。素材をパソコンの外に出したくないなら、ローカルレンダリングを選んでください。開発元のページではクラウドレンダリングは選択肢の1つとされています。',
     },
     {
+      slug: 'crisp-video',
+      role: 'MacとWindows向けの買い切り型の動画アップスケール・復元アプリ',
+      bestFor: '古い動画の復元、買い切り価格',
+      why: '**Crisp Videoは、MacとWindows向けのデスクトップアプリで、自分のパソコン上のAIモデルで動画のアップスケール、ノイズ除去、復元を行い、タイムラインでクリップの編集もできます。**[開発元のサイト](https://crispvideo.app/ja/)には、Real-ESRGANによるアップスケール、RIFEによるスローモーションとなめらかな動き、ほこり除去、Mac専用の生成的なMaxモード、アカウント不要の無料版が載っており、[料金ページ](https://crispvideo.app/pricing/)ではProが買い切りと説明されています。',
+      skip: '完全に無料のツールが必要な場合は見送ってください。開発元の[無料版とPro版のページ](https://crispvideo.app/ja/free-or-pro/)によると、無料版はAIで高画質化した動画を1回の書き出しにつき15秒で止め、小さなマークを付けます。[Windowsのページ](https://crispvideo.app/windows/)によると、WindowsではAIアップスケーラーにVulkan対応のグラフィックスが必要です。MaxはMac専用で、動画には48 GBのメモリが必要とされています。',
+    },
+    {
       slug: 'davinci-resolve-studio',
       role: 'Neural Engineのツールを備えた有料スイート',
       bestFor: 'カラー、オーディオ、AIツールを1つに',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -146,8 +155,8 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'ローカルAIの動画編集アプリでおすすめはどれですか。', a: '作業内容によります。パソコンで無料のカットと字幕付けならKdenliveかConcat、長い動画から短いクリップを作るならAutoClip、アップスケールなら無料のVapourkitか有料のTopaz Video、Neural Engineのツールを備えた有料スイートならDaVinci Resolve Studioです。' },
-      { q: 'この中で無料のアプリはどれですか。', a: 'Kdenlive、Concat、AutoClip、OpenScreen、FrameShift、Vapourkitが無料として登録されています。Topaz VideoとDaVinci Resolve Studioは有料です。オプションの有料部分や、商用利用を制限するモデルのライセンスは、各アプリのレビューで確認してください。' },
-      { q: 'Macで使えるアプリはどれですか。', a: 'Kdenlive、Concat、OpenScreen、Topaz Video、DaVinci Resolve StudioがmacOSに対応しており、AutoClipのREADMEにはApple siliconのMacが挙げられています。VapourkitとFrameShiftはmacOS版を挙げていません。末尾の表で、タグ付きの各アプリの対応プラットフォームを確認できます。' },
+      { q: 'この中で無料のアプリはどれですか。', a: 'Kdenlive、Concat、AutoClip、OpenScreen、FrameShift、Vapourkitが無料として登録されています。Topaz VideoとDaVinci Resolve Studioは有料です。オプションの有料部分や、商用利用を制限するモデルのライセンスは、各アプリのレビューで確認してください。Crisp Videoには無料版と、買い切りの有料Pro版があります。' },
+      { q: 'Macで使えるアプリはどれですか。', a: 'Kdenlive、Concat、OpenScreen、Topaz Video、DaVinci Resolve StudioがmacOSに対応しており、AutoClipのREADMEにはApple siliconのMacが挙げられています。VapourkitとFrameShiftはmacOS版を挙げていません。末尾の表で、タグ付きの各アプリの対応プラットフォームを確認できます。Crisp VideoもmacOSに対応しており、Apple siliconとmacOS 14以降が必要です。' },
       { q: '動画に字幕を付けられるアプリはどれですか。', a: 'Kdenliveのドキュメントには、VOSKとWhisperが挙げられ、ConcatのREADMEには自分のマシン上で作る自動字幕が、AutoClipにはクリップへ焼き込む字幕が説明されています。OpenScreenのドキュメントにはwhisper.cppでローカルに作る字幕が、FrameShiftのREADMEにはローカルのWhisperで作る字幕ファイルが説明されています。詳細は各アプリのレビューをご覧ください。' },
       { q: '動画のアップスケールやクリーンアップができるアプリはどれですか。', a: 'VapourkitとFrameShiftは無料で、自分のパソコン上のAIモデルで動画をアップスケールします。Topaz Videoはアップスケール、ノイズ除去、補間を挙げており、DaVinci Resolve StudioはNeural EngineのツールとしてSuper Scaleを挙げています。各開発元のページがこれらの機能を説明しており、PromptQuorumは結果を比較していません。' },
       { q: '動画編集アプリと動画生成アプリは同じものですか。', a: 'いいえ。編集アプリはすでにある素材を加工し、生成アプリはテキストや画像のプロンプトから新しいクリップを作ります。生成側には専用のガイドとリストがあり、「関連記事」からたどれます。' },

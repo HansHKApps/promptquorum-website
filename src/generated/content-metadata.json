@@ -6027,7 +6027,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1227 listed projects."
+          "title": "The 14 categories of the directory, covering 1228 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -8784,7 +8784,7 @@
       "images": []
     },
     "voxtmini-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -13932,7 +13932,7 @@
       "images": []
     },
     "dicta-actnow-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -15444,7 +15444,7 @@
       "images": []
     },
     "refto-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -20052,7 +20052,7 @@
       "images": []
     },
     "audiosmith-review": {
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -28029,6 +28029,24 @@
       "dateModified": "2026-12-27",
       "lastFactChecked": null,
       "publishDate": "2026-12-27",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "crisp-video-review": {
+      "dateModified": "2026-12-29",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-29",
       "hasSections": true,
       "langs": [
         "en",

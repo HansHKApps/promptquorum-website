@@ -2292,7 +2292,7 @@
         "slug": "voxtmini-review",
         "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
         "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -6112,7 +6112,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6275,6 +6275,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+        "url": "/power-local-llm/refto-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voxtmini-review",
+        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+        "url": "/power-local-llm/voxtmini-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -6320,33 +6344,9 @@
         "url": "/power-local-llm/best-local-ai-apps-for-ipad",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-linux",
-        "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
-        "url": "/power-local-llm/best-local-ai-apps-for-linux",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-raspberry-pi",
-        "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
-        "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-windows",
-        "title": "Best Local AI Apps for Windows: 8 Picks for Chat, Images, Voice and Code",
-        "url": "/power-local-llm/best-local-ai-apps-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 574,
+    "totalCount": 573,
     "capped": true
   },
   "Piper TTS": {
@@ -7607,6 +7607,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "claude-real-video-review",
         "title": "claude-real-video Review: Your AI Provider May Get Frames",
         "url": "/power-local-llm/claude-real-video-review",
@@ -7638,7 +7646,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "RikkaHub": {
@@ -8723,6 +8731,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-video-editing-apps",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-windows",
         "title": "Best Local AI Photo Editing and Upscaling Apps for Windows: 8 Picks by Windows Version and GPU",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows",
@@ -8763,38 +8779,30 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
-        "url": "/power-local-llm/best-local-ai-video-editing-apps",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-video-editing-apps-for-mac",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
-        "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
+        "slug": "best-local-ai-video-editing-apps-for-windows",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "frameshift-review",
-        "title": "FrameShift Review: Windows Only, AI Models Download Later",
-        "url": "/power-local-llm/frameshift-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nextgenup-review",
-        "title": "NextGenUp Review: Free Local AI Upscaler and Media Tools",
-        "url": "/power-local-llm/nextgenup-review",
-        "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 16,
     "capped": true
   },
   "AnimateDiff": {
@@ -12891,18 +12899,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "heard-review",
-        "title": "Heard Review: Free Means Building It From Source",
-        "url": "/power-local-llm/heard-review",
-        "dateModified": "2026-12-25",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "audiosmith-review",
-        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
-        "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-24",
+        "slug": "heard-review",
+        "title": "Heard Review: Free Means Building It From Source",
+        "url": "/power-local-llm/heard-review",
+        "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
@@ -13249,6 +13257,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-text-to-speech-apps-open-source",
         "title": "Best Open-Source Text-to-Speech Apps: 8 Picks by Licence, From MIT to AGPL",
         "url": "/power-local-llm/best-local-text-to-speech-apps-open-source",
@@ -13260,14 +13276,6 @@
         "slug": "local-ai-dictation-apps-compared",
         "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
         "url": "/power-local-llm/local-ai-dictation-apps-compared",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-speech-to-text-apps-compared",
-        "title": "Local AI Speech-to-Text Apps Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-speech-to-text-apps-compared",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
@@ -15253,10 +15261,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-dictation-apps-compared",
-        "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
-        "url": "/power-local-llm/local-ai-dictation-apps-compared",
-        "dateModified": "2026-12-26",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
         "tier": "mentioned"
       }
     ],
@@ -15738,7 +15746,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 181,
+    "totalCount": 182,
     "capped": true
   },
   "DoodleNote": {
@@ -18386,7 +18394,7 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-24",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -23697,6 +23705,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -23720,7 +23736,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "ReadAnyDoc": {
@@ -24168,7 +24184,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24176,7 +24192,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24184,7 +24200,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25832,7 +25848,7 @@
         "slug": "dicta-actnow-review",
         "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
         "url": "/power-local-llm/dicta-actnow-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -27616,7 +27632,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27624,7 +27640,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27632,7 +27648,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27655,6 +27671,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vapourkit-review",
         "title": "Vapourkit Review: Most Bundled Models Are Non-Commercial",
         "url": "/power-local-llm/vapourkit-review",
@@ -27670,7 +27694,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "5ire": {
@@ -29154,7 +29178,7 @@
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
         "url": "/power-local-llm/refto-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -37012,7 +37036,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37036,7 +37060,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38392,7 +38416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38408,7 +38432,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38424,7 +38448,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38490,7 +38514,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38498,7 +38522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38522,7 +38546,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -39352,7 +39376,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39368,7 +39392,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39406,7 +39430,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -39414,7 +39438,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40376,7 +40400,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40408,7 +40432,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -42902,7 +42926,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42910,7 +42934,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42926,7 +42950,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43196,7 +43220,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43604,7 +43628,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-mac",
-        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43612,7 +43636,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43628,7 +43652,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45971,6 +45995,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ghosty-notes-review",
         "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
         "url": "/power-local-llm/ghosty-notes-review",
@@ -46016,17 +46048,9 @@
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-app-low-end-pc",
-        "title": "Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)",
-        "url": "/power-local-llm/best-local-ai-app-low-end-pc",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 341,
+    "totalCount": 342,
     "capped": true
   },
   "AutoRAG": {
@@ -47281,6 +47305,52 @@
       }
     ],
     "totalCount": 4,
+    "capped": false
+  },
+  "Crisp Video": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-video-editing-apps-for-mac",
+        "title": "Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-video-editing-apps-for-windows",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-video-editing-apps",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 5,
     "capped": false
   },
   "VieNeu-TTS": {
@@ -50585,6 +50655,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dicta-actnow-review",
+        "title": "Dicta (ActNow) Review: Mac Meeting Notes With On-Device Models",
+        "url": "/power-local-llm/dicta-actnow-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ghosty-notes-review",
         "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
         "url": "/power-local-llm/ghosty-notes-review",
@@ -50596,6 +50690,22 @@
         "slug": "greencube-review",
         "title": "GreenCube Review: Free Offline AI for Windows and Linux",
         "url": "/power-local-llm/greencube-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "refto-review",
+        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
+        "url": "/power-local-llm/refto-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voxtmini-review",
+        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
+        "url": "/power-local-llm/voxtmini-review",
         "dateModified": "2026-12-29",
         "tier": "about"
       },
@@ -50614,49 +50724,9 @@
         "url": "/power-local-llm/waveprompt-review",
         "dateModified": "2026-12-27",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aigoodbye-review",
-        "title": "AiGoodbye Review: iOS 26 Required, Models Up to 6 GB",
-        "url": "/power-local-llm/aigoodbye-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "askbotty-review",
-        "title": "AskBotty Review: 3 Free Messages a Day, iOS 18 Needed",
-        "url": "/power-local-llm/askbotty-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "basil-review",
-        "title": "Basil Needs iOS 26 and Caps Free Use at 60 Minutes a Month",
-        "url": "/power-local-llm/basil-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cabin-ai-review",
-        "title": "Cabin AI Review: Free Offline AI Chat for iPhone",
-        "url": "/power-local-llm/cabin-ai-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "clearminutes-review",
-        "title": "Clearminutes Review: Free Meeting Notes With AI Summaries",
-        "url": "/power-local-llm/clearminutes-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 1068,
+    "totalCount": 1069,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -50900,7 +50970,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50916,7 +50986,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50928,9 +50998,17 @@
         "url": "/power-local-llm/local-ai-video-editing-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "FrameShift": {
@@ -50946,7 +51024,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps-for-windows",
-        "title": "Best Local AI Video Editing Apps for Windows: 8 Picks for Captions, Clips and Upscaling",
+        "title": "Best Local AI Video Editing Apps for Windows: 9 Picks for Captions, Clips and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50962,7 +51040,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
-        "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
+        "title": "Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
         "dateModified": "2026-12-26",
         "tier": "about"

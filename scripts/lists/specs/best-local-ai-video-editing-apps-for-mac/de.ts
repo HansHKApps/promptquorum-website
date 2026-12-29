@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Videoschnitt-Apps für den Mac: 8 Empfehlungen für Untertitel, Clips und Hochskalierung',
-  seoTitle: 'Beste lokale KI-Videoschnitt-Apps für den Mac: 8 Tipps',
-  metaDescription: 'Acht Videoschnitt-Apps für den Mac mit lokaler KI für Untertitel, Clips und Hochskalierung: Shotcut, Kdenlive, DaVinci Resolve Studio. Chip, Preis, Lizenz.',
-  twitterDescription: 'Welche Videoschnitt-App passt auf Ihren Mac? Acht Apps für Untertitel, Kurzclips und Hochskalierung mit lokaler KI, nach macOS-Version, Chip und Preis, mit Angaben aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, Videos auf dem Mac mit lokaler KI zu schneiden, zu untertiteln und zu verbessern: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video} und {app:videoproc-converter-ai}. Diese Liste gilt nur für den Mac und achtet deshalb auf macOS-Versionen, Apple Silicon und Intel sowie auf den Installationsweg; für alle Betriebssysteme gibt es die [Videoschnitt-Liste für alle Geräte](/power-local-llm/best-local-ai-video-editing-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag Videobearbeitung auf.',
+  title: 'Beste lokale KI-Videoschnitt-Apps für den Mac: 9 Empfehlungen für Untertitel, Clips und Hochskalierung',
+  seoTitle: 'Beste lokale KI-Videoschnitt-Apps für den Mac: 9 Tipps',
+  metaDescription: 'Neun Videoschnitt-Apps für den Mac mit lokaler KI für Untertitel, Clips und Hochskalierung: Shotcut, Kdenlive, DaVinci Resolve Studio. Chip, Preis, Lizenz.',
+  twitterDescription: 'Welche Videoschnitt-App passt auf Ihren Mac? Neun Apps für Untertitel, Kurzclips und Hochskalierung mit lokaler KI, nach macOS-Version, Chip und Preis, mit Angaben aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, Videos auf dem Mac mit lokaler KI zu schneiden, zu untertiteln und zu verbessern: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} und {app:videoproc-converter-ai}. Diese Liste gilt nur für den Mac und achtet deshalb auf macOS-Versionen, Apple Silicon und Intel sowie auf den Installationsweg; für alle Betriebssysteme gibt es die [Videoschnitt-Liste für alle Geräte](/power-local-llm/best-local-ai-video-editing-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag Videobearbeitung auf.',
   audience: 'Mac-Nutzer, die Videos mit lokaler KI schneiden, untertiteln, in Clips teilen oder hochskalieren möchten und eine App suchen, die zu Chip, macOS-Version und Budget passt',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Videoschnitt-Apps für den Mac',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Videoschnitt-Apps für den Mac, nach macOS-Build, Chip, Preis und Aufgabe ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Videoschnitt-Apps für den Mac, nach macOS-Build, Chip, Preis und Aufgabe ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Videobearbeitung heißt hier: Material schneiden, Untertitel hinzufügen, Kurzclips erzeugen und die Qualität verbessern. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Mac erledigt, statt sie an einen Webdienst zu schicken. Manche Apps bieten zusätzlich Cloud-Modelle oder Cloud-Rendering; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Editoren mit Untertiteln per Spracherkennung: {app:shotcut} (universeller macOS-Build) und {app:kdenlive} (Installer für Apple Silicon und Intel).',
       'Kostenpflichtige Suite, die laut Hersteller für Apple Silicon optimiert ist: {app:davinci-resolve-studio}. Kostenpflichtige Verbesserer: {app:topaz-video} und {app:videoproc-converter-ai}.',
+      'Alte Videos zum Einmalpreis restaurieren: {app:crisp-video} (Apple Silicon, kostenlose Version zum Testen).',
       'Langes Video in Clips: {app:autoclip}. Bildschirmaufnahmen: {app:openscreen}. Ein Editor, der mit einem Cloud-Coding-Agenten arbeitet, bei dem Sie sich selbst anmelden: {app:baocut}.',
       'Prüfen Sie zuerst Ihren Chip: Die Desktop-App von AutoClip und die Pakete von BaoCut zielen auf Apple Silicon.',
       'Ein neues Video aus einem Text-Prompt zu erzeugen ist eine andere Aufgabe; siehe die Liste zur Videogenerierung unter „Weiterführende Artikel“.',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Tutorials und Produktdemos, die Sie auf dem Mac aufnehmen:** {app:openscreen}.',
       '**Ein Editor, der mit einem Cloud-Coding-Agenten (Claude Code oder Codex CLI) arbeitet, bei dem Sie sich selbst anmelden, mit lokalen Transkriptionsoptionen:** {app:baocut}.',
       '**Schärferes, größeres oder flüssigeres Material:** {app:topaz-video} oder {app:videoproc-converter-ai}, und {app:the-anime-scripter} für Anime-Material auf Apple Silicon.',
+      '**Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren:** {app:crisp-video} (Apple Silicon mit macOS 14 oder neuer, kostenlose Version zum Testen).',
       '**Ein anderes Betriebssystem oder eine andere Bedingung:** die Videoschnitt-Listen für [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) und für [Open Source](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
@@ -98,6 +100,13 @@ export const copy: ListCopy = {
       skip: 'Verzichten Sie darauf, wenn Sie ein kostenloses Werkzeug wollen oder kein Abo möchten. Die [Seite des Herstellers mit den Systemanforderungen](https://docs.topazlabs.com/topaz-video/system-requirements) nennt als Minimum für den Mac macOS 13, einen Prozessor der M-Serie und 16 GB RAM und gibt an, dass Intel-basierte Macs derzeit nicht unterstützt werden.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Einmalkauf-Tool zum Hochskalieren und Restaurieren für den Mac',
+      bestFor: 'Alte Videos restaurieren, Einmalpreis',
+      why: '**Crisp Video ist eine Desktop-App, die Videos mit KI-Modellen auf Ihrem Mac hochskaliert, entrauscht und restauriert und Clips auf einer Zeitleiste schneidet.** [Die Seite des Herstellers](https://crispvideo.app/de/) nennt Apple Silicon (M1 oder neuer) mit macOS 14 oder neuer, Hochskalierung mit Real-ESRGAN, Zeitlupe und flüssigere Bewegung mit RIFE, Staubreparatur, einen generativen Max-Modus und eine kostenlose Version ohne Konto, und die [Preisseite](https://crispvideo.app/pricing/) beschreibt Pro als Einmalkauf.',
+      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac haben oder ein völlig kostenloses Werkzeug brauchen: Der Hersteller nennt Apple Silicon als Voraussetzung, und laut der Seite [Kostenlos oder Pro](https://crispvideo.app/de/kostenlos-oder-pro/) beendet die kostenlose Version KI-verbesserte Videos nach 15 Sekunden pro Export und fügt ein kleines Zeichen ein. Max braucht laut Hersteller 48 GB Arbeitsspeicher für Video und 16 GB für Fotos.',
+    },
+    {
       slug: 'videoproc-converter-ai',
       role: 'Kostenpflichtiger Verbesserer und Konverter mit Testversion',
       bestFor: 'Hochskalieren, flüssigere Bilder, Konvertieren',
@@ -106,7 +115,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Welche ist die beste lokale KI-Videoschnitt-App für den Mac?', a: 'Das hängt von Ihrem Chip und der Aufgabe ab. Shotcut und Kdenlive sind die kostenlosen Editoren mit Untertiteln per Spracherkennung, DaVinci Resolve Studio ist die kostenpflichtige Suite, die laut Hersteller für Apple Silicon optimiert ist, AutoClip erzeugt Clips mit Untertiteln auf Apple Silicon, und Topaz Video oder VideoProc Converter AI verbessern Material. Die Empfehlungen oben nennen jeweils den Grund.' },
       { q: 'Welche dieser Videoschnitt-Apps laufen auf einem Intel-Mac?', a: 'Laut den Herstellern hat Kdenlive einen Intel-Installer, Shotcut führt einen universellen macOS-Build auf, und die README von Concat nennt Intel-Builds. Die Desktop-App von AutoClip und die Pakete von BaoCut zielen auf Apple Silicon; öffnen Sie für die übrigen Empfehlungen die Herstellerseite und prüfen Sie Ihren Chip.' },
-      { q: 'Welche dieser Mac-Videoschnitt-Apps sind kostenlos?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut und OpenScreen sind als kostenlos eingetragen; die Lizenz von BaoCut ist „source-available“, nicht Open Source. DaVinci Resolve Studio, Topaz Video und VideoProc Converter AI sind kostenpflichtig, und VideoProc bietet eine kostenlose Testversion. Lesen Sie in der jeweiligen Rezension nach, welche optionalen Bezahlteile es gibt.' },
+      { q: 'Welche dieser Mac-Videoschnitt-Apps sind kostenlos?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut und OpenScreen sind als kostenlos eingetragen; die Lizenz von BaoCut ist „source-available“, nicht Open Source. DaVinci Resolve Studio, Topaz Video und VideoProc Converter AI sind kostenpflichtig, und VideoProc bietet eine kostenlose Testversion. Lesen Sie in der jeweiligen Rezension nach, welche optionalen Bezahlteile es gibt. Crisp Video hat eine kostenlose Version und ein einmalig bezahltes Pro.' },
       { q: 'Braucht lokaler KI-Videoschnitt auf dem Mac Internet?', a: 'Meist einmal: Die Apps laden beim ersten Start Sprachmodelle und teils weitere Dateien herunter, danach können die lokalen Schritte ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das WLAN aus und führen Sie eine Aufgabe aus.' },
       { q: 'Stehen Final Cut Pro, iMovie oder CapCut auf dieser Liste?', a: 'Nein. Diese Liste behandelt Apps mit einer PromptQuorum-Rezension im Verzeichnis; für die Editoren von Apple und für CapCut gibt es keine, daher hat PromptQuorum zu ihnen keine Angaben und stellt keinen Vergleich an.' },
       { q: 'Woran erkenne ich, ob die KI eines Editors auf meinem Mac oder in der Cloud läuft?', a: 'Lesen Sie die Seite des Herstellers und die Spalte „Ausführung“ und testen Sie dann. Ein Credit-Zähler oder eine Anmeldung für einen KI-Schritt ist ein Hinweis zum Nachprüfen, so wie die [Seite von Topaz Video](https://www.topazlabs.com/topaz-video) Credits für ihren Cloud-Modus beschreibt; ein Schritt, der ohne WLAN stehen bleibt, braucht eine Verbindung.' },

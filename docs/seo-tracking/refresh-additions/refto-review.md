@@ -199,3 +199,66 @@
 - 유의할 점: 이용약관이 있는 그대로 제공되는 베타 소프트웨어로 설명하고, 설치 파일에 무료 계정이 필요하며, Windows와 Intel Mac용 빌드가 없고, 개발사가 모델 이름을 밝히지 않으며, 체험·라이선스 확인이 매주 개발사와 통신하고, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이며, 선택 기능인 Cloud AI를 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송되고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다.
 - [개인정보 처리방침](https://refto.one/privacy) — Mac에 남는 것, 앱이 온라인에 연결되는 경우, Cloud AI가 보내는 것.
 - [로컬 AI와 시각 검색 문서](https://refto.one/app/docs/local-ai-and-search) — 모델 팩, 검색 방식, Cloud AI.
+
+## 2026-12-29 (vs HEAD)
+- find a file by what it shows or says
+- Refto keeps images, videos, audio, PDFs, documents and web pages in one library on your Mac and finds them by what they show and say, with the AI models running on the Mac by default.
+- Refto Review: AI Search for Images, Videos and PDFs on Mac
+- Latest release read: 0.1.0-beta.23, published on 28 December 2026.
+- You collect items into a library, Refto downloads its models once and indexes them, and you search by describing an item, dropping in a picture or typing words found inside it. According to the maker, nothing is uploaded unless you turn on the optional Cloud AI; the privacy policy lists trial and li
+- Beta 0.1.0-beta.23 (28 December 2026) for Apple silicon Macs on macOS 15 or later; Windows is listed as in development.
+- The maker's Mac documentation names no individual models (its changelog names three, but only for the Windows engine that is still in development), and PromptQuorum did not install the app or run them. The terms say each downloaded model has its own licence, shown in the app settings.
+- **According to the maker, files, their index and what the models make of them stay on the Mac, and the Mac app has no analytics beyond anonymous plugin install counts, which you can turn off; the one exception is the optional Cloud AI (beta).** The privacy policy lists the cases in which the app goe
+- The reservations: it is beta software the terms provide as is, the installer needs a free account, there is no Windows or Intel Mac build, the maker's Mac pages name no models, the trial and licence checks contact the maker weekly, the privacy and local-processing statements are the maker's own, the
+- Zuletzt gelesenes Release: 0.1.0-beta.23 vom 28. Dezember 2026.
+- Sie sammeln Inhalte in einer Bibliothek, Refto lädt seine Modelle einmalig und indiziert sie, und Sie suchen, indem Sie einen Inhalt beschreiben, ein Bild hineinziehen oder Wörter eintippen, die darin vorkommen. Laut Hersteller wird nichts hochgeladen, solange Sie die optionale Cloud AI nicht einsch
+- Beta 0.1.0-beta.23 (28. Dezember 2026) für Macs mit Apple Silicon ab macOS 15; Windows ist als in Entwicklung aufgeführt.
+- Die Mac-Dokumentation des Herstellers nennt keine einzelnen Modelle (sein Änderungsprotokoll nennt drei, aber nur für die noch in Entwicklung befindliche Windows-Engine), und PromptQuorum hat die App weder installiert noch die Modelle ausgeführt. Laut Nutzungsbedingungen hat jedes geladene Modell ei
+- **Laut Hersteller bleiben Dateien, ihr Index und das, was die Modelle daraus machen, auf dem Mac, und die Mac-App enthält keine Analytics außer anonymen Zählungen von Plugin-Installationen, die sich abschalten lassen; die einzige Ausnahme ist die optionale Cloud AI (Beta).** Die Datenschutzerklärung
+- Die Vorbehalte: Es ist Beta-Software, die laut Nutzungsbedingungen ohne Gewähr bereitgestellt wird, der Installer braucht ein kostenloses Konto, es gibt keinen Windows- oder Intel-Mac-Build, die Mac-Seiten des Herstellers nennen keine Modelle, Test- und Lizenzprüfungen kontaktieren den Hersteller wö
+- Reseña de Refto: búsqueda con IA de imágenes y PDF en Mac
+- Última versión leída: 0.1.0-beta.23, publicada el 28 de diciembre de 2026.
+- Reúnes elementos en una biblioteca, Refto descarga sus modelos una vez y los indexa, y buscas describiendo un elemento, soltando una imagen o escribiendo palabras que aparecen dentro. Según el desarrollador, no se sube nada salvo que actives la Cloud AI opcional; la política de privacidad enumera la
+- Beta 0.1.0-beta.23 (28 de diciembre de 2026) para Mac con Apple silicon y macOS 15 o posterior; Windows figura como en desarrollo.
+- La documentación del desarrollador para Mac no nombra modelos concretos (su registro de cambios nombra tres, pero solo para el motor de Windows, que sigue en desarrollo) y PromptQuorum no instaló la app ni ejecutó los modelos. Según los términos, cada modelo descargado tiene su propia licencia, que 
+- **Según el desarrollador, los archivos, su índice y lo que generan los modelos se quedan en el Mac, y la app para Mac no incluye analítica salvo recuentos anónimos de instalaciones de plugins que puedes desactivar; la única excepción es la Cloud AI opcional (beta).** La política de privacidad enumer
+- Las reservas: es software beta que los términos ofrecen tal cual, el instalador requiere una cuenta gratuita, no hay versión para Windows ni para Mac con Intel, las páginas del desarrollador para Mac no nombran los modelos, las comprobaciones de prueba y licencia contactan con él cada semana, las af
+- Dernière version lue : 0.1.0-beta.23, publiée le 28 décembre 2026.
+- Vous rassemblez des éléments dans une bibliothèque, Refto télécharge ses modèles une fois et les indexe, et vous cherchez en décrivant un élément, en déposant une image ou en tapant des mots qu’il contient. Selon l’éditeur, rien n’est envoyé en ligne sauf si vous activez la Cloud AI facultative ; la
+- Bêta 0.1.0-beta.23 (28 décembre 2026) pour les Mac Apple silicon sous macOS 15 ou ultérieur ; Windows est indiqué comme en développement.
+- La documentation de l’éditeur pour Mac ne nomme aucun modèle (son journal des modifications en nomme trois, mais seulement pour le moteur Windows, encore en développement) et PromptQuorum n’a ni installé l’appli ni exécuté les modèles. Selon les conditions, chaque modèle téléchargé a sa propre licen
+- **Selon l’éditeur, les fichiers, leur index et ce que les modèles en tirent restent sur le Mac, et l’appli Mac ne contient aucune analyse d’usage, hormis des comptages anonymes d’installations de plugins que vous pouvez désactiver ; la seule exception est la Cloud AI facultative (bêta).** La politiq
+- Les réserves : c’est un logiciel bêta que les conditions fournissent tel quel, l’installeur exige un compte gratuit, il n’existe pas de version Windows ni Mac Intel, les pages de l’éditeur pour Mac ne nomment pas les modèles, les vérifications d’essai et de licence contactent l’éditeur chaque semain
+- Refto レビュー：Macで画像・動画・PDFをAI検索
+- 確認した最新リリース：2026年12月28日公開の0.1.0-beta.23。
+- アイテムをライブラリに集めると、Reftoがモデルを一度ダウンロードしてインデックスを作成します。アイテムの内容を説明する、画像をドロップする、中に含まれる言葉を入力するといった方法で探せます。メーカーによると、任意のCloud AIをオンにしない限り何もアップロードされず、プライバシーポリシーは、試用・ライセンスの確認、アップデート、モデルのダウンロード、保存したページの取得、プラグインのインストール数の匿名集計（オフにできます）、Cloud AIをアプリがオンラインになる場合として挙げています。
+- macOS 15以降のApple silicon搭載Mac向けのベータ版0.1.0-beta.23（2026年12月28日）。Windowsは開発中と記載されています。
+- メーカーのMac向け資料は個々のモデル名を挙げておらず（変更履歴には3つのモデル名がありますが、開発中のWindows版エンジン向けのみです）、PromptQuorumはアプリをインストールしてモデルを動かしてはいません。利用規約によると、ダウンロードされる各モデルには固有のライセンスがあり、アプリの設定に表示されます。
+- **メーカーによると、ファイル、そのインデックス、モデルが生成した内容はMacに残り、Mac版アプリに解析機能はなく、あるのは任意でオフにできるプラグインのインストール数の匿名集計だけです。例外は任意のCloud AI（ベータ）だけです。** プライバシーポリシーにはアプリがオンラインになる場合が列挙されています。PromptQuorumは通信内容を検査しておらず、これらの説明も検証していません。
+- 留意点：利用規約は現状有姿で提供されるベータ版ソフトウェアとしていること、インストーラーのダウンロードに無料アカウントが必要なこと、WindowsおよびIntel Mac向けのビルドがないこと、メーカーのMac向けページがモデル名を挙げていないこと、試用とライセンスの確認でメーカーと毎週通信すること、プライバシーとローカル処理に関する説明はメーカー自身のものであること、任意のCloud AIはオンにすると選んだアイテムの縮小コピーをクラウドサービスに送ること、そしてPromptQuorumが実機で検証していないことです。
+- 已读取的最新版本：0.1.0-beta.23，发布于 2026 年 12 月 28 日。
+- 你把内容收集到资源库中，Refto 一次性下载模型并建立索引；你可以描述内容、拖入图片或输入其中出现的文字来搜索。据开发方介绍，除非你开启可选的 Cloud AI，否则不会上传任何内容；隐私政策把试用与授权检查、更新、下载模型、获取你保存的网页、可关闭的插件安装匿名计数以及 Cloud AI 列为应用联网的情形。
+- 测试版 0.1.0-beta.23（2026 年 12 月 28 日），适用于 macOS 15 或更高版本的 Apple 芯片 Mac；Windows 版列为开发中。
+- 开发方的 Mac 文档没有给出具体模型名称（其更新日志只为仍在开发中的 Windows 引擎列出了三个模型），PromptQuorum 也没有安装应用或运行这些模型。条款称，每个下载的模型都有各自的许可证，可在应用设置中查看。
+- **据开发方介绍，文件、其索引和模型生成的内容都留在 Mac 上，Mac 应用除可关闭的插件安装匿名计数外没有分析统计；唯一的例外是可选的 Cloud AI（测试版）。** 隐私政策列出了应用联网的情形；PromptQuorum 未检查网络流量，也未核实这些说法。
+- 需要注意：条款称这是按现状提供的测试版软件；下载安装包需要免费账户；没有 Windows 或 Intel Mac 版本；开发方的 Mac 页面没有给出模型名称；试用与授权检查每周都会联系开发方；隐私和本地处理的说法出自开发方自己；可选的 Cloud AI 一旦开启，会把所选项目的缩小副本发送到云服务；PromptQuorum 没有实际测试该应用。
+- Análise do Refto: busca com IA de imagens e PDFs no Mac
+- Última versão lida: 0.1.0-beta.23, publicada em 28 de dezembro de 2026.
+- Você reúne itens em uma biblioteca, o Refto baixa seus modelos uma vez e os indexa, e você busca descrevendo um item, soltando uma imagem ou digitando palavras que aparecem nele. Segundo o desenvolvedor, nada é enviado, a menos que você ative o Cloud AI opcional; a política de privacidade cita as ve
+- Beta 0.1.0-beta.23 (28 de dezembro de 2026) para Macs com Apple silicon e macOS 15 ou posterior; o Windows aparece como em desenvolvimento.
+- A documentação do desenvolvedor para Mac não nomeia modelos individuais (o registro de alterações nomeia três, mas só para o mecanismo do Windows, ainda em desenvolvimento), e a PromptQuorum não instalou o app nem executou os modelos. Segundo os termos, cada modelo baixado tem a própria licença, mos
+- **Segundo o desenvolvedor, arquivos, índice e o que os modelos produzem ficam no Mac, e o app para Mac não tem análise de uso além de contagens anônimas de instalações de plugins, que você pode desativar; a única exceção é o Cloud AI opcional (beta).** A política de privacidade lista os casos em que
+- As ressalvas: é software beta que os termos fornecem no estado em que se encontra, o instalador exige uma conta gratuita, não há versão para Windows nem para Macs Intel, as páginas do desenvolvedor para Mac não nomeiam os modelos, as verificações de teste e licença contatam o desenvolvedor toda sema
+- آخر إصدار قُرئ: 0.1.0-beta.23 المنشور في 28 ديسمبر 2026.
+- تجمع العناصر في مكتبة، فينزّل Refto نماذجه مرة واحدة ويفهرسها، وتبحث بوصف العنصر أو بإسقاط صورة أو بكتابة كلمات تظهر داخله. بحسب المطوّر لا يُرفع شيء ما لم تُفعّل ميزة Cloud AI الاختيارية؛ وتذكر سياسة الخصوصية فحوص التجربة والترخيص والتحديثات وتنزيل النماذج وجلب الصفحات التي تحفظها وعدّ عمليات تثبيت
+- إصدار تجريبي 0.1.0-beta.23 (28 ديسمبر 2026) لأجهزة Mac بمعالج Apple silicon ونظام macOS 15 أو أحدث؛ نسخة Windows مدرجة قيد التطوير.
+- لا تذكر وثائق المطوّر الخاصة بنظام Mac أسماء نماذج بعينها (يذكر سجل التغييرات ثلاثة، لكن لمحرّك Windows الذي ما زال قيد التطوير فقط)، ولم تثبّت PromptQuorum التطبيق ولم تشغّل النماذج. تقول الشروط إن لكل نموذج منزَّل رخصته الخاصة التي تظهر في إعدادات التطبيق.
+- **بحسب المطوّر، تبقى الملفات وفهرسها وما تنتجه النماذج على الـ Mac، ولا يتضمن تطبيق Mac أي تحليلات سوى عدّ مجهول لعمليات تثبيت الإضافات يمكن إيقافه؛ والاستثناء الوحيد هو ميزة Cloud AI الاختيارية (تجريبية).** تسرد سياسة الخصوصية الحالات التي يتصل فيها التطبيق بالإنترنت؛ ولم تفحص PromptQuorum حركة الش
+- التحفظات: هو برنامج تجريبي تقدّمه الشروط كما هو، ويحتاج المثبّت إلى حساب مجاني، ولا توجد نسخة لـ Windows أو لأجهزة Mac بمعالج Intel، ولا تذكر صفحات المطوّر الخاصة بنظام Mac أسماء النماذج، وفحوص التجربة والترخيص تتصل بالمطوّر أسبوعيًا، وتصريحات الخصوصية والمعالجة المحلية من المطوّر نفسه، وميزة Cloud 
+- Refto 리뷰: Mac에서 이미지·PDF를 찾는 AI 검색
+- 확인한 최신 릴리스: 2026년 12월 28일 공개된 0.1.0-beta.23.
+- 항목을 라이브러리에 모으면 Refto가 모델을 한 번 내려받아 색인을 만들고, 항목을 설명하거나 이미지를 끌어다 놓거나 그 안에 있는 단어를 입력해 검색합니다. 개발사에 따르면 선택 기능인 Cloud AI를 켜지 않는 한 아무것도 업로드되지 않으며, 개인정보 처리방침은 체험·라이선스 확인, 업데이트, 모델 다운로드, 저장한 페이지 가져오기, 플러그인 설치 수의 익명 집계(끌 수 있음), Cloud AI를 앱이 온라인에 연결되는 경우로 나열합니다.
+- macOS 15 이상 Apple silicon Mac용 베타 0.1.0-beta.23(2026년 12월 28일)이며 Windows는 개발 중으로 표시됩니다.
+- 개발사의 Mac용 문서는 개별 모델 이름을 밝히지 않으며(변경 내역에는 아직 개발 중인 Windows 엔진용으로만 세 가지가 나옵니다) PromptQuorum은 앱을 설치하거나 모델을 실행하지 않았습니다. 이용약관에 따르면 내려받는 각 모델에는 고유한 라이선스가 있으며 앱 설정에 표시됩니다.
+- **개발사에 따르면 파일, 색인, 모델이 만든 결과는 Mac에 남으며 Mac 앱에는 끌 수 있는 플러그인 설치 수의 익명 집계 외에 분석 도구가 없습니다. 유일한 예외는 선택 기능인 Cloud AI(베타)입니다.** 개인정보 처리방침은 앱이 온라인에 연결되는 경우를 나열합니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았고 이 설명을 검증하지 않았습니다.
+- 유의할 점: 이용약관이 있는 그대로 제공되는 베타 소프트웨어로 설명하고, 설치 파일에 무료 계정이 필요하며, Windows와 Intel Mac용 빌드가 없고, 개발사의 Mac용 페이지가 모델 이름을 밝히지 않으며, 체험·라이선스 확인이 매주 개발사와 통신하고, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이며, 선택 기능인 Cloud AI를 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송되고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다.

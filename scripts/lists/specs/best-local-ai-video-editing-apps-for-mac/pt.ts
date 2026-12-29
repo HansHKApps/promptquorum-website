@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de edição de vídeo com IA local para Mac: 8 opções para legendas, clipes e ampliação',
+  title: 'Melhores apps de edição de vídeo com IA local para Mac: 9 opções para legendas, clipes e ampliação',
   seoTitle: 'Melhores apps de edição de vídeo com IA local para Mac',
-  metaDescription: 'Oito apps de edição de vídeo para Mac com IA local para legendas, clipes e ampliação: Shotcut, Kdenlive, DaVinci Resolve Studio. Chip, preço e licença.',
-  twitterDescription: 'Qual app de edição de vídeo escolher no Mac? Oito apps para legendas, clipes curtos e ampliação com IA local, por versão do macOS, chip e preço, com dados dos registros dos apps.',
-  intro: 'Oito apps cobrem as principais formas de cortar, legendar e melhorar vídeos com IA local em um Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video} e {app:videoproc-converter-ai}. Esta lista é só para Mac, por isso olha as versões do macOS, o Apple silicon e o Intel e a forma de instalar cada app; para todos os sistemas, veja a [lista de edição de vídeo para todos os dispositivos](/power-local-llm/best-local-ai-video-editing-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps de Mac com a etiqueta de edição de vídeo.',
+  metaDescription: 'Nove apps de edição de vídeo para Mac com IA local para legendas, clipes e ampliação: Shotcut, Kdenlive, DaVinci Resolve Studio. Chip, preço e licença.',
+  twitterDescription: 'Qual app de edição de vídeo escolher no Mac? Nove apps para legendas, clipes curtos e ampliação com IA local, por versão do macOS, chip e preço, com dados dos registros dos apps.',
+  intro: 'Nove apps cobrem as principais formas de cortar, legendar e melhorar vídeos com IA local em um Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} e {app:videoproc-converter-ai}. Esta lista é só para Mac, por isso olha as versões do macOS, o Apple silicon e o Intel e a forma de instalar cada app; para todos os sistemas, veja a [lista de edição de vídeo para todos os dispositivos](/power-local-llm/best-local-ai-video-editing-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps de Mac com a etiqueta de edição de vídeo.',
   audience: 'Usuários de Mac que querem cortar, legendar, tirar clipes ou ampliar vídeos com IA local e precisam de um app que combine com o chip, a versão do macOS e o orçamento',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de edição de vídeo com IA local para Mac',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de edição de vídeo para Mac escolhidos por versão do macOS, chip, preço e tarefa; plataformas, preço e licença vêm do registro de cada app no diretório.',
+    one: 'Nove apps de edição de vídeo para Mac escolhidos por versão do macOS, chip, preço e tarefa; plataformas, preço e licença vêm do registro de cada app no diretório.',
     plain: 'Editar vídeo aqui significa cortar o material, adicionar legendas, criar clipes curtos e melhorar a qualidade. “Local” significa que o app faz esse trabalho no seu próprio Mac em vez de usar um serviço web. Alguns apps oferecem também modelos na nuvem ou renderização na nuvem, então confira a coluna “Execução”.',
     items: [
       'Editores gratuitos com legendas por reconhecimento de voz: {app:shotcut} (versão universal para macOS) e {app:kdenlive} (instaladores para Apple silicon e Intel).',
       'Suíte paga que o fabricante descreve como otimizada para Apple silicon: {app:davinci-resolve-studio}. Melhoradores pagos: {app:topaz-video} e {app:videoproc-converter-ai}.',
+      'Restaurar vídeos antigos com pagamento único: {app:crisp-video} (Apple silicon, cópia gratuita para testar).',
       'Vídeo longo em clipes: {app:autoclip}. Gravações de tela: {app:openscreen}. Editor que funciona com um agente de programação na nuvem no qual você mesmo faz login: {app:baocut}.',
       'Confira primeiro o seu chip: o app de desktop do AutoClip e os pacotes do BaoCut miram Apple silicon.',
       'Criar um vídeo novo a partir de um texto é outra tarefa; veja a lista de geração de vídeo em “Leitura relacionada”.',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Tutoriais e demonstrações de produto gravados no seu Mac:** {app:openscreen}.',
       '**Um editor que funciona com um agente de programação na nuvem (Claude Code ou Codex CLI) no qual você mesmo faz login, com opções de transcrição local:** {app:baocut}.',
       '**Imagem mais nítida, maior ou mais fluida:** {app:topaz-video} ou {app:videoproc-converter-ai}, e {app:the-anime-scripter} para material de anime em Apple silicon.',
+      '**Restaurar vídeos antigos ou de baixa resolução com pagamento único:** {app:crisp-video} (Apple silicon com macOS 14 ou posterior, cópia gratuita para testar).',
       '**Outro sistema ou condição:** as listas de edição de vídeo para [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) e de [código aberto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
@@ -98,6 +100,13 @@ export const copy: ListCopy = {
       skip: 'Pule se você quer uma ferramenta gratuita ou não quer assinatura. A [página de requisitos do sistema do fabricante](https://docs.topazlabs.com/topaz-video/system-requirements) lista como mínimo para Mac o macOS 13, um processador da série M e 16 GB de RAM, e diz que Macs com Intel não são compatíveis no momento.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Ampliação e restauração com pagamento único para Mac',
+      bestFor: 'Restaurar vídeos antigos, pagamento único',
+      why: '**O Crisp Video é um app de desktop que amplia, reduz ruído e restaura vídeos com modelos de IA no seu Mac e edita clipes em uma linha do tempo.** [A página do fabricante](https://crispvideo.app/pt-br/) indica Apple silicon (M1 ou posterior) com macOS 14 ou posterior, ampliação com Real-ESRGAN, câmera lenta e movimento mais suave com RIFE, reparo de poeira, um modo generativo Max e uma cópia gratuita sem conta, e a [página de preços](https://crispvideo.app/pricing/) descreve o Pro como uma compra única.',
+      skip: 'Pule se tiver um Mac com Intel ou precisar de uma ferramenta totalmente gratuita: o fabricante indica Apple silicon como requisito, e segundo a página [Grátis ou Pro](https://crispvideo.app/pt-br/gratis-ou-pro/), a cópia gratuita limita o vídeo aprimorado por IA a 15 segundos por exportação e acrescenta uma marca pequena. O Max exige 48 GB de memória para vídeo e 16 GB para fotos.',
+    },
+    {
       slug: 'videoproc-converter-ai',
       role: 'Melhorador e conversor pago com teste gratuito',
       bestFor: 'Ampliação, imagem mais fluida e conversão',
@@ -106,7 +115,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique no nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Qual é o melhor app de edição de vídeo com IA local para Mac?', a: 'Depende do seu chip e da tarefa. Shotcut e Kdenlive são os editores gratuitos com legendas por reconhecimento de voz, o DaVinci Resolve Studio é a suíte paga que o fabricante diz ser otimizada para Apple silicon, o AutoClip cria clipes legendados em Apple silicon, e o Topaz Video ou o VideoProc Converter AI melhoram a imagem. As opções acima dão o motivo de cada uma.' },
       { q: 'Quais desses apps de edição funcionam em um Mac com Intel?', a: 'Segundo os fabricantes, o Kdenlive tem um instalador para Intel, o Shotcut lista uma versão universal para macOS e o README do Concat cita versões para Intel. O app de desktop do AutoClip e os pacotes do BaoCut miram Apple silicon; para as outras opções, abra a página do fabricante e confira o seu chip.' },
-      { q: 'Quais desses apps de edição para Mac são gratuitos?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut e OpenScreen constam como gratuitos; a licença do BaoCut é “source-available”, não de código aberto. DaVinci Resolve Studio, Topaz Video e VideoProc Converter AI são pagos, e o VideoProc oferece um teste gratuito. Consulte cada análise para ver as partes pagas opcionais.' },
+      { q: 'Quais desses apps de edição para Mac são gratuitos?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut e OpenScreen constam como gratuitos; a licença do BaoCut é “source-available”, não de código aberto. DaVinci Resolve Studio, Topaz Video e VideoProc Converter AI são pagos, e o VideoProc oferece um teste gratuito. Consulte cada análise para ver as partes pagas opcionais. O Crisp Video tem uma cópia gratuita e um Pro com pagamento único.' },
       { q: 'A edição de vídeo com IA local no Mac precisa de internet?', a: 'Em geral uma vez: os apps baixam modelos de voz, e às vezes outros arquivos, no primeiro uso, e depois as etapas locais podem rodar sem conexão. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online. Para checar a sua própria configuração, desligue o Wi-Fi depois do download e execute uma tarefa.' },
       { q: 'Final Cut Pro, iMovie ou CapCut estão nesta lista?', a: 'Não. Esta lista cobre os apps que têm uma análise da PromptQuorum no diretório, e os editores da Apple e o CapCut não têm, então a PromptQuorum não tem dados sobre eles e não faz comparação.' },
       { q: 'Como saber se a IA de um editor roda no meu Mac ou na nuvem?', a: 'Leia a página do fabricante e a coluna “Execução” e depois teste. Um contador de créditos ou um login para uma etapa de IA é uma pista a conferir, como a [página do Topaz Video](https://www.topazlabs.com/topaz-video), que descreve créditos para o seu modo na nuvem; uma etapa que para com o Wi-Fi desligado precisa de conexão.' },

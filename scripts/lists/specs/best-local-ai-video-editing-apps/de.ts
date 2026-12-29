@@ -1,34 +1,35 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Videoschnitt-Apps: 8 Empfehlungen für Schnitt, Untertitel und Hochskalierung',
+  title: 'Beste lokale KI-Videoschnitt-Apps: 9 Empfehlungen für Schnitt, Untertitel und Hochskalierung',
   seoTitle: 'Beste lokale KI-Apps für Videoschnitt und Untertitel',
-  metaDescription: 'Acht Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.',
-  twitterDescription: 'Welche App passt zum Videoschnitt mit lokaler KI? Acht Empfehlungen für Schnitt, Untertitel, Kurzclips und Hochskalierung, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die meisten Wege ab, Videos mit lokaler KI auf dem eigenen Computer zu schneiden, zu untertiteln, zu bereinigen und hochzuskalieren: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video} und {app:davinci-resolve-studio}. Diese Liste sagt Ihnen, welche Sie für Ihr Betriebssystem, Ihre Grafikkarte und Ihre Aufgabe wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Videobearbeitung auf.',
+  metaDescription: 'Neun Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.',
+  twitterDescription: 'Welche App passt zum Videoschnitt mit lokaler KI? Neun Empfehlungen für Schnitt, Untertitel, Kurzclips und Hochskalierung, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die meisten Wege ab, Videos mit lokaler KI auf dem eigenen Computer zu schneiden, zu untertiteln, zu bereinigen und hochzuskalieren: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} und {app:davinci-resolve-studio}. Diese Liste sagt Ihnen, welche Sie für Ihr Betriebssystem, Ihre Grafikkarte und Ihre Aufgabe wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Videobearbeitung auf.',
   audience: 'Menschen, die Videos auf dem eigenen Computer schneiden, untertiteln, bereinigen oder hochskalieren möchten und eine App suchen, die zu Betriebssystem, Grafikkarte und Budget passt',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Videoschnitt-Apps',
   targetKeywords: ['videoschnitt mit ki offline', 'ki videoeditor lokal', 'kostenloser videoschnitt mit ki', 'open source videoeditor mit ki', 'video hochskalieren ki offline', 'untertitel automatisch erstellen video', 'langes video in kurze clips', 'video upscaler kostenlos'],
-  leadAnswerBlock: '**Wählen Sie nach Aufgabe. Zum Schneiden und Untertiteln am Computer beginnen Sie mit Kdenlive (kostenlos) oder Concat (kostenlos, auch für Android). AutoClip schneidet lange Videos in Clips mit Untertiteln; Vapourkit skaliert unter Windows und Linux kostenlos hoch; DaVinci Resolve Studio und Topaz Video sind die kostenpflichtigen Optionen.**',
+  leadAnswerBlock: '**Wählen Sie nach Aufgabe. Zum Schneiden und Untertiteln am Computer beginnen Sie mit Kdenlive (kostenlos) oder Concat (kostenlos, auch für Android). AutoClip schneidet lange Videos in Clips mit Untertiteln; Vapourkit skaliert unter Windows und Linux kostenlos hoch; DaVinci Resolve Studio, Topaz Video und Crisp Video sind die kostenpflichtigen Optionen.**',
   quickAnswer: {
     question: 'Welche App passt zum Videoschnitt mit lokaler KI auf dem eigenen Computer?',
     answer: 'Das hängt von der Aufgabe und von Ihrer Grafikkarte ab. Kdenlive und Concat sind die kostenlosen Editoren mit lokalen Untertiteln, AutoClip erzeugt Kurzclips aus langen Videos, und Vapourkit und Topaz Video skalieren Material hoch und bereinigen es. DaVinci Resolve Studio ist die kostenpflichtige Suite mit Werkzeugen der Neural Engine.',
     bullets: [
       'Kostenloser Editor für Windows, macOS und Linux: Kdenlive. Kostenloser Editor, der auch auf Android läuft: Concat.',
       'Langes Video in Kurzclips mit Untertiteln: AutoClip. Bildschirmaufnahmen mit lokalen Untertiteln: OpenScreen.',
-      'Material hochskalieren oder restaurieren: Vapourkit (kostenlos, Windows und Linux), FrameShift (kostenlos, Windows) oder Topaz Video (kostenpflichtig, Windows und Mac).',
+      'Material hochskalieren oder restaurieren: Vapourkit (kostenlos, Windows und Linux), FrameShift (kostenlos, Windows) oder Topaz Video (kostenpflichtig, Windows und Mac). Alte Aufnahmen zum Einmalpreis restaurieren: Crisp Video (Windows und Mac).',
       'Farbe, Audio und Werkzeuge der Neural Engine in einer Suite: DaVinci Resolve Studio (kostenpflichtig).',
     ],
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Apps für den Videoschnitt, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Apps für den Videoschnitt, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Videobearbeitung heißt hier: Material schneiden, Untertitel hinzufügen, es bereinigen und hochskalieren. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer erledigt, statt sie an einen Webdienst zu schicken. Manche Apps bieten zusätzlich Cloud-Modelle oder Cloud-Rendering; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Timeline-Editoren: {app:kdenlive} (Windows, macOS, Linux) und {app:concat} (auch Android).',
       'Langes Video in Clips mit Untertiteln: {app:autoclip}. Bildschirmaufnahmen mit lokalen Untertiteln: {app:openscreen}.',
       'Hochskalieren und Bereinigen: {app:vapourkit} (kostenlos), {app:frameshift} (kostenlos, Windows) oder {app:topaz-video} (kostenpflichtig).',
+      'Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren: {app:crisp-video} (Windows und Mac, kostenlose Version zum Testen).',
       'Umfangreiche Suite mit Werkzeugen der Neural Engine: {app:davinci-resolve-studio} (kostenpflichtig).',
       'Ein neues Video aus einem Text-Prompt zu erzeugen ist eine andere Aufgabe; siehe den Leitfaden zu Bild und Video unter „Weiterführende Artikel“.',
     ],
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Lange Aufnahmen in Clips mit Untertiteln zerlegen:** {app:autoclip}.',
       '**Bildschirmaufnahmen und Produktdemos mit lokalen Untertiteln:** {app:openscreen}.',
       '**Hochskalieren und Bereinigen:** {app:vapourkit} (kostenlos, Windows und Linux), {app:frameshift} (kostenlos, Windows, über das Rechtsklickmenü) oder {app:topaz-video} (kostenpflichtig, Windows und Mac).',
+      '**Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren:** {app:crisp-video} (Windows und Mac, mit kostenloser Version zum Testen).',
       '**Eine kostenpflichtige Suite für Farbe, Audio und Schnitt mit Werkzeugen der Neural Engine:** {app:davinci-resolve-studio}.',
       '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-video-editing-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
@@ -97,6 +99,13 @@ export const copy: ListCopy = {
       skip: 'Verzichten Sie darauf, wenn Sie ein kostenloses Werkzeug oder kein Abo wollen: Vapourkit und FrameShift skalieren ohne Gebühr hoch. Wählen Sie lokales Rendering, wenn das Material auf Ihrem Computer bleiben soll, denn Cloud-Rendering ist laut Herstellerseite eine Option.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Einmalkauf-Tool zum Hochskalieren und Restaurieren für Mac und Windows',
+      bestFor: 'Alte Videos restaurieren, Einmalpreis',
+      why: '**Crisp Video ist eine Desktop-App für Mac und Windows, die Videos mit KI-Modellen auf Ihrem eigenen Computer hochskaliert, entrauscht und restauriert und Clips auf einer Zeitleiste schneidet.** [Die Seite des Herstellers](https://crispvideo.app/de/) nennt Hochskalierung mit Real-ESRGAN, Zeitlupe und flüssigere Bewegung mit RIFE, Staubreparatur, einen generativen Max-Modus nur für den Mac und eine kostenlose Version ohne Konto, und die [Preisseite](https://crispvideo.app/pricing/) beschreibt Pro als Einmalkauf.',
+      skip: 'Verzichten Sie darauf, wenn Sie ein völlig kostenloses Werkzeug brauchen: Laut der Seite [Kostenlos oder Pro](https://crispvideo.app/de/kostenlos-oder-pro/) beendet die kostenlose Version KI-verbesserte Videos nach 15 Sekunden pro Export und fügt ein kleines Zeichen ein, und laut der [Windows-Seite](https://crispvideo.app/windows/) braucht der KI-Upscaler unter Windows eine Grafik mit Vulkan-Unterstützung. Max gibt es laut Hersteller nur für den Mac, mit 48 GB Arbeitsspeicher für Video.',
+    },
+    {
       slug: 'davinci-resolve-studio',
       role: 'Kostenpflichtige Suite mit Werkzeugen der Neural Engine',
       bestFor: 'Farbe, Audio und KI-Werkzeuge in einer Suite',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -146,8 +155,8 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welche ist die beste lokale KI-App für den Videoschnitt?', a: 'Das hängt von der Aufgabe ab. Kdenlive oder Concat für kostenloses Schneiden und Untertitel am Computer, AutoClip für Kurzclips aus einem langen Video, Vapourkit (kostenlos) oder Topaz Video (kostenpflichtig) zum Hochskalieren und DaVinci Resolve Studio für eine kostenpflichtige Suite mit Werkzeugen der Neural Engine.' },
-      { q: 'Welche dieser Apps sind kostenlos?', a: 'Kdenlive, Concat, AutoClip, OpenScreen, FrameShift und Vapourkit sind als kostenlos eingetragen. Topaz Video und DaVinci Resolve Studio sind kostenpflichtig. Lesen Sie in der jeweiligen Rezension nach, welche optionalen Bezahlteile es gibt und welche Modelllizenzen die kommerzielle Nutzung einschränken.' },
-      { q: 'Welche Apps laufen auf einem Mac?', a: 'Kdenlive, Concat, OpenScreen, Topaz Video und DaVinci Resolve Studio nennen macOS, und die README von AutoClip führt Macs mit Apple-Chip auf. Vapourkit und FrameShift nennen keine macOS-Version; die Tabelle am Ende zeigt die Plattformen jeder markierten App.' },
+      { q: 'Welche dieser Apps sind kostenlos?', a: 'Kdenlive, Concat, AutoClip, OpenScreen, FrameShift und Vapourkit sind als kostenlos eingetragen. Topaz Video und DaVinci Resolve Studio sind kostenpflichtig. Lesen Sie in der jeweiligen Rezension nach, welche optionalen Bezahlteile es gibt und welche Modelllizenzen die kommerzielle Nutzung einschränken. Crisp Video hat eine kostenlose Version und ein einmalig bezahltes Pro.' },
+      { q: 'Welche Apps laufen auf einem Mac?', a: 'Kdenlive, Concat, OpenScreen, Topaz Video und DaVinci Resolve Studio nennen macOS, und die README von AutoClip führt Macs mit Apple-Chip auf. Vapourkit und FrameShift nennen keine macOS-Version; die Tabelle am Ende zeigt die Plattformen jeder markierten App. Crisp Video nennt ebenfalls macOS, mit Apple Silicon und macOS 14 oder neuer.' },
       { q: 'Welche Apps fügen einem Video Untertitel hinzu?', a: 'Die Dokumentation von Kdenlive nennt VOSK und Whisper, die README von Concat beschreibt automatische Untertitel, die auf Ihrem Rechner entstehen, AutoClip brennt Untertitel in seine Clips ein, die Dokumentation von OpenScreen beschreibt lokal mit whisper.cpp erzeugte Untertitel, und die README von FrameShift beschreibt Untertiteldateien mit lokalem Whisper. Die Details stehen in der Rezension der jeweiligen App.' },
       { q: 'Welche Apps skalieren Videos hoch oder bereinigen sie?', a: 'Vapourkit und FrameShift sind kostenlos und skalieren Videos mit KI-Modellen auf Ihrem eigenen Computer hoch, Topaz Video nennt Hochskalieren, Entrauschen und Interpolation, und DaVinci Resolve Studio führt Super Scale unter seinen Werkzeugen der Neural Engine auf. Die Herstellerseiten beschreiben diese Funktionen; PromptQuorum hat die Ergebnisse nicht verglichen.' },
       { q: 'Ist ein Videoeditor dasselbe wie ein Videogenerator?', a: 'Nein. Ein Editor bearbeitet Material, das Sie schon haben; ein Generator erzeugt neue Clips aus einem Text- oder Bild-Prompt. Für die Generierung gibt es einen eigenen Leitfaden und eine eigene Liste, verlinkt unter „Weiterführende Artikel“.' },

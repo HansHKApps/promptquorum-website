@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'autorag',
       role: '用一个搜索代理查文件、邮件和聊天记录',
       bestFor: '文件加邮件和聊天记录',
-      why: '**AutoRAG 是 Apache-2.0 的搜索代理，能就你的文件、邮件和聊天记录回答问题并给出来源，它的桌面应用 Dazzi 可在 Mac 上运行。**[Dazzi 官网](https://dazziapp.com/)列出 Apple 芯片上的 macOS 13 及以上，可读取带本地 OCR 的 PDF、Office 文件、Markdown、Apple Mail 和 Thunderbird 邮件，以及 Slack 等工具的归档，并允许使用 Dazzi 的模型、你自己的 API 密钥，或本地 Ollama、兼容 OpenAI 的端点。',
+      why: '**AutoRAG 是 Apache-2.0 的搜索代理，能就你的文件、邮件和聊天记录回答问题并给出来源，它的桌面应用 Dazzi 可在 Mac 上运行。**[Dazzi 官网](https://dazziapp.com/)列出 Apple 芯片上的 macOS 13 及以上，可读取 PDF、Office 文件、Markdown、Apple Mail 和 Thunderbird 邮件，以及 Slack 等工具的归档，并允许使用 Dazzi 的模型、你自己的 API 密钥，或本地 Ollama、兼容 OpenAI 的端点。',
       skip: '想要无需配置、全部留在 Mac 上的人请跳过：官网称你的查询和检索到的片段会发送给你选择的模型提供方，“运行方式”一列把 AutoRAG 列为混合。[代码仓库](https://github.com/Marker-Inc-Korea/AutoRAG)用 npm 或 Bun 安装命令行版本，并未说明 Dazzi 应用本身的许可证。',
     },
     {

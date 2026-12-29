@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: One Search Agent for Files, Mail and Chats`,
         content: [
-          `**AutoRAG is an Apache-2.0 search agent that answers questions over your files, mail and chats with cited sources, and its Dazzi desktop app runs on Macs.** [Dazzi’s site](https://dazziapp.com/) lists macOS 13 or later on Apple silicon, reads PDFs with local OCR, Office files, Markdown, Apple Mail and Thunderbird mail and archives from tools such as Slack, and lets you use Dazzi’s models, your own API key or a local Ollama or OpenAI-compatible endpoint.`,
+          `**AutoRAG is an Apache-2.0 search agent that answers questions over your files, mail and chats with cited sources, and its Dazzi desktop app runs on Macs.** [Dazzi’s site](https://dazziapp.com/) lists macOS 13 or later on Apple silicon, reads PDFs, Office files, Markdown, Apple Mail and Thunderbird mail and archives from tools such as Slack, and lets you use Dazzi’s models, your own API key or a local Ollama or OpenAI-compatible endpoint.`,
           `${factsLine('autorag', 'en', LABELS.en)}`,
           `Skip it if you want everything to stay on the Mac with no setup: the site says your query and the retrieved excerpts go to the model provider you choose, and the Runs column lists AutoRAG as Hybrid. [The repository](https://github.com/Marker-Inc-Korea/AutoRAG) installs the command-line version with npm or Bun and states no licence for the Dazzi app itself.`,
         ],
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: Ein Suchagent für Dateien, Mails und Chats`,
         content: [
-          `**AutoRAG ist ein Suchagent unter Apache-2.0, der Fragen zu Ihren Dateien, Mails und Chats mit Quellenangaben beantwortet; seine Desktop-App Dazzi läuft auf dem Mac.** Die [Website von Dazzi](https://dazziapp.com/) nennt macOS 13 oder neuer auf Apple Silicon, liest PDFs mit lokaler Texterkennung, Office-Dateien, Markdown, Mails aus Apple Mail und Thunderbird sowie Archive von Werkzeugen wie Slack und lässt Sie die Modelle von Dazzi, Ihren eigenen API-Schlüssel oder einen lokalen Ollama- oder OpenAI-kompatiblen Endpunkt verwenden.`,
+          `**AutoRAG ist ein Suchagent unter Apache-2.0, der Fragen zu Ihren Dateien, Mails und Chats mit Quellenangaben beantwortet; seine Desktop-App Dazzi läuft auf dem Mac.** Die [Website von Dazzi](https://dazziapp.com/) nennt macOS 13 oder neuer auf Apple Silicon, liest PDFs, Office-Dateien, Markdown, Mails aus Apple Mail und Thunderbird sowie Archive von Werkzeugen wie Slack und lässt Sie die Modelle von Dazzi, Ihren eigenen API-Schlüssel oder einen lokalen Ollama- oder OpenAI-kompatiblen Endpunkt verwenden.`,
           `${factsLine('autorag', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn alles ohne Einrichtung auf dem Mac bleiben soll: Laut Website gehen Ihre Frage und die gefundenen Auszüge an den von Ihnen gewählten Modellanbieter, und die Spalte „Ausführung“ führt AutoRAG als Hybrid. Das [Repository](https://github.com/Marker-Inc-Korea/AutoRAG) installiert die Befehlszeilenversion mit npm oder Bun und nennt keine Lizenz für die Dazzi-App selbst.`,
         ],
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: Un agent de recherche pour fichiers, e-mails et discussions`,
         content: [
-          `**AutoRAG est un agent de recherche sous Apache-2.0 qui répond à des questions sur vos fichiers, e-mails et discussions en citant ses sources ; son application de bureau Dazzi fonctionne sur Mac.** [Le site de Dazzi](https://dazziapp.com/) indique macOS 13 ou ultérieur sur puce Apple, lit les PDF avec reconnaissance de texte locale, les fichiers Office, le Markdown, les e-mails d’Apple Mail et de Thunderbird et des archives d’outils comme Slack, et permet d’utiliser les modèles de Dazzi, votre propre clé d’API ou un point d’accès local Ollama ou compatible OpenAI.`,
+          `**AutoRAG est un agent de recherche sous Apache-2.0 qui répond à des questions sur vos fichiers, e-mails et discussions en citant ses sources ; son application de bureau Dazzi fonctionne sur Mac.** [Le site de Dazzi](https://dazziapp.com/) indique macOS 13 ou ultérieur sur puce Apple, lit les PDF, les fichiers Office, le Markdown, les e-mails d’Apple Mail et de Thunderbird et des archives d’outils comme Slack, et permet d’utiliser les modèles de Dazzi, votre propre clé d’API ou un point d’accès local Ollama ou compatible OpenAI.`,
           `${factsLine('autorag', 'fr', LABELS.fr)}`,
           `Passez votre chemin si tout doit rester sur le Mac sans configuration : selon le site, votre requête et les extraits retrouvés partent chez le fournisseur de modèle que vous choisissez, et la colonne « Exécution » classe AutoRAG en hybride. [Le dépôt](https://github.com/Marker-Inc-Korea/AutoRAG) installe la version en ligne de commande avec npm ou Bun et n’indique aucune licence pour l’application Dazzi elle-même.`,
         ],
@@ -1419,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: ファイル、メール、チャットを1つの検索エージェントで`,
         content: [
-          `**AutoRAGは、ファイル、メール、チャットについて出典付きで答えるApache-2.0の検索エージェントで、デスクトップアプリのDazziがMacで動きます。** [Dazziの公式サイト](https://dazziapp.com/)には、AppleシリコンのmacOS 13以降と記載され、ローカルOCR付きのPDF、Officeファイル、Markdown、Apple MailとThunderbirdのメール、Slackなどのアーカイブを読み、Dazziのモデル、自分のAPIキー、ローカルのOllamaまたはOpenAI互換のエンドポイントを選べます。`,
+          `**AutoRAGは、ファイル、メール、チャットについて出典付きで答えるApache-2.0の検索エージェントで、デスクトップアプリのDazziがMacで動きます。** [Dazziの公式サイト](https://dazziapp.com/)には、AppleシリコンのmacOS 13以降と記載され、PDF、Officeファイル、Markdown、Apple MailとThunderbirdのメール、Slackなどのアーカイブを読み、Dazziのモデル、自分のAPIキー、ローカルのOllamaまたはOpenAI互換のエンドポイントを選べます。`,
           `${factsLine('autorag', 'ja', LABELS.ja)}`,
           `設定なしですべてをMac内にとどめたい場合は避けてください。サイトによると、クエリと取り出した抜粋は選んだモデル提供元に送られ、「動作環境」の列ではAutoRAGはハイブリッドです。[リポジトリ](https://github.com/Marker-Inc-Korea/AutoRAG)のコマンドライン版はnpmまたはBunで入れ、Dazziアプリ自体のライセンスは記載されていません。`,
         ],
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: 用一个搜索代理查文件、邮件和聊天记录`,
         content: [
-          `**AutoRAG 是 Apache-2.0 的搜索代理，能就你的文件、邮件和聊天记录回答问题并给出来源，它的桌面应用 Dazzi 可在 Mac 上运行。**[Dazzi 官网](https://dazziapp.com/)列出 Apple 芯片上的 macOS 13 及以上，可读取带本地 OCR 的 PDF、Office 文件、Markdown、Apple Mail 和 Thunderbird 邮件，以及 Slack 等工具的归档，并允许使用 Dazzi 的模型、你自己的 API 密钥，或本地 Ollama、兼容 OpenAI 的端点。`,
+          `**AutoRAG 是 Apache-2.0 的搜索代理，能就你的文件、邮件和聊天记录回答问题并给出来源，它的桌面应用 Dazzi 可在 Mac 上运行。**[Dazzi 官网](https://dazziapp.com/)列出 Apple 芯片上的 macOS 13 及以上，可读取 PDF、Office 文件、Markdown、Apple Mail 和 Thunderbird 邮件，以及 Slack 等工具的归档，并允许使用 Dazzi 的模型、你自己的 API 密钥，或本地 Ollama、兼容 OpenAI 的端点。`,
           `${factsLine('autorag', 'zh', LABELS.zh)}`,
           `想要无需配置、全部留在 Mac 上的人请跳过：官网称你的查询和检索到的片段会发送给你选择的模型提供方，“运行方式”一列把 AutoRAG 列为混合。[代码仓库](https://github.com/Marker-Inc-Korea/AutoRAG)用 npm 或 Bun 安装命令行版本，并未说明 Dazzi 应用本身的许可证。`,
         ],
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: Un agente de búsqueda para archivos, correo y chats`,
         content: [
-          `**AutoRAG es un agente de búsqueda con licencia Apache-2.0 que responde preguntas sobre tus archivos, correo y chats citando las fuentes, y su app de escritorio Dazzi funciona en Mac.** [El sitio de Dazzi](https://dazziapp.com/) indica macOS 13 o posterior con chip Apple, lee PDF con OCR local, archivos de Office, Markdown, correo de Apple Mail y Thunderbird y archivos de herramientas como Slack, y permite usar los modelos de Dazzi, tu propia clave de API o un punto de conexión local de Ollama o compatible con OpenAI.`,
+          `**AutoRAG es un agente de búsqueda con licencia Apache-2.0 que responde preguntas sobre tus archivos, correo y chats citando las fuentes, y su app de escritorio Dazzi funciona en Mac.** [El sitio de Dazzi](https://dazziapp.com/) indica macOS 13 o posterior con chip Apple, lee PDF, archivos de Office, Markdown, correo de Apple Mail y Thunderbird y archivos de herramientas como Slack, y permite usar los modelos de Dazzi, tu propia clave de API o un punto de conexión local de Ollama o compatible con OpenAI.`,
           `${factsLine('autorag', 'es', LABELS.es)}`,
           `Descártala si quieres que todo se quede en el Mac sin configurar nada: el sitio dice que tu consulta y los fragmentos recuperados van al proveedor de modelos que elijas, y la columna «Ejecución» clasifica AutoRAG como híbrida. [El repositorio](https://github.com/Marker-Inc-Korea/AutoRAG) instala la versión de línea de comandos con npm o Bun y no indica licencia para la app Dazzi en sí.`,
         ],
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: Um agente de busca para arquivos, e-mails e chats`,
         content: [
-          `**O AutoRAG é um agente de busca com licença Apache-2.0 que responde a perguntas sobre seus arquivos, e-mails e chats citando as fontes, e o app de desktop Dazzi roda no Mac.** [O site do Dazzi](https://dazziapp.com/) indica macOS 13 ou posterior com chip Apple, lê PDFs com OCR local, arquivos do Office, Markdown, e-mails do Apple Mail e do Thunderbird e arquivos de ferramentas como o Slack, e permite usar os modelos do Dazzi, a sua própria chave de API ou um endpoint local do Ollama ou compatível com a OpenAI.`,
+          `**O AutoRAG é um agente de busca com licença Apache-2.0 que responde a perguntas sobre seus arquivos, e-mails e chats citando as fontes, e o app de desktop Dazzi roda no Mac.** [O site do Dazzi](https://dazziapp.com/) indica macOS 13 ou posterior com chip Apple, lê PDFs, arquivos do Office, Markdown, e-mails do Apple Mail e do Thunderbird e arquivos de ferramentas como o Slack, e permite usar os modelos do Dazzi, a sua própria chave de API ou um endpoint local do Ollama ou compatível com a OpenAI.`,
           `${factsLine('autorag', 'pt', LABELS.pt)}`,
           `Pule se você quer tudo no Mac sem configurar nada: o site diz que a sua consulta e os trechos recuperados vão para o provedor de modelos que você escolher, e a coluna “Execução” classifica o AutoRAG como híbrido. [O repositório](https://github.com/Marker-Inc-Korea/AutoRAG) instala a versão de linha de comando com npm ou Bun e não indica licença para o app Dazzi em si.`,
         ],
@@ -2527,7 +2527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: وكيل بحث واحد للملفات والبريد والدردشات`,
         content: [
-          `**AutoRAG وكيل بحث برخصة Apache-2.0 يجيب عن أسئلة حول ملفاتك وبريدك ودردشاتك مع ذكر المصادر، ويعمل تطبيق Dazzi المكتبي التابع له على أجهزة Mac.** يذكر [موقع Dazzi](https://dazziapp.com/) macOS 13 أو أحدث على Apple silicon، ويقرأ ملفات PDF بتعرّف ضوئي محلي على الحروف وملفات Office وMarkdown وبريد Apple Mail وThunderbird وأرشيفات من أدوات مثل Slack، ويتيح استخدام نماذج Dazzi أو مفتاح API الخاص بك أو نقطة وصول محلية من Ollama أو متوافقة مع OpenAI.`,
+          `**AutoRAG وكيل بحث برخصة Apache-2.0 يجيب عن أسئلة حول ملفاتك وبريدك ودردشاتك مع ذكر المصادر، ويعمل تطبيق Dazzi المكتبي التابع له على أجهزة Mac.** يذكر [موقع Dazzi](https://dazziapp.com/) macOS 13 أو أحدث على Apple silicon، ويقرأ ملفات PDF وملفات Office وMarkdown وبريد Apple Mail وThunderbird وأرشيفات من أدوات مثل Slack، ويتيح استخدام نماذج Dazzi أو مفتاح API الخاص بك أو نقطة وصول محلية من Ollama أو متوافقة مع OpenAI.`,
           `${factsLine('autorag', 'ar', LABELS.ar)}`,
           `تجاوزه إن أردت أن يبقى كل شيء على Mac دون إعداد: يقول الموقع إن استعلامك والمقاطع المسترجعة تذهب إلى مزوّد النماذج الذي تختاره، ويصنّف عمود التشغيل AutoRAG على أنه هجين. يثبّت [المستودع](https://github.com/Marker-Inc-Korea/AutoRAG) نسخة سطر الأوامر عبر npm أو Bun ولا يذكر رخصة لتطبيق Dazzi نفسه.`,
         ],
@@ -2804,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-autorag',
         title: `${toolOf('autorag').name}: 파일, 메일, 채팅을 위한 검색 에이전트 하나`,
         content: [
-          `**AutoRAG는 파일, 메일, 채팅에 대한 질문에 출처를 달아 답하는 Apache-2.0 검색 에이전트이며, 데스크톱 앱 Dazzi가 Mac에서 실행됩니다.** [Dazzi 사이트](https://dazziapp.com/)는 Apple 실리콘의 macOS 13 이상을 명시하고, 로컬 OCR로 PDF를, 그 밖에 Office 파일, Markdown, Apple 메일과 Thunderbird 메일, Slack 같은 도구의 기록을 읽으며, Dazzi의 모델, 내 API 키, 또는 로컬 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있게 합니다.`,
+          `**AutoRAG는 파일, 메일, 채팅에 대한 질문에 출처를 달아 답하는 Apache-2.0 검색 에이전트이며, 데스크톱 앱 Dazzi가 Mac에서 실행됩니다.** [Dazzi 사이트](https://dazziapp.com/)는 Apple 실리콘의 macOS 13 이상을 명시하고, PDF를, 그 밖에 Office 파일, Markdown, Apple 메일과 Thunderbird 메일, Slack 같은 도구의 기록을 읽으며, Dazzi의 모델, 내 API 키, 또는 로컬 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있게 합니다.`,
           `${factsLine('autorag', 'ko', LABELS.ko)}`,
           `설정 없이 모든 것을 Mac 안에 두려면 건너뛰십시오. 사이트는 질의와 가져온 발췌문이 내가 고른 모델 제공자에게 간다고 밝히며, 실행 방식 열은 AutoRAG를 하이브리드로 분류합니다. [저장소](https://github.com/Marker-Inc-Korea/AutoRAG)는 명령줄 버전을 npm 또는 Bun으로 설치하며 Dazzi 앱 자체의 라이선스는 밝히지 않습니다.`,
         ],

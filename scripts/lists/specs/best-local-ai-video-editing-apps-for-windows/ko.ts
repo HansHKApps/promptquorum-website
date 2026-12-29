@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 AI 동영상 편집 앱 추천 8선: 자막, 클립, 업스케일',
-  seoTitle: 'Windows용 로컬 AI 동영상 편집 앱 8선: 자막과 클립',
-  metaDescription: '자막, 클립, 업스케일을 로컬 AI로 처리하는 Windows용 동영상 편집 앱 8개. Shotcut, Kdenlive, DaVinci Resolve Studio 등. GPU, 가격, 라이선스.',
-  twitterDescription: 'Windows에서 동영상을 편집하려면 어떤 앱을 골라야 할까요? 자막, 짧은 클립, 업스케일을 로컬 AI로 처리하는 앱 8개를 GPU, Windows 버전, 가격별로 앱 기록의 정보와 함께 소개합니다.',
-  intro: 'Windows에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 화질을 높이는 주요 방법은 다음 8개 앱으로 대부분 다룰 수 있습니다: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:concat}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}. 이 목록은 Windows 전용이므로 설치 파일, Windows 버전, GPU 백엔드, 서명 여부를 살펴봅니다. 모든 운영체제는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 동영상 편집 태그가 붙은 Windows 앱 {N}개가 모두 나옵니다.',
+  title: 'Windows용 로컬 AI 동영상 편집 앱 추천 9선: 자막, 클립, 업스케일',
+  seoTitle: 'Windows용 로컬 AI 동영상 편집 앱 9선: 자막과 클립',
+  metaDescription: '자막, 클립, 업스케일을 로컬 AI로 처리하는 Windows용 동영상 편집 앱 9개. Shotcut, Kdenlive, DaVinci Resolve Studio 등. GPU, 가격, 라이선스.',
+  twitterDescription: 'Windows에서 동영상을 편집하려면 어떤 앱을 골라야 할까요? 자막, 짧은 클립, 업스케일을 로컬 AI로 처리하는 앱 9개를 GPU, Windows 버전, 가격별로 앱 기록의 정보와 함께 소개합니다.',
+  intro: 'Windows에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 화질을 높이는 주요 방법은 다음 9개 앱으로 대부분 다룰 수 있습니다: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:concat}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video}. 이 목록은 Windows 전용이므로 설치 파일, Windows 버전, GPU 백엔드, 서명 여부를 살펴봅니다. 모든 운영체제는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 동영상 편집 태그가 붙은 Windows 앱 {N}개가 모두 나옵니다.',
   audience: 'Windows에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 클립을 만들거나 업스케일하려 하며 GPU, Windows 버전, 예산에 맞는 앱이 필요한 분',
   readTime: '8분 읽기',
   primaryTerm: 'Windows용 로컬 AI 동영상 편집 앱',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Shotcut 또는 Kdenlive로 시작하십시오. 둘 다 Windows 설치 파일이 있는 무료 오픈소스 편집기이며 음성 인식 자막을 지원합니다. Neural Engine 도구를 갖춘 유료 스위트는 DaVinci Resolve Studio, 짧은 클립은 AutoClip, 업스케일은 Vapourkit 또는 Topaz Video를 고르십시오.**',
   quickAnswer: {
     question: 'Windows에서 로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 합니까?',
-    answer: 'GPU, Windows 버전, 작업 내용에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 유료 스위트입니다. AutoClip과 Concat은 클립을 자르고 자막을 넣으며, FrameShift와 Vapourkit은 내 GPU로 업스케일하고, Topaz Video는 유료 화질 개선 앱입니다.',
+    answer: 'GPU, Windows 버전, 작업 내용에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 유료 스위트입니다. AutoClip과 Concat은 클립을 자르고 자막을 넣으며, FrameShift와 Vapourkit은 내 GPU로 업스케일하고, Topaz Video와 Crisp Video는 화질을 개선합니다.',
     bullets: [
       '설치 파일, 포터블 zip, Arm 빌드가 있는 무료 편집기: Shotcut. 설치형과 독립 실행형 빌드가 있는 무료 편집기: Kdenlive.',
       'Neural Engine 도구를 갖춘 유료 스위트: DaVinci Resolve Studio.',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows용 동영상 편집 앱 8개를 설치 파일, Windows 버전, GPU 백엔드, 가격, 작업 내용으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
+    one: 'Windows용 동영상 편집 앱 9개를 설치 파일, Windows 버전, GPU 백엔드, 가격, 작업 내용으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
     plain: '여기서 동영상 편집은 영상을 자르고, 자막을 넣고, 짧은 클립을 만들고, 화질을 높이는 일을 뜻합니다. “로컬”은 웹 서비스가 아니라 사용자의 PC에서 그 작업을 처리한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 함께 제공하는 앱도 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '음성 인식 자막을 지원하는 무료 편집기: {app:shotcut}(설치 파일, 포터블 zip, Arm 빌드)와 {app:kdenlive}(설치형과 독립 실행형 빌드).',
       '유료 스위트: {app:davinci-resolve-studio}. 유료 화질 개선 앱: {app:topaz-video}.',
+      '오래된 영상을 한 번 결제 가격으로 복원: {app:crisp-video}(무료 버전으로 체험 가능).',
       '긴 영상을 클립으로: {app:autoclip}. 기기 안에서 자막을 만드는 무료 베타 편집기: {app:concat}.',
       '내 GPU를 쓰는 무료 업스케일러: {app:frameshift}와 {app:vapourkit}.',
       '먼저 GPU와 서명 여부를 확인하십시오. AutoClip과 Concat은 Windows 빌드가 서명되지 않았다고 밝히고, Topaz Video는 VRAM 6GB의 전용 GPU를 최소 사양으로 명시합니다.',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**긴 녹화를 자막 클립으로:** {app:autoclip}.',
       '**내 GPU로 영상 업스케일과 복원:** {app:frameshift} 또는 {app:vapourkit}, 애니메이션 영상은 {app:the-anime-scripter}이며, 데스크톱 앱은 DirectML, NCNN, CPU에서 무료이고 다른 GPU 백엔드를 열려면 후원이 필요하지만 오픈소스 명령줄 도구에는 모든 백엔드가 들어 있습니다.',
       '**GPU 요구 사항이 명시된 유료 화질 개선 앱:** VRAM 6GB의 전용 GPU를 명시한 {app:topaz-video}, 또는 제작사가 Intel QSV, NVIDIA CUDA와 NVENC, AMD, Vulkan 가속과 최소 사양으로 OpenGL 3.3을 지원하는 내장 또는 전용 GPU를 명시한 {app:videoproc-converter-ai}.',
+      '**오래된 영상이나 저해상도 영상을 한 번 결제 가격으로 복원:** {app:crisp-video}(무료 버전으로 체험 가능, AI 확대에는 Vulkan을 지원하는 그래픽이 필요).',
       '**Claude Code나 Codex CLI가 대신 조작하는 편집기:** {app:baocut}. 로그인된 에이전트 엔진(둘 중 하나)과 직접 설치한 ffmpeg가 필요합니다. README에는 서명되지 않은 CPU, CUDA, Vulkan용 Windows 패키지가 나와 있고 GPU 추론은 하드웨어에서 시험하지 않았다고 적혀 있습니다.',
       '**다른 운영체제나 조건:** [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)과 [오픈소스](/power-local-llm/best-local-ai-video-editing-apps-open-source) 동영상 편집 목록.',
     ],
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Topaz Video는 Windows와 Mac용 유료 화질 개선 앱입니다.** [제작사 페이지](https://www.topazlabs.com/topaz-video)에는 업스케일, 노이즈 제거, 프레임 보간, 흔들림 보정이 나와 있고, 파일이 컴퓨터에 남는 로컬 렌더링과 크레딧을 쓰는 클라우드 렌더링 옵션이 설명되어 있으며 월간 또는 연간 결제 요금제가 표시됩니다. [1.8.0 릴리스 게시글](https://community.topazlabs.com/t/topaz-video-1-8-0/106153)은 일부 모델을 클라우드 전용으로 표시합니다. [시스템 요구 사항](https://docs.topazlabs.com/topaz-video/system-requirements)은 최소 사양으로 Windows 10, RAM 16GB, VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시하고, 앱이 활성화, 모델 다운로드, 업데이트, 클라우드 렌더링을 위해 인터넷 접속이 필요하다고 밝힙니다.',
       skip: '무료 도구를 원하거나 구독이 싫거나 내장 그래픽만 있다면 맞지 않습니다. 요구 사항 페이지에 따르면 전용 그래픽 카드 없이는 쓸 만한 속도로 실행되는 프로세스가 거의 없습니다.',
     },
+    {
+      slug: 'crisp-video',
+      role: 'Windows용 한 번 결제 영상 확대·복원 앱',
+      bestFor: '오래된 영상 복원, 한 번 결제 가격',
+      why: '**Crisp Video는 내 Windows PC에서 AI 모델로 영상을 확대하고 노이즈를 줄이고 복원하며 타임라인에서 클립도 편집하는 데스크톱 앱입니다.** [제작사 사이트](https://crispvideo.app/)에는 Real-ESRGAN 기반 확대, RIFE 기반 슬로모션과 더 부드러운 움직임, 먼지 제거, 계정이 필요 없는 무료 버전이 나와 있고, [가격 페이지](https://crispvideo.app/pricing/)는 Pro를 한 번 결제하는 구매로 설명합니다.',
+      skip: '완전히 무료인 도구가 필요하거나 그래픽이 Vulkan을 지원하지 않는다면 건너뛰십시오. [Windows 페이지](https://crispvideo.app/windows/)에 따르면 AI 확대에는 Vulkan을 지원하는 그래픽이 필요하며, 없으면 AI가 아닌 표준 확대만 합니다. [무료와 Pro 비교 페이지](https://crispvideo.app/free-vs-pro/)에 따르면 무료 버전은 AI로 개선한 영상을 내보내기 1회당 15초에서 멈추고 작은 표시를 넣습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {
@@ -149,9 +158,9 @@ export const copy: ListCopy = {
   faq: {
     title: '자주 묻는 질문',
     faqs: [
-      { q: 'Windows에서 가장 좋은 로컬 AI 동영상 편집 앱은 무엇입니까?', a: 'GPU와 작업에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 유료 스위트이며, AutoClip은 자막 클립을 만들고, FrameShift와 Vapourkit은 내 GPU로 업스케일하며, Topaz Video는 유료 화질 개선 앱입니다. 각 앱의 이유는 위 추천 항목에 있습니다.' },
-      { q: '이 동영상 편집 앱에는 NVIDIA GPU가 필요합니까?', a: '전부는 아닙니다. 제작사에 따르면 Kdenlive의 GPU 음성 인식에는 CUDA를 지원하는 GPU가 필요하고, Vapourkit은 NVIDIA 16 시리즈 이상용 TensorRT와 DirectX 12를 지원하는 AMD·Intel·NVIDIA GPU용 DirectML을 명시하며, FrameShift는 DirectML로 업스케일하고 CPU 대체 실행을 지원하고, Shotcut의 릴리스 노트는 음성 인식용 Vulkan GPU 옵션을 설명하며, Topaz Video는 VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시합니다.' },
-      { q: '이 Windows용 동영상 편집 앱 중 무료인 것은 무엇입니까?', a: 'Shotcut(웹사이트 다운로드), Kdenlive, AutoClip, Concat, FrameShift, Vapourkit이 무료로 기록되어 있으며, Shotcut의 Microsoft Store 버전은 주 개발자에 따르면 유료 옵션입니다. Concat의 README는 수익 한도를 Concat 코드로 만든 비공개 소스 제품에만 두고 앱 사용에는 두지 않으며, FrameShift README는 선택형 BRIA 가중치에 비상업 조건을 적용하고, Vapourkit 문서는 포함된 모델 대부분이 비상업 라이선스인 CC BY-NC-SA 4.0이라고 밝힙니다. DaVinci Resolve Studio와 Topaz Video는 유료이며 Topaz Video는 구독으로 판매합니다.' },
+      { q: 'Windows에서 가장 좋은 로컬 AI 동영상 편집 앱은 무엇입니까?', a: 'GPU와 작업에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 유료 스위트이며, AutoClip은 자막 클립을 만들고, FrameShift와 Vapourkit은 내 GPU로 업스케일하며, Topaz Video와 Crisp Video는 화질을 개선합니다. 각 앱의 이유는 위 추천 항목에 있습니다.' },
+      { q: '이 동영상 편집 앱에는 NVIDIA GPU가 필요합니까?', a: '전부는 아닙니다. 제작사에 따르면 Kdenlive의 GPU 음성 인식에는 CUDA를 지원하는 GPU가 필요하고, Vapourkit은 NVIDIA 16 시리즈 이상용 TensorRT와 DirectX 12를 지원하는 AMD·Intel·NVIDIA GPU용 DirectML을 명시하며, FrameShift는 DirectML로 업스케일하고 CPU 대체 실행을 지원하고, Shotcut의 릴리스 노트는 음성 인식용 Vulkan GPU 옵션을 설명하며, Topaz Video는 VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시합니다. Crisp Video의 Windows 페이지는 AI 확대에 Vulkan을 지원하는 그래픽이 필요하다고 안내합니다.' },
+      { q: '이 Windows용 동영상 편집 앱 중 무료인 것은 무엇입니까?', a: 'Shotcut(웹사이트 다운로드), Kdenlive, AutoClip, Concat, FrameShift, Vapourkit이 무료로 기록되어 있으며, Shotcut의 Microsoft Store 버전은 주 개발자에 따르면 유료 옵션입니다. Concat의 README는 수익 한도를 Concat 코드로 만든 비공개 소스 제품에만 두고 앱 사용에는 두지 않으며, FrameShift README는 선택형 BRIA 가중치에 비상업 조건을 적용하고, Vapourkit 문서는 포함된 모델 대부분이 비상업 라이선스인 CC BY-NC-SA 4.0이라고 밝힙니다. DaVinci Resolve Studio와 Topaz Video는 유료이며 Topaz Video는 구독으로 판매합니다. Crisp Video에는 무료 버전과 한 번 결제하는 유료 Pro가 있습니다.' },
       { q: '이 앱 중 Arm용 Windows에서 실행되는 것은 무엇입니까?', a: 'Shotcut의 다운로드 페이지에는 Arm용 설치 파일과 zip이 나와 있습니다. Concat의 README는 Arm 빌드가 중단되었다고 하고, AutoClip, FrameShift, Vapourkit의 README는 x64만 나와 있습니다. Kdenlive, DaVinci Resolve Studio, Topaz Video는 제작사 페이지를 열어 확인하십시오.' },
       { q: 'Windows에서 로컬 AI 동영상 편집을 하려면 인터넷이 필요합니까?', a: '대개 한 번입니다. 앱은 첫 실행 때 음성 모델과 때로는 추가 파일을 내려받고, 그 뒤에는 로컬 단계를 연결 없이 실행할 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 직접 확인하려면 다운로드 후 Wi-Fi를 끄고 작업 하나를 실행해 보십시오.' },
       { q: 'Premiere Pro, Clipchamp, CapCut은 이 목록에 있습니까?', a: '없습니다. 이 목록은 디렉터리에 PromptQuorum 리뷰가 있는 앱만 다루며, Adobe와 Microsoft의 편집기와 CapCut에는 리뷰가 없으므로 PromptQuorum은 이들에 대한 정보가 없고 비교도 하지 않습니다.' },
