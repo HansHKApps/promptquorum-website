@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-meeting-notes-apps/ko'
 // Typing by voice belongs to the dictation list and plain recordings to the speech-to-text list; this page is for capturing a call or a meeting.
 // Picks cover Mac, Windows, Linux, iPhone, Android and a self-hosted server; the all-apps table is the `meeting-notes` tag only.
 export const en: ListCopy = {
-  title: 'Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server',
+  title: 'Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server',
   seoTitle: 'Best Local AI Meeting Notes Apps for Mac, Windows, Phone',
-  metaDescription: 'Nine local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.',
-  twitterDescription: 'Which meeting notes app should you pick? Nine apps that record, transcribe and summarize meetings on your own device, by platform and need, with price and licence from the app records.',
-  intro: 'Nine apps cover the main ways to record a meeting and get a transcript and summary on your own computer or phone instead of in a cloud service: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz} and {app:ghosty-notes}. This list is for meetings, which means capturing a call or a room and getting notes back; for typing by voice see the [dictation list](/power-local-llm/best-offline-dictation-apps), and for turning any recording into text see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged meeting notes.',
+  metaDescription: 'Ten local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.',
+  twitterDescription: 'Which meeting notes app should you pick? Ten apps that record, transcribe and summarize meetings on your own device, by platform and need, with price and licence from the app records.',
+  intro: 'Ten apps cover the main ways to record a meeting and get a transcript and summary on your own computer or phone instead of in a cloud service: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} and {app:prokoll}. This list is for meetings, which means capturing a call or a room and getting notes back; for typing by voice see the [dictation list](/power-local-llm/best-offline-dictation-apps), and for turning any recording into text see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged meeting notes.',
   audience: 'People who want to record meetings, calls and interviews and get a transcript and a summary without sending the audio to a cloud notetaker',
   readTime: '8 min read',
   primaryTerm: 'local AI meeting notes apps',
@@ -35,12 +35,13 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine meeting-notes apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten meeting-notes apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'A meeting-notes app records a call or a meeting, writes a transcript and then a summary with notes or action items. “Local” means the app does that work on your own computer or phone instead of a web service, while “bot-free” only means that no recorder joins the call. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free app for most people: {app:yogurt} (Mac, Windows, Linux).',
       'Summaries with a local Ollama model: {app:meetily} (Windows, Mac, Linux) or {app:stenoai} (Apple Silicon Mac). Your own notes plus a summary: {app:anarlog}.',
       'Notes your coding agent can search through MCP: {app:ghosty-notes}.',
+      'Notes in nine languages, Nordic ones included, written on the Mac: {app:prokoll}.',
       'Paid: {app:talat} (Mac and Windows, one-time option) and {app:viska} (iPhone and Android, one-time purchase). Mixed: {app:clearminutes} (iPhone, Mac, Windows, free plan with a monthly cap on AI summaries).',
       'Self-hosted for a team: {app:diariz} (Docker, speaker labels).',
       'Dictation (typing by voice) and plain recordings are different jobs and have their own lists: see the [dictation list](/power-local-llm/best-offline-dictation-apps) and the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).',
@@ -53,6 +54,7 @@ export const en: ListCopy = {
       '**Free app on a Mac, Windows PC or Linux computer:** {app:yogurt}.',
       '**Windows, Mac or Linux with a local Ollama model for summaries:** {app:meetily}. **Apple Silicon Mac, free:** {app:stenoai}.',
       '**Meeting notes your coding agent can search:** {app:ghosty-notes} describes a built-in MCP server, free on every plan, for Claude Code, Cursor (now Grok Build) or Codex.',
+      '**Meetings in Swedish, Norwegian, Danish or Finnish on a Mac:** {app:prokoll} lists nine meeting languages, macOS 15 or later on Apple silicon and a yearly licence after the first free meeting.',
       '**You type your own notes during the call:** {app:anarlog}.',
       '**Mac or Windows, paid with a one-time option:** {app:talat}.',
       '**iPhone with a Mac or Windows app:** {app:clearminutes}. **iPhone or Android, one-time purchase:** {app:viska}.',
@@ -124,9 +126,16 @@ export const en: ListCopy = {
       why: '**Ghosty Notes is a Mac note-taker that, according to [its site](https://ghostynotes.app), records the call’s audio and your microphone with no bot and transcribes on the Mac with a built-in Parakeet model.** The site lists Apple silicon (M1 or later), says notes are plain Markdown files in a folder you choose, and describes a built-in MCP server, free on every plan, that lets Claude Code, Cursor (now Grok Build) or Codex search your meetings.',
       skip: 'Skip it if you want summaries without setup, open source or a Windows PC: the [site](https://ghostynotes.app) says summaries need a model you connect, such as LM Studio, Ollama or your own API key, it shows no source code or licence, and its pricing page says there is no Windows build yet. It lists a free plan with no account and a paid Pro plan that adds Google and Outlook calendar sync.',
     },
+    {
+      slug: 'prokoll',
+      role: 'Nine-Language Notes Written on the Mac, First Meeting Free',
+      bestFor: 'Nine languages, Nordic ones, no account',
+      why: '**Prokoll is a Mac meeting notes app that, according to [its site](https://prokoll.com/en/), records your microphone and the sound your Mac plays, transcribes with who said what and writes the summary, decisions and action points on the Mac, with no bot in the call and no account.** The site lists Apple silicon (M1 or later) with 16 GB of memory and macOS 15 or later, nine meeting languages including Swedish, Norwegian, Danish and Finnish, and says your first meeting is free.',
+      skip: 'Skip it if you want a one-time price, open source or a meeting that switches languages: the [site](https://prokoll.com/en/pricing/) describes a yearly licence per Mac after the first meeting, it shows no source code, and each meeting is transcribed in one language. The maker also says there are no live notes, because the notes are written once the meeting ends.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

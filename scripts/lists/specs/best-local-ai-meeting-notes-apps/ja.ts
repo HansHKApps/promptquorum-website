@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI議事録アプリのおすすめ9選：Mac・Windows・スマホ・サーバー向け',
-  seoTitle: 'ローカルAI議事録アプリのおすすめ9選｜Mac・Windows',
-  metaDescription: '会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ9選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する9つのアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。',
-  intro: '会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の9つのアプリでほぼカバーできます。{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた{N}個のアプリすべてを掲載しています。',
+  title: 'ローカルAI議事録アプリのおすすめ10選：Mac・Windows・スマホ・サーバー向け',
+  seoTitle: 'ローカルAI議事録アプリのおすすめ10選｜Mac・Windows',
+  metaDescription: '会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ10選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する10個のアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。',
+  intro: '会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の10個のアプリでほぼカバーできます。{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes}、{app:prokoll}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた{N}個のアプリすべてを掲載しています。',
   audience: '会議、通話、インタビューを録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI議事録アプリ',
@@ -24,12 +24,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ議事録アプリ9つです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ議事録アプリ10個です。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '議事録アプリは、通話や会議を録音して文字起こしを作り、そのあとメモや対応事項を含む要約を作ります。「ローカル」とは、アプリがその作業をWebサービスではなく自分のパソコンやスマホで行うことです。「ボットなし」は、録音用のボットが通話に参加しないという意味にすぎません。一部のアプリはオンラインのエンジンも任意で使えるため、「動作環境」列を確認してください。',
     items: [
       'ほとんどの人に向く無料アプリ：{app:yogurt}（Mac、Windows、Linux）。',
       'ローカルのOllamaモデルで要約：{app:meetily}（Windows、Mac、Linux）または {app:stenoai}（Apple Silicon搭載Mac）。自分のメモに要約を足したい場合：{app:anarlog}。',
       'コーディングエージェントがMCPで検索できるノート：{app:ghosty-notes}。',
+      '北欧の言語を含む9言語のノートをMac上で作成：{app:prokoll}。',
       '有料：{app:talat}（MacとWindows、買い切りの選択肢あり）と {app:viska}（iPhoneとAndroid、買い切り）。混在型：{app:clearminutes}（iPhone、Mac、Windows、無料プランはAI要約に月ごとの上限あり）。',
       'チーム向けセルフホスト：{app:diariz}（Docker、話者ラベル）。',
       '音声入力（声で文字を打つこと）と単なる録音の文字起こしは別の用途で、それぞれ専用のリストがあります。[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)と[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Mac、Windows、Linuxで使える無料アプリ：**{app:yogurt}。',
       '**ローカルのOllamaモデルで要約するWindows、Mac、Linux向け：**{app:meetily}。**Apple Silicon搭載Macで無料：**{app:stenoai}。',
       '**コーディングエージェントが検索できる議事録：** {app:ghosty-notes}は、全プラン無料の内蔵MCPサーバーを備え、Claude Code、Cursor（現 Grok Build）、Codexに対応すると説明されています。',
+      '**Macでスウェーデン語、ノルウェー語、デンマーク語、フィンランド語の会議：**{app:prokoll}は9つの会議言語、Apple Silicon上のmacOS 15以降、最初の無料会議後の年間ライセンスを挙げています。',
       '**通話中に自分でメモを取る：**{app:anarlog}。',
       '**MacまたはWindowsで、買い切りの選択肢がある有料アプリ：**{app:talat}。',
       '**MacやWindowsのアプリもあるiPhone向け：**{app:clearminutes}。**iPhoneまたはAndroidで買い切り：**{app:viska}。',
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Ghosty Notesは、[公式サイト](https://ghostynotes.app)によると、ボットなしで通話の音声とマイクを録音し、内蔵のParakeetモデルでMac上で文字起こしするMac向けノートアプリです。** サイトにはApple Silicon（M1以降）と記載され、ノートは選んだフォルダ内の通常のMarkdownファイルで、全プランで無料の内蔵MCPサーバーによりClaude Code、Cursor（現 Grok Build）、Codexから会議を検索できると説明されています。',
       skip: '設定なしで要約したい方、オープンソースを求める方、Windows PCで使いたい方には向きません。[サイト](https://ghostynotes.app)によると、要約にはLM Studio、Ollama、自分のAPIキーなど自分で接続するモデルが必要で、ソースコードもライセンスも示されておらず、料金ページにはWindows版はまだないとあります。アカウント不要の無料プランと、GoogleとOutlookのカレンダー同期を加える有料のProプランが記載されています。',
     },
+    {
+      slug: 'prokoll',
+      role: '9言語のノートをMac上で作成、最初の会議は無料',
+      bestFor: '9言語、北欧の言語、アカウント不要',
+      why: '**Prokollは、[サイト](https://prokoll.com/en/)によれば、マイクとMacが再生する音を録音し、誰が話したかを付けて文字起こしし、要約・決定事項・アクションポイントをMac上で作成するMac向けの会議ノートアプリで、通話にボットは参加せず、アカウントも不要です。** サイトにはApple Silicon（M1以降）で16 GBのメモリとmacOS 15以降が必要と記載され、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語を含む9つの会議言語が挙げられ、最初の会議は無料とされています。',
+      skip: '買い切り価格、オープンソース、途中で言語が切り替わる会議が必要な場合は見送ってください。[サイト](https://prokoll.com/en/pricing/)には、最初の会議のあとはMac 1台ごとの年間ライセンスと記載され、ソースコードは示されておらず、各会議は1つの言語で文字起こしされます。また提供元は、ノートは会議の終了後に作成されるためライブノートはないと述べています。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。',
   },
   how: {
