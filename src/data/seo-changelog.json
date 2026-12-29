@@ -144937,5 +144937,2879 @@
       "t14": "2027-01-11",
       "t28": "2027-01-25"
     }
+  },
+  {
+    "id": "abb5b9eb-b73a-4190-9a00-1b10ebc0a7f4",
+    "slug": "/power-local-llm/cabin-ai-review",
+    "date": "2026-12-29T08:00:37.969Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Cabin AI Review: iOS 26 and Which iPhones Can Run It",
+        "new": "Cabin AI Review: Free Offline AI Chat for iPhone"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Cabin AI review",
+      "Cabin AI"
+    ],
+    "angle": "free offline AI chat on iPhone with Apple's on-device model or downloaded open models",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "5e71a5df-4cc3-41ce-a30f-93ac4f351a3d",
+    "slug": "/power-local-llm/clearminutes-review",
+    "date": "2026-12-29T08:00:38.112Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Clearminutes Review: Free Limits and What Pro Adds",
+        "new": "Clearminutes Review: Free Meeting Notes With AI Summaries"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Clearminutes review",
+      "Clearminutes"
+    ],
+    "angle": "meeting recording and AI summaries on iPhone, free to start",
+    "baseline": {
+      "position": 62.17,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "961f7e42-13d1-4155-9682-1317d89b0c1f",
+    "slug": "/power-local-llm/conjure-review",
+    "date": "2026-12-29T08:00:38.255Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Conjure Review: 2.5 GB, 6 GB RAM and an 18+ Rating",
+        "new": "Conjure Review: Local AI Images on iPhone and iPad"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Conjure review",
+      "Conjure"
+    ],
+    "angle": "local Stable Diffusion XL image generation on iPhone and iPad with no cloud, per the maker",
+    "baseline": {
+      "position": 41,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7b0849a8-f29c-4737-8bcc-736007235508",
+    "slug": "/power-local-llm/h2o-llm-studio-review",
+    "date": "2026-12-29T08:00:38.395Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "H2O LLM Studio Needs 128 GB RAM: Check Your PC First",
+        "new": "H2O LLM Studio Review: No-Code LLM Fine-Tuning App"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "H2O LLM Studio review",
+      "H2O LLM Studio"
+    ],
+    "angle": "no-code fine-tuning of large language models with a GUI and CLI",
+    "baseline": {
+      "position": 30.17,
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0c6b40cf-4901-49a4-b393-c33a5b7eaa5d",
+    "slug": "/power-local-llm/helicone-review",
+    "date": "2026-12-29T08:00:38.536Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Helicone Self-Hosting: The Image No Longer Proxies LLMs",
+        "new": "Helicone Review: Open-Source LLM Logging and Analytics"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Helicone review",
+      "Helicone"
+    ],
+    "angle": "open-source LLM request logging and analytics you can self-host",
+    "baseline": {
+      "position": 39.91,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "c1216b3e-c6ad-414d-a11e-295aa5275879",
+    "slug": "/power-local-llm/heynixi-review",
+    "date": "2026-12-29T08:00:38.679Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "HeyNixi Review: Mac Beta Is Only in the Release Notes",
+        "new": "HeyNixi Review: Free Voice Typing and Voice Commands"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "HeyNixi review",
+      "HeyNixi"
+    ],
+    "angle": "dictation and voice commands from one key press, with speech recognition on your computer",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "28135355-44e7-470f-a80e-0ff0492301cf",
+    "slug": "/power-local-llm/hindsight-review",
+    "date": "2026-12-29T08:00:38.820Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Hindsight Review: The Server Starts Without a Login",
+        "new": "Hindsight Review: Open-Source Memory for AI Agents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Hindsight review",
+      "Hindsight"
+    ],
+    "angle": "open-source long-term memory for AI agents via API, SDKs and MCP",
+    "baseline": {
+      "position": 9.94,
+      "impressions": 99,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "5857c1c4-6144-4af9-84aa-80351bf08e84",
+    "slug": "/power-local-llm/hitoku-draft-review",
+    "date": "2026-12-29T08:00:38.962Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install Hitoku Draft: Apple Silicon Only",
+        "new": "Hitoku Draft Review: Local Voice Dictation for Mac"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Hitoku Draft review",
+      "Hitoku Draft"
+    ],
+    "angle": "local voice dictation, editing and drafting on Apple Silicon Macs",
+    "baseline": {
+      "position": 19.67,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "b723af57-972a-4349-aea6-7d1cc7cae92f",
+    "slug": "/power-local-llm/hob-review",
+    "date": "2026-12-29T08:00:39.104Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Hob Review: Local File Agent, MCP Is Not Sandboxed",
+        "new": "Hob Review: Free Local AI Assistant for Your Files"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Hob review",
+      "Hob"
+    ],
+    "angle": "free local AI assistant that picks a model for your computer and works on your files",
+    "baseline": {
+      "position": 7.03,
+      "impressions": 34,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "3d8f9301-a7ef-4e7c-83a2-499bbcea13f7",
+    "slug": "/power-local-llm/hyperframes-review",
+    "date": "2026-12-29T08:00:39.247Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "HyperFrames Review: Terms Limit Free Studio Output",
+        "new": "HyperFrames Review: Open-Source HTML-to-Video Rendering"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "HyperFrames review",
+      "HyperFrames"
+    ],
+    "angle": "open-source HTML-to-video rendering on your own computer, with a Studio editor app",
+    "baseline": {
+      "position": 11.22,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "115dc015-9def-487d-8b9f-0aa4234c6e00",
+    "slug": "/power-local-llm/hyprwhspr-review",
+    "date": "2026-12-29T08:00:39.390Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "hyprwhspr Auto Setup: 14 Languages, Check Yours First",
+        "new": "hyprwhspr Review: Local Voice Typing for Linux Apps"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "hyprwhspr review",
+      "hyprwhspr"
+    ],
+    "angle": "local voice typing into any Linux app with speech models on your own hardware",
+    "baseline": {
+      "position": 12.33,
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "c94051eb-8065-4a7e-8d69-a15268d99074",
+    "slug": "/power-local-llm/ilastik-review",
+    "date": "2026-12-29T08:00:39.533Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "ilastik GPU Build: Guide Says Only Neural Nets Gain",
+        "new": "ilastik Review: Free Image Segmentation From Brush Strokes"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "ilastik review",
+      "ilastik"
+    ],
+    "angle": "free image segmentation that learns from brush strokes, no machine-learning expertise needed",
+    "baseline": {
+      "position": 56.62,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "3daeb714-9f79-4e09-b9cd-e1019e42a292",
+    "slug": "/power-local-llm/inference-gateway-review",
+    "date": "2026-12-29T08:00:39.674Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Inference Gateway Review: Check Login Settings First",
+        "new": "Inference Gateway Review: One API for Many AI Providers"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Inference Gateway review",
+      "Inference Gateway"
+    ],
+    "angle": "one OpenAI-compatible API in front of many model providers",
+    "baseline": {
+      "position": 17.57,
+      "impressions": 37,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "c94f751b-0242-4e1e-b10c-65d0e6707ff5",
+    "slug": "/power-local-llm/inkeep-agents-review",
+    "date": "2026-12-29T08:00:39.815Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Inkeep Agents: Read the License Before You Self-Host",
+        "new": "Inkeep Agents Review: Visual and TypeScript Agent Builder"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Inkeep Agents review",
+      "Inkeep Agents"
+    ],
+    "angle": "visual and TypeScript agent builder you can self-host with Docker",
+    "baseline": {
+      "position": 11.43,
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0d2049a5-2c38-4e45-bcc4-5d27dbdc5a9d",
+    "slug": "/power-local-llm/jenny-review",
+    "date": "2026-12-29T08:00:39.957Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Jenny Review: Only the GitHub APK Can Use a Local Model",
+        "new": "Jenny Review: Free Android Agent With Local Model Support"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Jenny review",
+      "Jenny"
+    ],
+    "angle": "free Android agent whose GitHub APK can use your own local model server",
+    "baseline": {
+      "position": 17.11,
+      "impressions": 61,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "d2a91a96-3d76-44dc-aeee-4ab714b6cc6a",
+    "slug": "/power-local-llm/joanium-review",
+    "date": "2026-12-29T08:00:40.099Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install Joanium: Noncommercial Licence",
+        "new": "Joanium Review: Desktop AI Agent With Ollama Support"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Joanium review",
+      "Joanium"
+    ],
+    "angle": "desktop AI assistant for cloud models with your own keys or local models via Ollama or LM Studio",
+    "baseline": {
+      "position": 43,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "b0a5bf0f-fa3f-4cdd-a4be-6ec94b178241",
+    "slug": "/power-local-llm/kestra-review",
+    "date": "2026-12-29T08:00:40.241Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Kestra Review: Set a Model Before You Use Copilot",
+        "new": "Kestra Review: Self-Hosted YAML Workflows With AI Copilot"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Kestra review",
+      "Kestra"
+    ],
+    "angle": "self-hosted YAML workflow engine with an AI Copilot and local models through Ollama",
+    "baseline": {
+      "position": 29.72,
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "371138fb-f714-40f4-82ae-98517ec484a9",
+    "slug": "/power-local-llm/keystone-review",
+    "date": "2026-12-29T08:00:40.383Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Keystone Review: UniFi AI Key Without a Vision Model",
+        "new": "Keystone Review: Free Virtual AI Key for UniFi Protect"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Keystone review",
+      "Keystone"
+    ],
+    "angle": "a free virtual UniFi AI Key with plain-English event search on your own network",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "8ba3bf8e-6d97-484f-9527-cb98b0b3c698",
+    "slug": "/power-local-llm/kindi-review",
+    "date": "2026-12-29T08:00:40.525Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Kindi License: Free for Work? Site and Repo Differ",
+        "new": "Kindi Review: AGPL Inference Engine for NVIDIA and CPUs"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Kindi review",
+      "Kindi"
+    ],
+    "angle": "free AGPL-3.0 inference engine for NVIDIA, some AMD and CPU setups",
+    "baseline": {
+      "position": 11.18,
+      "impressions": 39,
+      "clicks": 1,
+      "ctr": 0.02564102564102564,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "241d28bf-1046-49b2-a7cb-40e4271fd979",
+    "slug": "/power-local-llm/knownote-review",
+    "date": "2026-12-29T08:00:40.667Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "KnowNote Review: One Maintainer and No Chat Model",
+        "new": "KnowNote Review: Free Answers From Your Own Documents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "KnowNote review",
+      "KnowNote"
+    ],
+    "angle": "free desktop app that answers from your documents and shows the source passage",
+    "baseline": {
+      "position": 20.75,
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "44727e91-be5a-4e87-9161-b07ad8b61bfd",
+    "slug": "/power-local-llm/kraken-review",
+    "date": "2026-12-29T08:00:40.807Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Kraken OCR Review: No Windows, Models Come Separately",
+        "new": "Kraken OCR Review: Open-Source Historical Script OCR"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Kraken OCR review",
+      "Kraken OCR"
+    ],
+    "angle": "open-source local text recognition for historical and non-Latin documents",
+    "baseline": {
+      "position": 28.29,
+      "impressions": 65,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "d2b84fc1-f1e3-40e9-863a-d1a28db6ba8d",
+    "slug": "/power-local-llm/kronk-review",
+    "date": "2026-12-29T08:00:40.950Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Kronk: No Token Needed on Its API Until You Set One",
+        "new": "Kronk Review: Go SDK and Model Server for Local AI"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Kronk review",
+      "Kronk"
+    ],
+    "angle": "free Go SDK and model server for running models on your own computer",
+    "baseline": {
+      "position": 20.6,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "6bbc8ef6-bbe0-44ca-976a-36225ae4f8db",
+    "slug": "/power-local-llm/l3m-review",
+    "date": "2026-12-29T08:00:41.097Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "L3M Review: Always-On Usage Events, No Listed Price",
+        "new": "L3M Review: Open Models and File Q&A on iPhone and iPad"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "L3M review",
+      "L3M"
+    ],
+    "angle": "open language models on iPhone and iPad with file questions and source citations, per the maker",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "f55cae9a-2af5-43bb-9c05-36de2d2739d5",
+    "slug": "/power-local-llm/learnharness-review",
+    "date": "2026-12-29T08:00:41.239Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LearnHarness: Its File Tools Are Not Folder-Limited",
+        "new": "LearnHarness Review: Free AI Tutor With a Knowledge Graph"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LearnHarness review",
+      "LearnHarness"
+    ],
+    "angle": "free desktop AI tutor with a knowledge graph",
+    "baseline": {
+      "position": 7.6,
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "fbd83dd1-c139-4385-8b05-190fb4365809",
+    "slug": "/power-local-llm/librefang-review",
+    "date": "2026-12-29T08:00:41.383Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LibreFang Review: Local AI Comes via Ollama, Not Built In",
+        "new": "LibreFang Review: Open-Source Agent OS Built in Rust"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LibreFang review",
+      "LibreFang"
+    ],
+    "angle": "open-source Rust agent OS that runs scheduled AI agents on your own machine, with local AI through Ollama",
+    "baseline": {
+      "position": 5.5,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "6ece99aa-8edb-4e41-a7f5-360d823a7f50",
+    "slug": "/power-local-llm/lichtfeld-studio-review",
+    "date": "2026-12-29T08:00:41.526Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LichtFeld Studio Review: NVIDIA Only, Paid Windows Build",
+        "new": "LichtFeld Studio Review: Local Gaussian Splat Editing"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LichtFeld Studio review",
+      "LichtFeld Studio"
+    ],
+    "angle": "train, edit and export Gaussian splat scenes on your own NVIDIA GPU",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "31c6b8e0-4d6c-46f8-842c-886d5a48bc31",
+    "slug": "/power-local-llm/litgpt-review",
+    "date": "2026-12-29T08:00:41.668Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LitGPT Review: Its Local Server Needs No API Key",
+        "new": "LitGPT Review: Run and Fine-Tune Open LLMs in Python"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LitGPT review",
+      "LitGPT"
+    ],
+    "angle": "free Python toolkit to run and fine-tune open LLMs on your own machine",
+    "baseline": {
+      "position": 52.82,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "74a6ad95-97d1-432e-a48b-4d8cd25060f9",
+    "slug": "/power-local-llm/llm-d-review",
+    "date": "2026-12-29T08:00:41.812Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "llm-d Quickstart Needs 4 NVIDIA GPUs: Can You Run It?",
+        "new": "llm-d Review: Kubernetes LLM Serving Across Accelerators"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "llm-d review",
+      "llm-d"
+    ],
+    "angle": "cluster software for serving models on your own Kubernetes cluster across accelerators",
+    "baseline": {
+      "position": 12.16,
+      "impressions": 126,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "366a5fdd-bce4-426a-b36b-82e427479675",
+    "slug": "/power-local-llm/llmkube-review",
+    "date": "2026-12-29T08:00:41.956Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LLMKube on Kubernetes: Check Router Access First",
+        "new": "LLMKube Review: Kubernetes Operator for Local LLM Serving"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LLMKube review",
+      "LLMKube"
+    ],
+    "angle": "Kubernetes operator that serves language models on your own hardware through an OpenAI-compatible API",
+    "baseline": {
+      "position": 46.62,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "b17c061e-c845-40cf-b420-408c646106ec",
+    "slug": "/power-local-llm/local-ai-notes-review",
+    "date": "2026-12-29T08:00:42.098Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local AI Notes Review: Needs iOS 26.2, No Device Sync",
+        "new": "Local AI Notes Review: Free On-Device Notes for Apple"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Local AI Notes review",
+      "Local AI Notes"
+    ],
+    "angle": "free on-device AI notes app for iPhone, iPad and Mac",
+    "baseline": {
+      "position": 19.66,
+      "impressions": 32,
+      "clicks": 1,
+      "ctr": 0.03125,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7bfbdfe3-fb5f-4836-adea-865c8a9e6e60",
+    "slug": "/power-local-llm/lonelynathan-review",
+    "date": "2026-12-29T08:00:42.240Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LonelyNathan Review: Not Linux-Only, Docker Required",
+        "new": "LonelyNathan Review: n8n and Ollama in One Desktop App"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LonelyNathan review",
+      "LonelyNathan"
+    ],
+    "angle": "n8n and Ollama in one desktop app for local AI workflows",
+    "baseline": {
+      "position": 26.55,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "1589d829-4f7b-44d8-86a5-b0d1cfce5d28",
+    "slug": "/power-local-llm/loors-review",
+    "date": "2026-12-29T08:00:42.387Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install Loors: Unsigned Builds, macOS Untested",
+        "new": "Loors Review: Build AI Agents and Visual Workflows"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Loors review",
+      "Loors"
+    ],
+    "angle": "build AI agents and visual workflows on local or cloud models",
+    "baseline": {
+      "position": 5.5,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "618217be-0f26-4e39-90d6-49776829c754",
+    "slug": "/power-local-llm/lucinate-review",
+    "date": "2026-12-29T08:00:42.530Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "lucinate Review: It Brings No Model, Set One Up First",
+        "new": "lucinate Review: Terminal Chat Client for Ollama Servers"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "lucinate review",
+      "lucinate"
+    ],
+    "angle": "terminal chat client that connects to Ollama and other OpenAI-compatible or agent gateways",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "d73e37db-005a-48a3-b116-3fbce1ffe5bc",
+    "slug": "/power-local-llm/lunargate-review",
+    "date": "2026-12-29T08:00:42.673Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LunarGate Review: Check Remote Control Before Enabling It",
+        "new": "LunarGate Review: Self-Hosted OpenAI-Compatible Gateway"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "LunarGate review",
+      "LunarGate"
+    ],
+    "angle": "self-hosted gateway with one OpenAI-compatible endpoint for local and cloud models",
+    "baseline": {
+      "position": 7,
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "770a2165-8ece-4ef4-b3cc-8ecbe828024e",
+    "slug": "/power-local-llm/manga-image-translator-review",
+    "date": "2026-12-29T08:00:42.816Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Manga Image Translator Review: Local Setup and Limits",
+        "new": "Manga Image Translator Review: Offline Text Translation"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Manga Image Translator review",
+      "Manga Image Translator"
+    ],
+    "angle": "offline text detection, translation and re-lettering for manga and other images",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "c3befc05-57fa-41dd-93cb-5ef6ce192ffc",
+    "slug": "/power-local-llm/manifest-llm-gateway-review",
+    "date": "2026-12-29T08:00:42.958Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Manifest LLM Gateway: What to Check Before You Install",
+        "new": "Manifest LLM Gateway: Free MIT Router for Local Models"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Manifest LLM Gateway review",
+      "Manifest LLM Gateway"
+    ],
+    "angle": "free MIT-licensed LLM router you run in Docker with local models",
+    "baseline": {
+      "position": 23.73,
+      "impressions": 41,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "abda10cc-9b5e-4018-859e-bf2b4863ed24",
+    "slug": "/power-local-llm/marimo-review",
+    "date": "2026-12-29T08:00:43.100Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "marimo Review: Full AI Access Runs Code Without Review",
+        "new": "marimo Review: Reactive Python Notebook With Local AI"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "marimo review",
+      "marimo"
+    ],
+    "angle": "reactive Python notebook stored as plain .py files, with Ollama and LM Studio support",
+    "baseline": {
+      "position": 14.95,
+      "impressions": 43,
+      "clicks": 1,
+      "ctr": 0.023255813953488372,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "3257e773-0140-432f-9ab9-117832ad327b",
+    "slug": "/power-local-llm/mastra-review",
+    "date": "2026-12-29T08:00:43.241Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Mastra Review: No Login on Studio or API by Default",
+        "new": "Mastra Review: TypeScript Agent Framework for Local Models"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Mastra review",
+      "Mastra"
+    ],
+    "angle": "TypeScript framework for agents, workflows and memory that can call local models",
+    "baseline": {
+      "position": 14.43,
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "916f2f1a-c309-4ab3-a6b2-e34eb6f98565",
+    "slug": "/power-local-llm/mattermost-agents-review",
+    "date": "2026-12-29T08:00:43.390Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Mattermost Agents: What Works Without a Paid License",
+        "new": "Mattermost Agents: AI Assistants in Your Team Chat"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Mattermost Agents review",
+      "Mattermost Agents"
+    ],
+    "angle": "AI assistants inside team chat that can run against a self-hosted model",
+    "baseline": {
+      "position": 10.31,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "19c93115-d053-4a44-aa94-cd705f1cdb64",
+    "slug": "/power-local-llm/memanto-review",
+    "date": "2026-12-29T08:00:43.533Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Memanto Review: Its Free Local Backend Limits Business Use",
+        "new": "Memanto Review: Shared Memory for AI Agents, Run Locally"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Memanto review",
+      "Memanto"
+    ],
+    "angle": "shared memory for AI agents that runs fully on your own machine with Docker and Ollama",
+    "baseline": {
+      "position": 9.08,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7d71db4a-ef0d-4b0f-9beb-c93cae8996cc",
+    "slug": "/power-local-llm/metalmind-review",
+    "date": "2026-12-29T08:00:43.677Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MetalMind Review: Policy Says v1.4 API Needs No Key",
+        "new": "MetalMind Review: Local Chat and LoRA Training on Mac"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "MetalMind review",
+      "MetalMind"
+    ],
+    "angle": "free Mac app for local chat and LoRA training on your own examples",
+    "baseline": {
+      "position": 6.67,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0610b2e2-f7f4-496a-9355-e7a16e8ed494",
+    "slug": "/power-local-llm/mibee-nvr-review",
+    "date": "2026-12-29T08:00:43.821Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MiBee NVR: AI Detection Pauses When the Tab Is Hidden",
+        "new": "MiBee NVR Review: Cloud-Free IP Camera Recording With AI"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "MiBee NVR review",
+      "MiBee NVR"
+    ],
+    "angle": "cloud-free IP camera recording with built-in AI object detection in the browser",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "314a66fe-c614-4a43-9496-f86a98315f09",
+    "slug": "/power-local-llm/minuspod-review",
+    "date": "2026-12-29T08:00:43.963Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MinusPod Review: Without an LLM It Usually Finds No Ads",
+        "new": "MinusPod Review: Free Self-Hosted Podcast Ad Remover"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "MinusPod review",
+      "MinusPod"
+    ],
+    "angle": "self-hosted podcast and YouTube ad remover that serves a cleaned feed to your podcast app",
+    "baseline": {
+      "position": 37.65,
+      "impressions": 20,
+      "clicks": 1,
+      "ctr": 0.05,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "f145340e-8b0d-401c-ac20-e1a2d26960fd",
+    "slug": "/power-local-llm/mold-review",
+    "date": "2026-12-29T08:00:44.106Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install Mold: GPU and Windows Build Limits",
+        "new": "Mold Review: Free Local Image and Video Generator"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Mold review",
+      "Mold"
+    ],
+    "angle": "free, open-source image and video generation on your own NVIDIA CUDA or Apple Silicon GPU",
+    "baseline": {
+      "position": 43.53,
+      "impressions": 19,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "1ab25c35-3622-4560-8a4a-e1c9e0f58b3e",
+    "slug": "/power-local-llm/moneyprinterturbo-review",
+    "date": "2026-12-29T08:00:44.249Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "MoneyPrinterTurbo: Check the Music Before You Post",
+        "new": "MoneyPrinterTurbo Review: Short Videos From a Single Topic"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "MoneyPrinterTurbo review",
+      "MoneyPrinterTurbo"
+    ],
+    "angle": "short videos from a single topic, made on your own Windows, Mac or Linux computer",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "986ce346-92ee-428b-9abe-7804f396b2d4",
+    "slug": "/power-local-llm/napari-chat-assistant-review",
+    "date": "2026-12-29T08:00:44.390Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "napari Chat Assistant Review: Code Checks Are Limited",
+        "new": "napari Chat Assistant: Local AI Help for Microscopy"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "napari Chat Assistant review",
+      "napari Chat Assistant"
+    ],
+    "angle": "ask a local model to inspect layers, run image tools and write Python inside napari",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "465f0323-9dbc-41d6-8ac5-4a57e30ae8b9",
+    "slug": "/power-local-llm/nextcloud-assistant-review",
+    "date": "2026-12-29T08:00:44.536Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Nextcloud Assistant Has No Model: Check Before Setup",
+        "new": "Nextcloud Assistant Review: AI Features Inside Nextcloud"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Nextcloud Assistant review",
+      "Nextcloud Assistant"
+    ],
+    "angle": "the interface for AI features in Nextcloud, with the AI coming from the backend app you choose",
+    "baseline": {
+      "position": 10.22,
+      "impressions": 477,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "1298a338-b9bc-46d2-8898-ea3ca5af510b",
+    "slug": "/power-local-llm/nomily-review",
+    "date": "2026-12-29T08:00:44.680Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Nomily Review: Free at Work Only for Up to 10 People",
+        "new": "Nomily Review: No-Subscription Voice Notes on iPhone"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Nomily review",
+      "Nomily"
+    ],
+    "angle": "no-subscription voice notes for iPhone, Apple Watch and Android with optional on-device transcription",
+    "baseline": {
+      "position": 29.75,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "321fdbb8-ef1e-4550-b084-ea90bc9b2af0",
+    "slug": "/power-local-llm/nurby-review",
+    "date": "2026-12-29T08:00:44.821Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Nurby Review: Site Terms and AGPL Licence Disagree",
+        "new": "Nurby Review: Self-Hosted AI Camera Recorder With Docker"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Nurby review",
+      "Nurby"
+    ],
+    "angle": "self-hosted camera recorder with face, plate and object recognition on Docker",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "800d963d-46a6-4725-9020-2dafa312383b",
+    "slug": "/power-local-llm/ocrmypdf-review",
+    "date": "2026-12-29T08:00:44.963Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OCRmyPDF: Use It Only on PDFs You Trust, Docs Say",
+        "new": "OCRmyPDF Review: Make Scanned PDFs Searchable Locally"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OCRmyPDF review",
+      "OCRmyPDF"
+    ],
+    "angle": "make scanned PDFs searchable on your own machine",
+    "baseline": {
+      "position": 15.04,
+      "impressions": 110,
+      "clicks": 2,
+      "ctr": 0.01818181818181818,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0e043c36-d84e-4d75-b187-fc93af15fab2",
+    "slug": "/power-local-llm/octipus-review",
+    "date": "2026-12-29T08:00:45.108Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Octipus: The Installer Builds Main, Not a Release",
+        "new": "Octipus Review: Self-Hosted Workspace for AI Agents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Octipus review",
+      "Octipus"
+    ],
+    "angle": "self-hosted workspace for AI agents, projects and documents with an Ollama route",
+    "baseline": {
+      "position": 11,
+      "impressions": 11,
+      "clicks": 1,
+      "ctr": 0.09090909090909091,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "f884e3f9-a72e-4288-9eac-b3f28be0f102",
+    "slug": "/power-local-llm/oh-my-pi-review",
+    "date": "2026-12-29T08:00:45.250Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Oh My Pi Review: Check the Default Approval Mode First",
+        "new": "Oh My Pi Review: Free Terminal Coding Agent, Local Models"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Oh My Pi review",
+      "Oh My Pi"
+    ],
+    "angle": "free terminal coding agent that runs on local models through Ollama, llama.cpp or LM Studio",
+    "baseline": {
+      "position": 10.36,
+      "impressions": 99,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "27bcbfe3-662a-4ea4-897f-bab583c24b2b",
+    "slug": "/power-local-llm/olla-review",
+    "date": "2026-12-29T08:00:45.391Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Olla Review: The Proxy Has No Built-In Client Login",
+        "new": "Olla Review: Apache 2.0 Proxy for Local Model Servers"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Olla review",
+      "Olla"
+    ],
+    "angle": "Apache 2.0 proxy that puts one address in front of several model servers and fails over between them",
+    "baseline": {
+      "position": 31.47,
+      "impressions": 38,
+      "clicks": 1,
+      "ctr": 0.02631578947368421,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "715ff782-c66f-4409-a7bf-7cac85b47e5d",
+    "slug": "/power-local-llm/omit-redact-review",
+    "date": "2026-12-29T08:00:45.534Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Omit Redact: No Legal Entity Named in Its Privacy Policy",
+        "new": "Omit Redact Review: Offline Personal Data Redaction"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Omit Redact review",
+      "Omit Redact"
+    ],
+    "angle": "offline redaction of personal data from documents on Windows, with a macOS beta",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "230aa035-5dd6-471c-a796-0b1a3560eb2f",
+    "slug": "/power-local-llm/open-assistant-review",
+    "date": "2026-12-29T08:00:45.676Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Open Assistant Review: Its Settings API Has No Login",
+        "new": "Open Assistant Review: Self-Hosted Agent for Mail, Files"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Open Assistant review",
+      "Open Assistant"
+    ],
+    "angle": "single-user, self-hosted agent that acts on your mail, calendar and files in one Docker container",
+    "baseline": {
+      "position": 12.3,
+      "impressions": 53,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "6c5e0aea-f942-47b6-99dd-eec49a951dbe",
+    "slug": "/power-local-llm/open-design-review",
+    "date": "2026-12-29T08:00:45.820Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OpenDesign Review: Check Telemetry Before You Install",
+        "new": "OpenDesign Review: Free Design Agent App for Mac, Windows"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OpenDesign review",
+      "OpenDesign"
+    ],
+    "angle": "free design agent app for Mac and Windows that works with the model you connect",
+    "baseline": {
+      "position": 12.07,
+      "impressions": 54,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "380e66fd-1138-4734-8bdb-8cc26d7c9f20",
+    "slug": "/power-local-llm/open-multi-agent-review",
+    "date": "2026-12-29T08:00:45.963Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Open Multi-Agent: verifyRun() Does Not Detect Tampering",
+        "new": "Open Multi-Agent Review: MIT TypeScript Agent Runtime"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Open Multi-Agent review",
+      "Open Multi-Agent"
+    ],
+    "angle": "MIT-licensed TypeScript agent runtime with approval gates and local-model support",
+    "baseline": {
+      "position": 40.63,
+      "impressions": 19,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7a2b5bb1-09c3-455b-837b-1bd46dd3e387",
+    "slug": "/power-local-llm/openadapt-review",
+    "date": "2026-12-29T08:00:46.105Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OpenAdapt Review: No Publisher-Signed Installers Yet",
+        "new": "OpenAdapt Review: Record a GUI Task Once, Replay It"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OpenAdapt review",
+      "OpenAdapt"
+    ],
+    "angle": "record a GUI task once and replay it with record checks",
+    "baseline": {
+      "position": 6,
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "f3f1ee88-db95-41ed-b3c0-92fbe86375a2",
+    "slug": "/power-local-llm/openmaic-review",
+    "date": "2026-12-29T08:00:46.250Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OpenMAIC: Set an Access Code Before You Share It",
+        "new": "OpenMAIC Review: Turn a Topic Into an AI-Taught Class"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OpenMAIC review",
+      "OpenMAIC"
+    ],
+    "angle": "turns a topic or document into an AI-taught class with a library you can host yourself",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "71c7ca5b-9e2d-4d3d-8ece-ba6368c10659",
+    "slug": "/power-local-llm/opennvr-review",
+    "date": "2026-12-29T08:00:46.393Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OpenNVR Review: Some Catalog Apps Are Paid and Closed",
+        "new": "OpenNVR Review: AGPL Camera Recorder With AI Apps"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OpenNVR review",
+      "OpenNVR"
+    ],
+    "angle": "AGPL camera recorder that runs AI apps on your own hardware",
+    "baseline": {
+      "position": 5.8,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "be5330ba-2561-47b9-92b6-d9c21c346f09",
+    "slug": "/power-local-llm/openskydive-review",
+    "date": "2026-12-29T08:00:46.534Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "openSkydive Review: Unsigned Installers, Plain-Text Logs",
+        "new": "openSkydive Review: Free Desktop Agent With Local Ollama"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "openSkydive review",
+      "openSkydive"
+    ],
+    "angle": "free desktop agent that can use a local Ollama model",
+    "baseline": {
+      "position": 7.72,
+      "impressions": 75,
+      "clicks": 1,
+      "ctr": 0.013333333333333334,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "a4a63cce-149a-47eb-82ab-eda2155fdebd",
+    "slug": "/power-local-llm/opentypeless-review",
+    "date": "2026-12-29T08:00:46.677Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OpenTypeless Review: No Speech Model Is Built In",
+        "new": "OpenTypeless Review: Open-Source AI Voice Typing"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OpenTypeless review",
+      "OpenTypeless"
+    ],
+    "angle": "open-source AI voice typing for the desktop that types clean text into any app",
+    "baseline": {
+      "position": 7.8,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "cd461bd4-3805-4e9d-a8a5-ed5f74ae1083",
+    "slug": "/power-local-llm/openviking-review",
+    "date": "2026-12-29T08:00:46.819Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "OpenViking With Ollama: Two Models Needed, Not One",
+        "new": "OpenViking Review: Memory and Files for AI Agents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "OpenViking review",
+      "OpenViking"
+    ],
+    "angle": "memory and file store for AI agents that works with a local Ollama setup",
+    "baseline": {
+      "position": 9.88,
+      "impressions": 26,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "e6b477de-3635-411a-834b-c5aed3f0341c",
+    "slug": "/power-local-llm/orbi-review",
+    "date": "2026-12-29T08:00:46.963Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Orbi: Its Docs Say Agent Runs Have No Network Sandbox",
+        "new": "Orbi Review: Agent Sessions That Open and Merge PRs"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Orbi review",
+      "Orbi"
+    ],
+    "angle": "agent sessions that work through pull requests and merge them on their own",
+    "baseline": {
+      "position": 20.85,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "af7e8066-2d94-4c60-96c0-fb0d7b6b7447",
+    "slug": "/power-local-llm/orkas-review",
+    "date": "2026-12-29T08:00:47.105Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Orkas Review: The Installer Needs a Sign-In to Start",
+        "new": "Orkas Review: Open-Source Multi-Agent Desktop App"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Orkas review",
+      "Orkas"
+    ],
+    "angle": "open-source multi-agent desktop app that also builds from source without an account",
+    "baseline": {
+      "position": 14.5,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "dd8af607-9e6e-4f95-ac6f-15effd6fff92",
+    "slug": "/power-local-llm/pagekin-review",
+    "date": "2026-12-29T08:00:47.247Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Pagekin: AI Novel Software, Chinese or English Only",
+        "new": "Pagekin Review: Free GPL-3.0 Novel Writing Software"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Pagekin review",
+      "Pagekin"
+    ],
+    "angle": "free GPL-3.0 novel software that keeps books on your computer and runs on cloud models or Ollama",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "b10c7882-4023-4a98-afa5-b8591a5fe218",
+    "slug": "/power-local-llm/palace-review",
+    "date": "2026-12-29T08:00:47.435Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Palace Review: Not for Intel Macs or Ubuntu 22.04",
+        "new": "Palace Review: Local Memory Engine for Coding Agents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Palace review",
+      "Palace"
+    ],
+    "angle": "free local memory engine for coding agents",
+    "baseline": {
+      "position": 6.4,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "bfa525de-4206-4299-95ca-b04e1cf8ffe3",
+    "slug": "/power-local-llm/paperwise-review",
+    "date": "2026-12-29T08:00:47.614Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Paperwise Review: Local OCR Reads Only 3 Pages per PDF",
+        "new": "Paperwise Review: Self-Hosted PDF Archive With Citations"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Paperwise review",
+      "Paperwise"
+    ],
+    "angle": "self-hosted PDF archive that answers questions with cited sources",
+    "baseline": {
+      "position": 57.71,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "b832cf12-6299-45cc-b000-f1bc23a5738d",
+    "slug": "/power-local-llm/pasteguard-review",
+    "date": "2026-12-29T08:00:47.787Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PasteGuard Review: What It Does Not Mask by Default",
+        "new": "PasteGuard Review: Masks Personal Data Before AI Calls"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "PasteGuard review",
+      "PasteGuard"
+    ],
+    "angle": "self-hosted proxy that masks personal data and secrets before text reaches an AI provider",
+    "baseline": {
+      "position": 77.2,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0152e960-1a21-41f0-98c6-a5dba44203d4",
+    "slug": "/power-local-llm/pdfmathtranslate-next-review",
+    "date": "2026-12-29T08:00:47.932Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PDFMathTranslate-next Review: Default Is Not Local",
+        "new": "PDFMathTranslate-next Review: Translate PDFs, Keep Layout"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "PDFMathTranslate-next review",
+      "PDFMathTranslate-next"
+    ],
+    "angle": "PDF translation that keeps layout and formulas and can run with Ollama",
+    "baseline": {
+      "position": 5,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7e61362a-cbf8-433c-9246-b25aa91ebe46",
+    "slug": "/power-local-llm/peekaboo-review",
+    "date": "2026-12-29T08:00:48.081Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Peekaboo Defaults to Cloud Models: Set Up Ollama",
+        "new": "Peekaboo Review: Let AI Agents See and Click Mac Apps"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Peekaboo review",
+      "Peekaboo"
+    ],
+    "angle": "lets scripts and AI agents see and operate Mac apps",
+    "baseline": {
+      "position": 10.88,
+      "impressions": 32,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "c34b6d81-9d76-486c-80f0-b542f181636e",
+    "slug": "/power-local-llm/personalclaw-review",
+    "date": "2026-12-29T08:00:48.224Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PersonalClaw Review: A New Install Has No Spend Cap",
+        "new": "PersonalClaw Review: Self-Hosted Agent With Spend Ceilings"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "PersonalClaw review",
+      "PersonalClaw"
+    ],
+    "angle": "self-hosted agent for one person with spend ceilings you set",
+    "baseline": {
+      "position": 8.63,
+      "impressions": 73,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "1eb3841d-32d8-40f5-9890-b8951dd38599",
+    "slug": "/power-local-llm/pi-desktop-review",
+    "date": "2026-12-29T08:00:48.371Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PI-Desktop Review: Plugins Are Not Fully Sandboxed",
+        "new": "PI-Desktop Review: A Window for Your Coding Agents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "PI-Desktop review",
+      "PI-Desktop"
+    ],
+    "angle": "gives coding agents their own window for projects, sessions and reviews",
+    "baseline": {
+      "position": 13.2,
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "d21093e7-068b-4c51-9a18-c0bcbb94e378",
+    "slug": "/power-local-llm/pibot-review",
+    "date": "2026-12-29T08:00:48.513Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PiBot: Open-Source AI Bot Team, Windows Sandbox Unclear",
+        "new": "PiBot Review: Open-Source Team of AI Bots on Your PC"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "PiBot review",
+      "PiBot"
+    ],
+    "angle": "a team of named AI Bots with phone approvals",
+    "baseline": {
+      "position": 20.21,
+      "impressions": 29,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "8c39b9c6-e0ea-4b42-82ca-e3fb6045142e",
+    "slug": "/power-local-llm/plinth-review",
+    "date": "2026-12-29T08:00:48.658Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Plinth Review: Unsigned Installer, One GPU Tested",
+        "new": "Plinth Review: Check, Download and Serve Local Models"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Plinth review",
+      "Plinth"
+    ],
+    "angle": "checks whether a model fits your PC, downloads it and serves it to your other apps",
+    "baseline": {
+      "position": 10.5,
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "6ca03fba-9ea8-49ce-9bdd-7e013b90ff3b",
+    "slug": "/power-local-llm/pmetal-review",
+    "date": "2026-12-29T08:00:48.810Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PMetal Review: Apple Silicon Only and Still Pre-1.0",
+        "new": "PMetal Review: Fine-Tune and Serve Models on Apple Silicon"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "PMetal review",
+      "PMetal"
+    ],
+    "angle": "fine-tunes and serves local models on a Mac's GPU and Neural Engine",
+    "baseline": {
+      "position": 16.71,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "c70d3c62-7311-47e1-890e-9d47ec70be3f",
+    "slug": "/power-local-llm/private-transcriber-review",
+    "date": "2026-12-29T08:00:48.956Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Private Transcriber Review: Site and App Store Differ",
+        "new": "Private Transcriber Offline Review: On-Device Whisper"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Private Transcriber Offline review",
+      "Private Transcriber Offline"
+    ],
+    "angle": "free on-device Whisper transcription for iPhone and iPad",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0894574c-66c5-4e44-afcf-c40a85d237ad",
+    "slug": "/power-local-llm/quo-review",
+    "date": "2026-12-29T08:00:49.102Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install Quo: Cloud Credits and Analytics",
+        "new": "Quo Review: Open Models Run Offline, Free, No Account"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Quo review",
+      "Quo"
+    ],
+    "angle": "open models run offline for free with no account",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "a2f62fae-05e9-4497-8f8c-af33a2b8c474",
+    "slug": "/power-local-llm/rag-assistant-for-zotero-review",
+    "date": "2026-12-29T08:00:49.245Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RAG Assistant for Zotero: Scanned PDFs Are Not Indexed",
+        "new": "RAG Assistant for Zotero: Search PDFs by Meaning"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "RAG Assistant for Zotero review",
+      "RAG Assistant for Zotero"
+    ],
+    "angle": "searches your PDF library by meaning and keyword on your computer",
+    "baseline": {
+      "position": 7.91,
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "11ed3f36-dd07-4b36-8ca3-aafd4b74ed44",
+    "slug": "/power-local-llm/ramalama-review",
+    "date": "2026-12-29T08:00:49.386Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RamaLama Model Names: Use Hugging Face, Not Ollama",
+        "new": "RamaLama Review: Run Local Models in Podman or Docker"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "RamaLama review",
+      "RamaLama"
+    ],
+    "angle": "runs and serves models in Podman or Docker containers",
+    "baseline": {
+      "position": 8,
+      "impressions": 37,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "a3adcafe-b877-4b70-867d-96aa470f3b60",
+    "slug": "/power-local-llm/ratica-review",
+    "date": "2026-12-29T08:00:49.529Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ratica Review: No Scanned PDFs, 5-6 GB First Download",
+        "new": "Ratica Review: Offline PDF Book Translator, Layout Kept"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Ratica review",
+      "Ratica"
+    ],
+    "angle": "offline translation of text-based PDF books that keeps the page layout",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7ea74974-d41e-48eb-8dec-6be548eaf2d9",
+    "slug": "/power-local-llm/remiai-review",
+    "date": "2026-12-29T08:00:49.671Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RemiAI Review: Its Code Sandbox Is Not Real Isolation",
+        "new": "RemiAI Review: Self-Hosted Assistant With File Access"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "RemiAI review",
+      "RemiAI"
+    ],
+    "angle": "self-hosted assistant that works with files in folders you permit",
+    "baseline": {
+      "position": 67.75,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "0d70cc72-a4a6-4224-9eff-0f28c2a2e1d5",
+    "slug": "/power-local-llm/repomix-review",
+    "date": "2026-12-29T08:00:49.818Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Repomix: Its MCP Server Reads Any Path Without --sandbox",
+        "new": "Repomix Review: Pack Your Codebase Into One AI-Ready File"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Repomix review",
+      "Repomix"
+    ],
+    "angle": "packs a codebase into one XML, Markdown, JSON or text file with token counts",
+    "baseline": {
+      "position": 8.75,
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "902c190b-cb11-466a-b7b4-a5fab221383e",
+    "slug": "/power-local-llm/rikai-translate-review",
+    "date": "2026-12-29T08:00:49.965Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Rikai 3.3B Review: Scores Come From MLX, Not GGUF",
+        "new": "Rikai 3.3B Review: Offline Japanese-English Translation"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Rikai 3.3B review",
+      "Rikai 3.3B"
+    ],
+    "angle": "small MIT-licensed model for offline Japanese-English translation",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "4d83dca8-5cc0-4187-b864-608c4f181125",
+    "slug": "/power-local-llm/sayit-review",
+    "date": "2026-12-29T08:00:50.110Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SayIt Review: Offline Voice Input, Mac Not Notarized",
+        "new": "SayIt Review: Free Offline Voice Input for Windows, Mac"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "SayIt review",
+      "SayIt"
+    ],
+    "angle": "free offline voice input that recognises speech and polishes text with local models",
+    "baseline": {
+      "position": 9.18,
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "f4599d0e-e640-46a3-99f1-8f7c9491340f",
+    "slug": "/power-local-llm/scribekit-review",
+    "date": "2026-12-29T08:00:50.259Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "ScribeKit Review: Free Limits, No Speaker Labels",
+        "new": "ScribeKit Review: Private iPhone Transcription, No Upload"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "ScribeKit review",
+      "ScribeKit"
+    ],
+    "angle": "free iPhone transcription with a built-in speech model, audio stays on the device per the maker",
+    "baseline": {
+      "position": 42.35,
+      "impressions": 23,
+      "clicks": 1,
+      "ctr": 0.043478260869565216,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "f7eab128-c2e1-4f76-9423-df4ce647df45",
+    "slug": "/power-local-llm/skyvern-review",
+    "date": "2026-12-29T08:00:50.406Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Skyvern With Ollama Sends No Screenshots by Default",
+        "new": "Skyvern Review: Browser Agent, Cloud or Self-Hosted"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Skyvern review",
+      "Skyvern"
+    ],
+    "angle": "browser automation agent with cloud and self-hosted versions that works with local Ollama",
+    "baseline": {
+      "position": 17.28,
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "8bdff5e3-1b35-4793-a219-1fee8d45a2e9",
+    "slug": "/power-local-llm/sonible-smarteq-review",
+    "date": "2026-12-29T08:00:50.553Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "smart:EQ 4 Review: Not for Fully Sandboxed DAWs Yet",
+        "new": "smart:EQ 4 Review: AI Equalizer Plug-In, Mac and Windows"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "smart review",
+      "smart"
+    ],
+    "angle": "AI-powered equalizer plug-in for Mac and Windows",
+    "baseline": {
+      "position": 18.53,
+      "impressions": 60,
+      "clicks": 1,
+      "ctr": 0.016666666666666666,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "269b447e-4ed5-4768-8edc-5680897ebd70",
+    "slug": "/power-local-llm/sourceweft-review",
+    "date": "2026-12-29T08:00:50.698Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SourceWeft: Desktop Installers Not Yet Code-Signed",
+        "new": "SourceWeft Review: Source-Cited AI Workspace"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "SourceWeft review",
+      "SourceWeft"
+    ],
+    "angle": "source-cited AI workspace, hosted or self-run with Docker",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "079343fa-8032-4ad0-b01c-c178ba51c49a",
+    "slug": "/power-local-llm/speechpulse-review",
+    "date": "2026-12-29T08:00:50.841Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SpeechPulse Review: No Refunds, So Test the Trial First",
+        "new": "SpeechPulse Review: Offline Whisper Voice Typing"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "SpeechPulse review",
+      "SpeechPulse"
+    ],
+    "angle": "offline Whisper voice typing for Windows and macOS with a one-time price",
+    "baseline": {
+      "position": 53,
+      "impressions": 42,
+      "clicks": 1,
+      "ctr": 0.023809523809523808,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "b2ff5847-fbda-46ad-af01-c7b8bcdb803c",
+    "slug": "/power-local-llm/starcat-review",
+    "date": "2026-12-29T08:00:50.997Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Starcat Review: App Store or Direct Download for Mac?",
+        "new": "Starcat Review: GitHub Stars Manager for Mac"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Starcat review",
+      "Starcat"
+    ],
+    "angle": "GitHub Stars manager and knowledge base with built-in local AI",
+    "baseline": {
+      "position": 25.06,
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "5688e71b-9486-4c2f-a8cd-55f68f172d88",
+    "slug": "/power-local-llm/stella-review",
+    "date": "2026-12-29T08:00:51.145Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stella on a Local Model: Check Chat Attachments First",
+        "new": "Stella Review: Open-Source Legal Workspace"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Stella review",
+      "Stella"
+    ],
+    "angle": "open-source legal workspace that can run its AI on your own OpenAI-compatible model server",
+    "baseline": {
+      "position": 21.26,
+      "impressions": 31,
+      "clicks": 1,
+      "ctr": 0.03225806451612903,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "7d073cf7-6b30-4831-af26-cbe0d57a2264",
+    "slug": "/power-local-llm/suparagent-review",
+    "date": "2026-12-29T08:00:51.299Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Suparagent Review: Local Models Chat but Cannot Use Tools",
+        "new": "Suparagent Review: AI Agents With Memory, Approvals"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Suparagent review",
+      "Suparagent"
+    ],
+    "angle": "named AI agents that share a workspace, keep memory and ask before they act",
+    "baseline": {
+      "position": 20.17,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "14f410ef-3f2d-4ac7-bd31-1b09628fe153",
+    "slug": "/power-local-llm/swarm-workspace-manager-review",
+    "date": "2026-12-29T08:00:51.460Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Splay Review (Formerly Swarm): No Sandbox in 0.2.0",
+        "new": "Splay Review (Formerly Swarm): Parallel Coding Agents"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Splay review",
+      "Splay"
+    ],
+    "angle": "runs command-line coding agents side by side in git worktrees",
+    "baseline": {
+      "position": 15.81,
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "bac22f5b-f1c2-4699-9685-e95eb11d7193",
+    "slug": "/power-local-llm/tale-review",
+    "date": "2026-12-29T08:00:51.611Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Tale Review: A Local Model Covers Only Chat Requests",
+        "new": "Tale Review: A Workspace Where Teams and AI Agents Meet"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Tale review",
+      "Tale"
+    ],
+    "angle": "workspace where people and AI agents work on the same tasks, self-hosted with Docker",
+    "baseline": {
+      "position": 9.92,
+      "impressions": 37,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "07a840d9-5fdb-4733-9a2f-599b6e504b56",
+    "slug": "/power-local-llm/talkify-review",
+    "date": "2026-12-29T08:00:51.767Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Talkify Checks for Updates Daily: Before You Install",
+        "new": "Talkify Review: Free Mac Dictation, On-Device Speech"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Talkify review",
+      "Talkify"
+    ],
+    "angle": "free Mac dictation on Apple's on-device speech engine",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "abb46d3b-6cc0-4567-a980-7c52aa311833",
+    "slug": "/power-local-llm/taskuary-review",
+    "date": "2026-12-29T08:00:51.925Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Taskuary: Its Agents Do Not Run on Linux, Docs Say",
+        "new": "Taskuary Review: Email and Chat Become One Task List"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Taskuary review",
+      "Taskuary"
+    ],
+    "angle": "turns email and chat messages into one task list where AI agents prepare drafts",
+    "baseline": {
+      "position": 19.36,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "ed970f25-429f-4f67-bd5a-5f760aebe9a9",
+    "slug": "/power-local-llm/taskyon-review",
+    "date": "2026-12-29T08:00:52.069Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Taskyon Review: Default AI Provider Is Hosted, Not Local",
+        "new": "Taskyon Review: Local-First Workspace With a Task Tree"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Taskyon review",
+      "Taskyon"
+    ],
+    "angle": "local-first workspace that records each step as a task in a tree",
+    "baseline": {
+      "position": 16.33,
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "e3364e23-1752-4646-8723-5aa951f7cc57",
+    "slug": "/power-local-llm/tater-review",
+    "date": "2026-12-29T08:00:52.214Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install Tater: HTTP Login and Mac Limits",
+        "new": "Tater Review: Free Open-Source Assistant for Your Home"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "Tater review",
+      "Tater"
+    ],
+    "angle": "free open-source home assistant running on your own computer or server",
+    "baseline": {
+      "position": 52.58,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-27"
+    },
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
+  },
+  {
+    "id": "4d40c240-d48a-4cd6-8bc8-1a28c7548fb9",
+    "slug": "/power-local-llm/tierlm-review",
+    "date": "2026-12-29T08:00:52.355Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Before You Install tierlm: Unsigned and Early-Stage",
+        "new": "tierlm Review: Run Models Larger Than Your GPU on Windows"
+      }
+    ],
+    "reason": "Positive plain headline rework (owner rule 2026-12-28): negative/research-path title replaced by the app’s core feature",
+    "queries": [
+      "tierlm review",
+      "tierlm"
+    ],
+    "angle": "runs models larger than your GPU by spreading layers across GPU memory, RAM and SSD",
+    "baseline": null,
+    "deployedAt": "2026-12-29",
+    "measure": {
+      "t14": "2027-01-12",
+      "t28": "2027-01-26"
+    }
   }
 ]
