@@ -14,6 +14,7 @@ import { article as a_local_llm_one_click_installers } from "./articles/local-ll
 import { article as a_troubleshooting_local_llm_setup } from "./articles/troubleshooting-local-llm-setup";
 import { article as a_local_llm_on_laptop } from "./articles/local-llm-on-laptop";
 import { article as a_local_llm_security_privacy_checklist } from "./articles/local-llm-security-privacy-checklist";
+import { article as a_is_lm_studio_safe } from "./articles/is-lm-studio-safe";
 import { article as a_local_llm_limitations } from "./articles/local-llm-limitations";
 import { article as a_best_local_llms_2026 } from "./articles/best-local-llms-2026";
 import { article as a_qwen_vs_llama_vs_mistral } from "./articles/qwen-vs-llama-vs-mistral";
@@ -196,6 +197,7 @@ export const llmContent: Record<string, Partial<Record<Language, LLMArticle>>> =
   "troubleshooting-local-llm-setup": a_troubleshooting_local_llm_setup,
   "local-llm-on-laptop": a_local_llm_on_laptop,
   "local-llm-security-privacy-checklist": a_local_llm_security_privacy_checklist,
+  "is-lm-studio-safe": a_is_lm_studio_safe,
   "local-llm-limitations": a_local_llm_limitations,
   "best-local-llms-2026": a_best_local_llms_2026,
   "qwen-vs-llama-vs-mistral": a_qwen_vs_llama_vs_mistral,

@@ -29,11 +29,13 @@ rules anyway if the app has an original source.
 
 ## Five questions to research first
 
-1. What does the official page not say up front? (requirements, costs, limits, paid add-ons)
-2. What are the known problems? (open issues, unsigned installer, platforms missing, maintenance)
-3. Why should someone be careful? (permissions, network calls, data leaving the machine, licence)
-4. What are the alternatives, and when is each one the better choice?
-5. What can our page give that the original cannot? (comparison, neutral check, plain-language setup)
+1. **What is the best, most distinctive thing it does?** (a unique technical feature, a unique capability such as recording, the use it is best for) This is the nugget and the title.
+2. What does the official page not say up front? (requirements, costs, limits, paid add-ons) Body only.
+3. What are the known problems? (open issues, unsigned installer, platforms missing, maintenance) Body only.
+4. Why should someone be careful? (permissions, network calls, data leaving the machine, licence) Body only.
+5. What are the alternatives, and when is each one the better choice? What can our page give that the original cannot?
+
+Questions 2 to 4 feed the "Before you install" section in the body, calmly and with sources. They are never the title (owner rule 2026-12-28, `docs/GEO_WRITING_GUIDELINES.md` Rule 2d-bis).
 
 ## Fact file
 
@@ -55,24 +57,23 @@ as that, not as "there is none". The fact file does not replace the claim check 
 
 ## Title
 
-Use a pattern the facts support, and vary it. Choose from the page's facts, not from the last page written.
+Use a positive pattern the facts support, and vary it. Choose from the page's facts, not from the last page written. The title leads with the nugget (`PAGE_UPDATER.md` Step 0.4): the unique feature or the best use.
 
-- "<App>: What to Check Before You Install"
-- "<App> Needs <requirement>: Will Your PC Run It?"
-- "Is <App> Safe? <concrete finding>"
-- "<App> Limits the Project Page Does Not Lead With"
-- "<App> or <Alternative>? When Each One Wins"
+- "<App> Review: <unique feature> for <use>"
+- "<App> Review: The <category> Built for <named use>"
+- "<App>: <standout capability> on <hardware or setup>"
+- "<App> vs <Alternative>: When Each One Wins"
 
 Rules:
 
+- **Positive and plain** (owner rule 2026-12-28): no negative hook, no question, no "before you install", no research or source detail. The maker would be happy to share the page.
+- "The only" and "the best for X" only when verifiable or scoped (Step 0.4, superlatives rule).
 - Never a title that only repeats the app name and what the official site says.
-- "Hidden" or "secret" only if the fact really is missing from the official site **and** the README. Never
-  suggest the maker conceals something without proof. No "scam" or "dangerous" without proof.
 - Every promise in the title is answered on the first screen of the page.
 - "Better than the original" only as a comparison we can show in a table.
 - No claim of testing unless we tested.
-- The description adds a second, different fact.
-- **No fact that carries a title: keep the current title. Never manufacture one.**
+- The description adds a second, different positive fact.
+- **No positive fact that carries a title: use the plain title** ("<App> Review: Features, Price and Setup"). Never manufacture one.
 - Title and description stay within `npm run validate-meta-budgets:changed`.
 
 ## "Before you install" section

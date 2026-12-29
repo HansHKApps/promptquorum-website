@@ -118,12 +118,13 @@ async function readTotalsOrThrow(): Promise<AcademyTotals> {
 
 const emptyTotals = (): AcademyTotals => ({ programmes: 0, lessons: 0, tests: 0, certificates: 0, certificatesRegistered: 0, since: null })
 
-/** Cached like the MCP counter, so statically rendered pages stay static (refreshes once a day). A throw is never cached. */
+/** Cached like the MCP counter, so statically rendered pages stay static (refreshes once a day). Used by the homepage tile. A throw is never cached. */
 const readTotalsCachedOrThrow = unstable_cache(readTotalsOrThrow, ['academy-totals'], { revalidate: 86400, tags: ['academy-usage'] })
 export const getAcademyTotals = (): Promise<AcademyTotals> => keepLastGood('academy:totals', readTotalsCachedOrThrow, emptyTotals)
 /**
- * Near-live read for the /academy page, the report and the homepage tile. Shared 5-minute server cache (all regions/instances):
+ * Near-live read for the /academy page, the report and /api/academy/totals. Shared 5-minute server cache (all regions/instances):
  * these pages are hit on every view and used to cost Redis one read each, which exhausted the free request quota (2026-11-22).
+ * Not for the statically rendered homepage: a 5-minute cache there makes every locale home regenerate every 5 minutes (use getAcademyTotals).
  * A throw is never cached; keepLastGood still shows the last known numbers when Redis fails.
  */
 const readTotalsShortCachedOrThrow = unstable_cache(readTotalsOrThrow, ['academy-totals-live'], { revalidate: 300, tags: ['academy-usage'] })

@@ -17,18 +17,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     originalSource: 'https://docs.h2o.ai/h2o-llmstudio/',
-    nugget: {
-      angle: 'needs 128 GB RAM',
-      fact: 'The setup guide lists at least 128 GB of system RAM as a minimum requirement.',
-      sourceUrl: 'https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio',
-      readDate: '2026-12-25',
-    },
+    nugget: {"angle": "no-code fine-tuning of large language models with a GUI and CLI", "fact": "H2O LLM Studio is a no-code app for fine-tuning large language models on your own data; its setup guide lists the hardware to plan for, including at least 128 GB of system RAM.", "sourceUrl": "https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio", "readDate": "2026-12-25"},
     heroImage: '/images/h2o-llm-studio-review-hero-en.webp',
-    title: 'H2O LLM Studio Needs 128 GB RAM, Its Docs Say',
-    seoTitle: 'H2O LLM Studio Needs 128 GB RAM: Check Your PC First',
+    title: 'H2O LLM Studio Review: No-Code LLM Fine-Tuning App',
+    seoTitle: 'H2O LLM Studio Review: No-Code LLM Fine-Tuning App',
     intro: 'H2O LLM Studio is a free, open-source app from H2O.ai for fine-tuning large language models through a browser interface, without writing code. Before you install it, check the machine: this is a tool for an NVIDIA workstation or server. This review is based on the [README](https://github.com/h2oai/h2o-llmstudio), the [official documentation](https://docs.h2o.ai/h2o-llmstudio/), the source code and the image registry, read on 25 December 2026; PromptQuorum has not installed or tested H2O LLM Studio.',
-    metaDescription: 'H2O LLM Studio setup guide asks for 128 GB of RAM and an NVIDIA GPU. Its default quality metric is set to use the OpenAI API. Check before installing.',
-    twitterDescription: 'H2O LLM Studio is free no-code fine-tuning, but its setup guide asks for 128 GB of system RAM. Requirements, Docker image age and data flow.',
+    metaDescription: 'H2O LLM Studio is a no-code app for fine-tuning LLMs on your own data, with a GUI and CLI. Its setup guide lists the hardware to plan for.',
+    twitterDescription: 'H2O LLM Studio is a no-code app for fine-tuning LLMs on your own data, with a GUI and CLI. Its setup guide lists the hardware to plan for.',
     audience: 'People who want to fine-tune a language model on their own NVIDIA hardware and need to know the requirements, the install paths and what can leave the machine before they start.',
     readTime: '6 min read',
     educationalLevel: 'Intermediate',
@@ -46,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio is a no-code fine-tuning app whose [setup guide](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) lists at least 128 GB of system RAM as a minimum, on Ubuntu with a recent NVIDIA GPU.** **The quick start in the README does not mention that figure, so check it before you download anything.**',
+    leadAnswerBlock: '**H2O LLM Studio is a no-code fine-tuning app whose [setup guide](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) lists at least 128 GB of system RAM as a minimum, on Ubuntu with a recent NVIDIA GPU.**  **The README quick start is short, so the setup guide is the place to read the full hardware list.**',
     quickAnswerTop: {
       en: {
         question: 'Can I run H2O LLM Studio on an ordinary PC?',
@@ -375,8 +370,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'H2O LLM Studio Needs 128 GB RAM, Its Docs Say',
-      description: 'H2O LLM Studio setup guide asks for 128 GB of RAM and an NVIDIA GPU. Its default quality metric is set to use the OpenAI API. Check before installing.',
+      headline: 'H2O LLM Studio Review: No-Code LLM Fine-Tuning App',
+      description: 'H2O LLM Studio is a no-code app for fine-tuning LLMs on your own data, with a GUI and CLI. Its setup guide lists the hardware to plan for.',
       url: 'https://www.promptquorum.com/power-local-llm/h2o-llm-studio-review',
       inLanguage: 'en',
       datePublished: '2026-12-25',
@@ -445,11 +440,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-de.webp',
-    title: 'H2O LLM Studio braucht laut Doku 128 GB RAM',
-    seoTitle: 'H2O LLM Studio: 128 GB RAM nötig, prüfen Sie Ihren PC',
+    title: 'H2O LLM Studio im Check: LLM-Finetuning ohne Code',
+    seoTitle: 'H2O LLM Studio im Check: LLM-Finetuning ohne Code',
     intro: 'H2O LLM Studio ist eine kostenlose Open-Source-App von H2O.ai, mit der Sie Sprachmodelle über eine Browser-Oberfläche ohne Programmieren feinabstimmen. Prüfen Sie vor der Installation den Rechner: Das Werkzeug ist für eine NVIDIA-Workstation oder einen Server gedacht. Diese Rezension beruht auf der [README](https://github.com/h2oai/h2o-llmstudio), der [offiziellen Dokumentation](https://docs.h2o.ai/h2o-llmstudio/), dem Quellcode und der Image-Registry, gelesen am 25. Dezember 2026. PromptQuorum hat H2O LLM Studio weder installiert noch getestet.',
-    metaDescription: 'Die Anleitung zu H2O LLM Studio verlangt 128 GB RAM und eine NVIDIA-GPU. Die Qualitätsmetrik ist auf die OpenAI-API voreingestellt. Vorher prüfen.',
-    twitterDescription: 'H2O LLM Studio ist kostenloses Fine-Tuning ohne Code, doch die Anleitung verlangt 128 GB RAM. Anforderungen, Alter des Docker-Images und Datenfluss.',
+    metaDescription: 'H2O LLM Studio ist eine No-Code-App, um große Sprachmodelle mit eigenen Daten feinzutunen, mit Oberfläche und CLI. Die Hardware steht im Setup-Guide.',
+    twitterDescription: 'H2O LLM Studio ist eine No-Code-App, um große Sprachmodelle mit eigenen Daten feinzutunen, mit Oberfläche und CLI. Die Hardware steht im Setup-Guide.',
     audience: 'Für alle, die ein Sprachmodell auf eigener NVIDIA-Hardware feinabstimmen wollen und vorab Anforderungen, Installationswege und mögliche Datenabflüsse kennen müssen.',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Intermediate',
@@ -467,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio ist eine Fine-Tuning-App ohne Code, deren [Installationsanleitung](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) mindestens 128 GB Arbeitsspeicher verlangt, dazu Ubuntu und eine aktuelle NVIDIA-GPU.** **Der Schnellstart in der README nennt diese Zahl nicht, prüfen Sie sie also vor dem Download.**',
+    leadAnswerBlock: '**H2O LLM Studio ist eine Fine-Tuning-App ohne Code, deren [Installationsanleitung](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) mindestens 128 GB Arbeitsspeicher verlangt, dazu Ubuntu und eine aktuelle NVIDIA-GPU.**  **Der Schnellstart im README ist kurz; die vollständige Hardwareliste steht im Setup-Guide.**',
     quickAnswerTop: {
       de: {
         question: 'Läuft H2O LLM Studio auf einem normalen PC?',
@@ -802,11 +797,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-fr.webp',
-    title: 'H2O LLM Studio exige 128 Go de RAM selon sa doc',
-    seoTitle: 'H2O LLM Studio : 128 Go de RAM requis, vérifiez avant',
+    title: 'H2O LLM Studio : fine-tuning de LLM sans code',
+    seoTitle: 'H2O LLM Studio : fine-tuning de LLM sans code',
     intro: 'H2O LLM Studio est une application gratuite et open source de H2O.ai pour affiner des modèles de langage depuis un navigateur, sans écrire de code. Avant de l’installer, vérifiez la machine : l’outil vise une station de travail ou un serveur NVIDIA. Cet avis repose sur le [README](https://github.com/h2oai/h2o-llmstudio), la [documentation officielle](https://docs.h2o.ai/h2o-llmstudio/), le code source et le registre d’images, consultés le 25 décembre 2026. PromptQuorum n’a ni installé ni testé H2O LLM Studio.',
-    metaDescription: 'Le guide de H2O LLM Studio demande 128 Go de RAM et un GPU NVIDIA. La métrique de qualité utilise par défaut l’API OpenAI. À vérifier avant.',
-    twitterDescription: 'H2O LLM Studio affine des modèles sans code et gratuitement, mais son guide demande 128 Go de RAM. Prérequis, âge de l’image Docker et flux de données.',
+    metaDescription: 'H2O LLM Studio est une appli sans code pour affiner des LLM sur vos données, avec interface et CLI. Le guide d’installation indique le matériel à prévoir.',
+    twitterDescription: 'H2O LLM Studio est une appli sans code pour affiner des LLM sur vos données, avec interface et CLI. Le guide d’installation indique le matériel à prévoir.',
     audience: 'Pour qui veut affiner un modèle sur son propre matériel NVIDIA et doit connaître les prérequis, les voies d’installation et les données qui peuvent sortir de la machine.',
     readTime: '6 min de lecture',
     educationalLevel: 'Intermediate',
@@ -824,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio est un outil d’affinage sans code dont le [guide d’installation](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) fixe un minimum de 128 Go de mémoire vive, sur Ubuntu avec un GPU NVIDIA récent.** **Le démarrage rapide du README ne cite pas ce chiffre : vérifiez-le avant tout téléchargement.**',
+    leadAnswerBlock: '**H2O LLM Studio est un outil d’affinage sans code dont le [guide d’installation](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) fixe un minimum de 128 Go de mémoire vive, sur Ubuntu avec un GPU NVIDIA récent.**  **Le démarrage rapide du README est bref ; la liste complète du matériel se trouve dans le guide d’installation.**',
     quickAnswerTop: {
       fr: {
         question: 'H2O LLM Studio tourne-t-il sur un PC ordinaire ?',
@@ -1159,11 +1154,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-es.webp',
-    title: 'H2O LLM Studio pide 128 GB de RAM según su guía',
-    seoTitle: 'H2O LLM Studio pide 128 GB de RAM: revisa tu PC antes',
+    title: 'H2O LLM Studio: ajuste fino de LLM sin código',
+    seoTitle: 'H2O LLM Studio: ajuste fino de LLM sin código',
     intro: 'H2O LLM Studio es una aplicación gratuita y de código abierto de H2O.ai para ajustar modelos de lenguaje desde el navegador, sin escribir código. Antes de instalarla, revisa el equipo: está pensada para una estación de trabajo o un servidor NVIDIA. Esta reseña se basa en el [README](https://github.com/h2oai/h2o-llmstudio), la [documentación oficial](https://docs.h2o.ai/h2o-llmstudio/), el código fuente y el registro de imágenes, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado H2O LLM Studio.',
-    metaDescription: 'La guía de H2O LLM Studio pide 128 GB de RAM y una GPU NVIDIA. La métrica de calidad usa por defecto la API de OpenAI. Revísalo antes de instalar.',
-    twitterDescription: 'H2O LLM Studio ajusta modelos sin código y gratis, pero su guía pide 128 GB de RAM. Requisitos, antigüedad de la imagen Docker y flujo de datos.',
+    metaDescription: 'H2O LLM Studio es una app sin código para ajustar modelos de lenguaje con tus datos, con interfaz gráfica y CLI. Su guía de instalación indica el hardware.',
+    twitterDescription: 'H2O LLM Studio es una app sin código para ajustar modelos de lenguaje con tus datos, con interfaz gráfica y CLI. Su guía de instalación indica el hardware.',
     audience: 'Para quien quiere ajustar un modelo en su propio hardware NVIDIA y necesita conocer antes los requisitos, las vías de instalación y qué datos pueden salir del equipo.',
     readTime: '6 min de lectura',
     educationalLevel: 'Intermediate',
@@ -1181,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio es una herramienta de fine-tuning sin código cuya [guía de instalación](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) fija un mínimo de 128 GB de memoria RAM, en Ubuntu y con una GPU NVIDIA reciente.** **El inicio rápido del README no menciona esa cifra, así que compruébala antes de descargar nada.**',
+    leadAnswerBlock: '**H2O LLM Studio es una herramienta de fine-tuning sin código cuya [guía de instalación](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) fija un mínimo de 128 GB de memoria RAM, en Ubuntu y con una GPU NVIDIA reciente.**  **El inicio rápido del README es breve; la lista completa de hardware está en la guía de instalación.**',
     quickAnswerTop: {
       es: {
         question: '¿Funciona H2O LLM Studio en un PC corriente?',
@@ -1516,11 +1511,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-pt.webp',
-    title: 'H2O LLM Studio pede 128 GB de RAM, diz o guia',
-    seoTitle: 'H2O LLM Studio pede 128 GB de RAM: confira seu PC',
+    title: 'H2O LLM Studio: ajuste fino de LLMs sem código',
+    seoTitle: 'H2O LLM Studio: ajuste fino de LLMs sem código',
     intro: 'O H2O LLM Studio é um aplicativo gratuito e de código aberto da H2O.ai para fazer fine-tuning de modelos de linguagem pelo navegador, sem escrever código. Antes de instalar, confira a máquina: a ferramenta é voltada para uma estação de trabalho ou um servidor NVIDIA. Esta análise se baseia no [README](https://github.com/h2oai/h2o-llmstudio), na [documentação oficial](https://docs.h2o.ai/h2o-llmstudio/), no código-fonte e no registro de imagens, lidos em 25 de dezembro de 2026. O PromptQuorum não instalou nem testou o H2O LLM Studio.',
-    metaDescription: 'O guia do H2O LLM Studio pede 128 GB de RAM e GPU NVIDIA. A métrica de qualidade usa por padrão a API da OpenAI. Confira isso antes de instalar.',
-    twitterDescription: 'O H2O LLM Studio faz fine-tuning sem código e de graça, mas o guia pede 128 GB de RAM. Requisitos, idade da imagem Docker e fluxo de dados.',
+    metaDescription: 'H2O LLM Studio é um app sem código para ajustar modelos de linguagem com seus dados, com interface gráfica e CLI. O guia de instalação lista o hardware.',
+    twitterDescription: 'H2O LLM Studio é um app sem código para ajustar modelos de linguagem com seus dados, com interface gráfica e CLI. O guia de instalação lista o hardware.',
     audience: 'Para quem quer ajustar um modelo no próprio hardware NVIDIA e precisa saber antes os requisitos, as formas de instalação e o que pode sair do computador.',
     readTime: '6 min de leitura',
     educationalLevel: 'Intermediate',
@@ -1538,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**O H2O LLM Studio é uma ferramenta de fine-tuning sem código cujo [guia de instalação](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) exige no mínimo 128 GB de memória RAM, com Ubuntu e uma GPU NVIDIA recente.** **O início rápido do README não cita esse número, então confira antes de baixar qualquer coisa.**',
+    leadAnswerBlock: '**O H2O LLM Studio é uma ferramenta de fine-tuning sem código cujo [guia de instalação](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) exige no mínimo 128 GB de memória RAM, com Ubuntu e uma GPU NVIDIA recente.**  **O início rápido do README é curto; a lista completa de hardware está no guia de instalação.**',
     quickAnswerTop: {
       pt: {
         question: 'O H2O LLM Studio roda em um PC comum?',
@@ -1873,11 +1868,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-ja.webp',
-    title: 'H2O LLM Studioは公式ガイドでRAM 128GBが必要',
-    seoTitle: 'H2O LLM StudioはRAM 128GB必須？要件を確認',
+    title: 'H2O LLM Studio：ノーコードでLLMを微調整',
+    seoTitle: 'H2O LLM Studio：ノーコードでLLMを微調整',
     intro: 'H2O LLM Studioは、H2O.aiが公開している無料のオープンソースアプリで、コードを書かずにブラウザから言語モデルのファインチューニングができます。導入前にまずマシンを確認してください。NVIDIA GPUを積んだワークステーションやサーバー向けのツールです。本レビューは[README](https://github.com/h2oai/h2o-llmstudio)、[公式ドキュメント](https://docs.h2o.ai/h2o-llmstudio/)、ソースコード、イメージレジストリを2026年12月25日に確認して作成しました。PromptQuorumはインストールも動作検証もしていません。',
-    metaDescription: 'H2O LLM Studioの導入ガイドはRAM 128GB以上とNVIDIA GPUを求めています。品質指標の初期設定はOpenAI APIを使う形式です。導入前の確認をおすすめします。',
-    twitterDescription: 'コード不要で無料のファインチューニングアプリですが、ガイドはRAM 128GBを要求します。要件、Dockerイメージの古さ、データの流れをまとめました。',
+    metaDescription: 'H2O LLM Studioは、自分のデータで大規模言語モデルを微調整できるノーコードアプリです。GUIとCLIがあり、必要なハードウェアはセットアップガイドに載っています。',
+    twitterDescription: 'H2O LLM Studioは、自分のデータで大規模言語モデルを微調整できるノーコードアプリです。GUIとCLIがあり、必要なハードウェアはセットアップガイドに載っています。',
     audience: '自分のNVIDIA環境でモデルを調整したい方で、要件、導入方法、外に出る可能性のあるデータを事前に知りたい方向けです。',
     readTime: '6分で読める',
     educationalLevel: 'Intermediate',
@@ -1895,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studioはコード不要のファインチューニングツールですが、[導入ガイド](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio)ではUbuntuと新しめのNVIDIA GPUに加え、システムRAM 128GB以上が最低要件です。** **READMEのクイックスタートにはこの数値が出てこないため、ダウンロード前に確認してください。**',
+    leadAnswerBlock: '**H2O LLM Studioはコード不要のファインチューニングツールですが、[導入ガイド](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio)ではUbuntuと新しめのNVIDIA GPUに加え、システムRAM 128GB以上が最低要件です。**  **READMEのクイックスタートは簡潔で、ハードウェアの全一覧はセットアップガイドにあります。**',
     quickAnswerTop: {
       ja: {
         question: '普通のPCでH2O LLM Studioは動きますか？',
@@ -2230,11 +2225,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-zh.webp',
-    title: 'H2O LLM Studio 官方指南要求 128GB 内存',
-    seoTitle: 'H2O LLM Studio 要 128GB 内存？安装前先核对',
+    title: 'H2O LLM Studio：无代码微调大模型',
+    seoTitle: 'H2O LLM Studio：无代码微调大模型',
     intro: 'H2O LLM Studio 是 H2O.ai 发布的免费开源应用，可在浏览器中无代码微调大语言模型。安装前请先核对硬件：它面向配备 NVIDIA 显卡的工作站或服务器。本文依据 [README](https://github.com/h2oai/h2o-llmstudio)、[官方文档](https://docs.h2o.ai/h2o-llmstudio/)、源代码和镜像仓库写成，查阅日期为 2026 年 12 月 25 日。PromptQuorum 未安装、未测试 H2O LLM Studio。',
-    metaDescription: 'H2O LLM Studio 安装指南要求至少 128GB 内存和 NVIDIA 显卡，默认质量指标设置为调用 OpenAI API。下载安装前请先核对硬件和数据去向。',
-    twitterDescription: '免费的无代码微调工具，但安装指南要求 128GB 内存。整理了硬件要求、Docker 镜像版本滞后和数据去向。',
+    metaDescription: 'H2O LLM Studio 是无需编写代码的应用，可用你自己的数据微调大型语言模型，提供图形界面和命令行。所需硬件见其安装指南。',
+    twitterDescription: 'H2O LLM Studio 是无需编写代码的应用，可用你自己的数据微调大型语言模型，提供图形界面和命令行。所需硬件见其安装指南。',
     audience: '适合想在自有 NVIDIA 硬件上微调模型、并希望事先了解要求、安装方式和哪些数据可能离开本机的读者。',
     readTime: '阅读约6分钟',
     educationalLevel: 'Intermediate',
@@ -2252,7 +2247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio 是无代码微调工具，但其[安装指南](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio)把至少 128GB 系统内存列为最低要求，系统为 Ubuntu 并配较新的 NVIDIA 显卡。** **README 的快速上手部分没有提到这个数字，下载前请务必核对。**',
+    leadAnswerBlock: '**H2O LLM Studio 是无代码微调工具，但其[安装指南](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio)把至少 128GB 系统内存列为最低要求，系统为 Ubuntu 并配较新的 NVIDIA 显卡。**  **README 的快速入门较简短，完整的硬件清单见安装指南。**',
     quickAnswerTop: {
       zh: {
         question: '普通电脑能运行 H2O LLM Studio 吗？',
@@ -2587,11 +2582,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-ar.webp',
-    title: 'H2O LLM Studio يطلب 128 GB من الذاكرة',
-    seoTitle: 'H2O LLM Studio يطلب ذاكرة 128 GB: تحقّق من جهازك أولاً',
+    title: 'H2O LLM Studio: ضبط النماذج اللغوية بلا برمجة',
+    seoTitle: 'H2O LLM Studio: ضبط النماذج اللغوية بلا برمجة',
     intro: 'H2O LLM Studio تطبيق مجاني مفتوح المصدر من H2O.ai لضبط النماذج اللغوية من المتصفح دون كتابة شيفرة. قبل تثبيته تحقّق من جهازك، فالأداة موجّهة إلى محطات العمل والخوادم المزوّدة ببطاقات NVIDIA. تستند هذه المراجعة إلى [ملف README](https://github.com/h2oai/h2o-llmstudio) و[التوثيق الرسمي](https://docs.h2o.ai/h2o-llmstudio/) والشيفرة المصدرية وسجل الصور، وقد قُرئت في 25 ديسمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يختبره.',
-    metaDescription: 'يطلب دليل H2O LLM Studio ذاكرة 128 GB وبطاقة NVIDIA، ومقياس الجودة مضبوط افتراضياً على استخدام واجهة OpenAI. تحقّق من ذلك قبل التثبيت.',
-    twitterDescription: 'ضبط مجاني للنماذج دون شيفرة، لكن دليل التثبيت يطلب ذاكرة 128 GB. المتطلبات وعمر صورة Docker ومسار البيانات.',
+    metaDescription: 'H2O LLM Studio تطبيق بلا كود لضبط النماذج اللغوية الكبيرة ببياناتك، بواجهة رسومية وسطر أوامر. دليل الإعداد يذكر العتاد الموصى به.',
+    twitterDescription: 'H2O LLM Studio تطبيق بلا كود لضبط النماذج اللغوية الكبيرة ببياناتك، بواجهة رسومية وسطر أوامر. دليل الإعداد يذكر العتاد الموصى به.',
     audience: 'لمن يريد ضبط نموذج على عتاد NVIDIA خاص به ويحتاج إلى معرفة المتطلبات وطرق التثبيت وما قد يغادر جهازه قبل أن يبدأ.',
     readTime: '6 دقائق للقراءة',
     educationalLevel: 'Intermediate',
@@ -2609,7 +2604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio أداة لضبط النماذج دون برمجة، لكن [دليل التثبيت](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) يحدد حداً أدنى قدره 128 GB من ذاكرة النظام، مع Ubuntu وبطاقة NVIDIA حديثة.** **لا يذكر قسم البدء السريع في README هذا الرقم، فتحقّق منه قبل أي تنزيل.**',
+    leadAnswerBlock: '**H2O LLM Studio أداة لضبط النماذج دون برمجة، لكن [دليل التثبيت](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio) يحدد حداً أدنى قدره 128 GB من ذاكرة النظام، مع Ubuntu وبطاقة NVIDIA حديثة.**  **البدء السريع في README موجز، وقائمة العتاد الكاملة موجودة في دليل الإعداد.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل H2O LLM Studio على حاسوب عادي؟',
@@ -2944,11 +2939,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/h2o-llm-studio-review-hero-ko.webp',
-    title: 'H2O LLM Studio, 가이드상 RAM 128GB 필요',
-    seoTitle: 'H2O LLM Studio RAM 128GB 필요, 설치 전 확인',
+    title: 'H2O LLM Studio: 코드 없이 LLM 파인튜닝',
+    seoTitle: 'H2O LLM Studio: 코드 없이 LLM 파인튜닝',
     intro: 'H2O LLM Studio는 H2O.ai가 공개한 무료 오픈소스 앱으로, 코드 작성 없이 브라우저에서 언어 모델을 파인튜닝합니다. 설치 전에 장비부터 확인하시기 바랍니다. NVIDIA GPU를 갖춘 워크스테이션이나 서버용 도구입니다. 이 리뷰는 2026년 12월 25일에 확인한 [README](https://github.com/h2oai/h2o-llmstudio), [공식 문서](https://docs.h2o.ai/h2o-llmstudio/), 소스 코드, 이미지 레지스트리를 바탕으로 합니다. PromptQuorum은 설치하거나 시험하지 않았습니다.',
-    metaDescription: 'H2O LLM Studio 설치 가이드는 RAM 128GB 이상과 NVIDIA GPU를 요구합니다. 품질 지표의 기본값은 OpenAI API를 사용합니다. 설치 전에 확인하십시오.',
-    twitterDescription: '코드 없는 무료 파인튜닝 도구지만 설치 가이드는 RAM 128GB를 요구합니다. 요구 사양, Docker 이미지 노후, 데이터 흐름을 정리했습니다.',
+    metaDescription: 'H2O LLM Studio는 코드 없이 내 데이터로 대규모 언어 모델을 파인튜닝하는 앱으로, GUI와 CLI를 제공합니다. 필요한 하드웨어는 설치 가이드에 나와 있습니다.',
+    twitterDescription: 'H2O LLM Studio는 코드 없이 내 데이터로 대규모 언어 모델을 파인튜닝하는 앱으로, GUI와 CLI를 제공합니다. 필요한 하드웨어는 설치 가이드에 나와 있습니다.',
     audience: '자체 NVIDIA 하드웨어에서 모델을 파인튜닝하려는 분 중 요구 사양, 설치 방법, 외부로 나갈 수 있는 데이터를 미리 알고 싶은 분을 위한 글입니다.',
     readTime: '6분 읽기',
     educationalLevel: 'Intermediate',
@@ -2966,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'NVIDIA',
     ],
-    leadAnswerBlock: '**H2O LLM Studio는 코드 없는 파인튜닝 도구이지만, [설치 가이드](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio)는 Ubuntu와 최신 NVIDIA GPU에 더해 시스템 RAM 128GB 이상을 최소 요건으로 제시합니다.** **README의 빠른 시작에는 이 수치가 없으므로 내려받기 전에 확인하십시오.**',
+    leadAnswerBlock: '**H2O LLM Studio는 코드 없는 파인튜닝 도구이지만, [설치 가이드](https://docs.h2o.ai/h2o-llmstudio/get-started/set-up-llm-studio)는 Ubuntu와 최신 NVIDIA GPU에 더해 시스템 RAM 128GB 이상을 최소 요건으로 제시합니다.**  **README의 빠른 시작은 간략하며, 전체 하드웨어 목록은 설치 가이드에 있습니다.**',
     quickAnswerTop: {
       ko: {
         question: '일반 PC에서 H2O LLM Studio가 돌아갑니까?',

@@ -170,7 +170,7 @@ async function main() {
         assert.equal(d.inline_wording !== '', group === 'W' || group === 'S')
         assert.equal(d.language, 'de')
         assert.equal(d.route_step, device ? 'device' : 'fixed')
-        for (const k of ['destination_domain', 'product_category', 'product_name', 'price_range', 'source_page', 'partner', 'product', 'placement', 'page', 'has_tag', 'program', 'page_format', 'page_tag', 'locale', 'cluster', 'shop', 'shop_route_step', 'visitor_country'])
+        for (const k of ['destination_domain', 'product_category', 'product_name', 'price_range', 'partner', 'product', 'placement', 'page', 'has_tag', 'program', 'page_format', 'page_tag', 'locale', 'cluster', 'shop', 'shop_route_step', 'visitor_country'])
           assert.ok(k in d, `missing ${k}`)
         assert.equal(d.inline_combo.split('|').slice(0, 4).join('|'), `r1|/de${page}|${arm}|${d.element}`)
       })

@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**La salida de cualquier sesión de programación con IA es tan buena como la instrucción que das — un prompt vago produce código vago, un prompt estructurado da al modelo mucho más con qué trabajar.** Los LLMs no "entienden" tu proyecto; predicen el siguiente token más probable basándose en patrones aprendidos de miles de millones de líneas de código.',
             'Esto significa que tu prompt es un contrato de arquitectura, no una pregunta casual. Cuando especificas el lenguaje de programación, las entradas/salidas esperadas y los casos límite, obtienes código consistentemente más cercano a estar listo para producción.',
-            'En una oración: la tarea del desarrollador ha pasado de "escribir cada línea" a "escribir instrucciones que ejecuta una IA" — la habilidad es el prompt engineering, no la velocidad de escritura.',
+            'En una oración: la tarea del desarrollador ha pasado de "escribir cada línea" a "escribir instrucciones que ejecuta una IA" — la habilidad es el prompt engineering, no la velocidad de escritura. Consulta también: [Reemplaza GitHub Copilot con un LLM local](/es/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-does-chain-of-thought-prompting-improve-debugging',
           title: '¿Cómo mejora el prompting Chain-of-Thought la depuración de código?',
           content: [
-            '**El prompting CoT — pidiendo al modelo que razone paso a paso antes de producir una respuesta final — ayuda a detectar errores de lógica mediante la inspeccionabilidad de la lógica del modelo.** Para la depuración, esto significa que el modelo rastrea la ruta del error explícitamente, lo que te permite identificar exactamente dónde se rompe la lógica.',
+            '**El prompting CoT — pidiendo al modelo que razone paso a paso antes de producir una respuesta final — ayuda a detectar errores de lógica mediante la inspeccionabilidad de la lógica del modelo.** Para la depuración, esto significa que el modelo rastrea la ruta del error explícitamente, lo que te permite identificar exactamente dónde se rompe la lógica. Consulta también: [Chain-of-Thought Prompting](/es/prompt-engineering/chain-of-thought-prompting).',
           ],
         },
         debugRefactor: {
@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-inject-coding-rules-as-persistent-instructions',
           title: 'Cómo inyectar reglas de programación como instrucciones persistentes',
           content: [
-            '**Las reglas — conjuntos cortos de instrucciones explícitas en prompts de sistema o configuración del proyecto — hacen que las herramientas de programación con IA sean consistentes entre sesiones.** Las herramientas modernas (Cursor, GitHub Copilot, Claude Code) admiten reglas a nivel de proyecto que persisten en todas las interacciones. Ejemplos de reglas eficaces:',
+            '**Las reglas — conjuntos cortos de instrucciones explícitas en prompts de sistema o configuración del proyecto — hacen que las herramientas de programación con IA sean consistentes entre sesiones.** Las herramientas modernas (Cursor, GitHub Copilot, Claude Code) admiten reglas a nivel de proyecto que persisten en todas las interacciones. Consulta también: [Persona Prompting](/es/prompt-engineering/persona-prompting). Ejemplos de reglas eficaces:',
           ],
           items: [
             'Usa siempre TypeScript en modo estricto. Sin tipo `any`.',
@@ -1658,7 +1658,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**مخرجات أي جلسة برمجة بالذكاء الاصطناعي بجودة التعليمة التي تعطيها — طلب مبهم يُنتج كودًا مبهمًا، أما الطلب المنظم فيمنح النموذج معطيات أكثر بكثير.** نماذج LLM لا "تفهم" مشروعك؛ بل تتنبأ بالرمز التالي الأكثر احتمالًا بناءً على أنماط مُتعلَّمة من مليارات السطور البرمجية.',
             'هذا يعني أن طلبك هو عقد معماري، لا سؤال عارض. عندما تحدد لغة البرمجة والمدخلات/المخرجات المتوقعة والحالات الحدية، تحصل على كود أقرب باستمرار لأن يكون جاهزًا للإنتاج.',
-            'بجملة واحدة: مهمة المطوّر انتقلت من "كتابة كل سطر" إلى "كتابة تعليمات تُنفّذها الذكاء الاصطناعي" — المهارة هي هندسة الطلبات، لا سرعة الكتابة.',
+            'بجملة واحدة: مهمة المطوّر انتقلت من "كتابة كل سطر" إلى "كتابة تعليمات تُنفّذها الذكاء الاصطناعي" — المهارة هي هندسة الطلبات، لا سرعة الكتابة. انظر أيضًا: [استبدل ⁨GitHub Copilot⁩ بنموذج ⁨LLM⁩ محلي](/ar/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -1697,7 +1697,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-does-chain-of-thought-prompting-improve-debugging',
           title: 'كيف يُحسّن استدعاء Chain-of-Thought تصحيح الكود؟',
           content: [
-            '**استدعاء CoT — طلب من النموذج الاستدلال خطوة بخطوة قبل إنتاج إجابة نهائية — يساعد على اكتشاف أخطاء المنطق من خلال إمكانية فحص منطق النموذج.** للتصحيح، هذا يعني أن النموذج يتتبع مسار الخطأ صراحةً، مما يتيح لك تحديد بالضبط أين ينهار المنطق.',
+            '**استدعاء CoT — طلب من النموذج الاستدلال خطوة بخطوة قبل إنتاج إجابة نهائية — يساعد على اكتشاف أخطاء المنطق من خلال إمكانية فحص منطق النموذج.** للتصحيح، هذا يعني أن النموذج يتتبع مسار الخطأ صراحةً، مما يتيح لك تحديد بالضبط أين ينهار المنطق. انظر أيضًا: [توجيه سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting).',
           ],
         },
         debugRefactor: {
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-inject-coding-rules-as-persistent-instructions',
           title: 'كيف تُدخل قواعد البرمجة كتعليمات دائمة',
           content: [
-            '**القواعد — مجموعات قصيرة من التعليمات الصريحة في طلبات النظام أو إعداد المشروع — تجعل أدوات البرمجة بالذكاء الاصطناعي متسقة عبر الجلسات.** الأدوات الحديثة (Cursor وGitHub Copilot وClaude Code) تدعم القواعد على مستوى المشروع التي تستمر عبر جميع التفاعلات. أمثلة على قواعد فعّالة:',
+            '**القواعد — مجموعات قصيرة من التعليمات الصريحة في طلبات النظام أو إعداد المشروع — تجعل أدوات البرمجة بالذكاء الاصطناعي متسقة عبر الجلسات.** الأدوات الحديثة (Cursor وGitHub Copilot وClaude Code) تدعم القواعد على مستوى المشروع التي تستمر عبر جميع التفاعلات. انظر أيضًا: [توجيه الشخصية](/ar/prompt-engineering/persona-prompting). أمثلة على قواعد فعّالة:',
           ],
           items: [
             'استخدم دائمًا TypeScript في الوضع الصارم. لا نوع `any`.',
@@ -2084,7 +2084,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-does-chain-of-thought-prompting-improve-debugging',
           title: 'Como o prompting Chain-of-Thought melhora a depuração de código?',
           content: [
-            '**O prompting CoT — pedindo ao modelo que raciocine passo a passo antes de produzir uma resposta final — ajuda a encontrar erros de lógica por meio da inspecionabilidade da lógica do modelo.** Para depuração, isso significa que o modelo rastreia o caminho do erro explicitamente, permitindo que você identifique exatamente onde a lógica falha.',
+            '**O prompting CoT — pedindo ao modelo que raciocine passo a passo antes de produzir uma resposta final — ajuda a encontrar erros de lógica por meio da inspecionabilidade da lógica do modelo.** Para depuração, isso significa que o modelo rastreia o caminho do erro explicitamente, permitindo que você identifique exatamente onde a lógica falha. Veja também: [Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting).',
           ],
         },
         debugRefactor: {
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-inject-coding-rules-as-persistent-instructions',
           title: 'Como injetar regras de codificação como instruções persistentes',
           content: [
-            '**Regras — conjuntos curtos de instruções explícitas em prompts de sistema ou configuração de projeto — tornam as ferramentas de codificação com IA consistentes entre sessões.** Ferramentas modernas (Cursor, GitHub Copilot, Claude Code) suportam regras de nível de projeto que persistem em todas as interações.',
+            '**Regras — conjuntos curtos de instruções explícitas em prompts de sistema ou configuração de projeto — tornam as ferramentas de codificação com IA consistentes entre sessões.** Ferramentas modernas (Cursor, GitHub Copilot, Claude Code) suportam regras de nível de projeto que persistem em todas as interações. Veja também: [Persona Prompting](/pt/prompt-engineering/persona-prompting).',
           ],
           items: [
             'Sempre use TypeScript em modo estrito. Sem tipo `any`.',
@@ -3097,7 +3097,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-inject-coding-rules-as-persistent-instructions',
           title: 'コーディングルールを永続的な指示として埋め込む方法',
           content: [
-            '**ルール - システムプロンプトまたはプロジェクト設定に埋め込まれた短い明示的な指示セット - AI コーディングツールを単一ショット生成ではなく、セッション全体で一貫性のあるものにします。** 最新のコーディングツール（Cursor、GitHub Copilot、Claude Code）はプロジェクトレベルのルールをサポートしています。これはあなたとモデルの間のアーキテクチャ契約として機能します。',
+            '**ルール - システムプロンプトまたはプロジェクト設定に埋め込まれた短い明示的な指示セット - AI コーディングツールを単一ショット生成ではなく、セッション全体で一貫性のあるものにします。** 最新のコーディングツール（Cursor、GitHub Copilot、Claude Code）はプロジェクトレベルのルールをサポートしています。これはあなたとモデルの間のアーキテクチャ契約として機能します。関連ガイド：[ペルソナプロンプティング](/ja/prompt-engineering/persona-prompting)。',
           ],
           items: [
             'TypeScript strict モードを常に使用。`any` 型なし。',

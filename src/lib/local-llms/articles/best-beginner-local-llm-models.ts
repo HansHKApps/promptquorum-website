@@ -1575,7 +1575,7 @@ schema: {
           title: 'Como você escolhe um modelo LLM local para iniciantes?',
           content: [
             '**A seleção de modelos para LLMs locais depende de três restrições: RAM disponível, velocidade de inferência e tipo de tarefa -- nessa ordem de prioridade.**',
-            'O número de parâmetros (3B, 7B, 13B) é o principal determinante dos requisitos de RAM. Com a quantização de 4 bits -- o padrão para a maioria das ferramentas de inferência local -- multiplique o número de parâmetros por ~0,6-0,7 para estimar os GB de RAM necessários. Um modelo de 7B em Q4_K_M requer aproximadamente 4,5 GB de RAM.',
+            'O número de parâmetros (3B, 7B, 13B) é o principal determinante dos requisitos de RAM. Com a quantização de 4 bits -- o padrão para a maioria das ferramentas de inferência local -- multiplique o número de parâmetros por ~0,6-0,7 para estimar os GB de RAM necessários. Um modelo de 7B em Q4_K_M requer aproximadamente 4,5 GB de RAM. Veja também: [Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
             'Para a maioria dos iniciantes, os **modelos de 7B com quantização Q4_K_M** oferecem o melhor equilíbrio entre qualidade, velocidade e uso de RAM em máquinas com 8 GB ou mais. Em máquinas com 4-6 GB de RAM, os modelos de 3B são o teto prático.',
           ],
           image: '/images/best-beginner-local-llm-models-3b-vs-7b-hero-pt.webp',
@@ -3424,7 +3424,7 @@ schema: {
             '**中国（数据安全法与个人信息保护法）**：中国《数据安全法》（2021年）和《个人信息保护法》（PIPL，2021年）在特定情形下（如关键信息基础设施运营者或达到一定数量的处理者）可能要求境内存储，请结合自身情况确认。通过Ollama在本地运行推理，提示词、上下文和输出保留在本地硬件上，可简化该环节的数据本地化问题；但Ollama仍可能为下载模型和检查更新而联网（除非您将其禁用），且是否合规取决于您整体的数据处理。对于金融、医疗和法律等受监管行业，本地LLM推理可以减少向云API披露数据的情形，但并非合规保证。Qwen3 8B（阿里巴巴达摩院）是中文工作流的自然首选，具备原生中文分词支持和119种语言能力。',
             '**亚太地区（数据跨境合规）**：日本METI AI治理指南（2024年）、韩国《个人信息保护法》修正案和新加坡PDPA等相关指引通常涉及AI系统的记录与问责，记录所用模型的名称和版本是良好实践。本列表所有五款模型均有版本化的Ollama标签，便于做到这一点。对于中文优先的工作流，Qwen3 8B具备原生亚洲语言支持，是常见选择之一；在这五款入门级模型中，Qwen3 8B的原生韩语分词能力也最强。',
             '**企业部署（银行、医疗、法律）**：对于在本地运行LLM的中国大型企业，Qwen3 8B（阿里巴巴）采用Apache 2.0许可。Apache 2.0许可的Mistral AI模型可作为需要EU-China双合规文档场景的备选，但目前Mistral Small系列（24B以上）已超出本页4–8 GB入门内存范围。建议在所有企业部署中：对模型权重启用完整磁盘加密，并审计所有安装的推理引擎扩展。',
-            '**一般信息，不构成法律建议**：以上地区说明仅为一般性信息，不构成法律建议；请就您的具体情况向合格的专业人士确认相关要求。',
+            '**一般信息，不构成法律建议**：以上地区说明仅为一般性信息，不构成法律建议；请就您的具体情况向合格的专业人士确认相关要求。另请参阅：[适合本地运行的韩语 LLM 推荐](/zh/prompt-bites/best-korean-language-models-local)。',
           ],
         },
         nextSteps: {

@@ -1374,7 +1374,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Cómo escribir prompts de extracción y resumen',
           content: [
             '**Un prompt de resumen estructurado — que especifica el tipo de documento, el formato de salida, la restricción de longitud y la instrucción explícita de señalar afirmaciones no verificables — produce salidas directamente utilizables; un prompt no estructurado produce un párrafo genérico que omite información crítica.**',
-            'El fallo más común de [prompt engineering](/es/prompt-engineering/what-is-prompt-engineering) en el resumen es tratar "resume esto" como una instrucción completa. Cada suposición que hace el modelo sobre longitud, formato, perspectiva y nivel de detalle es un posible desajuste con lo que realmente necesitas.',
+            'El fallo más común de [prompt engineering](/es/prompt-engineering/what-is-prompt-engineering) en el resumen es tratar "resume esto" como una instrucción completa. Cada suposición que hace el modelo sobre longitud, formato, perspectiva y nivel de detalle es un posible desajuste con lo que realmente necesitas. Consulta también: [Los 5 bloques de construcción que todo prompt necesita](/es/prompt-engineering/5-building-blocks-every-prompt-needs).',
           ],
         },
         promptFramework: {
@@ -1929,7 +1929,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'كيفية كتابة موجّهات الاستخراج والتلخيص',
           content: [
             '**موجّه التلخيص المنظم — الذي يحدد نوع الوثيقة وتنسيق المخرجات وقيود الطول وتعليمات صريحة للإشارة إلى الادعاءات غير القابلة للتحقق — ينتج مخرجات قابلة للاستخدام مباشرةً؛ أما الموجّه غير المنظم فينتج فقرة عامة تُغفل معلومات حرجة.**',
-            'أكثر أخطاء هندسة الموجّهات شيوعًا في التلخيص هو معاملة "لخّص هذا" كتعليمة كاملة. كل افتراض يضعه النموذج حول الطول والتنسيق والمنظور ومستوى التفاصيل هو عدم تطابق محتمل مع ما تحتاجه فعلًا.',
+            'أكثر أخطاء هندسة الموجّهات شيوعًا في التلخيص هو معاملة "لخّص هذا" كتعليمة كاملة. كل افتراض يضعه النموذج حول الطول والتنسيق والمنظور ومستوى التفاصيل هو عدم تطابق محتمل مع ما تحتاجه فعلًا. انظر أيضًا: [ما هي هندسة الطلبات؟](/ar/prompt-engineering/what-is-prompt-engineering). انظر أيضًا: [المكونات الخمسة التي يحتاجها كل برومبت](/ar/prompt-engineering/5-building-blocks-every-prompt-needs).',
           ],
         },
         promptFramework: {
@@ -2484,7 +2484,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Como escrever prompts de extração e resumo',
           content: [
             '**Um prompt de resumo estruturado — que especifica o tipo de documento, o formato de saída, a restrição de comprimento e a instrução explícita de sinalizar afirmações não verificáveis — produz saídas diretamente utilizáveis; um prompt não estruturado produz um parágrafo genérico que omite informações críticas.**',
-            'O erro mais comum em prompt engineering no resumo é tratar "resuma isso" como uma instrução completa. Cada suposição que o modelo faz sobre comprimento, formato, perspectiva e nível de detalhe é um possível desalinhamento com o que você realmente precisa.',
+            'O erro mais comum em [prompt engineering](/pt/prompt-engineering/what-is-prompt-engineering) no resumo é tratar "resuma isso" como uma instrução completa. Cada suposição que o modelo faz sobre comprimento, formato, perspectiva e nível de detalhe é um possível desalinhamento com o que você realmente precisa. Veja também: [Os 5 blocos de construção que todo prompt precisa](/pt/prompt-engineering/5-building-blocks-every-prompt-needs).',
           ],
         },
         promptFramework: {
@@ -4626,7 +4626,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '추출 및 요약 프롬프트 작성 방법',
           content: [
             '**문서 유형, 출력 형식, 길이 제약, 명시적 플래그 지시를 지정하는 구조화된 요약 프롬프트는 직접 활용 가능한 출력을 생성합니다; 비구조화된 프롬프트는 중요한 정보를 생략하는 일반적인 단락을 생성합니다.**',
-            '[프롬프트 엔지니어링](/ko/prompt-engineering/what-is-prompt-engineering)에서 가장 흔한 실수는 "이것을 요약하십시오"를 완전한 지시로 취급하는 것입니다. 길이, 형식, 관점, 세부 수준에 대해 모델이 만드는 모든 가정은 실제로 필요한 것과 불일치할 수 있습니다.',
+            '[프롬프트 엔지니어링](/ko/prompt-engineering/what-is-prompt-engineering)에서 가장 흔한 실수는 "이것을 요약하십시오"를 완전한 지시로 취급하는 것입니다. 길이, 형식, 관점, 세부 수준에 대해 모델이 만드는 모든 가정은 실제로 필요한 것과 불일치할 수 있습니다. 함께 보기: [모든 프롬프트에 필요한 5가지 구성 요소](/ko/prompt-engineering/5-building-blocks-every-prompt-needs).',
           ],
         },
         promptFramework: {

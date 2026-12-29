@@ -1805,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Qwen3: Stark bei Coding, Mathematik und nicht-englischen Sprachen',
           content: [
             '**Qwen3 von Alibaba gehört bei Coding-Benchmarks zu den stärksten Modellfamilien.** Alibaba meldet für Qwen3.8-27B 61,7 SWE-bench Pro (Herstellerangabe, nicht von PromptQuorum gemessen).',
-            '**Stärken**: Coding (Python, JavaScript, SQL), mathematisches Reasoning, 119-Sprachen-Unterstützung, JSON-Modus, Function Calling, [bis zu 128K Kontext](/local-llms/local-llm-hardware-guide) bei den dichten Modellen ab 8B.',
+            '**Stärken**: [Coding](/de/local-llms/best-local-llms-for-coding) (Python, JavaScript, SQL), mathematisches Reasoning, 119-Sprachen-Unterstützung, JSON-Modus, Function Calling, [bis zu 128K Kontext](/local-llms/local-llm-hardware-guide) bei den dichten Modellen ab 8B.',
             '**Schwächen**: Der englische Instruktions-Stil kann weniger natürlich wirken als Llama oder Mistral; für Qwen3.8-27B ist kein Kreativ-Score veröffentlicht. Der Alibaba-Ursprung stellt Datenschutzbedenken für einige Unternehmensnutzer dar, trotz offener Gewichte.',
           ],
           image: '/images/qwen-vs-llama-vs-mistral-multilingual-support-de.svg',
@@ -2413,7 +2413,7 @@ schema: {
           title: 'Qwen3：コーディング、数学、非英語言語に強い',
           content: [
             '**AlibabaのQwen3は、コーディング系ベンチマークで強いモデルファミリーの一つです。** AlibabaはQwen3.8-27Bについて61.7 SWE-bench Proを報告しており、Qwenの公表値です（メーカー報告値で、PromptQuorumの測定値ではありません）。',
-            '**強み**：コーディング（Python、JavaScript、SQL）、数学的推論、119言語ネイティブサポート、JSONモード、Function Calling、[8B以上の密モデルは最大128Kコンテキスト](/local-llms/local-llm-hardware-guide)。',
+            '**強み**：コーディング（Python、JavaScript、SQL）、数学的推論、119言語ネイティブサポート、JSONモード、Function Calling、[8B以上の密モデルは最大128Kコンテキスト](/local-llms/local-llm-hardware-guide)。関連ガイド：[2026年コーディング向け最高のローカルLLM](/ja/local-llms/best-local-llms-for-coding)。',
             '**弱み**：英語の指示スタイルはLlamaやMistralより自然でない場合があります；Qwen3.8-27Bの創作スコアは公開されていません；Alibaba発祥はオープンウェイトにもかかわらず一部の企業ユーザーにとってデータ処理の懸念を提起。',
           ],
           image: '/images/qwen-vs-llama-vs-mistral-multilingual-support-ja.svg',
@@ -2710,7 +2710,7 @@ schema: {
           title: 'Qwen3：擅长编码、数学和非英文语言',
           content: [
             '**阿里巴巴的Qwen3是编码基准上表现强劲的模型系列之一。** 阿里巴巴报告Qwen3.8-27B在SWE-bench Pro上为61.7，这是厂商公布数值（非PromptQuorum测量）。',
-            '**优势**：编码（Python、JavaScript、SQL）、数学推理、119种语言原生支持、JSON模式、函数调用、[8B及以上稠密模型最高128K上下文](/local-llms/local-llm-hardware-guide)。',
+            '**优势**：编码（Python、JavaScript、SQL）、数学推理、119种语言原生支持、JSON模式、函数调用、[8B及以上稠密模型最高128K上下文](/local-llms/local-llm-hardware-guide)。另请参阅：[2026年最佳本地编程LLM](/zh/local-llms/best-local-llms-for-coding)。',
             '**劣势**：英文指导风格可能不如Llama或Mistral自然；Qwen3.8-27B没有公开的创作得分。Alibaba源点对某些企业用户提出数据处理问题，尽管开放权重。',
           ],
           image: '/images/qwen-vs-llama-vs-mistral-multilingual-support-zh.svg',

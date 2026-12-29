@@ -258,24 +258,29 @@ Store it in the EN block of the article: `originalSource: '<URL of the original 
 
 **Why:** when a searcher wants the original, a title that repeats the product name makes our result look like a weaker copy of it. Matching the query words is how we get shown; it is not why anyone clicks us.
 
-### Step 0.4: Differentiating nugget (MANDATORY for pages with an original)
+### Step 0.4: Positive nugget, the gold nugget (MANDATORY for pages with an original)
+
+**A nugget is a gold nugget (owner definition 2026-12-28): something good that the reader wants to find.** A unique technical feature, the one thing this product does that others in its category do not (it works with small local models, a unique recording feature, runs fully offline on modest hardware), or the use it is best for. It is positive, specific and sourced. It is never a problem, a gap, a missing platform, a warning or an inconsistency in the maker's pages: those are body facts, not nuggets, and never go in the title.
 
 1. Read the original's title, description and first screen. Write down what it leads with. **We do not repeat that.**
-2. Look for what it does not lead with, in this order:
-   - who should not use or buy it, and why,
-   - real limits and requirements,
-   - costs, price traps, paid add-ons,
-   - risks: permissions, data leaving the machine, licence, unsigned installer, maintenance,
-   - a better alternative for a named case,
-   - something our page has that theirs cannot: a comparison or a neutral check.
+2. Look for the strongest positive thing it does not lead with, in this order:
+   - a unique technical feature (what only this product does, or does in a way others do not),
+   - the named use it is best for ("for small local models", "for meeting recordings", "for old laptops"),
+   - a standout capability: recording, speed, offline operation, hardware fit, privacy design,
+   - a real advantage in price, licence or free tier,
+   - something our page has that theirs cannot: a neutral comparison across our directory.
 3. Sources: official docs and README, licence, release notes, issue tracker. A user report is labelled as a report.
 
-**A nugget passes only if all are true:** specific; sourced and dated; not led with by the original; affects the decision to buy, install, pay or trust; worth a click; answered on the first screen.
+**Superlatives need a basis.** "The only" and "the best for X" are claims about competitors. Use them only when they are verifiable (a comparison table on our page, the directory's own data, or the maker's statement attributed to the maker). Otherwise scope them ("built for small local models, per its docs", "one of the few apps in our directory that ...") or state the feature without the superlative. An unsupported "the only" or "the best" is an R5 risk finding (German UWG) and does not ship.
+
+**Limits, requirements, risks and drawbacks** (unsigned installer, missing platform, licence limits, data flows) are researched as before and written into the body ("Before you install" section, with source and date). They are never the nugget and never the title.
+
+**A nugget passes only if all are true:** positive; specific; a unique feature or a named best use; sourced and dated; not led with by the original; worth a click; the maker would be happy to share the page; answered on the first screen.
 
 Store it in the EN block:
 
 ```ts
-nugget: { angle: '<short phrase in the words the title uses>', fact: '<the fact>', sourceUrl: '<URL>', readDate: 'YYYY-MM-DD' },
+nugget: { angle: '<short positive phrase in the words the title uses>', fact: '<the positive fact>', sourceUrl: '<URL>', readDate: 'YYYY-MM-DD' },
 // or
 nugget: 'none-found',
 ```
@@ -286,11 +291,12 @@ A price inside a nugget follows the price rules of the run (§ UPDATE RULE at th
 
 **App reviews** also follow `docs/NAME_SEARCH_TITLES.md` (five research questions, fact file per app, title patterns, "Before you install" section). Protected pages and the title-change table below still apply.
 
-- Prefer the contrarian angle when the facts carry it: "Who Should Not Use <Name>", "Skip <Name> If <condition>", "Before You Choose <Name>: <drawback>".
+- **Titles are positive (owner rule 2026-12-28).** Lead with the nugget: the unique feature or best use. No "Who Should Not Use", "Skip ... If", "Before You Choose ...: drawback" and no limit or warning as the hook. Drawbacks go into the body with source and date, see `docs/GEO_WRITING_GUIDELINES.md` Rule 2d-bis.
 - Say what to use instead, and when the product is the right choice.
 - No "hidden", "secret", "scam" or "dangerous" without proof. No claim of testing unless we tested.
 - Vary the formula. Choose it from the page's facts, not from the last page written.
 - The name stays in the title so it matches the search. The nugget comes with it.
+- **The title must pass the reader test of `docs/GEO_WRITING_GUIDELINES.md` Rule 2d-bis (owner rule 2026-12-28, HARD):** positive, plain, not a question, no negative nugget, no finding about how the maker's pages are organised. The nugget is answered in the body and the description, not as a negative H1. Report "H1 reader test: pass" with the H1.
 - The description gives a second fact.
 - **No nugget: keep the current title. Never manufacture one.**
 - Every locale: same fact, natural wording, checked against that language's own queries. Follow `docs/geo-translation.md`.

@@ -13,7 +13,7 @@ export function AboutLanguagePill({ href, lang, children }: AboutLanguagePillPro
   const handleClick = () => {
     try {
       document.cookie = `pq_lang=${lang}; path=/; max-age=${60 * 60 * 24 * 365}; samesite=lax`
-      window.umami?.track('about_cta_click', { via: `language_pill_${lang}`, source_page: window.location.pathname })
+      window.umami?.track('about_cta_click', { via: `language_pill_${lang}` })
     } catch {
       // analytics/cookie must never block navigation
     }

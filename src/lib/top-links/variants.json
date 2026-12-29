@@ -1,0 +1,146 @@
+{
+ "/power-local-llm/local-llm-code-development-compared": [
+  {
+   "en": "Weighing other options? Compare [coding assistants and agents that run locally].",
+   "de": "Andere Optionen prüfen? Vergleichen Sie [lokale Coding-Assistenten und Agenten].",
+   "fr": "D'autres options ? Comparez les [assistants et agents de code en local].",
+   "ja": "ほかの選択肢は[ローカルで動くコーディング支援ツールとエージェント]で比較できます。",
+   "zh": "还想看看其他选择？可比较[本地运行的编程助手与智能体]。",
+   "es": "¿Buscas alternativas? Compara [asistentes y agentes de programación en local].",
+   "pt": "Procura alternativas? Compare [assistentes e agentes de código que rodam localmente].",
+   "ar": "تبحث عن خيارات أخرى؟ قارن [مساعدي البرمجة والوكلاء العاملين محليًا].",
+   "ko": "다른 선택지는 [로컬에서 실행되는 코딩 어시스턴트와 에이전트] 비교에서 확인하십시오."
+  },
+  {
+   "en": "This tool sits among many [local developer tools for writing code].",
+   "de": "Dieses Werkzeug ist eines von vielen [lokalen Entwicklerwerkzeugen zum Programmieren].",
+   "fr": "Cet outil fait partie de nombreux [outils de développement locaux pour le code].",
+   "ja": "このツールは数ある[コードを書くためのローカル開発ツール]の一つです。",
+   "zh": "本工具只是众多[本地编程开发工具]之一。",
+   "es": "Esta herramienta es una de muchas [herramientas locales para programar].",
+   "pt": "Esta ferramenta é uma entre muitas [ferramentas locais para programar].",
+   "ar": "هذه الأداة واحدة من [أدوات التطوير المحلية لكتابة الشيفرة] الكثيرة.",
+   "ko": "이 도구는 여러 [코드 작성용 로컬 개발 도구] 가운데 하나입니다."
+  }
+ ],
+ "/power-local-llm/local-llm-voice-audio-compared": [
+  {
+   "en": "Weighing other options? Compare [voice and audio tools that run locally].",
+   "de": "Andere Optionen prüfen? Vergleichen Sie [lokale Sprach- und Audio-Werkzeuge].",
+   "fr": "D'autres options ? Comparez les [outils voix et audio en local].",
+   "ja": "ほかの選択肢は[ローカルで動く音声・オーディオツール]で比較できます。",
+   "zh": "还想看看其他选择？可比较[本地语音与音频工具]。",
+   "es": "¿Buscas alternativas? Compara [herramientas de voz y audio en local].",
+   "pt": "Procura alternativas? Compare [ferramentas de voz e áudio locais].",
+   "ar": "تبحث عن خيارات أخرى؟ قارن [أدوات الصوت المحلية].",
+   "ko": "다른 선택지는 [로컬 음성·오디오 도구] 비교에서 확인하십시오."
+  },
+  {
+   "en": "There are more [offline tools for speech and sound].",
+   "de": "Es gibt weitere [Offline-Werkzeuge für Sprache und Ton].",
+   "fr": "Il existe d'autres [outils hors ligne pour la parole et le son].",
+   "ja": "[音声とサウンドのオフラインツール]はほかにもあります。",
+   "zh": "还有更多[离线语音与声音工具]。",
+   "es": "Hay más [herramientas sin conexión para voz y sonido].",
+   "pt": "Há mais [ferramentas offline para fala e som].",
+   "ar": "توجد [أدوات للكلام والصوت دون اتصال] أخرى.",
+   "ko": "[음성과 사운드를 위한 오프라인 도구]는 더 있습니다."
+  }
+ ],
+ "/power-local-llm/local-llm-chat-assistants-compared": [
+  {
+   "en": "Weighing other options? Compare [chat assistants that run on your own hardware].",
+   "de": "Andere Optionen prüfen? Vergleichen Sie [Chat-Assistenten für eigene Hardware].",
+   "fr": "D'autres options ? Comparez les [assistants de chat sur votre propre matériel].",
+   "ja": "ほかの選択肢は[自分の機器で動くチャットアシスタント]で比較できます。",
+   "zh": "还想看看其他选择？可比较[在自己设备上运行的聊天助手]。",
+   "es": "¿Buscas alternativas? Compara [asistentes de chat en tu propio hardware].",
+   "pt": "Procura alternativas? Compare [assistentes de chat no seu próprio hardware].",
+   "ar": "تبحث عن خيارات أخرى؟ قارن [مساعدي الدردشة على أجهزتك الخاصة].",
+   "ko": "다른 선택지는 [내 하드웨어에서 실행되는 채팅 어시스턴트] 비교에서 확인하십시오."
+  },
+  {
+   "en": "This app is one of several [private chat apps for local models].",
+   "de": "Diese App ist eine von mehreren [privaten Chat-Apps für lokale Modelle].",
+   "fr": "Cette application est l'une des [applications de chat privées pour modèles locaux].",
+   "ja": "このアプリは[ローカルモデル向けのプライベートチャットアプリ]の一つです。",
+   "zh": "本应用是众多[本地模型私密聊天应用]之一。",
+   "es": "Esta app es una de varias [apps de chat privadas para modelos locales].",
+   "pt": "Este app é um entre vários [apps de chat privados para modelos locais].",
+   "ar": "هذا التطبيق واحد من [تطبيقات الدردشة الخاصة للنماذج المحلية].",
+   "ko": "이 앱은 여러 [로컬 모델용 프라이빗 채팅 앱] 가운데 하나입니다."
+  }
+ ],
+ "/power-local-llm/local-llm-knowledge-retrieval-compared": [
+  {
+   "en": "Weighing other options? Compare [local tools for searching your own documents].",
+   "de": "Andere Optionen prüfen? Vergleichen Sie [lokale Werkzeuge zur Suche in eigenen Dokumenten].",
+   "fr": "D'autres options ? Comparez les [outils locaux de recherche dans vos documents].",
+   "ja": "ほかの選択肢は[手元の文書を検索するローカルツール]で比較できます。",
+   "zh": "还想看看其他选择？可比较[检索自有文档的本地工具]。",
+   "es": "¿Buscas alternativas? Compara [herramientas locales para buscar en tus documentos].",
+   "pt": "Procura alternativas? Compare [ferramentas locais para buscar nos seus documentos].",
+   "ar": "تبحث عن خيارات أخرى؟ قارن [أدوات البحث المحلي في مستنداتك].",
+   "ko": "다른 선택지는 [내 문서를 검색하는 로컬 도구] 비교에서 확인하십시오."
+  },
+  {
+   "en": "See how others handle [knowledge retrieval without the cloud].",
+   "de": "So lösen andere die [Wissenssuche ohne Cloud].",
+   "fr": "Voyez comment d'autres gèrent la [recherche de connaissances sans cloud].",
+   "ja": "[クラウドを使わない知識検索]の他の方法もご覧ください。",
+   "zh": "看看其他工具如何实现[不依赖云端的知识检索]。",
+   "es": "Mira cómo resuelven otros la [búsqueda de conocimiento sin nube].",
+   "pt": "Veja como outros fazem a [busca de conhecimento sem nuvem].",
+   "ar": "اطّلع على طرق أخرى لـ[استرجاع المعرفة دون سحابة].",
+   "ko": "[클라우드 없는 지식 검색]의 다른 방식도 살펴보십시오."
+  }
+ ],
+ "/power-local-llm/local-llm-run-serve-compared": [
+  {
+   "en": "Weighing other options? Compare [tools for running and serving models].",
+   "de": "Andere Optionen prüfen? Vergleichen Sie [Werkzeuge zum Ausführen und Bereitstellen von Modellen].",
+   "fr": "D'autres options ? Comparez les [outils pour exécuter et servir des modèles].",
+   "ja": "ほかの選択肢は[モデルを実行・配信するツール]で比較できます。",
+   "zh": "还想看看其他选择？可比较[运行与部署模型的工具]。",
+   "es": "¿Buscas alternativas? Compara [herramientas para ejecutar y servir modelos].",
+   "pt": "Procura alternativas? Compare [ferramentas para executar e servir modelos].",
+   "ar": "تبحث عن خيارات أخرى؟ قارن [أدوات تشغيل النماذج وتقديمها].",
+   "ko": "다른 선택지는 [모델 실행·서빙 도구] 비교에서 확인하십시오."
+  },
+  {
+   "en": "Several kinds of [local inference software] exist side by side.",
+   "de": "Es gibt verschiedene Arten [lokaler Inferenz-Software].",
+   "fr": "Il existe plusieurs sortes de [logiciels d'inférence locale].",
+   "ja": "[ローカル推論ソフトウェア]にはいくつかの種類があります。",
+   "zh": "[本地推理软件]有多种类型。",
+   "es": "Existen varios tipos de [software de inferencia local].",
+   "pt": "Existem vários tipos de [software de inferência local].",
+   "ar": "توجد أنواع عدة من [برامج الاستدلال المحلي].",
+   "ko": "[로컬 추론 소프트웨어]에는 여러 종류가 있습니다."
+  }
+ ],
+ "/power-local-llm/local-llm-images-video-compared": [
+  {
+   "en": "Weighing other options? Compare [image and video tools that run locally].",
+   "de": "Andere Optionen prüfen? Vergleichen Sie [lokale Bild- und Video-Werkzeuge].",
+   "fr": "D'autres options ? Comparez les [outils image et vidéo en local].",
+   "ja": "ほかの選択肢は[ローカルで動く画像・動画ツール]で比較できます。",
+   "zh": "还想看看其他选择？可比较[本地图像与视频工具]。",
+   "es": "¿Buscas alternativas? Compara [herramientas de imagen y vídeo en local].",
+   "pt": "Procura alternativas? Compare [ferramentas de imagem e vídeo locais].",
+   "ar": "تبحث عن خيارات أخرى؟ قارن [أدوات الصور والفيديو المحلية].",
+   "ko": "다른 선택지는 [로컬 이미지·영상 도구] 비교에서 확인하십시오."
+  },
+  {
+   "en": "There are more ways to work on [pictures and video on your own machine].",
+   "de": "Es gibt weitere Wege für [Bilder und Videos auf dem eigenen Rechner].",
+   "fr": "Il existe d'autres moyens de traiter [images et vidéos sur votre machine].",
+   "ja": "[自分のPCで画像や動画を扱う]方法はほかにもあります。",
+   "zh": "在[本机处理图片和视频]还有其他方式。",
+   "es": "Hay más formas de trabajar con [imágenes y vídeo en tu equipo].",
+   "pt": "Há outras formas de trabalhar com [imagens e vídeo na sua máquina].",
+   "ar": "توجد طرق أخرى للعمل على [الصور والفيديو على جهازك].",
+   "ko": "[내 컴퓨터에서 이미지와 영상 작업]을 하는 다른 방법도 있습니다."
+  }
+ ]
+}

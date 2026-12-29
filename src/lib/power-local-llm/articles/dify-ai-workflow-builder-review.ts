@@ -345,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Statt ein Dokumentensuchsystem, einen Chatbot und ein Agenten-Framework getrennt zu verdrahten, stellt Dify alle drei hinter eine Drag-and-drop-Oberfläche, die Sie selbst hosten oder als bezahlten Cloud-Dienst nutzen können.' },
         ],
         items: [
-          'Die Lizenz ist kein reines Apache 2.0 — die "Dify Open Source License" fügt eine Klausel gegen nicht genehmigte Multi-Tenant-SaaS-Deployments und eine Pflicht zum Erhalt von Logo/Branding hinzu',
+          'Die Lizenz ist kein reines Apache 2.0 — die "Dify Open Source License" fügt eine Klausel gegen nicht genehmigte Multi-Tenant-SaaS-Deployments und eine Pflicht zum Erhalt von Logo/Branding hinzu. Siehe auch: [KI- und Open-Source-Softwarelizenzen erklärt](/de/power-local-llm/ai-tool-licenses-explained).',
           'Community Edition (selbst gehostet) ist kostenlos, quelloffen und über Docker als einzelner Workspace nutzbar',
           'Dify Cloud ist eine kostenpflichtige gehostete Option mit kostenloser Sandbox-Stufe und jährlicher Preisgestaltung pro Workspace',
           'Dify Enterprise ergänzt SSO/SAML, RBAC, SOC-2-Typ-II- und ISO-27001-Konformität für selbst gehostetes oder VPC-Deployment',
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Plutôt que de connecter séparément un système de recherche documentaire, un chatbot et un framework d\'agents, Dify place les trois derrière un même canevas glisser-déposer, que vous pouvez auto-héberger ou utiliser comme service cloud payant.' },
         ],
         items: [
-          'La licence n\'est pas une Apache 2.0 classique — la « Dify Open Source License » ajoute une clause contre les déploiements SaaS multi-tenant non autorisés et une obligation de conserver le logo/la marque',
+          'La licence n\'est pas une Apache 2.0 classique — la « Dify Open Source License » ajoute une clause contre les déploiements SaaS multi-tenant non autorisés et une obligation de conserver le logo/la marque. Voir aussi : [Licences logicielles IA et open source expliquées](/fr/power-local-llm/ai-tool-licenses-explained).',
           'La Community Edition (auto-hébergée) est gratuite, open source et utilisable en espace de travail unique via Docker',
           'Dify Cloud est une option gérée payante avec un niveau Sandbox gratuit et une tarification annuelle par espace de travail',
           'Dify Enterprise ajoute SSO/SAML, RBAC, la conformité SOC 2 Type II et ISO 27001 pour un déploiement auto-hébergé ou en VPC',
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'En lugar de conectar por separado un sistema de búsqueda documental, un chatbot y un framework de agentes, Dify pone las tres cosas detrás de un mismo lienzo de arrastrar y soltar, que puedes autoalojar o usar como servicio en la nube de pago.' },
         ],
         items: [
-          'La licencia no es Apache 2.0 pura — la "Dify Open Source License" añade una cláusula contra despliegues SaaS multiusuario no autorizados y una obligación de conservar el logo/la marca',
+          'La licencia no es Apache 2.0 pura — la "Dify Open Source License" añade una cláusula contra despliegues SaaS multiusuario no autorizados y una obligación de conservar el logo/la marca. Consulta también: [Licencias de software de IA y open source explicadas](/es/power-local-llm/ai-tool-licenses-explained).',
           'La Community Edition (autoalojada) es gratuita, de código abierto y funciona como un único espacio de trabajo vía Docker',
           'Dify Cloud es una opción gestionada de pago con un nivel Sandbox gratuito y precios anuales por espacio de trabajo',
           'Dify Enterprise añade SSO/SAML, RBAC y cumplimiento SOC 2 Tipo II e ISO 27001 para despliegue autoalojado o en VPC',
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Em vez de conectar separadamente um sistema de busca de documentos, um chatbot e um framework de agentes, o Dify coloca os três atrás de um único painel de arrastar e soltar, que você pode auto-hospedar ou usar como serviço em nuvem pago.' },
         ],
         items: [
-          'A licença não é Apache 2.0 pura — a "Dify Open Source License" adiciona uma cláusula contra implantações SaaS multiusuário não autorizadas e uma exigência de manter o logo/marca',
+          'A licença não é Apache 2.0 pura — a "Dify Open Source License" adiciona uma cláusula contra implantações SaaS multiusuário não autorizadas e uma exigência de manter o logo/marca. Veja também: [Licenças de software de IA e open source explicadas](/pt/power-local-llm/ai-tool-licenses-explained).',
           'A Community Edition (auto-hospedada) é gratuita, de código aberto e funciona como um único workspace via Docker',
           'O Dify Cloud é uma opção gerenciada paga com um nível Sandbox gratuito e preços anuais por workspace',
           'O Dify Enterprise adiciona SSO/SAML, RBAC e conformidade SOC 2 Type II e ISO 27001 para implantação auto-hospedada ou em VPC',
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'بدلاً من ربط نظام بحث في المستندات وروبوت محادثة وإطار عمل وكلاء بشكل منفصل، تضع Dify الثلاثة خلف لوحة واحدة بالسحب والإفلات، يمكن استضافتها ذاتيًا أو استخدامها كخدمة سحابية مدفوعة.' },
         ],
         items: [
-          'الرخصة ليست Apache 2.0 خالصة — تضيف "Dify Open Source License" بندًا يمنع نشر SaaS متعدد المستأجرين دون إذن، ومتطلب الحفاظ على الشعار/العلامة التجارية',
+          'الرخصة ليست Apache 2.0 خالصة — تضيف "Dify Open Source License" بندًا يمنع نشر SaaS متعدد المستأجرين دون إذن، ومتطلب الحفاظ على الشعار/العلامة التجارية. انظر أيضًا: [شرح تراخيص برمجيات الذكاء الاصطناعي ومفتوحة المصدر](/ar/power-local-llm/ai-tool-licenses-explained).',
           'إصدار Community (المستضاف ذاتيًا) مجاني ومفتوح المصدر ويعمل كمساحة عمل واحدة عبر Docker',
           'Dify Cloud خيار مُدار مدفوع مع مستوى Sandbox مجاني وتسعير سنوي لكل مساحة عمل',
           'يضيف Dify Enterprise SSO/SAML وRBAC وامتثال SOC 2 Type II وISO 27001 للنشر المستضاف ذاتيًا أو في VPC',
@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Dify 没有分别搭建文档搜索系统、聊天机器人和智能体框架，而是把三者放在同一个拖放画布之后，你可以自托管，也可以作为付费云服务使用。' },
         ],
         items: [
-          '许可证不是纯 Apache 2.0——"Dify Open Source License" 增加了禁止未经授权多租户 SaaS 部署的条款，以及保留标志/品牌的要求',
+          '许可证不是纯 Apache 2.0——"Dify Open Source License" 增加了禁止未经授权多租户 SaaS 部署的条款，以及保留标志/品牌的要求。另请参阅：[AI与开源软件许可证详解](/zh/power-local-llm/ai-tool-licenses-explained)。',
           'Community 版（自托管）免费开源，通过 Docker 以单一工作区运行',
           'Dify Cloud 是付费托管选项，有免费 Sandbox 层，按工作区年付费',
           'Dify Enterprise 为自托管或 VPC 部署增加了 SSO/SAML、RBAC、SOC 2 Type II 和 ISO 27001 合规',
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'ドキュメント検索システム、チャットボット、エージェントフレームワークを別々に構築する代わりに、Difyはこの3つを1つのドラッグ＆ドロップ画面の裏側にまとめており、セルフホストも有料クラウドサービスとしての利用も可能です。' },
         ],
         items: [
-          'ライセンスは純粋なApache 2.0ではない——「Dify Open Source License」は、無許可のマルチテナントSaaS展開を禁止する条項と、ロゴ/ブランディングの維持義務を追加している',
+          'ライセンスは純粋なApache 2.0ではない——「Dify Open Source License」は、無許可のマルチテナントSaaS展開を禁止する条項と、ロゴ/ブランディングの維持義務を追加している。関連ガイド：[AI・オープンソースソフトウェアライセンス完全解説](/ja/power-local-llm/ai-tool-licenses-explained)。',
           'Community版（セルフホスト）は無料・OSSで、Docker経由で単一ワークスペースとして利用可能',
           'Dify Cloudは無料のSandbox層を含む有料マネージドオプションで、ワークスペースごとの年間課金',
           'Dify Enterpriseはセルフホストまたは VPC 展開向けにSSO/SAML、RBAC、SOC 2 Type II、ISO 27001準拠を追加',
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '문서 검색 시스템, 챗봇, 에이전트 프레임워크를 각각 따로 연결하는 대신, Dify는 이 세 가지를 하나의 드래그 앤 드롭 화면 뒤에 두어 셀프 호스팅하거나 유료 클라우드 서비스로 사용할 수 있게 합니다.' },
         ],
         items: [
-          '라이선스는 순수 Apache 2.0이 아닙니다 — "Dify Open Source License"는 무단 멀티테넌트 SaaS 배포를 금지하는 조항과 로고/브랜딩 유지 의무를 추가합니다',
+          '라이선스는 순수 Apache 2.0이 아닙니다 — "Dify Open Source License"는 무단 멀티테넌트 SaaS 배포를 금지하는 조항과 로고/브랜딩 유지 의무를 추가합니다. 함께 보기: [AI 및 오픈소스 소프트웨어 라이선스 완벽 해설](/ko/power-local-llm/ai-tool-licenses-explained).',
           'Community 에디션(셀프 호스팅)은 무료이며 오픈소스이고, Docker를 통해 단일 워크스페이스로 실행됩니다',
           'Dify Cloud는 무료 Sandbox 등급을 포함한 유료 관리형 옵션이며, 워크스페이스당 연간 요금이 부과됩니다',
           'Dify Enterprise는 셀프 호스팅 또는 VPC 배포에 SSO/SAML, RBAC, SOC 2 Type II, ISO 27001 준수를 추가합니다',

@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "Self-hosted, shared server"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Markdown notes, MCP, free plan"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "Selbst gehostet, gemeinsamer Server"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Markdown-Notizen, MCP, Gratis-Tarif"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "Auto-hébergé, serveur partagé"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Notes Markdown, MCP, offre gratuite"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "セルフホスト・共有サーバー"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Markdownノート、MCP、無料プラン"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "自托管，共用服务器"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Markdown 笔记、MCP、免费版"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "Autoalojado, servidor compartido"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Notas Markdown, MCP, plan gratuito"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "Auto-hospedado, servidor compartilhado"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Notas em Markdown, MCP, plano gratuito"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "استضافة ذاتية، خادم مشترك"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "ملاحظات Markdown وMCP وخطة مجانية"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "diariz",
       "bestFor": "자체 호스팅, 공유 서버"
+    },
+    {
+      "slug": "ghosty-notes",
+      "bestFor": "Markdown 노트, MCP, 무료 플랜"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server`,
+    title: `Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server`,
     seoTitle: `Best Local AI Meeting Notes Apps for Mac, Windows, Phone`,
-    intro: `Eight apps cover the main ways to record a meeting and get a transcript and summary on your own computer or phone instead of in a cloud service: ${reviewLink('yogurt', 'en')}, ${reviewLink('meetily', 'en')}, ${reviewLink('stenoai', 'en')}, ${reviewLink('anarlog', 'en')}, ${reviewLink('talat', 'en')}, ${reviewLink('clearminutes', 'en')}, ${reviewLink('viska', 'en')} and ${reviewLink('diariz', 'en')}. This list is for meetings, which means capturing a call or a room and getting notes back; for typing by voice see the [dictation list](/power-local-llm/best-offline-dictation-apps), and for turning any recording into text see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged meeting notes.`,
-    metaDescription: `Eight local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.`,
-    twitterDescription: `Which meeting notes app should you pick? Eight apps that record, transcribe and summarize meetings on your own device, by platform and need, with price and licence from the app records.`,
+    intro: `Nine apps cover the main ways to record a meeting and get a transcript and summary on your own computer or phone instead of in a cloud service: ${reviewLink('yogurt', 'en')}, ${reviewLink('meetily', 'en')}, ${reviewLink('stenoai', 'en')}, ${reviewLink('anarlog', 'en')}, ${reviewLink('talat', 'en')}, ${reviewLink('clearminutes', 'en')}, ${reviewLink('viska', 'en')}, ${reviewLink('diariz', 'en')} and ${reviewLink('ghosty-notes', 'en')}. This list is for meetings, which means capturing a call or a room and getting notes back; for typing by voice see the [dictation list](/power-local-llm/best-offline-dictation-apps), and for turning any recording into text see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged meeting notes.`,
+    metaDescription: `Nine local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.`,
+    twitterDescription: `Which meeting notes app should you pick? Nine apps that record, transcribe and summarize meetings on your own device, by platform and need, with price and licence from the app records.`,
     audience: `People who want to record meetings, calls and interviews and get a transcript and a summary without sending the audio to a cloud notetaker`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: iPhone and iPad Recorder With Mac and Windows Apps`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: Paid iPhone and Android App With a One-Time Price`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: Self-Hosted Server for Teams With Speaker Labels`, anchor: 'pick-diariz' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: Free Recorder With a Built-In MCP Server for Coding Agents`, anchor: 'pick-ghosty-notes' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Device, Where the Work Runs and What You Get Back`, anchor: 'how-to-choose' },
       { label: `All ${N} Meeting-Notes Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,12 +560,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight meeting-notes apps are picked by device and need, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine meeting-notes apps are picked by device and need, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A meeting-notes app records a call or a meeting, writes a transcript and then a summary with notes or action items. “Local” means the app does that work on your own computer or phone instead of a web service, while “bot-free” only means that no recorder joins the call. Some apps also offer optional online engines, so check the Runs column.` },
         ],
         items: [
           `Free app for most people: ${reviewLink('yogurt', 'en')} (Mac, Windows, Linux).`,
           `Summaries with a local Ollama model: ${reviewLink('meetily', 'en')} (Windows, Mac, Linux) or ${reviewLink('stenoai', 'en')} (Apple Silicon Mac). Your own notes plus a summary: ${reviewLink('anarlog', 'en')}.`,
+          `Notes your coding agent can search through MCP: ${reviewLink('ghosty-notes', 'en')}.`,
           `Paid: ${reviewLink('talat', 'en')} (Mac and Windows, one-time option) and ${reviewLink('viska', 'en')} (iPhone and Android, one-time purchase). Mixed: ${reviewLink('clearminutes', 'en')} (iPhone, Mac, Windows, free plan with a monthly cap on AI summaries).`,
           `Self-hosted for a team: ${reviewLink('diariz', 'en')} (Docker, speaker labels).`,
           `Dictation (typing by voice) and plain recordings are different jobs and have their own lists: see the [dictation list](/power-local-llm/best-offline-dictation-apps) and the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).`,
@@ -541,6 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Free app on a Mac, Windows PC or Linux computer:** ${reviewLink('yogurt', 'en')}.`,
           `**Windows, Mac or Linux with a local Ollama model for summaries:** ${reviewLink('meetily', 'en')}. **Apple Silicon Mac, free:** ${reviewLink('stenoai', 'en')}.`,
+          `**Meeting notes your coding agent can search:** ${reviewLink('ghosty-notes', 'en')} describes a built-in MCP server, free on every plan, for Claude Code, Cursor (now Grok Build) or Codex.`,
           `**You type your own notes during the call:** ${reviewLink('anarlog', 'en')}.`,
           `**Mac or Windows, paid with a one-time option:** ${reviewLink('talat', 'en')}.`,
           `**iPhone with a Mac or Windows app:** ${reviewLink('clearminutes', 'en')}. **iPhone or Android, one-time purchase:** ${reviewLink('viska', 'en')}.`,
@@ -620,9 +659,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a one-click desktop app, because setup is a Docker Compose install, the [README](https://github.com/kenhayward/Diariz) lists the NVIDIA Container Toolkit for the transcription worker and the [site](https://diariz.app) says it runs on a GPU or CPU. Summary text goes to whichever model endpoint you configure, so a hosted one would receive it.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: Free Recorder With a Built-In MCP Server for Coding Agents`,
+        content: [
+          `**Ghosty Notes is a Mac note-taker that, according to [its site](https://ghostynotes.app), records the call’s audio and your microphone with no bot and transcribes on the Mac with a built-in Parakeet model.** The site lists Apple silicon (M1 or later), says notes are plain Markdown files in a folder you choose, and describes a built-in MCP server, free on every plan, that lets Claude Code, Cursor (now Grok Build) or Codex search your meetings.`,
+          `${factsLine('ghosty-notes', 'en', LABELS.en)}`,
+          `Skip it if you want summaries without setup, open source or a Windows PC: the [site](https://ghostynotes.app) says summaries need a model you connect, such as LM Studio, Ollama or your own API key, it shows no source code or licence, and its pricing page says there is no Windows build yet. It lists a free plan with no account and a paid Pro plan that adds Google and Outlook calendar sync.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -706,8 +754,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server`,
-      description: `Eight local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.`,
+      headline: `Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server`,
+      description: `Nine local AI meeting notes apps that record, transcribe and summarize on your own device: Yogurt, Meetily, StenoAI and more. Price, platforms, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -727,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -739,11 +787,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Apps für Meeting-Notizen: 8 Empfehlungen für Mac, Windows, Smartphone und Server`,
+    title: `Beste lokale KI-Apps für Meeting-Notizen: 9 Empfehlungen für Mac, Windows, Smartphone und Server`,
     seoTitle: `Beste lokale KI-Apps für Meeting-Notizen: Mac und Windows`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: ${reviewLink('yogurt', 'de')}, ${reviewLink('meetily', 'de')}, ${reviewLink('stenoai', 'de')}, ${reviewLink('anarlog', 'de')}, ${reviewLink('talat', 'de')}, ${reviewLink('clearminutes', 'de')}, ${reviewLink('viska', 'de')} und ${reviewLink('diariz', 'de')}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/de/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Meeting-Notizen auf.`,
-    metaDescription: `Acht lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.`,
-    twitterDescription: `Welche Meeting-App passt zu Ihnen? Acht Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: ${reviewLink('yogurt', 'de')}, ${reviewLink('meetily', 'de')}, ${reviewLink('stenoai', 'de')}, ${reviewLink('anarlog', 'de')}, ${reviewLink('talat', 'de')}, ${reviewLink('clearminutes', 'de')}, ${reviewLink('viska', 'de')}, ${reviewLink('diariz', 'de')} und ${reviewLink('ghosty-notes', 'de')}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/de/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Meeting-Notizen auf.`,
+    metaDescription: `Neun lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.`,
+    twitterDescription: `Welche Meeting-App passt zu Ihnen? Neun Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die Meetings, Telefonate und Interviews aufnehmen und ein Transkript samt Zusammenfassung erhalten möchten, ohne die Audiodatei an einen Cloud-Notizdienst zu schicken`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -785,7 +833,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Aufnahme-App für iPhone und iPad mit Mac- und Windows-Apps`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: Kostenpflichtige iPhone- und Android-App mit Einmalpreis`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: Selbst gehosteter Server für Teams mit Sprecherkennzeichnung`, anchor: 'pick-diariz' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: Kostenloser Recorder mit eingebautem MCP-Server für Coding-Agenten`, anchor: 'pick-ghosty-notes' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Gerät, Ausführungsort und gewünschtem Ergebnis wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Apps für Meeting-Notizen im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -800,12 +849,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Eine Meeting-App nimmt ein Gespräch oder eine Besprechung auf, schreibt ein Transkript und danach eine Zusammenfassung mit Notizen oder Aufgaben. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt statt in einem Webdienst, während „ohne Bot“ nur bedeutet, dass kein Aufnahmegerät dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
           `Kostenlose App für die meisten: ${reviewLink('yogurt', 'de')} (Mac, Windows, Linux).`,
           `Zusammenfassungen mit einem lokalen Ollama-Modell: ${reviewLink('meetily', 'de')} (Windows, Mac, Linux) oder ${reviewLink('stenoai', 'de')} (Mac mit Apple Silicon). Eigene Notizen plus Zusammenfassung: ${reviewLink('anarlog', 'de')}.`,
+          `Notizen, die Ihr Coding-Agent per MCP durchsuchen kann: ${reviewLink('ghosty-notes', 'de')}.`,
           `Kostenpflichtig: ${reviewLink('talat', 'de')} (Mac und Windows, Einmalkauf-Option) und ${reviewLink('viska', 'de')} (iPhone und Android, Einmalkauf). Gemischt: ${reviewLink('clearminutes', 'de')} (iPhone, Mac, Windows, kostenloser Tarif mit monatlicher Obergrenze für KI-Zusammenfassungen).`,
           `Selbst gehostet für ein Team: ${reviewLink('diariz', 'de')} (Docker, Sprecherkennzeichnung).`,
           `Diktieren (Tippen per Sprache) und reine Aufnahmen sind andere Aufgaben und haben eigene Listen: siehe die [Diktier-Liste](/de/power-local-llm/best-offline-dictation-apps) und die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).`,
@@ -818,6 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Kostenlose App für Mac, Windows-PC oder Linux-Rechner:** ${reviewLink('yogurt', 'de')}.`,
           `**Windows, Mac oder Linux mit einem lokalen Ollama-Modell für Zusammenfassungen:** ${reviewLink('meetily', 'de')}. **Mac mit Apple Silicon, kostenlos:** ${reviewLink('stenoai', 'de')}.`,
+          `**Meeting-Notizen, die Ihr Coding-Agent durchsuchen kann:** ${reviewLink('ghosty-notes', 'de')} beschreibt einen eingebauten MCP-Server, in jedem Tarif kostenlos, für Claude Code, Cursor (jetzt Grok Build) oder Codex.`,
           `**Sie schreiben während des Gesprächs eigene Notizen:** ${reviewLink('anarlog', 'de')}.`,
           `**Mac oder Windows, kostenpflichtig mit Einmalkauf-Option:** ${reviewLink('talat', 'de')}.`,
           `**iPhone mit Mac- oder Windows-App:** ${reviewLink('clearminutes', 'de')}. **iPhone oder Android, Einmalkauf:** ${reviewLink('viska', 'de')}.`,
@@ -897,9 +948,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine Desktop-App mit einem Klick wollen, denn die Einrichtung ist eine Docker-Compose-Installation, die [README](https://github.com/kenhayward/Diariz) nennt für den Transkriptions-Worker das NVIDIA Container Toolkit, und die [Website](https://diariz.app) sagt, es laufe auf GPU oder CPU. Der Text der Zusammenfassung geht an den Modell-Endpunkt, den Sie einstellen; ein gehosteter Endpunkt würde ihn also erhalten.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: Kostenloser Recorder mit eingebautem MCP-Server für Coding-Agenten`,
+        content: [
+          `**Ghosty Notes ist ein Mac-Notizprogramm, das laut [seiner Website](https://ghostynotes.app) den Ton des Gesprächs und Ihr Mikrofon ohne Bot aufnimmt und mit einem eingebauten Parakeet-Modell auf dem Mac transkribiert.** Die Website nennt Apple Silicon (M1 oder neuer), sagt, dass die Notizen einfache Markdown-Dateien in einem Ordner Ihrer Wahl sind, und beschreibt einen eingebauten MCP-Server, in jedem Tarif kostenlos, mit dem Claude Code, Cursor (jetzt Grok Build) oder Codex Ihre Meetings durchsuchen können.`,
+          `${factsLine('ghosty-notes', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Zusammenfassungen ohne Einrichtung, Open Source oder einen Windows-PC wollen: Laut [Website](https://ghostynotes.app) brauchen Zusammenfassungen ein Modell, das Sie selbst anbinden, etwa LM Studio, Ollama oder einen eigenen API-Schlüssel; sie zeigt weder Quellcode noch Lizenz, und die Preisseite sagt, dass es noch keinen Windows-Build gibt. Sie nennt einen kostenlosen Tarif ohne Konto und einen bezahlten Pro-Tarif, der Google- und Outlook-Kalender-Sync ergänzt.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -926,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `So haben wir ausgewählt`,
         content: [
           `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Rezension daher nicht widersprechen.`,
-          `Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit, Geschwindigkeit oder Qualität der Zusammenfassungen.`,
+          `Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und mneun deshalb keine Aussage zu Genauigkeit, Geschwindigkeit oder Qualität der Zusammenfassungen.`,
           `Eine App erscheint nur mit eigener PromptQuorum-Rezension; Notiz-Funktionen, die in Videokonferenz-Software eingebaut sind, stehen nicht im Verzeichnis und werden hier nicht behandelt. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
         ],
       },
@@ -983,8 +1043,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Apps für Meeting-Notizen: 8 Empfehlungen für Mac, Windows, Smartphone und Server`,
-      description: `Acht lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.`,
+      headline: `Beste lokale KI-Apps für Meeting-Notizen: 9 Empfehlungen für Mac, Windows, Smartphone und Server`,
+      description: `Neun lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1004,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Apps für Meeting-Notizen: 8 Empfehlungen für Mac, Windows, Smartphone und Server`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Apps für Meeting-Notizen: 9 Empfehlungen für Mac, Windows, Smartphone und Server`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -1016,11 +1076,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications d’IA locale pour notes de réunion : 8 choix pour Mac, Windows, mobile et serveur`,
+    title: `Meilleures applications d’IA locale pour notes de réunion : 9 choix pour Mac, Windows, mobile et serveur`,
     seoTitle: `Meilleures applis d’IA locale pour notes de réunion`,
-    intro: `Huit applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : ${reviewLink('yogurt', 'fr')}, ${reviewLink('meetily', 'fr')}, ${reviewLink('stenoai', 'fr')}, ${reviewLink('anarlog', 'fr')}, ${reviewLink('talat', 'fr')}, ${reviewLink('clearminutes', 'fr')}, ${reviewLink('viska', 'fr')} et ${reviewLink('diariz', 'fr')}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/fr/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/fr/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les ${N} applications portant l’étiquette notes de réunion.`,
-    metaDescription: `Huit applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.`,
-    twitterDescription: `Quelle application de notes de réunion choisir ? Huit applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.`,
+    intro: `Neuf applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : ${reviewLink('yogurt', 'fr')}, ${reviewLink('meetily', 'fr')}, ${reviewLink('stenoai', 'fr')}, ${reviewLink('anarlog', 'fr')}, ${reviewLink('talat', 'fr')}, ${reviewLink('clearminutes', 'fr')}, ${reviewLink('viska', 'fr')}, ${reviewLink('diariz', 'fr')} et ${reviewLink('ghosty-notes', 'fr')}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/fr/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/fr/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les ${N} applications portant l’étiquette notes de réunion.`,
+    metaDescription: `Neuf applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.`,
+    twitterDescription: `Quelle application de notes de réunion choisir ? Neuf applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.`,
     audience: `Les personnes qui veulent enregistrer des réunions, des appels et des entretiens et obtenir une transcription et un résumé sans envoyer l’audio à un service de prise de notes dans le cloud`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1062,7 +1122,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Enregistreur pour iPhone et iPad avec applications Mac et Windows`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: Application payante iPhone et Android à prix unique`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: Serveur auto-hébergé pour équipes avec étiquettes de locuteurs`, anchor: 'pick-diariz' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: Enregistreur gratuit avec serveur MCP intégré pour agents de code`, anchor: 'pick-ghosty-notes' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon l’appareil, le lieu d’exécution et le résultat attendu`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de notes de réunion du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1077,12 +1138,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Une application de notes de réunion enregistre un appel ou une réunion, produit une transcription, puis un résumé avec des notes ou des actions à mener. « Local » signifie que l’application fait ce travail sur votre propre ordinateur ou téléphone plutôt que sur un service web, alors que « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applications proposent aussi des moteurs en ligne en option ; vérifiez donc la colonne Exécution.` },
         ],
         items: [
           `Application gratuite pour la plupart des gens : ${reviewLink('yogurt', 'fr')} (Mac, Windows, Linux).`,
           `Résumés avec un modèle Ollama local : ${reviewLink('meetily', 'fr')} (Windows, Mac, Linux) ou ${reviewLink('stenoai', 'fr')} (Mac Apple Silicon). Vos propres notes plus un résumé : ${reviewLink('anarlog', 'fr')}.`,
+          `Des notes que votre agent de code peut consulter via MCP : ${reviewLink('ghosty-notes', 'fr')}.`,
           `Payant : ${reviewLink('talat', 'fr')} (Mac et Windows, option d’achat unique) et ${reviewLink('viska', 'fr')} (iPhone et Android, achat unique). Mixte : ${reviewLink('clearminutes', 'fr')} (iPhone, Mac, Windows, formule gratuite avec plafond mensuel de résumés par IA).`,
           `Auto-hébergé pour une équipe : ${reviewLink('diariz', 'fr')} (Docker, étiquettes de locuteurs).`,
           `La dictée (taper par la voix) et les simples enregistrements sont d’autres tâches et ont leurs propres listes : voir la [liste des applications de dictée](/fr/power-local-llm/best-offline-dictation-apps) et la [liste de transcription audio](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
@@ -1095,6 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Application gratuite sur Mac, PC Windows ou ordinateur Linux :** ${reviewLink('yogurt', 'fr')}.`,
           `**Windows, Mac ou Linux avec un modèle Ollama local pour les résumés :** ${reviewLink('meetily', 'fr')}. **Mac Apple Silicon, gratuit :** ${reviewLink('stenoai', 'fr')}.`,
+          `**Des notes de réunion que votre agent de code peut consulter :** ${reviewLink('ghosty-notes', 'fr')} décrit un serveur MCP intégré, gratuit avec toutes les offres, pour Claude Code, Cursor (maintenant Grok Build) ou Codex.`,
           `**Vous écrivez vos propres notes pendant l’appel :** ${reviewLink('anarlog', 'fr')}.`,
           `**Mac ou Windows, payant avec option d’achat unique :** ${reviewLink('talat', 'fr')}.`,
           `**iPhone avec une application Mac ou Windows :** ${reviewLink('clearminutes', 'fr')}. **iPhone ou Android, achat unique :** ${reviewLink('viska', 'fr')}.`,
@@ -1174,9 +1237,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une application de bureau en un clic, car l’installation passe par Docker Compose, le [README](https://github.com/kenhayward/Diariz) indique le NVIDIA Container Toolkit pour le worker de transcription et le [site](https://diariz.app) annonce un fonctionnement sur GPU ou CPU. Le texte du résumé part vers le point d’accès de modèle que vous configurez ; un point d’accès hébergé le recevrait donc.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: Enregistreur gratuit avec serveur MCP intégré pour agents de code`,
+        content: [
+          `**Ghosty Notes est un outil de notes pour Mac qui, selon [son site](https://ghostynotes.app), enregistre le son de l’appel et votre microphone sans robot et transcrit sur le Mac avec un modèle Parakeet intégré.** Le site indique Apple silicon (M1 ou plus récent), dit que les notes sont de simples fichiers Markdown dans un dossier de votre choix, et décrit un serveur MCP intégré, gratuit avec toutes les offres, qui permet à Claude Code, Cursor (maintenant Grok Build) ou Codex de chercher dans vos réunions.`,
+          `${factsLine('ghosty-notes', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez des résumés sans configuration, du code ouvert ou un PC Windows : d’après le [site](https://ghostynotes.app), les résumés demandent un modèle que vous connectez, comme LM Studio, Ollama ou votre propre clé d’API ; il ne montre ni code source ni licence, et la page des tarifs dit qu’il n’existe pas encore de version Windows. Il indique une offre gratuite sans compte et une offre Pro payante qui ajoute la synchronisation des agendas Google et Outlook.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1260,8 +1332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications d’IA locale pour notes de réunion : 8 choix pour Mac, Windows, mobile et serveur`,
-      description: `Huit applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.`,
+      headline: `Meilleures applications d’IA locale pour notes de réunion : 9 choix pour Mac, Windows, mobile et serveur`,
+      description: `Neuf applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1281,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications d’IA locale pour notes de réunion : 8 choix pour Mac, Windows, mobile et serveur`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications d’IA locale pour notes de réunion : 9 choix pour Mac, Windows, mobile et serveur`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -1293,11 +1365,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `ローカルAI議事録アプリのおすすめ8選：Mac・Windows・スマホ・サーバー向け`,
-    seoTitle: `ローカルAI議事録アプリのおすすめ8選｜Mac・Windows`,
-    intro: `会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の8つのアプリでほぼカバーできます。${reviewLink('yogurt', 'ja')}、${reviewLink('meetily', 'ja')}、${reviewLink('stenoai', 'ja')}、${reviewLink('anarlog', 'ja')}、${reviewLink('talat', 'ja')}、${reviewLink('clearminutes', 'ja')}、${reviewLink('viska', 'ja')}、${reviewLink('diariz', 'ja')}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた${N}個のアプリすべてを掲載しています。`,
-    metaDescription: `会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ8選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。`,
-    twitterDescription: `どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する8つのアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。`,
+    title: `ローカルAI議事録アプリのおすすめ9選：Mac・Windows・スマホ・サーバー向け`,
+    seoTitle: `ローカルAI議事録アプリのおすすめ9選｜Mac・Windows`,
+    intro: `会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の9つのアプリでほぼカバーできます。${reviewLink('yogurt', 'ja')}、${reviewLink('meetily', 'ja')}、${reviewLink('stenoai', 'ja')}、${reviewLink('anarlog', 'ja')}、${reviewLink('talat', 'ja')}、${reviewLink('clearminutes', 'ja')}、${reviewLink('viska', 'ja')}、${reviewLink('diariz', 'ja')}、${reviewLink('ghosty-notes', 'ja')}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた${N}個のアプリすべてを掲載しています。`,
+    metaDescription: `会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ9選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。`,
+    twitterDescription: `どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する9つのアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。`,
     audience: `会議、通話、インタビューを録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たい人`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1339,7 +1411,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: MacとWindowsのアプリも備えたiPhone・iPad向けレコーダー`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: 買い切り価格のiPhone・Android向け有料アプリ`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: 話者ラベル付きでチームが使えるセルフホストのサーバー`, anchor: 'pick-diariz' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: コーディングエージェント向けMCPサーバーを内蔵した無料レコーダー`, anchor: 'pick-ghosty-notes' },
+      { label: `9つの候補の比較`, anchor: 'picks-table' },
       { label: `端末、動作する場所、得たい成果物で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の議事録アプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1354,12 +1427,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `端末と用途別に選んだ議事録アプリ8つです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `端末と用途別に選んだ議事録アプリ9つです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `議事録アプリは、通話や会議を録音して文字起こしを作り、そのあとメモや対応事項を含む要約を作ります。「ローカル」とは、アプリがその作業をWebサービスではなく自分のパソコンやスマホで行うことです。「ボットなし」は、録音用のボットが通話に参加しないという意味にすぎません。一部のアプリはオンラインのエンジンも任意で使えるため、「動作環境」列を確認してください。` },
         ],
         items: [
           `ほとんどの人に向く無料アプリ：${reviewLink('yogurt', 'ja')}（Mac、Windows、Linux）。`,
           `ローカルのOllamaモデルで要約：${reviewLink('meetily', 'ja')}（Windows、Mac、Linux）または ${reviewLink('stenoai', 'ja')}（Apple Silicon搭載Mac）。自分のメモに要約を足したい場合：${reviewLink('anarlog', 'ja')}。`,
+          `コーディングエージェントがMCPで検索できるノート：${reviewLink('ghosty-notes', 'ja')}。`,
           `有料：${reviewLink('talat', 'ja')}（MacとWindows、買い切りの選択肢あり）と ${reviewLink('viska', 'ja')}（iPhoneとAndroid、買い切り）。混在型：${reviewLink('clearminutes', 'ja')}（iPhone、Mac、Windows、無料プランはAI要約に月ごとの上限あり）。`,
           `チーム向けセルフホスト：${reviewLink('diariz', 'ja')}（Docker、話者ラベル）。`,
           `音声入力（声で文字を打つこと）と単なる録音の文字起こしは別の用途で、それぞれ専用のリストがあります。[音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps)と[音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。`,
@@ -1372,6 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Mac、Windows、Linuxで使える無料アプリ：**${reviewLink('yogurt', 'ja')}。`,
           `**ローカルのOllamaモデルで要約するWindows、Mac、Linux向け：**${reviewLink('meetily', 'ja')}。**Apple Silicon搭載Macで無料：**${reviewLink('stenoai', 'ja')}。`,
+          `**コーディングエージェントが検索できる議事録：** ${reviewLink('ghosty-notes', 'ja')}は、全プラン無料の内蔵MCPサーバーを備え、Claude Code、Cursor（現 Grok Build）、Codexに対応すると説明されています。`,
           `**通話中に自分でメモを取る：**${reviewLink('anarlog', 'ja')}。`,
           `**MacまたはWindowsで、買い切りの選択肢がある有料アプリ：**${reviewLink('talat', 'ja')}。`,
           `**MacやWindowsのアプリもあるiPhone向け：**${reviewLink('clearminutes', 'ja')}。**iPhoneまたはAndroidで買い切り：**${reviewLink('viska', 'ja')}。`,
@@ -1451,9 +1526,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ワンクリックで使えるデスクトップアプリを求める場合は向きません。セットアップはDocker Composeによるインストールで、[README](https://github.com/kenhayward/Diariz)は文字起こしのワーカーにNVIDIA Container Toolkitを挙げ、[サイト](https://diariz.app)はGPUまたはCPUで動作するとしています。要約のテキストは設定したモデルのエンドポイントに送られるため、ホスト型のエンドポイントなら、そこに届きます。`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: コーディングエージェント向けMCPサーバーを内蔵した無料レコーダー`,
+        content: [
+          `**Ghosty Notesは、[公式サイト](https://ghostynotes.app)によると、ボットなしで通話の音声とマイクを録音し、内蔵のParakeetモデルでMac上で文字起こしするMac向けノートアプリです。** サイトにはApple Silicon（M1以降）と記載され、ノートは選んだフォルダ内の通常のMarkdownファイルで、全プランで無料の内蔵MCPサーバーによりClaude Code、Cursor（現 Grok Build）、Codexから会議を検索できると説明されています。`,
+          `${factsLine('ghosty-notes', 'ja', LABELS.ja)}`,
+          `設定なしで要約したい方、オープンソースを求める方、Windows PCで使いたい方には向きません。[サイト](https://ghostynotes.app)によると、要約にはLM Studio、Ollama、自分のAPIキーなど自分で接続するモデルが必要で、ソースコードもライセンスも示されておらず、料金ページにはWindows版はまだないとあります。アカウント不要の無料プランと、GoogleとOutlookのカレンダー同期を加える有料のProプランが記載されています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `9つの候補の比較`,
         content: `行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1537,8 +1621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAI議事録アプリのおすすめ8選：Mac・Windows・スマホ・サーバー向け`,
-      description: `会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ8選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。`,
+      headline: `ローカルAI議事録アプリのおすすめ9選：Mac・Windows・スマホ・サーバー向け`,
+      description: `会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ9選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1558,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAI議事録アプリのおすすめ8選：Mac・Windows・スマホ・サーバー向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAI議事録アプリのおすすめ9選：Mac・Windows・スマホ・サーバー向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -1570,11 +1654,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的8款精选`,
+    title: `本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的9款精选`,
     seoTitle: `本地AI会议纪要应用推荐：Mac、Windows、手机`,
-    intro: `要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这8款应用覆盖：${reviewLink('yogurt', 'zh')}、${reviewLink('meetily', 'zh')}、${reviewLink('stenoai', 'zh')}、${reviewLink('anarlog', 'zh')}、${reviewLink('talat', 'zh')}、${reviewLink('clearminutes', 'zh')}、${reviewLink('viska', 'zh')} 和 ${reviewLink('diariz', 'zh')}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/zh/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/zh/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 ${N} 款应用。`,
-    metaDescription: `8款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。`,
-    twitterDescription: `该选哪款会议纪要应用？8款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。`,
+    intro: `要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这9款应用覆盖：${reviewLink('yogurt', 'zh')}、${reviewLink('meetily', 'zh')}、${reviewLink('stenoai', 'zh')}、${reviewLink('anarlog', 'zh')}、${reviewLink('talat', 'zh')}、${reviewLink('clearminutes', 'zh')}、${reviewLink('viska', 'zh')}、${reviewLink('diariz', 'zh')} 和 ${reviewLink('ghosty-notes', 'zh')}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/zh/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/zh/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 ${N} 款应用。`,
+    metaDescription: `9款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。`,
+    twitterDescription: `该选哪款会议纪要应用？9款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。`,
     audience: `想录下会议、通话和访谈，并得到转写与总结，又不想把音频上传到云端记录服务的人`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1616,7 +1700,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: 带 Mac 和 Windows 应用的 iPhone 与 iPad 录音应用`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: 一次性买断的 iPhone 和安卓付费应用`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: 带说话人标签、面向团队的自托管服务器`, anchor: 'pick-diariz' },
-      { label: `8款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: 内置 MCP 服务器、面向编程助手的免费录制工具`, anchor: 'pick-ghosty-notes' },
+      { label: `9款推荐应用对比`, anchor: 'picks-table' },
       { label: `按设备、运行位置和想拿到的成果来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款会议纪要应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1631,12 +1716,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按设备和需求挑出的8款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按设备和需求挑出的9款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `会议纪要应用会录下一次通话或会议，先生成转写，再生成带笔记或待办事项的总结。“本地”指应用在你自己的电脑或手机上完成这些工作，而不是交给网络服务；“不拉机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，请留意“运行方式”一列。` },
         ],
         items: [
           `适合大多数人的免费应用：${reviewLink('yogurt', 'zh')}（Mac、Windows、Linux）。`,
           `用本地 Ollama 模型生成总结：${reviewLink('meetily', 'zh')}（Windows、Mac、Linux）或 ${reviewLink('stenoai', 'zh')}（Apple Silicon Mac）。自己的笔记加总结：${reviewLink('anarlog', 'zh')}。`,
+          `编程助手可通过 MCP 检索的笔记：${reviewLink('ghosty-notes', 'zh')}。`,
           `付费：${reviewLink('talat', 'zh')}（Mac 和 Windows，提供一次性买断选项）和 ${reviewLink('viska', 'zh')}（iPhone 和安卓，一次性买断）。混合型：${reviewLink('clearminutes', 'zh')}（iPhone、Mac、Windows，免费计划对 AI 总结设有每月上限）。`,
           `团队自托管：${reviewLink('diariz', 'zh')}（Docker，带说话人标签）。`,
           `听写（用语音输入文字）和单纯的录音转写是另外的任务，各有专门的清单：请看[听写应用清单](/zh/power-local-llm/best-offline-dictation-apps)和[语音转文字应用清单](/zh/power-local-llm/best-offline-speech-to-text-apps)。`,
@@ -1649,6 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Mac、Windows 电脑或 Linux 电脑上的免费应用：**${reviewLink('yogurt', 'zh')}。`,
           `**Windows、Mac 或 Linux，用本地 Ollama 模型生成总结：**${reviewLink('meetily', 'zh')}。**Apple Silicon Mac，免费：**${reviewLink('stenoai', 'zh')}。`,
+          `**编程助手可检索的会议笔记：** ${reviewLink('ghosty-notes', 'zh')} 介绍了所有套餐免费的内置 MCP 服务器，可用于 Claude Code、Cursor（现为 Grok Build）或 Codex。`,
           `**通话中自己动手记笔记：**${reviewLink('anarlog', 'zh')}。`,
           `**Mac 或 Windows，付费且提供一次性买断选项：**${reviewLink('talat', 'zh')}。`,
           `**同时有 Mac 或 Windows 应用的 iPhone 方案：**${reviewLink('clearminutes', 'zh')}。**iPhone 或安卓，一次性买断：**${reviewLink('viska', 'zh')}。`,
@@ -1728,9 +1815,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要一键安装的桌面应用，就不太合适，因为部署方式是 Docker Compose，[README](https://github.com/kenhayward/Diariz) 为转写 worker 列出了 NVIDIA Container Toolkit，而[官网](https://diariz.app)称它可在 GPU 或 CPU 上运行。总结文本会发往你配置的模型端点，所以托管型端点会收到这些文本。`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: 内置 MCP 服务器、面向编程助手的免费录制工具`,
+        content: [
+          `**Ghosty Notes 是一款 Mac 笔记应用，据[其网站](https://ghostynotes.app)介绍，它无需机器人即可录制通话音频和你的麦克风，并用内置的 Parakeet 模型在 Mac 上转写。** 网站列出 Apple 芯片（M1 或更新），称笔记是你所选文件夹中的普通 Markdown 文件，并介绍了所有套餐免费的内置 MCP 服务器，可让 Claude Code、Cursor（现为 Grok Build）或 Codex 检索你的会议。`,
+          `${factsLine('ghosty-notes', 'zh', LABELS.zh)}`,
+          `如果你想要免设置的摘要、开源软件或 Windows 电脑，请跳过：据[网站](https://ghostynotes.app)，摘要需要你自己连接模型，例如 LM Studio、Ollama 或你自己的 API 密钥；网站未显示源代码或许可证，定价页称目前还没有 Windows 版本。网站列出无需账号的免费版，以及增加 Google 和 Outlook 日历同步的付费 Pro 版。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐应用对比`,
+        title: `9款推荐应用对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1814,8 +1910,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的8款精选`,
-      description: `8款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。`,
+      headline: `本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的9款精选`,
+      description: `9款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1835,7 +1931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的8款精选`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的9款精选`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -1847,11 +1943,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de IA local para notas de reuniones: 8 opciones para Mac, Windows, móvil y servidor`,
+    title: `Mejores apps de IA local para notas de reuniones: 9 opciones para Mac, Windows, móvil y servidor`,
     seoTitle: `Mejores apps de IA local para notas de reuniones`,
-    intro: `Ocho apps cubren las formas principales de grabar una reunión y obtener transcripción y resumen en tu propio equipo o móvil en lugar de en un servicio en la nube: ${reviewLink('yogurt', 'es')}, ${reviewLink('meetily', 'es')}, ${reviewLink('stenoai', 'es')}, ${reviewLink('anarlog', 'es')}, ${reviewLink('talat', 'es')}, ${reviewLink('clearminutes', 'es')}, ${reviewLink('viska', 'es')} y ${reviewLink('diariz', 'es')}. Esta lista es para reuniones, es decir, grabar una llamada o una sala y recibir notas; para escribir con la voz mira la [lista de dictado](/es/power-local-llm/best-offline-dictation-apps), y para convertir cualquier grabación en texto, la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las ${N} apps con la etiqueta notas de reuniones.`,
-    metaDescription: `Ocho apps de IA local que graban, transcriben y resumen tus reuniones en tu dispositivo: Yogurt, Meetily, StenoAI y más. Precio, plataformas y licencia.`,
-    twitterDescription: `¿Qué app de notas de reuniones elegir? Ocho apps que graban, transcriben y resumen reuniones en tu propio dispositivo, por plataforma y necesidad, con precio y licencia sacados de los registros.`,
+    intro: `Nueve apps cubren las formas principales de grabar una reunión y obtener transcripción y resumen en tu propio equipo o móvil en lugar de en un servicio en la nube: ${reviewLink('yogurt', 'es')}, ${reviewLink('meetily', 'es')}, ${reviewLink('stenoai', 'es')}, ${reviewLink('anarlog', 'es')}, ${reviewLink('talat', 'es')}, ${reviewLink('clearminutes', 'es')}, ${reviewLink('viska', 'es')}, ${reviewLink('diariz', 'es')} y ${reviewLink('ghosty-notes', 'es')}. Esta lista es para reuniones, es decir, grabar una llamada o una sala y recibir notas; para escribir con la voz mira la [lista de dictado](/es/power-local-llm/best-offline-dictation-apps), y para convertir cualquier grabación en texto, la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las ${N} apps con la etiqueta notas de reuniones.`,
+    metaDescription: `Nueve apps de IA local que graban, transcriben y resumen tus reuniones en tu dispositivo: Yogurt, Meetily, StenoAI y más. Precio, plataformas y licencia.`,
+    twitterDescription: `¿Qué app de notas de reuniones elegir? Nueve apps que graban, transcriben y resumen reuniones en tu propio dispositivo, por plataforma y necesidad, con precio y licencia sacados de los registros.`,
     audience: `Personas que quieren grabar reuniones, llamadas y entrevistas y obtener una transcripción y un resumen sin enviar el audio a un servicio de notas en la nube`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1893,7 +1989,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Grabadora para iPhone y iPad con apps para Mac y Windows`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: App de pago para iPhone y Android con precio único`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: Servidor autoalojado para equipos con etiquetas de hablante`, anchor: 'pick-diariz' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: Grabador gratuito con servidor MCP integrado para agentes de código`, anchor: 'pick-ghosty-notes' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según el dispositivo, dónde se ejecuta y qué quieres recibir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de notas de reuniones del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1908,12 +2005,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de notas de reuniones elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de notas de reuniones elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Una app de notas de reuniones graba una llamada o una reunión, escribe una transcripción y después un resumen con notas o tareas. «Local» significa que la app hace ese trabajo en tu propio equipo o móvil en lugar de en un servicio web, mientras que «sin bot» solo significa que ninguna grabadora se une a la llamada. Algunas apps ofrecen además motores en línea opcionales, así que revisa la columna Ejecución.` },
         ],
         items: [
           `App gratuita para la mayoría: ${reviewLink('yogurt', 'es')} (Mac, Windows, Linux).`,
           `Resúmenes con un modelo local de Ollama: ${reviewLink('meetily', 'es')} (Windows, Mac, Linux) o ${reviewLink('stenoai', 'es')} (Mac con Apple Silicon). Tus propias notas más un resumen: ${reviewLink('anarlog', 'es')}.`,
+          `Notas que tu agente de código puede consultar mediante MCP: ${reviewLink('ghosty-notes', 'es')}.`,
           `De pago: ${reviewLink('talat', 'es')} (Mac y Windows, opción de compra única) y ${reviewLink('viska', 'es')} (iPhone y Android, compra única). Mixta: ${reviewLink('clearminutes', 'es')} (iPhone, Mac, Windows, plan gratuito con tope mensual de resúmenes con IA).`,
           `Autoalojado para un equipo: ${reviewLink('diariz', 'es')} (Docker, etiquetas de hablante).`,
           `El dictado (escribir con la voz) y las grabaciones sueltas son otras tareas y tienen sus propias listas: mira la [lista de dictado](/es/power-local-llm/best-offline-dictation-apps) y la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).`,
@@ -1926,6 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**App gratuita en un Mac, un PC con Windows o un equipo Linux:** ${reviewLink('yogurt', 'es')}.`,
           `**Windows, Mac o Linux con un modelo local de Ollama para los resúmenes:** ${reviewLink('meetily', 'es')}. **Mac con Apple Silicon, gratis:** ${reviewLink('stenoai', 'es')}.`,
+          `**Notas de reuniones que tu agente de código puede consultar:** ${reviewLink('ghosty-notes', 'es')} describe un servidor MCP integrado, gratis en todos los planes, para Claude Code, Cursor (ahora Grok Build) o Codex.`,
           `**Escribes tus propias notas durante la llamada:** ${reviewLink('anarlog', 'es')}.`,
           `**Mac o Windows, de pago con opción de compra única:** ${reviewLink('talat', 'es')}.`,
           `**iPhone con una app para Mac o Windows:** ${reviewLink('clearminutes', 'es')}. **iPhone o Android, compra única:** ${reviewLink('viska', 'es')}.`,
@@ -2005,9 +2104,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres una app de escritorio con un clic, porque la instalación es con Docker Compose, el [README](https://github.com/kenhayward/Diariz) indica el NVIDIA Container Toolkit para el worker de transcripción y el [sitio web](https://diariz.app) dice que funciona con GPU o CPU. El texto del resumen va al endpoint de modelo que configures, así que uno alojado lo recibiría.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: Grabador gratuito con servidor MCP integrado para agentes de código`,
+        content: [
+          `**Ghosty Notes es una app de notas para Mac que, según [su web](https://ghostynotes.app), graba el audio de la llamada y tu micrófono sin bot y transcribe en el Mac con un modelo Parakeet integrado.** La web indica Apple silicon (M1 o posterior), dice que las notas son archivos Markdown sencillos en una carpeta que eliges y describe un servidor MCP integrado, gratis en todos los planes, con el que Claude Code, Cursor (ahora Grok Build) o Codex pueden buscar en tus reuniones.`,
+          `${factsLine('ghosty-notes', 'es', LABELS.es)}`,
+          `Descártala si quieres resúmenes sin configuración, código abierto o un PC con Windows: según la [web](https://ghostynotes.app), los resúmenes necesitan un modelo que conectas tú, como LM Studio, Ollama o tu propia clave de API; no muestra código fuente ni licencia, y su página de precios dice que aún no hay versión para Windows. Indica un plan gratuito sin cuenta y un plan Pro de pago que añade la sincronización de calendarios de Google y Outlook.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2091,8 +2199,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de IA local para notas de reuniones: 8 opciones para Mac, Windows, móvil y servidor`,
-      description: `Ocho apps de IA local que graban, transcriben y resumen tus reuniones en tu dispositivo: Yogurt, Meetily, StenoAI y más. Precio, plataformas y licencia.`,
+      headline: `Mejores apps de IA local para notas de reuniones: 9 opciones para Mac, Windows, móvil y servidor`,
+      description: `Nueve apps de IA local que graban, transcriben y resumen tus reuniones en tu dispositivo: Yogurt, Meetily, StenoAI y más. Precio, plataformas y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2112,7 +2220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de IA local para notas de reuniones: 8 opciones para Mac, Windows, móvil y servidor`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de IA local para notas de reuniones: 9 opciones para Mac, Windows, móvil y servidor`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -2124,11 +2232,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de IA local para atas de reunião: 8 opções para Mac, Windows, celular e servidor`,
-    seoTitle: `Melhores apps de IA local para atas de reunião: 8 opções`,
-    intro: `Oito apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: ${reviewLink('yogurt', 'pt')}, ${reviewLink('meetily', 'pt')}, ${reviewLink('stenoai', 'pt')}, ${reviewLink('anarlog', 'pt')}, ${reviewLink('talat', 'pt')}, ${reviewLink('clearminutes', 'pt')}, ${reviewLink('viska', 'pt')} e ${reviewLink('diariz', 'pt')}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/pt/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os ${N} apps com a etiqueta notas de reunião.`,
-    metaDescription: `Oito apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.`,
-    twitterDescription: `Qual app de notas de reunião escolher? Oito apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.`,
+    title: `Melhores apps de IA local para atas de reunião: 9 opções para Mac, Windows, celular e servidor`,
+    seoTitle: `Melhores apps de IA local para atas de reunião: 9 opções`,
+    intro: `Nove apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: ${reviewLink('yogurt', 'pt')}, ${reviewLink('meetily', 'pt')}, ${reviewLink('stenoai', 'pt')}, ${reviewLink('anarlog', 'pt')}, ${reviewLink('talat', 'pt')}, ${reviewLink('clearminutes', 'pt')}, ${reviewLink('viska', 'pt')}, ${reviewLink('diariz', 'pt')} e ${reviewLink('ghosty-notes', 'pt')}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/pt/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os ${N} apps com a etiqueta notas de reunião.`,
+    metaDescription: `Nove apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.`,
+    twitterDescription: `Qual app de notas de reunião escolher? Nove apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.`,
     audience: `Pessoas que querem gravar reuniões, chamadas e entrevistas e obter uma transcrição e um resumo sem enviar o áudio para um serviço de notas na nuvem`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2170,7 +2278,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Gravador para iPhone e iPad com apps para Mac e Windows`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: App pago para iPhone e Android com preço único`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: Servidor auto-hospedado para equipes com rótulos de falante`, anchor: 'pick-diariz' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: Gravador gratuito com servidor MCP integrado para agentes de código`, anchor: 'pick-ghosty-notes' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo dispositivo, pelo lugar onde roda e pelo que você quer receber`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de notas de reunião do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2185,12 +2294,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Um app de notas de reunião grava uma chamada ou uma reunião, escreve uma transcrição e depois um resumo com notas ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio computador ou celular em vez de em um serviço web, enquanto “sem bot” só significa que nenhum gravador entra na chamada. Alguns apps também oferecem mecanismos online opcionais, então confira a coluna Execução.` },
         ],
         items: [
           `App gratuito para a maioria: ${reviewLink('yogurt', 'pt')} (Mac, Windows, Linux).`,
           `Resumos com um modelo local do Ollama: ${reviewLink('meetily', 'pt')} (Windows, Mac, Linux) ou ${reviewLink('stenoai', 'pt')} (Mac com Apple Silicon). Suas próprias notas mais um resumo: ${reviewLink('anarlog', 'pt')}.`,
+          `Notas que seu agente de código pode consultar via MCP: ${reviewLink('ghosty-notes', 'pt')}.`,
           `Pagos: ${reviewLink('talat', 'pt')} (Mac e Windows, opção de compra única) e ${reviewLink('viska', 'pt')} (iPhone e Android, compra única). Misto: ${reviewLink('clearminutes', 'pt')} (iPhone, Mac, Windows, plano gratuito com limite mensal de resumos com IA).`,
           `Auto-hospedado para uma equipe: ${reviewLink('diariz', 'pt')} (Docker, rótulos de falante).`,
           `Ditado (digitar com a voz) e gravações avulsas são outras tarefas e têm listas próprias: veja a [lista de ditado](/pt/power-local-llm/best-offline-dictation-apps) e a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
@@ -2203,6 +2313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**App gratuito em um Mac, PC com Windows ou computador Linux:** ${reviewLink('yogurt', 'pt')}.`,
           `**Windows, Mac ou Linux com um modelo local do Ollama para os resumos:** ${reviewLink('meetily', 'pt')}. **Mac com Apple Silicon, grátis:** ${reviewLink('stenoai', 'pt')}.`,
+          `**Notas de reuniões que seu agente de código pode consultar:** ${reviewLink('ghosty-notes', 'pt')} descreve um servidor MCP integrado, gratuito em todos os planos, para Claude Code, Cursor (agora Grok Build) ou Codex.`,
           `**Você escreve as próprias notas durante a chamada:** ${reviewLink('anarlog', 'pt')}.`,
           `**Mac ou Windows, pago com opção de compra única:** ${reviewLink('talat', 'pt')}.`,
           `**iPhone com um app para Mac ou Windows:** ${reviewLink('clearminutes', 'pt')}. **iPhone ou Android, compra única:** ${reviewLink('viska', 'pt')}.`,
@@ -2282,9 +2393,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Fique de fora se quer um app de desktop de um clique, porque a instalação é com Docker Compose, o [README](https://github.com/kenhayward/Diariz) indica o NVIDIA Container Toolkit para o worker de transcrição e o [site](https://diariz.app) diz que roda em GPU ou CPU. O texto do resumo vai para o endpoint de modelo que você configurar, então um endpoint hospedado o receberia.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: Gravador gratuito com servidor MCP integrado para agentes de código`,
+        content: [
+          `**O Ghosty Notes é um app de notas para Mac que, segundo [o site](https://ghostynotes.app), grava o áudio da chamada e o seu microfone sem bot e transcreve no Mac com um modelo Parakeet integrado.** O site informa Apple silicon (M1 ou mais recente), diz que as notas são arquivos Markdown simples numa pasta que você escolhe e descreve um servidor MCP integrado, gratuito em todos os planos, com o qual Claude Code, Cursor (agora Grok Build) ou Codex podem pesquisar suas reuniões.`,
+          `${factsLine('ghosty-notes', 'pt', LABELS.pt)}`,
+          `Evite-o se quiser resumos sem configuração, código aberto ou um PC com Windows: segundo o [site](https://ghostynotes.app), os resumos exigem um modelo que você mesmo conecta, como LM Studio, Ollama ou sua própria chave de API; ele não mostra código-fonte nem licença, e a página de preços diz que ainda não há versão para Windows. Informa um plano gratuito sem conta e um plano Pro pago que acrescenta a sincronização das agendas do Google e do Outlook.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2368,8 +2488,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de IA local para atas de reunião: 8 opções para Mac, Windows, celular e servidor`,
-      description: `Oito apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.`,
+      headline: `Melhores apps de IA local para atas de reunião: 9 opções para Mac, Windows, celular e servidor`,
+      description: `Nove apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2389,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de IA local para atas de reunião: 8 opções para Mac, Windows, celular e servidor`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de IA local para atas de reunião: 9 opções para Mac, Windows, celular e servidor`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -2401,11 +2521,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة Mac وWindows والهاتف والخادم`,
+    title: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 9 خيارات لأجهزة Mac وWindows والهاتف والخادم`,
     seoTitle: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي`,
-    intro: `تغطي ثمانية تطبيقات أهم طرق تسجيل اجتماع والحصول على تفريغ وملخص على حاسوبك أو هاتفك بدلًا من خدمة سحابية: ${reviewLink('yogurt', 'ar')} و${reviewLink('meetily', 'ar')} و${reviewLink('stenoai', 'ar')} و${reviewLink('anarlog', 'ar')} و${reviewLink('talat', 'ar')} و${reviewLink('clearminutes', 'ar')} و${reviewLink('viska', 'ar')} و${reviewLink('diariz', 'ar')}. هذه القائمة للاجتماعات، أي تسجيل مكالمة أو قاعة اجتماع واستلام ملاحظات منها؛ وللكتابة بالصوت راجع [قائمة الإملاء](/ar/power-local-llm/best-offline-dictation-apps)، ولتحويل أي تسجيل إلى نص راجع [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بمحاضر الاجتماعات.`,
-    metaDescription: `ثمانية تطبيقات بالذكاء الاصطناعي المحلي تسجّل اجتماعاتك وتفرّغها وتلخّصها على جهازك: Yogurt وMeetily وStenoAI وغيرها. السعر والمنصات والترخيص.`,
-    twitterDescription: `أي تطبيق لمحاضر الاجتماعات تختار؟ ثمانية تطبيقات تسجّل الاجتماعات وتفرّغها وتلخّصها على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.`,
+    intro: `تغطي تسعة تطبيقات أهم طرق تسجيل اجتماع والحصول على تفريغ وملخص على حاسوبك أو هاتفك بدلًا من خدمة سحابية: ${reviewLink('yogurt', 'ar')} و${reviewLink('meetily', 'ar')} و${reviewLink('stenoai', 'ar')} و${reviewLink('anarlog', 'ar')} و${reviewLink('talat', 'ar')} و${reviewLink('clearminutes', 'ar')} و${reviewLink('viska', 'ar')} و${reviewLink('diariz', 'ar')} و${reviewLink('ghosty-notes', 'ar')}. هذه القائمة للاجتماعات، أي تسجيل مكالمة أو قاعة اجتماع واستلام ملاحظات منها؛ وللكتابة بالصوت راجع [قائمة الإملاء](/ar/power-local-llm/best-offline-dictation-apps)، ولتحويل أي تسجيل إلى نص راجع [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بمحاضر الاجتماعات.`,
+    metaDescription: `تسعة تطبيقات بالذكاء الاصطناعي المحلي تسجّل اجتماعاتك وتفرّغها وتلخّصها على جهازك: Yogurt وMeetily وStenoAI وغيرها. السعر والمنصات والترخيص.`,
+    twitterDescription: `أي تطبيق لمحاضر الاجتماعات تختار؟ تسعة تطبيقات تسجّل الاجتماعات وتفرّغها وتلخّصها على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `من يريدون تسجيل الاجتماعات والمكالمات والمقابلات والحصول على تفريغ وملخص دون إرسال الصوت إلى خدمة ملاحظات سحابية`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2447,7 +2567,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: مسجّل لأجهزة iPhone وiPad مع تطبيقين لنظامي Mac وWindows`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: تطبيق مدفوع لأجهزة iPhone وAndroid بسعر لمرة واحدة`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: خادم مستضاف ذاتيًا للفرق مع تمييز المتحدثين`, anchor: 'pick-diariz' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: مسجّل مجاني بخادم MCP مدمج لوكلاء البرمجة`, anchor: 'pick-ghosty-notes' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب الجهاز ومكان التشغيل والنتيجة التي تريدها`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات محاضر الاجتماعات في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2462,12 +2583,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات لمحاضر الاجتماعات اختيرت حسب الجهاز والحاجة، وقُرئ السعر والمنصات والترخيص من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات لمحاضر الاجتماعات اختيرت حسب الجهاز والحاجة، وقُرئ السعر والمنصات والترخيص من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `يسجّل تطبيق محاضر الاجتماعات مكالمة أو اجتماعًا، ثم يكتب تفريغًا، ثم ملخصًا يضم ملاحظات أو مهامّ. «محلي» تعني أن التطبيق يؤدي هذا العمل على حاسوبك أو هاتفك بدلًا من خدمة ويب، أما «بلا روبوت» فتعني فقط أن أي جهاز تسجيل لا ينضم إلى المكالمة. وتتيح بعض التطبيقات محركات اتصال اختيارية، لذا راجع عمود «التشغيل».` },
         ],
         items: [
           `تطبيق مجاني لمعظم الناس: ${reviewLink('yogurt', 'ar')} (Mac وWindows وLinux).`,
           `ملخصات بنموذج Ollama محلي: ${reviewLink('meetily', 'ar')} (Windows وMac وLinux) أو ${reviewLink('stenoai', 'ar')} (Mac بمعالج Apple Silicon). ملاحظاتك مع ملخص: ${reviewLink('anarlog', 'ar')}.`,
+          `ملاحظات يستطيع وكيل البرمجة لديك البحث فيها عبر MCP: ${reviewLink('ghosty-notes', 'ar')}.`,
           `مدفوع: ${reviewLink('talat', 'ar')} (Mac وWindows، مع خيار الشراء لمرة واحدة) و${reviewLink('viska', 'ar')} (iPhone وAndroid، شراء لمرة واحدة). مختلط: ${reviewLink('clearminutes', 'ar')} (iPhone وMac وWindows، والخطة المجانية لها حد شهري لملخصات الذكاء الاصطناعي).`,
           `استضافة ذاتية لفريق: ${reviewLink('diariz', 'ar')} (Docker، مع تمييز المتحدثين).`,
           `الإملاء (الكتابة بالصوت) وتفريغ التسجيلات المجردة مهمتان مختلفتان ولكل منهما قائمته: راجع [قائمة الإملاء](/ar/power-local-llm/best-offline-dictation-apps) و[قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps).`,
@@ -2480,6 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**تطبيق مجاني على Mac أو حاسوب Windows أو Linux:** ${reviewLink('yogurt', 'ar')}.`,
           `**Windows أو Mac أو Linux مع نموذج Ollama محلي للملخصات:** ${reviewLink('meetily', 'ar')}. **Mac بمعالج Apple Silicon مجانًا:** ${reviewLink('stenoai', 'ar')}.`,
+          `**ملاحظات اجتماعات يستطيع وكيل البرمجة لديك البحث فيها:** يصف ${reviewLink('ghosty-notes', 'ar')} خادم MCP مدمجًا مجانيًا في كل الخطط لـ Claude Code أو Cursor (الآن Grok Build) أو Codex.`,
           `**تدوّن ملاحظاتك بنفسك أثناء المكالمة:** ${reviewLink('anarlog', 'ar')}.`,
           `**Mac أو Windows، مدفوع مع خيار الشراء لمرة واحدة:** ${reviewLink('talat', 'ar')}.`,
           `**iPhone مع تطبيق لنظام Mac أو Windows:** ${reviewLink('clearminutes', 'ar')}. **iPhone أو Android، شراء لمرة واحدة:** ${reviewLink('viska', 'ar')}.`,
@@ -2559,9 +2682,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن أردت تطبيق سطح مكتب بنقرة واحدة، لأن الإعداد يتم بتثبيت Docker Compose ويذكر [README](https://github.com/kenhayward/Diariz) أداة NVIDIA Container Toolkit لعامل التفريغ، ويقول [الموقع](https://diariz.app) إنه يعمل على GPU أو CPU. ويُرسَل نص الملخص إلى نقطة نهاية النموذج التي تضبطها، فإن كانت مستضافة لدى طرف آخر استلمته.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: مسجّل مجاني بخادم MCP مدمج لوكلاء البرمجة`,
+        content: [
+          `**Ghosty Notes تطبيق ملاحظات لـ Mac يسجّل، بحسب [موقعه](https://ghostynotes.app)، صوت المكالمة وميكروفونك دون روبوت ويفرّغ الكلام على الجهاز بنموذج Parakeet مدمج.** يذكر الموقع شريحة Apple (M1 أو أحدث)، ويقول إن الملاحظات ملفات Markdown بسيطة في مجلد تختاره، ويصف خادم MCP مدمجًا مجانيًا في كل الخطط يتيح لـ Claude Code أو Cursor (الآن Grok Build) أو Codex البحث في اجتماعاتك.`,
+          `${factsLine('ghosty-notes', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا أردت ملخّصات دون إعداد أو مصدرًا مفتوحًا أو حاسوب Windows: بحسب [الموقع](https://ghostynotes.app) تحتاج الملخّصات إلى نموذج تربطه بنفسك مثل LM Studio أو Ollama أو مفتاح API خاص بك، ولا يعرض شيفرة مصدرية ولا ترخيصًا، وتقول صفحة الأسعار إنه لا توجد نسخة Windows بعد. ويذكر خطة مجانية بلا حساب وخطة Pro مدفوعة تضيف مزامنة تقويمي Google وOutlook.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. يفتح النقر على الاسم مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2645,8 +2777,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة Mac وWindows والهاتف والخادم`,
-      description: `ثمانية تطبيقات بالذكاء الاصطناعي المحلي تسجّل اجتماعاتك وتفرّغها وتلخّصها على جهازك: Yogurt وMeetily وStenoAI وغيرها. السعر والمنصات والترخيص.`,
+      headline: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 9 خيارات لأجهزة Mac وWindows والهاتف والخادم`,
+      description: `تسعة تطبيقات بالذكاء الاصطناعي المحلي تسجّل اجتماعاتك وتفرّغها وتلخّصها على جهازك: Yogurt وMeetily وStenoAI وغيرها. السعر والمنصات والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2666,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة Mac وWindows والهاتف والخادم`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 9 خيارات لأجهزة Mac وWindows والهاتف والخادم`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },
@@ -2678,11 +2810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 8선`,
-    seoTitle: `로컬 AI 회의록 앱 추천 8선: Mac·Windows·스마트폰`,
-    intro: `클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다. ${reviewLink('yogurt', 'ko')}, ${reviewLink('meetily', 'ko')}, ${reviewLink('stenoai', 'ko')}, ${reviewLink('anarlog', 'ko')}, ${reviewLink('talat', 'ko')}, ${reviewLink('clearminutes', 'ko')}, ${reviewLink('viska', 'ko')}, ${reviewLink('diariz', 'ko')}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/ko/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 ${N}개 앱을 모두 담았습니다.`,
-    metaDescription: `회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 8개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
-    twitterDescription: `어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 8개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 9선`,
+    seoTitle: `로컬 AI 회의록 앱 추천 9선: Mac·Windows·스마트폰`,
+    intro: `클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. ${reviewLink('yogurt', 'ko')}, ${reviewLink('meetily', 'ko')}, ${reviewLink('stenoai', 'ko')}, ${reviewLink('anarlog', 'ko')}, ${reviewLink('talat', 'ko')}, ${reviewLink('clearminutes', 'ko')}, ${reviewLink('viska', 'ko')}, ${reviewLink('diariz', 'ko')}, ${reviewLink('ghosty-notes', 'ko')}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/ko/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 ${N}개 앱을 모두 담았습니다.`,
+    metaDescription: `회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 9개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
+    twitterDescription: `어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 9개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `회의, 통화, 인터뷰를 녹음하고 오디오를 클라우드 메모 서비스에 보내지 않은 채 받아쓰기와 요약을 얻고 싶은 사람`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2724,7 +2856,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Mac·Windows 앱도 있는 iPhone·iPad용 녹음 앱`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('viska').name}: 1회 결제 가격의 iPhone·Android용 유료 앱`, anchor: 'pick-viska' },
       { label: `${toolOf('diariz').name}: 화자 구분을 갖춘 팀용 자체 호스팅 서버`, anchor: 'pick-diariz' },
-      { label: `추천 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('ghosty-notes').name}: 코딩 에이전트용 MCP 서버를 내장한 무료 녹음 앱`, anchor: 'pick-ghosty-notes' },
+      { label: `추천 9개 비교`, anchor: 'picks-table' },
       { label: `기기, 작동 위치, 얻고 싶은 결과로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 회의록 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2739,12 +2872,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `기기와 용도별로 고른 회의록 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `기기와 용도별로 고른 회의록 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `회의록 앱은 통화나 회의를 녹음해 받아쓰기를 만들고, 이어서 메모나 할 일이 담긴 요약을 만듭니다. "로컬"은 앱이 그 작업을 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 처리한다는 뜻이고, "봇 없음"은 녹음용 봇이 통화에 들어오지 않는다는 뜻일 뿐입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
           `대부분의 사용자에게 맞는 무료 앱: ${reviewLink('yogurt', 'ko')}(Mac, Windows, Linux).`,
           `로컬 Ollama 모델로 요약: ${reviewLink('meetily', 'ko')}(Windows, Mac, Linux) 또는 ${reviewLink('stenoai', 'ko')}(Apple Silicon Mac). 내 메모에 요약 더하기: ${reviewLink('anarlog', 'ko')}.`,
+          `코딩 에이전트가 MCP로 검색할 수 있는 노트: ${reviewLink('ghosty-notes', 'ko')}.`,
           `유료: ${reviewLink('talat', 'ko')}(Mac과 Windows, 1회 결제 옵션)와 ${reviewLink('viska', 'ko')}(iPhone과 Android, 1회 결제). 혼합형: ${reviewLink('clearminutes', 'ko')}(iPhone, Mac, Windows, 무료 플랜은 AI 요약에 월별 한도).`,
           `팀용 자체 호스팅: ${reviewLink('diariz', 'ko')}(Docker, 화자 구분).`,
           `받아쓰기(목소리로 입력)와 단순 녹음 받아쓰기는 다른 용도이며 각각 별도 목록이 있습니다. [받아쓰기 앱 목록](/ko/power-local-llm/best-offline-dictation-apps)과 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.`,
@@ -2757,6 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Mac, Windows PC, Linux 컴퓨터에서 쓰는 무료 앱:** ${reviewLink('yogurt', 'ko')}.`,
           `**로컬 Ollama 모델로 요약하는 Windows, Mac, Linux:** ${reviewLink('meetily', 'ko')}. **Apple Silicon Mac, 무료:** ${reviewLink('stenoai', 'ko')}.`,
+          `**코딩 에이전트가 검색할 수 있는 회의록:** ${reviewLink('ghosty-notes', 'ko')}는 모든 플랜에서 무료인 내장 MCP 서버를 Claude Code, Cursor(현 Grok Build), Codex용으로 제공한다고 설명합니다.`,
           `**통화 중에 직접 메모함:** ${reviewLink('anarlog', 'ko')}.`,
           `**Mac 또는 Windows, 1회 결제 옵션이 있는 유료 앱:** ${reviewLink('talat', 'ko')}.`,
           `**Mac이나 Windows 앱도 있는 iPhone용:** ${reviewLink('clearminutes', 'ko')}. **iPhone 또는 Android, 1회 결제:** ${reviewLink('viska', 'ko')}.`,
@@ -2836,9 +2971,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `한 번에 설치되는 데스크톱 앱을 원한다면 맞지 않습니다. 설치는 Docker Compose 방식이고, [README](https://github.com/kenhayward/Diariz)는 받아쓰기 worker에 NVIDIA Container Toolkit를 명시하며 [웹사이트](https://diariz.app)는 GPU 또는 CPU에서 실행된다고 밝힙니다. 요약 텍스트는 설정한 모델 엔드포인트로 전송되므로 호스팅형 엔드포인트라면 그곳이 받게 됩니다.`,
         ],
       },
+      pick_ghosty_notes: {
+        id: 'pick-ghosty-notes',
+        title: `${toolOf('ghosty-notes').name}: 코딩 에이전트용 MCP 서버를 내장한 무료 녹음 앱`,
+        content: [
+          `**Ghosty Notes는 [공식 사이트](https://ghostynotes.app)에 따르면 봇 없이 통화 오디오와 마이크를 녹음하고 내장 Parakeet 모델로 Mac에서 받아쓰는 Mac용 노트 앱입니다.** 사이트에는 Apple 실리콘(M1 이상)이 명시되어 있고, 노트는 선택한 폴더의 일반 Markdown 파일이며, 모든 플랜에서 무료인 내장 MCP 서버로 Claude Code, Cursor(현 Grok Build), Codex가 회의를 검색할 수 있다고 설명합니다.`,
+          `${factsLine('ghosty-notes', 'ko', LABELS.ko)}`,
+          `설정 없이 요약하고 싶거나, 오픈 소스를 원하거나, Windows PC에서 쓰려는 분에게는 맞지 않습니다. [사이트](https://ghostynotes.app)에 따르면 요약에는 LM Studio, Ollama, 본인의 API 키처럼 직접 연결하는 모델이 필요하고, 소스 코드와 라이선스는 보이지 않으며, 요금 페이지는 아직 Windows 빌드가 없다고 밝힙니다. 계정이 필요 없는 무료 플랜과 Google·Outlook 캘린더 동기화를 더하는 유료 Pro 플랜이 나와 있습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8개 비교`,
+        title: `추천 9개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2922,8 +3066,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 8선`,
-      description: `회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 8개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
+      headline: `로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 9선`,
+      description: `회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 9개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2943,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps' },
       ],
     },
   },

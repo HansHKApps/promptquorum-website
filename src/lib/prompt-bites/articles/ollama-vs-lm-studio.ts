@@ -180,6 +180,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama vs LM Studio in-depth comparison](/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/prompt-bites/jan-vs-lm-studio)',
           '[Best frontend for Ollama](/prompt-bites/best-frontend-for-ollama)',
+          '[Is LM Studio Safe? Privacy, Security Flaws and Settings](/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -327,6 +328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ausführlicher Vergleich Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio)',
           '[Jan vs. LM Studio](/de/prompt-bites/jan-vs-lm-studio)',
           '[Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama)',
+          '[Ist LM Studio sicher? Datenschutz, Lücken, Einstellungen](/de/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -474,6 +476,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Comparatif détaillé Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/fr/prompt-bites/jan-vs-lm-studio)',
           '[Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama)',
+          '[LM Studio est-il sûr ? Confidentialité, failles et réglages](/fr/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -621,6 +624,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama vs LM Studio 詳細比較](/ja/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/ja/prompt-bites/jan-vs-lm-studio)',
           '[Ollamaに最適なフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)',
+          '[LM Studioは安全？プライバシー・脆弱性・設定を解説](/ja/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -768,6 +772,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama vs LM Studio 深度对比](/zh/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/zh/prompt-bites/jan-vs-lm-studio)',
           '[Ollama 最佳前端](/zh/prompt-bites/best-frontend-for-ollama)',
+          '[LM Studio 安全吗？隐私、安全漏洞与设置](/zh/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -922,6 +927,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Comparação detalhada Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/pt/prompt-bites/jan-vs-lm-studio)',
           '[Melhor interface para o Ollama](/pt/prompt-bites/best-frontend-for-ollama)',
+          '[O LM Studio é seguro? Privacidade, falhas e configurações](/pt/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -1076,6 +1082,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Comparación detallada de Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/es/prompt-bites/jan-vs-lm-studio)',
           '[La mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama)',
+          '[¿Es seguro LM Studio? Privacidad, fallos de seguridad y ajustes](/es/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -1230,6 +1237,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[المقارنة المعمّقة بين Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)',
           '[Jan مقابل LM Studio](/ar/prompt-bites/jan-vs-lm-studio)',
           '[أفضل واجهة أمامية لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)',
+          '[هل LM Studio آمن؟ الخصوصية والثغرات الأمنية والإعدادات](/ar/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {
@@ -1384,6 +1392,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama vs LM Studio 심층 비교](/ko/local-llms/ollama-vs-lm-studio)',
           '[Jan vs LM Studio](/ko/prompt-bites/jan-vs-lm-studio)',
           '[Ollama 최고의 프론트엔드](/ko/prompt-bites/best-frontend-for-ollama)',
+          '[LM Studio는 안전합니까? 개인정보, 보안 취약점, 설정](/ko/local-llms/is-lm-studio-safe)',
         ],
       },
       sources: {

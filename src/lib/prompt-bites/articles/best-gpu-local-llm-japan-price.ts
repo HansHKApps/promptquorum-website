@@ -1444,7 +1444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Se puede usar una eGPU con un MacBook para inferencia local en Japón?',
-            a: 'Con Ollama en un MacBook con Apple Silicon, no. [Apple solo admite GPUs externas en Macs con Intel](https://support.apple.com/en-us/102363) y únicamente tarjetas AMD Radeon, así que una RTX 3060 o 4060 Ti en una carcasa eGPU no acelerará allí Ollama ni llama.cpp. El controlador TinyGPU de Tiny Corp permite cálculo en eGPU mediante tinygrad, no mediante Ollama. En Apple Silicon, la mejora útil es más memoria unificada.',
+            a: 'Con Ollama en un MacBook con Apple Silicon, no. [Apple solo admite GPUs externas en Macs con Intel](https://support.apple.com/en-us/102363) y únicamente tarjetas AMD Radeon, así que una RTX 3060 o 4060 Ti en una carcasa eGPU no acelerará allí Ollama ni llama.cpp. El controlador TinyGPU de Tiny Corp permite cálculo en eGPU mediante tinygrad, no mediante Ollama. En Apple Silicon, la mejora útil es más memoria unificada. Consulta también: [eGPU en Mac para Ollama](/es/prompt-bites/best-egpu-ollama-macbook).',
           },
           {
             q: '¿Cuánto cuesta la electricidad para ejecutar una GPU en Japón?',
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكن استخدام eGPU مع MacBook للاستدلال المحلي في اليابان؟',
-            a: 'لا مع Ollama على MacBook بمعالج Apple Silicon. [تدعم Apple معالجات الرسومات الخارجية على أجهزة Mac بمعالج Intel فقط](https://support.apple.com/en-us/102363) ولا تذكر سوى بطاقات AMD Radeon، لذا لن تسرّع بطاقة RTX 3060 أو 4060 Ti داخل حاوية eGPU تشغيل Ollama أو llama.cpp على هذه الأجهزة. ويتيح تعريف TinyGPU من Tiny Corp الحوسبة على eGPU عبر tinygrad لا عبر Ollama. والترقية المفيدة على Apple Silicon هي زيادة الذاكرة الموحدة.',
+            a: 'لا مع Ollama على MacBook بمعالج Apple Silicon. [تدعم Apple معالجات الرسومات الخارجية على أجهزة Mac بمعالج Intel فقط](https://support.apple.com/en-us/102363) ولا تذكر سوى بطاقات AMD Radeon، لذا لن تسرّع بطاقة RTX 3060 أو 4060 Ti داخل حاوية eGPU تشغيل Ollama أو llama.cpp على هذه الأجهزة. ويتيح تعريف TinyGPU من Tiny Corp الحوسبة على eGPU عبر tinygrad لا عبر Ollama. والترقية المفيدة على Apple Silicon هي زيادة الذاكرة الموحدة. انظر أيضًا: [eGPU على Mac مع Ollama](/ar/prompt-bites/best-egpu-ollama-macbook).',
           },
           {
             q: 'ما تكاليف الكهرباء لتشغيل معالج رسومات في اليابان؟',
@@ -1932,7 +1932,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Dá para usar uma eGPU com um MacBook para inferência local no Japão?',
-            a: 'Com o Ollama em um MacBook com Apple Silicon, não. [A Apple só oferece suporte a GPUs externas em Macs com Intel](https://support.apple.com/en-us/102363) e lista apenas placas AMD Radeon, então uma RTX 3060 ou 4060 Ti em um gabinete eGPU não acelera o Ollama nem o llama.cpp nesses Macs. O driver TinyGPU da Tiny Corp permite computação em eGPU via tinygrad, não via Ollama. No Apple Silicon, a melhoria útil é mais memória unificada.',
+            a: 'Com o Ollama em um MacBook com Apple Silicon, não. [A Apple só oferece suporte a GPUs externas em Macs com Intel](https://support.apple.com/en-us/102363) e lista apenas placas AMD Radeon, então uma RTX 3060 ou 4060 Ti em um gabinete eGPU não acelera o Ollama nem o llama.cpp nesses Macs. O driver TinyGPU da Tiny Corp permite computação em eGPU via tinygrad, não via Ollama. No Apple Silicon, a melhoria útil é mais memória unificada. Veja também: [eGPU no Mac para Ollama](/pt/prompt-bites/best-egpu-ollama-macbook).',
           },
           {
             q: 'Quais são os custos de eletricidade para rodar uma GPU no Japão?',
@@ -2155,7 +2155,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '일본에서 MacBook에 eGPU를 연결하여 로컬 추론을 사용할 수 있습니까?',
-            a: 'Apple Silicon MacBook의 Ollama에서는 사용할 수 없습니다. [Apple은 Intel Mac에서만 외장 GPU를 지원하며](https://support.apple.com/en-us/102363) AMD Radeon 카드만 안내하므로, eGPU 인클로저의 RTX 3060이나 4060 Ti로는 해당 Mac에서 Ollama나 llama.cpp가 빨라지지 않습니다. Tiny Corp의 TinyGPU 드라이버는 tinygrad를 통한 eGPU 연산을 지원하지만 Ollama에는 적용되지 않습니다. Apple Silicon에서는 통합 메모리를 늘리는 것이 유효한 업그레이드입니다.',
+            a: 'Apple Silicon MacBook의 Ollama에서는 사용할 수 없습니다. [Apple은 Intel Mac에서만 외장 GPU를 지원하며](https://support.apple.com/en-us/102363) AMD Radeon 카드만 안내하므로, eGPU 인클로저의 RTX 3060이나 4060 Ti로는 해당 Mac에서 Ollama나 llama.cpp가 빨라지지 않습니다. Tiny Corp의 TinyGPU 드라이버는 tinygrad를 통한 eGPU 연산을 지원하지만 Ollama에는 적용되지 않습니다. Apple Silicon에서는 통합 메모리를 늘리는 것이 유효한 업그레이드입니다. 함께 보기: [Mac eGPU와 Ollama](/ko/prompt-bites/best-egpu-ollama-macbook).',
           },
           {
             q: '일본에서 GPU를 실행할 때 전기 요금은 얼마입니까?',

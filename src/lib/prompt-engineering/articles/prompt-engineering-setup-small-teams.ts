@@ -927,9 +927,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Día 1: auditoría y asignación de propietarios.** Haz una lista de todos los prompts que usa tu equipo. Anota para cada uno dónde está, quién lo escribió y en qué modelo se ejecuta. Asigna un propietario con nombre a cada prompt. La lista suele revelar más prompts de los que el equipo esperaba.',
           '**Día 2 — Crea un repositorio de prompts compartido.** Crea una carpeta `/prompts` en tu repositorio de código existente, o un nuevo repositorio Git dedicado. Añade un `README.md` con los campos de metadatos requeridos: nombre, versión, propietario, modelo, plantilla, last_tested.',
           '**Día 3 — Mueve tus 3 prompts más críticos a archivos YAML.** Escríbelos con la plantilla completa de metadatos. Confirma en el repositorio compartido con un mensaje como `feat(prompts): migrate resume-para-pm to library v1.0.0`. Estos 3 archivos son la base de tu biblioteca.',
-          '**Día 4 — Construye un conjunto de 20 casos de prueba para tu prompt más importante.** Diez entradas de ruta feliz, cinco casos límite (formato inusual, entradas largas, campos requeridos faltantes), cinco entradas adversariales (entradas que intentan anular las instrucciones del prompt). Define un criterio binario aprobado/fallido para cada uno.',
+          '**Día 4 — Construye un conjunto de 20 casos de prueba para tu prompt más importante.** Diez entradas de ruta feliz, cinco casos límite (formato inusual, entradas largas, campos requeridos faltantes), cinco entradas adversariales (entradas que intentan anular las instrucciones del prompt). Define un criterio binario aprobado/fallido para cada uno. Consulta también: [Cómo evaluar la calidad de los prompts](/es/prompt-engineering/how-to-evaluate-prompt-quality).',
           '**Día 5 — Ejecuta tu conjunto de pruebas en al menos 2 modelos.** Usa PromptQuorum o tus propias llamadas a la API para ejecutar los 20 casos en GPT-6.2 Sol y Claude Sonnet 5.5. Registra la tasa de aprobación para cada modelo. Esta línea base es el número más importante que tu equipo rastreará — cada cambio futuro de prompt debe igualar o superar este valor.',
-          '**Semana 2+ — Extiende la biblioteca y añade revisión.** Mueve tus próximos 5 prompts críticos a archivos YAML. Si tu equipo tiene 5 o más personas, añade revisiones PR en la carpeta `/prompts`. Ejecuta el conjunto de pruebas completo en CI en cada merge a main.',
+          '**Semana 2+ — Extiende la biblioteca y añade revisión.** Mueve tus próximos 5 prompts críticos a archivos YAML. Si tu equipo tiene 5 o más personas, añade revisiones PR en la carpeta `/prompts`. Ejecuta el conjunto de pruebas completo en CI en cada merge a main. Consulta también: [Cómo construir una biblioteca de prompts](/es/prompt-engineering/build-a-prompt-library).',
         ],
         callouts: [
           { type: 'key-point', label: 'El paso más importante', text: 'Si solo haces una cosa de esta guía, haz el Día 5: establece una tasa de aprobación de línea base multi-modelo para tu prompt más crítico. Ese único número te dice inmediatamente cuando una actualización de modelo, un cambio de redacción o un nuevo caso límite ha roto algo.' },
@@ -963,7 +963,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Añadir herramientas de nivel empresarial a un equipo de 3',
             problem: 'La sobrecarga supera el beneficio — los equipos pasan más tiempo manteniendo la pila de herramientas que construyendo funciones que usan prompts',
-            fix: 'Empieza con Git + YAML. Añade plataformas de gestión de prompts (PromptLayer, PromptHub, Langfuse) solo cuando las limitaciones de Git se conviertan en una restricción real — típicamente con 10+ personas o 50+ prompts en producción.',
+            fix: 'Empieza con Git + YAML. Añade plataformas de gestión de prompts (PromptLayer, PromptHub, Langfuse) solo cuando las limitaciones de Git se conviertan en una restricción real — típicamente con 10+ personas o 50+ prompts en producción. Consulta también: [Mejores plataformas de gestión de prompts 2026](/es/prompt-engineering/best-prompt-management-platforms).',
           },
         ],
       },
@@ -1263,9 +1263,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Dia 1: auditoria e definição de responsáveis.** Liste todos os prompts que a equipe usa. Para cada um, registre onde está, quem escreveu e em qual modelo roda. Defina um responsável nomeado para cada prompt. A lista muitas vezes revela mais prompts do que a equipe esperava.',
           '**Dia 2 — Crie um repositório de prompts compartilhado.** Crie uma pasta `/prompts` em seu repositório de código existente, ou um novo repositório Git dedicado. Adicione um `README.md` com os campos de metadados necessários: nome, versão, proprietário, modelo, template, last_tested.',
           '**Dia 3 — Mova seus 3 prompts mais críticos para arquivos YAML.** Escreva-os com o template completo de metadados. Faça commit no repositório compartilhado com uma mensagem como `feat(prompts): migrate resumo-para-pm to library v1.0.0`. Esses 3 arquivos são a base de sua biblioteca.',
-          '**Dia 4 — Construa um conjunto de 20 casos de teste para seu prompt mais importante.** Dez entradas de caminho feliz, cinco casos extremos (formato incomum, entradas longas, campos obrigatórios faltando), cinco entradas adversariais (entradas que tentam substituir as instruções do prompt). Defina um critério binário aprovado/reprovado para cada um.',
+          '**Dia 4 — Construa um conjunto de 20 casos de teste para seu prompt mais importante.** Dez entradas de caminho feliz, cinco casos extremos (formato incomum, entradas longas, campos obrigatórios faltando), cinco entradas adversariais (entradas que tentam substituir as instruções do prompt). Defina um critério binário aprovado/reprovado para cada um. Veja também: [Como avaliar a qualidade de prompts](/pt/prompt-engineering/how-to-evaluate-prompt-quality).',
           '**Dia 5 — Execute seu conjunto de testes em pelo menos 2 modelos.** Use o PromptQuorum ou suas próprias chamadas de API para executar os 20 casos no GPT-6.2 Sol e no Claude Sonnet 5.5. Registre a taxa de aprovação para cada modelo. Essa linha de base é o número mais importante que sua equipe rastreará — cada futura alteração de prompt deve igualar ou superar esse valor.',
-          '**Semana 2+ — Estenda a biblioteca e adicione revisão.** Mova seus próximos 5 prompts críticos para arquivos YAML. Se sua equipe tem 5 ou mais pessoas, adicione revisões de PR na pasta `/prompts`. Execute o conjunto completo de testes em CI a cada merge em main.',
+          '**Semana 2+ — Estenda a biblioteca e adicione revisão.** Mova seus próximos 5 prompts críticos para arquivos YAML. Se sua equipe tem 5 ou mais pessoas, adicione revisões de PR na pasta `/prompts`. Execute o conjunto completo de testes em CI a cada merge em main. Veja também: [Como construir uma biblioteca de prompts](/pt/prompt-engineering/build-a-prompt-library).',
         ],
         callouts: [
           { type: 'key-point', label: 'O passo mais importante', text: 'Se você fizer apenas uma coisa deste guia, faça o Dia 5: estabeleça uma taxa de aprovação de linha de base multi-modelo para seu prompt mais crítico. Esse único número diz imediatamente quando uma atualização de modelo, uma alteração de redação ou um novo caso extremo quebrou algo.' },
@@ -1299,7 +1299,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Adicionar ferramentas de nível empresarial a uma equipe de 3',
             problem: 'A sobrecarga supera o benefício — as equipes passam mais tempo mantendo a pilha de ferramentas do que construindo funcionalidades que usam prompts',
-            fix: 'Comece com Git + YAML. Adicione plataformas de gerenciamento de prompts (PromptLayer, PromptHub, Langfuse) apenas quando as limitações do Git se tornarem uma restrição real — tipicamente com 10+ pessoas ou 50+ prompts em produção.',
+            fix: 'Comece com Git + YAML. Adicione plataformas de gerenciamento de prompts (PromptLayer, PromptHub, Langfuse) apenas quando as limitações do Git se tornarem uma restrição real — tipicamente com 10+ pessoas ou 50+ prompts em produção. Veja também: [Melhores plataformas de gestão de prompts 2026](/pt/prompt-engineering/best-prompt-management-platforms).',
           },
         ],
       },
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**第3天——将3个最关键的Prompt迁移至YAML文件。**使用元数据模板编写。提交至共享仓库。这3个文件就是库的基础。',
           '**第4天——为最重要的Prompt构建20条测试集。**10条正常路径输入、5条边界用例、5条对抗性输入。为每条定义二元通过/失败标准。参见[如何评估Prompt质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality)了解评分框架。',
           '**第5天——跨至少2个模型运行测试集。**使用PromptQuorum或自有API调用。记录GPT-6.2 Sol和Claude Sonnet 5.5的通过率。这是基准——未来每次变更都必须达到或超过此基准。',
-          '**第2周起——添加审查并重复。**扩展至下5个关键Prompt。如团队≥5人，添加PR审查步骤。每次合并到main时在CI中运行完整测试集。',
+          '**第2周起——添加审查并重复。**扩展至下5个关键Prompt。如团队≥5人，添加PR审查步骤。每次合并到main时在CI中运行完整测试集。另请参阅：[构建提示词库，节省时间](/zh/prompt-engineering/build-a-prompt-library)。',
         ],
         callouts: [
           { type: 'key-point', label: '关键点', text: '仅在使用单一模型且无切换计划时跳过第5天。对其他所有人来说，多模型基准通过率是团队可追踪的最有价值的单一指标。' },
@@ -2609,9 +2609,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**اليوم 1: الجرد وتعيين المالكين.** أدرج كل البرومبتات التي يستخدمها فريقك، وسجّل لكل منها مكانه وكاتبه والنموذج الذي يعمل عليه. عيّن لكل برومبت مالكاً محدداً بالاسم. كثيراً ما يكشف الجرد عن برومبتات أكثر مما توقعه الفريق.',
           '**اليوم الثاني — أنشئ مستودع برومبتات مشتركاً.** أنشئ مجلد `/prompts` في مستودع الكود الحالي لديك، أو مستودع Git مخصصاً جديداً. أضف `README.md` مع حقول البيانات الوصفية المطلوبة: الاسم، الإصدار، المالك، النموذج، القالب، last_tested.',
           '**اليوم الثالث — انقل أكثر 3 برومبتات حرجة لديك إلى ملفات YAML.** اكتبها بقالب البيانات الوصفية الكامل. احفظ في المستودع المشترك برسالة مثل `feat(prompts): migrate summarize-for-pm to library v1.0.0`. هذه الملفات الثلاثة هي أساس مكتبتك.',
-          '**اليوم الرابع — ابنِ مجموعة من 20 حالة اختبار لأهم برومبت لديك.** عشر مدخلات للمسار السعيد، وخمس حالات حدية (تنسيق غير معتاد، مدخلات طويلة، حقول مطلوبة مفقودة)، وخمس مدخلات عدائية (مدخلات تحاول تجاوز تعليمات البرومبت). حدد معياراً ثنائياً ناجح/فاشل لكل منها.',
+          '**اليوم الرابع — ابنِ مجموعة من 20 حالة اختبار لأهم برومبت لديك.** عشر مدخلات للمسار السعيد، وخمس حالات حدية (تنسيق غير معتاد، مدخلات طويلة، حقول مطلوبة مفقودة)، وخمس مدخلات عدائية (مدخلات تحاول تجاوز تعليمات البرومبت). حدد معياراً ثنائياً ناجح/فاشل لكل منها. انظر أيضًا: [كيفية تقييم جودة البرومبت](/ar/prompt-engineering/how-to-evaluate-prompt-quality).',
           '**اليوم الخامس — شغّل مجموعة اختبارك على نموذجين على الأقل.** استخدم PromptQuorum أو استدعاءات API الخاصة بك لتشغيل الـ20 حالة على GPT-6.2 Sol وClaude Sonnet 5.5. سجّل معدل النجاح لكل نموذج. هذا الخط الأساسي هو أهم رقم سيتتبعه فريقك — كل تغيير مستقبلي للبرومبت يجب أن يساوي هذه القيمة أو يتجاوزها.',
-          '**الأسبوع الثاني وما بعده — وسّع المكتبة وأضف المراجعة.** انقل أكثر 5 برومبتات حرجة التالية إلى ملفات YAML. إذا كان فريقك 5 أشخاص أو أكثر، أضف مراجعات PR على مجلد `/prompts`. شغّل مجموعة الاختبار الكاملة في CI عند كل دمج إلى main.',
+          '**الأسبوع الثاني وما بعده — وسّع المكتبة وأضف المراجعة.** انقل أكثر 5 برومبتات حرجة التالية إلى ملفات YAML. إذا كان فريقك 5 أشخاص أو أكثر، أضف مراجعات PR على مجلد `/prompts`. شغّل مجموعة الاختبار الكاملة في CI عند كل دمج إلى main. انظر أيضًا: [كيفية بناء مكتبة تعليمات](/ar/prompt-engineering/build-a-prompt-library).',
         ],
         callouts: [
           { type: 'key-point', label: 'أهم خطوة', text: 'إذا كنت ستفعل شيئاً واحداً فقط من هذا الدليل، فافعل اليوم الخامس: أنشئ خطاً أساسياً لمعدل النجاح متعدد النماذج لبرومبتك الأكثر أهمية. ذلك الرقم الواحد يخبرك فوراً عندما يكسر تحديث نموذج، أو تغيير صياغة، أو حالة حدية جديدة شيئاً ما.' },
@@ -2645,7 +2645,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'إضافة أدوات على مستوى المؤسسات لفريق من 3 أشخاص',
             problem: 'العبء يتجاوز الفائدة — تمضي الفرق وقتاً أطول في صيانة مجموعة الأدوات من وقتها في بناء الميزات التي تستخدم البرومبتات',
-            fix: 'ابدأ بـGit + YAML. أضف منصات إدارة البرومبتات (PromptLayer وPromptHub وLangfuse) فقط عندما تصبح قيود Git قيداً حقيقياً — عادةً مع 10+ أشخاص أو 50+ برومبت في الإنتاج.',
+            fix: 'ابدأ بـGit + YAML. أضف منصات إدارة البرومبتات (PromptLayer وPromptHub وLangfuse) فقط عندما تصبح قيود Git قيداً حقيقياً — عادةً مع 10+ أشخاص أو 50+ برومبت في الإنتاج. انظر أيضًا: [أفضل منصات إدارة البرومبت 2026](/ar/prompt-engineering/best-prompt-management-platforms).',
           },
         ],
       },

@@ -553,7 +553,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Schicht 1: Prävention** — Halten Sie eine strenge Banned-Phrases-Liste in Ihrem Prompt ein. Sagen Sie explizit: „Verwenden Sie niemals \'leistungsstark\', \'revolutionär\', \'jedermanns\'." Entfernen Sie diese Wörter aus Training-Beispielen.',
             '**Schicht 2: Erkennung (KI-QA)** — Führen Sie generierte Batches durch einen Überprüfungs-Prompt: „Für die unten stehenden 10 Sätze, welche stimmen mit unserer Brand-Voice überein (klar, hilfreich, selbstbewusst)? Welche nicht? Für jeden Abweicher, erklären Sie warum." Die KI wird feststellen, dass Satz 3 „zu marketingorientiert" oder Satz 7 „zu technisch" ist.',
-            '**Schicht 3: Korrektur und Auffrischung** — Sobald Sie Drift feststellen, manuell überprüfen Sie und aktualisieren Sie Ihre Trainings-Beispiele. Entfernen Sie schwache oder mehrdeutige Beispiele. Fügen Sie 2–3 neue Gegenbeispiele hinzu, die exakt zeigen, was nicht zu tun ist.',
+            '**Schicht 3: Korrektur und Auffrischung** — Sobald Sie Drift feststellen, manuell überprüfen Sie und aktualisieren Sie Ihre Trainings-Beispiele. Entfernen Sie schwache oder mehrdeutige Beispiele. Fügen Sie 2–3 neue Gegenbeispiele hinzu, die exakt zeigen, was nicht zu tun ist. Siehe auch: [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality).',
           ],
           callouts: [
             { type: 'warning', label: 'Menschliches Review ist nicht optional', text: 'Ohne menschliche Prüfung kann Drift unbemerkt bleiben. Ein Redakteur sollte regelmäßig eine Stichprobe der Ausgaben prüfen.' },
@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'Mit diesen Schutzmaßnahmen verstärkt Brand-Voice-AI Ihre Marke — sie kann nicht nur generischen Output verringern, sondern auch Ihren besten kreativen Stil über Hunderte oder Tausende von Inhalten. Aber Sie müssen manuell überprüfen und auffrischen, damit es funktioniert. Es ist nicht „einmal einrichten und vergessen".'
+            'Mit diesen Schutzmaßnahmen verstärkt Brand-Voice-AI Ihre Marke — sie kann nicht nur generischen Output verringern, sondern auch Ihren besten kreativen Stil über Hunderte oder Tausende von Inhalten. Aber Sie müssen manuell überprüfen und auffrischen, damit es funktioniert. Es ist nicht „einmal einrichten und vergessen". Siehe auch: [Prompt Chaining](/de/prompt-engineering/prompt-chaining).'
           ],
         },
         voiceCheck: { id: 'voice-check', title: 'Wie prüfen Sie, ob KI-Texte zu Ihrer Marke passen?', content: [
@@ -768,7 +768,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Qué es la IA de voz de marca?',
           content: [
             '**La IA de voz de marca no es software — es una configuración de entrenamiento.** Existe en Jasper Brand Voice, Copy.ai, HubSpot y otras plataformas como un conjunto de instrucciones que tú escribes y ejemplos que tú proporcionas. El modelo en sí (GPT-5.5, Claude, Gemini) no se preocupa por tu marca. Pero con las entradas correctas, cualquier modelo puede aprender cómo habla tu marca.',
-            '**La idea central:** tomas un modelo de IA de uso general y añades una capa de tu tono, estilo y vocabulario de marca encima, para que cada salida suene como tú, no como una salida genérica de IA.',
+            '**La idea central:** tomas un modelo de IA de uso general y añades una capa de tu tono, estilo y vocabulario de marca encima, para que cada salida suene como tú, no como una salida genérica de IA. Consulta también: [¿Qué es el Prompt Engineering?](/es/prompt-engineering/what-is-prompt-engineering).',
             '**En la práctica, esto significa:** defines 3–5 adjetivos (pilares de voz), reúnes ejemplos de contenido en tono y fuera de tono, escribes un bloque de instrucciones reutilizable y lo insertas en tus prompts de generación y QA.',
           ],
           snippets: [
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Estilo:** longitud de oraciones, formalidad, humor, longitud de palabras',
             '**Usar:** lista de frases preferidas o expresiones idiomáticas',
             '**Evitar:** tópicos, jerga, palabras que no te gustan o que alejan a los clientes',
-            '**Ejemplos:** 2–3 oraciones de marketing real que estén perfectamente bien, y 2–3 que estén fuera de tono',
+            '**Ejemplos:** 2–3 oraciones de marketing real que estén perfectamente bien, y 2–3 que estén fuera de tono. Consulta también: [Cómo construir una biblioteca de prompts](/es/prompt-engineering/build-a-prompt-library).',
           ],
           callouts: [
             { type: 'pro-tip', label: 'Consejo Pro: Almacenamiento como macro', text: 'En Jasper y Copy.ai, puedes guardar tu bloque de voz como una "plantilla" o "macro" reutilizable — simplemente insértala sin tener que volver a escribirla cada vez. En ChatGPT, guarda las instrucciones en un Custom GPT. Menos escritura = menos errores = salidas más coherentes.' },
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Capa 1: Prevención** — mantén una lista estricta de frases prohibidas en tu prompt. Di explícitamente: "Nunca uses \'potente\', \'revolucionario\', \'disruptivo\'." Elimina estas palabras de los ejemplos de entrenamiento.',
             '**Capa 2: Detección (QA de IA)** — ejecuta los lotes generados a través de un prompt de revisión: "Para estas 10 oraciones a continuación, ¿cuáles se alinean con la voz de nuestra marca (clara, útil, confiada)? ¿Cuáles no? Para cada desviación, explica por qué." La IA señalará que la oración 3 es "demasiado orientada al marketing" o que la oración 7 es "demasiado técnica".',
-            '**Capa 3: Corrección y actualización** — una vez que detectes la deriva, revisa manualmente y actualiza tus ejemplos de entrenamiento. Elimina los ejemplos débiles o ambiguos. Añade 2–3 nuevos contraejemplos que muestren exactamente lo que no se debe hacer.',
+            '**Capa 3: Corrección y actualización** — una vez que detectes la deriva, revisa manualmente y actualiza tus ejemplos de entrenamiento. Elimina los ejemplos débiles o ambiguos. Añade 2–3 nuevos contraejemplos que muestren exactamente lo que no se debe hacer. Consulta también: [Cómo evaluar la calidad de los prompts](/es/prompt-engineering/how-to-evaluate-prompt-quality).',
           ],
           callouts: [
             { type: 'warning', label: 'La revisión humana no es opcional', text: 'Sin revisión humana la deriva puede pasar inadvertida. Un editor debe revisar periódicamente una muestra de las salidas.' },
@@ -886,7 +886,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'Con estas salvaguardas, la IA de voz de marca refuerza tu marca — no solo ayuda a reducir la salida genérica, sino que también escala tu mejor estilo creativo a través de cientos o miles de piezas de contenido. Pero debes revisar y actualizar manualmente para que funcione. No es "configurar y olvidar".',
+            'Con estas salvaguardas, la IA de voz de marca refuerza tu marca — no solo ayuda a reducir la salida genérica, sino que también escala tu mejor estilo creativo a través de cientos o miles de piezas de contenido. Pero debes revisar y actualizar manualmente para que funcione. No es "configurar y olvidar". Consulta también: [Encadenamiento de prompts](/es/prompt-engineering/prompt-chaining).',
           ],
         },
         voiceCheck: { id: 'voice-check', title: '¿Cómo compruebas que un texto de IA respeta tu marca?', content: [
@@ -1093,7 +1093,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ما هو الذكاء الاصطناعي لصوت العلامة التجارية؟',
           content: [
             '**الذكاء الاصطناعي لصوت العلامة التجارية ليس برنامجًا — إنه تكوين تدريبي.** يوجد في Jasper Brand Voice وCopy.ai وHubSpot ومنصات أخرى كمجموعة تعليمات تكتبها أنت وأمثلة تُقدّمها أنت. النموذج نفسه (GPT-5.5 أو Claude أو Gemini) لا يهتم بعلامتك. لكن مع المدخلات الصحيحة، يمكن لأي نموذج تعلّم كيفية حديث علامتك.',
-            '**الفكرة الجوهرية:** تأخذ نموذج ذكاء اصطناعي عامًا وتُضيف طبقة من نبرتك وأسلوبك ومفردات علامتك فوقه، حتى تبدو كل مخرجة كأنك أنت، لا كمخرجات ذكاء اصطناعي عامة.',
+            '**الفكرة الجوهرية:** تأخذ نموذج ذكاء اصطناعي عامًا وتُضيف طبقة من نبرتك وأسلوبك ومفردات علامتك فوقه، حتى تبدو كل مخرجة كأنك أنت، لا كمخرجات ذكاء اصطناعي عامة. انظر أيضًا: [ما هي هندسة الطلبات؟](/ar/prompt-engineering/what-is-prompt-engineering).',
             '**عمليًا، هذا يعني:** تُحدّد 3–5 صفات (ركائز الصوت)، وتجمع أمثلة محتوى في النبرة وخارجها، وتكتب كتلة تعليمات قابلة لإعادة الاستخدام، وتُدرجها في طلبات التوليد وضمان الجودة.',
           ],
           snippets: [
@@ -1171,7 +1171,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**الأسلوب:** طول الجمل، الرسمية، الفكاهة، طول الكلمات',
             '**استخدم:** قائمة العبارات أو التعابير المفضلة',
             '**تجنّب:** الكليشيهات والمصطلحات والكلمات التي تُبعد العملاء',
-            '**الأمثلة:** 2–3 جمل تسويقية حقيقية مثالية، و2–3 خارج النبرة',
+            '**الأمثلة:** 2–3 جمل تسويقية حقيقية مثالية، و2–3 خارج النبرة. انظر أيضًا: [كيفية بناء مكتبة تعليمات](/ar/prompt-engineering/build-a-prompt-library).',
           ],
           callouts: [
             { type: 'pro-tip', label: 'نصيحة للمحترفين: التخزين كماكرو', text: 'في Jasper وCopy.ai، يمكنك حفظ كتلة صوتك كـ"قالب" أو "ماكرو" قابل لإعادة الاستخدام — ببساطة أدرجه دون الحاجة إلى إعادة كتابته في كل مرة. في ChatGPT، احفظ التعليمات في Custom GPT. كتابة أقل = أخطاء أقل = مخرجات أكثر اتساقًا.' },
@@ -1202,7 +1202,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**الطبقة الأولى: الوقاية** — احتفظ بقائمة صارمة من العبارات المحظورة في طلبك. قل صراحةً: "لا تستخدم أبدًا \'قوي\'، \'ثوري\'، \'تخريبي\'." احذف هذه الكلمات من أمثلة التدريب.',
             '**الطبقة الثانية: الكشف (ضمان جودة الذكاء الاصطناعي)** — شغّل الدفعات المُولَّدة عبر طلب مراجعة: "لهذه الجمل العشر التالية، أيٌّها يتوافق مع صوت علامتنا (واضح، مفيد، واثق)؟ أيٌّها لا يتوافق؟ لكل انحراف، اشرح السبب." سيُشير الذكاء الاصطناعي إلى أن الجملة 3 "تسويقية جدًا" أو الجملة 7 "تقنية جدًا".',
-            '**الطبقة الثالثة: التصحيح والتحديث** — بمجرد اكتشاف الانجراف، راجع يدويًا وحدّث أمثلة تدريبك. احذف الأمثلة الضعيفة أو الغامضة. أضف 2–3 أمثلة مضادة جديدة تُظهر بالضبط ما لا يجب فعله.',
+            '**الطبقة الثالثة: التصحيح والتحديث** — بمجرد اكتشاف الانجراف، راجع يدويًا وحدّث أمثلة تدريبك. احذف الأمثلة الضعيفة أو الغامضة. أضف 2–3 أمثلة مضادة جديدة تُظهر بالضبط ما لا يجب فعله. انظر أيضًا: [كيفية تقييم جودة البرومبت](/ar/prompt-engineering/how-to-evaluate-prompt-quality).',
           ],
           callouts: [
             { type: 'warning', label: 'المراجعة البشرية ليست اختيارية', text: 'دون مراجعة بشرية قد يمر الانجراف دون ملاحظة. ينبغي أن يراجع محرر عينة من المخرجات بانتظام.' },
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'بهذه الضمانات، يُعزّز الذكاء الاصطناعي لصوت العلامة علامتك — لا يساعد على تقليل المخرجات العامة فحسب، بل يوسّع أسلوبك الإبداعي الأفضل عبر مئات أو آلاف قطع المحتوى. لكن يجب مراجعته وتحديثه يدويًا لكي ينجح. ليس "ضبط ونسيان".',
+            'بهذه الضمانات، يُعزّز الذكاء الاصطناعي لصوت العلامة علامتك — لا يساعد على تقليل المخرجات العامة فحسب، بل يوسّع أسلوبك الإبداعي الأفضل عبر مئات أو آلاف قطع المحتوى. لكن يجب مراجعته وتحديثه يدويًا لكي ينجح. ليس "ضبط ونسيان". انظر أيضًا: [ربط البرومبتات](/ar/prompt-engineering/prompt-chaining).',
           ],
         },
         voiceCheck: { id: 'voice-check', title: 'كيف تتحقق من أن النص يطابق صوت علامتك؟', content: [
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'O que é IA de voz de marca?',
           content: [
             '**IA de voz de marca não é software — é uma configuração de treinamento.** Existe no Jasper Brand Voice, Copy.ai, HubSpot e outras plataformas como um conjunto de instruções que você escreve e exemplos que você fornece.',
-            '**A ideia central:** você pega um modelo de IA de uso geral e adiciona uma camada do seu tom, estilo e vocabulário de marca por cima, para que cada output soe como você, não como um output genérico de IA.',
+            '**A ideia central:** você pega um modelo de IA de uso geral e adiciona uma camada do seu tom, estilo e vocabulário de marca por cima, para que cada output soe como você, não como um output genérico de IA. Veja também: [O que é Prompt Engineering?](/pt/prompt-engineering/what-is-prompt-engineering).',
             '**Na prática, isso significa:** você define 3–5 adjetivos (pilares de voz), coleta exemplos de conteúdo em tom e fora de tom, escreve um bloco de instruções reutilizável e o insere nos seus prompts de geração e QA.',
           ],
           snippets: [
@@ -1474,7 +1474,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Estilo:** comprimento de frases, formalidade, humor, comprimento de palavras',
             '**Usar:** lista de frases preferidas ou expressões',
             '**Evitar:** clichês, jargões, palavras que você não gosta ou que afastam clientes',
-            '**Exemplos:** 2–3 frases de marketing real que estão perfeitamente em tom, e 2–3 que estão fora de tom',
+            '**Exemplos:** 2–3 frases de marketing real que estão perfeitamente em tom, e 2–3 que estão fora de tom. Veja também: [Como construir uma biblioteca de prompts](/pt/prompt-engineering/build-a-prompt-library).',
           ],
         },
         brandVoiceExample: {
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Camada 1: Prevenção** — mantenha uma lista estrita de frases proibidas no seu prompt. Diga explicitamente: "Nunca use \'poderoso\', \'revolucionário\', \'disruptivo\'."',
             '**Camada 2: Detecção (QA de IA)** — execute lotes gerados por um prompt de revisão: "Para essas 10 frases abaixo, quais se alinham com a voz da nossa marca (clara, útil, confiante)? Quais não? Para cada desvio, explique por quê."',
-            '**Camada 3: Correção e atualização** — uma vez que você detecte a deriva, revise manualmente e atualize seus exemplos de treinamento.',
+            '**Camada 3: Correção e atualização** — uma vez que você detecte a deriva, revise manualmente e atualize seus exemplos de treinamento. Veja também: [Como avaliar a qualidade de prompts](/pt/prompt-engineering/how-to-evaluate-prompt-quality).',
           ],
           callouts: [
             { type: 'warning', label: 'A revisão humana não é opcional', text: 'Sem revisão humana, a deriva pode passar despercebida. Um editor deve revisar regularmente uma amostra das saídas.' },
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Couche 1 : Prévention** — maintenez une liste stricte de phrases interdites. Dites explicitement : « N\'utilisez jamais \'puissant\', \'révolutionnaire\', \'tout le monde\'. » Supprimez ces mots des exemples d\'entraînement.',
             '**Couche 2 : Détection** — exécutez les batches générés via un prompt de révision : « Pour ces 10 phrases, lesquelles correspondent à notre Brand Voice? Lesquelles non? Pour chaque déviation, expliquez pourquoi. »',
-            '**Couche 3 : Correction** — une fois la dérive détectée, manuellement révoyez et mettez à jour vos exemples d\'entraînement. Supprimez les faibles. Ajoutez 2–3 nouveaux contre-exemples.',
+            '**Couche 3 : Correction** — une fois la dérive détectée, manuellement révoyez et mettez à jour vos exemples d\'entraînement. Supprimez les faibles. Ajoutez 2–3 nouveaux contre-exemples. Voir aussi : [Comment évaluer la qualité des prompts](/fr/prompt-engineering/how-to-evaluate-prompt-quality).',
           ],
           callouts: [
             { type: 'warning', label: 'Révision humaine requise', text: 'Sans relecture humaine, la dérive peut passer inaperçue. Un éditeur doit contrôler régulièrement un échantillon.' },
@@ -1823,7 +1823,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'Avec ces garde-fous, Brand Voice IA renforce votre marque — elle scalabilise votre meilleur style créatif sur des centaines de contenus. Mais révision et rafraîchissement manuel sont essentiels.'
+            'Avec ces garde-fous, Brand Voice IA renforce votre marque — elle scalabilise votre meilleur style créatif sur des centaines de contenus. Mais révision et rafraîchissement manuel sont essentiels. Voir aussi : [Chaînage de prompts](/fr/prompt-engineering/prompt-chaining).'
           ],
         },
         voiceCheck: { id: 'voice-check', title: 'Comment vérifier qu\'un texte IA respecte la marque ?', content: [
@@ -2029,7 +2029,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ブランドボイスAIとは?',
           content: [
             '**ソフトウェアではなく、設定**。Jasper・Copy.ai・HubSpot等にあります。あなたが書くルール・提供する例が、モデル動作です。正しい入力で、あらゆるモデルが学べます。',
-            '**コンセプト：** 汎用AIに、あなたのトーン・スタイル・語彙を層状に追加。すべての出力があなたのブランドのように聞こえます。手動で「Jasperの声で」と入力してるなら、これが自動化。',
+            '**コンセプト：** 汎用AIに、あなたのトーン・スタイル・語彙を層状に追加。すべての出力があなたのブランドのように聞こえます。手動で「Jasperの声で」と入力してるなら、これが自動化。関連ガイド：[プロンプトエンジニアリングとは？](/ja/prompt-engineering/what-is-prompt-engineering)。',
             '**実践：** 3～5個の形容詞を定義、ブランド内・外例を集める、再利用可能なブロック作成。毎イテレーション、システムがトーンを学びます。',
           ],
           snippets: [
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'ガードレール等により、ブランドボイスAIは強化。単なる"汎用化回避"でなく、最良創意スタイルが数百コンテンツにスケール。ただし、手動確認・更新が必須。"一度設定・忘却"でない。'
+            'ガードレール等により、ブランドボイスAIは強化。単なる"汎用化回避"でなく、最良創意スタイルが数百コンテンツにスケール。ただし、手動確認・更新が必須。"一度設定・忘却"でない。関連ガイド：[プロンプトチェーンの例とLangChainコード](/ja/prompt-engineering/prompt-chaining)。'
           ],
         },
         voiceCheck: { id: 'voice-check', title: 'AIの文章がブランドに合うかを確認する方法', content: [
@@ -2462,7 +2462,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**第1层：预防** ——在提示中保持严格的禁止短语列表。明确说："永远不要使用\'强大\'、\'革命性\'、\'任何人\'。"从训练示例中删除这些词。',
             '**第2层：检测（AI质量保证）** ——通过审查提示运行生成的批次："对于以下10个句子，哪些与我们的品牌声音一致（清晰、有用、自信）?哪些不一致?对于每个偏差，解释原因。"AI将标记句子3听起来"太营销"或句子7"太技术"。',
-            '**第3层：纠正和刷新** ——一旦检测到漂移，手动审查并更新你的训练示例。删除最弱的2～3个示例。添加2～3个新的反例，准确显示不做什么。',
+            '**第3层：纠正和刷新** ——一旦检测到漂移，手动审查并更新你的训练示例。删除最弱的2～3个示例。添加2～3个新的反例，准确显示不做什么。另请参阅：[提示词质量评估方法](/zh/prompt-engineering/how-to-evaluate-prompt-quality)。',
           ],
           callouts: [
             { type: 'warning', label: '人工审查非可选', text: '缺少人工审核时，漂移可能无人察觉。编辑应定期抽查输出。' },
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            '有了这些防护栏，品牌声音AI增强你的品牌——它不仅有助于减少通用输出，还在数百或数千个内容中扩展你最好的创意风格。但你必须手动审查和刷新才能使其工作。这不是"一次设置、永久遗忘"。'
+            '有了这些防护栏，品牌声音AI增强你的品牌——它不仅有助于减少通用输出，还在数百或数千个内容中扩展你最好的创意风格。但你必须手动审查和刷新才能使其工作。这不是"一次设置、永久遗忘"。另请参阅：[提示链](/zh/prompt-engineering/prompt-chaining)。'
           ],
         },
         voiceCheck: { id: 'voice-check', title: '如何检查 AI 输出是否符合品牌？', content: [

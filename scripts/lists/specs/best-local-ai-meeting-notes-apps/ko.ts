@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 8선',
-  seoTitle: '로컬 AI 회의록 앱 추천 8선: Mac·Windows·스마트폰',
-  metaDescription: '회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 8개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 8개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다. {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 {N}개 앱을 모두 담았습니다.',
+  title: '로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 9선',
+  seoTitle: '로컬 AI 회의록 앱 추천 9선: Mac·Windows·스마트폰',
+  metaDescription: '회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 9개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 9개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 {N}개 앱을 모두 담았습니다.',
   audience: '회의, 통화, 인터뷰를 녹음하고 오디오를 클라우드 메모 서비스에 보내지 않은 채 받아쓰기와 요약을 얻고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 회의록 앱',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 회의록 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 회의록 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '회의록 앱은 통화나 회의를 녹음해 받아쓰기를 만들고, 이어서 메모나 할 일이 담긴 요약을 만듭니다. "로컬"은 앱이 그 작업을 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 처리한다는 뜻이고, "봇 없음"은 녹음용 봇이 통화에 들어오지 않는다는 뜻일 뿐입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 앱: {app:yogurt}(Mac, Windows, Linux).',
       '로컬 Ollama 모델로 요약: {app:meetily}(Windows, Mac, Linux) 또는 {app:stenoai}(Apple Silicon Mac). 내 메모에 요약 더하기: {app:anarlog}.',
+      '코딩 에이전트가 MCP로 검색할 수 있는 노트: {app:ghosty-notes}.',
       '유료: {app:talat}(Mac과 Windows, 1회 결제 옵션)와 {app:viska}(iPhone과 Android, 1회 결제). 혼합형: {app:clearminutes}(iPhone, Mac, Windows, 무료 플랜은 AI 요약에 월별 한도).',
       '팀용 자체 호스팅: {app:diariz}(Docker, 화자 구분).',
       '받아쓰기(목소리로 입력)와 단순 녹음 받아쓰기는 다른 용도이며 각각 별도 목록이 있습니다. [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)과 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Mac, Windows PC, Linux 컴퓨터에서 쓰는 무료 앱:** {app:yogurt}.',
       '**로컬 Ollama 모델로 요약하는 Windows, Mac, Linux:** {app:meetily}. **Apple Silicon Mac, 무료:** {app:stenoai}.',
+      '**코딩 에이전트가 검색할 수 있는 회의록:** {app:ghosty-notes}는 모든 플랜에서 무료인 내장 MCP 서버를 Claude Code, Cursor(현 Grok Build), Codex용으로 제공한다고 설명합니다.',
       '**통화 중에 직접 메모함:** {app:anarlog}.',
       '**Mac 또는 Windows, 1회 결제 옵션이 있는 유료 앱:** {app:talat}.',
       '**Mac이나 Windows 앱도 있는 iPhone용:** {app:clearminutes}. **iPhone 또는 Android, 1회 결제:** {app:viska}.',
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Diariz는 Docker로 직접 운영하는 자체 호스팅 다중 사용자 회의 받아쓰기 서버입니다.** WhisperX로 받아쓰고 pyannote로 화자를 구분하며, 회의록과 채팅 답변은 설정한 OpenAI 호환 모델 엔드포인트(예: 로컬 Ollama 서버)로 작성합니다. 소스 코드는 AGPL-3.0이며 [웹사이트](https://diariz.app)에서 상업용 라이선스도 제공합니다.',
       skip: '한 번에 설치되는 데스크톱 앱을 원한다면 맞지 않습니다. 설치는 Docker Compose 방식이고, [README](https://github.com/kenhayward/Diariz)는 받아쓰기 worker에 NVIDIA Container Toolkit를 명시하며 [웹사이트](https://diariz.app)는 GPU 또는 CPU에서 실행된다고 밝힙니다. 요약 텍스트는 설정한 모델 엔드포인트로 전송되므로 호스팅형 엔드포인트라면 그곳이 받게 됩니다.',
     },
+    {
+      slug: 'ghosty-notes',
+      role: '코딩 에이전트용 MCP 서버를 내장한 무료 녹음 앱',
+      bestFor: 'Markdown 노트, MCP, 무료 플랜',
+      why: '**Ghosty Notes는 [공식 사이트](https://ghostynotes.app)에 따르면 봇 없이 통화 오디오와 마이크를 녹음하고 내장 Parakeet 모델로 Mac에서 받아쓰는 Mac용 노트 앱입니다.** 사이트에는 Apple 실리콘(M1 이상)이 명시되어 있고, 노트는 선택한 폴더의 일반 Markdown 파일이며, 모든 플랜에서 무료인 내장 MCP 서버로 Claude Code, Cursor(현 Grok Build), Codex가 회의를 검색할 수 있다고 설명합니다.',
+      skip: '설정 없이 요약하고 싶거나, 오픈 소스를 원하거나, Windows PC에서 쓰려는 분에게는 맞지 않습니다. [사이트](https://ghostynotes.app)에 따르면 요약에는 LM Studio, Ollama, 본인의 API 키처럼 직접 연결하는 모델이 필요하고, 소스 코드와 라이선스는 보이지 않으며, 요금 페이지는 아직 Windows 빌드가 없다고 밝힙니다. 계정이 필요 없는 무료 플랜과 Google·Outlook 캘린더 동기화를 더하는 유료 Pro 플랜이 나와 있습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

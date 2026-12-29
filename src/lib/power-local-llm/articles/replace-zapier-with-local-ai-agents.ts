@@ -3682,7 +3682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'أعلنت Apple جهاز Mac mini الجديد في 25 أغسطس 2026: M6 (حتى 32GB، الأساسي في أمريكا $899) وM5 Pro ($1,699 بذاكرة 24GB). أرخص تكوين M5 Pro بذاكرة 64GB بسعر $2,699 في أمريكا ($1,699 مع $1,000 لترقية الذاكرة، [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios)). لا يحتاج نموذج 3B إلى 64GB.',
+            text: 'أعلنت Apple جهاز Mac mini الجديد في 25 أغسطس 2026: M6 (حتى 32GB، الأساسي في أمريكا $899) وM5 Pro ($1,699 بذاكرة 24GB). أرخص تكوين M5 Pro بذاكرة 64GB بسعر $2,699 في أمريكا ($1,699 مع $1,000 لترقية الذاكرة، [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios)). لا يحتاج نموذج 3B إلى 64GB. انظر أيضًا: [عتاد LLM المحلي](/ar/local-llms/local-llm-hardware-guide).',
           },
         ],
       },

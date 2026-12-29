@@ -70,6 +70,7 @@ import { article as a_best_smart_locks_local_control_2027 } from './articles/bes
 import { article as a_best_smart_thermostats_local_ai_2027 } from './articles/best-smart-thermostats-local-ai-2027'
 import { article as a_best_zigbee_thread_dongles_2027 } from './articles/best-zigbee-thread-dongles-2027'
 import { article as a_best_smart_home_hubs_2027 } from './articles/best-smart-home-hubs-2027'
+import { article as a_home_assistant_green_successor } from './articles/home-assistant-green-successor'
 import { article as a_nvidia_jetson_orin_nano_smart_home_review } from './articles/nvidia-jetson-orin-nano-smart-home-review'
 import { article as a_best_energy_monitoring_smart_plugs_2027 } from './articles/best-energy-monitoring-smart-plugs-2027'
 
@@ -131,6 +132,7 @@ export const smartHomeContent: Record<string, Partial<Record<Language, LLMArticl
   'best-smart-thermostats-local-ai-2027':         a_best_smart_thermostats_local_ai_2027,
   'best-zigbee-thread-dongles-2027':              a_best_zigbee_thread_dongles_2027,
   'best-smart-home-hubs-2027':                    a_best_smart_home_hubs_2027,
+  'home-assistant-green-successor':               a_home_assistant_green_successor,
   'nvidia-jetson-orin-nano-smart-home-review':    a_nvidia_jetson_orin_nano_smart_home_review,
   'best-energy-monitoring-smart-plugs-2027':      a_best_energy_monitoring_smart_plugs_2027,
 }

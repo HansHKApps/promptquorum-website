@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications d’IA locale pour notes de réunion : 8 choix pour Mac, Windows, mobile et serveur',
+  title: 'Meilleures applications d’IA locale pour notes de réunion : 9 choix pour Mac, Windows, mobile et serveur',
   seoTitle: 'Meilleures applis d’IA locale pour notes de réunion',
-  metaDescription: 'Huit applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.',
-  twitterDescription: 'Quelle application de notes de réunion choisir ? Huit applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.',
-  intro: 'Huit applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska} et {app:diariz}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette notes de réunion.',
+  metaDescription: 'Neuf applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.',
+  twitterDescription: 'Quelle application de notes de réunion choisir ? Neuf applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.',
+  intro: 'Neuf applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz} et {app:ghosty-notes}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette notes de réunion.',
   audience: 'Les personnes qui veulent enregistrer des réunions, des appels et des entretiens et obtenir une transcription et un résumé sans envoyer l’audio à un service de prise de notes dans le cloud',
   readTime: '8 min de lecture',
   primaryTerm: 'applications d’IA locale pour notes de réunion',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Neuf applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'Une application de notes de réunion enregistre un appel ou une réunion, produit une transcription, puis un résumé avec des notes ou des actions à mener. « Local » signifie que l’application fait ce travail sur votre propre ordinateur ou téléphone plutôt que sur un service web, alors que « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applications proposent aussi des moteurs en ligne en option ; vérifiez donc la colonne Exécution.',
     items: [
       'Application gratuite pour la plupart des gens : {app:yogurt} (Mac, Windows, Linux).',
       'Résumés avec un modèle Ollama local : {app:meetily} (Windows, Mac, Linux) ou {app:stenoai} (Mac Apple Silicon). Vos propres notes plus un résumé : {app:anarlog}.',
+      'Des notes que votre agent de code peut consulter via MCP : {app:ghosty-notes}.',
       'Payant : {app:talat} (Mac et Windows, option d’achat unique) et {app:viska} (iPhone et Android, achat unique). Mixte : {app:clearminutes} (iPhone, Mac, Windows, formule gratuite avec plafond mensuel de résumés par IA).',
       'Auto-hébergé pour une équipe : {app:diariz} (Docker, étiquettes de locuteurs).',
       'La dictée (taper par la voix) et les simples enregistrements sont d’autres tâches et ont leurs propres listes : voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps) et la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps).',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Application gratuite sur Mac, PC Windows ou ordinateur Linux :** {app:yogurt}.',
       '**Windows, Mac ou Linux avec un modèle Ollama local pour les résumés :** {app:meetily}. **Mac Apple Silicon, gratuit :** {app:stenoai}.',
+      '**Des notes de réunion que votre agent de code peut consulter :** {app:ghosty-notes} décrit un serveur MCP intégré, gratuit avec toutes les offres, pour Claude Code, Cursor (maintenant Grok Build) ou Codex.',
       '**Vous écrivez vos propres notes pendant l’appel :** {app:anarlog}.',
       '**Mac ou Windows, payant avec option d’achat unique :** {app:talat}.',
       '**iPhone avec une application Mac ou Windows :** {app:clearminutes}. **iPhone ou Android, achat unique :** {app:viska}.',
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Diariz est un serveur multi-utilisateurs de transcription de réunions, auto-hébergé, que vous exploitez vous-même avec Docker.** Il transcrit avec WhisperX, identifie les locuteurs avec pyannote et rédige comptes rendus et réponses de chat via n’importe quel point d’accès de modèle compatible OpenAI que vous configurez, par exemple un serveur Ollama local. Son code source est sous AGPL-3.0, et le [site](https://diariz.app) propose une licence commerciale.',
       skip: 'Passez votre chemin si vous voulez une application de bureau en un clic, car l’installation passe par Docker Compose, le [README](https://github.com/kenhayward/Diariz) indique le NVIDIA Container Toolkit pour le worker de transcription et le [site](https://diariz.app) annonce un fonctionnement sur GPU ou CPU. Le texte du résumé part vers le point d’accès de modèle que vous configurez ; un point d’accès hébergé le recevrait donc.',
     },
+    {
+      slug: 'ghosty-notes',
+      role: 'Enregistreur gratuit avec serveur MCP intégré pour agents de code',
+      bestFor: 'Notes Markdown, MCP, offre gratuite',
+      why: '**Ghosty Notes est un outil de notes pour Mac qui, selon [son site](https://ghostynotes.app), enregistre le son de l’appel et votre microphone sans robot et transcrit sur le Mac avec un modèle Parakeet intégré.** Le site indique Apple silicon (M1 ou plus récent), dit que les notes sont de simples fichiers Markdown dans un dossier de votre choix, et décrit un serveur MCP intégré, gratuit avec toutes les offres, qui permet à Claude Code, Cursor (maintenant Grok Build) ou Codex de chercher dans vos réunions.',
+      skip: 'À éviter si vous voulez des résumés sans configuration, du code ouvert ou un PC Windows : d’après le [site](https://ghostynotes.app), les résumés demandent un modèle que vous connectez, comme LM Studio, Ollama ou votre propre clé d’API ; il ne montre ni code source ni licence, et la page des tarifs dit qu’il n’existe pas encore de version Windows. Il indique une offre gratuite sans compte et une offre Pro payante qui ajoute la synchronisation des agendas Google et Outlook.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

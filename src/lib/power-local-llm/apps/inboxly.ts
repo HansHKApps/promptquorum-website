@@ -1,5 +1,5 @@
 // Local AI App Directory — Inboxly by ActNow: Mac mail client (beta) that sorts, searches, summarises, translates and drafts with AI models that run on the Mac by default (layer: desktop mail client with on-device AI)
-// Added 2026-12-22 from the owner's list (not hands-on tested). Review: inboxly-review. No maker outreach; no founder-review badge.
+// Added 2026-12-22 from the owner's list (not hands-on tested). Review: inboxly-review. 2026-12-28: the maker (York, ActNow, relayed by the owner) sent no corrections for Inboxly; founder-reviewed on the owner's instruction. Re-checked 2026-12-28: 0.1.0-beta.15 (Dec 20, 2026) is still the newest changelog entry.
 // Sources read 2026-12-22 (actnow.dev, fetched directly): /inboxly (home, "0.1.0-beta.15", Dec 20, 2026), /inboxly/changelog (0.1.0-beta.1 Oct 23, 2026 to beta.15 Dec 20, 2026), /pricing, /download/inboxly,
 //   /docs/inboxly + /accounts-and-mail + /local-ai-and-search + /shortcuts-and-faq, /docs/installation, /docs/privacy-and-models, /help/activation, /legal/privacy ("Last updated: December 18, 2026"),
 //   /legal/terms ("Last updated: November 17, 2026"), /legal/refunds.
@@ -17,7 +17,7 @@
 //   ("in US dollars", terms). Seller named in terms/refunds: "ActionNow, LLC". Licence: proprietary ("licensed, not sold"); no public source repository (the open-source ActNow apps are AudioSmith and VoxtMini).
 // - HQ: UNSET. Terms and refund policy name ActionNow, LLC but no country, address or governing law; privacy policy names no controller address; footer says only "© 2026 ActNow". Ask Hans.
 // - Compare: privateDocs (searches the user's own mail), citations (Ask your mailbox cites the messages it read; Today's brief links each line to its mail). Other segment attributes not stated = left out.
-// Last upstream update: 2026-12-20 (0.1.0-beta.15, changelog) -> 2 days before today, NOT stale.
+// Last upstream update: 2026-12-20 (0.1.0-beta.15, changelog; re-checked 2026-12-28) -> 8 days before today, NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -62,5 +62,53 @@ export const app: ToolRecord = {
   mcpSupport: true, // changelog 0.1.0-beta.5: Developer mode lets agents such as Codex or Claude work with your mail over MCP (off by default); not tested
   verdict: 'Best for Apple-silicon Mac users on macOS 15 or later who juggle several mail accounts (Gmail, iCloud, QQ Mail, 163 or any IMAP server) and want sorting, search by meaning, summaries and drafts from models that, per the maker, run on the Mac; limited by beta status, closed source, a one-time paid licence after a 15-day trial, app-password sign-in with no Outlook or Exchange yet, an initial model download of about 1.3 GB (2.3 GB more for the writing model), an optional remote model that only the changelog mentions, and no hands-on testing by PromptQuorum.',
   reviewSlug: 'inboxly-review',
-  lastVerifiedDate: '2026-12-22',
+  founderReviewedDate: '2026-12-28', // maker (York, ActNow) thanked for the review and sent no corrections (2026-12-28); badge set on the owner's instruction
+  founder: {
+    who: {
+      en: "York, maker of Inboxly (ActNow)",
+      de: "York, Entwickler von Inboxly (ActNow)",
+      es: "York, desarrollador de Inboxly (ActNow)",
+      fr: "York, développeur d’Inboxly (ActNow)",
+      ja: "York氏、Inboxly開発者（ActNow）",
+      zh: "York，Inboxly 开发者（ActNow）",
+      pt: "York, desenvolvedor do Inboxly (ActNow)",
+      ar: "York، مطوّر Inboxly ‏(ActNow)",
+      ko: "York, Inboxly 개발자(ActNow)",
+    },
+    providedDate: '2026-12-29',
+    why: {
+      en: "Inboxly brings Gmail, iCloud and any IMAP account into one inbox and puts the mail that needs a reply first.",
+      de: "Inboxly führt Gmail, iCloud und jedes IMAP-Konto in einem Posteingang zusammen und stellt die Mails, die eine Antwort brauchen, nach oben.",
+      es: "Inboxly reúne Gmail, iCloud y cualquier cuenta IMAP en una sola bandeja y pone primero el correo que necesita respuesta.",
+      fr: "Inboxly réunit Gmail, iCloud et tout compte IMAP dans une seule boîte de réception et place en tête les e-mails qui attendent une réponse.",
+      ja: "Inboxlyは、Gmail、iCloud、そして任意のIMAPアカウントを1つの受信箱にまとめ、返信が必要なメールを先頭に表示します。",
+      zh: "Inboxly 把 Gmail、iCloud 和任意 IMAP 账户汇集到一个收件箱，并把需要回复的邮件排在最前面。",
+      pt: "O Inboxly reúne Gmail, iCloud e qualquer conta IMAP em uma única caixa de entrada e coloca em primeiro lugar os e-mails que precisam de resposta.",
+      ar: "يجمع Inboxly حسابات Gmail وiCloud وأي حساب IMAP في صندوق وارد واحد، ويضع في المقدمة الرسائل التي تحتاج إلى ردّ.",
+      ko: "Inboxly는 Gmail, iCloud 및 모든 IMAP 계정을 하나의 받은편지함에 모으고 답장이 필요한 메일을 맨 앞에 보여 줍니다.",
+    },
+    pullQuote: {
+      en: "Inboxly brings Gmail, iCloud and any IMAP account into one inbox and puts the mail that needs a reply first.",
+      de: "Inboxly führt Gmail, iCloud und jedes IMAP-Konto in einem Posteingang zusammen und stellt die Mails, die eine Antwort brauchen, nach oben.",
+      es: "Inboxly reúne Gmail, iCloud y cualquier cuenta IMAP en una sola bandeja y pone primero el correo que necesita respuesta.",
+      fr: "Inboxly réunit Gmail, iCloud et tout compte IMAP dans une seule boîte de réception et place en tête les e-mails qui attendent une réponse.",
+      ja: "Inboxlyは、Gmail、iCloud、そして任意のIMAPアカウントを1つの受信箱にまとめ、返信が必要なメールを先頭に表示します。",
+      zh: "Inboxly 把 Gmail、iCloud 和任意 IMAP 账户汇集到一个收件箱，并把需要回复的邮件排在最前面。",
+      pt: "O Inboxly reúne Gmail, iCloud e qualquer conta IMAP em uma única caixa de entrada e coloca em primeiro lugar os e-mails que precisam de resposta.",
+      ar: "يجمع Inboxly حسابات Gmail وiCloud وأي حساب IMAP في صندوق وارد واحد، ويضع في المقدمة الرسائل التي تحتاج إلى ردّ.",
+      ko: "Inboxly는 Gmail, iCloud 및 모든 IMAP 계정을 하나의 받은편지함에 모으고 답장이 필요한 메일을 맨 앞에 보여 줍니다.",
+    },
+    fullQuote: {
+      en: ["Inboxly brings Gmail, iCloud and any IMAP account into one inbox and puts the mail that needs a reply first. Its AI runs on your Mac by default. It is still in beta."],
+      de: ["Inboxly führt Gmail, iCloud und jedes IMAP-Konto in einem Posteingang zusammen und stellt die Mails, die eine Antwort brauchen, nach oben. Die KI läuft standardmäßig auf Ihrem Mac. Die App befindet sich noch in der Beta."],
+      es: ["Inboxly reúne Gmail, iCloud y cualquier cuenta IMAP en una sola bandeja y pone primero el correo que necesita respuesta. Su IA se ejecuta por defecto en tu Mac. Todavía está en beta."],
+      fr: ["Inboxly réunit Gmail, iCloud et tout compte IMAP dans une seule boîte de réception et place en tête les e-mails qui attendent une réponse. Son IA s’exécute par défaut sur votre Mac. Elle est encore en bêta."],
+      ja: ["Inboxlyは、Gmail、iCloud、そして任意のIMAPアカウントを1つの受信箱にまとめ、返信が必要なメールを先頭に表示します。AIは初期設定でMac上で動作します。現在はまだベータ版です。"],
+      zh: ["Inboxly 把 Gmail、iCloud 和任意 IMAP 账户汇集到一个收件箱，并把需要回复的邮件排在最前面。它的 AI 默认在你的 Mac 上运行。目前仍处于测试阶段。"],
+      pt: ["O Inboxly reúne Gmail, iCloud e qualquer conta IMAP em uma única caixa de entrada e coloca em primeiro lugar os e-mails que precisam de resposta. A IA roda por padrão no seu Mac. Ainda está em beta."],
+      ar: ["يجمع Inboxly حسابات Gmail وiCloud وأي حساب IMAP في صندوق وارد واحد، ويضع في المقدمة الرسائل التي تحتاج إلى ردّ. ويعمل الذكاء الاصطناعي فيه على جهاز Mac لديك افتراضيًا. وما زال في مرحلة تجريبية."],
+      ko: ["Inboxly는 Gmail, iCloud 및 모든 IMAP 계정을 하나의 받은편지함에 모으고 답장이 필요한 메일을 맨 앞에 보여 줍니다. AI는 기본적으로 사용자의 Mac에서 실행됩니다. 아직 베타 단계입니다."],
+    },
+  },
+  lastVerifiedDate: '2026-12-28',
 }

@@ -2494,7 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Q4（4ビット）で量子化された7Bモデルは**6～8GB VRAM**を必要とし、Q5（5ビット）は**7～9GB**、Q8（8ビット）は**8～10GB**を必要とします。',
           '実際には：**8GBは最低限**で、Q4で7Bモデルでの快適な推論とバッチ処理用のスペースがあります。',
           '6GBカード（RTX 2060）は技術的に機能しますがアグレッシブな最適化が必要で、より高いバッチに余裕がありません。',
-          'GPUコストは経済性の一面であり、トークンコストはもう一面です。ローカル推論はAPIのトークン課金を排除しますが、プロンプト長は依然としてレイテンシとスループットに影響します。トークン、価格体系、最適化戦略を含むコスト全体像については、[トークン、コスト、制限：AIプロンプティングの経済学](https://www.promptquorum.com/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)をご覧ください。',
+          'GPUコストは経済性の一面であり、トークンコストはもう一面です。ローカル推論はAPIのトークン課金を排除しますが、プロンプト長は依然としてレイテンシとスループットに影響します。トークン、価格体系、最適化戦略を含むコスト全体像については、[トークン、コスト、制限：AIプロンプティングの経済学](https://www.promptquorum.com/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)をご覧ください。関連ガイド：[低スペックPC向け最速ローカルLLM 2026](/ja/local-llms/fastest-local-llms-low-end-pcs)。',
         ],
       },
       'best-by-use-case': {
@@ -2914,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7B模型在Q4（4位）量化时需要**6-8GB VRAM**；Q5（5位）需要**7-9GB**；Q8（8位）需要**8-10GB**。**',
           '实际上：**8GB是最低限度**，在Q4的7B模型上舒适推理，有批处理空间。',
           '6GB显卡（RTX 2060）在技术上可行但需要积极优化，无法支持更高的批大小。',
-          'GPU成本是经济性的一面；token成本是另一面。本地推理消除了按token计费的API费用，但提示词长度仍然影响延迟和吞吐量。完整的成本图景——token、定价层级和优化策略——请参阅[token、成本与限制：AI提示词经济学](https://www.promptquorum.com/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)。',
+          'GPU成本是经济性的一面；token成本是另一面。本地推理消除了按token计费的API费用，但提示词长度仍然影响延迟和吞吐量。完整的成本图景——token、定价层级和优化策略——请参阅[token、成本与限制：AI提示词经济学](https://www.promptquorum.com/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)。另请参阅：[低配电脑最快本地LLM 2026](/zh/local-llms/fastest-local-llms-low-end-pcs)。',
         ],
       },
       'best-by-use-case': {

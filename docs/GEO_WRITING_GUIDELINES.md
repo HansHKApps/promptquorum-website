@@ -809,6 +809,31 @@ Title tags appear in Google search results, browser tabs, and AI engine citation
 
 ---
 
+### Rule 2d-bis: Headlines Are Positive and Plain: No Negative Nuggets, No Questions (owner rule 2026-12-28, HARD)
+
+**Case:** the HeyNixi review shipped with the H1 "HeyNixi Review: Mac Beta Is Only in the Release Notes". It states a detail of how the maker's website is organised, in a negative frame. A reader who searches "heynixi review" learns nothing from it: not what the app is, not what it gives them. The owner called it trash. He was right.
+
+**Why it happened:** `docs/PAGE_UPDATER.md` Step 0.4 asked for a differentiating nugget in the title and preferred the contrarian angle. I took the finding that was new to us (the home page and the release notes disagree) and put it in the H1 as a negative.
+
+**The purpose of a headline (owner, 2026-12-28):** it makes people want to read the article. It raises interest and curiosity in a positive way. It never offends the reader, and it never offends the maker or developer: makers and developers read our pages, and they must be able to share a page about their product with pride. Keep it positive.
+
+**The nugget is a gold nugget (owner, 2026-12-28):** a unique technical feature, a standout capability (for example a unique recording feature) or the use the product is best for. It is something good the reader wants to find, never a problem or a gap. "The only" and "the best for X" need a verifiable basis or a scope (`docs/PAGE_UPDATER.md` Step 0.4).
+
+**Rules**
+0. **Interest, not offence.** Ask two questions before commit: "Would a reader of the search results want to click this?" and "Would the maker be happy to share this page?" Both must be yes. Name the real strength, feature or use the reader gets; honest limits and risks are written in the body, calmly and with source and date, never as the headline.
+1. **The H1 says something positive and useful about the subject**: what it does, what the reader gets, who it fits, what it costs when that is good news. It names the product and the page type first.
+2. **No negative nugget in any H1, SEO title or meta title.** No "not", "only", "missing", "unsigned", "no", "without", "skip", "should not", "warning", "problem", "flaw" as the hook. Drawbacks, risks and gaps are real and stay in the page, in the body, with source and date (for example the "Before you install" section). The risk gate and honesty rules are unchanged; only the headline frame changes.
+3. **No question headlines.** An H1 is a statement, not "Is X safe?", "Wait or buy?", "Should you use X?". A question belongs in an FAQ entry or an H2 when it is the exact query being answered. Exception: only an explicit owner instruction for that page.
+4. **Never put an inconsistency in the maker's own materials, our research path or a source name in the H1** ("only in the release notes", "not on the home page", "per the changelog").
+5. **Plain words.** No insider terms (release notes, assets, builds, changelog) and no sentence that only makes sense to someone who has read our fact file.
+6. **Max one hook per title**, after the name and the page type. Example for HeyNixi: "HeyNixi Review: Free Voice Typing and Voice Commands for Windows and Mac".
+7. **Read the title in each locale** before commit. If a native speaker would not click it, it is not done.
+8. **If no positive, useful hook exists, use the plain title** ("<Name> Review: Features, Price and Setup"). A plain title is better than a clever or negative one.
+
+**Check:** every new page and every title change reports one line: "H1 reader test: pass, <the H1>" (positive, makes the reader want to read, the maker would share it, not a question, no source or research detail).
+
+---
+
 ### Rule 2e: Avoid Generic Title Patterns Across Related Articles (CTR Prevention) ⭐
 
 **Problem:** When multiple articles in the same topic area use identical title patterns (e.g., "Complete Guide", "Full Comparison", "Everything You Need"), SERPs show repetitive snippets → lower CTR across the entire topic cluster.

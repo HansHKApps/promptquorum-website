@@ -3580,7 +3580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'remote-connection',
         title: 'Conexão remota a uma máquina em casa',
         content:
-          '**A configuração mais simples para a maioria dos usuários de tablet: execute Ollama e Open WebUI no seu Mac ou PC em casa, depois acesse a interface de chat pelo navegador do seu tablet na mesma rede Wi-Fi.**',
+          '**A configuração mais simples para a maioria dos usuários de tablet: execute Ollama e Open WebUI no seu Mac ou PC em casa, depois acesse a interface de chat pelo navegador do seu tablet na mesma rede Wi-Fi.** Veja também: [Melhores Notebooks Silenciosos para LLMs Locais](/pt/local-llms/best-laptops-local-llm).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3609,7 +3609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Recomendações de modelos por dispositivo',
         content:
-          '**A escolha do modelo é determinada pela RAM disponível, não pelas preferências.**',
+          '**A escolha do modelo é determinada pela RAM disponível, não pelas preferências.** Veja também: [Melhores modelos de LLM para celulares em 2026](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm). Veja também: [Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms).',
         columns: ['Dispositivo / RAM', 'Modelo recomendado', 'Velocidade', 'Ideal para'],
         rows: [
           { 'Dispositivo / RAM': 'iPad Air M4 (12 GB)', 'Modelo recomendado': 'Phi-4 Mini Q4 / Llama 3.2 3B Q4', 'Velocidade': '~18 a 20 tok/s', 'Ideal para': 'Assistência de escrita, resumo' },

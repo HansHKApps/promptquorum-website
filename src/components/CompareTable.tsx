@@ -81,8 +81,8 @@ export function CompareTable({ columns, rows, lang, ui, localePrefix = '', siteL
               <td className="px-2 py-2">
                 <div className="flex max-w-[8.5rem] flex-col items-start gap-1.5 [&_a]:max-w-full [&_a]:[overflow-wrap:anywhere]">
                   {r.reviewPath ? (
-                    <Link href={`${localePrefix}${r.reviewPath}`} className="whitespace-nowrap font-semibold text-primary hover:underline">
-                      {ui.readReview} →
+                    <Link href={`${localePrefix}${r.reviewPath}`} className="font-semibold text-primary hover:underline">
+                      {ui.readReview}: {r.name} →
                     </Link>
                   ) : (
                     <span className="text-text-muted">—</span>

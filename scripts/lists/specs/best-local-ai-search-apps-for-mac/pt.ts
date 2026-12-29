@@ -73,8 +73,8 @@ export const copy: ListCopy = {
       slug: 'refto',
       role: 'Uma biblioteca para Mac com referências salvas',
       bestFor: 'Imagens, PDFs e páginas web em uma biblioteca',
-      why: '**O Refto reúne imagens, vídeos, áudio, PDFs, documentos e páginas web em uma biblioteca no seu Mac e os acha pelo que mostram e dizem.** [O site do desenvolvedor](https://refto.one) indica macOS 15 ou posterior com chip Apple, diz que a IA roda no Mac e publica um endpoint MCP, uma API e uma extensão de navegador para salvar páginas.',
-      skip: 'Pule se você quer um app gratuito ou usa um macOS mais antigo: segundo o site, o Refto é gratuito por um período de teste em cada Mac e depois é uma compra única. A página inicial não indica licença nem descreve o uso da rede, então leia as informações de privacidade do desenvolvedor antes de indexar arquivos sensíveis.',
+      why: '**O Refto reúne imagens, vídeos, áudio, PDFs, documentos e páginas web em uma biblioteca no seu Mac e os acha pelo que mostram e dizem.** [O site do desenvolvedor](https://refto.one) indica macOS 15 ou posterior com chip Apple, diz que a IA roda no Mac por padrão e publica um endpoint MCP, uma API e uma extensão de navegador para salvar páginas.',
+      skip: 'Pule se você quer um app gratuito ou usa um macOS mais antigo: segundo o site, o Refto é gratuito por um período de teste em cada Mac e depois é uma compra única. A página inicial não indica licença, e a [política de privacidade](https://refto.one/privacy) do desenvolvedor descreve o recurso opcional Cloud AI (beta), que, depois de ativado, envia cópias reduzidas dos itens escolhidos a um serviço em nuvem; leia-a antes de indexar arquivos sensíveis.',
     },
     {
       slug: 'autorag',

@@ -1361,7 +1361,7 @@ formula: {
 { 'Niveau de VRAM': '32 GB', 'Modèle adapté (Q4)': '22B en Q8 (~23 GB) ou 32B en Q5 (~22 GB)', 'GPU exemples': 'RTX 5090', 'Ce qui tient': 'Une seule carte ne suffit pas pour un 70B en Q4' },
 { 'Niveau de VRAM': '48 GB', 'Modèle adapté (Q4)': '70B en Q4 (~42 GB)', 'GPU exemples': '2× RTX 4090, RTX 6000 Ada', 'Ce qui tient': 'Q5 (~50 GB) exige un déchargement partiel' },
 { 'Niveau de VRAM': '64 GB+ (mémoire unifiée)', 'Modèle adapté (Q4)': '70B en Q4 ou Q5 sans montage multi-GPU', 'GPU exemples': 'Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)', 'Ce qui tient': 'Grands modèles, avec une marge pour macOS' },
-], note: 'Sous Linux, le DGX Spark de NVIDIA est une autre option à mémoire unifiée, avec 128 GB dans un ordinateur compact : voir la [fiche technique et le prix du DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation).' },
+], note: 'Sous Linux, le DGX Spark de NVIDIA est une autre option à mémoire unifiée, avec 128 GB dans un ordinateur compact : voir la [fiche technique et le prix du DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation). Voir aussi : [Modèles 70B sur Apple Silicon 2026](/fr/local-llms/running-70b-models-apple-silicon-m5-max).' },
 'download-sizes': { id: 'download-sizes', title: 'Combien de Go pèsent les modèles locaux à télécharger ?', content: [
 'Tailles de téléchargement par défaut dans la bibliothèque Ollama. Le modèle a besoin de cette mémoire pour les poids, plus le cache KV et la surcharge du runtime.',
 ], columns: [
@@ -1656,7 +1656,7 @@ formula: {
 { 'VRAM-Stufe': '32 GB', 'Passendes Modell (Q4)': '22B in Q8 (~23 GB) oder 32B in Q5 (~22 GB)', 'Beispiel-GPUs': 'RTX 5090', 'Was passt': 'Eine Karte reicht nicht für 70B in Q4' },
 { 'VRAM-Stufe': '48 GB', 'Passendes Modell (Q4)': '70B in Q4 (~42 GB)', 'Beispiel-GPUs': '2× RTX 4090, RTX 6000 Ada', 'Was passt': 'Q5 (~50 GB) braucht teilweises CPU-Offloading' },
 { 'VRAM-Stufe': '64 GB+ (Unified Memory)', 'Passendes Modell (Q4)': '70B in Q4 oder Q5 ohne Multi-GPU-Aufbau', 'Beispiel-GPUs': 'Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)', 'Was passt': 'Große Modelle, mit Reserve für macOS' },
-], note: 'Für Linux-Nutzer ist NVIDIAs DGX Spark eine weitere Option mit Unified Memory, mit 128 GB in einem kompakten Desktop: siehe [DGX Spark – technische Daten und Preis](/de/local-llms/nvidia-dgx-spark-local-ai-workstation).' },
+], note: 'Für Linux-Nutzer ist NVIDIAs DGX Spark eine weitere Option mit Unified Memory, mit 128 GB in einem kompakten Desktop: siehe [DGX Spark – technische Daten und Preis](/de/local-llms/nvidia-dgx-spark-local-ai-workstation). Siehe auch: [70B-Modelle auf Apple Silicon 2026](/de/local-llms/running-70b-models-apple-silicon-m5-max).' },
 'download-sizes': { id: 'download-sizes', title: 'Wie viele GB haben lokale Modell-Downloads?', content: [
 'Das sind die Standard-Downloadgrößen der Ollama-Bibliothek. So viel Speicher brauchen die Gewichte, dazu kommen KV-Cache und Laufzeit-Overhead.',
 ], columns: [
@@ -1826,7 +1826,7 @@ formula: {
 { 'VRAM容量': '32 GB', '適したモデル（Q4）': 'Q8の22B（約23 GB）またはQ5の32B（約22 GB）', 'GPUの例': 'RTX 5090', '収まる範囲': '1枚では70B Q4に不足' },
 { 'VRAM容量': '48 GB', '適したモデル（Q4）': 'Q4の70B（約42 GB）', 'GPUの例': '2× RTX 4090, RTX 6000 Ada', '収まる範囲': 'Q5（約50 GB）はCPUへの部分オフロードが必要' },
 { 'VRAM容量': '64 GB以上（ユニファイドメモリ）', '適したモデル（Q4）': 'マルチGPUなしでQ4／Q5の70B', 'GPUの例': 'Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)', '収まる範囲': 'macOS分の余裕を残せば大型モデルも' },
-], note: 'Linuxを使う場合は、128 GBのユニファイドメモリを小型デスクトップに搭載したNVIDIA DGX Sparkも選択肢です。詳しくは[DGX Sparkの仕様と価格](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)をご覧ください。' },
+], note: 'Linuxを使う場合は、128 GBのユニファイドメモリを小型デスクトップに搭載したNVIDIA DGX Sparkも選択肢です。詳しくは[DGX Sparkの仕様と価格](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)をご覧ください。関連ガイド：[Apple Siliconで70Bモデルを動かす2026](/ja/local-llms/running-70b-models-apple-silicon-m5-max)。' },
 'download-sizes': { id: 'download-sizes', title: 'ローカルモデルのダウンロードは何GB？', content: [
 'Ollamaライブラリの標準ダウンロードサイズです。重みにこのメモリが必要で、KVキャッシュとランタイムの分が加わります。',
 ], columns: [
@@ -2016,7 +2016,7 @@ formula: {
 { '显存档位': '32 GB', '适合的模型（Q4）': 'Q8的22B（约23 GB）或Q5的32B（约22 GB）', '显卡示例': 'RTX 5090', '可运行范围': '单卡仍不够运行70B Q4' },
 { '显存档位': '48 GB', '适合的模型（Q4）': 'Q4的70B（约42 GB）', '显卡示例': '2× RTX 4090, RTX 6000 Ada', '可运行范围': 'Q5（约50 GB）需部分卸载到CPU' },
 { '显存档位': '64 GB以上（统一内存）', '适合的模型（Q4）': '无需多卡即可运行Q4/Q5的70B', '显卡示例': 'Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)', '可运行范围': '为macOS留足余量时可跑大模型' },
-], note: '如果使用 Linux，NVIDIA DGX Spark 是另一种统一内存方案，在一台小型台式机中配备 128 GB 内存，详见[DGX Spark 的规格与价格](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)。' },
+], note: '如果使用 Linux，NVIDIA DGX Spark 是另一种统一内存方案，在一台小型台式机中配备 128 GB 内存，详见[DGX Spark 的规格与价格](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)。另请参阅：[在 Apple Silicon 上运行 70B 模型 2026](/zh/local-llms/running-70b-models-apple-silicon-m5-max)。' },
 'download-sizes': { id: 'download-sizes', title: '本地模型下载有多少GB？', content: [
 '以下是Ollama模型库的默认下载大小。权重需要这么多内存，另外还要KV缓存和运行时开销。',
 ], columns: [

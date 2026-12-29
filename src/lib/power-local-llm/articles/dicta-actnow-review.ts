@@ -1,8 +1,8 @@
 // Dicta (ActNow) Review: paid Mac meeting recorder, transcriber and summariser with on-device models (closed source, one-time licence)
 // Slug: dicta-actnow-review
-// Facts read 2026-12-22 from actnow.dev/dicta, /changelog, /download/dicta, /legal/privacy, /legal/dicta-recorder, /legal/terms. Not hands-on tested, no network capture.
+// Facts read 2026-12-22 from actnow.dev/dicta, /changelog, /download/dicta, /legal/privacy, /legal/dicta-recorder, /legal/terms. Not hands-on tested, no network capture. Re-read 2026-12-28 after the maker's correction (actnow.dev/dicta, /changelog, /download/dicta, /legal/dicta-recorder, App Store listing apps.apple.com/app/id6833270634): Dicta Recorder for iPhone is no longer a TestFlight beta, it is free on the App Store (iOS 17 or later).
 // Several unrelated products are also called Dicta; this review covers only the ActNow app.
-// Stale-project warning is OFF (version 0.1.1 released 2026-12-21; changelog is the primary source).
+// Stale-project warning is OFF (stable 0.1.1 released 2026-12-21; beta 0.1.2-beta.1 on 2026-12-24; changelog is the primary source). Review text still describes stable 0.1.1 and names the beta.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -78,6 +78,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -114,7 +118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Models run on the Mac with MLX, according to the developer; it names Whisper for multilingual transcription.",
           "Also offers chat, a library-wide Ask search, translation and export to SRT, VTT, Markdown, CSV, JSON, text and PDF.",
           "Closed source; one-time licence for 2 or 3 Macs, with a 15-day free trial per Mac.",
-          "Latest version read: 0.1.1, released on 21 December 2026.",
+          "Latest stable version read: 0.1.1, released on 21 December 2026; the changelog also lists beta 0.1.2-beta.1 from 24 December 2026.",
           "Needs macOS 15 or later and Apple silicon; 16 GB RAM is recommended."
         ]
       },
@@ -143,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "iPhone companion",
-            "Link": "[Dicta Recorder on TestFlight](https://testflight.apple.com/join/rHjEHXGw)"
+            "Link": "[Dicta Recorder on the App Store](https://apps.apple.com/app/id6833270634)"
           },
           {
             "Item": "Privacy policy",
@@ -158,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[ActNow terms of service](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "As read on 22 December 2026, the early-bird price is $5.99 for 2 Macs or $7.99 for 3 Macs, paid once with updates included; the developer shows $8.99 as the regular price. Each Mac has a 15-day free trial. Dicta Recorder for iPhone is a public beta."
+        "note": "As read on 28 December 2026, the early-bird price is $5.99 for 2 Macs or $7.99 for 3 Macs, paid once with updates included; the developer shows $8.99 as the regular price. Each Mac has a 15-day free trial. Dicta Recorder for iPhone is free on the App Store and needs iOS 17 or later."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -297,6 +301,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "York of ActNow sent this note on 29 December 2026. It is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "“Dicta is for people who want a written record of a meeting without inviting a bot to the call. It transcribes, tells speakers apart and writes the summary with models that run on the Mac. You try it for 15 days, then buy it once; there is no subscription.”"
+        ],
+        "note": "— York (ActNow), maker of Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -342,6 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dicta product page](https://actnow.dev/dicta) — features, models, requirements and price.",
           "[Changelog](https://actnow.dev/changelog) — version 0.1.1 and release dates.",
           "[Privacy policy](https://actnow.dev/legal/privacy) — data handling and network use.",
+          "[Dicta Recorder on the App Store](https://apps.apple.com/app/id6833270634) — price and requirements of the iPhone app.",
           "[Dicta Recorder privacy policy](https://actnow.dev/legal/dicta-recorder) — iPhone app and pairing.",
           "[Terms of service](https://actnow.dev/legal/terms) — licence terms.",
           "[Download page](https://actnow.dev/download/dicta) — account requirement."
@@ -427,6 +441,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -463,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Modelle laufen laut Entwickler mit MLX auf dem Mac; für mehrsprachige Transkription nennt er Whisper.",
           "Dazu kommen Chat, eine Ask-Suche über die ganze Bibliothek, Übersetzung und Export als SRT, VTT, Markdown, CSV, JSON, Text und PDF.",
           "Geschlossener Quellcode; einmalige Lizenz für 2 oder 3 Macs, mit 15 Tagen Testzeit pro Mac.",
-          "Gelesene aktuelle Version: 0.1.1, veröffentlicht am 21. Dezember 2026.",
+          "Gelesene aktuelle stabile Version: 0.1.1, veröffentlicht am 21. Dezember 2026; der Changelog nennt außerdem die Beta 0.1.2-beta.1 vom 24. Dezember 2026.",
           "Erfordert macOS 15 oder neuer und Apple Silicon; empfohlen sind 16 GB RAM."
         ]
       },
@@ -492,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Angebot": "iPhone-Begleiter",
-            "Link": "[Dicta Recorder auf TestFlight](https://testflight.apple.com/join/rHjEHXGw)"
+            "Link": "[Dicta Recorder im App Store](https://apps.apple.com/app/id6833270634)"
           },
           {
             "Angebot": "Datenschutzerklärung",
@@ -507,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[ActNow-Nutzungsbedingungen](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "Stand 22. Dezember 2026 beträgt der Early-Bird-Preis 5,99 $ für 2 Macs oder 7,99 $ für 3 Macs, einmal bezahlt und mit Updates; als regulären Preis nennt der Entwickler 8,99 $. Jeder Mac hat 15 Tage Testzeit. Dicta Recorder für das iPhone ist eine öffentliche Beta. Preise in US-Dollar; die Preise in Deutschland können abweichen."
+        "note": "Stand 28. Dezember 2026 beträgt der Early-Bird-Preis 5,99 $ für 2 Macs oder 7,99 $ für 3 Macs, einmal bezahlt und mit Updates; als regulären Preis nennt der Entwickler 8,99 $. Jeder Mac hat 15 Tage Testzeit. Dicta Recorder für das iPhone ist kostenlos im App Store erhältlich und braucht iOS 17 oder neuer. Preise in US-Dollar; die Preise in Deutschland können abweichen."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -646,6 +664,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "York von ActNow hat diese Notiz am 29. Dezember 2026 geschickt. Sie gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "„Dicta ist für Menschen, die ein schriftliches Protokoll ihrer Besprechung wollen, ohne einen Bot in den Call einzuladen. Die App transkribiert, unterscheidet die Sprechenden und schreibt die Zusammenfassung mit Modellen, die auf dem Mac laufen. Sie testen 15 Tage lang und kaufen dann einmalig; es gibt kein Abo.“"
+        ],
+        "note": "— York (ActNow), Entwickler von Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
@@ -691,6 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dicta-Produktseite](https://actnow.dev/dicta) — Funktionen, Modelle, Anforderungen und Preis.",
           "[Changelog](https://actnow.dev/changelog) — Version 0.1.1 und Veröffentlichungsdaten.",
           "[Datenschutzerklärung](https://actnow.dev/legal/privacy) — Datenverarbeitung und Netznutzung.",
+          "[Dicta Recorder im App Store](https://apps.apple.com/app/id6833270634) — Preis und Voraussetzungen der iPhone-App.",
           "[Datenschutzerklärung Dicta Recorder](https://actnow.dev/legal/dicta-recorder) — iPhone-App und Kopplung.",
           "[Nutzungsbedingungen](https://actnow.dev/legal/terms) — Lizenzbedingungen.",
           "[Download-Seite](https://actnow.dev/download/dicta) — Kontopflicht."
@@ -776,6 +804,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Del desarrollador",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -812,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Los modelos se ejecutan en el Mac con MLX, según el desarrollador; para la transcripción multilingüe nombra Whisper.",
           "Ofrece además chat, una búsqueda Ask en toda la biblioteca, traducción y exportación a SRT, VTT, Markdown, CSV, JSON, texto y PDF.",
           "Código cerrado; licencia de pago único para 2 o 3 Mac, con 15 días de prueba por Mac.",
-          "Última versión leída: 0.1.1, publicada el 21 de diciembre de 2026.",
+          "Última versión estable leída: 0.1.1, publicada el 21 de diciembre de 2026; el changelog lista además la beta 0.1.2-beta.1 del 24 de diciembre de 2026.",
           "Requiere macOS 15 o posterior y Apple silicon; se recomiendan 16 GB de RAM."
         ]
       },
@@ -841,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Compañera para iPhone",
-            "Enlace": "[Dicta Recorder en TestFlight](https://testflight.apple.com/join/rHjEHXGw)"
+            "Enlace": "[Dicta Recorder en la App Store](https://apps.apple.com/app/id6833270634)"
           },
           {
             "Elemento": "Política de privacidad",
@@ -856,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Términos de servicio de ActNow](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "Según lo leído el 22 de diciembre de 2026, el precio de lanzamiento es $5.99 por 2 Mac o $7.99 por 3 Mac, pago único con actualizaciones incluidas; el desarrollador muestra $8.99 como precio normal. Cada Mac tiene 15 días de prueba. Dicta Recorder para iPhone es una beta pública. Los precios en tu país pueden variar según impuestos locales."
+        "note": "Según lo leído el 28 de diciembre de 2026, el precio de lanzamiento es $5.99 por 2 Mac o $7.99 por 3 Mac, pago único con actualizaciones incluidas; el desarrollador muestra $8.99 como precio normal. Cada Mac tiene 15 días de prueba. Dicta Recorder para iPhone es gratis en la App Store y requiere iOS 17 o posterior. Los precios en tu país pueden variar según impuestos locales."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -995,6 +1027,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del desarrollador",
+        "content": [
+          "York, de ActNow, envió esta nota el 29 de diciembre de 2026. Son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
+          "“Dicta es para quienes quieren un registro escrito de una reunión sin invitar a un bot a la llamada. Transcribe, distingue a los participantes y escribe el resumen con modelos que se ejecutan en el Mac. Lo pruebas durante 15 días y luego lo compras una sola vez; no hay suscripción.”"
+        ],
+        "note": "— York (ActNow), desarrollador de Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1040,6 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Página del producto Dicta](https://actnow.dev/dicta) — funciones, modelos, requisitos y precio.",
           "[Changelog](https://actnow.dev/changelog) — versión 0.1.1 y fechas de publicación.",
           "[Política de privacidad](https://actnow.dev/legal/privacy) — tratamiento de datos y uso de red.",
+          "[Dicta Recorder en la App Store](https://apps.apple.com/app/id6833270634) — precio y requisitos de la app de iPhone.",
           "[Política de privacidad de Dicta Recorder](https://actnow.dev/legal/dicta-recorder) — app de iPhone y emparejamiento.",
           "[Términos de servicio](https://actnow.dev/legal/terms) — condiciones de la licencia.",
           "[Página de descarga](https://actnow.dev/download/dicta) — requisito de cuenta."
@@ -1125,6 +1167,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Le mot du développeur",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -1161,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les modèles tournent sur le Mac avec MLX, selon le développeur ; il cite Whisper pour la transcription multilingue.",
           "Propose aussi un chat, une recherche Ask sur toute la bibliothèque, la traduction et l’export en SRT, VTT, Markdown, CSV, JSON, texte et PDF.",
           "Code fermé ; licence unique pour 2 ou 3 Mac, avec 15 jours d’essai par Mac.",
-          "Dernière version lue : 0.1.1, sortie le 21 décembre 2026.",
+          "Dernière version stable lue : 0.1.1, sortie le 21 décembre 2026 ; le changelog liste aussi la bêta 0.1.2-beta.1 du 24 décembre 2026.",
           "Exige macOS 15 ou plus récent et Apple silicon ; 16 Go de RAM recommandés."
         ]
       },
@@ -1190,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Compagnon iPhone",
-            "Lien": "[Dicta Recorder sur TestFlight](https://testflight.apple.com/join/rHjEHXGw)"
+            "Lien": "[Dicta Recorder sur l’App Store](https://apps.apple.com/app/id6833270634)"
           },
           {
             "Élément": "Politique de confidentialité",
@@ -1205,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Conditions d’utilisation d’ActNow](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "D’après la lecture du 22 décembre 2026, le prix de lancement est de 5,99 $ pour 2 Mac ou 7,99 $ pour 3 Mac, payé une fois, mises à jour comprises ; le développeur affiche 8,99 $ comme prix normal. Chaque Mac a 15 jours d’essai. Dicta Recorder pour iPhone est une bêta publique. Prix en dollars US ; les prix en France peuvent varier."
+        "note": "D’après la lecture du 28 décembre 2026, le prix de lancement est de 5,99 $ pour 2 Mac ou 7,99 $ pour 3 Mac, payé une fois, mises à jour comprises ; le développeur affiche 8,99 $ comme prix normal. Chaque Mac a 15 jours d’essai. Dicta Recorder pour iPhone est gratuit sur l’App Store et exige iOS 17 ou plus récent. Prix en dollars US ; les prix en France peuvent varier."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1344,6 +1390,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du développeur",
+        "content": [
+          "York, d’ActNow, a envoyé cette note le 29 décembre 2026. Ce sont les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
+          "“Dicta s’adresse à ceux qui veulent un compte rendu écrit d’une réunion sans inviter un bot à l’appel. Elle transcrit, distingue les intervenants et rédige le résumé avec des modèles qui tournent sur le Mac. Vous l’essayez pendant 15 jours, puis vous l’achetez une seule fois ; il n’y a pas d’abonnement.”"
+        ],
+        "note": "— York (ActNow), développeur de Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1389,6 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page produit de Dicta](https://actnow.dev/dicta) — fonctions, modèles, prérequis et prix.",
           "[Changelog](https://actnow.dev/changelog) — version 0.1.1 et dates de sortie.",
           "[Politique de confidentialité](https://actnow.dev/legal/privacy) — traitement des données et usage du réseau.",
+          "[Dicta Recorder sur l’App Store](https://apps.apple.com/app/id6833270634) — prix et prérequis de l’appli iPhone.",
           "[Politique de confidentialité de Dicta Recorder](https://actnow.dev/legal/dicta-recorder) — appli iPhone et appairage.",
           "[Conditions d’utilisation](https://actnow.dev/legal/terms) — conditions de la licence.",
           "[Page de téléchargement](https://actnow.dev/download/dicta) — exigence de compte."
@@ -1474,6 +1530,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "開発者から",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "よくある質問",
         "anchor": "faq"
       },
@@ -1510,7 +1570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "開発元によると、モデルはMLXでMac上で動作します。多言語の文字起こしにはWhisperを挙げています。",
           "チャット、ライブラリ全体を検索するAsk、翻訳、SRT・VTT・Markdown・CSV・JSON・テキスト・PDFへの書き出しもあります。",
           "クローズドソースで、2台または3台のMac向けの買い切りライセンスです。Macごとに15日間の無料試用があります。",
-          "確認した最新バージョンは0.1.1で、2026年12月21日に公開されました。",
+          "確認した最新の安定版は0.1.1で、2026年12月21日に公開されました。変更履歴には2026年12月24日のベータ版0.1.2-beta.1も載っています。",
           "macOS 15以降とApple Siliconが必要で、RAMは16 GBが推奨です。"
         ]
       },
@@ -1539,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "iPhone連携アプリ",
-            "リンク": "[TestFlightのDicta Recorder](https://testflight.apple.com/join/rHjEHXGw)"
+            "リンク": "[App StoreのDicta Recorder](https://apps.apple.com/app/id6833270634)"
           },
           {
             "項目": "プライバシーポリシー",
@@ -1554,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[ActNowの利用規約](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "2026年12月22日に確認した時点で、早期割引価格は2台で5.99ドル、3台で7.99ドルの買い切りで、アップデート込みです。開発元は通常価格として8.99ドルを表示しています。各Macに15日間の無料試用があります。iPhone向けのDicta Recorderは公開ベータです。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+        "note": "2026年12月28日に確認した時点で、早期割引価格は2台で5.99ドル、3台で7.99ドルの買い切りで、アップデート込みです。開発元は通常価格として8.99ドルを表示しています。各Macに15日間の無料試用があります。iPhone向けのDicta RecorderはApp Storeで無料で、iOS 17以降が必要です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1693,6 +1753,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者から",
+        "content": [
+          "ActNowのYork氏が2026年12月29日にこのメモを送ってくれました。開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
+          "“Dictaは、通話にボットを招かずに会議の文字記録を残したい人のためのアプリです。文字起こし、話者の区別、要約の作成を、Mac上で動作するモデルで行います。15日間お試しいただき、その後は買い切りで購入できます。サブスクリプションはありません。”"
+        ],
+        "note": "— York氏（ActNow）、Dicta開発者"
+      },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -1738,6 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dictaの製品ページ](https://actnow.dev/dicta) — 機能、モデル、要件、価格。",
           "[変更履歴](https://actnow.dev/changelog) — バージョン0.1.1と公開日。",
           "[プライバシーポリシー](https://actnow.dev/legal/privacy) — データの扱いとネットワーク利用。",
+          "[App StoreのDicta Recorder](https://apps.apple.com/app/id6833270634) — iPhoneアプリの価格と動作要件。",
           "[Dicta Recorderのプライバシーポリシー](https://actnow.dev/legal/dicta-recorder) — iPhoneアプリとペアリング。",
           "[利用規約](https://actnow.dev/legal/terms) — ライセンス条件。",
           "[ダウンロードページ](https://actnow.dev/download/dicta) — アカウントの要件。"
@@ -1823,6 +1893,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "常见问题",
         "anchor": "faq"
       },
@@ -1859,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据开发者称，模型通过 MLX 在 Mac 上运行；多语言转写提到的是 Whisper。",
           "另有聊天、覆盖整个资料库的 Ask 搜索、翻译，以及导出为 SRT、VTT、Markdown、CSV、JSON、文本和 PDF。",
           "闭源；2 台或 3 台 Mac 的一次性授权，每台 Mac 有 15 天免费试用。",
-          "已核对的最新版本：0.1.1，发布于 2026年12月21日。",
+          "已核对的最新稳定版本：0.1.1，发布于 2026年12月21日；更新日志还列出 2026年12月24日的测试版 0.1.2-beta.1。",
           "需要 macOS 15 或更高版本和 Apple 芯片；推荐 16 GB 内存。"
         ]
       },
@@ -1888,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "iPhone 配套应用",
-            "链接": "[TestFlight 上的 Dicta Recorder](https://testflight.apple.com/join/rHjEHXGw)"
+            "链接": "[App Store 上的 Dicta Recorder](https://apps.apple.com/app/id6833270634)"
           },
           {
             "项目": "隐私政策",
@@ -1903,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[ActNow 服务条款](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "截至 2026年12月22日查阅时，早鸟价为 2 台 Mac $5.99、3 台 Mac $7.99，一次付费并含更新；开发者将 $8.99 列为常规价。每台 Mac 有 15 天免费试用。iPhone 版 Dicta Recorder 为公开测试版。"
+        "note": "截至 2026年12月28日查阅时，早鸟价为 2 台 Mac $5.99、3 台 Mac $7.99，一次付费并含更新；开发者将 $8.99 列为常规价。每台 Mac 有 15 天免费试用。iPhone 版 Dicta Recorder 可在 App Store 免费获取，需要 iOS 17 或更高版本。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2042,6 +2116,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "ActNow 的 York 于 2026 年 12 月 29 日发来这段说明。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
+          "“Dicta 适合想要留下会议文字记录、又不想邀请机器人加入通话的人。它用在 Mac 上运行的模型完成转写、区分说话人并生成摘要。你可以先试用 15 天，之后一次性买断，没有订阅。”"
+        ],
+        "note": "— York（ActNow），Dicta 开发者"
+      },
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2087,6 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dicta 产品页](https://actnow.dev/dicta) — 功能、模型、要求和价格。",
           "[更新日志](https://actnow.dev/changelog) — 0.1.1 版本和发布日期。",
           "[隐私政策](https://actnow.dev/legal/privacy) — 数据处理和网络使用。",
+          "[App Store 上的 Dicta Recorder](https://apps.apple.com/app/id6833270634) — iPhone 应用的价格和系统要求。",
           "[Dicta Recorder 隐私政策](https://actnow.dev/legal/dicta-recorder) — iPhone 应用和配对。",
           "[服务条款](https://actnow.dev/legal/terms) — 授权条款。",
           "[下载页面](https://actnow.dev/download/dicta) — 账号要求。"
@@ -2172,6 +2256,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Do desenvolvedor",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -2208,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Os modelos rodam no Mac com MLX, segundo o desenvolvedor; para a transcrição multilíngue ele cita o Whisper.",
           "Também oferece chat, uma busca Ask em toda a biblioteca, tradução e exportação para SRT, VTT, Markdown, CSV, JSON, texto e PDF.",
           "Código fechado; licença paga uma vez para 2 ou 3 Macs, com 15 dias de teste por Mac.",
-          "Última versão lida: 0.1.1, lançada em 21 de dezembro de 2026.",
+          "Última versão estável lida: 0.1.1, lançada em 21 de dezembro de 2026; o changelog também lista o beta 0.1.2-beta.1 de 24 de dezembro de 2026.",
           "Exige macOS 15 ou posterior e Apple silicon; são recomendados 16 GB de RAM."
         ]
       },
@@ -2237,7 +2325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Companheiro para iPhone",
-            "Link": "[Dicta Recorder no TestFlight](https://testflight.apple.com/join/rHjEHXGw)"
+            "Link": "[Dicta Recorder na App Store](https://apps.apple.com/app/id6833270634)"
           },
           {
             "Item": "Política de privacidade",
@@ -2252,7 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Termos de serviço da ActNow](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "Conforme lido em 22 de dezembro de 2026, o preço de lançamento é US$ 5,99 por 2 Macs ou US$ 7,99 por 3 Macs, pago uma vez e com atualizações incluídas; o desenvolvedor mostra US$ 8,99 como preço normal. Cada Mac tem 15 dias de teste. O Dicta Recorder para iPhone é um beta público. Os preços no Brasil podem variar bastante devido a impostos de importação."
+        "note": "Conforme lido em 28 de dezembro de 2026, o preço de lançamento é US$ 5,99 por 2 Macs ou US$ 7,99 por 3 Macs, pago uma vez e com atualizações incluídas; o desenvolvedor mostra US$ 8,99 como preço normal. Cada Mac tem 15 dias de teste. O Dicta Recorder para iPhone é gratuito na App Store e exige iOS 17 ou posterior. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2391,6 +2479,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do desenvolvedor",
+        "content": [
+          "York, da ActNow, enviou esta nota em 29 de dezembro de 2026. São as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
+          "“O Dicta é para quem quer um registro escrito de uma reunião sem convidar um bot para a chamada. Ele transcreve, distingue os falantes e escreve o resumo com modelos que rodam no Mac. Você testa por 15 dias e depois compra uma única vez; não há assinatura.”"
+        ],
+        "note": "— York (ActNow), desenvolvedor do Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -2436,6 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Página do produto Dicta](https://actnow.dev/dicta) — recursos, modelos, requisitos e preço.",
           "[Changelog](https://actnow.dev/changelog) — versão 0.1.1 e datas de lançamento.",
           "[Política de privacidade](https://actnow.dev/legal/privacy) — tratamento de dados e uso de rede.",
+          "[Dicta Recorder na App Store](https://apps.apple.com/app/id6833270634) — preço e requisitos do app para iPhone.",
           "[Política de privacidade do Dicta Recorder](https://actnow.dev/legal/dicta-recorder) — app para iPhone e pareamento.",
           "[Termos de serviço](https://actnow.dev/legal/terms) — condições da licença.",
           "[Página de download](https://actnow.dev/download/dicta) — exigência de conta."
@@ -2521,6 +2619,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "الأسئلة الشائعة",
         "anchor": "faq"
       },
@@ -2557,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تعمل النماذج على ماك عبر MLX بحسب المطوّر، ويذكر Whisper للنسخ متعدد اللغات.",
           "يوفّر أيضًا دردشة وبحث Ask في المكتبة كلها وترجمة وتصديرًا إلى SRT وVTT وMarkdown وCSV وJSON ونص وPDF.",
           "مغلق المصدر؛ ترخيص بدفعة واحدة لجهازي ماك أو ثلاثة، مع تجربة مجانية 15 يومًا لكل جهاز.",
-          "أحدث إصدار قرأناه: 0.1.1، صدر في 21 ديسمبر 2026.",
+          "أحدث إصدار مستقر قرأناه: 0.1.1، صدر في 21 ديسمبر 2026؛ ويسرد سجل التغييرات أيضًا الإصدار التجريبي 0.1.2-beta.1 بتاريخ 24 ديسمبر 2026.",
           "يحتاج إلى macOS 15 أو أحدث وApple silicon؛ يُوصى بذاكرة 16 GB."
         ]
       },
@@ -2586,7 +2688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "رفيق آيفون",
-            "الرابط": "[Dicta Recorder على TestFlight](https://testflight.apple.com/join/rHjEHXGw)"
+            "الرابط": "[Dicta Recorder على App Store](https://apps.apple.com/app/id6833270634)"
           },
           {
             "البند": "سياسة الخصوصية",
@@ -2601,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[شروط خدمة ActNow](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "بحسب ما قرأناه في 22 ديسمبر 2026، سعر الإطلاق $5.99 لجهازي ماك أو $7.99 لثلاثة أجهزة، يُدفع مرة واحدة ويشمل التحديثات؛ ويعرض المطوّر $8.99 سعرًا عاديًا. لكل جهاز ماك تجربة مجانية 15 يومًا. Dicta Recorder لآيفون نسخة تجريبية عامة."
+        "note": "بحسب ما قرأناه في 28 ديسمبر 2026، سعر الإطلاق $5.99 لجهازي ماك أو $7.99 لثلاثة أجهزة، يُدفع مرة واحدة ويشمل التحديثات؛ ويعرض المطوّر $8.99 سعرًا عاديًا. لكل جهاز ماك تجربة مجانية 15 يومًا. Dicta Recorder لآيفون مجاني على App Store ويتطلب iOS 17 أو أحدث."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2740,6 +2842,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "أرسل York من ActNow هذه الملاحظة في 29 ديسمبر 2026. وهي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
+          "“Dicta موجَّه لمن يريد سجلًا مكتوبًا للاجتماع دون دعوة روبوت إلى المكالمة. يفرّغ الصوت نصًّا، ويميّز بين المتحدثين، ويكتب الملخص بنماذج تعمل على جهاز Mac. تجرّبه 15 يومًا ثم تشتريه مرة واحدة؛ ولا يوجد اشتراك.”"
+        ],
+        "note": "— York (ActNow)، مطوّر Dicta"
+      },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -2785,6 +2896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[صفحة منتج Dicta](https://actnow.dev/dicta) — الميزات والنماذج والمتطلبات والسعر.",
           "[سجل التغييرات](https://actnow.dev/changelog) — الإصدار 0.1.1 وتواريخ الإصدار.",
           "[سياسة الخصوصية](https://actnow.dev/legal/privacy) — معالجة البيانات واستخدام الشبكة.",
+          "[Dicta Recorder على App Store](https://apps.apple.com/app/id6833270634) — سعر تطبيق آيفون ومتطلباته.",
           "[سياسة خصوصية Dicta Recorder](https://actnow.dev/legal/dicta-recorder) — تطبيق آيفون والاقتران.",
           "[شروط الخدمة](https://actnow.dev/legal/terms) — شروط الترخيص.",
           "[صفحة التنزيل](https://actnow.dev/download/dicta) — اشتراط الحساب."
@@ -2870,6 +2982,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "자주 묻는 질문",
         "anchor": "faq"
       },
@@ -2906,7 +3022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개발사에 따르면 모델은 MLX로 Mac에서 실행되며, 다국어 전사에는 Whisper를 언급합니다.",
           "채팅, 라이브러리 전체를 검색하는 Ask, 번역, SRT·VTT·Markdown·CSV·JSON·텍스트·PDF 내보내기도 있습니다.",
           "클로즈드 소스이며 Mac 2대 또는 3대용 일회성 라이선스이고, Mac마다 15일 무료 체험이 있습니다.",
-          "확인한 최신 버전은 0.1.1이며 2026년 12월 21일에 출시되었습니다.",
+          "확인한 최신 안정 버전은 0.1.1이며 2026년 12월 21일에 출시되었습니다. 변경 내역에는 2026년 12월 24일의 베타 0.1.2-beta.1도 나와 있습니다.",
           "macOS 15 이상과 Apple Silicon이 필요하며 RAM 16 GB를 권장합니다."
         ]
       },
@@ -2935,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "iPhone 연동 앱",
-            "링크": "[TestFlight의 Dicta Recorder](https://testflight.apple.com/join/rHjEHXGw)"
+            "링크": "[App Store의 Dicta Recorder](https://apps.apple.com/app/id6833270634)"
           },
           {
             "항목": "개인정보 처리방침",
@@ -2950,7 +3066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[ActNow 서비스 약관](https://actnow.dev/legal/terms)"
           }
         ],
-        "note": "2026년 12월 22일에 확인한 기준으로 얼리버드 가격은 Mac 2대 5.99달러, 3대 7.99달러이며 한 번 결제하면 업데이트가 포함됩니다. 개발사는 정가로 8.99달러를 표시합니다. Mac마다 15일 무료 체험이 있습니다. iPhone용 Dicta Recorder는 공개 베타입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+        "note": "2026년 12월 28일에 확인한 기준으로 얼리버드 가격은 Mac 2대 5.99달러, 3대 7.99달러이며 한 번 결제하면 업데이트가 포함됩니다. 개발사는 정가로 8.99달러를 표시합니다. Mac마다 15일 무료 체험이 있습니다. iPhone용 Dicta Recorder는 App Store에서 무료이며 iOS 17 이상이 필요합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3089,6 +3205,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "ActNow의 York 님이 2026년 12월 29일에 이 메모를 보내 주셨습니다. 개발자 본인의 말씀이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "“Dicta는 통화에 봇을 초대하지 않고 회의 기록을 글로 남기고 싶은 분들을 위한 앱입니다. Mac에서 실행되는 모델로 받아쓰기, 화자 구분, 요약 작성을 처리합니다. 15일 동안 사용해 본 뒤 한 번만 구매하시면 되며, 구독은 없습니다.”"
+        ],
+        "note": "— York(ActNow), Dicta 개발자"
+      },
       "faq": {
         "id": "faq",
         "title": "자주 묻는 질문",
@@ -3134,6 +3259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dicta 제품 페이지](https://actnow.dev/dicta) — 기능, 모델, 요구 사항, 가격.",
           "[변경 내역](https://actnow.dev/changelog) — 버전 0.1.1과 출시일.",
           "[개인정보 처리방침](https://actnow.dev/legal/privacy) — 데이터 처리와 네트워크 사용.",
+          "[App Store의 Dicta Recorder](https://apps.apple.com/app/id6833270634) — iPhone 앱의 가격과 요구 사항.",
           "[Dicta Recorder 개인정보 처리방침](https://actnow.dev/legal/dicta-recorder) — iPhone 앱과 페어링.",
           "[서비스 약관](https://actnow.dev/legal/terms) — 라이선스 조건.",
           "[다운로드 페이지](https://actnow.dev/download/dicta) — 계정 요구 사항."

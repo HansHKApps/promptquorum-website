@@ -1,9 +1,7 @@
 // Usage events (Umami) that tell us where a product use started, so the promo pilot can measure adoption per page.
 // Anonymous and cookieless like the rest of the site's Umami setup: no personal data, no free text, no new cookies and
-// no new browser storage. Every event carries `source_page` = the full path of the page it happened on, including the
-// locale prefix (e.g. /de/local-llms/how-to-install-ollama), plus `locale`.
-//
-// Already existing (not touched here): `ask_hans_question` and `ask_hans_button_click` (both carry source_page).
+// no new browser storage. The page URL is not sent as a property: Umami already records it per event. `directory_app_view`
+// sends only `app`; the power report events send their fixed props plus `locale`.
 import { localeFromPath } from './promo'
 
 export type UsageEvent = 'power_report_started' | 'power_report_completed' | 'directory_app_view'
@@ -14,7 +12,7 @@ type SafeProps = Record<string, string>
 export function trackUsage(event: UsageEvent, extra: SafeProps = {}): void {
   try {
     const page = window.location.pathname
-    window.umami?.track(event, { ...extra, source_page: page, locale: localeFromPath(page) })
+    window.umami?.track(event, event === 'directory_app_view' ? { app: extra.app } : { ...extra, locale: localeFromPath(page) })
   } catch {
     // analytics must never block the visitor
   }

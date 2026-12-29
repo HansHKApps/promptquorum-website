@@ -3,7 +3,8 @@
 // Formula: blocked / all adblock_check events. A LOWER BOUND (sessions where Umami itself is blocked never report). See docs/adblock-measurement.md.
 //
 //   node scripts/adblock-report.mjs --input rows.json|rows.csv [--out report.md] [--thin 30]
-// Rows: {date: 'YYYY-MM-DD', device: 'touch'|'pointer', blocked: true|false|'true'|'false', count: n}
+// Rows: {date: 'YYYY-MM-DD', device?: 'touch'|'pointer', blocked: true|false|'true'|'false', count: n}
+// `adblock_check` sends only `blocked` since 2026-12-29, so `device` is optional: a row without it counts only in the 'all' device rows.
 import fs from 'node:fs'
 
 /** Wilson score interval for k of n at 95%. Returns {pct, lo, hi} in percent, or nulls when n = 0. */
@@ -37,8 +38,10 @@ export function summarise(rows) {
   for (const r of rows) {
     const n = Number(r.count)
     const b = r.blocked === true || r.blocked === 'true' || r.blocked === 1 || r.blocked === '1'
-    if (!r.date || !r.device || !Number.isFinite(n) || n < 0) throw new Error(`bad row: ${JSON.stringify(r)}`)
-    for (const [d, dev] of [[r.date, r.device], [r.date, 'all'], ['total', r.device], ['total', 'all']]) add(d, dev, b, n)
+    if (!r.date || !Number.isFinite(n) || n < 0) throw new Error(`bad row: ${JSON.stringify(r)}`)
+    const pairs = [[r.date, 'all'], ['total', 'all']]
+    if (r.device && r.device !== 'all') pairs.push([r.date, r.device], ['total', r.device])
+    for (const [d, dev] of pairs) add(d, dev, b, n)
   }
   return [...acc.values()].map((a) => ({ ...a, ...wilson(a.blocked, a.total) }))
     .sort((a, b) => (a.date === 'total') - (b.date === 'total') || a.date.localeCompare(b.date) || a.device.localeCompare(b.device))

@@ -968,7 +968,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination-types',
           title: '¿Qué tipos de alucinaciones deben atrapar tus gates?',
           content: [
-            '**Las alucinaciones de código no son solo errores de sintaxis; incluyen fabricaciones lógicas, estructurales y a nivel de dependencias que a menudo pasan los controles superficiales.** Diseñar gates efectivos requiere entender cada categoría.',
+            '**Las alucinaciones de código no son solo errores de sintaxis; incluyen fabricaciones lógicas, estructurales y a nivel de dependencias que a menudo pasan los controles superficiales.** Diseñar gates efectivos requiere entender cada categoría. Consulta también: [Alucinaciones de IA](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             'Categorías comunes alrededor de las que diseñar:',
           ],
           items: [
@@ -1002,7 +1002,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Hooks de pre-commit / locales** — Impone el formato y lint de línea base. Opcionalmente, prohíbe hacer commit directamente de grandes diffs generados por IA sin un breve resumen escrito por humanos de los cambios.',
             '**Gate de calidad de pull request** — Añade controles específicos para IA además de los normales: tests unitarios, umbrales de cobertura, estilo, análisis estático convencional, más controles conscientes de IA (detectar paquetes desconocidos o inexistentes, verificar que las APIs referenciadas existen, marcar nuevos endpoints sin tests).',
-            '**Análisis CI más profundo** — Ejecuta suites de tests extendidas y tests basados en propiedades para código tocado por IA. Aplica escáneres de seguridad (SAST/DAST) con enfoque en rutas de código nuevas. Analiza la complejidad y posibles puntos calientes de rendimiento.',
+            '**Análisis CI más profundo** — Ejecuta suites de tests extendidas y tests basados en propiedades para código tocado por IA. Aplica escáneres de seguridad (SAST/DAST) con enfoque en rutas de código nuevas. Analiza la complejidad y posibles puntos calientes de rendimiento. Consulta también: [Revisión de Código con IA 2026](/es/prompt-engineering/ai-code-review).',
             '**Detección de patrones y deriva** — Compara el código nuevo con los patrones establecidos del proyecto: arquitectura, manejo de errores, registro. Marca el código que diverge fuertemente de tus modismos habituales.',
             '**Gates de seguridad y dependencias** — Requiere "cero nuevas vulnerabilidades altas o críticas" de tus herramientas de seguridad en las líneas modificadas. Bloquea los builds si las nuevas dependencias no están aprobadas, no están fijadas o provienen de fuentes sospechosas.',
             '**Monitoreo en tiempo de ejecución y retroalimentación** — Rastrea tasas de error, latencia y uso de recursos para endpoints modificados recientemente por cambios asistidos por IA. Retroalimenta los incidentes en los prompts y reglas de calidad para endurecer los gates con el tiempo.',
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination-types',
           title: 'ما أنواع الهلوسة التي يجب أن تلتقطها بواباتك؟',
           content: [
-            '**هلوسات الكود ليست مجرد أخطاء نحوية؛ تشمل اختلاقات منطقية وهيكلية وعلى مستوى التبعيات كثيرًا ما تجتاز الفحوصات السطحية.** تصميم بوابات فعَّالة يتطلب فهم كل فئة.',
+            '**هلوسات الكود ليست مجرد أخطاء نحوية؛ تشمل اختلاقات منطقية وهيكلية وعلى مستوى التبعيات كثيرًا ما تجتاز الفحوصات السطحية.** تصميم بوابات فعَّالة يتطلب فهم كل فئة. انظر أيضًا: [هلوسات الذكاء الاصطناعي](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             'الفئات الشائعة التي تُصمَّم البوابات حولها:',
           ],
           items: [
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Hooks pre-commit / محلية** — يفرض التنسيق والتحليل الأساسي. اختياريًا، يمنع الـ commit مباشرةً من فروقات كبيرة مولَّدة بالذكاء الاصطناعي بدون ملخص مكتوب بشريًا للتغييرات.',
             '**بوابة جودة طلب السحب** — تضيف بوابات محددة للذكاء الاصطناعي إضافةً للعادية: اختبارات الوحدة وعتبات التغطية والأسلوب والتحليل الثابت التقليدي، بالإضافة إلى بوابات واعية بالذكاء الاصطناعي (كشف الحزم غير المعروفة أو غير الموجودة والتحقق من وجود APIs المشار إليها ووضع علامة على نقاط النهاية الجديدة بلا اختبارات).',
-            '**تحليل CI الأعمق** — يشغِّل مجموعات اختبار موسَّعة واختبارات قائمة على الخصائص للكود الملمس بالذكاء الاصطناعي. يُطبِّق ماسحات الأمان (SAST/DAST) مع التركيز على مسارات الكود الجديدة. يُحلِّل التعقيد ونقاط الأداء المحتملة.',
+            '**تحليل CI الأعمق** — يشغِّل مجموعات اختبار موسَّعة واختبارات قائمة على الخصائص للكود الملمس بالذكاء الاصطناعي. يُطبِّق ماسحات الأمان (SAST/DAST) مع التركيز على مسارات الكود الجديدة. يُحلِّل التعقيد ونقاط الأداء المحتملة. انظر أيضًا: [مراجعة الكود بالذكاء الاصطناعي ⁨2026⁩](/ar/prompt-engineering/ai-code-review).',
             '**كشف الأنماط والانجراف** — يُقارِن الكود الجديد بأنماط المشروع الراسخة: البنية المعمارية ومعالجة الأخطاء والتسجيل. يضع علامة على الكود المنحرف بشكل قوي عن أساليبك المعتادة.',
             '**بوابات الأمان والتبعيات** — يشترط "صفر ثغرات جديدة عالية أو حرجة" من أدوات الأمان في السطور المعدَّلة. يحجب عمليات البناء إذا كانت التبعيات الجديدة غير معتمدة أو غير مثبَّتة أو من مصادر مشبوهة.',
             '**رصد وقت التشغيل والتغذية الراجعة** — يتتبع معدلات الأخطاء والزمن الاستجابة واستخدام الموارد لنقاط النهاية المعدَّلة مؤخرًا بتغييرات مدعومة بالذكاء الاصطناعي. يُغذِّي الحوادث في التعليمات وقواعد الجودة لتصليب البوابات بمرور الوقت.',
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: 'Dados rápidos', text: '≥80% de cobertura recomendado para linhas geradas por IA. Arquitetura de gate de 5 estágios: pré-commit → revisão de PR → CI → segurança → monitoramento em tempo de execução. Zero novos achados altos/críticos exigidos em arquivos alterados.' },
-            { type: 'warning', label: 'Risco de slopsquatting', text: 'Quando um modelo de IA inventa um nome de pacote, atacantes podem registrar esse nome com código malicioso. Uma vez que sua equipe execute npm install ou pip install nele, o pacote pode executar código arbitrário em seu ambiente de build.' },
+            { type: 'warning', label: 'Risco de slopsquatting', text: 'Quando um modelo de IA inventa um nome de pacote, atacantes podem registrar esse nome com código malicioso. Uma vez que sua equipe execute npm install ou pip install nele, o pacote pode executar código arbitrário em seu ambiente de build. Veja também: [Prompt injection e segurança](/pt/prompt-engineering/prompt-injection-and-security).' },
           ],
         },
         definitionConclusion: {
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination-types',
           title: 'Quais tipos de alucinações seus gates devem detectar?',
           content: [
-            '**Alucinações de código não são apenas erros de sintaxe; incluem fabricações lógicas, estruturais e em nível de dependências que frequentemente passam por verificações superficiais.** Projetar gates eficazes requer entender cada categoria.',
+            '**Alucinações de código não são apenas erros de sintaxe; incluem fabricações lógicas, estruturais e em nível de dependências que frequentemente passam por verificações superficiais.** Projetar gates eficazes requer entender cada categoria. Veja também: [Alucinações de IA](/pt/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             'Categorias comuns para projetar:',
           ],
           items: [
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Hooks de pré-commit / locais** — Impõe formatação e lint de linha de base. Opcionalmente, proíbe fazer commit diretamente de grandes diffs gerados por IA sem um breve resumo escrito por humanos das alterações.',
             '**Gate de qualidade de pull request** — Adiciona verificações específicas de IA sobre as normais: testes unitários, limites de cobertura, estilo, análise estática convencional, mais verificações conscientes de IA (detectar pacotes desconhecidos ou inexistentes, verificar que APIs referenciadas existem, sinalizar novos endpoints sem testes).',
-            '**Análise CI mais profunda** — Executa suites de testes estendidas e testes baseados em propriedades para código modificado por IA. Aplica scanners de segurança (SAST/DAST) com foco em caminhos de código recém-modificados. Analisa complexidade e possíveis pontos críticos de desempenho.',
+            '**Análise CI mais profunda** — Executa suites de testes estendidas e testes baseados em propriedades para código modificado por IA. Aplica scanners de segurança (SAST/DAST) com foco em caminhos de código recém-modificados. Analisa complexidade e possíveis pontos críticos de desempenho. Veja também: [Revisão de Código com IA 2026](/pt/prompt-engineering/ai-code-review).',
             '**Detecção de padrões e desvios** — Compara novo código com padrões estabelecidos do projeto: arquitetura, tratamento de erros, log. Sinaliza código que diverge fortemente de seus idiomas habituais.',
             '**Gates de segurança e dependências** — Exige "zero novas vulnerabilidades altas ou críticas" de suas ferramentas de segurança em linhas alteradas. Bloqueia builds se novas dependências não estão aprovadas, não estão fixadas ou vêm de fontes suspeitas.',
             '**Monitoramento em tempo de execução e feedback** — Rastreia taxas de erro, latência e uso de recursos para endpoints recentemente modificados por alterações assistidas por IA. Alimente incidentes de volta em prompts e regras de qualidade para fortalecer gates ao longo do tempo.',
@@ -3326,7 +3326,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination-types',
           title: '게이트가 잡아야 하는 환각 유형은 무엇인가?',
           content: [
-            '**코드 환각은 단순히 구문 오류가 아닙니다; 표면적인 검사를 통과하는 논리적, 구조적, 의존성 수준의 조작을 포함합니다.** 효과적인 게이트 설계는 각 카테고리를 이해해야 합니다.',
+            '**코드 환각은 단순히 구문 오류가 아닙니다; 표면적인 검사를 통과하는 논리적, 구조적, 의존성 수준의 조작을 포함합니다.** 효과적인 게이트 설계는 각 카테고리를 이해해야 합니다. 함께 보기: [AI 환각](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             '게이트 설계를 위한 일반적인 카테고리:',
           ],
           items: [
@@ -3360,7 +3360,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**Pre-commit / 로컬 훅** — 기준 형식과 린트를 적용합니다. 선택적으로 변경 사항의 간단한 사람이 작성한 요약 없이 대규모 AI 생성 diff를 직접 커밋하는 것을 금지합니다.',
             '**풀 리퀘스트 품질 게이트** — 정상적인 검사 외에 AI 전용 검사를 추가합니다: 단위 테스트, 커버리지 임계값, 스타일, 기존 정적 분석, AI 인식 검사(알 수 없거나 존재하지 않는 패키지 감지, 참조된 API가 존재하는지 검증, 테스트 없는 새 엔드포인트 표시).',
-            '**더 깊은 CI 분석** — AI가 수정한 코드에 대해 확장된 테스트 스위트와 속성 기반 테스트를 실행합니다. 새로운 코드 경로에 초점을 맞춰 보안 스캐너(SAST/DAST)를 적용합니다. 복잡성과 잠재적 성능 핫스팟을 분석합니다.',
+            '**더 깊은 CI 분석** — AI가 수정한 코드에 대해 확장된 테스트 스위트와 속성 기반 테스트를 실행합니다. 새로운 코드 경로에 초점을 맞춰 보안 스캐너(SAST/DAST)를 적용합니다. 복잡성과 잠재적 성능 핫스팟을 분석합니다. 함께 보기: [AI 코드 리뷰 2026](/ko/prompt-engineering/ai-code-review).',
             '**패턴 및 드리프트 감지** — 새 코드를 프로젝트의 확립된 패턴과 비교합니다: 아키텍처, 오류 처리, 로깅. 일반적인 관용구에서 강하게 벗어난 코드를 표시합니다.',
             '**보안 및 의존성 게이트** — 수정된 줄에서 보안 도구로부터 "새로운 높음 또는 심각한 취약점 없음"을 요구합니다. 새 의존성이 승인되지 않았거나, 고정되지 않았거나, 의심스러운 소스에서 나온 경우 빌드를 차단합니다.',
             '**런타임 모니터링 및 피드백** — AI 지원 변경으로 최근 수정된 엔드포인트의 오류율, 지연 시간, 리소스 사용량을 추적합니다. 인시던트를 프롬프트와 품질 규칙으로 피드백하여 시간이 지남에 따라 게이트를 강화합니다.',

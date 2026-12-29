@@ -8,23 +8,18 @@ import { authorRef } from '@/lib/author'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     originalSource: 'https://knownote.pages.dev/',
-    nugget: {
-      angle: 'one maintainer, no chat model included',
-      fact: 'The download page calls KnowNote early-stage software maintained by one person with no support commitment; no chat model is bundled.',
-      sourceUrl: 'https://knownote.pages.dev/download/',
-      readDate: '2026-12-25',
-    },
+    nugget: {"angle": "free desktop app that answers from your documents and shows the source passage", "fact": "KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer; you connect a local server such as Ollama or a cloud API.", "sourceUrl": "https://knownote.pages.dev/download/", "readDate": "2026-12-25"},
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-12-25',
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'KnowNote Review: One Maintainer and No Chat Model',
-    seoTitle: 'KnowNote Review: One Maintainer and No Chat Model',
+    title: 'KnowNote Review: Free Answers From Your Own Documents',
+    seoTitle: 'KnowNote Review: Free Answers From Your Own Documents',
     intro: 'KnowNote is a free GPL-3.0 desktop app for Windows and Apple Silicon Macs that answers questions about your own documents and points to the passage used. This review is based on the [project website](https://knownote.pages.dev/), the README, releases and issue tracker, read on 25 December 2026; PromptQuorum has not installed or tested KnowNote.',
-    metaDescription: 'KnowNote review: an early-stage app run by one person, with no chat model included. Also the unsigned installers, local retrieval and missing builds.',
-    twitterDescription: 'KnowNote review: a local document chat app. You bring the chat model, and one person maintains it.',
+    metaDescription: 'KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer. Connect Ollama or a cloud API.',
+    twitterDescription: 'KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer. Connect Ollama or a cloud API.',
     audience: 'Students, researchers and others who want to question their own documents on their own computer.',
     readTime: '5 min read',
     educationalLevel: 'Beginner',
@@ -46,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer.** **It is early-stage software maintained by one person, and it includes no chat model: you connect a local server such as Ollama or a cloud API.**',
+    leadAnswerBlock: '**KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer.** **It is a young project from a single maintainer, and you connect your own chat model: a local server such as Ollama or a cloud API.**',
     quickAnswerTop: {
       en: {
         question: 'Does KnowNote work offline?',
@@ -314,8 +309,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       author: authorRef(),
-      headline: 'KnowNote Review: One Maintainer and No Chat Model',
-      description: 'KnowNote review: an early-stage app run by one person, with no chat model included. Also the unsigned installers, local retrieval and missing builds.',
+      headline: 'KnowNote Review: Free Answers From Your Own Documents',
+      description: 'KnowNote is a free desktop app that answers from your documents and shows the passage behind each answer. Connect Ollama or a cloud API.',
       url: 'https://www.promptquorum.com/power-local-llm/knownote-review',
       inLanguage: 'en',
       datePublished: '2026-12-25',
@@ -382,11 +377,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'KnowNote im Review: ein Maintainer, kein Chat-Modell',
-    seoTitle: 'KnowNote-Review: ein Maintainer, kein Chat-Modell',
+    title: 'KnowNote im Check: Antworten aus den eigenen Dokumenten',
+    seoTitle: 'KnowNote im Check: Antworten aus den eigenen Dokumenten',
     intro: 'KnowNote ist eine kostenlose Desktop-App unter GPL-3.0 für Windows und Macs mit Apple Silicon, die Fragen zu eigenen Dokumenten beantwortet und auf die genutzte Textstelle verweist. Grundlage sind die [Projekt-Website](https://knownote.pages.dev/), README, Releases und Issue-Tracker, gelesen am 25. Dezember 2026; PromptQuorum hat KnowNote weder installiert noch getestet.',
-    metaDescription: 'KnowNote-Review: eine frühe App, die eine Person pflegt, ohne eingebautes Chat-Modell. Dazu unsignierte Installer, lokale Suche und fehlende Builds.',
-    twitterDescription: 'KnowNote-Review: lokaler Dokumenten-Chat. Das Chat-Modell bringen Sie mit, gepflegt wird die App von einer Person.',
+    metaDescription: 'KnowNote ist eine kostenlose Desktop-App, die aus Ihren Dokumenten antwortet und die Textstelle je Antwort zeigt. Anbindbar an Ollama oder Cloud-APIs.',
+    twitterDescription: 'KnowNote ist eine kostenlose Desktop-App, die aus Ihren Dokumenten antwortet und die Textstelle je Antwort zeigt. Anbindbar an Ollama oder Cloud-APIs.',
     audience: 'Für Studierende, Forschende und alle, die eigene Dokumente am eigenen Rechner befragen möchten.',
     readTime: '5 Min. Lesezeit',
     educationalLevel: 'Beginner',
@@ -408,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote ist eine kostenlose Desktop-App, die aus Ihren Dokumenten antwortet und zu jeder Antwort die Textstelle zeigt.** **Die Software ist in einem frühen Stadium, wird von einer Person gepflegt und enthält kein Chat-Modell: Sie verbinden einen lokalen Server wie Ollama oder eine Cloud-API.**',
+    leadAnswerBlock: '**KnowNote ist eine kostenlose Desktop-App, die aus Ihren Dokumenten antwortet und zu jeder Antwort die Textstelle zeigt.** **Es ist ein junges Projekt eines einzelnen Maintainers, und Sie verbinden Ihr eigenes Chatmodell: einen lokalen Server wie Ollama oder eine Cloud-API.**',
     quickAnswerTop: {
       de: {
         question: 'Funktioniert KnowNote offline?',
@@ -680,11 +675,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Review de KnowNote: un solo mantenedor y sin modelo',
-    seoTitle: 'Review de KnowNote: un solo mantenedor y sin modelo',
+    title: 'KnowNote: respuestas desde tus propios documentos',
+    seoTitle: 'KnowNote: respuestas desde tus propios documentos',
     intro: 'KnowNote es una app de escritorio gratuita con licencia GPL-3.0 para Windows y Mac con Apple Silicon que responde preguntas sobre tus documentos y señala el pasaje usado. Se basa en la [web del proyecto](https://knownote.pages.dev/), el README, las versiones y las incidencias, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado KnowNote.',
-    metaDescription: 'Review de KnowNote: app temprana mantenida por una persona y sin modelo de chat incluido. Además, instaladores sin firmar, búsqueda local y límites.',
-    twitterDescription: 'Review de KnowNote: chat local con documentos. Tú aportas el modelo y lo mantiene una sola persona.',
+    metaDescription: 'KnowNote es una app de escritorio gratuita que responde desde tus documentos y muestra el pasaje de cada respuesta. Conecta con Ollama o API en la nube.',
+    twitterDescription: 'KnowNote es una app de escritorio gratuita que responde desde tus documentos y muestra el pasaje de cada respuesta. Conecta con Ollama o API en la nube.',
     audience: 'Para estudiantes, investigadores y quien quiera consultar sus documentos en su propio equipo.',
     readTime: '5 min de lectura',
     educationalLevel: 'Beginner',
@@ -706,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote es una app de escritorio gratuita que responde a partir de tus documentos y muestra el pasaje de cada respuesta.** **Es un software en fase temprana, mantenido por una persona, y no incluye modelo de chat: conectas un servidor local como Ollama o una API en la nube.**',
+    leadAnswerBlock: '**KnowNote es una app de escritorio gratuita que responde a partir de tus documentos y muestra el pasaje de cada respuesta.** **Es un proyecto joven de un único mantenedor, y conectas tu propio modelo de chat: un servidor local como Ollama o una API en la nube.**',
     quickAnswerTop: {
       es: {
         question: '¿Funciona KnowNote sin conexión?',
@@ -978,11 +973,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Review KnowNote : un seul mainteneur, aucun modèle',
-    seoTitle: 'Review KnowNote : un seul mainteneur, aucun modèle',
+    title: 'KnowNote : des réponses issues de vos propres documents',
+    seoTitle: 'KnowNote : des réponses issues de vos propres documents',
     intro: 'KnowNote est une application de bureau gratuite sous GPL-3.0 pour Windows et les Mac Apple Silicon qui répond à des questions sur vos documents et indique le passage utilisé. Cette review s’appuie sur le [site du projet](https://knownote.pages.dev/), le README, les versions et le suivi des tickets, lus le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé KnowNote.',
-    metaDescription: 'Review KnowNote : application jeune tenue par une seule personne, sans modèle de chat fourni. Installateurs non signés, recherche locale et limites.',
-    twitterDescription: 'Review KnowNote : discuter avec ses documents en local. Vous apportez le modèle, une seule personne maintient l’app.',
+    metaDescription: 'KnowNote est une appli de bureau gratuite qui répond depuis vos documents et montre le passage source. Se branche sur Ollama ou une API cloud.',
+    twitterDescription: 'KnowNote est une appli de bureau gratuite qui répond depuis vos documents et montre le passage source. Se branche sur Ollama ou une API cloud.',
     audience: 'Pour les étudiants, chercheurs et toute personne voulant interroger ses documents sur son propre ordinateur.',
     readTime: '5 min de lecture',
     educationalLevel: 'Beginner',
@@ -1004,7 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote est une application de bureau gratuite qui répond à partir de vos documents et montre le passage derrière chaque réponse.** **C’est un logiciel jeune, maintenu par une seule personne, sans modèle de chat : vous branchez un serveur local comme Ollama ou une API cloud.**',
+    leadAnswerBlock: '**KnowNote est une application de bureau gratuite qui répond à partir de vos documents et montre le passage derrière chaque réponse.** **C’est un jeune projet porté par un seul mainteneur, et vous connectez votre propre modèle de chat : un serveur local comme Ollama ou une API cloud.**',
     quickAnswerTop: {
       fr: {
         question: 'KnowNote fonctionne-t-il hors ligne ?',
@@ -1276,11 +1271,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'KnowNoteレビュー：開発者1人、チャットモデルは別途',
-    seoTitle: 'KnowNoteレビュー：開発者は1人、モデルは別途',
+    title: 'KnowNote：自分の文書から答える無料アプリ',
+    seoTitle: 'KnowNote：自分の文書から答える無料アプリ',
     intro: 'KnowNoteはWindowsとApple Silicon搭載Mac向けのGPL-3.0の無料デスクトップアプリで、手元の文書への質問に答え、根拠の箇所を示します。本記事は2026年12月25日に確認した[公式サイト](https://knownote.pages.dev/)、README、リリース、課題一覧に基づきます。PromptQuorumはインストールもテストもしていません。',
-    metaDescription: 'KnowNoteレビュー：1人で開発する初期段階のアプリで、チャットモデルは付属しません。未署名のインストーラーやローカル検索、制限も解説。',
-    twitterDescription: 'KnowNoteレビュー：手元の文書と対話するアプリ。モデルは自分で用意し、開発は1人です。',
+    metaDescription: 'KnowNoteは自分の文書から答え、各回答の根拠となる箇所を示す無料のデスクトップアプリです。OllamaなどのローカルサーバーやクラウドAPIに接続できます。',
+    twitterDescription: 'KnowNoteは自分の文書から答え、各回答の根拠となる箇所を示す無料のデスクトップアプリです。OllamaなどのローカルサーバーやクラウドAPIに接続できます。',
     audience: '自分のPCで手元の文書に質問したい学生、研究者などの方向けです。',
     readTime: '5分で読める',
     educationalLevel: 'Beginner',
@@ -1302,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNoteは手元の文書から回答し、根拠の箇所を示す無料デスクトップアプリです。** **開発者1人が保守する初期段階のソフトで、チャットモデルは含まれず、OllamaなどのローカルサーバーかクラウドAPIを接続します。**',
+    leadAnswerBlock: '**KnowNoteは手元の文書から回答し、根拠の箇所を示す無料デスクトップアプリです。** **1人のメンテナーによる発展途上のプロジェクトで、チャットモデルはOllamaなどのローカルサーバーやクラウドAPIを自分で接続します。**',
     quickAnswerTop: {
       ja: {
         question: 'KnowNoteはオフラインで使えますか。',
@@ -1574,11 +1569,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'Review do KnowNote: um mantenedor e sem modelo',
-    seoTitle: 'Review do KnowNote: um só mantenedor e nenhum modelo',
+    title: 'KnowNote: respostas a partir dos seus documentos',
+    seoTitle: 'KnowNote: respostas a partir dos seus documentos',
     intro: 'O KnowNote é um app de desktop gratuito, sob GPL-3.0, para Windows e Macs com Apple Silicon que responde perguntas sobre seus documentos e aponta o trecho usado. Este review se baseia no [site do projeto](https://knownote.pages.dev/), no README, nas versões e nas issues, lidos em 25 de dezembro de 2026; a PromptQuorum não o instalou nem testou.',
-    metaDescription: 'Review do KnowNote: app inicial mantido por uma pessoa e sem modelo de chat incluído. Instaladores sem assinatura, busca local e limites conhecidos.',
-    twitterDescription: 'Review do KnowNote: conversa local com documentos. Você traz o modelo e uma única pessoa mantém o app.',
+    metaDescription: 'KnowNote é um app de desktop gratuito que responde com base nos seus documentos e mostra o trecho de cada resposta. Conecta ao Ollama ou a API em nuvem.',
+    twitterDescription: 'KnowNote é um app de desktop gratuito que responde com base nos seus documentos e mostra o trecho de cada resposta. Conecta ao Ollama ou a API em nuvem.',
     audience: 'Para estudantes, pesquisadores e quem quer consultar os próprios documentos no próprio computador.',
     readTime: '5 min de leitura',
     educationalLevel: 'Beginner',
@@ -1600,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**O KnowNote é um app de desktop gratuito que responde a partir dos seus documentos e mostra o trecho de cada resposta.** **É um software em fase inicial, mantido por uma pessoa, e não traz modelo de chat: você conecta um servidor local como o Ollama ou uma API na nuvem.**',
+    leadAnswerBlock: '**O KnowNote é um app de desktop gratuito que responde a partir dos seus documentos e mostra o trecho de cada resposta.** **É um projeto jovem de um único mantenedor, e você conecta o seu próprio modelo de chat: um servidor local como o Ollama ou uma API em nuvem.**',
     quickAnswerTop: {
       pt: {
         question: 'O KnowNote funciona offline?',
@@ -1872,11 +1867,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'مراجعة KnowNote: مطوّر واحد ولا نموذج محادثة مدمج',
-    seoTitle: 'مراجعة KnowNote: مطوّر واحد ولا نموذج محادثة مدمج',
+    title: 'KnowNote: إجابات من مستنداتك الخاصة مجانًا',
+    seoTitle: 'KnowNote: إجابات من مستنداتك الخاصة مجانًا',
     intro: 'KnowNote تطبيق سطح مكتب مجاني بترخيص GPL-3.0 لنظام Windows وأجهزة Mac بمعالج Apple Silicon يجيب عن أسئلة حول مستنداتك ويشير إلى المقطع المستخدم. تعتمد المراجعة على [موقع المشروع](https://knownote.pages.dev/) وملف README والإصدارات وقائمة المشكلات، وقد قُرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره.',
-    metaDescription: 'مراجعة KnowNote: تطبيق في مرحلة مبكرة يشرف عليه شخص واحد ولا يتضمن نموذج محادثة. مثبتات غير موقّعة وبحث محلي وحدود.',
-    twitterDescription: 'مراجعة KnowNote: محادثة محلية مع المستندات. أنت توفّر النموذج ويطوّره شخص واحد.',
+    metaDescription: 'KnowNote تطبيق مجاني لسطح المكتب يجيب من مستنداتك ويعرض المقطع الذي تستند إليه كل إجابة. يتصل بخادم محلي مثل Ollama أو بواجهة سحابية.',
+    twitterDescription: 'KnowNote تطبيق مجاني لسطح المكتب يجيب من مستنداتك ويعرض المقطع الذي تستند إليه كل إجابة. يتصل بخادم محلي مثل Ollama أو بواجهة سحابية.',
     audience: 'للطلاب والباحثين وكل من يريد سؤال مستنداته على حاسوبه.',
     readTime: '5 دقائق للقراءة',
     educationalLevel: 'Beginner',
@@ -1898,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote تطبيق سطح مكتب مجاني يجيب من مستنداتك ويعرض المقطع وراء كل إجابة.** **وهو برنامج في مرحلة مبكرة يشرف عليه شخص واحد ولا يتضمن نموذج محادثة: توصل خادمًا محليًا مثل Ollama أو واجهة API سحابية.**',
+    leadAnswerBlock: '**KnowNote تطبيق سطح مكتب مجاني يجيب من مستنداتك ويعرض المقطع وراء كل إجابة.** **هو مشروع ناشئ يشرف عليه مطوّر واحد، وتربط به نموذج الدردشة الخاص بك: خادمًا محليًا مثل Ollama أو واجهة سحابية.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل KnowNote دون اتصال؟',
@@ -2170,11 +2165,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'KnowNote 介绍：单人维护，且不含聊天模型',
-    seoTitle: 'KnowNote 介绍：单人维护的应用，且不含聊天模型',
+    title: 'KnowNote：基于你自己文档作答的免费应用',
+    seoTitle: 'KnowNote：基于你自己文档作答的免费应用',
     intro: 'KnowNote 是面向 Windows 和 Apple Silicon Mac 的免费桌面应用，采用 GPL-3.0 许可证，可回答关于你自有文档的问题并指出所依据的段落。本文依据 2026年12月25日读取的[项目网站](https://knownote.pages.dev/zh/)、README、发布记录和问题列表编写；PromptQuorum 未安装或测试过。',
-    metaDescription: 'KnowNote 介绍：由一个人维护的早期应用，不含聊天模型，需自行连接。另介绍未签名安装包与首次启动的系统警告、本地检索的工作方式以及缺少的系统版本。',
-    twitterDescription: 'KnowNote 介绍：本地文档问答应用，模型需自备，由一个人维护。',
+    metaDescription: 'KnowNote 是免费的桌面应用，根据你的文档作答，并显示每个回答背后的原文段落。可连接 Ollama 等本地服务器或云端 API。',
+    twitterDescription: 'KnowNote 是免费的桌面应用，根据你的文档作答，并显示每个回答背后的原文段落。可连接 Ollama 等本地服务器或云端 API。',
     audience: '希望在自己电脑上向文档提问的学生、研究人员等用户。',
     readTime: '阅读约5分钟',
     educationalLevel: 'Beginner',
@@ -2196,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote 是一款免费桌面应用，根据你的文档回答问题，并显示每个回答依据的段落。** **它是由一个人维护的早期软件，不含聊天模型：需要连接 Ollama 等本地服务器或云端 API。**',
+    leadAnswerBlock: '**KnowNote 是一款免费桌面应用，根据你的文档回答问题，并显示每个回答依据的段落。** **这是由一位维护者开发的早期项目，聊天模型需自行连接，例如 Ollama 之类的本地服务器或云端 API。**',
     quickAnswerTop: {
       zh: {
         question: 'KnowNote 能离线使用吗？',
@@ -2468,11 +2463,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'RAG & Document Chat',
-    title: 'KnowNote 리뷰: 개발자 1명, 채팅 모델은 별도',
-    seoTitle: 'KnowNote 리뷰: 개발자 1명, 채팅 모델은 별도',
+    title: 'KnowNote: 내 문서로 답하는 무료 앱',
+    seoTitle: 'KnowNote: 내 문서로 답하는 무료 앱',
     intro: 'KnowNote는 Windows와 Apple Silicon Mac용 GPL-3.0 무료 데스크톱 앱으로, 내 문서에 대한 질문에 답하고 근거 구절을 표시합니다. 이 리뷰는 2026년 12월 25일에 확인한 [프로젝트 웹사이트](https://knownote.pages.dev/), README, 릴리스, 이슈 목록을 바탕으로 합니다. PromptQuorum은 설치하거나 테스트하지 않았습니다.',
-    metaDescription: 'KnowNote 리뷰: 한 사람이 관리하는 초기 단계 앱이며 채팅 모델은 포함되지 않습니다. 서명 없는 설치 파일, 로컬 검색, 한계를 정리합니다.',
-    twitterDescription: 'KnowNote 리뷰: 내 문서와 대화하는 로컬 앱. 모델은 직접 준비해야 하며 한 사람이 관리합니다.',
+    metaDescription: 'KnowNote는 내 문서에서 답을 찾아 주고 각 답변의 근거 구절을 보여 주는 무료 데스크톱 앱입니다. Ollama 같은 로컬 서버나 클라우드 API에 연결합니다.',
+    twitterDescription: 'KnowNote는 내 문서에서 답을 찾아 주고 각 답변의 근거 구절을 보여 주는 무료 데스크톱 앱입니다. Ollama 같은 로컬 서버나 클라우드 API에 연결합니다.',
     audience: '내 컴퓨터에서 내 문서에 질문하려는 학생, 연구자 등을 위한 글입니다.',
     readTime: '5분 읽기',
     educationalLevel: 'Beginner',
@@ -2494,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**KnowNote는 내 문서를 바탕으로 답하고 답변마다 근거 구절을 보여 주는 무료 데스크톱 앱입니다.** **한 사람이 관리하는 초기 단계 소프트웨어이며 채팅 모델이 없어 Ollama 같은 로컬 서버나 클라우드 API를 연결해야 합니다.**',
+    leadAnswerBlock: '**KnowNote는 내 문서를 바탕으로 답하고 답변마다 근거 구절을 보여 주는 무료 데스크톱 앱입니다.** **한 명의 메인테이너가 만드는 초기 단계 프로젝트이며, 채팅 모델은 Ollama 같은 로컬 서버나 클라우드 API로 직접 연결합니다.**',
     quickAnswerTop: {
       ko: {
         question: 'KnowNote는 오프라인에서 작동합니까?',

@@ -98,7 +98,7 @@ export function factsLine(slug: string, lang: Language, L: ListLabels): string {
   ]
   const href = reviewHref(slug, lang)
   const warn = isQuiet(t) ? ` ⚠️ ${L.quietWarning.replace('{date}', updateWord(t, lang, L))}` : ''
-  return `**${L.facts}:** ${parts.join(' · ')}.${warn}${href ? ` [${L.readReview}](${href})` : ''}`
+  return `**${L.facts}:** ${parts.join(' · ')}.${warn}${href ? ` [${L.readReview}: ${t?.name ?? slug}](${href})` : ''}`
 }
 
 /** Rows for the picks table: app (linked), best for, price, platforms, licence, last update. */

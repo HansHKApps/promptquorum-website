@@ -1541,8 +1541,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Few-shot prompting** — Incluir 1–3 ejemplos de entrada/salida en el prompt para enseñarle al modelo el formato o patrón deseado. Ver [Zero-Shot vs Few-Shot Prompting](/es/prompt-engineering/zero-shot-vs-few-shot) para cuándo añadir ejemplos como palanca de optimización principal.',
             '**Chain-of-Thought (CoT)** — Pedir al modelo que razone paso a paso ("piensa antes de responder") lo que puede mejorar el razonamiento en varios pasos; el efecto depende del modelo y la tarea.',
             '**Restricción** — Una prohibición o límite explícito (ej. "no uses jerga", "máximo 150 palabras", "cita solo fuentes") que estrecha el alcance de la salida y previene modos de fallo comunes.',
-            '**Token** — La unidad más pequeña de texto que el modelo procesa; aproximadamente 4 caracteres o 1 palabra en inglés. La longitud del prompt y el presupuesto de salida se miden en tokens.',
-            '**Alucinación** — Salida confiada pero factualmente incorrecta; ocurre cuando el modelo inventa hechos, cita estudios inexistentes o repite afirmaciones sin fundamento. Se mitiga añadiendo contexto de anclaje, ejemplos y restricciones.',
+            '**Token** — La unidad más pequeña de texto que el modelo procesa; aproximadamente 4 caracteres o 1 palabra en inglés. La longitud del prompt y el presupuesto de salida se miden en tokens. Consulta también: [Tokens, costes y límites](/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
+            '**Alucinación** — Salida confiada pero factualmente incorrecta; ocurre cuando el modelo inventa hechos, cita estudios inexistentes o repite afirmaciones sin fundamento. Se mitiga añadiendo contexto de anclaje, ejemplos y restricciones. Consulta también: [Alucinaciones de IA](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             '**Fine-tuning** — Reentrenamiento de los pesos del modelo en datos etiquetados específicos del dominio; se usa cuando la optimización de prompts no puede lograr la calidad requerida. Siempre agota la optimización antes del fine-tuning.',
             '**RAG (Retrieval-Augmented Generation)** — Inyección de documentos recuperados en el contexto del prompt antes de pedirle al modelo que responda. Ver [RAG explicado](/es/prompt-engineering/rag-explained) — complementario a la optimización (RAG mejora la información; la optimización mejora cómo el modelo la usa).',
             '**System prompt** — Instrucción persistente que establece el rol, las restricciones y el comportamiento del modelo en todos los turnos. Ver [System Prompt vs User Prompt](/es/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) — requiere pruebas de optimización separadas del prompt del usuario.',
@@ -1651,7 +1651,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'prompt-optimization-across-languages-and-regions',
           title: 'Optimización de prompts en idiomas y regiones',
           content: [
-            '**La optimización de prompts es una disciplina universal — las 6 palancas y el proceso de 6 pasos se aplican independientemente del idioma en que esté escrito tu prompt.** Sin embargo, los términos de búsqueda locales difieren significativamente, los modelos principales varían por región y algunos idiomas exponen desafíos de optimización únicos.',
+            '**La optimización de prompts es una disciplina universal — las 6 palancas y el proceso de 6 pasos se aplican independientemente del idioma en que esté escrito tu prompt.** Sin embargo, los términos de búsqueda locales difieren significativamente, los modelos principales varían por región y algunos idiomas exponen desafíos de optimización únicos. Consulta también: [Prompting en Diferentes Idiomas](/es/prompt-engineering/prompting-across-languages).',
           ],
           columns: ['Idioma / Región', 'Término local', 'Modelo principal', 'Nota regional'],
           rows: [
@@ -2153,15 +2153,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ماذا تعني مصطلحات تحسين الموجّهات؟',
           content: [],
           items: [
-            '**تحسين الموجّهات** — العملية التكرارية لمراجعة موجّه لتحسين جودة المخرجات بتشخيص أوضاع الفشل وتغيير متغير واحد (التحديد الدقيق، السياق، الأمثلة، القيود، التنسيق، أو الدور) في كل مرة.',
-            '**Few-shot prompting** — تضمين 1–3 أمثلة إدخال/مخرج في الموجّه لتعليم النموذج التنسيق أو النمط المطلوب.',
-            '**Chain-of-Thought (CoT)** — طلب من النموذج التفكير خطوةً بخطوة ("فكّر قبل الإجابة") لتحسين الدقة في مسائل المنطق متعددة الخطوات.',
-            '**القيد** — محظور أو حد صريح (مثل "لا تستخدم المصطلحات التقنية"، "150 كلمة كحد أقصى"، "استشهد بالمصادر فقط") يُضيّق نطاق المخرجات.',
-            '**الرمز (Token)** — أصغر وحدة نص يعالجها النموذج؛ نحو 4 أحرف أو كلمة واحدة بالإنجليزية. يُقاس طول الموجّه وميزانية المخرجات بالرموز.',
-            '**الهلوسة** — مخرجات واثقة لكنها خاطئة واقعيًا؛ تحدث حين يخترع النموذج حقائق أو يستشهد بدراسات غير موجودة. تُخفَّف بإضافة سياق الارتكاز والأمثلة والقيود.',
+            '**تحسين الموجّهات** — العملية التكرارية لمراجعة موجّه لتحسين جودة المخرجات بتشخيص أوضاع الفشل وتغيير متغير واحد (التحديد الدقيق، السياق، الأمثلة، القيود، التنسيق، أو الدور) في كل مرة. انظر أيضًا: [المكونات الخمسة التي يحتاجها كل برومبت](/ar/prompt-engineering/5-building-blocks-every-prompt-needs).',
+            '**Few-shot prompting** — تضمين 1–3 أمثلة إدخال/مخرج في الموجّه لتعليم النموذج التنسيق أو النمط المطلوب. انظر أيضًا: [التوجيه الصفري مقابل التوجيه بأمثلة قليلة](/ar/prompt-engineering/zero-shot-vs-few-shot).',
+            '**Chain-of-Thought (CoT)** — طلب من النموذج التفكير خطوةً بخطوة ("فكّر قبل الإجابة") لتحسين الدقة في مسائل المنطق متعددة الخطوات. انظر أيضًا: [توجيه سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting).',
+            '**القيد** — محظور أو حد صريح (مثل "لا تستخدم المصطلحات التقنية"، "150 كلمة كحد أقصى"، "استشهد بالمصادر فقط") يُضيّق نطاق المخرجات. انظر أيضًا: [الموجّهات المقيّدة](/ar/prompt-engineering/constrained-prompting).',
+            '**الرمز (Token)** — أصغر وحدة نص يعالجها النموذج؛ نحو 4 أحرف أو كلمة واحدة بالإنجليزية. يُقاس طول الموجّه وميزانية المخرجات بالرموز. انظر أيضًا: [الرموز والتكاليف والحدود](/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
+            '**الهلوسة** — مخرجات واثقة لكنها خاطئة واقعيًا؛ تحدث حين يخترع النموذج حقائق أو يستشهد بدراسات غير موجودة. تُخفَّف بإضافة سياق الارتكاز والأمثلة والقيود. انظر أيضًا: [هلوسات الذكاء الاصطناعي](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
             '**الضبط الدقيق (Fine-tuning)** — إعادة تدريب أوزان النموذج على بيانات مُصنَّفة خاصة بالمجال؛ يُستخدم حين لا يستطيع تحسين الموجّهات تحقيق الجودة المطلوبة. استنفذ التحسين دائمًا قبل الضبط الدقيق.',
-            '**RAG (Retrieval-Augmented Generation)** — حقن وثائق مُسترجَعة في سياق الموجّه قبل طلب الإجابة من النموذج. متكامل مع التحسين (RAG يُحسّن المعلومات؛ التحسين يُحسّن كيفية استخدام النموذج لها).',
-            '**System prompt** — تعليمة مستمرة تُحدّد دور النموذج وقيوده وسلوكه عبر جميع الأدوار. يتطلب اختبارات تحسين منفصلة عن موجّه المستخدم.',
+            '**RAG (Retrieval-Augmented Generation)** — حقن وثائق مُسترجَعة في سياق الموجّه قبل طلب الإجابة من النموذج. متكامل مع التحسين (RAG يُحسّن المعلومات؛ التحسين يُحسّن كيفية استخدام النموذج لها). انظر أيضًا: [⁨RAG⁩ موضَّح](/ar/prompt-engineering/rag-explained).',
+            '**System prompt** — تعليمة مستمرة تُحدّد دور النموذج وقيوده وسلوكه عبر جميع الأدوار. يتطلب اختبارات تحسين منفصلة عن موجّه المستخدم. انظر أيضًا: [System Prompt مقابل User Prompt](/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference).',
             '**التحديد الدقيق (Specificity)** — الدقة في تعريف المهمة؛ الانتقال من التعليمات الغامضة ("لخّص") إلى المتطلبات الدقيقة ("اسرد 3 نقاط، ≤20 كلمة لكل نقطة"). أول رافعة وغالبًا الأعلى تأثيرًا للضبط.',
           ],
         },
@@ -2223,8 +2223,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Few-Shot مقابل Zero-Shot: أضف 1–3 أزواج إدخال/مخرج للموجّه حين لا يُنسّق النموذج المخرجات بشكل صحيح أو يُضيع الأسلوب المطلوب. أمثلة few-shot هي الطريقة الأكثر مباشرةً لتعليم التنسيق.',
             'Chain-of-thought: أدرج "فكّر خطوةً بخطوة قبل الإجابة" لتصحيح إخفاقات الاستدلال متعدد الخطوات. قد تحسّن هذه التقنية الاستدلال متعدد الخطوات، ويعتمد الأثر على النموذج والمهمة.',
             'الموجّهات المقيَّدة (Constrained prompting): أضف محظورات صريحة ("لا تستخدم المصطلحات التقنية"، "لا تخترع أرقامًا"، "لا تكرر المدخلات") لتصحيح إخفاقات النطاق والأسلوب.',
-            'Self-consistency: ولّد مخرجات الموجّه 3–5 مرات بشكل مستقل، ثم أعد أكثر الإجابات شيوعًا. هذا يُقلّل الهلوسة في الحقائق منخفضة الاحتمال.',
-            'المخرجات المنظمة (Structured output): اطلب JSON أو جداول markdown أو تنسيقات أخرى قابلة للقراءة الآلية لتصحيح الامتثال للتنسيق.',
+            '[Self-consistency](/ar/prompt-engineering/self-consistency-prompting): ولّد مخرجات الموجّه 3–5 مرات بشكل مستقل، ثم أعد أكثر الإجابات شيوعًا. هذا يُقلّل الهلوسة في الحقائق منخفضة الاحتمال.',
+            'المخرجات المنظمة ([Structured output](/ar/prompt-engineering/structured-output-and-json-mode)): اطلب JSON أو جداول markdown أو تنسيقات أخرى قابلة للقراءة الآلية لتصحيح الامتثال للتنسيق.',
           ],
         },
 
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'prompt-optimization-across-languages-and-regions',
           title: 'تحسين الموجّهات عبر اللغات والمناطق',
           content: [
-            '**تحسين الموجّهات تخصص عالمي — الرافعات الست وعملية الـ6 خطوات تنطبق بغض النظر عن لغة كتابة موجّهك.** غير أن مصطلحات البحث المحلية تختلف بشكل ملحوظ، والنماذج الرئيسية تتباين حسب المنطقة.',
+            '**تحسين الموجّهات تخصص عالمي — الرافعات الست وعملية الـ6 خطوات تنطبق بغض النظر عن لغة كتابة موجّهك.** غير أن مصطلحات البحث المحلية تختلف بشكل ملحوظ، والنماذج الرئيسية تتباين حسب المنطقة. انظر أيضًا: [كتابة البرومبت بلغات مختلفة](/ar/prompt-engineering/prompting-across-languages).',
           ],
           columns: ['اللغة / المنطقة', 'المصطلح المحلي', 'النموذج الرئيسي', 'ملاحظة إقليمية'],
           rows: [
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         multilingualReach: {
           title: 'Optimisation de prompt à travers les langues et les régions',
           content: [
-            '**L\'optimisation de prompt est une discipline universelle — les 6 leviers et le processus en 6 étapes s\'appliquent quelle que soit la langue dans laquelle votre prompt est rédigé.** Cependant, les termes de recherche locaux diffèrent considérablement, les modèles principaux varient selon la région, et certaines langues présentent des défis d\'optimisation uniques (densité de tokenisation, écritures à base de caractères, registres formel/informel). Le tableau ci-dessous répertorie les variantes régionales les plus importantes.',
+            '**L\'optimisation de prompt est une discipline universelle — les 6 leviers et le processus en 6 étapes s\'appliquent quelle que soit la langue dans laquelle votre prompt est rédigé.** Cependant, les termes de recherche locaux diffèrent considérablement, les modèles principaux varient selon la région, et certaines langues présentent des défis d\'optimisation uniques (densité de tokenisation, écritures à base de caractères, registres formel/informel). Le tableau ci-dessous répertorie les variantes régionales les plus importantes. Voir aussi : [Prompts Multilingues](/fr/prompt-engineering/prompting-across-languages).',
           ],
           columns: ['Langue / Région', 'Terme local', 'Modèle principal', 'Note régionale'],
           rows: [
@@ -3413,7 +3413,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         multilingualReach: {
           title: '言語と地域を超えたプロンプト最適化',
           content: [
-            '**プロンプト最適化は普遍的な分野であり、6つのレバーと6ステップのプロセスは、プロンプトが書かれた言語に関わらず適用されます。** ただし、現地の検索用語は大きく異なり、主要なモデルは地域によって変わり、一部の言語は独自の最適化課題（トークン化密度、文字ベースの表記体系、フォーマル/インフォーマルの使い分け）を抱えています。以下の表は、最も重要な地域別バリエーションをまとめたものです。',
+            '**プロンプト最適化は普遍的な分野であり、6つのレバーと6ステップのプロセスは、プロンプトが書かれた言語に関わらず適用されます。** ただし、現地の検索用語は大きく異なり、主要なモデルは地域によって変わり、一部の言語は独自の最適化課題（トークン化密度、文字ベースの表記体系、フォーマル/インフォーマルの使い分け）を抱えています。以下の表は、最も重要な地域別バリエーションをまとめたものです。関連ガイド：[多言語プロンプティング](/ja/prompt-engineering/prompting-across-languages)。',
           ],
           columns: ['言語・地域', '現地用語', '主要モデル', '地域ノート'],
           rows: [
@@ -3870,15 +3870,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '这些提示词优化术语是什么意思？',
           content: [],
           items: [
-            '**提示词优化** — 通过诊断失败模式并每次更改一个变量（具体性、上下文、示例、约束、格式或角色）来迭代修改提示词以改进输出质量的过程。',
+            '**提示词优化** — 通过诊断失败模式并每次更改一个变量（具体性、上下文、示例、约束、格式或角色）来迭代修改提示词以改进输出质量的过程。另请参阅：[每个提示词必需的5个构建模块](/zh/prompt-engineering/5-building-blocks-every-prompt-needs)。',
             '**少样本提示（Few-shot prompting）** — 在提示词中包含1–3个输入/输出示例，教模型所需的格式或模式。',
             '**思维链（Chain-of-Thought，CoT）** — 要求模型在回答前逐步推理（"回答前先思考"），可能改善多步推理，效果取决于模型和任务。',
             '**约束（Constraint）** — 明确的禁止或边界（例如"不使用术语"、"最多150字"、"仅引用来源"），可缩小输出范围并防止常见失败模式。',
-            '**令牌（Token）** — 模型处理的最小文本单位；在英语中大约相当于4个字符或1个单词。提示词长度和输出预算以令牌为单位衡量。',
-            '**幻觉（Hallucination）** — 听起来自信但事实上不正确的输出；当模型编造事实、引用不存在的研究或重复无根据的说法时发生。',
+            '**令牌（Token）** — 模型处理的最小文本单位；在英语中大约相当于4个字符或1个单词。提示词长度和输出预算以令牌为单位衡量。另请参阅：[令牌、成本和限制](/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)。',
+            '**幻觉（Hallucination）** — 听起来自信但事实上不正确的输出；当模型编造事实、引用不存在的研究或重复无根据的说法时发生。另请参阅：[AI幻觉](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)。',
             '**微调（Fine-tuning）** — 在特定领域的标注数据上重新训练模型权重；当提示词优化无法达到所需质量时使用。始终应先耗尽优化手段再考虑微调，因为微调更慢、更昂贵。',
-            '**RAG（检索增强生成）** — 在提问前将检索到的文档注入提示词上下文；与优化互补（RAG改进信息，优化改进模型如何使用信息）。',
-            '**系统提示词（System prompt）** — 在所有对话轮次中设定模型角色、约束和行为的持久性指令；需要与用户提示词分开进行优化测试。',
+            '**RAG（检索增强生成）** — 在提问前将检索到的文档注入提示词上下文；与优化互补（RAG改进信息，优化改进模型如何使用信息）。另请参阅：[RAG详解](/zh/prompt-engineering/rag-explained)。',
+            '**系统提示词（System prompt）** — 在所有对话轮次中设定模型角色、约束和行为的持久性指令；需要与用户提示词分开进行优化测试。另请参阅：[系统提示词 vs 用户提示词](/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)。',
             '**具体性（Specificity）** — 任务定义的精确程度；从模糊指示（"总结"）转向精确要求（"列出3个要点，每个≤20字"）。这是要调整的第一个、通常也是影响最大的优化杠杆。',
           ],
         },
@@ -3964,7 +3964,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         multilingualReach: {
           title: '跨语言和地区的提示词优化',
           content: [
-            '**提示词优化是一门普适的学科——无论提示词使用哪种语言编写，6个杠杆和6步流程都同样适用。** 然而，各地区的本地搜索词差异显著，主要使用的模型因地区而异，某些语言还带来了独特的优化挑战（令牌化密度、基于字符的书写系统、正式/非正式语域区分）。下表列出了最重要的地区差异。',
+            '**提示词优化是一门普适的学科——无论提示词使用哪种语言编写，6个杠杆和6步流程都同样适用。** 然而，各地区的本地搜索词差异显著，主要使用的模型因地区而异，某些语言还带来了独特的优化挑战（令牌化密度、基于字符的书写系统、正式/非正式语域区分）。下表列出了最重要的地区差异。另请参阅：[多语言提示工程](/zh/prompt-engineering/prompting-across-languages)。',
           ],
           columns: ['语言/地区', '本地术语', '主要模型', '地区说明'],
           rows: [
@@ -4820,8 +4820,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**Few-shot 프롬프팅** — 모델에 원하는 형식이나 패턴을 가르치기 위해 프롬프트에 1–3개의 입력/출력 예시를 포함. [Zero-Shot vs Few-Shot 프롬프팅](/ko/prompt-engineering/zero-shot-vs-few-shot)을 참조하십시오.',
           '**Chain-of-Thought (CoT)** — 모델에 단계별로 추론하도록 요청. 다단계 추론이 개선될 수 있으며 효과는 모델과 작업에 따라 다릅니다.',
           '**제약 조건** — 출력 범위를 좁히고 흔한 실패 방식을 방지하는 명시적 금지 또는 한계(예: "전문 용어를 사용하지 마시오", "최대 150단어", "출처만 인용하시오").',
-          '**토큰** — 모델이 처리하는 가장 작은 텍스트 단위; 약 4자 또는 영어로 1단어. 프롬프트 길이와 출력 예산은 토큰으로 측정됩니다.',
-          '**환각** — 자신감 있지만 사실적으로 잘못된 출력; 모델이 사실을 만들거나, 존재하지 않는 연구를 인용하거나, 근거 없는 주장을 반복할 때 발생합니다. 앵커링 컨텍스트, 예시, 제약 조건을 추가하여 완화됩니다.',
+          '**토큰** — 모델이 처리하는 가장 작은 텍스트 단위; 약 4자 또는 영어로 1단어. 프롬프트 길이와 출력 예산은 토큰으로 측정됩니다. 함께 보기: [토큰, 비용 및 제한](/ko/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
+          '**환각** — 자신감 있지만 사실적으로 잘못된 출력; 모델이 사실을 만들거나, 존재하지 않는 연구를 인용하거나, 근거 없는 주장을 반복할 때 발생합니다. 앵커링 컨텍스트, 예시, 제약 조건을 추가하여 완화됩니다. 함께 보기: [AI 환각](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up).',
           '**파인튜닝** — 도메인 특정 레이블 데이터로 모델 가중치를 재훈련; 프롬프트 최적화가 필요한 품질을 달성할 수 없을 때 사용됩니다. 파인튜닝 전에 항상 최적화를 소진하십시오.',
           '**RAG (Retrieval-Augmented Generation)** — 모델에 응답하도록 요청하기 전에 관련 문서를 검색하고 프롬프트 컨텍스트에 삽입. [RAG 설명](/ko/prompt-engineering/rag-explained)을 참조하십시오.',
           '**시스템 프롬프트** — 모든 턴에 걸쳐 모델의 역할, 제약 조건, 동작을 설정하는 지속 지시. [시스템 프롬프트 vs 사용자 프롬프트](/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)를 참조하십시오.',
@@ -4927,7 +4927,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'prompt-optimization-across-languages-and-regions',
         title: '언어 및 지역에 걸친 프롬프트 최적화',
         content: [
-          '**프롬프트 최적화는 보편적인 학문입니다 — 6가지 레버와 6단계 프로세스는 프롬프트가 작성된 언어에 관계없이 적용됩니다.** 그러나 로컬 검색어가 크게 다르고, 주요 모델이 지역별로 다르며, 일부 언어는 고유한 최적화 도전을 노출합니다.',
+          '**프롬프트 최적화는 보편적인 학문입니다 — 6가지 레버와 6단계 프로세스는 프롬프트가 작성된 언어에 관계없이 적용됩니다.** 그러나 로컬 검색어가 크게 다르고, 주요 모델이 지역별로 다르며, 일부 언어는 고유한 최적화 도전을 노출합니다. 함께 보기: [다국어 프롬프팅](/ko/prompt-engineering/prompting-across-languages).',
         ],
         columns: ['언어/지역', '로컬 용어', '주요 모델', '지역 참고'],
         rows: [

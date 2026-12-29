@@ -320,6 +320,10 @@
     "src/lib/power-local-llm/articles/crisp-video-review.ts": {
       "reason": "All dollar amounts are Crisp Pro prices set and billed by the maker in US dollars (19 once; 13.87 sale price until 31 January; Topaz Video 299 per year in the alternatives table, per topazlabs.com/pricing), with no hardware or shop prices. The maker's own German, Japanese and Brazilian-Portuguese pages show US dollars too.",
       "date": "2026-12-29"
+    },
+    "src/lib/power-local-llm/articles/ghosty-notes-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices from GrowthX Group, LLC (Ghosty Notes free plan $0, Pro $5 a month or $54 a year, stated in US dollars on the maker's pricing page); no hardware or retail prices.",
+      "date": "2026-12-29"
     }
   }
 }

@@ -19,7 +19,8 @@ function baseProps(page: string) {
 export function trackAcademyBanner(kind: 'view' | 'click', ctx: AcademyBannerContext): void {
   try {
     const page = window.location.pathname
-    sendWhenUmamiReady(ACADEMY_BANNER_EVENTS[kind], { placement: ctx.placement, variant: ctx.variant, shape: ctx.shape, ...baseProps(page), ...testClickProps() })
+    // Views carry only the variant (the URL is recorded by Umami); clicks keep the full set.
+    sendWhenUmamiReady(ACADEMY_BANNER_EVENTS[kind], kind === 'view' ? { variant: ctx.variant } : { placement: ctx.placement, variant: ctx.variant, shape: ctx.shape, ...baseProps(page), ...testClickProps() })
   } catch {
     // analytics must never block the visitor
   }

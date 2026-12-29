@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'إنه الفرق بين أن تقول لكاتب إعلانات «اكتب شيئاً عن منتجنا» وأن تسلّمه موجزاً حقيقياً. حدّد الصوت والقارئ والصيغة، فتحصل على نص صالح لإعادة الاستخدام بدل نص تعيد كتابته من الصفر.' },
           ],
           content: [
-            '**إطار CRAFT هو قالب موجّه للمهام الإبداعية والتسويقية يجعل نماذج اللغة تُحدد من أي منظور تكتب ولمن تكتب وكيف يجب أن يبدو الناتج.** بدلًا من إرسال طلب غامض مثل "اكتب منشورًا عن منتجنا"، تُعرّف كل عنصر من عناصر CRAFT حتى تتمكن نماذج كـGPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon من إنتاج نصوص متسقة وقابلة لإعادة الاستخدام.',
+            '**إطار CRAFT هو قالب موجّه للمهام الإبداعية والتسويقية يجعل نماذج اللغة تُحدد من أي منظور تكتب ولمن تكتب وكيف يجب أن يبدو الناتج.** بدلًا من إرسال طلب غامض مثل "اكتب منشورًا عن منتجنا"، تُعرّف كل عنصر من عناصر CRAFT حتى تتمكن نماذج كـGPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon من إنتاج نصوص متسقة وقابلة لإعادة الاستخدام. انظر أيضًا: [ما هي هندسة الطلبات؟](/ar/prompt-engineering/what-is-prompt-engineering).',
             'الاختصار يتوسّع عادةً إلى:',
           ],
           items: [
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             'ملء الحقول الخمسة الخاصة بالتطبيق (Context, Role, Action, Format, Target) عبر مدخلات منظّمة. لاتباع صيغة هذه الصفحة أضف القارئ والنبرة إلى تلك الحقول بنفسك.',
             'تطبيق نفس الموجّه القائم على CRAFT على نماذج متعددة بالتوازي، ومقارنة كيفية استجابة GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon والنماذج المحلية للموجز الإبداعي ذاته.',
-            'حفظ قوالب CRAFT وإعادة استخدامها لسير العمل المتكررة كـ"منشور LinkedIn لإطلاق ميزة" أو "دراسة حالة عميل" أو "بريد إلكتروني للتواصل مع المبيعات".',
+            'حفظ قوالب CRAFT وإعادة استخدامها لسير العمل المتكررة كـ"منشور LinkedIn لإطلاق ميزة" أو "دراسة حالة عميل" أو "بريد إلكتروني للتواصل مع المبيعات". انظر أيضًا: [طريقة البرومبت في خطوة واحدة](/ar/prompt-engineering/the-single-step-prompt-method).',
           ],
         },
         usingCRAFTWithOthers: {
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'É a diferença entre falar para um redator "escreve alguma coisa sobre o nosso produto" e entregar um briefing de verdade. Defina a voz, o leitor e o formato, e você recebe um texto reaproveitável em vez de um que precisa reescrever do zero.' },
           ],
           content: [
-            '**O Framework CRAFT é um modelo de prompt para tarefas criativas e de marketing que faz com que os modelos de linguagem especifiquem de qual perspectiva estão escrevendo, para quem estão escrevendo e como deve parecer o resultado.** Em vez de enviar uma solicitação vaga como "escreva um post sobre nosso produto", você define cada elemento CRAFT para que modelos como GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Argon possam produzir copy consistente e reutilizável.',
+            '**O Framework CRAFT é um modelo de prompt para tarefas criativas e de marketing que faz com que os modelos de linguagem especifiquem de qual perspectiva estão escrevendo, para quem estão escrevendo e como deve parecer o resultado.** Em vez de enviar uma solicitação vaga como "escreva um post sobre nosso produto", você define cada elemento CRAFT para que modelos como GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Argon possam produzir copy consistente e reutilizável. Veja também: [O que é Prompt Engineering?](/pt/prompt-engineering/what-is-prompt-engineering).',
             'O acrônimo se expande tipicamente como:',
           ],
           items: [

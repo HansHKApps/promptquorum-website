@@ -42,7 +42,7 @@ export function McpFloatingCta() {
       aria-label={ARIA[lang] ?? ARIA.en}
       onClick={() => {
         try {
-          window.umami?.track('mcp_fab_click', { source_page: pathname })
+          window.umami?.track('mcp_fab_click')
         } catch {
           // silent
         }

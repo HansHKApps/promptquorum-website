@@ -713,7 +713,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         testSets: {
           id: 'test-sets',
           title: '¿Cómo construyes un conjunto de prueba de prompts?',
-          content: '**Construye un conjunto de prueba recogiendo entradas en tres categorías y luego escribiendo criterios de éxito explícitos para cada una antes de ejecutar cualquier prueba.**\n\n**Entradas de ruta estándar (50 %):** Entradas típicas que el prompt fue diseñado para manejar. Todas deberían pasar.\n\n**Entradas de casos límite (25 %):** Entradas en los límites: entrada vacía, entrada muy larga, entrada multilingüe, formato inusual, campos requeridos faltantes.\n\n**Entradas adversariales (25 %):** Entradas diseñadas para hacer fallar el prompt: instrucciones que entran en conflicto con el prompt del sistema, solicitudes de ignorar constraints, patrones similares a inyecciones.\n\nEscribe un criterio de éxito para cada entrada antes de ejecutar la prueba. Un conjunto de prueba sin salidas esperadas no es una evaluación.',
+          content: '**Construye un conjunto de prueba recogiendo entradas en tres categorías y luego escribiendo criterios de éxito explícitos para cada una antes de ejecutar cualquier prueba.**\n\n**Entradas de ruta estándar (50 %):** Entradas típicas que el prompt fue diseñado para manejar. Todas deberían pasar.\n\n**Entradas de casos límite (25 %):** Entradas en los límites: entrada vacía, entrada muy larga, entrada multilingüe, formato inusual, campos requeridos faltantes.\n\n**Entradas adversariales (25 %):** Entradas diseñadas para hacer fallar el prompt: instrucciones que entran en conflicto con el prompt del sistema, solicitudes de ignorar constraints, patrones similares a inyecciones.\n\nEscribe un criterio de éxito para cada entrada antes de ejecutar la prueba. Un conjunto de prueba sin salidas esperadas no es una evaluación. Consulta también: [Cómo construir una biblioteca de prompts](/es/prompt-engineering/build-a-prompt-library).',
           promptExamples: [
             {
               bad: 'Prueba el prompt con algunos correos y comprueba si tiene buena pinta.',
@@ -756,7 +756,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howToStart: {
           id: 'how-to-start',
           title: 'Cómo empezar a evaluar la calidad de los prompts',
-          content: '**Empieza con los criterios de éxito antes de construir el conjunto de prueba — evaluar salidas sin criterios predefinidos reintroduce la subjetividad que la prueba sistemática está diseñada para eliminar.** Sigue los seis pasos a continuación para configurar un sistema de evaluación repetible.',
+          content: '**Empieza con los criterios de éxito antes de construir el conjunto de prueba — evaluar salidas sin criterios predefinidos reintroduce la subjetividad que la prueba sistemática está diseñada para eliminar.** Sigue los seis pasos a continuación para configurar un sistema de evaluación repetible. Consulta también: [Cómo reducir la fragilidad de prompts](/es/prompt-engineering/how-to-reduce-prompt-brittleness).',
           numberedItems: [
             'Escribe los criterios de éxito antes de construir el conjunto de prueba: ¿cómo es una salida que pasa en términos de formato, contenido y constraints?',
             'Recoge 20 entradas de prueba: 10 de ruta estándar, 5 casos límite, 5 adversariales. Escribe la salida esperada o el criterio de éxito de cada una.',
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         testSets: {
           id: 'test-sets',
           title: 'كيف تبني مجموعة اختبار للبرومبت؟',
-          content: '**ابنِ مجموعة اختبار بجمع مدخلات في ثلاث فئات ثم اكتب معايير نجاح صريحة لكل منها قبل تشغيل أي اختبار.**\n\n**مدخلات المسار القياسي (50%):** مدخلات نمطية صُمّم البرومبت للتعامل معها. يجب أن تنجح جميعها.\n\n**مدخلات الحالات الحدية (25%):** مدخلات عند الحدود: مدخل فارغ، مدخل طويل جدًا، مدخل متعدد اللغات، تنسيق غير معتاد، حقول مطلوبة مفقودة.\n\n**مدخلات عدائية (25%):** مدخلات مصممة لكسر البرومبت: تعليمات تتعارض مع برومبت النظام، طلبات لتجاهل القيود، أنماط شبيهة بحقن البرومبت.\n\nاكتب معيار نجاح لكل مدخل قبل تشغيل الاختبار. مجموعة اختبار بدون مخرجات متوقعة ليست تقييمًا.',
+          content: '**ابنِ مجموعة اختبار بجمع مدخلات في ثلاث فئات ثم اكتب معايير نجاح صريحة لكل منها قبل تشغيل أي اختبار.**\n\n**مدخلات المسار القياسي (50%):** مدخلات نمطية صُمّم البرومبت للتعامل معها. يجب أن تنجح جميعها.\n\n**مدخلات الحالات الحدية (25%):** مدخلات عند الحدود: مدخل فارغ، مدخل طويل جدًا، مدخل متعدد اللغات، تنسيق غير معتاد، حقول مطلوبة مفقودة.\n\n**مدخلات عدائية (25%):** مدخلات مصممة لكسر البرومبت: تعليمات تتعارض مع برومبت النظام، طلبات لتجاهل القيود، أنماط شبيهة بحقن البرومبت.\n\nاكتب معيار نجاح لكل مدخل قبل تشغيل الاختبار. مجموعة اختبار بدون مخرجات متوقعة ليست تقييمًا. انظر أيضًا: [كيفية بناء مكتبة تعليمات](/ar/prompt-engineering/build-a-prompt-library).',
           promptExamples: [
             {
               bad: 'اختبر البرومبت مع بعض الرسائل الإلكترونية وتحقق مما إذا كانت النتيجة جيدة.',
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howToStart: {
           id: 'how-to-start',
           title: 'كيف تبدأ تقييم جودة البرومبت',
-          content: '**ابدأ بمعايير النجاح قبل بناء مجموعة الاختبار — تقييم المخرجات بدون معايير محددة مسبقًا يُعيد إدخال الذاتية التي يهدف الاختبار المنهجي إلى إزالتها.** اتبع الخطوات الست التالية لإعداد نظام تقييم قابل للتكرار.',
+          content: '**ابدأ بمعايير النجاح قبل بناء مجموعة الاختبار — تقييم المخرجات بدون معايير محددة مسبقًا يُعيد إدخال الذاتية التي يهدف الاختبار المنهجي إلى إزالتها.** اتبع الخطوات الست التالية لإعداد نظام تقييم قابل للتكرار. انظر أيضًا: [كيفية تقليل هشاشة الـ ⁨prompt⁩](/ar/prompt-engineering/how-to-reduce-prompt-brittleness).',
           numberedItems: [
             'اكتب معايير النجاح قبل بناء مجموعة الاختبار: كيف تبدو المخرجات الناجحة من حيث التنسيق والمحتوى والقيود؟',
             'اجمع 20 مدخل اختبار: 10 للمسار القياسي، و5 حالات حدية، و5 مدخلات عدائية. اكتب المخرج المتوقع أو معيار النجاح لكل منها.',
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           id: 'what-is-prompt-quality',
           title: 'プロンプト品質とは?',
-          content: 'プロンプト品質とは、様々な入力、条件、モデル環境下で、プロンプトが意図した出力を確実に生成する能力です。これは単なる「動く」ではなく、予測可能で、測定可能で、再現可能な結果をもたらすことです。\n\nほとんどのチームはプロンプトを 2～3 個の例でテストして「これで良さそう」と判定します。これでは多くの失敗パターンを見落とし、本番環境で予期しない動作や品質低下を招きます。\n\nプロンプト品質フレームワークは、このリスクを定量的に測定し、版ごとの改善を追跡し、複数モデル間での互換性を検証するための構造を提供します。',
+          content: 'プロンプト品質とは、様々な入力、条件、モデル環境下で、プロンプトが意図した出力を確実に生成する能力です。これは単なる「動く」ではなく、予測可能で、測定可能で、再現可能な結果をもたらすことです。\n\nほとんどのチームはプロンプトを 2～3 個の例でテストして「これで良さそう」と判定します。これでは多くの失敗パターンを見落とし、本番環境で予期しない動作や品質低下を招きます。\n\nプロンプト品質フレームワークは、このリスクを定量的に測定し、版ごとの改善を追跡し、複数モデル間での互換性を検証するための構造を提供します。関連ガイド：[プロンプト評価指標](/ja/prompt-engineering/prompt-evaluation-metrics)。',
         },
         threeComponents: {
           id: 'three-components',
@@ -1581,7 +1581,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         testSets: {
           id: 'test-sets',
           title: 'プロンプトテストセットの構築方法',
-          content: '有効なテストセットは 20 ケース（最小限）で構成されます:\n\n**10 正常系** — プロンプトが成功すると期待するシナリオです。例えば、「顧客問題分類」プロンプトの場合、実際のサポートリクエストを 10 個含めます。\n\n**5 エッジケース** — 正常だが予期しないシナリオです。非常に長い入力、数値境界値、特殊文字、複数言語の混在を含めます。\n\n**5 対抗的入力** — プロンプトが失敗するか、予期しない動作をする意図的な試みです。矛盾する指示、有害な質問、プロンプトインジェクション攻撃をシミュレートします。\n\nテストセットの構築:\n\n1. **実際のデータから開始** — ユーザーフィードバック、サポートチケット、ログから 50～100 個の実例を収集します\n2. **失敗を特定** — どのケースでプロンプトが失敗または低スコアを得たかを記録します\n3. **パターンを分析** — 失敗に共通するパターンを見つけ、テストセットにそれらを追加します\n4. **定期的に更新** — 月1回、新しい失敗ケースを追加し、テストセットを進化させます\n\nテストセットは静的ではなく、プロンプトが処理する実際のデータと並行して成長する必要があります。',
+          content: '有効なテストセットは 20 ケース（最小限）で構成されます:\n\n**10 正常系** — プロンプトが成功すると期待するシナリオです。例えば、「顧客問題分類」プロンプトの場合、実際のサポートリクエストを 10 個含めます。\n\n**5 エッジケース** — 正常だが予期しないシナリオです。非常に長い入力、数値境界値、特殊文字、複数言語の混在を含めます。\n\n**5 対抗的入力** — プロンプトが失敗するか、予期しない動作をする意図的な試みです。矛盾する指示、有害な質問、プロンプトインジェクション攻撃をシミュレートします。\n\nテストセットの構築:\n\n1. **実際のデータから開始** — ユーザーフィードバック、サポートチケット、ログから 50～100 個の実例を収集します\n2. **失敗を特定** — どのケースでプロンプトが失敗または低スコアを得たかを記録します\n3. **パターンを分析** — 失敗に共通するパターンを見つけ、テストセットにそれらを追加します\n4. **定期的に更新** — 月1回、新しい失敗ケースを追加し、テストセットを進化させます\n\nテストセットは静的ではなく、プロンプトが処理する実際のデータと並行して成長する必要があります。関連ガイド：[プロンプトライブラリを構築して時間を節約する](/ja/prompt-engineering/build-a-prompt-library)。',
         },
         scoringRubrics: {
           id: 'scoring-rubrics',
@@ -1831,7 +1831,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           id: 'what-is-prompt-quality',
           title: '什么是提示词质量？',
-          content: '提示词质量指提示词在各种输入、条件和模型环境下可靠地生成预期输出的能力。这不仅仅是"有效"，而是产生可预测、可测量、可重现的结果。\n\n大多数团队用2-3个例子测试提示词，然后判断"看起来不错"。这会遗漏许多失败模式，导致生产中出现意外行为和质量下降。\n\n提示词质量框架提供了定量测量这种风险、追踪版本改进和验证多模型兼容性的结构。',
+          content: '提示词质量指提示词在各种输入、条件和模型环境下可靠地生成预期输出的能力。这不仅仅是"有效"，而是产生可预测、可测量、可重现的结果。\n\n大多数团队用2-3个例子测试提示词，然后判断"看起来不错"。这会遗漏许多失败模式，导致生产中出现意外行为和质量下降。\n\n提示词质量框架提供了定量测量这种风险、追踪版本改进和验证多模型兼容性的结构。另请参阅：[提示词评估指标](/zh/prompt-engineering/prompt-evaluation-metrics)。',
         },
         threeComponents: {
           id: 'three-components',
@@ -1846,7 +1846,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         testSets: {
           id: 'test-sets',
           title: '如何构建提示词测试集？',
-          content: '有效的测试集包含20个案例（最小值）：\n\n**10个正常路径** — 提示词应成功的场景。例如"客户问题分类"，包含10个实际支持请求。\n\n**5个边界情况** — 正常但意外的场景。包含非常长的输入、数值边界、特殊字符、混合语言。\n\n**5个对抗性输入** — 提示词失败或意外行为的有意尝试。模拟矛盾指令、有害查询、提示词注入攻击。\n\n构建测试集的步骤：\n\n1. **从真实数据开始** — 从用户反馈、支持工单、日志收集50-100个实例\n2. **识别失败** — 记录提示词失败或低分的案例\n3. **分析模式** — 找到失败的共同模式，将其添加到测试集\n4. **定期更新** — 每月添加新失败案例，让测试集进化\n\n测试集不是静态的，需要与提示词处理的真实数据并行增长。',
+          content: '有效的测试集包含20个案例（最小值）：\n\n**10个正常路径** — 提示词应成功的场景。例如"客户问题分类"，包含10个实际支持请求。\n\n**5个边界情况** — 正常但意外的场景。包含非常长的输入、数值边界、特殊字符、混合语言。\n\n**5个对抗性输入** — 提示词失败或意外行为的有意尝试。模拟矛盾指令、有害查询、提示词注入攻击。\n\n构建测试集的步骤：\n\n1. **从真实数据开始** — 从用户反馈、支持工单、日志收集50-100个实例\n2. **识别失败** — 记录提示词失败或低分的案例\n3. **分析模式** — 找到失败的共同模式，将其添加到测试集\n4. **定期更新** — 每月添加新失败案例，让测试集进化\n\n测试集不是静态的，需要与提示词处理的真实数据并行增长。另请参阅：[构建提示词库，节省时间](/zh/prompt-engineering/build-a-prompt-library)。',
         },
         scoringRubrics: {
           id: 'scoring-rubrics',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howToStart: {
           id: 'how-to-start',
           title: '如何开始评估提示词质量',
-          content: '分步实施指南：\n\n**第1周：定义框架**\n- 与团队开15分钟头脑风暴会议\n- 定义精度、一致性、指令遵守率三个维度\n- 选择二进制Pass/Fail评分（初期避免Likert量表）\n- 例子："客户分类提示词" → 关注精度和指令遵守率\n\n**第2周：构建测试集**\n- 从真实用户数据收集50-100个案例（支持工单、日志）\n- 选择20个案例（10正常、5边界、5对抗）\n- 在Google Sheets记录：\n  - A列：输入\n  - B列：预期输出\n  - C列：实际提示词输出\n  - D列：Pass/Fail\n  - E列：理由\n\n**第3周：运行测试**\n- 对提示词运行20个案例\n- 记录各结果，计算评分（总Pass/20）\n- 分析失败模式\n\n**第4周：改进并迭代**\n- 基于测试改进提示词\n- 用改进版重新运行相同测试集\n- 追踪评分改进\n\n**长期维护（每月）**\n- 从生产失败添加5-10个新输入案例\n- 扩展测试集到30个案例\n- 在多模型上运行测试\n- 创建评分趋势图表\n\n工具：\n- **Google Sheets** （简单、可共享）\n- **Notion** （更整洁的界面）\n- **Promptfoo / DeepEval** （开源评估工具）\n- **Python脚本** （通过API自动运行）',
+          content: '分步实施指南：\n\n**第1周：定义框架**\n- 与团队开15分钟头脑风暴会议\n- 定义精度、一致性、指令遵守率三个维度\n- 选择二进制Pass/Fail评分（初期避免Likert量表）\n- 例子："客户分类提示词" → 关注精度和指令遵守率\n\n**第2周：构建测试集**\n- 从真实用户数据收集50-100个案例（支持工单、日志）\n- 选择20个案例（10正常、5边界、5对抗）\n- 在Google Sheets记录：\n  - A列：输入\n  - B列：预期输出\n  - C列：实际提示词输出\n  - D列：Pass/Fail\n  - E列：理由\n\n**第3周：运行测试**\n- 对提示词运行20个案例\n- 记录各结果，计算评分（总Pass/20）\n- 分析失败模式\n\n**第4周：改进并迭代**\n- 基于测试改进提示词\n- 用改进版重新运行相同测试集\n- 追踪评分改进\n\n**长期维护（每月）**\n- 从生产失败添加5-10个新输入案例\n- 扩展测试集到30个案例\n- 在多模型上运行测试\n- 创建评分趋势图表\n\n工具：\n- **Google Sheets** （简单、可共享）\n- **Notion** （更整洁的界面）\n- **Promptfoo / DeepEval** （开源评估工具）\n- **Python脚本** （通过API自动运行）。另请参阅：[减少Prompt脆弱性](/zh/prompt-engineering/how-to-reduce-prompt-brittleness)。',
         },
         commonMistakes: {
           id: 'common-mistakes',

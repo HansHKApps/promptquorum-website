@@ -25,12 +25,38 @@ export function TopLinksProvider({ items, children }: { items: TopLink[]; childr
 // The first cards sit near the top; long articles show the rest at the end.
 const TOP_CARDS = 6
 
+// Sentence with a text link near the top of busy pages; comes from the server with the cards.
+function InTextLink() {
+  const entry = useContext(TopLinksContext).find((item) => item.sentence)
+  const match = entry?.title.match(/^(.*)\[(.+)\](.*)$/)
+  if (!entry || !match) return null
+  return (
+    <p className="my-4 text-base leading-relaxed text-text-primary">
+      {match[1]}
+      <Link href={entry.href} prefetch={false} className="underline" data-umami-event="top-link" data-umami-event-kind="in-text">
+        {match[2]}
+      </Link>
+      {match[3]}
+    </p>
+  )
+}
+
+// Cards only; the sentence is rendered separately.
+function useCards(): TopLink[] {
+  return useContext(TopLinksContext).filter((item) => !item.sentence)
+}
+
 export function TopLinks({ lang }: { lang: string }) {
-  return <Cards lang={lang} items={useContext(TopLinksContext).slice(0, TOP_CARDS)} />
+  return (
+    <>
+      <InTextLink />
+      <Cards lang={lang} items={useCards().slice(0, TOP_CARDS)} />
+    </>
+  )
 }
 
 export function MoreLinks({ lang }: { lang: string }) {
-  return <Cards lang={lang} items={useContext(TopLinksContext).slice(TOP_CARDS)} />
+  return <Cards lang={lang} items={useCards().slice(TOP_CARDS)} />
 }
 
 function Cards({ lang, items }: { lang: string; items: TopLink[] }) {

@@ -765,7 +765,7 @@ function QuickCheckView({ tx, draft, quickCheck, update }: { tx: AcademyCopy; dr
       const programme = toProgramme(draft, qc, summary, res.data)
       // Anonymous adoption signal for the promo pilot (academy_programme_started per page group). No subject, no text.
       try {
-        window.umami?.track('academy_programme_started', { source_page: window.location.pathname })
+        window.umami?.track('academy_programme_started')
       } catch {
         /* analytics must never block the learner */
       }
