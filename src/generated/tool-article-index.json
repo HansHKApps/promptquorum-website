@@ -10204,7 +10204,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 108,
+    "totalCount": 109,
     "capped": true
   },
   "MaxKB": {
@@ -23018,9 +23018,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "greencube-review",
-        "title": "GreenCube Review: One-Time-Purchase Offline AI for Windows",
+        "title": "GreenCube Review: Free Offline AI for Windows and Linux",
         "url": "/power-local-llm/greencube-review",
-        "dateModified": "2026-12-17",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -50687,6 +50687,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "greencube-review",
+        "title": "GreenCube Review: Free Offline AI for Windows and Linux",
+        "url": "/power-local-llm/greencube-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
         "url": "/power-local-llm/refto-review",
@@ -50715,14 +50723,6 @@
         "title": "WavePrompt Review: Free, but Needs 16 GB RAM, 10 GB Disk",
         "url": "/power-local-llm/waveprompt-review",
         "dateModified": "2026-12-27",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aigoodbye-review",
-        "title": "AiGoodbye Review: iOS 26 Required, Models Up to 6 GB",
-        "url": "/power-local-llm/aigoodbye-review",
-        "dateModified": "2026-12-26",
         "tier": "about"
       }
     ],

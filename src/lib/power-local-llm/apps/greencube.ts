@@ -1,6 +1,6 @@
-// Local AI App Directory — GreenCube (layer: desktop, Windows)
+// Local AI App Directory — GreenCube (layer: desktop, Windows + Linux)
 // Added 2026-10-30 after the maker (Hector Gras, greencube.app) corresponded with the operator about the GPT4All review/guide.
-// Founder-reviewed 2026-11-06: Hector Gras read the finished review, called it fair and clear, and sent corrections (version, Diagrams shipped, installer name/size,
+// Founder-reviewed 2026-11-06 (round 1) and 2026-12-29 (round 2, 0.1.58 changes): Hector Gras read the finished review, called it fair and clear, and sent corrections (version, Diagrams shipped, installer name/size,
 // Sprout tier, purchase-page version) plus a note for the page; that note is the `founder` block below.
 // Verified 2026-10-30 against: greencube.app (home, /buy, /what-you-get, /your-data, /download), the privacy policy at legal.greencube.app/privacy
 // (effective 2026-10-13: controller Edunexis SL, Cartagena, Spain), the installer https://models.greencube.app/downloads/latest/GreenCube-setup.exe
@@ -9,7 +9,11 @@
 // The only public GitHub repository of the greencube-ai organisation is the website (greencube-site); the app itself has no public source -> closed source.
 // Re-verified 2026-11-06: updater feed now version 0.1.49 (pub_date 2026-11-05); installer https://models.greencube.app/downloads/latest/GreenCube-windows-x64-setup.exe is 36,819,648 bytes.
 // Re-verified 2026-12-14: version 0.1.54 (2026-12-11), installer 40,903,352 bytes, EUR/USD 19.99.
-// Previous upstream update: 2026-11-05 (updater feed) -> NOT stale (3-month rule).
+// Re-verified 2026-12-29: version 0.1.58 (feed pub_date 2026-12-28T20:08Z; GitHub release v0.1.58 2026-12-28), now FREE and open source (MIT; GitHub API license MIT,
+// repo github.com/greencube-ai/GreenCube, release notes + terms of service effective 2026-12-28), Windows installer GreenCube_0.1.58_x64-setup.exe 21,984,656 bytes,
+// Linux AppImage (105.9 MB) + .deb (27.9 MB), greencube.app/download lists Windows + Linux, Mac "coming soon"; needs 8 GB RAM, 5 GB free space, no GPU required.
+// Maker (Hector Gras) mailed these three changes on 2026-12-29 (price free, MIT source, Windows + Linux); integrated one-to-one -> second founder round (founderReviewDates).
+// Previous upstream update: 2026-12-11 (0.1.54) -> latest 2026-12-28 -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -19,11 +23,11 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['desktop'],
   locality: 'local', // site + policy: chats, files and images stay on the PC; internet only for sign-in, the model download, updates and the optional Online (web search) switch
-  platforms: ['win'], // Windows 10/11 only; the site mentions no macOS or Linux build
+  platforms: ['win', 'linux'], // Windows 10/11 + 64-bit Linux (AppImage, .deb) since 0.1.58; Mac listed as coming soon on greencube.app/download
   worksWith: null,
   engine: 'builtin', // ships its own runtime and downloads Gemma 4 E2B / E4B depending on the hardware tier; the runtime is not named in any public source
-  license: 'Closed source',
-  price: 'paid', // EUR 19.99 / USD 19.99 once, no subscription; 15-day refund (buy page and terms, 2026-12-14)
+  license: 'MIT', // GitHub repo greencube-ai/GreenCube, MIT licence since 0.1.58 (release notes, terms of service 2026-12-28, GitHub API licence field)
+  price: 'free', // free since 0.1.58 (2026-12-28); earlier EUR 19.99 once; optional support payments unlock nothing (terms of service 2026-12-28)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true, variesByModel: true }, // 8 GB RAM minimum; works without a graphics card, only slower; image generation needs 12 GB RAM
   stars: null,
   addedDate: '2026-10-30',
@@ -32,35 +36,37 @@ export const app: ToolRecord = {
   url: 'greencube.app',
   storeLinks: {
     web: 'https://greencube.app',
+    github: 'https://github.com/greencube-ai/greencube',
   },
   installEffort: 'installer',
-  installEvidence: 'Windows installer GreenCube-windows-x64-setup.exe (40.9 MB) linked from greencube.app/download; updater feed lists GreenCube_0.1.54_x64-setup.exe; no terminal step; sign-in and a model download of a few GB on first run; checked 2026-12-14',
-  installOn: ['win'],
+  installEvidence: 'Windows installer GreenCube_0.1.58_x64-setup.exe (22 MB) and Linux AppImage / .deb linked from greencube.app/download and the GitHub release v0.1.58; no terminal step, no account; a model download of a few GB on first run; checked 2026-12-29',
+  installOn: ['win', 'linux'],
   tagline: {
-    en: 'Paid-once Windows desktop AI that chats, codes, makes images and reads files with Gemma 4 on your own PC, offline after the first download',
-    de: 'Einmalig bezahlte Windows-Desktop-KI, die mit Gemma 4 auf dem eigenen PC chattet, programmiert, Bilder erzeugt und Dateien liest – nach dem ersten Download offline',
-    fr: 'IA de bureau Windows payée une seule fois, qui discute, code, crée des images et lit des fichiers avec Gemma 4 sur votre PC, hors ligne après le premier téléchargement',
-    ja: '買い切りのWindowsデスクトップAI。自分のPC上のGemma 4でチャット、コード、画像生成、ファイル読み取りを行い、初回ダウンロード後はオフラインで動作',
-    zh: '一次付费的 Windows 桌面 AI，使用本机上的 Gemma 4 进行聊天、编程、生成图像和读取文件，首次下载后可离线使用',
-    es: 'IA de escritorio para Windows de pago único que chatea, programa, crea imágenes y lee archivos con Gemma 4 en tu propio PC, sin conexión tras la primera descarga',
-    pt: 'IA de desktop para Windows com pagamento único que conversa, programa, cria imagens e lê arquivos com o Gemma 4 no seu próprio PC, offline após o primeiro download',
-    ar: 'ذكاء اصطناعي لسطح مكتب Windows بدفعة واحدة، يدردش ويبرمج وينشئ الصور ويقرأ الملفات عبر Gemma 4 على جهازك، ويعمل دون اتصال بعد التنزيل الأول',
-    ko: '한 번 결제하는 Windows 데스크톱 AI, 내 PC의 Gemma 4로 채팅·코딩·이미지 생성·파일 읽기를 하며 첫 다운로드 후에는 오프라인으로 동작',
+    en: 'Free, open-source desktop AI for Windows and Linux that chats, codes, makes images and reads files with Gemma 4 on your own PC, offline after the first download',
+    de: 'Kostenlose, quelloffene Desktop-KI für Windows und Linux, die mit Gemma 4 auf dem eigenen PC chattet, programmiert, Bilder erzeugt und Dateien liest – nach dem ersten Download offline',
+    fr: 'IA de bureau gratuite et open source pour Windows et Linux, qui discute, code, crée des images et lit des fichiers avec Gemma 4 sur votre PC, hors ligne après le premier téléchargement',
+    ja: 'WindowsとLinuxで使える無料のオープンソースのデスクトップAI。自分のPC上のGemma 4でチャット、コード、画像生成、ファイル読み取りを行い、初回ダウンロード後はオフラインで動作',
+    zh: '适用于 Windows 和 Linux 的免费开源桌面 AI，使用本机上的 Gemma 4 进行聊天、编程、生成图像和读取文件，首次下载后可离线使用',
+    es: 'IA de escritorio gratuita y de código abierto para Windows y Linux que chatea, programa, crea imágenes y lee archivos con Gemma 4 en tu propio PC, sin conexión tras la primera descarga',
+    pt: 'IA de desktop gratuita e de código aberto para Windows e Linux que conversa, programa, cria imagens e lê arquivos com o Gemma 4 no seu próprio PC, offline após o primeiro download',
+    ar: 'ذكاء اصطناعي مجاني ومفتوح المصدر لسطح مكتب Windows وLinux، يدردش ويبرمج وينشئ الصور ويقرأ الملفات عبر Gemma 4 على جهازك، ويعمل دون اتصال بعد التنزيل الأول',
+    ko: 'Windows·Linux용 무료 오픈 소스 데스크톱 AI, 내 PC의 Gemma 4로 채팅·코딩·이미지 생성·파일 읽기를 하며 첫 다운로드 후에는 오프라인으로 동작',
   },
   reviewSlug: 'greencube-review',
   pqReview: {
-    date: '2026-12-14',
-    version: '0.1.54',
+    date: '2026-12-29',
+    version: '0.1.58',
     versionSourceUrl: 'https://models.greencube.app/updates/latest.json',
   },
   // Comparison attributes from the site, FAQ pages and privacy policy on 2026-10-30; a missing key = not stated there, never false.
   // Not set because the sources say nothing: ollama, customEndpoint, mcp, openaiApi.
   compare: { builtInEngine: true, fileChat: true },
-  verdict: 'Best for Windows 10/11 users who want a one-time-purchase, no-subscription AI that runs Gemma 4 on their own PC and works offline after the first download; limited by being Windows-only, closed source, a 0.1.x build and by the maker\'s own admission less capable than the biggest cloud models, and PromptQuorum has not run it.',
-  lastVerifiedDate: '2026-12-14',
-  lastUpstreamUpdate: '2026-12-11', // updater feed pub_date for version 0.1.54, read 2026-12-14
+  verdict: 'Best for Windows 10/11 and 64-bit Linux users who want a free, open-source (MIT) AI that runs Gemma 4 on their own PC and works offline after the first download; limited by having no Mac build yet, being a 0.1.x build and, by the maker\'s own admission, less capable than the biggest cloud models, and PromptQuorum has not run it.',
+  lastVerifiedDate: '2026-12-29',
+  lastUpstreamUpdate: '2026-12-28', // updater feed pub_date for version 0.1.58 (GitHub release v0.1.58 the same day), read 2026-12-29
   lastUpstreamUpdateSource: 'https://models.greencube.app/updates/latest.json',
-  founderReviewedDate: '2026-11-06', // Hector Gras (founder) read the finished review, called it fair and clear and sent corrections plus a note for the page on 2026-11-06; drives the Founder-reviewed banner + star
+  founderReviewedDate: '2026-12-29', // latest founder round: Hector Gras mailed the 0.1.58 changes (free, MIT source, Windows + Linux) on 2026-12-29, integrated one-to-one; drives the Founder-reviewed banner + star
+  founderReviewDates: ['2026-11-06', '2026-12-29'], // round 1 2026-11-06 (read the finished review, corrections + note), round 2 2026-12-29; shown as "reviewed 2 times"
   founder: {
     who: {
       en: 'Hector Gras, founder',
