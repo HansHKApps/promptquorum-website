@@ -136,7 +136,6 @@ export function installAdblockCheck(): void {
       /* treat as not blocked */
     }
     bait.remove()
-    const device = window.matchMedia?.('(pointer:coarse)').matches ? 'touch' : 'pointer'
-    sendWhenUmamiReady('adblock_check', { blocked, device })
+    sendWhenUmamiReady('adblock_check', { blocked })
   }, BAIT_DELAY_MS)
 }

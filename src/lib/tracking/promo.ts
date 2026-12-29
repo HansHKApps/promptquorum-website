@@ -48,6 +48,10 @@ export function promoSource(target: PromoTarget, placement: PromoPlacement): str
 
 export function trackPromo(event: PromoEvent, ctx: PromoContext): void {
   try {
+    if (event === 'view') {
+      window.umami?.track(promoEventName(ctx.target, event), { placement: ctx.placement }) // views carry one property only
+      return
+    }
     const page = window.location.pathname
     window.umami?.track(promoEventName(ctx.target, event), {
       target: ctx.target,

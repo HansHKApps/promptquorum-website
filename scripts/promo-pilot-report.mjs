@@ -6,7 +6,7 @@
 //
 // Inputs (pick one):
 //   --input file.json   normalized counts: {"pilot":{"pageviews":{"/path":n},"events":{"directory_promo_view":{"/path":n},"directory_promo_landing":{"P1":n},...}},
-//                       "baseline":{...same shape...}}   (events keyed by their `page` / `source_page` prop; *_promo_landing keyed by their `placement` prop)
+//                       "baseline":{...same shape...}}   (events keyed by their `page` prop, or by Umami's URL for the events that no longer send one; *_promo_landing keyed by their `placement` prop)
 //   --umami             read the counts from the Umami Cloud API. Needs env UMAMI_API_KEY (+ optional UMAMI_WEBSITE_ID,
 //                       UMAMI_API_URL). UNVERIFIED against the live API: no API key was available when this was written.
 // Options: --launch YYYY-MM-DD (the DEPLOY date of the renamed events: the window restarts there; default 2026-11-07 is the old launch)
@@ -42,10 +42,11 @@ const paths = [...new Set(groups.flatMap((g) => [g.path, g.control].filter(Boole
 // Promo events are `<target>_promo_<view|click|open|landing>`; the old promo_view/promo_click/promo_open are retired and not read.
 const TARGETS = ['ask_hans', 'power_mode', 'directory', 'mcp', 'academy']
 const EVENTS = [
-  ...TARGETS.flatMap((t) => [[`${t}_promo_view`, 'page'], [`${t}_promo_click`, 'page']]),
+  // '@url' = no page property any more (slimmed 2026-12-29): counted per page via Umami's URL dimension (metrics?type=path&event=<name>; UNVERIFIED against the live API).
+  ...TARGETS.flatMap((t) => [[`${t}_promo_view`, '@url'], [`${t}_promo_click`, 'page']]),
   ['ask_hans_promo_open', 'page'], ['power_mode_promo_open', 'page'], ['academy_promo_open', 'page'],
   ['directory_promo_landing', 'placement'], ['mcp_promo_landing', 'placement'],
-  ['ask_hans_question', 'source_page'], ['power_report_started', 'source_page'], ['power_report_completed', 'source_page'], ['directory_app_view', 'source_page'], ['academy_programme_started', 'source_page'],
+  ['ask_hans_question', '@url'], ['power_report_started', '@url'], ['power_report_completed', '@url'], ['directory_app_view', '@url'], ['academy_programme_started', '@url'],
 ]
 
 async function fromUmami(startDate, endDate) {
@@ -66,7 +67,10 @@ async function fromUmami(startDate, endDate) {
   for (const [name, prop] of EVENTS) {
     events[name] = {}
     let rows = []
-    try { rows = await get('event-data/values', { startAt, endAt, eventName: name, propertyName: prop }) } catch (e) { events[name] = { __error: String(e) } ; continue }
+    try {
+      if (prop === '@url') { for (const r of await get('metrics', { startAt, endAt, type: 'path', event: name, limit: 20000 })) events[name][r.x] = r.y; continue }
+      rows = await get('event-data/values', { startAt, endAt, eventName: name, propertyName: prop })
+    } catch (e) { events[name] = { __error: String(e) } ; continue }
     for (const r of rows) events[name][r.value] = r.total
   }
   return { pageviews: pv, events }

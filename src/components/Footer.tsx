@@ -246,7 +246,6 @@ export function Footer({ lang = 'en' }: { lang?: Language }) {
                 setShowConfirm(true)
                 trackPrefSource('cta_clicked', {
                   surface: 'footer',
-                  source_page: window.location.pathname,
                   lang: effectiveLang,
                 })
               }}
@@ -266,7 +265,6 @@ export function Footer({ lang = 'en' }: { lang?: Language }) {
         <PreferredSourceConfirmDialog
           surface="footer"
           lang={effectiveLang}
-          sourcePage={pathname}
           dir={effectiveLang === 'ar' ? 'rtl' : undefined}
           onClose={() => setShowConfirm(false)}
         />

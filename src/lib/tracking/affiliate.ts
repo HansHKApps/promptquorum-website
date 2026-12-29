@@ -187,7 +187,6 @@ export function trackAffiliateClick(p: AffiliateClickParams): void {
     product_category: p.productCategory,
     product_name: p.productName,
     price_range: p.priceRange ?? 'n/a',
-    source_page: typeof window !== 'undefined' ? window.location.pathname : '',
     language: p.lang,
     // Added 2026-11-14 on the SAME single event (additive; the keys above are unchanged so existing
     // reports keep working). partner = link host, product = link text (max 80 chars).

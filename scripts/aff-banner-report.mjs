@@ -35,7 +35,9 @@ const launch = arg('launch', null) ? String(arg('launch')) : null
 const end = String(arg('end', today))
 const baseDays = Number(arg('baseline-days', 28))
 
-const BANNER_EVENTS = [['aff_banner_view', 'page'], ['aff_banner_click', 'page'], ['affiliate_click', 'source_page']]
+// '@url' = the event no longer carries a page property (slimmed 2026-12-29): count it per page through Umami's own URL dimension
+// (metrics?type=path&event=<name>, documented at docs.umami.is/docs/api-reference/get-website-metrics; UNVERIFIED against the live API).
+const BANNER_EVENTS = [['aff_banner_view', '@url'], ['aff_banner_click', 'page'], ['affiliate_click', 'page']]
 const PROPS = ['vendor', 'category', 'device', 'market', 'slot', 'placement', 'cell']
 
 async function fromUmami(startDate, endDate, withProps) {
@@ -54,6 +56,7 @@ async function fromUmami(startDate, endDate, withProps) {
   const events = {}
   for (const [name, prop] of BANNER_EVENTS) {
     events[name] = {}
+    if (prop === '@url') { for (const r of await get('metrics', { startAt, endAt, type: 'path', event: name, limit: 20000 })) events[name][r.x] = r.y; continue }
     for (const r of await get('event-data/values', { startAt, endAt, eventName: name, propertyName: prop })) events[name][r.value] = r.total
   }
   const breakdowns = {}

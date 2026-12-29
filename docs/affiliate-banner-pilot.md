@@ -27,8 +27,8 @@ Until real affiliate contracts exist, 72 affiliate-regime page groups carry one 
 ## Events (Umami, cookieless, anonymous, no free text)
 | Event | When | Props |
 |---|---|---|
-| `aff_banner_view` | once per page view at >= 50% visible for >= 1 s | `banner_id, cell, format, merchant_count, placement, phase, category, locale, cluster, page, device` |
-| `aff_banner_click` | click on a merchant button (fires before navigation) | the above + `vendor, vendor_domain, slot (1-3), market, product_key, price_shown` |
+| `aff_banner_view` | once per page view at >= 50% visible for >= 1 s | `cell` only since 2026-12-29 (the page comes from Umami's URL dimension). Click events keep the full set below |
+| `aff_banner_click` | click on a merchant button (fires before navigation) | `banner_id, cell, format, merchant_count, placement, phase, category, locale, cluster, page, device` + `vendor, vendor_domain, slot (1-3), market, product_key, price_shown` |
 
 Banners do **not** fire `affiliate_click`; that event stays for in-text links so cannibalization is measurable. Debug attributes: `data-aff-banner`, `data-aff-cell`, `data-aff-placement`.
 

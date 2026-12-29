@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { type: 'plain-terms', text: 'In plain terms: you do not move Ollama\'s copy over; you fetch the model again in a form MLX can read.' },
         ],
         content: [
-          'Before converting anything, visit <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',source_page:window.location.pathname,language:\'en\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>. The community maintains hundreds of models already converted and quantized for MLX. Search by model name — if it exists there, installing it takes one command and no conversion.',
+          'Before converting anything, visit <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',language:\'en\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>. The community maintains hundreds of models already converted and quantized for MLX. Search by model name — if it exists there, installing it takes one command and no conversion.',
           'If a pre-converted version exists, run the model directly with mlx-lm:',
           'mlx-lm runs on Apple Silicon. The example below is the base (non-chat) Llama 3 8B under the Meta Llama 3 Community License; for chat use, pick an instruct build such as <code>mlx-community/Meta-Llama-3-8B-Instruct-4bit</code>.',
         ],
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { type: 'plain-terms', text: 'Einfach gesagt: Sie übertragen nicht die Kopie von Ollama, sondern holen das Modell erneut in einer Form, die MLX lesen kann.' },
         ],
         content: [
-          'Besuchen Sie zunächst <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',source_page:window.location.pathname,language:\'de\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>, bevor Sie irgendetwas konvertieren. Die Community pflegt Hunderte von Modellen, die bereits für MLX konvertiert und quantisiert wurden. Suchen Sie nach dem Modellnamen — wenn es dort vorhanden ist, benötigen Sie nur einen Befehl ohne Konvertierung.',
+          'Besuchen Sie zunächst <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',language:\'de\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>, bevor Sie irgendetwas konvertieren. Die Community pflegt Hunderte von Modellen, die bereits für MLX konvertiert und quantisiert wurden. Suchen Sie nach dem Modellnamen — wenn es dort vorhanden ist, benötigen Sie nur einen Befehl ohne Konvertierung.',
           'Wenn eine vorkonvertierte Version existiert, führen Sie das Modell direkt mit mlx-lm aus:',
           'mlx-lm läuft auf Apple Silicon. Das Beispiel unten ist das Basismodell (ohne Chat-Training) Llama 3 8B unter der Meta Llama 3 Community License; für Chats wählen Sie eine Instruct-Version wie <code>mlx-community/Meta-Llama-3-8B-Instruct-4bit</code>.',
         ],
@@ -369,7 +369,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { type: 'plain-terms', text: 'En clair : vous ne déplacez pas la copie d’Ollama, vous récupérez à nouveau le modèle sous une forme que MLX peut lire.' },
         ],
         content: [
-          'Avant de convertir quoi que ce soit, visitez <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',source_page:window.location.pathname,language:\'fr\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>. La communauté maintient des centaines de modèles déjà convertis et quantifiés pour MLX. Recherchez par nom de modèle — s\'il existe là-bas, l\'installation ne prend qu\'une commande et aucune conversion.',
+          'Avant de convertir quoi que ce soit, visitez <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',language:\'fr\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>. La communauté maintient des centaines de modèles déjà convertis et quantifiés pour MLX. Recherchez par nom de modèle — s\'il existe là-bas, l\'installation ne prend qu\'une commande et aucune conversion.',
           'Si une version pré-convertie existe, exécutez le modèle directement avec mlx-lm :',
           'mlx-lm fonctionne sur Apple Silicon. L’exemple ci-dessous est le modèle de base (non conversationnel) Llama 3 8B sous Meta Llama 3 Community License ; pour discuter, choisissez une version instruct comme <code>mlx-community/Meta-Llama-3-8B-Instruct-4bit</code>.',
         ],
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { type: 'plain-terms', text: '簡単に言うと、Ollamaのコピーを移すのではなく、MLXが読める形でモデルを取り直すということです。' },
         ],
         content: [
-          '何かを変換する前に、<a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',source_page:window.location.pathname,language:\'ja\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>を訪問してください。このコミュニティは、MLX向けにすでに変換・量子化された数百のモデルを管理しています。モデル名で検索してください — そこに存在すれば、インストールはコマンド1つで変換も不要です。',
+          '何かを変換する前に、<a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',language:\'ja\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>を訪問してください。このコミュニティは、MLX向けにすでに変換・量子化された数百のモデルを管理しています。モデル名で検索してください — そこに存在すれば、インストールはコマンド1つで変換も不要です。',
           '事前変換済みバージョンが存在する場合は、mlx-lmで直接モデルを実行してください：',
           'mlx-lmはApple Siliconで動作します。下の例はMeta Llama 3 Community Licenseのベースモデル（チャット向けではない）Llama 3 8Bです。チャットには<code>mlx-community/Meta-Llama-3-8B-Instruct-4bit</code>のようなinstruct版を選んでください。',
         ],
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { type: 'plain-terms', text: '简单来说：不是把 Ollama 的那份拷贝搬过去，而是以 MLX 能读取的形式重新获取模型。' },
         ],
         content: [
-          '在转换任何内容之前，请先访问 <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',source_page:window.location.pathname,language:\'zh\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>。该社区维护了数百个已为 MLX 转换和量化的模型。按模型名称搜索——如果那里已有该模型，安装只需一条命令，无需转换。',
+          '在转换任何内容之前，请先访问 <a href="https://huggingface.co/mlx-community" rel="nofollow noopener noreferrer" target="_blank" onclick="try{window.umami&&window.umami.track(\'outbound_click\',{product_name:\'mlx-community\',language:\'zh\'})}catch(e){}" class="text-primary hover:underline">huggingface.co/mlx-community</a>。该社区维护了数百个已为 MLX 转换和量化的模型。按模型名称搜索——如果那里已有该模型，安装只需一条命令，无需转换。',
           '如果预转换版本存在，直接使用 mlx-lm 运行该模型：',
           'mlx-lm 运行于 Apple Silicon。下面的示例是基础模型（未针对对话调优）Llama 3 8B，采用 Meta Llama 3 Community License；如需对话，请选择 instruct 版本，例如 <code>mlx-community/Meta-Llama-3-8B-Instruct-4bit</code>。',
         ],

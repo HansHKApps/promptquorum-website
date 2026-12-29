@@ -158,7 +158,7 @@ export function GooglePreferredSourcesCard() {
       } catch {
         sessionShownFallback = true
       }
-      trackPrefSource('shown', { surface: 'popup_card', source_page: pathname, lang })
+      trackPrefSource('shown', { surface: 'popup_card', lang })
     }, SHOW_DELAY_MS)
 
     return () => {
@@ -193,7 +193,7 @@ export function GooglePreferredSourcesCard() {
             <button
               onClick={() => {
                 setShowConfirm(true)
-                trackPrefSource('cta_clicked', { surface: 'popup_card', source_page: pathname, lang })
+                trackPrefSource('cta_clicked', { surface: 'popup_card', lang })
               }}
               className="inline-flex items-center justify-center rounded-md bg-primary px-3 py-1.5 text-xs font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
             >
@@ -202,7 +202,7 @@ export function GooglePreferredSourcesCard() {
             <button
               onClick={() => {
                 dismiss()
-                trackPrefSource('dismissed', { surface: 'popup_card', source_page: pathname, lang })
+                trackPrefSource('dismissed', { surface: 'popup_card', lang })
               }}
               className="text-xs text-text-secondary hover:text-text-primary transition-colors"
             >
@@ -213,7 +213,7 @@ export function GooglePreferredSourcesCard() {
         <button
           onClick={() => {
             dismiss()
-            trackPrefSource('dismissed', { surface: 'popup_card', via: 'close_button', source_page: pathname, lang })
+            trackPrefSource('dismissed', { surface: 'popup_card', via: 'close_button', lang })
           }}
           aria-label="Close"
           className="flex-none text-text-muted hover:text-text-secondary transition-colors p-1 -m-1"
@@ -228,7 +228,6 @@ export function GooglePreferredSourcesCard() {
         <PreferredSourceConfirmDialog
           surface="popup_card"
           lang={lang}
-          sourcePage={pathname}
           dir={dir}
           onClose={() => setShowConfirm(false)}
         />

@@ -14,7 +14,7 @@ export function AboutAskHansButton({ label, arrow, art }: { label: string; arrow
   const open = () => {
     onClick()
     try {
-      window.umami?.track('about_cta_click', { via: 'part_askhans', source_page: window.location.pathname })
+      window.umami?.track('about_cta_click', { via: 'part_askhans' })
     } catch {
       // analytics must never block opening the chat
     }

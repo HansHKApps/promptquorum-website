@@ -166,13 +166,14 @@ async function main() {
   {
     const { trackPromo, trackPromoOpen, trackPromoLanding } = await import('../src/lib/tracking/promo')
 
-    t('<target>_promo_view / click carry target, placement, locale, page', () => {
+    t('<target>_promo_view carries only placement; <target>_promo_click carries target, placement, locale, page', () => {
       const { attachUmami, calls } = stubBrowser('/de/directory')
       attachUmami()
       trackPromo('view', { target: 'directory', placement: 'P1', variant: 'card', locale: 'de' })
       trackPromo('click', { target: 'mcp', placement: 'P2', variant: 'strip', locale: 'ja' })
       assert.equal(calls.length, 2)
-      for (const c of calls) for (const key of ['target', 'placement', 'locale', 'page']) assert.ok(key in c.data, `${c.name} missing ${key}`)
+      assert.deepEqual(calls[0].data, { placement: 'P1' })
+      for (const key of ['target', 'placement', 'locale', 'page']) assert.ok(key in calls[1].data, `click missing ${key}`)
     })
 
     t('<target>_promo_open carries target, placement, locale, page', () => {
@@ -191,6 +192,67 @@ async function main() {
       assert.equal(calls.length, 1)
       assert.equal(calls[0].name, 'directory_promo_landing')
       for (const key of ['target', 'placement', 'locale', 'page']) assert.ok(key in calls[0].data, `landing missing ${key}`)
+    })
+  }
+
+  // ---- slim properties (2026-12-29): no source_page anywhere, views carry at most one property ----
+  {
+    const { trackCta } = await import('../src/lib/askhans/experiment/track')
+    const { trackUsage } = await import('../src/lib/tracking/usage')
+    const { trackAcademyBanner } = await import('../src/lib/academy-banners/tracking')
+    const { trackAskHansBanner } = await import('../src/lib/ask-hans-banners/tracking')
+    const { trackAffBanner } = await import('../src/lib/tracking/affiliate-banner')
+    const { installAdblockCheck } = await import('../src/lib/tracking/umami-events')
+
+    t('ask_hans_button_impression sends only {variant}; the click has no source_page', () => {
+      ;(globalThis as any).fetch = (async () => new Response('{"result":null}', { status: 200 })) as typeof fetch
+      const { attachUmami, calls } = stubBrowser('/directory')
+      attachUmami()
+      trackCta('ask_hans_button_impression', false, { via: 'header' })
+      trackCta('ask_hans_button_click', false, { via: 'header' })
+      assert.deepEqual(Object.keys(calls[0].data), ['variant'])
+      assert.ok(!('source_page' in calls[1].data))
+    })
+
+    t('directory_app_view sends only {app}; power report events keep their props but no source_page', () => {
+      const { attachUmami, calls } = stubBrowser('/de/power-local-llm')
+      attachUmami()
+      trackUsage('directory_app_view', { app: 'ollama', via: 'promo_directory_p1', referrer_path: '/x' })
+      trackUsage('power_report_started', { process: 'p' })
+      assert.deepEqual(calls[0].data, { app: 'ollama' })
+      assert.ok(!('source_page' in calls[1].data))
+    })
+
+    t('academy / ask hans banner views send only {variant}; clicks keep the full set', () => {
+      const { attachUmami, calls } = stubBrowser('/de/local-llms/x')
+      attachUmami()
+      trackAcademyBanner('view', { placement: 'top', variant: 'A', shape: '728' } as any)
+      trackAskHansBanner('view', { placement: 'top', variant: 'B', shape: '728' } as any)
+      trackAcademyBanner('click', { placement: 'top', variant: 'A', shape: '728' } as any)
+      assert.deepEqual(calls[0].data, { variant: 'A' })
+      assert.deepEqual(calls[1].data, { variant: 'B' })
+      assert.ok('page' in calls[2].data && 'placement' in calls[2].data)
+    })
+
+    t('aff_banner_view sends only {cell}', () => {
+      const { attachUmami, calls } = stubBrowser('/power-local-llm/x')
+      attachUmami()
+      trackAffBanner('aff_banner_view', { cell: 'A1', bannerId: 'b', format: 'f', merchantCount: 1, placement: 'p', phase: 'x', category: 'c' } as any)
+      assert.equal(calls.length, 1)
+      assert.deepEqual(calls[0].data, { cell: 'A1' })
+    })
+
+    t('adblock_check sends only {blocked}', () => {
+      const { win, calls, attachUmami, runTimers } = stubBrowser('/')
+      ;(globalThis as any).document = { title: '', body: { appendChild() {} }, createElement: () => ({ setAttribute() {}, style: {}, offsetHeight: 0, remove() {} }) }
+      ;(globalThis as any).sessionStorage = { getItem: () => null, setItem() {} }
+      const orig = Math.random
+      Math.random = () => 0
+      try { installAdblockCheck(); attachUmami(); runTimers(); runTimers() } finally { Math.random = orig }
+      void win
+      const c = calls.find((x) => x.name === 'adblock_check')
+      assert.ok(c, 'adblock_check fired')
+      assert.deepEqual(Object.keys(c!.data), ['blocked'])
     })
   }
 

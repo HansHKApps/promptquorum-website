@@ -52,7 +52,8 @@ export function trackCta(event: CtaEvent, consentYes: boolean, extra: CtaEventEx
     const page = window.location.pathname
     const base = { exp: CTA_EXPERIMENT_ID, variant: a.variant, lang: langOf(page), device: device(), cat: pageCategory(page) }
     try {
-      window.umami?.track(event, { ...base, via: extra.via, source_page: page })
+      // The impression sends only the variant (the URL is already recorded by Umami); the other CTA events send the full base.
+      window.umami?.track(event, event === 'ask_hans_button_impression' ? { variant: a.variant } : { ...base, via: extra.via })
     } catch {
       // ignore
     }
