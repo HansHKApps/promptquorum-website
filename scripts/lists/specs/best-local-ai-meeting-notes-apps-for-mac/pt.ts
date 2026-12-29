@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de IA local para atas de reunião no Mac: 8 opções para chamadas e resumos',
+  title: 'Melhores apps de IA local para atas de reunião no Mac: 9 opções para chamadas e resumos',
   seoTitle: 'Melhores apps de IA local para atas de reunião no Mac',
-  metaDescription: 'Oito apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, tipo de preço e licença.',
-  twitterDescription: 'Qual app de atas de reunião instalar no Mac? Oito opções que gravam chamadas sem bot, por versão do macOS, calendário, barra de menus e tipo de preço, com dados dos registros dos apps.',
-  intro: 'Oito apps cobrem as principais formas de gravar uma chamada e obter uma transcrição e notas no Mac: {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats} e {app:aloe-scribe}. Esta lista é escolhida para o Mac: qual versão do macOS e qual chip cada app exige, como ela captura o áudio de uma chamada e se oferece integração com o calendário ou um ícone na barra de menus, conforme os desenvolvedores descrevem. Para todos os dispositivos, veja a [lista de notas de reunião para todos os dispositivos](/power-local-llm/best-local-ai-meeting-notes-apps); para digitar com a voz, a [lista de ditado para Mac](/power-local-llm/best-offline-dictation-apps-for-mac); e para transformar uma gravação em texto, a [lista de fala para texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). O tipo de preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps de notas de reunião com análise cujo registro cita o Mac.',
+  metaDescription: 'Nove apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, tipo de preço e licença.',
+  twitterDescription: 'Qual app de atas de reunião instalar no Mac? Nove opções que gravam chamadas sem bot, por versão do macOS, calendário, barra de menus e tipo de preço, com dados dos registros dos apps.',
+  intro: 'Nove apps cobrem as principais formas de gravar uma chamada e obter uma transcrição e notas no Mac: {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe} e {app:ghosty-notes}. Esta lista é escolhida para o Mac: qual versão do macOS e qual chip cada app exige, como ela captura o áudio de uma chamada e se oferece integração com o calendário ou um ícone na barra de menus, conforme os desenvolvedores descrevem. Para todos os dispositivos, veja a [lista de notas de reunião para todos os dispositivos](/power-local-llm/best-local-ai-meeting-notes-apps); para digitar com a voz, a [lista de ditado para Mac](/power-local-llm/best-offline-dictation-apps-for-mac); e para transformar uma gravação em texto, a [lista de fala para texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). O tipo de preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps de notas de reunião com análise cujo registro cita o Mac.',
   audience: 'Pessoas com Mac que querem gravar chamadas, entrevistas e aulas e obter uma transcrição e notas sem que um bot de gravação entre na chamada',
   readTime: '9 min de leitura',
   primaryTerm: 'apps de IA local para atas de reunião no Mac',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de notas de reunião para Mac escolhidos por versão do macOS, captura de chamadas, calendário, barra de menus e tipo de preço, com plataformas, tipo de preço e licença lidos do registro de cada app.',
+    one: 'Nove apps de notas de reunião para Mac escolhidos por versão do macOS, captura de chamadas, calendário, barra de menus e tipo de preço, com plataformas, tipo de preço e licença lidos do registro de cada app.',
     plain: 'Um app de notas de reunião grava uma chamada, escreve uma transcrição e depois um resumo com decisões ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio Mac e não em um serviço web, e “sem bot” significa apenas que nenhum gravador entra na chamada. Alguns apps também oferecem funções online opcionais, então confira a coluna Execução.',
     items: [
       'Lembretes do calendário e opção vitalícia: {app:talat}. Grátis, com associação de participantes pelo calendário: {app:biscotti}.',
       'Um ícone na barra de menus: {app:meeting-transcriber} e {app:openoats}. Código aberto com modo offline: {app:humla}.',
+      'Notas que seu agente de código pode consultar via MCP: {app:ghosty-notes}.',
       'Licença única: {app:dicta-actnow} e {app:aloe-scribe}. Grátis, com ditado no mesmo app: {app:muesli}.',
       'Um gravador no celular é coisa de iPhone e tem lista própria: veja a [lista de notas de reunião para iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone).',
       'Digitar com a voz e gravações simples são outras tarefas, com listas próprias: veja a [lista de ditado para Mac](/power-local-llm/best-offline-dictation-apps-for-mac) e a [lista de fala para texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Um Mac mais antigo:** {app:aloe-scribe} e {app:humla} indicam macOS 13 ou mais recente (o Humla precisa do macOS 14 para detectar chamadas), {app:meeting-transcriber}, {app:muesli} e {app:openoats} indicam macOS 14.2 ou mais recente, e {app:talat}, {app:biscotti} e {app:dicta-actnow} indicam macOS 15 ou mais recente.',
       '**Lembretes do calendário ou nomes de reunião:** {app:talat} indica calendários da Apple, do Google e do Outlook, {app:biscotti} usa os calendários do app Calendário da Apple, {app:muesli} lê o Calendário do macOS ou o Google Agenda, e {app:dicta-actnow} e {app:openoats} podem dar a uma reunião o nome do seu evento.',
+      '**Notas de reuniões que seu agente de código pode consultar:** {app:ghosty-notes} descreve um servidor MCP integrado, gratuito em todos os planos, para Claude Code, Cursor (agora Grok Build) ou Codex.',
       '**Um ícone na barra de menus:** {app:meeting-transcriber} fica na barra de menus, {app:openoats} começa por um ícone da barra de menus ou por um atalho, e {app:dicta-actnow} permite mostrar ou ocultar o ícone da barra de menus.',
       '**Grátis e de código aberto:** {app:meeting-transcriber}, {app:humla} e {app:openoats} têm licença MIT segundo seus sites, {app:muesli} aponta seu código no GitHub, e {app:biscotti} é grátis, mas de código disponível, não de código aberto.',
       '**Pagar uma vez:** {app:dicta-actnow} e {app:aloe-scribe} vendem uma licença única depois de um teste gratuito, e {app:talat} indica uma opção vitalícia ao lado dos planos mensal e anual.',
@@ -103,15 +105,22 @@ export const copy: ListCopy = {
       why: '**O Aloe Scribe é um app de notas para Mac e Windows que, segundo [o site](https://aloescribe.ai), captura seu microfone e a chamada em canais separados a partir de qualquer app que reproduza som, sem bot.** O site indica Apple silicon (M1 ou mais recente) com macOS 13 ou mais recente e 16 GB de memória recomendados, diz que a transcrição, os nomes dos falantes e o resumo de um modelo de linguagem rodam no seu computador, que as notas são arquivos Markdown em uma pasta que você escolhe e que não há conta nem telemetria.',
       skip: 'Pule se você quer integração com o calendário ou um app gratuito depois do teste: o [site](https://aloescribe.ai) não menciona calendário e descreve um teste gratuito, depois uma licença única que inclui um ano de atualizações, com renovações anuais pagas para as seguintes. O site diz que o app só se conecta para baixar modelos, verificar atualizações ou alcançar um servidor que você adicione.',
     },
+    {
+      slug: 'ghosty-notes',
+      role: 'Gravador gratuito com servidor MCP integrado para agentes de código',
+      bestFor: 'Notas em Markdown, MCP, plano gratuito',
+      why: '**O Ghosty Notes é um app de notas para Mac que, segundo [o site](https://ghostynotes.app), grava o áudio da chamada e o seu microfone sem bot e transcreve no Mac com um modelo Parakeet integrado.** O site informa Apple silicon (M1 ou mais recente), diz que as notas são arquivos Markdown simples numa pasta que você escolhe e descreve um servidor MCP integrado, gratuito em todos os planos, com o qual Claude Code, Cursor (agora Grok Build) ou Codex podem pesquisar suas reuniões.',
+      skip: 'Evite-o se quiser resumos sem configuração, código aberto ou um PC com Windows: segundo o [site](https://ghostynotes.app), os resumos exigem um modelo que você mesmo conecta, como LM Studio, Ollama ou sua própria chave de API; ele não mostra código-fonte nem licença, e a página de preços diz que ainda não há versão para Windows. Informa um plano gratuito sem conta e um plano Pro pago que acrescenta a sincronização das agendas do Google e do Outlook.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha na horizontal para comparar um app, ou uma coluna para baixo para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Escolha pela versão do macOS, pela captura de chamadas e pelo lugar onde o trabalho roda',
     items: [
-      '**Confira primeiro o macOS e o chip.** Os desenvolvedores indicam Apple silicon nas oito opções e nenhum cita um Mac Intel: Aloe Scribe e Humla indicam macOS 13, Meeting Transcriber, Muesli e OpenOats macOS 14.2, e talat, Biscotti e Dicta macOS 15. O menu Apple, “Sobre Este Mac”, mostra os seus.',
+      '**Confira primeiro o macOS e o chip.** Os desenvolvedores indicam Apple silicon nas nove opções e nenhum cita um Mac Intel: Aloe Scribe e Humla indicam macOS 13, Meeting Transcriber, Muesli e OpenOats macOS 14.2, e talat, Biscotti e Dicta macOS 15. O menu Apple, “Sobre Este Mac”, mostra os seus.',
       '**Conte com um pedido de permissão para o áudio do sistema.** Capturar o outro lado de uma chamada sem bot exige uma permissão do macOS: o Meeting Transcriber pede microfone e gravação do áudio do sistema, o Muesli gravação de tela e áudio do sistema, e o Biscotti microfone, áudio do sistema e acesso ao calendário. Conceda-as em Ajustes do Sistema, Privacidade e Segurança.',
       '**Separe as quatro tarefas.** Captura, transcrição, resumo e armazenamento podem rodar cada um em um lugar diferente: o Meeting Transcriber transcreve no Mac, mas usa por padrão uma ferramenta de linha de comando do Claude para o resumo, Humla e Muesli indicam mecanismos hospedados opcionais, e um assistente que você conecte por MCP, como descrevem Biscotti e Dicta, envia o que lê ao próprio provedor. A coluna Execução mostra Local ou Híbrido.',
       '**Teste com o Wi-Fi desligado antes da primeira chamada de verdade.** Baixe os modelos enquanto estiver online, desligue o Wi-Fi, grave um teste curto e confira se uma transcrição e um resumo ainda aparecem; Biscotti e talat dizem que seus apps funcionam offline, e Aloe Scribe e Dicta dizem que só se conectam para poucas tarefas citadas, como baixar modelos e verificar atualizações.',
@@ -146,7 +155,7 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor app de IA local para atas de reunião no Mac?', a: 'Depende da sua versão do macOS e do que você precisa em volta da gravação. O talat serve a quem quer lembretes do calendário e uma opção vitalícia, o Biscotti é um app gratuito que associa os participantes com ajuda do calendário, e o Meeting Transcriber e o OpenOats oferecem um ícone na barra de menus. O Humla é a opção de código aberto com modo offline, o Muesli acrescenta o ditado, e o Dicta e o Aloe Scribe vendem uma licença única; as opções acima dão o motivo de cada uma.' },
-      { q: 'Esses apps de notas de reunião funcionam em um Mac Intel?', a: 'Os desenvolvedores indicam Apple silicon e nenhuma das oito opções cita um Mac Intel: o Meeting Transcriber diz que Macs Intel não são compatíveis porque a transcrição roda no Neural Engine, e o Humla indica Intel como ainda não compatível. Os mínimos de macOS vão de macOS 13 no Aloe Scribe e no Humla a macOS 15 no talat, no Biscotti e no Dicta.' },
+      { q: 'Esses apps de notas de reunião funcionam em um Mac Intel?', a: 'Os desenvolvedores indicam Apple silicon e nenhuma das nove opções cita um Mac Intel: o Meeting Transcriber diz que Macs Intel não são compatíveis porque a transcrição roda no Neural Engine, e o Humla indica Intel como ainda não compatível. Os mínimos de macOS vão de macOS 13 no Aloe Scribe e no Humla a macOS 15 no talat, no Biscotti e no Dicta.' },
       { q: 'Como esses apps gravam uma chamada sem bot?', a: 'Eles capturam o áudio do próprio Mac em vez de entrar na reunião como participante. O Meeting Transcriber cita a interface de captura de áudio que chegou com o macOS 14.2, e talat, Humla, Aloe Scribe e OpenOats descrevem que gravam o microfone e o áudio da chamada como fluxos, canais ou faixas separados. Isso exige uma permissão do macOS e, como nenhum gravador aparece na chamada, você deve avisar os participantes.' },
       { q: 'Quais desses apps para Mac são grátis ou de compra única?', a: 'Meeting Transcriber, Biscotti, Humla, Muesli e OpenOats são grátis segundo seus sites. Dicta e Aloe Scribe vendem uma licença única depois de um teste gratuito, e o talat indica uma opção vitalícia ao lado dos planos mensal e anual; a coluna Preço mostra grátis, freemium ou pago.' },
       { q: 'Esses apps de notas de reunião funcionam sem internet?', a: 'Normalmente depois de um download: os apps buscam os modelos de fala e de IA no primeiro uso. Biscotti e talat dizem que seus apps funcionam offline, e Aloe Scribe e Dicta dizem que só se conectam para poucas tarefas citadas, como baixar modelos e verificar atualizações. A coluna Execução mostra Local ou Híbrido; para conferir a sua própria configuração, desligue o Wi-Fi depois do download e grave um teste curto.' },

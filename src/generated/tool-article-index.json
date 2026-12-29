@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 438,
+    "totalCount": 439,
     "capped": true
   },
   "Atomic Chat": {
@@ -16210,7 +16210,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18108,7 +18108,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -19448,7 +19448,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20112,7 +20112,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 605,
+    "totalCount": 606,
     "capped": true
   },
   "Qdrant": {
@@ -25838,7 +25838,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30466,7 +30466,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34265,6 +34265,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-meeting-notes-apps-for-mac",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
+        "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-meeting-notes-apps",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
+        "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -34272,7 +34288,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "MartinLoop": {
@@ -35736,7 +35752,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38582,7 +38598,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38830,7 +38846,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45042,7 +45058,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46010,7 +46026,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 340,
+    "totalCount": 341,
     "capped": true
   },
   "AutoRAG": {
@@ -46700,7 +46716,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48226,7 +48242,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48304,7 +48320,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51608,7 +51624,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51624,7 +51640,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53466,7 +53482,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 9 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53742,7 +53758,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54578,7 +54594,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 9 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
