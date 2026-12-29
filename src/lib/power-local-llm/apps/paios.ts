@@ -54,8 +54,8 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/Puzzaks/PAIOS/releases/tag/v1.9.1',
   installEffort: 'installer',
   installEvidence: 'PAIOS_v1.9.1_GitHub.apk release asset, checked 2026-12-19; Google Play listing, checked 2026-12-14',
-  founderReviewedDate: '2026-12-19',
-  founderReviewDates: ['2026-10-05', '2026-12-19'],
+  founderReviewedDate: '2026-12-29', // third round 2026-12-29: maker update (API token, Play data-safety fix) integrated
+  founderReviewDates: ['2026-10-05', '2026-12-19', '2026-12-29'],
   // // developer Puzzak read the review and supplied corrections 2026-10-05
   founder: {
     who: {

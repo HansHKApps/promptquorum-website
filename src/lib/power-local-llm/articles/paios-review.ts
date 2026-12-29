@@ -294,10 +294,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Network Use',
         content: [
           '**Prompts, chats and attachments are processed on the phone, according to the project.** Its FAQ says none of them are sent to cloud AI servers.',
-          'The app still uses the network for some things: translations and documentation updates, the web tools if you enable them, and analytics with crash reporting. In the version 1.9.1 source code we read, analytics starts switched on. The setup screen has a switch to turn it off.',
-          'The Google Play declaration says no data is collected or shared. We did not inspect network traffic, so check the switch and, if it matters, the traffic yourself.',
+          'The app still uses the network for some things: translations and documentation updates, the web tools if you enable them, and analytics with crash reporting. In the version 1.9.1 source code we read, analytics starts switched on. The setup screen has a switch to turn it off. Version 1.10.3 (December 24, 2026) switches analytics off until you opt in, according to its release notes.',
+          'When we read it, the Google Play declaration said no data is collected or shared. On December 29, 2026 the maker told us the listing has since been corrected to show telemetry and crash reporting; we have not re-checked it. We did not inspect network traffic, so check the switch and, if it matters, the traffic yourself.',
           'In assistant mode, Android can pass a screenshot and screen text to PAIOS. You can disable both in Android\'s digital assistant settings.',
-          '**The local server is off the network by default.** In the version 1.9.1 source code we read, it listens only on the phone until network access is switched on, and we found no password or API key check. Once it is on, assume that anyone on the same network can use it and read the chats shown in the web UI. Switch it on only in a network you trust.',
+          '**The local server is off the network by default.** In the version 1.9.1 source code we read, it listens only on the phone until network access is switched on, and we found no password or API key check. Once it is on, assume that anyone on the same network can use it and read the chats shown in the web UI. Switch it on only in a network you trust. Version 1.10.3 (December 24, 2026) adds an API token that is required by default for the local OpenAI-compatible API, according to its release notes, and the maker confirmed this on December 29, 2026. A login for the web UI is also planned; access from the network stays opt-in and meant for trusted private networks. We have not read the 1.10.3 source.',
         ],
       },
       fromTheMaker: {
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Benefit: 'Serves your PC too',
             'What it means in real use': 'Desktop apps on the same network can use the phone\'s Gemini Nano.',
-            'Limitation / caveat': 'No password check found in the source; use trusted networks only.',
+            'Limitation / caveat': 'Version 1.9.1 had no password check; 1.10.3 adds an API token on by default; use trusted networks only.',
           },
         ],
       },
@@ -772,10 +772,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Netzwerknutzung',
         content: [
           '**Eingaben, Chats und Anhänge werden laut Projekt auf dem Smartphone verarbeitet.** Der FAQ zufolge geht nichts davon an KI-Server in der Cloud.',
-          'Für einiges nutzt die App dennoch das Netz: Aktualisierungen von Übersetzungen und Dokumentation, die Web-Werkzeuge bei Aktivierung sowie Analytik mit Absturzberichten. Im gelesenen Quellcode von Version 1.9.1 ist die Analytik zu Beginn eingeschaltet. Im Einrichtungsbildschirm lässt sie sich per Schalter deaktivieren.',
-          'Laut der Erklärung bei Google Play werden keine Daten erhoben oder weitergegeben. Den Netzwerkverkehr haben wir nicht untersucht; prüfen Sie den Schalter und bei Bedarf den Verkehr selbst.',
+          'Für einiges nutzt die App dennoch das Netz: Aktualisierungen von Übersetzungen und Dokumentation, die Web-Werkzeuge bei Aktivierung sowie Analytik mit Absturzberichten. Im gelesenen Quellcode von Version 1.9.1 ist die Analytik zu Beginn eingeschaltet. Im Einrichtungsbildschirm lässt sie sich per Schalter deaktivieren. Version 1.10.3 (24. Dezember 2026) schaltet die Analytik laut Versionshinweisen erst nach ausdrücklicher Zustimmung ein.',
+          'Als wir sie lasen, gab die Erklärung bei Google Play an, dass keine Daten erhoben oder weitergegeben werden. Am 29. Dezember 2026 teilte uns der Entwickler mit, der Eintrag sei inzwischen korrigiert und weise Telemetrie und Absturzberichte aus; das haben wir nicht erneut geprüft. Den Netzwerkverkehr haben wir nicht untersucht; prüfen Sie den Schalter und bei Bedarf den Verkehr selbst.',
           'Im Assistenzmodus kann Android Screenshot und Bildschirmtext an PAIOS übergeben. Beides lässt sich in den Android-Einstellungen zum digitalen Assistenten abschalten.',
-          '**Der lokale Server ist standardmäßig nicht im Netz erreichbar.** Im gelesenen Quellcode von Version 1.9.1 lauscht er nur auf dem Smartphone, bis der Netzzugriff eingeschaltet wird, und wir haben keine Prüfung von Passwort oder API-Schlüssel gefunden. Ist er eingeschaltet, gehen Sie davon aus, dass jeder im selben Netz ihn nutzen und die in der Weboberfläche gezeigten Chats lesen kann. Aktivieren Sie ihn nur in einem vertrauenswürdigen Netz.',
+          '**Der lokale Server ist standardmäßig nicht im Netz erreichbar.** Im gelesenen Quellcode von Version 1.9.1 lauscht er nur auf dem Smartphone, bis der Netzzugriff eingeschaltet wird, und wir haben keine Prüfung von Passwort oder API-Schlüssel gefunden. Ist er eingeschaltet, gehen Sie davon aus, dass jeder im selben Netz ihn nutzen und die in der Weboberfläche gezeigten Chats lesen kann. Aktivieren Sie ihn nur in einem vertrauenswürdigen Netz. Version 1.10.3 (24. Dezember 2026) führt laut Versionshinweisen ein API-Token ein, das für die lokale OpenAI-kompatible API standardmäßig verlangt wird; der Entwickler hat dies am 29. Dezember 2026 bestätigt. Geplant ist außerdem eine Anmeldung für die Weboberfläche; der Zugriff aus dem Netz bleibt optional und ist für vertrauenswürdige private Netze gedacht. Den Quellcode von 1.10.3 haben wir nicht gelesen.',
         ],
       },
       fromTheMaker: {
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Vorteil: 'Bedient auch den PC',
             'Bedeutung im Alltag': 'Desktop-Programme im selben Netz können Gemini Nano vom Smartphone nutzen.',
-            'Einschränkung / Hinweis': 'Im Quellcode keine Passwortprüfung gefunden; nur in vertrauenswürdigen Netzen nutzen.',
+            'Einschränkung / Hinweis': 'Version 1.9.1 hatte keine Passwortprüfung; 1.10.3 bringt standardmäßig ein API-Token; nur in vertrauenswürdigen Netzen nutzen.',
           },
         ],
       },
@@ -1250,10 +1250,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et usage du réseau',
         content: [
           '**Selon le projet, les requêtes, conversations et pièces jointes sont traitées sur le téléphone.** La FAQ indique qu’elles ne sont pas envoyées à des serveurs d’IA dans le cloud.',
-          'L’appli utilise tout de même le réseau : mises à jour des traductions et de la documentation, outils web s’ils sont activés, et analytique avec rapports de plantage. Dans le code source de la version 1.9.1 que nous avons lu, l’analytique est activée au départ. L’écran de configuration propose un interrupteur pour la désactiver.',
-          'La déclaration Google Play indique qu’aucune donnée n’est collectée ni partagée. Nous n’avons pas inspecté le trafic réseau : vérifiez l’interrupteur et, si cela compte, le trafic vous-même.',
+          'L’appli utilise tout de même le réseau : mises à jour des traductions et de la documentation, outils web s’ils sont activés, et analytique avec rapports de plantage. Dans le code source de la version 1.9.1 que nous avons lu, l’analytique est activée au départ. L’écran de configuration propose un interrupteur pour la désactiver. Selon ses notes de version, la version 1.10.3 (24 décembre 2026) laisse l’analytique désactivée tant que vous n’avez pas donné votre accord.',
+          'Lorsque nous l’avons lue, la déclaration Google Play indiquait qu’aucune donnée n’était collectée ni partagée. Le 29 décembre 2026, le développeur nous a indiqué que la fiche avait été corrigée pour mentionner la télémétrie et les rapports de plantage ; nous ne l’avons pas revérifiée. Nous n’avons pas inspecté le trafic réseau : vérifiez l’interrupteur et, si cela compte, le trafic vous-même.',
           'En mode assistant, Android peut transmettre à PAIOS une capture et le texte de l’écran. Les deux se désactivent dans les réglages Android de l’assistant numérique.',
-          '**Par défaut, le serveur local n’est pas accessible depuis le réseau.** Dans le code source de la version 1.9.1 que nous avons lu, il n’écoute que sur le téléphone tant que l’accès réseau n’est pas activé, et nous n’avons trouvé aucune vérification de mot de passe ni de clé API. Une fois activé, partez du principe que toute personne sur le même réseau peut l’utiliser et lire les conversations affichées dans l’interface web. Ne l’activez que sur un réseau de confiance.',
+          '**Par défaut, le serveur local n’est pas accessible depuis le réseau.** Dans le code source de la version 1.9.1 que nous avons lu, il n’écoute que sur le téléphone tant que l’accès réseau n’est pas activé, et nous n’avons trouvé aucune vérification de mot de passe ni de clé API. Une fois activé, partez du principe que toute personne sur le même réseau peut l’utiliser et lire les conversations affichées dans l’interface web. Ne l’activez que sur un réseau de confiance. Selon ses notes de version, la version 1.10.3 (24 décembre 2026) ajoute un jeton d’API exigé par défaut pour l’API locale compatible OpenAI ; le développeur l’a confirmé le 29 décembre 2026. Une connexion pour l’interface web est aussi prévue ; l’accès depuis le réseau reste facultatif et destiné aux réseaux privés de confiance. Nous n’avons pas lu le code source de la 1.10.3.',
         ],
       },
       fromTheMaker: {
@@ -1309,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Avantage: 'Sert aussi votre PC',
             'Ce que cela signifie en usage réel': 'Les logiciels d’un ordinateur du même réseau peuvent utiliser Gemini Nano du téléphone.',
-            'Limite / réserve': 'Aucune vérification de mot de passe trouvée dans le code ; réservez-le aux réseaux de confiance.',
+            'Limite / réserve': 'La 1.9.1 n’avait aucune vérification de mot de passe ; la 1.10.3 ajoute un jeton d’API actif par défaut ; réservez-le aux réseaux de confiance.',
           },
         ],
       },
@@ -1728,10 +1728,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとネットワーク利用',
         content: [
           '**プロジェクトによると、入力、会話、添付は端末上で処理されます。**FAQでは、クラウドのAIサーバーには送らないとしています。',
-          'ただし通信が発生する機能があります。翻訳や文書の更新、有効にした場合のWebツール、クラッシュ報告を含むアナリティクスです。確認した1.9.1のソースコードでは、アナリティクスは初期状態でオンです。セットアップ画面のスイッチでオフにできます。',
-          'Google Playの申告は「データの収集・共有なし」です。通信内容は調査していないため、スイッチを確認し、必要ならご自身で通信を確かめてください。',
+          'ただし通信が発生する機能があります。翻訳や文書の更新、有効にした場合のWebツール、クラッシュ報告を含むアナリティクスです。確認した1.9.1のソースコードでは、アナリティクスは初期状態でオンです。セットアップ画面のスイッチでオフにできます。リリースノートによると、バージョン1.10.3（2026年12月24日）ではアナリティクスは明示的にオプトインするまでオフです。',
+          '確認した時点では、Google Playの申告は「データの収集・共有なし」でした。2026年12月29日、開発者から、掲載内容はその後修正され、テレメトリとクラッシュ報告が反映されたとの連絡がありましたが、再確認はしていません。通信内容は調査していないため、スイッチを確認し、必要ならご自身で通信を確かめてください。',
           'アシスタントモードでは、Androidが画面の画像とテキストをPAIOSに渡すことがあります。どちらもAndroidのデジタルアシスタント設定で無効にできます。',
-          '**ローカルサーバーは初期状態ではネットワークに公開されません。**確認した1.9.1のソースコードでは、ネットワークアクセスを有効にするまで端末内でのみ待ち受けます。パスワードやAPIキーの確認処理は見つかりませんでした。有効にした場合は、同じネットワーク上の誰でも利用でき、Web UIに表示されるチャットを読めると考えてください。信頼できるネットワークでのみ有効にしてください。',
+          '**ローカルサーバーは初期状態ではネットワークに公開されません。**確認した1.9.1のソースコードでは、ネットワークアクセスを有効にするまで端末内でのみ待ち受けます。パスワードやAPIキーの確認処理は見つかりませんでした。有効にした場合は、同じネットワーク上の誰でも利用でき、Web UIに表示されるチャットを読めると考えてください。信頼できるネットワークでのみ有効にしてください。リリースノートによると、バージョン1.10.3（2026年12月24日）では、ローカルのOpenAI互換APIでAPIトークンが初期設定で必須になりました。開発者も2026年12月29日にこれを確認しています。Web UIにもログインを追加する予定で、ネットワークからのアクセスは引き続き任意で、信頼できるプライベートネットワーク向けとされています。1.10.3のソースコードは確認していません。',
         ],
       },
       fromTheMaker: {
@@ -1787,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': 'PCからも使える',
             '実際の利用での意味': '同じネットワークのデスクトップアプリが、スマートフォンのGemini Nanoを利用できます。',
-            '制約・注意点': 'ソースコードにパスワード確認は見つかりません。信頼できるネットワークでのみ使ってください。',
+            '制約・注意点': 'バージョン1.9.1にはパスワード確認がなく、1.10.3で初期設定のAPIトークンが追加されました。信頼できるネットワークでのみ使ってください。',
           },
         ],
       },
@@ -2206,10 +2206,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**项目称提示词、对话和附件都在手机上处理。**其常见问题说明这些内容不会发送到云端AI服务器。',
-          '但部分功能仍会联网：翻译和文档更新、启用后的联网工具，以及含崩溃报告的分析功能。在我们阅读的 1.9.1 源代码中，分析功能初始为开启状态。设置界面有开关可以关闭。',
-          'Google Play 上的声明为不收集、不分享数据。我们没有检查网络流量，请确认开关状态，如有需要自行核查流量。',
+          '但部分功能仍会联网：翻译和文档更新、启用后的联网工具，以及含崩溃报告的分析功能。在我们阅读的 1.9.1 源代码中，分析功能初始为开启状态。设置界面有开关可以关闭。 据发布说明，1.10.3 版（2026 年 12 月 24 日）在你主动同意之前默认关闭分析功能。',
+          '我们查看时，Google Play 上的声明为不收集、不分享数据。2026 年 12 月 29 日，开发者告知该声明此后已更正，现已体现遥测和崩溃报告；我们尚未重新核对。我们没有检查网络流量，请确认开关状态，如有需要自行核查流量。',
           '在助手模式下，安卓可能把屏幕截图和文字交给 PAIOS。两者都可在安卓的数字助理设置中关闭。',
-          '**本地服务器默认不向网络开放。**在我们阅读的1.9.1版本源代码中，开启网络访问之前它只在手机本机监听，而且我们没有发现密码或API密钥校验。开启后，应假定同一网络中的任何人都能使用它，并能读取网页界面中显示的聊天。请只在可信网络中开启。',
+          '**本地服务器默认不向网络开放。**在我们阅读的1.9.1版本源代码中，开启网络访问之前它只在手机本机监听，而且我们没有发现密码或API密钥校验。开启后，应假定同一网络中的任何人都能使用它，并能读取网页界面中显示的聊天。请只在可信网络中开启。 据发布说明，1.10.3 版（2026 年 12 月 24 日）为本地的 OpenAI 兼容 API 增加了默认必需的 API 令牌，开发者已于 2026 年 12 月 29 日确认。网页界面也计划加入登录；网络访问仍需手动开启，仅面向可信的私有网络。我们没有阅读 1.10.3 的源代码。',
         ],
       },
       fromTheMaker: {
@@ -2265,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优点': '电脑也能用',
             '实际使用中的意义': '同一网络中的桌面应用可以使用手机上的Gemini Nano。',
-            '局限/注意事项': '源代码中未发现密码校验；请仅在可信网络中使用。',
+            '局限/注意事项': '1.9.1 版没有密码校验；1.10.3 版默认加入了 API 令牌；请仅在可信网络中使用。',
           },
         ],
       },
@@ -2684,10 +2684,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y uso de red',
         content: [
           '**Según el proyecto, las consultas, chats y adjuntos se procesan en el móvil.** Sus preguntas frecuentes dicen que no se envían a servidores de IA en la nube.',
-          'Aun así la app usa la red para algunas cosas: actualizaciones de traducciones y documentación, las herramientas web si las activas, y analítica con informes de fallos. En el código fuente de la versión 1.9.1 que leímos, la analítica empieza activada. La pantalla de configuración tiene un interruptor para apagarla.',
-          'La declaración de Google Play dice que no se recogen ni comparten datos. No inspeccionamos el tráfico de red: revisa el interruptor y, si te importa, el tráfico.',
+          'Aun así la app usa la red para algunas cosas: actualizaciones de traducciones y documentación, las herramientas web si las activas, y analítica con informes de fallos. En el código fuente de la versión 1.9.1 que leímos, la analítica empieza activada. La pantalla de configuración tiene un interruptor para apagarla. Según sus notas de versión, la versión 1.10.3 (24 de diciembre de 2026) mantiene la analítica desactivada hasta que la aceptas.',
+          'Cuando la leímos, la declaración de Google Play decía que no se recogen ni comparten datos. El 29 de diciembre de 2026 el desarrollador nos dijo que la ficha ya se corrigió y ahora refleja la telemetría y los informes de fallos; no la hemos vuelto a comprobar. No inspeccionamos el tráfico de red: revisa el interruptor y, si te importa, el tráfico.',
           'En modo asistente, Android puede pasar a PAIOS una captura y el texto de la pantalla. Ambos se desactivan en los ajustes del asistente digital de Android.',
-          '**De forma predeterminada, el servidor local no está expuesto a la red.** En el código fuente de la versión 1.9.1 que leímos, solo escucha en el teléfono hasta que se activa el acceso de red, y no encontramos ninguna comprobación de contraseña ni de clave API. Una vez activado, da por hecho que cualquiera en la misma red puede usarlo y leer los chats que muestra la interfaz web. Actívalo solo en una red de confianza.',
+          '**De forma predeterminada, el servidor local no está expuesto a la red.** En el código fuente de la versión 1.9.1 que leímos, solo escucha en el teléfono hasta que se activa el acceso de red, y no encontramos ninguna comprobación de contraseña ni de clave API. Una vez activado, da por hecho que cualquiera en la misma red puede usarlo y leer los chats que muestra la interfaz web. Actívalo solo en una red de confianza. Según sus notas de versión, la versión 1.10.3 (24 de diciembre de 2026) añade un token de API que se exige por defecto en la API local compatible con OpenAI, y el desarrollador lo confirmó el 29 de diciembre de 2026. También está previsto un inicio de sesión para la interfaz web; el acceso desde la red sigue siendo opcional y pensado para redes privadas de confianza. No hemos leído el código fuente de la 1.10.3.',
         ],
       },
       fromTheMaker: {
@@ -2743,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Ventaja: 'También sirve a tu PC',
             'Qué significa en el uso real': 'Los programas de escritorio de la misma red pueden usar Gemini Nano del teléfono.',
-            'Limitación / advertencia': 'No encontramos comprobación de contraseña en el código; úsalo solo en redes de confianza.',
+            'Limitación / advertencia': 'La 1.9.1 no tenía comprobación de contraseña; la 1.10.3 añade un token de API activo por defecto; úsalo solo en redes de confianza.',
           },
         ],
       },
@@ -3162,10 +3162,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e uso de rede',
         content: [
           '**Segundo o projeto, os prompts, as conversas e os anexos são processados no celular.** O FAQ diz que nada disso é enviado a servidores de IA na nuvem.',
-          'Ainda assim o app usa a rede em alguns casos: atualização de traduções e documentação, as ferramentas web se você ativar, e análise de uso com relatórios de falha. No código-fonte da versão 1.9.1 que lemos, a análise começa ligada. A tela de configuração tem uma chave para desligá-la.',
-          'A declaração no Google Play diz que nenhum dado é coletado ou compartilhado. Não inspecionamos o tráfego de rede: confira a chave e, se for importante, o tráfego.',
+          'Ainda assim o app usa a rede em alguns casos: atualização de traduções e documentação, as ferramentas web se você ativar, e análise de uso com relatórios de falha. No código-fonte da versão 1.9.1 que lemos, a análise começa ligada. A tela de configuração tem uma chave para desligá-la. Segundo as notas de versão, a versão 1.10.3 (24 de dezembro de 2026) mantém a análise desligada até você aceitar.',
+          'Quando a lemos, a declaração no Google Play dizia que nenhum dado é coletado ou compartilhado. Em 29 de dezembro de 2026 o desenvolvedor nos disse que a página já foi corrigida e agora mostra telemetria e relatórios de falha; não a conferimos de novo. Não inspecionamos o tráfego de rede: confira a chave e, se for importante, o tráfego.',
           'No modo assistente, o Android pode passar ao PAIOS uma captura e o texto da tela. Os dois podem ser desativados nas configurações de assistente digital do Android.',
-          '**Por padrão, o servidor local não fica exposto à rede.** No código-fonte da versão 1.9.1 que lemos, ele só escuta no celular até o acesso de rede ser ativado, e não encontramos verificação de senha nem de chave de API. Depois de ativado, considere que qualquer pessoa na mesma rede pode usá-lo e ler as conversas exibidas na interface web. Ative-o somente em uma rede confiável.',
+          '**Por padrão, o servidor local não fica exposto à rede.** No código-fonte da versão 1.9.1 que lemos, ele só escuta no celular até o acesso de rede ser ativado, e não encontramos verificação de senha nem de chave de API. Depois de ativado, considere que qualquer pessoa na mesma rede pode usá-lo e ler as conversas exibidas na interface web. Ative-o somente em uma rede confiável. Segundo as notas de versão, a versão 1.10.3 (24 de dezembro de 2026) adiciona um token de API exigido por padrão na API local compatível com OpenAI, e o desenvolvedor confirmou isso em 29 de dezembro de 2026. Também está planejado um login para a interface web; o acesso pela rede continua opcional e voltado a redes privadas confiáveis. Não lemos o código-fonte da 1.10.3.',
         ],
       },
       fromTheMaker: {
@@ -3221,7 +3221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefício': 'Atende também o PC',
             'O que significa no uso real': 'Programas de desktop na mesma rede podem usar o Gemini Nano do celular.',
-            'Limitação / ressalva': 'Não encontramos verificação de senha no código; use somente em redes confiáveis.',
+            'Limitação / ressalva': 'A 1.9.1 não tinha verificação de senha; a 1.10.3 adiciona um token de API ativo por padrão; use somente em redes confiáveis.',
           },
         ],
       },
@@ -3640,10 +3640,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية واستخدام الشبكة',
         content: [
           '**وفق المشروع تُعالج المطالبات والمحادثات والمرفقات على الهاتف.** وتقول الأسئلة الشائعة إنها لا تُرسل إلى خوادم ذكاء اصطناعي سحابية.',
-          'ومع ذلك يستخدم التطبيق الشبكة لأمور منها تحديث الترجمات والتوثيق وأدوات الويب عند تفعيلها والتحليلات مع تقارير الأعطال. وفي شيفرة الإصدار 1.9.1 التي قرأناها تكون التحليلات مفعّلة من البداية. وتوفر شاشة الإعداد مفتاحاً لإيقافها.',
-          'يذكر تصريح Google Play أنه لا تُجمع بيانات ولا تُشارك. لم نفحص حركة الشبكة، فتحقق من المفتاح ومن الحركة بنفسك إن كان ذلك يهمك.',
+          'ومع ذلك يستخدم التطبيق الشبكة لأمور منها تحديث الترجمات والتوثيق وأدوات الويب عند تفعيلها والتحليلات مع تقارير الأعطال. وفي شيفرة الإصدار 1.9.1 التي قرأناها تكون التحليلات مفعّلة من البداية. وتوفر شاشة الإعداد مفتاحاً لإيقافها. وبحسب ملاحظات الإصدار، يُبقي الإصدار 1.10.3 (24 ديسمبر 2026) التحليلات متوقفة إلى أن توافق عليها.',
+          'عندما قرأنا تصريح Google Play كان يذكر أنه لا تُجمع بيانات ولا تُشارك. وفي 29 ديسمبر 2026 أبلغنا المطوّر بأن الصفحة صُحّحت منذ ذلك الحين وصارت تعكس القياس عن بُعد وتقارير الأعطال؛ ولم نعد التحقق منها. لم نفحص حركة الشبكة، فتحقق من المفتاح ومن الحركة بنفسك إن كان ذلك يهمك.',
           'في وضع المساعد يمكن لنظام Android تمرير لقطة الشاشة ونصها إلى PAIOS. ويمكن تعطيلهما من إعدادات المساعد الرقمي في Android.',
-          '**الخادم المحلي غير متاح على الشبكة افتراضياً.** في الشيفرة المصدرية للإصدار 1.9.1 التي قرأناها، يستمع على الهاتف فقط إلى أن يُفعَّل الوصول عبر الشبكة، ولم نجد أي تحقق من كلمة مرور أو مفتاح API. وبعد تفعيله، افترض أن أي شخص على الشبكة نفسها يستطيع استخدامه وقراءة المحادثات المعروضة في واجهة الويب. لا تفعّله إلا على شبكة موثوقة.',
+          '**الخادم المحلي غير متاح على الشبكة افتراضياً.** في الشيفرة المصدرية للإصدار 1.9.1 التي قرأناها، يستمع على الهاتف فقط إلى أن يُفعَّل الوصول عبر الشبكة، ولم نجد أي تحقق من كلمة مرور أو مفتاح API. وبعد تفعيله، افترض أن أي شخص على الشبكة نفسها يستطيع استخدامه وقراءة المحادثات المعروضة في واجهة الويب. لا تفعّله إلا على شبكة موثوقة. وبحسب ملاحظات الإصدار، يضيف الإصدار 1.10.3 (24 ديسمبر 2026) رمز API مطلوباً افتراضياً لواجهة API المحلية المتوافقة مع OpenAI، وقد أكّد المطوّر ذلك في 29 ديسمبر 2026. ومن المخطط أيضاً إضافة تسجيل دخول لواجهة الويب؛ ويبقى الوصول عبر الشبكة اختيارياً ومخصصاً للشبكات الخاصة الموثوقة. لم نقرأ الشيفرة المصدرية للإصدار 1.10.3.',
         ],
       },
       fromTheMaker: {
@@ -3699,7 +3699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'يخدم حاسوبك أيضاً',
             'ما تعنيه في الاستخدام الفعلي': 'يمكن لبرامج سطح المكتب على الشبكة نفسها استخدام Gemini Nano من الهاتف.',
-            'القيد / الملاحظة': 'لم نجد تحققاً من كلمة مرور في الشيفرة؛ استخدمه على الشبكات الموثوقة فقط.',
+            'القيد / الملاحظة': 'لم يكن في الإصدار 1.9.1 تحقق من كلمة مرور؛ ويضيف 1.10.3 رمز API مفعّلاً افتراضياً؛ استخدمه على الشبكات الموثوقة فقط.',
           },
         ],
       },
@@ -4118,10 +4118,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호 및 네트워크 사용',
         content: [
           '**프로젝트에 따르면 프롬프트, 대화, 첨부 파일은 휴대전화에서 처리됩니다.** FAQ는 이를 클라우드 AI 서버로 보내지 않는다고 설명합니다.',
-          '다만 번역과 문서 업데이트, 켠 경우의 웹 도구, 충돌 보고를 포함한 분석 기능은 네트워크를 사용합니다. 저희가 읽은 1.9.1 소스 코드에서는 분석 기능이 처음부터 켜져 있습니다. 설정 화면의 스위치로 끌 수 있습니다.',
-          'Google Play의 신고 내용은 데이터를 수집하거나 공유하지 않는다는 것입니다. 네트워크 트래픽은 검사하지 않았으니 스위치를 확인하고 필요하면 트래픽을 직접 살펴보시기 바랍니다.',
+          '다만 번역과 문서 업데이트, 켠 경우의 웹 도구, 충돌 보고를 포함한 분석 기능은 네트워크를 사용합니다. 저희가 읽은 1.9.1 소스 코드에서는 분석 기능이 처음부터 켜져 있습니다. 설정 화면의 스위치로 끌 수 있습니다. 릴리스 노트에 따르면 버전 1.10.3(2026년 12월 24일)부터는 동의하기 전까지 분석 기능이 꺼져 있습니다.',
+          '저희가 확인했을 때 Google Play의 신고 내용은 데이터를 수집하거나 공유하지 않는다는 것이었습니다. 2026년 12월 29일 개발자가 그 뒤 목록을 수정해 텔레메트리와 충돌 보고를 반영했다고 알려 왔으며, 저희는 이를 다시 확인하지 않았습니다. 네트워크 트래픽은 검사하지 않았으니 스위치를 확인하고 필요하면 트래픽을 직접 살펴보시기 바랍니다.',
           '어시스턴트 모드에서는 안드로이드가 화면 캡처와 텍스트를 PAIOS에 넘길 수 있습니다. 둘 다 안드로이드의 디지털 어시스턴트 설정에서 끌 수 있습니다.',
-          '**로컬 서버는 기본적으로 네트워크에 노출되지 않습니다.** 확인한 1.9.1 소스 코드에서는 네트워크 접속을 켜기 전까지 휴대전화 안에서만 대기하며, 비밀번호나 API 키 확인 절차는 찾지 못했습니다. 켠 뒤에는 같은 네트워크의 누구나 서버를 사용하고 웹 UI에 표시되는 채팅을 읽을 수 있다고 가정하세요. 신뢰할 수 있는 네트워크에서만 켜세요.',
+          '**로컬 서버는 기본적으로 네트워크에 노출되지 않습니다.** 확인한 1.9.1 소스 코드에서는 네트워크 접속을 켜기 전까지 휴대전화 안에서만 대기하며, 비밀번호나 API 키 확인 절차는 찾지 못했습니다. 켠 뒤에는 같은 네트워크의 누구나 서버를 사용하고 웹 UI에 표시되는 채팅을 읽을 수 있다고 가정하세요. 신뢰할 수 있는 네트워크에서만 켜세요. 릴리스 노트에 따르면 버전 1.10.3(2026년 12월 24일)에서 로컬 OpenAI 호환 API에 기본적으로 필수인 API 토큰이 추가되었으며, 개발자도 2026년 12월 29일에 이를 확인했습니다. 웹 UI 로그인도 추가할 계획이며, 네트워크 접속은 계속 선택 사항으로 신뢰할 수 있는 사설 네트워크용입니다. 1.10.3 소스 코드는 읽지 않았습니다.',
         ],
       },
       fromTheMaker: {
@@ -4177,7 +4177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '이점': 'PC에서도 사용',
             '실제 사용에서의 의미': '같은 네트워크의 데스크톱 앱이 휴대전화의 Gemini Nano를 사용할 수 있습니다.',
-            '한계 / 유의 사항': '소스에서 비밀번호 확인을 찾지 못했습니다. 신뢰할 수 있는 네트워크에서만 사용하세요.',
+            '한계 / 유의 사항': '버전 1.9.1에는 비밀번호 확인이 없었고 1.10.3에서 기본으로 켜져 있는 API 토큰이 추가되었습니다. 신뢰할 수 있는 네트워크에서만 사용하세요.',
           },
         ],
       },
