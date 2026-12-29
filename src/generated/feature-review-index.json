@@ -3329,6 +3329,11 @@
     "urlSlug": "ghosty-notes-review",
     "url": "/power-local-llm/ghosty-notes-review"
   },
+  "prokoll": {
+    "cluster": "power-local-llm",
+    "urlSlug": "prokoll-review",
+    "url": "/power-local-llm/prokoll-review"
+  },
   "martinloop": {
     "cluster": "power-local-llm",
     "urlSlug": "martinloop-review",

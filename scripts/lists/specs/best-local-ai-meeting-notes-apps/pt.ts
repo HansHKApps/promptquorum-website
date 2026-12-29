@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de IA local para atas de reunião: 9 opções para Mac, Windows, celular e servidor',
-  seoTitle: 'Melhores apps de IA local para atas de reunião: 9 opções',
-  metaDescription: 'Nove apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.',
-  twitterDescription: 'Qual app de notas de reunião escolher? Nove apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.',
-  intro: 'Nove apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz} e {app:ghosty-notes}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta notas de reunião.',
+  title: 'Melhores apps de IA local para atas de reunião: 10 opções para Mac, Windows, celular e servidor',
+  seoTitle: 'Melhores apps de IA local para atas de reunião: 10 opções',
+  metaDescription: 'Dez apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.',
+  twitterDescription: 'Qual app de notas de reunião escolher? Dez apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.',
+  intro: 'Dez apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} e {app:prokoll}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta notas de reunião.',
   audience: 'Pessoas que querem gravar reuniões, chamadas e entrevistas e obter uma transcrição e um resumo sem enviar o áudio para um serviço de notas na nuvem',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de IA local para atas de reunião',
@@ -24,12 +24,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Dez apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um app de notas de reunião grava uma chamada ou uma reunião, escreve uma transcrição e depois um resumo com notas ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio computador ou celular em vez de em um serviço web, enquanto “sem bot” só significa que nenhum gravador entra na chamada. Alguns apps também oferecem mecanismos online opcionais, então confira a coluna Execução.',
     items: [
       'App gratuito para a maioria: {app:yogurt} (Mac, Windows, Linux).',
       'Resumos com um modelo local do Ollama: {app:meetily} (Windows, Mac, Linux) ou {app:stenoai} (Mac com Apple Silicon). Suas próprias notas mais um resumo: {app:anarlog}.',
       'Notas que seu agente de código pode consultar via MCP: {app:ghosty-notes}.',
+      'Notas em nove idiomas, inclusive nórdicos, escritas no Mac: {app:prokoll}.',
       'Pagos: {app:talat} (Mac e Windows, opção de compra única) e {app:viska} (iPhone e Android, compra única). Misto: {app:clearminutes} (iPhone, Mac, Windows, plano gratuito com limite mensal de resumos com IA).',
       'Auto-hospedado para uma equipe: {app:diariz} (Docker, rótulos de falante).',
       'Ditado (digitar com a voz) e gravações avulsas são outras tarefas e têm listas próprias: veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps) e a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**App gratuito em um Mac, PC com Windows ou computador Linux:** {app:yogurt}.',
       '**Windows, Mac ou Linux com um modelo local do Ollama para os resumos:** {app:meetily}. **Mac com Apple Silicon, grátis:** {app:stenoai}.',
       '**Notas de reuniões que seu agente de código pode consultar:** {app:ghosty-notes} descreve um servidor MCP integrado, gratuito em todos os planos, para Claude Code, Cursor (agora Grok Build) ou Codex.',
+      '**Reuniões em sueco, norueguês, dinamarquês ou finlandês em um Mac:** {app:prokoll} indica nove idiomas de reunião, macOS 15 ou mais recente em Apple silicon e uma licença anual depois da primeira reunião grátis.',
       '**Você escreve as próprias notas durante a chamada:** {app:anarlog}.',
       '**Mac ou Windows, pago com opção de compra única:** {app:talat}.',
       '**iPhone com um app para Mac ou Windows:** {app:clearminutes}. **iPhone ou Android, compra única:** {app:viska}.',
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**O Ghosty Notes é um app de notas para Mac que, segundo [o site](https://ghostynotes.app), grava o áudio da chamada e o seu microfone sem bot e transcreve no Mac com um modelo Parakeet integrado.** O site informa Apple silicon (M1 ou mais recente), diz que as notas são arquivos Markdown simples numa pasta que você escolhe e descreve um servidor MCP integrado, gratuito em todos os planos, com o qual Claude Code, Cursor (agora Grok Build) ou Codex podem pesquisar suas reuniões.',
       skip: 'Evite-o se quiser resumos sem configuração, código aberto ou um PC com Windows: segundo o [site](https://ghostynotes.app), os resumos exigem um modelo que você mesmo conecta, como LM Studio, Ollama ou sua própria chave de API; ele não mostra código-fonte nem licença, e a página de preços diz que ainda não há versão para Windows. Informa um plano gratuito sem conta e um plano Pro pago que acrescenta a sincronização das agendas do Google e do Outlook.',
     },
+    {
+      slug: 'prokoll',
+      role: 'Notas em nove idiomas escritas no Mac, primeira reunião grátis',
+      bestFor: 'Nove idiomas, nórdicos, sem conta',
+      why: '**O Prokoll é um app de notas de reuniões para Mac que, segundo [o site](https://prokoll.com/en/), grava seu microfone e o som que o Mac reproduz, transcreve indicando quem disse o quê e escreve o resumo, as decisões e as tarefas no Mac, sem bot na chamada e sem conta.** O site indica Apple silicon (M1 ou mais recente) com 16 GB de memória e macOS 15 ou mais recente, nove idiomas de reunião, entre eles sueco, norueguês, dinamarquês e finlandês, e diz que a primeira reunião é grátis.',
+      skip: 'Pule-o se você quer um preço único, código aberto ou reuniões que trocam de idioma: o [site](https://prokoll.com/en/pricing/) descreve uma licença anual por Mac depois da primeira reunião, não mostra código-fonte e cada reunião é transcrita em um único idioma. O fabricante também diz que não há notas ao vivo, porque as notas são escritas quando a reunião termina.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

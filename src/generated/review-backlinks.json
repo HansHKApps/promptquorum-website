@@ -551,6 +551,9 @@
   "big-agi": [
     "obscurify"
   ],
+  "biscotti": [
+    "prokoll"
+  ],
   "blinko": [
     "atomic",
     "docmost",
@@ -709,11 +712,13 @@
     "witsy"
   ],
   "chattermate": [
+    "cedesk",
     "chatwoot",
     "discourse-ai",
     "tiledesk"
   ],
   "chatwoot": [
+    "cedesk",
     "discourse-ai",
     "tiledesk"
   ],
@@ -1508,6 +1513,9 @@
     "kition",
     "oh-my-ppt",
     "onlyoffice-docs"
+  ],
+  "ghosty-notes": [
+    "prokoll"
   ],
   "github-copilot-cli-local": [
     "aichat",
@@ -2908,6 +2916,7 @@
   "meeting-transcriber": [
     "biscotti",
     "ghosty-notes",
+    "prokoll",
     "shiyin",
     "talat"
   ],
@@ -4703,6 +4712,9 @@
     "browser-mcp",
     "usecomputer"
   ],
+  "talat": [
+    "prokoll"
+  ],
   "taskweaver": [
     "bambooai"
   ],
@@ -4745,6 +4757,9 @@
     "gptlocalhost",
     "pretype",
     "reply-better-ai"
+  ],
+  "tiledesk": [
+    "cedesk"
   ],
   "tokforge": [
     "hiwaifu",

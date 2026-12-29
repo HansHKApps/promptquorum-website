@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的9款精选',
+  title: '本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的10款精选',
   seoTitle: '本地AI会议纪要应用推荐：Mac、Windows、手机',
-  metaDescription: '9款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。',
-  twitterDescription: '该选哪款会议纪要应用？9款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。',
-  intro: '要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这9款应用覆盖：{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz} 和 {app:ghosty-notes}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 {N} 款应用。',
+  metaDescription: '10款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。',
+  twitterDescription: '该选哪款会议纪要应用？10款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。',
+  intro: '要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这10款应用覆盖：{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes} 和 {app:prokoll}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 {N} 款应用。',
   audience: '想录下会议、通话和访谈，并得到转写与总结，又不想把音频上传到云端记录服务的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地AI会议纪要应用',
@@ -24,12 +24,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑出的9款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑出的10款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。',
     plain: '会议纪要应用会录下一次通话或会议，先生成转写，再生成带笔记或待办事项的总结。“本地”指应用在你自己的电脑或手机上完成这些工作，而不是交给网络服务；“不拉机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，请留意“运行方式”一列。',
     items: [
       '适合大多数人的免费应用：{app:yogurt}（Mac、Windows、Linux）。',
       '用本地 Ollama 模型生成总结：{app:meetily}（Windows、Mac、Linux）或 {app:stenoai}（Apple Silicon Mac）。自己的笔记加总结：{app:anarlog}。',
       '编程助手可通过 MCP 检索的笔记：{app:ghosty-notes}。',
+      '在 Mac 上生成包括北欧语言在内的九种语言的笔记：{app:prokoll}。',
       '付费：{app:talat}（Mac 和 Windows，提供一次性买断选项）和 {app:viska}（iPhone 和安卓，一次性买断）。混合型：{app:clearminutes}（iPhone、Mac、Windows，免费计划对 AI 总结设有每月上限）。',
       '团队自托管：{app:diariz}（Docker，带说话人标签）。',
       '听写（用语音输入文字）和单纯的录音转写是另外的任务，各有专门的清单：请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)和[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。',
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Mac、Windows 电脑或 Linux 电脑上的免费应用：**{app:yogurt}。',
       '**Windows、Mac 或 Linux，用本地 Ollama 模型生成总结：**{app:meetily}。**Apple Silicon Mac，免费：**{app:stenoai}。',
       '**编程助手可检索的会议笔记：** {app:ghosty-notes} 介绍了所有套餐免费的内置 MCP 服务器，可用于 Claude Code、Cursor（现为 Grok Build）或 Codex。',
+      '**在 Mac 上用瑞典语、挪威语、丹麦语或芬兰语开会：**{app:prokoll} 标注支持九种会议语言、Apple 芯片上的 macOS 15 或更高版本，以及首次免费会议之后的年度授权。',
       '**通话中自己动手记笔记：**{app:anarlog}。',
       '**Mac 或 Windows，付费且提供一次性买断选项：**{app:talat}。',
       '**同时有 Mac 或 Windows 应用的 iPhone 方案：**{app:clearminutes}。**iPhone 或安卓，一次性买断：**{app:viska}。',
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Ghosty Notes 是一款 Mac 笔记应用，据[其网站](https://ghostynotes.app)介绍，它无需机器人即可录制通话音频和你的麦克风，并用内置的 Parakeet 模型在 Mac 上转写。** 网站列出 Apple 芯片（M1 或更新），称笔记是你所选文件夹中的普通 Markdown 文件，并介绍了所有套餐免费的内置 MCP 服务器，可让 Claude Code、Cursor（现为 Grok Build）或 Codex 检索你的会议。',
       skip: '如果你想要免设置的摘要、开源软件或 Windows 电脑，请跳过：据[网站](https://ghostynotes.app)，摘要需要你自己连接模型，例如 LM Studio、Ollama 或你自己的 API 密钥；网站未显示源代码或许可证，定价页称目前还没有 Windows 版本。网站列出无需账号的免费版，以及增加 Google 和 Outlook 日历同步的付费 Pro 版。',
     },
+    {
+      slug: 'prokoll',
+      role: '在 Mac 上生成九种语言的笔记，首次会议免费',
+      bestFor: '九种语言、北欧语言、无需账户',
+      why: '**Prokoll 是一款适用于 Mac 的会议笔记应用，据[其网站](https://prokoll.com/en/)介绍，它录制你的麦克风和 Mac 播放的声音，转写时标注谁说了什么，并在 Mac 上生成摘要、决定事项和行动项，无机器人加入通话，也无需账户。** 网站标注需要 Apple 芯片（M1 或更新）、16 GB 内存和 macOS 15 或更高版本，支持包括瑞典语、挪威语、丹麦语和芬兰语在内的九种会议语言，并称首次会议免费。',
+      skip: '如果你想要一次性价格、开源软件，或会议中途切换语言，请跳过：[网站](https://prokoll.com/en/pricing/)介绍的是首次会议之后每台 Mac 的年度授权，没有显示源代码，每场会议只用一种语言转写。开发方还表示没有实时笔记，因为笔记在会议结束后才生成。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
