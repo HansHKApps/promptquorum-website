@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'autorag',
       role: '파일, 메일, 채팅을 위한 검색 에이전트 하나',
       bestFor: '파일과 메일, 채팅 기록',
-      why: '**AutoRAG는 파일, 메일, 채팅에 대한 질문에 출처를 달아 답하는 Apache-2.0 검색 에이전트이며, 데스크톱 앱 Dazzi가 Mac에서 실행됩니다.** [Dazzi 사이트](https://dazziapp.com/)는 Apple 실리콘의 macOS 13 이상을 명시하고, 로컬 OCR로 PDF를, 그 밖에 Office 파일, Markdown, Apple 메일과 Thunderbird 메일, Slack 같은 도구의 기록을 읽으며, Dazzi의 모델, 내 API 키, 또는 로컬 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있게 합니다.',
+      why: '**AutoRAG는 파일, 메일, 채팅에 대한 질문에 출처를 달아 답하는 Apache-2.0 검색 에이전트이며, 데스크톱 앱 Dazzi가 Mac에서 실행됩니다.** [Dazzi 사이트](https://dazziapp.com/)는 Apple 실리콘의 macOS 13 이상을 명시하고, PDF를, 그 밖에 Office 파일, Markdown, Apple 메일과 Thunderbird 메일, Slack 같은 도구의 기록을 읽으며, Dazzi의 모델, 내 API 키, 또는 로컬 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있게 합니다.',
       skip: '설정 없이 모든 것을 Mac 안에 두려면 건너뛰십시오. 사이트는 질의와 가져온 발췌문이 내가 고른 모델 제공자에게 간다고 밝히며, 실행 방식 열은 AutoRAG를 하이브리드로 분류합니다. [저장소](https://github.com/Marker-Inc-Korea/AutoRAG)는 명령줄 버전을 npm 또는 Bun으로 설치하며 Dazzi 앱 자체의 라이선스는 밝히지 않습니다.',
     },
     {

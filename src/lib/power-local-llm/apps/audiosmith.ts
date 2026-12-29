@@ -115,13 +115,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'audiosmith-review',
   pqReview: {
-    date: '2026-12-28',
+    date: '2026-12-29',
     version: '0.5.4',
     versionSourceUrl: 'https://actnow.dev/audiosmith/changelog',
   },
   // Comparison attributes (text-to-speech segment): each value read from the README and maker site on 2026-12-22; a missing key = not stated, never false.
   compare: { voiceCloning: true, apiServer: true, desktopApp: true, musicGeneration: true },
-  lastVerifiedDate: '2026-12-28',
-  lastUpstreamUpdate: '2026-12-25', // GitHub API 2026-12-28: last push/commit 2026-12-25 (README); newest release v0.5.4 published 2026-12-23T15:26:56Z; maker changelog dates 0.5.4 to 2026-12-20
+  lastVerifiedDate: '2026-12-29',
+  lastUpstreamUpdate: '2026-12-25', // GitHub API 2026-12-29 (commits: newest still 2026-12-25) / 2026-12-28: last push/commit 2026-12-25 (README); newest release v0.5.4 published 2026-12-23T15:26:56Z; maker changelog dates 0.5.4 to 2026-12-20
   lastUpstreamUpdateSource: 'https://github.com/hehehai/AudioSmith/commits/main',
 }
