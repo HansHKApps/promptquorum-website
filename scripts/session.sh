@@ -40,6 +40,25 @@ die() { echo "error: $*" >&2; exit 1; }
 # Port files live in $ROOT/.ports, NOT inside the session directory: writing
 # them into $ROOT/<slug> would create that directory and make `git worktree add`
 # fail on an already-existing path.
+#
+# `finish` removes its own port file, but `drop`, a manual `git worktree remove` or a crashed `start` leave theirs
+# behind, and the pool is only 200 ports: 2026-12-29 it was full of 199 files of sessions that no longer existed
+# ("no free port in 3400-3600", new sessions got an empty port). So before allocating, drop the files that are
+# definitely stale: no directory under $ROOT, no registered worktree of that name, and not touched in the last
+# 60 minutes (`start` allocates the port BEFORE it creates the directory, so a brand-new file has no directory yet).
+prune_stale_ports() {
+  local live pf slug
+  live=$(git -C "$REPO" worktree list --porcelain | sed -n 's/^worktree //p' | awk -F/ '{print $NF}')
+  for pf in "$ROOT"/.ports/*; do
+    [ -f "$pf" ] || continue
+    slug=$(basename "$pf")
+    [ -d "$ROOT/$slug" ] && continue
+    grep -qxF "$slug" <<<"$live" && continue
+    [ -n "$(find "$pf" -mmin -60 2>/dev/null)" ] && continue
+    rm -f "$pf"
+  done
+}
+
 port_for() {
   # NOTE: separate `local` statements on purpose. `local a="$1" b="$ROOT/$a"`
   # expands $a before it is assigned in this scope, so b silently picks up an
@@ -47,6 +66,7 @@ port_for() {
   local slug="$1"
   local f="$ROOT/.ports/$slug"
   [ -f "$f" ] && { cat "$f"; return; }
+  prune_stale_ports
   local taken=" "
   for pf in "$ROOT"/.ports/*; do [ -f "$pf" ] && taken="$taken$(cat "$pf") "; done
   local p=$BASE_PORT
