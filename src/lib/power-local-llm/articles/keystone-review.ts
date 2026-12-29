@@ -8,7 +8,7 @@ import { authorRef } from '@/lib/author'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     originalSource: "https://keystone.armstr.ng",
-    nugget: {"angle": "a free virtual UniFi AI Key with plain-English event search on your own network", "fact": "Keystone lets UniFi Protect use a computer on your network as a virtual AI Key, so you can search events in plain English and get detections on third-party cameras.", "sourceUrl": "", "readDate": "2026-12-28"},
+    nugget: {"angle": "a free virtual UniFi AI Key with plain-English event search on your own network", "fact": "Keystone lets UniFi Protect use a computer on your network as a virtual AI Key, so you can search events in plain English and get detections on third-party cameras.", "sourceUrl": "https://keystone.armstr.ng/docs/features/languages/", "readDate": "2026-12-25"},
     designSkin: "hub",
     freshness_tier: "semi_annual",
     publishDate: "2026-12-25",
