@@ -524,6 +524,7 @@ https://www.promptquorum.com/power-local-llm/captain-memo-review
 https://www.promptquorum.com/power-local-llm/captionshaper-review
 https://www.promptquorum.com/power-local-llm/castmates-review
 https://www.promptquorum.com/power-local-llm/cc-switch-review
+https://www.promptquorum.com/power-local-llm/cedesk-review
 https://www.promptquorum.com/power-local-llm/cellpose-review
 https://www.promptquorum.com/power-local-llm/chainforge-review
 https://www.promptquorum.com/power-local-llm/chainner-review
@@ -1457,6 +1458,7 @@ https://www.promptquorum.com/power-local-llm/self-hosted-ai-starter-kit-review
 https://www.promptquorum.com/power-local-llm/semantic-kernel-review
 https://www.promptquorum.com/power-local-llm/semantica-review
 https://www.promptquorum.com/power-local-llm/sentient-os-review
+https://www.promptquorum.com/power-local-llm/separatevocals-review
 https://www.promptquorum.com/power-local-llm/sglang-explained
 https://www.promptquorum.com/power-local-llm/shadow-ai-controls-by-company-size
 https://www.promptquorum.com/power-local-llm/shell-gpt-review
