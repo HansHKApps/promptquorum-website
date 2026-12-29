@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAI動画編集アプリおすすめ8選：字幕・クリップ・アップスケール',
-  seoTitle: 'Windows向けローカルAI動画編集アプリ8選：字幕・クリップ',
-  metaDescription: '字幕、クリップ作成、アップスケールをローカルAIで行えるWindows向け動画編集アプリ8本を紹介します。Shotcut、Kdenlive、DaVinci Resolve Studioなど。GPU、価格、ライセンス。',
-  twitterDescription: 'Windowsで動画を編集するなら、どのアプリを選ぶべきでしょうか。字幕、ショートクリップ、アップスケールをローカルAIで行える8本を、GPU、Windowsのバージョン、価格別に、アプリ記録の情報付きで紹介します。',
-  intro: 'Windows上でローカルAIを使って動画をカット、字幕付け、高画質化する方法は、次の8本のアプリでほぼカバーできます：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:concat}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}。このリストはWindows専用のため、インストーラー、Windowsのバージョン、GPUバックエンド、ビルドに署名があるかどうかに注目しています。すべてのOSについては[全デバイス向けの動画編集リスト](/power-local-llm/best-local-ai-video-editing-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いたWindows向けアプリ{N}個すべてを載せています。',
+  title: 'Windows向けローカルAI動画編集アプリおすすめ9選：字幕・クリップ・アップスケール',
+  seoTitle: 'Windows向けローカルAI動画編集アプリ9選：字幕・クリップ',
+  metaDescription: '字幕、クリップ作成、アップスケールをローカルAIで行えるWindows向け動画編集アプリ9本を紹介します。Shotcut、Kdenlive、DaVinci Resolve Studioなど。GPU、価格、ライセンス。',
+  twitterDescription: 'Windowsで動画を編集するなら、どのアプリを選ぶべきでしょうか。字幕、ショートクリップ、アップスケールをローカルAIで行える9本を、GPU、Windowsのバージョン、価格別に、アプリ記録の情報付きで紹介します。',
+  intro: 'Windows上でローカルAIを使って動画をカット、字幕付け、高画質化する方法は、次の9本のアプリでほぼカバーできます：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:concat}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video}。このリストはWindows専用のため、インストーラー、Windowsのバージョン、GPUバックエンド、ビルドに署名があるかどうかに注目しています。すべてのOSについては[全デバイス向けの動画編集リスト](/power-local-llm/best-local-ai-video-editing-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いたWindows向けアプリ{N}個すべてを載せています。',
   audience: 'WindowsでローカルAIを使って動画のカット、字幕付け、クリップ化、アップスケールを行いたく、GPU、Windowsのバージョン、予算に合うアプリを探している方',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルAI動画編集アプリ',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**まずShotcutかKdenliveです。どちらも無料のオープンソースで、Windows用インストーラーがあり、音声認識モデルによる自動字幕に対応しています。Neural Engineのツールを備えた有料スイートならDaVinci Resolve Studio、ショートクリップならAutoClip、アップスケールならVapourkitかTopaz Videoを選びます。**',
   quickAnswer: {
     question: 'WindowsでローカルAIを使って動画を編集するなら、どのアプリを選ぶべきですか。',
-    answer: 'GPU、Windowsのバージョン、作業内容によって変わります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve Studioは有料スイートです。AutoClipとConcatはクリップを切り出して字幕を付け、FrameShiftとVapourkitは手元のGPUでアップスケールし、Topaz Videoは有料の映像補正アプリです。',
+    answer: 'GPU、Windowsのバージョン、作業内容によって変わります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve Studioは有料スイートです。AutoClipとConcatはクリップを切り出して字幕を付け、FrameShiftとVapourkitは手元のGPUでアップスケールし、Topaz VideoとCrisp Videoは映像を高画質化します。',
     bullets: [
       'インストーラー、ポータブルzip、Arm版のある無料エディター：Shotcut。インストール版とスタンドアロン版のある無料エディター：Kdenlive。',
       'Neural Engineのツールを備えた有料スイート：DaVinci Resolve Studio。',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けの動画編集アプリ8本を、インストーラー、Windowsのバージョン、GPUバックエンド、価格、作業内容で選びました。対応プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'Windows向けの動画編集アプリ9本を、インストーラー、Windowsのバージョン、GPUバックエンド、価格、作業内容で選びました。対応プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'ここでの動画編集とは、映像のカット、字幕付け、ショートクリップの作成、画質の向上を指します。「ローカル」とは、Webサービスではなくお使いのPC上でその作業を行うという意味です。クラウドモデルやクラウドレンダリングを併用できるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '音声認識で字幕を作れる無料エディター：{app:shotcut}（インストーラー、ポータブルzip、Arm版）と{app:kdenlive}（インストール版とスタンドアロン版）。',
       '有料スイート：{app:davinci-resolve-studio}。有料の映像補正アプリ：{app:topaz-video}。',
+      '古い動画を買い切り価格で復元：{app:crisp-video}（無料版で試せます）。',
       '長い動画をクリップに：{app:autoclip}。デバイス上で字幕を作れる無料のベータ版エディター：{app:concat}。',
       'GPUを使う無料のアップスケールツール：{app:frameshift}と{app:vapourkit}。',
       'まずGPUと署名の有無を確認してください。AutoClipとConcatはWindows版が署名なしと説明しており、Topaz Videoは最低条件として6 GB VRAMの専用GPUを挙げています。',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**長い録画を字幕付きクリップにする：**{app:autoclip}。',
       '**手元のGPUで映像をアップスケール・修復する：**{app:frameshift}または{app:vapourkit}。アニメ映像なら{app:the-anime-scripter}で、デスクトップアプリはDirectML、NCNN、CPUでは無料ですが、ほかのGPUバックエンドを使えるようにするにはスポンサーシップが求められ、オープンソースのコマンドラインツールは全バックエンドを使えます。',
       '**GPUの要件が示された有料の映像補正アプリ：**6 GB VRAMの専用GPUを挙げている{app:topaz-video}。または、メーカーがIntel QSV、NVIDIA CUDAとNVENC、AMD、Vulkanによる高速化と、最低条件として内蔵または専用のGPU（OpenGL 3.3対応）を挙げている{app:videoproc-converter-ai}。',
+      '**古い動画や低解像度の動画を買い切り価格で復元：**{app:crisp-video}（無料版で試せます。AIアップスケーラーにはVulkan対応のグラフィックスが必要です）。',
       '**Claude CodeやCodex CLIが操作してくれるエディター：**{app:baocut}。サインイン済みのCodex CLIやClaude Codeなどのエージェントエンジンと、ご自身のffmpegが必要です。READMEはWindows向けにCPU、CUDA、Vulkanの署名なしパッケージを挙げ、GPU推論は実機で試験されていないと述べています。',
       '**別のOSや条件：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)と[オープンソース](/power-local-llm/best-local-ai-video-editing-apps-open-source)の動画編集リスト。',
     ],
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Topaz VideoはWindowsとMac向けの有料の映像補正アプリです。**[メーカーのページ](https://www.topazlabs.com/topaz-video)には、アップスケール、ノイズ除去、フレーム補間、手ぶれ補正が載っており、ファイルがパソコンに残るローカルレンダリングと、クレジットを使うクラウドレンダリングの選択肢が説明され、月払いと年払いのサブスクリプションが示されています。[1.8.0のリリース投稿](https://community.topazlabs.com/t/topaz-video-1-8-0/106153)は一部のモデルをクラウド専用としています。[システム要件](https://docs.topazlabs.com/topaz-video/system-requirements)は、最低条件としてWindows 10、16 GBのRAM、6 GB VRAMのNVIDIA、AMD、またはIntelの専用GPUを挙げ、アクティベーション、モデルのダウンロード、アップデート、クラウドレンダリングにはインターネット接続が必要だとしています。',
       skip: '無料のツールが欲しい方、サブスクリプションを避けたい方、内蔵グラフィックスしかない方には向きません。要件のページには、専用のグラフィックスカードがないと実用的な速度で動く処理はごくわずかだとあります。',
     },
+    {
+      slug: 'crisp-video',
+      role: 'Windows向けの買い切り型の動画アップスケール・復元アプリ',
+      bestFor: '古い動画の復元、買い切り価格',
+      why: '**Crisp Videoは、自分のWindows PC上のAIモデルで動画のアップスケール、ノイズ除去、復元を行い、タイムラインでクリップの編集もできるデスクトップアプリです。**[メーカーのサイト](https://crispvideo.app/ja/)には、Real-ESRGANによるアップスケール、RIFEによるスローモーションとなめらかな動き、ほこり除去、アカウント不要の無料版が載っており、[料金ページ](https://crispvideo.app/pricing/)ではProが買い切りと説明されています。',
+      skip: '完全に無料のツールが必要な場合や、グラフィックスがVulkanに対応していない場合は見送ってください。[Windowsのページ](https://crispvideo.app/windows/)によると、AIアップスケーラーにはVulkan対応のグラフィックスが必要で、ない場合は通常のアップスケールになりAIは使われません。また[無料版とPro版のページ](https://crispvideo.app/ja/free-or-pro/)によると、無料版はAIで高画質化した動画を1回の書き出しにつき15秒で止め、小さなマークを付けます。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録に基づきます。',
   },
   how: {
@@ -149,9 +158,9 @@ export const copy: ListCopy = {
   faq: {
     title: 'よくある質問',
     faqs: [
-      { q: 'Windows向けのおすすめのローカルAI動画編集アプリは何ですか。', a: 'GPUと作業内容によります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve Studioは有料スイート、AutoClipは字幕付きクリップを作り、FrameShiftとVapourkitは手元のGPUでアップスケールし、Topaz Videoは有料の映像補正アプリです。それぞれの理由は上の候補に書いています。' },
-      { q: 'これらの動画編集アプリにNVIDIA GPUは必要ですか。', a: 'すべてに必要なわけではありません。メーカーによると、KdenliveのGPU音声認識にはCUDAに対応したGPUが必要で、VapourkitはNVIDIAの16シリーズ以降向けにTensorRTを、DirectX 12対応のAMD、Intel、NVIDIA GPU向けにDirectMLを挙げています。FrameShiftはDirectMLでアップスケールし、CPUにフォールバックします。Shotcutのリリースノートには音声認識向けのVulkan GPUオプションがあり、Topaz Videoは6 GB VRAMのNVIDIA、AMD、Intelの専用GPUを挙げています。' },
-      { q: 'これらのWindows向け動画編集アプリのうち、無料なのはどれですか。', a: 'Shotcut（公式サイトのダウンロード）、Kdenlive、AutoClip、Concat、FrameShift、Vapourkitは無料として記録されていますが、ShotcutのMicrosoft Store版は開発リーダーによると有料の選択肢です。ConcatのREADMEが収益上限を設けているのはConcatのコードを使ったクローズドソース製品だけでアプリの利用には適用されず、FrameShiftのREADMEは任意のBRIAウェイトに非商用の条件を付け、Vapourkitのドキュメントは同梱モデルの大半を非商用のCC BY-NC-SA 4.0としています。DaVinci Resolve StudioとTopaz Videoは有料で、Topaz Videoはサブスクリプションで販売されています。' },
+      { q: 'Windows向けのおすすめのローカルAI動画編集アプリは何ですか。', a: 'GPUと作業内容によります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve Studioは有料スイート、AutoClipは字幕付きクリップを作り、FrameShiftとVapourkitは手元のGPUでアップスケールし、Topaz VideoとCrisp Videoは映像を高画質化します。それぞれの理由は上の候補に書いています。' },
+      { q: 'これらの動画編集アプリにNVIDIA GPUは必要ですか。', a: 'すべてに必要なわけではありません。メーカーによると、KdenliveのGPU音声認識にはCUDAに対応したGPUが必要で、VapourkitはNVIDIAの16シリーズ以降向けにTensorRTを、DirectX 12対応のAMD、Intel、NVIDIA GPU向けにDirectMLを挙げています。FrameShiftはDirectMLでアップスケールし、CPUにフォールバックします。Shotcutのリリースノートには音声認識向けのVulkan GPUオプションがあり、Topaz Videoは6 GB VRAMのNVIDIA、AMD、Intelの専用GPUを挙げています。Crisp VideoのWindowsページには、AIアップスケーラー用にVulkan対応のグラフィックスが必要とあります。' },
+      { q: 'これらのWindows向け動画編集アプリのうち、無料なのはどれですか。', a: 'Shotcut（公式サイトのダウンロード）、Kdenlive、AutoClip、Concat、FrameShift、Vapourkitは無料として記録されていますが、ShotcutのMicrosoft Store版は開発リーダーによると有料の選択肢です。ConcatのREADMEが収益上限を設けているのはConcatのコードを使ったクローズドソース製品だけでアプリの利用には適用されず、FrameShiftのREADMEは任意のBRIAウェイトに非商用の条件を付け、Vapourkitのドキュメントは同梱モデルの大半を非商用のCC BY-NC-SA 4.0としています。DaVinci Resolve StudioとTopaz Videoは有料で、Topaz Videoはサブスクリプションで販売されています。Crisp Videoには無料版と、買い切りの有料Pro版があります。' },
       { q: 'これらのアプリのうち、Arm版のWindowsで動くのはどれですか。', a: 'ShotcutのダウンロードページにはArm向けのインストーラーとzipが載っています。ConcatのREADMEはArm版のビルドを一時停止中としており、AutoClip、FrameShift、VapourkitのREADMEはx64のみを挙げています。Kdenlive、DaVinci Resolve Studio、Topaz Videoは、メーカーのページを開いて確認してください。' },
       { q: 'WindowsでのローカルAI動画編集にインターネットは必要ですか。', a: '多くの場合は1回だけです。アプリは初回に音声モデルや追加ファイルをダウンロードし、その後はローカルの処理を接続なしで動かせます。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのアプリはオンラインサービスも使えます。ご自身の環境を確かめるには、ダウンロード後にWi-Fiを切って1つの作業を実行してください。' },
       { q: 'Premiere Pro、Clipchamp、CapCutはこのリストにありますか。', a: 'ありません。このリストはディレクトリにPromptQuorumのレビューがあるアプリが対象で、AdobeとMicrosoftのエディターとCapCutにはレビューがないため、PromptQuorumはそれらの情報を持たず、比較もしていません。' },

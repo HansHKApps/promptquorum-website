@@ -20,16 +20,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Image & Video Generation",
     "originalSource": "https://crispvideo.app/",
     "nugget": {
-      "angle": "15-second free limit, Vulkan on Windows",
-      "fact": "The free copy of Crisp Video stops AI-enhanced exports (upscaled, restored or coloured) at 15 seconds and puts a small mark on video and GIF exports, and on Windows the AI upscaler needs graphics that support Vulkan; PCs without them get a standard upscale that is not AI.",
-      "sourceUrl": "https://crispvideo.app/windows/",
+      "angle": "local AI restoring and upscaling of old video, Pro is a one-time purchase",
+      "fact": "Crisp Video upscales, denoises and restores video up to 4K with AI models that run on your own Mac or Windows PC, and also edits clips on a timeline; Pro is a one-time $19 purchase.",
+      "sourceUrl": "https://crispvideo.app/",
       "readDate": "2026-12-29"
     },
-    "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
-    "seoTitle": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
-    "intro": "Crisp Video is a Mac and Windows app from Kerr & Company LLC that restores, denoises and upscales video up to 4K with AI models on your own computer, and also edits clips on a timeline. According to the maker’s [pricing page](https://crispvideo.app/pricing/), the free copy stops AI-enhanced exports at 15 seconds and adds a small mark to video exports, and Pro costs $19 once. On Windows the AI upscaler needs graphics that support Vulkan, per the maker’s [Windows page](https://crispvideo.app/windows/); other PCs get a standard upscale that is not AI. The latest Windows installer is version 1.0.2637, and GitHub shows the release files uploaded on 27 December 2026. PromptQuorum read the maker’s pages on 29 December 2026 but has not installed, run or watched Crisp’s output.",
-    "metaDescription": "Crisp Video review: offline AI video upscaler for Mac and Windows. Free AI exports stop at 15 seconds, Windows AI needs Vulkan, Pro costs $19 once.",
-    "twitterDescription": "Crisp Video upscales and restores old video on your own Mac or PC. The free copy stops AI exports at 15 seconds; Pro is $19 once.",
+    "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+    "seoTitle": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+    "intro": "Crisp Video is a Mac and Windows app from Kerr & Company LLC that restores, denoises and upscales video up to 4K with AI models on your own computer, and also edits clips on a timeline. According to the maker’s [pricing page](https://crispvideo.app/pricing/), Pro costs $19 once, and the free copy exports AI-enhanced video up to 15 seconds per export with a small mark; Pro removes both. On Windows the AI upscaler uses graphics that support Vulkan, per the maker’s [Windows page](https://crispvideo.app/windows/); other PCs get a standard upscale that is not AI. The latest Windows installer is version 1.0.2637, and GitHub shows the release files uploaded on 27 December 2026. PromptQuorum read the maker’s pages on 29 December 2026 but has not installed, run or watched Crisp’s output.",
+    "metaDescription": "Crisp Video review: local AI video upscaler for Mac and Windows. Restores old footage up to 4K, edits on a timeline, and Pro costs $19 once.",
+    "twitterDescription": "Crisp Video restores and upscales old video up to 4K on your own Mac or PC, and edits clips on a timeline. Pro costs $19 once.",
     "audience": "People with old or low-resolution video who want an offline upscaler and need to check the free limit, hardware and price first.",
     "readTime": "7 min read",
     "educationalLevel": "Beginner",
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Video upscales, denoises and restores video up to 4K on your own Mac or Windows PC, offline, and the free copy stops AI exports at 15 seconds.** **On Windows the AI upscaler needs graphics that support Vulkan; without them you get a standard upscale that is not AI.**",
+    "leadAnswerBlock": "**Crisp Video upscales, denoises and restores video up to 4K with AI models that run locally on your own Mac or Windows PC, and Pro is a one-time purchase.** **The free copy exports enhanced video up to 15 seconds, and on Windows the AI upscaler uses graphics that support Vulkan.**",
     "quickAnswerTop": {
       "en": {
         "question": "Will Crisp Video run on my computer?",
@@ -159,10 +159,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install Crisp Video",
         "content": "**Check four things first: the 15-second free limit, your graphics driver on Windows, how much memory Max needs on a Mac, and the terms’ warning about invented detail.**",
         "items": [
-          "Not said up front: the home page leads with “free to try”, but the free copy stops upscaled, restored and coloured exports at 15 seconds and puts a small mark on video and GIF exports (details under Free Copy, Pro and Licence).",
+          "Free copy: upscaled, restored and coloured exports stop at 15 seconds and video and GIF exports carry a small mark; Pro removes both, and the maker states this on its home and pricing pages (details under Free Copy, Pro and Licence).",
           "Windows: AI upscaling, slow motion and smooth motion need graphics that support Vulkan; the maker says most PCs from 2016 on have them and suggests trying the free copy first, per its [Windows page](https://crispvideo.app/windows/).",
           "Mac: upscaling is about 1.5 times slower on macOS 14 than on macOS 15 or later by the maker’s own timing, and Max for video needs 48 GB of memory (see Requirements and Limits).",
-          "Reasons for care: the terms say output must not be relied on as evidence, and the maker’s own tape test found its fast 2× model drew letter-like shapes on 5 of 13 clips (see What the AI Can Get Wrong).",
+          "Terms and output: the terms say output must not be relied on as evidence, and the maker’s own tape test found its fast 2× model drew letter-like shapes on 5 of 13 clips, so check faces and lettering at full size (see What the AI Can Get Wrong).",
           "Alternatives: [Topaz Video](/power-local-llm/topaz-video-review) is subscription-only; [Vapourkit](/power-local-llm/vapourkit-review) is free for Windows and Linux."
         ],
         "note": "Read on 29 December 2026."
@@ -382,8 +382,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
-      "description": "Crisp Video review: offline AI video upscaler for Mac and Windows. Free AI exports stop at 15 seconds, Windows AI needs Vulkan, Pro costs $19 once.",
+      "headline": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
+      "description": "Crisp Video review: local AI video upscaler for Mac and Windows. Restores old footage up to 4K, edits on a timeline, and Pro costs $19 once.",
       "url": "https://www.promptquorum.com/power-local-llm/crisp-video-review",
       "inLanguage": "en",
       "datePublished": "2026-12-29",
@@ -455,11 +455,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Crisp Video Review: 15-Sekunden-Limit, KI braucht Vulkan",
-    "seoTitle": "Crisp Video Review: 15-Sekunden-Limit, KI braucht Vulkan",
-    "intro": "Crisp Video ist eine Mac- und Windows-App von Kerr & Company LLC, die Videos mit KI-Modellen auf Ihrem eigenen Rechner bis auf 4K hochskaliert, entrauscht und restauriert und Clips außerdem auf einer Zeitleiste bearbeitet. Laut [Preisseite](https://crispvideo.app/pricing/) des Herstellers beendet die kostenlose Version mit KI verbesserte Exporte nach 15 Sekunden und setzt ein kleines Zeichen auf Video-Exporte; Pro kostet einmalig 19 $. Unter Windows braucht der KI-Hochskalierer eine Grafik mit Vulkan-Unterstützung, so die [Windows-Seite](https://crispvideo.app/windows/) des Herstellers; andere PCs erhalten eine normale Hochskalierung ohne KI. Der aktuelle Windows-Installer ist Version 1.0.2637, und GitHub zeigt die Release-Dateien als am 27. Dezember 2026 hochgeladen. PromptQuorum hat die Seiten des Herstellers am 29. Dezember 2026 gelesen, Crisp aber weder installiert noch ausgeführt noch dessen Ergebnisse angesehen.",
-    "metaDescription": "Crisp Video Review: Offline-KI-Videohochskalierer für Mac und Windows. Kostenlose KI-Exporte enden nach 15 Sekunden, Windows-KI braucht Vulkan, Pro 19 $.",
-    "twitterDescription": "Crisp Video skaliert und restauriert alte Videos auf Ihrem eigenen Mac oder PC. Die kostenlose Version beendet KI-Exporte nach 15 Sekunden; Pro kostet einmalig 19 $.",
+    "title": "Crisp Video Review: Lokaler KI-Upscaler für Mac und PC",
+    "seoTitle": "Crisp Video Review: Lokaler KI-Upscaler für Mac und PC",
+    "intro": "Crisp Video ist eine Mac- und Windows-App von Kerr & Company LLC, die Videos mit KI-Modellen auf Ihrem eigenen Rechner bis auf 4K hochskaliert, entrauscht und restauriert und Clips außerdem auf einer Zeitleiste bearbeitet. Laut [Preisseite](https://crispvideo.app/pricing/) des Herstellers kostet Pro einmalig 19 $, und die kostenlose Version exportiert mit KI verbesserte Videos bis zu 15 Sekunden pro Export mit einem kleinen Zeichen; Pro entfernt beides. Unter Windows nutzt der KI-Hochskalierer eine Grafik mit Vulkan-Unterstützung, so die [Windows-Seite](https://crispvideo.app/windows/) des Herstellers; andere PCs erhalten eine normale Hochskalierung ohne KI. Der aktuelle Windows-Installer ist Version 1.0.2637, und GitHub zeigt die Release-Dateien als am 27. Dezember 2026 hochgeladen. PromptQuorum hat die Seiten des Herstellers am 29. Dezember 2026 gelesen, Crisp aber weder installiert noch ausgeführt noch dessen Ergebnisse angesehen.",
+    "metaDescription": "Crisp Video Review: lokaler KI-Video-Upscaler für Mac und Windows. Restauriert alte Aufnahmen bis 4K, schneidet auf Zeitleiste, Pro kostet einmalig 19 $.",
+    "twitterDescription": "Crisp Video restauriert und skaliert alte Videos bis auf 4K auf Ihrem eigenen Mac oder PC und schneidet Clips auf einer Zeitleiste. Pro kostet einmalig 19 $.",
     "audience": "Für Menschen mit alten oder niedrig aufgelösten Videos, die einen Offline-Hochskalierer suchen und Gratis-Limit, Hardware und Preis vorab prüfen wollen.",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -484,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Video skaliert, entrauscht und restauriert Videos bis auf 4K offline auf Ihrem eigenen Mac oder Windows-PC; die kostenlose Version beendet KI-Exporte nach 15 Sekunden.** **Unter Windows braucht der KI-Hochskalierer eine Grafik mit Vulkan-Unterstützung; ohne sie gibt es nur eine normale Hochskalierung ohne KI.**",
+    "leadAnswerBlock": "**Crisp Video skaliert, entrauscht und restauriert Videos bis auf 4K mit KI-Modellen, die lokal auf Ihrem eigenen Mac oder Windows-PC laufen, und Pro ist ein Einmalkauf.** **Die kostenlose Version exportiert verbesserte Videos bis zu 15 Sekunden, und unter Windows nutzt der KI-Hochskalierer eine Grafik mit Vulkan-Unterstützung.**",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Crisp Video auf meinem Rechner?",
@@ -589,10 +589,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vor der Installation von Crisp Video",
         "content": "**Prüfen Sie zuerst vier Dinge: das 15-Sekunden-Limit der kostenlosen Version, Ihren Grafiktreiber unter Windows, den Speicherbedarf von Max auf dem Mac und die Warnung der Nutzungsbedingungen vor erfundenen Details.**",
         "items": [
-          "Nicht vorab gesagt: Die Startseite wirbt mit „kostenlos testen“, aber die kostenlose Version beendet hochskalierte, restaurierte und kolorierte Exporte nach 15 Sekunden und setzt ein kleines Zeichen auf Video- und GIF-Exporte (Einzelheiten unter „Kostenlose Version, Pro und Lizenz“).",
+          "Kostenlose Version: Hochskalierte, restaurierte und kolorierte Exporte enden nach 15 Sekunden, und Video- und GIF-Exporte tragen ein kleines Zeichen; Pro entfernt beides, und der Hersteller nennt das auf Start- und Preisseite (Einzelheiten unter „Kostenlose Version, Pro und Lizenz“).",
           "Windows: KI-Hochskalierung, Zeitlupe und flüssigere Bewegung brauchen eine Grafik mit Vulkan-Unterstützung; laut der [Windows-Seite](https://crispvideo.app/windows/) des Herstellers haben die meisten PCs ab 2016 sie, und er rät, zuerst die kostenlose Version zu testen.",
           "Mac: Das Hochskalieren dauert unter macOS 14 laut eigener Messung des Herstellers etwa 1,5-mal so lange wie unter macOS 15 oder neuer, und Max für Video braucht 48 GB Arbeitsspeicher (siehe „Voraussetzungen und Grenzen“).",
-          "Grund zur Vorsicht: Die Nutzungsbedingungen schließen die Verwendung als Beweismittel aus, und im eigenen Bandtest des Herstellers zeichnete das schnelle 2×-Modell bei 5 von 13 Clips buchstabenähnliche Formen (siehe „Was die KI falsch machen kann“).",
+          "Nutzungsbedingungen und Ausgabe: Laut Bedingungen darf die Ausgabe nicht als Beweismittel dienen, und im eigenen Bandtest des Herstellers zeichnete das schnelle 2×-Modell bei 5 von 13 Clips buchstabenähnliche Formen; prüfen Sie Gesichter und Schrift deshalb in voller Größe (siehe „Was die KI falsch machen kann“).",
           "Alternativen: [Topaz Video](/de/power-local-llm/topaz-video-review) gibt es nur im Abo; [Vapourkit](/de/power-local-llm/vapourkit-review) ist kostenlos für Windows und Linux."
         ],
         "note": "Gelesen am 29. Dezember 2026."
@@ -817,11 +817,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Avis Crisp Video : limite gratuite de 15 s, Vulkan requis",
-    "seoTitle": "Avis Crisp Video : limite gratuite de 15 s, Vulkan requis",
-    "intro": "Crisp Video est une application pour Mac et Windows, éditée par Kerr & Company LLC, qui agrandit jusqu’en 4K, débruite et restaure des vidéos avec des modèles d’IA tournant sur votre propre ordinateur, et qui permet aussi de monter des clips sur une timeline. Selon la [page des tarifs](https://crispvideo.app/pricing/) de l’éditeur, la version gratuite arrête à 15 secondes les exports améliorés par l’IA et ajoute une petite marque sur les exports vidéo ; Pro coûte 19 $ en paiement unique. Sous Windows, l’agrandissement par IA exige une carte graphique compatible Vulkan, d’après la [page Windows](https://crispvideo.app/windows/) de l’éditeur ; les autres PC reçoivent un agrandissement ordinaire, sans IA. L’installateur Windows actuel est la version 1.0.2637, et GitHub indique que les fichiers de cette version ont été mis en ligne le 27 décembre 2026. PromptQuorum a lu les pages de l’éditeur le 29 décembre 2026, mais n’a ni installé ni lancé Crisp, ni regardé ses résultats.",
-    "metaDescription": "Avis Crisp Video : agrandisseur vidéo IA hors ligne pour Mac et Windows. Exports IA gratuits limités à 15 s, IA sous Windows via Vulkan, Pro 19 $.",
-    "twitterDescription": "Crisp Video agrandit et restaure de vieilles vidéos sur votre propre Mac ou PC. La version gratuite arrête les exports IA à 15 secondes ; Pro coûte 19 $ une fois.",
+    "title": "Avis Crisp Video : upscaler vidéo IA local pour Mac et PC",
+    "seoTitle": "Avis Crisp Video : upscaler vidéo IA local pour Mac et PC",
+    "intro": "Crisp Video est une application pour Mac et Windows, éditée par Kerr & Company LLC, qui agrandit jusqu’en 4K, débruite et restaure des vidéos avec des modèles d’IA tournant sur votre propre ordinateur, et qui permet aussi de monter des clips sur une timeline. Selon la [page des tarifs](https://crispvideo.app/pricing/) de l’éditeur, Pro coûte 19 $ en paiement unique, et la version gratuite exporte les vidéos améliorées par l’IA jusqu’à 15 secondes par export avec une petite marque ; Pro supprime les deux. Sous Windows, l’agrandisseur IA utilise une carte graphique compatible Vulkan, d’après la [page Windows](https://crispvideo.app/windows/) de l’éditeur ; les autres PC reçoivent un agrandissement ordinaire, sans IA. L’installateur Windows actuel est la version 1.0.2637, et GitHub indique que les fichiers de cette version ont été mis en ligne le 27 décembre 2026. PromptQuorum a lu les pages de l’éditeur le 29 décembre 2026, mais n’a ni installé ni lancé Crisp, ni regardé ses résultats.",
+    "metaDescription": "Avis Crisp Video : upscaler vidéo IA local pour Mac et Windows. Restaure d’anciennes images jusqu’en 4K, monte sur une timeline, Pro coûte 19 $ une fois.",
+    "twitterDescription": "Crisp Video restaure et agrandit d’anciennes vidéos jusqu’en 4K sur votre propre Mac ou PC, et monte des clips sur une timeline. Pro coûte 19 $ une fois.",
     "audience": "Pour les personnes qui ont de vieilles vidéos en basse résolution, veulent un agrandisseur hors ligne et doivent d’abord vérifier la limite gratuite, le matériel et le prix.",
     "readTime": "7 min de lecture",
     "educationalLevel": "Beginner",
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Video agrandit, débruite et restaure des vidéos jusqu’en 4K, hors ligne, sur votre propre Mac ou PC Windows ; la version gratuite arrête les exports IA à 15 secondes.** **Sous Windows, l’agrandissement par IA exige une carte graphique compatible Vulkan ; sans elle, vous n’obtenez qu’un agrandissement ordinaire, sans IA.**",
+    "leadAnswerBlock": "**Crisp Video agrandit jusqu’en 4K, débruite et restaure des vidéos avec des modèles d’IA qui tournent en local sur votre propre Mac ou PC Windows, et Pro est un achat unique.** **La version gratuite exporte les vidéos améliorées jusqu’à 15 secondes, et sous Windows l’agrandisseur IA utilise une carte graphique compatible Vulkan.**",
     "quickAnswerTop": {
       "fr": {
         "question": "Crisp Video fonctionnera-t-il sur mon ordinateur ?",
@@ -951,10 +951,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer Crisp Video",
         "content": "**Vérifiez d’abord quatre points : la limite de 15 secondes de la version gratuite, votre pilote graphique sous Windows, la mémoire que demande Max sur Mac, et l’avertissement des conditions d’utilisation sur les détails inventés.**",
         "items": [
-          "Non annoncé d’emblée : la page d’accueil propose un « essai gratuit », mais la version gratuite arrête à 15 secondes les exports agrandis, restaurés ou colorisés et ajoute une petite marque sur les exports vidéo et GIF (détails sous « Version gratuite, Pro et licence »).",
+          "Version gratuite : les exports agrandis, restaurés ou colorisés s’arrêtent à 15 secondes et les exports vidéo et GIF portent une petite marque ; Pro supprime les deux, et l’éditeur l’indique sur sa page d’accueil et sa page des tarifs (détails sous « Version gratuite, Pro et licence »).",
           "Windows : l’agrandissement par IA, le ralenti et les mouvements plus fluides exigent une carte graphique compatible Vulkan ; d’après la [page Windows](https://crispvideo.app/windows/) de l’éditeur, la plupart des PC depuis 2016 en ont une, et il conseille d’essayer d’abord la version gratuite.",
           "Mac : sous macOS 14, l’agrandissement prend environ 1,5 fois plus de temps que sous macOS 15 ou plus selon la mesure de l’éditeur, et Max pour la vidéo demande 48 GB de mémoire (voir « Configuration et limites »).",
-          "Motif de prudence : les conditions d’utilisation excluent l’usage comme preuve, et dans son propre test sur bandes, le modèle rapide 2× a dessiné des formes de type lettres sur 5 clips sur 13 (voir « Ce que l’IA peut mal faire »).",
+          "Conditions et résultat : les conditions d’utilisation excluent l’usage du résultat comme preuve, et dans son propre test sur bandes, le modèle rapide 2× de l’éditeur a dessiné des formes de type lettres sur 5 clips sur 13 ; vérifiez donc visages et textes en taille réelle (voir « Ce que l’IA peut mal faire »).",
           "Alternatives : [Topaz Video](/fr/power-local-llm/topaz-video-review) n’existe qu’en abonnement ; [Vapourkit](/fr/power-local-llm/vapourkit-review) est gratuit sur Windows et Linux."
         ],
         "note": "Lu le 29 décembre 2026."
@@ -1179,11 +1179,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Crisp Video: límite gratis de 15 s y la IA exige Vulkan",
-    "seoTitle": "Crisp Video: límite gratis de 15 s y la IA exige Vulkan",
-    "intro": "Crisp Video es una aplicación para Mac y Windows, del fabricante Kerr & Company LLC, que amplía hasta 4K, elimina el ruido y restaura vídeos con modelos de IA que se ejecutan en tu propio ordenador, y que además permite montar clips en una línea de tiempo. Según la [página de precios](https://crispvideo.app/pricing/) del fabricante, la versión gratuita corta a los 15 segundos las exportaciones mejoradas con IA y añade una marca pequeña a las exportaciones de vídeo; Pro cuesta 19 $ de pago único. En Windows, el ampliador con IA necesita una tarjeta gráfica compatible con Vulkan, según la [página de Windows](https://crispvideo.app/windows/) del fabricante; los demás PC reciben una ampliación normal, sin IA. El instalador actual de Windows es la versión 1.0.2637, y GitHub muestra los archivos de esa versión como subidos el 27 de diciembre de 2026. PromptQuorum leyó las páginas del fabricante el 29 de diciembre de 2026, pero no instaló ni ejecutó Crisp ni vio sus resultados.",
-    "metaDescription": "Reseña de Crisp Video: ampliador de vídeo con IA sin conexión para Mac y Windows. Exportaciones gratis con IA hasta 15 s, Vulkan en Windows, Pro 19 $.",
-    "twitterDescription": "Crisp Video amplía y restaura vídeos antiguos en tu propio Mac o PC. La versión gratuita corta las exportaciones con IA a los 15 segundos; Pro cuesta 19 $ una vez.",
+    "title": "Crisp Video: ampliador de vídeo con IA local para Mac y PC",
+    "seoTitle": "Crisp Video: ampliador de vídeo con IA local para Mac y PC",
+    "intro": "Crisp Video es una aplicación para Mac y Windows, del fabricante Kerr & Company LLC, que amplía hasta 4K, elimina el ruido y restaura vídeos con modelos de IA que se ejecutan en tu propio ordenador, y que además permite montar clips en una línea de tiempo. Según la [página de precios](https://crispvideo.app/pricing/) del fabricante, Pro cuesta 19 $ de pago único, y la versión gratuita exporta los vídeos mejorados con IA hasta 15 segundos por exportación con una marca pequeña; Pro elimina ambas cosas. En Windows, el ampliador con IA usa una tarjeta gráfica compatible con Vulkan, según la [página de Windows](https://crispvideo.app/windows/) del fabricante; los demás PC reciben una ampliación normal, sin IA. El instalador actual de Windows es la versión 1.0.2637, y GitHub muestra los archivos de esa versión como subidos el 27 de diciembre de 2026. PromptQuorum leyó las páginas del fabricante el 29 de diciembre de 2026, pero no instaló ni ejecutó Crisp ni vio sus resultados.",
+    "metaDescription": "Reseña de Crisp Video: ampliador de vídeo con IA local para Mac y Windows. Restaura imágenes antiguas hasta 4K, edita en línea de tiempo, Pro 19 $ una vez.",
+    "twitterDescription": "Crisp Video restaura y amplía vídeos antiguos hasta 4K en tu propio Mac o PC y edita clips en una línea de tiempo. Pro cuesta 19 $ una vez.",
     "audience": "Para quienes tienen vídeos antiguos o de baja resolución, buscan un ampliador sin conexión y quieren revisar antes el límite gratuito, el hardware y el precio.",
     "readTime": "7 min de lectura",
     "educationalLevel": "Beginner",
@@ -1208,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Video amplía hasta 4K, elimina el ruido y restaura vídeos sin conexión en tu propio Mac o PC con Windows; la versión gratuita corta las exportaciones con IA a los 15 segundos.** **En Windows, el ampliador con IA necesita una tarjeta gráfica compatible con Vulkan; sin ella solo obtienes una ampliación normal, sin IA.**",
+    "leadAnswerBlock": "**Crisp Video amplía hasta 4K, elimina el ruido y restaura vídeos con modelos de IA que se ejecutan en local en tu propio Mac o PC con Windows, y Pro es una compra única.** **La versión gratuita exporta vídeo mejorado hasta 15 segundos, y en Windows el ampliador con IA usa una tarjeta gráfica compatible con Vulkan.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿Funcionará Crisp Video en mi ordenador?",
@@ -1313,10 +1313,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar Crisp Video",
         "content": "**Revisa primero cuatro cosas: el límite de 15 segundos de la versión gratuita, tu controlador gráfico en Windows, la memoria que pide Max en Mac y la advertencia de las condiciones de uso sobre detalles inventados.**",
         "items": [
-          "Lo que no se dice de entrada: la página de inicio ofrece «probar gratis», pero la versión gratuita corta a los 15 segundos las exportaciones ampliadas, restauradas o coloreadas y añade una marca pequeña a las exportaciones de vídeo y GIF (detalles en «Versión gratuita, Pro y licencia»).",
+          "Versión gratuita: las exportaciones ampliadas, restauradas o coloreadas acaban a los 15 segundos y las de vídeo y GIF llevan una marca pequeña; Pro elimina ambas cosas, y el fabricante lo indica en su página de inicio y en la de precios (detalles en «Versión gratuita, Pro y licencia»).",
           "Windows: la ampliación con IA, la cámara lenta y el movimiento más fluido necesitan una tarjeta gráfica compatible con Vulkan; según la [página de Windows](https://crispvideo.app/windows/) del fabricante, la mayoría de los PC desde 2016 la tienen, y recomienda probar primero la versión gratuita.",
           "Mac: en macOS 14 la ampliación tarda aproximadamente 1,5 veces más que en macOS 15 o posterior, según la medición del propio fabricante, y Max para vídeo pide 48 GB de memoria (ver «Requisitos y límites»).",
-          "Motivo de cautela: las condiciones de uso excluyen el uso como prueba, y en su propio test con cintas el modelo rápido 2× dibujó formas parecidas a letras en 5 de 13 clips (ver «Lo que la IA puede hacer mal»).",
+          "Condiciones y resultado: las condiciones de uso excluyen el uso del resultado como prueba, y en su propio test con cintas el modelo rápido 2× del fabricante dibujó formas parecidas a letras en 5 de 13 clips; revisa por tanto caras y textos a tamaño completo (ver «Lo que la IA puede hacer mal»).",
           "Alternativas: [Topaz Video](/es/power-local-llm/topaz-video-review) solo se ofrece por suscripción; [Vapourkit](/es/power-local-llm/vapourkit-review) es gratuito para Windows y Linux."
         ],
         "note": "Consultado el 29 de diciembre de 2026."
@@ -1541,11 +1541,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Crisp Video: limite grátis de 15 s e IA exige Vulkan",
-    "seoTitle": "Crisp Video: limite grátis de 15 s e IA exige Vulkan",
-    "intro": "O Crisp Video é um app para Mac e Windows, da Kerr & Company LLC, que amplia até 4K, remove ruído e restaura vídeos com modelos de IA que rodam no seu próprio computador, e ainda permite montar clipes em uma linha do tempo. Segundo a [página de preços](https://crispvideo.app/pricing/) do fabricante, a versão grátis corta em 15 segundos as exportações melhoradas por IA e coloca uma marca pequena nas exportações de vídeo; o Pro custa US$ 19 em pagamento único. No Windows, o ampliador com IA precisa de uma placa de vídeo com suporte a Vulkan, de acordo com a [página do Windows](https://crispvideo.app/windows/) do fabricante; os demais PCs recebem uma ampliação comum, sem IA. O instalador atual do Windows é a versão 1.0.2637, e o GitHub mostra os arquivos dessa versão como enviados em 27 de dezembro de 2026. A PromptQuorum leu as páginas do fabricante em 29 de dezembro de 2026, mas não instalou nem executou o Crisp nem viu seus resultados.",
-    "metaDescription": "Análise do Crisp Video: ampliador de vídeo com IA offline para Mac e Windows. Exportações grátis com IA vão até 15 s, no Windows exige Vulkan, Pro US$ 19.",
-    "twitterDescription": "O Crisp Video amplia e restaura vídeos antigos no seu próprio Mac ou PC. A versão grátis corta as exportações com IA em 15 segundos; o Pro custa US$ 19 uma vez.",
+    "title": "Crisp Video: ampliador de vídeo com IA local para Mac e PC",
+    "seoTitle": "Crisp Video: ampliador de vídeo com IA local para Mac e PC",
+    "intro": "O Crisp Video é um app para Mac e Windows, da Kerr & Company LLC, que amplia até 4K, remove ruído e restaura vídeos com modelos de IA que rodam no seu próprio computador, e ainda permite montar clipes em uma linha do tempo. Segundo a [página de preços](https://crispvideo.app/pricing/) do fabricante, o Pro custa US$ 19 em pagamento único, e a versão grátis exporta vídeo melhorado por IA até 15 segundos por exportação, com uma marca pequena; o Pro remove as duas coisas. No Windows, o ampliador com IA usa uma placa de vídeo com suporte a Vulkan, de acordo com a [página do Windows](https://crispvideo.app/windows/) do fabricante; os demais PCs recebem uma ampliação comum, sem IA. O instalador atual do Windows é a versão 1.0.2637, e o GitHub mostra os arquivos dessa versão como enviados em 27 de dezembro de 2026. A PromptQuorum leu as páginas do fabricante em 29 de dezembro de 2026, mas não instalou nem executou o Crisp nem viu seus resultados.",
+    "metaDescription": "Análise do Crisp Video: ampliador de vídeo com IA local para Mac e Windows. Restaura imagens antigas até 4K, edita em linha do tempo, Pro: US$ 19 uma vez.",
+    "twitterDescription": "O Crisp Video restaura e amplia vídeos antigos até 4K no seu próprio Mac ou PC e edita clipes em uma linha do tempo. O Pro custa US$ 19 uma vez.",
     "audience": "Para quem tem vídeos antigos ou de baixa resolução, procura um ampliador offline e quer conferir antes o limite grátis, o hardware e o preço.",
     "readTime": "7 min de leitura",
     "educationalLevel": "Beginner",
@@ -1570,7 +1570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**O Crisp Video amplia até 4K, remove ruído e restaura vídeos offline no seu próprio Mac ou PC com Windows; a versão grátis corta as exportações com IA em 15 segundos.** **No Windows, o ampliador com IA precisa de uma placa de vídeo com suporte a Vulkan; sem ela você só recebe uma ampliação comum, sem IA.**",
+    "leadAnswerBlock": "**O Crisp Video amplia até 4K, remove ruído e restaura vídeos com modelos de IA que rodam localmente no seu próprio Mac ou PC com Windows, e o Pro é uma compra única.** **A versão grátis exporta vídeo melhorado até 15 segundos, e no Windows o ampliador com IA usa uma placa de vídeo com suporte a Vulkan.**",
     "quickAnswerTop": {
       "pt": {
         "question": "O Crisp Video vai rodar no meu computador?",
@@ -1675,10 +1675,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o Crisp Video",
         "content": "**Confira primeiro quatro pontos: o limite de 15 segundos da versão grátis, o driver de vídeo no Windows, a memória que o Max pede no Mac e o aviso dos termos de uso sobre detalhes inventados.**",
         "items": [
-          "O que não aparece de início: a página inicial oferece “teste grátis”, mas a versão grátis corta em 15 segundos as exportações ampliadas, restauradas ou coloridas e coloca uma marca pequena nas exportações de vídeo e GIF (detalhes em “Versão grátis, Pro e licença”).",
+          "Versão grátis: as exportações ampliadas, restauradas ou coloridas acabam em 15 segundos e as de vídeo e GIF levam uma marca pequena; o Pro remove as duas coisas, e o fabricante informa isso na página inicial e na de preços (detalhes em “Versão grátis, Pro e licença”).",
           "Windows: a ampliação com IA, a câmera lenta e o movimento mais suave exigem uma placa de vídeo com suporte a Vulkan; segundo a [página do Windows](https://crispvideo.app/windows/) do fabricante, a maioria dos PCs desde 2016 tem uma, e ele recomenda testar primeiro a versão grátis.",
           "Mac: no macOS 14 a ampliação leva cerca de 1,5 vez mais tempo do que no macOS 15 ou superior, segundo a medição do próprio fabricante, e o Max para vídeo pede 48 GB de memória (veja “Requisitos e limites”).",
-          "Motivo de cautela: os termos de uso excluem o uso como prova, e no teste próprio com fitas o modelo rápido 2× desenhou formas parecidas com letras em 5 de 13 clipes (veja “O que a IA pode errar”).",
+          "Termos e resultado: os termos de uso excluem o uso do resultado como prova, e no teste próprio com fitas o modelo rápido 2× do fabricante desenhou formas parecidas com letras em 5 de 13 clipes; por isso confira rostos e textos em tamanho real (veja “O que a IA pode errar”).",
           "Alternativas: o [Topaz Video](/pt/power-local-llm/topaz-video-review) só existe por assinatura; o [Vapourkit](/pt/power-local-llm/vapourkit-review) é grátis para Windows e Linux."
         ],
         "note": "Lido em 29 de dezembro de 2026."
@@ -1903,11 +1903,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Crisp Videoレビュー：無料15秒、AIはVulkan要",
-    "seoTitle": "Crisp Videoレビュー：無料15秒、AIはVulkan要",
-    "intro": "Crisp Videoは、Kerr & Company LLCが提供するMac・Windows向けのアプリです。お使いのパソコン上で動くAIモデルを使い、動画を4Kまで拡大し、ノイズを取り除き、修復します。クリップをタイムラインで編集することもできます。メーカーの[価格ページ](https://crispvideo.app/pricing/)によると、無料版ではAIで補正した書き出しが15秒で打ち切られ、動画の書き出しには小さなマークが入ります。Proは19ドルの買い切りです。Windowsでは、AI拡大にVulkan対応のグラフィックスが必要だと、メーカーの[Windowsページ](https://crispvideo.app/windows/)に書かれています。対応しないPCでは、AIを使わない通常の拡大になります。現在のWindows用インストーラーはバージョン1.0.2637で、GitHubではこのリリースのファイルが2026年12月27日にアップロードされています。PromptQuorumは2026年12月29日にメーカーのページを読みましたが、Crispのインストールも実行もしておらず、出力結果も見ていません。",
-    "metaDescription": "Crisp Videoレビュー：Mac・Windows向けのオフラインAI動画アップスケーラー。無料版のAI書き出しは15秒まで、WindowsのAIはVulkan必須、Proは19ドル。",
-    "twitterDescription": "Crisp Videoは古い動画をお使いのMacやPCで拡大・修復します。無料版はAI書き出しが15秒まで、Proは19ドルの買い切りです。",
+    "title": "Crisp Videoレビュー：ローカルAIで動画を4K拡大",
+    "seoTitle": "Crisp Videoレビュー：ローカルAIで動画を4K拡大",
+    "intro": "Crisp Videoは、Kerr & Company LLCが提供するMac・Windows向けのアプリです。お使いのパソコン上で動くAIモデルを使い、動画を4Kまで拡大し、ノイズを取り除き、修復します。クリップをタイムラインで編集することもできます。メーカーの[価格ページ](https://crispvideo.app/pricing/)によると、Proは19ドルの買い切りで、無料版はAIで補正した動画を1回の書き出しにつき15秒まで、小さなマーク付きで書き出せます。Proはその両方をなくします。Windowsでは、AI拡大にVulkan対応のグラフィックスを使うと、メーカーの[Windowsページ](https://crispvideo.app/windows/)に書かれています。対応しないPCでは、AIを使わない通常の拡大になります。現在のWindows用インストーラーはバージョン1.0.2637で、GitHubではこのリリースのファイルが2026年12月27日にアップロードされています。PromptQuorumは2026年12月29日にメーカーのページを読みましたが、Crispのインストールも実行もしておらず、出力結果も見ていません。",
+    "metaDescription": "Crisp Videoレビュー：Mac・Windows向けのローカルAI動画アップスケーラー。古い映像を4Kまで修復し、タイムラインで編集でき、Proは19ドルの買い切りです。",
+    "twitterDescription": "Crisp Videoは古い動画をお使いのMacやPCで4Kまで拡大・修復し、タイムラインで編集できます。Proは19ドルの買い切りです。",
     "audience": "古い動画や低解像度の動画があり、オフラインで使える拡大ツールを探していて、無料版の上限・ハードウェア・価格を先に確認したい方向けです。",
     "readTime": "7分で読める",
     "educationalLevel": "Beginner",
@@ -1932,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Videoは、お使いのMacまたはWindows PCの上で、動画を4Kまで拡大し、ノイズを取り除き、修復します。無料版ではAIによる書き出しが15秒で打ち切られます。** **WindowsのAI拡大にはVulkan対応のグラフィックスが必要で、ない場合はAIを使わない通常の拡大になります。**",
+    "leadAnswerBlock": "**Crisp Videoは、お使いのMacまたはWindows PC上で動くローカルのAIモデルで、動画を4Kまで拡大し、ノイズを取り除き、修復します。Proは買い切りです。** **無料版は補正した動画を15秒まで書き出せ、WindowsのAI拡大にはVulkan対応のグラフィックスを使います。**",
     "quickAnswerTop": {
       "ja": {
         "question": "Crisp Videoは自分のパソコンで動きますか？",
@@ -2037,10 +2037,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Crisp Videoを入れる前に",
         "content": "**最初に4点を確認してください。無料版の15秒の上限、Windowsのグラフィックスドライバー、MacでのMaxに必要なメモリ、そして作り出された細部に関する利用規約の警告です。**",
         "items": [
-          "最初には書かれていないこと：トップページは「無料で試す」とうたっていますが、無料版では拡大・修復・カラー化した書き出しが15秒で打ち切られ、動画とGIFの書き出しに小さなマークが入ります（詳しくは「無料版・Pro・ライセンス」）。",
+          "無料版：拡大・修復・カラー化した書き出しは15秒まで、動画とGIFの書き出しには小さなマークが入ります。Proは両方をなくし、メーカーはトップページと価格ページでこれを説明しています（詳しくは「無料版・Pro・ライセンス」）。",
           "Windows：AI拡大・スローモーション・なめらかな動きにはVulkan対応のグラフィックスが必要です。メーカーの[Windowsページ](https://crispvideo.app/windows/)によれば、2016年以降のほとんどのPCが対応しており、まず無料版で試すよう勧めています。",
           "Mac：メーカー自身の計測では、macOS 14での拡大はmacOS 15以降の約1.5倍の時間がかかり、動画のMaxには48GBのメモリが必要です（「動作条件と制限」を参照）。",
-          "注意する理由：利用規約は証拠としての利用を除外しており、メーカー自身のテープ映像のテストでは、高速な2×モデルが13本中5本のクリップで文字のような形を描きました（「AIが間違えうること」を参照）。",
+          "利用規約と出力：利用規約は出力を証拠として使うことを除外しており、メーカー自身のテープ映像のテストでは、高速な2×モデルが13本中5本のクリップで文字のような形を描きました。顔や文字は等倍で確認してください（「AIが間違えうること」を参照）。",
           "代替：[Topaz Video](/ja/power-local-llm/topaz-video-review)はサブスクリプション制のみです。[Vapourkit](/ja/power-local-llm/vapourkit-review)はWindowsとLinux向けの無料ツールです。"
         ],
         "note": "2026年12月29日に確認。"
@@ -2265,11 +2265,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Crisp Video评测：AI导出免费仅15秒，需Vulkan",
-    "seoTitle": "Crisp Video评测：AI导出免费仅15秒，需Vulkan",
-    "intro": "Crisp Video 是 Kerr & Company LLC 推出的 Mac 和 Windows 应用，用在你自己电脑上运行的 AI 模型把视频放大到 4K、降噪并修复，还能在时间线上剪辑片段。据厂商的[定价页面](https://crispvideo.app/pricing/)，免费版会把经 AI 增强的导出在 15 秒处截断，并在视频导出中加一个小标记；Pro 一次性收费 $19。在 Windows 上，AI 放大需要支持 Vulkan 的显卡，厂商的 [Windows 页面](https://crispvideo.app/windows/)是这样说明的；其他电脑只会得到不带 AI 的普通放大。当前的 Windows 安装包是 1.0.2637 版，GitHub 显示这一版本的文件于 2026 年 12 月 27 日上传。PromptQuorum 于 2026 年 12 月 29 日阅读了厂商页面，但没有安装或运行 Crisp，也没有查看它的输出效果。",
-    "metaDescription": "Crisp Video评测：适用于Mac和Windows的离线AI视频放大工具。免费版的AI导出限15秒，Windows上的AI需要Vulkan，Pro版$19一次性购买。",
-    "twitterDescription": "Crisp Video 在你自己的 Mac 或电脑上放大并修复旧视频。免费版的 AI 导出限 15 秒；Pro 一次性收费 $19。",
+    "title": "Crisp Video评测：Mac和PC的本地AI视频放大工具",
+    "seoTitle": "Crisp Video评测：Mac和PC的本地AI视频放大工具",
+    "intro": "Crisp Video 是 Kerr & Company LLC 推出的 Mac 和 Windows 应用，用在你自己电脑上运行的 AI 模型把视频放大到 4K、降噪并修复，还能在时间线上剪辑片段。据厂商的[定价页面](https://crispvideo.app/pricing/)，Pro 一次性收费 $19；免费版可把经 AI 增强的视频导出到每次 15 秒，并带一个小标记，Pro 两者都去掉。在 Windows 上，AI 放大使用支持 Vulkan 的显卡，厂商的 [Windows 页面](https://crispvideo.app/windows/)是这样说明的；其他电脑会得到不带 AI 的普通放大。当前的 Windows 安装包是 1.0.2637 版，GitHub 显示这一版本的文件于 2026 年 12 月 27 日上传。PromptQuorum 于 2026 年 12 月 29 日阅读了厂商页面，但没有安装或运行 Crisp，也没有查看它的输出效果。",
+    "metaDescription": "Crisp Video评测：适用于Mac和Windows的本地AI视频放大工具。可把老旧视频修复到4K，支持时间线剪辑，Pro版$19一次性购买。",
+    "twitterDescription": "Crisp Video 在你自己的 Mac 或电脑上把旧视频放大并修复到 4K，还能在时间线上剪辑片段。Pro 一次性收费 $19。",
     "audience": "适合手上有老旧或低分辨率视频、想找离线放大工具，并希望先弄清免费版上限、硬件要求和价格的读者。",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Beginner",
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Video 在你自己的 Mac 或 Windows 电脑上离线把视频放大到 4K、降噪并修复；免费版会把 AI 导出在 15 秒处截断。** **在 Windows 上，AI 放大需要支持 Vulkan 的显卡；没有的话，只能得到不带 AI 的普通放大。**",
+    "leadAnswerBlock": "**Crisp Video 用在你自己的 Mac 或 Windows 电脑上本地运行的 AI 模型，把视频放大到 4K、降噪并修复；Pro 为一次性购买。** **免费版可把增强后的视频导出到 15 秒，在 Windows 上 AI 放大使用支持 Vulkan 的显卡。**",
     "quickAnswerTop": {
       "zh": {
         "question": "Crisp Video 能在我的电脑上运行吗？",
@@ -2399,10 +2399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 Crisp Video 之前",
         "content": "**请先确认四件事：免费版的 15 秒上限、Windows 上的显卡驱动、Mac 上 Max 所需的内存，以及使用条款中关于虚构细节的警告。**",
         "items": [
-          "一开始没有讲明的：首页写着“免费试用”，但免费版会把放大、修复或上色后的导出在 15 秒处截断，并在视频和 GIF 导出中加一个小标记（详见“免费版、Pro 与许可证”）。",
+          "免费版：放大、修复或上色后的导出在 15 秒处截止，视频和 GIF 导出带一个小标记；Pro 两者都去掉，厂商在首页和定价页面都有说明（详见“免费版、Pro 与许可证”）。",
           "Windows：AI 放大、慢动作和更流畅的运动需要支持 Vulkan 的显卡；厂商的 [Windows 页面](https://crispvideo.app/windows/)称 2016 年以来的大多数电脑都具备，并建议先试用免费版。",
           "Mac：据厂商自己的测量，在 macOS 14 上放大耗时约为 macOS 15 或更高版本的 1.5 倍，视频版 Max 需要 48 GB 内存（见“运行要求与限制”）。",
-          "需要谨慎的原因：使用条款排除了作为证据的用途；在厂商自己的磁带测试中，快速的 2× 模型在 13 段素材里有 5 段画出了类似字母的形状（见“AI 可能出错的地方”）。",
+          "使用条款与输出：使用条款排除了把输出用作证据；在厂商自己的磁带测试中，快速的 2× 模型在 13 段素材里有 5 段画出了类似字母的形状，因此请用原始尺寸检查人脸和文字（见“AI 可能出错的地方”）。",
           "替代方案：[Topaz Video](/zh/power-local-llm/topaz-video-review) 仅提供订阅；[Vapourkit](/zh/power-local-llm/vapourkit-review) 在 Windows 和 Linux 上免费。"
         ],
         "note": "查阅于 2026 年 12 月 29 日。"
@@ -2627,11 +2627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "مراجعة Crisp Video: حد مجاني 15 ثانية وVulkan للذكاء",
-    "seoTitle": "مراجعة Crisp Video: حد مجاني 15 ثانية وVulkan للذكاء",
-    "intro": "Crisp Video تطبيق لنظامي Mac وWindows من شركة Kerr & Company LLC، يكبّر مقاطع الفيديو حتى 4K ويزيل الضوضاء ويرمّمها بنماذج ذكاء اصطناعي تعمل على حاسوبك أنت، ويتيح أيضًا تحرير المقاطع على خط زمني. بحسب [صفحة الأسعار](https://crispvideo.app/pricing/) لدى الجهة المطوّرة، تقطع النسخة المجانية عند 15 ثانية أي تصدير محسَّن بالذكاء الاصطناعي وتضيف علامة صغيرة على تصدير الفيديو؛ أما Pro فتكلّف 19 دولارًا مرة واحدة. وفي Windows يحتاج مكبّر الذكاء الاصطناعي إلى بطاقة رسومات تدعم Vulkan، كما تذكر [صفحة Windows](https://crispvideo.app/windows/) لدى الجهة المطوّرة؛ وتحصل الأجهزة الأخرى على تكبير عادي بلا ذكاء اصطناعي. مثبّت Windows الحالي هو الإصدار 1.0.2637، ويُظهر GitHub أن ملفات هذا الإصدار رُفعت في 27 ديسمبر 2026. قرأت PromptQuorum صفحات الجهة المطوّرة في 29 ديسمبر 2026، لكنها لم تثبّت Crisp ولم تشغّله ولم ترَ نتائجه.",
-    "metaDescription": "مراجعة Crisp Video: مكبّر فيديو بالذكاء الاصطناعي دون إنترنت لـ Mac وWindows. التصدير المجاني بالذكاء الاصطناعي حتى 15 ثانية، وPro بـ 19 دولارًا.",
-    "twitterDescription": "يكبّر Crisp Video مقاطع الفيديو القديمة ويرمّمها على جهاز Mac أو حاسوبك. تقطع النسخة المجانية تصدير الذكاء الاصطناعي عند 15 ثانية، وتكلّف Pro 19 دولارًا مرة واحدة.",
+    "title": "مراجعة Crisp Video: مكبّر فيديو بذكاء اصطناعي محلي",
+    "seoTitle": "مراجعة Crisp Video: مكبّر فيديو بذكاء اصطناعي محلي",
+    "intro": "Crisp Video تطبيق لنظامي Mac وWindows من شركة Kerr & Company LLC، يكبّر مقاطع الفيديو حتى 4K ويزيل الضوضاء ويرمّمها بنماذج ذكاء اصطناعي تعمل على حاسوبك أنت، ويتيح أيضًا تحرير المقاطع على خط زمني. بحسب [صفحة الأسعار](https://crispvideo.app/pricing/) لدى الجهة المطوّرة، تكلّف Pro 19 دولارًا مرة واحدة، وتصدّر النسخة المجانية الفيديو المحسَّن بالذكاء الاصطناعي حتى 15 ثانية لكل تصدير مع علامة صغيرة؛ وتزيل Pro الأمرين معًا. وفي Windows يستخدم مكبّر الذكاء الاصطناعي بطاقة رسومات تدعم Vulkan، كما تذكر [صفحة Windows](https://crispvideo.app/windows/) لدى الجهة المطوّرة؛ وتحصل الأجهزة الأخرى على تكبير عادي بلا ذكاء اصطناعي. مثبّت Windows الحالي هو الإصدار 1.0.2637، ويُظهر GitHub أن ملفات هذا الإصدار رُفعت في 27 ديسمبر 2026. قرأت PromptQuorum صفحات الجهة المطوّرة في 29 ديسمبر 2026، لكنها لم تثبّت Crisp ولم تشغّله ولم ترَ نتائجه.",
+    "metaDescription": "مراجعة Crisp Video: مكبّر فيديو بالذكاء الاصطناعي المحلي لـ Mac وWindows. يرمّم اللقطات القديمة حتى 4K ويحرّرها، وPro بـ 19 دولارًا مرة واحدة.",
+    "twitterDescription": "يرمّم Crisp Video مقاطع الفيديو القديمة ويكبّرها حتى 4K على جهاز Mac أو حاسوبك، ويحرّر المقاطع على خط زمني. وتكلّف Pro 19 دولارًا مرة واحدة.",
     "audience": "لمن لديهم مقاطع فيديو قديمة أو منخفضة الدقة، ويبحثون عن مكبّر يعمل دون إنترنت، ويريدون التحقق مسبقًا من حد النسخة المجانية والعتاد والسعر.",
     "readTime": "7 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2656,7 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**يكبّر Crisp Video مقاطع الفيديو حتى 4K ويزيل الضوضاء ويرمّمها دون إنترنت على جهاز Mac أو حاسوب Windows الخاص بك؛ وتقطع النسخة المجانية تصدير الذكاء الاصطناعي عند 15 ثانية.** **في Windows يحتاج مكبّر الذكاء الاصطناعي إلى بطاقة رسومات تدعم Vulkan؛ وبدونها تحصل على تكبير عادي بلا ذكاء اصطناعي فقط.**",
+    "leadAnswerBlock": "**يكبّر Crisp Video مقاطع الفيديو حتى 4K ويزيل الضوضاء ويرمّمها بنماذج ذكاء اصطناعي تعمل محليًا على جهاز Mac أو حاسوب Windows الخاص بك، وPro شراء لمرة واحدة.** **تصدّر النسخة المجانية الفيديو المحسَّن حتى 15 ثانية، وفي Windows يستخدم مكبّر الذكاء الاصطناعي بطاقة رسومات تدعم Vulkan.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل سيعمل Crisp Video على جهازي؟",
@@ -2761,10 +2761,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت Crisp Video",
         "content": "**تحقق أولًا من أربعة أمور: حد 15 ثانية في النسخة المجانية، وتعريف بطاقة الرسومات في Windows، والذاكرة التي يطلبها Max على Mac، وتحذير شروط الاستخدام من التفاصيل المختلقة.**",
         "items": [
-          "ما لا يُذكر من البداية: تعرض الصفحة الرئيسية «جرّب مجانًا»، لكن النسخة المجانية تقطع عند 15 ثانية التصدير المكبَّر أو المرمَّم أو الملوَّن، وتضيف علامة صغيرة على تصدير الفيديو وGIF (التفاصيل تحت «النسخة المجانية وPro والترخيص»).",
+          "النسخة المجانية: ينتهي التصدير المكبَّر أو المرمَّم أو الملوَّن عند 15 ثانية ويحمل تصدير الفيديو وGIF علامة صغيرة؛ وتزيل Pro الأمرين، وتذكر الجهة المطوّرة ذلك في صفحتيها الرئيسية والأسعار (التفاصيل تحت «النسخة المجانية وPro والترخيص»).",
           "Windows: يحتاج التكبير بالذكاء الاصطناعي والحركة البطيئة والحركة الأكثر سلاسة إلى بطاقة رسومات تدعم Vulkan؛ وبحسب [صفحة Windows](https://crispvideo.app/windows/) لدى الجهة المطوّرة تتوفر في معظم الأجهزة منذ 2016، وتنصح بتجربة النسخة المجانية أولًا.",
           "Mac: يستغرق التكبير على macOS 14 نحو 1.5 مرة ضعف الوقت على macOS 15 أو أحدث بحسب قياس الجهة المطوّرة نفسها، ويطلب Max للفيديو ذاكرة 48 GB (انظر «المتطلبات والقيود»).",
-          "سبب الحذر: تستبعد شروط الاستخدام الاستعمال كدليل، وفي اختبار الجهة المطوّرة نفسها على الأشرطة رسم النموذج السريع 2× أشكالًا تشبه الحروف في 5 مقاطع من أصل 13 (انظر «ما قد يخطئ فيه الذكاء الاصطناعي»).",
+          "الشروط والمخرجات: تستبعد شروط الاستخدام الاعتماد على المخرجات دليلًا، وفي اختبار الجهة المطوّرة نفسها على الأشرطة رسم النموذج السريع 2× أشكالًا تشبه الحروف في 5 مقاطع من أصل 13؛ لذا افحص الوجوه والنصوص بالحجم الكامل (انظر «ما قد يخطئ فيه الذكاء الاصطناعي»).",
           "البدائل: [Topaz Video](/ar/power-local-llm/topaz-video-review) متاح بالاشتراك فقط؛ و[Vapourkit](/ar/power-local-llm/vapourkit-review) مجاني لنظامي Windows وLinux."
         ],
         "note": "قُرئ في 29 ديسمبر 2026."
@@ -2989,11 +2989,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-29",
     "next_refresh_due": "2027-06-29",
     "theme": "Image & Video Generation",
-    "title": "Crisp Video 리뷰: 무료는 15초, AI는 Vulkan 필요",
-    "seoTitle": "Crisp Video 리뷰: 무료는 15초, AI는 Vulkan 필요",
-    "intro": "Crisp Video는 Kerr & Company LLC가 만든 Mac·Windows용 앱으로, 사용자의 컴퓨터에서 돌아가는 AI 모델로 영상을 4K까지 확대하고 노이즈를 줄이고 복원하며, 타임라인에서 클립을 편집할 수도 있습니다. 제작사의 [가격 페이지](https://crispvideo.app/pricing/)에 따르면 무료 버전은 AI로 보정한 내보내기를 15초에서 끊고 영상 내보내기에 작은 표시를 넣습니다. Pro는 $19 일회성 결제입니다. Windows에서는 AI 확대에 Vulkan을 지원하는 그래픽이 필요하다고 제작사의 [Windows 페이지](https://crispvideo.app/windows/)가 설명하며, 지원하지 않는 PC는 AI 없이 일반 확대만 합니다. 현재 Windows 설치 파일은 1.0.2637 버전이고, GitHub에는 이 버전의 파일이 2026년 12월 27일에 올라온 것으로 표시됩니다. PromptQuorum은 2026년 12월 29일에 제작사 페이지를 읽었으나 Crisp를 설치하거나 실행하지 않았고 결과물도 보지 않았습니다.",
-    "metaDescription": "Crisp Video 리뷰: Mac·Windows용 오프라인 AI 영상 확대 앱. 무료 AI 내보내기는 15초까지, Windows의 AI는 Vulkan 필요, Pro는 $19 일회성 결제입니다.",
-    "twitterDescription": "Crisp Video는 내 Mac이나 PC에서 오래된 영상을 확대하고 복원합니다. 무료 버전은 AI 내보내기가 15초까지이고, Pro는 $19 일회성입니다.",
+    "title": "Crisp Video 리뷰: Mac·PC용 로컬 AI 영상 확대 도구",
+    "seoTitle": "Crisp Video 리뷰: Mac·PC용 로컬 AI 영상 확대 도구",
+    "intro": "Crisp Video는 Kerr & Company LLC가 만든 Mac·Windows용 앱으로, 사용자의 컴퓨터에서 돌아가는 AI 모델로 영상을 4K까지 확대하고 노이즈를 줄이고 복원하며, 타임라인에서 클립을 편집할 수도 있습니다. 제작사의 [가격 페이지](https://crispvideo.app/pricing/)에 따르면 Pro는 $19 일회성 결제이고, 무료 버전은 AI로 보정한 영상을 내보내기당 15초까지 작은 표시와 함께 내보냅니다. Pro는 둘 다 없애 줍니다. Windows에서는 AI 확대에 Vulkan을 지원하는 그래픽을 쓴다고 제작사의 [Windows 페이지](https://crispvideo.app/windows/)가 설명하며, 지원하지 않는 PC는 AI 없이 일반 확대만 합니다. 현재 Windows 설치 파일은 1.0.2637 버전이고, GitHub에는 이 버전의 파일이 2026년 12월 27일에 올라온 것으로 표시됩니다. PromptQuorum은 2026년 12월 29일에 제작사 페이지를 읽었으나 Crisp를 설치하거나 실행하지 않았고 결과물도 보지 않았습니다.",
+    "metaDescription": "Crisp Video 리뷰: Mac·Windows용 로컬 AI 영상 확대 앱. 오래된 영상을 4K까지 복원하고 타임라인에서 편집하며, Pro는 $19 일회성 결제입니다.",
+    "twitterDescription": "Crisp Video는 내 Mac이나 PC에서 오래된 영상을 4K까지 확대·복원하고 타임라인에서 편집합니다. Pro는 $19 일회성입니다.",
     "audience": "오래되거나 해상도가 낮은 영상이 있고, 오프라인 확대 도구를 찾으며, 무료 버전의 한도와 하드웨어, 가격을 먼저 확인하고 싶은 분을 위한 글입니다.",
     "readTime": "7분 읽기",
     "educationalLevel": "Beginner",
@@ -3018,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Vulkan graphics",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**Crisp Video는 내 Mac이나 Windows PC에서 오프라인으로 영상을 4K까지 확대하고 노이즈를 줄이고 복원하며, 무료 버전은 AI 내보내기를 15초에서 끊습니다.** **Windows에서 AI 확대에는 Vulkan을 지원하는 그래픽이 필요하며, 없으면 AI 없는 일반 확대만 됩니다.**",
+    "leadAnswerBlock": "**Crisp Video는 내 Mac이나 Windows PC에서 로컬로 돌아가는 AI 모델로 영상을 4K까지 확대하고 노이즈를 줄이고 복원하며, Pro는 일회성 결제입니다.** **무료 버전은 보정한 영상을 15초까지 내보내고, Windows에서 AI 확대는 Vulkan을 지원하는 그래픽을 씁니다.**",
     "quickAnswerTop": {
       "ko": {
         "question": "Crisp Video는 내 컴퓨터에서 실행될까요?",
@@ -3123,10 +3123,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Crisp Video 설치 전 확인",
         "content": "**먼저 네 가지를 확인하세요. 무료 버전의 15초 한도, Windows의 그래픽 드라이버, Mac에서 Max가 요구하는 메모리, 그리고 지어낸 디테일에 관한 이용 약관의 경고입니다.**",
         "items": [
-          "처음에는 안 보이는 점: 첫 화면은 「무료로 체험」을 내세우지만, 무료 버전은 확대·복원·컬러화한 내보내기를 15초에서 끊고 영상과 GIF 내보내기에 작은 표시를 넣습니다(자세한 내용은 「무료 버전, Pro, 라이선스」).",
+          "무료 버전: 확대·복원·컬러화한 내보내기는 15초까지이며 영상과 GIF 내보내기에는 작은 표시가 들어갑니다. Pro는 둘 다 없애며, 제작사는 첫 화면과 가격 페이지에서 이를 밝힙니다(자세한 내용은 「무료 버전, Pro, 라이선스」).",
           "Windows: AI 확대, 슬로모션, 더 부드러운 움직임에는 Vulkan을 지원하는 그래픽이 필요합니다. 제작사의 [Windows 페이지](https://crispvideo.app/windows/)는 2016년 이후 대부분의 PC가 지원한다고 하며, 먼저 무료 버전으로 시험해 보라고 권합니다.",
           "Mac: 제작사의 자체 측정으로 macOS 14에서 확대는 macOS 15 이상보다 약 1.5배 오래 걸리며, 영상용 Max에는 48GB 메모리가 필요합니다(「요구 사항과 제한」 참고).",
-          "신중해야 하는 이유: 이용 약관은 증거로의 사용을 제외하고 있으며, 제작사가 직접 한 테이프 영상 테스트에서 빠른 2× 모델은 13개 클립 중 5개에 글자처럼 보이는 형태를 그렸습니다(「AI가 틀릴 수 있는 부분」 참고).",
+          "이용 약관과 출력물: 이용 약관은 출력물을 증거로 쓰는 것을 제외하고 있으며, 제작사가 직접 한 테이프 영상 테스트에서 빠른 2× 모델은 13개 클립 중 5개에 글자처럼 보이는 형태를 그렸습니다. 얼굴과 글자는 원래 크기로 확인하세요(「AI가 틀릴 수 있는 부분」 참고).",
           "대안: [Topaz Video](/ko/power-local-llm/topaz-video-review)는 구독형만 있고, [Vapourkit](/ko/power-local-llm/vapourkit-review)는 Windows와 Linux용 무료 도구입니다."
         ],
         "note": "2026년 12월 29일 확인."

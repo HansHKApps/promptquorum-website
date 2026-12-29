@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de montage vidéo avec IA locale pour Mac : 8 choix pour sous-titres, clips et agrandissement',
+  title: 'Meilleures applications de montage vidéo avec IA locale pour Mac : 9 choix pour sous-titres, clips et agrandissement',
   seoTitle: 'Meilleures applis de montage vidéo à IA locale pour Mac',
-  metaDescription: 'Huit applis de montage vidéo pour Mac à IA locale (sous-titres, clips, agrandissement) : Shotcut, Kdenlive, DaVinci Resolve Studio. Puce, prix, licence.',
-  twitterDescription: 'Quelle application de montage vidéo choisir sur Mac ? Huit applications pour sous-titres, clips courts et agrandissement avec une IA locale, selon la version de macOS, la puce et le prix, avec les informations des fiches.',
-  intro: 'Huit applications couvrent les principales façons de couper, sous-titrer et améliorer une vidéo avec une IA locale sur un Mac : {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video} et {app:videoproc-converter-ai}. Cette liste ne concerne que le Mac : elle regarde donc les versions de macOS, Apple silicon et Intel, ainsi que la façon d’installer chaque application ; pour tous les systèmes, consultez la [liste de montage vidéo tous appareils](/power-local-llm/best-local-ai-video-editing-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final reprend les {N} applications Mac étiquetées montage vidéo.',
+  metaDescription: 'Neuf applis de montage vidéo pour Mac à IA locale (sous-titres, clips, agrandissement) : Shotcut, Kdenlive, DaVinci Resolve Studio. Puce, prix, licence.',
+  twitterDescription: 'Quelle application de montage vidéo choisir sur Mac ? Neuf applications pour sous-titres, clips courts et agrandissement avec une IA locale, selon la version de macOS, la puce et le prix, avec les informations des fiches.',
+  intro: 'Neuf applications couvrent les principales façons de couper, sous-titrer et améliorer une vidéo avec une IA locale sur un Mac : {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} et {app:videoproc-converter-ai}. Cette liste ne concerne que le Mac : elle regarde donc les versions de macOS, Apple silicon et Intel, ainsi que la façon d’installer chaque application ; pour tous les systèmes, consultez la [liste de montage vidéo tous appareils](/power-local-llm/best-local-ai-video-editing-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final reprend les {N} applications Mac étiquetées montage vidéo.',
   audience: 'Les utilisateurs de Mac qui veulent couper, sous-titrer, découper en clips ou agrandir des vidéos avec une IA locale et cherchent une application adaptée à leur puce, à leur version de macOS et à leur budget',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de montage vidéo avec IA locale pour Mac',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de montage vidéo pour Mac choisies selon la version macOS, la puce, le prix et la tâche ; le prix, les plateformes et la licence viennent de la fiche de chaque application dans le répertoire.',
+    one: 'Neuf applications de montage vidéo pour Mac choisies selon la version macOS, la puce, le prix et la tâche ; le prix, les plateformes et la licence viennent de la fiche de chaque application dans le répertoire.',
     plain: 'Le montage vidéo désigne ici le fait de couper des images, d’ajouter des sous-titres, de créer des clips courts et d’améliorer la qualité. « Local » signifie que l’application fait ce travail sur votre propre Mac au lieu de passer par un service web. Certaines applications proposent aussi des modèles cloud ou un rendu cloud ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Éditeurs gratuits avec sous-titres par reconnaissance vocale : {app:shotcut} (version macOS universelle) et {app:kdenlive} (installeurs Apple silicon et Intel).',
       'Suite payante optimisée pour Apple silicon selon l’éditeur : {app:davinci-resolve-studio}. Outils d’amélioration payants : {app:topaz-video} et {app:videoproc-converter-ai}.',
+      'Restaurer de vieilles vidéos à prix unique : {app:crisp-video} (Apple silicon, version gratuite à essayer).',
       'Longue vidéo en clips : {app:autoclip}. Enregistrements d’écran : {app:openscreen}. Éditeur qui fonctionne avec un agent de code dans le cloud auquel vous vous connectez vous-même : {app:baocut}.',
       'Vérifiez d’abord votre puce : l’application de bureau d’AutoClip et les paquets de BaoCut visent Apple silicon.',
       'Créer une nouvelle vidéo à partir d’une consigne texte est une autre tâche ; voir la liste sur la génération de vidéo dans « À lire aussi ».',
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Tutoriels et démonstrations de produit enregistrés sur votre Mac :** {app:openscreen}.',
       '**Un éditeur qui fonctionne avec un agent de code dans le cloud (Claude Code ou Codex CLI) auquel vous vous connectez vous-même, avec des options de transcription locale :** {app:baocut}.',
       '**Des images plus nettes, plus grandes ou plus fluides :** {app:topaz-video} ou {app:videoproc-converter-ai}, et {app:the-anime-scripter} pour les vidéos d’animation sur Apple silicon.',
+      '**Restaurer des vidéos anciennes ou de faible résolution à prix unique :** {app:crisp-video} (Apple silicon avec macOS 14 ou plus récent, version gratuite à essayer).',
       '**Un autre système ou une autre condition :** les listes de montage vidéo pour [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) et pour le [libre](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
@@ -98,6 +100,13 @@ export const copy: ListCopy = {
       skip: 'Passez votre chemin si vous voulez un outil gratuit ou ne voulez pas d’abonnement. La [page de configuration requise de l’éditeur](https://docs.topazlabs.com/topaz-video/system-requirements) indique, comme minimum pour un Mac, macOS 13, un processeur de la série M et 16 GB de RAM, et précise que les Mac à processeur Intel ne sont pas pris en charge pour le moment.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Agrandissement et restauration à prix unique pour Mac',
+      bestFor: 'Restaurer de vieilles vidéos, prix unique',
+      why: '**Crisp Video est une application de bureau qui agrandit, débruite et restaure des vidéos avec des modèles d’IA sur votre Mac, et monte des clips sur une timeline.** [Le site de l’éditeur](https://crispvideo.app/) indique une puce Apple silicon (M1 ou plus récente) avec macOS 14 ou plus récent, l’agrandissement avec Real-ESRGAN, le ralenti et les mouvements plus fluides avec RIFE, la réparation des poussières, un mode génératif Max et une version gratuite sans compte, et sa [page des tarifs](https://crispvideo.app/pricing/) décrit Pro comme un achat unique.',
+      skip: 'Passez votre chemin si vous avez un Mac Intel ou voulez un outil entièrement gratuit : l’éditeur exige une puce Apple silicon, et selon sa page [gratuit ou Pro](https://crispvideo.app/free-vs-pro/), la version gratuite arrête les vidéos améliorées par IA à 15 secondes par export et ajoute une petite marque. Max demande 48 Go de mémoire pour la vidéo et 16 Go pour les photos.',
+    },
+    {
       slug: 'videoproc-converter-ai',
       role: 'Outil d’amélioration et convertisseur payant, avec essai gratuit',
       bestFor: 'Agrandissement, images plus fluides, conversion',
@@ -106,7 +115,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Quelle est la meilleure application de montage vidéo à IA locale sur Mac ?', a: 'Cela dépend de votre puce et de la tâche. Shotcut et Kdenlive sont les éditeurs gratuits avec sous-titres par reconnaissance vocale, DaVinci Resolve Studio est la suite payante que l’éditeur dit optimisée pour Apple silicon, AutoClip crée des clips sous-titrés sur Apple silicon, et Topaz Video ou VideoProc Converter AI améliorent les images. Les choix ci-dessus donnent la raison de chacun.' },
       { q: 'Lesquelles de ces applications de montage fonctionnent sur un Mac Intel ?', a: 'Selon les éditeurs, Kdenlive propose un installeur Intel, Shotcut indique une version macOS universelle et le README de Concat mentionne des versions Intel. L’application de bureau d’AutoClip et les paquets de BaoCut visent Apple silicon ; pour les autres choix, ouvrez la page de l’éditeur et vérifiez votre puce.' },
-      { q: 'Lesquelles de ces applications de montage pour Mac sont gratuites ?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut et OpenScreen sont listées comme gratuites ; la licence de BaoCut est « source-available », pas open source. DaVinci Resolve Studio, Topaz Video et VideoProc Converter AI sont payantes, et VideoProc propose un essai gratuit. Consultez chaque avis pour les éventuelles parties payantes facultatives.' },
+      { q: 'Lesquelles de ces applications de montage pour Mac sont gratuites ?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut et OpenScreen sont listées comme gratuites ; la licence de BaoCut est « source-available », pas open source. DaVinci Resolve Studio, Topaz Video et VideoProc Converter AI sont payantes, et VideoProc propose un essai gratuit. Consultez chaque avis pour les éventuelles parties payantes facultatives. Crisp Video propose une version gratuite et un Pro payant à achat unique.' },
       { q: 'Le montage vidéo à IA locale sur Mac demande-t-il Internet ?', a: 'En général une fois : les applications téléchargent des modèles vocaux, et parfois d’autres fichiers, au premier lancement ; ensuite, les étapes locales peuvent fonctionner sans connexion. La colonne « Exécution » indique Local ou Hybride, et une application hybride peut aussi utiliser des services en ligne. Pour vérifier votre propre installation, coupez le Wi-Fi après le téléchargement et lancez une tâche.' },
       { q: 'Final Cut Pro, iMovie ou CapCut figurent-ils dans cette liste ?', a: 'Non. Cette liste couvre les applications qui ont un avis PromptQuorum dans le répertoire ; les éditeurs d’Apple et CapCut n’en ont pas, donc PromptQuorum n’a pas d’informations sur eux et ne les compare pas.' },
       { q: 'Comment savoir si l’IA d’un éditeur s’exécute sur mon Mac ou dans le cloud ?', a: 'Lisez la page de l’éditeur et la colonne « Exécution », puis testez. Un compteur de crédits ou une connexion à un compte pour une étape d’IA est un indice à vérifier, comme la [page de Topaz Video](https://www.topazlabs.com/topaz-video) qui décrit des crédits pour son mode cloud ; une étape qui s’arrête quand le Wi-Fi est coupé a besoin d’une connexion.' },

@@ -1,34 +1,35 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 동영상 편집 앱 추천 8선: 컷 편집·자막·업스케일',
-  seoTitle: '로컬 AI 동영상 편집 앱 추천 8선: 컷 편집·자막·업스케일',
-  metaDescription: '내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 8가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.',
-  twitterDescription: '로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 할까요? 컷 편집, 자막, 숏폼 클립, 업스케일 용도별로 8가지를 앱 기록의 가격과 라이선스와 함께 소개합니다.',
-  intro: '컷 편집, 자막 생성, 화질 정리, 업스케일을 내 컴퓨터의 로컬 AI로 처리하는 방법은 다음 8개 앱으로 대부분 해결됩니다: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:davinci-resolve-studio}. 이 목록은 운영체제, 그래픽카드, 작업 종류에 맞는 앱을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 동영상 편집 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일',
+  seoTitle: '로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일',
+  metaDescription: '내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 9가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.',
+  twitterDescription: '로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 할까요? 컷 편집, 자막, 숏폼 클립, 업스케일 용도별로 9가지를 앱 기록의 가격과 라이선스와 함께 소개합니다.',
+  intro: '컷 편집, 자막 생성, 화질 정리, 업스케일을 내 컴퓨터의 로컬 AI로 처리하는 방법은 다음 9개 앱으로 대부분 해결됩니다: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video}, {app:davinci-resolve-studio}. 이 목록은 운영체제, 그래픽카드, 작업 종류에 맞는 앱을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 동영상 편집 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
   audience: '내 컴퓨터에서 동영상을 컷 편집하거나 자막을 넣거나 화질을 정리하거나 업스케일하고 싶고, 운영체제와 그래픽카드와 예산에 맞는 앱이 필요한 분',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 동영상 편집 앱',
   targetKeywords: ['로컬 ai 동영상 편집', '오프라인 ai 영상 편집 프로그램', '무료 ai 영상 편집 프로그램', '오픈소스 영상 편집 프로그램', '영상 업스케일 무료', '영상 자동 자막 오프라인', '긴 영상 숏츠 자동 편집', '영상 화질 개선 프로그램'],
-  leadAnswerBlock: '**작업에 따라 고르십시오. 컴퓨터에서 컷 편집과 자막을 하려면 Kdenlive(무료)나 Concat(무료, Android도 지원)부터 시작하십시오. 긴 영상을 자막 있는 클립으로 만들려면 AutoClip, Windows와 Linux에서 무료 업스케일은 Vapourkit입니다. 유료 선택지는 DaVinci Resolve Studio와 Topaz Video입니다.**',
+  leadAnswerBlock: '**작업에 따라 고르십시오. 컴퓨터에서 컷 편집과 자막을 하려면 Kdenlive(무료)나 Concat(무료, Android도 지원)부터 시작하십시오. 긴 영상을 자막 있는 클립으로 만들려면 AutoClip, Windows와 Linux에서 무료 업스케일은 Vapourkit입니다. 유료 선택지는 DaVinci Resolve Studio, Topaz Video, Crisp Video입니다.**',
   quickAnswer: {
     question: '내 컴퓨터에서 로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 합니까?',
     answer: '작업 종류와 그래픽카드에 따라 다릅니다. Kdenlive와 Concat은 로컬에서 자막을 만드는 무료 편집기이고, AutoClip은 긴 영상에서 짧은 클립을 만들며, Vapourkit와 Topaz Video는 영상을 업스케일하고 정리합니다. DaVinci Resolve Studio는 Neural Engine 도구를 갖춘 유료 스위트입니다.',
     bullets: [
       'Windows, macOS, Linux용 무료 편집기: Kdenlive. Android에서도 실행되는 무료 편집기: Concat.',
       '긴 영상을 자막 있는 짧은 클립으로: AutoClip. 로컬 자막이 있는 화면 녹화: OpenScreen.',
-      '영상 업스케일 또는 복원: Vapourkit(무료, Windows와 Linux), FrameShift(무료, Windows), Topaz Video(유료, Windows와 Mac).',
+      '영상 업스케일 또는 복원: Vapourkit(무료, Windows와 Linux), FrameShift(무료, Windows), Topaz Video(유료, Windows와 Mac). 오래된 영상을 한 번 결제 가격으로 복원: Crisp Video(Windows와 Mac).',
       '색 보정, 오디오, Neural Engine 도구를 한 스위트에서: DaVinci Resolve Studio(유료).',
     ],
   },
   tldr: {
     title: '핵심 내용',
-    one: '동영상 편집 앱 8개를 작업과 플랫폼에 따라 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '동영상 편집 앱 9개를 작업과 플랫폼에 따라 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '여기서 동영상 편집은 영상 컷 편집, 자막 추가, 화질 정리, 업스케일을 뜻합니다. "로컬"은 웹 서비스로 보내지 않고 내 컴퓨터에서 앱이 직접 작업한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 제공하는 앱도 있으니 "실행 방식" 열을 확인하십시오.',
     items: [
       '타임라인이 있는 무료 편집기: {app:kdenlive}(Windows, macOS, Linux)와 {app:concat}(Android도 지원).',
       '긴 영상을 자막 있는 클립으로: {app:autoclip}. 로컬 자막이 있는 화면 녹화: {app:openscreen}.',
       '업스케일과 화질 정리: {app:vapourkit}(무료), {app:frameshift}(무료, Windows), {app:topaz-video}(유료).',
+      '오래된 영상을 한 번 결제 가격으로 복원: {app:crisp-video}(Windows와 Mac, 무료 버전으로 체험 가능).',
       'Neural Engine 도구를 갖춘 종합 스위트: {app:davinci-resolve-studio}(유료).',
       '텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. "관련 글"의 이미지·영상 가이드를 참고하십시오.',
     ],
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**긴 녹화를 자막 있는 클립으로 자르기:** {app:autoclip}.',
       '**로컬 자막이 있는 화면 녹화와 제품 데모:** {app:openscreen}.',
       '**업스케일과 화질 정리:** {app:vapourkit}(무료, Windows와 Linux), {app:frameshift}(무료, Windows, 우클릭 메뉴), {app:topaz-video}(유료, Windows와 Mac).',
+      '**오래된 영상이나 저해상도 영상을 한 번 결제 가격으로 복원:** {app:crisp-video}(Windows와 Mac, 무료 버전으로 체험 가능).',
       '**Neural Engine 도구를 갖춘 색 보정·오디오·편집용 유료 스위트:** {app:davinci-resolve-studio}.',
       '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-video-editing-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
@@ -97,6 +99,13 @@ export const copy: ListCopy = {
       skip: '무료 도구를 원하거나 구독을 원하지 않는다면 건너뛰십시오. Vapourkit와 FrameShift는 비용 없이 업스케일할 수 있습니다. 영상이 내 컴퓨터에 머물러야 한다면 로컬 렌더링을 고르십시오. 개발사 페이지는 클라우드 렌더링을 하나의 선택지로 소개합니다.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Mac·Windows용 한 번 결제 영상 확대·복원 앱',
+      bestFor: '오래된 영상 복원, 한 번 결제 가격',
+      why: '**Crisp Video는 내 컴퓨터에서 AI 모델로 영상을 확대하고 노이즈를 줄이고 복원하며 타임라인에서 클립도 편집하는 Mac·Windows용 데스크톱 앱입니다.** [개발사 사이트](https://crispvideo.app/)에는 Real-ESRGAN 기반 확대, RIFE 기반 슬로모션과 더 부드러운 움직임, 먼지 제거, Mac 전용 생성형 Max 모드, 계정이 필요 없는 무료 버전이 나와 있고, [가격 페이지](https://crispvideo.app/pricing/)는 Pro를 한 번 결제하는 구매로 설명합니다.',
+      skip: '완전히 무료인 도구가 필요하다면 건너뛰십시오. 개발사의 [무료와 Pro 비교 페이지](https://crispvideo.app/free-vs-pro/)에 따르면 무료 버전은 AI로 개선한 영상을 내보내기 1회당 15초에서 멈추고 작은 표시를 넣으며, [Windows 페이지](https://crispvideo.app/windows/)에 따르면 Windows에서는 AI 확대에 Vulkan을 지원하는 그래픽이 필요합니다. Max는 Mac 전용이며 영상에는 48 GB 메모리가 필요합니다.',
+    },
+    {
       slug: 'davinci-resolve-studio',
       role: 'Neural Engine 도구를 갖춘 유료 스위트',
       bestFor: '색 보정, 오디오, AI 도구를 한 곳에서',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -146,8 +155,8 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '로컬 AI 동영상 편집 앱 중 가장 좋은 것은 무엇입니까?', a: '작업에 따라 다릅니다. 컴퓨터에서 무료로 컷 편집과 자막을 하려면 Kdenlive나 Concat, 긴 영상에서 짧은 클립을 만들려면 AutoClip, 업스케일은 무료인 Vapourkit나 유료인 Topaz Video, Neural Engine 도구를 갖춘 유료 스위트는 DaVinci Resolve Studio입니다.' },
-      { q: '이 앱들 중 무료인 것은 무엇입니까?', a: 'Kdenlive, Concat, AutoClip, OpenScreen, FrameShift, Vapourkit가 무료로 등록되어 있습니다. Topaz Video와 DaVinci Resolve Studio는 유료입니다. 선택 사항인 유료 부분과 상업적 사용을 제한하는 모델 라이선스는 각 앱의 리뷰에서 확인하십시오.' },
-      { q: 'Mac에서 쓸 수 있는 앱은 무엇입니까?', a: 'Kdenlive, Concat, OpenScreen, Topaz Video, DaVinci Resolve Studio가 macOS를 지원하며, AutoClip의 README에는 Apple silicon Mac이 나와 있습니다. Vapourkit와 FrameShift는 macOS 버전을 명시하지 않습니다. 끝의 표에서 태그가 붙은 모든 앱의 플랫폼을 볼 수 있습니다.' },
+      { q: '이 앱들 중 무료인 것은 무엇입니까?', a: 'Kdenlive, Concat, AutoClip, OpenScreen, FrameShift, Vapourkit가 무료로 등록되어 있습니다. Topaz Video와 DaVinci Resolve Studio는 유료입니다. 선택 사항인 유료 부분과 상업적 사용을 제한하는 모델 라이선스는 각 앱의 리뷰에서 확인하십시오. Crisp Video에는 무료 버전과 한 번 결제하는 유료 Pro가 있습니다.' },
+      { q: 'Mac에서 쓸 수 있는 앱은 무엇입니까?', a: 'Kdenlive, Concat, OpenScreen, Topaz Video, DaVinci Resolve Studio가 macOS를 지원하며, AutoClip의 README에는 Apple silicon Mac이 나와 있습니다. Vapourkit와 FrameShift는 macOS 버전을 명시하지 않습니다. 끝의 표에서 태그가 붙은 모든 앱의 플랫폼을 볼 수 있습니다. Crisp Video도 macOS를 지원하며, Apple silicon과 macOS 14 이상이 필요합니다.' },
       { q: '동영상에 자막을 넣을 수 있는 앱은 무엇입니까?', a: 'Kdenlive 문서에는 VOSK와 Whisper가 나와 있고, Concat의 README에는 내 컴퓨터에서 생성되는 자동 자막이, AutoClip에는 클립에 입히는 자막이 설명되어 있습니다. OpenScreen 문서에는 whisper.cpp로 로컬에서 만드는 자막이, FrameShift의 README에는 로컬 Whisper로 만드는 자막 파일이 설명되어 있습니다. 자세한 내용은 각 앱의 리뷰를 보십시오.' },
       { q: '영상을 업스케일하거나 화질을 정리하는 앱은 무엇입니까?', a: 'Vapourkit와 FrameShift는 무료이며 내 컴퓨터의 AI 모델로 영상을 업스케일합니다. Topaz Video는 업스케일, 노이즈 제거, 보간을 소개하고, DaVinci Resolve Studio는 Neural Engine 도구 중 하나로 Super Scale을 소개합니다. 이 기능들은 각 개발사의 페이지에 설명되어 있으며 PromptQuorum은 결과를 비교하지 않았습니다.' },
       { q: '동영상 편집기와 동영상 생성기는 같은 것입니까?', a: '아닙니다. 편집기는 이미 가진 영상을 다루고, 생성기는 텍스트나 이미지 프롬프트로 새 클립을 만듭니다. 생성 쪽에는 별도의 가이드와 목록이 있으며 "관련 글"에 링크되어 있습니다.' },

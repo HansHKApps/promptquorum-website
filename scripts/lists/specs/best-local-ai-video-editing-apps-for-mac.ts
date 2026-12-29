@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-video-editing-apps-for-mac/ko'
 // Picks chosen for the Mac: macOS build and chip (Apple silicon, Intel, universal), install route, price model and where the AI runs; each checked on the maker's own page on 2026-12-26.
 // Windows-only and Windows/Linux-only apps (FrameShift, Vapourkit) are left out; Concat and The Anime Scripter appear in "which" only. Generators and render frameworks are excluded from the table.
 export const en: ListCopy = {
-  title: 'Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling',
-  seoTitle: 'Best Local AI Video Editing Apps for Mac: 8 Picks to Try',
-  metaDescription: 'Eight Mac video editing apps with local AI for captions, clips and upscaling: Shotcut, Kdenlive, DaVinci Resolve Studio, BaoCut. Chip, price, licence.',
-  twitterDescription: 'Which video editing app should you pick on a Mac? Eight apps for captions, short clips and upscaling with local AI, by macOS build, chip and price, with facts from the app records.',
-  intro: 'Eight apps cover the main ways to cut, caption and enhance video with local AI on a Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video} and {app:videoproc-converter-ai}. This list is for the Mac only, so it looks at macOS builds, Apple silicon and Intel, and the way each app installs; for every operating system see the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged video editing.',
+  title: 'Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling',
+  seoTitle: 'Best Local AI Video Editing Apps for Mac: 9 Picks to Try',
+  metaDescription: 'Nine Mac video editing apps with local AI for captions, clips and upscaling: Shotcut, Kdenlive, DaVinci Resolve Studio, BaoCut. Chip, price, licence.',
+  twitterDescription: 'Which video editing app should you pick on a Mac? Nine apps for captions, short clips and upscaling with local AI, by macOS build, chip and price, with facts from the app records.',
+  intro: 'Nine apps cover the main ways to cut, caption and enhance video with local AI on a Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} and {app:videoproc-converter-ai}. This list is for the Mac only, so it looks at macOS builds, Apple silicon and Intel, and the way each app installs; for every operating system see the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged video editing.',
   audience: 'Mac users who want to cut, caption, clip or upscale video with local AI and need an app that fits their chip, macOS version and budget',
   readTime: '8 min read',
   primaryTerm: 'local ai video editing apps for mac',
@@ -35,11 +35,12 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight Mac video editing apps are picked by macOS build, chip, price and job, with platforms, price and licence read from each app’s directory record.',
+    one: 'Nine Mac video editing apps are picked by macOS build, chip, price and job, with platforms, price and licence read from each app’s directory record.',
     plain: 'Video editing here means cutting footage, adding captions, making short clips and enhancing quality. “Local” means the app does that work on your own Mac instead of a web service. Some apps also offer cloud models or cloud rendering, so check the Runs column.',
     items: [
       'Free editors with speech-to-text subtitles: {app:shotcut} (universal macOS build) and {app:kdenlive} (Apple silicon and Intel installers).',
       'Paid suite its maker describes as optimized for Apple silicon: {app:davinci-resolve-studio}. Paid enhancers: {app:topaz-video} and {app:videoproc-converter-ai}.',
+      'Restoring old video for a one-time price: {app:crisp-video} (Apple silicon, free copy to try).',
       'Long video into clips: {app:autoclip}. Screen recordings: {app:openscreen}. An editor that works with a cloud coding agent you sign in to yourself: {app:baocut}.',
       'Check your chip first: AutoClip’s desktop app and BaoCut’s packages target Apple silicon.',
       'Making a new video from a text prompt is a different job; see the generation list under Related Reading.',
@@ -55,6 +56,7 @@ export const en: ListCopy = {
       '**Tutorials and product demos recorded on your Mac:** {app:openscreen}.',
       '**An editor that works with a cloud coding agent you sign in to yourself (Claude Code or Codex CLI), with local transcription options:** {app:baocut}.',
       '**Sharper, larger or smoother footage:** {app:topaz-video} or {app:videoproc-converter-ai}, and {app:the-anime-scripter} for anime footage on Apple silicon.',
+      '**Restoring old or low-resolution video for a one-time price:** {app:crisp-video} (Apple silicon with macOS 14 or later, free copy to try).',
       '**Another operating system or condition:** the [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [open-source](/power-local-llm/best-local-ai-video-editing-apps-open-source) video editing lists.',
     ],
   },
@@ -109,6 +111,13 @@ export const en: ListCopy = {
       skip: 'Skip it if you want a free tool or do not want a subscription. The maker’s [system requirements page](https://docs.topazlabs.com/topaz-video/system-requirements) lists macOS 13, an M-series processor and 16 GB RAM as the Mac minimum and says Intel-based Macs are not currently supported.',
     },
     {
+      slug: 'crisp-video',
+      role: 'Pay-Once Video Upscaler and Restorer for Mac',
+      bestFor: 'Restoring old video, one-time price',
+      why: '**Crisp Video is a desktop app that upscales, denoises and restores video with AI models on your Mac, and edits clips on a timeline.** [The maker’s site](https://crispvideo.app/) lists Apple silicon (M1 or later) with macOS 14 or later, upscaling with Real-ESRGAN, slow motion and smooth motion with RIFE, dust repair, a generative Max mode and a free copy that needs no account, and its [pricing page](https://crispvideo.app/pricing/) describes Pro as a one-time purchase.',
+      skip: 'Skip it if you have an Intel Mac or need a fully free tool: the maker lists Apple silicon as required, and its [free vs Pro page](https://crispvideo.app/free-vs-pro/) says the free copy stops AI-enhanced video at 15 seconds per export and adds a small mark. The maker lists Max as needing 48 GB of memory for video and 16 GB for photos.',
+    },
+    {
       slug: 'videoproc-converter-ai',
       role: 'Paid Enhancer and Converter With a Free Trial',
       bestFor: 'Upscaling, smoother frames, conversion',
@@ -117,7 +126,7 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -160,7 +169,7 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best local AI video editing app for Mac?', a: 'It depends on your chip and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite the maker says is optimized for Apple silicon, AutoClip makes captioned clips on Apple silicon, and Topaz Video or VideoProc Converter AI enhance footage. The picks above give the reason for each.' },
       { q: 'Which of these video editing apps run on an Intel Mac?', a: 'According to the makers, Kdenlive has an Intel installer, Shotcut lists a universal macOS build and the Concat README lists Intel builds. AutoClip’s desktop app and BaoCut’s packages target Apple silicon, so open the maker’s page for the other picks and check your chip.' },
-      { q: 'Which of these Mac video editing apps are free?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut and OpenScreen are listed as free; BaoCut’s licence is source-available, not open source. DaVinci Resolve Studio, Topaz Video and VideoProc Converter AI are paid, and VideoProc offers a free trial. Check each review for optional paid parts.' },
+      { q: 'Which of these Mac video editing apps are free?', a: 'Shotcut, Kdenlive, AutoClip, BaoCut and OpenScreen are listed as free; BaoCut’s licence is source-available, not open source. DaVinci Resolve Studio, Topaz Video and VideoProc Converter AI are paid, and VideoProc offers a free trial. Check each review for optional paid parts. Crisp Video has a free copy and a one-time paid Pro.' },
       { q: 'Does local AI video editing on a Mac need the internet?', a: 'Usually once: the apps download speech models, and some download extra files, on first use, and after that the local steps can run without a connection. The Runs column shows Local or Hybrid, and a Hybrid app can also use online services. To check your own setup, switch Wi-Fi off after the download and run one job.' },
       { q: 'Are Final Cut Pro, iMovie or CapCut on this list?', a: 'No. This list covers apps that have a PromptQuorum review in the directory, and Apple’s own editors and CapCut do not have one, so PromptQuorum has no facts on them and makes no comparison.' },
       { q: 'How can I tell whether an editor’s AI runs on my Mac or in the cloud?', a: 'Read the maker’s page and the Runs column, then test it. A credit meter or an account sign-in for an AI step is a hint to check, as [Topaz Video’s page](https://www.topazlabs.com/topaz-video) describes credits for its cloud mode, and a step that stops with Wi-Fi off needs a connection.' },
