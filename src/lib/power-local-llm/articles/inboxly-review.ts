@@ -80,6 +80,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -299,6 +303,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "York of ActNow sent this note on 29 December 2026. It is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "“Inboxly brings Gmail, iCloud and any IMAP account into one inbox and puts the mail that needs a reply first. Its AI runs on your Mac by default. It is still in beta.”"
+        ],
+        "note": "— York (ActNow), maker of Inboxly"
+      },
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -434,6 +447,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativen",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -655,6 +672,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "York von ActNow hat diese Notiz am 29. Dezember 2026 geschickt. Sie gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "„Inboxly führt Gmail, iCloud und jedes IMAP-Konto in einem Posteingang zusammen und stellt die Mails, die eine Antwort brauchen, nach oben. Die KI läuft standardmäßig auf Ihrem Mac. Die App befindet sich noch in der Beta.“"
+        ],
+        "note": "— York (ActNow), Entwickler von Inboxly"
+      },
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
@@ -790,6 +816,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Del desarrollador",
+        "anchor": "from-the-maker"
       },
       {
         "label": "Preguntas frecuentes",
@@ -1011,6 +1041,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del desarrollador",
+        "content": [
+          "York, de ActNow, envió esta nota el 29 de diciembre de 2026. Son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
+          "“Inboxly reúne Gmail, iCloud y cualquier cuenta IMAP en una sola bandeja y pone primero el correo que necesita respuesta. Su IA se ejecuta por defecto en tu Mac. Todavía está en beta.”"
+        ],
+        "note": "— York (ActNow), desarrollador de Inboxly"
+      },
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1146,6 +1185,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Le mot du développeur",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -1367,6 +1410,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du développeur",
+        "content": [
+          "York, d’ActNow, a envoyé cette note le 29 décembre 2026. Ce sont les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
+          "“Inboxly réunit Gmail, iCloud et tout compte IMAP dans une seule boîte de réception et place en tête les e-mails qui attendent une réponse. Son IA s’exécute par défaut sur votre Mac. Elle est encore en bêta.”"
+        ],
+        "note": "— York (ActNow), développeur d’Inboxly"
+      },
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1502,6 +1554,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "代替アプリ",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "開発者から",
+        "anchor": "from-the-maker"
       },
       {
         "label": "よくある質問",
@@ -1723,6 +1779,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者から",
+        "content": [
+          "ActNowのYork氏が2026年12月29日にこのメモを送ってくれました。開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
+          "“Inboxlyは、Gmail、iCloud、そして任意のIMAPアカウントを1つの受信箱にまとめ、返信が必要なメールを先頭に表示します。AIは初期設定でMac上で動作します。現在はまだベータ版です。”"
+        ],
+        "note": "— York氏（ActNow）、Inboxly開発者"
+      },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -1858,6 +1923,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "替代方案",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
       },
       {
         "label": "常见问题",
@@ -2079,6 +2148,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "ActNow 的 York 于 2026 年 12 月 29 日发来这段说明。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
+          "“Inboxly 把 Gmail、iCloud 和任意 IMAP 账户汇集到一个收件箱，并把需要回复的邮件排在最前面。它的 AI 默认在你的 Mac 上运行。目前仍处于测试阶段。”"
+        ],
+        "note": "— York（ActNow），Inboxly 开发者"
+      },
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2214,6 +2292,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Do desenvolvedor",
+        "anchor": "from-the-maker"
       },
       {
         "label": "Perguntas frequentes",
@@ -2435,6 +2517,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do desenvolvedor",
+        "content": [
+          "York, da ActNow, enviou esta nota em 29 de dezembro de 2026. São as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
+          "“O Inboxly reúne Gmail, iCloud e qualquer conta IMAP em uma única caixa de entrada e coloca em primeiro lugar os e-mails que precisam de resposta. A IA roda por padrão no seu Mac. Ainda está em beta.”"
+        ],
+        "note": "— York (ActNow), desenvolvedor do Inboxly"
+      },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -2570,6 +2661,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "البدائل",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
       },
       {
         "label": "الأسئلة الشائعة",
@@ -2791,6 +2886,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "أرسل York من ActNow هذه الملاحظة في 29 ديسمبر 2026. وهي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
+          "“يجمع Inboxly حسابات Gmail وiCloud وأي حساب IMAP في صندوق وارد واحد، ويضع في المقدمة الرسائل التي تحتاج إلى ردّ. ويعمل الذكاء الاصطناعي فيه على جهاز Mac لديك افتراضيًا. وما زال في مرحلة تجريبية.”"
+        ],
+        "note": "— York (ActNow)، مطوّر Inboxly"
+      },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -2926,6 +3030,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "대안",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
       },
       {
         "label": "자주 묻는 질문",
@@ -3146,6 +3254,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격": "무료, Apache-2.0"
           }
         ]
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "ActNow의 York 님이 2026년 12월 29일에 이 메모를 보내 주셨습니다. 개발자 본인의 말씀이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "“Inboxly는 Gmail, iCloud 및 모든 IMAP 계정을 하나의 받은편지함에 모으고 답장이 필요한 메일을 맨 앞에 보여 줍니다. AI는 기본적으로 사용자의 Mac에서 실행됩니다. 아직 베타 단계입니다.”"
+        ],
+        "note": "— York(ActNow), Inboxly 개발자"
       },
       "faq": {
         "id": "faq",

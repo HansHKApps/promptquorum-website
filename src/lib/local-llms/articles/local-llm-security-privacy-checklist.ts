@@ -126,6 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'LM Studio privacy: what data does it collect?',
           content: [
             '**According to its desktop app privacy policy, LM Studio receives data in four situations: an update check, a model search or download, an email you send to the company, and its paid cloud features.** Chats and documents are not handled otherwise. The table summarizes the policy.',
+            'LM Studio\'s six 2026 security flaws and the settings that limit them are covered in [Is LM Studio Safe? Privacy, Security Flaws and Settings](/local-llms/is-lm-studio-safe).',
           ],
           items: [
             '**Who runs it:** the policy names Element Labs, Inc., a Delaware corporation, as data controller for users in the EU and UK and says data is transferred to the United States. Every row above comes from LM Studio\'s own policy, so confirm it with a firewall such as Little Snitch or a packet capture.',
@@ -749,6 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué datos recopila LM Studio?',
         content: [
           '**Según la política de privacidad de su aplicación de escritorio, LM Studio solo recibe datos cuando la aplicación busca actualizaciones, cuando buscas o descargas un modelo, cuando escribes un correo a la empresa y cuando usas sus funciones de nube de pago.** Los chats y documentos no se tratan de otra forma. La tabla resume la política.',
+          'Los seis fallos de seguridad de LM Studio de 2026 y los ajustes que los limitan se explican en [¿Es seguro LM Studio? Privacidad, fallos de seguridad y ajustes](/es/local-llms/is-lm-studio-safe).',
         ],
         items: [
           '**Quién está detrás:** la política nombra a Element Labs, Inc., una sociedad de Delaware, como responsable del tratamiento para usuarios de la UE y el Reino Unido y indica que los datos se transfieren a Estados Unidos. Cada fila de arriba procede de la propia política de LM Studio, así que compruébala con un firewall como Little Snitch o una captura de paquetes.',
@@ -1372,6 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما البيانات التي يجمعها LM Studio؟',
         content: [
           '**وفق سياسة الخصوصية الخاصة بتطبيق سطح المكتب، لا يتلقى LM Studio بيانات إلا عندما يفحص التطبيق التحديثات، وعندما تبحث عن نموذج أو تنزّله، وعندما تراسل الشركة بالبريد الإلكتروني، وعندما تستخدم ميزاته السحابية المدفوعة.** لا تُعالَج المحادثات والمستندات بخلاف ذلك. يلخّص الجدول السياسة.',
+          'الثغرات الأمنية الست في LM Studio لعام 2026 والإعدادات التي تحد منها موضحة في [هل LM Studio آمن؟ الخصوصية والثغرات الأمنية والإعدادات](/ar/local-llms/is-lm-studio-safe).',
         ],
         items: [
           '**الجهة المشغّلة:** تسمّي السياسة شركة Element Labs, Inc. وهي شركة مسجلة في ولاية ديلاوير بصفتها المتحكّمة في البيانات لمستخدمي الاتحاد الأوروبي والمملكة المتحدة، وتذكر أن البيانات تُنقل إلى الولايات المتحدة. كل صف أعلاه مصدره سياسة LM Studio نفسها، لذا تحقق منه بجدار حماية مثل Little Snitch أو بالتقاط الحزم.',
@@ -2025,6 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quais dados o LM Studio coleta?',
         content: [
           '**Segundo a política de privacidade do aplicativo de desktop, o LM Studio só recebe dados quando o app verifica atualizações, quando você pesquisa ou baixa um modelo, quando você envia um e-mail à empresa e quando usa os recursos de nuvem pagos.** Chats e documentos não são tratados de outra forma. A tabela resume a política.',
+          'As seis falhas de segurança do LM Studio em 2026 e as configurações que as limitam estão em [O LM Studio é seguro? Privacidade, falhas e configurações](/pt/local-llms/is-lm-studio-safe).',
         ],
         items: [
           '**Quem está por trás:** a política nomeia a Element Labs, Inc., empresa de Delaware, como controladora dos dados de usuários da UE e do Reino Unido e informa que os dados são transferidos para os Estados Unidos. Cada linha acima vem da própria política do LM Studio; confirme com um firewall como o Little Snitch ou com uma captura de pacotes.',
@@ -2490,6 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Welche Daten erfasst LM Studio?',
         content: [
           '**Laut der Datenschutzerklärung der Desktop-App erhält LM Studio nur Daten, wenn die App nach Updates sucht, wenn Sie ein Modell suchen oder herunterladen, wenn Sie dem Unternehmen eine E-Mail schreiben und wenn Sie die kostenpflichtigen Cloud-Funktionen nutzen.** Chats und Dokumente werden sonst nicht verarbeitet. Die Tabelle fasst die Erklärung zusammen.',
+          'Die sechs Sicherheitslücken von LM Studio aus dem Jahr 2026 und die Einstellungen, die sie begrenzen, behandelt [Ist LM Studio sicher? Datenschutz, Lücken, Einstellungen](/de/local-llms/is-lm-studio-safe).',
         ],
         items: [
           '**Wer dahintersteht:** Die Erklärung nennt Element Labs, Inc., eine Gesellschaft aus Delaware, als Verantwortliche für Nutzer in der EU und im Vereinigten Königreich und gibt an, dass Daten in die USA übermittelt werden. Jede Zeile oben stammt aus der eigenen Erklärung von LM Studio; prüfen Sie sie daher mit einer Firewall wie Little Snitch oder einem Paketmitschnitt.',
@@ -2994,6 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quelles données LM Studio collecte-t-il ?',
         content: [
           '**D\'après la politique de confidentialité de son application de bureau, LM Studio ne reçoit des données que lorsque l\'application vérifie les mises à jour, lorsque vous recherchez ou téléchargez un modèle, lorsque vous écrivez à l\'entreprise et lorsque vous utilisez ses fonctions cloud payantes.** Vos conversations et documents ne sont pas traités autrement. Le tableau résume cette politique.',
+          'Les six failles de sécurité de LM Studio en 2026 et les réglages qui les limitent sont présentés dans [LM Studio est-il sûr ? Confidentialité, failles et réglages](/fr/local-llms/is-lm-studio-safe).',
         ],
         items: [
           '**Qui est derrière :** la politique désigne Element Labs, Inc., société du Delaware, comme responsable du traitement pour les utilisateurs de l\'UE et du Royaume-Uni et indique que des données sont transférées aux États-Unis. Chaque ligne ci-dessus provient de la politique propre à LM Studio ; vérifiez-la avec un pare-feu comme Little Snitch ou une capture de paquets.',
@@ -3473,6 +3479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LM Studioはどのようなデータを収集しますか？',
         content: [
           '**デスクトップアプリのプライバシーポリシーによると、LM Studioがデータを受け取るのは、アプリが更新を確認するとき、モデルを検索・ダウンロードするとき、同社にメールを送るとき、有料のクラウド機能を使うときだけです。** それ以外でチャットやドキュメントが処理されることはありません。表はポリシーの要点をまとめたものです。',
+          'LM Studioの2026年の6件のセキュリティ上の欠陥と、それらを抑える設定については[LM Studioは安全？プライバシー・脆弱性・設定を解説](/ja/local-llms/is-lm-studio-safe)で解説しています。',
         ],
         items: [
           '**運営元：**ポリシーは、デラウェア州法人のElement Labs, Inc.をEUおよび英国のユーザーに対するデータ管理者として挙げ、データが米国に移転されると記載しています。上の各行はLM Studio自身のポリシーに基づくため、Little Snitchなどのファイアウォールやパケットキャプチャで確認してください。',
@@ -3967,6 +3974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LM Studio会收集哪些数据？',
         content: [
           '**根据其桌面应用隐私政策，LM Studio只在应用检查更新、您搜索或下载模型、您给公司发邮件，以及您使用其付费云功能时才会收到数据。** 除此之外，聊天和文档不会被处理。下表概括了该政策。',
+          'LM Studio 2026 年的六个安全漏洞以及可限制它们的设置，见[LM Studio 安全吗？隐私、安全漏洞与设置](/zh/local-llms/is-lm-studio-safe)。',
         ],
         items: [
           '**运营方：**政策指明特拉华州公司Element Labs, Inc.为欧盟和英国用户的数据控制者，并说明数据会传输到美国。上表每一行都来自LM Studio自己的政策，请用Little Snitch等防火墙或抓包工具自行核实。',
@@ -4452,6 +4460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'LM Studio는 어떤 데이터를 수집합니까?',
         content: [
           '**데스크톱 앱 개인정보 처리방침에 따르면 LM Studio는 앱이 업데이트를 확인할 때, 모델을 검색하거나 다운로드할 때, 회사에 이메일을 보낼 때, 유료 클라우드 기능을 사용할 때에만 데이터를 받습니다.** 그 밖에는 채팅과 문서를 처리하지 않습니다. 표는 방침을 요약한 것입니다.',
+          'LM Studio의 2026년 보안 취약점 6건과 이를 제한하는 설정은 [LM Studio는 안전합니까? 개인정보, 보안 취약점, 설정](/ko/local-llms/is-lm-studio-safe)에서 다룹니다.',
         ],
         items: [
           '**운영 주체:** 방침은 델라웨어주 법인 Element Labs, Inc.를 EU·영국 사용자의 개인정보 처리자(컨트롤러)로 명시하고 데이터가 미국으로 이전된다고 밝힙니다. 위 모든 행은 LM Studio 자체 방침에 근거하므로 Little Snitch 같은 방화벽이나 패킷 캡처로 직접 확인하십시오.',

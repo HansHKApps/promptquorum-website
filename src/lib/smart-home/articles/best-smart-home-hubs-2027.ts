@@ -535,6 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Connect Ollama to Home Assistant](/smart-home/home-assistant-ollama-integration) — the local-AI integration setup itself',
           '[Small Language Models for Smart Home](/smart-home/local-small-language-models-smart-home) — why small models fit command interpretation',
           '[Smart Home Ecosystems Compared](/smart-home/smart-home-ecosystems-compared) — the software/platform comparison, not hub hardware',
+          '[Home Assistant Green Successor 2027: Wait or Buy Now?](/smart-home/home-assistant-green-successor) — what is confirmed about a successor, and whether to wait or buy now',
         ],
       },
       faqSection: {
@@ -1101,6 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration) — die lokale-KI-Integrationseinrichtung selbst',
           '[Kleine Sprachmodelle für Smart Home](/de/smart-home/local-small-language-models-smart-home) — warum kleine Modelle für Befehlsinterpretation passen',
           '[Smart-Home-Ökosysteme im Vergleich](/de/smart-home/smart-home-ecosystems-compared) — der Software-/Plattform-Vergleich, keine Hub-Hardware',
+          '[Home Assistant Green Nachfolger 2027: Warten oder kaufen?](/de/smart-home/home-assistant-green-successor) — was zu einem Nachfolger bestätigt ist und ob Sie warten oder jetzt kaufen sollten',
         ],
       },
       faqSection: {
@@ -1667,6 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) — la configuration d'intégration IA locale elle-même",
           '[Petits modèles de langage pour la maison connectée](/fr/smart-home/local-small-language-models-smart-home) — pourquoi les petits modèles conviennent à l\'interprétation de commandes',
           '[Comparatif des écosystèmes domotiques](/fr/smart-home/smart-home-ecosystems-compared) — le comparatif logiciel/plateforme, pas le matériel hub',
+          '[Successeur du Home Assistant Green 2027 : attendre ou acheter ?](/fr/smart-home/home-assistant-green-successor) — ce qui est confirmé sur un successeur, et s\'il faut attendre ou acheter maintenant',
         ],
       },
       faqSection: {
@@ -2233,6 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration) — la propia configuración de integración de IA local',
           '[Modelos de lenguaje pequeños para el hogar inteligente](/es/smart-home/local-small-language-models-smart-home) — por qué los modelos pequeños encajan con la interpretación de comandos',
           '[Ecosistemas domóticos comparados](/es/smart-home/smart-home-ecosystems-compared) — la comparativa de software/plataforma, no de hardware de hub',
+          '[Sucesor de Home Assistant Green 2027: ¿esperar o comprar?](/es/smart-home/home-assistant-green-successor) — qué está confirmado sobre un sucesor y si conviene esperar o comprar ahora',
         ],
       },
       faqSection: {
@@ -2799,6 +2803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) — a própria configuração de integração de IA local',
           '[Modelos de linguagem pequenos para casa inteligente](/pt/smart-home/local-small-language-models-smart-home) — por que modelos pequenos combinam com a interpretação de comandos',
           '[Ecossistemas de casa inteligente comparados](/pt/smart-home/smart-home-ecosystems-compared) — a comparação de software/plataforma, não de hardware de hub',
+          '[Sucessor do Home Assistant Green 2027: esperar ou comprar?](/pt/smart-home/home-assistant-green-successor) — o que está confirmado sobre um sucessor e se vale esperar ou comprar agora',
         ],
       },
       faqSection: {
@@ -3365,6 +3370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[将Ollama连接到Home Assistant](/zh/smart-home/home-assistant-ollama-integration) — 本地AI集成本身的搭建方法',
           '[面向智能家居的小语言模型](/zh/smart-home/local-small-language-models-smart-home) — 为什么小模型适合指令解读',
           '[智能家居生态系统对比](/zh/smart-home/smart-home-ecosystems-compared) — 软件/平台对比，非中枢硬件',
+          '[Home Assistant Green 新一代 2027：该等还是现在买？](/zh/smart-home/home-assistant-green-successor) — 关于新一代产品目前已确认的信息，以及该等还是现在买',
         ],
       },
       faqSection: {
@@ -3931,6 +3937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OllamaをHome Assistantに接続](/ja/smart-home/home-assistant-ollama-integration) — ローカルAI統合のセットアップそのもの',
           '[スマートホーム向けの小規模言語モデル](/ja/smart-home/local-small-language-models-smart-home) — 小型モデルがコマンド解釈に適する理由',
           '[スマートホーム・エコシステム比較](/ja/smart-home/smart-home-ecosystems-compared) — ハブハードウェアではなくソフトウェア/プラットフォームの比較',
+          '[Home Assistant Green後継機2027：待つべきか今買うべきか](/ja/smart-home/home-assistant-green-successor) — 後継機について確認されている情報と、待つべきか今買うべきか',
         ],
       },
       faqSection: {
@@ -4497,6 +4504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama를 Home Assistant에 연결하기](/ko/smart-home/home-assistant-ollama-integration) — 로컬 AI 통합 설정 자체',
           '[스마트홈을 위한 소형 언어 모델](/ko/smart-home/local-small-language-models-smart-home) — 소형 모델이 명령 해석에 적합한 이유',
           '[스마트홈 생태계 비교](/ko/smart-home/smart-home-ecosystems-compared) — 허브 하드웨어가 아닌 소프트웨어/플랫폼 비교',
+          '[Home Assistant Green 후속 모델 2027: 기다릴까, 지금 살까?](/ko/smart-home/home-assistant-green-successor) — 후속 모델에 대해 확인된 내용, 그리고 기다릴지 지금 살지',
         ],
       },
       faqSection: {
@@ -5063,6 +5071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[توصيل Ollama بـ Home Assistant](/ar/smart-home/home-assistant-ollama-integration) — إعداد تكامل الذكاء الاصطناعي المحلي نفسه',
           '[النماذج اللغوية الصغيرة للمنزل الذكي](/ar/smart-home/local-small-language-models-smart-home) — لماذا تناسب النماذج الصغيرة تفسير الأوامر',
           '[مقارنة أنظمة المنزل الذكي البيئية](/ar/smart-home/smart-home-ecosystems-compared) — مقارنة البرمجيات/المنصات، وليست أجهزة المحاور',
+          '[خليفة Home Assistant Green في 2027: هل تنتظر أم تشتري الآن؟](/ar/smart-home/home-assistant-green-successor) — ما المؤكد بشأن الخليفة، وهل تنتظر أم تشتري الآن',
         ],
       },
       faqSection: {

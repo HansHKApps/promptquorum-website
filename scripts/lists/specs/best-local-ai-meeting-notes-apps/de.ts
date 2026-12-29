@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Apps für Meeting-Notizen: 8 Empfehlungen für Mac, Windows, Smartphone und Server',
+  title: 'Beste lokale KI-Apps für Meeting-Notizen: 9 Empfehlungen für Mac, Windows, Smartphone und Server',
   seoTitle: 'Beste lokale KI-Apps für Meeting-Notizen: Mac und Windows',
-  metaDescription: 'Acht lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche Meeting-App passt zu Ihnen? Acht Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska} und {app:diariz}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Meeting-Notizen auf.',
+  metaDescription: 'Neun lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche Meeting-App passt zu Ihnen? Neun Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz} und {app:ghosty-notes}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Meeting-Notizen auf.',
   audience: 'Menschen, die Meetings, Telefonate und Interviews aufnehmen und ein Transkript samt Zusammenfassung erhalten möchten, ohne die Audiodatei an einen Cloud-Notizdienst zu schicken',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Apps für Meeting-Notizen',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine Meeting-App nimmt ein Gespräch oder eine Besprechung auf, schreibt ein Transkript und danach eine Zusammenfassung mit Notizen oder Aufgaben. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt statt in einem Webdienst, während „ohne Bot“ nur bedeutet, dass kein Aufnahmegerät dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose App für die meisten: {app:yogurt} (Mac, Windows, Linux).',
       'Zusammenfassungen mit einem lokalen Ollama-Modell: {app:meetily} (Windows, Mac, Linux) oder {app:stenoai} (Mac mit Apple Silicon). Eigene Notizen plus Zusammenfassung: {app:anarlog}.',
+      'Notizen, die Ihr Coding-Agent per MCP durchsuchen kann: {app:ghosty-notes}.',
       'Kostenpflichtig: {app:talat} (Mac und Windows, Einmalkauf-Option) und {app:viska} (iPhone und Android, Einmalkauf). Gemischt: {app:clearminutes} (iPhone, Mac, Windows, kostenloser Tarif mit monatlicher Obergrenze für KI-Zusammenfassungen).',
       'Selbst gehostet für ein Team: {app:diariz} (Docker, Sprecherkennzeichnung).',
       'Diktieren (Tippen per Sprache) und reine Aufnahmen sind andere Aufgaben und haben eigene Listen: siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps) und die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Kostenlose App für Mac, Windows-PC oder Linux-Rechner:** {app:yogurt}.',
       '**Windows, Mac oder Linux mit einem lokalen Ollama-Modell für Zusammenfassungen:** {app:meetily}. **Mac mit Apple Silicon, kostenlos:** {app:stenoai}.',
+      '**Meeting-Notizen, die Ihr Coding-Agent durchsuchen kann:** {app:ghosty-notes} beschreibt einen eingebauten MCP-Server, in jedem Tarif kostenlos, für Claude Code, Cursor (jetzt Grok Build) oder Codex.',
       '**Sie schreiben während des Gesprächs eigene Notizen:** {app:anarlog}.',
       '**Mac oder Windows, kostenpflichtig mit Einmalkauf-Option:** {app:talat}.',
       '**iPhone mit Mac- oder Windows-App:** {app:clearminutes}. **iPhone oder Android, Einmalkauf:** {app:viska}.',
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Diariz ist ein selbst gehosteter Mehrbenutzer-Server für Meeting-Transkription, den Sie mit Docker selbst betreiben.** Er transkribiert mit WhisperX, kennzeichnet Sprecher mit pyannote und schreibt Protokolle und Chat-Antworten über jeden OpenAI-kompatiblen Modell-Endpunkt Ihrer Wahl, etwa einen lokalen Ollama-Server. Der Quellcode steht unter AGPL-3.0, und die [Website](https://diariz.app) bietet eine kommerzielle Lizenz an.',
       skip: 'Verzichten Sie darauf, wenn Sie eine Desktop-App mit einem Klick wollen, denn die Einrichtung ist eine Docker-Compose-Installation, die [README](https://github.com/kenhayward/Diariz) nennt für den Transkriptions-Worker das NVIDIA Container Toolkit, und die [Website](https://diariz.app) sagt, es laufe auf GPU oder CPU. Der Text der Zusammenfassung geht an den Modell-Endpunkt, den Sie einstellen; ein gehosteter Endpunkt würde ihn also erhalten.',
     },
+    {
+      slug: 'ghosty-notes',
+      role: 'Kostenloser Recorder mit eingebautem MCP-Server für Coding-Agenten',
+      bestFor: 'Markdown-Notizen, MCP, Gratis-Tarif',
+      why: '**Ghosty Notes ist ein Mac-Notizprogramm, das laut [seiner Website](https://ghostynotes.app) den Ton des Gesprächs und Ihr Mikrofon ohne Bot aufnimmt und mit einem eingebauten Parakeet-Modell auf dem Mac transkribiert.** Die Website nennt Apple Silicon (M1 oder neuer), sagt, dass die Notizen einfache Markdown-Dateien in einem Ordner Ihrer Wahl sind, und beschreibt einen eingebauten MCP-Server, in jedem Tarif kostenlos, mit dem Claude Code, Cursor (jetzt Grok Build) oder Codex Ihre Meetings durchsuchen können.',
+      skip: 'Verzichten Sie darauf, wenn Sie Zusammenfassungen ohne Einrichtung, Open Source oder einen Windows-PC wollen: Laut [Website](https://ghostynotes.app) brauchen Zusammenfassungen ein Modell, das Sie selbst anbinden, etwa LM Studio, Ollama oder einen eigenen API-Schlüssel; sie zeigt weder Quellcode noch Lizenz, und die Preisseite sagt, dass es noch keinen Windows-Build gibt. Sie nennt einen kostenlosen Tarif ohne Konto und einen bezahlten Pro-Tarif, der Google- und Outlook-Kalender-Sync ergänzt.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -127,7 +136,7 @@ export const copy: ListCopy = {
     title: 'So haben wir ausgewählt',
     content: [
       'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Rezension daher nicht widersprechen.',
-      'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit, Geschwindigkeit oder Qualität der Zusammenfassungen.',
+      'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und mneun deshalb keine Aussage zu Genauigkeit, Geschwindigkeit oder Qualität der Zusammenfassungen.',
       'Eine App erscheint nur mit eigener PromptQuorum-Rezension; Notiz-Funktionen, die in Videokonferenz-Software eingebaut sind, stehen nicht im Verzeichnis und werden hier nicht behandelt. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
     ],
   },

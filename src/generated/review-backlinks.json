@@ -2874,6 +2874,7 @@
     "diariz",
     "dicta-actnow",
     "doodlenote",
+    "ghosty-notes",
     "hex",
     "humla",
     "localbrief",
@@ -2901,6 +2902,7 @@
   ],
   "meeting-transcriber": [
     "biscotti",
+    "ghosty-notes",
     "shiyin",
     "talat"
   ],
@@ -3080,6 +3082,7 @@
     "zeno"
   ],
   "muesli": [
+    "ghosty-notes",
     "meeting-transcriber",
     "yogurt"
   ],
@@ -3489,6 +3492,7 @@
   ],
   "open-wispr": [
     "arara-voice",
+    "heynixi",
     "voxkey",
     "writher"
   ],
@@ -3657,6 +3661,7 @@
     "openshorts"
   ],
   "openoats": [
+    "ghosty-notes",
     "meeting-transcriber"
   ],
   "openqodex": [
@@ -4637,6 +4642,7 @@
     "dictate-keyboard",
     "enviouswispr",
     "futo-voice-input",
+    "heynixi",
     "hitoku-draft",
     "hovor",
     "hyperwhisper",
@@ -5046,6 +5052,7 @@
     "dictus-desktop",
     "enviouswispr",
     "freeflow",
+    "heynixi",
     "hitoku-draft",
     "holdspeak",
     "hovor",
@@ -5127,6 +5134,7 @@
   "weesper-neon-flow": [
     "amical",
     "dictaflow",
+    "heynixi",
     "sprich",
     "univocal"
   ],

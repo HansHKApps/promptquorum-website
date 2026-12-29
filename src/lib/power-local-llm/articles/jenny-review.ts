@@ -15,17 +15,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
     originalSource: 'https://jenny.flagdizero.com',
-    nugget: {
-      angle: 'only the GitHub APK can run a local model',
-      fact: 'The Google Play app of the same name is a subscription that sends messages through the maker\'s server to a hosted model; the free GitHub APK can be pointed at your own Ollama or LM Studio server.',
-      sourceUrl: 'https://jenny.flagdizero.com/play/privacy/en/',
-      readDate: '2026-12-25',
-    },
-    title: 'Jenny Review: Only the GitHub APK Can Use a Local Model',
-    seoTitle: 'Jenny Review: Only the GitHub APK Can Use a Local Model',
+    nugget: {"angle": "free Android agent whose GitHub APK can use your own local model server", "fact": "The free GitHub APK can be pointed at your own Ollama or LM Studio server; the Google Play app of the same name is a separate subscription product.", "sourceUrl": "https://jenny.flagdizero.com/play/privacy/en/", "readDate": "2026-12-25"},
+    title: 'Jenny Review: Free Android Agent With Local Model Support',
+    seoTitle: 'Jenny Review: Free Android Agent With Local Model Support',
     intro: 'Jenny is an AI agent for Android that keeps its memory and files on the phone. There are two different apps under this name, and only one lets you choose the model. This review is based on the maker\'s website, documentation, privacy policies and source repository, read on 25 December 2026; PromptQuorum has not installed or tested Jenny.',
-    metaDescription: 'Jenny review: the free GitHub APK can use your own model server, while the Google Play app is a subscription routed through the maker. What to check.',
-    twitterDescription: 'Two Jenny apps, one name: the free APK takes your own model, the Play version is a subscription through the maker’s server.',
+    metaDescription: 'Jenny is a free, open-source Android agent with on-device memory. The free GitHub APK can use your own Ollama or LM Studio server as its model.',
+    twitterDescription: 'Jenny is a free, open-source Android agent with on-device memory. The free GitHub APK can use your own Ollama or LM Studio server as its model.',
     audience: 'Android users who want a personal AI agent on their own phone and want to know which build can stay local',
     readTime: '6 min read',
     educationalLevel: 'Intermediate',
@@ -43,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny is a free, open-source Android agent with on-device memory, built by one developer.** **The [Google Play app of the same name](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=en) works differently: it is a subscription, and your messages go through the maker\'s server to a hosted model.**',
+    leadAnswerBlock: '**Jenny is a free, open-source Android agent with on-device memory, built by one developer.** **The free GitHub APK can be pointed at your own Ollama or LM Studio server; the Google Play app of the same name is a separate subscription product.**',
     quickAnswerTop: {
       en: {
         question: 'Which Jenny should I install if I want to stay local?',
@@ -333,11 +328,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Jenny: Nur die GitHub-APK nutzt Ihre eigenen Modelle',
-    seoTitle: 'Jenny für Android: Nur die APK nutzt lokale Modelle',
+    title: 'Jenny im Check: Kostenloser Android-Agent, lokal nutzbar',
+    seoTitle: 'Jenny im Check: Kostenloser Android-Agent, lokal nutzbar',
     intro: 'Jenny ist ein KI-Agent für Android, der Gedächtnis und Dateien auf dem Telefon speichert. Unter diesem Namen gibt es zwei verschiedene Apps, und nur bei einer wählen Sie das Modell selbst. Grundlage sind Website, Dokumentation, Datenschutzerklärungen und Quellcode-Repository des Herstellers, gelesen am 25. Dezember 2026; PromptQuorum hat Jenny weder installiert noch getestet.',
-    metaDescription: 'Jenny für Android: Die freie GitHub-APK nutzt Ihren eigenen Modellserver, die Google-Play-App ist ein Abo über den Server des Entwicklers. Worauf achten.',
-    twitterDescription: 'Zwei Jenny-Apps, ein Name: Die freie APK nutzt Ihr Modell, die Play-Version ist ein Abo über den Server des Entwicklers.',
+    metaDescription: 'Jenny ist ein kostenloser Open-Source-Android-Agent mit Gedächtnis auf dem Gerät. Die kostenlose GitHub-APK nutzt Ihren Ollama- oder LM-Studio-Server.',
+    twitterDescription: 'Jenny ist ein kostenloser Open-Source-Android-Agent mit Gedächtnis auf dem Gerät. Die kostenlose GitHub-APK nutzt Ihren Ollama- oder LM-Studio-Server.',
     audience: 'Android-Nutzer, die einen persönlichen KI-Agenten auf dem eigenen Telefon möchten und wissen wollen, welche Version lokal bleiben kann',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Intermediate',
@@ -355,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny ist ein kostenloser Open-Source-Agent für Android mit Gedächtnis auf dem Gerät, gebaut von einem einzelnen Entwickler.** **Die [gleichnamige Google-Play-App](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=de) funktioniert anders: Sie ist ein Abo, und Ihre Nachrichten laufen über den Server des Entwicklers zu einem gehosteten Modell.**',
+    leadAnswerBlock: '**Jenny ist ein kostenloser Open-Source-Agent für Android mit Gedächtnis auf dem Gerät, gebaut von einem einzelnen Entwickler.** **Die kostenlose GitHub-APK lässt sich auf Ihren eigenen Ollama- oder LM-Studio-Server richten; die gleichnamige Google-Play-App ist ein eigenes Abo-Produkt.**',
     quickAnswerTop: {
       de: {
         question: 'Welche Jenny sollte ich installieren, wenn alles lokal bleiben soll?',
@@ -645,11 +640,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Reseña de Jenny: solo la APK de GitHub usa modelo local',
-    seoTitle: 'Jenny: solo la APK de GitHub admite un modelo local',
+    title: 'Jenny: agente Android gratis con modelo local',
+    seoTitle: 'Jenny: agente Android gratis con modelo local',
     intro: 'Jenny es un agente de IA para Android que guarda su memoria y sus archivos en el teléfono. Con ese nombre hay dos apps distintas y solo una te deja elegir el modelo. Esta reseña se basa en la web, la documentación, las políticas de privacidad y el repositorio del desarrollador, consultados el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Jenny.',
-    metaDescription: 'Reseña de Jenny: la APK gratuita de GitHub usa tu propio servidor de modelos; la app de Google Play es una suscripción que pasa por el desarrollador.',
-    twitterDescription: 'Dos apps llamadas Jenny: la APK gratuita usa tu modelo y la de Play es una suscripción a través del servidor del desarrollador.',
+    metaDescription: 'Jenny es un agente de Android gratuito y de código abierto con memoria en el dispositivo. El APK gratuito de GitHub usa tu servidor Ollama o LM Studio.',
+    twitterDescription: 'Jenny es un agente de Android gratuito y de código abierto con memoria en el dispositivo. El APK gratuito de GitHub usa tu servidor Ollama o LM Studio.',
     audience: 'Usuarios de Android que quieren un agente de IA personal en su teléfono y saber qué versión puede quedarse en local',
     readTime: '6 min de lectura',
     educationalLevel: 'Intermediate',
@@ -667,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny es un agente para Android gratuito y de código abierto, con memoria en el dispositivo, creado por un solo desarrollador.** **La [app del mismo nombre en Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=es) funciona de otra forma: es una suscripción y tus mensajes pasan por el servidor del desarrollador hasta un modelo alojado.**',
+    leadAnswerBlock: '**Jenny es un agente para Android gratuito y de código abierto, con memoria en el dispositivo, creado por un solo desarrollador.** **El APK gratuito de GitHub puede apuntar a tu propio servidor Ollama o LM Studio; la app de Google Play del mismo nombre es un producto de suscripción aparte.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué Jenny instalo si quiero que todo sea local?',
@@ -957,11 +952,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Avis Jenny : seule l’APK GitHub accepte un modèle local',
-    seoTitle: 'Jenny : seule l’APK GitHub accepte un modèle local',
+    title: 'Jenny : agent Android gratuit avec modèle local',
+    seoTitle: 'Jenny : agent Android gratuit avec modèle local',
     intro: 'Jenny est un agent IA pour Android qui conserve sa mémoire et ses fichiers sur le téléphone. Deux applications différentes portent ce nom, et une seule vous laisse choisir le modèle. Cet avis repose sur le site, la documentation, les politiques de confidentialité et le dépôt du développeur, consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Jenny.',
-    metaDescription: 'Avis Jenny : l’APK gratuite de GitHub utilise votre serveur de modèle ; l’application Google Play est un abonnement qui passe par le développeur.',
-    twitterDescription: 'Deux applications Jenny : l’APK gratuite prend votre modèle, la version Play est un abonnement via le serveur du développeur.',
+    metaDescription: 'Jenny est un agent Android gratuit et open source avec mémoire sur l’appareil. L’APK gratuit de GitHub peut utiliser votre serveur Ollama ou LM Studio.',
+    twitterDescription: 'Jenny est un agent Android gratuit et open source avec mémoire sur l’appareil. L’APK gratuit de GitHub peut utiliser votre serveur Ollama ou LM Studio.',
     audience: 'Utilisateurs Android qui veulent un agent IA personnel sur leur téléphone et savoir quelle version peut rester locale',
     readTime: '6 min de lecture',
     educationalLevel: 'Intermediate',
@@ -979,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny est un agent Android gratuit et open source, à mémoire locale, développé par une seule personne.** **L’[application du même nom sur Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=fr) fonctionne autrement : c’est un abonnement, et vos messages passent par le serveur du développeur jusqu’à un modèle hébergé.**',
+    leadAnswerBlock: '**Jenny est un agent Android gratuit et open source, à mémoire locale, développé par une seule personne.** **L’APK gratuit de GitHub peut être dirigé vers votre propre serveur Ollama ou LM Studio ; l’appli Google Play du même nom est un produit par abonnement distinct.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle Jenny installer pour rester en local ?',
@@ -1269,11 +1264,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Jennyレビュー：ローカルモデルを使えるのはGitHub版APKだけ',
-    seoTitle: 'Jennyレビュー：ローカルモデルはGitHub版のみ対応',
+    title: 'Jenny：ローカルモデル対応の無料Androidエージェント',
+    seoTitle: 'Jenny：ローカルモデル対応の無料Androidエージェント',
     intro: 'Jennyは記憶とファイルを端末内に保存するAndroid向けAIエージェントです。同じ名前のアプリが2種類あり、モデルを自分で選べるのは一方だけです。本稿は開発者のサイト、ドキュメント、プライバシーポリシー、リポジトリ（2026年12月25日確認）に基づきます。PromptQuorumはJennyをインストールもテストもしていません。',
-    metaDescription: 'Jennyレビュー：無料のGitHub版APKは自分のモデルサーバーを使えますが、Google Play版は開発者のサーバー経由の定期購入です。導入前の確認点を解説します。',
-    twitterDescription: '同じ名前のJennyが2種類。無料APKは自分のモデル、Play版は開発者サーバー経由の定期購入です。',
+    metaDescription: 'Jennyは端末内に記憶を持つ無料のオープンソースのAndroidエージェントです。GitHubの無料APKは自分のOllamaやLM Studioサーバーをモデルとして使えます。',
+    twitterDescription: 'Jennyは端末内に記憶を持つ無料のオープンソースのAndroidエージェントです。GitHubの無料APKは自分のOllamaやLM Studioサーバーをモデルとして使えます。',
     audience: '自分のスマホで個人用AIエージェントを使いたく、どの版ならローカルに保てるか知りたいAndroidユーザー',
     readTime: '6分で読める',
     educationalLevel: 'Intermediate',
@@ -1291,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jennyは端末内に記憶を持つ、無料でオープンソースのAndroidエージェントで、1人の開発者が作っています。** **[同名のGoogle Playアプリ](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ja)は仕組みが異なり、定期購入制で、メッセージは開発者のサーバーを通ってクラウドのモデルに送られます。**',
+    leadAnswerBlock: '**Jennyは端末内に記憶を持つ、無料でオープンソースのAndroidエージェントで、1人の開発者が作っています。** **GitHubの無料APKは自分のOllamaやLM Studioサーバーに接続できます。同名のGoogle Playアプリは別のサブスクリプション製品です。**',
     quickAnswerTop: {
       ja: {
         question: 'ローカルで使いたい場合、どちらを入れるべきですか？',
@@ -1581,11 +1576,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Review do Jenny: só o APK do GitHub usa modelo local',
-    seoTitle: 'Jenny: só o APK do GitHub aceita um modelo local',
+    title: 'Jenny: agente Android grátis com modelo local',
+    seoTitle: 'Jenny: agente Android grátis com modelo local',
     intro: 'O Jenny é um agente de IA para Android que guarda memória e arquivos no celular. Há dois apps diferentes com esse nome, e só um deixa você escolher o modelo. Este review se baseia no site, na documentação, nas políticas de privacidade e no repositório do desenvolvedor, lidos em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Jenny.',
-    metaDescription: 'Review do Jenny: o APK grátis do GitHub usa seu próprio servidor de modelo, e o app do Google Play é uma assinatura que passa pelo desenvolvedor.',
-    twitterDescription: 'Dois apps Jenny: o APK grátis usa o seu modelo e a versão do Play é uma assinatura pelo servidor do desenvolvedor.',
+    metaDescription: 'Jenny é um agente Android gratuito e open source com memória no aparelho. O APK gratuito do GitHub pode usar o seu próprio servidor Ollama ou LM Studio.',
+    twitterDescription: 'Jenny é um agente Android gratuito e open source com memória no aparelho. O APK gratuito do GitHub pode usar o seu próprio servidor Ollama ou LM Studio.',
     audience: 'Usuários de Android que querem um agente de IA pessoal no próprio celular e saber qual versão pode ficar local',
     readTime: '6 min de leitura',
     educationalLevel: 'Intermediate',
@@ -1603,7 +1598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**O Jenny é um agente para Android grátis e de código aberto, com memória no aparelho, criado por um único desenvolvedor.** **O [app de mesmo nome no Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=pt-BR) funciona de outro jeito: é uma assinatura, e suas mensagens passam pelo servidor do desenvolvedor até um modelo hospedado.**',
+    leadAnswerBlock: '**O Jenny é um agente para Android grátis e de código aberto, com memória no aparelho, criado por um único desenvolvedor.** **O APK gratuito do GitHub pode apontar para o seu próprio servidor Ollama ou LM Studio; o app do Google Play com o mesmo nome é um produto por assinatura separado.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual Jenny instalar para manter tudo local?',
@@ -1893,11 +1888,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'مراجعة Jenny: نسخة GitHub وحدها تعمل بنموذج محلي',
-    seoTitle: 'مراجعة Jenny: نسخة GitHub وحدها تعمل بنموذج محلي',
+    title: 'Jenny: وكيل أندرويد مجاني يدعم النماذج المحلية',
+    seoTitle: 'Jenny: وكيل أندرويد مجاني يدعم النماذج المحلية',
     intro: 'Jenny وكيل ذكاء اصطناعي لنظام Android يحفظ ذاكرته وملفاته على الهاتف. يوجد تطبيقان مختلفان بهذا الاسم، وواحد فقط يتيح لك اختيار النموذج. تستند هذه المراجعة إلى موقع المطوّر ووثائقه وسياسات الخصوصية ومستودع الشيفرة، وقد قُرئت في 25 ديسمبر 2026؛ لم تقم PromptQuorum بتثبيت Jenny أو اختباره.',
-    metaDescription: 'مراجعة Jenny: ملف APK المجاني من GitHub يستخدم خادم النماذج الخاص بك، أما تطبيق Google Play فاشتراك يمر عبر خادم المطوّر. ما ينبغي التحقق منه.',
-    twitterDescription: 'تطبيقان باسم Jenny: ملف APK المجاني يعمل بنموذجك، ونسخة Play اشتراك عبر خادم المطوّر.',
+    metaDescription: 'Jenny وكيل أندرويد مجاني ومفتوح المصدر بذاكرة على الجهاز. يمكن لملف APK المجاني على GitHub استخدام خادم Ollama أو LM Studio الخاص بك.',
+    twitterDescription: 'Jenny وكيل أندرويد مجاني ومفتوح المصدر بذاكرة على الجهاز. يمكن لملف APK المجاني على GitHub استخدام خادم Ollama أو LM Studio الخاص بك.',
     audience: 'مستخدمو Android الذين يريدون وكيلًا شخصيًا على هواتفهم ومعرفة أي نسخة يمكن إبقاؤها محلية',
     readTime: '6 دقائق للقراءة',
     educationalLevel: 'Intermediate',
@@ -1915,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny وكيل مجاني مفتوح المصدر لنظام Android بذاكرة على الجهاز، يطوّره شخص واحد.** **أما [التطبيق الذي يحمل الاسم نفسه على Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ar) فيعمل بطريقة مختلفة: إنه اشتراك، وتمر رسائلك عبر خادم المطوّر إلى نموذج مستضاف.**',
+    leadAnswerBlock: '**Jenny وكيل مجاني مفتوح المصدر لنظام Android بذاكرة على الجهاز، يطوّره شخص واحد.** **يمكن توجيه ملف APK المجاني على GitHub إلى خادم Ollama أو LM Studio الخاص بك، أما تطبيق Google Play بالاسم نفسه فهو منتج اشتراك منفصل.**',
     quickAnswerTop: {
       ar: {
         question: 'أي نسخة أثبّت إذا أردت البقاء محليًا؟',
@@ -2205,11 +2200,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Jenny 评测：只有 GitHub 版 APK 能用本地模型',
-    seoTitle: 'Jenny 评测：只有 GitHub 版 APK 能用本地模型',
+    title: 'Jenny：支持本地模型的免费 Android 智能体',
+    seoTitle: 'Jenny：支持本地模型的免费 Android 智能体',
     intro: 'Jenny 是一款把记忆和文件保存在手机上的 Android AI 智能体。同一名称下有两款不同的应用，只有一款允许你自选模型。本文依据开发者的网站、文档、隐私政策和代码仓库（2026年12月25日查阅）；PromptQuorum 未安装或测试 Jenny。',
-    metaDescription: 'Jenny 评测：免费的 GitHub 版 APK 可连接你自己的模型服务器；Google Play 版是订阅应用，消息经开发者服务器转发。安装前需要核对两个版本的区别。',
-    twitterDescription: '两个 Jenny：免费 APK 用你的模型，Play 版是经开发者服务器的订阅服务。',
+    metaDescription: 'Jenny 是带设备端记忆的免费开源 Android 智能体。GitHub 上的免费 APK 可以把你自己的 Ollama 或 LM Studio 服务器用作模型。',
+    twitterDescription: 'Jenny 是带设备端记忆的免费开源 Android 智能体。GitHub 上的免费 APK 可以把你自己的 Ollama 或 LM Studio 服务器用作模型。',
     audience: '想在自己手机上运行个人 AI 智能体、并想知道哪个版本能保持本地的 Android 用户',
     readTime: '阅读约6分钟',
     educationalLevel: 'Intermediate',
@@ -2227,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny 是一款免费开源、记忆保存在设备上的 Android 智能体，由一名开发者制作。** **[Google Play 上的同名应用](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=zh-CN)机制不同：它是订阅服务，你的消息经开发者服务器发送到云端托管模型。**',
+    leadAnswerBlock: '**Jenny 是一款免费开源、记忆保存在设备上的 Android 智能体，由一名开发者制作。** **GitHub 上的免费 APK 可指向你自己的 Ollama 或 LM Studio 服务器；同名的 Google Play 应用是单独的订阅产品。**',
     quickAnswerTop: {
       zh: {
         question: '想保持本地，应该装哪个？',
@@ -2517,11 +2512,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Jenny 리뷰: 로컬 모델은 GitHub APK만 사용할 수 있습니다',
-    seoTitle: 'Jenny 리뷰: 로컬 모델은 GitHub APK만 가능',
+    title: 'Jenny: 로컬 모델을 쓰는 무료 안드로이드 에이전트',
+    seoTitle: 'Jenny: 로컬 모델을 쓰는 무료 안드로이드 에이전트',
     intro: 'Jenny는 기억과 파일을 휴대전화에 보관하는 Android용 AI 에이전트입니다. 같은 이름의 앱이 두 가지이며, 모델을 직접 고를 수 있는 것은 하나뿐입니다. 이 리뷰는 개발자의 웹사이트, 문서, 개인정보 처리방침, 저장소를 2026년 12월 25일에 읽고 작성했으며, PromptQuorum은 Jenny를 설치하거나 시험하지 않았습니다.',
-    metaDescription: 'Jenny 리뷰: 무료 GitHub APK는 내 모델 서버를 쓸 수 있지만 Google Play 앱은 개발자 서버를 거치는 구독입니다. 설치 전 확인할 점을 정리했습니다.',
-    twitterDescription: '이름은 같은 두 Jenny: 무료 APK는 내 모델, Play 버전은 개발자 서버를 거치는 구독입니다.',
+    metaDescription: 'Jenny는 기기 내 기억을 갖춘 무료 오픈소스 안드로이드 에이전트입니다. GitHub의 무료 APK는 내 Ollama나 LM Studio 서버를 모델로 쓸 수 있습니다.',
+    twitterDescription: 'Jenny는 기기 내 기억을 갖춘 무료 오픈소스 안드로이드 에이전트입니다. GitHub의 무료 APK는 내 Ollama나 LM Studio 서버를 모델로 쓸 수 있습니다.',
     audience: '자신의 휴대전화에서 개인 AI 에이전트를 쓰고 어떤 버전이 로컬로 유지되는지 알고 싶은 Android 사용자',
     readTime: '6분 읽기',
     educationalLevel: 'Intermediate',
@@ -2539,7 +2534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Android',
     ],
-    leadAnswerBlock: '**Jenny는 기기에 기억을 저장하는 무료 오픈소스 Android 에이전트이며, 개발자 한 명이 만듭니다.** **[같은 이름의 Google Play 앱](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ko)은 방식이 다릅니다. 구독제이며 메시지가 개발자 서버를 거쳐 호스팅 모델로 전달됩니다.**',
+    leadAnswerBlock: '**Jenny는 기기에 기억을 저장하는 무료 오픈소스 Android 에이전트이며, 개발자 한 명이 만듭니다.** **GitHub의 무료 APK는 내 Ollama나 LM Studio 서버로 연결할 수 있으며, 같은 이름의 Google Play 앱은 별도의 구독 제품입니다.**',
     quickAnswerTop: {
       ko: {
         question: '로컬로 쓰려면 어느 쪽을 설치해야 합니까?',

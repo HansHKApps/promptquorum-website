@@ -15,17 +15,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
     originalSource: 'https://github.com/wulinteousa2-hash/napari-chat-assistant',
-    nugget: {
-      angle: 'code checks are limited',
-      fact: 'Exact result checks apply only to ordinary NumPy arrays of at most one million elements each; other generated code is reported as finished, unverified.',
-      sourceUrl: 'https://github.com/wulinteousa2-hash/napari-chat-assistant/blob/main/docs/user-guide.md',
-      readDate: '2026-12-25',
-    },
-    title: 'napari Chat Assistant Review: Code Checks Are Limited',
-    seoTitle: 'napari Chat Assistant Review: Code Checks Are Limited',
+    nugget: {"angle": "ask a local model to inspect layers, run image tools and write Python inside napari", "fact": "napari Chat Assistant lets you ask a local model to inspect layers, run image tools and write Python inside napari.", "sourceUrl": "https://github.com/wulinteousa2-hash/napari-chat-assistant/blob/main/docs/user-guide.md", "readDate": "2026-12-25"},
+    title: 'napari Chat Assistant: Local AI Help for Microscopy',
+    seoTitle: 'napari Chat Assistant: Local AI Help for Microscopy',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) is an MIT-licensed plugin that adds a chat panel to the napari image viewer and drives it with a local Ollama or llama.cpp model. Wulin Teo develops it. This review rests on the repository, its user guide and changelog and the PyPI record; PromptQuorum has not installed or tested the plugin.',
-    metaDescription: 'napari Chat Assistant runs microscopy prompts through a local model, but its result checks cover only small arrays. Requirements and limits first.',
-    twitterDescription: 'napari Chat Assistant: local-model help inside napari. Automatic result checks cover only small arrays.',
+    metaDescription: 'napari Chat Assistant lets you ask a local model to inspect layers, run image tools and write Python inside napari. Requirements and result checks.',
+    twitterDescription: 'napari Chat Assistant lets you ask a local model to inspect layers, run image tools and write Python inside napari. Requirements and result checks.',
     audience: 'Researchers who analyse microscopy images in napari and want to know what a local-model assistant does, needs and leaves unverified.',
     readTime: '5 min read',
     educationalLevel: 'Intermediate',
@@ -47,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistant lets you ask a local model to inspect layers, run image tools and write Python inside napari.** **A run that finishes is often not a checked result: exact verification only covers ordinary NumPy arrays of at most one million elements.**',
+    leadAnswerBlock: '**napari Chat Assistant lets you ask a local model to inspect layers, run image tools and write Python inside napari.** **Exact result checking covers ordinary NumPy arrays of up to one million elements, so verify larger results yourself.**',
     quickAnswerTop: {
       en: {
         question: 'Does napari Chat Assistant need a cloud API?',
@@ -301,8 +296,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'napari Chat Assistant Review: Code Checks Are Limited',
-      description: 'napari Chat Assistant runs microscopy prompts through a local model, but its result checks cover only small arrays. Requirements and limits first.',
+      headline: 'napari Chat Assistant: Local AI Help for Microscopy',
+      description: 'napari Chat Assistant lets you ask a local model to inspect layers, run image tools and write Python inside napari. Requirements and result checks.',
       url: 'https://www.promptquorum.com/power-local-llm/napari-chat-assistant-review',
       inLanguage: 'en',
       datePublished: '2026-12-25',
@@ -374,11 +369,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'napari Chat Assistant Test: Ergebnisprüfung begrenzt',
-    seoTitle: 'napari Chat Assistant Test: Ergebnisprüfung begrenzt',
+    title: 'napari Chat Assistant: Lokale KI-Hilfe für Mikroskopie',
+    seoTitle: 'napari Chat Assistant: Lokale KI-Hilfe für Mikroskopie',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) ist ein Plugin unter MIT-Lizenz, das dem Bildbetrachter napari ein Chatfenster hinzufügt und ihn mit einem lokalen Ollama- oder llama.cpp-Modell steuert. Entwickelt wird es von Wulin Teo. Grundlage sind Repository, Benutzerhandbuch, Änderungsprotokoll und PyPI-Eintrag; PromptQuorum hat das Plugin weder installiert noch getestet.',
-    metaDescription: 'napari Chat Assistant bearbeitet Mikroskopie-Anfragen mit lokalem Modell, prüft Ergebnisse aber nur bei kleinen Arrays. Vorab die Voraussetzungen.',
-    twitterDescription: 'napari Chat Assistant: lokales Modell direkt in napari. Automatische Ergebnisprüfung nur für kleine Arrays.',
+    metaDescription: 'napari Chat Assistant lässt ein lokales Modell Ebenen prüfen, Bildwerkzeuge ausführen und Python in napari schreiben. Voraussetzungen und Ergebnisprüfung.',
+    twitterDescription: 'napari Chat Assistant lässt ein lokales Modell Ebenen prüfen, Bildwerkzeuge ausführen und Python in napari schreiben. Voraussetzungen und Ergebnisprüfung.',
     audience: 'Forschende, die Mikroskopiebilder in napari auswerten und wissen wollen, was ein Assistent mit lokalem Modell tut, braucht und ungeprüft lässt.',
     readTime: '5 Min. Lesezeit',
     educationalLevel: 'Intermediate',
@@ -400,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistant lässt ein lokales Modell in napari Ebenen untersuchen, Bildwerkzeuge ausführen und Python schreiben.** **Ein abgeschlossener Lauf ist oft kein geprüftes Ergebnis: Eine exakte Prüfung gibt es nur für gewöhnliche NumPy-Arrays mit höchstens einer Million Elementen.**',
+    leadAnswerBlock: '**napari Chat Assistant lässt ein lokales Modell in napari Ebenen untersuchen, Bildwerkzeuge ausführen und Python schreiben.** **Die exakte Ergebnisprüfung deckt normale NumPy-Arrays bis eine Million Elemente ab; größere Ergebnisse prüfen Sie selbst.**',
     quickAnswerTop: {
       de: {
         question: 'Braucht napari Chat Assistant eine Cloud-API?',
@@ -659,11 +654,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Test napari Chat Assistant : vérification limitée',
-    seoTitle: 'Test napari Chat Assistant : vérification limitée',
+    title: 'napari Chat Assistant : aide IA locale pour la microscopie',
+    seoTitle: 'napari Chat Assistant : aide IA locale pour la microscopie',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) est un plugin sous licence MIT qui ajoute un panneau de discussion à la visionneuse d’images napari et la pilote avec un modèle local Ollama ou llama.cpp. Wulin Teo le développe. Ce test repose sur le dépôt, le guide, le journal des modifications et la fiche PyPI ; PromptQuorum ne l’a ni installé ni essayé.',
-    metaDescription: 'napari Chat Assistant traite la microscopie avec un modèle local, mais ne vérifie que de petits tableaux. Prérequis et limites avant installation.',
-    twitterDescription: 'napari Chat Assistant : un modèle local dans napari. La vérification automatique ne couvre que de petits tableaux.',
+    metaDescription: 'napari Chat Assistant laisse un modèle local inspecter les couches, lancer des outils d’image et écrire du Python dans napari.',
+    twitterDescription: 'napari Chat Assistant laisse un modèle local inspecter les couches, lancer des outils d’image et écrire du Python dans napari.',
     audience: 'Chercheurs qui analysent des images de microscopie dans napari et veulent savoir ce qu’un assistant local fait, exige et laisse non vérifié.',
     readTime: '5 min de lecture',
     educationalLevel: 'Intermediate',
@@ -685,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistant permet de demander à un modèle local d’inspecter des calques, de lancer des outils d’image et d’écrire du Python dans napari.** **Une exécution terminée n’est souvent pas un résultat vérifié : la vérification exacte ne couvre que des tableaux NumPy ordinaires d’un million d’éléments au plus.**',
+    leadAnswerBlock: '**napari Chat Assistant permet de demander à un modèle local d’inspecter des calques, de lancer des outils d’image et d’écrire du Python dans napari.** **La vérification exacte des résultats couvre les tableaux NumPy ordinaires jusqu’à un million d’éléments ; vérifiez vous-même les résultats plus grands.**',
     quickAnswerTop: {
       fr: {
         question: 'napari Chat Assistant nécessite-t-il une API cloud ?',
@@ -944,11 +939,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Análisis de napari Chat Assistant: control limitado',
-    seoTitle: 'Análisis de napari Chat Assistant: control limitado',
+    title: 'napari Chat Assistant: ayuda de IA local para microscopía',
+    seoTitle: 'napari Chat Assistant: ayuda de IA local para microscopía',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) es un plugin con licencia MIT que añade un panel de chat al visor de imágenes napari y lo maneja con un modelo local de Ollama o llama.cpp. Lo desarrolla Wulin Teo. Este análisis se basa en el repositorio, la guía de usuario, el registro de cambios y PyPI; PromptQuorum no lo ha instalado ni probado.',
-    metaDescription: 'napari Chat Assistant trata microscopía con un modelo local, pero solo verifica matrices pequeñas. Requisitos y límites antes de instalarlo.',
-    twitterDescription: 'napari Chat Assistant: un modelo local dentro de napari. La verificación automática solo cubre matrices pequeñas.',
+    metaDescription: 'napari Chat Assistant permite que un modelo local inspeccione capas, ejecute herramientas de imagen y escriba Python dentro de napari.',
+    twitterDescription: 'napari Chat Assistant permite que un modelo local inspeccione capas, ejecute herramientas de imagen y escriba Python dentro de napari.',
     audience: 'Investigadores que analizan imágenes de microscopía en napari y quieren saber qué hace un asistente local, qué exige y qué deja sin verificar.',
     readTime: '5 min de lectura',
     educationalLevel: 'Intermediate',
@@ -970,7 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistant permite pedir a un modelo local que inspeccione capas, ejecute herramientas de imagen y escriba Python dentro de napari.** **Que algo termine no significa que esté verificado: la comprobación exacta solo cubre matrices NumPy normales de un millón de elementos como máximo.**',
+    leadAnswerBlock: '**napari Chat Assistant permite pedir a un modelo local que inspeccione capas, ejecute herramientas de imagen y escriba Python dentro de napari.** **La comprobación exacta cubre arrays NumPy normales de hasta un millón de elementos; comprueba tú mismo los resultados mayores.**',
     quickAnswerTop: {
       es: {
         question: '¿napari Chat Assistant necesita una API en la nube?',
@@ -1229,11 +1224,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Análise do napari Chat Assistant: checagem parcial',
-    seoTitle: 'Análise do napari Chat Assistant: checagem parcial',
+    title: 'napari Chat Assistant: ajuda de IA local para microscopia',
+    seoTitle: 'napari Chat Assistant: ajuda de IA local para microscopia',
     intro: 'O [napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) é um plugin sob licença MIT que adiciona um painel de chat ao visualizador de imagens napari e o comanda com um modelo local do Ollama ou llama.cpp. Quem desenvolve é Wulin Teo. Esta análise se baseia no repositório, no guia do usuário, no changelog e no PyPI; o PromptQuorum não o instalou nem testou.',
-    metaDescription: 'O napari Chat Assistant trata microscopia com um modelo local, mas só verifica matrizes pequenas. Veja requisitos e limites antes de instalar.',
-    twitterDescription: 'napari Chat Assistant: um modelo local dentro do napari. A verificação automática só cobre matrizes pequenas.',
+    metaDescription: 'napari Chat Assistant deixa um modelo local inspecionar camadas, executar ferramentas de imagem e escrever Python dentro do napari.',
+    twitterDescription: 'napari Chat Assistant deixa um modelo local inspecionar camadas, executar ferramentas de imagem e escrever Python dentro do napari.',
     audience: 'Pesquisadores que analisam imagens de microscopia no napari e querem saber o que um assistente local faz, exige e deixa sem verificar.',
     readTime: '5 min de leitura',
     educationalLevel: 'Intermediate',
@@ -1255,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**O napari Chat Assistant permite pedir a um modelo local que inspecione camadas, execute ferramentas de imagem e escreva Python dentro do napari.** **Uma execução concluída muitas vezes não é um resultado verificado: a checagem exata só cobre matrizes NumPy comuns com no máximo um milhão de elementos.**',
+    leadAnswerBlock: '**O napari Chat Assistant permite pedir a um modelo local que inspecione camadas, execute ferramentas de imagem e escreva Python dentro do napari.** **A verificação exata cobre arrays NumPy comuns de até um milhão de elementos; confira você mesmo os resultados maiores.**',
     quickAnswerTop: {
       pt: {
         question: 'O napari Chat Assistant precisa de uma API na nuvem?',
@@ -1514,11 +1509,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'napari Chat Assistant評価：自動検証は限定的',
-    seoTitle: 'napari Chat Assistant評価：自動検証は限定的',
+    title: 'napari Chat Assistant：顕微鏡のローカルAI',
+    seoTitle: 'napari Chat Assistant：顕微鏡のローカルAI',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant)は、画像ビューアーnapariにチャットパネルを追加し、ローカルのOllamaまたはllama.cppのモデルで操作するMITライセンスのプラグインです。開発者はWulin Teo氏です。本レビューはリポジトリ、ユーザーガイド、変更履歴、PyPIの情報に基づきます。PromptQuorumはインストールもテストもしていません。',
-    metaDescription: 'napari Chat Assistantはローカルモデルで顕微鏡画像の操作を支援しますが、結果の自動検証は小さな配列のみです。導入前の要件と限界を解説。',
-    twitterDescription: 'napari Chat Assistant：napari内で使うローカルモデル。結果の自動検証は小さな配列だけです。',
+    metaDescription: 'napari Chat Assistantは、ローカルモデルにレイヤーの確認、画像ツールの実行、napari内でのPython記述を任せられます。要件と結果の確認方法を解説します。',
+    twitterDescription: 'napari Chat Assistantは、ローカルモデルにレイヤーの確認、画像ツールの実行、napari内でのPython記述を任せられます。要件と結果の確認方法を解説します。',
     audience: 'napariで顕微鏡画像を解析し、ローカルモデルのアシスタントが何をし、何を必要とし、何を検証しないかを知りたい研究者。',
     readTime: '5分で読める',
     educationalLevel: 'Intermediate',
@@ -1540,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistantは、ローカルモデルにレイヤーの確認、画像ツールの実行、Pythonの作成をnapari上で依頼できるプラグインです。** **処理が終わっても検証済みとは限りません。厳密な確認は100万要素以下の通常のNumPy配列にしか行われません。**',
+    leadAnswerBlock: '**napari Chat Assistantは、ローカルモデルにレイヤーの確認、画像ツールの実行、Pythonの作成をnapari上で依頼できるプラグインです。** **厳密な結果検証は100万要素以下の通常のNumPy配列が対象なので、それより大きい結果は自分で確認してください。**',
     quickAnswerTop: {
       ja: {
         question: 'napari Chat AssistantはクラウドAPIが必要ですか？',
@@ -1799,11 +1794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'napari Chat Assistant 评测：自动核验有限',
-    seoTitle: 'napari Chat Assistant 评测：自动核验有限',
+    title: 'napari Chat Assistant：显微图像本地 AI',
+    seoTitle: 'napari Chat Assistant：显微图像本地 AI',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) 是一个 MIT 许可证插件，为图像查看器 napari 增加聊天面板，用本地的 Ollama 或 llama.cpp 模型来操作它。开发者是 Wulin Teo。本评测依据代码仓库、用户指南、更新日志和 PyPI 记录；PromptQuorum 没有安装或测试过该插件。',
-    metaDescription: 'napari Chat Assistant 用本地模型协助显微图像分析，但结果自动核验只覆盖小型数组。安装前请先了解运行要求、代码执行方式和验证局限。',
-    twitterDescription: 'napari Chat Assistant：在 napari 里使用本地模型。自动结果核验只覆盖小型数组。',
+    metaDescription: 'napari Chat Assistant 让本地模型在 napari 中检查图层、运行图像工具并编写 Python。介绍使用要求与结果核对方式。',
+    twitterDescription: 'napari Chat Assistant 让本地模型在 napari 中检查图层、运行图像工具并编写 Python。介绍使用要求与结果核对方式。',
     audience: '在 napari 中分析显微图像、想了解本地模型助手能做什么、需要什么、哪些结果未经核验的研究人员。',
     readTime: '阅读约5分钟',
     educationalLevel: 'Intermediate',
@@ -1825,7 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistant 让你在 napari 里请本地模型检查图层、运行图像工具和编写 Python。** **运行完成往往不等于结果已核验：精确校验只适用于不超过一百万个元素的普通 NumPy 数组。**',
+    leadAnswerBlock: '**napari Chat Assistant 让你在 napari 里请本地模型检查图层、运行图像工具和编写 Python。** **精确的结果核对涵盖不超过一百万个元素的普通 NumPy 数组，更大的结果请自行验证。**',
     quickAnswerTop: {
       zh: {
         question: 'napari Chat Assistant 需要云端 API 吗？',
@@ -2084,11 +2079,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'مراجعة napari Chat Assistant: التحقق من النتائج محدود',
-    seoTitle: 'مراجعة napari Chat Assistant: التحقق من النتائج محدود',
+    title: 'napari Chat Assistant: مساعد ذكاء محلي للمجهر',
+    seoTitle: 'napari Chat Assistant: مساعد ذكاء محلي للمجهر',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant) إضافة برخصة MIT تضيف لوحة محادثة إلى عارض الصور napari وتتحكم فيه بنموذج محلي عبر Ollama أو llama.cpp. يطوّرها Wulin Teo. تستند هذه المراجعة إلى المستودع ودليل المستخدم وسجل التغييرات وPyPI، ولم يثبّتها PromptQuorum ولم يختبرها.',
-    metaDescription: 'تعمل napari Chat Assistant بنموذج محلي على صور المجهر، لكن التحقق الآلي من النتائج يشمل المصفوفات الصغيرة فقط. اعرف المتطلبات والحدود قبل التثبيت.',
-    twitterDescription: 'napari Chat Assistant: نموذج محلي داخل napari. التحقق الآلي من النتائج يشمل المصفوفات الصغيرة فقط.',
+    metaDescription: 'يتيح napari Chat Assistant لنموذج محلي فحص الطبقات وتشغيل أدوات الصور وكتابة Python داخل napari. المتطلبات وطرق التحقق من النتائج.',
+    twitterDescription: 'يتيح napari Chat Assistant لنموذج محلي فحص الطبقات وتشغيل أدوات الصور وكتابة Python داخل napari. المتطلبات وطرق التحقق من النتائج.',
     audience: 'الباحثون الذين يحللون صور المجهر في napari ويريدون معرفة ما يفعله مساعد بنموذج محلي وما يحتاجه وما يتركه دون تحقق.',
     readTime: '5 دقائق للقراءة',
     educationalLevel: 'Intermediate',
@@ -2110,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**تتيح napari Chat Assistant أن تطلب من نموذج محلي فحص الطبقات وتشغيل أدوات الصور وكتابة Python داخل napari.** **انتهاء التشغيل لا يعني غالباً أن النتيجة مُتحقَّق منها: التحقق الدقيق يشمل فقط مصفوفات NumPy العادية بمليون عنصر على الأكثر.**',
+    leadAnswerBlock: '**تتيح napari Chat Assistant أن تطلب من نموذج محلي فحص الطبقات وتشغيل أدوات الصور وكتابة Python داخل napari.** **يغطي التحقق الدقيق من النتائج مصفوفات NumPy العادية حتى مليون عنصر، لذا تحقق بنفسك من النتائج الأكبر.**',
     quickAnswerTop: {
       ar: {
         question: 'هل تحتاج napari Chat Assistant إلى واجهة سحابية؟',
@@ -2369,11 +2364,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'napari Chat Assistant 리뷰: 자동 검증은 제한적',
-    seoTitle: 'napari Chat Assistant 리뷰: 자동 검증은 제한적',
+    title: 'napari Chat Assistant: 현미경 이미지용 로컬 AI',
+    seoTitle: 'napari Chat Assistant: 현미경 이미지용 로컬 AI',
     intro: '[napari Chat Assistant](https://napari-hub.org/plugins/napari-chat-assistant)는 이미지 뷰어 napari에 채팅 패널을 추가하고 로컬 Ollama 또는 llama.cpp 모델로 조작하는 MIT 라이선스 플러그인입니다. 개발자는 Wulin Teo입니다. 이 리뷰는 저장소, 사용자 가이드, 변경 기록, PyPI 정보를 근거로 하며 PromptQuorum은 설치하거나 테스트하지 않았습니다.',
-    metaDescription: 'napari Chat Assistant는 로컬 모델로 현미경 이미지 작업을 돕지만 결과 자동 검증은 작은 배열만 대상입니다. 설치 전 요구 사항과 한계를 정리합니다.',
-    twitterDescription: 'napari Chat Assistant: napari 안의 로컬 모델. 결과 자동 검증은 작은 배열에만 적용됩니다.',
+    metaDescription: 'napari Chat Assistant는 로컬 모델이 napari 안에서 레이어를 살피고 이미지 도구를 실행하며 Python을 작성하게 합니다. 요구 사항과 결과 확인 방법을 다룹니다.',
+    twitterDescription: 'napari Chat Assistant는 로컬 모델이 napari 안에서 레이어를 살피고 이미지 도구를 실행하며 Python을 작성하게 합니다. 요구 사항과 결과 확인 방법을 다룹니다.',
     audience: 'napari에서 현미경 이미지를 분석하며, 로컬 모델 도우미가 무엇을 하고 필요로 하며 무엇을 검증하지 않는지 알고 싶은 연구자.',
     readTime: '5분 읽기',
     educationalLevel: 'Intermediate',
@@ -2395,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_hardware_mentioned: [
       'Workstation',
     ],
-    leadAnswerBlock: '**napari Chat Assistant는 로컬 모델에게 napari 안에서 레이어 확인, 이미지 도구 실행, Python 작성을 요청할 수 있게 해 줍니다.** **실행이 끝났다고 검증된 결과는 아닌 경우가 많습니다. 정확한 검증은 100만 개 이하 원소의 일반 NumPy 배열에만 적용됩니다.**',
+    leadAnswerBlock: '**napari Chat Assistant는 로컬 모델에게 napari 안에서 레이어 확인, 이미지 도구 실행, Python 작성을 요청할 수 있게 해 줍니다.** **정확한 결과 검증은 100만 개 이하 요소의 일반 NumPy 배열을 대상으로 하므로, 더 큰 결과는 직접 확인하세요.**',
     quickAnswerTop: {
       ko: {
         question: 'napari Chat Assistant에 클라우드 API가 필요합니까?',

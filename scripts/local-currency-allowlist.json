@@ -316,6 +316,10 @@
     "src/lib/local-llms/articles/best-ai-coding-assistant-local-llm.ts": {
       "reason": "All dollar amounts are vendor-billed USD SaaS prices from the tools' own pricing pages: Grok Build (formerly Cursor) Plus and Premium, Sourcegraph Cody, Tabnine, Devin Desktop and GitHub Copilot plans, plus one illustrative hourly-rate example; no hardware, shop or retail prices.",
       "date": "2026-12-26"
+    },
+    "src/lib/power-local-llm/articles/ghosty-notes-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices from GrowthX Group, LLC (Ghosty Notes free plan $0, Pro $5 a month or $54 a year, stated in US dollars on the maker's pricing page); no hardware or retail prices.",
+      "date": "2026-12-29"
     }
   }
 }

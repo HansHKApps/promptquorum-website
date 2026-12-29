@@ -417,7 +417,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "From the Maker",
         "content": [
           "York of ActNow replied to this review with corrections on the release status, features and interface languages; they are applied. On 28 December 2026 York wrote again and sent no further corrections for this page. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
-          "“I built AudioSmith because I wanted voice work to run on my own Mac, without uploading recordings or paying per character. It is for podcasters, audiobook authors and video makers, and for developers who need speech on localhost. What it does best is take a whole job from start to finish: a book becomes an M4B with chapters, or a video is dubbed in each speaker's own cloned voice. It is free and open source, and I keep working on speed and on more natural voices.”"
+          "“I built AudioSmith because I wanted voice work to run on my own Mac, without uploading recordings or paying per character. It is for podcasters, audiobook authors and video makers, and for developers who need speech on localhost. What it does best is take a whole job from start to finish: a book becomes an M4B with chapters, or a video is dubbed in each speaker's own cloned voice. It is free and open source, and I keep working on speed and on more natural voices.”",
+          "“AudioSmith puts text to speech, voice cloning, transcription and dubbing in one Mac app, using open models that run locally. It is free and open source under AGPL-3.0, so anyone can read how it works.”"
         ],
         "note": "— York (ActNow), maker of AudioSmith"
       },
@@ -891,7 +892,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vom Entwickler",
         "content": [
           "York von ActNow hat auf diese Übersicht mit Korrekturen zum Release-Stand, zu Funktionen und zu den Oberflächensprachen geantwortet; sie sind eingearbeitet. Am 28. Dezember 2026 hat York sich erneut gemeldet und für diese Seite keine weiteren Korrekturen geschickt. Die folgende Notiz gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
-          "„Ich habe AudioSmith gebaut, weil ich wollte, dass Sprachproduktion auf meinem eigenen Mac läuft, ohne Aufnahmen hochzuladen oder pro Zeichen zu bezahlen. Es ist für Podcaster, Hörbuchautoren und Videomacher gedacht und für Entwickler, die Sprachfunktionen auf localhost brauchen. Am besten ist es darin, eine ganze Aufgabe von Anfang bis Ende zu erledigen: Aus einem Buch wird ein M4B mit Kapiteln, oder ein Video wird mit der geklonten Stimme jeder sprechenden Person synchronisiert. Es ist kostenlos und quelloffen, und ich arbeite weiter an der Geschwindigkeit und an natürlicheren Stimmen.“"
+          "„Ich habe AudioSmith gebaut, weil ich wollte, dass Sprachproduktion auf meinem eigenen Mac läuft, ohne Aufnahmen hochzuladen oder pro Zeichen zu bezahlen. Es ist für Podcaster, Hörbuchautoren und Videomacher gedacht und für Entwickler, die Sprachfunktionen auf localhost brauchen. Am besten ist es darin, eine ganze Aufgabe von Anfang bis Ende zu erledigen: Aus einem Buch wird ein M4B mit Kapiteln, oder ein Video wird mit der geklonten Stimme jeder sprechenden Person synchronisiert. Es ist kostenlos und quelloffen, und ich arbeite weiter an der Geschwindigkeit und an natürlicheren Stimmen.“",
+          "„AudioSmith vereint Text-to-Speech, Stimmklonen, Transkription und Synchronisation in einer Mac-App und nutzt dafür offene Modelle, die lokal laufen. Es ist kostenlos und Open Source unter AGPL-3.0, sodass jeder nachlesen kann, wie es funktioniert.“"
         ],
         "note": "— York (ActNow), Entwickler von AudioSmith"
       },
@@ -1365,7 +1367,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Del desarrollador",
         "content": [
           "York, de ActNow, respondió a esta reseña con correcciones sobre el estado de las versiones, las funciones y los idiomas de la interfaz; ya están aplicadas. El 28 de diciembre de 2026, York volvió a escribir y no envió más correcciones para esta página. La nota siguiente son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
-          "“Creé AudioSmith porque quería que el trabajo de voz se ejecutara en mi propio Mac, sin subir grabaciones ni pagar por carácter. Es para podcasters, autores de audiolibros y creadores de vídeo, y para desarrolladores que necesitan voz en localhost. Lo que mejor hace es completar un trabajo de principio a fin: un libro se convierte en un M4B con capítulos, o un vídeo se dobla con la voz clonada de cada hablante. Es gratuito y de código abierto, y sigo trabajando en la velocidad y en voces más naturales.”"
+          "“Creé AudioSmith porque quería que el trabajo de voz se ejecutara en mi propio Mac, sin subir grabaciones ni pagar por carácter. Es para podcasters, autores de audiolibros y creadores de vídeo, y para desarrolladores que necesitan voz en localhost. Lo que mejor hace es completar un trabajo de principio a fin: un libro se convierte en un M4B con capítulos, o un vídeo se dobla con la voz clonada de cada hablante. Es gratuito y de código abierto, y sigo trabajando en la velocidad y en voces más naturales.”",
+          "“AudioSmith reúne texto a voz, clonación de voz, transcripción y doblaje en una sola app para Mac, con modelos abiertos que se ejecutan en local. Es gratuito y de código abierto bajo AGPL-3.0, así que cualquiera puede ver cómo funciona.”"
         ],
         "note": "— York (ActNow), desarrollador de AudioSmith"
       },
@@ -1839,7 +1842,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Le mot du développeur",
         "content": [
           "York, d’ActNow, a répondu à cet avis avec des corrections sur l’état des versions, les fonctions et les langues de l’interface ; elles sont intégrées. Le 28 décembre 2026, York a écrit de nouveau et n’a envoyé aucune autre correction pour cette page. La note ci-dessous reprend les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
-          "“J’ai créé AudioSmith parce que je voulais que le travail vocal s’exécute sur mon propre Mac, sans envoyer d’enregistrements ni payer au caractère. Il s’adresse aux podcasteurs, aux auteurs de livres audio et aux vidéastes, ainsi qu’aux développeurs qui ont besoin de la voix sur localhost. Ce qu’il fait le mieux, c’est mener un travail complet du début à la fin : un livre devient un M4B avec chapitres, ou une vidéo est doublée avec la voix clonée de chaque intervenant. Il est gratuit et open source, et je continue à travailler sur la vitesse et sur des voix plus naturelles.”"
+          "“J’ai créé AudioSmith parce que je voulais que le travail vocal s’exécute sur mon propre Mac, sans envoyer d’enregistrements ni payer au caractère. Il s’adresse aux podcasteurs, aux auteurs de livres audio et aux vidéastes, ainsi qu’aux développeurs qui ont besoin de la voix sur localhost. Ce qu’il fait le mieux, c’est mener un travail complet du début à la fin : un livre devient un M4B avec chapitres, ou une vidéo est doublée avec la voix clonée de chaque intervenant. Il est gratuit et open source, et je continue à travailler sur la vitesse et sur des voix plus naturelles.”",
+          "“AudioSmith réunit synthèse vocale, clonage de voix, transcription et doublage dans une seule appli Mac, avec des modèles ouverts qui s’exécutent en local. Il est gratuit et open source sous licence AGPL-3.0 : chacun peut donc lire son fonctionnement.”"
         ],
         "note": "— York (ActNow), développeur d’AudioSmith"
       },
@@ -2313,7 +2317,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "開発者から",
         "content": [
           "ActNowのYork氏から、このレビューに対してリリース状況、機能、インターフェース言語の修正が寄せられ、反映しました。York氏から2026年12月28日に再度連絡があり、このページへの追加の修正はありませんでした。以下は開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
-          "“AudioSmithを作ったのは、録音をアップロードしたり文字数ごとに料金を払ったりせずに、音声の作業を自分のMacで実行したかったからです。ポッドキャスター、オーディオブックの著者、動画制作者、そしてlocalhostで音声機能を必要とする開発者に向けたアプリです。いちばん得意なのは、ひとつの仕事を最初から最後まで仕上げることです。本は章付きのM4Bになり、動画は話者それぞれのクローン音声で吹き替えられます。無料のオープンソースで、速度の向上とより自然な声のための開発を続けています。”"
+          "“AudioSmithを作ったのは、録音をアップロードしたり文字数ごとに料金を払ったりせずに、音声の作業を自分のMacで実行したかったからです。ポッドキャスター、オーディオブックの著者、動画制作者、そしてlocalhostで音声機能を必要とする開発者に向けたアプリです。いちばん得意なのは、ひとつの仕事を最初から最後まで仕上げることです。本は章付きのM4Bになり、動画は話者それぞれのクローン音声で吹き替えられます。無料のオープンソースで、速度の向上とより自然な声のための開発を続けています。”",
+          "“AudioSmithは、音声合成、音声クローン、文字起こし、吹き替えを1つのMacアプリにまとめ、ローカルで動作するオープンモデルを使います。AGPL-3.0の無料オープンソースなので、誰でも仕組みを確認できます。”"
         ],
         "note": "— York氏（ActNow）、AudioSmith開発者"
       },
@@ -2787,7 +2792,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "开发者的话",
         "content": [
           "ActNow 的 York 就本评测发来了关于版本状态、功能和界面语言的更正，均已采纳。York 于 2026 年 12 月 28 日再次来信，未对本页提出新的更正。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
-          "“我开发 AudioSmith，是因为我希望语音工作能在自己的 Mac 上完成，不用上传录音，也不用按字符付费。它面向播客创作者、有声书作者和视频制作者，也面向需要在 localhost 上使用语音功能的开发者。它最擅长的是把一整项工作从头做到尾：一本书变成带章节的 M4B，或者一段视频用每位说话人自己的克隆声音完成配音。它免费且开源，我也在持续改进速度，让声音更自然。”"
+          "“我开发 AudioSmith，是因为我希望语音工作能在自己的 Mac 上完成，不用上传录音，也不用按字符付费。它面向播客创作者、有声书作者和视频制作者，也面向需要在 localhost 上使用语音功能的开发者。它最擅长的是把一整项工作从头做到尾：一本书变成带章节的 M4B，或者一段视频用每位说话人自己的克隆声音完成配音。它免费且开源，我也在持续改进速度，让声音更自然。”",
+          "“AudioSmith 把文字转语音、声音克隆、转写和配音集成在一个 Mac 应用里，使用在本地运行的开放模型。它在 AGPL-3.0 下免费开源，任何人都可以查看其工作原理。”"
         ],
         "note": "— York（ActNow），AudioSmith 开发者"
       },
@@ -3261,7 +3267,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Do desenvolvedor",
         "content": [
           "York, da ActNow, respondeu a esta análise com correções sobre o status das versões, as funções e os idiomas da interface; elas foram aplicadas. Em 28 de dezembro de 2026, York escreveu de novo e não enviou mais correções para esta página. A nota abaixo são as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
-          "“Criei o AudioSmith porque queria que o trabalho de voz rodasse no meu próprio Mac, sem enviar gravações nem pagar por caractere. Ele é para podcasters, autores de audiolivros e criadores de vídeo, e para desenvolvedores que precisam de voz em localhost. O que ele faz melhor é levar um trabalho inteiro do começo ao fim: um livro vira um M4B com capítulos, ou um vídeo é dublado com a voz clonada de cada falante. É gratuito e de código aberto, e continuo trabalhando na velocidade e em vozes mais naturais.”"
+          "“Criei o AudioSmith porque queria que o trabalho de voz rodasse no meu próprio Mac, sem enviar gravações nem pagar por caractere. Ele é para podcasters, autores de audiolivros e criadores de vídeo, e para desenvolvedores que precisam de voz em localhost. O que ele faz melhor é levar um trabalho inteiro do começo ao fim: um livro vira um M4B com capítulos, ou um vídeo é dublado com a voz clonada de cada falante. É gratuito e de código aberto, e continuo trabalhando na velocidade e em vozes mais naturais.”",
+          "“O AudioSmith reúne texto para fala, clonagem de voz, transcrição e dublagem em um único app para Mac, usando modelos abertos que rodam localmente. É gratuito e de código aberto sob a AGPL-3.0, então qualquer pessoa pode ver como funciona.”"
         ],
         "note": "— York (ActNow), desenvolvedor do AudioSmith"
       },
@@ -3735,7 +3742,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "من المطوّر",
         "content": [
           "ردّ York من ActNow على هذه المراجعة بتصحيحات حول حالة الإصدارات والميزات ولغات الواجهة، وقد طُبّقت. وفي 28 ديسمبر 2026 كتب York مرة أخرى ولم يرسل تصحيحات إضافية لهذه الصفحة. الملاحظة التالية هي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
-          "“بنيتُ AudioSmith لأنني أردت أن يعمل الإنتاج الصوتي على جهاز Mac الخاص بي، دون رفع التسجيلات أو الدفع مقابل كل حرف. وهو موجّه لصانعي البودكاست ومؤلفي الكتب الصوتية ومنتجي الفيديو، وللمطورين الذين يحتاجون إلى خدمات الكلام على localhost. وأفضل ما يفعله هو إنجاز المهمة كاملة من البداية إلى النهاية: يتحول الكتاب إلى ملف M4B بفصول، أو يُدبلَج الفيديو بالصوت المستنسخ لكل متحدث. وهو مجاني ومفتوح المصدر، وأواصل العمل على السرعة وعلى أصوات أكثر طبيعية.”"
+          "“بنيتُ AudioSmith لأنني أردت أن يعمل الإنتاج الصوتي على جهاز Mac الخاص بي، دون رفع التسجيلات أو الدفع مقابل كل حرف. وهو موجّه لصانعي البودكاست ومؤلفي الكتب الصوتية ومنتجي الفيديو، وللمطورين الذين يحتاجون إلى خدمات الكلام على localhost. وأفضل ما يفعله هو إنجاز المهمة كاملة من البداية إلى النهاية: يتحول الكتاب إلى ملف M4B بفصول، أو يُدبلَج الفيديو بالصوت المستنسخ لكل متحدث. وهو مجاني ومفتوح المصدر، وأواصل العمل على السرعة وعلى أصوات أكثر طبيعية.”",
+          "“يجمع AudioSmith تحويل النص إلى كلام واستنساخ الصوت والتفريغ النصي والدبلجة في تطبيق واحد لجهاز Mac، باستخدام نماذج مفتوحة تعمل محليًا. وهو مجاني ومفتوح المصدر بموجب رخصة AGPL-3.0، ليتمكن أي شخص من الاطلاع على طريقة عمله.”"
         ],
         "note": "— York (ActNow)، مطوّر AudioSmith"
       },
@@ -4209,7 +4217,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "개발자의 말",
         "content": [
           "ActNow의 York가 이 리뷰에 대해 출시 상태, 기능, 인터페이스 언어에 관한 정정을 보내 와 반영했습니다. 2026년 12월 28일에 York가 다시 연락했으며 이 페이지에 대한 추가 정정은 없었습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
-          "“AudioSmith를 만든 이유는 녹음을 업로드하거나 글자 수만큼 비용을 내지 않고 제 Mac에서 음성 작업을 하고 싶었기 때문입니다. 팟캐스터, 오디오북 저자, 영상 제작자, 그리고 localhost에서 음성 기능이 필요한 개발자를 위한 앱입니다. 가장 잘하는 일은 작업 하나를 처음부터 끝까지 마치는 것입니다. 책은 챕터가 있는 M4B가 되고, 영상은 화자마다 복제한 본인의 목소리로 더빙됩니다. 무료 오픈소스이며, 속도와 더 자연스러운 목소리를 위해 계속 작업하고 있습니다.”"
+          "“AudioSmith를 만든 이유는 녹음을 업로드하거나 글자 수만큼 비용을 내지 않고 제 Mac에서 음성 작업을 하고 싶었기 때문입니다. 팟캐스터, 오디오북 저자, 영상 제작자, 그리고 localhost에서 음성 기능이 필요한 개발자를 위한 앱입니다. 가장 잘하는 일은 작업 하나를 처음부터 끝까지 마치는 것입니다. 책은 챕터가 있는 M4B가 되고, 영상은 화자마다 복제한 본인의 목소리로 더빙됩니다. 무료 오픈소스이며, 속도와 더 자연스러운 목소리를 위해 계속 작업하고 있습니다.”",
+          "“AudioSmith는 음성 합성, 음성 복제, 받아쓰기, 더빙을 하나의 Mac 앱에 담았으며 로컬에서 실행되는 오픈 모델을 사용합니다. AGPL-3.0 라이선스의 무료 오픈소스이므로 누구나 작동 방식을 직접 확인할 수 있습니다.”"
         ],
         "note": "— York(ActNow), AudioSmith 개발자"
       },

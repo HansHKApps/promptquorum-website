@@ -680,6 +680,8 @@ import { app as app_avibe } from './apps/avibe'
 import { app as app_dagu } from './apps/dagu'
 import { app as app_compunity } from './apps/compunity'
 import { app as app_dictaflow } from './apps/dictaflow'
+import { app as app_heynixi } from './apps/heynixi'
+import { app as app_ghosty_notes } from './apps/ghosty-notes'
 import { app as app_martinloop } from './apps/martinloop'
 import { app as app_vigil_soc } from './apps/vigil-soc'
 import { app as app_ilastik } from './apps/ilastik'
@@ -1906,6 +1908,8 @@ export const localAiApps: ToolRecord[] = [
   app_dagu,
   app_compunity,
   app_dictaflow,
+  app_heynixi,
+  app_ghosty_notes,
   app_martinloop,
   app_vigil_soc,
   app_ilastik,

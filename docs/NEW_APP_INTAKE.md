@@ -6,7 +6,7 @@ Runbook for when a founder/vendor emails about their app/tool and it needs to go
 This doc sequences existing pieces — it does not duplicate them. Read the linked skill/doc
 at each step; this is the checklist that ties them together in order.
 
-> **Owner rule 2026-12-05:** "add an app" = every step below, including 4b (platform roundups) and the merge to main. Nothing here is optional or out of scope; only the deploy stays on demand.
+> **Owner rule 2026-12-05:** "add an app" = every step below, including 4b (platform roundups), 4c (every existing list that fits) and the merge to main. Nothing here is optional or out of scope; only the deploy stays on demand.
 
 ## Prerequisites
 
@@ -138,6 +138,26 @@ them automatically. If the tile lists `ios` and/or `android` and is a chat/LLM a
 bookmark tool), add it to the matching roundup(s): a section in all 9 locales, a TOC entry, a
 `dateModified` bump (block + schema). Never invent benchmark numbers — if the app was not measured on
 the test phones, say so in the section. Check with `npm run validate-platform-roundups` (warn-only).
+
+### 4c. Add it to EVERY existing list that fits (owner rule 2026-12-29, HARD)
+Every "best ... apps" list page (`scripts/lists/specs/<list-slug>.ts` + its 8 locale files in `scripts/lists/specs/<list-slug>/`,
+generated into `src/lib/power-local-llm/articles/<list-slug>.ts` by `scripts/lists/gen-list.ts`) gets the new app as a **hand-written
+pick** when the app fits it. The "all apps" table at the end of a list fills itself from the tile (`list-roundups.ts`), the picks do not.
+
+- **Find the lists:** `grep -l "<category or sibling app slug>" scripts/lists/specs/*.ts` and read `LIST_ROUNDUP` in
+  `src/lib/power-local-llm/list-roundups.ts`. Check every list of the app's category and every device sibling (all devices, Mac,
+  Windows, iPhone, Android, open source, free, ...).
+- **Fits =** the list's topic matches the app's categories AND the list's filter holds for the tile (platform, open-source licence,
+  price, locality). A closed-source app does not go on an open-source list; a Mac-only app does not go on a Windows list. When unsure,
+  add it and say so in the report.
+- **What to add, in all 9 locales:** the pick (`role`, `bestFor`, `why`, `skip`, attributed "according to its site", no invented
+  benchmarks), `{app:<slug>}` in the intro, one TL;DR item, one "which app" line, and every count word (title, seoTitle, meta,
+  twitter, intro, TL;DR, table title, "all eight picks" sentences, FAQ) moved from N to N+1. Apply `docs/geo-translation.md`.
+- **Then:** regenerate the list pages (`gen-list`), run the list checks (`scripts/lists/check-spec.ts`), the risk-checker on each
+  changed list, and report each list as ADDED / NOT FITTING (with the reason). `dateModified` of a list stays unchanged unless every
+  existing claim on it is re-checked (precedent: WavePrompt, 2026-12-27).
+- **Held pages never block this:** see the hold-group rule; a list that is itself on the protected-pages or SEO-holdout list is
+  reported, not edited.
 
 ### 5. Regenerate generated indexes
 `node scripts/generate-feature-review-index.mjs` (and the tool-article-index generator) so

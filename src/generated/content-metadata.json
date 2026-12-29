@@ -297,6 +297,24 @@
       ],
       "images": []
     },
+    "is-lm-studio-safe": {
+      "dateModified": "2026-12-28",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-28",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-llm-limitations": {
       "dateModified": "2026-12-13",
       "lastFactChecked": null,
@@ -5991,7 +6009,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6009,7 +6027,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1225 listed projects."
+          "title": "The 14 categories of the directory, covering 1227 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -21869,6 +21887,42 @@
       ],
       "images": []
     },
+    "heynixi-review": {
+      "dateModified": "2026-12-28",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-28",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ghosty-notes-review": {
+      "dateModified": "2026-12-29",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-29",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "martinloop-review": {
       "dateModified": "2026-12-25",
       "lastFactChecked": null,
@@ -35311,6 +35365,24 @@
       "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "home-assistant-green-successor": {
+      "dateModified": "2026-12-28",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-28",
       "hasSections": true,
       "langs": [
         "en",
