@@ -493,6 +493,9 @@
     "local-deep-research",
     "open-interpreter"
   ],
+  "backglance": [
+    "timesheetme"
+  ],
   "backyard-ai": [
     "risuai"
   ],
@@ -1016,7 +1019,8 @@
     "perfect-memory",
     "remynd",
     "rowboat",
-    "sentient-os"
+    "sentient-os",
+    "timesheetme"
   ],
   "deepchat": [
     "5ire",
@@ -4269,6 +4273,7 @@
   "remynd": [
     "palace",
     "specstory",
+    "timesheetme",
     "total-agent-memory"
   ],
   "repomix": [

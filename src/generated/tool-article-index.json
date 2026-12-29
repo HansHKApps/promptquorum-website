@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/best-local-ai-app-low-end-pc",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 916,
+    "totalCount": 917,
     "capped": true
   },
   "llama.cpp": {
@@ -908,6 +908,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "is-lm-studio-safe",
         "title": "Is LM Studio Safe? Privacy, Security Flaws and Settings (2026)",
@@ -970,17 +978,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants-for-windows",
-        "title": "Best Local AI Code Assistants for Windows: 8 Picks for Visual Studio, VS Code and More",
-        "url": "/power-local-llm/best-local-ai-code-assistants-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 439,
+    "totalCount": 440,
     "capped": true
   },
   "Atomic Chat": {
@@ -15675,6 +15675,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "basil-review",
         "title": "Basil Needs iOS 26 and Caps Free Use at 60 Minutes a Month",
         "url": "/power-local-llm/basil-review",
@@ -15736,17 +15744,9 @@
         "url": "/power-local-llm/keysay-review",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agent-memory-compared",
-        "title": "Local AI Agent Memory Compared: Kinds, Storage and Licences",
-        "url": "/power-local-llm/local-ai-agent-memory-compared",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 183,
+    "totalCount": 184,
     "capped": true
   },
   "DoodleNote": {
@@ -28701,6 +28701,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-personal-assistants-compared",
         "title": "Local AI Personal Assistants Compared: Kinds, Memory and Platforms",
         "url": "/power-local-llm/local-ai-personal-assistants-compared",
@@ -28732,7 +28740,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "AI Notebook": {
@@ -30253,6 +30261,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-search-apps-compared",
         "title": "Local AI Search Apps Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-search-apps-compared",
@@ -30260,7 +30276,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "webAI": {
@@ -50727,6 +50743,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voxtmini-review",
         "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
         "url": "/power-local-llm/voxtmini-review",
@@ -50740,17 +50764,9 @@
         "url": "/power-local-llm/heynixi-review",
         "dateModified": "2026-12-28",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "waveprompt-review",
-        "title": "WavePrompt Review: Free, but Needs 16 GB RAM, 10 GB Disk",
-        "url": "/power-local-llm/waveprompt-review",
-        "dateModified": "2026-12-27",
-        "tier": "about"
       }
     ],
-    "totalCount": 1069,
+    "totalCount": 1070,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -53311,6 +53327,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -53326,7 +53350,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Grux AI": {
@@ -54800,6 +54824,28 @@
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TimesheetMe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "timesheetme-review",
+        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
+        "url": "/power-local-llm/timesheetme-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,

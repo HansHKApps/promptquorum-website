@@ -1241,6 +1241,7 @@ import { app as app_ultrajournal } from './apps/ultrajournal'
 import { app as app_viska } from './apps/viska'
 import { app as app_vocatim } from './apps/vocatim'
 import { app as app_ygor } from './apps/ygor'
+import { app as app_timesheetme } from './apps/timesheetme'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2470,6 +2471,7 @@ export const localAiApps: ToolRecord[] = [
   app_viska,
   app_vocatim,
   app_ygor,
+  app_timesheetme,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
