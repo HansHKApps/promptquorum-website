@@ -9,7 +9,7 @@
 // - The project says: no account, no analytics, no VoxtMini server; feedback goes to actnow.dev only when sent; update checks and model downloads use the network. Not a PromptQuorum claim.
 // - HQ: the terms name "ActionNow, LLC" but no country, address or governing law; the privacy policy names no country either -> flag UNSET (not clear), listed in the report.
 // - Predecessor Voxt (Swift) lives on elsewhere as SGLang Omni Voxt; VoxtMini is the successor in the same repository. Same maker publishes AudioSmith, Dicta, Refto (separate tiles).
-// Last upstream update: 2026-12-28 (newest commit on main, GitHub API 2026-12-28; latest release v0.1.2 on 2026-12-25) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-28 (newest commit on main, GitHub API 2026-12-28; latest release v0.1.3 on 2026-12-29) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -35,11 +35,11 @@ export const app: ToolRecord = {
     github: 'https://github.com/hehehai/VoxtMini',
   },
   installEffort: 'installer',
-  installEvidence: 'Notarised Apple silicon disk image VoxtMini.0.1.2.arm64.dmg on the GitHub release v0.1.2 (2026-12-25; release notes: "signed and notarized") and on actnow.dev/download/voxtmini (free ActNow account); needs macOS 15 or later (docs/how-it-works.md). Checked 2026-12-28.',
+  installEvidence: 'Notarised Apple silicon disk image VoxtMini.0.1.3.arm64.dmg on the GitHub release v0.1.3 (2026-12-29; release notes: "signed and notarized") and on actnow.dev/download/voxtmini (free ActNow account); needs macOS 15 or later (docs/how-it-works.md). Checked 2026-12-29.',
   compare: { languages: 3, realtime: true }, // docs/how-it-works.md: dictation in English, Chinese and Japanese; live text while speaking with the Qwen3-ASR models (2026-12-22)
-  lastUpstreamUpdate: '2026-12-29', // GitHub API 2026-12-29: newest commit on main (0.1.3: no double paste in VS Code; the caret stays while typing; no GitHub release or maker page for 0.1.3 yet); latest release v0.1.2 of 2026-12-25
+  lastUpstreamUpdate: '2026-12-29', // GitHub API 2026-12-29: newest commit on main (release v0.1.3 of 2026-12-29: no double insert in VS Code-based editors; caret and input-method fix; maker confirmed by email 2026-12-29)
   lastUpstreamUpdateSource: 'https://github.com/hehehai/VoxtMini/commits/main',
-  pqReview: { date: '2026-12-29', version: '0.1.2', versionSourceUrl: 'https://github.com/hehehai/VoxtMini/releases' },
+  pqReview: { date: '2026-12-29', version: '0.1.3', versionSourceUrl: 'https://github.com/hehehai/VoxtMini/releases' },
   tagline: {
     en: 'Free Mac voice input with local-first models on MLX, Apache-2.0 source; transcribe, translate and rewrite in any app, remote services optional',
     de: 'Kostenlose Spracheingabe für den Mac mit lokal-zuerst-Modellen auf MLX, Apache-2.0-Quellcode; transkribieren, übersetzen und umschreiben in jeder App, Remote-Dienste optional',
