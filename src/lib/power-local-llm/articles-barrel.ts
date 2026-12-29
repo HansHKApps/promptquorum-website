@@ -921,6 +921,7 @@ import { article as a_dictaflow_review } from './articles/dictaflow-review'
 import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
+import { article as a_cedesk_review } from './articles/cedesk-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
 import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
 import { article as a_ilastik_review } from './articles/ilastik-review'
@@ -2439,6 +2440,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'heynixi-review': a_heynixi_review,
   'ghosty-notes-review': a_ghosty_notes_review,
   'timesheetme-review': a_timesheetme_review,
+  'cedesk-review': a_cedesk_review,
   'martinloop-review': a_martinloop_review,
   'vigil-soc-review': a_vigil_soc_review,
   'ilastik-review': a_ilastik_review,

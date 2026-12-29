@@ -1478,6 +1478,7 @@ const HUB_THEMES: Array<{
       'dify-ai-workflow-builder-review',
       'chattermate-review',
       'chatwoot-review',
+      'cedesk-review',
       'fastgpt-review',
       'langbot-review',
       'flowise-ai-visual-workflow-builder-review',
