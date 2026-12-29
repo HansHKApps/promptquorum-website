@@ -137377,6 +137377,87 @@
   },
   {
     "lang": "en",
+    "title": "Why Does Your Local LLM Refuse Harmless Requests? (2026)",
+    "excerpt": "A local LLM refuses harmless requests mostly through safety tuning, missing context or an app prompt. Causes, a fix order, 10 test prompts and the research.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Warum lehnt Ihr lokales LLM harmlose Anfragen ab? (2026)",
+    "excerpt": "Lokale LLMs lehnen harmlose Anfragen oft wegen Sicherheitstuning, fehlendem Kontext oder App-Systemprompt ab. Ursachen, Reihenfolge der Fixes, 10 Testprompts.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/de/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Pourquoi votre LLM local refuse-t-il des demandes anodines ? (2026)",
+    "excerpt": "Un LLM local refuse des demandes anodines : réglage de sécurité, contexte absent ou prompt système de l'appli. Causes, ordre des correctifs, 10 prompts de test.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/fr/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLMが無害な依頼を断るのはなぜ？（2026）",
+    "excerpt": "ローカルLLMが無害な依頼を断る主因は、安全性チューニング、文脈不足、アプリのプロンプトです。原因、直す順番、10個のテスト用プロンプト、研究を整理しました。",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ja/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地大模型为什么会拒绝无害的请求？（2026）",
+    "excerpt": "本地大模型拒绝无害请求，多半源于安全调优、缺少上下文或应用的系统提示词。解析原因、排查顺序、10 个测试提示词和相关研究。",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/zh/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "¿Por qué tu LLM local rechaza peticiones inofensivas? (2026)",
+    "excerpt": "Un LLM local rechaza peticiones inofensivas por el ajuste de seguridad, falta de contexto o el prompt de sistema de la app. Causas, arreglos y 10 pruebas.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/es/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Por que seu LLM local recusa pedidos inofensivos? (2026)",
+    "excerpt": "LLMs locais recusam pedidos inofensivos por ajuste de segurança, falta de contexto ou prompt de sistema do app. Causas, correções e 10 prompts de teste.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/pt/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "لماذا يرفض نموذجك المحلي طلبات عادية وغير ضارة؟ (2026)",
+    "excerpt": "يرفض النموذج المحلي طلبات غير ضارة غالبًا بسبب ضبط الأمان أو نقص السياق أو موجّه نظام في التطبيق. الأسباب وترتيب الحلول و10 موجّهات اختبار.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ar/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM이 무해한 요청을 거절하는 이유는? (2026)",
+    "excerpt": "로컬 LLM이 무해한 요청을 거절하는 주된 이유는 안전 튜닝, 맥락 부족, 앱의 시스템 프롬프트입니다. 원인과 해결 순서, 10개 테스트 프롬프트를 설명합니다.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ko/power-local-llm/why-local-llm-refuses-harmless-requests",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "How Much VRAM Do You Need for a Local LLM?",
     "excerpt": "VRAM holds the model file plus a context cache that grows with prompt length. Ollama library download sizes for 4 GB to 48 GB cards plus Q4_K_M arithmetic.",
     "publishDate": "2026-05-18",
@@ -147579,6 +147660,87 @@
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-20",
     "url": "/ko/prompt-bites/local-ai-trend-2027-no-code-fine-tuning",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "en",
+    "title": "Are Uncensored AI Models Safe to Download? 5 Checks",
+    "excerpt": "\"Uncensored\" in a name says nothing about file safety. Check the publisher, file format, model card, licence and scans. Quick answer from PromptQuorum.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "de",
+    "title": "Sind unzensierte KI-Modelle sicher herunterzuladen? 5 Prüfungen",
+    "excerpt": "„Uncensored“ im Namen sagt nichts über die Dateisicherheit. Prüfen Sie Herausgeber, Dateiformat, Model Card, Lizenz und Scans. Kurzantwort von PromptQuorum.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/de/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "fr",
+    "title": "Modèles d'IA « uncensored » : sûrs à télécharger ? 5 contrôles",
+    "excerpt": "« Uncensored » dans un nom ne dit rien de la sécurité du fichier. Vérifiez l'éditeur, le format, la model card, la licence et les scans. Réponse rapide.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/fr/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "ja",
+    "title": "無検閲AIモデルはダウンロードして安全？ 5つの確認",
+    "excerpt": "名前に「uncensored」とあっても、ファイルの安全性は分かりません。公開元、形式、モデルカード、ライセンス、スキャン結果を確認。要点の回答です。",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ja/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "zh",
+    "title": "无审查 AI 模型下载安全吗？5 项检查",
+    "excerpt": "名称里带“uncensored”并不能说明文件是否安全。请检查发布者、文件格式、模型卡、许可证和扫描结果。快速解答。",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/zh/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "es",
+    "title": "¿Es seguro descargar modelos de IA «uncensored»? 5 comprobaciones",
+    "excerpt": "«Uncensored» en un nombre no dice nada sobre la seguridad del archivo. Revisa publicador, formato, model card, licencia y análisis. Respuesta rápida.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/es/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "pt",
+    "title": "Modelos de IA «uncensored» são seguros para baixar? 5 verificações",
+    "excerpt": "«Uncensored» no nome não diz nada sobre a segurança do arquivo. Verifique o publicador, o formato, o model card, a licença e as varreduras. Resposta rápida.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/pt/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "ar",
+    "title": "هل نماذج الذكاء الاصطناعي «غير المقيّدة» آمنة للتنزيل؟ 5 فحوصات",
+    "excerpt": "كلمة «uncensored» في الاسم لا تدل على أمان الملف. افحص الناشر وصيغة الملف وبطاقة النموذج والترخيص ونتائج الفحص. إجابة سريعة من PromptQuorum.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ar/prompt-bites/are-uncensored-models-safe-to-download",
+    "cluster": "prompt-bites"
+  },
+  {
+    "lang": "ko",
+    "title": "무검열 AI 모델, 다운로드해도 안전할까? 5가지 확인",
+    "excerpt": "이름에 \"uncensored\"가 있어도 파일 안전성은 알 수 없습니다. 배포자, 파일 형식, 모델 카드, 라이선스, 검사 결과를 확인하세요. 빠른 답변입니다.",
+    "publishDate": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "url": "/ko/prompt-bites/are-uncensored-models-safe-to-download",
     "cluster": "prompt-bites"
   },
   {

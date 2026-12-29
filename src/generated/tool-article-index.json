@@ -34533,6 +34533,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "why-local-llm-refuses-harmless-requests",
+        "title": "Why Does Your Local LLM Refuse Harmless Requests? (2026)",
+        "url": "/power-local-llm/why-local-llm-refuses-harmless-requests",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "easiest-local-ai-app-windows-mac-linux",
         "title": "Easiest Local AI App for Mac, Windows and Linux (2026)",
         "url": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
@@ -34562,17 +34570,9 @@
         "url": "/power-local-llm/local-ai-on-android-guide",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "Olla": {
