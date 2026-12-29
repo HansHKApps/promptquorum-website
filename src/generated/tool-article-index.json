@@ -20057,6 +20057,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ghosty-notes-review",
         "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
         "url": "/power-local-llm/ghosty-notes-review",
@@ -20118,17 +20126,9 @@
         "url": "/power-local-llm/best-local-ai-apps-for-ipad",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-chat-apps-for-linux",
-        "title": "Best Local AI Chat Apps for Linux: 9 Picks for Flatpak, AppImage and Docker",
-        "url": "/power-local-llm/best-local-ai-chat-apps-for-linux",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 606,
+    "totalCount": 607,
     "capped": true
   },
   "Qdrant": {
@@ -23813,6 +23813,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tiledesk-review",
         "title": "Tiledesk Self-Host: Beta Compose, Default Admin Login",
         "url": "/power-local-llm/tiledesk-review",
@@ -23820,7 +23828,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Pocketbot": {
@@ -32877,6 +32885,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tiledesk-review",
         "title": "Tiledesk Self-Host: Beta Compose, Default Admin Login",
         "url": "/power-local-llm/tiledesk-review",
@@ -32884,7 +32900,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "FastGPT": {
@@ -34646,9 +34662,17 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "BankMCP": {
@@ -46043,6 +46067,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "crisp-video-review",
         "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
         "url": "/power-local-llm/crisp-video-review",
@@ -46088,17 +46120,9 @@
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
-        "url": "/power-local-llm/best-local-ai-agents",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 342,
+    "totalCount": 343,
     "capped": true
   },
   "AutoRAG": {
@@ -50741,6 +50765,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "crisp-video-review",
         "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
         "url": "/power-local-llm/crisp-video-review",
@@ -54887,6 +54919,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "CeDesk": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "cedesk-review",
+        "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
+        "url": "/power-local-llm/cedesk-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }
