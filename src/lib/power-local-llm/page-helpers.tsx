@@ -2229,6 +2229,7 @@ const HUB_THEMES: Array<{
       'concat-review',
       'moneyprinterturbo-review',
       'videoproc-converter-ai-review',
+      'crisp-video-review',
       'radiant-photo-review',
       'photolife-review',
       'digikam-review',

@@ -7607,6 +7607,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "claude-real-video-review",
         "title": "claude-real-video Review: Your AI Provider May Get Frames",
         "url": "/power-local-llm/claude-real-video-review",
@@ -7638,7 +7646,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "RikkaHub": {
@@ -8763,6 +8771,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-video-editing-apps",
         "title": "Best Local AI Video Editing Apps: 8 Picks for Cutting, Captions and Upscaling",
         "url": "/power-local-llm/best-local-ai-video-editing-apps",
@@ -8784,17 +8800,9 @@
         "url": "/power-local-llm/frameshift-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nextgenup-review",
-        "title": "NextGenUp Review: Free Local AI Upscaler and Media Tools",
-        "url": "/power-local-llm/nextgenup-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "AnimateDiff": {
@@ -15738,7 +15746,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 181,
+    "totalCount": 182,
     "capped": true
   },
   "DoodleNote": {
@@ -23697,6 +23705,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -23720,7 +23736,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "ReadAnyDoc": {
@@ -27639,6 +27655,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vapourkit-review",
         "title": "Vapourkit Review: Most Bundled Models Are Non-Commercial",
         "url": "/power-local-llm/vapourkit-review",
@@ -27654,7 +27678,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "5ire": {
@@ -45895,6 +45919,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "waveprompt-review",
         "title": "WavePrompt Review: Free, but Needs 16 GB RAM, 10 GB Disk",
         "url": "/power-local-llm/waveprompt-review",
@@ -45940,17 +45972,9 @@
         "url": "/power-local-llm/best-local-ai-app-low-end-pc",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 340,
+    "totalCount": 341,
     "capped": true
   },
   "AutoRAG": {
@@ -47197,6 +47221,20 @@
       }
     ],
     "totalCount": 4,
+    "capped": false
+  },
+  "Crisp Video": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "VieNeu-TTS": {
@@ -50493,6 +50531,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "waveprompt-review",
         "title": "WavePrompt Review: Free, but Needs 16 GB RAM, 10 GB Disk",
         "url": "/power-local-llm/waveprompt-review",
@@ -50554,17 +50600,9 @@
         "url": "/power-local-llm/dontkeep-review",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "keysay-review",
-        "title": "KeySay Review: Full Access and Daily Free Minutes",
-        "url": "/power-local-llm/keysay-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 1066,
+    "totalCount": 1067,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -50836,9 +50874,17 @@
         "url": "/power-local-llm/local-ai-video-editing-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "crisp-video-review",
+        "title": "Crisp Video Review: 15-Second Free Limit, AI Needs Vulkan",
+        "url": "/power-local-llm/crisp-video-review",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "FrameShift": {

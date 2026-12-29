@@ -4771,6 +4771,7 @@
     "videoproc-converter-ai"
   ],
   "topaz-video": [
+    "crisp-video",
     "the-anime-scripter",
     "vapourkit",
     "videoproc-converter-ai",
@@ -4944,6 +4945,9 @@
     "trendradar",
     "vibe-research"
   ],
+  "vapourkit": [
+    "crisp-video"
+  ],
   "vibe-research": [
     "daily-stock-analysis",
     "tradingagents",
@@ -4978,6 +4982,9 @@
     "opencreator",
     "pyvideotrans",
     "smartsub"
+  ],
+  "videoproc-converter-ai": [
+    "crisp-video"
   ],
   "viseron": [
     "ambersight",
@@ -5105,6 +5112,9 @@
     "dicta-actnow",
     "meetini",
     "thunai-edge"
+  ],
+  "waifu2x-extension-gui": [
+    "crisp-video"
   ],
   "wake": [
     "specstory"
