@@ -159,6 +159,7 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-ai-trend-local-agentic-ai',
   'local-ai-trend-2027-data-sovereignty-compliance',
   'local-ai-trend-2027-no-code-fine-tuning',
+  'are-uncensored-models-safe-to-download',
 ])
 
 export const PROMPT_BITES_HUB_PUBLISHED = true

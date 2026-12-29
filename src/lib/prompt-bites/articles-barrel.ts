@@ -141,6 +141,7 @@ import { article as localAiTrend2027AiNasHomeServer } from './articles/local-ai-
 import { article as localAiTrend2027LocalAgenticAi } from './articles/local-ai-trend-local-agentic-ai'
 import { article as localAiTrend2027DataSovereigntyCompliance } from './articles/local-ai-trend-2027-data-sovereignty-compliance'
 import { article as localAiTrend2027NoCodeFineTuning } from './articles/local-ai-trend-2027-no-code-fine-tuning'
+import { article as areUncensoredModelsSafeToDownload } from './articles/are-uncensored-models-safe-to-download'
 
 export const promptBitesContent: Record<string, Partial<Record<Language, PromptBiteArticle>>> = {
   howMuchVramForLocalLlm,
@@ -285,6 +286,7 @@ export const promptBitesContent: Record<string, Partial<Record<Language, PromptB
   localAiTrend2027LocalAgenticAi,
   localAiTrend2027DataSovereigntyCompliance,
   localAiTrend2027NoCodeFineTuning,
+  areUncensoredModelsSafeToDownload,
 
   julia1VsJev,
 }

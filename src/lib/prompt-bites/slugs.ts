@@ -186,4 +186,5 @@ export const PROMPT_BITES_SLUG_TO_KEY: Record<string, string> = {
   'local-ai-trend-local-agentic-ai':                  'localAiTrend2027LocalAgenticAi',
   'local-ai-trend-2027-data-sovereignty-compliance':  'localAiTrend2027DataSovereigntyCompliance',
   'local-ai-trend-2027-no-code-fine-tuning':          'localAiTrend2027NoCodeFineTuning',
+  'are-uncensored-models-safe-to-download':            'areUncensoredModelsSafeToDownload',
 }
