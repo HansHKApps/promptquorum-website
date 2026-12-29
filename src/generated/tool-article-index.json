@@ -8312,7 +8312,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "ComfyUI": {
@@ -10196,7 +10196,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 108,
+    "totalCount": 109,
     "capped": true
   },
   "MaxKB": {
@@ -23010,9 +23010,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "greencube-review",
-        "title": "GreenCube Review: One-Time-Purchase Offline AI for Windows",
+        "title": "GreenCube Review: Free Offline AI for Windows and Linux",
         "url": "/power-local-llm/greencube-review",
-        "dateModified": "2026-12-17",
+        "dateModified": "2026-12-29",
         "tier": "about"
       },
       {
@@ -50593,6 +50593,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "greencube-review",
+        "title": "GreenCube Review: Free Offline AI for Windows and Linux",
+        "url": "/power-local-llm/greencube-review",
+        "dateModified": "2026-12-29",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -50644,14 +50652,6 @@
         "slug": "clearminutes-review",
         "title": "Clearminutes Review: Free Meeting Notes With AI Summaries",
         "url": "/power-local-llm/clearminutes-review",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "conjure-review",
-        "title": "Conjure Review: Local AI Images on iPhone and iPad",
-        "url": "/power-local-llm/conjure-review",
         "dateModified": "2026-12-26",
         "tier": "about"
       }

@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**On 8 GB RAM, run a model of about 3 billion parameters or smaller, and keep its file well below 8 GB, because the operating system and your other programs need memory too.** The Ollama library lists the file size of every model, so you can check the fit before you download.',
         items: [
-          '**What the makers say:** [Jan](https://docs.jan.ai/desktop/install/windows) lists 8 GB RAM as its Windows minimum (16 GB recommended). On a Mac, [Jan\'s docs](https://docs.jan.ai/desktop/install/mac) say 8 GB typically runs models up to 3B comfortably. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) lists 16 GB, or 8 GB for 3B models. [GreenCube](https://greencube.app) says it runs on Windows with 8 GB of RAM or more. Ollama and llama.cpp name no fixed RAM minimum.',
+          '**What the makers say:** [Jan](https://docs.jan.ai/desktop/install/windows) lists 8 GB RAM as its Windows minimum (16 GB recommended). On a Mac, [Jan\'s docs](https://docs.jan.ai/desktop/install/mac) say 8 GB typically runs models up to 3B comfortably. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) lists 16 GB, or 8 GB for 3B models. [GreenCube](https://greencube.app) says it runs on Windows or Linux with 8 GB of RAM or more. Ollama and llama.cpp name no fixed RAM minimum.',
           '**Start with about 3B parameters or smaller.** In the Ollama library Llama 3.2 3B is 2.0 GB and Granite 4.1 3B is 2.1 GB; Phi-4 Mini (3.8B, 2.5 GB) is slightly above that size. The model table below lists more.',
           '**The file size is only part of the memory.** [Ollama\'s docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) say a larger context length increases the memory a model needs, and on machines with under 24 GiB of VRAM, which includes every PC in this guide, the default context is 4k tokens.',
           '**Check the fit before you download.** [Jan\'s model Hub](https://docs.jan.ai/desktop/manage-models) labels each model Fits, May be slow or Won\'t fit for your hardware.',
@@ -270,8 +270,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Pick: 'llamafile (one file, no installation)',
           },
           {
-            'Your situation': 'Windows PC, no model choice wanted, one payment',
-            Pick: 'GreenCube (paid; not tested by PromptQuorum)',
+            'Your situation': 'Windows or Linux PC, no model choice wanted',
+            Pick: 'GreenCube (free; not tested by PromptQuorum)',
           },
         ],
         callouts: [
@@ -751,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Betreiben Sie mit 8 GB RAM ein Modell mit etwa 3 Milliarden Parametern oder weniger und halten Sie die Datei deutlich unter 8 GB, denn das Betriebssystem und Ihre anderen Programme brauchen ebenfalls Speicher.** Die Ollama-Bibliothek nennt die Dateigröße jedes Modells, sodass Sie die Passung vor dem Download prüfen können.',
         items: [
-          '**Was die Hersteller sagen:** [Jan](https://docs.jan.ai/desktop/install/windows) nennt 8 GB RAM als Windows-Minimum (16 GB empfohlen). Auf einem Mac führt Jan laut [Jan-Dokumentation](https://docs.jan.ai/desktop/install/mac) mit 8 GB typischerweise Modelle bis 3B problemlos aus. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) nennt 16 GB, für 3B-Modelle 8 GB. [GreenCube](https://greencube.app) läuft laut Hersteller unter Windows mit 8 GB RAM oder mehr. Ollama und llama.cpp nennen kein festes RAM-Minimum.',
+          '**Was die Hersteller sagen:** [Jan](https://docs.jan.ai/desktop/install/windows) nennt 8 GB RAM als Windows-Minimum (16 GB empfohlen). Auf einem Mac führt Jan laut [Jan-Dokumentation](https://docs.jan.ai/desktop/install/mac) mit 8 GB typischerweise Modelle bis 3B problemlos aus. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) nennt 16 GB, für 3B-Modelle 8 GB. [GreenCube](https://greencube.app) läuft laut Hersteller unter Windows oder Linux mit 8 GB RAM oder mehr. Ollama und llama.cpp nennen kein festes RAM-Minimum.',
           '**Beginnen Sie mit etwa 3B Parametern oder weniger.** In der Ollama-Bibliothek ist Llama 3.2 3B 2,0 GB groß und Granite 4.1 3B 2,1 GB; Phi-4 Mini (3,8B; 2,5 GB) liegt etwas über dieser Größe. Die Modelltabelle unten nennt weitere.',
           '**Die Dateigröße ist nur ein Teil des Speichers.** Laut [Ollama-Dokumentation](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) erhöht eine größere Kontextlänge den Speicherbedarf eines Modells; auf Rechnern mit weniger als 24 GiB VRAM, also auf jedem PC in diesem Ratgeber, beträgt der Standardkontext 4k Tokens.',
           '**Prüfen Sie die Passung vor dem Download.** Der [Modell-Hub von Jan](https://docs.jan.ai/desktop/manage-models) kennzeichnet jedes Modell für Ihre Hardware mit „Fits“, „May be slow“ oder „Won\'t fit“.',
@@ -886,8 +886,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Wahl: 'llamafile (eine Datei, keine Installation)',
           },
           {
-            'Ihre Situation': 'Windows-PC, ohne Modellwahl, einmalige Zahlung',
-            Wahl: 'GreenCube (kostenpflichtig; nicht von PromptQuorum getestet)',
+            'Ihre Situation': 'Windows- oder Linux-PC, ohne Modellwahl',
+            Wahl: 'GreenCube (kostenlos; nicht von PromptQuorum getestet)',
           },
         ],
         callouts: [
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Avec 8 Go de RAM, utilisez un modèle d\'environ 3 milliards de paramètres ou moins et gardez son fichier nettement sous 8 Go, car le système d\'exploitation et vos autres programmes ont aussi besoin de mémoire.** La bibliothèque Ollama indique la taille de fichier de chaque modèle, ce qui permet de vérifier l\'adéquation avant le téléchargement.',
         items: [
-          '**Ce que disent les éditeurs :** [Jan](https://docs.jan.ai/desktop/install/windows) indique 8 Go de RAM comme minimum sous Windows (16 Go recommandés). Sur un Mac, la [documentation de Jan](https://docs.jan.ai/desktop/install/mac) précise qu\'avec 8 Go on exécute en général sans souci des modèles jusqu\'à 3B. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indique 16 Go, ou 8 Go pour les modèles 3B. [GreenCube](https://greencube.app) annonce fonctionner sous Windows avec 8 Go de RAM ou plus. Ollama et llama.cpp ne donnent aucun minimum de RAM fixe.',
+          '**Ce que disent les éditeurs :** [Jan](https://docs.jan.ai/desktop/install/windows) indique 8 Go de RAM comme minimum sous Windows (16 Go recommandés). Sur un Mac, la [documentation de Jan](https://docs.jan.ai/desktop/install/mac) précise qu\'avec 8 Go on exécute en général sans souci des modèles jusqu\'à 3B. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indique 16 Go, ou 8 Go pour les modèles 3B. [GreenCube](https://greencube.app) annonce fonctionner sous Windows ou Linux avec 8 Go de RAM ou plus. Ollama et llama.cpp ne donnent aucun minimum de RAM fixe.',
           '**Commencez avec environ 3 milliards de paramètres ou moins.** Dans la bibliothèque Ollama, Llama 3.2 3B pèse 2.0 Go et Granite 4.1 3B 2.1 Go ; Phi-4 Mini (3.8B, 2.5 Go) est un peu au-dessus de cette taille. Le tableau des modèles ci-dessous en liste d\'autres.',
           '**La taille du fichier n\'est qu\'une partie de la mémoire.** Selon la [documentation d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), une longueur de contexte plus grande augmente la mémoire nécessaire à un modèle ; sur les machines avec moins de 24 GiB de VRAM, donc sur tous les PC de ce guide, le contexte par défaut est de 4k jetons.',
           '**Vérifiez l\'adéquation avant de télécharger.** Le [Hub de modèles de Jan](https://docs.jan.ai/desktop/manage-models) marque chaque modèle « Fits », « May be slow » ou « Won\'t fit » selon votre matériel.',
@@ -1493,8 +1493,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Choix: 'llamafile (un fichier, sans installation)',
           },
           {
-            'Votre situation': 'PC Windows, sans choix de modèle, paiement unique',
-            Choix: 'GreenCube (payant ; non testé par PromptQuorum)',
+            'Votre situation': 'PC Windows ou Linux, sans choix de modèle',
+            Choix: 'GreenCube (gratuit ; non testé par PromptQuorum)',
           },
         ],
         callouts: [
@@ -1956,7 +1956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**8GB RAMでは、約30億パラメータ以下のモデルを使い、ファイルは8GBよりかなり小さいものにします。OSやほかのプログラムもメモリを使うためです。** Ollamaライブラリには各モデルのファイルサイズが載っているので、ダウンロード前に収まるかどうか確認できます。',
         items: [
-          '**提供元の説明：** [Jan](https://docs.jan.ai/desktop/install/windows)はWindowsの最小要件に8GB RAM（推奨は16GB）を挙げています。Macでは、[Janのドキュメント](https://docs.jan.ai/desktop/install/mac)によれば8GBで3Bまでのモデルが通常は快適に動きます。[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)は16GB、3Bモデルなら8GBとしています。[GreenCube](https://greencube.app)は8GB以上のRAMを積んだWindowsで動くとしています。Ollamaとllama.cppは固定のRAM最小要件を示していません。',
+          '**提供元の説明：** [Jan](https://docs.jan.ai/desktop/install/windows)はWindowsの最小要件に8GB RAM（推奨は16GB）を挙げています。Macでは、[Janのドキュメント](https://docs.jan.ai/desktop/install/mac)によれば8GBで3Bまでのモデルが通常は快適に動きます。[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)は16GB、3Bモデルなら8GBとしています。[GreenCube](https://greencube.app)は8GB以上のRAMを積んだWindowsまたはLinuxで動くとしています。Ollamaとllama.cppは固定のRAM最小要件を示していません。',
           '**約3Bパラメータ以下から始めます。** Ollamaライブラリでは、Llama 3.2 3Bは2.0 GB、Granite 4.1 3Bは2.1 GBです。Phi-4 Mini（3.8B、2.5 GB）はそれよりやや大きめです。ほかのモデルは下の表にあります。',
           '**ファイルサイズはメモリの一部にすぎません。** [Ollamaのドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)によると、コンテキスト長を大きくするとモデルに必要なメモリが増えます。VRAMが24 GiB未満のマシン、つまりこのガイドのすべてのPCでは、既定のコンテキストは4kトークンです。',
           '**ダウンロード前に収まるか確認します。** [JanのモデルHub](https://docs.jan.ai/desktop/manage-models)は、各モデルをお使いのハードウェア向けに「Fits」「May be slow」「Won\'t fit」で表示します。',
@@ -2089,8 +2089,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '選択': 'llamafile（1ファイル、インストール不要）',
           },
           {
-            '状況': 'Windows PC、モデル選びは不要、買い切り希望',
-            '選択': 'GreenCube（有料、PromptQuorumは未テスト）',
+            '状況': 'WindowsまたはLinuxのPC、モデル選びは不要',
+            '選択': 'GreenCube（無料、PromptQuorumは未テスト）',
           },
         ],
         callouts: [
@@ -2544,7 +2544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**8GB内存下，请使用约30亿参数或更小的模型，并让文件远小于8GB，因为操作系统和其他程序也要占用内存。** Ollama模型库列出了每个模型的文件大小，下载前就能判断是否装得下。',
         items: [
-          '**开发方怎么说：** [Jan](https://docs.jan.ai/desktop/install/windows)把8GB内存列为Windows最低要求（推荐16GB）。在Mac上，据[Jan文档](https://docs.jan.ai/desktop/install/mac)，8GB内存通常可顺畅运行最多3B的模型。[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)给出16GB，3B模型为8GB。[GreenCube](https://greencube.app)表示可在8GB或更多内存的Windows上运行。Ollama和llama.cpp没有给出固定的内存最低要求。',
+          '**开发方怎么说：** [Jan](https://docs.jan.ai/desktop/install/windows)把8GB内存列为Windows最低要求（推荐16GB）。在Mac上，据[Jan文档](https://docs.jan.ai/desktop/install/mac)，8GB内存通常可顺畅运行最多3B的模型。[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)给出16GB，3B模型为8GB。[GreenCube](https://greencube.app)表示可在8GB或更多内存的Windows或Linux上运行。Ollama和llama.cpp没有给出固定的内存最低要求。',
           '**从约3B参数或更小的模型开始。** 在Ollama模型库中，Llama 3.2 3B为2.0 GB，Granite 4.1 3B为2.1 GB；Phi-4 Mini（3.8B，2.5 GB）比这个规模略大。其他模型见下方表格。',
           '**文件大小只是内存的一部分。** 据[Ollama文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)，更长的上下文会增加模型所需的内存；显存低于24 GiB的机器（也就是本指南中的所有电脑），默认上下文为4k词元。',
           '**下载前先确认装得下。** [Jan的模型中心](https://docs.jan.ai/desktop/manage-models)会针对你的硬件，把每个模型标记为“Fits”“May be slow”或“Won\'t fit”。',
@@ -2674,8 +2674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '选择': 'llamafile（单个文件，无需安装）',
           },
           {
-            '情况': 'Windows电脑，不想选模型，想一次买断',
-            '选择': 'GreenCube（付费，PromptQuorum未测试）',
+            '情况': 'Windows 或 Linux 电脑，不想选模型',
+            '选择': 'GreenCube（免费，PromptQuorum未测试）',
           },
         ],
         callouts: [
@@ -3134,7 +3134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Con 8 GB de RAM, usa un modelo de unos 3000 millones de parámetros o menos y mantén su archivo bastante por debajo de 8 GB, porque el sistema operativo y tus otros programas también necesitan memoria.** La biblioteca de Ollama indica el tamaño de archivo de cada modelo, así que puedes comprobar si cabe antes de descargarlo.',
         items: [
-          '**Lo que dicen los desarrolladores:** [Jan](https://docs.jan.ai/desktop/install/windows) indica 8 GB de RAM como mínimo en Windows (16 GB recomendados). En un Mac, la [documentación de Jan](https://docs.jan.ai/desktop/install/mac) dice que con 8 GB suele ejecutar con comodidad modelos de hasta 3B. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indica 16 GB, u 8 GB para modelos de 3B. [GreenCube](https://greencube.app) afirma que funciona en Windows con 8 GB de RAM o más. Ollama y llama.cpp no indican un mínimo de RAM fijo.',
+          '**Lo que dicen los desarrolladores:** [Jan](https://docs.jan.ai/desktop/install/windows) indica 8 GB de RAM como mínimo en Windows (16 GB recomendados). En un Mac, la [documentación de Jan](https://docs.jan.ai/desktop/install/mac) dice que con 8 GB suele ejecutar con comodidad modelos de hasta 3B. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indica 16 GB, u 8 GB para modelos de 3B. [GreenCube](https://greencube.app) afirma que funciona en Windows o Linux con 8 GB de RAM o más. Ollama y llama.cpp no indican un mínimo de RAM fijo.',
           '**Empieza con unos 3000 millones de parámetros o menos.** En la biblioteca de Ollama, Llama 3.2 3B ocupa 2,0 GB y Granite 4.1 3B 2,1 GB; Phi-4 Mini (3,8B; 2,5 GB) queda algo por encima de ese tamaño. La tabla de modelos de abajo incluye más.',
           '**El tamaño del archivo es solo una parte de la memoria.** Según la [documentación de Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), una longitud de contexto mayor aumenta la memoria que necesita un modelo; en equipos con menos de 24 GiB de VRAM, es decir, en todos los PC de esta guía, el contexto por defecto es de 4k tokens.',
           '**Comprueba si cabe antes de descargar.** El [Hub de modelos de Jan](https://docs.jan.ai/desktop/manage-models) marca cada modelo como “Fits”, “May be slow” o “Won\'t fit” según tu hardware.',
@@ -3268,8 +3268,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Elige: 'llamafile (un archivo, sin instalación)',
           },
           {
-            'Tu situación': 'PC con Windows, sin elegir modelo, pago único',
-            Elige: 'GreenCube (de pago; no probado por PromptQuorum)',
+            'Tu situación': 'PC con Windows o Linux, sin elegir modelo',
+            Elige: 'GreenCube (gratuito; no probado por PromptQuorum)',
           },
         ],
         callouts: [
@@ -3739,7 +3739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Com 8 GB de RAM, use um modelo de cerca de 3 bilhões de parâmetros ou menos e mantenha o arquivo bem abaixo de 8 GB, porque o sistema operacional e seus outros programas também precisam de memória.** A biblioteca do Ollama informa o tamanho do arquivo de cada modelo, então você pode conferir se ele cabe antes de baixar.',
         items: [
-          '**O que os desenvolvedores dizem:** o [Jan](https://docs.jan.ai/desktop/install/windows) informa 8 GB de RAM como mínimo no Windows (16 GB recomendados). Em um Mac, a [documentação do Jan](https://docs.jan.ai/desktop/install/mac) diz que, com 8 GB, ele costuma rodar com folga modelos de até 3B. O [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) informa 16 GB, ou 8 GB para modelos de 3B. O [GreenCube](https://greencube.app) diz que roda no Windows com 8 GB de RAM ou mais. O Ollama e o llama.cpp não informam um mínimo de RAM fixo.',
+          '**O que os desenvolvedores dizem:** o [Jan](https://docs.jan.ai/desktop/install/windows) informa 8 GB de RAM como mínimo no Windows (16 GB recomendados). Em um Mac, a [documentação do Jan](https://docs.jan.ai/desktop/install/mac) diz que, com 8 GB, ele costuma rodar com folga modelos de até 3B. O [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) informa 16 GB, ou 8 GB para modelos de 3B. O [GreenCube](https://greencube.app) diz que roda no Windows ou no Linux com 8 GB de RAM ou mais. O Ollama e o llama.cpp não informam um mínimo de RAM fixo.',
           '**Comece com cerca de 3 bilhões de parâmetros ou menos.** Na biblioteca do Ollama, o Llama 3.2 3B tem 2,0 GB e o Granite 4.1 3B tem 2,1 GB; o Phi-4 Mini (3,8B; 2,5 GB) fica um pouco acima desse tamanho. A tabela de modelos abaixo lista outros.',
           '**O tamanho do arquivo é só parte da memória.** Segundo a [documentação do Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), um comprimento de contexto maior aumenta a memória de que um modelo precisa; em máquinas com menos de 24 GiB de VRAM, ou seja, em todo PC deste guia, o contexto padrão é de 4k tokens.',
           '**Confira se cabe antes de baixar.** O [Hub de modelos do Jan](https://docs.jan.ai/desktop/manage-models) marca cada modelo como “Fits”, “May be slow” ou “Won\'t fit” para o seu hardware.',
@@ -3874,8 +3874,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Escolha: 'llamafile (um arquivo, sem instalação)',
           },
           {
-            'Sua situação': 'PC com Windows, sem escolher modelo, pagamento único',
-            Escolha: 'GreenCube (pago; não testado pela PromptQuorum)',
+            'Sua situação': 'PC com Windows ou Linux, sem escolher modelo',
+            Escolha: 'GreenCube (gratuito; não testado pela PromptQuorum)',
           },
         ],
         callouts: [
@@ -4346,7 +4346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**مع 8 GB RAM، شغّل نموذجاً بنحو 3 مليارات معامل أو أقل، وأبقِ حجم الملف أقل بكثير من 8 GB، لأن نظام التشغيل وبرامجك الأخرى تستهلك الذاكرة أيضاً.** تذكر مكتبة Ollama حجم ملف كل نموذج، فيمكنك التحقق من ملاءمته قبل التنزيل.',
         items: [
-          '**ما يقوله المطورون:** يذكر [Jan](https://docs.jan.ai/desktop/install/windows) ذاكرة 8 GB RAM حداً أدنى على Windows (والموصى به 16 GB). وعلى Mac، وفق [وثائق Jan](https://docs.jan.ai/desktop/install/mac)، تشغّل ذاكرة 8 GB نماذج حتى 3B عادةً دون مشكلة. ويذكر [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) ذاكرة 16 GB، و8 GB لنماذج 3B. ويقول [GreenCube](https://greencube.app) إنه يعمل على Windows بذاكرة 8 GB أو أكثر. أما Ollama وllama.cpp فلا يذكران حداً أدنى ثابتاً للذاكرة.',
+          '**ما يقوله المطورون:** يذكر [Jan](https://docs.jan.ai/desktop/install/windows) ذاكرة 8 GB RAM حداً أدنى على Windows (والموصى به 16 GB). وعلى Mac، وفق [وثائق Jan](https://docs.jan.ai/desktop/install/mac)، تشغّل ذاكرة 8 GB نماذج حتى 3B عادةً دون مشكلة. ويذكر [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) ذاكرة 16 GB، و8 GB لنماذج 3B. ويقول [GreenCube](https://greencube.app) إنه يعمل على Windows أو Linux بذاكرة 8 GB أو أكثر. أما Ollama وllama.cpp فلا يذكران حداً أدنى ثابتاً للذاكرة.',
           '**ابدأ بنحو 3B معامل أو أقل.** في مكتبة Ollama حجم Llama 3.2 3B هو 2.0 GB، وGranite 4.1 3B هو 2.1 GB؛ أما Phi-4 Mini (3.8B، بحجم 2.5 GB) فأكبر قليلاً من هذا الحجم. ويضم الجدول أدناه نماذج أخرى.',
           '**حجم الملف جزء واحد فقط من الذاكرة.** وفق [وثائق Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)، يزيد طول السياق الأكبر الذاكرة التي يحتاجها النموذج؛ وعلى الأجهزة ذات VRAM أقل من 24 GiB، أي كل جهاز في هذا الدليل، يكون السياق الافتراضي 4k رمز.',
           '**تحقق من الملاءمة قبل التنزيل.** يصنّف [مركز نماذج Jan](https://docs.jan.ai/desktop/manage-models) كل نموذج بحسب عتادك إلى «Fits» أو «May be slow» أو «Won\'t fit».',
@@ -4480,8 +4480,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الاختيار': 'llamafile (ملف واحد بلا تثبيت)',
           },
           {
-            'الحالة': 'جهاز Windows، بلا اختيار نماذج، ودفعة واحدة',
-            'الاختيار': 'GreenCube (مدفوع، لم تختبره PromptQuorum)',
+            'الحالة': 'جهاز Windows أو Linux، بلا اختيار نماذج',
+            'الاختيار': 'GreenCube (مجاني، لم تختبره PromptQuorum)',
           },
         ],
         callouts: [
@@ -4945,7 +4945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**8 GB RAM에서는 약 30억 파라미터 이하의 모델을 쓰고, 파일은 8 GB보다 한참 작게 유지하세요. 운영체제와 다른 프로그램도 메모리를 쓰기 때문입니다.** Ollama 라이브러리에는 모델별 파일 크기가 나와 있어 다운로드 전에 맞는지 확인할 수 있습니다.',
         items: [
-          '**제작사의 설명:** [Jan](https://docs.jan.ai/desktop/install/windows)은 Windows 최소 사양으로 8 GB RAM(권장 16 GB)을 제시합니다. Mac에서는 [Jan 문서](https://docs.jan.ai/desktop/install/mac)에 따르면 8 GB로 최대 3B 모델이 보통 원활하게 실행됩니다. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 16 GB, 3B 모델은 8 GB를 제시합니다. [GreenCube](https://greencube.app)는 8 GB 이상 RAM의 Windows에서 실행된다고 밝힙니다. Ollama와 llama.cpp는 고정된 RAM 최소 사양을 밝히지 않습니다.',
+          '**제작사의 설명:** [Jan](https://docs.jan.ai/desktop/install/windows)은 Windows 최소 사양으로 8 GB RAM(권장 16 GB)을 제시합니다. Mac에서는 [Jan 문서](https://docs.jan.ai/desktop/install/mac)에 따르면 8 GB로 최대 3B 모델이 보통 원활하게 실행됩니다. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 16 GB, 3B 모델은 8 GB를 제시합니다. [GreenCube](https://greencube.app)는 8 GB 이상 RAM의 Windows 또는 Linux에서 실행된다고 밝힙니다. Ollama와 llama.cpp는 고정된 RAM 최소 사양을 밝히지 않습니다.',
           '**약 3B 파라미터 이하로 시작하세요.** Ollama 라이브러리에서 Llama 3.2 3B는 2.0 GB, Granite 4.1 3B는 2.1 GB입니다. Phi-4 Mini(3.8B, 2.5 GB)는 이 크기보다 조금 큽니다. 다른 모델은 아래 표에 있습니다.',
           '**파일 크기는 메모리의 일부일 뿐입니다.** [Ollama 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)에 따르면 컨텍스트가 길어지면 모델에 필요한 메모리가 늘어납니다. VRAM이 24 GiB 미만인 기기, 즉 이 가이드의 모든 PC에서 기본 컨텍스트는 4k 토큰입니다.',
           '**다운로드 전에 맞는지 확인하세요.** [Jan의 모델 허브](https://docs.jan.ai/desktop/manage-models)는 각 모델을 내 하드웨어 기준으로 "Fits", "May be slow", "Won\'t fit"으로 표시합니다.',
@@ -5079,8 +5079,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '선택': 'llamafile(파일 하나, 설치 불필요)',
           },
           {
-            '상황': 'Windows PC, 모델 선택 없이 일회성 구매를 원함',
-            '선택': 'GreenCube(유료, PromptQuorum 미테스트)',
+            '상황': 'Windows 또는 Linux PC, 모델 선택 없이 쓰고 싶음',
+            '선택': 'GreenCube(무료, PromptQuorum 미테스트)',
           },
         ],
         callouts: [
