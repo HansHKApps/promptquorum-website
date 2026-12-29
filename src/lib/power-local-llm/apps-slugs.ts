@@ -601,6 +601,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'compunity': 'compunity',
   'dictaflow': 'dictaflow',
   'heynixi': 'heynixi',
+  'ghosty-notes': 'ghosty-notes',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',

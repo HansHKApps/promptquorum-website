@@ -3324,6 +3324,11 @@
     "urlSlug": "heynixi-review",
     "url": "/power-local-llm/heynixi-review"
   },
+  "ghosty-notes": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ghosty-notes-review",
+    "url": "/power-local-llm/ghosty-notes-review"
+  },
   "martinloop": {
     "cluster": "power-local-llm",
     "urlSlug": "martinloop-review",
