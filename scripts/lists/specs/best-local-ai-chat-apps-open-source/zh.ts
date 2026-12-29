@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '开源本地 AI 聊天应用推荐：8 款并标明许可证',
-  seoTitle: '开源本地 AI 聊天应用推荐：8 款并标明许可证',
-  metaDescription: '8 款开源本地 AI 聊天应用，许可证均在开发者的代码仓库中核对：Jan、AnythingLLM、LibreChat、Hollama、Chatbox 等。',
-  twitterDescription: '该选哪款开源本地 AI 聊天应用？按许可证类型（MIT、Apache 2.0、GPL、AGPL）和用途挑出 8 款，每个许可证都在开发者自己的仓库中核对。',
-  intro: '有 8 款聊天应用以常见的开源许可证公开代码，并可与本地模型对话：{app:jan}、{app:anythingllm}、{app:librechat}、{app:hollama}、{app:chatbox}、{app:cherry-studio}、{app:ensu} 和 {app:libre-webui}。本榜单只讨论聊天应用，因此每项推荐都写明开发者仓库给出的许可证、应用形态（桌面应用、手机应用、自托管服务器）以及该许可证类型对你的要求。想看各类用途的开源应用，请见[免费开源本地 AI 应用推荐](/power-local-llm/best-free-open-source-local-ai-apps)；想看不限许可证的聊天应用，请见[聊天应用榜单](/power-local-llm/best-local-ai-chat-apps)。价格、许可证和最近更新来自各应用的目录记录，文末表格列出目录中全部 {N} 款开源聊天应用。',
+  title: '开源本地 AI 聊天应用推荐：9 款并标明许可证',
+  seoTitle: '开源本地 AI 聊天应用推荐：9 款并标明许可证',
+  metaDescription: '9 款开源本地 AI 聊天应用，许可证均在开发者的代码仓库中核对：Jan、AnythingLLM、GreenCube、LibreChat、Hollama、Chatbox 等。',
+  twitterDescription: '该选哪款开源本地 AI 聊天应用？按许可证类型（MIT、Apache 2.0、GPL、AGPL）和用途挑出 9 款，每个许可证都在开发者自己的仓库中核对。',
+  intro: '有 9 款聊天应用以常见的开源许可证公开代码，并可与本地模型对话：{app:jan}、{app:anythingllm}、{app:greencube}、{app:librechat}、{app:hollama}、{app:chatbox}、{app:cherry-studio}、{app:ensu} 和 {app:libre-webui}。本榜单只讨论聊天应用，因此每项推荐都写明开发者仓库给出的许可证、应用形态（桌面应用、手机应用、自托管服务器）以及该许可证类型对你的要求。想看各类用途的开源应用，请见[免费开源本地 AI 应用推荐](/power-local-llm/best-free-open-source-local-ai-apps)；想看不限许可证的聊天应用，请见[聊天应用榜单](/power-local-llm/best-local-ai-chat-apps)。价格、许可证和最近更新来自各应用的目录记录，文末表格列出目录中全部 {N} 款开源聊天应用。',
   audience: '想找代码以开源许可证公开、可搭配本地 AI 模型使用的聊天应用，并想了解每款应用的许可证和形态（桌面、手机、自托管）的读者',
   readTime: '阅读约8分钟',
   primaryTerm: '开源本地 AI 聊天应用',
@@ -24,10 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按许可证类型和形态挑选的 8 款开源本地 AI 聊天应用，每个许可证都在开发者自己的仓库中核对，价格、平台和更新日期来自应用记录。',
+    one: '按许可证类型和形态挑选的 9 款开源本地 AI 聊天应用，每个许可证都在开发者自己的仓库中核对，价格、平台和更新日期来自应用记录。',
     plain: '“开源”是指开发者以常见许可证公开代码。MIT 和 Apache 2.0 属于宽松型；GPL 和 AGPL 属于 Copyleft，要求你分享所分发版本的源代码，AGPL 还包括作为网络服务运行的版本。许可证不说明代码是否经过审计，应用下载的模型也有各自的许可证。',
     items: [
       '带自有引擎或文档功能的桌面应用：{app:jan}（Apache 2.0）和 {app:anythingllm}（MIT）。',
+      '适用于 Windows 和 Linux、自带引擎的 MIT 许可桌面应用：{app:greencube}。',
       '自托管聊天页面：{app:librechat}（MIT）和 {app:libre-webui}（Apache 2.0）；连接现有模型服务器的小型客户端：{app:hollama}（MIT）。',
       'Copyleft 应用：{app:chatbox}（GPL-3.0）、{app:cherry-studio}（AGPL-3.0）和 {app:ensu}（仓库为 AGPL-3.0）。',
       '许可证未获 OSI 批准的应用（例如据其自身许可证页面的 Open WebUI）不在推荐之列。',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**先选你想要的形态，再看许可证类型对你的要求。** 下面每一行都给出建议先试的应用，表格则列出目录中全部开源聊天应用的许可证。',
     items: [
       '**自己运行模型、采用宽松型许可证的桌面应用：**{app:jan}。',
+      '**适用于 Windows 或 Linux、自带引擎、采用宽松 MIT 许可证的桌面应用：**{app:greencube}。',
       '**用桌面应用或 Docker 向自己的文档提问：**{app:anythingllm}。',
       '**多人共用的自托管聊天页面：**需要登录方式和管理面板选 {app:librechat}，想要以 Ollama 为默认路径的工作区选 {app:libre-webui}。',
       '**连接 Ollama 或 OpenAI 类服务器的小型客户端：**{app:hollama}；想要 GPL-3.0 的桌面客户端则选 {app:chatbox}。',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: '向自己的文档提问',
       why: '**AnythingLLM 是内置文档工作流的免费聊天应用，其仓库带有标准的 MIT 许可证。**[README](https://github.com/Mintplex-Labs/anything-llm) 提到适用于 Mac、Windows 和 Linux 的桌面应用、Docker 版本、可在 CPU 或 GPU 上运行本地模型的引擎、对众多云端提供商的支持，以及作为默认向量数据库的 LanceDB。',
       skip: '如果你需要在桌面应用里使用账号和角色，请跳过它：README 把多用户支持、自定义角色和可嵌入的聊天组件标为仅限 Docker 版。README 还说遥测是匿名的、可以关闭，而使用外部模型或数据库会连接到相应的提供商。',
+    },
+    {
+      slug: 'greencube',
+      role: '适用于 Windows 和 Linux、自带引擎的免费 MIT 应用',
+      bestFor: '自带引擎、许可宽松的桌面应用',
+      why: '**GreenCube 是一款适用于 Windows 和 Linux 的免费桌面 AI 应用，采用 MIT 许可证；据其官网称，AI 下载一次之后即可完全离线运行。** 这是[数据页面](https://greencube.app/your-data)上的说法；[下载页面](https://greencube.app/download)列出的要求是 8 GB 内存，且无需显卡；[代码仓库](https://github.com/greencube-ai/greencube)采用 MIT 许可证，[v0.1.58 发布页](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)则列出了 Linux 的 AppImage 和 .deb 软件包。',
+      skip: '如果你在 Linux 上需要邮件、Google 或预订功能，请跳过它：开发者的[连接页面](https://greencube.app/connections)说这些功能在 Linux 上尚未就绪。首次运行还会下载几 GB 的模型，可选的网页搜索开关会使用网络，请查看“运行方式”一列。',
     },
     {
       slug: 'librechat',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {

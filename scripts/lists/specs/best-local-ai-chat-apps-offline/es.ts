@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de chat de IA local sin conexión: 8 opciones que sus fabricantes dicen que funcionan sin internet',
-  seoTitle: 'Mejores apps de chat de IA local sin conexión: 8 opciones',
-  metaDescription: 'Ocho apps de chat de IA local que, según sus fabricantes, funcionan sin conexión tras descargar el modelo: Ensu, Jan, Erudi, Hob, Private Mind y tres más.',
-  twitterDescription: '¿Qué app de chat de IA local funciona sin internet? Ocho opciones, cada una con la declaración del fabricante sobre el uso sin conexión y lo que aún necesita conexión.',
-  intro: 'Ocho apps de chat de IA local dicen en las páginas de sus propios fabricantes que funcionan sin conexión a internet una vez que el modelo está en el dispositivo: {app:ensu}, {app:jan}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} y {app:nativ}. «Sin conexión» es aquí la declaración de cada fabricante, citada o parafraseada y enlazada en la opción, y PromptQuorum no la ha probado. Cada opción indica también qué sigue necesitando conexión, como la descarga del modelo, las actualizaciones de la app, la búsqueda web opcional o los proveedores en la nube. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las {N} apps de chat cuyo registro dice que se ejecutan en local.',
+  title: 'Mejores apps de chat de IA local sin conexión: 9 opciones que sus fabricantes dicen que funcionan sin internet',
+  seoTitle: 'Mejores apps de chat de IA local sin conexión: 9 opciones',
+  metaDescription: 'Nueve apps de chat de IA local que, según sus fabricantes, funcionan sin conexión tras descargar el modelo: Ensu, Jan, GreenCube, Erudi, Hob y cuatro más.',
+  twitterDescription: '¿Qué app de chat de IA local funciona sin internet? Nueve opciones, cada una con la declaración del fabricante sobre el uso sin conexión y lo que aún necesita conexión.',
+  intro: 'Nueve apps de chat de IA local dicen en las páginas de sus propios fabricantes que funcionan sin conexión a internet una vez que el modelo está en el dispositivo: {app:ensu}, {app:jan}, {app:greencube}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} y {app:nativ}. «Sin conexión» es aquí la declaración de cada fabricante, citada o parafraseada y enlazada en la opción, y PromptQuorum no la ha probado. Cada opción indica también qué sigue necesitando conexión, como la descarga del modelo, las actualizaciones de la app, la búsqueda web opcional o los proveedores en la nube. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las {N} apps de chat cuyo registro dice que se ejecutan en local.',
   audience: 'Personas que buscan una app de chat para modelos de IA locales que siga funcionando sin conexión a internet tras descargar el modelo y quieren saber qué dicen los fabricantes al respecto',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de chat de IA local sin conexión',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Para una app de chat que, según su fabricante, funciona sin conexión tras descargar el modelo, empieza por Ensu en móvil u ordenador, o por Jan o Erudi en el escritorio. Cada opción necesita conexión para descargar el modelo, y algunas también para actualizaciones o búsqueda web.**',
   quickAnswer: {
     question: '¿Cuál es la mejor app de chat de IA local sin conexión?',
-    answer: 'Depende de tu dispositivo y de lo que diga el fabricante sobre el uso sin conexión. Ensu ejecuta un modelo descargado en móvil y ordenador, Jan, Erudi y Hob son apps de escritorio, Private Mind y Google AI Edge Gallery funcionan en móviles y Nativ es para Mac con Apple Silicon. Las ocho necesitan conexión al menos una vez, para descargar un modelo.',
+    answer: 'Depende de tu dispositivo y de lo que diga el fabricante sobre el uso sin conexión. Ensu ejecuta un modelo descargado en móvil y ordenador, Jan, Erudi y Hob son apps de escritorio, Private Mind y Google AI Edge Gallery funcionan en móviles y Nativ es para Mac con Apple Silicon. Las nueve necesitan conexión al menos una vez, para descargar un modelo.',
     bullets: [
       'Una app para móvil y ordenador: Ensu. Llamatik cubre además Android, iOS, Mac, Windows, Linux y la web.',
       'Chat en el escritorio: Jan, o Erudi para chatear con tus documentos, o Hob para trabajar con tus archivos.',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de chat de IA local que, según sus fabricantes, funcionan sin conexión cuando el modelo ya está en el dispositivo, con cada declaración enlazada y lo que sigue necesitando conexión.',
+    one: 'Nueve apps de chat de IA local que, según sus fabricantes, funcionan sin conexión cuando el modelo ya está en el dispositivo, con cada declaración enlazada y lo que sigue necesitando conexión.',
     plain: 'Una app de chat sin conexión ejecuta un modelo que ya está guardado en tu dispositivo, así que chatear no necesita la red. La descarga de ese modelo sí necesita conexión, y a veces también las actualizaciones, la búsqueda web, las herramientas conectadas y los proveedores en la nube. «Sin conexión» es en esta página la declaración del fabricante, no una prueba de PromptQuorum.',
     items: [
       'Móvil y ordenador: {app:ensu}, y {app:llamatik} para Android, iOS, Mac, Windows, Linux y la web.',
       'Escritorio: {app:jan} y {app:erudi} para chat y documentos, {app:hob} para trabajar con tus archivos.',
+      'Escritorio en Windows y Linux: {app:greencube}, gratuita y con licencia MIT.',
       'Móvil: {app:private-mind} y {app:google-ai-edge-gallery}. Mac con Apple Silicon: {app:nativ}.',
       'Lo que sigue necesitando conexión varía por app: la descarga del modelo en todas y, en algunas, actualizaciones, búsqueda web, skills desde una URL o proveedores en la nube.',
       'Las apps de chat por licencia o para Linux tienen sus propias listas, enlazadas en la sección siguiente.',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Una app para móvil y ordenador, sin cuenta:** {app:ensu}.',
       '**Una app de chat de escritorio con un gran catálogo de modelos:** {app:jan}. **Una app de escritorio que también chatea con tus documentos:** {app:erudi}.',
+      '**Una app de escritorio gratuita para Windows o Linux:** {app:greencube}.',
       '**Un asistente de escritorio que trabaja con tus archivos:** {app:hob}.',
       '**Una app para móvil, en iOS o Android:** {app:private-mind} para chat con preguntas sobre documentos, {app:google-ai-edge-gallery} para los modelos de Google en el dispositivo.',
       '**Una app para móvil, escritorio y navegador:** {app:llamatik}. **Un Mac con Apple Silicon:** {app:nativ}.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: 'Una app de chat de escritorio con catálogo de modelos',
       why: '**Jan es una app de chat de escritorio gratuita que su README describe como una alternativa de código abierto a ChatGPT que funciona totalmente sin conexión en tu ordenador.** Según el [README](https://github.com/janhq/jan), descargas modelos como Llama, Gemma y Qwen desde Hugging Face y todo se ejecuta en local cuando tú quieres.',
       skip: 'Descártala si el chat nunca debe llegar a un modelo alojado: el mismo README menciona conexiones opcionales con OpenAI, Anthropic, Mistral, Groq, MiniMax y otros, así que sin conexión significa usar un modelo descargado. La propia descarga del modelo necesita conexión.',
+    },
+    {
+      slug: 'greencube',
+      role: 'App de escritorio para Windows y Linux que funciona sin conexión tras la primera descarga',
+      bestFor: 'Una app de escritorio gratuita para Windows y Linux',
+      why: '**GreenCube es una app de IA de escritorio gratuita, con licencia MIT, para Windows y Linux, y según el sitio de su fabricante, una vez descargada la IA, funciona totalmente sin conexión.** Lo dice la [página de tus datos](https://greencube.app/your-data); la [página de descarga](https://greencube.app/download) indica 8 GB de memoria y que no hace falta tarjeta gráfica, el [repositorio](https://github.com/greencube-ai/greencube) lleva la licencia MIT y la [versión v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) incluye un AppImage y un paquete .deb para Linux.',
+      skip: 'Descártala si necesitas correo, Google o reservas en Linux: según la [página de conexiones](https://greencube.app/connections) del fabricante, aún no están listas allí. La primera ejecución descarga además un modelo de unos pocos GB y un interruptor opcional de búsqueda web usa internet, así que mira la columna «Ejecución».',
     },
     {
       slug: 'erudi',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en el nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: '¿Estas apps de chat funcionan de verdad sin conexión a internet?', a: 'La página de cada fabricante lo dice una vez que el modelo está en el dispositivo, y cada opción cita o parafrasea esa declaración. PromptQuorum no la ha probado; desconecta la red tras la descarga si quieres confirmarlo. Las descargas, las actualizaciones y las funciones opcionales como la búsqueda web siguen usando conexión.' },
       { q: '¿Necesito internet para descargar el modelo?', a: 'Sí, al menos una vez. Las preguntas frecuentes de Ensu dicen que el modelo se descarga en el primer inicio, el sitio de Private Mind dice que hace falta conexión para la descarga inicial del modelo y las preguntas frecuentes de Hob dicen que necesitas una para descargar Hob y su modelo. Después, los fabricantes dicen que el chat funciona sin conexión.' },
       { q: '¿Cuáles de estas apps funcionan en un móvil?', a: 'Ensu, Private Mind, Llamatik y Google AI Edge Gallery mencionan iOS o Android, y según su sitio Nativ también tiene una app móvil. Para listas de apps de chat para móvil, consulta las listas de [iPhone](/power-local-llm/best-local-llm-apps-iphone) y [Android](/power-local-llm/best-local-llm-apps-android).' },
-      { q: '¿Son de código abierto estas apps de chat sin conexión?', a: 'Las ocho muestran una licencia de código abierto en los registros del directorio: Ensu (AGPL-3.0), Jan (Apache 2.0 con una petición de atribución), Erudi, Hob, Private Mind, Llamatik y Nativ (MIT) y Google AI Edge Gallery (Apache 2.0). El sitio de Private Mind dice además que la propia app es de código abierto. La [lista de apps de chat de código abierto](/power-local-llm/best-local-ai-chat-apps-open-source) detalla las licencias.' },
+      { q: '¿Son de código abierto estas apps de chat sin conexión?', a: 'Las nueve muestran una licencia de código abierto en los registros del directorio: Ensu (AGPL-3.0), Jan (Apache 2.0 con una petición de atribución), Erudi, Hob, Private Mind, Llamatik y Nativ (MIT) y Google AI Edge Gallery (Apache 2.0). El sitio de Private Mind dice además que la propia app es de código abierto. La [lista de apps de chat de código abierto](/power-local-llm/best-local-ai-chat-apps-open-source) detalla las licencias.' },
       { q: '¿Mi chat es privado si uso una app sin conexión?', a: 'Los fabricantes hacen declaraciones sobre privacidad, por ejemplo Ente dice que no recoge ni transmite lo que escribes y la página de Erudi dice que tus datos nunca salen de tu equipo; PromptQuorum no las ha verificado. Las funciones en línea opcionales y las actualizaciones usan la red, así que lee lo que indica cada fabricante.' },
       { q: '¿Cómo puedo comprobar que una app funciona sin conexión?', a: 'Descarga el modelo, desconecta después la red, por ejemplo con el modo avión, y envía un mensaje. Si recibes respuesta, el chat no depende de la red para ese paso; las descargas, las actualizaciones y las herramientas web son aparte. Es una comprobación sencilla por tu parte, no una prueba que haya hecho PromptQuorum.' },
       { q: '¿Gana dinero PromptQuorum con estos enlaces?', a: 'PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de redactarla, y ningún enlace de aquí genera comisión.' },

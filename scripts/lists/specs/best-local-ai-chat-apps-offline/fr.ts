@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de chat IA locales hors ligne : 8 choix que leurs éditeurs disent utilisables sans internet',
-  seoTitle: 'Meilleures applis de chat IA locales hors ligne : 8 choix',
-  metaDescription: 'Huit applis de chat IA locale, hors ligne selon leurs éditeurs une fois le modèle téléchargé : Ensu, Jan, Erudi, Hob, Private Mind, Llamatik et 2 autres.',
-  twitterDescription: 'Quelle appli de chat IA locale fonctionne sans internet ? Huit choix, chacun avec la déclaration de l’éditeur sur l’usage hors ligne et ce qui exige encore une connexion.',
-  intro: 'Huit applications de chat IA locales disent, sur les pages mêmes de leurs éditeurs, qu’elles fonctionnent sans connexion internet une fois un modèle présent sur l’appareil : {app:ensu}, {app:jan}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} et {app:nativ}. « Hors ligne » est ici la déclaration de chaque éditeur, citée ou paraphrasée et liée dans le choix, et PromptQuorum ne l’a pas testée. Chaque choix indique aussi ce qui exige encore une connexion, comme le téléchargement du modèle, les mises à jour de l’appli, la recherche web facultative ou les fournisseurs cloud. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applis de chat dont la fiche indique qu’elles s’exécutent en local.',
+  title: 'Meilleures applications de chat IA locales hors ligne : 9 choix que leurs éditeurs disent utilisables sans internet',
+  seoTitle: 'Meilleures applis de chat IA locales hors ligne : 9 choix',
+  metaDescription: 'Neuf applis de chat IA locale, hors ligne selon leurs éditeurs une fois le modèle téléchargé : Ensu, Jan, GreenCube, Erudi, Hob, Llamatik et 3 autres.',
+  twitterDescription: 'Quelle appli de chat IA locale fonctionne sans internet ? Neuf choix, chacun avec la déclaration de l’éditeur sur l’usage hors ligne et ce qui exige encore une connexion.',
+  intro: 'Neuf applications de chat IA locales disent, sur les pages mêmes de leurs éditeurs, qu’elles fonctionnent sans connexion internet une fois un modèle présent sur l’appareil : {app:ensu}, {app:jan}, {app:greencube}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery} et {app:nativ}. « Hors ligne » est ici la déclaration de chaque éditeur, citée ou paraphrasée et liée dans le choix, et PromptQuorum ne l’a pas testée. Chaque choix indique aussi ce qui exige encore une connexion, comme le téléchargement du modèle, les mises à jour de l’appli, la recherche web facultative ou les fournisseurs cloud. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applis de chat dont la fiche indique qu’elles s’exécutent en local.',
   audience: 'Les personnes qui cherchent une appli de chat pour des modèles d’IA locaux qui continue de fonctionner sans connexion internet après le téléchargement du modèle, et qui veulent savoir ce qu’en disent les éditeurs',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de chat IA locales hors ligne',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Pour une appli de chat qui, selon son éditeur, fonctionne hors ligne une fois le modèle téléchargé, commencez par Ensu sur téléphone ou ordinateur, ou par Jan ou Erudi sur ordinateur. Chaque choix exige une connexion pour télécharger le modèle, certains aussi pour les mises à jour.**',
   quickAnswer: {
     question: 'Quelle est la meilleure appli de chat IA locale hors ligne ?',
-    answer: 'Cela dépend de votre appareil et de ce que dit l’éditeur sur l’usage hors ligne. Ensu exécute un modèle téléchargé sur téléphone et ordinateur, Jan, Erudi et Hob sont des applications de bureau, Private Mind et Google AI Edge Gallery tournent sur téléphone, et Nativ est pour les Mac Apple Silicon. Les huit demandent une connexion au moins une fois, pour télécharger un modèle.',
+    answer: 'Cela dépend de votre appareil et de ce que dit l’éditeur sur l’usage hors ligne. Ensu exécute un modèle téléchargé sur téléphone et ordinateur, Jan, Erudi et Hob sont des applications de bureau, Private Mind et Google AI Edge Gallery tournent sur téléphone, et Nativ est pour les Mac Apple Silicon. Les neuf demandent une connexion au moins une fois, pour télécharger un modèle.',
     bullets: [
       'Une appli pour téléphone et ordinateur : Ensu. Llamatik couvre aussi Android, iOS, Mac, Windows, Linux et le web.',
       'Chat sur ordinateur : Jan, ou Erudi pour discuter avec vos documents, ou Hob pour travailler sur vos fichiers.',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applis de chat IA locales qui, selon leurs éditeurs, fonctionnent hors ligne une fois un modèle présent sur l’appareil, avec chaque déclaration liée et ce qui exige encore une connexion.',
+    one: 'Neuf applis de chat IA locales qui, selon leurs éditeurs, fonctionnent hors ligne une fois un modèle présent sur l’appareil, avec chaque déclaration liée et ce qui exige encore une connexion.',
     plain: 'Une appli de chat hors ligne exécute un modèle déjà enregistré sur votre appareil, donc discuter n’exige pas le réseau. Le téléchargement de ce modèle exige une connexion, et il en va parfois de même pour les mises à jour, la recherche web, les outils connectés et les fournisseurs cloud. « Hors ligne » désigne sur cette page la déclaration de l’éditeur, pas un test de PromptQuorum.',
     items: [
       'Téléphone et ordinateur : {app:ensu}, avec {app:llamatik} pour Android, iOS, Mac, Windows, Linux et le web.',
       'Ordinateur : {app:jan} et {app:erudi} pour le chat et les documents, {app:hob} pour le travail sur vos fichiers.',
+      'Bureau sous Windows et Linux : {app:greencube}, gratuite et sous licence MIT.',
       'Téléphone : {app:private-mind} et {app:google-ai-edge-gallery}. Mac Apple Silicon : {app:nativ}.',
       'Ce qui exige encore une connexion varie selon l’appli : le téléchargement du modèle pour toutes, et pour certaines les mises à jour, la recherche web, des skills depuis une URL ou des fournisseurs cloud.',
       'Les applis de chat par licence ou pour Linux ont leurs propres listes, liées dans la section suivante.',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**Une appli pour téléphone et ordinateur, sans compte :** {app:ensu}.',
       '**Une appli de chat de bureau avec un grand catalogue de modèles :** {app:jan}. **Une appli de bureau qui discute aussi avec vos documents :** {app:erudi}.',
+      '**Une appli de bureau gratuite pour Windows ou Linux :** {app:greencube}.',
       '**Un assistant de bureau qui travaille sur vos fichiers :** {app:hob}.',
       '**Une appli pour téléphone, sous iOS ou Android :** {app:private-mind} pour le chat avec questions sur les documents, {app:google-ai-edge-gallery} pour les modèles de Google sur l’appareil.',
       '**Une appli pour téléphone, ordinateur et navigateur :** {app:llamatik}. **Un Mac Apple Silicon :** {app:nativ}.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: 'Une appli de chat de bureau avec catalogue de modèles',
       why: '**Jan est une appli de chat de bureau gratuite que son README décrit comme une alternative open source à ChatGPT qui fonctionne entièrement hors ligne sur votre ordinateur.** Selon le [README](https://github.com/janhq/jan), vous téléchargez des modèles comme Llama, Gemma et Qwen depuis Hugging Face, et tout s’exécute en local quand vous le voulez.',
       skip: 'Passez votre chemin si le chat ne doit jamais atteindre un modèle hébergé : le même README liste des connexions facultatives à OpenAI, Anthropic, Mistral, Groq, MiniMax et d’autres, donc hors ligne signifie utiliser un modèle téléchargé. Le téléchargement du modèle exige lui-même une connexion.',
+    },
+    {
+      slug: 'greencube',
+      role: 'Appli de bureau pour Windows et Linux qui fonctionne hors ligne après le premier téléchargement',
+      bestFor: 'Une appli de bureau gratuite pour Windows et Linux',
+      why: '**GreenCube est une application d’IA de bureau gratuite, sous licence MIT, pour Windows et Linux, et d’après le site de l’éditeur, une fois l’IA téléchargée, elle fonctionne entièrement hors ligne.** C’est ce que dit la [page sur vos données](https://greencube.app/your-data) ; la [page de téléchargement](https://greencube.app/download) indique 8 Go de mémoire et aucune carte graphique nécessaire, le [dépôt](https://github.com/greencube-ai/greencube) porte la licence MIT, et la [version v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) propose un AppImage et un paquet .deb pour Linux.',
+      skip: 'Passez votre chemin si vous avez besoin du courriel, de Google ou des réservations sous Linux : selon la [page des connexions](https://greencube.app/connections) de l’éditeur, ces fonctions n’y sont pas encore prêtes. Le premier lancement télécharge aussi un modèle de quelques Go, et un interrupteur facultatif de recherche web utilise Internet ; consultez donc la colonne « Exécution ».',
     },
     {
       slug: 'erudi',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: 'Ces applis de chat fonctionnent-elles vraiment sans connexion internet ?', a: 'La page de chaque éditeur le dit une fois un modèle présent sur l’appareil, et chaque choix cite ou paraphrase cette déclaration. PromptQuorum ne l’a pas testée ; coupez votre connexion après le téléchargement si vous voulez la confirmer. Les téléchargements, les mises à jour et les fonctions facultatives comme la recherche web utilisent encore une connexion.' },
       { q: 'Faut-il internet pour télécharger le modèle ?', a: 'Oui, au moins une fois. La FAQ d’Ensu dit que le modèle se télécharge au premier lancement, le site de Private Mind dit qu’une connexion est nécessaire pour le premier téléchargement du modèle, et la FAQ de Hob dit qu’il en faut une pour télécharger Hob et son modèle. Ensuite, les éditeurs disent que le chat fonctionne hors ligne.' },
       { q: 'Lesquelles de ces applis fonctionnent sur téléphone ?', a: 'Ensu, Private Mind, Llamatik et Google AI Edge Gallery citent iOS ou Android, et d’après son site Nativ a aussi une appli mobile. Pour des listes d’applis de chat pour téléphone, voyez les listes [iPhone](/power-local-llm/best-local-llm-apps-iphone) et [Android](/power-local-llm/best-local-llm-apps-android).' },
-      { q: 'Ces applis de chat hors ligne sont-elles open source ?', a: 'Les huit affichent une licence open source dans les fiches du répertoire : Ensu (AGPL-3.0), Jan (Apache 2.0 avec une demande de mention), Erudi, Hob, Private Mind, Llamatik et Nativ (MIT) et Google AI Edge Gallery (Apache 2.0). Le site de Private Mind dit aussi que l’appli elle-même est open source. La [liste des applis de chat open source](/power-local-llm/best-local-ai-chat-apps-open-source) détaille les licences.' },
+      { q: 'Ces applis de chat hors ligne sont-elles open source ?', a: 'Les neuf affichent une licence open source dans les fiches du répertoire : Ensu (AGPL-3.0), Jan (Apache 2.0 avec une demande de mention), Erudi, Hob, Private Mind, Llamatik et Nativ (MIT) et Google AI Edge Gallery (Apache 2.0). Le site de Private Mind dit aussi que l’appli elle-même est open source. La [liste des applis de chat open source](/power-local-llm/best-local-ai-chat-apps-open-source) détaille les licences.' },
       { q: 'Mon chat reste-t-il privé avec une appli hors ligne ?', a: 'Les éditeurs font des déclarations sur la confidentialité, par exemple Ente dit ne pas collecter ni transmettre ce que vous tapez et la page d’Erudi dit que vos données ne quittent jamais votre machine ; PromptQuorum ne les a pas vérifiées. Les fonctions en ligne facultatives et les mises à jour utilisent le réseau, lisez donc ce que chaque éditeur indique.' },
       { q: 'Comment vérifier qu’une appli fonctionne hors ligne ?', a: 'Téléchargez le modèle, puis coupez la connexion, par exemple avec le mode avion, et envoyez un message. Si vous obtenez une réponse, le chat ne dépend pas du réseau pour cette étape ; les téléchargements, les mises à jour et les outils web sont à part. C’est une vérification simple de votre part, pas un test réalisé par PromptQuorum.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page à la date de rédaction, et aucun lien ici ne rapporte de commission.' },

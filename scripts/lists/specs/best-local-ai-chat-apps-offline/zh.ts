@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '可离线使用的本地 AI 聊天应用推荐：8 款开发者称无需联网即可运行的应用',
-  seoTitle: '可离线使用的本地 AI 聊天应用推荐：8 款值得下载',
-  metaDescription: '8 款本地 AI 聊天应用，开发者称下载模型后无需联网即可使用：Ensu、Jan、Erudi、Hob、Private Mind、Llamatik 等，并注明仍需联网的功能。',
-  twitterDescription: '哪款本地 AI 聊天应用可以不联网使用？8 款推荐，每款附开发者自己关于离线使用的说明，以及仍需联网的功能。',
-  intro: '有 8 款本地 AI 聊天应用，在开发者自己的页面上表示：模型存入设备后，无需联网即可使用。它们是 {app:ensu}、{app:jan}、{app:erudi}、{app:hob}、{app:private-mind}、{app:llamatik}、{app:google-ai-edge-gallery} 和 {app:nativ}。这里的“离线”是各开发者的说明，在每款推荐中以引用或转述并附上链接，PromptQuorum 并未测试。每款推荐也写明仍需联网的功能，例如模型下载、应用更新、可选的网页搜索或云端提供商。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出记录中标明在本地运行的全部 {N} 款聊天应用。',
+  title: '可离线使用的本地 AI 聊天应用推荐：9 款开发者称无需联网即可运行的应用',
+  seoTitle: '可离线使用的本地 AI 聊天应用推荐：9 款值得下载',
+  metaDescription: '9 款本地 AI 聊天应用，开发者称下载模型后无需联网即可使用：Ensu、Jan、GreenCube、Erudi、Hob、Private Mind、Llamatik 等，并注明仍需联网的功能。',
+  twitterDescription: '哪款本地 AI 聊天应用可以不联网使用？9 款推荐，每款附开发者自己关于离线使用的说明，以及仍需联网的功能。',
+  intro: '有 9 款本地 AI 聊天应用，在开发者自己的页面上表示：模型存入设备后，无需联网即可使用。它们是 {app:ensu}、{app:jan}、{app:greencube}、{app:erudi}、{app:hob}、{app:private-mind}、{app:llamatik}、{app:google-ai-edge-gallery} 和 {app:nativ}。这里的“离线”是各开发者的说明，在每款推荐中以引用或转述并附上链接，PromptQuorum 并未测试。每款推荐也写明仍需联网的功能，例如模型下载、应用更新、可选的网页搜索或云端提供商。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出记录中标明在本地运行的全部 {N} 款聊天应用。',
   audience: '想找一款在下载模型后无需联网也能继续使用的本地 AI 模型聊天应用，并想了解开发者对此如何说明的人',
   readTime: '阅读约8分钟',
   primaryTerm: '离线本地 AI 聊天应用',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**想要一款开发者称下载模型后可离线使用的聊天应用，手机和电脑上先试 Ensu，桌面端先试 Jan 或 Erudi。每款推荐下载模型都需要联网，部分还需要联网来更新、搜索网页或使用云端提供商。**',
   quickAnswer: {
     question: '最好的离线本地 AI 聊天应用是哪一款？',
-    answer: '这取决于你的设备，以及开发者对离线使用的说明。Ensu 在手机和电脑上运行已下载的模型，Jan、Erudi 和 Hob 是桌面应用，Private Mind 和 Google AI Edge Gallery 在手机上运行，Nativ 适用于 Apple Silicon 的 Mac。这 8 款至少都需要联网一次，用来下载模型。',
+    answer: '这取决于你的设备，以及开发者对离线使用的说明。Ensu 在手机和电脑上运行已下载的模型，Jan、Erudi 和 Hob 是桌面应用，Private Mind 和 Google AI Edge Gallery 在手机上运行，Nativ 适用于 Apple Silicon 的 Mac。这 9 款至少都需要联网一次，用来下载模型。',
     bullets: [
       '手机和电脑通用的一款：Ensu。Llamatik 还覆盖 Android、iOS、Mac、Windows、Linux 和网页。',
       '桌面端聊天：Jan；想和自己的文档聊天选 Erudi，想处理文件选 Hob。',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款本地 AI 聊天应用，开发者称模型存入设备后可离线使用；每条说明都附有链接，并写明仍需联网的功能。',
+    one: '9 款本地 AI 聊天应用，开发者称模型存入设备后可离线使用；每条说明都附有链接，并写明仍需联网的功能。',
     plain: '离线聊天应用运行的是已保存在你设备上的模型，因此聊天本身不需要网络。下载该模型需要联网，更新、网页搜索、连接的工具和云端提供商有时也需要。本页的“离线”是开发者的说明，而不是 PromptQuorum 的测试结果。',
     items: [
       '手机和电脑：{app:ensu}；要覆盖 Android、iOS、Mac、Windows、Linux 和网页，选 {app:llamatik}。',
       '桌面端：{app:jan} 和 {app:erudi} 用于聊天和文档，{app:hob} 用于处理你的文件。',
+      'Windows 和 Linux 桌面端：{app:greencube}，免费，采用 MIT 许可证。',
       '手机：{app:private-mind} 和 {app:google-ai-edge-gallery}。Apple Silicon 的 Mac：{app:nativ}。',
       '仍需联网的功能因应用而异：所有应用都要联网下载模型，部分应用还需要联网来更新、网页搜索、从 URL 加载技能或使用云端提供商。',
       '按许可证或面向 Linux 的聊天应用有各自的列表，链接见下一节。',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**手机和电脑通用、无需账号的一款：**{app:ensu}。',
       '**模型目录丰富的桌面聊天应用：**{app:jan}。**还能和你的文档聊天的桌面应用：**{app:erudi}。',
+      '**适用于 Windows 或 Linux 的免费桌面应用：**{app:greencube}。',
       '**处理你的文件的桌面助手：**{app:hob}。',
       '**iOS 或 Android 手机应用：**要聊天并针对文档提问选 {app:private-mind}，要用 Google 的设备端模型选 {app:google-ai-edge-gallery}。',
       '**覆盖手机、桌面和浏览器的一款：**{app:llamatik}。**Apple Silicon 的 Mac：**{app:nativ}。',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: '带模型目录的桌面聊天应用',
       why: '**Jan 是免费的桌面聊天应用，其自述文件称它是 ChatGPT 的开源替代品，可在你的电脑上完全离线运行。**据[自述文件](https://github.com/janhq/jan)，你可以从 Hugging Face 下载 Llama、Gemma、Qwen 等模型，需要时一切都在本地运行。',
       skip: '如果聊天绝不能到达托管模型，就不要选：同一份自述文件还列出了可选的 OpenAI、Anthropic、Mistral、Groq、MiniMax 等连接，所以离线指的是使用你已下载的模型。下载模型本身需要联网。',
+    },
+    {
+      slug: 'greencube',
+      role: '首次下载后可离线使用的 Windows 和 Linux 桌面应用',
+      bestFor: '适用于 Windows 和 Linux 的免费桌面应用',
+      why: '**GreenCube 是一款适用于 Windows 和 Linux 的免费桌面 AI 应用，采用 MIT 许可证；据其官网称，AI 下载一次之后即可完全离线运行。** 这是[数据页面](https://greencube.app/your-data)上的说法；[下载页面](https://greencube.app/download)列出的要求是 8 GB 内存，且无需显卡；[代码仓库](https://github.com/greencube-ai/greencube)采用 MIT 许可证，[v0.1.58 发布页](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)则列出了 Linux 的 AppImage 和 .deb 软件包。',
+      skip: '如果你在 Linux 上需要邮件、Google 或预订功能，请跳过它：开发者的[连接页面](https://greencube.app/connections)说这些功能在 Linux 上尚未就绪。首次运行还会下载几 GB 的模型，可选的网页搜索开关会使用网络，请查看“运行方式”一列。',
     },
     {
       slug: 'erudi',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: '这些聊天应用真的可以不联网使用吗？', a: '各开发者自己的页面都称模型存入设备后可以，每款推荐都引用或转述了这条说明。PromptQuorum 并未测试，如想确认，请在下载后断开网络。下载、更新和网页搜索等可选功能仍然会用到网络。' },
       { q: '下载模型需要联网吗？', a: '需要，至少一次。Ensu 的常见问题称模型在首次启动时下载，Private Mind 的网站称首次下载模型需要联网，Hob 的常见问题称下载 Hob 和模型需要联网。之后，开发者称聊天可离线使用。' },
       { q: '其中哪些应用可以在手机上使用？', a: 'Ensu、Private Mind、Llamatik 和 Google AI Edge Gallery 提到 iOS 或 Android，据 Nativ 的网站，它也有移动应用。手机聊天应用的列表，请见 [iPhone](/power-local-llm/best-local-llm-apps-iphone) 和 [Android](/power-local-llm/best-local-llm-apps-android) 列表。' },
-      { q: '这些离线聊天应用是开源的吗？', a: '8 款在目录记录中都标有开源许可证：Ensu（AGPL-3.0）、Jan（Apache 2.0，附署名请求）、Erudi、Hob、Private Mind、Llamatik 和 Nativ（MIT）以及 Google AI Edge Gallery（Apache 2.0）。Private Mind 的网站还称应用本身是开源的。许可证的详细情况见[开源聊天应用列表](/power-local-llm/best-local-ai-chat-apps-open-source)。' },
+      { q: '这些离线聊天应用是开源的吗？', a: '9 款在目录记录中都标有开源许可证：Ensu（AGPL-3.0）、Jan（Apache 2.0，附署名请求）、Erudi、Hob、Private Mind、Llamatik 和 Nativ（MIT）以及 Google AI Edge Gallery（Apache 2.0）。Private Mind 的网站还称应用本身是开源的。许可证的详细情况见[开源聊天应用列表](/power-local-llm/best-local-ai-chat-apps-open-source)。' },
       { q: '使用离线应用时，我的聊天是私密的吗？', a: '开发者就隐私作出了说明，例如 Ente 称不会收集或传输你输入的内容，Erudi 的页面称你的数据不会离开你的设备，PromptQuorum 并未核实。可选的在线功能和更新会用到网络，所以请阅读各开发者列出的内容。' },
       { q: '我怎样确认应用可以离线使用？', a: '先下载模型，然后断开网络，例如开启飞行模式，再发送一条消息。如果得到回答，说明这一步的聊天不依赖网络；下载、更新和网页工具则另当别论。这是你自己做的简单检查，不是 PromptQuorum 做的测试。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的链接也不会带来佣金。' },

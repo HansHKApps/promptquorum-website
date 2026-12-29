@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오프라인 로컬 AI 채팅 앱 추천: 제작사가 인터넷 없이 작동한다고 밝힌 8가지',
-  seoTitle: '오프라인 로컬 AI 채팅 앱 추천: 인터넷 없이 쓰는 8가지',
-  metaDescription: '제작사가 모델을 내려받은 뒤 인터넷 없이 작동한다고 밝힌 로컬 AI 채팅 앱 8개를 소개합니다. Ensu, Jan, Erudi, Hob, Private Mind, Llamatik 외 2개.',
-  twitterDescription: '인터넷 없이 쓸 수 있는 로컬 AI 채팅 앱은 무엇일까요? 제작사가 직접 밝힌 오프라인 사용 설명과 여전히 연결이 필요한 기능을 담은 8가지입니다.',
-  intro: '제작사 자신의 페이지에서 모델이 기기에 있으면 인터넷 연결 없이 작동한다고 밝힌 로컬 AI 채팅 앱은 8개입니다. {app:ensu}, {app:jan}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery}, {app:nativ}입니다. 여기서 "오프라인"은 각 제작사의 설명이며 추천마다 인용하거나 풀어 쓰고 링크했고, PromptQuorum은 이를 테스트하지 않았습니다. 각 추천에는 모델 내려받기, 앱 업데이트, 선택 사항인 웹 검색, 클라우드 제공업체처럼 여전히 연결이 필요한 기능도 적었습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록상 로컬에서 실행되는 채팅 앱 {N}개를 모두 실었습니다.',
+  title: '오프라인 로컬 AI 채팅 앱 추천: 제작사가 인터넷 없이 작동한다고 밝힌 9가지',
+  seoTitle: '오프라인 로컬 AI 채팅 앱 추천: 인터넷 없이 쓰는 9가지',
+  metaDescription: '제작사가 모델을 내려받은 뒤 인터넷 없이 작동한다고 밝힌 로컬 AI 채팅 앱 9개를 소개합니다. Ensu, Jan, GreenCube, Erudi, Hob 외 4개.',
+  twitterDescription: '인터넷 없이 쓸 수 있는 로컬 AI 채팅 앱은 무엇일까요? 제작사가 직접 밝힌 오프라인 사용 설명과 여전히 연결이 필요한 기능을 담은 9가지입니다.',
+  intro: '제작사 자신의 페이지에서 모델이 기기에 있으면 인터넷 연결 없이 작동한다고 밝힌 로컬 AI 채팅 앱은 9개입니다. {app:ensu}, {app:jan}, {app:greencube}, {app:erudi}, {app:hob}, {app:private-mind}, {app:llamatik}, {app:google-ai-edge-gallery}, {app:nativ}입니다. 여기서 "오프라인"은 각 제작사의 설명이며 추천마다 인용하거나 풀어 쓰고 링크했고, PromptQuorum은 이를 테스트하지 않았습니다. 각 추천에는 모델 내려받기, 앱 업데이트, 선택 사항인 웹 검색, 클라우드 제공업체처럼 여전히 연결이 필요한 기능도 적었습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록상 로컬에서 실행되는 채팅 앱 {N}개를 모두 실었습니다.',
   audience: '모델을 내려받은 뒤에는 인터넷 연결 없이도 계속 쓸 수 있는 로컬 AI 모델용 채팅 앱을 찾으며, 제작사가 이에 대해 무엇이라고 밝혔는지 알고 싶은 사용자',
   readTime: '8분 읽기',
   primaryTerm: '오프라인 로컬 AI 채팅 앱',
@@ -13,7 +13,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**제작사가 모델을 내려받은 뒤 오프라인으로 작동한다고 밝힌 채팅 앱이라면, 스마트폰과 컴퓨터에서는 Ensu, 데스크톱에서는 Jan이나 Erudi로 시작하십시오. 모든 추천은 모델을 내려받을 때 연결이 필요하고, 일부는 업데이트, 웹 검색, 클라우드 제공업체에도 연결이 필요합니다.**',
   quickAnswer: {
     question: '가장 좋은 오프라인 로컬 AI 채팅 앱은 무엇입니까?',
-    answer: '기기와, 제작사가 오프라인 사용에 대해 밝힌 내용에 따라 달라집니다. Ensu는 내려받은 모델을 스마트폰과 컴퓨터에서 실행하고, Jan, Erudi, Hob는 데스크톱 앱이며, Private Mind와 Google AI Edge Gallery는 스마트폰에서 실행되고, Nativ는 Apple Silicon Mac용입니다. 8개 모두 모델을 내려받기 위해 적어도 한 번은 연결이 필요합니다.',
+    answer: '기기와, 제작사가 오프라인 사용에 대해 밝힌 내용에 따라 달라집니다. Ensu는 내려받은 모델을 스마트폰과 컴퓨터에서 실행하고, Jan, Erudi, Hob는 데스크톱 앱이며, Private Mind와 Google AI Edge Gallery는 스마트폰에서 실행되고, Nativ는 Apple Silicon Mac용입니다. 9개 모두 모델을 내려받기 위해 적어도 한 번은 연결이 필요합니다.',
     bullets: [
       '스마트폰과 컴퓨터에서 쓰는 앱 하나: Ensu. Llamatik은 Android, iOS, Mac, Windows, Linux, 웹도 지원합니다.',
       '데스크톱 채팅: Jan. 내 문서와 대화하려면 Erudi, 내 파일로 작업하려면 Hob.',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '제작사가 모델이 기기에 있으면 오프라인으로 작동한다고 밝힌 로컬 AI 채팅 앱 8개이며, 각 설명을 링크하고 여전히 연결이 필요한 기능을 적었습니다.',
+    one: '제작사가 모델이 기기에 있으면 오프라인으로 작동한다고 밝힌 로컬 AI 채팅 앱 9개이며, 각 설명을 링크하고 여전히 연결이 필요한 기능을 적었습니다.',
     plain: '오프라인 채팅 앱은 이미 기기에 저장된 모델을 실행하므로 대화에는 네트워크가 필요하지 않습니다. 그 모델을 내려받을 때는 연결이 필요하고, 업데이트, 웹 검색, 연결된 도구, 클라우드 제공업체에도 필요할 수 있습니다. 이 페이지의 "오프라인"은 제작사의 설명이며 PromptQuorum의 테스트 결과가 아닙니다.',
     items: [
       '스마트폰과 컴퓨터: {app:ensu}. Android, iOS, Mac, Windows, Linux, 웹은 {app:llamatik}.',
       '데스크톱: 채팅과 문서는 {app:jan}과 {app:erudi}, 내 파일로 하는 작업은 {app:hob}.',
+      'Windows·Linux 데스크톱: {app:greencube}, 무료이며 MIT 라이선스.',
       '스마트폰: {app:private-mind}와 {app:google-ai-edge-gallery}. Apple Silicon Mac: {app:nativ}.',
       '여전히 연결이 필요한 기능은 앱마다 다릅니다. 모든 앱이 모델 내려받기에, 일부는 업데이트, 웹 검색, URL에서 불러오는 스킬, 클라우드 제공업체에 필요합니다.',
       '라이선스별 또는 Linux용 채팅 앱에는 별도 목록이 있으며, 다음 섹션에 링크했습니다.',
@@ -40,6 +41,7 @@ export const copy: ListCopy = {
     items: [
       '**계정 없이 스마트폰과 컴퓨터에서 쓰는 앱 하나:** {app:ensu}.',
       '**모델 카탈로그가 큰 데스크톱 채팅 앱:** {app:jan}. **내 문서와도 대화하는 데스크톱 앱:** {app:erudi}.',
+      '**Windows 또는 Linux용 무료 데스크톱 앱:** {app:greencube}.',
       '**내 파일로 작업하는 데스크톱 어시스턴트:** {app:hob}.',
       '**iOS 또는 Android 스마트폰 앱:** 문서 질문이 되는 채팅은 {app:private-mind}, Google의 온디바이스 모델은 {app:google-ai-edge-gallery}.',
       '**스마트폰, 데스크톱, 브라우저를 아우르는 앱 하나:** {app:llamatik}. **Apple Silicon Mac:** {app:nativ}.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: '모델 카탈로그가 있는 데스크톱 채팅 앱',
       why: '**Jan은 무료 데스크톱 채팅 앱이며, README는 이를 내 컴퓨터에서 완전히 오프라인으로 실행되는 ChatGPT의 오픈소스 대안이라고 설명합니다.** [README](https://github.com/janhq/jan)에 따르면 Hugging Face에서 Llama, Gemma, Qwen 같은 모델을 내려받을 수 있고, 원할 때는 모든 것이 로컬에서 실행됩니다.',
       skip: '채팅이 호스팅 모델에 절대 닿아서는 안 된다면 건너뛰십시오. 같은 README에 OpenAI, Anthropic, Mistral, Groq, MiniMax 등과의 선택적 연결이 나와 있으므로, 오프라인이란 내려받은 모델을 쓰는 것을 뜻합니다. 모델을 내려받는 일 자체에는 연결이 필요합니다.',
+    },
+    {
+      slug: 'greencube',
+      role: '첫 다운로드 후 오프라인으로 동작하는 Windows·Linux용 데스크톱 앱',
+      bestFor: 'Windows·Linux용 무료 데스크톱 앱',
+      why: '**GreenCube는 Windows와 Linux용 MIT 라이선스의 무료 데스크톱 AI 앱이며, 제작사 사이트에 따르면 AI를 한 번 내려받은 뒤에는 완전히 오프라인으로 동작합니다.** 이 내용은 [데이터 페이지](https://greencube.app/your-data)에 나와 있고, [다운로드 페이지](https://greencube.app/download)는 메모리 8GB를 안내하며 그래픽 카드가 필요 없다고 밝히고, [저장소](https://github.com/greencube-ai/greencube)는 MIT 라이선스이며, [v0.1.58 릴리스](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)에는 Linux용 AppImage와 .deb 패키지가 올라 있습니다.',
+      skip: 'Linux에서 이메일, Google, 예약 기능이 필요하다면 건너뛰세요. 제작사의 [연결 페이지](https://greencube.app/connections)는 이 기능들이 Linux에서는 아직 준비되지 않았다고 밝힙니다. 첫 실행에서는 수 GB 모델을 내려받고, 선택 사항인 웹 검색 스위치는 인터넷을 사용하므로 “실행 방식” 열을 확인하세요.',
     },
     {
       slug: 'erudi',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: '이 채팅 앱들은 정말 인터넷 연결 없이 작동합니까?', a: '각 제작사 자신의 페이지가 모델이 기기에 있으면 작동한다고 밝히며, 각 추천이 그 설명을 인용하거나 풀어 썼습니다. PromptQuorum은 이를 테스트하지 않았으므로, 확인하려면 내려받은 뒤 연결을 끊어 보십시오. 내려받기, 업데이트, 웹 검색 같은 선택 기능은 여전히 연결을 씁니다.' },
       { q: '모델을 내려받으려면 인터넷이 필요합니까?', a: '예, 적어도 한 번은 필요합니다. Ensu의 FAQ는 모델을 처음 실행할 때 내려받는다고 밝히고, Private Mind 사이트는 처음 모델을 내려받을 때 연결이 필요하다고 하며, Hob의 FAQ는 Hob와 모델을 내려받을 때 연결이 필요하다고 합니다. 그 뒤에는 제작사들이 채팅이 오프라인으로 작동한다고 밝힙니다.' },
       { q: '이 중 어떤 앱이 스마트폰에서 작동합니까?', a: 'Ensu, Private Mind, Llamatik, Google AI Edge Gallery가 iOS 또는 Android를 언급하며, Nativ도 사이트에 따르면 모바일 앱이 있습니다. 스마트폰용 채팅 앱 목록은 [iPhone](/power-local-llm/best-local-llm-apps-iphone)과 [Android](/power-local-llm/best-local-llm-apps-android) 목록을 보십시오.' },
-      { q: '이 오프라인 채팅 앱들은 오픈소스입니까?', a: '8개 모두 디렉터리 기록에 오픈소스 라이선스가 적혀 있습니다. Ensu(AGPL-3.0), Jan(출처 표시 요청이 있는 Apache 2.0), Erudi, Hob, Private Mind, Llamatik, Nativ(MIT), Google AI Edge Gallery(Apache 2.0)입니다. Private Mind 사이트는 앱 자체가 오픈소스라고도 밝힙니다. 라이선스 세부 사항은 [오픈소스 채팅 앱 목록](/power-local-llm/best-local-ai-chat-apps-open-source)에 있습니다.' },
+      { q: '이 오프라인 채팅 앱들은 오픈소스입니까?', a: '9개 모두 디렉터리 기록에 오픈소스 라이선스가 적혀 있습니다. Ensu(AGPL-3.0), Jan(출처 표시 요청이 있는 Apache 2.0), Erudi, Hob, Private Mind, Llamatik, Nativ(MIT), Google AI Edge Gallery(Apache 2.0)입니다. Private Mind 사이트는 앱 자체가 오픈소스라고도 밝힙니다. 라이선스 세부 사항은 [오픈소스 채팅 앱 목록](/power-local-llm/best-local-ai-chat-apps-open-source)에 있습니다.' },
       { q: '오프라인 앱을 쓰면 내 채팅은 비공개입니까?', a: '제작사들은 개인정보에 관한 설명을 내놓습니다. 예를 들어 Ente는 입력한 내용을 수집하거나 전송하지 않는다고 밝히고, Erudi 페이지는 데이터가 내 기기를 벗어나지 않는다고 밝히지만, PromptQuorum은 이를 검증하지 않았습니다. 선택 사항인 온라인 기능과 업데이트는 네트워크를 쓰므로, 각 제작사가 적은 내용을 읽으십시오.' },
       { q: '앱이 오프라인으로 작동하는지 어떻게 확인할 수 있습니까?', a: '모델을 내려받은 뒤 비행기 모드 등으로 연결을 끊고 메시지를 보내 보십시오. 답이 오면 그 단계의 채팅은 네트워크에 의존하지 않는 것입니다. 내려받기, 업데이트, 웹 도구는 별개입니다. 이는 직접 해 보는 간단한 확인이며 PromptQuorum이 수행한 테스트가 아닙니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

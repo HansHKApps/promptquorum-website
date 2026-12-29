@@ -14,11 +14,11 @@ import { copy as ko } from './best-local-ai-chat-apps-open-source/ko'
 // Each licence was read on the maker's own repository (LICENSE file or README). Source-available, branding-clause and non-commercial licences are never picks.
 // Open WebUI is deliberately not a pick: its licence page says versions from v0.6.6 are not OSI-approved.
 export const en: ListCopy = {
-  title: 'Best Open-Source Local AI Chat Apps: 8 Picks With the Licence Named',
-  seoTitle: 'Best Open-Source Local AI Chat Apps: 8 Picks to Try',
-  metaDescription: 'Eight open-source local AI chat apps with the licence read from each maker’s repository: Jan, AnythingLLM, LibreChat, Hollama, Chatbox and three more.',
-  twitterDescription: 'Which open-source local AI chat app should you pick? Eight apps by licence family (MIT, Apache 2.0, GPL, AGPL) and use, each licence read from the maker’s own repository.',
-  intro: 'Eight chat apps publish their code under a standard open-source licence and talk to local models: {app:jan}, {app:anythingllm}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu} and {app:libre-webui}. This list is about chat apps only, so each pick names the licence its maker’s repository states, the form it comes in (desktop app, phone app, self-hosted server) and what that licence family asks of you. For open-source apps across every job, see [Best Free and Open Source Local AI Apps](/power-local-llm/best-free-open-source-local-ai-apps), and for chat apps under any licence the [chat app list](/power-local-llm/best-local-ai-chat-apps). Price, licence and last update come from each app’s directory record, and the table at the end lists all {N} open-source chat apps in the directory.',
+  title: 'Best Open-Source Local AI Chat Apps: 9 Picks With the Licence Named',
+  seoTitle: 'Best Open-Source Local AI Chat Apps: 9 Picks to Try',
+  metaDescription: 'Nine open-source local AI chat apps with the licence read from each maker’s repository: Jan, AnythingLLM, GreenCube, LibreChat, Hollama and four more.',
+  twitterDescription: 'Which open-source local AI chat app should you pick? Nine apps by licence family (MIT, Apache 2.0, GPL, AGPL) and use, each licence read from the maker’s own repository.',
+  intro: 'Nine chat apps publish their code under a standard open-source licence and talk to local models: {app:jan}, {app:anythingllm}, {app:greencube}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu} and {app:libre-webui}. This list is about chat apps only, so each pick names the licence its maker’s repository states, the form it comes in (desktop app, phone app, self-hosted server) and what that licence family asks of you. For open-source apps across every job, see [Best Free and Open Source Local AI Apps](/power-local-llm/best-free-open-source-local-ai-apps), and for chat apps under any licence the [chat app list](/power-local-llm/best-local-ai-chat-apps). Price, licence and last update come from each app’s directory record, and the table at the end lists all {N} open-source chat apps in the directory.',
   audience: 'People who want a chat app for local AI models whose code is published under an open-source licence, and want to know which licence and which form (desktop, phone, self-hosted) each app has',
   readTime: '8 min read',
   primaryTerm: 'open-source local AI chat apps',
@@ -37,10 +37,11 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight open-source local AI chat apps are picked by licence family and form, with each licence read from the maker’s own repository and price, platforms and update date from the app records.',
+    one: 'Nine open-source local AI chat apps are picked by licence family and form, with each licence read from the maker’s own repository and price, platforms and update date from the app records.',
     plain: '“Open source” means the maker publishes the code under a standard licence. MIT and Apache 2.0 are permissive, while GPL and AGPL are copyleft and ask you to share the source of versions you distribute or, for AGPL, run as a network service. A licence says nothing about whether the code was audited, and the models an app downloads carry their own licences.',
     items: [
       'Desktop apps with their own engine or document tools: {app:jan} (Apache 2.0) and {app:anythingllm} (MIT).',
+      'A desktop app for Windows and Linux with its own engine, under MIT: {app:greencube}.',
       'Self-hosted chat pages: {app:librechat} (MIT) and {app:libre-webui} (Apache 2.0); a small client for an existing model server: {app:hollama} (MIT).',
       'Copyleft apps: {app:chatbox} (GPL-3.0), {app:cherry-studio} (AGPL-3.0) and {app:ensu} (AGPL-3.0 in the repository).',
       'Apps whose licence is not OSI-approved, such as Open WebUI according to its own licence page, are not picks.',
@@ -52,6 +53,7 @@ export const en: ListCopy = {
     text: '**Pick by the form you want first, then by what the licence family asks of you.** The lines below name the app to try first, and the table shows the licence of every open-source chat app in the directory.',
     items: [
       '**A desktop app that runs models itself, under a permissive licence:** {app:jan}.',
+      '**A desktop app for Windows or Linux with its own engine, under the permissive MIT licence:** {app:greencube}.',
       '**Questions about your own documents, with a desktop app or Docker:** {app:anythingllm}.',
       '**A self-hosted chat page for several users:** {app:librechat} for sign-in options and an admin panel, {app:libre-webui} for a workspace with Ollama as the default path.',
       '**A small client for an Ollama or OpenAI-style server:** {app:hollama}, or {app:chatbox} if you want a desktop client with GPL-3.0.',
@@ -73,6 +75,13 @@ export const en: ListCopy = {
       bestFor: 'Questions about your own documents',
       why: '**AnythingLLM is a free chat app with a built-in document workflow, and its repository carries a standard MIT licence.** The [README](https://github.com/Mintplex-Labs/anything-llm) lists a desktop app for Mac, Windows and Linux, a Docker version, an engine that runs local models on CPU or GPU, support for many cloud providers and LanceDB as the default vector database.',
       skip: 'Skip it if you need accounts and roles in the desktop app: the README marks multi-user support, custom roles and the embeddable chat widget as Docker version only. It also says telemetry is anonymous and can be switched off, and that using an outside model or database connects to that provider.',
+    },
+    {
+      slug: 'greencube',
+      role: 'Free MIT App for Windows and Linux With Its Own Engine',
+      bestFor: 'A permissive desktop app with its own engine',
+      why: '**GreenCube is a free desktop AI app under the MIT licence for Windows and Linux, and its own site says that after it downloads the AI once, it works fully offline.** The [your-data page](https://greencube.app/your-data) says that, the [download page](https://greencube.app/download) lists 8 GB of memory and says no graphics card is needed, the [repository](https://github.com/greencube-ai/greencube) carries the MIT licence, and the [v0.1.58 release](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) lists a Linux AppImage and a .deb package.',
+      skip: 'Skip it if you need email, Google or bookings on Linux: the maker’s [connections page](https://greencube.app/connections) says these are not ready there yet. The first run also downloads a model of a few GB and an optional web search switch uses the internet, so check the Runs column.',
     },
     {
       slug: 'librechat',
@@ -118,7 +127,7 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

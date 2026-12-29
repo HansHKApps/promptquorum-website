@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de chat de IA local de código abierto: 8 opciones con la licencia indicada',
+  title: 'Mejores apps de chat de IA local de código abierto: 9 opciones con la licencia indicada',
   seoTitle: 'Mejores apps de chat de IA local de código abierto',
-  metaDescription: 'Ocho apps de chat de IA local de código abierto, con licencia leída en el repositorio del fabricante: Jan, AnythingLLM, LibreChat, Hollama y Chatbox.',
-  twitterDescription: '¿Qué app de chat de IA local de código abierto elegir? Ocho apps por familia de licencia (MIT, Apache 2.0, GPL, AGPL) y uso, con cada licencia leída en el repositorio del fabricante.',
-  intro: 'Ocho apps de chat publican su código con una licencia de código abierto habitual y hablan con modelos locales: {app:jan}, {app:anythingllm}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu} y {app:libre-webui}. Esta lista trata solo de apps de chat, así que cada opción indica la licencia que declara el repositorio del fabricante, la forma de la app (app de escritorio, app móvil, servidor autoalojado) y lo que esa familia de licencias te pide. Para apps de código abierto de todos los usos, consulta [Mejores apps de IA local gratuitas y de código abierto](/power-local-llm/best-free-open-source-local-ai-apps), y para apps de chat con cualquier licencia, la [lista de apps de chat](/power-local-llm/best-local-ai-chat-apps). El precio, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las {N} apps de chat de código abierto del directorio.',
+  metaDescription: 'Nueve apps de chat de IA local de código abierto, con licencia leída en el repositorio del fabricante: Jan, AnythingLLM, GreenCube, LibreChat y Hollama.',
+  twitterDescription: '¿Qué app de chat de IA local de código abierto elegir? Nueve apps por familia de licencia (MIT, Apache 2.0, GPL, AGPL) y uso, con cada licencia leída en el repositorio del fabricante.',
+  intro: 'Nueve apps de chat publican su código con una licencia de código abierto habitual y hablan con modelos locales: {app:jan}, {app:anythingllm}, {app:greencube}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu} y {app:libre-webui}. Esta lista trata solo de apps de chat, así que cada opción indica la licencia que declara el repositorio del fabricante, la forma de la app (app de escritorio, app móvil, servidor autoalojado) y lo que esa familia de licencias te pide. Para apps de código abierto de todos los usos, consulta [Mejores apps de IA local gratuitas y de código abierto](/power-local-llm/best-free-open-source-local-ai-apps), y para apps de chat con cualquier licencia, la [lista de apps de chat](/power-local-llm/best-local-ai-chat-apps). El precio, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las {N} apps de chat de código abierto del directorio.',
   audience: 'Personas que buscan una app de chat para modelos de IA locales cuyo código se publica con una licencia de código abierto y quieren saber qué licencia y qué forma (escritorio, móvil, autoalojada) tiene cada una',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de chat de IA local de código abierto',
@@ -24,10 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de chat de IA local de código abierto elegidas por familia de licencia y forma, con cada licencia leída en el repositorio del fabricante y el precio, las plataformas y la fecha de actualización tomados de los registros.',
+    one: 'Nueve apps de chat de IA local de código abierto elegidas por familia de licencia y forma, con cada licencia leída en el repositorio del fabricante y el precio, las plataformas y la fecha de actualización tomados de los registros.',
     plain: '«Código abierto» significa que el fabricante publica el código con una licencia habitual. MIT y Apache 2.0 son permisivas; GPL y AGPL son copyleft y piden que compartas el código fuente de las versiones que distribuyas o, en el caso de la AGPL, que ofrezcas como servicio en red. Una licencia no dice si el código se ha auditado, y los modelos que descarga una app tienen sus propias licencias.',
     items: [
       'Apps de escritorio con motor propio o herramientas de documentos: {app:jan} (Apache 2.0) y {app:anythingllm} (MIT).',
+      'Una app de escritorio para Windows y Linux con motor propio, bajo MIT: {app:greencube}.',
       'Páginas de chat autoalojadas: {app:librechat} (MIT) y {app:libre-webui} (Apache 2.0); un cliente pequeño para un servidor de modelos que ya tengas: {app:hollama} (MIT).',
       'Apps copyleft: {app:chatbox} (GPL-3.0), {app:cherry-studio} (AGPL-3.0) y {app:ensu} (AGPL-3.0 en el repositorio).',
       'Las apps cuya licencia no está aprobada por la OSI, como Open WebUI según su propia página de licencia, no son opciones.',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**Elige primero la forma que quieres y luego lo que te pide la familia de licencia.** Cada línea siguiente indica la app que conviene probar primero, y la tabla muestra la licencia de cada app de chat de código abierto del directorio.',
     items: [
       '**Una app de escritorio que ejecuta los modelos ella misma, con licencia permisiva:** {app:jan}.',
+      '**Una app de escritorio para Windows o Linux con motor propio, bajo la licencia permisiva MIT:** {app:greencube}.',
       '**Preguntas sobre tus propios documentos, con app de escritorio o Docker:** {app:anythingllm}.',
       '**Una página de chat autoalojada para varias personas:** {app:librechat} para opciones de inicio de sesión y un panel de administración, {app:libre-webui} para un espacio de trabajo con Ollama como vía por defecto.',
       '**Un cliente pequeño para un servidor Ollama o de tipo OpenAI:** {app:hollama}, o {app:chatbox} si quieres un cliente de escritorio con GPL-3.0.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: 'Preguntas sobre tus propios documentos',
       why: '**AnythingLLM es una app de chat gratuita con un flujo de documentos integrado, y su repositorio incluye una licencia MIT estándar.** El [README](https://github.com/Mintplex-Labs/anything-llm) menciona una app de escritorio para Mac, Windows y Linux, una versión en Docker, un motor que ejecuta modelos locales en CPU o GPU, compatibilidad con muchos proveedores en la nube y LanceDB como base de datos vectorial por defecto.',
       skip: 'Descártala si necesitas cuentas y roles en la app de escritorio: el README marca la compatibilidad multiusuario, los roles personalizados y el widget de chat incrustable como exclusivos de la versión Docker. También dice que la telemetría es anónima y se puede desactivar, y que usar un modelo o una base de datos externos conecta con ese proveedor.',
+    },
+    {
+      slug: 'greencube',
+      role: 'App gratuita con licencia MIT para Windows y Linux, con motor propio',
+      bestFor: 'Una app de escritorio permisiva con motor propio',
+      why: '**GreenCube es una app de IA de escritorio gratuita, con licencia MIT, para Windows y Linux, y según el sitio de su fabricante, una vez descargada la IA, funciona totalmente sin conexión.** Lo dice la [página de tus datos](https://greencube.app/your-data); la [página de descarga](https://greencube.app/download) indica 8 GB de memoria y que no hace falta tarjeta gráfica, el [repositorio](https://github.com/greencube-ai/greencube) lleva la licencia MIT y la [versión v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) incluye un AppImage y un paquete .deb para Linux.',
+      skip: 'Descártala si necesitas correo, Google o reservas en Linux: según la [página de conexiones](https://greencube.app/connections) del fabricante, aún no están listas allí. La primera ejecución descarga además un modelo de unos pocos GB y un interruptor opcional de búsqueda web usa internet, así que mira la columna «Ejecución».',
     },
     {
       slug: 'librechat',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en el nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

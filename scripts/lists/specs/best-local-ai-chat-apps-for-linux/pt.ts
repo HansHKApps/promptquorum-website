@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de chat com IA local para Linux: 8 opções para Flatpak, AppImage e Docker',
-  seoTitle: 'Melhores apps de chat com IA local para Linux: 8 opções',
-  metaDescription: 'Oito apps de chat com IA local para Linux: Jan, Alpaca, Newelle, Cherry Studio, DeepChat, Chatbox, PyGPT e Open WebUI, com as formas de instalação.',
-  twitterDescription: 'Qual app de chat com IA local escolher no Linux? Oito apps por forma de instalação (Flatpak, .deb, AppImage, Snap, pip, Docker), com preço, plataformas e licença dos registros.',
-  intro: 'Oito apps cobrem as principais formas de conversar com um modelo de IA local num desktop Linux ou num servidor doméstico: {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:pygpt} e {app:open-webui}. Esta lista trata de apps de chat no Linux, então cada opção informa as formas de instalação que o fabricante documenta (Flatpak, .deb, .rpm, AppImage, Snap, pip ou Docker) e o que ele diz sobre drivers e sandbox. Para um app por tarefa no Linux, veja a [lista de Linux para todas as tarefas](/power-local-llm/best-local-ai-apps-for-linux), e para todos os sistemas a [lista de apps de chat](/power-local-llm/best-local-ai-chat-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim lista os {N} apps de chat cujo registro cita Linux.',
+  title: 'Melhores apps de chat com IA local para Linux: 9 opções para Flatpak, AppImage e Docker',
+  seoTitle: 'Melhores apps de chat com IA local para Linux: 9 opções',
+  metaDescription: 'Nove apps de chat com IA local para Linux: Jan, Alpaca, Newelle, Chatbox, GreenCube, PyGPT e mais, com a instalação indicada por cada fabricante.',
+  twitterDescription: 'Qual app de chat com IA local escolher no Linux? Nove apps por forma de instalação (Flatpak, .deb, AppImage, Snap, pip, Docker), com preço, plataformas e licença dos registros.',
+  intro: 'Nove apps cobrem as principais formas de conversar com um modelo de IA local num desktop Linux ou num servidor doméstico: {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:greencube}, {app:pygpt} e {app:open-webui}. Esta lista trata de apps de chat no Linux, então cada opção informa as formas de instalação que o fabricante documenta (Flatpak, .deb, .rpm, AppImage, Snap, pip ou Docker) e o que ele diz sobre drivers e sandbox. Para um app por tarefa no Linux, veja a [lista de Linux para todas as tarefas](/power-local-llm/best-local-ai-apps-for-linux), e para todos os sistemas a [lista de apps de chat](/power-local-llm/best-local-ai-chat-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim lista os {N} apps de chat cujo registro cita Linux.',
   audience: 'Usuários de Linux que querem conversar com um modelo de IA local e prestam atenção em como o app é instalado: Flatpak, .deb, AppImage, Snap, pip ou Docker',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de chat com IA local para Linux',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de chat com IA local para Linux escolhidos por forma de instalação e motor; os formatos de pacote vêm de cada fabricante, e preço, plataformas e licença vêm dos registros dos apps.',
+    one: 'Nove apps de chat com IA local para Linux escolhidos por forma de instalação e motor; os formatos de pacote vêm de cada fabricante, e preço, plataformas e licença vêm dos registros dos apps.',
     plain: 'Um app de chat é a janela em que você conversa com um modelo. No Linux, os apps chegam como Flatpak, pacote .deb ou .rpm, AppImage, Snap, pacote pip ou imagem Docker, por isso a linha de instalação de cada opção importa. “Local” significa que o modelo roda no seu próprio computador ou servidor, e alguns apps também se conectam a modelos hospedados, então confira a coluna Execução.',
     items: [
       'Um app que executa os modelos sozinho: {app:jan}. Um cliente do Ollama em Flatpak: {app:alpaca}. Chat com voz, documentos e ferramentas: {app:newelle}.',
       'Versões AppImage, .deb ou .rpm: {app:cherry-studio}, {app:deepchat} e {app:chatbox}. Snap, AppImage ou pip: {app:pygpt}.',
+      'Um app gratuito com licença MIT e motor próprio, como AppImage ou .deb: {app:greencube}.',
       'Uma página de chat web para um servidor: {app:open-webui}, com Docker, pip ou app de desktop.',
       'As observações sobre GPU e sandbox variam por app; as opções citam cada fabricante, e esta página não define mínimos.',
       'Apps de chat por licença ou por onde o modelo roda têm listas próprias, linkadas na próxima seção.',
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**Um app de chat que executa os modelos sozinho e instala pelo Flathub, como .deb ou como AppImage:** {app:jan}.',
       '**Um Flatpak do Flathub que conversa com o Ollama:** {app:alpaca}. **Um Flatpak com chat por voz, documentos e ferramentas:** {app:newelle}.',
       '**Um AppImage, .deb ou .rpm no Ubuntu, Debian ou Fedora:** {app:cherry-studio} para agentes, servidores MCP e bases de conhecimento, {app:deepchat} para gerenciar modelos do Ollama numa janela, {app:chatbox} para um cliente simples.',
+      '**Um app gratuito com licença MIT e motor próprio, como AppImage ou .deb:** {app:greencube}.',
       '**Um Snap, um AppImage ou uma instalação com pip:** {app:pygpt}.',
       '**Uma página de chat para servidor doméstico ou equipe, com Docker ou pip:** {app:open-webui}.',
       '**Apps de chat por licença ou por onde o modelo roda:** as listas de [apps de chat de código aberto](/power-local-llm/best-local-ai-chat-apps-open-source) e de [apps de chat offline](/power-local-llm/best-local-ai-chat-apps-offline). **Outro sistema:** as listas para [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) e [Android](/power-local-llm/best-local-llm-apps-android).',
@@ -90,6 +92,13 @@ export const copy: ListCopy = {
       skip: 'Deixe de lado se quer saber o tipo de pacote antes de baixar: o README cita um AppImage para x64, enquanto a [última página de versões](https://github.com/chatboxai/chatbox/releases/latest) lista pacotes .deb para x86_64 e arm64; abra as versões e escolha o arquivo que corresponde ao seu sistema.',
     },
     {
+      slug: 'greencube',
+      role: 'App gratuito com licença MIT, motor próprio e AppImage ou .deb',
+      bestFor: 'Um app gratuito com motor próprio',
+      why: '**O GreenCube é um app de IA de desktop gratuito, com licença MIT, para Windows e Linux, e segundo o site do fabricante, depois de baixar a IA uma vez, ele funciona totalmente offline.** Quem diz isso é a [página dos seus dados](https://greencube.app/your-data); a [página de download](https://greencube.app/download) indica 8 GB de memória e que não é preciso placa de vídeo, o [repositório](https://github.com/greencube-ai/greencube) tem a licença MIT e a [versão v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) traz um AppImage e um pacote .deb para Linux.',
+      skip: 'Deixe de lado se você precisa de e-mail, Google ou reservas no Linux: segundo a [página de conexões](https://greencube.app/connections) do fabricante, isso ainda não está pronto lá. A primeira execução também baixa um modelo de alguns GB e uma chave opcional de pesquisa na web usa a internet; por isso, veja a coluna “Execução”.',
+    },
+    {
       slug: 'pygpt',
       role: 'Assistente de desktop com instalação por Snap, AppImage e pip',
       bestFor: 'Snap, AppImage ou pip',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique no nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -150,9 +159,9 @@ export const copy: ListCopy = {
       { q: 'Quais destes apps de chat se instalam como Flatpak?', a: 'Alpaca e Newelle são instalados pelo Flathub segundo os READMEs, e o guia do Jan para Linux chama o Flatpak do Flathub de caminho recomendado. O app de desktop do Open WebUI lista Flatpak entre seus pacotes para Linux. Cherry Studio, DeepChat e Chatbox citam arquivos AppImage, .deb ou .rpm.' },
       { q: 'Preciso do Ollama para usar estes apps de chat?', a: 'Depende do app. O Jan executa modelos com o próprio motor, o Newelle pode executar modelos locais com Llama.cpp ou Ollama, o DeepChat gerencia downloads do Ollama e o README do Alpaca o chama de cliente do Ollama. Chatbox e Open WebUI se conectam principalmente ao Ollama ou a outro servidor ou chave. A [lista de Linux para todas as tarefas](/power-local-llm/best-local-ai-apps-for-linux) trata do próprio Ollama.' },
       { q: 'Estes apps de chat precisam de GPU ou de drivers especiais?', a: 'Depende do app, e os fabricantes se expressam de formas diferentes. O guia do Jan cita o driver da NVIDIA com um motor CUDA 13 incluído e uma alternativa com Vulkan, e a documentação do Open WebUI descreve imagens CUDA que exigem o NVIDIA Container Toolkit e diz que não há imagem ROCm. As outras páginas lidas para esta lista não dão passos de drivers, e esta página não define mínimos.' },
-      { q: 'Estes apps de chat funcionam no Wayland e no X11?', a: 'As páginas de fabricantes lidas para esta lista não informam suporte a Wayland nem a X11 para nenhuma das oito opções, então esta página não afirma nada em nenhum dos sentidos. Consulte a documentação ou o rastreador de problemas do projeto para a sua sessão de desktop antes de depender de um recurso como atalhos globais.' },
+      { q: 'Estes apps de chat funcionam no Wayland e no X11?', a: 'As páginas de fabricantes lidas para esta lista não informam suporte a Wayland nem a X11 para nenhuma das nove opções, então esta página não afirma nada em nenhum dos sentidos. Consulte a documentação ou o rastreador de problemas do projeto para a sua sessão de desktop antes de depender de um recurso como atalhos globais.' },
       { q: 'Como estes apps de chat se atualizam no Linux?', a: 'Depende do caminho. O Flatpak do Jan se atualiza pelo Flathub, o AppImage dele tem atualizador e o .deb precisa de um arquivo mais novo; o README do PyGPT descreve sudo snap refresh para o Snap. Veja na página do fabricante como o caminho que você escolheu se atualiza.' },
-      { q: 'Estes apps de chat para Linux são gratuitos?', a: 'Os oito constam como gratuitos nos registros do diretório, e a tabela mostra cada licença. A página de licença do Open WebUI diz que a licença dele a partir da v0.6.6 não é código aberto aprovado pela OSI, e os modelos que um app baixa têm licenças próprias. Confira cada análise para ver se há partes pagas opcionais, como serviços hospedados.' },
+      { q: 'Estes apps de chat para Linux são gratuitos?', a: 'Os nove constam como gratuitos nos registros do diretório, e a tabela mostra cada licença. A página de licença do Open WebUI diz que a licença dele a partir da v0.6.6 não é código aberto aprovado pela OSI, e os modelos que um app baixa têm licenças próprias. Confira cada análise para ver se há partes pagas opcionais, como serviços hospedados.' },
       { q: 'A PromptQuorum ganha dinheiro com estes links?', a: 'A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão.' },
     ],
   },

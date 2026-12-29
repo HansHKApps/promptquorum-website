@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de chat IA locales open source : 8 choix avec la licence citée',
+  title: 'Meilleures applications de chat IA locales open source : 9 choix avec la licence citée',
   seoTitle: 'Meilleures applis de chat IA open source (locales)',
-  metaDescription: 'Huit applis de chat IA locales open source, licence lue dans le dépôt de chaque éditeur : Jan, AnythingLLM, LibreChat, Hollama, Chatbox et trois autres.',
-  twitterDescription: 'Quelle appli de chat IA locale open source choisir ? Huit applis par famille de licence (MIT, Apache 2.0, GPL, AGPL) et par usage, chaque licence lue dans le dépôt de l’éditeur.',
-  intro: 'Huit applications de chat publient leur code sous une licence open source courante et dialoguent avec des modèles locaux : {app:jan}, {app:anythingllm}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu} et {app:libre-webui}. Cette liste ne traite que des applications de chat : chaque choix nomme la licence indiquée par le dépôt de l’éditeur, la forme de l’appli (application de bureau, application mobile, serveur auto-hébergé) et ce que cette famille de licences vous demande. Pour les applis open source de tous les usages, voyez [Meilleures applications d’IA locale gratuites et open source](/power-local-llm/best-free-open-source-local-ai-apps), et pour les applis de chat sous toute licence la [liste des applis de chat](/power-local-llm/best-local-ai-chat-apps). Le prix, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applis de chat open source du répertoire.',
+  metaDescription: 'Neuf applis de chat IA locales open source, licence lue dans le dépôt de chaque éditeur : Jan, AnythingLLM, GreenCube, LibreChat, Hollama et quatre autres.',
+  twitterDescription: 'Quelle appli de chat IA locale open source choisir ? Neuf applis par famille de licence (MIT, Apache 2.0, GPL, AGPL) et par usage, chaque licence lue dans le dépôt de l’éditeur.',
+  intro: 'Neuf applications de chat publient leur code sous une licence open source courante et dialoguent avec des modèles locaux : {app:jan}, {app:anythingllm}, {app:greencube}, {app:librechat}, {app:hollama}, {app:chatbox}, {app:cherry-studio}, {app:ensu} et {app:libre-webui}. Cette liste ne traite que des applications de chat : chaque choix nomme la licence indiquée par le dépôt de l’éditeur, la forme de l’appli (application de bureau, application mobile, serveur auto-hébergé) et ce que cette famille de licences vous demande. Pour les applis open source de tous les usages, voyez [Meilleures applications d’IA locale gratuites et open source](/power-local-llm/best-free-open-source-local-ai-apps), et pour les applis de chat sous toute licence la [liste des applis de chat](/power-local-llm/best-local-ai-chat-apps). Le prix, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applis de chat open source du répertoire.',
   audience: 'Les personnes qui cherchent une appli de chat pour des modèles d’IA locaux dont le code est publié sous une licence open source, et qui veulent savoir quelle licence et quelle forme (bureau, mobile, auto-hébergé) a chaque appli',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de chat IA locales open source',
@@ -24,10 +24,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applis de chat IA locales open source, choisies par famille de licence et par forme : chaque licence est lue dans le dépôt de l’éditeur, le prix, les plateformes et la date de mise à jour dans les fiches.',
+    one: 'Neuf applis de chat IA locales open source, choisies par famille de licence et par forme : chaque licence est lue dans le dépôt de l’éditeur, le prix, les plateformes et la date de mise à jour dans les fiches.',
     plain: '« Open source » signifie que l’éditeur publie le code sous une licence courante. MIT et Apache 2.0 sont permissives ; GPL et AGPL sont copyleft et demandent de partager le code source des versions que vous distribuez ou, pour l’AGPL, que vous exploitez comme service réseau. Une licence ne dit pas si le code a été audité, et les modèles qu’une appli télécharge ont leurs propres licences.',
     items: [
       'Applications de bureau avec leur propre moteur ou des outils de documents : {app:jan} (Apache 2.0) et {app:anythingllm} (MIT).',
+      'Une appli de bureau pour Windows et Linux avec son propre moteur, sous MIT : {app:greencube}.',
       'Pages de chat auto-hébergées : {app:librechat} (MIT) et {app:libre-webui} (Apache 2.0) ; un petit client pour un serveur de modèles existant : {app:hollama} (MIT).',
       'Applis copyleft : {app:chatbox} (GPL-3.0), {app:cherry-studio} (AGPL-3.0) et {app:ensu} (AGPL-3.0 dans le dépôt).',
       'Les applis dont la licence n’est pas approuvée par l’OSI, comme Open WebUI selon sa propre page de licence, ne sont pas des choix.',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**Choisissez d’abord la forme voulue, puis ce que la famille de licence vous demande.** Chaque ligne ci-dessous nomme l’appli à essayer en premier, et le tableau indique la licence de chaque appli de chat open source du répertoire.',
     items: [
       '**Une application de bureau qui exécute elle-même les modèles, sous licence permissive :** {app:jan}.',
+      '**Une appli de bureau pour Windows ou Linux avec son propre moteur, sous la licence permissive MIT :** {app:greencube}.',
       '**Des questions sur vos propres documents, avec une application de bureau ou Docker :** {app:anythingllm}.',
       '**Une page de chat auto-hébergée pour plusieurs personnes :** {app:librechat} pour les options de connexion et un panneau d’administration, {app:libre-webui} pour un espace de travail avec Ollama comme voie par défaut.',
       '**Un petit client pour un serveur Ollama ou de type OpenAI :** {app:hollama}, ou {app:chatbox} si vous voulez un client de bureau sous GPL-3.0.',
@@ -60,6 +62,13 @@ export const copy: ListCopy = {
       bestFor: 'Des questions sur vos propres documents',
       why: '**AnythingLLM est une appli de chat gratuite avec un flux de travail intégré pour les documents, et son dépôt contient une licence MIT standard.** Le [README](https://github.com/Mintplex-Labs/anything-llm) mentionne une application de bureau pour Mac, Windows et Linux, une version Docker, un moteur qui exécute des modèles locaux sur CPU ou GPU, la prise en charge de nombreux fournisseurs cloud et LanceDB comme base vectorielle par défaut.',
       skip: 'Passez votre chemin si vous avez besoin de comptes et de rôles dans l’application de bureau : le README indique que la gestion multi-utilisateur, les rôles personnalisés et le widget de chat intégrable sont réservés à la version Docker. Il précise aussi que la télémétrie est anonyme et peut être désactivée, et qu’un modèle ou une base externe établit une connexion avec ce fournisseur.',
+    },
+    {
+      slug: 'greencube',
+      role: 'Appli gratuite sous licence MIT pour Windows et Linux, avec son propre moteur',
+      bestFor: 'Une appli de bureau permissive avec son propre moteur',
+      why: '**GreenCube est une application d’IA de bureau gratuite, sous licence MIT, pour Windows et Linux, et d’après le site de l’éditeur, une fois l’IA téléchargée, elle fonctionne entièrement hors ligne.** C’est ce que dit la [page sur vos données](https://greencube.app/your-data) ; la [page de téléchargement](https://greencube.app/download) indique 8 Go de mémoire et aucune carte graphique nécessaire, le [dépôt](https://github.com/greencube-ai/greencube) porte la licence MIT, et la [version v0.1.58](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58) propose un AppImage et un paquet .deb pour Linux.',
+      skip: 'Passez votre chemin si vous avez besoin du courriel, de Google ou des réservations sous Linux : selon la [page des connexions](https://greencube.app/connections) de l’éditeur, ces fonctions n’y sont pas encore prêtes. Le premier lancement télécharge aussi un modèle de quelques Go, et un interrupteur facultatif de recherche web utilise Internet ; consultez donc la colonne « Exécution ».',
     },
     {
       slug: 'librechat',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

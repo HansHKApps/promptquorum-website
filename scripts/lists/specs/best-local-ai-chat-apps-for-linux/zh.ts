@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux 本地 AI 聊天应用推荐：按 Flatpak、AppImage 和 Docker 选出的 8 款',
-  seoTitle: 'Linux 本地 AI 聊天应用推荐：8 款可选方案',
-  metaDescription: '8 款适用于 Linux 的本地 AI 聊天应用：Jan、Alpaca、Newelle、Cherry Studio、DeepChat、Chatbox、PyGPT 和 Open WebUI，附各开发者给出的安装方式。',
-  twitterDescription: '在 Linux 上该选哪款本地 AI 聊天应用？按安装方式（Flatpak、.deb、AppImage、Snap、pip、Docker）选出 8 款，并附应用记录中的价格、平台和许可证。',
-  intro: '8 款应用涵盖了在 Linux 桌面或家用服务器上与本地 AI 模型聊天的主要方式：{app:jan}、{app:alpaca}、{app:newelle}、{app:cherry-studio}、{app:deepchat}、{app:chatbox}、{app:pygpt} 和 {app:open-webui}。本榜单只谈 Linux 上的聊天应用，因此每款推荐都写明开发者公布的安装方式（Flatpak、.deb、.rpm、AppImage、Snap、pip 或 Docker），以及开发者对驱动和沙盒的说明。想按用途各选一款，可看 [Linux 全用途榜单](/power-local-llm/best-local-ai-apps-for-linux)；想看所有系统，可看[聊天应用榜单](/power-local-llm/best-local-ai-chat-apps)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出记录中包含 Linux 的全部 {N} 款聊天应用。',
+  title: 'Linux 本地 AI 聊天应用推荐：按 Flatpak、AppImage 和 Docker 选出的 9 款',
+  seoTitle: 'Linux 本地 AI 聊天应用推荐：9 款可选方案',
+  metaDescription: '9 款适用于 Linux 的本地 AI 聊天应用：Jan、Alpaca、Newelle、GreenCube、PyGPT 等，附各开发者给出的安装方式。',
+  twitterDescription: '在 Linux 上该选哪款本地 AI 聊天应用？按安装方式（Flatpak、.deb、AppImage、Snap、pip、Docker）选出 9 款，并附应用记录中的价格、平台和许可证。',
+  intro: '9 款应用涵盖了在 Linux 桌面或家用服务器上与本地 AI 模型聊天的主要方式：{app:jan}、{app:alpaca}、{app:newelle}、{app:cherry-studio}、{app:deepchat}、{app:chatbox}、{app:greencube}、{app:pygpt} 和 {app:open-webui}。本榜单只谈 Linux 上的聊天应用，因此每款推荐都写明开发者公布的安装方式（Flatpak、.deb、.rpm、AppImage、Snap、pip 或 Docker），以及开发者对驱动和沙盒的说明。想按用途各选一款，可看 [Linux 全用途榜单](/power-local-llm/best-local-ai-apps-for-linux)；想看所有系统，可看[聊天应用榜单](/power-local-llm/best-local-ai-chat-apps)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出记录中包含 Linux 的全部 {N} 款聊天应用。',
   audience: '想在 Linux 上与本地 AI 模型聊天、并看重安装方式（Flatpak、.deb、AppImage、Snap、pip 或 Docker）的用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Linux 本地 AI 聊天应用',
@@ -24,11 +24,12 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装方式和运行引擎选出 8 款 Linux 本地 AI 聊天应用；软件包格式取自各开发者的说明，价格、平台和许可证取自应用记录。',
+    one: '按安装方式和运行引擎选出 9 款 Linux 本地 AI 聊天应用；软件包格式取自各开发者的说明，价格、平台和许可证取自应用记录。',
     plain: '聊天应用就是你与模型对话的窗口。在 Linux 上，应用以 Flatpak、.deb 或 .rpm 软件包、AppImage、Snap、pip 软件包或 Docker 镜像的形式提供，所以每款推荐的安装说明很重要。“本地”指模型在你自己的电脑或服务器上运行；有些应用也能连接托管模型，请查看“运行方式”一列。',
     items: [
       '自己运行模型的应用：{app:jan}。Flatpak 形式的 Ollama 客户端：{app:alpaca}。带语音、文档和工具的聊天：{app:newelle}。',
       'AppImage、.deb 或 .rpm 版本：{app:cherry-studio}、{app:deepchat} 和 {app:chatbox}。Snap、AppImage 或 pip：{app:pygpt}。',
+      '自带引擎的免费 MIT 许可应用，提供 AppImage 或 .deb：{app:greencube}。',
       '面向服务器的网页聊天页面：{app:open-webui}（Docker、pip 或桌面应用）。',
       'GPU 和沙盒方面的说明因应用而异；推荐中引用的是各开发者的原话，本页不设最低配置。',
       '按许可证或按运行位置划分的聊天应用另有榜单，见下一节链接。',
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**自己运行模型、可从 Flathub、.deb 或 AppImage 安装的聊天应用：**{app:jan}。',
       '**能连接 Ollama 的 Flathub Flatpak：**{app:alpaca}。**带语音聊天、文档和工具的 Flatpak：**{app:newelle}。',
       '**在 Ubuntu、Debian 或 Fedora 上用 AppImage、.deb 或 .rpm：**要智能体、MCP 服务器和知识库选 {app:cherry-studio}，想在窗口里管理 Ollama 模型选 {app:deepchat}，想要简洁客户端选 {app:chatbox}。',
+      '**自带引擎的免费 MIT 许可应用，以 AppImage 或 .deb 安装：**{app:greencube}。',
       '**用 Snap、AppImage 或 pip 安装：**{app:pygpt}。',
       '**为家用服务器或团队搭聊天页面，用 Docker 或 pip：**{app:open-webui}。',
       '**按许可证或按运行位置选聊天应用：**请看[开源聊天应用](/power-local-llm/best-local-ai-chat-apps-open-source)和[离线聊天应用](/power-local-llm/best-local-ai-chat-apps-offline)榜单。**其他系统：**请看 [Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone) 和 [Android](/power-local-llm/best-local-llm-apps-android) 榜单。',
@@ -90,6 +92,13 @@ export const copy: ListCopy = {
       skip: '如果你想在下载前就确定软件包类型，请跳过它：README 提到 x64 的 AppImage，而[最新发布页](https://github.com/chatboxai/chatbox/releases/latest)列出的是 x86_64 和 arm64 的 .deb 包，请打开发布页，选择与你的系统相符的文件。',
     },
     {
+      slug: 'greencube',
+      role: '免费 MIT 应用，自带引擎，提供 AppImage 和 .deb',
+      bestFor: '自带引擎的免费应用',
+      why: '**GreenCube 是一款适用于 Windows 和 Linux 的免费桌面 AI 应用，采用 MIT 许可证；据其官网称，AI 下载一次之后即可完全离线运行。** 这是[数据页面](https://greencube.app/your-data)上的说法；[下载页面](https://greencube.app/download)列出的要求是 8 GB 内存，且无需显卡；[代码仓库](https://github.com/greencube-ai/greencube)采用 MIT 许可证，[v0.1.58 发布页](https://github.com/greencube-ai/greencube/releases/tag/v0.1.58)则列出了 Linux 的 AppImage 和 .deb 软件包。',
+      skip: '如果你在 Linux 上需要邮件、Google 或预订功能，请跳过它：开发者的[连接页面](https://greencube.app/connections)说这些功能在 Linux 上尚未就绪。首次运行还会下载几 GB 的模型，可选的网页搜索开关会使用网络，请查看“运行方式”一列。',
+    },
+    {
       slug: 'pygpt',
       role: '可用 Snap、AppImage 和 pip 安装的桌面助手',
       bestFor: 'Snap、AppImage 或 pip',
@@ -105,7 +114,7 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
@@ -150,9 +159,9 @@ export const copy: ListCopy = {
       { q: '这些聊天应用中，哪些可以用 Flatpak 安装？', a: '根据各自的 README，Alpaca 和 Newelle 从 Flathub 安装，Jan 的 Linux 指南也把 Flathub 上的 Flatpak 称为推荐方式。Open WebUI 的桌面应用也把 Flatpak 列在其 Linux 软件包中。Cherry Studio、DeepChat 和 Chatbox 则提供 AppImage、.deb 或 .rpm 文件。' },
       { q: '使用这些聊天应用必须装 Ollama 吗？', a: '这取决于应用。Jan 用自带引擎运行模型，Newelle 可以用 Llama.cpp 或 Ollama 运行本地模型，DeepChat 管理 Ollama 的下载，Alpaca 的 README 称它是 Ollama 客户端。Chatbox 和 Open WebUI 主要连接 Ollama 或其他服务器或密钥。Ollama 本身见 [Linux 全用途榜单](/power-local-llm/best-local-ai-apps-for-linux)。' },
       { q: '这些聊天应用需要 GPU 或特殊驱动吗？', a: '这取决于应用，各开发者的说法也不同。Jan 的指南提到 NVIDIA 驱动、随附的 CUDA 13 引擎和 Vulkan 回退；Open WebUI 的文档介绍了需要 NVIDIA Container Toolkit 的 CUDA 镜像，并说没有 ROCm 镜像。为本榜单读过的其他页面没有给出驱动步骤，本页也不设最低配置。' },
-      { q: '这些聊天应用能在 Wayland 和 X11 上使用吗？', a: '为本榜单读过的开发者页面都没有说明 8 款推荐对 Wayland 或 X11 的支持，所以本页对此不作任何断言。在依赖全局快捷键等功能之前，请到各项目的文档或问题跟踪页面，核实你所用的桌面会话。' },
+      { q: '这些聊天应用能在 Wayland 和 X11 上使用吗？', a: '为本榜单读过的开发者页面都没有说明 9 款推荐对 Wayland 或 X11 的支持，所以本页对此不作任何断言。在依赖全局快捷键等功能之前，请到各项目的文档或问题跟踪页面，核实你所用的桌面会话。' },
       { q: '这些聊天应用在 Linux 上怎么更新？', a: '这取决于安装方式。Jan 的 Flatpak 通过 Flathub 更新，AppImage 有更新器，.deb 需要换用更新的文件；PyGPT 的 README 介绍了 Snap 用 sudo snap refresh 更新。请到开发者页面查看你所选方式的更新办法。' },
-      { q: '这些 Linux 聊天应用免费吗？', a: '这 8 款在目录记录中都标为免费，表格会显示各自的许可证。Open WebUI 的许可证页面称，其 v0.6.6 起的许可证不属于经 OSI 批准的开源许可，应用下载的模型也有各自的许可证。托管服务等可选付费部分，请查看各自的评测。' },
+      { q: '这些 Linux 聊天应用免费吗？', a: '这 9 款在目录记录中都标为免费，表格会显示各自的许可证。Open WebUI 的许可证页面称，其 v0.6.6 起的许可证不属于经 OSI 批准的开源许可，应用下载的模型也有各自的许可证。托管服务等可选付费部分，请查看各自的评测。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的链接也不会带来佣金。' },
     ],
   },
