@@ -1870,6 +1870,7 @@ const HUB_THEMES: Array<{
       'onlyoffice-docs-review',
       'screenpipe-review',
       'remynd-review',
+      'timesheetme-review',
       'reactive-resume-review',
       'labelme-review',
       'next-ai-draw-io-review',

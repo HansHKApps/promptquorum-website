@@ -324,6 +324,10 @@
     "src/lib/power-local-llm/articles/ghosty-notes-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices from GrowthX Group, LLC (Ghosty Notes free plan $0, Pro $5 a month or $54 a year, stated in US dollars on the maker's pricing page); no hardware or retail prices.",
       "date": "2026-12-29"
+    },
+    "src/lib/power-local-llm/articles/timesheetme-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices stated in US dollars on the makers' own pricing pages: TimesheetMe Free $0 and Pro $9.95 a month, plus the alternatives table's Dayflow Pro $20 a month and ReMynd paid plans from $12 a month; no hardware or retail prices.",
+      "date": "2026-12-29"
     }
   }
 }

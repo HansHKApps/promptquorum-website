@@ -212,7 +212,7 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-ai-personal-assistants',
-  roundup: { cats: ['personal-assistants'], plat: 'mac', exclude: ['ai-notebook', 'anarlog', 'backglance', 'better-vault', 'dayflow', 'freestyle', 'humla', 'joebro', 'loyal-ai', 'meetily', 'memmy-agent', 'open-notebook', 'perfect-memory', 'second-me', 'selene', 'siyuan', 'super-agent-party'] },
+  roundup: { cats: ['personal-assistants'], plat: 'mac', exclude: ['ai-notebook', 'anarlog', 'backglance', 'better-vault', 'dayflow', 'freestyle', 'humla', 'joebro', 'loyal-ai', 'meetily', 'memmy-agent', 'open-notebook', 'perfect-memory', 'second-me', 'selene', 'siyuan', 'super-agent-party', 'timesheetme'] },
   guideSlug: 'local-llm-chat-assistants-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }
