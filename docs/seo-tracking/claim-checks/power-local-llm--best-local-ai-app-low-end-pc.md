@@ -59,7 +59,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 49 | What the makers say: [Jan](https://docs.jan.ai/desktop/install/windows) lists 8 GB RAM as its Windows minimum (16 GB recommended). | https://docs.jan.ai/desktop/install/windows | confirmed |
 | 50 | On a Mac, [Jan's docs](https://docs.jan.ai/desktop/install/mac) say 8 GB typically runs models up to 3B comfortably. | https://docs.jan.ai/desktop/install/mac https://github.com/janhq/jan | confirmed |
 | 51 | [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) lists 16 GB, or 8 GB for 3B models. | https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md | confirmed |
-| 52 | [GreenCube](https://greencube.app) says it runs on Windows with 8 GB of RAM or more. | https://greencube.app | confirmed |
+| 52 | [GreenCube](https://greencube.app) says it runs on Windows or Linux with 8 GB of RAM or more. | https://greencube.app/download and (8 GB memory or more; Windows or Linux) | confirmed |
 | 53 | Ollama and llama.cpp name no fixed RAM minimum. | https://github.com/ollama/ollama/blob/main/docs/windows.mdx https://github.com/ollama/ollama/blob/main/docs/macos.mdx https://github.com/ollama/ollama https://github.com/ggml-org/llama.cpp https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md | confirmed |
 | 54 | Start with about 3B parameters or smaller. In the Ollama library Llama 3.2 3B is 2.0 GB and Granite 4.1 3B is 2.1 GB; Phi-4 Mini (3.8B, 2.5 GB) is slightly above that size. | https://ollama.com/library/llama3.2/tags https://ollama.com/library/granite4.1/tags https://ollama.com/library/phi4-mini/tags | confirmed |
 | 55 | The file size is only part of the memory. [Ollama's docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) say a larger context length increases the memory a model needs, and on machines with under 24 GiB of VRAM, which includes every PC in this guide, the default context is 4k tokens. | https://github.com/ollama/ollama/blob/main/docs/context-length.mdx https://github.com/ollama/ollama/blob/main/docs/faq.mdx | confirmed |
@@ -96,8 +96,8 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 86 | Windows work laptop without administrator rights | https://github.com/ollama/ollama/blob/main/docs/windows.mdx | confirmed |
 | 87 | Ollama (Windows installer: no administrator rights) | https://github.com/ollama/ollama/blob/main/docs/windows.mdx https://github.com/ollama/ollama/blob/main/docs/linux.mdx https://github.com/ollama/ollama/blob/main/docs/macos.mdx | confirmed |
 | 88 | llamafile (one file, no installation) | https://github.com/mozilla-ai/llamafile | confirmed |
-| 89 | Windows PC, no model choice wanted, one payment | https://greencube.app | confirmed |
-| 90 | GreenCube (paid; not tested by PromptQuorum) | https://greencube.app | confirmed |
+| 89 | Windows or Linux PC, no model choice wanted | n/a (own judgement; platforms checked at https://greencube.app/download) | opinion |
+| 90 | GreenCube (free; not tested by PromptQuorum) | https://github.com/greencube-ai/greencube/releases/tag/v0.1.58 and own disclosure: no hands-on test and no source-code reading were done (this run and the earlier ones) | confirmed |
 | 91 | When in doubt, start with Ollama if you use a terminal and with Jan if you do not. |  | opinion |
 | 92 | The sizes below are the download sizes listed in the Ollama library; leave room for the context length and your other programs. A smaller quantisation means a smaller file: Phi-4 Mini is 2.5 GB at Q4_K_M, 4.1 GB at Q8_0 and 7.7 GB at FP16. | https://ollama.com/library/phi4-mini/tags | confirmed |
 | 93 | 1.3 GB | https://ollama.com/library/llama3.2/tags | confirmed |
@@ -194,18 +194,3 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 184 | Single-file runner that needs no installation and runs on most CPU architectures; on Windows only executables under 4 GB run. | https://github.com/mozilla-ai/llamafile | confirmed |
 | 185 | Power Local LLM |  | opinion |
 | 186 | Best Local AI Apps for Low-End PCs |  | opinion |
-| 187 | One file; terminal chat or browser UI | https://docs.mozilla.ai/llamafile/getting-started/quickstart | changed |
-| 188 | Portable; started from the command line | https://docs.mozilla.ai/llamafile/getting-started/quickstart | changed |
-| 189 | Jan: open the Hub and check the Fits label, or paste a Hugging Face model ID or link. | https://docs.jan.ai/desktop/manage-models | confirmed |
-| 190 | Jan's model Hub labels each model Fits, May be slow or Won't fit for your hardware. | https://docs.jan.ai/desktop/manage-models | confirmed |
-| 191 | Add `--verbose` to show timings. | https://github.com/ollama/ollama/blob/main/cmd/cmd.go | confirmed |
-| 192 | llama.cpp: download a prebuilt binary from the releases page, or build it for the CPU with `cmake -B build` and `cmake --build build --config Release` as described in its build guide. | https://github.com/ggml-org/llama.cpp https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md | confirmed |
-| 193 | llama.cpp's llama-bench reports speed in tokens per second for the thread count you choose. | https://github.com/ggml-org/llama.cpp/blob/master/tools/llama-bench/README.md | confirmed |
-| 194 | `ollama ps` shows the processor in use and the context length of a loaded model. | https://github.com/ollama/ollama/blob/main/docs/faq.mdx https://github.com/ollama/ollama/blob/main/docs/context-length.mdx | confirmed |
-| 195 | Windows: quit Ollama, then set OLLAMA_CONTEXT_LENGTH as an environment variable for your user account. | https://github.com/ollama/ollama/blob/main/docs/faq.mdx | confirmed |
-| 196 | Lower the context length with the slider in the Ollama app under settings. | https://github.com/ollama/ollama/blob/main/docs/context-length.mdx | confirmed |
-| 197 | Gemma 4 E2B starts at 4.6 GB and Gemma 4 E4B starts at 6.6 GB in the Ollama library. | https://ollama.com/library/gemma4/tags | confirmed |
-| 198 | Jan on Windows needs an x64 CPU with AVX2 (Intel Haswell 2013 or newer, AMD Excavator 2015 or newer) or an ARM64 CPU, and 8 GB RAM minimum. | https://docs.jan.ai/desktop/install/windows | confirmed |
-| 199 | Ollama's Windows installer needs no administrator rights and installs in your home directory by default; the Linux install extracts to /usr with sudo and the macOS app is installed to the Applications folder. | https://github.com/ollama/ollama/blob/main/docs/windows.mdx https://github.com/ollama/ollama/blob/main/docs/linux.mdx https://github.com/ollama/ollama/blob/main/docs/macos.mdx | confirmed |
-| 200 | GPT4All: "No API calls or GPUs required" (README); no release since v3.10.0 and no code push since 27 May 2025. | https://github.com/nomic-ai/gpt4all https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0 | confirmed |
-| 201 | Intel Mac: Ollama runs on x86 Macs on the CPU only, on macOS 14 (Sonoma) or newer; Jan no longer supports Intel-based Macs; llama.cpp can be built on a Mac. | https://github.com/ollama/ollama/blob/main/docs/macos.mdx https://docs.jan.ai/desktop/install/mac https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md | confirmed |
