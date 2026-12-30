@@ -119,7 +119,7 @@ export const copy: ListCopy = {
       role: 'Notes en neuf langues rédigées sur le Mac, première réunion gratuite',
       bestFor: 'Neuf langues, nordiques, sans compte',
       why: '**Prokoll est une application de notes de réunion pour Mac qui, selon [son site](https://prokoll.com/fr/), enregistre votre micro et le son que lit votre Mac, transcrit en indiquant qui a dit quoi et rédige le résumé, les décisions et les actions sur le Mac, sans robot dans l’appel et sans compte.** Le site indique Apple silicon (M1 ou plus récent) avec 16 Go de mémoire et macOS 15 ou plus récent, neuf langues de réunion dont le suédois, le norvégien, le danois et le finnois, et précise que la première réunion est gratuite.',
-      skip: 'Passez votre chemin si vous voulez un prix unique, de l’open source ou des réunions qui changent de langue : le [site](https://prokoll.com/fr/tarifs/) décrit une licence annuelle par Mac après la première réunion, ne montre aucun code source, et chaque réunion est transcrite dans une seule langue. L’éditeur indique aussi qu’il n’y a pas de notes en direct, car les notes sont rédigées à la fin de la réunion.',
+      skip: 'Passez votre chemin si vous voulez un prix unique, de l’open source ou des réunions qui changent de langue : le [site](https://prokoll.com/fr/tarifs/) décrit une licence annuelle par Mac après la première réunion, ne montre aucun code source, et chaque réunion est transcrite dans une seule langue. Selon l’éditeur, la transcription apparaît pendant que l’on parle, mais les noms des intervenants et les notes ne viennent qu’à l’arrêt de l’enregistrement.',
     },
   ],
   table: {

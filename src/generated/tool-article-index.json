@@ -6283,17 +6283,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "audiosmith-review",
-        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
-        "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-29",
+        "slug": "prokoll-review",
+        "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
+        "url": "/power-local-llm/prokoll-review",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "prokoll-review",
-        "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
-        "url": "/power-local-llm/prokoll-review",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
       },
@@ -34404,7 +34404,7 @@
         "slug": "prokoll-review",
         "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
         "url": "/power-local-llm/prokoll-review",
-        "dateModified": "2026-12-29",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       }
     ],
@@ -34418,7 +34418,7 @@
         "slug": "prokoll-review",
         "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
         "url": "/power-local-llm/prokoll-review",
-        "dateModified": "2026-12-29",
+        "dateModified": "2026-12-30",
         "tier": "about"
       },
       {
@@ -50835,6 +50835,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "prokoll-review",
+        "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
+        "url": "/power-local-llm/prokoll-review",
+        "dateModified": "2026-12-30",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
@@ -50878,14 +50886,6 @@
         "slug": "greencube-review",
         "title": "GreenCube Review: Free Offline AI for Windows and Linux",
         "url": "/power-local-llm/greencube-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "prokoll-review",
-        "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
-        "url": "/power-local-llm/prokoll-review",
         "dateModified": "2026-12-29",
         "tier": "about"
       },
@@ -51908,7 +51908,7 @@
         "slug": "prokoll-review",
         "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
         "url": "/power-local-llm/prokoll-review",
-        "dateModified": "2026-12-29",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {
@@ -53758,7 +53758,7 @@
         "slug": "prokoll-review",
         "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
         "url": "/power-local-llm/prokoll-review",
-        "dateModified": "2026-12-29",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {

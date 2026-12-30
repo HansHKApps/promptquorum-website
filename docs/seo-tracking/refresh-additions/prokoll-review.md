@@ -1,0 +1,165 @@
+
+## 2026-12-30 (vs origin/main)
+- Prokoll writes meeting notes on your Mac in nine languages, Swedish and Finnish included: no bot, no account, first meeting free, then a yearly licence.
+- Prokoll writes meeting notes on your Mac in nine languages, Swedish and Finnish included: no bot, no account, first meeting free, then a yearly licence.
+- **Prokoll records your calls and meeting rooms, transcribes who said what and writes the notes on your Mac, with no bot and no account.**  **It works in nine languages and the first meeting is free; after that you need a yearly licence per Mac.**
+- The price depends on your country, so check the [pricing page](https://prokoll.com/en/pricing/). Your first meeting is free. The maker states: a licence is per Mac and per year, the more Macs the less each one costs, it is not a subscription, and nothing renews by itself.
+- Price: the first meeting is free, then a yearly licence; the price depends on your country and is shown on the maker’s pricing page.
+- What the home page does not lead with: the first start downloads about 8 to 11 GB of models, depending on the languages you choose, and the [requirements](https://prokoll.com/en/download/) are an M1 or later, 16 GB of memory, macOS 15 or later and free space of about 10 GB for one language or 13 GB 
+- The transcript appears as people talk; when you stop the recording, Prokoll works out who said what and writes the notes, per the maker and the [how-it-works page](https://prokoll.com/en/how-it-works/).
+- Per Mac and per year, less per Mac for more Macs; see the [pricing page](https://prokoll.com/en/pricing/)
+- Install: open the downloaded file and drag Prokoll onto Applications, choose your meeting languages and let it download its models once. The price depends on the reader’s country, so no figure is given here; the licence is not a subscription and nothing renews by itself, according to the maker.
+- About 10 GB free for one language, about 13 GB for all nine; models of about 8 to 11 GB are downloaded once
+- **Corrections and sharing.** Corrected names are spelled your way in later meetings; you can search every meeting and share notes as a PDF or by email, and you can open an existing audio or video file (for example M4A, MP3, WAV, MP4 or MOV) or paste a transcript.
+- Prokoll does connect out, per the same page: once to download its models from [huggingface.co](https://huggingface.co), daily to check for a new version, and to fetch a list of licences whose end date changed and Macs that were freed, at [download.prokoll.com](https://download.prokoll.com) and [prok
+- MIT-licensed; summaries from a local model or a cloud service you choose
+- Loheden AI Solutions read this review and sent answers and corrections, which are now included. The note below is the maker’s own words, not PromptQuorum’s independent assessment; the “Data Flow and Privacy” section lists what the app does send out. The [about page](https://prokoll.com/en/about/) te
+- “My days are full of online meetings with clients and partners. I did not want my clients' plans, figures and ideas sent to a cloud service to be transcribed, however trusted the provider. So we built Prokoll for my meetings first. It records on the Mac, writes down who said what, and drafts the sum
+- — Therese Anhammer, co-founder of Loheden AI Solutions
+- Email from the maker, 29 December 2026: records any call or a room, notes written on the Mac, one language per meeting.
+- Second email from the maker, with the maker’s note, and the pricing, privacy, how-it-works, about, download and transcription pages, read 30 December 2026.
+- Prokoll writes meeting notes on your Mac in nine languages, Swedish and Finnish included: no bot, no account, first meeting free, then a yearly licence.
+- Prokoll schreibt Meeting-Notizen auf Ihrem Mac in neun Sprachen, auch Schwedisch: kein Bot, kein Konto, erstes Meeting gratis, danach Jahreslizenz.
+- Prokoll schreibt Meeting-Notizen auf Ihrem Mac in neun Sprachen, auch Schwedisch: kein Bot, kein Konto, erstes Meeting gratis, danach Jahreslizenz.
+- **Prokoll nimmt Ihre Calls und Besprechungsräume auf, transkribiert, wer was gesagt hat, und schreibt die Notizen auf Ihrem Mac, ohne Bot und ohne Konto.**  **Es arbeitet in neun Sprachen, das erste Meeting ist kostenlos; danach braucht jeder Mac eine Jahreslizenz.**
+- Der Preis hängt vom Land ab, siehe die [Preisseite](https://prokoll.com/de/preise/). Ihr erstes Meeting ist kostenlos. Laut Hersteller gilt eine Lizenz pro Mac und Jahr, je mehr Macs, desto weniger kostet jeder, sie ist kein Abo und nichts verlängert sich von selbst.
+- Preis: Das erste Meeting ist kostenlos, danach gilt eine Jahreslizenz; der Preis hängt vom Land ab und steht auf der Preisseite des Herstellers.
+- Was die Startseite nicht in den Vordergrund stellt: Beim ersten Start werden je nach gewählten Sprachen etwa 8 bis 11 GB Modelle geladen, und die [Voraussetzungen](https://prokoll.com/de/download/) sind M1 oder neuer, 16 GB Arbeitsspeicher, macOS 15 oder neuer und laut Hersteller etwa 10 GB freier S
+- Das Transkript erscheint beim Sprechen; wenn Sie die Aufnahme beenden, ermittelt Prokoll, wer was gesagt hat, und schreibt die Notizen, so der Hersteller und die [Seite zur Funktionsweise](https://prokoll.com/de/so-funktioniert-es/).
+- Pro Mac und Jahr, bei mehr Macs weniger pro Mac; siehe die [Preisseite](https://prokoll.com/de/preise/)
+- Installation: Die heruntergeladene Datei öffnen, Prokoll in den Ordner Programme ziehen, die Sprachen Ihrer Meetings wählen und die Modelle einmalig laden lassen. Der Preis hängt vom Land der Leserin oder des Lesers ab, daher steht hier keine Zahl; laut Hersteller ist die Lizenz kein Abo und verläng
+- Etwa 10 GB frei für eine Sprache, etwa 13 GB für alle neun; Modelle von etwa 8 bis 11 GB werden einmalig geladen
+- **Korrekturen und Teilen.** Korrigierte Namen werden in späteren Meetings so geschrieben; alle Meetings sind durchsuchbar, Notizen lassen sich als PDF oder per E-Mail teilen, und Sie können eine vorhandene Audio- oder Videodatei öffnen (zum Beispiel M4A, MP3, WAV, MP4 oder MOV) oder ein Transkript e
+- Prokoll verbindet sich laut derselben Seite dennoch nach außen: einmal, um die Modelle von [huggingface.co](https://huggingface.co) zu laden, täglich, um bei [download.prokoll.com](https://download.prokoll.com) und [prokoll.com](https://prokoll.com) nach einer neuen Version zu suchen und eine Liste 
+- MIT-Lizenz; Zusammenfassungen per lokalem Modell oder selbst gewähltem Cloud-Dienst
+- Loheden AI Solutions hat diese Besprechung gelesen und Antworten und Korrekturen geschickt, die eingearbeitet sind. Die folgende Notiz stammt vom Hersteller selbst und ist keine unabhängige Einschätzung von PromptQuorum; was die App dennoch sendet, steht im Abschnitt „Datenfluss und Datenschutz“. Di
+- „Meine Tage sind voller Online-Meetings mit Kunden und Partnern. Ich wollte nicht, dass die Pläne, Zahlen und Ideen meiner Kunden zum Transkribieren an einen Cloud-Dienst geschickt werden, so vertrauenswürdig der Anbieter auch sein mag. Also haben wir Prokoll zuerst für meine Meetings gebaut. Es nim
+- — Therese Anhammer, Mitgründerin von Loheden AI Solutions
+- E-Mail des Herstellers vom 29. Dezember 2026: nimmt jeden Call oder einen Raum auf, Notizen entstehen auf dem Mac, eine Sprache pro Meeting.
+- Zweite E-Mail des Herstellers mit seiner Notiz sowie die Seiten zu Preis, Datenschutz, Funktionsweise, Über uns, Download und Transkription, gelesen am 30. Dezember 2026.
+- Prokoll rédige vos notes de réunion sur Mac en neuf langues, dont le suédois : sans robot ni compte, première réunion gratuite, puis une licence annuelle.
+- Prokoll rédige vos notes de réunion sur Mac en neuf langues, dont le suédois : sans robot ni compte, première réunion gratuite, puis une licence annuelle.
+- **Prokoll enregistre vos appels et vos salles de réunion, transcrit qui a dit quoi et rédige les notes sur votre Mac, sans robot et sans compte.**  **Il fonctionne en neuf langues et la première réunion est gratuite ; ensuite, il faut une licence annuelle par Mac.**
+- Le prix dépend de votre pays : consultez la [page des tarifs](https://prokoll.com/fr/tarifs/). Votre première réunion est gratuite. Selon l’éditeur, la licence vaut par Mac et par an, chaque Mac coûte moins quand il y en a plus, ce n’est pas un abonnement et rien ne se renouvelle tout seul.
+- Prix : la première réunion est gratuite, puis une licence annuelle ; le prix dépend du pays et figure sur la page des tarifs de l’éditeur.
+- Ce que la page d’accueil ne met pas en avant : le premier lancement télécharge environ 8 à 11 Go de modèles selon les langues choisies, et la [configuration requise](https://prokoll.com/fr/telecharger/) est un M1 ou plus récent, 16 Go de mémoire, macOS 15 ou plus récent et, selon l’éditeur, environ 
+- La transcription apparaît pendant que l’on parle ; à l’arrêt de l’enregistrement, Prokoll identifie qui a dit quoi et rédige les notes, selon l’éditeur et la [page de fonctionnement](https://prokoll.com/fr/fonctionnement/).
+- Par Mac et par an, moins cher par Mac quand il y en a plus ; voir la [page des tarifs](https://prokoll.com/fr/tarifs/)
+- Installation : ouvrez le fichier téléchargé, glissez Prokoll dans Applications, choisissez les langues de vos réunions et laissez l’application télécharger ses modèles une seule fois. Le prix dépend du pays du lecteur, aucun montant n’est donc indiqué ici ; selon l’éditeur, la licence n’est pas un a
+- Environ 10 Go libres pour une langue, environ 13 Go pour les neuf ; des modèles d’environ 8 à 11 Go sont téléchargés une fois
+- **Corrections et partage.** Les noms corrigés sont orthographiés à votre façon dans les réunions suivantes ; vous pouvez chercher dans toutes les réunions, partager les notes en PDF ou par e-mail, ouvrir un fichier audio ou vidéo existant (par exemple M4A, MP3, WAV, MP4 ou MOV) ou coller une transcr
+- Prokoll se connecte tout de même à l’extérieur, selon la même page : une fois pour télécharger ses modèles depuis [huggingface.co](https://huggingface.co), chaque jour pour chercher une nouvelle version et récupérer la liste des licences dont la date de fin a changé et des Mac libérés, sur [download
+- Licence MIT ; résumés par un modèle local ou un service cloud au choix
+- Loheden AI Solutions a lu ce test et a envoyé des réponses et des corrections, désormais intégrées. La note ci-dessous reprend les mots de l’éditeur, et non l’évaluation indépendante de PromptQuorum ; la section « Flux de données et confidentialité » indique ce que l’application envoie tout de même.
+- « Mes journées sont remplies de réunions en ligne avec des clients et des partenaires. Je ne voulais pas que les projets, les chiffres et les idées de mes clients soient envoyés à un service cloud pour être transcrits, aussi fiable que soit le fournisseur. Nous avons donc d’abord créé Prokoll pour m
+- — Therese Anhammer, cofondatrice de Loheden AI Solutions
+- E-mail de l’éditeur du 29 décembre 2026 : enregistre tout appel ou une salle, notes rédigées sur le Mac, une langue par réunion.
+- Deuxième e-mail de l’éditeur, avec sa note, et les pages tarifs, confidentialité, fonctionnement, à propos, téléchargement et transcription, lues le 30 décembre 2026.
+- Prokoll escribe en tu Mac las notas de tus reuniones en nueve idiomas, también sueco: sin bot ni cuenta, primera reunión gratis y luego licencia anual.
+- Prokoll escribe en tu Mac las notas de tus reuniones en nueve idiomas, también sueco: sin bot ni cuenta, primera reunión gratis y luego licencia anual.
+- **Prokoll graba tus llamadas y salas de reuniones, transcribe quién dijo qué y escribe las notas en tu Mac, sin bot y sin cuenta.**  **Funciona en nueve idiomas y la primera reunión es gratis; después, hace falta una licencia anual por Mac.**
+- El precio depende de tu país: consulta la [página de precios](https://prokoll.com/es/precios/). Tu primera reunión es gratis. Según el fabricante, la licencia es por Mac y por año, cuantos más Mac, menos cuesta cada uno, no es una suscripción y nada se renueva solo.
+- Precio: la primera reunión es gratis y luego hay una licencia anual; el precio depende del país y aparece en la página de precios del fabricante.
+- Lo que la página de inicio no destaca: el primer arranque descarga unos 8 a 11 GB de modelos según los idiomas elegidos, y los [requisitos](https://prokoll.com/es/descargar/) son un M1 o posterior, 16 GB de memoria, macOS 15 o posterior y, según el fabricante, unos 10 GB libres para un idioma o 13 G
+- La transcripción aparece mientras la gente habla; al detener la grabación, Prokoll determina quién dijo qué y escribe las notas, según el fabricante y la [página de funcionamiento](https://prokoll.com/es/como-funciona/).
+- Por Mac y por año, menos por Mac cuantos más sean; consulta la [página de precios](https://prokoll.com/es/precios/)
+- Instalación: abre el archivo descargado, arrastra Prokoll a Aplicaciones, elige los idiomas de tus reuniones y deja que descargue sus modelos una sola vez. El precio depende del país del lector, por eso aquí no se indica ninguna cifra; según el fabricante, la licencia no es una suscripción y nada se
+- Unos 10 GB libres para un idioma, unos 13 GB para los nueve; se descargan una vez modelos de unos 8 a 11 GB
+- **Correcciones y compartir.** Los nombres corregidos se escriben a tu manera en reuniones posteriores; puedes buscar en todas las reuniones, compartir las notas en PDF o por correo, abrir un archivo de audio o vídeo existente (por ejemplo M4A, MP3, WAV, MP4 o MOV) o pegar una transcripción.
+- Prokoll sí se conecta al exterior, según la misma página: una vez para descargar sus modelos de [huggingface.co](https://huggingface.co), cada día para buscar una versión nueva y obtener la lista de licencias cuya fecha de fin ha cambiado y de los Mac liberados, en [download.prokoll.com](https://dow
+- Licencia MIT; resúmenes con un modelo local o un servicio en la nube a elegir
+- Loheden AI Solutions leyó esta reseña y envió respuestas y correcciones, ya incorporadas. La nota de abajo recoge las palabras del propio fabricante, no la valoración independiente de PromptQuorum; la sección «Flujo de datos y privacidad» indica qué envía aun así la app. La página [sobre nosotros](h
+- “Mis días están llenos de reuniones en línea con clientes y socios. No quería que los planes, las cifras y las ideas de mis clientes se enviaran a un servicio en la nube para transcribirlos, por muy de confianza que fuera el proveedor. Así que creamos Prokoll primero para mis reuniones. Graba en el 
+- — Therese Anhammer, cofundadora de Loheden AI Solutions
+- Correo del fabricante del 29 de diciembre de 2026: graba cualquier llamada o una sala, notas escritas en el Mac, un idioma por reunión.
+- Segundo correo del fabricante, con su nota, y las páginas de precios, privacidad, funcionamiento, sobre nosotros, descarga y transcripción, leídas el 30 de diciembre de 2026.
+- O Prokoll escreve no Mac as notas das reuniões em nove idiomas, inclusive sueco: sem bot nem conta, primeira reunião grátis e depois licença anual.
+- O Prokoll escreve no Mac as notas das reuniões em nove idiomas, inclusive sueco: sem bot nem conta, primeira reunião grátis e depois licença anual.
+- **O Prokoll grava suas chamadas e salas de reunião, transcreve quem disse o quê e escreve as notas no seu Mac, sem bot e sem conta.**  **Ele funciona em nove idiomas e a primeira reunião é grátis; depois, é preciso uma licença anual por Mac.**
+- O preço depende do seu país: consulte a [página de preços](https://prokoll.com/en/pricing/). A primeira reunião é grátis. Segundo o fabricante, a licença é por Mac e por ano, quanto mais Macs, menos custa cada um, não é uma assinatura e nada se renova sozinho.
+- Preço: a primeira reunião é grátis e depois há uma licença anual; o preço depende do país e está na página de preços do fabricante.
+- O que a página inicial não destaca: a primeira abertura baixa cerca de 8 a 11 GB de modelos, conforme os idiomas escolhidos, e os [requisitos](https://prokoll.com/en/download/) são um M1 ou mais recente, 16 GB de memória, macOS 15 ou mais recente e, segundo o fabricante, cerca de 10 GB livres para u
+- A transcrição aparece enquanto as pessoas falam; ao parar a gravação, o Prokoll identifica quem disse o quê e escreve as notas, segundo o fabricante e a [página de funcionamento](https://prokoll.com/en/how-it-works/).
+- Por Mac e por ano, menos por Mac quanto mais Macs; veja a [página de preços](https://prokoll.com/en/pricing/)
+- Instalação: abra o arquivo baixado, arraste o Prokoll para Aplicativos, escolha os idiomas das suas reuniões e deixe o app baixar os modelos uma única vez. O preço depende do país do leitor, por isso nenhum valor é informado aqui; segundo o fabricante, a licença não é uma assinatura e nada se renova
+- Cerca de 10 GB livres para um idioma, cerca de 13 GB para os nove; modelos de cerca de 8 a 11 GB são baixados uma vez
+- **Correções e compartilhamento.** Nomes corrigidos passam a ser escritos do seu jeito nas reuniões seguintes; você pode pesquisar todas as reuniões, compartilhar as notas em PDF ou por e-mail, abrir um arquivo de áudio ou vídeo que você já tem (por exemplo M4A, MP3, WAV, MP4 ou MOV) ou colar uma tra
+- O Prokoll se conecta à internet, segundo a mesma página: uma vez para baixar os modelos de [huggingface.co](https://huggingface.co), todo dia para procurar uma nova versão e obter a lista de licenças com data final alterada e de Macs liberados, em [download.prokoll.com](https://download.prokoll.com)
+- Licença MIT; resumos por um modelo local ou um serviço na nuvem à escolha
+- A Loheden AI Solutions leu esta análise e enviou respostas e correções, já incorporadas. A nota abaixo traz as palavras do próprio fabricante, não a avaliação independente do PromptQuorum; a seção “Fluxo de dados e privacidade” indica o que o app ainda envia. A página [sobre](https://prokoll.com/en/
+- “Meus dias são cheios de reuniões on-line com clientes e parceiros. Eu não queria que os planos, números e ideias dos meus clientes fossem enviados a um serviço na nuvem para serem transcritos, por mais confiável que fosse o provedor. Por isso criamos o Prokoll primeiro para as minhas reuniões. Ele 
+- — Therese Anhammer, cofundadora da Loheden AI Solutions
+- E-mail do fabricante de 29 de dezembro de 2026: grava qualquer chamada ou uma sala, notas escritas no Mac, um idioma por reunião.
+- Segundo e-mail do fabricante, com sua nota, e as páginas de preços, privacidade, funcionamento, sobre, download e transcrição, lidas em 30 de dezembro de 2026.
+- يكتب Prokoll ملاحظات اجتماعاتك على جهاز Mac بتسع لغات منها السويدية والفنلندية: دون روبوت أو حساب، والاجتماع الأول مجاني ثم ترخيص سنوي.
+- يكتب Prokoll ملاحظات اجتماعاتك على جهاز Mac بتسع لغات منها السويدية والفنلندية: دون روبوت أو حساب، والاجتماع الأول مجاني ثم ترخيص سنوي.
+- **يسجّل Prokoll مكالماتك وغرف اجتماعاتك، ويفرّغ من قال ماذا، ويكتب الملاحظات على جهاز Mac، دون روبوت ودون حساب.**  **يعمل بتسع لغات والاجتماع الأول مجاني؛ بعد ذلك يلزم ترخيص سنوي لكل جهاز Mac.**
+- يعتمد السعر على بلدك، فراجع [صفحة الأسعار](https://prokoll.com/en/pricing/). اجتماعك الأول مجاني. وبحسب الشركة، الترخيص لكل جهاز Mac ولكل سنة، وكلما زادت الأجهزة قلّت تكلفة كل منها، وهو ليس اشتراكًا ولا يتجدد تلقائيًا.
+- السعر: الاجتماع الأول مجاني ثم ترخيص سنوي؛ والسعر يعتمد على البلد ويظهر في صفحة أسعار الشركة.
+- ما لا تبرزه الصفحة الرئيسية: أول تشغيل ينزّل نحو 8 إلى 11 GB من النماذج بحسب اللغات التي تختارها، و[المتطلبات](https://prokoll.com/en/download/) هي M1 أو أحدث و16 GB من الذاكرة وmacOS 15 أو أحدث، وبحسب الشركة نحو 10 GB من المساحة الحرة للغة واحدة أو 13 GB للغات التسع.
+- يظهر التفريغ أثناء حديث الناس؛ وعند إيقاف التسجيل يحدد Prokoll من قال ماذا ويكتب الملاحظات، بحسب الشركة و [صفحة طريقة العمل](https://prokoll.com/en/how-it-works/).
+- لكل جهاز Mac ولكل سنة، وتقل تكلفة الجهاز كلما زادت الأجهزة؛ راجع [صفحة الأسعار](https://prokoll.com/en/pricing/)
+- التثبيت: افتح الملف المنزَّل واسحب Prokoll إلى مجلد التطبيقات، ثم اختر لغات اجتماعاتك ودعه ينزّل نماذجه مرة واحدة. يعتمد السعر على بلد القارئ، لذا لا يُذكر هنا رقم؛ وبحسب الشركة، الترخيص ليس اشتراكًا ولا يتجدد تلقائيًا.
+- نحو 10 GB مساحة حرة للغة واحدة ونحو 13 GB للغات التسع؛ تُنزَّل نماذج بحجم نحو 8 إلى 11 GB مرة واحدة
+- **التصحيح والمشاركة.** تُكتب الأسماء المصحَّحة كما تريد في الاجتماعات اللاحقة؛ ويمكنك البحث في كل الاجتماعات ومشاركة الملاحظات بصيغة PDF أو بالبريد، وفتح ملف صوتي أو مرئي موجود لديك (مثل M4A وMP3 وWAV وMP4 وMOV) أو لصق تفريغ جاهز.
+- يتصل Prokoll بالخارج بحسب الصفحة نفسها: مرة واحدة لتنزيل نماذجه من [huggingface.co](https://huggingface.co)، ويوميًا للتحقق من إصدار جديد ولجلب قائمة التراخيص التي تغيّر تاريخ انتهائها وأجهزة Mac التي أُلغي ربطها، عبر [download.prokoll.com](https://download.prokoll.com) و[prokoll.com](https://prokol
+- ترخيص MIT؛ الملخصات بنموذج محلي أو بخدمة سحابية تختارها
+- قرأت Loheden AI Solutions هذه المراجعة وأرسلت إجابات وتصحيحات أُدرجت الآن. الملاحظة أدناه بكلمات الشركة نفسها وليست تقييمًا مستقلًا من PromptQuorum؛ ويبيّن قسم «تدفق البيانات والخصوصية» ما يرسله التطبيق إلى الخارج. القصة كاملة في [صفحة من نحن](https://prokoll.com/en/about/).
+- «أيامي مليئة باجتماعات عبر الإنترنت مع العملاء والشركاء. لم أرد أن تُرسل خطط عملائي وأرقامهم وأفكارهم إلى خدمة سحابية لتفريغها، مهما كان المزوّد موثوقًا. لذلك بنينا Prokoll لاجتماعاتي أولًا. يسجّل على جهاز Mac، ويدوّن من قال ماذا، ويصوغ الملخص والقرارات وبنود العمل. لا يغادر أي جزء من الاجتماع جهاز 
+- — Therese Anhammer، الشريكة المؤسِّسة لشركة Loheden AI Solutions
+- رسالة بريد من الشركة في 29 ديسمبر 2026: تسجيل أي مكالمة أو غرفة، وملاحظات تُكتب على Mac، ولغة واحدة لكل اجتماع.
+- رسالة ثانية من الشركة تتضمن ملاحظتها، وصفحات الأسعار والخصوصية وطريقة العمل ومن نحن والتنزيل والتفريغ، قُرئت في 30 ديسمبر 2026.
+- Prokollは、スウェーデン語やフィンランド語を含む9言語の会議ノートをMac上で作成。ボットもアカウントも不要で、最初の会議は無料、その後は年間ライセンス。
+- Prokollは、スウェーデン語やフィンランド語を含む9言語の会議ノートをMac上で作成。ボットもアカウントも不要で、最初の会議は無料、その後は年間ライセンス。
+- **Prokollは通話や会議室を録音し、誰が何を話したかを文字起こしして、ボットもアカウントもなしにMac上でノートを作成します。**  **9言語に対応し、最初の会議は無料。その後はMac 1台ごとの年間ライセンスが必要です。**
+- 価格は国によって異なるため、[料金ページ](https://prokoll.com/en/pricing/)をご確認ください。最初の会議は無料です。提供元によれば、ライセンスはMac 1台・1年ごとで、台数が多いほど1台あたりは安くなり、サブスクリプションではなく自動更新もされません。
+- 価格：最初の会議は無料で、その後は年間ライセンスです。価格は国によって異なり、提供元の料金ページに表示されます。
+- トップページが前面に出していない点：初回起動時に、選んだ言語に応じて約8〜11 GBのモデルをダウンロードし、[要件](https://prokoll.com/en/download/)はM1以降、16 GBのメモリ、macOS 15以降です。提供元によれば、空き容量は1言語で約10 GB、9言語すべてで約13 GB必要です。
+- 文字起こしは話している間に表示され、録音を止めるとProkollが話者を判別してノートを作成します（提供元と[仕組みのページ](https://prokoll.com/en/how-it-works/)による）。
+- Mac 1台・1年ごと。台数が多いほど1台あたりは安くなります（[料金ページ](https://prokoll.com/en/pricing/)）
+- インストール：ダウンロードしたファイルを開いてProkollをアプリケーションにドラッグし、会議の言語を選んで、モデルを1回だけダウンロードします。価格は読者の国によって異なるため、ここでは金額を記載していません。提供元によればサブスクリプションではなく、自動更新もされません。
+- 空き容量は1言語で約10 GB、9言語で約13 GB。約8〜11 GBのモデルを1回ダウンロード
+- **修正と共有。** 直した名前は以降の会議でも同じ表記になります。全会議を検索でき、ノートはPDFやメールで共有できます。手元の音声・動画ファイル（M4A、MP3、WAV、MP4、MOVなど）を開くか、文字起こしを貼り付けることもできます。
+- 同じページによれば、Prokollは次の場合に外部と通信します：[huggingface.co](https://huggingface.co)からのモデルの1回のダウンロード、[download.prokoll.com](https://download.prokoll.com)と[prokoll.com](https://prokoll.com)での毎日の新バージョン確認（終了日が変わったライセンスと解除されたMacの一覧の取得を含む）、ライセンス認証時（キー、Mac用コード、Macの名前とモデル）、ライセンスの最後の30日間の更新確認、そしてクラッシュ後に「送信」をクリックした場合のみ。
+- MITライセンス。要約はローカルモデルか、選んだクラウドサービスで作成
+- Loheden AI Solutionsはこのレビューを読み、回答と修正を送ってくれました。内容は反映済みです。以下のメモは提供元自身の言葉であり、PromptQuorumの独立した評価ではありません。アプリが外部に送るデータについては「データの流れとプライバシー」をご覧ください。経緯の全文は[会社紹介ページ](https://prokoll.com/en/about/)にあります。
+- 「私の毎日は、クライアントやパートナーとのオンライン会議でいっぱいです。どれほど信頼できる事業者でも、クライアントの計画や数字やアイデアが文字起こしのためにクラウドサービスへ送られるのは避けたいと思いました。そこで私たちは、まず私の会議のためにProkollを作りました。Mac上で録音し、誰が何を話したかを書き起こし、要約、決定事項、対応項目の下書きを作ります。会議のどの部分もMacの外には出ません。これは下書きですので、共有する前に目を通してください。」
+- — Therese Anhammer氏、Loheden AI Solutions共同創業者
+- 提供元からのメール（2026年12月29日）：あらゆる通話や会議室を録音、ノートはMac上で作成、1会議1言語。
+- 提供元からの2通目のメール（提供元のメモを含む）と、料金、プライバシー、仕組み、会社紹介、ダウンロード、文字起こしの各ページ（確認日：2026年12月30日）。
+- Prokoll 在你的 Mac 上生成九种语言的会议笔记，含瑞典语和芬兰语：无机器人、无需账户，首次会议免费，之后为年度授权。
+- Prokoll 在你的 Mac 上生成九种语言的会议笔记，含瑞典语和芬兰语：无机器人、无需账户，首次会议免费，之后为年度授权。
+- **Prokoll 录制你的通话和会议室，转写谁说了什么，并在你的 Mac 上生成笔记，无机器人，也无需账户。**  **它支持九种语言，首次会议免费；之后每台 Mac 需要年度授权。**
+- 价格因国家而异，请查看[价格页面](https://prokoll.com/en/pricing/)。首次会议免费。开发方表示：授权按每台 Mac、每年计算，Mac 越多每台越便宜，它不是订阅制，不会自动续费。
+- 价格：首次会议免费，之后为年度授权；价格因国家而异，见开发方的价格页面。
+- 首页没有突出的内容：首次启动会根据所选语言下载约 8 到 11 GB 的模型，[系统要求](https://prokoll.com/en/download/)为 M1 或更新的芯片、16 GB 内存、macOS 15 或更高版本；开发方称可用空间需约 10 GB（一种语言）或 13 GB（全部九种）。
+- 转写内容会在说话时出现；停止录音后，Prokoll 判断谁说了什么并生成笔记（据开发方和[工作原理页面](https://prokoll.com/en/how-it-works/)）。
+- 按每台 Mac、每年计算，台数越多每台越便宜；见[价格页面](https://prokoll.com/en/pricing/)
+- 安装：打开下载的文件，把 Prokoll 拖到“应用程序”，选择会议语言，并让它一次性下载模型。价格取决于读者所在国家，因此这里不列出金额；开发方表示它不是订阅制，不会自动续费。
+- 一种语言约需 10 GB 可用空间，全部九种约需 13 GB；一次性下载约 8 到 11 GB 的模型
+- **更正与分享。** 更正过的姓名在之后的会议中按你的写法拼写；可搜索所有会议，笔记可导出为 PDF 或通过邮件分享，还可打开已有的音频或视频文件（例如 M4A、MP3、WAV、MP4 和 MOV），或粘贴转写文本。
+- 据同一页面，Prokoll 确实会联网：一次性从 [huggingface.co](https://huggingface.co) 下载模型，每天在 [download.prokoll.com](https://download.prokoll.com) 和 [prokoll.com](https://prokoll.com) 检查新版本，并获取结束日期有变动的授权和已解除绑定的 Mac 清单，激活授权时发送你的密钥、Mac 的代码以及 Mac 的名称和型号，在授权的最后 30 天核对是否已续期，崩溃后仅在你点击“发送”时才发送报告。PromptQuorum 没有检查其网络流量，录音前取得同意
+- MIT 许可证；摘要可用本地模型或自选的云服务生成
+- Loheden AI Solutions 阅读了本篇评测，并发来了回复和更正，现已纳入文中。以下内容是开发方自己的话，并非 PromptQuorum 的独立评价；应用仍会向外发送哪些数据，见“数据流向与隐私”一节。完整故事见[关于页面](https://prokoll.com/en/about/)。
+- “我的每一天都排满了与客户和合作伙伴的线上会议。无论服务商多么可信，我都不希望客户的计划、数字和想法被发送到云服务去转写。所以我们首先为我的会议做了 Prokoll。它在 Mac 上录音，记下谁说了什么，并起草摘要、决定和待办事项。会议的任何部分都不会离开 Mac。这只是草稿，所以分享之前请先读一遍。”
+- — Therese Anhammer，Loheden AI Solutions 联合创始人
+- 开发方邮件（2026年12月29日）：可录制任何通话或会议室，笔记在 Mac 上生成，每场会议一种语言。
+- 开发方的第二封邮件（含开发方的话），以及价格、隐私、工作原理、关于、下载和转写页面，阅读日期：2026年12月30日。
+- Prokoll은 스웨덴어·핀란드어를 포함한 9개 언어로 Mac에서 회의 노트를 작성합니다. 봇과 계정이 없고 첫 회의는 무료, 이후 연간 라이선스.
+- Prokoll은 스웨덴어·핀란드어를 포함한 9개 언어로 Mac에서 회의 노트를 작성합니다. 봇과 계정이 없고 첫 회의는 무료, 이후 연간 라이선스.
+- **Prokoll은 통화와 회의실을 녹음하고 누가 무엇을 말했는지 받아쓴 뒤, 봇이나 계정 없이 Mac에서 노트를 작성합니다.**  **9개 언어를 지원하며 첫 회의는 무료입니다. 이후에는 Mac 1대당 연간 라이선스가 필요합니다.**
+- 가격은 국가에 따라 다르므로 [가격 페이지](https://prokoll.com/en/pricing/)를 확인하십시오. 첫 회의는 무료입니다. 제작사에 따르면 라이선스는 Mac 1대당 1년 단위이고, Mac이 많을수록 1대당 가격이 내려가며, 구독이 아니어서 자동으로 갱신되지 않습니다.
+- 가격: 첫 회의는 무료이고 이후에는 연간 라이선스입니다. 가격은 국가에 따라 다르며 제작사의 가격 페이지에 표시됩니다.
+- 첫 화면이 앞세우지 않는 점: 첫 실행 시 선택한 언어에 따라 약 8~11 GB의 모델을 내려받으며, [요구 사항](https://prokoll.com/en/download/)은 M1 이상, 16 GB 메모리, macOS 15 이상입니다. 제작사에 따르면 여유 공간은 한 언어에 약 10 GB, 9개 언어 모두에 약 13 GB가 필요합니다.
+- 받아쓰기는 사람들이 말하는 동안 나타나며, 녹음을 멈추면 Prokoll이 누가 무엇을 말했는지 파악해 노트를 작성합니다(제작사와 [작동 방식 페이지](https://prokoll.com/en/how-it-works/) 기준).
+- Mac 1대당 1년 단위이며 대수가 많을수록 저렴합니다. [가격 페이지](https://prokoll.com/en/pricing/) 참고
+- 설치: 내려받은 파일을 열어 Prokoll을 응용 프로그램으로 끌어다 놓고, 회의 언어를 선택한 뒤 모델을 한 번만 내려받게 합니다. 가격은 독자의 국가에 따라 다르므로 여기에는 금액을 적지 않습니다. 제작사에 따르면 구독이 아니며 자동으로 갱신되지 않습니다.
+- 여유 공간은 한 언어에 약 10 GB, 9개 언어에 약 13 GB. 약 8~11 GB의 모델을 한 번 내려받음
+- **수정과 공유.** 고친 이름은 이후 회의에서도 같은 표기로 적힙니다. 모든 회의를 검색할 수 있고 노트를 PDF나 이메일로 공유할 수 있으며, 이미 가진 오디오·비디오 파일(예: M4A, MP3, WAV, MP4, MOV)을 열거나 받아쓰기 텍스트를 붙여넣을 수도 있습니다.
+- 같은 페이지에 따르면 Prokoll은 다음 경우에 외부와 통신합니다. [huggingface.co](https://huggingface.co)에서 모델을 한 번 내려받을 때, [download.prokoll.com](https://download.prokoll.com)과 [prokoll.com](https://prokoll.com)에서 매일 새 버전을 확인하고 종료일이 바뀐 라이선스와 해제된 Mac 목록을 받아 올 때, 라이선스를 활성화하며 키, Mac용 코드, Mac의 이름과 모델을 보낼 때, 라이선스 마지막 30일 동안 갱신 여
+- MIT 라이선스. 요약은 로컬 모델 또는 선택한 클라우드 서비스로 작성
+- Loheden AI Solutions는 이 리뷰를 읽고 답변과 정정 사항을 보내 주었으며, 이는 본문에 반영했습니다. 아래 글은 제작사의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. 앱이 외부로 보내는 내용은 “데이터 흐름과 개인정보” 항목에 있습니다. 전체 이야기는 [소개 페이지](https://prokoll.com/en/about/)에 있습니다.
+- “제 하루는 고객과 파트너와의 온라인 회의로 가득합니다. 제공업체가 아무리 믿을 만해도, 고객의 계획과 수치와 아이디어가 받아쓰기를 위해 클라우드 서비스로 보내지는 것은 원하지 않았습니다. 그래서 먼저 제 회의를 위해 Prokoll을 만들었습니다. Mac에서 녹음하고 누가 무엇을 말했는지 적은 뒤 요약, 결정 사항, 할 일의 초안을 작성합니다. 회의의 어떤 부분도 Mac 밖으로 나가지 않습니다. 초안이므로 공유하기 전에 읽어 보십시오.”
+- — Therese Anhammer, Loheden AI Solutions 공동 창업자
+- 제작사 이메일(2026년 12월 29일): 모든 통화나 회의실 녹음, Mac에서 작성되는 노트, 회의당 한 언어.
+- 제작사의 두 번째 이메일(제작사의 말 포함)과 가격, 개인정보, 작동 방식, 소개, 다운로드, 받아쓰기 페이지, 확인일 2026년 12월 30일.
