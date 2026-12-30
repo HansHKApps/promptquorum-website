@@ -713,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll is a Mac meeting notes app that, according to [its site](https://prokoll.com/en/), records your microphone and the sound your Mac plays, transcribes with who said what and writes the summary, decisions and action points on the Mac, with no bot in the call and no account.** The site lists Apple silicon (M1 or later) with 16 GB of memory and macOS 15 or later, nine meeting languages including Swedish, Norwegian, Danish and Finnish, and says your first meeting is free.`,
           `${factsLine('prokoll', 'en', LABELS.en)}`,
-          `Skip it if you want a one-time price, open source or a meeting that switches languages: the [site](https://prokoll.com/en/pricing/) describes a yearly licence per Mac after the first meeting, it shows no source code, and each meeting is transcribed in one language. The maker also says there are no live notes, because the notes are written once the meeting ends.`,
+          `Skip it if you want a one-time price, open source or a meeting that switches languages: the [site](https://prokoll.com/en/pricing/) describes a yearly licence per Mac after the first meeting, it shows no source code, and each meeting is transcribed in one language. The maker says the transcript appears as people talk, but speaker names and notes come only after you stop the recording.`,
         ],
       },
       picksTable: {
@@ -1014,7 +1014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll ist eine Meeting-Notiz-App für den Mac, die laut [ihrer Website](https://prokoll.com/de/) Ihr Mikrofon und den Ton Ihres Macs aufnimmt, mit Angabe, wer was gesagt hat, transkribiert und Zusammenfassung, Beschlüsse und Aufgaben auf dem Mac schreibt, ohne Bot im Gespräch und ohne Konto.** Die Website nennt Apple Silicon (M1 oder neuer) mit 16 GB Arbeitsspeicher und macOS 15 oder neuer, neun Meeting-Sprachen darunter Schwedisch, Norwegisch, Dänisch und Finnisch und sagt, das erste Meeting sei kostenlos.`,
           `${factsLine('prokoll', 'de', LABELS.de)}`,
-          `Überspringen Sie sie, wenn Sie einen Einmalpreis, Open Source oder Meetings mit Sprachwechsel brauchen: Die [Website](https://prokoll.com/de/preise/) beschreibt nach dem ersten Meeting eine Jahreslizenz pro Mac, zeigt keinen Quellcode, und jedes Meeting wird in einer Sprache transkribiert. Laut Hersteller gibt es auch keine Live-Notizen, weil die Notizen erst nach dem Ende des Meetings entstehen.`,
+          `Überspringen Sie sie, wenn Sie einen Einmalpreis, Open Source oder Meetings mit Sprachwechsel brauchen: Die [Website](https://prokoll.com/de/preise/) beschreibt nach dem ersten Meeting eine Jahreslizenz pro Mac, zeigt keinen Quellcode, und jedes Meeting wird in einer Sprache transkribiert. Laut Hersteller erscheint das Transkript beim Sprechen, die Sprechernamen und die Notizen kommen aber erst, wenn Sie die Aufnahme beenden.`,
         ],
       },
       picksTable: {
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll est une application de notes de réunion pour Mac qui, selon [son site](https://prokoll.com/fr/), enregistre votre micro et le son que lit votre Mac, transcrit en indiquant qui a dit quoi et rédige le résumé, les décisions et les actions sur le Mac, sans robot dans l’appel et sans compte.** Le site indique Apple silicon (M1 ou plus récent) avec 16 Go de mémoire et macOS 15 ou plus récent, neuf langues de réunion dont le suédois, le norvégien, le danois et le finnois, et précise que la première réunion est gratuite.`,
           `${factsLine('prokoll', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un prix unique, de l’open source ou des réunions qui changent de langue : le [site](https://prokoll.com/fr/tarifs/) décrit une licence annuelle par Mac après la première réunion, ne montre aucun code source, et chaque réunion est transcrite dans une seule langue. L’éditeur indique aussi qu’il n’y a pas de notes en direct, car les notes sont rédigées à la fin de la réunion.`,
+          `Passez votre chemin si vous voulez un prix unique, de l’open source ou des réunions qui changent de langue : le [site](https://prokoll.com/fr/tarifs/) décrit une licence annuelle par Mac après la première réunion, ne montre aucun code source, et chaque réunion est transcrite dans une seule langue. Selon l’éditeur, la transcription apparaît pendant que l’on parle, mais les noms des intervenants et les notes ne viennent qu’à l’arrêt de l’enregistrement.`,
         ],
       },
       picksTable: {
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokollは、[サイト](https://prokoll.com/en/)によれば、マイクとMacが再生する音を録音し、誰が話したかを付けて文字起こしし、要約・決定事項・アクションポイントをMac上で作成するMac向けの会議ノートアプリで、通話にボットは参加せず、アカウントも不要です。** サイトにはApple Silicon（M1以降）で16 GBのメモリとmacOS 15以降が必要と記載され、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語を含む9つの会議言語が挙げられ、最初の会議は無料とされています。`,
           `${factsLine('prokoll', 'ja', LABELS.ja)}`,
-          `買い切り価格、オープンソース、途中で言語が切り替わる会議が必要な場合は見送ってください。[サイト](https://prokoll.com/en/pricing/)には、最初の会議のあとはMac 1台ごとの年間ライセンスと記載され、ソースコードは示されておらず、各会議は1つの言語で文字起こしされます。また提供元は、ノートは会議の終了後に作成されるためライブノートはないと述べています。`,
+          `買い切り価格、オープンソース、途中で言語が切り替わる会議が必要な場合は見送ってください。[サイト](https://prokoll.com/en/pricing/)には、最初の会議のあとはMac 1台ごとの年間ライセンスと記載され、ソースコードは示されておらず、各会議は1つの言語で文字起こしされます。提供元によれば、文字起こしは話している間に表示されますが、話者の判別とノートは録音を止めた後になります。`,
         ],
       },
       picksTable: {
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll 是一款适用于 Mac 的会议笔记应用，据[其网站](https://prokoll.com/en/)介绍，它录制你的麦克风和 Mac 播放的声音，转写时标注谁说了什么，并在 Mac 上生成摘要、决定事项和行动项，无机器人加入通话，也无需账户。** 网站标注需要 Apple 芯片（M1 或更新）、16 GB 内存和 macOS 15 或更高版本，支持包括瑞典语、挪威语、丹麦语和芬兰语在内的九种会议语言，并称首次会议免费。`,
           `${factsLine('prokoll', 'zh', LABELS.zh)}`,
-          `如果你想要一次性价格、开源软件，或会议中途切换语言，请跳过：[网站](https://prokoll.com/en/pricing/)介绍的是首次会议之后每台 Mac 的年度授权，没有显示源代码，每场会议只用一种语言转写。开发方还表示没有实时笔记，因为笔记在会议结束后才生成。`,
+          `如果你想要一次性价格、开源软件，或会议中途切换语言，请跳过：[网站](https://prokoll.com/en/pricing/)介绍的是首次会议之后每台 Mac 的年度授权，没有显示源代码，每场会议只用一种语言转写。开发方表示，转写内容会在说话时出现，但说话人和笔记要在停止录音后才生成。`,
         ],
       },
       picksTable: {
@@ -2218,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll es una app de notas de reuniones para Mac que, según [su sitio](https://prokoll.com/es/), graba tu micrófono y el sonido que reproduce tu Mac, transcribe indicando quién dijo qué y escribe el resumen, las decisiones y las tareas en el Mac, sin bot en la llamada y sin cuenta.** El sitio indica Apple silicon (M1 o posterior) con 16 GB de memoria y macOS 15 o posterior, nueve idiomas de reunión, entre ellos sueco, noruego, danés y finés, y dice que tu primera reunión es gratis.`,
           `${factsLine('prokoll', 'es', LABELS.es)}`,
-          `Sáltatela si quieres un precio único, código abierto o reuniones que cambian de idioma: el [sitio](https://prokoll.com/es/precios/) describe una licencia anual por Mac tras la primera reunión, no muestra código fuente y cada reunión se transcribe en un solo idioma. El fabricante también dice que no hay notas en directo, porque las notas se escriben cuando termina la reunión.`,
+          `Sáltatela si quieres un precio único, código abierto o reuniones que cambian de idioma: el [sitio](https://prokoll.com/es/precios/) describe una licencia anual por Mac tras la primera reunión, no muestra código fuente y cada reunión se transcribe en un solo idioma. Según el fabricante, la transcripción aparece mientras la gente habla, pero los nombres de quien habla y las notas solo llegan al detener la grabación.`,
         ],
       },
       picksTable: {
@@ -2519,7 +2519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Prokoll é um app de notas de reuniões para Mac que, segundo [o site](https://prokoll.com/en/), grava seu microfone e o som que o Mac reproduz, transcreve indicando quem disse o quê e escreve o resumo, as decisões e as tarefas no Mac, sem bot na chamada e sem conta.** O site indica Apple silicon (M1 ou mais recente) com 16 GB de memória e macOS 15 ou mais recente, nove idiomas de reunião, entre eles sueco, norueguês, dinamarquês e finlandês, e diz que a primeira reunião é grátis.`,
           `${factsLine('prokoll', 'pt', LABELS.pt)}`,
-          `Pule-o se você quer um preço único, código aberto ou reuniões que trocam de idioma: o [site](https://prokoll.com/en/pricing/) descreve uma licença anual por Mac depois da primeira reunião, não mostra código-fonte e cada reunião é transcrita em um único idioma. O fabricante também diz que não há notas ao vivo, porque as notas são escritas quando a reunião termina.`,
+          `Pule-o se você quer um preço único, código aberto ou reuniões que trocam de idioma: o [site](https://prokoll.com/en/pricing/) descreve uma licença anual por Mac depois da primeira reunião, não mostra código-fonte e cada reunião é transcrita em um único idioma. O fabricante diz que a transcrição aparece enquanto as pessoas falam, mas os nomes de quem falou e as notas só vêm depois que você para a gravação.`,
         ],
       },
       picksTable: {
@@ -2820,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll تطبيق ملاحظات اجتماعات لنظام Mac يسجّل، بحسب [موقعه](https://prokoll.com/en/)، الميكروفون والصوت الذي يشغّله جهاز Mac، ويفرّغه مع بيان من قال ماذا، ويكتب الملخص والقرارات والمهام على Mac، دون روبوت في المكالمة ودون حساب.** يذكر الموقع معالج Apple (M1 أو أحدث) مع ذاكرة 16 GB وmacOS 15 أو أحدث، وتسع لغات للاجتماعات منها السويدية والنرويجية والدنماركية والفنلندية، ويقول إن اجتماعك الأول مجاني.`,
           `${factsLine('prokoll', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت سعرًا لمرة واحدة أو مصدرًا مفتوحًا أو اجتماعات تتبدل فيها اللغة: يصف [الموقع](https://prokoll.com/en/pricing/) ترخيصًا سنويًا لكل جهاز Mac بعد الاجتماع الأول، ولا يعرض شيفرة مصدرية، ويُفرَّغ كل اجتماع بلغة واحدة. وتقول الشركة أيضًا إنه لا توجد ملاحظات مباشرة لأن الملاحظات تُكتب عند انتهاء الاجتماع.`,
+          `تجاوزه إذا أردت سعرًا لمرة واحدة أو مصدرًا مفتوحًا أو اجتماعات تتبدل فيها اللغة: يصف [الموقع](https://prokoll.com/en/pricing/) ترخيصًا سنويًا لكل جهاز Mac بعد الاجتماع الأول، ولا يعرض شيفرة مصدرية، ويُفرَّغ كل اجتماع بلغة واحدة. وتقول الشركة إن التفريغ يظهر أثناء الحديث، أما أسماء المتحدثين والملاحظات فلا تأتي إلا بعد إيقاف التسجيل.`,
         ],
       },
       picksTable: {
@@ -3121,7 +3121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Prokoll은 [사이트](https://prokoll.com/en/)에 따르면 마이크와 Mac이 재생하는 소리를 녹음하고, 누가 말했는지 표시하며 받아쓰고, 요약·결정 사항·할 일을 Mac에서 작성하는 Mac용 회의 노트 앱이며, 통화에 봇이 들어오지 않고 계정도 필요 없습니다.** 사이트에는 Apple 실리콘(M1 이상)에 16 GB 메모리와 macOS 15 이상이 명시되어 있고, 스웨덴어, 노르웨이어, 덴마크어, 핀란드어를 포함한 9개 회의 언어를 지원하며 첫 회의는 무료라고 밝힙니다.`,
           `${factsLine('prokoll', 'ko', LABELS.ko)}`,
-          `1회 결제 가격, 오픈소스, 중간에 언어가 바뀌는 회의가 필요하다면 건너뛰십시오. [사이트](https://prokoll.com/en/pricing/)는 첫 회의 이후 Mac 1대당 연간 라이선스를 설명하고, 소스 코드를 보여 주지 않으며, 각 회의는 한 언어로 받아씁니다. 제작사는 노트가 회의가 끝난 뒤에 작성되므로 실시간 노트는 없다고도 밝힙니다.`,
+          `1회 결제 가격, 오픈소스, 중간에 언어가 바뀌는 회의가 필요하다면 건너뛰십시오. [사이트](https://prokoll.com/en/pricing/)는 첫 회의 이후 Mac 1대당 연간 라이선스를 설명하고, 소스 코드를 보여 주지 않으며, 각 회의는 한 언어로 받아씁니다. 제작사에 따르면 받아쓰기는 말하는 동안 나타나지만, 화자 구분과 노트는 녹음을 멈춘 뒤에 나옵니다.`,
         ],
       },
       picksTable: {

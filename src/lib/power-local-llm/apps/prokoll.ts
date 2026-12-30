@@ -1,10 +1,10 @@
 // Local AI App Directory — Prokoll by Loheden AI Solutions AB (Sweden): meeting notes written on the Mac, no bot, no account.
-// Added 2026-12-29 after a maker email (Sinecan, Loheden AI Solutions) asking to be added to the Mac meeting-notes list. No founder badge (no review approval).
+// Added 2026-12-29 after a maker email (Sinecan, Loheden AI Solutions) asking to be added to the Mac meeting-notes list. Founder-reviewed 2026-12-30: maker sent corrections and a note (owner order).
 // Facts read 2026-12-29 from prokoll.com/en (home, how-it-works, privacy, privacy-policy, pricing, help, languages, about, download, compare)
 // and the download redirect prokoll.com/download/latest -> download.prokoll.com/releases/Prokoll-0.6.6.dmg (Last-Modified 2026-12-03).
 // Not hands-on tested. No source code or open-source licence is published on the pages read; the terms bar reverse engineering.
 // Last upstream update: 0.6.6, installer file dated 2026-12-03 (HTTP Last-Modified of the official download) -> NOT stale.
-// Price is billed in EUR by the vendor: first meeting free, then 54 EUR per Mac per year (50 / 46 / 42 / 39 EUR per Mac from 2 / 3 / 4 / 5+ Macs); not a subscription.
+// Price: first meeting free, then a licence per Mac and per year, less per Mac for more Macs; not a subscription. Maker asks to show no figures (they differ by country); link prokoll.com/en/pricing.
 
 import type { ToolRecord } from './types'
 
@@ -18,8 +18,8 @@ export const app: ToolRecord = {
   worksWith: ['Microsoft Teams', 'Zoom', 'Google Meet', 'Webex'], // any app that plays the call on the Mac; nothing is installed in the meeting app
   engine: 'both', // built-in speech models and a built-in notes model, both run on the Mac; names not published
   license: 'Proprietary (closed source)', // no source or open-source licence published on the pages read; terms bar reverse engineering (2026-12-29)
-  price: 'paid', // first meeting free, then 54 EUR per Mac per year, less per Mac for more Macs (prokoll.com/en/pricing, 2026-12-29)
-  hardware: { ramGb: 16, vramGb: null, cpuOnly: null }, // download page: Apple silicon (M1 or later), 16 GB memory, macOS 15 or later, 10 GB free space
+  price: 'paid', // first meeting free, then a yearly licence per Mac (prokoll.com/en/pricing)
+  hardware: { ramGb: 16, vramGb: null, cpuOnly: null }, // download page: Apple silicon (M1 or later), 16 GB memory, macOS 15 or later, 10 GB free space (maker 2026-12-30: about 10 GB for one language, 13 GB for all nine)
   stars: null,
   addedDate: '2026-12-29',
   status: 'listed',
@@ -47,7 +47,55 @@ export const app: ToolRecord = {
   // realtime: how-it-works says the transcript appears as people talk; the notes themselves are written after the meeting ends.
   compare: { languages: 9, realtime: true, speakerLabels: true },
   verdict: 'Best for Apple silicon Mac users on macOS 15 or later who want private meeting notes in English, Swedish, Norwegian, Danish, Finnish, German, French, Dutch or Spanish; limited by one language per meeting, notes written only after the meeting ends, a 16 GB memory minimum, a yearly licence after the first free meeting and closed source.',
-  lastVerifiedDate: '2026-12-29',
+  founderReviewedDate: '2026-12-30',
+  founder: {
+    who: {
+      en: "Therese Anhammer, co-founder of Loheden AI Solutions",
+      de: "Therese Anhammer, Mitgründerin von Loheden AI Solutions",
+      fr: "Therese Anhammer, cofondatrice de Loheden AI Solutions",
+      es: "Therese Anhammer, cofundadora de Loheden AI Solutions",
+      pt: "Therese Anhammer, cofundadora da Loheden AI Solutions",
+      ja: "Therese Anhammer氏、Loheden AI Solutions共同創業者",
+      zh: "Therese Anhammer，Loheden AI Solutions 联合创始人",
+      ar: "Therese Anhammer، الشريكة المؤسِّسة لشركة Loheden AI Solutions",
+      ko: "Therese Anhammer, Loheden AI Solutions 공동 창업자",
+    },
+    providedDate: '2026-12-30',
+    why: {
+      en: "My days are full of online meetings with clients and partners. I did not want my clients' plans, figures and ideas sent to a cloud service to be transcribed, however trusted the provider. So we built Prokoll for my meetings first. It records on the Mac, writes down who said what, and drafts the summary, the decisions and the action points. No part of the meeting leaves the Mac. It is a draft, so read it before you share it.",
+      de: "Meine Tage sind voller Online-Meetings mit Kunden und Partnern. Ich wollte nicht, dass die Pläne, Zahlen und Ideen meiner Kunden zum Transkribieren an einen Cloud-Dienst geschickt werden, so vertrauenswürdig der Anbieter auch sein mag. Also haben wir Prokoll zuerst für meine Meetings gebaut. Es nimmt auf dem Mac auf, hält fest, wer was gesagt hat, und entwirft die Zusammenfassung, die Beschlüsse und die Aufgaben. Kein Teil des Meetings verlässt den Mac. Es ist ein Entwurf, also lesen Sie ihn, bevor Sie ihn teilen.",
+      fr: "Mes journées sont remplies de réunions en ligne avec des clients et des partenaires. Je ne voulais pas que les projets, les chiffres et les idées de mes clients soient envoyés à un service cloud pour être transcrits, aussi fiable que soit le fournisseur. Nous avons donc d’abord créé Prokoll pour mes réunions. Il enregistre sur le Mac, note qui a dit quoi et prépare le résumé, les décisions et les actions à mener. Aucune partie de la réunion ne quitte le Mac. C’est un brouillon : relisez-le avant de le partager.",
+      es: "Mis días están llenos de reuniones en línea con clientes y socios. No quería que los planes, las cifras y las ideas de mis clientes se enviaran a un servicio en la nube para transcribirlos, por muy de confianza que fuera el proveedor. Así que creamos Prokoll primero para mis reuniones. Graba en el Mac, anota quién dijo qué y redacta el resumen, las decisiones y las tareas pendientes. Ninguna parte de la reunión sale del Mac. Es un borrador, así que léelo antes de compartirlo.",
+      pt: "Meus dias são cheios de reuniões on-line com clientes e parceiros. Eu não queria que os planos, números e ideias dos meus clientes fossem enviados a um serviço na nuvem para serem transcritos, por mais confiável que fosse o provedor. Por isso criamos o Prokoll primeiro para as minhas reuniões. Ele grava no Mac, anota quem disse o quê e redige o resumo, as decisões e as tarefas. Nenhuma parte da reunião sai do Mac. É um rascunho, então leia antes de compartilhar.",
+      ja: "私の毎日は、クライアントやパートナーとのオンライン会議でいっぱいです。どれほど信頼できる事業者でも、クライアントの計画や数字やアイデアが文字起こしのためにクラウドサービスへ送られるのは避けたいと思いました。そこで私たちは、まず私の会議のためにProkollを作りました。Mac上で録音し、誰が何を話したかを書き起こし、要約、決定事項、対応項目の下書きを作ります。会議のどの部分もMacの外には出ません。これは下書きですので、共有する前に目を通してください。",
+      zh: "我的每一天都排满了与客户和合作伙伴的线上会议。无论服务商多么可信，我都不希望客户的计划、数字和想法被发送到云服务去转写。所以我们首先为我的会议做了 Prokoll。它在 Mac 上录音，记下谁说了什么，并起草摘要、决定和待办事项。会议的任何部分都不会离开 Mac。这只是草稿，所以分享之前请先读一遍。",
+      ar: "أيامي مليئة باجتماعات عبر الإنترنت مع العملاء والشركاء. لم أرد أن تُرسل خطط عملائي وأرقامهم وأفكارهم إلى خدمة سحابية لتفريغها، مهما كان المزوّد موثوقًا. لذلك بنينا Prokoll لاجتماعاتي أولًا. يسجّل على جهاز Mac، ويدوّن من قال ماذا، ويصوغ الملخص والقرارات وبنود العمل. لا يغادر أي جزء من الاجتماع جهاز Mac. إنها مسودة، فاقرأها قبل أن تشاركها.",
+      ko: "제 하루는 고객과 파트너와의 온라인 회의로 가득합니다. 제공업체가 아무리 믿을 만해도, 고객의 계획과 수치와 아이디어가 받아쓰기를 위해 클라우드 서비스로 보내지는 것은 원하지 않았습니다. 그래서 먼저 제 회의를 위해 Prokoll을 만들었습니다. Mac에서 녹음하고 누가 무엇을 말했는지 적은 뒤 요약, 결정 사항, 할 일의 초안을 작성합니다. 회의의 어떤 부분도 Mac 밖으로 나가지 않습니다. 초안이므로 공유하기 전에 읽어 보십시오.",
+    },
+    pullQuote: {
+      en: "My days are full of online meetings with clients and partners. I did not want my clients' plans, figures and ideas sent to a cloud service to be transcribed, however trusted the provider. So we built Prokoll for my meetings first. It records on the Mac, writes down who said what, and drafts the summary, the decisions and the action points. No part of the meeting leaves the Mac. It is a draft, so read it before you share it.",
+      de: "Meine Tage sind voller Online-Meetings mit Kunden und Partnern. Ich wollte nicht, dass die Pläne, Zahlen und Ideen meiner Kunden zum Transkribieren an einen Cloud-Dienst geschickt werden, so vertrauenswürdig der Anbieter auch sein mag. Also haben wir Prokoll zuerst für meine Meetings gebaut. Es nimmt auf dem Mac auf, hält fest, wer was gesagt hat, und entwirft die Zusammenfassung, die Beschlüsse und die Aufgaben. Kein Teil des Meetings verlässt den Mac. Es ist ein Entwurf, also lesen Sie ihn, bevor Sie ihn teilen.",
+      fr: "Mes journées sont remplies de réunions en ligne avec des clients et des partenaires. Je ne voulais pas que les projets, les chiffres et les idées de mes clients soient envoyés à un service cloud pour être transcrits, aussi fiable que soit le fournisseur. Nous avons donc d’abord créé Prokoll pour mes réunions. Il enregistre sur le Mac, note qui a dit quoi et prépare le résumé, les décisions et les actions à mener. Aucune partie de la réunion ne quitte le Mac. C’est un brouillon : relisez-le avant de le partager.",
+      es: "Mis días están llenos de reuniones en línea con clientes y socios. No quería que los planes, las cifras y las ideas de mis clientes se enviaran a un servicio en la nube para transcribirlos, por muy de confianza que fuera el proveedor. Así que creamos Prokoll primero para mis reuniones. Graba en el Mac, anota quién dijo qué y redacta el resumen, las decisiones y las tareas pendientes. Ninguna parte de la reunión sale del Mac. Es un borrador, así que léelo antes de compartirlo.",
+      pt: "Meus dias são cheios de reuniões on-line com clientes e parceiros. Eu não queria que os planos, números e ideias dos meus clientes fossem enviados a um serviço na nuvem para serem transcritos, por mais confiável que fosse o provedor. Por isso criamos o Prokoll primeiro para as minhas reuniões. Ele grava no Mac, anota quem disse o quê e redige o resumo, as decisões e as tarefas. Nenhuma parte da reunião sai do Mac. É um rascunho, então leia antes de compartilhar.",
+      ja: "私の毎日は、クライアントやパートナーとのオンライン会議でいっぱいです。どれほど信頼できる事業者でも、クライアントの計画や数字やアイデアが文字起こしのためにクラウドサービスへ送られるのは避けたいと思いました。そこで私たちは、まず私の会議のためにProkollを作りました。Mac上で録音し、誰が何を話したかを書き起こし、要約、決定事項、対応項目の下書きを作ります。会議のどの部分もMacの外には出ません。これは下書きですので、共有する前に目を通してください。",
+      zh: "我的每一天都排满了与客户和合作伙伴的线上会议。无论服务商多么可信，我都不希望客户的计划、数字和想法被发送到云服务去转写。所以我们首先为我的会议做了 Prokoll。它在 Mac 上录音，记下谁说了什么，并起草摘要、决定和待办事项。会议的任何部分都不会离开 Mac。这只是草稿，所以分享之前请先读一遍。",
+      ar: "أيامي مليئة باجتماعات عبر الإنترنت مع العملاء والشركاء. لم أرد أن تُرسل خطط عملائي وأرقامهم وأفكارهم إلى خدمة سحابية لتفريغها، مهما كان المزوّد موثوقًا. لذلك بنينا Prokoll لاجتماعاتي أولًا. يسجّل على جهاز Mac، ويدوّن من قال ماذا، ويصوغ الملخص والقرارات وبنود العمل. لا يغادر أي جزء من الاجتماع جهاز Mac. إنها مسودة، فاقرأها قبل أن تشاركها.",
+      ko: "제 하루는 고객과 파트너와의 온라인 회의로 가득합니다. 제공업체가 아무리 믿을 만해도, 고객의 계획과 수치와 아이디어가 받아쓰기를 위해 클라우드 서비스로 보내지는 것은 원하지 않았습니다. 그래서 먼저 제 회의를 위해 Prokoll을 만들었습니다. Mac에서 녹음하고 누가 무엇을 말했는지 적은 뒤 요약, 결정 사항, 할 일의 초안을 작성합니다. 회의의 어떤 부분도 Mac 밖으로 나가지 않습니다. 초안이므로 공유하기 전에 읽어 보십시오.",
+    },
+    fullQuote: {
+      en: ["My days are full of online meetings with clients and partners. I did not want my clients' plans, figures and ideas sent to a cloud service to be transcribed, however trusted the provider. So we built Prokoll for my meetings first. It records on the Mac, writes down who said what, and drafts the summary, the decisions and the action points. No part of the meeting leaves the Mac. It is a draft, so read it before you share it."],
+      de: ["Meine Tage sind voller Online-Meetings mit Kunden und Partnern. Ich wollte nicht, dass die Pläne, Zahlen und Ideen meiner Kunden zum Transkribieren an einen Cloud-Dienst geschickt werden, so vertrauenswürdig der Anbieter auch sein mag. Also haben wir Prokoll zuerst für meine Meetings gebaut. Es nimmt auf dem Mac auf, hält fest, wer was gesagt hat, und entwirft die Zusammenfassung, die Beschlüsse und die Aufgaben. Kein Teil des Meetings verlässt den Mac. Es ist ein Entwurf, also lesen Sie ihn, bevor Sie ihn teilen."],
+      fr: ["Mes journées sont remplies de réunions en ligne avec des clients et des partenaires. Je ne voulais pas que les projets, les chiffres et les idées de mes clients soient envoyés à un service cloud pour être transcrits, aussi fiable que soit le fournisseur. Nous avons donc d’abord créé Prokoll pour mes réunions. Il enregistre sur le Mac, note qui a dit quoi et prépare le résumé, les décisions et les actions à mener. Aucune partie de la réunion ne quitte le Mac. C’est un brouillon : relisez-le avant de le partager."],
+      es: ["Mis días están llenos de reuniones en línea con clientes y socios. No quería que los planes, las cifras y las ideas de mis clientes se enviaran a un servicio en la nube para transcribirlos, por muy de confianza que fuera el proveedor. Así que creamos Prokoll primero para mis reuniones. Graba en el Mac, anota quién dijo qué y redacta el resumen, las decisiones y las tareas pendientes. Ninguna parte de la reunión sale del Mac. Es un borrador, así que léelo antes de compartirlo."],
+      pt: ["Meus dias são cheios de reuniões on-line com clientes e parceiros. Eu não queria que os planos, números e ideias dos meus clientes fossem enviados a um serviço na nuvem para serem transcritos, por mais confiável que fosse o provedor. Por isso criamos o Prokoll primeiro para as minhas reuniões. Ele grava no Mac, anota quem disse o quê e redige o resumo, as decisões e as tarefas. Nenhuma parte da reunião sai do Mac. É um rascunho, então leia antes de compartilhar."],
+      ja: ["私の毎日は、クライアントやパートナーとのオンライン会議でいっぱいです。どれほど信頼できる事業者でも、クライアントの計画や数字やアイデアが文字起こしのためにクラウドサービスへ送られるのは避けたいと思いました。そこで私たちは、まず私の会議のためにProkollを作りました。Mac上で録音し、誰が何を話したかを書き起こし、要約、決定事項、対応項目の下書きを作ります。会議のどの部分もMacの外には出ません。これは下書きですので、共有する前に目を通してください。"],
+      zh: ["我的每一天都排满了与客户和合作伙伴的线上会议。无论服务商多么可信，我都不希望客户的计划、数字和想法被发送到云服务去转写。所以我们首先为我的会议做了 Prokoll。它在 Mac 上录音，记下谁说了什么，并起草摘要、决定和待办事项。会议的任何部分都不会离开 Mac。这只是草稿，所以分享之前请先读一遍。"],
+      ar: ["أيامي مليئة باجتماعات عبر الإنترنت مع العملاء والشركاء. لم أرد أن تُرسل خطط عملائي وأرقامهم وأفكارهم إلى خدمة سحابية لتفريغها، مهما كان المزوّد موثوقًا. لذلك بنينا Prokoll لاجتماعاتي أولًا. يسجّل على جهاز Mac، ويدوّن من قال ماذا، ويصوغ الملخص والقرارات وبنود العمل. لا يغادر أي جزء من الاجتماع جهاز Mac. إنها مسودة، فاقرأها قبل أن تشاركها."],
+      ko: ["제 하루는 고객과 파트너와의 온라인 회의로 가득합니다. 제공업체가 아무리 믿을 만해도, 고객의 계획과 수치와 아이디어가 받아쓰기를 위해 클라우드 서비스로 보내지는 것은 원하지 않았습니다. 그래서 먼저 제 회의를 위해 Prokoll을 만들었습니다. Mac에서 녹음하고 누가 무엇을 말했는지 적은 뒤 요약, 결정 사항, 할 일의 초안을 작성합니다. 회의의 어떤 부분도 Mac 밖으로 나가지 않습니다. 초안이므로 공유하기 전에 읽어 보십시오."],
+    },
+  },
+  lastVerifiedDate: '2026-12-30',
   lastUpstreamUpdate: '2026-12-03',
   lastUpstreamUpdateSource: 'https://prokoll.com/download/latest?lang=en',
 }

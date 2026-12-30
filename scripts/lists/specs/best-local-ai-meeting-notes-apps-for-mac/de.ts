@@ -119,7 +119,7 @@ export const copy: ListCopy = {
       role: 'Notizen in neun Sprachen auf dem Mac, erstes Meeting gratis',
       bestFor: 'Neun Sprachen, nordische, ohne Konto',
       why: '**Prokoll ist eine Meeting-Notiz-App für den Mac, die laut [ihrer Website](https://prokoll.com/de/) Ihr Mikrofon und den Ton Ihres Macs aufnimmt, mit Angabe, wer was gesagt hat, transkribiert und Zusammenfassung, Beschlüsse und Aufgaben auf dem Mac schreibt, ohne Bot im Gespräch und ohne Konto.** Die Website nennt Apple Silicon (M1 oder neuer) mit 16 GB Arbeitsspeicher und macOS 15 oder neuer, neun Meeting-Sprachen darunter Schwedisch, Norwegisch, Dänisch und Finnisch und sagt, das erste Meeting sei kostenlos.',
-      skip: 'Überspringen Sie sie, wenn Sie einen Einmalpreis, Open Source oder Meetings mit Sprachwechsel brauchen: Die [Website](https://prokoll.com/de/preise/) beschreibt nach dem ersten Meeting eine Jahreslizenz pro Mac, zeigt keinen Quellcode, und jedes Meeting wird in einer Sprache transkribiert. Laut Hersteller gibt es auch keine Live-Notizen, weil die Notizen erst nach dem Ende des Meetings entstehen.',
+      skip: 'Überspringen Sie sie, wenn Sie einen Einmalpreis, Open Source oder Meetings mit Sprachwechsel brauchen: Die [Website](https://prokoll.com/de/preise/) beschreibt nach dem ersten Meeting eine Jahreslizenz pro Mac, zeigt keinen Quellcode, und jedes Meeting wird in einer Sprache transkribiert. Laut Hersteller erscheint das Transkript beim Sprechen, die Sprechernamen und die Notizen kommen aber erst, wenn Sie die Aufnahme beenden.',
     },
   ],
   table: {
