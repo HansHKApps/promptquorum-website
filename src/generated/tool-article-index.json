@@ -2351,6 +2351,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-personal-assistants-compared",
         "title": "Local AI Personal Assistants Compared: Kinds, Memory and Platforms",
         "url": "/power-local-llm/local-ai-personal-assistants-compared",
@@ -2380,17 +2388,9 @@
         "url": "/power-local-llm/build-local-voice-assistant",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cognira-review",
-        "title": "Cognira Review: A Self-Learning AI Assistant With a Local Binary and Private Memory",
-        "url": "/power-local-llm/cognira-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Open WebUI": {
@@ -6275,6 +6275,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
@@ -6311,14 +6319,6 @@
         "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
         "url": "/power-local-llm/voxtmini-review",
         "dateModified": "2026-12-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "heynixi-review",
-        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
-        "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
         "tier": "mentioned"
       },
       {
@@ -20057,6 +20057,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cedesk-review",
         "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
         "url": "/power-local-llm/cedesk-review",
@@ -20069,14 +20077,6 @@
         "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
         "url": "/power-local-llm/ghosty-notes-review",
         "dateModified": "2026-12-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "heynixi-review",
-        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
-        "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
         "tier": "mentioned"
       },
       {
@@ -25156,7 +25156,7 @@
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {
@@ -25556,7 +25556,7 @@
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {
@@ -29096,7 +29096,7 @@
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {
@@ -32830,6 +32830,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "is-lm-studio-safe",
         "title": "Is LM Studio Safe? Privacy, Security Flaws and Settings (2026)",
@@ -32860,17 +32868,9 @@
         "url": "/power-local-llm/hexabot-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lonelynathan-review",
-        "title": "LonelyNathan Review: n8n and Ollama in One Desktop App",
-        "url": "/power-local-llm/lonelynathan-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 100,
+    "totalCount": 101,
     "capped": true
   },
   "Chatwoot": {
@@ -34334,7 +34334,7 @@
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-28",
+        "dateModified": "2026-12-30",
         "tier": "about"
       }
     ],
@@ -50803,6 +50803,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "heynixi-review",
+        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
+        "url": "/power-local-llm/heynixi-review",
+        "dateModified": "2026-12-30",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
@@ -50862,14 +50870,6 @@
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
         "url": "/power-local-llm/refto-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "separatevocals-review",
-        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
-        "url": "/power-local-llm/separatevocals-review",
         "dateModified": "2026-12-29",
         "tier": "about"
       }
