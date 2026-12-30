@@ -33,7 +33,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "Key Takeaways", anchor: "#tldr" },
       { label: "Short Answer", anchor: "#short-answer" },
+      { label: "Quick Pick by Memory Size", anchor: "#glance" },
       { label: "Starting Picks by Computer", anchor: "#hardware" },
+      { label: "Example: 16 GB Mac", anchor: "#mac-scenario" },
       { label: "MoE Needs Memory for All Weights", anchor: "#moe" },
       { label: "Quantization: Build Over Bit Count", anchor: "#quantization" },
       { label: "Offloading and Speed", anchor: "#speed" },
@@ -78,6 +80,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "This page is a decision guide. For a list of MoE models for programming and their memory tiers, see [best MoE models for local coding](/prompt-bites/best-moe-models-local-coding)."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "Quick Pick by Memory Size",
+        content: [
+          "**Find your computer, start with the model in the middle column, and treat the last column as an experiment.** Sizes, limits and sources are in the detailed table below."
+        ],
+        columns: ["Your computer", "Start with", "Try next"],
+        rows: [
+          { "Your computer": "8 GB total RAM, no GPU", "Start with": "Qwen3.5-4B", "Try next": "Gemma 4 E4B" },
+          { "Your computer": "16 GB RAM, integrated graphics", "Start with": "Qwen3.5-9B", "Try next": "Gemma 4 12B" },
+          { "Your computer": "16 GB Apple unified memory", "Start with": "Gemma 4 12B", "Try next": "Qwen3.5-9B at Q8_0" },
+          { "Your computer": "8 GB VRAM + 32 GB RAM", "Start with": "Qwen3.5-9B", "Try next": "Qwen4-35B-A3B (MoE experiment)" },
+          { "Your computer": "16 GB VRAM", "Start with": "Gemma 4 12B", "Try next": "Gemma 4 26B A4B" },
+          { "Your computer": "24 GB VRAM", "Start with": "Qwen3.8-27B", "Try next": "Qwen4-35B-A3B" }
+        ],
+        note: "Same picks as the detailed table below. This is our judgement based on official file sizes; the community reports are labelled in the reports table."
+      },
       hardware: {
         id: "hardware",
         title: "Starting Picks by Computer",
@@ -95,6 +114,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "Sizes are Hugging Face file listings read on 29 December 2026. Resident memory also needs context cache and runtime overhead, so leave headroom. PromptQuorum did not test any of these setups.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "Example: Why a 16 GB Mac Starts With a 12B Model",
+        content: [
+          "**In our view, a 16 GB Mac used as a local assistant is better served by a 12B model than by a big MoE model.** This is an editorial judgement from file sizes, not a speed test; we found no independent comparison of the two on a 16 GB Mac.",
+          "The sizes explain it. Gemma 4 12B QAT is 6.98 GB, which leaves about 9 GB of the shared 16 GB for macOS, your apps and the context cache. The 4-bit Qwen4-35B-A3B files are 32 to 37 GB, and even the 2-bit builds that Unsloth lists need 12 to 16 GB of combined memory with the lookup table on SSD, so they would take nearly the whole machine.",
+          "Try this order: run the 12B model on your own prompts and note speed and answer quality. Move to a squeezed MoE build only if the 12B model is not enough, and keep it as your fallback.",
+          "**Next steps:** check what fits in [How much VRAM a local LLM needs](/local-llms/how-much-vram-local-llm), compare computers in the [Local LLM hardware guide](/local-llms/local-llm-hardware-guide), or see [Fastest local LLMs for low-end PCs](/local-llms/fastest-local-llms-low-end-pcs)."
+        ]
       },
       moe: {
         id: "moe",
@@ -332,7 +361,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "Zusammenfassung", anchor: "#tldr" },
       { label: "Kurze Antwort", anchor: "#short-answer" },
+      { label: "Schnellauswahl nach Speichergröße", anchor: "#glance" },
       { label: "Startempfehlungen je Rechner", anchor: "#hardware" },
+      { label: "Beispiel: Mac mit 16 GB", anchor: "#mac-scenario" },
       { label: "MoE braucht Speicher für alle Gewichte", anchor: "#moe" },
       { label: "Quantisierung: Build vor Bit-Zahl", anchor: "#quantization" },
       { label: "Offloading und Tempo", anchor: "#speed" },
@@ -377,6 +408,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Diese Seite ist ein Entscheidungshelfer. Eine Liste von MoE-Modellen für das Programmieren mit Speicherstufen finden Sie unter [beste MoE-Modelle für lokales Coding](/de/prompt-bites/best-moe-models-local-coding)."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "Schnellauswahl nach Speichergröße",
+        content: [
+          "**Suchen Sie Ihren Rechner, starten Sie mit dem Modell in der mittleren Spalte und sehen Sie die letzte Spalte als Experiment.** Größen, Grenzen und Quellen stehen in der ausführlichen Tabelle darunter."
+        ],
+        columns: ["Ihr Rechner", "Start mit", "Danach probieren"],
+        rows: [
+          { "Ihr Rechner": "8 GB RAM gesamt, keine GPU", "Start mit": "Qwen3.5-4B", "Danach probieren": "Gemma 4 E4B" },
+          { "Ihr Rechner": "16 GB RAM, integrierte Grafik", "Start mit": "Qwen3.5-9B", "Danach probieren": "Gemma 4 12B" },
+          { "Ihr Rechner": "16 GB Unified Memory (Mac)", "Start mit": "Gemma 4 12B", "Danach probieren": "Qwen3.5-9B mit Q8_0" },
+          { "Ihr Rechner": "8 GB VRAM + 32 GB RAM", "Start mit": "Qwen3.5-9B", "Danach probieren": "Qwen4-35B-A3B (MoE-Experiment)" },
+          { "Ihr Rechner": "16 GB VRAM", "Start mit": "Gemma 4 12B", "Danach probieren": "Gemma 4 26B A4B" },
+          { "Ihr Rechner": "24 GB VRAM", "Start mit": "Qwen3.8-27B", "Danach probieren": "Qwen4-35B-A3B" }
+        ],
+        note: "Dieselben Empfehlungen wie in der ausführlichen Tabelle darunter. Es ist unsere Einschätzung auf Basis der offiziellen Dateigrößen; die Community-Berichte sind in der Berichtstabelle gekennzeichnet."
+      },
       hardware: {
         id: "hardware",
         title: "Startempfehlungen je Rechner",
@@ -394,6 +442,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "Die Größen stammen aus den Hugging-Face-Dateilisten vom 29. Dezember 2026. Der resident benötigte Speicher umfasst zusätzlich Kontext-Cache und Laufzeit-Overhead, planen Sie also Reserve ein. PromptQuorum hat keine dieser Konfigurationen getestet.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "Beispiel: Warum ein Mac mit 16 GB mit einem 12B-Modell startet",
+        content: [
+          "**Unserer Einschätzung nach ist ein 12B-Modell für einen Mac mit 16 GB als lokaler Assistent besser geeignet als ein großes MoE-Modell.** Das ist eine redaktionelle Einschätzung aus Dateigrößen, kein Geschwindigkeitstest; einen unabhängigen Vergleich beider Modelle auf einem Mac mit 16 GB haben wir nicht gefunden.",
+          "Die Größen erklären es. Gemma 4 12B QAT ist 6,98 GB groß; von den gemeinsamen 16 GB bleiben damit etwa 9 GB für macOS, Ihre Apps und den Kontext-Cache. Die 4-Bit-Dateien von Qwen4-35B-A3B sind 32 bis 37 GB groß, und selbst die 2-Bit-Builds, die Unsloth auflistet, brauchen 12 bis 16 GB gemeinsamen Speicher mit der Lookup-Tabelle auf der SSD. Sie würden also fast den ganzen Rechner belegen.",
+          "Probieren Sie diese Reihenfolge: Lassen Sie das 12B-Modell mit Ihren eigenen Prompts laufen und notieren Sie Tempo und Antwortqualität. Wechseln Sie nur dann zu einem stark komprimierten MoE-Build, wenn das 12B-Modell nicht reicht, und behalten Sie es als Rückfalloption.",
+          "**Nächste Schritte:** Prüfen Sie in [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm), was passt, vergleichen Sie Rechner im [Hardware-Ratgeber für lokale LLMs](/de/local-llms/local-llm-hardware-guide) oder lesen Sie [Schnellste lokale LLMs für schwache PCs](/de/local-llms/fastest-local-llms-low-end-pcs)."
+        ]
       },
       moe: {
         id: "moe",
@@ -631,7 +689,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "Points clés", anchor: "#tldr" },
       { label: "Réponse courte", anchor: "#short-answer" },
+      { label: "Choix rapide selon la mémoire", anchor: "#glance" },
       { label: "Choix de départ par ordinateur", anchor: "#hardware" },
+      { label: "Exemple : Mac de 16 Go", anchor: "#mac-scenario" },
       { label: "Le MoE exige la mémoire de tous les poids", anchor: "#moe" },
       { label: "Quantification : la version avant le nombre de bits", anchor: "#quantization" },
       { label: "Offloading et vitesse", anchor: "#speed" },
@@ -676,6 +736,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Cette page est un guide de décision. Pour une liste de modèles MoE pour la programmation avec leurs paliers de mémoire, voir [meilleurs modèles MoE pour le code en local](/fr/prompt-bites/best-moe-models-local-coding)."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "Choix rapide selon la mémoire",
+        content: [
+          "**Repérez votre ordinateur, commencez avec le modèle de la colonne centrale et considérez la dernière colonne comme une expérience.** Les tailles, limites et sources figurent dans le tableau détaillé ci-dessous."
+        ],
+        columns: ["Votre ordinateur", "Commencer avec", "À essayer ensuite"],
+        rows: [
+          { "Votre ordinateur": "8 Go de RAM au total, sans GPU", "Commencer avec": "Qwen3.5-4B", "À essayer ensuite": "Gemma 4 E4B" },
+          { "Votre ordinateur": "16 Go de RAM, graphique intégré", "Commencer avec": "Qwen3.5-9B", "À essayer ensuite": "Gemma 4 12B" },
+          { "Votre ordinateur": "16 Go de mémoire unifiée (Mac)", "Commencer avec": "Gemma 4 12B", "À essayer ensuite": "Qwen3.5-9B en Q8_0" },
+          { "Votre ordinateur": "8 Go de VRAM + 32 Go de RAM", "Commencer avec": "Qwen3.5-9B", "À essayer ensuite": "Qwen4-35B-A3B (essai MoE)" },
+          { "Votre ordinateur": "16 Go de VRAM", "Commencer avec": "Gemma 4 12B", "À essayer ensuite": "Gemma 4 26B A4B" },
+          { "Votre ordinateur": "24 Go de VRAM", "Commencer avec": "Qwen3.8-27B", "À essayer ensuite": "Qwen4-35B-A3B" }
+        ],
+        note: "Mêmes choix que dans le tableau détaillé ci-dessous. C'est notre appréciation, fondée sur les tailles de fichiers officielles ; les témoignages de la communauté sont signalés dans le tableau des rapports."
+      },
       hardware: {
         id: "hardware",
         title: "Choix de départ par ordinateur",
@@ -693,6 +770,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "Les tailles proviennent des listes de fichiers Hugging Face lues le 29 décembre 2026. La mémoire résidente doit aussi couvrir le cache de contexte et la surcharge du moteur : gardez de la marge. PromptQuorum n'a testé aucune de ces configurations.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "Exemple : pourquoi un Mac de 16 Go commence avec un modèle 12B",
+        content: [
+          "**À notre avis, un modèle 12B convient mieux qu'un grand modèle MoE à un Mac de 16 Go utilisé comme assistant local.** C'est un jugement éditorial tiré des tailles de fichiers, pas un test de vitesse ; nous n'avons trouvé aucune comparaison indépendante des deux sur un Mac de 16 Go.",
+          "Les tailles l'expliquent. Gemma 4 12B QAT pèse 6,98 Go, ce qui laisse environ 9 Go des 16 Go partagés pour macOS, vos applications et le cache de contexte. Les fichiers 4 bits de Qwen4-35B-A3B font 32 à 37 Go, et même les versions 2 bits listées par Unsloth demandent 12 à 16 Go de mémoire combinée, avec la table de correspondance sur le SSD : elles occuperaient presque toute la machine.",
+          "Procédez dans cet ordre : lancez le modèle 12B avec vos propres prompts et notez la vitesse et la qualité des réponses. Ne passez à une version MoE très compressée que si le 12B ne suffit pas, et gardez-le comme solution de repli.",
+          "**Étapes suivantes :** vérifiez ce qui tient dans [Quelle VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm), comparez les ordinateurs dans le [Guide matériel des LLM locaux](/fr/local-llms/local-llm-hardware-guide) ou consultez [LLM locaux les plus rapides pour PC modestes](/fr/local-llms/fastest-local-llms-low-end-pcs)."
+        ]
       },
       moe: {
         id: "moe",
@@ -930,7 +1017,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "Puntos clave", anchor: "#tldr" },
       { label: "Respuesta corta", anchor: "#short-answer" },
+      { label: "Elección rápida según la memoria", anchor: "#glance" },
       { label: "Modelos de partida por equipo", anchor: "#hardware" },
+      { label: "Ejemplo: Mac de 16 GB", anchor: "#mac-scenario" },
       { label: "MoE necesita memoria para todos los pesos", anchor: "#moe" },
       { label: "Cuantización: la versión importa más que los bits", anchor: "#quantization" },
       { label: "Offloading y velocidad", anchor: "#speed" },
@@ -975,6 +1064,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Esta página es una guía de decisión. Para una lista de modelos MoE para programar con sus niveles de memoria, consulta [mejores modelos MoE para programar en local](/es/prompt-bites/best-moe-models-local-coding)."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "Elección rápida según la memoria",
+        content: [
+          "**Busca tu equipo, empieza con el modelo de la columna central y trata la última columna como un experimento.** Los tamaños, límites y fuentes están en la tabla detallada de abajo."
+        ],
+        columns: ["Tu equipo", "Empieza con", "Prueba después"],
+        rows: [
+          { "Tu equipo": "8 GB de RAM en total, sin GPU", "Empieza con": "Qwen3.5-4B", "Prueba después": "Gemma 4 E4B" },
+          { "Tu equipo": "16 GB de RAM, gráficos integrados", "Empieza con": "Qwen3.5-9B", "Prueba después": "Gemma 4 12B" },
+          { "Tu equipo": "16 GB de memoria unificada (Mac)", "Empieza con": "Gemma 4 12B", "Prueba después": "Qwen3.5-9B en Q8_0" },
+          { "Tu equipo": "8 GB de VRAM + 32 GB de RAM", "Empieza con": "Qwen3.5-9B", "Prueba después": "Qwen4-35B-A3B (experimento MoE)" },
+          { "Tu equipo": "16 GB de VRAM", "Empieza con": "Gemma 4 12B", "Prueba después": "Gemma 4 26B A4B" },
+          { "Tu equipo": "24 GB de VRAM", "Empieza con": "Qwen3.8-27B", "Prueba después": "Qwen4-35B-A3B" }
+        ],
+        note: "Las mismas elecciones que en la tabla detallada de abajo. Es nuestro criterio, basado en los tamaños oficiales de los archivos; los informes de la comunidad están señalados en la tabla de informes."
+      },
       hardware: {
         id: "hardware",
         title: "Modelos de partida por equipo",
@@ -992,6 +1098,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "Los tamaños son listados de archivos de Hugging Face leídos el 29 de diciembre de 2026. La memoria residente también debe cubrir la caché de contexto y la sobrecarga del motor: deja margen. PromptQuorum no probó ninguna de estas configuraciones.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "Ejemplo: por qué un Mac de 16 GB empieza con un modelo de 12B",
+        content: [
+          "**En nuestra opinión, un Mac de 16 GB usado como asistente local rinde mejor con un modelo de 12B que con un modelo MoE grande.** Es un juicio editorial basado en tamaños de archivo, no una prueba de velocidad; no encontramos ninguna comparación independiente de ambos en un Mac de 16 GB.",
+          "Los tamaños lo explican. Gemma 4 12B QAT ocupa 6,98 GB, lo que deja unos 9 GB de los 16 GB compartidos para macOS, tus aplicaciones y la caché de contexto. Los archivos de 4 bits de Qwen4-35B-A3B pesan entre 32 y 37 GB, e incluso las versiones de 2 bits que lista Unsloth necesitan entre 12 y 16 GB de memoria combinada con la tabla de consulta en el SSD, así que ocuparían casi todo el equipo.",
+          "Prueba este orden: ejecuta el modelo de 12B con tus propios prompts y anota la velocidad y la calidad de las respuestas. Pasa a una versión MoE muy comprimida solo si el de 12B no basta, y consérvalo como alternativa.",
+          "**Próximos pasos:** consulta qué cabe en [Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm), compara equipos en la [Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) o mira [LLM locales más rápidos para PC modestos](/es/local-llms/fastest-local-llms-low-end-pcs)."
+        ]
       },
       moe: {
         id: "moe",
@@ -1229,7 +1345,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "Pontos principais", anchor: "#tldr" },
       { label: "Resposta curta", anchor: "#short-answer" },
+      { label: "Escolha rápida por memória", anchor: "#glance" },
       { label: "Modelos iniciais por computador", anchor: "#hardware" },
+      { label: "Exemplo: Mac de 16 GB", anchor: "#mac-scenario" },
       { label: "MoE precisa de memória para todos os pesos", anchor: "#moe" },
       { label: "Quantização: a versão vale mais que os bits", anchor: "#quantization" },
       { label: "Offloading e velocidade", anchor: "#speed" },
@@ -1274,6 +1392,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Esta página é um guia de decisão. Para uma lista de modelos MoE para programação com seus níveis de memória, veja [melhores modelos MoE para programar localmente](/pt/prompt-bites/best-moe-models-local-coding)."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "Escolha rápida por memória",
+        content: [
+          "**Encontre seu computador, comece com o modelo da coluna do meio e trate a última coluna como um experimento.** Tamanhos, limites e fontes estão na tabela detalhada abaixo."
+        ],
+        columns: ["Seu computador", "Comece com", "Teste depois"],
+        rows: [
+          { "Seu computador": "8 GB de RAM no total, sem GPU", "Comece com": "Qwen3.5-4B", "Teste depois": "Gemma 4 E4B" },
+          { "Seu computador": "16 GB de RAM, gráficos integrados", "Comece com": "Qwen3.5-9B", "Teste depois": "Gemma 4 12B" },
+          { "Seu computador": "16 GB de memória unificada (Mac)", "Comece com": "Gemma 4 12B", "Teste depois": "Qwen3.5-9B em Q8_0" },
+          { "Seu computador": "8 GB de VRAM + 32 GB de RAM", "Comece com": "Qwen3.5-9B", "Teste depois": "Qwen4-35B-A3B (experimento MoE)" },
+          { "Seu computador": "16 GB de VRAM", "Comece com": "Gemma 4 12B", "Teste depois": "Gemma 4 26B A4B" },
+          { "Seu computador": "24 GB de VRAM", "Comece com": "Qwen3.8-27B", "Teste depois": "Qwen4-35B-A3B" }
+        ],
+        note: "As mesmas escolhas da tabela detalhada abaixo. É a nossa avaliação, baseada nos tamanhos oficiais dos arquivos; os relatos da comunidade estão identificados na tabela de relatos."
+      },
       hardware: {
         id: "hardware",
         title: "Modelos iniciais por computador",
@@ -1291,6 +1426,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "Os tamanhos vêm das listas de arquivos do Hugging Face lidas em 29 de dezembro de 2026. A memória residente também precisa cobrir o cache de contexto e a sobrecarga do motor: deixe folga. A PromptQuorum não testou nenhuma dessas configurações.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "Exemplo: por que um Mac de 16 GB começa com um modelo de 12B",
+        content: [
+          "**Na nossa avaliação, um Mac de 16 GB usado como assistente local se dá melhor com um modelo de 12B do que com um grande modelo MoE.** É um julgamento editorial a partir dos tamanhos de arquivo, não um teste de velocidade; não encontramos nenhuma comparação independente dos dois em um Mac de 16 GB.",
+          "Os tamanhos explicam. O Gemma 4 12B QAT tem 6,98 GB, o que deixa cerca de 9 GB dos 16 GB compartilhados para o macOS, seus aplicativos e o cache de contexto. Os arquivos de 4 bits do Qwen4-35B-A3B têm de 32 a 37 GB, e até as versões de 2 bits que a Unsloth lista precisam de 12 a 16 GB de memória combinada, com a tabela de consulta no SSD; elas ocupariam quase toda a máquina.",
+          "Tente nesta ordem: rode o modelo de 12B com seus próprios prompts e anote a velocidade e a qualidade das respostas. Só passe para uma versão MoE muito comprimida se o de 12B não bastar, e mantenha-o como alternativa.",
+          "**Próximos passos:** veja o que cabe em [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm), compare computadores no [Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) ou leia [LLMs locais mais rápidos para PCs modestos](/pt/local-llms/fastest-local-llms-low-end-pcs)."
+        ]
       },
       moe: {
         id: "moe",
@@ -1528,7 +1673,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "重要ポイント", anchor: "#tldr" },
       { label: "結論", anchor: "#short-answer" },
+      { label: "メモリ容量別のクイック選択", anchor: "#glance" },
       { label: "PC別の開始モデル", anchor: "#hardware" },
+      { label: "例：16 GBのMac", anchor: "#mac-scenario" },
       { label: "MoEは全重みぶんのメモリが必要", anchor: "#moe" },
       { label: "量子化：ビット数よりビルド", anchor: "#quantization" },
       { label: "オフロードと速度", anchor: "#speed" },
@@ -1573,6 +1720,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "このページは判断のためのガイドです。コーディング向けMoEモデルの一覧とメモリ階層は、[ローカルコーディング向けMoEモデルのおすすめ](/ja/prompt-bites/best-moe-models-local-coding)をご覧ください。"
         ]
       },
+      glance: {
+        id: "glance",
+        title: "メモリ容量別のクイック選択",
+        content: [
+          "**お使いのPCの行を探し、中央の列のモデルから始めてください。右の列は試してみる候補として扱います。** サイズ、制約、出典は下の詳細な表にあります。"
+        ],
+        columns: ["お使いのPC", "まずはこれ", "次に試す"],
+        rows: [
+          { "お使いのPC": "RAM合計8 GB、GPUなし", "まずはこれ": "Qwen3.5-4B", "次に試す": "Gemma 4 E4B" },
+          { "お使いのPC": "RAM 16 GB、内蔵グラフィックス", "まずはこれ": "Qwen3.5-9B", "次に試す": "Gemma 4 12B" },
+          { "お使いのPC": "ユニファイドメモリ16 GB（Mac）", "まずはこれ": "Gemma 4 12B", "次に試す": "Qwen3.5-9B（Q8_0）" },
+          { "お使いのPC": "VRAM 8 GB + RAM 32 GB", "まずはこれ": "Qwen3.5-9B", "次に試す": "Qwen4-35B-A3B（MoEの実験）" },
+          { "お使いのPC": "VRAM 16 GB", "まずはこれ": "Gemma 4 12B", "次に試す": "Gemma 4 26B A4B" },
+          { "お使いのPC": "VRAM 24 GB", "まずはこれ": "Qwen3.8-27B", "次に試す": "Qwen4-35B-A3B" }
+        ],
+        note: "下の詳細な表と同じ選択です。公式のファイルサイズに基づく当サイトの判断であり、コミュニティの報告は報告の表に明記しています。"
+      },
       hardware: {
         id: "hardware",
         title: "PC別の開始モデル",
@@ -1590,6 +1754,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "サイズは2026年12月29日に確認したHugging Faceのファイル一覧によります。常駐メモリにはコンテキストキャッシュと実行環境のオーバーヘッドも必要なので、余裕を見てください。PromptQuorumはこれらの構成を検証していません。",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "例：16 GBのMacが12Bモデルから始める理由",
+        content: [
+          "**当サイトの見解では、ローカルアシスタントとして使う16 GBのMacには、大型のMoEモデルより12Bモデルのほうが向いています。** これはファイルサイズに基づく編集上の判断であり、速度テストではありません。16 GBのMacで両者を比べた独立した検証は見つかりませんでした。",
+          "サイズがその理由です。Gemma 4 12B QATは6.98 GBで、共有された16 GBのうち約9 GBがmacOS、アプリ、コンテキストキャッシュ用に残ります。Qwen4-35B-A3Bの4ビット版は32～37 GBあり、Unslothが挙げる2ビット版でも、ルックアップテーブルをSSDに置いたうえで合計12～16 GBのメモリが必要です。ほぼマシン全体を使うことになります。",
+          "次の順で試してください。まず12Bモデルを自分のプロンプトで動かし、速度と回答の質を記録します。12Bで足りない場合に限り、強く圧縮したMoE版に進み、12Bモデルは予備として残しておきます。",
+          "**次のステップ：** 収まるかどうかは[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)で、PC選びは[ローカルLLMのハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)で、軽量なPC向けは[低スペックPC向けの最速ローカルLLM](/ja/local-llms/fastest-local-llms-low-end-pcs)で確認できます。"
+        ]
       },
       moe: {
         id: "moe",
@@ -1827,7 +2001,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "核心要点", anchor: "#tldr" },
       { label: "简短回答", anchor: "#short-answer" },
+      { label: "按内存大小快速选择", anchor: "#glance" },
       { label: "按电脑配置的起步选择", anchor: "#hardware" },
+      { label: "示例：16 GB 的 Mac", anchor: "#mac-scenario" },
       { label: "MoE 需要为全部权重留出内存", anchor: "#moe" },
       { label: "量化：看具体版本，而非位数", anchor: "#quantization" },
       { label: "卸载与速度", anchor: "#speed" },
@@ -1872,6 +2048,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "本页是决策指南。若想看面向编程的 MoE 模型清单及其内存档位，请见[本地编程最佳 MoE 模型](/zh/prompt-bites/best-moe-models-local-coding)。"
         ]
       },
+      glance: {
+        id: "glance",
+        title: "按内存大小快速选择",
+        content: [
+          "**找到你的电脑，从中间一列的模型开始，把最后一列当作可选的尝试。** 大小、限制和来源见下方的详细表格。"
+        ],
+        columns: ["你的电脑", "先用", "再试"],
+        rows: [
+          { "你的电脑": "内存合计 8 GB，无 GPU", "先用": "Qwen3.5-4B", "再试": "Gemma 4 E4B" },
+          { "你的电脑": "16 GB 内存，集成显卡", "先用": "Qwen3.5-9B", "再试": "Gemma 4 12B" },
+          { "你的电脑": "16 GB 统一内存（Mac）", "先用": "Gemma 4 12B", "再试": "Qwen3.5-9B（Q8_0）" },
+          { "你的电脑": "8 GB 显存 + 32 GB 内存", "先用": "Qwen3.5-9B", "再试": "Qwen4-35B-A3B（MoE 尝试）" },
+          { "你的电脑": "16 GB 显存", "先用": "Gemma 4 12B", "再试": "Gemma 4 26B A4B" },
+          { "你的电脑": "24 GB 显存", "先用": "Qwen3.8-27B", "再试": "Qwen4-35B-A3B" }
+        ],
+        note: "与下方详细表格的选择相同。这是我们依据官方文件大小作出的判断；社区报告已在报告表中标明。"
+      },
       hardware: {
         id: "hardware",
         title: "按电脑配置的起步选择",
@@ -1889,6 +2082,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "大小来自 2026 年 12 月 29 日查看的 Hugging Face 文件列表。常驻内存还需容纳上下文缓存和运行时开销，请留出余量。PromptQuorum 没有测试其中任何配置。",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "示例：为什么 16 GB 的 Mac 先用 12B 模型",
+        content: [
+          "**我们认为，16 GB 的 Mac 用作本地助手时，12B 模型比大型 MoE 模型更合适。** 这是根据文件大小作出的编辑判断，不是速度测试；我们没有找到在 16 GB Mac 上对比两者的独立测试。",
+          "大小可以说明原因。Gemma 4 12B QAT 为 6.98 GB，在共用的 16 GB 中还剩约 9 GB，供 macOS、你的应用和上下文缓存使用。Qwen4-35B-A3B 的 4 位文件有 32 到 37 GB，即使是 Unsloth 列出的 2 位版本，在查找表放在 SSD 上的情况下，也需要合计 12 到 16 GB 的内存，几乎会占满整台机器。",
+          "建议按这个顺序尝试：先用自己的提示词运行 12B 模型，记录速度和回答质量。只有 12B 不够用时，才换成压缩很狠的 MoE 版本，并把 12B 留作备用。",
+          "**下一步：** 在[本地大模型需要多少显存](/zh/local-llms/how-much-vram-local-llm)中查看能装下什么，在[本地大模型硬件指南](/zh/local-llms/local-llm-hardware-guide)中比较电脑，或阅读[低配 PC 上最快的本地大模型](/zh/local-llms/fastest-local-llms-low-end-pcs)。"
+        ]
       },
       moe: {
         id: "moe",
@@ -2126,7 +2329,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "النقاط الرئيسية", anchor: "#tldr" },
       { label: "الإجابة المختصرة", anchor: "#short-answer" },
+      { label: "اختيار سريع حسب حجم الذاكرة", anchor: "#glance" },
       { label: "اختيارات البداية حسب الحاسوب", anchor: "#hardware" },
+      { label: "مثال: Mac بذاكرة 16 GB", anchor: "#mac-scenario" },
       { label: "MoE يحتاج ذاكرة لكل الأوزان", anchor: "#moe" },
       { label: "التكميم: الإصدار قبل عدد البتات", anchor: "#quantization" },
       { label: "التفريغ والسرعة", anchor: "#speed" },
@@ -2171,6 +2376,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "هذه الصفحة دليل قرار. للاطلاع على قائمة نماذج MoE للبرمجة ومستويات ذاكرتها، راجع [أفضل نماذج MoE للبرمجة محليًا](/ar/prompt-bites/best-moe-models-local-coding)."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "اختيار سريع حسب حجم الذاكرة",
+        content: [
+          "**ابحث عن حاسوبك، وابدأ بالنموذج في العمود الأوسط، واعتبر العمود الأخير تجربة اختيارية.** الأحجام والقيود والمصادر في الجدول التفصيلي أدناه."
+        ],
+        columns: ["حاسوبك", "ابدأ بـ", "جرّب بعده"],
+        rows: [
+          { "حاسوبك": "8 GB RAM إجمالًا، بلا GPU", "ابدأ بـ": "Qwen3.5-4B", "جرّب بعده": "Gemma 4 E4B" },
+          { "حاسوبك": "16 GB RAM، رسومات مدمجة", "ابدأ بـ": "Qwen3.5-9B", "جرّب بعده": "Gemma 4 12B" },
+          { "حاسوبك": "ذاكرة موحدة 16 GB (Mac)", "ابدأ بـ": "Gemma 4 12B", "جرّب بعده": "Qwen3.5-9B بصيغة Q8_0" },
+          { "حاسوبك": "8 GB VRAM + 32 GB RAM", "ابدأ بـ": "Qwen3.5-9B", "جرّب بعده": "Qwen4-35B-A3B (تجربة MoE)" },
+          { "حاسوبك": "16 GB VRAM", "ابدأ بـ": "Gemma 4 12B", "جرّب بعده": "Gemma 4 26B A4B" },
+          { "حاسوبك": "24 GB VRAM", "ابدأ بـ": "Qwen3.8-27B", "جرّب بعده": "Qwen4-35B-A3B" }
+        ],
+        note: "هذه هي الاختيارات نفسها في الجدول التفصيلي أدناه. وهي تقديرنا المبني على أحجام الملفات الرسمية؛ وتقارير المجتمع موسومة في جدول التقارير."
+      },
       hardware: {
         id: "hardware",
         title: "اختيارات البداية حسب الحاسوب",
@@ -2188,6 +2410,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "الأحجام من قوائم ملفات Hugging Face التي قُرئت في 29 ديسمبر 2026. الذاكرة المقيمة تحتاج أيضًا إلى ذاكرة تخزين السياق وحمل بيئة التشغيل، فاترك هامشًا. لم تختبر PromptQuorum أيًا من هذه الإعدادات.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "مثال: لماذا يبدأ Mac بذاكرة 16 GB بنموذج 12B",
+        content: [
+          "**في رأينا، يناسب Mac بذاكرة 16 GB يُستخدم كمساعد محلي نموذجُ 12B أكثر من نموذج MoE كبير.** هذا تقدير تحريري مبني على أحجام الملفات وليس اختبار سرعة؛ ولم نجد مقارنة مستقلة بين النوعين على Mac بذاكرة 16 GB.",
+          "تفسّر الأحجام ذلك. حجم Gemma 4 12B QAT هو 6.98 GB، فيبقى نحو 9 GB من الذاكرة المشتركة البالغة 16 GB لنظام macOS وتطبيقاتك وذاكرة السياق المؤقتة. أما ملفات Qwen4-35B-A3B بدقة 4 بت فحجمها من 32 إلى 37 GB، وحتى إصدارات 2 بت التي تدرجها Unsloth تحتاج إلى 12 إلى 16 GB من الذاكرة المجمّعة مع وضع جدول البحث على SSD، فتستهلك الجهاز كله تقريبًا.",
+          "جرّب هذا الترتيب: شغّل نموذج 12B بموجّهاتك أنت ودوّن السرعة وجودة الإجابات. انتقل إلى إصدار MoE شديد الضغط فقط إذا لم يكفِ نموذج 12B، واحتفظ به كخيار احتياطي.",
+          "**الخطوات التالية:** تحقق مما يناسب جهازك في [كم VRAM يحتاج نموذج LLM محلي](/ar/local-llms/how-much-vram-local-llm)، وقارن الحواسيب في [دليل عتاد نماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide)، أو اطّلع على [أسرع نماذج LLM محلية للحواسيب الضعيفة](/ar/local-llms/fastest-local-llms-low-end-pcs)."
+        ]
       },
       moe: {
         id: "moe",
@@ -2425,7 +2657,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: "핵심 내용", anchor: "#tldr" },
       { label: "짧은 답", anchor: "#short-answer" },
+      { label: "메모리 용량별 빠른 선택", anchor: "#glance" },
       { label: "컴퓨터별 시작 모델", anchor: "#hardware" },
+      { label: "예시: 16 GB Mac", anchor: "#mac-scenario" },
       { label: "MoE는 모든 가중치의 메모리가 필요합니다", anchor: "#moe" },
       { label: "양자화: 비트 수보다 빌드", anchor: "#quantization" },
       { label: "오프로딩과 속도", anchor: "#speed" },
@@ -2470,6 +2704,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "이 페이지는 의사결정 가이드입니다. 코딩용 MoE 모델 목록과 메모리 구간은 [로컬 코딩용 MoE 모델 추천](/ko/prompt-bites/best-moe-models-local-coding)을 참고하십시오."
         ]
       },
+      glance: {
+        id: "glance",
+        title: "메모리 용량별 빠른 선택",
+        content: [
+          "**내 컴퓨터를 찾아 가운데 열의 모델로 시작하고, 마지막 열은 시험 삼아 해 보는 선택지로 보십시오.** 크기, 제약, 출처는 아래의 상세 표에 있습니다."
+        ],
+        columns: ["내 컴퓨터", "먼저 사용", "다음에 시도"],
+        rows: [
+          { "내 컴퓨터": "RAM 합계 8 GB, GPU 없음", "먼저 사용": "Qwen3.5-4B", "다음에 시도": "Gemma 4 E4B" },
+          { "내 컴퓨터": "RAM 16 GB, 내장 그래픽", "먼저 사용": "Qwen3.5-9B", "다음에 시도": "Gemma 4 12B" },
+          { "내 컴퓨터": "통합 메모리 16 GB (Mac)", "먼저 사용": "Gemma 4 12B", "다음에 시도": "Qwen3.5-9B (Q8_0)" },
+          { "내 컴퓨터": "VRAM 8 GB + RAM 32 GB", "먼저 사용": "Qwen3.5-9B", "다음에 시도": "Qwen4-35B-A3B (MoE 실험)" },
+          { "내 컴퓨터": "VRAM 16 GB", "먼저 사용": "Gemma 4 12B", "다음에 시도": "Gemma 4 26B A4B" },
+          { "내 컴퓨터": "VRAM 24 GB", "먼저 사용": "Qwen3.8-27B", "다음에 시도": "Qwen4-35B-A3B" }
+        ],
+        note: "아래 상세 표와 같은 선택입니다. 공식 파일 크기를 바탕으로 한 저희의 판단이며, 커뮤니티 보고는 보고 표에 표시해 두었습니다."
+      },
       hardware: {
         id: "hardware",
         title: "컴퓨터별 시작 모델",
@@ -2487,6 +2738,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: "크기는 2026년 12월 29일에 확인한 Hugging Face 파일 목록 기준입니다. 상주 메모리에는 컨텍스트 캐시와 실행 환경 오버헤드도 필요하므로 여유를 두십시오. PromptQuorum은 이 구성들을 테스트하지 않았습니다.",
         itemHeadings: true
+      },
+      scenario: {
+        id: "mac-scenario",
+        title: "예시: 16 GB Mac이 12B 모델로 시작하는 이유",
+        content: [
+          "**저희 견해로는 로컬 어시스턴트로 쓰는 16 GB Mac에는 대형 MoE 모델보다 12B 모델이 더 알맞습니다.** 이는 파일 크기를 바탕으로 한 편집상의 판단이며 속도 테스트가 아닙니다. 16 GB Mac에서 둘을 비교한 독립적인 자료는 찾지 못했습니다.",
+          "크기가 이유를 설명합니다. Gemma 4 12B QAT는 6.98 GB이므로 공유되는 16 GB 중 약 9 GB가 macOS, 앱, 컨텍스트 캐시용으로 남습니다. Qwen4-35B-A3B의 4비트 파일은 32~37 GB이고, Unsloth가 제시하는 2비트 빌드도 조회 테이블을 SSD에 둔 상태에서 합계 12~16 GB의 메모리가 필요해 컴퓨터 거의 전체를 차지하게 됩니다.",
+          "다음 순서로 시도하십시오. 먼저 12B 모델을 직접 만든 프롬프트로 실행하고 속도와 답변 품질을 기록합니다. 12B로 부족할 때만 강하게 압축한 MoE 빌드로 넘어가고, 12B 모델은 예비로 남겨 두십시오.",
+          "**다음 단계:** 어떤 모델이 들어가는지는 [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)에서, 컴퓨터 비교는 [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)에서, 저사양 PC는 [저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs)에서 확인하십시오."
+        ]
       },
       moe: {
         id: "moe",
