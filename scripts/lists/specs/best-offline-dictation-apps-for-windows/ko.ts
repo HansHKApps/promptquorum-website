@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 오프라인 받아쓰기 앱 추천 8선: PC에서 음성으로 입력하기',
-  seoTitle: 'Windows 오프라인 받아쓰기 앱 8선: 음성 입력 비교',
-  metaDescription: 'Windows PC의 어떤 앱에든 음성으로 입력하는 받아쓰기 앱 8개를 소개합니다. Handy, Murmure 등을 설치 방법, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Windows PC에는 어떤 받아쓰기 앱을 설치해야 할까요? 음성을 다른 앱에 입력해 주는 앱 8개를 설치 방법, 가격, 라이선스별로 소개합니다.',
-  intro: 'Windows PC에서 음성으로 입력하는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다. {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher}입니다. 이 목록은 Windows에서 커서가 있는 앱에 바로 말해서 입력하는 받아쓰기만 다루며, 녹음이나 영상 파일을 텍스트로 바꾸려면 [Windows용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-windows)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 마지막 표에는 기록에 Windows가 적혀 있고 리뷰가 있는 받아쓰기 앱 {N}개가 모두 실려 있습니다.',
+  title: 'Windows 오프라인 받아쓰기 앱 추천 9선: PC에서 음성으로 입력하기',
+  seoTitle: 'Windows 오프라인 받아쓰기 앱 9선: 음성 입력 비교',
+  metaDescription: 'Windows PC의 어떤 앱에든 음성으로 입력하는 받아쓰기 앱 9개를 소개합니다. Handy, Murmure 등을 설치 방법, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Windows PC에는 어떤 받아쓰기 앱을 설치해야 할까요? 음성을 다른 앱에 입력해 주는 앱 9개를 설치 방법, 가격, 라이선스별로 소개합니다.',
+  intro: 'Windows PC에서 음성으로 입력하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher}, {app:heynixi}입니다. 이 목록은 Windows에서 커서가 있는 앱에 바로 말해서 입력하는 받아쓰기만 다루며, 녹음이나 영상 파일을 텍스트로 바꾸려면 [Windows용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-windows)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 마지막 표에는 기록에 Windows가 적혀 있고 리뷰가 있는 받아쓰기 앱 {N}개가 모두 실려 있습니다.',
   audience: 'Windows PC에서 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 컴퓨터에서 실행되기를 원하는 사람',
   readTime: '8분 읽기',
   primaryTerm: 'Windows 오프라인 받아쓰기 앱',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows PC용으로 설치 방법과 요금 방식별로 고른 받아쓰기 앱 8개이며, 모두 개발사 자체의 Windows 안내 페이지로 확인했습니다.',
+    one: 'Windows PC용으로 설치 방법과 요금 방식별로 고른 받아쓰기 앱 9개이며, 모두 개발사 자체의 Windows 안내 페이지로 확인했습니다.',
     plain: '받아쓰기는 말하면 커서가 있는 앱에 텍스트가 입력되는 방식입니다. 여기서 “오프라인”은 모델을 한 번 내려받은 뒤 음성 모델이 내 PC에서 실행된다는 뜻이며, 온라인 서비스도 쓸 수 있는 앱이 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '대부분의 PC에 무료: {app:handy}. 그래픽 카드 없음: {app:murmure}. Windows 전용: {app:audiobud}, {app:writher}.',
       'Microsoft Store: {app:talk-dat}. 서명된 설치 프로그램: {app:audiobud}, {app:weesper-neon-flow}.',
       '한 번만 결제: {app:speechpulse}. 월간, 연간, 평생 요금제: {app:weesper-neon-flow}.',
       '무료 오픈소스이며 단어 목록 제공: {app:amical}.',
+      'Windows에서 음성 명령이 있는 무료 받아쓰기: {app:heynixi}.',
       '녹음과 영상 파일에는 별도의 목록이 있습니다. [Windows용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오.',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**구독 대신 한 번만 결제:** {app:speechpulse}.',
       '**이름과 전문 용어를 직접 등록할 수 있는 무료 앱:** {app:amical} 또는 {app:audiobud}.',
       '**받아쓰기에 더해 로컬 모델 서버로 메모와 알림 사용:** {app:writher}.',
+      '**Windows에서 음성 명령이 있는 무료 받아쓰기(베타):** {app:heynixi}.',
       '**다른 기기나 다른 용도:** 받아쓰기는 [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Android](/power-local-llm/best-offline-dictation-apps-for-android)별 목록이 따로 있으며, 녹음은 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)에 있습니다.',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**WritHer는 zip을 풀고 WritHer.exe를 실행한 뒤, 단축키를 누른 채 말하면 사용 중인 앱에 텍스트가 붙여 넣어지는 MIT 라이선스의 무료 Windows 앱입니다.** [개발사 사이트](https://getwrither.com)에 따르면 모델을 한 번 내려받은 뒤 음성 인식은 faster-whisper로 로컬에서 실행되며, [README](https://github.com/benmaster82/writher)에는 사용자 어휘와, 메모와 알림용 선택형 음성 비서가 나와 있습니다. 음성 비서에는 Ollama 같은 로컬 모델 서버가 필요합니다.',
       skip: '설치 마법사를 원한다면 건너뛰십시오. 개발자는 원하는 폴더에 풀어 쓰는 zip을 제공합니다. 받아쓰기 기본 키는 AltGr이므로 자신의 키보드 배열에 맞는지 확인하십시오. README에 따르면 두 단축키는 설정에서 바꿀 수 있습니다.',
     },
+    {
+      slug: 'heynixi',
+      role: 'Windows용 무료 받아쓰기와 음성 명령',
+      bestFor: '음성 명령이 있는 무료 받아쓰기',
+      why: '**HeyNixi는 Windows와 Mac용 무료 베타 음성 비서입니다. 오른쪽 Alt 키를 누르고 말하면 받아쓰기가 되고, 앱 열기, 타이머 설정, 파일 찾기도 할 수 있습니다.** [개발사 사이트](https://heynixi.app)에 따르면 음성 인식과 내장 AI는 내 컴퓨터에서 실행되고, 받아쓰기는 단어 수 제한 없이 무료이며, 주요 기능은 설정 후 오프라인으로 작동합니다. [릴리스 노트](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)는 Windows 에이전트가 PC의 모델, 자신의 AI 서버, ChatGPT 또는 Claude를 쓸 수 있다고 설명합니다.',
+      skip: '오픈소스나 서명된 설치 파일이 필요하면 건너뛰십시오. 비공개 소스이며 [사용권 계약](https://heynixi.app/eula)이 있고, 개발사는 베타 설치 파일에 코드 서명이 없다고 확인하므로 Windows에서 SmartScreen 경고가 표시될 수 있습니다. [개인정보 페이지](https://heynixi.app/privacy)에 따르면 하루 한 번 확인 요청이 항상 실행되어 버전과 시스템을 전송하며 ID는 포함되지 않습니다.',
+    },
   ],
   table: {
-    title: '8개 추천 비교',
+    title: '9개 추천 비교',
     text: '한 행을 읽으면 앱 하나를, 한 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 정보와 표는 디렉터리 기록에서 가져왔으며 PromptQuorum의 테스트 결과가 아닙니다.',
   },
   how: {
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
       '**먼저 어떻게 설치할지 정하십시오.** 추천 앱은 일반 다운로드({app:handy}, {app:amical}), winget 명령({app:murmure}), Microsoft Store 등록({app:talk-dat}), 서명된 설치 프로그램 또는 MSI({app:audiobud}, {app:weesper-neon-flow}), zip({app:writher}) 중 하나로 설치합니다.',
       '**개발사 페이지에서 자신의 Windows 버전을 확인하십시오.** [Murmure README](https://github.com/Kieirra/murmure)는 Windows 10 이상, [SpeechPulse](https://speechpulse.com/download/)는 Windows 10 64비트 버전 1809 이상 또는 Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai)는 Windows 10 빌드 19041 이상 또는 Windows 11, [Talk DAT!](https://www.talkdat.app/download.html)는 Windows 10과 11을 적고 있습니다.',
       '**결제 방식을 정하십시오.** “가격” 열에는 무료, 프리미엄(freemium), 유료가 표시됩니다. SpeechPulse는 구매 페이지에서 1회 구매로 설명되고, Weesper Neon Flow와 Talk DAT!는 각 사이트에 따르면 월간 또는 평생 요금제도 제공합니다.',
-      '**작업이 어디에서 이루어지는지 확인하십시오.** “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 8개 추천은 모두 로컬로 기록되어 있지만 일부는 선택형 온라인 기능을 제공합니다.',
+      '**작업이 어디에서 이루어지는지 확인하십시오.** “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 9개 추천은 모두 로컬로 기록되어 있지만 일부는 선택형 온라인 기능을 제공합니다.',
       '**첫 모델 다운로드를 계획하십시오.** 대부분의 로컬 앱은 첫 받아쓰기 전에 음성 모델을 받아 오므로, 온라인일 때 내려받고 네트워크를 끈 상태에서 한 번 시험해 보십시오.',
       '**실제로 쓰는 앱에서 단축키를 시험하십시오.** 누르고 말하는 방식과 켜고 끄는 방식은 앱마다 다르고, 관리자 권한으로 실행 중인 앱에서는 붙여 넣기가 막힐 수 있으므로 먼저 자신의 편집기, 브라우저, 채팅 앱에서 시험하십시오.',
     ],
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows에서 가장 좋은 오프라인 받아쓰기 앱은 무엇입니까?', a: '대부분의 Windows PC에는 Handy입니다. 무료이고 MIT 라이선스이며, 말한 내용을 사용 중인 앱에 붙여 넣습니다. 그래픽 카드가 없는 PC에는 Murmure, Microsoft Store로 설치하려면 Talk DAT!, 한 번만 결제하려면 SpeechPulse가 맞습니다. 알맞은 선택은 설치 방법, 결제 방식, 받아쓰기에 쓰는 언어에 따라 달라집니다.' },
       { q: 'Windows에 내장된 받아쓰기가 있습니까? 오프라인으로 동작합니까?', a: '도구가 두 가지 있습니다. [Microsoft의 음성 입력 페이지](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f)에 따르면 Win + H로 음성 입력을 시작하며 인터넷 연결이 필요합니다. [Microsoft의 음성 액세스 페이지](https://support.microsoft.com/en-us/topic/use-voice-access-to-control-your-pc-author-text-with-your-voice-4dcd23ee-f1b9-4fd1-bacc-862ab611f55d)에 따르면 음성 액세스는 인터넷 없이 동작하며 Windows 11 버전 22H2 이상에서 사용할 수 있습니다. 내장 도구는 PromptQuorum 디렉터리에 없으므로 이 페이지는 내려받아 쓰는 앱을 비교합니다.' },
-      { q: '이 받아쓰기 앱 중 무료인 것은 무엇입니까?', a: 'Handy, Murmure, AudioBud, WritHer는 무료로 기록되어 있습니다. Amical과 Talk DAT!는 프리미엄(freemium)입니다. [Amical 사이트](https://amical.ai)에 따르면 로컬 모델은 무료이고 Premium에서 클라우드 받아쓰기가 추가되며, [Talk DAT! 사이트](https://www.talkdat.app)에는 주간 무료 단어 한도와 유료 월간·평생 요금제가 나와 있습니다. SpeechPulse와 Weesper Neon Flow는 유료이므로 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오.' },
+      { q: '이 받아쓰기 앱 중 무료인 것은 무엇입니까?', a: 'Handy, Murmure, AudioBud, WritHer는 무료로 기록되어 있습니다. Amical과 Talk DAT!는 프리미엄(freemium)입니다. [Amical 사이트](https://amical.ai)에 따르면 로컬 모델은 무료이고 Premium에서 클라우드 받아쓰기가 추가되며, [Talk DAT! 사이트](https://www.talkdat.app)에는 주간 무료 단어 한도와 유료 월간·평생 요금제가 나와 있습니다. SpeechPulse와 Weesper Neon Flow는 유료이므로 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오. HeyNixi도 무료로 기록되어 있지만 베타입니다.' },
       { q: 'Windows에서 오프라인 받아쓰기에 그래픽 카드가 필요합니까?', a: '반드시 필요하지는 않습니다. [Murmure 첫 페이지](https://murmure.app)에는 GPU가 필요 없다고 적혀 있고, [Handy README](https://github.com/cjpais/Handy)는 Parakeet 모델을 CPU에 최적화되어 있다고 설명하며 Whisper는 가능할 때 GPU 가속을 쓴다고 밝힙니다. [WritHer README](https://github.com/benmaster82/writher)에서는 설정에서 CPU 또는 CUDA를 고를 수 있습니다. PromptQuorum은 어느 것도 측정하지 않았으므로 자신의 하드웨어는 개발사 페이지에서 확인하십시오.' },
       { q: '일부 Windows 앱에는 왜 받아쓰기가 입력되지 않습니까?', a: '흔한 원인은 관리자 권한으로 실행 중인 앱입니다. [Handy README](https://github.com/cjpais/Handy)에 따르면 Handy도 관리자 권한으로 실행하지 않는 한 그런 앱에는 붙여 넣을 수 없고, [SpeechPulse 다운로드 페이지](https://speechpulse.com/download/)는 관리자 권한으로 실행 중인 앱에는 입력하지 못할 수 있으며 Windows 11 메모장에서는 실시간 모드와 입력 모드가 동작하지 않는다고 밝힙니다. [Weesper Neon Flow 사이트](https://weesperneonflow.ai)는 대상 앱의 권한이나 특이한 편집기가 삽입에 영향을 줄 수 있다고 덧붙입니다.' },
       { q: '이 앱 중 내 단어나 이름을 추가할 수 있는 것은 무엇입니까?', a: '여러 앱이 이를 설명합니다. [AudioBud 사이트](https://audiobud.amditis.tech)에는 사용자 단어와 치환, [Weesper Neon Flow 사이트](https://weesperneonflow.ai)에는 사용자 사전, [Amical README](https://github.com/amicalhq/amical)에는 치환이 있는 어휘 목록, [WritHer README](https://github.com/benmaster82/writher)에는 사용자 어휘가 나와 있습니다. [Murmure 첫 페이지](https://murmure.app)는 자주 쓰는 단어와 이름을 가르칠 수 있다고 설명하고, [SpeechPulse 사이트](https://speechpulse.com)는 새 단어 학습을 언급합니다.' },

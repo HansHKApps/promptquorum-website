@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de ditado por voz offline para Windows: 8 opções para digitar com a voz no PC',
+  title: 'Melhores apps de ditado por voz offline para Windows: 9 opções para digitar com a voz no PC',
   seoTitle: 'Melhores apps de ditado por voz offline para Windows',
-  metaDescription: 'Oito apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.',
-  twitterDescription: 'Qual app de ditado instalar em um PC com Windows? Oito opções que digitam a sua voz em outros apps, por instalação, preço e licença.',
-  intro: 'Oito apps cobrem as principais formas de digitar com a voz em um PC com Windows: {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical} e {app:writher}. Esta lista trata só do ditado no Windows, ou seja, falar no app em que está o cursor; para gravações e arquivos de vídeo, use a [lista de transcrição para Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), e para outros dispositivos a [lista de ditado para todos os dispositivos](/power-local-llm/best-offline-dictation-apps). A tabela no fim reúne os {N} apps de ditado com análise cujo registro cita o Windows.',
+  metaDescription: 'Nove apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.',
+  twitterDescription: 'Qual app de ditado instalar em um PC com Windows? Nove opções que digitam a sua voz em outros apps, por instalação, preço e licença.',
+  intro: 'Nove apps cobrem as principais formas de digitar com a voz em um PC com Windows: {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} e {app:heynixi}. Esta lista trata só do ditado no Windows, ou seja, falar no app em que está o cursor; para gravações e arquivos de vídeo, use a [lista de transcrição para Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), e para outros dispositivos a [lista de ditado para todos os dispositivos](/power-local-llm/best-offline-dictation-apps). A tabela no fim reúne os {N} apps de ditado com análise cujo registro cita o Windows.',
   audience: 'Pessoas com um PC com Windows que querem digitar com a voz em qualquer app e preferem um modelo de voz que rode no próprio computador',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de ditado por voz offline para Windows',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de ditado para um PC com Windows, escolhidos por forma de instalação e modelo de preço, cada um conferido na página do Windows do próprio desenvolvedor.',
+    one: 'Nove apps de ditado para um PC com Windows, escolhidos por forma de instalação e modelo de preço, cada um conferido na página do Windows do próprio desenvolvedor.',
     plain: 'Ditar é falar e ver o texto digitado no app em que está o cursor. “Offline” significa aqui que o modelo de voz roda no seu próprio PC depois de um download único; alguns apps também podem usar serviços online, então confira a coluna “Execução”.',
     items: [
       'Grátis para a maioria dos PCs: {app:handy}. Sem placa de vídeo: {app:murmure}. Só para Windows: {app:audiobud} e {app:writher}.',
       'Microsoft Store: {app:talk-dat}. Instalador assinado: {app:audiobud} e {app:weesper-neon-flow}.',
       'Pagar uma vez: {app:speechpulse}. Planos por mês, ano ou vitalício: {app:weesper-neon-flow}.',
       'Grátis e de código aberto, com lista de vocabulário: {app:amical}.',
+      'Ditado grátis com comandos de voz no Windows: {app:heynixi}.',
       'Gravações e arquivos de vídeo têm uma lista própria: veja a [lista de transcrição para Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Pagar uma vez em vez de alugar:** {app:speechpulse}.',
       '**Um app gratuito com a sua própria lista de nomes e termos:** {app:amical} ou {app:audiobud}.',
       '**Ditado mais anotações e lembretes por meio de um servidor de modelos local:** {app:writher}.',
+      '**Ditado grátis e comandos de voz no Windows, em beta:** {app:heynixi}.',
       '**Outro dispositivo ou outra tarefa:** o ditado tem listas próprias para [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) e [Android](/power-local-llm/best-offline-dictation-apps-for-android), e as gravações estão na [lista de transcrição](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**O WritHer é um app gratuito para Windows com licença MIT: você extrai um zip, executa o WritHer.exe, mantém uma tecla de atalho pressionada, fala, e o texto é colado no app que você está usando.** [O site do desenvolvedor](https://getwrither.com) diz que o reconhecimento de voz roda localmente com o faster-whisper depois de um download único do modelo, e o [README](https://github.com/benmaster82/writher) descreve um vocabulário personalizado e um assistente de voz opcional para anotações e lembretes que precisa de um servidor de modelos local, como o Ollama.',
       skip: 'Descarte-o se você quer um assistente de instalação, porque o desenvolvedor oferece um zip que você extrai em qualquer pasta. A tecla padrão de ditado é AltGr; confira com o layout do seu teclado, já que o README diz que as duas teclas de atalho podem ser alteradas nas configurações.',
     },
+    {
+      slug: 'heynixi',
+      role: 'Ditado grátis e comandos de voz no Windows',
+      bestFor: 'Ditado grátis com comandos de voz',
+      why: '**O HeyNixi é um assistente de voz gratuito em beta para Windows e Mac: você pressiona Alt direito e fala para ditar, e ele também pode abrir apps, definir timers e procurar arquivos.** Segundo [o site do desenvolvedor](https://heynixi.app), o reconhecimento de voz e a IA integrada rodam no seu computador, o ditado é grátis e sem limite de palavras, e os recursos principais funcionam offline após a configuração. As [notas da versão](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) dizem que o agente do Windows pode usar um modelo no PC, o seu próprio servidor de IA, o ChatGPT ou o Claude.',
+      skip: 'Descarte se você quer código aberto ou um instalador assinado: o app é de código fechado, com um [contrato de licença](https://heynixi.app/eula), e o desenvolvedor confirma que o instalador beta não é assinado, então o Windows pode exibir um aviso do SmartScreen. A [página de privacidade](https://heynixi.app/privacy) diz que uma verificação diária sempre roda e envia a versão e o sistema, sem identificador.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Um clique no nome abre a análise da PromptQuorum. Os dados e a tabela vêm dos registros do diretório, não de testes da PromptQuorum.',
   },
   how: {
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
       '**Comece pela forma como você quer instalar o app.** As opções usam um download comum ({app:handy}, {app:amical}), um comando winget ({app:murmure}), uma página na Microsoft Store ({app:talk-dat}), um instalador assinado ou MSI ({app:audiobud}, {app:weesper-neon-flow}) ou um zip ({app:writher}).',
       '**Confira a sua versão do Windows na página do desenvolvedor.** O [README do Murmure](https://github.com/Kieirra/murmure) cita Windows 10 ou posterior, o [SpeechPulse](https://speechpulse.com/download/) lista Windows 10 de 64 bits versão 1809 ou posterior, ou Windows 11, o [Weesper Neon Flow](https://weesperneonflow.ai) lista Windows 10 build 19041 ou posterior, ou Windows 11, e o [Talk DAT!](https://www.talkdat.app/download.html) lista Windows 10 e 11.',
       '**Decida como você quer pagar.** A coluna “Preço” mostra grátis, freemium ou pago; o SpeechPulse é descrito como compra única na página de compra, enquanto o Weesper Neon Flow e o Talk DAT! também oferecem planos mensais ou vitalícios, segundo os sites.',
-      '**Confira onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online; as oito opções constam como Local, e algumas ainda oferecem partes online opcionais.',
+      '**Confira onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online; as nove opções constam como Local, e algumas ainda oferecem partes online opcionais.',
       '**Conte com o primeiro download do modelo.** A maioria dos apps locais baixa um modelo de voz antes do primeiro ditado: faça isso com internet e depois teste um ditado sem rede.',
       '**Teste o atalho nos apps que você realmente usa.** Os atalhos de segurar ou de alternar variam de app para app, e apps executados como administrador podem bloquear o texto colado; teste primeiro o seu editor, o navegador e o app de chat.',
     ],
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Qual é o melhor app de ditado por voz offline para Windows?', a: 'Para a maioria dos PCs com Windows, o Handy: é gratuito, tem licença MIT e cola o que você diz no app que está usando. O Murmure serve para um PC sem placa de vídeo, o Talk DAT! se instala pela Microsoft Store e o SpeechPulse se compra uma única vez. A escolha certa depende de como você quer instalar o app, de como quer pagar e do idioma em que dita.' },
       { q: 'O Windows tem ditado embutido, e ele funciona offline?', a: 'Ele tem duas ferramentas. Segundo a [página da Microsoft sobre digitação por voz](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f), o Win + H inicia a digitação por voz, que precisa de conexão com a internet; segundo a [página da Microsoft sobre acesso por voz](https://support.microsoft.com/en-us/topic/use-voice-access-to-control-your-pc-author-text-with-your-voice-4dcd23ee-f1b9-4fd1-bacc-862ab611f55d), o acesso por voz funciona sem internet e está disponível no Windows 11, versão 22H2 e posteriores. As ferramentas embutidas não estão no diretório da PromptQuorum, então esta página compara apps que se baixam.' },
-      { q: 'Quais destes apps de ditado são gratuitos?', a: 'Handy, Murmure, AudioBud e WritHer constam como gratuitos. Amical e Talk DAT! são freemium: segundo o [site do Amical](https://amical.ai), os modelos locais são gratuitos e o Premium acrescenta ditado na nuvem, e o [site do Talk DAT!](https://www.talkdat.app) descreve uma cota semanal gratuita de palavras com planos pagos mensal e vitalício. SpeechPulse e Weesper Neon Flow são pagos; veja cada análise para os limites e as partes pagas opcionais.' },
+      { q: 'Quais destes apps de ditado são gratuitos?', a: 'Handy, Murmure, AudioBud e WritHer constam como gratuitos. Amical e Talk DAT! são freemium: segundo o [site do Amical](https://amical.ai), os modelos locais são gratuitos e o Premium acrescenta ditado na nuvem, e o [site do Talk DAT!](https://www.talkdat.app) descreve uma cota semanal gratuita de palavras com planos pagos mensal e vitalício. SpeechPulse e Weesper Neon Flow são pagos; veja cada análise para os limites e as partes pagas opcionais. O HeyNixi também consta como grátis; é uma beta.' },
       { q: 'Preciso de placa de vídeo para ditar offline no Windows?', a: 'Não necessariamente. Segundo a [página inicial do Murmure](https://murmure.app), não é preciso GPU; o [README do Handy](https://github.com/cjpais/Handy) chama o modelo Parakeet de otimizado para CPU e diz que o Whisper usa aceleração por GPU quando disponível, e no [README do WritHer](https://github.com/benmaster82/writher) você escolhe CPU ou CUDA nas configurações. A PromptQuorum não mediu nenhum deles, então confira a página do desenvolvedor para o seu hardware.' },
       { q: 'Por que o ditado não digita em alguns apps do Windows?', a: 'A causa habitual é um app executado como administrador. Segundo o [README do Handy](https://github.com/cjpais/Handy), o Handy não consegue colar neles a menos que também seja executado como administrador, e a [página de download do SpeechPulse](https://speechpulse.com/download/) diz que o app pode falhar ao digitar em apps executados como administrador e que os modos em tempo real e Digitar não funcionam no Bloco de Notas do Windows 11. O [site do Weesper Neon Flow](https://weesperneonflow.ai) acrescenta que as permissões do app de destino ou editores incomuns podem afetar a inserção.' },
       { q: 'Quais destes apps permitem adicionar minhas próprias palavras ou nomes?', a: 'Vários descrevem isso: o [site do AudioBud](https://audiobud.amditis.tech) cita palavras personalizadas e substituições, o [site do Weesper Neon Flow](https://weesperneonflow.ai) cita dicionários personalizados, o [README do Amical](https://github.com/amicalhq/amical) descreve um vocabulário com substituições e o [README do WritHer](https://github.com/benmaster82/writher) descreve um vocabulário personalizado. A [página inicial do Murmure](https://murmure.app) descreve como ensinar a ele as palavras e os nomes que você mais usa, e o [site do SpeechPulse](https://speechpulse.com) menciona treinar palavras novas.' },

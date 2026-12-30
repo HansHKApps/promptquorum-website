@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 8 خيارات للكتابة بالصوت على الحاسوب',
-  seoTitle: 'أفضل 8 تطبيقات للكتابة بالصوت دون إنترنت على Windows',
-  metaDescription: 'ثمانية تطبيقات تكتب ما تقوله في أي تطبيق على Windows: Handy وMurmure وAudioBud وTalk DAT! وSpeechPulse وغيرها. قارن التثبيت والسعر والترخيص.',
-  twitterDescription: 'أي تطبيق للإملاء تثبّته على حاسوب Windows؟ ثمانية خيارات تكتب صوتك داخل التطبيقات الأخرى، مرتبة حسب طريقة التثبيت والسعر والترخيص.',
-  intro: 'تغطي ثمانية تطبيقات أهم طرق الكتابة بالصوت على حاسوب Windows: {app:handy} و{app:murmure} و{app:audiobud} و{app:talk-dat} و{app:speechpulse} و{app:weesper-neon-flow} و{app:amical} و{app:writher}. هذه القائمة للإملاء على Windows فقط، أي التحدث إلى التطبيق الذي يوجد فيه المؤشر؛ أما لتحويل التسجيلات وملفات الفيديو إلى نص فاستخدم [قائمة تحويل الكلام إلى نص لنظام Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)، ولبقية الأجهزة [قائمة الإملاء لكل الأجهزة](/power-local-llm/best-offline-dictation-apps). يسرد الجدول الأخير جميع تطبيقات الإملاء الـ {N} التي لها مراجعة ويذكر سجلها نظام Windows.',
+  title: 'أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 9 خيارات للكتابة بالصوت على الحاسوب',
+  seoTitle: 'أفضل 9 تطبيقات للكتابة بالصوت دون إنترنت على Windows',
+  metaDescription: 'تسعة تطبيقات تكتب ما تقوله في أي تطبيق على Windows: Handy وMurmure وAudioBud وTalk DAT! وSpeechPulse وغيرها. قارن التثبيت والسعر والترخيص.',
+  twitterDescription: 'أي تطبيق للإملاء تثبّته على حاسوب Windows؟ تسعة خيارات تكتب صوتك داخل التطبيقات الأخرى، مرتبة حسب طريقة التثبيت والسعر والترخيص.',
+  intro: 'تغطي تسعة تطبيقات أهم طرق الكتابة بالصوت على حاسوب Windows: {app:handy} و{app:murmure} و{app:audiobud} و{app:talk-dat} و{app:speechpulse} و{app:weesper-neon-flow} و{app:amical}، {app:writher} و{app:heynixi}. هذه القائمة للإملاء على Windows فقط، أي التحدث إلى التطبيق الذي يوجد فيه المؤشر؛ أما لتحويل التسجيلات وملفات الفيديو إلى نص فاستخدم [قائمة تحويل الكلام إلى نص لنظام Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)، ولبقية الأجهزة [قائمة الإملاء لكل الأجهزة](/power-local-llm/best-offline-dictation-apps). يسرد الجدول الأخير جميع تطبيقات الإملاء الـ {N} التي لها مراجعة ويذكر سجلها نظام Windows.',
   audience: 'أصحاب حواسيب Windows الذين يريدون الكتابة بالصوت داخل أي تطبيق ويفضلون نموذج صوت يعمل على حاسوبهم',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيقات الكتابة بالصوت دون اتصال لنظام Windows',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية تطبيقات للإملاء على حاسوب Windows، اخترناها حسب طريقة التثبيت ونموذج السعر، وراجعنا كلًّا منها على صفحة Windows الخاصة بالجهة المطورة.',
+    one: 'تسعة تطبيقات للإملاء على حاسوب Windows، اخترناها حسب طريقة التثبيت ونموذج السعر، وراجعنا كلًّا منها على صفحة Windows الخاصة بالجهة المطورة.',
     plain: 'الإملاء يعني أن تتحدث فيُكتب النص داخل التطبيق الذي يوجد فيه المؤشر. «دون اتصال» تعني هنا أن نموذج الصوت يعمل على حاسوبك بعد تنزيل واحد للنموذج؛ وقد تستخدم بعض التطبيقات خدمات عبر الإنترنت أيضًا، فتحقق من عمود «التشغيل».',
     items: [
       'مجاني لمعظم الحواسيب: {app:handy}. بلا بطاقة رسومات: {app:murmure}. لنظام Windows فقط: {app:audiobud} و{app:writher}.',
       'Microsoft Store: {app:talk-dat}. مثبّت موقَّع: {app:audiobud} و{app:weesper-neon-flow}.',
       'الدفع مرة واحدة: {app:speechpulse}. خطط شهرية أو سنوية أو مدى الحياة: {app:weesper-neon-flow}.',
       'مجاني ومفتوح المصدر مع قائمة مفردات: {app:amical}.',
+      'إملاء مجاني مع أوامر صوتية على Windows: {app:heynixi}.',
       'التسجيلات وملفات الفيديو لها قائمتها الخاصة: راجع [قائمة تحويل الكلام إلى نص لنظام Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**الدفع مرة واحدة بدل الاشتراك:** {app:speechpulse}.',
       '**تطبيق مجاني مع قائمتك الخاصة بالأسماء والمصطلحات:** {app:amical} أو {app:audiobud}.',
       '**الإملاء مع ملاحظات وتذكيرات عبر خادم نماذج محلي:** {app:writher}.',
+      '**إملاء مجاني وأوامر صوتية على Windows، في مرحلة تجريبية:** {app:heynixi}.',
       '**جهاز آخر أو مهمة أخرى:** للإملاء قوائم خاصة لأجهزة [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) و[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) و[Android](/power-local-llm/best-offline-dictation-apps-for-android)، وتجد التسجيلات في [قائمة تحويل الكلام إلى نص](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**WritHer تطبيق مجاني لنظام Windows بترخيص MIT: تفك ضغط ملف zip وتشغّل WritHer.exe وتضغط على مفتاح اختصار مع الاستمرار وتتحدث، فيُلصق النص في التطبيق الذي تستخدمه.** يقول [موقع الجهة المطورة](https://getwrither.com) إن التعرف على الكلام يعمل محليًا عبر faster-whisper بعد تنزيل واحد للنموذج، ويصف [README](https://github.com/benmaster82/writher) مفردات مخصصة ومساعدًا صوتيًا اختياريًا للملاحظات والتذكيرات يحتاج إلى خادم نماذج محلي مثل Ollama.',
       skip: 'تجاوزه إذا كنت تريد معالج تثبيت، فالجهة المطورة تقدّم ملف zip تفك ضغطه في أي مجلد. مفتاح الإملاء الافتراضي هو AltGr، فتحقق منه على تخطيط لوحة مفاتيحك؛ ويقول README إنه يمكن تغيير مفتاحي الاختصار من الإعدادات.',
     },
+    {
+      slug: 'heynixi',
+      role: 'إملاء مجاني وأوامر صوتية على Windows',
+      bestFor: 'إملاء مجاني مع أوامر صوتية',
+      why: '**HeyNixi مساعد صوتي مجاني في مرحلة تجريبية لنظامي Windows وMac: تضغط مفتاح Alt الأيمن وتتحدث للإملاء، ويستطيع أيضًا فتح التطبيقات وضبط المؤقتات والبحث عن الملفات.** بحسب [موقع المطوّر](https://heynixi.app)، يعمل التعرف على الكلام والذكاء الاصطناعي المدمج على حاسوبك، والإملاء مجاني دون حد للكلمات، وتعمل الميزات الأساسية دون اتصال بعد الإعداد. تذكر [ملاحظات الإصدار](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) أن وكيل Windows يمكنه استخدام نموذج على الحاسوب أو خادم الذكاء الاصطناعي الخاص بك أو ChatGPT أو Claude.',
+      skip: 'تجاوزه إذا أردت برنامجًا مفتوح المصدر أو مثبّتًا موقّعًا: فهو مغلق المصدر مع [اتفاقية ترخيص](https://heynixi.app/eula)، ويؤكد المطوّر أن المثبّت التجريبي غير موقّع برمجيًا، لذا قد يعرض Windows تحذير SmartScreen. تقول [صفحة الخصوصية](https://heynixi.app/privacy) إن فحصًا يوميًا يعمل دائمًا ويرسل الإصدار والنظام دون معرّف.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. المعلومات والجدول من سجلات الدليل وليست من اختبارات أجراها PromptQuorum.',
   },
   how: {
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
       '**ابدأ بطريقة التثبيت التي تفضّلها.** تعتمد الخيارات على تنزيل عادي ({app:handy} و{app:amical})، أو أمر winget ({app:murmure})، أو صفحة في Microsoft Store ({app:talk-dat})، أو مثبّت موقَّع أو MSI ({app:audiobud} و{app:weesper-neon-flow})، أو ملف zip ({app:writher}).',
       '**تحقق من إصدار Windows لديك في صفحة الجهة المطورة.** يذكر [README الخاص بـ Murmure](https://github.com/Kieirra/murmure) نظام Windows 10 أو أحدث، ويذكر [SpeechPulse](https://speechpulse.com/download/) نظام Windows 10 بنسخة 64 بت الإصدار 1809 أو أحدث أو Windows 11، ويذكر [Weesper Neon Flow](https://weesperneonflow.ai) نظام Windows 10 الإصدار 19041 أو أحدث أو Windows 11، ويذكر [Talk DAT!](https://www.talkdat.app/download.html) نظامي Windows 10 و11.',
       '**حدّد طريقة الدفع.** يعرض عمود «السعر» مجاني أو مجاني جزئيًا أو مدفوع؛ ويوصف SpeechPulse في صفحة الشراء بأنه شراء لمرة واحدة، بينما يقدّم Weesper Neon Flow وTalk DAT! أيضًا خططًا شهرية أو مدى الحياة بحسب موقعيهما.',
-      '**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا، وقد يستخدم التطبيق الهجين خدمات عبر الإنترنت أيضًا؛ والخيارات الثمانية كلها مسجَّلة محلية، وبعضها يقدّم مع ذلك أجزاء اختيارية عبر الإنترنت.',
+      '**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا، وقد يستخدم التطبيق الهجين خدمات عبر الإنترنت أيضًا؛ والخيارات التسعة كلها مسجَّلة محلية، وبعضها يقدّم مع ذلك أجزاء اختيارية عبر الإنترنت.',
       '**احسب حساب أول تنزيل للنموذج.** تجلب معظم التطبيقات المحلية نموذج صوت قبل أول إملاء، فافعل ذلك وأنت متصل ثم جرّب إملاءً واحدًا دون شبكة.',
       '**جرّب الاختصار في التطبيقات التي تستخدمها فعلًا.** تختلف اختصارات الضغط المستمر والتبديل من تطبيق إلى آخر، وقد تمنع التطبيقات العاملة بصلاحيات المسؤول النص الملصوق؛ فاختبر أولًا محررك ومتصفحك وتطبيق المحادثة لديك.',
     ],
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ما أفضل تطبيق للكتابة بالصوت دون اتصال على Windows؟', a: 'لمعظم حواسيب Windows هو Handy: مجاني وبترخيص MIT ويلصق ما تقوله في التطبيق الذي تستخدمه. يناسب Murmure حاسوبًا بلا بطاقة رسومات، ويُثبَّت Talk DAT! من Microsoft Store، ويُشترى SpeechPulse مرة واحدة. ويعتمد الاختيار الصحيح على طريقة التثبيت التي تفضّلها وطريقة الدفع واللغة التي تُملي بها.' },
       { q: 'هل في Windows إملاء مدمج، وهل يعمل دون اتصال؟', a: 'فيه أداتان. وبحسب [صفحة Microsoft عن الكتابة الصوتية](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f) يبدأ Win + H الكتابة الصوتية وهي تحتاج إلى اتصال بالإنترنت؛ وبحسب [صفحة Microsoft عن الوصول الصوتي](https://support.microsoft.com/en-us/topic/use-voice-access-to-control-your-pc-author-text-with-your-voice-4dcd23ee-f1b9-4fd1-bacc-862ab611f55d) يعمل الوصول الصوتي دون إنترنت ومتاح في Windows 11 الإصدار 22H2 وما بعده. الأدوات المدمجة ليست في دليل PromptQuorum، لذا تقارن هذه الصفحة تطبيقات يمكن تنزيلها.' },
-      { q: 'أيّ من تطبيقات الإملاء هذه مجاني؟', a: 'Handy وMurmure وAudioBud وWritHer مسجَّلة مجانية. أما Amical وTalk DAT! فمجانيان جزئيًا: يقول [موقع Amical](https://amical.ai) إن النماذج المحلية مجانية وإن Premium يضيف الإملاء السحابي، ويصف [موقع Talk DAT!](https://www.talkdat.app) حصة أسبوعية مجانية من الكلمات مع خطط مدفوعة شهرية ومدى الحياة. وSpeechPulse وWeesper Neon Flow مدفوعان؛ راجع مراجعة كل تطبيق لمعرفة الحدود والأجزاء المدفوعة الاختيارية.' },
+      { q: 'أيّ من تطبيقات الإملاء هذه مجاني؟', a: 'Handy وMurmure وAudioBud وWritHer مسجَّلة مجانية. أما Amical وTalk DAT! فمجانيان جزئيًا: يقول [موقع Amical](https://amical.ai) إن النماذج المحلية مجانية وإن Premium يضيف الإملاء السحابي، ويصف [موقع Talk DAT!](https://www.talkdat.app) حصة أسبوعية مجانية من الكلمات مع خطط مدفوعة شهرية ومدى الحياة. وSpeechPulse وWeesper Neon Flow مدفوعان؛ راجع مراجعة كل تطبيق لمعرفة الحدود والأجزاء المدفوعة الاختيارية. ويُدرج HeyNixi أيضًا كتطبيق مجاني، لكنه في مرحلة تجريبية.' },
       { q: 'هل أحتاج بطاقة رسومات للإملاء دون اتصال على Windows؟', a: 'ليس بالضرورة. تقول [الصفحة الرئيسية لـ Murmure](https://murmure.app) إنه لا يحتاج إلى GPU، ويصف [README الخاص بـ Handy](https://github.com/cjpais/Handy) نموذج Parakeet فيه بأنه محسَّن للمعالج المركزي ويقول إن Whisper يستخدم تسريع GPU عند توفره، وفي [README الخاص بـ WritHer](https://github.com/benmaster82/writher) تختار المعالج المركزي أو CUDA من الإعدادات. لم يقِس PromptQuorum أيًّا منها، فراجع صفحة الجهة المطورة لمعرفة ما يناسب عتادك.' },
       { q: 'لماذا لا يكتب الإملاء داخل بعض تطبيقات Windows؟', a: 'السبب المعتاد تطبيق يعمل بصلاحيات المسؤول. يقول [README الخاص بـ Handy](https://github.com/cjpais/Handy) إن Handy لا يستطيع اللصق فيه ما لم يعمل هو أيضًا بصلاحيات المسؤول، وتقول [صفحة تنزيل SpeechPulse](https://speechpulse.com/download/) إن التطبيق قد يفشل في الكتابة داخل تطبيقات تعمل بصلاحيات المسؤول وإن وضعي الوقت الفعلي والكتابة فيه لا يعملان في المفكرة بنظام Windows 11. ويضيف [موقع Weesper Neon Flow](https://weesperneonflow.ai) أن أذونات التطبيق الهدف أو المحررات غير المألوفة قد تؤثر في الإدراج.' },
       { q: 'أيّ من هذه التطبيقات يتيح إضافة كلماتي أو أسمائي؟', a: 'عدة تطبيقات تصف ذلك: يذكر [موقع AudioBud](https://audiobud.amditis.tech) كلمات مخصصة واستبدالات، ويذكر [موقع Weesper Neon Flow](https://weesperneonflow.ai) قواميس مخصصة، ويصف [README الخاص بـ Amical](https://github.com/amicalhq/amical) مفردات مع استبدالات، ويصف [README الخاص بـ WritHer](https://github.com/benmaster82/writher) مفردات مخصصة. وتصف [الصفحة الرئيسية لـ Murmure](https://murmure.app) إمكان تعليمه الكلمات والأسماء التي تستخدمها أكثر، ويذكر [موقع SpeechPulse](https://speechpulse.com) تدريب كلمات جديدة.' },

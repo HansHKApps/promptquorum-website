@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de dictée vocale hors ligne pour Mac : 8 choix pour saisir à la voix dans n’importe quelle appli',
-  seoTitle: 'Meilleures apps de dictée hors ligne pour Mac : 8 choix',
-  metaDescription: 'Huit apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.',
-  twitterDescription: 'Quelle application de dictée choisir sur Mac ? Huit applications qui saisissent votre voix dans n’importe quelle appli sur votre propre Mac, selon la puce, la version de macOS et le prix, avec des informations tirées des fiches du répertoire.',
-  intro: 'Huit applications couvrent les principales façons de saisir du texte à la voix sur un Mac : {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli} et {app:superwhisper}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli de votre Mac ; pour transformer des enregistrements en texte, utilisez la [liste de transcription pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), et pour les autres appareils la [liste de dictée pour tous les appareils](/power-local-llm/best-offline-dictation-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications Mac étiquetées dictée.',
+  title: 'Meilleures applications de dictée vocale hors ligne pour Mac : 9 choix pour saisir à la voix dans n’importe quelle appli',
+  seoTitle: 'Meilleures apps de dictée hors ligne pour Mac : 9 choix',
+  metaDescription: 'Neuf apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.',
+  twitterDescription: 'Quelle application de dictée choisir sur Mac ? Neuf applications qui saisissent votre voix dans n’importe quelle appli sur votre propre Mac, selon la puce, la version de macOS et le prix, avec des informations tirées des fiches du répertoire.',
+  intro: 'Neuf applications couvrent les principales façons de saisir du texte à la voix sur un Mac : {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli de votre Mac ; pour transformer des enregistrements en texte, utilisez la [liste de transcription pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), et pour les autres appareils la [liste de dictée pour tous les appareils](/power-local-llm/best-offline-dictation-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications Mac étiquetées dictée.',
   audience: 'Les utilisateurs de Mac qui veulent dicter dans n’importe quelle appli et préfèrent un modèle vocal qui tourne sur leur propre Mac',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de dictée hors ligne pour Mac',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de dictée pour Mac sont choisies selon la puce, la version de macOS, le prix et les options, avec plateformes, prix et licence lus dans la fiche de chacune.',
+    one: 'Neuf applications de dictée pour Mac sont choisies selon la puce, la version de macOS, le prix et les options, avec plateformes, prix et licence lus dans la fiche de chacune.',
     plain: 'Dicter, c’est parler et obtenir le texte saisi dans l’appli que vous utilisez. « Local » signifie que l’application travaille sur votre propre Mac au lieu d’envoyer votre voix à un service web. Certaines applications proposent aussi des moteurs en ligne facultatifs : consultez donc la colonne Exécution.',
     items: [
       'Application gratuite de la barre des menus pour les Mac Apple silicon : {app:vocamac}. Application gratuite qui existe aussi sous Windows et Linux : {app:handy}.',
       'Prix unique : {app:voiceink}. Un Mac Intel ou un iPhone en plus : {app:blitztext}.',
       'Moteur vocal d’Apple sous macOS 26 : {app:talkify}. Installation avec Homebrew : {app:open-wispr}.',
       'Dictée et notes de réunion : {app:muesli}. Offre gratuite avec modes et applications mobiles : {app:superwhisper}.',
+      'Dictée gratuite avec commandes vocales sous Mac : {app:heynixi}.',
       'Les enregistrements et les fichiers vidéo sont un autre usage et ont leur propre liste : voir la [liste de transcription pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Un Mac Intel, ou un Mac et un iPhone ensemble :** {app:blitztext}, dont l’éditeur indique que le modèle Parakeet Ultra tourne sur n’importe quel Mac.',
       '**macOS 26 et le moteur vocal d’Apple :** {app:talkify}. **Une installation avec Homebrew et un fichier de configuration :** {app:open-wispr}.',
       '**Dictée et notes de réunion dans une seule application :** {app:muesli}. **Une offre gratuite avec modes et applications mobiles :** {app:superwhisper}.',
+      '**Dictée gratuite et commandes vocales sous Mac, en bêta :** {app:heynixi}.',
       '**Dictée en allemand avec un mode local sur Mac :** {app:sprich}. **Un autre appareil :** les listes de dictée pour [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) et [Android](/power-local-llm/best-offline-dictation-apps-for-android).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Superwhisper est une application de dictée pour Mac, Windows, Linux, iPhone et Android qui, selon [son site](https://superwhisper.com), fonctionne hors ligne avec des modèles locaux.** Le site mentionne aussi des modes qui règlent le ton et la mise en forme, une liste de vos propres mots et une offre gratuite, les offres payantes étant facturées au mois, à l’année ou en achat à vie.',
       skip: 'Passez votre chemin si vous avez besoin de code ouvert ou d’un Mac Intel : la FAQ du site indique que les modèles hors ligne ne tournent bien que sur les Mac Apple silicon et que les Mac Intel fonctionnent mieux avec des modèles dans le cloud ; vérifiez donc la colonne Exécution et le modèle sélectionné.',
     },
+    {
+      slug: 'heynixi',
+      role: 'Dictée gratuite et commandes vocales sur Mac Apple silicon',
+      bestFor: 'Dictée gratuite avec commandes vocales',
+      why: '**HeyNixi est un assistant vocal gratuit en version bêta pour Windows et Mac, et sa version Mac est une bêta pour Apple silicon (M1 ou plus récent).** Selon [le site du développeur](https://heynixi.app), la reconnaissance vocale et l’IA intégrée fonctionnent sur votre ordinateur, la dictée est gratuite et sans limite de mots, et les fonctions principales marchent hors ligne après la configuration. Les [notes de version](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) listent un téléchargement .dmg pour les Mac Apple silicon (M1 ou plus récent).',
+      skip: 'Passez votre chemin si vous avez un Mac Intel ou voulez du code ouvert ou une app signée : la bêta Mac exige Apple silicon, l’app est à code fermé avec un [contrat de licence](https://heynixi.app/eula), et les notes de version la disent non signée, donc vous l’ouvrez via Réglages Système, Confidentialité et sécurité, « Ouvrir quand même ». La [page de confidentialité](https://heynixi.app/privacy) indique qu’une vérification quotidienne s’exécute toujours et envoie la version et le système, sans identifiant.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: 'Quelle est la meilleure application de dictée hors ligne pour Mac ?', a: 'Cela dépend de votre Mac et de votre façon de payer. VocaMac est le choix gratuit de la barre des menus pour les Mac Apple silicon, VoiceInk celui à prix unique, chez Blitztext l’éditeur indique qu’un modèle tourne sur n’importe quel Mac, et Talkify utilise le moteur vocal d’Apple sous macOS 26. Les choix ci-dessus donnent chacun la raison.' },
       { q: 'Le Mac n’a-t-il pas déjà une dictée intégrée ?', a: 'Si : d’après le [guide Mac](https://support.apple.com/fr-fr/guide/mac-help/mh40584/mac) d’Apple, on l’active dans Réglages Système > Clavier > Dictée, et l’on peut y vérifier si la dictée de texte générale est traitée sur votre appareil. Cette liste traite d’applications distinctes, dont les éditeurs décrivent des options comme le choix de modèles vocaux, des modes par application et des dictionnaires personnels ; PromptQuorum ne les a pas comparées à la fonction intégrée.' },
       { q: 'Lesquelles de ces applications de dictée fonctionnent sur un Mac Intel ?', a: 'Cela dépend de l’application. Selon les éditeurs, VocaMac n’a pas de version Intel prise en charge, Talkify et Muesli citent Apple silicon, VoiceInk indique que les modèles locaux ne sont pas fiables sur les Mac Intel, et Superwhisper dit que les modèles hors ligne ne tournent bien que sur Apple silicon. D’après [le site de Blitztext](https://blitztext.de), son modèle Parakeet Ultra tourne sur n’importe quel Mac ; c’est donc la première application à essayer sur un Mac Intel.' },
-      { q: 'Lesquelles de ces applications de dictée pour Mac sont gratuites ?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr et Muesli sont indiquées comme gratuites. Superwhisper propose une offre gratuite et des offres payantes, et VoiceInk est payant à prix unique d’après son site. Consultez chaque avis pour connaître les limites et les options payantes.' },
+      { q: 'Lesquelles de ces applications de dictée pour Mac sont gratuites ?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr et Muesli sont indiquées comme gratuites. Superwhisper propose une offre gratuite et des offres payantes, et VoiceInk est payant à prix unique d’après son site. Consultez chaque avis pour connaître les limites et les options payantes. HeyNixi est aussi classée comme gratuite ; c’est une bêta.' },
       { q: 'La dictée hors ligne sur Mac nécessite-t-elle Internet ?', a: 'Généralement une seule fois : les applications locales téléchargent un modèle vocal au premier lancement, puis la dictée peut fonctionner sans connexion. La colonne Exécution indique Local ou Hybride, et une application hybride peut aussi utiliser des services en ligne. Pour vérifier votre propre configuration, coupez le Wi-Fi après le téléchargement et dictez une fois.' },
       { q: 'Ces applications de dictée sont-elles sur le Mac App Store ?', a: 'Les pages d’éditeur lues pour cette liste décrivent un téléchargement direct, un DMG depuis GitHub ou une installation avec Homebrew, et ne mentionnent pas le Mac App Store. Les fiches de boutique changent ; ouvrez donc la page de l’éditeur liée dans chaque choix pour connaître la méthode d’installation actuelle.' },
       { q: 'Quelles autorisations macOS les applications de dictée demandent-elles ?', a: 'Les éditeurs citent l’accès au micro et à l’accessibilité, et les sites de [VocaMac](https://vocamac.com) et de [Talkify](https://usetalkify.app) citent aussi la surveillance de l’entrée ; Talkify ajoute la reconnaissance vocale. Lisez chaque demande avant d’accepter, et n’accordez l’accès qu’à une application installée depuis la page de l’éditeur.' },
