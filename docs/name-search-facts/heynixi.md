@@ -1,6 +1,14 @@
 # HeyNixi (read for /power-local-llm/heynixi-review)
 
-Read 2026-12-28. No hands-on test. Maker contact: Abrar Habib, Blackwood Research, Toronto (email to owner 2026-12-28).
+Read 2026-12-28, corrected 2026-12-30 after the maker's reply (Abrar Habib, Blackwood Research, Toronto). No hands-on test.
+
+## 0. Corrections from the maker, 2026-12-30 (applied)
+- Mac download: heynixi.app DOES offer it. On a Mac the button says "Download for Mac"; on Windows click Download, then "Need it for a Mac?". The plain-text home page only mentioned Windows (why we missed it); the maker is fixing that. Static HTML of the home page re-fetched 2026-12-30 shows no Mac button (JS-rendered), so this is attributed to the maker, not verified by us. | maker email 2026-12-30
+- Licence: a licence agreement exists at https://heynixi.app/eula (personal, non-exclusive, free licence; no reverse engineering except LGPL Qt components; governed by Ontario, Canada). The app is still closed source. | https://heynixi.app/eula | read 2026-12-30
+- Maker confirmed: daily check-in cannot be turned off; neither installer is signed yet. | maker email 2026-12-30
+- Latest GitHub release still v0.6.4 (2026-12-17T02:06Z) on 2026-12-30; maker says 13 versions so far, first public one 2026-10-18, next 0.7 (meeting notes, voice app control, first Linux), 1.0 = signed installers + personalities/voices (maker notes, quoted on the page).
+
+Sections 1 and 3 below are the 12-28 findings; the Mac-gap and no-licence lines in them are SUPERSEDED by this section.
 
 ## 1. Not said up front
 - Home page says "free voice assistant for Windows and Mac" but its only download button is "Get the Windows beta"; the Mac is mentioned on the privacy page as an upcoming "Mac release". | https://heynixi.app and https://heynixi.app/privacy | read 2026-12-28
