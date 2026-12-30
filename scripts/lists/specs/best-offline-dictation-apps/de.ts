@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Diktier-Apps: 8 Empfehlungen für Mac, Windows, Linux und Smartphone',
+  title: 'Beste Offline-Diktier-Apps: 9 Empfehlungen für Mac, Windows, Linux und Smartphone',
   seoTitle: 'Beste Diktier-Apps offline für Mac, Windows und Smartphone',
-  metaDescription: 'Acht Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche Diktier-App passt zu Ihnen? Acht Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input} und {app:hex}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Diktat auf.',
+  metaDescription: 'Neun Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche Diktier-App passt zu Ihnen? Neun Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Diktat auf.',
   audience: 'Menschen, die in jede App auf Computer oder Smartphone diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Gerät läuft',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Diktier-Apps',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Desktop-App für die meisten: {app:handy} (Windows, macOS, Linux).',
       'Mac: {app:voiceink} (Einmalpreis) oder {app:blitztext} (kostenlos, mit iPhone-Tastatur).',
       'Windows: {app:murmure} (keine Grafikkarte nötig) oder {app:speechpulse} (Einmalpreis). Linux: {app:hyprwhspr}.',
       'Smartphones: {app:blitztext} auf dem iPhone, {app:futo-voice-input} unter Android, {app:hex} auf beiden.',
+      'Kostenlos diktieren mit Sprachbefehlen unter Windows oder Mac: {app:heynixi}.',
       'Aufnahmen und Videodateien sind eine andere Aufgabe und haben eine eigene Liste: siehe die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Linux mit Wayland oder X11:** {app:hyprwhspr}.',
       '**Android-Tastatur oder Spracheingabe:** {app:futo-voice-input}.',
       '**Dieselbe App auf Computer und Smartphone:** {app:hex}, deren Android-Version eine Vorschau ist.',
+      '**Kostenloses Diktieren plus Sprachbefehle unter Windows oder Mac, in der Beta:** {app:heynixi}.',
       '**Nur ein bestimmtes Gerät:** Für [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) und [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Hex ist eine kostenlose Push-to-talk-Diktier-App unter MIT-Lizenz für Mac, Windows, Linux, iPhone und Android.** Laut [Website](https://anoma.ly/hex) transkribiert sie nach einem einmaligen Modell-Download mit Parakeet- oder Whisper-Modellen auf Ihrem Gerät und bietet außerdem Meeting-Transkripte.',
       skip: 'Verzichten Sie darauf, wenn Sie eine fertige Android-App wollen, denn die [Website](https://anoma.ly/hex) führt die Android-Version als Vorschau-APK. Außerdem sagt die [Sicherheitsdatei](https://github.com/anomalyco/hex/blob/main/SECURITY.md) des Projekts, dass eigene Befehlshandler nicht in einer Sandbox laufen; prüfen Sie jeden Handler, bevor Sie ihn hinzufügen.',
     },
+    {
+      slug: 'heynixi',
+      role: 'Kostenloses Diktieren plus Sprachbefehle unter Windows und Mac',
+      bestFor: 'Kostenlos diktieren mit Sprachbefehlen',
+      why: '**HeyNixi ist ein kostenloser Sprachassistent in der Betaphase für Windows und Mac, der Gesprochenes in das aktive Feld tippt und auch Apps öffnen, Timer stellen und Dateien suchen kann.** Laut [Website des Herstellers](https://heynixi.app) laufen Spracherkennung und die integrierte KI auf Ihrem Computer, das Diktieren ist kostenlos und ohne Wortlimit, und die Kernfunktionen arbeiten nach der Einrichtung offline.',
+      skip: 'Verzichten Sie darauf, wenn Sie Linux oder ein Smartphone nutzen oder Open Source oder ein signiertes Installationsprogramm wollen: Sie deckt nur Windows und Mac ab, ist Closed Source mit einer [Lizenzvereinbarung](https://heynixi.app/eula), und der Hersteller bestätigt, dass noch kein Installationsprogramm codesigniert ist. Laut [Datenschutzseite](https://heynixi.app/privacy) läuft immer eine tägliche Abfrage, die Version und System übermittelt, ohne Kennung.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: 'Welche ist die beste Offline-Diktier-App?', a: 'Für die meisten Menschen am Computer ist es Handy: kostenlos, MIT-lizenziert und für Windows, macOS und Linux verfügbar. Auf dem Mac mit Einmalpreis ist es VoiceInk, auf dem iPhone Blitztext, unter Android FUTO Voice Input und unter Linux hyprwhspr. Die richtige Wahl hängt vom Gerät ab und davon, ob Sie eine kostenlose App oder einen Einmalkauf möchten.' },
       { q: 'Was ist der Unterschied zwischen Diktat und Speech-to-Text?', a: 'Diktat tippt das Gesagte während des Sprechens in die App, die Sie gerade benutzen. Speech-to-Text verwandelt eine vorhandene Aufnahme oder einen Live-Strom in ein Transkript. Viele Apps können beides; für Aufnahmen und Videodateien sehen Sie in die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).' },
       { q: 'Welche Diktier-Apps laufen auf dem iPhone oder auf Android?', a: 'Laut [Website des Herstellers](https://blitztext.de) hat Blitztext eine Diktier-Tastatur für das iPhone, und die [Website von Hex](https://anoma.ly/hex) nennt iOS sowie eine Android-Vorschau als APK. Unter Android bringt FUTO Voice Input laut [README](https://github.com/futo-org/voice-input) Spracheingabe in andere Tastaturen. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS oder Android nennt.' },
-      { q: 'Welche dieser Diktier-Apps sind kostenlos?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input und Hex sind als kostenlos eingetragen, wobei der Hersteller von FUTO Voice Input zusätzlich eine Lizenz zum einmaligen Kauf anbietet. VoiceInk und SpeechPulse sind kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt.' },
+      { q: 'Welche dieser Diktier-Apps sind kostenlos?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input und Hex sind als kostenlos eingetragen, wobei der Hersteller von FUTO Voice Input zusätzlich eine Lizenz zum einmaligen Kauf anbietet. VoiceInk und SpeechPulse sind kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. HeyNixi ist ebenfalls als kostenlos eingetragen; es ist eine Beta.' },
       { q: 'Braucht Offline-Diktieren überhaupt Internet?', a: 'Meist einmal: Lokale Apps laden beim ersten Start ein Sprachmodell herunter, danach kann das Diktieren ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und diktieren Sie einmal.' },
       { q: 'Welche Diktier-Apps laufen unter Linux?', a: 'Laut [README von hyprwhspr](https://github.com/goodroot/hyprwhspr) ist es für Linux gebaut und unterstützt Wayland und X11. Auch die READMEs von Handy, Murmure und Hex nennen Linux; laut [README von Handy](https://github.com/cjpais/Handy) ist die Wayland-Unterstützung eingeschränkt, und die Texteingabe braucht eventuell Zusatzwerkzeuge wie wtype oder dotool.' },
       { q: 'Brauche ich für lokales Diktieren eine Grafikkarte?', a: 'Nicht unbedingt: Laut [README von Murmure](https://github.com/Kieirra/murmure) läuft es auf der CPU und braucht keine Grafikkarte, und die [README von Handy](https://github.com/cjpais/Handy) nennt sein Parakeet-Modell CPU-optimiert. Bei den übrigen Empfehlungen prüfen Sie die Angaben des Herstellers; PromptQuorum hat keine davon gemessen.' },

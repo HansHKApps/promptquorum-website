@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windowsで使えるオフライン音声入力アプリおすすめ8選｜PCで声から文字を入力',
-  seoTitle: 'Windows向けオフライン音声入力アプリおすすめ8選',
-  metaDescription: 'Windowsの任意のアプリに声で入力できる音声入力アプリ8つを紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。',
-  twitterDescription: 'WindowsのPCにはどの音声入力アプリを入れるべきか。声を別のアプリに入力する8つのアプリを、入手方法、価格、ライセンス別に紹介します。',
-  intro: 'WindowsのPCで声から文字を入力する方法は、ほとんどが次の8つのアプリでカバーできます。{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher}です。このリストはWindowsでの「音声入力」、つまりカーソルのあるアプリにそのまま話しかけて入力するためのものです。録音や動画ファイルをテキストにしたい場合は[Windows向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。末尾の表には、記録にWindowsと書かれたレビュー済みの音声入力アプリ{N}個をすべて載せています。',
+  title: 'Windowsで使えるオフライン音声入力アプリおすすめ9選｜PCで声から文字を入力',
+  seoTitle: 'Windows向けオフライン音声入力アプリおすすめ9選',
+  metaDescription: 'Windowsの任意のアプリに声で入力できる音声入力アプリ9つを紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。',
+  twitterDescription: 'WindowsのPCにはどの音声入力アプリを入れるべきか。声を別のアプリに入力する9つのアプリを、入手方法、価格、ライセンス別に紹介します。',
+  intro: 'WindowsのPCで声から文字を入力する方法は、ほとんどが次の9つのアプリでカバーできます。{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher}、{app:heynixi}です。このリストはWindowsでの「音声入力」、つまりカーソルのあるアプリにそのまま話しかけて入力するためのものです。録音や動画ファイルをテキストにしたい場合は[Windows向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。末尾の表には、記録にWindowsと書かれたレビュー済みの音声入力アプリ{N}個をすべて載せています。',
   audience: 'WindowsのPCで任意のアプリに音声で入力したく、音声モデルを自分のパソコンで動かしたい人',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けオフライン音声入力アプリ',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'WindowsのPC向けに、入手方法と料金体系で選んだ8つの音声入力アプリです。いずれも提供元自身のWindows向けページで確認しています。',
+    one: 'WindowsのPC向けに、入手方法と料金体系で選んだ9つの音声入力アプリです。いずれも提供元自身のWindows向けページで確認しています。',
     plain: '音声入力とは、話した内容がカーソルのあるアプリにそのまま入力される使い方です。ここでの「オフライン」は、モデルを一度ダウンロードしたあと、音声モデルが自分のPC上で動くという意味です。オンラインのサービスも使えるアプリがあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどのPCに無料で：{app:handy}。グラフィックボードなし：{app:murmure}。Windows専用：{app:audiobud}と{app:writher}。',
       'Microsoft Store：{app:talk-dat}。署名付きインストーラー：{app:audiobud}と{app:weesper-neon-flow}。',
       '買い切り：{app:speechpulse}。月・年・買い切りのプラン：{app:weesper-neon-flow}。',
       '無料のオープンソースで単語リスト付き：{app:amical}。',
+      'Windowsで使える、音声コマンド付きの無料の音声入力：{app:heynixi}。',
       '録音や動画ファイルには専用のリストがあります。[Windows向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)を参照してください。',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**借りるのではなく一度だけ払う：**{app:speechpulse}。',
       '**名前や専門用語を自分で登録できる無料アプリ：**{app:amical}または{app:audiobud}。',
       '**音声入力に加え、ローカルのモデルサーバーでメモやリマインダーを使う：**{app:writher}。',
+      '**Windowsで、音声コマンド付きの無料の音声入力（ベータ版）：** {app:heynixi}。',
       '**ほかの端末や用途：**音声入力には[Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Android](/power-local-llm/best-offline-dictation-apps-for-android)それぞれのリストがあり、録音は[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)にあります。',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**WritHerは、MITライセンスの無料Windowsアプリで、zipを展開してWritHer.exeを起動し、ホットキーを押したまま話すと、使っているアプリにテキストが貼り付けられます。** [提供元のサイト](https://getwrither.com)によると、音声認識はモデルを一度ダウンロードしたあとfaster-whisperでローカルに動作します。[README](https://github.com/benmaster82/writher)には、カスタム語彙と、メモやリマインダー向けの任意の音声アシスタントが書かれており、後者にはOllamaなどのローカルのモデルサーバーが必要です。',
       skip: 'セットアップウィザードが欲しい場合は見送ってください。提供元が配布しているのは、好きなフォルダに展開するzipです。音声入力の標準キーはAltGrなので、お使いのキーボード配列で使えるか確認してください。READMEによると、2つのホットキーは設定で変更できます。',
     },
+    {
+      slug: 'heynixi',
+      role: '無料の音声入力と音声コマンド（Windows）',
+      bestFor: '音声コマンド付きの無料の音声入力',
+      why: '**HeyNixiは、WindowsとMacに対応した無料のベータ版音声アシスタントです。右Altキーを押して話すと音声入力でき、アプリを開く、タイマーを設定する、ファイルを探すといった操作もできます。**[提供元のサイト](https://heynixi.app)によると、音声認識と内蔵AIはお使いのコンピューター上で動作し、音声入力は無料で語数の上限がなく、主な機能はセットアップ後にオフラインで使えます。[リリースノート](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)には、Windows版のエージェントはPC上のモデル、自分のAIサーバー、ChatGPTまたはClaudeを使えると書かれています。',
+      skip: 'オープンソースや署名付きインストーラーを求める人には向きません。クローズドソースで[使用許諾契約](https://heynixi.app/eula)があり、提供元はベータ版インストーラーにコード署名がないことを認めているため、WindowsでSmartScreenの警告が表示される場合があります。[プライバシーページ](https://heynixi.app/privacy)によると、1日1回のチェックインが常に行われ、バージョンとシステムが送信されます（IDは含まれません）。',
+    },
   ],
   table: {
-    title: '8つのおすすめの比較',
+    title: '9つのおすすめの比較',
     text: '1行を横に読むとアプリごとの比較、1列を縦に読むと項目ごとの比較ができます。名前をクリックするとPromptQuorumのレビューが開きます。情報と表はディレクトリの記録に基づくもので、PromptQuorumのテスト結果ではありません。',
   },
   how: {
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
       '**まず、どう入手したいかを決めます。** 通常のダウンロード（{app:handy}、{app:amical}）、wingetのコマンド（{app:murmure}）、Microsoft Storeの掲載（{app:talk-dat}）、署名付きインストーラーまたはMSI（{app:audiobud}、{app:weesper-neon-flow}）、zip（{app:writher}）のいずれかです。',
       '**お使いのWindowsのバージョンを提供元のページで確認します。** [MurmureのREADME](https://github.com/Kieirra/murmure)はWindows 10以降、[SpeechPulse](https://speechpulse.com/download/)はWindows 10 64ビット（バージョン1809以降）またはWindows 11、[Weesper Neon Flow](https://weesperneonflow.ai)はWindows 10 ビルド19041以降またはWindows 11、[Talk DAT!](https://www.talkdat.app/download.html)はWindows 10と11としています。',
       '**支払い方法を決めます。** 「価格」の列には無料、フリーミアム、有料が表示されます。SpeechPulseは購入ページで1回限りの購入と説明され、Weesper Neon FlowとTalk DAT!は各サイトによると月額や買い切りのプランもあります。',
-      '**処理がどこで行われるかを確認します。** 「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのアプリはオンラインのサービスも使えます。8つの候補はいずれもローカルと記録されていますが、任意のオンライン機能を持つものもあります。',
+      '**処理がどこで行われるかを確認します。** 「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのアプリはオンラインのサービスも使えます。9つの候補はいずれもローカルと記録されていますが、任意のオンライン機能を持つものもあります。',
       '**最初のモデルのダウンロードを見込んでおきます。** ローカルのアプリの多くは最初の音声入力の前に音声モデルを取得します。オンラインのうちにダウンロードし、そのあとネットワークを切って一度試してください。',
       '**普段使うアプリでショートカットを試します。** 押している間だけ話す方式と切り替え方式はアプリごとに違い、管理者として実行しているアプリには貼り付けがブロックされることがあります。まず自分のエディター、ブラウザー、チャットアプリで試してください。',
     ],
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windowsで使える最良のオフライン音声入力アプリはどれですか。', a: 'ほとんどのWindows PCにはHandyです。無料でMITライセンスで、話した内容を使っているアプリに貼り付けます。グラフィックボードのないPCにはMurmure、Microsoft Storeから入れるならTalk DAT!、一度だけ払うならSpeechPulseが合います。最適な選択は、入手方法、支払い方法、音声入力に使う言語によって変わります。' },
       { q: 'Windowsには音声入力が標準でありますか。オフラインで使えますか。', a: '標準のツールは2つあります。[Microsoftの音声入力のページ](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f)によると、Win + Hで音声入力が始まり、インターネット接続が必要です。[Microsoftの音声アクセスのページ](https://support.microsoft.com/en-us/topic/use-voice-access-to-control-your-pc-author-text-with-your-voice-4dcd23ee-f1b9-4fd1-bacc-862ab611f55d)によると、音声アクセスはインターネットなしで動作し、Windows 11 バージョン22H2以降で利用できます。標準のツールはPromptQuorumのディレクトリに含まれないため、このページではダウンロードして使うアプリを比べています。' },
-      { q: 'これらの音声入力アプリのうち無料なのはどれですか。', a: 'Handy、Murmure、AudioBud、WritHerは無料と記録されています。AmicalとTalk DAT!はフリーミアムです。[Amicalのサイト](https://amical.ai)によるとローカルモデルは無料で、Premiumでクラウド音声入力が加わります。[Talk DAT!のサイト](https://www.talkdat.app)には週ごとの無料の単語枠と、有料の月額プランおよび買い切りプランが載っています。SpeechPulseとWeesper Neon Flowは有料です。制限や任意の有料部分は各レビューで確認してください。' },
+      { q: 'これらの音声入力アプリのうち無料なのはどれですか。', a: 'Handy、Murmure、AudioBud、WritHerは無料と記録されています。AmicalとTalk DAT!はフリーミアムです。[Amicalのサイト](https://amical.ai)によるとローカルモデルは無料で、Premiumでクラウド音声入力が加わります。[Talk DAT!のサイト](https://www.talkdat.app)には週ごとの無料の単語枠と、有料の月額プランおよび買い切りプランが載っています。SpeechPulseとWeesper Neon Flowは有料です。制限や任意の有料部分は各レビューで確認してください。HeyNixiも無料として記録されていますが、ベータ版です。' },
       { q: 'Windowsでオフラインの音声入力にグラフィックボードは必要ですか。', a: '必ずしも必要ではありません。[Murmureのトップページ](https://murmure.app)にはGPUは不要と書かれ、[HandyのREADME](https://github.com/cjpais/Handy)はParakeetモデルをCPU向けに最適化されていると説明し、Whisperは利用可能ならGPUアクセラレーションを使うとしています。[WritHerのREADME](https://github.com/benmaster82/writher)では、設定でCPUかCUDAかを選べます。PromptQuorumはどれも計測していないため、お使いのハードウェアについては提供元のページで確認してください。' },
       { q: '一部のWindowsアプリに音声入力が入力されないのはなぜですか。', a: '多くの場合、原因は管理者として実行しているアプリです。[HandyのREADME](https://github.com/cjpais/Handy)によると、Handyも管理者として実行しない限りそうしたアプリには貼り付けられません。[SpeechPulseのダウンロードページ](https://speechpulse.com/download/)は、管理者として実行中のアプリには入力できない場合があることと、Windows 11のメモ帳ではリアルタイムと入力モードが動かないことを説明しています。[Weesper Neon Flowのサイト](https://weesperneonflow.ai)は、対象アプリの権限や特殊なエディターが挿入に影響することがあると補足しています。' },
       { q: '自分の単語や名前を登録できるアプリはどれですか。', a: '複数のアプリが説明しています。[AudioBudのサイト](https://audiobud.amditis.tech)には登録単語と置換、[Weesper Neon Flowのサイト](https://weesperneonflow.ai)にはカスタム辞書、[AmicalのREADME](https://github.com/amicalhq/amical)には置換付きの語彙、[WritHerのREADME](https://github.com/benmaster82/writher)にはカスタム語彙が書かれています。[Murmureのトップページ](https://murmure.app)はよく使う単語や名前を覚えさせられると説明し、[SpeechPulseのサイト](https://speechpulse.com)は新しい単語の学習に触れています。' },

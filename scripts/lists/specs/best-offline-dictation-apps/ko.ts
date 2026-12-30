@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 8선',
-  seoTitle: '오프라인 받아쓰기 앱 추천 8선: Mac·Windows·스마트폰',
-  metaDescription: '내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 8개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 8개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 8개 앱으로 해결됩니다. {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 9선',
+  seoTitle: '오프라인 받아쓰기 앱 추천 9선: Mac·Windows·스마트폰',
+  metaDescription: '내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 9개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 9개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 9개 앱으로 해결됩니다. {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex}, {app:heynixi}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
   audience: '컴퓨터나 스마트폰의 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 기기에서 실행되기를 원하는 사람',
   readTime: '7분 읽기',
   primaryTerm: '오프라인 받아쓰기 앱',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 받아쓰기 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 받아쓰기 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 데스크톱 앱: {app:handy}(Windows, macOS, Linux).',
       'Mac: {app:voiceink}(1회 결제) 또는 {app:blitztext}(무료, iPhone용 키보드 포함).',
       'Windows: {app:murmure}(그래픽 카드 불필요) 또는 {app:speechpulse}(1회 결제). Linux: {app:hyprwhspr}.',
       '스마트폰: iPhone은 {app:blitztext}, Android는 {app:futo-voice-input}, 둘 다 쓰려면 {app:hex}.',
+      'Windows 또는 Mac에서 음성 명령이 있는 무료 받아쓰기: {app:heynixi}.',
       '녹음과 영상 파일은 다른 용도이며 별도의 목록이 있습니다. [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.',
     ],
   },
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Wayland 또는 X11을 쓰는 Linux:** {app:hyprwhspr}.',
       '**Android 키보드 또는 음성 입력:** {app:futo-voice-input}.',
       '**컴퓨터와 스마트폰에서 같은 앱:** {app:hex}. 다만 Android 버전은 미리보기입니다.',
+      '**Windows 또는 Mac에서 음성 명령이 있는 무료 받아쓰기(베타):** {app:heynixi}.',
       '**한 가지 기기만 쓸 때:** [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Hex는 Mac, Windows, Linux, iPhone, Android에서 쓸 수 있는 무료 MIT 라이선스 푸시투토크 받아쓰기 앱입니다.** [웹사이트](https://anoma.ly/hex)에 따르면 모델을 한 번 내려받은 뒤에는 Parakeet 또는 Whisper 모델로 기기에서 변환하며, 회의 변환도 제공합니다.',
       skip: '완성된 Android 앱이 필요하다면 건너뛰십시오. [웹사이트](https://anoma.ly/hex)는 Android 버전을 미리보기 APK로 표시합니다. 또한 프로젝트의 [보안 문서](https://github.com/anomalyco/hex/blob/main/SECURITY.md)에는 사용자 지정 명령 핸들러가 샌드박스에서 실행되지 않는다고 나와 있으므로 핸들러는 추가하기 전에 동작을 확인하십시오.',
     },
+    {
+      slug: 'heynixi',
+      role: 'Windows와 Mac용 무료 받아쓰기와 음성 명령',
+      bestFor: '음성 명령이 있는 무료 받아쓰기',
+      why: '**HeyNixi는 Windows와 Mac용 무료 베타 음성 비서로, 말한 내용을 활성 입력란에 입력하고 앱 열기, 타이머 설정, 파일 찾기도 할 수 있습니다.** [개발사 사이트](https://heynixi.app)에 따르면 음성 인식과 내장 AI는 내 컴퓨터에서 실행되고, 받아쓰기는 단어 수 제한 없이 무료이며, 주요 기능은 설정 후 오프라인으로 작동합니다.',
+      skip: 'Linux나 스마트폰을 쓰거나 오픈소스 또는 서명된 설치 파일이 필요하면 건너뛰십시오. Windows와 Mac만 지원하고, 비공개 소스이며 [사용권 계약](https://heynixi.app/eula)이 있고, 개발사는 아직 어느 설치 파일에도 코드 서명이 없다고 확인합니다. [개인정보 페이지](https://heynixi.app/privacy)에 따르면 하루 한 번 확인 요청이 항상 실행되어 버전과 시스템을 전송하며 ID는 포함되지 않습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: '오프라인에서 쓸 수 있는 가장 좋은 받아쓰기 앱은 무엇입니까?', a: '컴퓨터를 쓰는 대부분의 사용자에게는 Handy입니다. 무료이고 MIT 라이선스이며 Windows, macOS, Linux에서 실행됩니다. Mac에서 1회 결제를 원하면 VoiceInk, iPhone은 Blitztext, Android는 FUTO Voice Input, Linux는 hyprwhspr입니다. 알맞은 선택은 기기와 무료 앱을 원하는지 1회 결제를 원하는지에 따라 달라집니다.' },
       { q: '받아쓰기와 음성 텍스트 변환은 무엇이 다릅니까?', a: '받아쓰기는 말하는 동안 지금 쓰는 앱에 내용을 입력합니다. 음성 텍스트 변환은 이미 있는 녹음이나 실시간 스트림을 텍스트로 바꿉니다. 둘 다 되는 앱도 많지만, 녹음과 영상 파일은 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.' },
       { q: 'iPhone이나 Android에서 쓸 수 있는 받아쓰기 앱은 무엇입니까?', a: '[제작사 사이트](https://blitztext.de)에 따르면 Blitztext에는 iPhone용 받아쓰기 키보드가 있고, [Hex 웹사이트](https://anoma.ly/hex)에는 iOS와 Android 미리보기 APK가 나와 있습니다. Android에서는 [README](https://github.com/futo-org/voice-input)에 따르면 FUTO Voice Input이 다른 키보드에 음성 텍스트 변환을 더해 줍니다. 마지막 표에는 "플랫폼"에 iOS나 Android가 표시되는 태그 앱이 모두 나와 있습니다.' },
-      { q: '이 받아쓰기 앱 중 무료인 것은 무엇입니까?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input, Hex는 무료로 기록되어 있지만 FUTO Voice Input의 제작사는 일회성 라이선스도 판매합니다. VoiceInk와 SpeechPulse는 1회 결제 유료 앱입니다. 제한과 선택형 유료 기능은 각 앱의 리뷰에서 확인하십시오.' },
+      { q: '이 받아쓰기 앱 중 무료인 것은 무엇입니까?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input, Hex는 무료로 기록되어 있지만 FUTO Voice Input의 제작사는 일회성 라이선스도 판매합니다. VoiceInk와 SpeechPulse는 1회 결제 유료 앱입니다. 제한과 선택형 유료 기능은 각 앱의 리뷰에서 확인하십시오. HeyNixi도 무료로 기록되어 있지만 베타입니다.' },
       { q: '오프라인 받아쓰기에도 인터넷이 필요합니까?', a: '보통 한 번은 필요합니다. 로컬 앱은 처음 쓸 때 음성 모델을 내려받고, 그 뒤에는 연결 없이 받아쓰기가 동작할 수 있습니다. "실행 방식" 열에 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 사용할 수 있습니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 한 번 받아쓰기를 해 보십시오.' },
       { q: 'Linux에서 쓸 수 있는 받아쓰기 앱은 무엇입니까?', a: '[hyprwhspr의 README](https://github.com/goodroot/hyprwhspr)에 따르면 Linux용으로 만들어졌고 Wayland와 X11을 지원합니다. Handy, Murmure, Hex의 README도 Linux를 언급하며, [Handy의 README](https://github.com/cjpais/Handy)에 따르면 Wayland 지원은 제한적이고 텍스트 입력에 wtype이나 dotool 같은 추가 도구가 필요할 수 있습니다.' },
       { q: '로컬 받아쓰기에 그래픽 카드가 필요합니까?', a: '꼭 그렇지는 않습니다. [Murmure의 README](https://github.com/Kieirra/murmure)에 따르면 CPU에서 실행되며 그래픽 카드가 필요 없고, [Handy의 README](https://github.com/cjpais/Handy)는 Parakeet 모델을 CPU에 최적화되어 있다고 설명합니다. 나머지 추천은 제작사 페이지를 확인하십시오. PromptQuorum은 어느 것도 측정하지 않았습니다.' },

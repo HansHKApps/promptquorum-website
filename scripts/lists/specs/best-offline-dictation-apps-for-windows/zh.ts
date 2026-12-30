@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳 Windows 离线语音输入应用：在电脑上用声音打字的8款推荐',
-  seoTitle: 'Windows 离线语音输入应用推荐：8款听写应用',
-  metaDescription: '8款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。',
-  twitterDescription: 'Windows 电脑该装哪款语音输入应用？8款能把语音输入其他应用的应用，按安装方式、价格和许可证对比。',
-  intro: '在 Windows 电脑上用声音打字，主要有8款应用可选：{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical} 和 {app:writher}。本列表只讲 Windows 上的语音输入，也就是对着光标所在的应用直接说话；要把录音或视频文件转成文字，请看 [Windows 转写列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)，其他设备请看 [全设备语音输入列表](/power-local-llm/best-offline-dictation-apps)。末尾的表格列出了目录中记录了 Windows 平台、且有评测的全部 {N} 款语音输入应用。',
+  title: '最佳 Windows 离线语音输入应用：在电脑上用声音打字的9款推荐',
+  seoTitle: 'Windows 离线语音输入应用推荐：9款听写应用',
+  metaDescription: '9款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。',
+  twitterDescription: 'Windows 电脑该装哪款语音输入应用？9款能把语音输入其他应用的应用，按安装方式、价格和许可证对比。',
+  intro: '在 Windows 电脑上用声音打字，主要有9款应用可选：{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher} 和 {app:heynixi}。本列表只讲 Windows 上的语音输入，也就是对着光标所在的应用直接说话；要把录音或视频文件转成文字，请看 [Windows 转写列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)，其他设备请看 [全设备语音输入列表](/power-local-llm/best-offline-dictation-apps)。末尾的表格列出了目录中记录了 Windows 平台、且有评测的全部 {N} 款语音输入应用。',
   audience: '使用 Windows 电脑、想对任意应用语音输入，并且希望语音模型运行在自己电脑上的人',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 离线语音输入应用',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '为 Windows 电脑按安装方式和收费模式挑选的8款语音输入应用，每款都对照了开发者自己的 Windows 页面。',
+    one: '为 Windows 电脑按安装方式和收费模式挑选的9款语音输入应用，每款都对照了开发者自己的 Windows 页面。',
     plain: '语音输入就是你说话，文字直接输入光标所在的应用。这里的“离线”是指语音模型一次性下载后在你自己的电脑上运行；有些应用也能用在线服务，所以请查看“运行方式”一列。',
     items: [
       '大多数电脑可免费使用：{app:handy}。没有独立显卡：{app:murmure}。仅限 Windows：{app:audiobud} 和 {app:writher}。',
       'Microsoft Store：{app:talk-dat}。带签名的安装程序：{app:audiobud} 和 {app:weesper-neon-flow}。',
       '一次买断：{app:speechpulse}。按月、按年或终身方案：{app:weesper-neon-flow}。',
       '免费开源并带词汇表：{app:amical}。',
+      '在 Windows 上带语音命令的免费语音输入：{app:heynixi}。',
       '录音和视频文件有单独的列表，请看 [Windows 转写列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**一次付费，而不是长期租用：**{app:speechpulse}。',
       '**免费并可自建人名和术语表：**{app:amical} 或 {app:audiobud}。',
       '**语音输入加上通过本地模型服务器做笔记和提醒：**{app:writher}。',
+      '**在 Windows 上带语音命令的免费语音输入（测试版）：**{app:heynixi}。',
       '**其他设备或其他任务：**语音输入在 [Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) 和 [Android](/power-local-llm/best-offline-dictation-apps-for-android) 上各有列表，录音转写见 [转写列表](/power-local-llm/best-offline-speech-to-text-apps)。',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**WritHer 是采用 MIT 许可证的免费 Windows 应用：解压 zip，运行 WritHer.exe，按住热键说话，文字就会粘贴到正在使用的应用里。** [开发者网站](https://getwrither.com)称，模型一次性下载后，语音识别用 faster-whisper 在本地运行；[README](https://github.com/benmaster82/writher) 介绍了自定义词汇，以及可选的、用于记笔记和提醒的语音助手，后者需要 Ollama 之类的本地模型服务器。',
       skip: '如果你想要安装向导，请跳过，因为开发者提供的是可解压到任意文件夹的 zip。默认的语音输入键是 AltGr，请对照你的键盘布局确认；README 说明两个热键都可以在设置中更改。',
     },
+    {
+      slug: 'heynixi',
+      role: 'Windows 上的免费语音输入与语音命令',
+      bestFor: '带语音命令的免费语音输入',
+      why: '**HeyNixi 是一款适用于 Windows 和 Mac 的免费测试版语音助手：按下右 Alt 键说话即可听写，还能打开应用、设置计时器和查找文件。**据[开发者网站](https://heynixi.app)，语音识别和内置 AI 都在你的电脑上运行，听写免费且不限字数，主要功能在设置完成后可离线使用。[版本说明](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)称，Windows 版智能体可使用电脑上的模型、你自己的 AI 服务器、ChatGPT 或 Claude。',
+      skip: '如果你想要开源软件或已签名的安装程序，就不要选它：它是闭源软件，附有[许可协议](https://heynixi.app/eula)，开发者确认测试版安装程序没有代码签名，因此 Windows 可能弹出 SmartScreen 警告。[隐私页面](https://heynixi.app/privacy)称，应用每天都会进行一次检查，发送版本和系统信息，不含用户 ID。',
+    },
   ],
   table: {
-    title: '8款推荐对比',
+    title: '9款推荐对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。信息和表格来自目录记录，而不是 PromptQuorum 的测试。',
   },
   how: {
@@ -116,7 +125,7 @@ export const copy: ListCopy = {
       '**先想好怎么安装。** 推荐的应用分别使用普通下载（{app:handy}、{app:amical}）、winget 命令（{app:murmure}）、Microsoft Store 页面（{app:talk-dat}）、带签名的安装程序或 MSI（{app:audiobud}、{app:weesper-neon-flow}）和 zip（{app:writher}）。',
       '**到开发者页面核对你的 Windows 版本。** [Murmure 的 README](https://github.com/Kieirra/murmure) 写的是 Windows 10 或更高版本，[SpeechPulse](https://speechpulse.com/download/) 写的是 Windows 10 64 位（1809 或更高版本）或 Windows 11，[Weesper Neon Flow](https://weesperneonflow.ai) 写的是 Windows 10 build 19041 或更高版本，或 Windows 11，[Talk DAT!](https://www.talkdat.app/download.html) 写的是 Windows 10 和 11。',
       '**决定怎么付费。** “价格”一列显示免费、免费增值或付费；SpeechPulse 在购买页面被描述为一次性购买，而 Weesper Neon Flow 和 Talk DAT! 据各自网站还提供月付或终身方案。',
-      '**确认处理发生在哪里。** “运行方式”一列显示本地或混合，混合型应用也可以使用在线服务；这8款推荐都记录为本地，其中一些仍提供可选的在线功能。',
+      '**确认处理发生在哪里。** “运行方式”一列显示本地或混合，混合型应用也可以使用在线服务；这9款推荐都记录为本地，其中一些仍提供可选的在线功能。',
       '**为第一次下载模型留出时间。** 大多数本地应用会在第一次语音输入前获取语音模型，请联网时下载，再断网试一次。',
       '**在你真正使用的应用里试试快捷键。** 按住说话和点按切换的快捷键因应用而异，以管理员身份运行的应用可能会拦截粘贴的文字，所以请先在自己的编辑器、浏览器和聊天应用里试一试。',
     ],
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows 上最好的离线语音输入应用是哪款？', a: '对大多数 Windows 电脑来说是 Handy：免费、采用 MIT 许可证，会把你说的话粘贴到正在使用的应用里。没有独立显卡选 Murmure，想从 Microsoft Store 安装选 Talk DAT!，想一次买断选 SpeechPulse。最合适的选择取决于你想怎么安装、怎么付费，以及你用哪种语言输入。' },
       { q: 'Windows 有自带的语音输入吗？能离线使用吗？', a: '有两个工具。据 [Microsoft 的语音键入页面](https://support.microsoft.com/en-us/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc-fec94565-c4bd-329d-e59a-af033fa5689f)，按 Win + H 开始语音键入，需要联网；据 [Microsoft 的语音访问页面](https://support.microsoft.com/en-us/topic/use-voice-access-to-control-your-pc-author-text-with-your-voice-4dcd23ee-f1b9-4fd1-bacc-862ab611f55d)，语音访问不联网也能使用，适用于 Windows 11 22H2 及更高版本。自带工具不在 PromptQuorum 目录中，所以本页比较的是可下载的应用。' },
-      { q: '这些语音输入应用哪些是免费的？', a: 'Handy、Murmure、AudioBud 和 WritHer 记录为免费。Amical 和 Talk DAT! 是免费增值：据 [Amical 的网站](https://amical.ai)，本地模型免费，Premium 增加云端语音输入；[Talk DAT! 的网站](https://www.talkdat.app)介绍了每周免费字数额度，以及付费的月付和终身方案。SpeechPulse 和 Weesper Neon Flow 是付费的；限制和可选的付费部分请看各自的评测。' },
+      { q: '这些语音输入应用哪些是免费的？', a: 'Handy、Murmure、AudioBud 和 WritHer 记录为免费。Amical 和 Talk DAT! 是免费增值：据 [Amical 的网站](https://amical.ai)，本地模型免费，Premium 增加云端语音输入；[Talk DAT! 的网站](https://www.talkdat.app)介绍了每周免费字数额度，以及付费的月付和终身方案。SpeechPulse 和 Weesper Neon Flow 是付费的；限制和可选的付费部分请看各自的评测。HeyNixi 也记录为免费，但它是测试版。' },
       { q: 'Windows 上离线语音输入需要独立显卡吗？', a: '不一定。据 [Murmure 的首页](https://murmure.app)，不需要 GPU；[Handy 的 README](https://github.com/cjpais/Handy) 称其 Parakeet 模型针对 CPU 优化，并说 Whisper 在有 GPU 加速时会使用它；在 [WritHer 的 README](https://github.com/benmaster82/writher) 里，你可以在设置中选择 CPU 或 CUDA。PromptQuorum 没有测评其中任何一款，所以请到开发者页面核对你的硬件。' },
       { q: '为什么语音输入在某些 Windows 应用里打不出字？', a: '常见原因是该应用以管理员身份运行。据 [Handy 的 README](https://github.com/cjpais/Handy)，除非 Handy 也以管理员身份运行，否则无法向这类应用粘贴文字；[SpeechPulse 的下载页面](https://speechpulse.com/download/)说它可能无法向以管理员身份运行的应用输入，并说其实时模式和输入模式在 Windows 11 的记事本中不起作用。[Weesper Neon Flow 的网站](https://weesperneonflow.ai)补充说，目标应用的权限或少见的编辑器可能影响文字插入。' },
       { q: '这些应用中哪些可以加入我自己的词或人名？', a: '有几款提到了这一点：[AudioBud 的网站](https://audiobud.amditis.tech)列出自定义词和替换，[Weesper Neon Flow 的网站](https://weesperneonflow.ai)列出自定义词典，[Amical 的 README](https://github.com/amicalhq/amical) 介绍带替换功能的词汇表，[WritHer 的 README](https://github.com/benmaster82/writher) 介绍自定义词汇。[Murmure 的首页](https://murmure.app)说可以让它记住你最常用的词和人名，[SpeechPulse 的网站](https://speechpulse.com)提到可以训练新词。' },

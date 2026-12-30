@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "Same app on every device"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "Free dictation with voice commands"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "Dieselbe App auf jedem Gerät"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "Kostenlos diktieren mit Sprachbefehlen"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "La même application partout"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "Dictée gratuite avec commandes vocales"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "どの端末でも同じアプリ"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "音声コマンド付きの無料の音声入力"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "所有设备上同一个应用"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "带语音命令的免费语音输入"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "La misma app en todos los dispositivos"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "Dictado gratis con comandos de voz"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "O mesmo app em todos os dispositivos"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "Ditado grátis com comandos de voz"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "التطبيق نفسه على كل جهاز"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "إملاء مجاني مع أوامر صوتية"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "hex",
       "bestFor": "모든 기기에서 같은 앱"
+    },
+    {
+      "slug": "heynixi",
+      "bestFor": "음성 명령이 있는 무료 받아쓰기"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone`,
+    title: `Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone`,
     seoTitle: `Best Offline Dictation Apps for Mac, Windows and Phone`,
-    intro: `Eight apps cover the main ways to type by voice on your own device: ${reviewLink('handy', 'en')}, ${reviewLink('voiceink', 'en')}, ${reviewLink('murmure', 'en')}, ${reviewLink('speechpulse', 'en')}, ${reviewLink('hyprwhspr', 'en')}, ${reviewLink('blitztext', 'en')}, ${reviewLink('futo-voice-input', 'en')} and ${reviewLink('hex', 'en')}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged dictation.`,
-    metaDescription: `Eight dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.`,
-    twitterDescription: `Which dictation app should you pick? Eight apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.`,
+    intro: `Nine apps cover the main ways to type by voice on your own device: ${reviewLink('handy', 'en')}, ${reviewLink('voiceink', 'en')}, ${reviewLink('murmure', 'en')}, ${reviewLink('speechpulse', 'en')}, ${reviewLink('hyprwhspr', 'en')}, ${reviewLink('blitztext', 'en')}, ${reviewLink('futo-voice-input', 'en')}, ${reviewLink('hex', 'en')} and ${reviewLink('heynixi', 'en')}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged dictation.`,
+    metaDescription: `Nine dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.`,
+    twitterDescription: `Which dictation app should you pick? Nine apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.`,
     audience: `People who want to dictate into any app on a computer or phone and prefer a speech model that runs on their own device`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: Free Mac and iPhone App With a Dictation Keyboard`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: Android Voice Input for Other Keyboards`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: One App on Desktop and Phones`, anchor: 'pick-hex' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Free Dictation Plus Voice Commands on Windows and Mac`, anchor: 'pick-heynixi' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Device, Price and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Dictation Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own computer or phone instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.` },
         ],
         items: [
@@ -531,6 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac: ${reviewLink('voiceink', 'en')} (one-time price) or ${reviewLink('blitztext', 'en')} (free, with an iPhone keyboard).`,
           `Windows: ${reviewLink('murmure', 'en')} (no graphics card needed) or ${reviewLink('speechpulse', 'en')} (one-time price). Linux: ${reviewLink('hyprwhspr', 'en')}.`,
           `Phones: ${reviewLink('blitztext', 'en')} on iPhone, ${reviewLink('futo-voice-input', 'en')} on Android, ${reviewLink('hex', 'en')} on both.`,
+          `Free dictation with voice commands on Windows or Mac: ${reviewLink('heynixi', 'en')}.`,
           `Recordings and video files are a different job and have their own list: see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -545,6 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Linux on Wayland or X11:** ${reviewLink('hyprwhspr', 'en')}.`,
           `**Android keyboard or voice input:** ${reviewLink('futo-voice-input', 'en')}.`,
           `**The same app on computer and phone:** ${reviewLink('hex', 'en')}, whose Android build is a preview.`,
+          `**Free dictation plus voice commands on Windows or Mac, in beta:** ${reviewLink('heynixi', 'en')}.`,
           `**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).`,
         ],
       },
@@ -620,9 +659,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a finished Android app, because [its website](https://anoma.ly/hex) lists the Android build as a preview APK. Its project [security file](https://github.com/anomalyco/hex/blob/main/SECURITY.md) also says custom command handlers are not sandboxed, so check what a handler does before you add it.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Free Dictation Plus Voice Commands on Windows and Mac`,
+        content: [
+          `**HeyNixi is a free beta voice assistant for Windows and Mac that types what you say into the focused field and can also open apps, set timers and find files.** According to [the maker’s site](https://heynixi.app), speech recognition and the built-in AI run on your computer, dictation is free with no word limit, and core features work offline after setup.`,
+          `${factsLine('heynixi', 'en', LABELS.en)}`,
+          `Skip it if you use Linux or a phone, or want open source or a signed installer: it covers Windows and Mac only, is closed source with a [licence agreement](https://heynixi.app/eula), and the maker confirms neither installer is code-signed yet. The [privacy page](https://heynixi.app/privacy) says a daily check-in always runs and sends the version and system, with no ID.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -672,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `What is the best offline dictation app?`, a: `For most people on a computer, Handy: it is free, MIT-licensed and runs on Windows, macOS and Linux. On a Mac with a one-time price, VoiceInk; on an iPhone, Blitztext; on Android, FUTO Voice Input; on Linux, hyprwhspr. The right pick depends on your device and on whether you want a free app or a one-time purchase.` },
           { q: `What is the difference between dictation and speech-to-text?`, a: `Dictation types what you say into whatever app you are using, as you speak. Speech-to-text turns an existing recording or a live stream into a transcript. Many apps do both, so for recordings and video files see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).` },
           { q: `Which dictation apps work on an iPhone or an Android phone?`, a: `According to [the maker’s site](https://blitztext.de), Blitztext has an iPhone dictation keyboard, and [Hex’s website](https://anoma.ly/hex) lists iOS and an Android preview APK. On Android, FUTO Voice Input adds speech-to-text to other keyboards, according to its [README](https://github.com/futo-org/voice-input). The table at the end lists every tagged app that shows iOS or Android under Platforms.` },
-          { q: `Which of these dictation apps are free?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input and Hex are listed as free, although the maker of FUTO Voice Input also sells a one-time licence. VoiceInk and SpeechPulse are paid with a one-time price. Check each review for limits and optional paid parts.` },
+          { q: `Which of these dictation apps are free?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input and Hex are listed as free, although the maker of FUTO Voice Input also sells a one-time licence. VoiceInk and SpeechPulse are paid with a one-time price. Check each review for limits and optional paid parts. HeyNixi is also listed as free; it is a beta.` },
           { q: `Does offline dictation need the internet at all?`, a: `Usually once: local apps download a speech model on first use, and after that dictation can run without a connection. The Runs column shows Local or Hybrid, and a Hybrid app can also use online services. To check your own setup, switch the network off after the download and dictate once.` },
           { q: `Which dictation apps work on Linux?`, a: `The [hyprwhspr README](https://github.com/goodroot/hyprwhspr) says it is built for Linux and supports Wayland and X11. The READMEs of Handy, Murmure and Hex also list Linux; [Handy’s README](https://github.com/cjpais/Handy) says Wayland support is limited and text input may need extra tools such as wtype or dotool.` },
           { q: `Do I need a graphics card for local dictation?`, a: `Not necessarily: [Murmure’s README](https://github.com/Kieirra/murmure) says it runs on the CPU and needs no graphics card, and [Handy’s README](https://github.com/cjpais/Handy) calls its Parakeet model CPU-optimized. For the other picks, check the maker’s page; PromptQuorum did not benchmark any of them.` },
@@ -704,8 +752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone`,
-      description: `Eight dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.`,
+      headline: `Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone`,
+      description: `Nine dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -725,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -737,11 +785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste Offline-Diktier-Apps: 8 Empfehlungen für Mac, Windows, Linux und Smartphone`,
+    title: `Beste Offline-Diktier-Apps: 9 Empfehlungen für Mac, Windows, Linux und Smartphone`,
     seoTitle: `Beste Diktier-Apps offline für Mac, Windows und Smartphone`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: ${reviewLink('handy', 'de')}, ${reviewLink('voiceink', 'de')}, ${reviewLink('murmure', 'de')}, ${reviewLink('speechpulse', 'de')}, ${reviewLink('hyprwhspr', 'de')}, ${reviewLink('blitztext', 'de')}, ${reviewLink('futo-voice-input', 'de')} und ${reviewLink('hex', 'de')}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Diktat auf.`,
-    metaDescription: `Acht Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
-    twitterDescription: `Welche Diktier-App passt zu Ihnen? Acht Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: ${reviewLink('handy', 'de')}, ${reviewLink('voiceink', 'de')}, ${reviewLink('murmure', 'de')}, ${reviewLink('speechpulse', 'de')}, ${reviewLink('hyprwhspr', 'de')}, ${reviewLink('blitztext', 'de')}, ${reviewLink('futo-voice-input', 'de')}, ${reviewLink('hex', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Diktat auf.`,
+    metaDescription: `Neun Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
+    twitterDescription: `Welche Diktier-App passt zu Ihnen? Neun Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die in jede App auf Computer oder Smartphone diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Gerät läuft`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -783,7 +831,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: Kostenlose Mac- und iPhone-App mit Diktier-Tastatur`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: Android-Spracheingabe für andere Tastaturen`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: Eine App für Desktop und Smartphone`, anchor: 'pick-hex' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Kostenloses Diktieren plus Sprachbefehle unter Windows und Mac`, anchor: 'pick-heynixi' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Gerät, Preis und Ausführungsort wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Diktier-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -798,7 +847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -806,6 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac: ${reviewLink('voiceink', 'de')} (Einmalpreis) oder ${reviewLink('blitztext', 'de')} (kostenlos, mit iPhone-Tastatur).`,
           `Windows: ${reviewLink('murmure', 'de')} (keine Grafikkarte nötig) oder ${reviewLink('speechpulse', 'de')} (Einmalpreis). Linux: ${reviewLink('hyprwhspr', 'de')}.`,
           `Smartphones: ${reviewLink('blitztext', 'de')} auf dem iPhone, ${reviewLink('futo-voice-input', 'de')} unter Android, ${reviewLink('hex', 'de')} auf beiden.`,
+          `Kostenlos diktieren mit Sprachbefehlen unter Windows oder Mac: ${reviewLink('heynixi', 'de')}.`,
           `Aufnahmen und Videodateien sind eine andere Aufgabe und haben eine eigene Liste: siehe die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -820,6 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Linux mit Wayland oder X11:** ${reviewLink('hyprwhspr', 'de')}.`,
           `**Android-Tastatur oder Spracheingabe:** ${reviewLink('futo-voice-input', 'de')}.`,
           `**Dieselbe App auf Computer und Smartphone:** ${reviewLink('hex', 'de')}, deren Android-Version eine Vorschau ist.`,
+          `**Kostenloses Diktieren plus Sprachbefehle unter Windows oder Mac, in der Beta:** ${reviewLink('heynixi', 'de')}.`,
           `**Nur ein bestimmtes Gerät:** Für [Android](/de/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/de/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/de/power-local-llm/best-offline-dictation-apps-for-mac) und [Windows](/de/power-local-llm/best-offline-dictation-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
@@ -895,9 +946,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine fertige Android-App wollen, denn die [Website](https://anoma.ly/hex) führt die Android-Version als Vorschau-APK. Außerdem sagt die [Sicherheitsdatei](https://github.com/anomalyco/hex/blob/main/SECURITY.md) des Projekts, dass eigene Befehlshandler nicht in einer Sandbox laufen; prüfen Sie jeden Handler, bevor Sie ihn hinzufügen.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Kostenloses Diktieren plus Sprachbefehle unter Windows und Mac`,
+        content: [
+          `**HeyNixi ist ein kostenloser Sprachassistent in der Betaphase für Windows und Mac, der Gesprochenes in das aktive Feld tippt und auch Apps öffnen, Timer stellen und Dateien suchen kann.** Laut [Website des Herstellers](https://heynixi.app) laufen Spracherkennung und die integrierte KI auf Ihrem Computer, das Diktieren ist kostenlos und ohne Wortlimit, und die Kernfunktionen arbeiten nach der Einrichtung offline.`,
+          `${factsLine('heynixi', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Linux oder ein Smartphone nutzen oder Open Source oder ein signiertes Installationsprogramm wollen: Sie deckt nur Windows und Mac ab, ist Closed Source mit einer [Lizenzvereinbarung](https://heynixi.app/eula), und der Hersteller bestätigt, dass noch kein Installationsprogramm codesigniert ist. Laut [Datenschutzseite](https://heynixi.app/privacy) läuft immer eine tägliche Abfrage, die Version und System übermittelt, ohne Kennung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -947,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche ist die beste Offline-Diktier-App?`, a: `Für die meisten Menschen am Computer ist es Handy: kostenlos, MIT-lizenziert und für Windows, macOS und Linux verfügbar. Auf dem Mac mit Einmalpreis ist es VoiceInk, auf dem iPhone Blitztext, unter Android FUTO Voice Input und unter Linux hyprwhspr. Die richtige Wahl hängt vom Gerät ab und davon, ob Sie eine kostenlose App oder einen Einmalkauf möchten.` },
           { q: `Was ist der Unterschied zwischen Diktat und Speech-to-Text?`, a: `Diktat tippt das Gesagte während des Sprechens in die App, die Sie gerade benutzen. Speech-to-Text verwandelt eine vorhandene Aufnahme oder einen Live-Strom in ein Transkript. Viele Apps können beides; für Aufnahmen und Videodateien sehen Sie in die [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).` },
           { q: `Welche Diktier-Apps laufen auf dem iPhone oder auf Android?`, a: `Laut [Website des Herstellers](https://blitztext.de) hat Blitztext eine Diktier-Tastatur für das iPhone, und die [Website von Hex](https://anoma.ly/hex) nennt iOS sowie eine Android-Vorschau als APK. Unter Android bringt FUTO Voice Input laut [README](https://github.com/futo-org/voice-input) Spracheingabe in andere Tastaturen. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS oder Android nennt.` },
-          { q: `Welche dieser Diktier-Apps sind kostenlos?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input und Hex sind als kostenlos eingetragen, wobei der Hersteller von FUTO Voice Input zusätzlich eine Lizenz zum einmaligen Kauf anbietet. VoiceInk und SpeechPulse sind kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt.` },
+          { q: `Welche dieser Diktier-Apps sind kostenlos?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input und Hex sind als kostenlos eingetragen, wobei der Hersteller von FUTO Voice Input zusätzlich eine Lizenz zum einmaligen Kauf anbietet. VoiceInk und SpeechPulse sind kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. HeyNixi ist ebenfalls als kostenlos eingetragen; es ist eine Beta.` },
           { q: `Braucht Offline-Diktieren überhaupt Internet?`, a: `Meist einmal: Lokale Apps laden beim ersten Start ein Sprachmodell herunter, danach kann das Diktieren ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und diktieren Sie einmal.` },
           { q: `Welche Diktier-Apps laufen unter Linux?`, a: `Laut [README von hyprwhspr](https://github.com/goodroot/hyprwhspr) ist es für Linux gebaut und unterstützt Wayland und X11. Auch die READMEs von Handy, Murmure und Hex nennen Linux; laut [README von Handy](https://github.com/cjpais/Handy) ist die Wayland-Unterstützung eingeschränkt, und die Texteingabe braucht eventuell Zusatzwerkzeuge wie wtype oder dotool.` },
           { q: `Brauche ich für lokales Diktieren eine Grafikkarte?`, a: `Nicht unbedingt: Laut [README von Murmure](https://github.com/Kieirra/murmure) läuft es auf der CPU und braucht keine Grafikkarte, und die [README von Handy](https://github.com/cjpais/Handy) nennt sein Parakeet-Modell CPU-optimiert. Bei den übrigen Empfehlungen prüfen Sie die Angaben des Herstellers; PromptQuorum hat keine davon gemessen.` },
@@ -979,8 +1039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste Offline-Diktier-Apps: 8 Empfehlungen für Mac, Windows, Linux und Smartphone`,
-      description: `Acht Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
+      headline: `Beste Offline-Diktier-Apps: 9 Empfehlungen für Mac, Windows, Linux und Smartphone`,
+      description: `Neun Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1000,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps: 8 Empfehlungen für Mac, Windows, Linux und Smartphone`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps: 9 Empfehlungen für Mac, Windows, Linux und Smartphone`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1012,11 +1072,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de dictée vocale hors ligne : 8 choix pour Mac, Windows, Linux et mobile`,
+    title: `Meilleures applications de dictée vocale hors ligne : 9 choix pour Mac, Windows, Linux et mobile`,
     seoTitle: `Meilleures applications de dictée vocale hors ligne`,
-    intro: `Huit applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : ${reviewLink('handy', 'fr')}, ${reviewLink('voiceink', 'fr')}, ${reviewLink('murmure', 'fr')}, ${reviewLink('speechpulse', 'fr')}, ${reviewLink('hyprwhspr', 'fr')}, ${reviewLink('blitztext', 'fr')}, ${reviewLink('futo-voice-input', 'fr')} et ${reviewLink('hex', 'fr')}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications étiquetées dictée.`,
-    metaDescription: `Huit applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
-    twitterDescription: `Quelle application de dictée vocale choisir ? Huit applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.`,
+    intro: `Neuf applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : ${reviewLink('handy', 'fr')}, ${reviewLink('voiceink', 'fr')}, ${reviewLink('murmure', 'fr')}, ${reviewLink('speechpulse', 'fr')}, ${reviewLink('hyprwhspr', 'fr')}, ${reviewLink('blitztext', 'fr')}, ${reviewLink('futo-voice-input', 'fr')}, ${reviewLink('hex', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications étiquetées dictée.`,
+    metaDescription: `Neuf applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
+    twitterDescription: `Quelle application de dictée vocale choisir ? Neuf applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.`,
     audience: `Les personnes qui veulent dicter dans n’importe quelle appli sur ordinateur ou téléphone et préfèrent un modèle vocal qui tourne sur leur propre appareil`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1058,7 +1118,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: application gratuite Mac et iPhone avec clavier de dictée`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: saisie vocale Android pour d’autres claviers`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: une seule application sur ordinateur et téléphone`, anchor: 'pick-hex' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Dictée gratuite et commandes vocales sous Windows et Mac`, anchor: 'pick-heynixi' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon l’appareil, le prix et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de dictée du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1073,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.` },
+          { type: 'one-sentence', text: `Neuf applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.` },
           { type: 'plain-terms', text: `Dicter, c’est parler et voir le texte saisi dans l’application que vous utilisez. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer votre voix à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».` },
         ],
         items: [
@@ -1081,6 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac : ${reviewLink('voiceink', 'fr')} (prix unique) ou ${reviewLink('blitztext', 'fr')} (gratuite, avec un clavier iPhone).`,
           `Windows : ${reviewLink('murmure', 'fr')} (aucune carte graphique nécessaire) ou ${reviewLink('speechpulse', 'fr')} (prix unique). Linux : ${reviewLink('hyprwhspr', 'fr')}.`,
           `Téléphones : ${reviewLink('blitztext', 'fr')} sur iPhone, ${reviewLink('futo-voice-input', 'fr')} sous Android, ${reviewLink('hex', 'fr')} sur les deux.`,
+          `Dictée gratuite avec commandes vocales sous Windows ou Mac : ${reviewLink('heynixi', 'fr')}.`,
           `Les enregistrements et les fichiers vidéo sont un autre usage et ont leur propre liste : voir la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -1095,6 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Linux avec Wayland ou X11 :** ${reviewLink('hyprwhspr', 'fr')}.`,
           `**Clavier ou saisie vocale Android :** ${reviewLink('futo-voice-input', 'fr')}.`,
           `**La même application sur ordinateur et téléphone :** ${reviewLink('hex', 'fr')}, dont la version Android est un aperçu.`,
+          `**Dictée gratuite et commandes vocales sous Windows ou Mac, en bêta :** ${reviewLink('heynixi', 'fr')}.`,
           `**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/fr/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/fr/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/fr/power-local-llm/best-offline-dictation-apps-for-mac) et [Windows](/fr/power-local-llm/best-offline-dictation-apps-for-windows).`,
         ],
       },
@@ -1170,9 +1233,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une application Android aboutie, car [son site](https://anoma.ly/hex) présente la version Android comme un APK d’aperçu. Le [fichier de sécurité](https://github.com/anomalyco/hex/blob/main/SECURITY.md) du projet précise aussi que les gestionnaires de commandes personnalisés ne sont pas isolés dans un bac à sable ; vérifiez ce que fait un gestionnaire avant de l’ajouter.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Dictée gratuite et commandes vocales sous Windows et Mac`,
+        content: [
+          `**HeyNixi est un assistant vocal gratuit en version bêta pour Windows et Mac, qui saisit ce que vous dites dans le champ actif et peut aussi ouvrir des applications, régler des minuteurs et chercher des fichiers.** Selon [le site du développeur](https://heynixi.app), la reconnaissance vocale et l’IA intégrée fonctionnent sur votre ordinateur, la dictée est gratuite et sans limite de mots, et les fonctions principales marchent hors ligne après la configuration.`,
+          `${factsLine('heynixi', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous utilisez Linux ou un téléphone, ou voulez du code ouvert ou un installateur signé : elle ne couvre que Windows et Mac, est à code fermé avec un [contrat de licence](https://heynixi.app/eula), et le développeur confirme qu’aucun installateur n’est encore signé. La [page de confidentialité](https://heynixi.app/privacy) indique qu’une vérification quotidienne s’exécute toujours et envoie la version et le système, sans identifiant.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1222,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quelle est la meilleure application de dictée vocale hors ligne ?`, a: `Pour la plupart des gens sur ordinateur, Handy : gratuite, sous licence MIT, disponible sur Windows, macOS et Linux. Sur Mac à prix unique, VoiceInk ; sur iPhone, Blitztext ; sous Android, FUTO Voice Input ; sous Linux, hyprwhspr. Le bon choix dépend de votre appareil et de votre préférence entre application gratuite et achat unique.` },
           { q: `Quelle différence entre dictée et reconnaissance vocale de fichiers ?`, a: `La dictée tape ce que vous dites, au fil de la parole, dans l’application que vous utilisez. La transcription transforme un enregistrement existant ou un flux en direct en texte. Beaucoup d’applications font les deux ; pour les enregistrements et les fichiers vidéo, voir la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps).` },
           { q: `Quelles applications de dictée fonctionnent sur iPhone ou Android ?`, a: `Selon [le site de l’éditeur](https://blitztext.de), Blitztext propose un clavier de dictée pour iPhone, et [le site de Hex](https://anoma.ly/hex) cite iOS et un APK Android en aperçu. Sous Android, FUTO Voice Input ajoute la saisie vocale à d’autres claviers, selon son [README](https://github.com/futo-org/voice-input). Le tableau final recense chaque application étiquetée qui indique iOS ou Android sous « Plateformes ».` },
-          { q: `Lesquelles de ces applications de dictée sont gratuites ?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input et Hex sont indiquées comme gratuites, bien que l’éditeur de FUTO Voice Input vende aussi une licence unique. VoiceInk et SpeechPulse sont payantes, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes.` },
+          { q: `Lesquelles de ces applications de dictée sont gratuites ?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input et Hex sont indiquées comme gratuites, bien que l’éditeur de FUTO Voice Input vende aussi une licence unique. VoiceInk et SpeechPulse sont payantes, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes. HeyNixi est aussi classée comme gratuite ; c’est une bêta.` },
           { q: `La dictée hors ligne a-t-elle besoin d’internet ?`, a: `En général une fois : les applications locales téléchargent un modèle vocal au premier lancement, puis la dictée peut fonctionner sans connexion. La colonne « Exécution » indique Local ou Hybride, et une application hybride peut aussi utiliser des services en ligne. Pour vérifier votre propre installation, coupez le réseau après le téléchargement et dictez une fois.` },
           { q: `Quelles applications de dictée fonctionnent sous Linux ?`, a: `Selon le [README de hyprwhspr](https://github.com/goodroot/hyprwhspr), il est conçu pour Linux et prend en charge Wayland et X11. Les README de Handy, Murmure et Hex citent aussi Linux ; selon le [README de Handy](https://github.com/cjpais/Handy), la prise en charge de Wayland est limitée et la saisie du texte peut exiger des outils supplémentaires comme wtype ou dotool.` },
           { q: `Faut-il une carte graphique pour dicter en local ?`, a: `Pas forcément : selon le [README de Murmure](https://github.com/Kieirra/murmure), il tourne sur le processeur et n’exige aucune carte graphique, et le [README de Handy](https://github.com/cjpais/Handy) décrit son modèle Parakeet comme optimisé pour le processeur. Pour les autres choix, consultez la page de l’éditeur ; PromptQuorum n’en a mesuré aucun.` },
@@ -1254,8 +1326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de dictée vocale hors ligne : 8 choix pour Mac, Windows, Linux et mobile`,
-      description: `Huit applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
+      headline: `Meilleures applications de dictée vocale hors ligne : 9 choix pour Mac, Windows, Linux et mobile`,
+      description: `Neuf applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1275,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne : 8 choix pour Mac, Windows, Linux et mobile`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne : 9 choix pour Mac, Windows, Linux et mobile`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1287,11 +1359,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `オフラインで使える音声入力アプリおすすめ8選｜Mac・Windows・Linux・スマホ`,
-    seoTitle: `オフライン音声入力アプリおすすめ8選｜Mac・Win・スマホ`,
-    intro: `自分の端末で声から文字を入力する方法は、ほとんどが次の8つのアプリでカバーできます。${reviewLink('handy', 'ja')}、${reviewLink('voiceink', 'ja')}、${reviewLink('murmure', 'ja')}、${reviewLink('speechpulse', 'ja')}、${reviewLink('hyprwhspr', 'ja')}、${reviewLink('blitztext', 'ja')}、${reviewLink('futo-voice-input', 'ja')}、${reviewLink('hex', 'ja')}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた${N}個のアプリをすべて載せています。`,
-    metaDescription: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ8つを紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
-    twitterDescription: `どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える8つのアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `オフラインで使える音声入力アプリおすすめ9選｜Mac・Windows・Linux・スマホ`,
+    seoTitle: `オフライン音声入力アプリおすすめ9選｜Mac・Win・スマホ`,
+    intro: `自分の端末で声から文字を入力する方法は、ほとんどが次の9つのアプリでカバーできます。${reviewLink('handy', 'ja')}、${reviewLink('voiceink', 'ja')}、${reviewLink('murmure', 'ja')}、${reviewLink('speechpulse', 'ja')}、${reviewLink('hyprwhspr', 'ja')}、${reviewLink('blitztext', 'ja')}、${reviewLink('futo-voice-input', 'ja')}、${reviewLink('hex', 'ja')}、${reviewLink('heynixi', 'ja')}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた${N}個のアプリをすべて載せています。`,
+    metaDescription: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ9つを紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
+    twitterDescription: `どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える9つのアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `パソコンやスマートフォンの任意のアプリに音声で入力したく、音声モデルを自分の端末で動かしたい人`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1333,7 +1405,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: 音声入力キーボード付きの無料MacとiPhoneのアプリ`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: 他のキーボードで使えるAndroidの音声入力`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: パソコンとスマートフォンで同じ1つのアプリ`, anchor: 'pick-hex' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: 無料の音声入力と音声コマンド（WindowsとMac）`, anchor: 'pick-heynixi' },
+      { label: `9つの候補の比較`, anchor: 'picks-table' },
       { label: `端末、価格、処理の場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の音声入力アプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1348,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `端末と用途別に選んだ8つの音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `端末と用途別に選んだ9つの音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1356,6 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac：${reviewLink('voiceink', 'ja')}（買い切り）または${reviewLink('blitztext', 'ja')}（無料、iPhone用キーボード付き）。`,
           `Windows：${reviewLink('murmure', 'ja')}（グラフィックボード不要）または${reviewLink('speechpulse', 'ja')}（買い切り）。Linux：${reviewLink('hyprwhspr', 'ja')}。`,
           `スマートフォン：iPhoneは${reviewLink('blitztext', 'ja')}、Androidは${reviewLink('futo-voice-input', 'ja')}、両方なら${reviewLink('hex', 'ja')}。`,
+          `WindowsまたはMacで使える、音声コマンド付きの無料の音声入力：${reviewLink('heynixi', 'ja')}。`,
           `録音や動画ファイルの文字起こしは別の用途で、専用のリストがあります。[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)を参照してください。`,
         ],
       },
@@ -1370,6 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**WaylandまたはX11のLinux：**${reviewLink('hyprwhspr', 'ja')}。`,
           `**Androidのキーボードや音声入力：**${reviewLink('futo-voice-input', 'ja')}。`,
           `**パソコンとスマートフォンで同じアプリ：**${reviewLink('hex', 'ja')}。ただしAndroid版はプレビューです。`,
+          `**WindowsまたはMacで、音声コマンド付きの無料の音声入力（ベータ版）：** ${reviewLink('heynixi', 'ja')}。`,
           `**特定の端末だけ：**[Android](/ja/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/ja/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/ja/power-local-llm/best-offline-dictation-apps-for-mac)、[Windows](/ja/power-local-llm/best-offline-dictation-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
@@ -1445,9 +1520,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `完成したAndroidアプリが欲しい場合は見送ってください。[公式サイト](https://anoma.ly/hex)はAndroid版をプレビューAPKとしています。また、プロジェクトの[セキュリティファイル](https://github.com/anomalyco/hex/blob/main/SECURITY.md)には、カスタムのコマンドハンドラーはサンドボックス化されないとあるため、ハンドラーは追加する前に内容を確認してください。`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: 無料の音声入力と音声コマンド（WindowsとMac）`,
+        content: [
+          `**HeyNixiは、WindowsとMacに対応した無料のベータ版音声アシスタントで、話した内容をアクティブな入力欄に入力し、アプリを開く、タイマーを設定する、ファイルを探すといった操作もできます。**[提供元のサイト](https://heynixi.app)によると、音声認識と内蔵AIはお使いのコンピューター上で動作し、音声入力は無料で語数の上限がなく、主な機能はセットアップ後にオフラインで使えます。`,
+          `${factsLine('heynixi', 'ja', LABELS.ja)}`,
+          `Linuxやスマートフォンのユーザー、オープンソースや署名付きインストーラーを求める人には向きません。対応はWindowsとMacのみで、クローズドソースで[使用許諾契約](https://heynixi.app/eula)があり、提供元は現時点でどちらのインストーラーにもコード署名がないことを認めています。[プライバシーページ](https://heynixi.app/privacy)によると、1日1回のチェックインが常に行われ、バージョンとシステムが送信されます（IDは含まれません）。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `9つの候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1497,7 +1581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `オフラインで使える最良の音声入力アプリはどれですか。`, a: `パソコンで使うほとんどの人にはHandyです。無料でMITライセンスで、Windows、macOS、Linuxで動きます。Macで買い切りならVoiceInk、iPhoneならBlitztext、AndroidならFUTO Voice Input、Linuxならhyprwhsprです。最適な選択は、端末と、無料のアプリか買い切りのアプリかによって変わります。` },
           { q: `音声入力と文字起こしの違いは何ですか。`, a: `音声入力は、話しながら、使っているアプリにその内容を入力します。文字起こしは、既存の録音やライブストリームをテキストにします。両方できるアプリも多いですが、録音や動画ファイルには[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)を参照してください。` },
           { q: `iPhoneやAndroidで使える音声入力アプリはどれですか。`, a: `[提供元のサイト](https://blitztext.de)によると、BlitztextにはiPhone用の音声入力キーボードがあり、[Hexのサイト](https://anoma.ly/hex)にはiOSとAndroidのプレビューAPKが載っています。Androidでは、[README](https://github.com/futo-org/voice-input)によるとFUTO Voice Inputが他のキーボードに音声入力を追加します。末尾の表には、「プラットフォーム」にiOSまたはAndroidと表示されるタグ付きアプリをすべて載せています。` },
-          { q: `これらの音声入力アプリのうち無料なのはどれですか。`, a: `Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input、Hexは無料と記録されていますが、FUTO Voice Inputの提供元は1回払いのライセンスも販売しています。VoiceInkとSpeechPulseは買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。` },
+          { q: `これらの音声入力アプリのうち無料なのはどれですか。`, a: `Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input、Hexは無料と記録されていますが、FUTO Voice Inputの提供元は1回払いのライセンスも販売しています。VoiceInkとSpeechPulseは買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。HeyNixiも無料として記録されていますが、ベータ版です。` },
           { q: `オフラインの音声入力でもインターネットは必要ですか。`, a: `多くの場合、一度だけ必要です。ローカルのアプリは初回に音声モデルをダウンロードし、そのあとは接続なしで音声入力が動きます。「動作環境」の列にローカルかハイブリッドかが出ており、ハイブリッドのアプリはオンラインサービスも使えます。自分の環境を確かめるには、ダウンロード後にネットワークを切って一度試してください。` },
           { q: `Linuxで使える音声入力アプリはどれですか。`, a: `[hyprwhsprのREADME](https://github.com/goodroot/hyprwhspr)によると、Linux向けに作られ、WaylandとX11に対応しています。Handy、Murmure、HexのREADMEもLinuxに触れています。[HandyのREADME](https://github.com/cjpais/Handy)によると、Waylandへの対応は限定的で、テキスト入力にはwtypeやdotoolなどの追加ツールが必要になることがあります。` },
           { q: `ローカルの音声入力にグラフィックボードは必要ですか。`, a: `必ずしも必要ではありません。[MurmureのREADME](https://github.com/Kieirra/murmure)によるとCPUで動作しグラフィックボードは不要で、[HandyのREADME](https://github.com/cjpais/Handy)はParakeetモデルをCPU向けに最適化されていると説明しています。他の候補は提供元のページで確認してください。PromptQuorumはどれも計測していません。` },
@@ -1529,8 +1613,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `オフラインで使える音声入力アプリおすすめ8選｜Mac・Windows・Linux・スマホ`,
-      description: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ8つを紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
+      headline: `オフラインで使える音声入力アプリおすすめ9選｜Mac・Windows・Linux・スマホ`,
+      description: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ9つを紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1550,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `オフラインで使える音声入力アプリおすすめ8選｜Mac・Windows・Linux・スマホ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `オフラインで使える音声入力アプリおすすめ9選｜Mac・Windows・Linux・スマホ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1562,11 +1646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的8款推荐`,
-    seoTitle: `最佳离线语音输入应用：适用于电脑和手机的8款推荐`,
-    intro: `在自己的设备上用语音打字，大多数方式都能由这8款应用覆盖：${reviewLink('handy', 'zh')}、${reviewLink('voiceink', 'zh')}、${reviewLink('murmure', 'zh')}、${reviewLink('speechpulse', 'zh')}、${reviewLink('hyprwhspr', 'zh')}、${reviewLink('blitztext', 'zh')}、${reviewLink('futo-voice-input', 'zh')} 和 ${reviewLink('hex', 'zh')}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 ${N} 款应用。`,
-    metaDescription: `8款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
-    twitterDescription: `该选哪款语音输入（听写）应用？8款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。`,
+    title: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的9款推荐`,
+    seoTitle: `最佳离线语音输入应用：适用于电脑和手机的9款推荐`,
+    intro: `在自己的设备上用语音打字，大多数方式都能由这9款应用覆盖：${reviewLink('handy', 'zh')}、${reviewLink('voiceink', 'zh')}、${reviewLink('murmure', 'zh')}、${reviewLink('speechpulse', 'zh')}、${reviewLink('hyprwhspr', 'zh')}、${reviewLink('blitztext', 'zh')}、${reviewLink('futo-voice-input', 'zh')}、${reviewLink('hex', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 ${N} 款应用。`,
+    metaDescription: `9款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
+    twitterDescription: `该选哪款语音输入（听写）应用？9款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。`,
     audience: `想在电脑或手机上对任意应用语音输入，并且希望语音模型运行在自己设备上的人`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1608,7 +1692,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: 带听写键盘的免费 Mac 和 iPhone 应用`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: 为其他键盘提供的安卓语音输入`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: 电脑和手机通用的一个应用`, anchor: 'pick-hex' },
-      { label: `8款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Windows 和 Mac 上的免费语音输入与语音命令`, anchor: 'pick-heynixi' },
+      { label: `9款推荐应用对比`, anchor: 'picks-table' },
       { label: `按设备、价格和处理位置来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款听写应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1623,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按设备和需求挑选的8款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按设备和需求挑选的9款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的电脑或手机上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1631,6 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac：${reviewLink('voiceink', 'zh')}（一次性买断）或 ${reviewLink('blitztext', 'zh')}（免费，带 iPhone 键盘）。`,
           `Windows：${reviewLink('murmure', 'zh')}（无需独立显卡）或 ${reviewLink('speechpulse', 'zh')}（一次性买断）。Linux：${reviewLink('hyprwhspr', 'zh')}。`,
           `手机：iPhone 用 ${reviewLink('blitztext', 'zh')}，安卓用 ${reviewLink('futo-voice-input', 'zh')}，两者都能用的是 ${reviewLink('hex', 'zh')}。`,
+          `在 Windows 或 Mac 上带语音命令的免费语音输入：${reviewLink('heynixi', 'zh')}。`,
           `录音和视频文件是另一类任务，有单独的列表：请看[语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。`,
         ],
       },
@@ -1645,6 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**使用 Wayland 或 X11 的 Linux：**${reviewLink('hyprwhspr', 'zh')}。`,
           `**安卓键盘或语音输入：**${reviewLink('futo-voice-input', 'zh')}。`,
           `**电脑和手机用同一个应用：**${reviewLink('hex', 'zh')}，其安卓版是预览版。`,
+          `**在 Windows 或 Mac 上带语音命令的免费语音输入（测试版）：**${reviewLink('heynixi', 'zh')}。`,
           `**只看某一种设备：**[安卓](/zh/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/zh/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/zh/power-local-llm/best-offline-dictation-apps-for-mac) 和 [Windows](/zh/power-local-llm/best-offline-dictation-apps-for-windows) 各有一份单独的列表，有各自的推荐。`,
         ],
       },
@@ -1720,9 +1807,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要成熟的安卓应用，请跳过它，因为其[官网](https://anoma.ly/hex)把安卓版标为预览版 APK。此外，项目的[安全文件](https://github.com/anomalyco/hex/blob/main/SECURITY.md)说明自定义命令处理程序不在沙盒中运行，添加任何处理程序前请先确认它的作用。`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Windows 和 Mac 上的免费语音输入与语音命令`,
+        content: [
+          `**HeyNixi 是一款适用于 Windows 和 Mac 的免费测试版语音助手，会把你说的话输入到当前输入框，还能打开应用、设置计时器和查找文件。**据[开发者网站](https://heynixi.app)，语音识别和内置 AI 都在你的电脑上运行，听写免费且不限字数，主要功能在设置完成后可离线使用。`,
+          `${factsLine('heynixi', 'zh', LABELS.zh)}`,
+          `如果你用 Linux 或手机，或想要开源软件、已签名的安装程序，就不要选它：它只支持 Windows 和 Mac，是闭源软件，附有[许可协议](https://heynixi.app/eula)，开发者确认目前两个安装程序都没有代码签名。[隐私页面](https://heynixi.app/privacy)称，应用每天都会进行一次检查，发送版本和系统信息，不含用户 ID。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐应用对比`,
+        title: `9款推荐应用对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1772,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `最好的离线语音输入应用是哪一款？`, a: `对大多数在电脑上使用的人来说是 Handy：免费，采用 MIT 许可证，支持 Windows、macOS 和 Linux。想在 Mac 上一次性买断选 VoiceInk，iPhone 选 Blitztext，安卓选 FUTO Voice Input，Linux 选 hyprwhspr。合适的选择取决于你的设备，以及你想要免费应用还是一次性买断。` },
           { q: `听写和语音转文字有什么区别？`, a: `听写是在你说话的同时，把内容输入到你正在使用的应用里。语音转文字是把已有的录音或实时音频流转成文字稿。许多应用两者都能做；录音和视频文件请看[语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。` },
           { q: `哪些听写应用能在 iPhone 或安卓手机上用？`, a: `据[开发者网站](https://blitztext.de)介绍，Blitztext 有 iPhone 听写键盘，[Hex 官网](https://anoma.ly/hex)列出 iOS 和安卓预览版 APK。在安卓上，据其 [README](https://github.com/futo-org/voice-input)，FUTO Voice Input 可为其他键盘增加语音转文字。文末的表格列出了所有在“平台”中显示 iOS 或安卓的带标签应用。` },
-          { q: `这些听写应用中哪些是免费的？`, a: `Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input 和 Hex 被记录为免费，不过 FUTO Voice Input 的开发者也出售一次性付费的许可证。VoiceInk 和 SpeechPulse 是一次性买断的付费应用。有关限制和可选的付费部分，请阅读各应用的评测。` },
+          { q: `这些听写应用中哪些是免费的？`, a: `Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input 和 Hex 被记录为免费，不过 FUTO Voice Input 的开发者也出售一次性付费的许可证。VoiceInk 和 SpeechPulse 是一次性买断的付费应用。有关限制和可选的付费部分，请阅读各应用的评测。HeyNixi 也记录为免费，但它是测试版。` },
           { q: `离线听写还需要联网吗？`, a: `通常只需要一次：本地应用在首次使用时下载语音模型，之后听写可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，混合型应用也可能使用在线服务。想检查自己的设置，可以在下载完成后断网并听写一次。` },
           { q: `哪些听写应用可以在 Linux 上用？`, a: `据 [hyprwhspr 的 README](https://github.com/goodroot/hyprwhspr)，它专为 Linux 打造，支持 Wayland 和 X11。Handy、Murmure 和 Hex 的 README 也提到 Linux；据 [Handy 的 README](https://github.com/cjpais/Handy)，对 Wayland 的支持有限，文字输入可能需要 wtype 或 dotool 等额外工具。` },
           { q: `本地听写需要独立显卡吗？`, a: `不一定：据 [Murmure 的 README](https://github.com/Kieirra/murmure)，它在 CPU 上运行，不需要独立显卡；[Handy 的 README](https://github.com/cjpais/Handy) 称其 Parakeet 模型针对 CPU 做了优化。其他推荐请查看开发者的页面；PromptQuorum 没有测试其中任何一款。` },
@@ -1804,8 +1900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的8款推荐`,
-      description: `8款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
+      headline: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的9款推荐`,
+      description: `9款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1825,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的8款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的9款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1837,11 +1933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de dictado por voz sin conexión: 8 opciones para Mac, Windows, Linux y móvil`,
+    title: `Mejores apps de dictado por voz sin conexión: 9 opciones para Mac, Windows, Linux y móvil`,
     seoTitle: `Mejores apps de dictado por voz sin conexión (Mac y móvil)`,
-    intro: `Ocho apps cubren las principales formas de escribir con la voz en tu propio dispositivo: ${reviewLink('handy', 'es')}, ${reviewLink('voiceink', 'es')}, ${reviewLink('murmure', 'es')}, ${reviewLink('speechpulse', 'es')}, ${reviewLink('hyprwhspr', 'es')}, ${reviewLink('blitztext', 'es')}, ${reviewLink('futo-voice-input', 'es')} y ${reviewLink('hex', 'es')}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como dictado.`,
-    metaDescription: `Ocho apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
-    twitterDescription: `¿Qué app de dictado por voz elegir? Ocho apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.`,
+    intro: `Nueve apps cubren las principales formas de escribir con la voz en tu propio dispositivo: ${reviewLink('handy', 'es')}, ${reviewLink('voiceink', 'es')}, ${reviewLink('murmure', 'es')}, ${reviewLink('speechpulse', 'es')}, ${reviewLink('hyprwhspr', 'es')}, ${reviewLink('blitztext', 'es')}, ${reviewLink('futo-voice-input', 'es')}, ${reviewLink('hex', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como dictado.`,
+    metaDescription: `Nueve apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
+    twitterDescription: `¿Qué app de dictado por voz elegir? Nueve apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.`,
     audience: `Personas que quieren dictar en cualquier app del ordenador o del teléfono y prefieren un modelo de voz que se ejecute en su propio dispositivo`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1883,7 +1979,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: app gratuita para Mac e iPhone con teclado de dictado`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: entrada de voz para Android con otros teclados`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: una sola app en ordenador y teléfono`, anchor: 'pick-hex' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Dictado gratis y comandos de voz en Windows y Mac`, anchor: 'pick-heynixi' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según el dispositivo, el precio y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de dictado del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1898,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Nueve apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `Dictar es hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio ordenador o teléfono en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1906,6 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac: ${reviewLink('voiceink', 'es')} (precio único) o ${reviewLink('blitztext', 'es')} (gratis, con teclado para iPhone).`,
           `Windows: ${reviewLink('murmure', 'es')} (no necesita tarjeta gráfica) o ${reviewLink('speechpulse', 'es')} (precio único). Linux: ${reviewLink('hyprwhspr', 'es')}.`,
           `Teléfonos: ${reviewLink('blitztext', 'es')} en iPhone, ${reviewLink('futo-voice-input', 'es')} en Android, ${reviewLink('hex', 'es')} en ambos.`,
+          `Dictado gratis con comandos de voz en Windows o Mac: ${reviewLink('heynixi', 'es')}.`,
           `Las grabaciones y los archivos de video son otra tarea y tienen su propia lista: consulta la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -1920,6 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Linux con Wayland o X11:** ${reviewLink('hyprwhspr', 'es')}.`,
           `**Teclado o entrada de voz en Android:** ${reviewLink('futo-voice-input', 'es')}.`,
           `**La misma app en ordenador y teléfono:** ${reviewLink('hex', 'es')}, cuya versión para Android es un avance.`,
+          `**Dictado gratis y comandos de voz en Windows o Mac, en beta:** ${reviewLink('heynixi', 'es')}.`,
           `**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/es/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/es/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac) y [Windows](/es/power-local-llm/best-offline-dictation-apps-for-windows).`,
         ],
       },
@@ -1995,9 +2094,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres una app de Android terminada, porque [su sitio web](https://anoma.ly/hex) presenta la versión de Android como un APK de avance. Además, el [archivo de seguridad](https://github.com/anomalyco/hex/blob/main/SECURITY.md) del proyecto dice que los manejadores de comandos personalizados no se ejecutan en un entorno aislado; comprueba qué hace un manejador antes de añadirlo.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Dictado gratis y comandos de voz en Windows y Mac`,
+        content: [
+          `**HeyNixi es un asistente de voz gratuito en beta para Windows y Mac que escribe lo que dices en el campo activo y también puede abrir apps, poner temporizadores y buscar archivos.** Según [el sitio del desarrollador](https://heynixi.app), el reconocimiento de voz y la IA integrada se ejecutan en tu ordenador, el dictado es gratis y sin límite de palabras, y las funciones principales funcionan sin conexión tras la configuración.`,
+          `${factsLine('heynixi', 'es', LABELS.es)}`,
+          `Descártala si usas Linux o un teléfono, o quieres código abierto o un instalador firmado: solo cubre Windows y Mac, es de código cerrado con un [acuerdo de licencia](https://heynixi.app/eula), y el desarrollador confirma que ningún instalador está firmado todavía. La [página de privacidad](https://heynixi.app/privacy) dice que siempre se ejecuta una comprobación diaria que envía la versión y el sistema, sin identificador.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2047,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Cuál es la mejor app de dictado por voz sin conexión?`, a: `Para la mayoría de las personas con ordenador, Handy: es gratis, tiene licencia MIT y funciona en Windows, macOS y Linux. En Mac con precio único, VoiceInk; en iPhone, Blitztext; en Android, FUTO Voice Input; en Linux, hyprwhspr. La elección depende de tu dispositivo y de si prefieres una app gratuita o una compra única.` },
           { q: `¿Qué diferencia hay entre dictado y voz a texto?`, a: `El dictado escribe lo que dices, mientras hablas, en la app que estás usando. La voz a texto convierte una grabación existente o un flujo en vivo en una transcripción. Muchas apps hacen las dos cosas; para grabaciones y archivos de video consulta la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps).` },
           { q: `¿Qué apps de dictado funcionan en iPhone o en Android?`, a: `Según [el sitio del desarrollador](https://blitztext.de), Blitztext tiene un teclado de dictado para iPhone, y [el sitio de Hex](https://anoma.ly/hex) indica iOS y un APK de avance para Android. En Android, FUTO Voice Input añade voz a texto a otros teclados, según su [README](https://github.com/futo-org/voice-input). La tabla final reúne todas las apps etiquetadas que muestran iOS o Android en «Plataformas».` },
-          { q: `¿Cuáles de estas apps de dictado son gratuitas?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input y Hex figuran como gratuitas, aunque el desarrollador de FUTO Voice Input también vende una licencia de pago único. VoiceInk y SpeechPulse son de pago con precio único. Revisa cada reseña para conocer los límites y las partes de pago opcionales.` },
+          { q: `¿Cuáles de estas apps de dictado son gratuitas?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input y Hex figuran como gratuitas, aunque el desarrollador de FUTO Voice Input también vende una licencia de pago único. VoiceInk y SpeechPulse son de pago con precio único. Revisa cada reseña para conocer los límites y las partes de pago opcionales. HeyNixi también figura como gratuita; es una beta.` },
           { q: `¿El dictado sin conexión necesita internet?`, a: `Normalmente una vez: las apps locales descargan un modelo de voz en el primer uso y después el dictado puede funcionar sin conexión. La columna «Ejecución» muestra Local o Híbrido, y una app híbrida también puede usar servicios en línea. Para comprobar tu propia configuración, desactiva la red tras la descarga y dicta una vez.` },
           { q: `¿Qué apps de dictado funcionan en Linux?`, a: `Según el [README de hyprwhspr](https://github.com/goodroot/hyprwhspr), está hecha para Linux y admite Wayland y X11. Los README de Handy, Murmure y Hex también indican Linux; según el [README de Handy](https://github.com/cjpais/Handy), la compatibilidad con Wayland es limitada y la escritura del texto puede requerir herramientas adicionales como wtype o dotool.` },
           { q: `¿Necesito una tarjeta gráfica para dictar en local?`, a: `No necesariamente: según el [README de Murmure](https://github.com/Kieirra/murmure), funciona en la CPU y no necesita tarjeta gráfica, y el [README de Handy](https://github.com/cjpais/Handy) describe su modelo Parakeet como optimizado para CPU. Para las demás opciones, consulta la página del desarrollador; PromptQuorum no midió ninguna.` },
@@ -2079,8 +2187,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de dictado por voz sin conexión: 8 opciones para Mac, Windows, Linux y móvil`,
-      description: `Ocho apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
+      headline: `Mejores apps de dictado por voz sin conexión: 9 opciones para Mac, Windows, Linux y móvil`,
+      description: `Nueve apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2100,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado por voz sin conexión: 8 opciones para Mac, Windows, Linux y móvil`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado por voz sin conexión: 9 opciones para Mac, Windows, Linux y móvil`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -2112,11 +2220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de ditado por voz offline: 8 opções para Mac, Windows, Linux e celular`,
+    title: `Melhores apps de ditado por voz offline: 9 opções para Mac, Windows, Linux e celular`,
     seoTitle: `Melhores apps de ditado por voz offline para Mac e celular`,
-    intro: `Oito apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: ${reviewLink('handy', 'pt')}, ${reviewLink('voiceink', 'pt')}, ${reviewLink('murmure', 'pt')}, ${reviewLink('speechpulse', 'pt')}, ${reviewLink('hyprwhspr', 'pt')}, ${reviewLink('blitztext', 'pt')}, ${reviewLink('futo-voice-input', 'pt')} e ${reviewLink('hex', 'pt')}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps marcados como ditado.`,
-    metaDescription: `Oito apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.`,
-    twitterDescription: `Qual app de ditado por voz escolher? Oito apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.`,
+    intro: `Nove apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: ${reviewLink('handy', 'pt')}, ${reviewLink('voiceink', 'pt')}, ${reviewLink('murmure', 'pt')}, ${reviewLink('speechpulse', 'pt')}, ${reviewLink('hyprwhspr', 'pt')}, ${reviewLink('blitztext', 'pt')}, ${reviewLink('futo-voice-input', 'pt')}, ${reviewLink('hex', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps marcados como ditado.`,
+    metaDescription: `Nove apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.`,
+    twitterDescription: `Qual app de ditado por voz escolher? Nove apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.`,
     audience: `Pessoas que querem ditar em qualquer app do computador ou do celular e preferem um modelo de voz que rode no próprio dispositivo`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2158,7 +2266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: app gratuito para Mac e iPhone com teclado de ditado`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: entrada de voz para Android com outros teclados`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: um único app no computador e no celular`, anchor: 'pick-hex' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Ditado grátis e comandos de voz no Windows e no Mac`, anchor: 'pick-heynixi' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo dispositivo, pelo preço e pelo lugar onde o app roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de ditado do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2173,7 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Nove apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Ditar é falar e ver o texto digitado no app que você está usando. “Local” significa que o app faz o trabalho no seu próprio computador ou celular, em vez de enviar a sua voz para um serviço na web. Alguns apps também oferecem motores online opcionais, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2181,6 +2290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac: ${reviewLink('voiceink', 'pt')} (preço único) ou ${reviewLink('blitztext', 'pt')} (gratuito, com teclado para iPhone).`,
           `Windows: ${reviewLink('murmure', 'pt')} (não precisa de placa de vídeo) ou ${reviewLink('speechpulse', 'pt')} (preço único). Linux: ${reviewLink('hyprwhspr', 'pt')}.`,
           `Celulares: ${reviewLink('blitztext', 'pt')} no iPhone, ${reviewLink('futo-voice-input', 'pt')} no Android, ${reviewLink('hex', 'pt')} nos dois.`,
+          `Ditado grátis com comandos de voz no Windows ou Mac: ${reviewLink('heynixi', 'pt')}.`,
           `Gravações e arquivos de vídeo são outra tarefa e têm lista própria: veja a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -2195,6 +2305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Linux com Wayland ou X11:** ${reviewLink('hyprwhspr', 'pt')}.`,
           `**Teclado ou entrada de voz no Android:** ${reviewLink('futo-voice-input', 'pt')}.`,
           `**O mesmo app no computador e no celular:** ${reviewLink('hex', 'pt')}, cuja versão para Android é uma prévia.`,
+          `**Ditado grátis e comandos de voz no Windows ou Mac, em beta:** ${reviewLink('heynixi', 'pt')}.`,
           `**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Android](/pt/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/pt/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac) e [Windows](/pt/power-local-llm/best-offline-dictation-apps-for-windows).`,
         ],
       },
@@ -2270,9 +2381,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se você quer um app de Android finalizado, porque [o site](https://anoma.ly/hex) apresenta a versão para Android como um APK de prévia. Além disso, o [arquivo de segurança](https://github.com/anomalyco/hex/blob/main/SECURITY.md) do projeto diz que os manipuladores de comandos personalizados não rodam em sandbox; confira o que um manipulador faz antes de adicioná-lo.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Ditado grátis e comandos de voz no Windows e no Mac`,
+        content: [
+          `**O HeyNixi é um assistente de voz gratuito em beta para Windows e Mac que digita o que você diz no campo ativo e também pode abrir apps, definir timers e procurar arquivos.** Segundo [o site do desenvolvedor](https://heynixi.app), o reconhecimento de voz e a IA integrada rodam no seu computador, o ditado é grátis e sem limite de palavras, e os recursos principais funcionam offline após a configuração.`,
+          `${factsLine('heynixi', 'pt', LABELS.pt)}`,
+          `Descarte se você usa Linux ou um celular, ou quer código aberto ou um instalador assinado: ele cobre só Windows e Mac, é de código fechado com um [contrato de licença](https://heynixi.app/eula), e o desenvolvedor confirma que nenhum instalador é assinado ainda. A [página de privacidade](https://heynixi.app/privacy) diz que uma verificação diária sempre roda e envia a versão e o sistema, sem identificador.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2322,7 +2442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Qual é o melhor app de ditado por voz offline?`, a: `Para a maioria das pessoas no computador, o Handy: é gratuito, tem licença MIT e roda no Windows, no macOS e no Linux. No Mac com preço único, o VoiceInk; no iPhone, o Blitztext; no Android, o FUTO Voice Input; no Linux, o hyprwhspr. A escolha depende do seu dispositivo e de você preferir um app gratuito ou uma compra única.` },
           { q: `Qual é a diferença entre ditado e voz para texto?`, a: `O ditado digita o que você fala, enquanto fala, no app que você está usando. Voz para texto transforma uma gravação existente ou uma transmissão ao vivo em uma transcrição. Muitos apps fazem as duas coisas; para gravações e arquivos de vídeo, veja a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps).` },
           { q: `Quais apps de ditado funcionam no iPhone ou no Android?`, a: `Segundo [o site do desenvolvedor](https://blitztext.de), o Blitztext tem um teclado de ditado para iPhone, e [o site do Hex](https://anoma.ly/hex) cita iOS e um APK de prévia para Android. No Android, o FUTO Voice Input adiciona voz para texto a outros teclados, segundo o [README](https://github.com/futo-org/voice-input). A tabela no fim reúne todos os apps marcados que mostram iOS ou Android em “Plataformas”.` },
-          { q: `Quais destes apps de ditado são gratuitos?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input e Hex constam como gratuitos, embora o desenvolvedor do FUTO Voice Input também venda uma licença de pagamento único. VoiceInk e SpeechPulse são pagos, com preço único. Leia a análise de cada um para ver os limites e as partes pagas opcionais.` },
+          { q: `Quais destes apps de ditado são gratuitos?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input e Hex constam como gratuitos, embora o desenvolvedor do FUTO Voice Input também venda uma licença de pagamento único. VoiceInk e SpeechPulse são pagos, com preço único. Leia a análise de cada um para ver os limites e as partes pagas opcionais. O HeyNixi também consta como grátis; é uma beta.` },
           { q: `O ditado offline precisa de internet?`, a: `Normalmente uma vez: apps locais baixam um modelo de voz no primeiro uso e, depois, o ditado pode funcionar sem conexão. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online. Para checar a sua própria configuração, desligue a rede depois do download e dite uma vez.` },
           { q: `Quais apps de ditado funcionam no Linux?`, a: `Segundo o [README do hyprwhspr](https://github.com/goodroot/hyprwhspr), ele foi feito para Linux e aceita Wayland e X11. Os README do Handy, do Murmure e do Hex também citam Linux; segundo o [README do Handy](https://github.com/cjpais/Handy), o suporte a Wayland é limitado e a digitação do texto pode exigir ferramentas extras como wtype ou dotool.` },
           { q: `Preciso de placa de vídeo para ditar localmente?`, a: `Não necessariamente: segundo o [README do Murmure](https://github.com/Kieirra/murmure), ele roda na CPU e não precisa de placa de vídeo, e o [README do Handy](https://github.com/cjpais/Handy) descreve o modelo Parakeet dele como otimizado para CPU. Para as outras opções, consulte a página do desenvolvedor; o PromptQuorum não mediu nenhuma delas.` },
@@ -2354,8 +2474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de ditado por voz offline: 8 opções para Mac, Windows, Linux e celular`,
-      description: `Oito apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.`,
+      headline: `Melhores apps de ditado por voz offline: 9 opções para Mac, Windows, Linux e celular`,
+      description: `Nove apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2375,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado por voz offline: 8 opções para Mac, Windows, Linux e celular`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado por voz offline: 9 opções para Mac, Windows, Linux e celular`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -2387,11 +2507,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 8 خيارات لأجهزة Mac وWindows وLinux والهاتف`,
-    seoTitle: `أفضل 8 تطبيقات للكتابة بالصوت (إملاء) دون إنترنت`,
-    intro: `تغطي ثمانية تطبيقات أهم طرق الكتابة بالصوت على جهازك: ${reviewLink('handy', 'ar')} و${reviewLink('voiceink', 'ar')} و${reviewLink('murmure', 'ar')} و${reviewLink('speechpulse', 'ar')} و${reviewLink('hyprwhspr', 'ar')} و${reviewLink('blitztext', 'ar')} و${reviewLink('futo-voice-input', 'ar')} و${reviewLink('hex', 'ar')}. هذه القائمة للإملاء، أي التحدث إلى أي تطبيق على الحاسوب أو الهاتف؛ أما لتحويل التسجيلات إلى نص فاستخدم [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بالإملاء.`,
-    metaDescription: `ثمانية تطبيقات تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
-    twitterDescription: `أي تطبيق للكتابة بالصوت تختار؟ ثمانية تطبيقات تحوّل صوتك إلى نص مكتوب على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 9 خيارات لأجهزة Mac وWindows وLinux والهاتف`,
+    seoTitle: `أفضل 9 تطبيقات للكتابة بالصوت (إملاء) دون إنترنت`,
+    intro: `تغطي تسعة تطبيقات أهم طرق الكتابة بالصوت على جهازك: ${reviewLink('handy', 'ar')} و${reviewLink('voiceink', 'ar')} و${reviewLink('murmure', 'ar')} و${reviewLink('speechpulse', 'ar')} و${reviewLink('hyprwhspr', 'ar')} و${reviewLink('blitztext', 'ar')} و${reviewLink('futo-voice-input', 'ar')}، ${reviewLink('hex', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة للإملاء، أي التحدث إلى أي تطبيق على الحاسوب أو الهاتف؛ أما لتحويل التسجيلات إلى نص فاستخدم [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بالإملاء.`,
+    metaDescription: `تسعة تطبيقات تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
+    twitterDescription: `أي تطبيق للكتابة بالصوت تختار؟ تسعة تطبيقات تحوّل صوتك إلى نص مكتوب على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `من يريدون الإملاء داخل أي تطبيق على الحاسوب أو الهاتف ويفضلون نموذج صوت يعمل على جهازهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2433,7 +2553,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: تطبيق مجاني لـ Mac وiPhone مع لوحة مفاتيح للإملاء`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: إدخال صوتي لنظام Android مع لوحات مفاتيح أخرى`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: تطبيق واحد على الحاسوب والهاتف`, anchor: 'pick-hex' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: إملاء مجاني وأوامر صوتية على Windows وMac`, anchor: 'pick-heynixi' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب الجهاز والسعر ومكان التشغيل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الإملاء في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2448,7 +2569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات للإملاء، اخترناها حسب الجهاز والحاجة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات للإملاء، اخترناها حسب الجهاز والحاجة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `الإملاء يعني أن تتحدث فيُكتب النص داخل التطبيق الذي تستخدمه. «محلي» يعني أن التطبيق ينجز العمل على حاسوبك أو هاتفك بدل إرسال صوتك إلى خدمة على الويب. تقدّم بعض التطبيقات أيضًا محركات اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -2456,6 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac: ${reviewLink('voiceink', 'ar')} (سعر لمرة واحدة) أو ${reviewLink('blitztext', 'ar')} (مجاني، مع لوحة مفاتيح لـ iPhone).`,
           `Windows: ${reviewLink('murmure', 'ar')} (لا يحتاج بطاقة رسومات) أو ${reviewLink('speechpulse', 'ar')} (سعر لمرة واحدة). Linux: ${reviewLink('hyprwhspr', 'ar')}.`,
           `الهواتف: ${reviewLink('blitztext', 'ar')} على iPhone، و${reviewLink('futo-voice-input', 'ar')} على Android، و${reviewLink('hex', 'ar')} على الاثنين.`,
+          `إملاء مجاني مع أوامر صوتية على Windows أو Mac: ${reviewLink('heynixi', 'ar')}.`,
           `التسجيلات وملفات الفيديو مهمة مختلفة ولها قائمتها: راجع [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -2470,6 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Linux مع Wayland أو X11:** ${reviewLink('hyprwhspr', 'ar')}.`,
           `**لوحة مفاتيح أو إدخال صوتي على Android:** ${reviewLink('futo-voice-input', 'ar')}.`,
           `**التطبيق نفسه على الحاسوب والهاتف:** ${reviewLink('hex', 'ar')}، ونسخته لنظام Android معاينة.`,
+          `**إملاء مجاني وأوامر صوتية على Windows أو Mac، في مرحلة تجريبية:** ${reviewLink('heynixi', 'ar')}.`,
           `**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Android](/ar/power-local-llm/best-offline-dictation-apps-for-android) و[iPhone](/ar/power-local-llm/best-offline-dictation-apps-for-iphone) و[Mac](/ar/power-local-llm/best-offline-dictation-apps-for-mac) و[Windows](/ar/power-local-llm/best-offline-dictation-apps-for-windows).`,
         ],
       },
@@ -2545,9 +2668,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا كنت تريد تطبيق Android مكتملًا، لأن [موقعه](https://anoma.ly/hex) يصنّف نسخة Android حزمة APK للمعاينة. كما يذكر [ملف الأمان](https://github.com/anomalyco/hex/blob/main/SECURITY.md) في المشروع أن معالجات الأوامر المخصصة لا تعمل داخل بيئة معزولة، فتحقق مما يفعله أي معالج قبل إضافته.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: إملاء مجاني وأوامر صوتية على Windows وMac`,
+        content: [
+          `**HeyNixi مساعد صوتي مجاني في مرحلة تجريبية لنظامي Windows وMac، يكتب ما تقوله في الحقل النشط ويستطيع أيضًا فتح التطبيقات وضبط المؤقتات والبحث عن الملفات.** بحسب [موقع المطوّر](https://heynixi.app)، يعمل التعرف على الكلام والذكاء الاصطناعي المدمج على حاسوبك، والإملاء مجاني دون حد للكلمات، وتعمل الميزات الأساسية دون اتصال بعد الإعداد.`,
+          `${factsLine('heynixi', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا كنت تستخدم Linux أو هاتفًا، أو أردت برنامجًا مفتوح المصدر أو مثبّتًا موقّعًا: فهو يغطي Windows وMac فقط، ومغلق المصدر مع [اتفاقية ترخيص](https://heynixi.app/eula)، ويؤكد المطوّر أن أيًّا من المثبّتين غير موقّع برمجيًا حتى الآن. تقول [صفحة الخصوصية](https://heynixi.app/privacy) إن فحصًا يوميًا يعمل دائمًا ويرسل الإصدار والنظام دون معرّف.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2597,7 +2729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ما أفضل تطبيق للكتابة بالصوت دون اتصال؟`, a: `لمعظم الناس على الحاسوب هو Handy: مجاني وبترخيص MIT ويعمل على Windows وmacOS وLinux. وعلى Mac بسعر لمرة واحدة VoiceInk، وعلى iPhone Blitztext، وعلى Android FUTO Voice Input، وعلى Linux hyprwhspr. ويعتمد الاختيار الصحيح على جهازك وعلى تفضيلك تطبيقًا مجانيًا أو شراءً لمرة واحدة.` },
           { q: `ما الفرق بين الإملاء وتحويل الكلام إلى نص؟`, a: `الإملاء يكتب ما تقوله أثناء حديثك داخل التطبيق الذي تستخدمه. أما تحويل الكلام إلى نص فيحوّل تسجيلًا موجودًا أو بثًّا حيًّا إلى نص مفرَّغ. تؤدي تطبيقات كثيرة المهمتين؛ وللتسجيلات وملفات الفيديو راجع [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps).` },
           { q: `ما تطبيقات الإملاء التي تعمل على iPhone أو Android؟`, a: `وفق [موقع الجهة المطورة](https://blitztext.de) لدى Blitztext لوحة مفاتيح إملاء لـ iPhone، ويذكر [موقع Hex](https://anoma.ly/hex) نظام iOS وحزمة APK للمعاينة على Android. وعلى Android يضيف FUTO Voice Input تحويل الكلام إلى نص إلى لوحات المفاتيح الأخرى وفق [README](https://github.com/futo-org/voice-input) الخاص به. ويسرد الجدول الأخير كل تطبيق موسوم يظهر iOS أو Android تحت «المنصات».` },
-          { q: `أيّ من تطبيقات الإملاء هذه مجاني؟`, a: `Handy وMurmure وhyprwhspr وBlitztext وFUTO Voice Input وHex مسجَّلة مجانية، مع أن الجهة المطورة لـ FUTO Voice Input تبيع أيضًا ترخيصًا بدفعة واحدة. أما VoiceInk وSpeechPulse فمدفوعان بسعر لمرة واحدة. راجع مراجعة كل تطبيق لمعرفة الحدود والأجزاء المدفوعة الاختيارية.` },
+          { q: `أيّ من تطبيقات الإملاء هذه مجاني؟`, a: `Handy وMurmure وhyprwhspr وBlitztext وFUTO Voice Input وHex مسجَّلة مجانية، مع أن الجهة المطورة لـ FUTO Voice Input تبيع أيضًا ترخيصًا بدفعة واحدة. أما VoiceInk وSpeechPulse فمدفوعان بسعر لمرة واحدة. راجع مراجعة كل تطبيق لمعرفة الحدود والأجزاء المدفوعة الاختيارية. ويُدرج HeyNixi أيضًا كتطبيق مجاني، لكنه في مرحلة تجريبية.` },
           { q: `هل يحتاج الإملاء دون اتصال إلى الإنترنت أصلًا؟`, a: `عادةً مرة واحدة: تنزّل التطبيقات المحلية نموذج الصوت عند أول استخدام، وبعد ذلك قد يعمل الإملاء دون اتصال. يعرض عمود «التشغيل» محليًا أو هجينًا، وقد يستخدم التطبيق الهجين خدمات عبر الإنترنت أيضًا. وللتحقق من إعدادك أطفئ الشبكة بعد التنزيل وأمْلِ مرة واحدة.` },
           { q: `ما تطبيقات الإملاء التي تعمل على Linux؟`, a: `وفق [README الخاص بـ hyprwhspr](https://github.com/goodroot/hyprwhspr) هو مصمَّم لـ Linux ويدعم Wayland وX11. كما تذكر ملفات README الخاصة بـ Handy وMurmure وHex نظام Linux؛ وبحسب [README الخاص بـ Handy](https://github.com/cjpais/Handy) فإن دعم Wayland محدود وقد يتطلب إدخال النص أدوات إضافية مثل wtype أو dotool.` },
           { q: `هل أحتاج بطاقة رسومات للإملاء المحلي؟`, a: `ليس بالضرورة: وفق [README الخاص بـ Murmure](https://github.com/Kieirra/murmure) يعمل على المعالج المركزي ولا يحتاج بطاقة رسومات، ويصف [README الخاص بـ Handy](https://github.com/cjpais/Handy) نموذج Parakeet فيه بأنه محسَّن للمعالج المركزي. وبالنسبة إلى بقية الخيارات راجع صفحة الجهة المطورة؛ ولم يقِس PromptQuorum أيًّا منها.` },
@@ -2629,8 +2761,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 8 خيارات لأجهزة Mac وWindows وLinux والهاتف`,
-      description: `ثمانية تطبيقات تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
+      headline: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 9 خيارات لأجهزة Mac وWindows وLinux والهاتف`,
+      description: `تسعة تطبيقات تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2650,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 8 خيارات لأجهزة Mac وWindows وLinux والهاتف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 9 خيارات لأجهزة Mac وWindows وLinux والهاتف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -2662,11 +2794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 8선`,
-    seoTitle: `오프라인 받아쓰기 앱 추천 8선: Mac·Windows·스마트폰`,
-    intro: `내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 8개 앱으로 해결됩니다. ${reviewLink('handy', 'ko')}, ${reviewLink('voiceink', 'ko')}, ${reviewLink('murmure', 'ko')}, ${reviewLink('speechpulse', 'ko')}, ${reviewLink('hyprwhspr', 'ko')}, ${reviewLink('blitztext', 'ko')}, ${reviewLink('futo-voice-input', 'ko')}, ${reviewLink('hex', 'ko')}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 ${N}개 앱이 모두 나와 있습니다.`,
-    metaDescription: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 8개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
-    twitterDescription: `어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 8개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 9선`,
+    seoTitle: `오프라인 받아쓰기 앱 추천 9선: Mac·Windows·스마트폰`,
+    intro: `내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 9개 앱으로 해결됩니다. ${reviewLink('handy', 'ko')}, ${reviewLink('voiceink', 'ko')}, ${reviewLink('murmure', 'ko')}, ${reviewLink('speechpulse', 'ko')}, ${reviewLink('hyprwhspr', 'ko')}, ${reviewLink('blitztext', 'ko')}, ${reviewLink('futo-voice-input', 'ko')}, ${reviewLink('hex', 'ko')}, ${reviewLink('heynixi', 'ko')}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 ${N}개 앱이 모두 나와 있습니다.`,
+    metaDescription: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 9개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
+    twitterDescription: `어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 9개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `컴퓨터나 스마트폰의 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 기기에서 실행되기를 원하는 사람`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2708,7 +2840,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('blitztext').name}: 받아쓰기 키보드가 있는 무료 Mac·iPhone 앱`, anchor: 'pick-blitztext' },
       { label: `${toolOf('futo-voice-input').name}: 다른 키보드에서 쓰는 Android 음성 입력`, anchor: 'pick-futo-voice-input' },
       { label: `${toolOf('hex').name}: 컴퓨터와 스마트폰에서 쓰는 하나의 앱`, anchor: 'pick-hex' },
-      { label: `추천 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('heynixi').name}: Windows와 Mac용 무료 받아쓰기와 음성 명령`, anchor: 'pick-heynixi' },
+      { label: `추천 9개 비교`, anchor: 'picks-table' },
       { label: `기기, 가격, 작동 위치로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 받아쓰기 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2723,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `기기와 용도별로 고른 받아쓰기 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `기기와 용도별로 고른 받아쓰기 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2731,6 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac: ${reviewLink('voiceink', 'ko')}(1회 결제) 또는 ${reviewLink('blitztext', 'ko')}(무료, iPhone용 키보드 포함).`,
           `Windows: ${reviewLink('murmure', 'ko')}(그래픽 카드 불필요) 또는 ${reviewLink('speechpulse', 'ko')}(1회 결제). Linux: ${reviewLink('hyprwhspr', 'ko')}.`,
           `스마트폰: iPhone은 ${reviewLink('blitztext', 'ko')}, Android는 ${reviewLink('futo-voice-input', 'ko')}, 둘 다 쓰려면 ${reviewLink('hex', 'ko')}.`,
+          `Windows 또는 Mac에서 음성 명령이 있는 무료 받아쓰기: ${reviewLink('heynixi', 'ko')}.`,
           `녹음과 영상 파일은 다른 용도이며 별도의 목록이 있습니다. [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.`,
         ],
       },
@@ -2745,6 +2879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Wayland 또는 X11을 쓰는 Linux:** ${reviewLink('hyprwhspr', 'ko')}.`,
           `**Android 키보드 또는 음성 입력:** ${reviewLink('futo-voice-input', 'ko')}.`,
           `**컴퓨터와 스마트폰에서 같은 앱:** ${reviewLink('hex', 'ko')}. 다만 Android 버전은 미리보기입니다.`,
+          `**Windows 또는 Mac에서 음성 명령이 있는 무료 받아쓰기(베타):** ${reviewLink('heynixi', 'ko')}.`,
           `**한 가지 기기만 쓸 때:** [Android](/ko/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/ko/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/ko/power-local-llm/best-offline-dictation-apps-for-mac), [Windows](/ko/power-local-llm/best-offline-dictation-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
@@ -2820,9 +2955,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `완성된 Android 앱이 필요하다면 건너뛰십시오. [웹사이트](https://anoma.ly/hex)는 Android 버전을 미리보기 APK로 표시합니다. 또한 프로젝트의 [보안 문서](https://github.com/anomalyco/hex/blob/main/SECURITY.md)에는 사용자 지정 명령 핸들러가 샌드박스에서 실행되지 않는다고 나와 있으므로 핸들러는 추가하기 전에 동작을 확인하십시오.`,
         ],
       },
+      pick_heynixi: {
+        id: 'pick-heynixi',
+        title: `${toolOf('heynixi').name}: Windows와 Mac용 무료 받아쓰기와 음성 명령`,
+        content: [
+          `**HeyNixi는 Windows와 Mac용 무료 베타 음성 비서로, 말한 내용을 활성 입력란에 입력하고 앱 열기, 타이머 설정, 파일 찾기도 할 수 있습니다.** [개발사 사이트](https://heynixi.app)에 따르면 음성 인식과 내장 AI는 내 컴퓨터에서 실행되고, 받아쓰기는 단어 수 제한 없이 무료이며, 주요 기능은 설정 후 오프라인으로 작동합니다.`,
+          `${factsLine('heynixi', 'ko', LABELS.ko)}`,
+          `Linux나 스마트폰을 쓰거나 오픈소스 또는 서명된 설치 파일이 필요하면 건너뛰십시오. Windows와 Mac만 지원하고, 비공개 소스이며 [사용권 계약](https://heynixi.app/eula)이 있고, 개발사는 아직 어느 설치 파일에도 코드 서명이 없다고 확인합니다. [개인정보 페이지](https://heynixi.app/privacy)에 따르면 하루 한 번 확인 요청이 항상 실행되어 버전과 시스템을 전송하며 ID는 포함되지 않습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8개 비교`,
+        title: `추천 9개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2872,7 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `오프라인에서 쓸 수 있는 가장 좋은 받아쓰기 앱은 무엇입니까?`, a: `컴퓨터를 쓰는 대부분의 사용자에게는 Handy입니다. 무료이고 MIT 라이선스이며 Windows, macOS, Linux에서 실행됩니다. Mac에서 1회 결제를 원하면 VoiceInk, iPhone은 Blitztext, Android는 FUTO Voice Input, Linux는 hyprwhspr입니다. 알맞은 선택은 기기와 무료 앱을 원하는지 1회 결제를 원하는지에 따라 달라집니다.` },
           { q: `받아쓰기와 음성 텍스트 변환은 무엇이 다릅니까?`, a: `받아쓰기는 말하는 동안 지금 쓰는 앱에 내용을 입력합니다. 음성 텍스트 변환은 이미 있는 녹음이나 실시간 스트림을 텍스트로 바꿉니다. 둘 다 되는 앱도 많지만, 녹음과 영상 파일은 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.` },
           { q: `iPhone이나 Android에서 쓸 수 있는 받아쓰기 앱은 무엇입니까?`, a: `[제작사 사이트](https://blitztext.de)에 따르면 Blitztext에는 iPhone용 받아쓰기 키보드가 있고, [Hex 웹사이트](https://anoma.ly/hex)에는 iOS와 Android 미리보기 APK가 나와 있습니다. Android에서는 [README](https://github.com/futo-org/voice-input)에 따르면 FUTO Voice Input이 다른 키보드에 음성 텍스트 변환을 더해 줍니다. 마지막 표에는 "플랫폼"에 iOS나 Android가 표시되는 태그 앱이 모두 나와 있습니다.` },
-          { q: `이 받아쓰기 앱 중 무료인 것은 무엇입니까?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input, Hex는 무료로 기록되어 있지만 FUTO Voice Input의 제작사는 일회성 라이선스도 판매합니다. VoiceInk와 SpeechPulse는 1회 결제 유료 앱입니다. 제한과 선택형 유료 기능은 각 앱의 리뷰에서 확인하십시오.` },
+          { q: `이 받아쓰기 앱 중 무료인 것은 무엇입니까?`, a: `Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input, Hex는 무료로 기록되어 있지만 FUTO Voice Input의 제작사는 일회성 라이선스도 판매합니다. VoiceInk와 SpeechPulse는 1회 결제 유료 앱입니다. 제한과 선택형 유료 기능은 각 앱의 리뷰에서 확인하십시오. HeyNixi도 무료로 기록되어 있지만 베타입니다.` },
           { q: `오프라인 받아쓰기에도 인터넷이 필요합니까?`, a: `보통 한 번은 필요합니다. 로컬 앱은 처음 쓸 때 음성 모델을 내려받고, 그 뒤에는 연결 없이 받아쓰기가 동작할 수 있습니다. "실행 방식" 열에 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 사용할 수 있습니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 한 번 받아쓰기를 해 보십시오.` },
           { q: `Linux에서 쓸 수 있는 받아쓰기 앱은 무엇입니까?`, a: `[hyprwhspr의 README](https://github.com/goodroot/hyprwhspr)에 따르면 Linux용으로 만들어졌고 Wayland와 X11을 지원합니다. Handy, Murmure, Hex의 README도 Linux를 언급하며, [Handy의 README](https://github.com/cjpais/Handy)에 따르면 Wayland 지원은 제한적이고 텍스트 입력에 wtype이나 dotool 같은 추가 도구가 필요할 수 있습니다.` },
           { q: `로컬 받아쓰기에 그래픽 카드가 필요합니까?`, a: `꼭 그렇지는 않습니다. [Murmure의 README](https://github.com/Kieirra/murmure)에 따르면 CPU에서 실행되며 그래픽 카드가 필요 없고, [Handy의 README](https://github.com/cjpais/Handy)는 Parakeet 모델을 CPU에 최적화되어 있다고 설명합니다. 나머지 추천은 제작사 페이지를 확인하십시오. PromptQuorum은 어느 것도 측정하지 않았습니다.` },
@@ -2904,8 +3048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 8선`,
-      description: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 8개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
+      headline: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 9선`,
+      description: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 9개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2925,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },

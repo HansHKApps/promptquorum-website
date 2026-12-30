@@ -11,12 +11,13 @@ import { copy as ko } from './best-offline-dictation-apps/ko'
 // List #6 (wave 1): dictation. Question answered: "which app should I pick to type by voice into any other app?"
 // Recordings and video files belong to the speech-to-text list (best-offline-speech-to-text-apps); this page is live typing by voice.
 // Picks cover Mac, Windows, Linux, iPhone and Android so the page stands alone; the all-apps table is the `dictation` tag only.
+// HeyNixi pick added 2026-12-30 (heynixi.app, release notes v0.6.4, privacy page and EULA read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone',
+  title: 'Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone',
   seoTitle: 'Best Offline Dictation Apps for Mac, Windows and Phone',
-  metaDescription: 'Eight dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.',
-  twitterDescription: 'Which dictation app should you pick? Eight apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.',
-  intro: 'Eight apps cover the main ways to type by voice on your own device: {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input} and {app:hex}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged dictation.',
+  metaDescription: 'Nine dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms, licence.',
+  twitterDescription: 'Which dictation app should you pick? Nine apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.',
+  intro: 'Nine apps cover the main ways to type by voice on your own device: {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} and {app:heynixi}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged dictation.',
   audience: 'People who want to dictate into any app on a computer or phone and prefer a speech model that runs on their own device',
   readTime: '7 min read',
   primaryTerm: 'offline dictation apps',
@@ -35,13 +36,14 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own computer or phone instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free desktop app for most people: {app:handy} (Windows, macOS, Linux).',
       'Mac: {app:voiceink} (one-time price) or {app:blitztext} (free, with an iPhone keyboard).',
       'Windows: {app:murmure} (no graphics card needed) or {app:speechpulse} (one-time price). Linux: {app:hyprwhspr}.',
       'Phones: {app:blitztext} on iPhone, {app:futo-voice-input} on Android, {app:hex} on both.',
+      'Free dictation with voice commands on Windows or Mac: {app:heynixi}.',
       'Recordings and video files are a different job and have their own list: see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -55,6 +57,7 @@ export const en: ListCopy = {
       '**Linux on Wayland or X11:** {app:hyprwhspr}.',
       '**Android keyboard or voice input:** {app:futo-voice-input}.',
       '**The same app on computer and phone:** {app:hex}, whose Android build is a preview.',
+      '**Free dictation plus voice commands on Windows or Mac, in beta:** {app:heynixi}.',
       '**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
@@ -115,9 +118,16 @@ export const en: ListCopy = {
       why: '**Hex is a free, MIT-licensed push-to-talk dictation app for Mac, Windows, Linux, iPhone and Android.** Per [its website](https://anoma.ly/hex) it transcribes on your device with Parakeet or Whisper models after a one-time model download, and it also offers meeting transcripts.',
       skip: 'Skip it if you want a finished Android app, because [its website](https://anoma.ly/hex) lists the Android build as a preview APK. Its project [security file](https://github.com/anomalyco/hex/blob/main/SECURITY.md) also says custom command handlers are not sandboxed, so check what a handler does before you add it.',
     },
+    {
+      slug: 'heynixi',
+      role: 'Free Dictation Plus Voice Commands on Windows and Mac',
+      bestFor: 'Free dictation with voice commands',
+      why: '**HeyNixi is a free beta voice assistant for Windows and Mac that types what you say into the focused field and can also open apps, set timers and find files.** According to [the maker’s site](https://heynixi.app), speech recognition and the built-in AI run on your computer, dictation is free with no word limit, and core features work offline after setup.',
+      skip: 'Skip it if you use Linux or a phone, or want open source or a signed installer: it covers Windows and Mac only, is closed source with a [licence agreement](https://heynixi.app/eula), and the maker confirms neither installer is code-signed yet. The [privacy page](https://heynixi.app/privacy) says a daily check-in always runs and sends the version and system, with no ID.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -159,7 +169,7 @@ export const en: ListCopy = {
       { q: 'What is the best offline dictation app?', a: 'For most people on a computer, Handy: it is free, MIT-licensed and runs on Windows, macOS and Linux. On a Mac with a one-time price, VoiceInk; on an iPhone, Blitztext; on Android, FUTO Voice Input; on Linux, hyprwhspr. The right pick depends on your device and on whether you want a free app or a one-time purchase.' },
       { q: 'What is the difference between dictation and speech-to-text?', a: 'Dictation types what you say into whatever app you are using, as you speak. Speech-to-text turns an existing recording or a live stream into a transcript. Many apps do both, so for recordings and video files see the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).' },
       { q: 'Which dictation apps work on an iPhone or an Android phone?', a: 'According to [the maker’s site](https://blitztext.de), Blitztext has an iPhone dictation keyboard, and [Hex’s website](https://anoma.ly/hex) lists iOS and an Android preview APK. On Android, FUTO Voice Input adds speech-to-text to other keyboards, according to its [README](https://github.com/futo-org/voice-input). The table at the end lists every tagged app that shows iOS or Android under Platforms.' },
-      { q: 'Which of these dictation apps are free?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input and Hex are listed as free, although the maker of FUTO Voice Input also sells a one-time licence. VoiceInk and SpeechPulse are paid with a one-time price. Check each review for limits and optional paid parts.' },
+      { q: 'Which of these dictation apps are free?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input and Hex are listed as free, although the maker of FUTO Voice Input also sells a one-time licence. VoiceInk and SpeechPulse are paid with a one-time price. Check each review for limits and optional paid parts. HeyNixi is also listed as free; it is a beta.' },
       { q: 'Does offline dictation need the internet at all?', a: 'Usually once: local apps download a speech model on first use, and after that dictation can run without a connection. The Runs column shows Local or Hybrid, and a Hybrid app can also use online services. To check your own setup, switch the network off after the download and dictate once.' },
       { q: 'Which dictation apps work on Linux?', a: 'The [hyprwhspr README](https://github.com/goodroot/hyprwhspr) says it is built for Linux and supports Wayland and X11. The READMEs of Handy, Murmure and Hex also list Linux; [Handy’s README](https://github.com/cjpais/Handy) says Wayland support is limited and text input may need extra tools such as wtype or dotool.' },
       { q: 'Do I need a graphics card for local dictation?', a: 'Not necessarily: [Murmure’s README](https://github.com/Kieirra/murmure) says it runs on the CPU and needs no graphics card, and [Handy’s README](https://github.com/cjpais/Handy) calls its Parakeet model CPU-optimized. For the other picks, check the maker’s page; PromptQuorum did not benchmark any of them.' },
