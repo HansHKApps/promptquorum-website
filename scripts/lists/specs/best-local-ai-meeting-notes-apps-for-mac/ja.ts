@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**メニューバーのアイコン：**{app:meeting-transcriber}はメニューバーに常駐し、{app:openoats}はメニューバーのアイコンまたはショートカットで開始でき、{app:dicta-actnow}はメニューバーのアイコンの表示と非表示を選べます。',
       '**無料でオープンソース：**{app:meeting-transcriber}、{app:humla}、{app:openoats}は各サイトによればMITライセンスで、{app:muesli}はGitHubでソースを公開しており、{app:biscotti}は無料ですがオープンソースではなくソース公開型です。',
       '**一度だけ支払う：**{app:dicta-actnow}と{app:aloe-scribe}は無料体験のあとに買い切りのライセンスを販売し、{app:talat}は月額と年額のプランに並べて永久ライセンスの選択肢を挙げています。',
-      '**開発元によれば既定で要約がMac内にとどまる：**{app:talat}、{app:biscotti}、{app:dicta-actnow}、{app:aloe-scribe}、{app:humla}（端末内モードの場合）。{app:meeting-transcriber}は、公式サイトによれば、ローカルモデルに向け直さない限り要約にClaudeのコマンドラインツールを使います。',
+      '**開発元によれば既定で要約がMac内にとどまる：**{app:talat}、{app:biscotti}、{app:dicta-actnow}、{app:aloe-scribe}、{app:humla}（端末内モードの場合）。{app:meeting-transcriber}は、公式サイトによれば、新規インストールではローカルモデルかクラウドサービスを選ぶまで要約を作りません。',
     ],
   },
   picks: [
@@ -63,7 +63,7 @@ export const copy: ListCopy = {
       role: '端末内で文字起こしする無料のメニューバーレコーダー',
       bestFor: 'メニューバー、無料、MITライセンス',
       why: '**Meeting Transcriberは、MITライセンスの無料のMac用メニューバーアプリで、[公式サイト](https://meetingtranscriber.app)によれば、Teams、Zoom、Webexの通話の音声をマイクとは別のトラックとして、ボットなしで取り込みます。** サイトにはApple Silicon（M1以降）上のmacOS 14.2以降と記載され、WhisperKitまたはParakeetによる文字起こしと話者の分離はMac上で動くこと、会議をまたいで声を記憶すること、アカウントが不要なことが説明されています。',
-      skip: '設定なしでMac上で要約したい場合や、カレンダー連携がほしい場合は見送ってください。[サイト](https://meetingtranscriber.app)には、要約の手順は既定でClaude Codeのコマンドラインツールを使い、ローカルモデルにはOpenAI互換のエンドポイントが必要だと書かれています。カレンダーについての記述はなく、ブラウザ上のGoogle Meetは有効にするまでオフであること、騒がしい通話や話者の多い通話での話者分離はまだ安定しないことも書かれています。',
+      skip: '設定なしでMac上で要約したい場合や、カレンダー連携がほしい場合は見送ってください。[サイト](https://meetingtranscriber.app)には、新規インストールでは提供元を選ぶまで要約を作らず、ローカルモデルにはOpenAI互換のエンドポイントが必要だと書かれています。カレンダーについての記述はなく、ブラウザ上のGoogle Meetは有効にするまでオフであること、騒がしい通話や話者の多い通話での話者分離はまだ安定しないことも書かれています。',
     },
     {
       slug: 'biscotti',
@@ -131,7 +131,7 @@ export const copy: ListCopy = {
     items: [
       '**まずmacOSとチップを確認します。**開発元は10個の候補すべてでApple Siliconを挙げ、Intel Macを挙げるものはありません。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOatsはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。',
       '**システム音声の権限の確認画面が出ることを想定します。**ボットなしで通話の相手側を取り込むにはmacOSの権限が必要です。Meeting Transcriberはマイクとシステム音声の録音、Muesliは画面とシステム音声の録音、Biscottiはマイク、システム音声、カレンダーへのアクセスを求めます。「システム設定」の「プライバシーとセキュリティ」で許可してください。',
-      '**4つの作業を分けて考えます。**取り込み、文字起こし、要約、保存は、それぞれ別の場所で動くことがあります。Meeting TranscriberはMac上で文字起こしをしますが、要約は既定でClaudeのコマンドラインツールを使います。HumlaとMuesliは任意のホスト型エンジンを挙げ、BiscottiとDictaが説明するMCPで接続したアシスタントは、読み取った内容を自社の提供元に送ります。「動作環境」の列にはローカルまたはハイブリッドが表示されます。',
+      '**4つの作業を分けて考えます。**取り込み、文字起こし、要約、保存は、それぞれ別の場所で動くことがあります。Meeting TranscriberはMac上で文字起こしをし、要約にクラウドサービスを選んだ場合にのみ文字起こしを送ります。HumlaとMuesliは任意のホスト型エンジンを挙げ、BiscottiとDictaが説明するMCPで接続したアシスタントは、読み取った内容を自社の提供元に送ります。「動作環境」の列にはローカルまたはハイブリッドが表示されます。',
       '**最初の本番の通話の前に、Wi-Fiを切ってテストします。**オンラインのうちにモデルをダウンロードし、Wi-Fiを切って短い録音を試し、文字起こしと要約が出ることを確認してください。Biscottiとtalatはオフラインで動くと述べ、Aloe ScribeとDictaは、モデルのダウンロードや更新の確認など挙げられた少数の作業のときだけオンラインになると述べています。',
       '**カレンダーとメニューバーが重要かを決めます。**talat、Biscotti、Muesli、Dictaはカレンダーへの対応を挙げ、Meeting TranscriberとOpenOatsはメニューバーのアイコンを挙げています。どちらも重要でなければ、価格タイプで選びます。',
       '**話者と書き出しを確認します。**talatとAloe Scribeは声に名前を付けて後で認識させられ、Meeting Transcriberは会議をまたいで声を記憶すると述べ、OpenOatsのラベルは「You」と「Them」だけです。書き出しは、OpenOatsの単一のMarkdownファイルからDictaの7形式まで幅があります。3か月以上更新のないアプリには、タイルと、候補の場合はこのページに警告が表示されます。',
@@ -152,7 +152,7 @@ export const copy: ListCopy = {
   mistakes: {
     title: 'よくある間違い',
     items: [
-      '**「ボットなし」を「何もMacの外に出ない」と思い込む。**ボットなしの取り込みは、録音用のボットが通話に参加しないことを示すだけです。[Meeting Transcriberのサイト](https://meetingtranscriber.app)は要約の手順が既定でClaude CLI経由のクラウドモデルを使うと述べ、[Muesliのサイト](https://muesli.works)は任意のホスト型エンジンを挙げています。「動作環境」の列と各候補の説明を確認してください。',
+      '**「ボットなし」を「何もMacの外に出ない」と思い込む。**ボットなしの取り込みは、録音用のボットが通話に参加しないことを示すだけです。[Meeting Transcriberのサイト](https://meetingtranscriber.app)は要約にClaude CLIを選ぶと文字起こしのテキストがクラウドモデルに送られると述べ、[Muesliのサイト](https://muesli.works)は任意のホスト型エンジンを挙げています。「動作環境」の列と各候補の説明を確認してください。',
       '**Intel Macや古いmacOSにインストールする。**開発元はApple Siliconを挙げており、macOSの最低バージョンは13から15まで幅があります。インストールの前に、Appleメニューの「このMacについて」を開いてください。',
       '**システム音声の権限を飛ばす。**通話の相手側を取り込むには必要です。[Meeting Transcriberのサイト](https://meetingtranscriber.app)は必須としており、[Muesliのサイト](https://muesli.works)は画面とシステム音声の録音の権限を挙げています。「システム設定」の「プライバシーとセキュリティ」で許可してください。',
       '**テストせずにオフラインの記載を信じる。**オンラインのうちにモデルをダウンロードし、Wi-Fiを切って短いテスト会議を録音してから、アプリに頼るようにしてください。',

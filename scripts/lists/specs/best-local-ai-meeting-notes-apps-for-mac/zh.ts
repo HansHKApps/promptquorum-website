@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**菜单栏图标：**{app:meeting-transcriber} 常驻菜单栏，{app:openoats} 可从菜单栏图标或快捷键启动，{app:dicta-actnow} 可以显示或隐藏菜单栏图标。',
       '**免费且开源：**{app:meeting-transcriber}、{app:humla} 和 {app:openoats} 据其网站采用 MIT 许可证，{app:muesli} 在 GitHub 上提供源代码，{app:biscotti} 免费，但属于源码可见而非开源。',
       '**一次付费：**{app:dicta-actnow} 和 {app:aloe-scribe} 在免费试用后出售买断许可，{app:talat} 在月付和年付方案之外列出永久授权选项。',
-      '**据开发者介绍，默认留在 Mac 上的摘要：**{app:talat}、{app:biscotti}、{app:dicta-actnow}、{app:aloe-scribe}，以及处于本机模式的 {app:humla}；据其网站介绍，{app:meeting-transcriber} 默认用 Claude 命令行工具生成摘要，除非你把它指向本地模型。',
+      '**据开发者介绍，默认留在 Mac 上的摘要：**{app:talat}、{app:biscotti}、{app:dicta-actnow}、{app:aloe-scribe}，以及处于本机模式的 {app:humla}；据其网站介绍，{app:meeting-transcriber} 全新安装时不生成摘要，直到你选择本地模型或云服务。',
     ],
   },
   picks: [
@@ -63,7 +63,7 @@ export const copy: ListCopy = {
       role: '本机转写的免费菜单栏录音应用',
       bestFor: '菜单栏、免费、MIT 许可证',
       why: '**Meeting Transcriber 是一款免费、采用 MIT 许可证的 Mac 菜单栏应用，据[其网站](https://meetingtranscriber.app)介绍，它无需机器人，把 Teams、Zoom 或 Webex 通话的音频作为与麦克风分开的音轨捕获。** 网站标注需要 Apple 芯片（M1 或更新）上的 macOS 14.2 或更高版本，称使用 WhisperKit 或 Parakeet 的转写和发言人分离都在 Mac 上运行，会跨会议记住声音，并且无需账户。',
-      skip: '如果想要无需设置、完全在 Mac 上完成的摘要，或需要日历集成，请跳过：[网站](https://meetingtranscriber.app)说明摘要步骤默认使用你的 Claude Code 命令行工具，本地模型则需要 OpenAI 兼容的端点。网站没有提到日历，称浏览器中的 Google Meet 需要手动开启，并称在嘈杂、发言人很多的通话中，发言人分离仍然时好时坏。',
+      skip: '如果想要无需设置、完全在 Mac 上完成的摘要，或需要日历集成，请跳过：[网站](https://meetingtranscriber.app)说明全新安装在选择服务之前不生成摘要，本地模型则需要 OpenAI 兼容的端点。网站没有提到日历，称浏览器中的 Google Meet 需要手动开启，并称在嘈杂、发言人很多的通话中，发言人分离仍然时好时坏。',
     },
     {
       slug: 'biscotti',
@@ -131,7 +131,7 @@ export const copy: ListCopy = {
     items: [
       '**先确认 macOS 和芯片。**开发者为全部 10 款推荐应用列出了 Apple 芯片，没有一款提到 Intel Mac：Aloe Scribe 和 Humla 标注 macOS 13，Meeting Transcriber、Muesli 和 OpenOats 标注 macOS 14.2，talat、Biscotti、Dicta 和 Prokoll 标注 macOS 15。在苹果菜单中选择“关于本机”即可查看你的版本。',
       '**预期会出现系统音频权限提示。**无需机器人捕获通话另一端的声音需要 macOS 权限：Meeting Transcriber 请求麦克风和系统音频录制，Muesli 请求“屏幕与系统音频录制”，Biscotti 请求麦克风、系统音频和日历访问。请在“系统设置”的“隐私与安全性”中授予。',
-      '**把四件事分开看。**捕获、转写、摘要和存储可能各自在不同的地方运行：Meeting Transcriber 在 Mac 上转写，但摘要默认使用 Claude 命令行工具；Humla 和 Muesli 列出了可选的托管引擎；Biscotti 和 Dicta 所述通过 MCP 连接的助手，会把读取到的内容发送给它自己的提供方。“运行方式”一列显示本地或混合。',
+      '**把四件事分开看。**捕获、转写、摘要和存储可能各自在不同的地方运行：Meeting Transcriber 在 Mac 上转写，只有当你为摘要选择云服务时才会发送转写文本；Humla 和 Muesli 列出了可选的托管引擎；Biscotti 和 Dicta 所述通过 MCP 连接的助手，会把读取到的内容发送给它自己的提供方。“运行方式”一列显示本地或混合。',
       '**第一次正式通话前，先关闭 Wi-Fi 测试。**在联网时下载模型，关闭 Wi-Fi，录一段简短的测试，确认转写和摘要仍然能生成；Biscotti 和 talat 称它们可离线使用，Aloe Scribe 和 Dicta 称只会在下载模型、检查更新等少数列出的任务时联网。',
       '**决定日历和菜单栏是否重要。**talat、Biscotti、Muesli 和 Dicta 列出了日历支持，Meeting Transcriber 和 OpenOats 提供菜单栏图标；如果两者都不重要，就按价格类型选择。',
       '**检查发言人和导出。**talat 和 Aloe Scribe 可以为声音命名并在之后识别，Meeting Transcriber 称会跨会议记住声音，OpenOats 只标注“You”和“Them”；导出格式从 OpenOats 的单个 Markdown 文件到 Dicta 的七种格式不等。超过三个月没有更新的应用，其卡片上会显示警告，入选应用在本页也会显示警告。',
@@ -152,7 +152,7 @@ export const copy: ListCopy = {
   mistakes: {
     title: '常见错误',
     items: [
-      '**把“无机器人”当成“没有任何内容离开 Mac”。**无机器人捕获只说明没有录音机器人加入通话；[Meeting Transcriber 的网站](https://meetingtranscriber.app)称其摘要步骤默认通过 Claude CLI 使用云端模型，[Muesli 的网站](https://muesli.works)列出了可选的托管引擎。请查看“运行方式”一列和每个推荐条目。',
+      '**把“无机器人”当成“没有任何内容离开 Mac”。**无机器人捕获只说明没有录音机器人加入通话；[Meeting Transcriber 的网站](https://meetingtranscriber.app)称若选择 Claude CLI 生成摘要，转写文本会发送给云端模型，[Muesli 的网站](https://muesli.works)列出了可选的托管引擎。请查看“运行方式”一列和每个推荐条目。',
       '**在 Intel Mac 或过旧的 macOS 上安装。**开发者列出的是 Apple 芯片，macOS 最低版本从 13 到 15 不等，安装前请先打开苹果菜单中的“关于本机”。',
       '**跳过系统音频权限。**捕获通话另一端的声音需要它：[Meeting Transcriber 的网站](https://meetingtranscriber.app)列为必需，[Muesli 的网站](https://muesli.works)注明了“屏幕与系统音频录制”权限。请在“系统设置”的“隐私与安全性”中授予。',
       '**不经测试就相信离线说法。**请在联网时下载模型，关闭 Wi-Fi，录一场简短的测试会议，再决定是否依赖这款应用。',
