@@ -183,6 +183,9 @@ import { article as a_hp_z2_mini_g1a_local_ai_workstation } from "./articles/hp-
 import { article as a_gmktec_evo_x2_local_ai_workstation } from "./articles/gmktec-evo-x2-local-ai-workstation";
 import { article as a_gmktec_evo_x5_pro_local_ai_workstation } from "./articles/gmktec-evo-x5-pro-local-ai-workstation";
 import { article as a_minisforum_ms_s1_max_local_ai_workstation } from "./articles/minisforum-ms-s1-max-local-ai-workstation";
+import { article as a_apple_mac_studio_local_ai_workstation } from "./articles/apple-mac-studio-local-ai-workstation";
+import { article as a_beelink_gtr9_pro_local_ai_workstation } from "./articles/beelink-gtr9-pro-local-ai-workstation";
+import { article as a_asus_ascent_gx10_local_ai_workstation } from "./articles/asus-ascent-gx10-local-ai-workstation";
 
 export const llmContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   "local-llm-lgpd-compliance-brazil-2026": a_local_llm_lgpd_compliance_brazil_2026,
@@ -359,4 +362,7 @@ export const llmContent: Record<string, Partial<Record<Language, LLMArticle>>> =
   "gmktec-evo-x2-local-ai-workstation": a_gmktec_evo_x2_local_ai_workstation,
   "gmktec-evo-x5-pro-local-ai-workstation": a_gmktec_evo_x5_pro_local_ai_workstation,
   "minisforum-ms-s1-max-local-ai-workstation": a_minisforum_ms_s1_max_local_ai_workstation,
+  "apple-mac-studio-local-ai-workstation": a_apple_mac_studio_local_ai_workstation,
+  "beelink-gtr9-pro-local-ai-workstation": a_beelink_gtr9_pro_local_ai_workstation,
+  "asus-ascent-gx10-local-ai-workstation": a_asus_ascent_gx10_local_ai_workstation,
 };

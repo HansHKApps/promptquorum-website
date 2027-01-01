@@ -217,4 +217,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'gmktec-evo-x2-local-ai-workstation': 'gmktec-evo-x2-local-ai-workstation',
   'gmktec-evo-x5-pro-local-ai-workstation': 'gmktec-evo-x5-pro-local-ai-workstation',
   'minisforum-ms-s1-max-local-ai-workstation': 'minisforum-ms-s1-max-local-ai-workstation',
+  'apple-mac-studio-local-ai-workstation': 'apple-mac-studio-local-ai-workstation',
+  'beelink-gtr9-pro-local-ai-workstation': 'beelink-gtr9-pro-local-ai-workstation',
+  'asus-ascent-gx10-local-ai-workstation': 'asus-ascent-gx10-local-ai-workstation',
 }
