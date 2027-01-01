@@ -95,7 +95,7 @@ export const fr: AboutCopy = {
   partHansTitle: 'Ask Hans',
   partHansOneLiner: 'Posez votre question simplement et obtenez une réponse tirée de l’annuaire.',
   partHansBody:
-    'Un assistant de chat IA sur ce site. Demandez quelle application convient à une tâche, ce qui tourne sur votre matériel ou comment fonctionne une licence : il répond à partir du même annuaire et des mêmes guides. Il repose sur l’IA ; vérifiez donc les détails importants dans les fiches de l’annuaire et les guides. Votre conversation reste dans l’onglet de votre navigateur et nous ne conservons pas le texte des questions ni des réponses.',
+    'Un assistant de chat IA sur ce site. Demandez quelle application convient à une tâche, ce qui tourne sur votre matériel ou comment fonctionne une licence : il répond à partir du même annuaire et des mêmes guides. Il repose sur l’IA ; vérifiez donc les détails importants dans les fiches de l’annuaire et les guides. Votre conversation reste dans l’onglet de votre navigateur et nous ne conservons pas le texte des questions ni des réponses. Pour obtenir une réponse, chaque question est envoyée à un fournisseur d’IA : merci de ne pas saisir de données personnelles.',
   partHansConnects: 'il utilise les mêmes outils que le serveur MCP, vous obtenez donc les réponses de l’annuaire sans configurer votre propre assistant.',
   partAcademyTitle: "PromptQuorum Academy",
   partAcademyOneLiner: "Un court programme d’apprentissage construit pour votre sujet, votre temps et votre niveau.",

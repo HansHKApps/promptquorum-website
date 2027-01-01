@@ -97,7 +97,7 @@ export const en: AboutCopy = {
   partHansTitle: 'Ask Hans',
   partHansOneLiner: 'Ask in plain words, get an answer from the directory.',
   partHansBody:
-    'An AI chat assistant on this site. Ask which app fits a job, what runs on your hardware or how a license works, and it answers from the same directory and guides. It is built on AI, so check important details in the directory entries and guides. Your conversation stays in your browser tab, and we do not store the text of questions or answers.',
+    'An AI chat assistant on this site. Ask which app fits a job, what runs on your hardware or how a license works, and it answers from the same directory and guides. It is built on AI, so check important details in the directory entries and guides. Your conversation stays in your browser tab, and we do not store the text of questions or answers. To answer, each question is sent to an AI provider, so please leave out personal data.',
   partHansConnects: 'it uses the same tools as the MCP server, so you get the directory’s answers without setting up an assistant of your own.',
   partAcademyTitle: "PromptQuorum Academy",
   partAcademyOneLiner: "A short learning programme built for your subject, time and level.",

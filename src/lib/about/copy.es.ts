@@ -95,7 +95,7 @@ export const es: AboutCopy = {
   partHansTitle: 'Ask Hans',
   partHansOneLiner: 'Pregunta con tus palabras y recibe una respuesta del directorio.',
   partHansBody:
-    'Un asistente de chat con IA en este sitio. Pregunta qué aplicación encaja con una tarea, qué funciona en tu hardware o cómo funciona una licencia, y responde desde el mismo directorio y las mismas guías. Se basa en IA, así que comprueba los detalles importantes en las fichas del directorio y en las guías. Tu conversación se queda en la pestaña de tu navegador y no guardamos el texto de las preguntas ni de las respuestas.',
+    'Un asistente de chat con IA en este sitio. Pregunta qué aplicación encaja con una tarea, qué funciona en tu hardware o cómo funciona una licencia, y responde desde el mismo directorio y las mismas guías. Se basa en IA, así que comprueba los detalles importantes en las fichas del directorio y en las guías. Tu conversación se queda en la pestaña de tu navegador y no guardamos el texto de las preguntas ni de las respuestas. Para responder, cada pregunta se envía a un proveedor de IA, así que no incluyas datos personales.',
   partHansConnects: 'usa las mismas herramientas que el servidor MCP, así que obtienes las respuestas del directorio sin configurar un asistente propio.',
   partAcademyTitle: "PromptQuorum Academy",
   partAcademyOneLiner: "Un programa de aprendizaje breve pensado para tu tema, tu tiempo y tu nivel.",

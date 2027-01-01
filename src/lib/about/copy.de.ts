@@ -95,7 +95,7 @@ export const de: AboutCopy = {
   partHansTitle: 'Ask Hans',
   partHansOneLiner: 'Fragen Sie in einfachen Worten und erhalten Sie eine Antwort aus dem Verzeichnis.',
   partHansBody:
-    'Ein KI-Chat-Assistent auf dieser Website. Fragen Sie, welche App zu einer Aufgabe passt, was auf Ihrer Hardware läuft oder wie eine Lizenz funktioniert, und er antwortet aus demselben Verzeichnis und denselben Anleitungen. Er basiert auf KI, prüfen Sie wichtige Angaben daher in den Verzeichniseinträgen und Anleitungen. Ihr Gespräch bleibt in Ihrem Browser-Tab, und wir speichern weder Frage- noch Antworttexte.',
+    'Ein KI-Chat-Assistent auf dieser Website. Fragen Sie, welche App zu einer Aufgabe passt, was auf Ihrer Hardware läuft oder wie eine Lizenz funktioniert, und er antwortet aus demselben Verzeichnis und denselben Anleitungen. Er basiert auf KI, prüfen Sie wichtige Angaben daher in den Verzeichniseinträgen und Anleitungen. Ihr Gespräch bleibt in Ihrem Browser-Tab, und wir speichern weder Frage- noch Antworttexte. Für die Antwort wird jede Frage an einen KI-Anbieter gesendet; geben Sie daher bitte keine personenbezogenen Daten ein.',
   partHansConnects: 'er nutzt dieselben Werkzeuge wie der MCP-Server, sodass Sie die Antworten des Verzeichnisses erhalten, ohne einen eigenen Assistenten einzurichten.',
   partAcademyTitle: "PromptQuorum Academy",
   partAcademyOneLiner: "Ein kurzes Lernprogramm, zugeschnitten auf Ihr Thema, Ihre Zeit und Ihr Niveau.",
