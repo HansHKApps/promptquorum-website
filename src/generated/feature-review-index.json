@@ -6173,5 +6173,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
+  },
+  "agent-safehouse": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agent-safehouse-review",
+    "url": "/power-local-llm/agent-safehouse-review"
   }
 }

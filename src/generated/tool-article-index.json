@@ -3918,7 +3918,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 60,
+    "totalCount": 61,
     "capped": true
   },
   "ShellGPT": {
@@ -9780,7 +9780,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Zed": {
@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 115,
+    "totalCount": 116,
     "capped": true
   },
   "MaxKB": {
@@ -46435,6 +46435,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -46480,17 +46488,9 @@
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crisp-video-review",
-        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
-        "url": "/power-local-llm/crisp-video-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 396,
     "capped": true
   },
   "AutoRAG": {
@@ -51141,6 +51141,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -51202,17 +51210,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voik-review",
-        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
-        "url": "/power-local-llm/voik-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1076,
+    "totalCount": 1077,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55459,6 +55459,20 @@
         "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Agent Safehouse": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
+        "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
