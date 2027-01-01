@@ -93,7 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "What the Project Describes",
+        label: "Features",
         anchor: "key-features"
       },
       {
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Details: "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "Version reviewed: 3.2.1. The release notes say both DMGs and the command-line package are signed with Developer ID and notarized. We did not record the price of the iPhone purchase."
+        note: "Version reviewed: 3.2.1. The release notes say both DMGs and the command-line package are signed with Developer ID and notarized. The App Store listing shows the price of the iPhone purchase."
       },
       requirements: {
         id: "requirements",
@@ -224,24 +224,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "What the sources say"
+          "Details"
         ],
         rows: [
           {
             Item: "Mac",
-            "What the sources say": "Apple Silicon, macOS 26.0 or newer, 8 GB of memory (16 GB or more for long projects)"
+            Details: "Apple Silicon, macOS 26.0 or newer, 8 GB of memory (16 GB or more for long projects)"
           },
           {
             Item: "iPhone and iPad",
-            "What the sources say": "iPhone 15 Pro or newer, or an eligible iPad with 8 GB or more, on iOS 26.0 or newer"
+            Details: "iPhone 15 Pro or newer, or an eligible iPad with 8 GB or more, on iOS 26.0 or newer"
           },
           {
             Item: "Model files",
-            "What the sources say": "About 2.2 GB per mode, downloaded once"
+            Details: "About 2.2 GB per mode, downloaded once"
           },
           {
             Item: "Windows, Linux, Android",
-            "What the sources say": "Not offered"
+            Details: "Not offered"
           }
         ],
         note: "The project says generated speech can still skip a word or miss the requested delivery, so listen before you use it."
@@ -266,32 +266,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "Item",
-          "What the project states"
+          "Details"
         ],
         rows: [
           {
             Item: "Speech model",
-            "What the project states": "Qwen3-TTS, 1.7 billion parameters per mode"
+            Details: "Qwen3-TTS, 1.7 billion parameters per mode"
           },
           {
             Item: "Where it runs",
-            "What the project states": "On your Apple Silicon, without Python or a server"
+            Details: "On your Apple Silicon, without Python or a server"
           },
           {
             Item: "Download",
-            "What the project states": "Once per mode from Hugging Face, about 2.2 GB"
+            Details: "Once per mode from Hugging Face, about 2.2 GB"
           },
           {
             Item: "Other models",
-            "What the project states": "The 3.2.1 README lists no option to add your own"
+            Details: "The 3.2.1 README lists no option to add your own"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "What the Project Describes",
+        title: "Features",
         content: [
-          "**Four things the project describes.**"
+          "**Vocello covers four jobs.**"
         ],
         items: [
           "**Built-in Voice.** Nine speakers in ten languages with delivery presets such as calm or whisper.",
@@ -545,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Was das Projekt beschreibt",
+        label: "Funktionen",
         anchor: "key-features"
       },
       {
@@ -665,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Angaben: "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "Betrachtete Version: 3.2.1. Laut Release Notes sind beide DMGs und das Kommandozeilenpaket mit Developer ID signiert und notarisiert. Den Preis des iPhone-Kaufs haben wir nicht erfasst."
+        note: "Betrachtete Version: 3.2.1. Laut Release Notes sind beide DMGs und das Kommandozeilenpaket mit Developer ID signiert und notarisiert. Den Preis des iPhone-Kaufs zeigt der App-Store-Eintrag."
       },
       requirements: {
         id: "requirements",
@@ -676,24 +676,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Punkt",
-          "Laut Quellen"
+          "Angaben"
         ],
         rows: [
           {
             Punkt: "Mac",
-            "Laut Quellen": "Apple Silicon, macOS 26.0 oder neuer, 8 GB Speicher (16 GB oder mehr für lange Projekte)"
+            Angaben: "Apple Silicon, macOS 26.0 oder neuer, 8 GB Speicher (16 GB oder mehr für lange Projekte)"
           },
           {
             Punkt: "iPhone und iPad",
-            "Laut Quellen": "iPhone 15 Pro oder neuer bzw. geeignetes iPad mit mindestens 8 GB, iOS 26.0 oder neuer"
+            Angaben: "iPhone 15 Pro oder neuer bzw. geeignetes iPad mit mindestens 8 GB, iOS 26.0 oder neuer"
           },
           {
             Punkt: "Modelldateien",
-            "Laut Quellen": "Etwa 2,2 GB pro Modus, einmaliger Download"
+            Angaben: "Etwa 2,2 GB pro Modus, einmaliger Download"
           },
           {
             Punkt: "Windows, Linux, Android",
-            "Laut Quellen": "Nicht angeboten"
+            Angaben: "Nicht angeboten"
           }
         ],
         note: "Laut Projekt kann erzeugte Sprache weiterhin ein Wort auslassen oder den gewünschten Ton verfehlen; hören Sie vor der Nutzung hinein."
@@ -718,32 +718,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "Punkt",
-          "Angabe des Projekts"
+          "Angaben"
         ],
         rows: [
           {
             Punkt: "Sprachmodell",
-            "Angabe des Projekts": "Qwen3-TTS, 1,7 Milliarden Parameter je Modus"
+            Angaben: "Qwen3-TTS, 1,7 Milliarden Parameter je Modus"
           },
           {
             Punkt: "Wo es läuft",
-            "Angabe des Projekts": "Auf Apple Silicon, ohne Python und Server"
+            Angaben: "Auf Apple Silicon, ohne Python und Server"
           },
           {
             Punkt: "Download",
-            "Angabe des Projekts": "Einmal je Modus von Hugging Face, ca. 2,2 GB"
+            Angaben: "Einmal je Modus von Hugging Face, ca. 2,2 GB"
           },
           {
             Punkt: "Andere Modelle",
-            "Angabe des Projekts": "Laut README 3.2.1 keine Option für eigene"
+            Angaben: "Laut README 3.2.1 keine Option für eigene"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "Was das Projekt beschreibt",
+        title: "Funktionen",
         content: [
-          "**Vier Dinge, die das Projekt beschreibt.**"
+          "**Vocello deckt vier Aufgaben ab.**"
         ],
         items: [
           "**Built-in Voice.** Neun Stimmen in zehn Sprachen mit Vorgaben wie ruhig oder geflüstert.",
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Lo que describe el proyecto",
+        label: "Funciones",
         anchor: "key-features"
       },
       {
@@ -1053,7 +1053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Detalles: "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "Versión revisada: 3.2.1. Las notas dicen que ambos DMG y el paquete de línea de comandos van firmados con Developer ID y notarizados. No registramos el precio de la compra en iPhone."
+        note: "Versión revisada: 3.2.1. Las notas dicen que ambos DMG y el paquete de línea de comandos van firmados con Developer ID y notarizados. El precio de la compra en iPhone figura en la ficha de App Store."
       },
       requirements: {
         id: "requirements",
@@ -1064,24 +1064,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Elemento",
-          "Lo que dicen las fuentes"
+          "Detalles"
         ],
         rows: [
           {
             Elemento: "Mac",
-            "Lo que dicen las fuentes": "Apple Silicon, macOS 26.0 o posterior, 8 GB de memoria (16 GB o más para proyectos largos)"
+            Detalles: "Apple Silicon, macOS 26.0 o posterior, 8 GB de memoria (16 GB o más para proyectos largos)"
           },
           {
             Elemento: "iPhone y iPad",
-            "Lo que dicen las fuentes": "iPhone 15 Pro o posterior, o un iPad compatible con 8 GB o más, con iOS 26.0"
+            Detalles: "iPhone 15 Pro o posterior, o un iPad compatible con 8 GB o más, con iOS 26.0"
           },
           {
             Elemento: "Archivos de modelo",
-            "Lo que dicen las fuentes": "Unos 2,2 GB por modo, descarga única"
+            Detalles: "Unos 2,2 GB por modo, descarga única"
           },
           {
             Elemento: "Windows, Linux, Android",
-            "Lo que dicen las fuentes": "No disponibles"
+            Detalles: "No disponibles"
           }
         ],
         note: "El proyecto advierte que el habla generada puede saltarse una palabra o no lograr el tono pedido; escúchala antes de usarla."
@@ -1106,32 +1106,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "Aspecto",
-          "Lo que indica el proyecto"
+          "Detalles"
         ],
         rows: [
           {
             Aspecto: "Modelo de voz",
-            "Lo que indica el proyecto": "Qwen3-TTS, 1.700 millones de parámetros por modo"
+            Detalles: "Qwen3-TTS, 1.700 millones de parámetros por modo"
           },
           {
             Aspecto: "Dónde corre",
-            "Lo que indica el proyecto": "En Apple Silicon, sin Python ni servidor"
+            Detalles: "En Apple Silicon, sin Python ni servidor"
           },
           {
             Aspecto: "Descarga",
-            "Lo que indica el proyecto": "Una vez por modo desde Hugging Face, unos 2,2 GB"
+            Detalles: "Una vez por modo desde Hugging Face, unos 2,2 GB"
           },
           {
             Aspecto: "Otros modelos",
-            "Lo que indica el proyecto": "El README 3.2.1 no permite añadir los tuyos"
+            Detalles: "El README 3.2.1 no permite añadir los tuyos"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "Lo que describe el proyecto",
+        title: "Funciones",
         content: [
-          "**Cuatro funciones que describe el proyecto.**"
+          "**Vocello cubre cuatro tareas.**"
         ],
         items: [
           "**Built-in Voice.** Nueve voces en diez idiomas con estilos como calma o susurro.",
@@ -1321,7 +1321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Ce que décrit le projet",
+        label: "Fonctions",
         anchor: "key-features"
       },
       {
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Détails": "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "Version examinée : 3.2.1. Les notes indiquent que les deux DMG et le paquet en ligne de commande sont signés Developer ID et notarisés. Nous n’avons pas relevé le prix de l’achat iPhone."
+        note: "Version examinée : 3.2.1. Les notes indiquent que les deux DMG et le paquet en ligne de commande sont signés Developer ID et notarisés. Le prix de l’achat iPhone figure sur la fiche App Store."
       },
       requirements: {
         id: "requirements",
@@ -1452,24 +1452,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Élément",
-          "Ce que disent les sources"
+          "Détails"
         ],
         rows: [
           {
             "Élément": "Mac",
-            "Ce que disent les sources": "Apple Silicon, macOS 26.0 ou plus récent, 8 Go de mémoire (16 Go ou plus pour les longs projets)"
+            "Détails": "Apple Silicon, macOS 26.0 ou plus récent, 8 Go de mémoire (16 Go ou plus pour les longs projets)"
           },
           {
             "Élément": "iPhone et iPad",
-            "Ce que disent les sources": "iPhone 15 Pro ou plus récent, ou iPad compatible de 8 Go ou plus, sous iOS 26.0"
+            "Détails": "iPhone 15 Pro ou plus récent, ou iPad compatible de 8 Go ou plus, sous iOS 26.0"
           },
           {
             "Élément": "Fichiers de modèle",
-            "Ce que disent les sources": "Environ 2,2 Go par mode, téléchargement unique"
+            "Détails": "Environ 2,2 Go par mode, téléchargement unique"
           },
           {
             "Élément": "Windows, Linux, Android",
-            "Ce que disent les sources": "Non proposés"
+            "Détails": "Non proposés"
           }
         ],
         note: "Le projet précise que la parole générée peut encore sauter un mot ou manquer le ton demandé ; écoutez avant de l’utiliser."
@@ -1494,32 +1494,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "Élément",
-          "Ce qu’indique le projet"
+          "Détails"
         ],
         rows: [
           {
             "Élément": "Modèle vocal",
-            "Ce qu’indique le projet": "Qwen3-TTS, 1,7 milliard de paramètres par mode"
+            "Détails": "Qwen3-TTS, 1,7 milliard de paramètres par mode"
           },
           {
             "Élément": "Exécution",
-            "Ce qu’indique le projet": "Sur Apple Silicon, sans Python ni serveur"
+            "Détails": "Sur Apple Silicon, sans Python ni serveur"
           },
           {
             "Élément": "Téléchargement",
-            "Ce qu’indique le projet": "Une fois par mode, Hugging Face, env. 2,2 Go"
+            "Détails": "Une fois par mode, Hugging Face, env. 2,2 Go"
           },
           {
             "Élément": "Autres modèles",
-            "Ce qu’indique le projet": "Le README 3.2.1 n’en propose pas d’ajouter"
+            "Détails": "Le README 3.2.1 n’en propose pas d’ajouter"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "Ce que décrit le projet",
+        title: "Fonctions",
         content: [
-          "**Quatre fonctions décrites par le projet.**"
+          "**Vocello couvre quatre usages.**"
         ],
         items: [
           "**Built-in Voice.** Neuf voix en dix langues avec des styles comme calme ou chuchoté.",
@@ -1709,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "プロジェクトが説明する機能",
+        label: "機能",
         anchor: "key-features"
       },
       {
@@ -1829,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "内容": "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "確認したバージョン：3.2.1。リリースノートによると、両DMGとコマンドライン版はDeveloper IDで署名・公証されています。iPhoneの購入価格は記録していません。"
+        note: "確認したバージョン：3.2.1。リリースノートによると、両DMGとコマンドライン版はDeveloper IDで署名・公証されています。iPhoneの購入価格はApp Storeの掲載ページで確認できます。"
       },
       requirements: {
         id: "requirements",
@@ -1840,24 +1840,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "項目",
-          "出典の記載"
+          "詳細"
         ],
         rows: [
           {
             "項目": "Mac",
-            "出典の記載": "Apple Silicon、macOS 26.0以降、メモリ8GB（長いプロジェクトは16GB以上）"
+            "詳細": "Apple Silicon、macOS 26.0以降、メモリ8GB（長いプロジェクトは16GB以上）"
           },
           {
             "項目": "iPhone・iPad",
-            "出典の記載": "iPhone 15 Pro以降、または8GB以上の対応iPad、iOS 26.0以降"
+            "詳細": "iPhone 15 Pro以降、または8GB以上の対応iPad、iOS 26.0以降"
           },
           {
             "項目": "モデル",
-            "出典の記載": "モードごとに約2.2GB、初回のみ"
+            "詳細": "モードごとに約2.2GB、初回のみ"
           },
           {
             "項目": "Windows・Linux・Android",
-            "出典の記載": "非対応"
+            "詳細": "非対応"
           }
         ],
         note: "プロジェクトは、生成音声が単語を飛ばしたり指定の話し方にならない場合があるため、使う前に聴くよう勧めています。"
@@ -1882,32 +1882,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "項目",
-          "プロジェクトの記載"
+          "詳細"
         ],
         rows: [
           {
             "項目": "音声モデル",
-            "プロジェクトの記載": "Qwen3-TTS、モードごとに17億パラメーター"
+            "詳細": "Qwen3-TTS、モードごとに17億パラメーター"
           },
           {
             "項目": "実行場所",
-            "プロジェクトの記載": "Apple Silicon上。Pythonもサーバーも不要"
+            "詳細": "Apple Silicon上。Pythonもサーバーも不要"
           },
           {
             "項目": "ダウンロード",
-            "プロジェクトの記載": "モードごとに一度、Hugging Faceから約2.2GB"
+            "詳細": "モードごとに一度、Hugging Faceから約2.2GB"
           },
           {
             "項目": "他のモデル",
-            "プロジェクトの記載": "3.2.1のREADMEに追加する機能の記載はない"
+            "詳細": "3.2.1のREADMEに追加する機能の記載はない"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "プロジェクトが説明する機能",
+        title: "機能",
         content: [
-          "**プロジェクトが説明する4つの機能です。**"
+          "**Vocelloの主な機能は4つです。**"
         ],
         items: [
           "**Built-in Voice。** 10言語の9話者を、落ち着いた声やささやきなどの指定で使えます。",
@@ -2097,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "O que o projeto descreve",
+        label: "Recursos",
         anchor: "key-features"
       },
       {
@@ -2217,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Detalhes: "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "Versão analisada: 3.2.1. As notas dizem que os dois DMG e o pacote de linha de comando são assinados com Developer ID e notarizados. Não registramos o preço da compra no iPhone."
+        note: "Versão analisada: 3.2.1. As notas dizem que os dois DMG e o pacote de linha de comando são assinados com Developer ID e notarizados. O preço da compra no iPhone aparece na página da App Store."
       },
       requirements: {
         id: "requirements",
@@ -2228,24 +2228,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "O que dizem as fontes"
+          "Detalhes"
         ],
         rows: [
           {
             Item: "Mac",
-            "O que dizem as fontes": "Apple Silicon, macOS 26.0 ou mais novo, 8 GB de memória (16 GB ou mais para projetos longos)"
+            Detalhes: "Apple Silicon, macOS 26.0 ou mais novo, 8 GB de memória (16 GB ou mais para projetos longos)"
           },
           {
             Item: "iPhone e iPad",
-            "O que dizem as fontes": "iPhone 15 Pro ou mais novo, ou iPad compatível com 8 GB ou mais, com iOS 26.0"
+            Detalhes: "iPhone 15 Pro ou mais novo, ou iPad compatível com 8 GB ou mais, com iOS 26.0"
           },
           {
             Item: "Arquivos de modelo",
-            "O que dizem as fontes": "Cerca de 2,2 GB por modo, download único"
+            Detalhes: "Cerca de 2,2 GB por modo, download único"
           },
           {
             Item: "Windows, Linux, Android",
-            "O que dizem as fontes": "Não oferecidos"
+            Detalhes: "Não oferecidos"
           }
         ],
         note: "O projeto avisa que a fala gerada ainda pode pular uma palavra ou errar o tom pedido; ouça antes de usar."
@@ -2270,32 +2270,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "Item",
-          "O que o projeto informa"
+          "Detalhes"
         ],
         rows: [
           {
             Item: "Modelo de voz",
-            "O que o projeto informa": "Qwen3-TTS, 1,7 bilhão de parâmetros por modo"
+            Detalhes: "Qwen3-TTS, 1,7 bilhão de parâmetros por modo"
           },
           {
             Item: "Onde roda",
-            "O que o projeto informa": "No Apple Silicon, sem Python nem servidor"
+            Detalhes: "No Apple Silicon, sem Python nem servidor"
           },
           {
             Item: "Download",
-            "O que o projeto informa": "Uma vez por modo, do Hugging Face, ~2,2 GB"
+            Detalhes: "Uma vez por modo, do Hugging Face, ~2,2 GB"
           },
           {
             Item: "Outros modelos",
-            "O que o projeto informa": "O README 3.2.1 não oferece adicionar os seus"
+            Detalhes: "O README 3.2.1 não oferece adicionar os seus"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "O que o projeto descreve",
+        title: "Recursos",
         content: [
-          "**Quatro recursos descritos pelo projeto.**"
+          "**O Vocello cobre quatro tarefas.**"
         ],
         items: [
           "**Built-in Voice.** Nove vozes em dez idiomas com estilos como calmo ou sussurro.",
@@ -2485,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "项目描述的功能",
+        label: "功能",
         anchor: "key-features"
       },
       {
@@ -2605,7 +2605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "说明": "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "评测版本：3.2.1。版本说明称两个 DMG 和命令行包均用 Developer ID 签名并经过公证。我们未记录 iPhone 内购价格。"
+        note: "评测版本：3.2.1。版本说明称两个 DMG 和命令行包均用 Developer ID 签名并经过公证。iPhone 内购价格见 App Store 页面。"
       },
       requirements: {
         id: "requirements",
@@ -2616,24 +2616,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "项目",
-          "来源说法"
+          "详情"
         ],
         rows: [
           {
             "项目": "Mac",
-            "来源说法": "Apple Silicon，macOS 26.0 及以上，8 GB 内存（长项目建议 16 GB 以上）"
+            "详情": "Apple Silicon，macOS 26.0 及以上，8 GB 内存（长项目建议 16 GB 以上）"
           },
           {
             "项目": "iPhone 和 iPad",
-            "来源说法": "iPhone 15 Pro 及以上，或内存 8 GB 以上的支持机型 iPad，iOS 26.0 及以上"
+            "详情": "iPhone 15 Pro 及以上，或内存 8 GB 以上的支持机型 iPad，iOS 26.0 及以上"
           },
           {
             "项目": "模型文件",
-            "来源说法": "每种模式约 2.2 GB，只下载一次"
+            "详情": "每种模式约 2.2 GB，只下载一次"
           },
           {
             "项目": "Windows、Linux、Android",
-            "来源说法": "不提供"
+            "详情": "不提供"
           }
         ],
         note: "项目方提示生成的语音仍可能漏词或偏离指定语气，使用前请先试听。"
@@ -2658,32 +2658,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "项目",
-          "项目方说明"
+          "详情"
         ],
         rows: [
           {
             "项目": "语音模型",
-            "项目方说明": "Qwen3-TTS，每种模式 17 亿参数"
+            "详情": "Qwen3-TTS，每种模式 17 亿参数"
           },
           {
             "项目": "运行位置",
-            "项目方说明": "在 Apple Silicon 上，无需 Python 或服务器"
+            "详情": "在 Apple Silicon 上，无需 Python 或服务器"
           },
           {
             "项目": "下载",
-            "项目方说明": "每种模式下载一次，来自 Hugging Face，约 2.2 GB"
+            "详情": "每种模式下载一次，来自 Hugging Face，约 2.2 GB"
           },
           {
             "项目": "其他模型",
-            "项目方说明": "3.2.1 的 README 未列出添加自有模型的功能"
+            "详情": "3.2.1 的 README 未列出添加自有模型的功能"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "项目描述的功能",
+        title: "功能",
         content: [
-          "**项目介绍的四项功能。**"
+          "**Vocello 主要有四项功能。**"
         ],
         items: [
           "**Built-in Voice。** 十种语言的九个说话人，可设定平静、耳语等语气。",
@@ -2873,7 +2873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "ما يصفه المشروع",
+        label: "الميزات",
         anchor: "key-features"
       },
       {
@@ -2993,7 +2993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التفاصيل": "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "الإصدار المراجَع: 3.2.1. تذكر ملاحظات الإصدار أن ملفي DMG وحزمة سطر الأوامر موقّعة بمعرّف Developer ID وموثّقة. لم نسجّل سعر الشراء على iPhone."
+        note: "الإصدار المراجَع: 3.2.1. تذكر ملاحظات الإصدار أن ملفي DMG وحزمة سطر الأوامر موقّعة بمعرّف Developer ID وموثّقة. يظهر سعر الشراء على iPhone في صفحة App Store."
       },
       requirements: {
         id: "requirements",
@@ -3004,24 +3004,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "البند",
-          "ما تقوله المصادر"
+          "التفاصيل"
         ],
         rows: [
           {
             "البند": "Mac",
-            "ما تقوله المصادر": "Apple Silicon وmacOS 26.0 أو أحدث و8 GB ذاكرة (16 GB فأكثر للمشاريع الطويلة)"
+            "التفاصيل": "Apple Silicon وmacOS 26.0 أو أحدث و8 GB ذاكرة (16 GB فأكثر للمشاريع الطويلة)"
           },
           {
             "البند": "iPhone وiPad",
-            "ما تقوله المصادر": "iPhone 15 Pro أو أحدث، أو iPad مؤهل بذاكرة 8 GB فأكثر، مع iOS 26.0"
+            "التفاصيل": "iPhone 15 Pro أو أحدث، أو iPad مؤهل بذاكرة 8 GB فأكثر، مع iOS 26.0"
           },
           {
             "البند": "ملفات النموذج",
-            "ما تقوله المصادر": "نحو 2.2 GB لكل وضع، تُنزَّل مرة واحدة"
+            "التفاصيل": "نحو 2.2 GB لكل وضع، تُنزَّل مرة واحدة"
           },
           {
             "البند": "Windows وLinux وAndroid",
-            "ما تقوله المصادر": "غير متاحة"
+            "التفاصيل": "غير متاحة"
           }
         ],
         note: "ينبّه المشروع إلى أن الكلام المولّد قد يُسقط كلمة أو يخطئ الأسلوب المطلوب، فاستمع إليه قبل استخدامه."
@@ -3046,32 +3046,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "البند",
-          "ما يذكره المشروع"
+          "التفاصيل"
         ],
         rows: [
           {
             "البند": "نموذج الكلام",
-            "ما يذكره المشروع": "Qwen3-TTS، 1.7 مليار معامل لكل وضع"
+            "التفاصيل": "Qwen3-TTS، 1.7 مليار معامل لكل وضع"
           },
           {
             "البند": "مكان التشغيل",
-            "ما يذكره المشروع": "على Apple Silicon دون Python أو خادم"
+            "التفاصيل": "على Apple Silicon دون Python أو خادم"
           },
           {
             "البند": "التنزيل",
-            "ما يذكره المشروع": "مرة لكل وضع من Hugging Face، نحو 2.2 GB"
+            "التفاصيل": "مرة لكل وضع من Hugging Face، نحو 2.2 GB"
           },
           {
             "البند": "نماذج أخرى",
-            "ما يذكره المشروع": "لا يذكر README 3.2.1 إمكانية إضافة نماذجك"
+            "التفاصيل": "لا يذكر README 3.2.1 إمكانية إضافة نماذجك"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "ما يصفه المشروع",
+        title: "الميزات",
         content: [
-          "**أربع ميزات يصفها المشروع.**"
+          "**يغطي Vocello أربع مهام.**"
         ],
         items: [
           "**Built-in Voice.** تسعة أصوات بعشر لغات مع أساليب مثل الهدوء أو الهمس.",
@@ -3261,7 +3261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "프로젝트가 설명하는 기능",
+        label: "기능",
         anchor: "key-features"
       },
       {
@@ -3381,7 +3381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "내용": "[github.com/PowerBeef/Vocello](https://github.com/PowerBeef/Vocello)"
           }
         ],
-        note: "검토 버전: 3.2.1. 릴리스 노트에 따르면 두 DMG와 명령줄 패키지는 Developer ID 서명과 공증을 받았습니다. iPhone 구매 가격은 기록하지 않았습니다."
+        note: "검토 버전: 3.2.1. 릴리스 노트에 따르면 두 DMG와 명령줄 패키지는 Developer ID 서명과 공증을 받았습니다. iPhone 구매 가격은 App Store 페이지에 표시됩니다."
       },
       requirements: {
         id: "requirements",
@@ -3392,24 +3392,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "항목",
-          "출처의 설명"
+          "세부 내용"
         ],
         rows: [
           {
             "항목": "Mac",
-            "출처의 설명": "Apple Silicon, macOS 26.0 이상, 메모리 8GB (긴 프로젝트는 16GB 이상)"
+            "세부 내용": "Apple Silicon, macOS 26.0 이상, 메모리 8GB (긴 프로젝트는 16GB 이상)"
           },
           {
             "항목": "iPhone·iPad",
-            "출처의 설명": "iPhone 15 Pro 이상 또는 8GB 이상의 지원 iPad, iOS 26.0 이상"
+            "세부 내용": "iPhone 15 Pro 이상 또는 8GB 이상의 지원 iPad, iOS 26.0 이상"
           },
           {
             "항목": "모델 파일",
-            "출처의 설명": "모드당 약 2.2GB, 한 번만 다운로드"
+            "세부 내용": "모드당 약 2.2GB, 한 번만 다운로드"
           },
           {
             "항목": "Windows·Linux·Android",
-            "출처의 설명": "제공하지 않음"
+            "세부 내용": "제공하지 않음"
           }
         ],
         note: "프로젝트는 생성 음성이 단어를 빠뜨리거나 원하는 말투를 놓칠 수 있으니 사용 전에 들어 보라고 안내합니다. 한국어로 긴 원고를 쓸 때는 짧게 나눠 확인하세요."
@@ -3434,32 +3434,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: [
           "항목",
-          "프로젝트 설명"
+          "세부 내용"
         ],
         rows: [
           {
             "항목": "음성 모델",
-            "프로젝트 설명": "Qwen3-TTS, 모드당 17억 파라미터"
+            "세부 내용": "Qwen3-TTS, 모드당 17억 파라미터"
           },
           {
             "항목": "실행 위치",
-            "프로젝트 설명": "Apple Silicon, Python이나 서버 불필요"
+            "세부 내용": "Apple Silicon, Python이나 서버 불필요"
           },
           {
             "항목": "다운로드",
-            "프로젝트 설명": "모드당 한 번, Hugging Face에서 약 2.2GB"
+            "세부 내용": "모드당 한 번, Hugging Face에서 약 2.2GB"
           },
           {
             "항목": "다른 모델",
-            "프로젝트 설명": "3.2.1 README에는 직접 추가 기능이 없음"
+            "세부 내용": "3.2.1 README에는 직접 추가 기능이 없음"
           }
         ]
       },
       features: {
         id: "key-features",
-        title: "프로젝트가 설명하는 기능",
+        title: "기능",
         content: [
-          "**프로젝트가 설명하는 네 가지 기능입니다.**"
+          "**Vocello의 주요 기능은 네 가지입니다.**"
         ],
         items: [
           "**Built-in Voice.** 10개 언어의 화자 9명을 차분하게, 속삭임 같은 말투로 씁니다.",

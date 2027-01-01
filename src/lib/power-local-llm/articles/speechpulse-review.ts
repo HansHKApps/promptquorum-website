@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install SpeechPulse",
         content: "**Read the refund policy and the model hardware notes before you pay.**",
         items: [
-          "Not on the first screen: all software sales are final and non-refundable, per the [refund policy](https://speechpulse.com/refunds/).",
+          "Refunds: all software sales are final and non-refundable, per the [refund policy](https://speechpulse.com/refunds/).",
           "Hardware: the maker recommends an NVIDIA GPU for medium and large models in live dictation; its example takes under 2 seconds on an RTX 3060 and 16 seconds on a Core i5-12400 CPU.",
           "Known limit: real-time mode and Type mode do not currently work in Windows 11 Notepad.",
           "Alternatives: [Handy](/power-local-llm/handy-review) if you want free open source, [VoiceTypr](/power-local-llm/voicetypr-review) for another one-time licence."
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "4 Min. Lesezeit",
     educationalLevel: "Beginner",
     affiliateDisclosure: false,
-    primaryTerm: "SpeechPulse Test",
+    primaryTerm: "SpeechPulse Rezension",
     targetKeywords: [
       "SpeechPulse Test",
       "SpeechPulse",
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Bevor Sie SpeechPulse installieren",
         content: "**Lesen Sie vor dem Kauf die Erstattungsregel und die Hardwarehinweise zu den Modellen.**",
         items: [
-          "Nicht auf dem ersten Bildschirm: Alle Softwarekäufe sind endgültig und nicht erstattungsfähig, so die [Erstattungsrichtlinie](https://speechpulse.com/refunds/).",
+          "Erstattung: Alle Softwarekäufe sind endgültig und nicht erstattungsfähig, so die [Erstattungsrichtlinie](https://speechpulse.com/refunds/).",
           "Hardware: Für mittlere und große Modelle beim Live-Diktat empfiehlt der Hersteller eine NVIDIA-GPU; sein Beispiel braucht unter 2 Sekunden auf einer RTX 3060 und 16 Sekunden auf einer Core-i5-12400-CPU.",
           "Bekannte Grenze: Echtzeit- und Tippmodus funktionieren derzeit nicht im Editor (Notepad) von Windows 11.",
           "Alternativen: [Handy](/de/power-local-llm/handy-review) als kostenloses Open Source, [VoiceTypr](/de/power-local-llm/voicetypr-review) mit einmaliger Lizenz."
@@ -885,9 +885,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterführende Artikel",
         items: [
-          "[Handy im Test](/de/power-local-llm/handy-review): kostenloses quelloffenes Diktat.",
-          "[VoiceTypr im Test](/de/power-local-llm/voicetypr-review): Diktat mit Einmallizenz für Mac und Windows.",
-          "[OpenWhispr im Test](/de/power-local-llm/openwhispr-review): lokales und Cloud-Diktat.",
+          "[Handy Rezension](/de/power-local-llm/handy-review): kostenloses quelloffenes Diktat.",
+          "[VoiceTypr Rezension](/de/power-local-llm/voicetypr-review): Diktat mit Einmallizenz für Mac und Windows.",
+          "[OpenWhispr Rezension](/de/power-local-llm/openwhispr-review): lokales und Cloud-Diktat.",
           "[Verzeichnis für lokale KI-Apps](/de/directory): der vollständige Katalog lokaler KI-Werkzeuge."
         ]
       }
@@ -1042,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer SpeechPulse",
         content: "**Lisez la politique de remboursement et les notes matérielles avant de payer.**",
         items: [
-          "Absent du premier écran : toutes les ventes de logiciels sont définitives et non remboursables, selon la [politique de remboursement](https://speechpulse.com/refunds/).",
+          "Remboursement : toutes les ventes de logiciels sont définitives et non remboursables, selon la [politique de remboursement](https://speechpulse.com/refunds/).",
           "Matériel : l’éditeur recommande un GPU NVIDIA pour les modèles moyens et grands en direct ; son exemple prend moins de 2 secondes sur une RTX 3060 et 16 secondes sur un CPU Core i5-12400.",
           "Limite connue : les modes temps réel et frappe ne fonctionnent pas actuellement dans le Bloc-notes de Windows 11.",
           "Alternatives : [Handy](/fr/power-local-llm/handy-review) gratuit et open source, [VoiceTypr](/fr/power-local-llm/voicetypr-review) à licence unique."
@@ -1436,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar SpeechPulse",
         content: "**Lee la política de reembolso y las notas de hardware antes de pagar.**",
         items: [
-          "No está en la primera pantalla: todas las ventas de software son definitivas y no reembolsables, según la [política de reembolso](https://speechpulse.com/refunds/).",
+          "Reembolsos: todas las ventas de software son definitivas y no reembolsables, según la [política de reembolso](https://speechpulse.com/refunds/).",
           "Hardware: el fabricante recomienda una GPU NVIDIA para modelos medianos y grandes en directo; su ejemplo tarda menos de 2 segundos en una RTX 3060 y 16 segundos en una CPU Core i5-12400.",
           "Límite conocido: los modos en tiempo real y de tecleo no funcionan ahora en el Bloc de notas de Windows 11.",
           "Alternativas: [Handy](/es/power-local-llm/handy-review) gratis y de código abierto, [VoiceTypr](/es/power-local-llm/voicetypr-review) con licencia única."
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o SpeechPulse",
         content: "**Leia a política de reembolso e as notas de hardware antes de pagar.**",
         items: [
-          "Não está na primeira tela: todas as vendas de software são definitivas e sem reembolso, segundo a [política de reembolso](https://speechpulse.com/refunds/).",
+          "Reembolso: todas as vendas de software são definitivas e sem reembolso, segundo a [política de reembolso](https://speechpulse.com/refunds/).",
           "Hardware: o desenvolvedor recomenda uma GPU NVIDIA para modelos médios e grandes ao vivo; o exemplo dele leva menos de 2 segundos em uma RTX 3060 e 16 segundos em uma CPU Core i5-12400.",
           "Limite conhecido: os modos em tempo real e de digitação não funcionam hoje no Bloco de Notas do Windows 11.",
           "Alternativas: [Handy](/pt/power-local-llm/handy-review) gratuito e de código aberto, [VoiceTypr](/pt/power-local-llm/voicetypr-review) com licença única."
@@ -2224,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "SpeechPulseをインストールする前に",
         content: "**支払い前に、返金方針とモデルに必要なハードウェアを確認してください。**",
         items: [
-          "最初の画面にない点：[返金ポリシー](https://speechpulse.com/refunds/)によると、ソフトの販売はすべて確定で返金されません。",
+          "返金：[返金ポリシー](https://speechpulse.com/refunds/)によると、ソフトの販売はすべて確定で返金されません。",
           "ハードウェア：開発元は中・大モデルのリアルタイム利用にNVIDIA GPUを推奨しています。例ではRTX 3060で2秒未満、Core i5-12400のCPUで16秒です。",
           "既知の制限：リアルタイムモードとタイプモードは、現在Windows 11のメモ帳では動きません。",
           "代替：無料のオープンソースなら[Handy](/ja/power-local-llm/handy-review)、買い切りなら[VoiceTypr](/ja/power-local-llm/voicetypr-review)。"
@@ -2618,7 +2618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 SpeechPulse 之前",
         content: "**付款前请阅读退款政策和模型硬件说明。**",
         items: [
-          "首屏未提及：据[退款政策](https://speechpulse.com/refunds/)，所有软件销售一经完成不予退款。",
+          "退款：据[退款政策](https://speechpulse.com/refunds/)，所有软件销售一经完成不予退款。",
           "硬件：开发者建议中大型模型实时听写使用 NVIDIA 显卡；其示例在 RTX 3060 上不到 2 秒，在 Core i5-12400 CPU 上需 16 秒。",
           "已知限制：实时模式和打字模式目前无法用于 Windows 11 记事本。",
           "替代方案：免费开源可看 [Handy](/zh/power-local-llm/handy-review)，一次性授权可看 [VoiceTypr](/zh/power-local-llm/voicetypr-review)。"
@@ -3012,7 +3012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت SpeechPulse",
         content: "**اقرأ سياسة الاسترداد وملاحظات عتاد النماذج قبل الدفع.**",
         items: [
-          "ما لا يظهر في الشاشة الأولى: كل مبيعات البرامج نهائية وغير قابلة للاسترداد وفق [سياسة الاسترداد](https://speechpulse.com/refunds/).",
+          "الاسترداد: كل مبيعات البرامج نهائية وغير قابلة للاسترداد وفق [سياسة الاسترداد](https://speechpulse.com/refunds/).",
           "العتاد: ينصح المطوّر ببطاقة NVIDIA للنماذج المتوسطة والكبيرة أثناء الإملاء المباشر، ويستغرق مثاله أقل من ثانيتين على RTX 3060 و16 ثانية على معالج Core i5-12400.",
           "حد معروف: وضعا الوقت الفعلي والكتابة لا يعملان حاليًا في المفكرة على Windows 11.",
           "بدائل: [Handy](/ar/power-local-llm/handy-review) المجاني مفتوح المصدر، و[VoiceTypr](/ar/power-local-llm/voicetypr-review) برخصة لمرة واحدة."
@@ -3406,7 +3406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "SpeechPulse 설치 전 확인할 점",
         content: "**결제 전에 환불 정책과 모델 하드웨어 안내를 읽으세요.**",
         items: [
-          "첫 화면에 없는 점: [환불 정책](https://speechpulse.com/refunds/)에 따르면 모든 소프트웨어 판매는 확정이며 환불되지 않습니다.",
+          "환불: [환불 정책](https://speechpulse.com/refunds/)에 따르면 모든 소프트웨어 판매는 확정이며 환불되지 않습니다.",
           "하드웨어: 개발자는 중·대형 모델의 실시간 받아쓰기에 NVIDIA GPU를 권장합니다. 예시는 RTX 3060에서 2초 미만, Core i5-12400 CPU에서 16초입니다.",
           "알려진 제한: 실시간 모드와 타이핑 모드는 현재 Windows 11 메모장에서 작동하지 않습니다.",
           "대안: 무료 오픈소스는 [Handy](/ko/power-local-llm/handy-review), 일회 라이선스는 [VoiceTypr](/ko/power-local-llm/voicetypr-review)."

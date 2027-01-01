@@ -30,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia is a free iPhone and iPad app that, per its maker, transcribes speech on the device with Whisper Large V3 Turbo. This review is based on its App Store listing, website, privacy policy and terms.",
     metaDescription: "Ondia review: offline speech-to-text for iPhone and iPad with Whisper on the device and named speakers, about 100 languages. Setup, Pro prices and limits.",
     twitterDescription: "Ondia review: offline speech-to-text for iPhone and iPad with Whisper on the device and named speakers, about 100 languages. Setup, Pro prices and limits.",
-    audience: "iPhone and iPad owners who want to know what Ondia’s free plan includes, what Pro adds, what it needs, what data its policy says leaves the device, and which claims the sources leave unconfirmed.",
+    audience: "iPhone and iPad owners who want to know what Ondia’s free plan includes, what Pro adds, what it needs and what data its policy says leaves the device.",
     readTime: "7 min read",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "$3.99 a month, $17.99 a year or $34.99 once, per the maker"
           }
         ],
-        note: "Version reviewed: 1.0.2, dated 13 December 2026 per the App Store lookup, which is the latest upstream update at the time of checking; its release note only mentions a rating prompt. The app is 14.3 MB per the listing, plus the model download. The maker states prices in US dollars and says the App Store shows them in your currency; subscriptions renew automatically until cancelled in iOS Settings."
+        note: "Current version: 1.0.2, dated 13 December 2026 in the App Store; its release note only mentions a rating prompt. The app is 14.3 MB per the listing, plus the model download. The maker states prices in US dollars and says the App Store shows them in your currency; subscriptions renew automatically until cancelled in iOS Settings."
       },
       requirements: {
         id: "requirements",
@@ -232,32 +232,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "What the sources say"
+          "Details"
         ],
         rows: [
           {
             Item: "Operating system",
-            "What the sources say": "iOS 18.0 or later on iPhone and iPad"
+            Details: "iOS 18.0 or later on iPhone and iPad"
           },
           {
             Item: "Speech model",
-            "What the sources say": "Whisper Large V3 Turbo, downloaded once from Hugging Face"
+            Details: "Whisper Large V3 Turbo, downloaded once from Hugging Face"
           },
           {
             Item: "Device",
-            "What the sources say": "iPhone 13 or newer recommended; an Apple Watch app starts recordings from the wrist"
+            Details: "iPhone 13 or newer recommended; an Apple Watch app starts recordings from the wrist"
           },
           {
             Item: "Summaries",
-            "What the sources say": "Need an Apple Intelligence-capable device and Ondia Pro"
+            Details: "Need an Apple Intelligence-capable device and Ondia Pro"
           },
           {
             Item: "Storage",
-            "What the sources say": "The app (14.3 MB on the App Store) plus the model and your recordings"
+            Details: "The app (14.3 MB on the App Store) plus the model and your recordings"
           },
           {
             Item: "Languages",
-            "What the sources say": "About 100 transcription languages per the maker, including Japanese and Korean; the website is in English and Spanish"
+            Details: "About 100 transcription languages per the maker, including Japanese and Korean; the website is in English and Spanish"
           }
         ],
         note: "No transcription speed, battery or accuracy figures are published, so performance on your device is unknown."
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia ist eine kostenlose iPhone- und iPad-App, die laut Hersteller Sprache auf dem Gerät mit Whisper Large V3 Turbo transkribiert. Diese Rezension beruht auf dem App-Store-Eintrag, der Website, der Datenschutzerklärung und den Bedingungen.",
     metaDescription: "Ondia Review: Offline-Sprache-zu-Text für iPhone und iPad mit Whisper auf dem Gerät und benannten Sprechern, rund 100 Sprachen. Einrichtung und Pro-Preise.",
     twitterDescription: "Ondia Review: Offline-Sprache-zu-Text für iPhone und iPad mit Whisper auf dem Gerät und benannten Sprechern, rund 100 Sprachen. Einrichtung und Pro-Preise.",
-    audience: "iPhone- und iPad-Besitzer, die wissen wollen, was der Gratisplan von Ondia enthält, was Pro ergänzt, was die App braucht, welche Daten laut Richtlinie das Gerät verlassen und welche Aussagen die Quellen offenlassen.",
+    audience: "iPhone- und iPad-Besitzer, die wissen wollen, was der Gratisplan von Ondia enthält, was Pro ergänzt, was die App braucht und welche Daten laut Richtlinie das Gerät verlassen.",
     readTime: "7 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -730,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So bekommen Sie sie": "3,99 $ im Monat, 17,99 $ im Jahr oder 34,99 $ einmalig, laut Hersteller"
           }
         ],
-        note: "Geprüfte Version: 1.0.2, laut App-Store-Abfrage vom 13. Dezember 2026; das ist das neueste Upstream-Update zum Prüfzeitpunkt, und die Versionsnotiz erwähnt nur eine Bewertungsabfrage. Die App umfasst laut Eintrag 14,3 MB, dazu kommt der Modell-Download. Der Hersteller nennt Preise in US-Dollar und sagt, der App Store zeige sie in Ihrer Währung; Abos verlängern sich automatisch, bis sie in den iOS-Einstellungen gekündigt werden. Preise in US-Dollar; die Preise in Deutschland können abweichen."
+        note: "Aktuelle Version: 1.0.2, im App Store auf den 13. Dezember 2026 datiert; die Versionsnotiz erwähnt nur eine Bewertungsabfrage. Die App umfasst laut Eintrag 14,3 MB, dazu kommt der Modell-Download. Der Hersteller nennt Preise in US-Dollar und sagt, der App Store zeige sie in Ihrer Währung; Abos verlängern sich automatisch, bis sie in den iOS-Einstellungen gekündigt werden. Die Preise in Deutschland können abweichen."
       },
       requirements: {
         id: "requirements",
@@ -740,32 +740,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Punkt",
-          "Was die Quellen sagen"
+          "Angaben"
         ],
         rows: [
           {
             Punkt: "Betriebssystem",
-            "Was die Quellen sagen": "iOS 18.0 oder neuer auf iPhone und iPad"
+            Angaben: "iOS 18.0 oder neuer auf iPhone und iPad"
           },
           {
             Punkt: "Sprachmodell",
-            "Was die Quellen sagen": "Whisper Large V3 Turbo, einmal von Hugging Face geladen"
+            Angaben: "Whisper Large V3 Turbo, einmal von Hugging Face geladen"
           },
           {
             Punkt: "Gerät",
-            "Was die Quellen sagen": "iPhone 13 oder neuer empfohlen; eine Apple-Watch-App startet Aufnahmen vom Handgelenk"
+            Angaben: "iPhone 13 oder neuer empfohlen; eine Apple-Watch-App startet Aufnahmen vom Handgelenk"
           },
           {
             Punkt: "Zusammenfassungen",
-            "Was die Quellen sagen": "Brauchen ein Gerät mit Apple Intelligence und Ondia Pro"
+            Angaben: "Brauchen ein Gerät mit Apple Intelligence und Ondia Pro"
           },
           {
             Punkt: "Speicherplatz",
-            "Was die Quellen sagen": "Die App (14,3 MB im App Store) plus Modell und Ihre Aufnahmen"
+            Angaben: "Die App (14,3 MB im App Store) plus Modell und Ihre Aufnahmen"
           },
           {
             Punkt: "Sprachen",
-            "Was die Quellen sagen": "Laut Hersteller etwa 100 Transkriptionssprachen, darunter Japanisch und Koreanisch; die Website ist auf Englisch und Spanisch"
+            Angaben: "Laut Hersteller etwa 100 Transkriptionssprachen, darunter Japanisch und Koreanisch; die Website ist auf Englisch und Spanisch"
           }
         ],
         note: "Zu Transkriptionsgeschwindigkeit, Akku oder Genauigkeit werden keine Werte veröffentlicht, daher ist die Leistung auf Ihrem Gerät unbekannt."
@@ -981,7 +981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia es una app gratuita para iPhone y iPad que, según su desarrollador, transcribe la voz en el dispositivo con Whisper Large V3 Turbo. Esta reseña se basa en su ficha de App Store, su web, su política de privacidad y sus términos.",
     metaDescription: "Reseña de Ondia: voz a texto sin conexión en iPhone y iPad con Whisper en el dispositivo y hablantes con nombre, unos 100 idiomas. Instalación y precios.",
     twitterDescription: "Reseña de Ondia: voz a texto sin conexión en iPhone y iPad con Whisper en el dispositivo y hablantes con nombre, unos 100 idiomas. Instalación y precios.",
-    audience: "Personas con iPhone o iPad que quieren saber qué incluye el plan gratis de Ondia, qué añade Pro, qué necesita, qué datos salen del dispositivo según su política y qué afirmaciones dejan sin confirmar las fuentes.",
+    audience: "Personas con iPhone o iPad que quieren saber qué incluye el plan gratis de Ondia, qué añade Pro, qué necesita y qué datos salen del dispositivo según su política.",
     readTime: "7 min de lectura",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirla": "$3.99 al mes, $17.99 al año o $34.99 una vez, según el desarrollador"
           }
         ],
-        note: "Versión revisada: 1.0.2, con fecha del 13 de diciembre de 2026 según la consulta a App Store, que es la última actualización original en el momento de la comprobación; su nota de versión solo menciona una petición de valoración. La app ocupa 14.3 MB según la ficha, más la descarga del modelo. El desarrollador indica precios en dólares y dice que App Store los muestra en tu moneda; las suscripciones se renuevan automáticamente hasta que las canceles en los ajustes de iOS. Los precios en tu país pueden variar según impuestos locales."
+        note: "Versión actual: 1.0.2, con fecha del 13 de diciembre de 2026 en App Store; su nota de versión solo menciona una petición de valoración. La app ocupa 14.3 MB según la ficha, más la descarga del modelo. El desarrollador indica precios en dólares y dice que App Store los muestra en tu moneda; las suscripciones se renuevan automáticamente hasta que las canceles en los ajustes de iOS. Los precios en tu país pueden variar según impuestos locales."
       },
       requirements: {
         id: "requirements",
@@ -1183,32 +1183,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Elemento",
-          "Qué dicen las fuentes"
+          "Detalles"
         ],
         rows: [
           {
             Elemento: "Sistema operativo",
-            "Qué dicen las fuentes": "iOS 18.0 o posterior en iPhone y iPad"
+            Detalles: "iOS 18.0 o posterior en iPhone y iPad"
           },
           {
             Elemento: "Modelo de voz",
-            "Qué dicen las fuentes": "Whisper Large V3 Turbo, descargado una vez desde Hugging Face"
+            Detalles: "Whisper Large V3 Turbo, descargado una vez desde Hugging Face"
           },
           {
             Elemento: "Dispositivo",
-            "Qué dicen las fuentes": "Se recomienda iPhone 13 o posterior; una app para Apple Watch inicia grabaciones desde la muñeca"
+            Detalles: "Se recomienda iPhone 13 o posterior; una app para Apple Watch inicia grabaciones desde la muñeca"
           },
           {
             Elemento: "Resúmenes",
-            "Qué dicen las fuentes": "Requieren un dispositivo con Apple Intelligence y Ondia Pro"
+            Detalles: "Requieren un dispositivo con Apple Intelligence y Ondia Pro"
           },
           {
             Elemento: "Almacenamiento",
-            "Qué dicen las fuentes": "La app (14.3 MB en App Store) más el modelo y tus grabaciones"
+            Detalles: "La app (14.3 MB en App Store) más el modelo y tus grabaciones"
           },
           {
             Elemento: "Idiomas",
-            "Qué dicen las fuentes": "Unos 100 idiomas de transcripción según el desarrollador, incluidos japonés y coreano; la web está en inglés y español"
+            Detalles: "Unos 100 idiomas de transcripción según el desarrollador, incluidos japonés y coreano; la web está en inglés y español"
           }
         ],
         note: "No se publican cifras de velocidad de transcripción, batería ni exactitud, así que el rendimiento en tu dispositivo es desconocido."
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia est une appli gratuite pour iPhone et iPad qui, selon son éditeur, transcrit la voix sur l’appareil avec Whisper Large V3 Turbo. Cet avis s’appuie sur sa fiche App Store, son site, sa politique de confidentialité et ses conditions.",
     metaDescription: "Avis Ondia : transcription hors ligne sur iPhone et iPad avec Whisper en local et des locuteurs nommés, environ 100 langues. Installation et tarifs.",
     twitterDescription: "Avis Ondia : transcription hors ligne sur iPhone et iPad avec Whisper en local et des locuteurs nommés, environ 100 langues. Installation et tarifs.",
-    audience: "Les propriétaires d’iPhone et d’iPad qui veulent savoir ce que comprend l’offre gratuite d’Ondia, ce qu’ajoute Pro, ce qu’il faut pour l’utiliser, quelles données quittent l’appareil selon sa politique et quelles affirmations les sources laissent sans confirmation.",
+    audience: "Les propriétaires d’iPhone et d’iPad qui veulent savoir ce que comprend l’offre gratuite d’Ondia, ce qu’ajoute Pro, ce qu’il faut pour l’utiliser et quelles données quittent l’appareil selon sa politique.",
     readTime: "7 min de lecture",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "$3.99 par mois, $17.99 par an ou $34.99 une fois, selon l’éditeur"
           }
         ],
-        note: "Version examinée : 1.0.2, datée du 13 décembre 2026 d’après la requête App Store, soit la dernière mise à jour en amont au moment de la vérification ; sa note de version ne mentionne qu’une invitation à noter l’appli. L’appli pèse 14.3 Mo selon la fiche, plus le téléchargement du modèle. L’éditeur indique des prix en dollars américains et dit que l’App Store les affiche dans votre devise ; les abonnements se renouvellent automatiquement jusqu’à résiliation dans les réglages iOS. Prix en dollars US ; les prix en France peuvent varier."
+        note: "Version actuelle : 1.0.2, datée du 13 décembre 2026 sur l’App Store ; sa note de version ne mentionne qu’une invitation à noter l’appli. L’appli pèse 14.3 Mo selon la fiche, plus le téléchargement du modèle. L’éditeur indique des prix en dollars américains et dit que l’App Store les affiche dans votre devise ; les abonnements se renouvellent automatiquement jusqu’à résiliation dans les réglages iOS. Prix en dollars US ; les prix en France peuvent varier."
       },
       requirements: {
         id: "requirements",
@@ -1626,32 +1626,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Élément",
-          "Ce que disent les sources"
+          "Détails"
         ],
         rows: [
           {
             "Élément": "Système d’exploitation",
-            "Ce que disent les sources": "iOS 18.0 ou plus récent sur iPhone et iPad"
+            "Détails": "iOS 18.0 ou plus récent sur iPhone et iPad"
           },
           {
             "Élément": "Modèle vocal",
-            "Ce que disent les sources": "Whisper Large V3 Turbo, téléchargé une fois depuis Hugging Face"
+            "Détails": "Whisper Large V3 Turbo, téléchargé une fois depuis Hugging Face"
           },
           {
             "Élément": "Appareil",
-            "Ce que disent les sources": "iPhone 13 ou plus récent recommandé ; une appli Apple Watch lance les enregistrements depuis le poignet"
+            "Détails": "iPhone 13 ou plus récent recommandé ; une appli Apple Watch lance les enregistrements depuis le poignet"
           },
           {
             "Élément": "Résumés",
-            "Ce que disent les sources": "Exigent un appareil compatible Apple Intelligence et Ondia Pro"
+            "Détails": "Exigent un appareil compatible Apple Intelligence et Ondia Pro"
           },
           {
             "Élément": "Stockage",
-            "Ce que disent les sources": "L’appli (14.3 Mo sur l’App Store) plus le modèle et vos enregistrements"
+            "Détails": "L’appli (14.3 Mo sur l’App Store) plus le modèle et vos enregistrements"
           },
           {
             "Élément": "Langues",
-            "Ce que disent les sources": "Environ 100 langues de transcription selon l’éditeur, dont le japonais et le coréen ; le site est en anglais et en espagnol"
+            "Détails": "Environ 100 langues de transcription selon l’éditeur, dont le japonais et le coréen ; le site est en anglais et en espagnol"
           }
         ],
         note: "Aucune donnée de vitesse de transcription, de batterie ou d’exactitude n’est publiée : les performances sur votre appareil sont inconnues."
@@ -1867,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondiaは、メーカーによればWhisper Large V3 Turboで端末上で音声を文字起こしする無料のiPhone／iPadアプリです。このレビューはApp Storeの掲載ページ、公式サイト、プライバシーポリシー、利用規約に基づきます。",
     metaDescription: "Ondiaレビュー：iPhoneとiPadの端末上でWhisperを動かし、話者名つきで約100言語を文字起こしするオフラインアプリ。導入手順、Proの料金、制限をまとめます。",
     twitterDescription: "Ondiaレビュー：iPhoneとiPadの端末上でWhisperを動かし、話者名つきで約100言語を文字起こしするオフラインアプリ。導入手順、Proの料金、制限をまとめます。",
-    audience: "Ondiaの無料プランの内容、Proで追加されるもの、必要な環境、ポリシー上で端末の外に出るデータ、情報源で確認できない主張を知りたいiPhone・iPadユーザー。",
+    audience: "Ondiaの無料プランの内容、Proで追加されるもの、必要な環境、ポリシー上で端末の外に出るデータを知りたいiPhone・iPadユーザー。",
     readTime: "7分で読める",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手先": "月額$3.99、年額$17.99、買い切り$34.99（メーカーによる）"
           }
         ],
-        note: "確認したバージョン：1.0.2（App Store照会で2026年12月13日付）。確認時点の最新のアップストリーム更新で、リリースノートには評価依頼の表示についてだけ記載があります。アプリは掲載ページによれば14.3 MBで、これにモデルのダウンロードが加わります。メーカーは料金を米ドルで示し、App Storeでは各自の通貨で表示されると述べています。サブスクリプションはiOSの設定で解約するまで自動更新されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+        note: "現行バージョンは1.0.2（App Storeの日付は2026年12月13日）で、リリースノートには評価依頼の表示についてだけ記載があります。アプリは掲載ページによれば14.3 MBで、これにモデルのダウンロードが加わります。メーカーは料金を米ドルで示し、App Storeでは各自の通貨で表示されると述べています。サブスクリプションはiOSの設定で解約するまで自動更新されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
       requirements: {
         id: "requirements",
@@ -2069,32 +2069,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "項目",
-          "情報源の記述"
+          "詳細"
         ],
         rows: [
           {
             "項目": "OS",
-            "情報源の記述": "iPhone・iPadはiOS 18.0以降"
+            "詳細": "iPhone・iPadはiOS 18.0以降"
           },
           {
             "項目": "音声モデル",
-            "情報源の記述": "Whisper Large V3 Turbo。Hugging Faceから1回ダウンロード"
+            "詳細": "Whisper Large V3 Turbo。Hugging Faceから1回ダウンロード"
           },
           {
             "項目": "端末",
-            "情報源の記述": "iPhone 13以降を推奨。Apple Watchアプリから手首で録音を開始できます"
+            "詳細": "iPhone 13以降を推奨。Apple Watchアプリから手首で録音を開始できます"
           },
           {
             "項目": "要約",
-            "情報源の記述": "Apple Intelligence対応の端末とOndia Proが必要"
+            "詳細": "Apple Intelligence対応の端末とOndia Proが必要"
           },
           {
             "項目": "ストレージ",
-            "情報源の記述": "アプリ本体（App Storeで14.3 MB）と、モデルおよび録音データ"
+            "詳細": "アプリ本体（App Storeで14.3 MB）と、モデルおよび録音データ"
           },
           {
             "項目": "対応言語",
-            "情報源の記述": "メーカーによれば約100の文字起こし言語で、日本語と韓国語を含みます。公式サイトは英語とスペイン語、App Storeの表示言語には日本語も含まれます"
+            "詳細": "メーカーによれば約100の文字起こし言語で、日本語と韓国語を含みます。公式サイトは英語とスペイン語、App Storeの表示言語には日本語も含まれます"
           }
         ],
         note: "文字起こしの速度、バッテリー、精度の数値は公開されていないため、お使いの端末での性能は不明です。"
@@ -2310,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "O Ondia é um app gratuito para iPhone e iPad que, segundo o desenvolvedor, transcreve a voz no aparelho com o Whisper Large V3 Turbo. Esta análise se baseia na página da App Store, no site, na política de privacidade e nos termos.",
     metaDescription: "Análise do Ondia: voz para texto offline no iPhone e iPad com Whisper no aparelho e falantes identificados, cerca de 100 idiomas. Instalação e preços Pro.",
     twitterDescription: "Análise do Ondia: voz para texto offline no iPhone e iPad com Whisper no aparelho e falantes identificados, cerca de 100 idiomas. Instalação e preços Pro.",
-    audience: "Donos de iPhone e iPad que querem saber o que o plano grátis do Ondia inclui, o que o Pro acrescenta, o que ele exige, que dados saem do aparelho segundo a política e quais afirmações as fontes deixam sem confirmação.",
+    audience: "Donos de iPhone e iPad que querem saber o que o plano grátis do Ondia inclui, o que o Pro acrescenta, o que ele exige e que dados saem do aparelho segundo a política.",
     readTime: "7 min de leitura",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -2502,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "$3.99 por mês, $17.99 por ano ou $34.99 uma vez, segundo o desenvolvedor"
           }
         ],
-        note: "Versão analisada: 1.0.2, com data de 13 de dezembro de 2026 segundo a consulta à App Store, que é a atualização mais recente do projeto na hora da verificação; a nota da versão só menciona um pedido de avaliação. O app tem 14.3 MB segundo a página, mais o download do modelo. O desenvolvedor informa preços em dólares americanos e diz que a App Store os mostra na sua moeda; as assinaturas renovam automaticamente até serem canceladas nos ajustes do iOS. Os preços no Brasil podem variar bastante devido a impostos de importação."
+        note: "Versão atual: 1.0.2, com data de 13 de dezembro de 2026 na App Store; a nota da versão só menciona um pedido de avaliação. O app tem 14.3 MB segundo a página, mais o download do modelo. O desenvolvedor informa preços em dólares americanos e diz que a App Store os mostra na sua moeda; as assinaturas renovam automaticamente até serem canceladas nos ajustes do iOS. Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
       requirements: {
         id: "requirements",
@@ -2512,32 +2512,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "Item",
-          "O que as fontes dizem"
+          "Detalhes"
         ],
         rows: [
           {
             Item: "Sistema operacional",
-            "O que as fontes dizem": "iOS 18.0 ou posterior no iPhone e no iPad"
+            Detalhes: "iOS 18.0 ou posterior no iPhone e no iPad"
           },
           {
             Item: "Modelo de voz",
-            "O que as fontes dizem": "Whisper Large V3 Turbo, baixado uma vez do Hugging Face"
+            Detalhes: "Whisper Large V3 Turbo, baixado uma vez do Hugging Face"
           },
           {
             Item: "Aparelho",
-            "O que as fontes dizem": "iPhone 13 ou mais novo recomendado; um app para Apple Watch inicia gravações pelo pulso"
+            Detalhes: "iPhone 13 ou mais novo recomendado; um app para Apple Watch inicia gravações pelo pulso"
           },
           {
             Item: "Resumos",
-            "O que as fontes dizem": "Exigem um aparelho com Apple Intelligence e o Ondia Pro"
+            Detalhes: "Exigem um aparelho com Apple Intelligence e o Ondia Pro"
           },
           {
             Item: "Armazenamento",
-            "O que as fontes dizem": "O app (14.3 MB na App Store) mais o modelo e suas gravações"
+            Detalhes: "O app (14.3 MB na App Store) mais o modelo e suas gravações"
           },
           {
             Item: "Idiomas",
-            "O que as fontes dizem": "Cerca de 100 idiomas de transcrição segundo o desenvolvedor, incluindo japonês e coreano; o site está em inglês e espanhol"
+            Detalhes: "Cerca de 100 idiomas de transcrição segundo o desenvolvedor, incluindo japonês e coreano; o site está em inglês e espanhol"
           }
         ],
         note: "Não há números publicados de velocidade de transcrição, bateria ou precisão, então o desempenho no seu aparelho é desconhecido."
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia تطبيق مجاني لـ iPhone وiPad يحوّل الكلام إلى نص على الجهاز، بحسب مطوّره، باستخدام Whisper Large V3 Turbo. تستند هذه المراجعة إلى صفحة App Store والموقع الرسمي وسياسة الخصوصية والشروط.",
     metaDescription: "مراجعة Ondia: تحويل الكلام إلى نص دون إنترنت على iPhone وiPad بنموذج Whisper على الجهاز مع أسماء المتحدثين ونحو 100 لغة. التثبيت وأسعار Pro والحدود.",
     twitterDescription: "مراجعة Ondia: تحويل الكلام إلى نص دون إنترنت على iPhone وiPad بنموذج Whisper على الجهاز مع أسماء المتحدثين ونحو 100 لغة. التثبيت وأسعار Pro والحدود.",
-    audience: "مستخدمو iPhone وiPad الذين يريدون معرفة ما تشمله الخطة المجانية في Ondia، وما يضيفه Pro، وما يتطلبه التطبيق، وما البيانات التي تغادر الجهاز بحسب سياسته، وما الادعاءات التي تتركها المصادر دون تأكيد.",
+    audience: "مستخدمو iPhone وiPad الذين يريدون معرفة ما تشمله الخطة المجانية في Ondia، وما يضيفه Pro، وما يتطلبه التطبيق، وما البيانات التي تغادر الجهاز بحسب سياسته.",
     readTime: "7 دقائق للقراءة",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -2945,7 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "$3.99 شهريًا أو $17.99 سنويًا أو $34.99 مرة واحدة، بحسب المطوّر"
           }
         ],
-        note: "الإصدار المفحوص: 1.0.2 بتاريخ 13 ديسمبر 2026 بحسب استعلام App Store، وهو آخر تحديث من المصدر وقت الفحص؛ وتذكر ملاحظة الإصدار طلب التقييم فقط. حجم التطبيق 14.3 MB بحسب الصفحة، يضاف إليه تنزيل النموذج. يذكر المطوّر الأسعار بالدولار الأمريكي ويقول إن App Store يعرضها بعملتك؛ وتتجدد الاشتراكات تلقائيًا حتى تُلغى من إعدادات iOS."
+        note: "الإصدار الحالي: 1.0.2 بتاريخ 13 ديسمبر 2026 في App Store، وتذكر ملاحظة الإصدار طلب التقييم فقط. حجم التطبيق 14.3 MB بحسب الصفحة، يضاف إليه تنزيل النموذج. يذكر المطوّر الأسعار بالدولار الأمريكي ويقول إن App Store يعرضها بعملتك؛ وتتجدد الاشتراكات تلقائيًا حتى تُلغى من إعدادات iOS."
       },
       requirements: {
         id: "requirements",
@@ -2955,32 +2955,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "البند",
-          "ما تقوله المصادر"
+          "التفاصيل"
         ],
         rows: [
           {
             "البند": "نظام التشغيل",
-            "ما تقوله المصادر": "iOS 18.0 أو أحدث على iPhone وiPad"
+            "التفاصيل": "iOS 18.0 أو أحدث على iPhone وiPad"
           },
           {
             "البند": "نموذج الصوت",
-            "ما تقوله المصادر": "Whisper Large V3 Turbo، يُنزَّل مرة واحدة من Hugging Face"
+            "التفاصيل": "Whisper Large V3 Turbo، يُنزَّل مرة واحدة من Hugging Face"
           },
           {
             "البند": "الجهاز",
-            "ما تقوله المصادر": "يُوصى بـ iPhone 13 أو أحدث؛ ويبدأ تطبيق Apple Watch التسجيل من المعصم"
+            "التفاصيل": "يُوصى بـ iPhone 13 أو أحدث؛ ويبدأ تطبيق Apple Watch التسجيل من المعصم"
           },
           {
             "البند": "الملخصات",
-            "ما تقوله المصادر": "تتطلب جهازًا يدعم Apple Intelligence وOndia Pro"
+            "التفاصيل": "تتطلب جهازًا يدعم Apple Intelligence وOndia Pro"
           },
           {
             "البند": "التخزين",
-            "ما تقوله المصادر": "التطبيق (14.3 MB على App Store) إضافةً إلى النموذج وتسجيلاتك"
+            "التفاصيل": "التطبيق (14.3 MB على App Store) إضافةً إلى النموذج وتسجيلاتك"
           },
           {
             "البند": "اللغات",
-            "ما تقوله المصادر": "نحو 100 لغة تفريغ بحسب المطوّر، منها اليابانية والكورية؛ والموقع بالإنجليزية والإسبانية"
+            "التفاصيل": "نحو 100 لغة تفريغ بحسب المطوّر، منها اليابانية والكورية؛ والموقع بالإنجليزية والإسبانية"
           }
         ],
         note: "لا تُنشر أرقام لسرعة التفريغ أو البطارية أو الدقة، لذا فالأداء على جهازك غير معروف."
@@ -3196,7 +3196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia 是一款免费的 iPhone 和 iPad 应用，据开发者称，它在设备上用 Whisper Large V3 Turbo 把语音转成文字。本评测依据其 App Store 页面、官网、隐私政策和使用条款。",
     metaDescription: "Ondia 评测：在 iPhone 和 iPad 设备上运行 Whisper 的离线语音转文字应用，可为说话人命名，支持约 100 种语言。介绍安装步骤、Pro 价格和免费版限制。",
     twitterDescription: "Ondia 评测：在 iPhone 和 iPad 设备上运行 Whisper 的离线语音转文字应用，可为说话人命名，支持约 100 种语言。介绍安装步骤、Pro 价格和免费版限制。",
-    audience: "想了解Ondia免费版包含什么、Pro增加了什么、需要什么设备、隐私政策说哪些数据会离开设备，以及哪些说法来源尚未证实的iPhone和iPad用户。",
+    audience: "想了解Ondia免费版包含什么、Pro增加了什么、需要什么设备，以及隐私政策说哪些数据会离开设备的iPhone和iPad用户。",
     readTime: "阅读约7分钟",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -3388,7 +3388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取途径": "每月$3.99、每年$17.99或一次性$34.99（据开发者）"
           }
         ],
-        note: "核查的版本：1.0.2，据App Store查询日期为2026年12月13日，是核查时最新的上游更新；其更新说明只提到评分提示。据页面，应用大小为14.3 MB，另需下载模型。开发者以美元标价，并称App Store会按你所在地区的货币显示；订阅会自动续订，直到你在iOS设置中取消。"
+        note: "当前版本：1.0.2，App Store 标注日期为2026年12月13日；更新说明只提到评分提示。据页面，应用大小为14.3 MB，另需下载模型。开发者以美元标价，并称App Store会按你所在地区的货币显示；订阅会自动续订，直到你在iOS设置中取消。"
       },
       requirements: {
         id: "requirements",
@@ -3398,32 +3398,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "项目",
-          "来源的说法"
+          "详情"
         ],
         rows: [
           {
             "项目": "操作系统",
-            "来源的说法": "iPhone和iPad需要iOS 18.0或更高版本"
+            "详情": "iPhone和iPad需要iOS 18.0或更高版本"
           },
           {
             "项目": "语音模型",
-            "来源的说法": "Whisper Large V3 Turbo，从Hugging Face一次性下载"
+            "详情": "Whisper Large V3 Turbo，从Hugging Face一次性下载"
           },
           {
             "项目": "设备",
-            "来源的说法": "建议使用iPhone 13或更新机型；Apple Watch应用可从手腕开始录音"
+            "详情": "建议使用iPhone 13或更新机型；Apple Watch应用可从手腕开始录音"
           },
           {
             "项目": "摘要",
-            "来源的说法": "需要支持Apple Intelligence的设备和Ondia Pro"
+            "详情": "需要支持Apple Intelligence的设备和Ondia Pro"
           },
           {
             "项目": "存储空间",
-            "来源的说法": "应用本身（App Store上14.3 MB）加上模型和你的录音"
+            "详情": "应用本身（App Store上14.3 MB）加上模型和你的录音"
           },
           {
             "项目": "语言",
-            "来源的说法": "据开发者称约100种转写语言，包括日语和韩语；官网提供英语和西班牙语"
+            "详情": "据开发者称约100种转写语言，包括日语和韩语；官网提供英语和西班牙语"
           }
         ],
         note: "没有公布转写速度、电池或准确度数据，因此在你的设备上的表现未知。"
@@ -3639,7 +3639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Ondia는 제작사에 따르면 Whisper Large V3 Turbo로 기기에서 음성을 텍스트로 변환하는 무료 iPhone·iPad 앱입니다. 이 리뷰는 App Store 페이지, 공식 웹사이트, 개인정보 처리방침, 이용약관을 바탕으로 합니다.",
     metaDescription: "Ondia 리뷰: iPhone과 iPad 기기에서 Whisper를 실행해 화자 이름과 함께 약 100개 언어를 받아쓰는 오프라인 앱입니다. 설치 방법, Pro 가격, 제한을 정리했습니다.",
     twitterDescription: "Ondia 리뷰: iPhone과 iPad 기기에서 Whisper를 실행해 화자 이름과 함께 약 100개 언어를 받아쓰는 오프라인 앱입니다. 설치 방법, Pro 가격, 제한을 정리했습니다.",
-    audience: "Ondia 무료 플랜의 범위, Pro가 더하는 기능, 필요한 환경, 방침상 기기 밖으로 나가는 데이터, 출처로 확인되지 않는 주장을 알고 싶은 iPhone·iPad 사용자.",
+    audience: "Ondia 무료 플랜의 범위, Pro가 더하는 기능, 필요한 환경, 방침상 기기 밖으로 나가는 데이터를 알고 싶은 iPhone·iPad 사용자.",
     readTime: "7분 읽기",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
@@ -3831,7 +3831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수처": "월 $3.99, 연 $17.99, 일시불 $34.99(제작사 기준)"
           }
         ],
-        note: "확인한 버전: 1.0.2(App Store 조회 기준 2026년 12월 13일자). 확인 시점의 최신 업스트림 업데이트이며, 릴리스 노트에는 평점 요청 표시만 언급됩니다. 앱 크기는 페이지 기준 14.3 MB이며 모델 다운로드가 별도로 필요합니다. 제작사는 가격을 미국 달러로 표시하고 App Store에서는 각자의 통화로 보인다고 밝힙니다. 구독은 iOS 설정에서 해지할 때까지 자동 갱신됩니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+        note: "현재 버전은 1.0.2이며 App Store 기준 날짜는 2026년 12월 13일입니다. 릴리스 노트에는 평점 요청 표시만 언급됩니다. 앱 크기는 페이지 기준 14.3 MB이며 모델 다운로드가 별도로 필요합니다. 제작사는 가격을 미국 달러로 표시하고 App Store에서는 각자의 통화로 보인다고 밝힙니다. 구독은 iOS 설정에서 해지할 때까지 자동 갱신됩니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
       requirements: {
         id: "requirements",
@@ -3841,32 +3841,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: [
           "항목",
-          "출처의 설명"
+          "세부 내용"
         ],
         rows: [
           {
             "항목": "운영체제",
-            "출처의 설명": "iPhone·iPad는 iOS 18.0 이상"
+            "세부 내용": "iPhone·iPad는 iOS 18.0 이상"
           },
           {
             "항목": "음성 모델",
-            "출처의 설명": "Whisper Large V3 Turbo. Hugging Face에서 한 번 다운로드"
+            "세부 내용": "Whisper Large V3 Turbo. Hugging Face에서 한 번 다운로드"
           },
           {
             "항목": "기기",
-            "출처의 설명": "iPhone 13 이상 권장. Apple Watch 앱으로 손목에서 녹음을 시작할 수 있음"
+            "세부 내용": "iPhone 13 이상 권장. Apple Watch 앱으로 손목에서 녹음을 시작할 수 있음"
           },
           {
             "항목": "요약",
-            "출처의 설명": "Apple Intelligence 지원 기기와 Ondia Pro 필요"
+            "세부 내용": "Apple Intelligence 지원 기기와 Ondia Pro 필요"
           },
           {
             "항목": "저장 공간",
-            "출처의 설명": "앱(App Store 기준 14.3 MB)과 모델 및 녹음 파일"
+            "세부 내용": "앱(App Store 기준 14.3 MB)과 모델 및 녹음 파일"
           },
           {
             "항목": "언어",
-            "출처의 설명": "제작사에 따르면 일본어와 한국어를 포함한 약 100개 변환 언어. 웹사이트는 영어와 스페인어이며 App Store 표시 언어에는 한국어도 포함"
+            "세부 내용": "제작사에 따르면 일본어와 한국어를 포함한 약 100개 변환 언어. 웹사이트는 영어와 스페인어이며 App Store 표시 언어에는 한국어도 포함"
           }
         ],
         note: "변환 속도, 배터리, 정확도 수치는 공개되어 있지 않으므로 사용 중인 기기에서의 성능은 알 수 없습니다."

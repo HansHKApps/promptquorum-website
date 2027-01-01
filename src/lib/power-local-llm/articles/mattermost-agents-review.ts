@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "mattermost agents test",
+    primaryTerm: "mattermost agents rezension",
     targetKeywords: [
       "mattermost agents test",
       "mattermost ki plugin",
@@ -960,9 +960,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[LangBot im Test](/de/power-local-llm/langbot-review): Bots für Chat-Apps.",
-          "[Onyx im Test](/de/power-local-llm/onyx-review): Unternehmenssuche und Chat.",
-          "[Open WebUI im Test](/de/local-llms/open-webui-review): Web-Chat für lokale Modelle.",
+          "[LangBot Rezension](/de/power-local-llm/langbot-review): Bots für Chat-Apps.",
+          "[Onyx Rezension](/de/power-local-llm/onyx-review): Unternehmenssuche und Chat.",
+          "[Open WebUI Rezension](/de/local-llms/open-webui-review): Web-Chat für lokale Modelle.",
           "[Verzeichnis lokaler LLM-Software](/de/directory): der Katalog lokaler KI-Werkzeuge."
         ]
       }

@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "Not hands-on tested: PromptQuorum checked the signatures of the 0.4.0 installers without launching them and has not run Maka. Based on the [0.4.0 source](https://github.com/apache/maka/tree/v0.4.0-incubating) and release files, read on 1 January 2027."
+            text: "Not hands-on tested: PromptQuorum checked the signatures of the 0.4.0 installers without launching them. Based on the [0.4.0 source](https://github.com/apache/maka/tree/v0.4.0-incubating) and release files, read on 1 January 2027."
           }
         ]
       },
@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Sandboxing.** Commands are isolated with Seatbelt on macOS, bubblewrap on Linux and Microsoft MXC on Windows, with network allowlists.",
           "**Code and browser work.** Agents can run JavaScript or Python in Code Mode, control a browser and, on macOS, operate desktop apps.",
-          "**MCP and external agents.** Maka connects to MCP servers and can drive installed Claude Code, Codex and Antigravity.",
+          "**MCP and external agents.** Maka connects to MCP servers and can drive installed Claude Code, Codex and Antigravity. These external agents run outside the Maka sandbox, and a chat you start with one of them has full access by default.",
           "**Providers.** The project lists more than 70 built-in model providers.",
           "**Interface languages.** Twelve languages, including English, Chinese, Japanese, Korean, German, French, Spanish and Brazilian Portuguese; Arabic is not one of them."
         ]
@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "Permissions and Data",
         content: [
-          "**The sandbox protects only while it is on.** The source defines read-only, workspace-write and full-access levels; full access removes the isolation.",
+          "**The sandbox protects only while it is on.** The source defines read-only, workspace-write and full-access levels; full access removes the isolation. New chats start with workspace write by default. In full access, Computer Use can also act in apps and the browser and record computer audio without asking you for a further grant.",
           "The [security policy](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md) treats plugins and MCP servers as trusted extensions. With a cloud provider, your prompts and the file content the agent sends go to that provider. The README and the security policy make no statement about telemetry."
         ]
       },
@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "7 Min. Lesezeit",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "Apache Maka Test",
+    primaryTerm: "Apache Maka Rezension",
     targetKeywords: [
       "apache maka test",
       "apache maka download",
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Sandbox.** Befehle werden mit Seatbelt (macOS), bubblewrap (Linux) und Microsoft MXC (Windows) isoliert, mit Freigabelisten für das Netzwerk.",
           "**Code und Browser.** Agenten führen JavaScript oder Python im Code Mode aus, steuern einen Browser und bedienen auf macOS auch Desktop-Programme.",
-          "**MCP und externe Agenten.** Maka verbindet sich mit MCP-Servern und kann installiertes Claude Code, Codex und Antigravity steuern.",
+          "**MCP und externe Agenten.** Maka verbindet sich mit MCP-Servern und kann installiertes Claude Code, Codex und Antigravity steuern. Diese externen Agenten laufen außerhalb der Maka-Sandbox, und ein von Ihnen gestarteter Chat mit ihnen hat standardmäßig Vollzugriff.",
           "**Anbieter.** Das Projekt nennt mehr als 70 eingebaute Modellanbieter.",
           "**Oberflächensprachen.** Zwölf Sprachen, darunter Englisch, Chinesisch, Japanisch, Koreanisch, Deutsch, Französisch, Spanisch und brasilianisches Portugiesisch; Arabisch gehört nicht dazu."
         ]
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "Berechtigungen und Daten",
         content: [
-          "**Die Sandbox schützt nur, solange sie aktiv ist.** Der Quellcode kennt die Stufen Nur-Lesen, Schreiben im Arbeitsordner und Vollzugriff; der Vollzugriff hebt die Isolation auf.",
+          "**Die Sandbox schützt nur, solange sie aktiv ist.** Der Quellcode kennt die Stufen Nur-Lesen, Schreiben im Arbeitsordner und Vollzugriff; der Vollzugriff hebt die Isolation auf. Neue Chats starten standardmäßig mit Schreiben im Arbeitsordner. Im Vollzugriff kann Computer Use außerdem ohne weitere Freigabe in Apps und im Browser handeln und den Computerton aufnehmen.",
           "Die [Sicherheitsrichtlinie](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md) behandelt Plugins und MCP-Server als vertrauenswürdige Erweiterungen. Bei einem Cloud-Anbieter gehen Ihre Eingaben und die vom Agenten gesendeten Dateiinhalte an diesen Anbieter. README und Sicherheitsrichtlinie machen keine Aussage zur Telemetrie."
         ]
       },
@@ -853,10 +853,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[OpenWork im Test](/de/power-local-llm/openwork-review) — ein Desktop-Agent für Ihre Dateien.",
-          "[Goose im Test](/de/power-local-llm/goose-review) — ein quelloffener Agent unter der Linux Foundation.",
-          "[Agent Zero im Test](/de/power-local-llm/agent-zero-review) — ein autonomer Agent auf Docker-Basis.",
-          "[Ollama im Test](/de/power-local-llm/ollama-review) — ein lokaler Modellserver, den Maka nutzen kann.",
+          "[OpenWork Rezension](/de/power-local-llm/openwork-review) — ein Desktop-Agent für Ihre Dateien.",
+          "[Goose Rezension](/de/power-local-llm/goose-review) — ein quelloffener Agent unter der Linux Foundation.",
+          "[Agent Zero Rezension](/de/power-local-llm/agent-zero-review) — ein autonomer Agent auf Docker-Basis.",
+          "[Ollama Rezension](/de/power-local-llm/ollama-review) — ein lokaler Modellserver, den Maka nutzen kann.",
           "[Verzeichnis für lokale LLM-Software](/de/directory) — der Katalog für lokale KI-Werkzeuge."
         ]
       }
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "7 min de lecture",
     educationalLevel: "Intermediate",
     affiliateDisclosure: false,
-    primaryTerm: "test Apache Maka",
+    primaryTerm: "avis Apache Maka",
     targetKeywords: [
       "apache maka avis",
       "apache maka télécharger",
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Sandbox.** Les commandes sont isolées avec Seatbelt (macOS), bubblewrap (Linux) et Microsoft MXC (Windows), avec des listes d’accès réseau autorisés.",
           "**Code et navigateur.** Les agents exécutent du JavaScript ou du Python en Code Mode, pilotent un navigateur et, sous macOS, des applications de bureau.",
-          "**MCP et agents externes.** Maka se connecte à des serveurs MCP et peut piloter Claude Code, Codex et Antigravity installés.",
+          "**MCP et agents externes.** Maka se connecte à des serveurs MCP et peut piloter Claude Code, Codex et Antigravity installés. Ces agents externes s’exécutent hors du sandbox de Maka, et une discussion que vous lancez avec l’un d’eux dispose par défaut d’un accès complet.",
           "**Fournisseurs.** Le projet annonce plus de 70 fournisseurs de modèles intégrés.",
           "**Langues de l’interface.** Douze langues, dont l’anglais, le chinois, le japonais, le coréen, l’allemand, le français, l’espagnol et le portugais du Brésil ; l’arabe n’en fait pas partie."
         ]
@@ -1151,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "Autorisations et données",
         content: [
-          "**Le sandbox ne protège que tant qu’il est actif.** Le code source définit les niveaux lecture seule, écriture dans le dossier de travail et accès complet ; l’accès complet supprime l’isolation.",
+          "**Le sandbox ne protège que tant qu’il est actif.** Le code source définit les niveaux lecture seule, écriture dans le dossier de travail et accès complet ; l’accès complet supprime l’isolation. Par défaut, une nouvelle discussion démarre en écriture dans le dossier de travail. En accès complet, Computer Use peut aussi agir dans les applications et le navigateur et enregistrer le son de l’ordinateur sans nouvelle autorisation.",
           "La [politique de sécurité](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md) considère les plugins et serveurs MCP comme des extensions de confiance. Avec un fournisseur cloud, vos demandes et le contenu de fichiers envoyé par l’agent vont à ce fournisseur. Le README et la politique de sécurité ne disent rien sur la télémétrie."
         ]
       },
@@ -1247,10 +1247,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "À lire aussi",
         items: [
-          "[Test d’OpenWork](/fr/power-local-llm/openwork-review) — un agent de bureau pour vos fichiers.",
-          "[Test de Goose](/fr/power-local-llm/goose-review) — un agent open source sous la Linux Foundation.",
-          "[Test d’Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent autonome basé sur Docker.",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — un serveur de modèles local utilisable par Maka.",
+          "[Avis OpenWork](/fr/power-local-llm/openwork-review) — un agent de bureau pour vos fichiers.",
+          "[Avis Goose](/fr/power-local-llm/goose-review) — un agent open source sous la Linux Foundation.",
+          "[Avis Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent autonome basé sur Docker.",
+          "[Avis Ollama](/fr/power-local-llm/ollama-review) — un serveur de modèles local utilisable par Maka.",
           "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue des outils d’IA locale."
         ]
       }
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Sandbox.** Los comandos se aíslan con Seatbelt (macOS), bubblewrap (Linux) y Microsoft MXC (Windows), con listas de destinos de red permitidos.",
           "**Código y navegador.** Los agentes ejecutan JavaScript o Python en Code Mode, controlan un navegador y, en macOS, aplicaciones de escritorio.",
-          "**MCP y agentes externos.** Maka se conecta a servidores MCP y puede manejar Claude Code, Codex y Antigravity instalados.",
+          "**MCP y agentes externos.** Maka se conecta a servidores MCP y puede manejar Claude Code, Codex y Antigravity instalados. Estos agentes externos se ejecutan fuera del sandbox de Maka, y un chat que inicies con uno de ellos tiene acceso total de forma predeterminada.",
           "**Proveedores.** El proyecto indica más de 70 proveedores de modelos integrados.",
           "**Idiomas de la interfaz.** Doce idiomas, entre ellos inglés, chino, japonés, coreano, alemán, francés, español y portugués de Brasil; el árabe no está."
         ]
@@ -1545,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "Permisos y datos",
         content: [
-          "**El sandbox solo protege mientras está activo.** El código fuente define los niveles de solo lectura, escritura en la carpeta de trabajo y acceso total; el acceso total quita el aislamiento.",
+          "**El sandbox solo protege mientras está activo.** El código fuente define los niveles de solo lectura, escritura en la carpeta de trabajo y acceso total; el acceso total quita el aislamiento. De forma predeterminada, un chat nuevo empieza con escritura en la carpeta de trabajo. Con acceso total, Computer Use también puede actuar en apps y en el navegador y grabar el audio del equipo sin pedir otro permiso.",
           "La [política de seguridad](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md) trata los plugins y servidores MCP como extensiones de confianza. Con un proveedor en la nube, tus peticiones y el contenido de archivos que envía el agente van a ese proveedor. Ni el README ni la política de seguridad dicen nada sobre telemetría."
         ]
       },
@@ -1909,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Sandbox.** Os comandos são isolados com Seatbelt (macOS), bubblewrap (Linux) e Microsoft MXC (Windows), com listas de destinos de rede permitidos.",
           "**Código e navegador.** Os agentes executam JavaScript ou Python no Code Mode, controlam um navegador e, no macOS, aplicativos de desktop.",
-          "**MCP e agentes externos.** O Maka se conecta a servidores MCP e pode controlar Claude Code, Codex e Antigravity instalados.",
+          "**MCP e agentes externos.** O Maka se conecta a servidores MCP e pode controlar Claude Code, Codex e Antigravity instalados. Esses agentes externos rodam fora do sandbox do Maka, e uma conversa que você inicia com um deles tem acesso total por padrão.",
           "**Provedores.** O projeto informa mais de 70 provedores de modelos embutidos.",
           "**Idiomas da interface.** Doze idiomas, entre eles inglês, chinês, japonês, coreano, alemão, francês, espanhol e português do Brasil; o árabe não está incluído."
         ]
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "Permissões e dados",
         content: [
-          "**O sandbox só protege enquanto está ativo.** O código-fonte define os níveis somente leitura, escrita na pasta de trabalho e acesso total; o acesso total remove o isolamento.",
+          "**O sandbox só protege enquanto está ativo.** O código-fonte define os níveis somente leitura, escrita na pasta de trabalho e acesso total; o acesso total remove o isolamento. Por padrão, uma nova conversa começa com escrita na pasta de trabalho. No acesso total, o Computer Use também pode agir em apps e no navegador e gravar o áudio do computador sem pedir nova permissão.",
           "A [política de segurança](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md) trata plugins e servidores MCP como extensões confiáveis. Com um provedor em nuvem, seus pedidos e o conteúdo de arquivos enviado pelo agente vão para esse provedor. O README e a política de segurança não dizem nada sobre telemetria."
         ]
       },
@@ -2303,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**サンドボックス。** コマンドはSeatbelt（macOS）、bubblewrap（Linux）、Microsoft MXC（Windows）で隔離され、外向き通信の許可リストもあります。",
           "**コードとブラウザー。** エージェントはCode ModeでJavaScriptやPythonを実行し、ブラウザーを操作し、macOSではデスクトップアプリも操作できます。",
-          "**MCPと外部エージェント。** MCPサーバーに接続でき、インストール済みのClaude Code、Codex、Antigravityを操作できます。",
+          "**MCPと外部エージェント。** MCPサーバーに接続でき、インストール済みのClaude Code、Codex、Antigravityを操作できます。これらの外部エージェントはMakaのサンドボックスの外で動き、ユーザーが始めるチャットは既定でフルアクセスになります。",
           "**プロバイダー。** プロジェクトは70を超えるモデルプロバイダーを内蔵していると説明しています。",
           "**表示言語。** 英語、中国語、日本語、韓国語、ドイツ語、フランス語、スペイン語、ブラジルポルトガル語など12言語で、アラビア語はありません。"
         ]
@@ -2333,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "権限とデータ",
         content: [
-          "**サンドボックスは有効な間だけ保護します。** ソースコードには読み取り専用、作業フォルダーへの書き込み、フルアクセスの各レベルがあり、フルアクセスでは隔離がなくなります。",
+          "**サンドボックスは有効な間だけ保護します。** ソースコードには読み取り専用、作業フォルダーへの書き込み、フルアクセスの各レベルがあり、フルアクセスでは隔離がなくなります。新しいチャットは既定で作業フォルダーへの書き込みで始まります。フルアクセスではさらに、Computer Useが追加の許可なしにアプリやブラウザーを操作し、コンピューターの音声を録音できます。",
           "[セキュリティポリシー](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md)は、プラグインとMCPサーバーを信頼する拡張機能として扱います。クラウドのプロバイダーを使うと、入力内容とエージェントが送るファイルの中身はそのプロバイダーに渡ります。READMEとセキュリティポリシーには、テレメトリーに関する記述がありません。"
         ]
       },
@@ -2697,7 +2697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**沙箱。**命令通过 Seatbelt（macOS）、bubblewrap（Linux）和 Microsoft MXC（Windows）隔离，并有出站网络允许列表。",
           "**代码与浏览器。**智能体可在 Code Mode 中运行 JavaScript 或 Python、控制浏览器，在 macOS 上还能操作桌面应用。",
-          "**MCP 与外部智能体。**Maka 可连接 MCP 服务器，并可驱动已安装的 Claude Code、Codex 和 Antigravity。",
+          "**MCP 与外部智能体。**Maka 可连接 MCP 服务器，并可驱动已安装的 Claude Code、Codex 和 Antigravity。这些外部智能体在 Maka 沙箱之外运行，由你发起的对话默认拥有完全访问权限。",
           "**服务商。**项目称内置 70 多个模型服务商。",
           "**界面语言。**共十二种语言，包括英语、中文、日语、韩语、德语、法语、西班牙语和巴西葡萄牙语；不含阿拉伯语。"
         ]
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "权限与数据",
         content: [
-          "**沙箱只在开启时提供保护。**源代码定义了只读、工作区写入和完全访问三个级别；完全访问会取消隔离。",
+          "**沙箱只在开启时提供保护。**源代码定义了只读、工作区写入和完全访问三个级别；完全访问会取消隔离。新对话默认以工作区写入级别开始。在完全访问级别下，Computer Use 还可以无需再次授权就操作应用和浏览器，并录制电脑声音。",
           "[安全政策](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md)把插件和 MCP 服务器视为受信任的扩展。使用云端服务商时，你的提示词和智能体发送的文件内容会传给该服务商。README 和安全政策没有关于遥测的说明。"
         ]
       },
@@ -3091,7 +3091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**العزل.** تُعزل الأوامر عبر Seatbelt (macOS) وbubblewrap (Linux) وMicrosoft MXC (Windows) مع قوائم سماح للاتصالات الصادرة.",
           "**الشيفرة والمتصفح.** يشغّل الوكلاء JavaScript أو Python في Code Mode، ويتحكمون في المتصفح، وعلى macOS في تطبيقات سطح المكتب.",
-          "**MCP والوكلاء الخارجيون.** يتصل Maka بخوادم MCP ويمكنه قيادة Claude Code وCodex وAntigravity المثبّتة.",
+          "**MCP والوكلاء الخارجيون.** يتصل Maka بخوادم MCP ويمكنه قيادة Claude Code وCodex وAntigravity المثبّتة. تعمل هذه الوكلاء الخارجية خارج عزل Maka، والمحادثة التي تبدؤها مع أحدها لها وصول كامل افتراضيًا.",
           "**المزوّدون.** يذكر المشروع أكثر من 70 مزوّد نماذج مدمجًا.",
           "**لغات الواجهة.** اثنتا عشرة لغة منها الإنجليزية والصينية واليابانية والكورية والألمانية والفرنسية والإسبانية والبرتغالية البرازيلية؛ والعربية ليست بينها."
         ]
@@ -3121,7 +3121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "الأذونات والبيانات",
         content: [
-          "**لا يحمي العزل إلا وهو مفعّل.** تحدد الشيفرة المصدرية مستويات القراءة فقط والكتابة في مجلد العمل والوصول الكامل؛ والوصول الكامل يزيل العزل.",
+          "**لا يحمي العزل إلا وهو مفعّل.** تحدد الشيفرة المصدرية مستويات القراءة فقط والكتابة في مجلد العمل والوصول الكامل؛ والوصول الكامل يزيل العزل. تبدأ المحادثة الجديدة افتراضيًا بمستوى الكتابة في مجلد العمل. وفي الوصول الكامل يستطيع Computer Use أيضًا التحكم في التطبيقات والمتصفح وتسجيل صوت الحاسوب دون طلب إذن إضافي.",
           "تعامل [سياسة الأمان](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md) الإضافات وخوادم MCP على أنها امتدادات موثوقة. مع مزوّد سحابي تُرسل طلباتك ومحتوى الملفات التي يبعثها الوكيل إلى ذلك المزوّد. ولا يتضمن ملف README ولا سياسة الأمان أي بيان عن القياس عن بُعد."
         ]
       },
@@ -3485,7 +3485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**샌드박스.** 명령은 Seatbelt(macOS), bubblewrap(Linux), Microsoft MXC(Windows)로 격리되며 외부 네트워크 허용 목록이 있습니다.",
           "**코드와 브라우저.** 에이전트는 Code Mode에서 JavaScript나 Python을 실행하고 브라우저를 제어하며, macOS에서는 데스크톱 앱도 조작합니다.",
-          "**MCP와 외부 에이전트.** MCP 서버에 연결하고, 설치된 Claude Code, Codex, Antigravity를 구동할 수 있습니다.",
+          "**MCP와 외부 에이전트.** MCP 서버에 연결하고, 설치된 Claude Code, Codex, Antigravity를 구동할 수 있습니다. 이런 외부 에이전트는 Maka 샌드박스 밖에서 실행되며, 사용자가 시작한 대화는 기본적으로 전체 액세스 권한을 가집니다.",
           "**제공업체.** 프로젝트는 70개가 넘는 모델 제공업체를 내장했다고 밝힙니다.",
           "**인터페이스 언어.** 영어, 중국어, 일본어, 한국어, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어를 포함해 12개 언어이며 아랍어는 없습니다."
         ]
@@ -3515,7 +3515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "permissions",
         title: "권한과 데이터",
         content: [
-          "**샌드박스는 켜져 있을 때만 보호합니다.** 소스 코드에는 읽기 전용, 작업 폴더 쓰기, 전체 액세스 수준이 정의돼 있고, 전체 액세스는 격리를 없앱니다.",
+          "**샌드박스는 켜져 있을 때만 보호합니다.** 소스 코드에는 읽기 전용, 작업 폴더 쓰기, 전체 액세스 수준이 정의돼 있고, 전체 액세스는 격리를 없앱니다. 새 대화는 기본적으로 작업 폴더 쓰기 수준으로 시작합니다. 전체 액세스에서는 Computer Use가 추가 허가 없이 앱과 브라우저를 조작하고 컴퓨터 소리를 녹음할 수도 있습니다.",
           "[보안 정책](https://github.com/apache/maka/blob/v0.4.0-incubating/SECURITY.md)은 플러그인과 MCP 서버를 신뢰하는 확장 기능으로 취급합니다. 클라우드 제공업체를 쓰면 입력 내용과 에이전트가 보내는 파일 내용이 해당 업체로 전달됩니다. README와 보안 정책에는 텔레메트리에 관한 언급이 없습니다."
         ]
       },

@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does Kangaroo run its AI locally?",
-        answer: "Kangaroo’s AI assistant uses the model providers you configure: the release notes name DeepSeek, Google Gemini and Anthropic Claude API support plus MCP and Agent Client Protocol agents, and they name no local model engine.",
+        answer: "The release notes name no local model engine. Kangaroo’s AI assistant uses the providers you configure: the notes name DeepSeek, Google Gemini and Anthropic Claude API support plus MCP and Agent Client Protocol agents.",
         bullets: [
           "According to the README, Kangaroo is not open source and its GitHub repository is only for translations and user feedback.",
           "According to the buy page, non-commercial subscriptions start at $19 a year for a single-database edition.",
@@ -425,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: "/images/kangaroo-review-hero-de.webp",
     title: "Kangaroo Rezension: SQL-Client mit KI für acht Datenbanken",
     seoTitle: "Kangaroo Rezension: SQL-Client mit KI für acht Datenbanken",
-    intro: "Kangaroo ist ein kostenpflichtiger, nicht quelloffener Desktop-SQL-Client für MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server, mit einem KI-Assistenten, der über die von Ihnen eingerichteten Modellanbieter arbeitet. Der Test behandelt Downloads, Preis, KI-Anbieter und Datenschutz.",
+    intro: "Kangaroo ist ein kostenpflichtiger, nicht quelloffener Desktop-SQL-Client für MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server, mit einem KI-Assistenten, der über die von Ihnen eingerichteten Modellanbieter arbeitet. Diese Rezension behandelt Downloads, Preis, KI-Anbieter und Datenschutz.",
     metaDescription: "Kangaroo Rezension: nativer SQL-Client für acht Datenbanken mit KI-Assistent, MCP und ACP-Agenten für Windows, macOS und Linux. Einrichtung und Preis.",
     twitterDescription: "Kangaroo Rezension: nativer SQL-Client für acht Datenbanken mit KI-Assistent, MCP und ACP-Agenten für Windows, macOS und Linux. Einrichtung und Preis.",
     audience: "Entwickler und Datenbankadministratoren, die einen Desktop-Client für mehrere Datenbanksysteme samt KI-Assistent möchten und eine kostenpflichtige, nicht quelloffene Lizenz akzeptieren.",
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Führt Kangaroo seine KI lokal aus?",
-        answer: "Der KI-Assistent von Kangaroo nutzt die Anbieter, die Sie einrichten: Die Release Notes nennen die APIs von DeepSeek, Google Gemini und Anthropic Claude sowie MCP- und Agent-Client-Protocol-Agenten, aber keine lokale Modell-Engine.",
+        answer: "Die Release Notes nennen keine lokale Modell-Engine. Der KI-Assistent von Kangaroo nutzt die Anbieter, die Sie einrichten: Genannt werden die APIs von DeepSeek, Google Gemini und Anthropic Claude sowie MCP- und Agent-Client-Protocol-Agenten.",
         bullets: [
           "Laut README ist Kangaroo nicht quelloffen, und das GitHub-Repository dient nur Übersetzungen und Nutzerfeedback.",
           "Laut Kaufseite beginnen nicht kommerzielle Abonnements bei 19 $ pro Jahr für eine Edition mit einer Datenbank.",
@@ -847,7 +847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Kangaroo ejecuta su IA en local?",
-        answer: "El asistente de IA de Kangaroo usa los proveedores que configures: las notas de versión citan las API de DeepSeek, Google Gemini y Anthropic Claude, además de agentes MCP y Agent Client Protocol, y ningún motor de modelos local.",
+        answer: "Las notas de versión no citan ningún motor de modelos local. El asistente de IA de Kangaroo usa los proveedores que configures: las notas citan las API de DeepSeek, Google Gemini y Anthropic Claude, además de agentes MCP y Agent Client Protocol.",
         bullets: [
           "Según el README, Kangaroo no es de código abierto y su repositorio de GitHub solo sirve para traducciones y comentarios de usuarios.",
           "Según la página de compra, las suscripciones no comerciales empiezan en 19 USD al año para una edición de una sola base de datos.",
@@ -1248,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Kangaroo exécute-t-il son IA en local ?",
-        answer: "L’assistant IA de Kangaroo utilise les fournisseurs que vous configurez : les notes de version citent les API de DeepSeek, Google Gemini et Anthropic Claude ainsi que des agents MCP et Agent Client Protocol, sans moteur de modèle local.",
+        answer: "Les notes de version ne citent aucun moteur de modèle local. L’assistant IA de Kangaroo utilise les fournisseurs que vous configurez : les notes citent les API de DeepSeek, Google Gemini et Anthropic Claude ainsi que des agents MCP et Agent Client Protocol.",
         bullets: [
           "Selon le README, Kangaroo n’est pas open source et son dépôt GitHub ne sert qu’aux traductions et aux retours des utilisateurs.",
           "Selon la page d’achat, les abonnements non commerciaux commencent à 19 $ par an pour une édition à une seule base de données.",
@@ -1649,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "KangarooはAIをローカルで実行しますか？",
-        answer: "KangarooのAIアシスタントは設定したプロバイダーを使います。リリースノートにはDeepSeek、Google Gemini、Anthropic ClaudeのAPIと、MCPおよびAgent Client Protocolのエージェントが挙げられており、ローカルのモデルエンジンは挙げられていません。",
+        answer: "リリースノートにローカルのモデルエンジンは挙げられていません。KangarooのAIアシスタントは設定したプロバイダーを使い、リリースノートにはDeepSeek、Google Gemini、Anthropic ClaudeのAPIと、MCPおよびAgent Client Protocolのエージェントが挙げられています。",
         bullets: [
           "READMEによると、Kangarooはオープンソースではなく、GitHubリポジトリは翻訳とユーザーからのフィードバック専用です。",
           "購入ページによると、非商用のサブスクリプションは単一データベース版で年額19ドルからです。",
@@ -2050,7 +2050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Kangaroo 会在本地运行 AI 吗？",
-        answer: "Kangaroo 的 AI 助手使用你配置的服务商：发行说明提到 DeepSeek、Google Gemini、Anthropic Claude 的 API 以及 MCP 和 Agent Client Protocol 代理，没有提到本地模型引擎。",
+        answer: "发行说明没有提到本地模型引擎。Kangaroo 的 AI 助手使用你配置的服务商：发行说明提到 DeepSeek、Google Gemini、Anthropic Claude 的 API 以及 MCP 和 Agent Client Protocol 代理。",
         bullets: [
           "据 README，Kangaroo 不是开源软件，其 GitHub 仓库只用于翻译和用户反馈。",
           "据购买页面，非商业订阅从单一数据库版每年 19 美元起。",
@@ -2451,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Kangaroo executa a IA localmente?",
-        answer: "O assistente de IA do Kangaroo usa os provedores que você configurar: as notas de versão citam as APIs da DeepSeek, do Google Gemini e da Anthropic Claude, além de agentes MCP e Agent Client Protocol, e nenhum mecanismo de modelo local.",
+        answer: "As notas de versão não citam nenhum mecanismo de modelo local. O assistente de IA do Kangaroo usa os provedores que você configurar: as notas citam as APIs da DeepSeek, do Google Gemini e da Anthropic Claude, além de agentes MCP e Agent Client Protocol.",
         bullets: [
           "Segundo o README, o Kangaroo não é de código aberto e seu repositório no GitHub serve apenas para traduções e feedback dos usuários.",
           "Segundo a página de compra, as assinaturas não comerciais começam em US$ 19 por ano para uma edição de um único banco de dados.",
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يشغّل Kangaroo الذكاء الاصطناعي محليًا؟",
-        answer: "يستخدم مساعد Kangaroo المزوّدين الذين تضبطهم: تذكر ملاحظات الإصدار واجهات DeepSeek وGoogle Gemini وAnthropic Claude ووكلاء MCP وAgent Client Protocol، ولا تذكر محرك نماذج محليًا.",
+        answer: "لا تذكر ملاحظات الإصدار أي محرك نماذج محلي. يستخدم مساعد Kangaroo المزوّدين الذين تضبطهم: تذكر الملاحظات واجهات DeepSeek وGoogle Gemini وAnthropic Claude ووكلاء MCP وAgent Client Protocol.",
         bullets: [
           "بحسب ملف README، Kangaroo ليس مفتوح المصدر، ومستودعه على GitHub مخصص للترجمات وملاحظات المستخدمين فقط.",
           "بحسب صفحة الشراء، تبدأ الاشتراكات غير التجارية من 19 دولارًا في السنة لإصدار بقاعدة بيانات واحدة.",
@@ -3253,7 +3253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Kangaroo는 AI를 로컬에서 실행합니까?",
-        answer: "Kangaroo의 AI 어시스턴트는 설정한 제공업체를 사용합니다. 릴리스 노트는 DeepSeek, Google Gemini, Anthropic Claude API와 MCP 및 Agent Client Protocol 에이전트를 언급하며, 로컬 모델 엔진은 언급하지 않습니다.",
+        answer: "릴리스 노트에는 로컬 모델 엔진이 언급되어 있지 않습니다. Kangaroo의 AI 어시스턴트는 설정한 제공업체를 사용하며, 릴리스 노트는 DeepSeek, Google Gemini, Anthropic Claude API와 MCP 및 Agent Client Protocol 에이전트를 언급합니다.",
         bullets: [
           "README에 따르면 Kangaroo는 오픈소스가 아니며 GitHub 저장소는 번역과 사용자 피드백 전용입니다.",
           "구매 페이지에 따르면 비상업용 구독은 단일 데이터베이스 에디션 기준 연 19달러부터입니다.",

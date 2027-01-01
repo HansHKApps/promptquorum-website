@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Hardware Requirements",
         content: [
-          "**Phoenix runs no model itself; the documentation read for this review gives no minimum RAM or CPU.**"
+          "**Phoenix runs no model itself; the documentation gives no minimum RAM or CPU.**"
         ],
         items: [
           "**Python:** 3.11 to 3.15 for the pip install.",
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Hardwareanforderungen",
         content: [
-          "**Phoenix führt selbst kein Modell aus; die für diese Rezension gelesene Dokumentation nennt kein Minimum für RAM oder CPU.**"
+          "**Phoenix führt selbst kein Modell aus; die Dokumentation nennt kein Minimum für RAM oder CPU.**"
         ],
         items: [
           "**Python:** 3.11 bis 3.15 für die pip-Installation.",
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Requisitos de hardware",
         content: [
-          "**Phoenix no ejecuta ningún modelo; la documentación leída para esta reseña no indica un mínimo de RAM ni de CPU.**"
+          "**Phoenix no ejecuta ningún modelo; la documentación no indica un mínimo de RAM ni de CPU.**"
         ],
         items: [
           "**Python:** de 3.11 a 3.15 para la instalación con pip.",
@@ -1427,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Configuration matérielle",
         content: [
-          "**Phoenix n’exécute aucun modèle ; la documentation lue pour cet avis ne donne pas de minimum de RAM ou de processeur.**"
+          "**Phoenix n’exécute aucun modèle ; la documentation ne donne pas de minimum de RAM ou de processeur.**"
         ],
         items: [
           "**Python :** 3.11 à 3.15 pour l’installation avec pip.",
@@ -1807,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "ハードウェア要件",
         content: [
-          "**Phoenix自体はモデルを実行しません。本レビューで読んだドキュメントに、RAMやCPUの最低要件は示されていません。**"
+          "**Phoenix自体はモデルを実行しません。ドキュメントに、RAMやCPUの最低要件は示されていません。**"
         ],
         items: [
           "**Python：**pipで入れる場合は3.11から3.15。",
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Requisitos de hardware",
         content: [
-          "**O Phoenix não executa nenhum modelo; a documentação lida para esta análise não informa um mínimo de RAM ou CPU.**"
+          "**O Phoenix não executa nenhum modelo; a documentação não informa um mínimo de RAM ou CPU.**"
         ],
         items: [
           "**Python:** 3.11 a 3.15 para a instalação com pip.",
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "متطلبات العتاد",
         content: [
-          "**لا يشغّل Phoenix أي نموذج بنفسه، ولا يذكر التوثيق الذي قرأناه لهذه المراجعة حداً أدنى للذاكرة أو المعالج.**"
+          "**لا يشغّل Phoenix أي نموذج بنفسه، ولا يذكر التوثيق حداً أدنى للذاكرة أو المعالج.**"
         ],
         items: [
           "**Python:** من 3.11 إلى 3.15 للتثبيت عبر pip.",
@@ -2947,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "硬件要求",
         content: [
-          "**Phoenix 本身不运行模型；本评测所读文档没有给出内存或 CPU 的最低要求。**"
+          "**Phoenix 本身不运行模型；文档没有给出内存或 CPU 的最低要求。**"
         ],
         items: [
           "**Python：**pip 安装需要 3.11 至 3.15。",
@@ -3327,7 +3327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "하드웨어 요구 사항",
         content: [
-          "**Phoenix는 모델을 직접 실행하지 않으며, 이 리뷰에서 읽은 문서에는 RAM이나 CPU 최소 사양이 없습니다.**"
+          "**Phoenix는 모델을 직접 실행하지 않으며, 문서에는 RAM이나 CPU 최소 사양이 없습니다.**"
         ],
         items: [
           "**Python:** pip 설치에는 3.11~3.15가 필요합니다.",
