@@ -1,0 +1,75 @@
+{
+ "nextSteps": {
+  "id": "next-steps",
+  "title": "Next steps",
+  "items": [
+   "[Fastest Local LLMs for Low-End PCs](/local-llms/fastest-local-llms-low-end-pcs) — Old or low-end PC? Estimated speeds by RAM tier →",
+   "[LLM Quantization Explained](/local-llms/llm-quantization-explained) — Why Q4_K_M matters for CPU inference speed →",
+   "[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Lightweight coding models that can run on CPU →",
+   "If CPU speed is not enough, check [when a cloud GPU is cheaper than upgrading](/power-local-llm/best-cloud-gpu-providers) before you buy new hardware."
+  ]
+ },
+ "regionalContext": {
+  "id": "regional-context",
+  "title": "Why CPU-Only LLMs Matter for Privacy-Sensitive Deployments",
+  "content": [
+   "**EU / GDPR:** when a model runs offline on your own CPU, prompts and documents do not have to leave the device, which for many small teams is a technically straightforward way to avoid third-country transfer questions under Art. 44 GDPR. Whether GDPR, the EU AI Act or other obligations apply depends on who deploys the system and for what purpose; this guide is not legal advice, and overall compliance depends on your full setup, not the inference architecture alone.",
+   "**Offline and low-connectivity environments:** CPU models work without a reliable internet connection. A model file such as Phi-4 Mini that you download once can run without further network access, which helps in regions with unstable connectivity or metered bandwidth."
+  ]
+ },
+ "commonMistakes": {
+  "id": "common-mistakes",
+  "title": "What Are the Common CPU Inference Mistakes?",
+  "items": [
+   "**Running FP16 instead of Q4_K_M.** An FP16 Phi-4 Mini file is about 7.6 GB versus 2.5 GB at Q4_K_M, so the bandwidth ceiling drops from about 20 to about 7 tok/s on dual-channel DDR4-3200. Use quantized GGUF models for CPU inference.",
+   "**Forgetting to force CPU-only in llama.cpp.** Without explicit flags, a GPU build may offload layers. Set `--n-gpu-layers 0` for pure CPU mode.",
+   "**Running one RAM stick.** A single memory channel halves peak bandwidth, so the same model generates at roughly half the speed. Install two matching sticks before buying a faster CPU.",
+   "**Choosing too large a model.** Phi-4 Mini (2.5 GB, ceiling about 20 tok/s on dual-channel DDR4-3200) is far more comfortable for interactive use than DeepSeek-R1 7B (4.7 GB, ceiling about 11 tok/s). Match model size to memory bandwidth, not just to free RAM.",
+   "**Using the wrong Ollama tag.** `ollama run phi` loads Phi-2, not Phi-4 Mini. Use `ollama run phi4-mini`, and check [ollama.com/library](https://ollama.com/library) for exact model tags."
+  ]
+ },
+ "relatedReading": {
+  "id": "related-reading",
+  "title": "Related Reading",
+  "items": [
+   "[Edge AI Silicon for Local LLMs 2026](/power-local-llm/edge-ai-hardware-for-local-llms) -- What actually fits in a shipping product: power budget, thermal design, joules per token, not desktop tokens/sec.",
+   "[GPU vs CPU vs Apple Silicon](/local-llms/gpu-vs-cpu-vs-apple-silicon) — deep dive into hardware trade-offs for local LLM inference",
+   "[How Much VRAM Do I Need?](/local-llms/how-much-vram-local-llm) — VRAM calculator for every model size and quantization level",
+   "[LLM Quantization Explained](/local-llms/llm-quantization-explained) — master Q4_K_M, Q5_K_M, and when to use each",
+   "[Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) — step-by-step guide to your first local LLM",
+   "[Ollama Command Guide](/local-llms/ollama-command-guide) — how to manage CPU/GPU modes, multi-GPU, and offloading",
+   "[Can You Run a Local LLM on a Raspberry Pi 5?](/prompt-bites/local-llm-raspberry-pi-5) — the same CPU-only constraints taken to their extreme on a low-cost single-board computer",
+   "[When a cloud GPU is cheaper than upgrading](/power-local-llm/best-cloud-gpu-providers) -- A cost view for CPU-only users weighing a hardware upgrade.",
+   "[Best Ollama Models for CPU Only](/prompt-bites/best-ollama-models-cpu-only) — a short guide to small models on a CPU."
+  ]
+ },
+ "sources": {
+  "id": "sources",
+  "title": "Sources",
+  "items": [
+   "[llama.cpp on GitHub — CPU inference, thread and GPU-offload options](https://github.com/ggerganov/llama.cpp)",
+   "[Ollama FAQ — context length, KV cache type, keep-alive and the CPU/GPU split in ollama ps](https://docs.ollama.com/faq)",
+   "[Ollama GPU documentation — forcing CPU-only, OLLAMA_VULKAN and supported GPUs](https://docs.ollama.com/gpu)",
+   "[Ollama library: phi4-mini — 2.5 GB, 128K context](https://ollama.com/library/phi4-mini)",
+   "[Ollama library: llama3.2 — 3B file 2.0 GB, 128K context](https://ollama.com/library/llama3.2)",
+   "[Ollama library: gemma4 — e2b download 4.6–7.5 GB, 128K context, 2.3B effective / 5.1B total parameters](https://ollama.com/library/gemma4)",
+   "[Ollama library: qwen3 — 8B file 5.2 GB, 40K context](https://ollama.com/library/qwen3)",
+   "[Ollama library: deepseek-r1 — 7B file 4.7 GB, distilled from Qwen2.5](https://ollama.com/library/deepseek-r1)",
+   "[Microsoft Phi-4-mini-instruct model card — Hugging Face](https://huggingface.co/microsoft/Phi-4-mini-instruct)",
+   "[NVIDIA GeForce RTX 3060 specifications — memory bandwidth](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)",
+   "[NVIDIA GeForce RTX 4090 specifications — memory bandwidth](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)",
+   "[Gemma 4 E2B summary — llm-stats (third-party)](https://llm-stats.com/models/gemma-4-e2b-it)",
+   "[Ollama library: qwen3.5 — tags from 0.8B to 122B, 4B file 3.3–4.0 GB, 256K context, thinking model](https://ollama.com/library/qwen3.5)",
+   "[Ollama library: gpt-oss — 20b file 14 GB, MoE weights in MXFP4, runs on 16 GB of memory](https://ollama.com/library/gpt-oss)",
+   "[Ollama library: gemma4 tags — e2b-it-q4_K_M 4.6 GB, e4b-it-q4_K_M 6.6 GB, 26b with 3.8B active](https://ollama.com/library/gemma4/tags)",
+   "[Ollama documentation: thinking — the think setting](https://docs.ollama.com/capabilities/thinking)",
+   "[Qwen3-30B-A3B model card — 30.5B total, 3.3B activated, 8 of 128 experts](https://huggingface.co/Qwen/Qwen3-30B-A3B)",
+   "[Mixtral of Experts paper — 47B parameters, 13B active per token](https://arxiv.org/abs/2401.04088)",
+   "[It's FOSS — eight local LLMs tested without a GPU on an Intel i5 laptop (third-party test)](https://itsfoss.com/testing-local-llms-without-gpu)",
+   "[ASCII.jp (cloud.config Tech Blog) — llama.cpp test on a laptop without a GPU, in Japanese (third-party test)](https://ascii.jp/elem/000/004/382/4382312/)",
+   "[Qiita — five small models on a CPU-only Core i3, in Japanese (third-party test)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)",
+   "[tilnote.io — llama.cpp performance tuning chapter, in Korean (third-party guide)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)",
+   "[popularai.org — Best CPU-only local LLMs in 2026 (third-party guide)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)"
+  ]
+ }
+}
