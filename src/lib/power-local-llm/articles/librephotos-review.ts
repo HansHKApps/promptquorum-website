@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-en.webp",
-    "title": "LibrePhotos Review: Self-Hosted Photo Manager with Local AI",
-    "seoTitle": "LibrePhotos Review: Local AI Photo Search on Your Own PC",
+    "title": "LibrePhotos Review: Local AI Photo Search Without Docker",
+    "seoTitle": "LibrePhotos Review: Local AI Photo Search Without Docker",
     "intro": "LibrePhotos is an open-source photo manager that finds faces, places, objects and text in your library and lets you search it with plain words such as ‘dog on a beach’. Its AI models run on your own computer or server. This review covers installation, the local AI models, what can reach the internet and which alternatives to compare.",
-    "metaDescription": "LibrePhotos is an MIT-licensed, self-hosted photo manager with local face recognition, captions and semantic search. Installers, privacy notes, alternatives.",
-    "twitterDescription": "LibrePhotos review: self-hosted photo manager with AI models that run on your own machine. Sources checked, not hands-on tested.",
+    "metaDescription": "LibrePhotos review: free local AI photo search with ready programs for Windows, Mac and Linux, no Docker needed. Setup, requirements and alternatives.",
+    "twitterDescription": "LibrePhotos review: free local AI photo search with ready programs for Windows, Mac and Linux, no Docker needed. Setup, requirements and alternatives.",
     "audience": "People who want to search and organise a large photo library without a cloud service, on a Windows PC, an Apple-silicon Mac, a Linux computer or a home server.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -40,11 +40,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos is a self-hosted photo manager that recognises faces, reads text in photos, writes captions and searches by meaning, with the AI models running on your own computer or server.** The documentation says photos are not uploaded. This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**LibrePhotos gives you AI photo search in ready programs for Windows, Apple-chip Macs and Linux, with no Docker needed, and the models run on your own computer.** It is free and MIT-licensed: it recognises faces, reads text in photos, writes captions and searches by meaning. The documentation says photos are not uploaded.",
     "quickAnswerTop": {
       "en": {
         "question": "Does LibrePhotos run its AI locally?",
-        "answer": "Yes, according to the documentation. Face detection, tagging, captions, semantic search and text recognition run through ONNX Runtime on your own machine. Models download once on first use, or you can place the files by hand for an offline install.",
+        "answer": "Yes, and you can try it without Docker: the project offers programs for Windows, Apple-chip Macs and Linux. According to the documentation, face detection, tagging, captions, semantic search and text recognition run through ONNX Runtime on your own machine after a one-time model download.",
         "bullets": [
           "MIT licence and free; installers for Windows and Apple-silicon Macs, one command for Linux, Docker for servers.",
           "Minimum 4 GB RAM; 8 GB or more is recommended for the machine-learning features.",
@@ -67,12 +67,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "How to Set Up LibrePhotos",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "What It Does",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "Local AI Models",
         "anchor": "local-ai"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -120,6 +136,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Several users, shared albums, public links and OpenID Connect sign-in.",
           "Version 1.9.0 was released on 17 December 2026.",
           "The web app ships with translation files for more than 30 languages; how complete each one is varies."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested LibrePhotos. This review rests on the project’s repository and documentation."
+          }
         ]
       },
       "getIt": {
@@ -182,7 +204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "LibrePhotos": "20 December 2026"
+            "LibrePhotos": "31 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -209,6 +231,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "One named maintainer, sponsor-funded; country not stated"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up LibrePhotos",
+        "content": [
+          "**The steps follow the project’s guides for [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) and [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md).**"
+        ],
+        "numberedItems": [
+          "Get the program: LibrePhotos-Setup.exe for Windows, the .dmg for an Apple-chip Mac, or the one-line command for Linux (run it without sudo).",
+          "Install it. On Windows, a warning can appear because the installer is not signed yet; on a Mac, drag the app into Applications.",
+          "Answer the first-start questions: what you want to do, your name and where your photos are.",
+          "Let the one-time model download finish; it needs an internet connection.",
+          "Type into the search box. Your photos stay in their folder; LibrePhotos does not move or copy them."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Memory:** 4 GB minimum, 8 GB or more recommended.",
+          "**Processor:** 2 cores minimum, 4 or more recommended.",
+          "**Storage:** 10 GB plus your photo library; an SSD is recommended.",
+          "**Systems:** 64-bit Windows 10 or 11, Apple-chip Macs with macOS 14 or newer, current 64-bit Linux distributions, or Docker."
+        ],
+        "note": "Figures from the [project README](https://github.com/LibrePhotos/librephotos#readme) and install guides."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -252,11 +299,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Search by scene:** type a simple word such as dog, beach, birthday or snow.",
+          "**Search by person, place or year:** use a name you have assigned, or something like Paris or 2019.",
+          "**External drive:** choose the folder once; the documentation says you can unplug it and still browse and search smaller copies."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Searching before the import is done.** Results fill in as LibrePhotos finishes reading your photos.",
+          "**Starting offline.** The recognition models must download once (about 650 MB on Windows, about 1 GB on Linux).",
+          "**Thinking that closing the window quits it.** It keeps running in the tray or menu bar; use Quit LibrePhotos to stop it.",
+          "**Running the Linux command with sudo.** The guide says to run it as your own user."
+        ],
+        "note": "Sources: [questions and answers](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) and install guides."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The documentation says your photos stay on your computer, but a few features reach the internet by default.** PromptQuorum did not inspect the traffic."
+          "**The documentation says your photos stay on your computer, but a few features reach the internet by default.**"
         ],
         "items": [
           "Models download on first use from Hugging Face and GitHub; the offline guide lists the files to place by hand.",
@@ -339,7 +406,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Download page](https://docs.librephotos.com/download) — which program runs where.",
           "[Offline setup](https://docs.librephotos.com/docs/user-guide/offline-setup) — model downloads and map settings.",
           "[Releases](https://github.com/LibrePhotos/librephotos/releases) — version 1.9.0 and installer files.",
-          "[Viewer privacy policy](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — covers the Viewer app only."
+          "[Viewer privacy policy](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — covers the Viewer app only.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -350,9 +418,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Image and Video Tools Compared](/power-local-llm/local-llm-images-video-compared) — the category comparison for image and video tools."
         ]
       }
+    },
+    "originalSource": "https://docs.librephotos.com",
+    "nugget": {
+      "angle": "AI photo search without Docker",
+      "fact": "The project ships programs for Windows, Apple-chip Macs and Linux; its docs send personal users there instead of Docker.",
+      "sourceUrl": "https://docs.librephotos.com/download",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -360,11 +435,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-de.webp",
-    "title": "LibrePhotos Test: Selbst gehostete Fotoverwaltung mit lokaler KI",
-    "seoTitle": "LibrePhotos Test: Lokale KI-Fotosuche auf dem eigenen PC",
+    "title": "LibrePhotos Rezension: KI-Fotosuche lokal ohne Docker",
+    "seoTitle": "LibrePhotos Rezension: KI-Fotosuche lokal ohne Docker",
     "intro": "LibrePhotos ist eine Open-Source-Fotoverwaltung, die Gesichter, Orte, Objekte und Text in Ihrer Bibliothek findet und mit einfachen Wörtern wie „Hund am Strand“ durchsuchbar macht. Die KI-Modelle laufen auf Ihrem eigenen Rechner oder Server. Dieser Test zeigt Installation, lokale KI-Modelle, mögliche Internetzugriffe und Alternativen.",
-    "metaDescription": "LibrePhotos ist eine selbst gehostete MIT-Fotoverwaltung mit lokaler Gesichtserkennung, Bildbeschreibungen und semantischer Suche. Installer, Datenschutz, Alternativen.",
-    "twitterDescription": "LibrePhotos im Überblick: selbst gehostete Fotoverwaltung mit KI-Modellen auf dem eigenen Rechner. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "LibrePhotos Rezension: kostenlose lokale KI-Fotosuche mit fertigen Programmen für Windows, Mac und Linux, ohne Docker. Einrichtung und Alternativen.",
+    "twitterDescription": "LibrePhotos Rezension: kostenlose lokale KI-Fotosuche mit fertigen Programmen für Windows, Mac und Linux, ohne Docker. Einrichtung und Alternativen.",
     "audience": "Menschen, die eine große Fotobibliothek ohne Cloud-Dienst durchsuchen und ordnen wollen, auf einem Windows-PC, einem Mac mit Apple-Chip, einem Linux-Rechner oder einem Heimserver.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -384,11 +459,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos ist eine selbst gehostete Fotoverwaltung, die Gesichter erkennt, Text in Fotos liest, Bildbeschreibungen schreibt und nach Bedeutung sucht; die KI-Modelle laufen auf Ihrem eigenen Rechner oder Server.** Laut Dokumentation werden Fotos nicht hochgeladen. Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**LibrePhotos bringt KI-Fotosuche als fertiges Programm für Windows, Macs mit Apple-Chip und Linux, ganz ohne Docker, und die Modelle laufen auf Ihrem eigenen Rechner.** Es ist kostenlos unter MIT-Lizenz, erkennt Gesichter, liest Text in Fotos, schreibt Bildbeschreibungen und sucht nach Bedeutung. Laut Dokumentation werden Fotos nicht hochgeladen.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft die KI von LibrePhotos lokal?",
-        "answer": "Ja, laut Dokumentation. Gesichtserkennung, Tags, Bildbeschreibungen, semantische Suche und Texterkennung laufen über ONNX Runtime auf Ihrem Rechner. Die Modelle werden einmalig beim ersten Gebrauch geladen, für eine Offline-Installation können Sie die Dateien von Hand ablegen.",
+        "answer": "Ja, und Sie können es ohne Docker ausprobieren: Das Projekt bietet Programme für Windows, Macs mit Apple-Chip und Linux. Laut Dokumentation laufen Gesichtserkennung, Tags, Bildbeschreibungen, semantische Suche und Texterkennung nach einem einmaligen Modell-Download über ONNX Runtime auf Ihrem Rechner.",
         "bullets": [
           "MIT-Lizenz und kostenlos; Installer für Windows und Macs mit Apple-Chip, ein Befehl für Linux, Docker für Server.",
           "Mindestens 4 GB RAM; für die Machine-Learning-Funktionen werden 8 GB oder mehr empfohlen.",
@@ -411,12 +486,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "LibrePhotos einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Was es kann",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "Lokale KI-Modelle",
         "anchor": "local-ai"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -464,6 +555,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mehrere Benutzer, geteilte Alben, öffentliche Links und Anmeldung über OpenID Connect.",
           "Version 1.9.0 erschien am 17. Dezember 2026.",
           "Die Web-App enthält Übersetzungsdateien für mehr als 30 Sprachen; wie vollständig die einzelnen sind, ist unterschiedlich."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat LibrePhotos nicht selbst getestet. Die Rezension stützt sich auf Repository und Dokumentation des Projekts."
+          }
         ]
       },
       "getIt": {
@@ -526,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "LibrePhotos": "20. Dezember 2026"
+            "LibrePhotos": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -553,6 +650,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "Ein namentlich genannter Betreuer, per Sponsoring finanziert; Land nicht genannt"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "LibrePhotos einrichten",
+        "content": [
+          "**Die Schritte folgen den Anleitungen des Projekts für [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) und [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md).**"
+        ],
+        "numberedItems": [
+          "Programm holen: LibrePhotos-Setup.exe für Windows, die .dmg-Datei für Macs mit Apple-Chip oder der Einzeiler für Linux (ohne sudo ausführen).",
+          "Installieren. Unter Windows kann eine Warnung erscheinen, weil der Installer noch nicht signiert ist; auf dem Mac die App in „Programme“ ziehen.",
+          "Die Fragen beim ersten Start beantworten: Ziel, Name und Ort der Fotos.",
+          "Den einmaligen Modell-Download abwarten; dafür ist eine Internetverbindung nötig.",
+          "Ins Suchfeld tippen. Die Fotos bleiben in ihrem Ordner; LibrePhotos verschiebt und kopiert sie nicht."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Arbeitsspeicher:** mindestens 4 GB, empfohlen 8 GB oder mehr.",
+          "**Prozessor:** mindestens 2 Kerne, empfohlen 4 oder mehr.",
+          "**Speicherplatz:** 10 GB plus Ihre Fotosammlung; SSD empfohlen.",
+          "**Systeme:** Windows 10 oder 11 (64-Bit), Macs mit Apple-Chip ab macOS 14, aktuelle 64-Bit-Linux-Distributionen oder Docker."
+        ],
+        "note": "Angaben aus dem [README des Projekts](https://github.com/LibrePhotos/librephotos#readme) und den Installationsanleitungen."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -596,11 +718,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Nach Motiv suchen:** ein einfaches Wort wie Hund, Strand, Geburtstag oder Schnee eingeben.",
+          "**Nach Person, Ort oder Jahr suchen:** einen vergebenen Namen oder etwa Paris oder 2019 verwenden.",
+          "**Externe Festplatte:** den Ordner einmal wählen; laut Dokumentation kann man das Laufwerk abziehen und die kleineren Kopien weiter ansehen und durchsuchen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Suchen, bevor der Import fertig ist.** Die Treffer kommen nach und nach, während LibrePhotos die Fotos liest.",
+          "**Offline beginnen.** Die Erkennungsmodelle müssen einmal geladen werden (unter Windows etwa 650 MB, unter Linux etwa 1 GB).",
+          "**Glauben, das Schließen des Fensters beende das Programm.** Es läuft im Infobereich oder in der Menüleiste weiter; beenden mit „Quit LibrePhotos“.",
+          "**Den Linux-Befehl mit sudo ausführen.** Laut Anleitung als eigener Benutzer starten."
+        ],
+        "note": "Quellen: [Fragen und Antworten](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) und Installationsanleitungen."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Dokumentation bleiben Ihre Fotos auf Ihrem Rechner, doch einige Funktionen greifen standardmäßig aufs Internet zu.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Dokumentation bleiben Ihre Fotos auf Ihrem Rechner, doch einige Funktionen greifen standardmäßig aufs Internet zu.**"
         ],
         "items": [
           "Modelle werden beim ersten Gebrauch von Hugging Face und GitHub geladen; die Offline-Anleitung listet die Dateien auf, die Sie von Hand ablegen.",
@@ -683,7 +825,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Download-Seite](https://docs.librephotos.com/download) — welches Programm wo läuft.",
           "[Offline-Einrichtung](https://docs.librephotos.com/docs/user-guide/offline-setup) — Modell-Downloads und Karteneinstellungen.",
           "[Releases](https://github.com/LibrePhotos/librephotos/releases) — Version 1.9.0 und Installer-Dateien.",
-          "[Datenschutzerklärung des Viewers](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — gilt nur für die Viewer-App."
+          "[Datenschutzerklärung des Viewers](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — gilt nur für die Viewer-App.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -696,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -704,11 +847,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-es.webp",
-    "title": "Reseña de LibrePhotos: gestor de fotos autoalojado con IA local",
-    "seoTitle": "LibrePhotos: búsqueda de fotos con IA local en tu propio PC",
+    "title": "LibrePhotos reseña: búsqueda de fotos con IA sin Docker",
+    "seoTitle": "LibrePhotos reseña: búsqueda de fotos con IA sin Docker",
     "intro": "LibrePhotos es un gestor de fotos de código abierto que encuentra caras, lugares, objetos y texto en tu biblioteca y te deja buscar con palabras sencillas como «perro en una playa». Sus modelos de IA se ejecutan en tu propio equipo o servidor. Esta reseña cubre la instalación, los modelos de IA locales, qué puede salir a internet y qué alternativas comparar.",
-    "metaDescription": "LibrePhotos es un gestor de fotos autoalojado con licencia MIT, con reconocimiento facial local, descripciones y búsqueda semántica. Instaladores, privacidad y alternativas.",
-    "twitterDescription": "Reseña de LibrePhotos: gestor de fotos autoalojado con modelos de IA que se ejecutan en tu equipo. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "LibrePhotos, reseña: búsqueda de fotos con IA local y gratis, con programas listos para Windows, Mac y Linux sin Docker. Instalación y alternativas.",
+    "twitterDescription": "LibrePhotos, reseña: búsqueda de fotos con IA local y gratis, con programas listos para Windows, Mac y Linux sin Docker. Instalación y alternativas.",
     "audience": "Personas que quieren buscar y organizar una biblioteca grande de fotos sin un servicio en la nube, en un PC con Windows, un Mac con chip Apple, un equipo Linux o un servidor doméstico.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -728,11 +871,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos es un gestor de fotos autoalojado que reconoce caras, lee el texto de las fotos, escribe descripciones y busca por significado, con modelos de IA que se ejecutan en tu propio equipo o servidor.** Según la documentación, las fotos no se suben a ningún sitio. Esta reseña se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**LibrePhotos ofrece búsqueda de fotos con IA en programas listos para Windows, Mac con chip de Apple y Linux, sin necesidad de Docker, y los modelos se ejecutan en tu equipo.** Es gratuito con licencia MIT: reconoce caras, lee el texto de las fotos, escribe descripciones y busca por significado. Según la documentación, las fotos no se suben a ningún sitio.",
     "quickAnswerTop": {
       "es": {
         "question": "¿LibrePhotos ejecuta su IA en local?",
-        "answer": "Sí, según la documentación. La detección de caras, las etiquetas, las descripciones, la búsqueda semántica y el reconocimiento de texto funcionan con ONNX Runtime en tu equipo. Los modelos se descargan una vez al primer uso, o puedes colocar los archivos a mano para una instalación sin conexión.",
+        "answer": "Sí, y puedes probarlo sin Docker: el proyecto ofrece programas para Windows, Mac con chip de Apple y Linux. Según la documentación, la detección de caras, etiquetas, descripciones, búsqueda semántica y reconocimiento de texto se ejecutan con ONNX Runtime en tu equipo tras una descarga única de modelos.",
         "bullets": [
           "Licencia MIT y gratis; instaladores para Windows y Mac con chip Apple, un comando para Linux y Docker para servidores.",
           "Mínimo 4 GB de RAM; se recomiendan 8 GB o más para las funciones de aprendizaje automático.",
@@ -755,12 +898,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Cómo configurar LibrePhotos",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Qué hace",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "Modelos de IA locales",
         "anchor": "local-ai"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -808,6 +967,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Varios usuarios, álbumes compartidos, enlaces públicos e inicio de sesión con OpenID Connect.",
           "La versión 1.9.0 se publicó el 17 de diciembre de 2026.",
           "La app web incluye archivos de traducción para más de 30 idiomas; su grado de finalización varía."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado LibrePhotos de primera mano. Esta reseña se basa en el repositorio y la documentación del proyecto."
+          }
         ]
       },
       "getIt": {
@@ -870,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Característica": "Última actualización",
-            "LibrePhotos": "20 de diciembre de 2026"
+            "LibrePhotos": "31 de diciembre de 2026"
           },
           {
             "Característica": "Licencia",
@@ -897,6 +1062,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "Un mantenedor identificado, financiado con patrocinios; país no indicado"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar LibrePhotos",
+        "content": [
+          "**Los pasos siguen las guías del proyecto para [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) y [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md).**"
+        ],
+        "numberedItems": [
+          "Consigue el programa: LibrePhotos-Setup.exe para Windows, el .dmg para un Mac con chip de Apple o el comando de una línea para Linux (sin sudo).",
+          "Instálalo. En Windows puede aparecer un aviso porque el instalador aún no está firmado; en Mac, arrastra la app a Aplicaciones.",
+          "Responde las preguntas del primer arranque: qué quieres hacer, tu nombre y dónde están tus fotos.",
+          "Espera a que termine la descarga única de modelos; necesita internet.",
+          "Escribe en el buscador. Tus fotos siguen en su carpeta; LibrePhotos no las mueve ni las copia."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Memoria:** mínimo 4 GB, recomendado 8 GB o más.",
+          "**Procesador:** mínimo 2 núcleos, recomendado 4 o más.",
+          "**Almacenamiento:** 10 GB más tu biblioteca; se recomienda SSD.",
+          "**Sistemas:** Windows 10 u 11 de 64 bits, Mac con chip de Apple y macOS 14 o posterior, distribuciones Linux de 64 bits actuales o Docker."
+        ],
+        "note": "Datos del [README del proyecto](https://github.com/LibrePhotos/librephotos#readme) y las guías de instalación."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -940,11 +1130,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Buscar por escena:** escribe una palabra sencilla como perro, playa, cumpleaños o nieve.",
+          "**Buscar por persona, lugar o año:** un nombre que hayas asignado o, por ejemplo, París o 2019.",
+          "**Disco externo:** elige la carpeta una vez; la documentación dice que puedes desconectarlo y seguir viendo y buscando las copias reducidas."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Buscar antes de que termine la importación.** Los resultados aparecen a medida que LibrePhotos lee las fotos.",
+          "**Empezar sin conexión.** Los modelos de reconocimiento deben descargarse una vez (unos 650 MB en Windows y 1 GB en Linux).",
+          "**Creer que cerrar la ventana cierra el programa.** Sigue en la bandeja o en la barra de menús; usa Quit LibrePhotos.",
+          "**Ejecutar el comando de Linux con sudo.** La guía pide ejecutarlo con tu usuario."
+        ],
+        "note": "Fuentes: [preguntas y respuestas](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) y guías de instalación."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**La documentación dice que tus fotos se quedan en tu equipo, pero algunas funciones acceden a internet de forma predeterminada.** PromptQuorum no inspeccionó el tráfico de red."
+          "**La documentación dice que tus fotos se quedan en tu equipo, pero algunas funciones acceden a internet de forma predeterminada.**"
         ],
         "items": [
           "Los modelos se descargan al primer uso desde Hugging Face y GitHub; la guía sin conexión lista los archivos que puedes colocar a mano.",
@@ -1027,7 +1237,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Página de descarga](https://docs.librephotos.com/download) — qué programa funciona dónde.",
           "[Configuración sin conexión](https://docs.librephotos.com/docs/user-guide/offline-setup) — descarga de modelos y ajustes del mapa.",
           "[Versiones publicadas](https://github.com/LibrePhotos/librephotos/releases) — versión 1.9.0 y archivos de instalación.",
-          "[Política de privacidad del Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — solo cubre la app Viewer."
+          "[Política de privacidad del Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — solo cubre la app Viewer.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -1040,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1048,11 +1259,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-fr.webp",
-    "title": "Test de LibrePhotos : gestionnaire de photos auto-hébergé avec IA locale",
-    "seoTitle": "LibrePhotos : recherche de photos par IA locale sur votre PC",
+    "title": "LibrePhotos : avis sur la recherche photo IA sans Docker",
+    "seoTitle": "LibrePhotos : avis sur la recherche photo IA sans Docker",
     "intro": "LibrePhotos est un gestionnaire de photos open source qui repère visages, lieux, objets et texte dans votre photothèque et permet de la fouiller avec des mots simples comme « chien sur une plage ». Ses modèles d’IA tournent sur votre propre ordinateur ou serveur. Ce test couvre l’installation, les modèles d’IA locaux, ce qui peut sortir sur Internet et les alternatives à comparer.",
-    "metaDescription": "LibrePhotos est un gestionnaire de photos auto-hébergé sous licence MIT, avec reconnaissance faciale locale, légendes et recherche sémantique. Installeurs, confidentialité, alternatives.",
-    "twitterDescription": "Test de LibrePhotos : gestionnaire de photos auto-hébergé dont les modèles d’IA tournent sur votre machine. Sources vérifiées, non testé en pratique.",
+    "metaDescription": "LibrePhotos, avis : recherche de photos par IA locale et gratuite, programmes prêts pour Windows, Mac et Linux, sans Docker. Installation, alternatives.",
+    "twitterDescription": "LibrePhotos, avis : recherche de photos par IA locale et gratuite, programmes prêts pour Windows, Mac et Linux, sans Docker. Installation, alternatives.",
     "audience": "Personnes qui veulent chercher et organiser une grande photothèque sans service cloud, sur un PC Windows, un Mac à puce Apple, un ordinateur Linux ou un serveur domestique.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1072,11 +1283,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos est un gestionnaire de photos auto-hébergé qui reconnaît les visages, lit le texte dans les photos, rédige des légendes et cherche par le sens, avec des modèles d’IA exécutés sur votre propre ordinateur ou serveur.** Selon la documentation, les photos ne sont pas envoyées en ligne. Ce test s’appuie sur le dépôt et la documentation, pas sur un essai pratique.",
+    "leadAnswerBlock": "**LibrePhotos offre la recherche de photos par IA dans des programmes prêts pour Windows, Mac à puce Apple et Linux, sans Docker, avec des modèles exécutés sur votre ordinateur.** Gratuit sous licence MIT, il reconnaît les visages, lit le texte dans les photos, rédige des légendes et cherche par le sens. Selon la documentation, les photos ne sont pas envoyées en ligne.",
     "quickAnswerTop": {
       "fr": {
         "question": "L’IA de LibrePhotos tourne-t-elle en local ?",
-        "answer": "Oui, selon la documentation. Détection de visages, étiquettes, légendes, recherche sémantique et reconnaissance de texte passent par ONNX Runtime sur votre machine. Les modèles se téléchargent une fois au premier usage, ou vous pouvez placer les fichiers à la main pour une installation hors ligne.",
+        "answer": "Oui, et vous pouvez l’essayer sans Docker : le projet propose des programmes pour Windows, Mac à puce Apple et Linux. D’après la documentation, détection des visages, étiquettes, légendes, recherche sémantique et reconnaissance de texte passent par ONNX Runtime sur votre machine, après un téléchargement unique des modèles.",
         "bullets": [
           "Licence MIT et gratuit ; installeurs pour Windows et Mac à puce Apple, une commande pour Linux, Docker pour les serveurs.",
           "4 Go de RAM minimum ; 8 Go ou plus sont recommandés pour les fonctions d’apprentissage automatique.",
@@ -1099,12 +1310,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Installer et configurer LibrePhotos",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration requise",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Ce qu’il fait",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "Modèles d’IA locaux",
         "anchor": "local-ai"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1152,6 +1379,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plusieurs utilisateurs, albums partagés, liens publics et connexion OpenID Connect.",
           "La version 1.9.0 est sortie le 17 décembre 2026.",
           "L’application web inclut des fichiers de traduction pour plus de 30 langues ; leur degré d’achèvement varie."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé LibrePhotos en conditions réelles. Cet avis s’appuie sur le dépôt et la documentation du projet."
+          }
         ]
       },
       "getIt": {
@@ -1214,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Caractéristique": "Dernière mise à jour",
-            "LibrePhotos": "20 décembre 2026"
+            "LibrePhotos": "31 décembre 2026"
           },
           {
             "Caractéristique": "Licence",
@@ -1241,6 +1474,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "Un mainteneur nommé, financé par des parrainages ; pays non indiqué"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et configurer LibrePhotos",
+        "content": [
+          "**Ces étapes suivent les guides du projet pour [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) et [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md).**"
+        ],
+        "numberedItems": [
+          "Récupérez le programme : LibrePhotos-Setup.exe pour Windows, le .dmg pour un Mac à puce Apple, ou la commande d’une ligne pour Linux (sans sudo).",
+          "Installez-le. Sous Windows, un avertissement peut apparaître car l’installateur n’est pas encore signé ; sur Mac, glissez l’application dans Applications.",
+          "Répondez aux questions du premier démarrage : votre objectif, votre nom et l’emplacement des photos.",
+          "Laissez finir le téléchargement unique des modèles, qui demande une connexion Internet.",
+          "Tapez dans la barre de recherche. Vos photos restent dans leur dossier : LibrePhotos ne les déplace ni ne les copie."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration requise",
+        "items": [
+          "**Mémoire :** 4 Go au minimum, 8 Go ou plus recommandés.",
+          "**Processeur :** 2 cœurs au minimum, 4 ou plus recommandés.",
+          "**Stockage :** 10 Go en plus de votre photothèque ; SSD recommandé.",
+          "**Systèmes :** Windows 10 ou 11 (64 bits), Mac à puce Apple sous macOS 14 ou plus récent, distributions Linux 64 bits récentes ou Docker."
+        ],
+        "note": "Chiffres du [README du projet](https://github.com/LibrePhotos/librephotos#readme) et des guides d’installation."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -1284,11 +1542,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Chercher par scène :** tapez un mot simple comme chien, plage, anniversaire ou neige.",
+          "**Chercher par personne, lieu ou année :** un nom que vous avez attribué, ou par exemple Paris ou 2019.",
+          "**Disque externe :** choisissez le dossier une fois ; la documentation dit qu’on peut le débrancher et continuer à parcourir et chercher les copies réduites."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Chercher avant la fin de l’import.** Les résultats s’ajoutent à mesure que LibrePhotos lit les photos.",
+          "**Démarrer hors ligne.** Les modèles de reconnaissance doivent être téléchargés une fois (environ 650 Mo sous Windows, 1 Go sous Linux).",
+          "**Croire que fermer la fenêtre arrête le programme.** Il continue dans la zone de notification ou la barre des menus ; utilisez Quit LibrePhotos.",
+          "**Lancer la commande Linux avec sudo.** Le guide demande de l’exécuter avec votre propre compte."
+        ],
+        "note": "Sources : [questions et réponses](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) et guides d’installation."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**La documentation indique que vos photos restent sur votre ordinateur, mais quelques fonctions accèdent à Internet par défaut.** PromptQuorum n’a pas examiné le trafic réseau."
+          "**La documentation indique que vos photos restent sur votre ordinateur, mais quelques fonctions accèdent à Internet par défaut.**"
         ],
         "items": [
           "Les modèles se téléchargent au premier usage depuis Hugging Face et GitHub ; le guide hors ligne liste les fichiers à placer à la main.",
@@ -1371,7 +1649,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page de téléchargement](https://docs.librephotos.com/download) — quel programme sur quel système.",
           "[Installation hors ligne](https://docs.librephotos.com/docs/user-guide/offline-setup) — téléchargement des modèles et réglages de carte.",
           "[Versions publiées](https://github.com/LibrePhotos/librephotos/releases) — version 1.9.0 et fichiers d’installation.",
-          "[Politique de confidentialité du Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — ne concerne que l’application Viewer."
+          "[Politique de confidentialité du Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — ne concerne que l’application Viewer.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -1384,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1392,11 +1671,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-ja.webp",
-    "title": "LibrePhotosレビュー：ローカルAIを使う自己ホスト型写真管理",
-    "seoTitle": "LibrePhotos：自分のPCで使うAI写真検索",
+    "title": "LibrePhotosレビュー：Docker不要のAI写真検索",
+    "seoTitle": "LibrePhotosレビュー：Docker不要のAI写真検索",
     "intro": "LibrePhotosは、ライブラリ内の顔、場所、物、文字を見つけ、「海辺の犬」のような普通の言葉で検索できるオープンソースの写真管理ソフトです。AIモデルは自分のPCやサーバーで動作します。このレビューでは導入方法、ローカルAIモデル、外部に出る可能性のある通信、比較対象を扱います。",
-    "metaDescription": "LibrePhotosはMITライセンスの自己ホスト型写真管理。ローカルの顔認識、キャプション、セマンティック検索に対応。インストーラー、プライバシー、代替候補を整理します。",
-    "twitterDescription": "LibrePhotosレビュー：AIモデルが自分のPCで動く自己ホスト型写真管理。情報源を確認、実機テストは未実施。",
+    "metaDescription": "LibrePhotosのレビュー。Windows、Mac、Linux向けの専用プログラムがあり、Dockerなしで使える無料のローカルAI写真検索です。設定手順、必要環境、代替候補を紹介します。",
+    "twitterDescription": "LibrePhotosのレビュー。Windows、Mac、Linux向けの専用プログラムがあり、Dockerなしで使える無料のローカルAI写真検索です。設定手順、必要環境、代替候補を紹介します。",
     "audience": "クラウドサービスを使わずに大量の写真を検索・整理したい人向けです。Windows PC、Appleシリコン搭載Mac、Linux、自宅サーバーで使えます。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1416,11 +1695,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotosは、顔の認識、写真内の文字の読み取り、キャプション作成、意味による検索ができる自己ホスト型の写真管理で、AIモデルは自分のPCやサーバーで動きます。** 公式ドキュメントによれば、写真はアップロードされません。このレビューはリポジトリと公式ドキュメントに基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**LibrePhotosは、Windows、Appleチップ搭載Mac、Linux向けの専用プログラムがあり、DockerなしでAI写真検索を使えます。モデルは自分のPCで動きます。** MITライセンスの無料ソフトで、顔の認識、写真内の文字の読み取り、キャプション作成、意味による検索に対応します。公式ドキュメントによれば、写真はアップロードされません。",
     "quickAnswerTop": {
       "ja": {
         "question": "LibrePhotosのAIはローカルで動きますか？",
-        "answer": "はい、公式ドキュメントによると、顔検出、タグ付け、キャプション、セマンティック検索、文字認識は、お使いのマシン上でONNX Runtimeにより動作します。モデルは初回利用時に一度ダウンロードされ、オフライン環境ではファイルを手動で配置することもできます。",
+        "answer": "はい。しかもDockerなしで試せます。プロジェクトはWindows、Appleチップ搭載Mac、Linux向けのプログラムを提供しています。ドキュメントによれば、顔検出、タグ付け、キャプション、意味検索、文字認識は、初回のモデルダウンロード後、ONNX Runtimeを使って手元のPCで動きます。",
         "bullets": [
           "MITライセンスで無料。WindowsとAppleシリコンMac向けインストーラー、Linux向けワンコマンド、サーバー向けDockerがあります。",
           "最小4 GBのRAM。機械学習機能には8 GB以上が推奨されています。",
@@ -1443,12 +1722,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "LibrePhotosの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要な環境",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "できること",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "ローカルAIモデル",
         "anchor": "local-ai"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1496,6 +1791,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "複数ユーザー、共有アルバム、公開リンク、OpenID Connectでのサインインに対応。",
           "バージョン1.9.0は2026年12月17日にリリースされました。",
           "Webアプリには30以上の言語の翻訳ファイルがあり、完成度は言語によって異なります。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはLibrePhotosを実機で検証していません。このレビューはプロジェクトのリポジトリとドキュメントに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1558,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "LibrePhotos": "2026年12月20日"
+            "LibrePhotos": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1585,6 +1886,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "氏名が公開された1人のメンテナー、スポンサー資金で運営。国は記載なし"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "LibrePhotosの設定手順",
+        "content": [
+          "**手順はプロジェクトの[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md)、[Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md)、[Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md)の各ガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "プログラムを入手します。WindowsはLibrePhotos-Setup.exe、Appleチップ搭載Macは.dmg、Linuxは1行のコマンド（sudoなしで実行）です。",
+          "インストールします。Windowsではインストーラーが未署名のため警告が出ることがあります。MacではアプリをApplicationsにドラッグします。",
+          "初回起動の質問（使い方、名前、写真の場所）に答えます。",
+          "初回のモデルダウンロードが終わるまで待ちます。インターネット接続が必要です。",
+          "検索欄に入力します。写真は元のフォルダーに残り、移動もコピーもされません。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要な環境",
+        "items": [
+          "**メモリ：** 最低4GB、8GB以上を推奨。",
+          "**CPU：** 最低2コア、4コア以上を推奨。",
+          "**ストレージ：** 写真ライブラリに加えて10GB。SSDを推奨。",
+          "**対応環境：** 64ビット版Windows 10／11、macOS 14以降のAppleチップ搭載Mac、新しめの64ビットLinux、またはDocker。"
+        ],
+        "note": "数値は[プロジェクトのREADME](https://github.com/LibrePhotos/librephotos#readme)と導入ガイドによります。"
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -1628,11 +1954,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**写っている内容で探す：** 「犬」「海辺」「誕生日」「雪」のような簡単な言葉を入力します。",
+          "**人物・場所・年で探す：** 自分で付けた名前や、「パリ」「2019」などで検索します。",
+          "**外付けドライブ：** フォルダーを一度選べば、ドライブを外しても縮小コピーの閲覧と検索ができるとドキュメントにあります。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**読み込みが終わる前に検索する。** 写真の解析が進むにつれて結果が増えます。",
+          "**オフラインのまま始める。** 認識モデルは一度ダウンロードが必要です（Windowsは約650MB、Linuxは約1GB）。",
+          "**ウィンドウを閉じれば終了だと思う。** トレイやメニューバーで動き続けます。終了はQuit LibrePhotosで行います。",
+          "**Linuxのコマンドをsudoで実行する。** ガイドは自分のユーザーで実行するよう求めています。"
+        ],
+        "note": "出典：[よくある質問](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md)と導入ガイド。"
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ドキュメントでは写真は手元のPCに残るとされていますが、一部の機能は初期設定でインターネットに接続します。** PromptQuorumは通信内容を検証していません。"
+          "**ドキュメントでは写真は手元のPCに残るとされていますが、一部の機能は初期設定でインターネットに接続します。**"
         ],
         "items": [
           "モデルは初回利用時にHugging FaceとGitHubからダウンロードされます。オフラインガイドに、手動で配置するファイルの一覧があります。",
@@ -1715,7 +2061,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ダウンロードページ](https://docs.librephotos.com/download) — どのプログラムがどこで動くか。",
           "[オフラインセットアップ](https://docs.librephotos.com/docs/user-guide/offline-setup) — モデルのダウンロードと地図設定。",
           "[リリース](https://github.com/LibrePhotos/librephotos/releases) — バージョン1.9.0とインストーラーファイル。",
-          "[Viewerのプライバシーポリシー](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — Viewerアプリのみが対象。"
+          "[Viewerのプライバシーポリシー](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — Viewerアプリのみが対象。",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -1728,7 +2075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1736,11 +2083,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-zh.webp",
-    "title": "LibrePhotos 评测：使用本地 AI 的自托管照片管理工具",
-    "seoTitle": "LibrePhotos：在自己电脑上用 AI 搜索照片",
+    "title": "LibrePhotos 评测：AI 搜图免 Docker",
+    "seoTitle": "LibrePhotos 评测：AI 搜图免 Docker",
     "intro": "LibrePhotos 是一款开源照片管理工具，能找出照片库中的人脸、地点、物体和文字，并支持用“海边的狗”这样的日常词语搜索。它的 AI 模型运行在你自己的电脑或服务器上。本文介绍安装方式、本地 AI 模型、可能联网的功能以及可比较的替代品。",
-    "metaDescription": "LibrePhotos 是 MIT 许可的自托管照片管理工具，提供本地人脸识别、图片说明和语义搜索。安装包、隐私说明与替代品对比。",
-    "twitterDescription": "LibrePhotos 评测：AI 模型在你自己的设备上运行的自托管照片管理工具。已核对资料，未做实测。",
+    "metaDescription": "LibrePhotos 评测：免费的本地 AI 照片搜索，提供 Windows、Mac 和 Linux 的现成程序，无需 Docker。本文介绍安装设置步骤、硬件要求、常见问题以及可替代的同类工具。",
+    "twitterDescription": "LibrePhotos 评测：免费的本地 AI 照片搜索，提供 Windows、Mac 和 Linux 的现成程序，无需 Docker。本文介绍安装设置步骤、硬件要求、常见问题以及可替代的同类工具。",
     "audience": "想在不依赖云服务的情况下搜索和整理大量照片的用户，可用于 Windows 电脑、Apple 芯片 Mac、Linux 电脑或家用服务器。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1760,11 +2107,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos 是一款自托管照片管理工具，能识别人脸、读取照片中的文字、生成图片说明并按含义搜索，AI 模型运行在你自己的电脑或服务器上。** 文档称照片不会被上传。本文基于代码仓库和官方文档，未做实际测试。",
+    "leadAnswerBlock": "**LibrePhotos 为 Windows、Apple 芯片 Mac 和 Linux 提供现成程序，无需 Docker 即可使用 AI 照片搜索，模型运行在你自己的电脑上。** 它以 MIT 许可证免费提供，能识别人脸、读取照片中的文字、生成图片说明并按含义搜索。文档称照片不会被上传。",
     "quickAnswerTop": {
       "zh": {
         "question": "LibrePhotos 的 AI 在本地运行吗？",
-        "answer": "是的，据官方文档，人脸检测、标签、图片说明、语义搜索和文字识别都通过 ONNX Runtime 在你的设备上运行。模型在首次使用时下载一次，离线安装时也可以手动放置文件。",
+        "answer": "是的，而且无需 Docker 就能试用：项目提供 Windows、Apple 芯片 Mac 和 Linux 程序。文档称，人脸检测、打标签、图片说明、语义搜索和文字识别在一次性下载模型后，都通过 ONNX Runtime 在本机运行。",
         "bullets": [
           "MIT 许可，免费；提供 Windows 和 Apple 芯片 Mac 安装包、Linux 一条命令安装，以及面向服务器的 Docker。",
           "最低 4 GB 内存；使用机器学习功能建议 8 GB 或更多。",
@@ -1787,12 +2134,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "如何设置 LibrePhotos",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "功能",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "本地 AI 模型",
         "anchor": "local-ai"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1840,6 +2203,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "支持多用户、共享相册、公开链接和 OpenID Connect 登录。",
           "1.9.0 版于 2026年12月17日发布。",
           "网页应用包含30多种语言的翻译文件，各语言的完成度不一。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未实际上手测试过 LibrePhotos。本评测依据该项目的代码仓库和文档。"
+          }
         ]
       },
       "getIt": {
@@ -1902,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最近更新",
-            "LibrePhotos": "2026年12月20日"
+            "LibrePhotos": "2026年12月31日"
           },
           {
             "属性": "许可",
@@ -1929,6 +2298,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "一位公开姓名的维护者，靠赞助维持；未说明所在国家"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 LibrePhotos",
+        "content": [
+          "**步骤依据项目的 [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md)、[Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) 和 [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md) 指南。**"
+        ],
+        "numberedItems": [
+          "获取程序：Windows 用 LibrePhotos-Setup.exe，Apple 芯片 Mac 用 .dmg，Linux 用一行命令（不要加 sudo）。",
+          "安装。Windows 上可能因安装包尚未签名而弹出警告；Mac 上把应用拖入“应用程序”。",
+          "回答首次启动的问题：用途、你的名字和照片所在位置。",
+          "等待一次性的模型下载完成，这一步需要联网。",
+          "在搜索框中输入内容。照片仍留在原文件夹，LibrePhotos 不会移动或复制它们。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**内存：** 最低 4GB，建议 8GB 及以上。",
+          "**处理器：** 最低 2 核，建议 4 核及以上。",
+          "**存储：** 除照片库外需 10GB，建议使用 SSD。",
+          "**系统：** 64 位 Windows 10/11、macOS 14 及以上的 Apple 芯片 Mac、较新的 64 位 Linux 发行版，或 Docker。"
+        ],
+        "note": "数据来自[项目 README](https://github.com/LibrePhotos/librephotos#readme) 和安装指南。"
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -1972,11 +2366,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**按场景搜索：** 输入狗、海滩、生日、雪这样的简单词语。",
+          "**按人物、地点或年份搜索：** 使用你命名的人名，或巴黎、2019 之类。",
+          "**移动硬盘：** 选择一次文件夹即可；文档称拔掉硬盘后仍可浏览和搜索缩小后的副本。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**导入未完成就搜索。** 随着 LibrePhotos 读取照片，结果会陆续补齐。",
+          "**离线状态下开始使用。** 识别模型需要下载一次（Windows 约 650MB，Linux 约 1GB）。",
+          "**以为关闭窗口就退出了。** 程序仍在托盘或菜单栏运行，需用 Quit LibrePhotos 退出。",
+          "**用 sudo 运行 Linux 命令。** 指南要求以自己的用户身份运行。"
+        ],
+        "note": "来源：[常见问答](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) 和安装指南。"
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**文档称你的照片留在自己的电脑上，但部分功能默认会访问互联网。** PromptQuorum 没有检查网络流量。"
+          "**文档称你的照片留在自己的电脑上，但部分功能默认会访问互联网。**"
         ],
         "items": [
           "模型在首次使用时从 Hugging Face 和 GitHub 下载；离线指南列出了可手动放置的文件。",
@@ -2059,7 +2473,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[下载页面](https://docs.librephotos.com/download) — 各程序适用的系统。",
           "[离线设置](https://docs.librephotos.com/docs/user-guide/offline-setup) — 模型下载和地图设置。",
           "[发布页](https://github.com/LibrePhotos/librephotos/releases) — 1.9.0 版和安装文件。",
-          "[Viewer 隐私政策](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — 仅适用于 Viewer 应用。"
+          "[Viewer 隐私政策](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — 仅适用于 Viewer 应用。",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -2072,7 +2487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2080,11 +2495,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-pt.webp",
-    "title": "Análise do LibrePhotos: gerenciador de fotos auto-hospedado com IA local",
-    "seoTitle": "LibrePhotos: busca de fotos com IA local no seu próprio PC",
+    "title": "LibrePhotos: análise da busca de fotos com IA sem Docker",
+    "seoTitle": "LibrePhotos: análise da busca de fotos com IA sem Docker",
     "intro": "O LibrePhotos é um gerenciador de fotos de código aberto que encontra rostos, lugares, objetos e texto na sua biblioteca e permite pesquisar com palavras simples, como “cachorro na praia”. Seus modelos de IA rodam no seu próprio computador ou servidor. Esta análise cobre a instalação, os modelos de IA locais, o que pode sair para a internet e quais alternativas comparar.",
-    "metaDescription": "O LibrePhotos é um gerenciador de fotos auto-hospedado com licença MIT, com reconhecimento facial local, legendas e busca semântica. Instaladores, privacidade e alternativas.",
-    "twitterDescription": "Análise do LibrePhotos: gerenciador de fotos auto-hospedado com modelos de IA que rodam na sua máquina. Fontes verificadas, sem teste próprio.",
+    "metaDescription": "LibrePhotos, análise: busca de fotos com IA local e grátis, com programas prontos para Windows, Mac e Linux sem Docker. Instalação e alternativas.",
+    "twitterDescription": "LibrePhotos, análise: busca de fotos com IA local e grátis, com programas prontos para Windows, Mac e Linux sem Docker. Instalação e alternativas.",
     "audience": "Pessoas que querem pesquisar e organizar uma biblioteca grande de fotos sem serviço em nuvem, em um PC com Windows, um Mac com chip Apple, um computador Linux ou um servidor doméstico.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2104,11 +2519,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O LibrePhotos é um gerenciador de fotos auto-hospedado que reconhece rostos, lê texto em fotos, escreve legendas e pesquisa por significado, com modelos de IA rodando no seu próprio computador ou servidor.** Segundo a documentação, as fotos não são enviadas para fora. Esta análise se baseia no repositório e na documentação, não em testes próprios.",
+    "leadAnswerBlock": "**O LibrePhotos oferece busca de fotos com IA em programas prontos para Windows, Macs com chip Apple e Linux, sem precisar de Docker, e os modelos rodam no seu computador.** É gratuito sob licença MIT: reconhece rostos, lê texto em fotos, escreve legendas e pesquisa por significado. Segundo a documentação, as fotos não são enviadas para fora.",
     "quickAnswerTop": {
       "pt": {
         "question": "O LibrePhotos roda a IA localmente?",
-        "answer": "Sim, segundo a documentação. Detecção de rostos, tags, legendas, busca semântica e reconhecimento de texto rodam com o ONNX Runtime na sua máquina. Os modelos são baixados uma vez no primeiro uso, ou você pode colocar os arquivos manualmente para uma instalação offline.",
+        "answer": "Sim, e dá para experimentar sem Docker: o projeto oferece programas para Windows, Macs com chip Apple e Linux. Segundo a documentação, detecção de rostos, tags, legendas, busca semântica e reconhecimento de texto rodam pelo ONNX Runtime na sua máquina após um download único dos modelos.",
         "bullets": [
           "Licença MIT e gratuito; instaladores para Windows e Macs com chip Apple, um comando para Linux e Docker para servidores.",
           "Mínimo de 4 GB de RAM; 8 GB ou mais são recomendados para os recursos de aprendizado de máquina.",
@@ -2131,12 +2546,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "Como configurar o LibrePhotos",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "O que ele faz",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "Modelos de IA locais",
         "anchor": "local-ai"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2184,6 +2615,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Vários usuários, álbuns compartilhados, links públicos e login com OpenID Connect.",
           "A versão 1.9.0 foi lançada em 17 de dezembro de 2026.",
           "O app web inclui arquivos de tradução para mais de 30 idiomas; o grau de conclusão varia."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o LibrePhotos na prática. Esta análise se baseia no repositório e na documentação do projeto."
+          }
         ]
       },
       "getIt": {
@@ -2246,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Característica": "Última atualização",
-            "LibrePhotos": "20 de dezembro de 2026"
+            "LibrePhotos": "31 de dezembro de 2026"
           },
           {
             "Característica": "Licença",
@@ -2273,6 +2710,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "Um mantenedor identificado, financiado por patrocínios; país não informado"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o LibrePhotos",
+        "content": [
+          "**Os passos seguem os guias do projeto para [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) e [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md).**"
+        ],
+        "numberedItems": [
+          "Baixe o programa: LibrePhotos-Setup.exe para Windows, o .dmg para um Mac com chip Apple ou o comando de uma linha para Linux (sem sudo).",
+          "Instale. No Windows pode aparecer um aviso porque o instalador ainda não é assinado; no Mac, arraste o app para Aplicativos.",
+          "Responda às perguntas da primeira execução: o que você quer fazer, seu nome e onde estão as fotos.",
+          "Deixe terminar o download único dos modelos; ele precisa de internet.",
+          "Digite na caixa de busca. Suas fotos ficam na pasta delas; o LibrePhotos não as move nem copia."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Memória:** mínimo de 4 GB, recomendado 8 GB ou mais.",
+          "**Processador:** mínimo de 2 núcleos, recomendado 4 ou mais.",
+          "**Armazenamento:** 10 GB além da sua biblioteca; SSD recomendado.",
+          "**Sistemas:** Windows 10 ou 11 de 64 bits, Macs com chip Apple e macOS 14 ou mais recente, distribuições Linux de 64 bits atuais ou Docker."
+        ],
+        "note": "Números do [README do projeto](https://github.com/LibrePhotos/librephotos#readme) e dos guias de instalação."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -2316,11 +2778,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Buscar por cena:** digite uma palavra simples como cachorro, praia, aniversário ou neve.",
+          "**Buscar por pessoa, lugar ou ano:** um nome que você atribuiu ou, por exemplo, Paris ou 2019.",
+          "**Disco externo:** escolha a pasta uma vez; a documentação diz que dá para desconectar e continuar vendo e buscando as cópias menores."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Buscar antes de a importação terminar.** Os resultados aparecem conforme o LibrePhotos lê as fotos.",
+          "**Começar sem internet.** Os modelos de reconhecimento precisam ser baixados uma vez (cerca de 650 MB no Windows e 1 GB no Linux).",
+          "**Achar que fechar a janela encerra o programa.** Ele continua na bandeja ou na barra de menus; use Quit LibrePhotos.",
+          "**Rodar o comando do Linux com sudo.** O guia pede para executar com o seu usuário."
+        ],
+        "note": "Fontes: [perguntas e respostas](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) e guias de instalação."
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A documentação diz que suas fotos ficam no seu computador, mas alguns recursos acessam a internet por padrão.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**A documentação diz que suas fotos ficam no seu computador, mas alguns recursos acessam a internet por padrão.**"
         ],
         "items": [
           "Os modelos são baixados no primeiro uso do Hugging Face e do GitHub; o guia offline lista os arquivos que você pode colocar manualmente.",
@@ -2403,7 +2885,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Página de download](https://docs.librephotos.com/download) — qual programa roda onde.",
           "[Configuração offline](https://docs.librephotos.com/docs/user-guide/offline-setup) — download de modelos e ajustes do mapa.",
           "[Versões publicadas](https://github.com/LibrePhotos/librephotos/releases) — versão 1.9.0 e arquivos de instalação.",
-          "[Política de privacidade do Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — cobre apenas o app Viewer."
+          "[Política de privacidade do Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — cobre apenas o app Viewer.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -2416,7 +2899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2424,11 +2907,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-ar.webp",
-    "title": "مراجعة LibrePhotos: مدير صور مستضاف ذاتيًا بذكاء اصطناعي محلي",
-    "seoTitle": "LibrePhotos: بحث صور بالذكاء الاصطناعي على حاسوبك",
+    "title": "مراجعة LibrePhotos: بحث صور محلي بلا Docker",
+    "seoTitle": "مراجعة LibrePhotos: بحث صور محلي بلا Docker",
     "intro": "LibrePhotos مدير صور مفتوح المصدر يعثر على الوجوه والأماكن والأشياء والنصوص في مكتبتك، ويتيح البحث بكلمات بسيطة مثل «كلب على الشاطئ». تعمل نماذج الذكاء الاصطناعي على حاسوبك أو خادمك. تغطي هذه المراجعة التثبيت ونماذج الذكاء الاصطناعي المحلية وما قد يتصل بالإنترنت والبدائل التي تستحق المقارنة.",
-    "metaDescription": "LibrePhotos مدير صور مستضاف ذاتيًا برخصة MIT، يوفّر تعرّفًا محليًا على الوجوه ووصفًا للصور وبحثًا دلاليًا. المثبّتات والخصوصية والبدائل.",
-    "twitterDescription": "مراجعة LibrePhotos: مدير صور مستضاف ذاتيًا تعمل نماذجه على جهازك. المصادر مفحوصة دون تجربة عملية.",
+    "metaDescription": "مراجعة LibrePhotos: بحث صور مجاني بالذكاء الاصطناعي المحلي مع برامج جاهزة لـ Windows وMac وLinux دون Docker. خطوات الإعداد والمتطلبات والبدائل.",
+    "twitterDescription": "مراجعة LibrePhotos: بحث صور مجاني بالذكاء الاصطناعي المحلي مع برامج جاهزة لـ Windows وMac وLinux دون Docker. خطوات الإعداد والمتطلبات والبدائل.",
     "audience": "لمن يريد البحث في مكتبة صور كبيرة وتنظيمها دون خدمة سحابية، على حاسوب Windows أو Mac بمعالج Apple أو حاسوب Linux أو خادم منزلي.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2448,11 +2931,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos مدير صور مستضاف ذاتيًا يتعرّف على الوجوه ويقرأ النصوص في الصور ويكتب أوصافًا ويبحث بالمعنى، وتعمل نماذج الذكاء الاصطناعي على حاسوبك أو خادمك.** تذكر الوثائق أن الصور لا تُرفع إلى أي مكان. تعتمد هذه المراجعة على المستودع والوثائق، وليست نتيجة تجربة عملية.",
+    "leadAnswerBlock": "**يوفّر LibrePhotos البحث في الصور بالذكاء الاصطناعي عبر برامج جاهزة لـ Windows وأجهزة Mac بشرائح Apple وLinux دون الحاجة إلى Docker، وتعمل النماذج على حاسوبك.** وهو مجاني برخصة MIT، يتعرّف على الوجوه ويقرأ النصوص في الصور ويكتب أوصافًا ويبحث بالمعنى. وتذكر الوثائق أن الصور لا تُرفع إلى أي مكان.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل الذكاء الاصطناعي في LibrePhotos محليًا؟",
-        "answer": "نعم، بحسب الوثائق. يعمل اكتشاف الوجوه والوسوم والأوصاف والبحث الدلالي وقراءة النصوص عبر ONNX Runtime على جهازك. تُنزَّل النماذج مرة واحدة عند أول استخدام، ويمكنك وضع الملفات يدويًا لتثبيت دون اتصال.",
+        "answer": "نعم، ويمكنك تجربته دون Docker: يقدّم المشروع برامج لـ Windows وأجهزة Mac بشرائح Apple وLinux. وتقول الوثائق إن اكتشاف الوجوه والوسوم والأوصاف والبحث الدلالي وقراءة النص تعمل عبر ONNX Runtime على جهازك بعد تنزيل النماذج مرة واحدة.",
         "bullets": [
           "رخصة MIT ومجاني؛ مثبّتات لـ Windows وأجهزة Mac بمعالج Apple، وأمر واحد لـ Linux، وDocker للخوادم.",
           "الحد الأدنى 4 GB من RAM؛ يُنصح بـ 8 GB أو أكثر لميزات التعلّم الآلي.",
@@ -2475,12 +2958,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "خطوات إعداد LibrePhotos",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "ما الذي يفعله",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "نماذج الذكاء الاصطناعي المحلية",
         "anchor": "local-ai"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2528,6 +3027,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "عدة مستخدمين وألبومات مشتركة وروابط عامة وتسجيل دخول عبر OpenID Connect.",
           "صدر الإصدار 1.9.0 في 17 ديسمبر 2026.",
           "يتضمن تطبيق الويب ملفات ترجمة لأكثر من 30 لغة، ويختلف مدى اكتمالها."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum أداة LibrePhotos عمليًا. تستند هذه المراجعة إلى مستودع المشروع ووثائقه."
+          }
         ]
       },
       "getIt": {
@@ -2590,7 +3095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخاصية": "آخر تحديث",
-            "LibrePhotos": "20 ديسمبر 2026"
+            "LibrePhotos": "31 ديسمبر 2026"
           },
           {
             "الخاصية": "الرخصة",
@@ -2617,6 +3122,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "مشرف واحد معروف الاسم، بتمويل من الرعاة؛ البلد غير مذكور"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "خطوات إعداد LibrePhotos",
+        "content": [
+          "**تتبع الخطوات أدلة المشروع لأنظمة [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md) و[Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md) و[Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md).**"
+        ],
+        "numberedItems": [
+          "احصل على البرنامج: LibrePhotos-Setup.exe لـ Windows، وملف .dmg لأجهزة Mac بشرائح Apple، أو أمر من سطر واحد لـ Linux (دون sudo).",
+          "ثبّته. قد يظهر تحذير في Windows لأن المثبّت غير موقّع بعد، وعلى Mac اسحب التطبيق إلى Applications.",
+          "أجب عن أسئلة التشغيل الأول: ما تريد فعله واسمك ومكان صورك.",
+          "انتظر انتهاء تنزيل النماذج لمرة واحدة، وهو يحتاج إلى الإنترنت.",
+          "اكتب في مربع البحث. تبقى صورك في مجلدها ولا ينقلها LibrePhotos ولا ينسخها."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**الذاكرة:** 4 غيغابايت على الأقل، ويُنصح بـ 8 أو أكثر.",
+          "**المعالج:** نواتان على الأقل، ويُنصح بأربع أو أكثر.",
+          "**التخزين:** 10 غيغابايت إضافة إلى مكتبة صورك، ويُنصح بقرص SSD.",
+          "**الأنظمة:** Windows 10 أو 11 بمعمارية 64 بت، وأجهزة Mac بشرائح Apple مع macOS 14 أو أحدث، وتوزيعات Linux حديثة بمعمارية 64 بت، أو Docker."
+        ],
+        "note": "الأرقام من [ملف README للمشروع](https://github.com/LibrePhotos/librephotos#readme) وأدلة التثبيت."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -2660,11 +3190,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**البحث بالمشهد:** اكتب كلمة بسيطة مثل كلب أو شاطئ أو عيد ميلاد أو ثلج.",
+          "**البحث بالشخص أو المكان أو السنة:** استخدم اسمًا أسندته، أو مثل باريس أو 2019.",
+          "**قرص خارجي:** اختر المجلد مرة واحدة، وتقول الوثائق إنه يمكنك فصله ومواصلة تصفح النسخ المصغّرة والبحث فيها."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**البحث قبل اكتمال الاستيراد.** تكتمل النتائج مع قراءة LibrePhotos لصورك.",
+          "**البدء دون اتصال.** يجب تنزيل نماذج التعرف مرة واحدة (نحو 650 ميغابايت في Windows و1 غيغابايت في Linux).",
+          "**الظن أن إغلاق النافذة ينهي البرنامج.** يبقى يعمل في شريط النظام أو شريط القوائم، فاستخدم Quit LibrePhotos.",
+          "**تشغيل أمر Linux باستخدام sudo.** يطلب الدليل تشغيله بحسابك."
+        ],
+        "note": "المصادر: [الأسئلة والأجوبة](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) وأدلة التثبيت."
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**تقول الوثائق إن صورك تبقى على حاسوبك، لكن بعض الميزات تتصل بالإنترنت افتراضيًا.** لم تفحص PromptQuorum حركة الشبكة."
+          "**تقول الوثائق إن صورك تبقى على حاسوبك، لكن بعض الميزات تتصل بالإنترنت افتراضيًا.**"
         ],
         "items": [
           "تُنزَّل النماذج عند أول استخدام من Hugging Face وGitHub؛ ويعدّد دليل العمل دون اتصال الملفات التي يمكن وضعها يدويًا.",
@@ -2747,7 +3297,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[صفحة التنزيل](https://docs.librephotos.com/download) — أي برنامج يعمل أين.",
           "[الإعداد دون اتصال](https://docs.librephotos.com/docs/user-guide/offline-setup) — تنزيل النماذج وإعدادات الخريطة.",
           "[الإصدارات](https://github.com/LibrePhotos/librephotos/releases) — الإصدار 1.9.0 وملفات التثبيت.",
-          "[سياسة خصوصية Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — تخص تطبيق Viewer فقط."
+          "[سياسة خصوصية Viewer](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — تخص تطبيق Viewer فقط.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -2760,7 +3311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2768,11 +3319,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/librephotos-review-hero-ko.webp",
-    "title": "LibrePhotos 리뷰: 로컬 AI를 쓰는 셀프 호스팅 사진 관리",
-    "seoTitle": "LibrePhotos: 내 PC에서 쓰는 AI 사진 검색",
+    "title": "LibrePhotos 리뷰: Docker 없이 쓰는 AI 사진 검색",
+    "seoTitle": "LibrePhotos 리뷰: Docker 없이 쓰는 AI 사진 검색",
     "intro": "LibrePhotos는 사진 라이브러리에서 얼굴, 장소, 사물, 글자를 찾아 주고 “해변의 강아지” 같은 일상적인 말로 검색할 수 있는 오픈 소스 사진 관리 도구입니다. AI 모델은 내 컴퓨터나 서버에서 실행됩니다. 이 리뷰에서는 설치 방법, 로컬 AI 모델, 외부로 나갈 수 있는 통신, 비교할 대안을 다룹니다.",
-    "metaDescription": "LibrePhotos는 MIT 라이선스의 셀프 호스팅 사진 관리 도구로 로컬 얼굴 인식, 캡션, 시맨틱 검색을 제공합니다. 설치 파일, 개인정보, 대안 정리.",
-    "twitterDescription": "LibrePhotos 리뷰: AI 모델이 내 기기에서 실행되는 셀프 호스팅 사진 관리. 자료 확인, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "LibrePhotos 리뷰: Windows, Mac, Linux용 프로그램이 있어 Docker 없이 쓰는 무료 로컬 AI 사진 검색. 설정 순서, 필요 사양, 자주 하는 실수, 대안을 정리했습니다.",
+    "twitterDescription": "LibrePhotos 리뷰: Windows, Mac, Linux용 프로그램이 있어 Docker 없이 쓰는 무료 로컬 AI 사진 검색. 설정 순서, 필요 사양, 자주 하는 실수, 대안을 정리했습니다.",
     "audience": "클라우드 서비스 없이 많은 사진을 검색하고 정리하려는 분을 위한 글입니다. Windows PC, Apple 실리콘 Mac, Linux 컴퓨터, 가정용 서버에서 사용할 수 있습니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2792,11 +3343,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "PP-OCRv6"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**LibrePhotos는 얼굴 인식, 사진 속 글자 읽기, 캡션 작성, 의미 기반 검색을 제공하는 셀프 호스팅 사진 관리 도구이며, AI 모델은 내 컴퓨터나 서버에서 실행됩니다.** 공식 문서에 따르면 사진은 업로드되지 않습니다. 이 리뷰는 저장소와 공식 문서를 바탕으로 하며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**LibrePhotos는 Windows, Apple 칩 Mac, Linux용 프로그램을 제공해 Docker 없이 AI 사진 검색을 쓸 수 있고, 모델은 내 컴퓨터에서 실행됩니다.** MIT 라이선스의 무료 도구로 얼굴 인식, 사진 속 글자 읽기, 캡션 작성, 의미 기반 검색을 지원합니다. 공식 문서에 따르면 사진은 업로드되지 않습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "LibrePhotos의 AI는 로컬에서 실행되나요?",
-        "answer": "네, 공식 문서에 따르면 얼굴 감지, 태그, 캡션, 시맨틱 검색, 글자 인식은 내 기기에서 ONNX Runtime으로 실행됩니다. 모델은 처음 사용할 때 한 번 내려받으며, 오프라인 설치에서는 파일을 직접 넣을 수도 있습니다.",
+        "answer": "네, 게다가 Docker 없이 써 볼 수 있습니다. 프로젝트는 Windows, Apple 칩 Mac, Linux용 프로그램을 제공합니다. 문서에 따르면 얼굴 감지, 태그, 캡션, 시맨틱 검색, 글자 인식은 모델을 한 번 내려받은 뒤 ONNX Runtime으로 내 기기에서 실행됩니다.",
         "bullets": [
           "MIT 라이선스이며 무료입니다. Windows와 Apple 실리콘 Mac용 설치 파일, Linux용 명령어 한 줄, 서버용 Docker를 제공합니다.",
           "최소 RAM 4 GB이며, 머신러닝 기능에는 8 GB 이상을 권장합니다.",
@@ -2819,12 +3370,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "at-a-glance"
       },
       {
+        "label": "LibrePhotos 설정 순서",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "주요 기능",
         "anchor": "what-is-librephotos"
       },
       {
         "label": "로컬 AI 모델",
         "anchor": "local-ai"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2872,6 +3439,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "여러 사용자, 공유 앨범, 공개 링크, OpenID Connect 로그인을 지원합니다.",
           "버전 1.9.0은 2026년 12월 17일에 출시되었습니다.",
           "웹 앱에는 30개 이상 언어의 번역 파일이 있으며, 완성도는 언어마다 다릅니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 LibrePhotos를 직접 사용해 시험하지 않았습니다. 이 리뷰는 프로젝트의 저장소와 문서를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2934,7 +3507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최종 업데이트",
-            "LibrePhotos": "2026년 12월 20일"
+            "LibrePhotos": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -2961,6 +3534,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "LibrePhotos": "이름이 공개된 유지관리자 1명, 후원으로 운영, 국가 정보 없음"
           }
         ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "LibrePhotos 설정 순서",
+        "content": [
+          "**이 순서는 프로젝트의 [Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md) 안내를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "프로그램을 받습니다. Windows는 LibrePhotos-Setup.exe, Apple 칩 Mac은 .dmg, Linux는 한 줄 명령(sudo 없이 실행)입니다.",
+          "설치합니다. Windows에서는 설치 파일이 아직 서명되지 않아 경고가 뜰 수 있고, Mac에서는 앱을 Applications 폴더로 끌어다 놓습니다.",
+          "첫 실행 질문(사용 목적, 이름, 사진 위치)에 답합니다.",
+          "한 번 필요한 모델 다운로드가 끝날 때까지 기다립니다. 인터넷 연결이 필요합니다.",
+          "검색창에 입력합니다. 사진은 원래 폴더에 그대로 있으며 옮기거나 복사하지 않습니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**메모리:** 최소 4GB, 8GB 이상 권장.",
+          "**프로세서:** 최소 2코어, 4코어 이상 권장.",
+          "**저장 공간:** 사진 보관함 외에 10GB, SSD 권장.",
+          "**운영체제:** 64비트 Windows 10/11, macOS 14 이상의 Apple 칩 Mac, 최신 64비트 Linux 배포판 또는 Docker."
+        ],
+        "note": "수치는 [프로젝트 README](https://github.com/LibrePhotos/librephotos#readme)와 설치 안내 기준입니다."
       },
       "whatIs": {
         "id": "what-is-librephotos",
@@ -3004,11 +3602,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**장면으로 검색:** 개, 해변, 생일, 눈 같은 쉬운 단어를 입력합니다.",
+          "**사람·장소·연도로 검색:** 직접 붙인 이름이나 파리, 2019 같은 말을 씁니다.",
+          "**외장 드라이브:** 폴더를 한 번 고르면, 드라이브를 빼도 축소 사본을 보고 검색할 수 있다고 문서에 나옵니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**가져오기가 끝나기 전에 검색하기.** LibrePhotos가 사진을 읽는 대로 결과가 채워집니다.",
+          "**오프라인에서 시작하기.** 인식 모델은 한 번 내려받아야 합니다(Windows 약 650MB, Linux 약 1GB).",
+          "**창을 닫으면 종료된다고 생각하기.** 트레이나 메뉴 막대에서 계속 실행되므로 Quit LibrePhotos로 종료합니다.",
+          "**Linux 명령을 sudo로 실행하기.** 안내는 본인 계정으로 실행하라고 합니다."
+        ],
+        "note": "출처: [자주 묻는 질문](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md)과 설치 안내."
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**문서에 따르면 사진은 내 컴퓨터에 남지만, 일부 기능은 기본 설정에서 인터넷에 접속합니다.** PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
+          "**문서에 따르면 사진은 내 컴퓨터에 남지만, 일부 기능은 기본 설정에서 인터넷에 접속합니다.**"
         ],
         "items": [
           "모델은 처음 사용할 때 Hugging Face와 GitHub에서 내려받으며, 오프라인 가이드에 직접 넣을 파일 목록이 있습니다.",
@@ -3091,7 +3709,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[다운로드 페이지](https://docs.librephotos.com/download) — 어떤 프로그램이 어디서 실행되는지.",
           "[오프라인 설정](https://docs.librephotos.com/docs/user-guide/offline-setup) — 모델 다운로드와 지도 설정.",
           "[릴리스](https://github.com/LibrePhotos/librephotos/releases) — 버전 1.9.0과 설치 파일.",
-          "[Viewer 개인정보 처리방침](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — Viewer 앱에만 해당."
+          "[Viewer 개인정보 처리방침](https://docs.librephotos.com/docs/user-guide/desktop/privacy) — Viewer 앱에만 해당.",
+          "[Windows](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/windows-standalone.md), [Mac](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/macos.md), [Linux](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/installation/linux.md), [FAQ](https://github.com/LibrePhotos/librephotos/blob/dev/apps/docs/docs/user-guide/faq.md) — 2027-01-01."
         ]
       },
       "relatedReading": {
@@ -3103,5 +3722,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
