@@ -4,7 +4,7 @@
 // NOTICE, release v3.3.8, commits, issues), github.com/dlsandy/Transub-Player README.
 // Locality 'local': recognition and inference translation run on the user's machine; external translators (BYOK, DeepL) are optional.
 // HQ: no privacy policy, impressum or terms found on the site or repo -> hqCountry unset.
-// Last upstream update: 2026-12-24 (release v3.3.8) -> not stale. Stars: GitHub API 2026-12-25 (main repo dlsandy/Transub).
+// Re-checked 2027-01-01 (release v3.3.9, README, docs). Last upstream update: 2027-01-01 (release v3.3.9) -> not stale. Stars: GitHub API 2026-12-25 (main repo dlsandy/Transub).
 
 import type { ToolRecord } from './types'
 
@@ -30,11 +30,11 @@ export const app: ToolRecord = {
     github: 'https://github.com/dlsandy/Transub',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub release v3.3.8 ships Transub-3.3.8-win.zip (unzip and run transub.exe per docs); Transub-Player releases ship a Windows setup.exe and a macOS arm64 dmg. Checked 2026-12-25 (not downloaded).',
+  installEvidence: 'GitHub release v3.3.9 ships Transub-3.3.9-win.zip (unzip and run transub.exe per docs); Transub-Player releases ship a Windows setup.exe and a macOS arm64 dmg. Checked 2027-01-01 (not downloaded).',
   compare: { cpuUsable: true, subtitles: true },
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/dlsandy/Transub/releases/tag/v3.3.8',
-  pqReview: { date: '2026-12-25', version: '3.3.8', versionSourceUrl: 'https://github.com/dlsandy/Transub/releases/tag/v3.3.8' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/dlsandy/Transub/releases/tag/v3.3.9',
+  pqReview: { date: '2027-01-01', version: '3.3.9', versionSourceUrl: 'https://github.com/dlsandy/Transub/releases/tag/v3.3.9' },
   tagline: {
     en: 'Windows subtitle workbench that transcribes, translates, checks and burns in subtitles on your own PC; free MIT core with a paid Pro tier',
     de: 'Untertitel-Werkbank für Windows, die auf dem eigenen PC transkribiert, übersetzt, prüft und einbrennt; kostenloser MIT-Kern mit kostenpflichtigem Pro',
@@ -47,5 +47,5 @@ export const app: ToolRecord = {
     ko: '내 PC에서 받아쓰기, 번역, 검수, 자막 입히기를 하는 Windows 자막 작업 도구. 무료 MIT 코어와 유료 Pro 버전',
   },
   reviewSlug: 'transub-review',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

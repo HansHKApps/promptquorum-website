@@ -7,7 +7,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -15,17 +15,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-25",
     "originalSource": "https://github.com/roboflow/inference",
     "nugget": {
-      "angle": "The server has no login by default",
-      "fact": "The CLI help says the server has no authentication by default and runs Workflows Custom Python blocks; Jetson images are published on 0.0.0.0.",
-      "sourceUrl": "https://github.com/roboflow/inference/blob/main/inference_cli/server.py",
-      "readDate": "2026-12-25"
+      "angle": "vision models and Workflows on your own hardware",
+      "fact": "Per the README, Inference runs vision models and chained visual Workflows on your own machine, from cloud servers to small edge devices.",
+      "sourceUrl": "https://github.com/roboflow/inference#readme",
+      "readDate": "2027-01-01"
     },
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference Review: No Server Login by Default",
-    "seoTitle": "Roboflow Inference Review: No Server Login by Default",
-    "intro": "Roboflow Inference is a server that runs computer vision models on your own computer or edge device, with an Apache-2.0 core. It takes images or video and returns results over an HTTP interface. This review is based on the official repository and the maker's terms, read on 25 December 2026; PromptQuorum has not installed or tested Roboflow Inference.",
-    "metaDescription": "Roboflow Inference review: a self-hosted computer vision server. It has no login by default and reports to Roboflow unless you switch that off.",
-    "twitterDescription": "Roboflow Inference runs vision models on your own machine. Check the login, custom code and reporting settings before you open it to a network.",
+    "title": "Roboflow Inference Review: Vision AI on Your Own Hardware",
+    "seoTitle": "Roboflow Inference Review: Vision AI on Your Own Hardware",
+    "intro": "Roboflow Inference is a server that runs computer vision models on your own computer or edge device, with an Apache-2.0 core. It takes images or video and returns results over an HTTP interface.",
+    "metaDescription": "Roboflow Inference serves vision models and visual Workflows on your own machine, from Raspberry Pi to NVIDIA GPU. Setup, security and privacy explained.",
+    "twitterDescription": "Roboflow Inference review: self-hosted vision models and Workflows. Setup, hardware, security settings and reporting.",
     "audience": "Developers and teams who want to run object detection or other vision models on their own hardware and need to know the security and data settings first.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -54,17 +54,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inference runs computer vision models locally and serves them on port 9001.** **By default the server asks for no login, runs custom Python code in Workflows and sends periodic reports to Roboflow.**",
+    "leadAnswerBlock": "**Roboflow Inference runs vision models and multi-step visual Workflows on your own hardware behind one API, per the project from a Raspberry Pi to an NVIDIA GPU.** It listens on port 9001. Before other machines can reach it, turn on authentication and decide about custom Python and reporting.",
     "quickAnswerTop": {
       "en": {
         "question": "What should you check before running Roboflow Inference?",
-        "answer": "Look at three settings: who can reach the port, whether custom Python may run, and whether reports go to Roboflow. All three are permissive until you change them.",
+        "answer": "Roboflow Inference runs vision models on your own hardware. Before others can reach it, check three settings: who can reach the port, whether custom Python may run, and whether reports go to Roboflow.",
         "bullets": [
           "The command-line tool binds to 127.0.0.1, except on Jetson.",
           "Reports are switched off with --metrics-disabled or METRICS_ENABLED=False.",
           "Models have their own licenses, separate from the server."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -87,6 +87,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Requirements",
         "anchor": "requirements"
+      },
+      {
+        "label": "How to Set Up Roboflow Inference",
+        "anchor": "setup"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Features",
@@ -141,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version: release [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) dates from December 23, 2026; no stale-project warning applies.",
+          "Version: release [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) dates from December 31, 2026; no stale-project warning applies.",
           "Tasks: object detection and segmentation, OCR, barcode and QR reading, and foundation models.",
           "Interfaces: an HTTP API, a Python SDK and visual Workflows.",
           "Price: the self-hosted core is free; hosted and enterprise products are paid."
@@ -149,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not run Roboflow Inference and has not inspected its network traffic. The statements below come from the source code and documents."
+            "text": "Based on the repository, source code, documentation and terms, read on 1 January 2027. Not hands-on tested by PromptQuorum."
           }
         ]
       },
@@ -158,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install Roboflow Inference",
         "content": "**Set up access, code execution and reporting before other machines can reach the server.**",
         "items": [
-          "Access: the [command-line help](https://github.com/roboflow/inference/blob/main/inference_cli/server.py) says there is no authentication by default. It publishes on 127.0.0.1, but Jetson images default to 0.0.0.0.",
+          "Access: the [command-line help](https://github.com/roboflow/inference/blob/main/inference_cli/server.py) says there is no authentication by default. It publishes on 127.0.0.1, but Jetson images default to 0.0.0.0. The [security page](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) explains how to turn on authentication.",
           "Custom Python: it is [enabled by default](https://github.com/roboflow/inference/blob/main/inference/core/env.py). Set `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False` if you do not need it.",
           "Reports: the server [periodically sends](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py) server, model and device information to Roboflow. The reports [can carry request details and model results](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py); the code removes the images. Start the command-line tool with `--metrics-disabled` to stop these reports; it sets `METRICS_ENABLED` itself. Elsewhere set `METRICS_ENABLED=False`.",
           "API key: with a key, the code also [records usage](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py) for Roboflow.",
@@ -192,11 +208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Windows",
-            "How to get it": "[CPU or GPU installer on the release page](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "How to get it": "[installer on the release page](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "Option": "macOS",
-            "How to get it": "[DMG on the release page](https://github.com/roboflow/inference/releases/tag/v1.12.0), built on Apple Silicon"
+            "How to get it": "[DMG on the release page](https://github.com/roboflow/inference/releases/tag/v1.13.0), built on Apple Silicon"
           },
           {
             "Option": "Website",
@@ -208,7 +224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Privacy policy",
-            "How to get it": "[Roboflow privacy policy](https://roboflow.com/privacy), linked from the terms; not read for this review"
+            "How to get it": "[Roboflow privacy policy](https://roboflow.com/privacy), linked from the terms"
           },
           {
             "Option": "Price",
@@ -250,7 +266,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "What the sources say": "9001"
           }
         ],
-        "note": "The README names no general memory figure; larger models need stronger hardware."
+        "note": "Larger models need stronger hardware."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Roboflow Inference",
+        "content": [
+          "**The standard route from the documentation:**"
+        ],
+        "numberedItems": [
+          "Install Docker.",
+          "Run `pip install inference-cli`.",
+          "Run `inference server start`; it pulls the matching image and publishes port 9001 on `127.0.0.1`.",
+          "Check it with `inference server status`.",
+          "Call it with the Python SDK (`pip install inference-sdk`) or the REST API; the API pages are at `/docs` on port 9001."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "items": [
+          "**Your own models:** self-host fine-tuned models; private ones need a Roboflow account and API key.",
+          "**Foundation models:** Florence-2, CLIP and SAM2 are among those the README names.",
+          "**On your hardware:** the README says images and video you run on your own machine use no credits."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Count objects on a camera.** Build a Workflow that detects, tracks and counts on a webcam or RTSP stream.",
+          "**Read codes and text.** Combine a model with OCR, barcode or QR reading.",
+          "**Compare two models.** The README example runs YOLOv8 and YOLOv11 on one image.",
+          "**Send a notification.** Let a Workflow alert you when an event happens."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Opening the port without access control.** The [security page](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) says never to publish port 9001 to the internet without authentication and TLS; `-p 9001:9001` in Docker means every interface.",
+          "**Leaving custom Python on for others.** On a reachable server the same page calls it remote code execution; set `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`.",
+          "**Expecting GPU speed in Docker on a Mac.** Per the [Mac guide](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac), containers cannot use Apple’s GPU.",
+          "**Closing the Windows server window.** With the installer, the [Windows guide](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows) says to leave it open while you use the server."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -270,14 +329,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "Models run on your own hardware, but the server is not silent: by default it reports to Roboflow, including request details and model results without the images, and it downloads models over the network.",
+          "Models run on your own hardware. By default the server also reports to Roboflow, including request details and model results without the images, and it downloads models over the network.",
           "Workflow blocks for outside services such as Gemini or Claude send data to those providers. `OFFLINE_MODE` in the code stops the reports; check the maker's documentation for its conditions."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "We did not inspect network traffic. These points come from reading parts of the source code, not from an audit."
-          }
         ]
       },
       "whoShouldUse": {
@@ -291,7 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Limits and Open Points",
+        "title": "Who Should Look Elsewhere",
         "items": [
           "You want a chat app or a language model runner: this is a vision server.",
           "You cannot send any data to the maker and do not want to manage settings.",
@@ -364,7 +417,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README on GitHub](https://github.com/roboflow/inference#readme)",
           "[License overview](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[Release 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[Install and security documentation](https://docs.roboflow.com/deployment/self-hosted/inference-server): platforms, install steps and security advice, read 1 January 2027.",
+          "[Release 1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[Command-line server options](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[Server settings (env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[Report code (pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -387,8 +441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Roboflow Inference Review: No Server Login by Default",
-      "description": "Roboflow Inference review: a self-hosted computer vision server. It has no login by default and reports to Roboflow unless you switch that off.",
+      "headline": "Roboflow Inference Review: Vision AI on Your Own Hardware",
+      "description": "Roboflow Inference serves vision models and visual Workflows on your own machine, from Raspberry Pi to NVIDIA GPU. Setup, security and privacy explained.",
       "url": "https://www.promptquorum.com/power-local-llm/roboflow-inference-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -453,18 +507,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference Review: Server ohne Login ab Werk",
-    "seoTitle": "Roboflow Inference Review: Server ohne Login ab Werk",
-    "intro": "Roboflow Inference ist ein Server, der Computer-Vision-Modelle auf dem eigenen Rechner oder Edge-Gerät ausführt; der Kern steht unter Apache 2.0. Er nimmt Bilder oder Video entgegen und liefert Ergebnisse über eine HTTP-Schnittstelle. Grundlage sind das offizielle Repository und die Nutzungsbedingungen des Herstellers, gelesen am 25. Dezember 2026; PromptQuorum hat Roboflow Inference nicht installiert oder getestet.",
-    "metaDescription": "Roboflow Inference Review: selbst gehosteter Server für Computer Vision. Ab Werk ohne Anmeldung, und er meldet Daten an Roboflow, bis Sie das abschalten.",
-    "twitterDescription": "Roboflow Inference führt Bildmodelle auf Ihrem Rechner aus. Prüfen Sie Anmeldung, eigenen Code und Meldungen, bevor Sie ihn ins Netz öffnen.",
+    "title": "Roboflow Inference Review: Bild-KI auf eigener Hardware",
+    "seoTitle": "Roboflow Inference Review: Bild-KI auf eigener Hardware",
+    "intro": "Roboflow Inference ist ein Server, der Computer-Vision-Modelle auf eigenem Rechner oder Edge-Gerät ausführt; der Kern steht unter Apache-2.0. Er nimmt Bilder oder Video an und liefert Ergebnisse über HTTP.",
+    "metaDescription": "Roboflow Inference betreibt Bildmodelle und Workflows auf Ihrem Rechner, vom Raspberry Pi bis zur NVIDIA-GPU. Einrichtung, Sicherheit und Datenschutz.",
+    "twitterDescription": "Roboflow Inference Review: selbst gehostete Bildmodelle und Workflows. Einrichtung, Hardware, Sicherheit und Berichte.",
     "audience": "Entwickler und Teams, die Objekterkennung oder andere Bildmodelle auf eigener Hardware betreiben wollen und vorher die Sicherheits- und Dateneinstellungen kennen müssen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -493,17 +547,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inference führt Computer-Vision-Modelle als lokale KI aus und stellt sie auf Port 9001 bereit.** **Ab Werk verlangt der Server keine Anmeldung, führt eigenen Python-Code in Workflows aus und meldet regelmäßig Daten an Roboflow.**",
+    "leadAnswerBlock": "**Roboflow Inference betreibt Bildmodelle und mehrstufige visuelle Workflows auf eigener Hardware hinter einer API, laut Projekt vom Raspberry Pi bis zur NVIDIA-GPU.** Der Server lauscht auf Port 9001. Schalten Sie die Anmeldung ein und entscheiden Sie über eigenen Python-Code und Berichte, bevor andere Geräte ihn erreichen.",
     "quickAnswerTop": {
       "de": {
         "question": "Was sollten Sie vor dem Betrieb von Roboflow Inference prüfen?",
-        "answer": "Drei Einstellungen: wer den Port erreicht, ob eigener Python-Code laufen darf und ob Meldungen an Roboflow gehen. Alle drei sind offen, bis Sie sie ändern.",
+        "answer": "Roboflow Inference betreibt Bildmodelle auf eigener Hardware. Prüfen Sie vor dem Zugriff durch andere drei Einstellungen: wer den Port erreicht, ob eigener Python-Code laufen darf und ob Berichte an Roboflow gehen.",
         "bullets": [
           "Das Kommandozeilenwerkzeug bindet an 127.0.0.1, außer auf Jetson.",
           "Meldungen schalten --metrics-disabled oder METRICS_ENABLED=False ab.",
           "Modelle haben eigene Lizenzen, getrennt vom Server."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -526,6 +580,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Anforderungen",
         "anchor": "requirements"
+      },
+      {
+        "label": "Roboflow Inference einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Unterstützung für lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Funktionen",
@@ -580,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version: Release [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) vom 23. Dezember 2026; kein Hinweis auf ein veraltetes Projekt.",
+          "Version: Release [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) vom 31. Dezember 2026; keine Inaktivitätswarnung.",
           "Aufgaben: Objekterkennung und Segmentierung, OCR, Barcode- und QR-Lesen sowie Foundation-Modelle.",
           "Schnittstellen: HTTP-API, Python-SDK und visuelle Workflows.",
           "Preis: Der selbst gehostete Kern ist kostenlos; gehostete und Enterprise-Produkte kosten Geld."
@@ -588,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Roboflow Inference nicht ausgeführt und den Netzwerkverkehr nicht untersucht. Die folgenden Angaben stammen aus Quellcode und Dokumenten."
+            "text": "Grundlage sind Repository, Quellcode, Dokumentation und Nutzungsbedingungen, gelesen am 1. Januar 2027. Von PromptQuorum nicht selbst ausprobiert."
           }
         ]
       },
@@ -597,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vor der Installation von Roboflow Inference",
         "content": "**Regeln Sie Zugriff, Codeausführung und Meldungen, bevor andere Rechner den Server erreichen.**",
         "items": [
-          "Zugriff: Laut [Hilfetext der Kommandozeile](https://github.com/roboflow/inference/blob/main/inference_cli/server.py) gibt es ab Werk keine Anmeldung. Veröffentlicht wird auf 127.0.0.1, bei Jetson-Images aber standardmäßig auf 0.0.0.0.",
+          "Zugriff: Laut [Hilfetext der Kommandozeile](https://github.com/roboflow/inference/blob/main/inference_cli/server.py) gibt es ab Werk keine Anmeldung. Veröffentlicht wird auf 127.0.0.1, bei Jetson-Images aber standardmäßig auf 0.0.0.0. Wie man die Anmeldung einschaltet, erklärt die [Sicherheitsseite](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security).",
           "Eigener Python-Code: Er ist [ab Werk erlaubt](https://github.com/roboflow/inference/blob/main/inference/core/env.py). Setzen Sie `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`, wenn Sie ihn nicht brauchen.",
           "Meldungen: Der Server [sendet regelmäßig](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py) Angaben zu Server, Modellen und Gerät an Roboflow. Die Meldungen [können Anfragedaten und Modellergebnisse enthalten](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py); Bilder entfernt der Code. Beim Kommandozeilenwerkzeug stoppt `--metrics-disabled` diese Meldungen, denn es setzt `METRICS_ENABLED` selbst. Sonst setzen Sie `METRICS_ENABLED=False`.",
           "API-Schlüssel: Mit Schlüssel [erfasst der Code außerdem die Nutzung](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py) für Roboflow.",
@@ -631,11 +701,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Windows",
-            "So geht es": "[CPU- oder GPU-Installer auf der Release-Seite](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "So geht es": "[Installer auf der Release-Seite](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "Option": "macOS",
-            "So geht es": "[DMG auf der Release-Seite](https://github.com/roboflow/inference/releases/tag/v1.12.0), auf Apple Silicon gebaut"
+            "So geht es": "[DMG auf der Release-Seite](https://github.com/roboflow/inference/releases/tag/v1.13.0), auf Apple Silicon gebaut"
           },
           {
             "Option": "Website",
@@ -647,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Datenschutz",
-            "So geht es": "[Datenschutzerklärung von Roboflow](https://roboflow.com/privacy), in den Bedingungen verlinkt; für diesen Text nicht gelesen"
+            "So geht es": "[Datenschutzerklärung von Roboflow](https://roboflow.com/privacy), aus den Nutzungsbedingungen verlinkt"
           },
           {
             "Option": "Preis",
@@ -689,7 +759,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Laut Quellen": "9001"
           }
         ],
-        "note": "Das README nennt keinen allgemeinen Speicherbedarf; größere Modelle brauchen stärkere Hardware."
+        "note": "Größere Modelle brauchen stärkere Hardware."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Roboflow Inference einrichten",
+        "content": [
+          "**Der Standardweg laut Dokumentation:**"
+        ],
+        "numberedItems": [
+          "Docker installieren.",
+          "`pip install inference-cli` ausführen.",
+          "`inference server start` ausführen; das passende Image wird geladen und Port 9001 auf `127.0.0.1` veröffentlicht.",
+          "Mit `inference server status` prüfen.",
+          "Über das Python-SDK (`pip install inference-sdk`) oder die REST-API ansprechen; die API-Seiten liegen unter `/docs` auf Port 9001."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung für lokale Modelle",
+        "items": [
+          "**Eigene Modelle:** feinabgestimmte Modelle selbst hosten; private brauchen ein Roboflow-Konto mit API-Schlüssel.",
+          "**Foundation-Modelle:** Die README nennt unter anderem Florence-2, CLIP und SAM2.",
+          "**Auf eigener Hardware:** Laut README verbrauchen Bilder und Videos auf dem eigenen Rechner keine Credits."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Objekte an der Kamera zählen.** Ein Workflow erkennt, verfolgt und zählt in Webcam- oder RTSP-Streams.",
+          "**Codes und Text lesen.** Ein Modell mit OCR, Barcode- oder QR-Erkennung kombinieren.",
+          "**Zwei Modelle vergleichen.** Das README-Beispiel lässt YOLOv8 und YOLOv11 über ein Bild laufen.",
+          "**Benachrichtigen.** Ein Workflow meldet sich bei einem Ereignis."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Port ohne Zugriffsschutz öffnen.** Laut [Sicherheitsseite](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) nie ohne Anmeldung und TLS ins Internet stellen; `-p 9001:9001` in Docker heißt: alle Schnittstellen.",
+          "**Eigenen Python-Code für andere aktiv lassen.** Auf einem erreichbaren Server nennt dieselbe Seite das Remote-Code-Ausführung; `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False` setzen.",
+          "**GPU-Tempo in Docker auf dem Mac erwarten.** Laut [Mac-Anleitung](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac) können Container die Apple-GPU nicht nutzen.",
+          "**Das Windows-Serverfenster schließen.** Beim Installer soll es laut [Windows-Anleitung](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows) während der Nutzung offen bleiben."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -709,14 +822,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "Die Modelle laufen auf Ihrer Hardware, doch der Server ist nicht stumm: Ab Werk meldet er an Roboflow auch Anfragedaten und Modellergebnisse, ohne die Bilder, und lädt Modelle über das Netz.",
+          "Die Modelle laufen auf Ihrer Hardware. Standardmäßig meldet der Server außerdem an Roboflow, darunter Anfragedetails und Modellergebnisse ohne die Bilder, und er lädt Modelle über das Netz.",
           "Workflow-Blöcke für fremde Dienste wie Gemini oder Claude senden Daten an diese Anbieter. `OFFLINE_MODE` im Code stoppt die Meldungen; die Bedingungen dafür stehen in der Herstellerdokumentation."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Den Netzwerkverkehr haben wir nicht untersucht. Die Punkte stammen aus Teilen des Quellcodes, nicht aus einem Audit."
-          }
         ]
       },
       "whoShouldUse": {
@@ -730,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Grenzen und offene Punkte",
+        "title": "Für wen es weniger passt",
         "items": [
           "Sie suchen eine Chat-App oder einen Sprachmodell-Runner: Dies ist ein Bildserver.",
           "Sie dürfen dem Hersteller keine Daten senden und wollen keine Einstellungen pflegen.",
@@ -803,7 +910,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README auf GitHub](https://github.com/roboflow/inference#readme)",
           "[Lizenzübersicht](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[Release 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[Installations- und Sicherheitsdoku](https://docs.roboflow.com/deployment/self-hosted/inference-server): Plattformen, Schritte und Sicherheitshinweise, gelesen am 1. Januar 2027.",
+          "[Release 1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[Server-Optionen der Kommandozeile](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[Server-Einstellungen (env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[Meldecode (pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -824,18 +932,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference : un serveur sans connexion par défaut",
-    "seoTitle": "Roboflow Inference : un serveur sans connexion par défaut",
-    "intro": "Roboflow Inference est un serveur qui exécute des modèles de vision par ordinateur sur votre machine ou un appareil en périphérie ; son cœur est sous licence Apache 2.0. Il reçoit des images ou de la vidéo et renvoie les résultats par une interface HTTP. Cet article s’appuie sur le dépôt officiel et les conditions de l’éditeur, lus le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Roboflow Inference.",
-    "metaDescription": "Test documentaire de Roboflow Inference : serveur de vision auto-hébergé, sans authentification par défaut et qui envoie des rapports à Roboflow.",
-    "twitterDescription": "Roboflow Inference exécute des modèles de vision sur votre machine. Vérifiez accès, code personnalisé et rapports avant de l’ouvrir au réseau.",
+    "title": "Roboflow Inference Review : vision IA sur votre matériel",
+    "seoTitle": "Roboflow Inference Review : vision IA sur votre matériel",
+    "intro": "Roboflow Inference est un serveur qui exécute des modèles de vision par ordinateur sur votre machine ou un appareil edge, avec un cœur sous Apache-2.0. Il reçoit des images ou de la vidéo et renvoie les résultats en HTTP.",
+    "metaDescription": "Roboflow Inference sert des modèles de vision et des workflows visuels sur votre machine, du Raspberry Pi au GPU NVIDIA. Installation, sécurité et données.",
+    "twitterDescription": "Roboflow Inference Review : modèles de vision et workflows auto-hébergés. Installation, matériel, sécurité et rapports.",
     "audience": "Développeurs et équipes qui veulent faire tourner de la détection d’objets ou d’autres modèles de vision sur leur matériel et connaître d’abord les réglages de sécurité et de données.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -864,17 +972,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inference exécute en IA locale des modèles de vision et les sert sur le port 9001.** **Par défaut, le serveur ne demande aucune connexion, exécute du code Python personnalisé dans les Workflows et envoie des rapports périodiques à Roboflow.**",
+    "leadAnswerBlock": "**Roboflow Inference exécute des modèles de vision et des workflows visuels en plusieurs étapes sur votre matériel, derrière une seule API, du Raspberry Pi au GPU NVIDIA selon le projet.** Il écoute sur le port 9001. Avant de le rendre accessible à d’autres machines, activez l’authentification et décidez pour le Python personnalisé et les rapports.",
     "quickAnswerTop": {
       "fr": {
         "question": "Que vérifier avant de lancer Roboflow Inference ?",
-        "answer": "Trois réglages : qui peut atteindre le port, si du Python personnalisé peut s’exécuter et si des rapports partent vers Roboflow. Les trois sont permissifs tant que vous ne les changez pas.",
+        "answer": "Roboflow Inference exécute des modèles de vision sur votre matériel. Avant que d’autres puissent y accéder, vérifiez trois réglages : qui atteint le port, si du Python personnalisé peut s’exécuter et si des rapports partent vers Roboflow.",
         "bullets": [
           "L’outil en ligne de commande écoute sur 127.0.0.1, sauf sur Jetson.",
           "Les rapports se coupent avec --metrics-disabled ou METRICS_ENABLED=False.",
           "Les modèles ont leurs propres licences, distinctes du serveur."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -897,6 +1005,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Prérequis",
         "anchor": "requirements"
+      },
+      {
+        "label": "Installer Roboflow Inference",
+        "anchor": "setup"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fonctions",
@@ -951,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version : la version [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) date du 23 décembre 2026 ; aucun avertissement de projet à l’abandon.",
+          "Version : la [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) date du 31 décembre 2026 ; aucun avertissement d’inactivité.",
           "Tâches : détection et segmentation d’objets, OCR, lecture de codes-barres et QR, modèles de fondation.",
           "Interfaces : API HTTP, SDK Python et Workflows visuels.",
           "Prix : le cœur auto-hébergé est gratuit ; les offres hébergées et entreprise sont payantes."
@@ -959,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a pas exécuté Roboflow Inference et n’a pas inspecté son trafic réseau. Les points suivants viennent du code source et des documents."
+            "text": "D’après le dépôt, le code source, la documentation et les conditions, lus le 1er janvier 2027. Non testé en pratique par PromptQuorum."
           }
         ]
       },
@@ -968,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d'installer Roboflow Inference",
         "content": "**Réglez l’accès, l’exécution de code et les rapports avant que d’autres machines atteignent le serveur.**",
         "items": [
-          "Accès : selon l’[aide en ligne de commande](https://github.com/roboflow/inference/blob/main/inference_cli/server.py), il n’y a pas d’authentification par défaut. Le port est publié sur 127.0.0.1, mais les images Jetson utilisent 0.0.0.0.",
+          "Accès : selon l’[aide en ligne de commande](https://github.com/roboflow/inference/blob/main/inference_cli/server.py), il n’y a pas d’authentification par défaut. Le port est publié sur 127.0.0.1, mais les images Jetson utilisent 0.0.0.0. La [page sécurité](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) explique comment activer l’authentification.",
           "Python personnalisé : il est [activé par défaut](https://github.com/roboflow/inference/blob/main/inference/core/env.py). Réglez `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False` si vous n’en avez pas besoin.",
           "Rapports : le serveur [envoie périodiquement](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py) à Roboflow des informations sur le serveur, les modèles et l’appareil. Ces rapports [peuvent contenir des détails des requêtes et des résultats](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py) ; le code retire les images. Avec l’outil en ligne de commande, `--metrics-disabled` les arrête, car il fixe lui-même `METRICS_ENABLED`. Sinon, réglez `METRICS_ENABLED=False`.",
           "Clé d’API : avec une clé, le code [enregistre aussi l’utilisation](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py) pour Roboflow.",
@@ -1002,11 +1126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Windows",
-            "Comment l'obtenir": "[Installateur CPU ou GPU sur la page de version](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "Comment l'obtenir": "[installateur sur la page des versions](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "Option": "macOS",
-            "Comment l'obtenir": "[DMG sur la page de version](https://github.com/roboflow/inference/releases/tag/v1.12.0), construit sur Apple Silicon"
+            "Comment l'obtenir": "[DMG sur la page des versions](https://github.com/roboflow/inference/releases/tag/v1.13.0), construit sur Apple Silicon"
           },
           {
             "Option": "Site web",
@@ -1018,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Confidentialité",
-            "Comment l'obtenir": "[Politique de Roboflow](https://roboflow.com/privacy), liée depuis les conditions ; non lue pour cet article"
+            "Comment l'obtenir": "[Politique de confidentialité de Roboflow](https://roboflow.com/privacy), liée depuis les conditions"
           },
           {
             "Option": "Prix",
@@ -1060,7 +1184,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Selon les sources": "9001"
           }
         ],
-        "note": "Le README ne donne pas de besoin mémoire général ; les grands modèles demandent plus de matériel."
+        "note": "Les modèles plus gros demandent un matériel plus puissant."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Roboflow Inference",
+        "content": [
+          "**La voie standard de la documentation :**"
+        ],
+        "numberedItems": [
+          "Installer Docker.",
+          "Lancer `pip install inference-cli`.",
+          "Lancer `inference server start` ; l’image adaptée est téléchargée et le port 9001 publié sur `127.0.0.1`.",
+          "Vérifier avec `inference server status`.",
+          "Interroger le serveur avec le SDK Python (`pip install inference-sdk`) ou l’API REST ; les pages d’API sont sous `/docs` sur le port 9001."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "items": [
+          "**Vos modèles :** hébergez vos modèles ajustés ; les modèles privés demandent un compte Roboflow et une clé API.",
+          "**Modèles de fondation :** le README cite notamment Florence-2, CLIP et SAM2.",
+          "**Sur votre matériel :** selon le README, images et vidéos traitées chez vous ne consomment pas de crédits."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "**Compter des objets sur une caméra.** Un workflow détecte, suit et compte sur un flux webcam ou RTSP.",
+          "**Lire codes et texte.** Combinez un modèle avec l’OCR ou la lecture de codes-barres et QR.",
+          "**Comparer deux modèles.** L’exemple du README lance YOLOv8 et YOLOv11 sur une image.",
+          "**Envoyer une alerte.** Un workflow vous prévient quand un événement se produit."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Ouvrir le port sans contrôle d’accès.** La [page sécurité](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) demande de ne jamais publier le port 9001 sur internet sans authentification ni TLS ; `-p 9001:9001` dans Docker vise toutes les interfaces.",
+          "**Laisser le Python personnalisé actif pour d’autres.** Sur un serveur accessible, la même page parle d’exécution de code à distance ; mettez `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`.",
+          "**Attendre le GPU dans Docker sur Mac.** Selon le [guide Mac](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac), les conteneurs ne peuvent pas utiliser le GPU Apple.",
+          "**Fermer la fenêtre du serveur Windows.** Avec l’installateur, le [guide Windows](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows) demande de la laisser ouverte pendant l’usage."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -1080,14 +1247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "Les modèles tournent sur votre matériel, mais le serveur n’est pas muet : par défaut il envoie à Roboflow des rapports qui incluent des détails de requêtes et des résultats, sans les images, et télécharge des modèles par le réseau.",
+          "Les modèles tournent sur votre matériel. Par défaut, le serveur envoie aussi des rapports à Roboflow, dont des détails de requêtes et des résultats de modèles sans les images, et il télécharge les modèles par le réseau.",
           "Les blocs de Workflow pour des services externes comme Gemini ou Claude envoient des données à ces fournisseurs. `OFFLINE_MODE` dans le code arrête les rapports ; voyez la documentation de l’éditeur pour ses conditions."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Nous n’avons pas inspecté le trafic réseau. Ces points viennent d’une lecture partielle du code, pas d’un audit."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1101,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Limites et points ouverts",
+        "title": "Pour qui ce n’est pas adapté",
         "items": [
           "Vous cherchez une application de discussion ou un moteur de modèles de langage : c’est un serveur de vision.",
           "Vous ne pouvez envoyer aucune donnée à l’éditeur et ne voulez pas gérer de réglages.",
@@ -1174,7 +1335,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README sur GitHub](https://github.com/roboflow/inference#readme)",
           "[Aperçu des licences](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[Version 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[Documentation d’installation et de sécurité](https://docs.roboflow.com/deployment/self-hosted/inference-server) : plateformes, étapes et conseils, lue le 1er janvier 2027.",
+          "[Version 1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[Options du serveur en ligne de commande](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[Réglages du serveur (env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[Code des rapports (pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -1195,18 +1357,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference: servidor sin inicio de sesión inicial",
-    "seoTitle": "Roboflow Inference: servidor sin inicio de sesión inicial",
-    "intro": "Roboflow Inference es un servidor que ejecuta modelos de visión por computador en su equipo o en un dispositivo de borde; su núcleo tiene licencia Apache 2.0. Recibe imágenes o vídeo y devuelve resultados por una interfaz HTTP. Este análisis se basa en el repositorio oficial y en las condiciones del fabricante, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Roboflow Inference.",
-    "metaDescription": "Análisis de Roboflow Inference: servidor de visión autoalojado, sin autenticación por defecto y que envía informes a Roboflow hasta que lo desactive.",
-    "twitterDescription": "Roboflow Inference ejecuta modelos de visión en su equipo. Revise el acceso, el código propio y los informes antes de abrirlo a la red.",
+    "title": "Roboflow Inference Review: visión por IA en tu hardware",
+    "seoTitle": "Roboflow Inference Review: visión por IA en tu hardware",
+    "intro": "Roboflow Inference es un servidor que ejecuta modelos de visión artificial en tu equipo o dispositivo edge, con un núcleo Apache-2.0. Recibe imágenes o vídeo y devuelve resultados por HTTP.",
+    "metaDescription": "Roboflow Inference sirve modelos de visión y workflows visuales en tu equipo, de Raspberry Pi a GPU NVIDIA. Instalación, seguridad y privacidad.",
+    "twitterDescription": "Roboflow Inference Review: modelos de visión y workflows autoalojados. Instalación, hardware, seguridad e informes.",
     "audience": "Desarrolladores y equipos que quieren ejecutar detección de objetos u otros modelos de visión en su propio hardware y conocer antes los ajustes de seguridad y datos.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1235,17 +1397,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inference ejecuta como IA local modelos de visión y los sirve en el puerto 9001.** **Por defecto, el servidor no pide inicio de sesión, ejecuta código Python propio en los Workflows y envía informes periódicos a Roboflow.**",
+    "leadAnswerBlock": "**Roboflow Inference ejecuta modelos de visión y workflows visuales de varios pasos en tu propio hardware tras una sola API, de una Raspberry Pi a una GPU NVIDIA según el proyecto.** Escucha en el puerto 9001. Antes de que otros equipos lleguen a él, activa la autenticación y decide sobre el Python personalizado y los informes.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Qué conviene revisar antes de ejecutar Roboflow Inference?",
-        "answer": "Tres ajustes: quién alcanza el puerto, si puede ejecutarse Python propio y si salen informes hacia Roboflow. Los tres son permisivos hasta que los cambie.",
+        "answer": "Roboflow Inference ejecuta modelos de visión en tu propio hardware. Antes de que otros puedan acceder, revisa tres ajustes: quién llega al puerto, si puede ejecutarse Python personalizado y si se envían informes a Roboflow.",
         "bullets": [
           "La herramienta de línea de comandos escucha en 127.0.0.1, salvo en Jetson.",
           "Los informes se desactivan con --metrics-disabled o METRICS_ENABLED=False.",
           "Los modelos tienen licencias propias, aparte del servidor."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1268,6 +1430,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Cómo instalar Roboflow Inference",
+        "anchor": "setup"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Funciones",
@@ -1322,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión: la versión [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) es del 23 de diciembre de 2026; no corresponde aviso de proyecto abandonado.",
+          "Versión: la [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) es del 31 de diciembre de 2026; no corresponde aviso de inactividad.",
           "Tareas: detección y segmentación de objetos, OCR, lectura de códigos de barras y QR, y modelos fundacionales.",
           "Interfaces: API HTTP, SDK de Python y Workflows visuales.",
           "Precio: el núcleo autoalojado es gratuito; los productos alojados y para empresas son de pago."
@@ -1330,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha ejecutado Roboflow Inference ni inspeccionado su tráfico de red. Lo siguiente sale del código fuente y de los documentos."
+            "text": "Basado en el repositorio, el código fuente, la documentación y las condiciones, leídos el 1 de enero de 2027. PromptQuorum no lo ha probado en la práctica."
           }
         ]
       },
@@ -1339,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar Roboflow Inference",
         "content": "**Configure el acceso, la ejecución de código y los informes antes de que otros equipos lleguen al servidor.**",
         "items": [
-          "Acceso: según la [ayuda de la línea de comandos](https://github.com/roboflow/inference/blob/main/inference_cli/server.py), no hay autenticación por defecto. Publica en 127.0.0.1, pero las imágenes Jetson usan 0.0.0.0.",
+          "Acceso: según la [ayuda de la línea de comandos](https://github.com/roboflow/inference/blob/main/inference_cli/server.py), no hay autenticación por defecto. Publica en 127.0.0.1, pero las imágenes Jetson usan 0.0.0.0. La [página de seguridad](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) explica cómo activar la autenticación.",
           "Python propio: viene [activado por defecto](https://github.com/roboflow/inference/blob/main/inference/core/env.py). Ponga `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False` si no lo necesita.",
           "Informes: el servidor [envía periódicamente](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py) a Roboflow datos del servidor, los modelos y el dispositivo. Los informes [pueden incluir detalles de las peticiones y resultados](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py); el código quita las imágenes. Con la herramienta de línea de comandos se detienen con `--metrics-disabled`, porque ella fija `METRICS_ENABLED`. En otros casos ponga `METRICS_ENABLED=False`.",
           "Clave de API: con una clave, el código además [registra el uso](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py) para Roboflow.",
@@ -1373,11 +1551,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Windows",
-            "Cómo conseguirlo": "[Instalador CPU o GPU en la página de versión](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "Cómo conseguirlo": "[instalador en la página de versiones](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "Opción": "macOS",
-            "Cómo conseguirlo": "[DMG en la página de versión](https://github.com/roboflow/inference/releases/tag/v1.12.0), compilado en Apple Silicon"
+            "Cómo conseguirlo": "[DMG en la página de versiones](https://github.com/roboflow/inference/releases/tag/v1.13.0), compilado en Apple Silicon"
           },
           {
             "Opción": "Sitio web",
@@ -1389,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Privacidad",
-            "Cómo conseguirlo": "[Política de Roboflow](https://roboflow.com/privacy), enlazada en las condiciones; no leída para este texto"
+            "Cómo conseguirlo": "[Política de privacidad de Roboflow](https://roboflow.com/privacy), enlazada desde las condiciones"
           },
           {
             "Opción": "Precio",
@@ -1431,7 +1609,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Según las fuentes": "9001"
           }
         ],
-        "note": "El README no da una cifra general de memoria; los modelos grandes piden más hardware."
+        "note": "Los modelos más grandes necesitan hardware más potente."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Roboflow Inference",
+        "content": [
+          "**La vía estándar de la documentación:**"
+        ],
+        "numberedItems": [
+          "Instala Docker.",
+          "Ejecuta `pip install inference-cli`.",
+          "Ejecuta `inference server start`; descarga la imagen adecuada y publica el puerto 9001 en `127.0.0.1`.",
+          "Compruébalo con `inference server status`.",
+          "Llámalo con el SDK de Python (`pip install inference-sdk`) o la API REST; las páginas de la API están en `/docs` en el puerto 9001."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "items": [
+          "**Tus modelos:** aloja tus modelos ajustados; los privados requieren cuenta de Roboflow y clave API.",
+          "**Modelos base:** el README cita Florence-2, CLIP y SAM2, entre otros.",
+          "**En tu hardware:** según el README, las imágenes y vídeos que procesas en tu equipo no gastan créditos."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Contar objetos en una cámara.** Un workflow detecta, sigue y cuenta en una webcam o un flujo RTSP.",
+          "**Leer códigos y texto.** Combina un modelo con OCR o lectura de códigos de barras y QR.",
+          "**Comparar dos modelos.** El ejemplo del README ejecuta YOLOv8 y YOLOv11 sobre una imagen.",
+          "**Enviar un aviso.** Un workflow te avisa cuando ocurre un evento."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Abrir el puerto sin control de acceso.** La [página de seguridad](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) pide no publicar nunca el puerto 9001 en internet sin autenticación y TLS; `-p 9001:9001` en Docker significa todas las interfaces.",
+          "**Dejar el Python personalizado activo para otros.** En un servidor accesible la misma página lo llama ejecución remota de código; pon `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`.",
+          "**Esperar GPU en Docker en un Mac.** Según la [guía de Mac](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac), los contenedores no pueden usar la GPU de Apple.",
+          "**Cerrar la ventana del servidor en Windows.** Con el instalador, la [guía de Windows](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows) indica dejarla abierta mientras lo usas."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -1451,14 +1672,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "Los modelos se ejecutan en su hardware, pero el servidor no es mudo: por defecto envía a Roboflow informes con detalles de las peticiones y resultados, sin las imágenes, y descarga modelos por la red.",
+          "Los modelos se ejecutan en tu hardware. Por defecto el servidor también informa a Roboflow, incluidos detalles de las peticiones y resultados de modelos sin las imágenes, y descarga modelos por la red.",
           "Los bloques de Workflow para servicios externos como Gemini o Claude envían datos a esos proveedores. `OFFLINE_MODE` en el código detiene los informes; consulte en la documentación del fabricante sus condiciones."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "No hemos inspeccionado el tráfico de red. Estos puntos salen de leer partes del código, no de una auditoría."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1472,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Límites y puntos abiertos",
+        "title": "Quién debería buscar otra opción",
         "items": [
           "Busca una aplicación de chat o un ejecutor de modelos de lenguaje: esto es un servidor de visión.",
           "No puede enviar ningún dato al fabricante y no quiere gestionar ajustes.",
@@ -1545,7 +1760,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README en GitHub](https://github.com/roboflow/inference#readme)",
           "[Resumen de licencias](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[Versión 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[Documentación de instalación y seguridad](https://docs.roboflow.com/deployment/self-hosted/inference-server): plataformas, pasos y consejos, leída el 1 de enero de 2027.",
+          "[Versión 1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[Opciones del servidor en línea de comandos](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[Ajustes del servidor (env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[Código de informes (pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -1566,18 +1782,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference: servidor sem login por padrão",
-    "seoTitle": "Roboflow Inference: servidor sem login por padrão",
-    "intro": "O Roboflow Inference é um servidor que roda modelos de visão computacional no seu computador ou em um dispositivo de borda; o núcleo tem licença Apache 2.0. Ele recebe imagens ou vídeo e devolve resultados por uma interface HTTP. Esta análise se baseia no repositório oficial e nos termos do fabricante, lidos em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o Roboflow Inference.",
-    "metaDescription": "Análise do Roboflow Inference: servidor de visão auto-hospedado, sem autenticação por padrão e que envia relatórios à Roboflow até você desligar.",
-    "twitterDescription": "O Roboflow Inference roda modelos de visão na sua máquina. Confira acesso, código próprio e relatórios antes de abri-lo para a rede.",
+    "title": "Roboflow Inference Review: visão por IA no seu hardware",
+    "seoTitle": "Roboflow Inference Review: visão por IA no seu hardware",
+    "intro": "O Roboflow Inference é um servidor que executa modelos de visão computacional no seu computador ou dispositivo de borda, com núcleo Apache-2.0. Recebe imagens ou vídeo e devolve resultados por HTTP.",
+    "metaDescription": "O Roboflow Inference serve modelos de visão e workflows visuais na sua máquina, do Raspberry Pi à GPU NVIDIA. Instalação, segurança e privacidade.",
+    "twitterDescription": "Roboflow Inference Review: modelos de visão e workflows auto-hospedados. Instalação, hardware, segurança e relatórios.",
     "audience": "Desenvolvedores e equipes que querem rodar detecção de objetos ou outros modelos de visão no próprio hardware e precisam conhecer antes os ajustes de segurança e dados.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1606,17 +1822,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**O Roboflow Inference roda como IA local modelos de visão e os serve na porta 9001.** **Por padrão, o servidor não pede login, executa código Python próprio nos Workflows e envia relatórios periódicos à Roboflow.**",
+    "leadAnswerBlock": "**O Roboflow Inference executa modelos de visão e workflows visuais em várias etapas no seu hardware, atrás de uma única API, do Raspberry Pi à GPU NVIDIA segundo o projeto.** Ele escuta na porta 9001. Antes que outras máquinas o alcancem, ative a autenticação e decida sobre o Python personalizado e os relatórios.",
     "quickAnswerTop": {
       "pt": {
         "question": "O que conferir antes de rodar o Roboflow Inference?",
-        "answer": "Três ajustes: quem alcança a porta, se Python próprio pode ser executado e se relatórios seguem para a Roboflow. Os três são permissivos até você mudar.",
+        "answer": "O Roboflow Inference executa modelos de visão no seu hardware. Antes que outros o acessem, confira três ajustes: quem alcança a porta, se Python personalizado pode rodar e se relatórios vão para a Roboflow.",
         "bullets": [
           "A ferramenta de linha de comando escuta em 127.0.0.1, exceto no Jetson.",
           "Os relatórios são desligados com --metrics-disabled ou METRICS_ENABLED=False.",
           "Os modelos têm licenças próprias, separadas do servidor."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1639,6 +1855,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Como instalar o Roboflow Inference",
+        "anchor": "setup"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Recursos",
@@ -1693,7 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão: a versão [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) é de 23 de dezembro de 2026; não há aviso de projeto parado.",
+          "Versão: a [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) é de 31 de dezembro de 2026; não há aviso de inatividade.",
           "Tarefas: detecção e segmentação de objetos, OCR, leitura de códigos de barras e QR, e modelos de fundação.",
           "Interfaces: API HTTP, SDK Python e Workflows visuais.",
           "Preço: o núcleo auto-hospedado é gratuito; produtos hospedados e corporativos são pagos."
@@ -1701,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "O PromptQuorum não executou o Roboflow Inference nem inspecionou o tráfego de rede. Os pontos abaixo vêm do código-fonte e de documentos."
+            "text": "Baseado no repositório, no código-fonte, na documentação e nos termos, lidos em 1º de janeiro de 2027. Não testado na prática pela PromptQuorum."
           }
         ]
       },
@@ -1710,7 +1942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o Roboflow Inference",
         "content": "**Ajuste acesso, execução de código e relatórios antes que outras máquinas alcancem o servidor.**",
         "items": [
-          "Acesso: segundo a [ajuda da linha de comando](https://github.com/roboflow/inference/blob/main/inference_cli/server.py), não há autenticação por padrão. A publicação é em 127.0.0.1, mas imagens Jetson usam 0.0.0.0.",
+          "Acesso: segundo a [ajuda da linha de comando](https://github.com/roboflow/inference/blob/main/inference_cli/server.py), não há autenticação por padrão. A publicação é em 127.0.0.1, mas imagens Jetson usam 0.0.0.0. A [página de segurança](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) explica como ativar a autenticação.",
           "Python próprio: vem [ativado por padrão](https://github.com/roboflow/inference/blob/main/inference/core/env.py). Defina `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False` se não precisar.",
           "Relatórios: o servidor [envia periodicamente](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py) à Roboflow dados do servidor, dos modelos e do dispositivo. Os relatórios [podem incluir detalhes das requisições e resultados](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py); o código remove as imagens. Na ferramenta de linha de comando, use `--metrics-disabled` para interrompê-los, pois ela mesma define `METRICS_ENABLED`. Nos demais casos, defina `METRICS_ENABLED=False`.",
           "Chave de API: com uma chave, o código também [registra o uso](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py) para a Roboflow.",
@@ -1744,11 +1976,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Windows",
-            "Como obter": "[Instalador CPU ou GPU na página da versão](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "Como obter": "[instalador na página de versões](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "Opção": "macOS",
-            "Como obter": "[DMG na página da versão](https://github.com/roboflow/inference/releases/tag/v1.12.0), compilado em Apple Silicon"
+            "Como obter": "[DMG na página de versões](https://github.com/roboflow/inference/releases/tag/v1.13.0), compilado em Apple Silicon"
           },
           {
             "Opção": "Site",
@@ -1760,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Privacidade",
-            "Como obter": "[Política da Roboflow](https://roboflow.com/privacy), ligada nos termos; não lida para este texto"
+            "Como obter": "[Política de privacidade da Roboflow](https://roboflow.com/privacy), ligada nos termos"
           },
           {
             "Opção": "Preço",
@@ -1802,7 +2034,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "O que dizem as fontes": "9001"
           }
         ],
-        "note": "O README não dá um número geral de memória; modelos grandes pedem hardware melhor."
+        "note": "Modelos maiores exigem hardware mais forte."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Roboflow Inference",
+        "content": [
+          "**O caminho padrão da documentação:**"
+        ],
+        "numberedItems": [
+          "Instale o Docker.",
+          "Execute `pip install inference-cli`.",
+          "Execute `inference server start`; ele baixa a imagem adequada e publica a porta 9001 em `127.0.0.1`.",
+          "Confira com `inference server status`.",
+          "Use o SDK Python (`pip install inference-sdk`) ou a API REST; as páginas da API ficam em `/docs` na porta 9001."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "items": [
+          "**Seus modelos:** hospede modelos ajustados; os privados exigem conta Roboflow e chave de API.",
+          "**Modelos de base:** o README cita Florence-2, CLIP e SAM2, entre outros.",
+          "**No seu hardware:** segundo o README, imagens e vídeos processados na sua máquina não gastam créditos."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Contar objetos em uma câmera.** Um workflow detecta, acompanha e conta em webcam ou fluxo RTSP.",
+          "**Ler códigos e texto.** Combine um modelo com OCR ou leitura de códigos de barras e QR.",
+          "**Comparar dois modelos.** O exemplo do README roda YOLOv8 e YOLOv11 em uma imagem.",
+          "**Enviar um aviso.** Um workflow alerta quando algo acontece."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Abrir a porta sem controle de acesso.** A [página de segurança](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) pede nunca publicar a porta 9001 na internet sem autenticação e TLS; `-p 9001:9001` no Docker significa todas as interfaces.",
+          "**Deixar o Python personalizado ativo para outros.** Em um servidor acessível a mesma página chama isso de execução remota de código; defina `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`.",
+          "**Esperar GPU no Docker em um Mac.** Segundo o [guia do Mac](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac), os contêineres não usam a GPU da Apple.",
+          "**Fechar a janela do servidor no Windows.** Com o instalador, o [guia do Windows](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows) manda deixá-la aberta durante o uso."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -1822,14 +2097,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "Os modelos rodam no seu hardware, mas o servidor não é silencioso: por padrão envia à Roboflow relatórios com detalhes das requisições e resultados, sem as imagens, e baixa modelos pela rede.",
+          "Os modelos rodam no seu hardware. Por padrão o servidor também envia relatórios à Roboflow, com detalhes das requisições e resultados dos modelos sem as imagens, e baixa modelos pela rede.",
           "Blocos de Workflow para serviços externos como Gemini ou Claude enviam dados a esses provedores. `OFFLINE_MODE` no código interrompe os relatórios; veja as condições na documentação do fabricante."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Não inspecionamos o tráfego de rede. Os pontos vêm da leitura de partes do código, não de uma auditoria."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1843,7 +2112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Limites e pontos em aberto",
+        "title": "Quem deve procurar outra opção",
         "items": [
           "Você procura um app de chat ou um executor de modelos de linguagem: isto é um servidor de visão.",
           "Você não pode enviar nenhum dado ao fabricante e não quer gerenciar ajustes.",
@@ -1916,7 +2185,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[README no GitHub](https://github.com/roboflow/inference#readme)",
           "[Visão geral das licenças](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[Versão 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[Documentação de instalação e segurança](https://docs.roboflow.com/deployment/self-hosted/inference-server): plataformas, passos e recomendações, lida em 1º de janeiro de 2027.",
+          "[Versão 1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[Opções do servidor na linha de comando](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[Ajustes do servidor (env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[Código de relatórios (pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -1937,18 +2207,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference評価:初期設定は認証なし",
-    "seoTitle": "Roboflow Inference評価:初期設定は認証なし",
-    "intro": "Roboflow Inferenceは、コンピュータービジョンのモデルを自分のPCやエッジ機器で実行するサーバーで、中核部分はApache 2.0です。画像や動画を受け取り、HTTPで結果を返します。本レビューは2026年12月25日に確認した公式リポジトリとメーカーの利用規約に基づきます。PromptQuorumはRoboflow Inferenceをインストールもテストもしていません。",
-    "metaDescription": "Roboflow Inferenceのレビュー。自分の機器で動かす画像認識サーバーですが、初期設定では認証がなく、停止するまでRoboflowへ情報を送ります。設定と注意点を解説します。",
-    "twitterDescription": "Roboflow Inferenceは画像認識モデルを手元の機器で実行します。公開する前に認証、独自コード、送信設定を確認してください。",
+    "title": "Roboflow Inferenceレビュー：画像AIを手元で",
+    "seoTitle": "Roboflow Inferenceレビュー：画像AIを手元で",
+    "intro": "Roboflow Inferenceは画像認識モデルを自分のパソコンやエッジ機器で動かすサーバーで、中核はApache-2.0です。画像や映像を受け取り、HTTPで結果を返します。",
+    "metaDescription": "Roboflow Inferenceは画像モデルとワークフローを自分の端末で提供します。Raspberry PiからNVIDIA GPUまで。導入と安全設定を解説。",
+    "twitterDescription": "Roboflow Inferenceレビュー：自前で動かす画像モデルとWorkflows。導入、ハードウェア、安全設定、送信データ。",
     "audience": "物体検出などの画像モデルを自分のハードウェアで動かしたい開発者やチームで、事前にセキュリティとデータの設定を知りたい方向けです。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1977,17 +2247,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inferenceは画像認識モデルをローカルAIとして実行し、9001番ポートで提供します。** **初期設定ではログインを求めず、Workflowsの独自Pythonコードを実行し、Roboflowへ定期的に情報を送ります。**",
+    "leadAnswerBlock": "**Roboflow Inferenceは画像認識モデルと多段のWorkflowsを自分のハードウェアで動かし、1つのAPIで提供します。プロジェクトによるとRaspberry PiからNVIDIA GPUまで対応します。** ポートは9001です。他の端末から接続できるようにする前に認証を有効にし、独自Pythonとレポート送信の扱いを決めてください。",
     "quickAnswerTop": {
       "ja": {
         "question": "Roboflow Inferenceを動かす前に何を確認すべきですか?",
-        "answer": "ポートに誰が到達できるか、独自Pythonの実行を許すか、Roboflowへの送信を続けるかの3点です。変更しない限り、いずれも緩い設定です。",
+        "answer": "Roboflow Inferenceは画像認識モデルを自分のハードウェアで動かします。他の端末に公開する前に、ポートへの到達範囲、独自Pythonの実行可否、Roboflowへの報告の3点を確認してください。",
         "bullets": [
           "コマンドラインツールはJetson以外で127.0.0.1にバインドします。",
           "送信は--metrics-disabledかMETRICS_ENABLED=Falseで停止できます。",
           "モデルにはサーバーとは別のライセンスがあります。"
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2010,6 +2280,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "動作要件",
         "anchor": "requirements"
+      },
+      {
+        "label": "Roboflow Inferenceの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "主な機能",
@@ -2064,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "バージョン:[1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)は2026年12月23日公開で、開発停滞の警告は該当しません。",
+          "バージョン：[1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)は2026年12月31日公開。更新停止の警告は対象外です。",
           "対応タスク:物体検出・セグメンテーション、OCR、バーコードやQRの読み取り、基盤モデル。",
           "インターフェース:HTTP API、Python SDK、視覚的なWorkflows。",
           "価格:自分で運用する中核部分は無料。ホスト型と企業向け製品は有料です。"
@@ -2072,7 +2358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumはRoboflow Inferenceを実行しておらず、通信内容も調べていません。以下はソースコードと文書に基づきます。"
+            "text": "2027年1月1日に読んだリポジトリ、ソースコード、ドキュメント、利用規約に基づきます。PromptQuorumは実機で試していません。"
           }
         ]
       },
@@ -2081,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Roboflow Inferenceをインストールする前に",
         "content": "**ほかの機器がサーバーに届く前に、アクセス、コード実行、送信の設定を整えてください。**",
         "items": [
-          "アクセス:[コマンドラインのヘルプ](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)によると初期状態で認証はありません。公開先は127.0.0.1ですが、Jetsonイメージは0.0.0.0が既定です。",
+          "アクセス:[コマンドラインのヘルプ](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)によると初期状態で認証はありません。公開先は127.0.0.1ですが、Jetsonイメージは0.0.0.0が既定です。認証の有効化は[セキュリティのページ](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security)にあります。",
           "独自Python:[初期状態で有効](https://github.com/roboflow/inference/blob/main/inference/core/env.py)です。不要なら`ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`を設定します。",
           "送信:サーバーは[定期的に](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)サーバー、モデル、機器の情報をRoboflowへ送ります。送信内容には[リクエストの詳細とモデルの結果が含まれることがあり](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py)、画像はコードが取り除きます。コマンドラインツールは`METRICS_ENABLED`を自ら設定するため、`--metrics-disabled`で停止します。それ以外では`METRICS_ENABLED=False`を設定します。",
           "APIキー:キーがあると、コードはRoboflow向けに[利用状況も記録](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py)します。",
@@ -2115,11 +2401,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Windows",
-            "入手方法": "[リリースページのCPU版/GPU版](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "入手方法": "[リリースページのインストーラー](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "項目": "macOS",
-            "入手方法": "[リリースページのDMG](https://github.com/roboflow/inference/releases/tag/v1.12.0)、Apple Siliconでビルド"
+            "入手方法": "[リリースページのDMG](https://github.com/roboflow/inference/releases/tag/v1.13.0)、Apple Siliconでビルド"
           },
           {
             "項目": "ウェブサイト",
@@ -2131,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "プライバシー",
-            "入手方法": "[Roboflowのポリシー](https://roboflow.com/privacy)(規約からのリンク。本稿では未読)"
+            "入手方法": "[Roboflowのプライバシーポリシー](https://roboflow.com/privacy)（利用規約からリンク）"
           },
           {
             "項目": "価格",
@@ -2173,7 +2459,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "出典の記載": "9001"
           }
         ],
-        "note": "READMEに共通のメモリ要件はありません。大きいモデルほど高性能な機器が必要です。"
+        "note": "大きいモデルほど高性能なハードウェアが必要です。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Roboflow Inferenceの導入手順",
+        "content": [
+          "**ドキュメントの標準手順です。**"
+        ],
+        "numberedItems": [
+          "Dockerをインストール。",
+          "`pip install inference-cli`を実行。",
+          "`inference server start`を実行。合うイメージを取得し、`127.0.0.1`のポート9001で公開します。",
+          "`inference server status`で確認。",
+          "Python SDK（`pip install inference-sdk`）かREST APIで呼び出します。APIページはポート9001の`/docs`です。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "items": [
+          "**独自モデル：** 調整済みモデルを自分で運用できます。非公開モデルはRoboflowのアカウントとAPIキーが必要です。",
+          "**基盤モデル：** READMEはFlorence-2、CLIP、SAM2などを挙げています。",
+          "**自分の機器で：** READMEによると自分の端末で処理する画像や映像はクレジットを消費しません。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**カメラで物を数える。** WebカメラやRTSP映像を検出、追跡、カウントするWorkflowを作成。",
+          "**コードや文字を読む。** モデルにOCRやバーコード、QR読み取りを組み合わせます。",
+          "**2モデルを比較。** READMEの例はYOLOv8とYOLOv11を同じ画像で実行します。",
+          "**通知を送る。** イベント発生をWorkflowが知らせます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**アクセス制御なしでポートを開く。** [セキュリティのページ](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security)は認証とTLSなしで9001をインターネットに公開しないよう求めています。Dockerの`-p 9001:9001`は全インターフェースです。",
+          "**他人が使える状態で独自Pythonを有効にする。** 同ページは到達可能なサーバーではリモートコード実行にあたるとしています。`ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`を設定。",
+          "**MacのDockerでGPU速度を期待する。** [Macガイド](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac)によるとコンテナはAppleのGPUを使えません。",
+          "**Windowsのサーバー画面を閉じる。** インストーラー版は使用中は開いたままにするよう[Windowsガイド](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows)が述べています。"
+        ]
       },
       "features": {
         "id": "key-features",
@@ -2193,14 +2522,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "モデルは手元の機器で動きますが、サーバーは無通信ではありません。初期状態で、画像を除くリクエストの詳細や結果を含む情報をRoboflowへ送り、モデルをネットワーク経由で取得します。",
+          "モデルは自分のハードウェアで動きます。既定ではサーバーはRoboflowへの報告も行い、画像を除くリクエスト内容やモデル結果を含みます。モデルはネットワーク経由で取得します。",
           "GeminiやClaudeなど外部サービス向けのWorkflowブロックは、その事業者へデータを送ります。コードの`OFFLINE_MODE`は送信を止めます。利用条件はメーカーの文書を確認してください。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "通信内容は調べていません。これらはソースコードの一部を読んだもので、監査ではありません。"
-          }
         ]
       },
       "whoShouldUse": {
@@ -2214,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "制限と未確認の点",
+        "title": "他の選択肢が向く人",
         "items": [
           "チャットアプリや言語モデルの実行環境を探している場合:これは画像用サーバーです。",
           "メーカーへ一切データを送れず、設定管理もしたくない場合。",
@@ -2287,7 +2610,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHubのREADME](https://github.com/roboflow/inference#readme)",
           "[ライセンス概要](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[リリース1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[導入とセキュリティのドキュメント](https://docs.roboflow.com/deployment/self-hosted/inference-server)：対応環境、手順、注意点（2027年1月1日閲覧）。",
+          "[リリース1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[サーバーのコマンドライン設定](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[サーバー設定(env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[送信コード(pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -2308,18 +2632,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference评测:默认无需登录",
-    "seoTitle": "Roboflow Inference评测:默认无需登录",
-    "intro": "Roboflow Inference是在自有电脑或边缘设备上运行计算机视觉模型的服务器,核心部分采用Apache 2.0许可。它接收图片或视频,并通过HTTP接口返回结果。本评测依据2026年12月25日查阅的官方代码仓库和厂商服务条款;PromptQuorum没有安装或测试过Roboflow Inference。",
-    "metaDescription": "Roboflow Inference评测:可自行部署的计算机视觉服务器,默认没有身份验证,并会向Roboflow发送报告,需手动关闭。本文说明安装方式、安全设置、许可证限制和替代方案。",
-    "twitterDescription": "Roboflow Inference在您自己的设备上运行视觉模型。对外开放前请检查访问控制、自定义代码和数据上报设置。",
+    "title": "Roboflow Inference评测：在自己硬件上跑视觉模型",
+    "seoTitle": "Roboflow Inference评测：在自己硬件上跑视觉模型",
+    "intro": "Roboflow Inference 是在你自己的电脑或边缘设备上运行计算机视觉模型的服务器，核心采用 Apache-2.0。它接收图片或视频，通过 HTTP 返回结果。",
+    "metaDescription": "Roboflow Inference 在自己的机器上提供视觉模型和可视化工作流，从 Raspberry Pi 到 NVIDIA GPU。附安装与安全设置。",
+    "twitterDescription": "Roboflow Inference评测：自托管视觉模型与Workflows。安装、硬件、安全设置与上报数据。",
     "audience": "希望在自有硬件上运行目标检测等视觉模型、并需事先了解安全与数据设置的开发者和团队。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2348,17 +2672,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inference以本地AI方式运行视觉模型,并在9001端口提供服务。** **默认情况下服务器不要求登录,会执行Workflows中的自定义Python代码,并定期向Roboflow发送报告。**",
+    "leadAnswerBlock": "**Roboflow Inference 在你自己的硬件上运行视觉模型和多步骤 Workflows，并通过一个 API 提供服务；项目称从 Raspberry Pi 到 NVIDIA GPU 均可。** 端口为 9001。让其他设备访问之前，请开启身份验证，并决定是否保留自定义 Python 和上报。",
     "quickAnswerTop": {
       "zh": {
         "question": "运行Roboflow Inference前应检查什么?",
-        "answer": "三项设置:谁能访问端口、是否允许执行自定义Python、是否向Roboflow发送报告。如果不修改,三者都处于宽松状态。",
+        "answer": "Roboflow Inference 在你自己的硬件上运行视觉模型。让他人访问前，请检查三项设置：谁能访问端口、是否允许自定义 Python、是否向 Roboflow 上报。",
         "bullets": [
           "命令行工具默认绑定127.0.0.1,Jetson除外。",
           "用--metrics-disabled或METRICS_ENABLED=False关闭报告。",
           "模型有各自的许可证,与服务器分开。"
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2381,6 +2705,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "系统要求",
         "anchor": "requirements"
+      },
+      {
+        "label": "安装 Roboflow Inference",
+        "anchor": "setup"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "主要功能",
@@ -2435,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本:[1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)发布于2026年12月23日,不适用项目停滞警告。",
+          "版本：[1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) 发布于 2026年12月31日，不适用停更警告。",
           "任务:目标检测与分割、OCR、条形码和二维码读取,以及基础模型。",
           "接口:HTTP API、Python SDK和可视化Workflows。",
           "价格:自行部署的核心部分免费;托管和企业产品收费。"
@@ -2443,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum没有运行过Roboflow Inference,也未检查其网络流量。以下内容来自源代码和文档。"
+            "text": "依据 2027年1月1日阅读的代码仓库、源代码、文档和服务条款。PromptQuorum 未实际上手试用。"
           }
         ]
       },
@@ -2452,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装Roboflow Inference之前",
         "content": "**在其他机器能访问服务器之前,先设置好访问控制、代码执行和数据上报。**",
         "items": [
-          "访问:[命令行帮助](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)说明默认没有身份验证。端口发布在127.0.0.1,但Jetson镜像默认使用0.0.0.0。",
+          "访问:[命令行帮助](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)说明默认没有身份验证。端口发布在127.0.0.1,但Jetson镜像默认使用0.0.0.0。启用身份验证的方法见[安全页面](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security)。",
           "自定义Python:[默认开启](https://github.com/roboflow/inference/blob/main/inference/core/env.py)。如不需要,请设置`ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`。",
           "上报:服务器会[定期向Roboflow发送](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)服务器、模型和设备信息。报告[可能包含请求详情和模型结果](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py),代码会去掉图片。命令行工具会自行设置`METRICS_ENABLED`,需用`--metrics-disabled`停止报告;其他方式请设置`METRICS_ENABLED=False`。",
           "API密钥:使用密钥时,代码还会为Roboflow[记录使用量](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py)。",
@@ -2486,11 +2826,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Windows",
-            "获取方式": "[发布页的CPU或GPU安装程序](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "获取方式": "[发布页的安装程序](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "项目": "macOS",
-            "获取方式": "[发布页的DMG](https://github.com/roboflow/inference/releases/tag/v1.12.0),在Apple Silicon上构建"
+            "获取方式": "[发布页的 DMG](https://github.com/roboflow/inference/releases/tag/v1.13.0),在Apple Silicon上构建"
           },
           {
             "项目": "网站",
@@ -2502,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "隐私政策",
-            "获取方式": "[Roboflow隐私政策](https://roboflow.com/privacy),条款中有链接;本文未阅读"
+            "获取方式": "[Roboflow 隐私政策](https://roboflow.com/privacy)（服务条款中链接）"
           },
           {
             "项目": "价格",
@@ -2544,7 +2884,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "来源说明": "9001"
           }
         ],
-        "note": "README没有给出统一的内存要求;模型越大,硬件要求越高。"
+        "note": "较大的模型需要更强的硬件。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "安装 Roboflow Inference",
+        "content": [
+          "**文档中的标准步骤：**"
+        ],
+        "numberedItems": [
+          "安装 Docker。",
+          "运行 `pip install inference-cli`。",
+          "运行 `inference server start`，它会拉取匹配的镜像并在 `127.0.0.1` 发布 9001 端口。",
+          "用 `inference server status` 检查。",
+          "用 Python SDK（`pip install inference-sdk`）或 REST API 调用，接口页面在 9001 端口的 `/docs`。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "items": [
+          "**自有模型：** 可自托管微调模型；私有模型需要 Roboflow 账户和 API 密钥。",
+          "**基础模型：** README 提到 Florence-2、CLIP、SAM2 等。",
+          "**本机处理：** README 称在自己机器上处理图片和视频不消耗积分。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**摄像头计数。** 用 Workflow 对网络摄像头或 RTSP 流做检测、跟踪和计数。",
+          "**读码识字。** 将模型与 OCR、条码或二维码识别组合。",
+          "**对比两个模型。** README 示例在同一张图上运行 YOLOv8 和 YOLOv11。",
+          "**发送通知。** 事件发生时由 Workflow 提醒你。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**未加访问控制就开放端口。** [安全页面](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security)要求没有认证和 TLS 时绝不要把 9001 暴露到公网；Docker 的 `-p 9001:9001` 表示所有网卡。",
+          "**对他人保留自定义 Python。** 同一页面称在可访问的服务器上这相当于远程代码执行，请设 `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`。",
+          "**指望 Mac 上的 Docker 用 GPU。** 据 [Mac 指南](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac)，容器无法使用 Apple GPU。",
+          "**关掉 Windows 服务器窗口。** 用安装程序时，[Windows 指南](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows)要求使用期间保持打开。"
+        ]
       },
       "features": {
         "id": "key-features",
@@ -2564,14 +2947,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "模型在您的硬件上运行,但服务器并非完全静默:默认向Roboflow发送的报告包含请求详情和模型结果(不含图片),并通过网络下载模型。",
+          "模型在你的硬件上运行。默认情况下服务器还会向 Roboflow 上报，包括请求细节和模型结果（不含图片），并通过网络下载模型。",
           "面向Gemini、Claude等外部服务的Workflow模块会把数据发给这些提供商。代码中的`OFFLINE_MODE`可停止上报,其使用条件请查阅厂商文档。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "我们没有检查网络流量。上述内容来自阅读部分源代码,并非审计。"
-          }
         ]
       },
       "whoShouldUse": {
@@ -2585,7 +2962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "局限与未确认事项",
+        "title": "哪些人更适合其他工具",
         "items": [
           "您要找聊天应用或语言模型运行器:它是视觉服务器。",
           "您不能向厂商发送任何数据,也不想维护设置。",
@@ -2658,7 +3035,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub上的README](https://github.com/roboflow/inference#readme)",
           "[许可证说明](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[版本1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[安装与安全文档](https://docs.roboflow.com/deployment/self-hosted/inference-server)：平台、步骤与安全建议，2027年1月1日阅读。",
+          "[1.13.0 发布页](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[服务器命令行选项](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[服务器设置(env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[上报代码(pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -2679,18 +3057,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "مراجعة Roboflow Inference: خادم بلا تسجيل دخول افتراضيًا",
-    "seoTitle": "مراجعة Roboflow Inference: خادم بلا تسجيل دخول افتراضيًا",
-    "intro": "Roboflow Inference خادم يشغّل نماذج الرؤية الحاسوبية على حاسوبك أو على جهاز طرفي، ونواته برخصة Apache 2.0. يستقبل الصور أو الفيديو ويعيد النتائج عبر واجهة HTTP. تستند هذه المراجعة إلى المستودع الرسمي وشروط الشركة المصنِّعة كما قُرئت في 25 ديسمبر 2026؛ ولم يثبّت PromptQuorum أداة Roboflow Inference أو يختبرها.",
-    "metaDescription": "مراجعة Roboflow Inference: خادم رؤية حاسوبية تستضيفه بنفسك، بلا مصادقة افتراضيًا، ويرسل تقارير إلى Roboflow حتى توقف ذلك.",
-    "twitterDescription": "يشغّل Roboflow Inference نماذج الرؤية على جهازك. تحقّق من الوصول والشيفرة المخصصة والتقارير قبل فتحه على الشبكة.",
+    "title": "مراجعة Roboflow Inference: رؤية حاسوبية على عتادك",
+    "seoTitle": "مراجعة Roboflow Inference: رؤية حاسوبية على عتادك",
+    "intro": "Roboflow Inference خادم يشغّل نماذج الرؤية الحاسوبية على جهازك أو على جهاز طرفي، ونواته بترخيص Apache-2.0. يستقبل الصور أو الفيديو ويعيد النتائج عبر HTTP.",
+    "metaDescription": "يشغّل Roboflow Inference نماذج الرؤية وسير العمل المرئي على جهازك، من Raspberry Pi إلى GPU من NVIDIA. التثبيت والأمان والخصوصية.",
+    "twitterDescription": "مراجعة Roboflow Inference: نماذج رؤية وWorkflows ذاتية الاستضافة. التثبيت والعتاد والأمان والتقارير.",
     "audience": "المطورون والفرق الذين يريدون تشغيل كشف الأجسام أو نماذج رؤية أخرى على عتادهم ويحتاجون إلى معرفة إعدادات الأمان والبيانات أولًا.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2719,17 +3097,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**يشغّل Roboflow Inference نماذج الرؤية ذكاءً اصطناعيًا محليًا ويقدّمها على المنفذ 9001.** **افتراضيًا لا يطلب الخادم تسجيل دخول، وينفّذ شيفرة Python المخصصة في Workflows، ويرسل تقارير دورية إلى Roboflow.**",
+    "leadAnswerBlock": "**يشغّل Roboflow Inference نماذج الرؤية وسير العمل المرئي متعدد الخطوات على عتادك خلف API واحدة، من Raspberry Pi إلى GPU من NVIDIA وفق المشروع.** يستمع على المنفذ 9001. قبل أن تصل إليه أجهزة أخرى، فعّل المصادقة وقرر بشأن Python المخصص والتقارير.",
     "quickAnswerTop": {
       "ar": {
         "question": "ما الذي يجب التحقق منه قبل تشغيل Roboflow Inference؟",
-        "answer": "ثلاثة إعدادات: من يمكنه الوصول إلى المنفذ، وهل يُسمح بتنفيذ Python مخصص، وهل تُرسل تقارير إلى Roboflow. الثلاثة متساهلة ما لم تغيّرها.",
+        "answer": "يشغّل Roboflow Inference نماذج الرؤية على عتادك. قبل أن يصل إليه الآخرون، تحقق من ثلاثة إعدادات: من يصل إلى المنفذ، وهل يُسمح بتشغيل Python المخصص، وهل تُرسل تقارير إلى Roboflow.",
         "bullets": [
           "تربط أداة سطر الأوامر المنفذ بالعنوان 127.0.0.1 إلا على Jetson.",
           "توقف التقارير عبر --metrics-disabled أو METRICS_ENABLED=False.",
           "للنماذج تراخيص خاصة منفصلة عن الخادم."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2752,6 +3130,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "المتطلبات",
         "anchor": "requirements"
+      },
+      {
+        "label": "تثبيت Roboflow Inference",
+        "anchor": "setup"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الميزات",
@@ -2806,7 +3200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار: [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) بتاريخ 23 ديسمبر 2026؛ ولا ينطبق تحذير المشروع المتوقف.",
+          "الإصدار: [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0) بتاريخ 31 ديسمبر 2026؛ لا ينطبق تحذير التوقف.",
           "المهام: كشف الأجسام وتقسيمها، والتعرف الضوئي على النصوص، وقراءة الباركود ورموز QR، والنماذج الأساسية.",
           "الواجهات: واجهة HTTP وحزمة Python SDK وسير عمل مرئي.",
           "السعر: النواة المستضافة ذاتيًا مجانية، والمنتجات المستضافة وخطط المؤسسات مدفوعة."
@@ -2814,7 +3208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "لم يشغّل PromptQuorum أداة Roboflow Inference ولم يفحص حركة شبكتها. ما يلي مستمد من الشيفرة المصدرية والمستندات."
+            "text": "استنادًا إلى المستودع والشيفرة والتوثيق وشروط الخدمة، وقُرئت في 1 يناير 2027. لم تجرّبه PromptQuorum عمليًا."
           }
         ]
       },
@@ -2823,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت Roboflow Inference",
         "content": "**اضبط الوصول وتنفيذ الشيفرة والتقارير قبل أن تصل أجهزة أخرى إلى الخادم.**",
         "items": [
-          "الوصول: تقول [مساعدة سطر الأوامر](https://github.com/roboflow/inference/blob/main/inference_cli/server.py) إنه لا توجد مصادقة افتراضيًا. يُنشر المنفذ على 127.0.0.1، لكن صور Jetson تستخدم 0.0.0.0.",
+          "الوصول: تقول [مساعدة سطر الأوامر](https://github.com/roboflow/inference/blob/main/inference_cli/server.py) إنه لا توجد مصادقة افتراضيًا. يُنشر المنفذ على 127.0.0.1، لكن صور Jetson تستخدم 0.0.0.0. تشرح [صفحة الأمان](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) كيفية تفعيل المصادقة.",
           "Python المخصص: [مفعّل افتراضيًا](https://github.com/roboflow/inference/blob/main/inference/core/env.py). اضبط `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False` إن لم تحتج إليه.",
           "التقارير: [يرسل الخادم دوريًا](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py) معلومات عن الخادم والنماذج والجهاز إلى Roboflow. وقد [تتضمن التقارير تفاصيل الطلبات ونتائج النماذج](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py)، وتحذف الشيفرة الصور. ومع أداة سطر الأوامر أوقفها بالخيار `--metrics-disabled` لأنها تضبط `METRICS_ENABLED` بنفسها؛ وفي غير ذلك اضبط `METRICS_ENABLED=False`.",
           "مفتاح API: عند وجود مفتاح [تسجّل الشيفرة الاستخدام](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py) أيضًا لصالح Roboflow.",
@@ -2857,11 +3251,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Windows",
-            "طريقة الحصول": "[مثبّت CPU أو GPU في صفحة الإصدار](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "طريقة الحصول": "[برنامج التثبيت في صفحة الإصدارات](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "الخيار": "macOS",
-            "طريقة الحصول": "[ملف DMG في صفحة الإصدار](https://github.com/roboflow/inference/releases/tag/v1.12.0)، مبني على Apple Silicon"
+            "طريقة الحصول": "[ملف DMG في صفحة الإصدارات](https://github.com/roboflow/inference/releases/tag/v1.13.0)، مبني على Apple Silicon"
           },
           {
             "الخيار": "الموقع",
@@ -2873,7 +3267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "الخصوصية",
-            "طريقة الحصول": "[سياسة Roboflow](https://roboflow.com/privacy)، مرتبطة من الشروط ولم تُقرأ لهذه المراجعة"
+            "طريقة الحصول": "[سياسة خصوصية Roboflow](https://roboflow.com/privacy)، مرتبطة من الشروط"
           },
           {
             "الخيار": "السعر",
@@ -2915,7 +3309,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ما تقوله المصادر": "9001"
           }
         ],
-        "note": "لا يذكر README رقمًا عامًا للذاكرة؛ فالنماذج الأكبر تتطلب عتادًا أقوى."
+        "note": "النماذج الأكبر تحتاج عتادًا أقوى."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "تثبيت Roboflow Inference",
+        "content": [
+          "**المسار القياسي في التوثيق:**"
+        ],
+        "numberedItems": [
+          "ثبّت Docker.",
+          "شغّل `pip install inference-cli`.",
+          "شغّل `inference server start`؛ يسحب الصورة المناسبة وينشر المنفذ 9001 على `127.0.0.1`.",
+          "تحقق بالأمر `inference server status`.",
+          "استدعه عبر Python SDK ‏(`pip install inference-sdk`) أو REST API؛ صفحات الواجهة في `/docs` على المنفذ 9001."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "items": [
+          "**نماذجك:** استضف نماذجك المضبوطة؛ الخاصة منها تحتاج حساب Roboflow ومفتاح API.",
+          "**النماذج الأساسية:** يذكر README منها Florence-2 وCLIP وSAM2.",
+          "**على عتادك:** وفق README لا تستهلك الصور والفيديو المعالجة على جهازك أي رصيد."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**عدّ الأجسام في الكاميرا.** سير عمل يكشف ويتتبع ويعد على كاميرا ويب أو بث RTSP.",
+          "**قراءة الرموز والنص.** اجمع نموذجًا مع OCR أو قراءة الباركود وQR.",
+          "**مقارنة نموذجين.** مثال README يشغّل YOLOv8 وYOLOv11 على صورة واحدة.",
+          "**إرسال تنبيه.** ينبهك سير العمل عند وقوع حدث."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**فتح المنفذ دون تحكم بالوصول.** تطلب [صفحة الأمان](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security) عدم نشر المنفذ 9001 على الإنترنت دون مصادقة وTLS؛ و`-p 9001:9001` في Docker تعني كل الواجهات.",
+          "**إبقاء Python المخصص مفعلًا للآخرين.** على خادم يمكن الوصول إليه تصفه الصفحة نفسها بتنفيذ شيفرة عن بُعد؛ اضبط `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`.",
+          "**توقع سرعة GPU في Docker على Mac.** وفق [دليل Mac](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac) لا تستطيع الحاويات استخدام معالج Apple الرسومي.",
+          "**إغلاق نافذة الخادم في Windows.** مع برنامج التثبيت يطلب [دليل Windows](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows) إبقاءها مفتوحة أثناء الاستخدام."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -2935,14 +3372,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
-          "تعمل النماذج على عتادك، لكن الخادم ليس صامتًا: فهو يرسل إلى Roboflow افتراضيًا تقارير تتضمن تفاصيل الطلبات ونتائج النماذج دون الصور، ويحمّل النماذج عبر الشبكة.",
+          "تعمل النماذج على عتادك. وبصورة افتراضية يرسل الخادم أيضًا تقارير إلى Roboflow تشمل تفاصيل الطلبات ونتائج النماذج دون الصور، وينزّل النماذج عبر الشبكة.",
           "كتل Workflows الخاصة بخدمات خارجية مثل Gemini أو Claude ترسل البيانات إلى تلك الجهات. ويوقف `OFFLINE_MODE` في الشيفرة التقارير؛ راجع وثائق الشركة لشروطه."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "لم نفحص حركة الشبكة. هذه النقاط مستمدة من قراءة أجزاء من الشيفرة وليست تدقيقًا."
-          }
         ]
       },
       "whoShouldUse": {
@@ -2956,7 +3387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "الحدود والنقاط المفتوحة",
+        "title": "من الأنسب له خيار آخر",
         "items": [
           "تبحث عن تطبيق محادثة أو مشغّل نماذج لغوية: هذا خادم رؤية.",
           "لا يمكنك إرسال أي بيانات إلى الشركة ولا تريد إدارة الإعدادات.",
@@ -3029,7 +3460,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[ملف README على GitHub](https://github.com/roboflow/inference#readme)",
           "[نظرة على التراخيص](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[الإصدار 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[توثيق التثبيت والأمان](https://docs.roboflow.com/deployment/self-hosted/inference-server): المنصات والخطوات والنصائح، قُرئ في 1 يناير 2027.",
+          "[الإصدار 1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[خيارات خادم سطر الأوامر](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[إعدادات الخادم (env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[شيفرة التقارير (pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -3050,18 +3482,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Roboflow Inference 리뷰: 기본값은 로그인 없음",
-    "seoTitle": "Roboflow Inference 리뷰: 기본값은 로그인 없음",
-    "intro": "Roboflow Inference는 컴퓨터 비전 모델을 내 컴퓨터나 엣지 장비에서 실행하는 서버이며 핵심부는 Apache 2.0입니다. 이미지나 영상을 받아 HTTP 인터페이스로 결과를 돌려줍니다. 이 리뷰는 2026년 12월 25일에 읽은 공식 저장소와 제조사 약관을 바탕으로 합니다. PromptQuorum은 Roboflow Inference를 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "Roboflow Inference 리뷰. 직접 운영하는 컴퓨터 비전 서버로, 기본값에서는 인증이 없고 끄기 전까지 Roboflow에 보고를 보냅니다. 설치, 보안, 라이선스를 정리합니다.",
-    "twitterDescription": "Roboflow Inference는 내 장비에서 비전 모델을 실행합니다. 네트워크에 열기 전에 인증, 사용자 코드, 보고 설정을 확인하세요.",
+    "title": "Roboflow Inference 리뷰: 내 하드웨어에서 비전 모델",
+    "seoTitle": "Roboflow Inference 리뷰: 내 하드웨어에서 비전 모델",
+    "intro": "Roboflow Inference는 컴퓨터 비전 모델을 내 컴퓨터나 엣지 기기에서 실행하는 서버이며 핵심은 Apache-2.0입니다. 이미지나 영상을 받아 HTTP로 결과를 돌려줍니다.",
+    "metaDescription": "Roboflow Inference는 비전 모델과 시각적 워크플로를 내 컴퓨터에서 제공합니다. Raspberry Pi부터 NVIDIA GPU까지. 설치, 보안, 개인정보 안내.",
+    "twitterDescription": "Roboflow Inference 리뷰: 자체 호스팅 비전 모델과 Workflows. 설치, 하드웨어, 보안 설정, 보고 데이터.",
     "audience": "객체 검출 같은 비전 모델을 자체 하드웨어에서 돌리려 하고 보안과 데이터 설정을 먼저 알아야 하는 개발자와 팀.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -3090,17 +3522,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "x86-64"
     ],
-    "leadAnswerBlock": "**Roboflow Inference는 비전 모델을 로컬 AI로 실행해 9001 포트에서 제공합니다.** **기본값에서 서버는 로그인을 요구하지 않고, Workflows의 사용자 Python 코드를 실행하며, Roboflow에 주기적으로 보고를 보냅니다.**",
+    "leadAnswerBlock": "**Roboflow Inference는 비전 모델과 여러 단계의 Workflows를 내 하드웨어에서 실행해 하나의 API로 제공하며, 프로젝트에 따르면 Raspberry Pi부터 NVIDIA GPU까지 지원합니다.** 포트는 9001입니다. 다른 기기에서 접속하게 하기 전에 인증을 켜고 사용자 Python과 보고 전송을 결정하십시오.",
     "quickAnswerTop": {
       "ko": {
         "question": "Roboflow Inference를 실행하기 전에 무엇을 확인해야 하나요?",
-        "answer": "누가 포트에 접근할 수 있는지, 사용자 Python 실행을 허용할지, Roboflow로 보고를 보낼지 세 가지입니다. 바꾸지 않으면 모두 느슨한 상태입니다.",
+        "answer": "Roboflow Inference는 비전 모델을 내 하드웨어에서 실행합니다. 다른 사람이 접속하기 전에 누가 포트에 접근하는지, 사용자 Python 실행을 허용할지, Roboflow로 보고를 보낼지 세 가지를 확인하십시오.",
         "bullets": [
           "명령줄 도구는 Jetson을 제외하면 127.0.0.1에 바인딩합니다.",
           "--metrics-disabled 또는 METRICS_ENABLED=False로 보고를 끕니다.",
           "모델에는 서버와 별개의 라이선스가 있습니다."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -3123,6 +3555,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "요구 사항",
         "anchor": "requirements"
+      },
+      {
+        "label": "Roboflow Inference 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "주요 기능",
@@ -3177,7 +3625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "버전: [1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0) 릴리스는 2026년 12월 23일 자이며 방치 프로젝트 경고는 해당하지 않습니다.",
+          "버전: [1.13.0](https://github.com/roboflow/inference/releases/tag/v1.13.0)은 2026년 12월 31일에 나왔으며 중단 경고 대상이 아닙니다.",
           "작업: 객체 검출과 분할, OCR, 바코드와 QR 읽기, 파운데이션 모델.",
           "인터페이스: HTTP API, Python SDK, 시각적 Workflows.",
           "가격: 직접 운영하는 핵심부는 무료이며 호스팅 및 기업용 제품은 유료입니다."
@@ -3185,7 +3633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 Roboflow Inference를 실행하지 않았고 네트워크 트래픽도 조사하지 않았습니다. 아래 내용은 소스 코드와 문서에 근거합니다."
+            "text": "2027년 1월 1일에 읽은 저장소, 소스 코드, 문서, 이용약관을 바탕으로 합니다. PromptQuorum이 직접 써 보지는 않았습니다."
           }
         ]
       },
@@ -3194,7 +3642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Roboflow Inference 설치 전에",
         "content": "**다른 장비가 서버에 접근하기 전에 접근 권한, 코드 실행, 보고 설정을 정하세요.**",
         "items": [
-          "접근: [명령줄 도움말](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)에 따르면 기본값에 인증이 없습니다. 127.0.0.1에 게시하지만 Jetson 이미지는 0.0.0.0이 기본입니다.",
+          "접근: [명령줄 도움말](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)에 따르면 기본값에 인증이 없습니다. 127.0.0.1에 게시하지만 Jetson 이미지는 0.0.0.0이 기본입니다. 인증을 켜는 방법은 [보안 문서](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security)에 있습니다.",
           "사용자 Python: [기본적으로 켜져](https://github.com/roboflow/inference/blob/main/inference/core/env.py) 있습니다. 필요 없으면 `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`로 설정하세요.",
           "보고: 서버는 서버, 모델, 장비 정보를 Roboflow에 [주기적으로 보냅니다](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py). 보고에는 [요청 정보와 모델 결과가 포함될 수 있으며](https://github.com/roboflow/inference/blob/main/inference/core/managers/metrics.py) 이미지는 코드가 제거합니다. 명령줄 도구는 `METRICS_ENABLED`를 직접 설정하므로 `--metrics-disabled`로 중지하고, 그 밖의 경우에는 `METRICS_ENABLED=False`로 설정합니다.",
           "API 키: 키가 있으면 코드가 Roboflow용으로 [사용량도 기록](https://github.com/roboflow/inference/blob/main/inference/usage_tracking/collector.py)합니다.",
@@ -3228,11 +3676,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Windows",
-            "받는 방법": "[릴리스 페이지의 CPU/GPU 설치 파일](https://github.com/roboflow/inference/releases/tag/v1.12.0)"
+            "받는 방법": "[릴리스 페이지의 설치 프로그램](https://github.com/roboflow/inference/releases/tag/v1.13.0)"
           },
           {
             "항목": "macOS",
-            "받는 방법": "[릴리스 페이지의 DMG](https://github.com/roboflow/inference/releases/tag/v1.12.0), Apple Silicon에서 빌드"
+            "받는 방법": "[릴리스 페이지의 DMG](https://github.com/roboflow/inference/releases/tag/v1.13.0), Apple Silicon에서 빌드"
           },
           {
             "항목": "웹사이트",
@@ -3244,7 +3692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "개인정보",
-            "받는 방법": "[Roboflow 개인정보 처리방침](https://roboflow.com/privacy), 약관에 링크됨. 이 글에서는 읽지 않음"
+            "받는 방법": "[Roboflow 개인정보 처리방침](https://roboflow.com/privacy), 이용약관에서 연결"
           },
           {
             "항목": "가격",
@@ -3286,7 +3734,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "출처 내용": "9001"
           }
         ],
-        "note": "README는 공통 메모리 수치를 제시하지 않습니다. 큰 모델일수록 성능이 더 필요합니다."
+        "note": "큰 모델일수록 더 강한 하드웨어가 필요합니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Roboflow Inference 설치 방법",
+        "content": [
+          "**문서의 표준 절차입니다.**"
+        ],
+        "numberedItems": [
+          "Docker를 설치합니다.",
+          "`pip install inference-cli`를 실행합니다.",
+          "`inference server start`를 실행하면 맞는 이미지를 받아 `127.0.0.1`의 9001 포트를 엽니다.",
+          "`inference server status`로 확인합니다.",
+          "Python SDK(`pip install inference-sdk`)나 REST API로 호출합니다. API 페이지는 9001 포트의 `/docs`입니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "items": [
+          "**내 모델:** 미세 조정 모델을 직접 호스팅할 수 있으며 비공개 모델은 Roboflow 계정과 API 키가 필요합니다.",
+          "**파운데이션 모델:** README는 Florence-2, CLIP, SAM2 등을 언급합니다.",
+          "**내 장비에서:** README에 따르면 내 컴퓨터에서 처리하는 이미지와 영상은 크레딧을 쓰지 않습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**카메라에서 개수 세기.** 웹캠이나 RTSP 영상을 감지, 추적, 계수하는 Workflow를 만듭니다.",
+          "**코드와 글자 읽기.** 모델에 OCR, 바코드, QR 판독을 결합합니다.",
+          "**두 모델 비교.** README 예제는 한 이미지에 YOLOv8과 YOLOv11을 실행합니다.",
+          "**알림 보내기.** 이벤트가 생기면 Workflow가 알립니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**접근 제어 없이 포트 열기.** [보안 문서](https://docs.roboflow.com/deployment/self-hosted/inference-server/configuration/security)는 인증과 TLS 없이 9001을 인터넷에 공개하지 말라고 합니다. Docker의 `-p 9001:9001`은 모든 인터페이스입니다.",
+          "**다른 사람이 쓰는데 사용자 Python 켜 두기.** 같은 문서는 접속 가능한 서버에서는 원격 코드 실행이라고 설명합니다. `ALLOW_CUSTOM_PYTHON_EXECUTION_IN_WORKFLOWS=False`로 설정하십시오.",
+          "**Mac의 Docker에서 GPU 속도 기대.** [Mac 안내](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/mac)에 따르면 컨테이너는 Apple GPU를 쓸 수 없습니다.",
+          "**Windows 서버 창 닫기.** 설치 프로그램 사용 시 [Windows 안내](https://docs.roboflow.com/deployment/self-hosted/inference-server/install/windows)는 쓰는 동안 열어 두라고 합니다."
+        ]
       },
       "features": {
         "id": "key-features",
@@ -3306,14 +3797,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "모델은 내 장비에서 실행되지만 서버가 조용한 것은 아닙니다. 기본값에서 이미지를 제외한 요청 정보와 모델 결과가 담긴 보고를 Roboflow에 보내고 네트워크로 모델을 내려받습니다.",
+          "모델은 내 하드웨어에서 실행됩니다. 기본 설정에서 서버는 Roboflow에 보고도 보내며, 이미지를 제외한 요청 정보와 모델 결과가 포함되고, 모델은 네트워크로 내려받습니다.",
           "Gemini나 Claude 같은 외부 서비스용 Workflow 블록은 해당 제공업체에 데이터를 보냅니다. 코드의 `OFFLINE_MODE`는 보고를 중지하며, 사용 조건은 제조사 문서를 확인하세요."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "네트워크 트래픽은 조사하지 않았습니다. 위 내용은 소스 코드 일부를 읽은 것이며 감사가 아닙니다."
-          }
         ]
       },
       "whoShouldUse": {
@@ -3327,7 +3812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "한계와 미확인 사항",
+        "title": "다른 도구가 더 나은 경우",
         "items": [
           "채팅 앱이나 언어 모델 실행기를 찾는 경우: 이것은 비전 서버입니다.",
           "제조사에 어떤 데이터도 보낼 수 없고 설정 관리도 원치 않는 경우.",
@@ -3400,7 +3885,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[GitHub README](https://github.com/roboflow/inference#readme)",
           "[라이선스 개요](https://github.com/roboflow/inference/blob/main/LICENSE)",
-          "[릴리스 1.12.0](https://github.com/roboflow/inference/releases/tag/v1.12.0)",
+          "[설치 및 보안 문서](https://docs.roboflow.com/deployment/self-hosted/inference-server): 플랫폼, 절차, 보안 권고, 2027년 1월 1일 확인.",
+          "[1.13.0 릴리스](https://github.com/roboflow/inference/releases/tag/v1.13.0)",
           "[명령줄 서버 옵션](https://github.com/roboflow/inference/blob/main/inference_cli/server.py)",
           "[서버 설정(env.py)](https://github.com/roboflow/inference/blob/main/inference/core/env.py)",
           "[보고 코드(pingback.py)](https://github.com/roboflow/inference/blob/main/inference/core/managers/pingback.py)",
@@ -3420,5 +3906,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

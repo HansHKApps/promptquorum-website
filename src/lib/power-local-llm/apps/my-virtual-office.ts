@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against myvirtualoffice.ai, github.com/eliautobot/my-virtual-office (README, LICENSE, app/license.py,
 // app/index.html, docs/UPDATING.md, docs/RELEASE-NOTES-0.23.0.md, docs/AGENT-PC-ARCHITECTURE.md, docker-compose.yml, tags).
 // Not found: privacy policy, terms or imprint (those paths on myvirtualoffice.ai return the homepage), company country.
-// Last upstream update: 2026-12-24 (release v0.23.0) -> no stale warning.
+// Last upstream update: 2026-12-29 (release v0.24.0, read 2027-01-01) -> no stale warning.
 
 import type { ToolRecord } from './types'
 
@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   worksWith: ['OpenClaw', 'Hermes', 'Claude Code', 'Codex', 'OpenCode', 'Paperclip', 'Letta', 'Agent Zero', 'nanobot'],
   engine: 'external', // runs no model itself; it connects to agent tools
   license: 'AGPL-3.0', // LICENSE file + GitHub API; README: AGPL-3.0-or-later, commercial licensing separate
-  price: 'freemium', // free demo (up to 3 agents); site lists a USD 9.99 one-time Early Bird licence
+  price: 'freemium', // free demo (up to 3 agents); site lists a USD 19.99 one-time Early Bird licence (site read 2027-01-01)
   hardware: null,
   stars: 513, // GitHub API, 2026-12-25
   addedDate: '2026-12-25',
@@ -44,15 +44,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'my-virtual-office-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '0.23.0',
+    date: '2027-01-01',
+    version: '0.24.0',
     versionSourceUrl: 'https://github.com/eliautobot/my-virtual-office/releases',
   },
   // No compare block: multi-agent-orchestration has no comparison segment in compare-schema.ts.
   verdict: 'Best for people who already run agent tools such as OpenClaw, Hermes or Codex and want to watch and answer them from one self-hosted page; the free demo stops at 3 agents, it has no passcode until you set one, no privacy policy or terms page was found, and PromptQuorum has not tested it.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { webUi: true, approvals: true },
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // GitHub release v0.23.0
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-29', // GitHub release v0.24.0
   lastUpstreamUpdateSource: 'https://github.com/eliautobot/my-virtual-office/releases',
 }

@@ -46,14 +46,14 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'izotope-nectar-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '5.0.0',
     versionSourceUrl: 'https://www.izotope.com/pages/release-notes/nectar',
   },
-  verdict: 'Best for vocal producers in an ARA-capable DAW who want an assistant plus word-level effects; limited by Moments missing from Ableton Live, FL Studio and Intel Macs, paid closed source, and sound quality PromptQuorum did not test.',
+  verdict: 'Best for vocal producers in an ARA-capable DAW who want an assistant plus word-level effects (Moments, transcribed on the computer per the user guide); paid and closed source, Moments is not listed for Ableton Live or FL Studio, and PromptQuorum did not test sound quality.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { dawPlugin: true, audioAnalysis: true },
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
   lastUpstreamUpdate: '2026-11-23',
   lastUpstreamUpdateSource: 'https://www.izotope.com/pages/release-notes/nectar',
 }

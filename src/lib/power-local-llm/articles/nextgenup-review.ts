@@ -7,13 +7,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://matily.org/nextgenup/",
     "nugget": {
-      "angle": "face restoration model is not in the desktop installer",
-      "fact": "The website describes GFPGAN face restoration as bundled, but the build file leaves the roughly 340 MB GFPGAN model out of the desktop installer; you add the file to the models folder yourself.",
-      "sourceUrl": "https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec",
-      "readDate": "2026-12-25"
+      "angle": "one free app for 4K video upscaling, photo cleanup and vocal splitting on your own device",
+      "fact": "Per the maker, NextGenUp upscales images to 8K and video to 4K, and removes backgrounds and vocals, running on your own machine.",
+      "sourceUrl": "https://github.com/riponcm/nextgenUp#readme",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -21,11 +21,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "NextGenUp Review: Free Local AI Upscaler and Media Tools",
-    "seoTitle": "NextGenUp Face Restore: The Model You Must Add Yourself",
-    "intro": "NextGenUp is a free, MIT-licensed upscaler and media toolbox from matily.org for Windows, macOS, Linux and Android, which the maker says processes files on your own device. Latest release: version 1.3.0 on 31 October 2026. This review reports the official website, repository and store listing; PromptQuorum has not installed or tested NextGenUp.",
-    "metaDescription": "NextGenUp is a free MIT upscaler for desktop and Android, but its desktop installer leaves out the face restoration model. Check that before installing.",
-    "twitterDescription": "NextGenUp is a free MIT upscaler for desktop and Android, but its desktop installer leaves out the face restoration model. Check that before installing.",
+    "title": "NextGenUp Review: Free 4K Video Upscaling on Your Device",
+    "seoTitle": "NextGenUp Review: Free 4K Video Upscaling on Your Device",
+    "intro": "NextGenUp is a free, MIT-licensed upscaler and media toolbox from matily.org for Windows, macOS, Linux and Android, which the maker says processes files on your own device. Latest release: version 1.4.1 on 26 December 2026.",
+    "metaDescription": "NextGenUp is a free MIT app that upscales images to 8K and video to 4K on your own computer, with vocal, noise and photo tools. Setup and requirements.",
+    "twitterDescription": "NextGenUp review: free 4K video upscaling, photo cleanup and vocal splitting on your own device.",
     "audience": "People who want to upscale or clean up photos, video and audio on their own computer or phone and want to know the limits first.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -39,18 +39,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "local video upscaler 4k",
       "topaz alternative free"
     ],
-    "leadAnswerBlock": "**NextGenUp is a free local AI upscaler whose desktop installer does not include the face restoration model.** The website calls GFPGAN bundled, but the build file says you add the roughly 340 MB model yourself.",
+    "leadAnswerBlock": "**NextGenUp is a free app that upscales images to 8K and video to 4K on your own computer, according to its maker.** The same window also removes backgrounds, colorizes old photos and splits vocals from songs.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does NextGenUp restore faces straight after installation?",
-        "answer": "Not in the desktop app. The build file leaves out the GFPGAN model of about 340 MB, and the README says to place GFPGANv1.4.onnx in the models folder of the app data.",
+        "question": "What can NextGenUp do on your own computer?",
+        "answer": "Per the maker it upscales images to 8K and video to 4K locally, and also cleans photos and audio. On desktop, face restoration needs one model file that you add yourself.",
         "bullets": [
           "Free under MIT, with no account.",
           "Image upscaling up to 8K and video up to 4K, per the maker.",
           "Some models download once on first use.",
           "No iPhone or iPad app yet."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -75,16 +75,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "How to Set Up NextGenUp",
+        "anchor": "setup"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
       },
       {
         "label": "Data Flow and Privacy",
         "anchor": "privacy"
-      },
-      {
-        "label": "What We Could Not Verify",
-        "anchor": "not-verified"
       },
       {
         "label": "Competitors and Alternatives",
@@ -123,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version 1.3.0, released 31 October 2026.",
+          "Version 1.4.1, released 26 December 2026.",
           "Licence: MIT; bundled FFmpeg keeps its own GPL licence.",
           "Desktop installers for Windows, macOS and Linux, plus an Android app on Google Play.",
           "The release notes say the Windows and Mac installers are code-signed, and the Mac apps notarized.",
@@ -132,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Everything here comes from the NextGenUp website, repository and store listing, read on 25 December 2026. PromptQuorum has not installed, run or benchmarked the app."
+            "text": "Based on the website, repository and store listing, read on 1 January 2027. Not hands-on tested by PromptQuorum."
           }
         ]
       },
@@ -147,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Network use: the self-hosted web mode listens on all network interfaces by default, and we found no password or login option in its code.",
           "Alternatives: [Upscayl](/power-local-llm/upscayl-review), [LocalSR](/power-local-llm/localsr-review) or [chaiNNer](/power-local-llm/chainner-review), all free and open source."
         ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested NextGenUp."
+        "note": "Read on 1 January 2027."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -178,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Details": "[AppImage or Fedora rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "Details": "[AppImage, .deb or Fedora rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "Option": "Android",
@@ -196,8 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Option": "Source code",
             "Details": "[GitHub repository](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "The website also lists a .deb package, but the version 1.3.0 release assets include an AppImage and a Fedora rpm and no .deb."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -232,11 +243,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up NextGenUp",
+        "content": [
+          "**From download to first result:**"
+        ],
+        "numberedItems": [
+          "Download the installer for your system from the [releases page](https://github.com/riponcm/nextgenUp/releases/latest).",
+          "Windows: run the Setup EXE; SmartScreen can still show a notice. Mac: pick the Apple silicon or Intel DMG and click Open at first launch.",
+          "Linux: make the AppImage executable with `chmod +x`, or use the .deb or rpm.",
+          "Open a tool, drop in a file and press the action button; a missing model downloads once.",
+          "For desktop face restoration, put `GFPGANv1.4.onnx` into the app-data `models/` folder."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "items": [
+          "**Bundled:** Real-ESRGAN (about 5 MB) and the YuNet face detector.",
+          "**Downloaded on first use:** for example BiRefNet-lite (about 224 MB) for backgrounds, LaMa (about 208 MB) for erasing and Kim Vocal 2 (about 67 MB) for vocals.",
+          "**Added by hand:** GFPGAN v1.4 (about 340 MB) for faces."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Upscale an old video to 4K** in Basic mode (FFmpeg) or Pro mode (Real-ESRGAN, frame by frame).",
+          "**Restore a family photo:** colorize, restore faces and enhance in one pass.",
+          "**Make a karaoke track** with the vocal remover.",
+          "**Process a folder** of images and export them as a zip."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting face restoration right away** on desktop: the model file is missing until you add it.",
+          "**Running the web app on a shared network.** From source it listens on all interfaces by default; set `NEXTGENUP_HOST=127.0.0.1` for your machine only.",
+          "**Staying on an old Mac build.** The [README](https://github.com/riponcm/nextgenUp#readme) says versions up to 1.2.1 had start problems on Apple silicon; use a current release.",
+          "**Expecting fast results on a processor alone:** the server-side models here run on the CPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**These features are described by the maker; none has been tested here.**"
+          "**These are the functions the maker describes.**"
         ],
         "items": [
           "**Image upscaling** in four modes (Quick, Quality, Enhance, Ultra) up to 8K.",
@@ -253,22 +307,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**The maker says files are processed locally, with no telemetry or analytics on the desktop.** The [Android privacy policy](https://matily.org/nextgenup/privacy-policy-android), last updated 11 November 2026, says the app collects no data.",
           "Network traffic that the sources describe: model downloads from GitHub or Hugging Face, and the desktop update check on launch. Files left in the app data folder are removed after 24 hours."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "These are the maker's statements. PromptQuorum has not inspected the app's network traffic or audited the code."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Speed and output quality.** No independent benchmark was found, and PromptQuorum ran none.",
-          "**Face restoration setup.** We did not check where to obtain the model file or whether the step works.",
-          "**Offline behaviour.** Not tested after the first model download.",
-          "**Legal operator.** No company address or impressum was found."
         ]
       },
       "vsAlternatives": {
@@ -301,7 +339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Node-based image processing for building your own pipelines"
           }
         ],
-        "note": "Check each project's page for current details; none of these was compared with NextGenUp in a test."
+        "note": "Check each project's page for current details."
       },
       "faq": {
         "id": "faq",
@@ -324,15 +362,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "NextGenUp packs many image, video and audio tools into one free MIT app, with signed desktop installers. The main catch is that face restoration needs a manual model file despite the bundled wording on the website, and speed on the CPU is unmeasured. It suits people who want one offline toolbox and can add a file by hand; anyone who only upscales images may prefer a narrower tool."
+        "content": "NextGenUp packs image, video and audio tools into one free MIT app with signed desktop installers, and it suits people who want one offline toolbox. For face restoration on desktop, add the GFPGAN model file by hand. If you only upscale images, a narrower tool may be enough."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — product claims and platform list, read 25 December 2026.",
-          "[README](https://github.com/riponcm/nextgenUp) — features, models and requirements, read 25 December 2026.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — release notes, signing and assets, 31 October 2026.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — product claims and platform list, read 1 January 2027.",
+          "[README](https://github.com/riponcm/nextgenUp) — features, models and requirements, read 1 January 2027.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — release notes and files, 26 December 2026.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — the statement that GFPGAN is not bundled.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — the default network address of the web mode.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — what the Android app does with data.",
@@ -353,8 +391,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "NextGenUp Review: Free Local AI Upscaler and Media Tools",
-      "description": "NextGenUp is a free MIT upscaler for desktop and Android, but its desktop installer leaves out the face restoration model. Check that before installing.",
+      "headline": "NextGenUp Review: Free 4K Video Upscaling on Your Device",
+      "description": "NextGenUp is a free MIT app that upscales images to 8K and video to 4K on your own computer, with vocal, noise and photo tools. Setup and requirements.",
       "url": "https://www.promptquorum.com/power-local-llm/nextgenup-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -406,18 +444,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "NextGenUp Review: Kostenloser Upscaler mit lokaler KI",
-    "seoTitle": "NextGenUp Gesichter: Das Modell müssen Sie selbst ergänzen",
-    "intro": "NextGenUp ist ein kostenloser Upscaler und Medienwerkzeugkasten unter MIT-Lizenz von matily.org für Windows, macOS, Linux und Android, der laut Entwickler Dateien auf dem eigenen Gerät verarbeitet. Neueste Version: 1.3.0 vom 31. Oktober 2026. Dieser Test gibt Website, Repository und Store-Eintrag wieder; PromptQuorum hat NextGenUp nicht installiert oder getestet.",
-    "metaDescription": "NextGenUp ist ein kostenloser MIT-Upscaler für Desktop und Android, doch dem Desktop-Installer fehlt das Modell zur Gesichtsrestaurierung. Prüfen.",
-    "twitterDescription": "NextGenUp ist ein kostenloser MIT-Upscaler für Desktop und Android, doch dem Desktop-Installer fehlt das Modell zur Gesichtsrestaurierung. Prüfen.",
+    "title": "NextGenUp Review: Gratis 4K-Upscaling auf Ihrem Gerät",
+    "seoTitle": "NextGenUp Review: Gratis 4K-Upscaling auf Ihrem Gerät",
+    "intro": "NextGenUp ist ein kostenloser Upscaler und Medienwerkzeugkasten unter MIT-Lizenz von matily.org für Windows, macOS, Linux und Android, der laut Entwickler Dateien auf dem eigenen Gerät verarbeitet. Neueste Version: 1.4.1 vom 26. Dezember 2026.",
+    "metaDescription": "NextGenUp ist eine kostenlose MIT-App, die Bilder auf 8K und Videos auf 4K auf dem eigenen Rechner skaliert, mit Vocal-, Rausch- und Fototools.",
+    "twitterDescription": "NextGenUp Review: kostenloses 4K-Upscaling, Fotobereinigung und Stimmtrennung auf dem eigenen Gerät.",
     "audience": "Alle, die Fotos, Videos und Ton auf dem eigenen Rechner oder Handy verbessern und vorher die Grenzen kennen möchten.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -431,18 +469,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "lokaler video upscaler 4k",
       "topaz alternative kostenlos"
     ],
-    "leadAnswerBlock": "**NextGenUp ist ein kostenloser lokaler KI-Upscaler, dessen Desktop-Installer das Modell zur Gesichtsrestaurierung nicht enthält.** Die Website nennt GFPGAN mitgeliefert, laut Build-Datei fügen Sie das rund 340 MB große Modell selbst hinzu.",
+    "leadAnswerBlock": "**NextGenUp ist eine kostenlose App, die laut Entwickler Bilder auf 8K und Videos auf 4K auf dem eigenen Rechner hochskaliert.** Dasselbe Fenster entfernt Hintergründe, koloriert alte Fotos und trennt Gesang von Songs.",
     "quickAnswerTop": {
       "de": {
-        "question": "Stellt NextGenUp direkt nach der Installation Gesichter wieder her?",
-        "answer": "Nicht in der Desktop-App. Die Build-Datei lässt das GFPGAN-Modell von rund 340 MB weg, und laut README gehört GFPGANv1.4.onnx in den Ordner models in den App-Daten.",
+        "question": "Was kann NextGenUp auf dem eigenen Rechner?",
+        "answer": "Laut Entwickler skaliert es Bilder lokal auf 8K und Videos auf 4K und bereinigt Fotos und Audio. Für die Gesichtsrestaurierung am Desktop legen Sie eine Modelldatei selbst ab.",
         "bullets": [
           "Kostenlos unter MIT, ohne Konto.",
           "Bilder laut Entwickler bis 8K, Videos bis 4K.",
           "Einige Modelle werden beim ersten Gebrauch einmal geladen.",
           "Noch keine App für iPhone oder iPad."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -467,16 +505,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "NextGenUp einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Unterstützung für lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Von den Quellen bestätigte Funktionen",
         "anchor": "key-features"
       },
       {
         "label": "Datenfluss und Datenschutz",
         "anchor": "privacy"
-      },
-      {
-        "label": "Was wir nicht überprüfen konnten",
-        "anchor": "not-verified"
       },
       {
         "label": "Wettbewerber und Alternativen",
@@ -515,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version 1.3.0, veröffentlicht am 31. Oktober 2026.",
+          "Version 1.4.1, veröffentlicht am 26. Dezember 2026.",
           "Lizenz: MIT; das mitgelieferte FFmpeg behält seine GPL-Lizenz.",
           "Desktop-Installer für Windows, macOS und Linux sowie eine Android-App bei Google Play.",
           "Laut Release-Notizen sind die Installer für Windows und Mac code-signiert und die Mac-Apps notarisiert.",
@@ -524,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Alle Angaben stammen von Website, Repository und Store-Eintrag, gelesen am 25. Dezember 2026. PromptQuorum hat die App nicht installiert, ausgeführt oder gemessen."
+            "text": "Grundlage sind Website, Repository und Store-Eintrag, gelesen am 1. Januar 2027. Von PromptQuorum nicht selbst ausprobiert."
           }
         ]
       },
@@ -539,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Netzwerk: Der selbst gehostete Web-Modus lauscht standardmäßig auf allen Netzwerkschnittstellen, und im Code fanden wir keine Passwort- oder Login-Option.",
           "Alternativen: [Upscayl](/de/power-local-llm/upscayl-review), [LocalSR](/de/power-local-llm/localsr-review) oder [chaiNNer](/de/power-local-llm/chainner-review), alle kostenlos und Open Source."
         ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat NextGenUp nicht installiert oder getestet."
+        "note": "Gelesen am 1. Januar 2027."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -570,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Details": "[AppImage oder Fedora-rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "Details": "[AppImage, .deb oder Fedora-rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "Option": "Android",
@@ -588,8 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Option": "Quellcode",
             "Details": "[GitHub-Repository](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "Die Website nennt auch ein .deb-Paket, doch die Dateien zur Version 1.3.0 enthalten AppImage und Fedora-rpm, aber kein .deb."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -624,11 +673,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "NextGenUp einrichten",
+        "content": [
+          "**Vom Download zum ersten Ergebnis:**"
+        ],
+        "numberedItems": [
+          "Den Installer für Ihr System von der [Release-Seite](https://github.com/riponcm/nextgenUp/releases/latest) laden.",
+          "Windows: Setup-EXE ausführen; SmartScreen kann noch warnen. Mac: DMG für Apple Silicon oder Intel wählen und beim ersten Start auf Öffnen klicken.",
+          "Linux: AppImage mit `chmod +x` ausführbar machen oder .deb bzw. rpm nutzen.",
+          "Werkzeug öffnen, Datei hineinziehen, Aktion starten; ein fehlendes Modell wird einmal geladen.",
+          "Für Gesichtsrestaurierung am Desktop `GFPGANv1.4.onnx` in den Ordner `models/` der App-Daten legen."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung für lokale Modelle",
+        "items": [
+          "**Mitgeliefert:** Real-ESRGAN (rund 5 MB) und der Gesichtsdetektor YuNet.",
+          "**Beim ersten Einsatz geladen:** etwa BiRefNet-lite (rund 224 MB) für Hintergründe, LaMa (rund 208 MB) zum Entfernen und Kim Vocal 2 (rund 67 MB) für Gesang.",
+          "**Selbst hinzufügen:** GFPGAN v1.4 (rund 340 MB) für Gesichter."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Altes Video auf 4K bringen**, im Modus Basic (FFmpeg) oder Pro (Real-ESRGAN, Bild für Bild).",
+          "**Familienfoto restaurieren:** kolorieren, Gesichter restaurieren und verbessern in einem Durchgang.",
+          "**Karaoke-Spur erzeugen** mit dem Vocal Remover.",
+          "**Einen Ordner** mit Bildern verarbeiten und als Zip exportieren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Gesichtsrestaurierung sofort erwarten:** Am Desktop fehlt die Modelldatei, bis Sie sie ablegen.",
+          "**Web-App im gemeinsamen Netz starten.** Aus dem Quellcode lauscht sie standardmäßig auf allen Schnittstellen; `NEXTGENUP_HOST=127.0.0.1` beschränkt sie auf Ihren Rechner.",
+          "**Bei einer alten Mac-Version bleiben.** Laut [README](https://github.com/riponcm/nextgenUp#readme) hatten Versionen bis 1.2.1 Startprobleme auf Apple Silicon; nutzen Sie ein aktuelles Release.",
+          "**Hohes Tempo nur mit Prozessor erwarten:** Die serverseitigen Modelle laufen hier auf der CPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
         "content": [
-          "**Diese Funktionen beschreibt der Entwickler; keine wurde hier getestet.**"
+          "**Diese Funktionen beschreibt der Entwickler.**"
         ],
         "items": [
           "**Bild-Upscaling** in vier Modi (Quick, Quality, Enhance, Ultra) bis 8K.",
@@ -645,22 +737,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Laut Entwickler werden Dateien lokal verarbeitet, am Desktop ohne Telemetrie oder Analyse.** Die [Android-Datenschutzrichtlinie](https://matily.org/nextgenup/privacy-policy-android), Stand 11. November 2026, gibt an, dass die App keine Daten erhebt.",
           "Beschriebener Netzwerkverkehr: Modell-Downloads von GitHub oder Hugging Face und die Update-Prüfung der Desktop-App beim Start. Im App-Datenordner verbliebene Dateien werden nach 24 Stunden entfernt."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Dies sind Angaben des Entwicklers. PromptQuorum hat weder den Netzwerkverkehr geprüft noch den Code auditiert."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "Was wir nicht überprüfen konnten",
-        "items": [
-          "**Tempo und Ergebnisqualität.** Ein unabhängiger Benchmark wurde nicht gefunden, PromptQuorum hat keinen durchgeführt.",
-          "**Einrichtung der Gesichtsrestaurierung.** Wir haben nicht geprüft, woher die Modelldatei kommt oder ob der Schritt funktioniert.",
-          "**Offline-Verhalten.** Nach dem ersten Modell-Download nicht getestet.",
-          "**Rechtlicher Betreiber.** Weder Firmenanschrift noch Impressum gefunden."
         ]
       },
       "vsAlternatives": {
@@ -693,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Knotenbasierte Bildverarbeitung für eigene Abläufe"
           }
         ],
-        "note": "Prüfen Sie die Projektseiten auf aktuelle Angaben; keines wurde im Test mit NextGenUp verglichen."
+        "note": "Prüfen Sie die Projektseiten auf aktuelle Angaben."
       },
       "faq": {
         "id": "faq",
@@ -716,15 +792,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "NextGenUp bündelt viele Bild-, Video- und Audiowerkzeuge in einer kostenlosen MIT-App mit signierten Desktop-Installern. Der wichtigste Haken: Die Gesichtsrestaurierung braucht trotz der Website-Formulierung eine von Hand ergänzte Modelldatei, und das CPU-Tempo ist nicht gemessen. Geeignet für alle, die einen Offline-Werkzeugkasten wollen und eine Datei selbst einfügen können; wer nur Bilder vergrößert, greift eher zu einem schlankeren Werkzeug."
+        "content": "NextGenUp bündelt Bild-, Video- und Audiowerkzeuge in einer kostenlosen MIT-App mit signierten Desktop-Installern und passt zu allen, die einen Offline-Werkzeugkasten wollen. Für Gesichtsrestaurierung am Desktop legen Sie die GFPGAN-Modelldatei selbst ab. Wer nur Bilder skaliert, kommt mit einem schlankeren Werkzeug aus."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — Produktangaben und Plattformen, gelesen am 25. Dezember 2026.",
-          "[README](https://github.com/riponcm/nextgenUp) — Funktionen, Modelle und Voraussetzungen, gelesen am 25. Dezember 2026.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — Release-Notizen, Signierung und Dateien, 31. Oktober 2026.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — Produktangaben und Plattformen, gelesen am 1. Januar 2027.",
+          "[README](https://github.com/riponcm/nextgenUp) — Funktionen, Modelle und Voraussetzungen, gelesen am 1. Januar 2027.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — Release-Notizen und Dateien, 26. Dezember 2026.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — Aussage, dass GFPGAN nicht mitgeliefert wird.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — Standard-Netzwerkadresse des Web-Modus.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — Umgang der Android-App mit Daten.",
@@ -743,18 +819,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Test de NextGenUp : agrandisseur gratuit à IA locale",
-    "seoTitle": "NextGenUp et les visages : un modèle à ajouter soi-même",
-    "intro": "NextGenUp est un outil gratuit sous licence MIT, publié sur matily.org, pour agrandir et traiter des médias sous Windows, macOS, Linux et Android ; selon l’auteur, les fichiers sont traités sur l’appareil. Dernière version : 1.3.0 du 31 octobre 2026. Ce test reprend le site officiel, le dépôt et la fiche de la boutique ; PromptQuorum n’a ni installé ni testé NextGenUp.",
-    "metaDescription": "NextGenUp est un outil d’agrandissement gratuit sous licence MIT, mais l’installateur de bureau n’inclut pas le modèle de restauration des visages.",
-    "twitterDescription": "NextGenUp est un outil d’agrandissement gratuit sous licence MIT, mais l’installateur de bureau n’inclut pas le modèle de restauration des visages.",
+    "title": "NextGenUp Review : vidéo 4K gratuite sur votre appareil",
+    "seoTitle": "NextGenUp Review : vidéo 4K gratuite sur votre appareil",
+    "intro": "NextGenUp est un agrandisseur et une boîte à outils médias gratuits sous licence MIT, de matily.org, pour Windows, macOS, Linux et Android, qui selon l’auteur traite les fichiers sur votre appareil. Dernière version : 1.4.1, le 26 décembre 2026.",
+    "metaDescription": "NextGenUp est une appli MIT gratuite qui agrandit les images en 8K et les vidéos en 4K sur votre ordinateur, avec des outils voix, bruit et photo.",
+    "twitterDescription": "NextGenUp Review : agrandissement 4K gratuit, retouche photo et séparation des voix sur votre appareil.",
     "audience": "Les personnes qui veulent agrandir ou nettoyer photos, vidéos et sons sur leur ordinateur ou leur téléphone et en connaître d’abord les limites.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -768,18 +844,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "agrandir vidéo 4k en local",
       "alternative gratuite à topaz"
     ],
-    "leadAnswerBlock": "**NextGenUp est un agrandisseur gratuit à IA locale dont l’installateur de bureau ne contient pas le modèle de restauration des visages.** Le site dit GFPGAN intégré, mais le fichier de build indique que vous ajoutez vous-même ce modèle d’environ 340 Mo.",
+    "leadAnswerBlock": "**NextGenUp est une appli gratuite qui, selon l’auteur, agrandit les images en 8K et les vidéos en 4K sur votre ordinateur.** La même fenêtre supprime les arrière-plans, colorise les vieilles photos et sépare la voix des morceaux.",
     "quickAnswerTop": {
       "fr": {
-        "question": "NextGenUp restaure-t-il les visages dès l’installation ?",
-        "answer": "Pas dans l’application de bureau. Le fichier de build exclut le modèle GFPGAN d’environ 340 Mo, et le README demande de placer GFPGANv1.4.onnx dans le dossier models des données de l’application.",
+        "question": "Que fait NextGenUp sur votre ordinateur ?",
+        "answer": "Selon l’auteur, il agrandit localement les images en 8K et les vidéos en 4K et nettoie photos et audio. Sur ordinateur, la restauration des visages demande un fichier de modèle à ajouter vous-même.",
         "bullets": [
           "Gratuit sous licence MIT, sans compte.",
           "Images jusqu’à 8K et vidéo jusqu’à 4K, selon l’auteur.",
           "Certains modèles se téléchargent au premier usage.",
           "Pas encore d’application iPhone ou iPad."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -804,16 +880,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Installer NextGenUp",
+        "anchor": "setup"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
       },
       {
         "label": "Flux de données et confidentialité",
         "anchor": "privacy"
-      },
-      {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "not-verified"
       },
       {
         "label": "Concurrents et alternatives",
@@ -852,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version 1.3.0, publiée le 31 octobre 2026.",
+          "Version 1.4.1, publiée le 26 décembre 2026.",
           "Licence : MIT ; FFmpeg, fourni avec, garde sa licence GPL.",
           "Installateurs pour Windows, macOS et Linux, et application Android sur Google Play.",
           "Selon les notes de version, les installateurs Windows et Mac sont signés et les applications Mac notariées.",
@@ -861,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Tout provient du site, du dépôt et de la fiche de la boutique, lus le 25 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’application."
+            "text": "D’après le site, le dépôt et la fiche du store, lus le 1er janvier 2027. Non testé en pratique par PromptQuorum."
           }
         ]
       },
@@ -876,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Réseau : le mode web auto-hébergé écoute par défaut sur toutes les interfaces réseau, et nous n’avons trouvé dans le code aucune option de mot de passe ou de connexion.",
           "Alternatives : [Upscayl](/fr/power-local-llm/upscayl-review), [LocalSR](/fr/power-local-llm/localsr-review) ou [chaiNNer](/fr/power-local-llm/chainner-review), tous gratuits et libres."
         ],
-        "note": "Lu le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé NextGenUp."
+        "note": "Lu le 1er janvier 2027."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -907,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Linux",
-            "Détails": "[AppImage ou rpm Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "Détails": "[AppImage, .deb ou rpm Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "Option": "Android",
@@ -925,8 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Option": "Code source",
             "Détails": "[Dépôt GitHub](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "Le site cite aussi un paquet .deb, mais les fichiers de la version 1.3.0 comprennent un AppImage et un rpm Fedora, sans .deb."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -961,11 +1048,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer NextGenUp",
+        "content": [
+          "**Du téléchargement au premier résultat :**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installateur de votre système sur la [page des versions](https://github.com/riponcm/nextgenUp/releases/latest).",
+          "Windows : lancez l’EXE ; SmartScreen peut encore avertir. Mac : choisissez le DMG Apple silicon ou Intel et cliquez sur Ouvrir au premier lancement.",
+          "Linux : rendez l’AppImage exécutable avec `chmod +x`, ou utilisez le .deb ou le rpm.",
+          "Ouvrez un outil, déposez un fichier et lancez ; un modèle manquant se télécharge une fois.",
+          "Pour les visages sur ordinateur, placez `GFPGANv1.4.onnx` dans le dossier `models/` des données de l’appli."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "items": [
+          "**Fournis :** Real-ESRGAN (environ 5 Mo) et le détecteur de visages YuNet.",
+          "**Téléchargés au premier usage :** par exemple BiRefNet-lite (environ 224 Mo) pour les fonds, LaMa (environ 208 Mo) pour effacer et Kim Vocal 2 (environ 67 Mo) pour la voix.",
+          "**À ajouter vous-même :** GFPGAN v1.4 (environ 340 Mo) pour les visages."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "**Passer une vieille vidéo en 4K** en mode Basic (FFmpeg) ou Pro (Real-ESRGAN, image par image).",
+          "**Restaurer une photo de famille :** colorisation, visages et amélioration en un passage.",
+          "**Créer une piste karaoké** avec la suppression de voix.",
+          "**Traiter un dossier** d’images et l’exporter en zip."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Attendre la restauration des visages d’emblée :** sur ordinateur, le fichier manque tant que vous ne l’ajoutez pas.",
+          "**Lancer l’appli web sur un réseau partagé.** Depuis les sources elle écoute sur toutes les interfaces ; `NEXTGENUP_HOST=127.0.0.1` la limite à votre machine.",
+          "**Rester sur une vieille version Mac.** Selon le [README](https://github.com/riponcm/nextgenUp#readme), les versions jusqu’à 1.2.1 avaient des problèmes de démarrage sur Apple silicon ; prenez une version récente.",
+          "**Attendre de la vitesse avec le seul processeur :** les modèles côté serveur tournent ici sur le CPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Ces fonctions sont décrites par l’auteur ; aucune n’a été testée ici.**"
+          "**Voici les fonctions décrites par l’auteur.**"
         ],
         "items": [
           "**Agrandissement d’images** en quatre modes (Quick, Quality, Enhance, Ultra) jusqu’à 8K.",
@@ -982,22 +1112,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Selon l’auteur, les fichiers sont traités en local, sans télémétrie ni analyse sur ordinateur.** La [politique Android](https://matily.org/nextgenup/privacy-policy-android), mise à jour le 11 novembre 2026, indique que l’application ne collecte aucune donnée.",
           "Trafic réseau décrit par les sources : téléchargement des modèles depuis GitHub ou Hugging Face et recherche de mise à jour au lancement. Les fichiers restés dans les données de l’application sont supprimés après 24 heures."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Il s’agit des déclarations de l’auteur. PromptQuorum n’a ni inspecté le trafic réseau ni audité le code."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Vitesse et qualité.** Aucun test indépendant trouvé, et PromptQuorum n’en a fait aucun.",
-          "**Mise en place de la restauration des visages.** Nous n’avons pas vérifié où obtenir le fichier ni si l’étape fonctionne.",
-          "**Fonctionnement hors ligne.** Non testé après le premier téléchargement.",
-          "**Responsable légal.** Ni adresse d’entreprise ni mentions légales trouvées."
         ]
       },
       "vsAlternatives": {
@@ -1030,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Traitement d’images par nœuds pour créer ses propres chaînes"
           }
         ],
-        "note": "Consultez la page de chaque projet pour les informations à jour ; aucun n’a été comparé à NextGenUp par un test."
+        "note": "Consultez la page de chaque projet pour les informations à jour."
       },
       "faq": {
         "id": "faq",
@@ -1053,15 +1167,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "NextGenUp réunit beaucoup d’outils image, vidéo et audio dans une application MIT gratuite, avec des installateurs signés. Le principal écueil : la restauration des visages demande un fichier de modèle ajouté à la main malgré la mention « intégré » du site, et la vitesse sur processeur n’est pas mesurée. Elle convient à qui veut une boîte à outils hors ligne et sait ajouter un fichier ; pour agrandir seulement des images, un outil plus ciblé peut suffire."
+        "content": "NextGenUp réunit des outils image, vidéo et audio dans une appli MIT gratuite aux installateurs signés ; il convient à qui veut une seule boîte à outils hors ligne. Pour restaurer les visages sur ordinateur, ajoutez vous-même le fichier GFPGAN. Si vous n’agrandissez que des images, un outil plus ciblé peut suffire."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — affirmations et plateformes, lues le 25 décembre 2026.",
-          "[README](https://github.com/riponcm/nextgenUp) — fonctions, modèles et configuration, lus le 25 décembre 2026.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — notes de version, signature et fichiers, 31 octobre 2026.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — affirmations et plateformes, lues le 1er janvier 2027.",
+          "[README](https://github.com/riponcm/nextgenUp) — fonctions, modèles et configuration, lus le 1er janvier 2027.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — notes de version et fichiers, 26 décembre 2026.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — la mention que GFPGAN n’est pas inclus.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — l’adresse réseau par défaut du mode web.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — l’usage des données par l’application Android.",
@@ -1080,18 +1194,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Análisis de NextGenUp: ampliador gratuito con IA local",
-    "seoTitle": "NextGenUp y las caras: el modelo que debes añadir tú",
-    "intro": "NextGenUp es un ampliador y conjunto de herramientas multimedia gratuito con licencia MIT, de matily.org, para Windows, macOS, Linux y Android; según su autor, procesa los archivos en el propio dispositivo. Última versión: 1.3.0 del 31 de octubre de 2026. Este análisis recoge la web oficial, el repositorio y la ficha de la tienda; PromptQuorum no ha instalado ni probado NextGenUp.",
-    "metaDescription": "NextGenUp es un ampliador gratuito con licencia MIT para escritorio y Android, pero el instalador de escritorio no trae el modelo para restaurar caras.",
-    "twitterDescription": "NextGenUp es un ampliador gratuito con licencia MIT para escritorio y Android, pero el instalador de escritorio no trae el modelo para restaurar caras.",
+    "title": "NextGenUp Review: vídeo 4K gratis en tu dispositivo",
+    "seoTitle": "NextGenUp Review: vídeo 4K gratis en tu dispositivo",
+    "intro": "NextGenUp es un ampliador y kit multimedia gratuito con licencia MIT, de matily.org, para Windows, macOS, Linux y Android, que según el autor procesa los archivos en tu dispositivo. Última versión: 1.4.1, del 26 de diciembre de 2026.",
+    "metaDescription": "NextGenUp es una app MIT gratuita que amplía imágenes a 8K y vídeos a 4K en tu ordenador, con herramientas de voz, ruido y fotos.",
+    "twitterDescription": "NextGenUp Review: ampliación 4K gratuita, limpieza de fotos y separación de voz en tu dispositivo.",
     "audience": "Personas que quieren ampliar o limpiar fotos, vídeo y audio en su ordenador o móvil y conocer antes los límites.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1105,18 +1219,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "ampliar vídeo a 4k en local",
       "alternativa gratis a topaz"
     ],
-    "leadAnswerBlock": "**NextGenUp es un ampliador gratuito con IA local cuyo instalador de escritorio no incluye el modelo para restaurar caras.** La web dice que GFPGAN viene incluido, pero el archivo de compilación indica que añades tú el modelo de unos 340 MB.",
+    "leadAnswerBlock": "**NextGenUp es una app gratuita que, según su autor, amplía imágenes a 8K y vídeos a 4K en tu propio ordenador.** La misma ventana quita fondos, colorea fotos antiguas y separa la voz de las canciones.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Restaura NextGenUp las caras nada más instalarlo?",
-        "answer": "No en la aplicación de escritorio. El archivo de compilación deja fuera el modelo GFPGAN de unos 340 MB, y el README pide colocar GFPGANv1.4.onnx en la carpeta models de los datos de la aplicación.",
+        "question": "¿Qué puede hacer NextGenUp en tu ordenador?",
+        "answer": "Según el autor, amplía imágenes a 8K y vídeos a 4K en local y limpia fotos y audio. En escritorio, restaurar caras requiere un archivo de modelo que añades tú.",
         "bullets": [
           "Gratis con licencia MIT, sin cuenta.",
           "Imágenes hasta 8K y vídeo hasta 4K, según el autor.",
           "Algunos modelos se descargan al primer uso.",
           "Aún no hay app para iPhone ni iPad."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1141,16 +1255,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Cómo instalar NextGenUp",
+        "anchor": "setup"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
       },
       {
         "label": "Flujo de datos y privacidad",
         "anchor": "privacy"
-      },
-      {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "not-verified"
       },
       {
         "label": "Competidores y alternativas",
@@ -1189,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión 1.3.0, publicada el 31 de octubre de 2026.",
+          "Versión 1.4.1, publicada el 26 de diciembre de 2026.",
           "Licencia: MIT; el FFmpeg incluido conserva su licencia GPL.",
           "Instaladores para Windows, macOS y Linux, y app para Android en Google Play.",
           "Según las notas de la versión, los instaladores de Windows y Mac están firmados y las apps de Mac notarizadas.",
@@ -1198,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Todo procede de la web, el repositorio y la ficha de la tienda, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la aplicación."
+            "text": "Basado en la web, el repositorio y la ficha de la tienda, leídos el 1 de enero de 2027. PromptQuorum no lo ha probado en la práctica."
           }
         ]
       },
@@ -1213,7 +1339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Red: el modo web autoalojado escucha por defecto en todas las interfaces de red, y no encontramos en su código ninguna opción de contraseña o inicio de sesión.",
           "Alternativas: [Upscayl](/es/power-local-llm/upscayl-review), [LocalSR](/es/power-local-llm/localsr-review) o [chaiNNer](/es/power-local-llm/chainner-review), todos gratuitos y de código abierto."
         ],
-        "note": "Leído el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado NextGenUp."
+        "note": "Leído el 1 de enero de 2027."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -1244,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Linux",
-            "Detalles": "[AppImage o rpm de Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "Detalles": "[AppImage, .deb o rpm de Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "Opción": "Android",
@@ -1262,8 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Opción": "Código fuente",
             "Detalles": "[Repositorio de GitHub](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "La web también menciona un paquete .deb, pero los archivos de la versión 1.3.0 incluyen un AppImage y un rpm de Fedora, sin .deb."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1298,11 +1423,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar NextGenUp",
+        "content": [
+          "**De la descarga al primer resultado:**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de tu sistema en la [página de versiones](https://github.com/riponcm/nextgenUp/releases/latest).",
+          "Windows: ejecuta el EXE; SmartScreen aún puede avisar. Mac: elige el DMG de Apple silicon o Intel y pulsa Abrir en el primer arranque.",
+          "Linux: da permisos al AppImage con `chmod +x`, o usa el .deb o el rpm.",
+          "Abre una herramienta, suelta un archivo y ejecuta; un modelo que falte se descarga una vez.",
+          "Para caras en escritorio, coloca `GFPGANv1.4.onnx` en la carpeta `models/` de datos de la app."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "items": [
+          "**Incluidos:** Real-ESRGAN (unos 5 MB) y el detector de caras YuNet.",
+          "**Se descargan al usarlos:** por ejemplo BiRefNet-lite (unos 224 MB) para fondos, LaMa (unos 208 MB) para borrar y Kim Vocal 2 (unos 67 MB) para voz.",
+          "**Añadido a mano:** GFPGAN v1.4 (unos 340 MB) para caras."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Pasar un vídeo antiguo a 4K** en modo Basic (FFmpeg) o Pro (Real-ESRGAN, fotograma a fotograma).",
+          "**Restaurar una foto familiar:** colorear, restaurar caras y mejorar en una pasada.",
+          "**Crear una pista de karaoke** con el eliminador de voz.",
+          "**Procesar una carpeta** de imágenes y exportarla en zip."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Esperar la restauración de caras desde el principio:** en escritorio falta el archivo hasta que lo añades.",
+          "**Arrancar la app web en una red compartida.** Desde el código escucha en todas las interfaces; `NEXTGENUP_HOST=127.0.0.1` la limita a tu equipo.",
+          "**Seguir con una versión antigua en Mac.** Según el [README](https://github.com/riponcm/nextgenUp#readme), las versiones hasta 1.2.1 tenían problemas de arranque en Apple silicon; usa una reciente.",
+          "**Esperar mucha velocidad solo con el procesador:** aquí los modelos del servidor se ejecutan en la CPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**El autor describe estas funciones; ninguna se ha probado aquí.**"
+          "**Estas son las funciones que describe el autor.**"
         ],
         "items": [
           "**Ampliación de imágenes** en cuatro modos (Quick, Quality, Enhance, Ultra) hasta 8K.",
@@ -1319,22 +1487,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Según el autor, los archivos se procesan en local, sin telemetría ni analítica en el ordenador.** La [política de Android](https://matily.org/nextgenup/privacy-policy-android), actualizada el 11 de noviembre de 2026, indica que la app no recoge datos.",
           "Tráfico de red que describen las fuentes: descarga de modelos desde GitHub o Hugging Face y comprobación de actualizaciones al arrancar. Los archivos que quedan en los datos de la app se eliminan a las 24 horas."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Son declaraciones del autor. PromptQuorum no ha inspeccionado el tráfico de red ni auditado el código."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Velocidad y calidad.** No se halló ninguna prueba independiente y PromptQuorum no hizo ninguna.",
-          "**Preparación de la restauración de caras.** No comprobamos dónde obtener el archivo ni si el paso funciona.",
-          "**Uso sin conexión.** No probado tras la primera descarga.",
-          "**Responsable legal.** No se encontró dirección de empresa ni aviso legal."
         ]
       },
       "vsAlternatives": {
@@ -1367,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia clave": "Procesado de imágenes por nodos para crear tus propios flujos"
           }
         ],
-        "note": "Consulta la página de cada proyecto para datos actuales; ninguno se comparó con NextGenUp en una prueba."
+        "note": "Consulta la página de cada proyecto para datos actuales."
       },
       "faq": {
         "id": "faq",
@@ -1390,15 +1542,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "NextGenUp reúne muchas herramientas de imagen, vídeo y audio en una app MIT gratuita con instaladores firmados. El principal inconveniente es que restaurar caras exige añadir a mano un archivo de modelo pese a que la web lo da por incluido, y la velocidad con CPU no está medida. Encaja con quien quiere un conjunto sin conexión y puede añadir un archivo; si solo amplías imágenes, una herramienta más concreta puede bastar."
+        "content": "NextGenUp reúne herramientas de imagen, vídeo y audio en una app MIT gratuita con instaladores firmados, y encaja con quien quiere una sola caja de herramientas sin conexión. Para restaurar caras en escritorio, añade tú el archivo GFPGAN. Si solo amplías imágenes, puede bastar una herramienta más concreta."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — afirmaciones y plataformas, leídas el 25 de diciembre de 2026.",
-          "[README](https://github.com/riponcm/nextgenUp) — funciones, modelos y requisitos, leídos el 25 de diciembre de 2026.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — notas de la versión, firma y archivos, 31 de octubre de 2026.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — afirmaciones y plataformas, leídas el 1 de enero de 2027.",
+          "[README](https://github.com/riponcm/nextgenUp) — funciones, modelos y requisitos, leídos el 1 de enero de 2027.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — notas de la versión y archivos, 26 de diciembre de 2026.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — la indicación de que GFPGAN no se incluye.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — la dirección de red predeterminada del modo web.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — qué hace la app de Android con los datos.",
@@ -1417,18 +1569,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Análise do NextGenUp: ampliador grátis com IA local",
-    "seoTitle": "NextGenUp e rostos: o modelo que você precisa adicionar",
-    "intro": "O NextGenUp é um ampliador e conjunto de ferramentas de mídia gratuito, com licença MIT, do matily.org, para Windows, macOS, Linux e Android; segundo o autor, os arquivos são processados no próprio aparelho. Versão mais recente: 1.3.0, de 31 de outubro de 2026. Esta análise reúne o site oficial, o repositório e a página da loja; o PromptQuorum não instalou nem testou o NextGenUp.",
-    "metaDescription": "O NextGenUp é um ampliador grátis com licença MIT para desktop e Android, mas o instalador de desktop não traz o modelo de restauração de rostos.",
-    "twitterDescription": "O NextGenUp é um ampliador grátis com licença MIT para desktop e Android, mas o instalador de desktop não traz o modelo de restauração de rostos.",
+    "title": "NextGenUp Review: vídeo 4K grátis no seu aparelho",
+    "seoTitle": "NextGenUp Review: vídeo 4K grátis no seu aparelho",
+    "intro": "O NextGenUp é um ampliador e kit de mídia gratuito sob licença MIT, da matily.org, para Windows, macOS, Linux e Android, que segundo o autor processa os arquivos no próprio aparelho. Versão mais recente: 1.4.1, de 26 de dezembro de 2026.",
+    "metaDescription": "O NextGenUp é um app MIT gratuito que amplia imagens para 8K e vídeos para 4K no seu computador, com ferramentas de voz, ruído e fotos.",
+    "twitterDescription": "NextGenUp Review: ampliação 4K grátis, limpeza de fotos e separação de voz no seu aparelho.",
     "audience": "Quem quer ampliar ou limpar fotos, vídeos e áudio no próprio computador ou celular e conhecer antes os limites.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1442,18 +1594,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "aumentar vídeo para 4k local",
       "alternativa grátis ao topaz"
     ],
-    "leadAnswerBlock": "**O NextGenUp é um ampliador grátis com IA local cujo instalador de desktop não inclui o modelo de restauração de rostos.** O site diz que o GFPGAN vem incluído, mas o arquivo de compilação indica que você adiciona o modelo de cerca de 340 MB.",
+    "leadAnswerBlock": "**O NextGenUp é um app gratuito que, segundo o autor, amplia imagens para 8K e vídeos para 4K no seu próprio computador.** A mesma janela remove fundos, colore fotos antigas e separa a voz das músicas.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O NextGenUp restaura rostos logo após a instalação?",
-        "answer": "Não no aplicativo de desktop. O arquivo de compilação deixa de fora o modelo GFPGAN de cerca de 340 MB, e o README pede para colocar GFPGANv1.4.onnx na pasta models dos dados do aplicativo.",
+        "question": "O que o NextGenUp faz no seu computador?",
+        "answer": "Segundo o autor, ele amplia imagens para 8K e vídeos para 4K localmente e limpa fotos e áudio. No desktop, a restauração de rostos exige um arquivo de modelo que você adiciona.",
         "bullets": [
           "Grátis sob licença MIT, sem conta.",
           "Imagens até 8K e vídeo até 4K, segundo o autor.",
           "Alguns modelos são baixados no primeiro uso.",
           "Ainda não há app para iPhone ou iPad."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1478,16 +1630,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Como instalar o NextGenUp",
+        "anchor": "setup"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
       },
       {
         "label": "Fluxo de dados e privacidade",
         "anchor": "privacy"
-      },
-      {
-        "label": "O que não conseguimos verificar",
-        "anchor": "not-verified"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -1526,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão 1.3.0, lançada em 31 de outubro de 2026.",
+          "Versão 1.4.1, publicada em 26 de dezembro de 2026.",
           "Licença: MIT; o FFmpeg incluído mantém sua licença GPL.",
           "Instaladores para Windows, macOS e Linux, além de app para Android no Google Play.",
           "Segundo as notas da versão, os instaladores de Windows e Mac são assinados e os apps de Mac notarizados.",
@@ -1535,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Tudo vem do site, do repositório e da página da loja, lidos em 25 de dezembro de 2026. O PromptQuorum não instalou, executou nem mediu o aplicativo."
+            "text": "Baseado no site, no repositório e na ficha da loja, lidos em 1º de janeiro de 2027. Não testado na prática pela PromptQuorum."
           }
         ]
       },
@@ -1550,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Rede: o modo web auto-hospedado escuta por padrão em todas as interfaces de rede, e não encontramos no código opção de senha ou login.",
           "Alternativas: [Upscayl](/pt/power-local-llm/upscayl-review), [LocalSR](/pt/power-local-llm/localsr-review) ou [chaiNNer](/pt/power-local-llm/chainner-review), todos grátis e de código aberto."
         ],
-        "note": "Lido em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o NextGenUp."
+        "note": "Lido em 1º de janeiro de 2027."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -1581,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Linux",
-            "Detalhes": "[AppImage ou rpm do Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "Detalhes": "[AppImage, .deb ou rpm do Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "Opção": "Android",
@@ -1599,8 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Opção": "Código-fonte",
             "Detalhes": "[Repositório no GitHub](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "O site também cita um pacote .deb, mas os arquivos da versão 1.3.0 trazem um AppImage e um rpm do Fedora, sem .deb."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1635,11 +1798,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o NextGenUp",
+        "content": [
+          "**Do download ao primeiro resultado:**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador do seu sistema na [página de versões](https://github.com/riponcm/nextgenUp/releases/latest).",
+          "Windows: rode o EXE; o SmartScreen ainda pode avisar. Mac: escolha o DMG de Apple silicon ou Intel e clique em Abrir na primeira vez.",
+          "Linux: torne o AppImage executável com `chmod +x`, ou use o .deb ou o rpm.",
+          "Abra uma ferramenta, solte um arquivo e execute; um modelo ausente é baixado uma vez.",
+          "Para rostos no desktop, coloque `GFPGANv1.4.onnx` na pasta `models/` dos dados do app."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "items": [
+          "**Incluídos:** Real-ESRGAN (cerca de 5 MB) e o detector de rostos YuNet.",
+          "**Baixados no primeiro uso:** por exemplo BiRefNet-lite (cerca de 224 MB) para fundos, LaMa (cerca de 208 MB) para apagar e Kim Vocal 2 (cerca de 67 MB) para voz.",
+          "**Adicionado à mão:** GFPGAN v1.4 (cerca de 340 MB) para rostos."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Levar um vídeo antigo a 4K** no modo Basic (FFmpeg) ou Pro (Real-ESRGAN, quadro a quadro).",
+          "**Restaurar uma foto de família:** colorir, restaurar rostos e melhorar de uma vez.",
+          "**Criar uma faixa de karaokê** com o removedor de voz.",
+          "**Processar uma pasta** de imagens e exportar em zip."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar restauração de rostos de imediato:** no desktop falta o arquivo até você adicioná-lo.",
+          "**Abrir o app web em rede compartilhada.** A partir do código ele escuta em todas as interfaces; `NEXTGENUP_HOST=127.0.0.1` limita à sua máquina.",
+          "**Ficar numa versão antiga no Mac.** Segundo o [README](https://github.com/riponcm/nextgenUp#readme), versões até 1.2.1 tinham problemas para iniciar no Apple silicon; use uma recente.",
+          "**Esperar muita velocidade só com o processador:** aqui os modelos do servidor rodam na CPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**O autor descreve estes recursos; nenhum foi testado aqui.**"
+          "**Estas são as funções descritas pelo autor.**"
         ],
         "items": [
           "**Ampliação de imagens** em quatro modos (Quick, Quality, Enhance, Ultra) até 8K.",
@@ -1656,22 +1862,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Segundo o autor, os arquivos são processados localmente, sem telemetria nem análise no computador.** A [política do Android](https://matily.org/nextgenup/privacy-policy-android), atualizada em 11 de novembro de 2026, diz que o app não coleta dados.",
           "Tráfego de rede descrito pelas fontes: download de modelos do GitHub ou Hugging Face e verificação de atualização ao abrir. Arquivos que ficam nos dados do app são removidos após 24 horas."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "São declarações do autor. O PromptQuorum não inspecionou o tráfego de rede nem auditou o código."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Velocidade e qualidade.** Não encontramos teste independente e o PromptQuorum não fez nenhum.",
-          "**Preparação da restauração de rostos.** Não verificamos onde obter o arquivo nem se o passo funciona.",
-          "**Uso offline.** Não testado após o primeiro download.",
-          "**Responsável legal.** Não foi encontrado endereço de empresa nem aviso legal."
         ]
       },
       "vsAlternatives": {
@@ -1704,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Processamento de imagens em nós para montar fluxos próprios"
           }
         ],
-        "note": "Confira a página de cada projeto para dados atuais; nenhum foi comparado ao NextGenUp em teste."
+        "note": "Confira a página de cada projeto para dados atuais."
       },
       "faq": {
         "id": "faq",
@@ -1727,15 +1917,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O NextGenUp reúne muitas ferramentas de imagem, vídeo e áudio em um app MIT gratuito com instaladores assinados. O principal porém é que restaurar rostos exige adicionar à mão um arquivo de modelo, apesar de o site dizer que vem incluído, e a velocidade na CPU não foi medida. Serve a quem quer um conjunto offline e consegue adicionar um arquivo; para só ampliar imagens, uma ferramenta mais focada pode bastar."
+        "content": "O NextGenUp reúne ferramentas de imagem, vídeo e áudio em um app MIT gratuito com instaladores assinados, e serve a quem quer uma única caixa de ferramentas offline. Para restaurar rostos no desktop, adicione o arquivo GFPGAN. Se você só amplia imagens, uma ferramenta mais focada pode bastar."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — afirmações e plataformas, lidas em 25 de dezembro de 2026.",
-          "[README](https://github.com/riponcm/nextgenUp) — recursos, modelos e requisitos, lidos em 25 de dezembro de 2026.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — notas da versão, assinatura e arquivos, 31 de outubro de 2026.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — afirmações e plataformas, lidas em 1º de janeiro de 2027.",
+          "[README](https://github.com/riponcm/nextgenUp) — recursos, modelos e requisitos, lidos em 1º de janeiro de 2027.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — notas da versão e arquivos, 26 de dezembro de 2026.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — a informação de que o GFPGAN não é incluído.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — o endereço de rede padrão do modo web.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — o que o app Android faz com os dados.",
@@ -1754,18 +1944,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "NextGenUpレビュー：無料のローカルAI拡大ツール",
-    "seoTitle": "NextGenUpの顔復元はモデルを自分で追加する必要あり",
-    "intro": "NextGenUpはmatily.orgが公開する、MITライセンスの無料の拡大・メディア処理ツールです。Windows、macOS、Linux、Androidに対応し、開発者はファイルを端末内で処理すると説明しています。最新版は2026年10月31日の1.3.0です。本稿は公式サイト、リポジトリ、ストア掲載情報をまとめたもので、PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "NextGenUpはMITライセンスの無料拡大ツールですが、デスクトップ版のインストーラーには顔復元モデルが含まれていません。導入前に確認してください。",
-    "twitterDescription": "NextGenUpはMITライセンスの無料拡大ツールですが、デスクトップ版のインストーラーには顔復元モデルが含まれていません。導入前に確認してください。",
+    "title": "NextGenUpレビュー：無料で動画を4Kに",
+    "seoTitle": "NextGenUpレビュー：無料で動画を4Kに",
+    "intro": "NextGenUpはmatily.orgの無料・MITライセンスの拡大・メディアツールで、Windows、macOS、Linux、Androidに対応し、開発者によるとファイルは端末内で処理されます。最新版は2026年12月26日のバージョン1.4.1です。",
+    "metaDescription": "NextGenUpは画像を8K、動画を4Kへ自分のパソコンで拡大する無料のMITアプリ。音声分離や写真補正も。導入と要件を解説。",
+    "twitterDescription": "NextGenUpレビュー：端末内で無料の4K拡大、写真補正、ボーカル分離。",
     "audience": "写真・動画・音声を自分のパソコンやスマートフォンで処理したく、先に制約を知りたい人向け。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1779,18 +1969,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "ローカル 動画 4K アップスケール",
       "Topaz 代替 無料"
     ],
-    "leadAnswerBlock": "**NextGenUpは無料のローカルAI拡大ツールですが、デスクトップ版のインストーラーには顔復元モデルが含まれていません。** サイトはGFPGANを同梱と説明していますが、ビルド用ファイルでは約340MBのモデルを利用者が追加する形です。",
+    "leadAnswerBlock": "**NextGenUpは、開発者によると画像を8K、動画を4Kまで自分のパソコンで拡大できる無料アプリです。** 背景除去、白黒写真の着色、曲のボーカル分離も同じ画面で行えます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "NextGenUpはインストール直後から顔を復元できますか。",
-        "answer": "デスクトップ版ではできません。ビルド用ファイルは約340MBのGFPGANモデルを除いており、READMEはGFPGANv1.4.onnxをアプリデータのmodelsフォルダーに置くよう案内しています。",
+        "question": "NextGenUpは自分のパソコンで何ができますか?",
+        "answer": "開発者によると画像を8K、動画を4Kへ端末内で拡大し、写真や音声の補正もできます。デスクトップ版の顔補正にはモデルファイルを自分で追加します。",
         "bullets": [
           "MITライセンスで無料、アカウント不要。",
           "開発者によると画像は8K、動画は4Kまで。",
           "一部のモデルは初回利用時にダウンロード。",
           "iPhone・iPad版はまだありません。"
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1815,16 +2005,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "NextGenUpの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
       },
       {
         "label": "データの流れとプライバシー",
         "anchor": "privacy"
-      },
-      {
-        "label": "確認できなかったこと",
-        "anchor": "not-verified"
       },
       {
         "label": "競合と代替手段",
@@ -1863,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "バージョン1.3.0、2026年10月31日公開。",
+          "バージョン1.4.1、2026年12月26日公開。",
           "ライセンスはMIT。同梱のFFmpegはGPLのまま。",
           "Windows、macOS、Linux用インストーラーとGoogle PlayのAndroidアプリ。",
           "リリースノートによるとWindowsとMacの配布物は署名済みで、Mac版は公証済み。",
@@ -1872,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "内容はすべて2026年12月25日に確認した公式サイト、リポジトリ、ストア掲載情報によります。PromptQuorumは導入、実行、測定をしていません。"
+            "text": "2027年1月1日に読んだ公式サイト、リポジトリ、ストア掲載情報に基づきます。PromptQuorumは実機で試していません。"
           }
         ]
       },
@@ -1887,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ネットワーク：自前で動かすWeb版は既定ですべてのネットワークインターフェースで待ち受け、コードにはパスワードやログインの設定が見当たりませんでした。",
           "代替：[Upscayl](/ja/power-local-llm/upscayl-review)、[LocalSR](/ja/power-local-llm/localsr-review)、[chaiNNer](/ja/power-local-llm/chainner-review)はいずれも無料のオープンソースです。"
         ],
-        "note": "2026年12月25日に確認。PromptQuorumはNextGenUpを導入もテストもしていません。"
+        "note": "2027年1月1日に確認。"
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -1918,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Linux",
-            "内容": "[AppImageまたはFedora用rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "内容": "[AppImage、.deb、Fedora用rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "項目": "Android",
@@ -1936,8 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "項目": "ソースコード",
             "内容": "[GitHubリポジトリ](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "サイトには.debもありますが、1.3.0のリリースにあるのはAppImageとFedora用rpmで、.debはありません。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1972,11 +2173,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "NextGenUpの導入手順",
+        "content": [
+          "**ダウンロードから最初の出力まで。**"
+        ],
+        "numberedItems": [
+          "[リリースページ](https://github.com/riponcm/nextgenUp/releases/latest)から自分のOS用インストーラーを入手。",
+          "WindowsはEXEを実行（SmartScreenが出る場合あり）。MacはApple siliconかIntelのDMGを選び、初回は「開く」をクリック。",
+          "LinuxはAppImageに`chmod +x`を付けるか、.debやrpmを使います。",
+          "ツールを開いてファイルを入れ実行。足りないモデルは一度だけダウンロードされます。",
+          "デスクトップの顔補正は`GFPGANv1.4.onnx`をアプリデータの`models/`に置きます。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "items": [
+          "**同梱：** Real-ESRGAN（約5MB）と顔検出のYuNet。",
+          "**初回利用時に取得：** 背景用BiRefNet-lite（約224MB）、消去用LaMa（約208MB）、ボーカル用Kim Vocal 2（約67MB）など。",
+          "**手動追加：** 顔用GFPGAN v1.4（約340MB）。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**古い動画を4K化。** Basic（FFmpeg）かPro（Real-ESRGANでコマごと）。",
+          "**家族写真の修復。** 着色、顔補正、画質向上を一度に。",
+          "**カラオケ音源を作る。** ボーカル除去を使います。",
+          "**フォルダごと処理**してzipで書き出し。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**顔補正がすぐ使えると思う。** デスクトップ版はモデルを追加するまで使えません。",
+          "**共有ネットワークでWeb版を起動する。** ソース版は既定で全インターフェースを待ち受けます。`NEXTGENUP_HOST=127.0.0.1`で自分の端末に限定。",
+          "**古いMac版を使い続ける。** [README](https://github.com/riponcm/nextgenUp#readme)によると1.2.1以前はApple siliconで起動の問題がありました。最新版を使ってください。",
+          "**CPUだけで高速を期待する。** ここで読んだサーバー側モデルはCPUで動きます。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下は開発者の説明で、当サイトでは未テストです。**"
+          "**開発者が説明している機能は次のとおりです。**"
         ],
         "items": [
           "**画像の拡大：**4モード（Quick、Quality、Enhance、Ultra）で最大8K。",
@@ -1993,22 +2237,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**開発者によるとファイルはローカルで処理され、デスクトップ版にテレメトリや解析はありません。** 2026年11月11日更新の[Android版ポリシー](https://matily.org/nextgenup/privacy-policy-android)はデータを収集しないとしています。",
           "情報源にある通信は、GitHubかHugging Faceからのモデル取得と、デスクトップ版の起動時の更新確認です。アプリデータに残ったファイルは24時間後に削除されます。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "これは開発者の説明です。PromptQuorumは通信の確認もコードの監査もしていません。"
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "確認できなかったこと",
-        "items": [
-          "**速度と画質。**独立した測定は見つからず、当サイトも行っていません。",
-          "**顔復元の準備。**モデルの入手先や手順が動くかは確認していません。",
-          "**オフライン動作。**初回ダウンロード後は未テストです。",
-          "**運営者情報。**会社の住所や特定商取引等の表示は見当たりません。"
         ]
       },
       "vsAlternatives": {
@@ -2041,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "ノードで処理の流れを組む画像処理ツール"
           }
         ],
-        "note": "最新情報は各プロジェクトのページで確認してください。NextGenUpとの比較テストはしていません。"
+        "note": "最新情報は各プロジェクトのページで確認してください。"
       },
       "faq": {
         "id": "faq",
@@ -2064,15 +2292,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "まとめ",
-        "content": "NextGenUpは画像・動画・音声の多くの機能を、署名済みインストーラー付きの無料MITアプリにまとめています。最大の注意点は、サイトの同梱という説明に反して顔復元には手動でモデルを追加する必要があること、そしてCPUでの速度が未測定なことです。オフラインの道具一式がほしくてファイル追加ができる人に向き、画像拡大だけなら専用ツールで足りる場合があります。"
+        "content": "NextGenUpは画像・動画・音声のツールを1つの無料MITアプリにまとめ、署名付きインストーラーを提供します。オフラインの道具箱がほしい人向けです。デスクトップで顔補正を使うにはGFPGANのファイルを追加します。画像拡大だけなら特化ツールで足ります。"
       },
       "sources": {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — 製品の説明と対応環境。2026年12月25日確認。",
-          "[README](https://github.com/riponcm/nextgenUp) — 機能、モデル、要件。2026年12月25日確認。",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — リリースノート、署名、配布物。2026年10月31日。",
+          "[NextGenUp website](https://matily.org/nextgenup/) — 製品の説明と対応環境。2027年1月1日確認。",
+          "[README](https://github.com/riponcm/nextgenUp) — 機能、モデル、要件。2027年1月1日確認。",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — リリースノートと配布物。2026年12月26日。",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — GFPGANを同梱しないという記述。",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — Web版の既定の待ち受けアドレス。",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — Androidアプリのデータの扱い。",
@@ -2091,18 +2319,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "NextGenUp 评测：免费的本地 AI 放大与媒体工具",
-    "seoTitle": "NextGenUp 人脸修复：模型需要你自己添加到电脑",
-    "intro": "NextGenUp 是 matily.org 发布的免费放大与媒体工具箱，采用 MIT 许可，支持 Windows、macOS、Linux 和 Android；作者称文件在本机处理。最新版本为 2026 年 10 月 31 日发布的 1.3.0。本评测依据官网、代码仓库和应用商店页面；PromptQuorum 未安装或测试过 NextGenUp。",
-    "metaDescription": "NextGenUp 是 MIT 许可的免费放大工具，支持电脑和安卓，但桌面版安装包不含人脸修复模型。安装前请先确认这一点，并了解下载与网络设置。",
-    "twitterDescription": "NextGenUp 是 MIT 许可的免费放大工具，支持电脑和安卓，但桌面版安装包不含人脸修复模型。安装前请先确认这一点，并了解下载与网络设置。",
+    "title": "NextGenUp评测：在本机免费放大4K视频",
+    "seoTitle": "NextGenUp评测：在本机免费放大4K视频",
+    "intro": "NextGenUp 是 matily.org 推出的免费、MIT 许可的放大与媒体工具箱，支持 Windows、macOS、Linux 和 Android；开发者称文件在本机处理。最新版本 1.4.1 发布于 2026 年 12 月 26 日。",
+    "metaDescription": "NextGenUp 是免费的 MIT 应用，可在自己的电脑上把图片放大到 8K、视频放大到 4K，并带人声、降噪和照片工具。",
+    "twitterDescription": "NextGenUp评测：本机免费 4K 放大、照片修复和人声分离。",
     "audience": "想在自己的电脑或手机上放大、清理照片、视频和音频，并希望先了解限制的人。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2116,18 +2344,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "本地视频放大 4K",
       "Topaz 免费替代"
     ],
-    "leadAnswerBlock": "**NextGenUp 是免费的本地 AI 放大工具，但桌面版安装包不含人脸修复模型。** 官网称 GFPGAN 已内置，而构建文件显示，约 340 MB 的模型需要用户自行添加。",
+    "leadAnswerBlock": "**开发者称，NextGenUp 是一款免费应用，可在你自己的电脑上把图片放大到 8K、视频放大到 4K。** 同一窗口还能去背景、给老照片上色和分离歌曲人声。",
     "quickAnswerTop": {
       "zh": {
-        "question": "NextGenUp 装好就能修复人脸吗？",
-        "answer": "桌面版不能。构建文件没有打包约 340 MB 的 GFPGAN 模型，README 要求把 GFPGANv1.4.onnx 放进应用数据目录的 models 文件夹。",
+        "question": "NextGenUp 在自己电脑上能做什么?",
+        "answer": "开发者称它在本机把图片放大到 8K、视频放大到 4K，并清理照片和音频。桌面版人脸修复需要你自行放入一个模型文件。",
         "bullets": [
           "MIT 许可，免费，无需账号。",
           "作者称图片最高 8K，视频最高 4K。",
           "部分模型在首次使用时下载。",
           "暂无 iPhone 和 iPad 版。"
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2152,16 +2380,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "安装 NextGenUp",
+        "anchor": "setup"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "来源确认的功能",
         "anchor": "key-features"
       },
       {
         "label": "数据流向与隐私",
         "anchor": "privacy"
-      },
-      {
-        "label": "我们无法核实的内容",
-        "anchor": "not-verified"
       },
       {
         "label": "同类产品与替代方案",
@@ -2200,7 +2440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本 1.3.0，2026 年 10 月 31 日发布。",
+          "版本 1.4.1，2026 年 12 月 26 日发布。",
           "许可证：MIT；附带的 FFmpeg 仍为 GPL。",
           "提供 Windows、macOS、Linux 安装包和 Google Play 上的安卓版。",
           "发布说明称 Windows 和 Mac 安装包已签名，Mac 版已公证。",
@@ -2209,7 +2449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上内容来自官网、代码仓库和商店页面，读取日期为 2026 年 12 月 25 日。PromptQuorum 未安装、运行或测量该应用。"
+            "text": "依据 2027 年 1 月 1 日读取的官网、代码仓库和商店页面。PromptQuorum 未实际上手试用。"
           }
         ]
       },
@@ -2224,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "网络：自托管网页模式默认监听所有网络接口，代码中未发现密码或登录选项。",
           "替代：[Upscayl](/zh/power-local-llm/upscayl-review)、[LocalSR](/zh/power-local-llm/localsr-review) 或 [chaiNNer](/zh/power-local-llm/chainner-review)，均为免费开源软件。"
         ],
-        "note": "读取于 2026 年 12 月 25 日；PromptQuorum 未安装或测试 NextGenUp。"
+        "note": "读取于 2027 年 1 月 1 日。"
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -2255,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Linux",
-            "详情": "[AppImage 或 Fedora rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "详情": "[AppImage、.deb 或 Fedora rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "项目": "Android",
@@ -2273,8 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "项目": "源代码",
             "详情": "[GitHub 仓库](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "官网还提到 .deb 包，但 1.3.0 的发布文件只有 AppImage 和 Fedora rpm，没有 .deb。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2309,11 +2548,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "安装 NextGenUp",
+        "content": [
+          "**从下载到第一个结果：**"
+        ],
+        "numberedItems": [
+          "从[发布页](https://github.com/riponcm/nextgenUp/releases/latest)下载对应系统的安装包。",
+          "Windows：运行 EXE，SmartScreen 仍可能提示。Mac：选 Apple 芯片或 Intel 版 DMG，首次启动点“打开”。",
+          "Linux：用 `chmod +x` 让 AppImage 可执行，或使用 .deb、rpm。",
+          "打开工具、拖入文件、开始处理；缺少的模型会下载一次。",
+          "桌面版人脸修复：把 `GFPGANv1.4.onnx` 放进应用数据的 `models/` 文件夹。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "items": [
+          "**内置：** Real-ESRGAN（约 5 MB）和人脸检测模型 YuNet。",
+          "**首次使用时下载：** 如去背景的 BiRefNet-lite（约 224 MB）、消除用 LaMa（约 208 MB）、人声用 Kim Vocal 2（约 67 MB）。",
+          "**手动添加：** 人脸用 GFPGAN v1.4（约 340 MB）。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**把旧视频放大到 4K：** Basic（FFmpeg）或 Pro（Real-ESRGAN 逐帧）。",
+          "**修复家庭老照片：** 一次完成上色、人脸修复和增强。",
+          "**制作伴奏：** 使用人声消除。",
+          "**批量处理**整个图片文件夹并打包导出。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**以为装好就能修人脸：** 桌面版缺模型文件，需要先添加。",
+          "**在共享网络中启动网页版。** 源码运行默认监听所有网卡；设 `NEXTGENUP_HOST=127.0.0.1` 仅限本机。",
+          "**停留在旧版 Mac 程序。** [README](https://github.com/riponcm/nextgenUp#readme) 称 1.2.1 及以前版本在 Apple 芯片上有启动问题，请用新版。",
+          "**指望只靠处理器就很快：** 这里读到的服务端模型在 CPU 上运行。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源确认的功能",
         "content": [
-          "**以下功能为作者描述，本站均未测试。**"
+          "**以下是开发者描述的功能。**"
         ],
         "items": [
           "**图片放大：**四种模式（Quick、Quality、Enhance、Ultra），最高 8K。",
@@ -2330,22 +2612,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**作者称文件在本地处理，桌面版没有遥测或分析。** 2026 年 11 月 11 日更新的[安卓版政策](https://matily.org/nextgenup/privacy-policy-android)称应用不收集数据。",
           "资料描述的联网行为：从 GitHub 或 Hugging Face 下载模型，以及桌面版启动时检查更新。应用数据目录中遗留的文件会在 24 小时后清理。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "这些是作者的说法。PromptQuorum 未检查应用的网络流量，也未审计代码。"
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "我们无法核实的内容",
-        "items": [
-          "**速度与效果。**未找到独立评测，本站也未做过。",
-          "**人脸修复的设置。**未核实模型从何处获取、该步骤是否可行。",
-          "**离线表现。**首次下载后的情况未测试。",
-          "**运营主体。**未找到公司地址或法律声明。"
         ]
       },
       "vsAlternatives": {
@@ -2378,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "节点式图像处理，可自行搭建流程"
           }
         ],
-        "note": "最新信息请查看各项目页面；本站未将它们与 NextGenUp 做过对比测试。"
+        "note": "最新信息请查看各项目页面。"
       },
       "faq": {
         "id": "faq",
@@ -2401,15 +2667,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "NextGenUp 把众多图片、视频和音频功能集中到一款免费的 MIT 应用中，并提供签名安装包。主要问题是：尽管官网称模型已内置，人脸修复仍需手动添加模型文件，CPU 速度也未经测量。它适合想要离线工具箱、能自行添加文件的人；只需放大图片的人，功能更单一的工具可能就够了。"
+        "content": "NextGenUp 把图片、视频和音频工具装进一个免费的 MIT 应用，并提供签名安装包，适合想要一个离线工具箱的人。桌面版要做人脸修复，请自行放入 GFPGAN 模型文件。只放大图片的话，专用工具可能就够了。"
       },
       "sources": {
         "id": "sources",
         "title": "来源",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — 产品说明与支持平台，读取于 2026 年 12 月 25 日。",
-          "[README](https://github.com/riponcm/nextgenUp) — 功能、模型与要求，读取于 2026 年 12 月 25 日。",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — 发布说明、签名与文件，2026 年 10 月 31 日。",
+          "[NextGenUp website](https://matily.org/nextgenup/) — 产品说明与支持平台，读取于 2027 年 1 月 1 日。",
+          "[README](https://github.com/riponcm/nextgenUp) — 功能、模型与要求，读取于 2027 年 1 月 1 日。",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — 发布说明与文件，2026 年 12 月 26 日。",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — GFPGAN 未打包的说明。",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — 网页模式的默认监听地址。",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — 安卓应用如何处理数据。",
@@ -2428,18 +2694,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "مراجعة NextGenUp: أداة تكبير مجانية بذكاء اصطناعي محلي",
-    "seoTitle": "NextGenUp وترميم الوجوه: نموذج عليك إضافته بنفسك",
-    "intro": "NextGenUp أداة مجانية لتكبير الوسائط ومعالجتها برخصة MIT من matily.org لأنظمة Windows وmacOS وLinux وAndroid، ويقول المطوّر إنها تعالج الملفات على جهازك. أحدث إصدار: 1.3.0 بتاريخ 31 أكتوبر 2026. تنقل هذه المراجعة ما في الموقع الرسمي والمستودع وصفحة المتجر؛ لم يثبّت PromptQuorum الأداة ولم يختبرها.",
-    "metaDescription": "NextGenUp أداة تكبير مجانية برخصة MIT، لكن مثبّت سطح المكتب لا يتضمن نموذج ترميم الوجوه. تحقق من ذلك قبل التثبيت.",
-    "twitterDescription": "NextGenUp أداة تكبير مجانية برخصة MIT، لكن مثبّت سطح المكتب لا يتضمن نموذج ترميم الوجوه. تحقق من ذلك قبل التثبيت.",
+    "title": "مراجعة NextGenUp: تكبير الفيديو إلى 4K مجانًا",
+    "seoTitle": "مراجعة NextGenUp: تكبير الفيديو إلى 4K مجانًا",
+    "intro": "NextGenUp أداة تكبير ووسائط مجانية بترخيص MIT من matily.org لأنظمة Windows وmacOS وLinux وAndroid، وتعالج الملفات على جهازك بحسب المطوّر. أحدث إصدار 1.4.1 بتاريخ 26 ديسمبر 2026.",
+    "metaDescription": "NextGenUp تطبيق MIT مجاني يكبّر الصور إلى 8K والفيديو إلى 4K على حاسوبك، مع أدوات للصوت والضجيج والصور.",
+    "twitterDescription": "مراجعة NextGenUp: تكبير 4K مجاني وتنظيف الصور وفصل الغناء على جهازك.",
     "audience": "من يريد تكبير الصور والفيديو والصوت أو تنظيفها على حاسوبه أو هاتفه ويريد معرفة القيود أولاً.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2453,18 +2719,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "تكبير الفيديو إلى 4K محلياً",
       "بديل مجاني لـ Topaz"
     ],
-    "leadAnswerBlock": "**NextGenUp أداة تكبير مجانية بذكاء اصطناعي محلي لا يتضمن مثبّتها على سطح المكتب نموذج ترميم الوجوه.** يقول الموقع إن GFPGAN مضمّن، بينما يوضّح ملف البناء أنك تضيف النموذج البالغ نحو 340 ميغابايت بنفسك.",
+    "leadAnswerBlock": "**NextGenUp تطبيق مجاني يكبّر، بحسب المطوّر، الصور إلى 8K والفيديو إلى 4K على حاسوبك.** وفي النافذة نفسها يزيل الخلفيات ويلوّن الصور القديمة ويفصل الغناء عن الأغاني.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يرمّم NextGenUp الوجوه فور التثبيت؟",
-        "answer": "ليس في تطبيق سطح المكتب. يستثني ملف البناء نموذج GFPGAN البالغ نحو 340 ميغابايت، ويطلب ملف README وضع GFPGANv1.4.onnx في مجلد models ضمن بيانات التطبيق.",
+        "question": "ماذا يستطيع NextGenUp على حاسوبك؟",
+        "answer": "بحسب المطوّر يكبّر الصور محليًا إلى 8K والفيديو إلى 4K وينظف الصور والصوت. وعلى الحاسوب يحتاج ترميم الوجوه إلى ملف نموذج تضيفه بنفسك.",
         "bullets": [
           "مجاني برخصة MIT ودون حساب.",
           "الصور حتى 8K والفيديو حتى 4K بحسب المطوّر.",
           "تُنزَّل بعض النماذج عند أول استخدام.",
           "لا يوجد تطبيق iPhone أو iPad بعد."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2489,16 +2755,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "تثبيت NextGenUp",
+        "anchor": "setup"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "ميزات أكدتها المصادر",
         "anchor": "key-features"
       },
       {
         "label": "تدفق البيانات والخصوصية",
         "anchor": "privacy"
-      },
-      {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "not-verified"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2537,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار 1.3.0 صدر في 31 أكتوبر 2026.",
+          "الإصدار 1.4.1، صدر في 26 ديسمبر 2026.",
           "الرخصة: MIT، ويحتفظ FFmpeg المرفق برخصة GPL.",
           "مثبّتات لـ Windows وmacOS وLinux وتطبيق Android على Google Play.",
           "تقول ملاحظات الإصدار إن مثبّتي Windows وMac موقّعان وتطبيقات Mac موثّقة لدى Apple.",
@@ -2546,7 +2824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "كل ما هنا مأخوذ من الموقع والمستودع وصفحة المتجر بتاريخ 25 ديسمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يشغّله ولم يقسه."
+            "text": "استنادًا إلى الموقع والمستودع وصفحة المتجر، وقُرئت في 1 يناير 2027. لم تجرّبه PromptQuorum عمليًا."
           }
         ]
       },
@@ -2561,7 +2839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الشبكة: وضع الويب المستضاف ذاتياً يستمع افتراضياً على كل واجهات الشبكة، ولم نجد في شيفرته خيار كلمة مرور أو تسجيل دخول.",
           "البدائل: [Upscayl](/ar/power-local-llm/upscayl-review) أو [LocalSR](/ar/power-local-llm/localsr-review) أو [chaiNNer](/ar/power-local-llm/chainner-review)، وكلها مجانية ومفتوحة المصدر."
         ],
-        "note": "قُرئت المصادر في 25 ديسمبر 2026؛ لم يثبّت PromptQuorum الأداة ولم يختبرها."
+        "note": "قُرئ في 1 يناير 2027."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -2592,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "Linux",
-            "التفاصيل": "[AppImage أو حزمة rpm لـ Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "التفاصيل": "[AppImage أو .deb أو حزمة rpm لـ Fedora](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "الخيار": "Android",
@@ -2610,8 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الخيار": "الشيفرة المصدرية",
             "التفاصيل": "[مستودع GitHub](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "يذكر الموقع أيضاً حزمة .deb، لكن ملفات الإصدار 1.3.0 تتضمن AppImage وحزمة rpm دون .deb."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2646,11 +2923,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "تثبيت NextGenUp",
+        "content": [
+          "**من التنزيل إلى أول نتيجة:**"
+        ],
+        "numberedItems": [
+          "نزّل مثبّت نظامك من [صفحة الإصدارات](https://github.com/riponcm/nextgenUp/releases/latest).",
+          "Windows: شغّل ملف EXE وقد يظهر تنبيه SmartScreen. Mac: اختر DMG لمعالج Apple silicon أو Intel واضغط Open عند أول تشغيل.",
+          "Linux: اجعل AppImage قابلًا للتنفيذ بالأمر `chmod +x` أو استخدم deb أو rpm.",
+          "افتح أداة وأفلت ملفًا وابدأ؛ يُنزَّل النموذج الناقص مرة واحدة.",
+          "لترميم الوجوه على الحاسوب ضع `GFPGANv1.4.onnx` في مجلد `models/` ضمن بيانات التطبيق."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "items": [
+          "**مرفقة:** Real-ESRGAN (نحو 5 ميغابايت) وكاشف الوجوه YuNet.",
+          "**تُنزَّل عند أول استخدام:** مثل BiRefNet-lite (نحو 224 ميغابايت) للخلفيات وLaMa (نحو 208) للمحو وKim Vocal 2 (نحو 67) للغناء.",
+          "**تُضاف يدويًا:** GFPGAN v1.4 (نحو 340 ميغابايت) للوجوه."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**رفع فيديو قديم إلى 4K** بوضع Basic (FFmpeg) أو Pro (Real-ESRGAN إطارًا بإطار).",
+          "**ترميم صورة عائلية:** تلوين وترميم وجوه وتحسين دفعة واحدة.",
+          "**صنع مسار كاريوكي** بأداة إزالة الغناء.",
+          "**معالجة مجلد** صور وتصديره مضغوطًا."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**توقع ترميم الوجوه فورًا:** على الحاسوب يغيب الملف حتى تضيفه.",
+          "**تشغيل نسخة الويب على شبكة مشتركة.** من الشيفرة تستمع افتراضيًا على كل الواجهات؛ اضبط `NEXTGENUP_HOST=127.0.0.1` لجهازك فقط.",
+          "**البقاء على إصدار Mac قديم.** وفق [README](https://github.com/riponcm/nextgenUp#readme) كانت الإصدارات حتى 1.2.1 تعاني مشكلات تشغيل على Apple silicon؛ استخدم إصدارًا حديثًا.",
+          "**توقع سرعة عالية بالمعالج وحده:** نماذج الخادم هنا تعمل على CPU."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "ميزات أكدتها المصادر",
         "content": [
-          "**هذه الميزات بحسب وصف المطوّر، ولم تُختبر هنا.**"
+          "**هذه هي الوظائف التي يصفها المطوّر.**"
         ],
         "items": [
           "**تكبير الصور** بأربعة أوضاع (Quick وQuality وEnhance وUltra) حتى 8K.",
@@ -2667,22 +2987,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**يقول المطوّر إن الملفات تُعالج محلياً دون قياس عن بُعد أو تحليلات على الحاسوب.** وتنص [سياسة Android](https://matily.org/nextgenup/privacy-policy-android) المحدّثة في 11 نوفمبر 2026 على أن التطبيق لا يجمع بيانات.",
           "الاتصالات التي تصفها المصادر: تنزيل النماذج من GitHub أو Hugging Face والتحقق من التحديثات عند التشغيل على الحاسوب. تُحذف الملفات المتبقية في بيانات التطبيق بعد 24 ساعة."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذه تصريحات المطوّر. لم يفحص PromptQuorum حركة الشبكة ولم يدقق الشيفرة."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**السرعة وجودة النتائج.** لم نجد اختباراً مستقلاً ولم يجرِ PromptQuorum اختباراً.",
-          "**إعداد ترميم الوجوه.** لم نتحقق من مصدر ملف النموذج ولا من نجاح الخطوة.",
-          "**العمل دون اتصال.** لم يُختبر بعد التنزيل الأول.",
-          "**الجهة المشغّلة قانونياً.** لم نجد عنوان شركة أو بياناً قانونياً."
         ]
       },
       "vsAlternatives": {
@@ -2715,7 +3019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأساسي": "معالجة صور بالعقد لبناء مسارات خاصة"
           }
         ],
-        "note": "راجع صفحة كل مشروع للمعلومات الحالية؛ لم نقارن أياً منها بـ NextGenUp باختبار."
+        "note": "راجع صفحة كل مشروع للمعلومات الحالية."
       },
       "faq": {
         "id": "faq",
@@ -2738,15 +3042,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يجمع NextGenUp أدوات كثيرة للصور والفيديو والصوت في تطبيق مجاني برخصة MIT ومثبّتات موقّعة. أبرز ما يجب الانتباه إليه أن ترميم الوجوه يتطلب إضافة ملف النموذج يدوياً رغم وصف الموقع له بأنه مضمّن، وأن السرعة على المعالج المركزي غير مقيسة. يناسب من يريد مجموعة أدوات دون اتصال ويستطيع إضافة ملف؛ أما من يريد تكبير الصور فقط فقد تكفيه أداة أضيق."
+        "content": "يجمع NextGenUp أدوات الصور والفيديو والصوت في تطبيق MIT مجاني بمثبّتات موقّعة، ويناسب من يريد صندوق أدوات واحدًا دون إنترنت. لترميم الوجوه على الحاسوب أضف ملف GFPGAN بنفسك. وإن كنت تكبّر الصور فقط فقد تكفيك أداة أضيق."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — وصف المنتج والمنصات، قُرئ في 25 ديسمبر 2026.",
-          "[README](https://github.com/riponcm/nextgenUp) — الميزات والنماذج والمتطلبات، قُرئت في 25 ديسمبر 2026.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — ملاحظات الإصدار والتوقيع والملفات، 31 أكتوبر 2026.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — وصف المنتج والمنصات، قُرئ في 1 يناير 2027.",
+          "[README](https://github.com/riponcm/nextgenUp) — الميزات والنماذج والمتطلبات، قُرئت في 1 يناير 2027.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — ملاحظات الإصدار والملفات، 26 ديسمبر 2026.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — النص على أن GFPGAN غير مضمّن.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — عنوان الشبكة الافتراضي لوضع الويب.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — تعامل تطبيق Android مع البيانات.",
@@ -2765,18 +3069,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "NextGenUp 리뷰: 무료 로컬 AI 업스케일 도구",
-    "seoTitle": "NextGenUp 얼굴 복원은 모델을 직접 넣어야 합니다",
-    "intro": "NextGenUp은 matily.org가 공개한 MIT 라이선스의 무료 업스케일 및 미디어 도구로, Windows, macOS, Linux, Android를 지원합니다. 개발자는 파일을 기기에서 처리한다고 밝힙니다. 최신 버전은 2026년 10월 31일의 1.3.0입니다. 이 리뷰는 공식 사이트, 저장소, 스토어 정보를 정리한 것이며 PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "NextGenUp은 MIT 라이선스의 무료 업스케일러지만 데스크톱 설치 파일에는 얼굴 복원 모델이 빠져 있습니다. 설치하기 전에 이 점을 꼭 확인하세요.",
-    "twitterDescription": "NextGenUp은 MIT 라이선스의 무료 업스케일러지만 데스크톱 설치 파일에는 얼굴 복원 모델이 빠져 있습니다. 설치하기 전에 이 점을 꼭 확인하세요.",
+    "title": "NextGenUp 리뷰: 내 기기에서 무료 4K 업스케일",
+    "seoTitle": "NextGenUp 리뷰: 내 기기에서 무료 4K 업스케일",
+    "intro": "NextGenUp은 matily.org의 무료 MIT 라이선스 업스케일·미디어 도구로 Windows, macOS, Linux, Android를 지원하며, 개발자에 따르면 파일은 내 기기에서 처리됩니다. 최신 버전은 2026년 12월 26일의 1.4.1입니다.",
+    "metaDescription": "NextGenUp은 이미지를 8K, 동영상을 4K로 내 컴퓨터에서 업스케일하는 무료 MIT 앱입니다. 보컬, 노이즈, 사진 도구도 제공합니다.",
+    "twitterDescription": "NextGenUp 리뷰: 내 기기에서 무료 4K 업스케일, 사진 복원, 보컬 분리.",
     "audience": "사진, 영상, 음원을 자신의 컴퓨터나 휴대폰에서 키우고 정리하되 먼저 한계를 알고 싶은 사람.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2790,18 +3094,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "로컬 영상 4K 업스케일",
       "Topaz 무료 대안"
     ],
-    "leadAnswerBlock": "**NextGenUp은 무료 로컬 AI 업스케일러지만 데스크톱 설치 파일에는 얼굴 복원 모델이 들어 있지 않습니다.** 사이트는 GFPGAN이 포함된다고 설명하지만, 빌드 파일에 따르면 약 340MB 모델을 직접 추가해야 합니다.",
+    "leadAnswerBlock": "**NextGenUp은 개발자에 따르면 이미지를 8K, 동영상을 4K까지 내 컴퓨터에서 업스케일하는 무료 앱입니다.** 같은 창에서 배경 제거, 옛 사진 채색, 노래의 보컬 분리도 할 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "NextGenUp은 설치 직후 얼굴을 복원하나요?",
-        "answer": "데스크톱 앱은 아닙니다. 빌드 파일은 약 340MB의 GFPGAN 모델을 제외하며, README는 GFPGANv1.4.onnx를 앱 데이터의 models 폴더에 넣으라고 안내합니다.",
+        "question": "NextGenUp은 내 컴퓨터에서 무엇을 할 수 있나요?",
+        "answer": "개발자에 따르면 이미지를 8K, 동영상을 4K로 로컬에서 업스케일하고 사진과 오디오도 정리합니다. 데스크톱의 얼굴 복원은 모델 파일을 직접 넣어야 합니다.",
         "bullets": [
           "MIT 라이선스로 무료, 계정 불필요.",
           "개발자에 따르면 이미지 8K, 영상 4K까지.",
           "일부 모델은 처음 쓸 때 내려받습니다.",
           "iPhone·iPad 앱은 아직 없습니다."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2826,16 +3130,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "NextGenUp 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "출처로 확인한 기능",
         "anchor": "key-features"
       },
       {
         "label": "데이터 흐름과 개인정보",
         "anchor": "privacy"
-      },
-      {
-        "label": "확인하지 못한 점",
-        "anchor": "not-verified"
       },
       {
         "label": "경쟁 도구와 대안",
@@ -2874,7 +3190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "버전 1.3.0, 2026년 10월 31일 공개.",
+          "버전 1.4.1, 2026년 12월 26일 출시.",
           "라이선스는 MIT이며 함께 제공되는 FFmpeg는 GPL입니다.",
           "Windows, macOS, Linux 설치 파일과 Google Play의 Android 앱.",
           "릴리스 노트에 따르면 Windows와 Mac 설치 파일은 서명되었고 Mac 앱은 공증되었습니다.",
@@ -2883,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "모든 내용은 2026년 12월 25일에 읽은 공식 사이트, 저장소, 스토어 정보입니다. PromptQuorum은 설치, 실행, 측정하지 않았습니다."
+            "text": "2027년 1월 1일에 읽은 웹사이트, 저장소, 스토어 정보를 바탕으로 합니다. PromptQuorum이 직접 써 보지는 않았습니다."
           }
         ]
       },
@@ -2898,7 +3214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "네트워크: 직접 호스팅하는 웹 모드는 기본적으로 모든 네트워크 인터페이스에서 수신하며, 코드에서 비밀번호나 로그인 옵션을 찾지 못했습니다.",
           "대안: [Upscayl](/ko/power-local-llm/upscayl-review), [LocalSR](/ko/power-local-llm/localsr-review), [chaiNNer](/ko/power-local-llm/chainner-review)는 모두 무료 오픈소스입니다."
         ],
-        "note": "2026년 12월 25일에 확인. PromptQuorum은 NextGenUp을 설치하거나 테스트하지 않았습니다."
+        "note": "2027년 1월 1일에 확인."
       },
       "overview": {
         "id": "what-is-nextgenup",
@@ -2929,7 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Linux",
-            "내용": "[AppImage 또는 Fedora rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
+            "내용": "[AppImage, .deb 또는 Fedora rpm](https://github.com/riponcm/nextgenUp/releases/latest)"
           },
           {
             "항목": "Android",
@@ -2947,8 +3263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "항목": "소스 코드",
             "내용": "[GitHub 저장소](https://github.com/riponcm/nextgenUp)"
           }
-        ],
-        "note": "사이트는 .deb 패키지도 언급하지만 1.3.0 릴리스 파일에는 AppImage와 Fedora rpm만 있고 .deb는 없습니다."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2983,11 +3298,54 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "NextGenUp 설치 방법",
+        "content": [
+          "**다운로드부터 첫 결과까지:**"
+        ],
+        "numberedItems": [
+          "[릴리스 페이지](https://github.com/riponcm/nextgenUp/releases/latest)에서 운영체제에 맞는 설치 파일을 받습니다.",
+          "Windows: EXE를 실행합니다(SmartScreen 알림이 뜰 수 있음). Mac: Apple silicon 또는 Intel용 DMG를 고르고 첫 실행에서 열기를 누릅니다.",
+          "Linux: `chmod +x`로 AppImage를 실행 가능하게 하거나 .deb, rpm을 사용합니다.",
+          "도구를 열고 파일을 넣어 실행합니다. 없는 모델은 한 번 내려받습니다.",
+          "데스크톱 얼굴 복원은 `GFPGANv1.4.onnx`를 앱 데이터의 `models/` 폴더에 넣습니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "items": [
+          "**기본 포함:** Real-ESRGAN(약 5MB)과 얼굴 검출기 YuNet.",
+          "**첫 사용 때 다운로드:** 배경용 BiRefNet-lite(약 224MB), 지우개용 LaMa(약 208MB), 보컬용 Kim Vocal 2(약 67MB) 등.",
+          "**직접 추가:** 얼굴용 GFPGAN v1.4(약 340MB)."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**옛 영상을 4K로:** Basic(FFmpeg) 또는 Pro(Real-ESRGAN 프레임 단위).",
+          "**가족 사진 복원:** 채색, 얼굴 복원, 화질 개선을 한 번에.",
+          "**노래방 트랙 만들기:** 보컬 제거를 사용합니다.",
+          "**폴더 일괄 처리** 후 zip으로 내보내기."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**얼굴 복원이 바로 될 것으로 기대:** 데스크톱은 파일을 넣기 전까지 없습니다.",
+          "**공유 네트워크에서 웹 버전 실행.** 소스 실행 시 기본값은 모든 인터페이스 수신입니다. `NEXTGENUP_HOST=127.0.0.1`로 내 컴퓨터만 허용하십시오.",
+          "**옛 Mac 버전 유지.** [README](https://github.com/riponcm/nextgenUp#readme)에 따르면 1.2.1 이하는 Apple silicon에서 실행 문제가 있었습니다. 최신 버전을 쓰십시오.",
+          "**CPU만으로 빠른 속도 기대:** 여기서 읽은 서버 측 모델은 CPU에서 실행됩니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인한 기능",
         "content": [
-          "**아래 기능은 개발자의 설명이며 여기서 테스트하지 않았습니다.**"
+          "**개발자가 설명하는 기능입니다.**"
         ],
         "items": [
           "**이미지 업스케일:** 네 가지 모드(Quick, Quality, Enhance, Ultra)로 최대 8K.",
@@ -3004,22 +3362,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**개발자에 따르면 파일은 로컬에서 처리되며 데스크톱에는 원격 측정이나 분석이 없습니다.** 2026년 11월 11일 갱신된 [Android 방침](https://matily.org/nextgenup/privacy-policy-android)은 앱이 데이터를 수집하지 않는다고 밝힙니다.",
           "출처가 설명하는 통신은 GitHub나 Hugging Face에서의 모델 내려받기와 데스크톱 시작 시 업데이트 확인입니다. 앱 데이터에 남은 파일은 24시간 뒤 정리됩니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "이는 개발자의 설명입니다. PromptQuorum은 네트워크 트래픽을 점검하거나 코드를 감사하지 않았습니다."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "확인하지 못한 점",
-        "items": [
-          "**속도와 결과 품질.** 독립적인 벤치마크를 찾지 못했고 PromptQuorum도 실시하지 않았습니다.",
-          "**얼굴 복원 설정.** 모델 파일의 입수처나 이 단계의 동작은 확인하지 않았습니다.",
-          "**오프라인 동작.** 첫 내려받기 이후는 테스트하지 않았습니다.",
-          "**법적 운영 주체.** 회사 주소나 법적 고지를 찾지 못했습니다."
         ]
       },
       "vsAlternatives": {
@@ -3052,7 +3394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "노드 방식으로 처리 흐름을 만드는 이미지 도구"
           }
         ],
-        "note": "최신 정보는 각 프로젝트 페이지에서 확인하세요. NextGenUp과 비교 테스트한 것은 없습니다."
+        "note": "최신 정보는 각 프로젝트 페이지에서 확인하세요."
       },
       "faq": {
         "id": "faq",
@@ -3075,15 +3417,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "NextGenUp은 많은 이미지·영상·오디오 도구를 서명된 설치 파일을 갖춘 무료 MIT 앱에 담았습니다. 가장 큰 주의점은 사이트의 설명과 달리 얼굴 복원에는 모델 파일을 직접 넣어야 하며, CPU 속도는 측정되지 않았다는 점입니다. 오프라인 도구 모음이 필요하고 파일을 추가할 수 있는 사람에게 맞으며, 이미지 확대만 한다면 더 단순한 도구로 충분할 수 있습니다."
+        "content": "NextGenUp은 이미지, 동영상, 오디오 도구를 서명된 설치 파일이 있는 하나의 무료 MIT 앱에 담아, 오프라인 도구 상자를 원하는 사람에게 맞습니다. 데스크톱 얼굴 복원에는 GFPGAN 모델 파일을 직접 넣으세요. 이미지만 키운다면 더 단순한 도구로 충분할 수 있습니다."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[NextGenUp website](https://matily.org/nextgenup/) — 제품 설명과 지원 플랫폼, 2026년 12월 25일 확인.",
-          "[README](https://github.com/riponcm/nextgenUp) — 기능, 모델, 요구 사항, 2026년 12월 25일 확인.",
-          "[Release v1.3.0](https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0) — 릴리스 노트, 서명, 파일, 2026년 10월 31일.",
+          "[NextGenUp website](https://matily.org/nextgenup/) — 제품 설명과 지원 플랫폼, 2027년 1월 1일 확인.",
+          "[README](https://github.com/riponcm/nextgenUp) — 기능, 모델, 요구 사항, 2027년 1월 1일 확인.",
+          "[Release v1.4.1](https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1) — 릴리스 노트와 파일, 2026년 12월 26일.",
           "[Build file nextgenup-server.spec](https://github.com/riponcm/nextgenUp/blob/main/nextgenup-server.spec) — GFPGAN이 포함되지 않는다는 설명.",
           "[Server code app.py](https://github.com/riponcm/nextgenUp/blob/main/app.py) — 웹 모드의 기본 수신 주소.",
           "[Android privacy policy](https://matily.org/nextgenup/privacy-policy-android) — Android 앱의 데이터 처리.",
@@ -3101,5 +3443,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
