@@ -42,6 +42,6 @@ export const app: ToolRecord = {
   compare: { loraQlora: true, webUi: true, multiGpu: true, lowVram: true, exportGguf: true },
   verdict: 'Best for developers who want many fine-tuning methods behind one YAML file on their own GPU or Mac; limited by fast-changing behaviour, beta layer streaming and server chat routes that take no token.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-05', // latest commit on main; release v0.78.1 is 2026-11-25
+  lastUpstreamUpdate: '2026-12-25', // latest commit on main (GitHub API, 2027-01-01); release v0.78.1 is 2026-11-25
   lastUpstreamUpdateSource: 'https://github.com/MakazhanAlpamys/Soup/commits/main',
 }

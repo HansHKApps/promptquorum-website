@@ -29,10 +29,10 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://crush.charm.land', github: 'https://github.com/charmbracelet/crush' },
   installEffort: 'one-command',
   installEvidence: 'README install section, checked 2026-12-25: `brew install charmbracelet/tap/crush`, `npm install -g @charmland/crush` or `winget install charmbracelet.crush`.',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01', // commits on main, read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/charmbracelet/crush/commits/main',
   mcpSupport: true,
-  pqReview: { date: '2026-12-25', version: '1.2.1', versionSourceUrl: 'https://github.com/charmbracelet/crush/releases/tag/v1.2.1' },
+  pqReview: { date: '2027-01-01', version: '1.2.1', versionSourceUrl: 'https://github.com/charmbracelet/crush/releases/tag/v1.2.1' },
   compare: { localLlm: true, ollama: true, agentMode: true, mcp: true },
   tagline: {
     en: 'Terminal coding agent for local or cloud models; source-available (FSL-1.1-MIT), usage metrics on by default',
@@ -47,5 +47,5 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'crush-review',
   verdict: 'Best for developers who want a terminal coding agent with broad provider choice and documented local setups; the license is FSL-1.1-MIT, metrics are on by default and PromptQuorum has not tested it.',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

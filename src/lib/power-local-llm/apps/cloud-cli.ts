@@ -2,10 +2,10 @@
 // Added 2026-12-25 from the owner's request. No maker outreach; no founder-review badge; not hands-on tested. Review: cloud-cli-review.
 // Facts read 2026-12-25 from cloudcli.ai (home, download, open-source, privacy, terms, docs) and github.com/siteboon/claudecodeui
 // (README, package.json, .env.example, server/index.ts, electron/localServer.js, releases, security advisories, GitHub API).
-// Version 1.37.14 = latest GitHub release and npm "latest" (2026-12-21). Desktop installers are attached to v1.37.9 (2026-11-16).
+// Version 1.37.15 = latest GitHub release (2026-12-27, read 2027-01-01). Desktop installers are attached to v1.37.9 (2026-11-16).
 // Honest AI angle: no model of its own; agents use the user's own subscription or API key. Server runs on the user's machine -> locality 'hybrid' (T3 Code precedent).
 // HQ: NL. Privacy policy and terms name Siteboon AI B.V., Hilversum, the Netherlands (no impressum page: cloudcli.ai/impressum is 404).
-// Last upstream update: 2026-12-22 (last substantive commit, shell paste fix; release v1.37.14 on 2026-12-21) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-30 (repository push, read 2027-01-01) -> NOT stale (3-month rule).
 // compare (coding-assistants segment): agentMode (runs coding agents), mcp (MCP management). localLlm not stated, left unset.
 
 import type { ToolRecord } from './types'
@@ -29,13 +29,13 @@ export const app: ToolRecord = {
   url: 'cloudcli.ai',
   storeLinks: { web: 'https://cloudcli.ai', github: 'https://github.com/siteboon/claudecodeui' },
   installEffort: 'installer',
-  installEvidence: 'cloudcli.ai/download and GitHub release v1.37.9, checked 2026-12-25: cloudcli-desktop-1.37.9-mac-arm64.dmg, -win-x64.exe, -linux-amd64.deb (newer releases up to v1.37.14 carry no desktop assets); also "npx @cloudcli-ai/cloudcli" (Node.js 22+). The coding-agent CLIs are installed separately.',
+  installEvidence: 'cloudcli.ai/download and GitHub release v1.37.9, checked 2026-12-25: cloudcli-desktop-1.37.9-mac-arm64.dmg, -win-x64.exe, -linux-amd64.deb (newer releases up to v1.37.15 carry no desktop assets); also "npx @cloudcli-ai/cloudcli" (Node.js 22+). The coding-agent CLIs are installed separately.',
   hqCountry: 'NL',
   hqCountrySource: 'https://cloudcli.ai/privacy',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/siteboon/claudecodeui',
   mcpSupport: true, // README: MCP configuration synced with ~/.claude; not tested
-  pqReview: { date: '2026-12-25', version: '1.37.14', versionSourceUrl: 'https://github.com/siteboon/claudecodeui/releases/tag/v1.37.14' },
+  pqReview: { date: '2026-12-25', version: '1.37.15', versionSourceUrl: 'https://github.com/siteboon/claudecodeui/releases/tag/v1.37.15' },
   compare: { agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true },
   verdict: 'Best for people who already use Claude Code, Codex, Cursor CLI or OpenCode and want a browser or desktop front end on their own machine; limited by an npm server that listens on all network interfaces unless HOST is set, desktop installers that trail the latest release, and no model of its own.',
   tagline: {

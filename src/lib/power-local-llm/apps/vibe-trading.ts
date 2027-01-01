@@ -4,7 +4,7 @@
 // guides/installation.md, SECURITY.md, agent/.env.example, releases, commits, advisories). The README and the repo homepage
 // field both link vibetrading.wiki. Not investment advice; no performance claim is repeated.
 // HQ unset: the website has no privacy policy, terms or imprint.
-// Last upstream update: 2026-12-24 (commits on main; release v0.1.21 on 2026-12-18) -> NOT stale.
+// Last upstream update: 2027-01-01 (commits on main; release v0.1.21 on 2026-12-18) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -48,6 +48,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { ollama: true, dockerDeploy: true, backtesting: true, paperTrading: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/HKUDS/Vibe-Trading/commits/main',
 }

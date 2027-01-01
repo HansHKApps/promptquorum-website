@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against memo.ac (home, /pricing, /download, /releases, /guide/start-here, /privacy, /terms) and
 // github.com/Makememo/MemoAI (README, GitHub Releases; the repo holds releases, no source code and no licence file). Closed source.
 // Operator: Pemo LLC. Neither memo.ac nor pemo.ai names a company country, so no HQ flag.
-// Latest stable release: v1.9.1, 2026-12-15 (v1.9.2 of 2026-12-24 is a prerelease). Stale warning: off.
+// Latest stable release: v1.9.2, 2026-12-24 (GitHub API, read 2027-01-01; no longer a prerelease). Stale warning: off.
 // The website download page and release notes still listed 1.8.10 (2026-11-03) on 2026-12-25; the Intel Mac download there is 1.6.8.
 
 import type { ToolRecord } from './types'
@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who want to turn videos, podcasts and recordings into transcripts and translated subtitles with local speech models on Windows or Mac; limited by closed source, built-in free translation through online services, a beta label with an invitation code in the guide, and a website that trails the GitHub releases.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-15', // GitHub release v1.9.1 (stable), read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/Makememo/MemoAI/releases/tag/v1.9.1',
+  lastUpstreamUpdate: '2026-12-24', // GitHub release v1.9.2 (stable), read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/Makememo/MemoAI/releases/tag/v1.9.2',
 }

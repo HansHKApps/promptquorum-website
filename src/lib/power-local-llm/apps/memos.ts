@@ -48,6 +48,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { ollama: true, vectorSearch: true, memoryViewer: true, teamSharing: true, managedCloud: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-19', // release memos-local-plugin-v2.0.22
+  lastUpstreamUpdate: '2026-12-31', // last push 2026-12-31 (release memos-local-plugin-v2.0.22 2026-12-19)
   lastUpstreamUpdateSource: 'https://github.com/MemTensor/MemOS/releases',
 }

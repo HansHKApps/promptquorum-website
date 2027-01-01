@@ -5,6 +5,7 @@
 // but login, plan checks, update checks and model downloads need the internet.
 // Version/date: the maker's /api/download links serve Voicely_0.5.0 installers; file last-modified 2026-11-25. Stale warning OFF.
 // HQ: RelationFlow Ltd., Paphos, Cyprus (imprint). The terms choose German law; the registered office is used.
+// Re-read 2027-01-01: installers still 0.5.0 (last-modified 2026-11-25), prices unchanged.
 
 import type { ToolRecord } from './types'
 
@@ -42,13 +43,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'voicely-review',
   pqReview: {
-    date: '2026-12-21',
+    date: '2027-01-01',
     version: '0.5.0',
     versionSourceUrl: 'https://www.voicely.de/en/download',
   },
   compare: { languages: 50, realtime: true },
   verdict: 'Best for Mac and Windows users who want polished cloud dictation with an optional on-device mode; limited by local processing being Pro only, account and internet checks, closed source, no Linux version, and by PromptQuorum not having tested it.',
-  lastVerifiedDate: '2026-12-21',
+  lastVerifiedDate: '2027-01-01',
   lastUpstreamUpdate: '2026-11-25',
   lastUpstreamUpdateSource: 'https://www.voicely.de/en/download',
 }

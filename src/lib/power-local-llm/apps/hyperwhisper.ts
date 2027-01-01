@@ -4,7 +4,7 @@
 // Local/cloud (maker statements, attributed in the review): local models keep audio on the device; own API keys send audio straight to the provider; HyperWhisper Cloud routes audio through the maker's edge servers to a speech provider; crash diagnostics go to Sentry by default.
 // Prices: free and open source; optional HyperWhisper Cloud credits US$1 per 1,000, top-ups from $5, 6% non-refundable processing fee, credits expire after 12 months (terms of service, credits page, 2026-12-26).
 // HQ: privacy policy, terms and refund policy name Ray Amjad LTD (Company Number 14506459), United Kingdom, as provider and data controller; no imprint page exists -> GB.
-// Last upstream update: 2026-12-14 (macOS 2.53.0 GitHub release; Windows 1.16.0 2026-12-06; Linux 1.15.0 2026-10-22) -> NOT stale (3-month rule).
+// Last upstream update: 2027-01-01 (macOS 2.54.0 and Windows 1.17.0 GitHub releases; Linux 1.15.0 2026-10-22) -> NOT stale (3-month rule).
 // Compare block left out: the speech-to-text segment of the voice-audio comparison does not list HyperWhisper by name.
 // Open point: terms of service (2026-10-06) still grant a limited personal license and forbid reverse engineering while the site and repository state Apache-2.0.
 
@@ -51,6 +51,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.53.0', versionSourceUrl: 'https://github.com/ray-amjad/hyperwhisper-app/releases' },
   verdict: 'Best for people who want free open-source offline dictation on Mac, Windows or Linux; optional cloud credits add a 6% fee and expire after 12 months, desktop crash reports are on by default, and the terms of service wording does not match the Apache-2.0 statement.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-14',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/ray-amjad/hyperwhisper-app/releases',
 }

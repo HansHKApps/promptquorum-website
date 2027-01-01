@@ -33,7 +33,7 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://typebot.com', github: 'https://github.com/baptisteArno/typebot.io' },
   installEffort: 'terminal-setup',
   installEvidence: 'docs.typebot.com/self-hosting/deploy/docker: on a server with Docker, download docker-compose.yml and .env.example, generate a 32-character secret, configure at least one auth provider, run docker-compose up -d; needs a Postgres database; builder on port 8080, viewer on port 8081. checked 2026-12-23',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/baptisteArno/typebot.io',
   pqReview: { date: '2026-12-23', version: '3.19.1', versionSourceUrl: 'https://github.com/baptisteArno/typebot.io/releases/tag/v3.19.1' },
   compare: { visualBuilder: true, dockerDeploy: true },

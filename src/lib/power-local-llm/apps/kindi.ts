@@ -55,6 +55,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people with an older or low-cost NVIDIA or AMD graphics card who are comfortable in a terminal and use it personally; limited by license wording that differs between the project page and the repository, a CPU-only Mac path and speed claims PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // v1.2.2 release published 2026-12-25 (GitHub API), commit "Kindi 1.2.2" the same day
-  lastUpstreamUpdateSource: 'https://github.com/ahtx/kindi/releases/tag/v1.2.2',
+  lastUpstreamUpdate: '2026-12-30', // v1.3.7 release and commits on 2026-12-30 (GitHub API, read 2027-01-01)
+  lastUpstreamUpdateSource: 'https://github.com/ahtx/kindi/releases/tag/v1.3.7',
 }

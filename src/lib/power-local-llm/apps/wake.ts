@@ -9,7 +9,7 @@
 //   wake-mcp send what they read to their own providers; that is stated in the review.
 // engine 'external' + hardware null: no model runs inside Wake.
 // HQ: not clear — no privacy policy, terms or about page; individual developer "Corey Chiu" / GitHub iAmCorey -> no flag.
-// Last upstream update: 2026-12-23 (release v0.11.3) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-28 (release v0.11.8) -> NOT stale (3-month rule).
 // installEffort 'installer': release v0.11.3 ships Wake-0.11.3-macos.zip (unzip + drag to Applications; ad-hoc signed), wake_0.11.3_amd64.deb / arm64.deb,
 //   linux tar.gz and windows zip (experimental) (checked 2026-12-23).
 // Categories: agent-memory + multi-agent-orchestration (neither is in a compare segment, so no compare block). mcpSupport true: ships wake-mcp (5 read-only tools).
@@ -36,11 +36,11 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://wake.cool', github: 'https://github.com/iAmCorey/Wake' },
   mcpSupport: true, // ships wake-mcp, a read-only MCP server with five tools (README, wake.cool/docs/mcp)
   installEffort: 'installer',
-  installEvidence: 'github.com/iAmCorey/Wake/releases/tag/v0.11.3, checked 2026-12-23: assets include Wake-0.11.3-macos.zip (macOS universal), wake_0.11.3_amd64.deb and wake_0.11.3_arm64.deb, wake-0.11.3-linux-amd64.tar.gz and -arm64.tar.gz (Linux, experimental) and wake-0.11.3-windows-x86_64.zip (Windows, experimental); wake-cli ships as separate binaries.',
+  installEvidence: 'github.com/iAmCorey/Wake/releases/tag/v0.11.8, checked 2027-01-01: assets include Wake-0.11.8-macos.zip (macOS universal), wake_0.11.8_amd64.deb and wake_0.11.8_arm64.deb, wake-0.11.8-linux-amd64.tar.gz and -arm64.tar.gz (Linux, experimental) and wake-0.11.8-windows-x86_64.zip (Windows, experimental); wake-cli ships as separate binaries.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { mcp: true, desktopApp: true, cliTool: true },
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/iAmCorey/Wake/releases/tag/v0.11.3',
+  lastUpstreamUpdate: '2026-12-28',
+  lastUpstreamUpdateSource: 'https://github.com/iAmCorey/Wake/releases/tag/v0.11.8',
   pqReview: { date: '2026-12-23', version: '0.11.3', versionSourceUrl: 'https://github.com/iAmCorey/Wake/releases/tag/v0.11.3' },
   tagline: {
     en: 'Free, open-source (MIT) desktop app that indexes, searches and resumes the session histories of about thirty coding agents on your machine, with a read-only MCP server and CLI; no AI model of its own',

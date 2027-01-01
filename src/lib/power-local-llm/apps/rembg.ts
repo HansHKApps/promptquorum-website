@@ -3,7 +3,7 @@
 // Sources (read 2026-12-25): github.com/danielgatis/rembg (README, pyproject.toml, releases v2.0.80 and v2.0.98, commits),
 // huggingface.co/briaai/RMBG-2.0 (licence metadata + gate text), pypi.org/project/rembg. Code is MIT; the default model
 // (bria-rmbg) needs a paid BRIA agreement for commercial use; optional cloud back ends (withoutbg, atlascloud) upload images.
-// Last upstream update: 2026-12-24 (release v2.0.98 and commit) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (commits on main; latest release v2.0.100, 2026-12-30), read 2027-01-01 -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -42,10 +42,10 @@ export const app: ToolRecord = {
     ko: '터미널·Python·로컬 서버에서 쓰는 무료 MIT 배경 제거 도구. 기본 모델은 비상업용',
   },
   reviewSlug: 'rembg-review',
-  pqReview: { date: '2026-12-25', version: '2.0.98', versionSourceUrl: 'https://github.com/danielgatis/rembg/releases/tag/v2.0.98' },
+  pqReview: { date: '2027-01-01', version: '2.0.100', versionSourceUrl: 'https://github.com/danielgatis/rembg/releases/tag/v2.0.100' },
   compare: { backgroundRemoval: true, batch: true },
   verdict: 'Best for developers and heavy users who script background removal on their own machine; the default model needs a paid BRIA agreement for commercial use, so check the model licence before selling the results.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/danielgatis/rembg/releases/tag/v2.0.98',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/danielgatis/rembg/commits/main',
 }

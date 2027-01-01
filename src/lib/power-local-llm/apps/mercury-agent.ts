@@ -1,9 +1,10 @@
 // Local AI App Directory — Mercury Agent by Cosmic Stack (open-source personal AI agent; desktop app + CLI; local or cloud models).
 // Added 2026-12-25. Not hands-on tested; no founder badge. Separate project from mercury-cli.
+// Re-read 2027-01-01: release v1.5.8 (2026-12-30), issues 317 and 373-376 still open, fix PRs 377/382/388 unmerged.
 // Sources read 2026-12-25: mercuryagent.sh (home, download, docs, privacy, cloud), github.com/cosmicstack-labs/mercury-agent (README, LICENSE MIT,
 // release v1.5.7 of 2026-12-24, issues 317 and 373-376). Optional CAPTCHA plugin and ChatGPT sign-in provider exist; neither is the main function.
 // HQ: unset (privacy policy names Cosmic Stack but no country; no impressum, /terms is 404).
-// Last upstream update: 2026-12-24 (release v1.5.7) -> NOT stale.
+// Last upstream update: 2026-12-30 (release v1.5.8) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -19,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 4360, // GitHub API, 2026-12-25
+  stars: 4415, // GitHub API, 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['agent', 'code', 'chat'],
@@ -44,9 +45,9 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true }, // README; missing key = not stated
   mcpSupport: true, // README: `mercury mcp add`; not tested
   reviewSlug: 'mercury-agent-review',
-  pqReview: { date: '2026-12-25', version: '1.5.7', versionSourceUrl: 'https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7' },
+  pqReview: { date: '2027-01-01', version: '1.5.8', versionSourceUrl: 'https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.8' },
   verdict: 'Best for users who want a self-run agent with a desktop app and local or cloud models; check the open chat-channel permission reports first. Desktop builds are unsigned and safety claims are untested by PromptQuorum.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.8',
 }

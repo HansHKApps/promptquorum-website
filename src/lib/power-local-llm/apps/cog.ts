@@ -2,7 +2,7 @@
 // Added 2026-12-25 (app intake batch). No maker outreach; no founder badge.
 // Facts verified 2026-12-25 against: cog.run, github.com/replicate/cog (README, LICENSE Apache-2.0, docs, update check
 // source, releases, commits) and replicate.com/privacy (Replicate, LLC., San Francisco, CA). Nothing installed or tested.
-// Last upstream update: 2026-10-20 (release v0.23.1; later commits are CI and dependency changes) -> NOT stale.
+// Last upstream update: 2026-11-23 (newest commit on main; latest release v0.23.1 of 2026-10-20), read 2027-01-01 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   compare: { nvidiaGpu: true, cpuInference: true },
   verdict: 'Best for developers who have their own model code and want a repeatable container with an HTTP API; limited by a Docker requirement, no native Windows support, an update check that is on until disabled and no login described for the model server. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-10-20',
-  lastUpstreamUpdateSource: 'https://github.com/replicate/cog/releases/tag/v0.23.1',
+  lastUpstreamUpdate: '2026-11-23', // newest commit on main, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/replicate/cog/commits/main',
 }

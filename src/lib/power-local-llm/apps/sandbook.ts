@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against: sandbook.app, sandbook.app/privacy, sandbook.app/whats-new, the App Store listing id6745732885 and
 // Apple's iTunes lookup (version 1.1.8, released 2026-12-23T21:19Z, seller SmashMelon LLC, free).
 // No HQ flag: the privacy policy names no company or country, sandbook.app/terms is a 404, no imprint found.
-// Last upstream update: 2026-12-23 (App Store version date) -> NOT stale.
+// Last upstream update: 2026-12-26 (App Store version 1.1.9, read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -29,7 +29,7 @@ export const app: ToolRecord = {
     web: 'https://sandbook.app',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6745732885 (free; iPhone, iPad, Mac), version 1.1.8 dated 2026-12-23 per iTunes lookup, checked 2026-12-25',
+  installEvidence: 'App Store listing id6745732885 (free; iPhone, iPad, Mac), version 1.1.9 dated 2026-12-26 per iTunes lookup, checked 2027-01-01',
   tagline: {
     en: 'Free text-to-speech reader for iPhone, iPad and Mac that reads books, PDFs and articles with voices generated on the device',
     de: 'Kostenlose Vorlese-App für iPhone, iPad und Mac, die Bücher, PDFs und Artikel mit auf dem Gerät erzeugten Stimmen liest',
@@ -43,14 +43,14 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'sandbook-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.1.8',
+    date: '2027-01-01',
+    version: '1.1.9',
     versionSourceUrl: 'https://apps.apple.com/app/id6745732885',
   },
   // Comparison attributes: only the voice-language count is stated; cloning, streaming, CPU-only and API server are not (unset, never false).
   compare: { languages: 6 },
   verdict: 'Best for Apple device owners who want a free reader with on-device voices and can live without sync and with six voice languages; limited by possible pauses on older chips at high speed with the screen locked, no Android or Windows version and no published source; voice quality and offline use were not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // App Store currentVersionReleaseDate (v1.1.8), read 2026-12-25
+  lastUpstreamUpdate: '2026-12-26', // App Store currentVersionReleaseDate (v1.1.9), read 2027-01-01
   lastUpstreamUpdateSource: 'https://apps.apple.com/app/id6745732885',
 }

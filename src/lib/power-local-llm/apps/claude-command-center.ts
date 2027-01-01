@@ -1,7 +1,7 @@
 // Local AI App Directory — Claude Command Center (layer: local dashboard for coding agents)
 // Added 2026-12-25 at the operator's request. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against ccc.amirfish.ai and github.com/amirfish1/ccc (FSL-1.1-MIT LICENSE, README, SECURITY.md, releases).
-// Last upstream update: 2026-12-25 commit; release v7.10.0 2026-12-23 (macOS DMG offered on the site: v7.9.0) -> NOT stale.
+// Last upstream update: 2026-12-30 (release v7.12.0, GitHub API read 2027-01-01) -> NOT stale.
 // HQ: no privacy policy (ccc.amirfish.ai/privacy 404), no impressum, no location on the GitHub profile -> no flag (not clear).
 
 import type { ToolRecord } from './types'
@@ -29,7 +29,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac'],
-  installEvidence: 'ccc.amirfish.ai "Download for macOS" ccc-v7.9.0.dmg (signed and notarized per site); Linux and Windows use a script or git clone; checked 2026-12-25 (not downloaded)',
+  installEvidence: 'ccc.amirfish.ai "Download for macOS" ccc-v7.12.0.dmg attached to release v7.12.0 (signed and notarized per install docs); Linux and Windows use a script or git clone; checked 2027-01-01 (not downloaded)',
   tagline: {
     en: 'Source-available local dashboard that lists and steers Claude Code, Codex and other coding agent sessions; its docs say there is no login, so it has broad access to your machine',
     de: 'Lokales Dashboard mit einsehbarem Quellcode, das Sitzungen von Claude Code, Codex und anderen Coding-Agenten steuert; laut Dokumentation ohne Anmeldung, mit weitreichendem Zugriff',
@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   compare: { agentMode: true, desktopApp: true, webUi: true, cliTool: true },
   verdict: 'Best for a developer who runs several coding agents on a personal machine and reads the security policy first; its security policy says there is no login and headless Claude runs skip permission prompts.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/amirfish1/ccc/commits/main',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/amirfish1/ccc/releases/tag/v7.12.0',
 }

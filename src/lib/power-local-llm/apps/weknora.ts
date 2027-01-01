@@ -7,7 +7,7 @@
 // - License: LICENSE file states MIT except for listed third-party components (GitHub API shows NOASSERTION because of that).
 // - Install: README quick start is git clone + .env + docker compose pull/up (several steps) -> 'terminal-setup'. The desktop app is NOT published yet (README: "no installer is published yet").
 // - HQ flag: NOT set. Tencent is the maintainer (LICENSE: "Tencent"), but no privacy policy, imprint or terms page of WeKnora naming a country was found (homepage footer: "Tencent Open Source · MIT License"; chatbot.weixin.qq.com not readable without a browser).
-// Last upstream update: 2026-12-22 (newest commit on main; latest release v0.9.1 on 2026-11-24) -> NOT stale.
+// Last upstream update: 2027-01-01 (newest commit on main; latest release v0.9.3 on 2026-12-25) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -33,9 +33,9 @@ export const app: ToolRecord = {
   installEvidence: 'README quick start (read 2026-12-22): git clone, cp .env.example .env and edit, docker compose pull, docker compose up -d; docs installation page lists JWT_SECRET and SYSTEM_AES_KEY to generate. Releases page has no downloadable assets; the desktop app is not published as an installer.',
   mcpSupport: true,
   compare: { localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true, multiFormat: true, citations: true },
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/Tencent/WeKnora/commits/main',
-  pqReview: { date: '2026-12-22', version: '0.9.1', versionSourceUrl: 'https://github.com/Tencent/WeKnora/releases/tag/v0.9.1' },
+  pqReview: { date: '2027-01-01', version: '0.9.3', versionSourceUrl: 'https://github.com/Tencent/WeKnora/releases/tag/v0.9.3' },
   tagline: {
     en: 'Tencent’s open-source document Q&A platform with cited answers, agents and an auto-built wiki; self-hosted, works with Ollama or cloud model APIs',
     de: 'Open-Source-Plattform von Tencent für Dokumentenfragen mit Quellenangaben, Agenten und automatisch erzeugtem Wiki; selbst gehostet, mit Ollama oder Cloud-Modell-APIs',
@@ -48,5 +48,5 @@ export const app: ToolRecord = {
     ko: 'Tencent의 오픈소스 문서 Q&A 플랫폼. 출처가 달린 답변, 에이전트, 자동 생성 위키를 제공하며 직접 호스팅해 Ollama나 클라우드 모델 API와 사용',
   },
   reviewSlug: 'weknora-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

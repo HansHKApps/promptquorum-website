@@ -47,10 +47,10 @@ export const app: ToolRecord = {
     ko: '로컬 감지가 있는 자체 호스팅 카메라 시스템. 실시간 보기는 무료, 녹화는 유료 전환',
   },
   reviewSlug: 'camera-ui-review',
-  pqReview: { date: '2026-12-25', version: '2.6.7', versionSourceUrl: 'https://github.com/cameraui/camera.ui/releases/tag/server-v2.6.7' },
+  pqReview: { date: '2027-01-01', version: '2.6.11', versionSourceUrl: 'https://github.com/cameraui/camera.ui/releases/tag/server-v2.6.11' },
   compare: { objectDetection: true, recording: true, aiSummaries: true, localLlm: true, homeAssistant: true, homeKit: true },
   verdict: 'For people who want a local camera system with HomeKit or Home Assistant and accept that recording becomes a paid feature after the preview.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/cameraui/camera.ui/commits/master',
 }

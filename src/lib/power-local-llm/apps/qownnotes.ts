@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   installOn: ['mac', 'win', 'linux'],
   installEvidence: 'GitHub Releases v26.12.10 (2026-12-17), checked 2026-12-22: QOwnNotes.msi and .zip (Windows), QOwnNotes.dmg and QOwnNotesQt5.dmg (macOS), QOwnNotes-x86_64.AppImage and QOwnNotes-amd64.snap (Linux), plus a source tarball; qownnotes.org/installation also lists distribution packages and Flatpak.',
   compare: { noteApp: 'QOwnNotes (own app)', localLlm: true }, // Ollama and llama.cpp via scripts from the script repository (editor/ai docs); no semantic search or note chat documented
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/pbek/QOwnNotes/commits/main',
   pqReview: { date: '2026-12-22', version: '26.12.10', versionSourceUrl: 'https://github.com/pbek/QOwnNotes/releases/tag/v26.12.10' },
   tagline: {

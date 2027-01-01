@@ -52,10 +52,10 @@ export const app: ToolRecord = {
   hqCountry: 'NL',
   hqCountrySource: 'https://desertant.com/privacy',
   reviewSlug: 'voz-review',
-  pqReview: { date: '2026-12-22', version: '7.0.3', versionSourceUrl: 'https://github.com/Desert-Ant-Labs/desert-ant-core/releases/tag/v7.0.3' },
+  pqReview: { date: '2027-01-01', version: '7.1.1', versionSourceUrl: 'https://github.com/Desert-Ant-Labs/desert-ant-core/releases/tag/v7.1.1' },
   // Comparison attributes: each value verified against docs/models/voz.md on 2026-12-22; a missing key = not stated there, never false.
   compare: { languages: 25, cpuUsable: true },
   lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-20', // GitHub API: release v7.0.3 published 2026-12-20, last push 2026-12-20 (same day), read 2026-12-22
-  lastUpstreamUpdateSource: 'https://github.com/Desert-Ant-Labs/desert-ant-core/releases/tag/v7.0.3',
+  lastUpstreamUpdate: '2026-12-23', // GitHub: release v7.1.1 published 2026-12-23, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/Desert-Ant-Labs/desert-ant-core/releases/tag/v7.1.1',
 }

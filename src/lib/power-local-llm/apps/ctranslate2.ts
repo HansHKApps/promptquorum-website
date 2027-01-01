@@ -3,6 +3,7 @@
 // Facts verified 2026-12-25 against github.com/OpenNMT/CTranslate2 (README, LICENSE: MIT, copyright SYSTRAN and The OpenNMT Authors,
 // docs/installation.md, releases, commits), opennmt.net/CTranslate2 and pypi.org/project/ctranslate2.
 // Last upstream update: release v4.9.5 and default-branch commits, 2026-12-24 -> NOT stale.
+// Re-checked 2027-01-01 (GitHub API, README, docs): release 4.9.5 still latest, last commit 2026-12-30.
 // HQ: opennmt.net has no privacy policy or impressum; left unset.
 
 import type { ToolRecord } from './types'
@@ -19,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // hardware support page: x86-64 (SSE 4.1) and ARM64 CPUs; memory depends on the model
-  stars: 4809, // GitHub API 2026-12-25
+  stars: 4823, // GitHub API 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['serve', 'build'],
@@ -42,12 +43,12 @@ export const app: ToolRecord = {
     ko: '변환한 Transformer 모델을 CPU나 GPU에서 실행하는 MIT 라이선스 C++/Python 엔진. Apple Silicon의 Metal GPU는 실험 기능이라 지정이 필요',
   },
   reviewSlug: 'ctranslate2-review',
-  pqReview: { date: '2026-12-25', version: '4.9.5', versionSourceUrl: 'https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.5' },
+  pqReview: { date: '2027-01-01', version: '4.9.5', versionSourceUrl: 'https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.5' },
   // amdGpu: prebuilt ROCm wheels on the release page; nvidiaGpu: CUDA 12.x wheels; distributed: tensor/data parallelism docs.
   // openaiApi unset: no server in the library (the README links a separate project). appleSilicon unset: MPS backend is experimental.
   compare: { nvidiaGpu: true, amdGpu: true, cpuInference: true, distributed: true },
   verdict: 'Best for developers who embed a supported Transformer model in their own Python or C++ program; it needs model conversion, ships no API server, and on Apple Silicon the GPU backend is experimental and opt-in. Not tested by PromptQuorum.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.5',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/OpenNMT/CTranslate2/commits/master',
 }

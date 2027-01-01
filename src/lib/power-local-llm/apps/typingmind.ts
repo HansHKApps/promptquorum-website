@@ -10,6 +10,7 @@
 // Licence: not open source (self-host FAQ: "the app is not open-source"; the self-host package is compiled code on github.com/TypingMind/typingmind).
 // HQ: Terms of Service name Typing Technology Co. Ltd. and are governed by the laws of Singapore (16.1); the privacy policy names no country (EU representative Prighter) -> SG.
 // Last upstream update: 2026-12-22 (changelog: Claude Opus 5.6 and Claude Sonnet 5.6) -> NOT stale (3-month rule). No version number published -> no pqReview.
+// 2027-01-01: changelog re-read (newest entry Dec 31, 2026); buy-page prices unchanged.
 // Platform roundups (intake step 4b): N/A. The tile lists no ios/android; the maker only says it installs as a PWA on phones (not a store app).
 
 import type { ToolRecord } from './types'
@@ -54,7 +55,7 @@ export const app: ToolRecord = {
   compare: { builtInEngine: false, ollama: true, customEndpoint: true, mcp: true, fileChat: true, voice: true },
   reviewSlug: 'typingmind-review',
   verdict: 'Best for people who already use several AI providers and want one paid chat front end with a one-time license and the option to connect their own local model server; limited by closed source, local models needing a technical setup (plus a local HTTPS proxy in the macOS app), and speed and quality that PromptQuorum could not check.',
-  lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-22', // newest changelog entry (Claude Opus 5.6 and Claude Sonnet 5.6), read 2026-12-24
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31', // newest changelog entry (AI can read Knowledge Base files directly), read 2027-01-01
   lastUpstreamUpdateSource: 'https://feedback.typingmind.com/changelog',
 }

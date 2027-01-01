@@ -48,6 +48,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, voice: true, memory: true, toolUse: true },
   verdict: 'Best for owners of an Apple Silicon Mac or NVIDIA PC who want a local agent with long-term memory and will set its boundaries; limited by a Beta desktop app, an unsigned Windows build, no sandbox and a license with added conditions.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/simplexai-labs/linger/releases/tag/desktop-v0.2.8',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/simplexai-labs/linger/commits/main',
 }

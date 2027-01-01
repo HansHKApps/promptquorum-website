@@ -30,7 +30,7 @@ export const app: ToolRecord = {
   mcpSupport: true, // docs/MCP_REMOTE.md
   installEffort: 'one-command',
   installOn: ['mac', 'win', 'linux'],
-  installEvidence: 'README: curl install script (macOS/Linux), install.ps1 (Windows PowerShell); release v1.11.7 binaries for macOS, Linux, Windows, FreeBSD; checked 2026-12-25',
+  installEvidence: 'README: curl install script (macOS/Linux), install.ps1 (Windows PowerShell); release v1.12.2 binaries for macOS, Linux, Windows, FreeBSD; checked 2027-01-01',
   tagline: {
     en: 'Free open-source terminal coding agent that runs many sessions through one server, with local or hosted models',
     de: 'Kostenloser Open-Source-Coding-Agent fürs Terminal mit vielen Sitzungen über einen Server, lokal oder gehostet',
@@ -46,12 +46,12 @@ export const app: ToolRecord = {
   // coding-assistants segment, verified against repository source and docs on 2026-12-25; no VS Code/JetBrains/autocomplete stated.
   compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, cliTool: true },
   pqReview: {
-    date: '2026-12-25',
-    version: '1.11.7',
-    versionSourceUrl: 'https://github.com/1jehuang/jcode/releases/tag/v1.11.7',
+    date: '2027-01-01',
+    version: '1.12.2',
+    versionSourceUrl: 'https://github.com/1jehuang/jcode/releases/tag/v1.12.2',
   },
   verdict: 'Best for terminal users who run several coding-agent sessions with hosted or local models; limited by telemetry that is on until disabled, memory recall that needs a hosted service and a command check that is not a sandbox.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // substantive commits on master, read 2026-12-25 (latest release v1.11.7, 2026-12-19)
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01', // release v1.12.2, read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/1jehuang/jcode/commits/master',
 }

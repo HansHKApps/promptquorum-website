@@ -50,6 +50,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, memory: true, toolUse: true, codeExecution: true, webBrowsing: true, sandbox: true, dockerDeploy: true },
   verdict: 'Best for people comfortable with a terminal who want a small, container-isolated agent in their chat apps and accept Claude or another cloud model as the default; a local Ollama setup is documented but takes manual steps.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/nanocoai/nanoclaw/commits/main',
 }

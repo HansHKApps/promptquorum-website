@@ -3,7 +3,7 @@
 // ollama / lmstudio / openai provider plugins, GitHub API, release v1.4.622). hybrid: model requests stay local with Ollama or LM Studio; cloud providers, Jina scraping,
 // web search and YouTube options go online. No dedicated product website (the repo homepage field points to an article by the author), so url = repo.
 // HQ flag unset: no privacy policy, imprint or terms for the project names a country.
-// Last upstream update 2026-12-21 (release v1.4.622 and pushed_at). Stale warning OFF.
+// Last upstream update 2026-12-29 (release v1.4.695 and pushed_at, read 2027-01-01). Stale warning OFF.
 
 import type { ToolRecord } from './types'
 
@@ -40,14 +40,14 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'fabric-review',
   pqReview: {
-    date: '2026-12-21',
-    version: '1.4.622',
-    versionSourceUrl: 'https://github.com/danielmiessler/Fabric/releases/tag/v1.4.622',
+    date: '2027-01-01',
+    version: '1.4.695',
+    versionSourceUrl: 'https://github.com/danielmiessler/Fabric/releases/tag/v1.4.695',
   },
   // Comparison (web & CLI chat segment), verified 2026-12-21: Docker images (README "Docker"), native Ollama plugin, configurable OpenAI-compatible API base URL.
   compare: { dockerDeploy: true, ollama: true, customEndpoint: true },
   verdict: 'Best for people who work in a terminal and want a reusable, extendable library of task prompts with their own choice of model; limited by command-line setup, no bundled model, online calls for scraping, search and YouTube input, and by PromptQuorum not having tested the output of its patterns.',
-  lastVerifiedDate: '2026-12-21',
-  lastUpstreamUpdate: '2026-12-21', // release v1.4.622 and GitHub pushed_at
-  lastUpstreamUpdateSource: 'https://github.com/danielmiessler/Fabric/releases/tag/v1.4.622',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-29', // release v1.4.695 and GitHub pushed_at
+  lastUpstreamUpdateSource: 'https://github.com/danielmiessler/Fabric/releases/tag/v1.4.695',
 }
