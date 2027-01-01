@@ -1264,6 +1264,7 @@ import { article as a_autosubs_review } from './articles/autosubs-review'
 import { article as a_neuralnote_review } from './articles/neuralnote-review'
 import { article as a_waveprompt_review } from './articles/waveprompt-review'
 import { article as a_separatevocals_review } from './articles/separatevocals-review'
+import { article as a_transcribeit_review } from './articles/transcribeit-review'
 import { article as a_crisp_video_review } from './articles/crisp-video-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 import { article as a_nodetool_review } from './articles/nodetool-review'
@@ -2785,6 +2786,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'neuralnote-review': a_neuralnote_review,
   'waveprompt-review': a_waveprompt_review,
   'separatevocals-review': a_separatevocals_review,
+  'transcribeit-review': a_transcribeit_review,
   'crisp-video-review': a_crisp_video_review,
   'vieneu-tts-review': a_vieneu_tts_review,
   'nodetool-review': a_nodetool_review,

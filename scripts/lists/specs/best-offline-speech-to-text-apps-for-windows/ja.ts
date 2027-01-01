@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けオフライン文字起こしアプリおすすめ8選：ファイルとライブ字幕',
-  seoTitle: 'Windows向けオフライン文字起こしアプリおすすめ8選',
-  metaDescription: 'Windowsで使えるオフライン文字起こしアプリ8つを紹介します。Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispyなどをインストール方法、GPU、ライブ字幕で比べます。',
-  twitterDescription: 'Windowsにどの文字起こしアプリを入れるべきか。ファイル、字幕、ライブ字幕向けの8つを紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: 'Windowsパソコンで音声をテキストにする方法は、ほとんどが次の8つのアプリでカバーできます。{app:vibe-transcribe}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp}、{app:faster-whisper}です。このリストは、ファイル、字幕ファイル、ライブ字幕、自作スクリプトのそれぞれにどれを入れるべきかと、各提供元がインストールやグラフィックスカードについて述べている内容を示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはWindowsを挙げている音声認識タグのアプリ{N}個をすべて載せています。',
+  title: 'Windows向けオフライン文字起こしアプリおすすめ9選：ファイルとライブ字幕',
+  seoTitle: 'Windows向けオフライン文字起こしアプリおすすめ9選',
+  metaDescription: 'Windowsで使えるオフライン文字起こしアプリ9つを紹介します。Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispyなどをインストール方法、GPU、ライブ字幕で比べます。',
+  twitterDescription: 'Windowsにどの文字起こしアプリを入れるべきか。ファイル、字幕、ライブ字幕向けの9つを紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: 'Windowsパソコンで音声をテキストにする方法は、ほとんどが次の9つのアプリでカバーできます。{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp}、{app:faster-whisper}です。このリストは、ファイル、字幕ファイル、ライブ字幕、自作スクリプトのそれぞれにどれを入れるべきかと、各提供元がインストールやグラフィックスカードについて述べている内容を示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはWindowsを挙げている音声認識タグのアプリ{N}個をすべて載せています。',
   audience: '音声を文字起こしサービスにアップロードせずに、録音、動画、ライブの音声をテキストにしたいWindowsパソコンのユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Windows オフライン 文字起こし',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'インストール方法、提供元が挙げるグラフィックスカード、出力形式を基準にWindows向けに選んだ8つの音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'インストール方法、提供元が挙げるグラフィックスカード、出力形式を基準にWindows向けに選んだ9つの音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のパソコンの上でアプリが処理することを指します。オンラインのエンジンも使えるアプリがあるため、「動作環境」の列を確認してください。',
     items: [
       'Windowsのインストーラー付きで無料の万能型：{app:vibe-transcribe}。',
       '字幕ファイル：{app:buzz-captions}。編集もしたい場合は{app:subtitle-edit}。',
       'パソコンで再生中の音声のライブ字幕：{app:audioscript}。ファイル、マイク、オーバーレイを1つで：{app:openasr}。',
       '一括処理が有料プランにあるアプリ：{app:whispy}。自作コード向け：{app:whisper-cpp}または{app:faster-whisper}。',
+      '録音フォルダーをSRT付きで処理（1日3ファイルまで無料）：{app:transcribeit}。',
       '音声入力（声で文字を打つ）や会議メモは別の用途で、それぞれ専用のリストがあります。',
     ],
   },
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**パソコンで再生中の通話、配信、動画のライブ字幕：**{app:audioscript}。**自分のマイクの字幕：**{app:openasr}。',
       '**録音のフォルダ、またはファイルとライブ音声を1つのアプリで：**{app:openasr}。**無料の基本機能と有料の一括処理・話者検出：**{app:whispy}。',
       '**NVIDIAカードと自作スクリプト：**{app:faster-whisper}。**CPU、CUDA、Vulkan向けビルドとローカルサーバー：**{app:whisper-cpp}。',
+      '**インタビューや講義のフォルダーを、画面操作でテキストとSRTにする：**{app:transcribeit}。1日3ファイルまで無料。',
       '**Windows on ARMのパソコン：**先にダウンロード一覧を確認してください。Subtitle EditはARM64のzipを挙げ、Vibe、OpenASR、AudioScript、Whispyはx64と記載しています。',
     ],
   },
@@ -102,9 +104,16 @@ export const copy: ListCopy = {
       why: '**faster-whisperは、CTranslate2経由でWhisperモデルを実行する、MITライセンスの無料のPythonライブラリで、自作スクリプトを書く人向けです。** [README](https://github.com/SYSTRAN/faster-whisper)は、GPUの利用にはCUDA 12向けのNVIDIAのcuBLASとcuDNNが必要だと述べ、それらのライブラリのpipによる導入はLinuxのみと記されているため、WindowsユーザーにはPurfviewのwhisper-standalone-winアーカイブを案内しています。Python 3.9以降が必要で、プロセッサ向けのint8の例があり、FFmpegを別途インストールする必要はないとあります。',
       skip: 'Pythonを書かない場合や、AMDまたはIntelのグラフィックスカードでGPU高速化を使いたい場合は見送ってください。READMEが挙げるのはNVIDIAのライブラリだけで、AMDとIntelにVulkanを挙げているのはVibeのREADMEです。',
     },
+    {
+      slug: 'transcribeit',
+      role: 'SRT出力に対応したWindows向け一括文字起こし',
+      bestFor: '録音フォルダーの処理、SRTファイル',
+      why: '**TranscribeItは、音声・動画ファイルの一覧やフォルダー全体をWindowsパソコン上でテキストにします。** [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/)は、ローカルモデルでオフライン動作し、GPUは不要で、.txtとタイムコード付き.srtを書き出せると説明しています。提供元の[wingetの説明](https://github.com/microsoft/winget-pkgs/pull/517048)はParakeet V3モデル（約400 MB、初回のみダウンロード）を挙げ、提供元の[ソフト紹介記事](https://www.softorbits.net/how-to/best-audio-transcription-software.html)は話者ラベルと25言語に触れています。',
+      skip: 'ライブ音声入力、オープンソース、無制限の無料利用が必要なら見送ってください。録音済みファイル向けで、ソースは非公開、提供元によると無料モードは1日3ファイルまでです。言語は先に確認してください。製品ページは25言語に日本語を含めていますが、紹介記事の25言語の一覧に日本語はありません。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -125,7 +134,7 @@ export const copy: ListCopy = {
     title: '選定方法',
     content: [
       '価格、ライセンス、対応プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1回だけ保存されています。このページはそこから読み取るため、アプリのレビューと食い違うことはありません。ここに記すライセンスはアプリ本体のものです。アプリがダウンロードする音声モデルには、それぞれ別のライセンスがあります。',
-      '8つの候補は、表の{N}個のアプリの中から、インストール方法、提供元が挙げるグラフィックスカード、出力形式というWindows向けの基準で選びました。各候補のWindowsに関する情報は、提供元のREADME、リリースページ、ウェブサイトに基づき、その行にリンクしています。PromptQuorumはこのリストのためにこれらのアプリを実行も測定もしていないため、精度や速度については何も述べていません。',
+      '9つの候補は、表の{N}個のアプリの中から、インストール方法、提供元が挙げるグラフィックスカード、出力形式というWindows向けの基準で選びました。各候補のWindowsに関する情報は、提供元のREADME、リリースページ、ウェブサイトに基づき、その行にリンクしています。PromptQuorumはこのリストのためにこれらのアプリを実行も測定もしていないため、精度や速度については何も述べていません。',
       'アプリは、PromptQuorumのレビューがある場合にのみ掲載します。日付のある更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
       { q: 'これらのアプリでNVIDIAのグラフィックスカードが必要なのはどれですか。', a: 'NVIDIA専用なのは、faster-whisperの文書化されたGPU経路だけです。OpenASRのREADMEは基本をプロセッサとし、Whisper.cppのREADMEはCPUのみの推論を挙げ、VibeのREADMEはNVIDIA、AMD、IntelのカードにVulkanを挙げ、Subtitle Editのドキュメントはプロセッサ向けのエンジンを挙げています。各アプリがお使いのパソコンでどのくらいの速さで動くかは、このリストでは測定していません。' },
       { q: 'Windowsでライブ字幕を出せるアプリはどれですか。', a: '提供元によれば、AudioScriptはシステム音声、1つのアプリの音声、またはマイクに字幕を付けます。OpenASRはライブ字幕のオーバーレイを説明しており、BuzzのREADMEはマイクからのライブ文字起こしを説明しています。そのほかの候補はファイルを対象にしています。' },
       { q: '字幕ファイルに書き出せるアプリはどれですか。', a: 'BuzzはTXT、SRT、VTTに書き出します。VibeのREADMEはSRT、VTT、TXT、HTML、PDF、JSON、DOCXを、OpenASRのREADMEはテキスト、SRT、VTT、JSONを、Whispyのサイトは無料の基本機能にTXT、SRT、Word、PDFを挙げています。Subtitle Edit自体が字幕エディタで、AudioScriptのページにはMarkdownでの書き出しが載っています。' },
-      { q: 'これらのアプリで無料なのはどれですか。', a: 'Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whisper.cpp、faster-whisperは無料と記録されています。Whispyは基本機能が無料で有料のProプランがあり、提供元は一括処理と話者検出をProに含めています。制限や任意の有料部分は、各アプリのレビューで確認してください。' },
+      { q: 'これらのアプリで無料なのはどれですか。', a: 'Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whisper.cpp、faster-whisperは無料と記録されています。Whispyは基本機能が無料で有料のProプランがあり、提供元は一括処理と話者検出をProに含めています。制限や任意の有料部分は、各アプリのレビューで確認してください。TranscribeItはフリーミアムで、1日3ファイルまで無料、有料ライセンスでこの上限がなくなります。' },
       { q: 'Windowsでの音声認識と音声入力の違いは何ですか。', a: '音声認識は、既存の録音やライブの音声を文字起こしにするものです。音声入力は、話した内容を今使っているWindowsアプリに入力するものです。多くのアプリは両方に対応していますが、主に作られているのはどちらか一方です。後者の用途は[Windows向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-windows)で扱っています。' },
       { q: 'ローカルでの文字起こしは音声をどこかに送りますか。', a: 'アプリとエンジンの設定によります。「動作環境」の列にはローカルまたはハイブリッドと表示され、BuzzとSubtitle Editは任意のオンラインエンジンを説明しています。Whispyのダウンロードページはモデルのダウンロード前に無料アカウントでのサインインを求め、AudioScriptのページは認識を同梱モデルでローカルに行うと述べています。機密性の高い録音を処理する前に、アプリのレビューのデータに関する部分を読んでください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係を持っておらず、ここにあるどのリンクも報酬を生みません。' },

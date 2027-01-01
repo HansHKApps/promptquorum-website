@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 8선',
-  seoTitle: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 8선',
-  metaDescription: '오디오와 영상을 내 기기에서 텍스트로 바꿔 주는 앱 8개를 소개합니다. Vibe, Buzz, OpenASR, Aiko, WhisperX 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 음성 텍스트 변환 앱을 골라야 할까요? 내 기기에서 작동하는 앱 8개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '녹음을 내 기기에서 텍스트로 바꾸는 방법은 대부분 다음 8개 앱으로 해결됩니다. {app:vibe-transcribe}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx}, {app:whisper-cpp}입니다. 이 목록은 컴퓨터, 스마트폰, 직접 작성한 코드에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 음성 텍스트 변환 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 9선',
+  seoTitle: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 9선',
+  metaDescription: '오디오와 영상을 내 기기에서 텍스트로 바꿔 주는 앱 9개를 소개합니다. Vibe, Buzz, OpenASR, Aiko, WhisperX 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 음성 텍스트 변환 앱을 골라야 할까요? 내 기기에서 작동하는 앱 9개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '녹음을 내 기기에서 텍스트로 바꾸는 방법은 대부분 다음 9개 앱으로 해결됩니다. {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx}, {app:whisper-cpp}입니다. 이 목록은 컴퓨터, 스마트폰, 직접 작성한 코드에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 음성 텍스트 변환 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
   audience: '오디오를 전사 서비스에 올리지 않고 인터뷰, 강의, 통화, 영상을 텍스트로 바꾸고 싶은 사람',
   readTime: '7분 읽기',
   primaryTerm: '오프라인 음성 텍스트 변환 앱',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 음성 텍스트 변환 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 음성 텍스트 변환 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '음성 텍스트 변환은 말소리를 글로 바꾸는 기술입니다. "로컬"은 앱이 오디오를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 데스크톱 앱: {app:vibe-transcribe}(Windows, macOS, Linux).',
       'iPhone과 iPad: {app:aiko}(유료) 또는 {app:private-transcriber}(무료).',
       '자막 파일: {app:buzz-captions}. 화자 라벨과 전사 편집기가 있는 Linux 앱: {app:transcribe-offline}.',
       '직접 작성한 코드에서 쓰려면: {app:whisperx} 또는 {app:whisper-cpp}.',
+      '녹음 폴더를 SRT 파일까지, 하루 3개 무료: {app:transcribeit}.',
       '받아쓰기(음성으로 입력)와 회의 노트는 다른 용도이며 각각 별도의 목록이 있습니다.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone 또는 iPad, 1회 결제:** {app:aiko}. **무료:** {app:private-transcriber}.',
       '**Linux에서 화자 라벨과 전사 편집기 사용:** {app:transcribe-offline}.',
       '**직접 만든 스크립트와 파이프라인:** 단어별 타임스탬프와 화자 라벨은 {app:whisperx}, 서버 옵션이 있는 로컬 엔진은 {app:whisper-cpp}.',
+      '**인터뷰나 강의 녹음 폴더를 화면에서 텍스트와 SRT 파일로 만들기:** {app:transcribeit}, 하루 3개 파일 무료.',
       '**한 가지 기기만 쓸 때:** [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Whisper.cpp는 CPU와 GPU에 최적화된 MIT 라이선스의 무료 로컬 음성 인식 엔진입니다.** [README](https://github.com/ggml-org/whisper.cpp)에는 마이크 실시간 변환 예제와 다른 도구가 호출할 수 있는 HTTP 변환 서버 예제가 설명되어 있으며, [Buzz의 README](https://github.com/chidiwilliams/buzz)도 Whisper.cpp를 지원 백엔드로 언급합니다.',
       skip: '터미널이 익숙하지 않다면 건너뛰십시오. 같은 모델을 창으로 쓰려면 Vibe나 Buzz를 고르십시오.',
     },
+    {
+      slug: 'transcribeit',
+      role: 'SRT 파일까지 만드는 Windows 일괄 변환',
+      bestFor: '녹음 폴더 일괄 처리, SRT 파일',
+      why: '**TranscribeIt는 Windows PC에서 여러 오디오·영상 파일이나 폴더 전체를 텍스트로 바꿉니다.** [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/)에 따르면 로컬 모델로 오프라인에서 작동하고 GPU가 필요 없으며 .txt와 타임코드가 있는 .srt 파일을 내보냅니다. 제작사의 [winget 설명](https://github.com/microsoft/winget-pkgs/pull/517048)은 Parakeet V3 모델(약 400 MB, 한 번만 내려받음)을 밝히고, 제작사의 [프로그램 비교 글](https://www.softorbits.net/how-to/best-audio-transcription-software.html)은 화자 구분과 25개 언어를 설명합니다.',
+      skip: '실시간 받아쓰기, 오픈 소스, 무제한 무료 사용이 필요하다면 건너뛰세요. 녹음된 파일을 변환하는 앱이고 소스는 비공개이며, 제작사에 따르면 무료 모드는 하루 3개 파일까지입니다. 언어를 먼저 확인하세요. 제품 페이지는 25개 언어에 일본어를 넣었지만 비교 글의 25개 언어 목록에는 일본어가 없습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -145,7 +154,7 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '오프라인에서 쓸 수 있는 가장 좋은 음성 텍스트 변환 앱은 무엇입니까?', a: '컴퓨터를 쓰는 대부분의 사용자에게는 Vibe입니다. 무료이고 MIT 라이선스이며 Windows, macOS, Linux에서 작동합니다. iPhone에서는 Aiko(유료, 1회 결제) 또는 Private Transcriber Offline(무료)입니다. 알맞은 선택은 기기와, 자막, 화자 라벨, 코드 접근이 필요한지에 따라 달라집니다.' },
-      { q: '이 앱들 중 무료인 것은 무엇입니까?', a: 'Vibe, Buzz(오픈소스 버전), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX, Whisper.cpp는 무료로 기록되어 있습니다. Aiko는 1회 결제로 쓰는 유료 앱입니다. 제한과 선택적 유료 부분은 각 리뷰에서 확인하십시오.' },
+      { q: '이 앱들 중 무료인 것은 무엇입니까?', a: 'Vibe, Buzz(오픈소스 버전), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX, Whisper.cpp는 무료로 기록되어 있습니다. Aiko는 1회 결제로 쓰는 유료 앱입니다. 제한과 선택적 유료 부분은 각 리뷰에서 확인하십시오. TranscribeIt는 프리미엄(freemium)으로 등록되어 있습니다. 하루 3개 파일은 무료이며 유료 라이선스를 구매하면 이 제한이 없어집니다.' },
       { q: 'iPhone에서 작동하는 앱은 무엇입니까?', a: 'Aiko와 Private Transcriber Offline이 이 페이지의 iPhone용 추천 두 가지입니다. 마지막 표에는 "플랫폼"에 iOS가 표시된 태그 앱이 모두 나와 있습니다.' },
       { q: '화자를 구분해 표시하는 앱은 무엇입니까?', a: 'Vibe, Buzz, OpenASR, Transcribe Offline, WhisperX의 README에는 화자 라벨(화자 구분, 화자 식별 또는 화자 분리)이 설명되어 있습니다. Aiko 제작사는 화자 식별을 아직 지원하지 않는다고 밝힙니다. Private Transcriber Offline과 Whisper.cpp는 의존하기 전에 제작사 페이지를 확인하십시오.' },
       { q: '음성 텍스트 변환과 받아쓰기는 무엇이 다릅니까?', a: '음성 텍스트 변환은 이미 있는 녹음이나 실시간 스트림을 전사본으로 바꿉니다. 받아쓰기는 지금 쓰고 있는 앱에 말한 내용을 입력해 줍니다. 두 가지를 모두 하는 앱이 많지만, 각 앱은 주로 한쪽을 위해 만들어졌습니다.' },
