@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-en.webp",
-    "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-    "seoTitle": "SpeakoFlow Review: Open-Source Dictation and Assistant",
+    "title": "SpeakoFlow Review: Free Local Dictation With AI Assistant",
+    "seoTitle": "SpeakoFlow Review: Free Local Dictation With AI Assistant",
     "intro": "SpeakoFlow is an open-source desktop app for Windows, macOS and Linux that types what you say into any app and answers spoken questions; its maker calls it free. This review covers features, privacy limits, install notes and alternatives.",
-    "metaDescription": "SpeakoFlow is an open-source dictation and voice assistant app for Windows, Mac and Linux, free and local by default per the maker. Features, limits.",
-    "twitterDescription": "SpeakoFlow review: open-source dictation, voice assistant and meeting notes for Windows, Mac and Linux, free per the maker. Sources checked, not hands-on tested.",
+    "metaDescription": "SpeakoFlow review: free MIT dictation that types into any app and has an assistant that can run offline. Downloads, setup, hardware and privacy.",
+    "twitterDescription": "SpeakoFlow review: free MIT dictation that types into any app and has an assistant that can run offline. Downloads, setup, hardware and privacy.",
     "audience": "People on Windows, Mac or Linux who want to dictate into any app, ask a voice assistant questions or record meetings, and who want to know what stays on the computer and what needs a cloud key.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**According to its maker, SpeakoFlow is a free, open-source desktop app that turns speech into text in any app and adds a voice assistant and meeting notes.** It runs on Windows, macOS and Linux and is MIT-licensed. The maker says speech is transcribed on your own computer by default, and cloud services stay off until you add your own API key. This review is based on the repository, the website and the privacy page, not on hands-on testing.",
+    "leadAnswerBlock": "**SpeakoFlow types what you say into any app and also answers spoken questions, with an assistant that can run offline on your computer, according to the [maker’s README](https://github.com/AbhishekBarali/SpeakoFlow#readme).** It is free, MIT-licensed and runs on Windows, macOS and Linux; cloud services stay off until you add your own API key.",
     "quickAnswerTop": {
       "en": {
         "question": "Does SpeakoFlow send my voice to the cloud?",
@@ -56,6 +56,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Get SpeakoFlow",
         "anchor": "get-it"
+      },
+      {
+        "label": "How to Set Up SpeakoFlow",
+        "anchor": "setup"
+      },
+      {
+        "label": "SpeakoFlow Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "At a Glance",
@@ -113,8 +129,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "According to the maker, speech models run on the computer by default; cloud speech, assistant and voice providers are optional and need your own API key.",
           "Three shortcuts: dictate, ask the assistant, and a hands-free spoken conversation; meeting notes are marked beta.",
           "Optional extras, all off by default per the maker: AI cleanup, screen vision, web search and memory.",
-          "The Windows and macOS installers are not signed by a known publisher yet, according to the README; macOS needs a one-time Terminal command.",
-          "Latest release read: 2.2.0, published on 21 October 2026; last commit on the main branch on 31 October 2026."
+          "Latest release: 2.2.0, published on 21 October 2026; latest commit on 29 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review rests on the repository, the website and the privacy page."
+          }
         ]
       },
       "getIt": {
@@ -151,6 +172,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The README also lists an Arch Linux package (speakoflow-bin in the AUR). According to the README, the Windows and macOS builds are not signed by a known publisher yet: Windows may show a SmartScreen notice, and macOS needs a one-time Terminal command to clear the quarantine flag. Read the install notes in the README before you decide."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up SpeakoFlow",
+        "content": [
+          "**The steps follow the [README](https://github.com/AbhishekBarali/SpeakoFlow#install).**"
+        ],
+        "numberedItems": [
+          "Download the file for your system from the [releases page](https://github.com/AbhishekBarali/SpeakoFlow/releases).",
+          "Windows: run the .exe. If SmartScreen appears, the README says to choose More info, then Run anyway.",
+          "macOS: drag SpeakoFlow into Applications. The README gives the command `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`; run it only on a download from the official page.",
+          "Linux: install the .deb, use the AUR package on Arch, or make the AppImage executable.",
+          "Pick a speech model on first launch and grant microphone (and on macOS accessibility) permission.",
+          "Click into a text field, hold the dictation keys (Windows: Left Ctrl + Left Win; macOS: Fn; Linux: Ctrl + Space), speak and let go."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "SpeakoFlow Hardware Requirements",
+        "content": [
+          "**These are the platform conditions the README states.**"
+        ],
+        "items": [
+          "**Processing:** local speech models run on the graphics card or the processor; no RAM figure is given.",
+          "**Intel Mac:** macOS 14 or later, processor only, slower than Apple silicon.",
+          "**Linux:** glibc 2.39 or newer, so Debian 13, Ubuntu 24.04 or later; x86_64 and ARM64.",
+          "**Downloads:** speech models are fetched in the app; SpeakoFlow Mini cleanup is 795 MB."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Reply to a message by voice.** Select the text, hold the Ask keys and say “write a polite reply”; insert or replace the result.",
+          "**Talk a problem through.** Start a conversation and the assistant answers out loud until you press the keys again.",
+          "**Write up a meeting (beta).** Press Start recording before a call and get a summary, decisions and next steps."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting the other side of a Mac call to be recorded.** The README says this needs a virtual audio device such as BlackHole.",
+          "**Installing on Ubuntu 22.04 or Debian 12.** The packages need glibc 2.39.",
+          "**Updating from 1.4 or earlier inside the app.** Download 2.0 or later once and install it over the old version.",
+          "**Permission screen keeps waiting after a Mac update.** Use Reset permission and enable the app again."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -169,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last commit (main)",
-            "SpeakoFlow": "31 October 2026"
+            "SpeakoFlow": "29 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -217,12 +285,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Speech models",
             "What the project says": "69 in the catalog, e.g. Parakeet, Whisper",
-            "Limit": "Accuracy and model licences not checked here"
+            "Limit": "Accuracy depends on the model you pick"
           },
           {
             "Item": "Languages",
             "What the project says": "Whisper 99; Nemotron 28 with auto-detect",
-            "Limit": "Accuracy per language not tested"
+            "Limit": "Accuracy varies by language and model"
           },
           {
             "Item": "Assistant",
@@ -255,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the maker, speech is transcribed on the computer by default, the app has no telemetry, analytics or account, and data leaves the computer only for services you set up.** PromptQuorum did not inspect the traffic."
+          "**According to the maker, speech is transcribed on the computer by default, the app has no telemetry, analytics or account, and data leaves the computer only for services you set up.**"
         ],
         "items": [
           "The privacy page says a cloud speech service receives recordings only if you pick one instead of a local model, and a remote assistant provider receives your questions, selected text and conversation context.",
@@ -321,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which languages does SpeakoFlow support?",
-            "a": "The README names Whisper models for 99 languages and Nemotron for 28 languages with automatic detection, plus an interface in 20 languages. SpeakoFlow Mini cleanup handles English for now. PromptQuorum did not test accuracy per language."
+            "a": "The README names Whisper models for 99 languages and Nemotron for 28 languages with automatic detection, plus an interface in 20 languages. SpeakoFlow Mini cleanup handles English for now."
           },
           {
             "q": "Does SpeakoFlow need a GPU?",
@@ -342,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "SpeakoFlow suits people who want open-source dictation, which the maker describes as free, with an optional voice assistant and meeting notes on Windows, Mac or Linux, and with the speech models running on their own computer by default, according to the maker.",
-          "The reservations: PromptQuorum did not test speed or accuracy; the project is young (the repository was created in June 2026) and led by an individual developer whose pages name no company or country; the Windows and macOS installers are unsigned, according to the README; and any cloud provider you connect receives your data under its own terms."
+          "Good to know: the project is young (repository created in June 2026) and led by an individual developer; the Windows and macOS installers are not yet signed, according to the README; and a cloud provider you connect receives your data under its own terms."
         ]
       },
       "sources": {
@@ -364,9 +432,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "free local dictation with an assistant that can run offline",
+      "fact": "The README says speech is transcribed on your computer by default and the assistant can use a built-in model that works offline, or Ollama or LM Studio.",
+      "sourceUrl": "https://github.com/AbhishekBarali/SpeakoFlow#readme",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://www.speakoflow.com"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -374,11 +449,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-de.webp",
-    "title": "SpeakoFlow Test: Open-Source-Diktieren und Sprachassistent",
-    "seoTitle": "SpeakoFlow Test: Open-Source-Diktieren und Assistent",
-    "intro": "SpeakoFlow ist eine Open-Source-Desktop-App für Windows, macOS und Linux, die Gesprochenes in jede App tippt und gesprochene Fragen beantwortet; der Hersteller nennt sie kostenlos. Der Test behandelt Funktionen, Datenschutzgrenzen, Installation und Alternativen.",
-    "metaDescription": "SpeakoFlow: Open-Source-App für Diktat und Sprachassistent (Windows, Mac, Linux), laut Hersteller kostenlos und standardmäßig lokal. Funktionen, Grenzen.",
-    "twitterDescription": "SpeakoFlow im Test: Open-Source-Diktieren, Sprachassistent und Meeting-Notizen für Windows, Mac und Linux, laut Hersteller kostenlos. Quellen geprüft, nicht praktisch getestet.",
+    "title": "SpeakoFlow-Rezension: lokales Diktieren mit KI-Assistent",
+    "seoTitle": "SpeakoFlow-Rezension: lokales Diktieren mit KI-Assistent",
+    "intro": "SpeakoFlow ist eine Open-Source-Desktop-App für Windows, macOS und Linux, die Gesprochenes in jede App tippt und gesprochene Fragen beantwortet; der Hersteller nennt sie kostenlos. Diese Rezension behandelt Funktionen, Datenschutzgrenzen, Installation und Alternativen.",
+    "metaDescription": "SpeakoFlow-Rezension: kostenloses MIT-Diktieren in jede App mit einem Assistenten, der offline laufen kann. Download, Einrichtung, Hardware, Datenschutz.",
+    "twitterDescription": "SpeakoFlow-Rezension: kostenloses MIT-Diktieren in jede App mit einem Assistenten, der offline laufen kann. Download, Einrichtung, Hardware, Datenschutz.",
     "audience": "Nutzer von Windows, Mac oder Linux, die in jede App diktieren, einem Sprachassistenten Fragen stellen oder Meetings aufnehmen möchten und wissen wollen, was auf dem Rechner bleibt und was einen Cloud-Schlüssel braucht.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -393,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Laut Hersteller ist SpeakoFlow eine kostenlose Open-Source-Desktop-App, die Sprache in jeder App in Text umwandelt und einen Sprachassistenten sowie Meeting-Notizen hinzufügt.** Sie läuft unter Windows, macOS und Linux und steht unter der MIT-Lizenz. Der Hersteller sagt, Sprache werde standardmäßig auf Ihrem eigenen Rechner transkribiert, und Cloud-Dienste blieben aus, bis Sie einen eigenen API-Schlüssel eintragen. Der Test beruht auf Repository, Website und Datenschutzseite, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**SpeakoFlow tippt Gesprochenes in jede App und beantwortet auch gesprochene Fragen; der Assistent kann laut [README des Entwicklers](https://github.com/AbhishekBarali/SpeakoFlow#readme) offline auf Ihrem Rechner laufen.** Die App ist kostenlos, MIT-lizenziert und läuft unter Windows, macOS und Linux; Cloud-Dienste bleiben aus, bis Sie einen eigenen API-Schlüssel hinterlegen.",
     "quickAnswerTop": {
       "de": {
         "question": "Sendet SpeakoFlow meine Stimme in die Cloud?",
@@ -414,6 +489,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "SpeakoFlow holen",
         "anchor": "get-it"
+      },
+      {
+        "label": "SpeakoFlow einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen für SpeakoFlow",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Auf einen Blick",
@@ -471,8 +562,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut Hersteller laufen die Sprachmodelle standardmäßig auf dem Rechner; Cloud-Anbieter für Sprache, Assistent und Stimme sind optional und brauchen Ihren eigenen API-Schlüssel.",
           "Drei Kürzel: diktieren, den Assistenten fragen und ein freihändiges Gespräch; Meeting-Notizen sind als Beta markiert.",
           "Optionale Extras, laut Hersteller alle standardmäßig aus: Textbereinigung (AI cleanup), Bildschirmerkennung, Websuche und Gedächtnis.",
-          "Die Installer für Windows und macOS sind laut README noch nicht von einem bekannten Herausgeber signiert; unter macOS ist einmalig ein Terminal-Befehl nötig.",
-          "Gelesene aktuelle Version: 2.2.0, veröffentlicht am 21. Oktober 2026; letzter Commit im Hauptzweig am 31. Oktober 2026."
+          "Neueste Version: 2.2.0, veröffentlicht am 21. Oktober 2026; letzter Commit am 29. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst ausprobiert: Diese Rezension stützt sich auf Repository, Website und Datenschutzseite."
+          }
         ]
       },
       "getIt": {
@@ -509,6 +605,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Die README nennt außerdem ein Arch-Linux-Paket (speakoflow-bin im AUR). Laut README sind die Windows- und macOS-Builds noch nicht von einem bekannten Herausgeber signiert: Windows kann einen SmartScreen-Hinweis zeigen, und macOS braucht einmalig einen Terminal-Befehl, um die Quarantäne-Markierung zu entfernen. Lesen Sie die Installationshinweise in der README, bevor Sie sich entscheiden."
       },
+      "setup": {
+        "id": "setup",
+        "title": "SpeakoFlow einrichten",
+        "content": [
+          "**Die Schritte folgen dem [README](https://github.com/AbhishekBarali/SpeakoFlow#install).**"
+        ],
+        "numberedItems": [
+          "Laden Sie die Datei für Ihr System von der [Release-Seite](https://github.com/AbhishekBarali/SpeakoFlow/releases).",
+          "Windows: Starten Sie die .exe. Erscheint SmartScreen, wählen Sie laut README „Weitere Informationen“ und „Trotzdem ausführen“.",
+          "macOS: Ziehen Sie SpeakoFlow in den Programme-Ordner. Das README nennt den Befehl `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`; nutzen Sie ihn nur für Downloads von der offiziellen Seite.",
+          "Linux: Installieren Sie das .deb, nutzen Sie unter Arch das AUR-Paket oder machen Sie das AppImage ausführbar.",
+          "Wählen Sie beim ersten Start ein Sprachmodell und erlauben Sie Mikrofon (unter macOS auch Bedienungshilfen).",
+          "Klicken Sie in ein Textfeld, halten Sie die Diktiertasten (Windows: linke Strg + linke Win; macOS: Fn; Linux: Strg + Leertaste), sprechen und loslassen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen für SpeakoFlow",
+        "content": [
+          "**Diese Voraussetzungen nennt das README.**"
+        ],
+        "items": [
+          "**Verarbeitung:** Lokale Sprachmodelle laufen auf Grafikkarte oder Prozessor; eine RAM-Angabe fehlt.",
+          "**Intel-Mac:** macOS 14 oder neuer, nur Prozessor, langsamer als Apple Silicon.",
+          "**Linux:** glibc 2.39 oder neuer, also Debian 13, Ubuntu 24.04 oder neuer; x86_64 und ARM64.",
+          "**Downloads:** Sprachmodelle lädt die App; die Nachbearbeitung SpeakoFlow Mini ist 795 MB groß."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Per Stimme antworten.** Text markieren, Fragetasten halten und „schreibe eine höfliche Antwort“ sagen; Ergebnis einfügen oder ersetzen.",
+          "**Ein Problem durchsprechen.** Starten Sie ein Gespräch; der Assistent antwortet laut, bis Sie die Tasten erneut drücken.",
+          "**Besprechung protokollieren (Beta).** Vor dem Anruf Start recording drücken und Zusammenfassung, Beschlüsse und nächste Schritte erhalten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Erwarten, dass am Mac die Gegenseite aufgenommen wird.** Laut README braucht das ein virtuelles Audiogerät wie BlackHole.",
+          "**Auf Ubuntu 22.04 oder Debian 12 installieren.** Die Pakete benötigen glibc 2.39.",
+          "**Von 1.4 oder älter in der App aktualisieren.** Laden Sie 2.0 oder neuer einmal herunter und installieren Sie darüber.",
+          "**Berechtigungsfenster wartet nach einem Mac-Update.** „Reset permission“ nutzen und die App neu aktivieren."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -527,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letzter Commit (main)",
-            "SpeakoFlow": "31. Oktober 2026"
+            "SpeakoFlow": "29. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -575,12 +718,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Punkt": "Sprachmodelle",
             "Laut Projekt": "69 im Katalog, z. B. Parakeet, Whisper",
-            "Grenze": "Genauigkeit und Modelllizenzen hier ungeprüft"
+            "Grenze": "Die Genauigkeit hängt vom gewählten Modell ab"
           },
           {
             "Punkt": "Sprachen",
             "Laut Projekt": "Whisper 99; Nemotron 28 mit Auto-Erkennung",
-            "Grenze": "Genauigkeit je Sprache ungetestet"
+            "Grenze": "Die Genauigkeit variiert je nach Sprache und Modell"
           },
           {
             "Punkt": "Assistent",
@@ -613,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Hersteller wird Sprache standardmäßig auf dem Rechner transkribiert, die App hat keine Telemetrie, keine Analysen und kein Konto, und Daten verlassen den Rechner nur für Dienste, die Sie selbst einrichten.** PromptQuorum hat den Datenverkehr nicht geprüft."
+          "**Laut Entwickler wird Sprache standardmäßig auf dem Rechner transkribiert, die App hat weder Telemetrie noch Analyse oder Konto, und Daten verlassen den Rechner nur für Dienste, die Sie selbst einrichten.**"
         ],
         "items": [
           "Die Datenschutzseite sagt, ein Cloud-Sprachdienst erhalte Aufnahmen nur, wenn Sie ihn statt eines lokalen Modells wählen, und ein entfernter Assistenten-Anbieter erhalte Ihre Fragen, markierten Text und den Gesprächskontext.",
@@ -679,7 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Sprachen unterstützt SpeakoFlow?",
-            "a": "Die README nennt Whisper-Modelle für 99 Sprachen und Nemotron für 28 Sprachen mit automatischer Erkennung sowie eine Oberfläche in 20 Sprachen. Die Bereinigung mit SpeakoFlow Mini beherrscht bisher Englisch. PromptQuorum hat die Genauigkeit je Sprache nicht getestet."
+            "a": "Das README nennt Whisper-Modelle für 99 Sprachen und Nemotron für 28 Sprachen mit automatischer Erkennung sowie eine Oberfläche in 20 Sprachen. Die Nachbearbeitung SpeakoFlow Mini beherrscht derzeit nur Englisch."
           },
           {
             "q": "Braucht SpeakoFlow eine GPU?",
@@ -700,7 +843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "SpeakoFlow eignet sich für Menschen, die Open-Source-Diktieren, das der Hersteller als kostenlos beschreibt, mit optionalem Sprachassistenten und Meeting-Notizen unter Windows, Mac oder Linux wollen, wobei die Sprachmodelle laut Hersteller standardmäßig auf dem eigenen Rechner laufen.",
-          "Die Vorbehalte: PromptQuorum hat Tempo und Genauigkeit nicht getestet; das Projekt ist jung (das Repository entstand im Juni 2026) und wird von einem Einzelentwickler geleitet, dessen Seiten weder Firma noch Land nennen; die Windows- und macOS-Installer sind laut README unsigniert; und jeder Cloud-Anbieter, den Sie verbinden, erhält Ihre Daten nach seinen eigenen Bedingungen."
+          "Gut zu wissen: Das Projekt ist jung (Repository seit Juni 2026) und wird von einem einzelnen Entwickler geführt; die Installer für Windows und macOS sind laut README noch nicht signiert; ein verbundener Cloud-Anbieter erhält Ihre Daten nach seinen eigenen Bedingungen."
         ]
       },
       "sources": {
@@ -724,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -732,11 +875,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-es.webp",
-    "title": "Reseña de SpeakoFlow: dictado de código abierto y asistente de voz",
-    "seoTitle": "Reseña de SpeakoFlow: dictado abierto y asistente de voz",
+    "title": "Reseña de SpeakoFlow: dictado local con asistente de IA",
+    "seoTitle": "Reseña de SpeakoFlow: dictado local con asistente de IA",
     "intro": "SpeakoFlow es una app de escritorio de código abierto para Windows, macOS y Linux que escribe lo que dices en cualquier app y responde preguntas habladas; su creador la llama gratuita. La reseña cubre funciones, límites de privacidad, instalación y alternativas.",
-    "metaDescription": "SpeakoFlow: app de código abierto de dictado y asistente de voz (Windows, Mac, Linux), gratuita y local por defecto según el creador. Funciones y límites.",
-    "twitterDescription": "Reseña de SpeakoFlow: dictado, asistente de voz y notas de reuniones de código abierto para Windows, Mac y Linux, gratis según el creador. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Reseña de SpeakoFlow: dictado MIT gratuito en cualquier app, con un asistente que puede funcionar sin conexión. Descarga, ajustes, hardware y privacidad.",
+    "twitterDescription": "Reseña de SpeakoFlow: dictado MIT gratuito en cualquier app, con un asistente que puede funcionar sin conexión. Descarga, ajustes, hardware y privacidad.",
     "audience": "Personas con Windows, Mac o Linux que quieren dictar en cualquier app, hacer preguntas a un asistente de voz o grabar reuniones, y que quieren saber qué se queda en el equipo y qué necesita una clave en la nube.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -751,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Según su creador, SpeakoFlow es una app de escritorio gratuita y de código abierto que convierte la voz en texto en cualquier app y añade un asistente de voz y notas de reuniones.** Funciona en Windows, macOS y Linux y tiene licencia MIT. El creador dice que la voz se transcribe por defecto en tu propio equipo y que los servicios en la nube permanecen desactivados hasta que añades tu propia clave de API. La reseña se basa en el repositorio, la web y la página de privacidad, no en pruebas prácticas.",
+    "leadAnswerBlock": "**SpeakoFlow escribe lo que dices en cualquier app y además responde preguntas habladas, con un asistente que puede funcionar sin conexión en tu equipo, según el [README del desarrollador](https://github.com/AbhishekBarali/SpeakoFlow#readme).** Es gratuito, con licencia MIT, y funciona en Windows, macOS y Linux; los servicios en la nube siguen desactivados hasta que añades tu propia clave de API.",
     "quickAnswerTop": {
       "es": {
         "question": "¿SpeakoFlow envía mi voz a la nube?",
@@ -772,6 +915,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Obtener SpeakoFlow",
         "anchor": "get-it"
+      },
+      {
+        "label": "Cómo configurar SpeakoFlow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware de SpeakoFlow",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "De un vistazo",
@@ -829,8 +988,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Según el creador, los modelos de voz se ejecutan por defecto en el equipo; los proveedores en la nube de voz, asistente y síntesis son opcionales y requieren tu propia clave de API.",
           "Tres atajos: dictar, preguntar al asistente y una conversación hablada sin manos; las notas de reuniones están marcadas como beta.",
           "Extras opcionales, todos desactivados por defecto según el creador: limpieza de texto (AI cleanup), visión de pantalla, búsqueda web y memoria.",
-          "Según el README, los instaladores de Windows y macOS aún no están firmados por un editor conocido; en macOS hace falta un comando de Terminal una sola vez.",
-          "Última versión leída: 2.2.0, publicada el 21 de octubre de 2026; último commit en la rama principal el 31 de octubre de 2026."
+          "Última versión: 2.2.0, publicada el 21 de octubre de 2026; último commit el 29 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "No lo hemos probado en persona: esta reseña se basa en el repositorio, la web y la página de privacidad."
+          }
         ]
       },
       "getIt": {
@@ -867,6 +1031,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "El README también menciona un paquete para Arch Linux (speakoflow-bin en el AUR). Según el README, las versiones de Windows y macOS aún no están firmadas por un editor conocido: Windows puede mostrar un aviso de SmartScreen y macOS necesita un comando de Terminal una sola vez para quitar la marca de cuarentena. Lee las notas de instalación del README antes de decidir."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar SpeakoFlow",
+        "content": [
+          "**Los pasos siguen el [README](https://github.com/AbhishekBarali/SpeakoFlow#install).**"
+        ],
+        "numberedItems": [
+          "Descarga el archivo de tu sistema en la [página de versiones](https://github.com/AbhishekBarali/SpeakoFlow/releases).",
+          "Windows: ejecuta el .exe. Si aparece SmartScreen, el README indica Más información y Ejecutar de todas formas.",
+          "macOS: arrastra SpeakoFlow a Aplicaciones. El README da el comando `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`; úsalo solo con descargas de la página oficial.",
+          "Linux: instala el .deb, usa el paquete de AUR en Arch o haz ejecutable el AppImage.",
+          "Elige un modelo de voz en el primer arranque y concede permiso de micrófono (y de accesibilidad en macOS).",
+          "Haz clic en un campo de texto, mantén las teclas de dictado (Windows: Ctrl izq. + Win izq.; macOS: Fn; Linux: Ctrl + Espacio), habla y suelta."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware de SpeakoFlow",
+        "content": [
+          "**Estas son las condiciones que indica el README.**"
+        ],
+        "items": [
+          "**Procesamiento:** los modelos de voz locales usan la gráfica o el procesador; no se indica cifra de RAM.",
+          "**Mac Intel:** macOS 14 o posterior, solo procesador, más lento que Apple silicon.",
+          "**Linux:** glibc 2.39 o posterior, es decir, Debian 13, Ubuntu 24.04 o superior; x86_64 y ARM64.",
+          "**Descargas:** la app baja los modelos de voz; la limpieza SpeakoFlow Mini ocupa 795 MB."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Contestar un mensaje con la voz.** Selecciona el texto, mantén las teclas de consulta y di «escribe una respuesta amable»; insértala o sustituye.",
+          "**Hablar un problema.** Inicia una conversación y el asistente responde en voz alta hasta que vuelvas a pulsar las teclas.",
+          "**Redactar una reunión (beta).** Pulsa Start recording antes de la llamada y obtén resumen, decisiones y próximos pasos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "**Esperar que en Mac se grabe al interlocutor.** El README indica que hace falta un dispositivo de audio virtual como BlackHole.",
+          "**Instalar en Ubuntu 22.04 o Debian 12.** Los paquetes exigen glibc 2.39.",
+          "**Actualizar desde 1.4 o anterior dentro de la app.** Descarga 2.0 o posterior una vez e instálala encima.",
+          "**La pantalla de permisos sigue esperando tras actualizar el Mac.** Usa Reset permission y vuelve a activar la app."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -885,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Último commit (main)",
-            "SpeakoFlow": "31 de octubre de 2026"
+            "SpeakoFlow": "29 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -933,12 +1144,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Modelos de voz",
             "Según el proyecto": "69 en el catálogo, p. ej. Parakeet, Whisper",
-            "Límite": "Precisión y licencias de modelos sin comprobar"
+            "Límite": "La precisión depende del modelo elegido"
           },
           {
             "Elemento": "Idiomas",
             "Según el proyecto": "Whisper 99; Nemotron 28 con detección auto",
-            "Límite": "Precisión por idioma sin probar"
+            "Límite": "La precisión varía según el idioma y el modelo"
           },
           {
             "Elemento": "Asistente",
@@ -971,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según el creador, la voz se transcribe por defecto en el equipo, la app no tiene telemetría, analíticas ni cuenta, y los datos salen del equipo solo hacia servicios que configuras tú.** PromptQuorum no inspeccionó el tráfico de red."
+          "**Según el desarrollador, la voz se transcribe en el equipo por defecto, la app no tiene telemetría, analítica ni cuenta, y los datos solo salen hacia los servicios que tú configures.**"
         ],
         "items": [
           "La página de privacidad dice que un servicio de voz en la nube recibe grabaciones solo si lo eliges en lugar de un modelo local, y que un proveedor remoto del asistente recibe tus preguntas, el texto seleccionado y el contexto de la conversación.",
@@ -1037,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas admite SpeakoFlow?",
-            "a": "El README cita modelos Whisper para 99 idiomas y Nemotron para 28 idiomas con detección automática, además de una interfaz en 20 idiomas. La limpieza con SpeakoFlow Mini funciona por ahora en inglés. PromptQuorum no probó la precisión por idioma."
+            "a": "El README cita modelos Whisper para 99 idiomas y Nemotron para 28 con detección automática, además de una interfaz en 20 idiomas. La limpieza SpeakoFlow Mini solo maneja inglés por ahora."
           },
           {
             "q": "¿SpeakoFlow necesita GPU?",
@@ -1058,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "SpeakoFlow encaja con quienes quieren dictado de código abierto, que el creador describe como gratuito, con asistente de voz opcional y notas de reuniones en Windows, Mac o Linux, y con los modelos de voz ejecutándose por defecto en su propio equipo, según el creador.",
-          "Las reservas: PromptQuorum no probó la velocidad ni la precisión; el proyecto es joven (el repositorio se creó en junio de 2026) y lo dirige un desarrollador individual cuyas páginas no nombran empresa ni país; los instaladores de Windows y macOS no están firmados, según el README; y cualquier proveedor en la nube que conectes recibe tus datos bajo sus propias condiciones."
+          "Conviene saber: el proyecto es joven (repositorio creado en junio de 2026) y lo lleva un desarrollador individual; según el README, los instaladores de Windows y macOS aún no están firmados; y un proveedor en la nube que conectes recibe tus datos según sus condiciones."
         ]
       },
       "sources": {
@@ -1082,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1090,11 +1301,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-fr.webp",
-    "title": "Test de SpeakoFlow : dictée open source et assistant vocal",
-    "seoTitle": "Test de SpeakoFlow : dictée open source, assistant vocal",
-    "intro": "SpeakoFlow est une application de bureau open source pour Windows, macOS et Linux qui saisit ce que vous dites dans n’importe quelle appli et répond aux questions parlées ; son auteur la dit gratuite. Ce test couvre les fonctions, les limites de confidentialité, l’installation et les alternatives.",
-    "metaDescription": "SpeakoFlow : appli open source de dictée et assistant vocal (Windows, Mac, Linux), gratuite et locale par défaut selon son auteur. Fonctions et limites.",
-    "twitterDescription": "Test de SpeakoFlow : dictée, assistant vocal et notes de réunion open source pour Windows, Mac et Linux, gratuits selon l’auteur. Sources vérifiées, non testé en pratique.",
+    "title": "Avis SpeakoFlow : dictée locale avec assistant IA",
+    "seoTitle": "Avis SpeakoFlow : dictée locale avec assistant IA",
+    "intro": "SpeakoFlow est une application de bureau open source pour Windows, macOS et Linux qui saisit ce que vous dites dans n’importe quelle appli et répond aux questions parlées ; son auteur la dit gratuite. Cet avis couvre les fonctions, les limites de confidentialité, l’installation et les alternatives.",
+    "metaDescription": "Avis sur SpeakoFlow : dictée MIT gratuite dans toutes les applications, avec un assistant utilisable hors ligne. Téléchargement, réglages, confidentialité.",
+    "twitterDescription": "Avis sur SpeakoFlow : dictée MIT gratuite dans toutes les applications, avec un assistant utilisable hors ligne. Téléchargement, réglages, confidentialité.",
     "audience": "Les personnes sous Windows, Mac ou Linux qui veulent dicter dans n’importe quelle appli, poser des questions à un assistant vocal ou enregistrer des réunions, et savoir ce qui reste sur l’ordinateur et ce qui exige une clé cloud.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1109,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Selon son auteur, SpeakoFlow est une application de bureau gratuite et open source qui transforme la voix en texte dans n’importe quelle appli et ajoute un assistant vocal et des notes de réunion.** Elle fonctionne sous Windows, macOS et Linux et est sous licence MIT. L’auteur indique que la voix est transcrite par défaut sur votre propre ordinateur et que les services cloud restent désactivés tant que vous n’ajoutez pas votre propre clé d’API. Ce test repose sur le dépôt, le site et la page de confidentialité, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**SpeakoFlow tape ce que vous dites dans n’importe quelle application et répond aussi à des questions orales, avec un assistant qui peut fonctionner hors ligne sur votre ordinateur, selon le [README du développeur](https://github.com/AbhishekBarali/SpeakoFlow#readme).** L’application est gratuite, sous licence MIT, et tourne sous Windows, macOS et Linux ; les services cloud restent désactivés tant que vous n’ajoutez pas votre clé API.",
     "quickAnswerTop": {
       "fr": {
         "question": "SpeakoFlow envoie-t-il ma voix dans le cloud ?",
@@ -1130,6 +1341,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Obtenir SpeakoFlow",
         "anchor": "get-it"
+      },
+      {
+        "label": "Configurer SpeakoFlow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle pour SpeakoFlow",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "En bref",
@@ -1187,8 +1414,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Selon l’auteur, les modèles vocaux tournent par défaut sur l’ordinateur ; les fournisseurs cloud de voix, d’assistant et de synthèse sont optionnels et exigent votre propre clé d’API.",
           "Trois raccourcis : dicter, interroger l’assistant et une conversation parlée mains libres ; les notes de réunion sont signalées comme bêta.",
           "Extras optionnels, tous désactivés par défaut selon l’auteur : nettoyage du texte (AI cleanup), vision de l’écran, recherche web et mémoire.",
-          "Selon le README, les installateurs Windows et macOS ne sont pas encore signés par un éditeur connu ; sous macOS, une commande Terminal est nécessaire une seule fois.",
-          "Dernière version lue : 2.2.0, publiée le 21 octobre 2026 ; dernier commit sur la branche principale le 31 octobre 2026."
+          "Dernière version : 2.2.0, publiée le 21 octobre 2026 ; dernier commit le 29 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non essayé par nos soins : cet avis repose sur le dépôt, le site et la page de confidentialité."
+          }
         ]
       },
       "getIt": {
@@ -1225,6 +1457,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Le README mentionne aussi un paquet pour Arch Linux (speakoflow-bin dans l’AUR). Selon le README, les versions Windows et macOS ne sont pas encore signées par un éditeur connu : Windows peut afficher un avertissement SmartScreen, et macOS exige une commande Terminal, une seule fois, pour retirer le marquage de quarantaine. Lisez les notes d’installation du README avant de décider."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurer SpeakoFlow",
+        "content": [
+          "**Les étapes suivent le [README](https://github.com/AbhishekBarali/SpeakoFlow#install).**"
+        ],
+        "numberedItems": [
+          "Téléchargez le fichier de votre système sur la [page des versions](https://github.com/AbhishekBarali/SpeakoFlow/releases).",
+          "Windows : lancez le .exe. Si SmartScreen apparaît, le README indique Informations complémentaires puis Exécuter quand même.",
+          "macOS : glissez SpeakoFlow dans Applications. Le README donne la commande `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app` ; réservez-la aux téléchargements officiels.",
+          "Linux : installez le .deb, prenez le paquet AUR sous Arch ou rendez l’AppImage exécutable.",
+          "Choisissez un modèle vocal au premier lancement et autorisez le micro (et l’accessibilité sous macOS).",
+          "Cliquez dans un champ de texte, maintenez les touches de dictée (Windows : Ctrl gauche + Win gauche ; macOS : Fn ; Linux : Ctrl + Espace), parlez puis relâchez."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle pour SpeakoFlow",
+        "content": [
+          "**Voici les conditions indiquées par le README.**"
+        ],
+        "items": [
+          "**Traitement :** les modèles vocaux locaux utilisent la carte graphique ou le processeur ; aucune quantité de RAM n’est indiquée.",
+          "**Mac Intel :** macOS 14 ou plus, processeur seul, plus lent qu’Apple silicon.",
+          "**Linux :** glibc 2.39 ou plus, soit Debian 13, Ubuntu 24.04 ou plus récent ; x86_64 et ARM64.",
+          "**Téléchargements :** l’application récupère les modèles vocaux ; le nettoyage SpeakoFlow Mini pèse 795 Mo."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Répondre à un message à la voix.** Sélectionnez le texte, maintenez les touches de question et dites « écris une réponse polie » ; insérez ou remplacez.",
+          "**Réfléchir à voix haute.** Lancez une conversation : l’assistant répond oralement jusqu’à un nouvel appui sur les touches.",
+          "**Rédiger un compte rendu (bêta).** Appuyez sur Start recording avant l’appel pour obtenir résumé, décisions et prochaines étapes."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Compter sur l’enregistrement de l’interlocuteur sur Mac.** Selon le README, il faut un périphérique audio virtuel comme BlackHole.",
+          "**Installer sur Ubuntu 22.04 ou Debian 12.** Les paquets exigent glibc 2.39.",
+          "**Mettre à jour depuis la 1.4 ou antérieure dans l’application.** Téléchargez une fois la 2.0 ou plus et installez-la par-dessus.",
+          "**La fenêtre d’autorisation attend après une mise à jour du Mac.** Utilisez Reset permission puis réactivez l’application."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En bref",
@@ -1243,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernier commit (main)",
-            "SpeakoFlow": "31 octobre 2026"
+            "SpeakoFlow": "29 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1291,12 +1570,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Modèles vocaux",
             "Selon le projet": "69 au catalogue, p. ex. Parakeet, Whisper",
-            "Limite": "Précision et licences des modèles non vérifiées"
+            "Limite": "La précision dépend du modèle choisi"
           },
           {
             "Élément": "Langues",
             "Selon le projet": "Whisper 99 ; Nemotron 28, détection auto",
-            "Limite": "Précision par langue non testée"
+            "Limite": "La précision varie selon la langue et le modèle"
           },
           {
             "Élément": "Assistant",
@@ -1329,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon l’auteur, la voix est transcrite par défaut sur l’ordinateur, l’appli n’a ni télémétrie, ni analyse, ni compte, et les données ne quittent l’ordinateur que vers des services que vous configurez.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**Selon le développeur, la voix est transcrite sur l’ordinateur par défaut, l’application n’a ni télémétrie, ni analyse, ni compte, et les données ne sortent que vers les services que vous configurez.**"
         ],
         "items": [
           "La page de confidentialité dit qu’un service vocal cloud ne reçoit des enregistrements que si vous le choisissez à la place d’un modèle local, et qu’un fournisseur distant d’assistant reçoit vos questions, le texte sélectionné et le contexte de la conversation.",
@@ -1395,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues SpeakoFlow prend-il en charge ?",
-            "a": "Le README cite des modèles Whisper pour 99 langues et Nemotron pour 28 langues avec détection automatique, ainsi qu’une interface en 20 langues. Le nettoyage avec SpeakoFlow Mini gère l’anglais pour l’instant. PromptQuorum n’a pas testé la précision par langue."
+            "a": "Le README cite des modèles Whisper pour 99 langues et Nemotron pour 28 avec détection automatique, ainsi qu’une interface en 20 langues. Le nettoyage SpeakoFlow Mini ne gère pour l’instant que l’anglais."
           },
           {
             "q": "SpeakoFlow exige-t-il un GPU ?",
@@ -1416,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "SpeakoFlow convient à ceux qui veulent une dictée open source, que l’auteur décrit comme gratuite, avec assistant vocal optionnel et notes de réunion sous Windows, Mac ou Linux, les modèles vocaux tournant par défaut sur leur propre ordinateur, selon l’auteur.",
-          "Les réserves : PromptQuorum n’a testé ni la vitesse ni la précision ; le projet est jeune (le dépôt a été créé en juin 2026) et dirigé par un développeur indépendant dont les pages ne nomment ni société ni pays ; les installateurs Windows et macOS ne sont pas signés, selon le README ; et tout fournisseur cloud que vous connectez reçoit vos données selon ses propres conditions."
+          "Bon à savoir : le projet est jeune (dépôt créé en juin 2026) et mené par un seul développeur ; selon le README, les installateurs Windows et macOS ne sont pas encore signés ; un fournisseur cloud connecté reçoit vos données selon ses propres conditions."
         ]
       },
       "sources": {
@@ -1440,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1448,11 +1727,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-ja.webp",
-    "title": "SpeakoFlowレビュー：オープンソースの音声入力と音声アシスタント",
-    "seoTitle": "SpeakoFlowレビュー：音声入力と音声アシスタントの特徴",
+    "title": "SpeakoFlowレビュー：AI付きのローカル音声入力",
+    "seoTitle": "SpeakoFlowレビュー：AI付きのローカル音声入力",
     "intro": "SpeakoFlowは、話した内容を任意のアプリに入力し、音声の質問にも答える、Windows・macOS・Linux向けのオープンソースのデスクトップアプリで、開発者は無料としています。機能、プライバシー上の限界、インストール時の注意点、代替ツールをまとめます。",
-    "metaDescription": "SpeakoFlowはWindows・Mac・Linux向けのオープンソースの音声入力・音声アシスタントアプリで、開発者によれば無料で既定はローカル処理。機能と限界、確認した出典。",
-    "twitterDescription": "SpeakoFlowレビュー：Windows・Mac・Linux向けのオープンソース音声入力、音声アシスタント、会議メモ（開発者によれば無料）。出典を確認、実機では未検証です。",
+    "metaDescription": "SpeakoFlowレビュー：どのアプリにも音声入力でき、アシスタントはオフラインでも使える無料（MIT）ソフト。入手先、設定、要件、プライバシー。",
+    "twitterDescription": "SpeakoFlowレビュー：どのアプリにも音声入力でき、アシスタントはオフラインでも使える無料（MIT）ソフト。入手先、設定、要件、プライバシー。",
     "audience": "Windows、Mac、Linuxで任意のアプリに音声入力したい、音声アシスタントに質問したい、会議を録音したい人。何がPC内に残り、何にクラウドのキーが必要かを知りたい人向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1467,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**開発者によれば、SpeakoFlowは、任意のアプリで音声をテキストにし、音声アシスタントと会議メモを加える、無料のオープンソースのデスクトップアプリです。** Windows、macOS、Linuxで動作し、MITライセンスです。開発者は、音声は既定で自分のPC上で文字起こしされ、クラウドサービスは自分のAPIキーを追加するまでオフのままだと説明しています。このレビューはリポジトリ、公式サイト、プライバシーのページに基づくもので、実機での検証ではありません。",
+    "leadAnswerBlock": "**SpeakoFlowは話した内容をどのアプリにも入力し、口頭の質問にも答えます。[開発者のREADME](https://github.com/AbhishekBarali/SpeakoFlow#readme)によると、アシスタントは自分のパソコンでオフライン動作できます。** 無料でMITライセンス、Windows、macOS、Linuxに対応します。クラウドサービスは自分のAPIキーを登録するまで無効です。",
     "quickAnswerTop": {
       "ja": {
         "question": "SpeakoFlowは音声をクラウドに送りますか？",
@@ -1488,6 +1767,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "SpeakoFlowの入手",
         "anchor": "get-it"
+      },
+      {
+        "label": "SpeakoFlowの設定手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "SpeakoFlowの動作要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "概要表",
@@ -1545,8 +1840,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "開発者によれば、音声モデルは既定でPC上で動きます。音声認識・アシスタント・音声合成のクラウド事業者は任意で、自分のAPIキーが必要です。",
           "ショートカットは3種類：音声入力、アシスタントへの質問、ハンズフリーの音声会話。会議メモはベータ版と表示されています。",
           "開発者によれば、任意の追加機能はすべて既定でオフ：テキスト整形（AI cleanup）、画面の認識、Web検索、メモリ。",
-          "READMEによれば、WindowsとmacOSのインストーラーはまだ知名度のある発行元の署名がなく、macOSでは一度だけターミナルのコマンドが必要です。",
-          "確認した最新リリース：2.2.0（2026年10月21日公開）。mainブランチの最終コミットは2026年10月31日。"
+          "最新版：2.2.0（2026年10月21日公開）。最新コミットは2026年12月29日です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機では試していません。本レビューはリポジトリ、公式サイト、プライバシーページに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1583,6 +1883,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "READMEにはArch Linux用パッケージ（AURのspeakoflow-bin）も記載されています。READMEによれば、WindowsとmacOSのビルドはまだ知名度のある発行元の署名がなく、WindowsではSmartScreenの警告が出ることがあり、macOSでは隔離フラグを外すために一度だけターミナルのコマンドが必要です。判断する前にREADMEのインストール手順を読んでください。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "SpeakoFlowの設定手順",
+        "content": [
+          "**手順は[README](https://github.com/AbhishekBarali/SpeakoFlow#install)に沿っています。**"
+        ],
+        "numberedItems": [
+          "[リリースページ](https://github.com/AbhishekBarali/SpeakoFlow/releases)から自分のOS向けファイルを入手します。",
+          "Windows：.exeを実行します。SmartScreenが出たら、READMEは「詳細情報」から「実行」を案内しています。",
+          "macOS：SpeakoFlowをアプリケーションへドラッグします。READMEのコマンド`xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`は、公式配布のファイルにだけ使ってください。",
+          "Linux：.debを入れるか、ArchではAUR、その他はAppImageに実行権限を付けます。",
+          "初回起動で音声モデルを選び、マイク（macOSはアクセシビリティも）を許可します。",
+          "入力欄をクリックし、音声入力キー（Windows：左Ctrl＋左Win、macOS：Fn、Linux：Ctrl＋Space）を押しながら話して離します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "SpeakoFlowの動作要件",
+        "content": [
+          "**READMEが示す条件です。**"
+        ],
+        "items": [
+          "**処理：**ローカル音声モデルはGPUかCPUで動きます。必要なRAM量の記載はありません。",
+          "**Intel Mac：**macOS 14以降、CPUのみで、Apple siliconより遅くなります。",
+          "**Linux：**glibc 2.39以降（Debian 13、Ubuntu 24.04以降）。x86_64とARM64。",
+          "**ダウンロード：**音声モデルはアプリ内で取得します。整文用のSpeakoFlow Miniは795 MBです。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**声で返信する。**文章を選び、質問キーを押しながら「丁寧な返信を書いて」と話し、挿入か置き換えを選びます。",
+          "**話しながら考える。**会話を始めると、もう一度キーを押すまでアシスタントが声で答えます。",
+          "**会議をまとめる（ベータ）。**通話前にStart recordingを押すと、要約、決定事項、次の行動が得られます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**Macで相手の声も録れると思う。**READMEによると、BlackHoleなどの仮想オーディオデバイスが必要です。",
+          "**Ubuntu 22.04やDebian 12に入れる。**パッケージはglibc 2.39が必要です。",
+          "**1.4以前からアプリ内で更新する。**2.0以降を一度ダウンロードして上書きします。",
+          "**Macの更新後に権限画面が終わらない。**Reset permissionを使い、もう一度有効にします。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要表",
@@ -1601,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終コミット（main）",
-            "SpeakoFlow": "2026年10月31日"
+            "SpeakoFlow": "2026年12月29日"
           },
           {
             "項目": "ライセンス",
@@ -1649,12 +1996,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "音声モデル",
             "プロジェクトの説明": "カタログに69種（Parakeet、Whisperなど）",
-            "限界": "精度とモデルのライセンスは未確認"
+            "限界": "精度は選ぶモデルによります"
           },
           {
             "項目": "言語",
             "プロジェクトの説明": "Whisper 99言語、Nemotron 28言語（自動検出）",
-            "限界": "言語別の精度は未検証"
+            "限界": "精度は言語とモデルによって変わります"
           },
           {
             "項目": "アシスタント",
@@ -1687,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと限界",
         "content": [
-          "**開発者によれば、音声は既定でPC上で文字起こしされ、アプリにテレメトリ、分析、アカウントはなく、データがPCの外に出るのは自分で設定したサービスの場合だけです。** PromptQuorumは通信内容を検査していません。"
+          "**開発者によると、音声は初期設定でパソコン内で文字起こしされ、テレメトリ、解析、アカウントはなく、データが外へ出るのは自分で設定したサービスだけです。**"
         ],
         "items": [
           "プライバシーのページによれば、クラウドの音声認識サービスが録音を受け取るのはローカルモデルの代わりに選んだ場合だけで、リモートのアシスタント事業者は質問、選択したテキスト、会話の文脈を受け取ります。",
@@ -1753,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "SpeakoFlowは何語に対応していますか？",
-            "a": "READMEには、Whisperモデルが99言語、Nemotronが自動検出で28言語、インターフェースが20言語と書かれています。リポジトリのロケールファイルには日本語（ja）も含まれています。SpeakoFlow Miniによるテキスト整形は現状では英語向けです。PromptQuorumは言語別の精度を検証していません。"
+            "a": "READMEは99言語のWhisperモデル、自動判定付きで28言語のNemotron、20言語の画面表示を挙げています。整文用のSpeakoFlow Miniは現時点で英語のみです。"
           },
           {
             "q": "SpeakoFlowにGPUは必要ですか？",
@@ -1774,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "SpeakoFlowは、Windows、Mac、Linuxで、開発者が無料と説明するオープンソースの音声入力に、任意の音声アシスタントと会議メモを組み合わせたい人に向いています。開発者によれば、音声モデルは既定で自分のPC上で動きます。",
-          "留意点：PromptQuorumは速度と精度を検証していません。プロジェクトは新しく（リポジトリの作成は2026年6月）、個人の開発者が主導し、ページに会社名も国も記載がありません。READMEによれば、WindowsとmacOSのインストーラーは署名されていません。接続したクラウド事業者は、それぞれの規約に従ってデータを受け取ります。"
+          "知っておきたい点：プロジェクトは新しく（リポジトリ作成は2026年6月）、個人開発者が運営しています。READMEによるとWindowsとmacOSのインストーラーはまだ署名されていません。接続したクラウドには、その事業者の条件でデータが渡ります。"
         ]
       },
       "sources": {
@@ -1798,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1806,11 +2153,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-zh.webp",
-    "title": "SpeakoFlow 评测：开源语音输入与语音助手",
-    "seoTitle": "SpeakoFlow 评测：开源语音输入与语音助手",
+    "title": "SpeakoFlow 评测：带 AI 助手的本地语音输入",
+    "seoTitle": "SpeakoFlow 评测：带 AI 助手的本地语音输入",
     "intro": "SpeakoFlow 是一款适用于 Windows、macOS 和 Linux 的开源桌面应用，可把你说的话输入到任意应用，并回答语音提问；开发者称其免费。本文介绍功能、隐私限制、安装注意事项和替代方案。",
-    "metaDescription": "SpeakoFlow 是适用于 Windows、Mac 和 Linux 的开源语音输入与语音助手应用，开发者称免费且默认在本地处理。含功能、限制与已核对的来源。",
-    "twitterDescription": "SpeakoFlow 评测：适用于 Windows、Mac 和 Linux 的开源语音输入、语音助手和会议纪要（据开发者称免费）。已核对来源，未实际测试。",
+    "metaDescription": "SpeakoFlow 评测：免费（MIT）语音输入工具，可在任意应用输入文字，助手支持离线运行。本文介绍下载、设置步骤、硬件要求和隐私情况。",
+    "twitterDescription": "SpeakoFlow 评测：免费（MIT）语音输入工具，可在任意应用输入文字，助手支持离线运行。本文介绍下载、设置步骤、硬件要求和隐私情况。",
     "audience": "使用 Windows、Mac 或 Linux，想在任意应用中语音输入、向语音助手提问或录制会议，并想了解哪些内容留在本机、哪些需要云端密钥的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1825,7 +2172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**据开发者称，SpeakoFlow 是一款免费开源的桌面应用，可在任意应用中把语音转成文字，并提供语音助手和会议纪要。** 它支持 Windows、macOS 和 Linux，采用 MIT 许可。开发者表示，语音默认在你自己的电脑上转写，云端服务在你添加自己的 API 密钥之前保持关闭。本文基于代码仓库、官网和隐私页面，并非实际使用测试。",
+    "leadAnswerBlock": "**SpeakoFlow 把你说的话输入到任意应用中，还能回答口头提问；据[开发者的 README](https://github.com/AbhishekBarali/SpeakoFlow#readme)，其助手可以在你的电脑上离线运行。** 它免费、采用 MIT 许可，支持 Windows、macOS 和 Linux；在你添加自己的 API 密钥之前，云服务保持关闭。",
     "quickAnswerTop": {
       "zh": {
         "question": "SpeakoFlow 会把我的语音发送到云端吗？",
@@ -1846,6 +2193,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "获取 SpeakoFlow",
         "anchor": "get-it"
+      },
+      {
+        "label": "如何设置 SpeakoFlow",
+        "anchor": "setup"
+      },
+      {
+        "label": "SpeakoFlow 硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "概览",
@@ -1903,8 +2266,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据开发者称，语音模型默认在本机运行；语音、助手和语音合成的云端服务商为可选项，需要你自己的 API 密钥。",
           "三个快捷键：语音输入、向助手提问、免手动的语音对话；会议纪要标注为测试版。",
           "据开发者称，可选的附加功能默认全部关闭：文本整理（AI cleanup）、屏幕识别、网页搜索和记忆。",
-          "据 README，Windows 和 macOS 安装包尚未由知名发布者签名；macOS 需要运行一次终端命令。",
-          "已读取的最新版本：2.2.0，发布于 2026年10月21日；主分支最近一次提交为 2026年10月31日。"
+          "最新版本：2.2.0，2026年10月21日发布；最近一次提交为 2026年12月29日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未做上手测试：本评测依据代码仓库、官网和隐私页面。"
+          }
         ]
       },
       "getIt": {
@@ -1941,6 +2309,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "README 还提到 Arch Linux 软件包（AUR 中的 speakoflow-bin）。据 README，Windows 和 macOS 版本尚未由知名发布者签名：Windows 可能弹出 SmartScreen 提示，macOS 需要运行一次终端命令来清除隔离标记。决定之前请先阅读 README 中的安装说明。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 SpeakoFlow",
+        "content": [
+          "**步骤依照 [README](https://github.com/AbhishekBarali/SpeakoFlow#install)。**"
+        ],
+        "numberedItems": [
+          "从[发布页](https://github.com/AbhishekBarali/SpeakoFlow/releases)下载对应系统的文件。",
+          "Windows：运行 .exe。若出现 SmartScreen，README 称点“更多信息”再点“仍要运行”。",
+          "macOS：把 SpeakoFlow 拖入“应用程序”。README 给出命令 `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`，仅用于官方渠道下载的文件。",
+          "Linux：安装 .deb，Arch 用 AUR 包，或给 AppImage 添加执行权限。",
+          "首次启动时选择语音模型，并授予麦克风权限（macOS 还需辅助功能权限）。",
+          "点击文本框，按住听写键（Windows：左 Ctrl + 左 Win；macOS：Fn；Linux：Ctrl + 空格），说话后松开。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "SpeakoFlow 硬件要求",
+        "content": [
+          "**以下是 README 列出的条件。**"
+        ],
+        "items": [
+          "**处理：**本地语音模型在显卡或处理器上运行，未给出内存数值。",
+          "**Intel Mac：**macOS 14 及以上，仅用处理器，比 Apple 芯片慢。",
+          "**Linux：**glibc 2.39 及以上，即 Debian 13、Ubuntu 24.04 或更新版本；支持 x86_64 和 ARM64。",
+          "**下载：**语音模型在应用内获取；SpeakoFlow Mini 润色模型为 795 MB。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**用语音回复消息。**选中文本，按住提问键说“写一个礼貌的回复”，再插入或替换。",
+          "**边说边理清问题。**开始对话后，助手会用语音回答，直到再次按键。",
+          "**整理会议纪要（测试版）。**通话前点击 Start recording，即可得到摘要、决定和后续步骤。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**以为 Mac 上能录到对方声音。**README 称需要 BlackHole 之类的虚拟音频设备。",
+          "**在 Ubuntu 22.04 或 Debian 12 上安装。**安装包要求 glibc 2.39。",
+          "**从 1.4 及更早版本在应用内升级。**请先下载一次 2.0 或更高版本覆盖安装。",
+          "**Mac 更新后权限界面一直等待。**使用 Reset permission 后重新开启。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1959,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最近提交（main）",
-            "SpeakoFlow": "2026年10月31日"
+            "SpeakoFlow": "2026年12月29日"
           },
           {
             "项目": "许可",
@@ -2007,12 +2422,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "语音模型",
             "项目所述": "目录中有 69 个，如 Parakeet、Whisper",
-            "限制": "精度和模型许可未核实"
+            "限制": "准确率取决于所选模型"
           },
           {
             "项目": "语言",
             "项目所述": "Whisper 99 种；Nemotron 28 种（自动检测）",
-            "限制": "各语言精度未测试"
+            "限制": "准确率因语言和模型而异"
           },
           {
             "项目": "助手",
@@ -2045,7 +2460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据开发者称，语音默认在本机转写，应用没有遥测、分析或账号，只有你自己设置的服务才会收到数据。** PromptQuorum 没有检查网络流量。"
+          "**开发者称，语音默认在电脑上转写，应用没有遥测、分析或账号，只有发往你自己配置的服务时数据才会离开电脑。**"
         ],
         "items": [
           "隐私页面称，只有你选择云端语音服务而不是本地模型时，它才会收到录音；远程助手服务商会收到你的提问、所选文本和对话上下文。",
@@ -2111,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "SpeakoFlow 支持哪些语言？",
-            "a": "README 提到 Whisper 模型支持 99 种语言，Nemotron 支持 28 种语言并可自动检测，界面有 20 种语言。使用 SpeakoFlow Mini 的文本整理目前只支持英语。PromptQuorum 没有测试各语言的精度。"
+            "a": "README 列出支持 99 种语言的 Whisper 模型、支持 28 种语言并自动检测的 Nemotron，以及 20 种界面语言。SpeakoFlow Mini 润色目前只支持英语。"
           },
           {
             "q": "SpeakoFlow 需要 GPU 吗？",
@@ -2132,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "SpeakoFlow 适合想在 Windows、Mac 或 Linux 上使用开源语音输入（开发者称其免费），并可选配语音助手和会议纪要的人；据开发者称，语音模型默认在自己的电脑上运行。",
-          "保留意见：PromptQuorum 没有测试速度和精度；项目较新（代码仓库创建于 2026年6月），由一位个人开发者主导，其页面没有写明公司或国家；据 README，Windows 和 macOS 安装包未签名；你连接的任何云端服务商会按其自身条款接收你的数据。"
+          "需要了解：项目较新（仓库创建于 2026年6月），由个人开发者维护；据 README，Windows 和 macOS 安装包尚未签名；你连接的云服务商会按其条款接收数据。"
         ]
       },
       "sources": {
@@ -2156,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2164,11 +2579,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-pt.webp",
-    "title": "Análise do SpeakoFlow: ditado de código aberto e assistente de voz",
-    "seoTitle": "Análise do SpeakoFlow: ditado aberto e assistente de voz",
+    "title": "Análise do SpeakoFlow: ditado local com assistente de IA",
+    "seoTitle": "Análise do SpeakoFlow: ditado local com assistente de IA",
     "intro": "O SpeakoFlow é um app de desktop de código aberto para Windows, macOS e Linux que digita o que você fala em qualquer app e responde a perguntas faladas; o criador o chama de gratuito. A análise cobre recursos, limites de privacidade, instalação e alternativas.",
-    "metaDescription": "SpeakoFlow: app de código aberto de ditado e assistente de voz (Windows, Mac, Linux), gratuito e local por padrão segundo o criador. Recursos e limites.",
-    "twitterDescription": "Análise do SpeakoFlow: ditado, assistente de voz e notas de reunião de código aberto para Windows, Mac e Linux, grátis segundo o criador. Fontes conferidas, sem testes práticos.",
+    "metaDescription": "Análise do SpeakoFlow: ditado MIT grátis em qualquer app, com assistente que pode funcionar offline. Download, configuração, hardware e privacidade.",
+    "twitterDescription": "Análise do SpeakoFlow: ditado MIT grátis em qualquer app, com assistente que pode funcionar offline. Download, configuração, hardware e privacidade.",
     "audience": "Pessoas com Windows, Mac ou Linux que querem ditar em qualquer app, fazer perguntas a um assistente de voz ou gravar reuniões, e que querem saber o que fica no computador e o que exige uma chave na nuvem.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2183,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Segundo o criador, o SpeakoFlow é um app de desktop gratuito e de código aberto que transforma fala em texto em qualquer app e acrescenta um assistente de voz e notas de reunião.** Ele roda no Windows, macOS e Linux e tem licença MIT. O criador diz que a fala é transcrita por padrão no seu próprio computador e que os serviços na nuvem ficam desligados até você adicionar sua própria chave de API. A análise se baseia no repositório, no site e na página de privacidade, não em testes práticos.",
+    "leadAnswerBlock": "**O SpeakoFlow digita o que você fala em qualquer app e também responde perguntas faladas, com um assistente que pode rodar offline no seu computador, segundo o [README do desenvolvedor](https://github.com/AbhishekBarali/SpeakoFlow#readme).** É grátis, com licença MIT, e funciona no Windows, macOS e Linux; serviços na nuvem ficam desligados até você adicionar sua própria chave de API.",
     "quickAnswerTop": {
       "pt": {
         "question": "O SpeakoFlow envia minha voz para a nuvem?",
@@ -2204,6 +2619,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Obter o SpeakoFlow",
         "anchor": "get-it"
+      },
+      {
+        "label": "Como configurar o SpeakoFlow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware do SpeakoFlow",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Visão geral",
@@ -2261,8 +2692,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Segundo o criador, os modelos de fala rodam por padrão no computador; provedores na nuvem de fala, assistente e voz são opcionais e exigem sua própria chave de API.",
           "Três atalhos: ditar, perguntar ao assistente e uma conversa falada sem as mãos; as notas de reunião estão marcadas como beta.",
           "Extras opcionais, todos desligados por padrão segundo o criador: limpeza de texto (AI cleanup), visão de tela, busca na web e memória.",
-          "Segundo o README, os instaladores de Windows e macOS ainda não são assinados por um editor conhecido; no macOS é preciso um comando no Terminal uma única vez.",
-          "Última versão lida: 2.2.0, publicada em 21 de outubro de 2026; último commit na branch principal em 31 de outubro de 2026."
+          "Última versão: 2.2.0, publicada em 21 de outubro de 2026; último commit em 29 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Não testado na prática: esta análise se baseia no repositório, no site e na página de privacidade."
+          }
         ]
       },
       "getIt": {
@@ -2299,6 +2735,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "O README também cita um pacote para Arch Linux (speakoflow-bin no AUR). Segundo o README, as versões de Windows e macOS ainda não são assinadas por um editor conhecido: o Windows pode mostrar um aviso do SmartScreen, e o macOS precisa de um comando no Terminal, uma única vez, para remover a marca de quarentena. Leia as notas de instalação do README antes de decidir."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o SpeakoFlow",
+        "content": [
+          "**Os passos seguem o [README](https://github.com/AbhishekBarali/SpeakoFlow#install).**"
+        ],
+        "numberedItems": [
+          "Baixe o arquivo do seu sistema na [página de versões](https://github.com/AbhishekBarali/SpeakoFlow/releases).",
+          "Windows: execute o .exe. Se o SmartScreen aparecer, o README indica Mais informações e Executar assim mesmo.",
+          "macOS: arraste o SpeakoFlow para Aplicativos. O README traz o comando `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`; use só em downloads da página oficial.",
+          "Linux: instale o .deb, use o pacote do AUR no Arch ou torne o AppImage executável.",
+          "Escolha um modelo de voz na primeira abertura e libere o microfone (e a acessibilidade no macOS).",
+          "Clique em um campo de texto, segure as teclas de ditado (Windows: Ctrl esquerdo + Win esquerdo; macOS: Fn; Linux: Ctrl + Espaço), fale e solte."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware do SpeakoFlow",
+        "content": [
+          "**Estas são as condições informadas no README.**"
+        ],
+        "items": [
+          "**Processamento:** modelos de voz locais usam a placa de vídeo ou o processador; não há valor de RAM informado.",
+          "**Mac Intel:** macOS 14 ou superior, só processador, mais lento que Apple silicon.",
+          "**Linux:** glibc 2.39 ou superior, ou seja, Debian 13, Ubuntu 24.04 ou mais novo; x86_64 e ARM64.",
+          "**Downloads:** o app baixa os modelos de voz; a limpeza SpeakoFlow Mini tem 795 MB."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Responder mensagem por voz.** Selecione o texto, segure as teclas de pergunta e diga “escreva uma resposta educada”; insira ou substitua.",
+          "**Conversar sobre um problema.** Inicie uma conversa e o assistente responde em voz alta até você apertar as teclas de novo.",
+          "**Registrar reunião (beta).** Clique em Start recording antes da chamada e receba resumo, decisões e próximos passos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar que o outro lado seja gravado no Mac.** Segundo o README, é preciso um dispositivo de áudio virtual como o BlackHole.",
+          "**Instalar no Ubuntu 22.04 ou Debian 12.** Os pacotes exigem glibc 2.39.",
+          "**Atualizar da 1.4 ou anterior pelo app.** Baixe a 2.0 ou mais nova uma vez e instale por cima.",
+          "**Tela de permissão presa após atualizar o Mac.** Use Reset permission e ative o app novamente."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2317,7 +2800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Último commit (main)",
-            "SpeakoFlow": "31 de outubro de 2026"
+            "SpeakoFlow": "29 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2365,12 +2848,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Modelos de fala",
             "Segundo o projeto": "69 no catálogo, ex.: Parakeet, Whisper",
-            "Limite": "Precisão e licenças dos modelos não verificadas"
+            "Limite": "A precisão depende do modelo escolhido"
           },
           {
             "Item": "Idiomas",
             "Segundo o projeto": "Whisper 99; Nemotron 28 com detecção auto",
-            "Limite": "Precisão por idioma não testada"
+            "Limite": "A precisão varia conforme o idioma e o modelo"
           },
           {
             "Item": "Assistente",
@@ -2403,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo o criador, a fala é transcrita por padrão no computador, o app não tem telemetria, análises nem conta, e os dados saem do computador só para serviços que você mesmo configura.** A PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo o desenvolvedor, a fala é transcrita no computador por padrão, o app não tem telemetria, análise nem conta, e os dados só saem para os serviços que você configurar.**"
         ],
         "items": [
           "A página de privacidade diz que um serviço de fala na nuvem só recebe gravações se você o escolher no lugar de um modelo local, e que um provedor remoto do assistente recebe suas perguntas, o texto selecionado e o contexto da conversa.",
@@ -2469,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas o SpeakoFlow aceita?",
-            "a": "O README cita modelos Whisper para 99 idiomas e Nemotron para 28 idiomas com detecção automática, além de uma interface em 20 idiomas. A limpeza com o SpeakoFlow Mini cobre o inglês por enquanto. A PromptQuorum não testou a precisão por idioma."
+            "a": "O README cita modelos Whisper para 99 idiomas e Nemotron para 28 com detecção automática, além de interface em 20 idiomas. A limpeza SpeakoFlow Mini só trata inglês por enquanto."
           },
           {
             "q": "O SpeakoFlow precisa de GPU?",
@@ -2490,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O SpeakoFlow serve para quem quer ditado de código aberto, que o criador descreve como gratuito, com assistente de voz opcional e notas de reunião no Windows, Mac ou Linux, e com os modelos de fala rodando por padrão no próprio computador, segundo o criador.",
-          "As ressalvas: a PromptQuorum não testou velocidade nem precisão; o projeto é jovem (o repositório foi criado em junho de 2026) e liderado por um desenvolvedor individual cujas páginas não citam empresa nem país; os instaladores de Windows e macOS não são assinados, segundo o README; e qualquer provedor na nuvem que você conectar recebe seus dados conforme os próprios termos."
+          "Vale saber: o projeto é novo (repositório criado em junho de 2026) e conduzido por um desenvolvedor individual; segundo o README, os instaladores de Windows e macOS ainda não são assinados; e um provedor na nuvem conectado recebe seus dados nos termos dele."
         ]
       },
       "sources": {
@@ -2514,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2522,11 +3005,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-ar.webp",
-    "title": "مراجعة SpeakoFlow: إملاء مفتوح المصدر ومساعد صوتي",
-    "seoTitle": "مراجعة SpeakoFlow: إملاء مفتوح المصدر ومساعد",
+    "title": "مراجعة SpeakoFlow: إملاء محلي مع مساعد ذكي",
+    "seoTitle": "مراجعة SpeakoFlow: إملاء محلي مع مساعد ذكي",
     "intro": "SpeakoFlow تطبيق مكتبي مفتوح المصدر لويندوز وmacOS ولينكس، يكتب ما تقوله في أي تطبيق ويجيب عن الأسئلة المنطوقة، ويصفه مطوّره بأنه مجاني. تتناول المراجعة الميزات وحدود الخصوصية وملاحظات التثبيت والبدائل.",
-    "metaDescription": "SpeakoFlow تطبيق إملاء ومساعد صوتي مفتوح المصدر لويندوز وماك ولينكس، مجاني ومحلي افتراضيًا بحسب مطوّره. الميزات والحدود والمصادر.",
-    "twitterDescription": "مراجعة SpeakoFlow: إملاء ومساعد صوتي وملاحظات اجتماعات مفتوحة المصدر لويندوز وماك ولينكس، ومجانية بحسب المطوّر. راجعنا المصادر دون تجربة عملية.",
+    "metaDescription": "مراجعة SpeakoFlow: إملاء مجاني بترخيص MIT في أي تطبيق، مع مساعد يمكنه العمل دون اتصال. التنزيل وخطوات الإعداد والعتاد والخصوصية.",
+    "twitterDescription": "مراجعة SpeakoFlow: إملاء مجاني بترخيص MIT في أي تطبيق، مع مساعد يمكنه العمل دون اتصال. التنزيل وخطوات الإعداد والعتاد والخصوصية.",
     "audience": "مستخدمو ويندوز وماك ولينكس الذين يريدون الإملاء في أي تطبيق أو سؤال مساعد صوتي أو تسجيل الاجتماعات، ويريدون معرفة ما يبقى على الجهاز وما يحتاج إلى مفتاح سحابي.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2541,7 +3024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**بحسب مطوّره، SpeakoFlow تطبيق مكتبي مجاني ومفتوح المصدر يحوّل الكلام إلى نص في أي تطبيق ويضيف مساعدًا صوتيًا وملاحظات اجتماعات.** يعمل على ويندوز وmacOS ولينكس بترخيص MIT. يقول المطوّر إن الكلام يُحوَّل إلى نص افتراضيًا على جهازك، وإن الخدمات السحابية تبقى متوقفة حتى تضيف مفتاح API الخاص بك. تعتمد المراجعة على المستودع والموقع الرسمي وصفحة الخصوصية، لا على تجربة عملية.",
+    "leadAnswerBlock": "**يكتب SpeakoFlow ما تقوله في أي تطبيق ويجيب أيضًا عن أسئلتك المنطوقة، ومساعده يمكنه العمل دون اتصال على حاسوبك وفق [ملف README للمطوّر](https://github.com/AbhishekBarali/SpeakoFlow#readme).** التطبيق مجاني بترخيص MIT ويعمل على Windows وmacOS وLinux، وتبقى الخدمات السحابية معطّلة حتى تضيف مفتاح API خاصًا بك.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يرسل SpeakoFlow صوتي إلى السحابة؟",
@@ -2562,6 +3045,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الحصول على SpeakoFlow",
         "anchor": "get-it"
+      },
+      {
+        "label": "طريقة إعداد SpeakoFlow",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد لتشغيل SpeakoFlow",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "نظرة سريعة",
@@ -2619,8 +3118,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بحسب المطوّر، تعمل نماذج الكلام افتراضيًا على الجهاز؛ ومزوّدو الكلام والمساعد والصوت السحابيون اختياريون ويحتاجون مفتاح API خاصًا بك.",
           "ثلاثة اختصارات: الإملاء، وسؤال المساعد، ومحادثة صوتية دون استخدام اليدين؛ وملاحظات الاجتماعات موسومة بأنها تجريبية.",
           "الإضافات الاختيارية كلها متوقفة افتراضيًا بحسب المطوّر: تنقيح النص (AI cleanup)، وقراءة الشاشة، والبحث على الويب، والذاكرة.",
-          "بحسب README، لم تُوقَّع مثبّتات ويندوز وmacOS بعد من ناشر معروف؛ ويحتاج macOS إلى أمر في الطرفية مرة واحدة.",
-          "آخر إصدار اطلعنا عليه: 2.2.0، نُشر في 21 أكتوبر 2026؛ وآخر commit على الفرع الرئيسي في 31 أكتوبر 2026."
+          "أحدث إصدار: 2.2.0 نُشر في 21 أكتوبر 2026، وآخر تعديل في 29 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نجرّبه عمليًا: تستند هذه المراجعة إلى المستودع والموقع وصفحة الخصوصية."
+          }
         ]
       },
       "getIt": {
@@ -2657,6 +3161,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "يذكر README أيضًا حزمة لنظام Arch Linux (‏speakoflow-bin في AUR). وبحسب README، لم تُوقَّع إصدارات ويندوز وmacOS بعد من ناشر معروف: قد يعرض ويندوز تنبيه SmartScreen، ويحتاج macOS إلى أمر في الطرفية مرة واحدة لإزالة علامة الحجر. اقرأ ملاحظات التثبيت في README قبل أن تقرر."
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد SpeakoFlow",
+        "content": [
+          "**الخطوات مأخوذة من [ملف README](https://github.com/AbhishekBarali/SpeakoFlow#install).**"
+        ],
+        "numberedItems": [
+          "نزّل ملف نظامك من [صفحة الإصدارات](https://github.com/AbhishekBarali/SpeakoFlow/releases).",
+          "Windows: شغّل ملف ‎.exe، وإن ظهر SmartScreen فاختر وفق README «مزيد من المعلومات» ثم «التشغيل على أي حال».",
+          "macOS: اسحب SpeakoFlow إلى التطبيقات. يورد README الأمر `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app`؛ استعمله فقط مع ملفات الصفحة الرسمية.",
+          "Linux: ثبّت حزمة ‎.deb أو استخدم حزمة AUR على Arch أو امنح AppImage إذن التنفيذ.",
+          "اختر نموذج الكلام عند أول تشغيل وامنح إذن الميكروفون (وإمكانية الوصول على macOS).",
+          "انقر في حقل نصي واضغط مفاتيح الإملاء مطولًا (Windows: Ctrl الأيسر + Win الأيسر؛ macOS: ‏Fn؛ Linux: ‏Ctrl + Space) وتكلم ثم أفلت."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد لتشغيل SpeakoFlow",
+        "content": [
+          "**هذه هي الشروط التي يذكرها README.**"
+        ],
+        "items": [
+          "**المعالجة:** تعمل نماذج الكلام المحلية على بطاقة الرسوميات أو المعالج، ولا يُذكر مقدار ذاكرة.",
+          "**Mac بمعالج Intel:** macOS 14 أو أحدث، على المعالج فقط وأبطأ من Apple silicon.",
+          "**Linux:** ‏glibc 2.39 أو أحدث، أي Debian 13 أو Ubuntu 24.04 وما بعده، لمعماريتي x86_64 وARM64.",
+          "**التنزيلات:** يجلب التطبيق نماذج الكلام، وحجم تنقيح SpeakoFlow Mini ‏795 ميغابايت."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**الرد على رسالة بالصوت.** حدّد النص واضغط مفاتيح السؤال وقل «اكتب ردًا مهذبًا»، ثم أدرج أو استبدل.",
+          "**مناقشة مشكلة.** ابدأ محادثة فيجيب المساعد صوتيًا حتى تضغط المفاتيح مرة أخرى.",
+          "**تدوين اجتماع (تجريبي).** اضغط Start recording قبل المكالمة لتحصل على ملخص وقرارات وخطوات تالية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**توقّع تسجيل الطرف الآخر على Mac.** وفق README يلزم جهاز صوت افتراضي مثل BlackHole.",
+          "**التثبيت على Ubuntu 22.04 أو Debian 12.** تتطلب الحزم glibc 2.39.",
+          "**التحديث من 1.4 أو أقدم داخل التطبيق.** نزّل 2.0 أو أحدث مرة واحدة وثبّته فوق القديم.",
+          "**بقاء شاشة الأذونات منتظرة بعد تحديث Mac.** استخدم Reset permission ثم فعّل التطبيق من جديد."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "نظرة سريعة",
@@ -2675,7 +3226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر commit (main)",
-            "SpeakoFlow": "31 أكتوبر 2026"
+            "SpeakoFlow": "29 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2723,12 +3274,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "نماذج الكلام",
             "بحسب المشروع": "69 في الفهرس، مثل Parakeet وWhisper",
-            "الحد": "الدقة وتراخيص النماذج لم تُفحص"
+            "الحد": "تتوقف الدقة على النموذج المختار"
           },
           {
             "البند": "اللغات",
             "بحسب المشروع": "Whisper 99؛ Nemotron 28 مع كشف تلقائي",
-            "الحد": "الدقة لكل لغة لم تُختبر"
+            "الحد": "تختلف الدقة باختلاف اللغة والنموذج"
           },
           {
             "البند": "المساعد",
@@ -2761,7 +3312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**بحسب المطوّر، يُحوَّل الكلام إلى نص افتراضيًا على الجهاز، ولا يملك التطبيق قياسات عن بُعد ولا تحليلات ولا حسابًا، ولا تغادر البيانات الجهاز إلا إلى خدمات تُعدّها بنفسك.** لم تفحص PromptQuorum حركة الشبكة."
+          "**وفق المطوّر يُفرَّغ الكلام على الحاسوب افتراضيًا، ولا يوجد قياس عن بُعد ولا تحليلات ولا حساب، ولا تغادر البيانات إلا إلى الخدمات التي تُعدّها بنفسك.**"
         ],
         "items": [
           "تقول صفحة الخصوصية إن خدمة كلام سحابية لا تتلقى التسجيلات إلا إذا اخترتها بدل نموذج محلي، وإن مزوّد المساعد البعيد يتلقى أسئلتك والنص المحدد وسياق المحادثة.",
@@ -2827,7 +3378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما اللغات التي يدعمها SpeakoFlow؟",
-            "a": "يذكر README نماذج Whisper لـ 99 لغة وNemotron لـ 28 لغة مع كشف تلقائي، إضافة إلى واجهة بـ 20 لغة. ويغطي تنقيح النص عبر SpeakoFlow Mini الإنجليزية حاليًا. لم تختبر PromptQuorum الدقة لكل لغة."
+            "a": "يذكر ملف README نماذج Whisper لـ99 لغة وNemotron لـ28 لغة مع الكشف التلقائي وواجهة بـ20 لغة. وتنقيح SpeakoFlow Mini يقتصر على الإنجليزية حاليًا."
           },
           {
             "q": "هل يحتاج SpeakoFlow إلى بطاقة رسوميات؟",
@@ -2848,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب SpeakoFlow من يريد إملاءً مفتوح المصدر يصفه المطوّر بأنه مجاني، مع مساعد صوتي اختياري وملاحظات اجتماعات على ويندوز أو ماك أو لينكس، مع تشغيل نماذج الكلام افتراضيًا على جهازه، بحسب المطوّر.",
-          "التحفظات: لم تختبر PromptQuorum السرعة ولا الدقة؛ والمشروع حديث (أُنشئ المستودع في يونيو 2026) ويقوده مطوّر فرد لا تذكر صفحاته شركة ولا بلدًا؛ ومثبّتات ويندوز وmacOS غير موقّعة بحسب README؛ وأي مزوّد سحابي تربطه يتلقى بياناتك وفق شروطه الخاصة."
+          "للعلم: المشروع حديث (أُنشئ المستودع في يونيو 2026) ويديره مطوّر فرد، ووفق ملف README لم تُوقَّع بعد مثبّتات Windows وmacOS، ويتلقى أي مزوّد سحابي تربطه بياناتك وفق شروطه."
         ]
       },
       "sources": {
@@ -2872,7 +3423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2880,11 +3431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Overview & Reference",
     "heroImage": "/images/speakoflow-review-hero-ko.webp",
-    "title": "SpeakoFlow 리뷰: 오픈소스 음성 입력과 음성 비서",
-    "seoTitle": "SpeakoFlow 리뷰: 오픈소스 음성 입력·비서",
+    "title": "SpeakoFlow 리뷰: AI 비서가 있는 로컬 음성 입력",
+    "seoTitle": "SpeakoFlow 리뷰: AI 비서가 있는 로컬 음성 입력",
     "intro": "SpeakoFlow는 말한 내용을 어떤 앱에든 입력하고 음성 질문에 답하는 Windows·macOS·Linux용 오픈소스 데스크톱 앱으로, 개발자는 무료라고 설명합니다. 기능, 개인정보 한계, 설치 시 유의점, 대안을 정리했습니다.",
-    "metaDescription": "SpeakoFlow는 Windows·Mac·Linux용 오픈소스 음성 입력·음성 비서 앱으로, 개발자에 따르면 무료이며 기본은 로컬 처리입니다. 기능과 한계, 확인한 출처.",
-    "twitterDescription": "SpeakoFlow 리뷰: Windows·Mac·Linux용 오픈소스 음성 입력, 음성 비서, 회의 메모(개발자에 따르면 무료). 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "SpeakoFlow 리뷰: 어떤 앱에도 받아쓰는 무료(MIT) 도구로, 비서는 오프라인에서도 실행할 수 있습니다. 다운로드, 설정, 하드웨어, 개인정보.",
+    "twitterDescription": "SpeakoFlow 리뷰: 어떤 앱에도 받아쓰는 무료(MIT) 도구로, 비서는 오프라인에서도 실행할 수 있습니다. 다운로드, 설정, 하드웨어, 개인정보.",
     "audience": "Windows, Mac, Linux에서 어떤 앱에든 음성으로 입력하거나, 음성 비서에게 질문하거나, 회의를 녹음하려는 사람. 무엇이 내 컴퓨터에 남고 무엇에 클라우드 키가 필요한지 알고 싶은 사람에게 맞습니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2899,7 +3450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**개발자에 따르면 SpeakoFlow는 어떤 앱에서든 음성을 텍스트로 바꾸고 음성 비서와 회의 메모를 더한 무료 오픈소스 데스크톱 앱입니다.** Windows, macOS, Linux에서 실행되며 MIT 라이선스입니다. 개발자는 음성이 기본적으로 내 컴퓨터에서 변환되고, 클라우드 서비스는 직접 API 키를 추가하기 전까지 꺼져 있다고 설명합니다. 이 리뷰는 저장소, 공식 웹사이트, 개인정보 페이지를 바탕으로 했으며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**SpeakoFlow는 말한 내용을 어떤 앱에나 입력하고 음성 질문에도 답합니다. [개발자 README](https://github.com/AbhishekBarali/SpeakoFlow#readme)에 따르면 비서는 내 컴퓨터에서 오프라인으로 실행할 수 있습니다.** 무료이며 MIT 라이선스이고 Windows, macOS, Linux에서 작동합니다. 내 API 키를 추가하기 전까지 클라우드 서비스는 꺼져 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "SpeakoFlow는 내 음성을 클라우드로 보내나요?",
@@ -2920,6 +3471,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "SpeakoFlow 받기",
         "anchor": "get-it"
+      },
+      {
+        "label": "SpeakoFlow 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "SpeakoFlow 하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "한눈에 보기",
@@ -2977,8 +3544,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개발자에 따르면 음성 모델은 기본적으로 컴퓨터에서 실행되며, 음성 인식·비서·음성 합성용 클라우드 제공자는 선택 사항이고 직접 API 키가 필요합니다.",
           "단축키는 세 가지입니다: 음성 입력, 비서에게 질문, 손을 쓰지 않는 음성 대화. 회의 메모는 베타로 표시되어 있습니다.",
           "개발자에 따르면 선택 기능은 모두 기본적으로 꺼져 있습니다: 텍스트 다듬기(AI cleanup), 화면 인식, 웹 검색, 메모리.",
-          "README에 따르면 Windows와 macOS 설치 파일은 아직 알려진 게시자의 서명이 없으며, macOS에서는 터미널 명령을 한 번 실행해야 합니다.",
-          "확인한 최신 버전: 2.2.0, 2026년 10월 21일 공개. main 브랜치의 마지막 커밋은 2026년 10월 31일."
+          "최신 버전: 2.2.0(2026년 10월 21일 공개), 최근 커밋은 2026년 12월 29일입니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 사용해 보지 않았습니다. 이 리뷰는 저장소, 웹사이트, 개인정보 페이지를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -3015,6 +3587,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "README에는 Arch Linux 패키지(AUR의 speakoflow-bin)도 나와 있습니다. README에 따르면 Windows와 macOS 빌드는 아직 알려진 게시자의 서명이 없어 Windows에서는 SmartScreen 알림이 뜰 수 있고, macOS에서는 격리 표시를 지우기 위해 터미널 명령을 한 번 실행해야 합니다. 결정하기 전에 README의 설치 안내를 읽어 보세요."
       },
+      "setup": {
+        "id": "setup",
+        "title": "SpeakoFlow 설정 방법",
+        "content": [
+          "**순서는 [README](https://github.com/AbhishekBarali/SpeakoFlow#install)를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "[릴리스 페이지](https://github.com/AbhishekBarali/SpeakoFlow/releases)에서 내 시스템용 파일을 받습니다.",
+          "Windows: .exe를 실행합니다. SmartScreen이 뜨면 README는 ‘추가 정보’ 후 ‘실행’을 안내합니다.",
+          "macOS: SpeakoFlow를 응용 프로그램으로 옮깁니다. README의 `xattr -dr com.apple.quarantine /Applications/SpeakoFlow.app` 명령은 공식 페이지에서 받은 파일에만 사용하세요.",
+          "Linux: .deb를 설치하거나 Arch에서는 AUR 패키지를 쓰고, 그 외에는 AppImage에 실행 권한을 줍니다.",
+          "첫 실행에서 음성 모델을 고르고 마이크(macOS는 손쉬운 사용 포함) 권한을 허용합니다.",
+          "입력란을 클릭하고 받아쓰기 키(Windows: 왼쪽 Ctrl + 왼쪽 Win, macOS: Fn, Linux: Ctrl + Space)를 누른 채 말하고 놓습니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "SpeakoFlow 하드웨어 요구 사항",
+        "content": [
+          "**README가 밝힌 조건입니다.**"
+        ],
+        "items": [
+          "**처리:** 로컬 음성 모델은 그래픽 카드나 프로세서에서 실행되며 RAM 수치는 없습니다.",
+          "**Intel Mac:** macOS 14 이상, 프로세서만 사용하며 Apple 실리콘보다 느립니다.",
+          "**Linux:** glibc 2.39 이상(Debian 13, Ubuntu 24.04 이상), x86_64와 ARM64.",
+          "**다운로드:** 음성 모델은 앱에서 받으며 SpeakoFlow Mini 정리 모델은 795 MB입니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**목소리로 답장하기.** 글을 선택하고 질문 키를 누른 채 ‘정중한 답장을 써 줘’라고 말한 뒤 삽입하거나 바꿉니다.",
+          "**말하며 문제 풀기.** 대화를 시작하면 키를 다시 누를 때까지 비서가 음성으로 답합니다.",
+          "**회의 정리(베타).** 통화 전에 Start recording을 누르면 요약, 결정, 다음 단계를 얻습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Mac에서 상대방 소리도 녹음된다고 기대하기.** README에 따르면 BlackHole 같은 가상 오디오 장치가 필요합니다.",
+          "**Ubuntu 22.04나 Debian 12에 설치하기.** 패키지는 glibc 2.39가 필요합니다.",
+          "**1.4 이하에서 앱 안에서 업데이트하기.** 2.0 이상을 한 번 내려받아 덮어 설치합니다.",
+          "**Mac 업데이트 후 권한 화면이 계속 대기.** Reset permission을 누르고 다시 켭니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -3033,7 +3652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "마지막 커밋(main)",
-            "SpeakoFlow": "2026년 10월 31일"
+            "SpeakoFlow": "2026년 12월 29일"
           },
           {
             "항목": "라이선스",
@@ -3081,12 +3700,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "음성 모델",
             "프로젝트 설명": "카탈로그 69개(Parakeet, Whisper 등)",
-            "한계": "정확도와 모델 라이선스는 미확인"
+            "한계": "정확도는 선택한 모델에 따라 다릅니다"
           },
           {
             "항목": "언어",
             "프로젝트 설명": "Whisper 99개, Nemotron 28개(자동 감지)",
-            "한계": "언어별 정확도는 미검증"
+            "한계": "정확도는 언어와 모델에 따라 다릅니다"
           },
           {
             "항목": "비서",
@@ -3119,7 +3738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개발자에 따르면 음성은 기본적으로 컴퓨터에서 변환되고, 앱에는 텔레메트리·분석·계정이 없으며, 데이터는 내가 직접 설정한 서비스로만 나갑니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**개발자에 따르면 음성은 기본적으로 컴퓨터에서 전사되고, 원격 측정·분석·계정이 없으며, 데이터는 직접 설정한 서비스로만 나갑니다.**"
         ],
         "items": [
           "개인정보 페이지에 따르면 클라우드 음성 인식 서비스는 로컬 모델 대신 직접 골랐을 때만 녹음을 받고, 원격 비서 제공자는 질문, 선택한 텍스트, 대화 맥락을 받습니다.",
@@ -3185,7 +3804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "SpeakoFlow는 어떤 언어를 지원하나요?",
-            "a": "README는 Whisper 모델 99개 언어, Nemotron 28개 언어(자동 감지), 20개 언어 인터페이스를 언급합니다. 저장소의 로케일 파일에는 한국어(ko)도 포함되어 있습니다. SpeakoFlow Mini 텍스트 다듬기는 현재 영어만 다룹니다. PromptQuorum은 언어별 정확도를 테스트하지 않았습니다."
+            "a": "README는 99개 언어의 Whisper 모델, 자동 감지를 지원하는 28개 언어의 Nemotron, 20개 언어 인터페이스를 소개합니다. SpeakoFlow Mini 정리 기능은 현재 영어만 지원합니다."
           },
           {
             "q": "SpeakoFlow에는 GPU가 필요한가요?",
@@ -3206,7 +3825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "SpeakoFlow는 Windows, Mac, Linux에서 개발자가 무료라고 설명하는 오픈소스 음성 입력에 선택형 음성 비서와 회의 메모를 더하려는 사람에게 맞습니다. 개발자에 따르면 음성 모델은 기본적으로 내 컴퓨터에서 실행됩니다.",
-          "유의할 점: PromptQuorum은 속도와 정확도를 테스트하지 않았습니다. 프로젝트는 비교적 새롭고(저장소는 2026년 6월 생성) 개인 개발자가 이끌며 페이지에 회사나 국가가 나와 있지 않습니다. README에 따르면 Windows와 macOS 설치 파일은 서명되지 않았고, 연결한 클라우드 제공자는 각자의 약관에 따라 데이터를 받습니다."
+          "알아 둘 점: 프로젝트는 신생(저장소 생성 2026년 6월)이며 개인 개발자가 운영합니다. README에 따르면 Windows와 macOS 설치 파일은 아직 서명되지 않았고, 연결한 클라우드 제공자는 자체 약관에 따라 데이터를 받습니다."
         ]
       },
       "sources": {
@@ -3229,5 +3848,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

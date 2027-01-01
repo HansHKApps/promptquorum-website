@@ -49,9 +49,9 @@ export const app: ToolRecord = {
   },
   compare: { apiServer: true, },
   reviewSlug: 'typewhisper-review',
-  pqReview: { date: '2026-12-25', version: '1.9.0', versionSourceUrl: 'https://www.typewhisper.com/en/changelog/' },
+  pqReview: { date: '2027-01-01', version: '1.9.2', versionSourceUrl: 'https://www.typewhisper.com/en/changelog/' },
   verdict: 'Best for people who want one open-source dictation app across Mac, Windows, iPhone and Android and start with local engines; sync and learning from corrections need a Commercial license from €5 a month, and the GitHub Windows installer is unsigned.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://www.typewhisper.com/en/changelog/',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2',
 }
