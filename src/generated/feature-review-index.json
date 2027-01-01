@@ -6173,5 +6173,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
+  },
+  "ai-go": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ai-go-review",
+    "url": "/power-local-llm/ai-go-review"
   }
 }

@@ -977,6 +977,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'ai-go-review',
       'radostllm-review',
       'metalmind-review',
       'inferencer-review',

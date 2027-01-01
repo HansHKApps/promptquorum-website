@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 944,
+    "totalCount": 945,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 390,
+    "totalCount": 391,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 265,
+    "totalCount": 266,
     "capped": true
   },
   "LocalAI": {
@@ -598,7 +598,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "ExLlamaV2": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 467,
+    "totalCount": 468,
     "capped": true
   },
   "Atomic Chat": {
@@ -6182,7 +6182,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 81,
+    "totalCount": 82,
     "capped": true
   },
   "faster-whisper": {
@@ -6283,6 +6283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-go-review",
+        "title": "AI:GO Review: Split Big Models Across Your Macs",
+        "url": "/power-local-llm/ai-go-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
         "url": "/power-local-llm/refto-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/voxtmini-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "waveprompt-review",
-        "title": "WavePrompt Review: Hum a Tune and Get a Song on Your PC",
-        "url": "/power-local-llm/waveprompt-review",
-        "dateModified": "2026-12-27",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 595,
+    "totalCount": 596,
     "capped": true
   },
   "Piper TTS": {
@@ -19845,6 +19845,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-go-review",
+        "title": "AI:GO Review: Split Big Models Across Your Macs",
+        "url": "/power-local-llm/ai-go-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "mlx-studio-review",
         "title": "MLX Studio Review: Free vMLX App With a Local API",
         "url": "/power-local-llm/mlx-studio-review",
@@ -19868,7 +19876,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "OlliteRT": {
@@ -46435,6 +46443,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-go-review",
+        "title": "AI:GO Review: Split Big Models Across Your Macs",
+        "url": "/power-local-llm/ai-go-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -46480,17 +46496,9 @@
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crisp-video-review",
-        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
-        "url": "/power-local-llm/crisp-video-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 396,
     "capped": true
   },
   "AutoRAG": {
@@ -51141,6 +51149,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-go-review",
+        "title": "AI:GO Review: Split Big Models Across Your Macs",
+        "url": "/power-local-llm/ai-go-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -51202,17 +51218,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voik-review",
-        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
-        "url": "/power-local-llm/voik-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1076,
+    "totalCount": 1077,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55463,6 +55471,36 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "AI:GO": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ai-go-review",
+        "title": "AI:GO Review: Split Big Models Across Your Macs",
+        "url": "/power-local-llm/ai-go-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   }
 }
