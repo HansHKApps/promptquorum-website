@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '5.0.2', versionSourceUrl: 'https://github.com/jamesphotography/SuperPicky/releases/tag/v5.0.2' },
   verdict: 'Best for bird photographers with thousands of RAW files who want a free first-pass cull with Lightroom-readable ratings and keep backups; limited by file moving, no Intel Mac support in 5.0, an unsigned Windows installer, a non-commercial species model and unverified speed and accuracy figures.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // GitHub release v5.0.2 published 2026-12-25T13:32Z (target master)
-  lastUpstreamUpdateSource: 'https://github.com/jamesphotography/SuperPicky/releases/tag/v5.0.2',
+  lastUpstreamUpdate: '2027-01-01', // GitHub release v5.1.0, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/jamesphotography/SuperPicky/releases/tag/v5.1.0',
 }
