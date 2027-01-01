@@ -172,6 +172,7 @@ export const copy: ListCopy = {
   related: {
     title: '関連記事',
     items: [
+      '[文書チャットアプリのおすすめ](/power-local-llm/best-local-chat-with-documents-apps)：パソコンとスマートフォン向けの総合リスト。',
       '[ローカルAIアプリのディレクトリ](/directory)：すべてのローカルAIアプリを見て、カテゴリで絞り込めます。',
       '[ローカルのナレッジ・検索ツール比較](/power-local-llm/local-llm-knowledge-retrieval-compared)：RAGツール、ドキュメントチャットアプリ、ベクトルデータベースを並べて比べるガイドです。',
       '[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)：親ページで、自分のファイルとチャットするデスクトップアプリ3本の比較です。',

@@ -293507,5 +293507,127 @@
       "t14": "2027-01-15",
       "t28": "2027-01-29"
     }
+  },
+  {
+    "id": "c8e8433c-ee31-482b-95f9-1921d7ee8eeb",
+    "slug": "/power-local-llm/best-local-chat-with-documents-apps",
+    "date": "2027-01-01T20:52:09.579Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local Chat With Documents Apps"
+      }
+    ],
+    "reason": "New all-platform list page (brief 2027-01-01)",
+    "queries": [
+      "PC, Mac, Phone:local chat with documents app",
+      "chat with pdf offline app"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "2c3cc6d8-846a-4acc-8149-9edc083c6e69",
+    "slug": "/power-local-llm/best-local-rag-frameworks",
+    "date": "2027-01-01T20:52:09.799Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local RAG Frameworks"
+      }
+    ],
+    "reason": "New all-platform list page (brief 2027-01-01)",
+    "queries": [
+      "10 Libraries and Servers:local rag framework",
+      "open source rag framework"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7302fdca-21c1-4b88-acf4-51e7f96a00e4",
+    "slug": "/local-llms/best-local-rag-tools",
+    "date": "2027-01-01T20:52:09.985Z",
+    "fields": [
+      {
+        "field": "overlap-watch",
+        "old": "unchanged",
+        "new": "unchanged"
+      }
+    ],
+    "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
+    "baseline": {
+      "position": 0,
+      "impressions": 2647,
+      "clicks": 14,
+      "ctr": 0.005289006422364941,
+      "period": "28d 2026-12-05 to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4e664c39-f402-48f6-aa9c-8908ae9107dd",
+    "slug": "/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2027-01-01T20:52:10.196Z",
+    "fields": [
+      {
+        "field": "overlap-watch",
+        "old": "unchanged",
+        "new": "unchanged"
+      }
+    ],
+    "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
+    "baseline": {
+      "position": 0,
+      "impressions": 1484,
+      "clicks": 11,
+      "ctr": 0.007412398921832884,
+      "period": "28d 2026-12-05 to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "575c4b4d-3288-44a8-b694-55e05555e062",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2027-01-01T20:52:10.404Z",
+    "fields": [
+      {
+        "field": "overlap-watch",
+        "old": "unchanged",
+        "new": "unchanged"
+      }
+    ],
+    "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
+    "baseline": {
+      "position": 0,
+      "impressions": 367,
+      "clicks": 1,
+      "ctr": 0.0027247956403269754,
+      "period": "28d 2026-12-05 to 2027-01-01"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ad2bffbe-2936-4f24-b9df-99c880ae39d1",
+    "slug": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+    "date": "2027-01-01T20:52:10.671Z",
+    "fields": [
+      {
+        "field": "overlap-watch",
+        "old": "unchanged",
+        "new": "unchanged"
+      }
+    ],
+    "reason": "Not edited. Watched for overlap with the two new all-platform list pages of 2027-01-01",
+    "baseline": {
+      "position": 0,
+      "impressions": 534,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-12-05 to 2027-01-01"
+    },
+    "deployedAt": null
   }
 ]

@@ -165,6 +165,7 @@ export const copy: ListCopy = {
   related: {
     title: 'À lire aussi',
     items: [
+      '[Meilleures apps locales de chat avec documents](/power-local-llm/best-local-chat-with-documents-apps) : la liste principale pour ordinateur et téléphone.',
       '[Répertoire des applis d’IA locale](/directory) : parcourir toutes les applis d’IA locale et filtrer par catégorie.',
       '[Outils locaux de connaissance et de recherche comparés](/power-local-llm/local-llm-knowledge-retrieval-compared) : le guide qui compare côte à côte les outils RAG, les applis de discussion avec les documents et les bases vectorielles.',
       '[Applis d’IA locale avec RAG intégré](/power-local-llm/local-ai-app-with-built-in-rag) : la page parente, une comparaison de trois applis de bureau pour discuter avec ses fichiers.',

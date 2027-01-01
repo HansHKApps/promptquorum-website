@@ -6095,7 +6095,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1237 listed projects."
+          "title": "The 14 categories of the directory, covering 1238 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -9269,6 +9269,42 @@
       "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-rag-frameworks": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-chat-with-documents-apps": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
       "hasSections": true,
       "langs": [
         "en",
@@ -14018,7 +14054,7 @@
       "images": []
     },
     "dicta-actnow-review": {
-      "dateModified": "2026-12-29",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -15530,7 +15566,7 @@
       "images": []
     },
     "refto-review": {
-      "dateModified": "2026-12-29",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -16880,7 +16916,7 @@
       "images": []
     },
     "inboxly-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -22082,6 +22118,24 @@
       "images": []
     },
     "caretaky-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "tabroost-review": {
       "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2027-01-01",

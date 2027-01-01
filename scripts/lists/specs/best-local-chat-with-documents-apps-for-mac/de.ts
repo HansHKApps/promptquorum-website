@@ -172,6 +172,7 @@ export const copy: ListCopy = {
   related: {
     title: 'Weiterführende Artikel',
     items: [
+      '[Beste lokale Dokumenten-Chat-Apps](/power-local-llm/best-local-chat-with-documents-apps): die Hauptliste für Computer und Smartphone.',
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Wissens- und Retrieval-Tools im Vergleich](/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der RAG-Tools, Dokumenten-Chat-Apps und Vektordatenbanken nebeneinanderstellt.',
       '[Lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag): die übergeordnete Seite, ein Vergleich von drei Desktop-Apps zum Chatten mit eigenen Dateien.',

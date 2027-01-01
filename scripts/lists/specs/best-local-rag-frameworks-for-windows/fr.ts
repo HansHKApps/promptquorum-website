@@ -164,6 +164,7 @@ export const copy: ListCopy = {
   related: {
     title: 'À lire aussi',
     items: [
+      '[Meilleurs frameworks RAG locaux](/power-local-llm/best-local-rag-frameworks) : la liste principale des bibliothèques et serveurs pour tous les ordinateurs.',
       '[Répertoire des applications d’IA locale](/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.',
       '[Outils locaux de connaissances et de récupération comparés](/power-local-llm/local-llm-knowledge-retrieval-compared) : le guide qui compare côte à côte outils RAG, discussion avec documents, bases vectorielles, notes et recherche.',
       '[Meilleurs outils RAG locaux](/local-llms/best-local-rag-tools) : le guide principal des applications de discussion, frameworks et bases vectorielles sur n’importe quel ordinateur.',

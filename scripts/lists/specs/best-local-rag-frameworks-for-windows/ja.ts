@@ -164,6 +164,7 @@ export const copy: ListCopy = {
   related: {
     title: '関連記事',
     items: [
+      '[ローカルRAGフレームワークのおすすめ](/power-local-llm/best-local-rag-frameworks)：全OS向けのライブラリとサーバーの総合リスト。',
       '[ローカルAIアプリ一覧](/directory)：すべてのローカルAIアプリをカテゴリー別に探せます。',
       '[ローカルの知識・検索ツール比較](/power-local-llm/local-llm-knowledge-retrieval-compared)：RAGツール、ドキュメントチャット、ベクトルデータベース、メモ、検索を並べて比較するガイドです。',
       '[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)：あらゆるパソコン向けにチャットアプリ、フレームワーク、ベクトルデータベースを扱う親ガイドです。',

@@ -1127,6 +1127,8 @@ const HUB_THEMES: Array<{
       'best-ai-marketing-software-enterprise',
       'h2ogpt-review',
       'local-llm-knowledge-retrieval-compared',
+      'best-local-rag-frameworks',
+      'best-local-chat-with-documents-apps',
       'best-local-rag-frameworks-for-linux',
       'best-local-rag-frameworks-for-windows',
       'best-local-rag-frameworks-for-mac',
