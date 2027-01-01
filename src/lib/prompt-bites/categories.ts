@@ -250,7 +250,7 @@ export const PROMPT_BITES_CATEGORIES: PromptBiteCategory[] = [
       'best-windows-laptop-local-llm-under-1500',
       'fine-tuning-7b-model-locally-hardware',
       'best-cloud-gpu-for-fine-tuning-under-1-per-hour',
-      'best-egpu-setup-for-macbook-local-llm-2026',
+      'best-egpu-setup-for-macbook-local-llm',
       'best-gpu-local-llm-japan-price',
       'best-mini-pc-for-ollama-server-always-on',
       'best-mini-pc-local-llm-japan',

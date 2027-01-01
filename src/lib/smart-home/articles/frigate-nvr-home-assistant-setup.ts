@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Use H.264, not H.265 — browser support for H.265 is limited and live view suffers first.',
           'Change frame rate in the camera, never in Frigate: downsampling in software burns CPU for no benefit.',
           'Prefer wired PoE over Wi-Fi; a dropped substream shows up as missed detections, not as an obvious outage.',
-          'For camera hardware that exposes RTSP and ONVIF properly, see the [local security camera buying guide for Frigate builds](/smart-home/best-local-security-cameras-2027).',
+          'For camera hardware that exposes RTSP and ONVIF properly, see the [local security camera buying guide for Frigate builds](/smart-home/best-local-security-cameras).',
         ],
         callouts: [
           { type: 'tip', text: 'If objects at the far end of your driveway are never detected, the object is probably too small in the frame. Try a higher detect resolution for that one camera, or add a second camera or zoomed stream for that area.' },
@@ -499,7 +499,7 @@ cameras:
         title: 'Related Reading',
         items: [
           '[Understand why local AI cameras beat cloud cameras on privacy](/smart-home/local-ai-security-camera) — the case for local detection before the build details',
-          '[Compare local security cameras with confirmed RTSP and ONVIF support](/smart-home/best-local-security-cameras-2027) — which cameras actually feed Frigate properly',
+          '[Compare local security cameras with confirmed RTSP and ONVIF support](/smart-home/best-local-security-cameras) — which cameras actually feed Frigate properly',
           '[Review mini PCs that run Home Assistant and local AI on one box](/smart-home/best-mini-pc-home-assistant-local-ai) — hosts sized for a Frigate build',
           '[Check the hardware requirements for a fully local smart home](/smart-home/best-hardware-for-local-smart-home) — accelerators, storage, and network',
           '[Learn how to get started with Home Assistant](/smart-home/home-assistant-getting-started) — the prerequisite if you are new to it',
@@ -765,7 +765,7 @@ cameras:
           'Verwenden Sie H.264 statt H.265 — die Browserunterstützung für H.265 ist eingeschränkt, und die Live-Ansicht leidet zuerst.',
           'Ändern Sie die Bildrate in der Kamera, nie in Frigate: Softwareseitiges Heruntertakten kostet CPU-Leistung ohne Nutzen.',
           'Bevorzugen Sie kabelgebundenes PoE gegenüber WLAN; ein abbrechender Substream zeigt sich als verpasste Erkennung, nicht als offensichtlicher Ausfall.',
-          'Kamerahardware mit sauber verfügbarem RTSP und ONVIF finden Sie im [Kaufratgeber für lokale Sicherheitskameras für Frigate-Aufbauten](/de/smart-home/best-local-security-cameras-2027).',
+          'Kamerahardware mit sauber verfügbarem RTSP und ONVIF finden Sie im [Kaufratgeber für lokale Sicherheitskameras für Frigate-Aufbauten](/de/smart-home/best-local-security-cameras).',
         ],
         callouts: [
           { type: 'tip', text: 'Werden Objekte am Ende der Einfahrt nie erkannt, sind sie vermutlich zu klein im Bild. Erhöhen Sie die Erkennungsauflösung für diese eine Kamera oder ergänzen Sie für den Bereich eine zweite Kamera oder einen gezoomten Stream.' },
@@ -1077,7 +1077,7 @@ cameras:
         title: 'Weiterführende Artikel',
         items: [
           '[Verstehen, warum lokale KI-Kameras Cloud-Kameras beim Datenschutz überlegen sind](/de/smart-home/local-ai-security-camera) — die Begründung für lokale Erkennung vor den Aufbaudetails',
-          '[Lokale Sicherheitskameras mit bestätigtem RTSP und ONVIF vergleichen](/de/smart-home/best-local-security-cameras-2027) — welche Kameras Frigate sauber beliefern',
+          '[Lokale Sicherheitskameras mit bestätigtem RTSP und ONVIF vergleichen](/de/smart-home/best-local-security-cameras) — welche Kameras Frigate sauber beliefern',
           '[Mini-PCs betrachten, die Home Assistant und lokale KI auf einem Gerät ausführen](/de/smart-home/best-mini-pc-home-assistant-local-ai) — passend dimensionierte Hosts für einen Frigate-Aufbau',
           '[Die Hardware-Anforderungen für ein vollständig lokales Smart Home prüfen](/de/smart-home/best-hardware-for-local-smart-home) — Beschleuniger, Speicher und Netzwerk',
           '[Den Einstieg in Home Assistant nachvollziehen](/de/smart-home/home-assistant-getting-started) — die Voraussetzung, wenn Sie damit neu sind',
@@ -1345,7 +1345,7 @@ cameras:
           'Utilisez H.264 plutôt que H.265 : la prise en charge navigateur du H.265 est limitée et la vue en direct en souffre en premier.',
           'Modifiez la fréquence d\'images dans la caméra, jamais dans Frigate : le sous-échantillonnage logiciel consomme du processeur sans bénéfice.',
           'Privilégiez le PoE filaire au Wi-Fi ; un sous-flux qui décroche se traduit par des détections manquées, non par une panne visible.',
-          'Pour du matériel exposant correctement RTSP et ONVIF, consultez [le guide d\'achat des caméras locales pour une installation Frigate](/fr/smart-home/best-local-security-cameras-2027).',
+          'Pour du matériel exposant correctement RTSP et ONVIF, consultez [le guide d\'achat des caméras locales pour une installation Frigate](/fr/smart-home/best-local-security-cameras).',
         ],
         callouts: [
           { type: 'tip', text: 'Si les objets au bout de l\'allée ne sont jamais détectés, ils sont probablement trop petits à l\'image. Augmentez la résolution de détection de cette seule caméra, ou ajoutez une seconde caméra ou un flux zoomé.' },
@@ -1655,7 +1655,7 @@ cameras:
         title: 'Lectures complémentaires',
         items: [
           '[Comprendre pourquoi les caméras IA locales devancent les caméras cloud sur la confidentialité](/fr/smart-home/local-ai-security-camera) — le raisonnement avant les détails de mise en œuvre',
-          '[Comparer les caméras locales dont le support RTSP et ONVIF est confirmé](/fr/smart-home/best-local-security-cameras-2027) — quelles caméras alimentent correctement Frigate',
+          '[Comparer les caméras locales dont le support RTSP et ONVIF est confirmé](/fr/smart-home/best-local-security-cameras) — quelles caméras alimentent correctement Frigate',
           '[Examiner les mini-PC qui font tourner Home Assistant et l\'IA locale sur une seule machine](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — des hôtes dimensionnés pour Frigate',
           '[Vérifier les prérequis matériels d\'une maison connectée entièrement locale](/fr/smart-home/best-hardware-for-local-smart-home) — accélérateurs, stockage et réseau',
           '[Découvrir comment démarrer avec Home Assistant](/fr/smart-home/home-assistant-getting-started) — le prérequis si vous débutez',
@@ -1921,7 +1921,7 @@ cameras:
           'H.265 ではなく H.264 を使ってください。H.265 はブラウザ対応が限られており、まずライブ表示に影響が出ます。',
           'フレームレートはカメラ側で変更し、Frigate 側では変更しないでください。ソフトウェアでの間引きは CPU を消費するだけです。',
           '無線より有線 PoE を優先してください。サブストリームの切断は明確な障害ではなく、検出漏れという形で現れます。',
-          'RTSP と ONVIF が正しく使えるカメラについては、[Frigate 構成向けローカル防犯カメラ購入ガイド](/ja/smart-home/best-local-security-cameras-2027)を参照してください。',
+          'RTSP と ONVIF が正しく使えるカメラについては、[Frigate 構成向けローカル防犯カメラ購入ガイド](/ja/smart-home/best-local-security-cameras)を参照してください。',
         ],
         callouts: [
           { type: 'tip', text: '敷地の奥の物体がまったく検出されない場合は、画面内で小さすぎる可能性があります。そのカメラだけ検出解像度を上げるか、その範囲用にカメラやズームしたストリームを追加してください。' },
@@ -2231,7 +2231,7 @@ cameras:
         title: '関連記事',
         items: [
           '[ローカル AI カメラがプライバシー面でクラウドカメラに勝る理由を理解する](/ja/smart-home/local-ai-security-camera) — 構築の詳細に入る前の判断材料',
-          '[RTSP と ONVIF 対応が確認されたローカル防犯カメラを比較する](/ja/smart-home/best-local-security-cameras-2027) — Frigate に正しく映像を渡せるカメラ',
+          '[RTSP と ONVIF 対応が確認されたローカル防犯カメラを比較する](/ja/smart-home/best-local-security-cameras) — Frigate に正しく映像を渡せるカメラ',
           '[Home Assistant とローカル AI を 1 台で動かすミニ PC を確認する](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — Frigate 構築に見合ったホスト',
           '[完全ローカルのスマートホームに必要なハードウェア要件を確認する](/ja/smart-home/best-hardware-for-local-smart-home) — アクセラレーター、ストレージ、ネットワーク',
           '[Home Assistant の始め方を学ぶ](/ja/smart-home/home-assistant-getting-started) — 初めての場合の前提知識',
@@ -2497,7 +2497,7 @@ cameras:
           '使用 H.264 而非 H.265——浏览器对 H.265 的支持有限，实时预览会最先出问题。',
           '在摄像头端改帧率，不要在 Frigate 里改：软件降采样只会白白消耗 CPU。',
           '优先有线 PoE 而非 Wi-Fi；子码流掉线的表现是漏检，而不是明显的故障。',
-          '关于正确暴露 RTSP 与 ONVIF 的摄像头硬件，参见[面向 Frigate 搭建的本地安防摄像头选购指南](/zh/smart-home/best-local-security-cameras-2027)。',
+          '关于正确暴露 RTSP 与 ONVIF 的摄像头硬件，参见[面向 Frigate 搭建的本地安防摄像头选购指南](/zh/smart-home/best-local-security-cameras)。',
         ],
         callouts: [
           { type: 'tip', text: '如果车道远端的目标从来检测不到，多半是它在画面里太小。只为这一台摄像头提高检测分辨率，或为该区域增加一台摄像头或一路变焦码流。' },
@@ -2807,7 +2807,7 @@ cameras:
         title: '延伸阅读',
         items: [
           '[了解本地 AI 摄像头为何在隐私上胜过云端摄像头](/zh/smart-home/local-ai-security-camera) — 先看清理由，再看搭建细节',
-          '[对比已确认支持 RTSP 与 ONVIF 的本地安防摄像头](/zh/smart-home/best-local-security-cameras-2027) — 哪些摄像头能干净地喂给 Frigate',
+          '[对比已确认支持 RTSP 与 ONVIF 的本地安防摄像头](/zh/smart-home/best-local-security-cameras) — 哪些摄像头能干净地喂给 Frigate',
           '[了解可同时运行 Home Assistant 与本地 AI 的小主机](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 适配 Frigate 搭建的主机选型',
           '[查看完全本地化智能家居的硬件要求](/zh/smart-home/best-hardware-for-local-smart-home) — 加速器、存储与网络',
           '[学习如何开始使用 Home Assistant](/zh/smart-home/home-assistant-getting-started) — 如果你是新手，这是前置条件',
@@ -3073,7 +3073,7 @@ cameras:
           'Usa H.264 y no H.265: la compatibilidad de H.265 en navegador es limitada y la vista en directo es lo primero que sufre.',
           'Cambia la tasa de fotogramas en la cámara, nunca en Frigate: el submuestreo por software gasta CPU sin ningún beneficio.',
           'Prioriza PoE cableado frente a Wi-Fi; un subflujo que se cae aparece como detecciones perdidas, no como una avería evidente.',
-          'Para hardware de cámara que expone bien RTSP y ONVIF, consulta [la guía de compra de cámaras locales para montajes con Frigate](/es/smart-home/best-local-security-cameras-2027).',
+          'Para hardware de cámara que expone bien RTSP y ONVIF, consulta [la guía de compra de cámaras locales para montajes con Frigate](/es/smart-home/best-local-security-cameras).',
         ],
         callouts: [
           { type: 'tip', text: 'Si nunca se detectan objetos al fondo de la entrada, probablemente se ven demasiado pequeños. Sube la resolución de detección solo en esa cámara, o añade otra cámara o un flujo con zoom para esa área.' },
@@ -3383,7 +3383,7 @@ cameras:
         title: 'Lecturas relacionadas',
         items: [
           '[Entender por qué las cámaras con IA local superan a las de nube en privacidad](/es/smart-home/local-ai-security-camera) — el razonamiento antes de los detalles de montaje',
-          '[Comparar cámaras locales con soporte RTSP y ONVIF confirmado](/es/smart-home/best-local-security-cameras-2027) — qué cámaras alimentan bien a Frigate',
+          '[Comparar cámaras locales con soporte RTSP y ONVIF confirmado](/es/smart-home/best-local-security-cameras) — qué cámaras alimentan bien a Frigate',
           '[Revisar mini PC que ejecutan Home Assistant e IA local en un solo equipo](/es/smart-home/best-mini-pc-home-assistant-local-ai) — equipos dimensionados para un montaje con Frigate',
           '[Comprobar los requisitos de hardware de una casa inteligente totalmente local](/es/smart-home/best-hardware-for-local-smart-home) — aceleradores, almacenamiento y red',
           '[Aprender a empezar con Home Assistant](/es/smart-home/home-assistant-getting-started) — el requisito previo si eres nuevo',
@@ -3649,7 +3649,7 @@ cameras:
           'Use H.264 e não H.265 — o suporte de H.265 nos navegadores é limitado e a visualização ao vivo é a primeira a sofrer.',
           'Mude a taxa de quadros na câmera, nunca no Frigate: reduzir por software gasta CPU sem benefício.',
           'Prefira PoE cabeado a Wi-Fi; um substream que cai aparece como detecção perdida, não como falha evidente.',
-          'Para câmeras que expõem RTSP e ONVIF corretamente, veja [o guia de compra de câmeras locais para montagens com Frigate](/pt/smart-home/best-local-security-cameras-2027).',
+          'Para câmeras que expõem RTSP e ONVIF corretamente, veja [o guia de compra de câmeras locais para montagens com Frigate](/pt/smart-home/best-local-security-cameras).',
         ],
         callouts: [
           { type: 'tip', text: 'Se objetos no fim da entrada nunca são detectados, provavelmente aparecem pequenos demais. Aumente a resolução de detecção só nessa câmera, ou acrescente outra câmera ou um stream com zoom para a área.' },
@@ -3959,7 +3959,7 @@ cameras:
         title: 'Leitura relacionada',
         items: [
           '[Entender por que câmeras com IA local superam as de nuvem em privacidade](/pt/smart-home/local-ai-security-camera) — o raciocínio antes dos detalhes de montagem',
-          '[Comparar câmeras locais com suporte confirmado a RTSP e ONVIF](/pt/smart-home/best-local-security-cameras-2027) — quais câmeras alimentam o Frigate corretamente',
+          '[Comparar câmeras locais com suporte confirmado a RTSP e ONVIF](/pt/smart-home/best-local-security-cameras) — quais câmeras alimentam o Frigate corretamente',
           '[Ver mini PCs que rodam Home Assistant e IA local na mesma máquina](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — hosts dimensionados para uma montagem com Frigate',
           '[Conferir os requisitos de hardware de uma casa inteligente totalmente local](/pt/smart-home/best-hardware-for-local-smart-home) — aceleradores, armazenamento e rede',
           '[Aprender a começar com o Home Assistant](/pt/smart-home/home-assistant-getting-started) — o pré-requisito se você é iniciante',
@@ -4225,7 +4225,7 @@ cameras:
           'استخدم H.264 لا H.265 — فدعم المتصفحات لـ H.265 محدود، والعرض المباشر هو أول ما يتأثر.',
           'غيّر معدل الإطارات داخل الكاميرا لا داخل Frigate: فتقليل المعدل برمجيًا يستهلك المعالج بلا فائدة.',
           'فضّل PoE السلكي على الاتصال اللاسلكي؛ فانقطاع التدفق الفرعي يظهر على شكل كشف ضائع لا على شكل عطل واضح.',
-          'للاطلاع على كاميرات تتيح RTSP و ONVIF على نحو سليم، راجع [دليل شراء كاميرات المراقبة المحلية لتركيبات Frigate](/ar/smart-home/best-local-security-cameras-2027).',
+          'للاطلاع على كاميرات تتيح RTSP و ONVIF على نحو سليم، راجع [دليل شراء كاميرات المراقبة المحلية لتركيبات Frigate](/ar/smart-home/best-local-security-cameras).',
         ],
         callouts: [
           { type: 'tip', text: 'إذا لم تُكتشف الأجسام في نهاية الممر أبدًا فالأرجح أنها صغيرة جدًا في الصورة. ارفع دقة الكشف لتلك الكاميرا فقط، أو أضف كاميرا ثانية أو بثًا مقرّبًا لتلك المنطقة.' },
@@ -4535,7 +4535,7 @@ cameras:
         title: 'قراءات ذات صلة',
         items: [
           '[افهم لماذا تتفوق كاميرات الذكاء الاصطناعي المحلية على الكاميرات السحابية في الخصوصية](/ar/smart-home/local-ai-security-camera) — المبرّر قبل تفاصيل البناء',
-          '[قارن كاميرات المراقبة المحلية ذات دعم RTSP و ONVIF المؤكَّد](/ar/smart-home/best-local-security-cameras-2027) — أي الكاميرات تغذي Frigate على نحو سليم',
+          '[قارن كاميرات المراقبة المحلية ذات دعم RTSP و ONVIF المؤكَّد](/ar/smart-home/best-local-security-cameras) — أي الكاميرات تغذي Frigate على نحو سليم',
           '[راجع أجهزة Mini PC التي تشغّل Home Assistant والذكاء الاصطناعي المحلي على جهاز واحد](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — مضيفات بمواصفات مناسبة لبناء Frigate',
           '[تحقق من متطلبات العتاد لمنزل ذكي محلي بالكامل](/ar/smart-home/best-hardware-for-local-smart-home) — المسرّعات والتخزين والشبكة',
           '[تعرّف على كيفية البدء مع Home Assistant](/ar/smart-home/home-assistant-getting-started) — الشرط المسبق إن كنت مبتدئًا',
@@ -4801,7 +4801,7 @@ cameras:
           'H.265가 아니라 H.264를 쓰십시오. H.265는 브라우저 지원이 제한적이고 실시간 보기가 가장 먼저 영향을 받습니다.',
           '프레임 레이트는 Frigate가 아니라 카메라에서 바꾸십시오. 소프트웨어 다운샘플링은 이득 없이 CPU만 소모합니다.',
           '무선보다 유선 PoE를 우선하십시오. 서브스트림 끊김은 명확한 장애가 아니라 인식 누락으로 나타납니다.',
-          'RTSP와 ONVIF를 제대로 제공하는 카메라 하드웨어는 [Frigate 구축용 로컬 보안 카메라 구매 가이드](/ko/smart-home/best-local-security-cameras-2027)를 참고하십시오.',
+          'RTSP와 ONVIF를 제대로 제공하는 카메라 하드웨어는 [Frigate 구축용 로컬 보안 카메라 구매 가이드](/ko/smart-home/best-local-security-cameras)를 참고하십시오.',
         ],
         callouts: [
           { type: 'tip', text: '진입로 끝의 물체가 전혀 인식되지 않는다면 화면에서 너무 작기 때문일 가능성이 큽니다. 해당 카메라만 인식 해상도를 높이거나, 그 구역용 카메라나 확대 스트림을 추가하십시오.' },
@@ -5111,7 +5111,7 @@ cameras:
         title: '함께 읽기',
         items: [
           '[로컬 AI 카메라가 프라이버시 면에서 클라우드 카메라보다 나은 이유 이해하기](/ko/smart-home/local-ai-security-camera) — 구축 세부 사항에 앞선 판단 근거',
-          '[RTSP와 ONVIF 지원이 확인된 로컬 보안 카메라 비교하기](/ko/smart-home/best-local-security-cameras-2027) — 어떤 카메라가 Frigate에 제대로 영상을 공급하는가',
+          '[RTSP와 ONVIF 지원이 확인된 로컬 보안 카메라 비교하기](/ko/smart-home/best-local-security-cameras) — 어떤 카메라가 Frigate에 제대로 영상을 공급하는가',
           '[Home Assistant와 로컬 AI를 한 대에서 돌리는 미니 PC 살펴보기](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — Frigate 구축에 맞춘 호스트',
           '[완전 로컬 스마트홈의 하드웨어 요구 사항 확인하기](/ko/smart-home/best-hardware-for-local-smart-home) — 가속기, 저장장치, 네트워크',
           '[Home Assistant 시작하는 법 익히기](/ko/smart-home/home-assistant-getting-started) — 처음이라면 필요한 선행 지식',

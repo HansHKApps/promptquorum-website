@@ -61,7 +61,7 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'matter-1-6-explained',
   'thread-14-wifi-7-routers-guide',
   'eu-data-act-smart-home',
-  'ikea-matter-ecosystem-guide-2027',
+  'ikea-matter-ecosystem-guide',
   // Category 7 — Advanced Local AI
   'local-small-language-models-smart-home',
   'radar-presence-sensing-no-camera',
@@ -69,11 +69,11 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'sensor-fusion-smart-home',
   'home-digital-twin-explained',
   // Category 8 — Buyer's Guides
-  'best-local-security-cameras-2027',
+  'best-local-security-cameras',
   'best-smart-locks-local-control',
   'best-smart-thermostats-local-ai',
-  'best-zigbee-thread-dongles-2027',
-  'best-smart-home-hubs-2027',
+  'best-zigbee-thread-dongles',
+  'best-smart-home-hubs',
   'home-assistant-green-successor',
   'nvidia-jetson-orin-nano-smart-home-review',
   'best-energy-monitoring-smart-plugs',

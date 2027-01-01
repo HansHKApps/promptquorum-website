@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[MLX vs Ollama vs llama.cpp on Mac](/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp on Mac',
           '[Convert a model to GGUF with llama.cpp](/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[Best Ollama Models CPU-Only](/prompt-bites/best-ollama-models-cpu-only) -- best Ollama models CPU-only',
-          '[Best eGPU Setup for MacBook Local LLM 2026](/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- eGPU setup for MacBook',
+          '[Best eGPU Setup for MacBook Local LLM 2026](/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- eGPU setup for MacBook',
         ],
       },
       sources: {
@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[MLX vs Ollama vs llama.cpp auf dem Mac](/de/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp auf dem Mac',
           '[Modelle mit llama.cpp in GGUF konvertieren](/de/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[Beste Ollama-Modelle nur für CPU](/de/prompt-bites/best-ollama-models-cpu-only) -- Beste Ollama-Modelle nur für CPU',
-          '[Beste eGPU-Einrichtung für MacBook Local LLM 2026](/de/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- eGPU-Einrichtung für MacBook',
+          '[Beste eGPU-Einrichtung für MacBook Local LLM 2026](/de/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- eGPU-Einrichtung für MacBook',
         ],
       },
       sources: {
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[MLX vs Ollama vs llama.cpp sur Mac](/fr/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp sur Mac',
           '[Convertir un modèle en GGUF avec llama.cpp](/fr/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[Meilleurs modèles Ollama en mode CPU uniquement](/fr/prompt-bites/best-ollama-models-cpu-only) -- meilleurs modèles Ollama sur CPU seul',
-          '[Meilleure configuration eGPU pour MacBook LLM local 2026](/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- configuration eGPU pour MacBook',
+          '[Meilleure configuration eGPU pour MacBook LLM local 2026](/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- configuration eGPU pour MacBook',
         ],
       },
       sources: {
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Mac上のMLX vs Ollama vs llama.cpp](/ja/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- Mac上のMLX、Ollama、llama.cppの比較',
           '[llama.cppでモデルをGGUFに変換する](/ja/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[CPUのみで使うおすすめOllamaモデル](/ja/prompt-bites/best-ollama-models-cpu-only) -- CPUのみで使うOllamaモデル',
-          '[MacBook ローカルLLM 最適eGPUセットアップ 2026](/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- MacBook向けeGPUセットアップ',
+          '[MacBook ローカルLLM 最適eGPUセットアップ 2026](/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- MacBook向けeGPUセットアップ',
         ],
       },
       sources: {
@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Mac上MLX vs Ollama vs llama.cpp](/zh/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- Mac 上 MLX、Ollama、llama.cpp 对比',
           '[用 llama.cpp 将模型转换为 GGUF](/zh/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[纯CPU最佳Ollama模型](/zh/prompt-bites/best-ollama-models-cpu-only) -- 纯 CPU 运行的 Ollama 模型',
-          '[MacBook本地LLM最佳eGPU设置2026](/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- MacBook 的 eGPU 设置',
+          '[MacBook本地LLM最佳eGPU设置2026](/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- MacBook 的 eGPU 设置',
         ],
       },
       sources: {
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[MLX vs Ollama vs llama.cpp no Mac](/pt/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp no Mac',
           '[Converter um modelo para GGUF com llama.cpp](/pt/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[Melhores modelos Ollama somente para CPU](/pt/prompt-bites/best-ollama-models-cpu-only) -- melhores modelos Ollama somente para CPU',
-          '[Melhor configuração eGPU para MacBook LLM local 2026](/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- configuração de eGPU para MacBook',
+          '[Melhor configuração eGPU para MacBook LLM local 2026](/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- configuração de eGPU para MacBook',
         ],
       },
       sources: {
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[MLX vs Ollama vs llama.cpp en Mac](/es/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- MLX vs Ollama vs llama.cpp en Mac',
           '[Convertir un modelo a GGUF con llama.cpp](/es/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[Mejores modelos Ollama solo para CPU](/es/prompt-bites/best-ollama-models-cpu-only) -- mejores modelos Ollama solo para CPU',
-          '[Mejor configuración eGPU para MacBook LLM local 2026](/es/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- configuración de eGPU para MacBook',
+          '[Mejor configuración eGPU para MacBook LLM local 2026](/es/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- configuración de eGPU para MacBook',
         ],
       },
       sources: {
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[MLX مقابل Ollama مقابل llama.cpp على Mac](/ar/prompt-bites/mlx-vs-ollama-vs-llamacpp) -- مقارنة MLX وOllama وllama.cpp على Mac',
           '[تحويل نموذج إلى GGUF باستخدام llama.cpp](/ar/prompt-bites/llama-cpp-gguf-conversion-guide)',
           '[أفضل نماذج Ollama لـCPU فقط](/ar/prompt-bites/best-ollama-models-cpu-only) -- نماذج Ollama للتشغيل على CPU فقط',
-          '[أفضل إعداد eGPU لـMacBook LLM محلي 2026](/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- إعداد eGPU لأجهزة MacBook',
+          '[أفضل إعداد eGPU لـMacBook LLM محلي 2026](/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- إعداد eGPU لأجهزة MacBook',
         ],
       },
       sources: {
@@ -1420,7 +1420,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama vs LM Studio 비교](/ko/prompt-bites/ollama-vs-lm-studio)',
           '[Apple Silicon 로컬 LLM 가이드 2026](/ko/local-llms/apple-silicon-local-llm-guide)',
           '[CPU 전용 최고의 Ollama 모델](/ko/prompt-bites/best-ollama-models-cpu-only) -- CPU 전용 Ollama 모델',
-          '[MacBook 로컬 LLM 최고의 eGPU 설정 2026](/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- MacBook용 eGPU 설정',
+          '[MacBook 로컬 LLM 최고의 eGPU 설정 2026](/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm) -- MacBook용 eGPU 설정',
         ],
       },
       sources: {

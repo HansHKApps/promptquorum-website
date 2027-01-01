@@ -71,7 +71,7 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Commercial Sprint 2026-05-26
   'best-vpn-for-ai-development-china',
   'best-mini-pc-for-ollama-server-always-on',
-  'best-egpu-setup-for-macbook-local-llm-2026',
+  'best-egpu-setup-for-macbook-local-llm',
   'best-cloud-gpu-for-fine-tuning-under-1-per-hour',
   'best-ai-text-to-speech-for-content-creators',
   'best-open-source-alternatives-to-chatgpt-plus',

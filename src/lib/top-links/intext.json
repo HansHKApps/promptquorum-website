@@ -131,7 +131,7 @@
   "ar": "تفضّل تطبيقًا جاهزًا؟ اطّلع على [تطبيقات الدردشة المحلية بالذكاء الاصطناعي].",
   "ko": "바로 쓸 수 있는 앱을 원하신다면 [로컬 AI 채팅 앱]을 참고하십시오."
  },
- "/smart-home/best-zigbee-thread-dongles-2027": {
+ "/smart-home/best-zigbee-thread-dongles": {
   "to": "/smart-home/smart-home-protocols-explained",
   "en": "New to these standards? Start with [smart home protocols explained].",
   "de": "Neu bei diesen Standards? Starten Sie mit [Smart-Home-Protokolle erklärt].",
@@ -216,7 +216,7 @@
   "ko": "더 넓은 범위는 [멀티모달 로컬 LLM]을 참고하십시오."
  },
  "/prompt-bites/best-ssd-fast-model-loading": {
-  "to": "/power-local-llm/best-nas-storage-local-ai-models-2026",
+  "to": "/power-local-llm/best-nas-storage-local-ai-models",
   "en": "Storing many models? Consider a [NAS for local AI models].",
   "de": "Sie speichern viele Modelle? Dann lohnt ein Blick auf [NAS-Systeme für lokale KI-Modelle].",
   "fr": "Beaucoup de modèles à stocker ? Pensez à un [NAS pour modèles d'IA locale].",
@@ -359,7 +359,7 @@
   "ar": "للعتاد والإعداد، راجع [دليل Apple Silicon للنماذج المحلية].",
   "ko": "하드웨어와 설정은 [로컬 LLM용 Apple Silicon 가이드]를 참고하십시오."
  },
- "/balcony-solar/best-balcony-solar-kits-2026": {
+ "/balcony-solar/best-balcony-solar-kits": {
   "to": "/balcony-solar/balcony-solar-sizing-yield-payback",
   "en": "Before you buy, work through [sizing, yield and payback].",
   "de": "Vor dem Kauf lohnt ein Blick auf [Auslegung, Ertrag und Amortisation].",
@@ -407,7 +407,7 @@
   "ar": "لخيارات أخرى دون اتصال، راجع [تطبيقات الدردشة دون إنترنت].",
   "ko": "인터넷 없이 쓰는 다른 선택지는 [오프라인 AI 채팅 앱]을 참고하십시오."
  },
- "/local-llms/galaxy-s26-local-ai-on-device-2026": {
+ "/local-llms/galaxy-s26-local-ai-on-device": {
   "to": "/local-llms/galaxy-vs-iphone-on-device-ai",
   "en": "Comparing platforms? Read [Galaxy vs iPhone for on-device AI].",
   "de": "Sie vergleichen Plattformen? Lesen Sie [Galaxy vs. iPhone bei On-Device-KI].",
@@ -587,7 +587,7 @@
   "ar": "للمقارنة مع أدوات سطر الأوامر، راجع [وكلاء البرمجة المحليين في الطرفية].",
   "ko": "명령줄 도구를 비교하시려면 [터미널용 로컬 코딩 에이전트]를 참고하십시오."
  },
- "/power-local-llm/deepseek-vs-qwen-local-comparison-2026": {
+ "/power-local-llm/deepseek-vs-qwen-local-comparison": {
   "to": "/local-llms/qwen-vs-llama-vs-mistral",
   "en": "To widen the comparison, read [Qwen vs Llama vs Mistral].",
   "de": "Für einen breiteren Vergleich: [Qwen vs. Llama vs. Mistral].",
@@ -803,7 +803,7 @@
   "ar": "إذا كنت مبتدئًا، فابدأ بـ[نماذج المبتدئين].",
   "ko": "처음이시라면 [입문용 모델]부터 보십시오."
  },
- "/power-local-llm/best-nas-storage-local-ai-models-2026": {
+ "/power-local-llm/best-nas-storage-local-ai-models": {
   "to": "/local-llms/how-much-vram-local-llm",
   "en": "To check memory needs first, read [how much VRAM a local LLM needs].",
   "de": "Prüfen Sie zuerst, [wie viel VRAM ein lokales LLM braucht].",
@@ -815,7 +815,7 @@
   "ar": "تحقّق أولًا من [مقدار VRAM الذي يحتاجه النموذج المحلي].",
   "ko": "먼저 [로컬 LLM에 필요한 VRAM]을 확인하십시오."
  },
- "/smart-home/best-local-security-cameras-2027": {
+ "/smart-home/best-local-security-cameras": {
   "to": "/smart-home/local-llm-smart-home-complete-guide",
   "en": "For the whole setup, read the [local LLM smart home guide].",
   "de": "Den gesamten Aufbau erklärt der [Smart-Home-Leitfaden mit lokalem LLM].",
@@ -995,7 +995,7 @@
   "ar": "يمكنك مراجعة اختيارك مقابل [قائمة أبرز النماذج المحلية].",
   "ko": "선택한 모델은 [주요 로컬 모델 목록]과 대조해 보실 수 있습니다."
  },
- "/power-local-llm/best-monitors-ai-development-2026": {
+ "/power-local-llm/best-monitors-ai-development": {
   "to": "/local-llms/how-much-vram-local-llm",
   "en": "To check memory needs first, read [how much VRAM a local LLM needs].",
   "de": "Prüfen Sie zuerst, [wie viel VRAM ein lokales LLM braucht].",
@@ -1211,7 +1211,7 @@
   "ar": "لمقارنة الأجهزة، راجع [عتاد المنزل الذكي المحلي].",
   "ko": "장비 비교는 [로컬 스마트홈 하드웨어]를 참고하십시오."
  },
- "/smart-home/best-smart-home-hubs-2027": {
+ "/smart-home/best-smart-home-hubs": {
   "to": "/smart-home/best-local-llm-models-smart-home",
   "en": "To choose a model for this, see the [local LLM models for smart homes].",
   "de": "Zur Modellwahl: [lokale LLM-Modelle fürs Smart Home].",
@@ -1547,7 +1547,7 @@
   "ar": "لمقارنة الأدوات، راجع [تطبيقات توليد الصور المحلية].",
   "ko": "도구 비교는 [로컬 이미지 생성 앱]을 참고하십시오."
  },
- "/power-local-llm/best-local-coding-models-2026": {
+ "/power-local-llm/best-local-coding-models": {
   "to": "/power-local-llm/best-local-ai-code-assistants",
   "en": "For editor tools, see the [local AI code assistants].",
   "de": "Werkzeuge für den Editor: [lokale KI-Code-Assistenten].",
@@ -1595,7 +1595,7 @@
   "ar": "لمقارنة الأجهزة، راجع [عتاد المنزل الذكي المحلي].",
   "ko": "장비 비교는 [로컬 스마트홈 하드웨어]를 참고하십시오."
  },
- "/power-local-llm/deepseek-vs-qwen-coding-local-2026": {
+ "/power-local-llm/deepseek-vs-qwen-coding-local": {
   "to": "/local-llms/best-local-llms-for-coding",
   "en": "If programming is your main task, start from the [guide to local coding LLMs].",
   "de": "Wenn Programmieren Ihr Hauptzweck ist, beginnen Sie mit dem [Ratgeber zu lokalen Coding-LLMs].",
@@ -3372,7 +3372,7 @@
   "ko": "앱 선택은 [Android용 로컬 LLM 앱]을 참고하십시오."
  },
  "/power-local-llm/immich-review": {
-  "to": "/power-local-llm/best-nas-storage-local-ai-models-2026",
+  "to": "/power-local-llm/best-nas-storage-local-ai-models",
   "en": "Storing many models? Consider a [NAS for local AI models].",
   "de": "Sie speichern viele Modelle? Dann lohnt ein Blick auf [NAS-Systeme für lokale KI-Modelle].",
   "fr": "Beaucoup de modèles à stocker ? Pensez à un [NAS pour modèles d'IA locale].",

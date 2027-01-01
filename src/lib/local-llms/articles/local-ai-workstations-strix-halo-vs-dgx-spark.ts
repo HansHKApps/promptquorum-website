@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Why This Is Not a Mini-PC Category',
         content: [
           '**An ordinary mini PC with a Core Ultra chip and 32–64 GB of RAM answers a different question: "can I run a 7–32B model quietly on my desk?"** A local AI workstation answers "can I load a 100B-class model at all?". The gap comes from the memory system: a 256-bit LPDDR5X bus feeding both CPU and GPU, soldered to the board, with a large share addressable by the GPU. Mini PCs with two-channel DDR5 modules reach a fraction of that bandwidth. For those machines, see our [ASUS mini PC guide](/power-local-llm/asus-mini-pc-local-ai) and the [mini-PC roundup](/local-llms/best-mini-pcs-local-llm).',
-          'This page tracks the class under one name, Local AI Workstations, so these machines are compared with each other and not with entry-level desktops. Macs form a separate category and are covered in the [Mac buying guide](/power-local-llm/best-mac-for-local-ai-2026).',
+          'This page tracks the class under one name, Local AI Workstations, so these machines are compared with each other and not with entry-level desktops. Macs form a separate category and are covered in the [Mac buying guide](/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -494,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Warum das keine Mini-PC-Kategorie ist',
         content: [
           '**Ein gewöhnlicher Mini-PC mit Core-Ultra-Chip und 32–64 GB RAM beantwortet eine andere Frage: „Kann ich ein 7–32B-Modell leise auf meinem Schreibtisch betreiben?“** Eine lokale KI-Workstation beantwortet: „Kann ich überhaupt ein Modell der 100B-Klasse laden?“. Der Unterschied liegt im Speichersystem: ein 256-Bit-LPDDR5X-Bus, der CPU und GPU versorgt, auf die Platine gelötet, mit einem großen Anteil, den die GPU adressieren kann. Mini-PCs mit zweikanaligen DDR5-Modulen erreichen nur einen Bruchteil dieser Bandbreite. Zu diesen Geräten siehe unseren [ASUS-Mini-PC-Ratgeber](/de/power-local-llm/asus-mini-pc-local-ai) und die [Mini-PC-Übersicht](/de/local-llms/best-mini-pcs-local-llm).',
-          'Diese Seite führt die Klasse unter einem Namen, Lokale KI-Workstations, damit die Geräte untereinander verglichen werden und nicht mit Einsteiger-Desktops. Macs bilden eine eigene Kategorie und werden im [Mac-Kaufratgeber](/de/power-local-llm/best-mac-for-local-ai-2026) behandelt.',
+          'Diese Seite führt die Klasse unter einem Namen, Lokale KI-Workstations, damit die Geräte untereinander verglichen werden und nicht mit Einsteiger-Desktops. Macs bilden eine eigene Kategorie und werden im [Mac-Kaufratgeber](/de/power-local-llm/best-mac-for-local-ai) behandelt.',
         ],
       },
       architectures: {
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Pourquoi ce n'est pas une catégorie de mini-PC",
         content: [
           "**Un mini-PC ordinaire avec une puce Core Ultra et 32 à 64 Go de RAM répond à une autre question : « puis-je exécuter un modèle de 7 à 32B silencieusement sur mon bureau ? »** Une station de travail IA locale répond à : « puis-je seulement charger un modèle de classe 100B ? ». L'écart vient du système mémoire : un bus LPDDR5X de 256 bits alimentant à la fois le CPU et le GPU, soudé à la carte, dont une grande part est adressable par le GPU. Les mini-PC à modules DDR5 bicanal n'atteignent qu'une fraction de cette bande passante. Pour ces machines, consultez notre [guide des mini-PC ASUS](/fr/power-local-llm/asus-mini-pc-local-ai) et le [comparatif des mini-PC](/fr/local-llms/best-mini-pcs-local-llm).",
-          "Cette page suit la classe sous un seul nom, Stations de travail IA locales, afin que ces machines soient comparées entre elles et non à des ordinateurs de bureau d'entrée de gamme. Les Mac forment une catégorie à part, traitée dans le [guide d'achat Mac](/fr/power-local-llm/best-mac-for-local-ai-2026).",
+          "Cette page suit la classe sous un seul nom, Stations de travail IA locales, afin que ces machines soient comparées entre elles et non à des ordinateurs de bureau d'entrée de gamme. Les Mac forment une catégorie à part, traitée dans le [guide d'achat Mac](/fr/power-local-llm/best-mac-for-local-ai).",
         ],
       },
       architectures: {
@@ -1280,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'mini PCとは別カテゴリである理由',
         content: [
           '**Core Ultraチップと32〜64GBのRAMを積んだ一般的なmini PCが答えるのは、「7〜32Bのモデルをデスクで静かに動かせるか」という別の問いです。** ローカルAIワークステーションが答えるのは、「そもそも100B級モデルを読み込めるか」です。差を生むのはメモリシステムです。CPUとGPUの両方に接続された256ビットLPDDR5Xバスが基板にはんだ付けされ、その大部分をGPUがアドレスできます。2チャネルのDDR5モジュールを使うmini PCの帯域幅は、その何分の一かにとどまります。そうしたマシンについては、[ASUS mini PCガイド](/ja/power-local-llm/asus-mini-pc-local-ai)と[mini PCまとめ](/ja/local-llms/best-mini-pcs-local-llm)をご覧ください。',
-          'このページでは、このクラスを「ローカルAIワークステーション」という名前でまとめて扱います。そのため、これらのマシンはエントリークラスのデスクトップではなく、互いに比較します。Macは別カテゴリであり、[Mac購入ガイド](/ja/power-local-llm/best-mac-for-local-ai-2026)で扱っています。',
+          'このページでは、このクラスを「ローカルAIワークステーション」という名前でまとめて扱います。そのため、これらのマシンはエントリークラスのデスクトップではなく、互いに比較します。Macは別カテゴリであり、[Mac購入ガイド](/ja/power-local-llm/best-mac-for-local-ai)で扱っています。',
         ],
       },
       architectures: {
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '为什么这不属于迷你主机品类',
         content: [
           '**配备Core Ultra芯片和32–64 GB内存的普通迷你主机回答的是另一个问题：“我能在桌面上安静地运行7–32B模型吗？”** 本地AI工作站回答的则是：“我到底能不能加载百B级模型？”差距来自内存系统：256位LPDDR5X总线同时为CPU和GPU供数据，内存焊接在主板上，其中很大一部分可由GPU寻址。采用双通道DDR5内存条的迷你主机，带宽只有它的一小部分。关于那类机器，请参阅我们的[ASUS迷你主机指南](/zh/power-local-llm/asus-mini-pc-local-ai)和[迷你主机汇总](/zh/local-llms/best-mini-pcs-local-llm)。',
-          '本页以“本地AI工作站”这一名称追踪这一类别，让这些机器彼此比较，而不是与入门级台式机比较。Mac属于另一个独立类别，详见[Mac选购指南](/zh/power-local-llm/best-mac-for-local-ai-2026)。',
+          '本页以“本地AI工作站”这一名称追踪这一类别，让这些机器彼此比较，而不是与入门级台式机比较。Mac属于另一个独立类别，详见[Mac选购指南](/zh/power-local-llm/best-mac-for-local-ai)。',
         ],
       },
       architectures: {
@@ -2066,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Por qué no es una categoría de mini PC',
         content: [
           '**Un mini PC habitual con un chip Core Ultra y 32–64 GB de RAM responde a otra pregunta: "¿puedo ejecutar un modelo de 7–32B en silencio en mi escritorio?"** Una estación de trabajo de IA local responde a "¿puedo siquiera cargar un modelo de clase 100B?". La diferencia viene del sistema de memoria: un bus LPDDR5X de 256 bits que alimenta a CPU y GPU, soldado a la placa, con una gran parte direccionable por la GPU. Los mini PC con módulos DDR5 de dos canales alcanzan una fracción de ese ancho de banda. Para esos equipos, consulta nuestra [guía de mini PC ASUS](/es/power-local-llm/asus-mini-pc-local-ai) y el [resumen de mini PC](/es/local-llms/best-mini-pcs-local-llm).',
-          'Esta página sigue la clase bajo un solo nombre, estaciones de trabajo de IA local, para que estos equipos se comparen entre sí y no con ordenadores de sobremesa de gama de entrada. Los Mac forman una categoría aparte y se tratan en la [guía de compra de Mac](/es/power-local-llm/best-mac-for-local-ai-2026).',
+          'Esta página sigue la clase bajo un solo nombre, estaciones de trabajo de IA local, para que estos equipos se comparen entre sí y no con ordenadores de sobremesa de gama de entrada. Los Mac forman una categoría aparte y se tratan en la [guía de compra de Mac](/es/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -2459,7 +2459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Por que esta não é uma categoria de mini PC',
         content: [
           '**Um mini PC comum com chip Core Ultra e 32 a 64 GB de RAM responde a outra pergunta: "consigo rodar um modelo de 7 a 32B em silêncio na minha mesa?"** Uma workstation de IA local responde a "consigo carregar um modelo da classe de 100B?". A diferença vem do sistema de memória: um barramento LPDDR5X de 256 bits que alimenta CPU e GPU, soldado à placa, com grande parte endereçável pela GPU. Mini PCs com módulos DDR5 de dois canais alcançam uma fração dessa largura de banda. Para essas máquinas, veja nosso [guia de mini PCs ASUS](/pt/power-local-llm/asus-mini-pc-local-ai) e o [comparativo de mini PCs](/pt/local-llms/best-mini-pcs-local-llm).',
-          'Esta página acompanha a classe sob um único nome, Workstations de IA local, para que essas máquinas sejam comparadas entre si e não com desktops de entrada. Os Macs formam uma categoria à parte e são tratados no [guia de compra de Mac](/pt/power-local-llm/best-mac-for-local-ai-2026).',
+          'Esta página acompanha a classe sob um único nome, Workstations de IA local, para que essas máquinas sejam comparadas entre si e não com desktops de entrada. Os Macs formam uma categoria à parte e são tratados no [guia de compra de Mac](/pt/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لماذا لا تنتمي إلى فئة الكمبيوتر المصغر',
         content: [
           '**يجيب الكمبيوتر المصغر العادي بشريحة Core Ultra وذاكرة 32–64 GB عن سؤال مختلف: "هل أستطيع تشغيل نموذج 7–32B بهدوء على مكتبي؟"** أما محطة عمل الذكاء الاصطناعي المحلي فتجيب عن سؤال: "هل أستطيع أصلًا تحميل نموذج من فئة 100B؟". ينبع الفرق من نظام الذاكرة: ناقل LPDDR5X بعرض 256 بت يغذّي المعالج ورقاقة الرسومات معًا، ملحوم بالبطاقة، مع حصة كبيرة يمكن لرقاقة الرسومات الوصول إليها. أما الأجهزة المصغرة ذات وحدات DDR5 ثنائية القناة فتبلغ جزءًا ضئيلًا من هذا النطاق. لهذه الأجهزة راجع [دليل ASUS للكمبيوتر المصغر](/ar/power-local-llm/asus-mini-pc-local-ai) و[مقارنة أجهزة الكمبيوتر المصغرة](/ar/local-llms/best-mini-pcs-local-llm).',
-          'تتتبّع هذه الصفحة الفئة تحت اسم واحد هو محطات عمل الذكاء الاصطناعي المحلي، لتُقارَن هذه الأجهزة ببعضها وليس بأجهزة مكتبية من الفئة المبتدئة. تشكّل أجهزة Mac فئة منفصلة، وهي مشمولة في [دليل شراء Mac](/ar/power-local-llm/best-mac-for-local-ai-2026).',
+          'تتتبّع هذه الصفحة الفئة تحت اسم واحد هو محطات عمل الذكاء الاصطناعي المحلي، لتُقارَن هذه الأجهزة ببعضها وليس بأجهزة مكتبية من الفئة المبتدئة. تشكّل أجهزة Mac فئة منفصلة، وهي مشمولة في [دليل شراء Mac](/ar/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -3245,7 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '미니 PC 범주가 아닌 이유',
         content: [
           '**Core Ultra 칩과 32~64GB RAM을 갖춘 일반 미니 PC는 "7~32B 모델을 책상 위에서 조용히 돌릴 수 있는가?"라는 다른 질문에 답합니다.** 로컬 AI 워크스테이션은 "100B급 모델을 아예 불러올 수 있는가?"에 답합니다. 차이는 메모리 시스템에서 나옵니다. 보드에 납땜된 256비트 LPDDR5X 버스가 CPU와 GPU에 함께 공급되며, 상당 부분을 GPU가 사용할 수 있습니다. 듀얼 채널 DDR5 모듈을 쓰는 미니 PC는 그 대역폭의 일부만 얻습니다. 이런 기기는 [ASUS 미니 PC 가이드](/ko/power-local-llm/asus-mini-pc-local-ai)와 [미니 PC 종합 비교](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
-          '이 페이지는 해당 범주를 로컬 AI 워크스테이션이라는 하나의 이름으로 다루므로, 이 기기들은 보급형 데스크톱이 아니라 서로 비교됩니다. Mac은 별도 범주이며 [Mac 구매 가이드](/ko/power-local-llm/best-mac-for-local-ai-2026)에서 다룹니다.',
+          '이 페이지는 해당 범주를 로컬 AI 워크스테이션이라는 하나의 이름으로 다루므로, 이 기기들은 보급형 데스크톱이 아니라 서로 비교됩니다. Mac은 별도 범주이며 [Mac 구매 가이드](/ko/power-local-llm/best-mac-for-local-ai)에서 다룹니다.',
         ],
       },
       architectures: {

@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama: Command Line, API and Desktop App',
         content:
-          '**Ollama is the pick for terminal users and for anything that needs a local model API.** It runs as a background service with a command line, an HTTP API and a desktop app. Full review: [Ollama review](/power-local-llm/ollama-review). Setup guide: [Ollama on Mac](/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**Ollama is the pick for terminal users and for anything that needs a local model API.** It runs as a background service with a command line, an HTTP API and a desktop app. Full review: [Ollama review](/power-local-llm/ollama-review). Setup guide: [Ollama on Mac](/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**What it is:** an MIT-licensed runtime. Install by mounting the disk image or with Homebrew (`brew install ollama`; the formula exists in Homebrew).',
           '**Latest release:** v0.40.26, 24 Dec 2026 ([source](https://github.com/ollama/ollama/releases)).',
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Larger quantized models need more memory; check the model card before downloading, and leave memory free for macOS.',
           'Model format matters too: on Apple Silicon, LM Studio runs both GGUF (llama.cpp) and MLX models, so check which format a model download offers.',
           '**See what is using memory now:** `ollama ps` lists loaded Ollama models; [LLM Radar](/power-local-llm/llm-radar-review), a menu bar monitor we have not tested hands-on, says it shows loaded models across several apps.',
-          'For hardware advice by Mac model see [Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai-2026) and [Best Ollama models for Apple Silicon](/local-llms/best-models-apple-silicon).',
+          'For hardware advice by Mac model see [Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai) and [Best Ollama models for Apple Silicon](/local-llms/best-models-apple-silicon).',
         ],
       },
       macAppsByJob: {
@@ -440,8 +440,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai-2026) — which Mac to buy for local models.',
-          '[Ollama on Mac: Apple Silicon Setup](/local-llms/ollama-on-mac-apple-silicon-setup-2026) — install and first model.',
+          '[Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai) — which Mac to buy for local models.',
+          '[Ollama on Mac: Apple Silicon Setup](/local-llms/ollama-on-mac-apple-silicon-setup) — install and first model.',
           '[MLX vs Ollama vs llama.cpp on Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — engine comparison.',
           '[Best Ollama Models for Apple Silicon](/local-llms/best-models-apple-silicon) — models by memory size.',
           '[LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — desktop app comparison.',
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama: Kommandozeile, API und Desktop-App',
         content:
-          '**Ollama ist die Wahl für Terminal-Nutzer und für alles, was eine lokale Modell-API braucht.** Es läuft als Hintergrunddienst mit Kommandozeile, HTTP-API und Desktop-App. Vollständige Rezension: [Ollama-Review](/de/power-local-llm/ollama-review). Einrichtung: [Ollama auf dem Mac](/de/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**Ollama ist die Wahl für Terminal-Nutzer und für alles, was eine lokale Modell-API braucht.** Es läuft als Hintergrunddienst mit Kommandozeile, HTTP-API und Desktop-App. Vollständige Rezension: [Ollama-Review](/de/power-local-llm/ollama-review). Einrichtung: [Ollama auf dem Mac](/de/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**Was es ist:** eine Runtime unter MIT-Lizenz. Installation über das Disk-Image oder mit Homebrew (`brew install ollama`; die Formel existiert in Homebrew).',
           '**Aktuelle Version:** v0.40.26, 24 Dez. 2026 ([Quelle](https://github.com/ollama/ollama/releases)).',
@@ -730,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Größere quantisierte Modelle brauchen mehr Speicher; prüfen Sie die Modellkarte vor dem Download und lassen Sie Speicher für macOS frei.',
           'Auch das Modellformat zählt: Auf Apple Silicon führt LM Studio sowohl GGUF-Modelle (llama.cpp) als auch MLX-Modelle aus. Prüfen Sie, in welchem Format ein Modell angeboten wird.',
           '**Sehen, was gerade Speicher belegt:** `ollama ps` listet geladene Ollama-Modelle; [LLM Radar](/de/power-local-llm/llm-radar-review), ein von uns nicht selbst getesteter Menüleisten-Monitor, zeigt laut Anbieter geladene Modelle mehrerer Apps.',
-          'Hardware-Empfehlungen nach Mac-Modell finden Sie unter [Bester Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai-2026) und [Beste Ollama-Modelle für Apple Silicon](/de/local-llms/best-models-apple-silicon).',
+          'Hardware-Empfehlungen nach Mac-Modell finden Sie unter [Bester Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai) und [Beste Ollama-Modelle für Apple Silicon](/de/local-llms/best-models-apple-silicon).',
         ],
       },
       macAppsByJob: {
@@ -883,8 +883,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Bester Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai-2026) — welcher Mac sich für lokale Modelle eignet.',
-          '[Ollama auf dem Mac: Einrichtung für Apple Silicon](/de/local-llms/ollama-on-mac-apple-silicon-setup-2026) — Installation und erstes Modell.',
+          '[Bester Mac für lokale KI](/de/power-local-llm/best-mac-for-local-ai) — welcher Mac sich für lokale Modelle eignet.',
+          '[Ollama auf dem Mac: Einrichtung für Apple Silicon](/de/local-llms/ollama-on-mac-apple-silicon-setup) — Installation und erstes Modell.',
           '[MLX vs. Ollama vs. llama.cpp auf dem Mac](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — Vergleich der Engines.',
           '[Beste Ollama-Modelle für Apple Silicon](/de/local-llms/best-models-apple-silicon) — Modelle nach Speichergröße.',
           '[LM Studio vs. Jan vs. GPT4All](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Vergleich der Desktop-Apps.',
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama：コマンドライン、API、デスクトップアプリ',
         content:
-          '**Ollamaは、ターミナル利用者と、ローカルのモデルAPIが必要な用途に向いています。** コマンドライン、HTTP API、デスクトップアプリを備えたバックグラウンドサービスとして動作します。詳細レビュー：[Ollamaレビュー](/ja/power-local-llm/ollama-review)。導入ガイド：[MacでのOllama](/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026)。',
+          '**Ollamaは、ターミナル利用者と、ローカルのモデルAPIが必要な用途に向いています。** コマンドライン、HTTP API、デスクトップアプリを備えたバックグラウンドサービスとして動作します。詳細レビュー：[Ollamaレビュー](/ja/power-local-llm/ollama-review)。導入ガイド：[MacでのOllama](/ja/local-llms/ollama-on-mac-apple-silicon-setup)。',
         items: [
           '**概要：** MITライセンスのランタイムです。ディスクイメージをマウントするか、Homebrew（`brew install ollama`、Homebrewにformulaがあります）で導入します。',
           '**最新リリース：** v0.40.26、2026年12月24日（[出典](https://github.com/ollama/ollama/releases)）。',
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '大きな量子化モデルほどメモリが必要です。ダウンロード前にモデルカードを確認し、macOS用にも空きを残してください。',
           'モデルの形式も確認しましょう。Apple Silicon上のLM StudioはGGUF（llama.cpp）とMLXの両方のモデルを実行できるため、ダウンロードするモデルがどちらの形式かを確認してください。',
           '**いまメモリを使っているものを確認：**`ollama ps`は読み込み中のOllamaモデルを表示します。[LLM Radar](/ja/power-local-llm/llm-radar-review)はメニューバー型のモニターで、開発者によると複数アプリの読み込み中モデルを表示します（当サイトでは実機テストしていません）。',
-          'Mac機種ごとのハードウェアの選び方は[ローカルAIに最適なMac](/ja/power-local-llm/best-mac-for-local-ai-2026)と[Apple Silicon向けOllamaモデルのおすすめ](/ja/local-llms/best-models-apple-silicon)をご覧ください。',
+          'Mac機種ごとのハードウェアの選び方は[ローカルAIに最適なMac](/ja/power-local-llm/best-mac-for-local-ai)と[Apple Silicon向けOllamaモデルのおすすめ](/ja/local-llms/best-models-apple-silicon)をご覧ください。',
         ],
       },
       macAppsByJob: {
@@ -1326,8 +1326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカルAIに最適なMac](/ja/power-local-llm/best-mac-for-local-ai-2026) — ローカルモデル向けのMacの選び方。',
-          '[MacでのOllama：Apple Siliconの導入](/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026) — インストールと最初のモデル。',
+          '[ローカルAIに最適なMac](/ja/power-local-llm/best-mac-for-local-ai) — ローカルモデル向けのMacの選び方。',
+          '[MacでのOllama：Apple Siliconの導入](/ja/local-llms/ollama-on-mac-apple-silicon-setup) — インストールと最初のモデル。',
           '[MacでのMLX・Ollama・llama.cpp比較](/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — エンジンの比較。',
           '[Apple Silicon向けOllamaモデルのおすすめ](/ja/local-llms/best-models-apple-silicon) — メモリ別のモデル。',
           '[LM Studio・Jan・GPT4All比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — デスクトップアプリの比較。',
@@ -1492,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama : ligne de commande, API et app de bureau',
         content:
-          '**Ollama est le choix des utilisateurs du terminal et de tout ce qui a besoin d’une API de modèles locale.** Il tourne comme service d’arrière-plan avec une ligne de commande, une API HTTP et une app de bureau. Analyse complète : [analyse d’Ollama](/fr/power-local-llm/ollama-review). Guide d’installation : [Ollama sur Mac](/fr/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**Ollama est le choix des utilisateurs du terminal et de tout ce qui a besoin d’une API de modèles locale.** Il tourne comme service d’arrière-plan avec une ligne de commande, une API HTTP et une app de bureau. Analyse complète : [analyse d’Ollama](/fr/power-local-llm/ollama-review). Guide d’installation : [Ollama sur Mac](/fr/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**Ce que c’est :** un runtime sous licence MIT. Installation en montant l’image disque ou avec Homebrew (`brew install ollama` ; la formule existe dans Homebrew).',
           '**Dernière version :** v0.40.26, 24 déc. 2026 ([source](https://github.com/ollama/ollama/releases)).',
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les grands modèles quantifiés demandent plus de mémoire ; consultez la fiche du modèle avant de le télécharger et laissez de la mémoire à macOS.',
           'Le format du modèle compte aussi : sur Apple Silicon, LM Studio exécute des modèles GGUF (llama.cpp) et MLX. Vérifiez le format proposé au téléchargement.',
           '**Voir ce qui occupe la mémoire :** `ollama ps` liste les modèles Ollama chargés ; [LLM Radar](/fr/power-local-llm/llm-radar-review), un moniteur en barre des menus que nous n’avons pas testé, affiche selon son éditeur les modèles chargés par plusieurs apps.',
-          'Pour choisir le matériel selon le modèle de Mac, voir [Meilleur Mac pour l’IA locale](/fr/power-local-llm/best-mac-for-local-ai-2026) et [Meilleurs modèles Ollama pour Apple Silicon](/fr/local-llms/best-models-apple-silicon).',
+          'Pour choisir le matériel selon le modèle de Mac, voir [Meilleur Mac pour l’IA locale](/fr/power-local-llm/best-mac-for-local-ai) et [Meilleurs modèles Ollama pour Apple Silicon](/fr/local-llms/best-models-apple-silicon).',
         ],
       },
       macAppsByJob: {
@@ -1769,8 +1769,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Meilleur Mac pour l’IA locale](/fr/power-local-llm/best-mac-for-local-ai-2026) — quel Mac choisir pour les modèles locaux.',
-          '[Ollama sur Mac : installation sur Apple Silicon](/fr/local-llms/ollama-on-mac-apple-silicon-setup-2026) — installation et premier modèle.',
+          '[Meilleur Mac pour l’IA locale](/fr/power-local-llm/best-mac-for-local-ai) — quel Mac choisir pour les modèles locaux.',
+          '[Ollama sur Mac : installation sur Apple Silicon](/fr/local-llms/ollama-on-mac-apple-silicon-setup) — installation et premier modèle.',
           '[MLX, Ollama et llama.cpp sur Mac](/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — comparaison des moteurs.',
           '[Meilleurs modèles Ollama pour Apple Silicon](/fr/local-llms/best-models-apple-silicon) — modèles selon la mémoire.',
           '[LM Studio, Jan et GPT4All](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparaison des apps de bureau.',
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama：命令行、API与桌面应用',
         content:
-          '**Ollama适合终端用户和一切需要本地模型API的场景。** 它以后台服务运行，提供命令行、HTTP API和桌面应用。完整评测：[Ollama评测](/zh/power-local-llm/ollama-review)。安装指南：[在Mac上使用Ollama](/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026)。',
+          '**Ollama适合终端用户和一切需要本地模型API的场景。** 它以后台服务运行，提供命令行、HTTP API和桌面应用。完整评测：[Ollama评测](/zh/power-local-llm/ollama-review)。安装指南：[在Mac上使用Ollama](/zh/local-llms/ollama-on-mac-apple-silicon-setup)。',
         items: [
           '**简介：** MIT许可证的运行时。可挂载磁盘映像安装，或用Homebrew安装（`brew install ollama`；Homebrew中有该formula）。',
           '**最新版本：** v0.40.26，2026年12月24日（[来源](https://github.com/ollama/ollama/releases)）。',
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '更大的量化模型需要更多内存；下载前请查看模型卡，并为macOS留出内存。',
           '模型格式也要注意：在Apple Silicon上，LM Studio可以运行GGUF（llama.cpp）和MLX两种模型，下载前请确认提供的是哪种格式。',
           '**查看当前谁在占内存：**`ollama ps`列出已加载的Ollama模型；菜单栏监控工具[LLM Radar](/zh/power-local-llm/llm-radar-review)据开发者称可显示多个应用加载的模型（我们未做实机测试）。',
-          '按Mac型号选择硬件，请参阅[适合本地AI的最佳Mac](/zh/power-local-llm/best-mac-for-local-ai-2026)和[Apple Silicon上最佳Ollama模型](/zh/local-llms/best-models-apple-silicon)。',
+          '按Mac型号选择硬件，请参阅[适合本地AI的最佳Mac](/zh/power-local-llm/best-mac-for-local-ai)和[Apple Silicon上最佳Ollama模型](/zh/local-llms/best-models-apple-silicon)。',
         ],
       },
       macAppsByJob: {
@@ -2212,8 +2212,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[适合本地AI的最佳Mac](/zh/power-local-llm/best-mac-for-local-ai-2026)——选哪款Mac运行本地模型。',
-          '[在Mac上使用Ollama：Apple Silicon安装](/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026)——安装与第一个模型。',
+          '[适合本地AI的最佳Mac](/zh/power-local-llm/best-mac-for-local-ai)——选哪款Mac运行本地模型。',
+          '[在Mac上使用Ollama：Apple Silicon安装](/zh/local-llms/ollama-on-mac-apple-silicon-setup)——安装与第一个模型。',
           '[Mac上的MLX、Ollama与llama.cpp对比](/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)——引擎对比。',
           '[Apple Silicon上最佳Ollama模型](/zh/local-llms/best-models-apple-silicon)——按内存大小选模型。',
           '[LM Studio、Jan与GPT4All对比](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all)——桌面应用对比。',
@@ -2378,7 +2378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama: línea de comandos, API y app de escritorio',
         content:
-          '**Ollama es la opción para usuarios de terminal y para todo lo que necesite una API de modelos local.** Funciona como servicio en segundo plano con línea de comandos, API HTTP y app de escritorio. Análisis completo: [reseña de Ollama](/es/power-local-llm/ollama-review). Guía de instalación: [Ollama en Mac](/es/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**Ollama es la opción para usuarios de terminal y para todo lo que necesite una API de modelos local.** Funciona como servicio en segundo plano con línea de comandos, API HTTP y app de escritorio. Análisis completo: [reseña de Ollama](/es/power-local-llm/ollama-review). Guía de instalación: [Ollama en Mac](/es/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**Qué es:** un runtime con licencia MIT. Se instala montando la imagen de disco o con Homebrew (`brew install ollama`; la fórmula existe en Homebrew).',
           '**Última versión:** v0.40.26, 24 dic 2026 ([fuente](https://github.com/ollama/ollama/releases)).',
@@ -2502,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los modelos cuantizados más grandes necesitan más memoria; revisa la ficha del modelo antes de descargarlo y deja memoria libre para macOS.',
           'El formato del modelo también importa: en Apple Silicon, LM Studio ejecuta modelos GGUF (llama.cpp) y MLX. Comprueba qué formato ofrece la descarga.',
           '**Ver qué ocupa memoria ahora:** `ollama ps` lista los modelos de Ollama cargados; [LLM Radar](/es/power-local-llm/llm-radar-review), un monitor de la barra de menús que no hemos probado, muestra según su creador los modelos cargados en varias apps.',
-          'Para elegir hardware según el modelo de Mac, consulta [Mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai-2026) y [Mejores modelos de Ollama para Apple Silicon](/es/local-llms/best-models-apple-silicon).',
+          'Para elegir hardware según el modelo de Mac, consulta [Mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai) y [Mejores modelos de Ollama para Apple Silicon](/es/local-llms/best-models-apple-silicon).',
         ],
       },
       macAppsByJob: {
@@ -2655,8 +2655,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai-2026) — qué Mac elegir para modelos locales.',
-          '[Ollama en Mac: instalación en Apple Silicon](/es/local-llms/ollama-on-mac-apple-silicon-setup-2026) — instalación y primer modelo.',
+          '[Mejor Mac para IA local](/es/power-local-llm/best-mac-for-local-ai) — qué Mac elegir para modelos locales.',
+          '[Ollama en Mac: instalación en Apple Silicon](/es/local-llms/ollama-on-mac-apple-silicon-setup) — instalación y primer modelo.',
           '[MLX, Ollama y llama.cpp en Mac](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — comparación de motores.',
           '[Mejores modelos de Ollama para Apple Silicon](/es/local-llms/best-models-apple-silicon) — modelos según la memoria.',
           '[LM Studio, Jan y GPT4All](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparación de apps de escritorio.',
@@ -2821,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama: 명령줄, API, 데스크톱 앱',
         content:
-          '**Ollama는 터미널 사용자와 로컬 모델 API가 필요한 용도에 맞습니다.** 명령줄, HTTP API, 데스크톱 앱을 갖춘 백그라운드 서비스로 동작합니다. 전체 리뷰: [Ollama 리뷰](/ko/power-local-llm/ollama-review). 설치 가이드: [Mac에서 Ollama 사용하기](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**Ollama는 터미널 사용자와 로컬 모델 API가 필요한 용도에 맞습니다.** 명령줄, HTTP API, 데스크톱 앱을 갖춘 백그라운드 서비스로 동작합니다. 전체 리뷰: [Ollama 리뷰](/ko/power-local-llm/ollama-review). 설치 가이드: [Mac에서 Ollama 사용하기](/ko/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**개요:** MIT 라이선스 런타임입니다. 디스크 이미지를 마운트하거나 Homebrew(`brew install ollama`, Homebrew에 formula가 있습니다)로 설치합니다.',
           '**최신 릴리스:** v0.40.26, 2026년 12월 24일([출처](https://github.com/ollama/ollama/releases)).',
@@ -2945,7 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '더 큰 양자화 모델은 더 많은 메모리가 필요합니다. 다운로드 전에 모델 카드를 확인하고 macOS를 위한 여유 메모리를 남겨 두십시오.',
           '모델 형식도 중요합니다. Apple Silicon에서 LM Studio는 GGUF(llama.cpp) 모델과 MLX 모델을 모두 실행하므로, 내려받을 때 어떤 형식인지 확인하십시오.',
           '**지금 메모리를 쓰는 것 확인하기:** `ollama ps`는 올라간 Ollama 모델을 보여줍니다. 메뉴 막대 모니터 [LLM Radar](/ko/power-local-llm/llm-radar-review)는 개발사에 따르면 여러 앱에 올라간 모델을 보여줍니다(직접 시험하지는 않았습니다).',
-          'Mac 모델별 하드웨어 선택은 [로컬 AI에 가장 좋은 Mac](/ko/power-local-llm/best-mac-for-local-ai-2026)과 [Apple Silicon용 최고의 Ollama 모델](/ko/local-llms/best-models-apple-silicon)을 참고하십시오.',
+          'Mac 모델별 하드웨어 선택은 [로컬 AI에 가장 좋은 Mac](/ko/power-local-llm/best-mac-for-local-ai)과 [Apple Silicon용 최고의 Ollama 모델](/ko/local-llms/best-models-apple-silicon)을 참고하십시오.',
         ],
       },
       macAppsByJob: {
@@ -3098,8 +3098,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[로컬 AI에 가장 좋은 Mac](/ko/power-local-llm/best-mac-for-local-ai-2026) — 로컬 모델용으로 어떤 Mac을 살지.',
-          '[Mac에서 Ollama: Apple Silicon 설정](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026) — 설치와 첫 모델.',
+          '[로컬 AI에 가장 좋은 Mac](/ko/power-local-llm/best-mac-for-local-ai) — 로컬 모델용으로 어떤 Mac을 살지.',
+          '[Mac에서 Ollama: Apple Silicon 설정](/ko/local-llms/ollama-on-mac-apple-silicon-setup) — 설치와 첫 모델.',
           '[Mac에서 MLX·Ollama·llama.cpp 비교](/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — 엔진 비교.',
           '[Apple Silicon용 최고의 Ollama 모델](/ko/local-llms/best-models-apple-silicon) — 메모리 크기별 모델.',
           '[LM Studio·Jan·GPT4All 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 데스크톱 앱 비교.',
@@ -3264,7 +3264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama: linha de comando, API e app de desktop',
         content:
-          '**O Ollama é a escolha de quem usa o terminal e de tudo que precisa de uma API de modelos local.** Roda como serviço em segundo plano com linha de comando, API HTTP e app de desktop. Análise completa: [análise do Ollama](/pt/power-local-llm/ollama-review). Guia de instalação: [Ollama no Mac](/pt/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**O Ollama é a escolha de quem usa o terminal e de tudo que precisa de uma API de modelos local.** Roda como serviço em segundo plano com linha de comando, API HTTP e app de desktop. Análise completa: [análise do Ollama](/pt/power-local-llm/ollama-review). Guia de instalação: [Ollama no Mac](/pt/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**O que é:** um runtime com licença MIT. Instale montando a imagem de disco ou com Homebrew (`brew install ollama`; a fórmula existe no Homebrew).',
           '**Última versão:** v0.40.26, 24 dez. 2026 ([fonte](https://github.com/ollama/ollama/releases)).',
@@ -3388,7 +3388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelos quantizados maiores precisam de mais memória; confira a ficha do modelo antes de baixar e deixe memória livre para o macOS.',
           'O formato do modelo também importa: em Apple Silicon, o LM Studio executa modelos GGUF (llama.cpp) e MLX. Confira qual formato o download oferece.',
           '**Ver o que está usando memória:** `ollama ps` lista os modelos do Ollama carregados; o [LLM Radar](/pt/power-local-llm/llm-radar-review), monitor de barra de menus que não testamos, mostra, segundo o desenvolvedor, modelos carregados em vários apps.',
-          'Para escolher hardware por modelo de Mac, veja [Melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai-2026) e [Melhores modelos Ollama para Apple Silicon](/pt/local-llms/best-models-apple-silicon).',
+          'Para escolher hardware por modelo de Mac, veja [Melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai) e [Melhores modelos Ollama para Apple Silicon](/pt/local-llms/best-models-apple-silicon).',
         ],
       },
       macAppsByJob: {
@@ -3541,8 +3541,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai-2026) — qual Mac escolher para modelos locais.',
-          '[Ollama no Mac: instalação no Apple Silicon](/pt/local-llms/ollama-on-mac-apple-silicon-setup-2026) — instalação e primeiro modelo.',
+          '[Melhor Mac para IA local](/pt/power-local-llm/best-mac-for-local-ai) — qual Mac escolher para modelos locais.',
+          '[Ollama no Mac: instalação no Apple Silicon](/pt/local-llms/ollama-on-mac-apple-silicon-setup) — instalação e primeiro modelo.',
           '[MLX, Ollama e llama.cpp no Mac](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — comparação de motores.',
           '[Melhores modelos Ollama para Apple Silicon](/pt/local-llms/best-models-apple-silicon) — modelos por tamanho de memória.',
           '[LM Studio, Jan e GPT4All](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparação de apps de desktop.',
@@ -3706,7 +3706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ollama',
         title: 'Ollama: سطر الأوامر وAPI وتطبيق سطح المكتب',
         content:
-          '**Ollama هو خيار مستخدمي الطرفية ولكل ما يحتاج إلى API محلية للنماذج.** يعمل خدمةً في الخلفية مع سطر أوامر وAPI عبر HTTP وتطبيق سطح مكتب. المراجعة الكاملة: [مراجعة Ollama](/ar/power-local-llm/ollama-review). دليل الإعداد: [Ollama على Mac](/ar/local-llms/ollama-on-mac-apple-silicon-setup-2026).',
+          '**Ollama هو خيار مستخدمي الطرفية ولكل ما يحتاج إلى API محلية للنماذج.** يعمل خدمةً في الخلفية مع سطر أوامر وAPI عبر HTTP وتطبيق سطح مكتب. المراجعة الكاملة: [مراجعة Ollama](/ar/power-local-llm/ollama-review). دليل الإعداد: [Ollama على Mac](/ar/local-llms/ollama-on-mac-apple-silicon-setup).',
         items: [
           '**ما هو:** بيئة تشغيل بترخيص MIT. يُثبَّت بتركيب صورة القرص أو عبر Homebrew (`brew install ollama`؛ والصيغة موجودة في Homebrew).',
           '**أحدث إصدار:** v0.40.26، 24 ديسمبر 2026 ([المصدر](https://github.com/ollama/ollama/releases)).',
@@ -3830,7 +3830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'النماذج المكمّمة الأكبر تحتاج إلى ذاكرة أكثر؛ راجع بطاقة النموذج قبل التنزيل واترك ذاكرة لنظام macOS.',
           'صيغة النموذج مهمة أيضاً: على Apple Silicon يشغّل LM Studio نماذج GGUF (llama.cpp) ونماذج MLX، فتحقّق من الصيغة المتاحة للتنزيل.',
           '**معرفة ما يشغل الذاكرة الآن:** يعرض `ollama ps` نماذج Ollama المحمّلة، ويقول مطوّر [LLM Radar](/ar/power-local-llm/llm-radar-review)، وهو مراقب في شريط القوائم لم نجرّبه عمليًا، إنه يعرض النماذج المحمّلة في عدة تطبيقات.',
-          'لاختيار العتاد بحسب طراز Mac، راجع [أفضل Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai-2026) و[أفضل نماذج Ollama لـ Apple Silicon](/ar/local-llms/best-models-apple-silicon).',
+          'لاختيار العتاد بحسب طراز Mac، راجع [أفضل Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai) و[أفضل نماذج Ollama لـ Apple Silicon](/ar/local-llms/best-models-apple-silicon).',
         ],
       },
       macAppsByJob: {
@@ -3983,8 +3983,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai-2026) — أي جهاز Mac تختار للنماذج المحلية.',
-          '[Ollama على Mac: الإعداد على Apple Silicon](/ar/local-llms/ollama-on-mac-apple-silicon-setup-2026) — التثبيت وأول نموذج.',
+          '[أفضل Mac للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-mac-for-local-ai) — أي جهاز Mac تختار للنماذج المحلية.',
+          '[Ollama على Mac: الإعداد على Apple Silicon](/ar/local-llms/ollama-on-mac-apple-silicon-setup) — التثبيت وأول نموذج.',
           '[MLX وOllama وllama.cpp على Mac](/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — مقارنة المحركات.',
           '[أفضل نماذج Ollama لـ Apple Silicon](/ar/local-llms/best-models-apple-silicon) — النماذج بحسب حجم الذاكرة.',
           '[LM Studio وJan وGPT4All](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة تطبيقات سطح المكتب.',

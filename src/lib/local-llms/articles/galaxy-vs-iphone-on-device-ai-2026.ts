@@ -310,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Running Local AI on the Galaxy S26](/local-llms/galaxy-s26-local-ai-on-device-2026) -- what Galaxy AI runs locally',
+          '[Running Local AI on the Galaxy S26](/local-llms/galaxy-s26-local-ai-on-device) -- what Galaxy AI runs locally',
           '[Mobile Local LLMs](/local-llms/mobile-local-llms) -- apps and model sizes for phones',
           '[Apple On-Device AI vs Local LLMs](/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence and your own models',
           '[HBM Memory and On-Device AI](/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- why memory matters',
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[갤럭시 S26의 로컬 AI](/ko/local-llms/galaxy-s26-local-ai-on-device-2026) -- 갤럭시 AI가 기기에서 실행하는 것',
+          '[갤럭시 S26의 로컬 AI](/ko/local-llms/galaxy-s26-local-ai-on-device) -- 갤럭시 AI가 기기에서 실행하는 것',
           '[모바일 로컬 LLM](/ko/local-llms/mobile-local-llms) -- 앱과 모델 크기',
           '[애플 온디바이스 AI vs 로컬 LLM](/ko/local-llms/apple-on-device-ai-vs-local-llms) -- 애플 인텔리전스와 내 모델',
           '[HBM 메모리와 온디바이스 AI](/ko/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- 메모리가 중요한 이유',
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectura relacionada',
         items: [
-          '[IA local en el Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026) -- qué ejecuta Galaxy AI en local',
+          '[IA local en el Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device) -- qué ejecuta Galaxy AI en local',
           '[LLM locales en el móvil](/es/local-llms/mobile-local-llms) -- apps y tamaños de modelos',
           '[IA local de Apple frente a LLM locales](/es/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence y tus modelos',
           '[Memoria HBM e IA en el dispositivo](/es/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- por qué importa la memoria',
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Galaxy S26でのローカルAI](/ja/local-llms/galaxy-s26-local-ai-on-device-2026) -- Galaxy AIが端末内で実行する処理',
+          '[Galaxy S26でのローカルAI](/ja/local-llms/galaxy-s26-local-ai-on-device) -- Galaxy AIが端末内で実行する処理',
           '[モバイルでのローカルLLM](/ja/local-llms/mobile-local-llms) -- アプリとモデルサイズ',
           '[AppleのオンデバイスAIとローカルLLM](/ja/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligenceと自分のモデル',
           '[HBMメモリーとオンデバイスAI](/ja/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- メモリーが重要な理由',
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Galaxy S26 上的本地 AI](/zh/local-llms/galaxy-s26-local-ai-on-device-2026) -- Galaxy AI 在本地运行什么',
+          '[Galaxy S26 上的本地 AI](/zh/local-llms/galaxy-s26-local-ai-on-device) -- Galaxy AI 在本地运行什么',
           '[手机本地 LLM](/zh/local-llms/mobile-local-llms) -- 应用与模型大小',
           '[Apple 端侧 AI 与本地 LLM](/zh/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence 与自有模型',
           '[HBM 内存与端侧 AI](/zh/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- 内存为何重要',
@@ -1956,7 +1956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[IA local no Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026) -- o que o Galaxy AI roda no aparelho',
+          '[IA local no Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device) -- o que o Galaxy AI roda no aparelho',
           '[LLMs locais no celular](/pt/local-llms/mobile-local-llms) -- apps e tamanhos de modelos',
           '[IA da Apple no aparelho vs LLMs locais](/pt/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence e seus modelos',
           '[Memória HBM e IA no aparelho](/pt/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- por que a memória importa',
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[الذكاء الاصطناعي المحلي على Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) -- ما يشغّله Galaxy AI محليًا',
+          '[الذكاء الاصطناعي المحلي على Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device) -- ما يشغّله Galaxy AI محليًا',
           '[النماذج المحلية على الهاتف](/ar/local-llms/mobile-local-llms) -- التطبيقات وأحجام النماذج',
           '[ذكاء Apple على الجهاز مقابل النماذج المحلية](/ar/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence ونماذجك',
           '[ذاكرة HBM والذكاء على الجهاز](/ar/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- لماذا تهم الذاكرة',
@@ -2612,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Literatur',
         items: [
-          '[Lokale KI auf dem Galaxy S26](/de/local-llms/galaxy-s26-local-ai-on-device-2026) -- was Galaxy AI lokal ausführt',
+          '[Lokale KI auf dem Galaxy S26](/de/local-llms/galaxy-s26-local-ai-on-device) -- was Galaxy AI lokal ausführt',
           '[Mobile lokale LLMs](/de/local-llms/mobile-local-llms) -- Apps und Modellgrößen für Telefone',
           '[Apples On-Device-KI vs. lokale LLMs](/de/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence und eigene Modelle',
           '[HBM-Speicher und On-Device-KI](/de/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- warum Speicher zählt',
@@ -2940,7 +2940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Pour aller plus loin',
         items: [
-          '[L\'IA locale sur le Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026) -- ce que Galaxy AI exécute en local',
+          '[L\'IA locale sur le Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device) -- ce que Galaxy AI exécute en local',
           '[LLM locaux sur mobile](/fr/local-llms/mobile-local-llms) -- applications et tailles de modèles',
           '[IA embarquée d\'Apple ou LLM locaux](/fr/local-llms/apple-on-device-ai-vs-local-llms) -- Apple Intelligence et vos modèles',
           '[Mémoire HBM et IA embarquée](/fr/local-llms/hbm-memory-on-device-ai-samsung-sk-hynix) -- pourquoi la mémoire compte',

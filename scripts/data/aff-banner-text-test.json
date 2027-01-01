@@ -109,7 +109,7 @@
    "cluster": "smart-home",
    "tier": "high"
   },
-  "/smart-home/best-smart-home-hubs-2027": {
+  "/smart-home/best-smart-home-hubs": {
    "arm": "P1",
    "cluster": "smart-home",
    "tier": "medium"
@@ -119,7 +119,7 @@
    "cluster": "smart-home",
    "tier": "medium"
   },
-  "/smart-home/best-zigbee-thread-dongles-2027": {
+  "/smart-home/best-zigbee-thread-dongles": {
    "arm": "P1",
    "cluster": "smart-home",
    "tier": "high"
@@ -284,12 +284,12 @@
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/power-local-llm/deepseek-offline-china-self-hosted-2026": {
+  "/power-local-llm/deepseek-offline-china-self-hosted": {
    "arm": "T2",
    "cluster": "power-local-llm",
    "tier": "high"
   },
-  "/power-local-llm/deepseek-vs-qwen-coding-local-2026": {
+  "/power-local-llm/deepseek-vs-qwen-coding-local": {
    "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "high"
@@ -304,7 +304,7 @@
    "cluster": "power-local-llm",
    "tier": "high"
   },
-  "/power-local-llm/best-monitors-ai-development-2026": {
+  "/power-local-llm/best-monitors-ai-development": {
    "arm": "T1",
    "cluster": "power-local-llm",
    "tier": "high"
@@ -319,7 +319,7 @@
    "cluster": "power-local-llm",
    "tier": "high"
   },
-  "/power-local-llm/best-mac-for-local-ai-2026": {
+  "/power-local-llm/best-mac-for-local-ai": {
    "arm": "T4",
    "cluster": "power-local-llm",
    "tier": "high"
@@ -389,7 +389,7 @@
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/best-nas-storage-local-ai-models-2026": {
+  "/power-local-llm/best-nas-storage-local-ai-models": {
    "arm": "T3",
    "cluster": "power-local-llm",
    "tier": "medium"
@@ -449,7 +449,7 @@
    "cluster": "power-local-llm",
    "tier": "medium"
   },
-  "/power-local-llm/best-local-llm-ide-plugins-2026": {
+  "/power-local-llm/best-local-llm-ide-plugins": {
    "arm": "C",
    "cluster": "power-local-llm",
    "tier": "medium"

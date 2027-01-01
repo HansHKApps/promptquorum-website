@@ -98,7 +98,7 @@ export const SMART_HOME_CATEGORIES: SmartHomeCategory[] = [
       'matter-1-6-explained',
       'thread-14-wifi-7-routers-guide',
       'eu-data-act-smart-home',
-      'ikea-matter-ecosystem-guide-2027',
+      'ikea-matter-ecosystem-guide',
     ],
   },
   {
@@ -120,11 +120,11 @@ export const SMART_HOME_CATEGORIES: SmartHomeCategory[] = [
     titleEn: "Buyer's Guides",
     descriptionEn: 'Product roundups for local-first smart home hardware: cameras, locks, thermostats, Zigbee/Thread dongles, hubs, edge-AI boards, and energy-monitoring plugs.',
     articleSlugs: [
-      'best-local-security-cameras-2027',
+      'best-local-security-cameras',
       'best-smart-locks-local-control',
       'best-smart-thermostats-local-ai',
-      'best-zigbee-thread-dongles-2027',
-      'best-smart-home-hubs-2027',
+      'best-zigbee-thread-dongles',
+      'best-smart-home-hubs',
       'home-assistant-green-successor',
       'nvidia-jetson-orin-nano-smart-home-review',
       'best-energy-monitoring-smart-plugs',

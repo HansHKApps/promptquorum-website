@@ -44,6 +44,22 @@ const KEY_TO_SLUG_REDIRECTS: Array<[string, string, string]> = [
 ]
 
 const YEAR_SLUG_REDIRECTS: Array<[string, string]> = [
+      ['/balcony-solar/best-balcony-solar-kits-2026', '/balcony-solar/best-balcony-solar-kits'],
+      ['/local-llms/galaxy-s26-local-ai-on-device-2026', '/local-llms/galaxy-s26-local-ai-on-device'],
+      ['/local-llms/ollama-on-mac-apple-silicon-setup-2026', '/local-llms/ollama-on-mac-apple-silicon-setup'],
+      ['/power-local-llm/best-local-coding-models-2026', '/power-local-llm/best-local-coding-models'],
+      ['/power-local-llm/best-local-llm-ide-plugins-2026', '/power-local-llm/best-local-llm-ide-plugins'],
+      ['/power-local-llm/best-mac-for-local-ai-2026', '/power-local-llm/best-mac-for-local-ai'],
+      ['/power-local-llm/best-monitors-ai-development-2026', '/power-local-llm/best-monitors-ai-development'],
+      ['/power-local-llm/best-nas-storage-local-ai-models-2026', '/power-local-llm/best-nas-storage-local-ai-models'],
+      ['/power-local-llm/deepseek-offline-china-self-hosted-2026', '/power-local-llm/deepseek-offline-china-self-hosted'],
+      ['/power-local-llm/deepseek-vs-qwen-coding-local-2026', '/power-local-llm/deepseek-vs-qwen-coding-local'],
+      ['/power-local-llm/deepseek-vs-qwen-local-comparison-2026', '/power-local-llm/deepseek-vs-qwen-local-comparison'],
+      ['/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', '/prompt-bites/best-egpu-setup-for-macbook-local-llm'],
+      ['/smart-home/best-local-security-cameras-2027', '/smart-home/best-local-security-cameras'],
+      ['/smart-home/best-smart-home-hubs-2027', '/smart-home/best-smart-home-hubs'],
+      ['/smart-home/best-zigbee-thread-dongles-2027', '/smart-home/best-zigbee-thread-dongles'],
+      ['/smart-home/ikea-matter-ecosystem-guide-2027', '/smart-home/ikea-matter-ecosystem-guide'],
       ['/prompt-bites/best-vpn-for-ai-development-china-2026', '/prompt-bites/best-vpn-for-ai-development-china'],
       ['/prompt-bites/local-ai-trend-2027-ai-nas-home-server', '/prompt-bites/local-ai-trend-ai-nas-home-server'],
       ['/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization', '/prompt-bites/local-ai-trend-ai-pc-npu-normalization'],

@@ -302,7 +302,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Coding harness comparison. Test all three with the same local model (Qwen3-Coder 30B) on identical task: refactor a Next.js page to use server components, fix 3 bugs, add tests. Score on: context window usage, tool call reliability, multi-file edit accuracy, undo/rollback, IDE integration, agentic loop quality. Each harness has different strengths — Continue.dev for autocomplete-heavy workflows, Cline for autonomous agents, Aider for terminal-driven development. Declare winners per workflow. Comparison table in first 25%. Include screenshot of each harness in action. Show actual diffs from the test task.',
     internalLinks: [
       { ref: 'replace-github-copilot-with-local-llm', reasoning: 'broader replacement context' },
-      { ref: 'best-local-coding-models-2026', reasoning: 'model side of the equation' },
+      { ref: 'best-local-coding-models', reasoning: 'model side of the equation' },
       { ref: 'local-ai-agents-with-mcp', reasoning: 'for users who want extended tool calling' },
       { ref: 'best-local-models-tool-calling', reasoning: 'adjacent technical depth' },
     ],
@@ -336,7 +336,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     mobileAngle: 'Less mobile-critical (devs use dual monitors) but mobile-first formatting still applied.',
   },
 
-  'best-local-coding-models-2026': {
+  'best-local-coding-models': {
     title: 'Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral',
     meta: '6 coding models benchmarked on Python, TypeScript, Rust. One model crushes all three. Real HumanEval+ scores and actual project tests.',
     articleType: 'Comparison (multi-model benchmark)',

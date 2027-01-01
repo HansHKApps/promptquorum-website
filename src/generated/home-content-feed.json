@@ -13043,7 +13043,7 @@
   {
     "lang": "en",
     "title": "Best Budget GPU for Local LLMs 2026: RTX 3060 12GB & Alternatives",
-    "excerpt": "Best budget GPU for local LLMs 2026: our used pick is the RTX 3060 12GB, sold for $310–350 in the US. New pick: RTX 5060 Ti 16GB. Prices with sources.",
+    "excerpt": "Best budget GPU for local LLMs: a used RTX 3060 12GB, about $357, runs Qwen3 14B at 31–35 tok/s. New pick: RTX 5060 Ti 16GB, from about $770.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/local-llms/best-budget-gpus-local-llm",
@@ -13052,7 +13052,7 @@
   {
     "lang": "de",
     "title": "Beste Budget-GPU für lokale LLMs 2026: RTX 3060 12GB & Alternativen",
-    "excerpt": "Beste Budget-GPU für lokale LLMs 2026: gebraucht wählen wir die RTX 3060 12GB, in den USA für 310–350 $ verkauft. Neu: RTX 5060 Ti 16GB. Mit Quellen.",
+    "excerpt": "Beste Budget-GPU für lokale LLMs: RTX 3060 12GB gebraucht, rund 357 $, schafft Qwen3 14B mit 31–35 Tok/s. Neu: RTX 5060 Ti 16GB ab etwa 770 $.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/de/local-llms/best-budget-gpus-local-llm",
@@ -13061,7 +13061,7 @@
   {
     "lang": "fr",
     "title": "Meilleur GPU économique pour LLM locaux 2026 : RTX 3060 12GB et alternatives",
-    "excerpt": "Meilleur GPU économique pour LLM locaux 2026 : en occasion, la RTX 3060 12 Go, vendue 310–350 $ aux États-Unis. En neuf : RTX 5060 Ti 16 Go. Sources.",
+    "excerpt": "Meilleur GPU économique pour LLM locaux : RTX 3060 12 Go d’occasion, environ 357 $, Qwen3 14B à 31–35 tok/s. En neuf : RTX 5060 Ti 16 Go dès environ 770 $.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/fr/local-llms/best-budget-gpus-local-llm",
@@ -13070,7 +13070,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLM向けおすすめバジェットGPU",
-    "excerpt": "ローカルLLM向けバジェットGPU 2026：中古はRTX 3060 12GBを選定（米国成約$310〜350）。新品はRTX 5060 Ti 16GB。価格は出典付き。",
+    "excerpt": "ローカルLLM向け最適バジェットGPUは中古RTX 3060 12GB（約$357）。Qwen3 14Bが31〜35 tok/s。新品はRTX 5060 Ti 16GB。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/ja/local-llms/best-budget-gpus-local-llm",
@@ -13079,7 +13079,7 @@
   {
     "lang": "zh",
     "title": "本地LLM的最佳预算GPU",
-    "excerpt": "2026本地LLM预算显卡：二手首选RTX 3060 12GB（美国成交$310–350），全新首选RTX 5060 Ti 16GB。所有价格均注明来源和依据。",
+    "excerpt": "本地LLM最佳预算显卡：二手RTX 3060 12GB约$357，Qwen3 14B达31–35 tok/s。新卡选RTX 5060 Ti 16GB。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/zh/local-llms/best-budget-gpus-local-llm",
@@ -13088,7 +13088,7 @@
   {
     "lang": "es",
     "title": "Mejor GPU económica para LLMs locales 2026: RTX 3060 12GB",
-    "excerpt": "Mejor GPU económica para LLMs locales 2026: usada elegimos la RTX 3060 12GB, vendida a $310–350 en EE. UU. Nueva: RTX 5060 Ti 16GB. Con fuentes.",
+    "excerpt": "Mejor GPU económica para LLMs locales: RTX 3060 12GB usada, unos $357, ejecuta Qwen3 14B a 31–35 tok/s. Nueva: RTX 5060 Ti 16GB desde unos $770.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/es/local-llms/best-budget-gpus-local-llm",
@@ -13097,7 +13097,7 @@
   {
     "lang": "pt",
     "title": "Melhor GPU econômica para LLMs locais 2026: RTX 3060 12 GB",
-    "excerpt": "Melhor GPU econômica para LLMs locais 2026: usada, escolhemos a RTX 3060 12GB, vendida por US$ 310–350 nos EUA. Nova: RTX 5060 Ti 16GB. Com fontes.",
+    "excerpt": "Melhor GPU econômica para LLMs locais: RTX 3060 12GB usada, cerca de US$ 357, roda o Qwen3 14B a 31–35 tok/s. Nova: RTX 5060 Ti 16GB a partir de US$ 770.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/pt/local-llms/best-budget-gpus-local-llm",
@@ -13106,7 +13106,7 @@
   {
     "lang": "ar",
     "title": "أفضل ⁨GPU⁩ اقتصادية لنماذج ⁨LLM⁩ المحلية ⁨2026⁩: ⁨RTX 3060 12GB⁩",
-    "excerpt": "أفضل GPU اقتصادية للنماذج المحلية 2026: للمستعملة نختار RTX 3060 12GB، بيعت بين $310–350 في الولايات المتحدة. وللجديدة RTX 5060 Ti 16GB. مع المصادر.",
+    "excerpt": "أفضل GPU اقتصادية للنماذج المحلية: RTX 3060 12GB مستعملة بنحو $357، تشغّل Qwen3 14B بسرعة 31–35 tok/s. الجديدة: RTX 5060 Ti 16GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/ar/local-llms/best-budget-gpus-local-llm",
@@ -13115,7 +13115,7 @@
   {
     "lang": "ko",
     "title": "2026 로컬 LLM 예산형 GPU 추천: RTX 3060 12GB",
-    "excerpt": "2026 로컬 LLM 보급형 GPU: 중고는 RTX 3060 12GB(미국 체결 $310–350), 신품은 RTX 5060 Ti 16GB를 선택합니다. 가격마다 출처와 근거를 명시합니다.",
+    "excerpt": "로컬 LLM 가성비 GPU는 중고 RTX 3060 12GB(약 $357). Qwen3 14B 31–35 tok/s. 새 제품은 RTX 5060 Ti 16GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-11-28",
     "url": "/ko/local-llms/best-budget-gpus-local-llm",
@@ -16124,7 +16124,7 @@
     "excerpt": "Install Ollama on Mac with one command. Metal GPU automatic, download any Llama or Mistral model, run locally in 2 minutes. REST API for developers.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16133,7 +16133,7 @@
     "excerpt": "Ollama mit einem Befehl installieren. Metal GPU automatisch, jedes Modell herunterladen, lokal in 2 Minuten nutzen. REST-API für Entwickler.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/de/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/de/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16142,7 +16142,7 @@
     "excerpt": "Installez Ollama en une commande. GPU Metal automatique, téléchargez n'importe quel modèle, exécutez en local en 2 minutes. API REST pour développeurs.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/fr/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/fr/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16151,7 +16151,7 @@
     "excerpt": "Ollamaを1コマンドでインストール。Metal GPU自動、任意のモデルをダウンロード、2分でローカル実行開始。開発者向けREST API完備。セットアップ方法、モデル管理、メモリ最適化、複数モデル同時実行。",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/ja/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16160,7 +16160,7 @@
     "excerpt": "一命令安装Ollama。Metal GPU自动启用，下载任意模型，2分钟内本地运行。开发者REST API。完整安装指南、模型管理、内存优化、多模型同时运行、故障排查。",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/zh/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16169,7 +16169,7 @@
     "excerpt": "Instala Ollama en Mac con un solo comando. GPU Metal automática, descarga cualquier modelo Llama o Mistral y ejecútalo en local en 2 minutos. Con API REST.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/es/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/es/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16178,7 +16178,7 @@
     "excerpt": "Instale o Ollama no Mac com um único comando. GPU Metal automática, baixe qualquer modelo Llama ou Mistral e rode localmente em 2 minutos. Com API REST.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/pt/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/pt/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16187,7 +16187,7 @@
     "excerpt": "⁨Metal GPU⁩ يعمل تلقائيًا مع ⁨Ollama⁩ على ⁨Mac⁩. تثبيت بأمر واحد، السرعة تختلف بحسب الجهاز. ⁨REST API⁩ على ⁨localhost⁩:⁨11434⁩.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/ar/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/ar/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -16196,7 +16196,7 @@
     "excerpt": "Ollama를 Mac에 단 하나의 명령어로 설치하십시오. Metal GPU 자동 설정, Llama 또는 Mistral 모델 다운로드, 2분 내 로컬 실행. 개발자를 위한 REST API 포함.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-09",
-    "url": "/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026",
+    "url": "/ko/local-llms/ollama-on-mac-apple-silicon-setup",
     "cluster": "local-llms"
   },
   {
@@ -17336,7 +17336,7 @@
   {
     "lang": "en",
     "title": "Best GPU for LLM Inference Under $500 (2026)",
-    "excerpt": "Our under-$500 GPU pick for local LLMs: a used RTX 3060 12GB, sold for $310–350 in the US. Intel Arc B580 prices conflict, so check live listings.",
+    "excerpt": "The best GPU for LLM inference under $500 is a used RTX 3060 12GB at about $357: 12 GB VRAM, CUDA and 31–35 tok/s on Qwen3 14B. New from about $390.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17345,7 +17345,7 @@
   {
     "lang": "de",
     "title": "Beste GPU für LLM-Inferenz unter 500 $ (2026)",
-    "excerpt": "Unsere GPU-Wahl unter 500 $ für lokale LLMs: eine gebrauchte RTX 3060 12GB, in den USA für 310–350 $ verkauft. Zum Arc B580 widersprechen sich die Preise.",
+    "excerpt": "Die beste GPU unter 500 $ für LLM-Inferenz ist eine gebrauchte RTX 3060 12GB für rund 357 $: 12 GB VRAM, CUDA, Qwen3 14B mit 31–35 Tok/s. Neu ab 390 $.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/de/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17354,7 +17354,7 @@
   {
     "lang": "fr",
     "title": "Meilleure GPU pour l'inférence LLM à moins de 500 $ (2026)",
-    "excerpt": "Notre GPU sous 500 $ pour les LLM locaux : une RTX 3060 12 Go d’occasion, vendue 310–350 $ aux États-Unis. Les prix de l’Arc B580 se contredisent.",
+    "excerpt": "La meilleure GPU pour l’inférence LLM sous 500 $ est une RTX 3060 12 Go d’occasion à environ 357 $ : 12 Go de VRAM, CUDA et 31–35 tok/s avec Qwen3 14B.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/fr/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17363,7 +17363,7 @@
   {
     "lang": "ja",
     "title": "500ドル以下のLLM推論向けGPUおすすめランキング（2026年）",
-    "excerpt": "$500以下のローカルLLM向けに当サイトが選ぶのは中古RTX 3060 12GB。米国の成約価格は$310〜350。Arc B580の価格は情報源で食い違うため要確認。",
+    "excerpt": "$500以下のLLM推論向けで最もおすすめのGPUは約$357の中古RTX 3060 12GB。VRAM 12GBとCUDAを備え、Qwen3 14Bは31〜35 tok/s。新品は約$390から。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/ja/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17372,7 +17372,7 @@
   {
     "lang": "zh",
     "title": "2026年500美元以下LLM推理最佳GPU排行",
-    "excerpt": "$500以下本地LLM显卡，本站首选二手RTX 3060 12GB：美国成交价$310–350。Intel Arc B580的价格各来源不一致，购买前请查看实时挂牌信息。",
+    "excerpt": "$500以下LLM推理最值得买的显卡是约$357的二手RTX 3060 12GB：12GB显存、CUDA，Qwen3 14B可达31–35 tok/s。新卡约$390起。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/zh/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17381,7 +17381,7 @@
   {
     "lang": "es",
     "title": "Mejor GPU para inferencia LLM por menos de $500 (2026)",
-    "excerpt": "Nuestra GPU por menos de $500 para LLM locales: una RTX 3060 12GB usada, vendida a $310–350 en EE. UU. Los precios de la Arc B580 no coinciden.",
+    "excerpt": "La mejor GPU para inferencia LLM por menos de $500 es una RTX 3060 12GB usada por unos $357: 12 GB de VRAM, CUDA y 31–35 tok/s en Qwen3 14B.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/es/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17390,7 +17390,7 @@
   {
     "lang": "pt",
     "title": "Melhor GPU para inferência de LLM por menos de US$ 500 (2026)",
-    "excerpt": "Nossa GPU até US$ 500 para LLMs locais: uma RTX 3060 12GB usada, vendida por US$ 310–350 nos EUA. Os preços da Arc B580 não batem; confira os anúncios.",
+    "excerpt": "A melhor GPU para inferência de LLM até US$ 500 é uma RTX 3060 12GB usada por cerca de US$ 357: 12 GB de VRAM, CUDA e 31–35 tok/s no Qwen3 14B.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/pt/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17399,7 +17399,7 @@
   {
     "lang": "ar",
     "title": "أفضل ⁨GPU⁩ للاستدلال على نماذج ⁨LLM⁩ بأقل من $⁨500⁩ (⁨2026⁩)",
-    "excerpt": "اختيارنا بأقل من $500 للنماذج المحلية: RTX 3060 12GB مستعملة، بيعت بين $310–350 في الولايات المتحدة. أسعار Arc B580 متضاربة، فتحقق من العروض.",
+    "excerpt": "أفضل GPU للاستدلال على نماذج LLM بأقل من $500 هي RTX 3060 12GB مستعملة بنحو $357: ‏12 GB من VRAM وCUDA و31–35 tok/s مع Qwen3 14B. الجديدة من $390.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/ar/local-llms/best-gpu-for-llm-inference-under-500",
@@ -17408,7 +17408,7 @@
   {
     "lang": "ko",
     "title": "500달러 이하 LLM 추론용 최고 GPU 순위 (2026년)",
-    "excerpt": "$500 이하 로컬 LLM용으로 저희는 중고 RTX 3060 12GB를 선택합니다. 미국 체결가 $310–350. Arc B580 가격은 출처마다 달라 매물 확인이 필요합니다.",
+    "excerpt": "$500 이하 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. 12GB VRAM, CUDA, Qwen3 14B 31–35 tok/s. 새 제품은 약 $390부터.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-05-26",
     "url": "/ko/local-llms/best-gpu-for-llm-inference-under-500",
@@ -18068,7 +18068,7 @@
     "excerpt": "Galaxy S26 on-device AI explained: what the Samsung Personal Data Engine does, which Galaxy AI features need the cloud, and how to run local LLMs on Exynos 2600 or Snapdragon.",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18077,7 +18077,7 @@
     "excerpt": "Galaxy S26 Lokale KI erklärt: Was die Samsung Personal Data Engine leistet, welche Galaxy-AI-Funktionen die Cloud brauchen und wie Sie lokale LLMs ausführen.",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/de/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/de/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18086,7 +18086,7 @@
     "excerpt": "Galaxy S26 IA locale expliquée: ce que fait le Personal Data Engine de Samsung, quelles fonctions Galaxy AI exigent le cloud, et comment exécuter des LLM locaux sur Exynos 2600 ou Snapdragon.",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/fr/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/fr/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18095,7 +18095,7 @@
     "excerpt": "Galaxy S26のオンデバイスAIを解説: Personal Data Engineの役割、クラウドが必要なGalaxy AI機能、Exynos 2600/SnapdragonでのローカルLLM実行方法。",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/ja/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/ja/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18104,7 +18104,7 @@
     "excerpt": "Galaxy S26本地设备AI解析: 三星Personal Data Engine的作用、哪些Galaxy AI功能需要云,以及如何在Exynos 2600或骁龙上运行本地LLM。",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/zh/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/zh/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18113,7 +18113,7 @@
     "excerpt": "Galaxy S26 IA en dispositivo: qué hace el Personal Data Engine de Samsung, qué funciones Galaxy AI necesitan la nube y cómo ejecutar LLM locales en Exynos 2600 o Snapdragon.",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/es/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/es/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18122,7 +18122,7 @@
     "excerpt": "IA no dispositivo do Galaxy S26: o que faz o Personal Data Engine da Samsung, quais recursos do Galaxy AI precisam de nuvem e como rodar LLMs locais no Exynos 2600 ou Snapdragon.",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/pt/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/pt/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18131,7 +18131,7 @@
     "excerpt": "ما الذي يفعله Samsung Personal Data Engine على Galaxy S26، وأي ميزات Galaxy AI تحتاج إلى السحابة، وكيف تشغّل نماذج LLM محلية على Exynos 2600 أو Snapdragon.",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/ar/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/ar/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -18140,7 +18140,7 @@
     "excerpt": "갤럭시 S26 온디바이스 AI 설명: 삼성 Personal Data Engine의 역할, 클라우드가 필요한 Galaxy AI 기능, Exynos 2600과 Snapdragon에서 로컬 LLM을 실행하는 방법",
     "publishDate": "2026-06-15",
     "dateModified": "2026-12-13",
-    "url": "/ko/local-llms/galaxy-s26-local-ai-on-device-2026",
+    "url": "/ko/local-llms/galaxy-s26-local-ai-on-device",
     "cluster": "local-llms"
   },
   {
@@ -20579,7 +20579,7 @@
     "excerpt": "Mac Mini M6 32GB ~$1,300, M5 Pro 64GB ~$2,700. Mac Studio M5 Max 128GB ~$5,100, M5 Ultra from $5,499. Unified memory, bandwidth and real prices compared.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20588,7 +20588,7 @@
     "excerpt": "Mac Mini M6 32GB ca. 1.300 $, M5 Pro 64GB ca. 2.700 $. Mac Studio M5 Max 128GB ca. 5.100 $, M5 Ultra ab 5.499 $. Speicher, Bandbreite, echte Preise.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/de/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/de/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20597,7 +20597,7 @@
     "excerpt": "Mac mini M6 32 Go ~1 300 $, M5 Pro 64 Go ~2 700 $. Mac Studio M5 Max 128 Go ~5 100 $, M5 Ultra dès 5 499 $. Mémoire unifiée, bande passante et prix réels comparés.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/fr/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/fr/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20606,7 +20606,7 @@
     "excerpt": "おすすめMac比較：Mac mini M6 32GBは米国価格で約$1,300、M5 Pro 64GBは約$2,700、Mac Studio M5 Max 128GBは約$5,100。日本の価格は価格.comで確認。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/ja/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/ja/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20615,7 +20615,7 @@
     "excerpt": "Mac mini M6 32GB约$1,300，M5 Pro 64GB约$2,700。Mac Studio M5 Max 128GB约$5,100，M5 Ultra起$5,499。统一内存、带宽与真实价格对比。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/zh/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/zh/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20624,7 +20624,7 @@
     "excerpt": "Mac Mini M6 32GB ~$1,300, M5 Pro 64GB ~$2,700. Mac Studio M5 Max 128GB ~$5,100, M5 Ultra desde $5,499. Memoria unificada, ancho de banda y precios reales comparados.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/es/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/es/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20633,7 +20633,7 @@
     "excerpt": "Mac Mini M6 32GB ~US$ 1.300, M5 Pro 64GB ~US$ 2.700. Mac Studio M5 Max 128GB ~US$ 5.100, M5 Ultra a partir de US$ 5.499. Memória, largura de banda e preços reais.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/pt/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/pt/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20642,7 +20642,7 @@
     "excerpt": "Mac Mini M6 بذاكرة 32GB بحوالي 1,300 دولار، وM5 Pro بذاكرة 64GB بحوالي 2,700 دولار. Mac Studio M5 Max بذاكرة 128GB بحوالي 5,100 دولار، وM5 Ultra من 5,499 دولاراً. مقارنة الذاكرة الموحّدة وعرض النطاق والأسعار الفعلية.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/ar/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/ar/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -20651,7 +20651,7 @@
     "excerpt": "로컬 AI Mac 추천: Mac Mini M6 32GB 미국 가격 약 $1,300, M5 Pro 64GB 약 $2,700, M5 Max 128GB 약 $5,100. 국내 가격은 다나와에서 확인.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
-    "url": "/ko/power-local-llm/best-mac-for-local-ai-2026",
+    "url": "/ko/power-local-llm/best-mac-for-local-ai",
     "cluster": "power-local-llm"
   },
   {
@@ -21065,7 +21065,7 @@
     "excerpt": "NAS for AI 2026: Synology and QNAP NAS units plus Samsung and SanDisk NVMe SSDs compared for local AI models — RAID 6 redundancy, fast model loading, and estimated prices (confirm before buying).",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21074,7 +21074,7 @@
     "excerpt": "NAS für lokale KI-Modelle 2026: Speicher für Modell-Bibliotheken, Netzwerkgeschwindigkeit und KI-NAS. Synology und QNAP im Vergleich.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/de/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/de/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21083,7 +21083,7 @@
     "excerpt": "NAS pour modèles IA locaux 2026 : stockage pour bibliothèques de modèles, vitesse réseau et NAS compatibles GPU. Synology, QNAP et DIY comparés.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/fr/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/fr/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21092,7 +21092,7 @@
     "excerpt": "2026年のローカルAIモデル向けNAS：モデルライブラリのストレージ、ネットワーク速度、GPU対応NASシステム。Synology、QNAP、DIYオプションを徹底比較。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/ja/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/ja/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21101,7 +21101,7 @@
     "excerpt": "面向本地 AI 模型比较 Synology 与 QNAP NAS 设备以及 Samsung 与 SanDisk SSD：RAID 6 冗余、快速模型加载、容量和预估价格（购买前请确认）。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/zh/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/zh/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21110,7 +21110,7 @@
     "excerpt": "Compara NAS Synology y QNAP más SSD Samsung y SanDisk para modelos de IA local: redundancia RAID 6, carga rápida, capacidad y precios de 2026.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/es/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/es/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21119,7 +21119,7 @@
     "excerpt": "Compare NAS Synology e QNAP mais SSDs Samsung e SanDisk para modelos de IA local: redundância RAID 6, carregamento rápido, capacidade e preços de 2026.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/pt/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/pt/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21128,7 +21128,7 @@
     "excerpt": "NAS من Synology وQNAP للمكتبة المشتركة، وSSD NVMe من Samsung وSanDisk للتحميل السريع — مقارنة بالسعة والتكرار والسرعة وأسعار 2026.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/ar/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/ar/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21137,7 +21137,7 @@
     "excerpt": "로컬 AI 모델을 위한 Synology 및 QNAP NAS와 Samsung 및 SanDisk SSD 비교: RAID 6 중복성, 빠른 로드, 용량 및 2026년 가격.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-13",
-    "url": "/ko/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "url": "/ko/power-local-llm/best-nas-storage-local-ai-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21227,7 +21227,7 @@
     "excerpt": "Which monitor for AI development? 4K 27-inch, 34-inch and 40-inch ultrawide, and budget 1440p compared by pixel density, with a pick for each work style.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21236,7 +21236,7 @@
     "excerpt": "Welcher KI-Monitor zum Entwickeln? 4K mit 27 Zoll, Ultrawide mit 34 und 40 Zoll oder günstiges 1440p: Vergleich nach Pixeldichte und Arbeitsstil.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/de/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/de/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21245,7 +21245,7 @@
     "excerpt": "Écran 4K 27 pouces, ultrawide 34 ou 40 pouces, ou 1440p à petit budget : comparaison par densité de pixels, avec un choix pour chaque façon de travailler.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/fr/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/fr/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21254,7 +21254,7 @@
     "excerpt": "AI開発用モニターを4K 27インチ、34・40インチのウルトラワイド、低予算の1440pで比較。画素密度と作業スタイルから、自分に合う1台の選び方を解説します。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/ja/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/ja/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21263,7 +21263,7 @@
     "excerpt": "AI 开发用什么显示器？对比 27 英寸 4K、34 与 40 英寸带鱼屏和入门级 1440p，按像素密度和工作方式给出选择建议，并说明为什么刷新率不是写代码时的重点。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/zh/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/zh/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21272,7 +21272,7 @@
     "excerpt": "¿Qué monitor para programar con IA? 4K de 27 pulgadas, ultrawide de 34 y 40, o 1440p económico: comparados por densidad de píxeles y forma de trabajar.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/es/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/es/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21281,7 +21281,7 @@
     "excerpt": "Qual monitor para desenvolver com IA? 4K de 27 polegadas, ultrawide de 34 e 40 ou 1440p econômico: comparação por densidade de pixels e jeito de usar.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/pt/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/pt/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21290,7 +21290,7 @@
     "excerpt": "4K بـ27 بوصة يُظهر ~163 ppi — مقارنة 4 فئات شاشات لنماذج LLM: 4K، وعريضة 34 بوصة، وفائقة العرض 40 بوصة، و1440p اقتصادية. توصية واحدة لكل أسلوب.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/ar/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/ar/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21299,7 +21299,7 @@
     "excerpt": "AI 개발용 모니터는 무엇을 살까? 27인치 4K, 34·40인치 울트라와이드, 보급형 1440p를 픽셀 밀도와 작업 방식으로 비교하고 상황별 추천을 정리했습니다.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
-    "url": "/ko/power-local-llm/best-monitors-ai-development-2026",
+    "url": "/ko/power-local-llm/best-monitors-ai-development",
     "cluster": "power-local-llm"
   },
   {
@@ -21632,7 +21632,7 @@
     "excerpt": "6 local coding models tested on VRAM, HumanEval+ benchmark direction, license, and context window. Qwen3-Coder 30B is the default pick for May 2026.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/power-local-llm/best-local-coding-models-2026",
+    "url": "/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21641,7 +21641,7 @@
     "excerpt": "6 lokale Coding-Modelle im Vergleich: Größe, Kontext, Lizenz, VRAM und HumanEval+-Richtung. Qwen3-Coder 30B ist die Empfehlung für Mai 2026.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/de/power-local-llm/best-local-coding-models-2026",
+    "url": "/de/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21650,7 +21650,7 @@
     "excerpt": "6 modèles de codage local comparés : taille, contexte, licence, VRAM, direction HumanEval+. Qwen3-Coder 30B est la recommandation pour mai 2026.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/fr/power-local-llm/best-local-coding-models-2026",
+    "url": "/fr/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21659,7 +21659,7 @@
     "excerpt": "6つのローカルコーディングモデルをサイズ、コンテキスト、ライセンス、VRAM、ベンダー報告HumanEval+方向で比較。Qwen3-Coder 30Bが2026年5月の推奨モデルです。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/ja/power-local-llm/best-local-coding-models-2026",
+    "url": "/ja/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21668,7 +21668,7 @@
     "excerpt": "6个本地编码模型在大小、上下文、许可证、VRAM和供应商报告HumanEval+方向上的比较。Qwen3-Coder 30B是2026年5月的推荐选择。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/zh/power-local-llm/best-local-coding-models-2026",
+    "url": "/zh/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21677,7 +21677,7 @@
     "excerpt": "6 modelos de código local comparados en VRAM, HumanEval+, licencia y ventana de contexto. Qwen3-Coder 30B es la opción recomendada para mayo de 2026.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/es/power-local-llm/best-local-coding-models-2026",
+    "url": "/es/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21686,7 +21686,7 @@
     "excerpt": "6 modelos de código local comparados em VRAM, HumanEval+, licença e janela de contexto. O Qwen3-Coder 30B é a opção recomendada para maio de 2026.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/pt/power-local-llm/best-local-coding-models-2026",
+    "url": "/pt/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21695,7 +21695,7 @@
     "excerpt": "6 نماذج برمجة مفتوحة الأوزان مقارَنة في VRAM والترخيص ونافذة السياق وHumanEval+. Qwen3-Coder 30B هو الخيار الأفضل في مايو 2026 للعمل المحلي.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/ar/power-local-llm/best-local-coding-models-2026",
+    "url": "/ar/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -21704,7 +21704,7 @@
     "excerpt": "6개의 로컬 코딩 모델을 VRAM, HumanEval+, 라이선스, 컨텍스트 창 기준으로 비교합니다. Qwen3-Coder 30B는 2026년 5월 기준 권장 기본 선택지입니다.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
-    "url": "/ko/power-local-llm/best-local-coding-models-2026",
+    "url": "/ko/power-local-llm/best-local-coding-models",
     "cluster": "power-local-llm"
   },
   {
@@ -26087,7 +26087,7 @@
     "excerpt": "DeepSeek V4.x vs Qwen3.8 for local coding in 2026: vendor-published benchmarks, weights sizes, Ollama tags and which models fit one 24 GB GPU.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26096,7 +26096,7 @@
     "excerpt": "DeepSeek V4.x vs Qwen3.8 für lokales Coding 2026: Benchmarks der Hersteller, Gewichtsgrößen, Ollama-Tags und was auf eine 24-GB-GPU passt.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/de/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/de/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26105,7 +26105,7 @@
     "excerpt": "DeepSeek V4.x vs Qwen3.8 pour le coding local en 2026 : benchmarks des éditeurs, tailles des poids, tags Ollama et ce qui tient sur un GPU de 24 GB.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/fr/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/fr/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26114,7 +26114,7 @@
     "excerpt": "ローカルコーディング向けのDeepSeek V4.xとQwen3.8を比較。各社公表のベンチマーク、重みサイズ、Ollamaタグ、24GB GPUに載るモデルを整理します。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ja/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/ja/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26123,7 +26123,7 @@
     "excerpt": "本地编程场景下的DeepSeek V4.x与Qwen3.8对比：厂商公布的基准测试、权重大小、Ollama标签，以及哪些模型能放进24GB显卡。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/zh/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/zh/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26132,7 +26132,7 @@
     "excerpt": "DeepSeek V4.x vs Qwen3.8 para coding local en 2026: benchmarks de cada proveedor, tamaño de pesos, etiquetas de Ollama y qué cabe en una GPU de 24 GB.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/es/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/es/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26141,7 +26141,7 @@
     "excerpt": "DeepSeek V4.x vs Qwen3.8 para codificação local em 2026: benchmarks dos fornecedores, tamanho dos pesos, tags do Ollama e o que cabe em uma GPU de 24 GB.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/pt/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/pt/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26150,7 +26150,7 @@
     "excerpt": "مقارنة DeepSeek V4.x وQwen3.8 للبرمجة المحلية في 2026: اختبارات منشورة من الشركتين وأحجام الأوزان ووسوم Ollama وما يناسب بطاقة 24 GB.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ar/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/ar/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26159,7 +26159,7 @@
     "excerpt": "DeepSeek V4.x와 Qwen3.8의 로컬 코딩 비교: 벤더가 직접 공개한 벤치마크, 가중치 크기, Ollama 태그, 24 GB GPU 적합 여부를 정리했습니다.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ko/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+    "url": "/ko/power-local-llm/deepseek-vs-qwen-coding-local",
     "cluster": "power-local-llm"
   },
   {
@@ -26249,7 +26249,7 @@
     "excerpt": "Cline is the best IDE for local LLMs in 2026: free, works with Ollama and LM Studio in VS Code and every JetBrains IDE (PyCharm, Rider, CLion, GoLand).",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26258,7 +26258,7 @@
     "excerpt": "Cline ist 2026 die beste IDE für lokale LLMs: kostenlos, funktioniert mit Ollama und LM Studio in VS Code und jeder JetBrains-IDE (PyCharm, Rider, CLion, GoLand).",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/de/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/de/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26267,7 +26267,7 @@
     "excerpt": "Cline est la meilleure IDE pour LLMs locaux en 2026 : gratuit, fonctionne avec Ollama et LM Studio dans VS Code et toutes les IDE JetBrains (PyCharm, Rider, CLion, GoLand).",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/fr/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/fr/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26276,7 +26276,7 @@
     "excerpt": "Clineは2026年ローカルLLM向け最良のIDEです：無料、VS Codeと全JetBrains IDE（PyCharm、Rider、CLion、GoLand）でOllama・LM Studioに対応。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/ja/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/ja/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26285,7 +26285,7 @@
     "excerpt": "Cline是2026年本地LLM最佳IDE：免费，可在VS Code和每一款JetBrains IDE（PyCharm、Rider、CLion、GoLand）中配合Ollama和LM Studio使用。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/zh/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/zh/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26294,7 +26294,7 @@
     "excerpt": "Cline es el mejor IDE para LLMs locales en 2026: gratuito, funciona con Ollama y LM Studio en VS Code y en cada IDE de JetBrains (PyCharm, Rider, CLion, GoLand).",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/es/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/es/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26303,7 +26303,7 @@
     "excerpt": "O Cline é a melhor IDE para LLMs locais em 2026: gratuito, funciona com Ollama e LM Studio no VS Code e em cada IDE JetBrains (PyCharm, Rider, CLion, GoLand).",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/pt/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/pt/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26312,7 +26312,7 @@
     "excerpt": "⁨Cline⁩ أفضل ⁨IDE⁩ لنماذج ⁨LLM⁩ المحلية في ⁨2026⁩: مجانية، وتعمل مع ⁨Ollama⁩ وLM Studio⁩ في ⁨VS Code⁩ وكل بيئة ⁨JetBrains⁩ (⁨PyCharm⁩، وRider⁩، وCLion⁩، وGoLand⁩).",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/ar/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/ar/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26321,7 +26321,7 @@
     "excerpt": "Cline은 2026년 최고의 로컬 LLM IDE입니다: 무료이며 VS Code와 모든 JetBrains IDE(PyCharm, Rider, CLion, GoLand)에서 Ollama·LM Studio와 함께 작동합니다.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-10-17",
-    "url": "/ko/power-local-llm/best-local-llm-ide-plugins-2026",
+    "url": "/ko/power-local-llm/best-local-llm-ide-plugins",
     "cluster": "power-local-llm"
   },
   {
@@ -26573,7 +26573,7 @@
     "excerpt": "DeepSeek-R1 distilled vs Qwen3 local LLMs: VRAM, vendor-reported MMLU-Redux and MATH-500 scores, and a pick for each hardware tier.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26582,7 +26582,7 @@
     "excerpt": "DeepSeek-R1-Destillate vs. Qwen3 lokal: VRAM, von den Herstellern gemeldete MMLU-Redux- und MATH-500-Werte und eine Wahl je Hardwareklasse.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/de/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/de/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26591,7 +26591,7 @@
     "excerpt": "DeepSeek-R1 distillé ou Qwen3 en local : VRAM, scores MMLU-Redux et MATH-500 publiés par les éditeurs et un choix par niveau de matériel.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/fr/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/fr/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26600,7 +26600,7 @@
     "excerpt": "DeepSeek-R1蒸留版とQwen3のローカル比較：VRAM、開発元公表のMMLU-ReduxとMATH-500、ハードウェア別の選び方。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ja/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/ja/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26609,7 +26609,7 @@
     "excerpt": "DeepSeek-R1蒸馏版与Qwen3本地对比：显存、厂商公布的MMLU-Redux和MATH-500成绩，以及按硬件档位的选择。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/zh/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/zh/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26618,7 +26618,7 @@
     "excerpt": "DeepSeek-R1 destilado frente a Qwen3 en local: VRAM, puntuaciones MMLU-Redux y MATH-500 declaradas por los fabricantes y una elección por nivel de hardware.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/es/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/es/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26627,7 +26627,7 @@
     "excerpt": "DeepSeek-R1 destilado vs Qwen3 local: VRAM, notas MMLU-Redux e MATH-500 divulgadas pelos fabricantes e uma escolha por nível de hardware.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/pt/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/pt/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26636,7 +26636,7 @@
     "excerpt": "DeepSeek-R1 المقطّر مقابل Qwen3 محلياً: VRAM ونتائج MMLU-Redux وMATH-500 المعلنة من المطورين مع خيار لكل فئة عتاد.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ar/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/ar/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26645,7 +26645,7 @@
     "excerpt": "DeepSeek-R1 증류 모델과 Qwen3 로컬 비교: VRAM, 개발사 공개 MMLU-Redux·MATH-500 점수, 하드웨어별 선택.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
-    "url": "/ko/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
+    "url": "/ko/power-local-llm/deepseek-vs-qwen-local-comparison",
     "cluster": "power-local-llm"
   },
   {
@@ -26897,7 +26897,7 @@
     "excerpt": "Run DeepSeek reasoning models offline — no API or Great Firewall dependency at inference time. Which model, how much VRAM, which hardware class, and current DeepSeek API prices to compare against.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26906,7 +26906,7 @@
     "excerpt": "Betreiben Sie DeepSeek-Reasoning-Modelle offline — keine API und keine Great-Firewall-Abhängigkeit bei der Inferenz. Welches Modell, wie viel VRAM, welche Hardware-Klasse und aktuelle DeepSeek-API-Preise zum Vergleich.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/de/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/de/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26915,7 +26915,7 @@
     "excerpt": "Exécutez les modèles de raisonnement DeepSeek hors ligne — sans API ni dépendance au Grand Pare-feu à l'inférence. Quel modèle, combien de VRAM, quelle classe de matériel, et les prix actuels de l'API DeepSeek à comparer.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/fr/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/fr/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26924,7 +26924,7 @@
     "excerpt": "DeepSeekの推論モデルをオフラインで実行。推論時のAPIなし、グレートファイアウォール依存なし。どのモデルを選ぶか、必要なVRAM、ハードウェアクラス、比較対象となる現行のDeepSeek API価格を解説します。",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/ja/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/ja/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26933,7 +26933,7 @@
     "excerpt": "离线运行 DeepSeek 推理模型——推理时无需 API，不依赖防火长城。该选哪个模型、需要多少 VRAM、哪类硬件，以及可供比较的当前 DeepSeek API 价格。",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/zh/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/zh/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26942,7 +26942,7 @@
     "excerpt": "Ejecuta los modelos de razonamiento DeepSeek sin conexión — sin API ni dependencia del Gran Cortafuegos en la inferencia. Qué modelo, cuánta VRAM, qué clase de hardware y los precios actuales de la API de DeepSeek para comparar.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/es/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/es/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26951,7 +26951,7 @@
     "excerpt": "Rode os modelos de raciocínio DeepSeek offline — sem API nem dependência do Grande Firewall na inferência. Qual modelo, quanta VRAM, qual classe de hardware e os preços atuais da API DeepSeek para comparar.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/pt/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/pt/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26960,7 +26960,7 @@
     "excerpt": "شغّل نماذج الاستدلال DeepSeek دون اتصال — بلا API وبلا اعتماد على الجدار الناري العظيم عند الاستدلال. أي نموذج، كم VRAM، أي فئة عتاد، وأسعار API الحالية لـ DeepSeek للمقارنة.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/ar/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/ar/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -26969,7 +26969,7 @@
     "excerpt": "DeepSeek 추론 모델을 오프라인으로 실행 — 추론 시 API와 만리방화벽 의존 없이. 어떤 모델, 얼마의 VRAM, 어떤 하드웨어 등급, 그리고 비교할 현재 DeepSeek API 가격.",
     "publishDate": "2026-06-19",
     "dateModified": "2026-11-22",
-    "url": "/ko/power-local-llm/deepseek-offline-china-self-hosted-2026",
+    "url": "/ko/power-local-llm/deepseek-offline-china-self-hosted",
     "cluster": "power-local-llm"
   },
   {
@@ -141913,8 +141913,8 @@
   },
   {
     "lang": "en",
-    "title": "RTX 3060 12GB for Local LLMs: Is It Still Under $300? (2026)",
-    "excerpt": "A used RTX 3060 12GB sold for $310–350 in the US, above $300. Under that line we dated a new 10GB Arc B570. See price sources and which models fit.",
+    "title": "Best GPU Under $300 for Local LLMs: RTX 2060 12GB vs 3060 (2027)",
+    "excerpt": "Best GPU under $300 for local LLMs: a used RTX 2060 12GB, about $291. Step up to an RTX 3060 12GB, about $357, for 31–35 tok/s on Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/prompt-bites/best-gpu-under-300-local-llm",
@@ -141922,8 +141922,8 @@
   },
   {
     "lang": "de",
-    "title": "RTX 3060 12GB für lokale LLMs: noch unter 300 $? (2026)",
-    "excerpt": "Gebraucht wurde die RTX 3060 12GB in den USA für 310–350 $ verkauft. Unter 300 $ fanden wir datiert die neue Arc B570 10GB. Mit Preisquellen.",
+    "title": "Beste GPU unter 300 $ für lokale LLMs: RTX 2060 12GB oder 3060 (2027)",
+    "excerpt": "Beste GPU unter 300 $ für lokale LLMs: gebrauchte RTX 2060 12GB, rund 291 $. Eine Stufe höher: RTX 3060 12GB, rund 357 $, 31–35 tok/s mit Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/de/prompt-bites/best-gpu-under-300-local-llm",
@@ -141931,8 +141931,8 @@
   },
   {
     "lang": "fr",
-    "title": "RTX 3060 12 Go pour LLM locaux : encore sous 300 $ ? (2026)",
-    "excerpt": "D’occasion, la RTX 3060 12 Go s’est vendue 310–350 $ aux États-Unis. Sous 300 $, nous datons l’Arc B570 10 Go neuve. Prix sourcés et modèles compatibles.",
+    "title": "Meilleur GPU sous 300 $ pour LLM locaux : RTX 2060 12 Go ou 3060 (2027)",
+    "excerpt": "Meilleur GPU sous 300 $ pour LLM locaux : RTX 2060 12 Go d’occasion, environ 291 $. Au-dessus : RTX 3060 12 Go, environ 357 $, 31–35 tok/s en Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/fr/prompt-bites/best-gpu-under-300-local-llm",
@@ -141940,8 +141940,8 @@
   },
   {
     "lang": "ja",
-    "title": "RTX 3060 12GBでローカルLLM：今も300ドル以下で買えるのか（2026年版）",
-    "excerpt": "中古RTX 3060 12GBの米国成約価格は310〜350ドルで300ドル超。300ドル以下では新品Arc B570 10GBを日付付きで確認しました。価格の出典と動くモデルを紹介します。",
+    "title": "300ドル以下のローカルLLM向けGPUはRTX 2060 12GB、次の一枚はRTX 3060（2027年版）",
+    "excerpt": "300ドル以下でローカルLLMを動かすなら中古RTX 2060 12GB（約291ドル）。ワンランク上は約357ドルの中古RTX 3060 12GBで、Qwen3 14Bが31〜35 tok/s。価格の出典と日付も掲載。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/ja/prompt-bites/best-gpu-under-300-local-llm",
@@ -141949,8 +141949,8 @@
   },
   {
     "lang": "zh",
-    "title": "RTX 3060 12GB跑本地LLM：还能在300美元以内买到吗？（2026年）",
-    "excerpt": "二手RTX 3060 12GB在美国的成交价为310–350美元，已超过300美元。300美元以内，我们查到有日期记录的是全新Arc B570 10GB。附价格来源与可运行的模型规模。",
+    "title": "300美元内本地LLM显卡首选RTX 2060 12GB，进阶选RTX 3060（2027年）",
+    "excerpt": "300美元以内跑本地LLM，首选二手RTX 2060 12GB，均价约291美元，配12GB显存和CUDA。进阶可选约357美元的二手RTX 3060 12GB，Qwen3 14B达31–35 tok/s。附价格来源。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/zh/prompt-bites/best-gpu-under-300-local-llm",
@@ -141958,8 +141958,8 @@
   },
   {
     "lang": "es",
-    "title": "RTX 3060 12GB para LLM locales: ¿sigue bajo $300? (2026)",
-    "excerpt": "La RTX 3060 12GB usada se vendió a $310–350 en EE. UU. Por debajo de $300 fechamos la Arc B570 10GB nueva. Consulta fuentes de precio y modelos.",
+    "title": "Mejor GPU bajo $300 para LLM locales: RTX 2060 12GB o 3060 (2027)",
+    "excerpt": "Mejor GPU bajo $300 para LLM locales: una RTX 2060 12GB usada, unos $291. Un paso más: RTX 3060 12GB, unos $357, con 31–35 tok/s en Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/es/prompt-bites/best-gpu-under-300-local-llm",
@@ -141967,8 +141967,8 @@
   },
   {
     "lang": "pt",
-    "title": "RTX 3060 12GB para LLMs locais: ainda abaixo de US$ 300? (2026)",
-    "excerpt": "A RTX 3060 12GB usada foi vendida por US$ 310–350 nos EUA. Abaixo de US$ 300, datamos a Arc B570 10GB nova. Veja fontes de preço e quais modelos cabem.",
+    "title": "Melhor GPU até US$ 300 para LLMs locais: RTX 2060 12GB ou 3060 (2027)",
+    "excerpt": "Melhor GPU até US$ 300 para LLMs locais: uma RTX 2060 12GB usada, cerca de US$ 291. Um degrau acima: RTX 3060 12GB, US$ 357, 31–35 tok/s no Qwen3 14B.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/pt/prompt-bites/best-gpu-under-300-local-llm",
@@ -141976,8 +141976,8 @@
   },
   {
     "lang": "ar",
-    "title": "RTX 3060 12GB للنماذج المحلية: هل ما زالت تحت 300 دولار؟ (2026)",
-    "excerpt": "بيعت RTX 3060 12GB المستعملة بين 310 و350 دولارًا في أمريكا. وتحت 300 دولار وثّقنا بطاقة Arc B570 10GB الجديدة. اطلع على مصادر الأسعار والنماذج المناسبة.",
+    "title": "أفضل بطاقة رسوميات تحت 300 دولار للنماذج المحلية: RTX 2060 12GB أم 3060 (2027)",
+    "excerpt": "أفضل بطاقة رسوميات تحت 300 دولار للنماذج المحلية: RTX 2060 12GB المستعملة بنحو 291 دولارًا. والدرجة الأعلى: RTX 3060 12GB بنحو 357 دولارًا.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/ar/prompt-bites/best-gpu-under-300-local-llm",
@@ -141985,8 +141985,8 @@
   },
   {
     "lang": "ko",
-    "title": "RTX 3060 12GB 로컬 LLM: 아직 300달러 이하입니까? (2026년)",
-    "excerpt": "중고 RTX 3060 12GB의 미국 실거래가는 310~350달러로 300달러를 넘습니다. 300달러 이하에서는 신품 Arc B570 10GB를 날짜와 함께 확인했습니다. 가격 출처와 실행 가능한 모델을 정리합니다.",
+    "title": "300달러 이하 로컬 LLM GPU 추천: RTX 2060 12GB, 한 단계 위는 RTX 3060 (2027년)",
+    "excerpt": "300달러 이하 로컬 LLM GPU는 중고 RTX 2060 12GB(약 291달러)를 추천합니다. 한 단계 위는 약 357달러 RTX 3060 12GB, Qwen3 14B 31~35 tok/s.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-11-28",
     "url": "/ko/prompt-bites/best-gpu-under-300-local-llm",
@@ -143699,7 +143699,7 @@
     "excerpt": "No eGPU works natively on Apple Silicon MacBooks. Options in 2026: TinyGPU (tinygrad only), a Mac mini M5 Pro, or an OCuLink mini PC over LAN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143708,7 +143708,7 @@
     "excerpt": "Keine eGPU läuft nativ am Apple-Silicon-MacBook. Optionen 2026: TinyGPU (nur tinygrad), Mac mini M5 Pro oder ein OCuLink-Mini-PC im LAN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/de/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/de/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143717,7 +143717,7 @@
     "excerpt": "Aucune eGPU ne fonctionne nativement sur un MacBook Apple Silicon. Options 2026 : TinyGPU (tinygrad seul), Mac mini M5 Pro ou mini PC OCuLink en LAN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143726,7 +143726,7 @@
     "excerpt": "Apple Silicon搭載MacBookでeGPUはネイティブ動作しません。2026年の選択肢：TinyGPU（tinygradのみ）、Mac mini M5 Pro、LAN経由のOCuLinkミニPC。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143735,7 +143735,7 @@
     "excerpt": "Apple Silicon MacBook不能原生使用eGPU。2026年可选：TinyGPU（仅tinygrad）、Mac mini M5 Pro，或通过局域网使用OCuLink迷你PC。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143744,7 +143744,7 @@
     "excerpt": "Ninguna eGPU funciona de forma nativa en un MacBook Apple Silicon. Opciones 2026: TinyGPU (solo tinygrad), Mac mini M5 Pro o mini PC OCuLink por LAN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/es/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/es/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143753,7 +143753,7 @@
     "excerpt": "Nenhuma eGPU funciona nativamente em um MacBook Apple Silicon. Opções 2026: TinyGPU (só tinygrad), Mac mini M5 Pro ou mini PC OCuLink via LAN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143762,7 +143762,7 @@
     "excerpt": "لا تعمل أي eGPU أصليًا على MacBook بمعالج Apple Silicon. الخيارات في 2026: TinyGPU (tinygrad فقط) أو Mac mini M5 Pro أو حاسب OCuLink مصغر عبر LAN.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -143771,7 +143771,7 @@
     "excerpt": "Apple Silicon MacBook은 eGPU를 기본 지원하지 않습니다. 2026년 대안: TinyGPU(tinygrad 전용), Mac mini M5 Pro, LAN 연결 OCuLink 미니 PC.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-13",
-    "url": "/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026",
+    "url": "/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm",
     "cluster": "prompt-bites"
   },
   {
@@ -144910,8 +144910,8 @@
   },
   {
     "lang": "en",
-    "title": "Best Intel Arc GPU for Local LLMs?",
-    "excerpt": "Our Intel Arc pick for local LLMs is the B580 12GB, but we found no current price under $300. See Arc B570 and A770 prices and the software setup.",
+    "title": "Best Intel Arc GPU for Local LLMs: Arc B580 12GB",
+    "excerpt": "The best Intel Arc GPU for local LLMs is the B580 12GB: from $379.99 new on 1 January 2027, about 70 tok/s on a 7B model. B570 and A770 compared.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144919,8 +144919,8 @@
   },
   {
     "lang": "de",
-    "title": "Die beste Intel-Arc-GPU für lokale LLMs?",
-    "excerpt": "Unsere Intel-Arc-Wahl für lokale LLMs ist die B580 12GB, doch aktuell fanden wir keinen Preis unter 300 $. Arc-B570- und A770-Preise plus Software.",
+    "title": "Die beste Intel-Arc-GPU für lokale LLMs: Arc B580 12GB",
+    "excerpt": "Beste Intel-Arc-GPU für lokale LLMs: die B580 12GB, am 1. Januar 2027 neu ab 379,99 $, etwa 70 Token/s mit einem 7B-Modell. B570 und A770 im Vergleich.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/de/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144928,8 +144928,8 @@
   },
   {
     "lang": "fr",
-    "title": "Meilleur GPU Intel Arc pour les LLM locaux ?",
-    "excerpt": "Notre choix Intel Arc pour les LLM locaux est la B580 12 Go, mais aucun prix actuel sous 300 $. Prix des Arc B570 et A770, et configuration logicielle.",
+    "title": "Meilleur GPU Intel Arc pour les LLM locaux : Arc B580 12 Go",
+    "excerpt": "Le meilleur GPU Intel Arc pour les LLM locaux est la B580 12 Go : dès 379,99 $ neuve au 1er janvier 2027, environ 70 tokens/s sur un modèle 7B.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/fr/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144937,8 +144937,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルLLMに最適なIntel Arc GPUは?",
-    "excerpt": "ローカルLLM向けのIntel Arcは当サイトではB580 12GBを選びますが、現在300ドル未満の価格は未確認です。B570・A770の価格とOllama、llama.cppの設定を解説します。",
+    "title": "ローカルLLMに最適なIntel Arc GPUはArc B580 12GB",
+    "excerpt": "ローカルLLMに最適なIntel Arc GPUはB580 12GB。2027年1月1日時点で新品379.99ドルから、7Bモデルで約70 tok/s。B570・A770と比較します。",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/ja/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144946,8 +144946,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地 LLM 的最佳 Intel Arc GPU 是什么？",
-    "excerpt": "跑本地LLM的Intel Arc我们选B580 12GB，但当前没查到低于300美元的价格。附Arc B570、A770价格，以及Ollama和llama.cpp的软件配置要点。",
+    "title": "本地 LLM 的最佳 Intel Arc GPU：Arc B580 12GB",
+    "excerpt": "本地LLM最佳Intel Arc显卡是B580 12GB：2027年1月1日全新起价379.99美元，7B模型约70 tok/s。附与B570、A770的价格和速度对比。",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/zh/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144955,8 +144955,8 @@
   },
   {
     "lang": "es",
-    "title": "¿Cuál es la Mejor GPU Intel Arc para LLMs Locales?",
-    "excerpt": "Nuestra Intel Arc para LLM locales es la B580 12GB, pero no hallamos precio actual bajo $300. Precios de la Arc B570 y A770, y configuración del software.",
+    "title": "La mejor GPU Intel Arc para LLMs locales: Arc B580 12GB",
+    "excerpt": "La mejor GPU Intel Arc para LLM locales es la B580 12GB: desde $379.99 nueva el 1 de enero de 2027 y unos 70 tok/s con un modelo 7B. Frente a B570 y A770.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/es/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144964,8 +144964,8 @@
   },
   {
     "lang": "pt",
-    "title": "Qual a Melhor GPU Intel Arc para LLMs Locais?",
-    "excerpt": "Nossa Intel Arc para LLMs locais é a B580 12GB, mas não achamos preço atual abaixo de US$ 300. Preços da Arc B570 e A770 e a configuração do software.",
+    "title": "Melhor GPU Intel Arc para LLMs locais: Arc B580 12GB",
+    "excerpt": "A melhor GPU Intel Arc para LLMs locais é a B580 12GB: nova a partir de US$ 379,99 em 1º de janeiro de 2027 e cerca de 70 tok/s num modelo 7B.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/pt/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144973,8 +144973,8 @@
   },
   {
     "lang": "ar",
-    "title": "أفضل بطاقة Intel Arc لتشغيل LLM محليًا؟",
-    "excerpt": "اختيارنا من Intel Arc للنماذج المحلية هو B580 12GB، لكن لم نجد له سعرًا حاليًا تحت 300 دولار. أسعار B570 وA770 وإعداد البرمجيات.",
+    "title": "أفضل بطاقة Intel Arc لتشغيل LLM محليًا: Arc B580 12GB",
+    "excerpt": "أفضل بطاقة Intel Arc للنماذج المحلية هي B580 12GB: جديدة من 379.99 دولارًا في 1 يناير 2027 ونحو 70 توكن/ث مع نموذج 7B. مقارنة مع B570 وA770.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/ar/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -144982,8 +144982,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 LLM에 최적의 Intel Arc GPU는?",
-    "excerpt": "로컬 LLM용 Intel Arc는 B580 12GB를 고르지만, 현재 300달러 미만 가격은 확인하지 못했습니다. Arc B570·A770 가격과 소프트웨어 설정을 정리합니다.",
+    "title": "로컬 LLM에 최적의 Intel Arc GPU는 Arc B580 12GB",
+    "excerpt": "로컬 LLM에 최적의 Intel Arc GPU는 B580 12GB입니다. 2027년 1월 1일 기준 신품 379.99달러부터, 7B 모델에서 약 70 tok/s. B570·A770 비교.",
     "publishDate": "2026-07-14",
     "dateModified": "2026-11-28",
     "url": "/ko/prompt-bites/best-intel-arc-gpu-local-llm",
@@ -149693,7 +149693,7 @@
     "excerpt": "The best balcony solar kits for 2026, compared on price, local-control support, and current US state availability — dated pricing and legal restrictions.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149702,7 +149702,7 @@
     "excerpt": "Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Lesedatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/de/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/de/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149711,7 +149711,7 @@
     "excerpt": "Kits solaires de balcon aux États-Unis en 2026 : comparatif des prix datés, du contrôle local, du stockage et de la disponibilité selon chaque État.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/fr/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/fr/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149720,7 +149720,7 @@
     "excerpt": "2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/ja/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/ja/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149729,7 +149729,7 @@
     "excerpt": "对比2026年美国市场的阳台光伏套装:附读取日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/zh/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/zh/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149738,7 +149738,7 @@
     "excerpt": "Kit solar de balcón en EE. UU. (2026): comparativa de kits enchufables por precio con fecha de lectura, control local, batería y disponibilidad por estado.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/es/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/es/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149747,7 +149747,7 @@
     "excerpt": "Kits solares de varanda nos EUA em 2026: compare preços com data de leitura, controle local, opções com bateria e disponibilidade em cada estado.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/pt/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/pt/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149756,7 +149756,7 @@
     "excerpt": "قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار مؤرخة، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/ar/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/ar/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -149765,7 +149765,7 @@
     "excerpt": "2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다.",
     "publishDate": "2026-07-02",
     "dateModified": "2026-12-23",
-    "url": "/ko/balcony-solar/best-balcony-solar-kits-2026",
+    "url": "/ko/balcony-solar/best-balcony-solar-kits",
     "cluster": "balcony-solar"
   },
   {
@@ -157307,7 +157307,7 @@
     "excerpt": "IKEA's 2026 Matter-over-Thread range: the DIRIGERA hub ($139.99), which sensors need a Thread border router, and what IKEA doesn't sell (cameras, thermostats).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157316,7 +157316,7 @@
     "excerpt": "IKEAs Matter-über-Thread-Sortiment 2026: der DIRIGERA-Hub ($139.99), welche Sensoren einen Thread Border Router brauchen und was IKEA nicht verkauft (Kameras, Thermostate).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/de/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/de/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157325,7 +157325,7 @@
     "excerpt": "La gamme Matter over Thread d'IKEA en 2026 : le hub DIRIGERA (139,99 $), quels capteurs exigent un routeur frontière Thread et ce qu'IKEA ne vend pas (caméras, thermostats).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/fr/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/fr/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157334,7 +157334,7 @@
     "excerpt": "IKEAの2026年Matter over Threadラインナップ：DIRIGERAハブ（$139.99）、Threadボーダールーターが必要なセンサー、IKEAが販売していない製品（カメラ、サーモスタット）。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/ja/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/ja/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157343,7 +157343,7 @@
     "excerpt": "宜家2026年Matter over Thread产品线：DIRIGERA中枢（$139.99）、哪些传感器需要Thread边界路由器，以及宜家不销售的产品（摄像头、温控器）。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/zh/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/zh/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157352,7 +157352,7 @@
     "excerpt": "La gama Matter sobre Thread de IKEA en 2026: el hub DIRIGERA ($139.99), qué sensores necesitan un border router Thread y qué no vende IKEA (cámaras, termostatos).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/es/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/es/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157361,7 +157361,7 @@
     "excerpt": "A linha Matter sobre Thread da IKEA em 2026: o hub DIRIGERA ($139.99), quais sensores exigem um border router Thread e o que a IKEA não vende (câmeras, termostatos).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/pt/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/pt/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157370,7 +157370,7 @@
     "excerpt": "تشكيلة IKEA من Matter عبر Thread في 2026: محور DIRIGERA (139.99 دولارًا)، والحساسات التي تحتاج إلى Thread Border Router، وما لا تبيعه IKEA (الكاميرات، منظمات الحرارة).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/ar/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/ar/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157379,7 +157379,7 @@
     "excerpt": "IKEA의 2026년 Matter over Thread 라인업: DIRIGERA 허브($139.99), Thread 보더 라우터가 필요한 센서, IKEA가 판매하지 않는 제품(카메라, 온도조절기).",
     "publishDate": "2026-07-16",
     "dateModified": "2026-10-18",
-    "url": "/ko/smart-home/ikea-matter-ecosystem-guide-2027",
+    "url": "/ko/smart-home/ikea-matter-ecosystem-guide",
     "cluster": "smart-home"
   },
   {
@@ -157793,7 +157793,7 @@
     "excerpt": "Best local security cameras 2026 for Home Assistant and Frigate: Reolink, Amcrest, UniFi Protect, Eufy, Aqara G5 Pro compared on RTSP/ONVIF, local storage, and subscription — no cloud lock-in required.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-10",
-    "url": "/smart-home/best-local-security-cameras-2027",
+    "url": "/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157802,7 +157802,7 @@
     "excerpt": "Beste lokale Sicherheitskameras 2026 für Home Assistant und Frigate: Reolink, Amcrest, UniFi Protect, Eufy, Aqara G5 Pro im Vergleich bei RTSP/ONVIF, lokalem Speicher und Abo-Pflicht.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/de/smart-home/best-local-security-cameras-2027",
+    "url": "/de/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157811,7 +157811,7 @@
     "excerpt": "Meilleures caméras de sécurité locales 2026 pour Home Assistant et Frigate : Reolink, Amcrest, UniFi Protect, Eufy, Aqara G5 Pro comparés sur RTSP/ONVIF, stockage local et abonnement.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/fr/smart-home/best-local-security-cameras-2027",
+    "url": "/fr/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157820,7 +157820,7 @@
     "excerpt": "Home AssistantとFrigate向けベストなローカル防犯カメラ2026:Reolink、Amcrest、UniFi Protect、Eufy、Aqara G5 ProをRTSP/ONVIF、ローカルストレージ、サブスクリプションで比較。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/ja/smart-home/best-local-security-cameras-2027",
+    "url": "/ja/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157829,7 +157829,7 @@
     "excerpt": "2026年适合 Home Assistant 与 Frigate 的最佳本地安防摄像头:Reolink、Amcrest、UniFi Protect、Eufy、Aqara G5 Pro 在 RTSP/ONVIF、本地存储与订阅要求上的对比。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/zh/smart-home/best-local-security-cameras-2027",
+    "url": "/zh/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157838,7 +157838,7 @@
     "excerpt": "Mejores cámaras de seguridad locales 2026 para Home Assistant y Frigate: Reolink, Amcrest, UniFi Protect, Eufy y Aqara G5 Pro comparadas en RTSP/ONVIF, almacenamiento local y suscripción.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/es/smart-home/best-local-security-cameras-2027",
+    "url": "/es/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157847,7 +157847,7 @@
     "excerpt": "Melhores câmeras de segurança locais 2026 para Home Assistant e Frigate: Reolink, Amcrest, UniFi Protect, Eufy e Aqara G5 Pro comparadas em RTSP/ONVIF, armazenamento local e assinatura.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/pt/smart-home/best-local-security-cameras-2027",
+    "url": "/pt/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157856,7 +157856,7 @@
     "excerpt": "أفضل كاميرات الأمان المحلية 2026 لـ Home Assistant وFrigate: مقارنة Reolink وAmcrest وUniFi Protect وEufy وAqara G5 Pro من حيث RTSP/ONVIF والتخزين المحلي ومتطلبات الاشتراك.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/ar/smart-home/best-local-security-cameras-2027",
+    "url": "/ar/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -157865,7 +157865,7 @@
     "excerpt": "Home Assistant와 Frigate를 위한 2026년 최고의 로컬 보안 카메라: Reolink, Amcrest, UniFi Protect, Eufy, Aqara G5 Pro를 RTSP/ONVIF, 로컬 저장소, 구독 요건으로 비교.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-07-16",
-    "url": "/ko/smart-home/best-local-security-cameras-2027",
+    "url": "/ko/smart-home/best-local-security-cameras",
     "cluster": "smart-home"
   },
   {
@@ -158036,7 +158036,7 @@
     "excerpt": "Best Zigbee and Thread USB dongles for Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE coordinators, current prices, and which one to buy.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158045,7 +158045,7 @@
     "excerpt": "Die besten Zigbee- und Thread-USB-Dongles für Home Assistant (2026): ZBT-2 vs. SONOFF vs. ConBee III vs. Ethernet/PoE-Koordinatoren, aktuelle Preise und Kaufempfehlung.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/de/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/de/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158054,7 +158054,7 @@
     "excerpt": "Meilleurs dongles USB Zigbee et Thread pour Home Assistant (2026) : ZBT-2 vs SONOFF vs ConBee III vs coordinateurs Ethernet/PoE, prix actuels et lequel acheter.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/fr/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/fr/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158063,7 +158063,7 @@
     "excerpt": "Home Assistant向け最良のZigbee・Thread USBドングル(2026年版):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoEコーディネーター比較、現在の価格とおすすめ。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/ja/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/ja/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158072,7 +158072,7 @@
     "excerpt": "Home Assistant最佳Zigbee与Thread USB加密狗(2026年):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE协调器对比,当前价格与购买建议。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/zh/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/zh/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158081,7 +158081,7 @@
     "excerpt": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordinadores Ethernet/PoE, precios actuales y cuál comprar.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/es/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/es/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158090,7 +158090,7 @@
     "excerpt": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordenadores Ethernet/PoE, preços atuais e qual comprar.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/pt/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/pt/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158099,7 +158099,7 @@
     "excerpt": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026): مقارنة ZBT-2 مقابل SONOFF مقابل ConBee III مقابل منسقات Ethernet/PoE، الأسعار الحالية وما الذي يجب شراؤه.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/ar/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/ar/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158108,7 +158108,7 @@
     "excerpt": "Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글(2026년): ZBT-2 대 SONOFF 대 ConBee III 대 Ethernet/PoE 코디네이터 비교, 현재 가격 및 구매 추천.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-24",
-    "url": "/ko/smart-home/best-zigbee-thread-dongles-2027",
+    "url": "/ko/smart-home/best-zigbee-thread-dongles",
     "cluster": "smart-home"
   },
   {
@@ -158117,7 +158117,7 @@
     "excerpt": "Best smart home hub for local control in 2026: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (and Homey Pro alternatives) vs Aqara M3 vs IKEA DIRIGERA — prices, protocols, Japan notes.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/smart-home/best-smart-home-hubs-2027",
+    "url": "/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158126,7 +158126,7 @@
     "excerpt": "Der beste Smart-Home-Hub für lokale Steuerung 2026: Home Assistant Green vs. Hubitat C-8 Pro vs. Homey Pro (und Homey-Pro-Alternativen) vs. Aqara M3 vs. IKEA DIRIGERA — Preise, Protokolle, Hinweise für Japan.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/de/smart-home/best-smart-home-hubs-2027",
+    "url": "/de/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158135,7 +158135,7 @@
     "excerpt": "Meilleur hub domotique pour le contrôle local en 2026 : Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (et alternatives à Homey Pro) vs Aqara M3 vs IKEA DIRIGERA — prix, protocoles, notes Japon.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/fr/smart-home/best-smart-home-hubs-2027",
+    "url": "/fr/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158144,7 +158144,7 @@
     "excerpt": "2026年ローカル制御向けベストスマートホームハブ：Home Assistant Green対Hubitat C-8 Pro対Homey Pro（代替機種も）対Aqara M3対IKEA DIRIGERA — 価格、対応プロトコル、日本向けの注意点。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/ja/smart-home/best-smart-home-hubs-2027",
+    "url": "/ja/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158153,7 +158153,7 @@
     "excerpt": "2026年本地控制最佳智能家居中枢：Home Assistant Green对比Hubitat C-8 Pro对比Homey Pro（含Homey Pro替代方案）对比Aqara M3对比IKEA DIRIGERA——价格、协议与日本使用说明。",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/zh/smart-home/best-smart-home-hubs-2027",
+    "url": "/zh/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158162,7 +158162,7 @@
     "excerpt": "El mejor hub domótico para control local en 2026: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (y alternativas a Homey Pro) vs Aqara M3 vs IKEA DIRIGERA — precios, protocolos y notas sobre Japón.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/es/smart-home/best-smart-home-hubs-2027",
+    "url": "/es/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158171,7 +158171,7 @@
     "excerpt": "Melhor hub de casa inteligente para controle local em 2026: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro (e alternativas ao Homey Pro) vs Aqara M3 vs IKEA DIRIGERA — preços, protocolos, notas sobre o Japão.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/pt/smart-home/best-smart-home-hubs-2027",
+    "url": "/pt/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158180,7 +158180,7 @@
     "excerpt": "أفضل محور منزل ذكي للتحكم المحلي في ⁨2026⁩: Home Assistant Green مقابل Hubitat C-8 Pro مقابل Homey Pro (وبدائله) مقابل Aqara M3 مقابل IKEA DIRIGERA — الأسعار والبروتوكولات وملاحظات اليابان.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/ar/smart-home/best-smart-home-hubs-2027",
+    "url": "/ar/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {
@@ -158189,7 +158189,7 @@
     "excerpt": "2026년 로컬 제어를 위한 최고의 스마트홈 허브: Home Assistant Green vs Hubitat C-8 Pro vs Homey Pro(및 Homey Pro 대안) vs Aqara M3 vs IKEA DIRIGERA — 가격, 프로토콜, 일본 참고 사항.",
     "publishDate": "2026-07-16",
     "dateModified": "2026-12-11",
-    "url": "/ko/smart-home/best-smart-home-hubs-2027",
+    "url": "/ko/smart-home/best-smart-home-hubs",
     "cluster": "smart-home"
   },
   {

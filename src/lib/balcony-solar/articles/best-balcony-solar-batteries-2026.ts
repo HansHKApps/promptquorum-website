@@ -97,7 +97,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'How PromptQuorum Compared Them',
         content: [
-          '**PromptQuorum read each vendor\'s own page on 23 December 2026 and compared four things: whether the product is on sale in the US, the listed price and store, the vendor-stated capacity and the local control the vendor documents.** PromptQuorum did not test any of these batteries; where a statement comes from a review, the text names it. The order of the sections reflects PromptQuorum\'s assessment of what US buyers ask first (stock and price), not a performance ranking. For complete kits see [Best Balcony Solar Kits](/balcony-solar/best-balcony-solar-kits-2026); for a brand-by-brand local-control view see [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
+          '**PromptQuorum read each vendor\'s own page on 23 December 2026 and compared four things: whether the product is on sale in the US, the listed price and store, the vendor-stated capacity and the local control the vendor documents.** PromptQuorum did not test any of these batteries; where a statement comes from a review, the text names it. The order of the sections reflects PromptQuorum\'s assessment of what US buyers ask first (stock and price), not a performance ranking. For complete kits see [Best Balcony Solar Kits](/balcony-solar/best-balcony-solar-kits); for a brand-by-brand local-control view see [EcoFlow vs. Anker vs. Zendure](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
         ],
       },
       bestOverall: {
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'Cómo los comparó PromptQuorum',
         content: [
-          '**PromptQuorum leyó la página de cada fabricante el 23 de diciembre de 2026 y comparó cuatro cosas: si el producto se vende en EE. UU., el precio publicado y la tienda, la capacidad indicada por el fabricante y el control local que documenta.** PromptQuorum no probó ninguna de estas baterías; cuando una afirmación procede de una reseña, el texto la nombra. El orden de las secciones refleja la valoración de PromptQuorum sobre lo que los compradores de EE. UU. preguntan primero (stock y precio), no una clasificación de rendimiento. Para kits completos consulta [Los Mejores Kits Solares de Balcón (2026)](/es/balcony-solar/best-balcony-solar-kits-2026); para una vista del control local marca por marca consulta [EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
+          '**PromptQuorum leyó la página de cada fabricante el 23 de diciembre de 2026 y comparó cuatro cosas: si el producto se vende en EE. UU., el precio publicado y la tienda, la capacidad indicada por el fabricante y el control local que documenta.** PromptQuorum no probó ninguna de estas baterías; cuando una afirmación procede de una reseña, el texto la nombra. El orden de las secciones refleja la valoración de PromptQuorum sobre lo que los compradores de EE. UU. preguntan primero (stock y precio), no una clasificación de rendimiento. Para kits completos consulta [Los Mejores Kits Solares de Balcón (2026)](/es/balcony-solar/best-balcony-solar-kits); para una vista del control local marca por marca consulta [EcoFlow vs. Anker vs. Zendure](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
         ],
       },
       bestOverall: {
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'Como a PromptQuorum comparou',
         content: [
-          '**A PromptQuorum leu a página de cada fabricante em 23 de dezembro de 2026 e comparou quatro pontos: se o produto é vendido nos EUA, o preço listado e a loja, a capacidade informada pelo fabricante e o controle local que ele documenta.** A PromptQuorum não testou nenhuma destas baterias; quando uma afirmação vem de uma análise, o texto a nomeia. A ordem das seções reflete a avaliação da PromptQuorum sobre o que os compradores nos EUA perguntam primeiro (estoque e preço), não um ranking de desempenho. Para kits completos veja [Os Melhores Kits de Energia Solar para Varanda (2026)](/pt/balcony-solar/best-balcony-solar-kits-2026); para uma visão do controle local marca por marca veja [EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
+          '**A PromptQuorum leu a página de cada fabricante em 23 de dezembro de 2026 e comparou quatro pontos: se o produto é vendido nos EUA, o preço listado e a loja, a capacidade informada pelo fabricante e o controle local que ele documenta.** A PromptQuorum não testou nenhuma destas baterias; quando uma afirmação vem de uma análise, o texto a nomeia. A ordem das seções reflete a avaliação da PromptQuorum sobre o que os compradores nos EUA perguntam primeiro (estoque e preço), não um ranking de desempenho. Para kits completos veja [Os Melhores Kits de Energia Solar para Varanda (2026)](/pt/balcony-solar/best-balcony-solar-kits); para uma visão do controle local marca por marca veja [EcoFlow vs. Anker vs. Zendure](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
         ],
       },
       bestOverall: {
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'كيف أجرت PromptQuorum المقارنة',
         content: [
-          '**قرأت PromptQuorum صفحة كل شركة مصنِّعة في 23 ديسمبر 2026 وقارنت أربعة أمور: هل يُباع المنتج في الولايات المتحدة، والسعر المعروض والمتجر، والسعة التي تذكرها الشركة، والتحكم المحلي الذي توثّقه.** لم تختبر PromptQuorum أيًّا من هذه البطاريات؛ وحين يأتي بيان من مراجعة يسمّيها النص. ويعكس ترتيب الأقسام تقدير PromptQuorum لما يسأل عنه المشترون الأمريكيون أولًا (المخزون والسعر)، وليس ترتيبًا للأداء. للحزم الكاملة راجع [أفضل أطقم الطاقة الشمسية للشرفة (2026)](/ar/balcony-solar/best-balcony-solar-kits-2026)؛ ولعرض التحكم المحلي علامةً علامةً راجع [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
+          '**قرأت PromptQuorum صفحة كل شركة مصنِّعة في 23 ديسمبر 2026 وقارنت أربعة أمور: هل يُباع المنتج في الولايات المتحدة، والسعر المعروض والمتجر، والسعة التي تذكرها الشركة، والتحكم المحلي الذي توثّقه.** لم تختبر PromptQuorum أيًّا من هذه البطاريات؛ وحين يأتي بيان من مراجعة يسمّيها النص. ويعكس ترتيب الأقسام تقدير PromptQuorum لما يسأل عنه المشترون الأمريكيون أولًا (المخزون والسعر)، وليس ترتيبًا للأداء. للحزم الكاملة راجع [أفضل أطقم الطاقة الشمسية للشرفة (2026)](/ar/balcony-solar/best-balcony-solar-kits)؛ ولعرض التحكم المحلي علامةً علامةً راجع [EcoFlow مقابل Anker مقابل Zendure](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
         ],
       },
       bestOverall: {
@@ -971,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'PromptQuorumの比較方法',
         content: [
-          '**PromptQuorumは2026年12月23日に各メーカー自身のページを読み、4点を比較しました。米国で販売されているか、掲載価格と販売ストア、メーカー記載の容量、メーカーが記載するローカル制御です。** PromptQuorumはこれらのバッテリーを試験していません。レビューに由来する記述は、本文で出典を示しています。セクションの順序は、米国の購入者が最初に知りたい点（在庫と価格）についてのPromptQuorumの判断であり、性能の順位ではありません。完成したキットは[おすすめバルコニーソーラーキット完全比較](/ja/balcony-solar/best-balcony-solar-kits-2026)、ブランド別のローカル制御は[EcoFlow vs. Anker vs. Zendure](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)を参照してください。',
+          '**PromptQuorumは2026年12月23日に各メーカー自身のページを読み、4点を比較しました。米国で販売されているか、掲載価格と販売ストア、メーカー記載の容量、メーカーが記載するローカル制御です。** PromptQuorumはこれらのバッテリーを試験していません。レビューに由来する記述は、本文で出典を示しています。セクションの順序は、米国の購入者が最初に知りたい点（在庫と価格）についてのPromptQuorumの判断であり、性能の順位ではありません。完成したキットは[おすすめバルコニーソーラーキット完全比較](/ja/balcony-solar/best-balcony-solar-kits)、ブランド別のローカル制御は[EcoFlow vs. Anker vs. Zendure](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)を参照してください。',
         ],
       },
       bestOverall: {
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'PromptQuorum 的对比方式',
         content: [
-          '**PromptQuorum 于2026年12月23日阅读了各厂商自己的页面，并比较四点：产品是否在美国销售、标价与商店、厂商给出的容量，以及厂商文档中说明的本地控制。** PromptQuorum 没有测试这些电池；某项说法来自评测时，正文会注明。各部分的顺序反映 PromptQuorum 对美国买家最先关心的问题（库存和价格）的判断，而不是性能排名。完整套装请参见[2026年最佳阳台光伏套装](/zh/balcony-solar/best-balcony-solar-kits-2026)；按品牌查看本地控制请参见[EcoFlow vs. Anker vs. Zendure](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)。',
+          '**PromptQuorum 于2026年12月23日阅读了各厂商自己的页面，并比较四点：产品是否在美国销售、标价与商店、厂商给出的容量，以及厂商文档中说明的本地控制。** PromptQuorum 没有测试这些电池；某项说法来自评测时，正文会注明。各部分的顺序反映 PromptQuorum 对美国买家最先关心的问题（库存和价格）的判断，而不是性能排名。完整套装请参见[2026年最佳阳台光伏套装](/zh/balcony-solar/best-balcony-solar-kits)；按品牌查看本地控制请参见[EcoFlow vs. Anker vs. Zendure](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)。',
         ],
       },
       bestOverall: {
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'Comment PromptQuorum a comparé',
         content: [
-          '**PromptQuorum a lu la page de chaque fabricant le 23 décembre 2026 et comparé quatre points : si le produit est vendu aux États-Unis, le prix affiché et la boutique, la capacité indiquée par le fabricant et le contrôle local qu\'il documente.** PromptQuorum n\'a testé aucune de ces batteries ; lorsqu\'une affirmation vient d\'un test, le texte le nomme. L\'ordre des sections reflète l\'appréciation de PromptQuorum sur ce que les acheteurs américains demandent d\'abord (stock et prix), pas un classement de performance. Pour les kits complets, voir [Meilleurs kits solaires de balcon (2026)](/fr/balcony-solar/best-balcony-solar-kits-2026) ; pour le contrôle local marque par marque, voir [EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
+          '**PromptQuorum a lu la page de chaque fabricant le 23 décembre 2026 et comparé quatre points : si le produit est vendu aux États-Unis, le prix affiché et la boutique, la capacité indiquée par le fabricant et le contrôle local qu\'il documente.** PromptQuorum n\'a testé aucune de ces batteries ; lorsqu\'une affirmation vient d\'un test, le texte le nomme. L\'ordre des sections reflète l\'appréciation de PromptQuorum sur ce que les acheteurs américains demandent d\'abord (stock et prix), pas un classement de performance. Pour les kits complets, voir [Meilleurs kits solaires de balcon (2026)](/fr/balcony-solar/best-balcony-solar-kits) ; pour le contrôle local marque par marque, voir [EcoFlow vs. Anker vs. Zendure](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
         ],
       },
       bestOverall: {
@@ -1629,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'PromptQuorum의 비교 방식',
         content: [
-          '**PromptQuorum은 2026년 12월 23일에 각 제조사의 자체 페이지를 읽고 네 가지를 비교했습니다. 미국에서 판매되는지, 표시 가격과 판매처, 제조사가 밝힌 용량, 제조사가 문서로 밝힌 로컬 제어입니다.** PromptQuorum은 이 배터리들을 테스트하지 않았으며, 리뷰에서 나온 내용은 본문에 출처를 밝혔습니다. 섹션 순서는 미국 구매자가 가장 먼저 묻는 사항(재고와 가격)에 대한 PromptQuorum의 판단일 뿐 성능 순위가 아닙니다. 완제품 키트는 [2026년 최고의 발코니 태양광 키트](/ko/balcony-solar/best-balcony-solar-kits-2026), 브랜드별 로컬 제어는 [EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)를 참고하십시오.',
+          '**PromptQuorum은 2026년 12월 23일에 각 제조사의 자체 페이지를 읽고 네 가지를 비교했습니다. 미국에서 판매되는지, 표시 가격과 판매처, 제조사가 밝힌 용량, 제조사가 문서로 밝힌 로컬 제어입니다.** PromptQuorum은 이 배터리들을 테스트하지 않았으며, 리뷰에서 나온 내용은 본문에 출처를 밝혔습니다. 섹션 순서는 미국 구매자가 가장 먼저 묻는 사항(재고와 가격)에 대한 PromptQuorum의 판단일 뿐 성능 순위가 아닙니다. 완제품 키트는 [2026년 최고의 발코니 태양광 키트](/ko/balcony-solar/best-balcony-solar-kits), 브랜드별 로컬 제어는 [EcoFlow vs. Anker vs. Zendure](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar)를 참고하십시오.',
         ],
       },
       bestOverall: {
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-chose',
         title: 'So hat PromptQuorum verglichen',
         content: [
-          '**PromptQuorum hat die Seite jedes Herstellers am 23. Dezember 2026 gelesen und vier Punkte verglichen: ob das Produkt in den USA verkauft wird, den gelisteten Preis samt Shop, die vom Hersteller genannte Kapazität und die lokale Steuerung, die der Hersteller dokumentiert.** PromptQuorum hat keinen dieser Speicher getestet; stammt eine Aussage aus einem Test, nennt der Text ihn. Die Reihenfolge der Abschnitte entspricht der Einschätzung von PromptQuorum, was US-Käufer zuerst fragen (Bestand und Preis), nicht einer Leistungsrangfolge. Komplette Sets finden Sie in [Beste Balkonkraftwerk Sets (2026)](/de/balcony-solar/best-balcony-solar-kits-2026); die lokale Steuerung Marke für Marke in [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
+          '**PromptQuorum hat die Seite jedes Herstellers am 23. Dezember 2026 gelesen und vier Punkte verglichen: ob das Produkt in den USA verkauft wird, den gelisteten Preis samt Shop, die vom Hersteller genannte Kapazität und die lokale Steuerung, die der Hersteller dokumentiert.** PromptQuorum hat keinen dieser Speicher getestet; stammt eine Aussage aus einem Test, nennt der Text ihn. Die Reihenfolge der Abschnitte entspricht der Einschätzung von PromptQuorum, was US-Käufer zuerst fragen (Bestand und Preis), nicht einer Leistungsrangfolge. Komplette Sets finden Sie in [Beste Balkonkraftwerk Sets (2026)](/de/balcony-solar/best-balcony-solar-kits); die lokale Steuerung Marke für Marke in [EcoFlow vs. Anker vs. Zendure](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar).',
         ],
       },
       bestOverall: {

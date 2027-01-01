@@ -1,6 +1,6 @@
 {
   "_comment": "Two videos per page (PromptQuorum channel). IDs, uploadDate (ISO) and durationSeconds come from YouTube Studio once published. scripts/validate-page-videos.mjs fails the build while any is empty. placement = article section key AFTER which the full video renders (2-min video is always afterIntro). Titles stay English like the videos.",
-  "best-mac-for-local-ai-2026": {
+  "best-mac-for-local-ai": {
     "embedShort": {"id": "6x95XaV99wo", "title": "Best Mac for local AI: Mac mini M5 Pro in 30 seconds", "durationSeconds": 26},
     "twoMin": {
       "id": "X9twb7tz1Ko",
@@ -54,7 +54,7 @@
       "placement": "mistakes"
     }
   },
-  "best-zigbee-thread-dongles-2027": {
+  "best-zigbee-thread-dongles": {
     "twoMin": {
       "id": "TkNNruAsXtg",
       "title": "Best Zigbee and Thread dongles for Home Assistant: the 2-minute summary",
@@ -508,7 +508,7 @@
       {"id": "r5ppfYLpFQM", "durationSeconds": 30, "title": "AUTOMATIC1111 in 30 seconds: what to know before you try it #Shorts"}
     ]
   },
-  "best-local-llm-ide-plugins-2026": {
+  "best-local-llm-ide-plugins": {
     "twoMin": {"id": "wdjkXwSkoT0", "title": "Best local LLM IDE plugins in two minutes", "description": "A two-minute summary of the best local LLM IDE plugins.", "uploadDate": "2026-12-13", "durationSeconds": 90},
     "full": {"id": "Fab9TSuDc6k", "title": "Best local LLM IDE plugins: the complete guide", "description": "A complete guide to the best local LLM IDE plugins.", "uploadDate": "2026-12-13", "durationSeconds": 125, "placement": "finalRecommendations"},
     "shorts": [

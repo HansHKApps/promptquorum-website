@@ -58,7 +58,7 @@ const LONG_TAIL_ID = 'long-tail'
 
 // Slugs behind the four "Start here" cards (one per common reader goal).
 const START_SLUGS = {
-  kits: 'best-balcony-solar-kits-2026',
+  kits: 'best-balcony-solar-kits',
   rules: 'balkonkraftwerk-germany-rules',
   noCloud: 'home-assistant-balcony-solar-no-cloud',
   payback: 'balcony-solar-payback-worth-it',

@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '#2 Gemma 4 26B-A4B -- Best for Reasoning Tasks',
           content: [
             '**Gemma 4 26B-A4B is the best local model for reasoning-heavy tasks in 2026.** It scores 88.3% on AIME 2026 — a competition-math benchmark — while using a Mixture-of-Experts design that activates only ~4B parameters per token, generating at close to 4B-model speed despite loading all 26B parameters into memory.',
-            'The Ollama download is 16–19 GB (Ollama does not state the quantization of the default tag), so plan for about that much RAM plus headroom for context; it fits on a single RTX 4090 or a 32 GB+ Mac (about 8 GB of unified memory stays with macOS). Because it is a MoE model, Ollama still loads every expert into memory before inference starts, so the RAM requirement matches a 26B dense model even though only ~4B parameters compute per token. See [DeepSeek vs Qwen Coding Comparison](/power-local-llm/deepseek-vs-qwen-coding-local-2026) for benchmark comparisons against other reasoning-focused picks.',
+            'The Ollama download is 16–19 GB (Ollama does not state the quantization of the default tag), so plan for about that much RAM plus headroom for context; it fits on a single RTX 4090 or a 32 GB+ Mac (about 8 GB of unified memory stays with macOS). Because it is a MoE model, Ollama still loads every expert into memory before inference starts, so the RAM requirement matches a 26B dense model even though only ~4B parameters compute per token. See [DeepSeek vs Qwen Coding Comparison](/power-local-llm/deepseek-vs-qwen-coding-local) for benchmark comparisons against other reasoning-focused picks.',
           ],
           rows: [
             { 'Spec': 'AIME 2026 score', 'Value': '88.3%' },
@@ -437,7 +437,7 @@ schema: {
           title: '#2 Gemma 4 26B-A4B -- Mejor para razonamiento',
           content: [
             '**Gemma 4 26B-A4B es el mejor modelo local para tareas intensivas en razonamiento en 2026.** Obtiene un 88.3% en AIME 2026 -- un benchmark de matemáticas de competición -- usando un diseño de Mixture-of-Experts que solo activa ~4B parámetros por token, generando texto a una velocidad cercana a la de un modelo de 4B pese a cargar los 26B parámetros en memoria.',
-            'La descarga de Ollama ocupa 16–19 GB (Ollama no indica la cuantización de la etiqueta por defecto), así que cuenta con esa cantidad de RAM más margen para el contexto; cabe en una sola RTX 4090 o en un Mac con 32+ GB de memoria unificada (macOS reserva unos 8 GB). Al ser un modelo MoE, Ollama carga todos los expertos en memoria antes de la inferencia, por lo que el requisito de RAM corresponde a un modelo denso de 26B aunque solo ~4B parámetros computen por token. Consulta [Comparación de código DeepSeek vs Qwen](/es/power-local-llm/deepseek-vs-qwen-coding-local-2026) para comparaciones con otras opciones centradas en razonamiento.',
+            'La descarga de Ollama ocupa 16–19 GB (Ollama no indica la cuantización de la etiqueta por defecto), así que cuenta con esa cantidad de RAM más margen para el contexto; cabe en una sola RTX 4090 o en un Mac con 32+ GB de memoria unificada (macOS reserva unos 8 GB). Al ser un modelo MoE, Ollama carga todos los expertos en memoria antes de la inferencia, por lo que el requisito de RAM corresponde a un modelo denso de 26B aunque solo ~4B parámetros computen por token. Consulta [Comparación de código DeepSeek vs Qwen](/es/power-local-llm/deepseek-vs-qwen-coding-local) para comparaciones con otras opciones centradas en razonamiento.',
           ],
           rows: [
             { 'Especificación': 'Puntuación AIME 2026', 'Valor': '88.3%' },
@@ -766,7 +766,7 @@ schema: {
           title: '#2 Gemma 4 26B-A4B -- الأفضل لمهام الاستدلال',
           content: [
             '**Gemma 4 26B-A4B هو أفضل نموذج محلي للمهام كثيفة الاستدلال في 2026.** يحقق 88.3% في AIME 2026 -- قياس رياضيات تنافسي -- باستخدام تصميم Mixture-of-Experts الذي يُفعّل ~4B معامل فقط لكل رمز، فيولّد النص بسرعة قريبة من نموذج 4B رغم تحميل 26B معامل كاملة في الذاكرة.',
-            'حجم تنزيل Ollama هو 16–19 GB (لا تذكر Ollama تكميم الوسم الافتراضي)، فخطّط لهذا القدر من RAM مع هامش للسياق؛ يناسب RTX 4090 واحدة أو Mac بذاكرة موحدة 32 GB+ (يحتفظ macOS بنحو 8 GB). بما أنه نموذج MoE، يحمّل Ollama كل الخبراء في الذاكرة قبل الاستدلال، لذا يطابق متطلب RAM نموذجاً كثيفاً بحجم 26B رغم أن ~4B معامل فقط تُحسب لكل رمز. راجع [مقارنة DeepSeek مقابل Qwen للبرمجة](/ar/power-local-llm/deepseek-vs-qwen-coding-local-2026) لمقارنات مع خيارات أخرى مُركّزة على الاستدلال.',
+            'حجم تنزيل Ollama هو 16–19 GB (لا تذكر Ollama تكميم الوسم الافتراضي)، فخطّط لهذا القدر من RAM مع هامش للسياق؛ يناسب RTX 4090 واحدة أو Mac بذاكرة موحدة 32 GB+ (يحتفظ macOS بنحو 8 GB). بما أنه نموذج MoE، يحمّل Ollama كل الخبراء في الذاكرة قبل الاستدلال، لذا يطابق متطلب RAM نموذجاً كثيفاً بحجم 26B رغم أن ~4B معامل فقط تُحسب لكل رمز. راجع [مقارنة DeepSeek مقابل Qwen للبرمجة](/ar/power-local-llm/deepseek-vs-qwen-coding-local) لمقارنات مع خيارات أخرى مُركّزة على الاستدلال.',
           ],
           rows: [
             { 'المواصفة': 'درجة AIME 2026', 'القيمة': '88.3%' },
@@ -1341,7 +1341,7 @@ schema: {
         llama33: {
           id: 'qwen3-8-27b', title: '#1 Qwen3.8-27B -- Bestes lokales LLM 2026', content: ['Qwen3.8-27B ist das beste lokale LLM für die meisten Benutzer 2026. 89,2% GPQA Diamond, 61,7% SWE-bench Pro, und passt in ~24 GB RAM bei Q4_K_M. Anders als das vorherige Qwen3.6 27B ist es ein natives Vision-Language-Modell -- es versteht Bilder und Videos direkt, nicht nur Text. Natives 262K-Kontextfenster (erweiterbar auf 1M). ', 'Diese dichte 27B-Architektur ersetzt das nun überholte Qwen3.6 27B und benötigt deutlich mehr RAM. Maschinen mit 16 GB sollten stattdessen Gemma 4 12B (rund 8 GB bei Ollama) oder ein anderes kleineres Modell nutzen; die MoE-Variante Qwen3.6-35B-A3B ist nicht kleiner, ihr Ollama-Download umfasst 23 GB.'], rows: [{ 'Spezifikation': 'GPQA Diamond', 'Wert': '89,2%' }, { 'Spezifikation': 'SWE-bench Pro', 'Wert': '61,7%' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~24 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '262K Token (bis 1M erweitert)' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull qwen3.8:27b' }], columns: ['Spezifikation', 'Wert'] },
         qwen25_72: {
-          id: 'gemma-4-26b-a4b', title: '#2 Gemma 4 26B-A4B -- Bestes Reasoning', content: ['Gemma 4 26B-A4B ist das beste lokale Modell für reasoning-intensive Aufgaben 2026. 88.3% AIME 2026 -- durch ein Mixture-of-Experts-Design, das nur ~4B Parameter pro Token aktiviert und dabei nahezu die Geschwindigkeit eines 4B-Modells erreicht, obwohl alle 26B Parameter im Speicher liegen.', 'Der Ollama-Download ist 16–19 GB groß (Ollama nennt die Quantisierung des Standard-Tags nicht); planen Sie entsprechend RAM plus Puffer für den Kontext ein; passt auf eine RTX 4090 oder einen Mac mit 32 GB+ Unified Memory (macOS belegt etwa 8 GB). Siehe [DeepSeek vs. Qwen Coding-Vergleich](/de/power-local-llm/deepseek-vs-qwen-coding-local-2026).'], rows: [{ 'Spezifikation': 'AIME-2026-Ergebnis', 'Wert': '88.3%' }, { 'Spezifikation': 'Aktive Parameter', 'Wert': '~4B von 26B (MoE)' }, { 'Spezifikation': 'Erforderlicher RAM (Ollama-Downloadgröße)', 'Wert': '16–19 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '256K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull gemma4:26b' }], columns: ['Spezifikation', 'Wert'] },
+          id: 'gemma-4-26b-a4b', title: '#2 Gemma 4 26B-A4B -- Bestes Reasoning', content: ['Gemma 4 26B-A4B ist das beste lokale Modell für reasoning-intensive Aufgaben 2026. 88.3% AIME 2026 -- durch ein Mixture-of-Experts-Design, das nur ~4B Parameter pro Token aktiviert und dabei nahezu die Geschwindigkeit eines 4B-Modells erreicht, obwohl alle 26B Parameter im Speicher liegen.', 'Der Ollama-Download ist 16–19 GB groß (Ollama nennt die Quantisierung des Standard-Tags nicht); planen Sie entsprechend RAM plus Puffer für den Kontext ein; passt auf eine RTX 4090 oder einen Mac mit 32 GB+ Unified Memory (macOS belegt etwa 8 GB). Siehe [DeepSeek vs. Qwen Coding-Vergleich](/de/power-local-llm/deepseek-vs-qwen-coding-local).'], rows: [{ 'Spezifikation': 'AIME-2026-Ergebnis', 'Wert': '88.3%' }, { 'Spezifikation': 'Aktive Parameter', 'Wert': '~4B von 26B (MoE)' }, { 'Spezifikation': 'Erforderlicher RAM (Ollama-Downloadgröße)', 'Wert': '16–19 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '256K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull gemma4:26b' }], columns: ['Spezifikation', 'Wert'] },
         mistralSmall: { id: 'qwen25-coder-7b', title: '#3 Qwen2.5-Coder 7B -- Beste Code-Generierung', content: ['Qwen2.5-Coder 7B ist ein starkes kleines lokales Modell für Code: 88% HumanEval, ~5 GB bei Q4_K_M, trainiert auf 80+ Programmiersprachen.', 'Für 24+ GB RAM ist Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB bei Ollama, `ollama run qwen3.8`) die stärkere Coding-Wahl, und Devstral Small 2 (15 GB) passt auf 16-GB-Rechner. Die 7B-Variante ist ein schneller, leichter Einstieg. Siehe [Beste lokale LLMs für Codierung](/de/local-llms/best-local-llms-for-coding).'], rows: [{ 'Spezifikation': 'HumanEval-Ergebnis', 'Wert': '88%' }, { 'Spezifikation': 'EvalPlus-Ergebnis', 'Wert': '78%' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~5 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama run qwen2.5-coder:7b' }], columns: ['Spezifikation', 'Wert'] },
         gemma3: { id: 'phi-4-mini', title: '#4 Phi-4-mini -- Bestes CPU-only-Modell', content: ['Microsoft Phi-4-mini erreicht 67,3% im MMLU (5-shot, laut Modellkarte von Microsoft) durch hochwertige synthetische Reasoning-Daten. ~2,5 GB RAM bei Q4_K_M, je nach Hardware etwa 15-32 Token/Sekunde auf einer modernen Laptop-CPU.', 'Empfohlen für 4-8 GB RAM sowie Raspberry Pi/SBC.'], rows: [{ 'Spezifikation': 'MMLU-Ergebnis', 'Wert': '67,3%' }, { 'Spezifikation': 'HumanEval-Ergebnis', 'Wert': '—' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~2,5 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama run phi4-mini' }], columns: ['Spezifikation', 'Wert'] },
         phi4mini: {
@@ -1461,7 +1461,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
           title: '#2 Gemma 4 26B-A4B -- Meilleur pour le raisonnement',
           content: [
             '**Gemma 4 26B-A4B est le meilleur modèle local pour les tâches à forte composante de raisonnement en 2026.** 88,3 % AIME 2026 -- grâce à une conception Mixture-of-Experts qui n\'active que ~4B de paramètres par token, générant du texte à une vitesse proche d\'un modèle 4B malgré le chargement de 26B de paramètres en mémoire.',
-            'Le téléchargement Ollama pèse 16–19 GB (Ollama n\'indique pas la quantification de l\'étiquette par défaut) : prévoyez autant de RAM plus une marge pour le contexte ; tient sur une seule RTX 4090 ou un Mac avec 32 GB+ de mémoire unifiée (macOS en réserve environ 8 GB). Consultez [DeepSeek vs Qwen Coding Comparison](/fr/power-local-llm/deepseek-vs-qwen-coding-local-2026).',
+            'Le téléchargement Ollama pèse 16–19 GB (Ollama n\'indique pas la quantification de l\'étiquette par défaut) : prévoyez autant de RAM plus une marge pour le contexte ; tient sur une seule RTX 4090 ou un Mac avec 32 GB+ de mémoire unifiée (macOS en réserve environ 8 GB). Consultez [DeepSeek vs Qwen Coding Comparison](/fr/power-local-llm/deepseek-vs-qwen-coding-local).',
           ],
           rows: [
             { 'Spécification': 'Score AIME 2026', 'Valeur': '88,3 %' },
@@ -1754,7 +1754,7 @@ schema: {
           title: '#2 Gemma 4 26B-A4B -- 推論タスク最高',
           content: [
             'Gemma 4 26B-A4Bは、2026年時点で推論を多用するタスクに最適なローカルモデルです。AIME 2026で88.3%を達成しています。トークンごとに約4Bパラメータのみを活性化するMixture-of-Expertsの設計により、26Bのパラメータをメモリに読み込みながらも4Bモデルに近い速度で生成します。',
-            'Ollamaのダウンロードサイズは16〜19GBです（既定タグの量子化はOllamaに明記されていません）。この容量のRAMにコンテキスト用の余裕を加えて見込む必要があり、RTX 4090一枚、または32GB以上のユニファイドメモリを持つMac（macOSが約8GBを使用）で動作します。詳細は[DeepSeek vs Qwen コーディング比較](/ja/power-local-llm/deepseek-vs-qwen-coding-local-2026)を参照してください。',
+            'Ollamaのダウンロードサイズは16〜19GBです（既定タグの量子化はOllamaに明記されていません）。この容量のRAMにコンテキスト用の余裕を加えて見込む必要があり、RTX 4090一枚、または32GB以上のユニファイドメモリを持つMac（macOSが約8GBを使用）で動作します。詳細は[DeepSeek vs Qwen コーディング比較](/ja/power-local-llm/deepseek-vs-qwen-coding-local)を参照してください。',
           ],
           rows: [
             { '仕様': 'AIME 2026スコア', '値': '88.3%' },
@@ -2045,7 +2045,7 @@ schema: {
           title: '#2 Gemma 4 26B-A4B -- 推理任务最佳',
           content: [
             'Gemma 4 26B-A4B是2026年处理推理密集型任务的最佳本地模型。它在AIME 2026上得分88.3%----采用Mixture-of-Experts设计，每个标记仅激活约4B参数，尽管需要将全部26B参数加载到内存中，生成速度却接近4B模型。',
-            'Ollama下载大小为16-19GB（Ollama未标明默认标签的量化方式），需预留相当的RAM并为上下文留出余量；可在单张RTX 4090或拥有32GB以上统一内存的Mac（macOS约占用8GB）上运行。详见[DeepSeek vs Qwen 代码比较](/zh/power-local-llm/deepseek-vs-qwen-coding-local-2026)。',
+            'Ollama下载大小为16-19GB（Ollama未标明默认标签的量化方式），需预留相当的RAM并为上下文留出余量；可在单张RTX 4090或拥有32GB以上统一内存的Mac（macOS约占用8GB）上运行。详见[DeepSeek vs Qwen 代码比较](/zh/power-local-llm/deepseek-vs-qwen-coding-local)。',
           ],
           rows: [
             { '规格': 'AIME 2026得分', '值': '88.3%' },
@@ -2377,7 +2377,7 @@ schema: {
       title: '#2 Gemma 4 26B-A4B -- 추론 작업 최고',
       content: [
         '**Gemma 4 26B-A4B는 2026년 추론 집약적 작업에 최고의 로컬 모델입니다.** AIME 2026에서 88.3%를 기록했으며, 토큰당 약 4B 파라미터만 활성화하는 Mixture-of-Experts 설계 덕분에 26B 전체 파라미터를 메모리에 로드하면서도 4B 모델에 가까운 속도로 생성합니다.',
-        'Ollama 다운로드 크기는 16~19GB이며(Ollama는 기본 태그의 양자화 방식을 명시하지 않습니다), 이만큼의 RAM과 컨텍스트용 여유가 필요하고, RTX 4090 한 대 또는 32GB 이상의 통합 메모리를 가진 Mac(macOS가 약 8GB 사용)에서 실행됩니다. [DeepSeek vs Qwen 코딩 비교](/ko/power-local-llm/deepseek-vs-qwen-coding-local-2026)를 참조하십시오.',
+        'Ollama 다운로드 크기는 16~19GB이며(Ollama는 기본 태그의 양자화 방식을 명시하지 않습니다), 이만큼의 RAM과 컨텍스트용 여유가 필요하고, RTX 4090 한 대 또는 32GB 이상의 통합 메모리를 가진 Mac(macOS가 약 8GB 사용)에서 실행됩니다. [DeepSeek vs Qwen 코딩 비교](/ko/power-local-llm/deepseek-vs-qwen-coding-local)를 참조하십시오.',
       ],
       rows: [
         { 'Spec': 'AIME 2026 점수', 'Value': '88.3%' },

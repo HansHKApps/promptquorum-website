@@ -48,7 +48,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
 
   // Cat 3 — Coding
   'continue-dev-vs-cline-vs-aider-local',
-  'best-local-coding-models-2026',
+  'best-local-coding-models',
   'local-coding-llm-without-internet',
   'replace-github-copilot-with-local-llm',
   'local-llm-code-review-ci-cd',
@@ -134,10 +134,10 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Commercial Sprint 2026-05-26 — 6 new revenue pages
   'qwen-local-deployment-complete-guide',
   // China Sprint 2026-05-26
-  'deepseek-vs-qwen-local-comparison-2026',
-  'deepseek-vs-qwen-coding-local-2026',
+  'deepseek-vs-qwen-local-comparison',
+  'deepseek-vs-qwen-coding-local',
   'best-workstation-build-local-ai',
-  'best-local-llm-ide-plugins-2026',
+  'best-local-llm-ide-plugins',
   'best-rag-tools-for-business-documents',
   'wechat-bot-local-llm-personal-assistant',
   'local-ai-behind-firewall-offline',
@@ -146,12 +146,12 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Cat 10 — Hardware Buying Guides & Affiliate
   'best-gpu-buying-guide-local-llm',
   'rtx-3090-local-llm-buy-or-rent',
-  'best-mac-for-local-ai-2026',
+  'best-mac-for-local-ai',
   'local-ai-workstation-build-guide',
   'best-vpn-ai-privacy-local-llm',
-  'best-nas-storage-local-ai-models-2026',
+  'best-nas-storage-local-ai-models',
   'best-ai-coding-tools-comparison',
-  'best-monitors-ai-development-2026',
+  'best-monitors-ai-development',
   'best-laptop-for-local-llm',
   'best-ai-courses-certifications',
   'best-affiliate-tools-ai-developers',
@@ -161,7 +161,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
 
   // DeepSeek Series 2026-06-19
   'deepseek-r1-vs-distills-explained',
-  'deepseek-offline-china-self-hosted-2026',
+  'deepseek-offline-china-self-hosted',
 
   // Category 11 — Image & Video Generation
   'local-ai-video-generation-vs-cloud',

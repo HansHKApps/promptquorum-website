@@ -42,6 +42,14 @@ Before writing or editing any user-facing text on this website, read and apply t
 
 **Batch runs:** see `docs/PAGE_UPDATER.md` §Batch and Delegated Refresh Runs and §Lessons Learned Log.
 
+**Answer-first gate (owner rule, 2026-12-30, HARD):** a fact check may remove or correct a false claim, but never the page's answer.
+- The first sentence answers the title's question. Caveats and limits go below it.
+- Unsupported claim: first replace it with a sourced one. Hedge or delete only when no source exists, and list each such case in the report.
+- "Best X" is allowed as an editorial pick when the page states the criteria.
+- Never turn an answering title or heading into a question or a negative.
+- After any check, compare lead, title and headings before and after, and report every one that got weaker.
+- This does not relax legal or reputational checks: `BLOCK` still never ships. Full rule: `docs/PAGE_UPDATER.md` Step 5.7.
+
 **Index gate (owner rule, 2026-10-26, HARD — never again):** never leave a normal content page `noindex`, and never ship one that way — no "publish later", no scaffold stage, no waiting on open items. A new article, app review, comparison or roundup is added to its `published.ts` allowlist **in the same run that finishes it** (all 9 locales + risk gate), so the first deploy serves it indexable and in the sitemap. Open items and risk findings go into the report as notes; they are never a reason to hold indexing back. `noindex` is only for utility pages (`/download`, `/waitlist`, `/unsubscribed`, `/not-found`) and genuine stubs with no content. Deploy stays on demand ([Deployments are on demand] below), but the *indexable* state must already be on main.
 
 **Founder re-review (owner rule, 2026-11-07):** when a founder who already carries a "Founder-reviewed" badge (first review approved) sends a SECOND (or later) round of comments or corrections and the owner integrates them one-to-one, do this in the same run, no extra approval needed: (1) bump `founderReviewedDate` to the date of the new round in the tile's `apps/<slug>.ts`; (2) append that date to `founderReviewDates` (ISO, ascending, the first review date first; create the array as `[firstDate, newDate]` on the second round; the last entry must equal `founderReviewedDate`, enforced by `npm run test:app-activity`); the tile, drawer and review-article banner then show "reviewed N times" with the dates in all 9 locales automatically; (3) note the round in the tile's header comment and in the review's `fromTheMaker` note. This does NOT relax the first-badge rule: a badge is only ever set the first time on explicit maker approval of the finished text, and a round that is only partly integrated or disputed does not bump the date.
@@ -55,7 +63,7 @@ Before writing or editing any user-facing text on this website, read and apply t
 Summary of non-negotiable rules:
 - **Answer-first:** Lead every section with the direct answer or key fact. Explanation follows.
 - **Structure:** Use H2/H3 headings, bullet lists, short paragraphs (≤3 sentences each).
-- **Facts only:** Every claim must be verifiable. No vague superlatives ("leading", "best", "powerful", "revolutionary").
+- **Facts only:** Every claim must be verifiable. No empty superlatives ("leading", "powerful", "revolutionary"). "Best X" is allowed as an editorial pick with stated criteria (answer-first gate above).
 - **Entity names:** Use full product/company names on first mention (e.g., "PromptQuorum", "OpenAI GPT-4o", "Ollama"). Be consistent throughout.
 - **Schema markup:** Every page needs relevant JSON-LD (Article, FAQPage, HowTo, BreadcrumbList, etc.).
 - **No marketing fluff:** Every sentence must add information. Delete anything decorative.
