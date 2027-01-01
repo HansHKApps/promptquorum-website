@@ -121,7 +121,7 @@ export const en: ListCopy = {
       role: 'Voice Agent With a Mac App and an Unsigned Windows Beta',
       bestFor: 'Voice control, own model or key',
       why: '**Voik is a closed-source voice agent for macOS 14 or later on Apple silicon that opens apps, clicks and types when you ask.** Its [website](https://voik.app/) says you can use a Voik plan, your own cloud key or a local model through Ollama or a compatible program, and that it is built to ask before it sends, deletes or publishes.',
-      skip: 'Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia. On Windows it is a beta: according to the maker it is not signed, and the microphone, live AI services and ordinary Windows 10 and 11 PCs are not tested yet.',
+      skip: 'Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia. On Windows it is a beta: according to the maker it is not signed, and the microphone, live AI services and ordinary Windows 10 and 11 PCs are not tested yet. The founder describes Voik as a voice agent for the Mac.',
     },
   ],
   table: {

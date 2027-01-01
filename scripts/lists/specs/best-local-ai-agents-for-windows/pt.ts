@@ -110,7 +110,7 @@ export const copy: ListCopy = {
       role: 'Agente de voz com app para Mac e beta não assinada para Windows',
       bestFor: 'Controle por voz, modelo ou chave próprios',
       why: '**O Voik é um agente de voz de código fechado para macOS 14 ou superior em Apple silicon que abre apps, clica e digita quando você pede.** O [site](https://voik.app/) diz que você pode usar um plano do Voik, sua chave na nuvem ou um modelo local pelo Ollama ou programa compatível, e que ele foi feito para perguntar antes de enviar, apagar ou publicar.',
-      skip: 'Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia. No Windows é uma beta: segundo o fabricante, não é assinada, e o microfone, os serviços de IA reais e PCs comuns com Windows 10 e 11 ainda não foram testados.',
+      skip: 'Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia. No Windows é uma beta: segundo o fabricante, não é assinada, e o microfone, os serviços de IA reais e PCs comuns com Windows 10 e 11 ainda não foram testados. O fundador descreve o Voik como um agente de voz para Mac.',
     },
   ],
   table: {
