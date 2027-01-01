@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 智能体推荐：8 款可在电脑上完成多步骤任务的应用',
-  seoTitle: 'Windows 本地 AI 智能体推荐：8 款应用与选择方法',
-  metaDescription: '介绍 8 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。',
-  twitterDescription: 'Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 8 款应用。',
-  intro: '用 8 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 {N} 款 Windows 应用。',
+  title: 'Windows 本地 AI 智能体推荐：9 款可在电脑上完成多步骤任务的应用',
+  seoTitle: 'Windows 本地 AI 智能体推荐：9 款应用与选择方法',
+  metaDescription: '介绍 9 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。',
+  twitterDescription: 'Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 9 款应用。',
+  intro: '用 9 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 {N} 款 Windows 应用。',
   audience: '想在自己的电脑上找一款能完成多步骤任务的智能体，并想了解每款应用的安装程序、签名和权限的 Windows 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Windows 本地 AI 智能体',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装程序、签名、价格和可自主行动的范围挑选了 8 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。',
+    one: '按安装程序、签名、价格和可自主行动的范围挑选了 9 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。',
     plain: '本地 AI 智能体接收一个目标，规划步骤，使用文件、命令行或浏览器等工具，并一直做到任务完成，聊天窗口做不到这一点。“本地”指应用在你自己的电脑上运行，并且可以使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。',
     items: [
       '带已签名 Windows 下载的开发者预览版：{app:atomic-agent}。面向 Windows 10 和 11 的免费 Apache-2.0 工作区：{app:zeraix}。',
       '通过 npm 安装的仅限 Windows 的智能体：{app:aiden}。在自己的电脑上运行开源模型：{app:local-by-base-compute}。',
       '带 Ask 和 Auto 模式的桌面智能体：{app:local-operator}。记录了 Windows 限制的开源应用：{app:abu}。',
       '带四种访问配置的桌面智能体：{app:cowork-os}。带 .exe 和 .msi 安装程序的闭源智能体：{app:kruvo}。',
+      '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '在连接真实文件或账号之前，请阅读每款应用的授权与沙盒设置；编程智能体、浏览器智能体和手机助手是另外的用途，各有专门的清单。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**用 npm 或 PowerShell 而不是安装程序：**{app:aiden} 在 Node.js 20 或 22 上用 npm 安装，公开版本没有桌面安装程序。{app:atomic-agent}、{app:local-operator} 和 {app:cowork-os} 记录了会下载脚本的 PowerShell 命令。',
       '**开发者注明的 Windows 限制：**{app:abu} 称 Windows 没有由操作系统强制执行的沙盒，{app:local-by-base-compute} 称其邮件、日历、备忘录和提醒事项连接器暂时还没有 Windows 版。',
       '**在自己的电脑上无需账号运行开源模型：**{app:local-by-base-compute} 和 {app:zeraix}，其开发者称本地核心不需要账号。**可调整的授权配置：**{app:cowork-os} 和 {app:local-operator}。',
+      '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
       '**其他用途或其他设备：**[Mac](/power-local-llm/best-local-ai-agents-for-mac) 和[开源](/power-local-llm/best-local-ai-agents-open-source)智能体清单、[电脑操作智能体](/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)和[个人助手](/power-local-llm/best-local-ai-personal-assistants)。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Kruvo 是一款闭源桌面智能体，在你选定的文件夹中工作，使用服务商的 API 密钥或通过 Ollama 使用本地模型。** 其[下载页面](https://kruvo.ai/download)提供适用于 Windows 10 22H2 和 Windows 11 的 .exe 与 .msi，并称 API 服务商的使用费用与 Kruvo 分开收取。',
       skip: '如果你想要开源代码或有签名的安装程序，就不要选它：应用是闭源的，页面称 Windows 安装程序没有代码签名，SmartScreen 可能显示警告。页面列出了可对照的 SHA-256 哈希，运行之前请先核对文件。',
     },
+    {
+      slug: 'voik',
+      role: '提供 Mac 版和未签名 Windows 测试版的语音智能体',
+      bestFor: '语音控制，自带模型或密钥',
+      why: '**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。',
+      skip: '如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。Windows 版为测试版：开发者称未签名，麦克风、实际 AI 服务和普通的 Windows 10、11 电脑尚未测试。创始人将 Voik 描述为面向 Mac 的语音智能体。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向读一行可以比较一款应用，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 评测。所有信息都来自目录记录。',
   },
   how: {
@@ -146,10 +155,10 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: 'Windows 上最好的本地 AI 智能体是哪一款？', a: '这取决于你想怎样安装，以及让智能体自己做多少事。Atomic Agent 是 README 列出已签名 Windows 文件的 MIT 许可证选择，Zeraix 是面向 Windows 10 和 11 的免费 Apache-2.0 工作区，Aiden 是通过 npm 安装、仅支持 Windows 的选择，Local 则是开发者称无需账号即可在你自己的电脑上运行开源模型的应用。每一款的理由见上面的推荐。' },
-      { q: '这些本地 AI 智能体中，哪些有已签名的 Windows 安装程序？', a: 'Atomic Agent 的 README 称其 Windows 文件有 Authenticode 签名。Abu 的 README、CoWork OS 的 README 和 Kruvo 的下载页面称其 Windows 安装程序没有签名，SmartScreen 可能给出警告；为 Zeraix、Local、Local Operator 和 Aiden 读过的页面没有提到这一点，所以安装前请先查看开发者页面。' },
+      { q: '这些本地 AI 智能体中，哪些有已签名的 Windows 安装程序？', a: 'Atomic Agent 的 README 称其 Windows 文件有 Authenticode 签名。Abu 的 README、CoWork OS 的 README 和 Kruvo 的下载页面称其 Windows 安装程序没有签名，SmartScreen 可能给出警告；为 Zeraix、Local、Local Operator 和 Aiden 读过的页面没有提到这一点，所以安装前请先查看开发者页面。Voik 官网称其 Windows 测试版未签名。' },
       { q: 'Windows 上的本地 AI 智能体是在沙盒里运行吗？', a: '并不总是。Abu 的 README 称 Windows 没有由操作系统强制执行的沙盒，那里对 shell 的约束只是参考性的；Zeraix 的 README 称授权模式不能取代沙盒隔离。PromptQuorum 没有核实这些说法，所以无论如何都要做好备份。' },
-      { q: '这些 Windows 智能体中，哪些在电脑本机运行模型？', a: '有几款可以。据开发者称，Atomic Agent 通过 llama.cpp 运行模型，Zeraix 下载并运行 GGUF 模型，Local 在你的电脑上运行开源模型，Aiden、Local Operator、CoWork OS、Kruvo 和 Abu 可以使用 Ollama。“运行方式”一列显示本地或混合，混合型智能体也可以使用托管模型。' },
-      { q: '这些 Windows 智能体中，哪些是免费且开源的？', a: 'Atomic Agent（MIT）、Local Operator（MIT）、CoWork OS（MIT）、Zeraix（Apache-2.0）、Abu（Apache-2.0）和 Aiden（AGPL-3.0）公布了许可证，而 Local 和 Kruvo 是闭源的。Abu 因有 Enterprise 版而被列为免费增值，Kruvo 也被列为免费增值。限制和可选的付费部分请查看各自的评测。' },
+      { q: '这些 Windows 智能体中，哪些在电脑本机运行模型？', a: '有几款可以。据开发者称，Atomic Agent 通过 llama.cpp 运行模型，Zeraix 下载并运行 GGUF 模型，Local 在你的电脑上运行开源模型，Aiden、Local Operator、CoWork OS、Kruvo 和 Abu 可以使用 Ollama。“运行方式”一列显示本地或混合，混合型智能体也可以使用托管模型。Voik 官网称可通过 Ollama 或兼容程序使用本地模型。' },
+      { q: '这些 Windows 智能体中，哪些是免费且开源的？', a: 'Atomic Agent（MIT）、Local Operator（MIT）、CoWork OS（MIT）、Zeraix（Apache-2.0）、Abu（Apache-2.0）和 Aiden（AGPL-3.0）公布了许可证，而 Local 和 Kruvo 是闭源的。Abu 因有 Enterprise 版而被列为免费增值，Kruvo 也被列为免费增值。限制和可选的付费部分请查看各自的评测。Voik 为闭源软件，自带 AI 时免费 7 天后收费。' },
       { q: '安装这些智能体需要 Node.js 或 PowerShell 吗？', a: '只有部分需要。Aiden 的 README 列出 Node.js 20 或 22 以及 npm 安装，Atomic Agent、Local Operator 和 CoWork OS 记录了 PowerShell 命令，而 Zeraix、Abu 和 Kruvo 提供安装程序。当前的安装方式请打开每项推荐中链接的开发者页面。' },
       { q: '能写代码、浏览网页或充当个人助手的智能体在哪里？', a: '它们各有专门的清单。在终端里写代码的智能体见[终端编程智能体清单](/power-local-llm/best-local-terminal-coding-agents)，操作屏幕或浏览器的智能体见[电脑操作智能体清单](/power-local-llm/best-local-computer-use-agents)，处理邮件和备忘录的智能体见[个人助手清单](/power-local-llm/best-local-ai-personal-assistants)。' },
       { q: 'PromptQuorum 会从这些链接获利吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接也不会产生佣金。' },

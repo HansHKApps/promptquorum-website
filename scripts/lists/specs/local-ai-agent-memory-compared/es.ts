@@ -127,7 +127,7 @@ export const copy: GuideCopy = {
       '[Asistentes personales de IA local comparados](/power-local-llm/local-ai-personal-assistants-compared): los asistentes que llevan la memoria como una función entre otras.',
       '[Asistentes de código, agentes y herramientas de flujo de trabajo locales comparados](/power-local-llm/local-llm-code-development-compared): la comparativa general de asistentes de código, frameworks de agentes y herramientas de workflow.',
       '[Mejores servidores MCP y skills para IA local](/power-local-llm/best-local-mcp-servers): la lista con ocho elecciones y sus motivos para servidores MCP, entre ellos servidores de memoria; esta comparativa no tiene elecciones.',
-      '[Lista de agentes de IA local](/power-local-llm/best-local-ai-agents): la lista con ocho elecciones y sus motivos para agentes.',
+      '[Lista de agentes de IA local](/power-local-llm/best-local-ai-agents): la lista con nueve elecciones y sus motivos para agentes.',
       '[Mejores herramientas RAG locales](/local-llms/best-local-rag-tools): la lista para la búsqueda en documentos en local.',
       '[Configurar Ollama con MCP: conecta modelos locales con archivos, bases de datos y APIs](/power-local-llm/local-ai-agents-with-mcp): una configuración paso a paso para un modelo local y herramientas MCP.',
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
