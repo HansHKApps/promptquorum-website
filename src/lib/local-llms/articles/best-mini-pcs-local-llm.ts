@@ -506,7 +506,7 @@ schema: {
             '**Upgrade-Pfad:** Eine neue GPU muss zu Gehäuse und Netzteil passen. Bei Mac mini und Framework Desktop ist der Speicher fest.',
             '**Mehrere GPUs:** Ein übliches Mini-ITX-Board hat einen PCIe-x16-Steckplatz, eine zweite Karte ist in den meisten kleinen Systemen unpraktisch.',
             '**Dauerbetrieb:** Prüfen Sie, ob die Kühlung für lange Läufe reicht, und reinigen Sie die Staubfilter regelmäßig.',
-            'Mini-PC-Hardware limitiert die Modellgröße, aber die Modellgröße ist nicht die einzige Einschränkung. Selbst die größten Modelle haben grundlegende Einschränkungen — Halluzinationen, Reasoning-Fehler und Wissenslücken. Siehe [was LLMs nicht können](https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do) für das vollständige Bild.',
+            'Mini-PC-Hardware limitiert die Modellgröße, aber die Modellgröße ist nicht die einzige Einschränkung. Selbst die größten Modelle haben grundlegende Einschränkungen — Halluzinationen, Reasoning-Fehler und Wissenslücken. Siehe [was LLMs nicht können](https://www.promptquorum.com/de/prompt-engineering/ai-limitations-what-llms-cant-do) für das vollständige Bild.',
           ],
         },
         regionalContext: {
@@ -836,7 +836,7 @@ schema: {
             '**Évolution :** un nouveau GPU doit convenir au boîtier et à l’alimentation. Sur le Mac mini et le Framework Desktop, la mémoire est fixe.',
             '**Plusieurs GPU :** une carte mère mini-ITX standard n’a qu’un emplacement PCIe x16 ; une seconde carte est peu pratique dans la plupart des petits montages.',
             '**Usage en continu :** vérifiez que le refroidissement suffit pour de longues exécutions et nettoyez régulièrement les filtres.',
-            'Le matériel des mini PC contraint la taille du modèle, mais la taille du modèle n\'est pas la seule limite. Même les plus grands modèles ont des limitations fondamentales — hallucinations, défaillances du raisonnement et lacunes de connaissances. Consultez [ce que les LLM ne peuvent pas faire](https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do) pour une vue complète.',
+            'Le matériel des mini PC contraint la taille du modèle, mais la taille du modèle n\'est pas la seule limite. Même les plus grands modèles ont des limitations fondamentales — hallucinations, défaillances du raisonnement et lacunes de connaissances. Consultez [ce que les LLM ne peuvent pas faire](https://www.promptquorum.com/fr/prompt-engineering/ai-limitations-what-llms-cant-do) pour une vue complète.',
           ],
         },
         regionalContext: {
@@ -2067,7 +2067,7 @@ schema: {
             '**Ampliación:** una GPU nueva debe caber en la caja y ser compatible con la fuente. En el Mac mini y el Framework Desktop la memoria es fija.',
             '**Varias GPU:** una placa mini-ITX estándar tiene una ranura PCIe x16, así que una segunda tarjeta resulta poco práctica en la mayoría de montajes pequeños.',
             '**Uso continuo:** comprueba que la refrigeración basta para ejecuciones largas y limpia los filtros con regularidad.',
-            'El hardware del mini PC limita el tamaño del modelo, pero el tamaño del modelo no es el único límite. Incluso los modelos más grandes tienen limitaciones fundamentales — alucinaciones, fallos de razonamiento y brechas de conocimiento. Consulta [lo que los LLMs no pueden hacer](https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do) para el panorama completo.',
+            'El hardware del mini PC limita el tamaño del modelo, pero el tamaño del modelo no es el único límite. Incluso los modelos más grandes tienen limitaciones fundamentales — alucinaciones, fallos de razonamiento y brechas de conocimiento. Consulta [lo que los LLMs no pueden hacer](https://www.promptquorum.com/es/prompt-engineering/ai-limitations-what-llms-cant-do) para el panorama completo.',
           ],
         },
         regionalContext: {
@@ -2391,7 +2391,7 @@ schema: {
             '**مسار الترقية:** يجب أن تلائم GPU الجديدة الصندوق ومزود الطاقة. أما في Mac mini وFramework Desktop فالذاكرة ثابتة.',
             '**تعدد وحدات GPU:** لوحة mini-ITX القياسية فيها فتحة PCIe x16 واحدة، لذا فإضافة بطاقة ثانية غير عملية في معظم التجميعات الصغيرة.',
             '**التشغيل المتواصل:** تأكد من كفاية التبريد للتشغيل الطويل، ونظّف مرشحات الغبار بانتظام.',
-            'يحدّ عتاد الكمبيوتر المصغر من حجم النموذج، لكن حجم النموذج ليس القيد الوحيد. حتى أكبر النماذج لها قيود جوهرية — الهلوسة وإخفاقات الاستدلال وفجوات المعرفة. راجع [ما لا تستطيع نماذج LLM فعله](https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do) للصورة الكاملة.',
+            'يحدّ عتاد الكمبيوتر المصغر من حجم النموذج، لكن حجم النموذج ليس القيد الوحيد. حتى أكبر النماذج لها قيود جوهرية — الهلوسة وإخفاقات الاستدلال وفجوات المعرفة. راجع [ما لا تستطيع نماذج LLM فعله](https://www.promptquorum.com/ar/prompt-engineering/ai-limitations-what-llms-cant-do) للصورة الكاملة.',
           ],
         },
         regionalContext: {
@@ -3158,7 +3158,7 @@ schema: {
         '**업그레이드:** 새 GPU는 케이스와 파워에 맞아야 합니다. Mac mini와 Framework Desktop은 메모리가 고정되어 있습니다.',
         '**멀티 GPU:** 일반적인 mini-ITX 보드는 PCIe x16 슬롯이 하나라서, 대부분의 소형 구성에서 두 번째 카드는 현실적이지 않습니다.',
         '**24시간 가동:** 장시간 실행에 냉각이 충분한지 확인하고 먼지 필터를 정기적으로 청소하세요.',
-        '미니 PC 하드웨어는 모델 크기를 제한하지만, 모델 크기만이 유일한 한계는 아닙니다. 가장 큰 모델도 환각, 추론 실패, 지식 공백이라는 근본적인 한계를 지닙니다. [LLM이 할 수 없는 것](https://www.promptquorum.com/prompt-engineering/ai-limitations-what-llms-cant-do)에서 전체 내용을 확인하시기 바랍니다.',
+        '미니 PC 하드웨어는 모델 크기를 제한하지만, 모델 크기만이 유일한 한계는 아닙니다. 가장 큰 모델도 환각, 추론 실패, 지식 공백이라는 근본적인 한계를 지닙니다. [LLM이 할 수 없는 것](https://www.promptquorum.com/ko/prompt-engineering/ai-limitations-what-llms-cant-do)에서 전체 내용을 확인하시기 바랍니다.',
       ],
     },
     regionalContext: {
