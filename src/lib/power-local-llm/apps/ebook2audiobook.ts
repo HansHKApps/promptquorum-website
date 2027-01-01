@@ -2,7 +2,7 @@
 // Added 2026-12-25 (app intake; GitHub project without its own website, allowed by the owner). No maker outreach; no founder badge. No hands-on test.
 // Sources (read 2026-12-25): github.com/DrewThomasson/ebook2audiobook (README, app.py, lib/conf.py, lib/conf_models.py, lib/classes/bug_reporter.py, releases, commits),
 // huggingface.co/coqui/XTTS-v2 LICENSE.txt (Coqui Public Model License, non-commercial), MMS TTS model card (CC BY-NC 4.0).
-// Version 26.12.25 (release published 2026-12-24). Last upstream update: 2026-12-25 (commit on default branch) -> NOT stale (3-month rule).
+// Version 26.12.31 (release published 2026-12-31). Last upstream update: 2026-12-31 (release and latest commit, read 2027-01-01) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -41,10 +41,10 @@ export const app: ToolRecord = {
     ko: '로컬 음성 합성으로 전자책을 오디오북으로 바꾸는 무료 도구. 기본 음성은 비상업용',
   },
   reviewSlug: 'ebook2audiobook-review',
-  pqReview: { date: '2026-12-25', version: '26.12.25', versionSourceUrl: 'https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.25' },
+  pqReview: { date: '2027-01-01', version: '26.12.31', versionSourceUrl: 'https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.31' },
   compare: { languages: 1696, voiceCloning: true, cpuUsable: true },
-  verdict: 'Best for turning your own DRM-free books into personal audiobooks on your hardware; the default voice models allow non-commercial use only, and anonymised crash reports are on by default.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  verdict: 'Best for turning your own DRM-free books into personal audiobooks on your hardware; XTTSv2 and the web app’s starting Fairseq MMS voices allow non-commercial use only, and anonymised crash reports are on by default.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/DrewThomasson/ebook2audiobook/commits',
 }
