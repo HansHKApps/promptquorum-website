@@ -31,6 +31,13 @@ export function countName(text: string, name: string): number {
   return (text.match(new RegExp(`(?<![\\w-])${esc}(?![\\w-])`, 'g')) ?? []).length
 }
 
+// "On Device LLM (Local LLM)" is written as "On Device LLM" in article text. The bracketed part is
+// dropped only when three or more words remain, so a short generic name such as "Document" stays exact.
+export function matchName(name: string): string {
+  const base = name.replace(/\s*\([^)]*\)$/, '')
+  return base.split(/\s+/).length >= 3 ? base : name
+}
+
 export function getStaleAppsForArticle(
   slug: string,
   en: LLMArticle | undefined,
@@ -52,7 +59,8 @@ export function getStaleAppsForArticle(
     if (app.reviewSlug === slug || !app.lastUpstreamUpdate) continue
     const activity = getToolActivity(app, now)
     if (activity !== 'quiet' && activity !== 'dead') continue
-    if (countName(headingText, app.name) > 0 || countName(bodyText, app.name) >= STALE_APP_MIN_MENTIONS) {
+    const name = matchName(app.name)
+    if (countName(headingText, name) > 0 || countName(bodyText, name) >= STALE_APP_MIN_MENTIONS) {
       found.push({ name: app.name, iso: app.lastUpstreamUpdate })
     }
   }

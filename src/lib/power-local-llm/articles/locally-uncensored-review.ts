@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored Review: Local Chat, Image, and Video in One App',
     seoTitle: 'Locally Uncensored: What It Is, Safety, Download (2026)',
     intro: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), source code at [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) is a free, open-source desktop application for Windows, Linux and macOS (beta) that runs chat, a coding agent, image generation, video generation, and LoRA training on your own hardware through a single installer. It works as a front end over existing local inference backends — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io), and others — or over its own bundled "LU Engine" if none of those are already installed. This review covers what it actually does, how its phone-pairing feature works, its real license and pricing, and where it fits next to other local-first chat apps.',
-    metaDescription: 'Locally Uncensored is a free, open-source (AGPL-3.0) AI app for local chat, images and video. Is it safe? Download, GPU needs, Mac and phone access.',
+    metaDescription: 'Locally Uncensored is a free, open-source (AGPL-3.0) AI app for local chat, images and video. Safety, download, GPU needs, Mac and phone access.',
     readTime: '11 min read',
     targetKeywords: [
       'Locally Uncensored review',
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored Review: Lokaler Chat, Bild und Video in einer App',
     seoTitle: 'Locally Uncensored: Was es ist, Sicherheit, Download 2026',
     intro: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), Quellcode unter [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) ist eine kostenlose, quelloffene Desktop-Anwendung für Windows, Linux und macOS (Beta), die Chat-, Code- und Bildgenerierungs-Modelle über einen einzigen Installer auf Ihrer eigenen Hardware ausführt. Sie fungiert als Oberfläche über bestehenden lokalen Inferenz-Backends — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) und weiteren — oder über die eigene, mitgelieferte "LU Engine", falls keines davon bereits installiert ist. Diese Review behandelt, was die App tatsächlich leistet, wie die Smartphone-Kopplung funktioniert, die reale Lizenz und Preisstruktur, und wo sie sich im Vergleich zu anderen lokal-first Chat-Apps einordnet.',
-    metaDescription: 'Locally Uncensored ist eine kostenlose Open-Source-App (AGPL-3.0) für lokalen KI-Chat, Bild und Video. Sicher? Download, GPU-Bedarf, Mac und Handy.',
+    metaDescription: 'Locally Uncensored ist eine kostenlose Open-Source-App (AGPL-3.0) für lokalen KI-Chat, Bild und Video. Sicherheit, Download, GPU-Bedarf, Mac und Handy.',
     readTime: '11 Min. Lesezeit',
     targetKeywords: [
       'Locally Uncensored Review',
@@ -671,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored: avis sur le chat, l\'image et la vidéo locaux en une seule application',
     seoTitle: 'Locally Uncensored : aperçu, sécurité, téléchargement',
     intro: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), code source sur [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) est une application de bureau gratuite et open source pour Windows, Linux et macOS (bêta) qui exécute des modèles de chat, de code et de génération d\'images sur votre propre matériel via un seul installeur. Elle fonctionne comme une interface au-dessus de moteurs d\'inférence locaux existants — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) et d\'autres — ou via son propre "LU Engine" intégré si aucun n\'est déjà installé. Cet avis présente ce que fait réellement l\'application, comment fonctionne son couplage avec un téléphone, sa licence et son modèle tarifaire réels, et sa place face aux autres applications de chat local.',
-    metaDescription: 'Locally Uncensored est une appli gratuite et open source (AGPL-3.0) pour chat, image et vidéo IA en local. Fiable ? Téléchargement, GPU, Mac et mobile.',
+    metaDescription: 'Locally Uncensored est une appli gratuite et open source (AGPL-3.0) pour chat, image et vidéo IA en local. Sécurité, téléchargement, GPU, Mac et mobile.',
     readTime: '11 min de lecture',
     targetKeywords: [
       'avis Locally Uncensored',
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored: reseña de chat, imagen y video local en una sola app',
     seoTitle: 'Locally Uncensored: qué es, seguridad y descarga (2026)',
     intro: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), código fuente en [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) es una aplicación de escritorio gratuita y de código abierto para Windows, Linux y macOS (beta) que ejecuta modelos de chat, código y generación de imágenes en tu propio equipo mediante un único instalador. Funciona como interfaz sobre backends de inferencia local ya existentes — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) y otros — o sobre su propio "LU Engine" incluido si ninguno de esos está ya instalado. Esta reseña cubre qué hace realmente la app, cómo funciona el emparejamiento con el teléfono, su licencia y modelo de precios reales, y cómo se posiciona frente a otras apps de chat local.',
-    metaDescription: 'Locally Uncensored es una app gratuita y de código abierto (AGPL-3.0) para chat, imagen y video con IA local. ¿Es segura? Descarga, GPU, Mac y móvil.',
+    metaDescription: 'Locally Uncensored es una app gratuita y de código abierto (AGPL-3.0) para chat, imagen y video con IA local. Seguridad, descarga, GPU, Mac y móvil.',
     readTime: '11 min de lectura',
     targetKeywords: [
       'reseña Locally Uncensored',
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored: análise de chat, imagem e vídeo locais em um só app',
     seoTitle: 'Locally Uncensored: o que é, segurança e download (2026)',
     intro: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), código-fonte em [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) é um aplicativo de desktop gratuito e de código aberto para Windows, Linux e macOS (beta) que executa modelos de chat, código e geração de imagens no seu próprio computador por meio de um único instalador. Ele funciona como uma interface sobre backends de inferência local já existentes — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) e outros — ou sobre o próprio "LU Engine" embutido, caso nenhum deles já esteja instalado. Esta análise cobre o que o app realmente faz, como funciona o pareamento com o celular, sua licença e modelo de preço reais, e como ele se posiciona diante de outros apps de chat local.',
-    metaDescription: 'Locally Uncensored é um app gratuito e de código aberto (AGPL-3.0) para chat, imagem e vídeo com IA local. É seguro? Download, GPU, Mac e celular.',
+    metaDescription: 'Locally Uncensored é um app gratuito e de código aberto (AGPL-3.0) para chat, imagem e vídeo com IA local. Segurança, download, GPU, Mac e celular.',
     readTime: '11 min de leitura',
     targetKeywords: [
       'análise Locally Uncensored',
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored 评测：一个应用搞定本地聊天、图像与视频',
     seoTitle: 'Locally Uncensored是什么？安全性与下载',
     intro: 'Locally Uncensored（[locallyuncensored.com](https://locallyuncensored.com)，源代码见[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)）是一款面向Windows、Linux和macOS（测试版）的免费开源桌面应用，通过单个安装包即可在你自己的硬件上运行聊天、代码和图像生成模型。它作为前端运行在现有的本地推理后端之上——[Ollama](https://ollama.com)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[KoboldCpp](https://github.com/LostRuins/koboldcpp)、[LocalAI](https://localai.io)等——如果这些都没有安装，则使用自带的"LU Engine"。本评测将介绍该应用实际能做什么、手机配对的工作原理、真实的许可证和定价模式，以及它在众多本地优先聊天应用中的定位。',
-    metaDescription: 'Locally Uncensored是免费开源（AGPL-3.0）的本地AI应用。是否安全、如何下载、GPU需求、Mac支持与手机连接一文说明。',
+    metaDescription: 'Locally Uncensored是免费开源（AGPL-3.0）的本地AI应用。安全性、如何下载、GPU需求、Mac支持与手机连接一文说明。',
     readTime: '阅读约11分钟',
     targetKeywords: [
       'Locally Uncensored 评测',
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Locally Uncensored: الدردشة والصور والفيديو محليًا في تطبيق واحد',
     seoTitle: 'ما هو Locally Uncensored؟ الأمان والتنزيل 2026',
     intro: 'Locally Uncensored (الموقع الرسمي [locallyuncensored.com](https://locallyuncensored.com)، والكود المصدري على [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) هو تطبيق سطح مكتب مجاني ومفتوح المصدر لأنظمة Windows وLinux وmacOS (تجريبي)، يشغّل نماذج الدردشة والبرمجة وتوليد الصور على جهازك الخاص عبر مُثبِّت واحد. يعمل كواجهة أمامية فوق محركات استدلال محلية موجودة مسبقًا — [Ollama](https://ollama.com) وَ[llama.cpp](https://github.com/ggml-org/llama.cpp) وَ[KoboldCpp](https://github.com/LostRuins/koboldcpp) وَ[LocalAI](https://localai.io) وغيرها — أو فوق محركه المدمج الخاص "LU Engine" إذا لم يكن أي منها مُثبَّتًا مسبقًا. تغطي هذه المراجعة ما يفعله التطبيق فعليًا، وكيفية عمل اقتران الهاتف، وترخيصه ونموذج تسعيره الحقيقيَين، وموقعه بين تطبيقات الدردشة المحلية الأخرى.',
-    metaDescription: 'Locally Uncensored تطبيق ذكاء اصطناعي محلي مجاني ومفتوح المصدر (AGPL-3.0). هل هو آمن؟ التنزيل ومتطلبات GPU ودعم Mac والهاتف.',
+    metaDescription: 'Locally Uncensored تطبيق ذكاء اصطناعي محلي مجاني ومفتوح المصدر (AGPL-3.0). الأمان، التنزيل ومتطلبات GPU ودعم Mac والهاتف.',
     readTime: '11 دقائق للقراءة',
     targetKeywords: [
       'مراجعة Locally Uncensored',
@@ -2597,7 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Locally Uncensored 리뷰: 로컬 채팅·이미지·비디오를 하나의 앱으로',
     seoTitle: 'Locally Uncensored란? 안전성·다운로드',
     intro: 'Locally Uncensored([locallyuncensored.com](https://locallyuncensored.com), 소스 코드는 [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored))는 Windows, Linux, macOS(베타)용 무료 오픈소스 데스크톱 애플리케이션으로, 설치 파일 하나로 자신의 하드웨어에서 채팅·코드·이미지 생성 모델을 실행합니다. 기존 로컬 추론 백엔드인 [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) 등의 위에서 프런트엔드로 작동하며, 이런 백엔드가 하나도 설치되어 있지 않으면 자체 번들 엔진인 "LU Engine"을 사용합니다. 이 리뷰에서는 이 앱이 실제로 무엇을 하는지, 스마트폰 페어링이 어떻게 작동하는지, 실제 라이선스와 가격 구조는 무엇인지, 그리고 다른 로컬 채팅 앱들 사이에서 어떤 위치에 있는지 다룹니다.',
-    metaDescription: 'Locally Uncensored는 무료 오픈소스(AGPL-3.0) 로컬 AI 앱입니다. 안전한지, 다운로드 방법, GPU 요구사항, Mac·스마트폰 연동을 정리했습니다.',
+    metaDescription: 'Locally Uncensored는 무료 오픈소스(AGPL-3.0) 로컬 AI 앱입니다. 안전성, 다운로드 방법, GPU 요구사항, Mac·스마트폰 연동을 정리했습니다.',
     readTime: '11분 읽기',
     targetKeywords: [
       'Locally Uncensored 리뷰',
