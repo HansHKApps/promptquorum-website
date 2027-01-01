@@ -28,6 +28,12 @@ export function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
+  // 10-language pilot pages (src/lib/pilot/config.ts) are static pages with their own locale folders. Without this
+  // bail-out Accept-Language detection would redirect /tr/... to /de/tr/... (404) and send zh-TW visitors to /zh/.
+  if (/^\/(tr|ru|id|hi|vi|zh-tw|nl|it|pl|th)(\/|$)/.test(url.pathname)) {
+    return NextResponse.next()
+  }
+
   // Affiliate country routing (/go/<offer>?lang=xx): the ?lang= there is an input of the route, not a page language. Without this
   // bail-out the ?lang redirect would turn /go/mac?lang=de into /de/go/mac (404) and Accept-Language detection would redirect it too.
   if (url.pathname.startsWith('/go/')) {

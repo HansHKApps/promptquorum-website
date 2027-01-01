@@ -21,6 +21,7 @@
  *     → languages.ja = BASE + '/ja'  (trailing slash stripped)
  */
 import { toOutputLocale } from './i18n/constants'
+import { pilotHreflang } from './pilot/config'
 
 export function generateAlternates(
   path: string,
@@ -69,6 +70,8 @@ export function generateAlternates(
       ...Object.fromEntries(
         (LANGS as readonly string[]).map(lang => [toOutputLocale(lang), langUrl(lang)])
       ),
+      // 10-language pilot: only the ten source articles have entries here.
+      ...pilotHreflang(path),
       'x-default': `${BASE}${path}`,
     },
   }

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, Suspense } from 'react'
 import { useLang, type Lang } from '@/hooks/useLang'
-import { COOKIE_COPY } from '@/lib/cookie-consent-copy'
+import { COOKIE_COPY, type CookieCopy } from '@/lib/cookie-consent-copy'
 import {
   OPEN_CONSENT_EVENT,
   getConsent,
@@ -32,14 +32,14 @@ const ALL: Choices = { analytics: true, recordings: true, marketing: true }
 
 const FOCUSABLE = 'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'
 
-function CookieBannerInner() {
+function CookieBannerInner({ copy }: { copy?: CookieCopy }) {
   const urlLang = useLang()
   const [cookieLang, setCookieLang] = useState<Lang | null>(null)
   // Prefer the language explicit in the URL (matches the page the visitor is on);
   // otherwise fall back to the pq_lang cookie set by the middleware; else English.
   const lang: Lang = urlLang !== 'en' ? urlLang : (cookieLang ?? 'en')
-  const c = COOKIE_COPY[lang] ?? COOKIE_COPY.en
-  const isRtl = lang === 'ar'
+  const c = copy ?? COOKIE_COPY[lang] ?? COOKIE_COPY.en
+  const isRtl = !copy && lang === 'ar'
 
   const [visible, setVisible] = useState(false)
   // True when the visitor has already answered, so the dialog may be dismissed
@@ -300,10 +300,11 @@ function CategoryRow({
   )
 }
 
-export function CookieBanner() {
+/** `copy` overrides the dialog text: used by the 10-language pilot pages, whose languages are not core locales. */
+export function CookieBanner({ copy }: { copy?: CookieCopy } = {}) {
   return (
     <Suspense>
-      <CookieBannerInner />
+      <CookieBannerInner copy={copy} />
     </Suspense>
   )
 }
