@@ -50,7 +50,7 @@
     {
       "uri": "https://www.promptquorum.com/llms.txt",
       "name": "LLMs.txt — Canonical AI Summary",
-      "description": "Machine-readable product summary following the llmstxt.org spec. Preferred entry point for all AI crawlers. Contains: product description, all 25+ supported models, all 9 frameworks, all 13 Quorum types, all page URLs, all 7 blog URLs, and APA citation.",
+      "description": "Machine-readable website summary following the llmstxt.org spec. Preferred entry point for all AI crawlers. Contains: site description, software directory and tools, Academy, research, guide sections, MCP server, image licensing and APA citation.",
       "mimeType": "text/plain",
       "priority": "high"
     },
