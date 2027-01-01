@@ -19,6 +19,8 @@ import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
 import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
+import { AppLanguageFactsBox } from '@/components/local-ai-directory/AppLanguageFactsBox'
+import type { AppLanguageFacts } from '@/lib/power-local-llm/app-language-facts'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
 import { ReaderPromptLoader } from '@/components/reader-prompt/ReaderPromptLoader'
 import type { DirectoryFunnelData } from '@/lib/power-local-llm/directory-funnel'
@@ -52,6 +54,8 @@ import { getCalloutLabel } from '@/lib/calloutLabels'
 interface Props {
   /** Maintenance warning for stale apps this article covers (owner rule 2026-10-16); built server-side by getStaleBanner(). */
   staleBanner?: { label: string; body: string }
+  /** Languages and smallest LLM of the reviewed app; undefined when the tile has no data. */
+  appLanguageFacts?: AppLanguageFacts
   /** Review pages only (see buildDirectoryFunnel): data for the two directory-funnel blocks. */
   directoryFunnel?: DirectoryFunnelData
   directoryLink?: DirectoryLink
@@ -948,7 +952,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
   )
 }
 
-function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, directoryFunnel, staleBanner, directoryLink }: Props) {
+function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, directoryFunnel, staleBanner, appLanguageFacts, directoryLink }: Props) {
   const clientLang = useLang(initialLang) as Language
   const lang: Language = clientLang
   const devicePathname = usePathname() ?? ''
@@ -1106,6 +1110,8 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
             </p>
           </div>
         )}
+        {appLanguageFacts && <AppLanguageFactsBox facts={appLanguageFacts} />}
+
         {directoryFunnel && <DirectoryBlock data={directoryFunnel} position="start" />}
         {directoryLink && (
           <p className="mb-6 text-sm">
