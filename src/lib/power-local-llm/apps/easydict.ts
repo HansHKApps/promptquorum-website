@@ -4,6 +4,7 @@
 // BuiltInAIService.swift, OllamaService.swift and release 2.30.0 (2026-12-16).
 // Website: the repository homepage field names easydict.app.
 // Last upstream update: 2026-12-25 (substantive commit on dev; latest release 2.30.0 of 2026-12-16) -> NOT stale.
+// 2027-01-01: release 2.31.0 (2026-12-27) read, commits to 2027-01-01 -> NOT stale.
 // HQ: no privacy policy page or imprint found -> no flag.
 // Care: new installs enable Youdao, DeepL and Built-in AI (online); allowCrashLog and allowAnalytics default to true.
 // compare (translation segment): localEngine (Ollama, Apple offline translation), ollama. The translation compare article has a fixed
@@ -31,9 +32,9 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://easydict.app', github: 'https://github.com/tisfeng/Easydict' },
   installEffort: 'installer',
   installEvidence: 'easydict.app/download and release 2.30.0 ship Easydict.dmg; a Homebrew cask is documented; checked 2026-12-25 (file not downloaded)',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/tisfeng/Easydict/commits/dev',
-  pqReview: { date: '2026-12-25', version: '2.30.0', versionSourceUrl: 'https://github.com/tisfeng/Easydict/releases/tag/2.30.0' },
+  pqReview: { date: '2027-01-01', version: '2.31.0', versionSourceUrl: 'https://github.com/tisfeng/Easydict/releases/tag/2.31.0' },
   compare: { localEngine: true, ollama: true },
   verdict: 'Best for Mac users who want pop-up dictionary and translation with a choice of services; new installs query online services and have analytics on, so check settings first.',
   tagline: {
