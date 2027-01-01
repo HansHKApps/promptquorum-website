@@ -6139,6 +6139,11 @@
     "urlSlug": "timesheetme-review",
     "url": "/power-local-llm/timesheetme-review"
   },
+  "caretaky": {
+    "cluster": "power-local-llm",
+    "urlSlug": "caretaky-review",
+    "url": "/power-local-llm/caretaky-review"
+  },
   "cedesk": {
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs serveurs MCP locaux pour Windows : 8 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs',
-  seoTitle: 'Meilleurs serveurs MCP pour Windows : 8 choix d’IA locale',
-  metaDescription: 'Huit serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.',
-  twitterDescription: 'Quels serveurs MCP choisir sous Windows ? Huit outils pour piloter le bureau, la mémoire, les notes, le code, les réunions et les conteneurs, selon l’installation, la signature et les clients que chaque éditeur indique.',
-  intro: 'Huit outils couvrent les principales façons de relier un client d’IA sous Windows à vos apps de bureau, à une mémoire, à vos notes, à votre code, à vos réunions et à des conteneurs : {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} et {app:toolhive}. Cette liste concerne les installations Windows et suit donc la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique ; la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} apps Windows étiquetées serveurs MCP et skills.',
+  title: 'Meilleurs serveurs MCP locaux pour Windows : 9 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs',
+  seoTitle: 'Meilleurs serveurs MCP pour Windows : 9 choix d’IA locale',
+  metaDescription: 'Neuf serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.',
+  twitterDescription: 'Quels serveurs MCP choisir sous Windows ? Neuf outils pour piloter le bureau, la mémoire, les notes, le code, les réunions et les conteneurs, selon l’installation, la signature et les clients que chaque éditeur indique.',
+  intro: 'Neuf outils couvrent les principales façons de relier un client d’IA sous Windows à vos apps de bureau, à une mémoire, à vos notes, à votre code, à vos réunions et à des conteneurs : {app:caretaky}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} et {app:toolhive}. Cette liste concerne les installations Windows et suit donc la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique ; la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} apps Windows étiquetées serveurs MCP et skills.',
   audience: 'Utilisateurs de Windows qui font tourner une app d’IA locale ou un agent de code et veulent lui donner accès à des apps de bureau, à une mémoire, à des notes, à du code ou à des réunions',
   readTime: '9 min de lecture',
   primaryTerm: 'meilleurs serveurs MCP pour Windows',
@@ -24,6 +24,7 @@ export const copy: ListCopy = {
     question: 'Quels serveurs MCP choisir pour Windows ?',
     answer: 'Cela dépend de ce que votre client d’IA doit atteindre et de la manière dont vous voulez installer. DeskDive et Cua laissent un agent piloter des apps Windows, Engram, Basic Memory, Codanna et Repomix couvrent la mémoire, les notes et le code, Minutes couvre les réunions, et ToolHive fait tourner des serveurs dans des conteneurs.',
     bullets: [
+      'Espace disque et santé du système : Caretaky (appli Mac gratuite, Pro pour l’IA ; bêta Windows gratuite).',
       'Piloter des apps Windows : DeskDive (gratuit, MIT ou Apache-2.0, script PowerShell ou zip) ou Cua Driver (freemium, MIT).',
       'Mémoire pour agents de code : Engram (gratuit, MIT, zip ou go install). Notes en fichiers Markdown : Basic Memory (freemium, AGPL-3.0, uv).',
       'Code : Codanna pour la recherche et les graphes d’appels (gratuit, Apache-2.0) et Repomix pour regrouper un dépôt (gratuit, MIT).',
@@ -33,7 +34,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit serveurs MCP sont choisis pour Windows selon la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.',
+    one: 'Neuf serveurs MCP sont choisis pour Windows selon la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.',
     plain: 'MCP (Model Context Protocol) est un standard ouvert qui permet à une app d’IA d’utiliser des outils et des données extérieurs, et un serveur MCP est le programme qui les propose. Sous Windows, un tel serveur peut venir d’un script PowerShell, d’un fichier d’installation, d’un zip contenant un exe, d’uv ou de npm, et Windows peut demander une règle de pare-feu ou bloquer un lanceur non signé. Un serveur tourne avec l’accès que vous lui donnez ; ce qu’il peut atteindre compte donc plus que son nom.',
     items: [
       'Apps Windows : {app:deskdive} et {app:cua} laissent un agent les voir et les piloter ; {app:minutes} enregistre réunions et mémos.',
@@ -47,6 +48,7 @@ export const copy: ListCopy = {
     title: 'Quel serveur pour quelle situation sous Windows',
     text: '**Choisissez votre méthode d’installation et le client d’IA que vous utilisez, puis sélectionnez selon ce que le client doit atteindre.** Cette page ne concerne que Windows ; la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble, et chaque ligne ci-dessous nomme l’outil à essayer en premier.',
     items: [
+      '**Disque plein ou ordinateur lent :** {app:caretaky}.',
       '**Un agent qui voit et pilote des apps Windows :** {app:deskdive}, qui demande confirmation avant les étapes risquées, ou {app:cua}, qui cite les apps Win32 et UI Automation ; pour l’ensemble, voir la [liste des agents d’usage de l’ordinateur](/power-local-llm/best-local-computer-use-agents).',
       '**Votre propre navigateur connecté :** {app:browser-mcp} cite sur [son site](https://browsermcp.io) Chrome ou un autre navigateur Chromium comme Edge ou Brave et Node.js 20 ou plus récent, mais aucun système d’exploitation, et {app:tabpilot} indique sur [sa page](https://buildverse.fun/tabpilot) que son installation automatique n’est pas encore prête pour Windows ; vérifiez les deux avant de vous y fier.',
       '**Une mémoire qui dure d’une session d’agent à l’autre :** {app:engram}, installé depuis un zip ou avec go install. **Des notes que l’agent lit et écrit en fichiers Markdown :** {app:basic-memory}, installé avec uv.',
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**ToolHive est une plateforme de Stacklok sous licence Apache-2.0 qui fait tourner des serveurs MCP dans des conteneurs isolés et les relie à votre client d’IA, depuis une app de bureau ou la ligne de commande.** Son [guide d’installation](https://docs.stacklok.com/toolhive/guides-ui/install) cite Windows 10 ou 11 (x64), un exécutable d’installation et un moteur de conteneurs comme Docker Desktop, Podman Desktop ou Rancher Desktop, et range ses fichiers sous `%LOCALAPPDATA%\\ToolHive` et `%APPDATA%\\ToolHive`. Son [tableau des clients](https://docs.stacklok.com/toolhive/reference/client-compatibility) cite Claude Code, Cursor et LM Studio parmi les clients qu’il peut configurer pour vous.',
       skip: 'Passez votre chemin si vous ne voulez pas installer de moteur de conteneurs, ou si Claude Desktop est votre client, car le tableau des clients indique que Claude Desktop n’est pas configurable automatiquement. Selon le guide d’installation, Windows peut demander d’autoriser l’accès par le pare-feu, sans quoi ToolHive ne peut pas lancer de serveurs MCP, et des données d’erreur et de performance sont envoyées à Sentry par défaut.',
     },
+    {
+      slug: 'caretaky',
+      role: 'Vérifier disque et système avec un modèle local',
+      bestFor: 'Trouver ce qui remplit le disque',
+      why: '**Caretaky est un nettoyeur Mac et Windows avec son propre serveur MCP : un client IA peut demander ce qui remplit le disque.** Selon le [guide LM Studio de l’éditeur](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), aucune donnée de fichier ne part en ligne quand le modèle tourne sur votre ordinateur ; il doit gérer les appels d’outils avec un contexte d’au moins 16 384.',
+      skip: 'À éviter si vous n’installez que des logiciels signés : la [version Windows](https://www.caretaky.com/windows) est une bêta gratuite sans certificat de signature, et le code source n’est pas publié. Avec « Let AI apps clean », l’IA peut aussi supprimer ; laissez-le désactivé au début.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale MCP-Server für den Mac: 8 Empfehlungen für Mail, Notizen, Code und Mac-Apps',
-  seoTitle: 'Beste MCP-Server für den Mac: 8 Tipps für lokale KI',
-  metaDescription: 'Acht MCP-Server für den Mac: LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram u. a. nach macOS-Version, Installationsweg, Clients und Lizenz.',
-  twitterDescription: 'Welche MCP-Server passen auf Ihren Mac? Acht Werkzeuge für Mail, Notizen, Meetings, Code, Gedächtnis und App-Steuerung, nach macOS-Version, Installationsweg und den Clients, die der Hersteller nennt.',
-  intro: 'Acht Werkzeuge decken die wichtigsten Wege ab, einen KI-Client auf dem Mac mit Ihren Mac-Apps, Notizen, Meetings, Code und Gedächtnis zu verbinden: {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix} und {app:toolhive}. Diese Liste gilt für Mac-Installationen und richtet sich deshalb nach macOS-Version, Chip, Installationsweg und den Clients, die der jeweilige Hersteller nennt; die [Liste für alle Systeme](/power-local-llm/best-local-mcp-servers) behandelt das ganze Feld. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag MCP-Server und Skills auf.',
+  title: 'Beste lokale MCP-Server für den Mac: 9 Empfehlungen für Mail, Notizen, Code und Mac-Apps',
+  seoTitle: 'Beste MCP-Server für den Mac: 9 Tipps für lokale KI',
+  metaDescription: 'Neun MCP-Server für den Mac: LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram u. a. nach macOS-Version, Installationsweg, Clients und Lizenz.',
+  twitterDescription: 'Welche MCP-Server passen auf Ihren Mac? Neun Werkzeuge für Mail, Notizen, Meetings, Code, Gedächtnis und App-Steuerung, nach macOS-Version, Installationsweg und den Clients, die der Hersteller nennt.',
+  intro: 'Neun Werkzeuge decken die wichtigsten Wege ab, einen KI-Client auf dem Mac mit Ihren Mac-Apps, Notizen, Meetings, Code und Gedächtnis zu verbinden: {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix} und {app:toolhive}. Diese Liste gilt für Mac-Installationen und richtet sich deshalb nach macOS-Version, Chip, Installationsweg und den Clients, die der jeweilige Hersteller nennt; die [Liste für alle Systeme](/power-local-llm/best-local-mcp-servers) behandelt das ganze Feld. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag MCP-Server und Skills auf.',
   audience: 'Mac-Nutzer, die eine lokale KI-App oder einen Coding-Agenten betreiben und ihm Zugriff auf Mac-Apps, Notizen, Meetings, Code oder Gedächtnis geben möchten',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste MCP-Server für den Mac',
@@ -15,6 +15,7 @@ export const copy: ListCopy = {
     question: 'Welche MCP-Server sollte ich für einen Mac wählen?',
     answer: 'Das hängt davon ab, was Ihr KI-Client erreichen soll, und von macOS-Version und Chip. LocalMCP und Keeploop erreichen Mac-Apps wie Mail, Kalender und Notizen, Peekaboo sieht und bedient Mac-Apps, QMD, Minutes, Engram und Repomix decken Notizen, Meetings, Gedächtnis und Code ab, und ToolHive führt Server in Containern aus.',
     bullets: [
+      'Speicherplatz und Systemzustand: Caretaky (kostenlose Mac-App, Pro für KI-Apps; Windows-Beta kostenlos).',
       'Mail, Kalender und Notizen des Macs: LocalMCP (kostenpflichtig, Einmalkauf, macOS 15 oder neuer). Dieselbe Aufgabe mit kostenlosem Tarif: Keeploop (Apple Silicon, macOS 26 oder neuer).',
       'Mac-Apps sehen und bedienen: Peekaboo (kostenlos, MIT, macOS 15 oder neuer).',
       'Notizen und Dokumente: QMD (kostenlos, MIT). Meetings und Sprachmemos als Markdown: Minutes (kostenlos, MIT, Homebrew).',
@@ -24,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht MCP-Server sind für den Mac nach macOS-Version, Chip, Installationsweg und den vom Hersteller genannten Clients ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun MCP-Server sind für den Mac nach macOS-Version, Chip, Installationsweg und den vom Hersteller genannten Clients ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzen kann, und ein MCP-Server ist das Programm, das sie bereitstellt. Auf dem Mac kann ein solcher Server aus dem Mac App Store, von einem Disk-Image, über Homebrew oder npm kommen, und macOS verlangt Ihre Zustimmung zu Zugriffen wie Bildschirmaufnahme oder Bedienungshilfen. Ein Server läuft mit den Rechten, die Sie ihm geben; entscheidend ist daher, was er erreichen kann, nicht sein Name.',
     items: [
       'Mac-Apps: {app:localmcp} und {app:keeploop} erreichen Mail, Kalender, Notizen und Kontakte; {app:peekaboo} sieht und bedient Mac-Apps.',
@@ -38,6 +39,7 @@ export const copy: ListCopy = {
     title: 'Welcher Server für welche Mac-Situation',
     text: '**Prüfen Sie macOS-Version und den KI-Client, den Sie nutzen, und wählen Sie dann danach, was der Client erreichen soll.** Diese Seite gilt nur für den Mac; die [Liste für alle Systeme](/power-local-llm/best-local-mcp-servers) zeigt das ganze Feld, und jede Zeile unten nennt das Werkzeug, das Sie zuerst ausprobieren sollten.',
     items: [
+      '**Volle Festplatte oder langsamer Rechner:** {app:caretaky}.',
       '**Mail, Kalender, Kontakte und Notizen Ihres Macs, installiert aus dem Mac App Store:** {app:localmcp}. **Dieselben Apps plus Nachrichten und Slack, mit Regeln zum Erlauben, Nachfragen oder Blockieren, unter macOS 26:** {app:keeploop}.',
       '**Ein Agent, der Mac-Apps sieht und bedient:** {app:peekaboo}, das Zugriff auf Bildschirmaufnahme und Bedienungshilfen braucht; für das ganze Feld siehe die [Liste der Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents).',
       '**Markdown-Notizen und Dokumente:** {app:qmd}, installiert mit npm oder Bun plus Homebrew SQLite. **Meetings und Sprachmemos als Markdown-Dateien:** {app:minutes}, installiert als Homebrew-Cask.',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**ToolHive ist eine Apache-2.0-Plattform von Stacklok, die MCP-Server in isolierten Containern ausführt und mit Ihrem KI-Client verbindet, über eine Desktop-App oder die Kommandozeile.** Die [Installationsanleitung](https://docs.stacklok.com/toolhive/guides-ui/install) nennt ein Mac-DMG für Apple Silicon oder Intel und verlangt Docker Desktop, Podman Desktop, Colima oder Rancher Desktop. Die [Client-Tabelle](https://docs.stacklok.com/toolhive/reference/client-compatibility) führt Claude Code, Cursor und LM Studio unter den Clients auf, die es für Sie einrichten kann.',
       skip: 'Verzichten Sie darauf, wenn Sie keine Container-Laufzeit installieren möchten oder Claude Desktop Ihr Client ist, denn die Client-Tabelle führt Claude Desktop als nicht automatisch konfigurierbar. Laut Installationsanleitung sendet die Desktop-App standardmäßig Fehler- und Leistungsdaten an Sentry, was Sie in den Einstellungen abschalten können, und ein Container schränkt ein, was ein Server erreichen kann, ist aber keine Garantie.',
     },
+    {
+      slug: 'caretaky',
+      role: 'Speicherplatz und Systemzustand per lokalem Modell prüfen',
+      bestFor: 'Finden, was die Festplatte füllt',
+      why: '**Caretaky ist ein Cleaner für Mac und Windows mit eigenem MCP-Server: Ein KI-Client kann fragen, was die Festplatte füllt.** Laut [LM-Studio-Anleitung des Herstellers](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) gehen keine Dateidaten ins Netz, wenn das Modell auf Ihrem Computer läuft; es braucht Tool-Aufrufe und mindestens 16.384 Kontextlänge.',
+      skip: 'Nichts für Sie, wenn Sie für die KI-Anbindung nicht zahlen möchten: Auf dem Mac braucht sie Pro oder die 7-Tage-Testphase, und der Quellcode ist nicht veröffentlicht. Ist „Let AI apps clean“ an, kann die KI auch löschen; lassen Sie den Schalter zunächst aus.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -152,7 +161,7 @@ export const copy: ListCopy = {
       { q: 'Brauche ich Node.js oder Homebrew für die Installation?', a: 'Nicht für alle. LocalMCP kommt aus dem Mac App Store, und Keeploop und ToolHive werden von einem Disk-Image installiert. Engram, Minutes, Repomix und Peekaboo bieten Homebrew, QMD wird mit npm oder Bun installiert, und die Wege über npm und npx brauchen Node.js, wofür die Seiten von QMD und Peekaboo Version 22 oder neuer nennen.' },
       { q: 'Welche dieser Server laufen nur auf einem Mac?', a: 'Die Verzeichniseinträge führen für LocalMCP, Keeploop und Peekaboo nur den Mac auf, ebenso für Verdict, das keine der Empfehlungen ist. Die übrigen Empfehlungen führen weitere Systeme auf; dafür gibt es die [Windows-Liste](/power-local-llm/best-local-mcp-servers-for-windows) und die [Linux-Liste](/power-local-llm/best-local-mcp-servers-for-linux), und prüfen Sie für Ihr System die Seite des Herstellers.' },
       { q: 'Welche macOS-Rechte verlangen sie?', a: 'Die für diese Liste gelesenen Seiten nennen nur wenige. Die [README von Peekaboo](https://github.com/openclaw/Peekaboo#readme) nennt Bildschirmaufnahme und Bedienungshilfen, und der [App-Store-Eintrag von LocalMCP](https://apps.apple.com/us/app/localmcp/id6811374818) sagt, dass Notizen und iMessage die macOS-Automatisierungsfreigabe brauchen. Lesen Sie jede Abfrage, bevor Sie zustimmen, und erteilen Sie Zugriff nur einer App, die Sie von der Seite des Herstellers installiert haben.' },
-      { q: 'Funktionieren diese Server auf einem Intel-Mac?', a: 'Das hängt davon ab. Keeploop nennt Apple Silicon, Minutes nennt Macs mit Apple Silicon, und ToolHive bietet ein DMG für Apple Silicon oder Intel; die für die übrigen Empfehlungen gelesenen Seiten nennen keinen Chip. Prüfen Sie Ihren Chip unter „Über diesen Mac“ und die Seite des Herstellers, bevor Sie installieren.' },
+      { q: 'Funktionieren diese Server auf einem Intel-Mac?', a: 'Das hängt davon ab. Keeploop nennt Apple Silicon, Minutes nennt Macs mit Apple Silicon, und ToolHive bietet ein DMG für Apple Silicon oder Intel; die für die übrigen Empfehlungen gelesenen Seiten nennen keinen Chip. Prüfen Sie Ihren Chip unter „Über diesen Mac“ und die Seite des Herstellers, bevor Sie installieren. Caretaky nennt beide.' },
       { q: 'Senden MCP-Server meine Daten ins Internet?', a: 'Ein Server läuft auf Ihrem Mac, aber der verbundene KI-Client erhält, was der Server liefert, und kann es an ein gehostetes Modell weitergeben. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann für einzelne Funktionen Cloud-Dienste nutzen, etwa die optionalen Zusammenfassungen bei Minutes oder den Verbindungsdienst bei Keeploop.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },
     ],

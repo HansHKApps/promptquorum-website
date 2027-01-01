@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルMCPサーバーおすすめ8選：デスクトップ操作・記憶・コード・コンテナをつなぐ',
-  seoTitle: 'Windows向けMCPサーバーおすすめ8選：ローカルAI',
-  metaDescription: 'Windows向けのMCPサーバー8つを紹介します。DeskDive、Cua、Engram、Basic Memory、Codannaなど。導入方法、署名の注意点、対応クライアント、ライセンスを比較します。',
-  twitterDescription: 'WindowsではどのMCPサーバーを選べばよいか。デスクトップ操作、記憶、メモ、コード、会議、コンテナ向けの8つを、導入方法、署名の注意点、各開発元が挙げるクライアントで紹介します。',
-  intro: 'WindowsのAIクライアントを、Windowsのアプリ、記憶、メモ、コード、会議、コンテナにつなぐ主な方法を、次の8つのツールでカバーしています。{app:deskdive}、{app:cua}、{app:engram}、{app:basic-memory}、{app:codanna}、{app:repomix}、{app:minutes}、{app:toolhive}です。このリストはWindowsへの導入を前提に、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントで選んでいます。全システム共通の選択肢は[全システム向けリスト](/power-local-llm/best-local-mcp-servers)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはMCPサーバーとスキルのタグが付いたWindows対応アプリ{N}件を掲載しています。',
+  title: 'Windows向けローカルMCPサーバーおすすめ9選：デスクトップ操作・記憶・コード・コンテナをつなぐ',
+  seoTitle: 'Windows向けMCPサーバーおすすめ9選：ローカルAI',
+  metaDescription: 'Windows向けのMCPサーバー9つを紹介します。DeskDive、Cua、Engram、Basic Memory、Codannaなど。導入方法、署名の注意点、対応クライアント、ライセンスを比較します。',
+  twitterDescription: 'WindowsではどのMCPサーバーを選べばよいか。デスクトップ操作、記憶、メモ、コード、会議、コンテナ向けの9つを、導入方法、署名の注意点、各開発元が挙げるクライアントで紹介します。',
+  intro: 'WindowsのAIクライアントを、Windowsのアプリ、記憶、メモ、コード、会議、コンテナにつなぐ主な方法を、次の9つのツールでカバーしています。{app:caretaky}、{app:deskdive}、{app:cua}、{app:engram}、{app:basic-memory}、{app:codanna}、{app:repomix}、{app:minutes}、{app:toolhive}です。このリストはWindowsへの導入を前提に、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントで選んでいます。全システム共通の選択肢は[全システム向けリスト](/power-local-llm/best-local-mcp-servers)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはMCPサーバーとスキルのタグが付いたWindows対応アプリ{N}件を掲載しています。',
   audience: 'ローカルAIアプリやコーディングエージェントをWindowsで動かし、デスクトップアプリ、記憶、メモ、コード、会議へのアクセスを与えたい方',
   readTime: '9分で読める',
   primaryTerm: 'Windows向けMCPサーバー',
@@ -24,6 +24,7 @@ export const copy: ListCopy = {
     question: 'WindowsではどのMCPサーバーを選べばよいですか。',
     answer: 'AIクライアントに何へ届かせたいか、そして導入方法で決まります。DeskDiveとCuaはエージェントにWindowsアプリを操作させ、Engram、Basic Memory、Codanna、Repomixは記憶、メモ、コードを担当し、Minutesは会議を、ToolHiveはサーバーをコンテナで動かします。',
     bullets: [
+      'ディスク容量と状態確認：Caretaky（Macアプリは無料、AI接続はPro。Windowsベータは無料）。',
       'Windowsアプリを操作する：DeskDive（無料、MITまたはApache-2.0、PowerShellのスクリプトまたはzip）、またはCua Driver（フリーミアム、MIT）。',
       'コーディングエージェントの記憶：Engram（無料、MIT、zipまたはgo install）。Markdownファイルのメモ：Basic Memory（フリーミアム、AGPL-3.0、uv）。',
       'コード：検索とコールグラフはCodanna（無料、Apache-2.0）、リポジトリを1ファイルにまとめるのはRepomix（無料、MIT）。',
@@ -33,7 +34,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windowsに合わせて、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントでMCPサーバー8つを選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録によります。',
+    one: 'Windowsに合わせて、導入方法、各開発元が示す署名とセキュリティの注意点、各開発元が挙げるクライアントでMCPサーバー9つを選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録によります。',
     plain: 'MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。Windowsでは、このようなサーバーをPowerShellのスクリプト、インストーラー、exeを含むzip、uv、npmから入れることがあり、Windowsはファイアウォールの規則を求めたり、署名のないランチャーをブロックしたりすることがあります。サーバーは与えたアクセス権で動くため、名前よりも何に届くかが重要です。',
     items: [
       'Windowsアプリ：{app:deskdive}と{app:cua}はエージェントにアプリを見て操作させ、{app:minutes}は会議と音声メモを記録します。',
@@ -47,6 +48,7 @@ export const copy: ListCopy = {
     title: 'Windowsの状況別に選ぶサーバー',
     text: '**導入方法と使っているAIクライアントを確認し、そのクライアントが何に届く必要があるかで選んでください。** このページはWindows専用です。全体像は[全システム向けリスト](/power-local-llm/best-local-mcp-servers)にあり、以下の各行で最初に試すツールを挙げています。',
     items: [
+      '**ディスクがいっぱい、動作が重い：**{app:caretaky}。',
       '**エージェントにWindowsアプリを見て操作させる：**{app:deskdive}（危険な操作では確認を求めます）、または{app:cua}（Win32とUI Automationを挙げています）。全体像は[コンピューター操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)をご覧ください。',
       '**自分のブラウザーをつなぐ：**{app:browser-mcp}は[サイト](https://browsermcp.io)でChrome、またはEdgeやBraveなどのChromium系ブラウザーとNode.js 20以降を挙げていますが、OSは示していません。{app:tabpilot}は[ページ](https://buildverse.fun/tabpilot)で、自動セットアップはWindowsではまだ準備できていないと述べています。頼る前に両方を確認してください。',
       '**エージェントのセッションをまたぐ記憶：**{app:engram}（zipまたはgo installで導入）。**エージェントがMarkdownファイルとして読み書きするメモ：**{app:basic-memory}（uvで導入）。',
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**ToolHiveは、Stacklokが提供するApache-2.0ライセンスのプラットフォームで、MCPサーバーを隔離されたコンテナで動かし、デスクトップアプリまたはコマンドラインからAIクライアントにつなぎます。**[導入ガイド](https://docs.stacklok.com/toolhive/guides-ui/install)はWindows 10または11（x64）、セットアップ用の実行ファイル、Docker Desktop、Podman Desktop、Rancher Desktopなどのコンテナ環境を挙げ、ファイルを`%LOCALAPPDATA%\\ToolHive`と`%APPDATA%\\ToolHive`に置くとしています。[クライアント対応表](https://docs.stacklok.com/toolhive/reference/client-compatibility)は、設定を任せられるクライアントとしてClaude Code、Cursor、LM Studioを挙げています。',
       skip: 'コンテナ環境を入れたくない方や、Claude Desktopを使う方には向きません。クライアント対応表では、Claude Desktopは自動設定できないとされています。導入ガイドによると、Windowsがファイアウォールでのアクセス許可を求めることがあり、許可しないとToolHiveはMCPサーバーを実行できません。また、エラーとパフォーマンスのデータが既定でSentryに送られます。',
     },
+    {
+      slug: 'caretaky',
+      role: 'ローカルモデルでディスクと状態を確認',
+      bestFor: 'ディスクを圧迫するものの特定',
+      why: '**CaretakyはMCPサーバーを内蔵したMac・Windows向けクリーナーで、AIクライアントがディスクを何が圧迫しているかを尋ねられます。**[開発元のLM Studioガイド](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)によると、モデルが手元で動けばファイル情報はネットに送られません。ツール呼び出しへの対応と16,384以上のコンテキスト長が必要です。',
+      skip: '署名済みソフトだけを入れたい方には向きません。[Windows版](https://www.caretaky.com/windows)は署名のない無料ベータで、ソースコードは非公開です。「Let AI apps clean」をオンにするとAIは削除もできるため、最初はオフにしてください。',
+    },
   ],
   table: {
-    title: '8つの推奨ツールの比較',
+    title: '9つの推奨ツールの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。',
   },
   how: {
@@ -204,7 +213,7 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込んで探せます。',
       '[ローカルのコーディングアシスタント・エージェント・ワークフローツール比較](/power-local-llm/local-llm-code-development-compared)：コーディングアシスタント、エージェントフレームワーク、ワークフローツールを比べるガイドで、MCPサーバーがつながる先を扱います。',
-      '[ローカルAI向けMCPサーバーとスキルおすすめ8選](/power-local-llm/best-local-mcp-servers)：すべてのシステムを対象にした親リスト。',
+      '[ローカルAI向けMCPサーバーとスキルおすすめ9選](/power-local-llm/best-local-mcp-servers)：すべてのシステムを対象にした親リスト。',
       '[Mac向けローカルMCPサーバー](/power-local-llm/best-local-mcp-servers-for-mac)、[Linux向け](/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン](/power-local-llm/best-local-mcp-servers-offline)：ほかのシステム向けと、インターネットなしで使う場合の姉妹リスト。',
       '[ローカルAIエージェント](/power-local-llm/best-local-ai-agents)、[ローカルのコンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ローカルのターミナル向けコーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[ローカルAIコードアシスタント](/power-local-llm/best-local-ai-code-assistants)：これらのサーバーを使うツールの隣接リスト。',
       '[OllamaとMCPのセットアップ：ローカルモデルをファイル・データベース・APIにつなぐ](/power-local-llm/local-ai-agents-with-mcp)：MCPでローカルモデルをつなぐセットアップガイド。',

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI용 MCP 서버·스킬 추천 8선: 파일·메일·코드·브라우저에 연결하기',
-  seoTitle: '로컬 AI용 MCP 서버·스킬 추천 8선: 연결 대상별 정리',
-  metaDescription: '로컬 AI용 MCP 서버와 스킬 도구 8가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.',
-  twitterDescription: '로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 8가지를 가격·플랫폼·라이선스와 함께 정리했습니다.',
-  intro: '로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 8가지로 대부분 다룰 수 있습니다: {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc}, {app:skillspector}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 {N}개를 모두 실었습니다.',
+  title: '로컬 AI용 MCP 서버·스킬 추천 9선: 파일·메일·코드·브라우저에 연결하기',
+  seoTitle: '로컬 AI용 MCP 서버·스킬 추천 9선: 연결 대상별 정리',
+  metaDescription: '로컬 AI용 MCP 서버와 스킬 도구 9가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.',
+  twitterDescription: '로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 9가지를 가격·플랫폼·라이선스와 함께 정리했습니다.',
+  intro: '로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 9가지로 대부분 다룰 수 있습니다: {app:caretaky}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc}, {app:skillspector}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 {N}개를 모두 실었습니다.',
   audience: '로컬 AI 앱이나 코딩 에이전트를 사용하며 파일, 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 싶고, 불러오는 스킬을 점검하려는 분',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI MCP 서버 추천',
@@ -15,6 +15,7 @@ export const copy: ListCopy = {
     question: '로컬 AI에는 어떤 MCP 서버를 골라야 합니까?',
     answer: '하나뿐인 최고의 서버는 없습니다. 서버마다 접근하는 대상이 다르기 때문입니다. AI 도구가 읽거나 실행해야 하는 대상에 맞는 서버부터 시작하고, 필요한 만큼의 가장 좁은 권한만 주며, 두 번째 서버는 필요할 때 추가하십시오. ToolHive와 SkillSpector는 데이터 소스가 아니라, 서버와 스킬을 더 조심스럽게 운영하도록 돕는 도구입니다.',
     bullets: [
+      '디스크 공간과 시스템 상태: Caretaky(Mac 앱 무료, AI 연결은 Pro. Windows 베타 무료).',
       '메모와 문서: QMD(무료, MIT). Mac의 메일·일정·메모: LocalMCP(유료, 1회 구매).',
       '코드: Codanna(무료, Apache-2.0). 세션을 넘는 기억: Basic Memory(프리미엄, AGPL-3.0).',
       '로그인한 브라우저: Browser MCP(무료, Apache-2.0).',
@@ -23,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 8가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.',
+    one: '로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 9가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓰게 해 주는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. 스킬은 코딩 에이전트가 불러오는 지침(경우에 따라 코드 포함)의 묶음입니다. 둘 다 사용자가 준 권한으로 동작하므로, 이름보다 무엇에 닿을 수 있는지가 더 중요합니다.',
     items: [
       '데이터: 메모와 문서는 {app:qmd}, Mac의 메일과 일정은 {app:localmcp}, 세션을 넘는 기억은 {app:basic-memory}.',
@@ -37,6 +38,7 @@ export const copy: ListCopy = {
     title: '용도별로 고르는 서버',
     text: '**먼저 AI 도구가 무엇에 접근해야 하는지로, 그다음 서버를 실행할 위치로 고르십시오.** 각 줄에 먼저 써 볼 도구를 적었습니다.',
     items: [
+      '**디스크가 가득 찼거나 컴퓨터가 느릴 때:** {app:caretaky}.',
       '**메모와 문서:** {app:qmd}. **Mac의 메일, 일정, 연락처, 메모:** {app:localmcp}.',
       '**코드베이스:** {app:codanna}. **세션을 넘어 이어지는 기억:** {app:basic-memory}.',
       '**로그인한 브라우저:** {app:browser-mcp}. 사이트별 승인과 감사 로그가 필요하면 {app:tabpilot}이 대안입니다.',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**SkillSpector는 에이전트 스킬을 설치하기 전에 위험한 지침과 코드가 있는지 확인하는 NVIDIA의 무료 Apache-2.0 라이선스 명령줄 스캐너입니다.** Git 저장소, ZIP 파일, 폴더, 단일 파일을 받아 위험 점수를 알려 줍니다. Python 또는 Docker로 Mac, Windows, Linux에서 실행되며, MCP 서버로도 실행할 수 있어 에이전트가 설치 전에 직접 점검할 수 있습니다.',
       skip: '안전 보장을 기대하신다면 맞지 않습니다. 샌드박스가 아니고 스킬을 실행하지 않으며, SAFE라는 결과도 증명이 아닙니다. [README](https://github.com/NVIDIA/SkillSpector#readme)에 따르면 기본 스캔은 대상 파일의 내용을 모델 엔드포인트로 보내므로, 정적 검사만 하려면 `--no-llm` 옵션을 쓰고, 분석을 자신의 기기에 두려면 제공자를 Ollama로 설정하십시오.',
     },
+    {
+      slug: 'caretaky',
+      role: '로컬 모델로 디스크와 시스템 상태 점검',
+      bestFor: '디스크를 채우는 항목 찾기',
+      why: '**Caretaky는 자체 MCP 서버를 갖춘 Mac·Windows 클리너로, AI 클라이언트가 무엇이 디스크를 채우는지 물을 수 있습니다.** [개발사의 LM Studio 안내서](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)에 따르면 모델이 내 컴퓨터에서 실행되면 파일 정보는 전송되지 않습니다. 도구 호출 지원과 16,384 이상의 컨텍스트 길이가 필요합니다.',
+      skip: 'Linux를 쓰거나 오픈 소스를 원한다면 맞지 않습니다. Mac의 AI 연결은 Pro가 필요하고 Windows 버전은 서명되지 않은 무료 베타이며, “Let AI apps clean”을 켜면 AI가 삭제할 수 있습니다.',
+    },
   ],
   table: {
-    title: '추천 8선 비교',
+    title: '추천 9선 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
