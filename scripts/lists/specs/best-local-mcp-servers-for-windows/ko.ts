@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 MCP 서버 추천 9선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기',
-  seoTitle: 'Windows용 MCP 서버 추천 9선: 로컬 AI 도구 정리',
-  metaDescription: 'Windows에서 쓸 MCP 서버 9가지를 소개합니다. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.',
-  twitterDescription: 'Windows에서는 어떤 MCP 서버를 고를까요? 데스크톱 제어, 메모리, 메모, 코드, 회의, 컨테이너를 위한 9가지 도구를 설치 방법, 서명 안내, 각 개발사가 밝힌 클라이언트별로 정리했습니다.',
-  intro: 'Windows의 AI 클라이언트를 Windows 앱, 메모리, 메모, 코드, 회의, 컨테이너에 연결하는 주요 방법을 다음 9가지 도구가 다룹니다. {app:caretaky}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes}, {app:toolhive}입니다. 이 목록은 Windows 설치를 기준으로 하므로 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Windows 앱 {N}개를 모두 실었습니다.',
+  title: 'Windows용 로컬 MCP 서버 추천 10선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기',
+  seoTitle: 'Windows용 MCP 서버 추천 10선: 로컬 AI 도구 정리',
+  metaDescription: 'Windows에서 쓸 MCP 서버 10가지. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.',
+  twitterDescription: 'Windows에서는 어떤 MCP 서버를 고를까요? 데스크톱 제어, 메모리, 메모, 코드, 회의, 컨테이너를 위한 10가지 도구를 설치 방법, 서명 안내, 각 개발사가 밝힌 클라이언트별로 정리했습니다.',
+  intro: 'Windows의 AI 클라이언트를 Windows 앱, 메모리, 메모, 코드, 회의, 컨테이너에 연결하는 주요 방법을 다음 10가지 도구가 다룹니다. {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes}, {app:toolhive}입니다. 이 목록은 Windows 설치를 기준으로 하므로 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Windows 앱 {N}개를 모두 실었습니다.',
   audience: 'Windows에서 로컬 AI 앱이나 코딩 에이전트를 실행하며 데스크톱 앱, 메모리, 메모, 코드, 회의에 대한 접근 권한을 주고 싶은 사용자',
-  readTime: '9분 읽기',
+  readTime: '10분 읽기',
   primaryTerm: 'Windows MCP 서버 추천',
   targetKeywords: [
     'windows mcp 서버',
@@ -25,6 +25,7 @@ export const copy: ListCopy = {
     answer: 'AI 클라이언트가 무엇에 접근해야 하는지, 그리고 어떻게 설치하고 싶은지에 따라 달라집니다. DeskDive와 Cua는 에이전트가 Windows 앱을 조작하게 하고, Engram, Basic Memory, Codanna, Repomix는 메모리, 메모, 코드를 맡으며, Minutes는 회의를, ToolHive는 서버를 컨테이너에서 실행합니다.',
     bullets: [
       '디스크 공간과 시스템 상태: Caretaky(Mac 앱 무료, AI 연결은 Pro. Windows 베타 무료).',
+      '모델 로드 전 브라우저 RAM 확보: Tabroost(탭 내리기 무료, Windows 도우미).',
       'Windows 앱 조작: DeskDive(무료, MIT 또는 Apache-2.0, PowerShell 스크립트 또는 zip), 또는 Cua Driver(프리미엄, MIT).',
       '코딩 에이전트의 메모리: Engram(무료, MIT, zip 또는 go install). Markdown 파일 메모: Basic Memory(프리미엄, AGPL-3.0, uv).',
       '코드: 검색과 호출 그래프는 Codanna(무료, Apache-2.0), 저장소를 파일 하나로 묶기는 Repomix(무료, MIT).',
@@ -34,7 +35,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows에 맞춰 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 9개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Windows에 맞춰 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 10개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓸 수 있게 하는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. Windows에서는 이런 서버를 PowerShell 스크립트, 설치 프로그램, exe가 든 zip, uv, npm으로 설치할 수 있으며, Windows가 방화벽 규칙을 요청하거나 서명되지 않은 실행기를 차단할 수 있습니다. 서버는 사용자가 준 권한으로 실행되므로 이름보다 무엇에 접근할 수 있는지가 더 중요합니다.',
     items: [
       'Windows 앱: {app:deskdive}와 {app:cua}는 에이전트가 앱을 보고 조작하게 하고, {app:minutes}는 회의와 음성 메모를 기록합니다.',
@@ -49,6 +50,7 @@ export const copy: ListCopy = {
     text: '**설치 방법과 사용하는 AI 클라이언트를 확인한 뒤, 클라이언트가 무엇에 접근해야 하는지에 따라 고르십시오.** 이 페이지는 Windows만 다룹니다. 더 넓은 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에 있으며, 아래 각 줄은 가장 먼저 써 볼 도구를 알려 줍니다.',
     items: [
       '**디스크가 가득 찼거나 컴퓨터가 느릴 때:** {app:caretaky}.',
+      '**브라우저가 차지한 RAM이 모델에 필요할 때(Windows):** {app:tabroost}.',
       '**에이전트가 Windows 앱을 보고 조작하게 하기:** {app:deskdive}(위험한 단계에서 확인을 요청합니다) 또는 {app:cua}(Win32와 UI Automation을 듭니다). 더 넓은 선택은 [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을 보십시오.',
       '**내 브라우저 연결하기:** {app:browser-mcp}는 [사이트](https://browsermcp.io)에서 Chrome이나 Edge, Brave 같은 Chromium 기반 브라우저와 Node.js 20 이상을 들지만 운영체제는 밝히지 않습니다. {app:tabpilot}은 [페이지](https://buildverse.fun/tabpilot)에서 자동 설정이 Windows에서는 아직 준비되지 않았다고 밝힙니다. 의존하기 전에 둘 다 확인하십시오.',
       '**에이전트 세션을 넘어 이어지는 메모리:** {app:engram}(zip 또는 go install로 설치). **에이전트가 Markdown 파일로 읽고 쓰는 메모:** {app:basic-memory}(uv로 설치).',
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**Caretaky는 자체 MCP 서버를 갖춘 Mac·Windows 클리너로, AI 클라이언트가 무엇이 디스크를 채우는지 물을 수 있습니다.** [개발사의 LM Studio 안내서](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)에 따르면 모델이 내 컴퓨터에서 실행되면 파일 정보는 전송되지 않습니다. 도구 호출 지원과 16,384 이상의 컨텍스트 길이가 필요합니다.',
       skip: '서명된 소프트웨어만 설치한다면 맞지 않습니다. [Windows 버전](https://www.caretaky.com/windows)은 서명 인증서가 없는 무료 베타이며 소스 코드는 공개되지 않았습니다. “Let AI apps clean”을 켜면 AI가 삭제도 할 수 있으므로 처음에는 꺼 두십시오.',
     },
+    {
+      slug: 'tabroost',
+      role: '모델 로드 전에 RAM 되찾기',
+      bestFor: 'Windows에서 RAM 확보',
+      why: '**Tabroost는 탭 절전 도구이며 Windows 도우미는 MCP 서버이기도 해서, AI 클라이언트가 모델이나 렌더링을 시작하기 전에 여유 RAM을 요청할 수 있습니다.** [개발사의 AI 도구 안내](https://ohteq.com/tabroost/ai-tools/)에 도구 다섯 가지와 Claude Code용 한 줄 설정이 있으며, 내린 탭은 클릭하면 돌아옵니다.',
+      skip: 'GPU 메모리가 부족하거나 Windows를 쓰지 않는다면 건너뛰세요. Tabroost는 GPU 메모리를 비우지 않고, 도우미는 Windows 전용이며, 로드된 탭 압축은 유료이고 소스 코드는 공개되지 않았습니다.',
+    },
   ],
   table: {
-    title: '추천 앱 9개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -213,7 +222,7 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.',
       '[로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 비교하는 가이드로, MCP 서버가 연결되는 대상을 다룹니다.',
-      '[로컬 AI용 MCP 서버·스킬 추천 9선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
+      '[로컬 AI용 MCP 서버·스킬 추천 10선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
       '[맥용 로컬 MCP 서버](/power-local-llm/best-local-mcp-servers-for-mac), [Linux용](/power-local-llm/best-local-mcp-servers-for-linux), [오프라인용](/power-local-llm/best-local-mcp-servers-offline): 다른 시스템과 인터넷 없이 쓰는 경우를 위한 자매 목록.',
       '[로컬 AI 에이전트](/power-local-llm/best-local-ai-agents), [로컬 컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [로컬 터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [로컬 AI 코드 어시스턴트](/power-local-llm/best-local-ai-code-assistants): 이 서버를 쓰는 도구의 인접 목록.',
       '[Ollama와 MCP 설정: 로컬 모델을 파일·데이터베이스·API에 연결하기](/power-local-llm/local-ai-agents-with-mcp): MCP로 로컬 모델을 연결하는 설정 가이드.',

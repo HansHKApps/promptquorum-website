@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores servidores MCP e skills para IA local: 9 opções para arquivos, e-mail, código e navegador',
-  seoTitle: 'Melhores servidores MCP e skills para IA local: 9 opções',
-  metaDescription: 'Nove servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.',
-  twitterDescription: 'Quais servidores MCP e skills escolher para IA local? Nove ferramentas para notas, e-mail do Mac, código, memória, navegador e checagem de skills, com preço, plataformas e licença.',
-  intro: 'Nove ferramentas cobrem as principais formas de dar a um app de IA local acesso às suas notas, aos dados do seu Mac, ao seu código, ao seu navegador e a uma memória, e de checar os skills que ele carrega: {app:caretaky}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} e {app:skillspector}. Esta lista diz qual escolher conforme o que sua ferramenta de IA precisa alcançar. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps marcados como servidores MCP e skills.',
+  title: 'Melhores servidores MCP e skills para IA local: 10 opções para arquivos, e-mail, código e navegador',
+  seoTitle: 'Melhores servidores MCP e skills para IA local: 10 opções',
+  metaDescription: 'Dez servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.',
+  twitterDescription: 'Quais servidores MCP e skills escolher para IA local? Dez ferramentas para notas, e-mail do Mac, código, memória, navegador e checagem de skills, com preço, plataformas e licença.',
+  intro: 'Dez ferramentas cobrem as principais formas de dar a um app de IA local acesso às suas notas, aos dados do seu Mac, ao seu código, ao seu navegador e a uma memória, e de checar os skills que ele carrega: {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} e {app:skillspector}. Esta lista diz qual escolher conforme o que sua ferramenta de IA precisa alcançar. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps marcados como servidores MCP e skills.',
   audience: 'Pessoas que usam um app de IA local ou um agente de código e querem dar a ele acesso a arquivos, notas, dados do Mac, código, navegador ou memória, e checar os skills que ele carrega',
-  readTime: '9 min de leitura',
+  readTime: '10 min de leitura',
   primaryTerm: 'melhores servidores MCP para IA local',
   targetKeywords: ['melhores servidores mcp', 'servidores mcp para ia local', 'servidor mcp local', 'servidor mcp ollama', 'servidor mcp claude code', 'segurança de skills de agentes', 'lista de servidores mcp'],
   leadAnswerBlock: '**Escolha pelo acesso de que precisa: QMD para notas e documentos, LocalMCP para e-mail e agenda do Mac, Codanna para código, Basic Memory para memória, Browser MCP para o navegador com login feito. O ToolHive roda servidores em contêineres. Analisar skills com o SkillSpector não é uma sandbox.**',
@@ -16,6 +16,7 @@ export const copy: ListCopy = {
     answer: 'Não existe um único melhor servidor, porque cada um alcança algo diferente. Comece por aquele que corresponde ao que sua ferramenta de IA precisa ler ou fazer, dê a ele o acesso mais estreito que bastar e acrescente um segundo só quando precisar. ToolHive e SkillSpector não são fontes de dados: ajudam a rodar servidores e skills com mais cuidado.',
     bullets: [
       'Espaço em disco e saúde do sistema: Caretaky (app Mac grátis, Pro para IA; beta do Windows grátis).',
+      'RAM do navegador antes de carregar um modelo: Tabroost (descarregamento grátis, assistente para Windows).',
       'Notas e documentos: QMD (grátis, MIT). E-mail, agenda e notas do Mac: LocalMCP (pago, compra única).',
       'Código: Codanna (grátis, Apache-2.0). Memória entre sessões: Basic Memory (freemium, AGPL-3.0).',
       'Seu navegador com login feito: Browser MCP (grátis, Apache-2.0).',
@@ -24,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove servidores MCP e ferramentas de skills, escolhidos pelo que deixam um app de IA local alcançar; preço, plataformas e licença vêm do registro de cada app.',
+    one: 'Dez servidores MCP e ferramentas de skills, escolhidos pelo que deixam um app de IA local alcançar; preço, plataformas e licença vêm do registro de cada app.',
     plain: 'MCP (Model Context Protocol) é um padrão aberto que permite a um app de IA usar ferramentas e dados externos, e um servidor MCP é o programa que os oferece. Um skill é um pacote de instruções, às vezes com código, que um agente de código carrega. Ambos rodam com o acesso que você dá a eles, então importa mais o que conseguem alcançar do que o nome.',
     items: [
       'Dados: {app:qmd} para notas e documentos, {app:localmcp} para e-mail e agenda do Mac, {app:basic-memory} para memória entre sessões.',
@@ -39,6 +40,7 @@ export const copy: ListCopy = {
     text: '**Escolha primeiro pelo que sua ferramenta de IA precisa alcançar e depois pelo lugar onde o servidor deve rodar.** Cada linha indica a ferramenta que vale testar primeiro.',
     items: [
       '**Disco cheio ou computador lento:** {app:caretaky}.',
+      '**Um modelo precisa da RAM que o navegador ocupa (Windows):** {app:tabroost}.',
       '**Suas notas e documentos:** {app:qmd}. **E-mail, agenda, contatos e notas do Mac:** {app:localmcp}.',
       '**Uma base de código:** {app:codanna}. **Uma memória que dure entre sessões:** {app:basic-memory}.',
       '**Seu navegador com login feito:** {app:browser-mcp}; {app:tabpilot} é a alternativa com aprovações por site e registro de auditoria.',
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**O Caretaky é um limpador para Mac e Windows com servidor MCP próprio: um cliente de IA pode perguntar o que enche o disco.** Segundo o [guia de LM Studio do desenvolvedor](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), nenhum dado de arquivos vai para a internet quando o modelo roda no seu computador; ele precisa suportar chamadas de ferramentas e contexto de 16.384 ou mais.',
       skip: 'Não é para você se usa Linux ou quer código aberto. No Mac a conexão com IA exige o Pro, a versão para Windows é um beta grátis sem assinatura e com “Let AI apps clean” a IA pode apagar.',
     },
+    {
+      slug: 'tabroost',
+      role: 'RAM de volta antes de o modelo carregar',
+      bestFor: 'Liberar RAM no Windows',
+      why: '**O Tabroost suspende abas e seu assistente para Windows também é um servidor MCP: um cliente de IA pode pedir RAM livre antes de iniciar um modelo ou uma renderização.** A [página de ferramentas de IA do desenvolvedor](https://ohteq.com/tabroost/ai-tools/) descreve cinco ferramentas e uma configuração de uma linha para o Claude Code; abas descarregadas voltam ao clique.',
+      skip: 'Não é para você se falta memória de vídeo ou se não usa Windows: o Tabroost não libera memória da GPU, o assistente é só para Windows, reduzir abas carregadas é pago e o código-fonte não é publicado.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

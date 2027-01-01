@@ -6159,6 +6159,11 @@
     "urlSlug": "caretaky-review",
     "url": "/power-local-llm/caretaky-review"
   },
+  "tabroost": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tabroost-review",
+    "url": "/power-local-llm/tabroost-review"
+  },
   "dognugget": {
     "cluster": "power-local-llm",
     "urlSlug": "dognugget-review",

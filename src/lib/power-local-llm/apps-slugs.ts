@@ -1168,6 +1168,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'ygor': 'ygor',
   'timesheetme': 'timesheetme',
   'caretaky': 'caretaky',
+  'tabroost': 'tabroost',
   'dognugget': 'dognugget',
   'cedesk': 'cedesk',
 }
