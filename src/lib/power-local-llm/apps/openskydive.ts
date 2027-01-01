@@ -52,7 +52,7 @@ export const app: ToolRecord = {
     version: '0.4.0',
     versionSourceUrl: 'https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0',
   },
-  verdict: 'Best for people who want to try a desktop agent with a local Ollama model or their own cloud key and who accept an alpha project with unsigned installers; limited by plain-text logs of typed text, an ask-first check the maker says misses some steps, local models tested only with Ollama on one Mac, a repository created in December 2026 and speed claims that rest on the maker's own tests.',
+  verdict: 'Best for people who want to try a desktop agent with a local Ollama model or their own cloud key and who accept an alpha project with unsigned installers; limited by plain-text logs of typed text, an ask-first check the maker says misses some steps, local models tested only with Ollama on one Mac, a repository created in December 2026 and speed claims that rest on the maker\'s own tests.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2027-01-01', // last push 2027-01-01, latest release v0.4.0 of 2026-12-31, read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/ThinkFlowLab/openSkydive',
