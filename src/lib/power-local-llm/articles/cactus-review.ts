@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Run `pip install -U cactus-compute`.",
           "Write a Python function and mark it with `@cactus.tool`.",
           "Create `cactus.Cactus(tools=[...])` and call `run()`; the first use downloads and caches the engine and weights.",
-          "For a machine without network, run `cactus fetch` in advance and follow the device guide."
+          "For a machine without network, run `cactus fetch` for the engine and `cactus download needle3` for the weights in advance, then follow the device guide."
         ]
       },
       "localModels": {
@@ -416,7 +416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Can Cactus run without a network connection?",
-            "a": "Yes, after the files are on the machine. The device guide documents an air-gapped setup, including `cactus fetch` to download the engine in advance."
+            "a": "Yes, after the files are on the machine. The device guide documents an air-gapped setup, including `cactus fetch` for the engine and `cactus download needle3` for the weights in advance."
           },
           {
             "q": "What happens if no tool fits my request?",
@@ -535,16 +535,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Cactus Test: Lokale Funktionsaufrufe mit 35-MB-Modell",
-    "seoTitle": "Cactus Test: Funktionsaufrufe mit 35-MB-Modell",
+    "title": "Cactus Review: Lokale Funktionsaufrufe mit 35-MB-Modell",
+    "seoTitle": "Cactus Review: Funktionsaufrufe mit 35-MB-Modell",
     "intro": "Cactus ist ein quelloffenes Python-Paket mit Laufzeitumgebung von [Cactus Compute](https://cactuscompute.com), das kleine Modelle für Funktionsaufrufe, Spracherkennung und Bildverständnis auf Ihrer eigenen Hardware ausführt. Es richtet sich an Entwickler, nicht an Menschen, die ein Chatfenster suchen.",
     "metaDescription": "Cactus führt Funktionsaufrufe mit einem 35-MB-Modell auf Ihrem Gerät aus, dazu Sprache und Bilder. Einrichtung, Anforderungen, Telemetrie und Alternativen.",
-    "twitterDescription": "Cactus im Test: lokale Funktionsaufrufe mit einem 35-MB-Modell, dazu Sprache und Bilder.",
+    "twitterDescription": "Cactus Review: lokale Funktionsaufrufe mit einem 35-MB-Modell, dazu Sprache und Bilder.",
     "audience": "Entwickler, die wissen wollen, was das aktuelle Cactus-Paket lokal ausführt, welche Grenzen gelten und was der gehostete Feinabstimmungsdienst mit hochgeladenen Daten macht.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "Cactus Test",
+    "primaryTerm": "Cactus Review",
     "targetKeywords": [
       "Cactus Test",
       "cactus compute",
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Cactus nicht selbst getestet. Dieser Test stützt sich auf README, Referenzdatei, PyPI-Eintrag und Website des Projekts."
+            "text": "PromptQuorum hat Cactus nicht selbst getestet. Dieser Beitrag stützt sich auf README, Referenzdatei, PyPI-Eintrag und Website des Projekts."
           }
         ]
       },
@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "`pip install -U cactus-compute` ausführen.",
           "Eine Python-Funktion schreiben und mit `@cactus.tool` kennzeichnen.",
           "`cactus.Cactus(tools=[...])` erzeugen und `run()` aufrufen; beim ersten Mal werden Engine und Gewichte geladen und zwischengespeichert.",
-          "Für Rechner ohne Netz vorab `cactus fetch` ausführen und dem Geräteleitfaden folgen."
+          "Für Rechner ohne Netz vorab `cactus fetch` (Engine) und `cactus download needle3` (Gewichte) ausführen und dem Geräteleitfaden folgen."
         ]
       },
       "localModels": {
@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Läuft Cactus ohne Netzverbindung?",
-            "a": "Ja, sobald die Dateien auf dem Gerät liegen. Der Geräteleitfaden beschreibt eine abgeschottete Einrichtung, unter anderem mit `cactus fetch` zum Vorab-Download der Engine."
+            "a": "Ja, sobald die Dateien auf dem Gerät liegen. Der Geräteleitfaden beschreibt eine abgeschottete Einrichtung, unter anderem mit `cactus fetch` für die Engine und `cactus download needle3` für die Gewichte vorab."
           },
           {
             "q": "Was passiert, wenn kein Werkzeug passt?",
@@ -965,8 +965,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterführende Artikel",
         "items": [
           "[llama.cpp erklärt](/de/power-local-llm/llama-cpp-explained): die Engine hinter vielen lokalen LLM-Werkzeugen.",
-          "[Llamatik im Test](/de/power-local-llm/llamatik-review): eine Offline-Chat-App mit eigenem SDK.",
-          "[Shimmy im Test](/de/power-local-llm/shimmy-review): ein lokaler Server als einzelne Datei.",
+          "[Llamatik Review](/de/power-local-llm/llamatik-review): eine Offline-Chat-App mit eigenem SDK.",
+          "[Shimmy Review](/de/power-local-llm/shimmy-review): ein lokaler Server als einzelne Datei.",
           "[Verzeichnis lokaler KI-Software](/de/directory): weitere Werkzeuge für lokale KI."
         ]
       }
@@ -979,16 +979,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Test Cactus : appels d’outils locaux avec un modèle de 35 Mo",
-    "seoTitle": "Test Cactus : appels d’outils en 35 Mo",
+    "title": "Avis Cactus : appels d’outils locaux avec un modèle de 35 Mo",
+    "seoTitle": "Avis Cactus : appels d’outils en 35 Mo",
     "intro": "Cactus est un paquet Python open source accompagné d’un moteur d’exécution de [Cactus Compute](https://cactuscompute.com). Il fait tourner de petits modèles d’appel de fonctions, de reconnaissance vocale et d’analyse d’images sur votre propre matériel. Il vise les développeurs, pas les personnes qui cherchent une fenêtre de discussion.",
     "metaDescription": "Cactus fait des appels d’outils avec un modèle de 35 Mo sur votre appareil, plus voix et vision. Installation, configuration, télémétrie, limites.",
-    "twitterDescription": "Test de Cactus : appels d’outils locaux avec un modèle de 35 Mo, plus voix et vision.",
+    "twitterDescription": "Avis sur Cactus : appels d’outils locaux avec un modèle de 35 Mo, plus voix et vision.",
     "audience": "Développeurs qui veulent savoir ce que le paquet Cactus actuel exécute en local, ses limites et ce que le service d’ajustement hébergé fait des données envoyées.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
-    "primaryTerm": "test Cactus",
+    "primaryTerm": "avis Cactus",
     "targetKeywords": [
       "test Cactus",
       "cactus compute",
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lancez `pip install -U cactus-compute`.",
           "Écrivez une fonction Python et marquez-la avec `@cactus.tool`.",
           "Créez `cactus.Cactus(tools=[...])` et appelez `run()` ; au premier usage, le moteur et les poids sont téléchargés et mis en cache.",
-          "Pour une machine sans réseau, lancez `cactus fetch` à l’avance et suivez le guide des appareils."
+          "Pour une machine sans réseau, lancez à l’avance `cactus fetch` (moteur) et `cactus download needle3` (poids) et suivez le guide des appareils."
         ]
       },
       "localModels": {
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Cactus fonctionne-t-il sans réseau ?",
-            "a": "Oui, une fois les fichiers présents sur la machine. Le guide des appareils décrit une installation isolée, avec notamment `cactus fetch` pour récupérer le moteur à l’avance."
+            "a": "Oui, une fois les fichiers présents sur la machine. Le guide des appareils décrit une installation isolée, avec notamment `cactus fetch` pour le moteur et `cactus download needle3` pour les poids, à récupérer à l’avance."
           },
           {
             "q": "Que se passe-t-il si aucun outil ne convient ?",
@@ -1409,8 +1409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "À lire aussi",
         "items": [
           "[llama.cpp expliqué](/fr/power-local-llm/llama-cpp-explained) : le moteur derrière de nombreux outils LLM locaux.",
-          "[Test de Llamatik](/fr/power-local-llm/llamatik-review) : une application de chat hors ligne avec son SDK.",
-          "[Test de Shimmy](/fr/power-local-llm/shimmy-review) : un serveur local en un seul binaire.",
+          "[Avis sur Llamatik](/fr/power-local-llm/llamatik-review) : une application de chat hors ligne avec son SDK.",
+          "[Avis sur Shimmy](/fr/power-local-llm/shimmy-review) : un serveur local en un seul binaire.",
           "[Annuaire des logiciels d’IA locale](/fr/directory) : d’autres outils d’IA locale."
         ]
       }
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ejecuta `pip install -U cactus-compute`.",
           "Escribe una función en Python y márcala con `@cactus.tool`.",
           "Crea `cactus.Cactus(tools=[...])` y llama a `run()`; el primer uso descarga y guarda en caché el motor y los pesos.",
-          "Para un equipo sin red, ejecuta antes `cactus fetch` y sigue la guía de dispositivos."
+          "Para un equipo sin red, ejecuta antes `cactus fetch` (motor) y `cactus download needle3` (pesos) y sigue la guía de dispositivos."
         ]
       },
       "localModels": {
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Puede Cactus funcionar sin red?",
-            "a": "Sí, una vez los archivos están en el equipo. La guía de dispositivos describe una instalación aislada, con `cactus fetch` para bajar el motor por adelantado."
+            "a": "Sí, una vez los archivos están en el equipo. La guía de dispositivos describe una instalación aislada, con `cactus fetch` para el motor y `cactus download needle3` para los pesos, por adelantado."
           },
           {
             "q": "¿Qué pasa si ninguna herramienta encaja?",
@@ -2120,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Execute `pip install -U cactus-compute`.",
           "Escreva uma função em Python e marque-a com `@cactus.tool`.",
           "Crie `cactus.Cactus(tools=[...])` e chame `run()`; no primeiro uso, o motor e os pesos são baixados e guardados em cache.",
-          "Para uma máquina sem rede, execute `cactus fetch` antes e siga o guia de dispositivos."
+          "Para uma máquina sem rede, execute antes `cactus fetch` (motor) e `cactus download needle3` (pesos) e siga o guia de dispositivos."
         ]
       },
       "localModels": {
@@ -2260,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Cactus roda sem rede?",
-            "a": "Sim, depois que os arquivos estão na máquina. O guia de dispositivos descreve uma instalação isolada, com o `cactus fetch` para baixar o motor antes."
+            "a": "Sim, depois que os arquivos estão na máquina. O guia de dispositivos descreve uma instalação isolada, com o `cactus fetch` para o motor e o `cactus download needle3` para os pesos, baixados antes."
           },
           {
             "q": "O que acontece se nenhuma ferramenta servir?",
@@ -2564,7 +2564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "`pip install -U cactus-compute`を実行します。",
           "Python関数を書き、`@cactus.tool`を付けます。",
           "`cactus.Cactus(tools=[...])`を作り`run()`を呼びます。初回にエンジンと重みがダウンロードされ保存されます。",
-          "ネットのない端末では事前に`cactus fetch`を実行し、デバイスガイドに従います。"
+          "ネットのない端末では事前に`cactus fetch`（エンジン）と`cactus download needle3`（重み）を実行し、デバイスガイドに従います。"
         ]
       },
       "localModels": {
@@ -2704,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ネットワークなしで動きますか？",
-            "a": "ファイルが端末にあれば動きます。機器向けガイドには隔離環境での手順があり、`cactus fetch`でエンジンを事前に取得できます。"
+            "a": "ファイルが端末にあれば動きます。機器向けガイドには隔離環境での手順があり、`cactus fetch`でエンジンを、`cactus download needle3`で重みを事前に取得できます。"
           },
           {
             "q": "該当するツールがない場合はどうなりますか？",
@@ -3008,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "运行 `pip install -U cactus-compute`。",
           "编写一个 Python 函数并加上 `@cactus.tool`。",
           "创建 `cactus.Cactus(tools=[...])` 并调用 `run()`；首次使用会下载并缓存引擎和权重。",
-          "无网络设备可提前运行 `cactus fetch`，并按设备指南操作。"
+          "无网络设备可提前运行 `cactus fetch`（引擎）和 `cactus download needle3`（权重），并按设备指南操作。"
         ]
       },
       "localModels": {
@@ -3148,7 +3148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "断网能用吗？",
-            "a": "文件下载到设备后可以。设备指南介绍了隔离环境部署，例如用 `cactus fetch` 提前下载引擎。"
+            "a": "文件下载到设备后可以。设备指南介绍了隔离环境部署，例如用 `cactus fetch` 提前下载引擎、用 `cactus download needle3` 提前下载权重。"
           },
           {
             "q": "如果没有合适的工具会怎样？",
@@ -3452,7 +3452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "نفّذ `pip install -U cactus-compute`.",
           "اكتب دالة Python وعلّمها بـ `@cactus.tool`.",
           "أنشئ `cactus.Cactus(tools=[...])` واستدعِ `run()`؛ في أول استخدام يُنزَّل المحرك والأوزان ويُحفظان.",
-          "للأجهزة بلا شبكة نفّذ `cactus fetch` مسبقاً واتبع دليل الأجهزة."
+          "للأجهزة بلا شبكة نفّذ مسبقاً `cactus fetch` (للمحرك) و`cactus download needle3` (للأوزان) واتبع دليل الأجهزة."
         ]
       },
       "localModels": {
@@ -3592,7 +3592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل يعمل Cactus دون شبكة؟",
-            "a": "نعم بعد وجود الملفات على الجهاز. يصف دليل الأجهزة إعدادًا معزولًا، منه `cactus fetch` لتنزيل المحرك مسبقًا."
+            "a": "نعم بعد وجود الملفات على الجهاز. يصف دليل الأجهزة إعدادًا معزولًا، منه `cactus fetch` لتنزيل المحرك و`cactus download needle3` لتنزيل الأوزان مسبقًا."
           },
           {
             "q": "ماذا يحدث إن لم تناسب طلبي أي أداة؟",
@@ -3896,7 +3896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "`pip install -U cactus-compute`를 실행합니다.",
           "Python 함수를 작성하고 `@cactus.tool`을 붙입니다.",
           "`cactus.Cactus(tools=[...])`를 만들고 `run()`을 호출합니다. 처음 쓸 때 엔진과 가중치를 내려받아 저장합니다.",
-          "네트워크가 없는 기기는 미리 `cactus fetch`를 실행하고 기기 안내서를 따릅니다."
+          "네트워크가 없는 기기는 미리 `cactus fetch`(엔진)와 `cactus download needle3`(가중치)를 실행하고 기기 안내서를 따릅니다."
         ]
       },
       "localModels": {
@@ -4036,7 +4036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "네트워크 없이도 동작합니까?",
-            "a": "파일이 기기에 있으면 동작합니다. 기기 안내서는 `cactus fetch`로 엔진을 미리 받는 등 폐쇄망 설정을 설명합니다."
+            "a": "파일이 기기에 있으면 동작합니다. 기기 안내서는 `cactus fetch`로 엔진을, `cactus download needle3`로 가중치를 미리 받는 등 폐쇄망 설정을 설명합니다."
           },
           {
             "q": "맞는 도구가 없으면 어떻게 됩니까?",

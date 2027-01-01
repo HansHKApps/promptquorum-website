@@ -504,11 +504,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Wingman AI Test: Sprach-Copilot für Spiele, der komplett lokal laufen kann",
-    "seoTitle": "Wingman AI Test: Sprach-Copilot, der lokal läuft",
+    "title": "Wingman AI Review: Sprach-Copilot für Spiele, der komplett lokal laufen kann",
+    "seoTitle": "Wingman AI Review: Sprach-Copilot, der lokal läuft",
     "intro": "Wingman AI der ShipBit GmbH aus Dortmund ist ein Sprach-Copilot für Star Citizen und andere Spiele: Sie sprechen, ein KI-Modell wählt einen Befehl, und die App drückt Tasten oder startet einen Skill. Das neueste Release ist 3.3.4 vom 24. Dezember 2026.",
     "metaDescription": "Wingman AI drückt Spieltasten nach freier Sprache und kann Sprache, Modell und Stimme auf Ihrem PC ausführen. Einrichtung, Regeln, Alternativen.",
-    "twitterDescription": "Wingman AI im Test: mit dem Spiel frei sprechen, Sprache, Modell und Stimme auf Wunsch auf dem eigenen PC.",
+    "twitterDescription": "Wingman AI Review: mit dem Spiel frei sprechen, Sprache, Modell und Stimme auf Wunsch auf dem eigenen PC.",
     "audience": "Für Spieler, die per Sprache steuern wollen und wissen müssen, was auf dem eigenen PC läuft und was an Server geht.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Wingman AI nicht selbst getestet. Dieser Test stützt sich auf offizielle Website, Rechtstexte und Repository."
+            "text": "PromptQuorum hat Wingman AI nicht selbst getestet. Dieser Beitrag stützt sich auf offizielle Website, Rechtstexte und Repository."
           }
         ]
       },
@@ -896,11 +896,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Test de Wingman AI : copilote vocal de jeu pouvant tourner en local",
-    "seoTitle": "Test Wingman AI : copilote vocal exécutable en local",
+    "title": "Avis sur Wingman AI : copilote vocal de jeu pouvant tourner en local",
+    "seoTitle": "Avis Wingman AI : copilote vocal exécutable en local",
     "intro": "Wingman AI, de ShipBit GmbH à Dortmund, est un copilote vocal pour Star Citizen et d’autres jeux : vous parlez, un modèle d’IA choisit une commande, et l’application appuie sur des touches ou lance un skill. La dernière version est la 3.3.4 du 24 décembre 2026.",
     "metaDescription": "Wingman AI appuie sur les touches à la voix et peut exécuter parole, modèle et voix sur votre PC. Installation, prérequis, règles des jeux.",
-    "twitterDescription": "Test de Wingman AI : parlez à votre jeu avec vos mots, avec parole, modèle et voix exécutables sur votre PC.",
+    "twitterDescription": "Avis sur Wingman AI : parlez à votre jeu avec vos mots, avec parole, modèle et voix exécutables sur votre PC.",
     "audience": "Pour les joueurs qui veulent commander à la voix et savoir ce qui tourne sur leur PC et ce qui part vers un serveur.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",

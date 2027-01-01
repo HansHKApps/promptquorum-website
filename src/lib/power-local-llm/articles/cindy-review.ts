@@ -417,12 +417,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-23",
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
-    "heroImage": "/images/cindy-review-hero-de.webp",
-    "title": "Cindy Test: Claude Code, Codex und Pi mitten in der Aufgabe wechseln",
-    "seoTitle": "Cindy Test: Claude Code und Codex im Lauf wechseln",
-    "intro": "Cindy ist ein quelloffener KI-Agent von XD Entertainment, der auf Ihrem Computer läuft und sich vom Smartphone aus weiterführen lässt. Er bündelt die Agent-Harnesses Claude Code, Codex und Pi und kann lokale Modelle über Ollama, llama.cpp oder LM Studio nutzen. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
+    "title": "Cindy Review: Claude Code, Codex und Pi mitten in der Aufgabe wechseln",
+    "seoTitle": "Cindy Review: Claude Code und Codex im Lauf wechseln",
+    "intro": "Cindy ist ein quelloffener KI-Agent von XD Entertainment, der auf Ihrem Computer läuft und sich vom Smartphone aus weiterführen lässt. Er bündelt die Agent-Harnesses Claude Code, Codex und Pi und kann lokale Modelle über Ollama, llama.cpp oder LM Studio nutzen. Dieser Beitrag zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
     "metaDescription": "Cindy übergibt laut Anbieter Aufgaben mittendrin von Claude Code an Codex oder Pi. Kostenloser Apache-2.0-Client, lokale Modelle in Beta, Einrichtung.",
-    "twitterDescription": "Cindy im Test: Aufgaben zwischen Claude Code, Codex und Pi wechseln, mit kostenlosem Open-Source-Client und lokalen Modellen in Beta.",
+    "twitterDescription": "Cindy Review: Aufgaben zwischen Claude Code, Codex und Pi wechseln, mit kostenlosem Open-Source-Client und lokalen Modellen in Beta.",
     "audience": "Menschen, die eine Agent-App für mehrere Coding-Harnesses und Geräte wollen und lokale Modelle ausprobieren, obwohl sie als Beta gekennzeichnet sind.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -537,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Cindy nicht selbst getestet. Dieser Test stützt sich auf Website, Repository, Dokumentation und Datenschutzerklärung."
+            "text": "PromptQuorum hat Cindy nicht selbst getestet. Dieser Beitrag stützt sich auf Website, Repository, Dokumentation und Datenschutzerklärung."
           }
         ]
       },
@@ -799,8 +798,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[QwenPaw Test](/de/power-local-llm/qwenpaw-review) — ein persönlicher Agent mit Gedächtnis und Chat-Kanälen.",
-          "[Ollama Test](/de/power-local-llm/ollama-review) — eine Laufzeit, die Cindy nutzen kann.",
+          "[QwenPaw Review](/de/power-local-llm/qwenpaw-review) — ein persönlicher Agent mit Gedächtnis und Chat-Kanälen.",
+          "[Ollama Review](/de/power-local-llm/ollama-review) — eine Laufzeit, die Cindy nutzen kann.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1210,11 +1209,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-fr.webp",
-    "title": "Test de Cindy : passer de Claude Code à Codex en pleine tâche",
-    "seoTitle": "Test de Cindy : Claude Code, Codex, Pi en relais",
-    "intro": "Cindy est un agent d’IA open source de XD Entertainment qui tourne sur votre ordinateur et se poursuit depuis le téléphone. Il regroupe les harnesses d’agent Claude Code, Codex et Pi et peut utiliser des modèles locaux via Ollama, llama.cpp ou LM Studio. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
+    "title": "Avis sur Cindy : passer de Claude Code à Codex en pleine tâche",
+    "seoTitle": "Avis sur Cindy : Claude Code, Codex, Pi en relais",
+    "intro": "Cindy est un agent d’IA open source de XD Entertainment qui tourne sur votre ordinateur et se poursuit depuis le téléphone. Il regroupe les harnesses d’agent Claude Code, Codex et Pi et peut utiliser des modèles locaux via Ollama, llama.cpp ou LM Studio. Cet avis couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
     "metaDescription": "Cindy relaie une tâche de Claude Code à Codex ou Pi en cours de route, selon l’éditeur. Client Apache-2.0 gratuit, modèles locaux en bêta.",
-    "twitterDescription": "Test de Cindy : passez une tâche entre Claude Code, Codex et Pi avec un client open source gratuit, modèles locaux en bêta.",
+    "twitterDescription": "Avis sur Cindy : passez une tâche entre Claude Code, Codex et Pi avec un client open source gratuit, modèles locaux en bêta.",
     "audience": "Personnes qui veulent une appli d’agents pour plusieurs harnesses de code et plusieurs appareils et acceptent d’essayer des modèles locaux malgré leur statut bêta.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1329,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a pas testé Cindy en pratique. Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité."
+            "text": "PromptQuorum n’a pas testé Cindy en pratique. Cet avis s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité."
           }
         ]
       },
@@ -1591,8 +1590,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de QwenPaw](/fr/power-local-llm/qwenpaw-review) — un agent personnel avec mémoire et canaux de messagerie.",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — un runtime que Cindy peut utiliser.",
+          "[Avis sur QwenPaw](/fr/power-local-llm/qwenpaw-review) — un agent personnel avec mémoire et canaux de messagerie.",
+          "[Avis sur Ollama](/fr/power-local-llm/ollama-review) — un runtime que Cindy peut utiliser.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }

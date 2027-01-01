@@ -461,16 +461,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "smart:EQ 4 Test: KI-EQ, der bis zu 10 Spuren entmaskiert",
-    "seoTitle": "smart:EQ 4 Test: KI-EQ gegen Maskierung im Mix",
+    "title": "smart:EQ 4 Review: KI-EQ, der bis zu 10 Spuren entmaskiert",
+    "seoTitle": "smart:EQ 4 Review: KI-EQ gegen Maskierung im Mix",
     "intro": "smart:EQ 4 ist ein kostenpflichtiges Equalizer-Plug-in mit geschlossenem Quellcode von [sonible](https://www.sonible.com/products/smarteq4/) aus Graz. Es läuft in Ihrer Audiosoftware unter macOS oder Windows und analysiert ein Signal, um eine Filterkurve für ein Zielprofil zu bilden. Die neueste Version ist 1.2.0 vom 28. Oktober 2026.",
     "metaDescription": "smart:EQ 4 ist der KI-EQ von sonible, der Maskierung über bis zu 10 Spuren verringert. Einrichtung, Systemanforderungen, Preis und DAW-Grenzen.",
-    "twitterDescription": "smart:EQ 4 im Test: sonibles KI-Equalizer verringert Maskierung über bis zu 10 gruppierte Spuren.",
+    "twitterDescription": "smart:EQ 4 Review: sonibles KI-Equalizer verringert Maskierung über bis zu 10 gruppierte Spuren.",
     "audience": "Nutzer von Heim- und Projektstudios, die vor der Testversion wissen wollen, ob smart:EQ 4 in ihrer DAW läuft und was es kostet.",
     "readTime": "4 Min. Lesezeit",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "smart:EQ 4 Test",
+    "primaryTerm": "smart:EQ 4 Review",
     "targetKeywords": [
       "smart:EQ 4 Test",
       "sonible smart:EQ 4",
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat smart:EQ 4 nicht selbst getestet. Dieser Test stützt sich auf die Seiten des Herstellers."
+            "text": "PromptQuorum hat smart:EQ 4 nicht selbst getestet. Dieser Beitrag stützt sich auf die Seiten des Herstellers."
           }
         ]
       },
@@ -795,8 +795,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[sonible smart:chain im Test](/de/power-local-llm/sonible-smartchain-review): der Channel Strip desselben Herstellers.",
-          "[AudioSmith im Test](/de/power-local-llm/audiosmith-review): ein lokales Stimm- und Musikstudio für den Mac.",
+          "[sonible smart:chain Review](/de/power-local-llm/sonible-smartchain-review): der Channel Strip desselben Herstellers.",
+          "[AudioSmith Review](/de/power-local-llm/audiosmith-review): ein lokales Stimm- und Musikstudio für den Mac.",
           "[Verzeichnis für lokale KI-Apps](/de/directory): der vollständige Katalog lokaler KI-Werkzeuge."
         ]
       }
@@ -809,11 +809,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Test smart:EQ 4 : l’EQ IA qui démasque jusqu’à 10 pistes",
-    "seoTitle": "Test smart:EQ 4 : EQ IA contre le masquage",
+    "title": "Avis smart:EQ 4 : l’EQ IA qui démasque jusqu’à 10 pistes",
+    "seoTitle": "Avis smart:EQ 4 : EQ IA contre le masquage",
     "intro": "smart:EQ 4 est un plug-in d’égalisation payant et fermé de [sonible](https://www.sonible.com/products/smarteq4/), à Graz en Autriche. Il tourne dans votre logiciel audio sur Mac ou Windows et analyse un signal pour construire une courbe de filtre vers un profil cible. La dernière version est la 1.2.0, datée du 28 octobre 2026.",
     "metaDescription": "smart:EQ 4, l’EQ IA de sonible, réduit le masquage sur jusqu’à 10 pistes. Installation, configuration requise, prix et limites de DAW.",
-    "twitterDescription": "Test de smart:EQ 4 : l’égaliseur IA de sonible réduit le masquage entre jusqu’à 10 pistes groupées.",
+    "twitterDescription": "Avis sur smart:EQ 4 : l’égaliseur IA de sonible réduit le masquage entre jusqu’à 10 pistes groupées.",
     "audience": "Utilisateurs de home studio qui veulent savoir si smart:EQ 4 tourne dans leur DAW et ce qu’il coûte avant l’essai.",
     "readTime": "4 min de lecture",
     "educationalLevel": "Beginner",

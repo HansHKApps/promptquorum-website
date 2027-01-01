@@ -459,11 +459,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "LiteRT-LM Test: Googles kostenlose On-Device-KI-Laufzeit",
-    "seoTitle": "LiteRT-LM Test: Die On-Device-Laufzeit hinter Chrome",
+    "title": "LiteRT-LM Review: Googles kostenlose On-Device-KI-Laufzeit",
+    "seoTitle": "LiteRT-LM Review: Die On-Device-Laufzeit hinter Chrome",
     "intro": "LiteRT-LM ist Googles quelloffene Schicht, um Sprachmodelle auf eigenen Geräten auszuführen, vom Android-Telefon bis zum Raspberry Pi. Die aktuelle Version ist v0.21.0 vom 17. Dezember 2026.",
     "metaDescription": "LiteRT-LM ist Googles kostenlose Laufzeit, die laut Google lokale KI in Chrome und Pixel Watch antreibt. Einrichtung, Hardware, Modelle, Fehler.",
-    "twitterDescription": "LiteRT-LM im Test: Googles On-Device-Laufzeit unter Apache-2.0, ein lokales Modell mit einem Befehl starten.",
+    "twitterDescription": "LiteRT-LM Review: Googles On-Device-Laufzeit unter Apache-2.0, ein lokales Modell mit einem Befehl starten.",
     "audience": "Entwickler, die ein Sprachmodell in eine App einbauen wollen, und Nutzer, die eine Kommandozeilen-Laufzeit mit lokaler API suchen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -589,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat LiteRT-LM nicht selbst getestet. Dieser Test stützt sich auf die offiziellen Seiten und das GitHub-Repository."
+            "text": "PromptQuorum hat LiteRT-LM nicht selbst getestet. Dieser Beitrag stützt sich auf die offiziellen Seiten und das GitHub-Repository."
           }
         ]
       },
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "So erhalten Sie es": "[v0.21.0 auf GitHub](https://github.com/google-ai-edge/LiteRT-LM/releases/tag/v0.21.0)"
           },
           {
-            "Option": "Test ohne Code",
+            "Option": "Ausprobieren ohne Code",
             "So erhalten Sie es": "[Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) für Android und iOS"
           }
         ],
@@ -836,11 +836,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Test de LiteRT-LM : le moteur d’IA embarquée gratuit de Google",
-    "seoTitle": "Test LiteRT-LM : le moteur embarqué derrière Chrome",
+    "title": "Avis sur LiteRT-LM : le moteur d’IA embarquée gratuit de Google",
+    "seoTitle": "Avis LiteRT-LM : le moteur embarqué derrière Chrome",
     "intro": "LiteRT-LM est la couche open source de Google qui exécute des modèles de langage sur vos propres appareils, du téléphone Android au Raspberry Pi. La version actuelle est la v0.21.0, publiée le 17 décembre 2026.",
     "metaDescription": "LiteRT-LM, moteur gratuit de Google, fait tourner selon lui l’IA locale de Chrome et Pixel Watch. Installation, matériel, modèles, erreurs.",
-    "twitterDescription": "Test de LiteRT-LM : le moteur embarqué de Google sous Apache-2.0, un modèle local lancé en une commande.",
+    "twitterDescription": "Avis sur LiteRT-LM : le moteur embarqué de Google sous Apache-2.0, un modèle local lancé en une commande.",
     "audience": "Les développeurs qui veulent intégrer un modèle dans une application et ceux qui cherchent un moteur en ligne de commande avec API locale.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",

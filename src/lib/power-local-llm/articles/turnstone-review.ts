@@ -259,28 +259,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "Item",
           "What the project says",
-          "Limit"
+          "Note"
         ],
         "rows": [
           {
             "Item": "Cloud accounts",
             "What the project says": "ChatGPT, Claude, Gemini and more via your plan or key",
-            "Limit": "Usage counts against your plan"
+            "Note": "Usage counts against your plan"
           },
           {
             "Item": "Ollama",
             "What the project says": "Local models on your computer, also offline",
-            "Limit": "Pick a model per Agent"
+            "Note": "Pick a model per Agent"
           },
           {
             "Item": "Other endpoints",
             "What the project says": "OpenAI-compatible, such as LM Studio; local CLI agents",
-            "Limit": "Set per Agent"
+            "Note": "Set per Agent"
           },
           {
             "Item": "Credits",
             "What the project says": "Optional prepaid usage; top-ups from $10 plus fee",
-            "Limit": "Only for Turnstone-managed models"
+            "Note": "Only for Turnstone-managed models"
           }
         ]
       },
@@ -424,12 +424,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/turnstone-review-hero-de.webp",
-    "title": "Turnstone Test: KI-Agenten mit editierbarem Gedächtnis",
-    "seoTitle": "Turnstone Test: Agenten mit offenem Gedächtnis",
-    "intro": "Turnstone ist eine Desktop-App von Crow Inc., die ein Team dauerhafter KI-Agenten mit dem KI-Abo, API-Schlüssel oder den Ollama-Modellen betreibt, die Sie schon haben. Die App ist kostenlos nutzbar, nicht quelloffen und noch unter Version 1.0. Der Test behandelt Modelle, Gedächtnis, Preise und Datenschutzgrenzen.",
+    "title": "Turnstone Review: KI-Agenten mit editierbarem Gedächtnis",
+    "seoTitle": "Turnstone Review: Agenten mit offenem Gedächtnis",
+    "intro": "Turnstone ist eine Desktop-App von Crow Inc., die ein Team dauerhafter KI-Agenten mit dem KI-Abo, API-Schlüssel oder den Ollama-Modellen betreibt, die Sie schon haben. Die App ist kostenlos nutzbar, nicht quelloffen und noch unter Version 1.0. Der Beitrag behandelt Modelle, Gedächtnis, Preise und Datenschutzgrenzen.",
     "metaDescription": "Turnstone betreibt KI-Agenten mit einem Gedächtnis, das Sie öffnen und bearbeiten können, mit eigenem KI-Abo, API-Schlüssel oder Ollama.",
-    "twitterDescription": "Turnstone im Test: KI-Agenten mit einem Gedächtnis aus bearbeitbaren Dateien, mit eigenem KI-Abo oder Ollama.",
+    "twitterDescription": "Turnstone Review: KI-Agenten mit einem Gedächtnis aus bearbeitbaren Dateien, mit eigenem KI-Abo oder Ollama.",
     "audience": "Menschen, die KI-Agenten über ihre Apps hinweg mit einem bereits bezahlten Abo nutzen wollen, auf den Speicherort des Gedächtnisses achten und wissen möchten, was die Ollama-Option abdeckt.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -544,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat Turnstone nicht selbst getestet. Dieser Test stützt sich auf Faktenseite, Changelog, Richtlinien und Handbuch des Anbieters."
+            "text": "PromptQuorum hat Turnstone nicht selbst getestet. Dieser Beitrag stützt sich auf Faktenseite, Changelog, Richtlinien und Handbuch des Anbieters."
           }
         ]
       },
@@ -669,28 +668,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "Punkt",
           "Laut Projekt",
-          "Grenze"
+          "Hinweis"
         ],
         "rows": [
           {
             "Punkt": "Cloud-Konten",
             "Laut Projekt": "ChatGPT, Claude, Gemini u. a. über Abo oder Schlüssel",
-            "Grenze": "Nutzung zählt gegen Ihr Abo"
+            "Hinweis": "Nutzung zählt gegen Ihr Abo"
           },
           {
             "Punkt": "Ollama",
             "Laut Projekt": "Lokale Modelle auf Ihrem Rechner, auch offline",
-            "Grenze": "Modell je Agent wählbar"
+            "Hinweis": "Modell je Agent wählbar"
           },
           {
             "Punkt": "Weitere Endpunkte",
             "Laut Projekt": "OpenAI-kompatibel, z. B. LM Studio; lokale CLI-Agenten",
-            "Grenze": "Je Agent einstellbar"
+            "Hinweis": "Je Agent einstellbar"
           },
           {
             "Punkt": "Credits",
             "Laut Projekt": "Optionale Vorauszahlung; Aufladung ab 10 $ plus Gebühr",
-            "Grenze": "Nur für von Turnstone verwaltete Modelle"
+            "Hinweis": "Nur für von Turnstone verwaltete Modelle"
           }
         ]
       },
@@ -1072,28 +1071,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "Elemento",
           "Según el proyecto",
-          "Límite"
+          "Nota"
         ],
         "rows": [
           {
             "Elemento": "Cuentas en la nube",
             "Según el proyecto": "ChatGPT, Claude, Gemini y más con tu plan o clave",
-            "Límite": "El uso cuenta contra tu plan"
+            "Nota": "El uso cuenta contra tu plan"
           },
           {
             "Elemento": "Ollama",
             "Según el proyecto": "Modelos locales en tu equipo, también sin conexión",
-            "Límite": "Modelo a elegir por agente"
+            "Nota": "Modelo a elegir por agente"
           },
           {
             "Elemento": "Otros endpoints",
             "Según el proyecto": "Compatibles con OpenAI, p. ej. LM Studio; agentes CLI locales",
-            "Límite": "Se fija por agente"
+            "Nota": "Se fija por agente"
           },
           {
             "Elemento": "Créditos",
             "Según el proyecto": "Uso prepago opcional; recargas desde 10 $ más comisión",
-            "Límite": "Solo para modelos gestionados por Turnstone"
+            "Nota": "Solo para modelos gestionados por Turnstone"
           }
         ]
       },
@@ -1230,12 +1229,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/turnstone-review-hero-fr.webp",
-    "title": "Test Turnstone : des agents IA à la mémoire modifiable",
-    "seoTitle": "Test Turnstone : agents à mémoire modifiable",
-    "intro": "Turnstone est une application de bureau de Crow Inc. qui fait tourner une équipe d’agents IA persistants avec l’abonnement IA, la clé d’API ou les modèles Ollama que vous avez déjà. Elle est gratuite, à code fermé et reste sous la version 1.0. Ce test couvre les modèles, la mémoire, les tarifs et les limites de confidentialité.",
+    "title": "Avis Turnstone : des agents IA à la mémoire modifiable",
+    "seoTitle": "Avis Turnstone : agents à mémoire modifiable",
+    "intro": "Turnstone est une application de bureau de Crow Inc. qui fait tourner une équipe d’agents IA persistants avec l’abonnement IA, la clé d’API ou les modèles Ollama que vous avez déjà. Elle est gratuite, à code fermé et reste sous la version 1.0. Cet avis couvre les modèles, la mémoire, les tarifs et les limites de confidentialité.",
     "metaDescription": "Turnstone fait tourner des agents IA avec une mémoire que vous ouvrez et modifiez, sur votre abonnement IA, une clé d’API ou Ollama.",
-    "twitterDescription": "Test de Turnstone : des agents IA à la mémoire en fichiers modifiables, sur votre abonnement IA ou Ollama.",
+    "twitterDescription": "Avis sur Turnstone : des agents IA à la mémoire en fichiers modifiables, sur votre abonnement IA ou Ollama.",
     "audience": "Personnes qui veulent des agents IA travaillant dans leurs applis avec un abonnement déjà payé, qui regardent où la mémoire est stockée et qui veulent savoir ce que couvre l’option Ollama.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1475,28 +1473,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "Élément",
           "Selon le projet",
-          "Limite"
+          "Remarque"
         ],
         "rows": [
           {
             "Élément": "Comptes cloud",
             "Selon le projet": "ChatGPT, Claude, Gemini et plus via votre abonnement ou clé",
-            "Limite": "L’usage compte sur votre abonnement"
+            "Remarque": "L’usage compte sur votre abonnement"
           },
           {
             "Élément": "Ollama",
             "Selon le projet": "Modèles locaux sur votre ordinateur, aussi hors ligne",
-            "Limite": "Modèle au choix par agent"
+            "Remarque": "Modèle au choix par agent"
           },
           {
             "Élément": "Autres points d’accès",
             "Selon le projet": "Compatibles OpenAI, p. ex. LM Studio ; agents CLI locaux",
-            "Limite": "Réglé par agent"
+            "Remarque": "Réglé par agent"
           },
           {
             "Élément": "Crédits",
             "Selon le projet": "Usage prépayé facultatif ; recharges dès 10 $ plus frais",
-            "Limite": "Seulement pour les modèles gérés par Turnstone"
+            "Remarque": "Seulement pour les modèles gérés par Turnstone"
           }
         ]
       },
@@ -1878,28 +1876,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "項目",
           "プロジェクトの説明",
-          "制約"
+          "備考"
         ],
         "rows": [
           {
             "項目": "クラウドのアカウント",
             "プロジェクトの説明": "自分のプランやキーでChatGPT・Claude・Geminiなど",
-            "制約": "利用はプランの上限に計上"
+            "備考": "利用はプランの上限に計上"
           },
           {
             "項目": "Ollama",
             "プロジェクトの説明": "自分のPC上のローカルモデル、オフラインでも可",
-            "制約": "エージェントごとに選択"
+            "備考": "エージェントごとに選択"
           },
           {
             "項目": "その他のエンドポイント",
             "プロジェクトの説明": "OpenAI互換（LM Studioなど）、ローカルCLIエージェント",
-            "制約": "エージェント単位で設定"
+            "備考": "エージェント単位で設定"
           },
           {
             "項目": "クレジット",
             "プロジェクトの説明": "任意の前払い利用、10ドルからのチャージと手数料",
-            "制約": "Turnstone管理のモデルのみ"
+            "備考": "Turnstone管理のモデルのみ"
           }
         ]
       },
@@ -2281,28 +2279,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "项目",
           "项目方说明",
-          "限制"
+          "备注"
         ],
         "rows": [
           {
             "项目": "云端账号",
             "项目方说明": "通过你的订阅或密钥使用 ChatGPT、Claude、Gemini 等",
-            "限制": "用量计入你的订阅"
+            "备注": "用量计入你的订阅"
           },
           {
             "项目": "Ollama",
             "项目方说明": "你电脑上的本地模型，离线也可用",
-            "限制": "可按智能体选模型"
+            "备注": "可按智能体选模型"
           },
           {
             "项目": "其他端点",
             "项目方说明": "兼容 OpenAI（如 LM Studio）；本地命令行智能体",
-            "限制": "按智能体设置"
+            "备注": "按智能体设置"
           },
           {
             "项目": "积分",
             "项目方说明": "可选的预付用量；10 美元起充值加手续费",
-            "限制": "仅限 Turnstone 管理的模型"
+            "备注": "仅限 Turnstone 管理的模型"
           }
         ]
       },
@@ -2684,28 +2682,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "Item",
           "Segundo o projeto",
-          "Limite"
+          "Nota"
         ],
         "rows": [
           {
             "Item": "Contas na nuvem",
             "Segundo o projeto": "ChatGPT, Claude, Gemini e mais pelo seu plano ou chave",
-            "Limite": "O uso conta no seu plano"
+            "Nota": "O uso conta no seu plano"
           },
           {
             "Item": "Ollama",
             "Segundo o projeto": "Modelos locais no seu computador, também offline",
-            "Limite": "Modelo escolhido por agente"
+            "Nota": "Modelo escolhido por agente"
           },
           {
             "Item": "Outros endpoints",
             "Segundo o projeto": "Compatíveis com a OpenAI, como LM Studio; agentes CLI locais",
-            "Limite": "Definido por agente"
+            "Nota": "Definido por agente"
           },
           {
             "Item": "Créditos",
             "Segundo o projeto": "Uso pré-pago opcional; recargas a partir de US$ 10 mais taxa",
-            "Limite": "Só para modelos gerenciados pelo Turnstone"
+            "Nota": "Só para modelos gerenciados pelo Turnstone"
           }
         ]
       },
@@ -3087,28 +3085,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "البند",
           "ما يذكره المشروع",
-          "الحد"
+          "ملاحظة"
         ],
         "rows": [
           {
             "البند": "حسابات سحابية",
             "ما يذكره المشروع": "ChatGPT وClaude وGemini وغيرها عبر خطتك أو مفتاحك",
-            "الحد": "يُحتسب الاستخدام على خطتك"
+            "ملاحظة": "يُحتسب الاستخدام على خطتك"
           },
           {
             "البند": "Ollama",
             "ما يذكره المشروع": "نماذج محلية على حاسوبك، وتعمل دون اتصال",
-            "الحد": "اختر النموذج لكل وكيل"
+            "ملاحظة": "اختر النموذج لكل وكيل"
           },
           {
             "البند": "نقاط وصول أخرى",
             "ما يذكره المشروع": "متوافقة مع OpenAI مثل LM Studio؛ وكلاء CLI محليون",
-            "الحد": "يُضبط لكل وكيل"
+            "ملاحظة": "يُضبط لكل وكيل"
           },
           {
             "البند": "الرصيد",
             "ما يذكره المشروع": "استخدام مسبق الدفع اختياري؛ شحن من 10 دولارات مع رسوم",
-            "الحد": "للنماذج التي يديرها Turnstone فقط"
+            "ملاحظة": "للنماذج التي يديرها Turnstone فقط"
           }
         ]
       },
@@ -3490,28 +3488,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "columns": [
           "항목",
           "프로젝트 설명",
-          "한계"
+          "비고"
         ],
         "rows": [
           {
             "항목": "클라우드 계정",
             "프로젝트 설명": "내 요금제나 키로 ChatGPT, Claude, Gemini 등",
-            "한계": "사용량은 내 요금제에 포함"
+            "비고": "사용량은 내 요금제에 포함"
           },
           {
             "항목": "Ollama",
             "프로젝트 설명": "내 컴퓨터의 로컬 모델, 오프라인에서도 가능",
-            "한계": "에이전트별 모델 선택"
+            "비고": "에이전트별 모델 선택"
           },
           {
             "항목": "기타 엔드포인트",
             "프로젝트 설명": "OpenAI 호환(LM Studio 등), 로컬 CLI 에이전트",
-            "한계": "에이전트별 설정"
+            "비고": "에이전트별 설정"
           },
           {
             "항목": "크레딧",
             "프로젝트 설명": "선택형 선불 사용량, 10달러부터 충전+수수료",
-            "한계": "Turnstone 관리 모델 전용"
+            "비고": "Turnstone 관리 모델 전용"
           }
         ]
       },
