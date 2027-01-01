@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          ""
+          "**With a local model, prompts go to your own server; with Leo’s built-in models they go to Brave.**"
         ],
         "items": [
           "Brave’s launch post says requests with Bring Your Own Model go from your device straight to the model endpoint, and that with a local model conversations and webpages never leave the device.",
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/brave-leo-review-hero-de.webp",
     "title": "Brave Leo Rezension: Seiten mit eigenem Modell befragen",
     "seoTitle": "Brave Leo Rezension: eigenes lokales Modell im Browser",
-    "intro": "Brave Leo ist der KI-Assistent im Brave-Browser. Er fasst Seiten zusammen, übersetzt und beantwortet Fragen; auf dem Desktop lässt er sich mit einem lokalen Modell verbinden, das Sie selbst betreiben, etwa mit Ollama. Dieser Test zeigt Bezug, lokale Einrichtung, Datenfluss und Alternativen.",
+    "intro": "Brave Leo ist der KI-Assistent im Brave-Browser. Er fasst Seiten zusammen, übersetzt und beantwortet Fragen; auf dem Desktop lässt er sich mit einem lokalen Modell verbinden, das Sie selbst betreiben, etwa mit Ollama. Diese Rezension zeigt Bezug, lokale Einrichtung, Datenfluss und Alternativen.",
     "metaDescription": "Brave Leo Rezension: der KI-Assistent im Brave-Browser, kostenlos, auf dem Desktop mit eigenem lokalen Ollama-Modell. Einrichtung, Daten, Alternativen.",
     "twitterDescription": "Brave Leo Rezension: ein Browser-KI-Assistent, der auf dem Desktop mit eigenem Ollama-Modell laufen kann.",
     "audience": "Menschen, die den Brave-Browser nutzen oder ausprobieren wollen und einen eingebauten KI-Assistenten suchen, optional mit einem Modell auf dem eigenen Rechner.",
@@ -713,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          ""
+          "**Mit einem lokalen Modell gehen Eingaben an Ihren eigenen Server, mit den eingebauten Modellen von Leo an Brave.**"
         ],
         "items": [
           "Laut Braves Ankündigung gehen Anfragen mit Bring Your Own Model direkt vom Gerät zum Modell-Endpunkt, und mit einem lokalen Modell verlassen Gespräche und Webseiten das Gerät nicht.",
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          ""
+          "**Con un modelo local, las consultas van a tu propio servidor; con los modelos integrados de Leo, van a Brave.**"
         ],
         "items": [
           "El anuncio de Brave dice que con Bring Your Own Model las solicitudes van del dispositivo directamente al endpoint del modelo y que, con un modelo local, las conversaciones y las páginas no salen del dispositivo.",
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/brave-leo-review-hero-fr.webp",
     "title": "Brave Leo : avis, interroger les pages avec votre modèle",
     "seoTitle": "Brave Leo : avis, votre modèle local dans le navigateur",
-    "intro": "Brave Leo est l’assistant d’IA intégré au navigateur Brave. Il résume des pages, traduit et répond aux questions ; sur ordinateur, il peut se connecter à un modèle local que vous exécutez vous-même, par exemple avec Ollama. Ce test couvre l’obtention, la configuration locale, ce qui part chez Brave et les alternatives.",
+    "intro": "Brave Leo est l’assistant d’IA intégré au navigateur Brave. Il résume des pages, traduit et répond aux questions ; sur ordinateur, il peut se connecter à un modèle local que vous exécutez vous-même, par exemple avec Ollama. Cet article couvre l’obtention, la configuration locale, ce qui part chez Brave et les alternatives.",
     "metaDescription": "Avis Brave Leo : l’assistant IA du navigateur Brave, gratuit, avec votre modèle Ollama local sur ordinateur. Installation, données et alternatives.",
     "twitterDescription": "Avis Brave Leo : un assistant IA de navigateur qui peut utiliser votre modèle Ollama local sur ordinateur.",
     "audience": "Personnes qui utilisent ou veulent essayer le navigateur Brave et cherchent un assistant d’IA intégré, si besoin avec un modèle sur leur propre ordinateur.",
@@ -1509,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          ""
+          "**Avec un modèle local, les requêtes vont à votre propre serveur ; avec les modèles intégrés de Leo, elles vont à Brave.**"
         ],
         "items": [
           "L’annonce de Brave indique qu’avec Bring Your Own Model, les requêtes partent de l’appareil directement vers le point d’accès du modèle et qu’avec un modèle local, conversations et pages web ne quittent pas l’appareil.",
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ローカルモデルならプロンプトは自分のサーバーに、Leo標準のモデルならBraveに送られます。"
+          "**ローカルモデルならプロンプトは自分のサーバーに、Leo標準のモデルならBraveに送られます。**"
         ],
         "items": [
           "Braveの発表記事によると、Bring Your Own Modelのリクエストは端末からモデルのエンドポイントへ直接送られ、ローカルモデルなら会話もWebページも端末から出ません。",
@@ -2305,7 +2305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**使用本地模型时，提示内容发往你自己的服务器；使用 Leo 内置模型时，则发往 Brave。"
+          "**使用本地模型时，提示内容发往你自己的服务器；使用 Leo 内置模型时，则发往 Brave。**"
         ],
         "items": [
           "Brave 的发布文章称，使用 Bring Your Own Model 时，请求从设备直接发往模型端点；使用本地模型时，对话和网页内容不会离开设备。",
@@ -2703,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          ""
+          "**Com um modelo local, os prompts vão para o seu próprio servidor; com os modelos integrados do Leo, vão para a Brave.**"
         ],
         "items": [
           "O anúncio da Brave diz que, com o Bring Your Own Model, as solicitações vão do dispositivo direto para o endpoint do modelo e que, com um modelo local, conversas e páginas não saem do dispositivo.",
@@ -3101,7 +3101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          ""
+          "**مع نموذج محلي تذهب المدخلات إلى خادمك أنت؛ ومع نماذج Leo المدمجة تذهب إلى Brave.**"
         ],
         "items": [
           "يقول إعلان Brave إن الطلبات مع Bring Your Own Model تنتقل من الجهاز مباشرة إلى نقطة اتصال النموذج، وإنه مع نموذج محلي لا تغادر المحادثات وصفحات الويب الجهاز.",
@@ -3499,7 +3499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          ""
+          "**로컬 모델에서는 프롬프트가 내 서버로, Leo 내장 모델에서는 Brave로 전송됩니다.**"
         ],
         "items": [
           "Brave 발표 글에 따르면 Bring Your Own Model의 요청은 기기에서 모델 엔드포인트로 바로 전송되며, 로컬 모델이라면 대화와 웹페이지가 기기를 벗어나지 않습니다.",

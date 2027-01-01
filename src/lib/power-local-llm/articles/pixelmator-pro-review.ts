@@ -1530,10 +1530,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "title": "Test de Pixelmator Pro : achat unique Mac et outils IA",
-    "seoTitle": "Test de Pixelmator Pro : achat unique Mac et outils IA",
-    "intro": "Pixelmator Pro est un éditeur d’images pour Mac et iPad que vend désormais Apple ; les pages d’Apple ne renvoient à aucun code source. Selon la fiche d’Apple sur l’App Store, il comprend des outils d’apprentissage automatique pour supprimer les arrière-plans, augmenter la résolution et réduire le bruit, et aucune des pages d’Apple lues n’indique où ces outils s’exécutent. Selon Apple Support, ses fonctions génératives (Generate Image, Generate Shape, Generate Fill) reposent sur des fournisseurs tiers et leur transmettent votre requête et votre contenu. Ce test reflète les pages et fiches d’Apple vérifiées le 24 décembre 2026 ; la version 5.0 est sortie le 18 novembre 2026.",
-    "metaDescription": "Test de Pixelmator Pro : achat unique sur Mac, suppression d’arrière-plan et Super Resolution, selon Apple. Creator Studio, configuration, installation.",
+    "title": "Pixelmator Pro Review : achat unique Mac et outils IA",
+    "seoTitle": "Pixelmator Pro Review : achat unique Mac et outils IA",
+    "intro": "Pixelmator Pro est un éditeur d’images pour Mac et iPad que vend désormais Apple ; les pages d’Apple ne renvoient à aucun code source. Selon la fiche d’Apple sur l’App Store, il comprend des outils d’apprentissage automatique pour supprimer les arrière-plans, augmenter la résolution et réduire le bruit, et aucune des pages d’Apple lues n’indique où ces outils s’exécutent. Selon Apple Support, ses fonctions génératives (Generate Image, Generate Shape, Generate Fill) reposent sur des fournisseurs tiers et leur transmettent votre requête et votre contenu. Cet article reflète les pages et fiches d’Apple vérifiées le 24 décembre 2026 ; la version 5.0 est sortie le 18 novembre 2026.",
+    "metaDescription": "Pixelmator Pro Review : achat unique sur Mac, suppression d’arrière-plan et Super Resolution, selon Apple. Creator Studio, configuration, installation.",
     "twitterDescription": "Test de Pixelmator Pro : à acheter une fois sur Mac ou via Apple Creator Studio ; ce que chaque formule comprend, selon Apple.",
     "audience": "Utilisateurs de Mac et d’iPad qui cherchent un éditeur d’images doté d’outils d’apprentissage automatique et qui doivent savoir lesquelles de ses fonctions envoient des images à un fournisseur cloud selon Apple, et lesquelles Apple ne décrit pas.",
     "readTime": "8 min de lecture",
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 5.0 est sortie 36 jours avant ce test, donc aucun avertissement ; la fiche d’achat unique pour Mac est plus ancienne (3.8, 9 avril 2026).",
+          "Maintenance : la version 5.0 est sortie 36 jours avant cet article, donc aucun avertissement ; la fiche d’achat unique pour Mac est plus ancienne (3.8, 9 avril 2026).",
           "Éditeur : Apple Inc. est le vendeur sur les deux fiches de l’App Store.",
           "Périmètre : retouche d’images, conception, illustration et peinture ; ce n’est pas un assistant de chat ni de modèle de langage.",
           "Plateforme : Mac et iPad ; la page d’Apple ne mentionne ni iPhone, ni Windows, ni Linux.",
@@ -1664,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur le site d’Apple, les fiches de l’App Store et les pages d’Apple Support, vérifiés le 24 décembre 2026. PromptQuorum n’a pas installé l’app : la qualité de l’IA, la vitesse et le comportement réseau réel ne sont donc pas évalués."
+            "text": "Cet article s’appuie sur le site d’Apple, les fiches de l’App Store et les pages d’Apple Support, vérifiés le 24 décembre 2026. PromptQuorum n’a pas installé l’app : la qualité de l’IA, la vitesse et le comportement réseau réel ne sont donc pas évalués."
           }
         ]
       },
@@ -1673,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce que Pixelmator Pro ?",
         "content": [
           "**Pixelmator Pro est une app de retouche d’images et de graphisme pour Mac et iPad, désormais vendue par Apple.** La page d’Apple la décrit comme une app pour retoucher des images et créer des graphiques, avec édition par calques, formes vectorielles, typographie, modèles et maquettes, prise en charge du RAW, pinceaux de peinture et prise en charge de l’Apple Pencil sur iPad. L’ancienne adresse pixelmator.com redirige vers la page d’Apple.",
-          "Apple la vend de deux façons : en achat unique pour Mac sur le Mac App Store, et dans l’abonnement Apple Creator Studio, qui la regroupe avec d’autres apps créatives d’Apple. L’App Store indique Apple Inc. comme vendeur des deux fiches. Ce test couvre l’app Pixelmator Pro et ses fonctions, pas les autres apps du bundle."
+          "Apple la vend de deux façons : en achat unique pour Mac sur le Mac App Store, et dans l’abonnement Apple Creator Studio, qui la regroupe avec d’autres apps créatives d’Apple. L’App Store indique Apple Inc. comme vendeur des deux fiches. Cet article couvre l’app Pixelmator Pro et ses fonctions, pas les autres apps du bundle."
         ]
       },
       "getIt": {

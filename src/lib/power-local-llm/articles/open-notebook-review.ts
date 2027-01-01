@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          ""
+          "**Self-hosting keeps data on your server; where the model runs decides what leaves it.**"
         ],
         "items": [
           "With local models, the README says nothing leaves your machine; cloud providers receive the text sent to them.",
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/open-notebook-review-hero-de.webp",
     "title": "Open Notebook Rezension: NotebookLM-Alternative, Podcasts",
     "seoTitle": "Open Notebook Rezension: NotebookLM selbst hosten",
-    "intro": "Open Notebook ist ein Open-Source-Recherche-Notizbuch, das Fragen zu Ihren Quellen mit Quellenangaben beantwortet und Notizen in Podcasts verwandeln kann. Sie hosten es selbst mit Docker und wählen lokale oder Cloud-Modelle. Dieser Test zeigt Einrichtung, lokale Modelle, Datenverkehr und Alternativen.",
+    "intro": "Open Notebook ist ein Open-Source-Recherche-Notizbuch, das Fragen zu Ihren Quellen mit Quellenangaben beantwortet und Notizen in Podcasts verwandeln kann. Sie hosten es selbst mit Docker und wählen lokale oder Cloud-Modelle. Diese Rezension zeigt Einrichtung, lokale Modelle, Datenverkehr und Alternativen.",
     "metaDescription": "Open Notebook Rezension: freie MIT-App im NotebookLM-Stil mit Antworten samt Quellen und Podcasts für bis zu vier Sprecher. Setup mit Ollama.",
     "twitterDescription": "Open Notebook Rezension: selbst gehostet, Antworten mit Quellen und Podcasts mit bis zu vier Sprechern, lokal oder in der Cloud.",
     "audience": "Rechercheure und Selbsthoster, die ein NotebookLM-ähnliches Notizbuch auf dem eigenen Server wollen und Docker sowie ein Terminal nutzen können.",
@@ -704,7 +704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          ""
+          "**Selbsthosting hält Daten auf Ihrem Server; wo das Modell läuft, entscheidet, was ihn verlässt.**"
         ],
         "items": [
           "Bei lokalen Modellen verlässt laut README nichts Ihren Rechner; Cloud-Anbieter erhalten den an sie gesendeten Text.",
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          ""
+          "**Autoalojar mantiene los datos en tu servidor; dónde se ejecuta el modelo decide qué sale de él.**"
         ],
         "items": [
           "Con modelos locales, el README dice que nada sale de tu equipo; los proveedores en la nube reciben el texto que se les envía.",
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/open-notebook-review-hero-fr.webp",
     "title": "Open Notebook : avis, alternative à NotebookLM, podcasts",
     "seoTitle": "Open Notebook : avis, alternative NotebookLM locale",
-    "intro": "Open Notebook est un carnet de recherche open source qui répond sur vos sources avec des citations et peut transformer des notes en podcasts. Vous l’hébergez vous-même avec Docker et choisissez des modèles locaux ou cloud. Ce test couvre l’installation, la voie locale, ce qui quitte votre machine et les alternatives.",
+    "intro": "Open Notebook est un carnet de recherche open source qui répond sur vos sources avec des citations et peut transformer des notes en podcasts. Vous l’hébergez vous-même avec Docker et choisissez des modèles locaux ou cloud. Cet article couvre l’installation, la voie locale, ce qui quitte votre machine et les alternatives.",
     "metaDescription": "Avis Open Notebook : application MIT gratuite façon NotebookLM, réponses sourcées et podcasts jusqu’à quatre voix. Installation locale avec Ollama.",
     "twitterDescription": "Avis Open Notebook : auto-hébergé, réponses sourcées et podcasts jusqu’à quatre voix, avec modèles locaux ou cloud.",
     "audience": "Chercheurs et auto-hébergeurs qui veulent un carnet de type NotebookLM sur leur propre serveur et savent utiliser Docker et un terminal.",
@@ -1494,7 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          ""
+          "**L’auto-hébergement garde les données sur votre serveur ; l’endroit où tourne le modèle décide de ce qui en sort.**"
         ],
         "items": [
           "Avec des modèles locaux, le README indique que rien ne quitte votre machine ; les fournisseurs cloud reçoivent le texte qui leur est envoyé.",
@@ -1889,7 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**自己ホストならデータは自分のサーバーに置けますが、外へ出るかどうかはモデルの動く場所で決まります。"
+          "**自己ホストならデータは自分のサーバーに置けますが、外へ出るかどうかはモデルの動く場所で決まります。**"
         ],
         "items": [
           "ローカルモデルなら何も外に出ないとREADMEにあります。クラウドプロバイダーには送信したテキストが届きます。",
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管让数据留在你的服务器上；模型在哪里运行，决定了哪些数据会离开。"
+          "**自托管让数据留在你的服务器上；模型在哪里运行，决定了哪些数据会离开。**"
         ],
         "items": [
           "使用本地模型时，README 称没有任何内容离开你的机器；云服务商会收到发送给它们的文本。",
@@ -2679,7 +2679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          ""
+          "**Auto-hospedar mantém os dados no seu servidor; onde o modelo roda decide o que sai dele.**"
         ],
         "items": [
           "Com modelos locais, o README diz que nada sai do seu computador; provedores na nuvem recebem o texto enviado a eles.",
@@ -3074,7 +3074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          ""
+          "**تُبقي الاستضافة الذاتية بياناتك على خادمك؛ ومكان تشغيل النموذج يحدد ما يغادره.**"
         ],
         "items": [
           "مع النماذج المحلية يقول README إن شيئًا لا يغادر جهازك؛ أما المزوّدون السحابيون فيتلقون النص المرسل إليهم.",
@@ -3469,7 +3469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          ""
+          "**자체 호스팅은 데이터를 내 서버에 두지만, 외부로 나가는 범위는 모델이 어디서 실행되는지에 달려 있습니다.**"
         ],
         "items": [
           "로컬 모델을 쓰면 아무것도 기기를 벗어나지 않는다고 README는 밝힙니다. 클라우드 제공업체는 전송된 텍스트를 받습니다.",

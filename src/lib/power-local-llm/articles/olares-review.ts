@@ -364,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Olares suits people who want one dedicated Linux machine to act as a self-hosted cloud with apps, files and a local AI assistant, and who are comfortable with Kubernetes-based software and a phone-based activation.",
-          "The reservations: it is a whole operating environment rather than a single app, it targets Linux with NVIDIA GPUs only, the project releases often, the privacy statements above come from Olares itself."
+          "The reservations: it is a whole operating environment rather than a single app, it targets Linux and supports only NVIDIA GPUs, the project releases often, and the privacy statements above come from Olares itself."
         ]
       },
       "sources": {
@@ -405,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/olares-review-hero-de.webp",
     "title": "Olares Review: Cloud-OS mit lokaler KI per Klick",
     "seoTitle": "Olares Review: Cloud-OS mit lokaler KI per Klick",
-    "intro": "Olares ist ein quelloffenes Personal-Cloud-Betriebssystem auf Kubernetes-Basis, das auf einem eigenen Linux-Rechner läuft. Es verbindet Dateien, Apps und einen App-Market mit einem lokalen KI-Stack: dem Assistenten Lares, einem Modell-Gateway namens Router und Engine-Apps für llama.cpp, Ollama, vLLM und SGLang. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
+    "intro": "Olares ist ein quelloffenes Personal-Cloud-Betriebssystem auf Kubernetes-Basis, das auf einem eigenen Linux-Rechner läuft. Es verbindet Dateien, Apps und einen App-Market mit einem lokalen KI-Stack: dem Assistenten Lares, einem Modell-Gateway namens Router und Engine-Apps für llama.cpp, Ollama, vLLM und SGLang. Diese Übersicht zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
     "metaDescription": "Olares ist ein kostenloses, quelloffenes Personal-Cloud-OS, das Sie in Alltagssprache bedienen. Lokale KI-Apps und Modelle installieren Sie aus dem Market.",
     "twitterDescription": "Olares Review: lokale KI-Apps und Modelle per Klick auf einem kostenlosen Cloud-OS für Ihren Linux-Rechner. Einrichtung, Anforderungen, häufige Fehler.",
     "audience": "Home-Lab-Nutzer und kleine Teams, die einen Linux-Rechner für eine selbst gehostete Cloud mit lokaler KI abstellen können und einen Aktivierungsschritt per Smartphone akzeptieren.",
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Olares eignet sich für Menschen, die einen eigenen Linux-Rechner als selbst gehostete Cloud mit Apps, Dateien und lokalem KI-Assistenten betreiben wollen und mit Kubernetes-basierter Software und einer Aktivierung per Smartphone zurechtkommen.",
-          "Die Vorbehalte: Es ist eine komplette Betriebsumgebung statt einer einzelnen App, es zielt nur auf Linux mit NVIDIA-GPUs, das Projekt veröffentlicht häufig, die oben genannten Datenschutzangaben stammen von Olares selbst."
+          "Die Vorbehalte: Es ist eine komplette Betriebsumgebung statt einer einzelnen App, es zielt auf Linux und unterstützt als GPUs nur NVIDIA, das Projekt veröffentlicht häufig, und die oben genannten Datenschutzangaben stammen von Olares selbst."
         ]
       },
       "sources": {
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Olares encaja con quien quiere que un equipo Linux dedicado haga de nube autoalojada con apps, archivos y un asistente de IA local, y se maneja con software basado en Kubernetes y una activación desde el teléfono.",
-          "Las reservas: es un entorno operativo completo y no una sola app, apunta solo a Linux con GPU NVIDIA, el proyecto publica versiones con frecuencia, las declaraciones de privacidad anteriores proceden de la propia Olares."
+          "Las reservas: es un entorno operativo completo y no una sola app, apunta a Linux y solo admite GPU NVIDIA, el proyecto publica versiones con frecuencia y las declaraciones de privacidad anteriores proceden de la propia Olares."
         ]
       },
       "sources": {
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/olares-review-hero-fr.webp",
     "title": "Olares Review : cloud personnel et IA locale en un clic",
     "seoTitle": "Olares Review : cloud personnel et IA locale en un clic",
-    "intro": "Olares est un système d’exploitation de cloud personnel open source, fondé sur Kubernetes, qui tourne sur une machine Linux que vous possédez. Il réunit fichiers, applications et un catalogue d’apps avec une pile d’IA locale : l’assistant Lares, une passerelle de modèles appelée Router et des apps de moteur pour llama.cpp, Ollama, vLLM et SGLang. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
+    "intro": "Olares est un système d’exploitation de cloud personnel open source, fondé sur Kubernetes, qui tourne sur une machine Linux que vous possédez. Il réunit fichiers, applications et un catalogue d’apps avec une pile d’IA locale : l’assistant Lares, une passerelle de modèles appelée Router et des apps de moteur pour llama.cpp, Ollama, vLLM et SGLang. Cet article couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
     "metaDescription": "Olares est un cloud personnel gratuit et open source, piloté en langage courant. Installez apps et modèles d'IA locaux depuis son Market sous Linux.",
     "twitterDescription": "Olares Review : apps et modèles d'IA locaux en un clic sur un cloud personnel gratuit pour votre machine Linux. Installation, besoins, erreurs fréquentes.",
     "audience": "Adeptes du home lab et petites équipes qui peuvent dédier une machine Linux à un cloud auto-hébergé avec IA locale et acceptent une étape d’activation depuis le téléphone.",
@@ -1514,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Olares convient à ceux qui veulent qu’une machine Linux dédiée serve de cloud auto-hébergé avec apps, fichiers et assistant d’IA local, et qui sont à l’aise avec un logiciel fondé sur Kubernetes et une activation par téléphone.",
-          "Les réserves : c’est un environnement complet plutôt qu’une seule app, il cible uniquement Linux avec des GPU NVIDIA, le projet publie souvent, les déclarations de confidentialité ci-dessus viennent d’Olares lui-même."
+          "Les réserves : c’est un environnement complet plutôt qu’une seule app, il cible Linux et ne prend en charge que les GPU NVIDIA, le projet publie souvent, et les déclarations de confidentialité ci-dessus viennent d’Olares lui-même."
         ]
       },
       "sources": {
@@ -1895,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Olaresは、Linuxマシン1台をアプリ、ファイル、ローカルAIアシスタント付きのセルフホスト型クラウドにしたい人で、Kubernetesベースのソフトウェアとスマートフォンでの有効化に抵抗がない人に向いています。",
-          "注意点：単一のアプリではなく環境全体であること、対象がNVIDIA製GPUのLinuxに限られること、リリースが頻繁であること、上記のプライバシーに関する記述はOlares自身によるものであることです。"
+          "注意点：単一のアプリではなく環境全体であること、対象がLinuxで、対応GPUはNVIDIA製のみであること、リリースが頻繁であること、上記のプライバシーに関する記述はOlares自身によるものであることです。"
         ]
       },
       "sources": {
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Olares 适合想把一台专用 Linux 机器当作带应用、文件和本地 AI 助手的自托管云、并能接受基于 Kubernetes 的软件和手机激活的人。",
-          "需要注意：它是一整套运行环境而不是单个应用，只面向使用 NVIDIA GPU 的 Linux，项目发布很频繁，上述隐私说明出自 Olares 自己。"
+          "需要注意：它是一整套运行环境而不是单个应用，只面向 Linux 且 GPU 仅支持 NVIDIA，项目发布很频繁，上述隐私说明出自 Olares 自己。"
         ]
       },
       "sources": {
@@ -2657,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Olares serve para quem quer que uma máquina Linux dedicada funcione como nuvem auto-hospedada com apps, arquivos e um assistente de IA local, e se sente à vontade com software baseado em Kubernetes e ativação pelo celular.",
-          "As ressalvas: é um ambiente operacional completo e não um app único, mira apenas Linux com GPUs NVIDIA, o projeto lança versões com frequência, as declarações de privacidade acima vêm da própria Olares."
+          "As ressalvas: é um ambiente operacional completo e não um app único, mira o Linux e só suporta GPUs NVIDIA, o projeto lança versões com frequência e as declarações de privacidade acima vêm da própria Olares."
         ]
       },
       "sources": {
@@ -3038,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Olares من يريدون جهاز Linux مخصصاً يعمل سحابة مستضافة ذاتياً بتطبيقات وملفات ومساعد ذكاء اصطناعي محلي، ويرتاحون لبرمجيات مبنية على Kubernetes وللتفعيل عبر الهاتف.",
-          "التحفظات: إنه بيئة تشغيل كاملة لا تطبيقاً واحداً، ويستهدف Linux مع وحدات NVIDIA فقط، ويصدر المشروع إصدارات كثيرة، وبيانات الخصوصية أعلاه صادرة عن Olares نفسها."
+          "التحفظات: إنه بيئة تشغيل كاملة لا تطبيقاً واحداً، ويستهدف Linux ولا يدعم من وحدات الرسوميات سوى NVIDIA، ويصدر المشروع إصدارات كثيرة، وبيانات الخصوصية أعلاه صادرة عن Olares نفسها."
         ]
       },
       "sources": {
@@ -3419,7 +3419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Olares는 Linux 머신 한 대를 앱, 파일, 로컬 AI 어시스턴트가 있는 셀프 호스팅 클라우드로 쓰고 싶고, Kubernetes 기반 소프트웨어와 휴대폰 활성화가 부담스럽지 않은 사람에게 맞습니다.",
-          "유의할 점: 앱 하나가 아니라 운영 환경 전체이고, NVIDIA GPU를 쓰는 Linux만 대상으로 하며, 프로젝트가 자주 릴리스하고, 위의 개인정보 관련 설명은 Olares 자신의 것이라는 점입니다."
+          "유의할 점: 앱 하나가 아니라 운영 환경 전체이고, Linux를 대상으로 하며 GPU는 NVIDIA만 지원하고, 프로젝트가 자주 릴리스하고, 위의 개인정보 관련 설명은 Olares 자신의 것이라는 점입니다."
         ]
       },
       "sources": {

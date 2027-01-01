@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio is a free Apache-2.0 Mac app whose local server speaks the OpenAI, Anthropic and Ollama APIs on one port, so tools such as Claude Code, Codex and Cursor can use models running on your Mac, per the maker.** The same app offers streaming chat, 20 built-in tools and image and video generation (version 1.6.106, 26 December 2026).",
+    "leadAnswerBlock": "**MLX Studio is a free Mac app whose local server speaks the OpenAI, Anthropic and Ollama APIs on one port, so tools such as Claude Code, Codex and Cursor can use models running on your Mac, per the maker.** The same app offers streaming chat, 20 built-in tools and image and video generation (version 1.6.106, 26 December 2026).",
     "quickAnswerTop": {
       "en": {
         "question": "Is MLX Studio local AI?",
@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "It needs an Apple Silicon Mac (M1 to M5) with macOS 14.5 or later and at least 8 GB of unified memory.",
           "It installs from a DMG that the maker says is signed and notarized, or the engine installs separately.",
-          "The app and the vMLX engine are open source under Apache-2.0.",
+          "The app and the vMLX engine carry an Apache-2.0 licence, with a notice that bars two companies it names from using or adapting the code.",
           "It is free and runs without an account, per the maker."
         ],
         "updatedDate": "2026-12"
@@ -171,6 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Check the server defaults: per the [configuration reference](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md), the standalone `vmlx serve` command uses host 0.0.0.0, which accepts connections from other devices, and `--api-key` is not set by default.",
           "Operator: the site has no privacy policy, imprint or about page, names Eric Jinho Jang as author and gives no company address or country; the [download page](https://mlx.studio/download/) names ShieldStack LLC as the Developer ID signer.",
+          "**Licence notice:** the licence file is Apache-2.0, but the [README](https://github.com/jjang-ai/vmlx#license--attribution-notice) and the [NOTICE file](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) add that two companies they name are not allowed to use, copy or adapt vMLX or MLX Studio code. If you work for another organisation and rely on plain Apache-2.0 terms, read the notice first.",
           "Known limits: Intel Macs are unsupported, local inference needs macOS 14.5 or later, and the maker lists 8 GB of unified memory as the minimum with 16 GB or more recommended.",
           "Permissions: the built-in tools can read, write, move and delete files and run shell commands; the site says workspace approval settings control them.",
           "Alternatives: [oMLX](/power-local-llm/omlx-review), [Rapid-MLX](/power-local-llm/rapid-mlx-review), [mlxcel](/power-local-llm/mlxcel-review) or [LM Studio](/power-local-llm/lm-studio-review), depending on whether you want a server-first engine, a Rust runtime or a mature closed-source app."
@@ -420,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "MLX Studio is worth trying if you own an Apple Silicon Mac and want chat, coding tools, image generation and a local API that Claude Code, Codex and Cursor can use, all free and open source. Verify the checksum, set a host and API key if you serve the engine, and review the tool approvals before giving a model file and shell access."
+        "content": "MLX Studio is worth trying if you own an Apple Silicon Mac and want chat, coding tools, image generation and a local API that Claude Code, Codex and Cursor can use, all free, with the source published under Apache-2.0 plus a usage notice that excludes two named companies. Verify the checksum, set a host and API key if you serve the engine, and review the tool approvals before giving a model file and shell access."
       },
       "sources": {
         "id": "sources",
@@ -541,7 +542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio ist eine kostenlose Mac-App unter Apache-2.0, deren lokaler Server laut Hersteller die APIs von OpenAI, Anthropic und Ollama über einen Port anbietet, sodass Werkzeuge wie Claude Code, Codex und Cursor Modelle auf Ihrem Mac nutzen können.** Dieselbe App bietet Streaming-Chat, 20 integrierte Werkzeuge sowie Bild- und Videogenerierung (Version 1.6.106, 26. Dezember 2026).",
+    "leadAnswerBlock": "**MLX Studio ist eine kostenlose Mac-App, deren lokaler Server laut Hersteller die APIs von OpenAI, Anthropic und Ollama über einen Port anbietet, sodass Werkzeuge wie Claude Code, Codex und Cursor Modelle auf Ihrem Mac nutzen können.** Dieselbe App bietet Streaming-Chat, 20 integrierte Werkzeuge sowie Bild- und Videogenerierung (Version 1.6.106, 26. Dezember 2026).",
     "quickAnswerTop": {
       "de": {
         "question": "Ist MLX Studio lokale KI?",
@@ -549,7 +550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Nötig ist ein Apple-Silicon-Mac (M1 bis M5) mit macOS 14.5 oder neuer und mindestens 8 GB einheitlichem Speicher.",
           "Installiert wird per DMG, die laut Hersteller signiert und notarisiert ist; die Engine gibt es auch separat.",
-          "App und Engine vMLX sind quelloffen unter Apache-2.0.",
+          "App und Engine vMLX stehen unter Apache-2.0, mit einem Hinweis, der zwei namentlich genannten Firmen die Nutzung oder Anpassung des Codes untersagt.",
           "Sie ist laut Hersteller kostenlos und braucht kein Konto."
         ],
         "updatedDate": "2026-12"
@@ -661,6 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Server-Standards prüfen: Laut [Konfigurationsreferenz](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md) nutzt der Befehl `vmlx serve` den Host 0.0.0.0, der Verbindungen anderer Geräte annimmt, und `--api-key` ist standardmäßig nicht gesetzt.",
           "Betreiber: Die Website hat weder Datenschutzerklärung noch Impressum oder Über-uns-Seite, nennt Eric Jinho Jang als Autor und gibt keine Firmenadresse und kein Land an; die [Download-Seite](https://mlx.studio/download/) nennt ShieldStack LLC als Developer-ID-Signierer.",
+          "**Lizenzhinweis:** Die Lizenzdatei ist Apache-2.0, doch [README](https://github.com/jjang-ai/vmlx#license--attribution-notice) und [NOTICE-Datei](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) ergänzen, dass zwei dort genannte Firmen den Code von vMLX oder MLX Studio nicht nutzen, kopieren oder anpassen dürfen. Wenn Ihre Organisation auf reine Apache-2.0-Bedingungen angewiesen ist, lesen Sie den Hinweis vorher.",
           "Bekannte Grenzen: Intel-Macs werden nicht unterstützt, lokale Inferenz braucht macOS 14.5 oder neuer, und der Hersteller nennt 8 GB einheitlichen Speicher als Minimum und 16 GB oder mehr als empfohlen.",
           "Rechte: Die integrierten Werkzeuge können Dateien lesen, schreiben, verschieben und löschen und Shell-Befehle ausführen; laut Website steuern das die Freigaben des Arbeitsordners.",
           "Alternativen: [oMLX](/de/power-local-llm/omlx-review), [Rapid-MLX](/de/power-local-llm/rapid-mlx-review), [mlxcel](/de/power-local-llm/mlxcel-review) oder [LM Studio](/de/power-local-llm/lm-studio-review), je nachdem, ob Sie eine Server-Engine, ein Rust-Runtime oder eine ausgereifte Closed-Source-App wollen."
@@ -910,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "MLX Studio lohnt einen Versuch, wenn Sie einen Apple-Silicon-Mac haben und Chat, Coding-Werkzeuge, Bildgenerierung und eine lokale API für Claude Code, Codex und Cursor kostenlos und quelloffen wollen. Prüfen Sie die Prüfsumme, setzen Sie Host und API-Schlüssel, wenn Sie die Engine bereitstellen, und prüfen Sie die Werkzeugfreigaben, bevor ein Modell Datei- und Shell-Zugriff erhält."
+        "content": "MLX Studio lohnt einen Versuch, wenn Sie einen Apple-Silicon-Mac haben und Chat, Coding-Werkzeuge, Bildgenerierung und eine lokale API für Claude Code, Codex und Cursor kostenlos wollen, mit Quellcode unter Apache-2.0 samt einem Nutzungshinweis, der zwei genannte Firmen ausschließt. Prüfen Sie die Prüfsumme, setzen Sie Host und API-Schlüssel, wenn Sie die Engine bereitstellen, und prüfen Sie die Werkzeugfreigaben, bevor ein Modell Datei- und Shell-Zugriff erhält."
       },
       "sources": {
         "id": "sources",
@@ -965,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio es una app gratuita para Mac bajo Apache-2.0 cuyo servidor local, según el autor, habla las API de OpenAI, Anthropic y Ollama en un solo puerto, de modo que herramientas como Claude Code, Codex y Cursor usen modelos que corren en tu Mac.** La misma app ofrece chat en streaming, 20 herramientas integradas y generación de imágenes y vídeo (versión 1.6.106, 26 de diciembre de 2026).",
+    "leadAnswerBlock": "**MLX Studio es una app gratuita para Mac cuyo servidor local, según el autor, habla las API de OpenAI, Anthropic y Ollama en un solo puerto, de modo que herramientas como Claude Code, Codex y Cursor usen modelos que corren en tu Mac.** La misma app ofrece chat en streaming, 20 herramientas integradas y generación de imágenes y vídeo (versión 1.6.106, 26 de diciembre de 2026).",
     "quickAnswerTop": {
       "es": {
         "question": "¿MLX Studio es IA local?",
@@ -973,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Necesita un Mac con Apple Silicon (M1 a M5), macOS 14.5 o posterior y al menos 8 GB de memoria unificada.",
           "Se instala con un DMG que el autor dice firmado y notarizado; el motor también se instala por separado.",
-          "La app y el motor vMLX son de código abierto bajo Apache-2.0.",
+          "La app y el motor vMLX tienen licencia Apache-2.0, con un aviso que prohíbe a dos empresas nombradas usar o adaptar el código.",
           "Según el autor, es gratis y no pide cuenta."
         ],
         "updatedDate": "2026-12"
@@ -1085,6 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Revisa el servidor: según la [referencia de configuración](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md), el comando `vmlx serve` usa el host 0.0.0.0, que acepta conexiones de otros dispositivos, y `--api-key` no viene definida.",
           "Operador: la web no tiene política de privacidad, aviso legal ni página «sobre nosotros», nombra a Eric Jinho Jang como autor y no da dirección ni país; la [página de descarga](https://mlx.studio/download/) nombra a ShieldStack LLC como firmante Developer ID.",
+          "**Aviso de licencia:** el archivo de licencia es Apache-2.0, pero el [README](https://github.com/jjang-ai/vmlx#license--attribution-notice) y el [archivo NOTICE](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) añaden que dos empresas que nombran no pueden usar, copiar ni adaptar el código de vMLX o MLX Studio. Si tu organización cuenta con los términos de Apache-2.0 sin más, lee antes el aviso.",
           "Límites conocidos: los Mac con Intel no son compatibles, la inferencia local exige macOS 14.5 o posterior y el creador indica 8 GB de memoria unificada como mínimo y 16 GB o más como recomendado.",
           "Permisos: las herramientas integradas pueden leer, escribir, mover y borrar archivos y ejecutar comandos; según la web, las aprobaciones del espacio de trabajo los controlan.",
           "Alternativas: [oMLX](/es/power-local-llm/omlx-review), [Rapid-MLX](/es/power-local-llm/rapid-mlx-review), [mlxcel](/es/power-local-llm/mlxcel-review) o [LM Studio](/es/power-local-llm/lm-studio-review), según quieras un motor orientado a servidor, un runtime en Rust o una app madura de código cerrado."
@@ -1334,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "MLX Studio merece una prueba si tienes un Mac con Apple Silicon y quieres chat, herramientas de código, imágenes y una API local para Claude Code, Codex y Cursor, gratis y de código abierto. Verifica la suma de control, define host y clave API si sirves el motor y revisa las aprobaciones antes de dar a un modelo acceso a archivos y shell."
+        "content": "MLX Studio merece una prueba si tienes un Mac con Apple Silicon y quieres chat, herramientas de código, imágenes y una API local para Claude Code, Codex y Cursor, gratis, con el código publicado bajo Apache-2.0 y un aviso de uso que excluye a dos empresas nombradas. Verifica la suma de control, define host y clave API si sirves el motor y revisa las aprobaciones antes de dar a un modelo acceso a archivos y shell."
       },
       "sources": {
         "id": "sources",
@@ -1368,7 +1371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Easiest Desktop Apps",
     "title": "MLX Studio Review : app vMLX gratuite avec API locale",
     "seoTitle": "MLX Studio Review : app vMLX gratuite avec API locale",
-    "intro": "MLX Studio est une app Mac gratuite qui, selon son éditeur, exécute chat, outils de code, génération d’images et de vidéos et un serveur d’API local sur Apple Silicon avec le moteur open source vMLX. Ce test s’appuie sur le site, la page de téléchargement, la documentation GitHub et les notes de version, lus le 1er janvier 2027.",
+    "intro": "MLX Studio est une app Mac gratuite qui, selon son éditeur, exécute chat, outils de code, génération d’images et de vidéos et un serveur d’API local sur Apple Silicon avec le moteur open source vMLX. Cet article s’appuie sur le site, la page de téléchargement, la documentation GitHub et les notes de version, lus le 1er janvier 2027.",
     "metaDescription": "MLX Studio exécute chat, outils de code et images sur Apple Silicon, avec une seule API pour Claude Code, Codex et Cursor. Installation et prérequis.",
     "twitterDescription": "App Mac gratuite : chat local, code, images et une API pour Claude Code, Codex et Cursor.",
     "audience": "Les propriétaires de Mac Apple Silicon qui veulent une app gratuite pour le chat local, le code, les images et une API locale pour Claude Code, Codex et Cursor.",
@@ -1389,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio est une app Mac gratuite sous Apache-2.0 dont le serveur local, selon l’éditeur, parle les API d’OpenAI, d’Anthropic et d’Ollama sur un seul port, pour que des outils comme Claude Code, Codex et Cursor utilisent des modèles exécutés sur votre Mac.** La même app propose chat en continu, 20 outils intégrés et génération d’images et de vidéos (version 1.6.106, 26 décembre 2026).",
+    "leadAnswerBlock": "**MLX Studio est une app Mac gratuite dont le serveur local, selon l’éditeur, parle les API d’OpenAI, d’Anthropic et d’Ollama sur un seul port, pour que des outils comme Claude Code, Codex et Cursor utilisent des modèles exécutés sur votre Mac.** La même app propose chat en continu, 20 outils intégrés et génération d’images et de vidéos (version 1.6.106, 26 décembre 2026).",
     "quickAnswerTop": {
       "fr": {
         "question": "MLX Studio est-il de l’IA locale ?",
@@ -1397,7 +1400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Il faut un Mac Apple Silicon (M1 à M5) avec macOS 14.5 ou plus récent et au moins 8 Go de mémoire unifiée.",
           "Installation par un DMG que l’éditeur dit signé et notarié ; le moteur s’installe aussi seul.",
-          "L’app et le moteur vMLX sont open source sous Apache-2.0.",
+          "L’app et le moteur vMLX sont sous licence Apache-2.0, avec un avis qui interdit à deux entreprises nommées d’utiliser ou d’adapter le code.",
           "Selon l’éditeur, elle est gratuite et sans compte."
         ],
         "updatedDate": "2026-12"
@@ -1509,6 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Vérifiez les réglages du serveur : selon la [référence de configuration](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md), la commande `vmlx serve` utilise l’hôte 0.0.0.0, qui accepte les connexions d’autres appareils, et `--api-key` n’est pas défini par défaut.",
           "Exploitant : le site n’a ni politique de confidentialité, ni mentions légales, ni page de présentation, nomme Eric Jinho Jang comme auteur et ne donne ni adresse ni pays ; la [page de téléchargement](https://mlx.studio/download/) désigne ShieldStack LLC comme signataire Developer ID.",
+          "**Avis de licence :** le fichier de licence est Apache-2.0, mais le [README](https://github.com/jjang-ai/vmlx#license--attribution-notice) et le [fichier NOTICE](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) ajoutent que deux entreprises qu’ils nomment ne sont pas autorisées à utiliser, copier ou adapter le code de vMLX ou de MLX Studio. Si votre organisation compte sur les seuls termes d’Apache-2.0, lisez d’abord cet avis.",
           "Limites connues : les Mac Intel ne sont pas pris en charge, l’inférence locale exige macOS 14.5 ou plus récent, et l’éditeur indique 8 Go de mémoire unifiée au minimum et 16 Go ou plus recommandés.",
           "Droits : les outils intégrés peuvent lire, écrire, déplacer et supprimer des fichiers et lancer des commandes shell ; le site indique que les autorisations de l’espace de travail les contrôlent.",
           "Alternatives : [oMLX](/fr/power-local-llm/omlx-review), [Rapid-MLX](/fr/power-local-llm/rapid-mlx-review), [mlxcel](/fr/power-local-llm/mlxcel-review) ou [LM Studio](/fr/power-local-llm/lm-studio-review), selon que vous voulez un moteur orienté serveur, un runtime en Rust ou une app mûre à code fermé."
@@ -1758,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "MLX Studio mérite un essai si vous avez un Mac Apple Silicon et voulez chat, outils de code, images et une API locale utilisable par Claude Code, Codex et Cursor, le tout gratuit et open source. Vérifiez l’empreinte, définissez un hôte et une clé API si vous servez le moteur, et contrôlez les autorisations avant de donner à un modèle l’accès aux fichiers et au shell."
+        "content": "MLX Studio mérite un essai si vous avez un Mac Apple Silicon et voulez chat, outils de code, images et une API locale utilisable par Claude Code, Codex et Cursor, le tout gratuit, avec un code publié sous Apache-2.0 et un avis d’usage qui exclut deux entreprises nommées. Vérifiez l’empreinte, définissez un hôte et une clé API si vous servez le moteur, et contrôlez les autorisations avant de donner à un modèle l’accès aux fichiers et au shell."
       },
       "sources": {
         "id": "sources",
@@ -1813,7 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX StudioはApache-2.0の無料Macアプリで、開発元によるとローカルサーバーが1つのポートでOpenAI、Anthropic、OllamaのAPIに対応するため、Claude Code、Codex、CursorなどがMac上のモデルを使えます。** 同じアプリにストリーミングチャット、20の内蔵ツール、画像・動画生成があります（バージョン1.6.106、2026年12月26日）。",
+    "leadAnswerBlock": "**MLX Studioは無料のMacアプリで、開発元によるとローカルサーバーが1つのポートでOpenAI、Anthropic、OllamaのAPIに対応するため、Claude Code、Codex、CursorなどがMac上のモデルを使えます。** 同じアプリにストリーミングチャット、20の内蔵ツール、画像・動画生成があります（バージョン1.6.106、2026年12月26日）。",
     "quickAnswerTop": {
       "ja": {
         "question": "MLX Studioはローカル AIですか？",
@@ -1821,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apple Silicon（M1〜M5）のMac、macOS 14.5以降、8 GB以上のユニファイドメモリが必要です。",
           "DMGで導入します。開発元によると署名と公証済みです。エンジン単体でも導入できます。",
-          "アプリとvMLXエンジンはApache-2.0のオープンソースです。",
+          "アプリとvMLXエンジンはApache-2.0ライセンスですが、名指しされた2社にはコードの利用や改変を認めないという注記があります。",
           "開発元によると無料で、アカウントは不要です。"
         ],
         "updatedDate": "2026-12"
@@ -1933,6 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "サーバー設定の確認：[設定リファレンス](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md)によると、`vmlx serve`はホスト0.0.0.0を使い他の機器からの接続を受け付けます。`--api-key`は既定で未設定です。",
           "運営者：サイトにはプライバシーポリシー、運営者情報、会社概要ページがなく、作者はEric Jinho Jangと記載され、住所や国の記載はありません。[ダウンロードページ](https://mlx.studio/download/)はDeveloper IDの署名者をShieldStack LLCとしています。",
+          "**ライセンスの注記：**ライセンスファイルはApache-2.0ですが、[README](https://github.com/jjang-ai/vmlx#license--attribution-notice)と[NOTICEファイル](https://github.com/jjang-ai/vmlx/blob/main/NOTICE)は、そこに名指しされた2社がvMLXやMLX Studioのコードを利用・複製・改変することを認めないと追記しています。素のApache-2.0条件を前提にする組織では、先に注記を読んでください。",
           "既知の制限：Intel Macは非対応で、ローカル推論にはmacOS 14.5以降が必要です。開発元は最小8 GB、推奨16 GB以上の統合メモリを挙げています。",
           "権限：内蔵ツールはファイルの読み書き、移動、削除とシェルコマンド実行ができます。公式サイトによると、ワークスペースの承認設定で制御します。",
           "代替ツール：サーバー重視のエンジンなら[oMLX](/ja/power-local-llm/omlx-review)や[Rapid-MLX](/ja/power-local-llm/rapid-mlx-review)、Rust製ランタイムなら[mlxcel](/ja/power-local-llm/mlxcel-review)、成熟したクローズドソースのアプリなら[LM Studio](/ja/power-local-llm/lm-studio-review)。"
@@ -2182,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "MLX Studioは、Apple SiliconのMacでチャット、コーディングツール、画像生成、Claude CodeやCodex、Cursorで使えるローカルAPIを無料のオープンソースで揃えたい人に試す価値があります。チェックサムを照合し、エンジンを公開する場合はホストとAPIキーを設定し、ファイルやシェルの権限を与える前に承認設定を確認してください。"
+        "content": "MLX Studioは、Apple SiliconのMacでチャット、コーディングツール、画像生成、Claude CodeやCodex、Cursorで使えるローカルAPIを無料で揃えたい人（ソースはApache-2.0で公開、名指しの2社を除外する利用注記あり）に試す価値があります。チェックサムを照合し、エンジンを公開する場合はホストとAPIキーを設定し、ファイルやシェルの権限を与える前に承認設定を確認してください。"
       },
       "sources": {
         "id": "sources",
@@ -2237,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**O MLX Studio é um app gratuito para Mac sob Apache-2.0 cujo servidor local, segundo o autor, fala as APIs da OpenAI, Anthropic e Ollama em uma só porta, para que ferramentas como Claude Code, Codex e Cursor usem modelos rodando no seu Mac.** O mesmo app oferece chat em streaming, 20 ferramentas integradas e geração de imagens e vídeo (versão 1.6.106, 26 de dezembro de 2026).",
+    "leadAnswerBlock": "**O MLX Studio é um app gratuito para Mac cujo servidor local, segundo o autor, fala as APIs da OpenAI, Anthropic e Ollama em uma só porta, para que ferramentas como Claude Code, Codex e Cursor usem modelos rodando no seu Mac.** O mesmo app oferece chat em streaming, 20 ferramentas integradas e geração de imagens e vídeo (versão 1.6.106, 26 de dezembro de 2026).",
     "quickAnswerTop": {
       "pt": {
         "question": "O MLX Studio é IA local?",
@@ -2245,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Requer um Mac com Apple Silicon (M1 a M5), macOS 14.5 ou mais novo e ao menos 8 GB de memória unificada.",
           "Instala-se por um DMG que o autor diz ser assinado e notarizado; o motor também pode ser instalado à parte.",
-          "O app e o motor vMLX são de código aberto sob Apache-2.0.",
+          "O app e o motor vMLX têm licença Apache-2.0, com um aviso que proíbe duas empresas nomeadas de usar ou adaptar o código.",
           "Segundo o autor, é grátis e não exige conta."
         ],
         "updatedDate": "2026-12"
@@ -2357,6 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Confira o servidor: segundo a [referência de configuração](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md), o comando `vmlx serve` usa o host 0.0.0.0, que aceita conexões de outros aparelhos, e `--api-key` não vem definida.",
           "Operador: o site não tem política de privacidade, aviso legal nem página “sobre”, cita Eric Jinho Jang como autor e não informa endereço nem país; a [página de download](https://mlx.studio/download/) cita a ShieldStack LLC como assinante Developer ID.",
+          "**Aviso de licença:** o arquivo de licença é Apache-2.0, mas o [README](https://github.com/jjang-ai/vmlx#license--attribution-notice) e o [arquivo NOTICE](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) acrescentam que duas empresas ali nomeadas não podem usar, copiar nem adaptar o código do vMLX ou do MLX Studio. Se sua organização conta apenas com os termos do Apache-2.0, leia o aviso antes.",
           "Limites conhecidos: Macs Intel não são compatíveis, a inferência local exige macOS 14.5 ou posterior, e o criador indica 8 GB de memória unificada como mínimo e 16 GB ou mais como recomendado.",
           "Permissões: as ferramentas integradas podem ler, gravar, mover e apagar arquivos e executar comandos; segundo o site, as aprovações do espaço de trabalho os controlam.",
           "Alternativas: [oMLX](/pt/power-local-llm/omlx-review), [Rapid-MLX](/pt/power-local-llm/rapid-mlx-review), [mlxcel](/pt/power-local-llm/mlxcel-review) ou [LM Studio](/pt/power-local-llm/lm-studio-review), conforme você queira um motor voltado a servidor, um runtime em Rust ou um app maduro de código fechado."
@@ -2606,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "O MLX Studio vale um teste se você tem um Mac com Apple Silicon e quer chat, ferramentas de código, imagens e uma API local para Claude Code, Codex e Cursor, de graça e com código aberto. Confira o checksum, defina host e chave de API se for servir o motor e revise as aprovações antes de dar a um modelo acesso a arquivos e shell."
+        "content": "O MLX Studio vale um teste se você tem um Mac com Apple Silicon e quer chat, ferramentas de código, imagens e uma API local para Claude Code, Codex e Cursor, de graça, com o código publicado sob Apache-2.0 e um aviso de uso que exclui duas empresas nomeadas. Confira o checksum, defina host e chave de API se for servir o motor e revise as aprovações antes de dar a um modelo acesso a arquivos e shell."
       },
       "sources": {
         "id": "sources",
@@ -2661,7 +2667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio تطبيق Mac مجاني برخصة Apache-2.0، وبحسب المطوّر يوفّر خادمه المحلي واجهات OpenAI وAnthropic وOllama على منفذ واحد، فتستطيع أدوات مثل Claude Code وCodex وCursor استخدام نماذج تعمل على جهازك.** ويضم التطبيق نفسه محادثة متدفقة و20 أداة مدمجة وتوليد الصور والفيديو (الإصدار 1.6.106 بتاريخ 26 ديسمبر 2026).",
+    "leadAnswerBlock": "**MLX Studio تطبيق Mac مجاني، وبحسب المطوّر يوفّر خادمه المحلي واجهات OpenAI وAnthropic وOllama على منفذ واحد، فتستطيع أدوات مثل Claude Code وCodex وCursor استخدام نماذج تعمل على جهازك.** ويضم التطبيق نفسه محادثة متدفقة و20 أداة مدمجة وتوليد الصور والفيديو (الإصدار 1.6.106 بتاريخ 26 ديسمبر 2026).",
     "quickAnswerTop": {
       "ar": {
         "question": "هل MLX Studio ذكاء اصطناعي محلي؟",
@@ -2669,7 +2675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "يحتاج جهاز Mac بمعالج Apple Silicon من M1 إلى M5 ونظام macOS 14.5 أو أحدث وذاكرة موحّدة لا تقل عن 8 GB.",
           "يُثبَّت من ملف DMG يقول المطوّر إنه موقّع وموثّق، ويمكن تثبيت المحرك منفصلا.",
-          "التطبيق ومحرك vMLX مفتوحا المصدر برخصة Apache-2.0.",
+          "التطبيق ومحرك vMLX برخصة Apache-2.0، مع إشعار يمنع شركتين ورد اسمهما فيه من استخدام الشفرة أو تعديلها.",
           "بحسب المطوّر هو مجاني ولا يتطلب حسابا."
         ],
         "updatedDate": "2026-12"
@@ -2781,6 +2787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "تحقق من الخادم: بحسب [مرجع الإعدادات](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md) يستخدم الأمر `vmlx serve` المضيف 0.0.0.0 الذي يقبل اتصالات الأجهزة الأخرى، ولا يُضبط `--api-key` افتراضيا.",
           "المشغّل: لا يضم الموقع سياسة خصوصية ولا بيانات ناشر ولا صفحة تعريف، ويذكر Eric Jinho Jang مؤلفا دون عنوان أو بلد، وتذكر [صفحة التنزيل](https://mlx.studio/download/) أن ShieldStack LLC هي الموقّع بمعرّف المطوّر.",
+          "**إشعار الترخيص:** ملف الترخيص هو Apache-2.0، لكن [ملف README](https://github.com/jjang-ai/vmlx#license--attribution-notice) و[ملف NOTICE](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) يضيفان أن شركتين ورد اسمهما فيهما لا يُسمح لهما باستخدام شفرة vMLX أو MLX Studio أو نسخها أو تعديلها. إذا كانت مؤسستك تعتمد على شروط Apache-2.0 وحدها، فاقرأ الإشعار أولا.",
           "حدود معروفة: أجهزة Mac بمعالجات Intel غير مدعومة، ويتطلب الاستدلال المحلي macOS 14.5 أو أحدث، ويذكر المطوّر 8 غيغابايت من الذاكرة الموحدة حدًا أدنى و16 غيغابايت أو أكثر موصى بها.",
           "الصلاحيات: تستطيع الأدوات المدمجة قراءة الملفات وكتابتها ونقلها وحذفها وتنفيذ أوامر shell، ويقول الموقع إن إعدادات الموافقة في مساحة العمل تتحكم بها.",
           "بدائل: [oMLX](/ar/power-local-llm/omlx-review) أو [Rapid-MLX](/ar/power-local-llm/rapid-mlx-review) لمحرك موجّه للخادم، أو [mlxcel](/ar/power-local-llm/mlxcel-review) لبيئة تشغيل بلغة Rust، أو [LM Studio](/ar/power-local-llm/lm-studio-review) لتطبيق ناضج مغلق المصدر."
@@ -3030,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يستحق MLX Studio التجربة إن كان لديك Mac بمعالج Apple Silicon وتريد محادثة وأدوات برمجة وتوليد صور وواجهة API محلية لـ Claude Code وCodex وCursor، مجانا وبمصدر مفتوح. تحقق من قيمة التجزئة، واضبط المضيف ومفتاح API إن شغّلت المحرك كخادم، وراجع الموافقات قبل منح النموذج صلاحية الملفات والأوامر."
+        "content": "يستحق MLX Studio التجربة إن كان لديك Mac بمعالج Apple Silicon وتريد محادثة وأدوات برمجة وتوليد صور وواجهة API محلية لـ Claude Code وCodex وCursor، مجانا، مع شفرة منشورة برخصة Apache-2.0 وإشعار استخدام يستثني شركتين محددتين. تحقق من قيمة التجزئة، واضبط المضيف ومفتاح API إن شغّلت المحرك كخادم، وراجع الموافقات قبل منح النموذج صلاحية الملفات والأوامر."
       },
       "sources": {
         "id": "sources",
@@ -3085,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio 是一款采用 Apache-2.0 许可的免费 Mac 应用，据开发者称，其本地服务器在一个端口上兼容 OpenAI、Anthropic 和 Ollama 接口，因此 Claude Code、Codex、Cursor 等工具可以使用在你 Mac 上运行的模型。** 同一应用还提供流式聊天、20 个内置工具以及图像和视频生成（版本 1.6.106，2026年12月26日）。",
+    "leadAnswerBlock": "**MLX Studio 是一款免费的 Mac 应用，据开发者称，其本地服务器在一个端口上兼容 OpenAI、Anthropic 和 Ollama 接口，因此 Claude Code、Codex、Cursor 等工具可以使用在你 Mac 上运行的模型。** 同一应用还提供流式聊天、20 个内置工具以及图像和视频生成（版本 1.6.106，2026年12月26日）。",
     "quickAnswerTop": {
       "zh": {
         "question": "MLX Studio 是本地 AI 吗？",
@@ -3093,7 +3100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "需要 Apple Silicon（M1 至 M5）的 Mac、macOS 14.5 或更高版本以及至少 8 GB 统一内存。",
           "通过 DMG 安装，开发者称其已签名并公证；引擎也可单独安装。",
-          "应用与 vMLX 引擎均以 Apache-2.0 开源。",
+          "应用与 vMLX 引擎采用 Apache-2.0 许可，但附有声明，禁止其点名的两家公司使用或改编代码。",
           "据开发者称，免费且无需账号。"
         ],
         "updatedDate": "2026-12"
@@ -3205,6 +3212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "检查服务器默认值：据[配置参考](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md)，`vmlx serve` 默认主机为 0.0.0.0，会接受其他设备的连接，且默认未设置 `--api-key`。",
           "运营方：网站没有隐私政策、版本说明页或关于页面，注明作者为 Eric Jinho Jang，未给出公司地址或国家；[下载页](https://mlx.studio/download/)注明 Developer ID 签名方为 ShieldStack LLC。",
+          "**许可声明：**许可文件为 Apache-2.0，但 [README](https://github.com/jjang-ai/vmlx#license--attribution-notice) 和 [NOTICE 文件](https://github.com/jjang-ai/vmlx/blob/main/NOTICE) 另行声明：其中点名的两家公司不得使用、复制或改编 vMLX 或 MLX Studio 的代码。如果你所在机构只按标准 Apache-2.0 条款使用软件，请先阅读该声明。",
           "已知限制：不支持 Intel Mac，本地推理需要 macOS 14.5 或更高版本，开发方列出的统一内存最低为 8 GB，建议 16 GB 或更多。",
           "权限：内置工具可以读取、写入、移动和删除文件并运行 shell 命令；官网称由工作区审批设置控制。",
           "替代方案：偏服务器的引擎可看 [oMLX](/zh/power-local-llm/omlx-review) 或 [Rapid-MLX](/zh/power-local-llm/rapid-mlx-review)，Rust 运行时可看 [mlxcel](/zh/power-local-llm/mlxcel-review)，成熟的闭源应用可看 [LM Studio](/zh/power-local-llm/lm-studio-review)。"
@@ -3454,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "如果你有 Apple Silicon 的 Mac，想用免费开源的一款应用完成聊天、编程工具、生图，并让 Claude Code、Codex、Cursor 使用本地 API，MLX Studio 值得一试。请核对校验值，对外提供引擎时设置主机和 API 密钥，并在授予模型文件和 shell 权限前检查审批设置。"
+        "content": "如果你有 Apple Silicon 的 Mac，想用一款免费应用（源码以 Apache-2.0 公开，并附排除两家点名公司的使用声明）完成聊天、编程工具、生图，并让 Claude Code、Codex、Cursor 使用本地 API，MLX Studio 值得一试。请核对校验值，对外提供引擎时设置主机和 API 密钥，并在授予模型文件和 shell 权限前检查审批设置。"
       },
       "sources": {
         "id": "sources",
@@ -3509,7 +3517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Mac"
     ],
-    "leadAnswerBlock": "**MLX Studio는 Apache-2.0 라이선스의 무료 Mac 앱으로, 개발자에 따르면 로컬 서버가 하나의 포트에서 OpenAI, Anthropic, Ollama API를 지원해 Claude Code, Codex, Cursor 같은 도구가 내 Mac에서 실행되는 모델을 쓸 수 있습니다.** 같은 앱에 스트리밍 채팅, 20개 내장 도구, 이미지·영상 생성이 있습니다(버전 1.6.106, 2026년 12월 26일).",
+    "leadAnswerBlock": "**MLX Studio는 무료 Mac 앱으로, 개발자에 따르면 로컬 서버가 하나의 포트에서 OpenAI, Anthropic, Ollama API를 지원해 Claude Code, Codex, Cursor 같은 도구가 내 Mac에서 실행되는 모델을 쓸 수 있습니다.** 같은 앱에 스트리밍 채팅, 20개 내장 도구, 이미지·영상 생성이 있습니다(버전 1.6.106, 2026년 12월 26일).",
     "quickAnswerTop": {
       "ko": {
         "question": "MLX Studio는 로컬 AI인가요?",
@@ -3517,7 +3525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apple Silicon(M1~M5) Mac, macOS 14.5 이상, 통합 메모리 8 GB 이상이 필요합니다.",
           "DMG로 설치하며 개발자는 서명과 공증이 되어 있다고 밝힙니다. 엔진만 따로 설치할 수도 있습니다.",
-          "앱과 vMLX 엔진은 Apache-2.0 오픈소스입니다.",
+          "앱과 vMLX 엔진은 Apache-2.0 라이선스이지만, 지목한 두 회사는 코드를 사용하거나 개작할 수 없다는 고지가 붙어 있습니다.",
           "개발자에 따르면 무료이며 계정이 필요 없습니다."
         ],
         "updatedDate": "2026-12"
@@ -3629,6 +3637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "서버 기본값 확인: [설정 참조 문서](https://github.com/jjang-ai/vmlx/blob/main/docs/reference/configuration.md)에 따르면 `vmlx serve`는 호스트 0.0.0.0을 사용해 다른 기기의 접속을 받으며, `--api-key`는 기본적으로 설정되어 있지 않습니다.",
           "운영자: 사이트에는 개인정보 처리방침, 사업자 정보, 소개 페이지가 없고 제작자로 Eric Jinho Jang을 표기하며 주소나 국가는 밝히지 않습니다. [다운로드 페이지](https://mlx.studio/download/)는 Developer ID 서명자를 ShieldStack LLC로 표기합니다.",
+          "**라이선스 고지:** 라이선스 파일은 Apache-2.0이지만 [README](https://github.com/jjang-ai/vmlx#license--attribution-notice)와 [NOTICE 파일](https://github.com/jjang-ai/vmlx/blob/main/NOTICE)은 거기에 명시된 두 회사가 vMLX나 MLX Studio의 코드를 사용, 복제, 개작할 수 없다고 덧붙입니다. 조직에서 순수한 Apache-2.0 조건을 전제로 한다면 먼저 고지를 읽으세요.",
           "알려진 한계: Intel Mac은 지원되지 않고, 로컬 추론에는 macOS 14.5 이상이 필요하며, 개발사는 통합 메모리 최소 8 GB, 권장 16 GB 이상을 제시합니다.",
           "권한: 내장 도구는 파일 읽기, 쓰기, 이동, 삭제와 셸 명령 실행이 가능하며, 웹사이트에 따르면 작업 공간 승인 설정으로 통제합니다.",
           "대안: 서버 중심 엔진이면 [oMLX](/ko/power-local-llm/omlx-review)나 [Rapid-MLX](/ko/power-local-llm/rapid-mlx-review), Rust 런타임이면 [mlxcel](/ko/power-local-llm/mlxcel-review), 성숙한 클로즈드소스 앱이면 [LM Studio](/ko/power-local-llm/lm-studio-review)."
@@ -3878,7 +3887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "MLX Studio는 Apple Silicon Mac에서 채팅, 코딩 도구, 이미지 생성, Claude Code·Codex·Cursor용 로컬 API를 무료 오픈소스로 쓰고 싶다면 시도해 볼 만합니다. 체크섬을 확인하고, 엔진을 서버로 운영하면 호스트와 API 키를 설정하고, 모델에 파일·셸 권한을 주기 전에 승인 설정을 점검하세요."
+        "content": "MLX Studio는 Apple Silicon Mac에서 채팅, 코딩 도구, 이미지 생성, Claude Code·Codex·Cursor용 로컬 API를 무료로 쓰고 싶다면(소스는 Apache-2.0으로 공개되며 두 회사를 제외하는 이용 고지가 있음) 시도해 볼 만합니다. 체크섬을 확인하고, 엔진을 서버로 운영하면 호스트와 API 키를 설정하고, 모델에 파일·셸 권한을 주기 전에 승인 설정을 점검하세요."
       },
       "sources": {
         "id": "sources",

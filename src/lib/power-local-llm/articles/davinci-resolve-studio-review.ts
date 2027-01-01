@@ -1985,7 +1985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Selon son fabricant, DaVinci Resolve est une seule application pour le montage, l’étalonnage, les effets visuels, le motion design et la postproduction audio, et Studio en est la version payante avec plus de 100 fonctions avancées.** Le fabricant cite des limites plus élevées (jusqu’à 120 i/s et 32K, contre 60 i/s et Ultra HD dans la version gratuite), la prise en charge multi-GPU, des Resolve FX supplémentaires, l’audio immersif et le DaVinci AI Neural Engine.",
           "Le fabricant dit que le Neural Engine « utilise des réseaux neuronaux profonds et de l’apprentissage automatique de pointe pour alimenter de nombreuses fonctions exclusives à DaVinci Resolve Studio ». Il cite la reconnaissance faciale, Super Scale, le retiming Speed Warp, le désentrelacement, Magic Mask, Smart Reframe, la suppression d’objets et la détection de coupes.",
-          "La version 21 a ajouté une page Photo et des outils d’IA comme IntelliSearch, CineFocus et la retouche du visage, selon le fabricant. Ce test ne couvre que les outils d’IA, pas le montage, l’étalonnage ou l’audio en général, et les pages du fabricant ne marquent pas chaque nouvel outil d’IA comme Studio ou gratuit."
+          "La version 21 a ajouté une page Photo et des outils d’IA comme IntelliSearch, CineFocus et la retouche du visage, selon le fabricant. Cet article ne couvre que les outils d’IA, pas le montage, l’étalonnage ou l’audio en général, et les pages du fabricant ne marquent pas chaque nouvel outil d’IA comme Studio ou gratuit."
         ]
       },
       "aiTools": {
@@ -2242,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Fonctionne-t-il sur iPad ?",
-            "a": "Le fabricant propose une app distincte, DaVinci Resolve for iPad ; sa fiche App Store dit que les outils Studio, propulsés par le DaVinci AI Neural Engine, s’obtiennent par un achat intégré Studio. Ce test couvre le logiciel de bureau."
+            "a": "Le fabricant propose une app distincte, DaVinci Resolve for iPad ; sa fiche App Store dit que les outils Studio, propulsés par le DaVinci AI Neural Engine, s’obtiennent par un achat intégré Studio. Cet article couvre le logiciel de bureau."
           },
           {
             "q": "Puis-je connecter Claude ou ChatGPT ?",

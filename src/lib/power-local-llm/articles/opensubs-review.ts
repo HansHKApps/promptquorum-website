@@ -1146,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "OpenSubs Review : sous-titres gratuits sans envoi vidéo",
     "seoTitle": "OpenSubs Review : sous-titres gratuits sans envoi vidéo",
-    "intro": "[OpenSubs](https://opensubs.app) est un générateur de sous-titres libre et gratuit qui, selon son éditeur, exécute le modèle vocal Whisper dans le navigateur, sur ordinateur ou sur iPhone sans envoyer la vidéo. La dernière version GitHub lue est la 1.0.6 (extension de navigateur, 27 octobre 2026) ; la fiche App Store a été mise à jour le 8 décembre 2026. Ce test s’appuie sur le site et le dépôt de l’éditeur, lus le 1er janvier 2027. Le dernier commit du dépôt date du 22 décembre 2026.",
+    "intro": "[OpenSubs](https://opensubs.app) est un générateur de sous-titres libre et gratuit qui, selon son éditeur, exécute le modèle vocal Whisper dans le navigateur, sur ordinateur ou sur iPhone sans envoyer la vidéo. La dernière version GitHub lue est la 1.0.6 (extension de navigateur, 27 octobre 2026) ; la fiche App Store a été mise à jour le 8 décembre 2026. Cet article s’appuie sur le site et le dépôt de l’éditeur, lus le 1er janvier 2027. Le dernier commit du dépôt date du 22 décembre 2026.",
     "metaDescription": "OpenSubs crée des sous-titres gratuits avec Whisper sur votre appareil ; selon l’éditeur, la vidéo n’est jamais envoyée. Installation et limites.",
     "twitterDescription": "OpenSubs crée des sous-titres gratuits avec Whisper sur votre appareil ; selon l’éditeur, la vidéo n’est jamais envoyée. Installation et limites.",
     "audience": "Ceux qui veulent sous-titrer leurs propres vidéos sans les envoyer et savoir ce qui exige un compte ou une connexion.",

@@ -850,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Local AI Agents & Tool Use",
     "title": "OpenBot Review : une équipe d’agents d’IA chez vous",
     "seoTitle": "OpenBot Review : une équipe d’agents d’IA chez vous",
-    "intro": "[OpenBot](https://openbot.run) est une application de bureau au code source disponible de Synthetify Labs, qui fait fonctionner une équipe d’agents d’IA comme Codex, Claude Code et Gemini sur votre ordinateur. La dernière version lue est la 0.98.1 du 1er janvier 2027. Ce test s’appuie sur le site, le dépôt et les textes de confidentialité.",
+    "intro": "[OpenBot](https://openbot.run) est une application de bureau au code source disponible de Synthetify Labs, qui fait fonctionner une équipe d’agents d’IA comme Codex, Claude Code et Gemini sur votre ordinateur. La dernière version lue est la 0.98.1 du 1er janvier 2027. Cet article s’appuie sur le site, le dépôt et les textes de confidentialité.",
     "metaDescription": "OpenBot fait travailler Codex, Claude Code, Gemini et d’autres agents en équipe sur votre ordinateur. Installation, modèles locaux, droits, licence.",
     "twitterDescription": "Codex, Claude Code et Gemini en équipe sur votre ordinateur. Installation, modèles locaux, licence.",
     "audience": "Ceux qui veulent plusieurs agents de code dans une seule application et doivent connaître permissions et licence.",

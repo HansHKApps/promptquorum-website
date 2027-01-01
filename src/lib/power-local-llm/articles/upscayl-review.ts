@@ -1396,11 +1396,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "title": "Test d’Upscayl : gratuit, open source et hors ligne",
-    "seoTitle": "Test d’Upscayl : gratuit, open source et hors ligne",
-    "intro": "Upscayl est une application de bureau gratuite et open source pour Windows, macOS et Linux qui, selon son éditeur, agrandit et améliore les images avec des modèles d’IA de type Real-ESRGAN sur votre propre carte graphique, sans connexion internet. Ce test présente ce que documentent l’éditeur et le dépôt GitHub, l’exigence d’un GPU Vulkan, l’application de bureau gratuite face à la fiche payante du Mac App Store et au service distinct Upscayl Cloud.",
-    "metaDescription": "Test d’Upscayl : upscaler gratuit et open source qui traite les images sur votre ordinateur, selon son éditeur. Installation, GPU requis, modèles.",
-    "twitterDescription": "Test d’Upscayl : agrandissement d’images gratuit et open source sur votre ordinateur, sans connexion internet, selon l’éditeur.",
+    "title": "Upscayl Review : gratuit, open source et hors ligne",
+    "seoTitle": "Upscayl Review : gratuit, open source et hors ligne",
+    "intro": "Upscayl est une application de bureau gratuite et open source pour Windows, macOS et Linux qui, selon son éditeur, agrandit et améliore les images avec des modèles d’IA de type Real-ESRGAN sur votre propre carte graphique, sans connexion internet. Cet article présente ce que documentent l’éditeur et le dépôt GitHub, l’exigence d’un GPU Vulkan, l’application de bureau gratuite face à la fiche payante du Mac App Store et au service distinct Upscayl Cloud.",
+    "metaDescription": "Upscayl Review : upscaler gratuit et open source qui traite les images sur votre ordinateur, selon son éditeur. Installation, GPU requis, modèles.",
+    "twitterDescription": "Upscayl Review : agrandissement d’images gratuit et open source sur votre ordinateur, sans connexion internet, selon l’éditeur.",
     "audience": "Les personnes dotées d’une carte graphique compatible Vulkan qui veulent agrandir des photos, des scans ou des illustrations avec une application de bureau gratuite, et savoir ce que l’éditeur documente sur le matériel, le prix, la confidentialité et le service cloud distinct.",
     "readTime": "8 min de lecture",
     "educationalLevel": "Beginner",
@@ -1531,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a pas testé Upscayl en pratique. Ce test repose sur le site, le dépôt, le wiki et les règles de l’éditeur."
+            "text": "PromptQuorum n’a pas testé Upscayl en pratique. Cet article repose sur le site, le dépôt, le wiki et les règles de l’éditeur."
           }
         ]
       },

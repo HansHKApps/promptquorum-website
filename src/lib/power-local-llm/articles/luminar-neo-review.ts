@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "What Skylum says": "Internet connection and a Skylum account"
           }
         ],
-        "note": ""
+        "note": "These figures come from Skylum’s support pages."
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -791,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Was Skylum sagt": "Internetverbindung und ein Skylum-Konto"
           }
         ],
-        "note": ""
+        "note": "Diese Angaben stammen von den Support-Seiten von Skylum."
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Qué dice Skylum": "Conexión a internet y una cuenta de Skylum"
           }
         ],
-        "note": ""
+        "note": "Estas cifras proceden de las páginas de soporte de Skylum."
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -1544,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/luminar-neo-review-hero-fr.webp",
     "title": "Luminar Neo : avis, retouche IA hors ligne selon Skylum",
     "seoTitle": "Luminar Neo : avis, IA hors ligne selon Skylum",
-    "intro": "Luminar Neo est un éditeur photo propriétaire pour Mac et Windows, édité par Skylum. Selon Skylum, il fonctionne hors ligne, sauf pour trois fonctions d’IA générative, et sa politique de confidentialité indique que les fonctions externes de retouche photo par IA envoient la photo à des fournisseurs d’IA tiers. Il est vendu en formules à paiement unique, en euros, avec les outils d’IA inclus pendant un an. Ce test reflète le site, les pages d’assistance, les politiques et la fiche du Mac App Store de Skylum tels que vérifiés le 24 décembre 2026 ; la dernière entrée des notes de version est Luminar 1.29.3 du 22 décembre 2026.",
+    "intro": "Luminar Neo est un éditeur photo propriétaire pour Mac et Windows, édité par Skylum. Selon Skylum, il fonctionne hors ligne, sauf pour trois fonctions d’IA générative, et sa politique de confidentialité indique que les fonctions externes de retouche photo par IA envoient la photo à des fournisseurs d’IA tiers. Il est vendu en formules à paiement unique, en euros, avec les outils d’IA inclus pendant un an. Cet article reflète le site, les pages d’assistance, les politiques et la fiche du Mac App Store de Skylum tels que vérifiés le 24 décembre 2026 ; la dernière entrée des notes de version est Luminar 1.29.3 du 22 décembre 2026.",
     "metaDescription": "Avis Luminar Neo : éditeur photo IA pour Mac et Windows, hors ligne sauf 3 fonctions génératives selon Skylum. Installation, configuration, prix.",
     "twitterDescription": "Avis Luminar Neo : retouche IA sur Mac et Windows, hors ligne selon Skylum sauf 3 fonctions génératives.",
     "audience": "Photographes sur Mac ou Windows qui cherchent un éditeur RAW avec outils d’IA et veulent savoir ce qui fonctionne hors ligne selon Skylum, ce qui exige une connexion internet et ce que coûtent les formules à paiement unique.",
@@ -1658,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la dernière entrée des notes de version (Luminar 1.29.3) date du 22 décembre 2026, deux jours avant ce test ; aucun avertissement d’abandon ne s’applique.",
+          "Maintenance : la dernière entrée des notes de version (Luminar 1.29.3) date du 22 décembre 2026, deux jours avant cet article ; aucun avertissement d’abandon ne s’applique.",
           "Éditeur : Shinyfields Limited, exerçant sous le nom Skylum, dont l’adresse enregistrée est à Limassol, Chypre, selon sa politique de confidentialité ; Skylum Software USA, Inc. y figure comme affiliée.",
           "Périmètre : retouche photo avec outils d’IA et un assistant IA pour des modifications décrites en langage courant, selon Skylum ; ce n’est pas un client de chat ni de modèle de langage. Luminar Mobile et Luminar on Web sont des produits distincts, non couverts ici.",
           "Prix : formules à paiement unique en euros sur la page des prix de Skylum ; les outils d’IA sont inclus pendant un an, selon Skylum."
@@ -1759,7 +1759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que fait Luminar Neo",
         "content": [
           "**Luminar Neo est l’éditeur photo de Skylum pour Mac et Windows, avec développement RAW, calques, masques et catalogue.** La page produit de Skylum cite des outils d’IA comme AI Masking, Enhance, Sky AI, Structure AI, Face AI, Skin AI, Bokeh AI, Supersharp AI, Noiseless AI, Upscale AI et Background Removal AI, ainsi que les outils génératifs GenErase, GenSwap et GenExpand et un assistant IA qui applique des modifications décrites en langage courant.",
-          "Les pages de Skylum appellent le produit Luminar Neo, mais aussi Luminar, Luminar for Desktop et Luminar on desktop. Selon les pages d’assistance de Skylum, il peut fonctionner comme éditeur autonome, comme module d’Adobe Photoshop et d’Adobe Lightroom Classic ou comme extension d’Apple Photos. Luminar Mobile et Luminar on Web sont des produits Skylum distincts, non couverts par ce test."
+          "Les pages de Skylum appellent le produit Luminar Neo, mais aussi Luminar, Luminar for Desktop et Luminar on desktop. Selon les pages d’assistance de Skylum, il peut fonctionner comme éditeur autonome, comme module d’Adobe Photoshop et d’Adobe Lightroom Classic ou comme extension d’Apple Photos. Luminar Mobile et Luminar on Web sont des produits Skylum distincts, non couverts par cet article."
         ]
       },
       "requirements": {
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ce que dit Skylum": "Connexion internet et compte Skylum"
           }
         ],
-        "note": ""
+        "note": "Ces valeurs proviennent des pages d’assistance de Skylum."
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Fonctionne-t-il sur iPhone, iPad ou sur le web ?",
-            "a": "Ce sont des produits Skylum distincts (Luminar Mobile et Luminar on Web) que ce test ne couvre pas. Ce test porte sur l’application de bureau pour Mac et Windows."
+            "a": "Ce sont des produits Skylum distincts (Luminar Mobile et Luminar on Web) que cet article ne couvre pas. Cet article porte sur l’application de bureau pour Mac et Windows."
           },
           {
             "q": "Puis-je l’essayer d’abord ?",
@@ -2815,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "O que a Skylum diz": "Conexão com a internet e uma conta Skylum"
           }
         ],
-        "note": ""
+        "note": "Esses números vêm das páginas de suporte da Skylum."
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -3321,7 +3321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ما تقوله Skylum": "اتصال بالإنترنت وحساب Skylum"
           }
         ],
-        "note": ""
+        "note": "تأتي هذه الأرقام من صفحات دعم Skylum."
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -3827,7 +3827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Skylum 的说法": "互联网连接和 Skylum 账户"
           }
         ],
-        "note": ""
+        "note": "这些数字来自 Skylum 的支持页面。"
       },
       "aiFeatures": {
         "id": "ai-features",
@@ -4333,7 +4333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Skylum의 설명": "인터넷 연결과 Skylum 계정"
           }
         ],
-        "note": ""
+        "note": "이 수치는 Skylum의 지원 페이지에서 가져온 것입니다."
       },
       "aiFeatures": {
         "id": "ai-features",

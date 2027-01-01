@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12 can rescue a noisy, echoey voice recording: Dialogue Isolate splits it into voice, reverb and noise, each with its own level control.** It runs as installed software on your Mac or PC, and iZotope [says](https://izotope.com/pages/analytics-opt-in) it does not upload your audio files or samples.",
+    "leadAnswerBlock": "**iZotope RX 12 is built to rescue a noisy, echoey voice recording: according to the maker, Dialogue Isolate splits it into voice, reverb and noise, each with its own level control.** It runs as installed software on your Mac or PC, and iZotope [says](https://izotope.com/pages/analytics-opt-in) it does not upload your audio files or samples.",
     "quickAnswerTop": {
       "en": {
         "question": "Is iZotope RX 12 worth it?",
@@ -432,7 +432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12 rettet verrauschte, hallige Sprachaufnahmen: Dialogue Isolate zerlegt sie in Stimme, Hall und Rauschen, jedes mit eigenem Pegelregler.** Es läuft als installierte Software auf Mac oder PC, und iZotope [erklärt](https://izotope.com/pages/analytics-opt-in), Ihre Audiodateien und Samples nicht hochzuladen.",
+    "leadAnswerBlock": "**iZotope RX 12 ist dafür gebaut, verrauschte, hallige Sprachaufnahmen zu retten: Dialogue Isolate zerlegt sie laut Hersteller in Stimme, Hall und Rauschen, jedes mit eigenem Pegelregler.** Es läuft als installierte Software auf Mac oder PC, und iZotope [erklärt](https://izotope.com/pages/analytics-opt-in), Ihre Audiodateien und Samples nicht hochzuladen.",
     "quickAnswerTop": {
       "de": {
         "question": "Lohnt sich iZotope RX 12?",
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12 puede rescatar una voz grabada con ruido y eco: Dialogue Isolate la separa en voz, reverberación y ruido, cada uno con su propio nivel.** Es software instalado en tu Mac o PC, e iZotope [afirma](https://izotope.com/pages/analytics-opt-in) que no sube tus archivos de audio ni tus muestras.",
+    "leadAnswerBlock": "**iZotope RX 12 está pensado para rescatar una voz grabada con ruido y eco: según el fabricante, Dialogue Isolate la separa en voz, reverberación y ruido, cada uno con su propio nivel.** Es software instalado en tu Mac o PC, e iZotope [afirma](https://izotope.com/pages/analytics-opt-in) que no sube tus archivos de audio ni tus muestras.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Merece la pena iZotope RX 12?",
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12 peut sauver une voix enregistrée dans le bruit et l’écho : Dialogue Isolate la sépare en voix, réverbération et bruit, chacun avec son propre niveau.** C’est un logiciel installé sur votre Mac ou PC, et iZotope [indique](https://izotope.com/pages/analytics-opt-in) ne pas envoyer vos fichiers audio ni vos échantillons.",
+    "leadAnswerBlock": "**iZotope RX 12 est conçu pour sauver une voix enregistrée dans le bruit et l’écho : selon l’éditeur, Dialogue Isolate la sépare en voix, réverbération et bruit, chacun avec son propre niveau.** C’est un logiciel installé sur votre Mac ou PC, et iZotope [indique](https://izotope.com/pages/analytics-opt-in) ne pas envoyer vos fichiers audio ni vos échantillons.",
     "quickAnswerTop": {
       "fr": {
         "question": "iZotope RX 12 vaut-il son prix ?",
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12はノイズや反響の多い音声録音を立て直せます。Dialogue Isolateが声、残響、ノイズに分け、それぞれのレベルを個別に調整できます。** MacやPCにインストールして使うソフトで、iZotopeは音声ファイルやサンプルをアップロードしないと[説明しています](https://izotope.com/pages/analytics-opt-in)。",
+    "leadAnswerBlock": "**iZotope RX 12はノイズや反響の多い音声録音を立て直すためのソフトです。メーカーによると、Dialogue Isolateが声、残響、ノイズに分け、それぞれのレベルを個別に調整できます。** MacやPCにインストールして使うソフトで、iZotopeは音声ファイルやサンプルをアップロードしないと[説明しています](https://izotope.com/pages/analytics-opt-in)。",
     "quickAnswerTop": {
       "ja": {
         "question": "iZotope RX 12は買う価値がありますか？",
@@ -1760,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**O iZotope RX 12 pode salvar uma voz gravada com ruído e eco: o Dialogue Isolate a separa em voz, reverberação e ruído, cada um com seu próprio nível.** É um software instalado no seu Mac ou PC, e a iZotope [informa](https://izotope.com/pages/analytics-opt-in) que não envia seus arquivos de áudio nem samples.",
+    "leadAnswerBlock": "**O iZotope RX 12 foi feito para salvar uma voz gravada com ruído e eco: segundo o fabricante, o Dialogue Isolate a separa em voz, reverberação e ruído, cada um com seu próprio nível.** É um software instalado no seu Mac ou PC, e a iZotope [informa](https://izotope.com/pages/analytics-opt-in) que não envia seus arquivos de áudio nem samples.",
     "quickAnswerTop": {
       "pt": {
         "question": "O iZotope RX 12 vale a pena?",
@@ -2092,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**يستطيع iZotope RX 12 إنقاذ تسجيل كلام مليء بالضجيج والصدى: تقسّمه أداة Dialogue Isolate إلى صوت وصدى وضجيج، لكلٍّ منها مستوى مستقل.** وهو برنامج يُثبَّت على ماك أو ويندوز، و[تذكر](https://izotope.com/pages/analytics-opt-in) iZotope أنها لا ترفع ملفاتك الصوتية أو عيّناتك.",
+    "leadAnswerBlock": "**صُمم iZotope RX 12 لإنقاذ تسجيل كلام مليء بالضجيج والصدى: وفق الشركة المطوّرة تقسّمه أداة Dialogue Isolate إلى صوت وصدى وضجيج، لكلٍّ منها مستوى مستقل.** وهو برنامج يُثبَّت على ماك أو ويندوز، و[تذكر](https://izotope.com/pages/analytics-opt-in) iZotope أنها لا ترفع ملفاتك الصوتية أو عيّناتك.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستحق iZotope RX 12 ثمنه؟",
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12 能挽救嘈杂、带回声的人声录音：Dialogue Isolate 将其分成人声、混响和噪声，各自独立调节电平。** 它是安装在 Mac 或 PC 上的软件，iZotope [表示](https://izotope.com/pages/analytics-opt-in)不会上传你的音频文件或采样。",
+    "leadAnswerBlock": "**iZotope RX 12 旨在挽救嘈杂、带回声的人声录音：据厂商介绍，Dialogue Isolate 将其分成人声、混响和噪声，各自独立调节电平。** 它是安装在 Mac 或 PC 上的软件，iZotope [表示](https://izotope.com/pages/analytics-opt-in)不会上传你的音频文件或采样。",
     "quickAnswerTop": {
       "zh": {
         "question": "iZotope RX 12 值得买吗？",
@@ -2756,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple Silicon",
       "Intel Mac"
     ],
-    "leadAnswerBlock": "**iZotope RX 12는 잡음과 울림이 섞인 음성 녹음을 살릴 수 있습니다. Dialogue Isolate가 목소리, 잔향, 잡음으로 나누고 각각의 레벨을 따로 조절합니다.** Mac이나 PC에 설치해 쓰는 소프트웨어이며, iZotope는 오디오 파일과 샘플을 업로드하지 않는다고 [밝힙니다](https://izotope.com/pages/analytics-opt-in).",
+    "leadAnswerBlock": "**iZotope RX 12는 잡음과 울림이 섞인 음성 녹음을 살리도록 만들어졌습니다. 개발사에 따르면 Dialogue Isolate가 목소리, 잔향, 잡음으로 나누고 각각의 레벨을 따로 조절합니다.** Mac이나 PC에 설치해 쓰는 소프트웨어이며, iZotope는 오디오 파일과 샘플을 업로드하지 않는다고 [밝힙니다](https://izotope.com/pages/analytics-opt-in).",
     "quickAnswerTop": {
       "ko": {
         "question": "iZotope RX 12는 살 만한가요?",

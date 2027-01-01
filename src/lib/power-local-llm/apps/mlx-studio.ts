@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   platforms: ['mac'], // Apple Silicon only, Intel unsupported (download page)
   worksWith: ['Claude Code', 'Codex', 'Cursor'], // website: one-click setup for these tools
   engine: 'builtin', // bundles its own MLX-based vMLX engine
-  license: 'Apache-2.0', // LICENSE in the repository, README badge
+  license: 'Apache-2.0 with usage restriction (two named companies)', // LICENSE Apache-2.0; README and NOTICE bar two named companies (read 2027-01-01)
   price: 'free', // site: free, no subscription, no account, no paid tier
   hardware: { ramGb: 8, vramGb: null, cpuOnly: false, variesByModel: true }, // download page: 8 GB unified memory minimum, 16 GB recommended
   stars: 944, // GitHub API 2026-12-25 (tile only; never typed into the article)

@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "localdive suits developers and power users on macOS, Windows or Linux (X11) who want to try a voice or MCP-driven computer-use agent with local models, free and without an account, and who are comfortable installing Ollama and a Python tool.",
-          "The reservations: the repository was created on 15 December 2026, the roadmap lists verifying the overlay, voice and hotkeys together on all three systems as upcoming work, it controls your mouse, keyboard and microphone, Linux needs X11, the project's own model tests show that small models differ widely at finding controls,."
+          "The reservations: the repository was created on 15 December 2026, the roadmap lists verifying the overlay, voice and hotkeys together on all three systems as upcoming work, it controls your mouse, keyboard and microphone, Linux needs X11, the project's own model tests show that small models differ widely at finding controls."
         ]
       },
       "sources": {
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/localdive-review-hero-de.webp",
     "title": "localdive Review: Lokale KI, die zeigt, wo Sie klicken",
     "seoTitle": "localdive Review: Lokale KI, die zeigt, wo Sie klicken",
-    "intro": "localdive ist ein kostenloser Open-Source-Assistent von Eschatia Labs unter der Apache-2.0-Lizenz, der zuhört, auf Ihren Bildschirm schaut, zeigt und klickt – mit Modellen, die über Ollama auf Ihrem eigenen Rechner laufen. Er sitzt in der Taskleiste oder Menüleiste von macOS, Windows und Linux (X11) und arbeitet auch als MCP-Server für andere Agenten. Laut Projekt gibt es keine Telemetrie und kein Konto, und mit lokalen Endpunkten bleiben Screenshots, Audio und Prompts auf Ihrem Rechner. Der Test behandelt Modelle, Datenschutz, Sicherheitsfunktionen und Grenzen.",
+    "intro": "localdive ist ein kostenloser Open-Source-Assistent von Eschatia Labs unter der Apache-2.0-Lizenz, der zuhört, auf Ihren Bildschirm schaut, zeigt und klickt – mit Modellen, die über Ollama auf Ihrem eigenen Rechner laufen. Er sitzt in der Taskleiste oder Menüleiste von macOS, Windows und Linux (X11) und arbeitet auch als MCP-Server für andere Agenten. Laut Projekt gibt es keine Telemetrie und kein Konto, und mit lokalen Endpunkten bleiben Screenshots, Audio und Prompts auf Ihrem Rechner. Diese Rezension behandelt Modelle, Datenschutz, Sicherheitsfunktionen und Grenzen.",
     "metaDescription": "Der Modus Show me von localdive zeigt den nötigen Button und erklärt den Schritt, mit lokalen Modellen. Kostenlos: Einrichtung und Sicherheit.",
     "twitterDescription": "localdive: kostenloser Open-Source-Assistent, der zeigt, wo Sie klicken, mit lokalen Modellen. Einrichtung und Hardware.",
     "audience": "Entwickler und Power-User unter macOS, Windows oder Linux (X11), die einen sprach- oder MCP-gesteuerten Computer-Agenten mit lokalen Modellen wollen und Fakten zu Hardware, Datenschutz, Sicherheit und Lizenz brauchen.",
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/localdive-review-hero-fr.webp",
     "title": "Avis localdive : une IA locale qui montre où cliquer",
     "seoTitle": "Avis localdive : une IA locale qui montre où cliquer",
-    "intro": "localdive est un assistant open source gratuit d’Eschatia Labs, sous licence Apache-2.0, qui écoute, regarde votre écran, pointe et clique avec des modèles exécutés sur votre propre ordinateur via Ollama. Il se place dans la barre d’état ou la barre des menus de macOS, Windows et Linux (X11) et fonctionne aussi comme serveur MCP pour d’autres agents. Selon le projet, il n’y a ni télémétrie ni compte, et avec des points d’accès locaux, captures d’écran, audio et prompts restent sur votre machine. Ce test couvre les modèles, la confidentialité, les contrôles de sécurité et les limites.",
+    "intro": "localdive est un assistant open source gratuit d’Eschatia Labs, sous licence Apache-2.0, qui écoute, regarde votre écran, pointe et clique avec des modèles exécutés sur votre propre ordinateur via Ollama. Il se place dans la barre d’état ou la barre des menus de macOS, Windows et Linux (X11) et fonctionne aussi comme serveur MCP pour d’autres agents. Selon le projet, il n’y a ni télémétrie ni compte, et avec des points d’accès locaux, captures d’écran, audio et prompts restent sur votre machine. Cet article couvre les modèles, la confidentialité, les contrôles de sécurité et les limites.",
     "metaDescription": "Le mode Show me de localdive désigne le bouton à utiliser et explique l’étape, avec des modèles locaux. Gratuit, Apache-2.0 : installation et sécurité.",
     "twitterDescription": "localdive : un assistant open source gratuit qui montre où cliquer, avec des modèles locaux. Installation et matériel.",
     "audience": "Développeurs et utilisateurs avancés de macOS, Windows ou Linux (X11) qui veulent un agent de pilotage de l’ordinateur par la voix ou MCP avec des modèles locaux et ont besoin des faits sur le matériel, la confidentialité, la sécurité et la licence.",

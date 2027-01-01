@@ -1551,9 +1551,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "title": "Test de Topaz Photo : Wonder 4 en local, prix, config",
-    "seoTitle": "Test de Topaz Photo : Wonder 4 en local, prix, config",
-    "intro": "Topaz Photo est un logiciel d’amélioration de photos par IA de Topaz Labs pour Mac et Windows, à code fermé et vendu uniquement par abonnement. Selon Topaz Labs, il peut effectuer le rendu des images sur votre propre ordinateur et, en option, dans le cloud de Topaz, et il fonctionne seul ou comme plug-in d’éditeurs tels que Photoshop et Lightroom Classic. Ce test reflète la page produit, la documentation, la page de confidentialité et les notes de version de l’éditeur telles qu’elles ont été consultées le 24 décembre 2026 ; la version la plus récente, v1.8.3, a été publiée le 17 décembre 2026.",
+    "title": "Topaz Photo Review : Wonder 4 en local, prix, config",
+    "seoTitle": "Topaz Photo Review : Wonder 4 en local, prix, config",
+    "intro": "Topaz Photo est un logiciel d’amélioration de photos par IA de Topaz Labs pour Mac et Windows, à code fermé et vendu uniquement par abonnement. Selon Topaz Labs, il peut effectuer le rendu des images sur votre propre ordinateur et, en option, dans le cloud de Topaz, et il fonctionne seul ou comme plug-in d’éditeurs tels que Photoshop et Lightroom Classic. Cet article reflète la page produit, la documentation, la page de confidentialité et les notes de version de l’éditeur telles qu’elles ont été consultées le 24 décembre 2026 ; la version la plus récente, v1.8.3, a été publiée le 17 décembre 2026.",
     "metaDescription": "Test de Topaz Photo : Wonder 4 calcule désormais sur votre GPU ou un Mac Apple Silicon, selon Topaz. Abonnements, configuration requise et installation.",
     "twitterDescription": "Test de Topaz Photo : depuis la v1.8.2, Wonder 4 peut restaurer des photos en basse résolution sur votre ordinateur, selon Topaz Labs.",
     "audience": "Photographes sous Mac ou Windows qui veulent savoir quels outils de Topaz Photo effectuent leur rendu sur leur propre ordinateur selon Topaz Labs, lesquels peuvent utiliser son cloud et ce qu’implique l’abonnement.",
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version la plus récente, v1.8.3, date du 17 décembre 2026, sept jours avant ce test ; aucun avertissement de projet abandonné ne s’applique.",
+          "Maintenance : la version la plus récente, v1.8.3, date du 17 décembre 2026, sept jours avant cet article ; aucun avertissement de projet abandonné ne s’applique.",
           "Éditeur : Topaz Labs Inc., à Dallas (Texas), d’après ses conditions d’utilisation.",
           "Périmètre : amélioration d’images, pas un assistant de chat ni de modèle de langage ; Topaz Video et Topaz Gigapixel sont des produits distincts.",
           "Licence : abonnement uniquement ; selon Topaz, l’accès s’arrête quand l’abonnement expire et l’application vérifie la licence chaque mois.",
@@ -1689,7 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur le site, la documentation, la page de confidentialité et les notes de version de Topaz Labs, consultés le 24 décembre 2026. PromptQuorum n’a pas installé l’application : la qualité d’image, la vitesse et le comportement réel du réseau ne sont donc pas évalués."
+            "text": "Cet article s’appuie sur le site, la documentation, la page de confidentialité et les notes de version de Topaz Labs, consultés le 24 décembre 2026. PromptQuorum n’a pas installé l’application : la qualité d’image, la vitesse et le comportement réel du réseau ne sont donc pas évalués."
           }
         ]
       },
@@ -1698,7 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce que Topaz Photo ?",
         "content": [
           "**Topaz Photo est l’application de bureau de Topaz Labs pour améliorer les photos : un ensemble d’outils d’IA pour débruiter, accentuer, rétablir la netteté, restaurer les visages, ajuster la lumière et les couleurs, retirer poussières et objets, et agrandir.** D’après la page produit, elle fonctionne sur Mac et Windows, seule ou comme plug-in pour Photoshop, Lightroom Classic, Capture One et Apple Photos, avec Affinity Photos en installation manuelle. Topaz la présente comme la dernière étape avant de considérer une image comme terminée et affirme que les modèles ont été entraînés sur des millions d’images.",
-          "L’éditeur est Topaz Labs Inc., 5100 Belt Line Rd, Dallas (Texas), d’après ses conditions d’utilisation. Topaz Labs vend aussi Topaz Video et Topaz Gigapixel comme applications de bureau distinctes, ainsi que des applications web et mobiles ; ce test ne couvre que Topaz Photo."
+          "L’éditeur est Topaz Labs Inc., 5100 Belt Line Rd, Dallas (Texas), d’après ses conditions d’utilisation. Topaz Labs vend aussi Topaz Video et Topaz Gigapixel comme applications de bureau distinctes, ainsi que des applications web et mobiles ; cet article ne couvre que Topaz Photo."
         ]
       },
       "editions": {

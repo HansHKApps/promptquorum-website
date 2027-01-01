@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Local AI Agents & Tool Use",
     "title": "Claude-Mem Review : une mémoire pour vos agents de code",
     "seoTitle": "Claude-Mem Review : une mémoire pour vos agents de code",
-    "intro": "Claude-Mem est un outil de mémoire open source d’Alex Newman pour les agents de code comme Claude Code, Codex et Cursor. Un second modèle prend des notes pendant que l’agent travaille et remet un court index à la session suivante. Ce test s’appuie sur le [dépôt du projet](https://github.com/thedotmack/claude-mem), sa documentation et les pages de [cmem.ai](https://cmem.ai), lus le 1er janvier 2027.",
+    "intro": "Claude-Mem est un outil de mémoire open source d’Alex Newman pour les agents de code comme Claude Code, Codex et Cursor. Un second modèle prend des notes pendant que l’agent travaille et remet un court index à la session suivante. Cet article s’appuie sur le [dépôt du projet](https://github.com/thedotmack/claude-mem), sa documentation et les pages de [cmem.ai](https://cmem.ai), lus le 1er janvier 2027.",
     "metaDescription": "Claude-Mem tient une seule mémoire pour Claude Code, Codex, Cursor et d’autres, sur votre ordinateur. Installation, modèles locaux, prix, alternatives.",
     "twitterDescription": "Une mémoire commune pour vos agents de code, gardée sur votre ordinateur. Modèles locaux, données, prix.",
     "audience": "Les utilisateurs d’agents de code qui veulent une mémoire entre les sessions et doivent savoir où part leur activité, ce qui tourne en local et ce qui se paie.",
@@ -1457,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test repose sur le dépôt, la documentation et le site du projet. PromptQuorum n’a pas pris Claude-Mem en main."
+            "text": "Cet article repose sur le dépôt, la documentation et le site du projet. PromptQuorum n’a pas pris Claude-Mem en main."
           }
         ]
       },

@@ -1694,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Topaz Gigapixel agrandit et améliore des images avec des modèles d’IA.** La documentation de l’éditeur le décrit comme une application de bureau qui utilise l’IA pour agrandir images, graphismes et œuvres jusqu’à 6x en préservant le détail, et la page produit indique qu’on peut l’utiliser en application autonome ou en plugin de logiciels de retouche d’image.",
           "La documentation classe les modèles en modèles de base, génératifs et hérités. Comme modèles de base, elle cite Standard 2, High Fidelity 2 et 3, Low Resolution 2, Text & Shapes et Art & CG, et dit que le rendu cloud n’est pas disponible pour eux. Comme modèles génératifs, elle cite Wonder, Standard Max, Recover et Redefine, et indique Redefine comme disponible en local et dans le cloud.",
           "**NeuroStream est la technologie de l’éditeur pour exécuter de gros modèles génératifs sur votre propre ordinateur.** Selon la documentation, elle réduit les besoins en mémoire vidéo jusqu’à 95 % sans sacrifier la qualité de sortie, avec une vitesse un peu moindre. La publication de la version 1.5.1 s’intitule « Wonder 4 Local & Cloud », alors que la page tarifs classe Wonder 4 sous l’accès cloud ; vérifiez ce que contient votre formule.",
-          "Topaz Labs vend aussi d’autres produits Topaz, et la page tarifs place Gigapixel dans les formules Topaz Studio ; ce test ne couvre que Gigapixel."
+          "Topaz Labs vend aussi d’autres produits Topaz, et la page tarifs place Gigapixel dans les formules Topaz Studio ; cet article ne couvre que Gigapixel."
         ]
       },
       "setup": {
@@ -2741,7 +2741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与未解决的问题",
         "content": [
-          "**开发者称本地渲染会把文件保留在你的电脑上，其文档称云端渲染会把图像发送到 Topaz 服务器。需要权衡的点："
+          "**开发者称本地渲染会把文件保留在你的电脑上，其文档称云端渲染会把图像发送到 Topaz 服务器。**需要权衡的点："
         ],
         "items": [
           "云端上传：据文档，云端渲染会把图像放入云端队列，并把结果下载到你选定的文件夹；结果 7 天后过期。PromptQuorum 阅读的页面没有说明上传的图像保存多久或何时删除。",

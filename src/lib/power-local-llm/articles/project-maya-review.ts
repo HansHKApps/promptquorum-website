@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "AMD",
-            "What the sources say": "RX 7900 XT/XTX, RX 9070, Strix Halo and others"
+            "What the sources say": "RX 7900 XT/XTX, RX 9070, Strix Halo and others; Linux (Windows needs an experimental source build)"
           },
           {
             "Item": "Intel Arc",
@@ -685,7 +685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "AMD",
-            "Was die Quellen sagen": "RX 7900 XT/XTX, RX 9070, Strix Halo u. a."
+            "Was die Quellen sagen": "RX 7900 XT/XTX, RX 9070, Strix Halo u. a.; Linux (unter Windows nur per experimentellem Build aus dem Quellcode)"
           },
           {
             "Punkt": "Intel Arc",
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "AMD",
-            "Ce que disent les sources": "RX 7900 XT/XTX, RX 9070, Strix Halo, etc."
+            "Ce que disent les sources": "RX 7900 XT/XTX, RX 9070, Strix Halo, etc. ; Linux (sous Windows, compilation expérimentale depuis les sources)"
           },
           {
             "Élément": "Intel Arc",
@@ -1605,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Aspecto": "AMD",
-            "Qué dicen las fuentes": "RX 7900 XT/XTX, RX 9070, Strix Halo y otras"
+            "Qué dicen las fuentes": "RX 7900 XT/XTX, RX 9070, Strix Halo y otras; Linux (en Windows, compilación experimental desde el código fuente)"
           },
           {
             "Aspecto": "Intel Arc",
@@ -2065,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "AMD",
-            "O que dizem as fontes": "RX 7900 XT/XTX, RX 9070, Strix Halo e outras"
+            "O que dizem as fontes": "RX 7900 XT/XTX, RX 9070, Strix Halo e outras; Linux (no Windows, compilação experimental a partir do código-fonte)"
           },
           {
             "Item": "Intel Arc",
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "AMD",
-            "出典の記載": "RX 7900 XT/XTX、RX 9070、Strix Haloなど"
+            "出典の記載": "RX 7900 XT/XTX、RX 9070、Strix Haloなど。対応はLinux（Windowsは実験的なソースビルドが必要）"
           },
           {
             "項目": "Intel Arc",
@@ -2985,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "AMD",
-            "来源说明": "RX 7900 XT/XTX、RX 9070、Strix Halo等"
+            "来源说明": "RX 7900 XT/XTX、RX 9070、Strix Halo等；支持Linux（Windows需实验性源码编译）"
           },
           {
             "项目": "Intel Arc",
@@ -3445,7 +3445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "AMD",
-            "ما تقوله المصادر": "RX 7900 XT/XTX وRX 9070 وStrix Halo وغيرها"
+            "ما تقوله المصادر": "RX 7900 XT/XTX وRX 9070 وStrix Halo وغيرها؛ على Linux (على Windows يلزم بناء تجريبي من المصدر)"
           },
           {
             "البند": "Intel Arc",
@@ -3905,7 +3905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "AMD",
-            "출처의 설명": "RX 7900 XT/XTX, RX 9070, Strix Halo 등"
+            "출처의 설명": "RX 7900 XT/XTX, RX 9070, Strix Halo 등; Linux 지원(Windows는 실험적 소스 빌드 필요)"
           },
           {
             "항목": "Intel Arc",

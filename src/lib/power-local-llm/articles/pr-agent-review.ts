@@ -306,7 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          ""
+          "**What leaves your machines depends on the model and Git platform you choose.**"
         ],
         "items": [
           "The security policy states that PR-Agent does not send your code to servers run by the project.",
@@ -423,7 +423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/pr-agent-review-hero-de.webp",
     "title": "PR-Agent Review: Kostenlose KI-Code-Reviews mit Ollama",
     "seoTitle": "PR-Agent Review: Kostenlose KI-Code-Reviews mit Ollama",
-    "intro": "PR-Agent ist ein MIT-lizenziertes Werkzeug, das Pull Requests mit einem Sprachmodell prüft und beschreibt. Sie betreiben es selbst und wählen das Modell, auch ein lokales. Dieser Test behandelt Einrichtung, was auf Ihren Rechnern bleibt, die vom Projekt genannten Grenzen und den Unterschied zu Qodo.",
+    "intro": "PR-Agent ist ein MIT-lizenziertes Werkzeug, das Pull Requests mit einem Sprachmodell prüft und beschreibt. Sie betreiben es selbst und wählen das Modell, auch ein lokales. Diese Rezension behandelt Einrichtung, was auf Ihren Rechnern bleibt, die vom Projekt genannten Grenzen und den Unterschied zu Qodo.",
     "metaDescription": "PR-Agent Review: KI-Reviewer unter MIT-Lizenz, der einen lokalen Branch mit Ollama prüft, auch ohne gehosteten Pull Request. Einrichtung und Grenzen.",
     "twitterDescription": "PR-Agent Review: quelloffener KI-Reviewer für Pull Requests, der auch einen lokalen Branch mit einem Ollama-Modell prüfen kann.",
     "audience": "Entwickler und Teams, die einen automatischen ersten Durchgang für Pull Requests wollen und Modell sowie Git-Zugang einrichten können.",
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          ""
+          "**Was Ihre Rechner verlässt, hängt von Modell und Git-Plattform ab.**"
         ],
         "items": [
           "Laut Sicherheitsrichtlinie sendet PR-Agent Ihren Code nicht an Server des Projekts.",
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          ""
+          "**Lo que sale de tus equipos depende del modelo y la plataforma Git que elijas.**"
         ],
         "items": [
           "La política de seguridad indica que PR-Agent no envía tu código a servidores del proyecto.",
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          ""
+          "**Ce qui quitte vos machines dépend du modèle et de la plateforme Git choisis.**"
         ],
         "items": [
           "La politique de sécurité indique que PR-Agent n'envoie pas votre code à des serveurs du projet.",
@@ -1905,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**手元から出るデータは、選ぶモデルとGitサービスで決まります。"
+          "**手元から出るデータは、選ぶモデルとGitサービスで決まります。**"
         ],
         "items": [
           "セキュリティ方針には、PR-Agentはプロジェクト運営のサーバーにコードを送らないとあります。",
@@ -2303,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**哪些数据离开你的机器，取决于所选模型和 Git 平台。"
+          "**哪些数据离开你的机器，取决于所选模型和 Git 平台。**"
         ],
         "items": [
           "安全政策称，PR-Agent 不会把你的代码发送到项目运营的服务器。",
@@ -2701,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          ""
+          "**O que sai das suas máquinas depende do modelo e da plataforma Git escolhidos.**"
         ],
         "items": [
           "A política de segurança diz que o PR-Agent não envia seu código a servidores do projeto.",
@@ -3099,7 +3099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          ""
+          "**ما يغادر أجهزتك يتوقف على النموذج ومنصة Git اللذين تختارهما.**"
         ],
         "items": [
           "تنص سياسة الأمان على أن PR-Agent لا يرسل الكود إلى خوادم يديرها المشروع.",
@@ -3497,7 +3497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          ""
+          "**장비 밖으로 나가는 데이터는 선택한 모델과 Git 플랫폼에 따라 달라집니다.**"
         ],
         "items": [
           "보안 정책은 PR-Agent가 코드를 프로젝트가 운영하는 서버로 보내지 않는다고 밝힙니다.",

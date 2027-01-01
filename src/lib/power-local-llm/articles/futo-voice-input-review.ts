@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/futo-voice-input-review-hero-de.webp",
     "title": "FUTO Voice Input Review: Diktieren in Ihrer Tastatur",
     "seoTitle": "FUTO Voice Input Review: Diktieren in Ihrer Tastatur",
-    "intro": "FUTO Voice Input ist eine Android-App, die Tastaturen und Apps mit Android-Spracheingabe um Sprache-zu-Text erweitert. Laut Hersteller laufen die Sprachmodelle vollständig auf dem Handy. Der Test behandelt Funktionen, Lizenz, Preis und Grenzen.",
+    "intro": "FUTO Voice Input ist eine Android-App, die Tastaturen und Apps mit Android-Spracheingabe um Sprache-zu-Text erweitert. Laut Hersteller laufen die Sprachmodelle vollständig auf dem Handy. Diese Rezension behandelt Funktionen, Lizenz, Preis und Grenzen.",
     "metaDescription": "Behalten Sie Ihre Android-Tastatur und ergänzen Sie Spracheingabe, die laut Anbieter auf dem Handy läuft. Einrichtung, Tastaturen, Preis und Lizenz.",
     "twitterDescription": "FUTO Voice Input: Spracheingabe auf dem Handy für HeliBoard und andere Tastaturen, laut Anbieter. Einrichtung und Grenzen.",
     "audience": "Android-Nutzer, die per Sprache in ihrer Tastatur oder in Apps tippen möchten und wissen wollen, was laut Hersteller auf dem Handy bleibt, was die Lizenz erlaubt und welche Tastaturen funktionieren.",
@@ -832,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Tool": "[Notely Voice](/de/power-local-llm/notely-voice-review)",
             "Wählen, wenn": "Sie Sprachnotizen auf Android und iPhone wollen",
-            "Preis": "Siehe Test"
+            "Preis": "Siehe Rezension"
           },
           {
             "Tool": "[Handy](/de/power-local-llm/handy-review)",
@@ -1357,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/futo-voice-input-review-hero-fr.webp",
     "title": "Avis FUTO Voice Input : la dictée dans votre clavier",
     "seoTitle": "Avis FUTO Voice Input : la dictée dans votre clavier",
-    "intro": "FUTO Voice Input est une appli Android qui ajoute la reconnaissance vocale aux claviers et applis compatibles avec la saisie vocale d’Android. Selon l’éditeur, elle exécute les modèles vocaux entièrement sur le téléphone. Ce test couvre les fonctions, la licence, le prix et les limites.",
+    "intro": "FUTO Voice Input est une appli Android qui ajoute la reconnaissance vocale aux claviers et applis compatibles avec la saisie vocale d’Android. Selon l’éditeur, elle exécute les modèles vocaux entièrement sur le téléphone. Cet article couvre les fonctions, la licence, le prix et les limites.",
     "metaDescription": "Gardez votre clavier Android et ajoutez une dictée qui, selon l’éditeur, tourne sur le téléphone. Installation, claviers, modèles, prix et licence.",
     "twitterDescription": "FUTO Voice Input : la dictée sur le téléphone pour HeliBoard et d’autres claviers, selon l’éditeur. Installation et limites.",
     "audience": "Utilisateurs d’Android qui veulent dicter dans leur clavier ou leurs applis et savoir ce qui, selon l’éditeur, reste sur le téléphone, ce que permet la licence et quels claviers fonctionnent.",
@@ -1720,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "[Notely Voice](/fr/power-local-llm/notely-voice-review)",
             "À choisir si": "Vous voulez des notes vocales sur Android et iPhone",
-            "Prix": "Voir le test"
+            "Prix": "Voir l’avis"
           },
           {
             "Outil": "[Handy](/fr/power-local-llm/handy-review)",

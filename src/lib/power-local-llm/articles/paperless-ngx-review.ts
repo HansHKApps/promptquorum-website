@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "en": {
         "question": "Is Paperless-ngx safe for private documents?",
-        "answer": "Yes, on a server you control. The app, OCR and the matching neural network run on your machine, and the docs say that network sends your data nowhere. The README says files are stored in clear text, recommends a local server at home with backups and says never to run it on an untrusted host.",
+        "answer": "It depends on the server. The app, OCR and the matching neural network run on your machine, and the docs say that network sends your data nowhere. The README says files are stored in clear text, recommends a local server at home with backups and says never to run it on an untrusted host.",
         "bullets": [
           "Free and open source under GPL-3.0.",
           "AI features are optional and off by default.",
@@ -487,7 +487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "de": {
         "question": "Ist Paperless-ngx für private Dokumente sicher?",
-        "answer": "Ja, auf einem Server, den Sie kontrollieren. Anwendung, OCR und das Zuordnungsnetz laufen auf Ihrem Rechner, und laut Dokumentation sendet dieses Netz Ihre Daten nirgendwohin. Laut README liegen die Dateien im Klartext vor; empfohlen wird ein lokaler Server zu Hause mit Backups, nie ein nicht vertrauenswürdiger Host.",
+        "answer": "Das hängt vom Server ab. Anwendung, OCR und das Zuordnungsnetz laufen auf Ihrem Rechner, und laut Dokumentation sendet dieses Netz Ihre Daten nirgendwohin. Laut README liegen die Dateien im Klartext vor; empfohlen wird ein lokaler Server zu Hause mit Backups, nie ein nicht vertrauenswürdiger Host.",
         "bullets": [
           "Kostenlos und quelloffen unter GPL-3.0.",
           "KI-Funktionen sind optional und standardmäßig aus.",
@@ -855,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "fr": {
         "question": "Paperless-ngx convient-il à des documents privés ?",
-        "answer": "Oui, sur un serveur que vous contrôlez. L’application, l’OCR et le réseau d’attribution tournent sur votre machine, et la documentation indique que ce réseau n’envoie vos données nulle part. Le README précise que les fichiers sont stockés en clair, recommande un serveur local à domicile avec sauvegardes et déconseille tout hôte non fiable.",
+        "answer": "Cela dépend du serveur. L’application, l’OCR et le réseau d’attribution tournent sur votre machine, et la documentation indique que ce réseau n’envoie vos données nulle part. Le README précise que les fichiers sont stockés en clair, recommande un serveur local à domicile avec sauvegardes et déconseille tout hôte non fiable.",
         "bullets": [
           "Gratuit et open source sous GPL-3.0.",
           "Fonctions d’IA facultatives et désactivées par défaut.",
@@ -1223,7 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "es": {
         "question": "¿Es seguro Paperless-ngx para documentos privados?",
-        "answer": "Sí, en un servidor que controles. La aplicación, el OCR y la red de asignación funcionan en tu equipo, y la documentación dice que esa red no envía tus datos a ningún sitio. El README indica que los archivos se guardan en texto claro, recomienda un servidor local en casa con copias de seguridad y no usar nunca un host no fiable.",
+        "answer": "Depende del servidor. La aplicación, el OCR y la red de asignación funcionan en tu equipo, y la documentación dice que esa red no envía tus datos a ningún sitio. El README indica que los archivos se guardan en texto claro, recomienda un servidor local en casa con copias de seguridad y no usar nunca un host no fiable.",
         "bullets": [
           "Gratuito y de código abierto bajo GPL-3.0.",
           "Las funciones de IA son opcionales y vienen desactivadas.",
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "pt": {
         "question": "O Paperless-ngx é seguro para documentos pessoais?",
-        "answer": "Sim, em um servidor que você controla. O aplicativo, o OCR e a rede de atribuição rodam na sua máquina, e a documentação diz que essa rede não envia seus dados a lugar nenhum. O README informa que os arquivos ficam em texto claro, recomenda um servidor local em casa com backups e nunca um host não confiável.",
+        "answer": "Depende do servidor. O aplicativo, o OCR e a rede de atribuição rodam na sua máquina, e a documentação diz que essa rede não envia seus dados a lugar nenhum. O README informa que os arquivos ficam em texto claro, recomenda um servidor local em casa com backups e nunca um host não confiável.",
         "bullets": [
           "Gratuito e de código aberto sob GPL-3.0.",
           "Recursos de IA opcionais e desativados por padrão.",
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ja": {
         "question": "Paperless-ngxは個人の書類を扱っても安全ですか？",
-        "answer": "自分で管理するサーバーなら安心して使えます。アプリ、OCR、割り当て用のニューラルネットは手元のマシンで動き、ドキュメントはこのネットがデータを外部に送らないとしています。READMEによるとファイルは平文で保存されます。自宅のローカルサーバーとバックアップが推奨され、信頼できないホストでの運用は禁じられています。",
+        "answer": "サーバー次第です。アプリ、OCR、割り当て用のニューラルネットは手元のマシンで動き、ドキュメントはこのネットがデータを外部に送らないとしています。READMEによるとファイルは平文で保存されます。自宅のローカルサーバーとバックアップが推奨され、信頼できないホストでの運用は禁じられています。",
         "bullets": [
           "GPL-3.0の無料オープンソースです。",
           "AI機能は任意で、初期状態では無効です。",
@@ -2327,7 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "zh": {
         "question": "Paperless-ngx 适合存放私人文件吗？",
-        "answer": "在你可控的服务器上可以放心使用。应用、OCR 和归类神经网络都在本机运行，文档称该网络不会把数据发送到任何地方。README 说明文件以明文存储，建议使用家中的本地服务器并做备份，切勿部署在不可信的主机上。",
+        "answer": "这取决于服务器。应用、OCR 和归类神经网络都在本机运行，文档称该网络不会把数据发送到任何地方。README 说明文件以明文存储，建议使用家中的本地服务器并做备份，切勿部署在不可信的主机上。",
         "bullets": [
           "GPL-3.0 许可，免费开源。",
           "AI 功能可选，默认关闭。",
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ar": {
         "question": "هل Paperless-ngx آمن للمستندات الخاصة؟",
-        "answer": "نعم، على خادم تتحكم فيه. يعمل التطبيق وOCR وشبكة التصنيف على جهازك، وتذكر الوثائق أن هذه الشبكة لا ترسل بياناتك إلى أي مكان. ويذكر README أن الملفات تُحفظ كنص واضح، ويوصي بخادم محلي في المنزل مع نسخ احتياطية وبعدم تشغيله على مضيف غير موثوق.",
+        "answer": "يعتمد ذلك على الخادم. يعمل التطبيق وOCR وشبكة التصنيف على جهازك، وتذكر الوثائق أن هذه الشبكة لا ترسل بياناتك إلى أي مكان. ويذكر README أن الملفات تُحفظ كنص واضح، ويوصي بخادم محلي في المنزل مع نسخ احتياطية وبعدم تشغيله على مضيف غير موثوق.",
         "bullets": [
           "مجاني ومفتوح المصدر برخصة GPL-3.0.",
           "ميزات الذكاء الاصطناعي اختيارية ومعطّلة افتراضيًا.",
@@ -3063,7 +3063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "quickAnswerTop": {
       "ko": {
         "question": "Paperless-ngx는 개인 문서를 맡겨도 안전합니까?",
-        "answer": "직접 관리하는 서버라면 안심하고 쓸 수 있습니다. 앱, OCR, 분류 신경망이 내 장비에서 돌아가며, 문서에 따르면 이 신경망은 데이터를 어디에도 보내지 않습니다. README는 파일이 평문으로 저장된다고 밝히고, 백업을 갖춘 가정용 로컬 서버를 권장하며 신뢰할 수 없는 호스트에서는 실행하지 말라고 합니다.",
+        "answer": "서버에 따라 다릅니다. 앱, OCR, 분류 신경망이 내 장비에서 돌아가며, 문서에 따르면 이 신경망은 데이터를 어디에도 보내지 않습니다. README는 파일이 평문으로 저장된다고 밝히고, 백업을 갖춘 가정용 로컬 서버를 권장하며 신뢰할 수 없는 호스트에서는 실행하지 말라고 합니다.",
         "bullets": [
           "GPL-3.0 무료 오픈소스입니다.",
           "AI 기능은 선택 사항이며 기본으로 꺼져 있습니다.",

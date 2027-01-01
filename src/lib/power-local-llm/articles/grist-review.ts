@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/grist-review-hero-de.webp",
     "title": "Grist Review: Relationale Tabellen, auch ohne Internet",
     "seoTitle": "Grist Review: Relationale Tabellen, auch ohne Internet",
-    "intro": "Grist ist eine quelloffene relationale Tabellenkalkulation, die typisierte Datenbankspalten mit Tabellenformeln verbindet. Sie lässt sich gehostet nutzen, als Community-Edition selbst betreiben oder als Desktop-App starten. Der Test behandelt Editionen, Downloads, den KI-Assistenten, Datenschutz und Alternativen.",
+    "intro": "Grist ist eine quelloffene relationale Tabellenkalkulation, die typisierte Datenbankspalten mit Tabellenformeln verbindet. Sie lässt sich gehostet nutzen, als Community-Edition selbst betreiben oder als Desktop-App starten. Diese Rezension behandelt Editionen, Downloads, den KI-Assistenten, Datenschutz und Alternativen.",
     "metaDescription": "Grist Desktop läuft laut README ohne Internet und ohne Onlinekonto. Freie relationale Tabellen mit Python-Formeln: Einrichtung, Editionen, Preise, KI.",
     "twitterDescription": "Grist: quelloffene relationale Tabellen mit Desktop-App, die laut README offline läuft. Einrichtung, Editionen und KI.",
     "audience": "Menschen, die eine Airtable-ähnliche Tabellen-Datenbank selbst betreiben möchten und akzeptieren, dass der KI-Assistent standardmäßig in der Cloud läuft.",
@@ -1198,7 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/grist-review-hero-fr.webp",
     "title": "Grist avis : tableur relationnel libre, même hors ligne",
     "seoTitle": "Grist avis : tableur relationnel libre, même hors ligne",
-    "intro": "Grist est un tableur relationnel open source qui associe des colonnes typées comme dans une base de données à des formules de tableur. On peut l’utiliser en ligne, auto-héberger l’édition Community ou installer une appli de bureau. Ce test couvre les éditions, les téléchargements, l’assistant IA, la confidentialité et les alternatives.",
+    "intro": "Grist est un tableur relationnel open source qui associe des colonnes typées comme dans une base de données à des formules de tableur. On peut l’utiliser en ligne, auto-héberger l’édition Community ou installer une appli de bureau. Cet article couvre les éditions, les téléchargements, l’assistant IA, la confidentialité et les alternatives.",
     "metaDescription": "Selon son README, Grist Desktop fonctionne sans internet ni compte en ligne. Tableur relationnel libre en Python : installation, éditions, prix, IA.",
     "twitterDescription": "Grist : tableur relationnel open source avec une appli de bureau hors ligne, selon son README. Installation, éditions et IA.",
     "audience": "Les personnes qui veulent une base de données façon tableur proche d’Airtable, hébergée chez elles, et qui acceptent que l’assistant IA tourne par défaut dans le cloud.",
@@ -1867,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**セルフホストしたドキュメントは自分のサーバーに残りますが、AIのリクエストは設定したプロバイダーへ、ホスト版ではOpenAIへ送られます。"
+          "**セルフホストしたドキュメントは自分のサーバーに残りますが、AIのリクエストは設定したプロバイダーへ、ホスト版ではOpenAIへ送られます。**"
         ],
         "items": [
           "ホスト版アシスタントは、質問、スキーマ、データをOpenAIに送ります。ドキュメントによると、GristもOpenAIも、ドキュメントの内容やプロンプトをAIモデルの学習に使わず、問題の報告があったときは一部のGrist Labs従業員がリクエストのログを見ることがあります。",
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管的文档留在你的服务器上，但 AI 请求会发往你配置的服务商，托管服务则发往 OpenAI。"
+          "**自托管的文档留在你的服务器上，但 AI 请求会发往你配置的服务商，托管服务则发往 OpenAI。**"
         ],
         "items": [
           "托管版助手会把你的提问、表结构和数据发送给 OpenAI。文档称 Grist 和 OpenAI 都不会用文档内容或提示词训练 AI 模型，有问题被反馈时，部分 Grist Labs 员工可能会查看请求日志。",

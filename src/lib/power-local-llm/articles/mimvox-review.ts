@@ -1280,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "Mimvox Review : votre voix en 70 langues, hors ligne",
     "seoTitle": "Mimvox Review : votre voix en 70 langues, hors ligne",
-    "intro": "Mimvox est une application de bureau de Taras Hevlich, entrepreneur individuel à Prague, qui clone une voix et lit un texte avec elle sur votre ordinateur. Ce test s’appuie sur le site, le dépôt et les pages de licence lus le 1er janvier 2027. La version 0.14.1 a paru le 27 décembre 2026.",
+    "intro": "Mimvox est une application de bureau de Taras Hevlich, entrepreneur individuel à Prague, qui clone une voix et lit un texte avec elle sur votre ordinateur. Cet article s’appuie sur le site, le dépôt et les pages de licence lus le 1er janvier 2027. La version 0.14.1 a paru le 27 décembre 2026.",
     "metaDescription": "Mimvox clone votre voix à partir d’enregistrements et parle 70 langues sur votre ordinateur. Installation, matériel, modèles, licence, options.",
     "twitterDescription": "Votre propre voix en 70 langues, sur votre ordinateur. Installation, matériel et licence.",
     "audience": "Les personnes qui veulent une voix locale à elles pour lire du texte, produire des livres audio ou doubler des vidéos, et connaître d’abord les limites de licence et de matériel.",

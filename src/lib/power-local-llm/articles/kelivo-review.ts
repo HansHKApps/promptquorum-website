@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          ""
+          "**The privacy policy says Kelivo collects no personal data and that your prompts go to the providers you configure.**"
         ],
         "items": [
           "The policy says API keys, settings, chat history and attachments are stored locally on the device, and that the app uses no analytics or third-party advertising SDKs.",
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/kelivo-review-hero-de.webp",
     "title": "Kelivo Rezension: LLM-Chat mit Linux-Sandbox am Handy",
     "seoTitle": "Kelivo Rezension: LLM-Chat mit Linux am Handy",
-    "intro": "Kelivo ist ein kostenloser, quelloffener LLM-Chat-Client für iPhone, Android, macOS, Windows und Linux. Sie bringen eigene API-Schlüssel oder einen OpenAI-kompatiblen Endpunkt mit, und Kelivo ergänzt MCP-Server, Skills, Gedächtnis und Workspaces. Der Test behandelt Lizenz, Datenschutzaussagen und was wo läuft.",
+    "intro": "Kelivo ist ein kostenloser, quelloffener LLM-Chat-Client für iPhone, Android, macOS, Windows und Linux. Sie bringen eigene API-Schlüssel oder einen OpenAI-kompatiblen Endpunkt mit, und Kelivo ergänzt MCP-Server, Skills, Gedächtnis und Workspaces. Diese Rezension behandelt Lizenz, Datenschutzaussagen und was wo läuft.",
     "metaDescription": "Kelivo Rezension: freie AGPL-3.0-Chat-App, deren Workspaces Dateien und Befehle in einer Linux-Sandbox auf iPhone oder Android nutzen. Mit Einrichtung.",
     "twitterDescription": "Kelivo Rezension: kostenloser, quelloffener LLM-Chat für iPhone, Android und Desktop mit Linux-Sandbox am Handy, MCP, Skills und lokalen Chats.",
     "audience": "Menschen, die eine kostenlose Chat-App für Handy und Desktop wollen, die mit eigenen API-Schlüsseln oder Endpunkten arbeitet, und die vor der Installation Lizenz und Datenschutzbedingungen lesen möchten.",
@@ -750,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "Dezember 2026 gelesen und den Netzwerkverkehr nicht geprüft."
+          "**Die Datenschutzerklärung sagt, dass Kelivo keine personenbezogenen Daten erhebt und dass Ihre Prompts an die von Ihnen eingerichteten Anbieter gehen.**"
         ],
         "items": [
           "Laut Erklärung liegen API-Schlüssel, Einstellungen, Chatverlauf und Anhänge lokal auf dem Gerät, und die App nutzt keine Analyse- oder Drittanbieter-Werbe-SDKs.",
@@ -1170,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          ""
+          "**La política de privacidad dice que Kelivo no recopila datos personales y que tus prompts van a los proveedores que configures.**"
         ],
         "items": [
           "La política dice que las claves de API, los ajustes, el historial de chat y los adjuntos se guardan en local en el dispositivo, y que la app no usa SDK de analítica ni de publicidad de terceros.",
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/kelivo-review-hero-fr.webp",
     "title": "Kelivo : avis sur le chat LLM avec sandbox Linux sur téléphone",
     "seoTitle": "Kelivo : avis, chat LLM et sandbox Linux sur mobile",
-    "intro": "Kelivo est un client de chat LLM gratuit et open source pour iPhone, Android, macOS, Windows et Linux. Vous apportez vos propres clés API ou un point d’accès compatible OpenAI, et il ajoute des serveurs MCP, des skills, une mémoire et des espaces de travail. Ce test couvre la licence, les déclarations de confidentialité et ce qui s’exécute où.",
+    "intro": "Kelivo est un client de chat LLM gratuit et open source pour iPhone, Android, macOS, Windows et Linux. Vous apportez vos propres clés API ou un point d’accès compatible OpenAI, et il ajoute des serveurs MCP, des skills, une mémoire et des espaces de travail. Cet article couvre la licence, les déclarations de confidentialité et ce qui s’exécute où.",
     "metaDescription": "Avis Kelivo : chat LLM gratuit AGPL-3.0 dont les espaces de travail exécutent fichiers et commandes dans un Linux isolé sur iPhone ou Android.",
     "twitterDescription": "Avis Kelivo : chat LLM gratuit et open source pour iPhone, Android et ordinateur, avec sandbox Linux sur téléphone, MCP et skills.",
     "audience": "Les personnes qui veulent une appli de chat gratuite sur mobile et ordinateur, fonctionnant avec leurs propres clés API ou points d’accès, et qui souhaitent lire la licence et les conditions de confidentialité avant d’installer.",
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          ""
+          "**La politique de confidentialité indique que Kelivo ne collecte pas de données personnelles et que vos prompts vont aux fournisseurs que vous configurez.**"
         ],
         "items": [
           "La politique indique que les clés API, les réglages, l’historique de conversation et les pièces jointes sont stockés en local sur l’appareil, et que l’appli n’utilise ni SDK d’analyse ni SDK publicitaire tiers.",
@@ -2010,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**プライバシーポリシーは、Kelivoは個人データを収集せず、プロンプトは設定したプロバイダーに送られると述べています。"
+          "**プライバシーポリシーは、Kelivoは個人データを収集せず、プロンプトは設定したプロバイダーに送られると述べています。**"
         ],
         "items": [
           "ポリシーによると、APIキー、設定、チャット履歴、添付ファイルは端末内に保存され、アプリは分析用や第三者広告のSDKを使いません。",
@@ -2430,7 +2430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**隐私政策称 Kelivo 不收集个人数据，你的提示词会发送给你配置的服务商。"
+          "**隐私政策称 Kelivo 不收集个人数据，你的提示词会发送给你配置的服务商。**"
         ],
         "items": [
           "政策称，API 密钥、设置、聊天记录和附件保存在设备本地，应用不使用分析或第三方广告 SDK。",
@@ -2850,7 +2850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          ""
+          "**A política de privacidade diz que o Kelivo não coleta dados pessoais e que seus prompts vão para os provedores que você configurar.**"
         ],
         "items": [
           "A política diz que chaves de API, configurações, histórico de chat e anexos ficam guardados localmente no dispositivo, e que o app não usa SDKs de análise nem de publicidade de terceiros.",
@@ -3270,7 +3270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          ""
+          "**تقول سياسة الخصوصية إن Kelivo لا يجمع بيانات شخصية وإن مطالباتك تذهب إلى المزودين الذين تضبطهم.**"
         ],
         "items": [
           "تقول السياسة إن مفاتيح API والإعدادات وسجل المحادثات والمرفقات تُخزَّن محليًا على الجهاز، وإن التطبيق لا يستخدم حزم SDK للتحليلات أو لإعلانات الجهات الخارجية.",
@@ -3690,7 +3690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          ""
+          "**개인정보 처리방침은 Kelivo가 개인 데이터를 수집하지 않으며 프롬프트가 설정한 제공업체로 전송된다고 밝힙니다.**"
         ],
         "items": [
           "방침에 따르면 API 키, 설정, 채팅 기록, 첨부 파일은 기기에 로컬로 저장되며 앱은 분석용이나 제3자 광고 SDK를 쓰지 않습니다.",

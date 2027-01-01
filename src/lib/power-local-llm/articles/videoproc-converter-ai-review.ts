@@ -1158,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Image & Video Generation",
     "title": "VideoProc Converter AI Review : upscaling vidéo local",
     "seoTitle": "VideoProc Converter AI Review : upscaling vidéo local",
-    "intro": "VideoProc Converter AI est un logiciel payant de Digiarty Software pour Windows et macOS qui améliore et convertit vidéo, image et audio. Ce test s’appuie sur les pages de l’éditeur, le contrat de licence et l’historique des versions, vérifiés le 1er janvier 2027.",
+    "intro": "VideoProc Converter AI est un logiciel payant de Digiarty Software pour Windows et macOS qui améliore et convertit vidéo, image et audio. Cet article s’appuie sur les pages de l’éditeur, le contrat de licence et l’historique des versions, vérifiés le 1er janvier 2027.",
     "metaDescription": "VideoProc Converter AI agrandit, stabilise et convertit vos vidéos sur votre PC ou Mac. Installation, configuration, prix, licence, alternatives.",
     "twitterDescription": "Agrandir, stabiliser et convertir sur votre ordinateur. Installation, prix et licence.",
     "audience": "Utilisateurs Windows et Mac qui hésitent à installer ou acheter VideoProc Converter AI.",

@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          ""
+          "**According to the privacy policy, transcription happens on the device after the model download; analytics, link downloads and the optional summary use the network.**"
         ],
         "items": [
           "The privacy policy says transcription runs entirely on the local device once the model files are downloaded, and that the app can work with the internet disconnected.",
@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/vibe-transcribe-review-hero-de.webp",
     "title": "Vibe Review: Kostenlos transkribieren, auch vom Handy aus",
     "seoTitle": "Vibe Review: Kostenlos transkribieren, auch vom Handy aus",
-    "intro": "Vibe ist eine kostenlose Open-Source-Desktop-App, die Audio- und Videodateien auf Ihrem eigenen Rechner in Text umwandelt, mit den Sprachmodellen Whisper, Parakeet und Nemotron. Der Test behandelt Funktionen, Datenschutzgrenzen und Alternativen.",
+    "intro": "Vibe ist eine kostenlose Open-Source-Desktop-App, die Audio- und Videodateien auf Ihrem eigenen Rechner in Text umwandelt, mit den Sprachmodellen Whisper, Parakeet und Nemotron. Diese Rezension behandelt Funktionen, Datenschutzgrenzen und Alternativen.",
     "metaDescription": "Vibe Review: kostenlose Transkription unter MIT-Lizenz für Windows, Mac und Linux, auch mit Handy-Aufnahme per QR-Code. Einrichtung und Datenschutz.",
     "twitterDescription": "Vibe Review: kostenlose Open-Source-Transkription auf Windows, Mac und Linux mit lokalen Sprachmodellen, dazu Handy-Aufnahme per QR-Code.",
     "audience": "Nutzer von Windows, Mac oder Linux, die Aufnahmen, Videos oder Meetings auf dem eigenen Rechner in Text und Untertitel umwandeln möchten und wissen wollen, welche optionalen Funktionen das Netz nutzen.",
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          ""
+          "**Laut Datenschutzerklärung läuft die Transkription nach dem Modell-Download auf dem Gerät; Analysen, Link-Downloads und die optionale Zusammenfassung nutzen das Netz.**"
         ],
         "items": [
           "Die Datenschutzerklärung sagt, die Transkription laufe vollständig auf dem lokalen Gerät, sobald die Modelldateien heruntergeladen sind, und die App könne ohne Internetverbindung arbeiten.",
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          ""
+          "**Según la política de privacidad, la transcripción se hace en el dispositivo tras descargar el modelo; el análisis, las descargas por enlace y el resumen opcional usan la red.**"
         ],
         "items": [
           "La política de privacidad dice que la transcripción se ejecuta por completo en el dispositivo local una vez descargados los archivos del modelo, y que la app puede funcionar sin conexión a internet.",
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/vibe-transcribe-review-hero-fr.webp",
     "title": "Vibe Review : transcription gratuite, même via mobile",
     "seoTitle": "Vibe Review : transcription gratuite, même via mobile",
-    "intro": "Vibe est une appli de bureau gratuite et open source qui transforme des fichiers audio et vidéo en texte sur votre propre ordinateur, avec les modèles vocaux Whisper, Parakeet et Nemotron. Ce test couvre les fonctions, les limites de confidentialité et les alternatives.",
+    "intro": "Vibe est une appli de bureau gratuite et open source qui transforme des fichiers audio et vidéo en texte sur votre propre ordinateur, avec les modèles vocaux Whisper, Parakeet et Nemotron. Cet article couvre les fonctions, les limites de confidentialité et les alternatives.",
     "metaDescription": "Vibe Review : transcription gratuite sous licence MIT pour Windows, Mac et Linux, avec enregistrement depuis le téléphone par QR code. Confidentialité.",
     "twitterDescription": "Vibe Review : transcription gratuite et open source sur Windows, Mac et Linux avec modèles locaux, et enregistrement depuis le téléphone par QR code.",
     "audience": "Utilisateurs de Windows, Mac ou Linux qui veulent transformer des enregistrements, des vidéos ou des réunions en texte et en sous-titres sur leur propre ordinateur, et savoir quelles fonctions facultatives utilisent le réseau.",
@@ -1472,7 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          ""
+          "**Selon la politique de confidentialité, la transcription se fait sur l’appareil après le téléchargement du modèle ; les statistiques, les téléchargements par lien et le résumé facultatif utilisent le réseau.**"
         ],
         "items": [
           "La politique de confidentialité indique que la transcription s’exécute entièrement sur l’appareil local une fois les fichiers du modèle téléchargés, et que l’appli peut fonctionner sans connexion internet.",
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと限界",
         "content": [
-          "**プライバシーポリシーによれば、文字起こしはモデルのダウンロード後に端末上で行われますが、分析、リンクからのダウンロード、任意の要約はネットワークを使います。"
+          "**プライバシーポリシーによれば、文字起こしはモデルのダウンロード後に端末上で行われますが、分析、リンクからのダウンロード、任意の要約はネットワークを使います。**"
         ],
         "items": [
           "プライバシーポリシーは、モデルファイルのダウンロード後は文字起こしがすべてローカル端末上で行われ、インターネット接続を切っても動作すると述べています。",
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据隐私政策，模型下载后转录在设备上完成；统计、链接下载和可选摘要会使用网络。"
+          "**据隐私政策，模型下载后转录在设备上完成；统计、链接下载和可选摘要会使用网络。**"
         ],
         "items": [
           "隐私政策称，模型文件下载完成后，转录完全在本地设备上运行，应用在断开互联网时也能工作。",
@@ -2639,7 +2639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          ""
+          "**Segundo a política de privacidade, a transcrição ocorre no dispositivo depois do download do modelo; a análise, os downloads por link e o resumo opcional usam a rede.**"
         ],
         "items": [
           "A política de privacidade diz que a transcrição roda inteiramente no dispositivo local depois que os arquivos do modelo são baixados, e que o app pode funcionar sem conexão com a internet.",
@@ -3028,7 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          ""
+          "**بحسب سياسة الخصوصية يتم التفريغ على الجهاز بعد تنزيل النموذج؛ أما التحليلات وتنزيل الروابط والملخص الاختياري فتستخدم الشبكة.**"
         ],
         "items": [
           "تقول سياسة الخصوصية إن التفريغ يعمل بالكامل على الجهاز المحلي بعد تنزيل ملفات النموذج، وإن التطبيق يستطيع العمل دون اتصال بالإنترنت.",
@@ -3417,7 +3417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          ""
+          "**개인정보 처리방침에 따르면 변환은 모델을 내려받은 뒤 기기에서 이루어지지만, 분석, 링크 다운로드, 선택 요약은 네트워크를 사용합니다.**"
         ],
         "items": [
           "개인정보 처리방침은 모델 파일을 내려받은 뒤에는 변환이 전적으로 로컬 기기에서 이루어지며 인터넷 연결 없이도 앱이 동작한다고 설명합니다.",
