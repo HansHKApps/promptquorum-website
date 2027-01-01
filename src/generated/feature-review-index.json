@@ -6178,5 +6178,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "agent-safehouse-review",
     "url": "/power-local-llm/agent-safehouse-review"
+  },
+  "siliconscope": {
+    "cluster": "power-local-llm",
+    "urlSlug": "siliconscope-review",
+    "url": "/power-local-llm/siliconscope-review"
   }
 }

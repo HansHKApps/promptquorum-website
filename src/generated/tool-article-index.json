@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 944,
+    "totalCount": 945,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 390,
+    "totalCount": 391,
     "capped": true
   },
   "vLLM": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 467,
+    "totalCount": 468,
     "capped": true
   },
   "Atomic Chat": {
@@ -8438,7 +8438,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -51197,22 +51197,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tabroost-review",
-        "title": "Tabroost Review: Claude Code Can Ask Your Browser for RAM",
-        "url": "/power-local-llm/tabroost-review",
+        "slug": "siliconscope-review",
+        "title": "SiliconScope Review: See What Limits Your Local Model on a Mac",
+        "url": "/power-local-llm/siliconscope-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "transcribeit-review",
-        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
-        "url": "/power-local-llm/transcribeit-review",
+        "slug": "tabroost-review",
+        "title": "Tabroost Review: Claude Code Can Ask Your Browser for RAM",
+        "url": "/power-local-llm/tabroost-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 1077,
+    "totalCount": 1078,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55472,6 +55472,20 @@
         "slug": "agent-safehouse-review",
         "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
         "url": "/power-local-llm/agent-safehouse-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SiliconScope": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "siliconscope-review",
+        "title": "SiliconScope Review: See What Limits Your Local Model on a Mac",
+        "url": "/power-local-llm/siliconscope-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }

@@ -1252,6 +1252,7 @@ import { app as app_tabroost } from './apps/tabroost'
 import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 import { app as app_agent_safehouse } from './apps/agent-safehouse'
+import { app as app_siliconscope } from './apps/siliconscope'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2492,6 +2493,7 @@ export const localAiApps: ToolRecord[] = [
   app_dognugget,
   app_cedesk,
   app_agent_safehouse,
+  app_siliconscope,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
