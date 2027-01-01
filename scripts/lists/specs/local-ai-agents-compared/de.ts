@@ -100,7 +100,7 @@ export const copy: GuideCopy = {
       { q: 'Welche lokalen KI-Agenten sind kostenlos oder Open Source?', a: 'Die Tabelle gibt jeder App eine Preisbezeichnung (Kostenlos, Freemium oder Kostenpflichtig) und ein Lizenzlabel, sodass Sie beide Spalten von oben nach unten lesen können. Kostenlos heißt nicht immer Open Source: Manche kostenlosen Apps sind Closed Source oder haben nichtkommerzielle Lizenzen, und manche Open-Source-Apps haben bezahlte Stufen. Die Modelle, die ein Agent aufruft, können eigene Lizenzen oder Gebühren haben.' },
       { q: 'Arbeiten lokale KI-Agenten mit Ollama oder anderen lokalen Modellen?', a: 'Viele geben das an, manche nutzen aber standardmäßig ein gehostetes Modell, prüfen Sie daher die Herstellerseite. Die [README von Strix](https://github.com/usestrix/strix) nennt Ollama und LM Studio, und [die Seite von NanoClaw](https://nanoclaw.dev) nennt Claude als Standardmodell und lokale Ollama-Modelle als Option. Die Tabelle hat keine Spalte für Modellunterstützung, lesen Sie daher die Rezension und die Herstellerseite, bevor Sie sich darauf verlassen.' },
       { q: 'Kann ich einen lokalen KI-Agenten aus eigenem Code nutzen?', a: 'Ja, wenn er zu den Bibliotheks- oder Server-Arten gehört: Diese rufen Sie aus Code, im Terminal oder über eine API auf. Die [README von Browser Use](https://github.com/browser-use/browser-use) beschreibt eine Python-Bibliothek mit Kommandozeilen-Werkzeug, die [README von MetaGPT](https://github.com/geekan/MetaGPT) ein Kommandozeilen-Werkzeug und die Nutzung als Python-Bibliothek.' },
-      { q: 'Welchen lokalen KI-Agenten soll ich wählen?', a: 'Dieser Vergleich ordnet nach Arten und hat keine Rangliste. Für acht Empfehlungen mit Begründung lesen Sie die [Liste der lokalen KI-Agenten](/power-local-llm/best-local-ai-agents) oder die Liste für ein System: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) oder [Open Source](/power-local-llm/best-local-ai-agents-open-source).' },
+      { q: 'Welchen lokalen KI-Agenten soll ich wählen?', a: 'Dieser Vergleich ordnet nach Arten und hat keine Rangliste. Für neun Empfehlungen mit Begründung lesen Sie die [Liste der lokalen KI-Agenten](/power-local-llm/best-local-ai-agents) oder die Liste für ein System: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) oder [Open Source](/power-local-llm/best-local-ai-agents-open-source).' },
     ],
   },
   sources: {
@@ -120,7 +120,7 @@ export const copy: GuideCopy = {
   related: {
     title: 'Weiterführende Artikel',
     items: [
-      '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste mit acht Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.',
+      '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste mit neun Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.',
       '[Beste lokale KI-Agenten für den Mac](/power-local-llm/best-local-ai-agents-for-mac): eine eigene Liste mit eigenen Empfehlungen für ein System.',
       '[Beste lokale KI-Agenten für Windows](/power-local-llm/best-local-ai-agents-for-windows): eine eigene Liste mit eigenen Empfehlungen für ein System.',
       '[Beste lokale Open-Source-KI-Agenten](/power-local-llm/best-local-ai-agents-open-source): eine eigene Liste mit eigenen Empfehlungen und einem Hinweis, was jede Lizenz bedeutet.',

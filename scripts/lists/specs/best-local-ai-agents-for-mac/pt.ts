@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores agentes de IA local para Mac: 8 opções para tarefas de vários passos no seu Mac',
-  seoTitle: 'Melhores agentes de IA local para Mac: 8 escolhas',
-  metaDescription: 'Oito agentes de IA local para Mac que fazem tarefas de vários passos: Abu, Grux AI, Local, Coil, Cogitae e mais. Chip, instalação, preço e licença.',
-  twitterDescription: 'Qual agente de IA local escolher no Mac? Oito agentes comparados por chip, instalação, preço, licença e as aprovações e sandboxes que os criadores documentam.',
-  intro: 'Oito apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos em um Mac: {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy} e {app:zeraix}. Esta lista é para agentes que executam uma tarefa no seu Mac; para todos os dispositivos, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os {N} apps para Mac com a etiqueta de agentes autônomos.',
+  title: 'Melhores agentes de IA local para Mac: 9 opções para tarefas de vários passos no seu Mac',
+  seoTitle: 'Melhores agentes de IA local para Mac: 9 escolhas',
+  metaDescription: 'Nove agentes de IA local para Mac que fazem tarefas de vários passos: Abu, Grux AI, Local, Coil, Cogitae e mais. Chip, instalação, preço e licença.',
+  twitterDescription: 'Qual agente de IA local escolher no Mac? Nove agentes comparados por chip, instalação, preço, licença e as aprovações e sandboxes que os criadores documentam.',
+  intro: 'Nove apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos em um Mac: {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy} e {app:zeraix}. Esta lista é para agentes que executam uma tarefa no seu Mac; para todos os dispositivos, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os {N} apps para Mac com a etiqueta de agentes autônomos.',
   audience: 'Usuários de Mac que querem um agente que faça tarefas de vários passos no próprio Mac e querem saber o chip, a instalação e as permissões de cada um',
   readTime: '9 min de leitura',
   primaryTerm: 'agentes de IA local para Mac',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito agentes de IA local para Mac, escolhidos por chip, instalação, preço e margem de ação, com plataformas, preço e licença lidos do registro de cada app.',
+    one: 'Nove agentes de IA local para Mac, escolhidos por chip, instalação, preço e margem de ação, com plataformas, preço e licença lidos do registro de cada app.',
     plain: 'Um agente de IA local recebe um objetivo, planeja os passos, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. “Local” significa que o app roda no seu próprio Mac e pode usar um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna Execução.',
     items: [
       'Código aberto com sandbox do macOS: {app:abu}. App MIT gratuito com desfazer para comandos de shell: {app:grux-ai}.',
       'Modelos abertos no seu próprio Mac: {app:local-by-base-compute}. App da Mac App Store: {app:coil}.',
       'Tarefas agendadas: {app:cogitae}. Uma equipe de agentes em Apple silicon ou Intel: {app:eigent}.',
       'Agente de terminal com sandbox do macOS: {app:agenvoy}. Espaço de trabalho com modelos GGUF em Apple silicon: {app:zeraix}.',
+      'Operar apps por voz com seu modelo do Ollama ou sua chave: {app:voik} (código fechado, pago após 7 dias).',
       'Antes de conectar arquivos ou contas reais, leia as configurações de aprovação e de sandbox de cada app; agentes de programação, agentes de navegador e assistentes de celular são outros trabalhos, com listas próprias.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Modelos abertos no seu próprio Mac, sem conta, com Mail, Calendário, Notas e Lembretes do Mac como conectores:** {app:local-by-base-compute}.',
       '**A Mac App Store e um preço único:** {app:coil}. **Uma versão gratuita, um período de teste e uma licença paga para agentes agendados:** {app:cogitae}.',
       '**Uma equipe de agentes que trabalha com seus arquivos, um navegador e um terminal:** {app:eigent}. **Um espaço de trabalho de código aberto e gratuito que baixa e executa modelos GGUF em Apple silicon, com subagentes:** {app:zeraix}.',
+      '**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** {app:voik}.',
       '**Outro trabalho ou outro dispositivo:** as listas para [Windows](/power-local-llm/best-local-ai-agents-for-windows) e de [código aberto](/power-local-llm/best-local-ai-agents-open-source), os [agentes de controle do computador](/power-local-llm/best-local-computer-use-agents), os [agentes de programação no terminal](/power-local-llm/best-local-terminal-coding-agents) e os [assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O Zeraix é um espaço de trabalho de desktop gratuito com licença Apache-2.0 que baixa e executa modelos GGUF localmente e acrescenta ferramentas de arquivos, comandos de terminal, um navegador e subagentes.** O [README](https://github.com/zeraix/zeraix) lista macOS 13 ou mais recente em Apple silicon com um DMG que você arrasta para Aplicativos, diz que o núcleo local não precisa de conta Zeraix e oferece quatro modos de aprovação: Default, Full trust, Manual approval e Plan mode.',
       skip: 'Deixe de lado se você tem um Mac Intel, porque o README não menciona nenhum. Ele recomenda 16 GB de memória ou mais, diz que os modos de aprovação controlam o consentimento mas não substituem o isolamento de um sandbox, e que modelos na nuvem, busca na web e ferramentas remotas enviam a esses serviços os dados de que uma ação precisa.',
     },
+    {
+      slug: 'voik',
+      role: 'Agente de voz que funciona com seu modelo do Ollama ou sua chave na nuvem',
+      bestFor: 'Controle por voz, modelo ou chave próprios',
+      why: '**O Voik é um agente de voz de código fechado para macOS 14 ou superior em Apple silicon que abre apps, clica e digita quando você pede.** O [site](https://voik.app/) diz que você pode usar um plano do Voik, sua chave na nuvem ou um modelo local pelo Ollama ou programa compatível, e que ele foi feito para perguntar antes de enviar, apagar ou publicar.',
+      skip: 'Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -146,10 +155,10 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor agente de IA local para Mac?', a: 'Depende do chip do seu Mac e de quanto o agente pode fazer sozinho. O Abu é a opção de código aberto com sandbox do macOS e versão para Intel, o Grux AI o app gratuito para Apple silicon com desfazer para comandos de shell, o Coil o app da Mac App Store com preço único, e do Local o criador diz que roda modelos abertos no seu Mac sem conta. As opções acima dão o motivo de cada uma.' },
-      { q: 'Quais desses agentes de IA local funcionam em um Mac Intel?', a: 'Abu e Eigent oferecem versões Intel separadas, segundo o README e a página de download, e o Cogitae cita Macs Intel, mas o registro de alterações menciona modelos MLX para Apple silicon. Grux AI, Coil, Local e Zeraix indicam Apple silicon, e o README do Agenvoy não informa o chip; consulte a página do criador para o seu Mac.' },
+      { q: 'Quais desses agentes de IA local funcionam em um Mac Intel?', a: 'Abu e Eigent oferecem versões Intel separadas, segundo o README e a página de download, e o Cogitae cita Macs Intel, mas o registro de alterações menciona modelos MLX para Apple silicon. Grux AI, Coil, Local e Zeraix indicam Apple silicon, e o README do Agenvoy não informa o chip; consulte a página do criador para o seu Mac. O site do Voik lista apenas Apple silicon.' },
       { q: 'Um sandbox no macOS impede que um agente de IA local danifique meus arquivos?', a: 'Ele pode limitar o dano, mas nenhum app elimina o risco. Segundo os criadores, o Abu limita ao espaço de trabalho o acesso a arquivos de um comando de shell com o Seatbelt e o Agenvoy executa comandos sob sandbox-exec com a rede desligada, a menos que você a aprove; a PromptQuorum não verificou essas proteções. O Grux AI descreve em vez disso um desfazer e um registro; faça backup em qualquer caso.' },
-      { q: 'Quais desses agentes para Mac executam o modelo no próprio Mac?', a: 'Vários podem. Segundo os criadores, o Coil executa modelos de pesos abertos em Apple silicon, o Local modelos abertos no seu computador, o Cogitae modelos MLX em Apple silicon, o Grux AI um modelo local pelo Ollama, o Zeraix baixa e executa modelos GGUF, e Abu, Agenvoy e Eigent podem usar o Ollama. A coluna Execução mostra Local ou Híbrido, e um agente híbrido também pode usar modelos hospedados.' },
-      { q: 'Quais desses agentes para Mac são gratuitos e de código aberto?', a: 'Grux AI (MIT), Abu (Apache-2.0), Eigent (Apache-2.0), Zeraix (Apache-2.0) e Agenvoy (AGPL-3.0) publicam a licença, enquanto Local, Coil e Cogitae são de código fechado. Abu e Eigent aparecem como freemium por causa de uma edição Enterprise e de planos pagos, e o Coil é pago, com preço único, segundo a página dele. Veja em cada análise os limites e as partes pagas opcionais.' },
+      { q: 'Quais desses agentes para Mac executam o modelo no próprio Mac?', a: 'Vários podem. Segundo os criadores, o Coil executa modelos de pesos abertos em Apple silicon, o Local modelos abertos no seu computador, o Cogitae modelos MLX em Apple silicon, o Grux AI um modelo local pelo Ollama, o Zeraix baixa e executa modelos GGUF, e Abu, Agenvoy e Eigent podem usar o Ollama. A coluna Execução mostra Local ou Híbrido, e um agente híbrido também pode usar modelos hospedados. Segundo o site, o Voik pode usar um modelo local pelo Ollama ou programa compatível.' },
+      { q: 'Quais desses agentes para Mac são gratuitos e de código aberto?', a: 'Grux AI (MIT), Abu (Apache-2.0), Eigent (Apache-2.0), Zeraix (Apache-2.0) e Agenvoy (AGPL-3.0) publicam a licença, enquanto Local, Coil e Cogitae são de código fechado. Abu e Eigent aparecem como freemium por causa de uma edição Enterprise e de planos pagos, e o Coil é pago, com preço único, segundo a página dele. Veja em cada análise os limites e as partes pagas opcionais. O Voik é de código fechado e, com sua IA, é pago após 7 dias grátis.' },
       { q: 'Dá para obter esses agentes de IA local na Mac App Store?', a: 'A página do criador do Coil cita a Mac App Store como forma de obtê-lo. As outras páginas lidas para esta lista descrevem downloads diretos, um DMG, Homebrew ou um comando de instalação de uma linha, e a página do Cogitae não diz como ele é distribuído. As páginas das lojas mudam: abra a página do criador ligada em cada opção para ver a forma atual de instalar.' },
       { q: 'Onde estão os agentes que escrevem código, navegam na web ou funcionam como assistentes pessoais?', a: 'Eles têm listas próprias. Os agentes que escrevem código no terminal estão na [lista de agentes de programação no terminal](/power-local-llm/best-local-terminal-coding-agents), os que controlam uma tela ou um navegador estão na [lista de agentes de controle do computador](/power-local-llm/best-local-computer-use-agents), e os que cuidam de e-mail e notas estão na [lista de assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'A PromptQuorum ganha dinheiro com esses links?', a: 'A PromptQuorum não tem, no momento da redação, nenhuma relação de afiliação com os apps desta página, e nenhum link aqui rende comissão.' },

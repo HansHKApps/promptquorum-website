@@ -126,7 +126,7 @@ export const copy: GuideCopy = {
       '[本地MCP服务器对比](/power-local-llm/local-mcp-servers-compared)：智能体所调用的工具层，包括多个编排工具所连接的服务器和网关。',
       '[本地AI智能体记忆对比](/power-local-llm/local-ai-agent-memory-compared)：对在会话之间保留智能体所学内容的工具所作的更深入对比。',
       '[本地大模型路由器与网关对比](/power-local-llm/local-llm-routers-gateways-compared)：对路由模型请求的工具所作的对比，这与在智能体之间分派任务是两回事。',
-      '[最佳本地AI智能体](/power-local-llm/best-local-ai-agents)：包含八款单个智能体推荐的清单；本指南比较的是编排工具的类型，没有推荐。',
+      '[最佳本地AI智能体](/power-local-llm/best-local-ai-agents)：包含九款单个智能体推荐的清单；本指南比较的是编排工具的类型，没有推荐。',
       '[最佳本地终端编码智能体](/power-local-llm/best-local-terminal-coding-agents)：包含命令行编码智能体推荐的清单。',
       '[最佳本地AI工作流构建器](/power-local-llm/best-local-ai-workflow-builders)：包含可视化和节点式工作流构建器推荐的清单。',
       '[最佳AI智能体框架：LangGraph、CrewAI 与 n8n](/local-llms/best-ai-agent-framework)：用代码编写智能体时用来选择框架的页面。',

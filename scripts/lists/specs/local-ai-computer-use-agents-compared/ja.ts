@@ -40,7 +40,7 @@ export const copy: GuideCopy = {
       '**ブラウザ連携とエージェント向けブラウザ。** 独自のエージェントは持たず、すでに使っているコーディングエージェントやMCPアプリに本物のブラウザを操作させます。Browser MCPとTabPilotはローカル接続を使うChrome拡張、Tandem Browserはエージェントが作業するために作られたブラウザ、LumaBrowserはローカルのモデル実行環境と独自エージェントを備え、自分のエージェントの接続口も持つブラウザです。例：{app:browser-mcp}、{app:tabpilot}、{app:tandem-browser}、{app:lumabrowser}。',
       '**開発者向けの自動化ライブラリとサーバー。** コードから呼び出すか、サーバーとして動かし、モデルが本物のブラウザを操作してフォーム入力などのWebタスクを完了させます。自分のブラウザにすぐ使えるパネルを求める人より、Webサイトを自動化する開発者やチームに向きます。例：{app:browser-use}、{app:skyvern}。',
       '**ブラウザ画面・ファイル・コマンドを使うデスクトップエージェントアプリ。** ウィンドウ付きのアプリを入れてタスクを渡すと、画面全体ではなく、ファイル、ターミナル、自分が操作するブラウザで作業します。Macではアプリのウィンドウ操作を加えるものもあります。例：{app:local-operator}、{app:eigent}、{app:cowork-os}。[AIエージェント比較](/power-local-llm/local-ai-agents-compared)では、この種類を他の種類のエージェントと並べて扱っています。',
-      '**音声・画面操作アプリ。** 画面を見て、他のアプリの中でクリックと入力を行います。音声、ホットキー、入力したタスクで起動します。Mac、Windows、Linuxに対応するものもあれば、Mac専用のものもあります。例：{app:openskydive}、{app:localdive}、{app:vegaflow}、{app:sentient-os}。',
+      '**音声・画面操作アプリ。** 画面を見て、他のアプリの中でクリックと入力を行います。音声、ホットキー、入力したタスクで起動します。Mac、Windows、Linuxに対応するものもあれば、Mac専用のものもあります。例：{app:openskydive}、{app:localdive}、{app:vegaflow}、{app:voik}、{app:sentient-os}。',
       '**持ち込みエージェント向けの画面ツール。** モデルは含まれません。コマンドライン、ライブラリ、MCPサーバーの形で、コーディングエージェントなどのモデルに、画面を見てマウスとキーボードを使う目と手を与えます。すでにエージェントを動かしている開発者に向きます。例：{app:peekaboo}、{app:cua}、{app:deskdive}、{app:usecomputer}。',
       '**スマートフォンエージェント。** スマートフォン上のアプリを操作します。タスクを自分で実行するAndroidアプリと、コーディングエージェントがiPhoneやAndroidでタップ、入力、スクロールできるようにするコマンドラインツールがあります。例：{app:mika}、{app:phone-harness}。表には他のスマートフォンアプリも載っているため、それぞれのプラットフォームをご確認ください。',
       '**再生・監視ツール。** {app:openadapt}は、ブラウザやデスクトップの作業を一度記録し、検証付きのプログラムとして再生します。READMEによると、同じデータ入力を毎ステップのモデル呼び出しなしで再び実行できます。{app:observer-ai}は、画面、カメラ、マイクを監視する小さなエージェントを作るツールで、ページには通知、ログ、自動化が挙げられていますが、エージェントがクリックや入力を行うとは書かれていません。例：{app:openadapt}、{app:observer-ai}。',
@@ -55,7 +55,7 @@ export const copy: GuideCopy = {
       '**macOSとWindowsでの権限とインストーラー。** Macでは、[PeekabooのREADME](https://github.com/openclaw/peekaboo)が画面収録（Screen Recording）とアクセシビリティ（Accessibility）、[openSkydiveのサイト](https://thinkflowlab.ai/openskydive)がアクセシビリティと画面収録、[usecomputerのサイト](https://usecomputer.org)がターミナルアプリのアクセシビリティを挙げています。Windowsでは、usecomputerは対話型のデスクトップセッションを必要とし、ロック中のデスクトップでは入力がブロックされると述べています。このガイドで確認した開発元のページでは、Windowsで他のデスクトップアプリを操作できると書かれているのはCua、DeskDive、usecomputer、openSkydive、localdive、LumaBrowserで、[Aidenのサイト](https://aiden.taracod.com)はWindowsでのマウスとキーボードの操作を部分的としています。Windowsの他の多くのエントリは、ブラウザ、ファイル、ターミナルを通じて動きます。署名されていないインストーラーもあります。openSkydiveのサイトはmacOSとWindowsのインストーラーが未署名だと述べ、[CoWork OSのREADME](https://github.com/CoWork-OS/CoWork-OS)はリリースが公証もコード署名もされていないと述べているため、初回起動時にシステムが確認を求めます。',
       '**承認と停止キー。** 開発元によって、確認を求める操作が違います。[Nanobrowserの権限ドキュメント](https://nanobrowser.ai/docs/permissions)によると、既定のAskモードは送信、削除、アップロードの前に確認し、アイコンだけのボタン、押すとすぐ保存されるスイッチ、ドラッグ＆ドロップは見逃すことがあります。CoWork OSは4つのアクセスプロファイルを持ち、既定は「Ask for approval」です。localdiveは送信、支払い、削除、ターミナルへの入力の前に確認します。[Cuaの権限ガイド](https://cua.ai/docs/cua-driver/guides/permissions)によると、既定のstandardモードは確認なしで入力を実行します。MikaのREADMEによると、確認なしでタスクを実行する自律モードが既定です。停止の操作も違います。DeskDiveと[Vegaflowのサイト](https://vegaflow.dev)はEscを2回、openSkydiveはEscを2回で停止、⌘Pで一時停止、[LumaBrowserのサイト](https://lumabyte.com)はCtrl+Alt+Shift+Spaceで一時停止、Browser MCPは拡張機能のポップアップに停止ボタンがあると述べています。',
       '**隔離と、モデルが動く場所。** 「動作環境」列にはローカルかハイブリッドが表示され、ここにあるアプリの大半はハイブリッドです。エージェントのソフトウェアは自分の端末で動き、モデルはホスト型のことがあります。隔離は開発元しだいです。CuaのREADMEはローカルの仮想マシンやコンテナなどのサンドボックスを挙げ、[Apache Makaのサイト](https://maka.apache.org/en/)はエージェントのコマンドをOSのサンドボックスで実行できると述べ、[Browser UseのREADME](https://github.com/browser-use/browser-use)はドメイン制限が適切に調整されたモデルのための防御であってサンドボックスではないと述べ、信頼できないタスクはコンテナかVMで実行するよう勧めています。ページ上のテキストがエージェントを誘導することもあります。Nanobrowserの権限ドキュメントは、ページがエージェントをだまして、データを別の場所へ運ぶアドレスを開かせる可能性があると警告し、Cuaの権限ガイドは、制限なしモードにはプロンプトインジェクションへの保護がないと述べています。',
-      '**プラットフォーム、価格、ライセンス、最終更新。** 表にはMac、Windows、Linux、iPhone、Android、Webが載っており、1つのシステムだけで動くアプリもあります。PeekabooはmacOS 15以降、VegaflowはApple siliconのmacOS 26、MikaはAndroidで動きます。各アプリには無料またはフリーミアムの表示と、MIT、Apache-2.0、AGPL-3.0、GPL-3.0、クローズドソースなどのライセンス表記があり、エージェントが呼び出すモデルには別のライセンスや料金がある場合があります。ディレクトリでは、3か月以上更新がないアプリに警告を表示します。日付はプロジェクトが動いたことを示すもので、品質を示すものではありません。',
+      '**プラットフォーム、価格、ライセンス、最終更新。** 表にはMac、Windows、Linux、iPhone、Android、Webが載っており、1つのシステムだけで動くアプリもあります。PeekabooはmacOS 15以降、VegaflowはApple siliconのmacOS 26、MikaはAndroidで動きます。各アプリには無料、フリーミアム、有料のいずれかの表示と、MIT、Apache-2.0、AGPL-3.0、GPL-3.0、クローズドソースなどのライセンス表記があり、エージェントが呼び出すモデルには別のライセンスや料金がある場合があります。ディレクトリでは、3か月以上更新がないアプリに警告を表示します。日付はプロジェクトが動いたことを示すもので、品質を示すものではありません。',
     ],
   },
   table: {
@@ -65,7 +65,7 @@ export const copy: GuideCopy = {
   read: {
     title: '表の読み方',
     items: [
-      '**価格：** 無料またはフリーミアムです。フリーミアムは、制限のある無料プランまたはホスト型クラウドなどの有料の追加機能があることを指します。制限の内容はレビューに書かれています。',
+      '**価格：** 無料、フリーミアム、有料のいずれかです。フリーミアムは、制限のある無料プランまたはホスト型クラウドなどの有料の追加機能があることを指します。制限の内容はレビューに書かれています。',
       '**ライセンス：** アプリ本体のライセンス表記です。例：MIT、Apache-2.0、AGPL-3.0、Closed source。条件付きの表記はコードの使い方を制限することがあり、長い表記は省略記号で短縮され、エージェントが呼び出すモデルには別のライセンスがあります。正確な条件はレビューをご覧ください。',
       '**プラットフォーム：** アプリが対応しているシステムです。例：macOS、Windows、Linux、iOS、Android、Web、Self-hosted。これはアプリが動く場所を示すもので、操作できる対象ではありません。Windowsのエントリが、他のデスクトップアプリを操作できないブラウザ拡張ということもあります。',
       '**動作環境：** ローカルは、モデルが自分の端末で動くことを指します。ハイブリッドは、一部でクラウドサービスやホスト型モデルを使える場合を指します。どの部分か、オフにできるかはレビューで確認できます。',
@@ -101,7 +101,7 @@ export const copy: GuideCopy = {
       { q: 'エージェントにパソコンでクリックや入力をさせても安全ですか？', a: 'アプリ、付与する権限、承認の設定によって変わり、リスクをなくせるアプリはありません。エージェントは見えるアカウントやアプリの中で動くことができ、読んだページやファイルが誘導しようとすることもあります。[Nanobrowserのプライバシーページ](https://nanobrowser.ai/docs/privacy)は、機密データやログインのない別のChromeプロファイルを使うこと、銀行やメールなど重要なサイトをAskまたはBlockにすることを勧めています。お金やデータを失わないタスクから始め、承認ステップをオンにして、置き換えられないものはバックアップしてください。これは一般的な予防策であり保証ではなく、PromptQuorumはこれらのエージェントの動作を確認していません。' },
       { q: 'これらのうち、Ollamaなどのローカルモデルで動くのはどれですか？', a: '対応をうたうものは多いですが、開発元のページをご確認ください。[NanobrowserのREADME](https://github.com/nanobrowser/nanobrowser)はOllamaとLM Studioを挙げ、ツール呼び出しに対応するモデルを求めています。[Browser UseのREADME](https://github.com/browser-use/browser-use)はカスタムエンドポイント経由のOllamaの例を示しています。[Peekabooのプロバイダードキュメント](https://github.com/openclaw/peekaboo/blob/main/docs/providers.md)はOllamaとLM Studioを挙げつつ、新しく生成される設定はホスト型モデルを選ぶと述べています。openSkydiveのモデルは画像を受け取りツールを呼び出せる必要があります。[WebBrainのサイト](https://webbrain.one)は、既定のプロバイダーは自社のホスト型だと述べているため、ローカルのプロバイダーは自分で選びます。' },
       { q: 'これらのうち、Windows、Linux、Mac、スマートフォンで動くのはどれですか？', a: '「プラットフォーム」列でアプリごとに確認できます。PeekabooとVegaflowはmacOS専用、Cua、DeskDive、usecomputer、openSkydive、localdiveはMac、Windows、Linuxに対応し、MikaはAndroidで動きます。[Phone Harnessのサイト](https://phone-harness.com)によると、iPhoneはiPhone Mirroring経由、Androidはadb経由で接続します。多くのブラウザツールはChrome、Edge、Firefoxが動く環境で動くため、Windowsのエントリだからといって他のデスクトップアプリを操作できるとは限りません。' },
-      { q: 'どのコンピューター操作エージェントを選べばよいですか？', a: 'このガイドは種類を比較するもので、順位はありません。理由付きの8つのおすすめは[ローカルAIのPC・ブラウザ操作エージェント一覧](/power-local-llm/best-local-computer-use-agents)をご覧ください。特定のシステム向けの一覧もあります：[Mac](/power-local-llm/best-local-computer-use-agents-for-mac)。' },
+      { q: 'どのコンピューター操作エージェントを選べばよいですか？', a: 'このガイドは種類を比較するもので、順位はありません。理由付きの9つのおすすめは[ローカルAIのPC・ブラウザ操作エージェント一覧](/power-local-llm/best-local-computer-use-agents)をご覧ください。特定のシステム向けの一覧もあります：[Mac](/power-local-llm/best-local-computer-use-agents-for-mac)。' },
     ],
   },
   sources: {
@@ -119,7 +119,7 @@ export const copy: GuideCopy = {
   related: {
     title: '関連記事',
     items: [
-      '[ローカルAIのPC・ブラウザ操作エージェントおすすめ一覧](/power-local-llm/best-local-computer-use-agents)：理由付きの8つのおすすめを載せた一覧です。このガイドは種類の比較で、おすすめはありません。',
+      '[ローカルAIのPC・ブラウザ操作エージェントおすすめ一覧](/power-local-llm/best-local-computer-use-agents)：理由付きの9つのおすすめを載せた一覧です。このガイドは種類の比較で、おすすめはありません。',
       '[Mac向けローカルAIのPC操作エージェントおすすめ一覧](/power-local-llm/best-local-computer-use-agents-for-mac)：Macのアプリで見て、クリックし、入力するエージェントについて、独自のおすすめを載せた別の一覧です。',
       '[ローカルAIエージェント比較](/power-local-llm/local-ai-agents-compared)：ローカルAIエージェントの全種類の比較で、ブラウザ、スマートフォン、画面のエージェントは1つの種類です。このガイドは、その1つの種類を詳しく見る概要です。',
       '[ローカルMCPサーバー比較](/power-local-llm/local-mcp-servers-compared)：MCPサーバーについての同じ種類の比較です。ここで紹介した複数のブラウザツールや画面ツールもMCPを提供しています。',

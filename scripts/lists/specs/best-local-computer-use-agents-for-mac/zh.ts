@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地AI操控Mac的智能体推荐：8款能看屏幕、点击和输入的Mac智能体',
-  seoTitle: '本地AI操控Mac的智能体推荐：8款能看屏幕和点击的应用',
-  metaDescription: '8款能看屏幕、点击和输入的本地AI智能体：Peekaboo、localdive、CoWork OS、Vegaflow等。对比macOS版本、芯片、权限和许可证。',
-  twitterDescription: '哪款本地AI智能体能操控你的Mac？8款能看屏幕、点击和输入的Mac智能体，按macOS版本、芯片和权限整理，信息来自应用记录和开发者自己的文档。',
-  intro: '要让本地AI智能体在Mac上看屏幕并点击，主要有8款应用：{app:peekaboo}、{app:localdive}、{app:cowork-os}、{app:openskydive}、{app:vegaflow}、{app:lobsterai}、{app:cua}和{app:deskdive}。本榜单面向像人一样用屏幕、指针和键盘操作Mac的智能体；覆盖所有系统的榜单见[电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)，通用的多步骤任务智能体见[Mac本地AI智能体榜单](/power-local-llm/best-local-ai-agents-for-mac)。平台、许可证、价格和最近更新来自每款应用的目录记录，文末表格列出了所有{N}款标记为电脑与浏览器智能体的Mac应用。',
+  title: '本地AI操控Mac的智能体推荐：9款能看屏幕、点击和输入的Mac智能体',
+  seoTitle: '本地AI操控Mac的智能体推荐：9款能看屏幕和点击的应用',
+  metaDescription: '9款能看屏幕、点击和输入的本地AI智能体：Peekaboo、localdive、CoWork OS、Vegaflow等。对比macOS版本、芯片、权限和许可证。',
+  twitterDescription: '哪款本地AI智能体能操控你的Mac？9款能看屏幕、点击和输入的Mac智能体，按macOS版本、芯片和权限整理，信息来自应用记录和开发者自己的文档。',
+  intro: '要让本地AI智能体在Mac上看屏幕并点击，主要有9款应用：{app:voik}、{app:peekaboo}、{app:localdive}、{app:cowork-os}、{app:openskydive}、{app:vegaflow}、{app:lobsterai}、{app:cua}和{app:deskdive}。本榜单面向像人一样用屏幕、指针和键盘操作Mac的智能体；覆盖所有系统的榜单见[电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)，通用的多步骤任务智能体见[Mac本地AI智能体榜单](/power-local-llm/best-local-ai-agents-for-mac)。平台、许可证、价格和最近更新来自每款应用的目录记录，文末表格列出了所有{N}款标记为电脑与浏览器智能体的Mac应用。',
   audience: '想让本地AI智能体看屏幕、在其他应用里点击和输入，并想了解每款应用的macOS版本、芯片、权限和确认设置的Mac用户',
   readTime: '阅读约9分钟',
   primaryTerm: '本地AI操控Mac的智能体',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款Mac智能体按你是自带智能体还是用应用、macOS版本、芯片和权限，以及它们行动前如何询问来挑选，平台、价格和许可证取自每款应用的目录记录。',
+    one: '9款Mac智能体按你是自带智能体还是用应用、macOS版本、芯片和权限，以及它们行动前如何询问来挑选，平台、价格和许可证取自每款应用的目录记录。',
     plain: '电脑操控智能体会查看屏幕或窗口的辅助功能信息，决定做什么，然后替你移动指针并输入。在Mac上这需要“屏幕录制”和“辅助功能”等权限，在系统设置中授予。这里的“本地”指智能体软件运行在你自己的Mac上，而它询问的模型可能在你的Mac上，也可能是托管服务，请查看“运行方式”列。',
     items: [
       '已在用的编程智能体：{app:peekaboo}（仅限Mac）或{app:cua}（后台操控，面向开发者）；{app:deskdive}有Apple芯片和Intel版本。',
       '现成的助手：{app:localdive}（语音和文字，本地Ollama模型）、{app:cowork-os}（批准配置）、{app:openskydive}（Alpha）和{app:lobsterai}。',
       'Apple芯片上的macOS 26，内置设备端模型：{app:vegaflow}。',
       '权限：开发者最常提到的是“屏幕录制”和“辅助功能”；只授权给从开发者官方页面安装的应用，并先在备用账户上试用。',
+      '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '仅限浏览器的智能体、通用任务智能体和MCP服务器各有榜单：见[电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)、[Mac本地AI智能体榜单](/power-local-llm/best-local-ai-agents-for-mac)和[Mac MCP服务器榜单](/power-local-llm/best-local-mcp-servers-for-mac)。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**带批准配置、能后台操控Mac应用的桌面应用：**{app:cowork-os}。**用说话或输入下达任务、可设为每次点击前询问的Alpha版应用：**{app:openskydive}。',
       '**Apple芯片上的macOS 26，内置设备端模型：**{app:vegaflow}。',
       '**只用浏览器：**[电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)有浏览器类选择，其中面向Chrome和Edge的免费选择是{app:nanobrowser}。',
+      '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
       '**其他任务或系统：**[电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)覆盖所有系统，另有[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)和[Mac个人助手](/power-local-llm/best-local-ai-personal-assistants-for-mac)的榜单。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**DeskDive是采用MIT或Apache-2.0许可证的开源Rust工具，让模型或编程智能体能看屏幕，并在macOS、Windows和Linux上使用鼠标和键盘。** 其[README](https://github.com/lymvista/DeskDive)列出Apple芯片和Intel压缩包、安装脚本以及“屏幕录制”和“辅助功能”权限，并把Ollama列为后端。在标准模式下，有风险的步骤要等你在本地确认提示上点击，MCP工具无法替你批准。',
       skip: '如果想要已签名的应用，请跳过：README称macOS构建尚未签名也未公证，并要求你自己核对校验和、清除隔离标记。它不附带模型，需要自己连接，README还称移动鼠标或按键会暂停自动化。',
     },
+    {
+      slug: 'voik',
+      role: '可用自己的 Ollama 模型或云端密钥的语音智能体',
+      bestFor: '语音控制，自带模型或密钥',
+      why: '**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。',
+      skip: '如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。',
+    },
   ],
   table: {
-    title: '8款应用对比',
+    title: '9款应用对比',
     text: '横向读一行可比较一款应用，纵向读一列可比较同一项信息。点击名称可打开它的PromptQuorum评测。所有信息都来自目录记录。',
   },
   how: {
@@ -146,11 +155,11 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '操控Mac的本地AI智能体哪个好？', a: '取决于谁来点击以及你的Mac。Peekaboo适合你已在用的编程智能体，localdive是围绕本地Ollama模型的语音和文字助手，CoWork OS和openSkydive是桌面应用，Vegaflow是内置模型、面向macOS 26的语音智能体，DeskDive和LobsterAI列出了Intel版本。每款的理由见上面的入选条目。' },
-      { q: '这些智能体需要哪些macOS权限？', a: 'Peekaboo、localdive、Cua Driver、DeskDive和openSkydive都提到“屏幕录制”（Peekaboo的指南在macOS 15及以上称之为“屏幕与系统音频录制”）和“辅助功能”。localdive的语音还要麦克风，Peekaboo列出了后台键盘输入的可选Event Synthesizing权限。Vegaflow网站和CoWork OS的README没有列出权限，请阅读首次运行的提示，并只授权给从开发者官方页面安装的应用。' },
+      { q: '这些智能体需要哪些macOS权限？', a: 'Peekaboo、localdive、Cua Driver、DeskDive和openSkydive都提到“屏幕录制”（Peekaboo的指南在macOS 15及以上称之为“屏幕与系统音频录制”）和“辅助功能”。localdive的语音还要麦克风，Peekaboo列出了后台键盘输入的可选Event Synthesizing权限。Vegaflow网站和CoWork OS的README没有列出权限，请阅读首次运行的提示，并只授权给从开发者官方页面安装的应用。Voik 官网列出麦克风、语音识别和辅助功能权限。' },
       { q: '让AI智能体操控我的Mac安全吗？', a: '取决于应用、你授予的权限和设置，没有哪款应用能消除风险：智能体可以在它看得到的账户和应用里行动，屏幕上的文字也可能试图引导它。请使用测试账户或另一个用户，只授予任务所需的权限，保持批准步骤开启，并备份无法替代的内容。这些是依据开发者自己文档的一般性预防措施，不是安全建议，PromptQuorum没有测试任何一款入选应用的行为。' },
-      { q: '这些智能体能在Intel版Mac上用吗？', a: '有些可以。DeskDive列出了Apple芯片和Intel压缩包，LobsterAI的README列出了Apple芯片和Intel上的macOS 13及以上，CoWork OS称其Mac安装器面向Apple芯片，在Node.js 24上用npm安装也覆盖Intel版Mac。openSkydive和Vegaflow列的是Apple芯片，而为本榜单阅读的Peekaboo和Cua Driver页面没有写明芯片，安装前请先确认。' },
+      { q: '这些智能体能在Intel版Mac上用吗？', a: '有些可以。DeskDive列出了Apple芯片和Intel压缩包，LobsterAI的README列出了Apple芯片和Intel上的macOS 13及以上，CoWork OS称其Mac安装器面向Apple芯片，在Node.js 24上用npm安装也覆盖Intel版Mac。openSkydive和Vegaflow列的是Apple芯片，而为本榜单阅读的Peekaboo和Cua Driver页面没有写明芯片，安装前请先确认。Voik 官网仅列出 Apple 芯片。' },
       { q: '我继续使用Mac时，智能体能在后台工作吗？', a: '有三家开发者作了说明。Peekaboo称在能确定目标应用时使用后台输入，Cua Driver称在应用和系统支持时，后台投递能让智能体不移动你的指针、不抢焦点地工作，CoWork OS描述了macOS上的后台应用操控，在你使用该应用时会暂停。按Cua的文档，有些应用只在前台时才能工作；为本榜单阅读的其他页面没有描述后台模式。' },
-      { q: '哪些能用我自己Mac上的模型运行？', a: 'localdive的默认配置通过Ollama运行，openSkydive和CoWork OS支持Ollama和LM Studio，DeskDive把Ollama列为后端，Peekaboo的提供商文档列出Ollama和LM Studio，Cua有Ollama或llama.cpp的指南，Vegaflow内置设备端模型。LobsterAI的README称你可以接入本地Ollama或LM Studio模型。本地模型需要足够的内存：openSkydive的README在内存允许时建议64k上下文窗口，Cua的指南建议至少64K，而托管模型会收到智能体看到的内容。' },
+      { q: '哪些能用我自己Mac上的模型运行？', a: 'localdive的默认配置通过Ollama运行，openSkydive和CoWork OS支持Ollama和LM Studio，DeskDive把Ollama列为后端，Peekaboo的提供商文档列出Ollama和LM Studio，Cua有Ollama或llama.cpp的指南，Vegaflow内置设备端模型。LobsterAI的README称你可以接入本地Ollama或LM Studio模型。本地模型需要足够的内存：openSkydive的README在内存允许时建议64k上下文窗口，Cua的指南建议至少64K，而托管模型会收到智能体看到的内容。Voik 官网称可通过 Ollama 或兼容程序使用本地模型。' },
       { q: '电脑操控智能体和浏览器智能体有什么区别？', a: '浏览器智能体在网页内工作，电脑操控智能体在任何应用里使用屏幕、指针和键盘，而像[Mac本地AI智能体榜单](/power-local-llm/best-local-ai-agents-for-mac)里的通用智能体则通过文件、shell和已连接的账户工作。许多应用兼具多种能力：LobsterAI有智能体可操控的内置浏览器，Cua Driver同时支持原生应用和浏览器。仅限浏览器的智能体见[电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)。' },
       { q: 'PromptQuorum会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum与本页的应用没有联盟合作关系，这里的链接不会带来任何佣金。' },
     ],
