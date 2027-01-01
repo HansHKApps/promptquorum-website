@@ -47,10 +47,8 @@ const INSTALL_FILTER_VALUES: readonly string[] = INSTALL_EFFORT_KEYS
 
 // Reads a filtered-view deep link produced by the MCP server's search_apps/
 // get_app_details "directoryUrl" (see src/lib/power-local-llm/app-search.ts's
-// directoryUrlFor) — e.g. /directory?category=editing-upscaling&os=mac&price=free. Same one-time
-// hydration-divergence pattern as `want`/`hw` below: server always sees no
-// params, client may diverge once on first render. Unknown/invalid values
-// are dropped rather than passed through blindly.
+// directoryUrlFor) — e.g. /directory?category=editing-upscaling&os=mac&price=free. Applied after
+// hydration (see the mount effect). Unknown/invalid values are dropped rather than passed through.
 function filtersFromUrl(): FilterState {
   const state = emptyFilterState()
   if (typeof window === 'undefined') return state
@@ -83,101 +81,65 @@ export function DirectoryClient({ apps, lang, ui }: Props) {
   const MACHINE_LABEL = useMemo(() => machineLabelsFromUi(ui), [ui])
   const DEVICE_CATEGORY_LABEL = useMemo(() => deviceCategoryLabelsFromUi(ui), [ui])
   const [search, setSearch] = useState('')
-  // Deep-linkable from `?want=<UseCaseKey>` (e.g. /directory?want=docs), so
-  // pages like About can send a reader straight into a pre-filtered view
-  // instead of a bare /directory link. Same one-time hydration-divergence
-  // pattern as `machine`/`profile` below: server always sees null, client
-  // may diverge once on first render. Invalid/unknown values are ignored.
-  const [want, setWant] = useState<string | null>(() => {
-    if (typeof window === 'undefined') return null
-    const fromUrl = new URLSearchParams(window.location.search).get('want')
-    return fromUrl && (WANT_ORDER as readonly string[]).includes(fromUrl) ? fromUrl : null
-  })
-  // category/os/price filters, deep-linkable from `?category=`/`?os=`/`?price=`
-  // (see filtersFromUrl above) alongside the pre-existing `?want=`.
-  const [filters, setFilters] = useState<FilterState>(filtersFromUrl)
-  // Scroll the pre-filtered result into view once, only when `want` or a
-  // category/os/price filter arrived via the URL (not from a viewer's own
-  // chip/checkbox click a moment later).
-  useEffect(() => {
-    const hasUrlFilters = filters.category.size > 0 || filters.platforms.size > 0 || filters.price.size > 0
-    if (want || hasUrlFilters) document.getElementById('directory-toolbar')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    else if (hwWidgetExpanded) document.getElementById('hw-profile-widget')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  // Everything that depends on the visitor (URL params, device, saved setup) starts from the server's
+  // values and is applied by the mount effect below. Reading it in the initialisers would make the first
+  // client render differ from the server HTML, which React reports as a hydration error.
+  // Deep-linkable from `?want=<UseCaseKey>` (e.g. /directory?want=docs), so pages like About can send a
+  // reader straight into a pre-filtered view. Invalid/unknown values are ignored.
+  const [want, setWant] = useState<string | null>(null)
+  // category/os/price filters, deep-linkable from `?category=`/`?os=`/`?price=` (see filtersFromUrl above).
+  const [filters, setFilters] = useState<FilterState>(emptyFilterState)
   const [view, setView] = useState<ViewMode>('cards')
   const [sortKey, setSortKey] = useState<SortKey>('category')
   const [sortDir, setSortDir] = useState<SortDir>('asc')
-  // Machine choice: default from navigator.platform, override from any
-  // previously-persisted viewer choice. A lazy useState initializer (not an
-  // effect) so this resolves on first client render with no extra re-render
-  // — server render always sees `typeof window === 'undefined'` and falls
-  // back to 'dgpu', which is an acceptable one-time hydration divergence for
-  // a per-viewer convenience preference like this one.
-  const [machine, setMachine] = useState<MachineType>(() => {
-    if (typeof window === 'undefined') return 'dgpu'
-    return readStoredMachine() ?? detectDefaultMachine()
-  })
-  // Precise hardware profile — a separate, opt-in layer on top of `machine`
-  // above (see hardware.ts's readStoredProfile/writeStoredProfile). Same
-  // lazy-initializer pattern as `machine`: never written automatically, only
-  // ever from the widget's explicit "Save my setup" click.
-  const [profile, setProfile] = useState<HardwareProfile | null>(() => {
-    if (typeof window === 'undefined') return null
-    return readStoredProfile()
-  })
-  // Deep-linkable from `?hw=1` (e.g. /directory?hw=1#hw-profile-widget) — opens
-  // the "your setup" panel expanded on load instead of the collapsed summary
-  // link, so a reader sent here from a hardware-specific prompt (About
-  // page's "What runs on my hardware?" / "I have 16 GB of RAM" links) sees
-  // the real input fields immediately and is one "Save my setup" click from
-  // a badged view, not two. Same lazy-init pattern as `want` above. The
-  // TTDSG explicit-consent requirement is untouched by this — nothing is
-  // written to localStorage until that click; this only pre-opens the form.
-  const [hwWidgetExpanded, setHwWidgetExpanded] = useState(() => {
-    if (typeof window === 'undefined') return false
-    return new URLSearchParams(window.location.search).get('hw') === '1'
-  })
+  // Machine choice: 'dgpu' on the server, then the viewer's saved choice or the navigator.platform guess.
+  const [machine, setMachine] = useState<MachineType>('dgpu')
+  // Precise hardware profile — a separate, opt-in layer on top of `machine` above (see hardware.ts's
+  // readStoredProfile/writeStoredProfile): never written automatically, only from "Save my setup".
+  const [profile, setProfile] = useState<HardwareProfile | null>(null)
+  // Deep-linkable from `?hw=1` (e.g. /directory?hw=1#hw-profile-widget): opens the "your setup" panel.
+  // Nothing is written to localStorage until the viewer clicks save (TTDSG).
+  const [hwWidgetExpanded, setHwWidgetExpanded] = useState(false)
   const requestHardwareProfile = () => {
     setHwWidgetExpanded(true)
     document.getElementById('hw-profile-widget')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
   }
-  // Deep-linkable from `?tool=<slug>` (the review pages' "View X in the
-  // directory" and similar-tool links): opens that tool's drawer on load. Same
-  // one-time hydration-divergence pattern as `want`/`hw` above — the server
-  // always sees null; an unknown slug is ignored rather than passed through.
-  const [openSlug, setOpenSlug] = useState<string | null>(() => {
-    if (typeof window === 'undefined') return null
-    const fromUrl = new URLSearchParams(window.location.search).get('tool')
-    return fromUrl && apps.some((a) => a.slug === fromUrl) ? fromUrl : null
-  })
-  // Client-side navigation (a <Link> from a review page, the About page, ...) renders this component
-  // BEFORE the router has updated window.location, so the lazy initialisers above read the PREVIOUS
-  // URL and miss every deep-link param — the link "worked" but opened the bare directory. Effects run
-  // after the URL has committed, so re-read it once on mount and apply whatever the initialisers
-  // missed. Direct loads are unaffected (the initialisers already matched), and a value the viewer
-  // already chose is never overridden.
+  // Deep-linkable from `?tool=<slug>` (the review pages' "View X in the directory" and similar-tool
+  // links): opens that tool's drawer. An unknown slug is ignored.
+  const [openSlug, setOpenSlug] = useState<string | null>(null)
+  // Apply the visitor's device, saved setup and deep-link params once, after hydration. An effect (not an
+  // initialiser) also covers client-side navigation, where the URL is only committed after first render.
+  // A value the viewer already chose is never overridden.
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setMachine(readStoredMachine() ?? detectDefaultMachine())
+    setProfile(readStoredProfile())
+
     const params = new URLSearchParams(window.location.search)
-    let scroll = false
+    let scrollTo: string | null = null
 
     const tool = params.get('tool')
-    if (tool && apps.some((a) => a.slug === tool)) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      setOpenSlug((cur) => cur ?? tool)
+    if (tool && apps.some((a) => a.slug === tool)) setOpenSlug((cur) => cur ?? tool)
+    if (params.get('hw') === '1') {
+      setHwWidgetExpanded(true)
+      scrollTo = 'hw-profile-widget'
     }
     const wantParam = params.get('want')
     if (wantParam && (WANT_ORDER as readonly string[]).includes(wantParam)) {
       setWant((cur) => cur ?? wantParam)
-      scroll = true
+      scrollTo = 'directory-toolbar'
     }
     const fromUrl = filtersFromUrl()
     if (fromUrl.category.size || fromUrl.platforms.size || fromUrl.price.size || fromUrl.install.size) {
       setFilters((cur) => (cur.category.size || cur.platforms.size || cur.price.size || cur.install.size ? cur : fromUrl))
-      scroll = true
+      scrollTo = 'directory-toolbar'
     }
-    if (params.get('hw') === '1') setHwWidgetExpanded(true)
-    if (scroll) document.getElementById('directory-toolbar')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    if (!scrollTo) return
+    const id = scrollTo
+    const frame = window.requestAnimationFrame(() =>
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: id === 'hw-profile-widget' ? 'center' : 'start' }),
+    )
+    return () => window.cancelAnimationFrame(frame)
     // Mount-only on purpose: `apps` is a static prop and the filters/state are read via updaters.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
@@ -444,6 +406,8 @@ export function DirectoryClient({ apps, lang, ui }: Props) {
           </label>
 
           <HardwareProfileWidget
+            // Remount when the saved setup or desktop/mobile changes, so its inputs start from those values.
+            key={`${machineCategory(machine)}:${JSON.stringify(profile)}`}
             machine={machine}
             profile={profile}
             onProfileChange={setProfile}
