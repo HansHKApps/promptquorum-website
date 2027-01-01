@@ -4,7 +4,7 @@
 // release v0.3.2, commits, issues).
 // Locality 'hybrid': recognition and translation can run on device; translation defaults to the free Index-Translate cloud.
 // HQ: no privacy policy or impressum with a country found -> hqCountry unset.
-// Last upstream update: 2026-12-25 (release v0.3.2) -> not stale. Stars: GitHub API 2026-12-25.
+// Last upstream update: 2027-01-01 (release v0.3.3 of 2027-01-01, re-read 2027-01-01) -> not stale. Stars: GitHub API 2026-12-25.
 
 import type { ToolRecord } from './types'
 
@@ -32,8 +32,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'Install help page and GitHub releases: .dmg (Apple silicon, macOS 26+), .exe (Windows x64/arm64), .deb and install script (Linux). Checked 2026-12-25 (not downloaded).',
   compare: { realtime: true, speakerLabels: true, cpuUsable: true, localEngine: true, subtitles: true },
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/ACAne0320/Tomoru/releases/tag/v0.3.2',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/ACAne0320/Tomoru/releases/tag/v0.3.3',
   pqReview: { date: '2026-12-25', version: '0.3.2', versionSourceUrl: 'https://github.com/ACAne0320/Tomoru/releases/tag/v0.3.2' },
   tagline: {
     en: 'Live bilingual subtitles for whatever your computer is playing; local or cloud engines, free and open source',
