@@ -253,6 +253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — why Q4_K_M is the standard and how quantization reduces VRAM requirements',
             '[How Much RAM for Local LLMs?](/prompt-bites/how-much-ram-for-7b-model) — system RAM requirements when GPU VRAM is exhausted and offloading kicks in',
             '[Best Mini PCs for Home Assistant + Local AI (2026)](/smart-home/best-mini-pc-home-assistant-local-ai) — which mini PC runs Home Assistant and a local LLM on one box',
+            "[All ten local AI workstations compared: AMD Strix Halo, NVIDIA DGX Spark and more](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Price and specs per machine: [NVIDIA DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -578,6 +580,8 @@ schema: {
             '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — warum Q4_K_M Standard ist und wie Quantisierung VRAM-Anforderungen reduziert',
             '[Wie viel RAM für lokale LLMs?](/de/prompt-bites/how-much-ram-for-7b-model) — System-RAM-Anforderungen wenn VRAM der GPU erschöpft ist und Offloading einsetzt',
             '[Beste Mini-PCs für Home Assistant + lokale KI (2026)](/de/smart-home/best-mini-pc-home-assistant-local-ai) — welcher Mini-PC Home Assistant und ein lokales LLM auf einem Gerät betreibt',
+            "[Alle zehn Workstations für lokale KI im Vergleich: AMD Strix Halo, NVIDIA DGX Spark und mehr](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Preis und technische Daten je Rechner: [NVIDIA DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/de/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/de/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/de/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/de/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/de/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/de/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -903,6 +907,8 @@ schema: {
             '[La quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained) — pourquoi Q4_K_M est la référence et comment la quantification réduit les besoins en VRAM',
             '[Quelle quantité de RAM pour les LLM locaux ?](/fr/prompt-bites/how-much-ram-for-7b-model) — besoins en RAM système quand la VRAM est saturée et que le déchargement s’active',
             '[Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — quel mini PC fait tourner Home Assistant et un LLM local sur une seule machine',
+            "[Les dix stations d’IA locale comparées : AMD Strix Halo, NVIDIA DGX Spark et d’autres](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Prix et caractéristiques par machine : [NVIDIA DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/fr/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/fr/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/fr/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/fr/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/fr/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/fr/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -1247,6 +1253,8 @@ schema: {
             '[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) — Q4_K_Mが標準である理由と量子化がVRAM要件を削減する仕組み',
             '[ローカルLLMに必要なRAM容量は？](/ja/prompt-bites/how-much-ram-for-7b-model) — GPU VRAMが不足してオフロードが発生した際のシステムRAM要件',
             '[Home Assistant + ローカルAIに最適なミニPC（2026）](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — Home Assistantとローカル LLM を1台で動かせるミニPC',
+            "[ローカルAI向けワークステーション10機種比較：AMD Strix Halo、NVIDIA DGX Sparkほか](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "機種別の価格と仕様： [NVIDIA DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)、[Apple Mac Studio](/ja/local-llms/apple-mac-studio-local-ai-workstation)、[ASUS Ascent GX10](/ja/local-llms/asus-ascent-gx10-local-ai-workstation)、[AMD Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation)、[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation)、[GMKtec EVO-X2](/ja/local-llms/gmktec-evo-x2-local-ai-workstation)、[GMKtec EVO-X5 Pro](/ja/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation)、[Beelink GTR9 Pro](/ja/local-llms/beelink-gtr9-pro-local-ai-workstation)、[HP Z2 Mini G1a](/ja/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -1700,6 +1708,8 @@ schema: {
             '[LLM量化详解](/zh/local-llms/llm-quantization-explained) — 为什么Q4_K_M是标准以及量化如何降低VRAM需求',
             '[本地LLM需要多少内存？](/zh/prompt-bites/how-much-ram-for-7b-model) — GPU VRAM耗尽触发卸载时的系统RAM需求',
             '[Home Assistant + 本地 AI 的最佳迷你 PC（2026）](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 哪款迷你 PC 能在一台机器上同时运行 Home Assistant 和本地 LLM',
+            "[十款本地 AI 工作站对比：AMD Strix Halo、NVIDIA DGX Spark 等](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "各机型价格与规格： [NVIDIA DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)、[Apple Mac Studio](/zh/local-llms/apple-mac-studio-local-ai-workstation)、[ASUS Ascent GX10](/zh/local-llms/asus-ascent-gx10-local-ai-workstation)、[AMD Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)、[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)、[GMKtec EVO-X2](/zh/local-llms/gmktec-evo-x2-local-ai-workstation)、[GMKtec EVO-X5 Pro](/zh/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)、[Beelink GTR9 Pro](/zh/local-llms/beelink-gtr9-pro-local-ai-workstation)、[HP Z2 Mini G1a](/zh/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -2128,6 +2138,8 @@ schema: {
             '[Cuantización LLM explicada](/es/local-llms/llm-quantization-explained) — por qué Q4_K_M es el estándar y cómo la cuantización reduce los requisitos de VRAM',
             '[¿Cuánta RAM necesito para LLMs locales?](/es/prompt-bites/how-much-ram-for-7b-model) — requisitos de RAM del sistema cuando la VRAM de la GPU se agota y el offloading entra en acción',
             '[Mejores Mini PC para Home Assistant + IA Local (2026)](/es/smart-home/best-mini-pc-home-assistant-local-ai) — qué mini PC ejecuta Home Assistant y un LLM local en un solo equipo',
+            "[Las diez estaciones de IA local comparadas: AMD Strix Halo, NVIDIA DGX Spark y más](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Precio y especificaciones de cada equipo: [NVIDIA DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/es/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/es/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/es/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/es/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/es/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/es/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -2450,6 +2462,8 @@ schema: {
             '[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) — لماذا يُعد Q4_K_M المعيار وكيف يقلّل التكميم متطلبات VRAM',
             '[كم RAM أحتاج لنماذج LLM المحلية؟](/ar/prompt-bites/how-much-ram-for-7b-model) — متطلبات RAM النظام عندما تنفد VRAM في GPU ويبدأ التفريغ',
             '[أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — أي جهاز Mini PC يشغّل Home Assistant ونموذج LLM محليًا على جهاز واحد',
+            "[مقارنة محطات الذكاء الاصطناعي المحلي العشر: AMD Strix Halo وNVIDIA DGX Spark وغيرها](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "السعر والمواصفات لكل جهاز: [NVIDIA DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation)، [Apple Mac Studio](/ar/local-llms/apple-mac-studio-local-ai-workstation)، [ASUS Ascent GX10](/ar/local-llms/asus-ascent-gx10-local-ai-workstation)، [AMD Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation)، [Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation)، [GMKtec EVO-X2](/ar/local-llms/gmktec-evo-x2-local-ai-workstation)، [GMKtec EVO-X5 Pro](/ar/local-llms/gmktec-evo-x5-pro-local-ai-workstation)، [Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation)، [Beelink GTR9 Pro](/ar/local-llms/beelink-gtr9-pro-local-ai-workstation)، [HP Z2 Mini G1a](/ar/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -2872,6 +2886,8 @@ schema: {
             '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) — por que Q4_K_M é o padrão e como a quantização reduz os requisitos de VRAM',
             '[Quanta RAM para LLMs locais?](/pt/prompt-bites/how-much-ram-for-7b-model) — requisitos de RAM do sistema quando a VRAM da GPU se esgota',
             '[Melhores Mini PCs para Home Assistant + IA Local (2026)](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — qual mini PC roda o Home Assistant e um LLM local em uma única máquina',
+            "[As dez workstations de IA local comparadas: AMD Strix Halo, NVIDIA DGX Spark e outras](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Preço e especificações de cada máquina: [NVIDIA DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/pt/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/pt/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/pt/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/pt/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/pt/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/pt/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         sources: {
@@ -3218,6 +3234,8 @@ schema: {
         '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — Q4_K_M이 표준인 이유와 양자화가 VRAM 요구사항을 줄이는 방법',
         '[로컬 LLM에 필요한 RAM 용량?](/ko/prompt-bites/how-much-ram-for-7b-model) — GPU VRAM이 부족할 때의 시스템 RAM 요구사항과 오프로딩',
         '[Home Assistant + 로컬 AI를 위한 최고의 미니 PC (2026)](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — Home Assistant와 로컬 LLM을 한 대에서 실행하는 미니 PC',
+        "[로컬 AI 워크스테이션 10종 비교: AMD Strix Halo, NVIDIA DGX Spark 등](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+        "기기별 가격과 사양: [NVIDIA DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/ko/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/ko/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/ko/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/ko/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/ko/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/ko/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
       ],
     },
     sources: {
