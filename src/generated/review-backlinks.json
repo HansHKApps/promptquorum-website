@@ -651,6 +651,7 @@
     "tero-subtitler",
     "text-grab",
     "tomoru",
+    "transcribeit",
     "vibe-transcribe",
     "weesper-transcribe",
     "whisper-mate",
@@ -4646,6 +4647,7 @@
     "sablate",
     "smartsub",
     "tero-subtitler",
+    "transcribeit",
     "transub",
     "videolingo"
   ],
@@ -5005,6 +5007,7 @@
     "speakoflow",
     "tero-subtitler",
     "transcribe-offline",
+    "transcribeit",
     "whispaste",
     "whisper-mate",
     "whisperx"
@@ -5240,6 +5243,9 @@
     "faster-whisper",
     "funasr",
     "whisper-cpp"
+  ],
+  "whispy": [
+    "transcribeit"
   ],
   "windsurf": [
     "cline",

@@ -6128,7 +6128,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6136,7 +6136,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6206,7 +6206,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6264,6 +6264,14 @@
         "url": "/power-local-llm/voz-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -6328,17 +6336,9 @@
         "url": "/power-local-llm/waveprompt-review",
         "dateModified": "2026-12-27",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aigoodbye-review",
-        "title": "AiGoodbye Review: iOS 26 Required, Models Up to 6 GB",
-        "url": "/power-local-llm/aigoodbye-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 579,
+    "totalCount": 580,
     "capped": true
   },
   "Piper TTS": {
@@ -16046,7 +16046,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16054,7 +16054,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16566,7 +16566,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23394,7 +23394,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25468,7 +25468,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25476,7 +25476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25514,7 +25514,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 33,
+    "totalCount": 34,
     "capped": true
   },
   "open-wispr": {
@@ -29116,7 +29116,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34511,6 +34511,44 @@
     "totalCount": 4,
     "capped": false
   },
+  "TranscribeIt": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
   "MartinLoop": {
     "articles": [
       {
@@ -35666,7 +35704,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38818,7 +38856,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40298,7 +40336,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41764,7 +41802,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41772,7 +41810,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46199,6 +46237,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cedesk-review",
         "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
         "url": "/power-local-llm/cedesk-review",
@@ -46244,17 +46290,9 @@
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
-        "url": "/power-local-llm/best-local-ai-agents-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 343,
+    "totalCount": 345,
     "capped": true
   },
   "AutoRAG": {
@@ -46460,7 +46498,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -50897,6 +50935,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voik-review",
         "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
         "url": "/power-local-llm/voik-review",
@@ -50950,17 +50996,9 @@
         "url": "/power-local-llm/dicta-actnow-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ghosty-notes-review",
-        "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
-        "url": "/power-local-llm/ghosty-notes-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1072,
+    "totalCount": 1073,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -54664,7 +54702,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
