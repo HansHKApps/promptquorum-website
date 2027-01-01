@@ -13,7 +13,7 @@
 // - Install: `npx libre-webui@latest` (Node.js 22.22+, opens at http://localhost:8080) -> 'one-command'; Docker Compose, Helm, desktop installers (client for a server) also documented.
 // - HQ flag: US, from kroonen.ai/legal (Kroonen AI, Inc., Delaware C-corporation, registered address Dover, DE; governing law State of Delaware).
 //   The librewebui.org privacy policy and terms name "Kroonen AI, Inc." but no country.
-// Last upstream update: 2026-12-22 (release v0.47.0 published 2026-12-22, last commit on main 2026-12-22T16:35Z) -> NOT stale.
+// Last upstream update: 2026-12-30 (release v0.48.0, read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -56,11 +56,11 @@ export const app: ToolRecord = {
   compare: { dockerDeploy: true, multiUser: true, ollama: true, customEndpoint: true, fileChat: true, mcp: true, voice: true },
   reviewSlug: 'libre-webui-review',
   pqReview: {
-    date: '2026-12-24',
-    version: '0.47.0',
-    versionSourceUrl: 'https://github.com/libre-webui/libre-webui/releases/tag/v0.47.0',
+    date: '2027-01-01',
+    version: '0.48.0',
+    versionSourceUrl: 'https://github.com/libre-webui/libre-webui/releases/tag/v0.48.0',
   },
-  lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-22', // GitHub API: release v0.47.0 published 2026-12-22; newest commit on main 2026-12-22 (a dev-branch push on 12-23 is not counted)
-  lastUpstreamUpdateSource: 'https://github.com/libre-webui/libre-webui/releases/tag/v0.47.0',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-30', // GitHub API: release v0.48.0 published 2026-12-30, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/libre-webui/libre-webui/releases/tag/v0.48.0',
 }
