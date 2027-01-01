@@ -1,7 +1,7 @@
-// AutoDoc Review: Local AI Meeting Notes That Leave Out Action Items
+// AutoDoc Review: Local Meeting Notes With Screen Replay
 // Slug: autodoc-review
 // Companion to: meetily-review, anarlog-review, macparakeet-review, hovor-review
-// Sources (all read 2026-12-25, no hands-on testing): getautodoc.com (home, FAQ, privacy, terms), the DuetDisplay/AutoDoc GitHub README, PRIVACY.md,
+// Sources (first read 2026-12-25, README, FAQ and releases re-read 2027-01-01, no hands-on testing): getautodoc.com (home, FAQ, privacy, terms), the DuetDisplay/AutoDoc GitHub README, PRIVACY.md,
 // CHANGELOG.md and the v1.3.6 release (published 2026-12-16; assets autodoc-1.3.6.dmg, AutoDoc-1.3.6-arm64-mac.zip, autodoc-1.3.6-setup.exe).
 // No company address or country on the privacy, terms or home pages read, so no HQ flag. The app is free; no currency figures in any block.
 
@@ -10,13 +10,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://getautodoc.com",
     "nugget": {
-      "angle": "action items are left out of the notes",
-      "fact": "The FAQ says action items are currently omitted from generated notes while Next Steps is disabled, and information classified as an action item can also be left out.",
-      "sourceUrl": "https://getautodoc.com/faq",
-      "readDate": "2026-12-25"
+      "angle": "click a note timestamp and replay that moment of the screen recording",
+      "fact": "Per the README, AutoDoc records the screen with meeting audio and clicking a note timestamp jumps to that moment in the video; transcription and notes run on-device.",
+      "sourceUrl": "https://github.com/DuetDisplay/AutoDoc",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -24,11 +24,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "AutoDoc Review: Local AI Meeting Notes That Leave Out Action Items",
-    "seoTitle": "AutoDoc Leaves Out Action Items: Check Before Install",
-    "intro": "AutoDoc is a free, open-source meeting notes app for Mac and Windows from Duet Display, Inc. It records your screen, microphone and system audio and, according to its makers, transcribes and summarizes them with local AI on your own computer. This review reflects the AutoDoc website, its README, privacy policy and the version 1.3.6 release, as read on 25 December 2026; PromptQuorum has not installed or tested AutoDoc.",
-    "metaDescription": "AutoDoc's local AI notes leave out action items for now. It needs about 10 GB for models and Apple Silicon or Windows 10. Privacy and alternatives.",
-    "twitterDescription": "AutoDoc's local AI notes leave out action items for now. It needs about 10 GB for models and Apple Silicon or Windows 10. Privacy and alternatives.",
+    "title": "AutoDoc Review: Local Meeting Notes With Screen Replay",
+    "seoTitle": "AutoDoc Review: Local Meeting Notes With Screen Replay",
+    "intro": "AutoDoc is a free, open-source meeting notes app for Mac and Windows from Duet Display, Inc. It records screen, microphone and system audio and writes transcripts and notes with local AI on your own computer. This review covers setup, requirements, local models, privacy and alternatives, based on version 1.3.6.",
+    "metaDescription": "AutoDoc review: free AGPL-3.0 meeting notes for Mac and Windows. It records the screen so a note’s timestamp replays the moment. Setup, models, privacy.",
+    "twitterDescription": "AutoDoc review: free AGPL-3.0 meeting notes for Mac and Windows. It records the screen so a note’s timestamp replays the moment. Setup, models, privacy.",
     "audience": "People who record video meetings on a Mac or Windows PC and want to know what AutoDoc needs, what it costs, what its notes leave out and which of its privacy claims the sources leave unconfirmed.",
     "readTime": "6 min read",
     "educationalLevel": "Beginner",
@@ -47,11 +47,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc (version 1.3.6, released 16 December 2026) is a free, AGPL-3.0 meeting notes app for Apple Silicon Macs and Windows PCs that runs transcription and notes with local AI on your computer.** **Its own FAQ says action items are currently left out of the generated notes, so check the transcript for follow-ups.**",
+    "leadAnswerBlock": "**AutoDoc is a free, AGPL-3.0 meeting notes app that also records your screen, so you can click a note’s timestamp and replay that moment.** Per its README, transcription, notes and Ask AI (beta) run on your Apple Silicon Mac or Windows PC, with no AutoDoc account or AI API key. Version 1.3.6 was released on 16 December 2026.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does AutoDoc work offline?",
-        "answer": "According to the README, yes after setup: recording, transcription and notes work offline once the models have been downloaded. The first run needs the network for that download, and updates and calendar sync use it too.",
+        "question": "What makes AutoDoc different?",
+        "answer": "AutoDoc records your screen along with the meeting audio, so you can click a timestamp in your notes and replay that moment. Per the README, it works offline for recording, transcription and notes once the models have been downloaded.",
         "bullets": [
           "Runs on Apple Silicon Macs with macOS 14 or later and on 64-bit Windows 10 or later.",
           "Needs 8 GB of RAM at minimum; the project recommends 16 GB or more.",
@@ -67,10 +67,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Before You Install AutoDoc",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "What Is AutoDoc?",
         "anchor": "what-is-autodoc"
       },
@@ -79,8 +75,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up AutoDoc",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Requirements",
         "anchor": "requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
       },
       {
         "label": "Pricing",
@@ -91,16 +95,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Data Flow and Privacy",
         "anchor": "privacy"
       },
       {
         "label": "Who Should Use It",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Competitors and Alternatives",
@@ -143,27 +151,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Setup: the first run downloads local models and runtimes; the README asks for about 10 GB of free space.",
           "Languages: 27 meeting languages on supported hardware; 8 GB computers get English only.",
           "Cost: free; the FAQ says paid team or enterprise tiers may come later.",
-          "Basis: the website, README, privacy policy and release page, read on 25 December 2026, with no hands-on testing."
+          "Replay: a timestamp in the notes jumps to that moment in the recorded screen video."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not installed, run or benchmarked AutoDoc. Notes quality, speed and privacy statements below are the maker's own."
+            "text": "PromptQuorum has not installed or tested AutoDoc. This review relies on the website, README, privacy policy and release page, read on 1 January 2027; statements about quality and privacy are the maker’s own."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Before You Install AutoDoc",
-        "content": "**AutoDoc's notes currently leave out action items, and it records your screen and audio, so read what it omits and what you are responsible for before the first meeting.**",
-        "items": [
-          "What the site does not lead with: per the [FAQ](https://getautodoc.com/faq), action items are currently omitted from generated notes while Next Steps is disabled, and information classified as an action item can also be left out.",
-          "Known limit: per the [README](https://github.com/DuetDisplay/AutoDoc), Intel Macs and Windows on ARM are not supported, and 8 GB computers get English only, the smaller notes model and a longer wait after the meeting.",
-          "Be careful: the [Terms](https://getautodoc.com/terms) make you responsible for the consents needed before recording others, and the README says that without the operating system's key store the encryption key is kept locally without OS protection.",
-          "Alternatives: [Meetily](/power-local-llm/meetily-review), [Anarlog](/power-local-llm/anarlog-review) or [MacParakeet](/power-local-llm/macparakeet-review).",
-          "What this page adds: requirements per platform, the models the README names and a comparison with other local meeting tools."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested AutoDoc."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -205,7 +200,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "Version reviewed: 1.3.6, published on 16 December 2026 per the GitHub release page, the latest upstream release at the time of checking. The app downloads its models on first start. PromptQuorum did not download the installers; the sources read do not say whether they are code-signed."
+        "note": "Version reviewed: 1.3.6, published on 16 December 2026 per the GitHub release page. The app downloads its models on first start."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "How to Set Up AutoDoc",
+        "content": [
+          "**Download the installer from the GitHub release page, grant capture permissions and wait for the one-time model download.**"
+        ],
+        "numberedItems": [
+          "On the [latest release](https://github.com/DuetDisplay/AutoDoc/releases/latest), download the macOS .dmg (Apple Silicon) or the Windows .exe.",
+          "On Mac, drag AutoDoc to Applications; on Windows, run the installer.",
+          "Open it and grant screen, microphone and system audio permissions.",
+          "Let it download the local models (about 10 GB, one time).",
+          "Optionally connect a calendar and set auto-record for events."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -252,6 +261,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Intel Macs and Windows on ARM are not supported. Ask AI (beta) appears only on computers that run the qwen3:4b-instruct notes model with GPU acceleration; 8 GB computers use the smaller llama3.2:3b model. Source: README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "content": [
+          "**AutoDoc downloads and manages its own local models, including a separate Ollama instance.**"
+        ],
+        "items": [
+          "English transcription: MLX Whisper distil-large-v3 on Mac, Parakeet TDT 0.6B v3 on Windows; other languages use Canary or Whisper large-v3-turbo.",
+          "Notes: `qwen3:4b-instruct` by default, `llama3.2:3b` on lower-spec computers.",
+          "Ask AI search uses `qwen3-embedding:0.6b`.",
+          "The [FAQ](https://getautodoc.com/faq) says this Ollama instance is separate from any Ollama you installed yourself."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "Pricing",
@@ -282,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**Every item below comes from the AutoDoc website, README or changelog; none has been tested.**"
+          "**These features come from the AutoDoc website, README and changelog.**"
         ],
         "items": [
           "**Capture.** Screen, microphone and system audio are recorded as separate streams; AutoDoc labels the microphone Me and the combined system audio Them and does not identify individual remote participants.",
@@ -291,6 +313,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Replay and search.** Click a note's timestamp to replay that moment; full-text search covers every transcript and note.",
           "**Ask AI (beta).** Questions across your meetings are answered on the computer, with qwen3:4b-instruct and a qwen3-embedding:0.6b search index.",
           "**Export.** Copy notes as plain text or export them to PDF, Word or Markdown; the README says to review generated notes before relying on them."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "Start recording when AutoDoc offers to as a Zoom, Meet, Teams, Webex or Slack meeting begins.",
+          "Click a note’s timestamp to check what was said and shown.",
+          "Ask AI (beta) about what was decided across past meetings.",
+          "Export notes to PDF, Word or Markdown, or copy them as plain text."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "Expecting action items in the notes. They are currently omitted ([FAQ](https://getautodoc.com/faq)).",
+          "Recording without consent. The Terms make you responsible for it.",
+          "Installing on an Intel Mac or Windows on Arm; neither is supported.",
+          "Expecting other languages on an 8 GB computer; it processes meetings in English only.",
+          "Expecting names for each remote speaker; system audio is labelled Them."
         ]
       },
       "privacy": {
@@ -303,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are the maker's statements; PromptQuorum has not audited the code or the network traffic. The Terms put the consents for recording others on you and say transcripts and AI notes may be inaccurate."
+            "text": "The [Terms](https://getautodoc.com/terms) make you responsible for the consents needed before recording others and say transcripts and AI notes may be inaccurate. Without the system key store, the encryption key is kept locally without OS protection."
           }
         ]
       },
@@ -314,16 +357,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**People in many video meetings on a recent Mac or Windows PC** who want notes and a replayable recording kept on their own machine.",
           "**Teams that do not want meeting audio sent to a cloud service** and can accept a download of about 10 GB.",
           "**Readers who prefer open-source software** under AGPL-3.0, where the code can be inspected."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Note quality.** PromptQuorum recorded no meetings, so summary quality and the Me and Them labels are the maker's claims.",
-          "**Action items.** The FAQ says they are omitted for now; the sources read give no date for their return.",
-          "**Offline use.** PromptQuorum did not test AutoDoc with the network off or inspect its traffic.",
-          "**Installer and maker.** No statement on code signing was found, and the pages read give no company address or country."
         ]
       },
       "vsAlternatives": {
@@ -393,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "AutoDoc is a free, AGPL-3.0 meeting notes app that, per its README, keeps recording, transcription, notes and Ask AI on your Mac or Windows PC and needs no account or API key. It is updated regularly and documents its models and requirements openly. Against that, the FAQ says action items are currently left out of the notes, the first setup downloads about 10 GB, 8 GB computers get English only, the pages read name no company address or country, and PromptQuorum tested none of it. It suits people who want local AI meeting notes and will check the transcript for follow-ups; anyone who needs action items in the notes today can compare [Meetily](/power-local-llm/meetily-review) or [Anarlog](/power-local-llm/anarlog-review)."
+        "content": "AutoDoc is worth it if you want free, open-source meeting notes with screen replay that stay on your own Mac or Windows PC. Before you rely on it: action items are currently left out of the notes, per the [FAQ](https://getautodoc.com/faq), so check the transcript for follow-ups."
       },
       "sources": {
         "id": "sources",
@@ -420,8 +453,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "AutoDoc Review: Local AI Meeting Notes That Leave Out Action Items",
-      "description": "AutoDoc review: a free, open-source meeting notes app for Mac and Windows with local AI. Requirements, privacy, action-item limit and what the sources leave unconfirmed.",
+      "headline": "AutoDoc Review: Local Meeting Notes With Screen Replay",
+      "description": "AutoDoc review: free AGPL-3.0 meeting notes for Mac and Windows. It records the screen so a note’s timestamp replays the moment. Setup, models, privacy.",
       "url": "https://www.promptquorum.com/power-local-llm/autodoc-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -486,18 +519,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "AutoDoc-Rezension: Lokale KI-Meeting-Notizen ohne Aufgabenpunkte",
-    "seoTitle": "AutoDoc lässt Aufgabenpunkte weg: Was Sie vorab prüfen",
-    "intro": "AutoDoc ist eine kostenlose Open-Source-App für Meeting-Notizen unter Mac und Windows von Duet Display, Inc. Sie nimmt Bildschirm, Mikrofon und Systemton auf und transkribiert und fasst sie laut den Entwicklern mit lokaler KI auf dem eigenen Rechner zusammen. Diese Rezension gibt Website, README, Datenschutzerklärung und das Release 1.3.6 wieder, gelesen am 25. Dezember 2026; PromptQuorum hat AutoDoc weder installiert noch getestet.",
-    "metaDescription": "AutoDocs lokale KI-Notizen lassen Aufgabenpunkte derzeit weg. Rund 10 GB für Modelle, Apple Silicon oder Windows 10. Datenschutz und Alternativen.",
-    "twitterDescription": "AutoDocs lokale KI-Notizen lassen Aufgabenpunkte derzeit weg. Rund 10 GB für Modelle, Apple Silicon oder Windows 10. Datenschutz und Alternativen.",
+    "title": "AutoDoc Review: Lokale Meeting-Notizen mit Replay",
+    "seoTitle": "AutoDoc Review: Lokale Meeting-Notizen mit Replay",
+    "intro": "AutoDoc ist eine kostenlose Open-Source-App für Meeting-Notizen unter Mac und Windows von Duet Display, Inc. Sie nimmt Bildschirm, Mikrofon und Systemton auf und erstellt Transkripte und Notizen mit lokaler KI auf dem eigenen Rechner. Diese Review behandelt Einrichtung, Anforderungen, lokale Modelle, Datenschutz und Alternativen, Stand Version 1.3.6.",
+    "metaDescription": "AutoDoc Review: kostenlose AGPL-3.0-App für Meeting-Notizen auf Mac und Windows. Ein Zeitstempel spielt den Moment ab. Einrichtung, Modelle, Datenschutz.",
+    "twitterDescription": "AutoDoc Review: kostenlose AGPL-3.0-App für Meeting-Notizen auf Mac und Windows. Ein Zeitstempel spielt den Moment ab. Einrichtung, Modelle, Datenschutz.",
     "audience": "Menschen, die Videomeetings auf einem Mac oder Windows-PC aufnehmen und wissen möchten, was AutoDoc benötigt, was es kostet, was die Notizen auslassen und welche Datenschutzangaben die Quellen unbestätigt lassen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -516,11 +549,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc (Version 1.3.6, veröffentlicht am 16. Dezember 2026) ist eine kostenlose Meeting-Notizen-App unter AGPL-3.0 für Macs mit Apple Silicon und Windows-PCs, die Transkription und Notizen mit lokaler KI auf Ihrem Rechner erzeugt.** **Laut eigener FAQ fehlen in den erzeugten Notizen derzeit Aufgabenpunkte (Action Items); prüfen Sie das Transkript auf Folgeaufgaben.**",
+    "leadAnswerBlock": "**AutoDoc ist eine kostenlose AGPL-3.0-App für Meeting-Notizen, die auch Ihren Bildschirm aufnimmt: Ein Klick auf den Zeitstempel einer Notiz spielt den Moment ab.** Laut README laufen Transkription, Notizen und Ask AI (Beta) auf Ihrem Mac mit Apple Silicon oder Windows-PC, ohne AutoDoc-Konto oder KI-API-Schlüssel. Version 1.3.6 erschien am 16. Dezember 2026.",
     "quickAnswerTop": {
       "de": {
-        "question": "Funktioniert AutoDoc offline?",
-        "answer": "Laut README ja, nach der Einrichtung: Aufnahme, Transkription und Notizen laufen offline, sobald die Modelle geladen sind. Der erste Start braucht dafür das Netz, ebenso Updates und der Kalenderabgleich.",
+        "question": "Was macht AutoDoc besonders?",
+        "answer": "AutoDoc nimmt neben dem Meeting-Ton den Bildschirm auf, sodass ein Zeitstempel in den Notizen den Moment abspielt. Laut README funktionieren Aufnahme, Transkription und Notizen nach dem Modell-Download offline.",
         "bullets": [
           "Läuft auf Macs mit Apple Silicon ab macOS 14 und auf 64-Bit-Windows ab Version 10.",
           "Benötigt mindestens 8 GB RAM; das Projekt empfiehlt 16 GB oder mehr.",
@@ -536,10 +569,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Bevor Sie AutoDoc installieren",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Was ist AutoDoc?",
         "anchor": "what-is-autodoc"
       },
@@ -548,8 +577,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "AutoDoc einrichten",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Anforderungen",
         "anchor": "requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
       },
       {
         "label": "Preise",
@@ -560,16 +597,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Datenfluss und Datenschutz",
         "anchor": "privacy"
       },
       {
         "label": "Für wen sich die App eignet",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Was wir nicht überprüfen konnten",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Wettbewerber und Alternativen",
@@ -612,27 +653,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Einrichtung: Beim ersten Start lädt die App lokale Modelle und Laufzeiten; die README nennt rund 10 GB freien Speicher.",
           "Sprachen: 27 Meeting-Sprachen auf unterstützter Hardware; Rechner mit 8 GB bieten nur Englisch.",
           "Kosten: kostenlos; laut FAQ können später kostenpflichtige Team- oder Enterprise-Stufen folgen.",
-          "Grundlage: Website, README, Datenschutzerklärung und Release-Seite, gelesen am 25. Dezember 2026, ohne eigenen Praxistest."
+          "Replay: Ein Zeitstempel in den Notizen springt zu diesem Moment im Bildschirmvideo."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat AutoDoc weder installiert noch ausgeführt oder gemessen. Aussagen zu Notizqualität, Geschwindigkeit und Datenschutz unten sind die des Herstellers."
+            "text": "PromptQuorum hat AutoDoc nicht installiert oder getestet. Grundlage sind Website, README, Datenschutzerklärung und Release-Seite, gelesen am 1. Januar 2027; Aussagen zu Qualität und Datenschutz stammen vom Hersteller."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Bevor Sie AutoDoc installieren",
-        "content": "**Die Notizen von AutoDoc lassen derzeit Aufgabenpunkte weg, und die App zeichnet Bildschirm und Ton auf. Lesen Sie daher vor dem ersten Meeting, was fehlt und wofür Sie verantwortlich sind.**",
-        "items": [
-          "Was die Website nicht vorn nennt: Laut [FAQ](https://getautodoc.com/faq) fehlen Aufgabenpunkte in den erzeugten Notizen, solange „Next Steps“ deaktiviert ist; auch als Aufgabe eingestufte Informationen können fehlen.",
-          "Bekannte Grenze: Laut [README](https://github.com/DuetDisplay/AutoDoc) werden Intel-Macs und Windows auf ARM nicht unterstützt, und Rechner mit 8 GB bekommen nur Englisch, das kleinere Notizmodell und eine längere Wartezeit nach dem Meeting.",
-          "Vorsicht: Die [Nutzungsbedingungen](https://getautodoc.com/terms) machen Sie für die nötigen Einwilligungen zum Aufzeichnen anderer verantwortlich, und laut README liegt der Schlüssel ohne den Schlüsselspeicher des Betriebssystems lokal ohne OS-Schutz.",
-          "Alternativen: [Meetily](/de/power-local-llm/meetily-review), [Anarlog](/de/power-local-llm/anarlog-review) oder [MacParakeet](/de/power-local-llm/macparakeet-review).",
-          "Was diese Seite ergänzt: Anforderungen je Plattform, die in der README genannten Modelle und einen Vergleich mit anderen lokalen Meeting-Werkzeugen."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat AutoDoc nicht installiert oder getestet."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -674,7 +702,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezugsquelle": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "Geprüfte Version: 1.3.6, laut GitHub-Release-Seite am 16. Dezember 2026 veröffentlicht und zum Prüfzeitpunkt das neueste Upstream-Release. Die App lädt ihre Modelle beim ersten Start. PromptQuorum hat die Installer nicht heruntergeladen; die gelesenen Quellen sagen nicht, ob sie code-signiert sind."
+        "note": "Geprüfte Version: 1.3.6, laut GitHub-Release-Seite am 16. Dezember 2026 veröffentlicht. Die App lädt ihre Modelle beim ersten Start."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "AutoDoc einrichten",
+        "content": [
+          "**Installer von der GitHub-Release-Seite laden, Aufnahmerechte erteilen und den einmaligen Modell-Download abwarten.**"
+        ],
+        "numberedItems": [
+          "Beim [neuesten Release](https://github.com/DuetDisplay/AutoDoc/releases/latest) die macOS-.dmg (Apple Silicon) oder die Windows-.exe laden.",
+          "Auf dem Mac AutoDoc in Programme ziehen, unter Windows den Installer ausführen.",
+          "Öffnen und Rechte für Bildschirm, Mikrofon und Systemton erteilen.",
+          "Lokale Modelle laden lassen (etwa 10 GB, einmalig).",
+          "Optional einen Kalender verbinden und Auto-Aufnahme für Termine festlegen."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -721,6 +763,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Intel-Macs und Windows auf ARM werden nicht unterstützt. Ask AI (Beta) erscheint nur auf Rechnern, die das Notizmodell qwen3:4b-instruct mit GPU-Beschleunigung ausführen; Rechner mit 8 GB nutzen das kleinere llama3.2:3b. Quelle: README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "content": [
+          "**AutoDoc lädt und verwaltet eigene lokale Modelle samt eigener Ollama-Instanz.**"
+        ],
+        "items": [
+          "Englische Transkription: MLX Whisper distil-large-v3 auf dem Mac, Parakeet TDT 0.6B v3 unter Windows; andere Sprachen nutzen Canary oder Whisper large-v3-turbo.",
+          "Notizen: standardmäßig `qwen3:4b-instruct`, auf schwächeren Rechnern `llama3.2:3b`.",
+          "Die Suche von Ask AI nutzt `qwen3-embedding:0.6b`.",
+          "Laut [FAQ](https://getautodoc.com/faq) ist diese Ollama-Instanz von Ihrer selbst installierten getrennt."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "Preise",
@@ -751,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
         "content": [
-          "**Jeder Punkt unten stammt aus Website, README oder Changelog von AutoDoc; keiner wurde getestet.**"
+          "**Diese Funktionen stammen von der AutoDoc-Website, der README und dem Changelog.**"
         ],
         "items": [
           "**Aufnahme.** Bildschirm, Mikrofon und Systemton werden als getrennte Spuren aufgezeichnet; AutoDoc kennzeichnet das Mikrofon als „Me“ und den gemischten Systemton als „Them“ und erkennt keine einzelnen Gesprächspartner.",
@@ -760,6 +815,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Wiedergabe und Suche.** Ein Klick auf den Zeitstempel einer Notiz spielt diese Stelle ab; die Volltextsuche deckt alle Transkripte und Notizen ab.",
           "**Ask AI (Beta).** Fragen über alle Meetings werden auf dem Rechner beantwortet, mit qwen3:4b-instruct und einem Suchindex aus qwen3-embedding:0.6b.",
           "**Export.** Notizen lassen sich als Text kopieren oder als PDF, Word oder Markdown exportieren; laut README sollten erzeugte Notizen vor der Nutzung geprüft werden."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "Aufnahme starten, wenn AutoDoc sie beim Beginn eines Zoom-, Meet-, Teams-, Webex- oder Slack-Meetings anbietet.",
+          "Per Zeitstempel nachsehen, was gesagt und gezeigt wurde.",
+          "Mit Ask AI (Beta) über frühere Meetings nach Entscheidungen fragen.",
+          "Notizen als PDF, Word oder Markdown exportieren oder als Text kopieren."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "Aufgaben in den Notizen erwarten. Sie fehlen derzeit ([FAQ](https://getautodoc.com/faq)).",
+          "Ohne Einwilligung aufnehmen. Laut Bedingungen sind Sie dafür verantwortlich.",
+          "Auf Intel-Macs oder Windows on Arm installieren; beides wird nicht unterstützt.",
+          "Auf 8-GB-Rechnern andere Sprachen erwarten; dort wird nur Englisch verarbeitet.",
+          "Namen für jeden entfernten Sprecher erwarten; der Systemton heißt „Them“."
         ]
       },
       "privacy": {
@@ -772,7 +848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Dies sind Aussagen des Herstellers; PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft. Die Bedingungen legen die Einwilligungen für Aufnahmen anderer in Ihre Verantwortung und nennen Transkripte und KI-Notizen möglicherweise ungenau."
+            "text": "Die [Nutzungsbedingungen](https://getautodoc.com/terms) machen Sie für die Einwilligungen vor Aufnahmen verantwortlich und sagen, Transkripte und KI-Notizen könnten ungenau sein. Ohne Schlüsselspeicher des Systems wird der Schlüssel lokal ohne Betriebssystemschutz abgelegt."
           }
         ]
       },
@@ -783,16 +859,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Menschen mit vielen Videomeetings auf einem aktuellen Mac oder Windows-PC,** die Notizen und eine abspielbare Aufnahme auf dem eigenen Rechner behalten möchten.",
           "**Teams, die Meeting-Audio nicht an einen Cloud-Dienst senden wollen** und einen Download von rund 10 GB akzeptieren.",
           "**Leserinnen und Leser, die Open-Source-Software bevorzugen:** AGPL-3.0, der Code ist einsehbar."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht überprüfen konnten",
-        "items": [
-          "**Notizqualität.** PromptQuorum hat keine Meetings aufgezeichnet; Zusammenfassungsqualität und die Zuordnung „Me“ und „Them“ sind Angaben des Herstellers.",
-          "**Aufgabenpunkte.** Laut FAQ fehlen sie vorerst; die gelesenen Quellen nennen kein Datum für ihre Rückkehr.",
-          "**Offline-Betrieb.** PromptQuorum hat AutoDoc nicht ohne Netz getestet und den Datenverkehr nicht geprüft.",
-          "**Installer und Hersteller.** Eine Aussage zur Code-Signatur fand sich nicht, und die gelesenen Seiten nennen weder Firmenadresse noch Land."
         ]
       },
       "vsAlternatives": {
@@ -862,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "AutoDoc ist eine kostenlose Meeting-Notizen-App unter AGPL-3.0, die laut README Aufnahme, Transkription, Notizen und Ask AI auf Ihrem Mac oder Windows-PC hält und weder Konto noch API-Schlüssel braucht. Sie wird regelmäßig aktualisiert und beschreibt Modelle und Anforderungen offen. Dagegen fehlen laut FAQ derzeit Aufgabenpunkte in den Notizen, die erste Einrichtung lädt rund 10 GB, Rechner mit 8 GB bekommen nur Englisch, die gelesenen Seiten nennen weder Firmenadresse noch Land, und PromptQuorum hat nichts davon getestet. Sie eignet sich für Menschen, die lokale KI-Meeting-Notizen wollen und das Transkript auf Folgeaufgaben prüfen; wer Aufgabenpunkte schon heute in den Notizen braucht, kann [Meetily](/de/power-local-llm/meetily-review) oder [Anarlog](/de/power-local-llm/anarlog-review) vergleichen."
+        "content": "AutoDoc lohnt sich, wenn Sie kostenlose Open-Source-Notizen mit Bildschirm-Replay wollen, die auf Ihrem Mac oder Windows-PC bleiben. Vorher bedenken: Laut [FAQ](https://getautodoc.com/faq) fehlen Aufgaben (Action Items) derzeit in den Notizen; prüfen Sie dafür das Transkript."
       },
       "sources": {
         "id": "sources",
@@ -887,18 +953,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Reseña de AutoDoc: notas de reuniones con IA local que omiten las tareas",
-    "seoTitle": "AutoDoc omite las tareas en las notas: qué revisar antes",
-    "intro": "AutoDoc es una app gratuita y de código abierto para notas de reuniones en Mac y Windows, de Duet Display, Inc. Graba la pantalla, el micrófono y el audio del sistema y, según sus creadores, los transcribe y resume con IA local en tu propio equipo. Esta reseña refleja el sitio web, el README, la política de privacidad y la versión 1.3.6, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado AutoDoc.",
-    "metaDescription": "Las notas con IA local de AutoDoc omiten por ahora las tareas. Necesita 10 GB para modelos y Apple Silicon o Windows 10. Privacidad y alternativas.",
-    "twitterDescription": "Las notas con IA local de AutoDoc omiten por ahora las tareas. Necesita 10 GB para modelos y Apple Silicon o Windows 10. Privacidad y alternativas.",
+    "title": "AutoDoc Review: notas de reunión locales con repetición",
+    "seoTitle": "AutoDoc Review: notas de reunión locales con repetición",
+    "intro": "AutoDoc es una app gratuita y de código abierto de notas de reuniones para Mac y Windows, de Duet Display, Inc. Graba pantalla, micrófono y audio del sistema y crea transcripciones y notas con IA local. Esta reseña cubre instalación, requisitos, modelos locales, privacidad y alternativas, según la versión 1.3.6.",
+    "metaDescription": "AutoDoc Review: notas de reunión gratuitas (AGPL-3.0) en Mac y Windows. La marca de tiempo repite el momento grabado. Instalación, modelos y privacidad.",
+    "twitterDescription": "AutoDoc Review: notas de reunión gratuitas (AGPL-3.0) en Mac y Windows. La marca de tiempo repite el momento grabado. Instalación, modelos y privacidad.",
     "audience": "Personas que graban videorreuniones en un Mac o un PC con Windows y quieren saber qué necesita AutoDoc, cuánto cuesta, qué dejan fuera sus notas y qué afirmaciones de privacidad las fuentes no confirman.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Beginner",
@@ -917,11 +983,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc (versión 1.3.6, publicada el 16 de diciembre de 2026) es una app gratuita de notas de reuniones con licencia AGPL-3.0 para Mac con Apple Silicon y PC con Windows que hace la transcripción y las notas con IA local en tu equipo.** **Su propia FAQ dice que las notas generadas dejan fuera por ahora las tareas (action items), así que revisa la transcripción para ver qué queda pendiente.**",
+    "leadAnswerBlock": "**AutoDoc es una app gratuita (AGPL-3.0) de notas de reuniones que también graba la pantalla: haz clic en la marca de tiempo de una nota y repite ese momento.** Según su README, la transcripción, las notas y Ask AI (beta) se ejecutan en tu Mac con Apple Silicon o PC con Windows, sin cuenta ni clave de API. La versión 1.3.6 salió el 16 de diciembre de 2026.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿AutoDoc funciona sin conexión?",
-        "answer": "Según el README, sí, tras la configuración: la grabación, la transcripción y las notas funcionan sin conexión una vez descargados los modelos. El primer arranque necesita la red para esa descarga, y también las actualizaciones y la sincronización del calendario.",
+        "question": "¿Qué hace especial a AutoDoc?",
+        "answer": "AutoDoc graba la pantalla junto con el audio, así una marca de tiempo en las notas repite ese momento. Según el README, grabación, transcripción y notas funcionan sin conexión tras descargar los modelos.",
         "bullets": [
           "Funciona en Mac con Apple Silicon y macOS 14 o posterior, y en Windows 10 o posterior de 64 bits.",
           "Necesita 8 GB de RAM como mínimo; el proyecto recomienda 16 GB o más.",
@@ -937,10 +1003,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Antes de instalar AutoDoc",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "¿Qué es AutoDoc?",
         "anchor": "what-is-autodoc"
       },
@@ -949,8 +1011,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar AutoDoc",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Modelos locales",
+        "anchor": "local-models"
       },
       {
         "label": "Precios",
@@ -961,16 +1031,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Flujo de datos y privacidad",
         "anchor": "privacy"
       },
       {
         "label": "Para quién es",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Competidores y alternativas",
@@ -1013,27 +1087,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Configuración: el primer arranque descarga modelos y entornos locales; el README pide unos 10 GB libres.",
           "Idiomas: 27 idiomas de reunión en hardware compatible; los equipos de 8 GB solo ofrecen inglés.",
           "Coste: gratis; la FAQ dice que más adelante pueden llegar planes de pago para equipos o empresas.",
-          "Base: el sitio web, el README, la política de privacidad y la página de la versión, leídos el 25 de diciembre de 2026, sin pruebas propias."
+          "Repetición: una marca de tiempo en las notas salta a ese momento del vídeo de pantalla."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha instalado, ejecutado ni medido AutoDoc. Las afirmaciones sobre calidad de las notas, velocidad y privacidad son del propio creador."
+            "text": "PromptQuorum no ha instalado ni probado AutoDoc. Esta reseña se basa en el sitio web, el README, la política de privacidad y la página de versiones, leídos el 1 de enero de 2027; lo dicho sobre calidad y privacidad es del fabricante."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Antes de instalar AutoDoc",
-        "content": "**Las notas de AutoDoc dejan fuera por ahora las tareas y la app graba tu pantalla y tu audio, así que revisa qué omite y de qué eres responsable antes de la primera reunión.**",
-        "items": [
-          "Lo que el sitio no destaca: según la [FAQ](https://getautodoc.com/faq), las tareas se omiten de las notas generadas mientras Next Steps esté desactivado, y la información clasificada como tarea también puede quedar fuera.",
-          "Límite conocido: según el [README](https://github.com/DuetDisplay/AutoDoc), no se admiten Mac con Intel ni Windows en ARM, y los equipos de 8 GB reciben solo inglés, el modelo de notas más pequeño y una espera mayor tras la reunión.",
-          "Cuidado: los [Términos](https://getautodoc.com/terms) te hacen responsable de los consentimientos necesarios para grabar a otras personas, y según el README, sin el almacén de claves del sistema la clave de cifrado se guarda localmente sin protección del sistema.",
-          "Alternativas: [Meetily](/es/power-local-llm/meetily-review), [Anarlog](/es/power-local-llm/anarlog-review) o [MacParakeet](/es/power-local-llm/macparakeet-review).",
-          "Lo que añade esta página: los requisitos por plataforma, los modelos que cita el README y una comparación con otras herramientas locales para reuniones."
-        ],
-        "note": "Consultado el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado AutoDoc."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -1075,7 +1136,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirlo": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "Versión revisada: 1.3.6, publicada el 16 de diciembre de 2026 según la página de versiones de GitHub, la más reciente del proyecto en el momento de la consulta. La app descarga sus modelos en el primer arranque. PromptQuorum no descargó los instaladores; las fuentes leídas no dicen si están firmados."
+        "note": "Versión revisada: 1.3.6, publicada el 16 de diciembre de 2026 según la página de versiones de GitHub. La app descarga sus modelos en el primer arranque."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Cómo instalar AutoDoc",
+        "content": [
+          "**Descarga el instalador desde la página de versiones, concede permisos y espera la descarga única de modelos.**"
+        ],
+        "numberedItems": [
+          "En la [última versión](https://github.com/DuetDisplay/AutoDoc/releases/latest), descarga el .dmg (Apple Silicon) o el .exe de Windows.",
+          "En Mac, arrastra AutoDoc a Aplicaciones; en Windows, ejecuta el instalador.",
+          "Ábrelo y concede permisos de pantalla, micrófono y audio del sistema.",
+          "Deja que descargue los modelos locales (unos 10 GB, una vez).",
+          "Si quieres, conecta un calendario y activa la grabación automática."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1122,6 +1197,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "No se admiten Mac con Intel ni Windows en ARM. Ask AI (beta) solo aparece en equipos que ejecutan el modelo de notas qwen3:4b-instruct con aceleración por GPU; los equipos de 8 GB usan el modelo más pequeño llama3.2:3b. Fuente: README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales",
+        "content": [
+          "**AutoDoc descarga y gestiona sus modelos, con su propia instancia de Ollama.**"
+        ],
+        "items": [
+          "Transcripción en inglés: MLX Whisper distil-large-v3 en Mac, Parakeet TDT 0.6B v3 en Windows; otros idiomas usan Canary o Whisper large-v3-turbo.",
+          "Notas: `qwen3:4b-instruct` por defecto, `llama3.2:3b` en equipos modestos.",
+          "La búsqueda de Ask AI usa `qwen3-embedding:0.6b`.",
+          "Según la [FAQ](https://getautodoc.com/faq), esta instancia de Ollama es independiente de la tuya."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "Precios",
@@ -1152,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Cada punto de abajo procede del sitio web, el README o el registro de cambios de AutoDoc; ninguno se ha probado.**"
+          "**Estas funciones proceden del sitio de AutoDoc, el README y el registro de cambios.**"
         ],
         "items": [
           "**Captura.** La pantalla, el micrófono y el audio del sistema se graban como pistas separadas; AutoDoc etiqueta el micrófono como Me y el audio del sistema combinado como Them, y no identifica a cada participante remoto.",
@@ -1161,6 +1249,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Reproducción y búsqueda.** Al hacer clic en la marca de tiempo de una nota se reproduce ese momento; la búsqueda de texto completo abarca todas las transcripciones y notas.",
           "**Ask AI (beta).** Las preguntas sobre tus reuniones se responden en el equipo, con qwen3:4b-instruct y un índice de búsqueda con qwen3-embedding:0.6b.",
           "**Exportación.** Las notas se copian como texto sin formato o se exportan a PDF, Word o Markdown; el README dice que conviene revisar las notas generadas antes de fiarse de ellas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "Grabar cuando AutoDoc lo ofrece al empezar una reunión de Zoom, Meet, Teams, Webex o Slack.",
+          "Pulsar una marca de tiempo para comprobar lo dicho y mostrado.",
+          "Preguntar a Ask AI (beta) qué se decidió en reuniones pasadas.",
+          "Exportar a PDF, Word o Markdown, o copiar como texto."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "items": [
+          "Esperar tareas pendientes en las notas. Por ahora no aparecen ([FAQ](https://getautodoc.com/faq)).",
+          "Grabar sin consentimiento: los términos te hacen responsable.",
+          "Instalarlo en un Mac Intel o Windows on Arm, no compatibles.",
+          "Esperar otros idiomas con 8 GB: solo procesa inglés.",
+          "Esperar el nombre de cada participante remoto: el audio del sistema se etiqueta «Them»."
         ]
       },
       "privacy": {
@@ -1173,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del creador; PromptQuorum no ha auditado el código ni el tráfico de red. Los Términos ponen en tus manos los consentimientos para grabar a otras personas y dicen que las transcripciones y las notas con IA pueden ser inexactas."
+            "text": "Los [términos](https://getautodoc.com/terms) te hacen responsable de los consentimientos antes de grabar a otros y dicen que las transcripciones y notas pueden ser inexactas. Sin el almacén de claves del sistema, la clave se guarda localmente sin protección del sistema."
           }
         ]
       },
@@ -1184,16 +1293,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Personas con muchas videorreuniones en un Mac o un PC con Windows recientes** que quieren conservar notas y una grabación reproducible en su propio equipo.",
           "**Equipos que no quieren enviar el audio de sus reuniones a un servicio en la nube** y pueden aceptar una descarga de unos 10 GB.",
           "**Quien prefiere software de código abierto** con licencia AGPL-3.0, cuyo código se puede inspeccionar."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Calidad de las notas.** PromptQuorum no grabó reuniones, así que la calidad de los resúmenes y las etiquetas Me y Them son afirmaciones del creador.",
-          "**Tareas.** La FAQ dice que se omiten por ahora; las fuentes leídas no dan fecha para su regreso.",
-          "**Uso sin conexión.** PromptQuorum no probó AutoDoc sin red ni inspeccionó su tráfico.",
-          "**Instalador y creador.** No se encontró ninguna declaración sobre la firma del código, y las páginas leídas no dan dirección de empresa ni país."
         ]
       },
       "vsAlternatives": {
@@ -1263,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "AutoDoc es una app gratuita de notas de reuniones con licencia AGPL-3.0 que, según su README, mantiene la grabación, la transcripción, las notas y Ask AI en tu Mac o tu PC con Windows y no necesita cuenta ni clave de API. Se actualiza con regularidad y documenta con claridad sus modelos y requisitos. En contra, la FAQ dice que las notas dejan fuera por ahora las tareas, la primera configuración descarga unos 10 GB, los equipos de 8 GB solo ofrecen inglés, las páginas leídas no dan dirección de empresa ni país, y PromptQuorum no probó nada de esto. Encaja con quien quiere notas de reuniones con IA local y revisará la transcripción para ver qué queda pendiente; quien necesite tareas en las notas hoy puede comparar [Meetily](/es/power-local-llm/meetily-review) o [Anarlog](/es/power-local-llm/anarlog-review)."
+        "content": "AutoDoc merece la pena si quieres notas de reunión gratuitas y de código abierto, con repetición de pantalla, que se queden en tu Mac o PC. Antes de confiar: según la [FAQ](https://getautodoc.com/faq), las tareas pendientes no aparecen por ahora en las notas; revisa la transcripción."
       },
       "sources": {
         "id": "sources",
@@ -1288,18 +1387,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Test d’AutoDoc : notes de réunion avec IA locale, sans les tâches à faire",
-    "seoTitle": "AutoDoc omet les tâches à faire : à vérifier avant",
-    "intro": "AutoDoc est une application gratuite et open source de notes de réunion pour Mac et Windows, éditée par Duet Display, Inc. Elle enregistre l’écran, le micro et le son du système et, selon ses auteurs, les transcrit et les résume avec une IA locale sur votre propre ordinateur. Ce test reflète le site web, le README, la politique de confidentialité et la version 1.3.6, consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé AutoDoc.",
-    "metaDescription": "Les notes IA locales d’AutoDoc omettent les tâches à faire. Prévoyez 10 Go de modèles, Apple Silicon ou Windows 10. Confidentialité, alternatives.",
-    "twitterDescription": "Les notes IA locales d’AutoDoc omettent les tâches à faire. Prévoyez 10 Go de modèles, Apple Silicon ou Windows 10. Confidentialité, alternatives.",
+    "title": "AutoDoc Review : notes de réunion locales avec replay",
+    "seoTitle": "AutoDoc Review : notes de réunion locales avec replay",
+    "intro": "AutoDoc est une application open source gratuite de notes de réunion pour Mac et Windows, éditée par Duet Display, Inc. Elle enregistre écran, micro et son système et produit transcriptions et notes avec une IA locale. Cet avis couvre l’installation, les exigences, les modèles locaux, la confidentialité et les alternatives, d’après la version 1.3.6.",
+    "metaDescription": "AutoDoc Review : notes de réunion gratuites (AGPL-3.0) sur Mac et Windows. L’horodatage rejoue le moment filmé. Installation, modèles, confidentialité.",
+    "twitterDescription": "AutoDoc Review : notes de réunion gratuites (AGPL-3.0) sur Mac et Windows. L’horodatage rejoue le moment filmé. Installation, modèles, confidentialité.",
     "audience": "Les personnes qui enregistrent des visioconférences sur un Mac ou un PC Windows et veulent savoir ce qu’exige AutoDoc, son prix, ce que ses notes omettent et quelles affirmations de confidentialité les sources laissent non confirmées.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Beginner",
@@ -1318,11 +1417,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc (version 1.3.6, publiée le 16 décembre 2026) est une application gratuite de notes de réunion sous licence AGPL-3.0 pour les Mac Apple Silicon et les PC Windows, qui exécute transcription et notes avec une IA locale sur votre ordinateur.** **Sa propre FAQ indique que les tâches à faire (action items) sont actuellement omises des notes générées ; vérifiez donc la transcription pour les suites à donner.**",
+    "leadAnswerBlock": "**AutoDoc est une application gratuite (AGPL-3.0) de notes de réunion qui filme aussi l’écran : cliquez sur l’horodatage d’une note pour revoir le moment.** Selon son README, transcription, notes et Ask AI (bêta) tournent sur votre Mac Apple Silicon ou PC Windows, sans compte AutoDoc ni clé d’API. La version 1.3.6 est sortie le 16 décembre 2026.",
     "quickAnswerTop": {
       "fr": {
-        "question": "AutoDoc fonctionne-t-il hors ligne ?",
-        "answer": "Selon le README, oui après la configuration : enregistrement, transcription et notes fonctionnent hors ligne une fois les modèles téléchargés. Le premier lancement a besoin du réseau pour ce téléchargement, tout comme les mises à jour et la synchronisation du calendrier.",
+        "question": "Qu’est-ce qui distingue AutoDoc ?",
+        "answer": "AutoDoc enregistre l’écran avec le son de la réunion : un horodatage dans les notes rejoue le moment. Selon le README, enregistrement, transcription et notes fonctionnent hors ligne après le téléchargement des modèles.",
         "bullets": [
           "Fonctionne sur les Mac Apple Silicon sous macOS 14 ou plus et sous Windows 10 ou plus en 64 bits.",
           "Exige 8 Go de RAM au minimum ; le projet recommande 16 Go ou plus.",
@@ -1338,10 +1437,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Avant d’installer AutoDoc",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "Qu’est-ce qu’AutoDoc ?",
         "anchor": "what-is-autodoc"
       },
@@ -1350,8 +1445,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer AutoDoc",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Configuration requise",
         "anchor": "requirements"
+      },
+      {
+        "label": "Modèles locaux",
+        "anchor": "local-models"
       },
       {
         "label": "Tarifs",
@@ -1362,16 +1465,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Flux de données et confidentialité",
         "anchor": "privacy"
       },
       {
         "label": "À qui s’adresse-t-il ?",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Concurrents et alternatives",
@@ -1414,27 +1521,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mise en route : le premier lancement télécharge des modèles et runtimes locaux ; le README demande environ 10 Go d’espace libre.",
           "Langues : 27 langues de réunion sur le matériel compatible ; les ordinateurs de 8 Go n’offrent que l’anglais.",
           "Coût : gratuit ; la FAQ indique que des offres payantes pour équipes ou entreprises pourraient arriver.",
-          "Base : le site, le README, la politique de confidentialité et la page de version, lus le 25 décembre 2026, sans test pratique."
+          "Replay : un horodatage dans les notes saute à ce moment de la vidéo de l’écran."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a ni installé, ni exécuté, ni mesuré AutoDoc. Les affirmations sur la qualité des notes, la vitesse et la confidentialité ci-dessous sont celles de l’éditeur."
+            "text": "PromptQuorum n’a ni installé ni testé AutoDoc. Cet avis s’appuie sur le site, le README, la politique de confidentialité et la page des versions, lus le 1er janvier 2027 ; les affirmations sur la qualité et la confidentialité sont celles de l’éditeur."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Avant d’installer AutoDoc",
-        "content": "**Les notes d’AutoDoc omettent actuellement les tâches à faire et l’application enregistre votre écran et votre son : lisez donc ce qu’elle laisse de côté et ce dont vous êtes responsable avant la première réunion.**",
-        "items": [
-          "Ce que le site ne met pas en avant : selon la [FAQ](https://getautodoc.com/faq), les tâches à faire sont omises des notes générées tant que Next Steps est désactivé, et les informations classées comme tâche peuvent aussi être écartées.",
-          "Limite connue : selon le [README](https://github.com/DuetDisplay/AutoDoc), les Mac Intel et Windows sur ARM ne sont pas pris en charge, et les ordinateurs de 8 Go n’ont que l’anglais, le plus petit modèle de notes et une attente plus longue après la réunion.",
-          "Prudence : les [conditions d’utilisation](https://getautodoc.com/terms) vous rendent responsable des consentements nécessaires pour enregistrer d’autres personnes, et selon le README, sans le coffre de clés du système la clé de chiffrement est conservée localement sans protection du système.",
-          "Alternatives : [Meetily](/fr/power-local-llm/meetily-review), [Anarlog](/fr/power-local-llm/anarlog-review) ou [MacParakeet](/fr/power-local-llm/macparakeet-review).",
-          "Ce que cette page apporte : la configuration par plateforme, les modèles cités par le README et une comparaison avec d’autres outils de réunion locaux."
-        ],
-        "note": "Consulté le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé AutoDoc."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -1476,7 +1570,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "Version examinée : 1.3.6, publiée le 16 décembre 2026 selon la page des versions GitHub, la plus récente au moment de la vérification. L’application télécharge ses modèles au premier lancement. PromptQuorum n’a pas téléchargé les installateurs ; les sources lues ne disent pas s’ils sont signés."
+        "note": "Version examinée : 1.3.6, publiée le 16 décembre 2026 d’après la page des versions GitHub. L’application télécharge ses modèles au premier lancement."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Installer AutoDoc",
+        "content": [
+          "**Téléchargez l’installeur depuis la page des versions, accordez les autorisations et attendez le téléchargement unique des modèles.**"
+        ],
+        "numberedItems": [
+          "Sur la [dernière version](https://github.com/DuetDisplay/AutoDoc/releases/latest), téléchargez le .dmg (Apple Silicon) ou le .exe Windows.",
+          "Sur Mac, glissez AutoDoc dans Applications ; sous Windows, lancez l’installeur.",
+          "Ouvrez-le et autorisez écran, micro et son système.",
+          "Laissez télécharger les modèles locaux (environ 10 Go, une fois).",
+          "Éventuellement, reliez un agenda et réglez l’enregistrement automatique."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1523,6 +1631,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Les Mac Intel et Windows sur ARM ne sont pas pris en charge. Ask AI (bêta) n’apparaît que sur les ordinateurs qui exécutent le modèle de notes qwen3:4b-instruct avec accélération GPU ; les ordinateurs de 8 Go utilisent le plus petit llama3.2:3b. Source : README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux",
+        "content": [
+          "**AutoDoc télécharge et gère ses modèles, avec sa propre instance Ollama.**"
+        ],
+        "items": [
+          "Transcription anglaise : MLX Whisper distil-large-v3 sur Mac, Parakeet TDT 0.6B v3 sous Windows ; les autres langues utilisent Canary ou Whisper large-v3-turbo.",
+          "Notes : `qwen3:4b-instruct` par défaut, `llama3.2:3b` sur les machines modestes.",
+          "La recherche d’Ask AI utilise `qwen3-embedding:0.6b`.",
+          "Selon la [FAQ](https://getautodoc.com/faq), cette instance Ollama est distincte de la vôtre."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "Tarifs",
@@ -1553,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Chaque point ci-dessous provient du site, du README ou du journal des modifications d’AutoDoc ; aucun n’a été testé.**"
+          "**Ces fonctions viennent du site AutoDoc, du README et du journal des versions.**"
         ],
         "items": [
           "**Capture.** L’écran, le micro et le son système sont enregistrés en pistes séparées ; AutoDoc étiquette le micro « Me » et le son système combiné « Them », sans identifier chaque participant distant.",
@@ -1562,6 +1683,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Relecture et recherche.** Un clic sur l’horodatage d’une note rejoue ce moment ; la recherche plein texte couvre toutes les transcriptions et notes.",
           "**Ask AI (bêta).** Les questions sur vos réunions reçoivent une réponse sur l’ordinateur, avec qwen3:4b-instruct et un index de recherche qwen3-embedding:0.6b.",
           "**Export.** Les notes se copient en texte brut ou s’exportent en PDF, Word ou Markdown ; le README conseille de relire les notes générées avant de s’y fier."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "Lancer l’enregistrement quand AutoDoc le propose au début d’une réunion Zoom, Meet, Teams, Webex ou Slack.",
+          "Cliquer sur un horodatage pour vérifier ce qui a été dit et montré.",
+          "Demander à Ask AI (bêta) ce qui a été décidé dans des réunions passées.",
+          "Exporter en PDF, Word ou Markdown, ou copier en texte brut."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "Attendre les actions à mener dans les notes. Elles sont absentes pour l’instant ([FAQ](https://getautodoc.com/faq)).",
+          "Enregistrer sans consentement : les conditions vous en rendent responsable.",
+          "Installer sur un Mac Intel ou Windows on Arm, non pris en charge.",
+          "Attendre d’autres langues sur 8 Go : seul l’anglais est traité.",
+          "Attendre un nom par interlocuteur distant : le son système est étiqueté « Them »."
         ]
       },
       "privacy": {
@@ -1574,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont des déclarations de l’éditeur ; PromptQuorum n’a audité ni le code ni le trafic réseau. Les conditions vous confient les consentements pour enregistrer d’autres personnes et indiquent que transcriptions et notes IA peuvent être inexactes."
+            "text": "Les [conditions](https://getautodoc.com/terms) vous rendent responsable des consentements avant d’enregistrer autrui et indiquent que transcriptions et notes peuvent être inexactes. Sans le trousseau du système, la clé est stockée localement sans protection de l’OS."
           }
         ]
       },
@@ -1585,16 +1727,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Les personnes qui enchaînent les visioconférences sur un Mac ou un PC Windows récent** et veulent garder notes et enregistrement rejouable sur leur propre machine.",
           "**Les équipes qui ne veulent pas envoyer l’audio de leurs réunions à un service cloud** et acceptent un téléchargement d’environ 10 Go.",
           "**Les lecteurs qui préfèrent les logiciels open source** sous AGPL-3.0, dont le code peut être inspecté."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Qualité des notes.** PromptQuorum n’a enregistré aucune réunion ; la qualité des résumés et les étiquettes Me et Them sont des affirmations de l’éditeur.",
-          "**Tâches à faire.** La FAQ dit qu’elles sont omises pour l’instant ; les sources lues ne donnent aucune date de retour.",
-          "**Usage hors ligne.** PromptQuorum n’a pas testé AutoDoc sans réseau ni inspecté son trafic.",
-          "**Installateur et éditeur.** Aucune déclaration sur la signature du code n’a été trouvée, et les pages lues ne donnent ni adresse d’entreprise ni pays."
         ]
       },
       "vsAlternatives": {
@@ -1664,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "AutoDoc est une application gratuite de notes de réunion sous AGPL-3.0 qui, selon son README, garde enregistrement, transcription, notes et Ask AI sur votre Mac ou PC Windows, sans compte ni clé d’API. Elle est mise à jour régulièrement et documente ouvertement ses modèles et sa configuration. En revanche, la FAQ indique que les tâches à faire sont actuellement omises des notes, la première installation télécharge environ 10 Go, les ordinateurs de 8 Go n’ont que l’anglais, les pages lues ne donnent ni adresse d’entreprise ni pays, et PromptQuorum n’a rien testé. Elle convient à ceux qui veulent des notes de réunion avec IA locale et vérifieront la transcription pour les suites à donner ; qui a besoin dès aujourd’hui des tâches dans les notes peut comparer [Meetily](/fr/power-local-llm/meetily-review) ou [Anarlog](/fr/power-local-llm/anarlog-review)."
+        "content": "AutoDoc vaut le coup si vous voulez des notes de réunion gratuites et open source, avec replay de l’écran, qui restent sur votre Mac ou PC Windows. À vérifier avant : selon la [FAQ](https://getautodoc.com/faq), les actions à mener sont actuellement absentes des notes ; relisez la transcription."
       },
       "sources": {
         "id": "sources",
@@ -1689,18 +1821,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "AutoDocレビュー：ローカルAIの議事録、アクションアイテムは対象外",
-    "seoTitle": "AutoDocは議事録にタスクを含めない：導入前の確認点",
-    "intro": "AutoDocは、Duet Display, Inc.が公開するMac・Windows向けの無料オープンソース議事録アプリです。画面、マイク、システム音声を録画・録音し、開発元によればローカルAIで自分のパソコン上で文字起こしと要約を行います。このレビューは、2026年12月25日に確認した公式サイト、README、プライバシーポリシー、バージョン1.3.6のリリースに基づきます。PromptQuorumはAutoDocをインストールもテストもしていません。",
-    "metaDescription": "AutoDocのローカルAI議事録は現在アクションアイテムを含みません。モデル用に約10GB、Apple SiliconまたはWindows 10が必要。プライバシーと代替アプリ。",
-    "twitterDescription": "AutoDocのローカルAI議事録は現在アクションアイテムを含みません。モデル用に約10GB、Apple SiliconまたはWindows 10が必要。プライバシーと代替アプリ。",
+    "title": "AutoDocレビュー：画面を再生できるローカル議事録",
+    "seoTitle": "AutoDocレビュー：画面を再生できるローカル議事録",
+    "intro": "AutoDocは、Duet Display, Inc.が公開するMac・Windows向けの無料オープンソース議事録アプリです。画面、マイク、システム音声を録画・録音し、ローカルAIで文字起こしとメモを作ります。本レビューはバージョン1.3.6をもとに、導入、要件、ローカルモデル、プライバシー、代替ツールを扱います。",
+    "metaDescription": "AutoDocレビュー：Mac・Windows向けの無料AGPL-3.0議事録アプリ。メモの時刻をクリックすると画面録画のその場面を再生。導入、モデル、プライバシー。",
+    "twitterDescription": "AutoDocレビュー：Mac・Windows向けの無料AGPL-3.0議事録アプリ。メモの時刻をクリックすると画面録画のその場面を再生。導入、モデル、プライバシー。",
     "audience": "MacまたはWindowsパソコンでオンライン会議を録画し、AutoDocに必要な環境、費用、議事録に含まれない内容、情報源では確認できていないプライバシー上の主張を知りたい方。",
     "readTime": "6分で読める",
     "educationalLevel": "Beginner",
@@ -1719,11 +1851,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc（バージョン1.3.6、2026年12月16日公開）は、Apple Silicon搭載MacとWindows PC向けの無料の議事録アプリ（AGPL-3.0）で、文字起こしとメモ作成をお使いのパソコン上のローカルAIで行います。** **公式FAQによると、生成される議事録には現在アクションアイテムが含まれないため、フォローアップはトランスクリプトで確認してください。**",
+    "leadAnswerBlock": "**AutoDocは画面も録画する無料（AGPL-3.0）の議事録アプリで、メモの時刻をクリックするとその場面を再生できます。** READMEによると、文字起こし、メモ、Ask AI（ベータ）はApple SiliconのMacかWindows PC上で動き、AutoDocのアカウントもAIのAPIキーも不要です。バージョン1.3.6は2026年12月16日公開です。",
     "quickAnswerTop": {
       "ja": {
-        "question": "AutoDocはオフラインで動きますか？",
-        "answer": "READMEによると、セットアップ後は動作します。モデルをダウンロードしたあとは、録画・文字起こし・議事録作成をオフラインで行えます。初回のダウンロード、アップデート、カレンダー同期にはネットワークが必要です。",
+        "question": "AutoDocの特徴は何ですか？",
+        "answer": "会議の音声と一緒に画面も録画するため、メモの時刻をクリックするとその場面を再生できます。READMEによると、モデルの取得後は録音、文字起こし、メモがオフラインで使えます。",
         "bullets": [
           "macOS 14以降のApple Silicon Macと、64ビットのWindows 10以降で動作します。",
           "最低8GBのRAMが必要で、プロジェクトは16GB以上を推奨しています。",
@@ -1739,10 +1871,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "AutoDocをインストールする前に",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "AutoDocとは",
         "anchor": "what-is-autodoc"
       },
@@ -1751,8 +1879,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "AutoDocの導入手順",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "動作環境",
         "anchor": "requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
       },
       {
         "label": "料金",
@@ -1763,16 +1899,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "データの流れとプライバシー",
         "anchor": "privacy"
       },
       {
         "label": "向いている人",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "確認できなかったこと",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "競合と代替アプリ",
@@ -1815,27 +1955,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "セットアップ：初回起動でローカルモデルとランタイムをダウンロードし、READMEは約10GBの空き容量を求めています。",
           "言語：対応ハードウェアで27の会議言語。8GBのパソコンは英語のみです。",
           "費用：無料。FAQによれば、将来チーム向けや企業向けの有料プランが登場する可能性があります。",
-          "根拠：2026年12月25日に確認した公式サイト、README、プライバシーポリシー、リリースページ。実機テストは行っていません。"
+          "再生機能：メモの時刻から画面録画のその場面に移動できます。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumはAutoDocをインストール、実行、測定していません。議事録の品質、速度、プライバシーに関する以下の記述は開発元の主張です。"
+            "text": "PromptQuorumはAutoDocをインストール・テストしていません。本レビューは2027年1月1日に確認した公式サイト、README、プライバシーポリシー、リリースページに基づきます。品質とプライバシーの説明は開発元の主張です。"
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "AutoDocをインストールする前に",
-        "content": "**AutoDocの議事録には現在アクションアイテムが含まれず、アプリは画面と音声を録画します。最初の会議の前に、何が省かれるか、何があなたの責任かを確認してください。**",
-        "items": [
-          "公式サイトが前面に出していないこと：[FAQ](https://getautodoc.com/faq)によると、Next Stepsが無効な間は生成された議事録からアクションアイテムが省かれ、アクションアイテムと分類された情報も省かれることがあります。",
-          "既知の制限：[README](https://github.com/DuetDisplay/AutoDoc)によると、IntelのMacとARM版Windowsは非対応で、8GBのパソコンは英語のみ、小さい議事録モデルを使い、会議後の待ち時間が長くなります。",
-          "注意点：[利用規約](https://getautodoc.com/terms)は、他の人を録画する際に必要な同意を得る責任を利用者に課しています。READMEによれば、OSのキー保管機能が使えない場合、暗号鍵はOSの保護なしでローカルに保存されます。",
-          "代替候補：[Meetily](/ja/power-local-llm/meetily-review)、[Anarlog](/ja/power-local-llm/anarlog-review)、[MacParakeet](/ja/power-local-llm/macparakeet-review)。",
-          "このページで分かること：プラットフォーム別の動作環境、READMEが挙げるモデル、他のローカル議事録ツールとの比較。"
-        ],
-        "note": "2026年12月25日に確認しました。PromptQuorumはAutoDocをインストール・テストしていません。"
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -1877,7 +2004,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手先": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "確認したバージョン：1.3.6。GitHubのリリースページによると2026年12月16日の公開で、確認時点の最新リリースです。アプリは初回起動時にモデルをダウンロードします。PromptQuorumはインストーラーをダウンロードしておらず、確認した情報源にはコード署名の有無の記載がありません。"
+        "note": "確認したバージョン：GitHubのリリースページによると2026年12月16日公開の1.3.6。初回起動時にモデルをダウンロードします。"
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "AutoDocの導入手順",
+        "content": [
+          "**GitHubのリリースページからインストーラーを入手し、権限を許可して、初回のモデル取得を待ちます。**"
+        ],
+        "numberedItems": [
+          "[最新リリース](https://github.com/DuetDisplay/AutoDoc/releases/latest)からmacOS用.dmg（Apple Silicon）かWindows用.exeを入手します。",
+          "MacではAutoDocをアプリケーションにドラッグし、Windowsではインストーラーを実行します。",
+          "起動して画面、マイク、システム音声の権限を許可します。",
+          "ローカルモデルの取得を待ちます（約10GB、初回のみ）。",
+          "必要ならカレンダーを接続し、予定の自動録音を設定します。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -1924,6 +2065,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "IntelのMacとARM版Windowsは非対応です。Ask AI（ベータ）は、GPU高速化でqwen3:4b-instructの議事録モデルを動かせるパソコンにのみ表示され、8GBのパソコンは小型のllama3.2:3bを使います。出典：README。"
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "content": [
+          "**AutoDocは専用のOllamaを含むローカルモデルを自分で取得・管理します。**"
+        ],
+        "items": [
+          "英語の文字起こし：MacはMLX Whisper distil-large-v3、WindowsはParakeet TDT 0.6B v3。他の言語はCanaryかWhisper large-v3-turbo。",
+          "メモ：標準は`qwen3:4b-instruct`、低スペック機は`llama3.2:3b`。",
+          "Ask AIの検索は`qwen3-embedding:0.6b`を使います。",
+          "[FAQ](https://getautodoc.com/faq)によると、このOllamaは自分で入れたOllamaとは別です。"
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "料金",
@@ -1954,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下はすべてAutoDocの公式サイト、README、変更履歴に基づいており、テストはしていません。**"
+          "**以下の機能は公式サイト、README、変更履歴に基づきます。**"
         ],
         "items": [
           "**録画。** 画面、マイク、システム音声を別々のトラックで録画します。マイクは「Me」、統合したシステム音声は「Them」とラベル付けされ、リモート参加者を個別には識別しません。",
@@ -1963,6 +2117,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**再生と検索。** メモのタイムスタンプをクリックするとその場面を再生。全文検索はすべてのトランスクリプトと議事録が対象です。",
           "**Ask AI（ベータ）。** 会議をまたぐ質問に、パソコン上でqwen3:4b-instructとqwen3-embedding:0.6bの検索インデックスで回答します。",
           "**エクスポート。** メモはプレーンテキストでコピーするか、PDF、Word、Markdownに書き出せます。READMEは、生成された議事録は利用前に確認するよう述べています。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "Zoom、Meet、Teams、Webex、Slackの会議開始時にAutoDocの提案から録画を始める。",
+          "メモの時刻をクリックして、発言や画面を確かめる。",
+          "Ask AI（ベータ）に過去の会議で決まったことを尋ねる。",
+          "PDF、Word、Markdownに書き出すか、テキストとしてコピーする。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "メモにアクションアイテムが出ると期待する。現在は省かれます（[FAQ](https://getautodoc.com/faq)）。",
+          "同意なしに録音する。規約上、利用者の責任です。",
+          "Intel MacやWindows on Armに入れる。どちらも非対応です。",
+          "8GB機で他の言語を期待する。英語のみの処理になります。",
+          "相手ごとの名前を期待する。システム音声は「Them」と表示されます。"
         ]
       },
       "privacy": {
@@ -1975,7 +2150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "これらは開発元の説明です。PromptQuorumはコードやネットワーク通信を監査していません。利用規約は、他の人を録画する際の同意取得を利用者の責任とし、トランスクリプトとAI議事録は不正確な場合があるとしています。"
+            "text": "[利用規約](https://getautodoc.com/terms)は、他人を録音する前の同意取得を利用者の責任とし、文字起こしやAIメモは不正確な場合があるとしています。OSの鍵保管庫がない場合、暗号鍵はOSの保護なしでローカルに保存されます。"
           }
         ]
       },
@@ -1986,16 +2161,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**最近のMacやWindows PCで会議が多い人**で、議事録と再生できる録画を自分のパソコンに残したい人。",
           "**会議の音声をクラウドサービスに送りたくないチーム**で、約10GBのダウンロードを許容できる人。",
           "**オープンソースソフトウェアを好む人**。AGPL-3.0で、コードを確認できます。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかったこと",
-        "items": [
-          "**議事録の品質。** PromptQuorumは会議を録画していないため、要約の品質とMe・Themのラベルは開発元の主張です。",
-          "**アクションアイテム。** FAQは当面省かれるとしていますが、確認した情報源に復活の時期はありません。",
-          "**オフライン利用。** PromptQuorumはネットワークなしでのテストも通信の確認も行っていません。",
-          "**インストーラーと運営元。** コード署名に関する記載は見つからず、確認したページには会社の住所や国の記載もありません。"
         ]
       },
       "vsAlternatives": {
@@ -2065,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "AutoDocは、READMEによると録画、文字起こし、議事録、Ask AIをMacやWindows PCの中にとどめ、アカウントもAPIキーも不要な、無料（AGPL-3.0）の議事録アプリです。定期的に更新され、モデルや動作環境も公開しています。一方で、FAQによれば議事録には現在アクションアイテムが含まれず、初回セットアップで約10GBをダウンロードし、8GBのパソコンは英語のみで、確認したページには会社の住所や国の記載がなく、PromptQuorumはいずれもテストしていません。ローカルAIの議事録を試したく、フォローアップをトランスクリプトで確認できる方に向いています。今すぐ議事録にアクションアイテムが必要な方は、[Meetily](/ja/power-local-llm/meetily-review)や[Anarlog](/ja/power-local-llm/anarlog-review)と比較してください。"
+        "content": "画面の再生ができ、データが自分のMacやPCに残る無料のオープンソース議事録を求める人に向いています。使う前に：[FAQ](https://getautodoc.com/faq)によると現在アクションアイテムはメモに含まれないため、文字起こしで確認してください。"
       },
       "sources": {
         "id": "sources",
@@ -2090,18 +2255,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Análise do AutoDoc: atas de reunião com IA local que omitem as tarefas",
-    "seoTitle": "AutoDoc omite as tarefas nas atas: o que checar antes",
-    "intro": "O AutoDoc é um app gratuito e de código aberto para atas de reunião no Mac e no Windows, da Duet Display, Inc. Ele grava a tela, o microfone e o áudio do sistema e, segundo seus criadores, transcreve e resume tudo com IA local no seu próprio computador. Esta análise reflete o site, o README, a política de privacidade e a versão 1.3.6, lidos em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o AutoDoc.",
-    "metaDescription": "As atas com IA local do AutoDoc omitem as tarefas por enquanto. Pede 10 GB para modelos e Apple Silicon ou Windows 10. Privacidade e alternativas.",
-    "twitterDescription": "As atas com IA local do AutoDoc omitem as tarefas por enquanto. Pede 10 GB para modelos e Apple Silicon ou Windows 10. Privacidade e alternativas.",
+    "title": "AutoDoc Review: atas locais de reunião com replay",
+    "seoTitle": "AutoDoc Review: atas locais de reunião com replay",
+    "intro": "O AutoDoc é um app gratuito e de código aberto de atas de reunião para Mac e Windows, da Duet Display, Inc. Grava tela, microfone e áudio do sistema e cria transcrições e notas com IA local. Esta análise cobre instalação, requisitos, modelos locais, privacidade e alternativas, com base na versão 1.3.6.",
+    "metaDescription": "AutoDoc Review: atas de reunião gratuitas (AGPL-3.0) no Mac e Windows. O carimbo de tempo repete o momento gravado. Instalação, modelos e privacidade.",
+    "twitterDescription": "AutoDoc Review: atas de reunião gratuitas (AGPL-3.0) no Mac e Windows. O carimbo de tempo repete o momento gravado. Instalação, modelos e privacidade.",
     "audience": "Pessoas que gravam videorreuniões em um Mac ou PC com Windows e querem saber o que o AutoDoc exige, quanto custa, o que as atas deixam de fora e quais afirmações de privacidade as fontes não confirmam.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Beginner",
@@ -2120,11 +2285,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**O AutoDoc (versão 1.3.6, lançada em 16 de dezembro de 2026) é um app gratuito de atas de reunião, sob licença AGPL-3.0, para Macs com Apple Silicon e PCs com Windows, que faz a transcrição e as anotações com IA local no seu computador.** **O próprio FAQ diz que as atas geradas deixam de fora, por enquanto, as tarefas (action items); confira a transcrição para ver o que ficou pendente.**",
+    "leadAnswerBlock": "**O AutoDoc é um app gratuito (AGPL-3.0) de atas de reunião que também grava a tela: clique no carimbo de tempo de uma nota e reveja o momento.** Segundo o README, transcrição, notas e Ask AI (beta) rodam no seu Mac com Apple Silicon ou PC Windows, sem conta nem chave de API. A versão 1.3.6 saiu em 16 de dezembro de 2026.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O AutoDoc funciona offline?",
-        "answer": "Segundo o README, sim, depois da configuração: gravação, transcrição e atas funcionam offline assim que os modelos são baixados. O primeiro uso precisa de rede para esse download, assim como as atualizações e a sincronização do calendário.",
+        "question": "O que torna o AutoDoc diferente?",
+        "answer": "O AutoDoc grava a tela junto com o áudio, então um carimbo de tempo nas notas repete aquele momento. Segundo o README, gravação, transcrição e notas funcionam offline após o download dos modelos.",
         "bullets": [
           "Roda em Macs com Apple Silicon e macOS 14 ou superior e em Windows 10 ou superior de 64 bits.",
           "Exige no mínimo 8 GB de RAM; o projeto recomenda 16 GB ou mais.",
@@ -2140,10 +2305,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "Antes de instalar o AutoDoc",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "O que é o AutoDoc?",
         "anchor": "what-is-autodoc"
       },
@@ -2152,8 +2313,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o AutoDoc",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Modelos locais",
+        "anchor": "local-models"
       },
       {
         "label": "Preços",
@@ -2164,16 +2333,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "Fluxo de dados e privacidade",
         "anchor": "privacy"
       },
       {
         "label": "Para quem é",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -2216,27 +2389,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Configuração: o primeiro uso baixa modelos e runtimes locais; o README pede cerca de 10 GB livres.",
           "Idiomas: 27 idiomas de reunião em hardware compatível; computadores de 8 GB só têm inglês.",
           "Custo: grátis; o FAQ diz que planos pagos para equipes ou empresas podem vir depois.",
-          "Base: o site, o README, a política de privacidade e a página da versão, lidos em 25 de dezembro de 2026, sem teste prático."
+          "Replay: um carimbo de tempo nas notas pula para aquele momento do vídeo da tela."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "A PromptQuorum não instalou, executou nem mediu o AutoDoc. As afirmações abaixo sobre qualidade das atas, velocidade e privacidade são do próprio criador."
+            "text": "A PromptQuorum não instalou nem testou o AutoDoc. Esta análise usa o site, o README, a política de privacidade e a página de versões, lidos em 1º de janeiro de 2027; o que se diz sobre qualidade e privacidade vem do fabricante."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "Antes de instalar o AutoDoc",
-        "content": "**As atas do AutoDoc deixam de fora, por enquanto, as tarefas, e o app grava sua tela e seu áudio; leia o que ele omite e pelo que você é responsável antes da primeira reunião.**",
-        "items": [
-          "O que o site não destaca: segundo o [FAQ](https://getautodoc.com/faq), as tarefas são omitidas das atas geradas enquanto o Next Steps estiver desativado, e informações classificadas como tarefa também podem ficar de fora.",
-          "Limite conhecido: segundo o [README](https://github.com/DuetDisplay/AutoDoc), Macs Intel e Windows em ARM não são compatíveis, e computadores de 8 GB recebem só inglês, o modelo de atas menor e uma espera maior depois da reunião.",
-          "Cuidado: os [Termos](https://getautodoc.com/terms) tornam você responsável pelos consentimentos necessários para gravar outras pessoas, e segundo o README, sem o cofre de chaves do sistema a chave de criptografia fica guardada localmente sem proteção do sistema.",
-          "Alternativas: [Meetily](/pt/power-local-llm/meetily-review), [Anarlog](/pt/power-local-llm/anarlog-review) ou [MacParakeet](/pt/power-local-llm/macparakeet-review).",
-          "O que esta página acrescenta: requisitos por plataforma, os modelos citados no README e uma comparação com outras ferramentas locais de reunião."
-        ],
-        "note": "Consultado em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o AutoDoc."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -2278,7 +2438,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "Versão analisada: 1.3.6, publicada em 16 de dezembro de 2026 segundo a página de versões do GitHub, a mais recente no momento da checagem. O app baixa seus modelos no primeiro uso. A PromptQuorum não baixou os instaladores; as fontes lidas não dizem se são assinados."
+        "note": "Versão analisada: 1.3.6, publicada em 16 de dezembro de 2026 segundo a página de versões do GitHub. O app baixa os modelos na primeira execução."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Como instalar o AutoDoc",
+        "content": [
+          "**Baixe o instalador na página de versões, conceda as permissões e aguarde o download único dos modelos.**"
+        ],
+        "numberedItems": [
+          "Na [versão mais recente](https://github.com/DuetDisplay/AutoDoc/releases/latest), baixe o .dmg (Apple Silicon) ou o .exe do Windows.",
+          "No Mac, arraste o AutoDoc para Aplicativos; no Windows, execute o instalador.",
+          "Abra e conceda permissões de tela, microfone e áudio do sistema.",
+          "Deixe baixar os modelos locais (cerca de 10 GB, uma vez).",
+          "Se quiser, conecte um calendário e defina a gravação automática."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2325,6 +2499,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Macs Intel e Windows em ARM não são compatíveis. O Ask AI (beta) só aparece em computadores que rodam o modelo de atas qwen3:4b-instruct com aceleração por GPU; os de 8 GB usam o menor llama3.2:3b. Fonte: README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais",
+        "content": [
+          "**O AutoDoc baixa e gerencia seus modelos, com sua própria instância do Ollama.**"
+        ],
+        "items": [
+          "Transcrição em inglês: MLX Whisper distil-large-v3 no Mac, Parakeet TDT 0.6B v3 no Windows; outros idiomas usam Canary ou Whisper large-v3-turbo.",
+          "Notas: `qwen3:4b-instruct` por padrão, `llama3.2:3b` em máquinas mais fracas.",
+          "A busca do Ask AI usa `qwen3-embedding:0.6b`.",
+          "Segundo o [FAQ](https://getautodoc.com/faq), essa instância do Ollama é separada da sua."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "Preços",
@@ -2355,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Cada item abaixo vem do site, do README ou do registro de mudanças do AutoDoc; nenhum foi testado.**"
+          "**Estes recursos vêm do site do AutoDoc, do README e do registro de alterações.**"
         ],
         "items": [
           "**Captura.** Tela, microfone e áudio do sistema são gravados em faixas separadas; o AutoDoc rotula o microfone como Me e o áudio do sistema combinado como Them e não identifica cada participante remoto.",
@@ -2364,6 +2551,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Reprodução e busca.** Clicar no carimbo de tempo de uma anotação reproduz aquele momento; a busca em texto completo cobre todas as transcrições e atas.",
           "**Ask AI (beta).** Perguntas sobre suas reuniões são respondidas no computador, com qwen3:4b-instruct e um índice de busca qwen3-embedding:0.6b.",
           "**Exportação.** As anotações podem ser copiadas como texto simples ou exportadas para PDF, Word ou Markdown; o README diz para revisar as atas geradas antes de confiar nelas."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "Gravar quando o AutoDoc oferecer no início de uma reunião no Zoom, Meet, Teams, Webex ou Slack.",
+          "Clicar num carimbo de tempo para conferir o que foi dito e mostrado.",
+          "Perguntar ao Ask AI (beta) o que foi decidido em reuniões anteriores.",
+          "Exportar em PDF, Word ou Markdown, ou copiar como texto."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "Esperar itens de ação nas notas. Por enquanto ficam de fora ([FAQ](https://getautodoc.com/faq)).",
+          "Gravar sem consentimento: os termos responsabilizam você.",
+          "Instalar em Mac Intel ou Windows on Arm, sem suporte.",
+          "Esperar outros idiomas com 8 GB: só processa inglês.",
+          "Esperar o nome de cada participante remoto: o áudio do sistema é rotulado “Them”."
         ]
       },
       "privacy": {
@@ -2376,7 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações do criador; a PromptQuorum não auditou o código nem o tráfego de rede. Os Termos colocam sobre você os consentimentos para gravar outras pessoas e dizem que transcrições e atas de IA podem ser imprecisas."
+            "text": "Os [termos](https://getautodoc.com/terms) tornam você responsável pelos consentimentos antes de gravar outras pessoas e dizem que transcrições e notas podem ser imprecisas. Sem o cofre de chaves do sistema, a chave fica salva localmente sem proteção do sistema."
           }
         ]
       },
@@ -2387,16 +2595,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pessoas com muitas videorreuniões em um Mac ou PC com Windows recente** que querem manter atas e uma gravação reproduzível no próprio computador.",
           "**Equipes que não querem enviar o áudio das reuniões a um serviço em nuvem** e aceitam um download de cerca de 10 GB.",
           "**Quem prefere software de código aberto** sob AGPL-3.0, cujo código pode ser inspecionado."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Qualidade das atas.** A PromptQuorum não gravou reuniões, então a qualidade dos resumos e os rótulos Me e Them são afirmações do criador.",
-          "**Tarefas.** O FAQ diz que são omitidas por enquanto; as fontes lidas não dão data para a volta.",
-          "**Uso offline.** A PromptQuorum não testou o AutoDoc sem rede nem inspecionou seu tráfego.",
-          "**Instalador e criador.** Não foi encontrada declaração sobre assinatura de código, e as páginas lidas não trazem endereço da empresa nem país."
         ]
       },
       "vsAlternatives": {
@@ -2466,7 +2664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O AutoDoc é um app gratuito de atas de reunião, sob AGPL-3.0, que, segundo o README, mantém gravação, transcrição, atas e Ask AI no seu Mac ou PC com Windows e não exige conta nem chave de API. É atualizado com regularidade e documenta abertamente seus modelos e requisitos. Em contrapartida, o FAQ diz que as atas deixam de fora, por enquanto, as tarefas, a primeira configuração baixa cerca de 10 GB, computadores de 8 GB só têm inglês, as páginas lidas não trazem endereço da empresa nem país, e a PromptQuorum não testou nada disso. Serve para quem quer atas de reunião com IA local e vai conferir a transcrição para ver o que ficou pendente; quem precisa de tarefas nas atas hoje pode comparar o [Meetily](/pt/power-local-llm/meetily-review) ou o [Anarlog](/pt/power-local-llm/anarlog-review)."
+        "content": "O AutoDoc vale a pena para quem quer atas gratuitas e de código aberto, com replay da tela, que ficam no próprio Mac ou PC. Antes de confiar: segundo o [FAQ](https://getautodoc.com/faq), os itens de ação ficam fora das notas por enquanto; confira a transcrição."
       },
       "sources": {
         "id": "sources",
@@ -2491,18 +2689,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "مراجعة AutoDoc: محاضر اجتماعات بالذكاء الاصطناعي المحلي دون بنود المهام",
-    "seoTitle": "AutoDoc يُغفل بنود المهام في المحاضر: تحقّق قبل التثبيت",
-    "intro": "AutoDoc تطبيق مجاني ومفتوح المصدر لتدوين محاضر الاجتماعات على Mac وWindows من شركة Duet Display, Inc. يسجّل الشاشة والميكروفون وصوت النظام، وبحسب مطوّريه ينسخها ويلخّصها بالذكاء الاصطناعي المحلي على جهازك. تعكس هذه المراجعة الموقع الرسمي وملف README وسياسة الخصوصية وإصدار 1.3.6 كما قُرئت في 25 ديسمبر 2026، ولم تثبّت PromptQuorum تطبيق AutoDoc ولم تختبره.",
-    "metaDescription": "محاضر AutoDoc بالذكاء الاصطناعي المحلي تُغفل بنود المهام حاليًا. يحتاج نحو 10 GB للنماذج وApple Silicon أو Windows 10. الخصوصية والبدائل.",
-    "twitterDescription": "محاضر AutoDoc بالذكاء الاصطناعي المحلي تُغفل بنود المهام حاليًا. يحتاج نحو 10 GB للنماذج وApple Silicon أو Windows 10. الخصوصية والبدائل.",
+    "title": "مراجعة AutoDoc: محاضر محلية مع إعادة عرض الشاشة",
+    "seoTitle": "مراجعة AutoDoc: محاضر محلية مع إعادة عرض الشاشة",
+    "intro": "AutoDoc تطبيق مجاني ومفتوح المصدر لمحاضر الاجتماعات على Mac وWindows من Duet Display, Inc. يسجّل الشاشة والميكروفون وصوت النظام ويكتب النصوص والملاحظات بذكاء اصطناعي محلي. تتناول هذه المراجعة التثبيت والمتطلبات والنماذج المحلية والخصوصية والبدائل، استناداً إلى الإصدار 1.3.6.",
+    "metaDescription": "مراجعة AutoDoc: تطبيق محاضر اجتماعات مجاني برخصة AGPL-3.0 لـMac وWindows، وطابع الوقت يعيد عرض اللحظة. التثبيت والنماذج والخصوصية.",
+    "twitterDescription": "مراجعة AutoDoc: تطبيق محاضر اجتماعات مجاني برخصة AGPL-3.0 لـMac وWindows، وطابع الوقت يعيد عرض اللحظة. التثبيت والنماذج والخصوصية.",
     "audience": "من يسجّلون اجتماعات الفيديو على Mac أو حاسوب Windows ويريدون معرفة ما يتطلبه AutoDoc وتكلفته وما تُغفله محاضره وأي ادعاءات خصوصية لا تؤكدها المصادر.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2521,11 +2719,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc (الإصدار 1.3.6، صدر في 16 ديسمبر 2026) تطبيق مجاني لمحاضر الاجتماعات بترخيص AGPL-3.0 لأجهزة Mac بمعالج Apple Silicon وحواسيب Windows، ينفّذ النسخ والملاحظات بالذكاء الاصطناعي المحلي على جهازك.** **تقول الأسئلة الشائعة الخاصة به إن بنود المهام (action items) تُحذف حاليًا من المحاضر المولَّدة، فراجع النص المفرَّغ لمعرفة المتابعات المطلوبة.**",
+    "leadAnswerBlock": "**AutoDoc تطبيق مجاني (AGPL-3.0) لمحاضر الاجتماعات يسجّل شاشتك أيضاً، فتنقر طابع الوقت في الملاحظة لتعيد مشاهدة تلك اللحظة.** بحسب ملف README يعمل التفريغ والملاحظات وAsk AI (تجريبي) على Mac بمعالجات Apple أو حاسوب Windows دون حساب AutoDoc أو مفتاح API. صدر الإصدار 1.3.6 في 16 ديسمبر 2026.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يعمل AutoDoc دون اتصال بالإنترنت؟",
-        "answer": "بحسب ملف README نعم بعد الإعداد: يعمل التسجيل والنسخ والمحاضر دون اتصال بعد تنزيل النماذج. يحتاج التشغيل الأول إلى الشبكة لهذا التنزيل، وكذلك التحديثات ومزامنة التقويم.",
+        "question": "ما الذي يميّز AutoDoc؟",
+        "answer": "يسجّل AutoDoc الشاشة مع صوت الاجتماع، فيعيد طابع الوقت في الملاحظات تشغيل تلك اللحظة. وبحسب README يعمل التسجيل والتفريغ والملاحظات دون اتصال بعد تنزيل النماذج.",
         "bullets": [
           "يعمل على أجهزة Mac بمعالج Apple Silicon مع macOS 14 أو أحدث وعلى Windows 10 أو أحدث بنظام 64 بت.",
           "يحتاج إلى 8 GB من الذاكرة كحد أدنى، ويوصي المشروع بـ 16 GB أو أكثر.",
@@ -2541,10 +2739,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "قبل تثبيت AutoDoc",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "ما هو AutoDoc؟",
         "anchor": "what-is-autodoc"
       },
@@ -2553,8 +2747,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيف تثبّت AutoDoc",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "المتطلبات",
         "anchor": "requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
       },
       {
         "label": "الأسعار",
@@ -2565,16 +2767,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "تدفق البيانات والخصوصية",
         "anchor": "privacy"
       },
       {
         "label": "لمن يناسب",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2617,27 +2823,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الإعداد: يحمّل التشغيل الأول نماذج وبيئات تشغيل محلية، ويطلب README نحو 10 GB من المساحة الحرة.",
           "اللغات: 27 لغة اجتماعات على العتاد المدعوم، وأجهزة 8 GB تقتصر على الإنجليزية.",
           "التكلفة: مجاني، وتقول الأسئلة الشائعة إن خططًا مدفوعة للفرق أو المؤسسات قد تأتي لاحقًا.",
-          "الأساس: الموقع وREADME وسياسة الخصوصية وصفحة الإصدار كما قُرئت في 25 ديسمبر 2026، دون اختبار عملي."
+          "إعادة العرض: ينقلك طابع الوقت في الملاحظات إلى تلك اللحظة من تسجيل الشاشة."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "لم تثبّت PromptQuorum تطبيق AutoDoc ولم تشغّله ولم تقِس أداءه. العبارات أدناه عن جودة المحاضر والسرعة والخصوصية هي عبارات الجهة المطوّرة."
+            "text": "لم تثبّت PromptQuorum تطبيق AutoDoc ولم تختبره. تعتمد هذه المراجعة على الموقع وREADME وسياسة الخصوصية وصفحة الإصدارات، وقد قُرئت في 1 يناير 2027، وما يُقال عن الجودة والخصوصية هو كلام المطوّر."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "قبل تثبيت AutoDoc",
-        "content": "**تُغفل محاضر AutoDoc حاليًا بنود المهام، ويسجّل التطبيق شاشتك وصوتك، فاقرأ ما يحذفه وما تتحمله من مسؤولية قبل أول اجتماع.**",
-        "items": [
-          "ما لا يبرزه الموقع: بحسب [الأسئلة الشائعة](https://getautodoc.com/faq) تُحذف بنود المهام من المحاضر المولَّدة ما دام Next Steps معطّلًا، وقد تُحذف أيضًا المعلومات المصنَّفة كبنود مهام.",
-          "قيد معروف: بحسب [README](https://github.com/DuetDisplay/AutoDoc) لا تُدعم أجهزة Mac بمعالج Intel ولا Windows على معمارية ARM، وتحصل أجهزة 8 GB على الإنجليزية فقط ونموذج محاضر أصغر وانتظار أطول بعد الاجتماع.",
-          "احذر: تجعلك [الشروط](https://getautodoc.com/terms) مسؤولًا عن الموافقات اللازمة قبل تسجيل الآخرين، ووفق README يُحفظ مفتاح التشفير محليًا دون حماية النظام إذا تعذّر مخزن المفاتيح في نظام التشغيل.",
-          "البدائل: [Meetily](/ar/power-local-llm/meetily-review) أو [Anarlog](/ar/power-local-llm/anarlog-review) أو [MacParakeet](/ar/power-local-llm/macparakeet-review).",
-          "ما تضيفه هذه الصفحة: المتطلبات لكل منصة، والنماذج التي يذكرها README، ومقارنة بأدوات الاجتماعات المحلية الأخرى."
-        ],
-        "note": "اطّلعنا عليه في 25 ديسمبر 2026؛ ولم تقم PromptQuorum بتثبيت AutoDoc أو اختباره."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -2679,7 +2872,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "طريقة الحصول": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "الإصدار المراجَع: 1.3.6، صدر في 16 ديسمبر 2026 بحسب صفحة الإصدارات على GitHub، وهو أحدث إصدار وقت الفحص. ينزّل التطبيق نماذجه عند أول تشغيل. لم تنزّل PromptQuorum ملفات التثبيت، ولا تذكر المصادر المقروءة ما إذا كانت موقّعة رقميًا."
+        "note": "الإصدار الذي راجعناه: 1.3.6، نُشر في 16 ديسمبر 2026 بحسب صفحة إصدارات GitHub. ينزّل التطبيق نماذجه عند التشغيل الأول."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "كيف تثبّت AutoDoc",
+        "content": [
+          "**نزّل المثبّت من صفحة الإصدارات، وامنح الأذونات، وانتظر تنزيل النماذج مرة واحدة.**"
+        ],
+        "numberedItems": [
+          "من [أحدث إصدار](https://github.com/DuetDisplay/AutoDoc/releases/latest) نزّل ملف ‎.dmg لنظام macOS (معالجات Apple) أو ملف ‎.exe لنظام Windows.",
+          "على Mac اسحب AutoDoc إلى التطبيقات، وعلى Windows شغّل المثبّت.",
+          "افتحه وامنح أذونات الشاشة والميكروفون وصوت النظام.",
+          "دعه ينزّل النماذج المحلية (نحو 10 غيغابايت، مرة واحدة).",
+          "يمكنك ربط تقويم وضبط التسجيل التلقائي."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -2726,6 +2933,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "لا تُدعم أجهزة Mac بمعالج Intel ولا Windows على معمارية ARM. تظهر ميزة Ask AI (تجريبية) فقط على الأجهزة التي تشغّل نموذج المحاضر qwen3:4b-instruct مع تسريع GPU، وتستخدم أجهزة 8 GB النموذج الأصغر llama3.2:3b. المصدر: README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "content": [
+          "**ينزّل AutoDoc نماذجه ويديرها، ومعها نسخة Ollama خاصة به.**"
+        ],
+        "items": [
+          "تفريغ الإنجليزية: MLX Whisper distil-large-v3 على Mac وParakeet TDT 0.6B v3 على Windows، وتستخدم اللغات الأخرى Canary أو Whisper large-v3-turbo.",
+          "الملاحظات: `qwen3:4b-instruct` افتراضياً و`llama3.2:3b` على الأجهزة الأضعف.",
+          "يستخدم بحث Ask AI النموذج `qwen3-embedding:0.6b`.",
+          "بحسب [الأسئلة الشائعة](https://getautodoc.com/faq) هذه النسخة منفصلة عن Ollama الذي ثبّته بنفسك."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "الأسعار",
@@ -2756,7 +2976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "الميزات المؤكدة من المصادر",
         "content": [
-          "**كل بند أدناه من موقع AutoDoc أو README أو سجل التغييرات؛ ولم يُختبر أي منها.**"
+          "**هذه الميزات مأخوذة من موقع AutoDoc وملف README وسجل التغييرات.**"
         ],
         "items": [
           "**التسجيل.** تُسجَّل الشاشة والميكروفون وصوت النظام في مسارات منفصلة؛ يسمّي AutoDoc الميكروفون Me وصوت النظام المدمج Them ولا يميّز كل مشارك عن بُعد على حدة.",
@@ -2765,6 +2985,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**التشغيل والبحث.** النقر على الطابع الزمني لملاحظة يشغّل تلك اللحظة، ويشمل البحث النصي الكامل كل النصوص المفرَّغة والمحاضر.",
           "**Ask AI (تجريبي).** تُجاب الأسئلة عبر اجتماعاتك على الجهاز نفسه باستخدام qwen3:4b-instruct وفهرس بحث qwen3-embedding:0.6b.",
           "**التصدير.** يمكن نسخ الملاحظات كنص عادي أو تصديرها إلى PDF أو Word أو Markdown؛ ويقول README إن عليك مراجعة المحاضر المولَّدة قبل الاعتماد عليها."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "ابدأ التسجيل حين يعرضه AutoDoc عند بدء اجتماع Zoom أو Meet أو Teams أو Webex أو Slack.",
+          "انقر طابع الوقت للتحقق مما قيل وعُرض.",
+          "اسأل Ask AI (تجريبي) عما تقرر في اجتماعات سابقة.",
+          "صدّر إلى PDF أو Word أو Markdown، أو انسخ نصاً عادياً."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "توقّع ظهور بنود العمل في الملاحظات؛ فهي محذوفة حالياً ([الأسئلة الشائعة](https://getautodoc.com/faq)).",
+          "التسجيل دون موافقة؛ فالشروط تحمّلك المسؤولية.",
+          "التثبيت على Mac بمعالج Intel أو Windows on Arm، وكلاهما غير مدعوم.",
+          "توقّع لغات أخرى على جهاز بذاكرة 8 غيغابايت؛ فهو يعالج الإنجليزية فقط.",
+          "توقّع اسم كل متحدث بعيد؛ فصوت النظام يُوسم بـ«Them»."
         ]
       },
       "privacy": {
@@ -2777,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه تصريحات الجهة المطوّرة؛ ولم تدقق PromptQuorum الشيفرة ولا حركة الشبكة. تحمّلك الشروط مسؤولية الموافقات اللازمة لتسجيل الآخرين، وتقول إن النصوص المفرَّغة ومحاضر الذكاء الاصطناعي قد تكون غير دقيقة."
+            "text": "تجعلك [الشروط](https://getautodoc.com/terms) مسؤولاً عن الموافقات قبل تسجيل الآخرين، وتذكر أن النصوص والملاحظات قد تكون غير دقيقة. ودون مخزن مفاتيح النظام يُحفظ المفتاح محلياً دون حماية نظام التشغيل."
           }
         ]
       },
@@ -2788,16 +3029,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**من لديهم اجتماعات فيديو كثيرة على Mac أو حاسوب Windows حديث** ويريدون إبقاء المحاضر وتسجيل قابل للتشغيل على جهازهم.",
           "**الفرق التي لا تريد إرسال صوت اجتماعاتها إلى خدمة سحابية** وتقبل تنزيلًا بنحو 10 GB.",
           "**من يفضّلون البرمجيات مفتوحة المصدر** بترخيص AGPL-3.0، حيث يمكن فحص الشيفرة."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**جودة المحاضر.** لم تسجّل PromptQuorum أي اجتماعات، فجودة الملخصات والوسمان Me وThem هي ادعاءات الجهة المطوّرة.",
-          "**بنود المهام.** تقول الأسئلة الشائعة إنها محذوفة حاليًا؛ ولا تحدد المصادر المقروءة موعدًا لعودتها.",
-          "**الاستخدام دون اتصال.** لم تختبر PromptQuorum التطبيق دون شبكة ولم تفحص حركته.",
-          "**المثبّت والجهة المطوّرة.** لم نجد تصريحًا عن توقيع الشيفرة، ولا تذكر الصفحات المقروءة عنوان الشركة أو بلدها."
         ]
       },
       "vsAlternatives": {
@@ -2867,7 +3098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "AutoDoc تطبيق مجاني لمحاضر الاجتماعات بترخيص AGPL-3.0، يُبقي بحسب README التسجيل والنسخ والمحاضر وAsk AI على جهاز Mac أو حاسوب Windows ولا يحتاج إلى حساب أو مفتاح API. يُحدَّث بانتظام ويوثّق نماذجه ومتطلباته بوضوح. في المقابل تقول الأسئلة الشائعة إن بنود المهام تُحذف حاليًا من المحاضر، ويحمّل الإعداد الأول نحو 10 GB، وتقتصر أجهزة 8 GB على الإنجليزية، ولا تذكر الصفحات المقروءة عنوان الشركة أو بلدها، ولم تختبر PromptQuorum شيئًا من ذلك. يناسب من يريد محاضر اجتماعات بالذكاء الاصطناعي المحلي وسيراجع النص المفرَّغ بحثًا عن المتابعات؛ ومن يحتاج بنود المهام في المحاضر اليوم يمكنه مقارنة [Meetily](/ar/power-local-llm/meetily-review) أو [Anarlog](/ar/power-local-llm/anarlog-review)."
+        "content": "يستحق AutoDoc التجربة إن أردت محاضر اجتماعات مجانية ومفتوحة المصدر مع إعادة عرض للشاشة تبقى على Mac أو حاسوب Windows. انتبه قبل الاعتماد عليه: بحسب [الأسئلة الشائعة](https://getautodoc.com/faq) لا تظهر بنود العمل في الملاحظات حالياً، فراجع النص المفرَّغ."
       },
       "sources": {
         "id": "sources",
@@ -2892,18 +3123,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "AutoDoc 评测：本地 AI 会议纪要，暂不含待办事项",
-    "seoTitle": "AutoDoc 纪要暂不含待办事项：安装前先看看",
-    "intro": "AutoDoc 是 Duet Display, Inc. 推出的免费开源会议纪要应用，支持 Mac 和 Windows。它录制屏幕、麦克风和系统音频，并据开发者称在你自己的电脑上用本地 AI 转写和总结。本评测基于 2026 年 12 月 25 日查阅的官网、README、隐私政策和 1.3.6 版本发布页；PromptQuorum 没有安装或测试过 AutoDoc。",
-    "metaDescription": "AutoDoc 的本地 AI 纪要目前不含待办事项。模型约需 10 GB 空间，要求 Apple Silicon 或 Windows 10。隐私说明与替代方案。",
-    "twitterDescription": "AutoDoc 的本地 AI 纪要目前不含待办事项。模型约需 10 GB 空间，要求 Apple Silicon 或 Windows 10。隐私说明与替代方案。",
+    "title": "AutoDoc 评测：可回放画面的本地会议纪要",
+    "seoTitle": "AutoDoc 评测：可回放画面的本地会议纪要",
+    "intro": "AutoDoc 是 Duet Display, Inc. 推出的免费开源会议纪要应用，支持 Mac 和 Windows。它录制屏幕、麦克风和系统音频，用本地 AI 生成文字记录和纪要。本评测基于 1.3.6 版，涵盖安装、配置要求、本地模型、隐私与替代方案。",
+    "metaDescription": "AutoDoc 评测：Mac 与 Windows 的免费 AGPL-3.0 会议纪要应用，点击笔记时间戳即可回放屏幕画面。涵盖安装、本地模型与隐私。",
+    "twitterDescription": "AutoDoc 评测：Mac 与 Windows 的免费 AGPL-3.0 会议纪要应用，点击笔记时间戳即可回放屏幕画面。涵盖安装、本地模型与隐私。",
     "audience": "在 Mac 或 Windows 电脑上录制视频会议，想了解 AutoDoc 需要什么、花多少钱、纪要会漏掉什么，以及哪些隐私说法资料中无法确认的读者。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Beginner",
@@ -2922,11 +3153,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc（1.3.6 版，2026 年 12 月 16 日发布）是一款免费的 AGPL-3.0 会议纪要应用，适用于搭载 Apple Silicon 的 Mac 和 Windows 电脑，在你的电脑上用本地 AI 完成转写和纪要。** **其官方常见问题称，生成的纪要目前不包含待办事项（action items），请通过文字记录自行核对后续事项。**",
+    "leadAnswerBlock": "**AutoDoc 是免费（AGPL-3.0）的会议纪要应用，同时录制屏幕，点击笔记时间戳即可回放那一刻。** README 称转录、纪要和 Ask AI（测试版）在 Apple Silicon Mac 或 Windows 电脑上运行，无需 AutoDoc 账号或 AI API 密钥。1.3.6 版于 2026 年 12 月 16 日发布。",
     "quickAnswerTop": {
       "zh": {
-        "question": "AutoDoc 能离线使用吗？",
-        "answer": "据 README，初始设置后可以：模型下载完成后，录制、转写和纪要都能离线运行。首次下载模型需要联网，更新和日历同步也需要网络。",
+        "question": "AutoDoc 有什么特别之处？",
+        "answer": "AutoDoc 在录会议声音的同时录屏，点击笔记中的时间戳就能回放那一刻。README 称模型下载完成后，录制、转录和纪要可离线使用。",
         "bullets": [
           "可在 macOS 14 或更高版本的 Apple Silicon Mac 以及 64 位 Windows 10 或更高版本上运行。",
           "至少需要 8 GB 内存，项目建议 16 GB 或更多。",
@@ -2942,10 +3173,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "安装 AutoDoc 之前",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "AutoDoc 是什么？",
         "anchor": "what-is-autodoc"
       },
@@ -2954,8 +3181,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 AutoDoc",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "系统要求",
         "anchor": "requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
       },
       {
         "label": "价格",
@@ -2966,16 +3201,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "数据流向与隐私",
         "anchor": "privacy"
       },
       {
         "label": "适合谁",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "我们无法确认的内容",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "竞品与替代方案",
@@ -3018,27 +3257,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "安装：首次运行会下载本地模型和运行环境，README 要求约 10 GB 可用空间。",
           "语言：在受支持的硬件上提供 27 种会议语言；8 GB 电脑仅支持英语。",
           "费用：免费；常见问题称以后可能推出面向团队或企业的付费档。",
-          "依据：2026 年 12 月 25 日查阅的官网、README、隐私政策和发布页，未做实际测试。"
+          "回放：笔记中的时间戳可跳到屏幕录像中的对应时刻。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum 没有安装、运行或测评 AutoDoc。以下关于纪要质量、速度和隐私的说法均来自开发者。"
+            "text": "PromptQuorum 没有安装或测试过 AutoDoc。本评测依据 2027 年 1 月 1 日读取的官网、README、隐私政策和发布页面；关于质量与隐私的说法来自开发方。"
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "安装 AutoDoc 之前",
-        "content": "**AutoDoc 的纪要目前不含待办事项，而且应用会录制你的屏幕和音频，请在第一次会议前先了解它省略了什么、你要负什么责任。**",
-        "items": [
-          "官网没有突出的内容：据[常见问题](https://getautodoc.com/faq)，只要 Next Steps 处于关闭状态，生成的纪要就不含待办事项，被归为待办的信息也可能被省略。",
-          "已知限制：据 [README](https://github.com/DuetDisplay/AutoDoc)，不支持 Intel Mac 和 ARM 版 Windows；8 GB 电脑只有英语、使用较小的纪要模型，会后等待时间更长。",
-          "注意：[服务条款](https://getautodoc.com/terms)要求你自己负责录制他人所需的同意；据 README，若系统密钥存储不可用，加密密钥会在本地保存且没有系统级保护。",
-          "替代方案：[Meetily](/zh/power-local-llm/meetily-review)、[Anarlog](/zh/power-local-llm/anarlog-review) 或 [MacParakeet](/zh/power-local-llm/macparakeet-review)。",
-          "本页的补充：各平台的系统要求、README 列出的模型，以及与其他本地会议工具的对比。"
-        ],
-        "note": "查阅日期：2026 年 12 月 25 日；PromptQuorum 未安装或测试 AutoDoc。"
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -3080,7 +3306,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "评测版本：1.3.6，据 GitHub 发布页于 2026 年 12 月 16 日发布，是检查时的最新上游版本。应用在首次启动时下载模型。PromptQuorum 没有下载安装包，已读资料中也没有提到是否经过代码签名。"
+        "note": "评测版本：1.3.6，据 GitHub 发布页于 2026 年 12 月 16 日发布。应用首次启动时下载模型。"
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "如何安装 AutoDoc",
+        "content": [
+          "**从 GitHub 发布页下载安装程序，授予权限，等待一次性模型下载。**"
+        ],
+        "numberedItems": [
+          "在[最新发布页](https://github.com/DuetDisplay/AutoDoc/releases/latest)下载 macOS .dmg（Apple Silicon）或 Windows .exe。",
+          "Mac 上将 AutoDoc 拖入“应用程序”，Windows 上运行安装程序。",
+          "打开并授予屏幕、麦克风和系统音频权限。",
+          "等待下载本地模型（约 10 GB，仅一次）。",
+          "可选：连接日历并设置会议自动录制。"
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -3127,6 +3367,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "不支持 Intel Mac 和 ARM 版 Windows。Ask AI（测试版）只出现在以 GPU 加速运行 qwen3:4b-instruct 纪要模型的电脑上；8 GB 电脑使用较小的 llama3.2:3b。来源：README。"
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "content": [
+          "**AutoDoc 自行下载并管理本地模型，包括独立的 Ollama 实例。**"
+        ],
+        "items": [
+          "英语转录：Mac 用 MLX Whisper distil-large-v3，Windows 用 Parakeet TDT 0.6B v3；其他语言用 Canary 或 Whisper large-v3-turbo。",
+          "纪要：默认 `qwen3:4b-instruct`，低配电脑用 `llama3.2:3b`。",
+          "Ask AI 检索使用 `qwen3-embedding:0.6b`。",
+          "[FAQ](https://getautodoc.com/faq) 称该 Ollama 实例与你自行安装的相互独立。"
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "价格",
@@ -3157,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "资料确认的功能",
         "content": [
-          "**以下每一项都来自 AutoDoc 官网、README 或更新日志；均未经测试。**"
+          "**以下功能来自 AutoDoc 官网、README 和更新日志。**"
         ],
         "items": [
           "**录制。** 屏幕、麦克风和系统音频分轨录制；AutoDoc 把麦克风标为 Me，把合并的系统音频标为 Them，不会识别每位远程参与者。",
@@ -3166,6 +3419,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**回放与搜索。** 点击纪要时间戳即可回放该时刻；全文搜索覆盖所有文字记录和纪要。",
           "**Ask AI（测试版）。** 跨会议提问在电脑上回答，使用 qwen3:4b-instruct 和 qwen3-embedding:0.6b 搜索索引。",
           "**导出。** 纪要可复制为纯文本，或导出为 PDF、Word、Markdown；README 提醒在依赖前先检查生成的纪要。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "Zoom、Meet、Teams、Webex 或 Slack 会议开始时，按 AutoDoc 提示开始录制。",
+          "点击笔记时间戳，核对说了什么、展示了什么。",
+          "用 Ask AI（测试版）询问过往会议做过哪些决定。",
+          "导出为 PDF、Word 或 Markdown，或复制为纯文本。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "以为纪要会列出行动项。目前不包含（[FAQ](https://getautodoc.com/faq)）。",
+          "未经同意就录音。按条款由你负责。",
+          "安装到 Intel Mac 或 Windows on Arm，两者均不支持。",
+          "在 8GB 电脑上期待其他语言，它只处理英语。",
+          "期待区分每位远端发言人，系统音频统一标为“Them”。"
         ]
       },
       "privacy": {
@@ -3178,7 +3452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上是开发者的说法；PromptQuorum 没有审计代码或网络流量。服务条款要求你自己承担录制他人所需的同意，并称文字记录和 AI 纪要可能不准确。"
+            "text": "[使用条款](https://getautodoc.com/terms)要求你负责在录制他人前取得同意，并称转录和 AI 纪要可能不准确。若系统密钥库不可用，加密密钥将在本地保存且无操作系统保护。"
           }
         ]
       },
@@ -3189,16 +3463,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**在较新的 Mac 或 Windows 电脑上频繁开视频会议的人，** 想把纪要和可回放的录像留在自己电脑上。",
           "**不想把会议音频发送到云服务的团队，** 并且能接受约 10 GB 的下载。",
           "**偏好开源软件的读者：** AGPL-3.0，代码可供检查。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们无法确认的内容",
-        "items": [
-          "**纪要质量。** PromptQuorum 没有录制会议，因此摘要质量以及 Me 与 Them 标注都是开发者的说法。",
-          "**待办事项。** 常见问题称暂时省略；已读资料没有给出恢复时间。",
-          "**离线使用。** PromptQuorum 没有在断网状态下测试，也没有检查其网络流量。",
-          "**安装包与开发方。** 没有找到关于代码签名的说明，已读页面也没有公司地址或所在国家。"
         ]
       },
       "vsAlternatives": {
@@ -3268,7 +3532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "AutoDoc 是一款免费的 AGPL-3.0 会议纪要应用，据其 README，录制、转写、纪要和 Ask AI 都留在你的 Mac 或 Windows 电脑上，不需要账号或 API 密钥。它更新较勤，并公开说明了模型和系统要求。另一方面，常见问题称纪要目前不含待办事项，首次设置要下载约 10 GB，8 GB 电脑仅支持英语，已读页面没有公司地址或国家，而且 PromptQuorum 没有测试其中任何一项。它适合想要本地 AI 会议纪要、并愿意自己核对文字记录中后续事项的人；现在就需要纪要含待办事项的用户可以对比 [Meetily](/zh/power-local-llm/meetily-review) 或 [Anarlog](/zh/power-local-llm/anarlog-review)。"
+        "content": "如果你想要免费开源、可回放屏幕、数据留在自己 Mac 或 PC 上的会议纪要，AutoDoc 值得一用。使用前请注意：[FAQ](https://getautodoc.com/faq) 称目前纪要不含行动项，请查看文字记录。"
       },
       "sources": {
         "id": "sources",
@@ -3293,18 +3557,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "AutoDoc 리뷰: 로컬 AI 회의록, 할 일 항목은 빠집니다",
-    "seoTitle": "AutoDoc 회의록에 할 일 항목이 빠집니다: 설치 전 확인",
-    "intro": "AutoDoc은 Duet Display, Inc.가 만든 Mac·Windows용 무료 오픈소스 회의록 앱입니다. 화면, 마이크, 시스템 오디오를 녹화·녹음하고, 개발사에 따르면 내 컴퓨터에서 로컬 AI로 전사와 요약을 처리합니다. 이 리뷰는 2026년 12월 25일에 확인한 공식 사이트, README, 개인정보 처리방침, 1.3.6 버전 릴리스를 바탕으로 하며, PromptQuorum은 AutoDoc을 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "AutoDoc의 로컬 AI 회의록에는 현재 할 일 항목이 빠집니다. 모델에 약 10GB, Apple Silicon 또는 Windows 10이 필요합니다. 개인정보와 대안.",
-    "twitterDescription": "AutoDoc의 로컬 AI 회의록에는 현재 할 일 항목이 빠집니다. 모델에 약 10GB, Apple Silicon 또는 Windows 10이 필요합니다. 개인정보와 대안.",
+    "title": "AutoDoc 리뷰: 화면을 다시 보는 로컬 회의록",
+    "seoTitle": "AutoDoc 리뷰: 화면을 다시 보는 로컬 회의록",
+    "intro": "AutoDoc은 Duet Display, Inc.가 만든 Mac·Windows용 무료 오픈소스 회의록 앱입니다. 화면, 마이크, 시스템 오디오를 녹화하고 로컬 AI로 전사본과 노트를 만듭니다. 이 리뷰는 버전 1.3.6을 기준으로 설치, 요구 사항, 로컬 모델, 개인정보, 대안을 다룹니다.",
+    "metaDescription": "AutoDoc 리뷰: Mac·Windows용 무료 AGPL-3.0 회의록 앱. 노트의 타임스탬프를 누르면 녹화 화면의 그 순간을 재생합니다. 설치, 모델, 개인정보.",
+    "twitterDescription": "AutoDoc 리뷰: Mac·Windows용 무료 AGPL-3.0 회의록 앱. 노트의 타임스탬프를 누르면 녹화 화면의 그 순간을 재생합니다. 설치, 모델, 개인정보.",
     "audience": "Mac이나 Windows PC에서 화상 회의를 녹화하며, AutoDoc에 필요한 환경과 비용, 회의록에서 빠지는 내용, 출처로 확인되지 않는 개인정보 관련 주장을 알고 싶은 분.",
     "readTime": "6분 읽기",
     "educationalLevel": "Beginner",
@@ -3323,11 +3587,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows PC with 8 GB RAM or more",
       "DirectML GPU"
     ],
-    "leadAnswerBlock": "**AutoDoc(버전 1.3.6, 2026년 12월 16일 공개)은 Apple Silicon Mac과 Windows PC용 무료 회의록 앱(AGPL-3.0)으로, 전사와 메모 작성을 내 컴퓨터의 로컬 AI로 처리합니다.** **공식 FAQ에 따르면 생성된 회의록에서 할 일 항목(action items)은 현재 빠지므로, 후속 조치는 전사본에서 직접 확인해야 합니다.**",
+    "leadAnswerBlock": "**AutoDoc은 화면까지 녹화하는 무료(AGPL-3.0) 회의록 앱으로, 노트의 타임스탬프를 누르면 그 순간을 다시 볼 수 있습니다.** README에 따르면 전사, 노트, Ask AI(베타)가 Apple Silicon Mac이나 Windows PC에서 실행되며 AutoDoc 계정이나 AI API 키가 필요 없습니다. 버전 1.3.6은 2026년 12월 16일에 나왔습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "AutoDoc은 오프라인에서 작동하나요?",
-        "answer": "README에 따르면 설정 후에는 그렇습니다. 모델을 내려받은 뒤에는 녹화, 전사, 회의록 작성이 오프라인으로 동작합니다. 첫 실행의 모델 다운로드와 업데이트, 캘린더 동기화에는 네트워크가 필요합니다.",
+        "question": "AutoDoc의 특징은 무엇인가요?",
+        "answer": "회의 소리와 함께 화면을 녹화하므로 노트의 타임스탬프를 누르면 그 순간이 재생됩니다. README에 따르면 모델을 내려받은 뒤에는 녹음, 전사, 노트가 오프라인에서 작동합니다.",
         "bullets": [
           "macOS 14 이상의 Apple Silicon Mac과 64비트 Windows 10 이상에서 실행됩니다.",
           "최소 8GB RAM이 필요하며, 프로젝트는 16GB 이상을 권장합니다.",
@@ -3343,10 +3607,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "quick-answer"
       },
       {
-        "label": "AutoDoc 설치 전에",
-        "anchor": "before-you-install"
-      },
-      {
         "label": "AutoDoc이란?",
         "anchor": "what-is-autodoc"
       },
@@ -3355,8 +3615,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "AutoDoc 설치 방법",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "요구 사항",
         "anchor": "requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
       },
       {
         "label": "가격",
@@ -3367,16 +3635,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "key-features"
       },
       {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
+      },
+      {
         "label": "데이터 흐름과 개인정보",
         "anchor": "privacy"
       },
       {
         "label": "추천 대상",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "확인하지 못한 내용",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "경쟁 앱과 대안",
@@ -3419,27 +3691,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "설정: 첫 실행에서 로컬 모델과 런타임을 내려받으며, README는 약 10GB의 여유 공간을 요구합니다.",
           "언어: 지원 하드웨어에서 27개 회의 언어, 8GB 컴퓨터는 영어만 지원합니다.",
           "비용: 무료이며, FAQ에 따르면 이후 팀·기업용 유료 요금제가 나올 수 있습니다.",
-          "근거: 2026년 12월 25일에 확인한 공식 사이트, README, 개인정보 처리방침, 릴리스 페이지이며 직접 테스트는 하지 않았습니다."
+          "다시 보기: 노트의 타임스탬프가 화면 녹화의 해당 순간으로 이동합니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 AutoDoc을 설치, 실행, 측정하지 않았습니다. 아래의 회의록 품질, 속도, 개인정보에 관한 내용은 개발사의 주장입니다."
+            "text": "PromptQuorum은 AutoDoc을 설치하거나 테스트하지 않았습니다. 이 리뷰는 2027년 1월 1일에 확인한 공식 사이트, README, 개인정보 처리방침, 릴리스 페이지를 바탕으로 하며, 품질과 개인정보에 관한 설명은 개발사의 주장입니다."
           }
         ]
-      },
-      "beforeYouInstall": {
-        "id": "before-you-install",
-        "title": "AutoDoc 설치 전에",
-        "content": "**AutoDoc의 회의록에는 현재 할 일 항목이 빠지고 앱은 화면과 오디오를 녹화하므로, 첫 회의 전에 무엇이 빠지는지와 사용자의 책임이 무엇인지 확인하세요.**",
-        "items": [
-          "공식 사이트가 앞세우지 않는 점: [FAQ](https://getautodoc.com/faq)에 따르면 Next Steps가 꺼져 있는 동안 생성된 회의록에서 할 일 항목이 빠지며, 할 일로 분류된 정보도 빠질 수 있습니다.",
-          "알려진 제한: [README](https://github.com/DuetDisplay/AutoDoc)에 따르면 Intel Mac과 ARM용 Windows는 지원되지 않고, 8GB 컴퓨터는 영어만, 더 작은 회의록 모델, 회의 후 더 긴 대기 시간을 겪습니다.",
-          "주의: [이용 약관](https://getautodoc.com/terms)은 다른 사람을 녹화하기 전에 필요한 동의를 받을 책임을 사용자에게 지웁니다. README에 따르면 운영체제의 키 저장소를 쓸 수 없으면 암호화 키가 OS 보호 없이 로컬에 저장됩니다.",
-          "대안: [Meetily](/ko/power-local-llm/meetily-review), [Anarlog](/ko/power-local-llm/anarlog-review), [MacParakeet](/ko/power-local-llm/macparakeet-review).",
-          "이 페이지가 더하는 것: 플랫폼별 요구 사항, README가 밝힌 모델, 다른 로컬 회의 도구와의 비교."
-        ],
-        "note": "2026년 12월 25일에 확인했습니다. PromptQuorum은 AutoDoc을 설치하거나 테스트하지 않았습니다."
       },
       "overview": {
         "id": "what-is-autodoc",
@@ -3481,7 +3740,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "받는 방법": "[github.com/DuetDisplay/AutoDoc](https://github.com/DuetDisplay/AutoDoc)"
           }
         ],
-        "note": "확인한 버전: 1.3.6. GitHub 릴리스 페이지에 따르면 2026년 12월 16일에 공개되었으며 확인 시점의 최신 업스트림 릴리스입니다. 앱은 첫 실행 때 모델을 내려받습니다. PromptQuorum은 설치 파일을 내려받지 않았고, 확인한 출처에는 코드 서명 여부가 나와 있지 않습니다."
+        "note": "확인한 버전: GitHub 릴리스 페이지에 따르면 2026년 12월 16일 공개된 1.3.6. 앱은 첫 실행 때 모델을 내려받습니다."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "AutoDoc 설치 방법",
+        "content": [
+          "**GitHub 릴리스 페이지에서 설치 파일을 받고 권한을 허용한 뒤 한 번의 모델 다운로드를 기다립니다.**"
+        ],
+        "numberedItems": [
+          "[최신 릴리스](https://github.com/DuetDisplay/AutoDoc/releases/latest)에서 macOS용 .dmg(Apple Silicon) 또는 Windows용 .exe를 받습니다.",
+          "Mac은 AutoDoc을 응용 프로그램으로 끌어 놓고, Windows는 설치 파일을 실행합니다.",
+          "열어서 화면, 마이크, 시스템 오디오 권한을 허용합니다.",
+          "로컬 모델을 내려받을 때까지 기다립니다(약 10GB, 한 번).",
+          "원하면 캘린더를 연결하고 일정 자동 녹화를 설정합니다."
+        ]
       },
       "requirements": {
         "id": "requirements",
@@ -3528,6 +3801,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Intel Mac과 ARM용 Windows는 지원되지 않습니다. Ask AI(베타)는 GPU 가속으로 qwen3:4b-instruct 회의록 모델을 실행하는 컴퓨터에만 나타나며, 8GB 컴퓨터는 더 작은 llama3.2:3b를 씁니다. 출처: README."
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "content": [
+          "**AutoDoc은 전용 Ollama를 포함한 로컬 모델을 직접 내려받고 관리합니다.**"
+        ],
+        "items": [
+          "영어 전사: Mac은 MLX Whisper distil-large-v3, Windows는 Parakeet TDT 0.6B v3이며 다른 언어는 Canary나 Whisper large-v3-turbo를 씁니다.",
+          "노트: 기본 `qwen3:4b-instruct`, 저사양 컴퓨터는 `llama3.2:3b`.",
+          "Ask AI 검색은 `qwen3-embedding:0.6b`를 씁니다.",
+          "[FAQ](https://getautodoc.com/faq)에 따르면 이 Ollama는 직접 설치한 Ollama와 별개입니다."
+        ]
+      },
       "pricing": {
         "id": "pricing",
         "title": "가격",
@@ -3558,7 +3844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "출처로 확인된 기능",
         "content": [
-          "**아래 항목은 모두 AutoDoc 공식 사이트, README, 변경 내역에서 가져왔으며 테스트하지 않았습니다.**"
+          "**아래 기능은 AutoDoc 웹사이트, README, 변경 이력에 근거합니다.**"
         ],
         "items": [
           "**녹화.** 화면, 마이크, 시스템 오디오를 별도 트랙으로 녹화합니다. 마이크는 Me, 합쳐진 시스템 오디오는 Them으로 표시되며 원격 참가자를 개별로 구분하지는 않습니다.",
@@ -3567,6 +3853,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**재생과 검색.** 메모의 타임스탬프를 누르면 해당 장면을 재생하고, 전체 텍스트 검색이 모든 전사본과 회의록을 대상으로 합니다.",
           "**Ask AI(베타).** 여러 회의에 걸친 질문에 컴퓨터 안에서 qwen3:4b-instruct와 qwen3-embedding:0.6b 검색 인덱스로 답합니다.",
           "**내보내기.** 메모를 일반 텍스트로 복사하거나 PDF, Word, Markdown으로 내보낼 수 있으며, README는 생성된 회의록을 믿기 전에 검토하라고 안내합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "Zoom, Meet, Teams, Webex, Slack 회의가 시작될 때 AutoDoc이 제안하면 녹화를 시작합니다.",
+          "노트의 타임스탬프를 눌러 무엇이 말해지고 보였는지 확인합니다.",
+          "Ask AI(베타)에 지난 회의에서 결정한 내용을 묻습니다.",
+          "PDF, Word, Markdown으로 내보내거나 텍스트로 복사합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "노트에 액션 아이템이 나올 거라 기대하기. 현재는 빠집니다([FAQ](https://getautodoc.com/faq)).",
+          "동의 없이 녹음하기. 약관상 사용자 책임입니다.",
+          "Intel Mac이나 Windows on Arm에 설치하기. 둘 다 지원하지 않습니다.",
+          "8GB 컴퓨터에서 다른 언어를 기대하기. 영어만 처리합니다.",
+          "원격 참가자별 이름을 기대하기. 시스템 오디오는 「Them」으로 표시됩니다."
         ]
       },
       "privacy": {
@@ -3579,7 +3886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이는 개발사의 설명이며, PromptQuorum은 코드나 네트워크 트래픽을 감사하지 않았습니다. 이용 약관은 다른 사람을 녹화할 때 필요한 동의를 사용자 책임으로 두고, 전사본과 AI 회의록이 부정확할 수 있다고 밝힙니다."
+            "text": "[이용 약관](https://getautodoc.com/terms)은 타인을 녹음하기 전 동의를 사용자의 책임으로 두며, 전사본과 AI 노트가 부정확할 수 있다고 밝힙니다. 시스템 키 저장소가 없으면 암호화 키는 OS 보호 없이 로컬에 저장됩니다."
           }
         ]
       },
@@ -3590,16 +3897,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**최신 Mac이나 Windows PC에서 화상 회의가 많은 분**으로, 회의록과 다시 재생할 수 있는 녹화본을 내 컴퓨터에 보관하고 싶은 분.",
           "**회의 오디오를 클라우드 서비스로 보내고 싶지 않은 팀**으로, 약 10GB 다운로드를 받아들일 수 있는 분.",
           "**오픈소스 소프트웨어를 선호하는 분.** AGPL-3.0으로 코드를 확인할 수 있습니다."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 내용",
-        "items": [
-          "**회의록 품질.** PromptQuorum은 회의를 녹화하지 않았으므로 요약 품질과 Me·Them 표시는 개발사의 주장입니다.",
-          "**할 일 항목.** FAQ는 당분간 빠진다고 하지만, 확인한 출처에는 다시 포함되는 시점이 없습니다.",
-          "**오프라인 사용.** PromptQuorum은 네트워크를 끄고 테스트하지 않았고 트래픽도 확인하지 않았습니다.",
-          "**설치 파일과 개발사.** 코드 서명에 관한 설명을 찾지 못했고, 확인한 페이지에는 회사 주소나 국가가 나와 있지 않습니다."
         ]
       },
       "vsAlternatives": {
@@ -3669,7 +3966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "AutoDoc은 README에 따르면 녹화, 전사, 회의록, Ask AI를 Mac이나 Windows PC 안에 두고 계정이나 API 키가 필요 없는 무료(AGPL-3.0) 회의록 앱입니다. 정기적으로 업데이트되고 모델과 요구 사항을 공개적으로 문서화합니다. 반면 FAQ에 따르면 회의록에 현재 할 일 항목이 빠지고, 첫 설정에서 약 10GB를 내려받으며, 8GB 컴퓨터는 영어만 지원하고, 확인한 페이지에 회사 주소나 국가가 없으며, PromptQuorum은 어느 것도 테스트하지 않았습니다. 로컬 AI 회의록을 써 보고 후속 조치를 전사본에서 확인할 수 있는 분에게 맞습니다. 지금 당장 회의록에 할 일 항목이 필요하다면 [Meetily](/ko/power-local-llm/meetily-review)나 [Anarlog](/ko/power-local-llm/anarlog-review)를 비교해 보세요."
+        "content": "화면 다시 보기가 되고 자료가 내 Mac이나 PC에 남는 무료 오픈소스 회의록을 원한다면 AutoDoc은 쓸 만합니다. 쓰기 전에 확인하세요. [FAQ](https://getautodoc.com/faq)에 따르면 현재 액션 아이템은 노트에 포함되지 않으니 전사본을 확인하세요."
       },
       "sources": {
         "id": "sources",
@@ -3693,5 +3990,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

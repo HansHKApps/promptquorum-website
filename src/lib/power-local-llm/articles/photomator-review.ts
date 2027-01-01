@@ -18,12 +18,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-en.webp",
-    "title": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
-    "seoTitle": "Photomator Review: ML Photo Editor for Apple Devices",
+    "title": "Photomator Review: Auto Enhance Trained on 20M Pro Photos",
+    "seoTitle": "Photomator Review: Auto Enhance Trained on 20M Pro Photos",
     "intro": "Photomator is a photo editor for Mac, iPhone, iPad and Apple Vision Pro. According to the maker, its machine-learning tools (Auto Enhance, Super Resolution, Denoise, Smart Deband, selections, ML Crop and Match Colors) build on technologies such as Core ML and Apple silicon. It is closed source and sold through the App Store as a subscription or a one-time licence. This review reflects the maker's pages and the App Store listing as checked on 24 December 2026; the newest listed version, 3.4.15, is dated 27 August 2026.",
-    "metaDescription": "Photomator review: Mac, iPhone and iPad photo editor with ML tools built on Core ML and Apple silicon, per the maker. Prices, platforms, open questions.",
-    "twitterDescription": "Photomator review: a photo editor for Apple devices with ML tools. What the maker says about Core ML, the plans and prices, and why the maintenance warning applies.",
+    "metaDescription": "Photomator review: one-tap Auto Enhance trained on 20 million pro photos, per the maker, plus Super Resolution and batch editing on Mac, iPhone and iPad.",
+    "twitterDescription": "Photomator review: one-tap Auto Enhance trained on 20 million pro photos, per the maker, with adjustments you can fine-tune. Setup, plans, prices and alternatives.",
     "audience": "Mac, iPhone and iPad photographers who want to know what Photomator's ML tools are built on according to the maker, what the plans cost and which questions the maker's pages leave open.",
     "readTime": "7 min read",
     "educationalLevel": "Beginner",
@@ -39,16 +38,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator is a closed-source photo editor for Mac, iPhone, iPad and Apple Vision Pro whose machine-learning tools (Auto Enhance, Super Resolution, Denoise, Smart Deband, subject, sky and background selection, ML Crop, Match Colors) build, according to the maker, on technologies such as Core ML and Apple silicon.** The maker's pages do not say in so many words where each tool is processed. The newest version, 3.4.15, is dated 27 August 2026, more than 90 days ago, so a maintenance warning applies.",
+    "leadAnswerBlock": "**Photomator gives you a one-tap starting edit from a machine-learning model that, per the maker’s App Store listing, was trained on 20 million professional photos, and you can fine-tune every adjustment it makes.** It runs on Mac, iPhone, iPad and Apple Vision Pro, and one licence covers them all. The newest version, 3.4.15, is dated 27 August 2026, more than 90 days ago, so a maintenance warning applies.",
     "quickAnswerTop": {
       "en": {
-        "question": "Do Photomator's ML tools run on my own device?",
-        "answer": "The maker says Photomator takes advantage of technologies such as Core ML and Apple silicon, and its App Store privacy label lists only purchases and diagnostics as collected data. The maker's pages read do not say per tool where the ML runs or whether the app works offline, and they name no cloud-based AI feature. PromptQuorum has not inspected network traffic.",
+        "question": "What makes Photomator worth trying?",
+        "answer": "Auto Enhance improves light and colour in one tap, then shows each change in its own adjustment so you can keep, tune or switch it off. According to the maker, the algorithm learned from 20 million pro photos.",
         "bullets": [
-          "Closed source; free App Store download with in-app purchases: a monthly or yearly subscription or a one-time lifetime licence, per the App Store listing.",
-          "According to the maker, one licence unlocks Photomator on Mac, iPhone, iPad and Apple Vision Pro.",
-          "ML tools named by the maker: Auto Enhance, Super Resolution, Denoise, Smart Deband, AI masking, ML Crop and Match Colors.",
-          "Requirements per the maker: macOS 13 or later, iOS and iPadOS 17 or later, visionOS 1.0 or later.",
+          "One licence unlocks Photomator on Mac, iPhone, iPad and Apple Vision Pro, according to the maker.",
+          "Super Resolution, Denoise, Smart Deband and AI masking are in the same app.",
+          "Batch workflows apply edits to many photos at once.",
+          "Closed source; subscription or one-time lifetime licence, per the App Store listing.",
           "Newest version 3.4.15, dated 27 August 2026: maintenance warning on."
         ],
         "updatedDate": "2026-12"
@@ -72,8 +71,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "How to Set Up Photomator",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "ML Tools and What the Maker Says",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -82,10 +93,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Who Should Use It",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Competitors and Alternatives",
@@ -128,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Maker: the footer of the Photomator page names Apple Inc., Cupertino, California, as corporate address and carries a copyright line for Apple Inc.",
           "Scope: photo editing and photo management with ML-assisted tools; it is not a chat or language-model assistant.",
           "Platforms: Mac, iPhone, iPad and Apple Vision Pro; the maker lists no Windows or Android version.",
-          "Open question: the maker names the technologies the app uses, but not per tool whether processing happens on the device; PromptQuorum did not inspect network traffic."
+          "Open question: the maker names the technologies the app uses, but not per tool whether processing happens on the device."
         ],
         "callouts": [
           {
@@ -230,13 +237,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Other systems",
             "What the sources say": "No Windows, Android or Linux version is listed"
-          },
-          {
-            "Item": "RAM and graphics",
-            "What the sources say": "No figure on the pages read"
           }
         ],
-        "note": "These figures come from the App Store listing and the maker's support FAQ. PromptQuorum did not measure speed or memory use on any hardware."
+        "note": "These figures come from the App Store listing and the maker's support FAQ."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "How to Set Up Photomator",
+        "content": [
+          "**Photomator comes from the App Store; these steps follow the maker’s user guide.**"
+        ],
+        "numberedItems": [
+          "Download Photomator from the App Store on your Mac, iPhone, iPad or Apple Vision Pro.",
+          "Subscribe or buy the lifetime licence inside the app; on a second device, choose Restore Purchase instead.",
+          "Open Photomator and allow access to your Photos library, either to selected photos or to all of them.",
+          "Pick a photo in the Photos or Files browser, including folders on iCloud Drive, external drives or SD cards.",
+          "Tap Auto Enhance, then use the compare button to see the before and after.",
+          "Fine-tune single adjustments and tap Done; edits are saved and stay editable."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -284,10 +302,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "ML tool": "Repair",
-            "What the maker says": "Removes unwanted objects; not labelled ML on the pages read"
+            "What the maker says": "Removes imperfections or whole objects; listed with the ML features"
           }
         ],
-        "note": "These are the maker's descriptions from its page and the App Store listing. Core ML is Apple's framework for running machine-learning models inside apps; the maker names it as a technology but does not say per tool whether work happens on the device, nor which models are used. PromptQuorum did not test quality or speed."
+        "note": "These are the maker's descriptions from its page and the App Store listing. Core ML is Apple's framework for running machine-learning models inside apps; the maker names it as a technology but does not say per tool whether work happens on the device, nor which models are used."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**A fast first edit.** Apply Auto Enhance, then turn off the ML result on any single adjustment you prefer to set yourself.",
+          "**Bigger prints from small photos.** Super Resolution is in the More menu; on iPhone and iPad it upscales 1.5x, 2x or 3x, chosen automatically.",
+          "**A whole shoot at once.** Select many photos and run a batch workflow, then save or export the results.",
+          "**RAW from your camera.** The maker lists support for over 750 RAW formats, including Apple ProRAW."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Buying twice.** One licence covers your Apple devices; on a new one use Restore Purchase.",
+          "**Photos missing from the browser.** If you allowed access to selected photos only, widen it to all photos.",
+          "**Expecting Super Resolution to enlarge big files.** Per the user guide, on iPhone and iPad already large photos get artifact and noise cleanup instead of upscaling.",
+          "**Stacking presets before correcting colour.** The maker’s FAQ advises correcting with ML Enhance first, then grading, using adjustment layers."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -299,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are declarations by the maker and the App Store, not audit results. PromptQuorum has not inspected network traffic and cannot say whether any tool sends image data to a server; the pages read do not say whether the app works offline."
+            "text": "These are declarations by the maker and the App Store, not audit results. The maker’s pages do not say whether any tool sends image data to a server or whether the app works offline."
           }
         ]
       },
@@ -310,17 +348,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Mac, iPhone and iPad photographers** who want one editor with RAW support, batch editing and ML-assisted tools across Apple devices under one licence, per the maker.",
           "**Buyers who prefer a one-time licence** and accept the lifetime price of $119.99 on the US App Store; the maker says the subscription and the lifetime licence offer identical features.",
           "**Apple Photos users:** according to the maker, edits made in the photo browser sync with the Photos library, and edits can sync through iCloud Drive."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Where each ML tool runs.** The maker names Core ML and Apple silicon but does not say per tool whether processing happens on the device.",
-          "**Offline use.** The pages read do not state whether the app works without an internet connection.",
-          "**Maintenance.** The newest version is dated 27 August 2026; the version history also lists 3.4.14 (9 April 2026) and 3.4.13 (28 January 2026), and the pages read publish no roadmap.",
-          "**Quality.** Auto Enhance, Super Resolution, Denoise and selection quality were not tested.",
-          "**Prices.** Prices differ by country and the listing shows several price points; only the standard tier is quoted."
         ]
       },
       "vsAlternatives": {
@@ -380,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I try it first?",
-            "a": "The maker's subscription support page mentions a 7-day free trial; the pages read do not list what the trial includes."
+            "a": "The maker's subscription support page mentions a 7-day free trial."
           },
           {
             "q": "Is it still maintained?",
@@ -391,7 +418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Photomator combines RAW editing, photo management and ML-assisted tools for Mac, iPhone and iPad under one licence, and the maker says those tools build on Core ML and Apple silicon. Against that, it is closed source and limited to Apple platforms, the maker does not state per tool where processing happens or whether the app works offline, the newest version is dated 27 August 2026 (more than 90 days ago, so the maintenance warning applies) and PromptQuorum did not test anything hands-on. It suits Apple-device photographers who accept those open questions; anyone who needs a verified offline workflow, open source or a non-Apple platform should look elsewhere."
+        "content": "Pick Photomator if you want a quick start to your edits across Mac, iPhone and iPad under one licence: Auto Enhance, which the maker says learned from 20 million pro photos, leaves every adjustment open to you, and RAW editing, photo management and batch workflows are in the same app. It is closed source and limited to Apple platforms, and the newest version is dated 27 August 2026, so check the App Store for updates before you buy. Anyone who needs open source or a non-Apple platform should look at the alternatives below."
       },
       "sources": {
         "id": "sources",
@@ -403,7 +430,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Photomator support: general questions](https://support.pixelmator.com/faq-photomator/general/general-questions) — system requirements and iCloud sync, checked 24 December 2026.",
           "[Photomator support: App Store and purchases](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — subscription, lifetime licence, one licence for all devices, checked 24 December 2026.",
           "[Photomator support: manage your subscription](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — payment options and 7-day trial, checked 24 December 2026.",
-          "[Apple privacy policy](https://www.apple.com/legal/privacy/en-ww/) — the privacy policy linked from the Photomator page, checked 24 December 2026."
+          "[Apple privacy policy](https://www.apple.com/legal/privacy/en-ww/) — the privacy policy linked from the Photomator page, checked 24 December 2026.",
+          "[User guide: open or import a photo](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — checked 1 January 2027.",
+          "[User guide: Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — checked 1 January 2027.",
+          "[User guide: Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — checked 1 January 2027.",
+          "[User guide: batch edit photos](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — checked 1 January 2027.",
+          "[FAQ: ML features and filters](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — checked 1 January 2027."
         ]
       },
       "relatedReading": {
@@ -420,13 +452,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
-      "description": "Photomator review: a closed-source photo editor for Mac, iPhone, iPad and Apple Vision Pro whose ML tools build on Core ML and Apple silicon, per the maker. Prices, platforms and open questions.",
+      "headline": "Photomator Review: Auto Enhance Trained on 20M Pro Photos",
+      "description": "Photomator review: one-tap Auto Enhance trained on 20 million pro photos, per the maker, plus Super Resolution and batch editing on Mac, iPhone and iPad.",
       "url": "https://www.promptquorum.com/power-local-llm/photomator-review",
       "inLanguage": "en",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -484,6 +538,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "item": "https://www.promptquorum.com/power-local-llm/photomator-review"
         }
       ]
+    },
+    "originalSource": "https://www.pixelmator.com/photomator/",
+    "nugget": {
+      "angle": "one-tap Auto Enhance trained on professional photos, every change adjustable",
+      "fact": "The App Store listing says Auto Enhance uses a machine learning algorithm trained on 20 million pro photos; the user guide says every change it makes can be fine-tuned.",
+      "sourceUrl": "https://apps.apple.com/us/app/photomator-photo-editor/id1444636541",
+      "readDate": "2027-01-01"
     }
   },
   "de": {
@@ -493,12 +554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-de.webp",
-    "title": "Photomator Rezension: Fotoeditor mit ML-Werkzeugen für Mac, iPhone und iPad",
-    "seoTitle": "Photomator Rezension: ML-Fotoeditor für Apple-Geräte",
+    "title": "Photomator Review: Auto-Optimierung mit 20 Mio. Profifotos",
+    "seoTitle": "Photomator Review: Auto-Optimierung mit 20 Mio. Profifotos",
     "intro": "Photomator ist ein Fotoeditor für Mac, iPhone, iPad und Apple Vision Pro. Laut Hersteller beruhen die Werkzeuge mit maschinellem Lernen (Auto Enhance, Super Resolution, Denoise, Smart Deband, Auswahlen, ML Crop und Match Colors) auf Technologien wie Core ML und Apple Silicon. Das Programm ist nicht quelloffen und wird über den App Store als Abonnement oder als einmalige Lizenz verkauft. Diese Rezension gibt die Seiten des Herstellers und den App-Store-Eintrag mit Stand vom 24. Dezember 2026 wieder; die neueste aufgeführte Version 3.4.15 stammt vom 27. August 2026.",
-    "metaDescription": "Photomator Rezension: Fotoeditor für Mac, iPhone und iPad mit ML-Werkzeugen auf Core-ML-Basis, laut Hersteller. Preise, Plattformen, offene Fragen.",
-    "twitterDescription": "Photomator Rezension: ein Fotoeditor für Apple-Geräte mit ML-Werkzeugen. Was der Hersteller zu Core ML sagt, welche Tarife und Preise gelten und warum die Wartungswarnung gilt.",
+    "metaDescription": "Photomator Review: Auto-Optimierung per Tipp, laut Hersteller mit 20 Mio. Profifotos trainiert, plus Super Resolution und Stapelbearbeitung für Apple.",
+    "twitterDescription": "Photomator Review: Auto-Optimierung per Tipp, laut Hersteller mit 20 Millionen Profifotos trainiert, jede Anpassung bleibt änderbar. Einrichtung, Preise, Alternativen.",
     "audience": "Fotografinnen und Fotografen mit Mac, iPhone und iPad, die wissen möchten, worauf die ML-Werkzeuge von Photomator laut Hersteller beruhen, was die Tarife kosten und welche Fragen die Seiten des Herstellers offenlassen.",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -514,16 +574,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator ist ein nicht quelloffener Fotoeditor für Mac, iPhone, iPad und Apple Vision Pro, dessen Werkzeuge mit maschinellem Lernen (Auto Enhance, Super Resolution, Denoise, Smart Deband, Auswahl von Motiv, Himmel und Hintergrund, ML Crop, Match Colors) laut Hersteller auf Technologien wie Core ML und Apple Silicon beruhen.** Wo jedes Werkzeug verarbeitet wird, sagen die Seiten des Herstellers nicht ausdrücklich. Die neueste Version 3.4.15 stammt vom 27. August 2026, liegt also mehr als 90 Tage zurück, daher gilt eine Wartungswarnung.",
+    "leadAnswerBlock": "**Photomator liefert per Tipp eine erste Bearbeitung aus einem ML-Modell, das laut App-Store-Eintrag mit 20 Millionen Profifotos trainiert wurde, und jede Anpassung lässt sich nachregeln.** Die App läuft auf Mac, iPhone, iPad und Apple Vision Pro, eine Lizenz gilt für alle. Die neueste Version 3.4.15 stammt vom 27. August 2026, liegt also mehr als 90 Tage zurück, daher gilt eine Wartungswarnung.",
     "quickAnswerTop": {
       "de": {
-        "question": "Laufen die ML-Werkzeuge von Photomator auf meinem eigenen Gerät?",
-        "answer": "Laut Hersteller nutzt Photomator Technologien wie Core ML und Apple Silicon, und das Datenschutzlabel im App Store nennt nur Käufe und Diagnosedaten als erhobene Daten. Die gelesenen Seiten des Herstellers sagen nicht je Werkzeug, wo das maschinelle Lernen läuft oder ob die App offline funktioniert, und nennen keine KI-Funktion in der Cloud. PromptQuorum hat den Netzwerkverkehr nicht untersucht.",
+        "question": "Warum lohnt sich ein Blick auf Photomator?",
+        "answer": "Auto Enhance verbessert Licht und Farbe mit einem Tipp und zeigt jede Änderung in der jeweiligen Anpassung, sodass Sie sie behalten, nachregeln oder abschalten können. Laut Hersteller hat der Algorithmus an 20 Millionen Profifotos gelernt.",
         "bullets": [
-          "Nicht quelloffen; kostenloser Download im App Store mit In-App-Käufen: monatliches oder jährliches Abonnement oder einmalige Lifetime-Lizenz, laut App-Store-Eintrag.",
           "Laut Hersteller schaltet eine Lizenz Photomator auf Mac, iPhone, iPad und Apple Vision Pro frei.",
-          "Vom Hersteller genannte ML-Werkzeuge: Auto Enhance, Super Resolution, Denoise, Smart Deband, KI-Masken, ML Crop und Match Colors.",
-          "Voraussetzungen laut Hersteller: macOS 13 oder neuer, iOS und iPadOS 17 oder neuer, visionOS 1.0 oder neuer.",
+          "Super Resolution, Denoise, Smart Deband und KI-Masken stecken in derselben App.",
+          "Stapel-Workflows bearbeiten viele Fotos auf einmal.",
+          "Nicht quelloffen; Abonnement oder einmalige Lifetime-Lizenz, laut App-Store-Eintrag.",
           "Neueste Version 3.4.15 vom 27. August 2026: Wartungswarnung aktiv."
         ],
         "updatedDate": "2026-12"
@@ -547,8 +607,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Photomator einrichten",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "ML-Werkzeuge und Aussagen des Herstellers",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -557,10 +629,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Für wen geeignet",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Was wir nicht prüfen konnten",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Konkurrenz und Alternativen",
@@ -603,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Hersteller: Der Fuß der Photomator-Seite nennt Apple Inc., Cupertino, Kalifornien, als Firmenadresse und enthält einen Copyright-Vermerk für Apple Inc.",
           "Umfang: Fotobearbeitung und Fotoverwaltung mit ML-gestützten Werkzeugen; kein Chat- oder Sprachmodell-Assistent.",
           "Plattformen: Mac, iPhone, iPad und Apple Vision Pro; der Hersteller nennt keine Windows- oder Android-Version.",
-          "Offene Frage: Der Hersteller nennt die verwendeten Technologien, aber nicht je Werkzeug, ob die Verarbeitung auf dem Gerät stattfindet; PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "Offene Frage: Der Hersteller nennt die verwendeten Technologien, aber nicht je Werkzeug, ob die Verarbeitung auf dem Gerät stattfindet."
         ],
         "callouts": [
           {
@@ -705,13 +773,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Punkt": "Andere Systeme",
             "Was die Quellen sagen": "Keine Windows-, Android- oder Linux-Version aufgeführt"
-          },
-          {
-            "Punkt": "RAM und Grafik",
-            "Was die Quellen sagen": "Keine Angabe auf den gelesenen Seiten"
           }
         ],
-        "note": "Diese Angaben stammen aus dem App-Store-Eintrag und der Support-FAQ des Herstellers. PromptQuorum hat Geschwindigkeit und Speicherbedarf auf keiner Hardware gemessen."
+        "note": "Diese Angaben stammen aus dem App-Store-Eintrag und der Support-FAQ des Herstellers."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Photomator einrichten",
+        "content": [
+          "**Photomator kommt aus dem App Store; die Schritte folgen dem Benutzerhandbuch des Herstellers.**"
+        ],
+        "numberedItems": [
+          "Laden Sie Photomator im App Store auf Mac, iPhone, iPad oder Apple Vision Pro.",
+          "Schließen Sie in der App ein Abo ab oder kaufen Sie die Lifetime-Lizenz; auf einem zweiten Gerät wählen Sie stattdessen „Restore Purchase“.",
+          "Öffnen Sie Photomator und erlauben Sie den Zugriff auf Ihre Fotomediathek, für ausgewählte oder alle Fotos.",
+          "Wählen Sie ein Foto im Fotos- oder Dateibrowser, auch aus iCloud Drive, von externen Laufwerken oder SD-Karten.",
+          "Tippen Sie auf Auto Enhance und vergleichen Sie Vorher und Nachher mit der Vergleichstaste.",
+          "Regeln Sie einzelne Anpassungen nach und tippen Sie auf „Fertig“; die Bearbeitung wird gespeichert und bleibt änderbar."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -759,10 +838,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "ML-Werkzeug": "Reparatur",
-            "Aussage des Herstellers": "Entfernt unerwünschte Objekte; auf den Seiten nicht als ML bezeichnet"
+            "Aussage des Herstellers": "Entfernt Makel oder ganze Objekte; bei den ML-Funktionen aufgeführt"
           }
         ],
-        "note": "Das sind die Beschreibungen des Herstellers von seiner Seite und aus dem App-Store-Eintrag. Core ML ist Apples Framework zum Ausführen von Modellen für maschinelles Lernen in Apps; der Hersteller nennt es als Technologie, sagt aber nicht je Werkzeug, ob die Arbeit auf dem Gerät stattfindet, und nennt keine Modelle. PromptQuorum hat Qualität und Geschwindigkeit nicht getestet."
+        "note": "Das sind die Beschreibungen des Herstellers von seiner Seite und aus dem App-Store-Eintrag. Core ML ist Apples Framework zum Ausführen von Modellen für maschinelles Lernen in Apps; der Hersteller nennt es als Technologie, sagt aber nicht je Werkzeug, ob die Arbeit auf dem Gerät stattfindet, und nennt keine Modelle."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Schnelle erste Bearbeitung.** Auto Enhance anwenden, dann bei einzelnen Anpassungen den ML-Wert abschalten und selbst einstellen.",
+          "**Größere Abzüge aus kleinen Fotos.** Super Resolution liegt im Menü „Mehr“; auf iPhone und iPad wird automatisch 1,5-, 2- oder 3-fach hochskaliert.",
+          "**Eine ganze Serie auf einmal.** Viele Fotos auswählen, einen Stapel-Workflow ausführen, dann speichern oder exportieren.",
+          "**RAW direkt aus der Kamera.** Laut Hersteller werden über 750 RAW-Formate unterstützt, darunter Apple ProRAW."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Doppelt kaufen.** Eine Lizenz gilt für Ihre Apple-Geräte; auf einem neuen Gerät „Restore Purchase“ nutzen.",
+          "**Fotos fehlen im Browser.** Wenn Sie nur ausgewählte Fotos freigegeben haben, erweitern Sie den Zugriff auf alle.",
+          "**Super Resolution bei großen Dateien erwarten.** Laut Handbuch werden auf iPhone und iPad ohnehin große Fotos nicht hochskaliert, sondern von Artefakten und Rauschen bereinigt.",
+          "**Presets vor der Farbkorrektur stapeln.** Die Hersteller-FAQ rät, zuerst mit ML Enhance zu korrigieren und dann mit Anpassungsebenen zu graden."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -774,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Angaben des Herstellers und des App Store, keine Prüfergebnisse. PromptQuorum hat den Netzwerkverkehr nicht untersucht und kann nicht sagen, ob ein Werkzeug Bilddaten an einen Server sendet; die gelesenen Seiten sagen nicht, ob die App offline funktioniert."
+            "text": "Das sind Angaben des Herstellers und des App Store, keine Prüfergebnisse. Die Seiten des Herstellers sagen nicht, ob ein Werkzeug Bilddaten an einen Server sendet oder ob die App offline funktioniert."
           }
         ]
       },
@@ -785,17 +884,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Fotografinnen und Fotografen mit Mac, iPhone und iPad**, die laut Hersteller einen Editor mit RAW-Unterstützung, Stapelbearbeitung und ML-gestützten Werkzeugen auf allen Apple-Geräten mit einer Lizenz wollen.",
           "**Käufer, die eine einmalige Lizenz bevorzugen** und den Lifetime-Preis von 119,99 € im deutschen App Store akzeptieren; laut Hersteller bieten Abonnement und Lifetime-Lizenz identische Funktionen.",
           "**Nutzer der Fotos-App von Apple:** Laut Hersteller werden im Foto-Browser vorgenommene Bearbeitungen mit der Fotos-Mediathek synchronisiert, und Bearbeitungen lassen sich über iCloud Drive abgleichen."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht prüfen konnten",
-        "items": [
-          "**Wo jedes ML-Werkzeug läuft.** Der Hersteller nennt Core ML und Apple Silicon, sagt aber nicht je Werkzeug, ob die Verarbeitung auf dem Gerät stattfindet.",
-          "**Offline-Nutzung.** Die gelesenen Seiten sagen nicht, ob die App ohne Internetverbindung funktioniert.",
-          "**Wartung.** Die neueste Version stammt vom 27. August 2026; der Versionsverlauf nennt außerdem 3.4.14 (9. April 2026) und 3.4.13 (28. Januar 2026), und die gelesenen Seiten veröffentlichen keine Roadmap.",
-          "**Qualität.** Die Qualität von Auto Enhance, Super Resolution, Denoise und Auswahl wurde nicht getestet.",
-          "**Preise.** Die Preise unterscheiden sich je nach Land, und der Eintrag zeigt mehrere Preisstufen; zitiert ist nur die Standardstufe."
         ]
       },
       "vsAlternatives": {
@@ -866,7 +954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Photomator verbindet RAW-Bearbeitung, Fotoverwaltung und ML-gestützte Werkzeuge für Mac, iPhone und iPad unter einer Lizenz, und laut Hersteller beruhen diese Werkzeuge auf Core ML und Apple Silicon. Dagegen steht: Das Programm ist nicht quelloffen und auf Apple-Plattformen beschränkt, der Hersteller sagt nicht je Werkzeug, wo die Verarbeitung stattfindet oder ob die App offline funktioniert, die neueste Version stammt vom 27. August 2026 (mehr als 90 Tage her, daher gilt die Wartungswarnung), und PromptQuorum hat nichts praktisch getestet. Es passt zu Fotografen mit Apple-Geräten, die diese offenen Fragen akzeptieren; wer einen geprüften Offline-Ablauf, Open Source oder eine Nicht-Apple-Plattform braucht, sollte anderswo suchen."
+        "content": "Photomator passt, wenn Sie Ihre Bearbeitungen auf Mac, iPhone und iPad mit einer Lizenz schnell starten wollen: Auto Enhance, laut Hersteller an 20 Millionen Profifotos trainiert, lässt jede Anpassung offen, und RAW-Bearbeitung, Fotoverwaltung und Stapel-Workflows stecken in derselben App. Das Programm ist nicht quelloffen und auf Apple-Plattformen beschränkt, und die neueste Version stammt vom 27. August 2026; prüfen Sie vor dem Kauf im App Store auf Updates. Wer Open Source oder eine Nicht-Apple-Plattform braucht, sieht sich die Alternativen unten an."
       },
       "sources": {
         "id": "sources",
@@ -878,7 +966,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Photomator-Support: Allgemeine Fragen](https://support.pixelmator.com/faq-photomator/general/general-questions) — Systemanforderungen und iCloud-Synchronisierung, geprüft am 24. Dezember 2026.",
           "[Photomator-Support: App Store und Käufe](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — Abonnement, Lifetime-Lizenz, eine Lizenz für alle Geräte, geprüft am 24. Dezember 2026.",
           "[Photomator-Support: Abonnement verwalten](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — Zahlungsoptionen und 7-Tage-Testphase, geprüft am 24. Dezember 2026.",
-          "[Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/en-ww/) — die von der Photomator-Seite verlinkte Datenschutzerklärung, geprüft am 24. Dezember 2026."
+          "[Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/en-ww/) — die von der Photomator-Seite verlinkte Datenschutzerklärung, geprüft am 24. Dezember 2026.",
+          "[Handbuch: Foto öffnen oder importieren](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — geprüft am 1. Januar 2027.",
+          "[Handbuch: Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — geprüft am 1. Januar 2027.",
+          "[Handbuch: Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — geprüft am 1. Januar 2027.",
+          "[Handbuch: Fotos im Stapel bearbeiten](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — geprüft am 1. Januar 2027.",
+          "[FAQ: ML-Funktionen und Filter](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — geprüft am 1. Januar 2027."
         ]
       },
       "relatedReading": {
@@ -900,12 +993,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-es.webp",
-    "title": "Análisis de Photomator: editor de fotos con herramientas de ML para Mac, iPhone y iPad",
-    "seoTitle": "Análisis de Photomator: editor de fotos con ML para Apple",
+    "title": "Photomator Review: Auto Enhance con 20 M de fotos pro",
+    "seoTitle": "Photomator Review: Auto Enhance con 20 M de fotos pro",
     "intro": "Photomator es un editor de fotos para Mac, iPhone, iPad y Apple Vision Pro. Según el fabricante, sus herramientas de aprendizaje automático (Auto Enhance, Super Resolution, Denoise, Smart Deband, selecciones, ML Crop y Match Colors) se basan en tecnologías como Core ML y Apple silicon. Es de código cerrado y se vende en la App Store como suscripción o como licencia de pago único. Este análisis refleja las páginas del fabricante y la ficha de la App Store consultadas el 24 de diciembre de 2026; la versión más reciente indicada, la 3.4.15, es del 27 de agosto de 2026.",
-    "metaDescription": "Análisis de Photomator: editor de fotos para Mac, iPhone e iPad con herramientas de ML basadas en Core ML, según el fabricante. Precios y dudas abiertas.",
-    "twitterDescription": "Análisis de Photomator: un editor de fotos para dispositivos Apple con herramientas de ML. Qué dice el fabricante sobre Core ML, los planes y precios, y por qué se aplica el aviso de mantenimiento.",
+    "metaDescription": "Photomator Review: Auto Enhance de un toque, entrenado con 20 millones de fotos profesionales según el fabricante, Super Resolution y edición por lotes.",
+    "twitterDescription": "Photomator Review: Auto Enhance de un toque, entrenado con 20 millones de fotos pro según el fabricante, con ajustes que puedes retocar. Instalación, precios y alternativas.",
     "audience": "Fotógrafos con Mac, iPhone e iPad que quieren saber en qué se basan las herramientas de ML de Photomator según el fabricante, cuánto cuestan los planes y qué preguntas dejan abiertas las páginas del fabricante.",
     "readTime": "7 min de lectura",
     "educationalLevel": "Beginner",
@@ -921,16 +1013,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator es un editor de fotos de código cerrado para Mac, iPhone, iPad y Apple Vision Pro cuyas herramientas de aprendizaje automático (Auto Enhance, Super Resolution, Denoise, Smart Deband, selección de sujeto, cielo y fondo, ML Crop y Match Colors) se basan, según el fabricante, en tecnologías como Core ML y Apple silicon.** Las páginas del fabricante no dicen con esas palabras dónde se procesa cada herramienta. La versión más reciente, la 3.4.15, es del 27 de agosto de 2026, hace más de 90 días, así que se aplica un aviso de mantenimiento.",
+    "leadAnswerBlock": "**Photomator te da con un toque una primera edición a partir de un modelo de aprendizaje automático entrenado, según la ficha de la App Store, con 20 millones de fotos profesionales, y puedes retocar cada ajuste.** Funciona en Mac, iPhone, iPad y Apple Vision Pro con una sola licencia. La versión más reciente, la 3.4.15, es del 27 de agosto de 2026, hace más de 90 días, así que se aplica un aviso de mantenimiento.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Las herramientas de ML de Photomator se ejecutan en mi propio dispositivo?",
-        "answer": "El fabricante dice que Photomator aprovecha tecnologías como Core ML y Apple silicon, y la etiqueta de privacidad de su ficha en la App Store solo indica compras y diagnósticos como datos recogidos. Las páginas del fabricante consultadas no dicen por herramienta dónde se ejecuta el ML ni si la app funciona sin conexión, y no mencionan ninguna función de IA en la nube. PromptQuorum no ha inspeccionado el tráfico de red.",
+        "question": "¿Por qué merece la pena probar Photomator?",
+        "answer": "Auto Enhance mejora la luz y el color con un toque y muestra cada cambio en su ajuste, para que lo conserves, lo retoques o lo desactives. Según el fabricante, el algoritmo aprendió de 20 millones de fotos profesionales.",
         "bullets": [
-          "Código cerrado; descarga gratuita en la App Store con compras dentro de la app: suscripción mensual o anual, o licencia de por vida de pago único, según la ficha de la App Store.",
           "Según el fabricante, una licencia desbloquea Photomator en Mac, iPhone, iPad y Apple Vision Pro.",
-          "Herramientas de ML que cita el fabricante: Auto Enhance, Super Resolution, Denoise, Smart Deband, máscaras con IA, ML Crop y Match Colors.",
-          "Requisitos según el fabricante: macOS 13 o posterior, iOS y iPadOS 17 o posterior, visionOS 1.0 o posterior.",
+          "Super Resolution, Denoise, Smart Deband y máscaras con IA están en la misma app.",
+          "Los flujos por lotes editan muchas fotos a la vez.",
+          "Código cerrado; suscripción o licencia de por vida de pago único, según la ficha de la App Store.",
           "Última versión 3.4.15, del 27 de agosto de 2026: aviso de mantenimiento activado."
         ],
         "updatedDate": "2026-12"
@@ -954,8 +1046,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Cómo instalar Photomator",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Herramientas de ML y lo que dice el fabricante",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -964,10 +1068,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Para quién es",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Competidores y alternativas",
@@ -1010,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Fabricante: el pie de la página de Photomator indica Apple Inc., Cupertino, California, como dirección corporativa e incluye un aviso de copyright de Apple Inc.",
           "Alcance: edición y gestión de fotos con herramientas asistidas por ML; no es un asistente de chat ni de modelos de lenguaje.",
           "Plataformas: Mac, iPhone, iPad y Apple Vision Pro; el fabricante no indica versión para Windows ni Android.",
-          "Duda abierta: el fabricante nombra las tecnologías que usa la app, pero no dice por herramienta si el procesamiento se hace en el dispositivo; PromptQuorum no inspeccionó el tráfico de red."
+          "Duda abierta: el fabricante nombra las tecnologías que usa la app, pero no dice por herramienta si el procesamiento se hace en el dispositivo."
         ],
         "callouts": [
           {
@@ -1112,13 +1212,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Otros sistemas",
             "Qué dicen las fuentes": "No figura versión para Windows, Android ni Linux"
-          },
-          {
-            "Elemento": "RAM y gráficos",
-            "Qué dicen las fuentes": "Sin cifra en las páginas consultadas"
           }
         ],
-        "note": "Estas cifras proceden de la ficha de la App Store y de la FAQ de soporte del fabricante. PromptQuorum no midió la velocidad ni el uso de memoria en ningún equipo."
+        "note": "Estas cifras proceden de la ficha de la App Store y de la FAQ de soporte del fabricante."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Cómo instalar Photomator",
+        "content": [
+          "**Photomator se obtiene en la App Store; estos pasos siguen la guía del fabricante.**"
+        ],
+        "numberedItems": [
+          "Descarga Photomator desde la App Store en tu Mac, iPhone, iPad o Apple Vision Pro.",
+          "Suscríbete o compra la licencia de por vida dentro de la app; en un segundo dispositivo, elige «Restore Purchase».",
+          "Abre Photomator y permite el acceso a tu fototeca, a fotos seleccionadas o a todas.",
+          "Elige una foto en el navegador de Fotos o Archivos, también en iCloud Drive, discos externos o tarjetas SD.",
+          "Toca Auto Enhance y compara el antes y el después con el botón de comparación.",
+          "Retoca los ajustes que quieras y toca Listo; las ediciones se guardan y siguen siendo editables."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -1166,10 +1277,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Herramienta de ML": "Repair",
-            "Lo que dice el fabricante": "Elimina objetos no deseados; no se etiqueta como ML en las páginas consultadas"
+            "Lo que dice el fabricante": "Elimina imperfecciones u objetos; aparece entre las funciones de ML"
           }
         ],
-        "note": "Son las descripciones del fabricante en su página y en la ficha de la App Store. Core ML es el framework de Apple para ejecutar modelos de aprendizaje automático dentro de las apps; el fabricante lo cita como tecnología, pero no dice por herramienta si el trabajo se hace en el dispositivo ni qué modelos usa. PromptQuorum no probó la calidad ni la velocidad."
+        "note": "Son las descripciones del fabricante en su página y en la ficha de la App Store. Core ML es el framework de Apple para ejecutar modelos de aprendizaje automático dentro de las apps; el fabricante lo cita como tecnología, pero no dice por herramienta si el trabajo se hace en el dispositivo ni qué modelos usa."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Una primera edición rápida.** Aplica Auto Enhance y desactiva el valor ML de un ajuste para fijarlo tú.",
+          "**Copias más grandes de fotos pequeñas.** Super Resolution está en el menú Más; en iPhone y iPad amplía 1,5x, 2x o 3x de forma automática.",
+          "**Una sesión entera de golpe.** Selecciona muchas fotos, ejecuta un flujo por lotes y guarda o exporta.",
+          "**RAW de tu cámara.** El fabricante indica compatibilidad con más de 750 formatos RAW, incluido Apple ProRAW."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Comprar dos veces.** Una licencia cubre tus dispositivos Apple; en uno nuevo usa «Restore Purchase».",
+          "**Faltan fotos en el navegador.** Si solo diste acceso a fotos seleccionadas, amplíalo a todas.",
+          "**Esperar que amplíe archivos grandes.** Según la guía, en iPhone y iPad las fotos ya grandes se limpian de artefactos y ruido en lugar de ampliarse.",
+          "**Aplicar presets antes de corregir el color.** La FAQ del fabricante aconseja corregir primero con ML Enhance y luego estilizar con capas de ajuste."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -1181,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del fabricante y de la App Store, no resultados de una auditoría. PromptQuorum no ha inspeccionado el tráfico de red y no puede decir si alguna herramienta envía datos de imagen a un servidor; las páginas consultadas no dicen si la app funciona sin conexión."
+            "text": "Son declaraciones del fabricante y de la App Store, no resultados de una auditoría. Las páginas del fabricante no dicen si alguna herramienta envía datos de imagen a un servidor ni si la app funciona sin conexión."
           }
         ]
       },
@@ -1192,17 +1323,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Fotógrafos con Mac, iPhone e iPad** que, según el fabricante, quieren un editor con compatibilidad RAW, edición por lotes y herramientas asistidas por ML en todos sus dispositivos Apple con una sola licencia.",
           "**Compradores que prefieren una licencia de pago único** y aceptan el precio de por vida de 119,99 € en la App Store de España; el fabricante dice que la suscripción y la licencia de por vida ofrecen funciones idénticas.",
           "**Usuarios de Fotos de Apple:** según el fabricante, las ediciones hechas en el explorador de fotos se sincronizan con la fototeca de Fotos y pueden sincronizarse mediante iCloud Drive."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Dónde se ejecuta cada herramienta de ML.** El fabricante nombra Core ML y Apple silicon, pero no dice por herramienta si el procesamiento se hace en el dispositivo.",
-          "**Uso sin conexión.** Las páginas consultadas no dicen si la app funciona sin conexión a internet.",
-          "**Mantenimiento.** La versión más reciente es del 27 de agosto de 2026; el historial de versiones también enumera la 3.4.14 (9 de abril de 2026) y la 3.4.13 (28 de enero de 2026), y las páginas consultadas no publican ninguna hoja de ruta.",
-          "**Calidad.** No se probó la calidad de Auto Enhance, Super Resolution, Denoise ni de las selecciones.",
-          "**Precios.** Los precios varían según el país y la ficha muestra varios niveles; solo se cita el nivel estándar."
         ]
       },
       "vsAlternatives": {
@@ -1273,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Photomator reúne edición RAW, gestión de fotos y herramientas asistidas por ML para Mac, iPhone e iPad con una sola licencia, y el fabricante dice que esas herramientas se basan en Core ML y Apple silicon. En contra, es de código cerrado y se limita a plataformas Apple, el fabricante no dice por herramienta dónde se procesa ni si la app funciona sin conexión, la versión más reciente es del 27 de agosto de 2026 (hace más de 90 días, así que se aplica el aviso de mantenimiento) y PromptQuorum no probó nada de forma práctica. Encaja con fotógrafos con dispositivos Apple que acepten esas dudas abiertas; quien necesite un flujo sin conexión verificado, código abierto o una plataforma que no sea de Apple debería buscar en otro lugar."
+        "content": "Photomator encaja si quieres arrancar rápido tus ediciones en Mac, iPhone e iPad con una sola licencia: Auto Enhance, entrenado según el fabricante con 20 millones de fotos profesionales, deja cada ajuste abierto, y la edición RAW, la gestión de fotos y los flujos por lotes están en la misma app. Es de código cerrado y se limita a plataformas Apple, y la versión más reciente es del 27 de agosto de 2026: comprueba las actualizaciones en la App Store antes de comprar. Quien necesite código abierto o una plataforma que no sea de Apple puede ver las alternativas de abajo."
       },
       "sources": {
         "id": "sources",
@@ -1285,7 +1405,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Soporte de Photomator: preguntas generales](https://support.pixelmator.com/faq-photomator/general/general-questions) — requisitos del sistema y sincronización con iCloud, consultada el 24 de diciembre de 2026.",
           "[Soporte de Photomator: App Store y compras](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — suscripción, licencia de por vida, una licencia para todos los dispositivos, consultada el 24 de diciembre de 2026.",
           "[Soporte de Photomator: gestionar la suscripción](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — opciones de pago y prueba de 7 días, consultada el 24 de diciembre de 2026.",
-          "[Política de privacidad de Apple](https://www.apple.com/legal/privacy/en-ww/) — la política de privacidad enlazada desde la página de Photomator, consultada el 24 de diciembre de 2026."
+          "[Política de privacidad de Apple](https://www.apple.com/legal/privacy/en-ww/) — la política de privacidad enlazada desde la página de Photomator, consultada el 24 de diciembre de 2026.",
+          "[Guía: abrir o importar una foto](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — consultado el 1 de enero de 2027.",
+          "[Guía: Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — consultado el 1 de enero de 2027.",
+          "[Guía: Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — consultado el 1 de enero de 2027.",
+          "[Guía: edición por lotes](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — consultado el 1 de enero de 2027.",
+          "[FAQ: funciones ML y filtros](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — consultado el 1 de enero de 2027."
         ]
       },
       "relatedReading": {
@@ -1307,12 +1432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-fr.webp",
-    "title": "Test de Photomator : éditeur photo avec outils de ML pour Mac, iPhone et iPad",
-    "seoTitle": "Test de Photomator : éditeur photo ML pour appareils Apple",
+    "title": "Photomator Review : Auto Enhance, 20 M de photos pro",
+    "seoTitle": "Photomator Review : Auto Enhance, 20 M de photos pro",
     "intro": "Photomator est un éditeur photo pour Mac, iPhone, iPad et Apple Vision Pro. Selon l’éditeur, ses outils de machine learning (Auto Enhance, Super Resolution, Denoise, Smart Deband, sélections, ML Crop et Match Colors) reposent sur des technologies comme Core ML et Apple silicon. Il est à code fermé et vendu via l’App Store, en abonnement ou en licence unique. Ce test reflète les pages de l’éditeur et la fiche de l’App Store consultées le 24 décembre 2026 ; la version la plus récente indiquée, la 3.4.15, date du 27 août 2026.",
-    "metaDescription": "Test de Photomator : éditeur photo pour Mac, iPhone et iPad avec outils de ML reposant sur Core ML, selon l’éditeur. Prix et questions ouvertes.",
-    "twitterDescription": "Test de Photomator : un éditeur photo pour appareils Apple avec outils de ML. Ce que dit l’éditeur sur Core ML, les formules et les prix, et pourquoi l’alerte de maintenance s’applique.",
+    "metaDescription": "Photomator Review : retouche Auto Enhance en un geste, formée sur 20 millions de photos pro selon l’éditeur, Super Resolution et retouche par lots.",
+    "twitterDescription": "Photomator Review : Auto Enhance en un geste, formé sur 20 millions de photos pro selon l’éditeur, avec des réglages modifiables. Installation, prix, alternatives.",
     "audience": "Photographes sur Mac, iPhone et iPad qui veulent savoir sur quoi reposent les outils de ML de Photomator selon l’éditeur, combien coûtent les formules et quelles questions les pages de l’éditeur laissent ouvertes.",
     "readTime": "7 min de lecture",
     "educationalLevel": "Beginner",
@@ -1328,17 +1452,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator est un éditeur photo à code fermé pour Mac, iPhone, iPad et Apple Vision Pro dont les outils de machine learning (Auto Enhance, Super Resolution, Denoise, Smart Deband, sélection du sujet, du ciel et de l’arrière-plan, ML Crop, Match Colors) reposent, selon l’éditeur, sur des technologies comme Core ML et Apple silicon.** Les pages de l’éditeur ne disent pas en toutes lettres où chaque outil est exécuté. La version la plus récente, la 3.4.15, date du 27 août 2026, soit plus de 90 jours, donc une alerte de maintenance s’applique.",
+    "leadAnswerBlock": "**Photomator propose en un geste une première retouche issue d’un modèle de machine learning formé, selon la fiche App Store, sur 20 millions de photos professionnelles, et chaque réglage reste modifiable.** L’app fonctionne sur Mac, iPhone, iPad et Apple Vision Pro, avec une seule licence pour tous. La version la plus récente, la 3.4.15, date du 27 août 2026, soit plus de 90 jours, donc une alerte de maintenance s’applique.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Les outils de ML de Photomator s’exécutent-ils sur mon propre appareil ?",
-        "answer": "L’éditeur indique que Photomator tire parti de technologies comme Core ML et Apple silicon, et l’étiquette de confidentialité de sa fiche App Store ne liste que les achats et les diagnostics comme données collectées. Les pages de l’éditeur consultées ne disent pas, outil par outil, où le ML s’exécute ni si l’app fonctionne hors ligne, et ne citent aucune fonction d’IA dans le cloud. PromptQuorum n’a pas inspecté le trafic réseau.",
+        "question": "Qu’est-ce qui donne envie d’essayer Photomator ?",
+        "answer": "Auto Enhance améliore la lumière et les couleurs en un geste, puis affiche chaque changement dans son réglage : vous le gardez, l’ajustez ou le désactivez. Selon l’éditeur, l’algorithme a appris sur 20 millions de photos professionnelles.",
         "bullets": [
-          "Code fermé ; téléchargement gratuit sur l’App Store avec achats intégrés : abonnement mensuel ou annuel, ou licence à vie en paiement unique, selon la fiche App Store.",
           "Selon l’éditeur, une licence débloque Photomator sur Mac, iPhone, iPad et Apple Vision Pro.",
-          "Outils de ML cités par l’éditeur : Auto Enhance, Super Resolution, Denoise, Smart Deband, masques IA, ML Crop et Match Colors.",
-          "Configuration selon l’éditeur : macOS 13 ou ultérieur, iOS et iPadOS 17 ou ultérieur, visionOS 1.0 ou ultérieur.",
-          "Version la plus récente 3.4.15, datée du 27 août 2026 : alerte de maintenance activée."
+          "Super Resolution, Denoise, Smart Deband et masques IA sont dans la même app.",
+          "Les flux par lots traitent de nombreuses photos à la fois.",
+          "Code fermé ; abonnement ou licence à vie en paiement unique, selon la fiche App Store.",
+          "Version la plus récente 3.4.15, du 27 août 2026 : alerte de maintenance activée."
         ],
         "updatedDate": "2026-12"
       }
@@ -1361,8 +1485,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Installer Photomator",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Outils de ML et propos de l’éditeur",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -1371,10 +1507,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Pour qui",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Concurrents et alternatives",
@@ -1417,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Éditeur : le pied de page de la page Photomator indique Apple Inc., Cupertino, Californie, comme adresse de l’entreprise et porte une mention de copyright d’Apple Inc.",
           "Périmètre : retouche et gestion de photos avec des outils assistés par ML ; ce n’est pas un assistant de chat ni de modèle de langage.",
           "Plateformes : Mac, iPhone, iPad et Apple Vision Pro ; l’éditeur n’indique aucune version Windows ou Android.",
-          "Question ouverte : l’éditeur nomme les technologies utilisées, mais pas, outil par outil, si le traitement se fait sur l’appareil ; PromptQuorum n’a pas inspecté le trafic réseau."
+          "Question ouverte : l’éditeur nomme les technologies utilisées, mais pas, outil par outil, si le traitement se fait sur l’appareil."
         ],
         "callouts": [
           {
@@ -1519,13 +1651,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Autres systèmes",
             "Ce que disent les sources": "Aucune version Windows, Android ou Linux indiquée"
-          },
-          {
-            "Élément": "RAM et graphisme",
-            "Ce que disent les sources": "Aucun chiffre sur les pages consultées"
           }
         ],
-        "note": "Ces chiffres proviennent de la fiche de l’App Store et de la FAQ d’assistance de l’éditeur. PromptQuorum n’a mesuré ni la vitesse ni la consommation de mémoire sur aucun matériel."
+        "note": "Ces chiffres proviennent de la fiche de l’App Store et de la FAQ d’assistance de l’éditeur."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Installer Photomator",
+        "content": [
+          "**Photomator s’obtient sur l’App Store ; ces étapes suivent le guide de l’éditeur.**"
+        ],
+        "numberedItems": [
+          "Téléchargez Photomator sur l’App Store de votre Mac, iPhone, iPad ou Apple Vision Pro.",
+          "Abonnez-vous ou achetez la licence à vie dans l’app ; sur un second appareil, choisissez « Restore Purchase ».",
+          "Ouvrez Photomator et autorisez l’accès à votre photothèque, pour une sélection ou toutes les photos.",
+          "Choisissez une photo dans le navigateur Photos ou Fichiers, y compris sur iCloud Drive, disque externe ou carte SD.",
+          "Touchez Auto Enhance, puis comparez avant et après avec le bouton de comparaison.",
+          "Ajustez les réglages voulus puis validez avec le bouton de fin ; les retouches sont enregistrées et restent modifiables."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -1573,10 +1716,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Outil de ML": "Repair",
-            "Ce que dit l’éditeur": "Supprime des objets indésirables ; non présenté comme ML sur les pages consultées"
+            "Ce que dit l’éditeur": "Supprime défauts ou objets entiers ; cité parmi les fonctions ML"
           }
         ],
-        "note": "Ce sont les descriptions de l’éditeur sur sa page et dans la fiche de l’App Store. Core ML est le framework d’Apple pour exécuter des modèles de machine learning dans les apps ; l’éditeur le cite comme technologie, mais ne dit pas, outil par outil, si le travail se fait sur l’appareil ni quels modèles sont utilisés. PromptQuorum n’a testé ni la qualité ni la vitesse."
+        "note": "Ce sont les descriptions de l’éditeur sur sa page et dans la fiche de l’App Store. Core ML est le framework d’Apple pour exécuter des modèles de machine learning dans les apps ; l’éditeur le cite comme technologie, mais ne dit pas, outil par outil, si le travail se fait sur l’appareil ni quels modèles sont utilisés."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Une première retouche rapide.** Appliquez Auto Enhance, puis désactivez la valeur ML d’un réglage pour le régler vous-même.",
+          "**Des tirages plus grands à partir de petites photos.** Super Resolution se trouve dans le menu Plus ; sur iPhone et iPad, l’agrandissement 1,5x, 2x ou 3x est choisi automatiquement.",
+          "**Toute une séance d’un coup.** Sélectionnez de nombreuses photos, lancez un flux par lots, puis enregistrez ou exportez.",
+          "**Le RAW de votre appareil.** L’éditeur indique plus de 750 formats RAW pris en charge, dont Apple ProRAW."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Acheter deux fois.** Une licence couvre vos appareils Apple ; sur un nouveau, utilisez « Restore Purchase ».",
+          "**Des photos absentes du navigateur.** Si vous n’avez autorisé qu’une sélection, élargissez l’accès à toutes les photos.",
+          "**Attendre un agrandissement de gros fichiers.** Selon le guide, sur iPhone et iPad les photos déjà grandes sont nettoyées des artefacts et du bruit au lieu d’être agrandies.",
+          "**Empiler des préréglages avant de corriger les couleurs.** La FAQ conseille de corriger d’abord avec ML Enhance, puis d’étalonner avec des calques de réglage."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -1588,7 +1751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont des déclarations de l’éditeur et de l’App Store, pas des résultats d’audit. PromptQuorum n’a pas inspecté le trafic réseau et ne peut pas dire si un outil envoie des données d’image à un serveur ; les pages consultées ne disent pas si l’app fonctionne hors ligne."
+            "text": "Ce sont des déclarations de l’éditeur et de l’App Store, pas des résultats d’audit. Les pages de l’éditeur ne disent pas si un outil envoie des données d’image à un serveur, ni si l’app fonctionne hors ligne."
           }
         ]
       },
@@ -1599,17 +1762,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Photographes sur Mac, iPhone et iPad** qui veulent, selon l’éditeur, un éditeur avec prise en charge du RAW, traitement par lots et outils assistés par ML sur tous leurs appareils Apple avec une seule licence.",
           "**Acheteurs qui préfèrent une licence unique** et acceptent le prix à vie de 119,99 € sur l’App Store France ; l’éditeur indique que l’abonnement et la licence à vie offrent des fonctions identiques.",
           "**Utilisateurs de Photos d’Apple :** selon l’éditeur, les modifications faites dans le navigateur de photos sont synchronisées avec la photothèque Photos et peuvent l’être via iCloud Drive."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Où chaque outil de ML s’exécute.** L’éditeur nomme Core ML et Apple silicon, mais ne dit pas, outil par outil, si le traitement a lieu sur l’appareil.",
-          "**Usage hors ligne.** Les pages consultées ne disent pas si l’app fonctionne sans connexion internet.",
-          "**Maintenance.** La version la plus récente date du 27 août 2026 ; l’historique des versions cite aussi la 3.4.14 (9 avril 2026) et la 3.4.13 (28 janvier 2026), et les pages consultées ne publient aucune feuille de route.",
-          "**Qualité.** La qualité d’Auto Enhance, Super Resolution, Denoise et des sélections n’a pas été testée.",
-          "**Prix.** Les prix varient selon le pays et la fiche montre plusieurs paliers ; seul le palier standard est cité."
         ]
       },
       "vsAlternatives": {
@@ -1680,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Photomator réunit retouche RAW, gestion de photos et outils assistés par ML pour Mac, iPhone et iPad avec une seule licence, et l’éditeur indique que ces outils reposent sur Core ML et Apple silicon. En face, il est à code fermé et limité aux plateformes Apple, l’éditeur ne dit pas outil par outil où le traitement a lieu ni si l’app fonctionne hors ligne, la version la plus récente date du 27 août 2026 (plus de 90 jours, donc l’alerte de maintenance s’applique) et PromptQuorum n’a rien testé en pratique. Il convient aux photographes équipés d’appareils Apple qui acceptent ces questions ouvertes ; qui a besoin d’un flux hors ligne vérifié, d’open source ou d’une plateforme non Apple devrait chercher ailleurs."
+        "content": "Photomator convient si vous voulez démarrer vite vos retouches sur Mac, iPhone et iPad avec une seule licence : Auto Enhance, formé selon l’éditeur sur 20 millions de photos professionnelles, laisse chaque réglage ouvert, et la retouche RAW, la gestion de photos et les flux par lots sont dans la même app. Il est à code fermé et limité aux plateformes Apple, et la version la plus récente date du 27 août 2026 : vérifiez les mises à jour sur l’App Store avant d’acheter. Qui a besoin d’open source ou d’une plateforme non Apple consultera les alternatives ci-dessous."
       },
       "sources": {
         "id": "sources",
@@ -1692,7 +1844,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Assistance Photomator : questions générales](https://support.pixelmator.com/faq-photomator/general/general-questions) — configuration requise et synchronisation iCloud, consultée le 24 décembre 2026.",
           "[Assistance Photomator : App Store et achats](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — abonnement, licence à vie, une licence pour tous les appareils, consultée le 24 décembre 2026.",
           "[Assistance Photomator : gérer l’abonnement](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — options de paiement et essai de 7 jours, consultée le 24 décembre 2026.",
-          "[Politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/en-ww/) — la politique liée depuis la page Photomator, consultée le 24 décembre 2026."
+          "[Politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/en-ww/) — la politique liée depuis la page Photomator, consultée le 24 décembre 2026.",
+          "[Guide : ouvrir ou importer une photo](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — consulté le 1er janvier 2027.",
+          "[Guide : Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — consulté le 1er janvier 2027.",
+          "[Guide : Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — consulté le 1er janvier 2027.",
+          "[Guide : retouche par lots](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — consulté le 1er janvier 2027.",
+          "[FAQ : fonctions ML et filtres](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — consulté le 1er janvier 2027."
         ]
       },
       "relatedReading": {
@@ -1714,12 +1871,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-ja.webp",
-    "title": "Photomatorレビュー：Mac・iPhone・iPad向けのML搭載写真編集アプリ",
-    "seoTitle": "Photomatorレビュー：Apple向けML写真編集アプリ",
+    "title": "Photomatorレビュー：プロ写真2000万枚学習の自動補正",
+    "seoTitle": "Photomatorレビュー：プロ写真2000万枚学習の自動補正",
     "intro": "Photomatorは、Mac、iPhone、iPad、Apple Vision Pro向けの写真編集アプリです。メーカーによると、機械学習ツール（Auto Enhance、Super Resolution、Denoise、Smart Deband、選択ツール、ML Crop、Match Colors）はCore MLやApple siliconなどの技術を基盤としています。ソースコードは非公開で、App Storeでサブスクリプションまたは買い切りライセンスとして販売されています。このレビューは2026年12月24日に確認したメーカーのページとApp Storeの掲載内容に基づいており、掲載されている最新バージョン3.4.15は2026年8月27日付です。",
-    "metaDescription": "Photomatorのレビュー。Mac・iPhone・iPad向け写真編集アプリで、MLツールはCore MLを基盤とするとメーカーは説明。価格、対応OS、未確認事項を整理しました。",
-    "twitterDescription": "Photomatorレビュー：Apple向け写真編集アプリのMLツール。Core MLに関するメーカーの説明、プランと価格、メンテナンス警告が出ている理由。",
+    "metaDescription": "Photomatorレビュー：メーカーによると2000万枚のプロ写真で学習したワンタップ自動補正に加え、超解像と一括編集をMac・iPhone・iPadで使えます。",
+    "twitterDescription": "Photomatorレビュー：2000万枚のプロ写真で学習したというワンタップ自動補正。各調整は後から微調整できます。導入手順、料金、代替アプリを紹介。",
     "audience": "メーカーの説明でPhotomatorのMLツールが何を基盤としているか、プランの価格、メーカーのページで不明な点を知りたいMac・iPhone・iPadユーザーの写真愛好家。",
     "readTime": "7分で読める",
     "educationalLevel": "Beginner",
@@ -1735,16 +1891,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomatorは、Mac、iPhone、iPad、Apple Vision Pro向けのクローズドソースの写真編集アプリで、機械学習ツール（Auto Enhance、Super Resolution、Denoise、Smart Deband、被写体・空・背景の選択、ML Crop、Match Colors）は、メーカーによるとCore MLやApple siliconなどの技術を基盤としています。**各ツールがどこで処理されるかは、メーカーのページには明示されていません。最新バージョン3.4.15は2026年8月27日付で90日以上前のため、メンテナンス警告が出ています。",
+    "leadAnswerBlock": "**Photomatorは、App Storeの掲載内容によると2000万枚のプロ写真で学習した機械学習モデルがワンタップで下地の補正を作り、各調整はすべて後から微調整できます。** Mac、iPhone、iPad、Apple Vision Proに対応し、1つのライセンスで全デバイスを使えます。最新バージョン3.4.15は2026年8月27日付で90日以上前のため、メンテナンス警告が出ています。",
     "quickAnswerTop": {
       "ja": {
-        "question": "PhotomatorのMLツールは自分のデバイス上で動きますか。",
-        "answer": "メーカーは、PhotomatorがCore MLやApple siliconなどの技術を活用していると説明しており、App Storeのプライバシー表示で収集データとして挙げられているのは購入情報と診断情報のみです。確認したメーカーのページには、ツールごとにMLがどこで動くか、アプリがオフラインで使えるかの記載はなく、クラウド上のAI機能も挙げられていません。PromptQuorumはネットワーク通信を調べていません。",
+        "question": "Photomatorを試す価値はどこにありますか。",
+        "answer": "Auto Enhanceはワンタップで光と色を整え、変更内容が各調整項目に表示されるので、そのまま残す、微調整する、オフにするを選べます。メーカーによると、このアルゴリズムは2000万枚のプロ写真から学習しています。",
         "bullets": [
-          "クローズドソース。App Storeから無料でダウンロードでき、アプリ内課金で月額または年額のサブスクリプション、または買い切りのライフタイムライセンスを選べます（App Storeの掲載内容による）。",
           "メーカーによると、1つのライセンスでMac、iPhone、iPad、Apple Vision Pro上のPhotomatorが使えます。",
-          "メーカーが挙げるMLツール：Auto Enhance、Super Resolution、Denoise、Smart Deband、AIマスク、ML Crop、Match Colors。",
-          "メーカーの記載する動作条件：macOS 13以降、iOS・iPadOS 17以降、visionOS 1.0以降。",
+          "Super Resolution、Denoise、Smart Deband、AIマスクも同じアプリにあります。",
+          "一括ワークフローで多数の写真をまとめて編集できます。",
+          "クローズドソース。サブスクリプションか買い切りライセンス（App Storeの掲載内容による）。",
           "最新バージョン3.4.15は2026年8月27日付：メンテナンス警告あり。"
         ],
         "updatedDate": "2026-12"
@@ -1768,8 +1924,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Photomatorの導入手順",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "MLツールとメーカーの説明",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1778,10 +1946,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "向いている人",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "確認できなかったこと",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "競合と代替",
@@ -1824,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "メーカー：Photomatorのページのフッターには、会社所在地としてApple Inc.（米国カリフォルニア州クパチーノ）が記載され、Apple Inc.の著作権表示があります。",
           "対象範囲：MLを活用したツールによる写真編集と写真管理。チャットや言語モデルのアシスタントではありません。",
           "対応プラットフォーム：Mac、iPhone、iPad、Apple Vision Pro。メーカーはWindows版やAndroid版を挙げていません。",
-          "未確認事項：メーカーは使用技術を挙げていますが、ツールごとにデバイス上で処理されるかは述べていません。PromptQuorumはネットワーク通信を調べていません。"
+          "未確認事項：メーカーは使用技術を挙げていますが、ツールごとにデバイス上で処理されるかは述べていません。"
         ],
         "callouts": [
           {
@@ -1926,13 +2090,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "その他のOS",
             "出典の記載": "Windows版、Android版、Linux版の記載なし"
-          },
-          {
-            "項目": "RAMとグラフィックス",
-            "出典の記載": "確認したページに数値の記載なし"
           }
         ],
-        "note": "これらの数値はApp Storeの掲載内容とメーカーのサポートFAQによるものです。PromptQuorumは、どのハードウェアでも速度やメモリ使用量を測定していません。"
+        "note": "これらの数値はApp Storeの掲載内容とメーカーのサポートFAQによるものです。"
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Photomatorの導入手順",
+        "content": [
+          "**PhotomatorはApp Storeから入手します。手順はメーカーのユーザーガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "Mac、iPhone、iPad、Apple Vision ProのApp StoreからPhotomatorをダウンロードします。",
+          "アプリ内でサブスクリプションに登録するか、ライフタイムライセンスを購入します。2台目では「Restore Purchase」を選びます。",
+          "Photomatorを開き、写真ライブラリへのアクセスを許可します（選択した写真のみ、またはすべて）。",
+          "写真ブラウザかファイルブラウザで写真を選びます。iCloud Drive、外付けドライブ、SDカードも使えます。",
+          "Auto Enhanceをタップし、比較ボタンで補正前後を確認します。",
+          "必要な項目を微調整して「完了」をタップします。編集は保存され、後から変更できます。"
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -1980,10 +2155,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "MLツール": "Repair",
-            "メーカーの説明": "不要なオブジェクトを除去。確認したページではMLと明記なし"
+            "メーカーの説明": "不要な部分や物体を消去。ML機能として掲載"
           }
         ],
-        "note": "これはメーカーのページとApp Storeの掲載内容にある説明です。Core MLは、アプリ内で機械学習モデルを実行するためのAppleのフレームワークです。メーカーはこれを使用技術として挙げていますが、ツールごとにデバイス上で処理されるか、どのモデルを使うかは述べていません。PromptQuorumは品質も速度も試していません。"
+        "note": "これはメーカーのページとApp Storeの掲載内容にある説明です。Core MLは、アプリ内で機械学習モデルを実行するためのAppleのフレームワークです。メーカーはこれを使用技術として挙げていますが、ツールごとにデバイス上で処理されるか、どのモデルを使うかは述べていません。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**素早い下地作り。** Auto Enhanceを適用し、自分で決めたい項目はMLの値をオフにします。",
+          "**小さな写真を大きく。** Super Resolutionは「その他」メニューにあり、iPhoneとiPadでは1.5倍、2倍、3倍が自動で選ばれます。",
+          "**撮影分をまとめて処理。** 複数の写真を選び、一括ワークフローを実行して保存または書き出します。",
+          "**カメラのRAW。** メーカーはApple ProRAWを含む750以上のRAW形式への対応を挙げています。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**二重購入。** ライセンス1つでお手持ちのApple製デバイスに対応します。新しい端末では「Restore Purchase」を使います。",
+          "**写真が表示されない。** 選択した写真だけを許可した場合は、すべての写真へのアクセスに広げます。",
+          "**大きな画像の拡大を期待する。** ガイドによると、iPhoneとiPadではもともと大きい写真は拡大せず、アーティファクトやノイズの除去を行います。",
+          "**色補正の前にプリセットを重ねる。** メーカーのFAQは、先にML Enhanceで補正し、その後に調整レイヤーで色作りをするよう勧めています。"
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -1995,7 +2190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "これらはメーカーとApp Storeの表明であり、監査結果ではありません。PromptQuorumはネットワーク通信を調べておらず、いずれかのツールが画像データをサーバーに送るかどうかは判断できません。確認したページには、アプリがオフラインで動作するかの記載もありません。"
+            "text": "これらはメーカーとApp Storeの表明であり、監査結果ではありません。メーカーのページには、いずれかのツールが画像データをサーバーに送るかどうかも、アプリがオフラインで動作するかも記載がありません。"
           }
         ]
       },
@@ -2006,17 +2201,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Mac、iPhone、iPadを使う写真愛好家**で、メーカーによれば、RAW対応、バッチ編集、ML搭載ツールを備えたエディタを、1つのライセンスですべてのApple製デバイスで使いたい人。",
           "**買い切りライセンスを好む人**で、日本のApp Storeでのライフタイム価格20,000円を受け入れられる人。メーカーによると、サブスクリプションとライフタイムの機能は同一です。",
           "**Appleの「写真」アプリのユーザー：**メーカーによると、フォトブラウザでの編集は「写真」ライブラリと同期され、iCloud Drive経由でも同期できます。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかったこと",
-        "items": [
-          "**各MLツールがどこで動くか。**メーカーはCore MLとApple siliconを挙げていますが、ツールごとにデバイス上で処理されるかは述べていません。",
-          "**オフライン利用。**確認したページには、インターネット接続なしで動作するかの記載がありません。",
-          "**メンテナンス。**最新バージョンは2026年8月27日付です。バージョン履歴には3.4.14（2026年4月9日）と3.4.13（2026年1月28日）もありますが、確認したページにロードマップはありません。",
-          "**品質。**Auto Enhance、Super Resolution、Denoise、選択ツールの品質は試していません。",
-          "**価格。**価格は国によって異なり、掲載には複数の価格帯が表示されています。ここでは標準プランのみを引用しています。"
         ]
       },
       "vsAlternatives": {
@@ -2087,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "Photomatorは、RAW編集、写真管理、ML搭載ツールを1つのライセンスでMac、iPhone、iPadに提供し、メーカーによればそれらのツールはCore MLとApple siliconを基盤としています。一方で、クローズドソースでApple製プラットフォームに限られ、ツールごとにどこで処理されるか、オフラインで動作するかをメーカーは述べておらず、最新バージョンは2026年8月27日付で90日以上前のためメンテナンス警告が出ており、PromptQuorumは実機での検証を行っていません。これらの未確認事項を受け入れられるApple製デバイスの写真愛好家に向いています。確認済みのオフライン運用、オープンソース、Apple以外のプラットフォームが必要な人は、他の選択肢を探してください。"
+        "content": "Mac、iPhone、iPadで1つのライセンスのまま素早く編集を始めたい人に向いています。メーカーによると2000万枚のプロ写真で学習したAuto Enhanceは、すべての調整を後から変えられ、RAW編集、写真管理、一括ワークフローも同じアプリにあります。クローズドソースでApple製プラットフォームに限られ、最新バージョンは2026年8月27日付のため、購入前にApp Storeで更新を確認してください。オープンソースやApple以外のプラットフォームが必要な人は、下の代替アプリをご覧ください。"
       },
       "sources": {
         "id": "sources",
@@ -2099,7 +2283,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Photomatorサポート：一般的な質問](https://support.pixelmator.com/faq-photomator/general/general-questions) — システム要件とiCloud同期。2026年12月24日確認。",
           "[Photomatorサポート：App Storeと購入](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — サブスクリプション、ライフタイムライセンス、全デバイス共通の1ライセンス。2026年12月24日確認。",
           "[Photomatorサポート：サブスクリプションの管理](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — 支払いオプションと7日間のトライアル。2026年12月24日確認。",
-          "[Appleのプライバシーポリシー](https://www.apple.com/legal/privacy/en-ww/) — Photomatorのページからリンクされているポリシー。2026年12月24日確認。"
+          "[Appleのプライバシーポリシー](https://www.apple.com/legal/privacy/en-ww/) — Photomatorのページからリンクされているポリシー。2026年12月24日確認。",
+          "[ガイド：写真を開く・読み込む](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — 2027年1月1日に確認。",
+          "[ガイド：Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — 2027年1月1日に確認。",
+          "[ガイド：Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — 2027年1月1日に確認。",
+          "[ガイド：一括編集](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — 2027年1月1日に確認。",
+          "[FAQ：ML機能とフィルタ](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — 2027年1月1日に確認。"
         ]
       },
       "relatedReading": {
@@ -2121,12 +2310,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-pt.webp",
-    "title": "Análise do Photomator: editor de fotos com ferramentas de ML para Mac, iPhone e iPad",
-    "seoTitle": "Análise do Photomator: editor de fotos com ML para Apple",
+    "title": "Photomator Review: Auto Enhance com 20 mi de fotos pro",
+    "seoTitle": "Photomator Review: Auto Enhance com 20 mi de fotos pro",
     "intro": "O Photomator é um editor de fotos para Mac, iPhone, iPad e Apple Vision Pro. Segundo o fabricante, suas ferramentas de aprendizado de máquina (Auto Enhance, Super Resolution, Denoise, Smart Deband, seleções, ML Crop e Match Colors) usam tecnologias como Core ML e Apple silicon. É de código fechado e vendido pela App Store como assinatura ou licença única. Esta análise reflete as páginas do fabricante e a página da App Store consultadas em 24 de dezembro de 2026; a versão mais recente listada, a 3.4.15, é de 27 de agosto de 2026.",
-    "metaDescription": "Análise do Photomator: editor de fotos para Mac, iPhone e iPad com ferramentas de ML baseadas em Core ML, segundo o fabricante. Preços e dúvidas em aberto.",
-    "twitterDescription": "Análise do Photomator: um editor de fotos para dispositivos Apple com ferramentas de ML. O que o fabricante diz sobre Core ML, os planos e preços, e por que o aviso de manutenção vale.",
+    "metaDescription": "Photomator Review: Auto Enhance em um toque, treinado com 20 milhões de fotos profissionais segundo o fabricante, Super Resolution e edição em lote.",
+    "twitterDescription": "Photomator Review: Auto Enhance em um toque, treinado com 20 milhões de fotos pro segundo o fabricante, com ajustes que você pode refinar. Instalação, preços e alternativas.",
     "audience": "Fotógrafos com Mac, iPhone e iPad que querem saber em que se baseiam as ferramentas de ML do Photomator segundo o fabricante, quanto custam os planos e quais perguntas as páginas do fabricante deixam em aberto.",
     "readTime": "7 min de leitura",
     "educationalLevel": "Beginner",
@@ -2142,16 +2330,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Photomator é um editor de fotos de código fechado para Mac, iPhone, iPad e Apple Vision Pro cujas ferramentas de aprendizado de máquina (Auto Enhance, Super Resolution, Denoise, Smart Deband, seleção de assunto, céu e fundo, ML Crop, Match Colors) usam, segundo o fabricante, tecnologias como Core ML e Apple silicon.** As páginas do fabricante não dizem com essas palavras onde cada ferramenta é processada. A versão mais recente, a 3.4.15, é de 27 de agosto de 2026, há mais de 90 dias, então vale um aviso de manutenção.",
+    "leadAnswerBlock": "**O Photomator entrega em um toque uma primeira edição vinda de um modelo de aprendizado de máquina treinado, segundo a página da App Store, com 20 milhões de fotos profissionais, e você pode refinar cada ajuste.** Roda no Mac, iPhone, iPad e Apple Vision Pro com uma única licença. A versão mais recente, a 3.4.15, é de 27 de agosto de 2026, há mais de 90 dias, então vale um aviso de manutenção.",
     "quickAnswerTop": {
       "pt": {
-        "question": "As ferramentas de ML do Photomator rodam no meu próprio dispositivo?",
-        "answer": "O fabricante diz que o Photomator aproveita tecnologias como Core ML e Apple silicon, e o rótulo de privacidade da App Store lista apenas compras e diagnósticos como dados coletados. As páginas do fabricante consultadas não dizem, ferramenta por ferramenta, onde o ML roda nem se o app funciona offline, e não citam nenhum recurso de IA na nuvem. A PromptQuorum não inspecionou o tráfego de rede.",
+        "question": "Por que vale a pena experimentar o Photomator?",
+        "answer": "O Auto Enhance melhora luz e cor em um toque e mostra cada mudança no respectivo ajuste, para você manter, refinar ou desligar. Segundo o fabricante, o algoritmo aprendeu com 20 milhões de fotos profissionais.",
         "bullets": [
-          "Código fechado; download gratuito na App Store com compras no app: assinatura mensal ou anual, ou licença vitalícia de pagamento único, conforme a página da App Store.",
           "Segundo o fabricante, uma licença libera o Photomator no Mac, iPhone, iPad e Apple Vision Pro.",
-          "Ferramentas de ML citadas pelo fabricante: Auto Enhance, Super Resolution, Denoise, Smart Deband, máscaras com IA, ML Crop e Match Colors.",
-          "Requisitos segundo o fabricante: macOS 13 ou posterior, iOS e iPadOS 17 ou posterior, visionOS 1.0 ou posterior.",
+          "Super Resolution, Denoise, Smart Deband e máscaras com IA estão no mesmo app.",
+          "Fluxos em lote editam muitas fotos de uma vez.",
+          "Código fechado; assinatura ou licença vitalícia de pagamento único, conforme a página da App Store.",
           "Versão mais recente 3.4.15, de 27 de agosto de 2026: aviso de manutenção ativado."
         ],
         "updatedDate": "2026-12"
@@ -2175,8 +2363,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Como configurar o Photomator",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "Ferramentas de ML e o que o fabricante diz",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -2185,10 +2385,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Para quem serve",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -2231,7 +2427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Fabricante: o rodapé da página do Photomator indica a Apple Inc., Cupertino, Califórnia, como endereço corporativo e traz um aviso de direitos autorais da Apple Inc.",
           "Escopo: edição e gerenciamento de fotos com ferramentas assistidas por ML; não é um assistente de chat nem de modelo de linguagem.",
           "Plataformas: Mac, iPhone, iPad e Apple Vision Pro; o fabricante não lista versão para Windows nem Android.",
-          "Dúvida em aberto: o fabricante cita as tecnologias que o app usa, mas não diz, ferramenta por ferramenta, se o processamento ocorre no dispositivo; a PromptQuorum não inspecionou o tráfego de rede."
+          "Dúvida em aberto: o fabricante cita as tecnologias que o app usa, mas não diz, ferramenta por ferramenta, se o processamento ocorre no dispositivo."
         ],
         "callouts": [
           {
@@ -2333,13 +2529,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Outros sistemas",
             "O que as fontes dizem": "Nenhuma versão para Windows, Android ou Linux listada"
-          },
-          {
-            "Item": "RAM e placa de vídeo",
-            "O que as fontes dizem": "Sem valor nas páginas consultadas"
           }
         ],
-        "note": "Estes números vêm da página da App Store e da FAQ de suporte do fabricante. A PromptQuorum não mediu velocidade nem uso de memória em nenhum hardware."
+        "note": "Estes números vêm da página da App Store e da FAQ de suporte do fabricante."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Como configurar o Photomator",
+        "content": [
+          "**O Photomator vem da App Store; estes passos seguem o guia do fabricante.**"
+        ],
+        "numberedItems": [
+          "Baixe o Photomator na App Store do seu Mac, iPhone, iPad ou Apple Vision Pro.",
+          "Assine ou compre a licença vitalícia dentro do app; em um segundo aparelho, escolha “Restore Purchase”.",
+          "Abra o Photomator e permita o acesso à sua fototeca, a fotos selecionadas ou a todas.",
+          "Escolha uma foto no navegador de Fotos ou Arquivos, inclusive no iCloud Drive, em discos externos ou cartões SD.",
+          "Toque em Auto Enhance e compare o antes e o depois com o botão de comparação.",
+          "Refine os ajustes que quiser e toque em concluir; as edições ficam salvas e continuam editáveis."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -2387,10 +2594,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Ferramenta de ML": "Repair",
-            "O que o fabricante diz": "Remove objetos indesejados; não rotulado como ML nas páginas consultadas"
+            "O que o fabricante diz": "Remove imperfeições ou objetos; listado entre os recursos de ML"
           }
         ],
-        "note": "São as descrições do fabricante em sua página e na página da App Store. Core ML é o framework da Apple para executar modelos de aprendizado de máquina dentro de apps; o fabricante o cita como tecnologia, mas não diz, ferramenta por ferramenta, se o trabalho ocorre no dispositivo nem quais modelos usa. A PromptQuorum não testou qualidade nem velocidade."
+        "note": "São as descrições do fabricante em sua página e na página da App Store. Core ML é o framework da Apple para executar modelos de aprendizado de máquina dentro de apps; o fabricante o cita como tecnologia, mas não diz, ferramenta por ferramenta, se o trabalho ocorre no dispositivo nem quais modelos usa."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Uma primeira edição rápida.** Aplique o Auto Enhance e desligue o valor de ML de um ajuste para defini-lo você mesmo.",
+          "**Impressões maiores de fotos pequenas.** O Super Resolution fica no menu Mais; no iPhone e iPad amplia 1,5x, 2x ou 3x automaticamente.",
+          "**Um ensaio inteiro de uma vez.** Selecione várias fotos, rode um fluxo em lote e salve ou exporte.",
+          "**RAW da sua câmera.** O fabricante informa suporte a mais de 750 formatos RAW, incluindo Apple ProRAW."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Comprar duas vezes.** Uma licença cobre seus aparelhos Apple; em um novo, use “Restore Purchase”.",
+          "**Fotos sumidas no navegador.** Se você liberou só fotos selecionadas, amplie o acesso para todas.",
+          "**Esperar ampliação de arquivos grandes.** Segundo o guia, no iPhone e iPad fotos já grandes recebem limpeza de artefatos e ruído em vez de ampliação.",
+          "**Aplicar presets antes de corrigir a cor.** A FAQ do fabricante aconselha corrigir primeiro com o ML Enhance e depois estilizar com camadas de ajuste."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -2402,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações do fabricante e da App Store, não resultados de auditoria. A PromptQuorum não inspecionou o tráfego de rede e não pode dizer se alguma ferramenta envia dados de imagem a um servidor; as páginas consultadas não dizem se o app funciona offline."
+            "text": "São declarações do fabricante e da App Store, não resultados de auditoria. As páginas do fabricante não dizem se alguma ferramenta envia dados de imagem a um servidor nem se o app funciona offline."
           }
         ]
       },
@@ -2413,17 +2640,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Fotógrafos com Mac, iPhone e iPad** que querem, segundo o fabricante, um editor com suporte a RAW, edição em lote e ferramentas assistidas por ML em todos os dispositivos Apple com uma única licença.",
           "**Compradores que preferem uma licença única** e aceitam o preço vitalício de R$ 799,90 na App Store do Brasil; o fabricante diz que a assinatura e a licença vitalícia oferecem recursos idênticos.",
           "**Usuários do app Fotos da Apple:** segundo o fabricante, as edições feitas no navegador de fotos são sincronizadas com a fototeca do Fotos e podem ser sincronizadas pelo iCloud Drive."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Onde cada ferramenta de ML roda.** O fabricante cita Core ML e Apple silicon, mas não diz, ferramenta por ferramenta, se o processamento acontece no dispositivo.",
-          "**Uso offline.** As páginas consultadas não dizem se o app funciona sem conexão com a internet.",
-          "**Manutenção.** A versão mais recente é de 27 de agosto de 2026; o histórico de versões também lista a 3.4.14 (9 de abril de 2026) e a 3.4.13 (28 de janeiro de 2026), e as páginas consultadas não publicam roteiro de desenvolvimento.",
-          "**Qualidade.** A qualidade de Auto Enhance, Super Resolution, Denoise e das seleções não foi testada.",
-          "**Preços.** Os preços variam por país e a página mostra vários níveis; só o nível padrão é citado."
         ]
       },
       "vsAlternatives": {
@@ -2494,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Photomator reúne edição RAW, gerenciamento de fotos e ferramentas assistidas por ML para Mac, iPhone e iPad com uma única licença, e o fabricante diz que essas ferramentas usam Core ML e Apple silicon. Em contrapartida, é de código fechado e limitado a plataformas Apple, o fabricante não diz ferramenta por ferramenta onde o processamento ocorre nem se o app funciona offline, a versão mais recente é de 27 de agosto de 2026 (há mais de 90 dias, então vale o aviso de manutenção) e a PromptQuorum não testou nada na prática. Serve para fotógrafos com dispositivos Apple que aceitam essas dúvidas em aberto; quem precisa de um fluxo offline verificado, de código aberto ou de uma plataforma que não seja da Apple deve procurar outra opção."
+        "content": "O Photomator serve para quem quer começar rápido as edições no Mac, iPhone e iPad com uma única licença: o Auto Enhance, treinado segundo o fabricante com 20 milhões de fotos profissionais, deixa cada ajuste aberto, e edição RAW, gerenciamento de fotos e fluxos em lote estão no mesmo app. É de código fechado e limitado a plataformas Apple, e a versão mais recente é de 27 de agosto de 2026: confira atualizações na App Store antes de comprar. Quem precisa de código aberto ou de uma plataforma que não seja da Apple deve ver as alternativas abaixo."
       },
       "sources": {
         "id": "sources",
@@ -2506,7 +2722,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Suporte do Photomator: perguntas gerais](https://support.pixelmator.com/faq-photomator/general/general-questions) — requisitos do sistema e sincronização do iCloud, consultada em 24 de dezembro de 2026.",
           "[Suporte do Photomator: App Store e compras](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — assinatura, licença vitalícia, uma licença para todos os dispositivos, consultada em 24 de dezembro de 2026.",
           "[Suporte do Photomator: gerenciar a assinatura](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — opções de pagamento e teste de 7 dias, consultada em 24 de dezembro de 2026.",
-          "[Política de privacidade da Apple](https://www.apple.com/legal/privacy/en-ww/) — a política linkada na página do Photomator, consultada em 24 de dezembro de 2026."
+          "[Política de privacidade da Apple](https://www.apple.com/legal/privacy/en-ww/) — a política linkada na página do Photomator, consultada em 24 de dezembro de 2026.",
+          "[Guia: abrir ou importar uma foto](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — consultado em 1º de janeiro de 2027.",
+          "[Guia: Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — consultado em 1º de janeiro de 2027.",
+          "[Guia: Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — consultado em 1º de janeiro de 2027.",
+          "[Guia: edição em lote](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — consultado em 1º de janeiro de 2027.",
+          "[FAQ: recursos de ML e filtros](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — consultado em 1º de janeiro de 2027."
         ]
       },
       "relatedReading": {
@@ -2528,12 +2749,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-ar.webp",
-    "title": "مراجعة Photomator: محرر صور بأدوات تعلم آلي لأجهزة Mac وiPhone وiPad",
-    "seoTitle": "مراجعة Photomator: محرر صور بأدوات تعلم آلي لـ Apple",
+    "title": "مراجعة Photomator: تحسين تلقائي تدرّب على 20 مليون صورة",
+    "seoTitle": "مراجعة Photomator: تحسين تلقائي تدرّب على 20 مليون صورة",
     "intro": "Photomator محرر صور لأجهزة Mac وiPhone وiPad وApple Vision Pro. وفق الجهة المطوّرة، تعتمد أدوات التعلم الآلي فيه (Auto Enhance وSuper Resolution وDenoise وSmart Deband وأدوات التحديد وML Crop وMatch Colors) على تقنيات مثل Core ML وشرائح Apple. التطبيق مغلق المصدر ويُباع عبر App Store باشتراك أو بترخيص لمرة واحدة. تعكس هذه المراجعة صفحات الجهة المطوّرة وصفحة التطبيق في App Store كما اطُّلع عليها في 24 ديسمبر 2026؛ وأحدث إصدار مذكور، 3.4.15، مؤرخ في 27 أغسطس 2026.",
-    "metaDescription": "مراجعة Photomator: محرر صور لأجهزة Mac وiPhone وiPad بأدوات تعلم آلي مبنية على Core ML وفق الجهة المطوّرة. الأسعار والمنصات والأسئلة المفتوحة.",
-    "twitterDescription": "مراجعة Photomator: محرر صور لأجهزة Apple بأدوات تعلم آلي. ماذا تقول الجهة المطوّرة عن Core ML، والخطط والأسعار، وسبب تحذير الصيانة.",
+    "metaDescription": "مراجعة Photomator: تحسين تلقائي بلمسة، تدرّب وفق الجهة المطوّرة على 20 مليون صورة احترافية، مع تكبير الدقة وتحرير دفعات على أجهزة Apple.",
+    "twitterDescription": "مراجعة Photomator: تحسين تلقائي بلمسة تدرّب وفق الجهة المطوّرة على 20 مليون صورة، وكل تعديل قابل للضبط. الإعداد والأسعار والبدائل.",
     "audience": "المصورون على Mac وiPhone وiPad الذين يريدون معرفة ما تعتمد عليه أدوات التعلم الآلي في Photomator وفق الجهة المطوّرة، وتكلفة الخطط، والأسئلة التي تتركها صفحات الجهة المطوّرة مفتوحة.",
     "readTime": "7 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2549,16 +2769,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator محرر صور مغلق المصدر لأجهزة Mac وiPhone وiPad وApple Vision Pro، تعتمد أدوات التعلم الآلي فيه (Auto Enhance وSuper Resolution وDenoise وSmart Deband وتحديد الموضوع والسماء والخلفية وML Crop وMatch Colors) وفق الجهة المطوّرة على تقنيات مثل Core ML وشرائح Apple.** ولا تذكر صفحات الجهة المطوّرة صراحةً أين تُعالَج كل أداة. أحدث إصدار، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل أكثر من 90 يومًا، لذلك ينطبق تحذير صيانة.",
+    "leadAnswerBlock": "**يمنحك Photomator بلمسة واحدة تعديلًا أوليًا من نموذج تعلم آلي تدرّب، وفق صفحة App Store، على 20 مليون صورة احترافية، ويمكنك ضبط كل تعديل يجريه.** يعمل على Mac وiPhone وiPad وApple Vision Pro بترخيص واحد. أحدث إصدار، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل أكثر من 90 يومًا، لذلك ينطبق تحذير صيانة.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل تعمل أدوات التعلم الآلي في Photomator على جهازي؟",
-        "answer": "تقول الجهة المطوّرة إن Photomator يستفيد من تقنيات مثل Core ML وشرائح Apple، ولا تُدرج بطاقة الخصوصية في App Store سوى المشتريات والتشخيصات ضمن البيانات المجمَّعة. ولا تذكر صفحات الجهة المطوّرة التي قُرئت أين يعمل التعلم الآلي لكل أداة ولا ما إذا كان التطبيق يعمل دون اتصال، ولا تسمّي أي ميزة ذكاء اصطناعي سحابية. لم تفحص PromptQuorum حركة الشبكة.",
+        "question": "ما الذي يجعل Photomator يستحق التجربة؟",
+        "answer": "يحسّن Auto Enhance الإضاءة والألوان بلمسة ويعرض كل تغيير ضمن أداة ضبطه، فتبقيه أو تعدّله أو تعطّله. وتقول الجهة المطوّرة إن الخوارزمية تعلّمت من 20 مليون صورة احترافية.",
         "bullets": [
-          "مغلق المصدر؛ تنزيل مجاني من App Store مع مشتريات داخل التطبيق: اشتراك شهري أو سنوي أو ترخيص دائم يُدفع مرة واحدة، وفق صفحة App Store.",
           "وفق الجهة المطوّرة، يفتح ترخيص واحد Photomator على Mac وiPhone وiPad وApple Vision Pro.",
-          "أدوات التعلم الآلي التي تذكرها الجهة المطوّرة: Auto Enhance وSuper Resolution وDenoise وSmart Deband وأقنعة الذكاء الاصطناعي وML Crop وMatch Colors.",
-          "المتطلبات وفق الجهة المطوّرة: macOS 13 أو أحدث، وiOS وiPadOS 17 أو أحدث، وvisionOS 1.0 أو أحدث.",
+          "أدوات Super Resolution وDenoise وSmart Deband وأقنعة الذكاء الاصطناعي في التطبيق نفسه.",
+          "تعالج مسارات العمل الدفعية صورًا كثيرة دفعة واحدة.",
+          "مغلق المصدر؛ اشتراك أو ترخيص دائم يُدفع مرة واحدة، وفق صفحة App Store.",
           "أحدث إصدار 3.4.15 مؤرخ في 27 أغسطس 2026: تحذير الصيانة مفعّل."
         ],
         "updatedDate": "2026-12"
@@ -2582,8 +2802,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "كيفية إعداد Photomator",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "أدوات التعلم الآلي وما تقوله الجهة المطوّرة",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2592,10 +2824,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "لمن يناسب",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2638,7 +2866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الجهة المطوّرة: يذكر تذييل صفحة Photomator شركة Apple Inc. في كوبرتينو بولاية كاليفورنيا عنوانًا للشركة، ويتضمن إشعار حقوق نشر لصالح Apple Inc.",
           "النطاق: تحرير الصور وإدارتها بأدوات مدعومة بالتعلم الآلي؛ وليس مساعد دردشة ولا نموذجًا لغويًا.",
           "المنصات: Mac وiPhone وiPad وApple Vision Pro؛ ولا تذكر الجهة المطوّرة إصدارًا لـ Windows أو Android.",
-          "سؤال مفتوح: تذكر الجهة المطوّرة التقنيات التي يستخدمها التطبيق، لكنها لا تقول لكل أداة ما إذا كانت المعالجة تتم على الجهاز؛ ولم تفحص PromptQuorum حركة الشبكة."
+          "سؤال مفتوح: تذكر الجهة المطوّرة التقنيات التي يستخدمها التطبيق، لكنها لا تقول لكل أداة ما إذا كانت المعالجة تتم على الجهاز."
         ],
         "callouts": [
           {
@@ -2740,13 +2968,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "أنظمة أخرى",
             "ما تقوله المصادر": "لا يوجد إصدار مذكور لـ Windows أو Android أو Linux"
-          },
-          {
-            "البند": "الذاكرة والرسوميات",
-            "ما تقوله المصادر": "لا رقم في الصفحات التي قُرئت"
           }
         ],
-        "note": "تأتي هذه الأرقام من صفحة App Store ومن الأسئلة الشائعة للدعم لدى الجهة المطوّرة. ولم تقس PromptQuorum السرعة ولا استهلاك الذاكرة على أي جهاز."
+        "note": "تأتي هذه الأرقام من صفحة App Store ومن الأسئلة الشائعة للدعم لدى الجهة المطوّرة."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "كيفية إعداد Photomator",
+        "content": [
+          "**يُحصل على Photomator من App Store، وهذه الخطوات تتبع دليل المستخدم لدى الجهة المطوّرة.**"
+        ],
+        "numberedItems": [
+          "نزّل Photomator من App Store على Mac أو iPhone أو iPad أو Apple Vision Pro.",
+          "اشترك أو اشترِ الترخيص الدائم داخل التطبيق؛ وعلى جهاز ثانٍ اختر «Restore Purchase».",
+          "افتح Photomator واسمح بالوصول إلى مكتبة صورك، لصور محددة أو لجميعها.",
+          "اختر صورة من متصفح الصور أو الملفات، بما في ذلك iCloud Drive والأقراص الخارجية وبطاقات SD.",
+          "اضغط Auto Enhance ثم قارن بين قبل وبعد بزر المقارنة.",
+          "اضبط ما تريد من التعديلات ثم اضغط «تم»؛ تُحفظ التعديلات وتبقى قابلة للتغيير."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -2794,10 +3033,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "أداة التعلم الآلي": "Repair",
-            "ما تقوله الجهة المطوّرة": "تزيل العناصر غير المرغوبة؛ غير موصوفة بأنها تعلم آلي في الصفحات التي قُرئت"
+            "ما تقوله الجهة المطوّرة": "تزيل العيوب أو عناصر كاملة؛ مدرجة ضمن ميزات التعلم الآلي"
           }
         ],
-        "note": "هذه أوصاف الجهة المطوّرة من صفحتها ومن صفحة App Store. Core ML هو إطار عمل Apple لتشغيل نماذج التعلم الآلي داخل التطبيقات؛ وتذكره الجهة المطوّرة تقنيةً مستخدمة، لكنها لا تقول لكل أداة ما إذا كان العمل يتم على الجهاز ولا تسمّي النماذج. لم تختبر PromptQuorum الجودة ولا السرعة."
+        "note": "هذه أوصاف الجهة المطوّرة من صفحتها ومن صفحة App Store. Core ML هو إطار عمل Apple لتشغيل نماذج التعلم الآلي داخل التطبيقات؛ وتذكره الجهة المطوّرة تقنيةً مستخدمة، لكنها لا تقول لكل أداة ما إذا كان العمل يتم على الجهاز ولا تسمّي النماذج."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تعديل أولي سريع.** طبّق Auto Enhance ثم عطّل قيمة التعلم الآلي لأي أداة تفضّل ضبطها بنفسك.",
+          "**طباعة أكبر من صور صغيرة.** توجد Super Resolution في قائمة المزيد؛ وعلى iPhone وiPad تُختار نسبة التكبير 1.5 أو 2 أو 3 تلقائيًا.",
+          "**جلسة تصوير كاملة دفعة واحدة.** حدّد صورًا كثيرة وشغّل مسار عمل دفعيًا ثم احفظ أو صدّر.",
+          "**ملفات RAW من كاميرتك.** تذكر الجهة المطوّرة دعم أكثر من 750 صيغة RAW، منها Apple ProRAW."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**الشراء مرتين.** ترخيص واحد يشمل أجهزة Apple لديك؛ وعلى جهاز جديد استخدم «Restore Purchase».",
+          "**صور غائبة عن المتصفح.** إذا سمحت بصور محددة فقط، فوسّع الوصول إلى جميع الصور.",
+          "**توقّع تكبير الملفات الكبيرة.** وفق الدليل، تُنظَّف الصور الكبيرة أصلًا على iPhone وiPad من التشويه والضوضاء بدل تكبيرها.",
+          "**تكديس الإعدادات المسبقة قبل تصحيح اللون.** تنصح الأسئلة الشائعة بالتصحيح أولًا باستخدام ML Enhance ثم التلوين بطبقات ضبط."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -2809,7 +3068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه إفادات من الجهة المطوّرة ومن App Store، وليست نتائج تدقيق. لم تفحص PromptQuorum حركة الشبكة ولا تستطيع القول ما إذا كانت أي أداة ترسل بيانات الصور إلى خادم؛ ولا تقول الصفحات التي قُرئت ما إذا كان التطبيق يعمل دون اتصال."
+            "text": "هذه إفادات من الجهة المطوّرة ومن App Store، وليست نتائج تدقيق. ولا تقول صفحات الجهة المطوّرة ما إذا كانت أي أداة ترسل بيانات الصور إلى خادم، ولا ما إذا كان التطبيق يعمل دون اتصال."
           }
         ]
       },
@@ -2820,17 +3079,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**المصورون على Mac وiPhone وiPad** الذين يريدون، وفق الجهة المطوّرة، محررًا يدعم RAW والتحرير الدفعي وأدوات مدعومة بالتعلم الآلي على أجهزة Apple كلها بترخيص واحد.",
           "**المشترون الذين يفضّلون ترخيصًا لمرة واحدة** ويقبلون سعر الترخيص الدائم $119.99 في App Store الأمريكي؛ وتقول الجهة المطوّرة إن الاشتراك والترخيص الدائم يقدّمان الميزات نفسها.",
           "**مستخدمو تطبيق الصور من Apple:** وفق الجهة المطوّرة، تُزامَن التعديلات المجراة في متصفح الصور مع مكتبة تطبيق الصور، ويمكن مزامنتها عبر iCloud Drive."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**أين تعمل كل أداة تعلم آلي.** تذكر الجهة المطوّرة Core ML وشرائح Apple لكنها لا تقول لكل أداة ما إذا كانت المعالجة تتم على الجهاز.",
-          "**الاستخدام دون اتصال.** لا تذكر الصفحات التي قُرئت ما إذا كان التطبيق يعمل دون اتصال بالإنترنت.",
-          "**الصيانة.** أحدث إصدار مؤرخ في 27 أغسطس 2026؛ ويذكر سجل الإصدارات أيضًا 3.4.14 (9 أبريل 2026) و3.4.13 (28 يناير 2026)، ولا تنشر الصفحات التي قُرئت خارطة طريق.",
-          "**الجودة.** لم تُختبر جودة Auto Enhance وSuper Resolution وDenoise والتحديد.",
-          "**الأسعار.** تختلف الأسعار من بلد إلى آخر وتعرض الصفحة عدة فئات؛ ولا يُقتبس سوى الفئة القياسية."
         ]
       },
       "vsAlternatives": {
@@ -2901,7 +3149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "يجمع Photomator تحرير RAW وإدارة الصور وأدوات مدعومة بالتعلم الآلي لأجهزة Mac وiPhone وiPad بترخيص واحد، وتقول الجهة المطوّرة إن هذه الأدوات تعتمد على Core ML وشرائح Apple. في المقابل، هو مغلق المصدر ومقتصر على منصات Apple، ولا تقول الجهة المطوّرة لكل أداة أين تتم المعالجة ولا ما إذا كان التطبيق يعمل دون اتصال، وأحدث إصدار مؤرخ في 27 أغسطس 2026 (قبل أكثر من 90 يومًا، لذلك ينطبق تحذير الصيانة)، ولم تختبر PromptQuorum شيئًا عمليًا. يناسب المصورين الذين يستخدمون أجهزة Apple ويقبلون هذه الأسئلة المفتوحة؛ ومن يحتاج إلى سير عمل دون اتصال مُتحقَّق منه أو إلى مصدر مفتوح أو إلى منصة غير Apple فعليه البحث في مكان آخر."
+        "content": "يناسب Photomator من يريد بدء تعديلاته بسرعة على Mac وiPhone وiPad بترخيص واحد: فأداة Auto Enhance، التي تدرّبت وفق الجهة المطوّرة على 20 مليون صورة احترافية، تترك كل تعديل قابلًا للتغيير، وتحرير RAW وإدارة الصور ومسارات العمل الدفعية في التطبيق نفسه. وهو مغلق المصدر ومقتصر على منصات Apple، وأحدث إصدار مؤرخ في 27 أغسطس 2026، فتحقّق من التحديثات في App Store قبل الشراء. ومن يحتاج إلى مصدر مفتوح أو منصة غير Apple فليطّلع على البدائل أدناه."
       },
       "sources": {
         "id": "sources",
@@ -2913,7 +3161,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[دعم Photomator: أسئلة عامة](https://support.pixelmator.com/faq-photomator/general/general-questions) — متطلبات النظام ومزامنة iCloud، اطُّلع عليها في 24 ديسمبر 2026.",
           "[دعم Photomator: App Store والمشتريات](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — الاشتراك والترخيص الدائم وترخيص واحد لكل الأجهزة، اطُّلع عليها في 24 ديسمبر 2026.",
           "[دعم Photomator: إدارة الاشتراك](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — خيارات الدفع والتجربة المجانية لمدة 7 أيام، اطُّلع عليها في 24 ديسمبر 2026.",
-          "[سياسة خصوصية Apple](https://www.apple.com/legal/privacy/en-ww/) — السياسة المرتبطة من صفحة Photomator، اطُّلع عليها في 24 ديسمبر 2026."
+          "[سياسة خصوصية Apple](https://www.apple.com/legal/privacy/en-ww/) — السياسة المرتبطة من صفحة Photomator، اطُّلع عليها في 24 ديسمبر 2026.",
+          "[الدليل: فتح صورة أو استيرادها](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — اطُّلع عليه في 1 يناير 2027.",
+          "[الدليل: Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — اطُّلع عليه في 1 يناير 2027.",
+          "[الدليل: Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — اطُّلع عليه في 1 يناير 2027.",
+          "[الدليل: تحرير الصور دفعةً](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — اطُّلع عليه في 1 يناير 2027.",
+          "[الأسئلة الشائعة: ميزات التعلم الآلي والمرشحات](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — اطُّلع عليه في 1 يناير 2027."
         ]
       },
       "relatedReading": {
@@ -2935,12 +3188,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-zh.webp",
-    "title": "Photomator 评测：适用于 Mac、iPhone 和 iPad 的机器学习照片编辑器",
-    "seoTitle": "Photomator 评测：Apple 设备机器学习修图",
+    "title": "Photomator 评测：2000 万张专业照片训练的自动增强",
+    "seoTitle": "Photomator 评测：2000 万张专业照片训练的自动增强",
     "intro": "Photomator 是一款适用于 Mac、iPhone、iPad 和 Apple Vision Pro 的照片编辑应用。据开发者介绍，其机器学习工具（Auto Enhance、Super Resolution、Denoise、Smart Deband、选区工具、ML Crop 和 Match Colors）基于 Core ML 和 Apple 芯片等技术。它是闭源软件，通过 App Store 以订阅或一次性买断许可证的方式销售。本评测反映 2026 年 12 月 24 日查阅的开发者页面和 App Store 页面；列出的最新版本 3.4.15 发布于 2026 年 8 月 27 日。",
-    "metaDescription": "Photomator 评测：适用于 Mac、iPhone 和 iPad 的照片编辑器，据开发者称其机器学习工具基于 Core ML。价格、平台及尚未核实的问题。",
-    "twitterDescription": "Photomator 评测：Apple 设备上的机器学习照片编辑器。开发者对 Core ML 的说法、套餐与价格，以及维护警告的原因。",
+    "metaDescription": "Photomator 评测：据开发者介绍，一键自动增强用 2000 万张专业照片训练，另有超分辨率和批量编辑，支持 Mac、iPhone 和 iPad。",
+    "twitterDescription": "Photomator 评测：据称用 2000 万张专业照片训练的一键自动增强，每项调整都可再微调。安装步骤、套餐价格与替代品。",
     "audience": "使用 Mac、iPhone 和 iPad 的摄影爱好者，想了解开发者所称 Photomator 机器学习工具的技术基础、套餐价格，以及开发者页面未说明的问题。",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Beginner",
@@ -2956,16 +3208,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator 是一款适用于 Mac、iPhone、iPad 和 Apple Vision Pro 的闭源照片编辑器，其机器学习工具（Auto Enhance、Super Resolution、Denoise、Smart Deband、主体/天空/背景选择、ML Crop、Match Colors）据开发者称基于 Core ML 和 Apple 芯片等技术。**开发者页面没有明确说明每个工具在哪里处理。最新版本 3.4.15 发布于 2026 年 8 月 27 日，距今已超过 90 天，因此适用维护警告。",
+    "leadAnswerBlock": "**Photomator 用机器学习一键给出初步修图，据 App Store 页面介绍，该模型用 2000 万张专业照片训练，而且每一项调整都能再微调。** 它支持 Mac、iPhone、iPad 和 Apple Vision Pro，一个许可证通用。最新版本 3.4.15 发布于 2026 年 8 月 27 日，距今已超过 90 天，因此适用维护警告。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Photomator 的机器学习工具会在我自己的设备上运行吗？",
-        "answer": "开发者称 Photomator 利用 Core ML 和 Apple 芯片等技术，其 App Store 隐私标签仅将购买记录和诊断数据列为收集的数据。已查阅的开发者页面没有逐个工具说明机器学习在哪里运行，也没有说明应用能否离线使用，同时没有提到任何基于云的 AI 功能。PromptQuorum 没有检查网络流量。",
+        "question": "Photomator 为什么值得一试？",
+        "answer": "Auto Enhance 一键改善光线和色彩，并把每项改动显示在对应的调整中，你可以保留、微调或关闭。据开发者称，该算法从 2000 万张专业照片中学习。",
         "bullets": [
-          "闭源；可在 App Store 免费下载，并通过应用内购买选择按月或按年订阅，或一次性买断终身许可证（据 App Store 页面）。",
           "据开发者介绍，一个许可证即可在 Mac、iPhone、iPad 和 Apple Vision Pro 上解锁 Photomator。",
-          "开发者列出的机器学习工具：Auto Enhance、Super Resolution、Denoise、Smart Deband、AI 蒙版、ML Crop 和 Match Colors。",
-          "开发者列出的系统要求：macOS 13 或更高、iOS 和 iPadOS 17 或更高、visionOS 1.0 或更高。",
+          "Super Resolution、Denoise、Smart Deband 和 AI 蒙版都在同一应用中。",
+          "批量工作流可一次处理大量照片。",
+          "闭源；订阅或一次性买断终身许可证（据 App Store 页面）。",
           "最新版本 3.4.15 发布于 2026 年 8 月 27 日：已启用维护警告。"
         ],
         "updatedDate": "2026-12"
@@ -2989,8 +3241,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Photomator 安装步骤",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "机器学习工具与开发者的说法",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2999,10 +3263,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "适合谁用",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "我们无法核实的内容",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "竞品与替代方案",
@@ -3045,7 +3305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "开发者：Photomator 页面页脚将 Apple Inc.（美国加利福尼亚州库比蒂诺）列为公司地址，并带有 Apple Inc. 的版权声明。",
           "范围：借助机器学习工具进行照片编辑与照片管理；不是聊天或语言模型助手。",
           "平台：Mac、iPhone、iPad 和 Apple Vision Pro；开发者未列出 Windows 或 Android 版本。",
-          "未决问题：开发者列出了应用使用的技术，但没有逐个工具说明处理是否在设备上进行；PromptQuorum 没有检查网络流量。"
+          "未决问题：开发者列出了应用使用的技术，但没有逐个工具说明处理是否在设备上进行。"
         ],
         "callouts": [
           {
@@ -3147,13 +3407,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "其他系统",
             "来源所述": "未列出 Windows、Android 或 Linux 版本"
-          },
-          {
-            "项目": "内存与显卡",
-            "来源所述": "已查阅页面中没有相关数据"
           }
         ],
-        "note": "这些数据来自 App Store 页面和开发者的支持 FAQ。PromptQuorum 没有在任何硬件上测量速度或内存占用。"
+        "note": "这些数据来自 App Store 页面和开发者的支持 FAQ。"
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Photomator 安装步骤",
+        "content": [
+          "**Photomator 通过 App Store 获取，以下步骤依据开发者的用户指南。**"
+        ],
+        "numberedItems": [
+          "在 Mac、iPhone、iPad 或 Apple Vision Pro 的 App Store 下载 Photomator。",
+          "在应用内订阅或购买终身许可证；在第二台设备上改用“Restore Purchase”。",
+          "打开 Photomator，允许访问照片图库（仅所选照片或全部照片）。",
+          "在照片或文件浏览器中选择照片，也支持 iCloud Drive、外接硬盘和 SD 卡。",
+          "点击 Auto Enhance，用对比按钮查看前后效果。",
+          "微调需要的项目后点击“完成”，编辑会被保存且仍可修改。"
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -3201,10 +3472,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "机器学习工具": "Repair",
-            "开发者的说法": "移除不需要的物体；已查阅页面未标注为 ML"
+            "开发者的说法": "去除瑕疵或整个物体；列在机器学习功能中"
           }
         ],
-        "note": "以上是开发者在其页面和 App Store 页面中的描述。Core ML 是 Apple 用于在应用内运行机器学习模型的框架；开发者把它列为所用技术，但没有逐个工具说明工作是否在设备上完成，也没有说明使用了哪些模型。PromptQuorum 没有测试质量或速度。"
+        "note": "以上是开发者在其页面和 App Store 页面中的描述。Core ML 是 Apple 用于在应用内运行机器学习模型的框架；开发者把它列为所用技术，但没有逐个工具说明工作是否在设备上完成，也没有说明使用了哪些模型。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**快速起稿。** 应用 Auto Enhance，再对想自己设定的项目关闭机器学习数值。",
+          "**让小照片打印得更大。** Super Resolution 在“更多”菜单中，iPhone 和 iPad 上自动选择 1.5、2 或 3 倍放大。",
+          "**整组照片一次处理。** 选中多张照片，运行批量工作流，再保存或导出。",
+          "**相机 RAW。** 开发者称支持超过 750 种 RAW 格式，包括 Apple ProRAW。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**重复购买。** 一个许可证即覆盖你的 Apple 设备；新设备上使用“Restore Purchase”。",
+          "**浏览器里看不到照片。** 如果只授权了所选照片，请改为允许访问全部照片。",
+          "**指望放大大尺寸照片。** 据用户指南，在 iPhone 和 iPad 上，本已很大的照片不会放大，而是清除伪影和噪点。",
+          "**先叠加预设再校色。** 开发者 FAQ 建议先用 ML Enhance 校正，再用调整图层做风格化。"
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -3216,7 +3507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "这些是开发者和 App Store 的声明，不是审计结果。PromptQuorum 没有检查网络流量，无法判断是否有工具把图像数据发送到服务器；已查阅的页面也没有说明应用能否离线使用。"
+            "text": "这些是开发者和 App Store 的声明，不是审计结果。开发者页面没有说明是否有工具把图像数据发送到服务器，也没有说明应用能否离线使用。"
           }
         ]
       },
@@ -3227,17 +3518,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**使用 Mac、iPhone 和 iPad 的摄影爱好者**：据开发者介绍，他们想用一个许可证在所有 Apple 设备上获得支持 RAW、批量编辑和机器学习辅助工具的编辑器。",
           "**偏好一次性许可证的买家**，并接受美国 App Store 的终身价格 $119.99；开发者称订阅与终身许可证功能相同。",
           "**Apple 照片应用用户：**据开发者介绍，在照片浏览器中所做的编辑会与“照片”图库同步，也可通过 iCloud Drive 同步。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们无法核实的内容",
-        "items": [
-          "**每个机器学习工具在哪里运行。**开发者列出了 Core ML 和 Apple 芯片，但没有逐个工具说明处理是否在设备上进行。",
-          "**离线使用。**已查阅的页面没有说明应用在没有网络连接时能否使用。",
-          "**维护情况。**最新版本发布于 2026 年 8 月 27 日；版本历史还列出 3.4.14（2026 年 4 月 9 日）和 3.4.13（2026 年 1 月 28 日），已查阅的页面没有公布路线图。",
-          "**质量。**Auto Enhance、Super Resolution、Denoise 和选区的质量均未测试。",
-          "**价格。**各国价格不同，页面显示多个价格档位；这里只引用标准档位。"
         ]
       },
       "vsAlternatives": {
@@ -3308,7 +3588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Photomator 用一个许可证为 Mac、iPhone 和 iPad 提供 RAW 编辑、照片管理和机器学习辅助工具，开发者称这些工具基于 Core ML 和 Apple 芯片。但它是闭源的，且仅限 Apple 平台；开发者没有逐个工具说明在哪里处理，也没有说明应用能否离线使用；最新版本发布于 2026 年 8 月 27 日（已超过 90 天，因此适用维护警告）；PromptQuorum 也没有做任何实际测试。它适合能接受这些未决问题的 Apple 设备摄影爱好者；需要经过验证的离线工作流、开源软件或非 Apple 平台的用户，应另寻他选。"
+        "content": "如果你想用一个许可证在 Mac、iPhone 和 iPad 上快速开始修图，Photomator 很合适：据开发者称用 2000 万张专业照片训练的 Auto Enhance 让每项调整都可继续修改，RAW 编辑、照片管理和批量工作流也在同一应用中。它是闭源软件且仅限 Apple 平台，最新版本发布于 2026 年 8 月 27 日，购买前请在 App Store 查看是否有更新。需要开源或非 Apple 平台的用户，可看下面的替代品。"
       },
       "sources": {
         "id": "sources",
@@ -3320,7 +3600,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Photomator 支持：常见问题](https://support.pixelmator.com/faq-photomator/general/general-questions) — 系统要求和 iCloud 同步，查阅于 2026 年 12 月 24 日。",
           "[Photomator 支持：App Store 与购买](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — 订阅、终身许可证、一个许可证适用于所有设备，查阅于 2026 年 12 月 24 日。",
           "[Photomator 支持：管理订阅](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — 付款方式与 7 天试用，查阅于 2026 年 12 月 24 日。",
-          "[Apple 隐私政策](https://www.apple.com/legal/privacy/en-ww/) — Photomator 页面所链接的隐私政策，查阅于 2026 年 12 月 24 日。"
+          "[Apple 隐私政策](https://www.apple.com/legal/privacy/en-ww/) — Photomator 页面所链接的隐私政策，查阅于 2026 年 12 月 24 日。",
+          "[指南：打开或导入照片](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — 查阅于 2027 年 1 月 1 日。",
+          "[指南：Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — 查阅于 2027 年 1 月 1 日。",
+          "[指南：Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — 查阅于 2027 年 1 月 1 日。",
+          "[指南：批量编辑](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — 查阅于 2027 年 1 月 1 日。",
+          "[FAQ：机器学习功能与滤镜](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — 查阅于 2027 年 1 月 1 日。"
         ]
       },
       "relatedReading": {
@@ -3342,12 +3627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
-    "heroImage": "/images/photomator-review-hero-ko.webp",
-    "title": "Photomator 리뷰: Mac·iPhone·iPad용 머신러닝 사진 편집 앱",
-    "seoTitle": "Photomator 리뷰: Apple 기기용 ML 사진 편집 앱",
+    "title": "Photomator 리뷰: 프로 사진 2000만 장 학습 자동 보정",
+    "seoTitle": "Photomator 리뷰: 프로 사진 2000만 장 학습 자동 보정",
     "intro": "Photomator는 Mac, iPhone, iPad, Apple Vision Pro용 사진 편집 앱입니다. 제작사에 따르면 머신러닝 도구(Auto Enhance, Super Resolution, Denoise, Smart Deband, 선택 도구, ML Crop, Match Colors)는 Core ML과 Apple 실리콘 같은 기술을 기반으로 합니다. 소스 코드는 공개되어 있지 않으며 App Store에서 구독 또는 1회 구매 라이선스로 판매됩니다. 이 리뷰는 2026년 12월 24일에 확인한 제작사 페이지와 App Store 정보를 반영하며, 표시된 최신 버전 3.4.15는 2026년 8월 27일자입니다.",
-    "metaDescription": "Photomator 리뷰: Mac·iPhone·iPad용 사진 편집 앱으로, ML 도구는 Core ML 기반이라고 제작사가 설명합니다. 가격, 지원 기기, 확인하지 못한 사항을 정리했습니다.",
-    "twitterDescription": "Photomator 리뷰: Apple 기기용 ML 사진 편집 앱. Core ML에 대한 제작사의 설명, 요금제와 가격, 유지보수 경고가 표시되는 이유.",
+    "metaDescription": "Photomator 리뷰: 제작사에 따르면 프로 사진 2000만 장으로 학습한 원탭 자동 보정, 초해상도와 일괄 편집을 Mac·iPhone·iPad에서 지원합니다.",
+    "twitterDescription": "Photomator 리뷰: 프로 사진 2000만 장으로 학습했다는 원탭 자동 보정, 모든 조정은 다시 다듬을 수 있습니다. 설치, 요금, 대안 앱.",
     "audience": "제작사 설명에 따라 Photomator의 ML 도구가 무엇을 기반으로 하는지, 요금제 가격은 얼마인지, 제작사 페이지에서 확인되지 않는 부분은 무엇인지 알고 싶은 Mac·iPhone·iPad 사용자.",
     "readTime": "7분 읽기",
     "educationalLevel": "Beginner",
@@ -3363,16 +3647,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator는 Mac, iPhone, iPad, Apple Vision Pro용 비공개 소스 사진 편집 앱이며, 머신러닝 도구(Auto Enhance, Super Resolution, Denoise, Smart Deband, 피사체·하늘·배경 선택, ML Crop, Match Colors)는 제작사에 따르면 Core ML과 Apple 실리콘 같은 기술을 기반으로 합니다.**각 도구가 어디에서 처리되는지는 제작사 페이지에 명시되어 있지 않습니다. 최신 버전 3.4.15는 2026년 8월 27일자로 90일 넘게 지났으므로 유지보수 경고가 적용됩니다.",
+    "leadAnswerBlock": "**Photomator는 App Store 정보에 따르면 프로 사진 2000만 장으로 학습한 머신러닝 모델이 한 번의 탭으로 초벌 보정을 만들어 주고, 모든 조정값을 다시 다듬을 수 있습니다.** Mac, iPhone, iPad, Apple Vision Pro에서 동작하며 라이선스 하나로 모두 사용합니다. 최신 버전 3.4.15는 2026년 8월 27일자로 90일 넘게 지났으므로 유지보수 경고가 적용됩니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Photomator의 ML 도구는 내 기기에서 실행됩니까?",
-        "answer": "제작사는 Photomator가 Core ML과 Apple 실리콘 같은 기술을 활용한다고 설명하며, App Store 개인정보 보호 표시에는 수집 데이터로 구매 내역과 진단 정보만 나와 있습니다. 확인한 제작사 페이지에는 도구별로 ML이 어디에서 실행되는지, 앱이 오프라인에서 동작하는지에 대한 설명이 없고, 클라우드 기반 AI 기능도 언급되어 있지 않습니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다.",
+        "question": "Photomator를 써 볼 만한 이유는 무엇입니까?",
+        "answer": "Auto Enhance는 한 번의 탭으로 밝기와 색을 개선하고 각 변경 사항을 해당 조정 항목에 표시하므로 유지하거나 다듬거나 끌 수 있습니다. 제작사에 따르면 이 알고리즘은 프로 사진 2000만 장에서 학습했습니다.",
         "bullets": [
-          "비공개 소스. App Store에서 무료로 내려받고 앱 내 구입으로 월간·연간 구독 또는 1회 결제 평생 라이선스를 선택합니다(App Store 정보 기준).",
           "제작사에 따르면 라이선스 하나로 Mac, iPhone, iPad, Apple Vision Pro에서 Photomator를 사용할 수 있습니다.",
-          "제작사가 밝힌 ML 도구: Auto Enhance, Super Resolution, Denoise, Smart Deband, AI 마스크, ML Crop, Match Colors.",
-          "제작사가 밝힌 요구 사항: macOS 13 이상, iOS·iPadOS 17 이상, visionOS 1.0 이상.",
+          "Super Resolution, Denoise, Smart Deband, AI 마스크가 같은 앱에 있습니다.",
+          "일괄 워크플로로 많은 사진을 한 번에 편집합니다.",
+          "비공개 소스. 구독 또는 1회 결제 평생 라이선스(App Store 정보 기준).",
           "최신 버전 3.4.15는 2026년 8월 27일자: 유지보수 경고 표시."
         ],
         "updatedDate": "2026-12"
@@ -3396,8 +3680,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Photomator 설치 방법",
+        "anchor": "how-to-set-up"
+      },
+      {
         "label": "ML 도구와 제작사의 설명",
         "anchor": "ml-tools"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보 보호",
@@ -3406,10 +3702,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "추천 대상",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "확인하지 못한 사항",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "경쟁 제품과 대안",
@@ -3452,7 +3744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "제작사: Photomator 페이지 하단에 회사 주소로 Apple Inc.(미국 캘리포니아주 쿠퍼티노)가 적혀 있고 Apple Inc. 저작권 표시가 있습니다.",
           "범위: ML 지원 도구를 갖춘 사진 편집·관리 앱이며, 채팅이나 언어 모델 어시스턴트가 아닙니다.",
           "플랫폼: Mac, iPhone, iPad, Apple Vision Pro. 제작사는 Windows나 Android 버전을 밝히지 않았습니다.",
-          "미확인 사항: 제작사는 앱이 쓰는 기술을 밝혔지만 도구별로 기기 안에서 처리되는지는 설명하지 않았습니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "미확인 사항: 제작사는 앱이 쓰는 기술을 밝혔지만 도구별로 기기 안에서 처리되는지는 설명하지 않았습니다."
         ],
         "callouts": [
           {
@@ -3554,13 +3846,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "기타 시스템",
             "출처의 설명": "Windows·Android·Linux 버전 언급 없음"
-          },
-          {
-            "항목": "RAM과 그래픽",
-            "출처의 설명": "확인한 페이지에 수치 없음"
           }
         ],
-        "note": "이 수치는 App Store 정보와 제작사의 지원 FAQ에서 가져왔습니다. PromptQuorum은 어떤 하드웨어에서도 속도나 메모리 사용량을 측정하지 않았습니다."
+        "note": "이 수치는 App Store 정보와 제작사의 지원 FAQ에서 가져왔습니다."
+      },
+      "setup": {
+        "id": "how-to-set-up",
+        "title": "Photomator 설치 방법",
+        "content": [
+          "**Photomator는 App Store에서 받으며, 아래 순서는 제작사의 사용 설명서를 따른 것입니다.**"
+        ],
+        "numberedItems": [
+          "Mac, iPhone, iPad 또는 Apple Vision Pro의 App Store에서 Photomator를 내려받습니다.",
+          "앱 안에서 구독하거나 평생 라이선스를 구입합니다. 두 번째 기기에서는 \"Restore Purchase\"를 선택합니다.",
+          "Photomator를 열고 사진 보관함 접근을 허용합니다(선택한 사진 또는 전체).",
+          "사진 또는 파일 브라우저에서 사진을 고릅니다. iCloud Drive, 외장 드라이브, SD 카드도 가능합니다.",
+          "Auto Enhance를 탭한 뒤 비교 버튼으로 전후를 확인합니다.",
+          "원하는 항목을 다듬고 완료를 탭합니다. 편집은 저장되며 나중에 수정할 수 있습니다."
+        ]
       },
       "aiFeatures": {
         "id": "ml-tools",
@@ -3608,10 +3911,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "ML 도구": "Repair",
-            "제작사의 설명": "원치 않는 개체 제거, 확인한 페이지에는 ML 표기 없음"
+            "제작사의 설명": "흠집이나 사물 전체를 제거. ML 기능 항목에 표시"
           }
         ],
-        "note": "이는 제작사 페이지와 App Store 정보에 나온 설명입니다. Core ML은 앱 안에서 머신러닝 모델을 실행하기 위한 Apple의 프레임워크입니다. 제작사는 이를 사용 기술로 밝혔지만, 도구별로 기기 안에서 처리되는지, 어떤 모델을 쓰는지는 설명하지 않습니다. PromptQuorum은 품질과 속도를 테스트하지 않았습니다."
+        "note": "이는 제작사 페이지와 App Store 정보에 나온 설명입니다. Core ML은 앱 안에서 머신러닝 모델을 실행하기 위한 Apple의 프레임워크입니다. 제작사는 이를 사용 기술로 밝혔지만, 도구별로 기기 안에서 처리되는지, 어떤 모델을 쓰는지는 설명하지 않습니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**빠른 초벌 보정.** Auto Enhance를 적용한 뒤 직접 정하고 싶은 항목의 ML 값을 끕니다.",
+          "**작은 사진을 크게.** Super Resolution은 더보기 메뉴에 있으며 iPhone과 iPad에서는 1.5배, 2배, 3배가 자동 선택됩니다.",
+          "**촬영분 한 번에 처리.** 여러 장을 선택해 일괄 워크플로를 실행한 뒤 저장하거나 내보냅니다.",
+          "**카메라 RAW.** 제작사는 Apple ProRAW를 포함해 750개가 넘는 RAW 형식을 지원한다고 밝힙니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**이중 구매.** 라이선스 하나로 보유한 Apple 기기를 모두 사용합니다. 새 기기에서는 \"Restore Purchase\"를 이용합니다.",
+          "**사진이 보이지 않음.** 선택한 사진만 허용했다면 전체 사진 접근으로 넓힙니다.",
+          "**큰 파일 확대를 기대함.** 설명서에 따르면 iPhone과 iPad에서 이미 큰 사진은 확대 대신 아티팩트와 노이즈를 정리합니다.",
+          "**색 보정 전에 프리셋을 쌓음.** 제작사 FAQ는 먼저 ML Enhance로 보정한 뒤 조정 레이어로 색감을 입히라고 권합니다."
+        ]
       },
       "privacy": {
         "id": "privacy",
@@ -3623,7 +3946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이는 제작사와 App Store의 표시 내용이지 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았으며, 어떤 도구가 이미지 데이터를 서버로 보내는지는 판단할 수 없습니다. 확인한 페이지에는 앱이 오프라인에서 동작하는지에 대한 설명도 없습니다."
+            "text": "이는 제작사와 App Store의 표시 내용이지 감사 결과가 아닙니다. 제작사 페이지에는 어떤 도구가 이미지 데이터를 서버로 보내는지, 앱이 오프라인에서 동작하는지에 대한 설명이 없습니다."
           }
         ]
       },
@@ -3634,17 +3957,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Mac, iPhone, iPad를 쓰는 사진 사용자**로, 제작사 설명에 따라 RAW 지원, 일괄 편집, ML 지원 도구를 갖춘 편집기를 라이선스 하나로 모든 Apple 기기에서 쓰고 싶은 분.",
           "**1회 결제 라이선스를 선호하는 구매자**로, 한국 App Store의 평생 가격 ₩199,000을 받아들일 수 있는 분. 제작사는 구독과 평생 라이선스의 기능이 동일하다고 밝힙니다.",
           "**Apple 사진 앱 사용자:** 제작사에 따르면 사진 브라우저에서 한 편집은 사진 라이브러리와 동기화되며 iCloud Drive로도 동기화할 수 있습니다."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 사항",
-        "items": [
-          "**각 ML 도구가 어디에서 실행되는지.** 제작사는 Core ML과 Apple 실리콘을 밝혔지만 도구별로 기기 안에서 처리되는지는 설명하지 않습니다.",
-          "**오프라인 사용.** 확인한 페이지에는 인터넷 연결 없이 앱이 동작하는지에 대한 설명이 없습니다.",
-          "**유지보수.** 최신 버전은 2026년 8월 27일자이며, 버전 기록에는 3.4.14(2026년 4월 9일)와 3.4.13(2026년 1월 28일)도 있으나 확인한 페이지에는 로드맵이 없습니다.",
-          "**품질.** Auto Enhance, Super Resolution, Denoise, 선택 도구의 품질은 테스트하지 않았습니다.",
-          "**가격.** 가격은 국가별로 다르고 여러 가격대가 표시되어 있으며, 여기서는 표준 요금제만 인용합니다."
         ]
       },
       "vsAlternatives": {
@@ -3715,7 +4027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "Photomator는 RAW 편집, 사진 관리, ML 지원 도구를 라이선스 하나로 Mac, iPhone, iPad에 제공하며, 제작사에 따르면 이 도구들은 Core ML과 Apple 실리콘을 기반으로 합니다. 반면 비공개 소스이고 Apple 플랫폼에 한정되며, 제작사는 도구별 처리 위치나 오프라인 동작 여부를 밝히지 않고, 최신 버전은 2026년 8월 27일자로 90일이 넘어 유지보수 경고가 적용되며, PromptQuorum은 직접 사용해 검증하지 않았습니다. 이런 미확인 사항을 감수할 수 있는 Apple 기기 사용자에게 어울립니다. 검증된 오프라인 작업 흐름, 오픈 소스, Apple 외 플랫폼이 필요하다면 다른 곳을 찾아보십시오."
+        "content": "라이선스 하나로 Mac, iPhone, iPad에서 빠르게 보정을 시작하려는 사람에게 맞습니다. 제작사에 따르면 프로 사진 2000만 장으로 학습한 Auto Enhance는 모든 조정값을 열어 두며, RAW 편집, 사진 관리, 일괄 워크플로가 같은 앱에 있습니다. 비공개 소스이고 Apple 플랫폼에 한정되며 최신 버전은 2026년 8월 27일자이므로 구매 전에 App Store에서 업데이트를 확인하십시오. 오픈 소스나 Apple 외 플랫폼이 필요하다면 아래 대안을 살펴보십시오."
       },
       "sources": {
         "id": "sources",
@@ -3727,7 +4039,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Photomator 지원: 일반 질문](https://support.pixelmator.com/faq-photomator/general/general-questions) — 시스템 요구 사항과 iCloud 동기화. 2026년 12월 24일 확인.",
           "[Photomator 지원: App Store와 구매](https://support.pixelmator.com/faq-photomator/general/app-store-and-purchases) — 구독, 평생 라이선스, 모든 기기에 라이선스 하나. 2026년 12월 24일 확인.",
           "[Photomator 지원: 구독 관리](https://support.pixelmator.com/photomator-user-guide/manage-your-photomator-subscription) — 결제 방식과 7일 체험. 2026년 12월 24일 확인.",
-          "[Apple 개인정보 처리방침](https://www.apple.com/legal/privacy/en-ww/) — Photomator 페이지에서 연결된 방침. 2026년 12월 24일 확인."
+          "[Apple 개인정보 처리방침](https://www.apple.com/legal/privacy/en-ww/) — Photomator 페이지에서 연결된 방침. 2026년 12월 24일 확인.",
+          "[설명서: 사진 열기·가져오기](https://support.pixelmator.com/photomator-user-guide/get-started/open-a-photo) — 2027년 1월 1일 확인.",
+          "[설명서: Auto Enhance](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/ml-enhance) — 2027년 1월 1일 확인.",
+          "[설명서: Super Resolution](https://support.pixelmator.com/photomator-user-guide/ai-editing-tools/super-resolution) — 2027년 1월 1일 확인.",
+          "[설명서: 일괄 편집](https://support.pixelmator.com/photomator-user-guide/batch-editing/batch-edit-photos) — 2027년 1월 1일 확인.",
+          "[FAQ: ML 기능과 필터](https://support.pixelmator.com/faq-photomator/advanced-workflows/using-ml-features-and-filters-effectively-in-photomator) — 2027년 1월 1일 확인."
         ]
       },
       "relatedReading": {

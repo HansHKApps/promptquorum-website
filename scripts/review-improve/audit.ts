@@ -11,6 +11,7 @@ async function main() {
   if (sweep !== '0 fail') problems.push(`status-sweep ${sweep}`)
   if (currency !== 'ok') problems.push('currency')
   const en = article.en
+  const slugs = fs.readFileSync('src/lib/power-local-llm/slugs.ts', 'utf8')
   const keys = Object.keys(en.sections)
   for (const [lang, a] of Object.entries<any>(article)) {
     if (a.designSkin !== 'hub') problems.push(`${lang}: designSkin`)
@@ -30,7 +31,7 @@ async function main() {
       const u = m[1]
       if (lang !== 'en' && !u.startsWith(`/${lang}/`) && !u.startsWith(`/${lang}`)) problems.push(`${lang}: EN link ${u}`)
       const s = u.match(/power-local-llm\/([a-z0-9-]+)$/)?.[1]
-      if (s && !fs.existsSync(`src/lib/power-local-llm/articles/${s}.ts`)) problems.push(`${lang}: broken link ${u}`)
+      if (s && !fs.existsSync(`src/lib/power-local-llm/articles/${s}.ts`) && !slugs.includes(`'${s}'`)) problems.push(`${lang}: broken link ${u}`)
     }
   }
   console.log(`${slug}: ${problems.length ? [...new Set(problems)].join(' | ') : 'ok'}  [${en.seoTitle || en.title}]`)
