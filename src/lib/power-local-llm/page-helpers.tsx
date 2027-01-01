@@ -441,7 +441,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   // importing the full 9-language DIR_UI object client-side.
   const ui = resolveAll(lang)
   const directorySlot = isLocalAiDirectory
-    ? { sectionKeys: LOCAL_AI_DIRECTORY_TOOL_SECTION_KEYS, element: <><DirectoryClient apps={localAiApps} lang={lang} ui={ui} /><AllToolsIndex apps={localAiApps} lang={lang} /></>, toolCount: localAiApps.length }
+    ? { sectionKeys: LOCAL_AI_DIRECTORY_TOOL_SECTION_KEYS, element: <><DirectoryClient apps={localAiApps} lang={lang} ui={ui} renderedAt={Date.now()} /><AllToolsIndex apps={localAiApps} lang={lang} /></>, toolCount: localAiApps.length }
     : undefined
 
   // Surface the same "founder-reviewed" fact-check credit shown on the tool's

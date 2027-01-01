@@ -15,11 +15,11 @@ const STALE_LISTING_OLD_DAYS = 365
 
 export type ListingFreshness = 'fresh' | 'warn' | 'old'
 
-export function getListingFreshness(dateIso: string | null | undefined): ListingFreshness {
+export function getListingFreshness(dateIso: string | null | undefined, now: number = Date.now()): ListingFreshness {
   if (!dateIso) return 'fresh'
   const date = new Date(dateIso).getTime()
   if (Number.isNaN(date)) return 'fresh'
-  const ageDays = (Date.now() - date) / (1000 * 60 * 60 * 24)
+  const ageDays = (now - date) / (1000 * 60 * 60 * 24)
   if (ageDays > STALE_LISTING_OLD_DAYS) return 'old'
   if (ageDays > STALE_LISTING_WARN_DAYS) return 'warn'
   return 'fresh'

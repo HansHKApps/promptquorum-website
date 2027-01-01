@@ -29,6 +29,7 @@ import { HqFlag } from './HqFlag'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import { INSTALL_EFFORT_UI, installOnSuffix } from './installEffort'
 import { platformLabel } from './platformLabels'
+import { useRenderNow } from './renderNow'
 
 /** Per-group accent so a grid of cards reads as a colour-coded map, not a wall of grey. */
 const GROUP_ACCENT: Record<CategoryGroupKey, { wash: string; bar: string; chip: string; avatar: string }> = {
@@ -111,6 +112,7 @@ export function ToolCard({
   onOpen: (slug: string) => void
   onRequestHardware?: () => void
 }) {
+  const now = useRenderNow()
   const tagline = app.tagline[lang] ?? app.tagline.en ?? ''
   const locality = app.locality !== 'TODO' ? app.locality : null
   const engine = app.engine !== 'TODO' ? app.engine : null
@@ -122,8 +124,8 @@ export function ToolCard({
   const guideHref = guide ? `${lang === 'en' ? '' : `/${lang}`}/power-local-llm/${guide.slug}` : null
   const lastUpdatedIso = app.lastVerifiedDate ?? app.addedDate
   const lastUpdatedLabel = lastUpdatedIso ? formatDisplayDate(lastUpdatedIso, lang) : null
-  const listingFreshness = app.upstreamStatus ? 'fresh' : getListingFreshness(lastUpdatedIso)
-  const appActivity = getToolActivity(app)
+  const listingFreshness = app.upstreamStatus ? 'fresh' : getListingFreshness(lastUpdatedIso, now)
+  const appActivity = getToolActivity(app, now)
   const appUpdateLabel = app.lastUpstreamUpdate ? formatDisplayDate(app.lastUpstreamUpdate, lang) : null
   const primaryCategory = app.categories[0]
   const accent = GROUP_ACCENT[CATEGORY_SUB_GROUP[primaryCategory]]
@@ -149,7 +151,7 @@ export function ToolCard({
   const stop = (e: React.MouseEvent) => e.stopPropagation()
   const downloadLinks = getDownloadLinks(app, lang)
   const [licenseModalOpen, setLicenseModalOpen] = useState(false)
-  const isFounderReviewed = isFounderStarActive(app.founderReviewedDate)
+  const isFounderReviewed = isFounderStarActive(app.founderReviewedDate, now)
   const founderReviewDates = getFounderReviewDates(app)
   const founderReviewRounds = founderReviewDates.length
 
