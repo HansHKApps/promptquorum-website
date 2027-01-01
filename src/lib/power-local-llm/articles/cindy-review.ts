@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-en.webp",
-    "title": "Cindy Review: Open-Source AI Agent with Local Model Support",
-    "seoTitle": "Cindy Review: Local AI Agent for Computer and Phone",
+    "title": "Cindy Review: Switch Claude Code, Codex and Pi Mid-Task",
+    "seoTitle": "Cindy Review: Switch Claude Code and Codex Mid-Task",
     "intro": "Cindy is an open-source AI agent from XD Entertainment that runs on your computer and can be continued from your phone. It bundles the Claude Code, Codex and Pi agent harnesses and can use local models through Ollama, llama.cpp or LM Studio. This review covers installation, local models, data handling and alternatives.",
-    "metaDescription": "Cindy is an Apache-2.0 AI agent for desktop and phone with Claude Code, Codex and Pi. Local models via Ollama or LM Studio (beta), install, privacy.",
-    "twitterDescription": "Cindy review: an open-source AI agent for computer and phone with local model support in beta. Sources checked, not hands-on tested.",
+    "metaDescription": "Cindy hands a task from Claude Code to Codex or Pi mid-way, per its maker. Free Apache-2.0 client, local models in beta, setup and alternatives.",
+    "twitterDescription": "Cindy review: switch a task between Claude Code, Codex and Pi, on a free open-source client with local model support in beta.",
     "audience": "People who want one agent app for several coding harnesses and devices and are willing to try local models while they are labelled beta.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy is an Apache-2.0 AI agent app that runs on your own computer and can use local models, but local model connections are labelled beta.** The client is free; your own API keys, supported subscriptions and Cindy's paid model service are the other model options. This review is based on the website, repository and policies, not on hands-on testing.",
+    "leadAnswerBlock": "**Cindy lets you hand a task from Claude Code to Codex or Pi halfway through, and the next one picks up a handoff of the work so far, per its README.** It is an Apache-2.0 agent app that runs on your own computer, with a free client and local model connections in beta.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Cindy run local models?",
-        "answer": "It can. The README says Cindy can set up Ollama or llama.cpp or use LM Studio, and the website calls local model connections beta, with results depending on model, hardware and runtime.",
+        "question": "Why try Cindy?",
+        "answer": "You can switch a running task between Claude Code, Codex and Pi without starting over, per the README. It also works with local models, which the website labels beta.",
         "bullets": [
           "Free Apache-2.0 client for macOS, Windows and Linux, with iOS and Android companion apps.",
           "Claude Code, Codex and Pi are bundled; a task can be handed from one to another.",
@@ -65,8 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "How to Set Up Cindy",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Models and Local Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,8 +128,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Handoff: a task can move from one harness to another, and the next one receives a handoff of the work so far.",
           "Phone: the iOS and Android apps continue tasks and offer built-in remote desktop to your computer.",
           "Beyond code: browser and desktop control, Office files, automations and chat channels such as Slack, Telegram and WeChat.",
-          "Version 0.1.200 was released on 22 December 2026; beta builds follow almost daily.",
+          "Version 0.1.218 was released on 31 December 2026; beta builds follow almost daily.",
           "Memory, Skills, plugins from SkillHub and MCP extend it."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Cindy. This review rests on the website, repository, documentation and privacy policy."
+          }
         ]
       },
       "getIt": {
@@ -148,7 +170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Cindy privacy policy](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "The download page lists macOS 13 or newer (Apple silicon and Intel), Windows 10 or newer (x64) and Linux (x64 and ARM64). The 0.1.200 release ships `.dmg`, `.exe` and `.deb` files. The iOS client is offered through TestFlight and Android as an APK. There are Global and China editions with separate accounts. A fixed hardware minimum was not found; local models depend on your hardware."
+        "note": "The download page lists macOS 13 or newer (Apple silicon and Intel), Windows 10 or newer (x64) and Linux (x64 and ARM64). The 0.1.218 release ships `.dmg`, `.exe` and `.deb` files. The iOS client is offered through TestFlight and Android as an APK. There are Global and China editions with separate accounts."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -160,11 +182,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "Attribute": "Last updated",
-            "Cindy": "23 December 2026"
+            "Cindy": "1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -197,6 +219,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Tasks can arrive from WeChat, Feishu/Lark, DingTalk, WeCom, Slack, Telegram and Discord."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Cindy",
+        "content": [
+          "**These steps follow the download page, the README and the documentation.**"
+        ],
+        "numberedItems": [
+          "Download the installer for your system from [cindy.app/download](https://cindy.app/download).",
+          "Open Cindy and either sign in or choose Skip Sign-In to run local agents without an account.",
+          "For local models, set up Ollama or llama.cpp, or start LM Studio and load a model.",
+          "Open `Settings > Model Providers` and choose the detected service, or add a custom connection with its endpoint and model ID.",
+          "Create a task, pick a harness and model, and describe the work."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**These are the system requirements the project states.**"
+        ],
+        "items": [
+          "**Mac:** macOS 13 or later, Apple silicon or Intel.",
+          "**Windows:** Windows 10 or later, x64.",
+          "**Linux:** x64 or ARM64; Ubuntu 22.04 and 24.04 use the official `.deb` package.",
+          "**Local models:** results depend on the model, your hardware and the runtime, per the website."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Models and Local Setup",
@@ -226,11 +275,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Change the engine mid-task.** Start with Claude Code, then hand the task to Codex or Pi; the next harness receives a handoff of the work so far.",
+          "**Parallel coding.** A lead agent splits the work among Workers and sends the result to an independent reviewer.",
+          "**Follow a pull request.** On GitHub or GitLab, Cindy can fix failing checks and address review comments in the background.",
+          "**Work from chat.** Send a task from Slack, Telegram or Discord; it runs on your computer and the result returns to the same conversation."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Assuming Workers have separate copies.** Local Workers share the lead task's directory by default; ask for a Git worktree for each one ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Expecting Cindy to use the CLI on your PATH.** It runs its own bundled copies of Claude Code, Codex and Pi, while reading your existing setup ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Missing a custom relay.** Endpoints set through environment variables are not picked up automatically; import them under `Settings → Providers` ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Locked keyring on Arch-based Linux.** Installing `gnome-keyring` does not unlock it ([Linux guide](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Cindy calls itself local-first, but its policy says data can leave your device through model providers, cloud sync, remote devices and plugins.** PromptQuorum did not inspect the traffic."
+          "**Cindy calls itself local-first, but its policy says data can leave your device through model providers, cloud sync, remote devices and plugins.**"
         ],
         "items": [
           "The privacy policy says conversation records, agent history, working-directory files and API keys are generally stored on your device.",
@@ -307,7 +376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Cindy suits people who want one app for Claude Code, Codex and Pi across desktop and phone and are willing to try local models while they are in beta.",
-          "The reservations: local model connections are beta, official builds send usage analytics unless you switch them off, the backend is not in the repository and PromptQuorum did not test it."
+          "The reservations: local model connections are beta, official builds send usage analytics unless you switch them off, the backend is not in the repository."
         ]
       },
       "sources": {
@@ -318,7 +387,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Website](https://cindy.app/) — platforms, pricing tiers, local model beta note.",
           "[Privacy policy](https://cindy.app/privacy/index.html) — data collected, telemetry, company.",
           "[Privacy and telemetry notes](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — analytics and heartbeat.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — version 0.1.200 and installer files."
+          "[Releases](https://github.com/makecindy/cindy/releases) — version 0.1.218 and installer files.",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md): bundled harnesses, Workers, chat channels, providers.",
+          "[Linux guide](https://github.com/makecindy/cindy/blob/main/docs/linux.md): installation and keyring."
         ]
       },
       "relatedReading": {
@@ -330,9 +401,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/makecindy/cindy",
+    "nugget": {
+      "angle": "switch harness mid-task",
+      "fact": "Claude Code, Codex and Pi are bundled; a task can be handed from one to another with a handoff of the work so far (maker's README).",
+      "sourceUrl": "https://github.com/makecindy/cindy#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -340,11 +418,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-de.webp",
-    "title": "Cindy Test: Quelloffener KI-Agent mit Unterstützung für lokale Modelle",
-    "seoTitle": "Cindy Test: KI-Agent für Computer und Smartphone",
+    "title": "Cindy Test: Claude Code, Codex und Pi mitten in der Aufgabe wechseln",
+    "seoTitle": "Cindy Test: Claude Code und Codex im Lauf wechseln",
     "intro": "Cindy ist ein quelloffener KI-Agent von XD Entertainment, der auf Ihrem Computer läuft und sich vom Smartphone aus weiterführen lässt. Er bündelt die Agent-Harnesses Claude Code, Codex und Pi und kann lokale Modelle über Ollama, llama.cpp oder LM Studio nutzen. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
-    "metaDescription": "Cindy: KI-Agent (Apache-2.0) für Desktop und Handy mit Claude Code, Codex und Pi. Lokale Modelle via Ollama oder LM Studio (Beta), Setup, Datenschutz.",
-    "twitterDescription": "Cindy im Test: quelloffener KI-Agent für Computer und Smartphone, lokale Modelle in Beta. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "Cindy übergibt laut Anbieter Aufgaben mittendrin von Claude Code an Codex oder Pi. Kostenloser Apache-2.0-Client, lokale Modelle in Beta, Einrichtung.",
+    "twitterDescription": "Cindy im Test: Aufgaben zwischen Claude Code, Codex und Pi wechseln, mit kostenlosem Open-Source-Client und lokalen Modellen in Beta.",
     "audience": "Menschen, die eine Agent-App für mehrere Coding-Harnesses und Geräte wollen und lokale Modelle ausprobieren, obwohl sie als Beta gekennzeichnet sind.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -359,11 +437,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy ist eine KI-Agent-App unter Apache-2.0, die auf Ihrem eigenen Rechner läuft und lokale Modelle nutzen kann, doch lokale Modellverbindungen sind als Beta gekennzeichnet.** Der Client ist kostenlos; eigene API-Schlüssel, unterstützte Abos und Cindys kostenpflichtiger Modelldienst sind die anderen Modellquellen. Dieser Test stützt sich auf Website, Repository und Richtlinien, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Mit Cindy übergeben Sie eine Aufgabe mittendrin von Claude Code an Codex oder Pi, und der nächste Harness macht laut README mit einer Übergabe des bisherigen Stands weiter.** Die Agent-App steht unter Apache-2.0, läuft auf Ihrem eigenen Rechner, hat einen kostenlosen Client und bietet lokale Modellverbindungen als Beta.",
     "quickAnswerTop": {
       "de": {
-        "question": "Führt Cindy lokale Modelle aus?",
-        "answer": "Das ist möglich. Laut README kann Cindy Ollama oder llama.cpp einrichten oder LM Studio nutzen; die Website nennt lokale Modellverbindungen Beta, mit Ergebnissen je nach Modell, Hardware und Laufzeit.",
+        "question": "Warum Cindy ausprobieren?",
+        "answer": "Sie können eine laufende Aufgabe laut README zwischen Claude Code, Codex und Pi wechseln, ohne neu anzufangen. Auch lokale Modelle funktionieren, von der Website als Beta gekennzeichnet.",
         "bullets": [
           "Kostenloser Apache-2.0-Client für macOS, Windows und Linux, dazu Begleit-Apps für iOS und Android.",
           "Claude Code, Codex und Pi sind enthalten; eine Aufgabe lässt sich von einem zum anderen übergeben.",
@@ -390,8 +468,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Cindy einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelle und lokale Einrichtung",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -437,8 +531,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Übergabe: Eine Aufgabe kann von einem Harness zum nächsten wechseln, und das nächste erhält eine Übergabe der bisherigen Arbeit.",
           "Smartphone: Die Apps für iOS und Android führen Aufgaben weiter und bieten einen eingebauten Remote-Desktop auf Ihren Computer.",
           "Mehr als Code: Browser- und Desktop-Steuerung, Office-Dateien, Automatisierungen und Chat-Kanäle wie Slack, Telegram und WeChat.",
-          "Version 0.1.200 erschien am 22. Dezember 2026; Beta-Builds folgen fast täglich.",
+          "Version 0.1.218 erschien am 31. Dezember 2026; Beta-Builds folgen fast täglich.",
           "Gedächtnis, Skills, Plugins aus SkillHub und MCP erweitern den Funktionsumfang."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Cindy nicht selbst getestet. Dieser Test stützt sich auf Website, Repository, Dokumentation und Datenschutzerklärung."
+          }
         ]
       },
       "getIt": {
@@ -473,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Cindy-Datenschutzerklärung](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "Die Downloadseite nennt macOS 13 oder neuer (Apple Silicon und Intel), Windows 10 oder neuer (x64) und Linux (x64 und ARM64). Die Version 0.1.200 liefert `.dmg`-, `.exe`- und `.deb`-Dateien. Der iOS-Client wird über TestFlight angeboten, der Android-Client als APK. Es gibt eine Global- und eine China-Edition mit getrennten Konten. Eine feste Hardware-Mindestanforderung wurde nicht gefunden; lokale Modelle hängen von Ihrer Hardware ab."
+        "note": "Die Downloadseite nennt macOS 13 oder neuer (Apple Silicon und Intel), Windows 10 oder neuer (x64) und Linux (x64 und ARM64). Die Version 0.1.218 liefert `.dmg`-, `.exe`- und `.deb`-Dateien. Der iOS-Client wird über TestFlight angeboten, der Android-Client als APK. Es gibt eine Global- und eine China-Edition mit getrennten Konten."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -485,11 +585,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "Merkmal": "Letztes Update",
-            "Cindy": "23. Dezember 2026"
+            "Cindy": "1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -522,6 +622,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Aufgaben können aus WeChat, Feishu/Lark, DingTalk, WeCom, Slack, Telegram und Discord kommen."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cindy einrichten",
+        "content": [
+          "**Die Schritte folgen der Downloadseite, dem README und der Dokumentation.**"
+        ],
+        "numberedItems": [
+          "Laden Sie das Installationsprogramm für Ihr System von [cindy.app/download](https://cindy.app/download).",
+          "Öffnen Sie Cindy und melden Sie sich an oder wählen Sie Skip Sign-In, um lokale Agenten ohne Konto zu nutzen.",
+          "Für lokale Modelle richten Sie Ollama oder llama.cpp ein oder starten LM Studio und laden ein Modell.",
+          "Öffnen Sie `Settings > Model Providers` und wählen Sie den erkannten Dienst oder legen Sie eine eigene Verbindung mit Endpunkt und Modell-ID an.",
+          "Erstellen Sie eine Aufgabe, wählen Sie Harness und Modell und beschreiben Sie die Arbeit."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "content": [
+          "**Das sind die Systemanforderungen, die das Projekt nennt.**"
+        ],
+        "items": [
+          "**Mac:** macOS 13 oder neuer, Apple Silicon oder Intel.",
+          "**Windows:** Windows 10 oder neuer, x64.",
+          "**Linux:** x64 oder ARM64; Ubuntu 22.04 und 24.04 nutzen das offizielle `.deb`-Paket.",
+          "**Lokale Modelle:** Die Ergebnisse hängen laut Website von Modell, Hardware und Laufzeit ab."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelle und lokale Einrichtung",
@@ -551,11 +678,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Engine mitten in der Aufgabe wechseln.** Beginnen Sie mit Claude Code und übergeben Sie an Codex oder Pi; der nächste Harness erhält den bisherigen Stand.",
+          "**Parallel programmieren.** Ein Lead-Agent verteilt die Arbeit auf Worker und gibt das Ergebnis an einen unabhängigen Reviewer.",
+          "**Pull Requests verfolgen.** Auf GitHub oder GitLab kann Cindy fehlgeschlagene Checks beheben und Review-Kommentare im Hintergrund bearbeiten.",
+          "**Aus dem Chat arbeiten.** Senden Sie eine Aufgabe aus Slack, Telegram oder Discord; sie läuft auf Ihrem Rechner, das Ergebnis kommt in dieselbe Unterhaltung."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Getrennte Kopien pro Worker annehmen.** Lokale Worker teilen sich standardmäßig das Arbeitsverzeichnis; verlangen Sie je Worker einen Git-Worktree ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Erwarten, dass Cindy die CLI aus dem PATH nutzt.** Cindy führt eigene mitgelieferte Kopien von Claude Code, Codex und Pi aus und liest Ihre vorhandene Konfiguration ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Eigenes Relay vergessen.** Über Umgebungsvariablen gesetzte Endpunkte werden nicht automatisch übernommen; importieren Sie sie unter `Settings → Providers` ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Gesperrter Schlüsselbund unter Arch-basiertem Linux.** Die Installation von `gnome-keyring` entsperrt ihn nicht ([Linux-Anleitung](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Cindy nennt sich Local-first, doch laut Richtlinie können Daten Ihr Gerät über Modellanbieter, Cloud-Sync, Remote-Geräte und Plugins verlassen.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Cindy nennt sich Local-first, doch laut Richtlinie können Daten Ihr Gerät über Modellanbieter, Cloud-Sync, Remote-Geräte und Plugins verlassen.**"
         ],
         "items": [
           "Laut Datenschutzerklärung liegen Gesprächsverläufe, Agent-Verlauf, Dateien im Arbeitsverzeichnis und API-Schlüssel in der Regel auf Ihrem Gerät.",
@@ -632,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Cindy eignet sich für Menschen, die eine App für Claude Code, Codex und Pi auf Desktop und Smartphone wollen und lokale Modelle in der Beta-Phase ausprobieren möchten.",
-          "Die Vorbehalte: Lokale Modellverbindungen sind Beta, offizielle Builds senden Nutzungsstatistiken, sofern Sie sie nicht abschalten, das Backend liegt nicht im Repository, und PromptQuorum hat die App nicht getestet."
+          "Die Vorbehalte: Lokale Modellverbindungen sind Beta, offizielle Builds senden Nutzungsstatistiken, sofern Sie sie nicht abschalten, das Backend liegt nicht im Repository."
         ]
       },
       "sources": {
@@ -643,7 +790,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Website](https://cindy.app/) — Plattformen, Preisstufen, Hinweis zur Beta lokaler Modelle.",
           "[Datenschutzerklärung](https://cindy.app/privacy/index.html) — erhobene Daten, Telemetrie, Unternehmen.",
           "[Hinweise zu Datenschutz und Telemetrie](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — Statistik und Heartbeat.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — Version 0.1.200 und Installationsdateien."
+          "[Releases](https://github.com/makecindy/cindy/releases) — Version 0.1.218 und Installationsdateien.",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md): mitgelieferte Harnesses, Worker, Chat-Kanäle, Anbieter.",
+          "[Linux-Anleitung](https://github.com/makecindy/cindy/blob/main/docs/linux.md): Installation und Schlüsselbund."
         ]
       },
       "relatedReading": {
@@ -657,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -665,11 +814,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-es.webp",
-    "title": "Cindy: reseña del agente de IA de código abierto con modelos locales",
-    "seoTitle": "Cindy: agente de IA para ordenador y móvil, reseña",
+    "title": "Cindy, reseña: cambia de Claude Code a Codex en plena tarea",
+    "seoTitle": "Reseña de Cindy: de Claude Code a Codex en plena tarea",
     "intro": "Cindy es un agente de IA de código abierto de XD Entertainment que se ejecuta en tu ordenador y se puede continuar desde el móvil. Incluye los agent harnesses Claude Code, Codex y Pi y puede usar modelos locales con Ollama, llama.cpp o LM Studio. Esta reseña cubre instalación, modelos locales, tratamiento de datos y alternativas.",
-    "metaDescription": "Cindy: agente de IA Apache-2.0 para escritorio y móvil con Claude Code, Codex y Pi. Modelos locales con Ollama o LM Studio (beta), instalación, privacidad.",
-    "twitterDescription": "Reseña de Cindy: agente de IA de código abierto para ordenador y móvil, modelos locales en beta. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Cindy pasa una tarea de Claude Code a Codex o Pi a mitad de camino, según su creador. Cliente gratuito Apache-2.0 y modelos locales en beta.",
+    "twitterDescription": "Reseña de Cindy: cambia una tarea entre Claude Code, Codex y Pi con un cliente gratuito de código abierto y modelos locales en beta.",
     "audience": "Personas que quieren una app de agentes para varios harnesses de programación y dispositivos y están dispuestas a probar modelos locales aunque estén en beta.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -684,11 +833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy es una app de agente de IA con licencia Apache-2.0 que se ejecuta en tu propio equipo y puede usar modelos locales, aunque las conexiones de modelos locales figuran como beta.** El cliente es gratuito; tus propias claves de API, las suscripciones compatibles y el servicio de modelos de pago de Cindy son las otras opciones. Esta reseña se basa en el sitio web, el repositorio y las políticas, no en pruebas propias.",
+    "leadAnswerBlock": "**Cindy permite pasar una tarea de Claude Code a Codex o Pi a mitad de camino, y el siguiente continúa con un relevo del trabajo hecho, según el README.** Es una app de agente con licencia Apache-2.0 que se ejecuta en tu equipo, con cliente gratuito y conexiones de modelos locales en beta.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Cindy ejecuta modelos locales?",
-        "answer": "Puede hacerlo. El README dice que Cindy puede configurar Ollama o llama.cpp o usar LM Studio, y el sitio web llama beta a las conexiones de modelos locales, con resultados que dependen del modelo, el hardware y el runtime.",
+        "question": "¿Por qué probar Cindy?",
+        "answer": "Puedes cambiar una tarea en curso entre Claude Code, Codex y Pi sin empezar de nuevo, según el README. También funciona con modelos locales, que la web marca como beta.",
         "bullets": [
           "Cliente gratuito Apache-2.0 para macOS, Windows y Linux, con apps complementarias para iOS y Android.",
           "Claude Code, Codex y Pi vienen incluidos; una tarea se puede pasar de uno a otro.",
@@ -715,8 +864,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Cómo configurar Cindy",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelos y configuración local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -762,8 +927,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Traspaso: una tarea puede pasar de un harness a otro, y el siguiente recibe un traspaso del trabajo hecho hasta ese momento.",
           "Móvil: las apps de iOS y Android continúan tareas y ofrecen escritorio remoto integrado hacia tu ordenador.",
           "Más allá del código: control del navegador y del escritorio, archivos de Office, automatizaciones y canales de chat como Slack, Telegram y WeChat.",
-          "La versión 0.1.200 salió el 22 de diciembre de 2026; las compilaciones beta llegan casi a diario.",
+          "La versión 0.1.218 salió el 31 de diciembre de 2026; las compilaciones beta llegan casi a diario.",
           "Memoria, Skills, plugins de SkillHub y MCP amplían sus funciones."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Cindy en la práctica. Esta reseña se basa en el sitio web, el repositorio, la documentación y la política de privacidad."
+          }
         ]
       },
       "getIt": {
@@ -798,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Política de privacidad de Cindy](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "La página de descargas indica macOS 13 o posterior (Apple silicon e Intel), Windows 10 o posterior (x64) y Linux (x64 y ARM64). La versión 0.1.200 incluye archivos `.dmg`, `.exe` y `.deb`. El cliente de iOS se ofrece por TestFlight y el de Android como APK. Hay ediciones Global y China con cuentas separadas. No se encontró un requisito mínimo de hardware; los modelos locales dependen de tu equipo."
+        "note": "La página de descargas indica macOS 13 o posterior (Apple silicon e Intel), Windows 10 o posterior (x64) y Linux (x64 y ARM64). La versión 0.1.218 incluye archivos `.dmg`, `.exe` y `.deb`. El cliente de iOS se ofrece por TestFlight y el de Android como APK. Hay ediciones Global y China con cuentas separadas."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -810,11 +981,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "Atributo": "Última actualización",
-            "Cindy": "23 de diciembre de 2026"
+            "Cindy": "1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -847,6 +1018,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las tareas pueden llegar desde WeChat, Feishu/Lark, DingTalk, WeCom, Slack, Telegram y Discord."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Cindy",
+        "content": [
+          "**Los pasos siguen la página de descargas, el README y la documentación.**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador para tu sistema desde [cindy.app/download](https://cindy.app/download).",
+          "Abre Cindy e inicia sesión, o elige Skip Sign-In para usar agentes locales sin cuenta.",
+          "Para modelos locales, configura Ollama o llama.cpp, o inicia LM Studio y carga un modelo.",
+          "Abre `Settings > Model Providers` y elige el servicio detectado, o añade una conexión propia con su endpoint e ID de modelo.",
+          "Crea una tarea, elige harness y modelo y describe el trabajo."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Estos son los requisitos de sistema que indica el proyecto.**"
+        ],
+        "items": [
+          "**Mac:** macOS 13 o posterior, Apple silicon o Intel.",
+          "**Windows:** Windows 10 o posterior, x64.",
+          "**Linux:** x64 o ARM64; Ubuntu 22.04 y 24.04 usan el paquete `.deb` oficial.",
+          "**Modelos locales:** según la web, los resultados dependen del modelo, tu hardware y el runtime."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos y configuración local",
@@ -876,11 +1074,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Cambiar de motor a mitad de tarea.** Empieza con Claude Code y pasa la tarea a Codex o Pi; el siguiente recibe un relevo del trabajo.",
+          "**Programar en paralelo.** Un agente principal reparte el trabajo entre Workers y envía el resultado a un revisor independiente.",
+          "**Seguir una pull request.** En GitHub o GitLab, Cindy puede corregir comprobaciones fallidas y atender comentarios en segundo plano.",
+          "**Trabajar desde el chat.** Envía una tarea desde Slack, Telegram o Discord; se ejecuta en tu equipo y el resultado vuelve a la misma conversación."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Suponer que cada Worker tiene su copia.** Los Workers locales comparten por defecto el directorio de la tarea principal; pide un worktree de Git para cada uno ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Esperar que Cindy use la CLI de tu PATH.** Ejecuta sus propias copias de Claude Code, Codex y Pi, y lee tu configuración existente ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Olvidar un relay propio.** Los endpoints definidos por variables de entorno no se recogen automáticamente; impórtalos en `Settings → Providers` ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Llavero bloqueado en Linux tipo Arch.** Instalar `gnome-keyring` no lo desbloquea ([guía de Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Cindy se define como local-first, pero su política dice que los datos pueden salir de tu dispositivo a través de proveedores de modelos, sincronización en la nube, dispositivos remotos y plugins.** PromptQuorum no inspeccionó el tráfico."
+          "**Cindy se define como local-first, pero su política dice que los datos pueden salir de tu dispositivo a través de proveedores de modelos, sincronización en la nube, dispositivos remotos y plugins.**"
         ],
         "items": [
           "La política de privacidad dice que los registros de conversación, el historial del agente, los archivos del directorio de trabajo y las claves de API se guardan por lo general en tu dispositivo.",
@@ -957,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Cindy encaja con quienes quieren una sola app para Claude Code, Codex y Pi en escritorio y móvil y están dispuestos a probar modelos locales mientras sean beta.",
-          "Las reservas: las conexiones de modelos locales son beta, las compilaciones oficiales envían estadísticas de uso salvo que las desactives, el backend no está en el repositorio y PromptQuorum no la probó."
+          "Las reservas: las conexiones de modelos locales son beta, las compilaciones oficiales envían estadísticas de uso salvo que las desactives, el backend no está en el repositorio."
         ]
       },
       "sources": {
@@ -968,7 +1186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Sitio web](https://cindy.app/) — plataformas, niveles de precio, nota sobre la beta de modelos locales.",
           "[Política de privacidad](https://cindy.app/privacy/index.html) — datos recogidos, telemetría, empresa.",
           "[Notas de privacidad y telemetría](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — estadísticas y heartbeat.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — versión 0.1.200 y archivos de instalación."
+          "[Releases](https://github.com/makecindy/cindy/releases) — versión 0.1.218 y archivos de instalación.",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md): harnesses incluidos, Workers, canales de chat, proveedores.",
+          "[Guía de Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md): instalación y llavero."
         ]
       },
       "relatedReading": {
@@ -982,7 +1202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -990,11 +1210,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-fr.webp",
-    "title": "Test de Cindy : agent d’IA open source avec modèles locaux",
-    "seoTitle": "Test de Cindy : agent d’IA pour ordinateur et mobile",
+    "title": "Test de Cindy : passer de Claude Code à Codex en pleine tâche",
+    "seoTitle": "Test de Cindy : Claude Code, Codex, Pi en relais",
     "intro": "Cindy est un agent d’IA open source de XD Entertainment qui tourne sur votre ordinateur et se poursuit depuis le téléphone. Il regroupe les harnesses d’agent Claude Code, Codex et Pi et peut utiliser des modèles locaux via Ollama, llama.cpp ou LM Studio. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
-    "metaDescription": "Cindy : agent d’IA Apache-2.0 pour bureau et mobile avec Claude Code, Codex et Pi. Modèles locaux via Ollama ou LM Studio (bêta), installation, vie privée.",
-    "twitterDescription": "Test de Cindy : agent d’IA open source pour ordinateur et mobile, modèles locaux en bêta. Sources vérifiées, sans test pratique.",
+    "metaDescription": "Cindy relaie une tâche de Claude Code à Codex ou Pi en cours de route, selon l’éditeur. Client Apache-2.0 gratuit, modèles locaux en bêta.",
+    "twitterDescription": "Test de Cindy : passez une tâche entre Claude Code, Codex et Pi avec un client open source gratuit, modèles locaux en bêta.",
     "audience": "Personnes qui veulent une appli d’agents pour plusieurs harnesses de code et plusieurs appareils et acceptent d’essayer des modèles locaux malgré leur statut bêta.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1009,11 +1229,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy est une appli d’agent d’IA sous licence Apache-2.0 qui tourne sur votre propre machine et peut utiliser des modèles locaux, mais les connexions à des modèles locaux sont signalées comme bêta.** Le client est gratuit ; vos propres clés d’API, les abonnements pris en charge et le service de modèles payant de Cindy sont les autres options. Ce test s’appuie sur le site, le dépôt et les politiques, pas sur un test pratique.",
+    "leadAnswerBlock": "**Cindy permet de confier une tâche de Claude Code à Codex ou Pi en cours de route, et le suivant reprend avec un relais du travail déjà fait, selon le README.** C’est une appli d’agent sous licence Apache-2.0 qui tourne sur votre machine, avec un client gratuit et des connexions à des modèles locaux en bêta.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Cindy exécute-t-il des modèles locaux ?",
-        "answer": "C’est possible. Le README indique que Cindy peut configurer Ollama ou llama.cpp ou utiliser LM Studio, et le site qualifie de bêta les connexions à des modèles locaux, avec des résultats qui dépendent du modèle, du matériel et du runtime.",
+        "question": "Pourquoi essayer Cindy ?",
+        "answer": "Vous pouvez faire passer une tâche en cours entre Claude Code, Codex et Pi sans repartir de zéro, selon le README. Les modèles locaux fonctionnent aussi, signalés comme bêta par le site.",
         "bullets": [
           "Client Apache-2.0 gratuit pour macOS, Windows et Linux, avec des applis compagnons iOS et Android.",
           "Claude Code, Codex et Pi sont inclus ; une tâche peut passer de l’un à l’autre.",
@@ -1040,8 +1260,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Comment installer Cindy",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modèles et configuration locale",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs courantes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1087,8 +1323,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Relais : une tâche peut passer d’un harness à un autre, et le suivant reçoit un relais du travail déjà fait.",
           "Téléphone : les applis iOS et Android poursuivent les tâches et offrent un bureau à distance intégré vers votre ordinateur.",
           "Au-delà du code : pilotage du navigateur et du bureau, fichiers Office, automatisations et canaux de messagerie comme Slack, Telegram et WeChat.",
-          "La version 0.1.200 est sortie le 22 décembre 2026 ; des builds bêta suivent presque chaque jour.",
+          "La version 0.1.218 est sortie le 31 décembre 2026 ; des builds bêta suivent presque chaque jour.",
           "Mémoire, Skills, plugins de SkillHub et MCP étendent ses capacités."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Cindy en pratique. Ce test s’appuie sur le site, le dépôt, la documentation et la politique de confidentialité."
+          }
         ]
       },
       "getIt": {
@@ -1123,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Politique de confidentialité de Cindy](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "La page de téléchargement indique macOS 13 ou plus récent (Apple silicon et Intel), Windows 10 ou plus récent (x64) et Linux (x64 et ARM64). La version 0.1.200 fournit des fichiers `.dmg`, `.exe` et `.deb`. Le client iOS passe par TestFlight et le client Android est un APK. Il existe des éditions Global et Chine avec des comptes séparés. Aucune configuration matérielle minimale n’a été trouvée ; les modèles locaux dépendent de votre matériel."
+        "note": "La page de téléchargement indique macOS 13 ou plus récent (Apple silicon et Intel), Windows 10 ou plus récent (x64) et Linux (x64 et ARM64). La version 0.1.218 fournit des fichiers `.dmg`, `.exe` et `.deb`. Le client iOS passe par TestFlight et le client Android est un APK. Il existe des éditions Global et Chine avec des comptes séparés."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1135,11 +1377,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Cindy": "23 décembre 2026"
+            "Cindy": "1 janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1172,6 +1414,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les tâches peuvent arriver depuis WeChat, Feishu/Lark, DingTalk, WeCom, Slack, Telegram et Discord."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Comment installer Cindy",
+        "content": [
+          "**Ces étapes suivent la page de téléchargement, le README et la documentation.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installateur de votre système depuis [cindy.app/download](https://cindy.app/download).",
+          "Ouvrez Cindy puis connectez-vous, ou choisissez Skip Sign-In pour lancer des agents locaux sans compte.",
+          "Pour les modèles locaux, configurez Ollama ou llama.cpp, ou démarrez LM Studio et chargez un modèle.",
+          "Ouvrez `Settings > Model Providers` et choisissez le service détecté, ou ajoutez une connexion avec son point de terminaison et l’identifiant du modèle.",
+          "Créez une tâche, choisissez le harness et le modèle, puis décrivez le travail."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Voici les exigences système indiquées par le projet.**"
+        ],
+        "items": [
+          "**Mac :** macOS 13 ou plus récent, Apple silicon ou Intel.",
+          "**Windows :** Windows 10 ou plus récent, x64.",
+          "**Linux :** x64 ou ARM64 ; Ubuntu 22.04 et 24.04 utilisent le paquet `.deb` officiel.",
+          "**Modèles locaux :** selon le site, les résultats dépendent du modèle, de votre matériel et du runtime."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modèles et configuration locale",
@@ -1201,11 +1470,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Changer de moteur en cours de tâche.** Commencez avec Claude Code puis passez à Codex ou Pi ; le suivant reçoit un relais du travail.",
+          "**Coder en parallèle.** Un agent principal répartit le travail entre des Workers et envoie le résultat à un relecteur indépendant.",
+          "**Suivre une pull request.** Sur GitHub ou GitLab, Cindy peut corriger les vérifications en échec et traiter les commentaires en arrière-plan.",
+          "**Travailler depuis la messagerie.** Envoyez une tâche depuis Slack, Telegram ou Discord ; elle s’exécute sur votre ordinateur et le résultat revient dans la même conversation."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs courantes",
+        "items": [
+          "**Croire que chaque Worker a sa copie.** Les Workers locaux partagent par défaut le répertoire de la tâche principale ; demandez un worktree Git pour chacun ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Attendre que Cindy utilise la CLI de votre PATH.** Elle lance ses propres copies de Claude Code, Codex et Pi, tout en lisant votre configuration ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Oublier un relais personnalisé.** Les points de terminaison définis par variables d’environnement ne sont pas repris automatiquement ; importez-les dans `Settings → Providers` ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Trousseau verrouillé sous Linux de type Arch.** Installer `gnome-keyring` ne le déverrouille pas ([guide Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Cindy se dit local-first, mais sa politique indique que des données peuvent quitter votre appareil via les fournisseurs de modèles, la synchronisation cloud, les appareils distants et les plugins.** PromptQuorum n’a pas inspecté le trafic."
+          "**Cindy se dit local-first, mais sa politique indique que des données peuvent quitter votre appareil via les fournisseurs de modèles, la synchronisation cloud, les appareils distants et les plugins.**"
         ],
         "items": [
           "La politique de confidentialité indique que les conversations, l’historique de l’agent, les fichiers du répertoire de travail et les clés d’API sont en général stockés sur votre appareil.",
@@ -1282,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Cindy convient à ceux qui veulent une seule appli pour Claude Code, Codex et Pi sur ordinateur et téléphone et acceptent d’essayer les modèles locaux tant qu’ils sont en bêta.",
-          "Les réserves : les connexions aux modèles locaux sont en bêta, les builds officiels envoient des statistiques d’usage sauf désactivation, le backend n’est pas dans le dépôt et PromptQuorum ne l’a pas testé."
+          "Les réserves : les connexions aux modèles locaux sont en bêta, les builds officiels envoient des statistiques d’usage sauf désactivation, le backend n’est pas dans le dépôt."
         ]
       },
       "sources": {
@@ -1293,7 +1582,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Site web](https://cindy.app/) — plateformes, niveaux de prix, note sur la bêta des modèles locaux.",
           "[Politique de confidentialité](https://cindy.app/privacy/index.html) — données collectées, télémétrie, entreprise.",
           "[Notes de confidentialité et télémétrie](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — statistiques et heartbeat.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — version 0.1.200 et fichiers d’installation."
+          "[Releases](https://github.com/makecindy/cindy/releases) — version 0.1.218 et fichiers d’installation.",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md) : harnesses inclus, Workers, messageries, fournisseurs.",
+          "[Guide Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md) : installation et trousseau."
         ]
       },
       "relatedReading": {
@@ -1307,7 +1598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1315,11 +1606,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-ja.webp",
-    "title": "Cindyレビュー：ローカルモデルにも対応するオープンソースAIエージェント",
-    "seoTitle": "Cindyレビュー：PCとスマホのAIエージェント",
+    "title": "Cindyレビュー：作業の途中でClaude CodeからCodexへ切り替え",
+    "seoTitle": "Cindyレビュー：Claude CodeとCodexを途中切替",
     "intro": "Cindyは、XD Entertainmentが公開するオープンソースのAIエージェントです。パソコン上で動き、スマートフォンから作業を続けられます。Claude Code、Codex、Piの各エージェントハーネスを同梱し、Ollama、llama.cpp、LM Studioでローカルモデルも利用できます。導入方法、ローカルモデル、データの扱い、代替候補を解説します。",
-    "metaDescription": "CindyはClaude Code、Codex、Piを内蔵したApache-2.0のAIエージェントで、PCとスマホで使えます。OllamaやLM Studioのローカルモデル（ベータ）、導入、プライバシーを解説します。",
-    "twitterDescription": "Cindyレビュー：PCとスマホで使えるオープンソースAIエージェント。ローカルモデルはベータ。資料を確認した内容で、実機テストはしていません。",
+    "metaDescription": "開発元によると、Cindyは作業途中でClaude CodeからCodexやPiへ引き継げます。無料のApache-2.0クライアント、ローカルモデルはベータ。導入方法と代替も解説。",
+    "twitterDescription": "Cindyレビュー：Claude Code、Codex、Piを途中で切り替えられる無料のオープンソースクライアント。ローカルモデルはベータ。",
     "audience": "複数のコーディング用ハーネスと複数の端末を1つのアプリで扱いたく、ベータ版のローカルモデルも試せる人向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1334,11 +1625,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**CindyはApache-2.0のAIエージェントアプリで、自分のパソコン上で動き、ローカルモデルも使えますが、ローカルモデルの接続はベータ扱いです。** クライアントは無料で、ほかのモデルの使い方は自分のAPIキー、対応サブスクリプション、Cindyの有料モデルサービスです。このレビューは公式サイト、リポジトリ、ポリシーに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**CindyはREADMEによると、作業の途中でClaude CodeからCodexやPiへタスクを引き継げ、次のハーネスはそれまでの作業内容を受け取って続けます。** Apache-2.0のエージェントアプリで、自分のパソコン上で動き、クライアントは無料、ローカルモデル接続はベータです。",
     "quickAnswerTop": {
       "ja": {
-        "question": "Cindyはローカルモデルを動かせますか？",
-        "answer": "動かせます。READMEによると、CindyはOllamaやllama.cppをセットアップでき、LM Studioも使えます。公式サイトはローカルモデルの接続をベータとし、結果はモデル、ハードウェア、ランタイムによると説明しています。",
+        "question": "Cindyを試す理由は？",
+        "answer": "READMEによると、進行中のタスクを最初からやり直さずにClaude Code、Codex、Piの間で切り替えられます。ローカルモデルも使えますが、公式サイトはベータとしています。",
         "bullets": [
           "macOS、Windows、Linux向けの無料Apache-2.0クライアントで、iOSとAndroidの連携アプリもあります。",
           "Claude Code、Codex、Piを同梱し、タスクをあるハーネスから別のハーネスへ引き継げます。",
@@ -1365,8 +1656,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Cindyのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "モデルとローカル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1412,8 +1719,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "引き継ぎ：タスクをあるハーネスから別のハーネスへ移せ、次のハーネスはそれまでの作業の引き継ぎを受け取ります。",
           "スマホ：iOSとAndroidのアプリでタスクを続けられ、パソコンへの組み込みリモートデスクトップも使えます。",
           "コード以外：ブラウザとデスクトップの操作、Officeファイル、自動化、Slack・Telegram・WeChatなどのチャット経由の依頼に対応します。",
-          "バージョン0.1.200は2026年12月22日に公開され、ベータ版はほぼ毎日続いています。",
+          "バージョン0.1.218は2026年12月31日に公開され、ベータ版はほぼ毎日続いています。",
           "記憶、スキル、SkillHubのプラグイン、MCPで機能を拡張できます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはCindyを実際にテストしていません。このレビューは公式サイト、リポジトリ、ドキュメント、プライバシーポリシーに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1448,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[Cindyのプライバシーポリシー](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "ダウンロードページにはmacOS 13以降（Apple siliconとIntel）、Windows 10以降（x64）、Linux（x64とARM64）が記載されています。0.1.200のリリースには`.dmg`、`.exe`、`.deb`が含まれます。iOS版はTestFlight、Android版はAPKで提供されます。GlobalエディションとChinaエディションがあり、アカウントは別です。固定のハードウェア要件は見つかりませんでした。ローカルモデルは使う機器によって変わります。"
+        "note": "ダウンロードページにはmacOS 13以降（Apple siliconとIntel）、Windows 10以降（x64）、Linux（x64とARM64）が記載されています。0.1.218のリリースには`.dmg`、`.exe`、`.deb`が含まれます。iOS版はTestFlight、Android版はAPKで提供されます。GlobalエディションとChinaエディションがあり、アカウントは別です。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1460,11 +1773,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "項目": "最終更新",
-            "Cindy": "2026年12月23日"
+            "Cindy": "2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1497,6 +1810,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "タスクはWeChat、Feishu/Lark、DingTalk、WeCom、Slack、Telegram、Discordから渡せます。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cindyのセットアップ手順",
+        "content": [
+          "**以下の手順はダウンロードページ、README、ドキュメントに沿っています。**"
+        ],
+        "numberedItems": [
+          "[cindy.app/download](https://cindy.app/download)から使用OS用のインストーラーを入手します。",
+          "Cindyを開いてサインインするか、Skip Sign-Inを選んでアカウントなしでローカルエージェントを使います。",
+          "ローカルモデルを使う場合は、Ollamaかllama.cppを設定するか、LM Studioを起動してモデルを読み込みます。",
+          "`Settings > Model Providers`を開き、検出されたサービスを選ぶか、エンドポイントとモデルIDを指定して接続を追加します。",
+          "タスクを作成し、ハーネスとモデルを選んで作業内容を伝えます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**プロジェクトが示すシステム要件は次のとおりです。**"
+        ],
+        "items": [
+          "**Mac：** macOS 13以降（Apple siliconまたはIntel）。",
+          "**Windows：** Windows 10以降（x64）。",
+          "**Linux：** x64またはARM64。Ubuntu 22.04と24.04は公式の`.deb`パッケージを使います。",
+          "**ローカルモデル：** 公式サイトによると、結果はモデル、ハードウェア、ランタイムによって変わります。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "モデルとローカル設定",
@@ -1526,11 +1866,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**途中でエンジンを替える。** Claude Codeで始めてCodexやPiに引き継ぐと、次のハーネスは作業内容を受け取ります。",
+          "**並列コーディング。** リードエージェントが作業をWorkerに分け、結果を独立したレビュー担当に渡します。",
+          "**プルリクエストの追跡。** GitHubやGitLabで、失敗したチェックの修正やレビューコメントへの対応を裏で進められます。",
+          "**チャットから依頼。** Slack、Telegram、Discordからタスクを送ると、自分のパソコンで実行され、結果が同じ会話に戻ります。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**Workerごとに別コピーがあると思い込む。** ローカルWorkerは既定で親タスクのディレクトリを共有します。分けたい場合は各Workerにgit worktreeを指定してください（[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)）。",
+          "**PATH上のCLIが使われると思う。** CindyはClaude Code、Codex、Piの同梱版を実行し、既存の設定は読み込みます（[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)）。",
+          "**独自リレーの設定漏れ。** 環境変数で指定したエンドポイントは自動では引き継がれません。`Settings → Providers`で取り込みます（[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)）。",
+          "**Arch系Linuxのキーリングがロックされたまま。** `gnome-keyring`を入れるだけでは解錠されません（[Linuxガイド](https://github.com/makecindy/cindy/blob/main/docs/linux.md)）。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**Cindyはローカルファーストをうたっていますが、ポリシーによると、モデルプロバイダー、クラウド同期、リモート端末、プラグインを通じてデータが端末の外に出ることがあります。** PromptQuorumは通信内容を調べていません。"
+          "**Cindyはローカルファーストをうたっていますが、ポリシーによると、モデルプロバイダー、クラウド同期、リモート端末、プラグインを通じてデータが端末の外に出ることがあります。** "
         ],
         "items": [
           "プライバシーポリシーによると、会話記録、エージェントの履歴、作業ディレクトリのファイル、APIキーは通常、端末に保存されます。",
@@ -1607,7 +1967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Cindyは、デスクトップとスマホでClaude Code、Codex、Piを1つのアプリで使いたく、ベータ版のローカルモデルも試せる人に向いています。",
-          "留意点：ローカルモデルの接続はベータで、公式ビルドはオフにしない限り利用統計を送信し、バックエンドはリポジトリに含まれず、PromptQuorumは実機テストをしていません。"
+          "留意点：ローカルモデルの接続はベータで、公式ビルドはオフにしない限り利用統計を送信し、バックエンドはリポジトリに含まれません。"
         ]
       },
       "sources": {
@@ -1618,7 +1978,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[公式サイト](https://cindy.app/) — 対応環境、料金プラン、ローカルモデルのベータ表記。",
           "[プライバシーポリシー](https://cindy.app/privacy/index.html) — 収集データ、テレメトリー、運営会社。",
           "[プライバシーとテレメトリーのメモ](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — 利用統計とハートビート。",
-          "[Releases](https://github.com/makecindy/cindy/releases) — バージョン0.1.200とインストーラー。"
+          "[Releases](https://github.com/makecindy/cindy/releases) — バージョン0.1.218とインストーラー。",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md) — 同梱ハーネス、Worker、チャット連携、プロバイダー。",
+          "[Linuxガイド](https://github.com/makecindy/cindy/blob/main/docs/linux.md) — インストールとキーリング。"
         ]
       },
       "relatedReading": {
@@ -1632,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1640,11 +2002,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-zh.webp",
-    "title": "Cindy 评测：支持本地模型的开源 AI 智能体",
-    "seoTitle": "Cindy 评测：电脑与手机通用的本地 AI 智能体",
+    "title": "Cindy 评测：任务中途从 Claude Code 切换到 Codex",
+    "seoTitle": "Cindy 评测：中途切换 Claude Code/Codex",
     "intro": "Cindy 是 XD Entertainment 推出的开源 AI 智能体，运行在你的电脑上，可在手机上接着操作。它内置 Claude Code、Codex 和 Pi 三个智能体框架，并可通过 Ollama、llama.cpp 或 LM Studio 使用本地模型。本文介绍安装、本地模型、数据处理和同类工具。",
-    "metaDescription": "Cindy 是采用 Apache-2.0 许可的桌面与手机 AI 智能体，内置 Claude Code、Codex 和 Pi。可通过 Ollama 或 LM Studio 使用本地模型（Beta），介绍安装与隐私。",
-    "twitterDescription": "Cindy 评测：电脑与手机通用的开源 AI 智能体，本地模型为 Beta。已核对来源，未做实测。",
+    "metaDescription": "据开发方介绍，Cindy 可在任务中途把工作从 Claude Code 交给 Codex 或 Pi。Apache-2.0 客户端免费，本地模型为 Beta，附安装与替代方案。",
+    "twitterDescription": "Cindy 评测：在 Claude Code、Codex 和 Pi 之间切换任务的免费开源客户端，本地模型为 Beta。",
     "audience": "想用一个应用管理多个编程智能体框架和多台设备，并愿意在本地模型仍属 Beta 时尝试的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1659,11 +2021,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy 是采用 Apache-2.0 许可的 AI 智能体应用，运行在你自己的电脑上，也可使用本地模型，但本地模型连接被标为 Beta。** 客户端免费；其他模型来源是你自己的 API 密钥、受支持的订阅和 Cindy 的付费模型服务。本文基于官网、代码仓库和政策文件，未做实际测试。",
+    "leadAnswerBlock": "**据 README 介绍，Cindy 可以在任务进行到一半时把它从 Claude Code 交给 Codex 或 Pi，下一个框架会接过已完成工作的交接内容。** 它是采用 Apache-2.0 许可的智能体应用，运行在你自己的电脑上，客户端免费，本地模型连接为 Beta。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Cindy 能运行本地模型吗？",
-        "answer": "可以。README 称 Cindy 可以设置 Ollama 或 llama.cpp，也可使用 LM Studio；官网把本地模型连接标为 Beta，效果取决于模型、硬件和运行时。",
+        "question": "为什么值得试试 Cindy？",
+        "answer": "据 README，进行中的任务可以在 Claude Code、Codex 和 Pi 之间切换而无需重来。它也支持本地模型，官网将其标为 Beta。",
         "bullets": [
           "免费的 Apache-2.0 客户端，支持 macOS、Windows 和 Linux，另有 iOS 与 Android 配套应用。",
           "内置 Claude Code、Codex 和 Pi，任务可以从一个交接给另一个。",
@@ -1690,8 +2052,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "如何安装和配置 Cindy",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "模型与本地设置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1737,8 +2115,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "交接：任务可以从一个框架转到另一个，后者会收到此前工作的交接内容。",
           "手机：iOS 和 Android 应用可继续任务，并提供连接电脑的内置远程桌面。",
           "不止代码：可控制浏览器和桌面、处理 Office 文件、设置自动化，并支持 Slack、Telegram、微信等聊天渠道。",
-          "0.1.200 版于 2026 年 12 月 22 日发布，Beta 构建几乎每天更新。",
+          "0.1.218 版于 2026 年 12 月 31 日发布，Beta 构建几乎每天更新。",
           "记忆、Skills、SkillHub 插件和 MCP 可扩展功能。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未实际测试过 Cindy。本文基于官网、代码仓库、文档和隐私政策。"
+          }
         ]
       },
       "getIt": {
@@ -1773,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[Cindy 隐私政策](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "下载页列出 macOS 13 或更高版本（Apple 芯片和 Intel）、Windows 10 或更高版本（x64）以及 Linux（x64 和 ARM64）。0.1.200 版发布了 `.dmg`、`.exe` 和 `.deb` 文件。iOS 客户端通过 TestFlight 提供，Android 客户端为 APK。另有 Global 版和 China 版，账号相互独立。未找到固定的硬件最低要求；本地模型取决于你的硬件。"
+        "note": "下载页列出 macOS 13 或更高版本（Apple 芯片和 Intel）、Windows 10 或更高版本（x64）以及 Linux（x64 和 ARM64）。0.1.218 版发布了 `.dmg`、`.exe` 和 `.deb` 文件。iOS 客户端通过 TestFlight 提供，Android 客户端为 APK。另有 Global 版和 China 版，账号相互独立。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1785,11 +2169,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "项目": "最后更新",
-            "Cindy": "2026年12月23日"
+            "Cindy": "2027年1月1日"
           },
           {
             "项目": "许可证",
@@ -1822,6 +2206,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "任务可来自微信、飞书/Lark、钉钉、企业微信、Slack、Telegram 和 Discord。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装和配置 Cindy",
+        "content": [
+          "**以下步骤依据下载页、README 和文档。**"
+        ],
+        "numberedItems": [
+          "从 [cindy.app/download](https://cindy.app/download) 下载适用于你系统的安装包。",
+          "打开 Cindy 后登录，或选择 Skip Sign-In 在没有账号的情况下运行本地智能体。",
+          "使用本地模型时，设置 Ollama 或 llama.cpp，或启动 LM Studio 并加载模型。",
+          "打开 `Settings > Model Providers`，选择检测到的服务，或用端点和模型 ID 添加自定义连接。",
+          "新建任务，选择框架和模型，描述要做的工作。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**以下是项目公布的系统要求。**"
+        ],
+        "items": [
+          "**Mac：** macOS 13 或更高版本，Apple 芯片或 Intel。",
+          "**Windows：** Windows 10 或更高版本，x64。",
+          "**Linux：** x64 或 ARM64；Ubuntu 22.04 和 24.04 使用官方 `.deb` 包。",
+          "**本地模型：** 官网称效果取决于模型、你的硬件和运行时。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "模型与本地设置",
@@ -1851,11 +2262,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**中途更换引擎。** 先用 Claude Code，再交给 Codex 或 Pi；下一个框架会收到工作交接。",
+          "**并行编码。** 主智能体把工作分给多个 Worker，并把结果交给独立的审查者。",
+          "**跟进 Pull Request。** 在 GitHub 或 GitLab 上，Cindy 可在后台修复失败的检查并处理评审意见。",
+          "**从聊天应用派活。** 从 Slack、Telegram 或 Discord 发送任务，任务在你的电脑上运行，结果回到同一会话。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**以为每个 Worker 有独立副本。** 本地 Worker 默认共用主任务的工作目录；如需隔离，请让每个 Worker 使用 Git worktree（[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)）。",
+          "**以为会用你 PATH 里的 CLI。** Cindy 运行自带的 Claude Code、Codex 和 Pi，同时读取你现有的配置（[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)）。",
+          "**漏掉自定义中转。** 通过环境变量设置的端点不会自动读取，请在 `Settings → Providers` 中导入（[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)）。",
+          "**Arch 系 Linux 的密钥环未解锁。** 只安装 `gnome-keyring` 并不会解锁它（[Linux 指南](https://github.com/makecindy/cindy/blob/main/docs/linux.md)）。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**Cindy 自称本地优先，但其政策称数据可能通过模型提供商、云同步、远程设备和插件离开你的设备。** PromptQuorum 未检查网络流量。"
+          "**Cindy 自称本地优先，但其政策称数据可能通过模型提供商、云同步、远程设备和插件离开你的设备。**"
         ],
         "items": [
           "隐私政策称，对话记录、智能体历史、工作目录文件和 API 密钥通常保存在你的设备上。",
@@ -1932,7 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Cindy 适合想用一个应用在桌面和手机上使用 Claude Code、Codex 和 Pi，并愿意在 Beta 阶段试用本地模型的用户。",
-          "需要注意：本地模型连接为 Beta，官方构建除非关闭否则会发送使用统计，后端不在代码仓库中，PromptQuorum 未做实测。"
+          "需要注意：本地模型连接为 Beta，官方构建除非关闭否则会发送使用统计，后端不在代码仓库中。"
         ]
       },
       "sources": {
@@ -1943,7 +2374,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[官网](https://cindy.app/) — 平台、价格档位、本地模型 Beta 说明。",
           "[隐私政策](https://cindy.app/privacy/index.html) — 收集的数据、遥测、运营公司。",
           "[隐私与遥测说明](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — 统计与心跳。",
-          "[Releases](https://github.com/makecindy/cindy/releases) — 0.1.200 版与安装文件。"
+          "[Releases](https://github.com/makecindy/cindy/releases) — 0.1.218 版与安装文件。",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md) — 内置框架、Worker、聊天渠道、模型提供商。",
+          "[Linux 指南](https://github.com/makecindy/cindy/blob/main/docs/linux.md) — 安装与密钥环。"
         ]
       },
       "relatedReading": {
@@ -1957,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1965,11 +2398,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-pt.webp",
-    "title": "Cindy: análise do agente de IA de código aberto com modelos locais",
-    "seoTitle": "Cindy: agente de IA para computador e celular, análise",
+    "title": "Cindy, análise: troque de Claude Code para Codex no meio da tarefa",
+    "seoTitle": "Análise do Cindy: de Claude Code a Codex no meio",
     "intro": "Cindy é um agente de IA de código aberto da XD Entertainment que roda no seu computador e pode ser continuado pelo celular. Ele traz os agent harnesses Claude Code, Codex e Pi e pode usar modelos locais com Ollama, llama.cpp ou LM Studio. Esta análise cobre instalação, modelos locais, tratamento de dados e alternativas.",
-    "metaDescription": "Cindy: agente de IA Apache-2.0 para desktop e celular com Claude Code, Codex e Pi. Modelos locais via Ollama ou LM Studio (beta), instalação e privacidade.",
-    "twitterDescription": "Análise do Cindy: agente de IA de código aberto para computador e celular, modelos locais em beta. Fontes verificadas, sem teste próprio.",
+    "metaDescription": "O Cindy passa uma tarefa do Claude Code para o Codex ou o Pi no meio, segundo o criador. Cliente Apache-2.0 gratuito e modelos locais em beta.",
+    "twitterDescription": "Análise do Cindy: troque uma tarefa entre Claude Code, Codex e Pi com um cliente gratuito de código aberto e modelos locais em beta.",
     "audience": "Pessoas que querem um app de agentes para vários harnesses de programação e dispositivos e aceitam testar modelos locais mesmo estando em beta.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1984,11 +2417,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Cindy é um app de agente de IA com licença Apache-2.0 que roda no seu próprio computador e pode usar modelos locais, mas as conexões com modelos locais estão marcadas como beta.** O cliente é gratuito; suas próprias chaves de API, as assinaturas compatíveis e o serviço de modelos pago do Cindy são as outras opções. Esta análise se baseia no site, no repositório e nas políticas, não em testes próprios.",
+    "leadAnswerBlock": "**O Cindy permite passar uma tarefa do Claude Code para o Codex ou o Pi no meio do caminho, e o próximo continua com um repasse do que já foi feito, segundo o README.** É um app de agente com licença Apache-2.0 que roda no seu computador, com cliente gratuito e conexões com modelos locais em beta.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Cindy executa modelos locais?",
-        "answer": "Pode executar. O README diz que o Cindy consegue configurar Ollama ou llama.cpp ou usar o LM Studio, e o site chama de beta as conexões com modelos locais, com resultados que dependem do modelo, do hardware e do runtime.",
+        "question": "Por que experimentar o Cindy?",
+        "answer": "Você pode trocar uma tarefa em andamento entre Claude Code, Codex e Pi sem recomeçar, segundo o README. Ele também funciona com modelos locais, que o site marca como beta.",
         "bullets": [
           "Cliente gratuito Apache-2.0 para macOS, Windows e Linux, com apps complementares para iOS e Android.",
           "Claude Code, Codex e Pi vêm incluídos; uma tarefa pode passar de um para outro.",
@@ -2015,8 +2448,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Como configurar o Cindy",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelos e configuração local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2062,8 +2511,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Passagem de bastão: uma tarefa pode ir de um harness para outro, e o seguinte recebe um resumo do trabalho feito até ali.",
           "Celular: os apps de iOS e Android continuam tarefas e oferecem área de trabalho remota integrada para o seu computador.",
           "Além do código: controle de navegador e desktop, arquivos do Office, automações e canais de chat como Slack, Telegram e WeChat.",
-          "A versão 0.1.200 saiu em 22 de dezembro de 2026; versões beta aparecem quase todo dia.",
+          "A versão 0.1.218 saiu em 31 de dezembro de 2026; versões beta aparecem quase todo dia.",
           "Memória, Skills, plugins do SkillHub e MCP ampliam as funções."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Cindy na prática. Esta análise se baseia no site, no repositório, na documentação e na política de privacidade."
+          }
         ]
       },
       "getIt": {
@@ -2098,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Política de privacidade do Cindy](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "A página de download indica macOS 13 ou mais recente (Apple silicon e Intel), Windows 10 ou mais recente (x64) e Linux (x64 e ARM64). A versão 0.1.200 traz arquivos `.dmg`, `.exe` e `.deb`. O cliente iOS é oferecido pelo TestFlight e o Android como APK. Existem as edições Global e China, com contas separadas. Não foi encontrado um requisito mínimo de hardware; os modelos locais dependem do seu equipamento."
+        "note": "A página de download indica macOS 13 ou mais recente (Apple silicon e Intel), Windows 10 ou mais recente (x64) e Linux (x64 e ARM64). A versão 0.1.218 traz arquivos `.dmg`, `.exe` e `.deb`. O cliente iOS é oferecido pelo TestFlight e o Android como APK. Existem as edições Global e China, com contas separadas."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2110,11 +2565,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "Atributo": "Última atualização",
-            "Cindy": "23 de dezembro de 2026"
+            "Cindy": "1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2147,6 +2602,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As tarefas podem chegar do WeChat, Feishu/Lark, DingTalk, WeCom, Slack, Telegram e Discord."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Cindy",
+        "content": [
+          "**Os passos seguem a página de download, o README e a documentação.**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador do seu sistema em [cindy.app/download](https://cindy.app/download).",
+          "Abra o Cindy e faça login, ou escolha Skip Sign-In para usar agentes locais sem conta.",
+          "Para modelos locais, configure o Ollama ou o llama.cpp, ou inicie o LM Studio e carregue um modelo.",
+          "Abra `Settings > Model Providers` e escolha o serviço detectado, ou adicione uma conexão com o endpoint e o ID do modelo.",
+          "Crie uma tarefa, escolha o harness e o modelo e descreva o trabalho."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Estes são os requisitos de sistema informados pelo projeto.**"
+        ],
+        "items": [
+          "**Mac:** macOS 13 ou mais recente, Apple silicon ou Intel.",
+          "**Windows:** Windows 10 ou mais recente, x64.",
+          "**Linux:** x64 ou ARM64; Ubuntu 22.04 e 24.04 usam o pacote `.deb` oficial.",
+          "**Modelos locais:** segundo o site, os resultados dependem do modelo, do seu hardware e do runtime."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos e configuração local",
@@ -2176,11 +2658,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Trocar de motor no meio da tarefa.** Comece com o Claude Code e passe para o Codex ou o Pi; o próximo recebe um repasse do trabalho.",
+          "**Programar em paralelo.** Um agente líder divide o trabalho entre Workers e envia o resultado a um revisor independente.",
+          "**Acompanhar um pull request.** No GitHub ou GitLab, o Cindy pode corrigir verificações com falha e tratar comentários em segundo plano.",
+          "**Trabalhar pelo chat.** Envie uma tarefa pelo Slack, Telegram ou Discord; ela roda no seu computador e o resultado volta à mesma conversa."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Achar que cada Worker tem sua cópia.** Workers locais compartilham por padrão o diretório da tarefa principal; peça um worktree do Git para cada um ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Esperar que o Cindy use a CLI do seu PATH.** Ele executa cópias próprias do Claude Code, Codex e Pi, lendo a sua configuração existente ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Esquecer um relay próprio.** Endpoints definidos por variáveis de ambiente não são importados automaticamente; importe-os em `Settings → Providers` ([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Chaveiro bloqueado em Linux do tipo Arch.** Instalar o `gnome-keyring` não o desbloqueia ([guia de Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O Cindy se descreve como local-first, mas a política diz que dados podem sair do seu dispositivo por meio de provedores de modelos, sincronização na nuvem, dispositivos remotos e plugins.** A PromptQuorum não inspecionou o tráfego."
+          "**O Cindy se descreve como local-first, mas a política diz que dados podem sair do seu dispositivo por meio de provedores de modelos, sincronização na nuvem, dispositivos remotos e plugins.**"
         ],
         "items": [
           "A política de privacidade diz que registros de conversa, histórico do agente, arquivos do diretório de trabalho e chaves de API ficam, em geral, no seu dispositivo.",
@@ -2257,7 +2759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Cindy serve para quem quer um único app para Claude Code, Codex e Pi no desktop e no celular e aceita testar modelos locais enquanto estiverem em beta.",
-          "As ressalvas: as conexões com modelos locais são beta, as versões oficiais enviam estatísticas de uso a menos que você desligue, o backend não está no repositório e a PromptQuorum não o testou."
+          "As ressalvas: as conexões com modelos locais são beta, as versões oficiais enviam estatísticas de uso a menos que você desligue, o backend não está no repositório."
         ]
       },
       "sources": {
@@ -2268,7 +2770,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Site](https://cindy.app/) — plataformas, faixas de preço, nota sobre o beta de modelos locais.",
           "[Política de privacidade](https://cindy.app/privacy/index.html) — dados coletados, telemetria, empresa.",
           "[Notas de privacidade e telemetria](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — estatísticas e heartbeat.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — versão 0.1.200 e arquivos de instalação."
+          "[Releases](https://github.com/makecindy/cindy/releases) — versão 0.1.218 e arquivos de instalação.",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md): harnesses incluídos, Workers, canais de chat, provedores.",
+          "[Guia de Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md): instalação e chaveiro."
         ]
       },
       "relatedReading": {
@@ -2282,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2290,11 +2794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-ar.webp",
-    "title": "مراجعة Cindy: وكيل ذكاء اصطناعي مفتوح المصدر يدعم النماذج المحلية",
-    "seoTitle": "مراجعة Cindy: وكيل ذكاء اصطناعي للحاسوب والهاتف",
+    "title": "مراجعة Cindy: انتقل من Claude Code إلى Codex أثناء المهمة",
+    "seoTitle": "مراجعة Cindy: بدّل بين Claude Code وCodex",
     "intro": "Cindy وكيل ذكاء اصطناعي مفتوح المصدر من XD Entertainment يعمل على حاسوبك ويمكن متابعة العمل فيه من هاتفك. يضم أطر الوكلاء Claude Code وCodex وPi، ويمكنه استخدام نماذج محلية عبر Ollama أو llama.cpp أو LM Studio. تغطي هذه المراجعة التثبيت والنماذج المحلية والتعامل مع البيانات والبدائل.",
-    "metaDescription": "Cindy وكيل ذكاء اصطناعي برخصة Apache-2.0 للحاسوب والهاتف مع Claude Code وCodex وPi. نماذج محلية عبر Ollama أو LM Studio (تجريبية) والتثبيت.",
-    "twitterDescription": "مراجعة Cindy: وكيل ذكاء اصطناعي مفتوح المصدر للحاسوب والهاتف، والنماذج المحلية تجريبية. المصادر مفحوصة دون اختبار عملي.",
+    "metaDescription": "ينقل Cindy، بحسب مطوّره، المهمة من Claude Code إلى Codex أو Pi في منتصفها. عميل مجاني برخصة Apache-2.0 ونماذج محلية تجريبية.",
+    "twitterDescription": "مراجعة Cindy: بدّل المهمة بين Claude Code وCodex وPi بعميل مفتوح المصدر ومجاني مع نماذج محلية تجريبية.",
     "audience": "من يريد تطبيق وكلاء واحداً لعدة أطر برمجة وأجهزة، ولا يمانع تجربة النماذج المحلية رغم أنها تجريبية.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2309,11 +2813,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy تطبيق وكيل ذكاء اصطناعي برخصة Apache-2.0 يعمل على حاسوبك ويمكنه استخدام نماذج محلية، لكن الاتصال بالنماذج المحلية موسوم بأنه تجريبي.** العميل مجاني؛ ومفاتيح API الخاصة بك والاشتراكات المدعومة وخدمة النماذج المدفوعة من Cindy هي مصادر النماذج الأخرى. تستند هذه المراجعة إلى الموقع والمستودع والسياسات، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يتيح Cindy، وفق ملف README، نقل مهمة من Claude Code إلى Codex أو Pi في منتصفها، فيتابع الإطار التالي بتسليم لما أُنجز.** وهو تطبيق وكيل برخصة Apache-2.0 يعمل على حاسوبك، وعميله مجاني، والاتصال بالنماذج المحلية تجريبي.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يشغّل Cindy نماذج محلية؟",
-        "answer": "نعم، ويمكنه ذلك. يذكر ملف README أن Cindy يستطيع إعداد Ollama أو llama.cpp أو استخدام LM Studio، ويصف الموقع الاتصال بالنماذج المحلية بأنه تجريبي، وتعتمد النتائج على النموذج والعتاد وبيئة التشغيل.",
+        "question": "لماذا تجرّب Cindy؟",
+        "answer": "يمكنك وفق README تبديل مهمة جارية بين Claude Code وCodex وPi دون البدء من جديد. ويعمل أيضاً مع النماذج المحلية التي يصفها الموقع بأنها تجريبية.",
         "bullets": [
           "عميل مجاني برخصة Apache-2.0 لأنظمة macOS وWindows وLinux، مع تطبيقين مرافقين لـ iOS وAndroid.",
           "يضم Claude Code وCodex وPi، ويمكن تحويل المهمة من أحدها إلى الآخر.",
@@ -2340,8 +2844,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "طريقة إعداد Cindy",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "النماذج والإعداد المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2387,8 +2907,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "التسليم: يمكن نقل المهمة من إطار إلى آخر، ويتلقى الإطار التالي ملخصاً بالعمل المنجز حتى الآن.",
           "الهاتف: يتابع تطبيقا iOS وAndroid المهام ويوفران سطح مكتب بعيداً مدمجاً إلى حاسوبك.",
           "أكثر من البرمجة: التحكم بالمتصفح وسطح المكتب وملفات Office والأتمتة وقنوات الدردشة مثل Slack وTelegram وWeChat.",
-          "صدر الإصدار 0.1.200 في 22 ديسمبر 2026، وتتوالى النسخ التجريبية تقريباً كل يوم.",
+          "صدر الإصدار 0.1.218 في 31 ديسمبر 2026، وتتوالى النسخ التجريبية تقريباً كل يوم.",
           "الذاكرة وSkills وإضافات SkillHub وMCP توسّع إمكاناته."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق Cindy عملياً. تستند هذه المراجعة إلى الموقع والمستودع والتوثيق وسياسة الخصوصية."
+          }
         ]
       },
       "getIt": {
@@ -2423,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[سياسة خصوصية Cindy](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "تذكر صفحة التنزيل macOS 13 أو أحدث (Apple silicon وIntel) وWindows 10 أو أحدث (x64) وLinux (x64 وARM64). يتضمن الإصدار 0.1.200 ملفات `.dmg` و`.exe` و`.deb`. يُتاح عميل iOS عبر TestFlight وعميل Android بصيغة APK. توجد نسختان Global وChina بحسابات منفصلة. لم نجد حداً أدنى ثابتاً للعتاد؛ فالنماذج المحلية تعتمد على جهازك."
+        "note": "تذكر صفحة التنزيل macOS 13 أو أحدث (Apple silicon وIntel) وWindows 10 أو أحدث (x64) وLinux (x64 وARM64). يتضمن الإصدار 0.1.218 ملفات `.dmg` و`.exe` و`.deb`. يُتاح عميل iOS عبر TestFlight وعميل Android بصيغة APK. توجد نسختان Global وChina بحسابات منفصلة."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2435,11 +2961,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "البند": "آخر تحديث",
-            "Cindy": "23 ديسمبر 2026"
+            "Cindy": "1 يناير 2027"
           },
           {
             "البند": "الرخصة",
@@ -2472,6 +2998,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يمكن أن تصل المهام من WeChat وFeishu/Lark وDingTalk وWeCom وSlack وTelegram وDiscord."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد Cindy",
+        "content": [
+          "**تتبع هذه الخطوات صفحة التنزيل وملف README والتوثيق.**"
+        ],
+        "numberedItems": [
+          "نزّل المثبّت المناسب لنظامك من [cindy.app/download](https://cindy.app/download).",
+          "افتح Cindy وسجّل الدخول، أو اختر Skip Sign-In لتشغيل الوكلاء المحليين دون حساب.",
+          "للنماذج المحلية، أعدّ Ollama أو llama.cpp، أو شغّل LM Studio وحمّل نموذجاً.",
+          "افتح `Settings > Model Providers` واختر الخدمة المكتشفة، أو أضف اتصالاً مخصصاً بنقطة النهاية ومعرّف النموذج.",
+          "أنشئ مهمة واختر الإطار والنموذج ثم صف العمل المطلوب."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**هذه هي متطلبات النظام التي يذكرها المشروع.**"
+        ],
+        "items": [
+          "**Mac:** ‏macOS 13 أو أحدث، بمعالج Apple silicon أو Intel.",
+          "**Windows:** ‏Windows 10 أو أحدث، x64.",
+          "**Linux:** ‏x64 أو ARM64؛ ويستخدم Ubuntu 22.04 و24.04 حزمة `.deb` الرسمية.",
+          "**النماذج المحلية:** تعتمد النتائج وفق الموقع على النموذج وعتادك وبيئة التشغيل."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "النماذج والإعداد المحلي",
@@ -2501,11 +3054,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تغيير المحرك أثناء المهمة.** ابدأ بـ Claude Code ثم انقل المهمة إلى Codex أو Pi، فيتسلم الإطار التالي ما أُنجز.",
+          "**البرمجة المتوازية.** يوزّع وكيل قائد العمل على عدة Workers ويرسل النتيجة إلى مراجع مستقل.",
+          "**متابعة طلبات الدمج.** على GitHub أو GitLab يمكن لـ Cindy إصلاح الفحوص الفاشلة ومعالجة تعليقات المراجعة في الخلفية.",
+          "**العمل من المحادثة.** أرسل مهمة من Slack أو Telegram أو Discord، فتُنفّذ على حاسوبك وتعود النتيجة إلى المحادثة نفسها."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**افتراض أن لكل Worker نسخة منفصلة.** تتشارك الـ Workers المحلية دليل المهمة الرئيسية افتراضياً؛ اطلب Git worktree لكل منها ([الأسئلة الشائعة](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**توقع أن يستخدم Cindy أداة CLI الموجودة في PATH.** فهو يشغّل نسخه المضمّنة من Claude Code وCodex وPi مع قراءة إعداداتك الحالية ([الأسئلة الشائعة](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**إغفال خادم وسيط مخصص.** لا تُلتقط نقاط النهاية المضبوطة بمتغيرات البيئة تلقائياً؛ استوردها من `Settings → Providers` ([الأسئلة الشائعة](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**سلسلة مفاتيح مقفلة على توزيعات Linux المشتقة من Arch.** تثبيت `gnome-keyring` لا يفتحها ([دليل Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يصف Cindy نفسه بأنه محلي أولاً، لكن سياسته تقول إن البيانات قد تغادر جهازك عبر مزوّدي النماذج والمزامنة السحابية والأجهزة البعيدة والإضافات.** لم تفحص PromptQuorum حركة البيانات."
+          "**يصف Cindy نفسه بأنه محلي أولاً، لكن سياسته تقول إن البيانات قد تغادر جهازك عبر مزوّدي النماذج والمزامنة السحابية والأجهزة البعيدة والإضافات.**"
         ],
         "items": [
           "تذكر سياسة الخصوصية أن سجلات المحادثة وسجل الوكيل وملفات مجلد العمل ومفاتيح API تُخزَّن عادةً على جهازك.",
@@ -2582,7 +3155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Cindy من يريد تطبيقاً واحداً لـ Claude Code وCodex وPi على سطح المكتب والهاتف، ولا يمانع تجربة النماذج المحلية أثناء كونها تجريبية.",
-          "التحفظات: الاتصال بالنماذج المحلية تجريبي، وترسل النسخ الرسمية إحصاءات استخدام ما لم تُوقفها، والواجهة الخلفية ليست في المستودع، ولم تختبره PromptQuorum."
+          "التحفظات: الاتصال بالنماذج المحلية تجريبي، وترسل النسخ الرسمية إحصاءات استخدام ما لم تُوقفها، والواجهة الخلفية ليست في المستودع."
         ]
       },
       "sources": {
@@ -2593,7 +3166,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[الموقع](https://cindy.app/) — المنصات وفئات الأسعار وملاحظة تجريبية النماذج المحلية.",
           "[سياسة الخصوصية](https://cindy.app/privacy/index.html) — البيانات المجموعة والقياس عن بُعد والشركة.",
           "[ملاحظات الخصوصية والقياس](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — الإحصاءات والنبضة.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — الإصدار 0.1.200 وملفات التثبيت."
+          "[Releases](https://github.com/makecindy/cindy/releases) — الإصدار 0.1.218 وملفات التثبيت.",
+          "[الأسئلة الشائعة](https://github.com/makecindy/cindy/blob/main/docs/faq.md): الأطر المضمّنة والـ Workers وقنوات المحادثة والمزوّدون.",
+          "[دليل Linux](https://github.com/makecindy/cindy/blob/main/docs/linux.md): التثبيت وسلسلة المفاتيح."
         ]
       },
       "relatedReading": {
@@ -2607,7 +3182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2615,11 +3190,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/cindy-review-hero-ko.webp",
-    "title": "Cindy 리뷰: 로컬 모델을 지원하는 오픈소스 AI 에이전트",
-    "seoTitle": "Cindy 리뷰: 컴퓨터·휴대폰용 로컬 AI 에이전트",
+    "title": "Cindy 리뷰: 작업 중간에 Claude Code에서 Codex로 전환",
+    "seoTitle": "Cindy 리뷰: Claude Code와 Codex 중간 전환",
     "intro": "Cindy는 XD Entertainment가 만든 오픈소스 AI 에이전트로, 컴퓨터에서 실행되고 휴대폰에서 작업을 이어갈 수 있습니다. Claude Code, Codex, Pi 에이전트 하니스를 함께 제공하며 Ollama, llama.cpp, LM Studio로 로컬 모델도 쓸 수 있습니다. 설치, 로컬 모델, 데이터 처리, 대안을 정리했습니다.",
-    "metaDescription": "Claude Code, Codex, Pi를 내장한 Apache-2.0 AI 에이전트 Cindy. Ollama·LM Studio 로컬 모델(베타), 설치, 개인정보를 정리했습니다.",
-    "twitterDescription": "Cindy 리뷰: 컴퓨터와 휴대폰용 오픈소스 AI 에이전트, 로컬 모델은 베타. 자료를 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "개발사에 따르면 Cindy는 작업 중간에 Claude Code에서 Codex나 Pi로 넘길 수 있습니다. 무료 Apache-2.0 클라이언트, 로컬 모델은 베타입니다.",
+    "twitterDescription": "Cindy 리뷰: Claude Code, Codex, Pi를 작업 중간에 바꾸는 무료 오픈소스 클라이언트, 로컬 모델은 베타.",
     "audience": "여러 코딩 하니스와 여러 기기를 앱 하나로 다루고 싶으며, 베타 상태의 로컬 모델도 시험해 볼 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2634,11 +3209,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Cindy는 내 컴퓨터에서 실행되며 로컬 모델도 쓸 수 있는 Apache-2.0 AI 에이전트 앱이지만, 로컬 모델 연결은 베타로 표시되어 있습니다.** 클라이언트는 무료이고, 다른 모델 사용 방법은 자신의 API 키, 지원되는 구독, Cindy의 유료 모델 서비스입니다. 이 리뷰는 웹사이트, 저장소, 정책 문서를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**README에 따르면 Cindy는 작업 도중에 Claude Code에서 Codex나 Pi로 넘길 수 있고, 다음 하니스는 지금까지의 작업 내용을 인계받아 이어갑니다.** Apache-2.0 에이전트 앱으로 내 컴퓨터에서 실행되며, 클라이언트는 무료이고 로컬 모델 연결은 베타입니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Cindy는 로컬 모델을 실행할 수 있나요?",
-        "answer": "실행할 수 있습니다. README는 Cindy가 Ollama나 llama.cpp를 설정하거나 LM Studio를 사용할 수 있다고 하며, 웹사이트는 로컬 모델 연결을 베타로 표시하고 결과는 모델, 하드웨어, 런타임에 따라 달라진다고 밝힙니다.",
+        "question": "Cindy를 써볼 이유는?",
+        "answer": "README에 따르면 진행 중인 작업을 처음부터 다시 하지 않고 Claude Code, Codex, Pi 사이에서 전환할 수 있습니다. 로컬 모델도 쓸 수 있으며 웹사이트는 이를 베타로 표시합니다.",
         "bullets": [
           "macOS, Windows, Linux용 무료 Apache-2.0 클라이언트이며 iOS·Android 보조 앱이 있습니다.",
           "Claude Code, Codex, Pi가 포함되어 있고 작업을 하나에서 다른 하니스로 넘길 수 있습니다.",
@@ -2665,8 +3240,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Cindy 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "모델과 로컬 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2712,8 +3303,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "인계: 작업을 한 하니스에서 다른 하니스로 옮길 수 있고, 다음 하니스는 지금까지 작업의 인계 내용을 받습니다.",
           "휴대폰: iOS·Android 앱에서 작업을 이어가고 컴퓨터로 연결되는 내장 원격 데스크톱을 쓸 수 있습니다.",
           "코드 너머: 브라우저·데스크톱 제어, Office 파일, 자동화, Slack·Telegram·WeChat 같은 채팅 채널을 지원합니다.",
-          "버전 0.1.200은 2026년 12월 22일에 출시되었고, 베타 빌드는 거의 매일 이어집니다.",
+          "버전 0.1.218은 2026년 12월 31일에 출시되었고, 베타 빌드는 거의 매일 이어집니다.",
           "기억, Skills, SkillHub 플러그인, MCP로 기능을 확장합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Cindy를 직접 테스트하지 않았습니다. 이 리뷰는 웹사이트, 저장소, 문서, 개인정보 처리방침을 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2748,7 +3345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[Cindy 개인정보 처리방침](https://cindy.app/privacy/index.html)"
           }
         ],
-        "note": "다운로드 페이지에는 macOS 13 이상(Apple silicon과 Intel), Windows 10 이상(x64), Linux(x64와 ARM64)가 표시됩니다. 0.1.200 릴리스에는 `.dmg`, `.exe`, `.deb` 파일이 들어 있습니다. iOS 클라이언트는 TestFlight로, Android 클라이언트는 APK로 제공됩니다. Global 에디션과 China 에디션이 있으며 계정은 서로 별개입니다. 고정된 하드웨어 최소 사양은 찾지 못했고, 로컬 모델은 사용하는 기기에 따라 달라집니다."
+        "note": "다운로드 페이지에는 macOS 13 이상(Apple silicon과 Intel), Windows 10 이상(x64), Linux(x64와 ARM64)가 표시됩니다. 0.1.218 릴리스에는 `.dmg`, `.exe`, `.deb` 파일이 들어 있습니다. iOS 클라이언트는 TestFlight로, Android 클라이언트는 APK로 제공됩니다. Global 에디션과 China 에디션이 있으며 계정은 서로 별개입니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2760,11 +3357,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Cindy": "0.1.200"
+            "Cindy": "0.1.218"
           },
           {
             "항목": "최근 업데이트",
-            "Cindy": "2026년 12월 23일"
+            "Cindy": "2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2797,6 +3394,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "작업은 WeChat, Feishu/Lark, DingTalk, WeCom, Slack, Telegram, Discord에서 받을 수 있습니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cindy 설정 방법",
+        "content": [
+          "**다음 단계는 다운로드 페이지, README, 문서를 따른 것입니다.**"
+        ],
+        "numberedItems": [
+          "[cindy.app/download](https://cindy.app/download)에서 내 운영체제용 설치 파일을 받습니다.",
+          "Cindy를 열고 로그인하거나, Skip Sign-In을 선택해 계정 없이 로컬 에이전트를 실행합니다.",
+          "로컬 모델을 쓰려면 Ollama나 llama.cpp를 설정하거나, LM Studio를 실행해 모델을 불러옵니다.",
+          "`Settings > Model Providers`를 열어 감지된 서비스를 선택하거나, 엔드포인트와 모델 ID로 직접 연결을 추가합니다.",
+          "작업을 만들고 하니스와 모델을 고른 뒤 할 일을 설명합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구사항",
+        "content": [
+          "**프로젝트가 밝힌 시스템 요구사항입니다.**"
+        ],
+        "items": [
+          "**Mac:** macOS 13 이상, Apple silicon 또는 Intel.",
+          "**Windows:** Windows 10 이상, x64.",
+          "**Linux:** x64 또는 ARM64. Ubuntu 22.04와 24.04는 공식 `.deb` 패키지를 사용합니다.",
+          "**로컬 모델:** 웹사이트에 따르면 결과는 모델, 하드웨어, 런타임에 따라 달라집니다."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "모델과 로컬 설정",
@@ -2826,11 +3450,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**작업 중 엔진 바꾸기.** Claude Code로 시작한 뒤 Codex나 Pi로 넘기면 다음 하니스가 작업 내용을 인계받습니다.",
+          "**병렬 코딩.** 리드 에이전트가 일을 여러 Worker에 나누고 결과를 독립 검토자에게 보냅니다.",
+          "**풀 리퀘스트 관리.** GitHub나 GitLab에서 실패한 검사를 고치고 리뷰 의견을 백그라운드에서 처리할 수 있습니다.",
+          "**채팅으로 맡기기.** Slack, Telegram, Discord에서 작업을 보내면 내 컴퓨터에서 실행되고 결과가 같은 대화로 돌아옵니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**Worker마다 별도 사본이 있다고 여기기.** 로컬 Worker는 기본적으로 리드 작업의 디렉터리를 함께 씁니다. 분리하려면 Worker별 Git worktree를 요청하세요([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**PATH에 있는 CLI를 쓴다고 생각하기.** Cindy는 자체 번들된 Claude Code, Codex, Pi를 실행하며 기존 설정은 읽어 옵니다([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**사용자 지정 릴레이 누락.** 환경 변수로 지정한 엔드포인트는 자동으로 가져오지 않으므로 `Settings → Providers`에서 가져오세요([FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md)).",
+          "**Arch 계열 Linux의 키링 잠김.** `gnome-keyring` 설치만으로는 잠금이 풀리지 않습니다([Linux 가이드](https://github.com/makecindy/cindy/blob/main/docs/linux.md))."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**Cindy는 로컬 우선을 내세우지만, 정책에 따르면 모델 제공업체, 클라우드 동기화, 원격 기기, 플러그인을 통해 데이터가 기기 밖으로 나갈 수 있습니다.** PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
+          "**Cindy는 로컬 우선을 내세우지만, 정책에 따르면 모델 제공업체, 클라우드 동기화, 원격 기기, 플러그인을 통해 데이터가 기기 밖으로 나갈 수 있습니다.**"
         ],
         "items": [
           "개인정보 처리방침에 따르면 대화 기록, 에이전트 기록, 작업 디렉터리 파일, API 키는 일반적으로 기기에 저장됩니다.",
@@ -2907,7 +3551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Cindy는 데스크톱과 휴대폰에서 Claude Code, Codex, Pi를 앱 하나로 쓰고 싶고, 베타인 로컬 모델도 시험해 볼 분에게 맞습니다.",
-          "유의할 점: 로컬 모델 연결은 베타이고, 공식 빌드는 끄지 않으면 사용 통계를 보내며, 백엔드는 저장소에 없고, PromptQuorum은 직접 테스트하지 않았습니다."
+          "유의할 점: 로컬 모델 연결은 베타이고, 공식 빌드는 끄지 않으면 사용 통계를 보내며, 백엔드는 저장소에 없습니다."
         ]
       },
       "sources": {
@@ -2918,7 +3562,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[웹사이트](https://cindy.app/) — 플랫폼, 요금 단계, 로컬 모델 베타 안내.",
           "[개인정보 처리방침](https://cindy.app/privacy/index.html) — 수집 데이터, 텔레메트리, 운영 회사.",
           "[개인정보 및 텔레메트리 문서](https://github.com/makecindy/cindy/blob/main/docs/privacy-and-telemetry.md) — 통계와 하트비트.",
-          "[Releases](https://github.com/makecindy/cindy/releases) — 버전 0.1.200과 설치 파일."
+          "[Releases](https://github.com/makecindy/cindy/releases) — 버전 0.1.218과 설치 파일.",
+          "[FAQ](https://github.com/makecindy/cindy/blob/main/docs/faq.md): 번들 하니스, Worker, 채팅 채널, 제공업체.",
+          "[Linux 가이드](https://github.com/makecindy/cindy/blob/main/docs/linux.md): 설치와 키링."
         ]
       },
       "relatedReading": {
@@ -2931,5 +3577,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

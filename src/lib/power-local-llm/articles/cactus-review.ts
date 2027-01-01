@@ -9,7 +9,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -18,16 +18,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Mobile & Edge LLMs",
     "originalSource": "https://cactuscompute.com",
     "nugget": {
-      "angle": "small on-device models and their limits",
-      "fact": "Cactus 4 centres on the maker’s own small Needle, Whistle and Mirage models (a Mac-only MLX command also runs Nemotron-H checkpoints); the earlier general inference SDK moved to the cactus-engine package and Needle 3 trades general chat capacity for tool calls.",
-      "sourceUrl": "https://github.com/cactus-compute/cactus",
-      "readDate": "2026-12-25"
+      "angle": "tool calls from a 35 MB model",
+      "fact": "The 35 MB needle3.cact weights and a sub-1 MB engine run tool calls constrained by a grammar from your schemas (project reference file).",
+      "sourceUrl": "https://github.com/cactus-compute/cactus/blob/main/llms.txt",
+      "readDate": "2027-01-01"
     },
-    "title": "Cactus Review: Small On-Device Models and Their Limits",
-    "seoTitle": "Cactus Review: Small On-Device Models and Their Limits",
+    "title": "Cactus Review: Local Tool Calling From a 35 MB Model",
+    "seoTitle": "Cactus Review: Tool Calling From a 35 MB Model",
     "intro": "Cactus is an open-source Python package and runtime from [Cactus Compute](https://cactuscompute.com) that runs small models for tool calling, speech recognition and image understanding on your own hardware. It is aimed at developers, not at people who want a chat window.",
-    "metaDescription": "Cactus runs small tool-calling, speech and vision models on your device. Check the language limits, default telemetry and cloud training terms first.",
-    "twitterDescription": "Cactus review: tiny on-device models for tool calls, speech and vision, with real limits to check before you build on it.",
+    "metaDescription": "Cactus runs tool calling from a 35 MB model on your device, plus speech and vision. Setup, requirements, telemetry, limits and alternatives.",
+    "twitterDescription": "Cactus review: local tool calling from a 35 MB model, plus speech and vision, from one pip package.",
     "audience": "Developers who want to know what the current Cactus package runs locally, which limits apply and what the hosted fine-tuning service does with uploaded data.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -52,16 +52,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus is a free, Apache 2.0 toolkit for developers who want function calling, transcription or image description to run on the device itself.** **It is built around the maker’s own very small models, so it is not a way to chat with any large model you like.**",
+    "leadAnswerBlock": "**Cactus runs local tool calling from a 35 MB model: Needle 3 turns a typed or spoken request into a call that matches your function’s schema, according to the project.** It is a free, Apache 2.0 toolkit for developers, built around the maker’s own small models rather than open chat.",
     "quickAnswerTop": {
       "en": {
-        "question": "Is Cactus a local chatbot like Ollama?",
-        "answer": "No. The current package runs Needle 3 for tool calls and extraction, Whistle for speech and Mirage for images. Cactus Compute says Needle gives up general chat capacity to do tool calls well. The exception is a Mac-only command, `cactus-mlx`, for Nemotron-H checkpoints.",
+        "question": "Why try Cactus?",
+        "answer": "You get tool calling, speech to text and image description on your own hardware from one pip package. The project says the Needle 3 weights are 35 MB and a grammar built from your schemas keeps every call well-formed.",
         "bullets": [
           "Installed with pip and used from Python or a command line.",
           "Runs on Mac, Linux, Windows, phones and small boards.",
           "No desktop or mobile chat app is included.",
-          "Version 4.4.1 was published on December 23, 2026."
+          "Version 4.4.3 was published on December 31, 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -88,8 +88,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "How to Set Up Cactus",
+        "anchor": "setup"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features Stated by the Project",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -100,7 +116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "Limits and What We Could Not Verify",
+        "label": "Limits",
         "anchor": "who-should-not-use"
       },
       {
@@ -140,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 4.4.1 reached PyPI on December 23, 2026, so no stale-project warning applies.",
+          "Maintenance: version 4.4.3 reached PyPI on December 31, 2026.",
           "Models: Needle 3 (tool calls, extraction, embeddings), Whistle (speech) and Mirage (images).",
           "Licence: Apache 2.0, including the prebuilt runtime binaries.",
           "Company: Cactus Compute, Inc., a Delaware corporation in the United States."
@@ -148,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "This review rests on the project’s README, reference file, PyPI listing and website, read on December 25, 2026. PromptQuorum has not installed, run or benchmarked Cactus."
+            "text": "PromptQuorum has not hands-on tested Cactus. This review rests on the project’s README, reference file, PyPI listing and website."
           }
         ]
       },
@@ -249,11 +265,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The MLX command currently supports Nemotron-H CQ checkpoints only, according to the README."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Cactus",
+        "content": [
+          "**Five steps from pip to a first tool call.**"
+        ],
+        "numberedItems": [
+          "Install Python 3.9 or later.",
+          "Run `pip install -U cactus-compute`.",
+          "Write a Python function and mark it with `@cactus.tool`.",
+          "Create `cactus.Cactus(tools=[...])` and call `run()`; the first use downloads and caches the engine and weights.",
+          "For a machine without network, run `cactus fetch` in advance and follow the device guide."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Model",
+          "Job",
+          "Note"
+        ],
+        "rows": [
+          {
+            "Model": "Needle 3",
+            "Job": "Tool calls and extraction",
+            "Note": "29-121M parameters; 35 MB weights"
+          },
+          {
+            "Model": "Whistle",
+            "Job": "Speech to text",
+            "Note": "Seven European languages"
+          },
+          {
+            "Model": "Mirage",
+            "Job": "Image description",
+            "Note": "Text reader: Latin script"
+          },
+          {
+            "Model": "Nemotron-H CQ",
+            "Job": "Chat via `cactus-mlx`",
+            "Note": "Apple silicon only"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Stated by the Project",
         "content": [
-          "**These points come from the README and the reference file; none has been tested here.**"
+          "**These points come from the README and the reference file.**"
         ],
         "items": [
           "**Tool calling.** Python functions, Pydantic models or JSON schemas become tools, and the output is constrained to the schema.",
@@ -262,6 +323,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Vision.** Mirage describes images and returns structured data.",
           "**Local fine-tuning.** LoRA training and export for Needle, Whistle and Mirage with the training extra.",
           "**Local API.** `cactus-mlx server` offers an OpenAI-compatible endpoint on Apple silicon."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Device control:** one shipped environment is `smart_home`; run `python -m cactus.environments.smart_home`.",
+          "**Data from text:** turn an invoice line into typed fields.",
+          "**Speech:** `cactus.transcribe(\"clip.wav\")` with a 16 kHz WAV file, optionally with favoured keywords.",
+          "**Try it in a browser:** `cactus playground` serves a local page at 127.0.0.1:7860."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting a chat answer.** Unsupported input returns an empty list of calls, so handle that case.",
+          "**Executing before checking.** Use `complete()` instead of `run()` to inspect proposed calls.",
+          "**Swapping tools mid-session.** One session has one toolset; make a new `Cactus(...)` for new tools.",
+          "**Passing a `.safetensors` file as `weights`.** It expects a `.cact` archive.",
+          "**Windows Smart App Control.** A user reports that it blocked the unsigned engine ([issue 181](https://github.com/cactus-compute/cactus/issues/181), open); the maintainer points to WSL2."
         ]
       },
       "privacy": {
@@ -274,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are the company’s own statements, not audit results. PromptQuorum has not inspected the network traffic."
+            "text": "These are the company’s own statements, not audit results."
           }
         ]
       },
@@ -289,11 +371,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Limits and What We Could Not Verify",
+        "title": "Limits",
         "items": [
           "**Not for open chat.** Pick a general runtime if you want long conversations or writing help.",
           "**Not for other scripts in images.** Japanese, Chinese, Korean or Arabic text in pictures is outside the documented reader.",
-          "**Speed and accuracy.** The company publishes its own comparisons; PromptQuorum has not reproduced them.",
           "**Plan prices.** The fine-tuning plans show prices on the billing page after sign-in, so they are not listed here."
         ]
       },
@@ -327,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Single-binary local API server for larger models"
           }
         ],
-        "note": "Platforms and licences follow each project’s own review on this site; none was tested against Cactus."
+        "note": "Platforms and licences follow each project’s own review on this site."
       },
       "faq": {
         "id": "faq",
@@ -361,9 +442,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[Cactus repository](https://github.com/cactus-compute/cactus): README, reference file and licence, read December 25, 2026.",
-          "[cactus-compute on PyPI](https://pypi.org/project/cactus-compute/): version 4.4.1 and release date.",
+          "[cactus-compute on PyPI](https://pypi.org/project/cactus-compute/): version 4.4.3 and release date, read 1 January 2027.",
           "[Python API documentation](https://cactuscompute.com/blog/needle-python-docs) and [device guide](https://cactuscompute.com/blog/needle-supported-devices).",
-          "[Privacy Policy](https://cactuscompute.com/privacy) and [Terms of Service](https://cactuscompute.com/terms) of the hosted platform."
+          "[Privacy Policy](https://cactuscompute.com/privacy) and [Terms of Service](https://cactuscompute.com/terms) of the hosted platform.",
+          "[Cactus reference file](https://github.com/cactus-compute/cactus/blob/main/llms.txt): model size, API, limits and fine-tuning, read 1 January 2027."
         ]
       },
       "relatedReading": {
@@ -380,8 +462,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Cactus Review: Small On-Device Models and Their Limits",
-      "description": "Cactus runs small tool-calling, speech and vision models on your device. Check the language limits, default telemetry and cloud training terms first.",
+      "headline": "Cactus Review: Local Tool Calling From a 35 MB Model",
+      "description": "Cactus runs tool calling from a 35 MB model on your device, plus speech and vision. Setup, requirements, telemetry, limits and alternatives.",
       "url": "https://www.promptquorum.com/power-local-llm/cactus-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -446,18 +528,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Cactus Review: kleine lokale Modelle und ihre Grenzen",
-    "seoTitle": "Cactus Review: kleine lokale Modelle und ihre Grenzen",
+    "title": "Cactus Test: Lokale Funktionsaufrufe mit 35-MB-Modell",
+    "seoTitle": "Cactus Test: Funktionsaufrufe mit 35-MB-Modell",
     "intro": "Cactus ist ein quelloffenes Python-Paket mit Laufzeitumgebung von [Cactus Compute](https://cactuscompute.com), das kleine Modelle für Funktionsaufrufe, Spracherkennung und Bildverständnis auf Ihrer eigenen Hardware ausführt. Es richtet sich an Entwickler, nicht an Menschen, die ein Chatfenster suchen.",
-    "metaDescription": "Cactus führt kleine Modelle für Funktionsaufrufe, Sprache und Bilder lokal aus. Prüfen Sie zuerst Sprachgrenzen, Telemetrie und Cloud-Bedingungen.",
-    "twitterDescription": "Cactus-Check: winzige Modelle auf dem Gerät für Funktionsaufrufe, Sprache und Bilder, mit Grenzen, die Sie vorher kennen sollten.",
+    "metaDescription": "Cactus führt Funktionsaufrufe mit einem 35-MB-Modell auf Ihrem Gerät aus, dazu Sprache und Bilder. Einrichtung, Anforderungen, Telemetrie und Alternativen.",
+    "twitterDescription": "Cactus im Test: lokale Funktionsaufrufe mit einem 35-MB-Modell, dazu Sprache und Bilder.",
     "audience": "Entwickler, die wissen wollen, was das aktuelle Cactus-Paket lokal ausführt, welche Grenzen gelten und was der gehostete Feinabstimmungsdienst mit hochgeladenen Daten macht.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -482,16 +564,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus ist ein kostenloses Werkzeugpaket unter Apache 2.0 für Entwickler, bei denen Funktionsaufrufe, Transkription oder Bildbeschreibung auf dem Gerät selbst laufen sollen.** **Es baut auf den sehr kleinen Modellen des Anbieters auf und ist daher kein Weg, mit beliebigen großen Modellen zu chatten.**",
+    "leadAnswerBlock": "**Cactus erledigt Funktionsaufrufe lokal mit einem 35-MB-Modell: Needle 3 macht aus einer getippten oder gesprochenen Anfrage laut Projekt einen Aufruf, der zum Schema Ihrer Funktion passt.** Es ist ein kostenloses Toolkit unter Apache 2.0 für Entwickler, gebaut um die eigenen kleinen Modelle des Herstellers statt um offenen Chat.",
     "quickAnswerTop": {
       "de": {
-        "question": "Ist Cactus ein lokaler Chatbot wie Ollama?",
-        "answer": "Nein. Das aktuelle Paket führt Needle 3 für Funktionsaufrufe und Datenextraktion, Whistle für Sprache und Mirage für Bilder aus. Cactus Compute schreibt, Needle verzichte auf allgemeine Chatfähigkeit, um Funktionsaufrufe gut zu beherrschen. Eine Ausnahme ist der Befehl `cactus-mlx` für Nemotron-H-Checkpoints, nur auf dem Mac.",
+        "question": "Warum Cactus ausprobieren?",
+        "answer": "Ein einziges pip-Paket liefert Funktionsaufrufe, Spracherkennung und Bildbeschreibung auf eigener Hardware. Laut Projekt sind die Gewichte von Needle 3 35 MB groß, und eine Grammatik aus Ihren Schemas hält jeden Aufruf wohlgeformt.",
         "bullets": [
           "Installation per pip, Nutzung aus Python oder der Kommandozeile.",
           "Läuft auf Mac, Linux, Windows, Smartphones und kleinen Platinen.",
           "Eine Desktop- oder Mobil-Chat-App ist nicht enthalten.",
-          "Version 4.4.1 wurde am 23. Dezember 2026 veröffentlicht."
+          "Version 4.4.3 wurde am 31. Dezember 2026 veröffentlicht."
         ],
         "updatedDate": "2026-12"
       }
@@ -518,8 +600,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Cactus einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Unterstützte lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Vom Projekt genannte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -530,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "Grenzen und Ungeprüftes",
+        "label": "Grenzen",
         "anchor": "who-should-not-use"
       },
       {
@@ -570,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 4.4.1 erschien am 23. Dezember 2026 auf PyPI, ein Warnhinweis für veraltete Projekte entfällt daher.",
+          "Pflege: Version 4.4.3 erschien am 31. Dezember 2026 auf PyPI.",
           "Modelle: Needle 3 (Funktionsaufrufe, Extraktion, Embeddings), Whistle (Sprache) und Mirage (Bilder).",
           "Lizenz: Apache 2.0, auch für die vorkompilierten Laufzeit-Binärdateien.",
           "Unternehmen: Cactus Compute, Inc., eine Gesellschaft nach dem Recht von Delaware in den USA."
@@ -578,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Einschätzung beruht auf README, Referenzdatei, PyPI-Eintrag und Website des Projekts, gelesen am 25. Dezember 2026. PromptQuorum hat Cactus weder installiert noch ausgeführt oder gemessen."
+            "text": "PromptQuorum hat Cactus nicht selbst getestet. Dieser Test stützt sich auf README, Referenzdatei, PyPI-Eintrag und Website des Projekts."
           }
         ]
       },
@@ -679,11 +777,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Der MLX-Befehl unterstützt laut README derzeit nur Nemotron-H-CQ-Checkpoints."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cactus einrichten",
+        "content": [
+          "**In fünf Schritten von pip zum ersten Funktionsaufruf.**"
+        ],
+        "numberedItems": [
+          "Python 3.9 oder neuer installieren.",
+          "`pip install -U cactus-compute` ausführen.",
+          "Eine Python-Funktion schreiben und mit `@cactus.tool` kennzeichnen.",
+          "`cactus.Cactus(tools=[...])` erzeugen und `run()` aufrufen; beim ersten Mal werden Engine und Gewichte geladen und zwischengespeichert.",
+          "Für Rechner ohne Netz vorab `cactus fetch` ausführen und dem Geräteleitfaden folgen."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützte lokale Modelle",
+        "columns": [
+          "Modell",
+          "Aufgabe",
+          "Hinweis"
+        ],
+        "rows": [
+          {
+            "Modell": "Needle 3",
+            "Aufgabe": "Funktionsaufrufe, Extraktion",
+            "Hinweis": "29–121 Mio. Parameter; 35 MB"
+          },
+          {
+            "Modell": "Whistle",
+            "Aufgabe": "Spracherkennung",
+            "Hinweis": "Sieben europäische Sprachen"
+          },
+          {
+            "Modell": "Mirage",
+            "Aufgabe": "Bildbeschreibung",
+            "Hinweis": "Textleser: lateinische Schrift"
+          },
+          {
+            "Modell": "Nemotron-H CQ",
+            "Aufgabe": "Chat per `cactus-mlx`",
+            "Hinweis": "Nur Apple Silicon"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Vom Projekt genannte Funktionen",
         "content": [
-          "**Diese Punkte stammen aus README und Referenzdatei; geprüft haben wir keinen davon.**"
+          "**Diese Punkte stammen aus README und Referenzdatei.**"
         ],
         "items": [
           "**Funktionsaufrufe.** Python-Funktionen, Pydantic-Modelle oder JSON-Schemas werden zu Werkzeugen, und die Ausgabe ist an das Schema gebunden.",
@@ -692,6 +835,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Bildverständnis.** Mirage beschreibt Bilder und liefert strukturierte Daten.",
           "**Lokale Feinabstimmung.** LoRA-Training und Export für Needle, Whistle und Mirage mit dem Trainingspaket.",
           "**Lokale API.** `cactus-mlx server` bietet auf Apple Silicon einen OpenAI-kompatiblen Endpunkt."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Gerätesteuerung:** eine mitgelieferte Umgebung ist `smart_home`; Start mit `python -m cactus.environments.smart_home`.",
+          "**Daten aus Text:** eine Rechnungszeile in typisierte Felder umwandeln.",
+          "**Sprache:** `cactus.transcribe(\"clip.wav\")` mit 16-kHz-WAV, optional mit bevorzugten Stichwörtern.",
+          "**Im Browser ausprobieren:** `cactus playground` stellt eine lokale Seite unter 127.0.0.1:7860 bereit."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Eine Chat-Antwort erwarten.** Nicht unterstützte Eingaben liefern eine leere Aufrufliste; diesen Fall abfangen.",
+          "**Vor der Prüfung ausführen.** Mit `complete()` statt `run()` die vorgeschlagenen Aufrufe ansehen.",
+          "**Werkzeuge mitten in der Sitzung tauschen.** Eine Sitzung hat einen Werkzeugsatz; für neue Werkzeuge ein neues `Cactus(...)` anlegen.",
+          "**Eine `.safetensors`-Datei als `weights` übergeben.** Erwartet wird ein `.cact`-Archiv.",
+          "**Windows Smart App Control.** Ein Nutzer berichtet, dass sie die unsignierte Engine blockierte ([Issue 181](https://github.com/cactus-compute/cactus/issues/181), offen); der Maintainer verweist auf WSL2."
         ]
       },
       "privacy": {
@@ -704,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Angaben des Unternehmens, keine Prüfergebnisse. PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+            "text": "Das sind Angaben des Unternehmens, keine Prüfergebnisse."
           }
         ]
       },
@@ -719,11 +883,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Grenzen und Ungeprüftes",
+        "title": "Grenzen",
         "items": [
           "**Nicht für offenen Chat.** Für lange Gespräche oder Schreibhilfe eignet sich eine allgemeine Laufzeitumgebung.",
           "**Nicht für andere Schriften in Bildern.** Japanischer, chinesischer, koreanischer oder arabischer Text in Fotos liegt außerhalb der dokumentierten Erkennung.",
-          "**Tempo und Genauigkeit.** Das Unternehmen veröffentlicht eigene Vergleiche; PromptQuorum hat sie nicht nachgestellt.",
           "**Planpreise.** Die Preise der Feinabstimmung stehen erst auf der Abrechnungsseite nach der Anmeldung und fehlen hier."
         ]
       },
@@ -757,7 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wesentlicher Unterschied": "Lokaler API-Server als einzelne Datei für größere Modelle"
           }
         ],
-        "note": "Plattformen und Lizenzen folgen den jeweiligen Beiträgen auf dieser Website; keines wurde gegen Cactus getestet."
+        "note": "Plattformen und Lizenzen folgen den jeweiligen Beiträgen auf dieser Website."
       },
       "faq": {
         "id": "faq",
@@ -791,9 +954,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[Cactus-Repository](https://github.com/cactus-compute/cactus): README, Referenzdatei und Lizenz, gelesen am 25. Dezember 2026.",
-          "[cactus-compute auf PyPI](https://pypi.org/project/cactus-compute/): Version 4.4.1 und Veröffentlichungsdatum.",
+          "[cactus-compute auf PyPI](https://pypi.org/project/cactus-compute/): Version 4.4.3 und Veröffentlichungsdatum, gelesen am 1. Januar 2027.",
           "[Python-API-Dokumentation](https://cactuscompute.com/blog/needle-python-docs) und [Geräteleitfaden](https://cactuscompute.com/blog/needle-supported-devices).",
-          "[Datenschutzerklärung](https://cactuscompute.com/privacy) und [Nutzungsbedingungen](https://cactuscompute.com/terms) der gehosteten Plattform."
+          "[Datenschutzerklärung](https://cactuscompute.com/privacy) und [Nutzungsbedingungen](https://cactuscompute.com/terms) der gehosteten Plattform.",
+          "[Referenzdatei von Cactus](https://github.com/cactus-compute/cactus/blob/main/llms.txt): Modellgröße, API, Grenzen und Fine-Tuning, gelesen am 1. Januar 2027."
         ]
       },
       "relatedReading": {
@@ -808,18 +972,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Test de Cactus : petits modèles embarqués et limites",
-    "seoTitle": "Test de Cactus : petits modèles embarqués et limites",
+    "title": "Test Cactus : appels d’outils locaux avec un modèle de 35 Mo",
+    "seoTitle": "Test Cactus : appels d’outils en 35 Mo",
     "intro": "Cactus est un paquet Python open source accompagné d’un moteur d’exécution de [Cactus Compute](https://cactuscompute.com). Il fait tourner de petits modèles d’appel de fonctions, de reconnaissance vocale et d’analyse d’images sur votre propre matériel. Il vise les développeurs, pas les personnes qui cherchent une fenêtre de discussion.",
-    "metaDescription": "Cactus exécute de petits modèles d’outils, de voix et de vision sur votre appareil. Vérifiez d’abord les langues, la télémétrie et les conditions cloud.",
-    "twitterDescription": "Cactus : de très petits modèles embarqués pour les outils, la voix et la vision, avec des limites à connaître avant de développer.",
+    "metaDescription": "Cactus fait des appels d’outils avec un modèle de 35 Mo sur votre appareil, plus voix et vision. Installation, configuration, télémétrie, limites.",
+    "twitterDescription": "Test de Cactus : appels d’outils locaux avec un modèle de 35 Mo, plus voix et vision.",
     "audience": "Développeurs qui veulent savoir ce que le paquet Cactus actuel exécute en local, ses limites et ce que le service d’ajustement hébergé fait des données envoyées.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -844,16 +1008,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus est une boîte à outils gratuite sous Apache 2.0 pour les développeurs qui veulent que l’appel de fonctions, la transcription ou la description d’images restent sur l’appareil.** **Elle repose sur les très petits modèles de l’éditeur : ce n’est donc pas un moyen de discuter avec le grand modèle de votre choix.**",
+    "leadAnswerBlock": "**Cactus exécute les appels d’outils en local avec un modèle de 35 Mo : selon le projet, Needle 3 transforme une demande écrite ou parlée en un appel conforme au schéma de votre fonction.** C’est une boîte à outils gratuite sous Apache 2.0 pour les développeurs, bâtie autour des petits modèles de l’éditeur plutôt que de la discussion libre.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Cactus est-il un chatbot local comme Ollama ?",
-        "answer": "Non. Le paquet actuel exécute Needle 3 pour les appels de fonctions et l’extraction, Whistle pour la voix et Mirage pour les images. Cactus Compute indique que Needle renonce à la discussion générale pour bien appeler les outils. Exception : la commande `cactus-mlx`, réservée au Mac, pour les checkpoints Nemotron-H.",
+        "question": "Pourquoi essayer Cactus ?",
+        "answer": "Un seul paquet pip apporte appels d’outils, transcription et description d’images sur votre matériel. Selon le projet, les poids de Needle 3 pèsent 35 Mo et une grammaire tirée de vos schémas garde chaque appel bien formé.",
         "bullets": [
           "Installation avec pip, utilisation depuis Python ou en ligne de commande.",
           "Fonctionne sur Mac, Linux, Windows, téléphones et petites cartes.",
           "Aucune application de discussion n’est fournie.",
-          "La version 4.4.1 date du 23 décembre 2026."
+          "La version 4.4.3 date du 31 décembre 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -880,8 +1044,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Installer Cactus",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions annoncées par le projet",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs courantes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -892,7 +1072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "Limites et points non vérifiés",
+        "label": "Limites",
         "anchor": "who-should-not-use"
       },
       {
@@ -932,7 +1112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 4.4.1 est arrivée sur PyPI le 23 décembre 2026, aucun avertissement d’abandon ne s’applique.",
+          "Maintenance : la version 4.4.3 est arrivée sur PyPI le 31 décembre 2026.",
           "Modèles : Needle 3 (outils, extraction, embeddings), Whistle (voix) et Mirage (images).",
           "Licence : Apache 2.0, binaires précompilés compris.",
           "Entreprise : Cactus Compute, Inc., société du Delaware, aux États-Unis."
@@ -940,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Cet avis repose sur le README, le fichier de référence, la fiche PyPI et le site du projet, lus le 25 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré Cactus."
+            "text": "PromptQuorum n’a pas testé Cactus en pratique. Cet avis s’appuie sur le README, le fichier de référence, la fiche PyPI et le site du projet."
           }
         ]
       },
@@ -1041,11 +1221,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Selon le README, la commande MLX ne prend pour l’instant en charge que les checkpoints Nemotron-H CQ."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Cactus",
+        "content": [
+          "**Cinq étapes, de pip au premier appel d’outil.**"
+        ],
+        "numberedItems": [
+          "Installez Python 3.9 ou plus récent.",
+          "Lancez `pip install -U cactus-compute`.",
+          "Écrivez une fonction Python et marquez-la avec `@cactus.tool`.",
+          "Créez `cactus.Cactus(tools=[...])` et appelez `run()` ; au premier usage, le moteur et les poids sont téléchargés et mis en cache.",
+          "Pour une machine sans réseau, lancez `cactus fetch` à l’avance et suivez le guide des appareils."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "columns": [
+          "Modèle",
+          "Rôle",
+          "Remarque"
+        ],
+        "rows": [
+          {
+            "Modèle": "Needle 3",
+            "Rôle": "Appels d’outils, extraction",
+            "Remarque": "29 à 121 M de paramètres ; 35 Mo"
+          },
+          {
+            "Modèle": "Whistle",
+            "Rôle": "Transcription",
+            "Remarque": "Sept langues européennes"
+          },
+          {
+            "Modèle": "Mirage",
+            "Rôle": "Description d’images",
+            "Remarque": "Lecture : alphabet latin"
+          },
+          {
+            "Modèle": "Nemotron-H CQ",
+            "Rôle": "Chat via `cactus-mlx`",
+            "Remarque": "Apple silicon uniquement"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions annoncées par le projet",
         "content": [
-          "**Ces points viennent du README et du fichier de référence ; aucun n’a été testé ici.**"
+          "**Ces points viennent du README et du fichier de référence.**"
         ],
         "items": [
           "**Appel de fonctions.** Fonctions Python, modèles Pydantic ou schémas JSON deviennent des outils, et la sortie respecte le schéma.",
@@ -1054,6 +1279,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Vision.** Mirage décrit les images et renvoie des données structurées.",
           "**Ajustement local.** Entraînement LoRA et export pour Needle, Whistle et Mirage avec l’option d’entraînement.",
           "**API locale.** `cactus-mlx server` propose un point d’accès compatible OpenAI sur Apple Silicon."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Commande d’appareils :** un environnement fourni s’appelle `smart_home` ; lancez `python -m cactus.environments.smart_home`.",
+          "**Données tirées d’un texte :** transformez une ligne de facture en champs typés.",
+          "**Voix :** `cactus.transcribe(\"clip.wav\")` avec un WAV à 16 kHz, avec des mots-clés privilégiés si besoin.",
+          "**Essai dans le navigateur :** `cactus playground` sert une page locale sur 127.0.0.1:7860."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs courantes",
+        "items": [
+          "**Attendre une réponse de chat.** Une entrée non prise en charge renvoie une liste d’appels vide : prévoyez ce cas.",
+          "**Exécuter avant de vérifier.** Utilisez `complete()` au lieu de `run()` pour examiner les appels proposés.",
+          "**Changer d’outils en pleine session.** Une session a un seul jeu d’outils ; créez un nouveau `Cactus(...)`.",
+          "**Passer un fichier `.safetensors` comme `weights`.** Une archive `.cact` est attendue.",
+          "**Windows Smart App Control.** Un utilisateur signale qu’il a bloqué le moteur non signé ([issue 181](https://github.com/cactus-compute/cactus/issues/181), ouverte) ; le mainteneur renvoie vers WSL2."
         ]
       },
       "privacy": {
@@ -1066,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce sont les déclarations de l’entreprise, pas un audit. PromptQuorum n’a pas inspecté le trafic réseau."
+            "text": "Ce sont les déclarations de l’entreprise, pas un audit."
           }
         ]
       },
@@ -1081,11 +1327,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Limites et points non vérifiés",
+        "title": "Limites",
         "items": [
           "**Pas pour la discussion libre.** Pour converser longuement ou rédiger, prenez un moteur généraliste.",
           "**Pas pour d’autres écritures dans les images.** Le japonais, le chinois, le coréen ou l’arabe sur une photo sortent du périmètre documenté.",
-          "**Vitesse et précision.** L’entreprise publie ses propres comparaisons ; PromptQuorum ne les a pas reproduites.",
           "**Tarifs des abonnements.** Ils s’affichent sur la page de facturation après connexion et ne figurent donc pas ici."
         ]
       },
@@ -1119,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Serveur d’API local en un seul binaire pour de plus gros modèles"
           }
         ],
-        "note": "Plateformes et licences reprennent les articles de ce site ; aucun n’a été comparé à Cactus par un test."
+        "note": "Plateformes et licences reprennent les articles de ce site."
       },
       "faq": {
         "id": "faq",
@@ -1153,9 +1398,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[Dépôt Cactus](https://github.com/cactus-compute/cactus) : README, fichier de référence et licence, lus le 25 décembre 2026.",
-          "[cactus-compute sur PyPI](https://pypi.org/project/cactus-compute/) : version 4.4.1 et date de publication.",
+          "[cactus-compute sur PyPI](https://pypi.org/project/cactus-compute/) : version 4.4.3 et date de publication, lues le 1er janvier 2027.",
           "[Documentation de l’API Python](https://cactuscompute.com/blog/needle-python-docs) et [guide des appareils](https://cactuscompute.com/blog/needle-supported-devices).",
-          "[Politique de confidentialité](https://cactuscompute.com/privacy) et [conditions de service](https://cactuscompute.com/terms) de la plateforme hébergée."
+          "[Politique de confidentialité](https://cactuscompute.com/privacy) et [conditions de service](https://cactuscompute.com/terms) de la plateforme hébergée.",
+          "[Fichier de référence de Cactus](https://github.com/cactus-compute/cactus/blob/main/llms.txt) : taille des modèles, API, limites et ajustement, lu le 1er janvier 2027."
         ]
       },
       "relatedReading": {
@@ -1170,18 +1416,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Análisis de Cactus: modelos pequeños y sus límites",
-    "seoTitle": "Análisis de Cactus: modelos pequeños y sus límites",
+    "title": "Cactus, reseña: llamadas a funciones locales con 35 MB",
+    "seoTitle": "Reseña de Cactus: herramientas con 35 MB",
     "intro": "Cactus es un paquete de Python de código abierto con motor de ejecución de [Cactus Compute](https://cactuscompute.com) que ejecuta modelos pequeños para llamadas a funciones, reconocimiento de voz y comprensión de imágenes en tu propio hardware. Está pensado para desarrolladores, no para quien busca una ventana de chat.",
-    "metaDescription": "Cactus ejecuta modelos pequeños de herramientas, voz y visión en tu dispositivo. Revisa antes los idiomas, la telemetría y las condiciones de la nube.",
-    "twitterDescription": "Cactus: modelos diminutos en el dispositivo para herramientas, voz y visión, con límites que conviene revisar antes de programar.",
+    "metaDescription": "Cactus llama a funciones con un modelo de 35 MB en tu dispositivo, además de voz y visión. Instalación, requisitos, telemetría, límites y alternativas.",
+    "twitterDescription": "Reseña de Cactus: llamadas a funciones locales con un modelo de 35 MB, además de voz y visión.",
     "audience": "Desarrolladores que quieren saber qué ejecuta en local el paquete Cactus actual, qué límites tiene y qué hace el servicio de ajuste alojado con los datos que se suben.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1206,16 +1452,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus es un conjunto de herramientas gratuito con licencia Apache 2.0 para desarrolladores que quieren que las llamadas a funciones, la transcripción o la descripción de imágenes ocurran en el propio dispositivo.** **Se basa en modelos muy pequeños del fabricante, así que no sirve para charlar con cualquier modelo grande.**",
+    "leadAnswerBlock": "**Cactus hace llamadas a funciones en local con un modelo de 35 MB: según el proyecto, Needle 3 convierte una petición escrita o hablada en una llamada que cumple el esquema de tu función.** Es un kit gratuito con licencia Apache 2.0 para desarrolladores, construido sobre los pequeños modelos del fabricante y no para charlar libremente.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Es Cactus un chatbot local como Ollama?",
-        "answer": "No. El paquete actual ejecuta Needle 3 para llamadas a funciones y extracción, Whistle para voz y Mirage para imágenes. Cactus Compute dice que Needle renuncia a la capacidad de chat general para llamar bien a las herramientas. La excepción es el comando `cactus-mlx`, solo para Mac, con checkpoints Nemotron-H.",
+        "question": "¿Por qué probar Cactus?",
+        "answer": "Un solo paquete pip ofrece llamadas a funciones, transcripción y descripción de imágenes en tu propio equipo. Según el proyecto, los pesos de Needle 3 ocupan 35 MB y una gramática creada a partir de tus esquemas mantiene cada llamada bien formada.",
         "bullets": [
           "Se instala con pip y se usa desde Python o la línea de comandos.",
           "Funciona en Mac, Linux, Windows, teléfonos y placas pequeñas.",
           "No incluye ninguna aplicación de chat.",
-          "La versión 4.4.1 se publicó el 23 de diciembre de 2026."
+          "La versión 4.4.3 se publicó el 31 de diciembre de 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1242,8 +1488,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Cómo instalar Cactus",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones que declara el proyecto",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1254,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "Límites y lo que no pudimos verificar",
+        "label": "Límites",
         "anchor": "who-should-not-use"
       },
       {
@@ -1294,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 4.4.1 llegó a PyPI el 23 de diciembre de 2026, así que no hay aviso de proyecto abandonado.",
+          "Mantenimiento: la versión 4.4.3 llegó a PyPI el 31 de diciembre de 2026.",
           "Modelos: Needle 3 (herramientas, extracción, embeddings), Whistle (voz) y Mirage (imágenes).",
           "Licencia: Apache 2.0, incluidos los binarios precompilados.",
           "Empresa: Cactus Compute, Inc., sociedad de Delaware, en Estados Unidos."
@@ -1302,7 +1564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Este análisis se basa en el README, el archivo de referencia, la ficha de PyPI y la web del proyecto, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido Cactus."
+            "text": "PromptQuorum no ha probado Cactus en la práctica. Esta reseña se basa en el README, el archivo de referencia, la ficha de PyPI y la web del proyecto."
           }
         ]
       },
@@ -1403,11 +1665,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Según el README, el comando MLX solo admite por ahora checkpoints Nemotron-H CQ."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Cactus",
+        "content": [
+          "**Cinco pasos desde pip hasta la primera llamada.**"
+        ],
+        "numberedItems": [
+          "Instala Python 3.9 o posterior.",
+          "Ejecuta `pip install -U cactus-compute`.",
+          "Escribe una función en Python y márcala con `@cactus.tool`.",
+          "Crea `cactus.Cactus(tools=[...])` y llama a `run()`; el primer uso descarga y guarda en caché el motor y los pesos.",
+          "Para un equipo sin red, ejecuta antes `cactus fetch` y sigue la guía de dispositivos."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "columns": [
+          "Modelo",
+          "Tarea",
+          "Nota"
+        ],
+        "rows": [
+          {
+            "Modelo": "Needle 3",
+            "Tarea": "Funciones y extracción",
+            "Nota": "29-121 M de parámetros; 35 MB"
+          },
+          {
+            "Modelo": "Whistle",
+            "Tarea": "Transcripción",
+            "Nota": "Siete idiomas europeos"
+          },
+          {
+            "Modelo": "Mirage",
+            "Tarea": "Descripción de imágenes",
+            "Nota": "Lectura: alfabeto latino"
+          },
+          {
+            "Modelo": "Nemotron-H CQ",
+            "Tarea": "Chat con `cactus-mlx`",
+            "Nota": "Solo Apple silicon"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones que declara el proyecto",
         "content": [
-          "**Estos puntos salen del README y del archivo de referencia; no hemos probado ninguno.**"
+          "**Estos puntos salen del README y del archivo de referencia.**"
         ],
         "items": [
           "**Llamadas a funciones.** Funciones de Python, modelos Pydantic o esquemas JSON se convierten en herramientas y la salida respeta el esquema.",
@@ -1416,6 +1723,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Visión.** Mirage describe imágenes y devuelve datos estructurados.",
           "**Ajuste local.** Entrenamiento LoRA y exportación para Needle, Whistle y Mirage con el extra de entrenamiento.",
           "**API local.** `cactus-mlx server` ofrece un punto de acceso compatible con OpenAI en Apple Silicon."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Control de dispositivos:** un entorno incluido es `smart_home`; ejecuta `python -m cactus.environments.smart_home`.",
+          "**Datos desde texto:** convierte una línea de factura en campos tipados.",
+          "**Voz:** `cactus.transcribe(\"clip.wav\")` con un WAV de 16 kHz, con palabras clave preferentes si quieres.",
+          "**Probar en el navegador:** `cactus playground` sirve una página local en 127.0.0.1:7860."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Esperar una respuesta de chat.** Una entrada no admitida devuelve una lista de llamadas vacía; contempla ese caso.",
+          "**Ejecutar antes de revisar.** Usa `complete()` en lugar de `run()` para ver las llamadas propuestas.",
+          "**Cambiar herramientas en mitad de la sesión.** Cada sesión tiene un conjunto; crea un nuevo `Cactus(...)`.",
+          "**Pasar un `.safetensors` como `weights`.** Se espera un archivo `.cact`.",
+          "**Windows Smart App Control.** Un usuario informa de que bloqueó el motor sin firmar ([issue 181](https://github.com/cactus-compute/cactus/issues/181), abierta); el responsable remite a WSL2."
         ]
       },
       "privacy": {
@@ -1428,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones de la empresa, no resultados de una auditoría. PromptQuorum no ha examinado el tráfico de red."
+            "text": "Son declaraciones de la empresa, no resultados de una auditoría."
           }
         ]
       },
@@ -1443,11 +1771,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Límites y lo que no pudimos verificar",
+        "title": "Límites",
         "items": [
           "**No sirve para charlar libremente.** Para conversaciones largas o redacción, elige un motor general.",
           "**No lee otras escrituras en imágenes.** El japonés, chino, coreano o árabe en una foto quedan fuera de lo documentado.",
-          "**Velocidad y precisión.** La empresa publica sus propias comparativas; PromptQuorum no las ha reproducido.",
           "**Precios de los planes.** Aparecen en la página de facturación tras iniciar sesión, por eso no figuran aquí."
         ]
       },
@@ -1481,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Servidor de API local en un solo binario para modelos mayores"
           }
         ],
-        "note": "Plataformas y licencias según los artículos de este sitio; no se ha probado ninguno frente a Cactus."
+        "note": "Plataformas y licencias según los artículos de este sitio."
       },
       "faq": {
         "id": "faq",
@@ -1515,9 +1842,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[Repositorio de Cactus](https://github.com/cactus-compute/cactus): README, archivo de referencia y licencia, leídos el 25 de diciembre de 2026.",
-          "[cactus-compute en PyPI](https://pypi.org/project/cactus-compute/): versión 4.4.1 y fecha de publicación.",
+          "[cactus-compute en PyPI](https://pypi.org/project/cactus-compute/): versión 4.4.3 y fecha de publicación, leídas el 1 de enero de 2027.",
           "[Documentación de la API de Python](https://cactuscompute.com/blog/needle-python-docs) y [guía de dispositivos](https://cactuscompute.com/blog/needle-supported-devices).",
-          "[Política de privacidad](https://cactuscompute.com/privacy) y [condiciones del servicio](https://cactuscompute.com/terms) de la plataforma alojada."
+          "[Política de privacidad](https://cactuscompute.com/privacy) y [condiciones del servicio](https://cactuscompute.com/terms) de la plataforma alojada.",
+          "[Archivo de referencia de Cactus](https://github.com/cactus-compute/cactus/blob/main/llms.txt): tamaño de modelos, API, límites y ajuste fino, leído el 1 de enero de 2027."
         ]
       },
       "relatedReading": {
@@ -1532,18 +1860,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Análise do Cactus: modelos pequenos e seus limites",
-    "seoTitle": "Análise do Cactus: modelos pequenos e seus limites",
+    "title": "Cactus, análise: chamadas de funções locais com 35 MB",
+    "seoTitle": "Análise do Cactus: ferramentas com 35 MB",
     "intro": "O Cactus é um pacote Python de código aberto com motor de execução da [Cactus Compute](https://cactuscompute.com) que roda modelos pequenos de chamada de funções, reconhecimento de voz e compreensão de imagens no seu próprio hardware. Ele é voltado a desenvolvedores, não a quem procura uma janela de chat.",
-    "metaDescription": "O Cactus roda modelos pequenos de ferramentas, voz e visão no seu aparelho. Confira antes os idiomas, a telemetria e os termos do serviço na nuvem.",
-    "twitterDescription": "Cactus: modelos minúsculos no aparelho para ferramentas, voz e visão, com limites que vale conferir antes de desenvolver.",
+    "metaDescription": "O Cactus chama funções com um modelo de 35 MB no seu aparelho, além de voz e visão. Instalação, requisitos, telemetria, limites e alternativas.",
+    "twitterDescription": "Análise do Cactus: chamadas de funções locais com um modelo de 35 MB, além de voz e visão.",
     "audience": "Desenvolvedores que querem saber o que o pacote Cactus atual roda localmente, quais limites existem e o que o serviço de ajuste hospedado faz com os dados enviados.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1568,16 +1896,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**O Cactus é um kit gratuito sob Apache 2.0 para desenvolvedores que querem que a chamada de funções, a transcrição ou a descrição de imagens aconteçam no próprio aparelho.** **Ele se baseia em modelos muito pequenos do fabricante, por isso não serve para conversar com qualquer modelo grande.**",
+    "leadAnswerBlock": "**O Cactus faz chamadas de funções localmente com um modelo de 35 MB: segundo o projeto, o Needle 3 transforma um pedido digitado ou falado em uma chamada que segue o esquema da sua função.** É um kit gratuito sob Apache 2.0 para desenvolvedores, feito em torno dos pequenos modelos do próprio fabricante, e não para conversa aberta.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Cactus é um chatbot local como o Ollama?",
-        "answer": "Não. O pacote atual roda o Needle 3 para chamadas de funções e extração, o Whistle para voz e o Mirage para imagens. A Cactus Compute diz que o Needle abre mão da conversa geral para chamar ferramentas bem. A exceção é o comando `cactus-mlx`, só para Mac, com checkpoints Nemotron-H.",
+        "question": "Por que experimentar o Cactus?",
+        "answer": "Um único pacote pip traz chamadas de funções, transcrição e descrição de imagens no seu próprio hardware. Segundo o projeto, os pesos do Needle 3 têm 35 MB e uma gramática criada a partir dos seus esquemas mantém cada chamada bem formada.",
         "bullets": [
           "Instalado com pip e usado em Python ou na linha de comando.",
           "Roda em Mac, Linux, Windows, celulares e placas pequenas.",
           "Não inclui aplicativo de chat.",
-          "A versão 4.4.1 saiu em 23 de dezembro de 2026."
+          "A versão 4.4.3 saiu em 31 de dezembro de 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1604,8 +1932,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Como instalar o Cactus",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locais compatíveis",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos declarados pelo projeto",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1616,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "Limites e o que não verificamos",
+        "label": "Limites",
         "anchor": "who-should-not-use"
       },
       {
@@ -1656,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 4.4.1 chegou ao PyPI em 23 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 4.4.3 chegou ao PyPI em 31 de dezembro de 2026.",
           "Modelos: Needle 3 (ferramentas, extração, embeddings), Whistle (voz) e Mirage (imagens).",
           "Licença: Apache 2.0, inclusive os binários pré-compilados.",
           "Empresa: Cactus Compute, Inc., sociedade de Delaware, nos Estados Unidos."
@@ -1664,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no README, no arquivo de referência, na página do PyPI e no site do projeto, lidos em 25 de dezembro de 2026. O PromptQuorum não instalou, rodou nem mediu o Cactus."
+            "text": "A PromptQuorum não testou o Cactus na prática. Esta análise se baseia no README, no arquivo de referência, na página do PyPI e no site do projeto."
           }
         ]
       },
@@ -1765,11 +2109,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Segundo o README, o comando MLX por enquanto aceita apenas checkpoints Nemotron-H CQ."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Cactus",
+        "content": [
+          "**Cinco passos do pip à primeira chamada.**"
+        ],
+        "numberedItems": [
+          "Instale o Python 3.9 ou mais recente.",
+          "Execute `pip install -U cactus-compute`.",
+          "Escreva uma função em Python e marque-a com `@cactus.tool`.",
+          "Crie `cactus.Cactus(tools=[...])` e chame `run()`; no primeiro uso, o motor e os pesos são baixados e guardados em cache.",
+          "Para uma máquina sem rede, execute `cactus fetch` antes e siga o guia de dispositivos."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais compatíveis",
+        "columns": [
+          "Modelo",
+          "Função",
+          "Observação"
+        ],
+        "rows": [
+          {
+            "Modelo": "Needle 3",
+            "Função": "Funções e extração",
+            "Observação": "29-121 M de parâmetros; 35 MB"
+          },
+          {
+            "Modelo": "Whistle",
+            "Função": "Transcrição",
+            "Observação": "Sete idiomas europeus"
+          },
+          {
+            "Modelo": "Mirage",
+            "Função": "Descrição de imagens",
+            "Observação": "Leitura: alfabeto latino"
+          },
+          {
+            "Modelo": "Nemotron-H CQ",
+            "Função": "Chat via `cactus-mlx`",
+            "Observação": "Só Apple silicon"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos declarados pelo projeto",
         "content": [
-          "**Estes pontos vêm do README e do arquivo de referência; nenhum foi testado aqui.**"
+          "**Estes pontos vêm do README e do arquivo de referência.**"
         ],
         "items": [
           "**Chamada de funções.** Funções Python, modelos Pydantic ou esquemas JSON viram ferramentas, e a saída segue o esquema.",
@@ -1778,6 +2167,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Visão.** O Mirage descreve imagens e devolve dados estruturados.",
           "**Ajuste local.** Treino LoRA e exportação de Needle, Whistle e Mirage com o extra de treino.",
           "**API local.** O `cactus-mlx server` oferece um endpoint compatível com OpenAI no Apple Silicon."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Controle de dispositivos:** um ambiente incluído é o `smart_home`; rode `python -m cactus.environments.smart_home`.",
+          "**Dados de texto:** transforme uma linha de nota fiscal em campos tipados.",
+          "**Voz:** `cactus.transcribe(\"clip.wav\")` com WAV de 16 kHz, com palavras-chave preferidas se quiser.",
+          "**Teste no navegador:** `cactus playground` abre uma página local em 127.0.0.1:7860."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar uma resposta de chat.** Uma entrada não suportada devolve uma lista de chamadas vazia; trate esse caso.",
+          "**Executar antes de conferir.** Use `complete()` em vez de `run()` para ver as chamadas propostas.",
+          "**Trocar ferramentas no meio da sessão.** Cada sessão tem um conjunto; crie um novo `Cactus(...)`.",
+          "**Passar um `.safetensors` como `weights`.** Espera-se um arquivo `.cact`.",
+          "**Windows Smart App Control.** Um usuário relata que ele bloqueou o motor sem assinatura ([issue 181](https://github.com/cactus-compute/cactus/issues/181), aberta); o mantenedor indica o WSL2."
         ]
       },
       "privacy": {
@@ -1790,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações da empresa, não resultados de auditoria. O PromptQuorum não inspecionou o tráfego de rede."
+            "text": "São declarações da empresa, não resultados de auditoria."
           }
         ]
       },
@@ -1805,11 +2215,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "Limites e o que não verificamos",
+        "title": "Limites",
         "items": [
           "**Não é para conversa aberta.** Para diálogos longos ou redação, escolha um motor geral.",
           "**Não lê outros alfabetos em imagens.** Japonês, chinês, coreano ou árabe em fotos ficam fora do que está documentado.",
-          "**Velocidade e precisão.** A empresa publica as próprias comparações; o PromptQuorum não as reproduziu.",
           "**Preços dos planos.** Aparecem na página de cobrança após o login, por isso não estão aqui."
         ]
       },
@@ -1843,7 +2252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Servidor de API local em um único binário para modelos maiores"
           }
         ],
-        "note": "Plataformas e licenças seguem os artigos deste site; nenhum foi testado contra o Cactus."
+        "note": "Plataformas e licenças seguem os artigos deste site."
       },
       "faq": {
         "id": "faq",
@@ -1877,9 +2286,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[Repositório do Cactus](https://github.com/cactus-compute/cactus): README, arquivo de referência e licença, lidos em 25 de dezembro de 2026.",
-          "[cactus-compute no PyPI](https://pypi.org/project/cactus-compute/): versão 4.4.1 e data de lançamento.",
+          "[cactus-compute no PyPI](https://pypi.org/project/cactus-compute/): versão 4.4.3 e data de lançamento, lidas em 1º de janeiro de 2027.",
           "[Documentação da API Python](https://cactuscompute.com/blog/needle-python-docs) e [guia de dispositivos](https://cactuscompute.com/blog/needle-supported-devices).",
-          "[Política de privacidade](https://cactuscompute.com/privacy) e [termos de serviço](https://cactuscompute.com/terms) da plataforma hospedada."
+          "[Política de privacidade](https://cactuscompute.com/privacy) e [termos de serviço](https://cactuscompute.com/terms) da plataforma hospedada.",
+          "[Arquivo de referência do Cactus](https://github.com/cactus-compute/cactus/blob/main/llms.txt): tamanho dos modelos, API, limites e ajuste fino, lido em 1º de janeiro de 2027."
         ]
       },
       "relatedReading": {
@@ -1894,18 +2304,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Cactusレビュー：端末向け小型モデルの実力と制限",
-    "seoTitle": "Cactusレビュー：端末向け小型モデルの実力と制限",
+    "title": "Cactusレビュー：35MBモデルでローカル関数呼び出し",
+    "seoTitle": "Cactusレビュー：35MBで関数呼び出し",
     "intro": "Cactusは[Cactus Compute](https://cactuscompute.com)が公開するオープンソースのPythonパッケージと実行エンジンです。関数呼び出し、音声認識、画像理解を担う小型モデルを手元のハードウェアで動かします。チャット画面を探している人ではなく、開発者向けです。",
-    "metaDescription": "Cactusは関数呼び出し・音声・画像の小型モデルを端末上で動かすローカルAI開発基盤です。対応言語、初期設定のテレメトリ、クラウド学習の規約を導入前に確認しましょう。",
-    "twitterDescription": "Cactusレビュー：端末で動く超小型モデルと、開発前に知っておきたい言語などの制限。",
+    "metaDescription": "Cactusは35MBのモデルで関数呼び出しを端末上で実行し、音声と画像にも対応。導入手順、動作環境、テレメトリ、制限、代替を解説。",
+    "twitterDescription": "Cactusレビュー：35MBのモデルでローカル関数呼び出し。音声と画像にも対応。",
     "audience": "現在のCactusパッケージが何をローカルで実行するのか、どんな制限があるのか、ホスト型の追加学習サービスがアップロードしたデータをどう扱うのかを知りたい開発者。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1930,16 +2340,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactusは、関数呼び出し、文字起こし、画像の説明を端末内で処理したい開発者向けの、Apache 2.0の無料ツールキットです。** **提供元のごく小さなモデルを中心に作られているため、好きな大型モデルと会話する手段ではありません。**",
+    "leadAnswerBlock": "**Cactusは35MBのモデルで関数呼び出しをローカル実行します。プロジェクトによると、Needle 3は入力や音声の依頼を、あなたの関数のスキーマに合った呼び出しに変換します。** 開発者向けの無料ツールキット（Apache 2.0）で、自由な会話ではなく開発元の小型モデルを中心に作られています。",
     "quickAnswerTop": {
       "ja": {
-        "question": "CactusはOllamaのようなローカルチャットボットですか？",
-        "answer": "いいえ。現行パッケージは関数呼び出しと情報抽出にNeedle 3、音声にWhistle、画像にMirageを使います。Cactus Computeは、Needleは汎用的な会話能力を抑えて関数呼び出しを重視したと説明しています。例外は、Nemotron-HのチェックポイントをMacで動かす`cactus-mlx`コマンドです。",
+        "question": "Cactusを試す理由は？",
+        "answer": "pipのパッケージ一つで、関数呼び出し、音声認識、画像説明を自分の端末で使えます。プロジェクトによると、Needle 3の重みは35MBで、スキーマから作る文法により呼び出しは常に正しい形式になります。",
         "bullets": [
           "pipで導入し、Pythonかコマンドラインから使います。",
           "Mac、Linux、Windows、スマートフォン、小型ボードで動きます。",
           "チャット用のアプリは付属しません。",
-          "バージョン4.4.1は2026年12月23日公開です。"
+          "バージョン4.4.3は2026年12月31日公開です。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1966,8 +2376,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Cactusの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "対応するローカルモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "プロジェクトが説明する機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1978,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "制限と確認できなかった点",
+        "label": "制限",
         "anchor": "who-should-not-use"
       },
       {
@@ -2018,7 +2444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：4.4.1が2026年12月23日にPyPIで公開されており、更新停止の警告は不要です。",
+          "保守状況：4.4.3が2026年12月31日にPyPIで公開されました。",
           "モデル：Needle 3（関数呼び出し・抽出・埋め込み）、Whistle（音声）、Mirage（画像）。",
           "ライセンス：ビルド済みバイナリを含めてApache 2.0です。",
           "運営：米国デラウェア州の法人Cactus Compute, Inc.です。"
@@ -2026,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本レビューは2026年12月25日に読んだREADME、リファレンスファイル、PyPIの掲載情報、公式サイトに基づきます。PromptQuorumはCactusを導入・実行・計測していません。"
+            "text": "PromptQuorumはCactusを実際にテストしていません。このレビューはREADME、リファレンス、PyPI、公式サイトに基づきます。"
           }
         ]
       },
@@ -2127,11 +2553,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "READMEによると、MLXコマンドが対応するのは現時点でNemotron-H CQのチェックポイントのみです。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cactusの導入手順",
+        "content": [
+          "**pipから最初の関数呼び出しまで5ステップ。**"
+        ],
+        "numberedItems": [
+          "Python 3.9以降を用意します。",
+          "`pip install -U cactus-compute`を実行します。",
+          "Python関数を書き、`@cactus.tool`を付けます。",
+          "`cactus.Cactus(tools=[...])`を作り`run()`を呼びます。初回にエンジンと重みがダウンロードされ保存されます。",
+          "ネットのない端末では事前に`cactus fetch`を実行し、デバイスガイドに従います。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応するローカルモデル",
+        "columns": [
+          "モデル",
+          "役割",
+          "補足"
+        ],
+        "rows": [
+          {
+            "モデル": "Needle 3",
+            "役割": "関数呼び出し・抽出",
+            "補足": "2900万〜1.21億パラメータ、35MB"
+          },
+          {
+            "モデル": "Whistle",
+            "役割": "音声認識",
+            "補足": "欧州7言語"
+          },
+          {
+            "モデル": "Mirage",
+            "役割": "画像の説明",
+            "補足": "文字認識はラテン文字"
+          },
+          {
+            "モデル": "Nemotron-H CQ",
+            "役割": "`cactus-mlx`で対話",
+            "補足": "Apple Siliconのみ"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "プロジェクトが説明する機能",
         "content": [
-          "**以下はREADMEとリファレンスの記載で、当サイトでは試していません。**"
+          "**以下はREADMEとリファレンスの記載です。**"
         ],
         "items": [
           "**関数呼び出し。** Pythonの関数、Pydanticモデル、JSONスキーマをツールにでき、出力はスキーマに沿います。",
@@ -2140,6 +2611,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**画像理解。** Mirageが画像を説明し、構造化データを返します。",
           "**ローカル追加学習。** 学習用の追加パッケージでNeedle、Whistle、MirageのLoRA学習と書き出しができます。",
           "**ローカルAPI。** Apple Siliconでは`cactus-mlx server`がOpenAI互換の窓口を提供します。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**機器操作：** 付属環境の一つが`smart_home`です。`python -m cactus.environments.smart_home`で実行します。",
+          "**テキストからデータ：** 請求書の1行を型付きの項目に変換します。",
+          "**音声：** 16kHzのWAVを`cactus.transcribe(\"clip.wav\")`に渡します。優先語の指定も可能です。",
+          "**ブラウザーで試す：** `cactus playground`が127.0.0.1:7860にローカルページを開きます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**会話の返答を期待する。** 対応外の入力は空の呼び出しリストになるので、処理を用意します。",
+          "**確認せずに実行する。** `run()`の代わりに`complete()`で提案内容を確認します。",
+          "**セッション途中でツールを替える。** 1セッションに1組です。新しい`Cactus(...)`を作ります。",
+          "**`weights`に`.safetensors`を渡す。** 必要なのは`.cact`です。",
+          "**Windows Smart App Control。** 未署名のエンジンがブロックされたという利用者の報告があります（[issue 181](https://github.com/cactus-compute/cactus/issues/181)、未解決）。開発者はWSL2を案内しています。"
         ]
       },
       "privacy": {
@@ -2152,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "いずれも同社の説明で、監査結果ではありません。PromptQuorumは通信内容を調べていません。"
+            "text": "いずれも同社の説明で、監査結果ではありません。"
           }
         ]
       },
@@ -2167,11 +2659,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "制限と確認できなかった点",
+        "title": "制限",
         "items": [
           "**自由な会話には不向きです。** 長い対話や文章作成には汎用ランタイムを選びます。",
           "**日本語の音声や画像文字は対象外です。** 国内向け製品では、独自データでの追加学習か別の認識手段を検討してください。",
-          "**速度と精度。** 同社は独自の比較を公開していますが、当サイトでは再現していません。",
           "**プラン料金。** 追加学習の料金はログイン後の請求ページにあるため、ここには載せていません。"
         ]
       },
@@ -2205,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "単一バイナリでより大きなモデルを扱うAPIサーバー"
           }
         ],
-        "note": "対応環境とライセンスは当サイト各記事に基づきます。Cactusとの比較テストはしていません。"
+        "note": "対応環境とライセンスは当サイト各記事に基づきます。"
       },
       "faq": {
         "id": "faq",
@@ -2239,9 +2730,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[Cactusのリポジトリ](https://github.com/cactus-compute/cactus)：README、リファレンス、ライセンス（2026年12月25日確認）。",
-          "[PyPIのcactus-compute](https://pypi.org/project/cactus-compute/)：バージョン4.4.1と公開日。",
+          "[PyPIのcactus-compute](https://pypi.org/project/cactus-compute/)：バージョン4.4.3と公開日（2027年1月1日閲覧）。",
           "[Python APIドキュメント](https://cactuscompute.com/blog/needle-python-docs)と[機器向けガイド](https://cactuscompute.com/blog/needle-supported-devices)。",
-          "ホスト型サービスの[プライバシーポリシー](https://cactuscompute.com/privacy)と[利用規約](https://cactuscompute.com/terms)。"
+          "ホスト型サービスの[プライバシーポリシー](https://cactuscompute.com/privacy)と[利用規約](https://cactuscompute.com/terms)。",
+          "[Cactusのリファレンス](https://github.com/cactus-compute/cactus/blob/main/llms.txt) — モデルサイズ、API、制限、ファインチューニング（2027年1月1日閲覧）。"
         ]
       },
       "relatedReading": {
@@ -2256,18 +2748,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Cactus 评测：端侧小模型工具包及其使用限制",
-    "seoTitle": "Cactus 评测：端侧小模型工具包及其使用限制",
+    "title": "Cactus 评测：35 MB 模型实现本地函数调用",
+    "seoTitle": "Cactus 评测：35 MB 本地函数调用",
     "intro": "Cactus 是 [Cactus Compute](https://cactuscompute.com) 开源的 Python 软件包和运行引擎，在你自己的硬件上运行用于函数调用、语音识别和图像理解的小模型。它面向开发者，而不是想找聊天窗口的用户。",
-    "metaDescription": "Cactus 在设备本地运行函数调用、语音与图像小模型，是面向开发者的本地 AI 工具包。动手前请先核对支持语言、默认开启的使用统计，以及云端训练服务条款中关于数据用途的约定。",
-    "twitterDescription": "Cactus 评测：端侧超小模型，支持函数调用、语音和图像，动手前要先看清限制。",
+    "metaDescription": "Cactus 用 35 MB 模型在设备上做函数调用，并支持语音与图像。附安装步骤、系统要求、遥测、限制与替代方案。",
+    "twitterDescription": "Cactus 评测：35 MB 模型实现本地函数调用，并支持语音与图像。",
     "audience": "想了解当前 Cactus 软件包在本地运行什么、有哪些限制，以及托管微调服务如何处理上传数据的开发者。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2292,16 +2784,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus 是一套采用 Apache 2.0 许可的免费工具包，适合希望在设备上完成函数调用、转写或图像描述的开发者。** **它围绕厂商自研的超小模型构建，并不能用来和任意大模型聊天。**",
+    "leadAnswerBlock": "**Cactus 用 35 MB 的模型在本地完成函数调用：据项目介绍，Needle 3 把输入或语音请求转换成符合你函数 schema 的调用。** 它是面向开发者的免费工具包（Apache 2.0），围绕厂商自家的小模型构建，而非开放式聊天。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Cactus 是像 Ollama 那样的本地聊天机器人吗？",
-        "answer": "不是。当前软件包用 Needle 3 做函数调用和信息抽取，用 Whistle 处理语音，用 Mirage 处理图像。Cactus Compute 表示，Needle 为了做好函数调用而放弃了通用对话能力。例外是仅限 Mac 的 `cactus-mlx` 命令，可运行 Nemotron-H 检查点。",
+        "question": "为什么值得试试 Cactus？",
+        "answer": "一个 pip 包即可在自己的硬件上实现函数调用、语音转文字和图像描述。据项目介绍，Needle 3 权重为 35 MB，由 schema 生成的语法保证每次调用格式正确。",
         "bullets": [
           "用 pip 安装，在 Python 或命令行中使用。",
           "可运行于 Mac、Linux、Windows、手机和小型开发板。",
           "不附带任何聊天应用。",
-          "4.4.1 版本发布于 2026 年 12 月 23 日。"
+          "4.4.3 版本发布于 2026 年 12 月 31 日。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2328,8 +2820,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "如何安装 Cactus",
+        "anchor": "setup"
+      },
+      {
+        "label": "支持的本地模型",
+        "anchor": "local-models"
+      },
+      {
         "label": "项目声明的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2340,7 +2848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "限制与未能核实之处",
+        "label": "限制",
         "anchor": "who-should-not-use"
       },
       {
@@ -2380,7 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：4.4.1 于 2026 年 12 月 23 日发布到 PyPI，无需过期项目警告。",
+          "维护情况：4.4.3 于 2026 年 12 月 31 日发布到 PyPI。",
           "模型：Needle 3（函数调用、抽取、向量）、Whistle（语音）、Mirage（图像）。",
           "许可：Apache 2.0，包括预编译的运行时二进制文件。",
           "公司：Cactus Compute, Inc.，美国特拉华州公司。"
@@ -2388,7 +2896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "本评测依据项目的 README、参考文件、PyPI 页面和官网，阅读时间为 2026 年 12 月 25 日。PromptQuorum 未安装、运行或测试过 Cactus。"
+            "text": "PromptQuorum 未实际测试过 Cactus。本文依据项目的 README、参考文件、PyPI 页面和官网。"
           }
         ]
       },
@@ -2489,11 +2997,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "README 称，MLX 命令目前只支持 Nemotron-H CQ 检查点。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Cactus",
+        "content": [
+          "**从 pip 到第一次函数调用的五步。**"
+        ],
+        "numberedItems": [
+          "安装 Python 3.9 或更高版本。",
+          "运行 `pip install -U cactus-compute`。",
+          "编写一个 Python 函数并加上 `@cactus.tool`。",
+          "创建 `cactus.Cactus(tools=[...])` 并调用 `run()`；首次使用会下载并缓存引擎和权重。",
+          "无网络设备可提前运行 `cactus fetch`，并按设备指南操作。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "支持的本地模型",
+        "columns": [
+          "模型",
+          "用途",
+          "说明"
+        ],
+        "rows": [
+          {
+            "模型": "Needle 3",
+            "用途": "函数调用与抽取",
+            "说明": "2900 万至 1.21 亿参数；35 MB"
+          },
+          {
+            "模型": "Whistle",
+            "用途": "语音转文字",
+            "说明": "七种欧洲语言"
+          },
+          {
+            "模型": "Mirage",
+            "用途": "图像描述",
+            "说明": "文字识别限拉丁字母"
+          },
+          {
+            "模型": "Nemotron-H CQ",
+            "用途": "用 `cactus-mlx` 对话",
+            "说明": "仅限 Apple 芯片"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "项目声明的功能",
         "content": [
-          "**以下内容来自 README 和参考文件，本站均未测试。**"
+          "**以下内容来自 README 和参考文件。**"
         ],
         "items": [
           "**函数调用。** Python 函数、Pydantic 模型或 JSON Schema 可作为工具，输出受 Schema 约束。",
@@ -2502,6 +3055,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**图像理解。** Mirage 描述图片并返回结构化数据。",
           "**本地微调。** 安装训练组件后可对 Needle、Whistle、Mirage 做 LoRA 训练并导出。",
           "**本地 API。** 在 Apple Silicon 上，`cactus-mlx server` 提供兼容 OpenAI 的接口。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**设备控制：** 内置环境之一是 `smart_home`，运行 `python -m cactus.environments.smart_home`。",
+          "**从文本提取数据：** 把发票的一行转成带类型的字段。",
+          "**语音：** 将 16 kHz WAV 传给 `cactus.transcribe(\"clip.wav\")`，可指定优先关键词。",
+          "**浏览器试用：** `cactus playground` 在 127.0.0.1:7860 提供本地页面。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**期待聊天式回答。** 不支持的输入会返回空的调用列表，需要处理。",
+          "**未检查就执行。** 用 `complete()` 代替 `run()` 查看拟调用内容。",
+          "**会话中途更换工具。** 一个会话只有一套工具，新工具要新建 `Cactus(...)`。",
+          "**把 `.safetensors` 传给 `weights`。** 需要的是 `.cact` 文件。",
+          "**Windows Smart App Control。** 有用户反映它拦截了未签名的引擎（[issue 181](https://github.com/cactus-compute/cactus/issues/181)，未关闭）；维护者建议使用 WSL2。"
         ]
       },
       "privacy": {
@@ -2514,7 +3088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上是公司自己的说明，并非审计结果。PromptQuorum 未检查网络流量。"
+            "text": "以上是公司自己的说明，并非审计结果。"
           }
         ]
       },
@@ -2529,11 +3103,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "限制与未能核实之处",
+        "title": "限制",
         "items": [
           "**不适合自由对话。** 长对话或写作请选通用运行时。",
           "**中文语音和图中中文不在支持范围。** 需要自行用数据微调，或换用其他识别方案。",
-          "**速度与准确度。** 公司公布了自己的对比，本站未复现。",
           "**套餐价格。** 微调套餐价格在登录后的账单页显示，这里未列出。"
         ]
       },
@@ -2567,7 +3140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "单一二进制的本地 API 服务器，可跑更大模型"
           }
         ],
-        "note": "平台与许可取自本站各篇文章，未与 Cactus 做对比测试。"
+        "note": "平台与许可取自本站各篇文章。"
       },
       "faq": {
         "id": "faq",
@@ -2601,9 +3174,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[Cactus 仓库](https://github.com/cactus-compute/cactus)：README、参考文件与许可证，2026 年 12 月 25 日查阅。",
-          "[PyPI 上的 cactus-compute](https://pypi.org/project/cactus-compute/)：4.4.1 版本及发布日期。",
+          "[PyPI 上的 cactus-compute](https://pypi.org/project/cactus-compute/)：4.4.3 版本及发布日期，2027 年 1 月 1 日阅读。",
           "[Python API 文档](https://cactuscompute.com/blog/needle-python-docs)与[设备指南](https://cactuscompute.com/blog/needle-supported-devices)。",
-          "托管平台的[隐私政策](https://cactuscompute.com/privacy)和[服务条款](https://cactuscompute.com/terms)。"
+          "托管平台的[隐私政策](https://cactuscompute.com/privacy)和[服务条款](https://cactuscompute.com/terms)。",
+          "[Cactus 参考文件](https://github.com/cactus-compute/cactus/blob/main/llms.txt) — 模型大小、API、限制与微调，2027 年 1 月 1 日阅读。"
         ]
       },
       "relatedReading": {
@@ -2618,18 +3192,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "مراجعة Cactus: نماذج صغيرة على الجهاز وحدود استخدامها",
-    "seoTitle": "مراجعة Cactus: نماذج صغيرة على الجهاز وحدود استخدامها",
+    "title": "مراجعة Cactus: استدعاء الأدوات محلياً بنموذج 35 ميغابايت",
+    "seoTitle": "مراجعة Cactus: استدعاء الأدوات بـ35 ميغابايت",
     "intro": "Cactus حزمة Python مفتوحة المصدر مع محرك تشغيل من [Cactus Compute](https://cactuscompute.com)، تشغّل نماذج صغيرة لاستدعاء الدوال والتعرف على الكلام وفهم الصور على عتادك الخاص. وهي موجهة إلى المطورين لا إلى من يبحث عن نافذة دردشة.",
-    "metaDescription": "يشغّل Cactus نماذج صغيرة لاستدعاء الدوال والكلام والصور على جهازك. راجع حدود اللغات والقياس المفعّل افتراضيًا وشروط التدريب السحابي قبل البناء عليه.",
-    "twitterDescription": "مراجعة Cactus: نماذج صغيرة جدًا على الجهاز للدوال والكلام والصور، مع حدود ينبغي معرفتها قبل التطوير.",
+    "metaDescription": "‏Cactus يستدعي الأدوات بنموذج 35 ميغابايت على جهازك مع الصوت والرؤية. خطوات الإعداد والمتطلبات وبيانات الاستخدام والحدود والبدائل.",
+    "twitterDescription": "مراجعة Cactus: استدعاء أدوات محلي بنموذج 35 ميغابايت مع الصوت والرؤية.",
     "audience": "مطورون يريدون معرفة ما تشغّله حزمة Cactus الحالية محليًا، وما حدودها، وكيف تتعامل خدمة الضبط المستضافة مع البيانات المرفوعة.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2654,16 +3228,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus مجموعة أدوات مجانية برخصة Apache 2.0 للمطورين الذين يريدون أن يتم استدعاء الدوال أو التفريغ الصوتي أو وصف الصور على الجهاز نفسه.** **وهي مبنية على نماذج الشركة الصغيرة جدًا، لذلك ليست وسيلة للدردشة مع أي نموذج كبير.**",
+    "leadAnswerBlock": "**ينفّذ Cactus استدعاء الأدوات محلياً بنموذج حجمه 35 ميغابايت: فوفق المشروع، يحوّل Needle 3 الطلب المكتوب أو المنطوق إلى استدعاء يطابق مخطط دالتك.** وهو مجموعة أدوات مجانية برخصة Apache 2.0 للمطورين، مبنية حول نماذج الشركة الصغيرة لا حول الدردشة المفتوحة.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل Cactus روبوت دردشة محلي مثل Ollama؟",
-        "answer": "لا. تشغّل الحزمة الحالية Needle 3 لاستدعاء الدوال واستخراج البيانات، وWhistle للكلام، وMirage للصور. وتقول Cactus Compute إن Needle يتخلى عن قدرة الدردشة العامة ليتقن استدعاء الأدوات. الاستثناء هو الأمر `cactus-mlx` الخاص بـ Mac لنقاط فحص Nemotron-H.",
+        "question": "لماذا تجرّب Cactus؟",
+        "answer": "حزمة pip واحدة تمنحك استدعاء الأدوات وتحويل الكلام إلى نص ووصف الصور على جهازك. ووفق المشروع، حجم أوزان Needle 3 هو 35 ميغابايت، وقواعد مبنية من مخططاتك تبقي كل استدعاء سليم الصيغة.",
         "bullets": [
           "تُثبَّت عبر pip وتُستخدم من Python أو سطر الأوامر.",
           "تعمل على Mac وLinux وWindows والهواتف واللوحات الصغيرة.",
           "لا تتضمن تطبيق دردشة.",
-          "صدر الإصدار 4.4.1 في 23 ديسمبر 2026."
+          "صدر الإصدار 4.4.3 في 31 ديسمبر 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -2690,8 +3264,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "طريقة إعداد Cactus",
+        "anchor": "setup"
+      },
+      {
+        "label": "النماذج المحلية المدعومة",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات التي يعلنها المشروع",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2702,7 +3292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "الحدود وما لم نتمكن من التحقق منه",
+        "label": "الحدود",
         "anchor": "who-should-not-use"
       },
       {
@@ -2742,7 +3332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: وصل الإصدار 4.4.1 إلى PyPI في 23 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: وصل الإصدار 4.4.3 إلى PyPI في 31 ديسمبر 2026.",
           "النماذج: Needle 3 (الأدوات والاستخراج والتضمين) وWhistle (الكلام) وMirage (الصور).",
           "الرخصة: Apache 2.0 بما فيها ملفات التشغيل المبنية مسبقًا.",
           "الشركة: Cactus Compute, Inc.، شركة مسجلة في ولاية Delaware بالولايات المتحدة."
@@ -2750,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى ملف README وملف المرجع وصفحة PyPI وموقع المشروع، وقد قُرئت في 25 ديسمبر 2026. لم يثبّت PromptQuorum أداة Cactus ولم يشغّلها أو يقِس أداءها."
+            "text": "لم تختبر PromptQuorum أداة Cactus عملياً. تستند هذه المراجعة إلى ملف README وملف المرجع وصفحة PyPI وموقع المشروع."
           }
         ]
       },
@@ -2851,11 +3441,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "وفق README، يدعم أمر MLX حاليًا نقاط فحص Nemotron-H CQ فقط."
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد Cactus",
+        "content": [
+          "**خمس خطوات من pip إلى أول استدعاء.**"
+        ],
+        "numberedItems": [
+          "ثبّت Python 3.9 أو أحدث.",
+          "نفّذ `pip install -U cactus-compute`.",
+          "اكتب دالة Python وعلّمها بـ `@cactus.tool`.",
+          "أنشئ `cactus.Cactus(tools=[...])` واستدعِ `run()`؛ في أول استخدام يُنزَّل المحرك والأوزان ويُحفظان.",
+          "للأجهزة بلا شبكة نفّذ `cactus fetch` مسبقاً واتبع دليل الأجهزة."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية المدعومة",
+        "columns": [
+          "النموذج",
+          "المهمة",
+          "ملاحظة"
+        ],
+        "rows": [
+          {
+            "النموذج": "Needle 3",
+            "المهمة": "استدعاء الأدوات والاستخراج",
+            "ملاحظة": "29-121 مليون معامل؛ 35 ميغابايت"
+          },
+          {
+            "النموذج": "Whistle",
+            "المهمة": "تحويل الكلام إلى نص",
+            "ملاحظة": "سبع لغات أوروبية"
+          },
+          {
+            "النموذج": "Mirage",
+            "المهمة": "وصف الصور",
+            "ملاحظة": "قراءة النص: الحروف اللاتينية"
+          },
+          {
+            "النموذج": "Nemotron-H CQ",
+            "المهمة": "دردشة عبر `cactus-mlx`",
+            "ملاحظة": "على Apple Silicon فقط"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "الميزات التي يعلنها المشروع",
         "content": [
-          "**هذه النقاط من README وملف المرجع، ولم نختبر أيًا منها.**"
+          "**هذه النقاط من README وملف المرجع.**"
         ],
         "items": [
           "**استدعاء الدوال.** تتحول دوال Python ونماذج Pydantic ومخططات JSON إلى أدوات، ويلتزم الناتج بالمخطط.",
@@ -2864,6 +3499,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الرؤية.** يصف Mirage الصور ويعيد بيانات منظمة.",
           "**الضبط المحلي.** تدريب LoRA وتصدير Needle وWhistle وMirage بإضافة التدريب.",
           "**واجهة API محلية.** يوفر `cactus-mlx server` نقطة متوافقة مع OpenAI على Apple Silicon."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**التحكم بالأجهزة:** من البيئات المرفقة `smart_home`؛ شغّلها بـ `python -m cactus.environments.smart_home`.",
+          "**بيانات من النص:** حوّل سطر فاتورة إلى حقول محددة النوع.",
+          "**الصوت:** مرّر ملف WAV بتردد 16 kHz إلى `cactus.transcribe(\"clip.wav\")` مع كلمات مفضلة إن شئت.",
+          "**التجربة في المتصفح:** يقدم `cactus playground` صفحة محلية على 127.0.0.1:7860."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**انتظار رد دردشة.** المدخل غير المدعوم يعيد قائمة استدعاءات فارغة، فعالج هذه الحالة.",
+          "**التنفيذ قبل الفحص.** استخدم `complete()` بدل `run()` لمعاينة الاستدعاءات المقترحة.",
+          "**تبديل الأدوات وسط الجلسة.** للجلسة مجموعة أدوات واحدة؛ أنشئ `Cactus(...)` جديداً.",
+          "**تمرير ملف `.safetensors` إلى `weights`.** المطلوب ملف `.cact`.",
+          "**Windows Smart App Control.** أبلغ أحد المستخدمين أنه حظر المحرك غير الموقّع ([issue 181](https://github.com/cactus-compute/cactus/issues/181)، مفتوحة)؛ ويشير المشرف إلى WSL2."
         ]
       },
       "privacy": {
@@ -2876,7 +3532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه تصريحات الشركة وليست نتائج تدقيق. لم يفحص PromptQuorum حركة الشبكة."
+            "text": "هذه تصريحات الشركة وليست نتائج تدقيق."
           }
         ]
       },
@@ -2891,11 +3547,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "الحدود وما لم نتمكن من التحقق منه",
+        "title": "الحدود",
         "items": [
           "**ليس للدردشة المفتوحة.** للمحادثات الطويلة أو الكتابة اختر محركًا عامًا.",
           "**العربية خارج النطاق الموثق** في الكلام وفي النص داخل الصور؛ فكّر في الضبط ببياناتك أو أداة أخرى.",
-          "**السرعة والدقة.** تنشر الشركة مقارناتها، ولم يُعد PromptQuorum إنتاجها.",
           "**أسعار الخطط.** تظهر في صفحة الفوترة بعد تسجيل الدخول، لذلك لم نذكرها."
         ]
       },
@@ -2929,7 +3584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "خادم API محلي بملف واحد لنماذج أكبر"
           }
         ],
-        "note": "المنصات والرخص وفق مقالات هذا الموقع، ولم يُختبر أي منها مقابل Cactus."
+        "note": "المنصات والرخص وفق مقالات هذا الموقع."
       },
       "faq": {
         "id": "faq",
@@ -2963,9 +3618,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[مستودع Cactus](https://github.com/cactus-compute/cactus): ملف README وملف المرجع والرخصة، قُرئت في 25 ديسمبر 2026.",
-          "[cactus-compute على PyPI](https://pypi.org/project/cactus-compute/): الإصدار 4.4.1 وتاريخ نشره.",
+          "[cactus-compute على PyPI](https://pypi.org/project/cactus-compute/): الإصدار 4.4.3 وتاريخ نشره، قُرئ في 1 يناير 2027.",
           "[وثائق واجهة Python](https://cactuscompute.com/blog/needle-python-docs) و[دليل الأجهزة](https://cactuscompute.com/blog/needle-supported-devices).",
-          "[سياسة الخصوصية](https://cactuscompute.com/privacy) و[شروط الخدمة](https://cactuscompute.com/terms) للمنصة المستضافة."
+          "[سياسة الخصوصية](https://cactuscompute.com/privacy) و[شروط الخدمة](https://cactuscompute.com/terms) للمنصة المستضافة.",
+          "[ملف مرجع Cactus](https://github.com/cactus-compute/cactus/blob/main/llms.txt): حجم النماذج وواجهة البرمجة والحدود والضبط الدقيق، قُرئ في 1 يناير 2027."
         ]
       },
       "relatedReading": {
@@ -2980,18 +3636,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Mobile & Edge LLMs",
-    "title": "Cactus 리뷰: 기기용 소형 모델 도구와 그 한계점",
-    "seoTitle": "Cactus 리뷰: 기기용 소형 모델 도구와 그 한계점",
+    "title": "Cactus 리뷰: 35MB 모델로 하는 로컬 도구 호출",
+    "seoTitle": "Cactus 리뷰: 35MB 로컬 도구 호출",
     "intro": "Cactus는 [Cactus Compute](https://cactuscompute.com)가 공개한 오픈소스 Python 패키지와 실행 엔진입니다. 함수 호출, 음성 인식, 이미지 이해를 맡는 소형 모델을 사용자의 하드웨어에서 실행합니다. 채팅 창을 원하는 사람이 아니라 개발자를 위한 도구입니다.",
-    "metaDescription": "Cactus는 함수 호출·음성·이미지용 소형 모델을 기기에서 실행하는 로컬 AI 개발 도구입니다. 지원 언어, 기본 통계 전송, 클라우드 학습 약관을 먼저 확인하십시오.",
-    "twitterDescription": "Cactus 리뷰: 기기에서 동작하는 초소형 모델과 개발 전에 확인할 언어 등의 제한입니다.",
+    "metaDescription": "Cactus는 35MB 모델로 기기에서 도구를 호출하며 음성과 이미지도 지원합니다. 설치, 요구사항, 원격 측정, 한계, 대안을 정리했습니다.",
+    "twitterDescription": "Cactus 리뷰: 35MB 모델로 로컬 도구 호출, 음성과 이미지까지 지원.",
     "audience": "현재 Cactus 패키지가 로컬에서 무엇을 실행하는지, 어떤 제한이 있는지, 호스팅 미세 조정 서비스가 업로드한 데이터를 어떻게 다루는지 알고 싶은 개발자입니다.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -3016,16 +3672,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Raspberry Pi",
       "CPU"
     ],
-    "leadAnswerBlock": "**Cactus는 함수 호출, 받아쓰기, 이미지 설명을 기기 안에서 처리하려는 개발자를 위한 Apache 2.0 무료 도구 모음입니다.** **제공사의 아주 작은 모델을 중심으로 만들어졌으므로 원하는 대형 모델과 대화하는 수단은 아닙니다.**",
+    "leadAnswerBlock": "**Cactus는 35MB 모델로 도구 호출을 로컬에서 실행합니다. 프로젝트에 따르면 Needle 3는 입력하거나 말한 요청을 함수 스키마에 맞는 호출로 바꿉니다.** 개발자용 무료 툴킷(Apache 2.0)이며, 자유 대화가 아니라 제작사의 작은 모델을 중심으로 만들어졌습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Cactus는 Ollama 같은 로컬 챗봇입니까?",
-        "answer": "아닙니다. 현재 패키지는 함수 호출과 정보 추출에 Needle 3, 음성에 Whistle, 이미지에 Mirage를 사용합니다. Cactus Compute는 Needle이 도구 호출을 잘하기 위해 일반 대화 능력을 줄였다고 설명합니다. 예외는 Mac 전용 `cactus-mlx` 명령으로, Nemotron-H 체크포인트를 실행합니다.",
+        "question": "Cactus를 써볼 이유는?",
+        "answer": "pip 패키지 하나로 내 하드웨어에서 도구 호출, 음성 인식, 이미지 설명을 쓸 수 있습니다. 프로젝트에 따르면 Needle 3 가중치는 35MB이고, 스키마로 만든 문법이 모든 호출의 형식을 바르게 유지합니다.",
         "bullets": [
           "pip로 설치하고 Python이나 명령줄에서 사용합니다.",
           "Mac, Linux, Windows, 스마트폰, 소형 보드에서 동작합니다.",
           "채팅 앱은 제공하지 않습니다.",
-          "버전 4.4.1은 2026년 12월 23일에 공개되었습니다."
+          "버전 4.4.3은 2026년 12월 31일에 공개되었습니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -3052,8 +3708,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Cactus 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "지원하는 로컬 모델",
+        "anchor": "local-models"
+      },
+      {
         "label": "프로젝트가 밝힌 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -3064,7 +3736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "who-should-use"
       },
       {
-        "label": "한계와 확인하지 못한 점",
+        "label": "한계",
         "anchor": "who-should-not-use"
       },
       {
@@ -3104,7 +3776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 보수: 4.4.1이 2026년 12월 23일 PyPI에 올라왔으므로 방치 경고는 해당하지 않습니다.",
+          "유지 보수: 4.4.3이 2026년 12월 31일 PyPI에 올라왔습니다.",
           "모델: Needle 3(도구 호출·추출·임베딩), Whistle(음성), Mirage(이미지)입니다.",
           "라이선스: 미리 빌드한 실행 파일까지 Apache 2.0입니다.",
           "회사: 미국 델라웨어 법인 Cactus Compute, Inc.입니다."
@@ -3112,7 +3784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 12월 25일에 읽은 README, 참조 파일, PyPI 정보, 공식 사이트를 바탕으로 합니다. PromptQuorum은 Cactus를 설치·실행·측정하지 않았습니다."
+            "text": "PromptQuorum은 Cactus를 직접 테스트하지 않았습니다. 이 리뷰는 README, 참조 파일, PyPI 정보, 공식 사이트를 바탕으로 합니다."
           }
         ]
       },
@@ -3213,11 +3885,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "README에 따르면 MLX 명령은 현재 Nemotron-H CQ 체크포인트만 지원합니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cactus 설치 방법",
+        "content": [
+          "**pip부터 첫 도구 호출까지 다섯 단계.**"
+        ],
+        "numberedItems": [
+          "Python 3.9 이상을 설치합니다.",
+          "`pip install -U cactus-compute`를 실행합니다.",
+          "Python 함수를 작성하고 `@cactus.tool`을 붙입니다.",
+          "`cactus.Cactus(tools=[...])`를 만들고 `run()`을 호출합니다. 처음 쓸 때 엔진과 가중치를 내려받아 저장합니다.",
+          "네트워크가 없는 기기는 미리 `cactus fetch`를 실행하고 기기 안내서를 따릅니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "지원하는 로컬 모델",
+        "columns": [
+          "모델",
+          "역할",
+          "비고"
+        ],
+        "rows": [
+          {
+            "모델": "Needle 3",
+            "역할": "도구 호출과 추출",
+            "비고": "2,900만~1.21억 매개변수, 35MB"
+          },
+          {
+            "모델": "Whistle",
+            "역할": "음성 인식",
+            "비고": "유럽 7개 언어"
+          },
+          {
+            "모델": "Mirage",
+            "역할": "이미지 설명",
+            "비고": "글자 인식은 라틴 문자"
+          },
+          {
+            "모델": "Nemotron-H CQ",
+            "역할": "`cactus-mlx`로 대화",
+            "비고": "Apple Silicon 전용"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "프로젝트가 밝힌 기능",
         "content": [
-          "**다음 내용은 README와 참조 파일에서 가져왔으며 직접 시험하지 않았습니다.**"
+          "**다음 내용은 README와 참조 파일에서 가져왔습니다.**"
         ],
         "items": [
           "**함수 호출.** Python 함수, Pydantic 모델, JSON 스키마가 도구가 되고 출력은 스키마를 따릅니다.",
@@ -3226,6 +3943,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**이미지 이해.** Mirage가 사진을 설명하고 구조화된 데이터를 돌려줍니다.",
           "**로컬 미세 조정.** 학습 추가 패키지로 Needle, Whistle, Mirage의 LoRA 학습과 내보내기가 가능합니다.",
           "**로컬 API.** Apple Silicon에서는 `cactus-mlx server`가 OpenAI 호환 접속점을 제공합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**기기 제어:** 기본 환경 중 하나가 `smart_home`이며 `python -m cactus.environments.smart_home`으로 실행합니다.",
+          "**텍스트에서 데이터:** 청구서 한 줄을 형식이 있는 항목으로 바꿉니다.",
+          "**음성:** 16kHz WAV를 `cactus.transcribe(\"clip.wav\")`에 넘기며 우선 키워드도 지정할 수 있습니다.",
+          "**브라우저에서 시험:** `cactus playground`가 127.0.0.1:7860에 로컬 페이지를 엽니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**대화형 답변을 기대하기.** 지원하지 않는 입력은 빈 호출 목록을 반환하므로 처리해야 합니다.",
+          "**확인 없이 실행하기.** `run()` 대신 `complete()`로 제안된 호출을 살펴봅니다.",
+          "**세션 중간에 도구 바꾸기.** 세션마다 도구 묶음은 하나이며 새 도구는 새 `Cactus(...)`를 만듭니다.",
+          "**`weights`에 `.safetensors` 넘기기.** `.cact` 파일이 필요합니다.",
+          "**Windows Smart App Control.** 서명되지 않은 엔진이 차단됐다는 사용자 보고가 있습니다([issue 181](https://github.com/cactus-compute/cactus/issues/181), 미해결). 관리자는 WSL2를 안내합니다."
         ]
       },
       "privacy": {
@@ -3238,7 +3976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이는 회사의 설명이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 통신을 검사하지 않았습니다."
+            "text": "이는 회사의 설명이며 감사 결과가 아닙니다."
           }
         ]
       },
@@ -3253,11 +3991,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "whoShouldNotUse": {
         "id": "who-should-not-use",
-        "title": "한계와 확인하지 못한 점",
+        "title": "한계",
         "items": [
           "**자유로운 대화에는 맞지 않습니다.** 긴 대화나 글쓰기는 범용 런타임이 낫습니다.",
           "**한국어 음성과 이미지 속 한글은 문서상 범위 밖입니다.** 국내 서비스라면 자체 데이터 미세 조정이나 다른 인식 도구를 검토하십시오.",
-          "**속도와 정확도.** 회사가 자체 비교를 공개하지만 PromptQuorum은 재현하지 않았습니다.",
           "**요금제 가격.** 로그인 뒤 결제 페이지에 표시되므로 여기에 적지 않았습니다."
         ]
       },
@@ -3291,7 +4028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "더 큰 모델용 단일 실행 파일 API 서버"
           }
         ],
-        "note": "플랫폼과 라이선스는 이 사이트의 각 글을 따랐으며 Cactus와 비교 시험하지 않았습니다."
+        "note": "플랫폼과 라이선스는 이 사이트의 각 글을 따랐습니다."
       },
       "faq": {
         "id": "faq",
@@ -3325,9 +4062,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[Cactus 저장소](https://github.com/cactus-compute/cactus): README, 참조 파일, 라이선스(2026년 12월 25일 확인).",
-          "[PyPI의 cactus-compute](https://pypi.org/project/cactus-compute/): 버전 4.4.1과 공개일.",
+          "[PyPI의 cactus-compute](https://pypi.org/project/cactus-compute/): 버전 4.4.3과 공개일, 2027년 1월 1일 확인.",
           "[Python API 문서](https://cactuscompute.com/blog/needle-python-docs)와 [기기 안내서](https://cactuscompute.com/blog/needle-supported-devices).",
-          "호스팅 플랫폼의 [개인정보 처리방침](https://cactuscompute.com/privacy)과 [이용 약관](https://cactuscompute.com/terms)."
+          "호스팅 플랫폼의 [개인정보 처리방침](https://cactuscompute.com/privacy)과 [이용 약관](https://cactuscompute.com/terms).",
+          "[Cactus 참조 파일](https://github.com/cactus-compute/cactus/blob/main/llms.txt): 모델 크기, API, 한계, 미세 조정, 2027년 1월 1일 확인."
         ]
       },
       "relatedReading": {
@@ -3341,5 +4079,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

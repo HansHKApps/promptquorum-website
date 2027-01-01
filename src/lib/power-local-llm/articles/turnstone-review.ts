@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-en.webp",
-    "title": "Turnstone Review: Desktop AI Agents on Your Own AI Plan, with Ollama as a Local Option",
-    "seoTitle": "Turnstone Review: AI Agents on Your Plan or Ollama",
+    "title": "Turnstone Review: AI Agents With a Memory You Can Edit",
+    "seoTitle": "Turnstone Review: AI Agents, Memory You Can Edit",
     "intro": "Turnstone is a desktop app from Crow Inc. for running a team of persistent AI Agents on the AI plan, API key or Ollama models you already have. It is free to use, closed source and still below version 1.0. This review covers models, memory, pricing and privacy limits.",
-    "metaDescription": "Turnstone is a free desktop app for persistent AI Agents that runs on your own AI plan, API key or Ollama models. Platforms, pricing and privacy limits checked.",
-    "twitterDescription": "Turnstone review: desktop AI Agents on your own AI plan or Ollama, with memory stored as local files. Sources checked, not hands-on tested.",
+    "metaDescription": "Turnstone runs AI Agents with one memory you can open and edit, on your own AI plan, API key or Ollama. Setup, requirements, price and limits.",
+    "twitterDescription": "Turnstone review: AI Agents with a memory stored as files you can open and edit, on your own AI plan or Ollama.",
     "audience": "People who want AI Agents that work across their apps on a plan they already pay for, who care where the memory is stored, and who want to know what the Ollama option covers.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone is a free desktop app for running persistent AI Agents on models you bring: a ChatGPT, Claude or Gemini plan, an API key, or Ollama models on your own computer.** The app is closed source. This review is based on the vendor's own pages and changelog, not on hands-on testing.",
+    "leadAnswerBlock": "**Turnstone gives all your AI Agents one shared memory, kept as plain files on your computer that you can open and correct, according to the vendor.** It is a free desktop app for running persistent Agents on a ChatGPT, Claude or Gemini plan, an API key or Ollama models on your own computer; the app is closed source.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Turnstone run AI models on my own computer?",
-        "answer": "Only if you choose Ollama or another local endpoint. By default the Agents use your own ChatGPT, Claude or Gemini plan or an API key, so work context goes to that provider. The vendor says the memory itself is stored locally.",
+        "question": "Why try Turnstone?",
+        "answer": "You can see and fix what your Agents remember: the vendor stores the shared Brain as plain files on your computer. It also runs on the AI plan you already pay for, with Ollama as a local option.",
         "bullets": [
           "Free with your own AI plan or API key; optional Credits and Cloud cost extra.",
           "Mac and Windows apps available, Linux in beta; iPhone and Android in beta.",
-          "Latest version read: 0.92.7, released on 18 December 2026."
+          "Latest version read: 0.93.1, released on 22 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -57,6 +57,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Turnstone",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -67,6 +75,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI and Limits",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,7 +129,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Models: ChatGPT, Claude, Gemini and others through your account; Ollama and OpenAI-compatible endpoints such as LM Studio for local models, according to the vendor.",
           "Platforms: Mac and Windows available, Linux in beta, iPhone through TestFlight and Android by invitation, both in beta.",
           "Closed source: no repository was found and the terms name no licence.",
-          "Latest version read: 0.92.7, released on 18 December 2026."
+          "Latest version read: 0.93.1, released on 22 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Turnstone. This review rests on the vendor’s facts page, changelog, policies and user guide."
+          }
         ]
       },
       "getIt": {
@@ -154,6 +176,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The older address [myturnstone.ai](https://myturnstone.ai) redirects to turnstone.bot. The vendor says the app is not affiliated with the open-source project Turnstone Labs or with the aerospace company Turnstone.AI."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Turnstone",
+        "content": [
+          "**From download to a first reviewed task.**"
+        ],
+        "numberedItems": [
+          "Download the app for Mac, Windows or Linux from [turnstone.bot/download](https://turnstone.bot/download).",
+          "Connect your ChatGPT, Claude or Gemini account, add an API key, or choose Ollama for a local model.",
+          "Open or create an Agent for one topic or responsibility.",
+          "Give it context: a working folder, files, Skills or a connected app.",
+          "Describe the outcome, then check any approval request before you confirm."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The vendor states these platforms.**"
+        ],
+        "items": [
+          "**Mac:** Apple silicon and Intel builds.",
+          "**Windows:** 64-bit (x64).",
+          "**Linux:** Ubuntu 24.04 or later, x64, `.deb` package.",
+          "**Your own server (optional):** Ubuntu x86-64 with 2 CPUs and 4 GB RAM."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -164,11 +213,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "Attribute": "Released",
-            "Turnstone": "18 December 2026"
+            "Turnstone": "22 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -221,12 +270,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Ollama",
             "What the project says": "Local models on your computer, also offline",
-            "Limit": "No setup guide read"
+            "Limit": "Pick a model per Agent"
           },
           {
             "Item": "Other endpoints",
             "What the project says": "OpenAI-compatible, such as LM Studio; local CLI agents",
-            "Limit": "Not tested by PromptQuorum"
+            "Limit": "Set per Agent"
           },
           {
             "Item": "Credits",
@@ -235,11 +284,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Weekly summary:** ask for a Routine such as “Every Monday at 9 a.m., summarize last week’s customer feedback.”",
+          "**Draft without sending:** “Draft a reply to Sam about Friday’s meeting, but don’t send it.”",
+          "**Check the memory:** open Brain from the sidebar and correct what is wrong.",
+          "**Switch models:** change an Agent’s model in the middle of a chat."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Vague requests.** The [guide](https://docs.myturnstone.ai) says Agents can make changes without pausing for review, so name the limits.",
+          "**Leaving “Send without review” on.** Check it per Agent under Settings, Connected Apps.",
+          "**Assuming Routines follow chat permissions.** Routines use their own saved permissions.",
+          "**Switching the computer off.** A Routine needs Turnstone running on the computer that hosts the Agent."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The vendor says Turnstone builds its memory locally and keeps it there, while work sent to a model provider leaves the computer.** PromptQuorum read the privacy policy on 22 December 2026 and did not inspect network traffic."
+          "**The vendor says Turnstone builds its memory locally and keeps it there, while work sent to a model provider leaves the computer.**"
         ],
         "items": [
           "The home page says: \"Turnstone builds its memory locally and keeps it there. We do not hold a copy.\"",
@@ -294,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can Turnstone use local models?",
-            "a": "The facts page lists Ollama as local models that also work offline, plus OpenAI-compatible endpoints such as LM Studio. PromptQuorum read no setup guide and did not test it."
+            "a": "The facts page lists Ollama as local models that also work offline, plus OpenAI-compatible endpoints such as LM Studio."
           },
           {
             "q": "Is Turnstone open source?",
@@ -303,6 +372,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Which platforms does Turnstone run on?",
             "a": "The facts page lists Mac and Windows as available, Linux (Ubuntu 24.04 or later) as beta, the iPhone app as a TestFlight beta and the Android app as an invite-only beta. A web app is listed as coming soon."
+          },
+          {
+            "q": "How does Turnstone compare with Hermes Agent?",
+            "a": "Turnstone is a desktop app that needs no terminal, according to the vendor. [Hermes Agent](/power-local-llm/hermes-agent-review) is a self-improving personal agent with persistent memory. Turnstone also lists Hermes as a sign-in option when the Hermes command-line tool is installed."
           }
         ]
       },
@@ -311,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Turnstone suits people who want persistent AI Agents across their apps without a terminal, on an AI plan they already pay for, with Ollama as an option for local models.",
-          "The reservations: the app is closed source, most model routes send work to a cloud provider, the version is below 1.0, and PromptQuorum did not test any feature."
+          "The reservations: the app is closed source, most model routes send work to a cloud provider and the version is below 1.0."
         ]
       },
       "sources": {
@@ -319,11 +392,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — platforms, models, pricing and maker.",
-          "[Changelog](https://turnstone.bot/changelog) — version 0.92.7 and release dates.",
+          "[Changelog](https://turnstone.bot/changelog) — version 0.93.1 and release dates.",
           "[Privacy policy](https://turnstone.bot/privacy) — data handling and storage.",
           "[Terms](https://turnstone.bot/terms) — use permission and open-source components.",
           "[Home page](https://turnstone.bot) — memory statement and provider list.",
-          "[User guide](https://docs.myturnstone.ai) — Agents, Brain and permissions."
+          "[User guide](https://docs.myturnstone.ai) — Agents, Brain and permissions.",
+          "[User guide pages](https://docs.myturnstone.ai/getting-started): getting started, Brain, permissions and Routines, read 1 January 2027."
         ]
       },
       "relatedReading": {
@@ -334,9 +408,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://turnstone.bot",
+    "nugget": {
+      "angle": "a memory you can open and correct",
+      "fact": "All Agents share one memory (the Brain) stored as plain files on your computer that you can open and correct (vendor facts page).",
+      "sourceUrl": "https://turnstone.bot/facts",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -344,11 +425,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-de.webp",
-    "title": "Turnstone Test: KI-Agenten auf dem Desktop mit eigenem KI-Abo, Ollama als lokale Option",
-    "seoTitle": "Turnstone Test: KI-Agenten mit eigenem Abo oder Ollama",
+    "title": "Turnstone Test: KI-Agenten mit editierbarem Gedächtnis",
+    "seoTitle": "Turnstone Test: Agenten mit offenem Gedächtnis",
     "intro": "Turnstone ist eine Desktop-App von Crow Inc., die ein Team dauerhafter KI-Agenten mit dem KI-Abo, API-Schlüssel oder den Ollama-Modellen betreibt, die Sie schon haben. Die App ist kostenlos nutzbar, nicht quelloffen und noch unter Version 1.0. Der Test behandelt Modelle, Gedächtnis, Preise und Datenschutzgrenzen.",
-    "metaDescription": "Turnstone ist eine kostenlose Desktop-App für dauerhafte KI-Agenten mit eigenem KI-Abo, API-Schlüssel oder Ollama-Modellen. Plattformen, Preise und Datenschutz geprüft.",
-    "twitterDescription": "Turnstone im Test: Desktop-KI-Agenten mit eigenem KI-Abo oder Ollama, Gedächtnis als lokale Dateien. Quellen geprüft, nicht praktisch getestet.",
+    "metaDescription": "Turnstone betreibt KI-Agenten mit einem Gedächtnis, das Sie öffnen und bearbeiten können, mit eigenem KI-Abo, API-Schlüssel oder Ollama.",
+    "twitterDescription": "Turnstone im Test: KI-Agenten mit einem Gedächtnis aus bearbeitbaren Dateien, mit eigenem KI-Abo oder Ollama.",
     "audience": "Menschen, die KI-Agenten über ihre Apps hinweg mit einem bereits bezahlten Abo nutzen wollen, auf den Speicherort des Gedächtnisses achten und wissen möchten, was die Ollama-Option abdeckt.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -363,15 +444,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone ist eine kostenlose Desktop-App, die dauerhafte KI-Agenten mit mitgebrachten Modellen betreibt: einem ChatGPT-, Claude- oder Gemini-Abo, einem API-Schlüssel oder Ollama-Modellen auf dem eigenen Rechner.** Die App ist nicht quelloffen. Der Test beruht auf den Seiten und dem Changelog des Anbieters, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**Turnstone gibt allen Ihren KI-Agenten ein gemeinsames Gedächtnis aus einfachen Dateien auf Ihrem Rechner, die Sie laut Anbieter öffnen und korrigieren können.** Es ist eine kostenlose Desktop-App für dauerhafte Agenten mit ChatGPT-, Claude- oder Gemini-Abo, API-Schlüssel oder Ollama-Modellen auf dem eigenen Rechner; die App ist nicht quelloffen.",
     "quickAnswerTop": {
       "de": {
-        "question": "Führt Turnstone KI-Modelle auf meinem eigenen Rechner aus?",
-        "answer": "Nur wenn Sie Ollama oder einen anderen lokalen Endpunkt wählen. Standardmäßig nutzen die Agenten Ihr eigenes ChatGPT-, Claude- oder Gemini-Abo oder einen API-Schlüssel, sodass Arbeitskontext an diesen Anbieter geht. Das Gedächtnis selbst liegt laut Anbieter lokal.",
+        "question": "Warum Turnstone ausprobieren?",
+        "answer": "Sie sehen und korrigieren, was Ihre Agenten wissen: Der Anbieter speichert das gemeinsame Brain als einfache Dateien auf Ihrem Rechner. Zudem läuft die App mit Ihrem vorhandenen KI-Abo, mit Ollama als lokaler Option.",
         "bullets": [
           "Kostenlos mit eigenem KI-Abo oder API-Schlüssel; Credits und Cloud kosten extra.",
           "Apps für Mac und Windows verfügbar, Linux in der Beta; iPhone und Android in der Beta.",
-          "Gelesene aktuelle Version: 0.92.7, veröffentlicht am 18. Dezember 2026."
+          "Gelesene aktuelle Version: 0.93.1, veröffentlicht am 22. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -386,6 +467,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Turnstone einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -396,6 +485,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "KI und Grenzen",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -442,7 +539,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelle: ChatGPT, Claude, Gemini und weitere über Ihr Konto; für lokale Modelle Ollama und OpenAI-kompatible Endpunkte wie LM Studio, laut Anbieter.",
           "Plattformen: Mac und Windows verfügbar, Linux in der Beta, iPhone über TestFlight und Android auf Einladung, beide in der Beta.",
           "Nicht quelloffen: Es wurde kein Repository gefunden, und die Nutzungsbedingungen nennen keine Lizenz.",
-          "Gelesene aktuelle Version: 0.92.7, veröffentlicht am 18. Dezember 2026."
+          "Gelesene aktuelle Version: 0.93.1, veröffentlicht am 22. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Turnstone nicht selbst getestet. Dieser Test stützt sich auf Faktenseite, Changelog, Richtlinien und Handbuch des Anbieters."
+          }
         ]
       },
       "getIt": {
@@ -483,6 +586,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Die ältere Adresse [myturnstone.ai](https://myturnstone.ai) leitet auf turnstone.bot weiter. Laut Anbieter hat die App nichts mit dem Open-Source-Projekt Turnstone Labs oder dem Luftfahrtunternehmen Turnstone.AI zu tun."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Turnstone einrichten",
+        "content": [
+          "**Vom Download bis zur ersten geprüften Aufgabe.**"
+        ],
+        "numberedItems": [
+          "Die App für Mac, Windows oder Linux von [turnstone.bot/download](https://turnstone.bot/download) laden.",
+          "ChatGPT-, Claude- oder Gemini-Konto verbinden, API-Schlüssel eintragen oder Ollama für ein lokales Modell wählen.",
+          "Einen Agenten für ein Thema oder eine Aufgabe öffnen oder anlegen.",
+          "Kontext geben: Arbeitsordner, Dateien, Skills oder eine verbundene App.",
+          "Das Ergebnis beschreiben und Freigabeanfragen vor dem Bestätigen prüfen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardwareanforderungen",
+        "content": [
+          "**Diese Plattformen nennt der Anbieter.**"
+        ],
+        "items": [
+          "**Mac:** Versionen für Apple Silicon und Intel.",
+          "**Windows:** 64 Bit (x64).",
+          "**Linux:** Ubuntu 24.04 oder neuer, x64, `.deb`-Paket.",
+          "**Eigener Server (optional):** Ubuntu x86-64 mit 2 CPUs und 4 GB RAM."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -493,11 +623,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "Turnstone": "18. Dezember 2026"
+            "Turnstone": "22. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -550,12 +680,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Punkt": "Ollama",
             "Laut Projekt": "Lokale Modelle auf Ihrem Rechner, auch offline",
-            "Grenze": "Keine Einrichtungsanleitung gelesen"
+            "Grenze": "Modell je Agent wählbar"
           },
           {
             "Punkt": "Weitere Endpunkte",
             "Laut Projekt": "OpenAI-kompatibel, z. B. LM Studio; lokale CLI-Agenten",
-            "Grenze": "Von PromptQuorum nicht getestet"
+            "Grenze": "Je Agent einstellbar"
           },
           {
             "Punkt": "Credits",
@@ -564,11 +694,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Wochenüberblick:** eine Routine anfordern, etwa „Fasse jeden Montag um 9 Uhr das Kundenfeedback der letzten Woche zusammen“.",
+          "**Entwurf ohne Versand:** „Entwirf eine Antwort an Sam zum Freitagstermin, aber sende sie nicht.“",
+          "**Gedächtnis prüfen:** Brain in der Seitenleiste öffnen und Fehler korrigieren.",
+          "**Modell wechseln:** das Modell eines Agenten mitten im Chat ändern."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Vage Aufträge.** Laut [Handbuch](https://docs.myturnstone.ai) können Agenten Änderungen ohne Rückfrage vornehmen, also Grenzen benennen.",
+          "**„Ohne Prüfung senden“ eingeschaltet lassen.** Je Agent unter Einstellungen, verbundene Apps prüfen.",
+          "**Annehmen, dass Routinen den Chat-Rechten folgen.** Routinen haben eigene gespeicherte Rechte.",
+          "**Den Rechner ausschalten.** Eine Routine braucht Turnstone auf dem Rechner, der den Agenten hostet."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Anbieter baut Turnstone sein Gedächtnis lokal auf und behält es dort, während an einen Modellanbieter gesendete Arbeit den Rechner verlässt.** PromptQuorum hat die Datenschutzerklärung am 22. Dezember 2026 gelesen und den Netzwerkverkehr nicht geprüft."
+          "**Laut Anbieter baut Turnstone sein Gedächtnis lokal auf und behält es dort, während an einen Modellanbieter gesendete Arbeit den Rechner verlässt.**"
         ],
         "items": [
           "Die Startseite sagt: „Turnstone builds its memory locally and keeps it there. We do not hold a copy.“",
@@ -623,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann Turnstone lokale Modelle nutzen?",
-            "a": "Die Faktenseite nennt Ollama als lokale Modelle, die auch offline funktionieren, sowie OpenAI-kompatible Endpunkte wie LM Studio. PromptQuorum hat keine Einrichtungsanleitung gelesen und es nicht getestet."
+            "a": "Die Faktenseite nennt Ollama als lokale Modelle, die auch offline funktionieren, sowie OpenAI-kompatible Endpunkte wie LM Studio."
           },
           {
             "q": "Ist Turnstone quelloffen?",
@@ -632,6 +782,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Auf welchen Plattformen läuft Turnstone?",
             "a": "Die Faktenseite führt Mac und Windows als verfügbar, Linux (Ubuntu 24.04 oder neuer) als Beta, die iPhone-App als TestFlight-Beta und die Android-App als Beta nur auf Einladung. Eine Web-App steht als „bald verfügbar“ aufgeführt."
+          },
+          {
+            "q": "Wie schneidet Turnstone im Vergleich zu Hermes Agent ab?",
+            "a": "Turnstone ist laut Anbieter eine Desktop-App, die kein Terminal braucht. [Hermes Agent](/de/power-local-llm/hermes-agent-review) ist ein sich selbst verbessernder persönlicher Agent mit dauerhaftem Gedächtnis. Turnstone führt Hermes zudem als Anmeldeoption, wenn das Hermes-Kommandozeilenwerkzeug installiert ist."
           }
         ]
       },
@@ -640,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Turnstone passt zu Menschen, die dauerhafte KI-Agenten über ihre Apps hinweg ohne Terminal nutzen wollen, mit einem bereits bezahlten KI-Abo und Ollama als Option für lokale Modelle.",
-          "Die Vorbehalte: Die App ist nicht quelloffen, die meisten Modellwege senden Arbeit an einen Cloud-Anbieter, die Version liegt unter 1.0, und PromptQuorum hat keine Funktion getestet."
+          "Die Vorbehalte: Die App ist nicht quelloffen, die meisten Modellwege senden Arbeit an einen Cloud-Anbieter und die Version liegt unter 1.0."
         ]
       },
       "sources": {
@@ -648,11 +802,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — Plattformen, Modelle, Preise und Hersteller.",
-          "[Changelog](https://turnstone.bot/changelog) — Version 0.92.7 und Veröffentlichungsdaten.",
+          "[Changelog](https://turnstone.bot/changelog) — Version 0.93.1 und Veröffentlichungsdaten.",
           "[Datenschutzerklärung](https://turnstone.bot/privacy) — Datenverarbeitung und Speicherung.",
           "[Nutzungsbedingungen](https://turnstone.bot/terms) — Nutzungserlaubnis und Open-Source-Komponenten.",
           "[Startseite](https://turnstone.bot) — Aussage zum Gedächtnis und Anbieterliste.",
-          "[Benutzerhandbuch](https://docs.myturnstone.ai) — Agenten, Brain und Berechtigungen."
+          "[Benutzerhandbuch](https://docs.myturnstone.ai) — Agenten, Brain und Berechtigungen.",
+          "[Seiten des Handbuchs](https://docs.myturnstone.ai/getting-started): Einstieg, Brain, Rechte und Routinen, gelesen am 1. Januar 2027."
         ]
       },
       "relatedReading": {
@@ -665,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -673,11 +828,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-es.webp",
-    "title": "Reseña de Turnstone: agentes de IA de escritorio con tu propio plan de IA y Ollama como opción local",
-    "seoTitle": "Reseña de Turnstone: agentes de IA con tu plan u Ollama",
+    "title": "Turnstone, reseña: agentes de IA con memoria editable",
+    "seoTitle": "Reseña de Turnstone: agentes y memoria editable",
     "intro": "Turnstone es una app de escritorio de Crow Inc. que ejecuta un equipo de agentes de IA persistentes con el plan de IA, la clave de API o los modelos de Ollama que ya tienes. Es gratis, de código cerrado y sigue por debajo de la versión 1.0. Esta reseña cubre modelos, memoria, precios y límites de privacidad.",
-    "metaDescription": "Turnstone es una app de escritorio gratis para agentes de IA persistentes con tu propio plan de IA, clave de API o modelos de Ollama. Plataformas, precios y privacidad revisados.",
-    "twitterDescription": "Reseña de Turnstone: agentes de IA de escritorio con tu plan de IA u Ollama y memoria en archivos locales. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Turnstone ejecuta agentes de IA con una memoria que puedes abrir y editar, con tu plan de IA, una clave de API u Ollama. Instalación, precio y límites.",
+    "twitterDescription": "Reseña de Turnstone: agentes de IA con memoria en archivos editables, con tu plan de IA u Ollama.",
     "audience": "Personas que quieren agentes de IA que trabajen entre sus apps con un plan que ya pagan, que se fijan en dónde se guarda la memoria y que quieren saber qué cubre la opción de Ollama.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -692,15 +847,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone es una app de escritorio gratis para ejecutar agentes de IA persistentes con los modelos que aportas: un plan de ChatGPT, Claude o Gemini, una clave de API o modelos de Ollama en tu propio equipo.** La app es de código cerrado. Esta reseña se basa en las páginas y el registro de cambios del proveedor, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Turnstone da a todos tus agentes de IA una memoria compartida, guardada como archivos simples en tu equipo que puedes abrir y corregir, según el proveedor.** Es una app de escritorio gratis para agentes persistentes con un plan de ChatGPT, Claude o Gemini, una clave de API o modelos de Ollama en tu equipo; la app es de código cerrado.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Turnstone ejecuta modelos de IA en mi propio equipo?",
-        "answer": "Solo si eliges Ollama u otro endpoint local. Por defecto los agentes usan tu propio plan de ChatGPT, Claude o Gemini o una clave de API, así que el contexto de trabajo va a ese proveedor. Según el proveedor, la memoria se guarda en local.",
+        "question": "¿Por qué probar Turnstone?",
+        "answer": "Puedes ver y corregir lo que recuerdan tus agentes: el proveedor guarda el Brain compartido como archivos simples en tu equipo. Además funciona con el plan de IA que ya pagas, con Ollama como opción local.",
         "bullets": [
           "Gratis con tu propio plan de IA o clave de API; los créditos y la nube cuestan aparte.",
           "Apps para Mac y Windows disponibles, Linux en beta; iPhone y Android en beta.",
-          "Última versión leída: 0.92.7, publicada el 18 de diciembre de 2026."
+          "Última versión leída: 0.93.1, publicada el 22 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -715,6 +870,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Turnstone",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -725,6 +888,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA y límites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -771,7 +942,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos: ChatGPT, Claude, Gemini y otros con tu cuenta; para modelos locales, Ollama y endpoints compatibles con OpenAI como LM Studio, según el proveedor.",
           "Plataformas: Mac y Windows disponibles, Linux en beta, iPhone por TestFlight y Android por invitación, ambos en beta.",
           "Código cerrado: no se encontró repositorio y las condiciones no nombran ninguna licencia.",
-          "Última versión leída: 0.92.7, publicada el 18 de diciembre de 2026."
+          "Última versión leída: 0.93.1, publicada el 22 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Turnstone en la práctica. Esta reseña se basa en la página de datos, el registro de cambios, las políticas y la guía del proveedor."
+          }
         ]
       },
       "getIt": {
@@ -812,6 +989,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "La dirección anterior [myturnstone.ai](https://myturnstone.ai) redirige a turnstone.bot. Según el proveedor, la app no tiene relación con el proyecto de código abierto Turnstone Labs ni con la empresa aeroespacial Turnstone.AI."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Turnstone",
+        "content": [
+          "**De la descarga a la primera tarea revisada.**"
+        ],
+        "numberedItems": [
+          "Descarga la app para Mac, Windows o Linux en [turnstone.bot/download](https://turnstone.bot/download).",
+          "Conecta tu cuenta de ChatGPT, Claude o Gemini, añade una clave de API o elige Ollama para un modelo local.",
+          "Abre o crea un agente para un tema o una responsabilidad.",
+          "Dale contexto: carpeta de trabajo, archivos, Skills o una app conectada.",
+          "Describe el resultado y revisa cada solicitud de aprobación antes de confirmar."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Estas son las plataformas que indica el proveedor.**"
+        ],
+        "items": [
+          "**Mac:** versiones para Apple Silicon e Intel.",
+          "**Windows:** 64 bits (x64).",
+          "**Linux:** Ubuntu 24.04 o posterior, x64, paquete `.deb`.",
+          "**Servidor propio (opcional):** Ubuntu x86-64 con 2 CPU y 4 GB de RAM."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -822,11 +1026,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "Atributo": "Publicada",
-            "Turnstone": "18 de diciembre de 2026"
+            "Turnstone": "22 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -879,12 +1083,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Elemento": "Ollama",
             "Según el proyecto": "Modelos locales en tu equipo, también sin conexión",
-            "Límite": "No se leyó guía de configuración"
+            "Límite": "Modelo a elegir por agente"
           },
           {
             "Elemento": "Otros endpoints",
             "Según el proyecto": "Compatibles con OpenAI, p. ej. LM Studio; agentes CLI locales",
-            "Límite": "Sin pruebas de PromptQuorum"
+            "Límite": "Se fija por agente"
           },
           {
             "Elemento": "Créditos",
@@ -893,11 +1097,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Resumen semanal:** pide una rutina como «Cada lunes a las 9, resume los comentarios de clientes de la semana pasada».",
+          "**Borrador sin enviar:** «Redacta una respuesta a Sam sobre la reunión del viernes, pero no la envíes».",
+          "**Revisar la memoria:** abre Brain en la barra lateral y corrige lo erróneo.",
+          "**Cambiar de modelo:** cambia el modelo de un agente en mitad del chat."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Peticiones vagas.** Según la [guía](https://docs.myturnstone.ai), los agentes pueden hacer cambios sin pedir revisión, así que marca límites.",
+          "**Dejar activado «enviar sin revisión».** Compruébalo por agente en Ajustes, apps conectadas.",
+          "**Suponer que las rutinas siguen los permisos del chat.** Tienen permisos guardados propios.",
+          "**Apagar el equipo.** Una rutina necesita Turnstone en marcha en el equipo que aloja al agente."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**El proveedor dice que Turnstone construye su memoria en local y la mantiene allí, mientras que el trabajo enviado a un proveedor de modelos sale del equipo.** PromptQuorum leyó la política de privacidad el 22 de diciembre de 2026 y no inspeccionó el tráfico de red."
+          "**El proveedor dice que Turnstone construye su memoria en local y la mantiene allí, mientras que el trabajo enviado a un proveedor de modelos sale del equipo.**"
         ],
         "items": [
           "La página de inicio dice: «Turnstone builds its memory locally and keeps it there. We do not hold a copy.»",
@@ -952,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Turnstone puede usar modelos locales?",
-            "a": "La página de datos lista Ollama como modelos locales que también funcionan sin conexión, además de endpoints compatibles con OpenAI como LM Studio. PromptQuorum no leyó ninguna guía de configuración ni lo probó."
+            "a": "La página de datos lista Ollama como modelos locales que también funcionan sin conexión, además de endpoints compatibles con OpenAI como LM Studio."
           },
           {
             "q": "¿Turnstone es de código abierto?",
@@ -961,6 +1185,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿En qué plataformas funciona Turnstone?",
             "a": "La página de datos lista Mac y Windows como disponibles, Linux (Ubuntu 24.04 o posterior) como beta, la app de iPhone como beta de TestFlight y la de Android como beta solo por invitación. Una app web figura como próximamente."
+          },
+          {
+            "q": "¿En qué se diferencia Turnstone de Hermes Agent?",
+            "a": "Turnstone es, según el proveedor, una app de escritorio que no necesita terminal. [Hermes Agent](/es/power-local-llm/hermes-agent-review) es un agente personal que se mejora a sí mismo y tiene memoria persistente. Turnstone también ofrece Hermes como inicio de sesión si la herramienta de línea de comandos de Hermes está instalada."
           }
         ]
       },
@@ -969,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Turnstone encaja con quien quiere agentes de IA persistentes entre sus apps sin terminal, con un plan de IA que ya paga y con Ollama como opción para modelos locales.",
-          "Las reservas: la app es de código cerrado, la mayoría de las rutas de modelos envían trabajo a un proveedor en la nube, la versión es inferior a 1.0 y PromptQuorum no probó ninguna función."
+          "Las reservas: la app es de código cerrado, la mayoría de las rutas de modelos envían trabajo a un proveedor en la nube y la versión es inferior a 1.0."
         ]
       },
       "sources": {
@@ -977,11 +1205,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — plataformas, modelos, precios y creador.",
-          "[Changelog](https://turnstone.bot/changelog) — versión 0.92.7 y fechas de publicación.",
+          "[Changelog](https://turnstone.bot/changelog) — versión 0.93.1 y fechas de publicación.",
           "[Política de privacidad](https://turnstone.bot/privacy) — tratamiento y almacenamiento de datos.",
           "[Condiciones](https://turnstone.bot/terms) — permiso de uso y componentes de código abierto.",
           "[Página de inicio](https://turnstone.bot) — declaración sobre la memoria y lista de proveedores.",
-          "[Guía de usuario](https://docs.myturnstone.ai) — agentes, Brain y permisos."
+          "[Guía de usuario](https://docs.myturnstone.ai) — agentes, Brain y permisos.",
+          "[Páginas de la guía](https://docs.myturnstone.ai/getting-started): primeros pasos, Brain, permisos y rutinas, leídas el 1 de enero de 2027."
         ]
       },
       "relatedReading": {
@@ -994,7 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1002,11 +1231,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-fr.webp",
-    "title": "Test de Turnstone : agents IA de bureau avec votre propre abonnement IA, Ollama en option locale",
-    "seoTitle": "Test de Turnstone : agents IA avec votre abonnement ou Ollama",
+    "title": "Test Turnstone : des agents IA à la mémoire modifiable",
+    "seoTitle": "Test Turnstone : agents à mémoire modifiable",
     "intro": "Turnstone est une application de bureau de Crow Inc. qui fait tourner une équipe d’agents IA persistants avec l’abonnement IA, la clé d’API ou les modèles Ollama que vous avez déjà. Elle est gratuite, à code fermé et reste sous la version 1.0. Ce test couvre les modèles, la mémoire, les tarifs et les limites de confidentialité.",
-    "metaDescription": "Turnstone est une appli de bureau gratuite pour agents IA persistants, avec votre propre abonnement IA, clé d’API ou modèles Ollama. Plateformes, tarifs et confidentialité vérifiés.",
-    "twitterDescription": "Test de Turnstone : agents IA de bureau avec votre abonnement IA ou Ollama, mémoire en fichiers locaux. Sources vérifiées, pas de test pratique.",
+    "metaDescription": "Turnstone fait tourner des agents IA avec une mémoire que vous ouvrez et modifiez, sur votre abonnement IA, une clé d’API ou Ollama.",
+    "twitterDescription": "Test de Turnstone : des agents IA à la mémoire en fichiers modifiables, sur votre abonnement IA ou Ollama.",
     "audience": "Personnes qui veulent des agents IA travaillant dans leurs applis avec un abonnement déjà payé, qui regardent où la mémoire est stockée et qui veulent savoir ce que couvre l’option Ollama.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1021,15 +1250,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone est une appli de bureau gratuite qui exécute des agents IA persistants avec les modèles que vous apportez : un abonnement ChatGPT, Claude ou Gemini, une clé d’API ou des modèles Ollama sur votre propre ordinateur.** L’appli est à code fermé. Ce test repose sur les pages et le journal des modifications de l’éditeur, pas sur un test pratique.",
+    "leadAnswerBlock": "**Turnstone donne à tous vos agents IA une mémoire commune, conservée en fichiers simples sur votre ordinateur que vous pouvez ouvrir et corriger, selon l’éditeur.** C’est une appli de bureau gratuite pour des agents persistants avec un abonnement ChatGPT, Claude ou Gemini, une clé d’API ou des modèles Ollama sur votre ordinateur ; l’appli est à code fermé.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Turnstone exécute-t-il des modèles d’IA sur mon propre ordinateur ?",
-        "answer": "Seulement si vous choisissez Ollama ou un autre point d’accès local. Par défaut, les agents utilisent votre propre abonnement ChatGPT, Claude ou Gemini ou une clé d’API, si bien que le contexte de travail part chez ce fournisseur. Selon l’éditeur, la mémoire elle-même reste en local.",
+        "question": "Pourquoi essayer Turnstone ?",
+        "answer": "Vous voyez et corrigez ce que vos agents retiennent : l’éditeur stocke le Brain partagé en fichiers simples sur votre ordinateur. L’appli utilise aussi l’abonnement IA que vous payez déjà, avec Ollama en option locale.",
         "bullets": [
           "Gratuit avec votre propre abonnement IA ou clé d’API ; crédits et cloud en option payante.",
           "Applis Mac et Windows disponibles, Linux en bêta ; iPhone et Android en bêta.",
-          "Dernière version lue : 0.92.7, publiée le 18 décembre 2026."
+          "Dernière version lue : 0.93.1, publiée le 22 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1044,6 +1273,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Turnstone",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1054,6 +1291,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA et limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs courantes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1100,7 +1345,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modèles : ChatGPT, Claude, Gemini et d’autres via votre compte ; pour les modèles locaux, Ollama et les points d’accès compatibles OpenAI comme LM Studio, selon l’éditeur.",
           "Plateformes : Mac et Windows disponibles, Linux en bêta, iPhone via TestFlight et Android sur invitation, tous deux en bêta.",
           "Code fermé : aucun dépôt n’a été trouvé et les conditions ne nomment aucune licence.",
-          "Dernière version lue : 0.92.7, publiée le 18 décembre 2026."
+          "Dernière version lue : 0.93.1, publiée le 22 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Turnstone en pratique. Cet avis s’appuie sur la page de faits, le journal des versions, les politiques et le guide de l’éditeur."
+          }
         ]
       },
       "getIt": {
@@ -1141,6 +1392,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "L’ancienne adresse [myturnstone.ai](https://myturnstone.ai) redirige vers turnstone.bot. Selon l’éditeur, l’appli n’a aucun lien avec le projet open source Turnstone Labs ni avec l’entreprise aérospatiale Turnstone.AI."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Turnstone",
+        "content": [
+          "**Du téléchargement à la première tâche vérifiée.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’appli Mac, Windows ou Linux sur [turnstone.bot/download](https://turnstone.bot/download).",
+          "Connectez votre compte ChatGPT, Claude ou Gemini, ajoutez une clé d’API ou choisissez Ollama pour un modèle local.",
+          "Ouvrez ou créez un agent pour un sujet ou une responsabilité.",
+          "Donnez-lui du contexte : dossier de travail, fichiers, Skills ou appli connectée.",
+          "Décrivez le résultat voulu, puis vérifiez toute demande d’approbation avant de confirmer."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Voici les plateformes indiquées par l’éditeur.**"
+        ],
+        "items": [
+          "**Mac :** versions Apple Silicon et Intel.",
+          "**Windows :** 64 bits (x64).",
+          "**Linux :** Ubuntu 24.04 ou plus récent, x64, paquet `.deb`.",
+          "**Votre serveur (facultatif) :** Ubuntu x86-64 avec 2 CPU et 4 Go de RAM."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En bref",
@@ -1151,11 +1429,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "Critère": "Publiée le",
-            "Turnstone": "18 décembre 2026"
+            "Turnstone": "22 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1208,12 +1486,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Élément": "Ollama",
             "Selon le projet": "Modèles locaux sur votre ordinateur, aussi hors ligne",
-            "Limite": "Pas de guide d’installation lu"
+            "Limite": "Modèle au choix par agent"
           },
           {
             "Élément": "Autres points d’accès",
             "Selon le projet": "Compatibles OpenAI, p. ex. LM Studio ; agents CLI locaux",
-            "Limite": "Non testé par PromptQuorum"
+            "Limite": "Réglé par agent"
           },
           {
             "Élément": "Crédits",
@@ -1222,11 +1500,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Bilan hebdomadaire :** demandez une routine, par exemple « Chaque lundi à 9 h, résume les retours clients de la semaine passée ».",
+          "**Brouillon sans envoi :** « Rédige une réponse à Sam sur la réunion de vendredi, mais ne l’envoie pas. »",
+          "**Contrôler la mémoire :** ouvrez Brain dans la barre latérale et corrigez.",
+          "**Changer de modèle :** modifiez le modèle d’un agent en pleine conversation."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs courantes",
+        "items": [
+          "**Demandes vagues.** Selon le [guide](https://docs.myturnstone.ai), les agents peuvent modifier sans demander de validation : fixez des limites.",
+          "**Laisser « envoyer sans relecture » activé.** Vérifiez-le par agent dans Réglages, applis connectées.",
+          "**Croire que les routines suivent les droits du chat.** Elles ont leurs propres autorisations enregistrées.",
+          "**Éteindre l’ordinateur.** Une routine exige Turnstone en marche sur la machine qui héberge l’agent."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**L’éditeur indique que Turnstone construit sa mémoire en local et l’y conserve, tandis que le travail envoyé à un fournisseur de modèles quitte l’ordinateur.** PromptQuorum a lu la politique de confidentialité le 22 décembre 2026 et n’a pas inspecté le trafic réseau."
+          "**L’éditeur indique que Turnstone construit sa mémoire en local et l’y conserve, tandis que le travail envoyé à un fournisseur de modèles quitte l’ordinateur.**"
         ],
         "items": [
           "La page d’accueil indique : « Turnstone builds its memory locally and keeps it there. We do not hold a copy. »",
@@ -1281,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Turnstone peut-il utiliser des modèles locaux ?",
-            "a": "La page de faits liste Ollama comme modèles locaux fonctionnant aussi hors ligne, ainsi que des points d’accès compatibles OpenAI comme LM Studio. PromptQuorum n’a lu aucun guide d’installation et ne l’a pas testé."
+            "a": "La page de faits liste Ollama comme modèles locaux fonctionnant aussi hors ligne, ainsi que des points d’accès compatibles OpenAI comme LM Studio."
           },
           {
             "q": "Turnstone est-il open source ?",
@@ -1290,6 +1588,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Sur quelles plateformes Turnstone fonctionne-t-il ?",
             "a": "La page de faits liste Mac et Windows comme disponibles, Linux (Ubuntu 24.04 ou plus récent) en bêta, l’appli iPhone en bêta TestFlight et l’appli Android en bêta sur invitation seulement. Une appli web est annoncée comme à venir."
+          },
+          {
+            "q": "Turnstone ou Hermes Agent : quelle différence ?",
+            "a": "Turnstone est, selon l’éditeur, une appli de bureau qui ne demande pas de terminal. [Hermes Agent](/fr/power-local-llm/hermes-agent-review) est un agent personnel auto-améliorant à mémoire persistante. Turnstone propose aussi Hermes comme connexion si l’outil en ligne de commande Hermes est installé."
           }
         ]
       },
@@ -1298,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Turnstone convient à ceux qui veulent des agents IA persistants dans leurs applis sans terminal, avec un abonnement IA déjà payé et Ollama en option pour les modèles locaux.",
-          "Les réserves : l’appli est à code fermé, la plupart des voies de modèles envoient le travail à un fournisseur cloud, la version est inférieure à 1.0 et PromptQuorum n’a testé aucune fonction."
+          "Les réserves : l’appli est à code fermé, la plupart des voies de modèles envoient le travail à un fournisseur cloud et la version est inférieure à 1.0."
         ]
       },
       "sources": {
@@ -1306,11 +1608,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — plateformes, modèles, tarifs et éditeur.",
-          "[Changelog](https://turnstone.bot/changelog) — version 0.92.7 et dates de publication.",
+          "[Changelog](https://turnstone.bot/changelog) — version 0.93.1 et dates de publication.",
           "[Politique de confidentialité](https://turnstone.bot/privacy) — traitement et stockage des données.",
           "[Conditions](https://turnstone.bot/terms) — autorisation d’usage et composants open source.",
           "[Page d’accueil](https://turnstone.bot) — déclaration sur la mémoire et liste des fournisseurs.",
-          "[Guide utilisateur](https://docs.myturnstone.ai) — agents, Brain et autorisations."
+          "[Guide utilisateur](https://docs.myturnstone.ai) — agents, Brain et autorisations.",
+          "[Pages du guide](https://docs.myturnstone.ai/getting-started) : prise en main, Brain, autorisations et routines, lues le 1er janvier 2027."
         ]
       },
       "relatedReading": {
@@ -1323,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1331,11 +1634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-ja.webp",
-    "title": "Turnstoneレビュー：手持ちのAIプランで動くデスクトップAIエージェント、ローカルはOllamaで",
-    "seoTitle": "Turnstoneレビュー：AIエージェントとOllama対応",
+    "title": "Turnstoneレビュー：記憶を開いて直せるAIエージェント",
+    "seoTitle": "Turnstoneレビュー：記憶を直せるAI",
     "intro": "Turnstoneは、Crow Inc.が提供するデスクトップアプリです。すでに契約しているAIプラン、APIキー、Ollamaモデルで、常駐型のAIエージェントのチームを動かします。無料で使え、ソースは非公開で、バージョンは1.0未満です。このレビューでは、モデル、メモリ、料金、プライバシー面の制約を扱います。",
-    "metaDescription": "Turnstoneは、手持ちのAIプラン、APIキー、Ollamaモデルで常駐AIエージェントを動かす無料のデスクトップアプリです。対応環境、料金、プライバシーを確認しました。",
-    "twitterDescription": "Turnstoneレビュー：手持ちのAIプランやOllamaで動くデスクトップAIエージェント。メモリはローカルファイル。出典を確認、実機テストなし。",
+    "metaDescription": "Turnstoneは、開いて編集できる記憶を持つAIエージェントを、自分のAIプラン、APIキー、Ollamaで動かすアプリ。導入、価格、制限を解説。",
+    "twitterDescription": "Turnstoneレビュー：編集できるファイルに記憶するAIエージェント。自分のAIプランやOllamaで動作。",
     "audience": "すでに契約しているプランで、アプリをまたいで動くAIエージェントを使いたい方、メモリの保存場所が気になる方、Ollamaの選択肢で何ができるか知りたい方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1350,15 +1653,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstoneは、持ち込んだモデルで常駐型のAIエージェントを動かす無料のデスクトップアプリです。ChatGPT・Claude・Geminiのプラン、APIキー、自分のPC上のOllamaモデルが使えます。**アプリのソースは非公開です。このレビューは、提供元の公式ページと変更履歴に基づいており、実機テストはしていません。",
+    "leadAnswerBlock": "**Turnstoneでは、すべてのAIエージェントが一つの記憶を共有します。提供元によると、その記憶はPC上の通常のファイルで、開いて修正できます。** ChatGPT・Claude・Geminiのプラン、APIキー、PC上のOllamaモデルで常駐エージェントを動かす無料のデスクトップアプリで、ソースは非公開です。",
     "quickAnswerTop": {
       "ja": {
-        "question": "TurnstoneはAIモデルを自分のPCで動かしますか？",
-        "answer": "ローカルのエンドポイントとしてOllamaなどを選んだ場合に限ります。標準では、エージェントは自分のChatGPT・Claude・GeminiのプランまたはAPIキーを使うため、作業の文脈はそのプロバイダーに送られます。提供元によると、メモリ自体はローカルに保存されます。",
+        "question": "Turnstoneを試す理由は？",
+        "answer": "エージェントが覚えている内容を確認して直せます。提供元は共有のBrainを通常のファイルとしてPCに保存します。支払い中のAIプランも使え、ローカルの選択肢としてOllamaがあります。",
         "bullets": [
           "自分のAIプランまたはAPIキーがあれば無料。クレジットとクラウドは別料金です。",
           "MacとWindowsのアプリは提供中、Linuxはベータ。iPhoneとAndroidもベータです。",
-          "確認した最新バージョン：0.92.7（2026年12月18日公開）。"
+          "確認した最新バージョン：0.93.1（2026年12月22日公開）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1373,6 +1676,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Turnstoneの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1383,6 +1694,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AIと制約",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1429,7 +1748,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "モデル：自分のアカウント経由でChatGPT・Claude・Geminiなど。提供元によると、ローカルモデルはOllamaと、LM StudioなどOpenAI互換のエンドポイントで使えます。",
           "対応環境：MacとWindowsは提供中、Linuxはベータ、iPhoneはTestFlight、Androidは招待制で、どちらもベータです。",
           "ソース非公開：リポジトリは見つからず、利用規約にもライセンス名はありません。",
-          "確認した最新バージョン：0.92.7（2026年12月18日公開）。"
+          "確認した最新バージョン：0.93.1（2026年12月22日公開）。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはTurnstoneを実際にテストしていません。このレビューは提供元のファクトページ、変更履歴、ポリシー、ガイドに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1470,6 +1795,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "旧アドレスの[myturnstone.ai](https://myturnstone.ai)はturnstone.botに転送されます。提供元によると、このアプリはオープンソースのTurnstone Labsや、航空宇宙企業のTurnstone.AIとは無関係です。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Turnstoneの導入手順",
+        "content": [
+          "**ダウンロードから最初の確認済みタスクまで。**"
+        ],
+        "numberedItems": [
+          "[turnstone.bot/download](https://turnstone.bot/download)からMac、Windows、Linux版を入手します。",
+          "ChatGPT・Claude・Geminiのアカウントを接続するか、APIキーを登録するか、ローカル用にOllamaを選びます。",
+          "テーマや担当ごとにエージェントを開くか作ります。",
+          "作業フォルダー、ファイル、Skills、接続アプリで文脈を与えます。",
+          "欲しい結果を伝え、承認依頼は内容を確認してから許可します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "必要なハードウェア",
+        "content": [
+          "**提供元が示す対応環境です。**"
+        ],
+        "items": [
+          "**Mac：** Apple Silicon版とIntel版。",
+          "**Windows：** 64ビット（x64）。",
+          "**Linux：** Ubuntu 24.04以降、x64、`.deb`パッケージ。",
+          "**自前サーバー（任意）：** Ubuntu x86-64、CPU2基、RAM 4GB。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要表",
@@ -1480,11 +1832,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "項目": "公開日",
-            "Turnstone": "2026年12月18日"
+            "Turnstone": "2026年12月22日"
           },
           {
             "項目": "ライセンス",
@@ -1537,12 +1889,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "項目": "Ollama",
             "プロジェクトの説明": "自分のPC上のローカルモデル、オフラインでも可",
-            "制約": "設定ガイドは未確認"
+            "制約": "エージェントごとに選択"
           },
           {
             "項目": "その他のエンドポイント",
             "プロジェクトの説明": "OpenAI互換（LM Studioなど）、ローカルCLIエージェント",
-            "制約": "PromptQuorumは未検証"
+            "制約": "エージェント単位で設定"
           },
           {
             "項目": "クレジット",
@@ -1551,11 +1903,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**週次まとめ：** 「毎週月曜9時に先週の顧客の声を要約して」とルーチンを頼みます。",
+          "**送らずに下書き：** 「金曜の打ち合わせについてSamへの返信を下書きして。送信はしないで」。",
+          "**記憶を確認：** サイドバーのBrainを開き、誤りを直します。",
+          "**モデル切替：** チャットの途中でエージェントのモデルを変えます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**指示があいまい。** [ガイド](https://docs.myturnstone.ai)によると、エージェントは確認なしで変更することがあります。範囲を明示します。",
+          "**「確認なしで送信」をオンのままにする。** 設定の接続アプリでエージェントごとに確認します。",
+          "**ルーチンがチャットの権限に従うと思い込む。** ルーチンは独自に保存した権限を使います。",
+          "**PCの電源を切る。** ルーチンには、エージェントを持つPCでTurnstoneが動いている必要があります。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**提供元によると、Turnstoneはメモリをローカルに作り、そこに保管します。一方、モデルのプロバイダーに送った作業内容はPCの外に出ます。**PromptQuorumはプライバシーポリシーを2026年12月22日に読み、ネットワーク通信は検査していません。"
+          "**提供元によると、Turnstoneはメモリをローカルに作り、そこに保管します。一方、モデルのプロバイダーに送った作業内容はPCの外に出ます。**"
         ],
         "items": [
           "ホームページには「Turnstone builds its memory locally and keeps it there. We do not hold a copy.」とあります。",
@@ -1610,7 +1982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Turnstoneはローカルモデルを使えますか？",
-            "a": "ファクトページには、オフラインでも動くローカルモデルとしてOllamaが、またLM StudioなどOpenAI互換のエンドポイントが挙げられています。PromptQuorumは設定ガイドを読んでおらず、動作も試していません。"
+            "a": "ファクトページには、オフラインでも動くローカルモデルとしてOllamaが、またLM StudioなどOpenAI互換のエンドポイントが挙げられています。"
           },
           {
             "q": "Turnstoneはオープンソースですか？",
@@ -1619,6 +1991,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Turnstoneはどのプラットフォームで動きますか？",
             "a": "ファクトページでは、MacとWindowsが提供中、Linux（Ubuntu 24.04以降）がベータ、iPhoneアプリがTestFlightのベータ、Androidアプリが招待制のベータとされています。Webアプリは近日公開と記載されています。"
+          },
+          {
+            "q": "TurnstoneとHermes Agentの違いは？",
+            "a": "提供元によると、Turnstoneはターミナル不要のデスクトップアプリです。[Hermes Agent](/ja/power-local-llm/hermes-agent-review)は自己改善型で永続メモリを持つ個人向けエージェントです。TurnstoneはHermesのコマンドラインツールがあれば、Hermesでのサインインにも対応します。"
           }
         ]
       },
@@ -1627,7 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Turnstoneは、ターミナルを使わずに、すでに契約しているAIプランで常駐型のAIエージェントをアプリ横断で使いたい人に向きます。ローカルモデルはOllamaで選べます。",
-          "留意点：ソースは非公開、多くのモデル経路は作業内容をクラウドのプロバイダーに送ります。バージョンは1.0未満で、PromptQuorumはどの機能も試していません。"
+          "留意点：ソースは非公開で、多くのモデル経路は作業内容をクラウドのプロバイダーに送ります。バージョンは1.0未満です。"
         ]
       },
       "sources": {
@@ -1635,11 +2011,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — 対応環境、モデル、料金、提供元。",
-          "[Changelog](https://turnstone.bot/changelog) — バージョン0.92.7と公開日。",
+          "[Changelog](https://turnstone.bot/changelog) — バージョン0.93.1と公開日。",
           "[プライバシーポリシー](https://turnstone.bot/privacy) — データの扱いと保存場所。",
           "[利用規約](https://turnstone.bot/terms) — 利用許諾とオープンソース部品。",
           "[ホームページ](https://turnstone.bot) — メモリに関する記載とプロバイダー一覧。",
-          "[ユーザーガイド](https://docs.myturnstone.ai) — エージェント、Brain、権限。"
+          "[ユーザーガイド](https://docs.myturnstone.ai) — エージェント、Brain、権限。",
+          "[ガイドの各ページ](https://docs.myturnstone.ai/getting-started) — 使い始め、Brain、権限、ルーチン（2027年1月1日閲覧）。"
         ]
       },
       "relatedReading": {
@@ -1652,7 +2029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1660,11 +2037,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-zh.webp",
-    "title": "Turnstone 评测：用自有 AI 订阅驱动的桌面 AI 智能体，本地选项为 Ollama",
-    "seoTitle": "Turnstone 评测：自有订阅或 Ollama 的 AI 智能体",
+    "title": "Turnstone 评测：记忆可打开修改的 AI 智能体",
+    "seoTitle": "Turnstone 评测：记忆可编辑的智能体",
     "intro": "Turnstone 是 Crow Inc. 推出的桌面应用，用你已有的 AI 订阅、API 密钥或 Ollama 模型运行一组常驻 AI 智能体。它可免费使用，闭源，版本仍低于 1.0。本评测涵盖模型、记忆、价格和隐私限制。",
-    "metaDescription": "Turnstone 是免费的桌面应用，用你自己的 AI 订阅、API 密钥或 Ollama 模型运行常驻 AI 智能体。已核对平台、价格和隐私限制。",
-    "twitterDescription": "Turnstone 评测：用自有 AI 订阅或 Ollama 的桌面 AI 智能体，记忆保存在本地文件。已核对来源，未实际测试。",
+    "metaDescription": "Turnstone 用自己的 AI 订阅、API 密钥或 Ollama 运行 AI 智能体，记忆可打开编辑。附安装步骤、价格与限制。",
+    "twitterDescription": "Turnstone 评测：记忆存为可编辑文件的 AI 智能体，使用自己的订阅或 Ollama。",
     "audience": "想用已付费订阅让 AI 智能体跨应用工作、关心记忆存放位置、并想了解 Ollama 选项覆盖范围的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1679,15 +2056,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone 是一款免费的桌面应用，用你自带的模型运行常驻 AI 智能体：ChatGPT、Claude 或 Gemini 订阅、API 密钥，或你电脑上的 Ollama 模型。**该应用闭源。本评测基于厂商自己的页面和更新日志，没有实际测试。",
+    "leadAnswerBlock": "**据厂商介绍，Turnstone 让所有 AI 智能体共享一份记忆，以普通文件保存在你的电脑上，可打开并修改。** 它是免费桌面应用，可用 ChatGPT、Claude 或 Gemini 订阅、API 密钥或本机 Ollama 模型运行常驻智能体；应用闭源。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Turnstone 会在我自己的电脑上运行 AI 模型吗？",
-        "answer": "只有当你选择 Ollama 或其他本地端点时才会。默认情况下，智能体使用你自己的 ChatGPT、Claude 或 Gemini 订阅或 API 密钥，所以工作上下文会发送给该服务商。据厂商称，记忆本身保存在本地。",
+        "question": "为什么值得试试 Turnstone？",
+        "answer": "你能查看并修正智能体记住的内容：厂商把共享的 Brain 以普通文件保存在你的电脑上。它还能使用你已付费的 AI 订阅，并提供 Ollama 本地选项。",
         "bullets": [
           "有自己的 AI 订阅或 API 密钥即可免费使用；积分和云端另行收费。",
           "Mac 和 Windows 应用已提供，Linux 为测试版；iPhone 和 Android 也是测试版。",
-          "已查阅的最新版本：0.92.7，2026 年 12 月 18 日发布。"
+          "已查阅的最新版本：0.93.1，2026 年 12 月 22 日发布。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1702,6 +2079,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Turnstone",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1712,6 +2097,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI 与限制",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1758,7 +2151,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "模型：通过你的账号使用 ChatGPT、Claude、Gemini 等；据厂商称，本地模型可用 Ollama 和 LM Studio 等兼容 OpenAI 的端点。",
           "平台：Mac 和 Windows 已提供，Linux 为测试版，iPhone 通过 TestFlight、Android 需邀请，均为测试版。",
           "闭源：未找到代码仓库，服务条款也没有写明许可证。",
-          "已查阅的最新版本：0.92.7，2026 年 12 月 18 日发布。"
+          "已查阅的最新版本：0.93.1，2026 年 12 月 22 日发布。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未实际测试过 Turnstone。本文依据厂商的事实页面、更新日志、政策和使用指南。"
+          }
         ]
       },
       "getIt": {
@@ -1799,6 +2198,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "旧地址 [myturnstone.ai](https://myturnstone.ai) 会跳转到 turnstone.bot。厂商称该应用与开源项目 Turnstone Labs 以及航空航天公司 Turnstone.AI 无关。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Turnstone",
+        "content": [
+          "**从下载到第一个经过检查的任务。**"
+        ],
+        "numberedItems": [
+          "从 [turnstone.bot/download](https://turnstone.bot/download) 下载 Mac、Windows 或 Linux 版。",
+          "连接 ChatGPT、Claude 或 Gemini 账户，填入 API 密钥，或选 Ollama 使用本地模型。",
+          "为某个主题或职责打开或新建智能体。",
+          "提供上下文：工作文件夹、文件、Skills 或已连接应用。",
+          "描述期望结果，确认前先核对每个授权请求。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**以下为厂商列出的平台。**"
+        ],
+        "items": [
+          "**Mac：** 提供 Apple 芯片版和 Intel 版。",
+          "**Windows：** 64 位（x64）。",
+          "**Linux：** Ubuntu 24.04 或更高，x64，`.deb` 包。",
+          "**自有服务器（可选）：** Ubuntu x86-64，2 核 CPU、4 GB 内存。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1809,11 +2235,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "项目": "发布日期",
-            "Turnstone": "2026 年 12 月 18 日"
+            "Turnstone": "2026 年 12 月 22 日"
           },
           {
             "项目": "许可",
@@ -1866,12 +2292,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "项目": "Ollama",
             "项目方说明": "你电脑上的本地模型，离线也可用",
-            "限制": "未读到设置指南"
+            "限制": "可按智能体选模型"
           },
           {
             "项目": "其他端点",
             "项目方说明": "兼容 OpenAI（如 LM Studio）；本地命令行智能体",
-            "限制": "PromptQuorum 未测试"
+            "限制": "按智能体设置"
           },
           {
             "项目": "积分",
@@ -1880,11 +2306,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**每周汇总：** 让它建一个例行任务，如“每周一上午 9 点汇总上周客户反馈”。",
+          "**只起草不发送：** “给 Sam 起草周五会议的回复，但不要发送。”",
+          "**检查记忆：** 从侧栏打开 Brain 并改正错误。",
+          "**切换模型：** 在对话中途更换智能体的模型。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**指令含糊。** [指南](https://docs.myturnstone.ai)称智能体可能不经确认就做修改，请写明边界。",
+          "**一直开着“免审核发送”。** 在设置的已连接应用中按智能体检查。",
+          "**以为例行任务沿用聊天权限。** 例行任务使用单独保存的权限。",
+          "**关掉电脑。** 例行任务需要托管该智能体的电脑上运行 Turnstone。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**厂商称 Turnstone 在本地构建记忆并保存在本地，而发送给模型服务商的工作内容会离开你的电脑。**PromptQuorum 于 2026 年 12 月 22 日阅读了隐私政策，没有检查网络流量。"
+          "**厂商称 Turnstone 在本地构建记忆并保存在本地，而发送给模型服务商的工作内容会离开你的电脑。**"
         ],
         "items": [
           "首页写道：“Turnstone builds its memory locally and keeps it there. We do not hold a copy.”",
@@ -1939,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Turnstone 能使用本地模型吗？",
-            "a": "事实页面把 Ollama 列为离线也能工作的本地模型，另有 LM Studio 等兼容 OpenAI 的端点。PromptQuorum 没有读到设置指南，也没有测试。"
+            "a": "事实页面把 Ollama 列为离线也能工作的本地模型，另有 LM Studio 等兼容 OpenAI 的端点。"
           },
           {
             "q": "Turnstone 是开源的吗？",
@@ -1948,6 +2394,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Turnstone 支持哪些平台？",
             "a": "事实页面把 Mac 和 Windows 列为已提供，Linux（Ubuntu 24.04 或更高）为测试版，iPhone 应用为 TestFlight 测试版，Android 应用为仅限邀请的测试版。网页版标注为即将推出。"
+          },
+          {
+            "q": "Turnstone 与 Hermes Agent 有何区别？",
+            "a": "据厂商称，Turnstone 是无需终端的桌面应用。[Hermes Agent](/zh/power-local-llm/hermes-agent-review) 是可自我改进、带持久记忆的个人智能体。安装了 Hermes 命令行工具时，Turnstone 也支持用 Hermes 登录。"
           }
         ]
       },
@@ -1956,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Turnstone 适合想在不用终端的情况下，借助已付费的 AI 订阅让常驻 AI 智能体跨应用工作，并以 Ollama 作为本地模型选项的用户。",
-          "需要保留的几点：应用闭源，多数模型途径会把工作内容发送给云端服务商，版本低于 1.0，PromptQuorum 没有测试任何功能。"
+          "需要保留的几点：应用闭源，多数模型途径会把工作内容发送给云端服务商，版本低于 1.0。"
         ]
       },
       "sources": {
@@ -1964,11 +2414,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — 平台、模型、价格和开发方。",
-          "[Changelog](https://turnstone.bot/changelog) — 版本 0.92.7 和发布日期。",
+          "[Changelog](https://turnstone.bot/changelog) — 版本 0.93.1 和发布日期。",
           "[隐私政策](https://turnstone.bot/privacy) — 数据处理与存储。",
           "[服务条款](https://turnstone.bot/terms) — 使用许可与开源组件。",
           "[首页](https://turnstone.bot) — 关于记忆的说明和服务商列表。",
-          "[用户指南](https://docs.myturnstone.ai) — 智能体、Brain 和权限。"
+          "[用户指南](https://docs.myturnstone.ai) — 智能体、Brain 和权限。",
+          "[指南页面](https://docs.myturnstone.ai/getting-started) — 入门、Brain、权限与例行任务，2027 年 1 月 1 日阅读。"
         ]
       },
       "relatedReading": {
@@ -1981,7 +2432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1989,11 +2440,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-pt.webp",
-    "title": "Análise do Turnstone: agentes de IA no desktop com seu próprio plano de IA e Ollama como opção local",
-    "seoTitle": "Análise do Turnstone: agentes de IA com seu plano ou Ollama",
+    "title": "Turnstone, análise: agentes de IA com memória editável",
+    "seoTitle": "Análise do Turnstone: memória editável",
     "intro": "O Turnstone é um app de desktop da Crow Inc. que roda uma equipe de agentes de IA persistentes com o plano de IA, a chave de API ou os modelos do Ollama que você já tem. É gratuito, de código fechado e ainda está abaixo da versão 1.0. Esta análise cobre modelos, memória, preços e limites de privacidade.",
-    "metaDescription": "O Turnstone é um app de desktop gratuito para agentes de IA persistentes com seu próprio plano de IA, chave de API ou modelos do Ollama. Plataformas, preços e privacidade conferidos.",
-    "twitterDescription": "Análise do Turnstone: agentes de IA no desktop com seu plano de IA ou Ollama e memória em arquivos locais. Fontes conferidas, sem teste prático.",
+    "metaDescription": "O Turnstone roda agentes de IA com uma memória que você abre e edita, com seu plano de IA, chave de API ou Ollama. Instalação, preço e limites.",
+    "twitterDescription": "Análise do Turnstone: agentes de IA com memória em arquivos editáveis, com seu plano de IA ou Ollama.",
     "audience": "Pessoas que querem agentes de IA que trabalhem entre seus apps com um plano que já pagam, que se importam com onde a memória fica guardada e que querem saber o que a opção do Ollama cobre.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2008,15 +2459,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Turnstone é um app de desktop gratuito que roda agentes de IA persistentes com os modelos que você traz: um plano do ChatGPT, Claude ou Gemini, uma chave de API ou modelos do Ollama no seu próprio computador.** O app é de código fechado. Esta análise se baseia nas páginas e no registro de mudanças do fornecedor, não em testes práticos.",
+    "leadAnswerBlock": "**O Turnstone dá a todos os seus agentes de IA uma memória compartilhada, guardada como arquivos simples no seu computador que você pode abrir e corrigir, segundo o fornecedor.** É um app de desktop gratuito para agentes persistentes com um plano do ChatGPT, Claude ou Gemini, uma chave de API ou modelos do Ollama no seu computador; o app é de código fechado.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Turnstone roda modelos de IA no meu próprio computador?",
-        "answer": "Só se você escolher o Ollama ou outro endpoint local. Por padrão, os agentes usam seu próprio plano do ChatGPT, Claude ou Gemini ou uma chave de API, então o contexto de trabalho vai para esse provedor. Segundo o fornecedor, a memória em si fica guardada localmente.",
+        "question": "Por que experimentar o Turnstone?",
+        "answer": "Você vê e corrige o que os agentes lembram: o fornecedor guarda o Brain compartilhado como arquivos simples no seu computador. Ele também usa o plano de IA que você já paga, com o Ollama como opção local.",
         "bullets": [
           "Grátis com seu próprio plano de IA ou chave de API; créditos e nuvem custam à parte.",
           "Apps para Mac e Windows disponíveis, Linux em beta; iPhone e Android em beta.",
-          "Última versão lida: 0.92.7, publicada em 18 de dezembro de 2026."
+          "Última versão lida: 0.93.1, publicada em 22 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2031,6 +2482,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Turnstone",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2041,6 +2500,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "IA e limites",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2087,7 +2554,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modelos: ChatGPT, Claude, Gemini e outros pela sua conta; para modelos locais, Ollama e endpoints compatíveis com a OpenAI, como o LM Studio, segundo o fornecedor.",
           "Plataformas: Mac e Windows disponíveis, Linux em beta, iPhone pelo TestFlight e Android por convite, ambos em beta.",
           "Código fechado: nenhum repositório foi encontrado e os termos não citam licença.",
-          "Última versão lida: 0.92.7, publicada em 18 de dezembro de 2026."
+          "Última versão lida: 0.93.1, publicada em 22 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Turnstone na prática. Esta análise se baseia na página de fatos, no registro de mudanças, nas políticas e no guia do fornecedor."
+          }
         ]
       },
       "getIt": {
@@ -2128,6 +2601,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "O endereço antigo [myturnstone.ai](https://myturnstone.ai) redireciona para turnstone.bot. Segundo o fornecedor, o app não tem relação com o projeto de código aberto Turnstone Labs nem com a empresa aeroespacial Turnstone.AI."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Turnstone",
+        "content": [
+          "**Do download à primeira tarefa revisada.**"
+        ],
+        "numberedItems": [
+          "Baixe o app para Mac, Windows ou Linux em [turnstone.bot/download](https://turnstone.bot/download).",
+          "Conecte sua conta do ChatGPT, Claude ou Gemini, adicione uma chave de API ou escolha o Ollama para um modelo local.",
+          "Abra ou crie um agente para um assunto ou uma responsabilidade.",
+          "Dê contexto: pasta de trabalho, arquivos, Skills ou um app conectado.",
+          "Descreva o resultado e confira cada pedido de aprovação antes de confirmar."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Estas são as plataformas informadas pelo fornecedor.**"
+        ],
+        "items": [
+          "**Mac:** versões para Apple Silicon e Intel.",
+          "**Windows:** 64 bits (x64).",
+          "**Linux:** Ubuntu 24.04 ou mais recente, x64, pacote `.deb`.",
+          "**Servidor próprio (opcional):** Ubuntu x86-64 com 2 CPUs e 4 GB de RAM."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2138,11 +2638,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "Atributo": "Publicada em",
-            "Turnstone": "18 de dezembro de 2026"
+            "Turnstone": "22 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2195,12 +2695,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Item": "Ollama",
             "Segundo o projeto": "Modelos locais no seu computador, também offline",
-            "Limite": "Guia de configuração não lido"
+            "Limite": "Modelo escolhido por agente"
           },
           {
             "Item": "Outros endpoints",
             "Segundo o projeto": "Compatíveis com a OpenAI, como LM Studio; agentes CLI locais",
-            "Limite": "Não testado pela PromptQuorum"
+            "Limite": "Definido por agente"
           },
           {
             "Item": "Créditos",
@@ -2209,11 +2709,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Resumo semanal:** peça uma rotina como “Toda segunda às 9h, resuma o feedback de clientes da semana passada”.",
+          "**Rascunho sem envio:** “Escreva uma resposta ao Sam sobre a reunião de sexta, mas não envie.”",
+          "**Conferir a memória:** abra o Brain na barra lateral e corrija o que estiver errado.",
+          "**Trocar de modelo:** mude o modelo de um agente no meio do chat."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Pedidos vagos.** Segundo o [guia](https://docs.myturnstone.ai), os agentes podem fazer mudanças sem pedir revisão, então defina limites.",
+          "**Deixar “enviar sem revisão” ligado.** Confira por agente em Ajustes, apps conectados.",
+          "**Supor que rotinas seguem as permissões do chat.** Elas têm permissões salvas próprias.",
+          "**Desligar o computador.** A rotina precisa do Turnstone rodando no computador que hospeda o agente."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O fornecedor diz que o Turnstone constrói a memória localmente e a mantém lá, enquanto o trabalho enviado a um provedor de modelos sai do computador.** A PromptQuorum leu a política de privacidade em 22 de dezembro de 2026 e não inspecionou o tráfego de rede."
+          "**O fornecedor diz que o Turnstone constrói a memória localmente e a mantém lá, enquanto o trabalho enviado a um provedor de modelos sai do computador.**"
         ],
         "items": [
           "A página inicial diz: “Turnstone builds its memory locally and keeps it there. We do not hold a copy.”",
@@ -2268,7 +2788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Turnstone pode usar modelos locais?",
-            "a": "A página de fatos lista o Ollama como modelos locais que também funcionam offline, além de endpoints compatíveis com a OpenAI, como o LM Studio. A PromptQuorum não leu nenhum guia de configuração nem testou."
+            "a": "A página de fatos lista o Ollama como modelos locais que também funcionam offline, além de endpoints compatíveis com a OpenAI, como o LM Studio."
           },
           {
             "q": "O Turnstone é de código aberto?",
@@ -2277,6 +2797,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Em quais plataformas o Turnstone funciona?",
             "a": "A página de fatos lista Mac e Windows como disponíveis, Linux (Ubuntu 24.04 ou posterior) como beta, o app de iPhone como beta no TestFlight e o de Android como beta só por convite. Um app web aparece como em breve."
+          },
+          {
+            "q": "Qual a diferença entre o Turnstone e o Hermes Agent?",
+            "a": "Segundo o fornecedor, o Turnstone é um app de desktop que não exige terminal. O [Hermes Agent](/pt/power-local-llm/hermes-agent-review) é um agente pessoal que se aprimora sozinho e tem memória persistente. O Turnstone também lista o Hermes como opção de login quando a ferramenta de linha de comando do Hermes está instalada."
           }
         ]
       },
@@ -2285,7 +2809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Turnstone serve a quem quer agentes de IA persistentes entre seus apps sem terminal, com um plano de IA que já paga e o Ollama como opção para modelos locais.",
-          "As ressalvas: o app é de código fechado, a maioria dos caminhos de modelos envia trabalho a um provedor na nuvem, a versão está abaixo de 1.0 e a PromptQuorum não testou nenhuma função."
+          "As ressalvas: o app é de código fechado, a maioria dos caminhos de modelos envia trabalho a um provedor na nuvem e a versão está abaixo de 1.0."
         ]
       },
       "sources": {
@@ -2293,11 +2817,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — plataformas, modelos, preços e criador.",
-          "[Changelog](https://turnstone.bot/changelog) — versão 0.92.7 e datas de publicação.",
+          "[Changelog](https://turnstone.bot/changelog) — versão 0.93.1 e datas de publicação.",
           "[Política de privacidade](https://turnstone.bot/privacy) — tratamento e armazenamento de dados.",
           "[Termos](https://turnstone.bot/terms) — permissão de uso e componentes de código aberto.",
           "[Página inicial](https://turnstone.bot) — declaração sobre a memória e lista de provedores.",
-          "[Guia do usuário](https://docs.myturnstone.ai) — agentes, Brain e permissões."
+          "[Guia do usuário](https://docs.myturnstone.ai) — agentes, Brain e permissões.",
+          "[Páginas do guia](https://docs.myturnstone.ai/getting-started): primeiros passos, Brain, permissões e rotinas, lidas em 1º de janeiro de 2027."
         ]
       },
       "relatedReading": {
@@ -2310,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2318,11 +2843,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-ar.webp",
-    "title": "مراجعة Turnstone: وكلاء ذكاء اصطناعي لسطح المكتب بخطتك الخاصة، مع Ollama كخيار محلي",
-    "seoTitle": "مراجعة Turnstone: وكلاء ذكاء اصطناعي بخطتك أو Ollama",
+    "title": "مراجعة Turnstone: وكلاء ذكاء اصطناعي بذاكرة تعدّلها",
+    "seoTitle": "مراجعة Turnstone: وكلاء بذاكرة قابلة للتعديل",
     "intro": "Turnstone تطبيق لسطح المكتب من Crow Inc. يشغّل فريقًا من وكلاء الذكاء الاصطناعي الدائمين بخطة الذكاء الاصطناعي أو مفتاح API أو نماذج Ollama التي تملكها. استخدامه مجاني، وهو مغلق المصدر، ولا يزال إصداره دون 1.0. تغطي المراجعة النماذج والذاكرة والأسعار وحدود الخصوصية.",
-    "metaDescription": "Turnstone تطبيق سطح مكتب مجاني لوكلاء الذكاء الاصطناعي الدائمين بخطتك الخاصة أو مفتاح API أو نماذج Ollama. راجعنا المنصات والأسعار وحدود الخصوصية.",
-    "twitterDescription": "مراجعة Turnstone: وكلاء ذكاء اصطناعي لسطح المكتب بخطتك أو Ollama وذاكرة في ملفات محلية. المصادر مراجَعة دون اختبار عملي.",
+    "metaDescription": "‏Turnstone يشغّل وكلاء ذكاء اصطناعي بذاكرة تفتحها وتعدّلها، بخطتك أو مفتاح API أو Ollama. خطوات الإعداد والسعر والحدود.",
+    "twitterDescription": "مراجعة Turnstone: وكلاء بذاكرة في ملفات قابلة للتعديل، بخطتك أو عبر Ollama.",
     "audience": "من يريد وكلاء ذكاء اصطناعي يعملون عبر تطبيقاته بخطة يدفع ثمنها أصلًا، ويهتم بمكان حفظ الذاكرة، ويريد معرفة ما يغطيه خيار Ollama.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2337,15 +2862,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone تطبيق مجاني لسطح المكتب يشغّل وكلاء ذكاء اصطناعي دائمين بنماذج تجلبها بنفسك: خطة ChatGPT أو Claude أو Gemini، أو مفتاح API، أو نماذج Ollama على حاسوبك.** التطبيق مغلق المصدر. تستند هذه المراجعة إلى صفحات المطوّر وسجل التغييرات، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يمنح Turnstone كل وكلائك ذاكرة مشتركة محفوظة كملفات عادية على حاسوبك، ويمكنك فتحها وتصحيحها وفق المطوّر.** وهو تطبيق مجاني لسطح المكتب يشغّل وكلاء دائمين بخطة ChatGPT أو Claude أو Gemini، أو مفتاح API، أو نماذج Ollama على جهازك؛ والتطبيق مغلق المصدر.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يشغّل Turnstone نماذج الذكاء الاصطناعي على حاسوبي؟",
-        "answer": "فقط إذا اخترت Ollama أو نقطة وصول محلية أخرى. افتراضيًا يستخدم الوكلاء خطتك الخاصة في ChatGPT أو Claude أو Gemini أو مفتاح API، فيذهب سياق العمل إلى ذلك المزوّد. ويقول المطوّر إن الذاكرة نفسها تُحفظ محليًا.",
+        "question": "لماذا تجرّب Turnstone؟",
+        "answer": "ترى ما يتذكره وكلاؤك وتصححه: يحفظ المطوّر ذاكرة Brain المشتركة كملفات عادية على حاسوبك. كما يعمل بخطة الذكاء الاصطناعي التي تدفعها أصلاً، مع Ollama خياراً محلياً.",
         "bullets": [
           "مجاني مع خطة الذكاء الاصطناعي أو مفتاح API الخاص بك؛ الرصيد والسحابة بتكلفة إضافية.",
           "تطبيقا Mac وWindows متاحان، وLinux تجريبي؛ وiPhone وAndroid تجريبيان.",
-          "آخر إصدار اطلعنا عليه: 0.92.7، نُشر في 18 ديسمبر 2026."
+          "آخر إصدار اطلعنا عليه: 0.93.1، نُشر في 22 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2360,6 +2885,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "طريقة إعداد Turnstone",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2370,6 +2903,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الذكاء الاصطناعي والحدود",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2416,7 +2957,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "النماذج: ChatGPT وClaude وGemini وغيرها عبر حسابك؛ وللنماذج المحلية Ollama ونقاط وصول متوافقة مع OpenAI مثل LM Studio، بحسب المطوّر.",
           "المنصات: Mac وWindows متاحان، وLinux تجريبي، وiPhone عبر TestFlight وAndroid بدعوة، وكلاهما تجريبي.",
           "مغلق المصدر: لم نجد مستودع شيفرة ولا تذكر الشروط ترخيصًا.",
-          "آخر إصدار اطلعنا عليه: 0.92.7، نُشر في 18 ديسمبر 2026."
+          "آخر إصدار اطلعنا عليه: 0.93.1، نُشر في 22 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق Turnstone عملياً. تستند هذه المراجعة إلى صفحة الحقائق وسجل التغييرات والسياسات ودليل المطوّر."
+          }
         ]
       },
       "getIt": {
@@ -2457,6 +3004,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "العنوان القديم [myturnstone.ai](https://myturnstone.ai) يعيد التوجيه إلى turnstone.bot. ويقول المطوّر إن التطبيق لا علاقة له بالمشروع المفتوح المصدر Turnstone Labs ولا بشركة الطيران والفضاء Turnstone.AI."
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة إعداد Turnstone",
+        "content": [
+          "**من التنزيل حتى أول مهمة تراجعها.**"
+        ],
+        "numberedItems": [
+          "نزّل التطبيق لنظام Mac أو Windows أو Linux من [turnstone.bot/download](https://turnstone.bot/download).",
+          "اربط حساب ChatGPT أو Claude أو Gemini، أو أضف مفتاح API، أو اختر Ollama لنموذج محلي.",
+          "افتح وكيلاً أو أنشئه لموضوع أو مسؤولية.",
+          "زوّده بالسياق: مجلد عمل أو ملفات أو Skills أو تطبيق متصل.",
+          "صف النتيجة المطلوبة، ثم افحص كل طلب موافقة قبل تأكيده."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**هذه المنصات التي يذكرها المطوّر.**"
+        ],
+        "items": [
+          "**Mac:** نسختان لـ Apple Silicon وIntel.",
+          "**Windows:** إصدار 64 بت (x64).",
+          "**Linux:** ‏Ubuntu 24.04 أو أحدث، x64، حزمة `.deb`.",
+          "**خادم خاص (اختياري):** ‏Ubuntu x86-64 بمعالجين و4 GB من الذاكرة."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "نظرة سريعة",
@@ -2467,11 +3041,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "البند": "تاريخ النشر",
-            "Turnstone": "18 ديسمبر 2026"
+            "Turnstone": "22 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2524,12 +3098,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "البند": "Ollama",
             "ما يذكره المشروع": "نماذج محلية على حاسوبك، وتعمل دون اتصال",
-            "الحد": "لم نقرأ دليل إعداد"
+            "الحد": "اختر النموذج لكل وكيل"
           },
           {
             "البند": "نقاط وصول أخرى",
             "ما يذكره المشروع": "متوافقة مع OpenAI مثل LM Studio؛ وكلاء CLI محليون",
-            "الحد": "لم تختبرها PromptQuorum"
+            "الحد": "يُضبط لكل وكيل"
           },
           {
             "البند": "الرصيد",
@@ -2538,11 +3112,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**ملخص أسبوعي:** اطلب مهمة مجدولة مثل «كل اثنين الساعة 9 لخّص ملاحظات العملاء للأسبوع الماضي».",
+          "**مسودة دون إرسال:** «اكتب رداً على Sam بشأن اجتماع الجمعة ولا ترسله».",
+          "**مراجعة الذاكرة:** افتح Brain من الشريط الجانبي وصحّح الخطأ.",
+          "**تبديل النموذج:** غيّر نموذج الوكيل في منتصف المحادثة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**طلبات غامضة.** يذكر [الدليل](https://docs.myturnstone.ai) أن الوكلاء قد يجرون تغييرات دون توقف للمراجعة، فحدّد الحدود.",
+          "**ترك «الإرسال دون مراجعة» مفعّلاً.** افحصه لكل وكيل في الإعدادات ضمن التطبيقات المتصلة.",
+          "**افتراض أن المهام المجدولة تتبع أذونات المحادثة.** لها أذونات محفوظة خاصة بها.",
+          "**إطفاء الحاسوب.** تحتاج المهمة المجدولة إلى تشغيل Turnstone على الحاسوب المستضيف للوكيل."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**يقول المطوّر إن Turnstone يبني ذاكرته محليًا ويبقيها هناك، بينما يغادر العملُ المرسَل إلى مزوّد النماذج الحاسوبَ.** قرأت PromptQuorum سياسة الخصوصية في 22 ديسمبر 2026 ولم تفحص حركة الشبكة."
+          "**يقول المطوّر إن Turnstone يبني ذاكرته محليًا ويبقيها هناك، بينما يغادر العملُ المرسَل إلى مزوّد النماذج الحاسوبَ.**"
         ],
         "items": [
           "تقول الصفحة الرئيسية: \"Turnstone builds its memory locally and keeps it there. We do not hold a copy.\"",
@@ -2597,7 +3191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يستطيع Turnstone استخدام نماذج محلية؟",
-            "a": "تُدرج صفحة الحقائق Ollama كنماذج محلية تعمل أيضًا دون اتصال، إضافة إلى نقاط وصول متوافقة مع OpenAI مثل LM Studio. لم تقرأ PromptQuorum دليل إعداد ولم تختبر ذلك."
+            "a": "تُدرج صفحة الحقائق Ollama كنماذج محلية تعمل أيضًا دون اتصال، إضافة إلى نقاط وصول متوافقة مع OpenAI مثل LM Studio."
           },
           {
             "q": "هل Turnstone مفتوح المصدر؟",
@@ -2606,6 +3200,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "على أي منصات يعمل Turnstone؟",
             "a": "تُدرج صفحة الحقائق Mac وWindows كمتاحين، وLinux (Ubuntu 24.04 أو أحدث) كنسخة تجريبية، وتطبيق iPhone كنسخة تجريبية عبر TestFlight، وتطبيق Android كنسخة تجريبية بدعوة فقط. وتطبيق الويب مدرج بوصفه قادمًا قريبًا."
+          },
+          {
+            "q": "ما الفرق بين Turnstone وHermes Agent؟",
+            "a": "يقول المطوّر إن Turnstone تطبيق سطح مكتب لا يحتاج إلى طرفية. أما [Hermes Agent](/ar/power-local-llm/hermes-agent-review) فهو وكيل شخصي يحسّن نفسه وله ذاكرة دائمة. ويتيح Turnstone أيضاً تسجيل الدخول عبر Hermes عند تثبيت أداة سطر الأوامر الخاصة به."
           }
         ]
       },
@@ -2614,7 +3212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Turnstone من يريد وكلاء ذكاء اصطناعي دائمين عبر تطبيقاته دون طرفية، بخطة ذكاء اصطناعي يدفع ثمنها أصلًا، مع Ollama كخيار للنماذج المحلية.",
-          "التحفظات: التطبيق مغلق المصدر، ومعظم مسارات النماذج ترسل العمل إلى مزوّد سحابي، والإصدار دون 1.0، ولم تختبر PromptQuorum أي ميزة."
+          "التحفظات: التطبيق مغلق المصدر، ومعظم مسارات النماذج ترسل العمل إلى مزوّد سحابي، والإصدار دون 1.0."
         ]
       },
       "sources": {
@@ -2622,11 +3220,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — المنصات والنماذج والأسعار والجهة المطوِّرة.",
-          "[Changelog](https://turnstone.bot/changelog) — الإصدار 0.92.7 وتواريخ النشر.",
+          "[Changelog](https://turnstone.bot/changelog) — الإصدار 0.93.1 وتواريخ النشر.",
           "[سياسة الخصوصية](https://turnstone.bot/privacy) — معالجة البيانات وتخزينها.",
           "[الشروط](https://turnstone.bot/terms) — إذن الاستخدام والمكوّنات المفتوحة المصدر.",
           "[الصفحة الرئيسية](https://turnstone.bot) — بيان الذاكرة وقائمة المزوّدين.",
-          "[دليل المستخدم](https://docs.myturnstone.ai) — الوكلاء وBrain والصلاحيات."
+          "[دليل المستخدم](https://docs.myturnstone.ai) — الوكلاء وBrain والصلاحيات.",
+          "[صفحات الدليل](https://docs.myturnstone.ai/getting-started): البدء وBrain والأذونات والمهام المجدولة، قُرئت في 1 يناير 2027."
         ]
       },
       "relatedReading": {
@@ -2639,7 +3238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2647,11 +3246,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/turnstone-review-hero-ko.webp",
-    "title": "Turnstone 리뷰: 내 AI 요금제로 돌리는 데스크톱 AI 에이전트, 로컬은 Ollama로",
-    "seoTitle": "Turnstone 리뷰: 내 요금제 또는 Ollama로 AI 에이전트",
+    "title": "Turnstone 리뷰: 기억을 열어 고치는 AI 에이전트",
+    "seoTitle": "Turnstone 리뷰: 기억을 고치는 AI 에이전트",
     "intro": "Turnstone은 Crow Inc.의 데스크톱 앱으로, 이미 가진 AI 요금제, API 키 또는 Ollama 모델로 상시 AI 에이전트 팀을 운영합니다. 무료로 쓸 수 있고, 소스는 비공개이며, 버전은 아직 1.0 미만입니다. 이 리뷰는 모델, 메모리, 가격, 개인정보 한계를 다룹니다.",
-    "metaDescription": "Turnstone은 내 AI 요금제, API 키, Ollama 모델로 상시 AI 에이전트를 운영하는 무료 데스크톱 앱입니다. 플랫폼, 가격, 개인정보 한계를 확인했습니다.",
-    "twitterDescription": "Turnstone 리뷰: 내 AI 요금제나 Ollama로 돌리는 데스크톱 AI 에이전트, 메모리는 로컬 파일. 출처 확인, 직접 테스트 안 함.",
+    "metaDescription": "Turnstone은 열고 편집할 수 있는 기억을 가진 AI 에이전트를 내 AI 요금제, API 키, Ollama로 운영합니다. 설치, 가격, 한계를 정리했습니다.",
+    "twitterDescription": "Turnstone 리뷰: 편집 가능한 파일에 기억을 저장하는 AI 에이전트. 내 요금제나 Ollama로 동작.",
     "audience": "이미 결제 중인 요금제로 앱 전반에서 일하는 AI 에이전트를 쓰고 싶고, 메모리 저장 위치가 중요하며, Ollama 옵션이 무엇을 다루는지 알고 싶은 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2666,15 +3265,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Turnstone은 직접 가져온 모델로 상시 AI 에이전트를 운영하는 무료 데스크톱 앱입니다. ChatGPT, Claude, Gemini 요금제나 API 키, 또는 내 컴퓨터의 Ollama 모델을 쓸 수 있습니다.** 앱은 소스가 비공개입니다. 이 리뷰는 제공사의 공식 페이지와 변경 기록에 근거하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Turnstone은 모든 AI 에이전트가 하나의 기억을 공유하며, 제공사에 따르면 이 기억은 내 컴퓨터의 일반 파일이라 열어서 고칠 수 있습니다.** ChatGPT, Claude, Gemini 요금제나 API 키, 내 컴퓨터의 Ollama 모델로 상시 에이전트를 운영하는 무료 데스크톱 앱이며 소스는 비공개입니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Turnstone은 AI 모델을 내 컴퓨터에서 실행하나요?",
-        "answer": "Ollama나 다른 로컬 엔드포인트를 선택했을 때만 그렇습니다. 기본적으로 에이전트는 내 ChatGPT, Claude, Gemini 요금제나 API 키를 쓰므로 작업 맥락이 해당 제공자에게 전달됩니다. 제공사에 따르면 메모리 자체는 로컬에 저장됩니다.",
+        "question": "Turnstone을 써볼 이유는?",
+        "answer": "에이전트가 기억하는 내용을 확인하고 고칠 수 있습니다. 제공사는 공유 Brain을 내 컴퓨터에 일반 파일로 저장합니다. 이미 결제 중인 AI 요금제도 쓸 수 있고 로컬 선택지로 Ollama가 있습니다.",
         "bullets": [
           "내 AI 요금제나 API 키가 있으면 무료이며, 크레딧과 클라우드는 별도 요금입니다.",
           "Mac과 Windows 앱은 제공 중이고 Linux는 베타이며, iPhone과 Android도 베타입니다.",
-          "확인한 최신 버전: 0.92.7, 2026년 12월 18일 공개."
+          "확인한 최신 버전: 0.93.1, 2026년 12월 22일 공개."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2689,6 +3288,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Turnstone 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2699,6 +3306,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "AI와 한계",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2745,7 +3360,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "모델: 내 계정으로 ChatGPT, Claude, Gemini 등을 쓰며, 제공사에 따르면 로컬 모델은 Ollama와 LM Studio 같은 OpenAI 호환 엔드포인트로 씁니다.",
           "플랫폼: Mac과 Windows는 제공 중, Linux는 베타, iPhone은 TestFlight와 Android는 초대제로 모두 베타입니다.",
           "소스 비공개: 저장소를 찾지 못했고 약관에도 라이선스가 명시되어 있지 않습니다.",
-          "확인한 최신 버전: 0.92.7, 2026년 12월 18일 공개."
+          "확인한 최신 버전: 0.93.1, 2026년 12월 22일 공개."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Turnstone을 직접 테스트하지 않았습니다. 이 리뷰는 제공사의 사실 페이지, 변경 기록, 정책, 안내서를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2786,6 +3407,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "예전 주소 [myturnstone.ai](https://myturnstone.ai)는 turnstone.bot으로 연결됩니다. 제공사는 이 앱이 오픈소스 프로젝트 Turnstone Labs나 항공우주 기업 Turnstone.AI와 무관하다고 밝힙니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Turnstone 설치 방법",
+        "content": [
+          "**내려받기부터 첫 검토 작업까지.**"
+        ],
+        "numberedItems": [
+          "[turnstone.bot/download](https://turnstone.bot/download)에서 Mac, Windows, Linux용 앱을 받습니다.",
+          "ChatGPT, Claude, Gemini 계정을 연결하거나 API 키를 넣거나 로컬 모델용 Ollama를 고릅니다.",
+          "주제나 담당 업무별로 에이전트를 열거나 만듭니다.",
+          "작업 폴더, 파일, Skills, 연결 앱으로 맥락을 줍니다.",
+          "원하는 결과를 설명하고, 승인 요청은 확인한 뒤 수락합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구사항",
+        "content": [
+          "**제공사가 밝힌 플랫폼입니다.**"
+        ],
+        "items": [
+          "**Mac:** Apple Silicon용과 Intel용.",
+          "**Windows:** 64비트(x64).",
+          "**Linux:** Ubuntu 24.04 이상, x64, `.deb` 패키지.",
+          "**자체 서버(선택):** Ubuntu x86-64, CPU 2개, RAM 4GB."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -2796,11 +3444,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Turnstone": "0.92.7"
+            "Turnstone": "0.93.1"
           },
           {
             "항목": "공개일",
-            "Turnstone": "2026년 12월 18일"
+            "Turnstone": "2026년 12월 22일"
           },
           {
             "항목": "라이선스",
@@ -2853,12 +3501,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "항목": "Ollama",
             "프로젝트 설명": "내 컴퓨터의 로컬 모델, 오프라인에서도 가능",
-            "한계": "설정 가이드 미확인"
+            "한계": "에이전트별 모델 선택"
           },
           {
             "항목": "기타 엔드포인트",
             "프로젝트 설명": "OpenAI 호환(LM Studio 등), 로컬 CLI 에이전트",
-            "한계": "PromptQuorum 미검증"
+            "한계": "에이전트별 설정"
           },
           {
             "항목": "크레딧",
@@ -2867,11 +3515,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**주간 요약:** “매주 월요일 9시에 지난주 고객 의견을 요약해 줘”처럼 루틴을 요청합니다.",
+          "**보내지 않는 초안:** “금요일 회의에 대한 Sam 답장을 작성하되 보내지는 마.”",
+          "**기억 확인:** 사이드바의 Brain을 열어 잘못된 내용을 고칩니다.",
+          "**모델 교체:** 대화 중간에 에이전트의 모델을 바꿉니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**모호한 요청.** [안내서](https://docs.myturnstone.ai)에 따르면 에이전트는 검토를 위해 멈추지 않고 변경할 수 있으므로 범위를 밝힙니다.",
+          "**‘검토 없이 보내기’를 켜 둔 채 두기.** 설정의 연결 앱에서 에이전트별로 확인합니다.",
+          "**루틴이 채팅 권한을 따른다고 생각하기.** 루틴은 따로 저장한 권한을 씁니다.",
+          "**컴퓨터 끄기.** 루틴은 에이전트를 호스팅하는 컴퓨터에서 Turnstone이 실행 중이어야 합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**제공사는 Turnstone이 메모리를 로컬에서 만들어 그곳에 보관한다고 밝히지만, 모델 제공자에게 보낸 작업 내용은 컴퓨터 밖으로 나갑니다.** PromptQuorum은 2026년 12월 22일에 개인정보 처리방침을 읽었으며 네트워크 트래픽은 검사하지 않았습니다."
+          "**제공사는 Turnstone이 메모리를 로컬에서 만들어 그곳에 보관한다고 밝히지만, 모델 제공자에게 보낸 작업 내용은 컴퓨터 밖으로 나갑니다.**"
         ],
         "items": [
           "홈페이지에는 “Turnstone builds its memory locally and keeps it there. We do not hold a copy.”라고 적혀 있습니다.",
@@ -2926,7 +3594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Turnstone은 로컬 모델을 쓸 수 있나요?",
-            "a": "사실 페이지는 오프라인에서도 동작하는 로컬 모델로 Ollama를, 그리고 LM Studio 같은 OpenAI 호환 엔드포인트를 나열합니다. PromptQuorum은 설정 가이드를 읽지 않았고 테스트도 하지 않았습니다."
+            "a": "사실 페이지는 오프라인에서도 동작하는 로컬 모델로 Ollama를, 그리고 LM Studio 같은 OpenAI 호환 엔드포인트를 나열합니다."
           },
           {
             "q": "Turnstone은 오픈소스인가요?",
@@ -2935,6 +3603,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Turnstone은 어떤 플랫폼에서 실행되나요?",
             "a": "사실 페이지는 Mac과 Windows를 제공 중으로, Linux(Ubuntu 24.04 이상)를 베타로, iPhone 앱을 TestFlight 베타로, Android 앱을 초대 전용 베타로 표시합니다. 웹 앱은 곧 출시 예정으로 되어 있습니다."
+          },
+          {
+            "q": "Turnstone과 Hermes Agent는 어떻게 다른가요?",
+            "a": "제공사에 따르면 Turnstone은 터미널이 필요 없는 데스크톱 앱입니다. [Hermes Agent](/ko/power-local-llm/hermes-agent-review)는 스스로 개선하고 지속 기억을 갖춘 개인용 에이전트입니다. Hermes 명령줄 도구가 설치되어 있으면 Turnstone에서 Hermes 로그인도 선택할 수 있습니다."
           }
         ]
       },
@@ -2943,7 +3615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Turnstone은 터미널 없이, 이미 결제 중인 AI 요금제로 상시 AI 에이전트를 앱 전반에서 쓰고 싶고 로컬 모델은 Ollama로 선택하고 싶은 분에게 맞습니다.",
-          "유의할 점: 앱은 소스가 비공개이고, 대부분의 모델 경로는 작업 내용을 클라우드 제공자에게 보내며, 버전은 1.0 미만이고, PromptQuorum은 어떤 기능도 테스트하지 않았습니다."
+          "유의할 점: 앱은 소스가 비공개이고, 대부분의 모델 경로는 작업 내용을 클라우드 제공자에게 보내며, 버전은 1.0 미만입니다."
         ]
       },
       "sources": {
@@ -2951,11 +3623,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[Turnstone facts](https://turnstone.bot/facts) — 플랫폼, 모델, 가격, 개발사.",
-          "[Changelog](https://turnstone.bot/changelog) — 버전 0.92.7과 공개일.",
+          "[Changelog](https://turnstone.bot/changelog) — 버전 0.93.1과 공개일.",
           "[개인정보 처리방침](https://turnstone.bot/privacy) — 데이터 처리와 저장.",
           "[약관](https://turnstone.bot/terms) — 사용 허가와 오픈소스 구성요소.",
           "[홈페이지](https://turnstone.bot) — 메모리 관련 설명과 제공자 목록.",
-          "[사용자 가이드](https://docs.myturnstone.ai) — 에이전트, Brain, 권한."
+          "[사용자 가이드](https://docs.myturnstone.ai) — 에이전트, Brain, 권한.",
+          "[안내서 페이지](https://docs.myturnstone.ai/getting-started): 시작하기, Brain, 권한, 루틴, 2027년 1월 1일 확인."
         ]
       },
       "relatedReading": {
@@ -2967,5 +3640,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
