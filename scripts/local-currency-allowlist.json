@@ -366,6 +366,10 @@
     "src/lib/power-local-llm/articles/voik-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices of Voik ($9, $29, $49, $99 a month, stated in US dollars on voik.app); no hardware or retail prices.",
       "date": "2027-01-01"
+    },
+    "src/lib/power-local-llm/articles/uncensored-ai-writing-cloud.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan and credit prices of aiWriter.ai, Sudowrite, Novelcrafter, Genesis Writer and Underfiction; no hardware or shop prices.",
+      "date": "2027-01-01"
     }
   }
 }
