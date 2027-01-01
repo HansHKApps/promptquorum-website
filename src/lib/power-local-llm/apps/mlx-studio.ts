@@ -4,7 +4,7 @@
 // the jjang-ai/vmlx GitHub repository (README, LICENSE Apache-2.0, SECURITY.md, docs/reference/configuration.md, docs/guides/server.md) and release v1.6.104 (published 2026-12-25, DMG and wheel assets).
 // Maker benchmark claims (speed-ups against LM Studio, tokens per second on named Macs) are not repeated in the review; "signed and notarized" is attributed to the maker's download page.
 // HQ: the site names Eric Jinho Jang (author) and the download page names ShieldStack LLC (Developer ID signer); no address or country in any primary source, no privacy or imprint page -> no flag.
-// Last upstream update: v1.6.104 release 2026-12-25 -> NOT stale (3-month rule).
+// Last upstream update: v1.6.106 release 2026-12-26 (read 2027-01-01) -> NOT stale (3-month rule).
 // compare: inference-engines segment (openaiApi, appleSilicon, distributed), values from the vMLX README and the download page.
 
 import type { ToolRecord } from './types'
@@ -47,13 +47,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'mlx-studio-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.6.104',
-    versionSourceUrl: 'https://github.com/jjang-ai/vmlx/releases/tag/v1.6.104',
+    date: '2027-01-01',
+    version: '1.6.106',
+    versionSourceUrl: 'https://github.com/jjang-ai/vmlx/releases/tag/v1.6.106',
   },
   compare: { openaiApi: true, appleSilicon: true, distributed: true },
   verdict: 'Best for Apple Silicon Mac owners who want one free app for local chat, image generation and a local OpenAI-compatible API; limited by a standalone server that the documentation says listens on all network interfaces with no key by default, no privacy policy or stated country, and maker speed claims PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // v1.6.104 release published 2026-12-25, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/jjang-ai/vmlx/releases/tag/v1.6.104',
+  lastUpstreamUpdate: '2026-12-26', // v1.6.106 release published 2026-12-26, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/jjang-ai/vmlx/releases/tag/v1.6.106',
 }
