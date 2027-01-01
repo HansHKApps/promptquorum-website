@@ -1899,6 +1899,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'vocaldi-review',
       'voiceflow-review',
       'vocatim-review',
       'viska-review',

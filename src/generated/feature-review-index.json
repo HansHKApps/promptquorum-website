@@ -6178,5 +6178,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "voiceflow-review",
     "url": "/power-local-llm/voiceflow-review"
+  },
+  "vocaldi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocaldi-review",
+    "url": "/power-local-llm/vocaldi-review"
   }
 }

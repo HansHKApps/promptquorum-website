@@ -6299,6 +6299,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vocaldi-review",
+        "title": "Vocaldi Review: Replay a Dictation and Transcribe It Again",
+        "url": "/power-local-llm/vocaldi-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voiceflow-review",
         "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
         "url": "/power-local-llm/voiceflow-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/separatevocals-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voxtmini-review",
-        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
-        "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 596,
+    "totalCount": 597,
     "capped": true
   },
   "Piper TTS": {
@@ -51205,14 +51205,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "voiceflow-review",
-        "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
-        "url": "/power-local-llm/voiceflow-review",
+        "slug": "vocaldi-review",
+        "title": "Vocaldi Review: Replay a Dictation and Transcribe It Again",
+        "url": "/power-local-llm/vocaldi-review",
         "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 1077,
+    "totalCount": 1078,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55482,6 +55482,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Vocaldi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocaldi-review",
+        "title": "Vocaldi Review: Replay a Dictation and Transcribe It Again",
+        "url": "/power-local-llm/vocaldi-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,
