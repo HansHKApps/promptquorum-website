@@ -4,7 +4,7 @@
 // nox-hq.dev (home, get-started, enterprise, impressum, terms; /privacy returns the home page, so no privacy policy page was found).
 // HQ: Impressum gives klarlabs-studio, Felix Geelhaar, Munich, Germany -> DE.
 // Not in a compare segment: no 'code-review' or security segment exists in compare-schema.ts.
-// Last upstream update: commit 2026-12-25 (release v1.74.0 2026-12-23) -> NOT stale.
+// Last upstream update: 2027-01-01 (repository change; release v1.77.0 2026-12-31, checked 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installOn: ['mac', 'linux'],
-  installEvidence: 'README and get-started page: `brew install felixgeelhaar/tap/nox` (macOS/Linux); release v1.74.0 has tar.gz/zip binaries for darwin, linux, windows (no installer); checked 2026-12-25',
+  installEvidence: 'README and get-started page: `brew install --cask felixgeelhaar/tap/nox` (macOS/Linux, re-read 2027-01-01); release v1.74.0 has tar.gz/zip binaries for darwin, linux, windows (no installer); checked 2026-12-25',
   hqCountry: 'DE',
   hqCountrySource: 'https://nox-hq.dev/impressum',
   mcpSupport: true, // README: `nox serve` MCP server on stdio
@@ -56,6 +56,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { mcp: true, ollama: true, securityScan: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // newest commit on main
+  lastUpstreamUpdate: '2027-01-01', // newest commit on main
   lastUpstreamUpdateSource: 'https://github.com/Nox-HQ/nox/commits/main',
 }
