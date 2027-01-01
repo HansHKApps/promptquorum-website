@@ -1,7 +1,7 @@
 // Voik Review: voice agent for the Mac that works with local Ollama models
 // Slug: voik-review
 // Sources read 2027-01-01: voik.app (home, windows, press, privacy, terms), github.com/tenlyra-ai/voik releases, docs.ollama.com/context-length, maker email.
-// Closed source. Not hands-on tested, no network capture. Fact file: docs/name-search-facts/voik.md. No founder badge.
+// Closed source. Not hands-on tested, no network capture. Fact file: docs/name-search-facts/voik.md. Maker comment added 2027-01-01 (Ilya Ryabov). No founder badge.
 import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Closed source; Mac build signed and notarized according to the maker.",
           "$9 a month with your own AI after 7 free days; plans with AI included from $29.",
-          "Latest Mac version read: 0.2.0, published on 1 January 2027."
+          "Latest Mac version read: 0.3.1, published on 1 January 2027."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -86,6 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
       },
+      {"label": "From the Maker", "anchor": "from-the-maker"},
       {
         "label": "FAQ",
         "anchor": "faq"
@@ -180,7 +181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Voik": "0.2.0 (Mac); 0.1.3 beta (Windows)"
+            "Voik": "0.3.1 (Mac); 0.3.1 beta (Windows)"
           },
           {
             "Attribute": "Last update",
@@ -238,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Mode": "Speech with own AI",
-            "What the maker says": "Recognised by macOS on the Mac if your language is available offline"
+            "What the maker says": "Recognised by macOS on the Mac if your language is available offline; or by an optional free download"
           }
         ]
       },
@@ -250,6 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "On a Voik plan, the request, parts of the screen and matching notes go through the maker’s server to Anthropic, and speech goes to ElevenLabs.",
+          "According to the maker, the Mac app also offers a free voice and free listening as optional downloads. Once downloaded, and with ElevenLabs switched off, speech is handled on the Mac in the languages they know; the voice needs macOS 15, and Windows does not have either yet.",
           "With your own cloud key they go straight to that provider; with a local model they stay on your computer, while the server only checks your subscription.",
           "If macOS cannot recognise your language offline, you can switch on Apple’s online recognition, which sends the sound to Apple; it is off until you agree.",
           "The maker says Voik asks before sending, deleting or publishing and does not press payment buttons it recognises, but can miss one, such as an icon without a label.",
@@ -287,6 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "From the Maker", "content": ["Ilya Ryabov, founder of Voik, sent this comment to PromptQuorum. It is the maker's own account, not PromptQuorum's independent assessment, and PromptQuorum has not tested Voik.", "“I used OpenAI's Skydive on a Pro plan, and in about two days of work my limits were gone. That is expensive for something you want to use all day.”", "“So we made Voik: an agent you can keep working with, and one that lets you connect the AI you choose, whether that is your own key for Claude, GPT, Gemini or others, or a local model on your own computer. How much you can use it then depends on your own key or your own computer, not on our plan.”", "“Next come the phone apps: give your Mac a task from the phone, watch the steps and answer its questions. They are in testing now and not released.”"], "note": "— Ilya Ryabov, founder of Voik"},
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -297,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which languages does Voik understand?",
-            "a": "The app is available in ten languages, among them English, German, French, Spanish, Portuguese, Chinese, Japanese and Korean. With your own AI, speech is recognised by macOS if the language is available offline."
+            "a": "The app is available in ten languages, among them English, German, French, Spanish, Portuguese, Chinese, Japanese and Korean. With your own AI, speech is recognised by macOS if the language is available offline. According to the maker, the Mac app also offers an optional free listening download for 12 languages."
           },
           {
             "q": "Do I need a lot of memory for a local model?",
@@ -424,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Closed Source; der Mac-Build ist laut Anbieter signiert und notarisiert.",
           "Mit eigener KI nach 7 Gratistagen 9 $ im Monat; Tarife mit KI ab 29 $.",
-          "Neueste gelesene Mac-Version: 0.2.0, veröffentlicht am 1. Januar 2027."
+          "Neueste gelesene Mac-Version: 0.3.1, veröffentlicht am 1. Januar 2027."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -462,6 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "Alternativen",
         "anchor": "vs-alternatives"
       },
+      {"label": "Vom Entwickler", "anchor": "from-the-maker"},
       {
         "label": "FAQ",
         "anchor": "faq"
@@ -556,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Voik": "0.2.0 (Mac); 0.1.3 Beta (Windows)"
+            "Voik": "0.3.1 (Mac); 0.3.1 Beta (Windows)"
           },
           {
             "Merkmal": "Letztes Update",
@@ -614,7 +618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Modus": "Sprache mit eigener KI",
-            "Angaben des Anbieters": "Von macOS auf dem Mac erkannt, wenn Ihre Sprache offline verfügbar ist"
+            "Angaben des Anbieters": "Von macOS auf dem Mac erkannt, wenn Ihre Sprache offline verfügbar ist; oder durch einen optionalen kostenlosen Download"
           }
         ]
       },
@@ -626,6 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Im Voik-Tarif gehen Anfrage, Teile des Bildschirms und passende Notizen über den Server des Anbieters an Anthropic, die Sprache an ElevenLabs.",
+          "Laut Hersteller bietet die Mac-App außerdem eine kostenlose Stimme und eine kostenlose Spracherkennung als optionale Downloads. Sind sie geladen und ist ElevenLabs ausgeschaltet, wird Sprache in den unterstützten Sprachen auf dem Mac verarbeitet; die Stimme braucht macOS 15, und unter Windows gibt es beides noch nicht.",
           "Mit eigenem Cloud-Schlüssel gehen sie direkt an diesen Anbieter; mit lokalem Modell bleiben sie auf Ihrem Rechner, der Server prüft nur das Abo.",
           "Kann macOS Ihre Sprache offline nicht erkennen, können Sie Apples Online-Erkennung aktivieren, die den Ton an Apple sendet; ohne Zustimmung ist sie aus.",
           "Laut Anbieter fragt Voik vor dem Senden, Löschen oder Veröffentlichen nach und drückt erkannte Bezahlschaltflächen nicht, kann aber eine übersehen, etwa ein Symbol ohne Beschriftung.",
@@ -663,6 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "Vom Entwickler", "content": ["Ilya Ryabov, Gründer von Voik, hat PromptQuorum diesen Kommentar geschickt. Es ist die eigene Darstellung des Herstellers, keine unabhängige Einschätzung von PromptQuorum, und PromptQuorum hat Voik nicht getestet.", "“Ich habe Skydive von OpenAI mit einem Pro-Tarif genutzt, und nach etwa zwei Tagen Arbeit war mein Kontingent aufgebraucht. Das ist teuer für etwas, das man den ganzen Tag nutzen will.”", "“Deshalb haben wir Voik gebaut: einen Agenten, mit dem man weiterarbeiten kann und an den man die KI seiner Wahl anschließt, sei es mit dem eigenen Schlüssel für Claude, GPT, Gemini oder andere, sei es mit einem lokalen Modell auf dem eigenen Computer. Wie viel man ihn nutzen kann, hängt dann vom eigenen Schlüssel oder vom eigenen Computer ab, nicht von unserem Tarif.”", "“Als Nächstes kommen die Smartphone-Apps: dem Mac vom Telefon aus eine Aufgabe geben, die Schritte verfolgen und seine Fragen beantworten. Sie werden derzeit getestet und sind noch nicht veröffentlicht.”"], "note": "— Ilya Ryabov, Gründer von Voik"},
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
@@ -673,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Sprachen versteht Voik?",
-            "a": "Die App gibt es in zehn Sprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Chinesisch, Japanisch und Koreanisch. Mit eigener KI erkennt macOS die Sprache, wenn sie offline verfügbar ist."
+            "a": "Die App gibt es in zehn Sprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch, Chinesisch, Japanisch und Koreanisch. Mit eigener KI erkennt macOS die Sprache, wenn sie offline verfügbar ist. Laut Hersteller bietet die Mac-App zudem eine optionale, kostenlose Spracherkennung zum Herunterladen für 12 Sprachen."
           },
           {
             "q": "Brauche ich viel Speicher für ein lokales Modell?",
@@ -800,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Código cerrado; según el fabricante, la versión para Mac está firmada y notarizada.",
           "9 $ al mes con tu propia IA tras 7 días gratis; planes con IA desde 29 $.",
-          "Última versión para Mac consultada: 0.2.0, publicada el 1 de enero de 2027."
+          "Última versión para Mac consultada: 0.3.1, publicada el 1 de enero de 2027."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -838,6 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
       },
+      {"label": "Del creador", "anchor": "from-the-maker"},
       {
         "label": "Preguntas frecuentes",
         "anchor": "faq"
@@ -932,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versión",
-            "Voik": "0.2.0 (Mac); 0.1.3 beta (Windows)"
+            "Voik": "0.3.1 (Mac); 0.3.1 beta (Windows)"
           },
           {
             "Característica": "Última actualización",
@@ -990,7 +997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Modo": "Voz con tu IA",
-            "Lo que dice el fabricante": "La reconoce macOS en el Mac si tu idioma está disponible sin conexión"
+            "Lo que dice el fabricante": "La reconoce macOS en el Mac si tu idioma está disponible sin conexión; o mediante una descarga gratuita opcional"
           }
         ]
       },
@@ -1002,6 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Con un plan de Voik, la petición, partes de la pantalla y notas relacionadas pasan por su servidor a Anthropic, y la voz va a ElevenLabs.",
+          "Según el fabricante, la app para Mac también ofrece una voz gratuita y un reconocimiento de voz gratuito como descargas opcionales. Una vez descargados y con ElevenLabs desactivado, la voz se procesa en el Mac en los idiomas que admiten; la voz necesita macOS 15 y en Windows todavía no están.",
           "Con tu clave en la nube van directamente a ese proveedor; con un modelo local se quedan en tu equipo y el servidor solo comprueba la suscripción.",
           "Si macOS no reconoce tu idioma sin conexión, puedes activar el reconocimiento en línea de Apple, que envía el sonido a Apple; está desactivado hasta que aceptes.",
           "El fabricante dice que Voik pregunta antes de enviar, borrar o publicar y no pulsa botones de pago que reconoce, pero puede pasar uno por alto, como un icono sin etiqueta.",
@@ -1039,6 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "Del creador", "content": ["Ilya Ryabov, fundador de Voik, envió este comentario a PromptQuorum. Es el relato del propio fabricante, no una valoración independiente de PromptQuorum, y PromptQuorum no ha probado Voik.", "“Usé Skydive de OpenAI con un plan Pro y, en unos dos días de trabajo, se me habían agotado los límites. Es caro para algo que quieres usar todo el día.”", "“Por eso hicimos Voik: un agente con el que puedes seguir trabajando y que te permite conectar la IA que elijas, ya sea con tu propia clave de Claude, GPT, Gemini u otras, o con un modelo local en tu propio ordenador. Así, cuánto puedes usarlo depende de tu clave o de tu ordenador, no de nuestro plan.”", "“Lo siguiente son las apps para el teléfono: encargar una tarea a tu Mac desde el móvil, ver los pasos y responder a sus preguntas. Están ahora en pruebas y no se han publicado.”"], "note": "— Ilya Ryabov, fundador de Voik"},
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1049,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas entiende Voik?",
-            "a": "La app está en diez idiomas, entre ellos español, inglés, alemán, francés, portugués, chino, japonés y coreano. Con tu propia IA, macOS reconoce la voz si el idioma está disponible sin conexión."
+            "a": "La app está en diez idiomas, entre ellos español, inglés, alemán, francés, portugués, chino, japonés y coreano. Con tu propia IA, macOS reconoce la voz si el idioma está disponible sin conexión. Según el fabricante, la app para Mac ofrece además una descarga gratuita y opcional de reconocimiento de voz para 12 idiomas."
           },
           {
             "q": "¿Necesito mucha memoria para un modelo local?",
@@ -1176,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Code fermé ; version Mac signée et notariée selon l’éditeur.",
           "9 $ par mois avec votre IA après 7 jours gratuits ; forfaits avec IA dès 29 $.",
-          "Dernière version Mac consultée : 0.2.0, publiée le 1er janvier 2027."
+          "Dernière version Mac consultée : 0.3.1, publiée le 1er janvier 2027."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -1214,6 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
       },
+      {"label": "Le mot de l’éditeur", "anchor": "from-the-maker"},
       {
         "label": "FAQ",
         "anchor": "faq"
@@ -1308,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Caractéristique": "Version",
-            "Voik": "0.2.0 (Mac) ; 0.1.3 bêta (Windows)"
+            "Voik": "0.3.1 (Mac) ; 0.3.1 bêta (Windows)"
           },
           {
             "Caractéristique": "Dernière mise à jour",
@@ -1366,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Mode": "Voix avec votre IA",
-            "Ce que dit l’éditeur": "Reconnue par macOS sur le Mac si votre langue est disponible hors ligne"
+            "Ce que dit l’éditeur": "Reconnue par macOS sur le Mac si votre langue est disponible hors ligne ; ou par un téléchargement gratuit facultatif"
           }
         ]
       },
@@ -1378,6 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Avec un forfait Voik, la demande, des parties de l’écran et des notes liées transitent par son serveur vers Anthropic, et la voix vers ElevenLabs.",
+          "Selon l’éditeur, l’application Mac propose aussi une voix gratuite et une reconnaissance vocale gratuite en téléchargement facultatif. Une fois téléchargées et ElevenLabs désactivé, la parole est traitée sur le Mac dans les langues prises en charge ; la voix nécessite macOS 15 et Windows ne les propose pas encore.",
           "Avec votre clé cloud, elles vont directement à ce fournisseur ; avec un modèle local, elles restent sur votre ordinateur et le serveur ne vérifie que l’abonnement.",
           "Si macOS ne reconnaît pas votre langue hors ligne, vous pouvez activer la reconnaissance en ligne d’Apple, qui lui envoie le son ; elle reste désactivée sans votre accord.",
           "L’éditeur dit que Voik demande avant d’envoyer, supprimer ou publier et n’appuie pas sur les boutons de paiement reconnus, mais peut en manquer un, par exemple une icône sans libellé.",
@@ -1415,6 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "Le mot de l’éditeur", "content": ["Ilya Ryabov, fondateur de Voik, a envoyé ce commentaire à PromptQuorum. C’est le récit de l’éditeur lui-même, et non une évaluation indépendante de PromptQuorum ; PromptQuorum n’a pas testé Voik.", "“J’ai utilisé Skydive d’OpenAI avec un forfait Pro et, en environ deux jours de travail, mes limites étaient épuisées. C’est cher pour un outil que l’on veut utiliser toute la journée.”", "“Nous avons donc créé Voik : un agent avec lequel on peut continuer à travailler et auquel on connecte l’IA de son choix, avec sa propre clé pour Claude, GPT, Gemini ou d’autres, ou avec un modèle local sur son propre ordinateur. La quantité d’utilisation dépend alors de votre clé ou de votre ordinateur, pas de notre forfait.”", "“Viennent ensuite les applications pour téléphone : confier une tâche à son Mac depuis le téléphone, suivre les étapes et répondre à ses questions. Elles sont actuellement en test et ne sont pas encore publiées.”"], "note": "— Ilya Ryabov, fondateur de Voik"},
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1425,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues Voik comprend-il ?",
-            "a": "L’application existe en dix langues, dont le français, l’anglais, l’allemand, l’espagnol, le portugais, le chinois, le japonais et le coréen. Avec votre IA, macOS reconnaît la parole si la langue est disponible hors ligne."
+            "a": "L’application existe en dix langues, dont le français, l’anglais, l’allemand, l’espagnol, le portugais, le chinois, le japonais et le coréen. Avec votre IA, macOS reconnaît la parole si la langue est disponible hors ligne. Selon l’éditeur, l’application Mac propose aussi en option une reconnaissance vocale gratuite à télécharger, pour 12 langues."
           },
           {
             "q": "Faut-il beaucoup de mémoire pour un modèle local ?",
@@ -1552,7 +1564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "クローズドソース。開発元によるとMac版は署名と公証済みです。",
           "自分のAIを使う場合、7日間無料、以後月9ドル。AI込みプランは29ドルから。",
-          "確認した最新のMac版は0.2.0（2027年1月1日公開）。"
+          "確認した最新のMac版は0.3.1（2027年1月1日公開）。"
         ],
         "updatedDate": "2027-01-01"
       }
@@ -1590,6 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "代替ツール",
         "anchor": "vs-alternatives"
       },
+      {"label": "開発元から", "anchor": "from-the-maker"},
       {
         "label": "よくある質問",
         "anchor": "faq"
@@ -1684,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Voik": "0.2.0（Mac）、0.1.3ベータ（Windows）"
+            "Voik": "0.3.1（Mac）、0.3.1ベータ（Windows）"
           },
           {
             "項目": "最終更新",
@@ -1742,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "方式": "自分のAIでの音声",
-            "開発元の説明": "言語がオフライン対応ならmacOSがMac上で認識"
+            "開発元の説明": "言語がオフライン対応ならmacOSがMac上で認識。任意の無料ダウンロード機能でも可能"
           }
         ]
       },
@@ -1754,6 +1767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Voikのプランでは、依頼、画面の一部、関連メモがサーバー経由でAnthropicに、音声はElevenLabsに送られます。",
+          "開発元によると、Mac版では無料の音声と無料の聞き取り機能も任意でダウンロードできます。ダウンロード後にElevenLabsをオフにすると、対応言語の音声はMac上で処理されます。音声にはmacOS 15が必要で、Windowsにはまだどちらもありません。",
           "自分のクラウドキーではその事業者に直接送られ、ローカルモデルではパソコン内にとどまります。サーバーは契約の確認のみです。",
           "macOSがオフラインで認識できない言語では、Appleのオンライン認識を有効にできます。音声がAppleに送られ、同意するまで無効です。",
           "開発元は、送信・削除・公開の前に確認し、認識した支払いボタンは押さないとしていますが、ラベルのないアイコンなどは見落とす可能性があります。",
@@ -1791,6 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "開発元から", "content": ["Voikの創業者Ilya Ryabov氏がPromptQuorumに寄せたコメントです。これは開発元自身の説明であり、PromptQuorumの独自評価ではありません。PromptQuorumはVoikをテストしていません。", "「OpenAIのSkydiveをProプランで使っていたところ、作業を始めて約2日で利用上限に達してしまいました。一日中使いたいものとしては高すぎます。」", "「そこで私たちはVoikを作りました。使い続けられるエージェントであり、好きなAIを接続できます。Claude、GPT、Geminiなどの自分のキーでも、自分のコンピューター上のローカルモデルでもかまいません。どれだけ使えるかは、私たちのプランではなく、自分のキーや自分のコンピューターによって決まります。」", "「次はスマートフォンアプリです。スマートフォンからMacにタスクを任せ、手順を見守り、質問に答えられます。現在テスト中で、まだ公開されていません。」"], "note": "— Voik創業者 Ilya Ryabov氏"},
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -1801,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Voikは日本語に対応していますか？",
-            "a": "アプリは日本語を含む10言語に対応しています。自分のAIを使う場合、日本語がMacでオフライン利用できればmacOSが音声を認識します。利用できない場合はAppleのオンライン認識かElevenLabsキーが必要です。"
+            "a": "アプリは日本語を含む10言語に対応しています。自分のAIを使う場合、日本語がMacでオフライン利用できればmacOSが音声を認識します。利用できない場合はAppleのオンライン認識かElevenLabsキーが必要です。開発元によると、Mac版には任意でダウンロードできる無料の聞き取り機能（12言語対応）もあります。"
           },
           {
             "q": "ローカルモデルには大容量メモリが必要ですか？",
@@ -1928,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Código fechado; segundo o fabricante, a versão para Mac é assinada e notarizada.",
           "US$ 9 por mês com sua IA após 7 dias grátis; planos com IA a partir de US$ 29.",
-          "Última versão para Mac consultada: 0.2.0, publicada em 1º de janeiro de 2027."
+          "Última versão para Mac consultada: 0.3.1, publicada em 1º de janeiro de 2027."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -1966,6 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
       },
+      {"label": "Do criador", "anchor": "from-the-maker"},
       {
         "label": "Perguntas frequentes",
         "anchor": "faq"
@@ -2060,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versão",
-            "Voik": "0.2.0 (Mac); 0.1.3 beta (Windows)"
+            "Voik": "0.3.1 (Mac); 0.3.1 beta (Windows)"
           },
           {
             "Característica": "Última atualização",
@@ -2118,7 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Modo": "Voz com sua IA",
-            "O que o fabricante diz": "Reconhecida pelo macOS no Mac se o seu idioma estiver disponível offline"
+            "O que o fabricante diz": "Reconhecida pelo macOS no Mac se o seu idioma estiver disponível offline; ou por um download gratuito opcional"
           }
         ]
       },
@@ -2130,6 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "No plano do Voik, o pedido, partes da tela e notas relacionadas passam pelo servidor dele até a Anthropic, e a voz vai para a ElevenLabs.",
+          "Segundo o fabricante, o app para Mac também oferece uma voz gratuita e um reconhecimento de fala gratuito como downloads opcionais. Depois de baixados e com o ElevenLabs desligado, a fala é processada no Mac nos idiomas suportados; a voz exige macOS 15, e o Windows ainda não tem nenhum dos dois.",
           "Com sua chave na nuvem, vão direto ao provedor; com modelo local, ficam no seu computador e o servidor só confere a assinatura.",
           "Se o macOS não reconhecer seu idioma offline, você pode ativar o reconhecimento online da Apple, que envia o som à Apple; fica desligado até você aceitar.",
           "O fabricante diz que o Voik pergunta antes de enviar, apagar ou publicar e não aperta botões de pagamento que reconhece, mas pode deixar passar um, como um ícone sem rótulo.",
@@ -2167,6 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "Do criador", "content": ["Ilya Ryabov, fundador do Voik, enviou este comentário à PromptQuorum. É o relato do próprio fabricante, não uma avaliação independente da PromptQuorum, e a PromptQuorum não testou o Voik.", "“Usei o Skydive da OpenAI em um plano Pro e, em cerca de dois dias de trabalho, meus limites tinham acabado. Isso é caro para algo que você quer usar o dia inteiro.”", "“Então criamos o Voik: um agente com o qual dá para continuar trabalhando e que permite conectar a IA que você escolher, seja com sua própria chave do Claude, GPT, Gemini ou outras, seja com um modelo local no seu próprio computador. Assim, quanto você pode usá-lo depende da sua chave ou do seu computador, não do nosso plano.”", "“Em seguida vêm os apps para celular: dar uma tarefa ao Mac pelo telefone, acompanhar os passos e responder às perguntas dele. Eles estão em testes e ainda não foram lançados.”"], "note": "— Ilya Ryabov, fundador do Voik"},
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -2177,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas o Voik entende?",
-            "a": "O app está em dez idiomas, entre eles português, inglês, alemão, francês, espanhol, chinês, japonês e coreano. Com sua IA, o macOS reconhece a fala se o idioma estiver disponível offline."
+            "a": "O app está em dez idiomas, entre eles português, inglês, alemão, francês, espanhol, chinês, japonês e coreano. Com sua IA, o macOS reconhece a fala se o idioma estiver disponível offline. Segundo o fabricante, o app para Mac também oferece um download gratuito e opcional de reconhecimento de fala para 12 idiomas."
           },
           {
             "q": "Preciso de muita memória para um modelo local?",
@@ -2304,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مغلق المصدر؛ ويقول المطوّر إن نسخة Mac موقّعة وموثّقة.",
           "9 دولارات شهرياً مع ذكائك الخاص بعد 7 أيام مجانية؛ والخطط المتضمنة للذكاء الاصطناعي من 29 دولاراً.",
-          "أحدث إصدار Mac اطلعنا عليه: 0.2.0، صدر في 1 يناير 2027."
+          "أحدث إصدار Mac اطلعنا عليه: 0.3.1، صدر في 1 يناير 2027."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -2342,6 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "البدائل",
         "anchor": "vs-alternatives"
       },
+      {"label": "من المطوّر", "anchor": "from-the-maker"},
       {
         "label": "الأسئلة الشائعة",
         "anchor": "faq"
@@ -2436,7 +2455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخاصية": "الإصدار",
-            "Voik": "0.2.0 (Mac)؛ 0.1.3 تجريبي (Windows)"
+            "Voik": "0.3.1 (Mac)؛ 0.3.1 تجريبي (Windows)"
           },
           {
             "الخاصية": "آخر تحديث",
@@ -2494,7 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الوضع": "الصوت مع ذكائك",
-            "ما يقوله المطوّر": "يتعرف عليه macOS على الجهاز إذا كانت لغتك متاحة دون اتصال"
+            "ما يقوله المطوّر": "يتعرف عليه macOS على الجهاز إذا كانت لغتك متاحة دون اتصال؛ أو عبر تنزيل مجاني اختياري"
           }
         ]
       },
@@ -2506,6 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "في خطة Voik يمر الطلب وأجزاء من الشاشة والملاحظات ذات الصلة عبر خادمه إلى Anthropic، ويذهب الصوت إلى ElevenLabs.",
+          "بحسب المطوّر، يقدّم تطبيق Mac أيضاً صوتاً مجانياً وخاصية مجانية للتعرف على الكلام كتنزيلين اختياريين. وبعد تنزيلهما مع إيقاف ElevenLabs يُعالَج الكلام على جهاز Mac باللغات التي يدعمانها؛ ويحتاج الصوت إلى macOS 15، ولا يتوفر أي منهما على Windows بعد.",
           "مع مفتاحك السحابي تذهب مباشرة إلى المزود؛ ومع النموذج المحلي تبقى على جهازك ويتحقق الخادم من الاشتراك فقط.",
           "إذا لم يتعرف macOS على لغتك دون اتصال، يمكنك تفعيل خدمة Apple عبر الإنترنت التي ترسل الصوت إلى Apple؛ وهي معطلة حتى توافق.",
           "يقول المطوّر إن Voik يسأل قبل الإرسال أو الحذف أو النشر ولا يضغط أزرار الدفع التي يتعرف عليها، لكنه قد يفوته زر، مثل أيقونة بلا تسمية.",
@@ -2543,6 +2563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "من المطوّر", "content": ["أرسل Ilya Ryabov، مؤسس Voik، هذا التعليق إلى PromptQuorum. وهو رواية المطوّر نفسه، وليس تقييماً مستقلاً من PromptQuorum، كما أن PromptQuorum لم تختبر Voik.", "“استخدمت Skydive من OpenAI على خطة Pro، وخلال نحو يومين من العمل نفدت حدود استخدامي. هذا مكلف لشيء تريد استخدامه طوال اليوم.”", "“لذلك صنعنا Voik: وكيلاً يمكنك مواصلة العمل معه، ويتيح لك ربط الذكاء الاصطناعي الذي تختاره، سواء بمفتاحك الخاص لـ Claude أو GPT أو Gemini أو غيرها، أو بنموذج محلي على حاسوبك. وعندها يعتمد مقدار استخدامك له على مفتاحك أو حاسوبك، لا على خطتنا.”", "“والخطوة التالية تطبيقات الهاتف: أن تكلّف جهاز Mac بمهمة من الهاتف، وتتابع الخطوات وتجيب عن أسئلته. وهي قيد الاختبار الآن ولم تُطرح بعد.”"], "note": "— Ilya Ryabov، مؤسس Voik"},
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -2553,7 +2574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما اللغات التي يفهمها Voik؟",
-            "a": "التطبيق متاح بعشر لغات منها الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية والصينية واليابانية والكورية، وليست العربية من بينها بحسب قائمة المطوّر."
+            "a": "التطبيق متاح بعشر لغات منها الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية والصينية واليابانية والكورية، وليست العربية من بينها بحسب قائمة المطوّر. وبحسب المطوّر، يقدّم تطبيق Mac أيضاً تنزيلاً مجانياً اختيارياً للتعرف على الكلام بـ 12 لغة."
           },
           {
             "q": "هل يحتاج النموذج المحلي إلى ذاكرة كبيرة؟",
@@ -2680,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "闭源；据开发者称 Mac 版已签名并公证。",
           "自带 AI：免费 7 天后每月 9 美元；含 AI 套餐 29 美元起。",
-          "查阅到的最新 Mac 版本：0.2.0，2027年1月1日发布。"
+          "查阅到的最新 Mac 版本：0.3.1，2027年1月1日发布。"
         ],
         "updatedDate": "2027-01-01"
       }
@@ -2718,6 +2739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "替代方案",
         "anchor": "vs-alternatives"
       },
+      {"label": "开发者的话", "anchor": "from-the-maker"},
       {
         "label": "常见问题",
         "anchor": "faq"
@@ -2812,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "属性": "版本",
-            "Voik": "0.2.0（Mac）；0.1.3 测试版（Windows）"
+            "Voik": "0.3.1（Mac）；0.3.1 测试版（Windows）"
           },
           {
             "属性": "最近更新",
@@ -2870,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "模式": "自带 AI 时的语音",
-            "开发者说明": "若语言支持离线，由 macOS 在本机识别"
+            "开发者说明": "若语言支持离线，由 macOS 在本机识别；或使用可选的免费下载组件"
           }
         ]
       },
@@ -2882,6 +2904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "使用 Voik 套餐时，请求、部分屏幕内容和相关笔记经其服务器发给 Anthropic，语音发给 ElevenLabs。",
+          "据开发者称，Mac 版还提供可选下载的免费语音和免费语音识别。下载后并关闭 ElevenLabs，所支持语言的语音在 Mac 本机处理；语音功能需要 macOS 15，Windows 版目前两者都没有。",
           "使用自己的云端密钥时直接发给该服务商；使用本地模型时留在本机，服务器只核对订阅。",
           "若 macOS 无法离线识别你的语言，可开启 Apple 在线识别，声音会发送给 Apple；未经同意默认关闭。",
           "开发者称 Voik 在发送、删除或发布前会询问，且不会点击识别出的付款按钮，但可能漏掉，例如没有标签的图标。",
@@ -2919,6 +2942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "开发者的话", "content": ["Voik 创始人 Ilya Ryabov 向 PromptQuorum 发来了这段评论。这是开发者本人的说法，并非 PromptQuorum 的独立评价，PromptQuorum 也未测试过 Voik。", "“我用 Pro 套餐使用 OpenAI 的 Skydive，工作大约两天，额度就用完了。对于一个想整天使用的工具来说，这太贵了。”", "“所以我们做了 Voik：一个可以让你持续工作的智能体，并且可以接入你选择的 AI，无论是用你自己的 Claude、GPT、Gemini 等密钥，还是用你自己电脑上的本地模型。这样一来，能用多少取决于你自己的密钥或电脑，而不是我们的套餐。”", "“接下来是手机应用：用手机给 Mac 布置任务，查看执行步骤并回答它的问题。这些应用目前正在测试，尚未发布。”"], "note": "— Voik 创始人 Ilya Ryabov"},
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2929,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Voik 支持哪些语言？",
-            "a": "应用提供十种语言，包括中文、英语、德语、法语、西班牙语、葡萄牙语、日语和韩语。自带 AI 时，语言支持离线才由 macOS 识别。"
+            "a": "应用提供十种语言，包括中文、英语、德语、法语、西班牙语、葡萄牙语、日语和韩语。自带 AI 时，语言支持离线才由 macOS 识别。据开发者称，Mac 版还提供可选的免费语音识别下载，支持 12 种语言。"
           },
           {
             "q": "本地模型需要很大内存吗？",
@@ -3056,7 +3080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "비공개 소스이며, 제작사에 따르면 Mac 빌드는 서명 및 공증되었습니다.",
           "본인 AI 사용 시 7일 무료 후 월 9달러, AI 포함 요금제는 29달러부터입니다.",
-          "확인한 최신 Mac 버전: 2027년 1월 1일 공개된 0.2.0."
+          "확인한 최신 Mac 버전: 2027년 1월 1일 공개된 0.3.1."
         ],
         "updatedDate": "2027-01-01"
       }
@@ -3094,6 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "label": "대안",
         "anchor": "vs-alternatives"
       },
+      {"label": "제작사의 말", "anchor": "from-the-maker"},
       {
         "label": "자주 묻는 질문",
         "anchor": "faq"
@@ -3188,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "속성": "버전",
-            "Voik": "0.2.0(Mac), 0.1.3 베타(Windows)"
+            "Voik": "0.3.1(Mac), 0.3.1 베타(Windows)"
           },
           {
             "속성": "최근 업데이트",
@@ -3246,7 +3271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "방식": "본인 AI의 음성",
-            "제작사 설명": "언어가 오프라인으로 지원되면 macOS가 Mac에서 인식"
+            "제작사 설명": "언어가 오프라인으로 지원되면 macOS가 Mac에서 인식; 또는 선택형 무료 다운로드로 인식"
           }
         ]
       },
@@ -3258,6 +3283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Voik 요금제에서는 요청, 화면 일부, 관련 메모가 제작사 서버를 거쳐 Anthropic으로, 음성은 ElevenLabs로 전송됩니다.",
+          "제작사에 따르면 Mac 앱은 무료 음성과 무료 음성 인식도 선택 다운로드로 제공합니다. 다운로드한 뒤 ElevenLabs를 끄면 지원 언어의 음성은 Mac에서 처리됩니다. 음성에는 macOS 15가 필요하며 Windows에는 아직 둘 다 없습니다.",
           "본인 클라우드 키를 쓰면 해당 업체로 직접 전송되고, 로컬 모델이면 컴퓨터에 남으며 서버는 구독만 확인합니다.",
           "macOS가 오프라인에서 언어를 인식하지 못하면 Apple 온라인 인식을 켤 수 있으며, 음성이 Apple로 전송됩니다. 동의 전에는 꺼져 있습니다.",
           "제작사는 전송, 삭제, 게시 전에 확인하고 인식한 결제 버튼은 누르지 않는다고 밝히지만, 라벨 없는 아이콘처럼 놓칠 수 있습니다.",
@@ -3295,6 +3321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {"id": "from-the-maker", "title": "제작사의 말", "content": ["Voik 창업자 Ilya Ryabov가 PromptQuorum에 보낸 의견입니다. 이는 제작사 자신의 설명이며 PromptQuorum의 독립적인 평가가 아니고, PromptQuorum은 Voik를 테스트하지 않았습니다.", "“저는 Pro 요금제로 OpenAI의 Skydive를 썼는데, 작업한 지 이틀 정도 만에 사용 한도가 모두 소진되었습니다. 하루 종일 쓰고 싶은 도구치고는 비쌉니다.”", "“그래서 Voik를 만들었습니다. 계속 함께 일할 수 있고, Claude, GPT, Gemini 등의 본인 키든 본인 컴퓨터의 로컬 모델이든 원하는 AI를 연결할 수 있는 에이전트입니다. 그러면 얼마나 쓸 수 있는지는 저희 요금제가 아니라 본인의 키나 컴퓨터에 달려 있습니다.”", "“다음은 휴대전화 앱입니다. 휴대전화에서 Mac에 작업을 맡기고, 진행 단계를 지켜보고, 질문에 답할 수 있습니다. 현재 테스트 중이며 아직 출시되지 않았습니다.”"], "note": "— Voik 창업자 Ilya Ryabov"},
       "faq": {
         "id": "faq",
         "title": "자주 묻는 질문",
@@ -3305,7 +3332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Voik는 한국어를 지원합니까?",
-            "a": "앱은 한국어를 포함한 10개 언어를 지원합니다. 본인 AI를 쓸 때는 Mac에서 한국어를 오프라인으로 사용할 수 있으면 macOS가 음성을 인식하고, 그렇지 않으면 Apple 온라인 인식이나 ElevenLabs 키가 필요합니다."
+            "a": "앱은 한국어를 포함한 10개 언어를 지원합니다. 본인 AI를 쓸 때는 Mac에서 한국어를 오프라인으로 사용할 수 있으면 macOS가 음성을 인식하고, 그렇지 않으면 Apple 온라인 인식이나 ElevenLabs 키가 필요합니다. 제작사에 따르면 Mac 앱은 12개 언어를 지원하는 무료 음성 인식 다운로드도 선택 사항으로 제공합니다."
           },
           {
             "q": "로컬 모델에는 메모리가 많이 필요합니까?",
