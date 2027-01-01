@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "How to Set Up Voz",
         numberedItems: [
-          "To try it without writing code, install the CLI on macOS or Linux with `curl -fsSL https://desertant.com/install.sh | sh`, or on Windows with `irm https://desertant.com/install.ps1 | iex` in PowerShell.",
+          "To try it without writing code, install the CLI on an Apple silicon Mac or on Linux with `curl -fsSL https://desertant.com/install.sh | sh`, or on Windows with `irm https://desertant.com/install.ps1 | iex` in PowerShell.",
           "Transcribe a file with `da voz talk.mp4 -t` to get a time on each line. The model is downloaded on first use.",
           "For your own app, add the Swift package, the Gradle dependency or `npm i @desert-ant-labs/voz`.",
           "Download the model during onboarding with `Voz.download()` so the first transcription does not wait.",
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Feeding an unsupported language.** The result is fluent but wrong text, with no error; check the language first with the Ear model.",
           "**Mixed-language recordings.** An open [bug report](https://github.com/Desert-Ant-Labs/desert-ant-core/issues/245) says Voz can follow a language switch mid-recording, so a French caption can come out in English (user report).",
-          "**Calling it from Node.js.** Voz runs in the browser only for JavaScript; use the Swift SDK on a server.",
+          "**Calling it from Node.js.** For JavaScript, Voz runs only in the browser; on a server, use the Swift SDK.",
           "**A long vocabulary list.** The documentation says a long generic list makes transcripts worse."
         ]
       },
@@ -728,7 +728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "Voz einrichten",
         numberedItems: [
-          "Zum Ausprobieren ohne eigenen Code die CLI installieren: unter macOS oder Linux mit `curl -fsSL https://desertant.com/install.sh | sh`, unter Windows in PowerShell mit `irm https://desertant.com/install.ps1 | iex`.",
+          "Zum Ausprobieren ohne eigenen Code die CLI installieren: auf einem Mac mit Apple-Chip oder unter Linux mit `curl -fsSL https://desertant.com/install.sh | sh`, unter Windows in PowerShell mit `irm https://desertant.com/install.ps1 | iex`.",
           "Eine Datei mit `da voz talk.mp4 -t` transkribieren; jede Zeile erhält eine Zeitangabe. Das Modell wird beim ersten Mal geladen.",
           "Für die eigene App das Swift-Paket, die Gradle-Abhängigkeit oder `npm i @desert-ant-labs/voz` einbinden.",
           "Das Modell beim Onboarding mit `Voz.download()` laden, damit die erste Transkription nicht wartet.",
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fazit",
         content: [
           "Voz eignet sich für Entwickler, die Sprache-zu-Text in der eigenen App auf Apple-Geräten, Android, Windows, Linux oder im Web brauchen, in einer von 25 europäischen Sprachen, mit Wortzeitstempeln und laut Projekt ohne Audio an einen Cloud-Dienst zu senden.",
-          "Die Vorbehalte: Es ist ein SDK und keine App; die Lizenz erlaubt Einblick in den Code, ist aber nicht Open Source, mit kostenloser Stufe bis 100.000 Lizenzen im Monat und API-Schlüssel für den Produktivbetrieb; Japanisch, Chinesisch, Koreanisch und Arabisch fehlen, eine Spracherkennung der Sprache gibt es nicht; Tempo- und Genauigkeitswerte stammen vom Projekt."
+          "Die Vorbehalte: Es ist ein SDK und keine App; die Lizenz erlaubt Einblick in den Code, ist aber nicht Open Source, mit kostenloser Stufe bis 100.000 Lizenzen im Monat und API-Schlüssel für den Produktivbetrieb; Japanisch, Chinesisch, Koreanisch und Arabisch fehlen, eine automatische Erkennung der Sprache gibt es nicht; Tempo- und Genauigkeitswerte stammen vom Projekt."
         ]
       },
       sources: {
@@ -1147,7 +1147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "Cómo configurar Voz",
         numberedItems: [
-          "Para probarlo sin escribir código, instala la CLI en macOS o Linux con `curl -fsSL https://desertant.com/install.sh | sh`, o en Windows desde PowerShell con `irm https://desertant.com/install.ps1 | iex`.",
+          "Para probarlo sin escribir código, instala la CLI en un Mac con Apple silicon o en Linux con `curl -fsSL https://desertant.com/install.sh | sh`, o en Windows desde PowerShell con `irm https://desertant.com/install.ps1 | iex`.",
           "Transcribe un archivo con `da voz talk.mp4 -t` para tener la hora en cada línea. El modelo se descarga la primera vez.",
           "Para tu app, añade el paquete Swift, la dependencia de Gradle o `npm i @desert-ant-labs/voz`.",
           "Descarga el modelo en la bienvenida con `Voz.download()` para que la primera transcripción no espere.",
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "Installer et configurer Voz",
         numberedItems: [
-          "Pour essayer sans écrire de code, installez la CLI sur macOS ou Linux avec `curl -fsSL https://desertant.com/install.sh | sh`, ou sous Windows dans PowerShell avec `irm https://desertant.com/install.ps1 | iex`.",
+          "Pour essayer sans écrire de code, installez la CLI sur un Mac Apple silicon ou sous Linux avec `curl -fsSL https://desertant.com/install.sh | sh`, ou sous Windows dans PowerShell avec `irm https://desertant.com/install.ps1 | iex`.",
           "Transcrivez un fichier avec `da voz talk.mp4 -t` pour obtenir un repère horaire par ligne. Le modèle est téléchargé au premier usage.",
           "Pour votre application, ajoutez le paquet Swift, la dépendance Gradle ou `npm i @desert-ant-labs/voz`.",
           "Téléchargez le modèle à l’accueil avec `Voz.download()` pour que la première transcription n’attende pas.",
@@ -1985,7 +1985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "Vozのセットアップ手順",
         numberedItems: [
-          "コードを書かずに試すには、CLIを入れます。macOSとLinuxは`curl -fsSL https://desertant.com/install.sh | sh`、WindowsはPowerShellで`irm https://desertant.com/install.ps1 | iex`です。",
+          "コードを書かずに試すには、CLIを入れます。Appleシリコン搭載MacとLinuxは`curl -fsSL https://desertant.com/install.sh | sh`、WindowsはPowerShellで`irm https://desertant.com/install.ps1 | iex`です。",
           "`da voz talk.mp4 -t`でファイルを文字起こしすると、各行に時刻が付きます。モデルは初回にダウンロードされます。",
           "自分のアプリには、Swiftパッケージ、Gradleの依存関係、または`npm i @desert-ant-labs/voz`を追加します。",
           "初回起動の案内で`Voz.download()`を呼んでモデルを取得しておくと、最初の文字起こしが待たされません。",
@@ -2404,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "如何设置 Voz",
         numberedItems: [
-          "想不写代码先体验，可安装 CLI：macOS 或 Linux 用 `curl -fsSL https://desertant.com/install.sh | sh`，Windows 在 PowerShell 中用 `irm https://desertant.com/install.ps1 | iex`。",
+          "想不写代码先体验，可安装 CLI：Apple 芯片的 Mac 或 Linux 用 `curl -fsSL https://desertant.com/install.sh | sh`，Windows 在 PowerShell 中用 `irm https://desertant.com/install.ps1 | iex`。",
           "用 `da voz talk.mp4 -t` 转写文件，每行带时间。模型在首次使用时下载。",
           "在自己的应用中加入 Swift 包、Gradle 依赖或 `npm i @desert-ant-labs/voz`。",
           "在首次引导时用 `Voz.download()` 下载模型，避免第一次转写等待。",
@@ -2823,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "Como configurar o Voz",
         numberedItems: [
-          "Para experimentar sem programar, instale a CLI no macOS ou Linux com `curl -fsSL https://desertant.com/install.sh | sh`, ou no Windows pelo PowerShell com `irm https://desertant.com/install.ps1 | iex`.",
+          "Para experimentar sem programar, instale a CLI em um Mac com Apple silicon ou no Linux com `curl -fsSL https://desertant.com/install.sh | sh`, ou no Windows pelo PowerShell com `irm https://desertant.com/install.ps1 | iex`.",
           "Transcreva um arquivo com `da voz talk.mp4 -t` para ter o tempo em cada linha. O modelo é baixado no primeiro uso.",
           "No seu app, adicione o pacote Swift, a dependência do Gradle ou `npm i @desert-ant-labs/voz`.",
           "Baixe o modelo na apresentação inicial com `Voz.download()` para a primeira transcrição não esperar.",
@@ -3242,7 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "طريقة إعداد Voz",
         numberedItems: [
-          "للتجربة دون كتابة شيفرة ثبّت الأداة: على macOS أو Linux بالأمر `curl -fsSL https://desertant.com/install.sh | sh`، وعلى Windows في PowerShell بالأمر `irm https://desertant.com/install.ps1 | iex`.",
+          "للتجربة دون كتابة شيفرة ثبّت الأداة: على جهاز Mac بشريحة Apple أو على Linux بالأمر `curl -fsSL https://desertant.com/install.sh | sh`، وعلى Windows في PowerShell بالأمر `irm https://desertant.com/install.ps1 | iex`.",
           "فرّغ ملفاً بالأمر `da voz talk.mp4 -t` لتحصل على الوقت في كل سطر. يُنزّل النموذج عند أول استخدام.",
           "في تطبيقك أضف حزمة Swift أو اعتمادية Gradle أو `npm i @desert-ant-labs/voz`.",
           "نزّل النموذج أثناء شاشة الترحيب عبر `Voz.download()` كي لا ينتظر التفريغ الأول.",
@@ -3661,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "setup",
         title: "Voz 설정 방법",
         numberedItems: [
-          "코드 없이 써 보려면 CLI를 설치합니다. macOS·Linux는 `curl -fsSL https://desertant.com/install.sh | sh`, Windows는 PowerShell에서 `irm https://desertant.com/install.ps1 | iex`입니다.",
+          "코드 없이 써 보려면 CLI를 설치합니다. Apple silicon Mac과 Linux는 `curl -fsSL https://desertant.com/install.sh | sh`, Windows는 PowerShell에서 `irm https://desertant.com/install.ps1 | iex`입니다.",
           "`da voz talk.mp4 -t`로 파일을 받아쓰면 줄마다 시간이 붙습니다. 모델은 처음 사용할 때 내려받습니다.",
           "내 앱에는 Swift 패키지, Gradle 의존성 또는 `npm i @desert-ant-labs/voz`를 추가합니다.",
           "첫 실행 안내 단계에서 `Voz.download()`로 모델을 받아 두면 첫 받아쓰기가 기다리지 않습니다.",

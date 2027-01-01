@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does Sandbook work without an internet connection?",
-        answer: "According to the maker, yes for books, documents, scanned pages and typed text. Only adding a web page needs a connection, and the app fetches that page straight from the site hosting it.",
+        answer: "According to the maker, yes for books, documents, scanned pages and typed text. Only adding a web page or downloading a free classic needs a connection; a web page is fetched straight from the site hosting it.",
         bullets: [
           "The listing calls it free, with no account or in-app purchase.",
           "42 voices across six languages, per the site.",
@@ -466,11 +466,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Mac"
     ],
-    leadAnswerBlock: "**Sandbook liest Bücher und PDFs mit 42 Stimmen vor, die auf Ihrem Gerät laufen, kostenlos und ohne Konto, und speichert laut [Hersteller](https://sandbook.app) ein ganzes Buch als eine M4A-Datei mit Kapitelmarken.** Auf älteren Chips kann das Lesen bei gesperrtem Bildschirm ab etwa 2x kurz zwischen Sätzen stocken.",
+    leadAnswerBlock: "**Laut [Hersteller](https://sandbook.app) liest Sandbook Bücher und PDFs mit 42 Stimmen vor, die auf Ihrem Gerät laufen, kostenlos und ohne Konto, und speichert ein ganzes Buch als eine M4A-Datei mit Kapitelmarken.** Auf älteren Chips kann das Lesen bei gesperrtem Bildschirm ab etwa 2x kurz zwischen Sätzen stocken.",
     quickAnswerTop: {
       de: {
         question: "Funktioniert Sandbook ohne Internetverbindung?",
-        answer: "Laut Hersteller ja, für Bücher, Dokumente, gescannte Seiten und getippten Text. Nur das Hinzufügen einer Webseite braucht eine Verbindung; die App holt die Seite dann direkt von der Website.",
+        answer: "Laut Hersteller ja, für Bücher, Dokumente, gescannte Seiten und getippten Text. Eine Verbindung braucht nur das Hinzufügen einer Webseite oder das Laden eines kostenlosen Klassikers; Webseiten holt die App direkt von der jeweiligen Website.",
         bullets: [
           "Laut Store-Eintrag kostenlos, ohne Konto und In-App-Kauf.",
           "42 Stimmen in sechs Sprachen, so die Website.",
@@ -557,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Version 1.1.9 erschien am 26. Dezember 2026 im App Store; laut Versionshinweisen behebt sie ungleiche Lautstärke auf neueren Geräten und pausiert, während Siri eine Mitteilung vorliest.",
+          "Version 1.1.9 erschien am 26. Dezember 2026 im App Store; laut Versionshinweisen behebt sie ungleiche Lautstärke auf neueren Geräten; außerdem pausiert die App nun, während Siri eine Mitteilung vorliest.",
           "Eingabe: EPUB, PDF, Word, TXT, RTF, Markdown, HTML, Scans, Fotos und eingefügte Links.",
           "Ausgabe: Ein Kapitel oder ein ganzes Buch lässt sich als eine M4A-Datei exportieren.",
           "Anbieter: Im App Store ist SmashMelon LLC als Verkäufer genannt."
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Sandbook fonctionne-t-il sans connexion internet ?",
-        answer: "Selon l’éditeur, oui pour les livres, documents, pages scannées et textes saisis. Seul l’ajout d’une page web demande une connexion ; l’application la récupère alors directement sur le site qui l’héberge.",
+        answer: "Selon l’éditeur, oui pour les livres, documents, pages scannées et textes saisis. Seuls l’ajout d’une page web et le téléchargement d’un classique gratuit demandent une connexion ; une page web est récupérée directement sur le site qui l’héberge.",
         bullets: [
           "La fiche indique : gratuit, sans compte ni achat intégré.",
           "42 voix dans six langues, selon le site.",
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Funciona Sandbook sin conexión a internet?",
-        answer: "Según el desarrollador, sí con libros, documentos, páginas escaneadas y texto escrito. Solo añadir una página web requiere conexión, y la app la descarga directamente del sitio que la aloja.",
+        answer: "Según el desarrollador, sí con libros, documentos, páginas escaneadas y texto escrito. Solo añadir una página web o descargar un clásico gratuito requiere conexión; la app descarga la página web directamente del sitio que la aloja.",
         bullets: [
           "La ficha la describe como gratuita, sin cuenta ni compras.",
           "42 voces en seis idiomas, según la web.",
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Sandbook funciona sem internet?",
-        answer: "Segundo o desenvolvedor, sim para livros, documentos, páginas digitalizadas e texto digitado. Só adicionar uma página da web exige conexão, e o app a busca diretamente no site que a hospeda.",
+        answer: "Segundo o desenvolvedor, sim para livros, documentos, páginas digitalizadas e texto digitado. Só adicionar uma página da web ou baixar um clássico gratuito exige conexão; a página da web é buscada diretamente no site que a hospeda.",
         bullets: [
           "A ficha informa: grátis, sem conta nem compras no app.",
           "42 vozes em seis idiomas, segundo o site.",
@@ -1814,11 +1814,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Mac"
     ],
-    leadAnswerBlock: "**Sandbookは、端末上で動く42の声で本やPDFを読み上げる無料アプリで、アカウントは不要です。[提供元](https://sandbook.app)によると、本1冊をチャプター付きのM4Aファイル1つに保存できます。** 音声は6言語で、日本語の音声はありません。古いチップでは、画面ロック中に約2倍速以上で読むと文の間で短く途切れることがあります。",
+    leadAnswerBlock: "**[提供元](https://sandbook.app)によると、Sandbookは端末上で動く42の声で本やPDFを読み上げる無料アプリで、アカウントは不要、本1冊をチャプター付きのM4Aファイル1つに保存できます。** 音声は6言語で、日本語の音声はありません。古いチップでは、画面ロック中に約2倍速以上で読むと文の間で短く途切れることがあります。",
     quickAnswerTop: {
       ja: {
         question: "Sandbookはインターネットなしで使えますか？",
-        answer: "提供元によれば、本、文書、スキャンしたページ、入力した文章は使えます。接続が必要なのはウェブページの追加だけで、ページは掲載サイトから直接取得されます。",
+        answer: "提供元によれば、本、文書、スキャンしたページ、入力した文章は使えます。接続が必要なのはウェブページの追加と無料の名作のダウンロードだけです。ウェブページは掲載サイトから直接取得されます。",
         bullets: [
           "ストアでは無料、アカウントも課金もなしと案内されています。",
           "サイトによると6言語で42の音声があります。",
@@ -2151,11 +2151,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Mac"
     ],
-    leadAnswerBlock: "**Sandbook 是一款免费、无需账号的朗读应用，用在设备上运行的 42 种音色读书籍和 PDF；据[厂商](https://sandbook.app)介绍，还能把整本书保存为一个带章节标记的 M4A 文件。** 朗读支持六种语言，不含中文。旧芯片在锁屏状态下约 2 倍速及以上朗读时，句间可能短暂停顿。",
+    leadAnswerBlock: "**据[厂商](https://sandbook.app)介绍，Sandbook 是一款免费、无需账号的朗读应用，用在设备上运行的 42 种音色读书籍和 PDF，还能把整本书保存为一个带章节标记的 M4A 文件。** 朗读支持六种语言，不含中文。旧芯片在锁屏状态下约 2 倍速及以上朗读时，句间可能短暂停顿。",
     quickAnswerTop: {
       zh: {
         question: "Sandbook 不联网能用吗？",
-        answer: "厂商称，书籍、文档、扫描页面和输入的文字都可以。只有添加网页需要联网，应用会直接从托管该网页的网站抓取。",
+        answer: "厂商称，书籍、文档、扫描页面和输入的文字都可以。只有添加网页和下载免费经典书籍需要联网；网页由应用直接从托管它的网站抓取。",
         bullets: [
           "商店页面称免费，无账号、无应用内购买。",
           "官网称有六种语言共 42 个音色。",
@@ -2492,7 +2492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يعمل Sandbook دون اتصال بالإنترنت؟",
-        answer: "بحسب المطوّر نعم للكتب والمستندات والصفحات الممسوحة والنص المكتوب. ولا يحتاج إلى اتصال إلا لإضافة صفحة ويب، فيجلبها التطبيق مباشرة من الموقع المستضيف.",
+        answer: "بحسب المطوّر نعم للكتب والمستندات والصفحات الممسوحة والنص المكتوب. ولا يحتاج إلى اتصال إلا لإضافة صفحة ويب أو تنزيل أحد الكتب الكلاسيكية المجانية، ويجلب التطبيق صفحة الويب مباشرة من الموقع المستضيف.",
         bullets: [
           "تصفه صفحة المتجر بأنه مجاني دون حساب أو مشتريات داخلية.",
           "42 صوتاً في ست لغات بحسب الموقع.",
@@ -2825,11 +2825,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPad",
       "Mac"
     ],
-    leadAnswerBlock: "**Sandbook은 기기에서 동작하는 42개 음성으로 책과 PDF를 읽어 주는 무료 앱으로 계정이 필요 없습니다. [개발사](https://sandbook.app)에 따르면 책 한 권을 챕터 표시가 있는 M4A 파일 하나로 저장할 수 있습니다.** 읽기 언어는 6개이며 한국어 음성은 없습니다. 구형 칩에서는 화면을 잠근 채 약 2배속 이상으로 들으면 문장 사이가 잠깐 끊길 수 있습니다.",
+    leadAnswerBlock: "**[개발사](https://sandbook.app)에 따르면 Sandbook은 기기에서 동작하는 42개 음성으로 책과 PDF를 읽어 주는 무료 앱으로, 계정이 필요 없고 책 한 권을 챕터 표시가 있는 M4A 파일 하나로 저장할 수 있습니다.** 읽기 언어는 6개이며 한국어 음성은 없습니다. 구형 칩에서는 화면을 잠근 채 약 2배속 이상으로 들으면 문장 사이가 잠깐 끊길 수 있습니다.",
     quickAnswerTop: {
       ko: {
         question: "Sandbook은 인터넷 없이 작동합니까?",
-        answer: "개발사에 따르면 책, 문서, 스캔한 페이지, 입력한 글은 가능합니다. 웹 페이지를 추가할 때만 연결이 필요하며, 앱은 해당 사이트에서 직접 가져옵니다.",
+        answer: "개발사에 따르면 책, 문서, 스캔한 페이지, 입력한 글은 가능합니다. 연결은 웹 페이지를 추가하거나 무료 고전을 내려받을 때만 필요하며, 웹 페이지는 앱이 해당 사이트에서 직접 가져옵니다.",
         bullets: [
           "스토어에는 무료이며 계정과 인앱 결제가 없다고 되어 있습니다.",
           "사이트에 따르면 6개 언어 42개 음성입니다.",

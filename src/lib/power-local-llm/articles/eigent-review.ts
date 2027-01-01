@@ -185,7 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Option: "Installers",
-            Details: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon and Intel), Windows, Linux AppImage; macOS 11 or later"
+            Details: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon and Intel), Windows, Linux AppImage; macOS 13 or later (on macOS 11 or 12 Eigent stays on 1.0.13)"
           },
           {
             Option: "Local deployment",
@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Hardware Requirements",
         items: [
-          "**Installers:** macOS 11 or later, Windows and Linux.",
+          "**Installers:** macOS 13 or later, Windows and Linux.",
           "**Source setup:** Docker Desktop, Python 3.12 and Node.js 18 to 22.",
           "**Local models:** RAM and GPU needs depend on the model and runtime; the pages read give no Eigent figure."
         ]
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — plans",
           "[Privacy](https://www.eigent.ai/privacy-policy) — data handling",
           "[Terms](https://www.eigent.ai/terms-of-use) — governing law",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — version 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — version 1.0.15"
         ]
       },
       relatedReading: {
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Option: "Installer",
-            Angaben: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple Silicon und Intel), Windows, Linux-AppImage; ab macOS 11"
+            Angaben: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple Silicon und Intel), Windows, Linux-AppImage; ab macOS 13 (unter macOS 11 oder 12 bleibt Eigent auf 1.0.13)"
           },
           {
             Option: "Lokaler Betrieb",
@@ -688,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Hardware-Anforderungen",
         items: [
-          "**Installer:** ab macOS 11, Windows und Linux.",
+          "**Installer:** ab macOS 13, Windows und Linux.",
           "**Aus dem Quellcode:** Docker Desktop, Python 3.12 und Node.js 18 bis 22.",
           "**Lokale Modelle:** RAM- und GPU-Bedarf hängen von Modell und Laufzeit ab; die gelesenen Seiten nennen keine Eigent-Zahl."
         ]
@@ -782,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — Tarife",
           "[Privacy](https://www.eigent.ai/privacy-policy) — Datenverarbeitung",
           "[Terms](https://www.eigent.ai/terms-of-use) — geltendes Recht",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — Version 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — Version 1.0.15"
         ]
       },
       relatedReading: {
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Option: "Installateurs",
-            "Détails": "[Releases](https://github.com/eigent-ai/eigent/releases) : macOS (Apple silicon et Intel), Windows, AppImage Linux ; macOS 11 ou plus"
+            "Détails": "[Releases](https://github.com/eigent-ai/eigent/releases) : macOS (Apple silicon et Intel), Windows, AppImage Linux ; macOS 13 ou plus (sous macOS 11 ou 12, Eigent reste en 1.0.13)"
           },
           {
             Option: "Déploiement local",
@@ -1038,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Configuration matérielle requise",
         items: [
-          "**Installateurs :** macOS 11 ou plus récent, Windows et Linux.",
+          "**Installateurs :** macOS 13 ou plus récent, Windows et Linux.",
           "**Depuis les sources :** Docker Desktop, Python 3.12 et Node.js 18 à 22.",
           "**Modèles locaux :** la RAM et le GPU nécessaires dépendent du modèle et du moteur ; les pages lues ne donnent pas de chiffre propre à Eigent."
         ]
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — offres",
           "[Privacy](https://www.eigent.ai/privacy-policy) — traitement des données",
           "[Terms](https://www.eigent.ai/terms-of-use) — droit applicable",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — version 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — version 1.0.15"
         ]
       },
       relatedReading: {
@@ -1317,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "Opción": "Instaladores",
-            Detalles: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon e Intel), Windows, AppImage de Linux; macOS 11 o posterior"
+            Detalles: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon e Intel), Windows, AppImage de Linux; macOS 13 o posterior (en macOS 11 o 12 Eigent se queda en la 1.0.13)"
           },
           {
             "Opción": "Despliegue local",
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Requisitos de hardware",
         items: [
-          "**Instaladores:** macOS 11 o posterior, Windows y Linux.",
+          "**Instaladores:** macOS 13 o posterior, Windows y Linux.",
           "**Desde el código:** Docker Desktop, Python 3.12 y Node.js 18 a 22.",
           "**Modelos locales:** la RAM y la GPU dependen del modelo y del motor; las páginas leídas no dan una cifra de Eigent."
         ]
@@ -1482,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — planes",
           "[Privacy](https://www.eigent.ai/privacy-policy) — tratamiento de datos",
           "[Terms](https://www.eigent.ai/terms-of-use) — ley aplicable",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — versión 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — versión 1.0.15"
         ]
       },
       relatedReading: {
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "Opção": "Instaladores",
-            Detalhes: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon e Intel), Windows, AppImage para Linux; macOS 11 ou mais novo"
+            Detalhes: "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon e Intel), Windows, AppImage para Linux; macOS 13 ou mais novo (no macOS 11 ou 12 o Eigent fica na 1.0.13)"
           },
           {
             "Opção": "Implantação local",
@@ -1738,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "Requisitos de hardware",
         items: [
-          "**Instaladores:** macOS 11 ou mais recente, Windows e Linux.",
+          "**Instaladores:** macOS 13 ou mais recente, Windows e Linux.",
           "**A partir do código:** Docker Desktop, Python 3.12 e Node.js 18 a 22.",
           "**Modelos locais:** RAM e GPU dependem do modelo e do motor; as páginas lidas não dão um número do Eigent."
         ]
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — planos",
           "[Privacy](https://www.eigent.ai/privacy-policy) — tratamento de dados",
           "[Terms](https://www.eigent.ai/terms-of-use) — lei aplicável",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — versão 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — versão 1.0.15"
         ]
       },
       relatedReading: {
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "項目": "インストーラー",
-            "内容": "[Releases](https://github.com/eigent-ai/eigent/releases)：macOS（Apple siliconとIntel）、Windows、Linux AppImage。macOS 11以降"
+            "内容": "[Releases](https://github.com/eigent-ai/eigent/releases)：macOS（Apple siliconとIntel）、Windows、Linux AppImage。macOS 13以降（macOS 11と12ではEigentは1.0.13のままです）"
           },
           {
             "項目": "ローカル展開",
@@ -2088,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "ハードウェア要件",
         items: [
-          "**インストーラー：** macOS 11以降、Windows、Linux。",
+          "**インストーラー：** macOS 13以降、Windows、Linux。",
           "**ソース構成：** Docker Desktop、Python 3.12、Node.js 18〜22。",
           "**ローカルモデル：** 必要なRAMやGPUはモデルと実行環境次第です。確認したページにEigent固有の数値はありません。"
         ]
@@ -2182,7 +2182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing)：料金プラン",
           "[Privacy](https://www.eigent.ai/privacy-policy)：データの扱い",
           "[Terms](https://www.eigent.ai/terms-of-use)：準拠法",
-          "[Releases](https://github.com/eigent-ai/eigent/releases)：バージョン1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases)：バージョン1.0.15"
         ]
       },
       relatedReading: {
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "项目": "安装包",
-            "说明": "[Releases](https://github.com/eigent-ai/eigent/releases)：macOS（Apple 芯片与 Intel）、Windows、Linux AppImage；需 macOS 11 或更高"
+            "说明": "[Releases](https://github.com/eigent-ai/eigent/releases)：macOS（Apple 芯片与 Intel）、Windows、Linux AppImage；需 macOS 13 或更高（macOS 11 和 12 上 Eigent 停留在 1.0.13）"
           },
           {
             "项目": "本地部署",
@@ -2438,7 +2438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "硬件要求",
         items: [
-          "**安装包：** macOS 11 及以上、Windows、Linux。",
+          "**安装包：** macOS 13 及以上、Windows、Linux。",
           "**源码部署：** Docker Desktop、Python 3.12、Node.js 18 至 22。",
           "**本地模型：** 内存和显卡需求取决于模型和运行环境；查阅的页面没有给出 Eigent 专属数值。"
         ]
@@ -2532,7 +2532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing)：价格方案",
           "[Privacy](https://www.eigent.ai/privacy-policy)：数据处理",
           "[Terms](https://www.eigent.ai/terms-of-use)：适用法律",
-          "[Releases](https://github.com/eigent-ai/eigent/releases)：1.0.12 版本"
+          "[Releases](https://github.com/eigent-ai/eigent/releases)：1.0.15 版本"
         ]
       },
       relatedReading: {
@@ -2717,7 +2717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "الخيار": "المثبّتات",
-            "التفاصيل": "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon وIntel) وWindows وLinux AppImage، وmacOS 11 أو أحدث"
+            "التفاصيل": "[Releases](https://github.com/eigent-ai/eigent/releases): macOS (Apple silicon وIntel) وWindows وLinux AppImage، وmacOS 13 أو أحدث (على macOS 11 أو 12 يبقى Eigent على الإصدار 1.0.13)"
           },
           {
             "الخيار": "النشر المحلي",
@@ -2788,7 +2788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "متطلبات العتاد",
         items: [
-          "**المثبّتات:** ‏macOS 11 أو أحدث، وWindows، وLinux.",
+          "**المثبّتات:** ‏macOS 13 أو أحدث، وWindows، وLinux.",
           "**من الشيفرة:** ‏Docker Desktop وPython 3.12 وNode.js من 18 إلى 22.",
           "**النماذج المحلية:** تتوقف الذاكرة وبطاقة الرسوميات على النموذج والمشغّل؛ ولا تذكر الصفحات التي قرأناها رقماً خاصاً بـEigent."
         ]
@@ -2882,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — الخطط",
           "[Privacy](https://www.eigent.ai/privacy-policy) — معالجة البيانات",
           "[Terms](https://www.eigent.ai/terms-of-use) — القانون الحاكم",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — الإصدار 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — الإصدار 1.0.15"
         ]
       },
       relatedReading: {
@@ -3067,7 +3067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "항목": "설치 파일",
-            "내용": "[Releases](https://github.com/eigent-ai/eigent/releases): macOS(Apple silicon·Intel), Windows, Linux AppImage. macOS 11 이상"
+            "내용": "[Releases](https://github.com/eigent-ai/eigent/releases): macOS(Apple silicon·Intel), Windows, Linux AppImage. macOS 13 이상(macOS 11·12에서는 Eigent가 1.0.13에 머뭅니다)"
           },
           {
             "항목": "로컬 배포",
@@ -3138,7 +3138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "hardware-requirements",
         title: "하드웨어 요구 사항",
         items: [
-          "**설치 파일:** macOS 11 이상, Windows, Linux.",
+          "**설치 파일:** macOS 13 이상, Windows, Linux.",
           "**소스 구성:** Docker Desktop, Python 3.12, Node.js 18~22.",
           "**로컬 모델:** 필요한 RAM과 GPU는 모델과 실행 환경에 따라 다릅니다. 확인한 페이지에는 Eigent 자체 수치가 없습니다."
         ]
@@ -3232,7 +3232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Pricing](https://www.eigent.ai/pricing) — 요금제",
           "[Privacy](https://www.eigent.ai/privacy-policy) — 데이터 처리",
           "[Terms](https://www.eigent.ai/terms-of-use) — 준거법",
-          "[Releases](https://github.com/eigent-ai/eigent/releases) — 버전 1.0.12"
+          "[Releases](https://github.com/eigent-ai/eigent/releases) — 버전 1.0.15"
         ]
       },
       relatedReading: {

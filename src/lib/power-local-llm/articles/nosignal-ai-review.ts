@@ -320,7 +320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: "[GPT4All](/power-local-llm/gpt4all-review)",
             Platforms: "Windows, Mac, Linux",
             "Price model and license": "Free, MIT",
-            "Key difference": "Beginner-friendly, works on CPU only"
+            "Key difference": "Beginner-friendly, also runs on a CPU alone"
           }
         ],
         note: "Features and prices change; check each project before deciding."
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: "[GPT4All](/de/power-local-llm/gpt4all-review)",
             Plattformen: "Windows, Mac, Linux",
             "Preismodell und Lizenz": "Kostenlos, MIT",
-            Hauptunterschied: "Einsteigerfreundlich, läuft nur mit CPU"
+            Hauptunterschied: "Einsteigerfreundlich, läuft auch nur mit CPU"
           }
         ],
         note: "Funktionen und Preise ändern sich; prüfen Sie jedes Projekt vor der Entscheidung."
@@ -746,9 +746,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[HilbertRaum: Test](/de/power-local-llm/hilbertraum-review) — ein portabler Offline-KI-Arbeitsbereich.",
-          "[Jan: Test](/de/power-local-llm/jan-review) — eine kostenlose Offline-Chat-App.",
-          "[GPT4All: Test](/de/power-local-llm/gpt4all-review) — eine einsteigerfreundliche lokale Chat-App.",
+          "[HilbertRaum: Rezension](/de/power-local-llm/hilbertraum-review) — ein portabler Offline-KI-Arbeitsbereich.",
+          "[Jan: Rezension](/de/power-local-llm/jan-review) — eine kostenlose Offline-Chat-App.",
+          "[GPT4All: Rezension](/de/power-local-llm/gpt4all-review) — eine einsteigerfreundliche lokale Chat-App.",
           "[Das Verzeichnis für lokale LLM-Software](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: "[GPT4All](/fr/power-local-llm/gpt4all-review)",
             Plateformes: "Windows, Mac, Linux",
             "Modèle tarifaire et licence": "Gratuit, MIT",
-            "Différence principale": "Accessible aux débutants, fonctionne sur CPU seul"
+            "Différence principale": "Accessible aux débutants, fonctionne aussi sur CPU seul"
           }
         ],
         note: "Les fonctions et les prix évoluent ; vérifiez chaque projet avant de choisir."
@@ -1116,9 +1116,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "À lire aussi",
         items: [
-          "[HilbertRaum: Test](/fr/power-local-llm/hilbertraum-review) — un espace d’IA portable et hors ligne.",
-          "[Jan: Test](/fr/power-local-llm/jan-review) — une application de chat hors ligne gratuite.",
-          "[GPT4All: Test](/fr/power-local-llm/gpt4all-review) — une application de chat locale pour débutants.",
+          "[HilbertRaum : avis](/fr/power-local-llm/hilbertraum-review) — un espace d’IA portable et hors ligne.",
+          "[Jan : avis](/fr/power-local-llm/jan-review) — une application de chat hors ligne gratuite.",
+          "[GPT4All : avis](/fr/power-local-llm/gpt4all-review) — une application de chat locale pour débutants.",
           "[L’annuaire complet des logiciels de LLM locaux](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-17",
     theme: "Easiest Desktop Apps",
     heroImage: "/images/nosignal-ai-review-hero-es.webp",
-    title: "NoSignal AI: chatbot de IA sin conexión en una memoria USB",
+    title: "Análisis de NoSignal AI: chatbot sin conexión en un USB",
     seoTitle: "Análisis de NoSignal AI: chatbot de IA local en un USB",
     intro: "NoSignal AI es una memoria USB-A y USB-C de 29,99 $ que lleva un chatbot de IA local, manuales de supervivencia y mapas de carreteras de Estados Unidos. Funciona en tu propio ordenador con Windows, Mac o Linux. Este análisis recoge lo que documenta el fabricante, los requisitos, lo que queda sin verificar y las apps gratuitas con las que compararlo.",
     metaDescription: "NoSignal AI: memoria USB de 29,99 $ con chatbot sin conexión que funciona sin instalar en Windows, Mac o Linux. Puesta en marcha, requisitos y límites.",
@@ -1437,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: "[GPT4All](/es/power-local-llm/gpt4all-review)",
             Plataformas: "Windows, Mac, Linux",
             "Precio y licencia": "Gratis, MIT",
-            "Diferencia principal": "Fácil para principiantes, funciona solo con CPU"
+            "Diferencia principal": "Fácil para principiantes, funciona también solo con CPU"
           }
         ],
         note: "Las funciones y los precios cambian; revisa cada proyecto antes de decidir."
@@ -1502,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-17",
     theme: "Easiest Desktop Apps",
     heroImage: "/images/nosignal-ai-review-hero-pt.webp",
-    title: "NoSignal AI: chatbot de IA offline em um pendrive",
+    title: "Análise do NoSignal AI: chatbot offline em um pendrive",
     seoTitle: "Análise do NoSignal AI: chatbot de IA local em pendrive",
     intro: "O NoSignal AI é um pendrive USB-A e USB-C de US$ 29,99 com um chatbot de IA local, manuais de sobrevivência e mapas rodoviários dos Estados Unidos. Ele roda no seu próprio computador com Windows, Mac ou Linux. Esta análise mostra o que o fabricante documenta, os requisitos, o que segue sem verificação e apps gratuitos para comparar.",
     metaDescription: "NoSignal AI: pendrive de US$ 29,99 com chatbot offline que roda sem instalar no Windows, Mac ou Linux. Como começar, requisitos e limites.",
@@ -1807,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: "[GPT4All](/pt/power-local-llm/gpt4all-review)",
             Plataformas: "Windows, Mac, Linux",
             "Preço e licença": "Grátis, MIT",
-            "Principal diferença": "Fácil para iniciantes, roda só na CPU"
+            "Principal diferença": "Fácil para iniciantes, roda também só na CPU"
           }
         ],
         note: "Recursos e preços mudam; confira cada projeto antes de decidir."
@@ -2547,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "应用": "[GPT4All](/zh/power-local-llm/gpt4all-review)",
             "平台": "Windows、Mac、Linux",
             "价格模式与许可": "免费，MIT",
-            "主要区别": "适合新手，仅用 CPU 即可运行"
+            "主要区别": "适合新手，只用 CPU 也能运行"
           }
         ],
         note: "功能和价格会变化，选择前请查看各项目。"
@@ -2917,7 +2917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "التطبيق": "[GPT4All](/ar/power-local-llm/gpt4all-review)",
             "المنصات": "Windows وMac وLinux",
             "السعر والرخصة": "مجاني، MIT",
-            "الفرق الأساسي": "سهل للمبتدئين ويعمل على المعالج وحده"
+            "الفرق الأساسي": "سهل للمبتدئين ويعمل أيضاً على المعالج وحده"
           }
         ],
         note: "تتغير المزايا والأسعار، فتحقق من كل مشروع قبل القرار."

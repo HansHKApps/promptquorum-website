@@ -455,8 +455,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Cog Rezension: Ein Modell als Docker-Image mit API verpacken",
     seoTitle: "Cog Rezension: Ihr Modell als Docker-Image mit HTTP-API",
     intro: "[Cog](https://cog.run/) ist ein Kommandozeilen-Werkzeug von Replicate unter Apache 2.0, das ein Modell für maschinelles Lernen in ein Docker-Image mit HTTP-Server verpackt. Das Image läuft auch auf dem eigenen Rechner. Hier finden Sie Einrichtung, Anforderungen, Beispiele, Ports und häufige Fehler aus der offiziellen Dokumentation und dem Repository, gelesen am 25. Dezember 2026 und 1. Januar 2027.",
-    metaDescription: "Cog verpackt Ihr Modell in ein Docker-Image mit HTTP-API und passende CUDA-Versionen. Einrichtung, Ports, Update-Prüfung und Lizenz.",
-    twitterDescription: "Cog verpackt Ihr Modell in ein Docker-Image mit HTTP-API und passende CUDA-Versionen. Einrichtung, Ports, Update-Prüfung und Lizenz.",
+    metaDescription: "Cog verpackt Ihr Modell in ein Docker-Image mit HTTP-API und wählt passende CUDA-Versionen. Einrichtung, Ports, Update-Prüfung und Lizenz.",
+    twitterDescription: "Cog verpackt Ihr Modell in ein Docker-Image mit HTTP-API und wählt passende CUDA-Versionen. Einrichtung, Ports, Update-Prüfung und Lizenz.",
     audience: "Entwickler, die ein eigenes Modell im Container ausführen oder ausliefern wollen und wissen müssen, was Werkzeug und Server offenlegen.",
     readTime: "4 Min. Lesezeit",
     educationalLevel: "Intermediate",
@@ -800,9 +800,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterführende Artikel",
         items: [
-          "[OpenLLM](/de/power-local-llm/openllm-review)-Test: offene LLMs hinter einer API.",
-          "[KServe](/de/power-local-llm/kserve-review)-Test: Model Serving auf Kubernetes.",
-          "[RamaLama](/de/power-local-llm/ramalama-review)-Test: lokale Modelle in Containern.",
+          "[OpenLLM](/de/power-local-llm/openllm-review) Rezension: offene LLMs hinter einer API.",
+          "[KServe](/de/power-local-llm/kserve-review) Rezension: Model Serving auf Kubernetes.",
+          "[RamaLama](/de/power-local-llm/ramalama-review) Rezension: lokale Modelle in Containern.",
           "[Verzeichnis für lokale KI-Software](/de/directory): weitere Werkzeuge für lokale KI."
         ]
       }
