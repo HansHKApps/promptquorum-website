@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com'
       },
       'inLanguage': 'en',
-      'url': 'https://www.promptquorum.com/local-llms/galaxy-s26-local-ai-on-device-2026',
+      'url': 'https://www.promptquorum.com/local-llms/galaxy-s26-local-ai-on-device',
       'articleBody': 'The Galaxy S26, launched February 25, 2026, brings Samsung\'s hybrid on-device and cloud AI platform—Galaxy AI—to your pocket. But unlike Apple\'s on-device-first approach, Samsung balances local processing with cloud features, letting you choose where your data goes.',
 
       'proficiencyLevel': 'Intermediate',
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com'
       },
       'inLanguage': 'ko',
-      'url': 'https://www.promptquorum.com/ko/local-llms/galaxy-s26-local-ai-on-device-2026',
+      'url': 'https://www.promptquorum.com/ko/local-llms/galaxy-s26-local-ai-on-device',
       'articleBody': '2026년 2월 25일 출시된 갤럭시 S26은 삼성의 하이브리드 온디바이스·클라우드 AI 플랫폼인 Galaxy AI를 탑재합니다.'
     },
     faqSchema: {
@@ -1024,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'de',
-      'url': 'https://www.promptquorum.com/de/local-llms/galaxy-s26-local-ai-on-device-2026',
+      'url': 'https://www.promptquorum.com/de/local-llms/galaxy-s26-local-ai-on-device',
       'articleBody': 'Das Galaxy S26, das am 25. Februar 2026 eingeführt wurde, bringt Samsungs Hybrid-Plattform für lokale und Cloud-KI — Galaxy AI — in Ihre Tasche.'
     },
     faqSchema: {
@@ -1364,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'inLanguage': 'fr',
-      'url': 'https://www.promptquorum.com/fr/local-llms/galaxy-s26-local-ai-on-device-2026',
+      'url': 'https://www.promptquorum.com/fr/local-llms/galaxy-s26-local-ai-on-device',
       'articleBody': 'Le Galaxy S26, lancé le 25 février 2026, apporte la plateforme IA hybride de Samsung — Galaxy AI — dans votre poche.'
     },
     faqSchema: {
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       }
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'Ejecutar IA Local en Galaxy S26: IA en Dispositivo Explicada (2026)', 'description': 'Galaxy S26 IA en dispositivo: qué hace el Personal Data Engine de Samsung, qué funciones Galaxy AI necesitan la nube y cómo ejecutar LLM locales en Exynos 2600 o Snapdragon.', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-es.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'es', 'url': 'https://www.promptquorum.com/es/local-llms/galaxy-s26-local-ai-on-device-2026', 'articleBody': 'El Galaxy S26, lanzado el 25 de febrero de 2026, trae la plataforma híbrida de IA local y cloud de Samsung — Galaxy AI — a tu bolsillo.' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'Ejecutar IA Local en Galaxy S26: IA en Dispositivo Explicada (2026)', 'description': 'Galaxy S26 IA en dispositivo: qué hace el Personal Data Engine de Samsung, qué funciones Galaxy AI necesitan la nube y cómo ejecutar LLM locales en Exynos 2600 o Snapdragon.', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-es.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'es', 'url': 'https://www.promptquorum.com/es/local-llms/galaxy-s26-local-ai-on-device', 'articleBody': 'El Galaxy S26, lanzado el 25 de febrero de 2026, trae la plataforma híbrida de IA local y cloud de Samsung — Galaxy AI — a tu bolsillo.' },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'es', 'mainEntity': [
       { '@type': 'Question', 'name': '¿Qué es el Personal Data Engine del Galaxy S26?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Samsung describe el Personal Data Engine (PDE) como el componente en el dispositivo que habilita experiencias de Galaxy AI personalizadas y sensibles al contexto. El material de lanzamiento de Samsung afirma que el PDE funciona en el dispositivo, pero no publica su arquitectura, el modelo que lo sustenta ni una lista de las funciones que dependen de él.' } },
 { '@type': 'Question', 'name': '¿Galaxy AI es completamente local o usa la nube?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Híbrido. Samsung afirma que el Personal Data Engine funciona en el dispositivo, pero no publica dónde se procesan Filtrado de Llamadas, Now Nudge, Now Brief y Detección de Fraude. La generación de imágenes (Creative Studio), los agentes Gemini y Circle to Search requieren servidores cloud.' } },
@@ -1786,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       }
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'Galaxy S26 でのローカル AI 実行: オンデバイス AI を完全解説 (2026)', 'description': 'Galaxy S26のオンデバイスAIを解説: Personal Data Engineの役割、クラウドが必要なGalaxy AI機能、Exynos 2600/SnapdragonでのローカルLLM実行方法。', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-ja.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'ja', 'url': 'https://www.promptquorum.com/ja/local-llms/galaxy-s26-local-ai-on-device-2026', 'articleBody': '2026年2月25日にリリースされたGalaxy S26は、Samsungのハイブリッドなオンデバイス・クラウド AI プラットフォーム「Galaxy AI」をあなたのポケットに持ち込みます。' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'Galaxy S26 でのローカル AI 実行: オンデバイス AI を完全解説 (2026)', 'description': 'Galaxy S26のオンデバイスAIを解説: Personal Data Engineの役割、クラウドが必要なGalaxy AI機能、Exynos 2600/SnapdragonでのローカルLLM実行方法。', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-ja.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'ja', 'url': 'https://www.promptquorum.com/ja/local-llms/galaxy-s26-local-ai-on-device', 'articleBody': '2026年2月25日にリリースされたGalaxy S26は、Samsungのハイブリッドなオンデバイス・クラウド AI プラットフォーム「Galaxy AI」をあなたのポケットに持ち込みます。' },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'ja', 'mainEntity': [
       { '@type': 'Question', 'name': 'Galaxy S26のPersonal Data Engineとは何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Samsungは、Personal Data Engine（PDE）を、状況に応じたパーソナライズされたGalaxy AI体験を可能にするオンデバイスのコンポーネントと説明しています。Samsungの発表資料ではPDEがオンデバイスであると述べられていますが、そのアーキテクチャ、基盤モデル、依存する機能の一覧は公表されていません。' } },
       { '@type': 'Question', 'name': 'Galaxy AIは完全にオンデバイスですか、それともクラウドを使用しますか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ハイブリッドです。通話フィルタリング、Now Nudge、Now Brief、詐欺検出はPersonal Data Engineを使用してオンデバイスで実行されるとされていますが、Samsungは機能ごとの処理場所を明示していません。画像生成（Creative Studio）、Geminiエージェント、Circle to Searchはクラウドサーバーを必要とします。' } },
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       }
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': '在Galaxy S26上运行本地AI: 本地设备AI解析指南 (2026)', 'description': 'Galaxy S26本地设备AI解析: 三星Personal Data Engine的作用、哪些Galaxy AI功能需要云,以及如何在Exynos 2600或骁龙上运行本地LLM。', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-zh.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'zh', 'url': 'https://www.promptquorum.com/zh/local-llms/galaxy-s26-local-ai-on-device-2026', 'articleBody': 'Galaxy S26于2026年2月25日推出,将三星的混合本地和云AI平台——Galaxy AI——带到您的口袋里。' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': '在Galaxy S26上运行本地AI: 本地设备AI解析指南 (2026)', 'description': 'Galaxy S26本地设备AI解析: 三星Personal Data Engine的作用、哪些Galaxy AI功能需要云,以及如何在Exynos 2600或骁龙上运行本地LLM。', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-zh.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'zh', 'url': 'https://www.promptquorum.com/zh/local-llms/galaxy-s26-local-ai-on-device', 'articleBody': 'Galaxy S26于2026年2月25日推出,将三星的混合本地和云AI平台——Galaxy AI——带到您的口袋里。' },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'zh', 'mainEntity': [
       { '@type': 'Question', 'name': 'Galaxy S26上的Personal Data Engine是什么？', 'acceptedAnswer': { '@type': 'Answer', 'text': '三星将Personal Data Engine（PDE）描述为设备端组件，用于实现情境化、个性化的Galaxy AI体验。根据三星的发布资料，PDE在设备上运行，但三星既没有公布其架构或底层模型，也没有列出依赖它的功能清单。' } },
 { '@type': 'Question', 'name': 'Galaxy AI是完全本地的还是使用云端？', 'acceptedAnswer': { '@type': 'Answer', 'text': '混合模式。三星表示Personal Data Engine在设备上运行，但没有公布每项功能的处理位置。图像生成（Creative Studio）需要网络连接和三星账户，Circle to Search需要联网。' } },
@@ -2188,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       }
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'Executar IA Local no Galaxy S26: IA no Dispositivo Explicada (2026)', 'description': 'IA no dispositivo do Galaxy S26: o que faz o Personal Data Engine da Samsung, quais recursos do Galaxy AI precisam de nuvem e como rodar LLMs locais no Exynos 2600 ou Snapdragon.', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-pt.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'pt', 'url': 'https://www.promptquorum.com/pt/local-llms/galaxy-s26-local-ai-on-device-2026', 'articleBody': 'O Galaxy S26, lançado em 25 de fevereiro de 2026, traz a plataforma híbrida de IA on-device e em nuvem da Samsung — Galaxy AI — ao seu bolso.' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'Executar IA Local no Galaxy S26: IA no Dispositivo Explicada (2026)', 'description': 'IA no dispositivo do Galaxy S26: o que faz o Personal Data Engine da Samsung, quais recursos do Galaxy AI precisam de nuvem e como rodar LLMs locais no Exynos 2600 ou Snapdragon.', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-pt.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'pt', 'url': 'https://www.promptquorum.com/pt/local-llms/galaxy-s26-local-ai-on-device', 'articleBody': 'O Galaxy S26, lançado em 25 de fevereiro de 2026, traz a plataforma híbrida de IA on-device e em nuvem da Samsung — Galaxy AI — ao seu bolso.' },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'pt', 'mainEntity': [
       { '@type': 'Question', 'name': 'O que é o Personal Data Engine no Galaxy S26?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'A Samsung descreve o Personal Data Engine (PDE) como o componente no dispositivo que viabiliza experiências do Galaxy AI contextuais e personalizadas. O material de lançamento da Samsung afirma que o PDE roda no dispositivo, mas não publica sua arquitetura, o modelo por trás dele nem a lista de recursos que dependem dele.' } },
 { '@type': 'Question', 'name': 'O Galaxy AI é totalmente no dispositivo ou usa a nuvem?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Híbrido. A Samsung afirma que o Personal Data Engine roda no dispositivo, mas não publica onde Bloqueio de Chamadas, Now Nudge, Now Brief e Detecção de Fraude são processados. A geração de imagens (Creative Studio), agentes Gemini e Circle to Search exigem servidores em nuvem.' } },
@@ -2389,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       }
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'تشغيل الذكاء الاصطناعي المحلي على Galaxy S26: شرح الذكاء الاصطناعي على الجهاز (2026)', 'description': 'ما الذي يفعله Samsung Personal Data Engine على Galaxy S26، وأي ميزات Galaxy AI تحتاج إلى السحابة، وكيف تشغّل نماذج LLM محلية على Exynos 2600 أو Snapdragon.', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-ar.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'ar', 'url': 'https://www.promptquorum.com/ar/local-llms/galaxy-s26-local-ai-on-device-2026', 'articleBody': 'يأتي Galaxy S26 الذي تم إطلاقه في 25 فبراير 2026 بمنصة Galaxy AI الهجينة للذكاء الاصطناعي - جزء محلي وجزء سحابي - إلى جيبك.' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'headline': 'تشغيل الذكاء الاصطناعي المحلي على Galaxy S26: شرح الذكاء الاصطناعي على الجهاز (2026)', 'description': 'ما الذي يفعله Samsung Personal Data Engine على Galaxy S26، وأي ميزات Galaxy AI تحتاج إلى السحابة، وكيف تشغّل نماذج LLM محلية على Exynos 2600 أو Snapdragon.', 'image': 'https://www.promptquorum.com/images/galaxy-s26-local-ai-on-device-2026-overview-hero-ar.webp', 'datePublished': '2026-06-15', 'dateModified': '2026-12-13', 'author': { '@type': 'Organization', 'name': 'PromptQuorum' }, 'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' }, 'inLanguage': 'ar', 'url': 'https://www.promptquorum.com/ar/local-llms/galaxy-s26-local-ai-on-device', 'articleBody': 'يأتي Galaxy S26 الذي تم إطلاقه في 25 فبراير 2026 بمنصة Galaxy AI الهجينة للذكاء الاصطناعي - جزء محلي وجزء سحابي - إلى جيبك.' },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'ar', 'mainEntity': [
       { '@type': 'Question', 'name': 'ما هو Personal Data Engine على Galaxy S26؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'تصف Samsung محرك Personal Data Engine (PDE) بأنه المكوّن على الجهاز الذي يتيح تجارب Galaxy AI شخصية ومدركة للسياق. تذكر مواد إطلاق Samsung أن PDE يعمل على الجهاز، لكنها لا تنشر بنيته ولا النموذج الذي يقف خلفه ولا قائمة بالميزات التي تعتمد عليه.' } },
       { '@type': 'Question', 'name': 'هل Galaxy AI يعمل بالكامل على الجهاز أم يستخدم السحابة؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'هجين. تذكر Samsung أن Personal Data Engine يعمل على الجهاز، لكنها لا تنشر مكان معالجة تصفية المكالمات وNow Nudge وNow Brief وكشف الاحتيال. يتطلب توليد الصور (Creative Studio) وعملاء Gemini وCircle to Search خوادم سحابية.' } },

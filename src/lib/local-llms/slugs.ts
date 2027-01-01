@@ -143,7 +143,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'm5-pro-max-llm-benchmarks':             'm5-pro-max-llm-benchmarks-2026',
   'how-much-unified-memory-for-local-llm':      'how-much-unified-memory-for-local-llm',
   'mlx-vs-ollama-vs-llama-cpp-mac':             'mlx-vs-ollama-vs-llama-cpp-mac',
-  'ollama-on-mac-apple-silicon-setup-2026':     'ollama-on-mac-apple-silicon-setup-2026',
+  'ollama-on-mac-apple-silicon-setup':     'ollama-on-mac-apple-silicon-setup-2026',
   'best-models-apple-silicon':             'best-models-apple-silicon-2026',
   'mac-mini-m5-local-ai-server':                'mac-mini-m5-local-ai-server',
   'apple-silicon-whisper-metal-benchmark':      'apple-silicon-whisper-metal-benchmark',
@@ -185,7 +185,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
 
   // Korea Hardware 2026-06-15
   'galaxy-vs-iphone-on-device-ai':           'galaxy-vs-iphone-on-device-ai-2026',
-  'galaxy-s26-local-ai-on-device-2026':           'galaxy-s26-local-ai-on-device-2026',
+  'galaxy-s26-local-ai-on-device':           'galaxy-s26-local-ai-on-device-2026',
   'hbm-memory-on-device-ai-samsung-sk-hynix': 'hbm-memory-on-device-ai-samsung-sk-hynix-2026',
   // Brazil Sprint 2026-06-14 — LGPD + Brazilian Portuguese
   'local-llm-lgpd-compliance-brazil':        'local-llm-lgpd-compliance-brazil-2026',
@@ -217,4 +217,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'gmktec-evo-x2-local-ai-workstation': 'gmktec-evo-x2-local-ai-workstation',
   'gmktec-evo-x5-pro-local-ai-workstation': 'gmktec-evo-x5-pro-local-ai-workstation',
   'minisforum-ms-s1-max-local-ai-workstation': 'minisforum-ms-s1-max-local-ai-workstation',
+  'apple-mac-studio-local-ai-workstation': 'apple-mac-studio-local-ai-workstation',
+  'beelink-gtr9-pro-local-ai-workstation': 'beelink-gtr9-pro-local-ai-workstation',
+  'asus-ascent-gx10-local-ai-workstation': 'asus-ascent-gx10-local-ai-workstation',
 }

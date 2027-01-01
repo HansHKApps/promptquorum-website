@@ -82,7 +82,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 68 | Best for: first-time users who want to browse, download and chat without a terminal. |  | opinion |
 | 69 | Ollama is the pick for terminal users and for anything that needs a local model API. It runs as a background service with a command line, an HTTP API and a desktop app. | https://github.com/ollama/ollama ; https://github.com/ollama/ollama/blob/main/docs/macos.mdx | confirmed |
 | 70 | Full review: [Ollama review](/power-local-llm/ollama-review). |  | opinion |
-| 71 | Setup guide: [Ollama on Mac](/local-llms/ollama-on-mac-apple-silicon-setup-2026). |  | owner-reviewed |
+| 71 | Setup guide: [Ollama on Mac](/local-llms/ollama-on-mac-apple-silicon-setup). |  | owner-reviewed |
 | 72 | What it is: an MIT-licensed runtime. | https://github.com/ollama/ollama/blob/main/LICENSE | confirmed |
 | 73 | Latest release: v0.40.26, 24 Dec 2026 ([source](https://github.com/ollama/ollama/releases)). | https://github.com/ollama/ollama/releases | confirmed |
 | 74 | Mac requirement: macOS Sonoma (14) or newer; Apple M-series chips get CPU and GPU support, Intel Macs run on the CPU only (Ollama macOS docs). | https://github.com/ollama/ollama/blob/main/docs/macos.mdx | confirmed |
@@ -156,7 +156,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 138 | LM Studio's system requirements page recommends 16 GB of RAM or more on a Mac and says an 8 GB Mac may work with smaller models. | https://lmstudio.ai/docs/app/system-requirements | confirmed |
 | 139 | Larger quantized models need more memory; check the model card before downloading, and leave memory free for macOS. |  | owner-reviewed |
 | 140 | See what is using memory now: `ollama ps` lists loaded Ollama models; [LLM Radar](/power-local-llm/llm-radar-review), a menu bar monitor we have not tested hands-on, says it shows loaded models across several apps. | https://github.com/ollama/ollama/blob/main/docs/faq.mdx ; https://llm-radar-eta.vercel.app | confirmed |
-| 141 | For hardware advice by Mac model see [Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai-2026) and [Best Ollama models for Apple Silicon](/local-llms/best-models-apple-silicon). |  | owner-reviewed |
+| 141 | For hardware advice by Mac model see [Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai) and [Best Ollama models for Apple Silicon](/local-llms/best-models-apple-silicon). |  | owner-reviewed |
 | 142 | [Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) |  | owner-reviewed |
 | 143 | [Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On](/power-local-llm/best-local-rag-frameworks-for-mac) |  | owner-reviewed |
 | 144 | [Best Local AI Code Assistants for Mac: 8 Picks for VS Code, JetBrains, Zed and More](/power-local-llm/best-local-ai-code-assistants-for-mac) |  | owner-reviewed |
@@ -235,8 +235,8 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 215 | Ollama's v0.40.0 release notes (25 Sep 2026) say that model architectures supported by the MLX runtime run on MLX automatically. | https://github.com/ollama/ollama/releases/tag/v0.40.0 | confirmed |
 | 216 | PromptQuorum has not measured the speed difference. |  | opinion |
 | 217 | Intel Macs run Ollama on the CPU only. | https://github.com/ollama/ollama/blob/main/docs/macos.mdx | confirmed |
-| 218 | [Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai-2026) — which Mac to buy for local models. |  | owner-reviewed |
-| 219 | [Ollama on Mac: Apple Silicon Setup](/local-llms/ollama-on-mac-apple-silicon-setup-2026) — install and first model. |  | owner-reviewed |
+| 218 | [Best Mac for Local AI](/power-local-llm/best-mac-for-local-ai) — which Mac to buy for local models. |  | owner-reviewed |
+| 219 | [Ollama on Mac: Apple Silicon Setup](/local-llms/ollama-on-mac-apple-silicon-setup) — install and first model. |  | owner-reviewed |
 | 220 | [MLX vs Ollama vs llama.cpp on Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) — engine comparison. |  | opinion |
 | 221 | [Best Ollama Models for Apple Silicon](/local-llms/best-models-apple-silicon) — models by memory size. |  | opinion |
 | 222 | [LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — desktop app comparison. |  | owner-reviewed |

@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Why This Is Not a Mini-PC Category',
         content: [
           '**An ordinary mini PC with a Core Ultra chip and 32–64 GB of RAM answers a different question: "can I run a 7–32B model quietly on my desk?"** A local AI workstation answers "can I load a 100B-class model at all?". The gap comes from the memory system: a 256-bit LPDDR5X bus feeding both CPU and GPU, soldered to the board, with a large share addressable by the GPU. Mini PCs with two-channel DDR5 modules reach a fraction of that bandwidth. For those machines, see our [ASUS mini PC guide](/power-local-llm/asus-mini-pc-local-ai) and the [mini-PC roundup](/local-llms/best-mini-pcs-local-llm).',
-          'This page tracks the class under one name, Local AI Workstations, so these machines are compared with each other and not with entry-level desktops. Macs form a separate category and are covered in the [Mac buying guide](/power-local-llm/best-mac-for-local-ai-2026).',
+          'This page tracks the class under one name, Local AI Workstations, so these machines are compared with each other and not with entry-level desktops. Macs form a separate category and are covered in the [Mac buying guide](/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -118,6 +118,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Architecture': 'NVIDIA RTX Spark', 'Memory': 'Up to 128 GB LPDDR5X (unified)', 'Main advantage': 'Windows 11 with a Blackwell GPU and CUDA', 'Main limitation': 'Arm CPU; bandwidth not listed on NVIDIA\'s product page; no independent head-to-head found' },
         ],
         note: 'Spark figures are from NVIDIA\'s product page; Intel figures are from NanoReview\'s spec database. For the 192 GB PRO 495, [Framework\'s pre-order announcement](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) states 273 GB/s, which matches a 256-bit bus at 8533 MT/s; we have not seen it independently measured. RTX Spark figures are from NVIDIA\'s product page and blog.',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "All Ten Local AI Machines and Their Pages",
+        content: "**Each of the ten machines has its own page with price, specifications and verdict.** Select a name to open it.",
+        columns: ["Machine", "Chip", "Memory", "Memory bandwidth"],
+        rows: [
+          {"Machine": "[NVIDIA DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation)", "Chip": "NVIDIA GB10", "Memory": "128 GB", "Memory bandwidth": "273 GB/s"},
+          {"Machine": "[Apple Mac Studio](/local-llms/apple-mac-studio-local-ai-workstation)", "Chip": "M5 Max / M5 Ultra", "Memory": "36–512 GB", "Memory bandwidth": "460 GB/s – 1.2 TB/s"},
+          {"Machine": "[ASUS Ascent GX10](/local-llms/asus-ascent-gx10-local-ai-workstation)", "Chip": "NVIDIA GB10", "Memory": "128 GB", "Memory bandwidth": "273 GB/s"},
+          {"Machine": "[AMD Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memory": "128 / 192 GB", "Memory bandwidth": "256 / 273 GB/s"},
+          {"Machine": "[Framework Desktop](/local-llms/framework-desktop-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memory": "32–192 GB", "Memory bandwidth": "273 GB/s (192 GB)"},
+          {"Machine": "[GMKtec EVO-X2](/local-llms/gmktec-evo-x2-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395", "Memory": "64 / 128 GB", "Memory bandwidth": "—"},
+          {"Machine": "[GMKtec EVO-X5 Pro](/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 495", "Memory": "192 GB", "Memory bandwidth": "273 GB/s"},
+          {"Machine": "[Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memory": "128 / 192 GB", "Memory bandwidth": "—"},
+          {"Machine": "[Beelink GTR9 Pro](/local-llms/beelink-gtr9-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / 495", "Memory": "128 / 192 GB", "Memory bandwidth": "256 GB/s (395)"},
+          {"Machine": "[HP Z2 Mini G1a](/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 395", "Memory": "≤ 128 GB", "Memory bandwidth": "—"},
+        ],
+        note: "A dash means the machine’s page gives no bandwidth figure. The figures and their sources are on each page.",
       },
       shortlist: {
         id: 'shortlist',
@@ -494,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Warum das keine Mini-PC-Kategorie ist',
         content: [
           '**Ein gewöhnlicher Mini-PC mit Core-Ultra-Chip und 32–64 GB RAM beantwortet eine andere Frage: „Kann ich ein 7–32B-Modell leise auf meinem Schreibtisch betreiben?“** Eine lokale KI-Workstation beantwortet: „Kann ich überhaupt ein Modell der 100B-Klasse laden?“. Der Unterschied liegt im Speichersystem: ein 256-Bit-LPDDR5X-Bus, der CPU und GPU versorgt, auf die Platine gelötet, mit einem großen Anteil, den die GPU adressieren kann. Mini-PCs mit zweikanaligen DDR5-Modulen erreichen nur einen Bruchteil dieser Bandbreite. Zu diesen Geräten siehe unseren [ASUS-Mini-PC-Ratgeber](/de/power-local-llm/asus-mini-pc-local-ai) und die [Mini-PC-Übersicht](/de/local-llms/best-mini-pcs-local-llm).',
-          'Diese Seite führt die Klasse unter einem Namen, Lokale KI-Workstations, damit die Geräte untereinander verglichen werden und nicht mit Einsteiger-Desktops. Macs bilden eine eigene Kategorie und werden im [Mac-Kaufratgeber](/de/power-local-llm/best-mac-for-local-ai-2026) behandelt.',
+          'Diese Seite führt die Klasse unter einem Namen, Lokale KI-Workstations, damit die Geräte untereinander verglichen werden und nicht mit Einsteiger-Desktops. Macs bilden eine eigene Kategorie und werden im [Mac-Kaufratgeber](/de/power-local-llm/best-mac-for-local-ai) behandelt.',
         ],
       },
       architectures: {
@@ -511,6 +530,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Architektur': 'NVIDIA RTX Spark', 'Speicher': 'Bis zu 128 GB LPDDR5X (Unified)', 'Hauptvorteil': 'Windows 11 mit Blackwell-GPU und CUDA', 'Hauptnachteil': 'Arm-CPU; Bandbreite nicht auf NVIDIAs Produktseite; kein unabhängiger Direktvergleich gefunden' },
         ],
         note: 'Die Spark-Angaben stammen von der Produktseite von NVIDIA, die Intel-Angaben aus der Spezifikationsdatenbank von NanoReview. Für den 192-GB-PRO-495 nennt die [Vorbestellungs-Ankündigung von Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) 273 GB/s, passend zu einem 256-Bit-Bus bei 8533 MT/s; unabhängig gemessen haben wir den Wert nirgends gesehen. Die Angaben zur RTX Spark stammen von NVIDIAs Produktseite und Blog.',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "Alle zehn Rechner für lokale KI und ihre Einzelseiten",
+        content: "**Jeder der zehn Rechner hat eine eigene Seite mit Preis, technischen Daten und Fazit.** Ein Klick auf den Namen öffnet sie.",
+        columns: ["Rechner", "Chip", "Speicher", "Speicherbandbreite"],
+        rows: [
+          {"Rechner": "[NVIDIA DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation)", "Chip": "NVIDIA GB10", "Speicher": "128 GB", "Speicherbandbreite": "273 GB/s"},
+          {"Rechner": "[Apple Mac Studio](/de/local-llms/apple-mac-studio-local-ai-workstation)", "Chip": "M5 Max / M5 Ultra", "Speicher": "36–512 GB", "Speicherbandbreite": "460 GB/s – 1,2 TB/s"},
+          {"Rechner": "[ASUS Ascent GX10](/de/local-llms/asus-ascent-gx10-local-ai-workstation)", "Chip": "NVIDIA GB10", "Speicher": "128 GB", "Speicherbandbreite": "273 GB/s"},
+          {"Rechner": "[AMD Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Speicher": "128 / 192 GB", "Speicherbandbreite": "256 / 273 GB/s"},
+          {"Rechner": "[Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Speicher": "32–192 GB", "Speicherbandbreite": "273 GB/s (192 GB)"},
+          {"Rechner": "[GMKtec EVO-X2](/de/local-llms/gmktec-evo-x2-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395", "Speicher": "64 / 128 GB", "Speicherbandbreite": "—"},
+          {"Rechner": "[GMKtec EVO-X5 Pro](/de/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 495", "Speicher": "192 GB", "Speicherbandbreite": "273 GB/s"},
+          {"Rechner": "[Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Speicher": "128 / 192 GB", "Speicherbandbreite": "—"},
+          {"Rechner": "[Beelink GTR9 Pro](/de/local-llms/beelink-gtr9-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / 495", "Speicher": "128 / 192 GB", "Speicherbandbreite": "256 GB/s (395)"},
+          {"Rechner": "[HP Z2 Mini G1a](/de/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 395", "Speicher": "≤ 128 GB", "Speicherbandbreite": "—"},
+        ],
+        note: "Ein Strich bedeutet: Die Einzelseite nennt keinen Bandbreitenwert. Werte und Quellen stehen auf der jeweiligen Seite.",
       },
       shortlist: {
         id: 'shortlist',
@@ -887,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Pourquoi ce n'est pas une catégorie de mini-PC",
         content: [
           "**Un mini-PC ordinaire avec une puce Core Ultra et 32 à 64 Go de RAM répond à une autre question : « puis-je exécuter un modèle de 7 à 32B silencieusement sur mon bureau ? »** Une station de travail IA locale répond à : « puis-je seulement charger un modèle de classe 100B ? ». L'écart vient du système mémoire : un bus LPDDR5X de 256 bits alimentant à la fois le CPU et le GPU, soudé à la carte, dont une grande part est adressable par le GPU. Les mini-PC à modules DDR5 bicanal n'atteignent qu'une fraction de cette bande passante. Pour ces machines, consultez notre [guide des mini-PC ASUS](/fr/power-local-llm/asus-mini-pc-local-ai) et le [comparatif des mini-PC](/fr/local-llms/best-mini-pcs-local-llm).",
-          "Cette page suit la classe sous un seul nom, Stations de travail IA locales, afin que ces machines soient comparées entre elles et non à des ordinateurs de bureau d'entrée de gamme. Les Mac forment une catégorie à part, traitée dans le [guide d'achat Mac](/fr/power-local-llm/best-mac-for-local-ai-2026).",
+          "Cette page suit la classe sous un seul nom, Stations de travail IA locales, afin que ces machines soient comparées entre elles et non à des ordinateurs de bureau d'entrée de gamme. Les Mac forment une catégorie à part, traitée dans le [guide d'achat Mac](/fr/power-local-llm/best-mac-for-local-ai).",
         ],
       },
       architectures: {
@@ -904,6 +942,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Architecture': 'NVIDIA RTX Spark', 'Mémoire': 'Jusqu\'à 128 Go de LPDDR5X (unifiée)', 'Atout principal': 'Windows 11 avec GPU Blackwell et CUDA', 'Limite principale': 'CPU Arm ; bande passante absente de la page NVIDIA ; aucun duel indépendant trouvé' },
         ],
         note: "Les chiffres du Spark proviennent de la page produit de NVIDIA ; ceux d'Intel, de la base de spécifications de NanoReview. Pour le PRO 495 192 Go, [l'annonce de précommande de Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) indique 273 Go/s, ce qui correspond à un bus de 256 bits à 8533 MT/s ; nous n'avons pas vu cette valeur mesurée de façon indépendante.",
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "Les dix machines d’IA locale et leurs pages",
+        content: "**Chacune des dix machines a sa propre page avec prix, caractéristiques et verdict.** Cliquez sur un nom pour l’ouvrir.",
+        columns: ["Machine", "Puce", "Mémoire", "Bande passante mémoire"],
+        rows: [
+          {"Machine": "[NVIDIA DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation)", "Puce": "NVIDIA GB10", "Mémoire": "128 GB", "Bande passante mémoire": "273 GB/s"},
+          {"Machine": "[Apple Mac Studio](/fr/local-llms/apple-mac-studio-local-ai-workstation)", "Puce": "M5 Max / M5 Ultra", "Mémoire": "36–512 GB", "Bande passante mémoire": "460 GB/s – 1,2 TB/s"},
+          {"Machine": "[ASUS Ascent GX10](/fr/local-llms/asus-ascent-gx10-local-ai-workstation)", "Puce": "NVIDIA GB10", "Mémoire": "128 GB", "Bande passante mémoire": "273 GB/s"},
+          {"Machine": "[AMD Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "Puce": "Ryzen AI Max+ 395 / PRO 495", "Mémoire": "128 / 192 GB", "Bande passante mémoire": "256 / 273 GB/s"},
+          {"Machine": "[Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation)", "Puce": "Ryzen AI Max+ 395 / PRO 495", "Mémoire": "32–192 GB", "Bande passante mémoire": "273 GB/s (192 GB)"},
+          {"Machine": "[GMKtec EVO-X2](/fr/local-llms/gmktec-evo-x2-local-ai-workstation)", "Puce": "Ryzen AI Max+ 395", "Mémoire": "64 / 128 GB", "Bande passante mémoire": "—"},
+          {"Machine": "[GMKtec EVO-X5 Pro](/fr/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "Puce": "Ryzen AI Max+ PRO 495", "Mémoire": "192 GB", "Bande passante mémoire": "273 GB/s"},
+          {"Machine": "[Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "Puce": "Ryzen AI Max+ 395 / PRO 495", "Mémoire": "128 / 192 GB", "Bande passante mémoire": "—"},
+          {"Machine": "[Beelink GTR9 Pro](/fr/local-llms/beelink-gtr9-pro-local-ai-workstation)", "Puce": "Ryzen AI Max+ 395 / 495", "Mémoire": "128 / 192 GB", "Bande passante mémoire": "256 GB/s (395)"},
+          {"Machine": "[HP Z2 Mini G1a](/fr/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "Puce": "Ryzen AI Max+ PRO 395", "Mémoire": "≤ 128 GB", "Bande passante mémoire": "—"},
+        ],
+        note: "Un tiret signifie que la page de la machine ne donne pas de bande passante. Les chiffres et leurs sources figurent sur chaque page.",
       },
       shortlist: {
         id: 'shortlist',
@@ -1280,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'mini PCとは別カテゴリである理由',
         content: [
           '**Core Ultraチップと32〜64GBのRAMを積んだ一般的なmini PCが答えるのは、「7〜32Bのモデルをデスクで静かに動かせるか」という別の問いです。** ローカルAIワークステーションが答えるのは、「そもそも100B級モデルを読み込めるか」です。差を生むのはメモリシステムです。CPUとGPUの両方に接続された256ビットLPDDR5Xバスが基板にはんだ付けされ、その大部分をGPUがアドレスできます。2チャネルのDDR5モジュールを使うmini PCの帯域幅は、その何分の一かにとどまります。そうしたマシンについては、[ASUS mini PCガイド](/ja/power-local-llm/asus-mini-pc-local-ai)と[mini PCまとめ](/ja/local-llms/best-mini-pcs-local-llm)をご覧ください。',
-          'このページでは、このクラスを「ローカルAIワークステーション」という名前でまとめて扱います。そのため、これらのマシンはエントリークラスのデスクトップではなく、互いに比較します。Macは別カテゴリであり、[Mac購入ガイド](/ja/power-local-llm/best-mac-for-local-ai-2026)で扱っています。',
+          'このページでは、このクラスを「ローカルAIワークステーション」という名前でまとめて扱います。そのため、これらのマシンはエントリークラスのデスクトップではなく、互いに比較します。Macは別カテゴリであり、[Mac購入ガイド](/ja/power-local-llm/best-mac-for-local-ai)で扱っています。',
         ],
       },
       architectures: {
@@ -1297,6 +1354,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アーキテクチャ': 'NVIDIA RTX Spark', 'メモリ': '最大128GBのLPDDR5X（ユニファイド）', '主な利点': 'Blackwell GPUとCUDAを備えたWindows 11', '主な制約': 'Arm CPU。帯域幅はNVIDIAの製品ページに記載なし。独立した直接比較は未確認' },
         ],
         note: 'Sparkの数値はNVIDIAの製品ページ、Intelの数値はNanoReviewのスペックデータベースによるものです。192GB版PRO 495については、[Frameworkの予約告知](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)が273GB/sとしており、8533MT/sの256ビットバスと一致します。独立した実測値は確認していません。RTX Sparkの情報はNVIDIAの製品ページとブログに基づきます。',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "ローカルAI向け10機種と各機種ページ",
+        content: "**10機種それぞれに、価格・仕様・結論をまとめた専用ページがあります。**機種名を選ぶと開きます。",
+        columns: ["機種", "チップ", "メモリ", "メモリ帯域幅"],
+        rows: [
+          {"機種": "[NVIDIA DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)", "チップ": "NVIDIA GB10", "メモリ": "128 GB", "メモリ帯域幅": "273 GB/s"},
+          {"機種": "[Apple Mac Studio](/ja/local-llms/apple-mac-studio-local-ai-workstation)", "チップ": "M5 Max / M5 Ultra", "メモリ": "36–512 GB", "メモリ帯域幅": "460 GB/s – 1.2 TB/s"},
+          {"機種": "[ASUS Ascent GX10](/ja/local-llms/asus-ascent-gx10-local-ai-workstation)", "チップ": "NVIDIA GB10", "メモリ": "128 GB", "メモリ帯域幅": "273 GB/s"},
+          {"機種": "[AMD Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "チップ": "Ryzen AI Max+ 395 / PRO 495", "メモリ": "128 / 192 GB", "メモリ帯域幅": "256 / 273 GB/s"},
+          {"機種": "[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation)", "チップ": "Ryzen AI Max+ 395 / PRO 495", "メモリ": "32–192 GB", "メモリ帯域幅": "273 GB/s (192 GB)"},
+          {"機種": "[GMKtec EVO-X2](/ja/local-llms/gmktec-evo-x2-local-ai-workstation)", "チップ": "Ryzen AI Max+ 395", "メモリ": "64 / 128 GB", "メモリ帯域幅": "—"},
+          {"機種": "[GMKtec EVO-X5 Pro](/ja/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "チップ": "Ryzen AI Max+ PRO 495", "メモリ": "192 GB", "メモリ帯域幅": "273 GB/s"},
+          {"機種": "[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "チップ": "Ryzen AI Max+ 395 / PRO 495", "メモリ": "128 / 192 GB", "メモリ帯域幅": "—"},
+          {"機種": "[Beelink GTR9 Pro](/ja/local-llms/beelink-gtr9-pro-local-ai-workstation)", "チップ": "Ryzen AI Max+ 395 / 495", "メモリ": "128 / 192 GB", "メモリ帯域幅": "256 GB/s (395)"},
+          {"機種": "[HP Z2 Mini G1a](/ja/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "チップ": "Ryzen AI Max+ PRO 395", "メモリ": "≤ 128 GB", "メモリ帯域幅": "—"},
+        ],
+        note: "「—」は、その機種のページに帯域幅の記載がないことを示します。数値と出典は各ページにあります。",
       },
       shortlist: {
         id: 'shortlist',
@@ -1673,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '为什么这不属于迷你主机品类',
         content: [
           '**配备Core Ultra芯片和32–64 GB内存的普通迷你主机回答的是另一个问题：“我能在桌面上安静地运行7–32B模型吗？”** 本地AI工作站回答的则是：“我到底能不能加载百B级模型？”差距来自内存系统：256位LPDDR5X总线同时为CPU和GPU供数据，内存焊接在主板上，其中很大一部分可由GPU寻址。采用双通道DDR5内存条的迷你主机，带宽只有它的一小部分。关于那类机器，请参阅我们的[ASUS迷你主机指南](/zh/power-local-llm/asus-mini-pc-local-ai)和[迷你主机汇总](/zh/local-llms/best-mini-pcs-local-llm)。',
-          '本页以“本地AI工作站”这一名称追踪这一类别，让这些机器彼此比较，而不是与入门级台式机比较。Mac属于另一个独立类别，详见[Mac选购指南](/zh/power-local-llm/best-mac-for-local-ai-2026)。',
+          '本页以“本地AI工作站”这一名称追踪这一类别，让这些机器彼此比较，而不是与入门级台式机比较。Mac属于另一个独立类别，详见[Mac选购指南](/zh/power-local-llm/best-mac-for-local-ai)。',
         ],
       },
       architectures: {
@@ -1690,6 +1766,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '架构': 'NVIDIA RTX Spark', '内存': '最高128 GB LPDDR5X（统一内存）', '主要优势': 'Windows 11，配Blackwell GPU和CUDA', '主要限制': 'Arm CPU；NVIDIA产品页未列带宽；未找到独立对比测试' },
         ],
         note: 'Spark的数据来自NVIDIA产品页面；Intel的数据来自NanoReview规格数据库。对于192 GB PRO 495，[Framework的预订公告](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)给出273 GB/s，与256位总线、8533 MT/s一致；我们没有看到独立实测。RTX Spark数据来自NVIDIA产品页和博客。',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "十款本地 AI 设备及其单独页面",
+        content: "**这十款设备都有单独页面，列出价格、规格和结论。**点击名称即可打开。",
+        columns: ["设备", "芯片", "内存", "内存带宽"],
+        rows: [
+          {"设备": "[NVIDIA DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)", "芯片": "NVIDIA GB10", "内存": "128 GB", "内存带宽": "273 GB/s"},
+          {"设备": "[Apple Mac Studio](/zh/local-llms/apple-mac-studio-local-ai-workstation)", "芯片": "M5 Max / M5 Ultra", "内存": "36–512 GB", "内存带宽": "460 GB/s – 1.2 TB/s"},
+          {"设备": "[ASUS Ascent GX10](/zh/local-llms/asus-ascent-gx10-local-ai-workstation)", "芯片": "NVIDIA GB10", "内存": "128 GB", "内存带宽": "273 GB/s"},
+          {"设备": "[AMD Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "芯片": "Ryzen AI Max+ 395 / PRO 495", "内存": "128 / 192 GB", "内存带宽": "256 / 273 GB/s"},
+          {"设备": "[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)", "芯片": "Ryzen AI Max+ 395 / PRO 495", "内存": "32–192 GB", "内存带宽": "273 GB/s (192 GB)"},
+          {"设备": "[GMKtec EVO-X2](/zh/local-llms/gmktec-evo-x2-local-ai-workstation)", "芯片": "Ryzen AI Max+ 395", "内存": "64 / 128 GB", "内存带宽": "—"},
+          {"设备": "[GMKtec EVO-X5 Pro](/zh/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "芯片": "Ryzen AI Max+ PRO 495", "内存": "192 GB", "内存带宽": "273 GB/s"},
+          {"设备": "[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "芯片": "Ryzen AI Max+ 395 / PRO 495", "内存": "128 / 192 GB", "内存带宽": "—"},
+          {"设备": "[Beelink GTR9 Pro](/zh/local-llms/beelink-gtr9-pro-local-ai-workstation)", "芯片": "Ryzen AI Max+ 395 / 495", "内存": "128 / 192 GB", "内存带宽": "256 GB/s (395)"},
+          {"设备": "[HP Z2 Mini G1a](/zh/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "芯片": "Ryzen AI Max+ PRO 395", "内存": "≤ 128 GB", "内存带宽": "—"},
+        ],
+        note: "“—”表示该设备页面未给出带宽数值。具体数值及来源见各页面。",
       },
       shortlist: {
         id: 'shortlist',
@@ -2066,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Por qué no es una categoría de mini PC',
         content: [
           '**Un mini PC habitual con un chip Core Ultra y 32–64 GB de RAM responde a otra pregunta: "¿puedo ejecutar un modelo de 7–32B en silencio en mi escritorio?"** Una estación de trabajo de IA local responde a "¿puedo siquiera cargar un modelo de clase 100B?". La diferencia viene del sistema de memoria: un bus LPDDR5X de 256 bits que alimenta a CPU y GPU, soldado a la placa, con una gran parte direccionable por la GPU. Los mini PC con módulos DDR5 de dos canales alcanzan una fracción de ese ancho de banda. Para esos equipos, consulta nuestra [guía de mini PC ASUS](/es/power-local-llm/asus-mini-pc-local-ai) y el [resumen de mini PC](/es/local-llms/best-mini-pcs-local-llm).',
-          'Esta página sigue la clase bajo un solo nombre, estaciones de trabajo de IA local, para que estos equipos se comparen entre sí y no con ordenadores de sobremesa de gama de entrada. Los Mac forman una categoría aparte y se tratan en la [guía de compra de Mac](/es/power-local-llm/best-mac-for-local-ai-2026).',
+          'Esta página sigue la clase bajo un solo nombre, estaciones de trabajo de IA local, para que estos equipos se comparen entre sí y no con ordenadores de sobremesa de gama de entrada. Los Mac forman una categoría aparte y se tratan en la [guía de compra de Mac](/es/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -2083,6 +2178,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Arquitectura': 'NVIDIA RTX Spark', 'Memoria': 'Hasta 128 GB LPDDR5X (unificada)', 'Ventaja principal': 'Windows 11 con GPU Blackwell y CUDA', 'Limitación principal': 'CPU Arm; NVIDIA no indica el ancho de banda; no hallamos comparativa independiente' },
         ],
         note: 'Las cifras de la Spark proceden de la página de producto de NVIDIA; las de Intel, de la base de datos de especificaciones de NanoReview. Para el PRO 495 de 192 GB, [el anuncio de reserva de Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) indica 273 GB/s, coherente con un bus de 256 bits a 8533 MT/s; no lo hemos visto medido de forma independiente. Las cifras de RTX Spark proceden de la página de producto y el blog de NVIDIA.',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "Los diez equipos de IA local y sus páginas",
+        content: "**Cada uno de los diez equipos tiene su propia página con precio, especificaciones y veredicto.** Pulsa un nombre para abrirla.",
+        columns: ["Equipo", "Chip", "Memoria", "Ancho de banda de memoria"],
+        rows: [
+          {"Equipo": "[NVIDIA DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation)", "Chip": "NVIDIA GB10", "Memoria": "128 GB", "Ancho de banda de memoria": "273 GB/s"},
+          {"Equipo": "[Apple Mac Studio](/es/local-llms/apple-mac-studio-local-ai-workstation)", "Chip": "M5 Max / M5 Ultra", "Memoria": "36–512 GB", "Ancho de banda de memoria": "460 GB/s – 1,2 TB/s"},
+          {"Equipo": "[ASUS Ascent GX10](/es/local-llms/asus-ascent-gx10-local-ai-workstation)", "Chip": "NVIDIA GB10", "Memoria": "128 GB", "Ancho de banda de memoria": "273 GB/s"},
+          {"Equipo": "[AMD Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memoria": "128 / 192 GB", "Ancho de banda de memoria": "256 / 273 GB/s"},
+          {"Equipo": "[Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memoria": "32–192 GB", "Ancho de banda de memoria": "273 GB/s (192 GB)"},
+          {"Equipo": "[GMKtec EVO-X2](/es/local-llms/gmktec-evo-x2-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395", "Memoria": "64 / 128 GB", "Ancho de banda de memoria": "—"},
+          {"Equipo": "[GMKtec EVO-X5 Pro](/es/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 495", "Memoria": "192 GB", "Ancho de banda de memoria": "273 GB/s"},
+          {"Equipo": "[Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memoria": "128 / 192 GB", "Ancho de banda de memoria": "—"},
+          {"Equipo": "[Beelink GTR9 Pro](/es/local-llms/beelink-gtr9-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / 495", "Memoria": "128 / 192 GB", "Ancho de banda de memoria": "256 GB/s (395)"},
+          {"Equipo": "[HP Z2 Mini G1a](/es/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 395", "Memoria": "≤ 128 GB", "Ancho de banda de memoria": "—"},
+        ],
+        note: "Un guion significa que la página del equipo no indica ancho de banda. Las cifras y sus fuentes están en cada página.",
       },
       shortlist: {
         id: 'shortlist',
@@ -2459,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Por que esta não é uma categoria de mini PC',
         content: [
           '**Um mini PC comum com chip Core Ultra e 32 a 64 GB de RAM responde a outra pergunta: "consigo rodar um modelo de 7 a 32B em silêncio na minha mesa?"** Uma workstation de IA local responde a "consigo carregar um modelo da classe de 100B?". A diferença vem do sistema de memória: um barramento LPDDR5X de 256 bits que alimenta CPU e GPU, soldado à placa, com grande parte endereçável pela GPU. Mini PCs com módulos DDR5 de dois canais alcançam uma fração dessa largura de banda. Para essas máquinas, veja nosso [guia de mini PCs ASUS](/pt/power-local-llm/asus-mini-pc-local-ai) e o [comparativo de mini PCs](/pt/local-llms/best-mini-pcs-local-llm).',
-          'Esta página acompanha a classe sob um único nome, Workstations de IA local, para que essas máquinas sejam comparadas entre si e não com desktops de entrada. Os Macs formam uma categoria à parte e são tratados no [guia de compra de Mac](/pt/power-local-llm/best-mac-for-local-ai-2026).',
+          'Esta página acompanha a classe sob um único nome, Workstations de IA local, para que essas máquinas sejam comparadas entre si e não com desktops de entrada. Os Macs formam uma categoria à parte e são tratados no [guia de compra de Mac](/pt/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -2476,6 +2590,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Arquitetura': 'NVIDIA RTX Spark', 'Memória': 'Até 128 GB LPDDR5X (unificada)', 'Principal vantagem': 'Windows 11 com GPU Blackwell e CUDA', 'Principal limitação': 'CPU Arm; a NVIDIA não informa a largura de banda; sem comparação independente' },
         ],
         note: 'Os números do Spark vêm da página de produto da NVIDIA; os da Intel vêm do banco de dados de especificações da NanoReview. Para o PRO 495 de 192 GB, [o anúncio de pré-venda da Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) informa 273 GB/s, coerente com um barramento de 256 bits a 8533 MT/s; não vimos esse valor medido de forma independente. Os dados da RTX Spark vêm da página de produto e do blog da NVIDIA.',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "As dez máquinas de IA local e suas páginas",
+        content: "**Cada uma das dez máquinas tem sua própria página com preço, especificações e veredito.** Toque em um nome para abri-la.",
+        columns: ["Máquina", "Chip", "Memória", "Largura de banda da memória"],
+        rows: [
+          {"Máquina": "[NVIDIA DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation)", "Chip": "NVIDIA GB10", "Memória": "128 GB", "Largura de banda da memória": "273 GB/s"},
+          {"Máquina": "[Apple Mac Studio](/pt/local-llms/apple-mac-studio-local-ai-workstation)", "Chip": "M5 Max / M5 Ultra", "Memória": "36–512 GB", "Largura de banda da memória": "460 GB/s – 1,2 TB/s"},
+          {"Máquina": "[ASUS Ascent GX10](/pt/local-llms/asus-ascent-gx10-local-ai-workstation)", "Chip": "NVIDIA GB10", "Memória": "128 GB", "Largura de banda da memória": "273 GB/s"},
+          {"Máquina": "[AMD Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memória": "128 / 192 GB", "Largura de banda da memória": "256 / 273 GB/s"},
+          {"Máquina": "[Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memória": "32–192 GB", "Largura de banda da memória": "273 GB/s (192 GB)"},
+          {"Máquina": "[GMKtec EVO-X2](/pt/local-llms/gmktec-evo-x2-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395", "Memória": "64 / 128 GB", "Largura de banda da memória": "—"},
+          {"Máquina": "[GMKtec EVO-X5 Pro](/pt/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 495", "Memória": "192 GB", "Largura de banda da memória": "273 GB/s"},
+          {"Máquina": "[Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / PRO 495", "Memória": "128 / 192 GB", "Largura de banda da memória": "—"},
+          {"Máquina": "[Beelink GTR9 Pro](/pt/local-llms/beelink-gtr9-pro-local-ai-workstation)", "Chip": "Ryzen AI Max+ 395 / 495", "Memória": "128 / 192 GB", "Largura de banda da memória": "256 GB/s (395)"},
+          {"Máquina": "[HP Z2 Mini G1a](/pt/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "Chip": "Ryzen AI Max+ PRO 395", "Memória": "≤ 128 GB", "Largura de banda da memória": "—"},
+        ],
+        note: "Um traço significa que a página da máquina não informa a largura de banda. Os números e as fontes estão em cada página.",
       },
       shortlist: {
         id: 'shortlist',
@@ -2852,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لماذا لا تنتمي إلى فئة الكمبيوتر المصغر',
         content: [
           '**يجيب الكمبيوتر المصغر العادي بشريحة Core Ultra وذاكرة 32–64 GB عن سؤال مختلف: "هل أستطيع تشغيل نموذج 7–32B بهدوء على مكتبي؟"** أما محطة عمل الذكاء الاصطناعي المحلي فتجيب عن سؤال: "هل أستطيع أصلًا تحميل نموذج من فئة 100B؟". ينبع الفرق من نظام الذاكرة: ناقل LPDDR5X بعرض 256 بت يغذّي المعالج ورقاقة الرسومات معًا، ملحوم بالبطاقة، مع حصة كبيرة يمكن لرقاقة الرسومات الوصول إليها. أما الأجهزة المصغرة ذات وحدات DDR5 ثنائية القناة فتبلغ جزءًا ضئيلًا من هذا النطاق. لهذه الأجهزة راجع [دليل ASUS للكمبيوتر المصغر](/ar/power-local-llm/asus-mini-pc-local-ai) و[مقارنة أجهزة الكمبيوتر المصغرة](/ar/local-llms/best-mini-pcs-local-llm).',
-          'تتتبّع هذه الصفحة الفئة تحت اسم واحد هو محطات عمل الذكاء الاصطناعي المحلي، لتُقارَن هذه الأجهزة ببعضها وليس بأجهزة مكتبية من الفئة المبتدئة. تشكّل أجهزة Mac فئة منفصلة، وهي مشمولة في [دليل شراء Mac](/ar/power-local-llm/best-mac-for-local-ai-2026).',
+          'تتتبّع هذه الصفحة الفئة تحت اسم واحد هو محطات عمل الذكاء الاصطناعي المحلي، لتُقارَن هذه الأجهزة ببعضها وليس بأجهزة مكتبية من الفئة المبتدئة. تشكّل أجهزة Mac فئة منفصلة، وهي مشمولة في [دليل شراء Mac](/ar/power-local-llm/best-mac-for-local-ai).',
         ],
       },
       architectures: {
@@ -2869,6 +3002,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البنية': 'NVIDIA RTX Spark', 'الذاكرة': 'حتى 128 GB من LPDDR5X (موحدة)', 'الميزة الرئيسية': 'Windows 11 مع GPU Blackwell وCUDA', 'القيد الرئيسي': 'معالج Arm؛ عرض النطاق غير مذكور لدى NVIDIA؛ لم نجد مقارنة مستقلة' },
         ],
         note: 'أرقام Spark من صفحة منتج NVIDIA؛ وأرقام Intel من قاعدة مواصفات NanoReview. بالنسبة إلى PRO 495 بذاكرة 192 GB، يذكر [إعلان الطلب المسبق من Framework](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192) سرعة 273 GB/s، وهو ما يتوافق مع ناقل بعرض 256 بت عند 8533 MT/s؛ ولم نرَ هذا الرقم مقيسًا بشكل مستقل. أرقام RTX Spark من صفحة منتج NVIDIA ومدونتها.',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "أجهزة الذكاء الاصطناعي المحلي العشرة وصفحاتها",
+        content: "**لكل جهاز من الأجهزة العشرة صفحة خاصة تتضمن السعر والمواصفات والحكم.** اختر الاسم لفتحها.",
+        columns: ["الجهاز", "المعالج", "الذاكرة", "عرض نطاق الذاكرة"],
+        rows: [
+          {"الجهاز": "[NVIDIA DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation)", "المعالج": "NVIDIA GB10", "الذاكرة": "128 GB", "عرض نطاق الذاكرة": "273 GB/s"},
+          {"الجهاز": "[Apple Mac Studio](/ar/local-llms/apple-mac-studio-local-ai-workstation)", "المعالج": "M5 Max / M5 Ultra", "الذاكرة": "36–512 GB", "عرض نطاق الذاكرة": "460 GB/s – 1.2 TB/s"},
+          {"الجهاز": "[ASUS Ascent GX10](/ar/local-llms/asus-ascent-gx10-local-ai-workstation)", "المعالج": "NVIDIA GB10", "الذاكرة": "128 GB", "عرض نطاق الذاكرة": "273 GB/s"},
+          {"الجهاز": "[AMD Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "المعالج": "Ryzen AI Max+ 395 / PRO 495", "الذاكرة": "128 / 192 GB", "عرض نطاق الذاكرة": "256 / 273 GB/s"},
+          {"الجهاز": "[Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation)", "المعالج": "Ryzen AI Max+ 395 / PRO 495", "الذاكرة": "32–192 GB", "عرض نطاق الذاكرة": "273 GB/s (192 GB)"},
+          {"الجهاز": "[GMKtec EVO-X2](/ar/local-llms/gmktec-evo-x2-local-ai-workstation)", "المعالج": "Ryzen AI Max+ 395", "الذاكرة": "64 / 128 GB", "عرض نطاق الذاكرة": "—"},
+          {"الجهاز": "[GMKtec EVO-X5 Pro](/ar/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "المعالج": "Ryzen AI Max+ PRO 495", "الذاكرة": "192 GB", "عرض نطاق الذاكرة": "273 GB/s"},
+          {"الجهاز": "[Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "المعالج": "Ryzen AI Max+ 395 / PRO 495", "الذاكرة": "128 / 192 GB", "عرض نطاق الذاكرة": "—"},
+          {"الجهاز": "[Beelink GTR9 Pro](/ar/local-llms/beelink-gtr9-pro-local-ai-workstation)", "المعالج": "Ryzen AI Max+ 395 / 495", "الذاكرة": "128 / 192 GB", "عرض نطاق الذاكرة": "256 GB/s (395)"},
+          {"الجهاز": "[HP Z2 Mini G1a](/ar/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "المعالج": "Ryzen AI Max+ PRO 395", "الذاكرة": "≤ 128 GB", "عرض نطاق الذاكرة": "—"},
+        ],
+        note: "تعني الشرطة أن صفحة الجهاز لا تذكر عرض نطاق الذاكرة. الأرقام ومصادرها في كل صفحة.",
       },
       shortlist: {
         id: 'shortlist',
@@ -3245,7 +3397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '미니 PC 범주가 아닌 이유',
         content: [
           '**Core Ultra 칩과 32~64GB RAM을 갖춘 일반 미니 PC는 "7~32B 모델을 책상 위에서 조용히 돌릴 수 있는가?"라는 다른 질문에 답합니다.** 로컬 AI 워크스테이션은 "100B급 모델을 아예 불러올 수 있는가?"에 답합니다. 차이는 메모리 시스템에서 나옵니다. 보드에 납땜된 256비트 LPDDR5X 버스가 CPU와 GPU에 함께 공급되며, 상당 부분을 GPU가 사용할 수 있습니다. 듀얼 채널 DDR5 모듈을 쓰는 미니 PC는 그 대역폭의 일부만 얻습니다. 이런 기기는 [ASUS 미니 PC 가이드](/ko/power-local-llm/asus-mini-pc-local-ai)와 [미니 PC 종합 비교](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
-          '이 페이지는 해당 범주를 로컬 AI 워크스테이션이라는 하나의 이름으로 다루므로, 이 기기들은 보급형 데스크톱이 아니라 서로 비교됩니다. Mac은 별도 범주이며 [Mac 구매 가이드](/ko/power-local-llm/best-mac-for-local-ai-2026)에서 다룹니다.',
+          '이 페이지는 해당 범주를 로컬 AI 워크스테이션이라는 하나의 이름으로 다루므로, 이 기기들은 보급형 데스크톱이 아니라 서로 비교됩니다. Mac은 별도 범주이며 [Mac 구매 가이드](/ko/power-local-llm/best-mac-for-local-ai)에서 다룹니다.',
         ],
       },
       architectures: {
@@ -3262,6 +3414,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '아키텍처': 'NVIDIA RTX Spark', '메모리': '최대 128GB LPDDR5X(통합)', '주요 장점': 'Blackwell GPU와 CUDA를 갖춘 Windows 11', '주요 한계': 'Arm CPU. NVIDIA 제품 페이지에 대역폭 미기재, 독립 직접 비교 미확인' },
         ],
         note: 'Spark 수치는 NVIDIA 제품 페이지, Intel 수치는 NanoReview 사양 데이터베이스에서 가져왔습니다. 192GB PRO 495의 경우 [Framework의 사전 주문 발표](https://community.frame.work/t/192gb-framework-desktop-open-for-pre-order/85192)는 273 GB/s로 명시하며, 이는 8533 MT/s의 256비트 버스와 일치합니다. 독립적으로 측정된 값은 확인하지 못했습니다. RTX Spark 정보는 NVIDIA 제품 페이지와 블로그에서 가져왔습니다.',
+      },
+      allMachines: {
+        id: 'all-machines',
+        title: "로컬 AI 기기 10종과 개별 페이지",
+        content: "**10종 각각에 가격, 사양, 결론을 정리한 전용 페이지가 있습니다.** 이름을 누르면 열립니다.",
+        columns: ["기기", "칩", "메모리", "메모리 대역폭"],
+        rows: [
+          {"기기": "[NVIDIA DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation)", "칩": "NVIDIA GB10", "메모리": "128 GB", "메모리 대역폭": "273 GB/s"},
+          {"기기": "[Apple Mac Studio](/ko/local-llms/apple-mac-studio-local-ai-workstation)", "칩": "M5 Max / M5 Ultra", "메모리": "36–512 GB", "메모리 대역폭": "460 GB/s – 1.2 TB/s"},
+          {"기기": "[ASUS Ascent GX10](/ko/local-llms/asus-ascent-gx10-local-ai-workstation)", "칩": "NVIDIA GB10", "메모리": "128 GB", "메모리 대역폭": "273 GB/s"},
+          {"기기": "[AMD Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation)", "칩": "Ryzen AI Max+ 395 / PRO 495", "메모리": "128 / 192 GB", "메모리 대역폭": "256 / 273 GB/s"},
+          {"기기": "[Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation)", "칩": "Ryzen AI Max+ 395 / PRO 495", "메모리": "32–192 GB", "메모리 대역폭": "273 GB/s (192 GB)"},
+          {"기기": "[GMKtec EVO-X2](/ko/local-llms/gmktec-evo-x2-local-ai-workstation)", "칩": "Ryzen AI Max+ 395", "메모리": "64 / 128 GB", "메모리 대역폭": "—"},
+          {"기기": "[GMKtec EVO-X5 Pro](/ko/local-llms/gmktec-evo-x5-pro-local-ai-workstation)", "칩": "Ryzen AI Max+ PRO 495", "메모리": "192 GB", "메모리 대역폭": "273 GB/s"},
+          {"기기": "[Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation)", "칩": "Ryzen AI Max+ 395 / PRO 495", "메모리": "128 / 192 GB", "메모리 대역폭": "—"},
+          {"기기": "[Beelink GTR9 Pro](/ko/local-llms/beelink-gtr9-pro-local-ai-workstation)", "칩": "Ryzen AI Max+ 395 / 495", "메모리": "128 / 192 GB", "메모리 대역폭": "256 GB/s (395)"},
+          {"기기": "[HP Z2 Mini G1a](/ko/local-llms/hp-z2-mini-g1a-local-ai-workstation)", "칩": "Ryzen AI Max+ PRO 395", "메모리": "≤ 128 GB", "메모리 대역폭": "—"},
+        ],
+        note: "“—”는 해당 기기 페이지에 대역폭 수치가 없다는 뜻입니다. 수치와 출처는 각 페이지에 있습니다.",
       },
       shortlist: {
         id: 'shortlist',

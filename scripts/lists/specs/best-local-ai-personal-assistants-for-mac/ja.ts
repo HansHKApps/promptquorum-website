@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAIパーソナルアシスタントおすすめ8選：AppleシリコンとAppleアプリに合うもの',
-  seoTitle: 'Mac向けローカルAIアシスタントおすすめ8選と選び方',
-  metaDescription: 'Macで使えるローカルAIパーソナルアシスタント8本を紹介。Arden、Sentient OS、LocalMCP、Kerligなど。チップ、macOS、入手方法、価格、ライセンスを掲載。',
-  twitterDescription: 'Macで使うローカルAIパーソナルアシスタントはどれがよいか。AppleシリコンとIntelのMac向けの8本を、チップ、macOSのバージョン、ショートカット、入手方法別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Macでパーソナルアシスタントを使う主な方法は、{app:arden}、{app:sentient-os}、{app:localmcp}、{app:kerlig}、{app:enconvo}、{app:local-by-base-compute}、{app:zeno}、{app:grux-ai}の8つのアプリでカバーできます。このリストは、自分のメール、メモ、ファイル、アプリに対して動き、Mac向けに選んだアシスタント（チップ、macOSのバージョン、起動方法、入手方法）が対象です。単なるチャット画面は[Mac向けチャットアプリのリスト](/power-local-llm/best-local-llm-apps-mac)を、全端末については[親リスト](/power-local-llm/best-local-ai-personal-assistants)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはPromptQuorumのレビューがあり「パーソナルアシスタント」に分類されたMacアプリ{N}本を載せています。',
+  title: 'Mac向けローカルAIパーソナルアシスタントおすすめ9選：AppleシリコンとAppleアプリに合うもの',
+  seoTitle: 'Mac向けローカルAIアシスタントおすすめ9選と選び方',
+  metaDescription: 'Macで使えるローカルAIパーソナルアシスタント9本を紹介。Arden、Sentient OS、LocalMCP、Kerligなど。チップ、macOS、入手方法、価格、ライセンスを掲載。',
+  twitterDescription: 'Macで使うローカルAIパーソナルアシスタントはどれがよいか。AppleシリコンとIntelのMac向けの9本を、チップ、macOSのバージョン、ショートカット、入手方法別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Macでパーソナルアシスタントを使う主な方法は、{app:arden}、{app:sentient-os}、{app:localmcp}、{app:kerlig}、{app:enconvo}、{app:local-by-base-compute}、{app:zeno}、{app:grux-ai}、{app:akatheon}の9つのアプリでカバーできます。このリストは、自分のメール、メモ、ファイル、アプリに対して動き、Mac向けに選んだアシスタント（チップ、macOSのバージョン、起動方法、入手方法）が対象です。単なるチャット画面は[Mac向けチャットアプリのリスト](/power-local-llm/best-local-llm-apps-mac)を、全端末については[親リスト](/power-local-llm/best-local-ai-personal-assistants)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはPromptQuorumのレビューがあり「パーソナルアシスタント」に分類されたMacアプリ{N}本を載せています。',
   audience: '自分のメール、メモ、ファイル、アプリに対して動くアシスタントを探していて、自分のMac上で動かせるモデルを好むMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルAIパーソナルアシスタント',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けのアシスタント8本を、チップ、macOSのバージョン、起動方法、入手方法で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Mac向けのアシスタント9本を、チップ、macOSのバージョン、起動方法、入手方法で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'パーソナルアシスタントは、メール、メモ、ファイル、アプリを読み取って作業を代行します。単なるチャット画面にはこれができません。「ローカル」とは、アプリが自分のMac上で動くモデルを使えるという意味です。ホスト型のモデルも選べるアプリが多いため、「動作環境」列を確認してください。チップやmacOSの条件は提供元のページに基づくもので、PromptQuorumのテスト結果ではありません。',
     items: [
       'Appleシリコンで無料のオープンソース：{app:arden}。macOS 15.4以降でApple Mail、カレンダー、メモ：{app:sentient-os}。',
@@ -41,6 +41,7 @@ export const copy: ListCopy = {
       '**Appleシリコン搭載Macで、どのアプリの上にも開く無料のオープンソースアシスタント：**{app:arden}。**Intel搭載Mac：**{app:kerlig}または{app:enconvo}。',
       '**Apple Mail、カレンダー、メモを読むアシスタント：**macOS 15.4以降の{app:sentient-os}。**それらのアプリに手持ちのAIクライアントからアクセスさせたい場合：**{app:localmcp}。',
       '**Mac App Storeからインストール：**{app:localmcp}。**Homebrewでインストール：**{app:sentient-os}または{app:grux-ai}。',
+      '**AppleシリコンMacで複数のコーディングエージェントに記憶を共有させる：**{app:akatheon}。',
       '**どのアプリでもテキストを選んでショートカットを押す：**{app:kerlig}。**ショートカットやスケジュールで起動するスキル：**{app:enconvo}。',
       '**1回のダウンロードでモデルまで入る：**{app:zeno}。**オープンモデルで動くマネージャーとエージェントチーム：**{app:local-by-base-compute}。',
       '**提供元が説明するシェルの取り消し機能とテキスト形式のログ：**{app:grux-ai}。**何時間も単独で動く、または画面を操作するエージェント：**[エージェントのリスト](/power-local-llm/best-local-ai-agents)と[コンピューター操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)をご覧ください。',
@@ -103,15 +104,22 @@ export const copy: ListCopy = {
       why: '**Grux AIは、AppleシリコンのMac向けの無料のMITライセンスのエージェントで、シェルコマンドを取り消せます。提供元によると、コマンドの実行前にスナップショットが作られ、すべてのコマンドがテキスト形式のログに書き込まれます。** [サイト](https://gruxai.com)と[README](https://github.com/dotcomjack/grux)には、macOS 14以降、署名と公証済みのDMGまたはHomebrewのcask、キー不要のOllamaによるチャット、または自分のAnthropicまたはOpenAI互換のキーによるチャットが記載されています。',
       skip: 'クラウドのキーを一切使いたくない方は見送ってください。[README](https://github.com/dotcomjack/grux)によると、Focusログは数秒ごとに画面のスクリーンショットをAnthropicに送り、AnthropicのAPIキーが必要です。エージェントにはClaudeのサインイン、調査機能にはWeb検索のキーが必要です。Intel搭載Macには対応していません。',
     },
+    {
+      slug: 'akatheon',
+      role: 'Appleシリコン向けのコーディングエージェント共有記憶',
+      bestFor: 'コーディングエージェントの共有記憶',
+      why: '**Akatheonは、Claude CodeやCodex、Cursorなどに手元のファイルで保存する共通の記憶を持たせ、MacアプリではメモやToDo、定期実行のエージェントも使えます。** アプリ内チャットはOllamaやLM Studioのローカルモデル、または自分のOpenRouterキーを利用できます。有料で、最初の1週間は1ドル、その後はProプランです。',
+      skip: 'Intel Macでは[ダウンロードページ](https://www.akatheon.com/download)によれば動きません。無料やオープンソースを求める場合も向きません。MacアプリにはmacOS 15以降が必要です。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '1行を横に読むと1つのアプリを、1列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録に基づいています。',
   },
   how: {
     title: 'チップ、macOSのバージョン、起動方法、アプリが読める範囲で選ぶ',
     items: [
-      '**まずチップとmacOSのバージョンを確認します。** 提供元は条件を自分で示しています。Arden、Sentient OS、Local by Base Compute、Zeno、Grux AIはAppleシリコンを挙げ、Sentient OSはmacOS 15.4以降、LocalMCPはmacOS 15が必要で、Intelに言及しているのはKerligとEnconvoだけです。',
+      '**まずチップとmacOSのバージョンを確認します。** 提供元は条件を自分で示しています。Arden、Sentient OS、Local by Base Compute、Zeno、Grux AI、AkatheonはAppleシリコンを挙げ、Sentient OSはmacOS 15.4以降、LocalMCPはmacOS 15が必要で、Intelに言及しているのはKerligとEnconvoだけです。',
       '**起動方法を決めます。** Ardenはショートカットで開き、Kerligはどのアプリでもグローバルショートカットで動き、Sentient OSはメニューバーで動いてノッチか右Commandキーから開き、Enconvoはショートカットやスケジュールでスキルを起動します。キーが既存のショートカットとぶつからないか確認してください。',
       '**入手方法を確認します。** LocalMCPはMac App Storeから入手します。ほかは直接ダウンロード、DMG、GitHubのリリース、Homebrewのcaskを挙げているため、各推奨アプリにリンクした提供元のページを開き、そこからだけインストールしてください。',
       '**アプリが何を読めるか、macOSでどの権限を求めるかを見ます。** Sentient OSはメッセージ、メール、メモのデータにフルディスクアクセスが必要とし、Kerligはウィンドウの内容を読むのにアクセシビリティ権限が必要としています。必要なものだけを許可し、最初は1つのメールボックスか1つのフォルダから始めてください。',
@@ -146,10 +154,10 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'Mac向けのローカルAIパーソナルアシスタントでおすすめはどれですか？', a: 'お使いのMacと、アシスタントに読ませたいものによって変わります。Ardenは無料のオープンソースでAppleシリコン搭載Mac向け、Sentient OSはApple Mail、カレンダー、メモを読み、LocalMCPは手持ちのAIクライアント向けのMac App Store版の橋渡し、Kerligはどのアプリでもショートカットで使えます。理由は上の各推奨アプリに書いています。' },
-      { q: 'これらのアシスタントのうち、Intel搭載Macで動くのはどれですか？', a: '8本のうちIntelに言及しているのは2本だけです。[Kerligのサイト](https://kerlig.com)にはAppleシリコンとIntelのmacOS 12以降と記載があり、[Enconvoのサイト](https://enconvo.com)にはAppleシリコン版のほかにIntel版があります。Arden、Sentient OS、Local by Base Compute、Zeno、Grux AIはAppleシリコンを挙げているため、お使いのMacについては各提供元のページを確認してください。' },
+      { q: 'これらのアシスタントのうち、Intel搭載Macで動くのはどれですか？', a: '9本のうちIntelに言及しているのは2本だけです。[Kerligのサイト](https://kerlig.com)にはAppleシリコンとIntelのmacOS 12以降と記載があり、[Enconvoのサイト](https://enconvo.com)にはAppleシリコン版のほかにIntel版があります。Arden、Sentient OS、Local by Base Compute、Zeno、Grux AI、AkatheonはAppleシリコンを挙げているため、お使いのMacについては各提供元のページを確認してください。' },
       { q: 'Apple Mail、カレンダー、メモを読めるアシスタントはどれですか？', a: 'Sentient OSはApple Mail、カレンダー、メモを読み、LocalMCPは互換性のあるAIクライアントにメール、カレンダー、連絡先、リマインダー、メモの検索アクセスを与えます。Local by Base Computeにはメールのコネクタがあります。表には{app:keeploop}も載っており、これは接続したAIアプリにメール、カレンダー、メッセージ、メモへのアクセスを与えるメニューバーアプリですが、その[サイト](https://keeploop.app)が挙げているのはクラウドのAIアプリで、ローカルモデルが使えるかどうかは書かれていません。' },
       { q: 'Macにはすでにアシスタントが組み込まれていませんか？', a: '組み込まれています。Appleの[Macユーザガイド](https://support.apple.com/ja-jp/guide/mac-help/mchl6b029310/mac)は、Siriを、Macで情報を探したり作業を片付けたりする手段として説明しています。このリストが扱うのは独立したアプリで、提供元はモデルの選択、どのアプリでも使えるショートカット、自分のファイルへのアクセスといった追加機能を説明しています。PromptQuorumは、これらを組み込み機能と比較していません。' },
-      { q: 'これらのMac向けアシスタントのうち、無料なのはどれですか？', a: 'Arden、Grux AI、Zenoは無料として記録されています。Enconvoは有料ライセンスとは別に無料プランがあり、KerligとLocalMCPは提供元によると買い切りです。Sentient OSとLocal by Base Computeの提供元は、初期ユーザー向けの無料提供を説明しているか、価格を示していないため、価格を信頼する前に「価格」列と各レビューを確認してください。' },
+      { q: 'これらのMac向けアシスタントのうち、無料なのはどれですか？', a: 'Arden、Grux AI、Zenoは無料として記録されています。Enconvoは有料ライセンスとは別に無料プランがあり、KerligとLocalMCPは提供元によると買い切りです。Sentient OSとLocal by Base Computeの提供元は、初期ユーザー向けの無料提供を説明しているか、価格を示していないため、価格を信頼する前に「価格」列と各レビューを確認してください。Akatheonは有料で、最初の1週間は1ドルです。' },
       { q: 'これらのアシスタントはMac上でモデルを動かせますか？インターネットは必要ですか？', a: '複数のアプリがローカルの経路を挙げています。KerligはApple Foundation Models、Ollama、LM Studio、EnconvoはOllama、LM Studio、MLX、Ardenはローカルのllama.cpp、Grux AIはOllamaで、Zenoはモデルを同梱しています。ローカルモデルは通常1回ダウンロードするため、最初は接続が必要です。Local by Base ComputeとZenoの提供元は、その後はオフラインで動き続けると述べていますが、Web検索、クラウドモデル、リモートのMCPサーバーにはインターネットが必要です。' },
       { q: 'これらのMac向けアシスタントはどうインストールし、どの権限を求めますか？', a: 'LocalMCPは提供元がMac App Storeを挙げています。ほかは直接ダウンロード、DMG、GitHubのリリース、Homebrewのcaskを挙げています。提供元はフルディスクアクセス（Sentient OS）、アクセシビリティ（Kerlig）、メモとメッセージ向けのオートメーション権限（LocalMCP）を挙げています。各確認画面を読み、提供元のページからだけインストールしてください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリとアフィリエイト関係になく、ここにあるリンクでは手数料が発生しません。' },

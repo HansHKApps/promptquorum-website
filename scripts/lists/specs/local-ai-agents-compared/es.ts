@@ -100,7 +100,7 @@ export const copy: GuideCopy = {
       { q: '¿Qué agentes de IA local son gratis o de código abierto?', a: 'La tabla da a cada app una etiqueta de precio (Gratis, Freemium o De pago) y una de licencia, así que puedes leer cualquiera de las dos columnas de arriba abajo. Gratis no siempre significa código abierto: algunas apps gratuitas son de código cerrado o tienen licencias no comerciales, y algunas apps de código abierto tienen niveles de pago. Los modelos que llama un agente pueden tener sus propias licencias o tarifas.' },
       { q: '¿Los agentes de IA local funcionan con Ollama u otros modelos locales?', a: 'Muchos lo indican, pero algunos usan por defecto un modelo alojado, así que consulta la página del desarrollador. El [README de Strix](https://github.com/usestrix/strix) nombra Ollama y LM Studio, y [el sitio de NanoClaw](https://nanoclaw.dev) nombra Claude como modelo predeterminado y modelos locales de Ollama como opción. La tabla no tiene una columna de compatibilidad de modelos; lee la reseña y la página del desarrollador antes de fiarte.' },
       { q: '¿Puedo usar un agente de IA local desde mi propio código?', a: 'Sí, si pertenece a los tipos de biblioteca o servidor: se llaman desde código, una terminal o una API. El [README de Browser Use](https://github.com/browser-use/browser-use) describe una biblioteca de Python con una herramienta de línea de comandos, y el [README de MetaGPT](https://github.com/geekan/MetaGPT) describe una herramienta de línea de comandos y el uso como biblioteca de Python.' },
-      { q: '¿Qué agente de IA local debería elegir?', a: 'Esta comparativa ordena por tipos y no tiene ranking. Para ocho recomendaciones con motivos, lee la [lista de agentes de IA local](/power-local-llm/best-local-ai-agents), o la lista para un sistema: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) o [código abierto](/power-local-llm/best-local-ai-agents-open-source).' },
+      { q: '¿Qué agente de IA local debería elegir?', a: 'Esta comparativa ordena por tipos y no tiene ranking. Para nueve recomendaciones con motivos, lee la [lista de agentes de IA local](/power-local-llm/best-local-ai-agents), o la lista para un sistema: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) o [código abierto](/power-local-llm/best-local-ai-agents-open-source).' },
     ],
   },
   sources: {
@@ -120,7 +120,7 @@ export const copy: GuideCopy = {
   related: {
     title: 'Lecturas relacionadas',
     items: [
-      '[Mejores agentes de IA local](/power-local-llm/best-local-ai-agents): la lista con ocho recomendaciones y motivos; esta comparativa ordena por tipos y no tiene recomendaciones.',
+      '[Mejores agentes de IA local](/power-local-llm/best-local-ai-agents): la lista con nueve recomendaciones y motivos; esta comparativa ordena por tipos y no tiene recomendaciones.',
       '[Mejores agentes de IA local para Mac](/power-local-llm/best-local-ai-agents-for-mac): una lista aparte con sus propias recomendaciones para un sistema.',
       '[Mejores agentes de IA local para Windows](/power-local-llm/best-local-ai-agents-for-windows): una lista aparte con sus propias recomendaciones para un sistema.',
       '[Mejores agentes de IA local de código abierto](/power-local-llm/best-local-ai-agents-open-source): una lista aparte con sus propias recomendaciones y una explicación de qué significa cada licencia.',

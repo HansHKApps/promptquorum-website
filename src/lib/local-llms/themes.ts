@@ -79,7 +79,7 @@ export const llmThemes: LLMTheme[] = [
       'hp-z2-mini-g1a-local-ai-workstation',
       'gmktec-evo-x2-local-ai-workstation',
       'gmktec-evo-x5-pro-local-ai-workstation',
-      'minisforum-ms-s1-max-local-ai-workstation',
+      'minisforum-ms-s1-max-local-ai-workstation', 'apple-mac-studio-local-ai-workstation', 'beelink-gtr9-pro-local-ai-workstation', 'asus-ascent-gx10-local-ai-workstation',
     ],
     externalKeys: [
       'asus-mini-pc-local-ai',
@@ -116,7 +116,7 @@ export const llmThemes: LLMTheme[] = [
       'm5-pro-max-llm-benchmarks',
       'how-much-unified-memory-for-local-llm',
       'mlx-vs-ollama-vs-llama-cpp-mac',
-      'ollama-on-mac-apple-silicon-setup-2026',
+      'ollama-on-mac-apple-silicon-setup',
       'best-models-apple-silicon',
       'mac-mini-m5-local-ai-server',
       'apple-silicon-whisper-metal-benchmark',
@@ -130,7 +130,7 @@ export const llmThemes: LLMTheme[] = [
     description: 'Local LLMs on iPhone, iPad, Android and tablets: which apps and small models run offline, what the phone chips can do, and how on-device AI differs from running models on a PC.',
     articleKeys: [
       'mobile-local-llms',
-      'galaxy-s26-local-ai-on-device-2026',
+      'galaxy-s26-local-ai-on-device',
       'galaxy-vs-iphone-on-device-ai',
       'apple-on-device-ai-vs-local-llms',
       'hbm-memory-on-device-ai-samsung-sk-hynix',

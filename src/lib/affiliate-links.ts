@@ -191,6 +191,213 @@ export function getAffiliateProduct(key: AffiliateProductKey): AffiliateProduct 
   return product
 }
 
+// ── AI computer buy links (machine pages under /local-llms/) ─────────────────
+// One place for every machine's maker and shop links, keyed machine -> shop ->
+// page language. Plain links: no affiliate IDs. Add IDs here when contracts exist;
+// rel="sponsored" and the disclosure then follow from the URL (tracking/affiliate.ts).
+// A click sends machine (product_name), shop (partner), page and language to Umami.
+const MACHINES = {
+  'nvidia-dgx-spark': {
+    name: 'NVIDIA DGX Spark',
+    shops: {
+      nvidia: {
+        en: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/',
+        de: 'https://www.nvidia.com/de-de/products/workstations/dgx-spark/',
+        fr: 'https://www.nvidia.com/fr-fr/products/workstations/dgx-spark/',
+        ja: 'https://www.nvidia.com/ja-jp/products/workstations/dgx-spark/',
+        zh: 'https://www.nvidia.com/zh-cn/products/workstations/dgx-spark/',
+        es: 'https://www.nvidia.com/es-es/products/workstations/dgx-spark/',
+        pt: 'https://www.nvidia.com/pt-br/products/workstations/dgx-spark/',
+        ko: 'https://www.nvidia.com/ko-kr/products/workstations/dgx-spark/',
+      },
+      geizhals: {
+        de: 'https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html',
+      },
+      iamnuc: {
+        fr: 'https://iamnuc.com/fr/dgx-spark/23810-dgx-spark-3760153658165.html',
+      },
+      pccomponentes: {
+        es: 'https://www.pccomponentes.com/mini-pc-pc-sobremesa-nvidia-dgx-spark-gb10-128gb-4tb-ssd-nvidia-blackwell-dgx-os-wifi7-bluetooth-54',
+      },
+      danawa: {
+        ko: 'https://prod.danawa.com/info/?pcode=122686466',
+      },
+    },
+  },
+  'minisforum-ms-s1-max': {
+    name: 'Minisforum MS-S1 MAX',
+    shops: {
+      store: {
+        en: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        de: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        fr: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        ja: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        zh: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        es: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        pt: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        ar: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+        ko: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc',
+      },
+      geizhals: {
+        de: 'https://geizhals.de/minisforum-ms-s1-max-a3650661.html',
+      },
+    },
+  },
+  'hp-z2-mini-g1a': {
+    name: 'HP Z2 Mini G1a',
+    shops: {
+      staples: {
+        en: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        de: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        fr: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        ja: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        zh: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        es: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        pt: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        ar: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+        ko: 'https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464',
+      },
+      billiger: {
+        de: 'https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a',
+      },
+    },
+  },
+  'gmktec-evo-x5-pro': {
+    name: 'GMKtec EVO-X5 Pro',
+    shops: {
+      store: {
+        en: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        de: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        fr: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        ja: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        zh: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        es: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        pt: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        ar: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+        ko: 'https://www.gmktec.com/products/gmktec-evo-x5-pro-amd-ryzen-ai-max-pro-495-ai-mini-pc',
+      },
+      geizhals: {
+        de: 'https://geizhals.de/gmktec-evo-x5-pro-a4008196.html',
+      },
+    },
+  },
+  'amd-ryzen-ai-halo': {
+    name: 'AMD Ryzen AI Halo',
+    shops: {
+      amd: {
+        en: 'https://www.amd.com/ryzenaihalo',
+        de: 'https://www.amd.com/de/products/processors/desktops/ryzen/ryzen-ai-halo.html',
+        fr: 'https://www.amd.com/ryzenaihalo',
+        ja: 'https://www.amd.com/ryzenaihalo',
+        zh: 'https://www.amd.com/ryzenaihalo',
+        es: 'https://www.amd.com/ryzenaihalo',
+        pt: 'https://www.amd.com/ryzenaihalo',
+        ar: 'https://www.amd.com/ryzenaihalo',
+        ko: 'https://www.amd.com/ryzenaihalo',
+      },
+      geizhals: {
+        de: 'https://geizhals.de/amd-ryzen-ai-halo-developer-platform-a3832996.html',
+      },
+    },
+  },
+  'framework-desktop': {
+    name: 'Framework Desktop',
+    shops: {
+      framework: {
+        en: 'https://frame.work/desktop',
+        de: 'https://frame.work/de/de/desktop',
+        fr: 'https://frame.work/desktop',
+        ja: 'https://frame.work/desktop',
+        zh: 'https://frame.work/desktop',
+        es: 'https://frame.work/desktop',
+        pt: 'https://frame.work/desktop',
+        ar: 'https://frame.work/desktop',
+        ko: 'https://frame.work/desktop',
+      },
+    },
+  },
+  'gmktec-evo-x2': {
+    name: 'GMKtec EVO-X2',
+    shops: {
+      gmktec: {
+        en: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        de: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        fr: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        ja: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        zh: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        es: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        pt: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        ar: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+        ko: 'https://www.gmktec.com/products/amd-ryzen%E2%84%A2-ai-max-395-evo-x2-ai-mini-pc',
+      },
+      geizhals: {
+        de: 'https://geizhals.de/gmktec-evo-x2-a3485299.html',
+      },
+    },
+  },
+  'apple-mac-studio': {
+    name: 'Apple Mac Studio',
+    shops: {
+      apple: {
+        en: 'https://www.apple.com/shop/buy-mac/mac-studio',
+        de: 'https://www.apple.com/de/shop/buy-mac/mac-studio',
+        fr: 'https://www.apple.com/fr/shop/buy-mac/mac-studio',
+        ja: 'https://www.apple.com/jp/shop/buy-mac/mac-studio',
+        zh: 'https://www.apple.com.cn/shop/buy-mac/mac-studio',
+        es: 'https://www.apple.com/es/shop/buy-mac/mac-studio',
+        pt: 'https://www.apple.com/br/shop/buy-mac/mac-studio',
+        ko: 'https://www.apple.com/kr/shop/buy-mac/mac-studio',
+      },
+    },
+  },
+  'beelink-gtr9-pro': {
+    name: 'Beelink GTR9 Pro',
+    shops: {
+      beelink: {
+        en: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        de: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        fr: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        ja: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        zh: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        es: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        pt: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+        ko: 'https://www.bee-link.com/products/beelink-gtr9-pro-amd-ryzen-ai-max-395',
+      },
+      beelinkat: {
+        de: 'https://www.beelink.at/computer/mini-pc-beelink-gtr9-pro-ai-max-128-gb-ram--1-8-tb-festplatte/',
+      },
+    },
+  },
+  'asus-ascent-gx10': {
+    name: 'ASUS Ascent GX10',
+    shops: {
+      asus: {
+        en: 'https://www.asus.com/us/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        de: 'https://www.asus.com/de/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        fr: 'https://www.asus.com/fr/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        ja: 'https://www.asus.com/jp/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        zh: 'https://www.asus.com.cn/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        es: 'https://www.asus.com/es/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        pt: 'https://www.asus.com/br/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+        ko: 'https://www.asus.com/kr/networking-iot-servers/desktop-ai-supercomputer/ultra-small-ai-supercomputers/asus-ascent-gx10/',
+      },
+      alternate: {
+        de: 'https://www.alternate.de/listing.xhtml?q=ascent+gx10',
+      },
+    },
+  },
+} as const
+
+export type MachineKey = keyof typeof MACHINES
+
+/** Buy-box link entry for a machine page. Throws when the shop has no link for that language. */
+export function machineBuyLink(machine: MachineKey, shop: string, lang: string, label: string) {
+  const { name, shops } = MACHINES[machine]
+  const url = (shops as Record<string, Record<string, string>>)[shop]?.[lang]
+  if (!url) throw new Error(`No buy link for ${machine} / ${shop} / ${lang}`)
+  return { url, productName: name, productCategory: 'ai-computer', label }
+}
+
 // Per-link disclosure marker rendered beside each product link, so the
 // commercial nature is clear at the point of click (EU/EEA transparency).
 //

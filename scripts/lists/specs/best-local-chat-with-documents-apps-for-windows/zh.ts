@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 文档对话应用推荐：8 款可在电脑上向自己的 PDF 和文件提问的应用',
-  seoTitle: 'Windows 本地 PDF 对话应用推荐：8 款文档问答',
-  metaDescription: 'Windows 电脑上可向自己的 PDF 和文件提问的 8 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。',
-  twitterDescription: '想和自己的 PDF 与文件对话，该选哪款 Windows 应用？我们按文件类型、内存需求和价格对比了 8 款应用，信息来自开发者页面和应用记录。',
-  intro: '8 款应用涵盖了在 Windows 电脑上向自己的文件提问的主要方式：{app:vow-ask-your-files}、{app:anythingllm}、{app:erudi}、{app:compunity}、{app:surfsense}、{app:better-vault}、{app:qube} 和 {app:hilbertraum}。本列表针对 Windows 电脑；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和[安卓](/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 {N} 款 Windows 应用。',
+  title: 'Windows 本地 AI 文档对话应用推荐：9 款可在电脑上向自己的 PDF 和文件提问的应用',
+  seoTitle: 'Windows 本地 PDF 对话应用推荐：9 款文档问答',
+  metaDescription: 'Windows 电脑上可向自己的 PDF 和文件提问的 9 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。',
+  twitterDescription: '想和自己的 PDF 与文件对话，该选哪款 Windows 应用？我们按文件类型、内存需求和价格对比了 9 款应用，信息来自开发者页面和应用记录。',
+  intro: '9 款应用涵盖了在 Windows 电脑上向自己的文件提问的主要方式：{app:vow-ask-your-files}、{app:anythingllm}、{app:erudi}、{app:compunity}、{app:surfsense}、{app:better-vault}、{app:qube} 和 {app:hilbertraum}。本列表针对 Windows 电脑；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和[安卓](/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 {N} 款 Windows 应用。第九款是 {app:dognugget}，适合想查看答案依据页面的小型事务所。',
   audience: '想向自己的 PDF 和文件提问、并倾向于在电脑上运行模型的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 文档对话应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 Windows 应用按文件类型、内存需求、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。',
+    one: '9 款 Windows 应用按文件类型、内存需求、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。',
     plain: '与文档对话，指的是添加 PDF 或其他文件后，向应用提问，应用根据文件文本回答。“本地”指应用用已下载的模型在你自己的电脑上完成这些工作，而不是把文件发送给网络服务。有些应用也能连接远程模型服务商，请查看“运行方式”一列。',
     items: [
       '无需额外下载模型即可搜索文件夹，并显示匹配句子及其文件和页码：{app:vow-ask-your-files}。免费的一体化工作区应用：{app:anythingllm}。',
@@ -103,9 +103,16 @@ export const copy: ListCopy = {
       why: '**HilbertRaum 是免费的 GPL 许可便携应用，你可以导入 PDF、Word 和文本文件，并得到带引用的回答。**其 [README](https://github.com/HilbertraumAI/HilbertRaum) 列出了便携的 Windows .exe、扫描 PDF 和照片的 OCR、最低 8 GB 内存，并称应用在设置完成后可以离线运行，且没有遥测。',
       skip: '如果你不想用未签名的软件，可以跳过它：README 称这些版本未签名，所以 Windows SmartScreen 在首次启动时可能会警告，并把 Microsoft Visual C++ 2015–2022 x64 运行库列为必需。你下载的每个模型也有各自的许可证。',
     },
+    {
+      slug: 'dognugget',
+      role: '打开答案依据页面的办公应用',
+      bestFor: '小型事务所文件核对',
+      why: '**DogNugget 是面向物业、工程和会计事务所的闭源应用，根据你的文件作答并打开依据页面。**[开发者网站](https://dognugget.app/)列出 Windows 10/11 和 8 GB 内存，称 AI 在你的电脑上运行，办公套装一次性 199 美元，最多 10 台电脑。',
+      skip: '如果你想要免费、开源应用或试用版，请跳过。[设置文档](https://dognugget.app/docs)称应用在首次启动时及之后不时在线核验授权码。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

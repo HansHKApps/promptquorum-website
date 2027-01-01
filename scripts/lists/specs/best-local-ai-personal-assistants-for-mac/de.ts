@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Assistenten für den Mac: 8 Empfehlungen für Apple Silicon und Apple-Apps',
-  seoTitle: 'Beste lokale KI-Assistenten für den Mac: 8 Empfehlungen',
-  metaDescription: 'Acht lokale KI-Assistenten für den Mac: Arden, Sentient OS, LocalMCP, Kerlig u. a. Chip, macOS-Version, Installationsweg, Preis und Lizenz je App.',
-  twitterDescription: 'Welcher lokale KI-Assistent passt auf Ihren Mac? Acht Apps für Macs mit Apple Silicon und Intel, nach Chip, macOS-Version, Tastenkürzel und Installationsweg, mit Angaben aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege zu einem persönlichen Assistenten auf dem Mac ab: {app:arden}, {app:sentient-os}, {app:localmcp}, {app:kerlig}, {app:enconvo}, {app:local-by-base-compute}, {app:zeno} und {app:grux-ai}. Diese Liste gilt für Assistenten, die mit Ihren eigenen Mails, Notizen, Dateien oder Apps arbeiten und für den Mac ausgewählt sind (Chip, macOS-Version, Start und Installation); reine Chat-Fenster finden Sie in der [Liste der Chat-Apps für den Mac](/power-local-llm/best-local-llm-apps-mac), alle Geräte in der [übergeordneten Liste](/power-local-llm/best-local-ai-personal-assistants). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt {N} geprüfte Mac-Apps mit dem Tag persönliche Assistenten auf.',
+  title: 'Beste lokale KI-Assistenten für den Mac: 9 Empfehlungen für Apple Silicon und Apple-Apps',
+  seoTitle: 'Beste lokale KI-Assistenten für den Mac: 9 Empfehlungen',
+  metaDescription: 'Neun lokale KI-Assistenten für den Mac: Arden, Sentient OS, LocalMCP, Kerlig u. a. Chip, macOS-Version, Installationsweg, Preis und Lizenz je App.',
+  twitterDescription: 'Welcher lokale KI-Assistent passt auf Ihren Mac? Neun Apps für Macs mit Apple Silicon und Intel, nach Chip, macOS-Version, Tastenkürzel und Installationsweg, mit Angaben aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege zu einem persönlichen Assistenten auf dem Mac ab: {app:arden}, {app:sentient-os}, {app:localmcp}, {app:kerlig}, {app:enconvo}, {app:local-by-base-compute}, {app:zeno}, {app:grux-ai} und {app:akatheon}. Diese Liste gilt für Assistenten, die mit Ihren eigenen Mails, Notizen, Dateien oder Apps arbeiten und für den Mac ausgewählt sind (Chip, macOS-Version, Start und Installation); reine Chat-Fenster finden Sie in der [Liste der Chat-Apps für den Mac](/power-local-llm/best-local-llm-apps-mac), alle Geräte in der [übergeordneten Liste](/power-local-llm/best-local-ai-personal-assistants). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt {N} geprüfte Mac-Apps mit dem Tag persönliche Assistenten auf.',
   audience: 'Mac-Nutzer, die einen Assistenten für Mails, Notizen, Dateien oder Apps suchen und ein Modell bevorzugen, das auf dem eigenen Mac laufen kann',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Assistenten für den Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Mac-Assistenten, nach Chip, macOS-Version, Start und Installation ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Mac-Assistenten, nach Chip, macOS-Version, Start und Installation ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein persönlicher Assistent liest Ihre Mails, Notizen, Dateien oder Apps und erledigt Aufgaben für Sie, was ein reines Chat-Fenster nicht tut. „Lokal“ heißt, dass die App ein Modell nutzen kann, das auf Ihrem eigenen Mac läuft; viele bieten zusätzlich gehostete Modelle, prüfen Sie daher die Spalte „Ausführung“. Die Grenzen bei Chip und macOS stammen von den Seiten der Hersteller, nicht aus PromptQuorum-Tests.',
     items: [
       'Kostenlos und Open Source auf Apple Silicon: {app:arden}. Apple Mail, Kalender und Notizen ab macOS 15.4: {app:sentient-os}.',
@@ -41,6 +41,7 @@ export const copy: ListCopy = {
       '**Ein kostenloser Open-Source-Assistent, der sich auf einem Mac mit Apple Silicon über jeder App öffnet:** {app:arden}. **Ein Intel-Mac:** {app:kerlig} oder {app:enconvo}.',
       '**Ein Assistent, der Apple Mail, Kalender und Notizen liest:** {app:sentient-os} ab macOS 15.4. **Ihr eigener KI-Client mit Zugriff auf diese Apps:** {app:localmcp}.',
       '**Installation aus dem Mac App Store:** {app:localmcp}. **Installation mit Homebrew:** {app:sentient-os} oder {app:grux-ai}.',
+      '**Mehrere Coding-Agenten sollen auf einem Apple-Silicon-Mac ein Gedächtnis teilen:** {app:akatheon}.',
       '**Text in einer beliebigen App markieren und ein Tastenkürzel drücken:** {app:kerlig}. **Skills, die per Tastenkürzel oder nach Zeitplan starten:** {app:enconvo}.',
       '**Alles in einem Download, Modell inklusive:** {app:zeno}. **Ein Manager mit einem Team von Agenten auf offenen Modellen:** {app:local-by-base-compute}.',
       '**Eine Rückgängig-Funktion für die Shell und ein Klartext-Protokoll, wie der Hersteller sie beschreibt:** {app:grux-ai}. **Agenten, die stundenlang allein arbeiten oder Ihren Bildschirm bedienen:** siehe die [Agenten-Liste](/power-local-llm/best-local-ai-agents) und die [Liste der Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents).',
@@ -103,15 +104,22 @@ export const copy: ListCopy = {
       why: '**Grux AI ist ein kostenloser Agent unter MIT-Lizenz für Macs mit Apple Silicon, dessen Shell-Befehle sich rückgängig machen lassen: Laut Hersteller entstehen vor den Befehlen Snapshots, und jeder Befehl wird in ein Klartext-Protokoll geschrieben.** [Website](https://gruxai.com) und [README](https://github.com/dotcomjack/grux) nennen macOS 14 oder neuer, ein signiertes und notarisiertes DMG oder ein Homebrew-Cask sowie Chat über Ollama ohne Schlüssel oder mit Ihrem eigenen Anthropic- oder OpenAI-kompatiblen Schlüssel.',
       skip: 'Verzichten Sie darauf, wenn Sie gar keine Cloud-Schlüssel wollen: Laut [README](https://github.com/dotcomjack/grux) schickt das Focus-Protokoll alle paar Sekunden Screenshots Ihres Bildschirms an Anthropic und braucht einen Anthropic-API-Schlüssel, und die Agenten brauchen eine Claude-Anmeldung, die Recherche-Funktion einen Schlüssel für die Websuche. Intel-Macs werden nicht unterstützt.',
     },
+    {
+      slug: 'akatheon',
+      role: 'Gemeinsames Gedächtnis für Coding-Agenten auf Apple Silicon',
+      bestFor: 'Ein Gedächtnis für Coding-Agenten',
+      why: '**Akatheon gibt Claude Code, Codex, Cursor und anderen Agenten ein gemeinsames Gedächtnis in Dateien auf Ihrem Rechner, und die Mac-App ergänzt Notizen, Aufgaben und Agenten nach Zeitplan.** Der Chat der App kann ein lokales Modell über Ollama oder LM Studio oder Ihren eigenen OpenRouter-Schlüssel nutzen. Es kostet Geld: 1 $ in der ersten Woche, danach ein Pro-Tarif.',
+      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac nutzen, denn laut [Download-Seite](https://www.akatheon.com/download) läuft es dort nicht, oder wenn Sie eine kostenlose oder quelloffene App wollen. Die Mac-App braucht macOS 15 oder neuer.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'Nach Chip, macOS-Version, Startweg und Zugriff der App wählen',
     items: [
-      '**Prüfen Sie zuerst Chip und macOS-Version.** Die Hersteller nennen ihre Grenzen selbst: Arden, Sentient OS, Local by Base Compute, Zeno und Grux AI führen Apple Silicon auf, Sentient OS braucht macOS 15.4 oder neuer, LocalMCP braucht macOS 15, und nur Kerlig und Enconvo erwähnen Intel.',
+      '**Prüfen Sie zuerst Chip und macOS-Version.** Die Hersteller nennen ihre Grenzen selbst: Arden, Sentient OS, Local by Base Compute, Zeno, Grux AI und Akatheon führen Apple Silicon auf, Sentient OS braucht macOS 15.4 oder neuer, LocalMCP braucht macOS 15, und nur Kerlig und Enconvo erwähnen Intel.',
       '**Entscheiden Sie, wie Sie den Assistenten starten möchten.** Arden öffnet sich per Tastenkürzel, Kerlig arbeitet mit einem globalen Tastenkürzel in jeder App, Sentient OS läuft in der Menüleiste und öffnet sich über die Notch oder die rechte Befehlstaste, und Enconvo startet Skills per Tastenkürzel oder nach Zeitplan; achten Sie darauf, dass eine Taste nicht mit einem Kürzel kollidiert, das Sie schon nutzen.',
       '**Prüfen Sie den Installationsweg.** LocalMCP kommt aus dem Mac App Store; die anderen nennen einen direkten Download, ein DMG, ein GitHub-Release oder ein Homebrew-Cask, öffnen Sie daher die bei jeder Empfehlung verlinkte Herstellerseite und installieren Sie nur von dort.',
       '**Sehen Sie nach, was die App lesen darf und welche macOS-Rechte sie verlangt.** Sentient OS nennt den Vollzugriff auf die Festplatte für Nachrichten-, Mail- und Notizdaten, Kerlig die Berechtigung „Bedienungshilfen“ zum Lesen von Fensterinhalten; erteilen Sie nur, was die Aufgabe braucht, und beginnen Sie mit einem Postfach oder Ordner.',
@@ -146,10 +154,10 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welcher ist der beste lokale KI-Assistent für den Mac?', a: 'Das hängt von Ihrem Mac ab und davon, was der Assistent lesen soll. Arden ist die kostenlose Open-Source-Wahl für Macs mit Apple Silicon, Sentient OS liest Apple Mail, Kalender und Notizen, LocalMCP ist die Brücke aus dem Mac App Store für Ihren eigenen KI-Client, und Kerlig arbeitet per Tastenkürzel in jeder App. Die Empfehlungen oben nennen jeweils den Grund.' },
-      { q: 'Welche dieser Assistenten laufen auf einem Intel-Mac?', a: 'Nur zwei der acht Empfehlungen erwähnen Intel. Die [Website von Kerlig](https://kerlig.com) nennt macOS 12 oder neuer auf Apple Silicon und Intel, und die [Website von Enconvo](https://enconvo.com) bietet neben der Apple-Silicon-Version eine Intel-Version an. Arden, Sentient OS, Local by Base Compute, Zeno und Grux AI nennen Apple Silicon; prüfen Sie daher die Seite des jeweiligen Herstellers für Ihren Mac.' },
+      { q: 'Welche dieser Assistenten laufen auf einem Intel-Mac?', a: 'Nur zwei der neun Empfehlungen erwähnen Intel. Die [Website von Kerlig](https://kerlig.com) nennt macOS 12 oder neuer auf Apple Silicon und Intel, und die [Website von Enconvo](https://enconvo.com) bietet neben der Apple-Silicon-Version eine Intel-Version an. Arden, Sentient OS, Local by Base Compute, Zeno, Grux AI und Akatheon nennen Apple Silicon; prüfen Sie daher die Seite des jeweiligen Herstellers für Ihren Mac.' },
       { q: 'Welche Assistenten können Apple Mail, Kalender und Notizen lesen?', a: 'Sentient OS liest Apple Mail, Kalender und Notizen, und LocalMCP gibt einem kompatiblen KI-Client Suchzugriff auf Mail, Kalender, Kontakte, Erinnerungen und Notizen; Local by Base Compute nennt eine Mail-Anbindung. Die Tabelle führt außerdem {app:keeploop} auf, eine Menüleisten-App, die von Ihnen angebundenen KI-Apps Zugriff auf Mail, Kalender, Nachrichten und Notizen gibt; ihre [Website](https://keeploop.app) nennt aber Cloud-KI-Apps und sagt nicht, ob lokale Modelle funktionieren.' },
       { q: 'Hat der Mac nicht schon einen eingebauten Assistenten?', a: 'Doch: Apples [Mac-Handbuch](https://support.apple.com/de-de/guide/mac-help/mchl6b029310/mac) beschreibt Siri als Möglichkeit, auf dem Mac Informationen zu finden und Dinge zu erledigen. Diese Liste behandelt eigenständige Apps, deren Hersteller Extras wie die Wahl von Modellen, Tastenkürzel in jeder App oder Zugriff auf Ihre eigenen Dateien beschreiben; PromptQuorum hat sie nicht mit der eingebauten Funktion verglichen.' },
-      { q: 'Welche dieser Mac-Assistenten sind kostenlos?', a: 'Arden, Grux AI und Zeno sind als kostenlos eingetragen, Enconvo hat neben kostenpflichtigen Lizenzen einen kostenlosen Tarif, und Kerlig und LocalMCP sind laut ihren Herstellern Einmalkäufe. Die Hersteller von Sentient OS und Local by Base Compute beschreiben ein kostenloses Angebot für frühe Nutzer oder nennen keinen Preis; prüfen Sie daher die Spalte „Preis“ und die jeweilige Rezension, bevor Sie sich auf einen Preis verlassen.' },
+      { q: 'Welche dieser Mac-Assistenten sind kostenlos?', a: 'Arden, Grux AI und Zeno sind als kostenlos eingetragen, Enconvo hat neben kostenpflichtigen Lizenzen einen kostenlosen Tarif, und Kerlig und LocalMCP sind laut ihren Herstellern Einmalkäufe. Die Hersteller von Sentient OS und Local by Base Compute beschreiben ein kostenloses Angebot für frühe Nutzer oder nennen keinen Preis; prüfen Sie daher die Spalte „Preis“ und die jeweilige Rezension, bevor Sie sich auf einen Preis verlassen. Akatheon ist kostenpflichtig, die erste Woche kostet 1 $.' },
       { q: 'Können diese Assistenten ein Modell auf dem Mac selbst ausführen, und brauchen sie Internet?', a: 'Mehrere nennen lokale Wege: Kerlig Apple Foundation Models, Ollama und LM Studio, Enconvo Ollama, LM Studio und MLX, Arden lokales llama.cpp, Grux AI Ollama, und Zeno bringt sein Modell mit. Lokale Modelle werden meist einmal heruntergeladen, Sie brauchen also zuerst eine Verbindung; die Hersteller von Local by Base Compute und Zeno sagen, dass die App danach offline weiterläuft, während Websuche, Cloud-Modelle und entfernte MCP-Server das Internet brauchen.' },
       { q: 'Wie werden diese Mac-Assistenten installiert, und welche Rechte verlangen sie?', a: 'Bei LocalMCP nennt der Hersteller den Mac App Store; die anderen nennen einen direkten Download, ein DMG, ein GitHub-Release oder ein Homebrew-Cask. Die Hersteller nennen den Vollzugriff auf die Festplatte (Sentient OS), „Bedienungshilfen“ (Kerlig) und Automation-Rechte für Notizen und Nachrichten (LocalMCP); lesen Sie jede Abfrage und installieren Sie nur von der Seite des Herstellers.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },

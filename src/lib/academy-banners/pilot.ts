@@ -41,7 +41,7 @@ export const ACADEMY_BANNER_GROUPS: Readonly<Record<string, AcademyBannerEntry>>
   '/local-llms/local-llm-commercial-license-guide-business': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C' },
   '/prompt-bites/best-mini-pc-for-local-llm': { top: true, variant: 'D' },
   '/local-llms/open-weight-vs-open-source-ai-models': { top: true, variant: 'A' },
-  '/power-local-llm/deepseek-vs-qwen-local-comparison-2026': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'B' },
+  '/power-local-llm/deepseek-vs-qwen-local-comparison': { top: true, mid40: true, mid70: true, panel: 'right', variant: 'B' },
   '/prompt-bites/best-local-llm-apps-android': { top: true, variant: 'C' },
   '/power-local-llm/exllamav2-explained': { top: true, variant: 'D' },
   '/prompt-bites/best-ollama-models-4gb-vram': { top: true, variant: 'A' },

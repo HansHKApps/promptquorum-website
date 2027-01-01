@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale Apps zum Chatten mit Dokumenten für Windows: 8 Empfehlungen, um eigene Dateien am PC zu befragen',
-  seoTitle: 'Mit PDFs chatten unter Windows: 8 lokale Apps im Vergleich',
-  metaDescription: 'Acht Windows-Apps, die Fragen zu Ihren PDFs und Dateien auf dem PC beantworten: Vow Ask Your Files, AnythingLLM, Erudi u. a. Dateitypen und Speicher.',
-  twitterDescription: 'Welche Windows-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Acht Apps im Vergleich nach Dateitypen, Speicherbedarf und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC Fragen zu eigenen Dateien zu stellen: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} und {app:hilbertraum}. Diese Liste gilt für Windows-PCs; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) und [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle {N} Windows-Apps mit dem Tag Dokumenten-Chat.',
+  title: 'Beste lokale Apps zum Chatten mit Dokumenten für Windows: 9 Empfehlungen, um eigene Dateien am PC zu befragen',
+  seoTitle: 'Mit PDFs chatten unter Windows: 9 lokale Apps im Vergleich',
+  metaDescription: 'Neun Windows-Apps, die Fragen zu Ihren PDFs und Dateien auf dem PC beantworten: Vow Ask Your Files, AnythingLLM, Erudi u. a. Dateitypen und Speicher.',
+  twitterDescription: 'Welche Windows-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Neun Apps im Vergleich nach Dateitypen, Speicherbedarf und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC Fragen zu eigenen Dateien zu stellen: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} und {app:hilbertraum}. Diese Liste gilt für Windows-PCs; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) und [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle {N} Windows-Apps mit dem Tag Dokumenten-Chat. Als neunte kommt {app:dognugget} hinzu, für kleine Büros, die die Seite zur Antwort sehen wollen.',
   audience: 'Windows-Nutzer, die Fragen zu eigenen PDFs und Dateien stellen möchten und ein Modell bevorzugen, das auf dem PC läuft',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'Apps zum Chatten mit Dokumenten für Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Windows-Apps sind nach Dateitypen, Speicherbedarf, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Windows-Apps sind nach Dateitypen, Speicherbedarf, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Mit Dokumenten chatten heißt: Sie fügen ein PDF oder eine andere Datei hinzu und stellen Fragen, die die App aus dem Text beantwortet. „Lokal“ bedeutet, dass die App diese Arbeit mit einem heruntergeladenen Modell auf Ihrem eigenen PC erledigt, statt Ihre Dateien an einen Webdienst zu senden. Manche Apps binden zusätzlich entfernte Modellanbieter an, prüfen Sie also die Spalte „Ausführung“.',
     items: [
       'Einen Ordner durchsuchen und den passenden Satz mit Datei und Seite sehen, ohne zusätzlichen Modell-Download: {app:vow-ask-your-files}. Eine kostenlose Komplett-App mit Arbeitsbereichen: {app:anythingllm}.',
@@ -103,9 +103,16 @@ export const copy: ListCopy = {
       why: '**HilbertRaum ist eine kostenlose, GPL-lizenzierte portable App, in der Sie PDFs, Word- und Textdateien importieren und Fragen mit zitierten Antworten stellen.** Das [README](https://github.com/HilbertraumAI/HilbertRaum) nennt eine portable Windows-.exe, OCR für gescannte PDFs und Fotos, mindestens 8 GB RAM und sagt, dass die App nach der Einrichtung offline laufen kann und keine Telemetrie hat.',
       skip: 'Überspringen Sie sie, wenn Sie keine nicht signierte Software möchten: Das README sagt, dass die Builds nicht signiert sind, sodass Windows SmartScreen beim ersten Start warnen kann, und nennt die Microsoft-Visual-C++-2015–2022-x64-Runtime als Voraussetzung. Jedes heruntergeladene Modell hat außerdem eine eigene Lizenz.',
     },
+    {
+      slug: 'dognugget',
+      role: 'Büro-App, die die Seite zur Antwort öffnet',
+      bestFor: 'Büroakten mit Seitenprüfung',
+      why: '**DogNugget ist eine Closed-Source-App für Hausverwaltung, Bau und Buchhaltung, die aus Ihren Dateien antwortet und die Seite zur Antwort öffnet.** [Die Herstellerseite](https://dognugget.app/) nennt Windows 10 oder 11 und 8 GB Arbeitsspeicher, sagt, dass die KI auf Ihrem Computer läuft, und nennt 199 $ einmalig pro Büropaket für bis zu 10 Computer.',
+      skip: 'Überspringen Sie sie, wenn Sie eine kostenlose oder quelloffene App oder eine Testversion suchen. Laut [Anleitung](https://dognugget.app/docs) prüft die App ihren Lizenzcode beim ersten Start und gelegentlich online.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

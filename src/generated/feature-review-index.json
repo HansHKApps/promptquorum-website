@@ -3329,10 +3329,25 @@
     "urlSlug": "ghosty-notes-review",
     "url": "/power-local-llm/ghosty-notes-review"
   },
+  "voik": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voik-review",
+    "url": "/power-local-llm/voik-review"
+  },
   "prokoll": {
     "cluster": "power-local-llm",
     "urlSlug": "prokoll-review",
     "url": "/power-local-llm/prokoll-review"
+  },
+  "akatheon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "akatheon-review",
+    "url": "/power-local-llm/akatheon-review"
+  },
+  "transcribeit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "transcribeit-review",
+    "url": "/power-local-llm/transcribeit-review"
   },
   "martinloop": {
     "cluster": "power-local-llm",
@@ -6138,6 +6153,16 @@
     "cluster": "power-local-llm",
     "urlSlug": "timesheetme-review",
     "url": "/power-local-llm/timesheetme-review"
+  },
+  "caretaky": {
+    "cluster": "power-local-llm",
+    "urlSlug": "caretaky-review",
+    "url": "/power-local-llm/caretaky-review"
+  },
+  "dognugget": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dognugget-review",
+    "url": "/power-local-llm/dognugget-review"
   },
   "cedesk": {
     "cluster": "power-local-llm",

@@ -3,14 +3,14 @@ import type { PromptBiteArticle } from '../types'
 
 const siblingBites = [
   'local-ai-trend-cloud-subsidy-collapse',
-  'local-ai-trend-2027-ai-pc-npu-normalization',
+  'local-ai-trend-ai-pc-npu-normalization',
   'local-ai-trend-small-language-models',
-  'local-ai-trend-2027-private-rag',
+  'local-ai-trend-private-rag',
   'local-ai-trend-frontier-desktop-ai',
   'local-ai-trend-hybrid-local-cloud-routing',
-  'local-ai-trend-2027-ai-nas-home-server',
+  'local-ai-trend-ai-nas-home-server',
   'local-ai-trend-local-agentic-ai',
-  'local-ai-trend-2027-no-code-fine-tuning',
+  'local-ai-trend-no-code-fine-tuning',
 ]
 
 export const article: Partial<Record<Language, PromptBiteArticle>> = {

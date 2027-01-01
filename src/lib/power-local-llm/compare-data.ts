@@ -421,8 +421,8 @@ export function buildArticleCompareData(slug: string, lang: Language | string = 
 
 /** Platform roundups (hand-written guides) that also show every reviewed tool listing that platform. */
 const PLATFORM_ROUNDUP: Record<string, OSKey> = {
-  'best-local-llm-apps-iphone-2026': 'ios',
-  'best-local-llm-apps-android-2026': 'android',
+  'best-local-llm-apps-iphone': 'ios',
+  'best-local-llm-apps-android': 'android',
   'best-local-llm-apps-mac': 'mac',
 }
 

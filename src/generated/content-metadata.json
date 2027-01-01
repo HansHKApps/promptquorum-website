@@ -3443,7 +3443,7 @@
       "images": []
     },
     "nvidia-dgx-spark-local-ai-workstation": {
-      "dateModified": "2026-12-24",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3461,7 +3461,7 @@
       "images": []
     },
     "amd-ryzen-ai-halo-local-ai-workstation": {
-      "dateModified": "2026-12-24",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3479,7 +3479,7 @@
       "images": []
     },
     "framework-desktop-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3497,7 +3497,7 @@
       "images": []
     },
     "hp-z2-mini-g1a-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3515,7 +3515,7 @@
       "images": []
     },
     "gmktec-evo-x2-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3533,7 +3533,7 @@
       "images": []
     },
     "gmktec-evo-x5-pro-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -3551,9 +3551,63 @@
       "images": []
     },
     "minisforum-ms-s1-max-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "apple-mac-studio-local-ai-workstation": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "beelink-gtr9-pro-local-ai-workstation": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "asus-ascent-gx10-local-ai-workstation": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
       "hasSections": true,
       "langs": [
         "en",
@@ -6041,7 +6095,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1232 listed projects."
+          "title": "The 14 categories of the directory, covering 1236 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -8942,7 +8996,7 @@
       "images": []
     },
     "atlarix-review": {
-      "dateModified": "2026-11-29",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-09-25",
       "hasSections": true,
@@ -21937,6 +21991,24 @@
       ],
       "images": []
     },
+    "voik-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "prokoll-review": {
       "dateModified": "2026-12-30",
       "lastFactChecked": null,
@@ -21955,10 +22027,46 @@
       ],
       "images": []
     },
+    "akatheon-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "timesheetme-review": {
       "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-29",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "dognugget-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
       "hasSections": true,
       "langs": [
         "en",
@@ -28115,6 +28223,24 @@
       "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-29",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "transcribeit-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
       "hasSections": true,
       "langs": [
         "en",

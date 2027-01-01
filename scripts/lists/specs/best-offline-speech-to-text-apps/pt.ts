@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de transcrição offline: 8 opções para áudio e vídeo',
+  title: 'Melhores apps de transcrição offline: 9 opções para áudio e vídeo',
   seoTitle: 'Melhores apps de transcrição offline para áudio e vídeo',
-  metaDescription: 'Oito apps que transcrevem áudio e vídeo no seu próprio dispositivo: Vibe, Buzz, OpenASR, Aiko, WhisperX e mais. Compare preço, plataformas e licença.',
-  twitterDescription: 'Qual app de transcrição escolher? Oito apps que transcrevem no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
-  intro: 'Oito apps cobrem a maioria das formas de transformar uma gravação em texto no seu próprio dispositivo: {app:vibe-transcribe}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} e {app:whisper-cpp}. Esta lista diz qual escolher para o seu computador, o seu celular ou o seu próprio código. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como voz para texto.',
+  metaDescription: 'Nove apps que transcrevem áudio e vídeo no seu próprio dispositivo: Vibe, Buzz, OpenASR, Aiko, WhisperX e mais. Compare preço, plataformas e licença.',
+  twitterDescription: 'Qual app de transcrição escolher? Nove apps que transcrevem no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
+  intro: 'Nove apps cobrem a maioria das formas de transformar uma gravação em texto no seu próprio dispositivo: {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} e {app:whisper-cpp}. Esta lista diz qual escolher para o seu computador, o seu celular ou o seu próprio código. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como voz para texto.',
   audience: 'Pessoas que querem transformar entrevistas, aulas, ligações e vídeos em texto sem enviar o áudio para um serviço de transcrição',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de transcrição offline',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de voz para texto escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
+    one: 'Nove apps de voz para texto escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
     plain: 'Voz para texto transforma áudio falado em texto escrito. “Local” significa que o app faz o trabalho no seu próprio computador ou celular, em vez de enviar o áudio para um serviço na web. Alguns apps também oferecem motores online opcionais, então confira a coluna “Execução”.',
     items: [
       'App de desktop gratuito para a maioria: {app:vibe-transcribe} (Windows, macOS, Linux).',
       'iPhone e iPad: {app:aiko} (pago) ou {app:private-transcriber} (gratuito).',
       'Arquivos de legendas: {app:buzz-captions}. Linux com rótulos de falante e editor de transcrição: {app:transcribe-offline}.',
       'Para o seu próprio código: {app:whisperx} ou {app:whisper-cpp}.',
+      'Pastas de gravações com arquivos SRT, três grátis por dia: {app:transcribeit}.',
       'Ditado (digitar com a voz) e notas de reunião são tarefas diferentes e têm listas próprias.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone ou iPad, preço único:** {app:aiko}. **Gratuito:** {app:private-transcriber}.',
       '**Linux, com rótulos de falante e editor de transcrição:** {app:transcribe-offline}.',
       '**Seus próprios scripts e pipelines:** {app:whisperx} para marcas de tempo por palavra e rótulos de falante, {app:whisper-cpp} para um motor local com opção de servidor.',
+      '**Uma pasta de entrevistas ou aulas transformada em texto e arquivos SRT, com interface gráfica:** {app:transcribeit}, grátis para três arquivos por dia.',
       '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) e [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O Whisper.cpp é um motor local de reconhecimento de voz, gratuito e com licença MIT, otimizado para CPU e GPU.** O [README](https://github.com/ggml-org/whisper.cpp) descreve um exemplo de transcrição em tempo real pelo microfone e um exemplo de servidor de transcrição HTTP que outras ferramentas podem chamar; o [README do Buzz](https://github.com/chidiwilliams/buzz) menciona o Whisper.cpp como motor compatível.',
       skip: 'Pule se você não se sente à vontade com o terminal; para os mesmos modelos com janela, use o Vibe ou o Buzz.',
     },
+    {
+      slug: 'transcribeit',
+      role: 'Transcrição em lote com arquivos SRT no Windows',
+      bestFor: 'Pastas de gravações, arquivos SRT',
+      why: '**O TranscribeIt transforma em texto, em um PC com Windows, uma fila ou uma pasta inteira de arquivos de áudio e vídeo.** Segundo a [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/), ele funciona offline com um modelo local, não exige GPU e exporta arquivos .txt e .srt com marcação de tempo; a [descrição no winget](https://github.com/microsoft/winget-pkgs/pull/517048) do desenvolvedor cita o modelo Parakeet V3 (cerca de 400 MB, baixado uma vez), e o [comparativo de programas](https://www.softorbits.net/how-to/best-audio-transcription-software.html) do desenvolvedor descreve identificação de falantes e 25 idiomas.',
+      skip: 'Deixe de lado se você precisa de ditado ao vivo, código aberto ou uso gratuito ilimitado: ele transcreve arquivos gravados, tem código fechado e, segundo o desenvolvedor, o modo gratuito para em três arquivos por dia. Confira antes o seu idioma: a página do produto cita o japonês entre os 25, mas a lista de 25 do comparativo não o inclui.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -145,7 +154,7 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor app de transcrição offline?', a: 'Para a maioria das pessoas em um computador, o Vibe: é gratuito, tem licença MIT e roda no Windows, no macOS e no Linux. No iPhone, o Aiko (pago, preço único) ou o Private Transcriber Offline (gratuito). A escolha certa depende do seu dispositivo e de você precisar de legendas, rótulos de falante ou acesso por código.' },
-      { q: 'Quais destes apps são gratuitos?', a: 'Vibe, Buzz (a versão de código aberto), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX e Whisper.cpp constam como gratuitos. O Aiko é pago, com preço único. Veja a análise de cada um para conhecer os limites e as partes pagas opcionais.' },
+      { q: 'Quais destes apps são gratuitos?', a: 'Vibe, Buzz (a versão de código aberto), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX e Whisper.cpp constam como gratuitos. O Aiko é pago, com preço único. Veja a análise de cada um para conhecer os limites e as partes pagas opcionais. O TranscribeIt aparece como freemium: três arquivos por dia são grátis, e uma licença paga remove esse limite.' },
       { q: 'Quais funcionam no iPhone?', a: 'O Aiko e o Private Transcriber Offline são as duas opções para iPhone desta página. A tabela no fim lista todos os apps marcados que mostram iOS em “Plataformas”.' },
       { q: 'Quais identificam falantes diferentes?', a: 'Os README do Vibe, do Buzz, do OpenASR, do Transcribe Offline e do WhisperX descrevem rótulos de falante (diarização, identificação ou separação de falantes). O desenvolvedor do Aiko diz que a identificação de falantes ainda não é compatível. No Private Transcriber Offline e no Whisper.cpp, consulte a página do desenvolvedor antes de contar com isso.' },
       { q: 'Qual é a diferença entre voz para texto e ditado?', a: 'Voz para texto transforma uma gravação existente ou uma transmissão ao vivo em uma transcrição. O ditado digita o que você fala no app que estiver usando. Muitos apps fazem os dois, mas cada um foi feito principalmente para um deles.' },

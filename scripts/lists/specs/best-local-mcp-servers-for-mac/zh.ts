@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 MCP 服务器推荐：8 款适合邮件、笔记、代码和 Mac 应用的选择',
-  seoTitle: 'Mac 最佳 MCP 服务器：8 款本地 AI 工具推荐',
-  metaDescription: '为 Mac 精选 8 款 MCP 服务器：LocalMCP、Keeploop、Peekaboo、QMD、Minutes、Engram 等。按 macOS 版本、安装方式、支持的客户端和许可证对比。',
-  twitterDescription: 'Mac 上该选哪些 MCP 服务器？8 款工具覆盖邮件、笔记、会议、代码、记忆和应用操作，按 macOS 版本、安装方式和各开发者列出的客户端对比。',
-  intro: '下面 8 款工具覆盖了把 Mac 上的 AI 客户端连接到 Mac 应用、笔记、会议、代码和记忆的主要方式：{app:localmcp}、{app:keeploop}、{app:peekaboo}、{app:qmd}、{app:minutes}、{app:engram}、{app:repomix} 和 {app:toolhive}。本列表只针对 Mac 安装，所以按 macOS 版本、芯片、安装方式和各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Mac 的全部 {N} 款应用。',
+  title: 'Mac 本地 MCP 服务器推荐：9 款适合邮件、笔记、代码和 Mac 应用的选择',
+  seoTitle: 'Mac 最佳 MCP 服务器：9 款本地 AI 工具推荐',
+  metaDescription: '为 Mac 精选 9 款 MCP 服务器：LocalMCP、Keeploop、Peekaboo、QMD、Minutes、Engram 等。按 macOS 版本、安装方式、支持的客户端和许可证对比。',
+  twitterDescription: 'Mac 上该选哪些 MCP 服务器？9 款工具覆盖邮件、笔记、会议、代码、记忆和应用操作，按 macOS 版本、安装方式和各开发者列出的客户端对比。',
+  intro: '下面 9 款工具覆盖了把 Mac 上的 AI 客户端连接到 Mac 应用、笔记、会议、代码和记忆的主要方式：{app:caretaky}、{app:localmcp}、{app:keeploop}、{app:peekaboo}、{app:qmd}、{app:minutes}、{app:engram}、{app:repomix} 和 {app:toolhive}。本列表只针对 Mac 安装，所以按 macOS 版本、芯片、安装方式和各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Mac 的全部 {N} 款应用。',
   audience: '在 Mac 上运行本地 AI 应用或编程智能体，并希望让它访问 Mac 应用、笔记、会议、代码或记忆的用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Mac MCP 服务器推荐',
@@ -15,6 +15,7 @@ export const copy: ListCopy = {
     question: 'Mac 上该选哪些 MCP 服务器？',
     answer: '取决于你的 AI 客户端需要访问什么，以及 macOS 版本和芯片。LocalMCP 和 Keeploop 能访问邮件、日历、备忘录等 Mac 应用，Peekaboo 能看见并操作 Mac 应用，QMD、Minutes、Engram 和 Repomix 分别负责笔记、会议、记忆和代码，ToolHive 则在容器中运行服务器。',
     bullets: [
+      '磁盘空间与系统状况：Caretaky（Mac 应用免费，连接 AI 需 Pro；Windows 测试版免费）。',
       'Mac 的邮件、日历和备忘录：LocalMCP（付费，一次性购买，macOS 15 或更高）。同样的用途但有免费版：Keeploop（Apple 芯片，macOS 26 或更高）。',
       '看见并操作 Mac 应用：Peekaboo（免费，MIT，macOS 15 或更高）。',
       '笔记和文档：QMD（免费，MIT）。把会议和语音备忘存成 Markdown：Minutes（免费，MIT，Homebrew）。',
@@ -24,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款 MCP 服务器按 macOS 版本、芯片、安装方式和各开发者列出的客户端为 Mac 挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '这 9 款 MCP 服务器按 macOS 版本、芯片、安装方式和各开发者列出的客户端为 Mac 挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: 'MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。在 Mac 上，这类服务器可能来自 Mac App Store、磁盘映像、Homebrew 或 npm，macOS 会要求你批准屏幕录制、辅助功能等访问权限。服务器按你给它的权限运行，所以它能访问什么，比名字更重要。',
     items: [
       'Mac 应用：{app:localmcp} 和 {app:keeploop} 能访问邮件、日历、备忘录和通讯录；{app:peekaboo} 能看见并操作 Mac 应用。',
@@ -38,6 +39,7 @@ export const copy: ListCopy = {
     title: '按 Mac 上的具体情况选服务器',
     text: '**先确认 macOS 版本和你使用的 AI 客户端，再按客户端需要访问的内容来选。** 本页只讨论 Mac；覆盖更多情况的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)，下面每一行都给出建议先试的工具。',
     items: [
+      '**磁盘已满或电脑变慢：**{app:caretaky}。',
       '**Mac 的邮件、日历、通讯录和备忘录，从 Mac App Store 安装：**{app:localmcp}。**同样的应用外加信息和 Slack，带允许、询问或阻止规则，运行在 macOS 26：**{app:keeploop}。',
       '**让智能体看见并操作 Mac 应用：**{app:peekaboo}，需要屏幕录制和辅助功能权限；更多选择见[电脑操作智能体列表](/power-local-llm/best-local-computer-use-agents)。',
       '**Markdown 笔记和文档：**{app:qmd}，用 npm 或 Bun 加 Homebrew 的 SQLite 安装。**把会议和语音备忘存成 Markdown 文件：**{app:minutes}，用 Homebrew cask 安装。',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**ToolHive 是 Stacklok 推出的 Apache-2.0 平台，在隔离的容器中运行 MCP 服务器，并通过桌面应用或命令行把它们连接到你的 AI 客户端。** 其[安装指南](https://docs.stacklok.com/toolhive/guides-ui/install)列出了适用于 Apple 芯片或 Intel 的 Mac DMG，并要求 Docker Desktop、Podman Desktop、Colima 或 Rancher Desktop。其[客户端表](https://docs.stacklok.com/toolhive/reference/client-compatibility)把 Claude Code、Cursor 和 LM Studio 列为它可以为你设置的客户端。',
       skip: '如果你不想安装容器运行环境，或者你的客户端是 Claude Desktop，就不适合，因为客户端表把 Claude Desktop 列为无法自动配置。安装指南说明，桌面应用默认会把错误和性能数据发送给 Sentry，可在设置中关闭；容器会缩小服务器能访问的范围，但并不是保证。',
     },
+    {
+      slug: 'caretaky',
+      role: '用本地模型检查磁盘和系统状况',
+      bestFor: '找出什么占满磁盘',
+      why: '**Caretaky 是内置 MCP 服务器的 Mac 与 Windows 清理工具，AI 客户端可以询问磁盘被什么占满。** 据[开发者的 LM Studio 指南](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)，模型在本机运行时不会上传文件信息；模型需支持工具调用，上下文长度不低于 16,384。',
+      skip: '如果不想为 AI 连接付费，可以跳过：在 Mac 上需要 Pro 或 7 天试用，源代码未公开。开启“Let AI apps clean”后 AI 也能删除文件，起初请保持关闭。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -152,7 +161,7 @@ export const copy: ListCopy = {
       { q: '安装它们需要 Node.js 或 Homebrew 吗？', a: '不是都需要。LocalMCP 来自 Mac App Store，Keeploop 和 ToolHive 从磁盘映像安装。Engram、Minutes、Repomix 和 Peekaboo 提供 Homebrew，QMD 用 npm 或 Bun 安装；npm 和 npx 的方式需要 Node.js，QMD 和 Peekaboo 的页面给出的版本是 22 或更高。' },
       { q: '这些服务器中哪些只能在 Mac 上运行？', a: '目录记录里，LocalMCP、Keeploop 和 Peekaboo 只列出 Mac，不在推荐之列的 Verdict 也是如此。其他推荐还列出了更多系统；这些请看 [Windows 列表](/power-local-llm/best-local-mcp-servers-for-windows)和 [Linux 列表](/power-local-llm/best-local-mcp-servers-for-linux)，并在开发者页面确认你的系统。' },
       { q: '它们会要求哪些 macOS 权限？', a: '为本列表读过的页面里列出的不多。[Peekaboo 的 README](https://github.com/openclaw/Peekaboo#readme) 列出屏幕录制和辅助功能，[LocalMCP 的 App Store 页面](https://apps.apple.com/us/app/localmcp/id6811374818)说明备忘录和 iMessage 需要 macOS 的自动化授权。批准之前请读每一条提示，只对从开发者页面安装的应用授予权限。' },
-      { q: '这些服务器能在 Intel 的 Mac 上用吗？', a: '要看具体应用。Keeploop 列出 Apple 芯片，Minutes 列出 Apple 芯片的 Mac，ToolHive 提供适用于 Apple 芯片或 Intel 的 DMG；为其余推荐读过的页面没有写明芯片。安装前请在“关于本机”确认你的芯片，并查看开发者页面。' },
+      { q: '这些服务器能在 Intel 的 Mac 上用吗？', a: '要看具体应用。Keeploop 列出 Apple 芯片，Minutes 列出 Apple 芯片的 Mac，ToolHive 提供适用于 Apple 芯片或 Intel 的 DMG；为其余推荐读过的页面没有写明芯片。安装前请在“关于本机”确认你的芯片，并查看开发者页面。Caretaky 列出了两者。' },
       { q: 'MCP 服务器会把我的数据发到网上吗？', a: '服务器在你的 Mac 上运行，但你连接的 AI 客户端会收到服务器返回的内容，并可能把它交给托管模型。“运行方式”一列显示本地或混合，混合应用的部分功能可能使用云服务，例如 Minutes 可选的摘要，或 Keeploop 的连接服务。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会带来佣金。' },
     ],

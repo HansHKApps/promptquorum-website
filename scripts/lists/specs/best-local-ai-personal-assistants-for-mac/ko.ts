@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 개인 비서 추천 8선: Apple 실리콘과 애플 앱에 맞는 앱',
-  seoTitle: 'Mac용 로컬 AI 개인 비서 추천 8선: 칩과 설치 방법별',
-  metaDescription: 'Mac에서 쓸 수 있는 로컬 AI 개인 비서 8개를 소개합니다. Arden, Sentient OS, LocalMCP, Kerlig 등의 칩, macOS, 설치 방법, 가격, 라이선스를 정리했습니다.',
-  twitterDescription: 'Mac에서는 어떤 로컬 AI 개인 비서를 고를까요? Apple 실리콘과 Intel Mac용 앱 8개를 칩, macOS 버전, 단축키, 설치 방법별로 정리했으며 정보는 앱 기록을 따릅니다.',
-  intro: 'Mac에서 개인 비서를 쓰는 주요 방법은 {app:arden}, {app:sentient-os}, {app:localmcp}, {app:kerlig}, {app:enconvo}, {app:local-by-base-compute}, {app:zeno}, {app:grux-ai} 8개 앱으로 정리할 수 있습니다. 이 목록은 내 메일, 메모, 파일, 앱에서 일하는 비서를 다루며, Mac의 특성(칩, macOS 버전, 실행 방식, 설치 방식)에 맞춰 골랐습니다. 단순한 채팅 창은 [Mac 채팅 앱 목록](/power-local-llm/best-local-llm-apps-mac)을, 모든 기기를 다루는 목록은 [상위 목록](/power-local-llm/best-local-ai-personal-assistants)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 읽었고, 끝의 표에는 리뷰가 있고 개인 비서로 분류된 Mac 앱 {N}개가 있습니다.',
+  title: 'Mac용 로컬 AI 개인 비서 추천 9선: Apple 실리콘과 애플 앱에 맞는 앱',
+  seoTitle: 'Mac용 로컬 AI 개인 비서 추천 9선: 칩과 설치 방법별',
+  metaDescription: 'Mac에서 쓸 수 있는 로컬 AI 개인 비서 9개를 소개합니다. Arden, Sentient OS, LocalMCP, Kerlig 등의 칩, macOS, 설치 방법, 가격, 라이선스를 정리했습니다.',
+  twitterDescription: 'Mac에서는 어떤 로컬 AI 개인 비서를 고를까요? Apple 실리콘과 Intel Mac용 앱 9개를 칩, macOS 버전, 단축키, 설치 방법별로 정리했으며 정보는 앱 기록을 따릅니다.',
+  intro: 'Mac에서 개인 비서를 쓰는 주요 방법은 {app:arden}, {app:sentient-os}, {app:localmcp}, {app:kerlig}, {app:enconvo}, {app:local-by-base-compute}, {app:zeno}, {app:grux-ai}, {app:akatheon} 9개 앱으로 정리할 수 있습니다. 이 목록은 내 메일, 메모, 파일, 앱에서 일하는 비서를 다루며, Mac의 특성(칩, macOS 버전, 실행 방식, 설치 방식)에 맞춰 골랐습니다. 단순한 채팅 창은 [Mac 채팅 앱 목록](/power-local-llm/best-local-llm-apps-mac)을, 모든 기기를 다루는 목록은 [상위 목록](/power-local-llm/best-local-ai-personal-assistants)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 읽었고, 끝의 표에는 리뷰가 있고 개인 비서로 분류된 Mac 앱 {N}개가 있습니다.',
   audience: '자신의 메일, 메모, 파일, 앱에서 일하는 비서를 원하고, 자기 Mac에서 돌릴 수 있는 모델을 선호하는 Mac 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 로컬 AI 개인 비서',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac 비서 8개를 칩, macOS 버전, 실행 방식, 설치 방식으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 읽었습니다.',
+    one: 'Mac 비서 9개를 칩, macOS 버전, 실행 방식, 설치 방식으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 읽었습니다.',
     plain: '개인 비서는 메일, 메모, 파일, 앱을 읽고 대신 작업을 처리하며, 단순한 채팅 창은 이런 일을 하지 못합니다. "로컬"은 앱이 내 Mac에서 돌아가는 모델을 쓸 수 있다는 뜻이고, 호스팅 모델도 함께 제공하는 앱이 많으므로 "실행 방식" 열을 확인하십시오. 칩과 macOS 제한은 개발사의 페이지에 근거하며 PromptQuorum의 테스트 결과가 아닙니다.',
     items: [
       'Apple 실리콘에서 무료 오픈소스: {app:arden}. macOS 15.4 이상에서 애플 메일, 캘린더, 메모: {app:sentient-os}.',
@@ -41,6 +41,7 @@ export const copy: ListCopy = {
       '**Apple 실리콘 Mac에서 어떤 앱 위에서든 열리는 무료 오픈소스 비서:** {app:arden}. **Intel Mac:** {app:kerlig} 또는 {app:enconvo}.',
       '**애플 메일, 캘린더, 메모를 읽는 비서:** macOS 15.4 이상의 {app:sentient-os}. **내 AI 클라이언트가 이 앱들에 접근하게 하기:** {app:localmcp}.',
       '**Mac App Store에서 설치:** {app:localmcp}. **Homebrew로 설치:** {app:sentient-os} 또는 {app:grux-ai}.',
+      '**Apple 실리콘 Mac에서 여러 코딩 에이전트가 기억을 공유해야 한다면:** {app:akatheon}.',
       '**어떤 앱에서든 텍스트를 선택하고 단축키 누르기:** {app:kerlig}. **단축키나 일정으로 시작하는 스킬:** {app:enconvo}.',
       '**모델까지 포함된 다운로드 하나:** {app:zeno}. **오픈 모델 기반의 관리자와 에이전트 팀:** {app:local-by-base-compute}.',
       '**개발사가 설명하는 셸 되돌리기 기능과 일반 텍스트 로그:** {app:grux-ai}. **몇 시간씩 혼자 일하거나 화면을 조작하는 에이전트:** [에이전트 목록](/power-local-llm/best-local-ai-agents)과 [컴퓨터 조작 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을 보십시오.',
@@ -103,15 +104,22 @@ export const copy: ListCopy = {
       why: '**Grux AI는 셸 명령을 되돌릴 수 있는 Apple 실리콘 Mac용 무료 MIT 라이선스 에이전트로, 개발사에 따르면 명령을 실행하기 전에 스냅샷을 만들고 모든 명령을 일반 텍스트 로그에 기록합니다.** [개발사 사이트](https://gruxai.com)와 [README](https://github.com/dotcomjack/grux)에는 macOS 14 이상, 서명과 공증을 마친 DMG 또는 Homebrew cask, 키 없이 쓰는 Ollama 채팅 또는 자신의 Anthropic이나 OpenAI 호환 키를 통한 채팅이 나와 있습니다.',
       skip: '클라우드 키를 전혀 쓰고 싶지 않다면 건너뛰십시오. [README](https://github.com/dotcomjack/grux)에 따르면 Focus 로그는 몇 초마다 화면 스크린샷을 Anthropic으로 보내며 Anthropic API 키가 필요하고, 에이전트에는 Claude 로그인이, 리서치 기능에는 웹 검색 키가 필요합니다. Intel Mac은 지원하지 않습니다.',
     },
+    {
+      slug: 'akatheon',
+      role: 'Apple 실리콘용 코딩 에이전트 공유 기억',
+      bestFor: '코딩 에이전트 공유 기억',
+      why: '**Akatheon은 Claude Code, Codex, Cursor 등에 내 컴퓨터의 파일로 저장되는 공유 기억을 제공하며, Mac 앱에는 메모, 할 일, 일정 실행 에이전트가 더해집니다.** 앱의 채팅은 Ollama나 LM Studio의 로컬 모델 또는 본인의 OpenRouter 키를 쓸 수 있습니다. 유료로, 첫 주 1달러 이후 Pro 요금제입니다.',
+      skip: 'Intel Mac을 쓴다면 [다운로드 페이지](https://www.akatheon.com/download)에 따르면 실행되지 않으므로, 또는 무료나 오픈 소스 앱을 원한다면 건너뛰십시오. Mac 앱은 macOS 15 이상이 필요합니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '칩, macOS 버전, 실행 방식, 앱이 읽을 수 있는 범위로 고르기',
     items: [
-      '**먼저 칩과 macOS 버전을 확인하십시오.** 개발사가 직접 한계를 밝히고 있습니다. Arden, Sentient OS, Local by Base Compute, Zeno, Grux AI는 Apple 실리콘을 명시하고, Sentient OS는 macOS 15.4 이상, LocalMCP는 macOS 15가 필요하며, Intel을 언급하는 것은 Kerlig와 Enconvo뿐입니다.',
+      '**먼저 칩과 macOS 버전을 확인하십시오.** 개발사가 직접 한계를 밝히고 있습니다. Arden, Sentient OS, Local by Base Compute, Zeno, Grux AI, Akatheon는 Apple 실리콘을 명시하고, Sentient OS는 macOS 15.4 이상, LocalMCP는 macOS 15가 필요하며, Intel을 언급하는 것은 Kerlig와 Enconvo뿐입니다.',
       '**어떻게 시작할지 정하십시오.** Arden은 단축키로 열리고, Kerlig는 어떤 앱에서든 전역 단축키로 동작하며, Sentient OS는 메뉴 막대에서 실행되어 노치나 오른쪽 Command 키로 열리고, Enconvo는 단축키나 일정으로 스킬을 시작합니다. 키가 이미 쓰는 단축키와 겹치지 않는지 확인하십시오.',
       '**설치 방식을 확인하십시오.** LocalMCP는 Mac App Store에서 받고, 나머지는 직접 다운로드, DMG, GitHub 릴리스, Homebrew cask를 제시하므로 각 추천에 링크된 개발사 페이지를 열어 그곳에서만 설치하십시오.',
       '**무엇을 읽을 수 있는지, 어떤 macOS 권한을 요구하는지 보십시오.** Sentient OS는 메시지, 메일, 메모 데이터에 전체 디스크 접근 권한이 필요하다고 하고, Kerlig는 창 내용을 읽으려면 손쉬운 사용 권한이 필요하다고 합니다. 작업에 필요한 권한만 허용하고 메일함 하나나 폴더 하나로 시작하십시오.',
@@ -146,10 +154,10 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Mac용 최고의 로컬 AI 개인 비서는 무엇입니까?', a: '내 Mac과 비서가 읽어야 할 내용에 따라 달라집니다. Arden은 Apple 실리콘 Mac용 무료 오픈소스 선택지이고, Sentient OS는 애플 메일, 캘린더, 메모를 읽으며, LocalMCP는 내 AI 클라이언트를 위한 Mac App Store 연결 다리이고, Kerlig는 어떤 앱에서든 단축키로 동작합니다. 위의 각 추천에 이유를 적었습니다.' },
-      { q: '이 비서들 중 Intel Mac에서 동작하는 것은 무엇입니까?', a: '8개 추천 중 Intel을 언급하는 것은 두 개뿐입니다. [Kerlig 사이트](https://kerlig.com)에는 Apple 실리콘과 Intel의 macOS 12 이상이 나와 있고, [Enconvo 사이트](https://enconvo.com)는 Apple 실리콘 빌드와 함께 Intel 버전을 제공합니다. Arden, Sentient OS, Local by Base Compute, Zeno, Grux AI는 Apple 실리콘을 명시하므로 내 Mac에 대해서는 각 개발사 페이지를 확인하십시오.' },
+      { q: '이 비서들 중 Intel Mac에서 동작하는 것은 무엇입니까?', a: '9개 추천 중 Intel을 언급하는 것은 두 개뿐입니다. [Kerlig 사이트](https://kerlig.com)에는 Apple 실리콘과 Intel의 macOS 12 이상이 나와 있고, [Enconvo 사이트](https://enconvo.com)는 Apple 실리콘 빌드와 함께 Intel 버전을 제공합니다. Arden, Sentient OS, Local by Base Compute, Zeno, Grux AI, Akatheon는 Apple 실리콘을 명시하므로 내 Mac에 대해서는 각 개발사 페이지를 확인하십시오.' },
       { q: '애플 메일, 캘린더, 메모를 읽을 수 있는 비서는 무엇입니까?', a: 'Sentient OS는 애플 메일, 캘린더, 메모를 읽고, LocalMCP는 호환되는 AI 클라이언트에 메일, 캘린더, 연락처, 미리 알림, 메모 검색 권한을 주며, Local by Base Compute에는 메일 커넥터가 있습니다. 표에는 {app:keeploop}도 있는데, 연결한 AI 앱에 메일, 캘린더, 메시지, 메모 접근을 주는 메뉴 막대 앱이지만 [사이트](https://keeploop.app)에는 클라우드 AI 앱만 나와 있고 로컬 모델이 되는지는 적혀 있지 않습니다.' },
       { q: 'Mac에는 이미 내장 비서가 있지 않습니까?', a: '있습니다. 애플의 [Mac 사용 설명서](https://support.apple.com/ko-kr/guide/mac-help/mchl6b029310/mac)는 Siri를 Mac에서 정보를 찾고 일을 처리하는 방법으로 설명합니다. 이 목록은 별도의 앱을 다루며, 개발사는 이 앱들이 모델 선택, 어떤 앱에서든 쓰는 단축키, 내 파일 접근 같은 추가 기능을 갖췄다고 설명합니다. PromptQuorum은 이를 내장 기능과 비교하지 않았습니다.' },
-      { q: '이 Mac 비서들 중 무료인 것은 무엇입니까?', a: 'Arden, Grux AI, Zeno는 무료로 기록되어 있고, Enconvo는 유료 라이선스와 별개로 무료 플랜이 있으며, Kerlig와 LocalMCP는 개발사에 따르면 한 번 구매하는 방식입니다. Sentient OS와 Local by Base Compute의 개발사는 초기 사용자를 위한 무료 제공을 설명하거나 가격을 밝히지 않으므로, 가격에 의존하기 전에 "가격" 열과 각 리뷰를 확인하십시오.' },
+      { q: '이 Mac 비서들 중 무료인 것은 무엇입니까?', a: 'Arden, Grux AI, Zeno는 무료로 기록되어 있고, Enconvo는 유료 라이선스와 별개로 무료 플랜이 있으며, Kerlig와 LocalMCP는 개발사에 따르면 한 번 구매하는 방식입니다. Sentient OS와 Local by Base Compute의 개발사는 초기 사용자를 위한 무료 제공을 설명하거나 가격을 밝히지 않으므로, 가격에 의존하기 전에 "가격" 열과 각 리뷰를 확인하십시오. Akatheon은 유료이며 첫 주는 1달러입니다.' },
       { q: '이 비서들은 Mac에서 모델을 직접 돌릴 수 있습니까? 인터넷이 필요합니까?', a: '여러 앱이 로컬 경로를 명시합니다. Kerlig는 Apple Foundation Models, Ollama, LM Studio를, Enconvo는 Ollama, LM Studio, MLX를, Arden은 로컬 llama.cpp를, Grux AI는 Ollama를 제시하고, Zeno는 모델을 포함합니다. 로컬 모델은 보통 한 번 내려받으므로 처음에는 연결이 필요합니다. Local by Base Compute와 Zeno의 개발사는 이후 오프라인에서도 계속 동작한다고 밝히지만, 웹 검색, 클라우드 모델, 원격 MCP 서버에는 인터넷이 필요합니다.' },
       { q: '이 Mac 비서들은 어떻게 설치하며 어떤 권한을 요구합니까?', a: 'LocalMCP는 개발사가 Mac App Store를 제시하는 앱이고, 나머지는 직접 다운로드, DMG, GitHub 릴리스, Homebrew cask를 제시합니다. 개발사가 밝힌 권한은 전체 디스크 접근(Sentient OS), 손쉬운 사용(Kerlig), 메모와 메시지를 위한 자동화 권한(LocalMCP)입니다. 각 안내 창을 읽고 개발사 페이지에서만 설치하십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

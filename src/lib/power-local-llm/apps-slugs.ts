@@ -602,7 +602,10 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'dictaflow': 'dictaflow',
   'heynixi': 'heynixi',
   'ghosty-notes': 'ghosty-notes',
+  'voik': 'voik',
   'prokoll': 'prokoll',
+  'akatheon': 'akatheon',
+  'transcribeit': 'transcribeit',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',
@@ -1164,6 +1167,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'vocatim': 'vocatim',
   'ygor': 'ygor',
   'timesheetme': 'timesheetme',
+  'caretaky': 'caretaky',
+  'dognugget': 'dognugget',
   'cedesk': 'cedesk',
 }
 

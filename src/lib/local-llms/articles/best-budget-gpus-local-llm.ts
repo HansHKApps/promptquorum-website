@@ -8,6 +8,7 @@ import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    originalSource: 'none',
     affiliateDisclosure: true,
     affiliatePage: true,
     affiliateLinks: [
@@ -15,8 +16,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB on Newegg' },
       { url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB on Amazon' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB on Newegg' },
-      { url: 'https://www.amazon.com/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB on Amazon' },
-      { url: 'https://www.newegg.com/p/pl?d=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB on Newegg' },
+      { url: 'https://www.amazon.com/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB on Amazon' },
+      { url: 'https://www.newegg.com/p/pl?d=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB on Newegg' },
     ],
     freshness_tier: 'monthly',
     next_seo_review_due: '2026-10-01',
@@ -41,13 +42,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'RTX 5060 Ti 16 GB new: new-card pick for 16 GB — from about $770',
         'RX 6700 XT 12 GB used: AMD alternative — $425 median asking on 7 Nov, above the 3060’s $400 in the same check',
         'RTX 4060 Ti 8 GB: only 8 GB of VRAM — prices differ widely by source',
-        'RTX 4070 Super 12 GB: same VRAM as the 3060 at a much higher asking price on 7 Nov',
+        'RTX 4070 Super 12 GB: same VRAM as the 3060 at a much higher asking price ($699.99 used, 10–11 Dec)',
       ],
       updatedDate: '2026-11-28',
     },
-    nextStep: { text: 'Got your GPU? Now choose the right software to run models on it.', label: 'Best Local LLM Frontends 2026 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: 'Got your GPU? Now choose the right software to run models on it.', label: 'Best Local LLM Frontends →', href: '/local-llms/best-local-llm-frontends' },
     audience: 'Beginners running their first local LLM on consumer hardware',
-    readTime: '7 min',
+    readTime: '14 min',
     educationalLevel: 'Beginner',
     primaryTerm: 'Budget GPU',
     toc: [
@@ -76,9 +77,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB** (used): fits 7B–8B models at Q4/Q5 and most dense 13B–14B models at Q4.',
           '**RTX 5060 Ti 16GB** (new): 4 GB more VRAM than the 3060, so more room for 14B models and longer context. Every price we checked is above its $429 list price.',
           '**Price bases differ:** the 3060 figure is sold listings; the other cards are asking or retail listings. We label each one.',
-          '**RTX 3060 6GB**: Limited to 3B models (Phi-4 Mini, Llama 3.2 3B). Too tight for 7B.',
+          '**RTX 3060 6GB** (laptop GPU): Limited to 3B models (Phi-4 Mini, Llama 3.2 3B). Too tight for 7B.',
           '**Models for 12 GB, in our view:** Qwen3 14B (~9 GB) for general use, Qwen3 8B for coding, DeepSeek-R1 7B for reasoning.',
-          '**Skip if:** You want 13B at Q8 (plan 16 GB or more), or 70B models or Llama 4 Scout (~55 GB; plan 48–64 GB or more, via multiple GPUs or unified memory).',
+          '**Skip if:** You want 13B at Q8 (plan 16 GB or more), or 70B models or Llama 4 Scout (~67 GB; plan more than 67 GB, via multiple GPUs or unified memory).',
         ],
       },
       'rtx-3060-12gb': {
@@ -102,13 +103,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Model: 'DeepSeek-R1 7B', Size: '7B', Quantization: 'Q4_K_M', 'VRAM Used': '~7 GB', 'Best For': 'Reasoning, math' },
           { Model: 'Gemma 4 E4B', Size: 'E4B (multimodal)', Quantization: 'Q4_K_M', 'VRAM Used': '~6.6 GB', 'Best For': 'Light vision, fast chat' },
         ],
-        note: 'VRAM figures are approximate for Q4_K_M and grow with context length. Published measurements on this card at Q4, 4K context: Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); not our tests. `ollama pull qwen3:14b`. Llama 4 Scout (17B active / 109B total MoE) needs ~55 GB at Q4 and does not fit 12 GB normally. gpt-oss:20b needs 16 GB, so it is just out of reach on a 12 GB card.',
+        note: 'VRAM figures are approximate for Q4_K_M and grow with context length. Published measurements on this card at Q4, 4K context: Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); not our tests. `ollama pull qwen3:14b`. Llama 4 Scout (17B active / 109B total MoE) needs ~67 GB at Q4 and does not fit 12 GB normally. gpt-oss:20b needs 16 GB, so it is just out of reach on a 12 GB card.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'What Can You Run on RTX 3060 6GB?',
         content: [
-          '**The 6GB variant is severely limited.** Models of about 3B fit comfortably. A 7B model at Q4 is a tight fit on 6 GB: with a longer context, part of it can move to CPU RAM, which slows generation. VRAM figures here are approximate.',
+          '**The 6 GB version, the RTX 3060 Laptop GPU, is severely limited.** Models of about 3B fit comfortably. A 7B model at Q4 is a tight fit on 6 GB: with a longer context, part of it can move to CPU RAM, which slows generation. VRAM figures here are approximate.',
         ],
         items: [
           '**Phi-4 Mini 3.8B (Q4):** ~3GB VRAM. A small general model; good for math and logic in our view.',
@@ -121,25 +122,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'How Does RTX 3060 Compare to Other Budget GPUs?',
-        columns: ['GPU', 'VRAM', 'US sold, used', 'US listed, 7 Nov', 'Llama 2 7B tok/s', 'Verdict'],
+        columns: ['GPU', 'VRAM', 'US sold, used', 'US asking price', 'Llama 2 7B tok/s', 'Verdict'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'US sold, used': '$357', 'US listed, 7 Nov': '$400 used, asking', 'Llama 2 7B tok/s': '75.6', Verdict: 'Our used pick' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'US sold, used': '—', 'US listed, 7 Nov': '$769.99 new, Amazon', 'Llama 2 7B tok/s': '90.9', Verdict: 'Our new pick (16 GB)' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'US sold, used': '—', 'US listed, 7 Nov': '$425 used, asking', 'Llama 2 7B tok/s': '—', Verdict: 'AMD, not cheaper here' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'US sold, used': '—', 'US listed, 7 Nov': '$517 used / $579.97 new', 'Llama 2 7B tok/s': '63.9', Verdict: 'Only 8 GB' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'US sold, used': '—', 'US listed, 7 Nov': '$1,100 used / $1,099 new', 'Llama 2 7B tok/s': '—', Verdict: 'Costs more, same VRAM' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'US sold, used': '$357', 'US asking price': '$400 used, median (7 Nov)', 'Llama 2 7B tok/s': '75.6', Verdict: 'Our used pick' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'US sold, used': '—', 'US asking price': '$769.99 new, store (1 Jan)', 'Llama 2 7B tok/s': '90.9', Verdict: 'Our new pick (16 GB)' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'US sold, used': '—', 'US asking price': '$425 used, median (7 Nov)', 'Llama 2 7B tok/s': '—', Verdict: 'AMD, not cheaper here' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'US sold, used': '—', 'US asking price': '$400 used / $500 new (Dec)', 'Llama 2 7B tok/s': '63.9', Verdict: 'Only 8 GB' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'US sold, used': '—', 'US asking price': '$699.99 used / $724.99 new (Dec)', 'Llama 2 7B tok/s': '—', Verdict: 'Costs more, same VRAM' },
         ],
-        note: '**Sold price:** RTX 3060 12GB median $357 across 232 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Listed prices:** one source and date, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November: used = median asking price of eBay US Buy It Now listings; new = cheapest in-stock Amazon US listing. Do not compare sold and asking figures directly. Other sources disagree: [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) listed lower US asking floors on 11 October (4060 Ti 8GB $350 used / $419.99 new, 4070 Super $620 used / $699.99 new). **Speed:** [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, token generation without flash attention, submitted by community members on different builds; not our tests, and not a guide to other models. Listed-price and scoreboard sources accessed 2026-11-28. Listings on 27–28 November: about $800 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 November) and $849.99 on Amazon US per [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 November). The new-card pick is an editorial choice made for CUDA, on mixed price evidence: in the 7 November GeekyInc check the AMD RX 9060 XT 16GB was cheaper new ($659.99 against $769.99), and we have not compared it on this page.',
+        note: '**Sold price:** RTX 3060 12GB median $357 across 232 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Asking prices:** the RTX 3060 and RX 6700 XT are median used Buy It Now prices on eBay US from 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); the RTX 5060 Ti is the lowest new store price on 1 January 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)); the RTX 4060 Ti 8GB and RTX 4070 Super are the lowest used and new resale listings of 10–11 December ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Do not compare sold and asking figures directly. **Speed:** [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, token generation without flash attention, submitted by community members on different builds; not our tests, and not a guide to other models. Other RTX 5060 Ti 16GB listings on 1 January 2027: $830 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) and $1,037.80 for an MSI card on Amazon US per [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti). The new-card pick is an editorial choice made for CUDA: AMD’s RX 9060 XT 16GB was cheaper new on 1 January 2027 (from $710, [vga.live](https://vga.live/gpus/arc-b580)), and we have not compared it on this page.',
       },
       'vram-7b': {
         id: 'vram-7b',
         title: 'How Much VRAM Do You Need for 7B Models?',
         content: [
-          '**7B models quantized at Q4 (4-bit) require 6-8GB VRAM; Q5 (5-bit) requires 7-9GB; Q8 (8-bit) requires 8-10GB.**',
+          '**7B models at Q4 (4-bit) are about 4.4–4.7 GB downloads, and Mistral 7B at Q8 is 7.7 GB ([Ollama library](https://ollama.com/library/mistral/tags)); add room for context.**',
           'In practice: **8GB is the bare minimum** for comfortable inference on 7B models at Q4 with room for batch processing.',
-          '6GB cards (RTX 2060) technically work but require aggressive optimization and leave no headroom for higher batches.',
+          '6 GB cards are tight for 7B models at Q4 and leave little room for context.',
           'If you\'re stuck with less than 8 GB VRAM, you can still run local LLMs effectively — **[see speed-optimized models for 4–8 GB hardware](/local-llms/fastest-local-llms-low-end-pcs)**.',
-          'GPU cost is one side of the economics; token cost is the other. Local inference eliminates per-token API fees, but prompt length still affects latency and throughput. For the full cost picture — tokens, pricing tiers, and optimisation strategies — see [tokens, costs and limits: the economics of AI prompting](https://www.promptquorum.com/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
+          'GPU cost is one side of the economics; token cost is the other. Local inference eliminates per-token API fees, but prompt length still affects latency and throughput. For the full cost picture — tokens, cost tiers, and optimisation strategies — see [tokens, costs and limits: the economics of AI prompting](https://www.promptquorum.com/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
         ],
       },
       'best-by-use-case': {
@@ -147,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Which Models Run Best on RTX 3060 by Use Case?',
         content: [
           '**Pick your model based on what you actually need, not parameter count.** Here are the best choices for each use case on RTX 3060 12GB:',
-          'Budget hardware runs smaller models — but skilled prompting closes the quality gap. The [prompt engineering guide](https://www.promptquorum.com/prompt-engineering) covers techniques like chain-of-thought and structured output that help smaller models punch above their weight. A concrete workload that fits the RTX 3060 12 GB tier is automated pull-request review — see [Local LLM Code Review in CI/CD](/power-local-llm/local-llm-code-review-ci-cd) for the GitHub Actions pattern that runs Qwen3 8B against PRs on this exact hardware.',
+          'Budget hardware runs smaller models — but skilled prompting closes the quality gap. The [prompt engineering guide](https://www.promptquorum.com/prompt-engineering) covers techniques like chain-of-thought and structured output that help smaller models punch above their weight. A concrete workload that fits the RTX 3060 12 GB tier is automated pull-request review — see [Local LLM Code Review in CI/CD](/power-local-llm/local-llm-code-review-ci-cd) for the GitHub Actions pattern.',
         ],
         items: [
           '**Chat / Q&A:** `ollama run qwen3:14b` — dense 14B, ~9 GB VRAM, best quality on 12 GB. For a lighter option: `ollama run qwen3:8b` at ~7 GB.',
@@ -156,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Writing / Creative:** `ollama run mistral:7b` — Good instruction following (our assessment). Clean, structured output. Good for drafting and rewriting.',
           '**Vision / Images:** `ollama run gemma4:12b` — Multimodal (accepts images). Uses ~8 GB VRAM. For a lighter pick, `ollama run gemma4:e4b` at ~6.6 GB. Describe photos, read screenshots, analyze charts.',
           '**Privacy / Offline:** Any of the above. Inference runs locally by default, so prompts stay on your machine unless a tool you add sends them out. No internet is required after the model download; check your runtime\'s update and telemetry settings.',
-          '**Home automation / always-on AI:** `ollama run phi4-mini` — Phi-4 Mini (3.8B, ~3 GB VRAM) handles Home Assistant voice queries on a mini PC without a discrete GPU. See [best hardware for local smart home AI →](/smart-home/best-hardware-for-local-smart-home).',
+          '**Home automation / always-on AI:** `ollama run phi4-mini` — Phi-4 Mini (3.8B, 2.5 GB download) is small enough to try with Home Assistant’s [Ollama integration](https://www.home-assistant.io/integrations/ollama/). See [best hardware for local smart home AI →](/smart-home/best-hardware-for-local-smart-home).',
         ],
       },
       'used-vs-new': {
@@ -172,9 +173,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Are the Most Common Budget GPU Mistakes?',
         items: [
           'Buying a 4GB card and expecting smooth 7B inference--you\'ll hit out-of-memory errors constantly.',
-          'Pairing a $300 GPU with a $30 PSU (power supply)--voltage sag kills stability. A 650 W 80+ Gold unit is a common starting point for a $300 GPU build; check your parts\' combined draw and the card maker\'s guidance (not electrical-safety advice).',
-          'Assuming DDR5 RAM and an i9 CPU speed up LLM inference; they usually do little for GPU-only inference. GPU VRAM bandwidth is one of the main bottlenecks for inference speed.',
-          'Assuming Llama 4 Scout fits 12 GB. Scout is a 17B-active / 109B-total MoE that needs ~55 GB at Q4. On a 12 GB RTX 3060, run dense models instead: Qwen3 14B (~9 GB), Qwen3 8B, or Gemma 4 12B.',
+          'Skipping the power supply check. NVIDIA lists 170 W graphics card power and 550 W required system power for the RTX 3060; check your parts\' combined draw and the card maker\'s guidance (not electrical-safety advice).',
+          'Assuming faster system RAM or a top-end CPU speeds up LLM inference; with the model fully in VRAM they usually do little, in our view. GPU VRAM bandwidth is one of the main bottlenecks for inference speed.',
+          'Assuming Llama 4 Scout fits 12 GB. Scout is a 17B-active / 109B-total MoE that needs ~67 GB at Q4. On a 12 GB RTX 3060, run dense models instead: Qwen3 14B (~9 GB), Qwen3 8B, or Gemma 4 12B.',
           'Buying a 16 GB card just for 13B models. A 12 GB RTX 3060 already runs Qwen3 14B at Q4. Step up to 16 GB only if you specifically need gpt-oss:20b (16 GB), dense 20B+ models, or more context headroom.',
         ],
       },
@@ -206,16 +207,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Should I buy RTX 5060 Ti or RTX 4060 Ti for local LLMs?',
-            a: 'For a new card we pick the RTX 5060 Ti 16GB: it has 8 GB more VRAM than the 8 GB RTX 4060 Ti. In the [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, community submissions) the 5060 Ti generated 90.9 tok/s and the 4060 Ti 8GB 63.9; the older 3060 12GB reached 75.6, ahead of the 4060 Ti 8GB. Prices differ: 5060 Ti 16GB new $829 lowest asking ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 December) or $769.99 on Amazon US ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November). 4060 Ti 8GB: $350 used / $419.99 new asking floors ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) or $517 used median asking / $579.97 new ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Listings on 27–28 November: about $800 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 November) and $849.99 on Amazon US per [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 November).',
+            a: 'For a new card we pick the RTX 5060 Ti 16GB: it has 8 GB more VRAM than the 8 GB RTX 4060 Ti. In the [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, community submissions) the 5060 Ti generated 90.9 tok/s and the 4060 Ti 8GB 63.9; the older 3060 12GB reached 75.6, ahead of the 4060 Ti 8GB. The 5060 Ti 16GB started at $769.99 new at Micro Center on 1 January 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), with $830 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). For the 4060 Ti 8GB, resale listings of 10–11 December started at $400 used and $500 new ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: 'Can I use an AMD RX 7900 XT or RX 7900 XTX instead?',
             a: 'Yes. The [Ollama GPU docs](https://docs.ollama.com/gpu) list both cards for Linux and Windows with AMD ROCm. That is a different software stack from NVIDIA\'s CUDA, so check that each tool you plan to use supports your card. In our view RTX with CUDA is the simpler start for beginners.',
           },
-          { q: 'Is 12GB VRAM enough for 13B models?', a: 'Barely, at Q4 quantization. Q8 will not fit in 12 GB, and Q5 leaves little headroom for context. If you want 13B comfort, aim for 16GB.' },
+          { q: 'Is 12GB VRAM enough for 13B models?', a: 'Yes at Q4 and Q5, not at Q8. Llama 2 13B, for example, is a 7.4 GB download at Q4 and 9.2 GB at Q5, but 14 GB at Q8 (Ollama library). Q5 leaves less room for context; for 13B at Q8, aim for 16GB.' },
           {
             q: 'What PSU wattage should I buy with a $300 GPU?',
-            a: 'A 650 W 80+ Gold unit is a common starting point for a $300 GPU build. Such a system (a $300 GPU + CPU + motherboard) typically stays under about 400W, but check your own parts\' combined draw and leave headroom for spikes. Follow the PSU and card maker\'s guidance; this is not electrical-safety advice.',
+            a: 'For an RTX 3060, NVIDIA lists 170 W graphics card power and 550 W required system power, so plan on at least a 550 W unit. NVIDIA bases that figure on a PC with a Core i9-10900K, so your build may differ, and other cards need other values. This is not electrical-safety advice.',
           },
           {
             q: 'Can I run Ollama with a $300 budget GPU?',
@@ -223,11 +224,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I run Llama 4 Scout on an RTX 3060 12GB?',
-            a: 'Not normally. Llama 4 Scout is a 17B-active / 109B-total MoE that needs ~55 GB VRAM at Q4 — far beyond a 12 GB card. On an RTX 3060 12GB, run dense models instead: `ollama pull qwen3:14b`, Qwen3 8B, or Gemma 4 12B.',
+            a: 'Not normally. Llama 4 Scout is a 17B-active / 109B-total MoE that needs ~67 GB VRAM at Q4 — far beyond a 12 GB card. On an RTX 3060 12GB, run dense models instead: `ollama pull qwen3:14b`, Qwen3 8B, or Gemma 4 12B.',
           },
           {
             q: 'How do I test a used GPU for VRAM defects before buying?',
-            a: 'Test while you can still return the card. Run the VRAM test in OCCT (Windows) or the gpu-burn GPU stress test (Linux, NVIDIA), and watch temperatures in a monitoring tool such as HWiNFO64. Loading a large model in Ollama and watching for crashes or errors is a further practical check. Passing these tests does not guarantee a fault-free card.',
+            a: 'Test while you can still return the card. Run the VRAM test in OCCT or the gpu-burn GPU stress test (NVIDIA, CUDA), and watch temperatures with NVIDIA’s nvidia-smi tool. Loading a large model in Ollama and watching for crashes or errors is a further practical check. Passing these tests does not guarantee a working card.',
           },
           {
             q: 'Can I upgrade my current GPU to run larger models later?',
@@ -235,7 +236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the best budget NVIDIA GPU for local LLM inference?',
-            a: 'Used: our pick is the RTX 3060 12GB (median sold price $357, eBay US, checked 23 December 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). New: our pick is the RTX 5060 Ti 16GB for its 16 GB of VRAM; sources put it at $829 lowest asking ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 December) and $769.99 on Amazon US ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November). These are editorial picks, not benchmark results. Listings on 27–28 November: about $800 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 November) and $849.99 on Amazon US per [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 November). The new-card pick is an editorial choice made for CUDA, on mixed price evidence: in the 7 November GeekyInc check the AMD RX 9060 XT 16GB was cheaper new ($659.99 against $769.99), and we have not compared it on this page.',
+            a: 'Used: our pick is the RTX 3060 12GB (median sold price $357, eBay US, checked 23 December 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). New: our pick is the RTX 5060 Ti 16GB for its 16 GB of VRAM, from $769.99 new at Micro Center on 1 January 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) and $830 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). These are editorial picks, not benchmark results. The new-card pick is made for CUDA: AMD’s RX 9060 XT 16GB was cheaper new on the same day (from $710, [vga.live](https://vga.live/gpus/arc-b580)), and we have not compared it on this page.',
           },
           {
             q: 'How does the AMD 6800XT compare to the RTX 4070 for AI inference?',
@@ -243,11 +244,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the best price-per-GB VRAM GPU for local LLMs in 2026?',
-            a: 'On sold listings (eBay US; RTX 3060: Can I Run Local; other cards: [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)): used RTX 3060 12GB $357 = about $30 per GB (232 sales, checked 23 December, Can I Run Local); used RX 7800 XT 16GB $485–560 = $30–35 per GB (218 listings, pulled 26 November); used RTX 3090 24GB $1,500–1,725 = $63–72 per GB (225 sales, 13–23 November). In a separate asking-price check on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), the used 3060 median ($400, about $33 per GB) was also below the used RX 6700 XT ($425, about $35 per GB). Do not mix sold and asking figures. On these data the used 3060 was the lowest per GB of the cards compared.',
+            a: 'The used RTX 3060 12GB, at about $30 per GB, was the lowest of the cards we compared. Sold prices on eBay US: RTX 3060 12GB $357 (232 sales, checked 23 December, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB about $645, or $40 per GB (34 sales in the 30 days to 31 December, before postage, [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB $1,700, or $71 per GB (199 sales, checked 23 December, Can I Run Local). In a separate asking-price check on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), the used 3060 ($400, about $33 per GB) was also below the used RX 6700 XT ($425, about $35 per GB). Do not mix sold and asking figures.',
           },
           {
             q: 'Can I use an AMD RX 6700 or 6800 XT instead of NVIDIA for local LLMs?',
-            a: 'Yes, but check first. The [Ollama GPU docs](https://docs.ollama.com/gpu) list the RX 6800 XT for Linux with AMD ROCm; when we checked on 2026-11-28 they did not list the RX 6700 XT, and they describe Vulkan as additional AMD GPU support. Confirm that your tool works with your card before buying. In our view NVIDIA with CUDA is the simpler choice for budget builds.',
+            a: 'Yes, but check first. The [Ollama GPU docs](https://docs.ollama.com/gpu) list the RX 6800 XT for Linux with AMD ROCm; when we checked on 2027-01-01 they did not list the RX 6700 XT, and they describe Vulkan as additional AMD GPU support. Confirm that your tool works with your card before buying. In our view NVIDIA with CUDA is the simpler choice for budget builds.',
           },
           {
             q: 'What is the cheapest GPU for LLM inference?',
@@ -258,22 +259,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: 'Related Reading',
         items: [
-          '[AMD Ryzen AI Max+ Mini PCs (2026)](/local-llms/best-amd-mini-pc-local-llm)',
+          '[AMD Ryzen AI Max+ Mini PCs](/local-llms/best-amd-mini-pc-local-llm)',
           '[How Much VRAM for Local LLMs](/local-llms/how-much-vram-local-llm)',
-          '[RTX 5090 vs RTX 4090](/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
+          '[Flagship RTX comparison](/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[Used GPUs for Local LLMs](/local-llms/used-gpus-for-local-llms)',
           '[Best GPUs for Local LLMs](/local-llms/best-gpus-for-local-llms)',
           '[VRAM Calculator](/local-llms/vram-calculator-local-llm)',
           '[Laptop vs Desktop for Local LLMs](/local-llms/laptop-vs-desktop-local-llm) — Full platform comparison: GPU desktop vs MacBook for local LLMs.',
           '[Prompt Engineering for Local LLMs](/local-llms/prompt-engineering-for-local-models) — optimize prompts for models running on budget hardware.',
-          '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — significantly improves DeepSeek-R1 output quality.',
-          '[Mac Mini M5 as Local AI Server](/local-llms/mac-mini-m5-local-ai-server)',
-          '[Apple Silicon M5 for Local LLMs](/local-llms/apple-silicon-m5-local-llm) — Complete M5 Pro/Max guide: benchmarks, Mac configurations, memory tiers, and which Mac to buy for local inference.',
+          '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting)',
+          '[Mac mini as Local AI Server](/local-llms/mac-mini-m5-local-ai-server)',
+          '[Apple Silicon for Local LLMs](/local-llms/apple-silicon-m5-local-llm) — benchmarks, Mac configurations and memory tiers for local inference.',
           '[Apple Silicon vs NVIDIA GPU for Local LLMs](/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Full cost and performance comparison: when a Mac beats a budget GPU.',
-          '[Best Models for Apple Silicon 2026](/local-llms/best-models-apple-silicon) — Model recommendations for 16GB–128GB unified memory tiers.',
+          '[Best Models for Apple Silicon](/local-llms/best-models-apple-silicon) — model recommendations by unified memory tier.',
           '[Melhores GPUs Econômicas para LLMs Locais (Português)](/pt/local-llms/best-budget-gpus-local-llm) — versão em português deste guia',
-          '[Best Value GPU for Local LLMs in Japan — Akihabara retailers, Mercari and Yahoo Auctions pricing guide](/prompt-bites/best-gpu-local-llm-japan-price)',
-          '[Best-Value GPU for Local LLMs at UAE/Gulf Pricing — Sharaf DG, noon.com, Amazon.ae, and dubizzle pricing guide](/prompt-bites/best-gpu-local-llm-uae-price)',
+          '[GPUs for Local LLMs in Japan — Mercari](/prompt-bites/best-gpu-local-llm-japan-price)',
+          '[GPUs for Local LLMs in the UAE and Gulf — dubizzle](/prompt-bites/best-gpu-local-llm-uae-price)',
         ],
       },
       sources: {
@@ -283,9 +284,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — eBay US sold listings: RX 7800 XT (pulled 26 November), RTX 3090 (13–23 November)',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — 7 November 2026: median asking prices on eBay US and new prices on Amazon US',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — lowest US asking prices, NVIDIA cards only (data of 11 October 2026)',
+          '[InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — used RX 7800 XT sold listings (30 days to 31 December)',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — used eBay US median asking prices of 7 November 2026',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — lowest US asking prices, NVIDIA cards only (data of 10–11 December 2026)',
           '[llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013) — community-submitted Llama 2 7B Q4_0 results',
           'Meta AI. (2025). "Llama 4 Model Card." — Scout MoE architecture, VRAM requirements ([GitHub](https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md))',
           'Qwen Team. (2025). "Qwen3 Technical Report." — Qwen3 8B specifications ([arXiv:2505.09388](https://arxiv.org/abs/2505.09388))',
@@ -334,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Should I buy RTX 5060 Ti or RTX 4060 Ti for local LLMs?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'For a new card we pick the RTX 5060 Ti 16GB: it has 8 GB more VRAM than the 8 GB RTX 4060 Ti. In the llama.cpp CUDA scoreboard (Llama 2 7B Q4_0, community submissions) the 5060 Ti generated 90.9 tok/s and the 4060 Ti 8GB 63.9; the older 3060 12GB reached 75.6, ahead of the 4060 Ti 8GB. Prices differ: 5060 Ti 16GB new $829 lowest asking (Tom’s Hardware, 21 December) or $769.99 on Amazon US (GeekyInc, 7 November). 4060 Ti 8GB: $350 used / $419.99 new asking floors (BuySellRAM) or $517 used median asking / $579.97 new (GeekyInc). Listings on 27–28 November: about $800 on gpuprix (28 November) and $849.99 on Amazon US per BasketPrice (27 November).',
+            text: 'For a new card we pick the RTX 5060 Ti 16GB: it has 8 GB more VRAM than the 8 GB RTX 4060 Ti. In the [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, community submissions) the 5060 Ti generated 90.9 tok/s and the 4060 Ti 8GB 63.9; the older 3060 12GB reached 75.6, ahead of the 4060 Ti 8GB. The 5060 Ti 16GB started at $769.99 new at Micro Center on 1 January 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), with $830 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). For the 4060 Ti 8GB, resale listings of 10–11 December started at $400 used and $500 new ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -348,14 +349,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Is 12GB VRAM enough for 13B models?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Barely, at Q4 quantization. Q8 will not fit in 12 GB, and Q5 leaves little headroom for context. If you want 13B comfort, aim for 16GB.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes at Q4 and Q5, not at Q8. Llama 2 13B, for example, is a 7.4 GB download at Q4 and 9.2 GB at Q5, but 14 GB at Q8 (Ollama library). Q5 leaves less room for context; for 13B at Q8, aim for 16GB.' },
         },
         {
           '@type': 'Question',
           name: 'What PSU wattage should I buy with a $300 GPU?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A 650 W 80+ Gold unit is a common starting point for a $300 GPU build. Such a system (a $300 GPU + CPU + motherboard) typically stays under about 400W, but check your own parts\' combined draw and leave headroom for spikes. Follow the PSU and card maker\'s guidance; this is not electrical-safety advice.',
+            text: 'For an RTX 3060, NVIDIA lists 170 W graphics card power and 550 W required system power, so plan on at least a 550 W unit. NVIDIA bases that figure on a PC with a Core i9-10900K, so your build may differ, and other cards need other values. This is not electrical-safety advice.',
           },
         },
         {
@@ -371,13 +372,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Can I run Llama 4 Scout on an RTX 3060 12GB?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Not normally. Llama 4 Scout is a 17B-active / 109B-total MoE that needs ~55 GB VRAM at Q4 — far beyond a 12 GB card. On an RTX 3060 12GB, run dense models instead: ollama pull qwen3:14b, Qwen3 8B, or Gemma 4 12B.',
+            text: 'Not normally. Llama 4 Scout is a 17B-active / 109B-total MoE that needs ~67 GB VRAM at Q4 — far beyond a 12 GB card. On an RTX 3060 12GB, run dense models instead: ollama pull qwen3:14b, Qwen3 8B, or Gemma 4 12B.',
           },
         },
         {
           '@type': 'Question',
           name: 'How do I test a used GPU for VRAM defects before buying?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Test while you can still return the card. Run the VRAM test in OCCT (Windows) or the gpu-burn GPU stress test (Linux, NVIDIA), and watch temperatures in a monitoring tool such as HWiNFO64. Loading a large model in Ollama and watching for crashes or errors is a further practical check. Passing these tests does not guarantee a fault-free card.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Test while you can still return the card. Run the VRAM test in OCCT or the gpu-burn GPU stress test (NVIDIA, CUDA), and watch temperatures with NVIDIA’s nvidia-smi tool. Loading a large model in Ollama and watching for crashes or errors is a further practical check. Passing these tests does not guarantee a working card.' },
         },
         {
           '@type': 'Question',
@@ -392,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'What is the best budget NVIDIA GPU for local LLM inference?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Used: our pick is the RTX 3060 12GB (median sold price $357, eBay US, checked 23 December 2026, Can I Run Local). New: our pick is the RTX 5060 Ti 16GB for its 16 GB of VRAM; sources put it at $829 lowest asking (Tom’s Hardware, 21 December) and $769.99 on Amazon US (GeekyInc, 7 November). These are editorial picks, not benchmark results. Listings on 27–28 November: about $800 on gpuprix (28 November) and $849.99 on Amazon US per BasketPrice (27 November). The new-card pick is an editorial choice made for CUDA, on mixed price evidence: in the 7 November GeekyInc check the AMD RX 9060 XT 16GB was cheaper new ($659.99 against $769.99), and we have not compared it on this page.',
+            text: 'Used: our pick is the RTX 3060 12GB (median sold price $357, eBay US, checked 23 December 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). New: our pick is the RTX 5060 Ti 16GB for its 16 GB of VRAM, from $769.99 new at Micro Center on 1 January 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) and $830 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). These are editorial picks, not benchmark results. The new-card pick is made for CUDA: AMD’s RX 9060 XT 16GB was cheaper new on the same day (from $710, [vga.live](https://vga.live/gpus/arc-b580)), and we have not compared it on this page.',
           },
         },
         {
@@ -408,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'What is the best price-per-GB VRAM GPU for local LLMs in 2026?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'On sold listings (eBay US; RTX 3060: Can I Run Local; other cards: InsiderLLM used GPU buying guide): used RTX 3060 12GB $357 = about $30 per GB (232 sales, checked 23 December, Can I Run Local); used RX 7800 XT 16GB $485–560 = $30–35 per GB (218 listings, pulled 26 November); used RTX 3090 24GB $1,500–1,725 = $63–72 per GB (225 sales, 13–23 November). In a separate asking-price check on 7 November (GeekyInc), the used 3060 median ($400, about $33 per GB) was also below the used RX 6700 XT ($425, about $35 per GB). Do not mix sold and asking figures. On these data the used 3060 was the lowest per GB of the cards compared.',
+            text: 'The used RTX 3060 12GB, at about $30 per GB, was the lowest of the cards we compared. Sold prices on eBay US: RTX 3060 12GB $357 (232 sales, checked 23 December, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB about $645, or $40 per GB (34 sales in the 30 days to 31 December, before postage, [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB $1,700, or $71 per GB (199 sales, checked 23 December, Can I Run Local). In a separate asking-price check on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), the used 3060 ($400, about $33 per GB) was also below the used RX 6700 XT ($425, about $35 per GB). Do not mix sold and asking figures.',
           },
         },
         {
@@ -416,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Can I use an AMD RX 6700 or 6800 XT instead of NVIDIA for local LLMs?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes, but check first. The Ollama GPU docs list the RX 6800 XT for Linux with AMD ROCm; when we checked on 2026-11-28 they did not list the RX 6700 XT, and they describe Vulkan as additional AMD GPU support. Confirm that your tool works with your card before buying. In our view NVIDIA with CUDA is the simpler choice for budget builds.',
+            text: 'Yes, but check first. The Ollama GPU docs list the RX 6800 XT for Linux with AMD ROCm; when we checked on 2027-01-01 they did not list the RX 6700 XT, and they describe Vulkan as additional AMD GPU support. Confirm that your tool works with your card before buying. In our view NVIDIA with CUDA is the simpler choice for budget builds.',
           },
         },
         {
@@ -436,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.es/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB en Amazon.es' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB en Newegg' },
       { url: 'https://www.amazon.es/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB en Amazon.es' },
-      { url: 'https://www.amazon.es/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB en Amazon.es' },
+      { url: 'https://www.amazon.es/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB en Amazon.es' },
     ],
     freshness_tier: 'monthly',
     designSkin: 'hub',
@@ -449,9 +450,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-04-05',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**La mejor GPU económica para LLMs locales es una RTX 3060 12GB usada por unos $357: ejecuta Qwen3 14B a 31–35 tok/s y Qwen3 8B a 55–61 tok/s. Si compras nueva, elige la RTX 5060 Ti 16GB, desde unos $770.** Ordenamos por precio, VRAM y compatibilidad con CUDA. Las velocidades son mediciones de otros medios en Q4 con contexto de 4K ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); con más contexto va más lenta. Precio usado: mediana de 232 ventas en eBay EE. UU., consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Precio nuevo: en tienda física de Micro Center a 1 de enero de 2027; en línea desde unos $830 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)).',
-    nextStep: { text: '¿Ya tienes tu GPU? Ahora elige el software adecuado para ejecutar modelos en ella.', label: 'Mejores frontends de LLM local 2026 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: '¿Ya tienes tu GPU? Ahora elige el software adecuado para ejecutar modelos en ella.', label: 'Mejores frontends de LLM local →', href: '/local-llms/best-local-llm-frontends' },
     audience: 'Principiantes ejecutando su primer LLM local en hardware de consumo',
-    readTime: '7 min de lectura',
+    readTime: '14 min de lectura',
     educationalLevel: 'Beginner',
     primaryTerm: 'Budget GPU',
     toc: [
@@ -478,9 +479,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB** (usada): admite modelos 7B–8B en Q4/Q5 y la mayoría de los densos 13B–14B en Q4.',
           '**RTX 5060 Ti 16GB** (nueva): 4 GB más de VRAM que la 3060, con más margen para modelos 14B y contexto largo. Todos los precios revisados superan su PVP de $429.',
           '**Bases de precio distintas:** el dato de la 3060 son ventas cerradas; los demás, precios pedidos o de tienda. Cada uno está señalado.',
-          '**RTX 3060 6GB**: Limitada a modelos 3B (Phi-4 Mini, Llama 3.2 3B). Insuficiente para 7B.',
+          '**RTX 3060 6GB** (GPU de portátil): Limitada a modelos 3B (Phi-4 Mini, Llama 3.2 3B). Insuficiente para 7B.',
           '**Modelos para 12 GB, en nuestra opinión:** Qwen3 14B (~9 GB) para uso general, Qwen3 8B para código, DeepSeek-R1 7B para razonamiento.',
-          '**Descártalo si:** quieres 13B en Q8 (calcula 16 GB o más), o modelos de 70B o Llama 4 Scout (~55 GB; calcula 48–64 GB o más, con varias GPU o memoria unificada).',
+          '**Descártalo si:** quieres 13B en Q8 (calcula 16 GB o más), o modelos de 70B o Llama 4 Scout (~67 GB; calcula más de 67 GB, con varias GPU o memoria unificada).',
         ],
       },
       'rtx-3060-12gb': {
@@ -500,13 +501,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Modelo: 'DeepSeek-R1 7B', 'Tamaño': '7B', 'Cuantización': 'Q4_K_M', 'VRAM usada': '~7 GB', 'Ideal para': 'Razonamiento, matemáticas' },
           { Modelo: 'Gemma 4 E4B', 'Tamaño': 'E4B (multimodal)', 'Cuantización': 'Q4_K_M', 'VRAM usada': '~6.6 GB', 'Ideal para': 'Visión ligera, chat rápido' },
         ],
-        note: 'Las cifras de VRAM son aproximadas para Q4_K_M y crecen con el contexto. Mediciones publicadas en esta tarjeta en Q4, contexto de 4K: Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); no son pruebas nuestras. `ollama pull qwen3:14b`. Llama 4 Scout (MoE de 17B activos / 109B totales) necesita ~55 GB en Q4 y no cabe normalmente en 12 GB. gpt-oss:20b necesita 16 GB, así que queda justo fuera en una tarjeta de 12 GB.',
+        note: 'Las cifras de VRAM son aproximadas para Q4_K_M y crecen con el contexto. Mediciones publicadas en esta tarjeta en Q4, contexto de 4K: Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); no son pruebas nuestras. `ollama pull qwen3:14b`. Llama 4 Scout (MoE de 17B activos / 109B totales) necesita ~67 GB en Q4 y no cabe normalmente en 12 GB. gpt-oss:20b necesita 16 GB, así que queda justo fuera en una tarjeta de 12 GB.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: '¿Qué puedes ejecutar en RTX 3060 6GB?',
         content: [
-          '**La variante de 6GB está muy limitada.** Los modelos de unos 3B caben con holgura. Un 7B en Q4 queda muy justo en 6 GB: con un contexto más largo, una parte puede pasar a la RAM, lo que ralentiza la generación. Las cifras de VRAM son aproximadas.',
+          '**La variante de 6 GB, la RTX 3060 Laptop GPU, está muy limitada.** Los modelos de unos 3B caben con holgura. Un 7B en Q4 queda muy justo en 6 GB: con un contexto más largo, una parte puede pasar a la RAM, lo que ralentiza la generación. Las cifras de VRAM son aproximadas.',
         ],
         items: [
           '**Phi-4 Mini 3.8B (Q4):** ~3GB de VRAM. Modelo pequeño de uso general; bueno en matemáticas y lógica, en nuestra opinión.',
@@ -519,22 +520,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 vs otras GPUs económicas',
-        columns: ['GPU', 'VRAM', 'Venta EE. UU., usada', 'Anunciado, 7 nov.', 'Llama 2 7B tok/s', 'Veredicto'],
+        columns: ['GPU', 'VRAM', 'Venta EE. UU., usada', 'Precio pedido EE. UU.', 'Llama 2 7B tok/s', 'Veredicto'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'Venta EE. UU., usada': '$357', 'Anunciado, 7 nov.': '$400 usada, pedido', 'Llama 2 7B tok/s': '75.6', Veredicto: 'Nuestra elección usada' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'Venta EE. UU., usada': '—', 'Anunciado, 7 nov.': '$769.99 nueva, Amazon', 'Llama 2 7B tok/s': '90.9', Veredicto: 'Nuestra elección nueva' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'Venta EE. UU., usada': '—', 'Anunciado, 7 nov.': '$425 usada, pedido', 'Llama 2 7B tok/s': '—', Veredicto: 'AMD, aquí no más barata' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'Venta EE. UU., usada': '—', 'Anunciado, 7 nov.': '$517 usada / $579.97 nueva', 'Llama 2 7B tok/s': '63.9', Veredicto: 'Solo 8 GB' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'Venta EE. UU., usada': '—', 'Anunciado, 7 nov.': '$1,100 usada / $1,099 nueva', 'Llama 2 7B tok/s': '—', Veredicto: 'Más cara, misma VRAM' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'Venta EE. UU., usada': '$357', 'Precio pedido EE. UU.': '$400 usada, mediana (7 nov.)', 'Llama 2 7B tok/s': '75.6', Veredicto: 'Nuestra elección usada' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'Venta EE. UU., usada': '—', 'Precio pedido EE. UU.': '$769.99 nueva, tienda (1 ene.)', 'Llama 2 7B tok/s': '90.9', Veredicto: 'Nuestra elección nueva' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'Venta EE. UU., usada': '—', 'Precio pedido EE. UU.': '$425 usada, mediana (7 nov.)', 'Llama 2 7B tok/s': '—', Veredicto: 'AMD, aquí no más barata' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'Venta EE. UU., usada': '—', 'Precio pedido EE. UU.': '$400 usada / $500 nueva (dic.)', 'Llama 2 7B tok/s': '63.9', Veredicto: 'Solo 8 GB' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'Venta EE. UU., usada': '—', 'Precio pedido EE. UU.': '$699.99 usada / $724.99 nueva (dic.)', 'Llama 2 7B tok/s': '—', Veredicto: 'Más cara, misma VRAM' },
         ],
-        note: '**Precio de venta:** RTX 3060 12GB, mediana de $357 en 232 ventas de eBay EE. UU. con envío incluido, consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Precios anunciados:** una sola fuente y fecha, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre: usada = mediana pedida en anuncios de compra inmediata de eBay EE. UU.; nueva = anuncio más barato con stock en Amazon EE. UU. No compares directamente ventas y precios pedidos. Otras fuentes difieren: [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) listaba el 11 de octubre mínimos pedidos más bajos (4060 Ti 8GB $350 usada / $419.99 nueva; 4070 Super $620 usada / $699.99 nueva). **Velocidad:** [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, generación sin flash attention, enviada por miembros de la comunidad con distintas compilaciones; no son pruebas nuestras ni sirven para otros modelos. Fuentes de precios anunciados y del marcador consultadas el 2026-11-28. Los anuncios del 27–28 de noviembre: unos $800 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de noviembre) y $849.99 en Amazon EE. UU. según [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de noviembre). La elección de tarjeta nueva es editorial, por CUDA, y los datos de precio no son concluyentes: en la consulta de GeekyInc del 7 de noviembre, la AMD RX 9060 XT 16GB nueva era más barata ($659.99 frente a $769.99), y no la hemos comparado en esta página. Los precios en tu país pueden variar.',
+        note: '**Precio de venta:** RTX 3060 12GB, mediana de $357 en 232 ventas de eBay EE. UU. con envío incluido, consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Precios pedidos:** RTX 3060 y RX 6700 XT son medianas de anuncios de compra inmediata usados en eBay EE. UU. del 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); la RTX 5060 Ti es el precio nuevo más bajo en tienda el 1 de enero de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)); RTX 4060 Ti 8GB y RTX 4070 Super son los anuncios de reventa más bajos, usados y nuevos, del 10–11 de diciembre ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). No compares directamente ventas y precios pedidos. **Velocidad:** [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, generación sin flash attention, enviada por miembros de la comunidad con distintas compilaciones; no son pruebas nuestras ni sirven para otros modelos. Otros anuncios de la RTX 5060 Ti 16GB el 1 de enero de 2027: $830 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) y $1,037.80 por una tarjeta MSI en Amazon EE. UU. según [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti). La elección de tarjeta nueva es editorial, por CUDA: la AMD RX 9060 XT 16GB nueva era más barata el 1 de enero de 2027 (desde $710, [vga.live](https://vga.live/gpus/arc-b580)), y no la hemos comparado en esta página. Los precios en tu país pueden variar.',
       },
       'vram-7b': {
         title: '¿Cuánta VRAM necesitas para modelos 7B?',
         content: [
-          '**Los modelos 7B cuantizados a Q4 (4 bits) requieren 6-8GB de VRAM; Q5 (5 bits) requiere 7-9GB; Q8 (8 bits) requiere 8-10GB.**',
+          '**Los modelos 7B en Q4 (4 bits) son descargas de unos 4,4–4,7 GB, y Mistral 7B en Q8 ocupa 7,7 GB ([biblioteca de Ollama](https://ollama.com/library/mistral/tags)); deja además margen para el contexto.**',
           'En la práctica: **8GB es el mínimo absoluto** para una inferencia cómoda en modelos 7B a Q4 con margen para procesamiento por lotes.',
-          'Las tarjetas de 6GB (RTX 2060) funcionan técnicamente pero requieren una optimización agresiva y no dejan margen para lotes más grandes.',
+          'Las tarjetas de 6 GB quedan muy justas para modelos 7B en Q4 y dejan poco margen para el contexto.',
           'Si tienes menos de 8 GB de VRAM, aún puedes ejecutar LLMs locales eficazmente — **[consulta los modelos optimizados para hardware de 4–8 GB](/es/local-llms/fastest-local-llms-low-end-pcs)**.',
           'El costo de la GPU es un lado de la economía; el costo por token es el otro. La inferencia local elimina las tarifas de API por token, pero la longitud del prompt sigue afectando la latencia y el rendimiento. Para ver el panorama completo de costos — tokens, niveles de precios y estrategias de optimización — consulta [tokens, costos y límites: la economía del prompting con IA](https://www.promptquorum.com/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
         ],
@@ -544,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Mejores modelos por caso de uso en RTX 3060',
         content: [
           '**Elige tu modelo según lo que realmente necesitas, no según el número de parámetros.** Estas son las mejores opciones para cada caso de uso en RTX 3060 12GB:',
-          'El hardware económico ejecuta modelos más pequeños — pero un buen prompting cierra la brecha de calidad. La [guía de prompt engineering](https://www.promptquorum.com/es/prompt-engineering) cubre técnicas como chain-of-thought y salidas estructuradas que ayudan a los modelos pequeños a rendir por encima de su tamaño. Una carga de trabajo concreta que encaja en el nivel RTX 3060 12 GB es la revisión automatizada de pull requests — consulta [revisión de código con LLM local en CI/CD](/es/power-local-llm/local-llm-code-review-ci-cd) para ver el patrón de GitHub Actions que ejecuta Qwen3 8B contra PRs en exactamente este hardware.',
+          'El hardware económico ejecuta modelos más pequeños — pero un buen prompting cierra la brecha de calidad. La [guía de prompt engineering](https://www.promptquorum.com/es/prompt-engineering) cubre técnicas como chain-of-thought y salidas estructuradas que ayudan a los modelos pequeños a rendir por encima de su tamaño. Una carga de trabajo concreta que encaja en el nivel RTX 3060 12 GB es la revisión automatizada de pull requests — consulta [revisión de código con LLM local en CI/CD](/es/power-local-llm/local-llm-code-review-ci-cd) para ver el patrón de GitHub Actions.',
         ],
         items: [
           '**Chat / Preguntas y respuestas:** `ollama run qwen3:14b` — denso de 14B, ~9 GB VRAM, mejor calidad en 12 GB. Para una opción más ligera: `ollama run qwen3:8b` a ~7 GB.',
@@ -553,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Escritura / Creatividad:** `ollama run mistral:7b` — Buen seguimiento de instrucciones (según nuestra valoración). Salida limpia y estructurada. Ideal para borradores y reescrituras.',
           '**Visión / Imágenes:** `ollama run gemma4:12b` — Multimodal (acepta imágenes). Usa ~8 GB VRAM. Para una opción más ligera, `ollama run gemma4:e4b` a ~6.6 GB. Describe fotos, lee capturas de pantalla, analiza gráficos.',
           '**Privacidad / Sin conexión:** Cualquiera de los anteriores. La inferencia se ejecuta en local por defecto, así que tus prompts se quedan en tu equipo salvo que una herramienta que añadas los envíe fuera. No requiere internet después de descargar el modelo; revisa los ajustes de actualización y telemetría de tu runtime.',
-          '**Automatización del hogar / IA siempre activa:** `ollama run phi4-mini` — Phi-4 Mini (3,8B, ~3 GB VRAM) gestiona consultas de voz de Home Assistant en una mini PC sin GPU dedicada. Consulta [mejor hardware para IA en smart home →](/smart-home/best-hardware-for-local-smart-home).',
+          '**Automatización del hogar / IA siempre activa:** `ollama run phi4-mini` — Phi-4 Mini (3,8B, descarga de 2,5 GB) es lo bastante pequeño para probarlo con la [integración de Ollama](https://www.home-assistant.io/integrations/ollama/) de Home Assistant. Consulta [mejor hardware para IA en smart home →](/smart-home/best-hardware-for-local-smart-home).',
         ],
       },
       'used-vs-new': {
@@ -568,9 +569,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Errores comunes con GPUs económicas',
         items: [
           'Comprar una tarjeta de 4GB esperando una inferencia fluida de 7B — obtendrás errores de memoria constantemente.',
-          'Combinar una GPU de $300 con una fuente de alimentación de $30 — la caída de voltaje arruina la estabilidad. Una fuente de 650 W 80+ Gold es un punto de partida habitual para una GPU de $300; comprueba el consumo combinado de tus componentes y las indicaciones del fabricante de la tarjeta (no es un consejo de seguridad eléctrica).',
-          'Asumir que la RAM DDR5 y la CPU i9 aceleran la inferencia de LLMs; normalmente aportan poco en inferencia solo con GPU. El ancho de banda de la VRAM de la GPU es uno de los principales cuellos de botella para la velocidad de inferencia.',
-          'Suponer que Llama 4 Scout cabe en 12 GB. Scout es un MoE de 17B activos / 109B totales que necesita ~55 GB en Q4. En una RTX 3060 12GB usa modelos densos: Qwen3 14B (~9 GB), Qwen3 8B o Gemma 4 12B.',
+          'Saltarse la comprobación de la fuente. NVIDIA indica 170 W de consumo de la tarjeta y 550 W de potencia del sistema para la RTX 3060; comprueba el consumo combinado de tus componentes y las indicaciones del fabricante (no es un consejo de seguridad eléctrica).',
+          'Suponer que una RAM más rápida o una CPU de gama alta aceleran la inferencia; con el modelo entero en la VRAM suelen aportar poco, en nuestra opinión. El ancho de banda de la VRAM es uno de los principales cuellos de botella de la velocidad de inferencia.',
+          'Suponer que Llama 4 Scout cabe en 12 GB. Scout es un MoE de 17B activos / 109B totales que necesita ~67 GB en Q4. En una RTX 3060 12GB usa modelos densos: Qwen3 14B (~9 GB), Qwen3 8B o Gemma 4 12B.',
           'Comprar una tarjeta de 16 GB solo para modelos 13B. Una RTX 3060 de 12 GB ya ejecuta Qwen3 14B en Q4. Pasa a 16 GB solo si necesitas específicamente gpt-oss:20b (16 GB), modelos densos de 20B+ o más margen de contexto.',
         ],
       },
@@ -593,16 +594,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Debería comprar RTX 5060 Ti o RTX 4060 Ti para LLMs locales?',
-            a: 'Nueva elegimos la RTX 5060 Ti 16GB: tiene 8 GB más de VRAM que la RTX 4060 Ti de 8 GB. En el [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, envíos de la comunidad) la 5060 Ti generó 90.9 tok/s y la 4060 Ti 8GB 63.9; la 3060 12GB, más antigua, llegó a 75.6, por delante de la 4060 Ti 8GB. Los precios difieren: 5060 Ti 16GB nueva desde $829 pedidos ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de diciembre) o $769.99 en Amazon EE. UU. ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre). 4060 Ti 8GB: mínimos pedidos de $350 usada / $419.99 nueva ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) o mediana pedida de $517 usada / $579.97 nueva ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Los anuncios del 27–28 de noviembre: unos $800 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de noviembre) y $849.99 en Amazon EE. UU. según [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de noviembre).',
+            a: 'Nueva elegimos la RTX 5060 Ti 16GB: tiene 8 GB más de VRAM que la RTX 4060 Ti de 8 GB. En el [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, envíos de la comunidad) la 5060 Ti generó 90.9 tok/s y la 4060 Ti 8GB 63.9; la 3060 12GB, más antigua, llegó a 75.6, por delante de la 4060 Ti 8GB. La 5060 Ti 16GB partía de $769.99 nueva en Micro Center el 1 de enero de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), y de $830 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Para la 4060 Ti 8GB, los anuncios de reventa del 10–11 de diciembre partían de $400 usada y $500 nueva ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: '¿Puedo usar una AMD RX 7900 XT o RX 7900 XTX en su lugar?',
             a: 'Sí. La [documentación de GPU de Ollama](https://docs.ollama.com/gpu) incluye ambas tarjetas para Linux y Windows con AMD ROCm. Es una pila de software distinta de CUDA de NVIDIA, así que comprueba que cada herramienta que vayas a usar admite tu tarjeta. En nuestra opinión, RTX con CUDA es el comienzo más sencillo para principiantes.',
           },
-          { q: '¿12GB de VRAM es suficiente para modelos de 13B?', a: 'Por muy poco, a cuantización Q4. Q8 no cabe en 12 GB y Q5 deja poco margen para el contexto. Si quieres un 13B cómodo, apunta a 16GB.' },
+          { q: '¿12GB de VRAM es suficiente para modelos de 13B?', a: 'Sí en Q4 y Q5, no en Q8. Llama 2 13B, por ejemplo, ocupa 7,4 GB de descarga en Q4 y 9,2 GB en Q5, pero 14 GB en Q8 (biblioteca de Ollama). Q5 deja menos margen para el contexto; para 13B en Q8, apunta a 16GB.' },
           {
             q: '¿Cuántos vatios de fuente de alimentación debo comprar con una GPU de $300?',
-            a: 'Una fuente de 650 W 80+ Gold es un punto de partida habitual para una GPU de $300. Un sistema con una GPU de $300 + CPU + placa base suele mantenerse por debajo de unos 400W, pero comprueba el consumo combinado de tus propios componentes y deja margen para picos. Sigue las indicaciones del fabricante de la fuente y de la tarjeta; esto no es un consejo de seguridad eléctrica.',
+            a: 'Para una RTX 3060, NVIDIA indica 170 W de consumo de la tarjeta y 550 W de potencia del sistema, así que prevé una fuente de al menos 550 W. NVIDIA calcula esa cifra con un PC con Core i9-10900K, por lo que tu equipo puede diferir, y otras tarjetas piden otros valores. No es un consejo de seguridad eléctrica.',
           },
           {
             q: '¿Puedo ejecutar Ollama con una GPU económica de $300?',
@@ -610,15 +611,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo ejecutar Llama 4 Scout en una RTX 3060 12GB?',
-            a: 'Normalmente no. Llama 4 Scout es un MoE de 17B activos / 109B totales que necesita ~55 GB de VRAM en Q4, mucho más que una tarjeta de 12 GB. En la RTX 3060 12GB usa modelos densos: `ollama pull qwen3:14b`, Qwen3 8B o Gemma 4 12B.',
+            a: 'Normalmente no. Llama 4 Scout es un MoE de 17B activos / 109B totales que necesita ~67 GB de VRAM en Q4, mucho más que una tarjeta de 12 GB. En la RTX 3060 12GB usa modelos densos: `ollama pull qwen3:14b`, Qwen3 8B o Gemma 4 12B.',
           },
           {
             q: '¿Puedo usar una AMD RX 6700 o 6800 XT en lugar de NVIDIA para LLMs locales?',
-            a: 'Sí, pero compruébalo antes. La [documentación de GPU de Ollama](https://docs.ollama.com/gpu) incluye la RX 6800 XT para Linux con AMD ROCm; al consultarla el 2026-11-28 no incluía la RX 6700 XT, y describe Vulkan como soporte adicional para GPU AMD. Confirma antes de comprar que tu herramienta funciona con tu tarjeta. En nuestra opinión, NVIDIA con CUDA es la opción más sencilla para equipos económicos.',
+            a: 'Sí, pero compruébalo antes. La [documentación de GPU de Ollama](https://docs.ollama.com/gpu) incluye la RX 6800 XT para Linux con AMD ROCm; al consultarla el 2027-01-01 no incluía la RX 6700 XT, y describe Vulkan como soporte adicional para GPU AMD. Confirma antes de comprar que tu herramienta funciona con tu tarjeta. En nuestra opinión, NVIDIA con CUDA es la opción más sencilla para equipos económicos.',
           },
           {
             q: '¿Cómo pruebo una GPU usada en busca de defectos de VRAM antes de comprar?',
-            a: 'Haz las pruebas mientras todavía puedas devolver la tarjeta. Ejecuta la prueba de VRAM de OCCT (Windows) o la prueba de estrés de GPU gpu-burn (Linux, NVIDIA) y vigila las temperaturas con una herramienta de monitorización como HWiNFO64. Cargar un modelo grande en Ollama y comprobar si hay cierres o errores es otra verificación práctica. Superar estas pruebas no garantiza que la tarjeta no tenga fallos.',
+            a: 'Haz las pruebas mientras todavía puedas devolver la tarjeta. Ejecuta la prueba de VRAM de OCCT o la prueba de estrés de GPU gpu-burn (Linux, NVIDIA) y vigila las temperaturas con una herramienta de monitorización como nvidia-smi. Cargar un modelo grande en Ollama y comprobar si hay cierres o errores es otra verificación práctica. Superar estas pruebas no garantiza que la tarjeta no tenga fallos.',
           },
           {
             q: '¿Puedo actualizar mi GPU para ejecutar modelos más grandes más adelante?',
@@ -626,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la mejor GPU NVIDIA económica para inferencia de LLM local?',
-            a: 'Usada: elegimos la RTX 3060 12GB (mediana de venta $357, eBay EE. UU., consultado el 23 de diciembre de 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Nueva: elegimos la RTX 5060 Ti 16GB por sus 16 GB de VRAM; las fuentes dan $829 como pedido mínimo ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de diciembre) y $769.99 en Amazon EE. UU. ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre). Son elecciones editoriales, no resultados de benchmarks. Los anuncios del 27–28 de noviembre: unos $800 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de noviembre) y $849.99 en Amazon EE. UU. según [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de noviembre). La elección de tarjeta nueva es editorial, por CUDA, y los datos de precio no son concluyentes: en la consulta de GeekyInc del 7 de noviembre, la AMD RX 9060 XT 16GB nueva era más barata ($659.99 frente a $769.99), y no la hemos comparado en esta página.',
+            a: 'Usada: elegimos la RTX 3060 12GB (mediana de venta $357, eBay EE. UU., consultado el 23 de diciembre de 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Nueva: elegimos la RTX 5060 Ti 16GB por sus 16 GB de VRAM, desde $769.99 nueva en Micro Center el 1 de enero de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) y $830 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Son elecciones editoriales, no resultados de benchmarks. La nueva se elige por CUDA: la AMD RX 9060 XT 16GB nueva era más barata ese mismo día (desde $710, [vga.live](https://vga.live/gpus/arc-b580)), y no la hemos comparado en esta página.',
           },
           {
             q: '¿Cómo se compara la AMD 6800XT con la RTX 4070 para inferencia de IA?',
@@ -634,14 +635,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la GPU con mejor precio por GB de VRAM para LLMs locales en 2026?',
-            a: 'En ventas cerradas (eBay EE. UU.; RTX 3060: Can I Run Local; las demás: [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)): RTX 3060 12GB usada $357 = unos $30 por GB (232 ventas, consultadas el 23 de diciembre, Can I Run Local); RX 7800 XT 16GB usada $485–560 = $30–35 por GB (218 anuncios, consultados el 26 de noviembre); RTX 3090 24GB usada $1,500–1,725 = $63–72 por GB (225 ventas, 13–23 de noviembre). En una revisión aparte de precios pedidos del 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), la mediana de la 3060 usada ($400, unos $33 por GB) también quedó por debajo de la RX 6700 XT ($425, unos $35 por GB). No mezcles ventas y precios pedidos. Con estos datos, la 3060 usada fue la de menor precio por GB entre las comparadas.',
+            a: 'La RTX 3060 12GB usada, con unos $30 por GB, fue la más barata por GB entre las comparadas. Ventas en eBay EE. UU.: RTX 3060 12GB $357 (232 ventas, consultadas el 23 de diciembre, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB unos $645, es decir $40 por GB (34 ventas en los 30 días hasta el 31 de diciembre, sin envío, [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB $1,700, es decir $71 por GB (199 ventas, 23 de diciembre, Can I Run Local). En una revisión aparte de precios pedidos del 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), la 3060 usada ($400, unos $33 por GB) también quedó por debajo de la RX 6700 XT usada ($425, unos $35 por GB). No mezcles ventas y precios pedidos.',
           },
         ],
       },
       relatedReading: {
         title: 'Lectura relacionada',
         items: [
-          '[Mini PCs AMD Ryzen AI Max+ (2026)](/es/local-llms/best-amd-mini-pc-local-llm)',
+          '[Mini PCs AMD Ryzen AI Max+](/es/local-llms/best-amd-mini-pc-local-llm)',
           '[¿Cuánta VRAM para LLMs locales?](/es/local-llms/how-much-vram-local-llm)',
           '[RTX 5090 vs RTX 4090](/es/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[GPUs usadas para LLMs locales](/es/local-llms/used-gpus-for-local-llms)',
@@ -649,11 +650,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Calculadora de VRAM](/es/local-llms/vram-calculator-local-llm)',
           '[Laptop vs Desktop para LLMs locales](/es/local-llms/laptop-vs-desktop-local-llm) — Comparación completa de plataformas: GPU de escritorio vs MacBook para LLMs locales.',
           '[Prompt Engineering para LLMs locales](/es/local-llms/prompt-engineering-for-local-models) — Optimiza prompts para modelos que se ejecutan en hardware económico.',
-          '[Prompting Chain-of-Thought](/es/prompt-engineering/chain-of-thought-prompting) — Mejora significativamente la calidad de salida de DeepSeek-R1.',
+          '[Prompting Chain-of-Thought](/es/prompt-engineering/chain-of-thought-prompting)',
           '[Mac Mini M5 como servidor de IA local](/es/local-llms/mac-mini-m5-local-ai-server)',
           '[Apple Silicon M5 para LLMs locales](/es/local-llms/apple-silicon-m5-local-llm) — Guía completa de M5 Pro/Max: benchmarks, configuraciones de Mac, niveles de memoria y qué Mac comprar para inferencia local.',
           '[Apple Silicon vs GPU NVIDIA para LLMs locales](/es/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Comparación completa de costo y rendimiento: cuándo un Mac supera a una GPU económica.',
-          '[Mejores modelos para Apple Silicon 2026](/es/local-llms/best-models-apple-silicon) — Recomendaciones de modelos para niveles de memoria unificada de 16GB–128GB.',
+          '[Mejores modelos para Apple Silicon](/es/local-llms/best-models-apple-silicon) — Recomendaciones de modelos para niveles de memoria unificada de 16GB–128GB.',
           'Para precios de GPU en Japón, minoristas de Akihabara y opciones del mercado de segunda mano en Mercari y Yahoo Auctions, consulta nuestra <a href="/es/prompt-bites/best-gpu-local-llm-japan-price" class="text-primary hover:underline">guía de las mejores GPUs para LLMs locales en Japón</a>.',
           'Para precios de GPU en los Emiratos Árabes Unidos y el Golfo, minoristas como Sharaf DG, noon.com y Amazon.ae, además del mercado de segunda mano en dubizzle, consulta nuestra <a href="/es/prompt-bites/best-gpu-local-llm-uae-price" class="text-primary hover:underline">guía de la GPU con mejor relación calidad-precio para LLMs locales en los EAU</a>.',
         ],
@@ -665,9 +666,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — ventas cerradas en eBay EE. UU.: RX 7800 XT (consultado el 26 de noviembre), RTX 3090 (13–23 de noviembre)',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — 7 de noviembre de 2026: mediana pedida en eBay EE. UU. y precios nuevos en Amazon EE. UU.',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — precios pedidos mínimos en EE. UU., solo NVIDIA (datos del 11 de octubre de 2026)',
+          '[guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — ventas cerradas de RX 7800 XT usadas (30 días hasta el 31 de diciembre)',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — medianas pedidas de usadas en eBay EE. UU. del 7 de noviembre de 2026',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — precios pedidos mínimos en EE. UU., solo NVIDIA (datos del 10–11 de diciembre de 2026)',
           '[marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) — resultados de Llama 2 7B Q4_0 enviados por la comunidad',
           'Meta AI. (2025). "Llama 4 Model Card." — Arquitectura MoE de Scout, requisitos de VRAM ([GitHub](https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md))',
           'Qwen Team. (2025). "Qwen3 Technical Report." — Especificaciones de Qwen3 8B ([arXiv:2505.09388](https://arxiv.org/abs/2505.09388))',
@@ -715,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Debería comprar RTX 5060 Ti o RTX 4060 Ti para LLMs locales?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nueva elegimos la RTX 5060 Ti 16GB: tiene 8 GB más de VRAM que la RTX 4060 Ti de 8 GB. En el marcador CUDA de llama.cpp (Llama 2 7B Q4_0, envíos de la comunidad) la 5060 Ti generó 90.9 tok/s y la 4060 Ti 8GB 63.9; la 3060 12GB, más antigua, llegó a 75.6, por delante de la 4060 Ti 8GB. Los precios difieren: 5060 Ti 16GB nueva desde $829 pedidos (Tom’s Hardware, 21 de diciembre) o $769.99 en Amazon EE. UU. (GeekyInc, 7 de noviembre). 4060 Ti 8GB: mínimos pedidos de $350 usada / $419.99 nueva (BuySellRAM) o mediana pedida de $517 usada / $579.97 nueva (GeekyInc). Los anuncios del 27–28 de noviembre: unos $800 en gpuprix (28 de noviembre) y $849.99 en Amazon EE. UU. según BasketPrice (27 de noviembre).',
+            text: 'Nueva elegimos la RTX 5060 Ti 16GB: tiene 8 GB más de VRAM que la RTX 4060 Ti de 8 GB. En el [marcador CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, envíos de la comunidad) la 5060 Ti generó 90.9 tok/s y la 4060 Ti 8GB 63.9; la 3060 12GB, más antigua, llegó a 75.6, por delante de la 4060 Ti 8GB. La 5060 Ti 16GB partía de $769.99 nueva en Micro Center el 1 de enero de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), y de $830 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Para la 4060 Ti 8GB, los anuncios de reventa del 10–11 de diciembre partían de $400 usada y $500 nueva ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -729,14 +730,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '¿12GB de VRAM es suficiente para modelos de 13B?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Por muy poco, a cuantización Q4. Q8 no cabe en 12 GB y Q5 deja poco margen para el contexto. Si quieres un 13B cómodo, apunta a 16GB.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Sí en Q4 y Q5, no en Q8. Llama 2 13B, por ejemplo, ocupa 7,4 GB de descarga en Q4 y 9,2 GB en Q5, pero 14 GB en Q8 (biblioteca de Ollama). Q5 deja menos margen para el contexto; para 13B en Q8, apunta a 16GB.' },
         },
         {
           '@type': 'Question',
           name: '¿Cuántos vatios de fuente de alimentación debo comprar con una GPU de $300?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Una fuente de 650 W 80+ Gold es un punto de partida habitual para una GPU de $300. Un sistema con una GPU de $300 + CPU + placa base suele mantenerse por debajo de unos 400W, pero comprueba el consumo combinado de tus propios componentes y deja margen para picos. Sigue las indicaciones del fabricante de la fuente y de la tarjeta; esto no es un consejo de seguridad eléctrica.',
+            text: 'Para una RTX 3060, NVIDIA indica 170 W de consumo de la tarjeta y 550 W de potencia del sistema, así que prevé una fuente de al menos 550 W. NVIDIA calcula esa cifra con un PC con Core i9-10900K, por lo que tu equipo puede diferir, y otras tarjetas piden otros valores. No es un consejo de seguridad eléctrica.',
           },
         },
         {
@@ -752,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Puedo ejecutar Llama 4 Scout en una RTX 3060 12GB?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Normalmente no. Llama 4 Scout es un MoE de 17B activos / 109B totales que necesita ~55 GB de VRAM en Q4, mucho más que una tarjeta de 12 GB. En la RTX 3060 12GB usa modelos densos: ollama pull qwen3:14b, Qwen3 8B o Gemma 4 12B.',
+            text: 'Normalmente no. Llama 4 Scout es un MoE de 17B activos / 109B totales que necesita ~67 GB de VRAM en Q4, mucho más que una tarjeta de 12 GB. En la RTX 3060 12GB usa modelos densos: ollama pull qwen3:14b, Qwen3 8B o Gemma 4 12B.',
           },
         },
         {
@@ -760,7 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Puedo usar una AMD RX 6700 o 6800 XT en lugar de NVIDIA para LLMs locales?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sí, pero compruébalo antes. La documentación de GPU de Ollama incluye la RX 6800 XT para Linux con AMD ROCm; al consultarla el 2026-11-28 no incluía la RX 6700 XT, y describe Vulkan como soporte adicional para GPU AMD. Confirma antes de comprar que tu herramienta funciona con tu tarjeta. En nuestra opinión, NVIDIA con CUDA es la opción más sencilla para equipos económicos.',
+            text: 'Sí, pero compruébalo antes. La documentación de GPU de Ollama incluye la RX 6800 XT para Linux con AMD ROCm; al consultarla el 2027-01-01 no incluía la RX 6700 XT, y describe Vulkan como soporte adicional para GPU AMD. Confirma antes de comprar que tu herramienta funciona con tu tarjeta. En nuestra opinión, NVIDIA con CUDA es la opción más sencilla para equipos económicos.',
           },
         },
         {
@@ -768,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Cómo pruebo una GPU usada en busca de defectos de VRAM antes de comprar?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Haz las pruebas mientras todavía puedas devolver la tarjeta. Ejecuta la prueba de VRAM de OCCT (Windows) o la prueba de estrés de GPU gpu-burn (Linux, NVIDIA) y vigila las temperaturas con una herramienta de monitorización como HWiNFO64. Cargar un modelo grande en Ollama y comprobar si hay cierres o errores es otra verificación práctica. Superar estas pruebas no garantiza que la tarjeta no tenga fallos.',
+            text: 'Haz las pruebas mientras todavía puedas devolver la tarjeta. Ejecuta la prueba de VRAM de OCCT o la prueba de estrés de GPU gpu-burn (Linux, NVIDIA) y vigila las temperaturas con una herramienta de monitorización como nvidia-smi. Cargar un modelo grande en Ollama y comprobar si hay cierres o errores es otra verificación práctica. Superar estas pruebas no garantiza que la tarjeta no tenga fallos.',
           },
         },
         {
@@ -784,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Cuál es la mejor GPU NVIDIA económica para inferencia de LLM local?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Usada: elegimos la RTX 3060 12GB (mediana de venta $357, eBay EE. UU., consultado el 23 de diciembre de 2026, Can I Run Local). Nueva: elegimos la RTX 5060 Ti 16GB por sus 16 GB de VRAM; las fuentes dan $829 como pedido mínimo (Tom’s Hardware, 21 de diciembre) y $769.99 en Amazon EE. UU. (GeekyInc, 7 de noviembre). Son elecciones editoriales, no resultados de benchmarks. Los anuncios del 27–28 de noviembre: unos $800 en gpuprix (28 de noviembre) y $849.99 en Amazon EE. UU. según BasketPrice (27 de noviembre). La elección de tarjeta nueva es editorial, por CUDA, y los datos de precio no son concluyentes: en la consulta de GeekyInc del 7 de noviembre, la AMD RX 9060 XT 16GB nueva era más barata ($659.99 frente a $769.99), y no la hemos comparado en esta página.',
+            text: 'Usada: elegimos la RTX 3060 12GB (mediana de venta $357, eBay EE. UU., consultado el 23 de diciembre de 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Nueva: elegimos la RTX 5060 Ti 16GB por sus 16 GB de VRAM, desde $769.99 nueva en Micro Center el 1 de enero de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) y $830 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Son elecciones editoriales, no resultados de benchmarks. La nueva se elige por CUDA: la AMD RX 9060 XT 16GB nueva era más barata ese mismo día (desde $710, [vga.live](https://vga.live/gpus/arc-b580)), y no la hemos comparado en esta página.',
           },
         },
         {
@@ -800,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Cuál es la GPU con mejor precio por GB de VRAM para LLMs locales en 2026?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'En ventas cerradas (eBay EE. UU.; RTX 3060: Can I Run Local; las demás: guía de GPU usadas de InsiderLLM): RTX 3060 12GB usada $357 = unos $30 por GB (232 ventas, consultadas el 23 de diciembre, Can I Run Local); RX 7800 XT 16GB usada $485–560 = $30–35 por GB (218 anuncios, consultados el 26 de noviembre); RTX 3090 24GB usada $1,500–1,725 = $63–72 por GB (225 ventas, 13–23 de noviembre). En una revisión aparte de precios pedidos del 7 de noviembre (GeekyInc), la mediana de la 3060 usada ($400, unos $33 por GB) también quedó por debajo de la RX 6700 XT ($425, unos $35 por GB). No mezcles ventas y precios pedidos. Con estos datos, la 3060 usada fue la de menor precio por GB entre las comparadas.',
+            text: 'La RTX 3060 12GB usada, con unos $30 por GB, fue la más barata por GB entre las comparadas. Ventas en eBay EE. UU.: RTX 3060 12GB $357 (232 ventas, consultadas el 23 de diciembre, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB unos $645, es decir $40 por GB (34 ventas en los 30 días hasta el 31 de diciembre, sin envío, [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB $1,700, es decir $71 por GB (199 ventas, 23 de diciembre, Can I Run Local). En una revisión aparte de precios pedidos del 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), la 3060 usada ($400, unos $33 por GB) también quedó por debajo de la RX 6700 XT usada ($425, unos $35 por GB). No mezcles ventas y precios pedidos.',
           },
         },
       ],
@@ -812,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.ae/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB على Amazon.ae' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB على Newegg' },
       { url: 'https://www.amazon.ae/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB على Amazon.ae' },
-      { url: 'https://www.amazon.ae/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB على Amazon.ae' },
+      { url: 'https://www.amazon.ae/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB على Amazon.ae' },
     ],
     freshness_tier: 'monthly',
     designSkin: 'hub',
@@ -825,9 +826,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-04-05',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**أفضل GPU اقتصادية للنماذج المحلية هي RTX 3060 12GB مستعملة بنحو $357: تشغّل Qwen3 14B بسرعة 31–35 tok/s وQwen3 8B بسرعة 55–61 tok/s. ولمن يشتري جديدة: RTX 5060 Ti 16GB بدءاً من نحو $770.** نرتّب حسب السعر وVRAM ودعم CUDA. السرعات قياسات ناشرين آخرين بتكميم Q4 وسياق 4K ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/))، والسياق الأطول أبطأ. سعر المستعملة: وسيط 232 عملية بيع على eBay الأمريكي، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). سعر الجديدة: داخل متاجر Micro Center في 1 يناير 2027، وعبر الإنترنت من نحو $830 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)).',
-    nextStep: { text: 'هل لديك GPU بالفعل؟ الآن اختر البرنامج المناسب لتشغيل النماذج عليها.', label: 'أفضل واجهات LLM المحلية 2026 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: 'هل لديك GPU بالفعل؟ الآن اختر البرنامج المناسب لتشغيل النماذج عليها.', label: 'أفضل واجهات LLM المحلية →', href: '/local-llms/best-local-llm-frontends' },
     audience: 'المبتدئون الذين يشغّلون أول نموذج LLM محلي لهم على عتاد استهلاكي',
-    readTime: '7 دقائق للقراءة',
+    readTime: '14 دقائق للقراءة',
     educationalLevel: 'Beginner',
     primaryTerm: 'Budget GPU',
     toc: [
@@ -851,9 +852,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB** (مستعملة): تتسع لنماذج 7B–8B بتكميم Q4/Q5 ولمعظم الكثيفة 13B–14B بتكميم Q4.',
           '**RTX 5060 Ti 16GB** (جديدة): ذاكرة أكبر من 3060 بمقدار 4 GB، فتمنح مساحة أكبر لنماذج 14B وسياقاً أطول. وكل الأسعار التي تحققنا منها فوق سعرها المُعلن $429.',
           '**أسس أسعار مختلفة:** رقم 3060 من مبيعات مكتملة، والبقية أسعار طلب أو تجزئة، وكلها موضحة.',
-          '**RTX 3060 6GB**: محدودة بنماذج 3B (Phi-4 Mini، Llama 3.2 3B). غير كافية لـ 7B.',
+          '**RTX 3060 6GB** (GPU للحواسيب المحمولة): محدودة بنماذج 3B (Phi-4 Mini، Llama 3.2 3B). غير كافية لـ 7B.',
           '**نماذج لـ 12 GB في رأينا:** Qwen3 14B (~9 GB) للاستخدام العام، وQwen3 8B للبرمجة، وDeepSeek-R1 7B للاستدلال.',
-          '**تجاهلها إذا:** أردت 13B بصيغة Q8 (خطّط لـ16 GB أو أكثر)، أو نماذج 70B أو Llama 4 Scout (نحو 55 GB؛ خطّط لـ48–64 GB أو أكثر، عبر عدة معالجات رسومية أو ذاكرة موحدة).',
+          '**تجاهلها إذا:** أردت 13B بصيغة Q8 (خطّط لـ16 GB أو أكثر)، أو نماذج 70B أو Llama 4 Scout (نحو 67 GB؛ خطّط لأكثر من 67 GB، عبر عدة معالجات رسومية أو ذاكرة موحدة).',
         ],
       },
       'rtx-3060-12gb': {
@@ -873,13 +874,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'النموذج': 'DeepSeek-R1 7B', 'الحجم': '7B', 'التكميم': 'Q4_K_M', 'VRAM المستخدمة': '~7 GB', 'مثالي لـ': 'الاستدلال، الرياضيات' },
           { 'النموذج': 'Gemma 4 E4B', 'الحجم': 'E4B (متعدد الوسائط)', 'التكميم': 'Q4_K_M', 'VRAM المستخدمة': '~6.6 GB', 'مثالي لـ': 'رؤية خفيفة، محادثة سريعة' },
         ],
-        note: 'أرقام VRAM تقريبية لتكميم Q4_K_M وتزيد مع طول السياق. قياسات منشورة على هذه البطاقة بتكميم Q4 وسياق 4K: Qwen3 14B بسرعة 31–35 tok/s وQwen3 8B بسرعة 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/))، وليست اختباراتنا. `ollama pull qwen3:14b`. يحتاج Llama 4 Scout (MoE بـ 17B نشطة / 109B إجمالية) نحو 55 GB بتكميم Q4 ولا يتسع عادةً في 12 GB. ويحتاج gpt-oss:20b إلى 16 GB، أي أكثر قليلاً من بطاقة 12 GB.',
+        note: 'أرقام VRAM تقريبية لتكميم Q4_K_M وتزيد مع طول السياق. قياسات منشورة على هذه البطاقة بتكميم Q4 وسياق 4K: Qwen3 14B بسرعة 31–35 tok/s وQwen3 8B بسرعة 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/))، وليست اختباراتنا. `ollama pull qwen3:14b`. يحتاج Llama 4 Scout (MoE بـ 17B نشطة / 109B إجمالية) نحو 67 GB بتكميم Q4 ولا يتسع عادةً في 12 GB. ويحتاج gpt-oss:20b إلى 16 GB، أي أكثر قليلاً من بطاقة 12 GB.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'ماذا يمكنك تشغيله على RTX 3060 6GB؟',
         content: [
-          '**نسخة 6GB محدودة جداً.** تتسع فيها نماذج بنحو 3B بارتياح. أما نموذج 7B بتكميم Q4 فيتسع بالكاد في 6 GB: ومع سياق أطول قد ينتقل جزء منه إلى ذاكرة النظام فيتباطأ التوليد. أرقام VRAM تقريبية.',
+          '**إصدار 6 GB، وهو RTX 3060 للحواسيب المحمولة، محدود جداً.** تتسع فيها نماذج بنحو 3B بارتياح. أما نموذج 7B بتكميم Q4 فيتسع بالكاد في 6 GB: ومع سياق أطول قد ينتقل جزء منه إلى ذاكرة النظام فيتباطأ التوليد. أرقام VRAM تقريبية.',
         ],
         items: [
           '**Phi-4 Mini 3.8B (Q4):** نحو 3GB من VRAM. نموذج صغير عام، جيد في الرياضيات والمنطق في رأينا.',
@@ -892,22 +893,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 مقابل بطاقات GPU اقتصادية أخرى',
-        columns: ['GPU', 'VRAM', 'بيع أمريكي، مستعملة', 'معروض، 7 نوفمبر', 'Llama 2 7B tok/s', 'الحكم'],
+        columns: ['GPU', 'VRAM', 'بيع أمريكي، مستعملة', 'السعر المطلوب (أمريكا)', 'Llama 2 7B tok/s', 'الحكم'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'بيع أمريكي، مستعملة': '$357', 'معروض، 7 نوفمبر': '$400 مستعملة، طلب', 'Llama 2 7B tok/s': '75.6', 'الحكم': 'اختيارنا للمستعملة' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'بيع أمريكي، مستعملة': '—', 'معروض، 7 نوفمبر': '$769.99 جديدة، Amazon', 'Llama 2 7B tok/s': '90.9', 'الحكم': 'اختيارنا للجديدة' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'بيع أمريكي، مستعملة': '—', 'معروض، 7 نوفمبر': '$425 مستعملة، طلب', 'Llama 2 7B tok/s': '—', 'الحكم': 'AMD، ليست أرخص هنا' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'بيع أمريكي، مستعملة': '—', 'معروض، 7 نوفمبر': '$517 مستعملة / $579.97 جديدة', 'Llama 2 7B tok/s': '63.9', 'الحكم': '8 GB فقط' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'بيع أمريكي، مستعملة': '—', 'معروض، 7 نوفمبر': '$1,100 مستعملة / $1,099 جديدة', 'Llama 2 7B tok/s': '—', 'الحكم': 'أغلى بالذاكرة نفسها' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'بيع أمريكي، مستعملة': '$357', 'السعر المطلوب (أمريكا)': '$400 مستعملة، وسيط (7 نوفمبر)', 'Llama 2 7B tok/s': '75.6', 'الحكم': 'اختيارنا للمستعملة' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'بيع أمريكي، مستعملة': '—', 'السعر المطلوب (أمريكا)': '$769.99 جديدة، متجر (1 يناير)', 'Llama 2 7B tok/s': '90.9', 'الحكم': 'اختيارنا للجديدة' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'بيع أمريكي، مستعملة': '—', 'السعر المطلوب (أمريكا)': '$425 مستعملة، وسيط (7 نوفمبر)', 'Llama 2 7B tok/s': '—', 'الحكم': 'AMD، ليست أرخص هنا' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'بيع أمريكي، مستعملة': '—', 'السعر المطلوب (أمريكا)': '$400 مستعملة / $500 جديدة (ديسمبر)', 'Llama 2 7B tok/s': '63.9', 'الحكم': '8 GB فقط' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'بيع أمريكي، مستعملة': '—', 'السعر المطلوب (أمريكا)': '$699.99 مستعملة / $724.99 جديدة (ديسمبر)', 'Llama 2 7B tok/s': '—', 'الحكم': 'أغلى بالذاكرة نفسها' },
         ],
-        note: '**سعر البيع:** وسيط RTX 3060 12GB هو $357 من 232 عملية بيع على eBay الأمريكي شاملة الشحن، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **الأسعار المعروضة:** من مصدر وتاريخ واحد، [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)، 7 نوفمبر: المستعملة = وسيط سعر الطلب لإعلانات الشراء الفوري على eBay الأمريكي، والجديدة = أرخص عرض متوفر على Amazon الأمريكي. لا تقارن المبيعات بأسعار الطلب مباشرة. وتختلف مصادر أخرى: أدرجت [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) في 11 أكتوبر حدود طلب دنيا أقل (4060 Ti 8GB $350 مستعملة / $419.99 جديدة؛ 4070 Super $620 مستعملة / $699.99 جديدة). **السرعة:** [لوحة CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)، Llama 2 7B Q4_0، توليد دون flash attention، أرسلها أفراد من المجتمع بإصدارات مختلفة؛ ليست اختباراتنا ولا تنطبق على نماذج أخرى. تاريخ الاطلاع على مصادر الأسعار المعروضة ولوحة السرعة: 2026-11-28. الأسعار بالدولار الأمريكي وقد تختلف في بلدك. وكانت عروض 27–28 نوفمبر: نحو $800 في [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 نوفمبر). اختيار البطاقة الجديدة تحريري بسبب CUDA، وأدلة السعر غير حاسمة: ففي رصد GeekyInc يوم 7 نوفمبر كانت AMD RX 9060 XT 16GB الجديدة أرخص ($659.99 مقابل $769.99)، ولم نقارنها في هذه الصفحة.',
+        note: '**سعر البيع:** وسيط RTX 3060 12GB هو $357 من 232 عملية بيع على eBay الأمريكي شاملة الشحن، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **الأسعار المطلوبة:** RTX 3060 وRX 6700 XT وسيط أسعار الشراء الفوري للمستعمل على eBay الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))؛ وRTX 5060 Ti أدنى سعر جديد في المتاجر في 1 يناير 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb))؛ وRTX 4060 Ti 8GB وRTX 4070 Super أدنى عروض إعادة البيع للمستعمل والجديد في 10–11 ديسمبر ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). لا تقارن أسعار البيع بالأسعار المطلوبة مباشرة. **السرعة:** [لوحة CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)، Llama 2 7B Q4_0، توليد بلا flash attention، أرسلها أعضاء المجتمع بإصدارات مختلفة؛ ليست اختباراتنا ولا تنطبق على نماذج أخرى. عروض أخرى لـRTX 5060 Ti 16GB في 1 يناير 2027: $830 على [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) و$1,037.80 لبطاقة MSI على Amazon الأمريكي وفق [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti). اختيار البطاقة الجديدة قرار تحريري بسبب CUDA: كانت AMD RX 9060 XT 16GB الجديدة أرخص في 1 يناير 2027 (من $710، [vga.live](https://vga.live/gpus/arc-b580))، ولم نقارنها في هذه الصفحة.',
       },
       'vram-7b': {
         title: 'كم تحتاج من VRAM لنماذج 7B؟',
         content: [
-          '**تتطلب نماذج 7B المكمَّمة إلى Q4 (4 بت) 6-8GB من VRAM؛ وتتطلب Q5 (5 بت) 7-9GB؛ وتتطلب Q8 (8 بت) 8-10GB.**',
+          '**نماذج 7B بصيغة Q4 (4 بت) تنزيلاتها نحو 4.4–4.7 GB، وMistral 7B بصيغة Q8 حجمه 7.7 GB ([مكتبة Ollama](https://ollama.com/library/mistral/tags))؛ وأضف هامشاً للسياق.**',
           'عملياً: **8GB هو الحد الأدنى المطلق** لاستدلال مريح على نماذج 7B بصيغة Q4 مع هامش للمعالجة الدفعية.',
-          'تعمل بطاقات 6GB (RTX 2060) تقنياً لكنها تتطلب تحسيناً عنيفاً ولا تترك هامشاً لدفعات أكبر.',
+          'بطاقات 6 GB ضيقة على نماذج 7B بصيغة Q4 ولا تترك للسياق إلا هامشاً صغيراً.',
           'إذا كان لديك أقل من 8 GB من VRAM، لا يزال بإمكانك تشغيل نماذج LLM المحلية بفعالية — **[راجع النماذج المحسّنة للعتاد بسعة 4–8 GB](/ar/local-llms/fastest-local-llms-low-end-pcs)**.',
           'تكلفة GPU جانب من الاقتصاد؛ والتكلفة لكل رمز هي الجانب الآخر. يلغي الاستدلال المحلي رسوم API لكل رمز، لكن طول الموجّه لا يزال يؤثر على زمن الاستجابة والإنتاجية. لرؤية الصورة الكاملة للتكاليف — الرموز ومستويات الأسعار واستراتيجيات التحسين — راجع [الرموز والتكاليف والحدود: اقتصاديات الموجّهات بالذكاء الاصطناعي](https://www.promptquorum.com/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
         ],
@@ -917,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أفضل النماذج حسب حالة الاستخدام على RTX 3060',
         content: [
           '**اختر نموذجك بناءً على ما تحتاجه فعلاً، وليس على عدد المعاملات.** إليك أفضل الخيارات لكل حالة استخدام على RTX 3060 12GB:',
-          'يشغّل العتاد الاقتصادي نماذج أصغر — لكن الموجّهات الجيدة تسد فجوة الجودة. يغطي [دليل هندسة الموجّهات](https://www.promptquorum.com/ar/prompt-engineering) تقنيات مثل سلسلة التفكير والمخرجات المنظمة التي تساعد النماذج الصغيرة على الأداء فوق حجمها. حمل عمل ملموس يلائم مستوى RTX 3060 12 GB هو المراجعة الآلية لطلبات السحب — راجع [مراجعة الكود بـ LLM محلي في CI/CD](/ar/power-local-llm/local-llm-code-review-ci-cd) لرؤية نمط GitHub Actions الذي يشغّل Qwen3 8B على طلبات السحب على هذا العتاد بالضبط.',
+          'يشغّل العتاد الاقتصادي نماذج أصغر — لكن الموجّهات الجيدة تسد فجوة الجودة. يغطي [دليل هندسة الموجّهات](https://www.promptquorum.com/ar/prompt-engineering) تقنيات مثل سلسلة التفكير والمخرجات المنظمة التي تساعد النماذج الصغيرة على الأداء فوق حجمها. حمل عمل ملموس يلائم مستوى RTX 3060 12 GB هو المراجعة الآلية لطلبات السحب — راجع [مراجعة الكود بـ LLM محلي في CI/CD](/ar/power-local-llm/local-llm-code-review-ci-cd) لرؤية نمط GitHub Actions.',
         ],
         items: [
           '**المحادثة / الأسئلة والأجوبة:** `ollama run qwen3:14b` — كثيف 14B، ~9 GB VRAM، أفضل جودة على 12 GB. لخيار أخف: `ollama run qwen3:8b` بـ ~7 GB.',
@@ -926,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الكتابة / الإبداع:** `ollama run mistral:7b` — اتباع جيد للتعليمات (في تقييمنا). مخرجات نظيفة ومنظمة. مثالي للمسودات وإعادة الصياغة.',
           '**الرؤية / الصور:** `ollama run gemma4:12b` — متعدد الوسائط (يقبل الصور). يستخدم ~8 GB VRAM. لخيار أخف، `ollama run gemma4:e4b` بـ ~6.6 GB. يصف الصور ويقرأ لقطات الشاشة ويحلل المخططات.',
           '**الخصوصية / دون اتصال:** أي مما سبق. يعمل الاستدلال محلياً افتراضياً، فتبقى مطالباتك على جهازك ما لم ترسلها أداة تضيفها. لا يتطلب إنترنت بعد تنزيل النموذج؛ راجع إعدادات التحديث والقياس عن بُعد في بيئة التشغيل.',
-          '**أتمتة المنزل / ذكاء اصطناعي دائم التشغيل:** `ollama run phi4-mini` — يتعامل Phi-4 Mini (3.8B، ~3 GB VRAM) مع استعلامات Home Assistant الصوتية على حاسوب مصغر دون GPU مخصصة. راجع [أفضل عتاد للذكاء الاصطناعي في المنزل الذكي →](/smart-home/best-hardware-for-local-smart-home).',
+          '**أتمتة المنزل / ذكاء اصطناعي دائم التشغيل:** `ollama run phi4-mini` — نموذج Phi-4 Mini ‏(3.8B، تنزيل بحجم 2.5 GB) صغير بما يكفي لتجربته مع [تكامل Ollama](https://www.home-assistant.io/integrations/ollama/) في Home Assistant. راجع [أفضل عتاد للذكاء الاصطناعي في المنزل الذكي →](/smart-home/best-hardware-for-local-smart-home).',
         ],
       },
       'used-vs-new': {
@@ -941,9 +942,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أخطاء شائعة مع بطاقات GPU الاقتصادية',
         items: [
           'شراء بطاقة بسعة 4GB توقعاً لاستدلال سلس لـ 7B — ستحصل على أخطاء ذاكرة باستمرار.',
-          'دمج GPU بـ 300 دولار مع مصدر طاقة بـ 30 دولاراً — يفسد انخفاض الجهد الاستقرار. مصدر طاقة بقدرة 650 واط وشهادة 80+ Gold نقطة انطلاق شائعة لبناء بـ GPU بسعر 300 دولار؛ تحقق من الاستهلاك المجمّع لمكوّناتك ومن إرشادات الشركة المصنّعة للبطاقة (وليس نصيحة للسلامة الكهربائية).',
-          'افتراض أن ذاكرة DDR5 ومعالج i9 يسرّعان استدلال LLM؛ وهما عادةً لا يضيفان الكثير عند الاستدلال على GPU فقط. عرض نطاق VRAM في GPU هو أحد الاختناقات الرئيسية لسرعة الاستدلال.',
-          'افتراض أن Llama 4 Scout يتسع في 12 GB. فهو MoE بـ 17B نشطة / 109B إجمالية ويحتاج نحو 55 GB بتكميم Q4. على RTX 3060 12GB استخدم نماذج كثيفة: Qwen3 14B (~9 GB) أو Qwen3 8B أو Gemma 4 12B.',
+          'إهمال التحقق من مصدر الطاقة. تذكر NVIDIA لبطاقة RTX 3060 استهلاكاً قدره 170 واط ومصدر طاقة للنظام بقدرة 550 واط؛ تحقق من الاستهلاك المجمّع لمكوّناتك ومن إرشادات الشركة المصنّعة (وليس هذا نصيحة تتعلق بالسلامة الكهربائية).',
+          'افتراض أن ذاكرة النظام الأسرع أو معالجاً مركزياً من الفئة العليا يسرّعان الاستدلال؛ فعندما يكون النموذج كاملاً في VRAM لا يضيفان في رأينا الكثير عادةً. وعرض نطاق VRAM من أهم اختناقات سرعة الاستدلال.',
+          'افتراض أن Llama 4 Scout يتسع في 12 GB. فهو MoE بـ 17B نشطة / 109B إجمالية ويحتاج نحو 67 GB بتكميم Q4. على RTX 3060 12GB استخدم نماذج كثيفة: Qwen3 14B (~9 GB) أو Qwen3 8B أو Gemma 4 12B.',
           'شراء بطاقة 16 GB فقط لنماذج 13B. تشغّل RTX 3060 بسعة 12 GB بالفعل Qwen3 14B بصيغة Q4. انتقل إلى 16 GB فقط إذا كنت تحتاج تحديداً gpt-oss:20b (16 GB)، أو نماذج كثيفة 20B+ أو هامش سياق أكبر.',
         ],
       },
@@ -966,16 +967,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يجب أن أشتري RTX 5060 Ti أم RTX 4060 Ti لنماذج LLM المحلية؟',
-            a: 'للجديدة نختار RTX 5060 Ti 16GB: فيها 8 GB من VRAM أكثر من RTX 4060 Ti بسعة 8 GB. في [لوحة CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0، نتائج من المجتمع) ولّدت 5060 Ti نحو 90.9 tok/s و4060 Ti 8GB نحو 63.9؛ وبلغت 3060 12GB الأقدم 75.6 متقدمةً على 4060 Ti 8GB. والأسعار متباينة: 5060 Ti 16GB الجديدة من $829 سعر طلب ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، 21 ديسمبر) أو $769.99 على Amazon الأمريكي ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)، 7 نوفمبر). و4060 Ti 8GB: حدود طلب دنيا $350 مستعملة / $419.99 جديدة ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) أو وسيط طلب $517 مستعملة / $579.97 جديدة ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). وكانت عروض 27–28 نوفمبر: نحو $800 في [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 نوفمبر).',
+            a: 'للبطاقة الجديدة نختار RTX 5060 Ti 16GB: فذاكرتها أكبر بـ8 GB من RTX 4060 Ti بسعة 8 GB. في [لوحة CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0، نتائج من المجتمع) ولّدت 5060 Ti ‏90.9 tok/s و4060 Ti 8GB ‏63.9؛ وبلغت 3060 12GB الأقدم 75.6 متقدمةً على 4060 Ti 8GB. بدأ سعر 5060 Ti 16GB من $769.99 جديدة في Micro Center في 1 يناير 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb))، و$830 على [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). أما 4060 Ti 8GB فبدأت عروض إعادة البيع في 10–11 ديسمبر من $400 مستعملة و$500 جديدة ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: 'هل يمكنني استخدام AMD RX 7900 XT أو RX 7900 XTX بدلاً من ذلك؟',
             a: 'نعم. تدرج [وثائق GPU الخاصة بـ Ollama](https://docs.ollama.com/gpu) البطاقتين على Linux وWindows مع AMD ROCm. وهي حزمة برمجيات مختلفة عن CUDA من NVIDIA، فتحقق من أن كل أداة ستستخدمها تدعم بطاقتك. وفي رأينا تظل RTX مع CUDA البداية الأبسط للمبتدئين.',
           },
-          { q: 'هل 12GB من VRAM كافية لنماذج 13B؟', a: 'بالكاد، بتكميم Q4. لا تتسع Q8 في 12 GB، وتترك Q5 هامشاً ضئيلاً للسياق. إذا أردت 13B مريحاً، استهدف 16GB.' },
+          { q: 'هل 12GB من VRAM كافية لنماذج 13B؟', a: 'نعم بصيغتي Q4 وQ5، لا بصيغة Q8. فمثلاً حجم تنزيل Llama 2 13B هو 7.4 GB في Q4 و9.2 GB في Q5، لكنه 14 GB في Q8 (مكتبة Ollama). تترك Q5 هامشاً أقل للسياق؛ ولتشغيل 13B بصيغة Q8 استهدف 16GB.' },
           {
             q: 'كم واط من مصدر الطاقة يجب أن أشتري مع GPU بـ 300 دولار؟',
-            a: 'مصدر طاقة بقدرة 650 واط وشهادة 80+ Gold نقطة انطلاق شائعة لبناء بـ GPU بسعر 300 دولار. عادةً ما يبقى استهلاك نظام يضم GPU بـ 300 دولار + CPU + اللوحة الأم دون نحو 400W، لكن تحقق من الاستهلاك المجمّع لمكوّناتك أنت واترك هامشاً للذروات. اتبع إرشادات الشركة المصنّعة لمصدر الطاقة وللبطاقة؛ وهذا ليس نصيحة للسلامة الكهربائية.',
+            a: 'لبطاقة RTX 3060 تذكر NVIDIA استهلاكاً قدره 170 واط ومصدر طاقة للنظام بقدرة 550 واط، فخطّط لمصدر لا يقل عن 550 واط. تبني NVIDIA هذا الرقم على حاسوب بمعالج Core i9-10900K، لذا قد يختلف جهازك، وتحتاج البطاقات الأخرى إلى قيم أخرى. هذا ليس نصيحة تتعلق بالسلامة الكهربائية.',
           },
           {
             q: 'هل يمكنني تشغيل Ollama على GPU اقتصادية بـ 300 دولار؟',
@@ -983,15 +984,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني تشغيل Llama 4 Scout على RTX 3060 12GB؟',
-            a: 'ليس عادةً. Llama 4 Scout نموذج MoE بـ 17B نشطة / 109B إجمالية ويحتاج نحو 55 GB من VRAM بتكميم Q4، أي أكثر بكثير من بطاقة 12 GB. على RTX 3060 12GB استخدم نماذج كثيفة: `ollama pull qwen3:14b` أو Qwen3 8B أو Gemma 4 12B.',
+            a: 'ليس عادةً. Llama 4 Scout نموذج MoE بـ 17B نشطة / 109B إجمالية ويحتاج نحو 67 GB من VRAM بتكميم Q4، أي أكثر بكثير من بطاقة 12 GB. على RTX 3060 12GB استخدم نماذج كثيفة: `ollama pull qwen3:14b` أو Qwen3 8B أو Gemma 4 12B.',
           },
           {
             q: 'هل يمكنني استخدام AMD RX 6700 أو 6800 XT بدلاً من NVIDIA لنماذج LLM المحلية؟',
-            a: 'نعم، لكن تحقق أولاً. تدرج [وثائق GPU الخاصة بـ Ollama](https://docs.ollama.com/gpu) بطاقة RX 6800 XT على Linux مع AMD ROCm؛ وعند اطلاعنا في 2026-11-28 لم تكن تدرج RX 6700 XT، وتصف Vulkan بأنه دعم إضافي لبطاقات AMD. تأكد قبل الشراء من أن أداتك تعمل مع بطاقتك. وفي رأينا تظل NVIDIA مع CUDA الخيار الأبسط للتجميعات الاقتصادية.',
+            a: 'نعم، لكن تحقق أولاً. تدرج [وثائق GPU الخاصة بـ Ollama](https://docs.ollama.com/gpu) بطاقة RX 6800 XT على Linux مع AMD ROCm؛ وعند اطلاعنا في 2027-01-01 لم تكن تدرج RX 6700 XT، وتصف Vulkan بأنه دعم إضافي لبطاقات AMD. تأكد قبل الشراء من أن أداتك تعمل مع بطاقتك. وفي رأينا تظل NVIDIA مع CUDA الخيار الأبسط للتجميعات الاقتصادية.',
           },
           {
             q: 'كيف أختبر GPU مستعملة بحثاً عن عيوب VRAM قبل الشراء؟',
-            a: 'اختبر البطاقة ما دام بإمكانك إرجاعها. شغّل اختبار VRAM في OCCT (على Windows) أو اختبار الإجهاد gpu-burn (على Linux مع NVIDIA)، وراقب درجات الحرارة بأداة مراقبة مثل HWiNFO64. ويُعد تحميل نموذج كبير في Ollama ومراقبة الأعطال أو الأخطاء فحصاً عملياً إضافياً. اجتياز هذه الاختبارات لا يضمن خلو البطاقة من العيوب.',
+            a: 'اختبر البطاقة ما دام بإمكانك إرجاعها. شغّل اختبار VRAM في OCCT أو اختبار الإجهاد gpu-burn (على Linux مع NVIDIA)، وراقب درجات الحرارة بأداة مراقبة مثل nvidia-smi. ويُعد تحميل نموذج كبير في Ollama ومراقبة الأعطال أو الأخطاء فحصاً عملياً إضافياً. اجتياز هذه الاختبارات لا يضمن خلو البطاقة من العيوب.',
           },
           {
             q: 'هل يمكنني ترقية GPU لتشغيل نماذج أكبر لاحقاً؟',
@@ -999,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل GPU من NVIDIA اقتصادية لاستدلال LLM المحلي؟',
-            a: 'للمستعملة: اختيارنا RTX 3060 12GB (بيعت بسعر وسيط $357، eBay الأمريكي، بتاريخ 23 ديسمبر 2026، Can I Run Local). وللجديدة: RTX 5060 Ti 16GB لسعة 16 GB من VRAM؛ وتذكر المصادر $829 أدنى سعر طلب ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، 21 ديسمبر) و$769.99 على Amazon الأمريكي ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)، 7 نوفمبر). وهي اختيارات تحريرية لا نتائج اختبارات أداء. وكانت عروض 27–28 نوفمبر: نحو $800 في [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 نوفمبر). اختيار البطاقة الجديدة تحريري بسبب CUDA، وأدلة السعر غير حاسمة: ففي رصد GeekyInc يوم 7 نوفمبر كانت AMD RX 9060 XT 16GB الجديدة أرخص ($659.99 مقابل $769.99)، ولم نقارنها في هذه الصفحة.',
+            a: 'المستعملة: نختار RTX 3060 12GB (وسيط سعر البيع $357، eBay الأمريكي، 23 ديسمبر 2026، [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). الجديدة: نختار RTX 5060 Ti 16GB لذاكرتها 16 GB، من $769.99 جديدة في Micro Center في 1 يناير 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) و$830 على [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). هذه اختيارات تحريرية لا نتائج قياس. اخترنا الجديدة بسبب CUDA: كانت AMD RX 9060 XT 16GB الجديدة أرخص في اليوم نفسه (من $710، [vga.live](https://vga.live/gpus/arc-b580))، ولم نقارنها في هذه الصفحة.',
           },
           {
             q: 'كيف تقارَن AMD 6800XT بـ RTX 4070 لاستدلال الذكاء الاصطناعي؟',
@@ -1007,14 +1008,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما GPU بأفضل سعر لكل GB من VRAM لنماذج LLM المحلية في 2026؟',
-            a: 'وفق المبيعات المكتملة (eBay الأمريكي؛ RTX 3060 من Can I Run Local، والبطاقات الأخرى من [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)): RTX 3060 12GB المستعملة $357 = نحو $30 لكل GB (232 عملية بيع، بتاريخ 23 ديسمبر، Can I Run Local)؛ وRX 7800 XT 16GB المستعملة $485–560 = $30–35 لكل GB (218 إعلاناً، سُحبت في 26 نوفمبر)؛ وRTX 3090 24GB المستعملة $1,500–1,725 = $63–72 لكل GB (225 عملية بيع، 13–23 نوفمبر). وفي فحص منفصل لأسعار الطلب في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) كان وسيط 3060 المستعملة ($400، نحو $33 لكل GB) أقل أيضاً من RX 6700 XT ($425، نحو $35 لكل GB). لا تخلط المبيعات بأسعار الطلب. وبحسب هذه البيانات كانت 3060 المستعملة الأقل سعراً لكل GB بين البطاقات المقارنة.',
+            a: 'بطاقة RTX 3060 12GB المستعملة، بنحو $30 لكل GB، كانت الأرخص لكل GB بين البطاقات التي قارنّاها. أسعار البيع على eBay الأمريكي: RTX 3060 12GB ‏$357 (232 عملية بيع، 23 ديسمبر، [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a))؛ وRX 7800 XT 16GB نحو $645 أي $40 لكل GB (34 عملية بيع خلال 30 يوماً حتى 31 ديسمبر، دون الشحن، [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/))؛ وRTX 3090 24GB ‏$1,700 أي $71 لكل GB (199 عملية بيع، 23 ديسمبر، Can I Run Local). وفي فحص منفصل للأسعار المطلوبة في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) جاءت 3060 المستعملة ($400، نحو $33 لكل GB) أيضاً أقل من RX 6700 XT المستعملة ($425، نحو $35 لكل GB). لا تخلط بين أسعار البيع والأسعار المطلوبة.',
           },
         ],
       },
       relatedReading: {
         title: 'قراءة ذات صلة',
         items: [
-          '[أجهزة AMD Ryzen AI Max+ المصغرة (2026)](/ar/local-llms/best-amd-mini-pc-local-llm)',
+          '[أجهزة AMD Ryzen AI Max+ المصغرة](/ar/local-llms/best-amd-mini-pc-local-llm)',
           '[كم VRAM لنماذج LLM المحلية؟](/ar/local-llms/how-much-vram-local-llm)',
           '[RTX 5090 مقابل RTX 4090](/ar/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[بطاقات GPU مستعملة لنماذج LLM المحلية](/ar/local-llms/used-gpus-for-local-llms)',
@@ -1022,11 +1023,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[حاسبة VRAM](/ar/local-llms/vram-calculator-local-llm)',
           '[لابتوب مقابل حاسوب مكتبي لنماذج LLM المحلية](/ar/local-llms/laptop-vs-desktop-local-llm) — مقارنة منصات كاملة: GPU مكتبية مقابل MacBook لنماذج LLM المحلية.',
           '[هندسة الموجّهات لنماذج LLM المحلية](/ar/local-llms/prompt-engineering-for-local-models) — حسّن الموجّهات للنماذج التي تعمل على عتاد اقتصادي.',
-          '[الموجّهات بسلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) — تحسّن بشكل ملحوظ جودة مخرجات DeepSeek-R1.',
+          '[الموجّهات بسلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting)',
           '[Mac Mini M5 كخادم ذكاء اصطناعي محلي](/ar/local-llms/mac-mini-m5-local-ai-server)',
           '[Apple Silicon M5 لنماذج LLM المحلية](/ar/local-llms/apple-silicon-m5-local-llm) — دليل كامل لـ M5 Pro/Max: اختبارات الأداء وإعدادات Mac ومستويات الذاكرة وأي Mac تشتري للاستدلال المحلي.',
           '[Apple Silicon مقابل GPU من NVIDIA لنماذج LLM المحلية](/ar/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — مقارنة تكلفة وأداء كاملة: متى يتفوق Mac على GPU اقتصادية.',
-          '[أفضل النماذج لـ Apple Silicon 2026](/ar/local-llms/best-models-apple-silicon) — توصيات نماذج لمستويات الذاكرة الموحدة من 16GB–128GB.',
+          '[أفضل النماذج لـ Apple Silicon](/ar/local-llms/best-models-apple-silicon) — توصيات نماذج لمستويات الذاكرة الموحدة من 16GB–128GB.',
           'لأسعار GPU في اليابان وتجار Akihabara وخيارات السوق المستعملة على Mercari وYahoo Auctions، راجع <a href="/ar/prompt-bites/best-gpu-local-llm-japan-price" class="text-primary hover:underline">دليلنا لأفضل بطاقات GPU لنماذج LLM المحلية في اليابان</a>.',
           'لأسعار GPU في الإمارات ومنطقة الخليج، بما في ذلك متاجر Sharaf DG وnoon.com وAmazon.ae وسوق dubizzle للمستعمل، راجع <a href="/ar/prompt-bites/best-gpu-local-llm-uae-price" class="text-primary hover:underline">دليلنا لأفضل بطاقة GPU من حيث القيمة للنماذج اللغوية المحلية في الإمارات</a>.',
         ],
@@ -1038,9 +1039,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — مبيعات مكتملة على eBay الأمريكي: RX 7800 XT (سُحبت في 26 نوفمبر)، وRTX 3090 (13–23 نوفمبر)',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — 7 نوفمبر 2026: وسيط أسعار الطلب على eBay الأمريكي وأسعار الجديد على Amazon الأمريكي',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — أدنى أسعار الطلب في الولايات المتحدة لبطاقات NVIDIA فقط (بيانات 11 أكتوبر 2026)',
+          '[دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — مبيعات RX 7800 XT المستعملة (30 يوماً حتى 31 ديسمبر)',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — وسيط الأسعار المطلوبة للمستعمل على eBay الأمريكي في 7 نوفمبر 2026',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — أدنى الأسعار المطلوبة في أمريكا، بطاقات NVIDIA فقط (بيانات 10–11 ديسمبر 2026)',
           '[لوحة CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) — نتائج Llama 2 7B Q4_0 التي أرسلها المجتمع',
           'Meta AI. (2025). "Llama 4 Model Card." — بنية MoE لـ Scout، متطلبات VRAM ([GitHub](https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md))',
           'Qwen Team. (2025). "Qwen3 Technical Report." — مواصفات Qwen3 8B ([arXiv:2505.09388](https://arxiv.org/abs/2505.09388))',
@@ -1088,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يجب أن أشتري RTX 5060 Ti أم RTX 4060 Ti لنماذج LLM المحلية؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'للجديدة نختار RTX 5060 Ti 16GB: فيها 8 GB من VRAM أكثر من RTX 4060 Ti بسعة 8 GB. في لوحة CUDA في llama.cpp (Llama 2 7B Q4_0، نتائج من المجتمع) ولّدت 5060 Ti نحو 90.9 tok/s و4060 Ti 8GB نحو 63.9؛ وبلغت 3060 12GB الأقدم 75.6 متقدمةً على 4060 Ti 8GB. والأسعار متباينة: 5060 Ti 16GB الجديدة من $829 سعر طلب (Tom’s Hardware، 21 ديسمبر) أو $769.99 على Amazon الأمريكي (GeekyInc، 7 نوفمبر). و4060 Ti 8GB: حدود طلب دنيا $350 مستعملة / $419.99 جديدة (BuySellRAM) أو وسيط طلب $517 مستعملة / $579.97 جديدة (GeekyInc). وكانت عروض 27–28 نوفمبر: نحو $800 في gpuprix (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق BasketPrice (27 نوفمبر).',
+            text: 'للبطاقة الجديدة نختار RTX 5060 Ti 16GB: فذاكرتها أكبر بـ8 GB من RTX 4060 Ti بسعة 8 GB. في [لوحة CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0، نتائج من المجتمع) ولّدت 5060 Ti ‏90.9 tok/s و4060 Ti 8GB ‏63.9؛ وبلغت 3060 12GB الأقدم 75.6 متقدمةً على 4060 Ti 8GB. بدأ سعر 5060 Ti 16GB من $769.99 جديدة في Micro Center في 1 يناير 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb))، و$830 على [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). أما 4060 Ti 8GB فبدأت عروض إعادة البيع في 10–11 ديسمبر من $400 مستعملة و$500 جديدة ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -1102,14 +1103,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'هل 12GB من VRAM كافية لنماذج 13B؟',
-          acceptedAnswer: { '@type': 'Answer', text: 'بالكاد، بتكميم Q4. لا تتسع Q8 في 12 GB، وتترك Q5 هامشاً ضئيلاً للسياق. إذا أردت 13B مريحاً، استهدف 16GB.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'نعم بصيغتي Q4 وQ5، لا بصيغة Q8. فمثلاً حجم تنزيل Llama 2 13B هو 7.4 GB في Q4 و9.2 GB في Q5، لكنه 14 GB في Q8 (مكتبة Ollama). تترك Q5 هامشاً أقل للسياق؛ ولتشغيل 13B بصيغة Q8 استهدف 16GB.' },
         },
         {
           '@type': 'Question',
           name: 'كم واط من مصدر الطاقة يجب أن أشتري مع GPU بـ 300 دولار؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'مصدر طاقة بقدرة 650 واط وشهادة 80+ Gold نقطة انطلاق شائعة لبناء بـ GPU بسعر 300 دولار. عادةً ما يبقى استهلاك نظام يضم GPU بـ 300 دولار + CPU + اللوحة الأم دون نحو 400W، لكن تحقق من الاستهلاك المجمّع لمكوّناتك أنت واترك هامشاً للذروات. اتبع إرشادات الشركة المصنّعة لمصدر الطاقة وللبطاقة؛ وهذا ليس نصيحة للسلامة الكهربائية.',
+            text: 'لبطاقة RTX 3060 تذكر NVIDIA استهلاكاً قدره 170 واط ومصدر طاقة للنظام بقدرة 550 واط، فخطّط لمصدر لا يقل عن 550 واط. تبني NVIDIA هذا الرقم على حاسوب بمعالج Core i9-10900K، لذا قد يختلف جهازك، وتحتاج البطاقات الأخرى إلى قيم أخرى. هذا ليس نصيحة تتعلق بالسلامة الكهربائية.',
           },
         },
         {
@@ -1125,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يمكنني تشغيل Llama 4 Scout على RTX 3060 12GB؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ليس عادةً. Llama 4 Scout نموذج MoE بـ 17B نشطة / 109B إجمالية ويحتاج نحو 55 GB من VRAM بتكميم Q4، أي أكثر بكثير من بطاقة 12 GB. على RTX 3060 12GB استخدم نماذج كثيفة: ollama pull qwen3:14b أو Qwen3 8B أو Gemma 4 12B.',
+            text: 'ليس عادةً. Llama 4 Scout نموذج MoE بـ 17B نشطة / 109B إجمالية ويحتاج نحو 67 GB من VRAM بتكميم Q4، أي أكثر بكثير من بطاقة 12 GB. على RTX 3060 12GB استخدم نماذج كثيفة: ollama pull qwen3:14b أو Qwen3 8B أو Gemma 4 12B.',
           },
         },
         {
@@ -1133,13 +1134,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يمكنني استخدام AMD RX 6700 أو 6800 XT بدلاً من NVIDIA لنماذج LLM المحلية؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'نعم، لكن تحقق أولاً. تدرج وثائق GPU الخاصة بـ Ollama بطاقة RX 6800 XT على Linux مع AMD ROCm؛ وعند اطلاعنا في 2026-11-28 لم تكن تدرج RX 6700 XT، وتصف Vulkan بأنه دعم إضافي لبطاقات AMD. تأكد قبل الشراء من أن أداتك تعمل مع بطاقتك. وفي رأينا تظل NVIDIA مع CUDA الخيار الأبسط للتجميعات الاقتصادية.',
+            text: 'نعم، لكن تحقق أولاً. تدرج وثائق GPU الخاصة بـ Ollama بطاقة RX 6800 XT على Linux مع AMD ROCm؛ وعند اطلاعنا في 2027-01-01 لم تكن تدرج RX 6700 XT، وتصف Vulkan بأنه دعم إضافي لبطاقات AMD. تأكد قبل الشراء من أن أداتك تعمل مع بطاقتك. وفي رأينا تظل NVIDIA مع CUDA الخيار الأبسط للتجميعات الاقتصادية.',
           },
         },
         {
           '@type': 'Question',
           name: 'كيف أختبر GPU مستعملة بحثاً عن عيوب VRAM قبل الشراء؟',
-          acceptedAnswer: { '@type': 'Answer', text: 'اختبر البطاقة ما دام بإمكانك إرجاعها. شغّل اختبار VRAM في OCCT (على Windows) أو اختبار الإجهاد gpu-burn (على Linux مع NVIDIA)، وراقب درجات الحرارة بأداة مراقبة مثل HWiNFO64. ويُعد تحميل نموذج كبير في Ollama ومراقبة الأعطال أو الأخطاء فحصاً عملياً إضافياً. اجتياز هذه الاختبارات لا يضمن خلو البطاقة من العيوب.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'اختبر البطاقة ما دام بإمكانك إرجاعها. شغّل اختبار VRAM في OCCT أو اختبار الإجهاد gpu-burn (على Linux مع NVIDIA)، وراقب درجات الحرارة بأداة مراقبة مثل nvidia-smi. ويُعد تحميل نموذج كبير في Ollama ومراقبة الأعطال أو الأخطاء فحصاً عملياً إضافياً. اجتياز هذه الاختبارات لا يضمن خلو البطاقة من العيوب.' },
         },
         {
           '@type': 'Question',
@@ -1154,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ما أفضل GPU من NVIDIA اقتصادية لاستدلال LLM المحلي؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'للمستعملة: اختيارنا RTX 3060 12GB (بيعت بسعر وسيط $357، eBay الأمريكي، بتاريخ 23 ديسمبر 2026، Can I Run Local). وللجديدة: RTX 5060 Ti 16GB لسعة 16 GB من VRAM؛ وتذكر المصادر $829 أدنى سعر طلب (Tom’s Hardware، 21 ديسمبر) و$769.99 على Amazon الأمريكي (GeekyInc، 7 نوفمبر). وهي اختيارات تحريرية لا نتائج اختبارات أداء. وكانت عروض 27–28 نوفمبر: نحو $800 في gpuprix (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق BasketPrice (27 نوفمبر). اختيار البطاقة الجديدة تحريري بسبب CUDA، وأدلة السعر غير حاسمة: ففي رصد GeekyInc يوم 7 نوفمبر كانت AMD RX 9060 XT 16GB الجديدة أرخص ($659.99 مقابل $769.99)، ولم نقارنها في هذه الصفحة.',
+            text: 'المستعملة: نختار RTX 3060 12GB (وسيط سعر البيع $357، eBay الأمريكي، 23 ديسمبر 2026، [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). الجديدة: نختار RTX 5060 Ti 16GB لذاكرتها 16 GB، من $769.99 جديدة في Micro Center في 1 يناير 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) و$830 على [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). هذه اختيارات تحريرية لا نتائج قياس. اخترنا الجديدة بسبب CUDA: كانت AMD RX 9060 XT 16GB الجديدة أرخص في اليوم نفسه (من $710، [vga.live](https://vga.live/gpus/arc-b580))، ولم نقارنها في هذه الصفحة.',
           },
         },
         {
@@ -1170,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ما GPU بأفضل سعر لكل GB من VRAM لنماذج LLM المحلية في 2026؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'وفق المبيعات المكتملة (eBay الأمريكي؛ RTX 3060 من Can I Run Local، والبطاقات الأخرى من دليل InsiderLLM لبطاقات GPU المستعملة): RTX 3060 12GB المستعملة $357 = نحو $30 لكل GB (232 عملية بيع، بتاريخ 23 ديسمبر، Can I Run Local)؛ وRX 7800 XT 16GB المستعملة $485–560 = $30–35 لكل GB (218 إعلاناً، سُحبت في 26 نوفمبر)؛ وRTX 3090 24GB المستعملة $1,500–1,725 = $63–72 لكل GB (225 عملية بيع، 13–23 نوفمبر). وفي فحص منفصل لأسعار الطلب في 7 نوفمبر (GeekyInc) كان وسيط 3060 المستعملة ($400، نحو $33 لكل GB) أقل أيضاً من RX 6700 XT ($425، نحو $35 لكل GB). لا تخلط المبيعات بأسعار الطلب. وبحسب هذه البيانات كانت 3060 المستعملة الأقل سعراً لكل GB بين البطاقات المقارنة.',
+            text: 'بطاقة RTX 3060 12GB المستعملة، بنحو $30 لكل GB، كانت الأرخص لكل GB بين البطاقات التي قارنّاها. أسعار البيع على eBay الأمريكي: RTX 3060 12GB ‏$357 (232 عملية بيع، 23 ديسمبر، [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a))؛ وRX 7800 XT 16GB نحو $645 أي $40 لكل GB (34 عملية بيع خلال 30 يوماً حتى 31 ديسمبر، دون الشحن، [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/))؛ وRTX 3090 24GB ‏$1,700 أي $71 لكل GB (199 عملية بيع، 23 ديسمبر، Can I Run Local). وفي فحص منفصل للأسعار المطلوبة في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) جاءت 3060 المستعملة ($400، نحو $33 لكل GB) أيضاً أقل من RX 6700 XT المستعملة ($425، نحو $35 لكل GB). لا تخلط بين أسعار البيع والأسعار المطلوبة.',
           },
         },
       ],
@@ -1182,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.com.br/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB na Amazon.com.br' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB na Newegg' },
       { url: 'https://www.amazon.com.br/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB na Amazon.com.br' },
-      { url: 'https://www.amazon.com.br/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB na Amazon.com.br' },
+      { url: 'https://www.amazon.com.br/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB na Amazon.com.br' },
     ],
     freshness_tier: 'monthly',
     designSkin: 'hub',
@@ -1203,13 +1204,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'RTX 5060 Ti 16 GB nova: nossa escolha nova com 16 GB — a partir de cerca de US$ 770',
         'RX 6700 XT 12 GB usada: alternativa AMD — mediana pedida de US$ 425 em 7 nov., acima dos US$ 400 da 3060 na mesma checagem',
         'RTX 4060 Ti 8 GB: só 8 GB de VRAM — preços muito diferentes conforme a fonte',
-        'RTX 4070 Super 12 GB: mesma VRAM da 3060 com preço pedido bem maior em 7 nov.',
+        'RTX 4070 Super 12 GB: mesma VRAM da 3060 por um preço pedido muito maior (US$ 699,99 usada, 10–11 de dezembro)',
       ],
       updatedDate: '2026-11-28',
     },
-    nextStep: { text: 'Já tem sua GPU? Agora escolha o software certo para rodar modelos nela.', label: 'Melhores frontends de LLM local 2026 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: 'Já tem sua GPU? Agora escolha o software certo para rodar modelos nela.', label: 'Melhores frontends de LLM local →', href: '/local-llms/best-local-llm-frontends' },
     audience: 'Iniciantes rodando seu primeiro LLM local em hardware de consumo',
-    readTime: '7 min de leitura',
+    readTime: '14 min de leitura',
     educationalLevel: 'Beginner',
     primaryTerm: 'Budget GPU',
     toc: [
@@ -1238,9 +1239,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB** (usada): comporta modelos 7B–8B em Q4/Q5 e a maioria dos densos 13B–14B em Q4.',
           '**RTX 5060 Ti 16GB** (nova): 4 GB de VRAM a mais que a 3060, com mais folga para 14B e contexto longo. Todos os preços verificados ficam acima do preço de tabela de US$ 429.',
           '**Bases de preço diferentes:** o número da 3060 são vendas concluídas; os demais, preços pedidos ou de loja. Cada um é identificado.',
-          '**RTX 3060 6 GB**: Limitada a modelos 3B (Phi-4 Mini, Llama 3.2 3B). Insuficiente para 7B.',
+          '**RTX 3060 6 GB** (GPU de notebook): Limitada a modelos 3B (Phi-4 Mini, Llama 3.2 3B). Insuficiente para 7B.',
           '**Modelos para 12 GB, na nossa opinião:** Qwen3 14B (~9 GB) no uso geral, Qwen3 8B para código, DeepSeek-R1 7B para raciocínio.',
-          '**Descarte se:** você quiser 13B em Q8 (planeje 16 GB ou mais), ou modelos de 70B ou Llama 4 Scout (~55 GB; planeje 48–64 GB ou mais, com várias GPUs ou memória unificada).',
+          '**Descarte se:** você quiser 13B em Q8 (planeje 16 GB ou mais), ou modelos de 70B ou Llama 4 Scout (~67 GB; planeje mais de 67 GB, com várias GPUs ou memória unificada).',
         ],
       },
       'rtx-3060-12gb': {
@@ -1267,13 +1268,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Modelo: 'DeepSeek-R1 7B', Tamanho: '7B', 'Quantização': 'Q4_K_M', 'VRAM usada': '~7 GB', 'Ideal para': 'Raciocínio, matemática' },
           { Modelo: 'Gemma 4 E4B', Tamanho: 'E4B (multimodal)', 'Quantização': 'Q4_K_M', 'VRAM usada': '~6.6 GB', 'Ideal para': 'Visão leve, chat rápido' },
         ],
-        note: 'Os números de VRAM são aproximados para Q4_K_M e crescem com o contexto. Medições publicadas nesta placa em Q4, contexto de 4K: Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); não são testes nossos. `ollama pull qwen3:14b`. O Llama 4 Scout (MoE de 17B ativos / 109B totais) precisa de ~55 GB em Q4 e normalmente não cabe em 12 GB. O gpt-oss:20b precisa de 16 GB, pouco além de uma placa de 12 GB.',
+        note: 'Os números de VRAM são aproximados para Q4_K_M e crescem com o contexto. Medições publicadas nesta placa em Q4, contexto de 4K: Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); não são testes nossos. `ollama pull qwen3:14b`. O Llama 4 Scout (MoE de 17B ativos / 109B totais) precisa de ~67 GB em Q4 e normalmente não cabe em 12 GB. O gpt-oss:20b precisa de 16 GB, pouco além de uma placa de 12 GB.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'O que você pode rodar na RTX 3060 6 GB?',
         content: [
-          '**A versão de 6GB é muito limitada.** Modelos de cerca de 3B cabem com folga. Um 7B em Q4 fica apertado em 6 GB: com um contexto mais longo, parte pode ir para a RAM e a geração fica mais lenta. Os números de VRAM são aproximados.',
+          '**A versão de 6 GB, a RTX 3060 de notebook, é muito limitada.** Modelos de cerca de 3B cabem com folga. Um 7B em Q4 fica apertado em 6 GB: com um contexto mais longo, parte pode ir para a RAM e a geração fica mais lenta. Os números de VRAM são aproximados.',
         ],
         items: [
           '**Phi-4 Mini 3.8B (Q4):** ~3GB de VRAM. Modelo pequeno de uso geral; bom em matemática e lógica, na nossa opinião.',
@@ -1286,23 +1287,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 vs outras GPUs econômicas',
-        columns: ['GPU', 'VRAM', 'Venda EUA, usada', 'Anunciado, 7 nov.', 'Llama 2 7B tok/s', 'Veredicto'],
+        columns: ['GPU', 'VRAM', 'Venda EUA, usada', 'Preço pedido EUA', 'Llama 2 7B tok/s', 'Veredicto'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'Venda EUA, usada': 'US$ 357', 'Anunciado, 7 nov.': 'US$ 400 usada, pedido', 'Llama 2 7B tok/s': '75.6', Veredicto: 'Nossa escolha usada' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'Venda EUA, usada': '—', 'Anunciado, 7 nov.': 'US$ 769,99 nova, Amazon', 'Llama 2 7B tok/s': '90.9', Veredicto: 'Nossa escolha nova' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'Venda EUA, usada': '—', 'Anunciado, 7 nov.': 'US$ 425 usada, pedido', 'Llama 2 7B tok/s': '—', Veredicto: 'AMD, aqui não mais barata' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'Venda EUA, usada': '—', 'Anunciado, 7 nov.': 'US$ 517 us. / 579,97 nova', 'Llama 2 7B tok/s': '63.9', Veredicto: 'Só 8 GB' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'Venda EUA, usada': '—', 'Anunciado, 7 nov.': 'US$ 1.100 us. / 1.099 nova', 'Llama 2 7B tok/s': '—', Veredicto: 'Mais cara, mesma VRAM' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'Venda EUA, usada': 'US$ 357', 'Preço pedido EUA': 'US$ 400 usada, mediana (7 nov.)', 'Llama 2 7B tok/s': '75.6', Veredicto: 'Nossa escolha usada' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'Venda EUA, usada': '—', 'Preço pedido EUA': 'US$ 769,99 nova, loja (1 jan.)', 'Llama 2 7B tok/s': '90.9', Veredicto: 'Nossa escolha nova' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'Venda EUA, usada': '—', 'Preço pedido EUA': 'US$ 425 usada, mediana (7 nov.)', 'Llama 2 7B tok/s': '—', Veredicto: 'AMD, aqui não mais barata' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'Venda EUA, usada': '—', 'Preço pedido EUA': 'US$ 400 us. / 500 nova (dez.)', 'Llama 2 7B tok/s': '63.9', Veredicto: 'Só 8 GB' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'Venda EUA, usada': '—', 'Preço pedido EUA': 'US$ 699,99 us. / 724,99 nova (dez.)', 'Llama 2 7B tok/s': '—', Veredicto: 'Mais cara, mesma VRAM' },
         ],
-        note: '**Preço de venda:** RTX 3060 12GB, mediana de US$ 357 em 232 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Preços anunciados:** uma só fonte e data, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro: usada = mediana pedida em anúncios de compra imediata no eBay dos EUA; nova = anúncio com estoque mais barato na Amazon dos EUA. Não compare vendas com preços pedidos. Outras fontes divergem: a [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) listava em 11 de outubro mínimos pedidos menores (4060 Ti 8GB US$ 350 usada / US$ 419,99 nova; 4070 Super US$ 620 usada / US$ 699,99 nova). **Velocidade:** [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, geração sem flash attention, enviada por membros da comunidade com versões diferentes; não são testes nossos nem valem para outros modelos. Fontes de preços anunciados e do placar acessadas em 2026-11-28. No Brasil os preços podem variar. Anúncios de 27–28 de novembro: cerca de US$ 800 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de novembro). A escolha de placa nova é editorial, por causa do CUDA, e os dados de preço não são conclusivos: no levantamento da GeekyInc de 7 de novembro, a AMD RX 9060 XT 16GB nova estava mais barata (US$ 659,99 contra US$ 769,99), e não a comparamos nesta página.',
+        note: '**Preço de venda:** RTX 3060 12GB, mediana de US$ 357 em 232 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Preços pedidos:** RTX 3060 e RX 6700 XT são medianas de anúncios de compra imediata de usadas no eBay dos EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); a RTX 5060 Ti é o menor preço novo em loja em 1º de janeiro de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)); RTX 4060 Ti 8GB e RTX 4070 Super são os menores anúncios de revenda, usados e novos, de 10–11 de dezembro ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Não compare diretamente vendas e preços pedidos. **Velocidade:** [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, geração sem flash attention, enviada por membros da comunidade com compilações diferentes; não são testes nossos nem valem para outros modelos. Outros anúncios da RTX 5060 Ti 16GB em 1º de janeiro de 2027: US$ 830 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) e US$ 1.037,80 por uma placa MSI na Amazon dos EUA segundo o [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti). A escolha da placa nova é editorial, por causa do CUDA: a AMD RX 9060 XT 16GB nova estava mais barata em 1º de janeiro de 2027 (a partir de US$ 710, [vga.live](https://vga.live/gpus/arc-b580)), e não a comparamos nesta página. Os preços no Brasil podem variar.',
       },
       'vram-7b': {
         id: 'vram-7b',
         title: 'Quanta VRAM você precisa para modelos 7B?',
         content: [
-          '**Modelos 7B quantizados em Q4 (4 bits) exigem 6-8 GB de VRAM; Q5 (5 bits) exige 7-9 GB; Q8 (8 bits) exige 8-10 GB.**',
+          '**Modelos 7B em Q4 (4 bits) são downloads de cerca de 4,4–4,7 GB, e o Mistral 7B em Q8 tem 7,7 GB ([biblioteca do Ollama](https://ollama.com/library/mistral/tags)); deixe ainda margem para o contexto.**',
           'Na prática: **8 GB é o mínimo absoluto** para inferência confortável em modelos 7B a Q4, com espaço para processamento em lote.',
-          'Placas de 6 GB (RTX 2060) tecnicamente funcionam, mas exigem otimização agressiva e não deixam margem para lotes maiores.',
+          'Placas de 6 GB ficam apertadas para modelos 7B em Q4 e deixam pouca margem para o contexto.',
           'Se você tem menos de 8 GB de VRAM, ainda pode rodar LLMs locais com eficiência — **[veja modelos otimizados para velocidade em hardware de 4-8 GB](/pt/local-llms/fastest-local-llms-low-end-pcs)**.',
           'O custo da GPU é um lado da economia; o custo por token é o outro. A inferência local elimina as tarifas de API por token, mas o tamanho do prompt ainda afeta a latência e o throughput. Para o panorama completo de custos — tokens, níveis de preço e estratégias de otimização — veja [tokens, custos e limites: a economia do prompting com IA](https://www.promptquorum.com/pt/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
         ],
@@ -1312,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Melhores modelos por caso de uso na RTX 3060',
         content: [
           '**Escolha seu modelo com base no que você realmente precisa, não na contagem de parâmetros.** Estas são as melhores opções para cada caso de uso na RTX 3060 12 GB:',
-          'Hardware econômico roda modelos menores — mas um bom prompting fecha a diferença de qualidade. O [guia de prompt engineering](https://www.promptquorum.com/pt/prompt-engineering) cobre técnicas como chain-of-thought e saída estruturada que ajudam modelos menores a render acima do seu peso. Uma carga de trabalho concreta que cabe no nível da RTX 3060 12 GB é a revisão automatizada de pull requests — veja [revisão de código com LLM local em CI/CD](/pt/power-local-llm/local-llm-code-review-ci-cd) para o padrão de GitHub Actions que roda o Qwen3 8B contra PRs exatamente neste hardware.',
+          'Hardware econômico roda modelos menores — mas um bom prompting fecha a diferença de qualidade. O [guia de prompt engineering](https://www.promptquorum.com/pt/prompt-engineering) cobre técnicas como chain-of-thought e saída estruturada que ajudam modelos menores a render acima do seu peso. Uma carga de trabalho concreta que cabe no nível da RTX 3060 12 GB é a revisão automatizada de pull requests — veja [revisão de código com LLM local em CI/CD](/pt/power-local-llm/local-llm-code-review-ci-cd) para o padrão de GitHub Actions.',
         ],
         items: [
           '**Chat / Perguntas e respostas:** `ollama run qwen3:14b` — denso de 14B, ~9 GB VRAM, melhor qualidade em 12 GB. Para uma opção mais leve: `ollama run qwen3:8b` a ~7 GB.',
@@ -1321,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Escrita / Criativo:** `ollama run mistral:7b` — Bom seguimento de instruções (na nossa avaliação). Saída limpa e estruturada. Bom para rascunhos e reescrita.',
           '**Visão / Imagens:** `ollama run gemma4:12b` — Multimodal (aceita imagens). Usa ~8 GB de VRAM. Para uma opção mais leve, `ollama run gemma4:e4b` a ~6.6 GB. Descreve fotos, lê capturas de tela, analisa gráficos.',
           '**Privacidade / Offline:** Qualquer um dos anteriores. A inferência roda localmente por padrão, então seus prompts ficam no seu computador, a menos que uma ferramenta que você adicione os envie para fora. Não requer internet após o download do modelo; confira as configurações de atualização e telemetria do seu runtime.',
-          '**Automação residencial / IA always-on:** `ollama run phi4-mini` — Phi-4 Mini (3,8B, ~3 GB VRAM) lida com consultas de voz do Home Assistant num mini PC sem GPU dedicada. Veja o [melhor hardware para IA em smart home →](/smart-home/best-hardware-for-local-smart-home).',
+          '**Automação residencial / IA sempre ativa:** `ollama run phi4-mini` — o Phi-4 Mini (3,8B, download de 2,5 GB) é pequeno o bastante para testar com a [integração do Ollama](https://www.home-assistant.io/integrations/ollama/) no Home Assistant. Veja o [melhor hardware para IA em smart home →](/smart-home/best-hardware-for-local-smart-home).',
         ],
       },
       'used-vs-new': {
@@ -1337,9 +1338,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erros comuns com GPUs econômicas',
         items: [
           'Comprar uma placa de 4 GB esperando inferência fluida de 7B -- você vai enfrentar erros de memória constantemente.',
-          'Combinar uma GPU de US$ 300 com uma fonte de US$ 30 -- a queda de tensão mata a estabilidade. Uma fonte de 650 W 80+ Gold é um ponto de partida comum para uma GPU de US$ 300; confira o consumo combinado das suas peças e as orientações do fabricante da placa (não é aconselhamento de segurança elétrica).',
-          'Assumir que RAM DDR5 e CPU i9 aceleram a inferência de LLMs; geralmente ajudam pouco na inferência somente com GPU. A largura de banda da VRAM da GPU é um dos principais gargalos para a velocidade de inferência.',
-          'Achar que o Llama 4 Scout cabe em 12 GB. O Scout é um MoE de 17B ativos / 109B totais que precisa de ~55 GB em Q4. Numa RTX 3060 12GB, use modelos densos: Qwen3 14B (~9 GB), Qwen3 8B ou Gemma 4 12B.',
+          'Pular a verificação da fonte. A NVIDIA informa 170 W de consumo da placa e 550 W de potência do sistema para a RTX 3060; confira o consumo combinado das suas peças e as orientações do fabricante (não é um aconselhamento de segurança elétrica).',
+          'Supor que uma RAM mais rápida ou uma CPU de topo aceleram a inferência; com o modelo inteiro na VRAM elas costumam ajudar pouco, na nossa opinião. A largura de banda da VRAM é um dos principais gargalos da velocidade de inferência.',
+          'Achar que o Llama 4 Scout cabe em 12 GB. O Scout é um MoE de 17B ativos / 109B totais que precisa de ~67 GB em Q4. Numa RTX 3060 12GB, use modelos densos: Qwen3 14B (~9 GB), Qwen3 8B ou Gemma 4 12B.',
           'Comprar uma placa de 16 GB só para modelos 13B. Uma RTX 3060 de 12 GB já roda o Qwen3 14B em Q4. Suba para 16 GB só se você precisar especificamente do gpt-oss:20b (16 GB), modelos densos de 20B+ ou mais margem de contexto.',
         ],
       },
@@ -1372,16 +1373,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Devo comprar a RTX 5060 Ti ou a RTX 4060 Ti para LLMs locais?',
-            a: 'Nova, escolhemos a RTX 5060 Ti 16GB: ela tem 8 GB de VRAM a mais que a RTX 4060 Ti de 8 GB. No [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, envios da comunidade), a 5060 Ti gerou 90,9 tok/s e a 4060 Ti 8GB 63,9; a 3060 12GB, mais antiga, chegou a 75,6, à frente da 4060 Ti 8GB. Os preços divergem: 5060 Ti 16GB nova a partir de US$ 829 pedidos ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de dezembro) ou US$ 769,99 na Amazon dos EUA ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro). 4060 Ti 8GB: mínimos pedidos de US$ 350 usada / US$ 419,99 nova ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) ou mediana pedida de US$ 517 usada / US$ 579,97 nova ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Anúncios de 27–28 de novembro: cerca de US$ 800 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de novembro).',
+            a: 'Nova, escolhemos a RTX 5060 Ti 16GB: ela tem 8 GB a mais de VRAM que a RTX 4060 Ti de 8 GB. No [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, envios da comunidade) a 5060 Ti gerou 90.9 tok/s e a 4060 Ti 8GB 63.9; a 3060 12GB, mais antiga, chegou a 75.6, à frente da 4060 Ti 8GB. A 5060 Ti 16GB partia de US$ 769,99 nova na Micro Center em 1º de janeiro de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), e de US$ 830 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Para a 4060 Ti 8GB, os anúncios de revenda de 10–11 de dezembro partiam de US$ 400 usada e US$ 500 nova ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: 'Posso usar uma AMD RX 7900 XT ou RX 7900 XTX no lugar?',
             a: 'Sim. A [documentação de GPU do Ollama](https://docs.ollama.com/gpu) lista as duas placas para Linux e Windows com AMD ROCm. É uma pilha de software diferente do CUDA da NVIDIA, então confira se cada ferramenta que você pretende usar dá suporte à sua placa. Na nossa opinião, RTX com CUDA é o começo mais simples para iniciantes.',
           },
-          { q: '12 GB de VRAM é suficiente para modelos de 13B?', a: 'Por pouco, em quantização Q4. Q8 não cabe em 12 GB, e Q5 deixa pouca folga para o contexto. Se você quer conforto com 13B, mire em 16 GB.' },
+          { q: '12 GB de VRAM é suficiente para modelos de 13B?', a: 'Sim em Q4 e Q5, não em Q8. O Llama 2 13B, por exemplo, é um download de 7,4 GB em Q4 e 9,2 GB em Q5, mas 14 GB em Q8 (biblioteca do Ollama). Q5 deixa menos margem para o contexto; para 13B em Q8, mire em 16GB.' },
           {
             q: 'Qual potência de fonte devo comprar com uma GPU de US$ 300?',
-            a: 'Uma fonte de 650 W 80+ Gold é um ponto de partida comum para uma GPU de US$ 300. Um sistema com GPU de US$ 300 + CPU + placa-mãe normalmente fica abaixo de cerca de 400W, mas confira o consumo combinado das suas próprias peças e deixe margem para picos. Siga as orientações do fabricante da fonte e da placa; isto não é aconselhamento de segurança elétrica.',
+            a: 'Para uma RTX 3060, a NVIDIA informa 170 W de consumo da placa e 550 W de potência do sistema, então planeje uma fonte de pelo menos 550 W. A NVIDIA calcula esse número com um PC com Core i9-10900K, por isso o seu pode diferir, e outras placas pedem outros valores. Não é um aconselhamento de segurança elétrica.',
           },
           {
             q: 'Posso rodar o Ollama com uma GPU econômica de US$ 300?',
@@ -1389,11 +1390,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso rodar o Llama 4 Scout numa RTX 3060 12 GB?',
-            a: 'Normalmente não. O Llama 4 Scout é um MoE de 17B ativos / 109B totais que precisa de ~55 GB de VRAM em Q4, muito além de uma placa de 12 GB. Na RTX 3060 12GB, use modelos densos: `ollama pull qwen3:14b`, Qwen3 8B ou Gemma 4 12B.',
+            a: 'Normalmente não. O Llama 4 Scout é um MoE de 17B ativos / 109B totais que precisa de ~67 GB de VRAM em Q4, muito além de uma placa de 12 GB. Na RTX 3060 12GB, use modelos densos: `ollama pull qwen3:14b`, Qwen3 8B ou Gemma 4 12B.',
           },
           {
             q: 'Como testo uma GPU usada em busca de defeitos de VRAM antes de comprar?',
-            a: 'Teste enquanto ainda for possível devolver a placa. Rode o teste de VRAM do OCCT (Windows) ou o teste de estresse de GPU gpu-burn (Linux, NVIDIA) e acompanhe as temperaturas em uma ferramenta de monitoramento como o HWiNFO64. Carregar um modelo grande no Ollama e observar travamentos ou erros é mais uma verificação prática. Passar nesses testes não garante que a placa esteja livre de defeitos.',
+            a: 'Teste enquanto ainda for possível devolver a placa. Rode o teste de VRAM do OCCT ou o teste de estresse de GPU gpu-burn (Linux, NVIDIA) e acompanhe as temperaturas em uma ferramenta de monitoramento como o nvidia-smi. Carregar um modelo grande no Ollama e observar travamentos ou erros é mais uma verificação prática. Passar nesses testes não garante que a placa esteja livre de defeitos.',
           },
           {
             q: 'Posso fazer upgrade da minha GPU atual para rodar modelos maiores depois?',
@@ -1401,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a melhor GPU NVIDIA econômica para inferência de LLM local?',
-            a: 'Usada: nossa escolha é a RTX 3060 12GB (mediana de venda US$ 357, eBay dos EUA, consultado em 23 de dezembro de 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Nova: a RTX 5060 Ti 16GB pelos 16 GB de VRAM; as fontes indicam US$ 829 de menor preço pedido ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de dezembro) e US$ 769,99 na Amazon dos EUA ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro). São escolhas editoriais, não resultados de benchmarks. Anúncios de 27–28 de novembro: cerca de US$ 800 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de novembro). A escolha de placa nova é editorial, por causa do CUDA, e os dados de preço não são conclusivos: no levantamento da GeekyInc de 7 de novembro, a AMD RX 9060 XT 16GB nova estava mais barata (US$ 659,99 contra US$ 769,99), e não a comparamos nesta página.',
+            a: 'Usada: escolhemos a RTX 3060 12GB (mediana de venda US$ 357, eBay dos EUA, consultada em 23 de dezembro de 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Nova: escolhemos a RTX 5060 Ti 16GB pelos 16 GB de VRAM, a partir de US$ 769,99 nova na Micro Center em 1º de janeiro de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) e US$ 830 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). São escolhas editoriais, não resultados de benchmarks. A nova foi escolhida pelo CUDA: a AMD RX 9060 XT 16GB nova estava mais barata no mesmo dia (a partir de US$ 710, [vga.live](https://vga.live/gpus/arc-b580)), e não a comparamos nesta página.',
           },
           {
             q: 'Como a AMD 6800 XT se compara à RTX 4070 para inferência de IA?',
@@ -1409,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a GPU com melhor preço por GB de VRAM para LLMs locais em 2026?',
-            a: 'Em vendas concluídas (eBay dos EUA; RTX 3060: Can I Run Local; demais placas: [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)): RTX 3060 12GB usada US$ 357 = cerca de US$ 30 por GB (232 vendas, consultadas em 23 de dezembro, Can I Run Local); RX 7800 XT 16GB usada US$ 485–560 = US$ 30–35 por GB (218 anúncios, consultados em 26 de novembro); RTX 3090 24GB usada US$ 1.500–1.725 = US$ 63–72 por GB (225 vendas, 13–23 de novembro). Numa checagem separada de preços pedidos em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), a mediana da 3060 usada (US$ 400, cerca de US$ 33 por GB) também ficou abaixo da RX 6700 XT (US$ 425, cerca de US$ 35 por GB). Não misture vendas com preços pedidos. Por esses dados, a 3060 usada teve o menor preço por GB entre as comparadas.',
+            a: 'A RTX 3060 12GB usada, com cerca de US$ 30 por GB, foi a mais barata por GB entre as comparadas. Vendas no eBay dos EUA: RTX 3060 12GB US$ 357 (232 vendas, 23 de dezembro, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB cerca de US$ 645, ou US$ 40 por GB (34 vendas nos 30 dias até 31 de dezembro, sem frete, [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB US$ 1.700, ou US$ 71 por GB (199 vendas, 23 de dezembro, Can I Run Local). Em uma checagem separada de preços pedidos em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), a 3060 usada (US$ 400, cerca de US$ 33 por GB) também ficou abaixo da RX 6700 XT usada (US$ 425, cerca de US$ 35 por GB). Não misture vendas e preços pedidos.',
           },
           {
             q: 'A RTX 3060 12 GB funciona bem para conteúdo em português?',
@@ -1421,14 +1422,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usar uma AMD RX 6700 ou 6800 XT em vez da NVIDIA para LLMs locais?',
-            a: 'Sim, mas confira antes. A [documentação de GPU do Ollama](https://docs.ollama.com/gpu) lista a RX 6800 XT para Linux com AMD ROCm; quando consultamos em 2026-11-28, ela não listava a RX 6700 XT, e descreve o Vulkan como suporte adicional a GPUs AMD. Confirme antes de comprar que sua ferramenta funciona com a sua placa. Na nossa opinião, NVIDIA com CUDA é a opção mais simples para builds econômicas.',
+            a: 'Sim, mas confira antes. A [documentação de GPU do Ollama](https://docs.ollama.com/gpu) lista a RX 6800 XT para Linux com AMD ROCm; quando consultamos em 2027-01-01, ela não listava a RX 6700 XT, e descreve o Vulkan como suporte adicional a GPUs AMD. Confirme antes de comprar que sua ferramenta funciona com a sua placa. Na nossa opinião, NVIDIA com CUDA é a opção mais simples para builds econômicas.',
           },
         ],
       },
       relatedReading: {
         title: 'Leitura relacionada',
         items: [
-          '[Mini PCs AMD Ryzen AI Max+ (2026)](/pt/local-llms/best-amd-mini-pc-local-llm)',
+          '[Mini PCs AMD Ryzen AI Max+](/pt/local-llms/best-amd-mini-pc-local-llm)',
           '[Quanta VRAM para LLMs locais](/pt/local-llms/how-much-vram-local-llm)',
           '[RTX 5090 vs RTX 4090](/pt/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[GPUs usadas para LLMs locais](/pt/local-llms/used-gpus-for-local-llms)',
@@ -1436,11 +1437,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Calculadora de VRAM](/pt/local-llms/vram-calculator-local-llm)',
           '[Laptop vs Desktop para LLMs locais](/pt/local-llms/laptop-vs-desktop-local-llm) — Comparação completa de plataformas: GPU desktop vs MacBook para LLMs locais.',
           '[Prompt Engineering para LLMs locais](/pt/local-llms/prompt-engineering-for-local-models) — otimize prompts para modelos rodando em hardware econômico.',
-          '[Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting) — melhora significativamente a qualidade de saída do DeepSeek-R1.',
+          '[Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting)',
           '[Mac Mini M5 como servidor de IA local](/pt/local-llms/mac-mini-m5-local-ai-server)',
           '[Apple Silicon M5 para LLMs locais](/pt/local-llms/apple-silicon-m5-local-llm) — Guia completo M5 Pro/Max: benchmarks, configurações de Mac, níveis de memória e qual Mac comprar para inferência local.',
           '[Apple Silicon vs GPU NVIDIA para LLMs locais](/pt/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Comparação completa de custo e desempenho: quando um Mac supera uma GPU econômica.',
-          '[Melhores modelos para Apple Silicon 2026](/pt/local-llms/best-models-apple-silicon) — Recomendações de modelos para níveis de memória unificada de 16GB–128GB.',
+          '[Melhores modelos para Apple Silicon](/pt/local-llms/best-models-apple-silicon) — Recomendações de modelos para níveis de memória unificada de 16GB–128GB.',
           '[Melhor GPU custo-benefício no Japão — guia de preços em lojas de Akihabara, Mercari e Yahoo Auctions](/pt/prompt-bites/best-gpu-local-llm-japan-price)',
           '[Melhor GPU custo-benefício nos Emirados Árabes Unidos/Golfo — guia de preços da Sharaf DG, noon.com, Amazon.ae e dubizzle](/pt/prompt-bites/best-gpu-local-llm-uae-price)',
         ],
@@ -1452,9 +1453,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — vendas concluídas no eBay dos EUA: RX 7800 XT (consultado em 26 de novembro), RTX 3090 (13–23 de novembro)',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — 7 de novembro de 2026: mediana pedida no eBay dos EUA e preços novos na Amazon dos EUA',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — menores preços pedidos nos EUA, só NVIDIA (dados de 11 de outubro de 2026)',
+          '[guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — vendas de RX 7800 XT usadas (30 dias até 31 de dezembro)',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — medianas pedidas de usadas no eBay dos EUA em 7 de novembro de 2026',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — menores preços pedidos nos EUA, só NVIDIA (dados de 10–11 de dezembro de 2026)',
           '[placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) — resultados do Llama 2 7B Q4_0 enviados pela comunidade',
           'Meta AI. (2025). "Llama 4 Model Card." — Arquitetura MoE do Scout, requisitos de VRAM ([GitHub](https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md))',
           'Qwen Team. (2025). "Qwen3 Technical Report." — Especificações do Qwen3 8B ([arXiv:2505.09388](https://arxiv.org/abs/2505.09388))',
@@ -1504,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Devo comprar a RTX 5060 Ti ou a RTX 4060 Ti para LLMs locais?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nova, escolhemos a RTX 5060 Ti 16GB: ela tem 8 GB de VRAM a mais que a RTX 4060 Ti de 8 GB. No placar CUDA do llama.cpp (Llama 2 7B Q4_0, envios da comunidade), a 5060 Ti gerou 90,9 tok/s e a 4060 Ti 8GB 63,9; a 3060 12GB, mais antiga, chegou a 75,6, à frente da 4060 Ti 8GB. Os preços divergem: 5060 Ti 16GB nova a partir de US$ 829 pedidos (Tom’s Hardware, 21 de dezembro) ou US$ 769,99 na Amazon dos EUA (GeekyInc, 7 de novembro). 4060 Ti 8GB: mínimos pedidos de US$ 350 usada / US$ 419,99 nova (BuySellRAM) ou mediana pedida de US$ 517 usada / US$ 579,97 nova (GeekyInc). Anúncios de 27–28 de novembro: cerca de US$ 800 no gpuprix (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o BasketPrice (27 de novembro).',
+            text: 'Nova, escolhemos a RTX 5060 Ti 16GB: ela tem 8 GB a mais de VRAM que a RTX 4060 Ti de 8 GB. No [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, envios da comunidade) a 5060 Ti gerou 90.9 tok/s e a 4060 Ti 8GB 63.9; a 3060 12GB, mais antiga, chegou a 75.6, à frente da 4060 Ti 8GB. A 5060 Ti 16GB partia de US$ 769,99 nova na Micro Center em 1º de janeiro de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), e de US$ 830 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Para a 4060 Ti 8GB, os anúncios de revenda de 10–11 de dezembro partiam de US$ 400 usada e US$ 500 nova ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -1518,14 +1519,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '12 GB de VRAM é suficiente para modelos de 13B?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Por pouco, em quantização Q4. Q8 não cabe em 12 GB, e Q5 deixa pouca folga para o contexto. Se você quer conforto com 13B, mire em 16 GB.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Sim em Q4 e Q5, não em Q8. O Llama 2 13B, por exemplo, é um download de 7,4 GB em Q4 e 9,2 GB em Q5, mas 14 GB em Q8 (biblioteca do Ollama). Q5 deixa menos margem para o contexto; para 13B em Q8, mire em 16GB.' },
         },
         {
           '@type': 'Question',
           name: 'Qual potência de fonte devo comprar com uma GPU de US$ 300?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Uma fonte de 650 W 80+ Gold é um ponto de partida comum para uma GPU de US$ 300. Um sistema com GPU de US$ 300 + CPU + placa-mãe normalmente fica abaixo de cerca de 400W, mas confira o consumo combinado das suas próprias peças e deixe margem para picos. Siga as orientações do fabricante da fonte e da placa; isto não é aconselhamento de segurança elétrica.',
+            text: 'Para uma RTX 3060, a NVIDIA informa 170 W de consumo da placa e 550 W de potência do sistema, então planeje uma fonte de pelo menos 550 W. A NVIDIA calcula esse número com um PC com Core i9-10900K, por isso o seu pode diferir, e outras placas pedem outros valores. Não é um aconselhamento de segurança elétrica.',
           },
         },
         {
@@ -1541,7 +1542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Posso rodar o Llama 4 Scout numa RTX 3060 12 GB?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Normalmente não. O Llama 4 Scout é um MoE de 17B ativos / 109B totais que precisa de ~55 GB de VRAM em Q4, muito além de uma placa de 12 GB. Na RTX 3060 12GB, use modelos densos: ollama pull qwen3:14b, Qwen3 8B ou Gemma 4 12B.',
+            text: 'Normalmente não. O Llama 4 Scout é um MoE de 17B ativos / 109B totais que precisa de ~67 GB de VRAM em Q4, muito além de uma placa de 12 GB. Na RTX 3060 12GB, use modelos densos: ollama pull qwen3:14b, Qwen3 8B ou Gemma 4 12B.',
           },
         },
         {
@@ -1549,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Como testo uma GPU usada em busca de defeitos de VRAM antes de comprar?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Teste enquanto ainda for possível devolver a placa. Rode o teste de VRAM do OCCT (Windows) ou o teste de estresse de GPU gpu-burn (Linux, NVIDIA) e acompanhe as temperaturas em uma ferramenta de monitoramento como o HWiNFO64. Carregar um modelo grande no Ollama e observar travamentos ou erros é mais uma verificação prática. Passar nesses testes não garante que a placa esteja livre de defeitos.',
+            text: 'Teste enquanto ainda for possível devolver a placa. Rode o teste de VRAM do OCCT ou o teste de estresse de GPU gpu-burn (Linux, NVIDIA) e acompanhe as temperaturas em uma ferramenta de monitoramento como o nvidia-smi. Carregar um modelo grande no Ollama e observar travamentos ou erros é mais uma verificação prática. Passar nesses testes não garante que a placa esteja livre de defeitos.',
           },
         },
         {
@@ -1565,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Qual é a melhor GPU NVIDIA econômica para inferência de LLM local?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Usada: nossa escolha é a RTX 3060 12GB (mediana de venda US$ 357, eBay dos EUA, consultado em 23 de dezembro de 2026, Can I Run Local). Nova: a RTX 5060 Ti 16GB pelos 16 GB de VRAM; as fontes indicam US$ 829 de menor preço pedido (Tom’s Hardware, 21 de dezembro) e US$ 769,99 na Amazon dos EUA (GeekyInc, 7 de novembro). São escolhas editoriais, não resultados de benchmarks. Anúncios de 27–28 de novembro: cerca de US$ 800 no gpuprix (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o BasketPrice (27 de novembro). A escolha de placa nova é editorial, por causa do CUDA, e os dados de preço não são conclusivos: no levantamento da GeekyInc de 7 de novembro, a AMD RX 9060 XT 16GB nova estava mais barata (US$ 659,99 contra US$ 769,99), e não a comparamos nesta página.',
+            text: 'Usada: escolhemos a RTX 3060 12GB (mediana de venda US$ 357, eBay dos EUA, consultada em 23 de dezembro de 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Nova: escolhemos a RTX 5060 Ti 16GB pelos 16 GB de VRAM, a partir de US$ 769,99 nova na Micro Center em 1º de janeiro de 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) e US$ 830 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). São escolhas editoriais, não resultados de benchmarks. A nova foi escolhida pelo CUDA: a AMD RX 9060 XT 16GB nova estava mais barata no mesmo dia (a partir de US$ 710, [vga.live](https://vga.live/gpus/arc-b580)), e não a comparamos nesta página.',
           },
         },
         {
@@ -1581,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Qual é a GPU com melhor preço por GB de VRAM para LLMs locais em 2026?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Em vendas concluídas (eBay dos EUA; RTX 3060: Can I Run Local; demais placas: guia de GPUs usadas da InsiderLLM): RTX 3060 12GB usada US$ 357 = cerca de US$ 30 por GB (232 vendas, consultadas em 23 de dezembro, Can I Run Local); RX 7800 XT 16GB usada US$ 485–560 = US$ 30–35 por GB (218 anúncios, consultados em 26 de novembro); RTX 3090 24GB usada US$ 1.500–1.725 = US$ 63–72 por GB (225 vendas, 13–23 de novembro). Numa checagem separada de preços pedidos em 7 de novembro (GeekyInc), a mediana da 3060 usada (US$ 400, cerca de US$ 33 por GB) também ficou abaixo da RX 6700 XT (US$ 425, cerca de US$ 35 por GB). Não misture vendas com preços pedidos. Por esses dados, a 3060 usada teve o menor preço por GB entre as comparadas.',
+            text: 'A RTX 3060 12GB usada, com cerca de US$ 30 por GB, foi a mais barata por GB entre as comparadas. Vendas no eBay dos EUA: RTX 3060 12GB US$ 357 (232 vendas, 23 de dezembro, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB cerca de US$ 645, ou US$ 40 por GB (34 vendas nos 30 dias até 31 de dezembro, sem frete, [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB US$ 1.700, ou US$ 71 por GB (199 vendas, 23 de dezembro, Can I Run Local). Em uma checagem separada de preços pedidos em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), a 3060 usada (US$ 400, cerca de US$ 33 por GB) também ficou abaixo da RX 6700 XT usada (US$ 425, cerca de US$ 35 por GB). Não misture vendas e preços pedidos.',
           },
         },
         {
@@ -1605,7 +1606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Posso usar uma AMD RX 6700 ou 6800 XT em vez da NVIDIA para LLMs locais?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sim, mas confira antes. A documentação de GPU do Ollama lista a RX 6800 XT para Linux com AMD ROCm; quando consultamos em 2026-11-28, ela não listava a RX 6700 XT, e descreve o Vulkan como suporte adicional a GPUs AMD. Confirme antes de comprar que sua ferramenta funciona com a sua placa. Na nossa opinião, NVIDIA com CUDA é a opção mais simples para builds econômicas.',
+            text: 'Sim, mas confira antes. A documentação de GPU do Ollama lista a RX 6800 XT para Linux com AMD ROCm; quando consultamos em 2027-01-01, ela não listava a RX 6700 XT, e descreve o Vulkan como suporte adicional a GPUs AMD. Confirme antes de comprar que sua ferramenta funciona com a sua placa. Na nossa opinião, NVIDIA com CUDA é a opção mais simples para builds econômicas.',
           },
         },
       ],
@@ -1617,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.de/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB bei Amazon.de' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB bei Newegg' },
       { url: 'https://www.amazon.de/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB bei Amazon.de' },
-      { url: 'https://www.amazon.de/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB bei Amazon.de' },
+      { url: 'https://www.amazon.de/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB bei Amazon.de' },
     ],
     freshness_tier: 'monthly',
     next_seo_review_due: '2026-10-01',
@@ -1634,9 +1635,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-04-05',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**Die beste Budget-GPU für lokale LLMs ist eine gebrauchte RTX 3060 12GB für rund 357 $: Sie schafft Qwen3 14B mit 31–35 Tok/s und Qwen3 8B mit 55–61 Tok/s. Wer neu kauft, nimmt die RTX 5060 Ti 16GB ab etwa 770 $.** Wir bewerten nach Preis, VRAM und CUDA-Unterstützung. Die Tempowerte sind Messungen anderer Anbieter in Q4 bei 4K Kontext ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); mit längerem Kontext sinkt das Tempo. Gebrauchtpreis: Median aus 232 Verkäufen auf eBay US, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Neupreis: Filialpreis bei Micro Center am 1. Januar 2027; online ab etwa 830 $ ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)).',
-    nextStep: { text: 'GPU besorgt? Wählen Sie jetzt die passende Software, um Modelle darauf auszuführen.', label: 'Beste lokale LLM-Frontends 2026 →', href: '/de/local-llms/best-local-llm-frontends' },
+    nextStep: { text: 'GPU besorgt? Wählen Sie jetzt die passende Software, um Modelle darauf auszuführen.', label: 'Beste lokale LLM-Frontends →', href: '/de/local-llms/best-local-llm-frontends' },
     audience: 'Einsteiger, die ihr erstes lokales LLM auf Consumer-Hardware betreiben',
-    readTime: '7 Min. Lesezeit',
+    readTime: '14 Min. Lesezeit',
     educationalLevel: 'Beginner',
     primaryTerm: 'Budget-GPU',
     toc: [
@@ -1659,9 +1660,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB** (gebraucht): fasst 7B–8B-Modelle in Q4/Q5 und die meisten dichten 13B–14B in Q4.',
           '**RTX 5060 Ti 16GB** (neu): 4 GB mehr VRAM als die 3060, also mehr Platz für 14B-Modelle und längeren Kontext. Alle geprüften Preise liegen über der UVP von 429 $.',
           '**Unterschiedliche Preisbasis:** Der Wert der 3060 stammt aus Verkäufen, die übrigen aus Angebots- oder Handelspreisen. Jeder ist gekennzeichnet.',
-          '**RTX 3060 6GB**: Auf 3B-Modelle beschränkt (Phi-4 Mini, Llama 3.2 3B). Zu knapp für 7B.',
+          '**RTX 3060 6GB** (Laptop-GPU): Auf 3B-Modelle beschränkt (Phi-4 Mini, Llama 3.2 3B). Zu knapp für 7B.',
           '**Modelle für 12 GB, aus unserer Sicht:** Qwen3 14B (ca. 9 GB) allgemein, Qwen3 8B zum Programmieren, DeepSeek-R1 7B fürs Reasoning.',
-          '**Überspringen, wenn:** Sie 13B bei Q8 wollen (dafür 16 GB oder mehr einplanen) oder 70B-Modelle bzw. Llama 4 Scout (ca. 55 GB; dafür 48–64 GB oder mehr einplanen, per Multi-GPU oder Unified Memory).',
+          '**Überspringen, wenn:** Sie 13B bei Q8 wollen (dafür 16 GB oder mehr einplanen) oder 70B-Modelle bzw. Llama 4 Scout (ca. 67 GB; dafür mehr als 67 GB einplanen, per Multi-GPU oder Unified Memory).',
         ],
       },
       'rtx-3060-12gb': {
@@ -1681,13 +1682,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Modell: 'DeepSeek-R1 7B', 'Größe': '7B', Quantisierung: 'Q4_K_M', 'VRAM-Verbrauch': '~7 GB', 'Am besten für': 'Reasoning, Mathematik' },
           { Modell: 'Gemma 4 E4B', 'Größe': 'E4B (multimodal)', Quantisierung: 'Q4_K_M', 'VRAM-Verbrauch': '~6.6 GB', 'Am besten für': 'Leichte Vision, schneller Chat' },
         ],
-        note: 'Die VRAM-Werte gelten ungefähr für Q4_K_M und steigen mit der Kontextlänge. Veröffentlichte Messungen auf dieser Karte in Q4 bei 4K Kontext: Qwen3 14B 31–35 Tok/s, Qwen3 8B 55–61 Tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); keine eigenen Tests. `ollama pull qwen3:14b`. Llama 4 Scout (MoE, 17B aktiv / 109B gesamt) braucht in Q4 ca. 55 GB und passt normalerweise nicht in 12 GB. gpt-oss:20b braucht 16 GB und liegt auf einer 12-GB-Karte knapp außer Reichweite.',
+        note: 'Die VRAM-Werte gelten ungefähr für Q4_K_M und steigen mit der Kontextlänge. Veröffentlichte Messungen auf dieser Karte in Q4 bei 4K Kontext: Qwen3 14B 31–35 Tok/s, Qwen3 8B 55–61 Tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)); keine eigenen Tests. `ollama pull qwen3:14b`. Llama 4 Scout (MoE, 17B aktiv / 109B gesamt) braucht in Q4 ca. 67 GB und passt normalerweise nicht in 12 GB. gpt-oss:20b braucht 16 GB und liegt auf einer 12-GB-Karte knapp außer Reichweite.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'Was läuft auf der RTX 3060 6GB?',
         content: [
-          '**Die 6-GB-Variante ist stark eingeschränkt.** Modelle um 3B passen komfortabel. Ein 7B-Modell in Q4 wird auf 6 GB knapp: Bei längerem Kontext kann ein Teil in den System-RAM wandern, was die Ausgabe verlangsamt. Die VRAM-Werte sind Näherungen.',
+          '**Die 6-GB-Version, die RTX 3060 Laptop-GPU, ist stark eingeschränkt.** Modelle um 3B passen komfortabel. Ein 7B-Modell in Q4 wird auf 6 GB knapp: Bei längerem Kontext kann ein Teil in den System-RAM wandern, was die Ausgabe verlangsamt. Die VRAM-Werte sind Näherungen.',
         ],
         items: [
           '**Phi-4 Mini 3.8B (Q4):** ca. 3 GB VRAM. Kleines Allzweckmodell, aus unserer Sicht gut für Mathematik und Logik.',
@@ -1700,22 +1701,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 vs. andere Budget-GPUs',
-        columns: ['GPU', 'VRAM', 'US verkauft, gebr.', 'US gelistet, 7.11.', 'Llama 2 7B Tok/s', 'Fazit'],
+        columns: ['GPU', 'VRAM', 'US verkauft, gebr.', 'US-Angebotspreis', 'Llama 2 7B Tok/s', 'Fazit'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'US verkauft, gebr.': '357 $', 'US gelistet, 7.11.': '400 $ gebr., Angebot', 'Llama 2 7B Tok/s': '75.6', Fazit: 'Unsere Gebraucht-Wahl' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'US verkauft, gebr.': '—', 'US gelistet, 7.11.': '769,99 $ neu, Amazon', 'Llama 2 7B Tok/s': '90.9', Fazit: 'Unsere Neu-Wahl (16 GB)' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'US verkauft, gebr.': '—', 'US gelistet, 7.11.': '425 $ gebr., Angebot', 'Llama 2 7B Tok/s': '—', Fazit: 'AMD, hier nicht günstiger' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'US verkauft, gebr.': '—', 'US gelistet, 7.11.': '517 $ gebr. / 579,97 $ neu', 'Llama 2 7B Tok/s': '63.9', Fazit: 'Nur 8 GB' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'US verkauft, gebr.': '—', 'US gelistet, 7.11.': '1.100 $ gebr. / 1.099 $ neu', 'Llama 2 7B Tok/s': '—', Fazit: 'Teurer, gleicher VRAM' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'US verkauft, gebr.': '357 $', 'US-Angebotspreis': '400 $ gebr., Median (7.11.)', 'Llama 2 7B Tok/s': '75.6', Fazit: 'Unsere Gebraucht-Wahl' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'US verkauft, gebr.': '—', 'US-Angebotspreis': '769,99 $ neu, Laden (1.1.)', 'Llama 2 7B Tok/s': '90.9', Fazit: 'Unsere Neu-Wahl (16 GB)' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'US verkauft, gebr.': '—', 'US-Angebotspreis': '425 $ gebr., Median (7.11.)', 'Llama 2 7B Tok/s': '—', Fazit: 'AMD, hier nicht günstiger' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'US verkauft, gebr.': '—', 'US-Angebotspreis': '400 $ gebr. / 500 $ neu (Dez.)', 'Llama 2 7B Tok/s': '63.9', Fazit: 'Nur 8 GB' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'US verkauft, gebr.': '—', 'US-Angebotspreis': '699,99 $ gebr. / 724,99 $ neu (Dez.)', 'Llama 2 7B Tok/s': '—', Fazit: 'Teurer, gleicher VRAM' },
         ],
-        note: '**Verkaufspreis:** RTX 3060 12GB, Median 357 $ aus 232 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Gelistete Preise:** eine Quelle und ein Datum, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November: gebraucht = Median der Sofort-Kaufen-Angebote auf eBay US; neu = günstigstes lieferbares Angebot auf Amazon US. Verkaufs- und Angebotspreise nicht direkt vergleichen. Andere Quellen weichen ab: [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) listete am 11. Oktober niedrigere US-Angebotspreise (4060 Ti 8GB 350 $ gebraucht / 419,99 $ neu, 4070 Super 620 $ gebraucht / 699,99 $ neu). **Tempo:** [llama.cpp-CUDA-Ranking](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, Token-Erzeugung ohne Flash Attention, von Community-Mitgliedern mit unterschiedlichen Builds eingereicht; nicht unsere Tests und nicht auf andere Modelle übertragbar. Abrufdatum der Quellen für Angebotspreise und Ranking: 2026-11-28. Preise in US-Dollar; in Deutschland können sie abweichen. Angebote vom 27.–28. November: rund 800 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28. November) und 849,99 $ auf Amazon US laut [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27. November). Die Neukarten-Wahl ist eine redaktionelle Entscheidung zugunsten von CUDA, die Preisbelege sind uneinheitlich: In der GeekyInc-Erhebung vom 7. November war die AMD RX 9060 XT 16GB neu günstiger (659,99 $ gegenüber 769,99 $); wir haben sie auf dieser Seite nicht verglichen.',
+        note: '**Verkaufspreis:** RTX 3060 12GB, Median 357 $ aus 232 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Angebotspreise:** RTX 3060 und RX 6700 XT sind Medianwerte gebrauchter Sofortkauf-Angebote auf eBay US vom 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)); die RTX 5060 Ti ist der niedrigste Neupreis im Laden am 1. Januar 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)); RTX 4060 Ti 8GB und RTX 4070 Super sind die günstigsten Wiederverkaufsangebote, gebraucht und neu, vom 10.–11. Dezember ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Verkaufs- und Angebotspreise nicht direkt vergleichen. **Tempo:** [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, Generierung ohne Flash Attention, von Community-Mitgliedern mit verschiedenen Builds eingereicht; keine eigenen Tests und nicht auf andere Modelle übertragbar. Weitere Angebote der RTX 5060 Ti 16GB am 1. Januar 2027: 830 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) und 1.037,80 $ für eine MSI-Karte bei Amazon US laut [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti). Die Wahl der Neukarte ist redaktionell und fällt wegen CUDA: AMDs RX 9060 XT 16GB war am 1. Januar 2027 neu günstiger (ab 710 $, [vga.live](https://vga.live/gpus/arc-b580)), und wir haben sie auf dieser Seite nicht verglichen. Preise in Deutschland können abweichen.',
       },
       'vram-7b': {
         title: 'Wie viel VRAM brauchen Sie für 7B-Modelle?',
         content: [
-          '**7B-Modelle bei Q4 (4-Bit) quantisiert benötigen 6–8 GB VRAM; Q5 (5-Bit) benötigt 7–9 GB; Q8 (8-Bit) benötigt 8–10 GB.**',
+          '**7B-Modelle in Q4 (4 Bit) sind Downloads von etwa 4,4–4,7 GB, Mistral 7B in Q8 hat 7,7 GB ([Ollama-Bibliothek](https://ollama.com/library/mistral/tags)); planen Sie zusätzlich Platz für den Kontext ein.**',
           'In der Praxis: **8 GB sind das absolute Minimum** für komfortable Inferenz bei 7B-Modellen mit Q4 und etwas Platz für Batch-Verarbeitung.',
-          '6-GB-Karten (RTX 2060) funktionieren technisch, erfordern aber aggressive Optimierung und lassen keinen Spielraum für höhere Batches.',
+          '6-GB-Karten sind für 7B-Modelle in Q4 knapp und lassen wenig Platz für den Kontext.',
           'Wenn Sie mit weniger als 8 GB VRAM auskommen müssen, können Sie lokale LLMs trotzdem effektiv betreiben — **[siehe geschwindigkeitsoptimierte Modelle für 4–8 GB Hardware](/de/local-llms/fastest-local-llms-low-end-pcs)**.',
           'Die GPU-Kosten sind die eine Seite der Wirtschaftlichkeit; die Token-Kosten die andere. Lokale Inferenz eliminiert API-Gebühren pro Token, aber die Prompt-Länge beeinflusst weiterhin Latenz und Durchsatz. Das vollständige Kostenbild — Tokens, Preisstufen und Optimierungsstrategien — finden Sie unter [Tokens, Kosten und Limits: die Wirtschaftlichkeit von KI-Prompting](https://www.promptquorum.com/de/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
         ],
@@ -1725,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Beste Modelle nach Anwendungsfall auf der RTX 3060',
         content: [
           '**Wählen Sie Ihr Modell danach, was Sie tatsächlich brauchen, nicht nach Parameteranzahl.** Hier die besten Optionen für jeden Anwendungsfall auf der RTX 3060 12GB:',
-          'Budget-Hardware betreibt kleinere Modelle — aber geschicktes Prompting schließt die Qualitätslücke. Der [Prompt-Engineering-Leitfaden](https://www.promptquorum.com/de/prompt-engineering) behandelt Techniken wie Chain-of-Thought und strukturierte Ausgabe, die kleineren Modellen helfen, über ihrer Gewichtsklasse zu spielen. Eine konkrete Arbeitslast, die in die RTX-3060-12-GB-Klasse passt, ist die automatisierte Pull-Request-Prüfung — siehe [Lokales LLM-Code-Review in CI/CD](/de/power-local-llm/local-llm-code-review-ci-cd) für das GitHub-Actions-Muster, das Qwen3 8B genau auf dieser Hardware gegen PRs laufen lässt.',
+          'Budget-Hardware betreibt kleinere Modelle — aber geschicktes Prompting schließt die Qualitätslücke. Der [Prompt-Engineering-Leitfaden](https://www.promptquorum.com/de/prompt-engineering) behandelt Techniken wie Chain-of-Thought und strukturierte Ausgabe, die kleineren Modellen helfen, über ihrer Gewichtsklasse zu spielen. Eine konkrete Arbeitslast, die in die RTX-3060-12-GB-Klasse passt, ist die automatisierte Pull-Request-Prüfung — siehe [Lokales LLM-Code-Review in CI/CD](/de/power-local-llm/local-llm-code-review-ci-cd) für das GitHub-Actions-Muster.',
         ],
         items: [
           '**Chat / Q&A:** `ollama run qwen3:14b` — dichtes 14B, ca. 9 GB VRAM, beste Qualität auf 12 GB. Für eine leichtere Option: `ollama run qwen3:8b` bei ca. 7 GB.',
@@ -1734,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Schreiben / Kreativ:** `ollama run mistral:7b` — Gute Instruktionsbefolgung (nach unserer Einschätzung). Saubere, strukturierte Ausgabe. Gut für Entwürfe und Umformulierungen.',
           '**Vision / Bilder:** `ollama run gemma4:12b` — Multimodal (akzeptiert Bilder). Belegt ca. 8 GB VRAM. Für eine leichtere Wahl `ollama run gemma4:e4b` bei ca. 6.6 GB. Fotos beschreiben, Screenshots lesen, Diagramme analysieren.',
           '**Datenschutz / Offline:** Jedes der oben genannten. Die Inferenz läuft standardmäßig lokal, Ihre Prompts bleiben also auf Ihrem Rechner, sofern kein von Ihnen hinzugefügtes Tool sie nach außen sendet. Nach dem Modell-Download ist kein Internet erforderlich; prüfen Sie die Update- und Telemetrie-Einstellungen Ihrer Laufzeitumgebung.',
-          '**Heimautomatisierung / Always-on-KI:** `ollama run phi4-mini` — Phi-4 Mini (3,8B, ca. 3 GB VRAM) bewältigt Home-Assistant-Sprachabfragen auf einem Mini-PC ohne dedizierte GPU. Siehe [beste Hardware für lokale Smart-Home-KI →](/de/smart-home/best-hardware-for-local-smart-home).',
+          '**Heimautomation / Always-on-KI:** `ollama run phi4-mini` — Phi-4 Mini (3,8B, 2,5 GB Download) ist klein genug, um es mit der [Ollama-Integration](https://www.home-assistant.io/integrations/ollama/) von Home Assistant auszuprobieren. Siehe [beste Hardware für lokale Smart-Home-KI →](/de/smart-home/best-hardware-for-local-smart-home).',
         ],
       },
       'used-vs-new': {
@@ -1749,9 +1750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufige Budget-GPU-Fehler',
         items: [
           'Eine 4-GB-Karte kaufen und reibungslose 7B-Inferenz erwarten — Sie werden ständig auf Out-of-Memory-Fehler stoßen.',
-          'Eine GPU für 300 $ mit einem Netzteil für 30 $ kombinieren — Spannungseinbrüche killen die Stabilität. Ein 650-W-Netzteil mit 80+ Gold ist ein üblicher Ausgangspunkt für einen Aufbau mit einer 300-$-GPU; prüfen Sie die Gesamtaufnahme Ihrer Komponenten und die Angaben des Kartenherstellers (keine Beratung zur elektrischen Sicherheit).',
-          'Annehmen, dass DDR5-RAM und eine i9-CPU die LLM-Inferenz beschleunigen; bei reiner GPU-Inferenz bringen sie meist wenig. Die VRAM-Bandbreite der GPU ist einer der wichtigsten Flaschenhälse für die Inferenzgeschwindigkeit.',
-          'Annehmen, dass Llama 4 Scout in 12 GB passt. Scout ist ein MoE mit 17B aktiven / 109B Gesamt-Parametern und braucht in Q4 ca. 55 GB. Auf einer RTX 3060 12GB nutzen Sie stattdessen dichte Modelle: Qwen3 14B (ca. 9 GB), Qwen3 8B oder Gemma 4 12B.',
+          'Die Netzteilprüfung auslassen. NVIDIA nennt für die RTX 3060 170 W Kartenleistung und 550 W benötigte Systemleistung; prüfen Sie die Gesamtaufnahme Ihrer Komponenten und die Vorgaben des Kartenherstellers (keine Beratung zur elektrischen Sicherheit).',
+          'Annehmen, dass schnellerer Arbeitsspeicher oder eine Top-CPU die LLM-Inferenz beschleunigen; liegt das Modell vollständig im VRAM, bringen sie nach unserer Einschätzung meist wenig. Die VRAM-Bandbreite ist einer der wichtigsten Flaschenhälse für die Inferenzgeschwindigkeit.',
+          'Annehmen, dass Llama 4 Scout in 12 GB passt. Scout ist ein MoE mit 17B aktiven / 109B Gesamt-Parametern und braucht in Q4 ca. 67 GB. Auf einer RTX 3060 12GB nutzen Sie stattdessen dichte Modelle: Qwen3 14B (ca. 9 GB), Qwen3 8B oder Gemma 4 12B.',
           'Eine 16-GB-Karte nur für 13B-Modelle kaufen. Eine 12-GB-RTX-3060 betreibt Qwen3 14B bereits bei Q4. Steigen Sie nur auf 16 GB um, wenn Sie speziell gpt-oss:20b (16 GB), dichte 20B+-Modelle oder mehr Kontext-Spielraum benötigen.',
         ],
       },
@@ -1773,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Soll ich die RTX 5060 Ti oder RTX 4060 Ti für lokale LLMs kaufen?',
-            a: 'Neu wählen wir die RTX 5060 Ti 16GB: Sie hat 8 GB mehr VRAM als die RTX 4060 Ti 8GB. Im [llama.cpp-CUDA-Ranking](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, Community-Einreichungen) erzeugte die 5060 Ti 90,9 Tok/s und die 4060 Ti 8GB 63,9; die ältere 3060 12GB kam auf 75,6 und lag damit vor der 4060 Ti 8GB. Die Preise weichen ab: 5060 Ti 16GB neu ab 829 $ Angebotspreis ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21. Dezember) oder 769,99 $ auf Amazon US ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November). 4060 Ti 8GB: Angebotsuntergrenzen 350 $ gebraucht / 419,99 $ neu ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) oder 517 $ Gebraucht-Median / 579,97 $ neu ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Angebote vom 27.–28. November: rund 800 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28. November) und 849,99 $ auf Amazon US laut [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27. November).',
+            a: 'Neu wählen wir die RTX 5060 Ti 16GB: Sie hat 8 GB mehr VRAM als die RTX 4060 Ti mit 8 GB. Im [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, Community-Einsendungen) erzeugte die 5060 Ti 90.9 Tok/s und die 4060 Ti 8GB 63.9; die ältere 3060 12GB kam auf 75.6 und lag vor der 4060 Ti 8GB. Die 5060 Ti 16GB gab es am 1. Januar 2027 neu ab 769,99 $ bei Micro Center ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) und für 830 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Für die 4060 Ti 8GB begannen die Wiederverkaufsangebote vom 10.–11. Dezember bei 400 $ gebraucht und 500 $ neu ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: 'Kann ich stattdessen eine AMD RX 7900 XT oder RX 7900 XTX verwenden?',
@@ -1781,11 +1782,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Reichen 12 GB VRAM für 13B-Modelle?',
-            a: 'Knapp, bei Q4-Quantisierung. Q8 passt nicht in 12 GB, und Q5 lässt wenig Spielraum für den Kontext. Wenn Sie 13B komfortabel wollen, peilen Sie 16 GB an.',
+            a: 'Ja bei Q4 und Q5, nicht bei Q8. Llama 2 13B zum Beispiel ist bei Q4 ein Download von 7,4 GB und bei Q5 von 9,2 GB, bei Q8 aber 14 GB (Ollama-Bibliothek). Q5 lässt weniger Platz für Kontext; für 13B bei Q8 sollten Sie 16GB anpeilen.',
           },
           {
             q: 'Welche Netzteil-Wattzahl sollte ich zu einer GPU für 300 $ kaufen?',
-            a: 'Ein 650-W-Netzteil mit 80+ Gold ist ein üblicher Ausgangspunkt für einen Aufbau mit einer 300-$-GPU. Ein System aus einer GPU für 300 $ + CPU + Mainboard bleibt typischerweise unter etwa 400 W, prüfen Sie aber die Gesamtaufnahme Ihrer eigenen Komponenten und planen Sie Spielraum für Spitzen ein. Befolgen Sie die Angaben des Netzteil- und Kartenherstellers; dies ist keine Beratung zur elektrischen Sicherheit.',
+            a: 'Für eine RTX 3060 nennt NVIDIA 170 W Kartenleistung und 550 W benötigte Systemleistung, planen Sie also ein Netzteil mit mindestens 550 W ein. NVIDIA legt dabei einen PC mit Core i9-10900K zugrunde, Ihr System kann abweichen, und andere Karten brauchen andere Werte. Dies ist keine Beratung zur elektrischen Sicherheit.',
           },
           {
             q: 'Kann ich Ollama mit einer Budget-GPU für 300 $ betreiben?',
@@ -1793,15 +1794,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich Llama 4 Scout auf einer RTX 3060 12GB betreiben?',
-            a: 'Normalerweise nicht. Llama 4 Scout ist ein MoE mit 17B aktiven / 109B Gesamt-Parametern und braucht in Q4 ca. 55 GB VRAM — weit mehr als eine 12-GB-Karte bietet. Nutzen Sie auf der RTX 3060 12GB stattdessen dichte Modelle: `ollama pull qwen3:14b`, Qwen3 8B oder Gemma 4 12B.',
+            a: 'Normalerweise nicht. Llama 4 Scout ist ein MoE mit 17B aktiven / 109B Gesamt-Parametern und braucht in Q4 ca. 67 GB VRAM — weit mehr als eine 12-GB-Karte bietet. Nutzen Sie auf der RTX 3060 12GB stattdessen dichte Modelle: `ollama pull qwen3:14b`, Qwen3 8B oder Gemma 4 12B.',
           },
           {
             q: 'Kann ich eine AMD RX 6700 oder 6800 XT statt NVIDIA für lokale LLMs verwenden?',
-            a: 'Ja, aber vorher prüfen. Die [Ollama-GPU-Dokumentation](https://docs.ollama.com/gpu) führt die RX 6800 XT für Linux mit AMD ROCm; bei unserem Abruf am 2026-11-28 führte sie die RX 6700 XT nicht, und Vulkan beschreibt sie als zusätzliche AMD-GPU-Unterstützung. Klären Sie vor dem Kauf, ob Ihr Tool mit Ihrer Karte läuft. Aus unserer Sicht ist NVIDIA mit CUDA für Budget-Builds die einfachere Wahl.',
+            a: 'Ja, aber vorher prüfen. Die [Ollama-GPU-Dokumentation](https://docs.ollama.com/gpu) führt die RX 6800 XT für Linux mit AMD ROCm; bei unserem Abruf am 2027-01-01 führte sie die RX 6700 XT nicht, und Vulkan beschreibt sie als zusätzliche AMD-GPU-Unterstützung. Klären Sie vor dem Kauf, ob Ihr Tool mit Ihrer Karte läuft. Aus unserer Sicht ist NVIDIA mit CUDA für Budget-Builds die einfachere Wahl.',
           },
           {
             q: 'Wie teste ich eine gebrauchte GPU vor dem Kauf auf VRAM-Defekte?',
-            a: 'Testen Sie, solange Sie die Karte noch zurückgeben können. Führen Sie den VRAM-Test von OCCT (Windows) oder den GPU-Stresstest gpu-burn (Linux, NVIDIA) aus und beobachten Sie die Temperaturen mit einem Monitoring-Tool wie HWiNFO64. Ein großes Modell in Ollama zu laden und auf Abstürze oder Fehler zu achten, ist eine zusätzliche Praxisprüfung. Bestandene Tests garantieren keine fehlerfreie Karte.',
+            a: 'Testen Sie, solange Sie die Karte noch zurückgeben können. Führen Sie den VRAM-Test von OCCT oder den GPU-Stresstest gpu-burn (Linux, NVIDIA) aus und beobachten Sie die Temperaturen mit einem Monitoring-Tool wie nvidia-smi. Ein großes Modell in Ollama zu laden und auf Abstürze oder Fehler zu achten, ist eine zusätzliche Praxisprüfung. Bestandene Tests garantieren keine fehlerfreie Karte.',
           },
           {
             q: 'Kann ich meine aktuelle GPU später für größere Modelle aufrüsten?',
@@ -1809,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist die beste Budget-NVIDIA-GPU für lokale LLM-Inferenz?',
-            a: 'Gebraucht ist unsere Wahl die RTX 3060 12GB (Verkaufsmedian 357 $, eBay US, Stand 23. Dezember 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Neu wählen wir wegen der 16 GB VRAM die RTX 5060 Ti 16GB; die Quellen nennen 829 $ niedrigsten Angebotspreis ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21. Dezember) und 769,99 $ auf Amazon US ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November). Das sind redaktionelle Entscheidungen, keine Benchmark-Ergebnisse. Angebote vom 27.–28. November: rund 800 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28. November) und 849,99 $ auf Amazon US laut [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27. November). Die Neukarten-Wahl ist eine redaktionelle Entscheidung zugunsten von CUDA, die Preisbelege sind uneinheitlich: In der GeekyInc-Erhebung vom 7. November war die AMD RX 9060 XT 16GB neu günstiger (659,99 $ gegenüber 769,99 $); wir haben sie auf dieser Seite nicht verglichen.',
+            a: 'Gebraucht: Wir wählen die RTX 3060 12GB (Median des Verkaufspreises 357 $, eBay US, Stand 23. Dezember 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Neu: Wir wählen die RTX 5060 Ti 16GB wegen ihrer 16 GB VRAM, neu ab 769,99 $ bei Micro Center am 1. Januar 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) und 830 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Dies sind redaktionelle Empfehlungen, keine Benchmark-Ergebnisse. Die Neukarte wählen wir wegen CUDA: AMDs RX 9060 XT 16GB war am selben Tag neu günstiger (ab 710 $, [vga.live](https://vga.live/gpus/arc-b580)), und wir haben sie auf dieser Seite nicht verglichen.',
           },
           {
             q: 'Wie schneidet die AMD 6800XT im Vergleich zur RTX 4070 bei der KI-Inferenz ab?',
@@ -1817,14 +1818,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist die GPU mit dem besten Preis pro GB VRAM für lokale LLMs 2026?',
-            a: 'Nach Verkäufen (eBay US; RTX 3060: Can I Run Local; übrige Karten: [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)): RTX 3060 12GB gebraucht 357 $ = rund 30 $ pro GB (232 Verkäufe, Stand 23. Dezember, Can I Run Local); RX 7800 XT 16GB gebraucht 485–560 $ = 30–35 $ pro GB (218 Angebote, abgerufen am 26. November); RTX 3090 24GB gebraucht 1.500–1.725 $ = 63–72 $ pro GB (225 Verkäufe, 13.–23. November). Auch in einer separaten Angebotsprüfung vom 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) lag der Gebraucht-Median der 3060 (400 $, ca. 33 $ pro GB) unter dem der RX 6700 XT (425 $, ca. 35 $ pro GB). Verkaufs- und Angebotswerte nicht mischen. Nach diesen Daten war die gebrauchte 3060 unter den verglichenen Karten je GB am günstigsten.',
+            a: 'Die gebrauchte RTX 3060 12GB war mit rund 30 $ pro GB die günstigste unter den verglichenen Karten. Verkaufspreise auf eBay US: RTX 3060 12GB 357 $ (232 Verkäufe, 23. Dezember, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB rund 645 $, also 40 $ pro GB (34 Verkäufe in den 30 Tagen bis 31. Dezember, ohne Porto, [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB 1.700 $, also 71 $ pro GB (199 Verkäufe, 23. Dezember, Can I Run Local). In einer separaten Prüfung der Angebotspreise vom 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) lag die gebrauchte 3060 (400 $, rund 33 $ pro GB) ebenfalls unter der gebrauchten RX 6700 XT (425 $, rund 35 $ pro GB). Verkaufs- und Angebotspreise nicht mischen.',
           },
         ],
       },
       relatedReading: {
         title: 'Weiterführende Artikel',
         items: [
-          '[AMD Ryzen AI Max+ Mini-PCs (2026)](/de/local-llms/best-amd-mini-pc-local-llm)',
+          '[AMD Ryzen AI Max+ Mini-PCs](/de/local-llms/best-amd-mini-pc-local-llm)',
           '[Wie viel VRAM für lokale LLMs](/de/local-llms/how-much-vram-local-llm)',
           '[RTX 5090 vs. RTX 4090](/de/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[Gebrauchte GPUs für lokale LLMs](/de/local-llms/used-gpus-for-local-llms)',
@@ -1832,11 +1833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[VRAM-Rechner](/de/local-llms/vram-calculator-local-llm)',
           '[Laptop vs. Desktop für lokale LLMs](/de/local-llms/laptop-vs-desktop-local-llm) — Vollständiger Plattformvergleich: GPU-Desktop vs. MacBook für lokale LLMs.',
           '[Prompt Engineering für lokale LLMs](/de/local-llms/prompt-engineering-for-local-models) — Prompts für Modelle auf Budget-Hardware optimieren.',
-          '[Chain-of-Thought-Prompting](/de/prompt-engineering/chain-of-thought-prompting) — verbessert die Ausgabequalität von DeepSeek-R1 deutlich.',
+          '[Chain-of-Thought-Prompting](/de/prompt-engineering/chain-of-thought-prompting)',
           '[Mac Mini M5 als lokaler KI-Server](/de/local-llms/mac-mini-m5-local-ai-server)',
           '[Apple Silicon M5 für lokale LLMs](/de/local-llms/apple-silicon-m5-local-llm) — Vollständiger M5-Pro/Max-Leitfaden: Benchmarks, Mac-Konfigurationen, Speicherstufen und welchen Mac man für lokale Inferenz kaufen sollte.',
           '[Apple Silicon vs. NVIDIA-GPU für lokale LLMs](/de/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Vollständiger Kosten- und Leistungsvergleich: wann ein Mac eine Budget-GPU schlägt.',
-          '[Beste Modelle für Apple Silicon 2026](/de/local-llms/best-models-apple-silicon) — Modellempfehlungen für 16-GB- bis 128-GB-Unified-Memory-Stufen.',
+          '[Beste Modelle für Apple Silicon](/de/local-llms/best-models-apple-silicon) — Modellempfehlungen für 16-GB- bis 128-GB-Unified-Memory-Stufen.',
           '[Melhores GPUs Econômicas para LLMs Locais (Português)](/pt/local-llms/best-budget-gpus-local-llm) — versão em português deste guia',
           'Für Japan-spezifische GPU-Preise, Akihabara-Händler und Gebrauchtmarkt-Optionen auf Mercari und Yahoo Auctions siehe unseren <a href="/de/prompt-bites/best-gpu-local-llm-japan-price" class="text-primary hover:underline">Leitfaden zur preiswertesten GPU für lokale LLMs in Japan</a>.',
           'Für GPU-Preise in den VAE und der Golfregion, Händler wie Sharaf DG, noon.com und Amazon.ae sowie den Gebrauchtmarkt auf dubizzle, siehe unseren <a href="/de/prompt-bites/best-gpu-local-llm-uae-price" class="text-primary hover:underline">Leitfaden zur besten Preis-Leistungs-GPU für lokale LLMs in den VAE</a>.',
@@ -1849,9 +1850,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — abgeschlossene Verkäufe auf eBay US: RX 7800 XT (abgerufen am 26. November), RTX 3090 (13.–23. November)',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — 7. November 2026: Median der Angebotspreise auf eBay US und Neupreise auf Amazon US',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — niedrigste US-Angebotspreise, nur NVIDIA-Karten (Stand 11. Oktober 2026)',
+          '[InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — Verkäufe gebrauchter RX 7800 XT (30 Tage bis 31. Dezember)',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — Median gebrauchter Angebotspreise auf eBay US vom 7. November 2026',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — niedrigste US-Angebotspreise, nur NVIDIA (Daten vom 10.–11. Dezember 2026)',
           '[llama.cpp-CUDA-Ranking](https://github.com/ggml-org/llama.cpp/discussions/15013) — von der Community eingereichte Ergebnisse für Llama 2 7B Q4_0',
           'Meta AI. (2025). „Llama 4 Model Card." — Scout-MoE-Architektur, VRAM-Anforderungen ([GitHub](https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md))',
           'Qwen Team. (2025). „Qwen3 Technical Report." — Qwen3-8B-Spezifikationen ([arXiv:2505.09388](https://arxiv.org/abs/2505.09388))',
@@ -1900,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Soll ich die RTX 5060 Ti oder RTX 4060 Ti für lokale LLMs kaufen?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Neu wählen wir die RTX 5060 Ti 16GB: Sie hat 8 GB mehr VRAM als die RTX 4060 Ti 8GB. Im llama.cpp-CUDA-Ranking (Llama 2 7B Q4_0, Community-Einreichungen) erzeugte die 5060 Ti 90,9 Tok/s und die 4060 Ti 8GB 63,9; die ältere 3060 12GB kam auf 75,6 und lag damit vor der 4060 Ti 8GB. Die Preise weichen ab: 5060 Ti 16GB neu ab 829 $ Angebotspreis (Tom’s Hardware, 21. Dezember) oder 769,99 $ auf Amazon US (GeekyInc, 7. November). 4060 Ti 8GB: Angebotsuntergrenzen 350 $ gebraucht / 419,99 $ neu (BuySellRAM) oder 517 $ Gebraucht-Median / 579,97 $ neu (GeekyInc). Angebote vom 27.–28. November: rund 800 $ bei gpuprix (28. November) und 849,99 $ auf Amazon US laut BasketPrice (27. November).',
+            text: 'Neu wählen wir die RTX 5060 Ti 16GB: Sie hat 8 GB mehr VRAM als die RTX 4060 Ti mit 8 GB. Im [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, Community-Einsendungen) erzeugte die 5060 Ti 90.9 Tok/s und die 4060 Ti 8GB 63.9; die ältere 3060 12GB kam auf 75.6 und lag vor der 4060 Ti 8GB. Die 5060 Ti 16GB gab es am 1. Januar 2027 neu ab 769,99 $ bei Micro Center ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) und für 830 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Für die 4060 Ti 8GB begannen die Wiederverkaufsangebote vom 10.–11. Dezember bei 400 $ gebraucht und 500 $ neu ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -1914,14 +1915,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Reichen 12 GB VRAM für 13B-Modelle?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Knapp, bei Q4-Quantisierung. Q8 passt nicht in 12 GB, und Q5 lässt wenig Spielraum für den Kontext. Wenn Sie 13B komfortabel wollen, peilen Sie 16 GB an.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Ja bei Q4 und Q5, nicht bei Q8. Llama 2 13B zum Beispiel ist bei Q4 ein Download von 7,4 GB und bei Q5 von 9,2 GB, bei Q8 aber 14 GB (Ollama-Bibliothek). Q5 lässt weniger Platz für Kontext; für 13B bei Q8 sollten Sie 16GB anpeilen.' },
         },
         {
           '@type': 'Question',
           name: 'Welche Netzteil-Wattzahl sollte ich zu einer GPU für 300 $ kaufen?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ein 650-W-Netzteil mit 80+ Gold ist ein üblicher Ausgangspunkt für einen Aufbau mit einer 300-$-GPU. Ein System aus einer GPU für 300 $ + CPU + Mainboard bleibt typischerweise unter etwa 400 W, prüfen Sie aber die Gesamtaufnahme Ihrer eigenen Komponenten und planen Sie Spielraum für Spitzen ein. Befolgen Sie die Angaben des Netzteil- und Kartenherstellers; dies ist keine Beratung zur elektrischen Sicherheit.',
+            text: 'Für eine RTX 3060 nennt NVIDIA 170 W Kartenleistung und 550 W benötigte Systemleistung, planen Sie also ein Netzteil mit mindestens 550 W ein. NVIDIA legt dabei einen PC mit Core i9-10900K zugrunde, Ihr System kann abweichen, und andere Karten brauchen andere Werte. Dies ist keine Beratung zur elektrischen Sicherheit.',
           },
         },
         {
@@ -1937,7 +1938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Kann ich Llama 4 Scout auf einer RTX 3060 12GB betreiben?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Normalerweise nicht. Llama 4 Scout ist ein MoE mit 17B aktiven / 109B Gesamt-Parametern und braucht in Q4 ca. 55 GB VRAM — weit mehr als eine 12-GB-Karte bietet. Nutzen Sie auf der RTX 3060 12GB stattdessen dichte Modelle: ollama pull qwen3:14b, Qwen3 8B oder Gemma 4 12B.',
+            text: 'Normalerweise nicht. Llama 4 Scout ist ein MoE mit 17B aktiven / 109B Gesamt-Parametern und braucht in Q4 ca. 67 GB VRAM — weit mehr als eine 12-GB-Karte bietet. Nutzen Sie auf der RTX 3060 12GB stattdessen dichte Modelle: ollama pull qwen3:14b, Qwen3 8B oder Gemma 4 12B.',
           },
         },
         {
@@ -1945,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Kann ich eine AMD RX 6700 oder 6800 XT statt NVIDIA für lokale LLMs verwenden?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ja, aber vorher prüfen. Die Ollama-GPU-Dokumentation führt die RX 6800 XT für Linux mit AMD ROCm; bei unserem Abruf am 2026-11-28 führte sie die RX 6700 XT nicht, und Vulkan beschreibt sie als zusätzliche AMD-GPU-Unterstützung. Klären Sie vor dem Kauf, ob Ihr Tool mit Ihrer Karte läuft. Aus unserer Sicht ist NVIDIA mit CUDA für Budget-Builds die einfachere Wahl.',
+            text: 'Ja, aber vorher prüfen. Die Ollama-GPU-Dokumentation führt die RX 6800 XT für Linux mit AMD ROCm; bei unserem Abruf am 2027-01-01 führte sie die RX 6700 XT nicht, und Vulkan beschreibt sie als zusätzliche AMD-GPU-Unterstützung. Klären Sie vor dem Kauf, ob Ihr Tool mit Ihrer Karte läuft. Aus unserer Sicht ist NVIDIA mit CUDA für Budget-Builds die einfachere Wahl.',
           },
         },
         {
@@ -1953,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Wie teste ich eine gebrauchte GPU vor dem Kauf auf VRAM-Defekte?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Testen Sie, solange Sie die Karte noch zurückgeben können. Führen Sie den VRAM-Test von OCCT (Windows) oder den GPU-Stresstest gpu-burn (Linux, NVIDIA) aus und beobachten Sie die Temperaturen mit einem Monitoring-Tool wie HWiNFO64. Ein großes Modell in Ollama zu laden und auf Abstürze oder Fehler zu achten, ist eine zusätzliche Praxisprüfung. Bestandene Tests garantieren keine fehlerfreie Karte.',
+            text: 'Testen Sie, solange Sie die Karte noch zurückgeben können. Führen Sie den VRAM-Test von OCCT oder den GPU-Stresstest gpu-burn (Linux, NVIDIA) aus und beobachten Sie die Temperaturen mit einem Monitoring-Tool wie nvidia-smi. Ein großes Modell in Ollama zu laden und auf Abstürze oder Fehler zu achten, ist eine zusätzliche Praxisprüfung. Bestandene Tests garantieren keine fehlerfreie Karte.',
           },
         },
         {
@@ -1969,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Was ist die beste Budget-NVIDIA-GPU für lokale LLM-Inferenz?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Gebraucht ist unsere Wahl die RTX 3060 12GB (Verkaufsmedian 357 $, eBay US, Stand 23. Dezember 2026, Can I Run Local). Neu wählen wir wegen der 16 GB VRAM die RTX 5060 Ti 16GB; die Quellen nennen 829 $ niedrigsten Angebotspreis (Tom’s Hardware, 21. Dezember) und 769,99 $ auf Amazon US (GeekyInc, 7. November). Das sind redaktionelle Entscheidungen, keine Benchmark-Ergebnisse. Angebote vom 27.–28. November: rund 800 $ bei gpuprix (28. November) und 849,99 $ auf Amazon US laut BasketPrice (27. November). Die Neukarten-Wahl ist eine redaktionelle Entscheidung zugunsten von CUDA, die Preisbelege sind uneinheitlich: In der GeekyInc-Erhebung vom 7. November war die AMD RX 9060 XT 16GB neu günstiger (659,99 $ gegenüber 769,99 $); wir haben sie auf dieser Seite nicht verglichen.',
+            text: 'Gebraucht: Wir wählen die RTX 3060 12GB (Median des Verkaufspreises 357 $, eBay US, Stand 23. Dezember 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Neu: Wir wählen die RTX 5060 Ti 16GB wegen ihrer 16 GB VRAM, neu ab 769,99 $ bei Micro Center am 1. Januar 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) und 830 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Dies sind redaktionelle Empfehlungen, keine Benchmark-Ergebnisse. Die Neukarte wählen wir wegen CUDA: AMDs RX 9060 XT 16GB war am selben Tag neu günstiger (ab 710 $, [vga.live](https://vga.live/gpus/arc-b580)), und wir haben sie auf dieser Seite nicht verglichen.',
           },
         },
         {
@@ -1985,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Was ist die GPU mit dem besten Preis pro GB VRAM für lokale LLMs 2026?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nach Verkäufen (eBay US; RTX 3060: Can I Run Local; übrige Karten: InsiderLLM-Ratgeber zu Gebraucht-GPUs): RTX 3060 12GB gebraucht 357 $ = rund 30 $ pro GB (232 Verkäufe, Stand 23. Dezember, Can I Run Local); RX 7800 XT 16GB gebraucht 485–560 $ = 30–35 $ pro GB (218 Angebote, abgerufen am 26. November); RTX 3090 24GB gebraucht 1.500–1.725 $ = 63–72 $ pro GB (225 Verkäufe, 13.–23. November). Auch in einer separaten Angebotsprüfung vom 7. November (GeekyInc) lag der Gebraucht-Median der 3060 (400 $, ca. 33 $ pro GB) unter dem der RX 6700 XT (425 $, ca. 35 $ pro GB). Verkaufs- und Angebotswerte nicht mischen. Nach diesen Daten war die gebrauchte 3060 unter den verglichenen Karten je GB am günstigsten.',
+            text: 'Die gebrauchte RTX 3060 12GB war mit rund 30 $ pro GB die günstigste unter den verglichenen Karten. Verkaufspreise auf eBay US: RTX 3060 12GB 357 $ (232 Verkäufe, 23. Dezember, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)); RX 7800 XT 16GB rund 645 $, also 40 $ pro GB (34 Verkäufe in den 30 Tagen bis 31. Dezember, ohne Porto, [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)); RTX 3090 24GB 1.700 $, also 71 $ pro GB (199 Verkäufe, 23. Dezember, Can I Run Local). In einer separaten Prüfung der Angebotspreise vom 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) lag die gebrauchte 3060 (400 $, rund 33 $ pro GB) ebenfalls unter der gebrauchten RX 6700 XT (425 $, rund 35 $ pro GB). Verkaufs- und Angebotspreise nicht mischen.',
           },
         },
       ],
@@ -1997,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.fr/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB sur Amazon.fr' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB sur Newegg' },
       { url: 'https://www.amazon.fr/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB sur Amazon.fr' },
-      { url: 'https://www.amazon.fr/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB sur Amazon.fr' },
+      { url: 'https://www.amazon.fr/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB sur Amazon.fr' },
     ],
     freshness_tier: 'monthly',
     next_seo_review_due: '2026-10-01',
@@ -2020,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       href: '/fr/local-llms/best-local-llm-frontends',
     },
     audience: 'Débutants exécutant leur premier LLM local sur du matériel grand public',
-    readTime: '7 min de lecture',
+    readTime: '14 min de lecture',
     educationalLevel: 'Beginner',
     primaryTerm: 'GPU économique',
     toc: [
@@ -2046,9 +2047,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12 Go** (occasion) : accueille les modèles 7B–8B en Q4/Q5 et la plupart des 13B–14B denses en Q4.',
           '**RTX 5060 Ti 16 Go** (neuve) : 4 Go de VRAM de plus que la 3060, donc plus de marge pour les 14B et le contexte long. Tous les prix vérifiés dépassent son prix conseillé de 429 $.',
           '**Bases de prix différentes :** le chiffre de la 3060 vient de ventes conclues, les autres de prix demandés ou en magasin. Chacun est indiqué.',
-          '**RTX 3060 6GB** : limitée aux modèles 3B (Phi-4 Mini, Llama 3.2 3B). Trop juste pour le 7B.',
+          '**RTX 3060 6GB** (GPU portable) : limitée aux modèles 3B (Phi-4 Mini, Llama 3.2 3B). Trop juste pour le 7B.',
           '**Modèles pour 12 Go, à notre avis :** Qwen3 14B (~9 Go) en usage général, Qwen3 8B pour le code, DeepSeek-R1 7B pour le raisonnement.',
-          '**À éviter si :** vous visez du 13B en Q8 (prévoyez 16 Go ou plus), ou des modèles 70B ou Llama 4 Scout (~55 Go ; prévoyez 48 à 64 Go ou plus, en multi-GPU ou mémoire unifiée).',
+          '**À éviter si :** vous visez du 13B en Q8 (prévoyez 16 Go ou plus), ou des modèles 70B ou Llama 4 Scout (~67 Go ; prévoyez plus de 67 Go, en multi-GPU ou mémoire unifiée).',
         ],
       },
       'rtx-3060-12gb': {
@@ -2068,13 +2069,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Modèle': 'DeepSeek-R1 7B', Taille: '7B', Quantification: 'Q4_K_M', 'VRAM utilisée': '~7 GB', 'Idéal pour': 'Raisonnement, maths' },
           { 'Modèle': 'Gemma 4 E4B', Taille: 'E4B (multimodal)', Quantification: 'Q4_K_M', 'VRAM utilisée': '~6.6 GB', 'Idéal pour': 'Vision légère, chat rapide' },
         ],
-        note: 'Les chiffres de VRAM sont approximatifs en Q4_K_M et augmentent avec le contexte. Mesures publiées sur cette carte en Q4, contexte 4K : Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)) ; ce ne sont pas nos tests. `ollama pull qwen3:14b`. Llama 4 Scout (MoE 17B actifs / 109B au total) demande ~55 Go en Q4 et ne tient normalement pas dans 12 Go. gpt-oss:20b demande 16 Go, juste hors de portée d’une carte 12 Go.',
+        note: 'Les chiffres de VRAM sont approximatifs en Q4_K_M et augmentent avec le contexte. Mesures publiées sur cette carte en Q4, contexte 4K : Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)) ; ce ne sont pas nos tests. `ollama pull qwen3:14b`. Llama 4 Scout (MoE 17B actifs / 109B au total) demande ~67 Go en Q4 et ne tient normalement pas dans 12 Go. gpt-oss:20b demande 16 Go, juste hors de portée d’une carte 12 Go.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'Que peut faire tourner la RTX 3060 6GB ?',
         content: [
-          '**La version 6 Go est très limitée.** Les modèles d’environ 3B tiennent à l’aise. Un 7B en Q4 est à l’étroit sur 6 Go : avec un contexte plus long, une partie peut passer en RAM, ce qui ralentit la génération. Les chiffres de VRAM sont approximatifs.',
+          '**La version 6 Go, la RTX 3060 Laptop GPU, est très limitée.** Les modèles d’environ 3B tiennent à l’aise. Un 7B en Q4 est à l’étroit sur 6 Go : avec un contexte plus long, une partie peut passer en RAM, ce qui ralentit la génération. Les chiffres de VRAM sont approximatifs.',
         ],
         items: [
           '**Phi-4 Mini 3.8B (Q4) :** ~3 Go de VRAM. Petit modèle généraliste, bon en maths et logique à notre avis.',
@@ -2087,22 +2088,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 vs autres GPU économiques',
-        columns: ['GPU', 'VRAM', 'Vendu US, occasion', 'Affiché, 7 nov.', 'Llama 2 7B tok/s', 'Verdict'],
+        columns: ['GPU', 'VRAM', 'Vendu US, occasion', 'Prix demandé US', 'Llama 2 7B tok/s', 'Verdict'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'Vendu US, occasion': '357 $', 'Affiché, 7 nov.': '400 $ occasion, demandé', 'Llama 2 7B tok/s': '75.6', Verdict: 'Notre choix d’occasion' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'Vendu US, occasion': '—', 'Affiché, 7 nov.': '769,99 $ neuf, Amazon', 'Llama 2 7B tok/s': '90.9', Verdict: 'Notre choix neuf' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'Vendu US, occasion': '—', 'Affiché, 7 nov.': '425 $ occasion, demandé', 'Llama 2 7B tok/s': '—', Verdict: 'AMD, pas moins cher ici' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'Vendu US, occasion': '—', 'Affiché, 7 nov.': '517 $ occ. / 579,97 $ neuf', 'Llama 2 7B tok/s': '63.9', Verdict: 'Seulement 8 Go' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'Vendu US, occasion': '—', 'Affiché, 7 nov.': '1 100 $ occ. / 1 099 $ neuf', 'Llama 2 7B tok/s': '—', Verdict: 'Plus chère, même VRAM' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', 'Vendu US, occasion': '357 $', 'Prix demandé US': '400 $ occasion, médiane (7 nov.)', 'Llama 2 7B tok/s': '75.6', Verdict: 'Notre choix d’occasion' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', 'Vendu US, occasion': '—', 'Prix demandé US': '769,99 $ neuf, magasin (1 janv.)', 'Llama 2 7B tok/s': '90.9', Verdict: 'Notre choix neuf' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', 'Vendu US, occasion': '—', 'Prix demandé US': '425 $ occasion, médiane (7 nov.)', 'Llama 2 7B tok/s': '—', Verdict: 'AMD, pas moins cher ici' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', 'Vendu US, occasion': '—', 'Prix demandé US': '400 $ occ. / 500 $ neuf (déc.)', 'Llama 2 7B tok/s': '63.9', Verdict: 'Seulement 8 Go' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', 'Vendu US, occasion': '—', 'Prix demandé US': '699,99 $ occ. / 724,99 $ neuf (déc.)', 'Llama 2 7B tok/s': '—', Verdict: 'Plus chère, même VRAM' },
         ],
-        note: '**Prix de vente :** RTX 3060 12 Go, médiane de 357 $ sur 232 ventes eBay US, livraison comprise, relevée le 23 décembre 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Prix affichés :** une seule source et une seule date, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre : occasion = médiane demandée des annonces d’achat immédiat sur eBay US ; neuf = annonce en stock la moins chère sur Amazon US. Ne comparez pas directement ventes et prix demandés. D’autres sources diffèrent : [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) relevait le 11 octobre des minimums demandés plus bas (4060 Ti 8 Go 350 $ occasion / 419,99 $ neuve ; 4070 Super 620 $ occasion / 699,99 $ neuve). **Vitesse :** [classement CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, génération sans flash attention, envoyée par des membres de la communauté avec des versions différentes ; ce ne sont pas nos tests et cela ne vaut pas pour d’autres modèles. Sources des prix affichés et du classement consultées le 2026-11-28. Prix en dollars américains ; en France ils peuvent différer. Les annonces des 27–28 novembre : environ 800 $ sur [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 novembre) et 849,99 $ sur Amazon US selon [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 novembre). Le choix en neuf est éditorial, motivé par CUDA, et les données de prix ne tranchent pas : dans le relevé GeekyInc du 7 novembre, l’AMD RX 9060 XT 16 Go neuve était moins chère (659,99 $ contre 769,99 $), et nous ne l’avons pas comparée sur cette page.',
+        note: '**Prix de vente :** RTX 3060 12 Go, médiane de 357 $ sur 232 ventes eBay US, livraison comprise, relevée le 23 décembre 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **Prix demandés :** RTX 3060 et RX 6700 XT sont les médianes des annonces d’occasion en achat immédiat sur eBay US du 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)) ; la RTX 5060 Ti est le prix neuf le plus bas en magasin au 1er janvier 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) ; RTX 4060 Ti 8 Go et RTX 4070 Super sont les annonces de revente les plus basses, occasion et neuf, des 10 et 11 décembre ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Ne comparez pas directement ventes et prix demandés. **Vitesse :** [classement CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, génération sans flash attention, envoyée par des membres de la communauté avec des builds différents ; ce ne sont pas nos tests et cela ne vaut pas pour d’autres modèles. Autres annonces de RTX 5060 Ti 16 Go au 1er janvier 2027 : 830 $ chez [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) et 1 037,80 $ pour une carte MSI sur Amazon US selon [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti). Le choix de la carte neuve est éditorial, pour CUDA : la AMD RX 9060 XT 16 Go neuve était moins chère au 1er janvier 2027 (dès 710 $, [vga.live](https://vga.live/gpus/arc-b580)), et nous ne l’avons pas comparée sur cette page. Les prix en France peuvent varier.',
       },
       'vram-7b': {
         title: 'Combien de VRAM faut-il pour les modèles 7B ?',
         content: [
-          '**Les modèles 7B quantifiés en Q4 (4 bits) réclament 6-8GB de VRAM ; en Q5 (5 bits) 7-9GB ; en Q8 (8 bits) 8-10GB.**',
+          '**Les modèles 7B en Q4 (4 bits) pèsent environ 4,4 à 4,7 Go au téléchargement, et Mistral 7B en Q8 7,7 Go ([bibliothèque Ollama](https://ollama.com/library/mistral/tags)) ; ajoutez de la place pour le contexte.**',
           'En pratique : **8GB est le strict minimum** pour une inférence confortable sur des modèles 7B en Q4, avec de la marge pour le traitement par lots.',
-          'Les cartes 6GB (RTX 2060) fonctionnent techniquement mais exigent une optimisation agressive et ne laissent aucune marge pour des lots plus importants.',
+          'Les cartes de 6 Go sont justes pour les modèles 7B en Q4 et laissent peu de place au contexte.',
           'Si vous êtes limité à moins de 8 GB de VRAM, vous pouvez tout de même exécuter des LLM locaux efficacement — **[voir les modèles optimisés pour la vitesse sur du matériel 4–8 GB](/fr/local-llms/fastest-local-llms-low-end-pcs)**.',
           'Le coût du GPU n\'est qu\'un aspect de l\'économie ; le coût des tokens en est un autre. L\'inférence locale élimine les frais d\'API par token, mais la longueur du prompt influe toujours sur la latence et le débit. Pour le panorama complet des coûts — tokens, paliers tarifaires et stratégies d\'optimisation — voir [tokens, coûts et limites : l\'économie du prompting IA](https://www.promptquorum.com/fr/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).',
         ],
@@ -2112,7 +2113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Meilleurs modèles par usage sur RTX 3060',
         content: [
           '**Choisissez votre modèle selon vos besoins réels, pas selon le nombre de paramètres.** Voici les meilleurs choix pour chaque usage sur RTX 3060 12GB :',
-          'Le matériel économique fait tourner de plus petits modèles — mais un prompting habile comble l\'écart de qualité. Le [guide d\'ingénierie de prompts](https://www.promptquorum.com/fr/prompt-engineering) couvre des techniques comme la chaîne de pensée et la sortie structurée qui aident les petits modèles à se surpasser. Une charge concrète qui tient sur le palier RTX 3060 12 GB est la revue automatisée de pull requests — voir [Revue de code par LLM local en CI/CD](/fr/power-local-llm/local-llm-code-review-ci-cd) pour le schéma GitHub Actions qui fait tourner Qwen3 8B sur les PR avec exactement ce matériel.',
+          'Le matériel économique fait tourner de plus petits modèles — mais un prompting habile comble l\'écart de qualité. Le [guide d\'ingénierie de prompts](https://www.promptquorum.com/fr/prompt-engineering) couvre des techniques comme la chaîne de pensée et la sortie structurée qui aident les petits modèles à se surpasser. Une charge concrète qui tient sur le palier RTX 3060 12 GB est la revue automatisée de pull requests — voir [Revue de code par LLM local en CI/CD](/fr/power-local-llm/local-llm-code-review-ci-cd) pour le schéma GitHub Actions.',
         ],
         items: [
           '**Chat / Q&R :** `ollama run qwen3:14b` — 14B dense, ~9 GB de VRAM, meilleure qualité sur 12 GB. Pour une option plus légère : `ollama run qwen3:8b` à ~7 GB.',
@@ -2121,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rédaction / Créatif :** `ollama run mistral:7b` — bon suivi des instructions (selon notre évaluation). Sortie propre et structurée. Bon pour rédiger et réécrire.',
           '**Vision / Images :** `ollama run gemma4:12b` — multimodal (accepte les images). Utilise ~8 GB de VRAM. Pour un choix plus léger, `ollama run gemma4:e4b` à ~6.6 GB. Décrit des photos, lit des captures d\'écran, analyse des graphiques.',
           '**Confidentialité / Hors ligne :** n\'importe lequel des précédents. L\'inférence tourne en local par défaut : vos prompts restent sur votre machine, sauf si un outil que vous ajoutez les envoie à l\'extérieur. Aucune connexion n\'est requise après le téléchargement du modèle ; vérifiez les réglages de mise à jour et de télémétrie de votre environnement d\'exécution.',
-          '**Domotique / IA toujours active :** `ollama run phi4-mini` — Phi-4 Mini (3.8B, ~3 GB de VRAM) gère les requêtes vocales Home Assistant sur un mini PC sans GPU dédié. Voir [meilleur matériel pour une IA domotique locale →](/fr/smart-home/best-hardware-for-local-smart-home).',
+          '**Domotique / IA toujours active :** `ollama run phi4-mini` — Phi-4 Mini (3,8B, téléchargement de 2,5 Go) est assez petit pour être essayé avec l’[intégration Ollama](https://www.home-assistant.io/integrations/ollama/) de Home Assistant. Voir [meilleur matériel pour une IA domotique locale →](/fr/smart-home/best-hardware-for-local-smart-home).',
         ],
       },
       'used-vs-new': {
@@ -2136,9 +2137,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erreurs courantes avec les GPU économiques',
         items: [
           'Acheter une carte 4GB en s\'attendant à une inférence 7B fluide — vous rencontrerez constamment des erreurs de mémoire insuffisante.',
-          'Associer un GPU à 300 $ à une alimentation à 30 $ — la chute de tension tue la stabilité. Une alimentation 650 W 80+ Gold est un point de départ courant pour une configuration avec un GPU à 300 $ ; vérifiez la consommation cumulée de vos composants et les recommandations du fabricant de la carte (ce n\'est pas un conseil de sécurité électrique).',
-          'Croire que de la RAM DDR5 et un CPU i9 accélèrent l\'inférence LLM ; ils apportent généralement peu en inférence 100 % GPU. La bande passante de la VRAM du GPU est l\'un des principaux goulots d\'étranglement pour la vitesse d\'inférence.',
-          'Croire que Llama 4 Scout tient dans 12 Go. Scout est un MoE de 17B actifs / 109B au total qui demande ~55 Go en Q4. Sur une RTX 3060 12 Go, utilisez des modèles denses : Qwen3 14B (~9 Go), Qwen3 8B ou Gemma 4 12B.',
+          'Négliger la vérification de l’alimentation. NVIDIA indique pour la RTX 3060 170 W de consommation de la carte et 550 W de puissance système requise ; vérifiez la consommation cumulée de vos composants et les consignes du fabricant (ceci n’est pas un conseil de sécurité électrique).',
+          'Croire qu’une RAM plus rapide ou un CPU haut de gamme accélèrent l’inférence ; quand le modèle tient entièrement en VRAM, ils apportent généralement peu, selon nous. La bande passante de la VRAM est l’un des principaux goulots d’étranglement de la vitesse d’inférence.',
+          'Croire que Llama 4 Scout tient dans 12 Go. Scout est un MoE de 17B actifs / 109B au total qui demande ~67 Go en Q4. Sur une RTX 3060 12 Go, utilisez des modèles denses : Qwen3 14B (~9 Go), Qwen3 8B ou Gemma 4 12B.',
           'Acheter une carte 16 GB juste pour les modèles 13B. Une RTX 3060 12 GB fait déjà tourner Qwen3 14B en Q4. Passez au 16 GB uniquement si vous avez spécifiquement besoin de gpt-oss:20b (16 GB), de modèles denses 20B+ ou de plus de marge de contexte.',
         ],
       },
@@ -2160,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Faut-il acheter une RTX 5060 Ti ou une RTX 4060 Ti pour les LLM locaux ?',
-            a: 'En neuf, nous choisissons la RTX 5060 Ti 16 Go : elle a 8 Go de VRAM de plus que la RTX 4060 Ti 8 Go. Dans le [classement CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, résultats de la communauté), la 5060 Ti a généré 90,9 tok/s et la 4060 Ti 8 Go 63,9 ; la 3060 12 Go, plus ancienne, a atteint 75,6, devant la 4060 Ti 8 Go. Les prix diffèrent : 5060 Ti 16 Go neuve à partir de 829 $ demandés ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 décembre) ou 769,99 $ sur Amazon US ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre). 4060 Ti 8 Go : minimums demandés 350 $ occasion / 419,99 $ neuve ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) ou médiane demandée 517 $ occasion / 579,97 $ neuve ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Les annonces des 27–28 novembre : environ 800 $ sur [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 novembre) et 849,99 $ sur Amazon US selon [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 novembre).',
+            a: 'En neuf, nous choisissons la RTX 5060 Ti 16 Go : elle a 8 Go de VRAM de plus que la RTX 4060 Ti 8 Go. Dans le [classement CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, résultats de la communauté), la 5060 Ti a généré 90.9 tok/s et la 4060 Ti 8GB 63.9 ; la 3060 12GB, plus ancienne, atteint 75.6, devant la 4060 Ti 8GB. La 5060 Ti 16 Go démarrait à 769,99 $ neuve chez Micro Center au 1er janvier 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), et à 830 $ chez [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Pour la 4060 Ti 8 Go, les annonces de revente des 10 et 11 décembre démarraient à 400 $ d’occasion et 500 $ neuve ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: 'Puis-je utiliser une AMD RX 7900 XT ou RX 7900 XTX à la place ?',
@@ -2168,11 +2169,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les 12GB de VRAM suffisent-ils pour les modèles 13B ?',
-            a: 'Tout juste, en quantification Q4. Le Q8 ne tient pas dans 12 Go et le Q5 laisse peu de marge pour le contexte. Si vous voulez du 13B confortable, visez 16GB.',
+            a: 'Oui en Q4 et Q5, non en Q8. Llama 2 13B, par exemple, pèse 7,4 Go au téléchargement en Q4 et 9,2 Go en Q5, mais 14 Go en Q8 (bibliothèque Ollama). Q5 laisse moins de place au contexte ; pour un 13B en Q8, visez 16GB.',
           },
           {
             q: 'Quelle puissance d\'alimentation acheter avec un GPU à 300 $ ?',
-            a: 'Une alimentation 650 W 80+ Gold est un point de départ courant pour une configuration avec un GPU à 300 $. Un système composé d\'un GPU à 300 $ + CPU + carte mère reste généralement sous environ 400W, mais vérifiez la consommation cumulée de vos propres composants et prévoyez de la marge pour les pics. Suivez les recommandations du fabricant de l\'alimentation et de la carte ; ceci n\'est pas un conseil de sécurité électrique.',
+            a: 'Pour une RTX 3060, NVIDIA indique 170 W de consommation de la carte et 550 W de puissance système requise : prévoyez donc une alimentation d’au moins 550 W. NVIDIA calcule ce chiffre avec un PC à Core i9-10900K, votre configuration peut différer, et d’autres cartes demandent d’autres valeurs. Ceci n’est pas un conseil de sécurité électrique.',
           },
           {
             q: 'Puis-je faire tourner Ollama avec un GPU économique à 300 $ ?',
@@ -2180,15 +2181,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je faire tourner Llama 4 Scout sur une RTX 3060 12GB ?',
-            a: 'Normalement non. Llama 4 Scout est un MoE de 17B actifs / 109B au total qui demande ~55 Go de VRAM en Q4, bien au-delà d’une carte 12 Go. Sur la RTX 3060 12 Go, utilisez des modèles denses : `ollama pull qwen3:14b`, Qwen3 8B ou Gemma 4 12B.',
+            a: 'Normalement non. Llama 4 Scout est un MoE de 17B actifs / 109B au total qui demande ~67 Go de VRAM en Q4, bien au-delà d’une carte 12 Go. Sur la RTX 3060 12 Go, utilisez des modèles denses : `ollama pull qwen3:14b`, Qwen3 8B ou Gemma 4 12B.',
           },
           {
             q: 'Puis-je utiliser une AMD RX 6700 ou 6800 XT au lieu d\'une NVIDIA pour les LLM locaux ?',
-            a: 'Oui, mais vérifiez d’abord. La [documentation GPU d’Ollama](https://docs.ollama.com/gpu) liste la RX 6800 XT pour Linux avec AMD ROCm ; lors de notre consultation du 2026-11-28, elle ne listait pas la RX 6700 XT, et elle présente Vulkan comme une prise en charge supplémentaire des GPU AMD. Vérifiez avant l’achat que votre outil fonctionne avec votre carte. À notre avis, NVIDIA avec CUDA reste le choix le plus simple pour une configuration économique.',
+            a: 'Oui, mais vérifiez d’abord. La [documentation GPU d’Ollama](https://docs.ollama.com/gpu) liste la RX 6800 XT pour Linux avec AMD ROCm ; lors de notre consultation du 2027-01-01, elle ne listait pas la RX 6700 XT, et elle présente Vulkan comme une prise en charge supplémentaire des GPU AMD. Vérifiez avant l’achat que votre outil fonctionne avec votre carte. À notre avis, NVIDIA avec CUDA reste le choix le plus simple pour une configuration économique.',
           },
           {
             q: 'Comment tester une VRAM défectueuse sur un GPU d\'occasion avant l\'achat ?',
-            a: 'Testez tant que vous pouvez encore retourner la carte. Lancez le test de VRAM d\'OCCT (Windows) ou le test de stress GPU gpu-burn (Linux, NVIDIA) et surveillez les températures avec un outil de supervision comme HWiNFO64. Charger un gros modèle dans Ollama et guetter les plantages ou les erreurs constitue une vérification pratique de plus. Réussir ces tests ne garantit pas une carte sans défaut.',
+            a: 'Testez tant que vous pouvez encore retourner la carte. Lancez le test de VRAM d\'OCCT ou le test de stress GPU gpu-burn (Linux, NVIDIA) et surveillez les températures avec un outil de supervision comme nvidia-smi. Charger un gros modèle dans Ollama et guetter les plantages ou les erreurs constitue une vérification pratique de plus. Réussir ces tests ne garantit pas une carte sans défaut.',
           },
           {
             q: 'Puis-je faire évoluer mon GPU actuel pour exécuter de plus gros modèles plus tard ?',
@@ -2196,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel est le meilleur GPU NVIDIA économique pour l\'inférence LLM locale ?',
-            a: 'En occasion, notre choix est la RTX 3060 12 Go (médiane de vente 357 $, eBay US, relevé le 23 décembre 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). En neuf, la RTX 5060 Ti 16 Go pour ses 16 Go de VRAM ; les sources donnent 829 $ de prix demandé le plus bas ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 décembre) et 769,99 $ sur Amazon US ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre). Ce sont des choix éditoriaux, pas des résultats de benchmarks. Les annonces des 27–28 novembre : environ 800 $ sur [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 novembre) et 849,99 $ sur Amazon US selon [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 novembre). Le choix en neuf est éditorial, motivé par CUDA, et les données de prix ne tranchent pas : dans le relevé GeekyInc du 7 novembre, l’AMD RX 9060 XT 16 Go neuve était moins chère (659,99 $ contre 769,99 $), et nous ne l’avons pas comparée sur cette page.',
+            a: 'D’occasion : nous choisissons la RTX 3060 12 Go (prix de vente médian 357 $, eBay US, relevé le 23 décembre 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). En neuf : nous choisissons la RTX 5060 Ti 16 Go pour ses 16 Go de VRAM, dès 769,99 $ neuve chez Micro Center au 1er janvier 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) et 830 $ chez [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Ce sont des choix éditoriaux, pas des résultats de benchmarks. La carte neuve est choisie pour CUDA : la AMD RX 9060 XT 16 Go neuve était moins chère le même jour (dès 710 $, [vga.live](https://vga.live/gpus/arc-b580)), et nous ne l’avons pas comparée sur cette page.',
           },
           {
             q: 'Comment l\'AMD 6800XT se compare-t-elle à la RTX 4070 pour l\'inférence IA ?',
@@ -2204,14 +2205,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel est le meilleur GPU au prix par Go de VRAM pour les LLM locaux en 2026 ?',
-            a: 'Sur les ventes conclues (eBay US ; RTX 3060 : Can I Run Local ; autres cartes : [guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)) : RTX 3060 12 Go d’occasion 357 $ = environ 30 $ par Go (232 ventes, relevées le 23 décembre, Can I Run Local) ; RX 7800 XT 16 Go d’occasion 485–560 $ = 30–35 $ par Go (218 annonces, relevées le 26 novembre) ; RTX 3090 24 Go d’occasion 1 500–1 725 $ = 63–72 $ par Go (225 ventes, 13–23 novembre). Dans un relevé distinct de prix demandés du 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), la médiane de la 3060 d’occasion (400 $, environ 33 $/Go) était aussi sous celle de la RX 6700 XT (425 $, environ 35 $/Go). Ne mélangez pas ventes et prix demandés. D’après ces données, la 3060 d’occasion était la moins chère par Go parmi les cartes comparées.',
+            a: 'La RTX 3060 12 Go d’occasion, à environ 30 $ par Go, était la moins chère par Go des cartes comparées. Ventes sur eBay US : RTX 3060 12 Go 357 $ (232 ventes, 23 décembre, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)) ; RX 7800 XT 16 Go environ 645 $, soit 40 $ par Go (34 ventes sur les 30 jours jusqu’au 31 décembre, hors port, [guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)) ; RTX 3090 24 Go 1 700 $, soit 71 $ par Go (199 ventes, 23 décembre, Can I Run Local). Dans un relevé distinct des prix demandés le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), la 3060 d’occasion (400 $, environ 33 $ par Go) était aussi sous la RX 6700 XT d’occasion (425 $, environ 35 $ par Go). Ne mélangez pas ventes et prix demandés.',
           },
         ],
       },
       relatedReading: {
         title: 'Lectures complémentaires',
         items: [
-          '[Mini PC AMD Ryzen AI Max+ (2026)](/fr/local-llms/best-amd-mini-pc-local-llm)',
+          '[Mini PC AMD Ryzen AI Max+](/fr/local-llms/best-amd-mini-pc-local-llm)',
           '[Combien de VRAM pour les LLM locaux](/fr/local-llms/how-much-vram-local-llm)',
           '[RTX 5090 vs RTX 4090](/fr/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[GPU d\'occasion pour LLM locaux](/fr/local-llms/used-gpus-for-local-llms)',
@@ -2219,11 +2220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Calculateur de VRAM](/fr/local-llms/vram-calculator-local-llm)',
           '[Portable ou fixe pour les LLM locaux](/fr/local-llms/laptop-vs-desktop-local-llm) — Comparaison complète des plateformes : fixe avec GPU vs MacBook pour les LLM locaux.',
           '[Ingénierie de prompts pour LLM locaux](/fr/local-llms/prompt-engineering-for-local-models) — optimisez vos prompts pour les modèles sur matériel économique.',
-          '[Prompting en chaîne de pensée](/fr/prompt-engineering/chain-of-thought-prompting) — améliore nettement la qualité de sortie de DeepSeek-R1.',
+          '[Prompting en chaîne de pensée](/fr/prompt-engineering/chain-of-thought-prompting)',
           '[Mac Mini M5 comme serveur IA local](/fr/local-llms/mac-mini-m5-local-ai-server)',
           '[Apple Silicon M5 pour LLM locaux](/fr/local-llms/apple-silicon-m5-local-llm) — Guide complet M5 Pro/Max : benchmarks, configurations Mac, paliers de mémoire et quel Mac acheter pour l\'inférence locale.',
           '[Apple Silicon vs GPU NVIDIA pour LLM locaux](/fr/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — Comparaison complète coût et performance : quand un Mac bat un GPU économique.',
-          '[Meilleurs modèles pour Apple Silicon 2026](/fr/local-llms/best-models-apple-silicon) — Recommandations de modèles pour les paliers de mémoire unifiée 16GB–128GB.',
+          '[Meilleurs modèles pour Apple Silicon](/fr/local-llms/best-models-apple-silicon) — Recommandations de modèles pour les paliers de mémoire unifiée 16GB–128GB.',
           '[Melhores GPUs Econômicas para LLMs Locais (Português)](/pt/local-llms/best-budget-gpus-local-llm) — versão em português deste guia',
           'Pour les prix des GPU au Japon, les détaillants d\'Akihabara et les options du marché de l\'occasion sur Mercari et Yahoo Auctions, voir notre <a href="/fr/prompt-bites/best-gpu-local-llm-japan-price" class="text-primary hover:underline">guide du GPU au meilleur rapport qualité-prix pour LLM locaux au Japon</a>.',
           'Pour les prix des GPU aux Émirats arabes unis et dans le Golfe, des détaillants comme Sharaf DG, noon.com et Amazon.ae, ainsi que le marché de l\'occasion sur dubizzle, voir notre <a href="/fr/prompt-bites/best-gpu-local-llm-uae-price" class="text-primary hover:underline">guide du GPU au meilleur rapport qualité-prix pour LLM locaux aux EAU</a>.',
@@ -2236,9 +2237,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — ventes conclues sur eBay US : RX 7800 XT (relevé le 26 novembre), RTX 3090 (13–23 novembre)',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — 7 novembre 2026 : médiane demandée sur eBay US et prix neufs sur Amazon US',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — prix demandés les plus bas aux États-Unis, NVIDIA seulement (données du 11 octobre 2026)',
+          '[guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) — ventes de RX 7800 XT d’occasion (30 jours jusqu’au 31 décembre)',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) — médianes des prix demandés d’occasion sur eBay US du 7 novembre 2026',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — prix demandés les plus bas aux États-Unis, NVIDIA uniquement (données des 10 et 11 décembre 2026)',
           '[classement CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) — résultats Llama 2 7B Q4_0 envoyés par la communauté',
           'Meta AI. (2025). « Llama 4 Model Card. » — architecture MoE de Scout, besoins en VRAM ([GitHub](https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md))',
           'Qwen Team. (2025). « Qwen3 Technical Report. » — spécifications de Qwen3 8B ([arXiv:2505.09388](https://arxiv.org/abs/2505.09388))',
@@ -2287,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Faut-il acheter une RTX 5060 Ti ou une RTX 4060 Ti pour les LLM locaux ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'En neuf, nous choisissons la RTX 5060 Ti 16 Go : elle a 8 Go de VRAM de plus que la RTX 4060 Ti 8 Go. Dans le classement CUDA de llama.cpp (Llama 2 7B Q4_0, résultats de la communauté), la 5060 Ti a généré 90,9 tok/s et la 4060 Ti 8 Go 63,9 ; la 3060 12 Go, plus ancienne, a atteint 75,6, devant la 4060 Ti 8 Go. Les prix diffèrent : 5060 Ti 16 Go neuve à partir de 829 $ demandés (Tom’s Hardware, 21 décembre) ou 769,99 $ sur Amazon US (GeekyInc, 7 novembre). 4060 Ti 8 Go : minimums demandés 350 $ occasion / 419,99 $ neuve (BuySellRAM) ou médiane demandée 517 $ occasion / 579,97 $ neuve (GeekyInc). Les annonces des 27–28 novembre : environ 800 $ sur gpuprix (28 novembre) et 849,99 $ sur Amazon US selon BasketPrice (27 novembre).',
+            text: 'En neuf, nous choisissons la RTX 5060 Ti 16 Go : elle a 8 Go de VRAM de plus que la RTX 4060 Ti 8 Go. Dans le [classement CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (Llama 2 7B Q4_0, résultats de la communauté), la 5060 Ti a généré 90.9 tok/s et la 4060 Ti 8GB 63.9 ; la 3060 12GB, plus ancienne, atteint 75.6, devant la 4060 Ti 8GB. La 5060 Ti 16 Go démarrait à 769,99 $ neuve chez Micro Center au 1er janvier 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), et à 830 $ chez [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Pour la 4060 Ti 8 Go, les annonces de revente des 10 et 11 décembre démarraient à 400 $ d’occasion et 500 $ neuve ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -2301,14 +2302,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Les 12GB de VRAM suffisent-ils pour les modèles 13B ?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Tout juste, en quantification Q4. Le Q8 ne tient pas dans 12 Go et le Q5 laisse peu de marge pour le contexte. Si vous voulez du 13B confortable, visez 16GB.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Oui en Q4 et Q5, non en Q8. Llama 2 13B, par exemple, pèse 7,4 Go au téléchargement en Q4 et 9,2 Go en Q5, mais 14 Go en Q8 (bibliothèque Ollama). Q5 laisse moins de place au contexte ; pour un 13B en Q8, visez 16GB.' },
         },
         {
           '@type': 'Question',
           name: 'Quelle puissance d\'alimentation acheter avec un GPU à 300 $ ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Une alimentation 650 W 80+ Gold est un point de départ courant pour une configuration avec un GPU à 300 $. Un système composé d\'un GPU à 300 $ + CPU + carte mère reste généralement sous environ 400W, mais vérifiez la consommation cumulée de vos propres composants et prévoyez de la marge pour les pics. Suivez les recommandations du fabricant de l\'alimentation et de la carte ; ceci n\'est pas un conseil de sécurité électrique.',
+            text: 'Pour une RTX 3060, NVIDIA indique 170 W de consommation de la carte et 550 W de puissance système requise : prévoyez donc une alimentation d’au moins 550 W. NVIDIA calcule ce chiffre avec un PC à Core i9-10900K, votre configuration peut différer, et d’autres cartes demandent d’autres valeurs. Ceci n’est pas un conseil de sécurité électrique.',
           },
         },
         {
@@ -2324,7 +2325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Puis-je faire tourner Llama 4 Scout sur une RTX 3060 12GB ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Normalement non. Llama 4 Scout est un MoE de 17B actifs / 109B au total qui demande ~55 Go de VRAM en Q4, bien au-delà d’une carte 12 Go. Sur la RTX 3060 12 Go, utilisez des modèles denses : ollama pull qwen3:14b, Qwen3 8B ou Gemma 4 12B.',
+            text: 'Normalement non. Llama 4 Scout est un MoE de 17B actifs / 109B au total qui demande ~67 Go de VRAM en Q4, bien au-delà d’une carte 12 Go. Sur la RTX 3060 12 Go, utilisez des modèles denses : ollama pull qwen3:14b, Qwen3 8B ou Gemma 4 12B.',
           },
         },
         {
@@ -2332,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Puis-je utiliser une AMD RX 6700 ou 6800 XT au lieu d\'une NVIDIA pour les LLM locaux ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Oui, mais vérifiez d’abord. La documentation GPU d’Ollama liste la RX 6800 XT pour Linux avec AMD ROCm ; lors de notre consultation du 2026-11-28, elle ne listait pas la RX 6700 XT, et elle présente Vulkan comme une prise en charge supplémentaire des GPU AMD. Vérifiez avant l’achat que votre outil fonctionne avec votre carte. À notre avis, NVIDIA avec CUDA reste le choix le plus simple pour une configuration économique.',
+            text: 'Oui, mais vérifiez d’abord. La documentation GPU d’Ollama liste la RX 6800 XT pour Linux avec AMD ROCm ; lors de notre consultation du 2027-01-01, elle ne listait pas la RX 6700 XT, et elle présente Vulkan comme une prise en charge supplémentaire des GPU AMD. Vérifiez avant l’achat que votre outil fonctionne avec votre carte. À notre avis, NVIDIA avec CUDA reste le choix le plus simple pour une configuration économique.',
           },
         },
         {
@@ -2340,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Comment tester une VRAM défectueuse sur un GPU d\'occasion avant l\'achat ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Testez tant que vous pouvez encore retourner la carte. Lancez le test de VRAM d\'OCCT (Windows) ou le test de stress GPU gpu-burn (Linux, NVIDIA) et surveillez les températures avec un outil de supervision comme HWiNFO64. Charger un gros modèle dans Ollama et guetter les plantages ou les erreurs constitue une vérification pratique de plus. Réussir ces tests ne garantit pas une carte sans défaut.',
+            text: 'Testez tant que vous pouvez encore retourner la carte. Lancez le test de VRAM d\'OCCT ou le test de stress GPU gpu-burn (Linux, NVIDIA) et surveillez les températures avec un outil de supervision comme nvidia-smi. Charger un gros modèle dans Ollama et guetter les plantages ou les erreurs constitue une vérification pratique de plus. Réussir ces tests ne garantit pas une carte sans défaut.',
           },
         },
         {
@@ -2356,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Quel est le meilleur GPU NVIDIA économique pour l\'inférence LLM locale ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'En occasion, notre choix est la RTX 3060 12 Go (médiane de vente 357 $, eBay US, relevé le 23 décembre 2026, Can I Run Local). En neuf, la RTX 5060 Ti 16 Go pour ses 16 Go de VRAM ; les sources donnent 829 $ de prix demandé le plus bas (Tom’s Hardware, 21 décembre) et 769,99 $ sur Amazon US (GeekyInc, 7 novembre). Ce sont des choix éditoriaux, pas des résultats de benchmarks. Les annonces des 27–28 novembre : environ 800 $ sur gpuprix (28 novembre) et 849,99 $ sur Amazon US selon BasketPrice (27 novembre). Le choix en neuf est éditorial, motivé par CUDA, et les données de prix ne tranchent pas : dans le relevé GeekyInc du 7 novembre, l’AMD RX 9060 XT 16 Go neuve était moins chère (659,99 $ contre 769,99 $), et nous ne l’avons pas comparée sur cette page.',
+            text: 'D’occasion : nous choisissons la RTX 3060 12 Go (prix de vente médian 357 $, eBay US, relevé le 23 décembre 2026, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). En neuf : nous choisissons la RTX 5060 Ti 16 Go pour ses 16 Go de VRAM, dès 769,99 $ neuve chez Micro Center au 1er janvier 2027 ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)) et 830 $ chez [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb). Ce sont des choix éditoriaux, pas des résultats de benchmarks. La carte neuve est choisie pour CUDA : la AMD RX 9060 XT 16 Go neuve était moins chère le même jour (dès 710 $, [vga.live](https://vga.live/gpus/arc-b580)), et nous ne l’avons pas comparée sur cette page.',
           },
         },
         {
@@ -2372,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Quel est le meilleur GPU au prix par Go de VRAM pour les LLM locaux en 2026 ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sur les ventes conclues (eBay US ; RTX 3060 : Can I Run Local ; autres cartes : guide InsiderLLM des GPU d’occasion) : RTX 3060 12 Go d’occasion 357 $ = environ 30 $ par Go (232 ventes, relevées le 23 décembre, Can I Run Local) ; RX 7800 XT 16 Go d’occasion 485–560 $ = 30–35 $ par Go (218 annonces, relevées le 26 novembre) ; RTX 3090 24 Go d’occasion 1 500–1 725 $ = 63–72 $ par Go (225 ventes, 13–23 novembre). Dans un relevé distinct de prix demandés du 7 novembre (GeekyInc), la médiane de la 3060 d’occasion (400 $, environ 33 $/Go) était aussi sous celle de la RX 6700 XT (425 $, environ 35 $/Go). Ne mélangez pas ventes et prix demandés. D’après ces données, la 3060 d’occasion était la moins chère par Go parmi les cartes comparées.',
+            text: 'La RTX 3060 12 Go d’occasion, à environ 30 $ par Go, était la moins chère par Go des cartes comparées. Ventes sur eBay US : RTX 3060 12 Go 357 $ (232 ventes, 23 décembre, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)) ; RX 7800 XT 16 Go environ 645 $, soit 40 $ par Go (34 ventes sur les 30 jours jusqu’au 31 décembre, hors port, [guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)) ; RTX 3090 24 Go 1 700 $, soit 71 $ par Go (199 ventes, 23 décembre, Can I Run Local). Dans un relevé distinct des prix demandés le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), la 3060 d’occasion (400 $, environ 33 $ par Go) était aussi sous la RX 6700 XT d’occasion (425 $, environ 35 $ par Go). Ne mélangez pas ventes et prix demandés.',
           },
         },
       ],
@@ -2384,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.co.jp/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB（Amazon.co.jp）' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB（Newegg）' },
       { url: 'https://www.amazon.co.jp/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB（Amazon.co.jp）' },
-      { url: 'https://www.amazon.co.jp/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB（Amazon.co.jp）' },
+      { url: 'https://www.amazon.co.jp/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB（Amazon.co.jp）' },
       { url: 'https://kakaku.com/search_results/RTX%203060%2012GB/', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', label: '価格.comで「RTX 3060 12GB」の最安値を確認' },
       { url: 'https://kakaku.com/search_results/RTX%205060%20Ti%2016GB/', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', label: '価格.comで「RTX 5060 Ti 16GB」の最安値を確認', priceRange: '770-850' },
       {
@@ -2392,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         productName: 'NVIDIA RTX 4070 Super 12GB',
         productCategory: 'gpu',
         label: '価格.comで「RTX 4070 Super 12GB」の最安値を確認',
-        priceRange: '700-1099',
+        priceRange: '700-1055',
       },
     ],
     designSkin: 'hub',
@@ -2402,7 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '**ローカルLLM向けで最もおすすめのバジェットGPUは、約$357の中古RTX 3060 12GBです。Qwen3 14Bを31〜35 tok/s、Qwen3 8Bを55〜61 tok/sで動かせます。新品なら約$770からのRTX 5060 Ti 16GBを選びます。**順位は価格、VRAM、CUDA対応で決めています。速度は他媒体がQ4・コンテキスト4Kで実測した値です（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。コンテキストが長いと遅くなります。中古価格はeBay米国の成約232件の中央値（2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）です。新品価格は2027年1月1日時点のMicro Center店頭価格で、オンラインは約$830からです（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。',
     metaDescription: 'ローカルLLM向け最適バジェットGPUは中古RTX 3060 12GB（約$357）。Qwen3 14Bが31〜35 tok/s。新品はRTX 5060 Ti 16GB。',
     heroImage: '/images/best-budget-gpus-local-llm-model-speeds-hero-ja.webp',
-    nextStep: { text: 'GPUは決まりましたか？次はモデルを動かすための最適なソフトウェアを選びましょう。', label: 'ローカルLLMベストフロントエンド2026 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: 'GPUは決まりましたか？次はモデルを動かすための最適なソフトウェアを選びましょう。', label: 'ローカルLLMベストフロントエンド →', href: '/local-llms/best-local-llm-frontends' },
     quickAnswerTop: {
       question: 'ローカルLLM向けの最良のバジェットGPUは2026年時点で何ですか？',
       answer: 'ローカルLLM向けで最もおすすめのバジェットGPUは、約$357の中古RTX 3060 12GBです。Qwen3 14Bを31〜35 tok/s、Qwen3 8Bを55〜61 tok/sで動かせます。新品なら約$770からのRTX 5060 Ti 16GBを選びます。順位は価格、VRAM、CUDA対応で決めています。速度は他媒体がQ4・コンテキスト4Kで実測した値です（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。コンテキストが長いと遅くなります。中古価格はeBay米国の成約232件の中央値（2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）です。新品価格は2027年1月1日時点のMicro Center店頭価格で、オンラインは約$830からです（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。',
@@ -2411,14 +2412,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'RTX 5060 Ti 16GB新品：16GBを選ぶ新品の本命 — 約$770から',
         '中古RX 6700 XT 12GB：AMDの代替 — 11月7日の提示中央値は$425で、同じ調査の3060（$400）を上回る',
         'RTX 4060 Ti 8GB：VRAMは8GBのみ — 価格は情報源で大きく異なる',
-        'RTX 4070 Super 12GB：3060と同じVRAMで、11月7日の提示価格ははるかに高い',
+        'RTX 4070 Super 12GB：VRAMは3060と同じで提示価格は大きく上回ります（中古$699.99、12月10〜11日）',
       ],
       updatedDate: '2026-11-28',
     },
     publishDate: '2026-04-05',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**ローカルLLM向けで最もおすすめのバジェットGPUは、約$357の中古RTX 3060 12GBです。Qwen3 14Bを31〜35 tok/s、Qwen3 8Bを55〜61 tok/sで動かせます。新品なら約$770からのRTX 5060 Ti 16GBを選びます。**順位は価格、VRAM、CUDA対応で決めています。速度は他媒体がQ4・コンテキスト4Kで実測した値です（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。コンテキストが長いと遅くなります。中古価格はeBay米国の成約232件の中央値（2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）です。新品価格は2027年1月1日時点のMicro Center店頭価格で、オンラインは約$830からです（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。',
-    readTime: '7分で読める',
+    readTime: '14分で読める',
     educationalLevel: 'Intermediate',
     primaryTerm: 'ローカルLLMの予算GPU',
     toc: [
@@ -2444,9 +2445,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB**（中古）：Q4/Q5の7B〜8Bモデルと、Q4のほとんどの密な13B〜14Bが収まります。',
           '**RTX 5060 Ti 16GB**（新品）：3060より4GB多く、14Bモデルや長いコンテキストに余裕があります。確認した価格はすべて希望小売価格$429を上回ります。',
           '**価格の基準は異なります：**3060は成約データ、ほかは提示価格や小売価格で、それぞれ明記しています。',
-          '**RTX 3060 6GB**：3Bモデルのみ（Phi-4 Mini、Llama 3.2 3B）。7Bには不足。',
+          '**RTX 3060 6GB**（ノートPC向けGPU）：3Bモデルのみ（Phi-4 Mini、Llama 3.2 3B）。7Bには不足。',
           '**12GB向けのモデル（当社の見解）：**汎用はQwen3 14B（約9GB）、コーディングはQwen3 8B、推論はDeepSeek-R1 7Bです。',
-          '**対象外：** 13BのQ8を使いたい場合（16GB以上が目安）、または70BモデルやLlama 4 Scout（約55GB）を使いたい場合（複数GPUかユニファイドメモリで48〜64GB以上が目安）。',
+          '**対象外：** 13BのQ8を使いたい場合（16GB以上が目安）、または70BモデルやLlama 4 Scout（約67GB）を使いたい場合（複数GPUかユニファイドメモリで67GBを超える容量が目安）。',
         ],
       },
       'rtx-3060-12gb': {
@@ -2470,12 +2471,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'モデル': 'DeepSeek-R1 7B', 'サイズ': '7B', '量子化': 'Q4_K_M', 'VRAM使用': '~7 GB', '最適用途': '推論、数学' },
           { 'モデル': 'Gemma 4 E4B', 'サイズ': 'E4B（マルチモーダル）', '量子化': 'Q4_K_M', 'VRAM使用': '~6.6 GB', '最適用途': '軽量ビジョン、高速チャット' },
         ],
-        note: 'VRAM値はQ4_K_Mのおおよその値で、コンテキスト長とともに増えます。このカードでの公開実測値（Q4、コンテキスト4K）：Qwen3 14Bは31〜35 tok/s、Qwen3 8Bは55〜61 tok/s（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。当社の計測ではありません。 `ollama pull qwen3:14b`。Llama 4 Scout（アクティブ17B／全体109BのMoE）はQ4で約55GBが必要で、通常12GBには収まりません。gpt-oss:20bは16GBが必要で、12GBカードにはわずかに届きません。',
+        note: 'VRAM値はQ4_K_Mのおおよその値で、コンテキスト長とともに増えます。このカードでの公開実測値（Q4、コンテキスト4K）：Qwen3 14Bは31〜35 tok/s、Qwen3 8Bは55〜61 tok/s（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。当社の計測ではありません。 `ollama pull qwen3:14b`。Llama 4 Scout（アクティブ17B／全体109BのMoE）はQ4で約67GBが必要で、通常12GBには収まりません。gpt-oss:20bは16GBが必要で、12GBカードにはわずかに届きません。',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'RTX 3060 6GBで何が動く？',
-        content: ['**6GB版は大きく制限されます。**3B前後のモデルは余裕をもって収まります。Q4の7Bは6GBでは余裕がありません。コンテキストが長いと一部がメインメモリに移り、生成が遅くなることがあります。VRAM値はおおよそです。'],
+        content: ['**6GB版（RTX 3060 Laptop GPU）は制約が大きいカードです。**3B前後のモデルは余裕をもって収まります。Q4の7Bは6GBでは余裕がありません。コンテキストが長いと一部がメインメモリに移り、生成が遅くなることがあります。VRAM値はおおよそです。'],
         items: [
           '**Phi-4 Mini 3.8B（Q4）：**約3GB。小型の汎用モデルで、当社の見解では数学と論理に向きます。',
           '**Llama 3.2 3B（Q4）：**約2.5GB。簡単なチャットや質疑応答向け。',
@@ -2487,23 +2488,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 vs 他のバジェットGPU',
-        columns: ['GPU', 'VRAM', '米国成約（中古）', '掲載価格（11/7）', 'Llama 2 7B tok/s', '評価'],
+        columns: ['GPU', 'VRAM', '米国成約（中古）', '米国の提示価格', 'Llama 2 7B tok/s', '評価'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', '米国成約（中古）': '$357', '掲載価格（11/7）': '中古$400（提示）', 'Llama 2 7B tok/s': '75.6', '評価': '中古の選定' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', '米国成約（中古）': '—', '掲載価格（11/7）': '新品$769.99（Amazon）', 'Llama 2 7B tok/s': '90.9', '評価': '新品の選定（16GB）' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', '米国成約（中古）': '—', '掲載価格（11/7）': '中古$425（提示）', 'Llama 2 7B tok/s': '—', '評価': 'AMD、ここでは安くない' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', '米国成約（中古）': '—', '掲載価格（11/7）': '中古$517／新品$579.97', 'Llama 2 7B tok/s': '63.9', '評価': '8GBのみ' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', '米国成約（中古）': '—', '掲載価格（11/7）': '中古$1,100／新品$1,099', 'Llama 2 7B tok/s': '—', '評価': '同VRAMで高価' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', '米国成約（中古）': '$357', '米国の提示価格': '中古中央値$400（11/7）', 'Llama 2 7B tok/s': '75.6', '評価': '中古の選定' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', '米国成約（中古）': '—', '米国の提示価格': '新品$769.99・店頭（1/1）', 'Llama 2 7B tok/s': '90.9', '評価': '新品の選定（16GB）' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', '米国成約（中古）': '—', '米国の提示価格': '中古中央値$425（11/7）', 'Llama 2 7B tok/s': '—', '評価': 'AMD、ここでは安くない' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', '米国成約（中古）': '—', '米国の提示価格': '中古$400／新品$500（12月）', 'Llama 2 7B tok/s': '63.9', '評価': '8GBのみ' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', '米国成約（中古）': '—', '米国の提示価格': '中古$699.99／新品$724.99（12月）', 'Llama 2 7B tok/s': '—', '評価': '同VRAMで高価' },
         ],
-        note: '**成約価格：**RTX 3060 12GBはeBay米国の成約232件の中央値で$357（送料込み、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。**掲載価格：**情報源と日付を統一（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）。中古はeBay米国の即決出品の提示価格中央値、新品はAmazon米国の在庫ありの最安出品です。成約価格と提示価格は直接比較しないでください。他の情報源とは差があり、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)は10月11日により低い米国の最低提示価格を掲載していました（4060 Ti 8GB中古$350／新品$419.99、4070 Super中古$620／新品$699.99）。**速度：**[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)のLlama 2 7B Q4_0、フラッシュアテンションなしの生成速度。コミュニティが異なるビルドで投稿したもので、当社の計測ではなく、他のモデルの目安にもなりません。掲載価格とスコアボードの出典の参照日：2026-11-28。価格は米ドルで、日本では異なる場合があります。11月27〜28日の掲載は、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)で約$800（11月28日）、[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)によるとAmazon米国で$849.99（11月27日）でした。新品の選定はCUDAを重視した編集上の判断で、価格の根拠は一様ではありません。11月7日のGeekyIncの調査ではAMD RX 9060 XT 16GBの新品のほうが安く（$659.99対$769.99）、本ページでは同カードを比較していません。',
+        note: '**成約価格：**RTX 3060 12GBはeBay米国の成約232件の中央値で$357（送料込み、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。**提示価格：**RTX 3060とRX 6700 XTは11月7日のeBay米国の中古即決価格の中央値（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）、RTX 5060 Tiは2027年1月1日の店頭新品最安値（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）、RTX 4060 Ti 8GBとRTX 4070 Superは12月10〜11日の中古・新品の再販最安値（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）です。成約価格と提示価格は直接比較しないでください。**速度：**[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)、Llama 2 7B Q4_0、flash attentionなしの生成速度。コミュニティ投稿でビルドが異なり、当社のテストではなく、他モデルの目安にもなりません。2027年1月1日時点のRTX 5060 Ti 16GBの他の掲載は、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)で$830、[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)によればAmazon米国のMSI製が$1,037.80です。新品の選定はCUDAを理由にした編集部の判断です。AMD RX 9060 XT 16GBの新品は2027年1月1日時点でより安く（$710から、[vga.live](https://vga.live/gpus/arc-b580)）、このページでは比較していません。価格は地域や販売店により異なります。',
       },
       'vram-7b': {
         id: 'vram-7b',
         title: '7Bモデルに必要なVRAMは？',
         content: [
-          'Q4（4ビット）で量子化された7Bモデルは**6～8GB VRAM**を必要とし、Q5（5ビット）は**7～9GB**、Q8（8ビット）は**8～10GB**を必要とします。',
+          '**7BモデルはQ4（4ビット）で約4.4〜4.7GB、Mistral 7BのQ8は7.7GBのダウンロードです（[Ollamaライブラリ](https://ollama.com/library/mistral/tags)）。これにコンテキスト分の余裕が必要です。**',
           '実際には：**8GBは最低限**で、Q4で7Bモデルでの快適な推論とバッチ処理用のスペースがあります。',
-          '6GBカード（RTX 2060）は技術的に機能しますがアグレッシブな最適化が必要で、より高いバッチに余裕がありません。',
+          '6GBカードはQ4の7Bモデルでは余裕が少なく、コンテキストに回せる容量もわずかです。',
           'GPUコストは経済性の一面であり、トークンコストはもう一面です。ローカル推論はAPIのトークン課金を排除しますが、プロンプト長は依然としてレイテンシとスループットに影響します。トークン、価格体系、最適化戦略を含むコスト全体像については、[トークン、コスト、制限：AIプロンプティングの経済学](https://www.promptquorum.com/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)をご覧ください。関連ガイド：[低スペックPC向け最速ローカルLLM 2026](/ja/local-llms/fastest-local-llms-low-end-pcs)。',
         ],
       },
@@ -2512,7 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3060でのユースケース別最適モデル',
         content: [
           '**パラメータ数ではなく、実際のニーズに基づいてモデルを選択してください：**',
-          'バジェットハードウェアは小さなモデルを実行しますが、巧みなプロンプティングが品質差を縮めます。[プロンプトエンジニアリングガイド](https://www.promptquorum.com/ja/prompt-engineering)では、Chain-of-Thoughtや構造化出力など、小さなモデルの実力を引き出すテクニックを解説しています。RTX 3060 12 GB の VRAM に収まる具体的なワークロードのひとつが、プルリクエストの自動レビューです。まさに同じハードウェア上で Qwen3 8B を PR にぶつける GitHub Actions のパターンは、[CI/CD でのローカル LLM コードレビュー](/ja/power-local-llm/local-llm-code-review-ci-cd)で解説しています。',
+          'バジェットハードウェアは小さなモデルを実行しますが、巧みなプロンプティングが品質差を縮めます。[プロンプトエンジニアリングガイド](https://www.promptquorum.com/ja/prompt-engineering)では、Chain-of-Thoughtや構造化出力など、小さなモデルの実力を引き出すテクニックを解説しています。RTX 3060 12 GB の VRAM に収まる具体的なワークロードのひとつが、プルリクエストの自動レビューです。GitHub Actions のパターンは、[CI/CD でのローカル LLM コードレビュー](/ja/power-local-llm/local-llm-code-review-ci-cd)で解説しています。',
         ],
         items: [
           '**チャット / Q&A：** `ollama run qwen3:14b` — 稠密14B、~9GB VRAM、12GBで最良品質。軽量オプションは `ollama run qwen3:8b`（~7GB）。',
@@ -2521,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ライティング / クリエイティブ：** `ollama run mistral:7b` — 良好な指示従行（当社評価）。',
           '**ビジョン / 画像：** `ollama run gemma4:12b` — マルチモーダル。~8 GB VRAM。軽量な選択肢は `ollama run gemma4:e4b`（~6.6 GB）。',
           '**プライバシー / オフライン：** 上記すべて。推論は標準でローカルで実行され、追加したツールが外部へ送信しない限りプロンプトはお使いのPC内にとどまります。モデルのダウンロード後はインターネット不要ですが、ランタイムの更新・テレメトリ設定を確認してください。',
-          '**ホームオートメーション / 常時稼働AI：** `ollama run phi4-mini` — Phi-4 Mini（3.8B、~3 GB VRAM）は専用GPUなしのミニPCでHome Assistantの音声クエリを処理します。[ローカルスマートホームAIの最適ハードウェア →](/smart-home/best-hardware-for-local-smart-home)をご覧ください。',
+          '**ホームオートメーション／常時稼働AI：**`ollama run phi4-mini` — Phi-4 Mini（3.8B、ダウンロード2.5GB）は小型で、Home Assistantの[Ollama連携](https://www.home-assistant.io/integrations/ollama/)で試せます。[ローカルスマートホームAIの最適ハードウェア →](/smart-home/best-hardware-for-local-smart-home)をご覧ください。',
         ],
       },
       'used-vs-new': {
@@ -2538,9 +2539,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくあるバジェットGPUの間違い',
         items: [
           '4GBのカードを購入してスムーズな7B推論を期待する。常にメモリ不足エラーが発生します。',
-          '300ドルのGPUを30ドルのPSU（電源）と組み合わせます。電圧サグは安定性を殺します。650W・80+ Gold認定の電源は、米国価格$300のGPU構成で一般的な出発点です。パーツの合計消費電力とカードメーカーの指示を確認してください（電気安全に関する助言ではありません）。',
-          'DDR5 RAMとi9 CPUがLLM推論を高速化すると想定する。GPUのみの推論では、通常あまり効果はありません。GPU VRAMバンド幅は推論速度に影響する主なボトルネックの一つです。',
-          'Llama 4 Scoutが12GBに収まると考えること。Scoutはアクティブ17B／全体109BのMoEで、Q4で約55GBが必要です。RTX 3060 12GBでは密なモデルを使ってください：Qwen3 14B（約9GB）、Qwen3 8B、Gemma 4 12B。',
+          '電源の確認を省くこと。NVIDIAはRTX 3060について、カードの消費電力170W、必要なシステム電源550Wと示しています。パーツの合計消費電力とカードメーカーの指示を確認してください（電気安全に関する助言ではありません）。',
+          '高速なメインメモリや上位CPUでLLM推論が速くなると考えること。モデルがVRAMに収まっていれば、当社の見解では通常あまり効果はありません。GPUのVRAM帯域は推論速度の主なボトルネックの一つです。',
+          'Llama 4 Scoutが12GBに収まると考えること。Scoutはアクティブ17B／全体109BのMoEで、Q4で約67GBが必要です。RTX 3060 12GBでは密なモデルを使ってください：Qwen3 14B（約9GB）、Qwen3 8B、Gemma 4 12B。',
           '13Bモデルのためだけに16GBカードを買う。RTX 3060 12GBはすでにQwen3 14BをQ4で実行できます。gpt-oss:20b（16GB）、稠密20B以上のモデル、またはコンテキストの余裕が特に必要な場合にのみ16GBへ上げてください。',
         ],
       },
@@ -2560,16 +2561,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'RTX 3060 12GBは2026年でもまだ価値があるか？', a: 'はい。4年以上前のカードですが、当社の評価では、12GB VRAMは今もほとんどの主要モデルに対応できます。Qwen3 14B、Qwen3 8B、Gemma 4 12B、Ministral 3 8BのQ4はこのメモリに収まります。すべての7B-8Bモデルとほとんどの稠密13B-14Bモデルに対応します。' },
           {
             q: 'ローカルLLM用にRTX 5060 TiまたはRTX 4060 Tiを購入すべきか？',
-            a: '新品はRTX 5060 Ti 16GBを選びます。8GB版RTX 4060 TiよりVRAMが8GB多いためです。[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)（Llama 2 7B Q4_0、コミュニティ投稿）では5060 Tiが90.9 tok/s、4060 Ti 8GBが63.9で、より古い3060 12GBは75.6と4060 Ti 8GBを上回りました。価格は情報源で異なります。新品5060 Ti 16GBは最低提示$829（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、12月21日）、Amazon米国では$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）。4060 Ti 8GBは最低提示で中古$350／新品$419.99（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）、または中古の提示中央値$517／新品$579.97（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）です。11月27〜28日の掲載は、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)で約$800（11月28日）、[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)によるとAmazon米国で$849.99（11月27日）でした。',
+            a: '新品はRTX 5060 Ti 16GBを選びます。8GB版RTX 4060 TiよりVRAMが8GB多いためです。[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)（Llama 2 7B Q4_0、コミュニティ投稿）では5060 Tiが90.9 tok/s、4060 Ti 8GBが63.9でした。旧世代の3060 12GBは75.6で、4060 Ti 8GBを上回ります。5060 Ti 16GBの新品は2027年1月1日時点でMicro Centerが$769.99から（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)が$830でした。4060 Ti 8GBは12月10〜11日の再販で中古$400、新品$500からです（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。',
           },
           {
             q: 'AMD RX 7900 XTまたはRX 7900 XTXを代わりに使用できるか？',
             a: 'はい。[OllamaのGPUドキュメント](https://docs.ollama.com/gpu)では両カードともLinuxとWindowsでAMD ROCmによる対応が示されています。NVIDIAのCUDAとは別のソフトウェア基盤なので、使う予定の各ツールがお使いのカードに対応するか確認してください。当社の見解では、初心者にはCUDAが使えるRTXのほうが始めやすいです。',
           },
-          { q: '12GB VRAMは13Bモデルに十分か？', a: 'かろうじて、Q4量子化でなら。Q8は12GBに収まらず、Q5はコンテキスト用の余裕がわずかです。13Bを快適に実行したいなら16GBを目指してください。' },
+          { q: '12GB VRAMは13Bモデルに十分か？', a: 'Q4とQ5なら使えますが、Q8は入りません。例えばLlama 2 13BはQ4で7.4GB、Q5で9.2GB、Q8では14GBのダウンロードです（Ollamaライブラリ）。Q5はコンテキストの余裕が減ります。13BをQ8で使うなら16GBを目安にしてください。' },
           {
             q: '米ドル$300のGPUに合わせるべきPSU電力は？',
-            a: '650W・80+ Gold認証の電源は、米国価格$300のGPU構成で一般的な出発点です。$300のGPU+CPU+マザーボードの構成では通常およそ400W未満に収まりますが、ご自身のパーツの合計消費電力を確認し、スパイクへの余裕を持たせてください。電源とカードのメーカーの指示に従ってください。これは電気安全に関する助言ではありません。',
+            a: 'RTX 3060について、NVIDIAはカードの消費電力170W、必要なシステム電源550Wと示しているため、550W以上の電源を目安にしてください。この値はCore i9-10900K搭載PCが前提なので構成によって異なり、他のカードには別の値が必要です。これは電気安全に関する助言ではありません。',
           },
           {
             q: '米ドル$300のバジェットGPUでOllamaを実行できるか？',
@@ -2577,13 +2578,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'RTX 3060 12GBでLlama 4 Scoutを実行できるか？',
-            a: '通常は実行できません。Llama 4 Scoutはアクティブ17B／全体109BのMoEで、Q4で約55GBのVRAMが必要です。12GBカードを大きく超えます。RTX 3060 12GBでは密なモデルを使ってください：`ollama pull qwen3:14b`、Qwen3 8B、Gemma 4 12B。',
+            a: '通常は実行できません。Llama 4 Scoutはアクティブ17B／全体109BのMoEで、Q4で約67GBのVRAMが必要です。12GBカードを大きく超えます。RTX 3060 12GBでは密なモデルを使ってください：`ollama pull qwen3:14b`、Qwen3 8B、Gemma 4 12B。',
           },
-          { q: '購入前に中古GPUのVRAM不良をどうテストするか？', a: '返品できる期間内にテストしてください。OCCTのVRAMテスト（Windows）またはGPUストレステストのgpu-burn（Linux、NVIDIA）を実行し、HWiNFO64などの監視ツールで温度を確認します。Ollamaで大きなモデルを読み込み、クラッシュやエラーが出ないかを見るのも実用的な追加確認です。これらのテストに合格しても、不具合がないことは保証されません。' },
+          { q: '購入前に中古GPUのVRAM不良をどうテストするか？', a: '返品できる期間内にテストしてください。OCCTのVRAMテストまたはGPUストレステストのgpu-burn（Linux、NVIDIA）を実行し、nvidia-smiなどの監視ツールで温度を確認します。Ollamaで大きなモデルを読み込み、クラッシュやエラーが出ないかを見るのも実用的な追加確認です。これらのテストに合格しても、不具合がないことは保証されません。' },
           { q: '後で大きなモデルを実行するためにGPUをアップグレードできるか？', a: 'はい、デスクトップPCでのGPUアップグレードは簡単です。RTX 3060 12GBから始めて、後でRTX 4090や5090にアップグレードできます。PCIeスロットは世代をまたいで後方互換性があります。より大きなカードを取り付ける前に、電源容量、電源コネクタ、ケース内のスペースを確認してください（電気安全に関する助言ではありません）。' },
           {
             q: 'ローカルLLM推論に最適なバジェットNVIDIA GPUは？',
-            a: '中古で当社が選ぶのはRTX 3060 12GBです（成約中央値$357、eBay米国、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。新品は16GB VRAMを理由にRTX 5060 Ti 16GBで、情報源の価格は最低提示$829（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、12月21日）とAmazon米国$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）です。編集上の選定で、ベンチマーク結果ではありません。11月27〜28日の掲載は、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)で約$800（11月28日）、[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)によるとAmazon米国で$849.99（11月27日）でした。新品の選定はCUDAを重視した編集上の判断で、価格の根拠は一様ではありません。11月7日のGeekyIncの調査ではAMD RX 9060 XT 16GBの新品のほうが安く（$659.99対$769.99）、本ページでは同カードを比較していません。',
+            a: '中古で当社が選ぶのはRTX 3060 12GBです（成約中央値$357、eBay米国、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。新品は16GB VRAMを理由にRTX 5060 Ti 16GBで、2027年1月1日時点でMicro Centerが$769.99から（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)が$830です。これらは編集部の選定で、ベンチマーク結果ではありません。新品はCUDAを理由に選んでいます。AMD RX 9060 XT 16GBの新品は同じ日により安く（$710から、[vga.live](https://vga.live/gpus/arc-b580)）、このページでは比較していません。',
           },
           {
             q: 'AMD 6800XTはAI推論でRTX 4070とどう比較されるか？',
@@ -2591,11 +2592,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026年のローカルLLM向けGB単価が最良のGPUは？',
-            a: '成約データ（eBay米国。RTX 3060はCan I Run Local、他のカードは[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）では、中古RTX 3060 12GB $357＝1GBあたり約$30（232件、12月23日確認、Can I Run Local）、中古RX 7800 XT 16GB $485〜560＝$30〜35（218件、11月26日取得）、中古RTX 3090 24GB $1,500〜1,725＝$63〜72（225件、11月13〜23日）です。別の11月7日の提示価格調査（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）でも、中古3060の中央値（$400、約$33/GB）は中古RX 6700 XT（$425、約$35/GB）を下回りました。成約価格と提示価格は混ぜないでください。このデータでは、比較したカードの中で中古3060が1GBあたり最も安価でした。',
+            a: '中古RTX 3060 12GBは1GBあたり約$30で、比較したカードの中で最も安価でした。eBay米国の成約価格：RTX 3060 12GB $357（232件、12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）、RX 7800 XT 16GB 約$645＝1GBあたり$40（12月31日までの30日間で34件、送料別、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）、RTX 3090 24GB $1,700＝1GBあたり$71（199件、12月23日確認、Can I Run Local）。11月7日の提示価格の調査（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）でも、中古3060（$400、約$33/GB）は中古RX 6700 XT（$425、約$35/GB）を下回りました。成約価格と提示価格は混ぜないでください。',
           },
           {
             q: 'ローカルLLM用にAMD RX 6700または6800 XTをNVIDIAの代わりに使えますか？',
-            a: 'はい、ただし事前に確認してください。[OllamaのGPUドキュメント](https://docs.ollama.com/gpu)ではRX 6800 XTがLinuxでAMD ROCmによる対応とされています。2026-11-28の確認時点でRX 6700 XTは掲載されておらず、VulkanはAMD GPUの追加対応手段と説明されています。購入前に、使うツールがそのカードで動くか確認してください。当社の見解では、バジェット構成にはCUDAが使えるNVIDIAのほうが手軽です。',
+            a: 'はい、ただし事前に確認してください。[OllamaのGPUドキュメント](https://docs.ollama.com/gpu)ではRX 6800 XTがLinuxでAMD ROCmによる対応とされています。2027-01-01の確認時点でRX 6700 XTは掲載されておらず、VulkanはAMD GPUの追加対応手段と説明されています。購入前に、使うツールがそのカードで動くか確認してください。当社の見解では、バジェット構成にはCUDAが使えるNVIDIAのほうが手軽です。',
           },
           {
             q: 'LLM推論に最も安いGPUは？',
@@ -2607,7 +2608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '日本の100Vの電源環境でGPUやPSUを使うときに確認すべきことは？',
-            a: 'GPUはPCケース内で電源ユニット（PSU）から給電されるため、PSUの対応電圧と必要な出力（W）をメーカーの仕様で確認するのが基本です。本ページの650W・80+ Goldは$300クラスのGPU構成での一般的な出発点であり、電気安全に関する助言ではありません。海外から直接輸入する場合は、電源ユニット（PSE表示）と国内保証・サポートの有無を購入前に確認してください。',
+            a: 'GPUはPCケース内で電源ユニット（PSU）から給電されるため、PSUの対応電圧と必要な出力（W）をメーカーの仕様で確認するのが基本です。本ページの550Wは、NVIDIAがRTX 3060向けに示す必要システム電源の値であり、電気安全に関する助言ではありません。海外から直接輸入する場合は、電源ユニット（PSE表示）と国内保証・サポートの有無を購入前に確認してください。',
           },
           {
             q: '日本でのGPU価格はどこで比較できますか？',
@@ -2639,9 +2640,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：eBay米国の成約データ。RX 7800 XT（11月26日取得）、RTX 3090（11月13〜23日）',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)：2026年11月7日のeBay米国提示価格中央値とAmazon米国の新品価格',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)：米国の最低提示価格（NVIDIAのみ、2026年10月11日のデータ）',
+          '[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：中古RX 7800 XTの成約（12月31日までの30日間）',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)：2026年11月7日のeBay米国の中古提示価格中央値',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)：米国の最安提示価格、NVIDIAのみ（2026年12月10〜11日のデータ）',
           '[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)：コミュニティが投稿したLlama 2 7B Q4_0の結果',
         ],
       },
@@ -2654,7 +2655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       name: 'ローカルLLM向けの最高のバジェットGPU',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '中古RTX 3060 12GB：中古の選定 — 成約中央値$357（米国、2026年12月23日確認）' },
-        { '@type': 'ListItem', position: 2, name: '新品RTX 5060 Ti 16GB：16GBを理由に新品で選定 — 情報源により$769.99〜849.99' },
+        { '@type': 'ListItem', position: 2, name: '新品RTX 5060 Ti 16GB：16GBを理由に新品で選定 — 情報源により$769.99〜830' },
         { '@type': 'ListItem', position: 3, name: '中古RX 6700 XT 12GB：AMDの代替 — 11月7日の提示中央値は$425で、同じ調査の3060（$400）を上回る' },
         { '@type': 'ListItem', position: 4, name: 'RTX 4060 Ti 8GB：VRAMは8GBのみ — 価格は情報源で大きく異なる' },
         { '@type': 'ListItem', position: 5, name: 'RTX 4070 Super 12GB：3060と同じVRAMで、11月7日の提示価格ははるかに高い' },
@@ -2684,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ローカルLLM用にRTX 5060 TiまたはRTX 4060 Tiを購入すべきか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '新品はRTX 5060 Ti 16GBを選びます。8GB版RTX 4060 TiよりVRAMが8GB多いためです。llama.cppのCUDAスコアボード（Llama 2 7B Q4_0、コミュニティ投稿）では5060 Tiが90.9 tok/s、4060 Ti 8GBが63.9で、より古い3060 12GBは75.6と4060 Ti 8GBを上回りました。価格は情報源で異なります。新品5060 Ti 16GBは最低提示$829（Tom’s Hardware、12月21日）、Amazon米国では$769.99（GeekyInc、11月7日）。4060 Ti 8GBは最低提示で中古$350／新品$419.99（BuySellRAM）、または中古の提示中央値$517／新品$579.97（GeekyInc）です。11月27〜28日の掲載は、gpuprixで約$800（11月28日）、BasketPriceによるとAmazon米国で$849.99（11月27日）でした。',
+            text: '新品はRTX 5060 Ti 16GBを選びます。8GB版RTX 4060 TiよりVRAMが8GB多いためです。[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)（Llama 2 7B Q4_0、コミュニティ投稿）では5060 Tiが90.9 tok/s、4060 Ti 8GBが63.9でした。旧世代の3060 12GBは75.6で、4060 Ti 8GBを上回ります。5060 Ti 16GBの新品は2027年1月1日時点でMicro Centerが$769.99から（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)が$830でした。4060 Ti 8GBは12月10〜11日の再販で中古$400、新品$500からです（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。',
           },
         },
         {
@@ -2695,12 +2696,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '12GB VRAMは13Bモデルに十分か？',
-          acceptedAnswer: { '@type': 'Answer', text: 'かろうじて、Q4量子化でなら。Q8は12GBに収まらず、Q5はコンテキスト用の余裕がわずかです。13Bを快適に実行したいなら16GBを目指してください。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Q4とQ5なら使えますが、Q8は入りません。例えばLlama 2 13BはQ4で7.4GB、Q5で9.2GB、Q8では14GBのダウンロードです（Ollamaライブラリ）。Q5はコンテキストの余裕が減ります。13BをQ8で使うなら16GBを目安にしてください。' },
         },
         {
           '@type': 'Question',
           name: '米ドル$300のGPUに合わせるべきPSU電力は？',
-          acceptedAnswer: { '@type': 'Answer', text: '650W・80+ Gold認証の電源は、米国価格$300のGPU構成で一般的な出発点です。$300のGPU+CPU+マザーボードの構成では通常およそ400W未満に収まりますが、ご自身のパーツの合計消費電力を確認し、スパイクへの余裕を持たせてください。電源とカードのメーカーの指示に従ってください。これは電気安全に関する助言ではありません。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'RTX 3060について、NVIDIAはカードの消費電力170W、必要なシステム電源550Wと示しているため、550W以上の電源を目安にしてください。この値はCore i9-10900K搭載PCが前提なので構成によって異なり、他のカードには別の値が必要です。これは電気安全に関する助言ではありません。' },
         },
         {
           '@type': 'Question',
@@ -2713,12 +2714,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'RTX 3060 12GBでLlama 4 Scoutを実行できるか？',
-          acceptedAnswer: { '@type': 'Answer', text: '通常は実行できません。Llama 4 Scoutはアクティブ17B／全体109BのMoEで、Q4で約55GBのVRAMが必要です。12GBカードを大きく超えます。RTX 3060 12GBでは密なモデルを使ってください：ollama pull qwen3:14b、Qwen3 8B、Gemma 4 12B。' },
+          acceptedAnswer: { '@type': 'Answer', text: '通常は実行できません。Llama 4 Scoutはアクティブ17B／全体109BのMoEで、Q4で約67GBのVRAMが必要です。12GBカードを大きく超えます。RTX 3060 12GBでは密なモデルを使ってください：ollama pull qwen3:14b、Qwen3 8B、Gemma 4 12B。' },
         },
         {
           '@type': 'Question',
           name: '購入前に中古GPUのVRAM不良をどうテストするか？',
-          acceptedAnswer: { '@type': 'Answer', text: '返品できる期間内にテストしてください。OCCTのVRAMテスト（Windows）またはGPUストレステストのgpu-burn（Linux、NVIDIA）を実行し、HWiNFO64などの監視ツールで温度を確認します。Ollamaで大きなモデルを読み込み、クラッシュやエラーが出ないかを見るのも実用的な追加確認です。これらのテストに合格しても、不具合がないことは保証されません。' },
+          acceptedAnswer: { '@type': 'Answer', text: '返品できる期間内にテストしてください。OCCTのVRAMテストまたはGPUストレステストのgpu-burn（Linux、NVIDIA）を実行し、nvidia-smiなどの監視ツールで温度を確認します。Ollamaで大きなモデルを読み込み、クラッシュやエラーが出ないかを見るのも実用的な追加確認です。これらのテストに合格しても、不具合がないことは保証されません。' },
         },
         {
           '@type': 'Question',
@@ -2730,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ローカルLLM推論に最適なバジェットNVIDIA GPUは？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '中古で当社が選ぶのはRTX 3060 12GBです（成約中央値$357、eBay米国、2026年12月23日確認、Can I Run Local）。新品は16GB VRAMを理由にRTX 5060 Ti 16GBで、情報源の価格は最低提示$829（Tom’s Hardware、12月21日）とAmazon米国$769.99（GeekyInc、11月7日）です。編集上の選定で、ベンチマーク結果ではありません。11月27〜28日の掲載は、gpuprixで約$800（11月28日）、BasketPriceによるとAmazon米国で$849.99（11月27日）でした。新品の選定はCUDAを重視した編集上の判断で、価格の根拠は一様ではありません。11月7日のGeekyIncの調査ではAMD RX 9060 XT 16GBの新品のほうが安く（$659.99対$769.99）、本ページでは同カードを比較していません。',
+            text: '中古で当社が選ぶのはRTX 3060 12GBです（成約中央値$357、eBay米国、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。新品は16GB VRAMを理由にRTX 5060 Ti 16GBで、2027年1月1日時点でMicro Centerが$769.99から（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)が$830です。これらは編集部の選定で、ベンチマーク結果ではありません。新品はCUDAを理由に選んでいます。AMD RX 9060 XT 16GBの新品は同じ日により安く（$710から、[vga.live](https://vga.live/gpus/arc-b580)）、このページでは比較していません。',
           },
         },
         {
@@ -2746,13 +2747,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '2026年のローカルLLM向けGB単価が最良のGPUは？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '成約データ（eBay米国。RTX 3060はCan I Run Local、他のカードはInsiderLLMの中古GPU購入ガイド）では、中古RTX 3060 12GB $357＝1GBあたり約$30（232件、12月23日確認、Can I Run Local）、中古RX 7800 XT 16GB $485〜560＝$30〜35（218件、11月26日取得）、中古RTX 3090 24GB $1,500〜1,725＝$63〜72（225件、11月13〜23日）です。別の11月7日の提示価格調査（GeekyInc）でも、中古3060の中央値（$400、約$33/GB）は中古RX 6700 XT（$425、約$35/GB）を下回りました。成約価格と提示価格は混ぜないでください。このデータでは、比較したカードの中で中古3060が1GBあたり最も安価でした。',
+            text: '中古RTX 3060 12GBは1GBあたり約$30で、比較したカードの中で最も安価でした。eBay米国の成約価格：RTX 3060 12GB $357（232件、12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）、RX 7800 XT 16GB 約$645＝1GBあたり$40（12月31日までの30日間で34件、送料別、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）、RTX 3090 24GB $1,700＝1GBあたり$71（199件、12月23日確認、Can I Run Local）。11月7日の提示価格の調査（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）でも、中古3060（$400、約$33/GB）は中古RX 6700 XT（$425、約$35/GB）を下回りました。成約価格と提示価格は混ぜないでください。',
           },
         },
         {
           '@type': 'Question',
           name: 'ローカルLLM用にAMD RX 6700または6800 XTをNVIDIAの代わりに使えますか？',
-          acceptedAnswer: { '@type': 'Answer', text: 'はい、ただし事前に確認してください。OllamaのGPUドキュメントではRX 6800 XTがLinuxでAMD ROCmによる対応とされています。2026-11-28の確認時点でRX 6700 XTは掲載されておらず、VulkanはAMD GPUの追加対応手段と説明されています。購入前に、使うツールがそのカードで動くか確認してください。当社の見解では、バジェット構成にはCUDAが使えるNVIDIAのほうが手軽です。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'はい、ただし事前に確認してください。OllamaのGPUドキュメントではRX 6800 XTがLinuxでAMD ROCmによる対応とされています。2027-01-01の確認時点でRX 6700 XTは掲載されておらず、VulkanはAMD GPUの追加対応手段と説明されています。購入前に、使うツールがそのカードで動くか確認してください。当社の見解では、バジェット構成にはCUDAが使えるNVIDIAのほうが手軽です。' },
         },
         {
           '@type': 'Question',
@@ -2775,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '日本の100Vの電源環境でGPUやPSUを使うときに確認すべきことは？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'GPUはPCケース内で電源ユニット（PSU）から給電されるため、PSUの対応電圧と必要な出力（W）をメーカーの仕様で確認するのが基本です。本ページの650W・80+ Goldは$300クラスのGPU構成での一般的な出発点であり、電気安全に関する助言ではありません。海外から直接輸入する場合は、電源ユニット（PSE表示）と国内保証・サポートの有無を購入前に確認してください。',
+            text: 'GPUはPCケース内で電源ユニット（PSU）から給電されるため、PSUの対応電圧と必要な出力（W）をメーカーの仕様で確認するのが基本です。本ページの550Wは、NVIDIAがRTX 3060向けに示す必要システム電源の値であり、電気安全に関する助言ではありません。海外から直接輸入する場合は、電源ユニット（PSE表示）と国内保証・サポートの有無を購入前に確認してください。',
           },
         },
         {
@@ -2819,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://search.jd.com/Search?keyword=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB（京东）' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB（Newegg）' },
       { url: 'https://search.jd.com/Search?keyword=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB（京东）' },
-      { url: 'https://search.jd.com/Search?keyword=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB（京东）' },
+      { url: 'https://search.jd.com/Search?keyword=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB（京东）' },
     ],
     designSkin: 'hub',
     theme: 'GPU Buying Guides',
@@ -2828,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '**本地LLM最佳预算显卡是约$357的二手RTX 3060 12GB：Qwen3 14B可达31–35 tok/s，Qwen3 8B可达55–61 tok/s。买新卡则选RTX 5060 Ti 16GB，约$770起。**我们按价格、显存和CUDA支持排序。速度为其他媒体在Q4、4K上下文下的实测（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）；上下文越长越慢。二手价为eBay美国站232笔成交中位数，2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）；新卡价为2027年1月1日Micro Center门店价格，网购约$830起（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。',
     metaDescription: '本地LLM最佳预算显卡：二手RTX 3060 12GB约$357，Qwen3 14B达31–35 tok/s。新卡选RTX 5060 Ti 16GB。',
     heroImage: '/images/best-budget-gpus-local-llm-model-speeds-hero-zh.webp',
-    nextStep: { text: '选好GPU了？现在选择合适的软件来运行模型。', label: '最佳本地LLM前端2026 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: '选好GPU了？现在选择合适的软件来运行模型。', label: '最佳本地LLM前端 →', href: '/local-llms/best-local-llm-frontends' },
     quickAnswerTop: {
       question: '2026年本地LLM的最佳预算GPU是什么？',
       answer: '本地LLM最佳预算显卡是约$357的二手RTX 3060 12GB：Qwen3 14B可达31–35 tok/s，Qwen3 8B可达55–61 tok/s。买新卡则选RTX 5060 Ti 16GB，约$770起。我们按价格、显存和CUDA支持排序。速度为其他媒体在Q4、4K上下文下的实测（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）；上下文越长越慢。二手价为eBay美国站232笔成交中位数，2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）；新卡价为2027年1月1日Micro Center门店价格，网购约$830起（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。',
@@ -2837,14 +2838,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '全新RTX 5060 Ti 16GB：16GB新卡首选 — 约$770起',
         '二手RX 6700 XT 12GB：AMD替代品——11月7日挂牌中位价$425，高于同一调查中3060的$400',
         'RTX 4060 Ti 8GB：仅8GB显存——不同来源价格差异很大',
-        'RTX 4070 Super 12GB：显存与3060相同，11月7日挂牌价高得多',
+        'RTX 4070 Super 12GB：显存与3060相同，挂牌价高得多（二手$699.99，12月10–11日）',
       ],
       updatedDate: '2026-11-28',
     },
     publishDate: '2026-04-05',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**本地LLM最佳预算显卡是约$357的二手RTX 3060 12GB：Qwen3 14B可达31–35 tok/s，Qwen3 8B可达55–61 tok/s。买新卡则选RTX 5060 Ti 16GB，约$770起。**我们按价格、显存和CUDA支持排序。速度为其他媒体在Q4、4K上下文下的实测（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）；上下文越长越慢。二手价为eBay美国站232笔成交中位数，2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）；新卡价为2027年1月1日Micro Center门店价格，网购约$830起（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。',
-    readTime: '阅读约7分钟',
+    readTime: '阅读约14分钟',
     educationalLevel: 'Intermediate',
     primaryTerm: '本地LLM预算GPU',
     toc: [
@@ -2868,9 +2869,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB**（二手）：可装下Q4/Q5的7B–8B模型和大多数13B–14B稠密模型的Q4。',
           '**RTX 5060 Ti 16GB**（全新）：比3060多4GB显存，14B模型和长上下文更宽裕。我们核实的价格都高于$429建议零售价。',
           '**价格依据不同：**3060为成交数据，其他为挂牌价或零售价，均已标注。',
-          '**RTX 3060 6GB**：仅限3B模型（Phi-4 Mini、Llama 3.2 3B）。7B不够用。',
+          '**RTX 3060 6GB**（笔记本GPU）：仅限3B模型（Phi-4 Mini、Llama 3.2 3B）。7B不够用。',
           '**本站认为适合12GB的模型：**通用用Qwen3 14B（约9GB），编程用Qwen3 8B，推理用DeepSeek-R1 7B。',
-          '**不适合：** 需要13B Q8（建议16GB或以上），或需要70B模型、Llama 4 Scout（约55GB；建议通过多GPU或统一内存达到48–64GB或以上）的用户。',
+          '**不适合：** 需要13B Q8（建议16GB或以上），或需要70B模型、Llama 4 Scout（约67GB；建议通过多GPU或统一内存达到67GB以上）的用户。',
         ],
       },
       'rtx-3060-12gb': {
@@ -2894,12 +2895,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '模型': 'DeepSeek-R1 7B', '大小': '7B', '量化': 'Q4_K_M', 'VRAM占用': '~7 GB', '最适合': '推理、数学' },
           { '模型': 'Gemma 4 E4B', '大小': 'E4B（多模态）', '量化': 'Q4_K_M', 'VRAM占用': '~6.6 GB', '最适合': '轻量视觉、快速聊天' },
         ],
-        note: '显存数值是Q4_K_M下的近似值，会随上下文长度增加。该卡的公开实测（Q4、4K上下文）：Qwen3 14B 31–35 tok/s，Qwen3 8B 55–61 tok/s（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）；非本站测试。 `ollama pull qwen3:14b`。Llama 4 Scout（激活17B／总计109B的MoE）的Q4约需55GB，通常装不进12GB。gpt-oss:20b需要16GB，12GB显卡差一点。',
+        note: '显存数值是Q4_K_M下的近似值，会随上下文长度增加。该卡的公开实测（Q4、4K上下文）：Qwen3 14B 31–35 tok/s，Qwen3 8B 55–61 tok/s（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）；非本站测试。 `ollama pull qwen3:14b`。Llama 4 Scout（激活17B／总计109B的MoE）的Q4约需67GB，通常装不进12GB。gpt-oss:20b需要16GB，12GB显卡差一点。',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'RTX 3060 6GB能运行什么？',
-        content: ['**6GB版本限制很大。**3B左右的模型能轻松装下。Q4的7B模型在6GB上很吃紧：上下文较长时，部分内容可能转到内存，生成变慢。显存数值为近似值。'],
+        content: ['**6GB版（RTX 3060笔记本GPU）限制很大。**3B左右的模型能轻松装下。Q4的7B模型在6GB上很吃紧：上下文较长时，部分内容可能转到内存，生成变慢。显存数值为近似值。'],
         items: [
           '**Phi-4 Mini 3.8B（Q4）：**约3GB显存。小型通用模型，本站认为适合数学和逻辑。',
           '**Llama 3.2 3B（Q4）：**约2.5GB显存。适合简单聊天和问答。',
@@ -2918,14 +2919,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '显卡': 'RTX 4060 Ti 8GB', '显存': '8 GB', '美国成交（二手）': '—', '挂牌（11月7日）': '二手$517／全新$579.97', 'Llama 2 7B tok/s': '63.9', '评价': '仅8GB' },
           { '显卡': 'RTX 4070 Super', '显存': '12 GB', '美国成交（二手）': '—', '挂牌（11月7日）': '二手$1,100／全新$1,099', 'Llama 2 7B tok/s': '—', '评价': '显存相同却更贵' },
         ],
-        note: '**成交价：**RTX 3060 12GB在eBay美国站232笔成交的中位数为$357（含运费），2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。**挂牌价：**统一来源和日期（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）：二手为eBay美国站一口价挂牌中位价，全新为Amazon美国有货的最低价。请勿直接比较成交价与挂牌价。其他来源有出入：[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)在10月11日列出更低的美国最低挂牌价（4060 Ti 8GB二手$350／全新$419.99；4070 Super二手$620／全新$699.99）。**速度：**[llama.cpp CUDA性能榜](https://github.com/ggml-org/llama.cpp/discussions/15013)中Llama 2 7B Q4_0、不启用Flash Attention的生成速度，由社区成员用不同版本提交；并非本站实测，也不能代表其他模型。挂牌价与性能榜来源访问日期：2026-11-28。价格以美元计，各地区价格可能不同。11月27–28日的挂牌价：[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)约$800（11月28日），[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)显示美国亚马逊为$849.99（11月27日）。全新卡的选择是基于CUDA的编辑判断，价格依据并不一致：在GeekyInc 11月7日的调查中，AMD RX 9060 XT 16GB全新价更低（$659.99对$769.99），本页未对其进行比较。',
+        note: '**成交价：**RTX 3060 12GB在eBay美国站232笔成交的中位数为$357（含运费，2026年12月23日核实，[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。**挂牌价：**RTX 3060和RX 6700 XT为11月7日eBay美国站二手一口价中位数（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）；RTX 5060 Ti为2027年1月1日门店全新最低价（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）；RTX 4060 Ti 8GB和RTX 4070 Super为12月10–11日转售的二手与全新最低挂牌价（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。成交价与挂牌价不可直接比较。**速度：**[llama.cpp CUDA跑分榜](https://github.com/ggml-org/llama.cpp/discussions/15013)，Llama 2 7B Q4_0，未启用flash attention的生成速度，由社区成员用不同版本提交；并非我们的测试，也不代表其他模型。2027年1月1日RTX 5060 Ti 16GB的其他挂牌：[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)为$830，据[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)，Amazon美国站一款MSI显卡为$1,037.80。全新显卡的选择是出于CUDA的编辑判断：2027年1月1日AMD RX 9060 XT 16GB全新价更低（$710起，[vga.live](https://vga.live/gpus/arc-b580)），本页未做比较。',
       },
       'vram-7b': {
         title: '7B模型需要多少VRAM？',
         content: [
-          '**7B模型在Q4（4位）量化时需要6-8GB VRAM；Q5（5位）需要7-9GB；Q8（8位）需要8-10GB。**',
+          '**7B模型在Q4（4位）下的下载大小约4.4–4.7GB，Mistral 7B的Q8版本为7.7GB（[Ollama模型库](https://ollama.com/library/mistral/tags)）；另需为上下文留出空间。**',
           '实际上：**8GB是最低限度**，在Q4的7B模型上舒适推理，有批处理空间。',
-          '6GB显卡（RTX 2060）在技术上可行但需要积极优化，无法支持更高的批大小。',
+          '6GB显卡运行Q4的7B模型很紧张，留给上下文的空间很少。',
           'GPU成本是经济性的一面；token成本是另一面。本地推理消除了按token计费的API费用，但提示词长度仍然影响延迟和吞吐量。完整的成本图景——token、定价层级和优化策略——请参阅[token、成本与限制：AI提示词经济学](https://www.promptquorum.com/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)。另请参阅：[低配电脑最快本地LLM 2026](/zh/local-llms/fastest-local-llms-low-end-pcs)。',
         ],
       },
@@ -2934,7 +2935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3060按用途选最佳模型',
         content: [
           '**根据实际需求选择模型，而非参数量：**',
-          '预算硬件只能运行较小的模型——但熟练的提示词技巧可以弥补质量差距。[Prompt工程指南](https://www.promptquorum.com/zh/prompt-engineering)涵盖了思维链和结构化输出等技术，帮助小模型超越其规模发挥。一个正好落在 RTX 3060 12 GB 档位的具体工作负载是自动化的 PR 评审——把 Qwen3 8B 直接针对 PR 跑起来的 GitHub Actions 方案，请参阅[CI/CD 中的本地 LLM 代码评审](/zh/power-local-llm/local-llm-code-review-ci-cd)。',
+          '预算硬件只能运行较小的模型——但熟练的提示词技巧可以弥补质量差距。[Prompt工程指南](https://www.promptquorum.com/zh/prompt-engineering)涵盖了思维链和结构化输出等技术，帮助小模型超越其规模发挥。一个正好落在 RTX 3060 12 GB 档位的具体工作负载是自动化的 PR 评审——GitHub Actions 方案，请参阅[CI/CD 中的本地 LLM 代码评审](/zh/power-local-llm/local-llm-code-review-ci-cd)。',
         ],
         items: [
           '**聊天 / 问答：** `ollama run qwen3:14b` — 密集14B，~9GB VRAM，12GB上最佳品质。轻量选项：`ollama run qwen3:8b`（~7GB）。',
@@ -2943,7 +2944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**写作 / 创意：** `ollama run mistral:7b` — 指令遵循表现良好（据我们评估）。',
           '**视觉 / 图像：** `ollama run gemma4:12b` — 多模态。~8 GB VRAM。更轻量可选 `ollama run gemma4:e4b`（~6.6 GB）。',
           '**隐私 / 离线：** 以上所有。推理默认在本地运行，除非您添加的工具将其发送出去，否则提示词会留在您的电脑上。模型下载后无需联网；请检查运行环境的更新与遥测设置。',
-          '**智能家居 / 常驻AI：** `ollama run phi4-mini` — Phi-4 Mini（3.8B，~3 GB VRAM）可在无独显的迷你PC上处理Home Assistant语音查询。参阅[本地智能家居AI最佳硬件 →](/smart-home/best-hardware-for-local-smart-home)。',
+          '**家庭自动化 / 常开AI：**`ollama run phi4-mini` — Phi-4 Mini（3.8B，下载大小2.5GB）体积小，可以配合Home Assistant的[Ollama集成](https://www.home-assistant.io/integrations/ollama/)试用。参阅[本地智能家居AI最佳硬件 →](/smart-home/best-hardware-for-local-smart-home)。',
         ],
       },
       'used-vs-new': {
@@ -2958,8 +2959,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见预算GPU错误',
         items: [
           '购买4GB显卡并期望顺利的7B推理----您会不断遇到内存不足错误。',
-          '将300美元的GPU与30美元PSU（电源）配对----电压降会导致稳定性问题。650W、80+ Gold认证的电源是搭配$300 GPU的常见起点；请核对所用部件的总功耗和显卡厂商的指引（不属于电气安全建议）。',
-          '假设DDR5 RAM和i9 CPU会加快LLM推理；在纯GPU推理中它们通常帮助有限。GPU VRAM带宽是影响推理速度的主要瓶颈之一。',
+          '忽略电源检查。NVIDIA标明RTX 3060显卡功耗为170W、整机所需电源功率为550W；请核对所用部件的总功耗和显卡厂商的指引（不属于电气安全建议）。',
+          '以为更快的内存或高端CPU能加快LLM推理；在我们看来，当模型完全放进VRAM时，它们通常帮助有限。GPU VRAM带宽是影响推理速度的主要瓶颈之一。',
         ],
       },
       nextSteps: {
@@ -2978,28 +2979,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'RTX 3060 12GB在2026年还值得买吗？', a: '是的。它已有4年多历史，但据我们评估，12GB显存仍可适配大多数主流模型。Qwen3 14B、Qwen3 8B、Gemma 4 12B和Ministral 3 8B的Q4版本能装进这块显存。它适配所有7B-8B模型和大多数密集13B-14B模型。' },
           {
             q: '本地LLM应该买RTX 5060 Ti还是RTX 4060 Ti？',
-            a: '全新卡我们选RTX 5060 Ti 16GB：比8GB版RTX 4060 Ti多8GB显存。在[llama.cpp CUDA性能榜](https://github.com/ggml-org/llama.cpp/discussions/15013)（Llama 2 7B Q4_0，社区提交）中，5060 Ti为90.9 tok/s，4060 Ti 8GB为63.9；更老的3060 12GB达到75.6，高于4060 Ti 8GB。价格各来源不同：全新5060 Ti 16GB最低挂牌价$829（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，12月21日），Amazon美国$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）。4060 Ti 8GB：最低挂牌价二手$350／全新$419.99（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)），或二手挂牌中位价$517／全新$579.97（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）。11月27–28日的挂牌价：[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)约$800（11月28日），[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)显示美国亚马逊为$849.99（11月27日）。',
+            a: '全新显卡我们选RTX 5060 Ti 16GB：它比8GB版RTX 4060 Ti多8GB显存。在[llama.cpp CUDA跑分榜](https://github.com/ggml-org/llama.cpp/discussions/15013)上（Llama 2 7B Q4_0，社区提交），5060 Ti生成速度为90.9 tok/s，4060 Ti 8GB为63.9；较老的3060 12GB达到75.6，高于4060 Ti 8GB。2027年1月1日，5060 Ti 16GB全新在Micro Center最低$769.99（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)），[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)上为$830。4060 Ti 8GB在12月10–11日的转售挂牌为二手$400起、全新$500起（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。',
           },
           { q: '我可以用AMD RX 7900 XT或RX 7900 XTX代替吗？', a: '可以。[Ollama GPU文档](https://docs.ollama.com/gpu)列出这两张卡在Linux和Windows上通过AMD ROCm受支持。它与NVIDIA的CUDA是不同的软件栈，请确认你打算使用的每个工具都支持你的显卡。我们认为，对初学者来说，带CUDA的RTX更容易上手。' },
-          { q: '12GB显存够用于13B模型吗？', a: '勉强够，仅限Q4量化。Q8装不进12GB，Q5留给上下文的余量也很小。如果想舒适运行13B，建议选择16GB。' },
-          { q: '搭配$300 GPU应该配多大功率的电源？', a: '650W、80+ Gold认证的电源是搭配$300 GPU的常见起点。$300 GPU + CPU + 主板的配置功耗通常在约400W以内，但请核对你自己所用部件的总功耗，并为瞬时峰值留出余量。请遵循电源和显卡厂商的指引；以上不属于电气安全建议。' },
+          { q: '12GB显存够用于13B模型吗？', a: 'Q4和Q5可以，Q8不行。例如Llama 2 13B的下载大小在Q4下为7.4GB、Q5下为9.2GB，而Q8下为14GB（Ollama模型库）。Q5留给上下文的空间较少；要以Q8运行13B，建议16GB。' },
+          { q: '搭配$300 GPU应该配多大功率的电源？', a: '对于RTX 3060，NVIDIA标明显卡功耗170W、整机所需电源功率550W，因此建议电源至少550W。NVIDIA以搭载Core i9-10900K的电脑为基准，你的配置可能不同，其他显卡的要求也不同。以上不属于电气安全建议。' },
           {
             q: '我能用$300预算GPU运行Ollama吗？',
             a: '可以。[Ollama GPU文档](https://docs.ollama.com/gpu)列出了RTX 3060，二手12GB版成交价中位数为$357（eBay美国站，2026年12月23日核对），略高于$300。Q4的Qwen3 14B和8B能装进12GB。公开实测（Q4、4K上下文）显示，该卡运行Qwen3 14B为31–35 tok/s，Qwen3 8B为55–61 tok/s（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。',
           },
-          { q: '我能在RTX 3060 12GB上运行Llama 4 Scout吗？', a: '通常不行。Llama 4 Scout是激活17B／总计109B的MoE，Q4约需55GB显存，远超12GB显卡。在RTX 3060 12GB上请改用稠密模型：`ollama pull qwen3:14b`、Qwen3 8B或Gemma 4 12B。' },
-          { q: '购买前如何测试二手GPU的显存缺陷？', a: '趁还能退货时先测试。运行OCCT的显存测试（Windows）或GPU压力测试工具gpu-burn（Linux，NVIDIA），并用HWiNFO64等监控工具观察温度。在Ollama中加载大模型、观察是否崩溃或报错，也是一项实用的补充检查。通过这些测试并不能保证显卡没有故障。' },
+          { q: '我能在RTX 3060 12GB上运行Llama 4 Scout吗？', a: '通常不行。Llama 4 Scout是激活17B／总计109B的MoE，Q4约需67GB显存，远超12GB显卡。在RTX 3060 12GB上请改用稠密模型：`ollama pull qwen3:14b`、Qwen3 8B或Gemma 4 12B。' },
+          { q: '购买前如何测试二手GPU的显存缺陷？', a: '趁还能退货时先测试。运行OCCT的显存测试或GPU压力测试工具gpu-burn（Linux，NVIDIA），并用nvidia-smi等监控工具观察温度。在Ollama中加载大模型、观察是否崩溃或报错，也是一项实用的补充检查。通过这些测试并不能保证显卡没有故障。' },
           { q: '以后能升级GPU来运行更大的模型吗？', a: '能，桌面PC升级GPU很简单。先从RTX 3060 12GB开始，以后再升级到RTX 4090或5090。PCIe插槽在各代之间向后兼容。安装更大的显卡前，请确认电源功率、供电接口和机箱空间（本内容并非电气安全建议）。' },
           {
             q: '本地LLM推理最佳的预算NVIDIA GPU是什么？',
-            a: '二手：本站首选RTX 3060 12GB（成交中位数$357，eBay美国站，2026年12月23日核对，[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。全新：看重16GB显存，首选RTX 5060 Ti 16GB；来源给出的价格为最低挂牌价$829（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，12月21日）和Amazon美国$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）。这些是编辑选择，并非基准测试结果。11月27–28日的挂牌价：[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)约$800（11月28日），[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)显示美国亚马逊为$849.99（11月27日）。全新卡的选择是基于CUDA的编辑判断，价格依据并不一致：在GeekyInc 11月7日的调查中，AMD RX 9060 XT 16GB全新价更低（$659.99对$769.99），本页未对其进行比较。',
+            a: '二手我们选RTX 3060 12GB（成交中位数$357，eBay美国站，2026年12月23日核实，[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。全新我们选RTX 5060 Ti 16GB，理由是16GB显存；2027年1月1日Micro Center全新$769.99起（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)），[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)为$830。这些是编辑选择，不是跑分结果。选择这款全新卡是出于CUDA：同一天AMD RX 9060 XT 16GB全新价更低（$710起，[vga.live](https://vga.live/gpus/arc-b580)），本页未做比较。',
           },
           { q: 'AMD 6800XT在AI推理上与RTX 4070相比如何？', a: 'AMD RX 6800 XT有16GB显存，RTX 4070为12GB。两张卡使用不同的软件栈（ROCm与CUDA），请确认你的工具支持你的显卡。纯LLM工作，RTX 4070可能更省心；如果你也玩游戏，我们认为6800 XT多出的显存可能更具性价比。我们没有实测这两张显卡，请仅作一般参考。' },
           {
             q: '2026年本地LLM每GB显存性价比最高的GPU是什么？',
-            a: '按成交数据（eBay美国站；RTX 3060来自Can I Run Local，其他显卡来自[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）：二手RTX 3060 12GB $357＝每GB约$30（232笔，12月23日核对，Can I Run Local）；二手RX 7800 XT 16GB $485–560＝每GB $30–35（218条，11月26日获取）；二手RTX 3090 24GB $1,500–1,725＝每GB $63–72（225笔，11月13–23日）。另一份11月7日的挂牌价调查（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)）中，二手3060中位价（$400，约每GB $33）同样低于二手RX 6700 XT（$425，约每GB $35）。请勿混用成交价和挂牌价。按这些数据，二手3060是所比较显卡中每GB价格最低的。',
+            a: '二手RTX 3060 12GB每GB约$30，是我们比较的显卡中最低的。eBay美国站成交价：RTX 3060 12GB $357（232笔，12月23日核实，[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）；RX 7800 XT 16GB约$645，即每GB $40（截至12月31日的30天内34笔，不含邮费，[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）；RTX 3090 24GB $1,700，即每GB $71（199笔，12月23日核实，Can I Run Local）。在11月7日的另一次挂牌价调查中（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），二手3060（$400，约每GB $33）也低于二手RX 6700 XT（$425，约每GB $35）。请勿混用成交价与挂牌价。',
           },
-          { q: '本地LLM可以用AMD RX 6700或6800 XT代替NVIDIA吗？', a: '可以，但请先确认。[Ollama GPU文档](https://docs.ollama.com/gpu)列出RX 6800 XT在Linux上通过AMD ROCm受支持；我们于2026-11-28查看时，其中未列出RX 6700 XT，并称Vulkan为AMD显卡提供额外支持。购买前请确认你的工具能在该显卡上运行。我们认为，预算型配置选带CUDA的NVIDIA更省心。' },
+          { q: '本地LLM可以用AMD RX 6700或6800 XT代替NVIDIA吗？', a: '可以，但请先确认。[Ollama GPU文档](https://docs.ollama.com/gpu)列出RX 6800 XT在Linux上通过AMD ROCm受支持；我们于2027-01-01查看时，其中未列出RX 6700 XT，并称Vulkan为AMD显卡提供额外支持。购买前请确认你的工具能在该显卡上运行。我们认为，预算型配置选带CUDA的NVIDIA更省心。' },
         ],
       },
       relatedReading: {
@@ -3026,9 +3027,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Hardware Corner: RTX 3060 12GB LLM benchmarks](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/)',
           '[ComputingForGeeks: best GPU under $500 for local AI](https://computingforgeeks.com/best-gpu-under-500-ai/)',
           '[rtx.live: RTX 5060 Ti 16GB prices](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)',
-          '[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：eBay美国站成交数据：RX 7800 XT（11月26日获取）、RTX 3090（11月13–23日）',
-          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)：2026年11月7日eBay美国站挂牌中位价与Amazon美国全新价',
-          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)：美国最低挂牌价，仅NVIDIA显卡（2026年10月11日数据）',
+          '[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)：二手RX 7800 XT成交记录（截至12月31日的30天）',
+          '[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)：2026年11月7日eBay美国站二手挂牌价中位数',
+          '[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)：美国最低挂牌价，仅NVIDIA（2026年12月10–11日数据）',
           '[llama.cpp CUDA性能榜](https://github.com/ggml-org/llama.cpp/discussions/15013)：社区提交的Llama 2 7B Q4_0结果',
         ],
       },
@@ -3071,7 +3072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '本地LLM应该买RTX 5060 Ti还是RTX 4060 Ti？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '全新卡我们选RTX 5060 Ti 16GB：比8GB版RTX 4060 Ti多8GB显存。在llama.cpp CUDA性能榜（Llama 2 7B Q4_0，社区提交）中，5060 Ti为90.9 tok/s，4060 Ti 8GB为63.9；更老的3060 12GB达到75.6，高于4060 Ti 8GB。价格各来源不同：全新5060 Ti 16GB最低挂牌价$829（Tom’s Hardware，12月21日），Amazon美国$769.99（GeekyInc，11月7日）。4060 Ti 8GB：最低挂牌价二手$350／全新$419.99（BuySellRAM），或二手挂牌中位价$517／全新$579.97（GeekyInc）。11月27–28日的挂牌价：gpuprix约$800（11月28日），BasketPrice显示美国亚马逊为$849.99（11月27日）。',
+            text: '全新显卡我们选RTX 5060 Ti 16GB：它比8GB版RTX 4060 Ti多8GB显存。在[llama.cpp CUDA跑分榜](https://github.com/ggml-org/llama.cpp/discussions/15013)上（Llama 2 7B Q4_0，社区提交），5060 Ti生成速度为90.9 tok/s，4060 Ti 8GB为63.9；较老的3060 12GB达到75.6，高于4060 Ti 8GB。2027年1月1日，5060 Ti 16GB全新在Micro Center最低$769.99（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)），[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)上为$830。4060 Ti 8GB在12月10–11日的转售挂牌为二手$400起、全新$500起（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。',
           },
         },
         {
@@ -3082,12 +3083,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '12GB显存够用于13B模型吗？',
-          acceptedAnswer: { '@type': 'Answer', text: '勉强够，仅限Q4量化。Q8装不进12GB，Q5留给上下文的余量也很小。如果想舒适运行13B，建议选择16GB。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Q4和Q5可以，Q8不行。例如Llama 2 13B的下载大小在Q4下为7.4GB、Q5下为9.2GB，而Q8下为14GB（Ollama模型库）。Q5留给上下文的空间较少；要以Q8运行13B，建议16GB。' },
         },
         {
           '@type': 'Question',
           name: '搭配$300 GPU应该配多大功率的电源？',
-          acceptedAnswer: { '@type': 'Answer', text: '650W、80+ Gold认证的电源是搭配$300 GPU的常见起点。$300 GPU + CPU + 主板的配置功耗通常在约400W以内，但请核对你自己所用部件的总功耗，并为瞬时峰值留出余量。请遵循电源和显卡厂商的指引；以上不属于电气安全建议。' },
+          acceptedAnswer: { '@type': 'Answer', text: '对于RTX 3060，NVIDIA标明显卡功耗170W、整机所需电源功率550W，因此建议电源至少550W。NVIDIA以搭载Core i9-10900K的电脑为基准，你的配置可能不同，其他显卡的要求也不同。以上不属于电气安全建议。' },
         },
         {
           '@type': 'Question',
@@ -3100,12 +3101,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '我能在RTX 3060 12GB上运行Llama 4 Scout吗？',
-          acceptedAnswer: { '@type': 'Answer', text: '通常不行。Llama 4 Scout是激活17B／总计109B的MoE，Q4约需55GB显存，远超12GB显卡。在RTX 3060 12GB上请改用稠密模型：ollama pull qwen3:14b、Qwen3 8B或Gemma 4 12B。' },
+          acceptedAnswer: { '@type': 'Answer', text: '通常不行。Llama 4 Scout是激活17B／总计109B的MoE，Q4约需67GB显存，远超12GB显卡。在RTX 3060 12GB上请改用稠密模型：ollama pull qwen3:14b、Qwen3 8B或Gemma 4 12B。' },
         },
         {
           '@type': 'Question',
           name: '购买前如何测试二手GPU的显存缺陷？',
-          acceptedAnswer: { '@type': 'Answer', text: '趁还能退货时先测试。运行OCCT的显存测试（Windows）或GPU压力测试工具gpu-burn（Linux，NVIDIA），并用HWiNFO64等监控工具观察温度。在Ollama中加载大模型、观察是否崩溃或报错，也是一项实用的补充检查。通过这些测试并不能保证显卡没有故障。' },
+          acceptedAnswer: { '@type': 'Answer', text: '趁还能退货时先测试。运行OCCT的显存测试或GPU压力测试工具gpu-burn（Linux，NVIDIA），并用nvidia-smi等监控工具观察温度。在Ollama中加载大模型、观察是否崩溃或报错，也是一项实用的补充检查。通过这些测试并不能保证显卡没有故障。' },
         },
         {
           '@type': 'Question',
@@ -3117,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '本地LLM推理最佳的预算NVIDIA GPU是什么？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '二手：本站首选RTX 3060 12GB（成交中位数$357，eBay美国站，2026年12月23日核对，Can I Run Local）。全新：看重16GB显存，首选RTX 5060 Ti 16GB；来源给出的价格为最低挂牌价$829（Tom’s Hardware，12月21日）和Amazon美国$769.99（GeekyInc，11月7日）。这些是编辑选择，并非基准测试结果。11月27–28日的挂牌价：gpuprix约$800（11月28日），BasketPrice显示美国亚马逊为$849.99（11月27日）。全新卡的选择是基于CUDA的编辑判断，价格依据并不一致：在GeekyInc 11月7日的调查中，AMD RX 9060 XT 16GB全新价更低（$659.99对$769.99），本页未对其进行比较。',
+            text: '二手我们选RTX 3060 12GB（成交中位数$357，eBay美国站，2026年12月23日核实，[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。全新我们选RTX 5060 Ti 16GB，理由是16GB显存；2027年1月1日Micro Center全新$769.99起（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)），[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)为$830。这些是编辑选择，不是跑分结果。选择这款全新卡是出于CUDA：同一天AMD RX 9060 XT 16GB全新价更低（$710起，[vga.live](https://vga.live/gpus/arc-b580)），本页未做比较。',
           },
         },
         {
@@ -3130,13 +3131,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '2026年本地LLM每GB显存性价比最高的GPU是什么？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '按成交数据（eBay美国站；RTX 3060来自Can I Run Local，其他显卡来自InsiderLLM 二手 GPU 选购指南）：二手RTX 3060 12GB $357＝每GB约$30（232笔，12月23日核对，Can I Run Local）；二手RX 7800 XT 16GB $485–560＝每GB $30–35（218条，11月26日获取）；二手RTX 3090 24GB $1,500–1,725＝每GB $63–72（225笔，11月13–23日）。另一份11月7日的挂牌价调查（GeekyInc）中，二手3060中位价（$400，约每GB $33）同样低于二手RX 6700 XT（$425，约每GB $35）。请勿混用成交价和挂牌价。按这些数据，二手3060是所比较显卡中每GB价格最低的。',
+            text: '二手RTX 3060 12GB每GB约$30，是我们比较的显卡中最低的。eBay美国站成交价：RTX 3060 12GB $357（232笔，12月23日核实，[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）；RX 7800 XT 16GB约$645，即每GB $40（截至12月31日的30天内34笔，不含邮费，[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）；RTX 3090 24GB $1,700，即每GB $71（199笔，12月23日核实，Can I Run Local）。在11月7日的另一次挂牌价调查中（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），二手3060（$400，约每GB $33）也低于二手RX 6700 XT（$425，约每GB $35）。请勿混用成交价与挂牌价。',
           },
         },
         {
           '@type': 'Question',
           name: '本地LLM可以用AMD RX 6700或6800 XT代替NVIDIA吗？',
-          acceptedAnswer: { '@type': 'Answer', text: '可以，但请先确认。Ollama GPU文档列出RX 6800 XT在Linux上通过AMD ROCm受支持；我们于2026-11-28查看时，其中未列出RX 6700 XT，并称Vulkan为AMD显卡提供额外支持。购买前请确认你的工具能在该显卡上运行。我们认为，预算型配置选带CUDA的NVIDIA更省心。' },
+          acceptedAnswer: { '@type': 'Answer', text: '可以，但请先确认。Ollama GPU文档列出RX 6800 XT在Linux上通过AMD ROCm受支持；我们于2027-01-01查看时，其中未列出RX 6700 XT，并称Vulkan为AMD显卡提供额外支持。购买前请确认你的工具能在该显卡上运行。我们认为，预算型配置选带CUDA的NVIDIA更省心。' },
         },
       ],
     },
@@ -3166,7 +3167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { url: 'https://www.amazon.com/s?k=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB (Amazon)' },
       { url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', priceRange: '357', label: 'RTX 3060 12GB (Newegg)' },
       { url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB', productName: 'NVIDIA RTX 5060 Ti 16GB', productCategory: 'gpu', priceRange: '770-850', label: 'RTX 5060 Ti 16GB (Amazon)' },
-      { url: 'https://www.amazon.com/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1099', label: 'RTX 4070 Super 12GB (Amazon)' },
+      { url: 'https://www.amazon.com/s?k=RTX+4070+Super+12GB', productName: 'NVIDIA RTX 4070 Super 12GB', productCategory: 'gpu', priceRange: '700-1055', label: 'RTX 4070 Super 12GB (Amazon)' },
       { url: 'https://search.danawa.com/dsearch.php?query=RTX%203060%2012GB', productName: 'NVIDIA RTX 3060 12GB', productCategory: 'gpu', label: '다나와에서 \'RTX 3060 12GB\' 최저가 확인' },
       {
         url: 'https://search.danawa.com/dsearch.php?query=RTX%205060%20Ti%2016GB',
@@ -3180,7 +3181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         productName: 'NVIDIA RTX 4070 Super 12GB',
         productCategory: 'gpu',
         label: '다나와에서 \'RTX 4070 Super 12GB\' 최저가 확인',
-        priceRange: '700-1099',
+        priceRange: '700-1055',
       },
     ],
     freshness_tier: 'monthly',
@@ -3198,9 +3199,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-04-05',
     dateModified: '2026-11-28',
     leadAnswerBlock: '**로컬 LLM용 최고의 가성비 GPU는 약 $357의 중고 RTX 3060 12GB입니다. Qwen3 14B를 31–35 tok/s, Qwen3 8B를 55–61 tok/s로 실행합니다. 새 제품은 약 $770부터인 RTX 5060 Ti 16GB를 고르세요.** 가격, VRAM, CUDA 지원을 기준으로 골랐습니다. 속도는 다른 매체가 Q4, 컨텍스트 4K에서 실측한 값이며([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)), 컨텍스트가 길면 느려집니다. 중고 가격은 eBay 미국 체결 232건의 중앙값(2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). 새 제품 가격은 2027년 1월 1일 Micro Center 매장가 기준이며, 온라인은 약 $830부터입니다([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)).',
-    nextStep: { text: 'GPU를 준비하셨습니까? 이제 모델 실행에 적합한 소프트웨어를 선택하십시오.', label: '2026년 최고의 로컬 LLM 프론트엔드 →', href: '/local-llms/best-local-llm-frontends' },
+    nextStep: { text: 'GPU를 준비하셨습니까? 이제 모델 실행에 적합한 소프트웨어를 선택하십시오.', label: '최고의 로컬 LLM 프론트엔드 →', href: '/local-llms/best-local-llm-frontends' },
     audience: '소비자용 하드웨어에서 처음으로 로컬 LLM을 실행하는 입문자',
-    readTime: '7분 분량',
+    readTime: '14분 분량',
     educationalLevel: 'Beginner',
     primaryTerm: '예산형 GPU',
     toc: [
@@ -3226,9 +3227,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RTX 3060 12GB**(중고): Q4/Q5의 7B–8B 모델과 Q4의 대부분 밀집형 13B–14B가 들어갑니다.',
           '**RTX 5060 Ti 16GB**(신품): 3060보다 VRAM이 4GB 많아 14B 모델과 긴 컨텍스트에 여유가 있습니다. 확인한 가격은 모두 권장가 $429를 넘습니다.',
           '**가격 근거가 다릅니다:** 3060 수치는 체결 데이터, 나머지는 호가나 소매가이며 각각 표시했습니다.',
-          '**RTX 3060 6GB**: 3B 모델(Phi-4 Mini, Llama 3.2 3B)만 지원합니다. 7B 모델에는 용량이 부족합니다.',
+          '**RTX 3060 6GB** (노트북용 GPU): 3B 모델(Phi-4 Mini, Llama 3.2 3B)만 지원합니다. 7B 모델에는 용량이 부족합니다.',
           '**저희가 보기에 12GB에 맞는 모델:** 범용은 Qwen3 14B(약 9GB), 코딩은 Qwen3 8B, 추론은 DeepSeek-R1 7B입니다.',
-          '**이 GPU가 적합하지 않은 경우:** 13B Q8을 실행하려는 경우(16GB 이상 권장), 또는 70B 모델이나 Llama 4 Scout(~55GB)를 원하는 경우(멀티 GPU 또는 통합 메모리로 48–64GB 이상 권장).',
+          '**이 GPU가 적합하지 않은 경우:** 13B Q8을 실행하려는 경우(16GB 이상 권장), 또는 70B 모델이나 Llama 4 Scout(~67GB)를 원하는 경우(멀티 GPU 또는 통합 메모리로 67GB 초과 권장).',
         ],
       },
       'rtx-3060-12gb': {
@@ -3248,12 +3249,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '모델': 'DeepSeek-R1 7B', '크기': '7B', '양자화': 'Q4_K_M', 'VRAM 사용량': '~7 GB', '최적 용도': '추론, 수학' },
           { '모델': 'Gemma 4 E4B', '크기': 'E4B (멀티모달)', '양자화': 'Q4_K_M', 'VRAM 사용량': '~6.6 GB', '최적 용도': '경량 비전, 빠른 채팅' },
         ],
-        note: 'VRAM 수치는 Q4_K_M 기준의 대략적인 값이며 컨텍스트 길이에 따라 늘어납니다. 이 카드의 공개 실측값(Q4, 컨텍스트 4K): Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)). 저희 테스트가 아닙니다. `ollama pull qwen3:14b`. Llama 4 Scout(활성 17B / 전체 109B MoE)는 Q4에서 약 55GB가 필요해 보통 12GB에 들어가지 않습니다. gpt-oss:20b는 16GB가 필요해 12GB 카드에는 조금 모자랍니다.',
+        note: 'VRAM 수치는 Q4_K_M 기준의 대략적인 값이며 컨텍스트 길이에 따라 늘어납니다. 이 카드의 공개 실측값(Q4, 컨텍스트 4K): Qwen3 14B 31–35 tok/s, Qwen3 8B 55–61 tok/s([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)). 저희 테스트가 아닙니다. `ollama pull qwen3:14b`. Llama 4 Scout(활성 17B / 전체 109B MoE)는 Q4에서 약 67GB가 필요해 보통 12GB에 들어가지 않습니다. gpt-oss:20b는 16GB가 필요해 12GB 카드에는 조금 모자랍니다.',
       },
       'rtx-3060-6gb': {
         id: 'rtx-3060-6gb',
         title: 'RTX 3060 6GB에서 실행 가능한 모델은?',
-        content: ['**6GB 버전은 제약이 큽니다.** 3B 안팎의 모델은 여유 있게 들어갑니다. Q4의 7B는 6GB에서는 빠듯합니다. 컨텍스트가 길면 일부가 시스템 RAM으로 넘어가 생성이 느려질 수 있습니다. VRAM 수치는 대략적입니다.'],
+        content: ['**6GB 버전(RTX 3060 노트북용 GPU)은 제약이 큽니다.** 3B 안팎의 모델은 여유 있게 들어갑니다. Q4의 7B는 6GB에서는 빠듯합니다. 컨텍스트가 길면 일부가 시스템 RAM으로 넘어가 생성이 느려질 수 있습니다. VRAM 수치는 대략적입니다.'],
         items: [
           '**Phi-4 Mini 3.8B (Q4):** 약 3GB VRAM. 작은 범용 모델로, 저희가 보기에 수학과 논리에 알맞습니다.',
           '**Llama 3.2 3B (Q4):** 약 2.5GB VRAM. 간단한 채팅과 질의응답용입니다.',
@@ -3265,23 +3266,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'which-budget-gpus': {
         id: 'which-budget-gpus',
         title: 'RTX 3060 대 다른 예산형 GPU 비교',
-        columns: ['GPU', 'VRAM', '미국 체결 (중고)', '게시가 (11/7)', 'Llama 2 7B tok/s', '평가'],
+        columns: ['GPU', 'VRAM', '미국 체결 (중고)', '미국 게시가', 'Llama 2 7B tok/s', '평가'],
         rows: [
-          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', '미국 체결 (중고)': '$357', '게시가 (11/7)': '중고 $400 (호가)', 'Llama 2 7B tok/s': '75.6', '평가': '중고 선택' },
-          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', '미국 체결 (중고)': '—', '게시가 (11/7)': '신품 $769.99 (Amazon)', 'Llama 2 7B tok/s': '90.9', '평가': '신품 선택 (16GB)' },
-          { GPU: 'RX 6700 XT', VRAM: '12 GB', '미국 체결 (중고)': '—', '게시가 (11/7)': '중고 $425 (호가)', 'Llama 2 7B tok/s': '—', '평가': 'AMD, 여기선 더 싸지 않음' },
-          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', '미국 체결 (중고)': '—', '게시가 (11/7)': '중고 $517 / 신품 $579.97', 'Llama 2 7B tok/s': '63.9', '평가': '8GB뿐' },
-          { GPU: 'RTX 4070 Super', VRAM: '12 GB', '미국 체결 (중고)': '—', '게시가 (11/7)': '중고 $1,100 / 신품 $1,099', 'Llama 2 7B tok/s': '—', '평가': '같은 VRAM에 비쌈' },
+          { GPU: 'RTX 3060 12GB ★', VRAM: '12 GB', '미국 체결 (중고)': '$357', '미국 게시가': '중고 중앙값 $400 (11/7)', 'Llama 2 7B tok/s': '75.6', '평가': '중고 선택' },
+          { GPU: 'RTX 5060 Ti 16GB', VRAM: '16 GB', '미국 체결 (중고)': '—', '미국 게시가': '신품 $769.99 매장 (1/1)', 'Llama 2 7B tok/s': '90.9', '평가': '신품 선택 (16GB)' },
+          { GPU: 'RX 6700 XT', VRAM: '12 GB', '미국 체결 (중고)': '—', '미국 게시가': '중고 중앙값 $425 (11/7)', 'Llama 2 7B tok/s': '—', '평가': 'AMD, 여기선 더 싸지 않음' },
+          { GPU: 'RTX 4060 Ti 8GB', VRAM: '8 GB', '미국 체결 (중고)': '—', '미국 게시가': '중고 $400 / 신품 $500 (12월)', 'Llama 2 7B tok/s': '63.9', '평가': '8GB뿐' },
+          { GPU: 'RTX 4070 Super', VRAM: '12 GB', '미국 체결 (중고)': '—', '미국 게시가': '중고 $699.99 / 신품 $724.99 (12월)', 'Llama 2 7B tok/s': '—', '평가': '같은 VRAM에 비쌈' },
         ],
-        note: '**체결가:** RTX 3060 12GB는 eBay 미국 체결 232건의 중앙값 $357(배송비 포함), 2026년 12월 23일 확인([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **게시가:** 출처와 날짜를 하나로 통일했습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일). 중고는 eBay 미국 즉시구매 매물의 호가 중앙값, 신품은 Amazon 미국의 재고 있는 최저가입니다. 체결가와 호가를 직접 비교하지 마십시오. 다른 출처와는 차이가 있습니다. [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)는 10월 11일 더 낮은 미국 최저 호가를 게재했습니다(4060 Ti 8GB 중고 $350 / 신품 $419.99, 4070 Super 중고 $620 / 신품 $699.99). **속도:** [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)의 Llama 2 7B Q4_0, 플래시 어텐션 미사용 생성 속도로, 커뮤니티 회원이 서로 다른 빌드로 제출한 값입니다. 저희 실측이 아니며 다른 모델의 기준도 아닙니다. 게시가 및 스코어보드 출처 접속일: 2026-11-28. 가격은 미국 달러 기준이며 국내 가격은 다를 수 있습니다. 11월 27~28일 매물은 다음과 같습니다. [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서 약 $800(11월 28일), [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) 기준 Amazon 미국 $849.99(11월 27일)였습니다. 신품 선택은 CUDA를 이유로 한 편집상 판단이며 가격 근거는 엇갈립니다. 11월 7일 GeekyInc 조사에서는 AMD RX 9060 XT 16GB 신품이 더 저렴했고($659.99 대 $769.99), 이 페이지에서는 해당 카드를 비교하지 않았습니다.',
+        note: '**체결 가격:** RTX 3060 12GB는 배송비를 포함한 eBay 미국 232건 체결 중앙값이 $357입니다(2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). **게시가:** RTX 3060과 RX 6700 XT는 11월 7일 eBay 미국 중고 즉시구매가 중앙값([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), RTX 5060 Ti는 2027년 1월 1일 매장 신품 최저가([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), RTX 4060 Ti 8GB와 RTX 4070 Super는 12월 10–11일 중고·신품 재판매 최저가([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/))입니다. 체결 가격과 게시가를 직접 비교하지 마십시오. **속도:** [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013), Llama 2 7B Q4_0, flash attention 없는 생성 속도이며 커뮤니티가 서로 다른 빌드로 제출한 값입니다. 당사 테스트가 아니며 다른 모델에는 적용되지 않습니다. 2027년 1월 1일 기준 RTX 5060 Ti 16GB의 다른 게시가는 [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) $830, [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) 기준 Amazon 미국의 MSI 제품 $1,037.80입니다. 신품 선택은 CUDA를 이유로 한 편집부 판단입니다. AMD RX 9060 XT 16GB 신품은 2027년 1월 1일 기준 더 저렴했으며($710부터, [vga.live](https://vga.live/gpus/arc-b580)), 이 페이지에서는 비교하지 않았습니다. 한국 내 가격은 다를 수 있습니다.',
       },
       'vram-7b': {
         id: 'vram-7b',
         title: '7B 모델에 필요한 VRAM 용량은?',
         content: [
-          '**Q4(4비트)로 양자화된 7B 모델은 6-8GB VRAM이 필요하고, Q5(5비트)는 7-9GB, Q8(8비트)는 8-10GB가 필요합니다.**',
+          '**7B 모델은 Q4(4비트)에서 다운로드 크기가 약 4.4–4.7GB이고 Mistral 7B의 Q8은 7.7GB입니다([Ollama 라이브러리](https://ollama.com/library/mistral/tags)). 컨텍스트용 여유도 필요합니다.**',
           '실제로 **8GB는 최소 요구 사항입니다.** Q4로 7B 모델을 편안하게 실행하고 배치 처리를 위한 여유 공간을 확보하려면 8GB가 필요합니다.',
-          '6GB 카드(RTX 2060)도 기술적으로 작동하지만 적극적인 최적화가 필요하고 더 높은 배치를 위한 여유 공간이 없습니다.',
+          '6GB 카드는 Q4 7B 모델에 빠듯하고 컨텍스트에 쓸 여유가 적습니다.',
           '8GB 미만의 VRAM으로 제한된 경우에도 로컬 LLM을 효과적으로 실행할 수 있습니다 — **[4–8 GB 하드웨어를 위한 속도 최적화 모델 보기](/ko/local-llms/fastest-local-llms-low-end-pcs)**.',
           'GPU 비용은 경제성의 한 측면이며 토큰 비용은 또 다른 측면입니다. 로컬 추론은 토큰당 API 요금을 없애지만 프롬프트 길이는 여전히 지연 시간과 처리량에 영향을 미칩니다. 토큰, 가격 정책, 최적화 전략을 포함한 전체 비용 구조는 [토큰, 비용 및 한계: AI 프롬프팅의 경제학](https://www.promptquorum.com/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)을 참조하십시오.',
         ],
@@ -3291,7 +3292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX 3060에서 용도별 최적 모델',
         content: [
           '**파라미터 수가 아닌 실제 필요에 맞는 모델을 선택하십시오.** RTX 3060 12GB에서 각 용도에 맞는 최선의 선택은 다음과 같습니다:',
-          '예산형 하드웨어는 소형 모델을 실행하지만 숙련된 프롬프팅으로 품질 격차를 좁힐 수 있습니다. [프롬프트 엔지니어링 가이드](https://www.promptquorum.com/prompt-engineering)에서는 소형 모델이 성능을 발휘할 수 있도록 도와주는 연쇄 사고 및 구조화된 출력과 같은 기법을 다룹니다. RTX 3060 12GB 등급에 적합한 실제 작업 부하로는 자동화된 풀 리퀘스트 검토가 있습니다. 이 정확한 하드웨어에서 Qwen3 8B를 PR에 실행하는 GitHub Actions 패턴은 [로컬 LLM CI/CD 코드 리뷰](/ko/power-local-llm/local-llm-code-review-ci-cd)를 참조하십시오.',
+          '예산형 하드웨어는 소형 모델을 실행하지만 숙련된 프롬프팅으로 품질 격차를 좁힐 수 있습니다. [프롬프트 엔지니어링 가이드](https://www.promptquorum.com/prompt-engineering)에서는 소형 모델이 성능을 발휘할 수 있도록 도와주는 연쇄 사고 및 구조화된 출력과 같은 기법을 다룹니다. RTX 3060 12GB 등급에 적합한 실제 작업 부하로는 자동화된 풀 리퀘스트 검토가 있습니다. GitHub Actions 패턴은 [로컬 LLM CI/CD 코드 리뷰](/ko/power-local-llm/local-llm-code-review-ci-cd)를 참조하십시오.',
         ],
         items: [
           '**채팅 / Q&A:** `ollama run qwen3:14b` — 밀집형 14B, ~9GB VRAM, 12GB에서 최고 품질. 경량 옵션: `ollama run qwen3:8b` (~7GB).',
@@ -3300,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**작문 / 창작:** `ollama run mistral:7b` — 우수한 명령어 따르기 성능(당사 평가). 깔끔하고 구조화된 출력. 초안 작성과 재작성에 적합합니다.',
           '**비전 / 이미지:** `ollama run gemma4:12b` — 멀티모달(이미지 입력 가능). ~8 GB VRAM 사용. 경량 옵션: `ollama run gemma4:e4b` (~6.6 GB). 사진 설명, 스크린샷 읽기, 차트 분석에 활용하십시오.',
           '**프라이버시 / 오프라인:** 위의 모든 모델 사용 가능. 추론은 기본적으로 로컬에서 실행되므로, 추가한 도구가 외부로 전송하지 않는 한 프롬프트는 내 컴퓨터에 머뭅니다. 모델 다운로드 후 인터넷은 필요하지 않지만, 런타임의 업데이트·텔레메트리 설정을 확인하십시오.',
-          '**홈 자동화 / 항상 켜진 AI:** `ollama run phi4-mini` — Phi-4 Mini (3.8B, ~3GB VRAM)는 별도의 GPU 없이 미니 PC에서 Home Assistant 음성 쿼리를 처리합니다. [로컬 스마트홈 최고의 하드웨어 →](/ko/smart-home/best-hardware-for-local-smart-home) 참조.',
+          '**홈 오토메이션 / 상시 구동 AI:** `ollama run phi4-mini` — Phi-4 Mini(3.8B, 다운로드 2.5GB)는 작아서 Home Assistant의 [Ollama 연동](https://www.home-assistant.io/integrations/ollama/)으로 시험해 볼 수 있습니다. [로컬 스마트홈 최고의 하드웨어 →](/ko/smart-home/best-hardware-for-local-smart-home) 참조.',
         ],
       },
       'used-vs-new': {
@@ -3317,9 +3318,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '예산형 GPU 구매 시 흔한 실수',
         items: [
           '4GB 카드를 구매하고 원활한 7B 추론을 기대하는 경우 — 메모리 부족 오류가 계속 발생합니다.',
-          '$300 GPU에 $30짜리 전원 공급 장치(PSU) 조합 — 전압 저하가 안정성을 해칩니다. 650W 80+ Gold 인증 전원 공급 장치는 $300 GPU 구성에서 흔한 출발점입니다. 부품의 합산 소비 전력과 카드 제조사의 지침을 확인하십시오(전기 안전에 관한 조언이 아닙니다).',
-          'DDR5 RAM과 i9 CPU가 LLM 추론을 빠르게 한다고 가정하는 경우 — GPU 전용 추론에서는 보통 도움이 크지 않습니다. 추론 속도에서 가장 중요한 병목 중 하나는 GPU VRAM 대역폭입니다.',
-          'Llama 4 Scout가 12GB에 들어간다고 가정하는 것. Scout는 활성 17B / 전체 109B MoE로 Q4에서 약 55GB가 필요합니다. RTX 3060 12GB에서는 밀집형 모델을 쓰십시오: Qwen3 14B(약 9GB), Qwen3 8B, Gemma 4 12B.',
+          '전원 공급 장치 확인을 건너뛰는 것. NVIDIA는 RTX 3060의 그래픽카드 소비 전력을 170W, 필요한 시스템 전원을 550W로 안내합니다. 부품의 합산 소비 전력과 카드 제조사의 지침을 확인하십시오(전기 안전에 관한 조언이 아닙니다).',
+          '더 빠른 시스템 메모리나 상급 CPU가 LLM 추론을 빠르게 한다고 가정하는 것. 모델이 VRAM에 모두 올라가면 당사 견해로는 보통 도움이 크지 않습니다. GPU VRAM 대역폭은 추론 속도의 주요 병목 중 하나입니다.',
+          'Llama 4 Scout가 12GB에 들어간다고 가정하는 것. Scout는 활성 17B / 전체 109B MoE로 Q4에서 약 67GB가 필요합니다. RTX 3060 12GB에서는 밀집형 모델을 쓰십시오: Qwen3 14B(약 9GB), Qwen3 8B, Gemma 4 12B.',
           '13B 모델만을 위해 16GB 카드를 구매하는 경우. RTX 3060 12GB는 이미 Qwen3 14B를 Q4로 실행합니다. gpt-oss:20b (16GB), 밀집형 20B+ 모델, 또는 더 많은 컨텍스트 여유 공간이 구체적으로 필요한 경우에만 16GB로 업그레이드하십시오.',
         ],
       },
@@ -3351,16 +3352,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 LLM에 RTX 5060 Ti와 RTX 4060 Ti 중 어느 것을 구매해야 합니까?',
-            a: '신품은 RTX 5060 Ti 16GB를 선택합니다. 8GB RTX 4060 Ti보다 VRAM이 8GB 많습니다. [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)(Llama 2 7B Q4_0, 커뮤니티 제출)에서 5060 Ti는 90.9 tok/s, 4060 Ti 8GB는 63.9였고, 더 오래된 3060 12GB는 75.6으로 4060 Ti 8GB를 앞섰습니다. 가격은 출처마다 다릅니다. 신품 5060 Ti 16GB는 최저 호가 $829([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 12월 21일), Amazon 미국 $769.99([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일)입니다. 4060 Ti 8GB는 최저 호가 중고 $350 / 신품 $419.99([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) 또는 중고 호가 중앙값 $517 / 신품 $579.97([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))입니다. 11월 27~28일 매물은 다음과 같습니다. [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서 약 $800(11월 28일), [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) 기준 Amazon 미국 $849.99(11월 27일)였습니다.',
+            a: '신품은 RTX 5060 Ti 16GB를 선택합니다. 8GB RTX 4060 Ti보다 VRAM이 8GB 많기 때문입니다. [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)(Llama 2 7B Q4_0, 커뮤니티 제출)에서 5060 Ti는 90.9 tok/s, 4060 Ti 8GB는 63.9였고, 구형 3060 12GB는 75.6으로 4060 Ti 8GB를 앞섰습니다. 5060 Ti 16GB 신품은 2027년 1월 1일 Micro Center에서 $769.99부터([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서는 $830이었습니다. 4060 Ti 8GB는 12월 10–11일 재판매 게시가가 중고 $400, 신품 $500부터였습니다([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
           {
             q: 'AMD RX 7900 XT 또는 RX 7900 XTX를 대안으로 사용할 수 있습니까?',
             a: '예. [Ollama GPU 문서](https://docs.ollama.com/gpu)는 두 카드 모두 Linux와 Windows에서 AMD ROCm으로 지원한다고 나열합니다. NVIDIA의 CUDA와는 다른 소프트웨어 스택이므로, 사용하려는 각 도구가 카드를 지원하는지 확인하십시오. 저희가 보기에 초보자에게는 CUDA를 쓰는 RTX가 더 간편한 출발점입니다.',
           },
-          { q: '12GB VRAM은 13B 모델에 충분합니까?', a: 'Q4 양자화로는 간신히 가능합니다. Q8은 12GB에 들어가지 않고, Q5는 컨텍스트를 위한 여유가 거의 없습니다. 13B 모델을 편안하게 실행하려면 16GB를 목표로 하십시오.' },
+          { q: '12GB VRAM은 13B 모델에 충분합니까?', a: 'Q4와 Q5는 가능하지만 Q8은 안 됩니다. 예를 들어 Llama 2 13B의 다운로드 크기는 Q4에서 7.4GB, Q5에서 9.2GB이지만 Q8에서는 14GB입니다(Ollama 라이브러리). Q5는 컨텍스트 여유가 줄어듭니다. 13B를 Q8로 쓰려면 16GB를 목표로 하십시오.' },
           {
             q: '$300 GPU 구매 시 PSU 와트 수는 얼마나 필요합니까?',
-            a: '650W 80+ Gold 전원 공급 장치는 $300 GPU 구성에서 흔한 출발점입니다. $300 GPU + CPU + 마더보드 구성의 소비 전력은 보통 약 400W 미만이지만, 실제로 사용하는 부품의 합산 소비 전력을 확인하고 전력 스파이크에 대한 여유를 두십시오. 전원공급장치와 카드 제조사의 지침을 따르십시오. 전기 안전에 관한 조언이 아닙니다.',
+            a: 'RTX 3060의 경우 NVIDIA는 그래픽카드 소비 전력 170W, 필요한 시스템 전원 550W를 안내하므로 550W 이상의 전원 공급 장치를 기준으로 하십시오. 이 수치는 Core i9-10900K PC를 전제로 하므로 구성에 따라 다를 수 있고, 다른 카드는 다른 값이 필요합니다. 전기 안전에 관한 조언이 아닙니다.',
           },
           {
             q: '$300 예산형 GPU로 Ollama를 실행할 수 있습니까?',
@@ -3368,20 +3369,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'RTX 3060 12GB에서 Llama 4 Scout를 실행할 수 있습니까?',
-            a: '보통은 불가능합니다. Llama 4 Scout는 활성 17B / 전체 109B MoE로 Q4에서 약 55GB VRAM이 필요해 12GB 카드를 크게 넘습니다. RTX 3060 12GB에서는 밀집형 모델을 쓰십시오: `ollama pull qwen3:14b`, Qwen3 8B, Gemma 4 12B.',
+            a: '보통은 불가능합니다. Llama 4 Scout는 활성 17B / 전체 109B MoE로 Q4에서 약 67GB VRAM이 필요해 12GB 카드를 크게 넘습니다. RTX 3060 12GB에서는 밀집형 모델을 쓰십시오: `ollama pull qwen3:14b`, Qwen3 8B, Gemma 4 12B.',
           },
           {
             q: '로컬 LLM용으로 AMD RX 6700 또는 6800 XT를 대신 사용할 수 있습니까?',
-            a: '가능하지만 먼저 확인하십시오. [Ollama GPU 문서](https://docs.ollama.com/gpu)는 RX 6800 XT를 Linux에서 AMD ROCm으로 지원한다고 나열합니다. 2026-11-28 확인 시점에는 RX 6700 XT가 목록에 없었으며, Vulkan은 AMD GPU 추가 지원으로 설명됩니다. 구매 전에 사용하려는 도구가 해당 카드에서 동작하는지 확인하십시오. 저희가 보기에 예산 구성에는 CUDA를 쓰는 NVIDIA가 더 간편합니다.',
+            a: '가능하지만 먼저 확인하십시오. [Ollama GPU 문서](https://docs.ollama.com/gpu)는 RX 6800 XT를 Linux에서 AMD ROCm으로 지원한다고 나열합니다. 2027-01-01 확인 시점에는 RX 6700 XT가 목록에 없었으며, Vulkan은 AMD GPU 추가 지원으로 설명됩니다. 구매 전에 사용하려는 도구가 해당 카드에서 동작하는지 확인하십시오. 저희가 보기에 예산 구성에는 CUDA를 쓰는 NVIDIA가 더 간편합니다.',
           },
-          { q: '구매 전에 중고 GPU의 VRAM 결함은 어떻게 테스트합니까?', a: '카드를 반품할 수 있는 동안 테스트하십시오. OCCT의 VRAM 테스트(Windows) 또는 GPU 스트레스 테스트인 gpu-burn(Linux, NVIDIA)을 실행하고, HWiNFO64 같은 모니터링 도구로 온도를 확인합니다. Ollama에서 큰 모델을 불러와 비정상 종료나 오류가 나는지 보는 것도 실용적인 추가 점검입니다. 이 테스트를 통과해도 카드에 결함이 없다고 보장되지는 않습니다.' },
+          { q: '구매 전에 중고 GPU의 VRAM 결함은 어떻게 테스트합니까?', a: '카드를 반품할 수 있는 동안 테스트하십시오. OCCT의 VRAM 테스트 또는 GPU 스트레스 테스트인 gpu-burn(Linux, NVIDIA)을 실행하고, nvidia-smi 같은 모니터링 도구로 온도를 확인합니다. Ollama에서 큰 모델을 불러와 비정상 종료나 오류가 나는지 보는 것도 실용적인 추가 점검입니다. 이 테스트를 통과해도 카드에 결함이 없다고 보장되지는 않습니다.' },
           {
             q: '나중에 더 큰 모델을 실행하기 위해 현재 GPU를 업그레이드할 수 있습니까?',
             a: '예, 데스크톱 PC에서는 GPU 업그레이드가 간단합니다. RTX 3060 12GB로 시작해 나중에 RTX 4090이나 5090으로 업그레이드할 수 있습니다. PCIe 슬롯은 세대 간 하위 호환됩니다. 더 큰 카드를 장착하기 전에 전원 공급 장치 용량, 전원 커넥터, 케이스 공간을 확인하십시오(전기 안전에 관한 조언이 아닙니다).',
           },
           {
             q: '로컬 LLM 추론에 가장 좋은 예산형 NVIDIA GPU는 무엇입니까?',
-            a: '중고는 RTX 3060 12GB를 선택합니다(체결 중앙값 $357, eBay 미국, 2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). 신품은 16GB VRAM 때문에 RTX 5060 Ti 16GB이며, 출처별 가격은 최저 호가 $829([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 12월 21일)와 Amazon 미국 $769.99([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일)입니다. 편집상 선택이며 벤치마크 결과가 아닙니다. 11월 27~28일 매물은 다음과 같습니다. [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서 약 $800(11월 28일), [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) 기준 Amazon 미국 $849.99(11월 27일)였습니다. 신품 선택은 CUDA를 이유로 한 편집상 판단이며 가격 근거는 엇갈립니다. 11월 7일 GeekyInc 조사에서는 AMD RX 9060 XT 16GB 신품이 더 저렴했고($659.99 대 $769.99), 이 페이지에서는 해당 카드를 비교하지 않았습니다.',
+            a: '중고는 RTX 3060 12GB를 선택합니다(체결 중앙값 $357, eBay 미국, 2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). 신품은 16GB VRAM 때문에 RTX 5060 Ti 16GB이며, 2027년 1월 1일 Micro Center 신품 $769.99부터([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) $830입니다. 벤치마크 결과가 아닌 편집부 선택입니다. 신품은 CUDA를 이유로 골랐습니다. AMD RX 9060 XT 16GB 신품은 같은 날 더 저렴했으며($710부터, [vga.live](https://vga.live/gpus/arc-b580)), 이 페이지에서는 비교하지 않았습니다.',
           },
           {
             q: 'AMD 6800XT는 AI 추론에서 RTX 4070과 어떻게 비교됩니까?',
@@ -3389,7 +3390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026년 로컬 LLM용으로 GB당 가격이 가장 좋은 GPU는 무엇입니까?',
-            a: '체결 데이터(eBay 미국, RTX 3060은 Can I Run Local, 나머지 카드는 [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)) 기준: 중고 RTX 3060 12GB $357 = GB당 약 $30(232건, 12월 23일 확인, Can I Run Local), 중고 RX 7800 XT 16GB $485–560 = GB당 $30–35(218건, 11월 26일 수집), 중고 RTX 3090 24GB $1,500–1,725 = GB당 $63–72(225건, 11월 13~23일)입니다. 별도의 11월 7일 호가 조사([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))에서도 중고 3060 중앙값($400, GB당 약 $33)은 중고 RX 6700 XT($425, GB당 약 $35)보다 낮았습니다. 체결가와 호가를 섞지 마십시오. 이 데이터로는 비교한 카드 중 중고 3060이 GB당 가장 저렴했습니다.',
+            a: '중고 RTX 3060 12GB는 GB당 약 $30로 비교한 카드 중 가장 저렴했습니다. eBay 미국 체결가: RTX 3060 12GB $357(232건, 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)), RX 7800 XT 16GB 약 $645로 GB당 $40(12월 31일까지 30일간 34건, 배송비 제외, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)), RTX 3090 24GB $1,700로 GB당 $71(199건, 12월 23일 확인, Can I Run Local). 11월 7일 게시가 별도 조사([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))에서도 중고 3060($400, GB당 약 $33)은 중고 RX 6700 XT($425, GB당 약 $35)보다 낮았습니다. 체결가와 게시가를 섞지 마십시오.',
           },
           {
             q: 'LLM 추론용으로 가장 저렴한 GPU는 무엇입니까?',
@@ -3401,7 +3402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '국내 220V 환경에서 GPU나 전원 공급 장치(PSU)를 쓸 때 무엇을 확인해야 합니까?',
-            a: 'GPU는 PC 케이스 안에서 PSU로부터 전력을 공급받으므로, PSU가 지원하는 전압과 필요한 출력(W)을 제조사 사양으로 확인하는 것이 기본입니다. 이 페이지의 650W 80+ Gold는 $300급 GPU 구성에서 흔한 출발점일 뿐이며 전기 안전에 관한 조언이 아닙니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하십시오.',
+            a: 'GPU는 PC 케이스 안에서 PSU로부터 전력을 공급받으므로, PSU가 지원하는 전압과 필요한 출력(W)을 제조사 사양으로 확인하는 것이 기본입니다. 이 페이지의 550W는 NVIDIA가 RTX 3060에 대해 안내하는 필요 시스템 전원 값이며, 전기 안전에 관한 조언이 아닙니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하십시오.',
           },
           { q: '국내 GPU 가격은 어디서 비교할 수 있습니까?', a: '다나와 같은 가격 비교 사이트에서 여러 판매처의 가격을 한눈에 비교할 수 있습니다. 쿠팡 등 판매처 페이지에서도 재고와 가격을 확인하십시오. 이 페이지의 달러 표기는 미국 가격 기준이며, 국내 실거래가는 세금, 수입 비용, 환율에 따라 다릅니다.' },
         ],
@@ -3409,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       relatedReading: {
         title: '관련 자료',
         items: [
-          '[AMD Ryzen AI Max+ 미니 PC (2026)](/ko/local-llms/best-amd-mini-pc-local-llm)',
+          '[AMD Ryzen AI Max+ 미니 PC](/ko/local-llms/best-amd-mini-pc-local-llm)',
           '[로컬 LLM에 필요한 VRAM 용량](/ko/local-llms/how-much-vram-local-llm)',
           '[RTX 5090 vs RTX 4090](/ko/local-llms/rtx-5090-vs-rtx-4090-local-llm)',
           '[로컬 LLM용 중고 GPU](/ko/local-llms/used-gpus-for-local-llms)',
@@ -3417,7 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[VRAM 계산기](/ko/local-llms/vram-calculator-local-llm)',
           '[로컬 LLM: 노트북 vs 데스크탑](/ko/local-llms/laptop-vs-desktop-local-llm) — GPU 데스크탑 vs MacBook 전체 플랫폼 비교.',
           '[로컬 LLM을 위한 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models) — 예산형 하드웨어에서 실행되는 모델을 위한 프롬프트 최적화.',
-          '[연쇄 사고 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) — DeepSeek-R1 출력 품질을 크게 향상시킵니다.',
+          '[연쇄 사고 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting)',
           '[로컬 AI 서버로서의 Mac Mini M5](/ko/local-llms/mac-mini-m5-local-ai-server)',
           '[로컬 LLM을 위한 Apple Silicon M5](/ko/local-llms/apple-silicon-m5-local-llm) — M5 Pro/Max 완전 가이드: 벤치마크, Mac 구성, 메모리 등급, 로컬 추론을 위한 최적 Mac 선택.',
           '[로컬 LLM: Apple Silicon vs NVIDIA GPU](/ko/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm) — 전체 비용 및 성능 비교: Mac이 예산형 GPU를 능가하는 경우.',
@@ -3480,7 +3481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '로컬 LLM에 RTX 5060 Ti와 RTX 4060 Ti 중 어느 것을 구매해야 합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '신품은 RTX 5060 Ti 16GB를 선택합니다. 8GB RTX 4060 Ti보다 VRAM이 8GB 많습니다. llama.cpp CUDA 스코어보드(Llama 2 7B Q4_0, 커뮤니티 제출)에서 5060 Ti는 90.9 tok/s, 4060 Ti 8GB는 63.9였고, 더 오래된 3060 12GB는 75.6으로 4060 Ti 8GB를 앞섰습니다. 가격은 출처마다 다릅니다. 신품 5060 Ti 16GB는 최저 호가 $829(Tom’s Hardware, 12월 21일), Amazon 미국 $769.99(GeekyInc, 11월 7일)입니다. 4060 Ti 8GB는 최저 호가 중고 $350 / 신품 $419.99(BuySellRAM) 또는 중고 호가 중앙값 $517 / 신품 $579.97(GeekyInc)입니다. 11월 27~28일 매물은 다음과 같습니다. gpuprix에서 약 $800(11월 28일), BasketPrice 기준 Amazon 미국 $849.99(11월 27일)였습니다.',
+            text: '신품은 RTX 5060 Ti 16GB를 선택합니다. 8GB RTX 4060 Ti보다 VRAM이 8GB 많기 때문입니다. [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)(Llama 2 7B Q4_0, 커뮤니티 제출)에서 5060 Ti는 90.9 tok/s, 4060 Ti 8GB는 63.9였고, 구형 3060 12GB는 75.6으로 4060 Ti 8GB를 앞섰습니다. 5060 Ti 16GB 신품은 2027년 1월 1일 Micro Center에서 $769.99부터([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서는 $830이었습니다. 4060 Ti 8GB는 12월 10–11일 재판매 게시가가 중고 $400, 신품 $500부터였습니다([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
           },
         },
         {
@@ -3491,14 +3492,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '12GB VRAM은 13B 모델에 충분합니까?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Q4 양자화로는 간신히 가능합니다. Q8은 12GB에 들어가지 않고, Q5는 컨텍스트를 위한 여유가 거의 없습니다. 13B 모델을 편안하게 실행하려면 16GB를 목표로 하십시오.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Q4와 Q5는 가능하지만 Q8은 안 됩니다. 예를 들어 Llama 2 13B의 다운로드 크기는 Q4에서 7.4GB, Q5에서 9.2GB이지만 Q8에서는 14GB입니다(Ollama 라이브러리). Q5는 컨텍스트 여유가 줄어듭니다. 13B를 Q8로 쓰려면 16GB를 목표로 하십시오.' },
         },
         {
           '@type': 'Question',
           name: '$300 GPU 구매 시 PSU 와트 수는 얼마나 필요합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '650W 80+ Gold 전원 공급 장치는 $300 GPU 구성에서 흔한 출발점입니다. $300 GPU + CPU + 마더보드 구성의 소비 전력은 보통 약 400W 미만이지만, 실제로 사용하는 부품의 합산 소비 전력을 확인하고 전력 스파이크에 대한 여유를 두십시오. 전원공급장치와 카드 제조사의 지침을 따르십시오. 전기 안전에 관한 조언이 아닙니다.',
+            text: 'RTX 3060의 경우 NVIDIA는 그래픽카드 소비 전력 170W, 필요한 시스템 전원 550W를 안내하므로 550W 이상의 전원 공급 장치를 기준으로 하십시오. 이 수치는 Core i9-10900K PC를 전제로 하므로 구성에 따라 다를 수 있고, 다른 카드는 다른 값이 필요합니다. 전기 안전에 관한 조언이 아닙니다.',
           },
         },
         {
@@ -3512,17 +3513,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'RTX 3060 12GB에서 Llama 4 Scout를 실행할 수 있습니까?',
-          acceptedAnswer: { '@type': 'Answer', text: '보통은 불가능합니다. Llama 4 Scout는 활성 17B / 전체 109B MoE로 Q4에서 약 55GB VRAM이 필요해 12GB 카드를 크게 넘습니다. RTX 3060 12GB에서는 밀집형 모델을 쓰십시오: ollama pull qwen3:14b, Qwen3 8B, Gemma 4 12B.' },
+          acceptedAnswer: { '@type': 'Answer', text: '보통은 불가능합니다. Llama 4 Scout는 활성 17B / 전체 109B MoE로 Q4에서 약 67GB VRAM이 필요해 12GB 카드를 크게 넘습니다. RTX 3060 12GB에서는 밀집형 모델을 쓰십시오: ollama pull qwen3:14b, Qwen3 8B, Gemma 4 12B.' },
         },
         {
           '@type': 'Question',
           name: '로컬 LLM용으로 AMD RX 6700 또는 6800 XT를 대신 사용할 수 있습니까?',
-          acceptedAnswer: { '@type': 'Answer', text: '가능하지만 먼저 확인하십시오. Ollama GPU 문서는 RX 6800 XT를 Linux에서 AMD ROCm으로 지원한다고 나열합니다. 2026-11-28 확인 시점에는 RX 6700 XT가 목록에 없었으며, Vulkan은 AMD GPU 추가 지원으로 설명됩니다. 구매 전에 사용하려는 도구가 해당 카드에서 동작하는지 확인하십시오. 저희가 보기에 예산 구성에는 CUDA를 쓰는 NVIDIA가 더 간편합니다.' },
+          acceptedAnswer: { '@type': 'Answer', text: '가능하지만 먼저 확인하십시오. Ollama GPU 문서는 RX 6800 XT를 Linux에서 AMD ROCm으로 지원한다고 나열합니다. 2027-01-01 확인 시점에는 RX 6700 XT가 목록에 없었으며, Vulkan은 AMD GPU 추가 지원으로 설명됩니다. 구매 전에 사용하려는 도구가 해당 카드에서 동작하는지 확인하십시오. 저희가 보기에 예산 구성에는 CUDA를 쓰는 NVIDIA가 더 간편합니다.' },
         },
         {
           '@type': 'Question',
           name: '구매 전에 중고 GPU의 VRAM 결함은 어떻게 테스트합니까?',
-          acceptedAnswer: { '@type': 'Answer', text: '카드를 반품할 수 있는 동안 테스트하십시오. OCCT의 VRAM 테스트(Windows) 또는 GPU 스트레스 테스트인 gpu-burn(Linux, NVIDIA)을 실행하고, HWiNFO64 같은 모니터링 도구로 온도를 확인합니다. Ollama에서 큰 모델을 불러와 비정상 종료나 오류가 나는지 보는 것도 실용적인 추가 점검입니다. 이 테스트를 통과해도 카드에 결함이 없다고 보장되지는 않습니다.' },
+          acceptedAnswer: { '@type': 'Answer', text: '카드를 반품할 수 있는 동안 테스트하십시오. OCCT의 VRAM 테스트 또는 GPU 스트레스 테스트인 gpu-burn(Linux, NVIDIA)을 실행하고, nvidia-smi 같은 모니터링 도구로 온도를 확인합니다. Ollama에서 큰 모델을 불러와 비정상 종료나 오류가 나는지 보는 것도 실용적인 추가 점검입니다. 이 테스트를 통과해도 카드에 결함이 없다고 보장되지는 않습니다.' },
         },
         {
           '@type': 'Question',
@@ -3534,7 +3535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '로컬 LLM 추론에 가장 좋은 예산형 NVIDIA GPU는 무엇입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '중고는 RTX 3060 12GB를 선택합니다(체결 중앙값 $357, eBay 미국, 2026년 12월 23일 확인, Can I Run Local). 신품은 16GB VRAM 때문에 RTX 5060 Ti 16GB이며, 출처별 가격은 최저 호가 $829(Tom’s Hardware, 12월 21일)와 Amazon 미국 $769.99(GeekyInc, 11월 7일)입니다. 편집상 선택이며 벤치마크 결과가 아닙니다. 11월 27~28일 매물은 다음과 같습니다. gpuprix에서 약 $800(11월 28일), BasketPrice 기준 Amazon 미국 $849.99(11월 27일)였습니다. 신품 선택은 CUDA를 이유로 한 편집상 판단이며 가격 근거는 엇갈립니다. 11월 7일 GeekyInc 조사에서는 AMD RX 9060 XT 16GB 신품이 더 저렴했고($659.99 대 $769.99), 이 페이지에서는 해당 카드를 비교하지 않았습니다.',
+            text: '중고는 RTX 3060 12GB를 선택합니다(체결 중앙값 $357, eBay 미국, 2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). 신품은 16GB VRAM 때문에 RTX 5060 Ti 16GB이며, 2027년 1월 1일 Micro Center 신품 $769.99부터([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)), [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) $830입니다. 벤치마크 결과가 아닌 편집부 선택입니다. 신품은 CUDA를 이유로 골랐습니다. AMD RX 9060 XT 16GB 신품은 같은 날 더 저렴했으며($710부터, [vga.live](https://vga.live/gpus/arc-b580)), 이 페이지에서는 비교하지 않았습니다.',
           },
         },
         {
@@ -3550,7 +3551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '2026년 로컬 LLM용으로 GB당 가격이 가장 좋은 GPU는 무엇입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '체결 데이터(eBay 미국, RTX 3060은 Can I Run Local, 나머지 카드는 InsiderLLM 중고 GPU 구매 가이드) 기준: 중고 RTX 3060 12GB $357 = GB당 약 $30(232건, 12월 23일 확인, Can I Run Local), 중고 RX 7800 XT 16GB $485–560 = GB당 $30–35(218건, 11월 26일 수집), 중고 RTX 3090 24GB $1,500–1,725 = GB당 $63–72(225건, 11월 13~23일)입니다. 별도의 11월 7일 호가 조사(GeekyInc)에서도 중고 3060 중앙값($400, GB당 약 $33)은 중고 RX 6700 XT($425, GB당 약 $35)보다 낮았습니다. 체결가와 호가를 섞지 마십시오. 이 데이터로는 비교한 카드 중 중고 3060이 GB당 가장 저렴했습니다.',
+            text: '중고 RTX 3060 12GB는 GB당 약 $30로 비교한 카드 중 가장 저렴했습니다. eBay 미국 체결가: RTX 3060 12GB $357(232건, 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)), RX 7800 XT 16GB 약 $645로 GB당 $40(12월 31일까지 30일간 34건, 배송비 제외, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)), RTX 3090 24GB $1,700로 GB당 $71(199건, 12월 23일 확인, Can I Run Local). 11월 7일 게시가 별도 조사([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))에서도 중고 3060($400, GB당 약 $33)은 중고 RX 6700 XT($425, GB당 약 $35)보다 낮았습니다. 체결가와 게시가를 섞지 마십시오.',
           },
         },
         {
@@ -3574,7 +3575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '국내 220V 환경에서 GPU나 전원 공급 장치(PSU)를 쓸 때 무엇을 확인해야 합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'GPU는 PC 케이스 안에서 PSU로부터 전력을 공급받으므로, PSU가 지원하는 전압과 필요한 출력(W)을 제조사 사양으로 확인하는 것이 기본입니다. 이 페이지의 650W 80+ Gold는 $300급 GPU 구성에서 흔한 출발점일 뿐이며 전기 안전에 관한 조언이 아닙니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하십시오.',
+            text: 'GPU는 PC 케이스 안에서 PSU로부터 전력을 공급받으므로, PSU가 지원하는 전압과 필요한 출력(W)을 제조사 사양으로 확인하는 것이 기본입니다. 이 페이지의 550W는 NVIDIA가 RTX 3060에 대해 안내하는 필요 시스템 전원 값이며, 전기 안전에 관한 조언이 아닙니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하십시오.',
           },
         },
         {

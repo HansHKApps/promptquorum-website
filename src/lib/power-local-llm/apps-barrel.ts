@@ -682,7 +682,10 @@ import { app as app_compunity } from './apps/compunity'
 import { app as app_dictaflow } from './apps/dictaflow'
 import { app as app_heynixi } from './apps/heynixi'
 import { app as app_ghosty_notes } from './apps/ghosty-notes'
+import { app as app_voik } from './apps/voik'
 import { app as app_prokoll } from './apps/prokoll'
+import { app as app_akatheon } from './apps/akatheon'
+import { app as app_transcribeit } from './apps/transcribeit'
 import { app as app_martinloop } from './apps/martinloop'
 import { app as app_vigil_soc } from './apps/vigil-soc'
 import { app as app_ilastik } from './apps/ilastik'
@@ -1244,6 +1247,8 @@ import { app as app_viska } from './apps/viska'
 import { app as app_vocatim } from './apps/vocatim'
 import { app as app_ygor } from './apps/ygor'
 import { app as app_timesheetme } from './apps/timesheetme'
+import { app as app_caretaky } from './apps/caretaky'
+import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1915,7 +1920,10 @@ export const localAiApps: ToolRecord[] = [
   app_dictaflow,
   app_heynixi,
   app_ghosty_notes,
+  app_voik,
   app_prokoll,
+  app_akatheon,
+  app_transcribeit,
   app_martinloop,
   app_vigil_soc,
   app_ilastik,
@@ -2477,6 +2485,8 @@ export const localAiApps: ToolRecord[] = [
   app_vocatim,
   app_ygor,
   app_timesheetme,
+  app_caretaky,
+  app_dognugget,
   app_cedesk,
 ]
 

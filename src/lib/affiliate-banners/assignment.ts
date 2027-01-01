@@ -49,12 +49,12 @@ export const AFF_BANNER_GROUPS_PHASE1: Readonly<Record<string, AssignmentEntry>>
   '/local-llms/best-nas-storage-local-llm': { cell: 'B1', tier: 'medium' },
   '/power-local-llm/aquavoice-review': { cell: 'B1', tier: 'medium' },
   '/power-local-llm/best-rag-tools-for-business-documents': { cell: 'B1', tier: 'medium' },
-  '/power-local-llm/deepseek-offline-china-self-hosted-2026': { cell: 'B1', tier: 'high' },
+  '/power-local-llm/deepseek-offline-china-self-hosted': { cell: 'B1', tier: 'high' },
   '/power-local-llm/local-llm-run-serve-compared': { cell: 'B1', tier: 'high' },
   '/prompt-bites/best-budget-ai-laptop-under-1000': { cell: 'B1', tier: 'high' },
   '/prompt-bites/best-intel-arc-gpu-local-llm': { cell: 'B1', tier: 'high' },
   '/prompt-bites/best-local-llm-obsidian-integration': { cell: 'B1', tier: 'medium' },
-  '/prompt-bites/best-vpn-for-ai-development-china-2026': { cell: 'B1', tier: 'medium' },
+  '/prompt-bites/best-vpn-for-ai-development-china': { cell: 'B1', tier: 'medium' },
   '/prompt-bites/mac-mini-m4-local-llm': { cell: 'B1', tier: 'high' },
   '/smart-home/best-mini-pc-home-assistant-local-ai': { cell: 'B1', tier: 'high' },
   '/smart-home/gmktec-g3-plus-local-ai-review': { cell: 'B1', tier: 'high' },
@@ -68,8 +68,8 @@ export const AFF_BANNER_GROUPS_PHASE1: Readonly<Record<string, AssignmentEntry>>
   '/prompt-bites/cheapest-way-to-run-70b-model-locally': { cell: 'B3', tier: 'medium' },
   '/prompt-bites/m4-max-vs-m4-pro-local-llm': { cell: 'B3', tier: 'high' },
   '/prompt-bites/rtx-4060-vs-rtx-3060-12gb': { cell: 'B3', tier: 'medium' },
-  '/smart-home/best-smart-home-hubs-2027': { cell: 'B3', tier: 'medium' },
-  '/smart-home/best-zigbee-thread-dongles-2027': { cell: 'B3', tier: 'high' },
+  '/smart-home/best-smart-home-hubs': { cell: 'B3', tier: 'medium' },
+  '/smart-home/best-zigbee-thread-dongles': { cell: 'B3', tier: 'high' },
 }
 
 /** Expansion treated groups: banners start with phase 2. */
@@ -101,7 +101,7 @@ export const AFF_BANNER_GROUPS: Readonly<Record<string, AssignmentEntry>> = { ..
 
 /** Phase 1 matched controls (frozen): no banner. */
 export const AFF_BANNER_CONTROLS_PHASE1: readonly string[] = [
-  '/balcony-solar/best-balcony-solar-kits-2026',
+  '/balcony-solar/best-balcony-solar-kits',
   '/balcony-solar/jackery-balcony-solar',
   '/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise',
   '/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai',
@@ -112,13 +112,13 @@ export const AFF_BANNER_CONTROLS_PHASE1: readonly string[] = [
   '/power-local-llm/local-llm-code-development-compared',
   '/power-local-llm/qwen-local-deployment-complete-guide',
   '/prompt-bites/best-egpu-ollama-macbook',
-  '/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026',
+  '/prompt-bites/best-egpu-setup-for-macbook-local-llm',
   '/prompt-bites/best-mini-pc-for-ollama-server-always-on',
   '/prompt-bites/best-mini-pc-local-llm-japan',
   '/prompt-bites/best-ssd-fast-model-loading',
   '/prompt-bites/strix-halo-ollama-vulkan',
   '/smart-home/best-hardware-for-local-smart-home',
-  '/smart-home/best-local-security-cameras-2027',
+  '/smart-home/best-local-security-cameras',
   '/smart-home/best-smart-home-devices',
   '/smart-home/best-smart-locks-local-control',
 ]

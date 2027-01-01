@@ -1,0 +1,249 @@
+{
+ "tldr": {
+  "id": "key-takeaways",
+  "isTldr": true,
+  "snippetBlocks": [
+   {
+    "type": "one-sentence",
+    "text": "Phi-4 Mini (3.8B, 2.5 GB file) runs at an estimated 15–32 tok/s on a dual-channel CPU-only PC, which makes it the best all-round CPU-only pick among the five models compared here in 2026."
+   },
+   {
+    "type": "plain-terms",
+    "text": "CPU-only LLMs are AI models that run entirely on your computer's processor and regular RAM, with no graphics card needed. They suit older PCs, laptops without a GPU, and Raspberry Pi-class devices. Speed depends mostly on how fast your RAM can feed the model, so a smaller model file generates faster."
+   }
+  ],
+  "items": [
+   "CPU-only inference works for 3–8B models on a modern PC with 8–32 GB RAM.",
+   "Best CPU models here: Phi-4 Mini (3.8B, 2.5 GB file, est. 15–32 tok/s), Llama 3.2 3B (2.0 GB, est. 19–45 tok/s), Qwen3 8B (5.2 GB, est. 8–15 tok/s). All speeds are PromptQuorum estimates for dual-channel DDR4-3200 to DDR5-5600 RAM, not lab measurements.",
+   "Speed rule: tokens per second can be at most memory bandwidth ÷ model file size. Dual-channel DDR4-3200 is 51.2 GB/s, dual-channel DDR5-5600 is 89.6 GB/s, and single-channel RAM halves the result.",
+   "A discrete GPU has 7–20× the memory bandwidth of dual-channel DDR4-3200 (RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s), so it is typically 5–10× faster or more, but CPU inference needs no VRAM — just system RAM.",
+   "Force CPU-only with `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0` in Ollama, or `--n-gpu-layers 0` in llama.cpp.",
+   "CPU inference suits offline work, batch jobs, prototypes and edge devices; it is too slow for fine-tuning."
+  ]
+ },
+ "canCpusRun": {
+  "id": "can-cpus-run-llms",
+  "title": "Can CPUs Run LLMs?",
+  "snippetBlocks": [
+   {
+    "type": "one-sentence",
+    "text": "Modern CPUs can run 3B–8B LLMs at an estimated 8–45 tokens per second using Q4_K_M quantization and llama.cpp or Ollama, depending on RAM speed and model size."
+   },
+   {
+    "type": "plain-terms",
+    "text": "Yes. A typical laptop or desktop with enough RAM can run a small AI model locally without a GPU. It will be slower than a GPU, but fast enough for tasks where you are not waiting in real time."
+   }
+  ],
+  "content": [
+   "**Yes, modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer, Apple M-series) can run 3–8B models at an estimated 8–45 tokens/second on dual-channel RAM.** That is typically 5–10× slower than a discrete GPU or more, but it needs no VRAM. A PC with 8–32 GB of system RAM can run models that would otherwise call for a dedicated graphics card.",
+   "CPU inference trades speed for accessibility: no GPU driver setup and no VRAM limit, only system RAM. For casual use cases (a chatbot for one user, offline document processing), CPU-only is practical.",
+   "Speed is set by memory bandwidth, not clock speed: generating each token reads the whole model file from RAM once, so tokens per second ≈ memory bandwidth ÷ file size (a ceiling; real speed is lower). llama.cpp, which Ollama builds on, also uses CPU vector instructions such as AVX2 or ARM NEON where the processor supports them."
+  ]
+ },
+ "bestModels": {
+  "id": "best-models",
+  "title": "Which CPU-Only LLMs Are Best in 2026?",
+  "content": "**Among the five models compared here, Phi-4 Mini (3.8B, Q4_K_M) is the best all-round CPU-only pick in 2026: an estimated 15–32 tok/s on dual-channel DDR4/DDR5 RAM from a 2.5 GB file.** The table lists the five models by file size, RAM need and estimated speed. Speeds are PromptQuorum's own estimates, derived from the memory-bandwidth ceiling (dual-channel DDR4-3200 = 51.2 GB/s, DDR5-5600 = 89.6 GB/s, divided by the Ollama file size), for a 16 GB dual-channel desktop; they are not lab measurements. Single-channel RAM halves the result. Gemma 4 E2B is the least certain estimate because part of its file is embedding tables, and the 4.6 GB figure is the `gemma4:e2b-it-q4_K_M` tag while Ollama lists the plain `gemma4:e2b` tag at 4.6–7.5 GB (read on 23 December 2026), so confirm the size you actually download. DeepSeek-R1 7B and Qwen3 8B can print a reasoning trace before the answer, and every one of those tokens costs CPU time. Check your own speed with `ollama run <model> --verbose`.",
+  "rows": [
+   {
+    "Model": "[Phi-4 Mini](https://ollama.com/library/phi4-mini)",
+    "Params": "3.8B",
+    "File (Ollama)": "2.5 GB",
+    "Min RAM": "3 GB",
+    "Est. tok/s": "15–32",
+    "Best For": "General chat, code assist"
+   },
+   {
+    "Model": "[Llama 3.2 3B](https://ollama.com/library/llama3.2)",
+    "Params": "3B",
+    "File (Ollama)": "2.0 GB",
+    "Min RAM": "2.5–3 GB",
+    "Est. tok/s": "19–45",
+    "Best For": "Smallest file, balanced"
+   },
+   {
+    "Model": "[Gemma 4 E2B](https://ollama.com/library/gemma4)",
+    "Params": "2.3B eff. / 5.1B total",
+    "File (Ollama)": "4.6 GB",
+    "Min RAM": "5–6 GB",
+    "Est. tok/s": "8–14",
+    "Best For": "128K context, image input"
+   },
+   {
+    "Model": "[Qwen3 8B](https://ollama.com/library/qwen3)",
+    "Params": "8B",
+    "File (Ollama)": "5.2 GB",
+    "Min RAM": "6 GB",
+    "Est. tok/s": "8–15",
+    "Best For": "Higher quality, 16 GB RAM"
+   },
+   {
+    "Model": "[DeepSeek-R1 7B](https://ollama.com/library/deepseek-r1)",
+    "Params": "7B (Qwen distill)",
+    "File (Ollama)": "4.7 GB",
+    "Min RAM": "6 GB",
+    "Est. tok/s": "8–14",
+    "Best For": "Reasoning, math"
+   }
+  ],
+  "columns": [
+   "Model",
+   "Params",
+   "File (Ollama)",
+   "Min RAM",
+   "Est. tok/s",
+   "Best For"
+  ],
+  "image": "/images/best-cpu-only-llm-model-speeds-hero-en.webp",
+  "imageCaption": "Best CPU-only local LLMs 2026: estimated tok/s by model file size"
+ },
+ "newerModels": {
+  "id": "newer-and-moe-models",
+  "title": "Which Newer and Larger Models Can a CPU Handle?",
+  "content": "**Beyond the five dense models above, Ollama lists newer small models and mixture-of-experts (MoE) models with files of about 3 to 19 GB, but PromptQuorum has not estimated or measured their CPU speed.** Qwen3.5 4B (3.3–4.0 GB, 256K context) and Gemma 4 E4B (6.6 GB in the `e4b-it-q4_K_M` tag, 128K context) are newer small options, and the Ollama library marks the Qwen3.5 family as a thinking model (see the tip on reasoning output below). An MoE model stores many parameters but uses only a few per token: the Qwen3-30B-A3B model card lists 30.5B parameters in total with 3.3B activated, 8 of 128 experts per token, and the Mixtral paper describes the same idea as 47B parameters of which 13B are active per token. Because decoding then reads fewer bytes per token, the bandwidth rule above points to a higher ceiling than a dense model of the same file size, but the whole file must still fit in RAM and real speed depends on the runtime. A CPU-only guide on popularai.org (read on 23 December 2026) lists gpt-oss-20b and Qwen3.6 35B A3B as experiments rather than daily chat models. The sizes in the table are from the Ollama library (read on 23 December 2026).",
+  "rows": [
+   {
+    "Model": "[Qwen3.5 4B](https://ollama.com/library/qwen3.5)",
+    "File (Ollama)": "3.3–4.0 GB",
+    "Parameters": "4B",
+    "Context": "256K",
+    "Type": "Small, thinking tag"
+   },
+   {
+    "Model": "[Gemma 4 E4B](https://ollama.com/library/gemma4)",
+    "File (Ollama)": "6.6 GB (q4_K_M)",
+    "Parameters": "4.5B eff. / 8B total",
+    "Context": "128K",
+    "Type": "Small, effective-parameter"
+   },
+   {
+    "Model": "[Qwen3 30B-A3B](https://ollama.com/library/qwen3)",
+    "File (Ollama)": "19 GB",
+    "Parameters": "30.5B total / 3.3B active",
+    "Context": "256K",
+    "Type": "MoE"
+   },
+   {
+    "Model": "[gpt-oss 20B](https://ollama.com/library/gpt-oss)",
+    "File (Ollama)": "14 GB",
+    "Parameters": "20B total",
+    "Context": "128K",
+    "Type": "MoE (MXFP4)"
+   },
+   {
+    "Model": "[Gemma 4 26B A4B](https://ollama.com/library/gemma4)",
+    "File (Ollama)": "16–19 GB",
+    "Parameters": "25.2B total / 3.8B active",
+    "Context": "256K",
+    "Type": "MoE"
+   }
+  ],
+  "columns": [
+   "Model",
+   "File (Ollama)",
+   "Parameters",
+   "Context",
+   "Type"
+  ]
+ },
+ "speedComparison": {
+  "id": "speed-comparison",
+  "title": "How Fast Is CPU vs GPU Inference?",
+  "content": "**CPU inference is typically 5–10× slower than a discrete GPU or more, because the GPU has 7–20× the memory bandwidth: dual-channel DDR4-3200 delivers 51.2 GB/s, an RTX 3060 12 GB 360 GB/s and an RTX 4090 1,008 GB/s.** The table applies the bandwidth rule (ceiling = bandwidth ÷ file size) to the 2.5 GB Phi-4 Mini file. Ceilings are upper limits; the estimated speeds are PromptQuorum approximations (roughly 75–100% of the ceiling on a healthy install), not lab measurements. GPU bandwidth figures come from NVIDIA's published specifications. Apple Silicon is not listed because Ollama uses the GPU on a Mac by default, so the CPU-only rule does not apply the same way. Independent laptop tests report lower numbers than these desktop estimates. It's FOSS (read on 23 December 2026) reports about 6.9 tok/s for Phi 4 Mini with Ollama on an Intel i5 laptop with about 12 GB of RAM, and a cloud.config Tech Blog test on ASCII.jp (read on 23 December 2026) reports about 14.5 tok/s for Phi-3 Mini 3.8B and about 7.7 tok/s for Mistral 7B with llama.cpp on a Core i7-1265U laptop with 32 GB of RAM. Both are single-machine results from the authors, not PromptQuorum measurements. See also the guide to the [best Ollama models for CPU only](/prompt-bites/best-ollama-models-cpu-only).",
+  "rows": [
+   {
+    "Hardware": "Dual-channel DDR4-3200 desktop (CPU)",
+    "Bandwidth": "51.2 GB/s",
+    "Model": "Phi-4 Mini 2.5 GB",
+    "Ceiling tok/s": "~20",
+    "Est. tok/s": "15–20"
+   },
+   {
+    "Hardware": "Dual-channel DDR5-5600 desktop (CPU)",
+    "Bandwidth": "89.6 GB/s",
+    "Model": "Phi-4 Mini 2.5 GB",
+    "Ceiling tok/s": "~36",
+    "Est. tok/s": "25–32"
+   },
+   {
+    "Hardware": "Single-channel DDR4-3200 laptop (CPU)",
+    "Bandwidth": "25.6 GB/s",
+    "Model": "Phi-4 Mini 2.5 GB",
+    "Ceiling tok/s": "~10",
+    "Est. tok/s": "7–10"
+   },
+   {
+    "Hardware": "[RTX 3060 12 GB](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) (GPU)",
+    "Bandwidth": "360 GB/s",
+    "Model": "Phi-4 Mini 2.5 GB",
+    "Ceiling tok/s": "~144",
+    "Est. tok/s": "Typically 5–10× CPU"
+   },
+   {
+    "Hardware": "[RTX 4090 24 GB](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) (GPU)",
+    "Bandwidth": "1,008 GB/s",
+    "Model": "Phi-4 Mini 2.5 GB",
+    "Ceiling tok/s": "~403",
+    "Est. tok/s": "Up to ~20× DDR4 ceiling"
+   }
+  ],
+  "columns": [
+   "Hardware",
+   "Bandwidth",
+   "Model",
+   "Ceiling tok/s",
+   "Est. tok/s"
+  ],
+  "image": "/images/best-cpu-only-llm-cpu-vs-gpu-hero-en.webp",
+  "imageCaption": "CPU-only LLM vs GPU speed: memory bandwidth 51.2 GB/s (DDR4 dual) vs 360 GB/s (RTX 3060)"
+ },
+ "ramRequirements": {
+  "id": "ram-requirements",
+  "title": "How Much RAM Does Each CPU-Only Model Need?",
+  "content": "**Rule of thumb: model file size + about 500 MB overhead = minimum RAM, plus more for a long context.** A 2.0 GB file needs roughly 2.5–3 GB of free system RAM. File sizes are the Ollama downloads listed on ollama.com (read on 23 December 2026); context lengths are the maximums Ollama lists, while Ollama's default context is 4096 tokens unless you set `OLLAMA_CONTEXT_LENGTH`:",
+  "rows": [
+   {
+    "Model": "[Llama 3.2 3B](https://ollama.com/library/llama3.2)",
+    "File (Ollama)": "2.0 GB",
+    "Min RAM": "2.5–3 GB",
+    "Comfortable": "6 GB",
+    "Context Length": "128K"
+   },
+   {
+    "Model": "[Phi-4 Mini](https://ollama.com/library/phi4-mini) 3.8B",
+    "File (Ollama)": "2.5 GB",
+    "Min RAM": "3 GB",
+    "Comfortable": "6 GB",
+    "Context Length": "128K"
+   },
+   {
+    "Model": "[Gemma 4 E2B](https://ollama.com/library/gemma4)",
+    "File (Ollama)": "4.6 GB",
+    "Min RAM": "5–6 GB",
+    "Comfortable": "8 GB",
+    "Context Length": "128K"
+   },
+   {
+    "Model": "[DeepSeek-R1 7B](https://ollama.com/library/deepseek-r1)",
+    "File (Ollama)": "4.7 GB",
+    "Min RAM": "6 GB",
+    "Comfortable": "8 GB",
+    "Context Length": "128K"
+   },
+   {
+    "Model": "[Qwen3 8B](https://ollama.com/library/qwen3)",
+    "File (Ollama)": "5.2 GB",
+    "Min RAM": "6 GB",
+    "Comfortable": "8–16 GB",
+    "Context Length": "40K"
+   }
+  ],
+  "columns": [
+   "Model",
+   "File (Ollama)",
+   "Min RAM",
+   "Comfortable",
+   "Context Length"
+  ]
+ }
+}

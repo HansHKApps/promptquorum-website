@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 最佳离线语音转文字应用：8款文件转写与实时字幕工具推荐',
-  seoTitle: 'Windows 离线语音转文字应用：8款文件与实时字幕工具推荐',
-  metaDescription: '为 Windows 电脑挑选的 8 款离线语音转文字应用：Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispy 等，对比安装方式、显卡支持和实时字幕。',
-  twitterDescription: 'Windows 上该装哪款语音转文字应用？8 款适合文件、字幕和实时字幕的工具，价格与许可证来自应用记录。',
-  intro: '八款应用覆盖了在 Windows 电脑上把音频转成文字的主要方式：{app:vibe-transcribe}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp} 和 {app:faster-whisper}。这份榜单告诉你，转写文件、生成字幕文件、显示实时字幕或写自己的脚本时该装哪一款，以及各开发方对安装方式和显卡的说明。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了全部 {N} 款标有语音转文字、且支持 Windows 的应用。',
+  title: 'Windows 最佳离线语音转文字应用：9款文件转写与实时字幕工具推荐',
+  seoTitle: 'Windows 离线语音转文字应用：9款文件与实时字幕工具推荐',
+  metaDescription: '为 Windows 电脑挑选的 9 款离线语音转文字应用：Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispy 等，对比安装方式、显卡支持和实时字幕。',
+  twitterDescription: 'Windows 上该装哪款语音转文字应用？9 款适合文件、字幕和实时字幕的工具，价格与许可证来自应用记录。',
+  intro: '九款应用覆盖了在 Windows 电脑上把音频转成文字的主要方式：{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp} 和 {app:faster-whisper}。这份榜单告诉你，转写文件、生成字幕文件、显示实时字幕或写自己的脚本时该装哪一款，以及各开发方对安装方式和显卡的说明。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了全部 {N} 款标有语音转文字、且支持 Windows 的应用。',
   audience: '拥有 Windows 电脑、想把录音、视频和实时音频转成文字，又不想把音频上传到转写服务的人',
   readTime: '阅读约7分钟',
   primaryTerm: 'Windows 离线语音转文字',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装方式、开发方提到的显卡和输出格式，为 Windows 电脑挑选的八款语音转文字应用，价格、平台和许可证取自各应用的目录记录。',
+    one: '按安装方式、开发方提到的显卡和输出格式，为 Windows 电脑挑选的九款语音转文字应用，价格、平台和许可证取自各应用的目录记录。',
     plain: '语音转文字是把口语转成书面文字。“本地”指应用在你自己的电脑上完成处理，而不是把音频发给网络服务。有些应用也提供在线引擎，因此请查看“运行方式”一列。',
     items: [
       '带 Windows 安装程序的免费全能应用：{app:vibe-transcribe}。',
       '字幕文件：{app:buzz-captions}；还想编辑字幕就选 {app:subtitle-edit}。',
       '电脑播放声音的实时字幕：{app:audioscript}。文件、麦克风和悬浮窗合一：{app:openasr}。',
       '批量处理在付费版的应用：{app:whispy}。写自己的代码：{app:whisper-cpp} 或 {app:faster-whisper}。',
+      '整个文件夹批量转写并生成 SRT，每天免费 3 个文件：{app:transcribeit}。',
       '语音输入（用声音打字）和会议纪要是另外的用途，各有专门的榜单。',
     ],
   },
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**给电脑正在播放的通话、直播或视频加实时字幕：**{app:audioscript}。**给自己的麦克风加字幕：**{app:openasr}。',
       '**一个文件夹的录音，或一个应用同时处理文件和实时语音：**{app:openasr}。**免费基础版加付费的批量处理和说话人检测：**{app:whispy}。',
       '**NVIDIA 显卡加自己的脚本：**{app:faster-whisper}。**支持 CPU、CUDA 或 Vulkan 的构建和本地服务器：**{app:whisper-cpp}。',
+      '**想用图形界面把一文件夹访谈或课程录音转成文字和 SRT：**{app:transcribeit}，每天免费 3 个文件。',
       '**Windows on ARM 电脑：**先看下载列表。Subtitle Edit 列出了 ARM64 压缩包，而 Vibe、OpenASR、AudioScript 和 Whispy 写的是 x64。',
     ],
   },
@@ -102,9 +104,16 @@ export const copy: ListCopy = {
       why: '**faster-whisper 是一个免费的 MIT 许可 Python 库，通过 CTranslate2 运行 Whisper 模型，面向自己写脚本的人。** [README](https://github.com/SYSTRAN/faster-whisper) 说明使用 GPU 需要 CUDA 12 对应的 NVIDIA cuBLAS 和 cuDNN 库，并且由于这些库的 pip 安装方式标注为仅限 Linux，Windows 用户被引向 Purfview 的 whisper-standalone-win 压缩包。它需要 Python 3.9 或更新版本，给出了处理器的 int8 示例，并说明无需单独安装 FFmpeg。',
       skip: '如果你不写 Python，或使用 AMD、Intel 显卡又想要 GPU 加速，可以跳过：它的 README 只列出 NVIDIA 库，而 Vibe 的 README 提到用 Vulkan 支持 AMD 和 Intel。',
     },
+    {
+      slug: 'transcribeit',
+      role: '在 Windows 上批量转写并输出 SRT',
+      bestFor: '整个文件夹的录音、SRT 文件',
+      why: '**TranscribeIt 在 Windows 电脑上把排队的音频、视频文件或整个文件夹转成文字。** 据 [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/)，它用本地模型离线运行，不需要 GPU，可导出 .txt 和带时间码的 .srt 文件；开发方的 [winget 说明](https://github.com/microsoft/winget-pkgs/pull/517048)写明使用 Parakeet V3 模型（约 400 MB，只需下载一次），开发方的[软件盘点文章](https://www.softorbits.net/how-to/best-audio-transcription-software.html)介绍了说话人标注和 25 种语言。',
+      skip: '如果需要实时听写、开源或无限免费使用，请选别的：它只转写已录好的文件，代码闭源，开发方称免费模式每天最多 3 个文件。请先确认你的语言：产品页把日语列在 25 种语言之内，但盘点文章列出的 25 种语言里没有日语。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -125,7 +134,7 @@ export const copy: ListCopy = {
     title: '我们如何挑选',
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只保存一次，即各应用的目录记录。本页从那里读取，因此不会与该应用的评测相矛盾。这里提到的许可证针对应用本身；应用下载的语音模型有各自的许可证。',
-      '八款推荐是从表格中的 {N} 款应用里，按 Windows 上的实际需求选出的：安装方式、开发方提到的显卡，以及输出内容。每款推荐的 Windows 细节来自开发方的 README、发布页或网站，并在其说明中给出链接。PromptQuorum 没有为这份榜单运行或测量这些应用，因此不对准确率或速度作任何说明。',
+      '九款推荐是从表格中的 {N} 款应用里，按 Windows 上的实际需求选出的：安装方式、开发方提到的显卡，以及输出内容。每款推荐的 Windows 细节来自开发方的 README、发布页或网站，并在其说明中给出链接。PromptQuorum 没有为这份榜单运行或测量这些应用，因此不对准确率或速度作任何说明。',
       '应用只有在拥有 PromptQuorum 评测时才会列出。没有带日期更新的应用显示为无日期，绝不会写成“没有更新”。',
     ],
   },
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
       { q: '这些应用中哪些需要 NVIDIA 显卡？', a: '只有 faster-whisper 文档中的 GPU 路线是 NVIDIA 专用的。OpenASR 的 README 把处理器作为基础，Whisper.cpp 的 README 列出仅 CPU 的推理，Vibe 的 README 提到用 Vulkan 支持 NVIDIA、AMD 和 Intel 显卡，Subtitle Edit 的文档列出了基于处理器的引擎。这份榜单没有测量各应用在你的电脑上跑得多快。' },
       { q: '哪些应用能在 Windows 上显示实时字幕？', a: '据开发方介绍，AudioScript 可为系统声音、单个应用的声音或麦克风加字幕。OpenASR 介绍了实时字幕悬浮窗，Buzz 的 README 介绍了麦克风实时转写。其余推荐处理的是文件。' },
       { q: '哪些应用可以导出字幕文件？', a: 'Buzz 可导出 TXT、SRT 和 VTT。Vibe 的 README 列出 SRT、VTT、TXT、HTML、PDF、JSON 和 DOCX，OpenASR 的 README 列出纯文本、SRT、VTT 和 JSON，Whispy 的网站则在免费基础版中列出 TXT、SRT、Word 和 PDF。Subtitle Edit 本身就是字幕编辑器，AudioScript 的页面介绍的是 Markdown 导出。' },
-      { q: '这些应用中哪些是免费的？', a: 'Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whisper.cpp 和 faster-whisper 记录为免费。Whispy 有免费基础版和付费 Pro 计划，开发方把批量处理和说话人检测放在 Pro 中。限制和可选付费部分请看各应用的评测。' },
+      { q: '这些应用中哪些是免费的？', a: 'Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whisper.cpp 和 faster-whisper 记录为免费。Whispy 有免费基础版和付费 Pro 计划，开发方把批量处理和说话人检测放在 Pro 中。限制和可选付费部分请看各应用的评测。TranscribeIt 标记为免费增值：每天可免费处理 3 个文件，付费授权取消此上限。' },
       { q: 'Windows 上的语音转文字和语音输入有什么区别？', a: '语音转文字把现有录音或实时音频转成文字稿，语音输入则把你说的话输入到当前使用的 Windows 应用中。很多应用两者都能做，但各自主要为其中一种设计。后一种用途见 [Windows 语音输入应用榜单](/power-local-llm/best-offline-dictation-apps-for-windows)。' },
       { q: '本地转写会把我的音频发送到别处吗？', a: '取决于应用和引擎设置：“运行方式”一列显示本地或混合，Buzz 和 Subtitle Edit 介绍了可选的在线引擎。Whispy 的下载页要求在下载模型前用免费账号登录，AudioScript 的页面则称识别用内置模型在本地运行。处理敏感录音之前，请先阅读该应用评测中的数据部分。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会产生佣金。' },

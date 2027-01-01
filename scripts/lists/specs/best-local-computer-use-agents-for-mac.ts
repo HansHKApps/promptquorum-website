@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-computer-use-agents-for-mac/ko'
 // Computer use = the agent uses the screen, mouse and keyboard (or the windows' accessibility information) of the Mac. Browser-only agents stay on the parent list.
 // Picks chosen for the Mac: macOS version, chip, the permissions the makers name (Screen Recording, Accessibility), installer signing, approval settings; each read on the maker's own page on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps',
-  seoTitle: 'Best Local AI Computer-Use Agents for Mac: 8 Picks',
-  metaDescription: 'Eight local AI agents that see, click and type in Mac apps: Peekaboo, localdive, CoWork OS, Vegaflow and more. macOS version, chip, permissions, licence.',
-  twitterDescription: 'Which local AI agent can control your Mac? Eight picks that see, click and type in Mac apps, by macOS version, chip and permissions, with facts from the app records and the makers’ own documentation.',
-  intro: 'Eight apps cover the main ways to let a local AI agent see and click on a Mac: {app:peekaboo}, {app:localdive}, {app:cowork-os}, {app:openskydive}, {app:vegaflow}, {app:lobsterai}, {app:cua} and {app:deskdive}. This list is for agents that use the Mac the way you do, with the screen, the pointer and the keyboard; for every system see the [computer-use agents list](/power-local-llm/best-local-computer-use-agents), and for agents that finish multi-step tasks in general see the [local AI agents list for Mac](/power-local-llm/best-local-ai-agents-for-mac). Platforms, licence, price and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged computer and browser agents.',
+  title: 'Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps',
+  seoTitle: 'Best Local AI Computer-Use Agents for Mac: 9 Picks',
+  metaDescription: 'Nine local AI agents that see, click and type in Mac apps: Peekaboo, localdive, CoWork OS, Vegaflow and more. macOS version, chip, permissions, licence.',
+  twitterDescription: 'Which local AI agent can control your Mac? Nine picks that see, click and type in Mac apps, by macOS version, chip and permissions, with facts from the app records and the makers’ own documentation.',
+  intro: 'Nine apps cover the main ways to let a local AI agent see and click on a Mac: {app:voik}, {app:peekaboo}, {app:localdive}, {app:cowork-os}, {app:openskydive}, {app:vegaflow}, {app:lobsterai}, {app:cua} and {app:deskdive}. This list is for agents that use the Mac the way you do, with the screen, the pointer and the keyboard; for every system see the [computer-use agents list](/power-local-llm/best-local-computer-use-agents), and for agents that finish multi-step tasks in general see the [local AI agents list for Mac](/power-local-llm/best-local-ai-agents-for-mac). Platforms, licence, price and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged computer and browser agents.',
   audience: 'Mac users who want a local AI agent to see the screen and click and type in other apps, and who want to know each one’s macOS version, chip, permissions and approval settings',
   readTime: '9 min read',
   primaryTerm: 'local ai computer use agents for mac',
@@ -35,13 +35,14 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight Mac agents are picked by whether you bring your own agent or use an app, by macOS version, chip and permissions, and by how they ask before acting, with platforms, price and licence read from each app’s directory record.',
+    one: 'Nine Mac agents are picked by whether you bring your own agent or use an app, by macOS version, chip and permissions, and by how they ask before acting, with platforms, price and licence read from each app’s directory record.',
     plain: 'A computer-use agent looks at the screen or at the accessibility information of a window, decides what to do and then moves the pointer and types for you. On a Mac this needs permissions such as Screen Recording and Accessibility, which you grant in System Settings. “Local” here means the agent software runs on your own Mac, while the model it asks may run on your Mac or on a hosted service, so check the Runs column.',
     items: [
       'A coding agent you already use: {app:peekaboo} (Mac only) or {app:cua} (background control, for developers); {app:deskdive} has Apple silicon and Intel builds.',
       'A ready-made assistant: {app:localdive} (voice and text, local Ollama models), {app:cowork-os} (approval profiles), {app:openskydive} (alpha) and {app:lobsterai}.',
       'macOS 26 on Apple silicon with a built-in on-device model: {app:vegaflow}.',
       'Permissions: Screen Recording and Accessibility are the two the makers name most; grant them only to an app you installed from the maker’s own page, and try a spare account first.',
+      'Operating apps by voice with your own Ollama model or cloud key: {app:voik} (closed source, paid after 7 days).',
       'Browser-only agents, general task agents and MCP servers have their own lists: see the [computer-use agents list](/power-local-llm/best-local-computer-use-agents), the [local AI agents list for Mac](/power-local-llm/best-local-ai-agents-for-mac) and the [MCP servers list for Mac](/power-local-llm/best-local-mcp-servers-for-mac).',
     ],
   },
@@ -54,6 +55,7 @@ export const en: ListCopy = {
       '**A desktop app with approval profiles and background control of Mac apps:** {app:cowork-os}. **An alpha app you speak or type to, with an ask-before-every-click setting:** {app:openskydive}.',
       '**macOS 26 on Apple silicon, with an on-device model built in:** {app:vegaflow}.',
       '**A browser only:** the [computer-use agents list](/power-local-llm/best-local-computer-use-agents) has the browser picks, and {app:nanobrowser} is its free Chrome and Edge pick.',
+      '**You want to speak a task and choose the model yourself, including a local Ollama model:** {app:voik}.',
       '**Another job or system:** the [computer-use agents list](/power-local-llm/best-local-computer-use-agents) covers every system, and there are lists for [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants for Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac).',
     ],
   },
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**DeskDive is an open-source Rust tool, under MIT or Apache-2.0, that lets a model or a coding agent see the screen and use the mouse and keyboard on macOS, Windows and Linux.** Its [README](https://github.com/lymvista/DeskDive) lists Apple silicon and Intel archives, an install script and the Screen Recording and Accessibility permissions, and names Ollama as a backend. In its standard mode, risky steps wait for a click on a local confirm prompt that MCP tools cannot approve.',
       skip: 'Skip it if you want a signed app: the README says the macOS builds are unsigned and not notarized yet, and asks you to verify the checksums and clear the quarantine flag yourself. It ships no model, so you connect your own, and per the README moving the mouse or pressing a key pauses automation.',
     },
+    {
+      slug: 'voik',
+      role: 'Voice Agent That Works With Your Own Ollama Model or Cloud Key',
+      bestFor: 'Voice control, own model or key',
+      why: '**Voik is a closed-source voice agent for macOS 14 or later on Apple silicon that opens apps, clicks and types when you ask.** Its [website](https://voik.app/) says you can use a Voik plan, your own cloud key or a local model through Ollama or a compatible program, and that it is built to ask before it sends, deletes or publishes.',
+      skip: 'Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -157,11 +166,11 @@ export const en: ListCopy = {
     title: 'Frequently Asked Questions',
     faqs: [
       { q: 'What is the best local AI agent to control a Mac?', a: 'It depends on who does the clicking and on your Mac. Peekaboo is for a coding agent you already use, localdive is the voice and text assistant built around local Ollama models, CoWork OS and openSkydive are desktop apps, Vegaflow is the voice agent with a built-in model for macOS 26, and DeskDive and LobsterAI list Intel builds. The picks above give the reason for each.' },
-      { q: 'Which macOS permissions do these agents need?', a: 'Peekaboo, localdive, Cua Driver, DeskDive and openSkydive name Screen Recording, which Peekaboo’s guide calls Screen & System Audio Recording on macOS 15 and later, and Accessibility. localdive adds Microphone for voice, and Peekaboo lists an optional Event Synthesizing permission for background keyboard input. The Vegaflow site and the CoWork OS README do not list the permissions, so read their first-run prompts, and grant each permission only to an app you installed from the maker’s own page.' },
+      { q: 'Which macOS permissions do these agents need?', a: 'Peekaboo, localdive, Cua Driver, DeskDive and openSkydive name Screen Recording, which Peekaboo’s guide calls Screen & System Audio Recording on macOS 15 and later, and Accessibility. localdive adds Microphone for voice, and Peekaboo lists an optional Event Synthesizing permission for background keyboard input. The Vegaflow site and the CoWork OS README do not list the permissions, so read their first-run prompts, and grant each permission only to an app you installed from the maker’s own page. Voik’s site names Microphone, Speech Recognition and Accessibility.' },
       { q: 'Is it safe to let an AI agent control my Mac?', a: 'It depends on the app, the permissions you grant and your settings, and no app removes the risk: an agent can act in the accounts and apps it can see, and text on screen can try to steer it. Use a test account or a separate user, grant only the permissions the task needs, keep an approval step on and back up what you cannot replace. These are general precautions drawn from the makers’ own documentation, not security advice, and PromptQuorum did not test how any pick behaves.' },
-      { q: 'Do these agents work on an Intel Mac?', a: 'Some do. DeskDive lists Apple silicon and Intel archives and the LobsterAI README lists macOS 13 or later on Apple silicon and Intel, while CoWork OS says its Mac installer is for Apple silicon and an npm install on Node.js 24 also covers Intel Macs. openSkydive and Vegaflow list Apple silicon, and the Peekaboo and Cua Driver pages read for this list name no chip, so check them before you install.' },
+      { q: 'Do these agents work on an Intel Mac?', a: 'Some do. DeskDive lists Apple silicon and Intel archives and the LobsterAI README lists macOS 13 or later on Apple silicon and Intel, while CoWork OS says its Mac installer is for Apple silicon and an npm install on Node.js 24 also covers Intel Macs. openSkydive and Vegaflow list Apple silicon, and the Peekaboo and Cua Driver pages read for this list name no chip, so check them before you install. Voik’s website lists Apple silicon only.' },
       { q: 'Can an agent work in the background while I keep using my Mac?', a: 'Three makers describe it. Peekaboo says it uses background input when it can resolve the target app, Cua Driver says background delivery lets agents work without moving your pointer or taking focus where the app and system support it, and CoWork OS describes background app control on macOS that pauses while you use that app. Some apps only work while in front, per Cua’s docs, and the other pages read for this list do not describe a background mode.' },
-      { q: 'Which of these run with a model on my own Mac?', a: 'localdive’s default profiles run through Ollama, openSkydive works with Ollama and LM Studio, CoWork OS works with Ollama and LM Studio, DeskDive names Ollama as a backend, Peekaboo’s provider docs list Ollama and LM Studio, Cua has a guide for Ollama or llama.cpp, and Vegaflow ships a built-in on-device model. LobsterAI’s README says you can bring local Ollama or LM Studio models. Local models need enough memory: openSkydive’s README suggests a 64k context window if memory allows and Cua’s guide advises at least 64K, and a hosted model receives what the agent sees.' },
+      { q: 'Which of these run with a model on my own Mac?', a: 'localdive’s default profiles run through Ollama, openSkydive works with Ollama and LM Studio, CoWork OS works with Ollama and LM Studio, DeskDive names Ollama as a backend, Peekaboo’s provider docs list Ollama and LM Studio, Cua has a guide for Ollama or llama.cpp, and Vegaflow ships a built-in on-device model. LobsterAI’s README says you can bring local Ollama or LM Studio models. Local models need enough memory: openSkydive’s README suggests a 64k context window if memory allows and Cua’s guide advises at least 64K, and a hosted model receives what the agent sees. Voik’s site says it can use a local model through Ollama or a compatible program.' },
       { q: 'What is the difference between a computer-use agent and a browser agent?', a: 'A browser agent works inside web pages, a computer-use agent uses the screen, pointer and keyboard in any app, and a general agent such as those on the [local AI agents list for Mac](/power-local-llm/best-local-ai-agents-for-mac) works through files, a shell and connected accounts. Many apps do more than one: LobsterAI has an in-app browser the agent can drive, and Cua Driver covers native apps and browsers. For a browser-only agent see the [computer-use agents list](/power-local-llm/best-local-computer-use-agents).' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
