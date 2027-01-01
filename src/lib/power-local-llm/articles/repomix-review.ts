@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does Repomix send my code anywhere?",
-        answer: "Repomix packs your codebase into one file with token counts on your own machine. The command-line tool does not, according to its privacy page: it works offline after installation and collects no telemetry. The website is different, because files you upload there are processed on the maker's servers.",
+        answer: "Not with the command-line tool, according to its privacy page: it works offline after installation and collects no telemetry. The website is different, because files you upload there are processed on the maker's servers.",
         bullets: [
           "Free and open source under the MIT licence.",
           "Needs Node.js 22.18.0 or newer, or Docker.",
@@ -517,7 +517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Schickt Repomix meinen Code irgendwohin?",
-        answer: "Repomix packt Ihre Codebasis auf Ihrem Rechner in eine Datei mit Token-Zahlen. Das Kommandozeilenwerkzeug laut Datenschutzseite nicht: Nach der Installation arbeitet es offline und erhebt keine Telemetrie. Bei der Website ist es anders, dort hochgeladene Dateien werden auf Servern des Anbieters verarbeitet.",
+        answer: "Nicht mit dem Kommandozeilenwerkzeug, laut Datenschutzseite: Nach der Installation arbeitet es offline und erhebt keine Telemetrie. Bei der Website ist es anders, dort hochgeladene Dateien werden auf Servern des Anbieters verarbeitet.",
         bullets: [
           "Kostenlos und quelloffen unter MIT-Lizenz.",
           "Benötigt Node.js 22.18.0 oder neuer oder Docker.",
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Repomix envía mi código a algún sitio?",
-        answer: "Repomix empaqueta tu código en un archivo con recuento de tokens en tu propio equipo. La herramienta de línea de comandos no, según su página de privacidad: funciona sin conexión tras instalarse y no recoge telemetría. La web es distinta, porque lo que subes allí se procesa en servidores del autor.",
+        answer: "Con la herramienta de línea de comandos no, según su página de privacidad: funciona sin conexión tras instalarse y no recoge telemetría. La web es distinta, porque lo que subes allí se procesa en servidores del autor.",
         bullets: [
           "Gratis y de código abierto con licencia MIT.",
           "Necesita Node.js 22.18.0 o posterior, o Docker.",
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Repomix envoie-t-il mon code quelque part ?",
-        answer: "Repomix regroupe votre code en un fichier avec comptage de tokens, sur votre machine. Pas l'outil en ligne de commande, selon sa page de confidentialité : il fonctionne hors ligne après installation et ne collecte aucune télémétrie. Le site web diffère, car les fichiers qu'on y dépose sont traités sur les serveurs de l'auteur.",
+        answer: "Pas avec l'outil en ligne de commande, selon sa page de confidentialité : il fonctionne hors ligne après installation et ne collecte aucune télémétrie. Le site web diffère, car les fichiers qu'on y dépose sont traités sur les serveurs de l'auteur.",
         bullets: [
           "Gratuit et open source sous licence MIT.",
           "Exige Node.js 22.18.0 ou plus récent, ou Docker.",
@@ -1720,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Repomixはコードをどこかに送信しますか？",
-        answer: "Repomixは自分のPC上で、コードをトークン数付きの1ファイルにまとめます。プライバシーページによると、コマンドライン版は送信しません。インストール後はオフラインで動き、テレメトリも収集しません。Web版は別で、アップロードしたファイルは作者側のサーバーで処理されます。",
+        answer: "プライバシーページによると、コマンドライン版はコードを送信しません。インストール後はオフラインで動き、テレメトリも収集しません。Web版は別で、アップロードしたファイルは作者側のサーバーで処理されます。",
         bullets: [
           "MITライセンスの無料オープンソースです。",
           "Node.js 22.18.0以降かDockerが必要です。",
@@ -2121,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Repomix envia meu código para algum lugar?",
-        answer: "O Repomix empacota seu código em um arquivo com contagem de tokens na sua máquina. A ferramenta de linha de comando não, segundo a página de privacidade: funciona offline após a instalação e não coleta telemetria. No site é diferente, pois o que você envia é processado nos servidores do autor.",
+        answer: "Com a ferramenta de linha de comando, não, segundo a página de privacidade: funciona offline após a instalação e não coleta telemetria. No site é diferente, pois o que você envia é processado nos servidores do autor.",
         bullets: [
           "Grátis e de código aberto sob licença MIT.",
           "Precisa de Node.js 22.18.0 ou mais novo, ou Docker.",
@@ -2522,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل ترسل Repomix شيفرتي إلى أي مكان؟",
-        answer: "يجمع Repomix شيفرتك في ملف واحد مع عدد الرموز على جهازك. أداة سطر الأوامر لا ترسلها بحسب صفحة الخصوصية: تعمل دون اتصال بعد التثبيت ولا تجمع قياسات. أما الموقع فمختلف، إذ تُعالَج الملفات المرفوعة إليه على خوادم المطوّر.",
+        answer: "لا، بحسب صفحة الخصوصية لا ترسل أداة سطر الأوامر شيفرتك: تعمل دون اتصال بعد التثبيت ولا تجمع قياسات. أما الموقع فمختلف، إذ تُعالَج الملفات المرفوعة إليه على خوادم المطوّر.",
         bullets: [
           "مجانية ومفتوحة المصدر برخصة MIT.",
           "تحتاج إلى Node.js 22.18.0 أو أحدث، أو Docker.",
@@ -2923,7 +2923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Repomix 会把我的代码发到别处吗？",
-        answer: "Repomix 在你的电脑上把代码库打包成带令牌数的单个文件。据其隐私页面，命令行工具不会：安装后可离线运行，也不收集遥测数据。网页版不同，上传的文件会在作者的服务器上处理。",
+        answer: "据其隐私页面，命令行工具不会发送你的代码：安装后可离线运行，也不收集遥测数据。网页版不同，上传的文件会在作者的服务器上处理。",
         bullets: [
           "MIT 许可，免费开源。",
           "需要 Node.js 22.18.0 或更新版本，或 Docker。",
@@ -3324,7 +3324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Repomix가 내 코드를 어딘가로 보냅니까?",
-        answer: "Repomix는 내 컴퓨터에서 코드베이스를 토큰 수가 표시된 파일 하나로 묶습니다. 개인정보 페이지에 따르면 명령줄 도구는 보내지 않습니다. 설치 후 오프라인으로 동작하며 원격 측정을 수집하지 않습니다. 웹사이트는 다르며, 업로드한 파일은 제작자 서버에서 처리됩니다.",
+        answer: "개인정보 페이지에 따르면 명령줄 도구는 코드를 보내지 않습니다. 설치 후 오프라인으로 동작하며 원격 측정을 수집하지 않습니다. 웹사이트는 다르며, 업로드한 파일은 제작자 서버에서 처리됩니다.",
         bullets: [
           "MIT 라이선스의 무료 오픈 소스입니다.",
           "Node.js 22.18.0 이상 또는 Docker가 필요합니다.",

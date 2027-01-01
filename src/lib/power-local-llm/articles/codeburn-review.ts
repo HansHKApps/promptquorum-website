@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Part: "Minimum RAM or disk",
-            "What the project states": "Not stated in the sources read"
+            "What the project states": "Not stated by the project"
           }
         ]
       },
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Teil: "Mindest-RAM oder Speicher",
-            "Angabe des Projekts": "In den gelesenen Quellen nicht genannt"
+            "Angabe des Projekts": "Vom Projekt nicht genannt"
           }
         ]
       },
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "RAM ou disque minimum",
-            "Ce qu’indique le projet": "Non indiqué dans les sources lues"
+            "Ce qu’indique le projet": "Non indiqué par le projet"
           }
         ]
       },
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Parte: "RAM o disco mínimos",
-            "Lo que indica el proyecto": "No figura en las fuentes leídas"
+            "Lo que indica el proyecto": "El proyecto no lo indica"
           }
         ]
       },
@@ -1799,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Parte: "RAM ou disco mínimos",
-            "O que o projeto informa": "Não informado nas fontes lidas"
+            "O que o projeto informa": "Não informado pelo projeto"
           }
         ]
       },
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最小RAM・ディスク",
-            "開発元の記載": "確認した出典には記載なし"
+            "開発元の記載": "開発元の記載なし"
           }
         ]
       },
@@ -2533,7 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最低内存或磁盘",
-            "项目方说明": "所读来源未说明"
+            "项目方说明": "项目方未说明"
           }
         ]
       },
@@ -2900,7 +2900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الجزء": "الحد الأدنى للذاكرة أو القرص",
-            "ما يذكره المشروع": "غير مذكور في المصادر المقروءة"
+            "ما يذكره المشروع": "لا يذكره المشروع"
           }
         ]
       },
@@ -3267,7 +3267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최소 RAM·디스크",
-            "프로젝트의 설명": "확인한 출처에 없음"
+            "프로젝트의 설명": "프로젝트에 명시 없음"
           }
         ]
       },

@@ -286,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "usage",
         title: "Usage Examples",
         content: [
-          "A first prompt from the README, translated here only in the text around it:",
+          "A first prompt following the example in the README:",
           "`Assess https://target.example for common web application weaknesses. Focus on authentication, file handling and injection. Stay within this target and report confirmed findings with reproduction steps.`"
         ],
         items: [

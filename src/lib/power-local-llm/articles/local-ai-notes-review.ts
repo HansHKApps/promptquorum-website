@@ -443,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "Local AI Notes is a free, fast-moving notes app that, per its maker, keeps notes, documents and recordings on the device and offers an optional downloaded language model. Against that, it needs iOS 26.2 or macOS 26, has an English interface, does not sync between devices, is closed source. Check your operating system first, then try it with non-sensitive notes."
+        content: "Local AI Notes is a free, fast-moving notes app that, per its maker, keeps notes, documents and recordings on the device and offers an optional downloaded language model. Against that, it needs iOS 26.2 or macOS 26, has an English interface, does not sync between devices and is closed source. Check your operating system first, then try it with non-sensitive notes."
       },
       sources: {
         id: "sources",
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Fazit",
-        content: "Local AI Notes ist eine kostenlose, zügig weiterentwickelte Notiz-App, die laut Hersteller Notizen, Dokumente und Aufnahmen auf dem Gerät hält und ein optionales Sprachmodell zum Nachladen anbietet. Dagegen sprechen: Sie braucht iOS 26.2 oder macOS 26, hat eine englische Oberfläche, synchronisiert nicht zwischen Geräten, ist Closed Source. Prüfen Sie zuerst Ihr Betriebssystem und probieren Sie die App dann mit unkritischen Notizen aus."
+        content: "Local AI Notes ist eine kostenlose, zügig weiterentwickelte Notiz-App, die laut Hersteller Notizen, Dokumente und Aufnahmen auf dem Gerät hält und ein optionales Sprachmodell zum Nachladen anbietet. Dagegen sprechen: Sie braucht iOS 26.2 oder macOS 26, hat eine englische Oberfläche, synchronisiert nicht zwischen Geräten und ist Closed Source. Prüfen Sie zuerst Ihr Betriebssystem und probieren Sie die App dann mit unkritischen Notizen aus."
       },
       sources: {
         id: "sources",
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredicto",
-        content: "Local AI Notes es una app de notas gratuita y de desarrollo rápido que, según su creador, mantiene notas, documentos y grabaciones en el dispositivo y ofrece un modelo de lenguaje opcional. En contra: exige iOS 26.2 o macOS 26, tiene interfaz en inglés, no sincroniza entre dispositivos, es de código cerrado. Comprueba primero tu sistema operativo y prueba la app con notas no sensibles."
+        content: "Local AI Notes es una app de notas gratuita y de desarrollo rápido que, según su creador, mantiene notas, documentos y grabaciones en el dispositivo y ofrece un modelo de lenguaje opcional. En contra: exige iOS 26.2 o macOS 26, tiene interfaz en inglés, no sincroniza entre dispositivos y es de código cerrado. Comprueba primero tu sistema operativo y prueba la app con notas no sensibles."
       },
       sources: {
         id: "sources",
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Verdict",
-        content: "Local AI Notes est une appli de notes gratuite et activement mise à jour qui, selon son éditeur, garde notes, documents et enregistrements sur l’appareil et propose un modèle de langage facultatif. En face : elle exige iOS 26.2 ou macOS 26, son interface est en anglais, elle ne synchronise pas entre appareils, son code est fermé. Vérifiez d’abord votre système, puis essayez-la avec des notes non sensibles."
+        content: "Local AI Notes est une appli de notes gratuite et activement mise à jour qui, selon son éditeur, garde notes, documents et enregistrements sur l’appareil et propose un modèle de langage facultatif. En face : elle exige iOS 26.2 ou macOS 26, son interface est en anglais, elle ne synchronise pas entre appareils et son code est fermé. Vérifiez d’abord votre système, puis essayez-la avec des notes non sensibles."
       },
       sources: {
         id: "sources",
@@ -2312,7 +2312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "総評",
-        content: "Local AI Notesは、開発元によるとノート、書類、録音を端末内にとどめ、任意の言語モデルも使える、更新の活発な無料ノートアプリです。一方で、iOS 26.2またはmacOS 26が必要で、画面は英語のみ、端末間の同期はなく、クローズドソースで。まずOSのバージョンを確認し、機密性の低いノートで試してください。"
+        content: "Local AI Notesは、開発元によるとノート、書類、録音を端末内にとどめ、任意の言語モデルも使える、更新の活発な無料ノートアプリです。一方で、iOS 26.2またはmacOS 26が必要で、画面は英語のみ、端末間の同期はなく、クローズドソースです。まずOSのバージョンを確認し、機密性の低いノートで試してください。"
       },
       sources: {
         id: "sources",
@@ -2763,7 +2763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "Veredicto",
-        content: "O Local AI Notes é um app de notas gratuito e de desenvolvimento ativo que, segundo o criador, mantém notas, documentos e gravações no dispositivo e oferece um modelo de linguagem opcional. Em contrapartida, exige iOS 26.2 ou macOS 26, tem interface em inglês, não sincroniza entre dispositivos, é de código fechado. Confira primeiro o seu sistema e depois experimente com notas não sensíveis."
+        content: "O Local AI Notes é um app de notas gratuito e de desenvolvimento ativo que, segundo o criador, mantém notas, documentos e gravações no dispositivo e oferece um modelo de linguagem opcional. Em contrapartida, exige iOS 26.2 ou macOS 26, tem interface em inglês, não sincroniza entre dispositivos e é de código fechado. Confira primeiro o seu sistema e depois experimente com notas não sensíveis."
       },
       sources: {
         id: "sources",
@@ -4116,7 +4116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: "verdict",
         title: "결론",
-        content: "Local AI Notes는 개발자에 따르면 노트, 문서, 녹음을 기기에 두고 선택형 언어 모델도 제공하는, 업데이트가 활발한 무료 노트 앱입니다. 반면 iOS 26.2 또는 macOS 26이 필요하고, 화면은 영어뿐이며, 기기 간 동기화가 없고, 비공개 소스이며. 먼저 운영체제 버전을 확인하고, 민감하지 않은 노트로 시험해 보십시오."
+        content: "Local AI Notes는 개발자에 따르면 노트, 문서, 녹음을 기기에 두고 선택형 언어 모델도 제공하는, 업데이트가 활발한 무료 노트 앱입니다. 반면 iOS 26.2 또는 macOS 26이 필요하고, 화면은 영어뿐이며, 기기 간 동기화가 없고, 비공개 소스입니다. 먼저 운영체제 버전을 확인하고, 민감하지 않은 노트로 시험해 보십시오."
       },
       sources: {
         id: "sources",

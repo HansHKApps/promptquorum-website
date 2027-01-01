@@ -20,8 +20,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-en.webp",
-    title: "Enconvo Review: A Free Assistant Inside Your Apps",
-    seoTitle: "Enconvo Review: A Free Assistant Inside Your Apps",
+    title: "Enconvo Review: An AI Assistant Inside Your Apps",
+    seoTitle: "Enconvo Review: An AI Assistant Inside Your Apps",
     intro: "Enconvo is a desktop AI assistant for Mac, Windows and Linux that, according to its maker, can run on models served by Ollama, LM Studio or MLX on your own computer, next to cloud models and your own API keys. This review covers what the maker says runs on the computer and what uses the cloud, based on its own pages.",
     metaDescription: "Enconvo review: an assistant inside your Mac, Windows and Linux apps with Ollama, LM Studio or MLX models. Free plan; setup, prices and privacy.",
     twitterDescription: "Enconvo review: an assistant inside your Mac, Windows and Linux apps with Ollama, LM Studio or MLX models. Free plan; setup, prices and privacy.",
@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Can Enconvo use AI models that run on my own computer?",
-        answer: "Enconvo works inside your other apps, and per the maker its Free plan covers models on your computer. According to the maker, yes: its FAQ says Enconvo works offline when you choose models run through Ollama, LM Studio or MLX (Apple Silicon Macs) and on-device speech recognition. Cloud models, web search and remote MCP servers still need an internet connection.",
+        answer: "Yes, according to the maker: its FAQ says Enconvo works offline when you choose models run through Ollama, LM Studio or MLX (Apple Silicon Macs) and on-device speech recognition. Cloud models, web search and remote MCP servers still need an internet connection.",
         bullets: [
           "The maker lists Ollama, LM Studio and MLX as the ways to run language models on your computer and says this keeps inference on that computer.",
           "The maker's 2.5.23 release notes say such models can also serve other apps through an OpenAI- and Anthropic-compatible API, and other computers and phones with an API key.",
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[enconvo.com/terms](https://www.enconvo.com/terms)"
           }
         ],
-        note: "23, dated 18 December 2026 in the maker's release notes, the latest entry at the time of checking. The download page labels the Windows and Linux builds \"Newest Beta\"."
+        note: "Version reviewed: 2.5.23, dated 18 December 2026 in the maker's release notes, the latest entry at the time of checking. The download page labels the Windows and Linux builds \"Newest Beta\"."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Where Your Data Goes",
         content: [
-          "**According to the maker's privacy policy, conversation history, chat sessions, plugin settings, the knowledge base and the API keys you enter are stored on your device and not uploaded to its servers; what leaves the device depends on the model and feature you use."
+          "**According to the maker's privacy policy, conversation history, chat sessions, plugin settings, the knowledge base and the API keys you enter are stored on your device and not uploaded to its servers; what leaves the device depends on the model and feature you use.**"
         ],
         items: [
           "With your own API key, the maker says Enconvo sends the request directly from your device to that provider.",
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Can other apps use the models Enconvo runs?",
-            a: "23 release notes say yes: your models can serve other apps through an OpenAI- and Anthropic-compatible API, and other computers and phones with an API key."
+            a: "The 2.5.23 release notes say yes: your models can serve other apps through an OpenAI- and Anthropic-compatible API, and other computers and phones with an API key."
           },
           {
             q: "Does Enconvo support MCP?",
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Verdict",
         content: [
           "Enconvo suits Mac, Windows and Linux users who want one desktop assistant across their apps and the option, according to the maker, to use models from Ollama, LM Studio or MLX on their own computer, with chats kept on the device unless they use Sync or an online service.",
-          "The reservations: the core app is closed source, Windows and Linux builds are labelled beta, cloud models, web search and Sync need the internet, setup and hardware needs for models are not documented on the pages read."
+          "The reservations: the core app is closed source, Windows and Linux builds are labelled beta, cloud models, web search and Sync need the internet, setup and hardware needs for models are not documented on the maker's pages."
         ]
       },
       sources: {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      headline: "Enconvo Review: A Free Assistant Inside Your Apps",
+      headline: "Enconvo Review: An AI Assistant Inside Your Apps",
       description: "Enconvo review: an assistant inside your Mac, Windows and Linux apps with Ollama, LM Studio or MLX models. Free plan; setup, prices and privacy.",
       url: "https://www.promptquorum.com/power-local-llm/enconvo-review",
       inLanguage: "en",
@@ -665,8 +665,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-de.webp",
-    title: "Enconvo Rezension: Gratis-Assistent in Ihren Apps",
-    seoTitle: "Enconvo Rezension: Gratis-Assistent in Ihren Apps",
+    title: "Enconvo Rezension: KI-Assistent in Ihren Apps",
+    seoTitle: "Enconvo Rezension: KI-Assistent in Ihren Apps",
     intro: "Enconvo ist ein KI-Assistent für Mac, Windows und Linux, der laut Hersteller Modelle nutzen kann, die über Ollama, LM Studio oder MLX auf Ihrem eigenen Rechner laufen, neben Cloud-Modellen und Ihren eigenen API-Schlüsseln. Diese Rezension zeigt anhand der Hersteller-Seiten, was laut Hersteller auf dem Rechner läuft und was die Cloud nutzt.",
     metaDescription: "Enconvo Rezension: Assistent in Ihren Apps auf Mac, Windows und Linux mit Ollama-, LM-Studio- oder MLX-Modellen. Free-Tarif, Einrichtung und Preise.",
     twitterDescription: "Enconvo Rezension: Assistent in Ihren Apps auf Mac, Windows und Linux mit Ollama-, LM-Studio- oder MLX-Modellen. Free-Tarif, Einrichtung und Preise.",
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Kann Enconvo KI-Modelle nutzen, die auf meinem eigenen Rechner laufen?",
-        answer: "Enconvo arbeitet in Ihren anderen Apps, und laut Hersteller deckt der Free-Tarif Modelle auf Ihrem Rechner ab. Laut Hersteller ja: Die FAQ sagt, Enconvo funktioniere offline, wenn Sie Modelle über Ollama, LM Studio oder MLX (Macs mit Apple Silicon) und die Spracherkennung auf dem Gerät wählen. Cloud-Modelle, Websuche und entfernte MCP-Server brauchen weiterhin Internet.",
+        answer: "Ja, laut Hersteller: Die FAQ sagt, Enconvo funktioniere offline, wenn Sie Modelle über Ollama, LM Studio oder MLX (Macs mit Apple Silicon) und die Spracherkennung auf dem Gerät wählen. Cloud-Modelle, Websuche und entfernte MCP-Server brauchen weiterhin Internet.",
         bullets: [
           "Der Hersteller nennt Ollama, LM Studio und MLX als Wege, Sprachmodelle auf Ihrem Rechner laufen zu lassen, und sagt, die Berechnung bleibe dann auf diesem Rechner.",
           "Laut den Release Notes zu 2.5.23 können solche Modelle auch andere Apps über eine OpenAI- und Anthropic-kompatible API bedienen, andere Rechner und Handys mit einem API-Schlüssel.",
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[enconvo.com/terms](https://www.enconvo.com/terms)"
           }
         ],
-        note: "23, in den Release Notes des Herstellers auf den 18. Dezember 2026 datiert und zum Prüfzeitpunkt der neueste Eintrag. Die Download-Seite kennzeichnet die Windows- und Linux-Builds als „Newest Beta“. Laut Hersteller braucht man ein kostenloses Konto."
+        note: "Geprüfte Version: 2.5.23, in den Release Notes des Herstellers auf den 18. Dezember 2026 datiert und zum Prüfzeitpunkt der neueste Eintrag. Die Download-Seite kennzeichnet die Windows- und Linux-Builds als „Newest Beta“. Laut Hersteller braucht man ein kostenloses Konto."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Wohin Ihre Daten gehen",
         content: [
-          "**Laut Datenschutzerklärung des Herstellers werden Gesprächsverlauf, Chat-Sitzungen, Plugin-Einstellungen, die Wissensdatenbank und die eingegebenen API-Schlüssel auf Ihrem Gerät gespeichert und nicht auf seine Server hochgeladen; was das Gerät verlässt, hängt vom gewählten Modell und der Funktion ab."
+          "**Laut Datenschutzerklärung des Herstellers werden Gesprächsverlauf, Chat-Sitzungen, Plugin-Einstellungen, die Wissensdatenbank und die eingegebenen API-Schlüssel auf Ihrem Gerät gespeichert und nicht auf seine Server hochgeladen; was das Gerät verlässt, hängt vom gewählten Modell und der Funktion ab.**"
         ],
         items: [
           "Mit Ihrem eigenen API-Schlüssel sendet Enconvo die Anfrage laut Hersteller direkt von Ihrem Gerät an den Anbieter.",
@@ -1158,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Können andere Apps die Modelle nutzen, die Enconvo betreibt?",
-            a: "23 sagen ja: Ihre Modelle können andere Apps über eine OpenAI- und Anthropic-kompatible API bedienen, andere Rechner und Handys mit einem API-Schlüssel."
+            a: "Die Release Notes zu 2.5.23 sagen ja: Ihre Modelle können andere Apps über eine OpenAI- und Anthropic-kompatible API bedienen, andere Rechner und Handys mit einem API-Schlüssel."
           },
           {
             q: "Unterstützt Enconvo MCP?",
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Fazit",
         content: [
           "Enconvo passt zu Nutzerinnen und Nutzern von Mac, Windows und Linux, die einen Desktop-Assistenten über alle Apps hinweg wollen und laut Hersteller die Möglichkeit, Modelle aus Ollama, LM Studio oder MLX auf dem eigenen Rechner zu nutzen, wobei Chats auf dem Gerät bleiben, solange sie weder Sync noch einen Online-Dienst nutzen.",
-          "Die Vorbehalte: Die Kern-App ist geschlossen, die Windows- und Linux-Builds sind als Beta gekennzeichnet, Cloud-Modelle, Websuche und Sync brauchen Internet, Einrichtung und Hardwarebedarf für Modelle sind auf den gelesenen Seiten nicht dokumentiert."
+          "Die Vorbehalte: Die Kern-App ist geschlossen, die Windows- und Linux-Builds sind als Beta gekennzeichnet, Cloud-Modelle, Websuche und Sync brauchen Internet, Einrichtung und Hardwarebedarf für Modelle sind auf den Herstellerseiten nicht dokumentiert."
         ]
       },
       sources: {
@@ -1214,8 +1214,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-es.webp",
-    title: "Reseña de Enconvo: asistente gratis dentro de tus apps",
-    seoTitle: "Reseña de Enconvo: asistente gratis dentro de tus apps",
+    title: "Reseña de Enconvo: asistente de IA dentro de tus apps",
+    seoTitle: "Reseña de Enconvo: asistente de IA dentro de tus apps",
     intro: "Enconvo es un asistente de IA de escritorio para Mac, Windows y Linux que, según su fabricante, puede usar modelos servidos por Ollama, LM Studio o MLX en tu propio equipo, junto a modelos en la nube y tus propias claves de API. Esta reseña recoge, a partir de las páginas del fabricante, qué dice este que se ejecuta en el equipo y qué usa la nube.",
     metaDescription: "Reseña de Enconvo: un asistente en tus apps de Mac, Windows y Linux con modelos de Ollama, LM Studio o MLX. Plan Free, instalación y precios.",
     twitterDescription: "Reseña de Enconvo: un asistente en tus apps de Mac, Windows y Linux con modelos de Ollama, LM Studio o MLX. Plan Free, instalación y precios.",
@@ -1241,7 +1241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Puede Enconvo usar modelos de IA que se ejecutan en mi propio equipo?",
-        answer: "Enconvo trabaja dentro de tus otras apps y, según el fabricante, su plan Free cubre los modelos en tu equipo. Según el fabricante, sí: su FAQ dice que Enconvo funciona sin conexión cuando eliges modelos ejecutados con Ollama, LM Studio o MLX (Mac con Apple Silicon) y el reconocimiento de voz en el dispositivo. Los modelos en la nube, la búsqueda web y los servidores MCP remotos siguen necesitando internet.",
+        answer: "Sí, según el fabricante: su FAQ dice que Enconvo funciona sin conexión cuando eliges modelos ejecutados con Ollama, LM Studio o MLX (Mac con Apple Silicon) y el reconocimiento de voz en el dispositivo. Los modelos en la nube, la búsqueda web y los servidores MCP remotos siguen necesitando internet.",
         bullets: [
           "El fabricante cita Ollama, LM Studio y MLX como formas de ejecutar modelos de lenguaje en tu equipo y dice que así la inferencia se queda en ese equipo.",
           "Según las notas de la versión 2.5.23, esos modelos también pueden servir a otras apps mediante una API compatible con OpenAI y Anthropic, y a otros equipos y teléfonos con una clave de API.",
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Enlace: "[enconvo.com/terms](https://www.enconvo.com/terms)"
           }
         ],
-        note: "23, fechada el 18 de diciembre de 2026 en las notas de versión del fabricante, la entrada más reciente al comprobarlo. La página de descargas etiqueta las compilaciones de Windows y Linux como \"Newest Beta\"."
+        note: "Versión reseñada: 2.5.23, fechada el 18 de diciembre de 2026 en las notas de versión del fabricante, la entrada más reciente al comprobarlo. La página de descargas etiqueta las compilaciones de Windows y Linux como \"Newest Beta\"."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -1553,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Adónde van tus datos",
         content: [
-          "**Según la política de privacidad del fabricante, el historial de conversaciones, las sesiones de chat, los ajustes de plugins, la base de conocimiento y las claves de API que introduces se guardan en tu dispositivo y no se suben a sus servidores; lo que sale del dispositivo depende del modelo y la función que uses."
+          "**Según la política de privacidad del fabricante, el historial de conversaciones, las sesiones de chat, los ajustes de plugins, la base de conocimiento y las claves de API que introduces se guardan en tu dispositivo y no se suben a sus servidores; lo que sale del dispositivo depende del modelo y la función que uses.**"
         ],
         items: [
           "Con tu propia clave de API, el fabricante dice que Enconvo envía la solicitud directamente desde tu dispositivo a ese proveedor.",
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Pueden otras apps usar los modelos que ejecuta Enconvo?",
-            a: "23 dicen que sí: tus modelos pueden servir a otras apps mediante una API compatible con OpenAI y Anthropic, y a otros equipos y teléfonos con una clave de API."
+            a: "Las notas de la versión 2.5.23 dicen que sí: tus modelos pueden servir a otras apps mediante una API compatible con OpenAI y Anthropic, y a otros equipos y teléfonos con una clave de API."
           },
           {
             q: "¿Admite Enconvo MCP?",
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Veredicto",
         content: [
           "Enconvo encaja con usuarios de Mac, Windows y Linux que quieren un asistente de escritorio en todas sus apps y la opción, según el fabricante, de usar modelos de Ollama, LM Studio o MLX en su propio equipo, con los chats en el dispositivo salvo que usen Sync o un servicio en línea.",
-          "Las reservas: el núcleo de la app es de código cerrado, las compilaciones de Windows y Linux están etiquetadas como beta, los modelos en la nube, la búsqueda web y Sync necesitan internet, la configuración y los requisitos de hardware de los modelos no están documentados en las páginas leídas."
+          "Las reservas: el núcleo de la app es de código cerrado, las compilaciones de Windows y Linux están etiquetadas como beta, los modelos en la nube, la búsqueda web y Sync necesitan internet, la configuración y los requisitos de hardware de los modelos no están documentados en las páginas del fabricante."
         ]
       },
       sources: {
@@ -1763,8 +1763,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-fr.webp",
-    title: "Avis Enconvo : un assistant gratuit dans vos applis",
-    seoTitle: "Avis Enconvo : un assistant gratuit dans vos applis",
+    title: "Avis Enconvo : un assistant IA dans vos applis",
+    seoTitle: "Avis Enconvo : un assistant IA dans vos applis",
     intro: "Enconvo est un assistant IA de bureau pour Mac, Windows et Linux qui, selon son éditeur, peut utiliser des modèles servis par Ollama, LM Studio ou MLX sur votre propre ordinateur, à côté de modèles cloud et de vos propres clés d’API. Ce test indique, d’après les pages de l’éditeur, ce qui tourne sur l’ordinateur et ce qui passe par le cloud.",
     metaDescription: "Avis Enconvo : un assistant dans vos applis Mac, Windows et Linux avec des modèles Ollama, LM Studio ou MLX. Offre Free, installation et tarifs.",
     twitterDescription: "Avis Enconvo : un assistant dans vos applis Mac, Windows et Linux avec des modèles Ollama, LM Studio ou MLX. Offre Free, installation et tarifs.",
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Enconvo peut-il utiliser des modèles d’IA qui tournent sur mon propre ordinateur ?",
-        answer: "Enconvo travaille dans vos autres applications et, selon l’éditeur, son offre Free couvre les modèles sur votre ordinateur. Selon l’éditeur, oui : sa FAQ indique qu’Enconvo fonctionne hors ligne si vous choisissez des modèles exécutés via Ollama, LM Studio ou MLX (Mac Apple Silicon) et la reconnaissance vocale sur l’appareil. Les modèles cloud, la recherche web et les serveurs MCP distants exigent toujours une connexion internet.",
+        answer: "Oui, selon l’éditeur : sa FAQ indique qu’Enconvo fonctionne hors ligne si vous choisissez des modèles exécutés via Ollama, LM Studio ou MLX (Mac Apple Silicon) et la reconnaissance vocale sur l’appareil. Les modèles cloud, la recherche web et les serveurs MCP distants exigent toujours une connexion internet.",
         bullets: [
           "L’éditeur cite Ollama, LM Studio et MLX comme moyens d’exécuter des modèles de langage sur votre ordinateur et affirme que l’inférence reste alors sur cet ordinateur.",
           "Selon les notes de version 2.5.23, ces modèles peuvent aussi servir d’autres applications via une API compatible OpenAI et Anthropic, et d’autres ordinateurs et téléphones avec une clé d’API.",
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Lien: "[enconvo.com/terms](https://www.enconvo.com/terms)"
           }
         ],
-        note: "23, datée du 18 décembre 2026 dans les notes de version de l’éditeur, dernière entrée au moment de la vérification. La page de téléchargement qualifie les versions Windows et Linux de « Newest Beta »."
+        note: "Version examinée : 2.5.23, datée du 18 décembre 2026 dans les notes de version de l’éditeur, dernière entrée au moment de la vérification. La page de téléchargement qualifie les versions Windows et Linux de « Newest Beta »."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -2102,7 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Où vont vos données",
         content: [
-          "**Selon la politique de confidentialité de l’éditeur, l’historique des conversations, les sessions de chat, les réglages de plugins, la base de connaissances et les clés d’API saisies sont stockés sur votre appareil et non envoyés à ses serveurs ; ce qui quitte l’appareil dépend du modèle et de la fonction utilisés."
+          "**Selon la politique de confidentialité de l’éditeur, l’historique des conversations, les sessions de chat, les réglages de plugins, la base de connaissances et les clés d’API saisies sont stockés sur votre appareil et non envoyés à ses serveurs ; ce qui quitte l’appareil dépend du modèle et de la fonction utilisés.**"
         ],
         items: [
           "Avec votre propre clé d’API, l’éditeur indique qu’Enconvo envoie la requête directement de votre appareil à ce fournisseur.",
@@ -2256,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "D’autres applications peuvent-elles utiliser les modèles qu’Enconvo exécute ?",
-            a: "23 disent oui : vos modèles peuvent servir d’autres applications via une API compatible OpenAI et Anthropic, et d’autres ordinateurs et téléphones avec une clé d’API."
+            a: "Les notes de la version 2.5.23 disent oui : vos modèles peuvent servir d’autres applications via une API compatible OpenAI et Anthropic, et d’autres ordinateurs et téléphones avec une clé d’API."
           },
           {
             q: "Enconvo prend-il en charge MCP ?",
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Verdict",
         content: [
           "Enconvo convient aux utilisateurs de Mac, Windows et Linux qui veulent un assistant de bureau pour toutes leurs applications et la possibilité, selon l’éditeur, d’utiliser des modèles d’Ollama, LM Studio ou MLX sur leur propre ordinateur, les discussions restant sur l’appareil sauf usage de Sync ou d’un service en ligne.",
-          "Les réserves : le noyau de l’application est à code fermé, les versions Windows et Linux sont qualifiées de bêta, les modèles cloud, la recherche web et Sync exigent internet, la configuration et les besoins matériels des modèles ne sont pas documentés sur les pages lues."
+          "Les réserves : le noyau de l’application est à code fermé, les versions Windows et Linux sont qualifiées de bêta, les modèles cloud, la recherche web et Sync exigent internet, la configuration et les besoins matériels des modèles ne sont pas documentés sur les pages de l’éditeur."
         ]
       },
       sources: {
@@ -2312,8 +2312,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-ja.webp",
-    title: "Enconvoレビュー：アプリ内で使える無料AI",
-    seoTitle: "Enconvoレビュー：アプリ内で使える無料AI",
+    title: "Enconvoレビュー：アプリ内で使えるAI",
+    seoTitle: "Enconvoレビュー：アプリ内で使えるAI",
     intro: "Enconvoは、Mac、Windows、Linux向けのデスクトップAIアシスタントです。提供元によると、クラウドモデルや自分のAPIキーに加えて、Ollama、LM Studio、MLXが動かすモデルを自分のコンピューター上で使えます。このレビューでは、提供元のページをもとに、コンピューター上で動くとされる部分とクラウドを使う部分を整理します。",
     metaDescription: "Enconvoレビュー：Mac、Windows、Linuxのアプリ内で動くAIアシスタント。Ollama、LM Studio、MLXに対応。Freeプラン、導入手順と料金を解説。",
     twitterDescription: "Enconvoレビュー：Mac、Windows、Linuxのアプリ内で動くAIアシスタント。Ollama、LM Studio、MLXに対応。Freeプラン、導入手順と料金を解説。",
@@ -2339,7 +2339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Enconvoは自分のコンピューター上で動くAIモデルを使えますか。",
-        answer: "Enconvoは他のアプリの中で動き、提供元によるとFreeプランでPC上のモデルも使えます。提供元によると使えます。FAQには、Ollama、LM Studio、MLX（Apple Silicon搭載Mac）で動かすモデルとデバイス上の音声認識を選べば、Enconvoはオフラインで動作するとあります。クラウドモデル、ウェブ検索、リモートMCPサーバーには引き続きインターネット接続が必要です。",
+        answer: "提供元によると使えます。FAQには、Ollama、LM Studio、MLX（Apple Silicon搭載Mac）で動かすモデルとデバイス上の音声認識を選べば、Enconvoはオフラインで動作するとあります。クラウドモデル、ウェブ検索、リモートMCPサーバーには引き続きインターネット接続が必要です。",
         bullets: [
           "提供元は、Ollama、LM Studio、MLXを自分のコンピューターで言語モデルを動かす方法として挙げ、推論はそのコンピューター上にとどまると述べています。",
           "2.5.23のリリースノートによると、これらのモデルはOpenAI・Anthropic互換APIを通じて他のアプリに、APIキーを使って他のコンピューターやスマートフォンにも提供できます。",
@@ -2826,7 +2826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "総評",
         content: [
           "Enconvoは、すべてのアプリで使えるデスクトップアシスタントを求め、提供元によればOllama、LM Studio、MLXのモデルを自分のコンピューター上で使える選択肢も欲しい、Mac、Windows、Linuxのユーザーに向いています。Syncやオンラインサービスを使わない限り、チャットは端末に残ります。",
-          "留保点：本体がクローズドソースであること、WindowsとLinuxのビルドがベータ表示であること、クラウドモデル、ウェブ検索、Syncにはインターネットが必要なこと、モデルの設定とハードウェア要件が読んだページに記載されていないこと。"
+          "留保点：本体がクローズドソースであること、WindowsとLinuxのビルドがベータ表示であること、クラウドモデル、ウェブ検索、Syncにはインターネットが必要なこと、モデルの設定とハードウェア要件が提供元のページに記載されていないこと。"
         ]
       },
       sources: {
@@ -2861,8 +2861,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-pt.webp",
-    title: "Análise do Enconvo: assistente grátis dentro dos apps",
-    seoTitle: "Análise do Enconvo: assistente grátis dentro dos apps",
+    title: "Análise do Enconvo: assistente de IA dentro dos apps",
+    seoTitle: "Análise do Enconvo: assistente de IA dentro dos apps",
     intro: "O Enconvo é um assistente de IA para desktop em Mac, Windows e Linux que, segundo o fabricante, pode usar modelos servidos pelo Ollama, LM Studio ou MLX no seu próprio computador, ao lado de modelos na nuvem e das suas próprias chaves de API. Esta análise mostra, com base nas páginas do fabricante, o que ele diz rodar no computador e o que usa a nuvem.",
     metaDescription: "Análise do Enconvo: um assistente nos apps de Mac, Windows e Linux com modelos do Ollama, LM Studio ou MLX. Plano Free, instalação e preços.",
     twitterDescription: "Análise do Enconvo: um assistente nos apps de Mac, Windows e Linux com modelos do Ollama, LM Studio ou MLX. Plano Free, instalação e preços.",
@@ -2888,7 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Enconvo pode usar modelos de IA que rodam no meu próprio computador?",
-        answer: "O Enconvo trabalha dentro dos seus outros apps e, segundo o fabricante, o plano Free cobre modelos no seu computador. Segundo o fabricante, sim: o FAQ diz que o Enconvo funciona offline quando você escolhe modelos executados pelo Ollama, LM Studio ou MLX (Macs com Apple Silicon) e o reconhecimento de voz no dispositivo. Modelos na nuvem, busca na web e servidores MCP remotos continuam precisando de internet.",
+        answer: "Sim, segundo o fabricante: o FAQ diz que o Enconvo funciona offline quando você escolhe modelos executados pelo Ollama, LM Studio ou MLX (Macs com Apple Silicon) e o reconhecimento de voz no dispositivo. Modelos na nuvem, busca na web e servidores MCP remotos continuam precisando de internet.",
         bullets: [
           "O fabricante cita Ollama, LM Studio e MLX como formas de rodar modelos de linguagem no seu computador e diz que a inferência fica nesse computador.",
           "Segundo as notas da versão 2.5.23, esses modelos também podem atender outros apps por uma API compatível com OpenAI e Anthropic, e outros computadores e celulares com uma chave de API.",
@@ -3041,7 +3041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Link: "[enconvo.com/terms](https://www.enconvo.com/terms)"
           }
         ],
-        note: "23, datada de 18 de dezembro de 2026 nas notas de versão do fabricante, a entrada mais recente no momento da verificação. A página de download rotula as versões para Windows e Linux como \"Newest Beta\"."
+        note: "Versão analisada: 2.5.23, datada de 18 de dezembro de 2026 nas notas de versão do fabricante, a entrada mais recente no momento da verificação. A página de download rotula as versões para Windows e Linux como \"Newest Beta\"."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -3200,7 +3200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Para onde vão seus dados",
         content: [
-          "**Segundo a política de privacidade do fabricante, o histórico de conversas, as sessões de chat, as configurações de plugins, a base de conhecimento e as chaves de API que você informa ficam armazenados no seu dispositivo e não são enviados aos servidores dele; o que sai do dispositivo depende do modelo e do recurso que você usa."
+          "**Segundo a política de privacidade do fabricante, o histórico de conversas, as sessões de chat, as configurações de plugins, a base de conhecimento e as chaves de API que você informa ficam armazenados no seu dispositivo e não são enviados aos servidores dele; o que sai do dispositivo depende do modelo e do recurso que você usa.**"
         ],
         items: [
           "Com a sua própria chave de API, o fabricante diz que o Enconvo envia a solicitação direto do seu dispositivo ao provedor.",
@@ -3354,7 +3354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Outros apps podem usar os modelos que o Enconvo executa?",
-            a: "23 dizem que sim: seus modelos podem atender outros apps por uma API compatível com OpenAI e Anthropic, e outros computadores e celulares com uma chave de API."
+            a: "As notas da versão 2.5.23 dizem que sim: seus modelos podem atender outros apps por uma API compatível com OpenAI e Anthropic, e outros computadores e celulares com uma chave de API."
           },
           {
             q: "O Enconvo suporta MCP?",
@@ -3375,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Veredito",
         content: [
           "O Enconvo serve para usuários de Mac, Windows e Linux que querem um assistente de desktop em todos os apps e a opção, segundo o fabricante, de usar modelos do Ollama, LM Studio ou MLX no próprio computador, com os chats no dispositivo, a menos que usem o Sync ou um serviço online.",
-          "As ressalvas: o núcleo do app é de código fechado, as versões para Windows e Linux são rotuladas como beta, modelos na nuvem, busca na web e Sync precisam de internet, a configuração e as necessidades de hardware dos modelos não estão documentadas nas páginas lidas."
+          "As ressalvas: o núcleo do app é de código fechado, as versões para Windows e Linux são rotuladas como beta, modelos na nuvem, busca na web e Sync precisam de internet, a configuração e as necessidades de hardware dos modelos não estão documentadas nas páginas do fabricante."
         ]
       },
       sources: {
@@ -3410,8 +3410,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-ar.webp",
-    title: "مراجعة Enconvo: مساعد مجاني يعمل داخل تطبيقاتك",
-    seoTitle: "مراجعة Enconvo: مساعد مجاني يعمل داخل تطبيقاتك",
+    title: "مراجعة Enconvo: مساعد ذكي يعمل داخل تطبيقاتك",
+    seoTitle: "مراجعة Enconvo: مساعد ذكي يعمل داخل تطبيقاتك",
     intro: "Enconvo مساعد ذكاء اصطناعي لسطح المكتب على أنظمة Mac وWindows وLinux، يمكنه بحسب الشركة المطوّرة استخدام نماذج تقدّمها Ollama أو LM Studio أو MLX على جهازك، إلى جانب النماذج السحابية ومفاتيح API الخاصة بك. تعرض هذه المراجعة، استنادًا إلى صفحات الشركة، ما تقول إنه يعمل على الجهاز وما يستخدم السحابة.",
     metaDescription: "مراجعة Enconvo: مساعد داخل تطبيقات Mac وWindows وLinux مع نماذج Ollama أو LM Studio أو MLX. خطة Free وخطوات الإعداد والأسعار والخصوصية.",
     twitterDescription: "مراجعة Enconvo: مساعد داخل تطبيقات Mac وWindows وLinux مع نماذج Ollama أو LM Studio أو MLX. خطة Free وخطوات الإعداد والأسعار والخصوصية.",
@@ -3437,7 +3437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يستطيع Enconvo استخدام نماذج ذكاء اصطناعي تعمل على جهازي؟",
-        answer: "يعمل Enconvo داخل تطبيقاتك الأخرى، وبحسب الشركة تشمل خطة Free النماذج على جهازك. بحسب الشركة نعم: تقول الأسئلة الشائعة لديها إن Enconvo يعمل دون اتصال عندما تختار نماذج تعمل عبر Ollama أو LM Studio أو MLX (أجهزة Mac بمعالج Apple Silicon) والتعرّف على الكلام على الجهاز. أما النماذج السحابية والبحث في الويب وخوادم MCP البعيدة فتحتاج إلى اتصال بالإنترنت.",
+        answer: "نعم، بحسب الشركة: تقول الأسئلة الشائعة لديها إن Enconvo يعمل دون اتصال عندما تختار نماذج تعمل عبر Ollama أو LM Studio أو MLX (أجهزة Mac بمعالج Apple Silicon) والتعرّف على الكلام على الجهاز. أما النماذج السحابية والبحث في الويب وخوادم MCP البعيدة فتحتاج إلى اتصال بالإنترنت.",
         bullets: [
           "تذكر الشركة Ollama وLM Studio وMLX وسائل لتشغيل نماذج اللغة على جهازك، وتقول إن الاستدلال يبقى عندئذ على ذلك الجهاز.",
           "بحسب ملاحظات الإصدار 2.5.23 يمكن لهذه النماذج أيضًا خدمة تطبيقات أخرى عبر واجهة API متوافقة مع OpenAI وAnthropic، وخدمة أجهزة وهواتف أخرى بمفتاح API.",
@@ -3590,7 +3590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[enconvo.com/terms](https://www.enconvo.com/terms)"
           }
         ],
-        note: "23، مؤرخ في 18 ديسمبر 2026 في ملاحظات إصدار الشركة، وهو أحدث بند وقت التحقق. تصف صفحة التنزيل نسختي Windows وLinux بأنهما \"Newest Beta\"."
+        note: "الإصدار الذي جرت مراجعته: 2.5.23، مؤرخ في 18 ديسمبر 2026 في ملاحظات إصدار الشركة، وهو أحدث بند وقت التحقق. تصف صفحة التنزيل نسختي Windows وLinux بأنهما \"Newest Beta\"."
       },
       atAGlance: {
         id: "at-a-glance",
@@ -3749,7 +3749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "إلى أين تذهب بياناتك",
         content: [
-          "**بحسب سياسة الخصوصية لدى الشركة، يُخزَّن سجل المحادثات وجلسات الدردشة وإعدادات الإضافات وقاعدة المعرفة ومفاتيح API التي تدخلها على جهازك ولا تُرفع إلى خوادمها؛ أما ما يغادر الجهاز فيعتمد على النموذج والميزة التي تستخدمها."
+          "**بحسب سياسة الخصوصية لدى الشركة، يُخزَّن سجل المحادثات وجلسات الدردشة وإعدادات الإضافات وقاعدة المعرفة ومفاتيح API التي تدخلها على جهازك ولا تُرفع إلى خوادمها؛ أما ما يغادر الجهاز فيعتمد على النموذج والميزة التي تستخدمها.**"
         ],
         items: [
           "مع مفتاح API الخاص بك، تقول الشركة إن Enconvo يرسل الطلب مباشرة من جهازك إلى ذلك المزوّد.",
@@ -3903,7 +3903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل تستطيع تطبيقات أخرى استخدام النماذج التي يشغّلها Enconvo؟",
-            a: "23 نعم: يمكن لنماذجك خدمة تطبيقات أخرى عبر API متوافقة مع OpenAI وAnthropic، وخدمة أجهزة وهواتف أخرى بمفتاح API."
+            a: "تقول ملاحظات الإصدار 2.5.23 نعم: يمكن لنماذجك خدمة تطبيقات أخرى عبر API متوافقة مع OpenAI وAnthropic، وخدمة أجهزة وهواتف أخرى بمفتاح API."
           },
           {
             q: "هل يدعم Enconvo بروتوكول MCP؟",
@@ -3924,7 +3924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "الخلاصة",
         content: [
           "يناسب Enconvo مستخدمي Mac وWindows وLinux الذين يريدون مساعد سطح مكتب واحدًا عبر تطبيقاتهم وخيار استخدام نماذج Ollama أو LM Studio أو MLX على جهازهم بحسب الشركة، مع بقاء المحادثات على الجهاز ما لم يستخدموا المزامنة أو خدمة عبر الإنترنت.",
-          "التحفظات: نواة التطبيق مغلقة المصدر، ونسختا Windows وLinux موسومتان بأنهما تجريبيتان، والنماذج السحابية والبحث في الويب والمزامنة تحتاج إلى الإنترنت، وإعداد النماذج واحتياجات العتاد غير موثّقة في الصفحات التي قُرئت."
+          "التحفظات: نواة التطبيق مغلقة المصدر، ونسختا Windows وLinux موسومتان بأنهما تجريبيتان، والنماذج السحابية والبحث في الويب والمزامنة تحتاج إلى الإنترنت، وإعداد النماذج واحتياجات العتاد غير موثّقة في صفحات الشركة."
         ]
       },
       sources: {
@@ -3959,8 +3959,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-zh.webp",
-    title: "Enconvo 评测：在应用内使用的免费 AI 助手",
-    seoTitle: "Enconvo 评测：在应用内使用的免费 AI 助手",
+    title: "Enconvo 评测：在应用内使用的 AI 助手",
+    seoTitle: "Enconvo 评测：在应用内使用的 AI 助手",
     intro: "Enconvo 是适用于 Mac、Windows 和 Linux 的桌面 AI 助手。据其开发者介绍，除云端模型和你自己的 API 密钥外，它还能使用由 Ollama、LM Studio 或 MLX 在你自己电脑上运行的模型。本评测依据开发者自己的页面，说明哪些部分据称在电脑上运行、哪些使用云端。",
     metaDescription: "Enconvo 评测：在 Mac、Windows 和 Linux 应用内工作的 AI 助手，支持 Ollama、LM Studio 或 MLX 模型。本文介绍 Free 方案、安装步骤、价格与隐私。",
     twitterDescription: "Enconvo 评测：在 Mac、Windows 和 Linux 应用内工作的 AI 助手，支持 Ollama、LM Studio 或 MLX 模型。本文介绍 Free 方案、安装步骤、价格与隐私。",
@@ -3986,7 +3986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Enconvo 能使用在我自己电脑上运行的 AI 模型吗？",
-        answer: "Enconvo 在你的其他应用内工作，据开发者称 Free 方案即可使用电脑上的模型。据开发者称可以：其 FAQ 说，选择通过 Ollama、LM Studio 或 MLX（Apple Silicon Mac）运行的模型以及设备端语音识别时，Enconvo 可离线工作。云端模型、网页搜索和远程 MCP 服务器仍需要联网。",
+        answer: "据开发者称可以：其 FAQ 说，选择通过 Ollama、LM Studio 或 MLX（Apple Silicon Mac）运行的模型以及设备端语音识别时，Enconvo 可离线工作。云端模型、网页搜索和远程 MCP 服务器仍需要联网。",
         bullets: [
           "开发者把 Ollama、LM Studio 和 MLX 列为在你电脑上运行语言模型的方式，并称推理因此留在该电脑上。",
           "据 2.5.23 版本说明，这些模型还可通过兼容 OpenAI 和 Anthropic 的 API 为其他应用服务，并凭 API 密钥供其他电脑和手机使用。",
@@ -4473,7 +4473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "结论",
         content: [
           "Enconvo 适合想在所有应用中使用同一个桌面助手的 Mac、Windows 和 Linux 用户；据开发者称，他们还可以在自己的电脑上使用 Ollama、LM Studio 或 MLX 的模型，除非使用同步或在线服务，聊天会留在设备上。",
-          "保留意见：核心应用为闭源，Windows 和 Linux 版本标为测试版，云端模型、网页搜索和同步需要联网，所读页面没有记录模型的设置方法和硬件需求。"
+          "保留意见：核心应用为闭源，Windows 和 Linux 版本标为测试版，云端模型、网页搜索和同步需要联网，开发者页面没有记录模型的设置方法和硬件需求。"
         ]
       },
       sources: {
@@ -4508,8 +4508,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-24",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/enconvo-review-hero-ko.webp",
-    title: "Enconvo 리뷰: 앱 안에서 쓰는 무료 AI 도우미",
-    seoTitle: "Enconvo 리뷰: 앱 안에서 쓰는 무료 AI 도우미",
+    title: "Enconvo 리뷰: 앱 안에서 쓰는 AI 도우미",
+    seoTitle: "Enconvo 리뷰: 앱 안에서 쓰는 AI 도우미",
     intro: "Enconvo는 Mac, Windows, Linux용 데스크톱 AI 어시스턴트로, 개발사에 따르면 클라우드 모델과 사용자의 API 키에 더해 Ollama, LM Studio, MLX가 사용자 컴퓨터에서 구동하는 모델도 쓸 수 있습니다. 이 리뷰는 개발사의 페이지를 바탕으로 컴퓨터에서 실행된다고 하는 부분과 클라우드를 쓰는 부분을 정리합니다.",
     metaDescription: "Enconvo 리뷰: Mac, Windows, Linux 앱 안에서 작동하며 Ollama, LM Studio, MLX 모델을 지원합니다. Free 요금제, 설치 방법, 가격을 정리했습니다.",
     twitterDescription: "Enconvo 리뷰: Mac, Windows, Linux 앱 안에서 작동하며 Ollama, LM Studio, MLX 모델을 지원합니다. Free 요금제, 설치 방법, 가격을 정리했습니다.",
@@ -4535,7 +4535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Enconvo는 내 컴퓨터에서 실행되는 AI 모델을 쓸 수 있나요?",
-        answer: "Enconvo는 다른 앱 안에서 작동하며, 개발사에 따르면 Free 요금제로 컴퓨터의 모델을 쓸 수 있습니다. 개발사에 따르면 쓸 수 있습니다. FAQ는 Ollama, LM Studio, MLX(Apple Silicon Mac)로 구동하는 모델과 기기 내 음성 인식을 고르면 Enconvo가 오프라인으로 동작한다고 설명합니다. 클라우드 모델, 웹 검색, 원격 MCP 서버에는 여전히 인터넷 연결이 필요합니다.",
+        answer: "개발사에 따르면 쓸 수 있습니다. FAQ는 Ollama, LM Studio, MLX(Apple Silicon Mac)로 구동하는 모델과 기기 내 음성 인식을 고르면 Enconvo가 오프라인으로 동작한다고 설명합니다. 클라우드 모델, 웹 검색, 원격 MCP 서버에는 여전히 인터넷 연결이 필요합니다.",
         bullets: [
           "개발사는 Ollama, LM Studio, MLX를 컴퓨터에서 언어 모델을 구동하는 방법으로 꼽으며, 이 경우 추론이 그 컴퓨터에 머문다고 설명합니다.",
           "2.5.23 릴리스 노트에 따르면 이런 모델은 OpenAI·Anthropic 호환 API를 통해 다른 앱에, API 키를 이용해 다른 컴퓨터와 휴대전화에도 제공될 수 있습니다.",
@@ -5022,7 +5022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "총평",
         content: [
           "Enconvo는 모든 앱에서 쓸 데스크톱 어시스턴트 하나를 원하고, 개발사에 따르면 자신의 컴퓨터에서 Ollama, LM Studio, MLX 모델을 쓸 선택지도 원하는 Mac, Windows, Linux 사용자에게 어울립니다. 동기화나 온라인 서비스를 쓰지 않으면 채팅은 기기에 남습니다.",
-          "유보 사항: 본체가 비공개 소스이고, Windows와 Linux 빌드는 베타로 표시되며, 클라우드 모델, 웹 검색, 동기화에는 인터넷이 필요하고, 모델 설정과 하드웨어 요구 사항은 읽은 페이지에 문서화되어 있지 않습니다."
+          "유보 사항: 본체가 비공개 소스이고, Windows와 Linux 빌드는 베타로 표시되며, 클라우드 모델, 웹 검색, 동기화에는 인터넷이 필요하고, 모델 설정과 하드웨어 요구 사항은 개발사 페이지에 문서화되어 있지 않습니다."
         ]
       },
       sources: {

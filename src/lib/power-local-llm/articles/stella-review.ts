@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: "note",
-            text: "PromptQuorum has not hands-on tested Stella. Statements about behaviour come from the project’s documents and source code."
+            text: "PromptQuorum has not tested Stella hands-on. Statements about behaviour come from the project’s documents and source code."
           }
         ]
       },
