@@ -1,3 +1,4 @@
+import { pilotHreflang } from '@/lib/pilot/config'
 import { PE_SLUG_TO_KEY } from '@/lib/prompt-engineering/slugs'
 import { SLUG_TO_POST_ID } from '@/lib/blogSlugs'
 import { LLM_SLUG_TO_KEY } from '@/lib/local-llms/slugs'
@@ -270,6 +271,7 @@ export function renderPageUrlXml({ path, priority, changefreq, lastmod }: Page):
       const otherPath = otherLang === 'en' ? path : (path === '' ? `/${otherLang}` : `/${otherLang}${path}`)
       xml += `    <xhtml:link rel="alternate" hreflang="${otherLang}" href="${escapeXml(`${BASE}${otherPath}`)}" />\n`
     })
+    for (const [hreflang, href] of Object.entries(pilotHreflang(path))) xml += `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${escapeXml(href)}" />\n`
     if (!enRedirects) xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${BASE}${path}`)}" />\n`
 
     // Add images with proper serialization

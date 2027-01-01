@@ -1,6 +1,8 @@
 'use client'
 
 import { useState } from 'react'
+import { usePathname } from 'next/navigation'
+import { PILOT_LANGS, pilotLangsFor } from '@/lib/pilot/config'
 import { useLang } from '@/hooks/useLang'
 import type { Language } from '../translations'
 import { LOCALE_ROUTED_ROOTS, LANG_COUNTRY } from '@/lib/i18n/constants'
@@ -13,6 +15,9 @@ interface LanguageSwitcherProps {
 export function LanguageSwitcher({ initialLang }: LanguageSwitcherProps) {
   const currentLang = useLang(initialLang) as Language
   const [isOpen, setIsOpen] = useState(false)
+  // 10-language pilot: extra entries only on the ten translated articles (src/lib/pilot/config.ts).
+  const enPath = (usePathname() ?? '').replace(/^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/)/, '')
+  const pilotLangs = pilotLangsFor(enPath)
 
   const languageNames: Record<Language, Record<Language, string>> = {
     en: { en: 'English', de: 'German', fr: 'French', ja: 'Japanese', zh: 'Chinese', es: 'Spanish', pt: 'Portuguese (Brazil)', ar: 'Arabic', ko: 'Korean' },
@@ -80,7 +85,7 @@ export function LanguageSwitcher({ initialLang }: LanguageSwitcherProps) {
       </button>
 
       {isOpen && (
-        <div className="absolute top-full mt-1 right-0 bg-white border border-gray-200 rounded-lg shadow-lg py-1 min-w-[140px] z-50">
+        <div className="absolute top-full mt-1 right-0 bg-white border border-gray-200 rounded-lg shadow-lg py-1 min-w-[140px] z-50 max-h-[70vh] overflow-y-auto">
           {languageCodes.map(lang => (
             <button
               key={lang.code}
@@ -93,6 +98,12 @@ export function LanguageSwitcher({ initialLang }: LanguageSwitcherProps) {
                 <span className="ml-auto text-xs text-gray-400">soon</span>
               )}
             </button>
+          ))}
+          {pilotLangs.map(code => (
+            <a key={code} href={`/${code}${enPath}`} className="w-full px-4 py-2 text-left hover:bg-gray-50 flex items-center gap-2 text-text-primary">
+              <Flag country={PILOT_LANGS[code].flag} label={PILOT_LANGS[code].name} />
+              <span>{PILOT_LANGS[code].name}</span>
+            </a>
           ))}
         </div>
       )}
