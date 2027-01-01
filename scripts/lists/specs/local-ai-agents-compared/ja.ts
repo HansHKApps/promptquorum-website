@@ -100,7 +100,7 @@ export const copy: GuideCopy = {
       { q: '無料またはオープンソースのローカルAIエージェントはどれですか？', a: '表では、すべてのアプリに価格表記（無料、フリーミアム、有料）とライセンス表記が付いているので、どちらの列も縦に読めます。無料がオープンソースを意味するとは限りません。無料でもクローズドソースや非商用ライセンスのアプリがあり、オープンソースでも有料プランを持つアプリがあります。エージェントが呼び出すモデルには別のライセンスや料金がかかることがあります。' },
       { q: 'ローカルAIエージェントは Ollama などのローカルモデルで動きますか？', a: '動くと説明しているものが多くありますが、初期設定ではホスト型モデルを使うものもあるため、開発元のページで確認してください。[Strix の README](https://github.com/usestrix/strix) は Ollama と LM Studio を挙げ、[NanoClaw のサイト](https://nanoclaw.dev)は初期モデルとして Claude、オプションとしてローカルの Ollama モデルを挙げています。表にはモデル対応の列がないので、頼る前にレビューと開発元のページをご覧ください。' },
       { q: 'ローカルAIエージェントを自分のコードから使えますか？', a: 'ライブラリやサーバーの種類に属するものなら使えます。コード、ターミナル、APIから呼び出します。[Browser Use の README](https://github.com/browser-use/browser-use) はコマンドラインツール付きの Python ライブラリを、[MetaGPT の README](https://github.com/geekan/MetaGPT) はコマンドラインツールと Python ライブラリとしての利用を説明しています。' },
-      { q: 'どのローカルAIエージェントを選べばよいですか？', a: 'このガイドは種類で比較するもので、ランキングはありません。理由付きの8つのおすすめは[ローカルAIエージェントの一覧](/power-local-llm/best-local-ai-agents)に、システム別の一覧は[Mac](/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/power-local-llm/best-local-ai-agents-for-windows)、[オープンソース](/power-local-llm/best-local-ai-agents-open-source)にあります。' },
+      { q: 'どのローカルAIエージェントを選べばよいですか？', a: 'このガイドは種類で比較するもので、ランキングはありません。理由付きの9つのおすすめは[ローカルAIエージェントの一覧](/power-local-llm/best-local-ai-agents)に、システム別の一覧は[Mac](/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/power-local-llm/best-local-ai-agents-for-windows)、[オープンソース](/power-local-llm/best-local-ai-agents-open-source)にあります。' },
     ],
   },
   sources: {
@@ -120,7 +120,7 @@ export const copy: GuideCopy = {
   related: {
     title: '関連記事',
     items: [
-      '[ローカルAIエージェントおすすめ8選](/power-local-llm/best-local-ai-agents)：理由付きで8つを紹介する一覧です。このガイドは種類を比べるもので、おすすめは載せていません。',
+      '[ローカルAIエージェントおすすめ8選](/power-local-llm/best-local-ai-agents)：理由付きで9つを紹介する一覧です。このガイドは種類を比べるもので、おすすめは載せていません。',
       '[Mac向けローカルAIエージェントおすすめ8選](/power-local-llm/best-local-ai-agents-for-mac)：システムごとに独自のおすすめを載せた別の一覧です。',
       '[Windows向けローカルAIエージェントおすすめ8選](/power-local-llm/best-local-ai-agents-for-windows)：システムごとに独自のおすすめを載せた別の一覧です。',
       '[オープンソースのローカルAIエージェントおすすめ8選](/power-local-llm/best-local-ai-agents-open-source)：独自のおすすめと、各ライセンスの意味を載せた別の一覧です。',

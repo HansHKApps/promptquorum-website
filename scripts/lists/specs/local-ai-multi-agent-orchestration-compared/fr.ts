@@ -126,7 +126,7 @@ export const copy: GuideCopy = {
       '[Serveurs MCP locaux comparés](/power-local-llm/local-mcp-servers-compared) : la couche d’outils que les agents appellent, y compris les serveurs et passerelles auxquels plusieurs outils d’orchestration se connectent.',
       '[Mémoire d’agents IA locaux comparée](/power-local-llm/local-ai-agent-memory-compared) : la comparaison plus détaillée des outils qui conservent ce que les agents apprennent entre les sessions.',
       '[Routeurs et passerelles LLM locaux comparés](/power-local-llm/local-llm-routers-gateways-compared) : la comparaison des outils qui acheminent les requêtes vers des modèles, ce qui diffère de la répartition des tâches entre agents.',
-      '[Meilleurs agents IA locaux](/power-local-llm/best-local-ai-agents) : la liste de huit sélections parmi les agents seuls ; ce comparatif compare des types d’outils d’orchestration et n’a pas de sélection.',
+      '[Meilleurs agents IA locaux](/power-local-llm/best-local-ai-agents) : la liste de neuf sélections parmi les agents seuls ; ce comparatif compare des types d’outils d’orchestration et n’a pas de sélection.',
       '[Meilleurs agents de code locaux en terminal](/power-local-llm/best-local-terminal-coding-agents) : la liste de sélections parmi les agents de code en ligne de commande.',
       '[Meilleurs créateurs de workflows IA locaux](/power-local-llm/best-local-ai-workflow-builders) : la liste de sélections parmi les créateurs de workflows visuels et par nœuds.',
       '[Meilleur framework d’agents IA : LangGraph, CrewAI ou n8n](/local-llms/best-ai-agent-framework) : la page pour choisir un framework quand vous écrivez les agents en code.',

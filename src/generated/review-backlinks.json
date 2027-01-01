@@ -140,7 +140,6 @@
   ],
   "aider": [
     "aichat",
-    "atlarix",
     "blackbox-ai",
     "bodega-one-code",
     "claude-code-local",
@@ -651,6 +650,7 @@
     "tero-subtitler",
     "text-grab",
     "tomoru",
+    "transcribeit",
     "vibe-transcribe",
     "weesper-transcribe",
     "whisper-mate",
@@ -774,7 +774,6 @@
   ],
   "cline": [
     "aider",
-    "atlarix",
     "bodega-one-code",
     "bolt-diy",
     "claude-code-local",
@@ -903,7 +902,6 @@
   ],
   "continue-dev": [
     "aider",
-    "atlarix",
     "bodega-one-code",
     "cline",
     "codegpt",
@@ -2073,7 +2071,6 @@
     "sdmetrics"
   ],
   "kilo-code": [
-    "atlarix",
     "devoxxgenie",
     "frontman",
     "inferpal",
@@ -2633,7 +2630,8 @@
   "localdive": [
     "peekaboo",
     "usecomputer",
-    "vegaflow"
+    "vegaflow",
+    "voik"
   ],
   "localghost": [
     "nekoni",
@@ -4647,6 +4645,7 @@
     "sablate",
     "smartsub",
     "tero-subtitler",
+    "transcribeit",
     "transub",
     "videolingo"
   ],
@@ -4979,6 +4978,9 @@
   "vapourkit": [
     "crisp-video"
   ],
+  "vegaflow": [
+    "voik"
+  ],
   "vibe-research": [
     "daily-stock-analysis",
     "tradingagents",
@@ -5003,6 +5005,7 @@
     "speakoflow",
     "tero-subtitler",
     "transcribe-offline",
+    "transcribeit",
     "whispaste",
     "whisper-mate",
     "whisperx"
@@ -5237,6 +5240,9 @@
     "faster-whisper",
     "funasr",
     "whisper-cpp"
+  ],
+  "whispy": [
+    "transcribeit"
   ],
   "windsurf": [
     "cline",

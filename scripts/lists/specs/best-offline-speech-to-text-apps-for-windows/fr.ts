@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de transcription hors ligne pour Windows : 8 choix pour fichiers et sous-titres en direct',
-  seoTitle: 'Transcription audio hors ligne sur Windows : 8 applis',
-  metaDescription: 'Huit applis de transcription hors ligne pour Windows : Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy… Installeurs, GPU, sous-titres en direct.',
-  twitterDescription: 'Quelle appli de reconnaissance vocale installer sous Windows ? Huit choix pour fichiers, sous-titres et sous-titres en direct, avec prix et licence tirés des fiches.',
-  intro: 'Huit applications couvrent les principales façons de transformer de l’audio en texte sur un PC Windows : {app:vibe-transcribe}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} et {app:faster-whisper}. Cette liste vous indique laquelle installer pour des fichiers, des fichiers de sous-titres, des sous-titres en direct ou vos propres scripts, et ce que chaque éditeur indique sur l’installation et sur la carte graphique. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final réunit les {N} applications étiquetées reconnaissance vocale qui mentionnent Windows.',
+  title: 'Meilleures applications de transcription hors ligne pour Windows : 9 choix pour fichiers et sous-titres en direct',
+  seoTitle: 'Transcription audio hors ligne sur Windows : 9 applis',
+  metaDescription: 'Neuf applis de transcription hors ligne pour Windows : Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy… Installeurs, GPU, sous-titres en direct.',
+  twitterDescription: 'Quelle appli de reconnaissance vocale installer sous Windows ? Neuf choix pour fichiers, sous-titres et sous-titres en direct, avec prix et licence tirés des fiches.',
+  intro: 'Neuf applications couvrent les principales façons de transformer de l’audio en texte sur un PC Windows : {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} et {app:faster-whisper}. Cette liste vous indique laquelle installer pour des fichiers, des fichiers de sous-titres, des sous-titres en direct ou vos propres scripts, et ce que chaque éditeur indique sur l’installation et sur la carte graphique. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final réunit les {N} applications étiquetées reconnaissance vocale qui mentionnent Windows.',
   audience: 'Les personnes qui ont un PC Windows et veulent transformer enregistrements, vidéos et audio en direct en texte sans envoyer l’audio à un service de transcription',
   readTime: '7 min de lecture',
   primaryTerm: 'transcription hors ligne Windows',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de reconnaissance vocale choisies pour un PC Windows selon l’installation, les cartes graphiques citées par leurs éditeurs et les formats de sortie, avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Neuf applications de reconnaissance vocale choisies pour un PC Windows selon l’installation, les cartes graphiques citées par leurs éditeurs et les formats de sortie, avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'La reconnaissance vocale transforme la parole en texte écrit. « Local » signifie que l’application fait le travail sur votre propre PC au lieu d’envoyer l’audio à un service web. Certaines applications proposent aussi des moteurs en ligne ; consultez donc la colonne « Exécution ».',
     items: [
       'Appli polyvalente gratuite avec installeur Windows : {app:vibe-transcribe}.',
       'Fichiers de sous-titres : {app:buzz-captions}, ou {app:subtitle-edit} si vous voulez aussi les modifier.',
       'Sous-titres en direct de l’audio lu par le PC : {app:audioscript}. Fichiers, micro et incrustation dans une seule appli : {app:openasr}.',
       'Offre payante avec traitement par lots : {app:whispy}. Pour votre propre code : {app:whisper-cpp} ou {app:faster-whisper}.',
+      'Dossiers d’enregistrements avec fichiers SRT, trois gratuits par jour : {app:transcribeit}.',
       'La dictée (écrire à la voix) et les notes de réunion sont d’autres tâches, avec leurs propres listes.',
     ],
   },
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**Des sous-titres en direct d’un appel, d’un flux ou d’une vidéo lus par le PC :** {app:audioscript}. **Des sous-titres de votre propre micro :** {app:openasr}.',
       '**Un dossier d’enregistrements ou une seule appli pour fichiers et parole en direct :** {app:openasr}. **Un noyau gratuit avec lots et détection des locuteurs payants :** {app:whispy}.',
       '**Une carte NVIDIA et vos propres scripts :** {app:faster-whisper}. **Une version compilée pour CPU, CUDA ou Vulkan avec serveur local :** {app:whisper-cpp}.',
+      '**Un dossier d’entretiens ou de cours transformé en texte et en fichiers SRT, avec une interface graphique :** {app:transcribeit}, gratuit pour trois fichiers par jour.',
       '**Un PC Windows sur ARM :** lisez d’abord la liste des téléchargements. Subtitle Edit propose un zip ARM64, alors que Vibe, OpenASR, AudioScript et Whispy indiquent x64.',
     ],
   },
@@ -102,9 +104,16 @@ export const copy: ListCopy = {
       why: '**faster-whisper est une bibliothèque Python gratuite sous licence MIT qui exécute des modèles Whisper via CTranslate2, pour ceux qui écrivent leurs propres scripts.** Le [README](https://github.com/SYSTRAN/faster-whisper) indique que l’usage du GPU exige les bibliothèques NVIDIA cuBLAS et cuDNN pour CUDA 12 et, la voie pip pour ces bibliothèques étant marquée Linux uniquement, renvoie les utilisateurs Windows vers l’archive whisper-standalone-win de Purfview. Il demande Python 3.9 ou plus récent, montre un exemple int8 pour le processeur et précise que FFmpeg n’a pas besoin d’être installé séparément.',
       skip: 'Passez votre chemin si vous n’écrivez pas de Python, ou si vous avez une carte graphique AMD ou Intel et voulez l’accélération GPU : son README ne cite que des bibliothèques NVIDIA, alors que celui de Vibe cite Vulkan pour AMD et Intel.',
     },
+    {
+      slug: 'transcribeit',
+      role: 'Transcription par lots avec fichiers SRT sous Windows',
+      bestFor: 'Dossiers d’enregistrements, fichiers SRT',
+      why: '**TranscribeIt transforme en texte, sur un PC Windows, une file ou un dossier entier de fichiers audio et vidéo.** Selon [SoftOrbits](https://www.softorbits.fr/audio-video-to-text-transcriber/), l’application fonctionne hors ligne avec un modèle local, n’exige pas de GPU et exporte des fichiers .txt et .srt horodatés ; la [description winget](https://github.com/microsoft/winget-pkgs/pull/517048) de l’éditeur nomme le modèle Parakeet V3 (environ 400 Mo, téléchargé une fois), et son [comparatif de logiciels](https://www.softorbits.net/how-to/best-audio-transcription-software.html) décrit l’étiquetage des locuteurs et 25 langues.',
+      skip: 'Passez votre chemin s’il vous faut la dictée en direct, du code ouvert ou un usage gratuit illimité : l’application transcrit des fichiers enregistrés, son code est fermé et, selon l’éditeur, le mode gratuit s’arrête à trois fichiers par jour. Vérifiez d’abord votre langue : la page produit cite le japonais parmi les 25, mais la liste des 25 du comparatif ne le contient pas.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -125,7 +134,7 @@ export const copy: ListCopy = {
     title: 'Comment nous avons choisi',
     content: [
       'Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit, donc elle ne peut pas contredire l’avis de l’application. Une licence citée ici couvre l’application elle-même ; les modèles vocaux qu’une application télécharge ont leurs propres licences.',
-      'Les huit choix ont été retenus parmi les {N} applications du tableau selon des critères propres à Windows : leur installation, les cartes graphiques que leur éditeur cite et ce qu’elles produisent. Les détails Windows de chaque choix viennent du README, de la page des versions ou du site de l’éditeur, liés dans sa ligne. PromptQuorum n’a ni exécuté ni mesuré ces applications pour cette liste et ne se prononce donc ni sur la précision ni sur la vitesse.',
+      'Les neuf choix ont été retenus parmi les {N} applications du tableau selon des critères propres à Windows : leur installation, les cartes graphiques que leur éditeur cite et ce qu’elles produisent. Les détails Windows de chaque choix viennent du README, de la page des versions ou du site de l’éditeur, liés dans sa ligne. PromptQuorum n’a ni exécuté ni mesuré ces applications pour cette liste et ne se prononce donc ni sur la précision ni sur la vitesse.',
       'Une application n’est listée qu’avec son propre avis PromptQuorum. Les applications sans mise à jour datée sont affichées sans date, jamais comme « sans mise à jour ».',
     ],
   },
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
       { q: 'Lesquelles de ces applications exigent une carte graphique NVIDIA ?', a: 'Seule la voie GPU documentée de faster-whisper est propre à NVIDIA. Le README d’OpenASR cite le processeur comme base, celui de Whisper.cpp mentionne l’inférence sur CPU seul, celui de Vibe cite Vulkan pour les cartes NVIDIA, AMD et Intel, et la documentation de Subtitle Edit liste des moteurs pour processeur. La vitesse de chacune sur votre PC n’a pas été mesurée pour cette liste.' },
       { q: 'Quelles applications affichent des sous-titres en direct sous Windows ?', a: 'AudioScript sous-titre, selon son éditeur, le son du système, celui d’une appli ou le micro. OpenASR décrit une incrustation de sous-titres en direct, et le README de Buzz décrit la transcription en direct depuis le micro. Les autres choix travaillent sur des fichiers.' },
       { q: 'Quelles applications exportent des fichiers de sous-titres ?', a: 'Buzz exporte en TXT, SRT et VTT. Le README de Vibe cite SRT, VTT, TXT, HTML, PDF, JSON et DOCX, celui d’OpenASR le texte brut, SRT, VTT et JSON, et le site de Whispy TXT, SRT, Word et PDF dans son noyau gratuit. Subtitle Edit est lui-même un éditeur de sous-titres, et la page d’AudioScript décrit un export Markdown.' },
-      { q: 'Lesquelles de ces applications sont gratuites ?', a: 'Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whisper.cpp et faster-whisper sont indiquées comme gratuites. Whispy a un noyau gratuit et une offre Pro payante, et son éditeur place traitement par lots et détection des locuteurs dans Pro. Consultez l’avis de chacune pour les limites et les parties payantes facultatives.' },
+      { q: 'Lesquelles de ces applications sont gratuites ?', a: 'Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whisper.cpp et faster-whisper sont indiquées comme gratuites. Whispy a un noyau gratuit et une offre Pro payante, et son éditeur place traitement par lots et détection des locuteurs dans Pro. Consultez l’avis de chacune pour les limites et les parties payantes facultatives. TranscribeIt est indiqué comme freemium : trois fichiers par jour sont gratuits, et une licence payante supprime ce plafond.' },
       { q: 'Quelle différence entre reconnaissance vocale et dictée sous Windows ?', a: 'La reconnaissance vocale transforme un enregistrement ou un flux en direct en transcription, tandis que la dictée écrit ce que vous dites dans l’appli Windows que vous utilisez. Beaucoup d’applis font les deux, mais chacune est conçue surtout pour l’une. La [liste des applis de dictée pour Windows](/power-local-llm/best-offline-dictation-apps-for-windows) couvre la seconde tâche.' },
       { q: 'La transcription locale envoie-t-elle mon audio quelque part ?', a: 'Cela dépend de l’application et du réglage du moteur : la colonne « Exécution » indique Local ou Hybride, et Buzz et Subtitle Edit décrivent des moteurs en ligne facultatifs. La page de téléchargement de Whispy demande une connexion avec un compte gratuit avant le téléchargement du modèle, et la page d’AudioScript dit que la reconnaissance s’exécute en local avec des modèles fournis. Lisez la section sur les données de l’avis avant de traiter des enregistrements sensibles.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.' },

@@ -126,7 +126,7 @@ export const copy: GuideCopy = {
       '[Lokale MCP-Server im Vergleich](/power-local-llm/local-mcp-servers-compared): die Werkzeug-Ebene, die Agenten aufrufen, auch Server und Gateways, mit denen sich mehrere Orchestrierungs-Werkzeuge verbinden.',
       '[Lokaler KI-Agenten-Speicher im Vergleich](/power-local-llm/local-ai-agent-memory-compared): der genauere Vergleich der Werkzeuge, die behalten, was Agenten zwischen Sitzungen lernen.',
       '[Lokale LLM-Router und Gateways im Vergleich](/power-local-llm/local-llm-routers-gateways-compared): der Vergleich von Werkzeugen, die Modellanfragen weiterleiten, was etwas anderes ist, als Aufgaben zwischen Agenten zu verteilen.',
-      '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste mit acht Empfehlungen für einzelne Agenten; dieser Vergleich ordnet nach Arten von Orchestrierungs-Werkzeugen und hat keine Empfehlungen.',
+      '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Liste mit neun Empfehlungen für einzelne Agenten; dieser Vergleich ordnet nach Arten von Orchestrierungs-Werkzeugen und hat keine Empfehlungen.',
       '[Beste lokale Terminal-Coding-Agenten](/power-local-llm/best-local-terminal-coding-agents): die Liste mit Empfehlungen für Kommandozeilen-Coding-Agenten.',
       '[Beste lokale KI-Workflow-Builder](/power-local-llm/best-local-ai-workflow-builders): die Liste mit Empfehlungen für visuelle und knotenbasierte Workflow-Builder.',
       '[Bestes KI-Agenten-Framework: LangGraph, CrewAI oder n8n](/local-llms/best-ai-agent-framework): die Seite zur Wahl eines Frameworks, wenn Sie die Agenten im Code schreiben.',

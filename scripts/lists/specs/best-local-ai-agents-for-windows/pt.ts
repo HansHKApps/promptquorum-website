@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores agentes de IA local para Windows: 8 opções para tarefas de vários passos no seu PC',
-  seoTitle: 'Melhores agentes de IA local para Windows: 8 escolhas',
-  metaDescription: 'Oito agentes de IA local para Windows que fazem tarefas de vários passos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, assinatura, preço e licença.',
-  twitterDescription: 'Qual agente de IA local escolher no Windows? Oito agentes comparados por instalador, assinatura, preço, licença e as permissões e o sandbox que os criadores documentam.',
-  intro: 'Oito apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos no Windows: {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} e {app:kruvo}. Esta lista é para agentes que realizam uma tarefa no seu PC; para todos os dispositivos, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final lista os {N} apps de Windows marcados como agentes autônomos.',
+  title: 'Melhores agentes de IA local para Windows: 9 opções para tarefas de vários passos no seu PC',
+  seoTitle: 'Melhores agentes de IA local para Windows: 9 escolhas',
+  metaDescription: 'Nove agentes de IA local para Windows que fazem tarefas de vários passos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, assinatura, preço e licença.',
+  twitterDescription: 'Qual agente de IA local escolher no Windows? Nove agentes comparados por instalador, assinatura, preço, licença e as permissões e o sandbox que os criadores documentam.',
+  intro: 'Nove apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos no Windows: {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} e {app:kruvo}. Esta lista é para agentes que realizam uma tarefa no seu PC; para todos os dispositivos, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final lista os {N} apps de Windows marcados como agentes autônomos.',
   audience: 'Usuários de Windows que procuram um agente para tarefas de vários passos no próprio PC e querem saber o instalador, a assinatura e as permissões de cada um',
   readTime: '9 min de leitura',
   primaryTerm: 'agentes de IA local para Windows',
@@ -24,13 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito agentes de IA local para Windows escolhidos por instalador, assinatura, preço e quanto podem fazer sozinhos; plataformas, preço e licença vêm do registro de cada app.',
+    one: 'Nove agentes de IA local para Windows escolhidos por instalador, assinatura, preço e quanto podem fazer sozinhos; plataformas, preço e licença vêm do registro de cada app.',
     plain: 'Um agente de IA local recebe um objetivo, planeja os passos, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. “Local” significa que o app roda no seu próprio PC e pode usar um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna “Execução”.',
     items: [
       'Um download do Windows assinado, em prévia para desenvolvedores: {app:atomic-agent}. Um espaço de trabalho Apache-2.0 gratuito para Windows 10 e 11: {app:zeraix}.',
       'Um agente só para Windows instalado com npm: {app:aiden}. Modelos abertos no seu próprio PC: {app:local-by-base-compute}.',
       'Um agente de desktop com modos Ask e Auto: {app:local-operator}. Código aberto com limites do Windows documentados: {app:abu}.',
       'Um agente de desktop com quatro perfis de acesso: {app:cowork-os}. Um agente de código fechado com instaladores .exe e .msi: {app:kruvo}.',
+      'Operar apps por voz com seu modelo do Ollama ou sua chave: {app:voik} (código fechado, pago após 7 dias).',
       'Antes de conectar arquivos ou contas reais, leia as configurações de aprovação e de sandbox de cada app; agentes de programação, agentes de navegador e assistentes de celular são tarefas distintas, com listas próprias.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**npm ou PowerShell em vez de um instalador:** {app:aiden} é instalado com npm no Node.js 20 ou 22 e não tem instalador de desktop na versão pública. {app:atomic-agent}, {app:local-operator} e {app:cowork-os} documentam comandos de PowerShell que baixam um script.',
       '**Limites do Windows que o criador informa:** {app:abu} diz que o Windows não tem um sandbox imposto pelo sistema operacional, e {app:local-by-base-compute} diz que seus conectores de Mail, Calendário, Notas e Lembretes ainda não estão no Windows.',
       '**Modelos abertos no seu PC sem conta:** {app:local-by-base-compute} e {app:zeraix}, cujos criadores dizem que o núcleo local não precisa de conta. **Perfis de aprovação ajustáveis:** {app:cowork-os} e {app:local-operator}.',
+      '**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** {app:voik}.',
       '**Outra tarefa ou outro dispositivo:** as listas de [Mac](/power-local-llm/best-local-ai-agents-for-mac) e de [código aberto](/power-local-llm/best-local-ai-agents-open-source), os [agentes de controle do computador](/power-local-llm/best-local-computer-use-agents), os [agentes de programação no terminal](/power-local-llm/best-local-terminal-coding-agents) e os [assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O Kruvo é um agente de desktop de código fechado que trabalha em uma pasta que você escolhe, com uma chave de API de um provedor ou um modelo local pelo Ollama.** A [página de download](https://kruvo.ai/download) oferece um .exe e um .msi para Windows 10 22H2 e Windows 11, e diz que os provedores de API cobram o uso separadamente do Kruvo.',
       skip: 'Deixe de lado se você quer código aberto ou um instalador assinado: o app é de código fechado, e a página diz que os instaladores do Windows não são assinados e que o SmartScreen pode mostrar um aviso. Ela lista hashes SHA-256 para comparar; verifique o arquivo antes de executá-lo.',
     },
+    {
+      slug: 'voik',
+      role: 'Agente de voz com app para Mac e beta não assinada para Windows',
+      bestFor: 'Controle por voz, modelo ou chave próprios',
+      why: '**O Voik é um agente de voz de código fechado para macOS 14 ou superior em Apple silicon que abre apps, clica e digita quando você pede.** O [site](https://voik.app/) diz que você pode usar um plano do Voik, sua chave na nuvem ou um modelo local pelo Ollama ou programa compatível, e que ele foi feito para perguntar antes de enviar, apagar ou publicar.',
+      skip: 'Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia. No Windows é uma beta: segundo o fabricante, não é assinada, e o microfone, os serviços de IA reais e PCs comuns com Windows 10 e 11 ainda não foram testados. O fundador descreve o Voik como um agente de voz para Mac.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -146,10 +155,10 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor agente de IA local para Windows?', a: 'Depende de como você quer instalá-lo e de quanto o agente pode fazer sozinho. O Atomic Agent é a opção MIT cujo README indica binários do Windows assinados, o Zeraix é o espaço de trabalho Apache-2.0 gratuito para Windows 10 e 11, o Aiden é a opção só para Windows com npm, e o Local é aquele cujo criador diz que modelos abertos rodam no seu computador sem conta. As opções acima dão o motivo de cada uma.' },
-      { q: 'Quais desses agentes de IA local têm instalador do Windows assinado?', a: 'O README do Atomic Agent diz que seus binários do Windows são assinados com Authenticode. O README do Abu, o README do CoWork OS e a página de download do Kruvo dizem que seus instaladores do Windows não são assinados e que o SmartScreen pode avisar; as páginas lidas para Zeraix, Local, Local Operator e Aiden não mencionam isso, então consulte a página do criador antes de instalar.' },
+      { q: 'Quais desses agentes de IA local têm instalador do Windows assinado?', a: 'O README do Atomic Agent diz que seus binários do Windows são assinados com Authenticode. O README do Abu, o README do CoWork OS e a página de download do Kruvo dizem que seus instaladores do Windows não são assinados e que o SmartScreen pode avisar; as páginas lidas para Zeraix, Local, Local Operator e Aiden não mencionam isso, então consulte a página do criador antes de instalar. O site do Voik diz que a beta para Windows não é assinada.' },
       { q: 'Um agente de IA local no Windows roda dentro de um sandbox?', a: 'Nem sempre. O README do Abu diz que o Windows não tem um sandbox imposto pelo sistema operacional e que a contenção do shell ali é apenas orientativa, e o README do Zeraix diz que os modos de aprovação não substituem o isolamento de um sandbox. A PromptQuorum não verificou essas afirmações, então faça backup em qualquer caso.' },
-      { q: 'Quais desses agentes de Windows executam o modelo no próprio PC?', a: 'Vários podem. Segundo os criadores, o Atomic Agent executa modelos com llama.cpp, o Zeraix baixa e executa modelos GGUF, o Local executa modelos abertos no seu computador, e Aiden, Local Operator, CoWork OS, Kruvo e Abu podem usar o Ollama. A coluna “Execução” mostra Local ou Híbrido, e um agente híbrido também pode usar modelos hospedados.' },
-      { q: 'Quais desses agentes de Windows são gratuitos e de código aberto?', a: 'Atomic Agent (MIT), Local Operator (MIT), CoWork OS (MIT), Zeraix (Apache-2.0), Abu (Apache-2.0) e Aiden (AGPL-3.0) publicam sua licença, enquanto Local e Kruvo são de código fechado. O Abu aparece como freemium por causa de uma edição Enterprise, e o Kruvo também aparece como freemium. Confira cada análise para ver os limites e as partes pagas opcionais.' },
+      { q: 'Quais desses agentes de Windows executam o modelo no próprio PC?', a: 'Vários podem. Segundo os criadores, o Atomic Agent executa modelos com llama.cpp, o Zeraix baixa e executa modelos GGUF, o Local executa modelos abertos no seu computador, e Aiden, Local Operator, CoWork OS, Kruvo e Abu podem usar o Ollama. A coluna “Execução” mostra Local ou Híbrido, e um agente híbrido também pode usar modelos hospedados. Segundo o site, o Voik pode usar um modelo local pelo Ollama ou programa compatível.' },
+      { q: 'Quais desses agentes de Windows são gratuitos e de código aberto?', a: 'Atomic Agent (MIT), Local Operator (MIT), CoWork OS (MIT), Zeraix (Apache-2.0), Abu (Apache-2.0) e Aiden (AGPL-3.0) publicam sua licença, enquanto Local e Kruvo são de código fechado. O Abu aparece como freemium por causa de uma edição Enterprise, e o Kruvo também aparece como freemium. Confira cada análise para ver os limites e as partes pagas opcionais. O Voik é de código fechado e, com sua IA, é pago após 7 dias grátis.' },
       { q: 'Preciso de Node.js ou PowerShell para instalar esses agentes?', a: 'Só para alguns. O README do Aiden indica Node.js 20 ou 22 e uma instalação com npm, e Atomic Agent, Local Operator e CoWork OS documentam comandos de PowerShell, enquanto Zeraix, Abu e Kruvo oferecem um instalador. Abra a página do criador linkada em cada opção para ver a forma de instalar atual.' },
       { q: 'Onde estão os agentes que escrevem código, navegam na web ou funcionam como assistentes pessoais?', a: 'Eles têm listas próprias. Os agentes que escrevem código no terminal estão na [lista de agentes de programação no terminal](/power-local-llm/best-local-terminal-coding-agents), os que controlam uma tela ou um navegador na [lista de agentes de controle do computador](/power-local-llm/best-local-computer-use-agents), e os de e-mail e notas na [lista de assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'A PromptQuorum ganha dinheiro com esses links?', a: 'No momento da redação, a PromptQuorum não tem nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.' },

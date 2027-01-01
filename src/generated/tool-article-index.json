@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "timesheetme-review",
         "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
         "url": "/power-local-llm/timesheetme-review",
@@ -44,7 +52,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52,7 +60,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -68,21 +76,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-app-low-end-pc",
-        "title": "Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)",
-        "url": "/power-local-llm/best-local-ai-app-low-end-pc",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
     ],
-    "totalCount": 917,
+    "totalCount": 919,
     "capped": true
   },
   "llama.cpp": {
@@ -106,7 +106,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -182,9 +182,25 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -236,25 +252,9 @@
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
-        "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 247,
+    "totalCount": 250,
     "capped": true
   },
   "LocalAI": {
@@ -934,7 +934,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -950,7 +950,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 440,
+    "totalCount": 441,
     "capped": true
   },
   "Atomic Chat": {
@@ -1706,7 +1706,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -3214,7 +3214,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 35,
+    "totalCount": 34,
     "capped": true
   },
   "Cline": {
@@ -3300,7 +3300,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 77,
+    "totalCount": 76,
     "capped": true
   },
   "Atlarix": {
@@ -3308,21 +3308,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
         "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "dateModified": "2027-01-01",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "PearAI": {
@@ -3446,7 +3438,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3918,7 +3910,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 60,
     "capped": true
   },
   "ShellGPT": {
@@ -5596,7 +5588,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5824,7 +5816,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5832,7 +5824,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6136,7 +6128,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6144,7 +6136,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6214,7 +6206,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6275,6 +6267,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -6328,25 +6336,9 @@
         "url": "/power-local-llm/waveprompt-review",
         "dateModified": "2026-12-27",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aigoodbye-review",
-        "title": "AiGoodbye Review: iOS 26 Required, Models Up to 6 GB",
-        "url": "/power-local-llm/aigoodbye-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "basil-review",
-        "title": "Basil Needs iOS 26 and Caps Free Use at 60 Minutes a Month",
-        "url": "/power-local-llm/basil-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 574,
+    "totalCount": 580,
     "capped": true
   },
   "Piper TTS": {
@@ -9834,7 +9826,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 23,
     "capped": true
   },
   "Lemonade": {
@@ -9972,7 +9964,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10108,17 +10100,9 @@
         "url": "/power-local-llm/inferpal-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Free, Local-First AI Coding Agent",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2026-11-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
+    "totalCount": 9,
     "capped": false
   },
   "OpenCode": {
@@ -12610,7 +12594,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12678,7 +12662,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12686,7 +12670,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14638,7 +14622,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14724,7 +14708,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14772,7 +14756,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -15034,9 +15018,49 @@
       {
         "cluster": "local-llms",
         "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
         "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "framework-desktop-local-ai-workstation",
+        "title": "Framework Desktop Price: 192 GB for Large Local AI",
+        "url": "/local-llms/framework-desktop-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x2-local-ai-workstation",
+        "title": "GMKtec EVO-X2 Price: 128 GB Local AI, Two M.2 Slots",
+        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
+        "title": "GMKtec EVO-X5 Pro Price and Specs: 192 GB for Local AI",
+        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "hp-z2-mini-g1a-local-ai-workstation",
+        "title": "HP Z2 Mini G1a Price and Specs for Local AI",
+        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "minisforum-ms-s1-max-local-ai-workstation",
+        "title": "Minisforum MS-S1 MAX Price and Specs for Local AI",
+        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
@@ -15044,7 +15068,7 @@
         "slug": "nvidia-dgx-spark-local-ai-workstation",
         "title": "NVIDIA DGX Spark Price and Specs for Local AI",
         "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
@@ -15062,49 +15086,9 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "70b-models-consumer-hardware",
-        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
-        "url": "/local-llms/70b-models-consumer-hardware",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "framework-desktop-local-ai-workstation",
-        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/framework-desktop-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
-        "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
-        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "hp-z2-mini-g1a-local-ai-workstation",
-        "title": "HP Z2 Mini G1a for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 25,
     "capped": true
   },
   "YoVoice": {
@@ -15754,7 +15738,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 186,
+    "totalCount": 185,
     "capped": true
   },
   "DoodleNote": {
@@ -16062,7 +16046,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16070,7 +16054,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16582,7 +16566,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16884,7 +16868,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16892,7 +16876,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18494,7 +18478,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20057,6 +20041,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atlarix-review",
+        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
+        "url": "/power-local-llm/atlarix-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -20110,25 +20110,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 607,
+    "totalCount": 609,
     "capped": true
   },
   "Qdrant": {
@@ -23410,7 +23394,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23662,7 +23646,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25484,7 +25468,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25492,7 +25476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25530,7 +25514,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 33,
+    "totalCount": 34,
     "capped": true
   },
   "open-wispr": {
@@ -26353,6 +26337,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-iphone",
         "title": "Best Offline Speech-to-Text Apps for iPhone: 8 Picks for Recordings and Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-iphone",
@@ -26406,17 +26398,9 @@
         "url": "/power-local-llm/cursor-local-mode-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "izwi-review",
-        "title": "Izwi Review: Local Voice AI for TTS, STT, and Cloning",
-        "url": "/power-local-llm/izwi-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 18,
+    "totalCount": 19,
     "capped": true
   },
   "NoteGen": {
@@ -26780,7 +26764,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26788,7 +26772,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26796,7 +26780,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27128,7 +27112,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27166,7 +27150,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29132,7 +29116,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30910,9 +30894,9 @@
       {
         "cluster": "local-llms",
         "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
         "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
+        "dateModified": "2027-01-01",
         "tier": "about"
       },
       {
@@ -30940,27 +30924,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "lucinate-review",
         "title": "lucinate Review: Terminal Chat Client for Ollama Servers",
         "url": "/power-local-llm/lucinate-review",
         "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
@@ -30980,7 +30956,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
+    "totalCount": 9,
     "capped": false
   },
   "bolt.diy": {
@@ -32238,7 +32214,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32254,7 +32230,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33902,7 +33878,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34411,6 +34387,76 @@
     "totalCount": 5,
     "capped": false
   },
+  "Voik": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-windows",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
+        "url": "/power-local-llm/best-local-ai-agents-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
+        "url": "/power-local-llm/best-local-ai-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-computer-use-agents-for-mac",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
+        "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-computer-use-agents",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
+        "url": "/power-local-llm/best-local-computer-use-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-computer-use-agents-compared",
+        "title": "Local AI Computer-Use Agents Compared: Kinds, Platforms and Approvals",
+        "url": "/power-local-llm/local-ai-computer-use-agents-compared",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 8,
+    "capped": false
+  },
   "Prokoll": {
     "articles": [
       {
@@ -34444,6 +34490,44 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
+  "TranscribeIt": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 4,
@@ -35430,7 +35514,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -35604,7 +35688,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37368,7 +37452,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -37428,7 +37512,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38234,7 +38318,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38242,7 +38326,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38756,7 +38840,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40236,7 +40320,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41702,7 +41786,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41710,7 +41794,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41776,7 +41860,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41784,7 +41868,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42260,7 +42344,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42392,7 +42476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43470,7 +43554,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43478,7 +43562,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44776,7 +44860,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -45260,19 +45344,51 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price: Local AI on Windows or Linux",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "framework-desktop-local-ai-workstation",
+        "title": "Framework Desktop Price: 192 GB for Large Local AI",
+        "url": "/local-llms/framework-desktop-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x2-local-ai-workstation",
+        "title": "GMKtec EVO-X2 Price: 128 GB Local AI, Two M.2 Slots",
+        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
+        "title": "GMKtec EVO-X5 Pro Price and Specs: 192 GB for Local AI",
+        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "hp-z2-mini-g1a-local-ai-workstation",
+        "title": "HP Z2 Mini G1a Price and Specs for Local AI",
+        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-ai-agents-compared",
         "title": "Local AI Agents Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-agents-compared",
         "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
-        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -45285,38 +45401,6 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "framework-desktop-local-ai-workstation",
-        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/framework-desktop-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
-        "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
-        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "hp-z2-mini-g1a-local-ai-workstation",
-        "title": "HP Z2 Mini G1a for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
         "slug": "local-ai-workstations-strix-halo-vs-dgx-spark",
         "title": "Local AI Workstations: AMD Strix Halo vs. NVIDIA DGX Spark",
         "url": "/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark",
@@ -45324,15 +45408,15 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "minisforum-ms-s1-max-local-ai-workstation",
-        "title": "Minisforum MS-S1 MAX for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+        "cluster": "power-local-llm",
+        "slug": "asus-mini-pc-local-ai-2026",
+        "title": "ASUS Mini PC for Local AI: NUC 16 Pro vs. ExpertCenter PN55 (2026)",
+        "url": "/power-local-llm/asus-mini-pc-local-ai",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 25,
     "capped": true
   },
   "PentAGI": {
@@ -46137,6 +46221,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cedesk-review",
         "title": "CeDesk Review: Self-Hosted Help Desk With No Plan Limits",
         "url": "/power-local-llm/cedesk-review",
@@ -46178,21 +46270,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
-        "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 343,
+    "totalCount": 345,
     "capped": true
   },
   "AutoRAG": {
@@ -46398,7 +46482,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 8 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47872,7 +47956,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47880,7 +47964,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47896,7 +47980,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48054,7 +48138,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48062,7 +48146,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49374,7 +49458,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50048,7 +50132,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50056,7 +50140,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 8 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50398,7 +50482,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -50827,6 +50911,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "transcribeit-review",
+        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
+        "url": "/power-local-llm/transcribeit-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voik-review",
+        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
+        "url": "/power-local-llm/voik-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -50880,25 +50980,9 @@
         "url": "/power-local-llm/ghosty-notes-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "greencube-review",
-        "title": "GreenCube Review: Free Offline AI for Windows and Linux",
-        "url": "/power-local-llm/greencube-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac",
-        "url": "/power-local-llm/refto-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1073,
+    "totalCount": 1072,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -53338,7 +53422,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53370,7 +53454,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
-        "title": "Best Local AI Computer and Browser Agents: 8 Picks for Clicking, Typing and Forms",
+        "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -53392,7 +53476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents-for-mac",
-        "title": "Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps",
+        "title": "Best Local AI Computer-Use Agents for Mac: 9 Picks to See, Click and Type in Mac Apps",
         "url": "/power-local-llm/best-local-computer-use-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53506,7 +53590,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53606,7 +53690,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54602,7 +54686,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"

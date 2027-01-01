@@ -920,6 +920,7 @@ import { article as a_compunity_review } from './articles/compunity-review'
 import { article as a_dictaflow_review } from './articles/dictaflow-review'
 import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review'
+import { article as a_voik_review } from './articles/voik-review'
 import { article as a_prokoll_review } from './articles/prokoll-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
 import { article as a_caretaky_review } from './articles/caretaky-review'
@@ -1265,6 +1266,7 @@ import { article as a_autosubs_review } from './articles/autosubs-review'
 import { article as a_neuralnote_review } from './articles/neuralnote-review'
 import { article as a_waveprompt_review } from './articles/waveprompt-review'
 import { article as a_separatevocals_review } from './articles/separatevocals-review'
+import { article as a_transcribeit_review } from './articles/transcribeit-review'
 import { article as a_crisp_video_review } from './articles/crisp-video-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 import { article as a_nodetool_review } from './articles/nodetool-review'
@@ -2442,6 +2444,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'dictaflow-review': a_dictaflow_review,
   'heynixi-review': a_heynixi_review,
   'ghosty-notes-review': a_ghosty_notes_review,
+  'voik-review': a_voik_review,
   'prokoll-review': a_prokoll_review,
   'timesheetme-review': a_timesheetme_review,
   'caretaky-review': a_caretaky_review,
@@ -2787,6 +2790,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'neuralnote-review': a_neuralnote_review,
   'waveprompt-review': a_waveprompt_review,
   'separatevocals-review': a_separatevocals_review,
+  'transcribeit-review': a_transcribeit_review,
   'crisp-video-review': a_crisp_video_review,
   'vieneu-tts-review': a_vieneu_tts_review,
   'nodetool-review': a_nodetool_review,

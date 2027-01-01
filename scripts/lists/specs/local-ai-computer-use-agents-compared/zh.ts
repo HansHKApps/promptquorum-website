@@ -40,7 +40,7 @@ export const copy: GuideCopy = {
       '**浏览器桥接与面向智能体的浏览器。** 它们不自带智能体，而是让你已在用的编程智能体或 MCP 应用去操作真实浏览器。Browser MCP 和 TabPilot 是带本地连接的 Chrome 扩展，Tandem Browser 是专为智能体工作而做的浏览器，LumaBrowser 则是带本地模型运行环境、自有智能体并提供外部智能体连接口的浏览器。例子：{app:browser-mcp}、{app:tabpilot}、{app:tandem-browser}、{app:lumabrowser}。',
       '**面向开发者的自动化库与服务器。** 你通过代码调用，或把它们作为服务器运行，由模型操作真实浏览器完成填写表单等网页任务。它们适合自动化网站的开发者和团队，而不是想要在自己浏览器里直接用现成面板的人。例子：{app:browser-use}、{app:skyvern}。',
       '**带浏览器面板、文件和命令的桌面智能体应用。** 你安装一个带窗口的应用并交给它任务，它通过文件、终端和它所操控的浏览器工作，而不是通过整个屏幕。有些还增加了对 Mac 上应用窗口的控制。例子：{app:local-operator}、{app:eigent}、{app:cowork-os}。[AI智能体对比](/power-local-llm/local-ai-agents-compared)把这一类与其他类型的智能体放在一起介绍。',
-      '**语音与屏幕操控应用。** 它们查看屏幕，并在其他应用里点击和输入，可通过语音、快捷键或输入的任务启动。有些支持 Mac、Windows 和 Linux，有些只支持 Mac。例子：{app:openskydive}、{app:localdive}、{app:vegaflow}、{app:sentient-os}。',
+      '**语音与屏幕操控应用。** 它们查看屏幕，并在其他应用里点击和输入，可通过语音、快捷键或输入的任务启动。有些支持 Mac、Windows 和 Linux，有些只支持 Mac。例子：{app:openskydive}、{app:localdive}、{app:vegaflow}、{app:voik}、{app:sentient-os}。',
       '**给自带智能体用的屏幕工具。** 它们不含模型，是命令行、库或 MCP 服务器，为编程智能体或其他模型提供看屏幕、用鼠标和键盘的“眼睛”和“手”。适合已经在运行智能体的开发者。例子：{app:peekaboo}、{app:cua}、{app:deskdive}、{app:usecomputer}。',
       '**手机智能体。** 它们操作手机上的应用：一类是自己执行任务的 Android 应用，另一类是让编程智能体在 iPhone 或 Android 手机上点按、输入和滚动的命令行工具。例子：{app:mika}、{app:phone-harness}。表中还列出其他手机应用，请逐个确认它们的平台。',
       '**回放与监视工具。** {app:openadapt} 只需录制一次浏览器或桌面任务，就能把它作为经过检查的程序回放，据其 README，同样的数据录入无需每一步都调用模型。{app:observer-ai} 创建监视你的屏幕、摄像头或麦克风的小型智能体；其页面列出的是通知、日志和自动化，没有说这些智能体会点击或输入。例子：{app:openadapt}、{app:observer-ai}。',
@@ -55,7 +55,7 @@ export const copy: GuideCopy = {
       '**macOS 和 Windows 上的权限与安装包。** 在 Mac 上，[Peekaboo 的 README](https://github.com/openclaw/peekaboo) 提到屏幕录制（Screen Recording）和辅助功能（Accessibility），[openSkydive 的网站](https://thinkflowlab.ai/openskydive)提到辅助功能和屏幕录制，[usecomputer 的网站](https://usecomputer.org)提到你的终端应用需要辅助功能权限。在 Windows 上，usecomputer 需要交互式桌面会话，并说桌面锁定时输入会被阻止；本指南查阅的开发者页面中，说明能在 Windows 上操作其他桌面应用的有 Cua、DeskDive、usecomputer、openSkydive、localdive 和 LumaBrowser，而 [Aiden 的网站](https://aiden.taracod.com)称它在 Windows 上的鼠标和键盘控制目前只是部分支持，其他许多 Windows 条目则通过浏览器、文件或终端工作。有些安装包没有签名：openSkydive 的网站说它的 macOS 和 Windows 安装包未签名，[CoWork OS 的 README](https://github.com/CoWork-OS/CoWork-OS) 说它的版本既未经公证也未做代码签名，所以系统会要你确认首次启动。',
       '**审批与停止键。** 各开发者在不同的步骤前询问。[Nanobrowser 的权限文档](https://nanobrowser.ai/docs/permissions)说它默认的 Ask 模式会在提交、发送、删除或上传前询问，并可能漏掉只有图标的按钮、点一下就保存的开关和拖放操作；CoWork OS 列出四种访问配置，默认是“Ask for approval”；localdive 在发送、付款、删除或向终端输入前询问；[Cua 的权限指南](https://cua.ai/docs/cua-driver/guides/permissions)说它默认的 standard 模式无需询问就执行输入；Mika 的 README 说无需询问就执行任务的自主模式是默认设置。停止方式也各不相同：DeskDive 和 [Vegaflow 的网站](https://vegaflow.dev)提到按两次 Esc，openSkydive 提到按两次 Esc 停止、按 ⌘P 暂停，[LumaBrowser 的网站](https://lumabyte.com)提到用 Ctrl+Alt+Shift+空格暂停，Browser MCP 则在扩展弹窗里有停止按钮。',
       '**隔离，以及模型在哪里运行。** “运行方式”一列显示本地或混合，这里大多数应用是混合：智能体软件运行在你的设备上，而模型可以是托管的。隔离由开发者决定：Cua 的 README 列出本地虚拟机和容器等沙盒，[Apache Maka 的网站](https://maka.apache.org/en/)说智能体命令可以在操作系统沙盒中运行，[Browser Use 的 README](https://github.com/browser-use/browser-use) 说它的域名限制是为对齐良好的模型准备的防护，不是沙盒，并建议在容器或虚拟机中运行不受信任的任务。页面上的文字可能引导智能体：Nanobrowser 的权限文档警告说，页面可能诱使智能体打开一个把你的数据带到别处的地址，Cua 的权限指南说它的不受限模式对提示词注入没有保护。',
-      '**平台、价格、许可证和最近更新。** 表中出现 Mac、Windows、Linux、iPhone、Android 和 Web，有些应用只在一种系统上运行：Peekaboo 需要 macOS 15 或更高版本，Vegaflow 需要 Apple 芯片上的 macOS 26，Mika 在 Android 上运行。每个应用都标有免费或免费增值，以及 MIT、Apache-2.0、AGPL-3.0、GPL-3.0 或闭源等许可证标签，智能体所调用的模型可能有自己的许可证或费用。目录会对三个多月没有更新的应用显示警告；日期只说明项目有变动，不说明它好不好用。',
+      '**平台、价格、许可证和最近更新。** 表中出现 Mac、Windows、Linux、iPhone、Android 和 Web，有些应用只在一种系统上运行：Peekaboo 需要 macOS 15 或更高版本，Vegaflow 需要 Apple 芯片上的 macOS 26，Mika 在 Android 上运行。每个应用都标有免费、免费增值或付费，以及 MIT、Apache-2.0、AGPL-3.0、GPL-3.0 或闭源等许可证标签，智能体所调用的模型可能有自己的许可证或费用。目录会对三个多月没有更新的应用显示警告；日期只说明项目有变动，不说明它好不好用。',
     ],
   },
   table: {
@@ -65,7 +65,7 @@ export const copy: GuideCopy = {
   read: {
     title: '如何阅读这张表',
     items: [
-      '**价格：** 免费或免费增值。免费增值表示有带限制的免费档，或有托管云等付费附加功能；限制内容见点评。',
+      '**价格：** 免费、免费增值或付费。免费增值表示有带限制的免费档，或有托管云等付费附加功能；限制内容见点评。',
       '**许可证：** 应用本身的许可证标签，例如 MIT、Apache-2.0、AGPL-3.0 或 Closed source。带条件的标签可能限制你使用代码的方式，过长的标签会用省略号缩短，智能体所调用的模型有各自的许可证，完整条款请打开点评。',
       '**平台：** 应用列出的支持系统，如 macOS、Windows、Linux、iOS、Android、Web 或 Self-hosted。它说明应用在哪里运行，而不是它能控制什么：Windows 条目可能只是一个无法操作其他桌面应用的浏览器扩展。',
       '**运行方式：** 本地表示模型在你自己的设备上运行。混合表示部分环节可以使用云服务或托管模型；点评会说明是哪些环节，以及能否关闭。',
@@ -101,7 +101,7 @@ export const copy: GuideCopy = {
       { q: '让智能体在我的电脑上点击和输入安全吗？', a: '这取决于应用、你授予的权限和它的审批设置，没有哪个应用能消除风险：智能体可以在它看得到的账户和应用里操作，它读到的页面或文件也可能试图引导它。[Nanobrowser 的隐私页面](https://nanobrowser.ai/docs/privacy)建议使用不含敏感数据和登录信息的单独 Chrome 配置文件，并把银行、邮箱等重要网站设为 Ask 或 Block。先从不会造成金钱或数据损失的任务开始，保持审批步骤开启，并备份无法替代的内容；这些是一般性的预防措施，不是保证，PromptQuorum 也没有核实这些智能体实际如何运行。' },
       { q: '这些智能体中，哪些能配合 Ollama 或其他本地模型使用？', a: '许多都声称可以，但请查看开发者页面。[Nanobrowser 的 README](https://github.com/nanobrowser/nanobrowser) 提到 Ollama 和 LM Studio，并要求模型支持工具调用，[Browser Use 的 README](https://github.com/browser-use/browser-use) 给出了通过自定义端点使用 Ollama 的示例，[Peekaboo 的提供方文档](https://github.com/openclaw/peekaboo/blob/main/docs/providers.md)列出 Ollama 和 LM Studio，但说新生成的配置会选择托管模型，openSkydive 的模型必须接受图像并能调用工具。[WebBrain 的网站](https://webbrain.one)说它的默认提供方是自家的托管服务，所以本地提供方需要你自己选择。' },
       { q: '这些智能体中，哪些能在 Windows、Linux、Mac 或手机上运行？', a: '“平台”一列会逐个应用回答。Peekaboo 和 Vegaflow 只支持 macOS，Cua、DeskDive、usecomputer、openSkydive 和 localdive 列出 Mac、Windows 和 Linux，Mika 在 Android 上运行，[Phone Harness 的网站](https://phone-harness.com)说它通过 iPhone Mirroring 连接 iPhone，通过 adb 连接 Android 手机。许多浏览器工具只要 Chrome、Edge 或 Firefox 能运行就能用，所以 Windows 条目并不代表该智能体能操作其他桌面应用。' },
-      { q: '我该选哪一款电脑操控智能体？', a: '本指南比较的是类型，没有排名。想看附带理由的八项推荐，请看[本地AI电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)，或针对某个系统的榜单：[Mac](/power-local-llm/best-local-computer-use-agents-for-mac)。' },
+      { q: '我该选哪一款电脑操控智能体？', a: '本指南比较的是类型，没有排名。想看附带理由的九项推荐，请看[本地AI电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)，或针对某个系统的榜单：[Mac](/power-local-llm/best-local-computer-use-agents-for-mac)。' },
     ],
   },
   sources: {
@@ -119,7 +119,7 @@ export const copy: GuideCopy = {
   related: {
     title: '相关阅读',
     items: [
-      '[本地AI电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)：附带理由的八项推荐榜单；本指南比较的是类型，没有推荐。',
+      '[本地AI电脑与浏览器智能体榜单](/power-local-llm/best-local-computer-use-agents)：附带理由的九项推荐榜单；本指南比较的是类型，没有推荐。',
       '[Mac 上的本地AI电脑操控智能体榜单](/power-local-llm/best-local-computer-use-agents-for-mac)：针对能在 Mac 应用中查看、点击和输入的智能体的独立榜单，有自己的推荐。',
       '[本地AI智能体对比](/power-local-llm/local-ai-agents-compared)：对所有类型的本地AI智能体的对比，其中浏览器、手机和屏幕智能体合为一类；本指南是对这一类的详细概览。',
       '[本地 MCP 服务器对比](/power-local-llm/local-mcp-servers-compared)：对 MCP 服务器的同类对比，这里的多款浏览器和屏幕工具也提供 MCP。',
