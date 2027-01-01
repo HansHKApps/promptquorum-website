@@ -416,6 +416,7 @@ https://www.promptquorum.com/power-local-llm/best-local-ai-workflow-builders-ope
 https://www.promptquorum.com/power-local-llm/best-local-ai-writing-apps
 https://www.promptquorum.com/power-local-llm/best-local-ai-writing-apps-for-mac
 https://www.promptquorum.com/power-local-llm/best-local-ai-writing-apps-for-windows
+https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps
 https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-android
 https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-mac
 https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-windows
@@ -445,6 +446,7 @@ https://www.promptquorum.com/power-local-llm/best-local-ocr-apps-for-windows
 https://www.promptquorum.com/power-local-llm/best-local-photo-editing-upscaling-apps
 https://www.promptquorum.com/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac
 https://www.promptquorum.com/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows
+https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks
 https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks-for-linux
 https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks-for-mac
 https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks-for-windows
