@@ -4,7 +4,7 @@
 // Community-maintained legacy project of Qodo (donated by Qodo; README says a foundation donation is in progress). NOT the commercial Qodo product and not Qodo's free tier.
 // hybrid: the default model in configuration.toml is an OpenAI cloud model; Ollama and vLLM are documented options via LiteLLM.
 // HQ flag: unset (community project; no privacy policy or imprint page names a country).
-// Last upstream update 2026-12-19 (last push to main; latest release v0.51.0 on 2026-11-30). Stale warning OFF.
+// Last upstream update 2026-12-30 (last commit on main, re-read 2027-01-01; latest release v0.51.0 on 2026-11-30). Stale warning OFF.
 // Platforms: the docs name no desktop OS list; only Linux (GitHub Action on ubuntu, Docker) and self-hosted servers are listed here.
 // Comparison: 'code-review' has no comparison segment yet, so no `compare` block.
 
@@ -51,6 +51,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { ollama: true, dockerDeploy: true, prReview: true, localDiffReview: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-21',
-  lastUpstreamUpdate: '2026-12-19', // GitHub API pushed_at 2026-12-19T20:57Z; latest release v0.51.0 2026-11-30
+  lastUpstreamUpdate: '2026-12-30', // GitHub API pushed_at 2026-12-19T20:57Z; latest release v0.51.0 2026-11-30
   lastUpstreamUpdateSource: 'https://github.com/The-PR-Agent/pr-agent/commits/main (last push 2026-12-19; latest release v0.51.0, 2026-11-30)',
 }

@@ -7,20 +7,19 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-en.webp",
-    "title": "OpenChatCut Review: AI Video Editor With a Chat Agent",
-    "seoTitle": "OpenChatCut Review: Open-Source AI Video Editor App",
+    "title": "OpenChatCut Review: Free AI Video Editor, Local Whisper",
+    "seoTitle": "OpenChatCut Review: Free AI Video Editor, Local Whisper",
     "intro": "OpenChatCut is an AI video editor with a chat agent and a multitrack timeline, offered as a free open-source edition and a paid Pro edition. This review covers the differences, local AI, prices and privacy.",
-    "metaDescription": "OpenChatCut is an AGPL AI video editor where an agent edits a real timeline; paid Pro adds local models. Editions, prices and privacy explained.",
-    "twitterDescription": "OpenChatCut review: AI video editor with an agent on a real timeline. Free AGPL edition, paid Pro with local models. Sources checked, not tested.",
-    "audience": "Video creators and developers who want an AI agent to edit a real timeline and accept cloud models in the free edition or a paid Pro edition for local models.",
+    "metaDescription": "OpenChatCut Review: the free AGPL editor transcribes with local Whisper by default, and an AI agent edits a real timeline. Setup, Pro price and privacy.",
+    "twitterDescription": "OpenChatCut review: free AGPL video editor with local Whisper transcription by default and an agent that edits a real timeline. Pro adds offline models.",
+    "audience": "Video creators and developers who want an AI agent to edit a real timeline, with local Whisper transcription available in the free open-source edition.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -34,15 +33,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut is an AI video editor in which a chat agent edits a real multitrack timeline, offered as a free AGPL open-source edition and a separate paid Pro edition.** According to the project, local AI models are a Pro feature, while the open-source edition uses cloud models through your own API keys. This review rests on the repository, the website and the docs, not on hands-on testing.",
+    "leadAnswerBlock": "**OpenChatCut’s free open-source edition transcribes your footage with local Whisper by default, and an AI agent edits a real multitrack timeline you can still change by hand.** According to the README, edits from Claude Code or Codex arrive as a draft that you approve in the editor in the default manual mode. A separate paid Pro edition adds 22 offline models.",
     "quickAnswerTop": {
       "en": {
         "question": "Does OpenChatCut run locally?",
-        "answer": "Partly, and it depends on the edition. Projects and media are stored locally by default in both. The open-source edition sends AI requests to the model provider you configure, while Pro adds 22 downloadable offline models, according to the project's docs.",
+        "answer": "Yes for projects and transcription: media is stored locally by default, and new installs of the open-source 0.2.18 release transcribe with local Whisper. The agent’s language model is the provider you configure, while Pro adds 22 downloadable offline models, according to the project.",
         "bullets": [
           "Open source: AGPL-3.0-or-later, free. Pro: proprietary, 7-day trial.",
           "Pro prices on 22 December 2026: $199 once, $99 a year or $9.9 a month.",
-          "Open-source 0.2.18 (13 December 2026); Pro 6.2.0 (21 December 2026)."
+          "Open-source 0.2.18 (13 December 2026); Pro 6.5.1 (30 December 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -65,8 +64,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "How to Set Up OpenChatCut",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Open Source vs Pro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -109,11 +124,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "There are two editions: a free AGPL open-source edition (0.2.18) and a proprietary paid Pro edition (6.2.0).",
-          "Local AI models are a Pro feature; the open-source edition uses cloud models through your own keys.",
+          "There are two editions: a free AGPL open-source edition (0.2.18) and a proprietary paid Pro edition (6.5.1).",
+          "Free open-source edition: new installs transcribe with local Whisper by default (0.2.18 release notes). Pro adds 22 offline models.",
           "Pro costs $199 once, $99 a year or $9.9 a month after a 7-day trial, plus separate model fees.",
           "The privacy policy covers the website; AI requests go to the provider you select and may include media.",
           "The project says it is not affiliated with ChatCut, Inc."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested OpenChatCut. This review rests on the repository, release notes, website and docs."
+          }
         ]
       },
       "getIt": {
@@ -148,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[How the editions differ](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "Open-source release 0.2.18 lists DMG installers for Apple Silicon and Intel Macs, an x64 Windows installer and an x64 Linux AppImage; the README says the macOS packages are not yet signed or notarized. Pro 6.2.0 is offered for macOS and Windows only; the download page says the macOS installers are notarized and the Windows installer is not code-signed. The Pro trial starts on the first online launch, and Pro is unlocked by signing in with an OpenChatCut account."
+        "note": "Open-source release 0.2.18 lists DMG installers for Apple Silicon and Intel Macs, an x64 Windows installer and an x64 Linux AppImage; the README says the macOS packages are not yet signed or notarized. Pro 6.5.1 is offered for macOS and Windows only; the download page says the macOS installers are notarized and the Windows installer is not code-signed. The Pro trial starts on the first online launch, and Pro is unlocked by signing in with an OpenChatCut account."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -160,11 +181,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "OpenChatCut": "0.2.18 open source (13 December 2026); Pro 6.2.0 (21 December 2026)"
+            "OpenChatCut": "0.2.18 open source (13 December 2026); Pro 6.5.1 (30 December 2026)"
           },
           {
             "Attribute": "Last updated",
-            "OpenChatCut": "21 December 2026 (latest repository commits; Pro 6.2.0 the same day)"
+            "OpenChatCut": "30 December 2026 (latest repository commits; Pro 6.5.1 the same day)"
           },
           {
             "Attribute": "Licence",
@@ -176,7 +197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "AI",
-            "OpenChatCut": "Cloud models via your own keys; Pro adds 22 local models"
+            "OpenChatCut": "Local Whisper transcription; agent via your provider; Pro: 22 models"
           },
           {
             "Attribute": "Price",
@@ -197,11 +218,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The README says the project is independent and not affiliated with the commercial ChatCut product. It describes itself as under active development with a changing project format."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up OpenChatCut",
+        "content": [
+          "**The shortest route for the open-source edition, following the README.**"
+        ],
+        "numberedItems": [
+          "Download the installer for your system from [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18).",
+          "On macOS, approve the app on first launch, because the open-source packages are not yet signed.",
+          "Add the API key of your model provider in Settings, or sign in with a ChatGPT subscription through the official Codex CLI.",
+          "Import footage and let it transcribe; new installs use local Whisper.",
+          "Optional: connect Claude Code with claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp.",
+          "Describe the edit in chat, then review the change in the editor."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": [
+          "**The project publishes no minimum RAM, CPU or GPU; these are the stated conditions.**"
+        ],
+        "items": [
+          "**Installers (0.2.18):** about 570 to 750 MB, depending on the system.",
+          "**From source:** Node.js 24.x, or Docker Compose 2.24 or newer.",
+          "**Export:** VideoToolbox on macOS and NVENC on compatible Windows systems, with software fallback.",
+          "**Docker:** renders on the CPU only."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "Open Source vs Pro: What Runs Where",
         "content": [
-          "**The two editions are separate software, and local AI models exist only in Pro.** The table follows the project's own edition comparison."
+          "**Both editions can transcribe on your computer; the package of 22 offline models belongs to Pro.** The [0.2.18 release notes](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) say new installations default to local Whisper transcription; the project’s edition comparison page still lists cloud transcription for the open-source edition."
         ],
         "columns": [
           "Item",
@@ -221,12 +270,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Local AI models",
-            "Open source": "None",
+            "Open source": "Local Whisper transcription",
             "Pro": "22 offline models after download"
           },
           {
             "Item": "Transcription",
-            "Open source": "Cloud transcription",
+            "Open source": "Local Whisper by default (new installs)",
             "Pro": "Local FunASR, SenseVoice or Whisper"
           },
           {
@@ -246,11 +295,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Proofread a cut:** ask the agent to check a title for typos and review font size and music volume, then approve each change.",
+          "**Find highlights:** transcribe a podcast, then ask for three highlights about one topic.",
+          "**Drive it from Codex or Claude Code:** the external agent works in a draft session and you approve it in the editor before it counts."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Opening the editor over plain HTTP from another device.** The README says to use localhost, 127.0.0.1 or HTTPS.",
+          "**Agent cannot read a local folder in a browser session.** Set AGENT_IMPORT_ROOTS and restart.",
+          "**Expecting Codex or Claude Code backends inside Docker.** The README says the container does not include them.",
+          "**Running an old build with local Whisper errors.** Users reported them on earlier releases ([issue #120](https://github.com/0xsline/OpenChatCut/issues/120)); the maintainer shipped fixes in later releases, so update first."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The privacy policy covers the website and accounts; where AI requests go depends on the provider you pick.** PromptQuorum did not run the app or inspect its traffic."
+          "**The privacy policy covers the website and accounts; where AI requests go depends on the provider you pick.**"
         ],
         "items": [
           "Projects and media are stored locally by default (in ~/.openchatcut for the open-source edition), according to the README and the about page.",
@@ -301,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does OpenChatCut work offline?",
-            "a": "The project says core timeline editing and local projects do not depend on cloud services, and that Pro can run 22 downloaded models offline. The open-source edition needs a model provider for the agent and for transcription. PromptQuorum did not test offline use."
+            "a": "The project says core timeline editing and local projects do not depend on cloud services. New installs of the open-source 0.2.18 release transcribe with local Whisper, and Pro can run 22 downloaded models offline. The agent still needs the model provider you configure."
           },
           {
             "q": "Is OpenChatCut the same as ChatCut?",
@@ -313,8 +381,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "OpenChatCut fits people who want an AI agent working on an editable multitrack timeline and who accept cloud models in the free edition, or pay for Pro to get local models.",
-          "The reservations: local AI is Pro-only, Pro is proprietary and needs an account, the policy names no company or country, and the project describes itself as still evolving. It was not hands-on tested."
+          "OpenChatCut is a good pick if you want a free editor that transcribes on your own computer and lets an AI agent work on a timeline you can still edit.",
+          "Check before you commit: the agent’s language model comes from your provider, Pro is proprietary and needs an account, the policy names no company or country, and the project says it is still evolving."
         ]
       },
       "sources": {
@@ -322,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub README](https://github.com/0xsline/OpenChatCut) — features, install options and licence.",
-          "[Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — version 0.2.18 and installers.",
+          "[Release 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — version, installers and local Whisper default.",
           "[OpenChatCut website](https://openchatcut.com) — overview and download page.",
           "[Pricing](https://openchatcut.com/pricing) — Pro plans and the trial.",
           "[Edition comparison](https://openchatcut.com/docs/editions) — open source versus Pro.",
@@ -337,22 +405,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://openchatcut.com",
+    "nugget": {
+      "angle": "free AI video editor with local Whisper",
+      "fact": "The 0.2.18 release notes say new installations default to local Whisper transcription; the project is AGPL-3.0 and an agent edits a real multitrack timeline.",
+      "sourceUrl": "https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-de.webp",
-    "title": "OpenChatCut im Test: KI-Videoeditor mit Chat-Agent",
-    "seoTitle": "OpenChatCut im Test: quelloffener KI-Videoeditor",
+    "title": "OpenChatCut Review: gratis KI-Editor mit lokalem Whisper",
+    "seoTitle": "OpenChatCut Review: gratis KI-Editor mit lokalem Whisper",
     "intro": "OpenChatCut ist ein KI-Videoeditor mit Chat-Agent und Mehrspur-Timeline, angeboten als kostenlose Open-Source-Edition und als kostenpflichtige Pro-Edition. Der Test behandelt Unterschiede, lokale KI, Preise und Datenschutz.",
-    "metaDescription": "OpenChatCut ist ein KI-Videoeditor (AGPL), in dem ein Agent eine echte Timeline schneidet; Pro bringt lokale Modelle. Editionen, Preise, Datenschutz.",
-    "twitterDescription": "OpenChatCut im Test: KI-Videoeditor mit Agent auf echter Timeline. Kostenlose AGPL-Edition, Pro mit lokalen Modellen. Quellen geprüft, nicht getestet.",
-    "audience": "Videoschaffende und Entwickler, die einen KI-Agenten auf einer echten Timeline schneiden lassen wollen und in der kostenlosen Edition Cloud-Modelle akzeptieren oder für lokale Modelle die Pro-Edition bezahlen.",
+    "metaDescription": "OpenChatCut Review: Die freie AGPL-Version transkribiert standardmäßig mit lokalem Whisper, ein KI-Agent schneidet auf echter Timeline. Setup und Preise.",
+    "twitterDescription": "OpenChatCut Review: freier AGPL-Videoeditor mit lokaler Whisper-Transkription als Standard und Agent auf echter Timeline. Pro bringt Offline-Modelle.",
+    "audience": "Videoschaffende und Entwickler, die einen KI-Agenten auf einer echten Timeline schneiden lassen wollen, mit lokaler Whisper-Transkription in der kostenlosen Open-Source-Edition.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -366,15 +440,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut ist ein KI-Videoeditor, in dem ein Chat-Agent eine echte Mehrspur-Timeline bearbeitet; es gibt eine kostenlose AGPL-Open-Source-Edition und eine getrennte, kostenpflichtige Pro-Edition.** Laut Projekt sind lokale KI-Modelle ein Pro-Feature, während die Open-Source-Edition Cloud-Modelle über Ihre eigenen API-Schlüssel nutzt. Der Test stützt sich auf Repository, Website und Dokumentation, nicht auf eigene Tests.",
+    "leadAnswerBlock": "**Die kostenlose Open-Source-Version von OpenChatCut transkribiert Ihr Material standardmäßig mit lokalem Whisper, und ein KI-Agent schneidet auf einer echten Mehrspur-Timeline, die Sie weiter von Hand ändern können.** Laut README kommen Änderungen von Claude Code oder Codex im voreingestellten manuellen Modus als Entwurf an, den Sie im Editor freigeben. Eine separate Bezahlversion Pro bringt 22 Offline-Modelle mit.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft OpenChatCut lokal?",
-        "answer": "Zum Teil, und es hängt von der Edition ab. Projekte und Medien liegen in beiden standardmäßig lokal. Die Open-Source-Edition schickt KI-Anfragen an den von Ihnen eingerichteten Modellanbieter, Pro bringt laut Dokumentation 22 ladbare Offline-Modelle mit.",
+        "answer": "Bei Projekten und Transkription ja: Medien werden standardmäßig lokal gespeichert, und Neuinstallationen der Open-Source-Version 0.2.18 transkribieren mit lokalem Whisper. Das Sprachmodell des Agenten kommt vom Anbieter, den Sie einrichten; Pro bringt laut Projekt 22 herunterladbare Offline-Modelle.",
         "bullets": [
           "Open Source: AGPL-3.0-or-later, kostenlos. Pro: proprietär, 7 Tage Testphase.",
           "Pro-Preise am 22. Dezember 2026: 199 $ einmalig, 99 $ pro Jahr oder 9,90 $ pro Monat.",
-          "Open Source 0.2.18 (13. Dezember 2026); Pro 6.2.0 (21. Dezember 2026)."
+          "Open Source 0.2.18 (13. Dezember 2026); Pro 6.5.1 (30. Dezember 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -397,8 +471,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "OpenChatCut einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Open Source und Pro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -441,11 +531,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Es gibt zwei Editionen: eine kostenlose AGPL-Open-Source-Edition (0.2.18) und eine proprietäre, kostenpflichtige Pro-Edition (6.2.0).",
-          "Lokale KI-Modelle sind ein Pro-Feature; die Open-Source-Edition nutzt Cloud-Modelle über Ihre eigenen Schlüssel.",
+          "Es gibt zwei Editionen: die kostenlose Open-Source-Version unter AGPL (0.2.18) und die proprietäre Bezahlversion Pro (6.5.1).",
+          "Kostenlose Open-Source-Version: Neuinstallationen transkribieren standardmäßig mit lokalem Whisper (Release-Notes 0.2.18). Pro ergänzt 22 Offline-Modelle.",
           "Pro kostet nach 7 Tagen Test 199 $ einmalig, 99 $ pro Jahr oder 9,90 $ pro Monat, dazu kommen Modellkosten.",
           "Die Datenschutzerklärung betrifft die Website; KI-Anfragen gehen an den gewählten Anbieter und können Medien enthalten.",
           "Das Projekt gibt an, nicht mit ChatCut, Inc. verbunden zu sein."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat OpenChatCut nicht selbst getestet. Diese Einschätzung beruht auf Repository, Release-Notes, Website und Dokumentation."
+          }
         ]
       },
       "getIt": {
@@ -480,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[So unterscheiden sich die Editionen](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "Die Open-Source-Version 0.2.18 enthält DMG-Installer für Apple-Silicon- und Intel-Macs, einen x64-Windows-Installer und ein x64-Linux-AppImage; laut README sind die macOS-Pakete noch nicht signiert oder notarisiert. Pro 6.2.0 gibt es nur für macOS und Windows; die Download-Seite nennt die macOS-Installer notarisiert und den Windows-Installer nicht codesigniert. Die Pro-Testphase beginnt beim ersten Online-Start, freigeschaltet wird Pro durch Anmeldung mit einem OpenChatCut-Konto."
+        "note": "Die Open-Source-Version 0.2.18 enthält DMG-Installer für Apple-Silicon- und Intel-Macs, einen x64-Windows-Installer und ein x64-Linux-AppImage; laut README sind die macOS-Pakete noch nicht signiert oder notarisiert. Pro 6.5.1 gibt es nur für macOS und Windows; die Download-Seite nennt die macOS-Installer notarisiert und den Windows-Installer nicht codesigniert. Die Pro-Testphase beginnt beim ersten Online-Start, freigeschaltet wird Pro durch Anmeldung mit einem OpenChatCut-Konto."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -492,11 +588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "OpenChatCut": "0.2.18 Open Source (13. Dezember 2026); Pro 6.2.0 (21. Dezember 2026)"
+            "OpenChatCut": "0.2.18 Open Source (13. Dezember 2026); Pro 6.5.1 (30. Dezember 2026)"
           },
           {
             "Merkmal": "Letztes Update",
-            "OpenChatCut": "21. Dezember 2026 (jüngste Repository-Commits; Pro 6.2.0 am selben Tag)"
+            "OpenChatCut": "30. Dezember 2026 (letzte Commits im Repository; Pro 6.5.1 am selben Tag)"
           },
           {
             "Merkmal": "Lizenz",
@@ -508,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "KI",
-            "OpenChatCut": "Cloud-Modelle über eigene Schlüssel; Pro bringt 22 lokale Modelle"
+            "OpenChatCut": "Lokale Whisper-Transkription; Agent über Ihren Anbieter; Pro: 22"
           },
           {
             "Merkmal": "Preis",
@@ -529,11 +625,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die README nennt das Projekt unabhängig und nicht mit dem kommerziellen Produkt ChatCut verbunden. Es beschreibt sich als in aktiver Entwicklung mit sich änderndem Projektformat."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "OpenChatCut einrichten",
+        "content": [
+          "**Der kürzeste Weg für die Open-Source-Version nach dem README.**"
+        ],
+        "numberedItems": [
+          "Laden Sie den Installer für Ihr System von [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) herunter.",
+          "Bestätigen Sie unter macOS den ersten Start, denn die Open-Source-Pakete sind noch nicht signiert.",
+          "Tragen Sie in den Einstellungen den API-Schlüssel Ihres Modellanbieters ein oder melden Sie sich über die offizielle Codex CLI mit einem ChatGPT-Abo an.",
+          "Importieren Sie Material und lassen Sie es transkribieren; Neuinstallationen nutzen lokales Whisper.",
+          "Optional: Verbinden Sie Claude Code mit claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp.",
+          "Beschreiben Sie den Schnitt im Chat und prüfen Sie die Änderung im Editor."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": [
+          "**Das Projekt nennt kein Minimum an RAM, CPU oder GPU; das sind die genannten Bedingungen.**"
+        ],
+        "items": [
+          "**Installer (0.2.18):** je nach System etwa 570 bis 750 MB.",
+          "**Aus dem Quellcode:** Node.js 24.x oder Docker Compose ab 2.24.",
+          "**Export:** VideoToolbox unter macOS und NVENC auf passenden Windows-Systemen, sonst Software-Encoding.",
+          "**Docker:** rendert nur auf der CPU."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "Open Source und Pro: Was läuft wo",
         "content": [
-          "**Die beiden Editionen sind getrennte Software, und lokale KI-Modelle gibt es nur in Pro.** Die Tabelle folgt dem Editionsvergleich des Projekts."
+          "**Beide Editionen können auf Ihrem Rechner transkribieren; das Paket mit 22 Offline-Modellen gehört zu Pro.** Die [Release-Notes zu 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) nennen lokales Whisper als Standard für Neuinstallationen; die Editionsvergleichsseite des Projekts führt für die Open-Source-Version noch Cloud-Transkription auf."
         ],
         "columns": [
           "Punkt",
@@ -553,12 +677,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Lokale KI-Modelle",
-            "Open Source": "Keine",
+            "Open Source": "Lokale Whisper-Transkription",
             "Pro": "22 Offline-Modelle nach dem Download"
           },
           {
             "Punkt": "Transkription",
-            "Open Source": "Cloud-Transkription",
+            "Open Source": "Lokales Whisper als Standard (Neuinstallation)",
             "Pro": "Lokal mit FunASR, SenseVoice oder Whisper"
           },
           {
@@ -578,11 +702,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Schnitt Korrektur lesen:** Lassen Sie den Agenten einen Titel auf Tippfehler sowie Schriftgröße und Musiklautstärke prüfen und geben Sie jede Änderung frei.",
+          "**Highlights finden:** Transkribieren Sie einen Podcast und fragen Sie nach drei Highlights zu einem Thema.",
+          "**Steuerung aus Codex oder Claude Code:** Der externe Agent arbeitet in einer Entwurfssitzung, die Sie im Editor freigeben."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Den Editor von einem anderen Gerät über einfaches HTTP öffnen.** Laut README brauchen Sie localhost, 127.0.0.1 oder HTTPS.",
+          "**Der Agent liest im Browser keinen lokalen Ordner.** Setzen Sie AGENT_IMPORT_ROOTS und starten Sie neu.",
+          "**Codex- oder Claude-Code-Backends in Docker erwarten.** Laut README enthält der Container sie nicht.",
+          "**Mit alter Version lokale Whisper-Fehler behalten.** Nutzer meldeten sie bei früheren Versionen ([Issue #120](https://github.com/0xsline/OpenChatCut/issues/120)); der Maintainer hat spätere Versionen korrigiert, also zuerst aktualisieren."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Die Datenschutzerklärung betrifft die Website und Konten; wohin KI-Anfragen gehen, hängt vom gewählten Anbieter ab.** PromptQuorum hat die App nicht ausgeführt und ihren Datenverkehr nicht geprüft."
+          "**Die Datenschutzerklärung deckt Website und Konten ab; wohin KI-Anfragen gehen, hängt vom gewählten Anbieter ab.**"
         ],
         "items": [
           "Projekte und Medien liegen laut README und About-Seite standardmäßig lokal (bei der Open-Source-Edition in ~/.openchatcut).",
@@ -633,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Funktioniert OpenChatCut offline?",
-            "a": "Laut Projekt hängen der Kernschnitt und lokale Projekte nicht von Cloud-Diensten ab, und Pro kann 22 geladene Modelle offline ausführen. Die Open-Source-Edition braucht für Agent und Transkription einen Modellanbieter. PromptQuorum hat den Offline-Betrieb nicht getestet."
+            "a": "Laut Projekt hängen Timeline-Schnitt und lokale Projekte nicht von Cloud-Diensten ab. Neuinstallationen der Open-Source-Version 0.2.18 transkribieren mit lokalem Whisper, und Pro kann 22 heruntergeladene Modelle offline ausführen. Der Agent braucht weiterhin den eingerichteten Modellanbieter."
           },
           {
             "q": "Ist OpenChatCut dasselbe wie ChatCut?",
@@ -645,8 +788,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "OpenChatCut passt zu Menschen, die einen KI-Agenten auf einer bearbeitbaren Mehrspur-Timeline wollen und in der kostenlosen Edition Cloud-Modelle akzeptieren oder für lokale Modelle Pro bezahlen.",
-          "Die Vorbehalte: lokale KI nur in Pro, Pro ist proprietär und braucht ein Konto, die Erklärung nennt weder Firma noch Land, und das Projekt beschreibt sich als noch in Entwicklung. Nicht selbst getestet."
+          "OpenChatCut passt, wenn Sie einen kostenlosen Editor wollen, der auf Ihrem Rechner transkribiert und einen KI-Agenten auf einer weiter bearbeitbaren Timeline arbeiten lässt.",
+          "Vorher prüfen: Das Sprachmodell des Agenten kommt von Ihrem Anbieter, Pro ist proprietär und verlangt ein Konto, die Richtlinie nennt weder Firma noch Land, und das Projekt bezeichnet sich als noch in Entwicklung."
         ]
       },
       "sources": {
@@ -654,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[GitHub-README](https://github.com/0xsline/OpenChatCut) — Funktionen, Installation und Lizenz.",
-          "[Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — Version 0.2.18 und Installer.",
+          "[Release 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — Version, Installer und lokales Whisper als Standard.",
           "[OpenChatCut-Website](https://openchatcut.com) — Überblick und Download-Seite.",
           "[Preise](https://openchatcut.com/pricing) — Pro-Tarife und Testphase.",
           "[Editionsvergleich](https://openchatcut.com/docs/editions) — Open Source gegen Pro.",
@@ -671,20 +814,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-es.webp",
-    "title": "Reseña de OpenChatCut: editor de vídeo con IA y agente de chat",
-    "seoTitle": "Reseña de OpenChatCut: editor de vídeo con IA abierto",
+    "title": "OpenChatCut Review: editor IA gratis, Whisper local",
+    "seoTitle": "OpenChatCut Review: editor IA gratis, Whisper local",
     "intro": "OpenChatCut es un editor de vídeo con IA, agente de chat y línea de tiempo multipista, con una edición gratuita de código abierto y una edición Pro de pago. La reseña cubre diferencias, IA local, precios y privacidad.",
-    "metaDescription": "OpenChatCut es un editor de vídeo con IA (AGPL) donde un agente edita una línea de tiempo real; Pro añade modelos locales. Ediciones, precios y privacidad.",
-    "twitterDescription": "Reseña de OpenChatCut: editor de vídeo con IA y agente sobre una línea de tiempo real. Edición AGPL gratuita, Pro con modelos locales. Sin pruebas propias.",
-    "audience": "Creadores de vídeo y desarrolladores que quieren que un agente de IA edite una línea de tiempo real y aceptan modelos en la nube en la edición gratuita o pagar Pro para tener modelos locales.",
+    "metaDescription": "OpenChatCut Review: la edición AGPL gratis transcribe con Whisper local por defecto y un agente IA edita una línea de tiempo real. Instalación y precio.",
+    "twitterDescription": "OpenChatCut Review: editor AGPL gratis, transcripción local con Whisper por defecto y un agente que edita una línea de tiempo real. Pro añade modelos.",
+    "audience": "Creadores de vídeo y desarrolladores que quieren que un agente de IA edite una línea de tiempo real, con transcripción local con Whisper disponible en la edición gratuita de código abierto.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -698,15 +840,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut es un editor de vídeo con IA en el que un agente de chat edita una línea de tiempo multipista real, con una edición gratuita de código abierto AGPL y una edición Pro de pago, aparte.** Según el proyecto, los modelos de IA locales son una función de Pro, mientras que la edición de código abierto usa modelos en la nube con tus propias claves de API. Esta reseña se basa en el repositorio, el sitio web y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**La edición de código abierto y gratuita de OpenChatCut transcribe tu material con Whisper local por defecto, y un agente de IA edita una línea de tiempo multipista real que puedes seguir cambiando a mano.** Según el README, los cambios de Claude Code o Codex llegan en el modo manual predeterminado como un borrador que apruebas en el editor. Una edición Pro de pago, aparte, añade 22 modelos sin conexión.",
     "quickAnswerTop": {
       "es": {
         "question": "¿OpenChatCut funciona en local?",
-        "answer": "En parte, y depende de la edición. Los proyectos y el material se guardan en local por defecto en ambas. La edición de código abierto envía las peticiones de IA al proveedor de modelos que configures, mientras que Pro añade 22 modelos sin conexión descargables, según la documentación del proyecto.",
+        "answer": "Sí en proyectos y transcripción: los archivos se guardan localmente por defecto y las instalaciones nuevas de la versión abierta 0.2.18 transcriben con Whisper local. El modelo de lenguaje del agente es el del proveedor que configures; según el proyecto, Pro añade 22 modelos descargables sin conexión.",
         "bullets": [
           "Código abierto: AGPL-3.0-or-later, gratis. Pro: propietario, prueba de 7 días.",
           "Precios de Pro el 22 de diciembre de 2026: 199 $ una vez, 99 $ al año o 9,90 $ al mes.",
-          "Código abierto 0.2.18 (13 de diciembre de 2026); Pro 6.2.0 (21 de diciembre de 2026)."
+          "Código abierto 0.2.18 (13 de diciembre de 2026); Pro 6.5.1 (30 de diciembre de 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -729,8 +871,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "Cómo instalar OpenChatCut",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Código abierto y Pro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -773,11 +931,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Hay dos ediciones: una edición gratuita de código abierto AGPL (0.2.18) y una edición Pro propietaria de pago (6.2.0).",
-          "Los modelos de IA locales son una función de Pro; la edición de código abierto usa modelos en la nube con tus propias claves.",
+          "Hay dos ediciones: la de código abierto, gratuita bajo AGPL (0.2.18), y la Pro, propietaria y de pago (6.5.1).",
+          "Edición abierta y gratuita: las instalaciones nuevas transcriben con Whisper local por defecto (notas de la versión 0.2.18). Pro añade 22 modelos sin conexión.",
           "Pro cuesta 199 $ una vez, 99 $ al año o 9,90 $ al mes tras 7 días de prueba, más las tarifas de los modelos.",
           "La política de privacidad cubre el sitio web; las peticiones de IA van al proveedor que elijas y pueden incluir material.",
           "El proyecto afirma no estar vinculado a ChatCut, Inc."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado OpenChatCut de forma práctica. Esta reseña se basa en el repositorio, las notas de versión, la web y la documentación."
+          }
         ]
       },
       "getIt": {
@@ -812,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Cómo se diferencian las ediciones](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "La versión de código abierto 0.2.18 incluye instaladores DMG para Mac con Apple Silicon e Intel, un instalador de Windows x64 y un AppImage de Linux x64; según el README, los paquetes de macOS aún no están firmados ni notarizados. Pro 6.2.0 solo se ofrece para macOS y Windows; la página de descarga dice que los instaladores de macOS están notarizados y el de Windows no está firmado. La prueba de Pro empieza en el primer inicio con conexión y Pro se desbloquea iniciando sesión con una cuenta de OpenChatCut."
+        "note": "La versión de código abierto 0.2.18 incluye instaladores DMG para Mac con Apple Silicon e Intel, un instalador de Windows x64 y un AppImage de Linux x64; según el README, los paquetes de macOS aún no están firmados ni notarizados. Pro 6.5.1 solo se ofrece para macOS y Windows; la página de descarga dice que los instaladores de macOS están notarizados y el de Windows no está firmado. La prueba de Pro empieza en el primer inicio con conexión y Pro se desbloquea iniciando sesión con una cuenta de OpenChatCut."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -824,11 +988,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "OpenChatCut": "0.2.18 código abierto (13 de diciembre de 2026); Pro 6.2.0 (21 de diciembre de 2026)"
+            "OpenChatCut": "0.2.18 código abierto (13 de diciembre de 2026); Pro 6.5.1 (30 de diciembre de 2026)"
           },
           {
             "Atributo": "Última actualización",
-            "OpenChatCut": "21 de diciembre de 2026 (últimos commits del repositorio; Pro 6.2.0 el mismo día)"
+            "OpenChatCut": "30 de diciembre de 2026 (últimos commits del repositorio; Pro 6.5.1 el mismo día)"
           },
           {
             "Atributo": "Licencia",
@@ -840,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "IA",
-            "OpenChatCut": "Modelos en la nube con tus claves; Pro añade 22 modelos locales"
+            "OpenChatCut": "Whisper local; agente con tu proveedor; Pro: 22 modelos"
           },
           {
             "Atributo": "Precio",
@@ -861,11 +1025,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El README dice que el proyecto es independiente y no está vinculado al producto comercial ChatCut. Se describe como en desarrollo activo, con un formato de proyecto que cambia."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar OpenChatCut",
+        "content": [
+          "**La ruta más corta para la edición abierta, según el README.**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de tu sistema desde [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18).",
+          "En macOS, autoriza la aplicación al abrirla por primera vez, porque los paquetes abiertos aún no están firmados.",
+          "Añade la clave API de tu proveedor de modelos en Ajustes, o inicia sesión con una suscripción de ChatGPT mediante la CLI oficial de Codex.",
+          "Importa tu material y deja que se transcriba; las instalaciones nuevas usan Whisper local.",
+          "Opcional: conecta Claude Code con claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp.",
+          "Describe la edición en el chat y revisa el cambio en el editor."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**El proyecto no publica un mínimo de RAM, CPU ni GPU; estas son las condiciones que indica.**"
+        ],
+        "items": [
+          "**Instaladores (0.2.18):** unos 570 a 750 MB según el sistema.",
+          "**Desde el código fuente:** Node.js 24.x, o Docker Compose 2.24 o posterior.",
+          "**Exportación:** VideoToolbox en macOS y NVENC en Windows compatibles, con alternativa por software.",
+          "**Docker:** renderiza solo con la CPU."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "Código abierto y Pro: qué se ejecuta dónde",
         "content": [
-          "**Las dos ediciones son software distinto, y los modelos de IA locales solo existen en Pro.** La tabla sigue la comparación de ediciones del propio proyecto."
+          "**Las dos ediciones pueden transcribir en tu equipo; el paquete de 22 modelos sin conexión es de Pro.** Las [notas de la versión 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) indican que las instalaciones nuevas usan Whisper local por defecto; la página comparativa de ediciones aún cita transcripción en la nube para la edición abierta."
         ],
         "columns": [
           "Aspecto",
@@ -885,12 +1077,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Aspecto": "Modelos de IA locales",
-            "Código abierto": "Ninguno",
+            "Código abierto": "Transcripción local con Whisper",
             "Pro": "22 modelos sin conexión tras la descarga"
           },
           {
             "Aspecto": "Transcripción",
-            "Código abierto": "Transcripción en la nube",
+            "Código abierto": "Whisper local por defecto (instalación nueva)",
             "Pro": "Local con FunASR, SenseVoice o Whisper"
           },
           {
@@ -910,11 +1102,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Revisar un montaje:** pide al agente que busque erratas en un título y revise tamaño de letra y volumen de la música, y aprueba cada cambio.",
+          "**Encontrar momentos clave:** transcribe un pódcast y pide tres fragmentos sobre un tema.",
+          "**Manejarlo desde Codex o Claude Code:** el agente externo trabaja en una sesión borrador que apruebas en el editor."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Abrir el editor por HTTP simple desde otro dispositivo.** El README pide usar localhost, 127.0.0.1 o HTTPS.",
+          "**El agente no lee una carpeta local en el navegador.** Define AGENT_IMPORT_ROOTS y reinicia.",
+          "**Esperar los backends de Codex o Claude Code en Docker.** El README dice que el contenedor no los incluye.",
+          "**Seguir en una versión antigua con fallos de Whisper.** Usuarios los notificaron en versiones anteriores ([incidencia #120](https://github.com/0xsline/OpenChatCut/issues/120)); el responsable publicó correcciones, así que actualiza primero."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**La política de privacidad cubre el sitio web y las cuentas; adónde van las peticiones de IA depende del proveedor que elijas.** PromptQuorum no ejecutó la aplicación ni inspeccionó su tráfico."
+          "**La política de privacidad cubre la web y las cuentas; el destino de las peticiones de IA depende del proveedor que elijas.**"
         ],
         "items": [
           "Los proyectos y el material se guardan en local por defecto (en ~/.openchatcut en la edición de código abierto), según el README y la página Acerca de.",
@@ -965,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Funciona OpenChatCut sin conexión?",
-            "a": "El proyecto dice que la edición básica de la línea de tiempo y los proyectos locales no dependen de servicios en la nube, y que Pro puede ejecutar 22 modelos descargados sin conexión. La edición de código abierto necesita un proveedor de modelos para el agente y la transcripción. PromptQuorum no probó el uso sin conexión."
+            "a": "Según el proyecto, la edición en la línea de tiempo y los proyectos locales no dependen de servicios en la nube. Las instalaciones nuevas de la versión abierta 0.2.18 transcriben con Whisper local, y Pro puede ejecutar 22 modelos descargados sin conexión. El agente sigue necesitando el proveedor de modelos que configures."
           },
           {
             "q": "¿Es OpenChatCut lo mismo que ChatCut?",
@@ -977,8 +1188,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "OpenChatCut encaja con quien quiere un agente de IA sobre una línea de tiempo multipista editable y acepta modelos en la nube en la edición gratuita o paga Pro para tener modelos locales.",
-          "Las reservas: la IA local es solo de Pro, Pro es propietario y exige una cuenta, la política no nombra empresa ni país, y el proyecto se describe como en evolución. No se probó en la práctica."
+          "OpenChatCut encaja si quieres un editor gratuito que transcriba en tu equipo y deje a un agente de IA trabajar sobre una línea de tiempo que sigues pudiendo editar.",
+          "Comprueba antes: el modelo de lenguaje del agente es de tu proveedor, Pro es propietaria y pide una cuenta, la política no nombra empresa ni país y el proyecto dice que sigue evolucionando."
         ]
       },
       "sources": {
@@ -986,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[README de GitHub](https://github.com/0xsline/OpenChatCut) — funciones, instalación y licencia.",
-          "[Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — versión 0.2.18 e instaladores.",
+          "[Versión 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — versión, instaladores y Whisper local por defecto.",
           "[Sitio de OpenChatCut](https://openchatcut.com) — resumen y página de descarga.",
           "[Precios](https://openchatcut.com/pricing) — planes de Pro y la prueba.",
           "[Comparación de ediciones](https://openchatcut.com/docs/editions) — código abierto frente a Pro.",
@@ -1003,20 +1214,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-fr.webp",
-    "title": "Test d’OpenChatCut : éditeur vidéo IA avec agent de chat",
-    "seoTitle": "Test d’OpenChatCut : éditeur vidéo IA open source",
+    "title": "OpenChatCut Review : montage IA gratuit, Whisper local",
+    "seoTitle": "OpenChatCut Review : montage IA gratuit, Whisper local",
     "intro": "OpenChatCut est un éditeur vidéo IA avec agent de chat et timeline multipiste, proposé en édition open source gratuite et en édition Pro payante. Le test couvre les différences, l’IA locale, les prix et la confidentialité.",
-    "metaDescription": "OpenChatCut est un éditeur vidéo IA (AGPL) où un agent modifie une vraie timeline ; Pro ajoute des modèles locaux. Éditions, prix, confidentialité.",
-    "twitterDescription": "Test d’OpenChatCut : éditeur vidéo IA avec agent sur une vraie timeline. Édition AGPL gratuite, Pro avec modèles locaux. Sources vérifiées, non testé.",
-    "audience": "Créateurs vidéo et développeurs qui veulent qu’un agent IA modifie une vraie timeline et acceptent des modèles cloud dans l’édition gratuite ou une édition Pro payante pour les modèles locaux.",
+    "metaDescription": "OpenChatCut Review : l’édition AGPL gratuite transcrit avec Whisper en local par défaut et un agent IA monte sur une vraie timeline. Installation, prix.",
+    "twitterDescription": "OpenChatCut Review : éditeur AGPL gratuit, transcription Whisper locale par défaut et agent sur une vraie timeline. Pro ajoute des modèles hors ligne.",
+    "audience": "Créateurs vidéo et développeurs qui veulent qu’un agent IA monte sur une vraie timeline, avec la transcription Whisper locale disponible dans l’édition open source gratuite.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1030,15 +1240,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut est un éditeur vidéo IA dans lequel un agent de chat modifie une vraie timeline multipiste ; il existe une édition open source AGPL gratuite et une édition Pro payante distincte.** Selon le projet, les modèles d’IA locaux sont une fonction de Pro, tandis que l’édition open source utilise des modèles cloud avec vos propres clés d’API. Ce test repose sur le dépôt, le site web et la documentation, pas sur un essai pratique.",
+    "leadAnswerBlock": "**L’édition open source gratuite d’OpenChatCut transcrit vos rushes avec Whisper en local par défaut, et un agent IA monte sur une vraie timeline multipiste que vous pouvez toujours modifier à la main.** Selon le README, les modifications de Claude Code ou Codex arrivent, en mode manuel par défaut, sous forme de brouillon que vous validez dans l’éditeur. Une édition Pro payante distincte ajoute 22 modèles hors ligne.",
     "quickAnswerTop": {
       "fr": {
         "question": "OpenChatCut fonctionne-t-il en local ?",
-        "answer": "En partie, et cela dépend de l’édition. Les projets et les médias sont stockés en local par défaut dans les deux. L’édition open source envoie les requêtes d’IA au fournisseur de modèles que vous configurez, tandis que Pro ajoute 22 modèles hors ligne téléchargeables, d’après la documentation du projet.",
+        "answer": "Oui pour les projets et la transcription : les médias sont stockés en local par défaut et les nouvelles installations de la version open source 0.2.18 transcrivent avec Whisper en local. Le modèle de langage de l’agent vient du fournisseur que vous configurez ; Pro ajoute, selon le projet, 22 modèles téléchargeables hors ligne.",
         "bullets": [
           "Open source : AGPL-3.0-or-later, gratuit. Pro : propriétaire, essai de 7 jours.",
           "Prix de Pro au 22 décembre 2026 : 199 $ une fois, 99 $ par an ou 9,90 $ par mois.",
-          "Open source 0.2.18 (13 décembre 2026) ; Pro 6.2.0 (21 décembre 2026)."
+          "Open source 0.2.18 (13 décembre 2026) ; Pro 6.5.1 (30 décembre 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1061,8 +1271,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "Installer OpenChatCut",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Open source et Pro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1105,11 +1331,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Il existe deux éditions : une édition open source AGPL gratuite (0.2.18) et une édition Pro propriétaire payante (6.2.0).",
-          "Les modèles d’IA locaux sont une fonction de Pro ; l’édition open source utilise des modèles cloud avec vos propres clés.",
+          "Il existe deux éditions : l’édition open source gratuite sous AGPL (0.2.18) et l’édition Pro propriétaire et payante (6.5.1).",
+          "Édition open source gratuite : les nouvelles installations transcrivent avec Whisper en local par défaut (notes de version 0.2.18). Pro ajoute 22 modèles hors ligne.",
           "Pro coûte 199 $ une fois, 99 $ par an ou 9,90 $ par mois après 7 jours d’essai, plus les frais des modèles.",
           "La politique de confidentialité couvre le site web ; les requêtes d’IA vont au fournisseur choisi et peuvent contenir des médias.",
           "Le projet indique n’être affilié à ChatCut, Inc."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé OpenChatCut en conditions réelles. Cet avis repose sur le dépôt, les notes de version, le site et la documentation."
+          }
         ]
       },
       "getIt": {
@@ -1144,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[En quoi les éditions diffèrent](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "La version open source 0.2.18 comprend des installateurs DMG pour Mac Apple Silicon et Intel, un installateur Windows x64 et un AppImage Linux x64 ; selon le README, les paquets macOS ne sont pas encore signés ni notarisés. Pro 6.2.0 n’existe que pour macOS et Windows ; la page de téléchargement indique que les installateurs macOS sont notarisés et que l’installateur Windows n’est pas signé. L’essai de Pro démarre au premier lancement en ligne et Pro se débloque en se connectant avec un compte OpenChatCut."
+        "note": "La version open source 0.2.18 comprend des installateurs DMG pour Mac Apple Silicon et Intel, un installateur Windows x64 et un AppImage Linux x64 ; selon le README, les paquets macOS ne sont pas encore signés ni notarisés. Pro 6.5.1 n’existe que pour macOS et Windows ; la page de téléchargement indique que les installateurs macOS sont notarisés et que l’installateur Windows n’est pas signé. L’essai de Pro démarre au premier lancement en ligne et Pro se débloque en se connectant avec un compte OpenChatCut."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1156,11 +1388,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "OpenChatCut": "0.2.18 open source (13 décembre 2026) ; Pro 6.2.0 (21 décembre 2026)"
+            "OpenChatCut": "0.2.18 open source (13 décembre 2026) ; Pro 6.5.1 (30 décembre 2026)"
           },
           {
             "Critère": "Dernière mise à jour",
-            "OpenChatCut": "21 décembre 2026 (derniers commits du dépôt ; Pro 6.2.0 le même jour)"
+            "OpenChatCut": "30 décembre 2026 (derniers commits du dépôt ; Pro 6.5.1 le même jour)"
           },
           {
             "Critère": "Licence",
@@ -1172,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "IA",
-            "OpenChatCut": "Modèles cloud avec vos clés ; Pro ajoute 22 modèles locaux"
+            "OpenChatCut": "Whisper en local ; agent via votre fournisseur ; Pro : 22"
           },
           {
             "Critère": "Prix",
@@ -1193,11 +1425,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le README précise que le projet est indépendant et non affilié au produit commercial ChatCut. Il se décrit comme en développement actif, avec un format de projet qui évolue."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer OpenChatCut",
+        "content": [
+          "**Le chemin le plus court pour l’édition open source, d’après le README.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installateur de votre système sur [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18).",
+          "Sous macOS, autorisez l’application au premier lancement, car les paquets open source ne sont pas encore signés.",
+          "Ajoutez la clé API de votre fournisseur de modèle dans les réglages, ou connectez un abonnement ChatGPT via la CLI officielle Codex.",
+          "Importez vos médias et lancez la transcription ; les nouvelles installations utilisent Whisper en local.",
+          "Facultatif : reliez Claude Code avec claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp.",
+          "Décrivez le montage dans le chat, puis vérifiez la modification dans l’éditeur."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Le projet ne publie pas de minimum en RAM, CPU ou GPU ; voici les conditions indiquées.**"
+        ],
+        "items": [
+          "**Installateurs (0.2.18) :** environ 570 à 750 Mo selon le système.",
+          "**Depuis le code source :** Node.js 24.x, ou Docker Compose 2.24 ou plus récent.",
+          "**Export :** VideoToolbox sous macOS et NVENC sur les systèmes Windows compatibles, avec repli logiciel.",
+          "**Docker :** rendu sur CPU uniquement."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "Open source et Pro : ce qui tourne où",
         "content": [
-          "**Les deux éditions sont des logiciels distincts et les modèles d’IA locaux n’existent que dans Pro.** Le tableau suit la comparaison des éditions du projet."
+          "**Les deux éditions peuvent transcrire sur votre ordinateur ; le lot de 22 modèles hors ligne appartient à Pro.** Les [notes de version 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) indiquent que les nouvelles installations utilisent Whisper en local par défaut ; la page de comparaison des éditions mentionne encore une transcription cloud pour l’édition open source."
         ],
         "columns": [
           "Élément",
@@ -1217,12 +1477,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Modèles d’IA locaux",
-            "Open source": "Aucun",
+            "Open source": "Transcription Whisper locale",
             "Pro": "22 modèles hors ligne après téléchargement"
           },
           {
             "Élément": "Transcription",
-            "Open source": "Transcription cloud",
+            "Open source": "Whisper local par défaut (nouvelle install)",
             "Pro": "Locale avec FunASR, SenseVoice ou Whisper"
           },
           {
@@ -1242,11 +1502,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Relire un montage :** demandez à l’agent de vérifier les fautes d’un titre, la taille de police et le volume de la musique, puis validez chaque changement.",
+          "**Trouver les temps forts :** transcrivez un podcast et demandez trois passages sur un sujet.",
+          "**Piloter depuis Codex ou Claude Code :** l’agent externe travaille dans une session brouillon que vous validez dans l’éditeur."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Ouvrir l’éditeur en HTTP simple depuis un autre appareil.** Le README demande localhost, 127.0.0.1 ou HTTPS.",
+          "**L’agent ne lit pas un dossier local dans le navigateur.** Définissez AGENT_IMPORT_ROOTS et redémarrez.",
+          "**Attendre les backends Codex ou Claude Code dans Docker.** Le README indique que le conteneur ne les contient pas.",
+          "**Garder une ancienne version avec des erreurs Whisper.** Des utilisateurs en ont signalé sur des versions antérieures ([ticket #120](https://github.com/0xsline/OpenChatCut/issues/120)) ; le mainteneur a publié des correctifs, mettez à jour d’abord."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**La politique de confidentialité couvre le site web et les comptes ; la destination des requêtes d’IA dépend du fournisseur choisi.** PromptQuorum n’a pas exécuté l’application ni inspecté son trafic."
+          "**La politique de confidentialité couvre le site et les comptes ; la destination des requêtes IA dépend du fournisseur choisi.**"
         ],
         "items": [
           "Les projets et les médias sont stockés en local par défaut (dans ~/.openchatcut pour l’édition open source), selon le README et la page À propos.",
@@ -1297,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "OpenChatCut fonctionne-t-il hors ligne ?",
-            "a": "Le projet indique que le montage de base et les projets locaux ne dépendent pas de services cloud et que Pro peut exécuter 22 modèles téléchargés hors ligne. L’édition open source a besoin d’un fournisseur de modèles pour l’agent et la transcription. PromptQuorum n’a pas testé l’usage hors ligne."
+            "a": "Selon le projet, le montage sur la timeline et les projets locaux ne dépendent pas de services cloud. Les nouvelles installations de la version open source 0.2.18 transcrivent avec Whisper en local, et Pro exécute 22 modèles téléchargés hors ligne. L’agent a toujours besoin du fournisseur de modèle configuré."
           },
           {
             "q": "OpenChatCut est-il la même chose que ChatCut ?",
@@ -1309,8 +1588,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "OpenChatCut convient à ceux qui veulent un agent IA sur une timeline multipiste modifiable et acceptent des modèles cloud dans l’édition gratuite, ou paient Pro pour obtenir des modèles locaux.",
-          "Les réserves : l’IA locale est réservée à Pro, Pro est propriétaire et exige un compte, la politique ne nomme ni société ni pays, et le projet se décrit comme encore en évolution. Il n’a pas été testé en pratique."
+          "OpenChatCut convient si vous voulez un éditeur gratuit qui transcrit sur votre ordinateur et laisse un agent IA travailler sur une timeline que vous gardez modifiable.",
+          "À vérifier avant : le modèle de langage de l’agent vient de votre fournisseur, Pro est propriétaire et exige un compte, la politique ne nomme ni société ni pays, et le projet se dit encore en évolution."
         ]
       },
       "sources": {
@@ -1318,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[README GitHub](https://github.com/0xsline/OpenChatCut) — fonctions, installation et licence.",
-          "[Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — version 0.2.18 et installateurs.",
+          "[Version 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — version, installateurs et Whisper local par défaut.",
           "[Site OpenChatCut](https://openchatcut.com) — présentation et page de téléchargement.",
           "[Tarifs](https://openchatcut.com/pricing) — formules Pro et essai.",
           "[Comparaison des éditions](https://openchatcut.com/docs/editions) — open source contre Pro.",
@@ -1335,20 +1614,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-ja.webp",
-    "title": "OpenChatCutレビュー：チャットエージェント搭載のAI動画エディター",
-    "seoTitle": "OpenChatCutレビュー：オープンソースのAI動画編集",
+    "title": "OpenChatCutレビュー：無料編集とローカルWhisper",
+    "seoTitle": "OpenChatCutレビュー：無料編集とローカルWhisper",
     "intro": "OpenChatCutは、チャットエージェントとマルチトラックタイムラインを備えたAI動画エディターで、無料のオープンソース版と有料のPro版があります。違い、ローカルAI、料金、プライバシーを解説します。",
-    "metaDescription": "OpenChatCutはエージェントが本物のタイムラインを編集するAGPLのAI動画エディター。Pro版はローカルモデル付き。版の違い、料金、プライバシーを解説。",
-    "twitterDescription": "OpenChatCutレビュー：本物のタイムラインをエージェントが編集するAI動画エディター。無料のAGPL版と、ローカルモデル付きの有料Pro版。情報源を確認、実機検証は未実施。",
-    "audience": "本物のタイムラインをAIエージェントに編集させたい動画制作者や開発者で、無料版ではクラウドモデルを受け入れるか、ローカルモデルのために有料のPro版を使う方。",
+    "metaDescription": "OpenChatCutレビュー：無料のAGPL版は新規インストールでローカルWhisperによる文字起こしが標準。AIエージェントが本物のタイムラインを編集します。導入と料金。",
+    "twitterDescription": "OpenChatCutレビュー：ローカルWhisperで文字起こしできる無料AGPL動画エディター。エージェントがタイムラインを編集し、Pro版はオフラインモデルを追加。",
+    "audience": "本物のタイムラインをAIエージェントに編集させたい動画制作者や開発者向け。無料のオープンソース版でローカルのWhisper文字起こしが使えます。",
     "readTime": "読了6分",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1362,15 +1640,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCutは、チャットエージェントが本物のマルチトラックタイムラインを編集するAI動画エディターで、無料のAGPLオープンソース版と、別の有料Pro版があります。** プロジェクトによると、ローカルAIモデルはPro版の機能で、オープンソース版は自分のAPIキーでクラウドモデルを使います。このレビューはリポジトリ、公式サイト、ドキュメントに基づいており、実機での検証は行っていません。",
+    "leadAnswerBlock": "**OpenChatCutの無料オープンソース版は、素材の文字起こしを標準でローカルWhisperが行い、AIエージェントが手作業でも直せる本物のマルチトラックタイムラインを編集します。** READMEによると、Claude CodeやCodexからの変更は、標準の手動モードでは下書きとして届き、エディター上で承認します。別の有料Pro版はオフラインモデルを22個追加します。",
     "quickAnswerTop": {
       "ja": {
         "question": "OpenChatCutはローカルで動きますか？",
-        "answer": "一部のみで、版によって異なります。プロジェクトとメディアは、どちらの版でも既定ではローカルに保存されます。オープンソース版はAIリクエストを設定したモデル提供元に送り、Pro版はプロジェクトのドキュメントによるとダウンロード可能なオフラインモデルを22個追加します。",
+        "answer": "プロジェクトと文字起こしはローカルです。メディアは標準でローカルに保存され、オープンソース版0.2.18の新規インストールはローカルWhisperで文字起こしします。エージェントの言語モデルは設定したプロバイダーのもので、プロジェクトによるとPro版はダウンロード型のオフラインモデルを22個追加します。",
         "bullets": [
           "オープンソース版：AGPL-3.0-or-later、無料。Pro版：プロプライエタリ、7日間の試用。",
           "2026年12月22日時点のPro版料金：買い切り199ドル、年額99ドル、月額9.9ドル。",
-          "オープンソース版0.2.18（2026年12月13日）、Pro版6.2.0（2026年12月21日）。"
+          "オープンソース版0.2.18（2026年12月13日）、Pro版6.5.1（2026年12月30日）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1393,8 +1671,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "OpenChatCutの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "オープンソース版とPro版",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1437,11 +1731,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版は2つあり、無料のAGPLオープンソース版（0.2.18）と、プロプライエタリな有料Pro版（6.2.0）です。",
-          "ローカルAIモデルはPro版の機能で、オープンソース版は自分のキーでクラウドモデルを使います。",
+          "エディションは2つ。AGPLの無料オープンソース版（0.2.18）と、独自ライセンスの有料Pro版（6.5.1）です。",
+          "無料のオープンソース版は、新規インストールで文字起こしがローカルWhisperになります（0.2.18のリリースノート）。Pro版はオフラインモデルを22個追加します。",
           "Pro版は7日間の試用後、買い切り199ドル、年額99ドル、月額9.9ドルで、モデルの利用料は別です。",
           "プライバシーポリシーは公式サイトを対象としており、AIリクエストは選んだ提供元に送られ、メディアが含まれることがあります。",
           "プロジェクトは、ChatCut, Inc.とは無関係だと述べています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはOpenChatCutを実機で検証していません。本レビューはリポジトリ、リリースノート、公式サイト、ドキュメントに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1476,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[2つの版の違い](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "オープンソース版0.2.18には、Apple SiliconとIntel Mac用のDMGインストーラー、x64のWindowsインストーラー、x64のLinux AppImageがあり、READMEによるとmacOS用パッケージはまだ署名も公証もされていません。Pro版6.2.0はmacOSとWindowsのみで、ダウンロードページによるとmacOS用インストーラーは公証済み、Windows用はコード署名されていません。Pro版の試用は初回のオンライン起動で始まり、OpenChatCutアカウントでサインインするとPro版が有効になります。"
+        "note": "オープンソース版0.2.18には、Apple SiliconとIntel Mac用のDMGインストーラー、x64のWindowsインストーラー、x64のLinux AppImageがあり、READMEによるとmacOS用パッケージはまだ署名も公証もされていません。Pro版6.5.1はmacOSとWindowsのみで、ダウンロードページによるとmacOS用インストーラーは公証済み、Windows用はコード署名されていません。Pro版の試用は初回のオンライン起動で始まり、OpenChatCutアカウントでサインインするとPro版が有効になります。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1488,11 +1788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "OpenChatCut": "オープンソース版0.2.18（2026年12月13日）、Pro版6.2.0（2026年12月21日）"
+            "OpenChatCut": "オープンソース版0.2.18（2026年12月13日）、Pro版6.5.1（2026年12月30日）"
           },
           {
             "項目": "最終更新",
-            "OpenChatCut": "2026年12月21日（リポジトリの最新コミット。Pro版6.2.0も同日）"
+            "OpenChatCut": "2026年12月30日（リポジトリの最新コミット。Pro版6.5.1も同日）"
           },
           {
             "項目": "ライセンス",
@@ -1504,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "AI",
-            "OpenChatCut": "自分のキーでクラウドモデル。Pro版はローカルモデル22個を追加"
+            "OpenChatCut": "ローカルWhisper／エージェントは各社API／Pro版は22モデル"
           },
           {
             "項目": "料金",
@@ -1525,11 +1825,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "READMEは、このプロジェクトが独立しており、商用のChatCutとは無関係だと述べています。また、活発に開発中でプロジェクト形式が変わる可能性があるとしています。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "OpenChatCutの導入手順",
+        "content": [
+          "**READMEに沿ったオープンソース版の最短手順です。**"
+        ],
+        "numberedItems": [
+          "[GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18)からお使いのOS向けインストーラーをダウンロードします。",
+          "macOSでは初回起動時にアプリを許可します。オープンソース版のパッケージは未署名です。",
+          "設定でモデルプロバイダーのAPIキーを登録するか、公式のCodex CLI経由でChatGPTのサブスクリプションにサインインします。",
+          "素材を読み込み、文字起こしを実行します。新規インストールはローカルWhisperを使います。",
+          "任意：claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp でClaude Codeを接続します。",
+          "編集内容をチャットで指示し、エディターで変更を確認します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "content": [
+          "**RAM、CPU、GPUの最小要件は公表されていません。公表されている条件は次のとおりです。**"
+        ],
+        "items": [
+          "**インストーラー（0.2.18）：** OSにより約570〜750MB。",
+          "**ソースから：** Node.js 24.x、またはDocker Compose 2.24以降。",
+          "**書き出し：** macOSはVideoToolbox、対応WindowsはNVENC。使えない場合はソフトウェア処理。",
+          "**Docker：** レンダリングはCPUのみ。"
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "オープンソース版とPro版：何がどこで動くか",
         "content": [
-          "**2つの版は別のソフトウェアで、ローカルAIモデルはPro版にしかありません。** 表はプロジェクト自身の版の比較に沿っています。"
+          "**どちらのエディションも手元のPCで文字起こしできます。22個のオフラインモデル一式はPro版のものです。** [0.2.18のリリースノート](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18)は、新規インストールの標準をローカルWhisperとしています。プロジェクトのエディション比較ページには、オープンソース版はクラウド文字起こしという記載が残っています。"
         ],
         "columns": [
           "項目",
@@ -1549,12 +1877,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ローカルAIモデル",
-            "オープンソース版": "なし",
+            "オープンソース版": "ローカルWhisperの文字起こし",
             "Pro版": "ダウンロード後にオフラインで動く22個"
           },
           {
             "項目": "文字起こし",
-            "オープンソース版": "クラウドでの文字起こし",
+            "オープンソース版": "標準でローカルWhisper（新規インストール）",
             "Pro版": "FunASR、SenseVoice、Whisperでローカル実行"
           },
           {
@@ -1574,11 +1902,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**編集の校正：** タイトルの誤字、文字サイズ、音楽の音量をエージェントに確認させ、変更を1つずつ承認します。",
+          "**見どころ探し：** ポッドキャストを文字起こしし、特定の話題の見どころを3つ依頼します。",
+          "**CodexやClaude Codeから操作：** 外部エージェントは下書きセッションで作業し、エディターで承認して反映します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**別の端末から素のHTTPで開く。** READMEはlocalhost、127.0.0.1、またはHTTPSを指定しています。",
+          "**ブラウザでエージェントがローカルフォルダを読めない。** AGENT_IMPORT_ROOTSを設定して再起動します。",
+          "**DockerでCodexやClaude Codeのバックエンドを期待する。** READMEによるとコンテナには含まれません。",
+          "**古い版のままローカルWhisperのエラーを抱える。** 以前の版で利用者の報告があり（[Issue #120](https://github.com/0xsline/OpenChatCut/issues/120)）、その後の版で修正が公開されたため、まず更新してください。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**プライバシーポリシーは公式サイトとアカウントを対象としており、AIリクエストの送信先は選んだ提供元しだいです。** PromptQuorumはアプリを実行しておらず、通信も確認していません。"
+          "**プライバシーポリシーが対象とするのはWebサイトとアカウントで、AIリクエストの送り先は選ぶプロバイダーによります。**"
         ],
         "items": [
           "READMEとAboutページによると、プロジェクトとメディアは既定でローカルに保存されます（オープンソース版では~/.openchatcut）。",
@@ -1629,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "OpenChatCutはオフラインで使えますか？",
-            "a": "プロジェクトは、基本的なタイムライン編集とローカルプロジェクトはクラウドサービスに依存せず、Pro版はダウンロードした22個のモデルをオフラインで実行できると述べています。オープンソース版は、エージェントと文字起こしにモデル提供元が必要です。PromptQuorumはオフラインでの利用を検証していません。"
+            "a": "プロジェクトによると、タイムライン編集とローカルのプロジェクトはクラウドサービスに依存しません。オープンソース版0.2.18の新規インストールはローカルWhisperで文字起こしし、Pro版はダウンロードした22モデルをオフラインで実行できます。エージェントには設定したモデルプロバイダーが引き続き必要です。"
           },
           {
             "q": "OpenChatCutはChatCutと同じものですか？",
@@ -1641,8 +1988,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "OpenChatCutは、編集可能なマルチトラックタイムライン上でAIエージェントを使いたく、無料版ではクラウドモデルを受け入れるか、ローカルモデルのためにPro版に支払える方に向いています。",
-          "留意点：ローカルAIはPro版のみ、Pro版はプロプライエタリでアカウントが必要、ポリシーは会社名も国も示しておらず、プロジェクト自身も発展途上だと述べています。実機での検証は行っていません。"
+          "手元で文字起こしができ、後から直せるタイムライン上でAIエージェントに編集させる無料エディターを探すなら、OpenChatCutが合います。",
+          "導入前の確認点：エージェントの言語モデルは利用者のプロバイダーのものです。Pro版は独自ライセンスでアカウントが必要です。ポリシーに会社名や国の記載はなく、プロジェクトは開発中としています。"
         ]
       },
       "sources": {
@@ -1650,7 +1997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[GitHubのREADME](https://github.com/0xsline/OpenChatCut) — 機能、インストール方法、ライセンス。",
-          "[リリース](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — バージョン0.2.18とインストーラー。",
+          "[リリース0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — バージョン、インストーラー、ローカルWhisper標準化。",
           "[OpenChatCut公式サイト](https://openchatcut.com) — 概要とダウンロードページ。",
           "[料金](https://openchatcut.com/pricing) — Pro版のプランと試用。",
           "[版の比較](https://openchatcut.com/docs/editions) — オープンソース版とPro版。",
@@ -1667,20 +2014,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-zh.webp",
-    "title": "OpenChatCut 评测：带聊天智能体的 AI 视频编辑器",
-    "seoTitle": "OpenChatCut 评测：开源 AI 视频编辑器与 Pro 版",
+    "title": "OpenChatCut 评测：免费视频编辑，本地 Whisper",
+    "seoTitle": "OpenChatCut 评测：免费视频编辑，本地 Whisper",
     "intro": "OpenChatCut 是带聊天智能体和多轨时间线的 AI 视频编辑器，分免费开源版和付费 Pro 版。本评测说明两个版本的差异、本地 AI、价格和隐私。",
-    "metaDescription": "OpenChatCut 是 AGPL 许可的 AI 视频编辑器，由智能体编辑真实时间线；Pro 版带本地模型。介绍版本差异、价格和隐私问题。",
-    "twitterDescription": "OpenChatCut 评测：智能体在真实时间线上剪辑的 AI 视频编辑器。免费 AGPL 版，付费 Pro 版带本地模型。已核对资料，未做实际测试。",
-    "audience": "希望让 AI 智能体编辑真实时间线的视频创作者和开发者，能接受免费版使用云端模型，或为本地模型付费购买 Pro 版。",
+    "metaDescription": "OpenChatCut 评测：免费的 AGPL 开源版新安装默认用本地 Whisper 转写，AI 智能体在真实时间线上剪辑。附安装步骤、Pro 价格与隐私说明。",
+    "twitterDescription": "OpenChatCut 评测：免费 AGPL 视频编辑器，默认本地 Whisper 转写，智能体在真实时间线上剪辑；Pro 版另增离线模型。",
+    "audience": "适合希望让 AI 智能体编辑真实时间线的视频创作者和开发者，免费开源版即可使用本地 Whisper 转写。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1694,15 +2040,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut 是一款 AI 视频编辑器，由聊天智能体编辑真实的多轨时间线，提供免费的 AGPL 开源版和独立的付费 Pro 版。** 据项目介绍，本地 AI 模型是 Pro 版功能，开源版则用你自己的 API 密钥调用云端模型。本评测依据代码仓库、官网和文档，未做实际测试。",
+    "leadAnswerBlock": "**OpenChatCut 免费开源版默认用本地 Whisper 转写素材，AI 智能体在真实的多轨时间线上剪辑，你仍可手动修改。** 据 README，在默认的手动模式下，Claude Code 或 Codex 的改动会以草稿形式送达，由你在编辑器中确认。独立的付费 Pro 版另增 22 个离线模型。",
     "quickAnswerTop": {
       "zh": {
         "question": "OpenChatCut 能在本地运行吗？",
-        "answer": "部分可以，取决于版本。两个版本默认都把项目和媒体保存在本地。开源版把 AI 请求发给你配置的模型服务商，而据项目文档，Pro 版另带 22 个可下载的离线模型。",
+        "answer": "项目和转写可以在本地完成：媒体默认存储在本机，开源版 0.2.18 的新安装用本地 Whisper 转写。智能体的语言模型来自你配置的服务商；据项目介绍，Pro 版另增 22 个可下载的离线模型。",
         "bullets": [
           "开源版：AGPL-3.0-or-later，免费。Pro 版：专有软件，7 天试用。",
           "2026 年 12 月 22 日的 Pro 价格：一次性 199 美元、每年 99 美元或每月 9.9 美元。",
-          "开源版 0.2.18（2026 年 12 月 13 日）；Pro 版 6.2.0（2026 年 12 月 21 日）。"
+          "开源版 0.2.18（2026 年 12 月 13 日）；Pro 版 6.5.1（2026 年 12 月 30 日）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1725,8 +2071,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "如何安装 OpenChatCut",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "开源版与 Pro 版",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1769,11 +2131,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "共有两个版本：免费的 AGPL 开源版（0.2.18）和专有的付费 Pro 版（6.2.0）。",
-          "本地 AI 模型是 Pro 版功能；开源版用你自己的密钥调用云端模型。",
+          "共有两个版本：AGPL 免费开源版（0.2.18）和专有的付费 Pro 版（6.5.1）。",
+          "免费开源版：新安装默认用本地 Whisper 转写（0.2.18 发布说明）。Pro 版另增 22 个离线模型。",
           "Pro 版试用 7 天后，一次性 199 美元、每年 99 美元或每月 9.9 美元，另需支付模型费用。",
           "隐私政策适用于网站；AI 请求会发给你选择的服务商，可能包含媒体文件。",
           "项目称与 ChatCut, Inc. 没有关联。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 OpenChatCut 做实机测试。本评测依据代码仓库、发布说明、官网和文档。"
+          }
         ]
       },
       "getIt": {
@@ -1808,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[两个版本有何不同](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "开源版 0.2.18 提供适用于 Apple 芯片和 Intel Mac 的 DMG 安装包、x64 Windows 安装程序和 x64 Linux AppImage；据 README，macOS 安装包尚未签名或公证。Pro 版 6.2.0 仅提供 macOS 和 Windows；下载页称 macOS 安装包已公证，Windows 安装程序未做代码签名。Pro 试用从首次联网启动开始，用 OpenChatCut 账号登录即可解锁 Pro。"
+        "note": "开源版 0.2.18 提供适用于 Apple 芯片和 Intel Mac 的 DMG 安装包、x64 Windows 安装程序和 x64 Linux AppImage；据 README，macOS 安装包尚未签名或公证。Pro 版 6.5.1 仅提供 macOS 和 Windows；下载页称 macOS 安装包已公证，Windows 安装程序未做代码签名。Pro 试用从首次联网启动开始，用 OpenChatCut 账号登录即可解锁 Pro。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1820,11 +2188,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "OpenChatCut": "开源版 0.2.18（2026 年 12 月 13 日）；Pro 版 6.2.0（2026 年 12 月 21 日）"
+            "OpenChatCut": "开源版 0.2.18（2026 年 12 月 13 日）；Pro 版 6.5.1（2026 年 12 月 30 日）"
           },
           {
             "项目": "最近更新",
-            "OpenChatCut": "2026 年 12 月 21 日（仓库最新提交；Pro 6.2.0 同日发布）"
+            "OpenChatCut": "2026 年 12 月 30 日（仓库最新提交；Pro 版 6.5.1 同日发布）"
           },
           {
             "项目": "许可证",
@@ -1836,7 +2204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "AI",
-            "OpenChatCut": "用自己的密钥调用云端模型；Pro 另带 22 个本地模型"
+            "OpenChatCut": "本地 Whisper 转写；智能体用你的服务商；Pro 版 22 个模型"
           },
           {
             "项目": "价格",
@@ -1857,11 +2225,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README 称该项目独立运作，与商业产品 ChatCut 没有关联，并说明项目仍在积极开发，项目格式会变化。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 OpenChatCut",
+        "content": [
+          "**按 README 整理的开源版最短步骤。**"
+        ],
+        "numberedItems": [
+          "从 [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18)下载适合你系统的安装包。",
+          "macOS 首次启动时手动允许应用，因为开源版安装包尚未签名。",
+          "在设置中填入模型服务商的 API 密钥，或通过官方 Codex CLI 使用 ChatGPT 订阅登录。",
+          "导入素材并转写；新安装默认使用本地 Whisper。",
+          "可选：运行 claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp 连接 Claude Code。",
+          "在聊天中描述要做的剪辑，再在编辑器里检查改动。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": [
+          "**项目未公布最低内存、CPU 或 GPU 要求；以下是已说明的条件。**"
+        ],
+        "items": [
+          "**安装包（0.2.18）：**因系统而异，约 570–750 MB。",
+          "**源码运行：**Node.js 24.x，或 Docker Compose 2.24 及以上。",
+          "**导出：**macOS 用 VideoToolbox，兼容的 Windows 用 NVENC，否则回退到软件编码。",
+          "**Docker：**仅用 CPU 渲染。"
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "开源版与 Pro 版：什么在哪里运行",
         "content": [
-          "**两个版本是独立的软件，本地 AI 模型只有 Pro 版才有。** 下表依据项目自己的版本对比。"
+          "**两个版本都能在本机转写；22 个离线模型的整套组合属于 Pro 版。** [0.2.18 发布说明](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18)称新安装默认使用本地 Whisper 转写；项目的版本对比页仍写着开源版使用云端转写。"
         ],
         "columns": [
           "项目",
@@ -1881,12 +2277,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "本地 AI 模型",
-            "开源版": "无",
+            "开源版": "本地 Whisper 转写",
             "Pro 版": "下载后可离线运行的 22 个模型"
           },
           {
             "项目": "转写",
-            "开源版": "云端转写",
+            "开源版": "默认本地 Whisper（新安装）",
             "Pro 版": "用 FunASR、SenseVoice 或 Whisper 本地转写"
           },
           {
@@ -1906,11 +2302,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**校对成片：**让智能体检查标题错别字、字号和音乐音量，再逐项确认改动。",
+          "**找亮点：**先转写一期播客，再要求找出某个话题的三个亮点片段。",
+          "**用 Codex 或 Claude Code 操作：**外部智能体在草稿会话中工作，你在编辑器中确认后才生效。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**从另一台设备用普通 HTTP 打开编辑器。** README 要求使用 localhost、127.0.0.1 或 HTTPS。",
+          "**浏览器会话里智能体读不到本地文件夹。**设置 AGENT_IMPORT_ROOTS 后重启。",
+          "**指望 Docker 里带有 Codex 或 Claude Code 后端。** README 称容器不包含它们。",
+          "**停留在旧版本上忍受本地 Whisper 报错。**早期版本有用户报告（[Issue #120](https://github.com/0xsline/OpenChatCut/issues/120)），维护者在后续版本发布了修复，请先更新。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**隐私政策适用于网站和账号；AI 请求发往哪里取决于你选择的服务商。** PromptQuorum 没有运行该应用，也没有检查其网络流量。"
+          "**隐私政策覆盖网站和账号；AI 请求发往何处取决于你选择的服务商。**"
         ],
         "items": [
           "据 README 和“关于”页，项目和媒体默认保存在本地（开源版位于 ~/.openchatcut）。",
@@ -1961,7 +2376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "OpenChatCut 能离线使用吗？",
-            "a": "项目称，基础时间线编辑和本地项目不依赖云服务，Pro 版可离线运行 22 个已下载的模型。开源版的智能体和转写需要模型服务商。PromptQuorum 没有测试离线使用。"
+            "a": "据项目介绍，时间线剪辑和本地项目不依赖云服务。开源版 0.2.18 的新安装用本地 Whisper 转写，Pro 版可离线运行 22 个下载的模型。智能体仍需要你配置的模型服务商。"
           },
           {
             "q": "OpenChatCut 和 ChatCut 是同一个产品吗？",
@@ -1973,8 +2388,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "OpenChatCut 适合想让 AI 智能体在可编辑的多轨时间线上工作的人：免费版接受云端模型，或为本地模型付费购买 Pro 版。",
-          "需要留意：本地 AI 仅限 Pro 版，Pro 为专有软件且需要账号，政策没有写明公司或国家，项目自称仍在演进。未做实际测试。"
+          "如果你想要一款免费、能在本机转写、并让 AI 智能体在可继续修改的时间线上工作的编辑器，OpenChatCut 很合适。",
+          "使用前请确认：智能体的语言模型来自你的服务商；Pro 版是专有软件并需要账号；政策中未写明公司或国家；项目称仍在持续演进。"
         ]
       },
       "sources": {
@@ -1982,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[GitHub README](https://github.com/0xsline/OpenChatCut) — 功能、安装方式和许可证。",
-          "[发布页](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — 0.2.18 版本和安装包。",
+          "[0.2.18 发布页](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — 版本、安装包与默认本地 Whisper。",
           "[OpenChatCut 官网](https://openchatcut.com) — 概览和下载页。",
           "[价格](https://openchatcut.com/pricing) — Pro 方案和试用。",
           "[版本对比](https://openchatcut.com/docs/editions) — 开源版与 Pro 版。",
@@ -1999,20 +2414,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-pt.webp",
-    "title": "Análise do OpenChatCut: editor de vídeo com IA e agente de chat",
-    "seoTitle": "Análise do OpenChatCut: editor de vídeo com IA aberto",
+    "title": "OpenChatCut Review: editor IA grátis, Whisper local",
+    "seoTitle": "OpenChatCut Review: editor IA grátis, Whisper local",
     "intro": "O OpenChatCut é um editor de vídeo com IA, agente de chat e linha do tempo multipista, em uma edição gratuita de código aberto e uma edição Pro paga. A análise cobre diferenças, IA local, preços e privacidade.",
-    "metaDescription": "O OpenChatCut é um editor de vídeo com IA (AGPL) em que um agente edita uma linha do tempo real; o Pro traz modelos locais. Edições, preços, privacidade.",
-    "twitterDescription": "Análise do OpenChatCut: editor de vídeo com IA e agente sobre uma linha do tempo real. Edição AGPL gratuita, Pro com modelos locais. Sem teste prático.",
-    "audience": "Criadores de vídeo e desenvolvedores que querem que um agente de IA edite uma linha do tempo real e aceitam modelos na nuvem na edição gratuita ou pagar o Pro para ter modelos locais.",
+    "metaDescription": "OpenChatCut Review: a edição AGPL grátis transcreve com Whisper local por padrão e um agente de IA edita uma linha do tempo real. Instalação e preço.",
+    "twitterDescription": "OpenChatCut Review: editor AGPL grátis, transcrição Whisper local por padrão e um agente que edita uma linha do tempo real. Pro traz modelos offline.",
+    "audience": "Criadores de vídeo e desenvolvedores que querem que um agente de IA edite uma linha do tempo real, com transcrição local com Whisper disponível na edição gratuita de código aberto.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2026,15 +2440,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O OpenChatCut é um editor de vídeo com IA em que um agente de chat edita uma linha do tempo multipista real, com uma edição gratuita de código aberto AGPL e uma edição Pro paga, separada.** Segundo o projeto, os modelos de IA locais são um recurso do Pro, enquanto a edição de código aberto usa modelos na nuvem com suas próprias chaves de API. Esta análise se baseia no repositório, no site e na documentação, não em testes práticos.",
+    "leadAnswerBlock": "**A edição gratuita de código aberto do OpenChatCut transcreve seu material com Whisper local por padrão, e um agente de IA edita uma linha do tempo multipista real que você continua podendo mudar à mão.** Segundo o README, no modo manual padrão as mudanças do Claude Code ou do Codex chegam como um rascunho que você aprova no editor. Uma edição Pro paga, separada, acrescenta 22 modelos offline.",
     "quickAnswerTop": {
       "pt": {
         "question": "O OpenChatCut roda localmente?",
-        "answer": "Em parte, e depende da edição. Projetos e mídia ficam salvos localmente por padrão nas duas. A edição de código aberto envia as solicitações de IA ao provedor de modelos que você configurar, enquanto o Pro acrescenta 22 modelos offline para baixar, segundo a documentação do projeto.",
+        "answer": "Sim para projetos e transcrição: os arquivos ficam salvos localmente por padrão e instalações novas da versão aberta 0.2.18 transcrevem com Whisper local. O modelo de linguagem do agente vem do provedor que você configurar; segundo o projeto, o Pro acrescenta 22 modelos offline para baixar.",
         "bullets": [
           "Código aberto: AGPL-3.0-or-later, grátis. Pro: proprietário, teste de 7 dias.",
           "Preços do Pro em 22 de dezembro de 2026: US$ 199 uma vez, US$ 99 por ano ou US$ 9,90 por mês.",
-          "Código aberto 0.2.18 (13 de dezembro de 2026); Pro 6.2.0 (21 de dezembro de 2026)."
+          "Código aberto 0.2.18 (13 de dezembro de 2026); Pro 6.5.1 (30 de dezembro de 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2057,8 +2471,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "Como instalar o OpenChatCut",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Código aberto e Pro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2101,11 +2531,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Há duas edições: uma edição gratuita de código aberto AGPL (0.2.18) e uma edição Pro proprietária e paga (6.2.0).",
-          "Modelos de IA locais são um recurso do Pro; a edição de código aberto usa modelos na nuvem com suas próprias chaves.",
+          "Há duas edições: a de código aberto, gratuita sob AGPL (0.2.18), e a Pro, proprietária e paga (6.5.1).",
+          "Edição aberta e gratuita: instalações novas transcrevem com Whisper local por padrão (notas da versão 0.2.18). O Pro acrescenta 22 modelos offline.",
           "O Pro custa US$ 199 uma vez, US$ 99 por ano ou US$ 9,90 por mês após 7 dias de teste, além das tarifas dos modelos.",
           "A política de privacidade cobre o site; as solicitações de IA vão ao provedor escolhido e podem incluir mídia.",
           "O projeto diz não ter vínculo com a ChatCut, Inc."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o OpenChatCut na prática. Esta análise se baseia no repositório, nas notas de versão, no site e na documentação."
+          }
         ]
       },
       "getIt": {
@@ -2140,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Como as edições diferem](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "A versão de código aberto 0.2.18 traz instaladores DMG para Macs com Apple Silicon e Intel, um instalador Windows x64 e um AppImage Linux x64; segundo o README, os pacotes do macOS ainda não são assinados nem notarizados. O Pro 6.2.0 existe só para macOS e Windows; a página de download diz que os instaladores do macOS são notarizados e o do Windows não tem assinatura de código. O teste do Pro começa no primeiro início online e o Pro é liberado ao entrar com uma conta OpenChatCut."
+        "note": "A versão de código aberto 0.2.18 traz instaladores DMG para Macs com Apple Silicon e Intel, um instalador Windows x64 e um AppImage Linux x64; segundo o README, os pacotes do macOS ainda não são assinados nem notarizados. O Pro 6.5.1 existe só para macOS e Windows; a página de download diz que os instaladores do macOS são notarizados e o do Windows não tem assinatura de código. O teste do Pro começa no primeiro início online e o Pro é liberado ao entrar com uma conta OpenChatCut."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2152,11 +2588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "OpenChatCut": "0.2.18 código aberto (13 de dezembro de 2026); Pro 6.2.0 (21 de dezembro de 2026)"
+            "OpenChatCut": "0.2.18 código aberto (13 de dezembro de 2026); Pro 6.5.1 (30 de dezembro de 2026)"
           },
           {
             "Atributo": "Última atualização",
-            "OpenChatCut": "21 de dezembro de 2026 (últimos commits do repositório; Pro 6.2.0 no mesmo dia)"
+            "OpenChatCut": "30 de dezembro de 2026 (últimos commits do repositório; Pro 6.5.1 no mesmo dia)"
           },
           {
             "Atributo": "Licença",
@@ -2168,7 +2604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "IA",
-            "OpenChatCut": "Modelos na nuvem com suas chaves; o Pro acrescenta 22 modelos locais"
+            "OpenChatCut": "Whisper local; agente pelo seu provedor; Pro: 22 modelos"
           },
           {
             "Atributo": "Preço",
@@ -2189,11 +2625,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O README diz que o projeto é independente e não tem vínculo com o produto comercial ChatCut. Ele se descreve como em desenvolvimento ativo, com formato de projeto em mudança."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o OpenChatCut",
+        "content": [
+          "**O caminho mais curto para a edição aberta, conforme o README.**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador do seu sistema em [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18).",
+          "No macOS, autorize o aplicativo na primeira abertura, pois os pacotes abertos ainda não são assinados.",
+          "Adicione a chave de API do seu provedor de modelos em Configurações, ou entre com uma assinatura do ChatGPT pela CLI oficial do Codex.",
+          "Importe o material e deixe transcrever; instalações novas usam Whisper local.",
+          "Opcional: conecte o Claude Code com claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp.",
+          "Descreva a edição no chat e confira a mudança no editor."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O projeto não publica mínimo de RAM, CPU ou GPU; estas são as condições informadas.**"
+        ],
+        "items": [
+          "**Instaladores (0.2.18):** cerca de 570 a 750 MB, conforme o sistema.",
+          "**A partir do código:** Node.js 24.x, ou Docker Compose 2.24 ou mais recente.",
+          "**Exportação:** VideoToolbox no macOS e NVENC em Windows compatíveis, com alternativa por software.",
+          "**Docker:** renderiza apenas na CPU."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "Código aberto e Pro: o que roda onde",
         "content": [
-          "**As duas edições são softwares separados, e os modelos de IA locais existem só no Pro.** A tabela segue a comparação de edições do próprio projeto."
+          "**As duas edições podem transcrever no seu computador; o pacote de 22 modelos offline é do Pro.** As [notas da versão 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) informam que instalações novas usam Whisper local por padrão; a página de comparação das edições ainda cita transcrição na nuvem para a edição aberta."
         ],
         "columns": [
           "Item",
@@ -2213,12 +2677,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Modelos de IA locais",
-            "Código aberto": "Nenhum",
+            "Código aberto": "Transcrição Whisper local",
             "Pro": "22 modelos offline após o download"
           },
           {
             "Item": "Transcrição",
-            "Código aberto": "Transcrição na nuvem",
+            "Código aberto": "Whisper local por padrão (instalação nova)",
             "Pro": "Local com FunASR, SenseVoice ou Whisper"
           },
           {
@@ -2238,11 +2702,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Revisar um corte:** peça ao agente para conferir erros num título, o tamanho da fonte e o volume da música, e aprove cada mudança.",
+          "**Achar destaques:** transcreva um podcast e peça três trechos sobre um tema.",
+          "**Controlar pelo Codex ou Claude Code:** o agente externo trabalha numa sessão de rascunho que você aprova no editor."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Abrir o editor por HTTP simples de outro aparelho.** O README manda usar localhost, 127.0.0.1 ou HTTPS.",
+          "**O agente não lê uma pasta local no navegador.** Defina AGENT_IMPORT_ROOTS e reinicie.",
+          "**Esperar os backends do Codex ou Claude Code no Docker.** O README diz que o contêiner não os inclui.",
+          "**Ficar numa versão antiga com erros de Whisper.** Usuários os relataram em versões anteriores ([issue #120](https://github.com/0xsline/OpenChatCut/issues/120)); o mantenedor publicou correções, então atualize primeiro."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A política de privacidade cobre o site e as contas; para onde vão as solicitações de IA depende do provedor escolhido.** A PromptQuorum não executou o aplicativo nem inspecionou seu tráfego."
+          "**A política de privacidade cobre o site e as contas; para onde vão os pedidos de IA depende do provedor escolhido.**"
         ],
         "items": [
           "Projetos e mídia ficam salvos localmente por padrão (em ~/.openchatcut na edição de código aberto), segundo o README e a página Sobre.",
@@ -2293,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O OpenChatCut funciona offline?",
-            "a": "O projeto diz que a edição básica da linha do tempo e os projetos locais não dependem de serviços em nuvem e que o Pro pode executar 22 modelos baixados offline. A edição de código aberto precisa de um provedor de modelos para o agente e a transcrição. A PromptQuorum não testou o uso offline."
+            "a": "Segundo o projeto, a edição na linha do tempo e os projetos locais não dependem de serviços na nuvem. Instalações novas da versão aberta 0.2.18 transcrevem com Whisper local, e o Pro roda 22 modelos baixados offline. O agente ainda precisa do provedor de modelos configurado."
           },
           {
             "q": "O OpenChatCut é o mesmo que o ChatCut?",
@@ -2305,8 +2788,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O OpenChatCut serve a quem quer um agente de IA em uma linha do tempo multipista editável e aceita modelos na nuvem na edição gratuita ou paga o Pro para ter modelos locais.",
-          "As ressalvas: a IA local é só do Pro, o Pro é proprietário e exige conta, a política não cita empresa nem país, e o projeto se descreve como ainda em evolução. Não foi testado na prática."
+          "O OpenChatCut serve se você quer um editor gratuito que transcreve no seu computador e deixa um agente de IA trabalhar numa linha do tempo que continua editável.",
+          "Confira antes: o modelo de linguagem do agente vem do seu provedor, o Pro é proprietário e exige conta, a política não cita empresa nem país e o projeto diz que ainda está evoluindo."
         ]
       },
       "sources": {
@@ -2314,7 +2797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[README no GitHub](https://github.com/0xsline/OpenChatCut) — recursos, instalação e licença.",
-          "[Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — versão 0.2.18 e instaladores.",
+          "[Versão 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — versão, instaladores e Whisper local por padrão.",
           "[Site do OpenChatCut](https://openchatcut.com) — visão geral e página de download.",
           "[Preços](https://openchatcut.com/pricing) — planos do Pro e o teste.",
           "[Comparação das edições](https://openchatcut.com/docs/editions) — código aberto e Pro.",
@@ -2331,20 +2814,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-ar.webp",
-    "title": "مراجعة OpenChatCut: محرر فيديو بالذكاء الاصطناعي مع وكيل دردشة",
-    "seoTitle": "مراجعة OpenChatCut: محرر فيديو بالذكاء الاصطناعي",
+    "title": "مراجعة OpenChatCut: محرر فيديو مجاني مع Whisper محلي",
+    "seoTitle": "مراجعة OpenChatCut: محرر فيديو مجاني مع Whisper محلي",
     "intro": "OpenChatCut محرر فيديو بالذكاء الاصطناعي مع وكيل دردشة وخط زمني متعدد المسارات، بنسخة مفتوحة المصدر مجانية ونسخة Pro مدفوعة. تغطي المراجعة الفروق والذكاء المحلي والأسعار والخصوصية.",
-    "metaDescription": "OpenChatCut محرر فيديو برخصة AGPL يحرر فيه وكيل خطًا زمنيًا حقيقيًا، ونسخة Pro تضيف نماذج محلية. الفروق بين النسختين والأسعار والخصوصية وما يعمل محليًا.",
-    "twitterDescription": "مراجعة OpenChatCut: محرر فيديو بوكيل ذكاء اصطناعي على خط زمني حقيقي. نسخة AGPL مجانية ونسخة Pro بنماذج محلية. راجعنا المصادر دون تجربة.",
-    "audience": "صنّاع الفيديو والمطورون الذين يريدون أن يحرر وكيل ذكاء اصطناعي خطًا زمنيًا حقيقيًا، ويقبلون النماذج السحابية في النسخة المجانية أو يدفعون ثمن Pro للحصول على نماذج محلية.",
+    "metaDescription": "مراجعة OpenChatCut: النسخة المفتوحة المجانية تنسخ الصوت بـ Whisper محليًا افتراضيًا، ووكيل ذكاء اصطناعي يحرر خطًا زمنيًا حقيقيًا. التثبيت وسعر Pro.",
+    "twitterDescription": "مراجعة OpenChatCut: محرر AGPL مجاني ينسخ الصوت بـ Whisper محليًا افتراضيًا ووكيل يحرر خطًا زمنيًا حقيقيًا، وتضيف Pro نماذج تعمل دون اتصال.",
+    "audience": "صنّاع الفيديو والمطورون الذين يريدون أن يحرر وكيل ذكاء اصطناعي خطًا زمنيًا حقيقيًا، مع توفر تفريغ Whisper المحلي في النسخة المجانية مفتوحة المصدر.",
     "readTime": "قراءة 6 دقائق",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2358,15 +2840,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut محرر فيديو بالذكاء الاصطناعي يحرر فيه وكيل دردشة خطًا زمنيًا حقيقيًا متعدد المسارات، وتتوافر منه نسخة مفتوحة المصدر مجانية برخصة AGPL ونسخة Pro مدفوعة منفصلة.** بحسب المشروع، نماذج الذكاء الاصطناعي المحلية ميزة في Pro، بينما تستخدم النسخة المفتوحة نماذج سحابية بمفاتيح API الخاصة بك. تعتمد هذه المراجعة على المستودع والموقع والوثائق، لا على تجربة عملية.",
+    "leadAnswerBlock": "**النسخة المفتوحة المجانية من OpenChatCut تنسخ مقاطعك صوتيًا بنموذج Whisper محليًا افتراضيًا، ويحرر وكيل ذكاء اصطناعي خطًا زمنيًا حقيقيًا متعدد المسارات تستطيع تعديله يدويًا.** وبحسب README تصل تعديلات Claude Code أو Codex في الوضع اليدوي الافتراضي كمسودة توافق عليها داخل المحرر. وتضيف نسخة Pro المدفوعة المنفصلة 22 نموذجًا تعمل دون اتصال.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل OpenChatCut محليًا؟",
-        "answer": "جزئيًا، ويتوقف الأمر على النسخة. تُحفظ المشاريع والوسائط محليًا افتراضيًا في النسختين. ترسل النسخة المفتوحة طلبات الذكاء الاصطناعي إلى مزوّد النماذج الذي تضبطه، بينما تضيف Pro 22 نموذجًا قابلًا للتنزيل يعمل دون اتصال، بحسب وثائق المشروع.",
+        "answer": "نعم للمشاريع والنسخ الصوتي: تُحفظ الوسائط محليًا افتراضيًا، والتثبيتات الجديدة للإصدار المفتوح 0.2.18 تنسخ الصوت بـ Whisper محليًا. أما نموذج اللغة الذي يستخدمه الوكيل فمن المزوّد الذي تضبطه، وتضيف Pro وفق المشروع 22 نموذجًا قابلًا للتنزيل يعمل دون اتصال.",
         "bullets": [
           "النسخة المفتوحة: AGPL-3.0-or-later، مجانية. نسخة Pro: مغلقة المصدر، تجربة 7 أيام.",
           "أسعار Pro في 22 ديسمبر 2026: 199 دولارًا مرة واحدة، أو 99 دولارًا سنويًا، أو 9.9 دولارات شهريًا.",
-          "النسخة المفتوحة 0.2.18 (13 ديسمبر 2026)؛ نسخة Pro 6.2.0 (21 ديسمبر 2026)."
+          "النسخة المفتوحة 0.2.18 (13 ديسمبر 2026)، وPro 6.5.1 (30 ديسمبر 2026)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2389,8 +2871,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "طريقة تثبيت OpenChatCut",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "النسخة المفتوحة وPro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2433,11 +2931,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "توجد نسختان: نسخة مفتوحة المصدر مجانية برخصة AGPL (الإصدار 0.2.18) ونسخة Pro مغلقة ومدفوعة (الإصدار 6.2.0).",
-          "نماذج الذكاء الاصطناعي المحلية ميزة في Pro؛ أما النسخة المفتوحة فتستخدم نماذج سحابية بمفاتيحك الخاصة.",
+          "هناك نسختان: نسخة مفتوحة المصدر مجانية برخصة AGPL (0.2.18)، ونسخة Pro احتكارية مدفوعة (6.5.1).",
+          "النسخة المفتوحة المجانية: التثبيتات الجديدة تنسخ الصوت بـ Whisper محليًا افتراضيًا (ملاحظات الإصدار 0.2.18)، وتضيف Pro 22 نموذجًا دون اتصال.",
           "تكلّف Pro بعد تجربة 7 أيام 199 دولارًا مرة واحدة أو 99 دولارًا سنويًا أو 9.9 دولارات شهريًا، إضافة إلى رسوم النماذج.",
           "تغطي سياسة الخصوصية الموقع؛ وتذهب طلبات الذكاء الاصطناعي إلى المزوّد الذي تختاره وقد تتضمن وسائط.",
           "يذكر المشروع أنه غير مرتبط بشركة ChatCut, Inc."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum تطبيق OpenChatCut عمليًا. تستند هذه المراجعة إلى المستودع وملاحظات الإصدار والموقع والوثائق."
+          }
         ]
       },
       "getIt": {
@@ -2472,7 +2976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[كيف تختلف النسختان](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "يضم الإصدار المفتوح 0.2.18 مثبّتات DMG لأجهزة ماك بمعالج Apple Silicon وإنتل، ومثبّت ويندوز x64، وملف AppImage للينكس x64؛ وبحسب README فإن حزم macOS لم تُوقَّع أو تُوثَّق بعد. تتوافر Pro 6.2.0 لـ macOS وويندوز فقط؛ وتذكر صفحة التنزيل أن مثبّتات macOS موثّقة وأن مثبّت ويندوز غير موقّع. تبدأ تجربة Pro عند أول تشغيل متصل بالإنترنت، ويُفتح Pro بتسجيل الدخول بحساب OpenChatCut."
+        "note": "يضم الإصدار المفتوح 0.2.18 مثبّتات DMG لأجهزة ماك بمعالج Apple Silicon وإنتل، ومثبّت ويندوز x64، وملف AppImage للينكس x64؛ وبحسب README فإن حزم macOS لم تُوقَّع أو تُوثَّق بعد. تتوافر Pro 6.5.1 لـ macOS وويندوز فقط؛ وتذكر صفحة التنزيل أن مثبّتات macOS موثّقة وأن مثبّت ويندوز غير موقّع. تبدأ تجربة Pro عند أول تشغيل متصل بالإنترنت، ويُفتح Pro بتسجيل الدخول بحساب OpenChatCut."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2484,11 +2988,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "OpenChatCut": "0.2.18 للنسخة المفتوحة (13 ديسمبر 2026)؛ Pro 6.2.0 (21 ديسمبر 2026)"
+            "OpenChatCut": "النسخة المفتوحة 0.2.18 (13 ديسمبر 2026)؛ Pro 6.5.1 (30 ديسمبر 2026)"
           },
           {
             "البند": "آخر تحديث",
-            "OpenChatCut": "21 ديسمبر 2026 (آخر عمليات الإيداع في المستودع؛ وPro 6.2.0 في اليوم نفسه)"
+            "OpenChatCut": "30 ديسمبر 2026 (أحدث إيداعات المستودع؛ وPro 6.5.1 في اليوم نفسه)"
           },
           {
             "البند": "الرخصة",
@@ -2500,7 +3004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "الذكاء الاصطناعي",
-            "OpenChatCut": "نماذج سحابية بمفاتيحك؛ وتضيف Pro 22 نموذجًا محليًا"
+            "OpenChatCut": "Whisper محلي؛ الوكيل عبر مزوّدك؛ Pro: 22 نموذجًا"
           },
           {
             "البند": "السعر",
@@ -2521,11 +3025,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يذكر README أن المشروع مستقل وغير مرتبط بمنتج ChatCut التجاري. ويصف نفسه بأنه قيد التطوير النشط وأن صيغة المشروع تتغير."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "طريقة تثبيت OpenChatCut",
+        "content": [
+          "**أقصر طريق للنسخة المفتوحة وفق README.**"
+        ],
+        "numberedItems": [
+          "نزّل المثبّت المناسب لنظامك من [GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18).",
+          "في macOS وافق على تشغيل التطبيق أول مرة، لأن حزم النسخة المفتوحة غير موقّعة بعد.",
+          "أضف مفتاح API لمزوّد النماذج في الإعدادات، أو سجّل الدخول باشتراك ChatGPT عبر أداة Codex CLI الرسمية.",
+          "استورد مقاطعك ودعها تُنسخ صوتيًا؛ التثبيتات الجديدة تستخدم Whisper المحلي.",
+          "اختياري: اربط Claude Code بالأمر claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp.",
+          "صف التعديل في الدردشة ثم راجعه داخل المحرر."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**لا ينشر المشروع حدًا أدنى للذاكرة أو المعالج أو بطاقة الرسوميات؛ وهذه هي الشروط المذكورة.**"
+        ],
+        "items": [
+          "**المثبّتات (0.2.18):** نحو 570 إلى 750 ميغابايت حسب النظام.",
+          "**من الشيفرة المصدرية:** Node.js 24.x أو Docker Compose 2.24 فأحدث.",
+          "**التصدير:** VideoToolbox على macOS وNVENC على أنظمة ويندوز المتوافقة، مع بديل برمجي.",
+          "**Docker:** يعالج على المعالج المركزي فقط."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "النسخة المفتوحة وPro: ما الذي يعمل وأين",
         "content": [
-          "**النسختان برنامجان منفصلان، ونماذج الذكاء الاصطناعي المحلية موجودة في Pro فقط.** يتبع الجدول مقارنة النسختين الواردة في المشروع نفسه."
+          "**تستطيع النسختان النسخ الصوتي على جهازك، أما حزمة النماذج الـ22 التي تعمل دون اتصال فتخص Pro.** تذكر [ملاحظات الإصدار 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) أن التثبيتات الجديدة تستخدم Whisper محليًا افتراضيًا، بينما لا تزال صفحة مقارنة النسخ تذكر نسخًا سحابيًا للنسخة المفتوحة."
         ],
         "columns": [
           "البند",
@@ -2545,12 +3077,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "نماذج الذكاء الاصطناعي المحلية",
-            "النسخة المفتوحة": "لا توجد",
+            "النسخة المفتوحة": "نسخ صوتي محلي بـ Whisper",
             "Pro": "22 نموذجًا دون اتصال بعد التنزيل"
           },
           {
             "البند": "النسخ الصوتي",
-            "النسخة المفتوحة": "نسخ سحابي",
+            "النسخة المفتوحة": "Whisper محلي افتراضيًا (تثبيت جديد)",
             "Pro": "محلي عبر FunASR أو SenseVoice أو Whisper"
           },
           {
@@ -2570,11 +3102,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تدقيق المونتاج:** اطلب من الوكيل فحص أخطاء العنوان وحجم الخط ومستوى الموسيقى، ثم وافق على كل تغيير.",
+          "**إيجاد أبرز اللحظات:** انسخ حلقة بودكاست صوتيًا ثم اطلب ثلاثة مقاطع حول موضوع واحد.",
+          "**التحكم من Codex أو Claude Code:** يعمل الوكيل الخارجي في جلسة مسودة توافق عليها داخل المحرر."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**فتح المحرر من جهاز آخر عبر HTTP عادي.** يطلب README استخدام localhost أو 127.0.0.1 أو HTTPS.",
+          "**الوكيل لا يقرأ مجلدًا محليًا في جلسة المتصفح.** اضبط AGENT_IMPORT_ROOTS وأعد التشغيل.",
+          "**توقع وجود خلفيتي Codex أو Claude Code داخل Docker.** يذكر README أن الحاوية لا تتضمنهما.",
+          "**البقاء على إصدار قديم مع أخطاء Whisper المحلي.** أبلغ مستخدمون عنها في إصدارات سابقة ([المشكلة #120](https://github.com/0xsline/OpenChatCut/issues/120)) ونشر المطوّر إصلاحات لاحقًا، فحدّث أولًا."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**تغطي سياسة الخصوصية الموقع والحسابات؛ ووجهة طلبات الذكاء الاصطناعي تتوقف على المزوّد الذي تختاره.** لم تشغّل PromptQuorum التطبيق ولم تفحص حركة بياناته."
+          "**تغطي سياسة الخصوصية الموقع والحسابات، أما وجهة طلبات الذكاء الاصطناعي فتعتمد على المزوّد الذي تختاره.**"
         ],
         "items": [
           "تُحفظ المشاريع والوسائط محليًا افتراضيًا (في ~/.openchatcut للنسخة المفتوحة)، بحسب README وصفحة «حول».",
@@ -2625,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل OpenChatCut دون اتصال؟",
-            "a": "يذكر المشروع أن التحرير الأساسي على الخط الزمني والمشاريع المحلية لا يعتمدان على خدمات سحابية، وأن Pro تستطيع تشغيل 22 نموذجًا منزَّلًا دون اتصال. تحتاج النسخة المفتوحة إلى مزوّد نماذج للوكيل وللنسخ الصوتي. ولم تختبر PromptQuorum الاستخدام دون اتصال."
+            "a": "وفق المشروع لا يعتمد تحرير الخط الزمني والمشاريع المحلية على خدمات سحابية. وتنسخ التثبيتات الجديدة للإصدار المفتوح 0.2.18 الصوت بـ Whisper محليًا، وتشغّل Pro ‏22 نموذجًا منزّلًا دون اتصال. ولا يزال الوكيل يحتاج إلى مزوّد النماذج الذي تضبطه."
           },
           {
             "q": "هل OpenChatCut هو نفسه ChatCut؟",
@@ -2637,8 +3188,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يناسب OpenChatCut من يريد وكيل ذكاء اصطناعي على خط زمني متعدد المسارات قابل للتعديل، ويقبل النماذج السحابية في النسخة المجانية أو يدفع ثمن Pro للحصول على نماذج محلية.",
-          "التحفظات: الذكاء المحلي في Pro فقط، وPro مغلقة المصدر وتتطلب حسابًا، ولا تذكر السياسة شركة ولا دولة، ويصف المشروع نفسه بأنه لا يزال يتطور. لم يُختبر عمليًا."
+          "يناسبك OpenChatCut إن أردت محررًا مجانيًا ينسخ الصوت على جهازك ويترك وكيل ذكاء اصطناعي يعمل على خط زمني يبقى قابلًا للتحرير.",
+          "تحقق قبل الاعتماد: نموذج لغة الوكيل من مزوّدك، وPro احتكارية وتتطلب حسابًا، ولا تذكر السياسة شركة أو بلدًا، ويقول المشروع إنه ما زال يتطور."
         ]
       },
       "sources": {
@@ -2646,7 +3197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[README على GitHub](https://github.com/0xsline/OpenChatCut) — الميزات وطرق التثبيت والرخصة.",
-          "[الإصدارات](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — الإصدار 0.2.18 والمثبّتات.",
+          "[الإصدار 0.2.18](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — الإصدار والمثبّتات وWhisper المحلي الافتراضي.",
           "[موقع OpenChatCut](https://openchatcut.com) — نظرة عامة وصفحة التنزيل.",
           "[الأسعار](https://openchatcut.com/pricing) — خطط Pro والتجربة.",
           "[مقارنة النسختين](https://openchatcut.com/docs/editions) — المفتوحة مقابل Pro.",
@@ -2663,20 +3214,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
-    "heroImage": "/images/openchatcut-review-hero-ko.webp",
-    "title": "OpenChatCut 리뷰: 채팅 에이전트가 있는 AI 영상 편집기",
-    "seoTitle": "OpenChatCut 리뷰: 오픈소스 AI 영상 편집기",
+    "title": "OpenChatCut 리뷰: 로컬 Whisper 무료 AI 영상편집기",
+    "seoTitle": "OpenChatCut 리뷰: 로컬 Whisper 무료 AI 영상편집기",
     "intro": "OpenChatCut은 채팅 에이전트와 멀티트랙 타임라인을 갖춘 AI 영상 편집기로, 무료 오픈소스 에디션과 유료 Pro 에디션이 있습니다. 두 에디션의 차이, 로컬 AI, 가격, 개인정보를 다룹니다.",
-    "metaDescription": "OpenChatCut은 에이전트가 실제 타임라인을 편집하는 AGPL AI 영상 편집기이며 Pro는 로컬 모델을 더합니다. 에디션 차이, 가격, 개인정보를 정리했습니다.",
-    "twitterDescription": "OpenChatCut 리뷰: 에이전트가 실제 타임라인을 편집하는 AI 영상 편집기. 무료 AGPL 에디션과 로컬 모델이 있는 유료 Pro. 자료만 확인했으며 테스트하지 않았습니다.",
-    "audience": "실제 타임라인을 AI 에이전트가 편집하길 원하고, 무료 에디션에서는 클라우드 모델을 받아들이거나 로컬 모델을 위해 Pro 에디션을 구매할 수 있는 영상 제작자와 개발자.",
+    "metaDescription": "OpenChatCut 리뷰: 무료 AGPL 버전은 새 설치 시 로컬 Whisper 받아쓰기가 기본이며, AI 에이전트가 실제 타임라인을 편집합니다. 설치 방법, Pro 가격, 개인정보.",
+    "twitterDescription": "OpenChatCut 리뷰: 로컬 Whisper 받아쓰기가 기본인 무료 AGPL 편집기. 에이전트가 타임라인을 편집하고 Pro는 오프라인 모델을 추가합니다.",
+    "audience": "AI 에이전트가 실제 타임라인을 편집하길 원하는 영상 제작자와 개발자를 위한 도구로, 무료 오픈소스 에디션에서 로컬 Whisper 전사를 쓸 수 있습니다.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2690,15 +3240,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OpenChatCut은 채팅 에이전트가 실제 멀티트랙 타임라인을 편집하는 AI 영상 편집기로, 무료 AGPL 오픈소스 에디션과 별도의 유료 Pro 에디션이 있습니다.** 프로젝트에 따르면 로컬 AI 모델은 Pro 기능이고, 오픈소스 에디션은 사용자의 API 키로 클라우드 모델을 씁니다. 이 리뷰는 저장소, 웹사이트, 문서에 근거하며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**OpenChatCut의 무료 오픈소스 버전은 기본으로 로컬 Whisper가 영상을 받아쓰고, AI 에이전트가 직접 수정할 수 있는 실제 멀티트랙 타임라인을 편집합니다.** README에 따르면 Claude Code나 Codex의 변경은 기본 수동 모드에서 초안으로 전달되며 편집기에서 승인합니다. 별도의 유료 Pro 에디션은 오프라인 모델 22개를 추가합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "OpenChatCut은 로컬에서 실행되나요?",
-        "answer": "일부만 그렇고 에디션에 따라 다릅니다. 두 에디션 모두 프로젝트와 미디어를 기본적으로 로컬에 저장합니다. 오픈소스 에디션은 설정한 모델 제공업체로 AI 요청을 보내고, Pro는 프로젝트 문서에 따르면 내려받아 오프라인으로 쓰는 모델 22개를 추가합니다.",
+        "answer": "프로젝트와 받아쓰기는 로컬에서 됩니다. 미디어는 기본적으로 로컬에 저장되고, 오픈소스 0.2.18을 새로 설치하면 로컬 Whisper로 받아씁니다. 에이전트의 언어 모델은 설정한 제공업체의 것이며, 프로젝트에 따르면 Pro는 내려받는 오프라인 모델 22개를 추가합니다.",
         "bullets": [
           "오픈소스: AGPL-3.0-or-later, 무료. Pro: 독점 소프트웨어, 7일 체험.",
           "2026년 12월 22일 기준 Pro 가격: 일시불 199달러, 연 99달러, 월 9.9달러.",
-          "오픈소스 0.2.18(2026년 12월 13일), Pro 6.2.0(2026년 12월 21일)."
+          "오픈소스 0.2.18(2026년 12월 13일), Pro 6.5.1(2026년 12월 30일)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2721,8 +3271,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-openchatcut"
       },
       {
+        "label": "OpenChatCut 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "오픈소스와 Pro",
         "anchor": "editions-and-local-ai"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2765,11 +3331,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "에디션은 두 가지로, 무료 AGPL 오픈소스 에디션(0.2.18)과 독점 소프트웨어인 유료 Pro 에디션(6.2.0)입니다.",
-          "로컬 AI 모델은 Pro 기능이며, 오픈소스 에디션은 사용자의 키로 클라우드 모델을 씁니다.",
+          "에디션은 두 가지입니다. AGPL 무료 오픈소스(0.2.18)와 독점 유료 Pro(6.5.1)입니다.",
+          "무료 오픈소스 버전: 새 설치는 로컬 Whisper 받아쓰기가 기본입니다(0.2.18 릴리스 노트). Pro는 오프라인 모델 22개를 추가합니다.",
           "Pro는 7일 체험 뒤 일시불 199달러, 연 99달러, 월 9.9달러이며 모델 사용료는 별도입니다.",
           "개인정보 처리방침은 웹사이트를 다루며, AI 요청은 선택한 제공업체로 가고 미디어가 포함될 수 있습니다.",
           "프로젝트는 ChatCut, Inc.와 무관하다고 밝힙니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 OpenChatCut을 직접 테스트하지 않았습니다. 이 리뷰는 저장소, 릴리스 노트, 웹사이트, 문서를 근거로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2804,7 +3376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[두 에디션의 차이](https://openchatcut.com/docs/editions)"
           }
         ],
-        "note": "오픈소스 0.2.18에는 Apple Silicon과 Intel Mac용 DMG 설치 파일, x64 Windows 설치 파일, x64 Linux AppImage가 있으며, README에 따르면 macOS 패키지는 아직 서명이나 공증이 되어 있지 않습니다. Pro 6.2.0은 macOS와 Windows용으로만 제공되며, 다운로드 페이지에 따르면 macOS 설치 파일은 공증되었고 Windows 설치 파일은 코드 서명이 없습니다. Pro 체험은 처음 온라인으로 실행할 때 시작되고, OpenChatCut 계정으로 로그인하면 Pro가 활성화됩니다."
+        "note": "오픈소스 0.2.18에는 Apple Silicon과 Intel Mac용 DMG 설치 파일, x64 Windows 설치 파일, x64 Linux AppImage가 있으며, README에 따르면 macOS 패키지는 아직 서명이나 공증이 되어 있지 않습니다. Pro 6.5.1은 macOS와 Windows용으로만 제공되며, 다운로드 페이지에 따르면 macOS 설치 파일은 공증되었고 Windows 설치 파일은 코드 서명이 없습니다. Pro 체험은 처음 온라인으로 실행할 때 시작되고, OpenChatCut 계정으로 로그인하면 Pro가 활성화됩니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2816,11 +3388,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "OpenChatCut": "오픈소스 0.2.18(2026년 12월 13일), Pro 6.2.0(2026년 12월 21일)"
+            "OpenChatCut": "0.2.18 오픈소스(2026년 12월 13일), Pro 6.5.1(2026년 12월 30일)"
           },
           {
             "항목": "최근 업데이트",
-            "OpenChatCut": "2026년 12월 21일(저장소 최신 커밋, Pro 6.2.0도 같은 날)"
+            "OpenChatCut": "2026년 12월 30일(저장소 최신 커밋, Pro 6.5.1도 같은 날)"
           },
           {
             "항목": "라이선스",
@@ -2832,7 +3404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "AI",
-            "OpenChatCut": "사용자의 키로 클라우드 모델, Pro는 로컬 모델 22개 추가"
+            "OpenChatCut": "로컬 Whisper; 에이전트는 설정한 제공업체; Pro는 22개 모델"
           },
           {
             "항목": "가격",
@@ -2853,11 +3425,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README는 이 프로젝트가 독립적이며 상용 제품 ChatCut과 무관하다고 밝힙니다. 또한 활발히 개발 중이며 프로젝트 형식이 바뀔 수 있다고 설명합니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "OpenChatCut 설치 방법",
+        "content": [
+          "**README를 따른 오픈소스 버전의 가장 짧은 순서입니다.**"
+        ],
+        "numberedItems": [
+          "[GitHub Releases](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18)에서 운영체제에 맞는 설치 파일을 내려받습니다.",
+          "macOS에서는 첫 실행 때 앱을 허용합니다. 오픈소스 패키지는 아직 서명이 없습니다.",
+          "설정에 모델 제공업체의 API 키를 넣거나, 공식 Codex CLI를 통해 ChatGPT 구독으로 로그인합니다.",
+          "영상을 가져와 받아쓰기를 실행합니다. 새 설치는 로컬 Whisper를 사용합니다.",
+          "선택: claude mcp add --transport http openchatcut http://localhost:5199/api/external-mcp/mcp 로 Claude Code를 연결합니다.",
+          "채팅으로 편집을 설명한 뒤 편집기에서 변경 사항을 확인합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**프로젝트는 최소 RAM, CPU, GPU를 공개하지 않습니다. 공개된 조건은 다음과 같습니다.**"
+        ],
+        "items": [
+          "**설치 파일(0.2.18):** 시스템에 따라 약 570~750MB.",
+          "**소스에서 실행:** Node.js 24.x 또는 Docker Compose 2.24 이상.",
+          "**내보내기:** macOS는 VideoToolbox, 호환되는 Windows는 NVENC, 안 되면 소프트웨어 방식.",
+          "**Docker:** CPU로만 렌더링합니다."
+        ]
+      },
       "details": {
         "id": "editions-and-local-ai",
         "title": "오픈소스와 Pro: 무엇이 어디서 실행되는가",
         "content": [
-          "**두 에디션은 별개의 소프트웨어이며 로컬 AI 모델은 Pro에만 있습니다.** 표는 프로젝트 자체의 에디션 비교를 따릅니다."
+          "**두 에디션 모두 내 컴퓨터에서 받아쓸 수 있고, 22개 오프라인 모델 묶음은 Pro에 속합니다.** [0.2.18 릴리스 노트](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18)는 새 설치의 기본값이 로컬 Whisper라고 밝힙니다. 프로젝트의 에디션 비교 페이지에는 아직 오픈소스가 클라우드 받아쓰기라고 적혀 있습니다."
         ],
         "columns": [
           "항목",
@@ -2877,12 +3477,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "로컬 AI 모델",
-            "오픈소스": "없음",
+            "오픈소스": "로컬 Whisper 받아쓰기",
             "Pro": "내려받은 뒤 오프라인으로 쓰는 22개"
           },
           {
             "항목": "음성 기록",
-            "오픈소스": "클라우드 음성 기록",
+            "오픈소스": "기본 로컬 Whisper(새 설치)",
             "Pro": "FunASR, SenseVoice, Whisper로 로컬 처리"
           },
           {
@@ -2902,11 +3502,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**편집본 교정:** 에이전트에게 제목 오타, 글자 크기, 음악 음량을 점검하게 하고 변경을 하나씩 승인합니다.",
+          "**하이라이트 찾기:** 팟캐스트를 받아쓴 뒤 한 주제의 하이라이트 세 개를 요청합니다.",
+          "**Codex나 Claude Code로 조작:** 외부 에이전트는 초안 세션에서 작업하고 편집기에서 승인해야 반영됩니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**다른 기기에서 일반 HTTP로 편집기를 여는 것.** README는 localhost, 127.0.0.1 또는 HTTPS를 사용하라고 합니다.",
+          "**브라우저 세션에서 에이전트가 로컬 폴더를 읽지 못함.** AGENT_IMPORT_ROOTS를 설정하고 다시 시작합니다.",
+          "**Docker에 Codex나 Claude Code 백엔드가 있다고 기대하는 것.** README에 따르면 컨테이너에는 없습니다.",
+          "**옛 버전에서 로컬 Whisper 오류를 계속 겪는 것.** 이전 버전에서 사용자 보고가 있었고([이슈 #120](https://github.com/0xsline/OpenChatCut/issues/120)) 이후 버전에 수정이 배포됐으니 먼저 업데이트하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개인정보 처리방침은 웹사이트와 계정을 다루며, AI 요청이 어디로 가는지는 선택한 제공업체에 달려 있습니다.** PromptQuorum은 앱을 실행하거나 트래픽을 점검하지 않았습니다."
+          "**개인정보 처리방침은 웹사이트와 계정을 다루며, AI 요청이 가는 곳은 선택한 제공업체에 따라 달라집니다.**"
         ],
         "items": [
           "README와 소개 페이지에 따르면 프로젝트와 미디어는 기본적으로 로컬에 저장됩니다(오픈소스 에디션은 ~/.openchatcut).",
@@ -2957,7 +3576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "OpenChatCut은 오프라인에서 쓸 수 있나요?",
-            "a": "프로젝트는 기본 타임라인 편집과 로컬 프로젝트가 클라우드 서비스에 의존하지 않으며 Pro는 내려받은 모델 22개를 오프라인으로 실행할 수 있다고 밝힙니다. 오픈소스 에디션은 에이전트와 음성 기록에 모델 제공업체가 필요합니다. PromptQuorum은 오프라인 사용을 시험하지 않았습니다."
+            "a": "프로젝트에 따르면 타임라인 편집과 로컬 프로젝트는 클라우드 서비스에 의존하지 않습니다. 오픈소스 0.2.18 새 설치는 로컬 Whisper로 받아쓰고, Pro는 내려받은 22개 모델을 오프라인으로 실행합니다. 에이전트에는 설정한 모델 제공업체가 여전히 필요합니다."
           },
           {
             "q": "OpenChatCut은 ChatCut과 같은 제품인가요?",
@@ -2969,8 +3588,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "OpenChatCut은 편집 가능한 멀티트랙 타임라인에서 AI 에이전트를 쓰고 싶고, 무료 에디션에서는 클라우드 모델을 받아들이거나 로컬 모델을 위해 Pro를 구매할 수 있는 분에게 맞습니다.",
-          "유의할 점: 로컬 AI는 Pro 전용이고, Pro는 독점 소프트웨어이며 계정이 필요하고, 방침은 회사나 국가를 밝히지 않으며, 프로젝트 스스로 아직 발전 중이라고 설명합니다. 직접 테스트하지는 않았습니다."
+          "내 컴퓨터에서 받아쓰고, 계속 수정할 수 있는 타임라인에서 AI 에이전트가 작업하는 무료 편집기를 원한다면 OpenChatCut이 맞습니다.",
+          "도입 전 확인: 에이전트의 언어 모델은 사용자의 제공업체에서 오고, Pro는 독점 소프트웨어이며 계정이 필요합니다. 처리방침에는 회사나 국가가 적혀 있지 않고, 프로젝트는 아직 발전 중이라고 밝힙니다."
         ]
       },
       "sources": {
@@ -2978,7 +3597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[GitHub README](https://github.com/0xsline/OpenChatCut) — 기능, 설치 방법, 라이선스.",
-          "[릴리스](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — 0.2.18 버전과 설치 파일.",
+          "[0.2.18 릴리스](https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18) — 버전, 설치 파일, 로컬 Whisper 기본값.",
           "[OpenChatCut 웹사이트](https://openchatcut.com) — 개요와 다운로드 페이지.",
           "[가격](https://openchatcut.com/pricing) — Pro 요금제와 체험.",
           "[에디션 비교](https://openchatcut.com/docs/editions) — 오픈소스와 Pro.",
@@ -2994,5 +3613,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

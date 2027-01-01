@@ -9,7 +9,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -19,9 +19,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/loyal-ai-review-hero-en.webp",
     "title": "Loyal Review (Formerly Underdog): Invite-Only Personal AI for Mac, Local by the Maker's Account",
     "seoTitle": "Loyal (Underdog) Review: Invite-Only Personal AI for Mac",
-    "intro": "Loyal, formerly called Underdog, is a free personal AI app from Loyal AI for Macs with Apple silicon, with a Windows beta. According to the maker, its own small language and speech models run on your computer and handle email, calendar, meeting notes, dictation and errands. Access is by invite only. This review covers what runs where, the invite and licence terms, the privacy statements and what PromptQuorum could not verify.",
-    "metaDescription": "Loyal (formerly Underdog) is a free, invite-only personal AI for Mac. The maker says its models run on your computer. Access, licences, privacy and limits checked.",
-    "twitterDescription": "Loyal (formerly Underdog) review: free, invite-only personal AI for Mac and a Windows beta; the maker says its models run on your computer. Vendor claims attributed, not hands-on tested.",
+    "intro": "Loyal, formerly called Underdog, is a free personal AI app from Loyal AI for Macs with Apple silicon, with a Windows beta. According to the maker, its own small language and speech models run on your computer and handle email, calendar, meeting notes, dictation and errands. Access is by invite only. This review covers what runs where, how to get access, the licences, the privacy statements and alternatives.",
+    "metaDescription": "Loyal Review: a free, invite-only personal AI for Mac with openly published models that the maker says run on your computer. Access, setup, privacy.",
+    "twitterDescription": "Loyal (formerly Underdog) review: free, invite-only personal AI for Mac and a Windows beta; the maker says its models run on your computer.",
     "audience": "Mac users who want an assistant for email, calendar, meeting notes and dictation and need to know how to get access, where data goes, which licences apply and which claims are unverified.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -36,11 +36,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal, formerly Underdog, is a free, invite-only personal AI app for Mac that, according to its maker, runs its own models on your computer to handle email, calendar, meeting notes and dictation.** A Windows beta exists, iPhone and iPad are listed as coming soon, and the app is closed source. This review rests on the maker's own pages and its Hugging Face model cards, not on hands-on testing.",
+    "leadAnswerBlock": "**Loyal, formerly Underdog, is a free personal AI for Mac whose maker publishes its own models on Hugging Face and says they run on your computer.** It handles email, calendar, meeting notes and dictation; access is by invite only, a Windows beta exists and the app itself is closed source.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Loyal run its AI locally?",
-        "answer": "Yes, according to the maker. The home page says summaries, drafts and answers come from a model running on your computer, and the privacy policy says Loyal sends your data to no third-party AI service and runs no server-side AI. Mail syncs directly between your computer and your email provider. PromptQuorum did not verify this with a network capture.",
+        "answer": "Yes, according to the maker. The home page says summaries, drafts and answers come from a model running on your computer, and the privacy policy says Loyal sends your data to no third-party AI service and runs no server-side AI. Mail syncs directly between your computer and your email provider. The maker also publishes its models openly, including [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb), a 27B-class model packed into one 6.16 GB file under Apache-2.0.",
         "bullets": [
           "Free, but invite-only: the download page asks for an invite email or link and saves your place in line if you have none.",
           "Mac with Apple silicon today; a Windows beta for 64-bit PCs; iPhone and iPad are listed as coming soon.",
@@ -67,8 +67,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "How to Get Started with Loyal",
+        "anchor": "setup"
+      },
+      {
         "label": "Models and Hardware",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "Local Models",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -112,9 +128,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Made by Loyal AI (Automaton Research Inc. dba Loyal AI); free, invite-only beta for Macs with Apple silicon, a Windows beta for 64-bit PCs, iPhone and iPad listed as coming soon.",
-          "According to the maker, the models run on your computer and no content goes to a cloud AI service; mail syncs directly between your computer and your provider. PromptQuorum did not verify this.",
+          "According to the maker, the models run on your computer and no content goes to a cloud AI service; mail syncs directly between your computer and your provider.",
           "The app is closed source. The maker's Underdog Poodle, Woof, Saluki and Bark model weights on Hugging Face are CC BY-NC 4.0 (non-commercial); its newer Loyal 6GB and Pack of Pups models are Apache-2.0.",
-          "The newest release note read is 1.4.21 from 29 October 2026, and the product was renamed to Loyal after that. Not hands-on tested."
+          "Newest release note read: 1.4.21 from 29 October 2026; the product was renamed to Loyal after that."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Loyal or checked its network traffic; statements about models and privacy are the maker’s."
+          }
         ]
       },
       "getIt": {
@@ -217,12 +239,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The release notes name features such as Buy with Link, where Loyal pays with a one-time Link card that you approve (1.4.1), songs written in chat (1.4.21) and a Health beta app. The product was called Underdog until recently: the download and Windows pages read from copies dated 12 and 14 December 2026 say that Underdog is now Loyal, and the models keep the Underdog prefix."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Get Started with Loyal",
+        "content": [
+          "**Start with an invite.**"
+        ],
+        "numberedItems": [
+          "Open the [download page](https://loyal.ai/download) and enter the email your invite went to, or an invite link; without one you join the queue.",
+          "Install the app on a Mac with Apple silicon, or the members-only Windows beta on a 64-bit PC.",
+          "Connect your Google or Microsoft accounts for mail and calendar.",
+          "Let the app download its model; the 1.4.7 notes give 3.1 GB for the default Poodle 4B.",
+          "Decide whether to leave usage sharing on."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "Models and Hardware",
         "content": [
           "**The maker says the app runs its own models: Poodle 4B as the default since version 1.4.7, the larger Saluki 27B, Woof, and Bark 3.0 for speech.** The 1.4.7 notes give a 3.1 GB download for Poodle 4B. The Saluki page says its 7.89 GB file runs on a 16 GB laptop, and the Bark 3.0 model card describes a 163 MB English speech model.",
-          "The models are downloaded from Hugging Face and, per the Hugging Face notes, run through llama.cpp and Apple MLX. On Windows you pick the model that fits your PC. PromptQuorum did not install Loyal or run any of these models."
+          "The models are downloaded from Hugging Face and, per the Hugging Face notes, run through llama.cpp and Apple MLX. On Windows you pick the model that fits your PC."
         ],
         "columns": [
           "Item",
@@ -259,6 +295,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Models",
+        "content": [
+          "**You can also get the maker’s models on their own.** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) (Apache-2.0) is one 6.16 GB GGUF file with a 262K context window; its model card says it needs a llama.cpp build with the included patch. Between 22 and 24 December 2026 the maker also published [Loyal Puli 30B](https://huggingface.co/LoyalAI) files under its own custom licence."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Inbox:** mail sorted into Important, Calendar, News and Other with drafted replies (Windows page).",
+          "**Meetings and dictation:** meeting notes and dictation handled by the app on your computer, according to the maker.",
+          "**Errands:** the browser agent works in your own browser and asks before it buys, pays, sends or deletes, according to the maker."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Switching off usage sharing and expecting silence.** The daily check-in (app version and whether you opened the app) still runs.",
+          "**Using the Underdog weights commercially.** Poodle, Woof, Saluki and Bark are CC BY-NC 4.0, non-commercial.",
+          "**Loading Loyal 6GB in stock llama.cpp.** The model card requires its patch.",
+          "**Recording others without consent.** The terms make that your responsibility."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
@@ -270,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The Mac app and the website have an account: the maker receives your email address, membership status and a daily check-in (app version and whether you opened the app), plus daily usage counts without message content if you leave sharing on; you can switch usage sharing off, but the check-in still runs.",
           "Crash reports and feedback are sent only if you choose to send them. A feedback chat attached to a rating is first passed through a model that removes personal details, which the policy says can miss some. Posts you make for other members are visible to them.",
           "The policy says the website uses advertising pixels and PostHog analytics, while the apps have no advertising or third-party analytics SDK.",
-          "The security page lists penetration tests by Hacktron AI and Zellic as completed, audits by OtterSec and an independent researcher as under way, a CASA assessment by Leviathan Security Group and Google's approval to read Gmail and Calendar, and says a \"Naval mode\" switch makes Loyal talk only to the servers it needs. PromptQuorum did not check any of this or inspect network traffic.",
+          "The security page lists penetration tests by Hacktron AI and Zellic as completed, audits by OtterSec and an independent researcher as under way, a CASA assessment by Leviathan Security Group and Google's approval to read Gmail and Calendar, and says a \"Naval mode\" switch makes Loyal talk only to the servers it needs.",
           "The terms call Loyal early software that may change, break or lose data, say AI output can be wrong, make you responsible for mail sent as you and for getting consent before recording others, and say it is free with a personal licence to run it on your Macs."
         ]
       },
@@ -324,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does Loyal work offline?",
-            "a": "The maker says the models run on your computer, and the 1.4.7 notes say Loyal tells you plainly when you have no internet. Mail sync, web errands and model downloads from Hugging Face need a connection. PromptQuorum did not test offline use."
+            "a": "The maker says the models run on your computer, and the 1.4.7 notes say Loyal tells you plainly when you have no internet. Mail sync, web errands and model downloads from Hugging Face need a connection."
           },
           {
             "q": "Which languages does Loyal support?",
@@ -345,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Loyal suits Mac users who can get an invite and want a free assistant for email, calendar, meeting notes and dictation whose models, according to the maker, run on the computer, with open model cards that show what the maker runs.",
-          "The reservations: access is invite-only and the Windows build is a beta, the app is closed source, the release notes stop at 29 October 2026 although the product was renamed afterwards, the Poodle, Woof, Saluki and Bark weights are non-commercial, the maker's privacy and security statements were not verified, and PromptQuorum did not test the app hands-on."
+          "Keep in mind: access is invite-only, the Windows build is a beta, the app is closed source, the release notes read stop at 29 October 2026, and the Poodle, Woof, Saluki and Bark weights are non-commercial."
         ]
       },
       "sources": {
@@ -371,9 +433,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://loyal.ai",
+    "nugget": {
+      "angle": "openly published local models behind a free Mac assistant",
+      "fact": "Loyal AI publishes its models on Hugging Face; Loyal 6GB is a 27B-class ternary model in one 6.16 GB GGUF under Apache-2.0.",
+      "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -381,11 +450,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/loyal-ai-review-hero-de.webp",
-    "title": "Loyal im Test (früher Underdog): Persönliche KI für den Mac nur auf Einladung, laut Hersteller lokal",
-    "seoTitle": "Loyal (Underdog) im Test: KI für den Mac nur per Einladung",
-    "intro": "Loyal, früher Underdog genannt, ist eine kostenlose persönliche KI-App von Loyal AI für Macs mit Apple Silicon, dazu gibt es eine Windows-Beta. Laut Hersteller laufen eigene kleine Sprach- und Spracherkennungsmodelle auf Ihrem Rechner und übernehmen E-Mail, Kalender, Meeting-Notizen, Diktat und Besorgungen. Der Zugang ist nur auf Einladung möglich. Der Test behandelt, was wo läuft, die Einladungs- und Lizenzbedingungen, die Datenschutzangaben und offene Punkte.",
-    "metaDescription": "Loyal (früher Underdog) ist eine kostenlose persönliche KI für den Mac, nur per Einladung. Laut Hersteller laufen die Modelle lokal. Zugang, Lizenzen, Datenschutz geprüft.",
-    "twitterDescription": "Loyal (früher Underdog) im Test: kostenlose persönliche KI für den Mac nur auf Einladung, Windows-Beta; laut Hersteller laufen die Modelle auf Ihrem Rechner. Herstellerangaben zugeordnet, nicht praktisch getestet.",
+    "title": "Loyal Review (früher Underdog): Persönliche KI für den Mac nur auf Einladung, laut Hersteller lokal",
+    "seoTitle": "Loyal (Underdog) Review: KI für den Mac nur per Einladung",
+    "intro": "Loyal, früher Underdog genannt, ist eine kostenlose persönliche KI-App von Loyal AI für Macs mit Apple Silicon, dazu gibt es eine Windows-Beta. Laut Hersteller laufen eigene kleine Sprach- und Spracherkennungsmodelle auf Ihrem Rechner und übernehmen E-Mail, Kalender, Meeting-Notizen, Diktat und Besorgungen. Der Zugang ist nur auf Einladung möglich. Hier geht es darum, was wo läuft, wie Sie Zugang bekommen, um Lizenzen, Datenschutzangaben und Alternativen.",
+    "metaDescription": "Loyal Review: kostenlose persönliche KI für den Mac per Einladung, mit offen veröffentlichten Modellen. Zugang, Einrichtung, Lizenzen, Datenschutz.",
+    "twitterDescription": "Loyal (früher Underdog) Review: kostenlose persönliche KI für den Mac nur auf Einladung, Windows-Beta; laut Hersteller laufen die Modelle auf dem Rechner.",
     "audience": "Mac-Nutzer, die einen Assistenten für E-Mail, Kalender, Meeting-Notizen und Diktat suchen und wissen müssen, wie man Zugang bekommt, wohin die Daten gehen, welche Lizenzen gelten und welche Angaben ungeprüft sind.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -400,11 +469,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal, früher Underdog, ist eine kostenlose persönliche KI-App für den Mac, die man nur auf Einladung bekommt und die laut Hersteller eigene Modelle auf Ihrem Rechner ausführt, um E-Mail, Kalender, Meeting-Notizen und Diktat zu erledigen.** Es gibt eine Windows-Beta, iPhone und iPad sind als „bald verfügbar“ aufgeführt, und die App ist Closed Source. Der Test stützt sich auf die eigenen Seiten des Herstellers und seine Modellkarten auf Hugging Face, nicht auf praktische Tests.",
+    "leadAnswerBlock": "**Loyal (früher Underdog) ist eine kostenlose persönliche KI für den Mac, deren Hersteller eigene Modelle auf Hugging Face veröffentlicht und sagt, dass sie auf Ihrem Rechner laufen.** Die App erledigt E-Mail, Kalender, Meeting-Notizen und Diktat; Zugang gibt es nur per Einladung, eine Windows-Beta existiert, und die App selbst ist Closed Source.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft die KI von Loyal lokal?",
-        "answer": "Ja, laut Hersteller. Die Startseite sagt, Zusammenfassungen, Entwürfe und Antworten kämen von einem Modell auf Ihrem Rechner, und laut Datenschutzerklärung schickt Loyal Ihre Daten an keinen KI-Dienst Dritter und betreibt keine serverseitige KI. E-Mails werden direkt zwischen Ihrem Rechner und Ihrem E-Mail-Anbieter synchronisiert. PromptQuorum hat das nicht per Netzwerkmitschnitt geprüft.",
+        "answer": "Ja, laut Hersteller. Die Startseite sagt, Zusammenfassungen, Entwürfe und Antworten kämen von einem Modell auf Ihrem Rechner, und laut Datenschutzerklärung schickt Loyal Ihre Daten an keinen KI-Dienst Dritter und betreibt keine serverseitige KI. E-Mails werden direkt zwischen Ihrem Rechner und Ihrem E-Mail-Anbieter synchronisiert. Der Hersteller veröffentlicht seine Modelle zudem offen, darunter [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb), ein Modell der 27B-Klasse in einer einzigen 6,16-GB-Datei unter Apache-2.0.",
         "bullets": [
           "Kostenlos, aber nur auf Einladung: Die Download-Seite verlangt eine Einladungs-E-Mail oder einen Einladungslink und reiht Sie sonst in die Warteschlange ein.",
           "Heute ein Mac mit Apple Silicon; eine Windows-Beta für 64-Bit-PCs; iPhone und iPad sind als „bald verfügbar“ aufgeführt.",
@@ -431,8 +500,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "So starten Sie mit Loyal",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelle und Hardware",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "Lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -476,9 +561,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Von Loyal AI (Automaton Research Inc. dba Loyal AI); kostenlose Beta nur auf Einladung für Macs mit Apple Silicon, Windows-Beta für 64-Bit-PCs, iPhone und iPad als „bald verfügbar“ aufgeführt.",
-          "Laut Hersteller laufen die Modelle auf Ihrem Rechner, und kein Inhalt geht an einen Cloud-KI-Dienst; E-Mails werden direkt zwischen Ihrem Rechner und Ihrem Anbieter synchronisiert. PromptQuorum hat das nicht geprüft.",
+          "Laut Hersteller laufen die Modelle auf Ihrem Rechner, und kein Inhalt geht an einen Cloud-KI-Dienst; E-Mails werden direkt zwischen Ihrem Rechner und Ihrem Anbieter synchronisiert.",
           "Die App ist Closed Source. Die Gewichte der Underdog-Modelle Poodle, Woof, Saluki und Bark auf Hugging Face stehen unter CC BY-NC 4.0 (nicht kommerziell); die neueren Modelle Loyal 6GB und Pack of Pups stehen unter Apache-2.0.",
-          "Die zuletzt gelesene Release-Notiz ist 1.4.21 vom 29. Oktober 2026; danach wurde das Produkt in Loyal umbenannt. Nicht praktisch getestet."
+          "Zuletzt gelesene Release-Notiz: 1.4.21 vom 29. Oktober 2026; danach wurde das Produkt in Loyal umbenannt."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Loyal nicht selbst getestet und den Netzwerkverkehr nicht geprüft; Angaben zu Modellen und Datenschutz stammen vom Hersteller."
+          }
         ]
       },
       "getIt": {
@@ -581,12 +672,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Release-Notizen nennen Funktionen wie „Buy with Link“, bei dem Loyal mit einer von Ihnen bestätigten Einmal-Karte von Link bezahlt (1.4.1), im Chat geschriebene Songs (1.4.21) und eine Health-Beta-App. Das Produkt hieß bis vor Kurzem Underdog: Die Download- und die Windows-Seite, gelesen aus Kopien vom 12. und 14. Dezember 2026, sagen sinngemäß, Underdog heiße jetzt Loyal, und die Modelle tragen weiter das Präfix Underdog."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "So starten Sie mit Loyal",
+        "content": [
+          "**Am Anfang steht eine Einladung.**"
+        ],
+        "numberedItems": [
+          "Öffnen Sie die [Download-Seite](https://loyal.ai/download) und geben Sie die eingeladene E-Mail-Adresse oder den Einladungslink ein; ohne beides kommen Sie in die Warteschlange.",
+          "Installieren Sie die App auf einem Mac mit Apple Silicon oder die Windows-Beta für Mitglieder auf einem 64-Bit-PC.",
+          "Verbinden Sie Google- oder Microsoft-Konten für Mail und Kalender.",
+          "Lassen Sie das Modell laden; die Notizen zu 1.4.7 nennen 3,1 GB für das Standardmodell Poodle 4B.",
+          "Entscheiden Sie, ob die Nutzungsfreigabe an bleibt."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "Modelle und Hardware",
         "content": [
           "**Laut Hersteller nutzt die App eigene Modelle: Poodle 4B als Standard seit Version 1.4.7, das größere Saluki 27B, Woof und Bark 3.0 für Sprache.** Die Notizen zu 1.4.7 nennen für Poodle 4B einen Download von 3,1 GB. Die Saluki-Seite sagt, die 7,89-GB-Datei laufe auf einem Laptop mit 16 GB, und die Modellkarte von Bark 3.0 beschreibt ein 163 MB großes englisches Spracherkennungsmodell.",
-          "Die Modelle werden von Hugging Face geladen und laufen laut den Hugging-Face-Angaben über llama.cpp und Apple MLX. Unter Windows wählen Sie das Modell, das zu Ihrem PC passt. PromptQuorum hat Loyal nicht installiert und keines dieser Modelle ausgeführt."
+          "Die Modelle werden von Hugging Face geladen und laufen laut den Hugging-Face-Angaben über llama.cpp und Apple MLX. Unter Windows wählen Sie das Modell, das zu Ihrem PC passt."
         ],
         "columns": [
           "Punkt",
@@ -623,6 +728,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Lokale Modelle",
+        "content": [
+          "**Die Modelle des Herstellers gibt es auch einzeln.** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) (Apache-2.0) ist eine 6,16-GB-GGUF-Datei mit 262K Kontext; laut Modellkarte braucht sie ein llama.cpp mit dem beigelegten Patch. Zwischen dem 22. und 24. Dezember 2026 erschienen außerdem [Loyal-Puli-30B-Dateien](https://huggingface.co/LoyalAI) unter einer eigenen Lizenz."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Postfach:** Mails nach Wichtig, Kalender, News und Sonstiges sortiert, mit Antwortentwürfen (Windows-Seite).",
+          "**Meetings und Diktat:** Notizen und Diktat laut Hersteller auf Ihrem Rechner.",
+          "**Besorgungen:** Der Browser-Agent arbeitet in Ihrem Browser und fragt laut Hersteller vor Kaufen, Zahlen, Senden oder Löschen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Nutzungsfreigabe abschalten und Funkstille erwarten.** Der tägliche Check-in (App-Version, App geöffnet) läuft weiter.",
+          "**Underdog-Gewichte kommerziell nutzen.** Poodle, Woof, Saluki und Bark stehen unter CC BY-NC 4.0 (nicht kommerziell).",
+          "**Loyal 6GB in unverändertem llama.cpp laden.** Die Modellkarte verlangt ihren Patch.",
+          "**Andere ohne Zustimmung aufnehmen.** Laut Bedingungen liegt das in Ihrer Verantwortung."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
@@ -634,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Mac-App und die Website haben ein Konto: Der Hersteller erhält Ihre E-Mail-Adresse, den Mitgliedsstatus und einen täglichen Check-in (App-Version und ob Sie die App geöffnet haben), dazu tägliche Nutzungszahlen ohne Nachrichteninhalte, solange Sie die Freigabe nicht abschalten; die Nutzungsfreigabe lässt sich ausschalten, der Check-in läuft aber weiter.",
           "Absturzberichte und Feedback werden nur gesendet, wenn Sie das wählen. Ein an eine Bewertung angehängter Feedback-Chat wird zuerst durch ein Modell geleitet, das persönliche Angaben entfernt und laut Erklärung manche übersehen kann. Beiträge, die Sie für andere Mitglieder posten, sind für diese sichtbar.",
           "Laut Erklärung nutzt die Website Werbe-Pixel und PostHog-Analysen, während die Apps kein Werbe-SDK und kein Analyse-SDK von Dritten enthalten.",
-          "Die Sicherheitsseite nennt abgeschlossene Penetrationstests von Hacktron AI und Zellic, laufende Audits von OtterSec und einer unabhängigen Forscherin bzw. einem Forscher, eine CASA-Prüfung durch Leviathan Security Group sowie die Freigabe von Google für den Zugriff auf Gmail und Kalender; außerdem soll ein Schalter „Naval mode“ dafür sorgen, dass Loyal nur mit den nötigen Servern spricht. PromptQuorum hat nichts davon geprüft und keinen Netzwerkverkehr untersucht.",
+          "Die Sicherheitsseite nennt abgeschlossene Penetrationstests von Hacktron AI und Zellic, laufende Audits von OtterSec und einer unabhängigen Forscherin bzw. einem Forscher, eine CASA-Prüfung durch Leviathan Security Group sowie die Freigabe von Google für den Zugriff auf Gmail und Kalender; außerdem soll ein Schalter „Naval mode“ dafür sorgen, dass Loyal nur mit den nötigen Servern spricht.",
           "Die Nutzungsbedingungen nennen Loyal eine frühe Software, die sich ändern, ausfallen oder Daten verlieren kann, weisen darauf hin, dass KI-Ausgaben falsch sein können, machen Sie für in Ihrem Namen gesendete Mails und für die Einwilligung beim Aufnehmen anderer verantwortlich und nennen Loyal kostenlos, mit einer persönlichen Lizenz zum Betrieb auf Ihren Macs."
         ]
       },
@@ -688,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Funktioniert Loyal offline?",
-            "a": "Der Hersteller sagt, die Modelle liefen auf Ihrem Rechner, und die Notizen zu 1.4.7 besagen, Loyal teile Ihnen klar mit, wenn Sie kein Internet haben. E-Mail-Synchronisierung, Web-Besorgungen und Modell-Downloads von Hugging Face brauchen eine Verbindung. PromptQuorum hat die Offline-Nutzung nicht getestet."
+            "a": "Der Hersteller sagt, die Modelle liefen auf Ihrem Rechner, und die Notizen zu 1.4.7 besagen, Loyal teile Ihnen klar mit, wenn Sie kein Internet haben. E-Mail-Synchronisierung, Web-Besorgungen und Modell-Downloads von Hugging Face brauchen eine Verbindung."
           },
           {
             "q": "Welche Sprachen unterstützt Loyal?",
@@ -709,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Loyal passt zu Mac-Nutzern, die eine Einladung bekommen und einen kostenlosen Assistenten für E-Mail, Kalender, Meeting-Notizen und Diktat suchen, dessen Modelle laut Hersteller auf dem Rechner laufen, mit offenen Modellkarten, die zeigen, was der Hersteller einsetzt.",
-          "Die Vorbehalte: Der Zugang ist nur auf Einladung möglich und der Windows-Build ist eine Beta, die App ist Closed Source, die Release-Notizen enden am 29. Oktober 2026, obwohl das Produkt danach umbenannt wurde, die Gewichte von Poodle, Woof, Saluki und Bark sind nicht kommerziell nutzbar, die Datenschutz- und Sicherheitsangaben des Herstellers wurden nicht geprüft, und PromptQuorum hat die App nicht praktisch getestet."
+          "Beachten: Zugang nur auf Einladung, Windows-Build als Beta, App Closed Source, gelesene Release-Notizen bis 29. Oktober 2026, und die Gewichte von Poodle, Woof, Saluki und Bark sind nicht kommerziell nutzbar."
         ]
       },
       "sources": {
@@ -737,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -745,11 +876,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/loyal-ai-review-hero-es.webp",
-    "title": "Reseña de Loyal (antes Underdog): IA personal para Mac solo con invitación, local según el desarrollador",
-    "seoTitle": "Reseña de Loyal (Underdog): IA para Mac con invitación",
-    "intro": "Loyal, antes llamada Underdog, es una app gratuita de IA personal de Loyal AI para Mac con Apple silicon, con una beta para Windows. Según el desarrollador, sus propios modelos pequeños de lenguaje y de voz se ejecutan en tu ordenador y se encargan del correo, el calendario, las notas de reuniones, el dictado y los recados. El acceso es solo con invitación. La reseña cubre qué se ejecuta dónde, las condiciones de invitación y de licencia, las declaraciones de privacidad y lo que PromptQuorum no pudo verificar.",
-    "metaDescription": "Loyal (antes Underdog) es una IA personal gratuita para Mac, solo con invitación. El desarrollador dice que sus modelos se ejecutan en tu ordenador. Acceso, licencias y privacidad revisados.",
-    "twitterDescription": "Reseña de Loyal (antes Underdog): IA personal gratuita para Mac solo con invitación y beta para Windows; el desarrollador dice que sus modelos corren en tu ordenador. Afirmaciones atribuidas, sin prueba práctica.",
+    "title": "Loyal (antes Underdog) Review: IA personal para Mac solo con invitación, local según el desarrollador",
+    "seoTitle": "Loyal (Underdog) Review: IA para Mac con invitación",
+    "intro": "Loyal, antes llamada Underdog, es una app gratuita de IA personal de Loyal AI para Mac con Apple silicon, con una beta para Windows. Según el desarrollador, sus propios modelos pequeños de lenguaje y de voz se ejecutan en tu ordenador y se encargan del correo, el calendario, las notas de reuniones, el dictado y los recados. El acceso es solo con invitación. Esta reseña explica qué se ejecuta dónde, cómo acceder, las licencias, la privacidad y las alternativas.",
+    "metaDescription": "Loyal Review: IA personal gratuita para Mac con invitación y modelos publicados abiertamente. Acceso, instalación, licencias, privacidad y alternativas.",
+    "twitterDescription": "Loyal (antes Underdog) Review: IA personal gratuita para Mac solo con invitación y beta para Windows; según el desarrollador, los modelos corren en tu equipo.",
     "audience": "Usuarios de Mac que quieren un asistente para correo, calendario, notas de reuniones y dictado y necesitan saber cómo obtener acceso, adónde van los datos, qué licencias se aplican y qué afirmaciones no están verificadas.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -764,11 +895,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal, antes Underdog, es una app gratuita de IA personal para Mac, solo con invitación, que según su desarrollador ejecuta modelos propios en tu ordenador para gestionar correo, calendario, notas de reuniones y dictado.** Existe una beta para Windows, iPhone y iPad figuran como «próximamente» y la app es de código cerrado. Esta reseña se basa en las páginas del propio desarrollador y en sus fichas de modelos en Hugging Face, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Loyal (antes Underdog) es una IA personal gratuita para Mac cuyo desarrollador publica sus propios modelos en Hugging Face y afirma que funcionan en tu ordenador.** Gestiona correo, calendario, notas de reuniones y dictado; el acceso es solo con invitación, existe una beta para Windows y la app es de código cerrado.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Loyal ejecuta su IA en local?",
-        "answer": "Sí, según el desarrollador. La página de inicio dice que los resúmenes, borradores y respuestas vienen de un modelo que se ejecuta en tu ordenador, y la política de privacidad afirma que Loyal no envía tus datos a ningún servicio de IA de terceros y no usa IA en servidor. El correo se sincroniza directamente entre tu ordenador y tu proveedor de correo. PromptQuorum no lo verificó con una captura de red.",
+        "answer": "Sí, según el desarrollador. La página de inicio dice que los resúmenes, borradores y respuestas vienen de un modelo que se ejecuta en tu ordenador, y la política de privacidad afirma que Loyal no envía tus datos a ningún servicio de IA de terceros y no usa IA en servidor. El correo se sincroniza directamente entre tu ordenador y tu proveedor de correo. El desarrollador también publica sus modelos abiertamente, entre ellos [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb), un modelo de clase 27B en un solo archivo de 6,16 GB bajo Apache-2.0.",
         "bullets": [
           "Gratis, pero solo con invitación: la página de descarga pide el correo de la invitación o un enlace de invitación y, si no tienes, te guarda un puesto en la cola.",
           "Hoy, un Mac con Apple silicon; una beta para PC de 64 bits con Windows; iPhone y iPad figuran como «próximamente».",
@@ -795,8 +926,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "Cómo empezar con Loyal",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos y hardware",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "Modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -840,9 +987,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "De Loyal AI (Automaton Research Inc. dba Loyal AI); beta gratuita solo con invitación para Mac con Apple silicon, beta para PC de 64 bits con Windows, iPhone y iPad figuran como «próximamente».",
-          "Según el desarrollador, los modelos se ejecutan en tu ordenador y ningún contenido va a un servicio de IA en la nube; el correo se sincroniza directamente entre tu ordenador y tu proveedor. PromptQuorum no lo verificó.",
+          "Según el desarrollador, los modelos se ejecutan en tu ordenador y ningún contenido va a un servicio de IA en la nube; el correo se sincroniza directamente entre tu ordenador y tu proveedor.",
           "La app es de código cerrado. Los pesos de los modelos Underdog Poodle, Woof, Saluki y Bark en Hugging Face usan CC BY-NC 4.0 (no comercial); sus modelos más nuevos Loyal 6GB y Pack of Pups usan Apache-2.0.",
-          "La última nota de versión leída es la 1.4.21 del 29 de octubre de 2026, y el producto pasó a llamarse Loyal después. Sin prueba práctica."
+          "Última nota de versión leída: 1.4.21 del 29 de octubre de 2026; después el producto pasó a llamarse Loyal."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Loyal de forma práctica ni ha revisado su tráfico de red; las afirmaciones sobre modelos y privacidad son del desarrollador."
+          }
         ]
       },
       "getIt": {
@@ -945,12 +1098,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las notas de versión mencionan funciones como Buy with Link, en la que Loyal paga con una tarjeta de un solo uso de Link que tú apruebas (1.4.1), canciones escritas en el chat (1.4.21) y una app Health en beta. El producto se llamaba Underdog hasta hace poco: las páginas de descarga y de Windows, leídas en copias del 12 y el 14 de diciembre de 2026, dicen que Underdog ahora es Loyal, y los modelos conservan el prefijo Underdog."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo empezar con Loyal",
+        "content": [
+          "**Todo empieza con una invitación.**"
+        ],
+        "numberedItems": [
+          "Abre la [página de descarga](https://loyal.ai/download) e introduce el correo invitado o el enlace de invitación; sin ellos entras en la lista de espera.",
+          "Instala la app en un Mac con Apple silicon, o la beta de Windows para miembros en un PC de 64 bits.",
+          "Conecta tus cuentas de Google o Microsoft para correo y calendario.",
+          "Deja que descargue el modelo; las notas 1.4.7 indican 3,1 GB para Poodle 4B, el predeterminado.",
+          "Decide si dejas activado el envío de datos de uso."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "Modelos y hardware",
         "content": [
           "**El desarrollador dice que la app usa modelos propios: Poodle 4B como modelo predeterminado desde la versión 1.4.7, el más grande Saluki 27B, Woof y Bark 3.0 para voz.** Las notas de 1.4.7 indican una descarga de 3.1 GB para Poodle 4B. La página de Saluki dice que su archivo de 7.89 GB funciona en un portátil de 16 GB, y la ficha de Bark 3.0 describe un modelo de reconocimiento de voz en inglés de 163 MB.",
-          "Los modelos se descargan de Hugging Face y, según las notas de Hugging Face, se ejecutan con llama.cpp y Apple MLX. En Windows eliges el modelo que encaja con tu PC. PromptQuorum no instaló Loyal ni ejecutó ninguno de estos modelos."
+          "Los modelos se descargan de Hugging Face y, según las notas de Hugging Face, se ejecutan con llama.cpp y Apple MLX. En Windows eliges el modelo que encaja con tu PC."
         ],
         "columns": [
           "Elemento",
@@ -987,6 +1154,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales",
+        "content": [
+          "**Los modelos del desarrollador también se pueden obtener por separado.** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) (Apache-2.0) es un archivo GGUF de 6,16 GB con 262K de contexto; su ficha exige llama.cpp con el parche incluido. Entre el 22 y el 24 de diciembre de 2026 también publicó archivos [Loyal Puli 30B](https://huggingface.co/LoyalAI) con licencia propia."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Bandeja de entrada:** correo ordenado en Important, Calendar, News y Other con respuestas redactadas (página de Windows).",
+          "**Reuniones y dictado:** notas y dictado en tu equipo, según el desarrollador.",
+          "**Recados:** el agente usa tu navegador y pregunta antes de comprar, pagar, enviar o borrar, según el desarrollador."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Desactivar el uso compartido y esperar silencio.** El registro diario (versión y si abriste la app) sigue activo.",
+          "**Usar los pesos Underdog con fines comerciales.** Poodle, Woof, Saluki y Bark son CC BY-NC 4.0, no comercial.",
+          "**Cargar Loyal 6GB en llama.cpp sin cambios.** La ficha exige su parche.",
+          "**Grabar a otros sin consentimiento.** Los términos lo dejan bajo tu responsabilidad."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
@@ -998,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La app para Mac y el sitio web tienen cuenta: el desarrollador recibe tu correo electrónico, el estado de tu membresía y un registro diario (versión de la app y si abriste la app), además de recuentos diarios de uso sin contenido de mensajes si dejas activado el uso compartido; puedes desactivarlo, pero el registro diario sigue ejecutándose.",
           "Los informes de fallos y los comentarios solo se envían si tú decides enviarlos. Un chat adjunto a una valoración pasa primero por un modelo que elimina datos personales, que según la política puede pasar por alto algunos. Lo que publicas para otros miembros les resulta visible.",
           "La política dice que el sitio web usa píxeles publicitarios y analítica de PostHog, mientras que las apps no incluyen SDK publicitario ni de analítica de terceros.",
-          "La página de seguridad enumera pruebas de penetración de Hacktron AI y Zellic como terminadas, auditorías de OtterSec y de una investigadora o investigador independiente como en curso, una evaluación CASA de Leviathan Security Group y la aprobación de Google para leer Gmail y Calendar, y dice que un interruptor «Naval mode» hace que Loyal hable solo con los servidores que necesita. PromptQuorum no comprobó nada de esto ni inspeccionó el tráfico de red.",
+          "La página de seguridad enumera pruebas de penetración de Hacktron AI y Zellic como terminadas, auditorías de OtterSec y de una investigadora o investigador independiente como en curso, una evaluación CASA de Leviathan Security Group y la aprobación de Google para leer Gmail y Calendar, y dice que un interruptor «Naval mode» hace que Loyal hable solo con los servidores que necesita.",
           "Los términos describen Loyal como software temprano que puede cambiar, fallar o perder datos, advierten de que la salida de la IA puede ser errónea, te hacen responsable del correo enviado en tu nombre y de obtener consentimiento antes de grabar a otras personas, y dicen que es gratis con una licencia personal para ejecutarlo en tus Mac."
         ]
       },
@@ -1052,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Funciona Loyal sin conexión?",
-            "a": "El desarrollador dice que los modelos se ejecutan en tu ordenador, y las notas de 1.4.7 dicen que Loyal te avisa con claridad cuando no tienes internet. La sincronización del correo, los recados web y las descargas de modelos desde Hugging Face necesitan conexión. PromptQuorum no probó el uso sin conexión."
+            "a": "El desarrollador dice que los modelos se ejecutan en tu ordenador, y las notas de 1.4.7 dicen que Loyal te avisa con claridad cuando no tienes internet. La sincronización del correo, los recados web y las descargas de modelos desde Hugging Face necesitan conexión."
           },
           {
             "q": "¿Qué idiomas admite Loyal?",
@@ -1073,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Loyal encaja con usuarios de Mac que pueden conseguir una invitación y quieren un asistente gratuito para correo, calendario, notas de reuniones y dictado cuyos modelos, según el desarrollador, se ejecutan en el ordenador, con fichas de modelos abiertas que muestran lo que usa el desarrollador.",
-          "Las reservas: el acceso es solo con invitación y la versión para Windows es una beta, la app es de código cerrado, las notas de versión terminan el 29 de octubre de 2026 aunque el producto cambió de nombre después, los pesos de Poodle, Woof, Saluki y Bark son no comerciales, las declaraciones de privacidad y seguridad del desarrollador no se verificaron y PromptQuorum no probó la app en la práctica."
+          "Ten en cuenta: acceso solo con invitación, versión de Windows en beta, app de código cerrado, notas de versión leídas hasta el 29 de octubre de 2026 y pesos Poodle, Woof, Saluki y Bark no comerciales."
         ]
       },
       "sources": {
@@ -1101,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1109,11 +1302,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/loyal-ai-review-hero-fr.webp",
-    "title": "Test de Loyal (ex-Underdog) : IA personnelle pour Mac sur invitation, locale selon l’éditeur",
-    "seoTitle": "Test de Loyal (Underdog) : IA pour Mac sur invitation",
-    "intro": "Loyal, anciennement appelée Underdog, est une application gratuite d’IA personnelle de Loyal AI pour les Mac à puce Apple, avec une bêta pour Windows. Selon l’éditeur, ses propres petits modèles de langage et de reconnaissance vocale s’exécutent sur votre ordinateur et gèrent e-mails, agenda, notes de réunion, dictée et courses. L’accès se fait uniquement sur invitation. Ce test couvre ce qui s’exécute où, les conditions d’invitation et de licence, les déclarations de confidentialité et ce que PromptQuorum n’a pas pu vérifier.",
-    "metaDescription": "Loyal (ex-Underdog) est une IA personnelle gratuite pour Mac, sur invitation. L’éditeur dit que ses modèles tournent sur votre ordinateur. Accès, licences et confidentialité vérifiés.",
-    "twitterDescription": "Test de Loyal (ex-Underdog) : IA personnelle gratuite pour Mac sur invitation, bêta Windows ; l’éditeur dit que ses modèles tournent sur votre ordinateur. Déclarations attribuées, non testé en pratique.",
+    "title": "Loyal (ex-Underdog) Review : IA personnelle pour Mac sur invitation, locale selon l’éditeur",
+    "seoTitle": "Loyal (Underdog) Review : IA pour Mac sur invitation",
+    "intro": "Loyal, anciennement appelée Underdog, est une application gratuite d’IA personnelle de Loyal AI pour les Mac à puce Apple, avec une bêta pour Windows. Selon l’éditeur, ses propres petits modèles de langage et de reconnaissance vocale s’exécutent sur votre ordinateur et gèrent e-mails, agenda, notes de réunion, dictée et courses. L’accès se fait uniquement sur invitation. Cet avis explique ce qui tourne où, comment obtenir un accès, les licences, la confidentialité et les alternatives.",
+    "metaDescription": "Loyal Review : IA personnelle gratuite pour Mac sur invitation, avec des modèles publiés ouvertement. Accès, installation, licences, confidentialité.",
+    "twitterDescription": "Loyal (ex-Underdog) Review : IA personnelle gratuite pour Mac sur invitation, bêta Windows ; selon l’éditeur, les modèles tournent sur votre ordinateur.",
     "audience": "Utilisateurs de Mac qui veulent un assistant pour e-mails, agenda, notes de réunion et dictée et doivent savoir comment obtenir l’accès, où vont les données, quelles licences s’appliquent et quelles déclarations ne sont pas vérifiées.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1128,11 +1321,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal, anciennement Underdog, est une application gratuite d’IA personnelle pour Mac, sur invitation, qui selon son éditeur exécute ses propres modèles sur votre ordinateur pour gérer e-mails, agenda, notes de réunion et dictée.** Une bêta pour Windows existe, l’iPhone et l’iPad sont annoncés comme « bientôt disponibles » et l’application est à code fermé. Ce test repose sur les pages de l’éditeur et sur ses fiches de modèles Hugging Face, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Loyal (ex-Underdog) est une IA personnelle gratuite pour Mac dont l’éditeur publie ses propres modèles sur Hugging Face et dit qu’ils tournent sur votre ordinateur.** Elle gère e-mails, agenda, notes de réunion et dictée ; l’accès se fait sur invitation, une bêta Windows existe et l’application est propriétaire.",
     "quickAnswerTop": {
       "fr": {
         "question": "Loyal exécute-t-elle son IA en local ?",
-        "answer": "Oui, selon l’éditeur. La page d’accueil dit que les résumés, brouillons et réponses viennent d’un modèle qui tourne sur votre ordinateur, et la politique de confidentialité affirme que Loyal n’envoie vos données à aucun service d’IA tiers et n’utilise pas d’IA côté serveur. Le courrier se synchronise directement entre votre ordinateur et votre fournisseur de messagerie. PromptQuorum ne l’a pas vérifié par une capture réseau.",
+        "answer": "Oui, selon l’éditeur. La page d’accueil dit que les résumés, brouillons et réponses viennent d’un modèle qui tourne sur votre ordinateur, et la politique de confidentialité affirme que Loyal n’envoie vos données à aucun service d’IA tiers et n’utilise pas d’IA côté serveur. Le courrier se synchronise directement entre votre ordinateur et votre fournisseur de messagerie. L’éditeur publie aussi ses modèles ouvertement, dont [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb), un modèle de classe 27B dans un seul fichier de 6,16 Go sous Apache-2.0.",
         "bullets": [
           "Gratuite, mais sur invitation : la page de téléchargement demande l’e-mail de l’invitation ou un lien d’invitation et, sinon, vous met en file d’attente.",
           "Aujourd’hui, un Mac à puce Apple ; une bêta pour PC Windows 64 bits ; l’iPhone et l’iPad sont annoncés comme « bientôt disponibles ».",
@@ -1159,8 +1352,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "Bien démarrer avec Loyal",
+        "anchor": "setup"
+      },
+      {
         "label": "Modèles et matériel",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "Modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1204,9 +1413,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Éditée par Loyal AI (Automaton Research Inc. dba Loyal AI) ; bêta gratuite sur invitation pour Mac à puce Apple, bêta Windows pour PC 64 bits, iPhone et iPad annoncés comme « bientôt disponibles ».",
-          "Selon l’éditeur, les modèles tournent sur votre ordinateur et aucun contenu ne part vers un service d’IA dans le cloud ; le courrier se synchronise directement entre votre ordinateur et votre fournisseur. PromptQuorum ne l’a pas vérifié.",
+          "Selon l’éditeur, les modèles tournent sur votre ordinateur et aucun contenu ne part vers un service d’IA dans le cloud ; le courrier se synchronise directement entre votre ordinateur et votre fournisseur.",
           "L’application est à code fermé. Les poids des modèles Underdog Poodle, Woof, Saluki et Bark sur Hugging Face sont sous CC BY-NC 4.0 (non commercial) ; ses modèles plus récents Loyal 6GB et Pack of Pups sont sous Apache-2.0.",
-          "La dernière note de version lue est la 1.4.21 du 29 octobre 2026, et le produit a été renommé Loyal ensuite. Non testé en pratique."
+          "Dernière note de version lue : 1.4.21 du 29 octobre 2026 ; le produit a ensuite été renommé Loyal."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Loyal en conditions réelles ni vérifié son trafic réseau ; les déclarations sur les modèles et la confidentialité sont celles de l’éditeur."
+          }
         ]
       },
       "getIt": {
@@ -1309,12 +1524,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les notes de version citent des fonctions comme Buy with Link, où Loyal paie avec une carte à usage unique de Link que vous approuvez (1.4.1), des chansons écrites dans le chat (1.4.21) et une application Health en bêta. Le produit s’appelait Underdog jusqu’à récemment : les pages de téléchargement et Windows, lues dans des copies des 12 et 14 décembre 2026, disent qu’Underdog s’appelle désormais Loyal, et les modèles gardent le préfixe Underdog."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Bien démarrer avec Loyal",
+        "content": [
+          "**Tout commence par une invitation.**"
+        ],
+        "numberedItems": [
+          "Ouvrez la [page de téléchargement](https://loyal.ai/download) et saisissez l’e-mail invité ou le lien d’invitation ; sinon vous rejoignez la file d’attente.",
+          "Installez l’app sur un Mac Apple silicon, ou la bêta Windows réservée aux membres sur un PC 64 bits.",
+          "Connectez vos comptes Google ou Microsoft pour le courrier et l’agenda.",
+          "Laissez le modèle se télécharger ; les notes 1.4.7 indiquent 3,1 Go pour Poodle 4B, le modèle par défaut.",
+          "Décidez si le partage d’usage reste activé."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "Modèles et matériel",
         "content": [
           "**L’éditeur indique que l’application utilise ses propres modèles : Poodle 4B par défaut depuis la version 1.4.7, le plus grand Saluki 27B, Woof et Bark 3.0 pour la voix.** Les notes de 1.4.7 donnent un téléchargement de 3.1 Go pour Poodle 4B. La page de Saluki dit que son fichier de 7.89 Go tourne sur un portable de 16 Go, et la fiche de Bark 3.0 décrit un modèle anglais de reconnaissance vocale de 163 Mo.",
-          "Les modèles sont téléchargés depuis Hugging Face et, d’après les notes de Hugging Face, s’exécutent via llama.cpp et Apple MLX. Sous Windows, vous choisissez le modèle adapté à votre PC. PromptQuorum n’a pas installé Loyal ni exécuté ces modèles."
+          "Les modèles sont téléchargés depuis Hugging Face et, d’après les notes de Hugging Face, s’exécutent via llama.cpp et Apple MLX. Sous Windows, vous choisissez le modèle adapté à votre PC."
         ],
         "columns": [
           "Élément",
@@ -1351,6 +1580,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux",
+        "content": [
+          "**Les modèles de l’éditeur s’obtiennent aussi séparément.** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) (Apache-2.0) est un fichier GGUF de 6,16 Go avec 262K de contexte ; sa fiche demande une version de llama.cpp avec le correctif fourni. Entre le 22 et le 24 décembre 2026, des fichiers [Loyal Puli 30B](https://huggingface.co/LoyalAI) sont aussi parus sous une licence propre."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Boîte de réception :** courrier trié en Important, Calendar, News et Other, avec réponses rédigées (page Windows).",
+          "**Réunions et dictée :** notes et dictée sur votre ordinateur, selon l’éditeur.",
+          "**Courses en ligne :** l’agent navigue dans votre navigateur et demande avant d’acheter, payer, envoyer ou supprimer, selon l’éditeur."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Couper le partage d’usage en attendant le silence.** Le check-in quotidien (version, ouverture de l’app) continue.",
+          "**Utiliser les poids Underdog à des fins commerciales.** Poodle, Woof, Saluki et Bark sont sous CC BY-NC 4.0, non commerciale.",
+          "**Charger Loyal 6GB dans llama.cpp standard.** La fiche du modèle exige son correctif.",
+          "**Enregistrer autrui sans consentement.** Les conditions vous en rendent responsable."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
@@ -1362,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "L’application Mac et le site web ont un compte : l’éditeur reçoit votre adresse e-mail, votre statut de membre et un enregistrement quotidien (version de l’application et ouverture ou non de l’application), ainsi que des compteurs d’usage quotidiens sans contenu de message si vous laissez le partage activé ; vous pouvez le désactiver, mais l’enregistrement quotidien continue.",
           "Les rapports de plantage et les retours ne sont envoyés que si vous choisissez de les envoyer. Une conversation jointe à une évaluation passe d’abord par un modèle qui retire les informations personnelles, ce qui, selon la politique, peut en laisser passer. Ce que vous publiez pour d’autres membres leur est visible.",
           "La politique dit que le site web utilise des pixels publicitaires et l’analyse PostHog, alors que les applications n’incluent ni SDK publicitaire ni SDK d’analyse tiers.",
-          "La page de sécurité présente comme terminés des tests d’intrusion de Hacktron AI et de Zellic, comme en cours des audits d’OtterSec et d’un chercheur indépendant, une évaluation CASA de Leviathan Security Group et l’approbation de Google pour lire Gmail et Agenda, et indique qu’un interrupteur « Naval mode » limite Loyal aux seuls serveurs nécessaires. PromptQuorum n’a rien vérifié de cela ni inspecté le trafic réseau.",
+          "La page de sécurité présente comme terminés des tests d’intrusion de Hacktron AI et de Zellic, comme en cours des audits d’OtterSec et d’un chercheur indépendant, une évaluation CASA de Leviathan Security Group et l’approbation de Google pour lire Gmail et Agenda, et indique qu’un interrupteur « Naval mode » limite Loyal aux seuls serveurs nécessaires.",
           "Les conditions décrivent Loyal comme un logiciel précoce qui peut changer, tomber en panne ou perdre des données, avertissent que les sorties de l’IA peuvent être fausses, vous rendent responsable des e-mails envoyés en votre nom et du consentement avant d’enregistrer d’autres personnes, et indiquent que l’application est gratuite, avec une licence personnelle pour l’exécuter sur vos Mac."
         ]
       },
@@ -1416,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Loyal fonctionne-t-elle hors ligne ?",
-            "a": "L’éditeur dit que les modèles tournent sur votre ordinateur, et les notes de 1.4.7 indiquent que Loyal vous le signale clairement quand vous n’avez pas d’internet. La synchronisation du courrier, les courses sur le web et les téléchargements de modèles depuis Hugging Face exigent une connexion. PromptQuorum n’a pas testé l’usage hors ligne."
+            "a": "L’éditeur dit que les modèles tournent sur votre ordinateur, et les notes de 1.4.7 indiquent que Loyal vous le signale clairement quand vous n’avez pas d’internet. La synchronisation du courrier, les courses sur le web et les téléchargements de modèles depuis Hugging Face exigent une connexion."
           },
           {
             "q": "Quelles langues Loyal prend-elle en charge ?",
@@ -1437,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Loyal convient aux utilisateurs de Mac qui peuvent obtenir une invitation et veulent un assistant gratuit pour e-mails, agenda, notes de réunion et dictée dont les modèles, selon l’éditeur, tournent sur l’ordinateur, avec des fiches de modèles ouvertes qui montrent ce que l’éditeur exécute.",
-          "Les réserves : l’accès se fait uniquement sur invitation et la version Windows est une bêta, l’application est à code fermé, les notes de version s’arrêtent au 29 octobre 2026 alors que le produit a été renommé ensuite, les poids de Poodle, Woof, Saluki et Bark sont non commerciaux, les déclarations de confidentialité et de sécurité de l’éditeur n’ont pas été vérifiées et PromptQuorum n’a pas testé l’application en pratique."
+          "À garder en tête : accès sur invitation, version Windows en bêta, application propriétaire, notes de version lues arrêtées au 29 octobre 2026, et poids Poodle, Woof, Saluki et Bark non commerciaux."
         ]
       },
       "sources": {
@@ -1465,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1475,9 +1730,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/loyal-ai-review-hero-ja.webp",
     "title": "Loyal（旧Underdog）レビュー：招待制のMac向けパーソナルAI、メーカーによればローカル動作",
     "seoTitle": "Loyal（旧Underdog）レビュー：招待制のMac向けAI",
-    "intro": "Loyal（旧称Underdog）は、Loyal AIが提供するApple silicon搭載Mac向けの無料パーソナルAIアプリで、Windows版はベータです。メーカーによると、独自の小型言語モデルと音声モデルがパソコン上で動き、メール、カレンダー、会議メモ、音声入力、用事の代行を担います。利用は招待制です。このレビューでは、どこで何が動くか、招待とライセンスの条件、プライバシーの説明、PromptQuorumが確認できなかった点を扱います。",
+    "intro": "Loyal（旧称Underdog）は、Loyal AIが提供するApple silicon搭載Mac向けの無料パーソナルAIアプリで、Windows版はベータです。メーカーによると、独自の小型言語モデルと音声モデルがパソコン上で動き、メール、カレンダー、会議メモ、音声入力、用事の代行を担います。利用は招待制です。このレビューでは、何がどこで動くか、利用方法、ライセンス、プライバシー、代替ツールを解説します。",
     "metaDescription": "Loyal（旧Underdog）は招待制の無料パーソナルAI（Mac向け）。メーカーによるとモデルはパソコン上で動作。入手方法、ライセンス、プライバシー、制約を確認しました。",
-    "twitterDescription": "Loyal（旧Underdog）レビュー：招待制の無料パーソナルAI（Mac向け、Windowsはベータ）。メーカーによるとモデルはパソコン上で動作。メーカーの主張として記載し、実機検証はしていません。",
+    "twitterDescription": "Loyal（旧Underdog）レビュー：招待制の無料パーソナルAI。Mac版とWindowsベータ版があり、開発元はモデルがPC上で動くと説明しています。",
     "audience": "メール、カレンダー、会議メモ、音声入力のアシスタントを探すMacユーザーで、入手方法、データの行き先、適用されるライセンス、未検証の主張を知りたい方。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1492,11 +1747,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal（旧Underdog）は、招待制の無料パーソナルAIアプリ（Mac向け）で、メーカーによると独自モデルをパソコン上で動かし、メール、カレンダー、会議メモ、音声入力を処理します。** Windows版ベータがあり、iPhoneとiPadは「近日対応」とされ、アプリはクローズドソースです。このレビューはメーカー自身のページとHugging Faceのモデルカードに基づいており、実機での検証はしていません。",
+    "leadAnswerBlock": "**Loyal（旧Underdog）は、開発元が自社モデルをHugging Faceで公開し、そのモデルがあなたのPCで動くと説明している、Mac向けの無料パーソナルAIです。** メール、カレンダー、会議メモ、音声入力に対応します。利用は招待制で、Windows版はベータ、アプリ本体はソース非公開です。",
     "quickAnswerTop": {
       "ja": {
         "question": "LoyalのAIはローカルで動きますか？",
-        "answer": "メーカーによると、はい。ホームページでは要約、下書き、回答はパソコン上で動くモデルが生成するとされ、プライバシーポリシーでは、データをサードパーティのAIサービスに送らず、サーバー側のAIも使わないと説明されています。メールはパソコンとメールプロバイダーの間で直接同期されます。PromptQuorumはネットワークキャプチャによる確認は行っていません。",
+        "answer": "メーカーによると、はい。ホームページでは要約、下書き、回答はパソコン上で動くモデルが生成するとされ、プライバシーポリシーでは、データをサードパーティのAIサービスに送らず、サーバー側のAIも使わないと説明されています。メールはパソコンとメールプロバイダーの間で直接同期されます。開発元はモデルも公開しています。[Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb)は27Bクラスを6.16GBの1ファイルに収めたApache-2.0のモデルです。",
         "bullets": [
           "無料ですが招待制です。ダウンロードページでは招待メールまたは招待リンクを入力し、持っていなければ順番待ちに登録されます。",
           "現在はApple silicon搭載Macが対象で、Windowsは64ビットPC向けのベータです。iPhoneとiPadは「近日対応」とされています。",
@@ -1523,8 +1778,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "Loyalの始め方",
+        "anchor": "setup"
+      },
+      {
         "label": "モデルとハードウェア",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "ローカルモデル",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1568,9 +1839,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "提供元はLoyal AI（Automaton Research Inc. dba Loyal AI）。Apple silicon搭載Mac向けの招待制無料ベータで、Windowsは64ビットPC向けベータ、iPhoneとiPadは「近日対応」とされています。",
-          "メーカーによると、モデルはパソコン上で動き、コンテンツはクラウドAIサービスに送られません。メールはパソコンとプロバイダーの間で直接同期されます。PromptQuorumは未検証です。",
+          "メーカーによると、モデルはパソコン上で動き、コンテンツはクラウドAIサービスに送られません。メールはパソコンとプロバイダーの間で直接同期されます。",
           "アプリはクローズドソースです。Hugging Face上のUnderdogのPoodle、Woof、Saluki、Barkのモデルの重みはCC BY-NC 4.0（非商用）、新しいLoyal 6GBとPack of PupsはApache-2.0です。",
-          "確認できた最新のリリースノートは2026年10月29日付の1.4.21で、その後に製品名がLoyalに変わりました。実機検証はしていません。"
+          "確認した最新のリリースノートは2026年10月29日の1.4.21で、その後に製品名がLoyalへ変わりました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはLoyalを実機で検証しておらず、通信内容も確認していません。モデルとプライバシーの説明は開発元によるものです。"
+          }
         ]
       },
       "getIt": {
@@ -1673,12 +1950,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "リリースノートには、承認した使い捨てのLinkカードで支払うBuy with Link（1.4.1）、チャットで作る曲（1.4.21）、ベータのHealthアプリなどが載っています。製品は最近までUnderdogという名前でした。2026年12月12日と14日付のコピーから読んだダウンロードページとWindowsページには、UnderdogはLoyalに名前が変わったとあり、モデル名にはUnderdogの接頭辞が残っています。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Loyalの始め方",
+        "content": [
+          "**まず招待が必要です。**"
+        ],
+        "numberedItems": [
+          "[ダウンロードページ](https://loyal.ai/download)で招待を受けたメールか招待リンクを入力します。ない場合は順番待ちになります。",
+          "Apple silicon搭載Macに導入します。64ビットPCではメンバー向けのWindowsベータ版を使います。",
+          "メールとカレンダー用にGoogleまたはMicrosoftのアカウントを接続します。",
+          "モデルがダウンロードされます。1.4.7のノートでは、標準のPoodle 4Bは3.1GBです。",
+          "利用状況の共有を残すかどうかを決めます。"
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "モデルとハードウェア",
         "content": [
           "**メーカーによると、アプリは独自モデルを使います。バージョン1.4.7以降の標準はPoodle 4B、大型のSaluki 27B、Woof、音声用のBark 3.0です。** 1.4.7のノートではPoodle 4Bのダウンロードは3.1 GBとされています。Salukiのページでは、7.89 GBのファイルは16 GBのノートPCで動くとされ、Bark 3.0のモデルカードは163 MBの英語音声認識モデルと説明しています。",
-          "モデルはHugging Faceからダウンロードされ、Hugging Faceの記載ではllama.cppとApple MLXで実行されます。Windowsでは、PCに合ったモデルを選びます。PromptQuorumはLoyalをインストールせず、これらのモデルも実行していません。"
+          "モデルはHugging Faceからダウンロードされ、Hugging Faceの記載ではllama.cppとApple MLXで実行されます。Windowsでは、PCに合ったモデルを選びます。"
         ],
         "columns": [
           "項目",
@@ -1715,6 +2006,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル",
+        "content": [
+          "**開発元のモデルは単体でも入手できます。** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb)（Apache-2.0）は6.16GBのGGUFファイルで、コンテキストは262Kです。モデルカードによると、同梱パッチを当てたllama.cppが必要です。2026年12月22日から24日にかけて、独自ライセンスの[Loyal Puli 30B](https://huggingface.co/LoyalAI)も公開されました。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**受信トレイ：**重要、カレンダー、ニュース、その他に振り分け、返信案も作成（Windowsページ）。",
+          "**会議と音声入力：**開発元によると、PC上で処理します。",
+          "**用事の代行：**ブラウザエージェントがあなたのブラウザで作業し、開発元によると購入、支払い、送信、削除の前に確認します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**共有をオフにすれば通信がなくなると思う。** 日次チェックイン（アプリの版と起動の有無）は続きます。",
+          "**Underdogの重みを商用利用する。** Poodle、Woof、Saluki、BarkはCC BY-NC 4.0で非商用です。",
+          "**Loyal 6GBを素のllama.cppで読み込む。** モデルカードはパッチを必要としています。",
+          "**同意なく他者を録音する。** 規約上、同意の取得は利用者の責任です。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
@@ -1726,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "MacアプリとウェブサイトにはLoyalアカウントがあり、メーカーはメールアドレス、会員ステータス、毎日のチェックイン（アプリのバージョンとアプリを開いたかどうか）を受け取ります。共有をオンのままにしている場合は、メッセージ内容を含まない日次の利用回数も受け取ります。利用状況の共有はオフにできますが、チェックインは続きます。",
           "クラッシュレポートとフィードバックは、送信を選んだ場合にのみ送られます。評価に添付するチャットは、先に個人情報を除去するモデルを通しますが、ポリシーによると見落とすことがあります。他のメンバー向けに投稿した内容は、そのメンバーに見えます。",
           "ポリシーによると、ウェブサイトは広告ピクセルとPostHogの分析を使い、アプリには広告SDKやサードパーティの分析SDKは含まれません。",
-          "セキュリティページには、Hacktron AIとZellicによるペネトレーションテストが完了、OtterSecと独立した研究者による監査が進行中、Leviathan Security GroupによるCASA評価とGoogleによるGmailとカレンダー読み取りの承認が記載されています。また、「Naval mode」のスイッチを入れると必要なサーバーとだけ通信するとされています。PromptQuorumはこれらを確認しておらず、ネットワーク通信も調べていません。",
+          "セキュリティページには、Hacktron AIとZellicによるペネトレーションテストが完了、OtterSecと独立した研究者による監査が進行中、Leviathan Security GroupによるCASA評価とGoogleによるGmailとカレンダー読み取りの承認が記載されています。また、「Naval mode」のスイッチを入れると必要なサーバーとだけ通信するとされています。",
           "利用規約はLoyalを、変更、故障、データ消失の可能性がある初期段階のソフトウェアと位置づけ、AIの出力は誤ることがあると述べ、自分の名義で送ったメールと他人を録音する際の同意取得は利用者の責任とし、無料で、自分のMacで動かす個人ライセンスだとしています。"
         ]
       },
@@ -1780,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Loyalはオフラインで使えますか？",
-            "a": "メーカーはモデルがパソコン上で動くとしており、1.4.7のノートには、インターネットがないときはその旨をはっきり伝えるとあります。メール同期、ウェブでの用事、Hugging Faceからのモデルのダウンロードには接続が必要です。PromptQuorumはオフライン利用を試していません。"
+            "a": "メーカーはモデルがパソコン上で動くとしており、1.4.7のノートには、インターネットがないときはその旨をはっきり伝えるとあります。メール同期、ウェブでの用事、Hugging Faceからのモデルのダウンロードには接続が必要です。"
           },
           {
             "q": "Loyalは日本語に対応していますか？",
@@ -1801,7 +2118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Loyalは、招待を得られて、メール、カレンダー、会議メモ、音声入力の無料アシスタントを求めるMacユーザー向けです。メーカーによるとモデルはパソコン上で動き、公開されたモデルカードでメーカーが何を動かしているかを確認できます。",
-          "注意点は次のとおりです。利用は招待制でWindows版はベータであること、アプリがクローズドソースであること、製品名の変更後もリリースノートが2026年10月29日で止まっていること、Poodle、Woof、Saluki、Barkの重みが非商用であること、メーカーのプライバシーとセキュリティの説明が未検証であること、そしてPromptQuorumがアプリを実機で検証していないことです。"
+          "留意点：利用は招待制、Windows版はベータ、アプリはソース非公開で、確認できたリリースノートは2026年10月29日まで、Poodle、Woof、Saluki、Barkの重みは非商用です。"
         ]
       },
       "sources": {
@@ -1829,7 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1838,10 +2155,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/loyal-ai-review-hero-zh.webp",
     "title": "Loyal（原名 Underdog）评测：仅限受邀的 Mac 个人 AI，据开发方称在本地运行",
-    "seoTitle": "Loyal（原 Underdog）评测：仅限受邀的 Mac 个人 AI",
-    "intro": "Loyal（原名 Underdog）是 Loyal AI 推出的免费个人 AI 应用，面向搭载 Apple 芯片的 Mac，另有 Windows 测试版。据开发方介绍，其自有的小型语言模型和语音模型在你的电脑上运行，负责处理邮件、日历、会议纪要、语音输入和各类琐事。目前仅限受邀使用。本评测涵盖各部分在哪里运行、邀请与许可条款、隐私声明，以及 PromptQuorum 无法核实的内容。",
+    "seoTitle": "Loyal（原 Underdog）评测：受邀 Mac 个人 AI",
+    "intro": "Loyal（原名 Underdog）是 Loyal AI 推出的免费个人 AI 应用，面向搭载 Apple 芯片的 Mac，另有 Windows 测试版。据开发方介绍，其自有的小型语言模型和语音模型在你的电脑上运行，负责处理邮件、日历、会议纪要、语音输入和各类琐事。目前仅限受邀使用。本评测说明哪些部分在哪里运行、如何获得访问权限、许可证、隐私说明和替代工具。",
     "metaDescription": "Loyal（原 Underdog）是免费的个人 AI，Mac 版仅限受邀使用。开发方称模型在你的电脑上运行。已核查获取方式、许可证、隐私与局限。",
-    "twitterDescription": "Loyal（原 Underdog）评测：免费的个人 AI，Mac 版仅限受邀，另有 Windows 测试版；开发方称模型在你的电脑上运行。厂商说法均已注明出处，未做实机测试。",
+    "twitterDescription": "Loyal（原名 Underdog）评测：仅限邀请的免费个人 AI，支持 Mac，另有 Windows 测试版；开发商称模型在你的电脑上运行。",
     "audience": "想要邮件、日历、会议纪要和语音输入助手的 Mac 用户，需要了解如何获得使用资格、数据流向、适用的许可证以及哪些说法尚未核实。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -1856,11 +2173,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal（原名 Underdog）是一款仅限受邀使用的免费个人 AI 应用，适用于 Mac；据开发方介绍，它在你的电脑上运行自有模型，处理邮件、日历、会议纪要和语音输入。** 另有 Windows 测试版，iPhone 和 iPad 标注为“即将推出”，应用本身为闭源。本评测依据开发方自己的页面和 Hugging Face 上的模型卡，没有做实机测试。",
+    "leadAnswerBlock": "**Loyal（原名 Underdog）是一款免费的 Mac 个人 AI，开发商在 Hugging Face 公开自家模型，并称这些模型在你的电脑上运行。** 它处理邮件、日历、会议记录和听写；仅限邀请使用，另有 Windows 测试版，应用本身为闭源。",
     "quickAnswerTop": {
       "zh": {
         "question": "Loyal 的 AI 是在本地运行的吗？",
-        "answer": "据开发方介绍，是的。首页称摘要、草稿和回答都来自在你电脑上运行的模型；隐私政策称 Loyal 不会把你的数据发送给任何第三方 AI 服务，也不使用服务器端 AI。邮件直接在你的电脑和邮件服务商之间同步。PromptQuorum 没有用网络抓包来验证这一点。",
+        "answer": "据开发方介绍，是的。首页称摘要、草稿和回答都来自在你电脑上运行的模型；隐私政策称 Loyal 不会把你的数据发送给任何第三方 AI 服务，也不使用服务器端 AI。邮件直接在你的电脑和邮件服务商之间同步。开发商还公开发布模型，其中 [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) 把 27B 级模型装进一个 6.16 GB 的文件，采用 Apache-2.0 许可。",
         "bullets": [
           "免费，但仅限受邀：下载页要求输入邀请邮箱或邀请链接，没有的话会为你排队占位。",
           "目前支持搭载 Apple 芯片的 Mac；Windows 为面向 64 位电脑的测试版；iPhone 和 iPad 标注为“即将推出”。",
@@ -1887,8 +2204,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "Loyal 上手步骤",
+        "anchor": "setup"
+      },
+      {
         "label": "模型与硬件",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "本地模型",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与局限",
@@ -1932,9 +2265,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "开发方为 Loyal AI（Automaton Research Inc. dba Loyal AI）；面向 Apple 芯片 Mac 的免费受邀测试版，Windows 为 64 位电脑测试版，iPhone 和 iPad 标注为“即将推出”。",
-          "据开发方介绍，模型在你的电脑上运行，内容不会发送到云端 AI 服务；邮件直接在你的电脑和服务商之间同步。PromptQuorum 未核实。",
+          "据开发方介绍，模型在你的电脑上运行，内容不会发送到云端 AI 服务；邮件直接在你的电脑和服务商之间同步。",
           "应用为闭源。开发方在 Hugging Face 上发布的 Underdog Poodle、Woof、Saluki 和 Bark 模型权重采用 CC BY-NC 4.0（非商业）；较新的 Loyal 6GB 和 Pack of Pups 采用 Apache-2.0。",
-          "已读到的最新发布说明是 2026 年 10 月 29 日的 1.4.21，之后产品更名为 Loyal。未做实机测试。"
+          "读到的最新版本说明是2026年10月29日的 1.4.21；之后产品改名为 Loyal。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Loyal 做实机测试，也未检查其网络流量；有关模型和隐私的说法来自开发商。"
+          }
         ]
       },
       "getIt": {
@@ -2037,12 +2376,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "发布说明提到的功能包括 Buy with Link（Loyal 用你批准的一次性 Link 卡付款，1.4.1）、在聊天中创作歌曲（1.4.21）和测试版 Health 应用。产品不久前还叫 Underdog：根据 2026 年 12 月 12 日和 14 日的页面副本，下载页和 Windows 页写明 Underdog 已更名为 Loyal，而模型名称仍带有 Underdog 前缀。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Loyal 上手步骤",
+        "content": [
+          "**先要拿到邀请。**"
+        ],
+        "numberedItems": [
+          "打开[下载页](https://loyal.ai/download)，输入收到邀请的邮箱或邀请链接；没有的话会进入排队。",
+          "在 Apple 芯片 Mac 上安装应用，或在 64 位 PC 上使用仅限成员的 Windows 测试版。",
+          "连接 Google 或 Microsoft 账号以使用邮件和日历。",
+          "让应用下载模型；1.4.7 的说明给出默认模型 Poodle 4B 为 3.1 GB。",
+          "决定是否保留使用数据共享。"
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "模型与硬件",
         "content": [
           "**开发方称应用使用自有模型：自 1.4.7 版起默认为 Poodle 4B，另有更大的 Saluki 27B、Woof，以及负责语音的 Bark 3.0。** 1.4.7 的说明给出 Poodle 4B 的下载大小为 3.1 GB。Saluki 页面称其 7.89 GB 的文件可在 16 GB 笔记本上运行，Bark 3.0 的模型卡介绍了一个 163 MB 的英语语音识别模型。",
-          "模型从 Hugging Face 下载，据 Hugging Face 上的说明，通过 llama.cpp 和 Apple MLX 运行。在 Windows 上，你选择适合自己电脑的模型。PromptQuorum 没有安装 Loyal，也没有运行这些模型。"
+          "模型从 Hugging Face 下载，据 Hugging Face 上的说明，通过 llama.cpp 和 Apple MLX 运行。在 Windows 上，你选择适合自己电脑的模型。"
         ],
         "columns": [
           "项目",
@@ -2079,6 +2432,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型",
+        "content": [
+          "**开发商的模型也可以单独获取。**[Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb)（Apache-2.0）是一个 6.16 GB 的 GGUF 文件，上下文 262K；模型卡要求使用打了随附补丁的 llama.cpp。2026年12月22日至24日，开发商还以自定义许可证发布了 [Loyal Puli 30B](https://huggingface.co/LoyalAI) 文件。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**收件箱：**邮件分为重要、日历、新闻和其他，并起草回复（Windows 页面）。",
+          "**会议与听写：**开发商称在你的电脑上处理。",
+          "**代办事务：**浏览器代理在你自己的浏览器中操作，开发商称购买、支付、发送或删除前会先询问。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**关掉共享就以为不再联网。**每日签到（应用版本、是否打开）仍会进行。",
+          "**将 Underdog 权重用于商业用途。**Poodle、Woof、Saluki、Bark 为 CC BY-NC 4.0，仅限非商业。",
+          "**用原版 llama.cpp 加载 Loyal 6GB。**模型卡要求打补丁。",
+          "**未经同意录下他人。**条款规定取得同意是你的责任。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与局限",
@@ -2090,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mac 应用和网站设有账户：开发方会收到你的邮箱地址、会员状态和每日签到（应用版本以及你当天是否打开过应用）；如果你保持共享开启，还会收到不含消息内容的每日使用计数。你可以关闭使用情况共享，但每日签到仍会继续。",
           "崩溃报告和反馈只有在你选择发送时才会发出。附在评分上的聊天会先经过一个去除个人信息的模型，政策称它可能漏掉一部分。你为其他会员发布的内容，对他们是可见的。",
           "政策称网站使用广告像素和 PostHog 分析，而应用不含广告 SDK 或第三方分析 SDK。",
-          "安全页面列出了 Hacktron AI 和 Zellic 已完成的渗透测试、OtterSec 和一位独立研究者正在进行的审计、Leviathan Security Group 的 CASA 评估，以及 Google 批准读取 Gmail 和日历，并称打开“Naval mode”开关后，Loyal 只会连接必要的服务器。PromptQuorum 没有核实其中任何一项，也没有检查网络流量。",
+          "安全页面列出了 Hacktron AI 和 Zellic 已完成的渗透测试、OtterSec 和一位独立研究者正在进行的审计、Leviathan Security Group 的 CASA 评估，以及 Google 批准读取 Gmail 和日历，并称打开“Naval mode”开关后，Loyal 只会连接必要的服务器。",
           "服务条款称 Loyal 是早期软件，可能变更、出错或丢失数据，提醒 AI 输出可能有误，让你为以你名义发出的邮件以及录制他人前取得同意负责，并称其免费，附带在你的 Mac 上运行的个人许可。"
         ]
       },
@@ -2144,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Loyal 能离线使用吗？",
-            "a": "开发方称模型在你的电脑上运行，1.4.7 的说明称没有网络时 Loyal 会明确告诉你。邮件同步、网页上的琐事处理以及从 Hugging Face 下载模型都需要联网。PromptQuorum 没有测试离线使用。"
+            "a": "开发方称模型在你的电脑上运行，1.4.7 的说明称没有网络时 Loyal 会明确告诉你。邮件同步、网页上的琐事处理以及从 Hugging Face 下载模型都需要联网。"
           },
           {
             "q": "Loyal 支持哪些语言？",
@@ -2165,7 +2544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Loyal 适合能拿到邀请、想要免费的邮件、日历、会议纪要和语音输入助手的 Mac 用户；据开发方介绍，模型在电脑上运行，公开的模型卡也能看到开发方实际使用的东西。",
-          "需要保留的几点：仅限受邀使用，Windows 版是测试版；应用为闭源；产品更名后发布说明仍停在 2026 年 10 月 29 日；Poodle、Woof、Saluki 和 Bark 的权重仅限非商业用途；开发方的隐私和安全说法未经核实；PromptQuorum 没有对应用做实机测试。"
+          "请注意：仅限邀请使用，Windows 版为测试版，应用闭源，读到的版本说明止于2026年10月29日，Poodle、Woof、Saluki、Bark 权重仅限非商业使用。"
         ]
       },
       "sources": {
@@ -2193,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2201,11 +2580,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Voice, Speech & Multimodal",
     "heroImage": "/images/loyal-ai-review-hero-pt.webp",
-    "title": "Análise do Loyal (antigo Underdog): IA pessoal para Mac só por convite, local segundo o desenvolvedor",
-    "seoTitle": "Análise do Loyal (Underdog): IA para Mac por convite",
-    "intro": "O Loyal, antes chamado Underdog, é um app gratuito de IA pessoal da Loyal AI para Macs com Apple silicon, com uma versão beta para Windows. Segundo o desenvolvedor, seus próprios modelos pequenos de linguagem e de voz rodam no seu computador e cuidam de e-mail, agenda, notas de reunião, ditado e tarefas do dia a dia. O acesso é só por convite. A análise cobre o que roda onde, as condições de convite e de licença, as declarações de privacidade e o que o PromptQuorum não conseguiu verificar.",
-    "metaDescription": "O Loyal (antes Underdog) é uma IA pessoal gratuita para Mac, só por convite. O desenvolvedor diz que os modelos rodam no seu computador. Acesso, licenças e privacidade verificados.",
-    "twitterDescription": "Análise do Loyal (antes Underdog): IA pessoal gratuita para Mac só por convite, beta para Windows; o desenvolvedor diz que os modelos rodam no seu computador. Afirmações atribuídas, sem teste prático.",
+    "title": "Loyal (antigo Underdog) Review: IA pessoal para Mac só por convite, local segundo o desenvolvedor",
+    "seoTitle": "Loyal (Underdog) Review: IA para Mac por convite",
+    "intro": "O Loyal, antes chamado Underdog, é um app gratuito de IA pessoal da Loyal AI para Macs com Apple silicon, com uma versão beta para Windows. Segundo o desenvolvedor, seus próprios modelos pequenos de linguagem e de voz rodam no seu computador e cuidam de e-mail, agenda, notas de reunião, ditado e tarefas do dia a dia. O acesso é só por convite. Esta análise mostra o que roda onde, como conseguir acesso, as licenças, a privacidade e as alternativas.",
+    "metaDescription": "Loyal Review: IA pessoal grátis para Mac por convite, com modelos publicados abertamente. Acesso, instalação, licenças, privacidade e alternativas.",
+    "twitterDescription": "Loyal (antes Underdog) Review: IA pessoal grátis para Mac só por convite e beta para Windows; segundo o fabricante, os modelos rodam no seu computador.",
     "audience": "Usuários de Mac que querem um assistente para e-mail, agenda, notas de reunião e ditado e precisam saber como conseguir acesso, para onde vão os dados, quais licenças valem e quais afirmações não foram verificadas.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2220,11 +2599,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Loyal, antes Underdog, é um app gratuito de IA pessoal para Mac, só por convite, que segundo o desenvolvedor executa modelos próprios no seu computador para cuidar de e-mail, agenda, notas de reunião e ditado.** Existe uma versão beta para Windows, iPhone e iPad aparecem como «em breve» e o app é de código fechado. A análise se baseia nas páginas do próprio desenvolvedor e nas fichas de modelo no Hugging Face, não em testes práticos.",
+    "leadAnswerBlock": "**Loyal (antes Underdog) é uma IA pessoal grátis para Mac cujo fabricante publica os próprios modelos no Hugging Face e diz que eles rodam no seu computador.** Ela cuida de e-mail, agenda, notas de reunião e ditado; o acesso é só por convite, há uma versão beta para Windows e o app é de código fechado.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Loyal executa a IA localmente?",
-        "answer": "Sim, segundo o desenvolvedor. A página inicial diz que resumos, rascunhos e respostas vêm de um modelo que roda no seu computador, e a política de privacidade afirma que o Loyal não envia seus dados a nenhum serviço de IA de terceiros e não usa IA em servidor. O e-mail é sincronizado diretamente entre o seu computador e o seu provedor de e-mail. O PromptQuorum não verificou isso com captura de rede.",
+        "answer": "Sim, segundo o desenvolvedor. A página inicial diz que resumos, rascunhos e respostas vêm de um modelo que roda no seu computador, e a política de privacidade afirma que o Loyal não envia seus dados a nenhum serviço de IA de terceiros e não usa IA em servidor. O e-mail é sincronizado diretamente entre o seu computador e o seu provedor de e-mail. O fabricante também publica seus modelos abertamente, incluindo o [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb), um modelo da classe 27B em um único arquivo de 6,16 GB sob Apache-2.0.",
         "bullets": [
           "Gratuito, mas só por convite: a página de download pede o e-mail do convite ou um link de convite e, sem eles, reserva seu lugar na fila.",
           "Hoje, um Mac com Apple silicon; uma versão beta para PCs Windows de 64 bits; iPhone e iPad aparecem como «em breve».",
@@ -2251,8 +2630,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "Como começar no Loyal",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos e hardware",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "Modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2296,9 +2691,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Da Loyal AI (Automaton Research Inc. dba Loyal AI); beta gratuita só por convite para Mac com Apple silicon, beta para PCs Windows de 64 bits, iPhone e iPad aparecem como «em breve».",
-          "Segundo o desenvolvedor, os modelos rodam no seu computador e nenhum conteúdo vai para um serviço de IA na nuvem; o e-mail é sincronizado diretamente entre o seu computador e o seu provedor. O PromptQuorum não verificou.",
+          "Segundo o desenvolvedor, os modelos rodam no seu computador e nenhum conteúdo vai para um serviço de IA na nuvem; o e-mail é sincronizado diretamente entre o seu computador e o seu provedor.",
           "O app é de código fechado. Os pesos dos modelos Underdog Poodle, Woof, Saluki e Bark no Hugging Face usam CC BY-NC 4.0 (não comercial); seus modelos mais novos Loyal 6GB e Pack of Pups usam Apache-2.0.",
-          "A última nota de versão lida é a 1.4.21, de 29 de outubro de 2026, e o produto foi renomeado para Loyal depois. Sem teste prático."
+          "Última nota de versão lida: 1.4.21 de 29 de outubro de 2026; depois disso o produto passou a se chamar Loyal."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o Loyal na prática nem verificou o tráfego de rede; as afirmações sobre modelos e privacidade são do fabricante."
+          }
         ]
       },
       "getIt": {
@@ -2401,12 +2802,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As notas de versão citam recursos como o Buy with Link, em que o Loyal paga com um cartão Link de uso único que você aprova (1.4.1), músicas escritas no chat (1.4.21) e um app Health em beta. O produto se chamava Underdog até há pouco: as páginas de download e do Windows, lidas em cópias de 12 e 14 de dezembro de 2026, dizem que o Underdog agora é o Loyal, e os modelos mantêm o prefixo Underdog."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como começar no Loyal",
+        "content": [
+          "**Tudo começa com um convite.**"
+        ],
+        "numberedItems": [
+          "Abra a [página de download](https://loyal.ai/download) e informe o e-mail convidado ou o link do convite; sem isso você entra na fila.",
+          "Instale o app em um Mac com Apple silicon, ou o beta de Windows para membros em um PC de 64 bits.",
+          "Conecte suas contas Google ou Microsoft para e-mail e agenda.",
+          "Deixe o modelo baixar; as notas 1.4.7 indicam 3,1 GB para o Poodle 4B, o padrão.",
+          "Decida se o compartilhamento de uso fica ligado."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "Modelos e hardware",
         "content": [
           "**O desenvolvedor diz que o app usa modelos próprios: o Poodle 4B como padrão desde a versão 1.4.7, o maior Saluki 27B, o Woof e o Bark 3.0 para voz.** As notas da 1.4.7 indicam um download de 3.1 GB para o Poodle 4B. A página do Saluki diz que o arquivo de 7.89 GB roda em um notebook de 16 GB, e a ficha do Bark 3.0 descreve um modelo de reconhecimento de voz em inglês de 163 MB.",
-          "Os modelos são baixados do Hugging Face e, segundo as notas do Hugging Face, rodam via llama.cpp e Apple MLX. No Windows, você escolhe o modelo que cabe no seu PC. O PromptQuorum não instalou o Loyal nem executou nenhum desses modelos."
+          "Os modelos são baixados do Hugging Face e, segundo as notas do Hugging Face, rodam via llama.cpp e Apple MLX. No Windows, você escolhe o modelo que cabe no seu PC."
         ],
         "columns": [
           "Item",
@@ -2443,6 +2858,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais",
+        "content": [
+          "**Os modelos do fabricante também podem ser obtidos à parte.** O [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) (Apache-2.0) é um arquivo GGUF de 6,16 GB com 262K de contexto; a ficha exige o llama.cpp com o patch incluído. Entre 22 e 24 de dezembro de 2026 também saíram arquivos [Loyal Puli 30B](https://huggingface.co/LoyalAI) com licença própria."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Caixa de entrada:** e-mails separados em Important, Calendar, News e Other com respostas rascunhadas (página do Windows).",
+          "**Reuniões e ditado:** notas e ditado no seu computador, segundo o fabricante.",
+          "**Tarefas na web:** o agente usa seu navegador e pergunta antes de comprar, pagar, enviar ou excluir, segundo o fabricante."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Desligar o compartilhamento e esperar silêncio.** O check-in diário (versão e se você abriu o app) continua.",
+          "**Usar os pesos Underdog comercialmente.** Poodle, Woof, Saluki e Bark são CC BY-NC 4.0, não comercial.",
+          "**Carregar o Loyal 6GB no llama.cpp padrão.** A ficha exige o patch.",
+          "**Gravar outras pessoas sem consentimento.** Os termos deixam isso sob sua responsabilidade."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
@@ -2454,7 +2895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O app para Mac e o site têm conta: o desenvolvedor recebe seu e-mail, o status de membro e um registro diário (versão do app e se você abriu o app), além de contagens diárias de uso sem conteúdo de mensagens se você mantiver o compartilhamento ligado; você pode desligar o compartilhamento de uso, mas o registro diário continua.",
           "Relatórios de falha e feedback só são enviados se você escolher enviar. Um chat anexado a uma avaliação passa antes por um modelo que remove dados pessoais, e a política diz que ele pode deixar passar alguns. O que você publica para outros membros fica visível para eles.",
           "A política diz que o site usa pixels de publicidade e a análise do PostHog, enquanto os apps não têm SDK de publicidade nem SDK de análise de terceiros.",
-          "A página de segurança lista testes de intrusão da Hacktron AI e da Zellic como concluídos, auditorias da OtterSec e de um pesquisador independente como em andamento, uma avaliação CASA da Leviathan Security Group e a aprovação do Google para ler Gmail e Agenda, e diz que uma chave «Naval mode» faz o Loyal falar só com os servidores de que precisa. O PromptQuorum não verificou nada disso nem inspecionou o tráfego de rede.",
+          "A página de segurança lista testes de intrusão da Hacktron AI e da Zellic como concluídos, auditorias da OtterSec e de um pesquisador independente como em andamento, uma avaliação CASA da Leviathan Security Group e a aprovação do Google para ler Gmail e Agenda, e diz que uma chave «Naval mode» faz o Loyal falar só com os servidores de que precisa.",
           "Os termos descrevem o Loyal como software em fase inicial que pode mudar, falhar ou perder dados, avisam que a saída da IA pode estar errada, tornam você responsável pelos e-mails enviados em seu nome e por obter consentimento antes de gravar outras pessoas, e dizem que é gratuito, com uma licença pessoal para rodar nos seus Macs."
         ]
       },
@@ -2508,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Loyal funciona offline?",
-            "a": "O desenvolvedor diz que os modelos rodam no seu computador, e as notas da 1.4.7 dizem que o Loyal avisa com clareza quando você está sem internet. A sincronização de e-mail, as tarefas na web e o download de modelos do Hugging Face precisam de conexão. O PromptQuorum não testou o uso offline."
+            "a": "O desenvolvedor diz que os modelos rodam no seu computador, e as notas da 1.4.7 dizem que o Loyal avisa com clareza quando você está sem internet. A sincronização de e-mail, as tarefas na web e o download de modelos do Hugging Face precisam de conexão."
           },
           {
             "q": "Quais idiomas o Loyal suporta?",
@@ -2529,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "O Loyal combina com usuários de Mac que conseguem um convite e querem um assistente gratuito de e-mail, agenda, notas de reunião e ditado cujos modelos, segundo o desenvolvedor, rodam no computador, com fichas de modelo abertas que mostram o que o desenvolvedor executa.",
-          "As ressalvas: o acesso é só por convite e a versão para Windows é beta, o app é de código fechado, as notas de versão terminam em 29 de outubro de 2026 embora o produto tenha sido renomeado depois, os pesos do Poodle, Woof, Saluki e Bark são não comerciais, as declarações de privacidade e segurança do desenvolvedor não foram verificadas e o PromptQuorum não testou o app na prática."
+          "Tenha em mente: acesso só por convite, versão para Windows em beta, app de código fechado, notas de versão lidas até 29 de outubro de 2026 e pesos Poodle, Woof, Saluki e Bark não comerciais."
         ]
       },
       "sources": {
@@ -2557,7 +2998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2567,9 +3008,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/loyal-ai-review-hero-ar.webp",
     "title": "مراجعة Loyal (Underdog سابقًا): مساعد ذكاء اصطناعي شخصي لنظام Mac بالدعوة فقط، محلي بحسب المطوّر",
     "seoTitle": "مراجعة Loyal (Underdog): ذكاء شخصي لنظام Mac بالدعوة",
-    "intro": "Loyal، الذي كان يُسمّى Underdog، تطبيق ذكاء اصطناعي شخصي مجاني من Loyal AI لأجهزة Mac بمعالجات Apple silicon، مع نسخة تجريبية لنظام Windows. بحسب المطوّر، تعمل نماذجه الصغيرة الخاصة للغة والكلام على حاسوبك وتتولى البريد والتقويم ومحاضر الاجتماعات والإملاء والمهام اليومية. الوصول بالدعوة فقط. تغطي المراجعة ما يعمل وأين، وشروط الدعوة والترخيص، وبيانات الخصوصية، وما لم يتمكن PromptQuorum من التحقق منه.",
-    "metaDescription": "Loyal (Underdog سابقًا) ذكاء اصطناعي شخصي مجاني لنظام Mac بالدعوة فقط. يقول المطوّر إن النماذج تعمل على حاسوبك. راجعنا الوصول والتراخيص والخصوصية والقيود.",
-    "twitterDescription": "مراجعة Loyal (Underdog سابقًا): ذكاء اصطناعي شخصي مجاني لنظام Mac بالدعوة فقط ونسخة Windows تجريبية؛ يقول المطوّر إن النماذج تعمل على حاسوبك. ادعاءات الجهة المطوّرة منسوبة إليها دون اختبار عملي.",
+    "intro": "Loyal، الذي كان يُسمّى Underdog، تطبيق ذكاء اصطناعي شخصي مجاني من Loyal AI لأجهزة Mac بمعالجات Apple silicon، مع نسخة تجريبية لنظام Windows. بحسب المطوّر، تعمل نماذجه الصغيرة الخاصة للغة والكلام على حاسوبك وتتولى البريد والتقويم ومحاضر الاجتماعات والإملاء والمهام اليومية. الوصول بالدعوة فقط. تشرح هذه المراجعة ما يعمل وأين، وكيفية الحصول على دعوة، والتراخيص، والخصوصية، والبدائل.",
+    "metaDescription": "مراجعة Loyal: مساعد شخصي مجاني بدعوة لأجهزة ماك بنماذج منشورة علنًا. الدعوة والإعداد والتراخيص والخصوصية والبدائل.",
+    "twitterDescription": "مراجعة Loyal (سابقًا Underdog): مساعد شخصي مجاني بدعوة لأجهزة ماك مع نسخة تجريبية لويندوز؛ ويقول المطوّر إن نماذجه تعمل على حاسوبك.",
     "audience": "مستخدمو Mac الذين يريدون مساعدًا للبريد والتقويم ومحاضر الاجتماعات والإملاء ويحتاجون إلى معرفة كيفية الحصول على الوصول، وإلى أين تذهب البيانات، وأي التراخيص تنطبق، وأي الادعاءات غير موثّقة.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2584,11 +3025,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal، الذي كان يُسمّى Underdog، تطبيق ذكاء اصطناعي شخصي مجاني لنظام Mac بالدعوة فقط، ويشغّل بحسب مطوّره نماذج خاصة به على حاسوبك للتعامل مع البريد والتقويم ومحاضر الاجتماعات والإملاء.** توجد نسخة Windows تجريبية، وiPhone وiPad مدرجان بوصفهما «قريبًا»، والتطبيق مغلق المصدر. تستند هذه المراجعة إلى صفحات المطوّر نفسه وبطاقات نماذجه على Hugging Face، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**Loyal (المعروف سابقًا باسم Underdog) مساعد ذكاء اصطناعي شخصي مجاني لأجهزة ماك، ينشر مطوّره نماذجه على Hugging Face ويقول إنها تعمل على حاسوبك.** يدير البريد والتقويم وملاحظات الاجتماعات والإملاء؛ الدخول بدعوة فقط، وتوجد نسخة تجريبية لويندوز، والتطبيق مغلق المصدر.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Loyal الذكاء الاصطناعي محليًا؟",
-        "answer": "نعم، بحسب المطوّر. تقول الصفحة الرئيسية إن الملخصات والمسودات والإجابات تأتي من نموذج يعمل على حاسوبك، وتقول سياسة الخصوصية إن Loyal لا يرسل بياناتك إلى أي خدمة ذكاء اصطناعي تابعة لجهة خارجية ولا يستخدم ذكاءً اصطناعيًا على الخادم. يُزامَن البريد مباشرة بين حاسوبك ومزوّد بريدك. لم يتحقق PromptQuorum من ذلك بالتقاط حركة الشبكة.",
+        "answer": "نعم، بحسب المطوّر. تقول الصفحة الرئيسية إن الملخصات والمسودات والإجابات تأتي من نموذج يعمل على حاسوبك، وتقول سياسة الخصوصية إن Loyal لا يرسل بياناتك إلى أي خدمة ذكاء اصطناعي تابعة لجهة خارجية ولا يستخدم ذكاءً اصطناعيًا على الخادم. يُزامَن البريد مباشرة بين حاسوبك ومزوّد بريدك. وينشر المطوّر نماذجه علنًا أيضًا، ومنها [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb)، وهو نموذج من فئة 27B في ملف واحد حجمه 6.16 غيغابايت برخصة Apache-2.0.",
         "bullets": [
           "مجاني لكنه بالدعوة فقط: تطلب صفحة التنزيل بريد الدعوة أو رابط دعوة، وإن لم يكن لديك فتحجز لك مكانًا في قائمة الانتظار.",
           "حاليًا جهاز Mac بمعالج Apple silicon؛ ونسخة تجريبية لحواسيب Windows بنظام 64 بت؛ وiPhone وiPad مدرجان بوصفهما «قريبًا».",
@@ -2615,8 +3056,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "كيف تبدأ مع Loyal",
+        "anchor": "setup"
+      },
+      {
         "label": "النماذج والعتاد",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2660,9 +3117,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "من Loyal AI (Automaton Research Inc. dba Loyal AI)؛ نسخة تجريبية مجانية بالدعوة فقط لأجهزة Mac بمعالج Apple silicon، ونسخة Windows تجريبية لحواسيب 64 بت، وiPhone وiPad مدرجان بوصفهما «قريبًا».",
-          "بحسب المطوّر، تعمل النماذج على حاسوبك ولا يُرسل أي محتوى إلى خدمة ذكاء اصطناعي سحابية؛ ويُزامَن البريد مباشرة بين حاسوبك ومزوّدك. لم يتحقق PromptQuorum من ذلك.",
+          "بحسب المطوّر، تعمل النماذج على حاسوبك ولا يُرسل أي محتوى إلى خدمة ذكاء اصطناعي سحابية؛ ويُزامَن البريد مباشرة بين حاسوبك ومزوّدك.",
           "التطبيق مغلق المصدر. أوزان نماذج Underdog Poodle وWoof وSaluki وBark على Hugging Face مرخّصة بموجب CC BY-NC 4.0 (غير تجاري)، أما نموذجاه الأحدث Loyal 6GB وPack of Pups فبموجب Apache-2.0.",
-          "آخر ملاحظة إصدار قرأناها هي 1.4.21 بتاريخ 29 أكتوبر 2026، وقد أُعيدت تسمية المنتج إلى Loyal بعد ذلك. لم يُختبر عمليًا."
+          "أحدث ملاحظة إصدار قُرئت هي 1.4.21 بتاريخ 29 أكتوبر 2026؛ وبعدها صار اسم المنتج Loyal."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum تطبيق Loyal عمليًا ولم يفحص حركة شبكته؛ ما يُقال عن النماذج والخصوصية هو كلام المطوّر."
+          }
         ]
       },
       "getIt": {
@@ -2765,12 +3228,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تذكر ملاحظات الإصدارات ميزات مثل Buy with Link، حيث يدفع Loyal ببطاقة Link لمرة واحدة توافق عليها (الإصدار 1.4.1)، وأغانٍ تُكتب في المحادثة (1.4.21)، وتطبيق Health تجريبي. كان المنتج يُسمّى Underdog حتى وقت قريب: تقول صفحتا التنزيل وWindows، المقروءتان من نسختين مؤرشفتين بتاريخ 12 و14 ديسمبر 2026، إن Underdog صار الآن Loyal، وتحتفظ النماذج بالبادئة Underdog."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيف تبدأ مع Loyal",
+        "content": [
+          "**البداية بدعوة.**"
+        ],
+        "numberedItems": [
+          "افتح [صفحة التنزيل](https://loyal.ai/download) وأدخل البريد المدعو أو رابط الدعوة؛ ومن دونهما تنضم إلى قائمة الانتظار.",
+          "ثبّت التطبيق على ماك بمعالج Apple، أو نسخة ويندوز التجريبية للأعضاء على حاسوب 64 بت.",
+          "اربط حسابات Google أو Microsoft للبريد والتقويم.",
+          "دع التطبيق ينزّل النموذج؛ تذكر ملاحظات 1.4.7 حجم 3.1 غيغابايت لنموذج Poodle 4B الافتراضي.",
+          "قرّر هل تبقي مشاركة بيانات الاستخدام مفعّلة."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "النماذج والعتاد",
         "content": [
           "**يقول المطوّر إن التطبيق يشغّل نماذجه الخاصة: Poodle 4B نموذجًا افتراضيًا منذ الإصدار 1.4.7، وSaluki 27B الأكبر، وWoof، وBark 3.0 للكلام.** تذكر ملاحظات 1.4.7 حجم تنزيل 3.1 GB لـ Poodle 4B. وتقول صفحة Saluki إن ملفه البالغ 7.89 GB يعمل على حاسوب محمول بذاكرة 16 GB، وتصف بطاقة Bark 3.0 نموذجًا للتعرف على الكلام الإنجليزي بحجم 163 MB.",
-          "تُنزَّل النماذج من Hugging Face، وبحسب ما كُتب هناك تعمل عبر llama.cpp وApple MLX. وفي Windows تختار النموذج الذي يناسب حاسوبك. لم يثبّت PromptQuorum تطبيق Loyal ولم يشغّل أيًّا من هذه النماذج."
+          "تُنزَّل النماذج من Hugging Face، وبحسب ما كُتب هناك تعمل عبر llama.cpp وApple MLX. وفي Windows تختار النموذج الذي يناسب حاسوبك."
         ],
         "columns": [
           "البند",
@@ -2807,6 +3284,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية",
+        "content": [
+          "**يمكن الحصول على نماذج المطوّر منفصلة أيضًا.** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb) (Apache-2.0) ملف GGUF بحجم 6.16 غيغابايت وسياق 262K، وتشترط بطاقة النموذج llama.cpp مع الرقعة المرفقة. وبين 22 و24 ديسمبر 2026 نشر أيضًا ملفات [Loyal Puli 30B](https://huggingface.co/LoyalAI) برخصة خاصة به."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**صندوق الوارد:** فرز البريد إلى مهم وتقويم وأخبار وأخرى مع مسودات ردود (صفحة ويندوز).",
+          "**الاجتماعات والإملاء:** تُعالج على حاسوبك بحسب المطوّر.",
+          "**المهام:** يعمل وكيل المتصفح في متصفحك ويسأل قبل الشراء أو الدفع أو الإرسال أو الحذف، بحسب المطوّر."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**إيقاف المشاركة وتوقع انقطاع الاتصال.** يستمر التسجيل اليومي (إصدار التطبيق وهل فُتح).",
+          "**استخدام أوزان Underdog تجاريًا.** Poodle وWoof وSaluki وBark برخصة CC BY-NC 4.0 غير التجارية.",
+          "**تحميل Loyal 6GB في llama.cpp الأصلي.** بطاقة النموذج تشترط الرقعة.",
+          "**تسجيل الآخرين دون موافقتهم.** تجعل الشروط ذلك مسؤوليتك."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
@@ -2818,7 +3321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "لتطبيق Mac والموقع حساب: يتلقى المطوّر بريدك الإلكتروني وحالة العضوية وتسجيلًا يوميًا (إصدار التطبيق وهل فتحت التطبيق)، إضافة إلى عدادات استخدام يومية بلا محتوى رسائل إذا تركت المشاركة مفعّلة؛ ويمكنك إيقاف مشاركة الاستخدام، لكن التسجيل اليومي يستمر.",
           "لا تُرسل تقارير الأعطال والملاحظات إلا إذا اخترت إرسالها. والمحادثة المرفقة بتقييم تمرّ أولًا عبر نموذج يزيل البيانات الشخصية، وتقول السياسة إنه قد يفوّت بعضها. وما تنشره لأعضاء آخرين يكون ظاهرًا لهم.",
           "تقول السياسة إن الموقع يستخدم بكسلات إعلانية وتحليلات PostHog، بينما لا تحتوي التطبيقات على حزمة SDK إعلانية أو حزمة تحليلات من جهة خارجية.",
-          "تذكر صفحة الأمان اختبارات اختراق من Hacktron AI وZellic بوصفها مكتملة، وتدقيقات من OtterSec وباحث مستقل بوصفها جارية، وتقييم CASA من Leviathan Security Group، وموافقة Google على قراءة Gmail والتقويم، وتقول إن مفتاح «Naval mode» يجعل Loyal يتصل بالخوادم اللازمة فقط. لم يتحقق PromptQuorum من أيٍّ من ذلك ولم يفحص حركة الشبكة.",
+          "تذكر صفحة الأمان اختبارات اختراق من Hacktron AI وZellic بوصفها مكتملة، وتدقيقات من OtterSec وباحث مستقل بوصفها جارية، وتقييم CASA من Leviathan Security Group، وموافقة Google على قراءة Gmail والتقويم، وتقول إن مفتاح «Naval mode» يجعل Loyal يتصل بالخوادم اللازمة فقط.",
           "تصف الشروط Loyal بأنه برنامج في مرحلة مبكرة قد يتغير أو يتعطل أو يفقد البيانات، وتنبّه إلى أن مخرجات الذكاء الاصطناعي قد تكون خاطئة، وتحمّلك مسؤولية البريد المرسل باسمك والحصول على الموافقة قبل تسجيل الآخرين، وتقول إنه مجاني برخصة شخصية لتشغيله على أجهزة Mac الخاصة بك."
         ]
       },
@@ -2872,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل Loyal دون اتصال؟",
-            "a": "يقول المطوّر إن النماذج تعمل على حاسوبك، وتقول ملاحظات 1.4.7 إن Loyal يخبرك بوضوح عند غياب الإنترنت. أما مزامنة البريد والمهام على الويب وتنزيل النماذج من Hugging Face فتحتاج إلى اتصال. لم يختبر PromptQuorum الاستخدام دون اتصال."
+            "a": "يقول المطوّر إن النماذج تعمل على حاسوبك، وتقول ملاحظات 1.4.7 إن Loyal يخبرك بوضوح عند غياب الإنترنت. أما مزامنة البريد والمهام على الويب وتنزيل النماذج من Hugging Face فتحتاج إلى اتصال."
           },
           {
             "q": "ما اللغات التي يدعمها Loyal؟",
@@ -2893,7 +3396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Loyal مستخدمي Mac الذين يستطيعون الحصول على دعوة ويريدون مساعدًا مجانيًا للبريد والتقويم ومحاضر الاجتماعات والإملاء تعمل نماذجه بحسب المطوّر على الحاسوب، مع بطاقات نماذج مفتوحة تبيّن ما يشغّله المطوّر.",
-          "التحفظات: الوصول بالدعوة فقط ونسخة Windows تجريبية، والتطبيق مغلق المصدر، وملاحظات الإصدارات تتوقف عند 29 أكتوبر 2026 رغم إعادة تسمية المنتج بعد ذلك، وأوزان Poodle وWoof وSaluki وBark غير تجارية، وبيانات الخصوصية والأمان لدى المطوّر لم يُتحقق منها، ولم يختبر PromptQuorum التطبيق عمليًا."
+          "ضع في اعتبارك: الدخول بدعوة فقط، ونسخة ويندوز تجريبية، والتطبيق مغلق المصدر، وملاحظات الإصدار المقروءة تتوقف عند 29 أكتوبر 2026، وأوزان Poodle وWoof وSaluki وBark غير تجارية."
         ]
       },
       "sources": {
@@ -2921,7 +3424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2931,9 +3434,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/loyal-ai-review-hero-ko.webp",
     "title": "Loyal(구 Underdog) 리뷰: 초대제 Mac용 개인 AI, 개발사에 따르면 로컬 실행",
     "seoTitle": "Loyal(Underdog) 리뷰: 초대제 Mac용 개인 AI",
-    "intro": "Loyal(예전 이름 Underdog)은 Loyal AI가 만든 무료 개인 AI 앱으로, Apple silicon 탑재 Mac용이며 Windows 베타도 있습니다. 개발사에 따르면 자체 소형 언어 모델과 음성 모델이 사용자의 컴퓨터에서 실행되어 이메일, 캘린더, 회의 노트, 받아쓰기, 심부름을 처리합니다. 이용은 초대제입니다. 이 리뷰는 무엇이 어디서 실행되는지, 초대와 라이선스 조건, 개인정보 관련 설명, PromptQuorum이 확인하지 못한 점을 다룹니다.",
+    "intro": "Loyal(예전 이름 Underdog)은 Loyal AI가 만든 무료 개인 AI 앱으로, Apple silicon 탑재 Mac용이며 Windows 베타도 있습니다. 개발사에 따르면 자체 소형 언어 모델과 음성 모델이 사용자의 컴퓨터에서 실행되어 이메일, 캘린더, 회의 노트, 받아쓰기, 심부름을 처리합니다. 이용은 초대제입니다. 이 리뷰는 무엇이 어디서 실행되는지, 이용 방법, 라이선스, 개인정보, 대안을 다룹니다.",
     "metaDescription": "Loyal(구 Underdog)은 초대제 무료 개인 AI(Mac용)입니다. 개발사에 따르면 모델은 내 컴퓨터에서 실행됩니다. 이용 방법, 라이선스, 개인정보, 제약을 확인했습니다.",
-    "twitterDescription": "Loyal(구 Underdog) 리뷰: 초대제 무료 개인 AI(Mac용, Windows 베타). 개발사에 따르면 모델은 내 컴퓨터에서 실행됩니다. 개발사 주장은 출처를 밝혔으며 직접 테스트하지 않았습니다.",
+    "twitterDescription": "Loyal(옛 Underdog) 리뷰: 초대제 무료 개인 AI로 Mac을 지원하고 Windows 베타가 있으며, 개발사는 모델이 내 컴퓨터에서 실행된다고 밝힙니다.",
     "audience": "이메일, 캘린더, 회의 노트, 받아쓰기 어시스턴트를 찾는 Mac 사용자로, 이용 방법, 데이터가 가는 곳, 적용되는 라이선스, 검증되지 않은 주장을 알고 싶은 분.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2948,11 +3451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Loyal(구 Underdog)은 초대제 무료 개인 AI 앱(Mac용)으로, 개발사에 따르면 자체 모델을 컴퓨터에서 실행해 이메일, 캘린더, 회의 노트, 받아쓰기를 처리합니다.** Windows 베타가 있고 iPhone과 iPad는 \"곧 지원\"으로 표기되어 있으며 앱은 비공개 소스입니다. 이 리뷰는 개발사의 공식 페이지와 Hugging Face 모델 카드에 근거하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Loyal(옛 이름 Underdog)은 개발사가 자체 모델을 Hugging Face에 공개하고 그 모델이 내 컴퓨터에서 실행된다고 밝히는 Mac용 무료 개인 AI입니다.** 이메일, 캘린더, 회의록, 받아쓰기를 처리하며, 초대를 받아야 쓸 수 있고 Windows 베타가 있으며 앱 자체는 비공개 소스입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Loyal의 AI는 로컬에서 실행됩니까?",
-        "answer": "개발사에 따르면 그렇습니다. 홈페이지는 요약, 초안, 답변이 사용자의 컴퓨터에서 실행되는 모델에서 나온다고 설명하고, 개인정보 처리방침은 Loyal이 데이터를 제3자 AI 서비스로 보내지 않고 서버 측 AI도 쓰지 않는다고 밝힙니다. 메일은 컴퓨터와 메일 제공업체 사이에서 직접 동기화됩니다. PromptQuorum은 네트워크 캡처로 이를 확인하지 않았습니다.",
+        "answer": "개발사에 따르면 그렇습니다. 홈페이지는 요약, 초안, 답변이 사용자의 컴퓨터에서 실행되는 모델에서 나온다고 설명하고, 개인정보 처리방침은 Loyal이 데이터를 제3자 AI 서비스로 보내지 않고 서버 측 AI도 쓰지 않는다고 밝힙니다. 메일은 컴퓨터와 메일 제공업체 사이에서 직접 동기화됩니다. 개발사는 모델도 공개합니다. [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb)는 27B급 모델을 6.16GB 파일 하나에 담은 Apache-2.0 모델입니다.",
         "bullets": [
           "무료이지만 초대제입니다. 다운로드 페이지에서 초대 이메일이나 초대 링크를 입력해야 하며, 없으면 대기 명단에 올라갑니다.",
           "현재는 Apple silicon 탑재 Mac이 대상이고, Windows는 64비트 PC용 베타입니다. iPhone과 iPad는 \"곧 지원\"으로 표기되어 있습니다.",
@@ -2979,8 +3482,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-loyal"
       },
       {
+        "label": "Loyal 시작하기",
+        "anchor": "setup"
+      },
+      {
         "label": "모델과 하드웨어",
         "anchor": "ai-modes"
+      },
+      {
+        "label": "로컬 모델",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 제약",
@@ -3024,9 +3543,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "제작사는 Loyal AI(Automaton Research Inc. dba Loyal AI)입니다. Apple silicon 탑재 Mac용 초대제 무료 베타이며, Windows는 64비트 PC용 베타이고, iPhone과 iPad는 \"곧 지원\"으로 표기되어 있습니다.",
-          "개발사에 따르면 모델은 컴퓨터에서 실행되고 콘텐츠는 클라우드 AI 서비스로 전송되지 않습니다. 메일은 컴퓨터와 제공업체 사이에서 직접 동기화됩니다. PromptQuorum은 이를 확인하지 않았습니다.",
+          "개발사에 따르면 모델은 컴퓨터에서 실행되고 콘텐츠는 클라우드 AI 서비스로 전송되지 않습니다. 메일은 컴퓨터와 제공업체 사이에서 직접 동기화됩니다.",
           "앱은 비공개 소스입니다. Hugging Face에 공개된 Underdog Poodle, Woof, Saluki, Bark 모델 가중치는 CC BY-NC 4.0(비상업용)이며, 더 새로운 Loyal 6GB와 Pack of Pups는 Apache-2.0입니다.",
-          "확인한 최신 릴리스 노트는 2026년 10월 29일의 1.4.21이며, 그 뒤에 제품 이름이 Loyal로 바뀌었습니다. 직접 테스트하지 않았습니다."
+          "확인한 최신 릴리스 노트는 2026년 10월 29일의 1.4.21이며, 이후 제품 이름이 Loyal로 바뀌었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Loyal을 직접 테스트하거나 네트워크 트래픽을 확인하지 않았습니다. 모델과 개인정보에 관한 설명은 개발사의 것입니다."
+          }
         ]
       },
       "getIt": {
@@ -3129,12 +3654,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "릴리스 노트에는 사용자가 승인한 일회용 Link 카드로 결제하는 Buy with Link(1.4.1), 채팅에서 만드는 노래(1.4.21), 베타 Health 앱 같은 기능이 적혀 있습니다. 이 제품은 최근까지 Underdog라는 이름이었습니다. 2026년 12월 12일과 14일자 사본에서 읽은 다운로드 페이지와 Windows 페이지는 Underdog가 이제 Loyal이 되었다고 밝히며, 모델 이름에는 여전히 Underdog 접두어가 붙어 있습니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Loyal 시작하기",
+        "content": [
+          "**먼저 초대가 필요합니다.**"
+        ],
+        "numberedItems": [
+          "[다운로드 페이지](https://loyal.ai/download)에서 초대받은 이메일이나 초대 링크를 입력합니다. 없으면 대기 명단에 오릅니다.",
+          "Apple 실리콘 Mac에 설치하거나, 64비트 PC에서는 회원 전용 Windows 베타를 씁니다.",
+          "메일과 캘린더를 위해 Google 또는 Microsoft 계정을 연결합니다.",
+          "모델을 내려받습니다. 1.4.7 노트에 따르면 기본 모델 Poodle 4B는 3.1GB입니다.",
+          "사용 데이터 공유를 켜 둘지 정합니다."
+        ]
+      },
       "details": {
         "id": "ai-modes",
         "title": "모델과 하드웨어",
         "content": [
           "**개발사에 따르면 앱은 자체 모델을 사용합니다. 버전 1.4.7부터 기본 모델은 Poodle 4B이고, 더 큰 Saluki 27B, Woof, 음성용 Bark 3.0이 있습니다.** 1.4.7 노트는 Poodle 4B의 다운로드 크기를 3.1 GB로 밝힙니다. Saluki 페이지는 7.89 GB 파일이 16 GB 노트북에서 실행된다고 하고, Bark 3.0 모델 카드는 163 MB 영어 음성 인식 모델을 설명합니다.",
-          "모델은 Hugging Face에서 내려받으며, Hugging Face의 설명에 따르면 llama.cpp와 Apple MLX로 실행됩니다. Windows에서는 PC에 맞는 모델을 직접 고릅니다. PromptQuorum은 Loyal을 설치하지 않았고 이 모델들을 실행하지도 않았습니다."
+          "모델은 Hugging Face에서 내려받으며, Hugging Face의 설명에 따르면 llama.cpp와 Apple MLX로 실행됩니다. Windows에서는 PC에 맞는 모델을 직접 고릅니다."
         ],
         "columns": [
           "항목",
@@ -3171,6 +3710,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델",
+        "content": [
+          "**개발사의 모델은 따로 받을 수도 있습니다.** [Loyal 6GB](https://huggingface.co/LoyalAI/loyal-6gb)(Apache-2.0)는 262K 컨텍스트의 6.16GB GGUF 파일이며, 모델 카드에 따르면 동봉된 패치를 적용한 llama.cpp가 필요합니다. 2026년 12월 22일부터 24일 사이에는 자체 라이선스의 [Loyal Puli 30B](https://huggingface.co/LoyalAI) 파일도 공개됐습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "items": [
+          "**받은편지함:** 중요, 캘린더, 뉴스, 기타로 분류하고 답장 초안을 만듭니다(Windows 페이지).",
+          "**회의와 받아쓰기:** 개발사에 따르면 내 컴퓨터에서 처리합니다.",
+          "**심부름:** 브라우저 에이전트가 내 브라우저에서 작업하며, 개발사에 따르면 구매, 결제, 전송, 삭제 전에 묻습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**공유를 끄면 통신이 없을 것으로 기대하기.** 매일의 체크인(앱 버전, 실행 여부)은 계속됩니다.",
+          "**Underdog 가중치를 상업적으로 사용하기.** Poodle, Woof, Saluki, Bark는 비상업용 CC BY-NC 4.0입니다.",
+          "**Loyal 6GB를 기본 llama.cpp로 불러오기.** 모델 카드는 패치를 요구합니다.",
+          "**동의 없이 다른 사람 녹음하기.** 약관상 동의를 받는 책임은 사용자에게 있습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 제약",
@@ -3182,7 +3747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Mac 앱과 웹사이트에는 계정이 있으며, 개발사는 이메일 주소, 회원 상태, 매일의 체크인(앱 버전과 그날 앱을 열었는지 여부)을 받습니다. 공유를 켜 둔 경우에는 메시지 내용이 없는 일별 사용 횟수도 받습니다. 사용 현황 공유는 끌 수 있지만 체크인은 계속됩니다.",
           "충돌 보고서와 피드백은 사용자가 보내기로 선택한 경우에만 전송됩니다. 평가에 첨부하는 채팅은 먼저 개인 정보를 제거하는 모델을 거치는데, 처리방침은 일부를 놓칠 수 있다고 밝힙니다. 다른 회원을 위해 게시한 내용은 그 회원들에게 보입니다.",
           "처리방침에 따르면 웹사이트는 광고 픽셀과 PostHog 분석을 사용하고, 앱에는 광고 SDK나 제3자 분석 SDK가 없습니다.",
-          "보안 페이지에는 Hacktron AI와 Zellic의 침투 테스트가 완료, OtterSec과 독립 연구자의 감사가 진행 중, Leviathan Security Group의 CASA 평가, Gmail과 캘린더 읽기에 대한 Google의 승인이 나와 있으며, \"Naval mode\" 스위치를 켜면 Loyal이 필요한 서버하고만 통신한다고 합니다. PromptQuorum은 이 중 어느 것도 확인하지 않았고 네트워크 트래픽도 점검하지 않았습니다.",
+          "보안 페이지에는 Hacktron AI와 Zellic의 침투 테스트가 완료, OtterSec과 독립 연구자의 감사가 진행 중, Leviathan Security Group의 CASA 평가, Gmail과 캘린더 읽기에 대한 Google의 승인이 나와 있으며, \"Naval mode\" 스위치를 켜면 Loyal이 필요한 서버하고만 통신한다고 합니다.",
           "이용약관은 Loyal을 변경되거나 고장 나거나 데이터를 잃을 수 있는 초기 단계 소프트웨어로 설명하고, AI 출력이 틀릴 수 있다고 경고하며, 사용자 명의로 보낸 메일과 다른 사람을 녹음하기 전의 동의 확보를 사용자 책임으로 두고, 무료이며 사용자의 Mac에서 실행하는 개인 라이선스라고 밝힙니다."
         ]
       },
@@ -3236,7 +3801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Loyal은 오프라인에서 작동합니까?",
-            "a": "개발사는 모델이 컴퓨터에서 실행된다고 밝히며, 1.4.7 노트에는 인터넷이 없을 때 Loyal이 그 사실을 분명히 알려 준다고 적혀 있습니다. 메일 동기화, 웹 심부름, Hugging Face에서 모델을 내려받는 작업에는 연결이 필요합니다. PromptQuorum은 오프라인 사용을 테스트하지 않았습니다."
+            "a": "개발사는 모델이 컴퓨터에서 실행된다고 밝히며, 1.4.7 노트에는 인터넷이 없을 때 Loyal이 그 사실을 분명히 알려 준다고 적혀 있습니다. 메일 동기화, 웹 심부름, Hugging Face에서 모델을 내려받는 작업에는 연결이 필요합니다."
           },
           {
             "q": "Loyal은 한국어를 지원합니까?",
@@ -3257,7 +3822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Loyal은 초대를 받을 수 있고, 개발사에 따르면 컴퓨터에서 모델이 실행되는 무료 이메일·캘린더·회의 노트·받아쓰기 어시스턴트를 원하는 Mac 사용자에게 어울립니다. 공개된 모델 카드로 개발사가 무엇을 실행하는지도 확인할 수 있습니다.",
-          "유의할 점은 다음과 같습니다. 이용이 초대제이고 Windows 빌드는 베타이며, 앱은 비공개 소스이고, 제품 이름이 바뀐 뒤에도 릴리스 노트는 2026년 10월 29일에서 멈춰 있으며, Poodle, Woof, Saluki, Bark 가중치는 비상업용이고, 개발사의 개인정보·보안 설명은 검증되지 않았으며, PromptQuorum은 앱을 직접 테스트하지 않았습니다."
+          "유의할 점: 초대제이고 Windows 빌드는 베타이며 앱은 비공개 소스입니다. 확인한 릴리스 노트는 2026년 10월 29일까지이고 Poodle, Woof, Saluki, Bark 가중치는 비상업용입니다."
         ]
       },
       "sources": {
@@ -3284,5 +3849,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
