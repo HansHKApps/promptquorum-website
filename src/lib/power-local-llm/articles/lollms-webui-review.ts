@@ -57,7 +57,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1 was released on 23 November 2026.",
           "The newest commit on main is from 31 December 2026.",
           "Free and open source under Apache 2.0.",
-          "No AI model is included; you connect one yourself."
+          "No AI model is included; you connect one yourself.",
+          "Two critical advisories for the old WebUI list no patched version."
         ],
         updatedDate: "2027-01"
       }
@@ -574,7 +575,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1 erschien am 23. November 2026.",
           "Der neueste Commit auf main stammt vom 31. Dezember 2026.",
           "Kostenlos und quelloffen unter Apache 2.0.",
-          "Kein KI-Modell enthalten; Sie binden selbst eines an."
+          "Kein KI-Modell enthalten; Sie binden selbst eines an.",
+          "Zwei kritische Hinweise zur alten WebUI nennen keine korrigierte Version."
         ],
         updatedDate: "2027-01"
       }
@@ -1005,7 +1007,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1 est sorti le 23 novembre 2026.",
           "Le dernier commit sur main date du 31 décembre 2026.",
           "Gratuit et open source sous Apache 2.0.",
-          "Aucun modèle d’IA inclus : vous en connectez un."
+          "Aucun modèle d’IA inclus : vous en connectez un.",
+          "Deux avis critiques sur l’ancienne WebUI n’indiquent aucune version corrigée."
         ],
         updatedDate: "2027-01"
       }
@@ -1436,7 +1439,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1 se publicó el 23 de noviembre de 2026.",
           "El commit más reciente en main es del 31 de diciembre de 2026.",
           "Gratis y de código abierto con Apache 2.0.",
-          "No incluye modelo de IA: conectas uno tú."
+          "No incluye modelo de IA: conectas uno tú.",
+          "Dos avisos críticos de la antigua WebUI no indican versión corregida."
         ],
         updatedDate: "2027-01"
       }
@@ -1867,7 +1871,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O LoLLMs 2.3.1 saiu em 23 de novembro de 2026.",
           "O commit mais recente na main é de 31 de dezembro de 2026.",
           "Gratuito e de código aberto sob Apache 2.0.",
-          "Não traz modelo de IA: você conecta um."
+          "Não traz modelo de IA: você conecta um.",
+          "Dois avisos críticos da antiga WebUI não indicam versão corrigida."
         ],
         updatedDate: "2027-01"
       }
@@ -2298,7 +2303,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1は2026年11月23日に公開。",
           "mainの最新コミットは2026年12月31日。",
           "Apache 2.0の無料オープンソース。",
-          "AIモデルは同梱されず、自分で接続します。"
+          "AIモデルは同梱されず、自分で接続します。",
+          "旧WebUIの重大なアドバイザリ2件には、修正版の記載がありません。"
         ],
         updatedDate: "2027-01"
       }
@@ -2729,7 +2735,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1 于 2026 年 11 月 23 日发布。",
           "main 分支最新提交为 2026 年 12 月 31 日。",
           "Apache 2.0 许可的免费开源软件。",
-          "不含 AI 模型，需自行接入。"
+          "不含 AI 模型，需自行接入。",
+          "旧版 WebUI 的两条严重安全公告未列出修复版本。"
         ],
         updatedDate: "2027-01"
       }
@@ -3160,7 +3167,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "صدر LoLLMs 2.3.1 في 23 نوفمبر 2026.",
           "أحدث تعديل على الفرع main في 31 ديسمبر 2026.",
           "مجاني ومفتوح المصدر برخصة Apache 2.0.",
-          "لا يتضمن نموذج ذكاء اصطناعي، فأنت توصله بنموذج."
+          "لا يتضمن نموذج ذكاء اصطناعي، فأنت توصله بنموذج.",
+          "تنبيهان حرجان للواجهة القديمة لا يذكران إصدارًا مُصحَّحًا."
         ],
         updatedDate: "2027-01"
       }
@@ -3591,7 +3599,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LoLLMs 2.3.1은 2026년 11월 23일에 출시되었습니다.",
           "main의 최신 커밋은 2026년 12월 31일입니다.",
           "Apache 2.0 무료 오픈 소스입니다.",
-          "AI 모델은 포함되지 않아 직접 연결합니다."
+          "AI 모델은 포함되지 않아 직접 연결합니다.",
+          "이전 WebUI의 치명적 권고 두 건에는 패치 버전이 기재되어 있지 않습니다."
         ],
         updatedDate: "2027-01"
       }

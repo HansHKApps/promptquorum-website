@@ -153,8 +153,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install Remiqora",
         content: "**Check the licence of the engine before you publish or sell a track.** This is not legal advice.",
         items: [
-          "Selling: the [YuE model licence](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) grants people acting on their own permission to monetize YuE2 songs; companies need a licence. The website says YuE2 is for non-commercial use only.",
-          "Other engines: Stable Audio 3 and ACE Music V1 Flash allow commercial use with revenue conditions; ACE Music forbids imitating a real singer without consent and training other models on its output. SheetSage2 and MuScriptor weights are CC BY-NC 4.0.",
+          "Selling: the [YuE model licence](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) grants people acting on their own permission to monetize YuE2 songs; companies need a licence. The website says YuE2 is for non-commercial use only. The copy of the licence on Hugging Face is plain CC BY-NC 4.0 without this permission, according to the README.",
+          "Other engines: Stable Audio 3 and ACE Music V1 Flash allow commercial use with revenue conditions; ACE Music forbids imitating a real singer without consent and training other models on its output. SheetSage2 and MuScriptor weights are CC BY-NC 4.0. ACE Music’s optional audio encoder, needed to borrow a voice or sound or to edit songs that ACE Music did not make, is for research, learning and personal use only.",
           "Hardware: Windows needs an NVIDIA RTX 20-series or newer card with driver 580 or newer; Intel Macs are not supported.",
           "Installers: they are unsigned, so SmartScreen or Gatekeeper warns you, and the README says Windows 11 Smart App Control blocks the engines. Download only from the [releases page](https://github.com/inikolax/remiqora/releases/tag/v0.10.0) or remiqora.com; the maker warns against copies elsewhere.",
           "Alternatives: [YoVoice](/power-local-llm/yovoice-review), [Murmur](/power-local-llm/murmur-review) or [AudioSmith](/power-local-llm/audiosmith-review)."
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "SoftwareApplication",
           name: "Remiqora",
           operatingSystem: "Windows, macOS, Linux",
-          softwareVersion: "0.9.0",
+          softwareVersion: "0.10.0",
           url: "https://remiqora.com",
           applicationCategory: "MultimediaApplication"
         }
@@ -611,8 +611,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Bevor Sie Remiqora installieren",
         content: "**Prüfen Sie die Lizenz der Engine, bevor Sie einen Track veröffentlichen oder verkaufen.** Dies ist keine Rechtsberatung.",
         items: [
-          "Verkaufen: Die [YuE-Modelllizenz](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) erlaubt Einzelpersonen, YuE2-Songs zu vermarkten; Firmen brauchen eine Lizenz. Die Website nennt YuE2 nur nicht kommerziell nutzbar.",
-          "Andere Engines: Stable Audio 3 und ACE Music V1 Flash erlauben kommerzielle Nutzung mit Umsatzbedingungen; ACE Music verbietet, echte Sänger ohne Einwilligung zu imitieren und mit den Ergebnissen andere Modelle zu trainieren. Die Gewichte von SheetSage2 und MuScriptor stehen unter CC BY-NC 4.0.",
+          "Verkaufen: Die [YuE-Modelllizenz](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) erlaubt Einzelpersonen, YuE2-Songs zu vermarkten; Firmen brauchen eine Lizenz. Laut Website ist YuE2 ausschließlich nicht kommerziell nutzbar. Die Lizenzkopie auf Hugging Face ist laut README reines CC BY-NC 4.0 ohne diese Erlaubnis.",
+          "Andere Engines: Stable Audio 3 und ACE Music V1 Flash erlauben kommerzielle Nutzung mit Umsatzbedingungen; ACE Music verbietet, echte Sänger ohne Einwilligung zu imitieren und mit den Ergebnissen andere Modelle zu trainieren. Die Gewichte von SheetSage2 und MuScriptor stehen unter CC BY-NC 4.0. Der optionale Audio-Encoder von ACE Music, nötig für übernommene Stimmen oder Klänge und zum Bearbeiten von Songs, die nicht von ACE Music stammen, ist nur für Forschung, Lernen und private Nutzung freigegeben.",
           "Hardware: Windows braucht eine NVIDIA RTX ab der 20er-Serie mit Treiber 580 oder neuer; Intel-Macs werden nicht unterstützt.",
           "Installer: Sie sind unsigniert, daher warnt SmartScreen oder Gatekeeper, und laut README blockiert Smart App Control unter Windows 11 die Engines. Laden Sie nur von der [Releases-Seite](https://github.com/inikolax/remiqora/releases/tag/v0.10.0) oder remiqora.com; der Entwickler warnt vor Kopien anderswo.",
           "Alternativen: [YoVoice](/de/power-local-llm/yovoice-review), [Murmur](/de/power-local-llm/murmur-review) oder [AudioSmith](/de/power-local-llm/audiosmith-review)."
@@ -1014,8 +1014,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer Remiqora",
         content: "**Vérifiez la licence du moteur avant de publier ou de vendre un morceau.** Ceci ne constitue pas un conseil juridique.",
         items: [
-          "Vente : la [licence du modèle YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) autorise les particuliers à monétiser les chansons YuE2 ; les entreprises doivent obtenir une licence. Le site indique que YuE2 est réservé à un usage non commercial.",
-          "Autres moteurs : Stable Audio 3 et ACE Music V1 Flash autorisent l’usage commercial sous conditions de chiffre d’affaires ; ACE Music interdit d’imiter un vrai chanteur sans son accord et d’entraîner d’autres modèles avec ses résultats. Les poids de SheetSage2 et MuScriptor sont en CC BY-NC 4.0.",
+          "Vente : la [licence du modèle YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) autorise les particuliers à monétiser les chansons YuE2 ; les entreprises doivent obtenir une licence. Le site indique que YuE2 est réservé à un usage non commercial. Selon le README, la copie de la licence sur Hugging Face est une CC BY-NC 4.0 simple, sans cette autorisation.",
+          "Autres moteurs : Stable Audio 3 et ACE Music V1 Flash autorisent l’usage commercial sous conditions de chiffre d’affaires ; ACE Music interdit d’imiter un vrai chanteur sans son accord et d’entraîner d’autres modèles avec ses résultats. Les poids de SheetSage2 et MuScriptor sont en CC BY-NC 4.0. L’encodeur audio optionnel d’ACE Music, requis pour reprendre une voix ou un son ou pour modifier des morceaux non créés par ACE Music, est réservé à la recherche, à l’apprentissage et à l’usage personnel.",
           "Matériel : sous Windows, une NVIDIA RTX série 20 ou plus récente avec pilote 580 ou plus ; les Mac Intel ne sont pas pris en charge.",
           "Installateurs : non signés, ils déclenchent SmartScreen ou Gatekeeper, et le README indique que Smart App Control de Windows 11 bloque les moteurs. Téléchargez seulement depuis la [page des versions](https://github.com/inikolax/remiqora/releases/tag/v0.10.0) ou remiqora.com ; l’auteur met en garde contre les copies ailleurs.",
           "Alternatives : [YoVoice](/fr/power-local-llm/yovoice-review), [Murmur](/fr/power-local-llm/murmur-review) ou [AudioSmith](/fr/power-local-llm/audiosmith-review)."
@@ -1417,8 +1417,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar Remiqora",
         content: "**Comprueba la licencia del motor antes de publicar o vender una canción.** Esto no es asesoramiento legal.",
         items: [
-          "Venta: la [licencia del modelo YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) permite a particulares monetizar canciones de YuE2; las empresas necesitan licencia. La web dice que YuE2 es solo para uso no comercial.",
-          "Otros motores: Stable Audio 3 y ACE Music V1 Flash permiten uso comercial con condiciones de ingresos; ACE Music prohíbe imitar a un cantante real sin consentimiento y entrenar otros modelos con sus resultados. Los pesos de SheetSage2 y MuScriptor son CC BY-NC 4.0.",
+          "Venta: la [licencia del modelo YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) permite a particulares monetizar canciones de YuE2; las empresas necesitan licencia. La web dice que YuE2 es solo para uso no comercial. Según el README, la copia de la licencia en Hugging Face es CC BY-NC 4.0 sin ese permiso.",
+          "Otros motores: Stable Audio 3 y ACE Music V1 Flash permiten uso comercial con condiciones de ingresos; ACE Music prohíbe imitar a un cantante real sin consentimiento y entrenar otros modelos con sus resultados. Los pesos de SheetSage2 y MuScriptor son CC BY-NC 4.0. El codificador de audio opcional de ACE Music, necesario para tomar una voz o un sonido o para editar canciones que no creó ACE Music, es solo para investigación, aprendizaje y uso personal.",
           "Hardware: en Windows hace falta una NVIDIA RTX serie 20 o posterior con controlador 580 o superior; los Mac con Intel no son compatibles.",
           "Instaladores: sin firma, así que SmartScreen o Gatekeeper avisan, y el README dice que Smart App Control de Windows 11 bloquea los motores. Descarga solo desde la [página de versiones](https://github.com/inikolax/remiqora/releases/tag/v0.10.0) o remiqora.com; el autor advierte de copias en otros sitios.",
           "Alternativas: [YoVoice](/es/power-local-llm/yovoice-review), [Murmur](/es/power-local-llm/murmur-review) o [AudioSmith](/es/power-local-llm/audiosmith-review)."
@@ -1820,8 +1820,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o Remiqora",
         content: "**Confira a licença do motor antes de publicar ou vender uma faixa.** Isto não é aconselhamento jurídico.",
         items: [
-          "Venda: a [licença do modelo YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) permite que pessoas físicas monetizem músicas do YuE2; empresas precisam de licença. O site diz que o YuE2 é só para uso não comercial.",
-          "Outros motores: Stable Audio 3 e ACE Music V1 Flash permitem uso comercial com condições de faturamento; o ACE Music proíbe imitar um cantor real sem consentimento e treinar outros modelos com os resultados. Os pesos do SheetSage2 e do MuScriptor são CC BY-NC 4.0.",
+          "Venda: a [licença do modelo YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) permite que pessoas físicas monetizem músicas do YuE2; empresas precisam de licença. O site diz que o YuE2 é só para uso não comercial. Segundo o README, a cópia da licença no Hugging Face é CC BY-NC 4.0 sem essa permissão.",
+          "Outros motores: Stable Audio 3 e ACE Music V1 Flash permitem uso comercial com condições de faturamento; o ACE Music proíbe imitar um cantor real sem consentimento e treinar outros modelos com os resultados. Os pesos do SheetSage2 e do MuScriptor são CC BY-NC 4.0. O codificador de áudio opcional do ACE Music, necessário para usar uma voz ou um som ou para editar músicas não criadas pelo ACE Music, é só para pesquisa, aprendizado e uso pessoal.",
           "Hardware: no Windows, é preciso uma NVIDIA RTX série 20 ou mais nova com driver 580 ou superior; Macs com Intel não são compatíveis.",
           "Instaladores: sem assinatura, por isso o SmartScreen ou o Gatekeeper avisam, e o README diz que o Smart App Control do Windows 11 bloqueia os motores. Baixe só pela [página de versões](https://github.com/inikolax/remiqora/releases/tag/v0.10.0) ou pelo remiqora.com; o autor alerta contra cópias em outros lugares.",
           "Alternativas: [YoVoice](/pt/power-local-llm/yovoice-review), [Murmur](/pt/power-local-llm/murmur-review) ou [AudioSmith](/pt/power-local-llm/audiosmith-review)."
@@ -2223,8 +2223,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Remiqoraをインストールする前に",
         content: "**公開や販売の前に、使ったエンジンのライセンスを確認してください。** 本稿は法的助言ではありません。",
         items: [
-          "販売：[YuEモデルライセンス](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)は個人がYuE2の曲を収益化することを認めており、企業にはライセンスが必要です。公式サイトはYuE2を非商用のみとしています。",
-          "その他のエンジン：Stable Audio 3とACE Music V1 Flashは売上条件付きで商用利用可能です。ACE Musicは本人の同意なく実在の歌手を模倣することと、出力で他のモデルを学習させることを禁じています。SheetSage2とMuScriptorの重みはCC BY-NC 4.0です。",
+          "販売：[YuEモデルライセンス](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)は個人がYuE2の曲を収益化することを認めており、企業にはライセンスが必要です。公式サイトはYuE2を非商用のみとしています。READMEによれば、Hugging Face上のライセンス文はこの許可を含まない通常のCC BY-NC 4.0です。",
+          "その他のエンジン：Stable Audio 3とACE Music V1 Flashは売上条件付きで商用利用可能です。ACE Musicは本人の同意なく実在の歌手を模倣することと、出力で他のモデルを学習させることを禁じています。SheetSage2とMuScriptorの重みはCC BY-NC 4.0です。ACE Musicの任意の音声エンコーダー（声や音の取り込み、ACE Music以外で作った曲の編集に必要）は、研究・学習・個人利用に限られます。",
           "ハードウェア：Windowsは20番台以降のNVIDIA RTXとドライバー580以上が必要。IntelのMacは非対応です。",
           "インストーラー：署名がないためSmartScreenやGatekeeperが警告します。READMEによればWindows 11のSmart App Controlはエンジンを遮断します。[リリースページ](https://github.com/inikolax/remiqora/releases/tag/v0.10.0)かremiqora.comからのみ入手してください。開発者は他所のコピーに注意を呼びかけています。",
           "代替：[YoVoice](/ja/power-local-llm/yovoice-review)、[Murmur](/ja/power-local-llm/murmur-review)、[AudioSmith](/ja/power-local-llm/audiosmith-review)。"
@@ -2626,8 +2626,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 Remiqora 之前",
         content: "**发布或出售曲目前，请先核对所用引擎的许可。** 本文不构成法律建议。",
         items: [
-          "出售：[YuE 模型许可证](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)允许个人将 YuE2 歌曲用于营利；公司需要另行获得许可。官网则称 YuE2 仅限非商业用途。",
-          "其他引擎：Stable Audio 3 和 ACE Music V1 Flash 在满足营收条件时可商用；ACE Music 禁止未经同意模仿真实歌手，也禁止用其输出训练其他模型。SheetSage2 和 MuScriptor 的权重采用 CC BY-NC 4.0。",
+          "出售：[YuE 模型许可证](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)允许个人将 YuE2 歌曲用于营利；公司需要另行获得许可。官网则称 YuE2 仅限非商业用途。据 README，Hugging Face 上的许可证副本是不含该许可的普通 CC BY-NC 4.0。",
+          "其他引擎：Stable Audio 3 和 ACE Music V1 Flash 在满足营收条件时可商用；ACE Music 禁止未经同意模仿真实歌手，也禁止用其输出训练其他模型。SheetSage2 和 MuScriptor 的权重采用 CC BY-NC 4.0。ACE Music 的可选音频编码器（借用声音或音色、编辑非 ACE Music 生成的歌曲时需要）仅限研究、学习和个人使用。",
           "硬件：Windows 需要 20 系及以上的 NVIDIA RTX 和 580 以上驱动；不支持 Intel 芯片 Mac。",
           "安装包：未签名，SmartScreen 或 Gatekeeper 会发出警告；README 称 Windows 11 的 Smart App Control 会阻止引擎运行。请只从[发布页面](https://github.com/inikolax/remiqora/releases/tag/v0.10.0)或 remiqora.com 下载，开发者提醒勿用他处的副本。",
           "替代：[YoVoice](/zh/power-local-llm/yovoice-review)、[Murmur](/zh/power-local-llm/murmur-review) 或 [AudioSmith](/zh/power-local-llm/audiosmith-review)。"
@@ -3029,8 +3029,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت Remiqora",
         content: "**تحقق من رخصة المحرك قبل نشر أي مقطوعة أو بيعها.** هذا لا يُعد استشارة قانونية.",
         items: [
-          "البيع: تمنح [رخصة نموذج YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) الأفراد حق تحقيق الدخل من أغاني YuE2، وتحتاج الشركات إلى ترخيص. أما الموقع فيقول إن YuE2 للاستخدام غير التجاري فقط.",
-          "محركات أخرى: يسمح Stable Audio 3 وACE Music V1 Flash بالاستخدام التجاري بشروط تتعلق بالإيرادات، ويحظر ACE Music تقليد مغنٍّ حقيقي دون موافقته وتدريب نماذج أخرى على مخرجاته. أوزان SheetSage2 وMuScriptor برخصة CC BY-NC 4.0.",
+          "البيع: تمنح [رخصة نموذج YuE](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE) الأفراد حق تحقيق الدخل من أغاني YuE2، وتحتاج الشركات إلى ترخيص. أما الموقع فيقول إن YuE2 للاستخدام غير التجاري فقط. ووفق README فإن نسخة الرخصة على Hugging Face هي CC BY-NC 4.0 بلا هذا الإذن.",
+          "محركات أخرى: يسمح Stable Audio 3 وACE Music V1 Flash بالاستخدام التجاري بشروط تتعلق بالإيرادات، ويحظر ACE Music تقليد مغنٍّ حقيقي دون موافقته وتدريب نماذج أخرى على مخرجاته. أوزان SheetSage2 وMuScriptor برخصة CC BY-NC 4.0. أما مُرمِّز الصوت الاختياري في ACE Music، اللازم لاستعارة صوت أو طابع أو لتعديل أغانٍ لم ينتجها ACE Music، فهو للبحث والتعلّم والاستخدام الشخصي فقط.",
           "العتاد: يحتاج Windows إلى NVIDIA RTX من الفئة 20 أو أحدث مع تعريف 580 أو أحدث، وأجهزة Mac بمعالج Intel غير مدعومة.",
           "المثبّتات: غير موقّعة، لذا يحذّر SmartScreen أو Gatekeeper، ويذكر README أن Smart App Control في Windows 11 يمنع المحركات. نزّل فقط من [صفحة الإصدارات](https://github.com/inikolax/remiqora/releases/tag/v0.10.0) أو remiqora.com، إذ يحذّر المطوّر من النسخ المنشورة في أماكن أخرى.",
           "البدائل: [YoVoice](/ar/power-local-llm/yovoice-review) أو [Murmur](/ar/power-local-llm/murmur-review) أو [AudioSmith](/ar/power-local-llm/audiosmith-review)."
@@ -3432,8 +3432,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Remiqora 설치 전에",
         content: "**곡을 공개하거나 판매하기 전에 사용한 엔진의 라이선스를 확인하세요.** 법률 자문이 아닙니다.",
         items: [
-          "판매: [YuE 모델 라이선스](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)는 개인이 YuE2 곡으로 수익을 내는 것을 허용하며 기업은 라이선스가 필요합니다. 웹사이트는 YuE2를 비상업적 용도 전용이라고 밝힙니다.",
-          "다른 엔진: Stable Audio 3와 ACE Music V1 Flash는 매출 조건 아래 상업적 이용이 가능합니다. ACE Music은 동의 없이 실제 가수를 모방하거나 결과물로 다른 모델을 학습시키는 것을 금지합니다. SheetSage2와 MuScriptor 가중치는 CC BY-NC 4.0입니다.",
+          "판매: [YuE 모델 라이선스](https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE)는 개인이 YuE2 곡으로 수익을 내는 것을 허용하며 기업은 라이선스가 필요합니다. 웹사이트는 YuE2를 비상업적 용도 전용이라고 밝힙니다. README에 따르면 Hugging Face의 라이선스 사본은 이 허용이 없는 일반 CC BY-NC 4.0입니다.",
+          "다른 엔진: Stable Audio 3와 ACE Music V1 Flash는 매출 조건 아래 상업적 이용이 가능합니다. ACE Music은 동의 없이 실제 가수를 모방하거나 결과물로 다른 모델을 학습시키는 것을 금지합니다. SheetSage2와 MuScriptor 가중치는 CC BY-NC 4.0입니다. 목소리나 사운드를 가져오거나 ACE Music이 만들지 않은 곡을 편집할 때 필요한 ACE Music의 선택형 오디오 인코더는 연구·학습·개인 용도로만 사용할 수 있습니다.",
           "하드웨어: Windows는 20 시리즈 이상 NVIDIA RTX와 드라이버 580 이상이 필요하며 Intel Mac은 지원하지 않습니다.",
           "설치 파일: 서명이 없어 SmartScreen이나 Gatekeeper가 경고하며, README에 따르면 Windows 11의 Smart App Control은 엔진을 차단합니다. [릴리스 페이지](https://github.com/inikolax/remiqora/releases/tag/v0.10.0)나 remiqora.com에서만 받으십시오. 개발자는 다른 곳의 복사본에 주의하라고 안내합니다.",
           "대안: [YoVoice](/ko/power-local-llm/yovoice-review), [Murmur](/ko/power-local-llm/murmur-review), [AudioSmith](/ko/power-local-llm/audiosmith-review)."

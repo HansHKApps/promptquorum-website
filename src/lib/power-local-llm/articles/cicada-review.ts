@@ -55,7 +55,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Free and open source under Apache 2.0.",
           "Live subtitles, interpreting and meeting notes in one app.",
-          "Exports to Markdown, Word and SRT."
+          "Exports to Markdown, Word and SRT.",
+          "Speech is recognised on the device only on Apple silicon Macs, iPhone and iPad."
         ],
         updatedDate: "2027-01"
       }
@@ -502,7 +503,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Kostenlos und quelloffen unter Apache 2.0.",
           "Live-Untertitel, Dolmetschen und Notizen in einer App.",
-          "Export nach Markdown, Word und SRT."
+          "Export nach Markdown, Word und SRT.",
+          "Zur Erkennung bleibt Audio nur auf Macs mit Apple Silicon, iPhone und iPad auf dem Gerät."
         ],
         updatedDate: "2027-01"
       }
@@ -859,7 +861,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratis y de código abierto con Apache 2.0.",
           "Subtítulos, interpretación y notas en una sola app.",
-          "Exporta a Markdown, Word y SRT."
+          "Exporta a Markdown, Word y SRT.",
+          "La voz solo se reconoce en el dispositivo en Mac con Apple Silicon, iPhone y iPad."
         ],
         updatedDate: "2027-01"
       }
@@ -1216,7 +1219,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuit et open source sous Apache 2.0.",
           "Sous-titres, interprétation et notes dans une seule application.",
-          "Export en Markdown, Word et SRT."
+          "Export en Markdown, Word et SRT.",
+          "La parole n’est reconnue sur l’appareil que sur Mac Apple Silicon, iPhone et iPad."
         ],
         updatedDate: "2027-01"
       }
@@ -1572,7 +1576,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Apache 2.0の無料オープンソース。",
           "字幕、通訳、議事録を1つのアプリで。",
-          "Markdown、Word、SRTに書き出し可能。"
+          "Markdown、Word、SRTに書き出し可能。",
+          "端末内で音声認識されるのはApple Silicon Mac、iPhone、iPadのみ。"
         ],
         updatedDate: "2027-01"
       }
@@ -1929,7 +1934,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuito e de código aberto sob Apache 2.0.",
           "Legendas, interpretação e notas em um só app.",
-          "Exporta para Markdown, Word e SRT."
+          "Exporta para Markdown, Word e SRT.",
+          "A fala só é reconhecida no aparelho em Macs com Apple Silicon, iPhone e iPad."
         ],
         updatedDate: "2027-01"
       }
@@ -2285,7 +2291,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "مجاني ومفتوح المصدر برخصة Apache 2.0.",
           "ترجمة مكتوبة ومنطوقة وملاحظات في تطبيق واحد.",
-          "تصدير إلى Markdown وWord وSRT."
+          "تصدير إلى Markdown وWord وSRT.",
+          "يُتعرَّف على الكلام داخل الجهاز فقط على Mac بمعالج Apple Silicon وiPhone وiPad."
         ],
         updatedDate: "2027-01"
       }
@@ -2641,7 +2648,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Apache 2.0 许可的免费开源软件。",
           "字幕、口译、纪要集于一个应用。",
-          "可导出 Markdown、Word 和 SRT。"
+          "可导出 Markdown、Word 和 SRT。",
+          "只有 Apple Silicon Mac、iPhone 和 iPad 在本机识别语音。"
         ],
         updatedDate: "2027-01"
       }
@@ -2997,7 +3005,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Apache 2.0 무료 오픈 소스.",
           "자막, 통역, 회의록을 한 앱에서.",
-          "Markdown, Word, SRT 내보내기."
+          "Markdown, Word, SRT 내보내기.",
+          "기기 안 음성 인식은 Apple Silicon Mac, iPhone, iPad에서만 지원됩니다."
         ],
         updatedDate: "2027-01"
       }

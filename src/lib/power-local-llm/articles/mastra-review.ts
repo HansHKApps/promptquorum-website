@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Item: "Node.js",
-            "What the sources say": "22.13+ (packages); install docs say 22.18+"
+            "What the sources say": "22.13+ (packages); 22.18+ to run TypeScript files directly, per the install docs"
           },
           {
             Item: "Language",
@@ -713,7 +713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Punkt: "Node.js",
-            "Laut Quellen": "22.13+ (Pakete); Installationsseite: 22.18+"
+            "Laut Quellen": "22.13+ (Pakete); 22.18+, um TypeScript-Dateien direkt auszuführen (Installationsseite)"
           },
           {
             Punkt: "Sprache",
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "Élément": "Node.js",
-            "Selon les sources": "22.13+ (paquets) ; page d’installation : 22.18+"
+            "Selon les sources": "22.13+ (paquets) ; 22.18+ pour exécuter directement des fichiers TypeScript (page d’installation)"
           },
           {
             "Élément": "Langage",
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Elemento: "Node.js",
-            "Según las fuentes": "22.13+ (paquetes); instalación: 22.18+"
+            "Según las fuentes": "22.13+ (paquetes); 22.18+ para ejecutar archivos TypeScript directamente, según la guía de instalación"
           },
           {
             Elemento: "Lenguaje",
@@ -1958,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Item: "Node.js",
-            "Segundo as fontes": "22.13+ (pacotes); instalação: 22.18+"
+            "Segundo as fontes": "22.13+ (pacotes); 22.18+ para executar arquivos TypeScript diretamente, segundo a instalação"
           },
           {
             Item: "Linguagem",
@@ -2373,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "項目": "Node.js",
-            "情報源の記載": "パッケージは22.13以上、インストール文書は22.18以上"
+            "情報源の記載": "パッケージは22.13以上。インストール文書によると、TypeScriptファイルの直接実行は22.18以上"
           },
           {
             "項目": "言語",
@@ -2788,7 +2788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "项目": "Node.js",
-            "来源说明": "软件包要求 22.13+，安装页面要求 22.18+"
+            "来源说明": "软件包要求 22.13+；据安装页面，直接运行 TypeScript 文件需 22.18+"
           },
           {
             "项目": "语言",
@@ -3203,7 +3203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "البند": "Node.js",
-            "ما تقوله المصادر": "22.13+ للحزم، وصفحة التثبيت تطلب 22.18+"
+            "ما تقوله المصادر": "22.13+ للحزم، وتشير صفحة التثبيت إلى 22.18+ لتشغيل ملفات TypeScript مباشرة"
           },
           {
             "البند": "اللغة",
@@ -3618,7 +3618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             "항목": "Node.js",
-            "출처 내용": "패키지 22.13+, 설치 문서 22.18+"
+            "출처 내용": "패키지 22.13+, 설치 문서에 따르면 TypeScript 파일 직접 실행은 22.18+"
           },
           {
             "항목": "언어",

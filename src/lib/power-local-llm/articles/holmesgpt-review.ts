@@ -48,7 +48,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Free and open source under Apache-2.0.",
           "A CNCF Sandbox project, originally created by Robusta.Dev.",
-          "Works with hosted providers and with model servers you run yourself."
+          "Works with hosted providers and with model servers you run yourself.",
+          "What it reads from your systems goes to the model you choose."
         ],
         updatedDate: "2027-01"
       }
@@ -408,10 +409,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: "6 Min. Lesezeit",
     educationalLevel: "Advanced",
     affiliateDisclosure: false,
-    primaryTerm: "HolmesGPT im Test",
+    primaryTerm: "HolmesGPT Review",
     targetKeywords: [
       "holmesgpt review",
-      "HolmesGPT im Test",
+      "HolmesGPT Review",
       "HolmesGPT Ollama",
       "HolmesGPT lokale KI"
     ],
@@ -425,7 +426,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Kostenlos und quelloffen unter Apache-2.0.",
           "CNCF-Sandbox-Projekt, ursprünglich von Robusta.Dev entwickelt.",
-          "Nutzt gehostete Anbieter und selbst betriebene Modellserver."
+          "Nutzt gehostete Anbieter und selbst betriebene Modellserver.",
+          "Was er aus Ihren Systemen liest, geht an das gewählte Modell."
         ],
         updatedDate: "2027-01"
       }
@@ -705,9 +707,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related-reading",
         title: "Weiterlesen",
         items: [
-          "[Goose im Test](/de/power-local-llm/goose-review) — Allzweck-Agent für Desktop und Kommandozeile, auch mit lokalen Modellen.",
-          "[OpenCode im Test](/de/power-local-llm/opencode-review) — Coding-Agent im Terminal; für Code statt für laufende Störungen.",
-          "[LLMKube im Test](/de/power-local-llm/llmkube-review) — Kubernetes-Operator zum Ausliefern lokaler Modelle; er untersucht keine Störungen.",
+          "[Goose Review](/de/power-local-llm/goose-review) — Allzweck-Agent für Desktop und Kommandozeile, auch mit lokalen Modellen.",
+          "[OpenCode Review](/de/power-local-llm/opencode-review) — Coding-Agent im Terminal; für Code statt für laufende Störungen.",
+          "[LLMKube Review](/de/power-local-llm/llmkube-review) — Kubernetes-Operator zum Ausliefern lokaler Modelle; er untersucht keine Störungen.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — der vollständige Katalog lokaler KI-Tools."
         ]
       }
@@ -746,7 +748,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuit et open source sous Apache-2.0.",
           "Projet CNCF Sandbox, créé à l’origine par Robusta.Dev.",
-          "Fonctionne avec des fournisseurs hébergés et vos propres serveurs de modèles."
+          "Fonctionne avec des fournisseurs hébergés et vos propres serveurs de modèles.",
+          "Ce qu’il lit dans vos systèmes est envoyé au modèle choisi."
         ],
         updatedDate: "2027-01"
       }
@@ -1067,7 +1070,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratis y de código abierto con Apache-2.0.",
           "Proyecto del CNCF Sandbox, creado originalmente por Robusta.Dev.",
-          "Funciona con proveedores alojados y con servidores de modelos propios."
+          "Funciona con proveedores alojados y con servidores de modelos propios.",
+          "Lo que lee de tus sistemas se envía al modelo que elijas."
         ],
         updatedDate: "2027-01"
       }
@@ -1388,7 +1392,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Gratuito e de código aberto sob Apache-2.0.",
           "Projeto do CNCF Sandbox, criado originalmente pela Robusta.Dev.",
-          "Funciona com provedores hospedados e servidores de modelos próprios."
+          "Funciona com provedores hospedados e servidores de modelos próprios.",
+          "O que ele lê dos seus sistemas vai para o modelo escolhido."
         ],
         updatedDate: "2027-01"
       }
@@ -1709,7 +1714,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Apache-2.0の無料オープンソース。",
           "CNCF Sandboxプロジェクトで、もとはRobusta.Devが開発。",
-          "クラウドのプロバイダーと自前のモデルサーバーに対応。"
+          "クラウドのプロバイダーと自前のモデルサーバーに対応。",
+          "システムから読み取った内容は、選んだモデルに送られます。"
         ],
         updatedDate: "2027-01"
       }
@@ -2030,7 +2036,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Apache-2.0 许可的免费开源软件。",
           "CNCF Sandbox 项目，最初由 Robusta.Dev 开发。",
-          "支持托管模型提供商和自建模型服务器。"
+          "支持托管模型提供商和自建模型服务器。",
+          "它从你的系统读取的内容会发送给你所选的模型。"
         ],
         updatedDate: "2027-01"
       }
@@ -2351,7 +2358,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "مجاني ومفتوح المصدر برخصة Apache-2.0.",
           "مشروع ضمن CNCF Sandbox طوّرته Robusta.Dev في الأصل.",
-          "يعمل مع مزودين مستضافين ومع خوادم نماذج تشغّلها بنفسك."
+          "يعمل مع مزودين مستضافين ومع خوادم نماذج تشغّلها بنفسك.",
+          "ما يقرؤه من أنظمتك يُرسل إلى النموذج الذي تختاره."
         ],
         updatedDate: "2027-01"
       }
@@ -2672,7 +2680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Apache-2.0 무료 오픈 소스.",
           "원래 Robusta.Dev가 만든 CNCF Sandbox 프로젝트.",
-          "호스팅 제공업체와 직접 운영하는 모델 서버를 모두 지원."
+          "호스팅 제공업체와 직접 운영하는 모델 서버를 모두 지원.",
+          "시스템에서 읽은 내용은 선택한 모델로 전송됩니다."
         ],
         updatedDate: "2027-01"
       }
