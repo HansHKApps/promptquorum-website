@@ -55,6 +55,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for home-lab users and small teams who can dedicate a Linux machine to a self-hosted cloud with a local AI assistant and accept a phone-based activation; it is a whole operating environment for NVIDIA-GPU Linux that releases often, its privacy statements come from the vendor, and PromptQuorum did not test it hands-on.',
   lastVerifiedDate: '2026-12-23',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API: last push 2026-12-23; latest stable 1.12.8 on 2026-11-16
+  lastUpstreamUpdate: '2026-12-31', // GitHub API: last push 2026-12-31; latest stable 1.12.8 on 2026-11-16
   lastUpstreamUpdateSource: 'https://github.com/beclab/Olares',
 }

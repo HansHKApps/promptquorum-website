@@ -3,8 +3,9 @@
 // Facts verified 2026-12-25 against: thinkflowlab.ai/openskydive (robots.txt allows all agents; /privacy, /about and /impressum return 404),
 // the ThinkFlowLab/openSkydive GitHub README, docs/privacy.md, docs/models.md, SECURITY.md, LICENSE (Apache-2.0) and release v0.3.2 (published 2026-12-25, assets and SHA256SUMS).
 // Maker claims ("10x faster", click-test numbers, 93.5% OSWorld-Verified) are attributed in the review, never stated as fact.
+// Re-checked 2027-01-01: release v0.4.0 (2026-12-31), README and docs.
 // HQ: no address or country on the site, in docs/privacy.md or on the GitHub organisation -> no flag.
-// Last upstream update: v0.3.2 release 2026-12-25 -> NOT stale (3-month rule).
+// Last upstream update: 2027-01-01 (push), release v0.4.0 of 2026-12-31 -> NOT stale (3-month rule).
 // compare: left out on purpose; no comparison guide names openSkydive.
 
 import type { ToolRecord } from './types'
@@ -48,11 +49,11 @@ export const app: ToolRecord = {
   reviewSlug: 'openskydive-review',
   pqReview: {
     date: '2026-12-25',
-    version: '0.3.2',
-    versionSourceUrl: 'https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2',
+    version: '0.4.0',
+    versionSourceUrl: 'https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0',
   },
-  verdict: 'Best for people who want to try a desktop agent with a local Ollama model or their own cloud key and who accept an alpha project with unsigned installers; limited by plain-text logs of typed text, an ask-first check the maker says misses some steps, local models tested only with Ollama on one Mac, a repository created in December 2026 and speed and benchmark claims PromptQuorum could not check.',
+  verdict: 'Best for people who want to try a desktop agent with a local Ollama model or their own cloud key and who accept an alpha project with unsigned installers; limited by plain-text logs of typed text, an ask-first check the maker says misses some steps, local models tested only with Ollama on one Mac, a repository created in December 2026 and speed claims that rest on the maker's own tests.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // v0.3.2 release published 2026-12-25, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2',
+  lastUpstreamUpdate: '2027-01-01', // last push 2027-01-01, latest release v0.4.0 of 2026-12-31, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/ThinkFlowLab/openSkydive',
 }

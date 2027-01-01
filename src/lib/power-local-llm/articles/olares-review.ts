@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-en.webp",
-    "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
-    "seoTitle": "Olares Review: Personal Cloud OS for Local AI Agents",
+    "title": "Olares Review: Personal Cloud OS With One-Click Local AI",
+    "seoTitle": "Olares Review: Personal Cloud OS With One-Click Local AI",
     "intro": "Olares is an open-source personal cloud operating system built on Kubernetes that runs on a Linux machine you own. It combines files, apps and an app Market with a local AI stack: the Lares assistant, a model gateway called Router and engine apps for llama.cpp, Ollama, vLLM and SGLang. This review covers installation, local models, data handling and alternatives.",
-    "metaDescription": "Olares is an AGPL-3.0 personal cloud OS on Kubernetes for Linux, with a Lares AI assistant, a Router gateway and local LLM engines such as Ollama and vLLM.",
-    "twitterDescription": "Olares review: an open-source personal cloud OS for Linux with a Lares assistant and local LLM engines. Sources checked, not hands-on tested.",
+    "metaDescription": "Olares is a free, open-source personal cloud OS you operate in plain language. Install local AI apps and models from its Market on your own Linux box.",
+    "twitterDescription": "Olares review: one-click local AI apps and models on a free, open-source cloud OS you run on your own Linux machine. Setup, needs and common mistakes.",
     "audience": "Home-lab users and small teams who can dedicate a Linux machine to a self-hosted cloud with local AI, and who accept a phone-based activation step.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares is an AGPL-3.0 personal cloud OS built on Kubernetes that installs on a dedicated Linux machine and adds a local AI stack (the Lares assistant, a Router gateway and llama.cpp, Ollama, vLLM or SGLang engine apps) to a self-hosted app Market.** The software is free; the README lists at least 4 CPU cores, 8 GB RAM and a 150 GB SSD for the script install, and activation needs the LarePass phone app. This review is based on the repository, documentation and privacy policy, not on hands-on testing.",
+    "leadAnswerBlock": "**Olares turns a Linux machine you own into a personal cloud where, per the project, open-source AI apps and models install from its Olares Market with one click.** It is free (AGPL-3.0), comes with the Lares assistant you operate in plain language, and needs at least 4 CPU cores, 8 GB RAM and a 150 GB SSD for the script install.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Olares run local AI models?",
-        "answer": "Yes, per the documentation. Olares Market offers engine apps for llama.cpp, Ollama, SGLang, vLLM, Strata and Basalt, the Router app manages the models and providers, and the Lares assistant uses a tool-capable model chosen in Router.",
+        "answer": "Yes, and per the project they install from Olares Market with one click. Olares Market offers engine apps for llama.cpp, Ollama, SGLang, vLLM, Strata and Basalt, the Router app manages the models and providers, and the Lares assistant uses a tool-capable model chosen in Router.",
         "bullets": [
           "Free and open source (AGPL-3.0); you supply the hardware, and a GPU is optional (NVIDIA Turing or newer only).",
           "Install on Ubuntu 22.04 to 25.04 or Debian 12/13 with a one-line script, from an ISO image or with Docker Compose; activation needs the LarePass phone app and an Olares ID.",
-          "The latest stable release is 1.12.8 from 16 November 2026; 1.12.9 pre-releases were still being published on 23 December 2026."
+          "The latest stable release is 1.12.8 from 16 November 2026; 1.12.9 pre-releases were still being published on 31 December 2026."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -65,12 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "How to Install and Activate Olares",
+        "anchor": "setup"
+      },
+      {
         "label": "Models and Local Setup",
         "anchor": "local-setup"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -113,7 +125,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Local AI: the Lares assistant, the Router gateway and engine apps (llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt) from the Market; a GPU is optional and must be NVIDIA.",
           "Beyond AI: Files, Vault, Market, Dashboard and Control Hub system apps, plus a private VPN and reverse proxy for remote access.",
           "Activation needs the LarePass app on a phone and an Olares ID; the docs also describe choosing a reverse proxy node.",
-          "The latest stable release is 1.12.8 from 16 November 2026; the repository still received commits on 23 December 2026."
+          "The latest stable release is 1.12.8 from 16 November 2026; the repository still received commits on 31 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "This review is based on the repository, documentation and privacy policy; Olares was not hands-on tested."
+          }
         ]
       },
       "getIt": {
@@ -148,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Install Olares on Linux with the script](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "The README gives `curl -fsSL https://olares.sh | bash -` for Ubuntu 22.04 to 25.04 or Debian 12/13 from an account with sudo, an ISO image for a fresh Intel or AMD x86-64 machine and a Docker Compose guide. For the script path it lists at least 4 CPU cores, 8 GB of available RAM and 150 GB of SSD storage (installation fails on an HDD); a GPU is not required, but the docs say most AI apps need one and only NVIDIA GPUs (Turing or newer) are supported. Setup ends with a Wizard URL and a one-time password; activation connects the machine to your Olares ID through the LarePass app. PromptQuorum did not run the installer. Olares also sells Olares One hardware, covered in a separate review."
+        "note": "The README gives `curl -fsSL https://olares.sh | bash -` for Ubuntu 22.04 to 25.04 or Debian 12/13 from an account with sudo, an ISO image for a fresh Intel or AMD x86-64 machine and a Docker Compose guide. For the script path it lists at least 4 CPU cores, 8 GB of available RAM and 150 GB of SSD storage (installation fails on an HDD); a GPU is not required, but the docs say most AI apps need one and only NVIDIA GPUs (Turing or newer) are supported. Setup ends with a Wizard URL and a one-time password; activation connects the machine to your Olares ID through the LarePass app. Olares also sells Olares One hardware, covered in a separate review."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -164,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Olares": "23 December 2026"
+            "Olares": "31 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -195,6 +213,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares is a personal cloud operating system: a Kubernetes-based stack that turns one or more machines into a self-hosted platform with a browser desktop, system apps and an app Market.** The README says it is built to run AI agents and LLMs on hardware you own, for individuals and small teams.",
           "The README names Files, Vault, Market, Dashboard and Control Hub as system apps, and lists a private VPN, a reverse proxy, GPU pooling with time-slicing, memory-slicing and exclusive modes, and SMB and NFS mounts in the Files app. Its use cases range from home automation and media streaming to team workspaces.",
           "On the AI side, the docs describe Lares, the official Olares assistant, which uses a tool-capable chat model chosen in Router and acts through built-in tools and app MCP servers within an access level you select. The README also names OpenClaw as another agent that can use local models on Olares."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Install and Activate Olares",
+        "numberedItems": [
+          "**Check the machine:** at least 4 CPU cores, 8 GB RAM and a 150 GB SSD, with Ubuntu 22.04 to 25.04 or Debian 12/13. For a fresh x86-64 machine the docs recommend the ISO image.",
+          "**Install the LarePass app** on your phone; it is required to activate Olares.",
+          "**Run the installer** from an account with `sudo`: `curl -fsSL https://olares.sh | bash -`.",
+          "**Enter your domain and Olares ID** when prompted, then note the Wizard URL and one-time password.",
+          "**Activate:** open the Wizard URL, pick a language and the nearest reverse proxy node, and scan the QR code with LarePass on the same network.",
+          "**Back up the mnemonic phrase** of your Olares ID.",
+          "**Open Router,** set a local tool-capable model as default and start a conversation with Lares."
         ]
       },
       "details": {
@@ -230,17 +261,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**First task.** Ask Lares: \"Check this device's configuration.\"",
+          "**Chat and create.** Run open models for chat, images and video from your own hardware.",
+          "**Audio.** Transcribe meetings, translate recordings and generate speech locally.",
+          "**Home and media.** Connect home automation tools and stream your own music and video.",
+          "**Team workspace.** Give family or a small team documents, automation and project tools."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Olares says in its privacy policy that content you store on your Olares device stays on the device and is not transmitted to or accessible by the company; PromptQuorum did not verify this or inspect network traffic.** Activation, remote access and Olares Space involve services that Olares operates."
+          "**Olares says in its privacy policy that content you store on your Olares device stays on the device and is not transmitted to or accessible by the company.** Activation, remote access and Olares Space involve services that Olares operates."
         ],
         "items": [
           "The policy says LarePass or Olares Space read system information from an olares-info endpoint on your device: Olares ID, Olares OS version, reverse proxy and VPN status and an activation instance identifier, used for connectivity and compatibility.",
           "Remote access uses a reverse proxy node or the LarePass VPN; the docs let you pick the nearest reverse proxy node during activation and skip the step on a public IP. The policy says backups stored through Olares Space are encrypted and that Olares does not access their contents.",
           "The policy also says Olares does not operate analytics tools that collect browsing behaviour or device information, and that ad platforms it uses for marketing may collect data when you arrive from an ad.",
           "Lares can act on your system within the access level you pick. The docs advise starting with a read-only request, reviewing each proposed tool call and running one demanding task at a time when a model shares a GPU; a chat-only model cannot reliably operate Olares."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Installing on a hard disk.** The docs say installation on an HDD fails.",
+          "**Using an older NVIDIA card.** Only Turing or newer is supported, so Pascal and Maxwell cards do not qualify.",
+          "**Activating from another network.** Keep the phone and the Olares machine on the same network.",
+          "**Retrying a failed script install as it is.** The guide says to run `olares-cli uninstall --all` first.",
+          "**Using the generic installer on Olares One.** The docs say some of its features may then be unavailable.",
+          "**Skipping the ID backup.** Without the mnemonic phrase you cannot recover your Olares ID."
         ]
       },
       "vsAlternatives": {
@@ -293,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I install Olares on Windows or macOS?",
-            "a": "The install guides cover Linux (ISO image, script and Docker Compose) plus NVIDIA DGX Spark and Olares One. The script path lists Ubuntu 22.04 to 25.04 and Debian 12/13; PromptQuorum found no guide for Windows or macOS."
+            "a": "The install guides cover Linux (ISO image, script and Docker Compose) plus NVIDIA DGX Spark and Olares One. The script path lists Ubuntu 22.04 to 25.04 and Debian 12/13; they list no Windows or macOS method."
           },
           {
             "q": "Do I need a phone to set it up?",
@@ -301,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is Olares stable?",
-            "a": "The latest stable release is 1.12.8, and 1.12.9 pre-releases were still appearing on 23 December 2026. Updates are frequent, so read the update notes before upgrading and test first on a non-critical machine."
+            "a": "The latest stable release is 1.12.8, and 1.12.9 pre-releases were still appearing on 31 December 2026. Updates are frequent, so read the update notes before upgrading and test first on a non-critical machine."
           }
         ]
       },
@@ -310,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Olares suits people who want one dedicated Linux machine to act as a self-hosted cloud with apps, files and a local AI assistant, and who are comfortable with Kubernetes-based software and a phone-based activation.",
-          "The reservations: it is a whole operating environment rather than a single app, it targets Linux with NVIDIA GPUs only, the project releases often, the privacy statements above come from Olares itself, and PromptQuorum did not test it."
+          "The reservations: it is a whole operating environment rather than a single app, it targets Linux with NVIDIA GPUs only, the project releases often, the privacy statements above come from Olares itself."
         ]
       },
       "sources": {
@@ -332,9 +386,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/beclab/Olares",
+    "nugget": {
+      "angle": "one-click local AI apps on your own cloud OS",
+      "fact": "Olares installs open-source AI apps and models from Olares Market with one click, on a personal cloud OS that you operate in plain language, per the project README.",
+      "sourceUrl": "https://github.com/beclab/Olares#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -342,11 +403,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-de.webp",
-    "title": "Olares Test: Quelloffenes Personal-Cloud-OS für lokale KI-Agenten",
-    "seoTitle": "Olares Test: Personal-Cloud-OS für lokale KI-Agenten",
+    "title": "Olares Review: Cloud-OS mit lokaler KI per Klick",
+    "seoTitle": "Olares Review: Cloud-OS mit lokaler KI per Klick",
     "intro": "Olares ist ein quelloffenes Personal-Cloud-Betriebssystem auf Kubernetes-Basis, das auf einem eigenen Linux-Rechner läuft. Es verbindet Dateien, Apps und einen App-Market mit einem lokalen KI-Stack: dem Assistenten Lares, einem Modell-Gateway namens Router und Engine-Apps für llama.cpp, Ollama, vLLM und SGLang. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
-    "metaDescription": "Olares ist ein Personal-Cloud-OS (AGPL-3.0) auf Kubernetes für Linux, mit KI-Assistent Lares, Router-Gateway und lokalen LLM-Engines wie Ollama und vLLM.",
-    "twitterDescription": "Olares im Test: quelloffenes Personal-Cloud-OS für Linux mit Assistent Lares und lokalen LLM-Engines. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "Olares ist ein kostenloses, quelloffenes Personal-Cloud-OS, das Sie in Alltagssprache bedienen. Lokale KI-Apps und Modelle installieren Sie aus dem Market.",
+    "twitterDescription": "Olares Review: lokale KI-Apps und Modelle per Klick auf einem kostenlosen Cloud-OS für Ihren Linux-Rechner. Einrichtung, Anforderungen, häufige Fehler.",
     "audience": "Home-Lab-Nutzer und kleine Teams, die einen Linux-Rechner für eine selbst gehostete Cloud mit lokaler KI abstellen können und einen Aktivierungsschritt per Smartphone akzeptieren.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -361,15 +422,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares ist ein Personal-Cloud-OS unter AGPL-3.0 auf Kubernetes-Basis, das auf einem eigenen Linux-Rechner läuft und einen selbst gehosteten App-Market um einen lokalen KI-Stack ergänzt (Assistent Lares, Router-Gateway und Engine-Apps für llama.cpp, Ollama, vLLM oder SGLang).** Die Software ist kostenlos; für die Skript-Installation nennt das README mindestens 4 CPU-Kerne, 8 GB RAM und eine 150-GB-SSD, und die Aktivierung braucht die Smartphone-App LarePass. Dieser Test stützt sich auf Repository, Dokumentation und Datenschutzerklärung, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Olares macht aus Ihrem eigenen Linux-Rechner eine persönliche Cloud, in der laut Projekt quelloffene KI-Apps und Modelle mit einem Klick aus dem Olares Market installiert werden.** Die Software ist kostenlos (AGPL-3.0), bringt den Assistenten Lares mit, den Sie in Alltagssprache steuern, und braucht für die Skript-Installation mindestens 4 CPU-Kerne, 8 GB RAM und eine 150-GB-SSD.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt Olares lokale KI-Modelle aus?",
-        "answer": "Ja, laut Dokumentation. Der Olares-Market bietet Engine-Apps für llama.cpp, Ollama, SGLang, vLLM, Strata und Basalt, die App Router verwaltet Modelle und Anbieter, und der Assistent Lares nutzt ein werkzeugfähiges Modell, das in Router gewählt wird.",
+        "answer": "Ja, und laut Projekt installieren Sie sie mit einem Klick aus dem Olares Market. Der Olares-Market bietet Engine-Apps für llama.cpp, Ollama, SGLang, vLLM, Strata und Basalt, die App Router verwaltet Modelle und Anbieter, und der Assistent Lares nutzt ein werkzeugfähiges Modell, das in Router gewählt wird.",
         "bullets": [
           "Kostenlos und quelloffen (AGPL-3.0); die Hardware stellen Sie, eine GPU ist optional (nur NVIDIA ab Turing).",
           "Installation unter Ubuntu 22.04 bis 25.04 oder Debian 12/13 per Einzeiler-Skript, ISO-Image oder Docker Compose; die Aktivierung braucht die App LarePass und eine Olares ID.",
-          "Das jüngste stabile Release ist 1.12.8 vom 16. November 2026; am 23. Dezember 2026 erschienen noch Vorabversionen von 1.12.9."
+          "Das jüngste stabile Release ist 1.12.8 vom 16. November 2026; am 31. Dezember 2026 erschienen noch Vorabversionen von 1.12.9."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -392,12 +453,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Olares installieren und aktivieren",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelle und lokale Einrichtung",
         "anchor": "local-setup"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -440,7 +513,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lokale KI: Assistent Lares, Router-Gateway und Engine-Apps (llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt) aus dem Market; eine GPU ist optional und muss von NVIDIA sein.",
           "Mehr als KI: System-Apps wie Files, Vault, Market, Dashboard und Control Hub, dazu privates VPN und Reverse Proxy für den Fernzugriff.",
           "Die Aktivierung braucht die App LarePass auf dem Smartphone und eine Olares ID; die Doku beschreibt außerdem die Wahl eines Reverse-Proxy-Knotens.",
-          "Das jüngste stabile Release ist 1.12.8 vom 16. November 2026; im Repository gab es am 23. Dezember 2026 weiter Commits."
+          "Das jüngste stabile Release ist 1.12.8 vom 16. November 2026; im Repository gab es am 31. Dezember 2026 weiter Commits."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Repository, Dokumentation und Datenschutzerklärung; Olares wurde nicht praktisch getestet."
+          }
         ]
       },
       "getIt": {
@@ -475,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Olares unter Linux per Skript installieren](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "Das README nennt `curl -fsSL https://olares.sh | bash -` für Ubuntu 22.04 bis 25.04 oder Debian 12/13 mit einem Konto mit sudo-Rechten, ein ISO-Image für einen frischen Intel- oder AMD-x86-64-Rechner und eine Docker-Compose-Anleitung. Für den Skript-Weg stehen mindestens 4 CPU-Kerne, 8 GB verfügbarer RAM und 150 GB SSD-Speicher im README (auf einer HDD schlägt die Installation fehl); eine GPU ist nicht erforderlich, doch laut Doku brauchen die meisten KI-Apps eine, und unterstützt werden nur NVIDIA-GPUs ab der Turing-Generation. Die Einrichtung endet mit einer Wizard-URL und einem Einmalpasswort; die Aktivierung verbindet den Rechner über die App LarePass mit Ihrer Olares ID. PromptQuorum hat den Installer nicht ausgeführt. Olares verkauft außerdem die Hardware Olares One, die ein eigener Test behandelt."
+        "note": "Das README nennt `curl -fsSL https://olares.sh | bash -` für Ubuntu 22.04 bis 25.04 oder Debian 12/13 mit einem Konto mit sudo-Rechten, ein ISO-Image für einen frischen Intel- oder AMD-x86-64-Rechner und eine Docker-Compose-Anleitung. Für den Skript-Weg stehen mindestens 4 CPU-Kerne, 8 GB verfügbarer RAM und 150 GB SSD-Speicher im README (auf einer HDD schlägt die Installation fehl); eine GPU ist nicht erforderlich, doch laut Doku brauchen die meisten KI-Apps eine, und unterstützt werden nur NVIDIA-GPUs ab der Turing-Generation. Die Einrichtung endet mit einer Wizard-URL und einem Einmalpasswort; die Aktivierung verbindet den Rechner über die App LarePass mit Ihrer Olares ID. Olares verkauft außerdem die Hardware Olares One, die ein eigener Test behandelt."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -491,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Olares": "23. Dezember 2026"
+            "Olares": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -522,6 +601,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares ist ein Personal-Cloud-Betriebssystem: ein Kubernetes-basierter Stack, der einen oder mehrere Rechner in eine selbst gehostete Plattform mit Browser-Desktop, System-Apps und App-Market verwandelt.** Laut README ist es dafür gebaut, KI-Agenten und LLMs auf eigener Hardware zu betreiben, für Einzelpersonen und kleine Teams.",
           "Das README nennt Files, Vault, Market, Dashboard und Control Hub als System-Apps und führt privates VPN, Reverse Proxy, GPU-Pooling mit Time-Slicing, Memory-Slicing und exklusiven Modi sowie SMB- und NFS-Einbindungen in der Files-App auf. Die Anwendungsfälle reichen von Hausautomation und Medien-Streaming bis zu Team-Arbeitsbereichen.",
           "Bei der KI beschreibt die Doku Lares, den offiziellen Olares-Assistenten, der ein in Router gewähltes werkzeugfähiges Chatmodell nutzt und über eingebaute Werkzeuge und MCP-Server von Apps handelt, begrenzt durch eine von Ihnen gewählte Zugriffsstufe. Das README nennt außerdem OpenClaw als weiteren Agenten, der unter Olares lokale Modelle nutzen kann."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Olares installieren und aktivieren",
+        "numberedItems": [
+          "**Rechner prüfen:** mindestens 4 CPU-Kerne, 8 GB RAM und 150 GB SSD, mit Ubuntu 22.04 bis 25.04 oder Debian 12/13. Für einen frischen x86-64-Rechner empfiehlt die Doku das ISO-Image.",
+          "**LarePass-App** auf dem Smartphone installieren; sie ist für die Aktivierung nötig.",
+          "**Installer starten** mit einem Konto mit `sudo`-Rechten: `curl -fsSL https://olares.sh | bash -`.",
+          "**Domain und Olares ID eingeben,** dann Wizard-URL und Einmalpasswort notieren.",
+          "**Aktivieren:** Wizard-URL öffnen, Sprache und nächstgelegenen Reverse-Proxy-Knoten wählen und den QR-Code mit LarePass im selben Netz scannen.",
+          "**Mnemonische Phrase** Ihrer Olares ID sichern.",
+          "**Router öffnen,** ein lokales, werkzeugfähiges Modell als Standard setzen und mit Lares starten."
         ]
       },
       "details": {
@@ -557,17 +649,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Erste Aufgabe.** Fragen Sie Lares: „Check this device's configuration.“",
+          "**Chatten und erzeugen.** Offene Modelle für Chat, Bilder und Video auf eigener Hardware nutzen.",
+          "**Audio.** Meetings transkribieren, Aufnahmen übersetzen und Sprache lokal erzeugen.",
+          "**Haus und Medien.** Hausautomation anbinden und eigene Musik und Videos streamen.",
+          "**Team-Arbeitsplatz.** Familie oder kleinem Team Dokumente, Automatisierung und Projektwerkzeuge bereitstellen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Olares erklärt in seiner Datenschutzerklärung, dass Inhalte auf Ihrem Olares-Gerät dort bleiben und weder an das Unternehmen übertragen werden noch für es zugänglich sind; PromptQuorum hat das nicht überprüft und den Datenverkehr nicht untersucht.** Aktivierung, Fernzugriff und Olares Space nutzen Dienste, die Olares betreibt."
+          "**Olares erklärt in seiner Datenschutzerklärung, dass Inhalte auf Ihrem Olares-Gerät dort bleiben und weder an das Unternehmen übertragen werden noch für es zugänglich sind.** Aktivierung, Fernzugriff und Olares Space nutzen Dienste, die Olares betreibt."
         ],
         "items": [
           "Laut Erklärung lesen LarePass oder Olares Space Systeminformationen von einem olares-info-Endpunkt Ihres Geräts: Olares ID, Olares-OS-Version, Status von Reverse Proxy und VPN und eine Aktivierungs-Instanzkennung, genutzt für Konnektivität und Kompatibilität.",
           "Der Fernzugriff läuft über einen Reverse-Proxy-Knoten oder das LarePass-VPN; die Doku lässt Sie bei der Aktivierung den nächsten Knoten wählen und überspringt den Schritt bei öffentlicher IP. Laut Erklärung sind über Olares Space gespeicherte Backups verschlüsselt, und Olares greift nicht auf deren Inhalt zu.",
           "Die Erklärung sagt außerdem, Olares betreibe keine Analysewerkzeuge, die Surfverhalten oder Geräteinformationen erfassen, und Werbeplattformen, die es für Marketing nutzt, könnten Daten erheben, wenn Sie über eine Anzeige kommen.",
           "Lares kann im Rahmen der gewählten Zugriffsstufe auf Ihr System einwirken. Die Doku rät, mit einer reinen Leseanfrage zu beginnen, jeden vorgeschlagenen Werkzeugaufruf zu prüfen und nur eine anspruchsvolle Aufgabe gleichzeitig laufen zu lassen, wenn ein Modell die GPU teilt; ein reines Chatmodell kann Olares nicht zuverlässig bedienen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Installation auf einer Festplatte.** Laut Doku schlägt sie auf einer HDD fehl.",
+          "**Ältere NVIDIA-Karte.** Unterstützt wird erst ab Turing; Pascal- und Maxwell-Karten reichen nicht.",
+          "**Aktivierung aus einem anderen Netz.** Smartphone und Olares-Rechner müssen im selben Netz sein.",
+          "**Fehlgeschlagene Skript-Installation einfach wiederholen.** Laut Anleitung zuerst `olares-cli uninstall --all` ausführen.",
+          "**Allgemeinen Installer auf Olares One nutzen.** Laut Doku können dann Funktionen fehlen.",
+          "**ID-Sicherung auslassen.** Ohne mnemonische Phrase lässt sich die Olares ID nicht wiederherstellen."
         ]
       },
       "vsAlternatives": {
@@ -620,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann ich Olares unter Windows oder macOS installieren?",
-            "a": "Die Installationsanleitungen decken Linux ab (ISO-Image, Skript und Docker Compose) sowie NVIDIA DGX Spark und Olares One. Der Skript-Weg nennt Ubuntu 22.04 bis 25.04 und Debian 12/13; für Windows oder macOS fand PromptQuorum keine Anleitung."
+            "a": "Die Installationsanleitungen decken Linux ab (ISO-Image, Skript und Docker Compose) sowie NVIDIA DGX Spark und Olares One. Der Skript-Weg nennt Ubuntu 22.04 bis 25.04 und Debian 12/13; einen Weg für Windows oder macOS nennen sie nicht."
           },
           {
             "q": "Brauche ich für die Einrichtung ein Smartphone?",
@@ -628,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist Olares stabil?",
-            "a": "Das jüngste stabile Release ist 1.12.8; am 23. Dezember 2026 erschienen noch Vorabversionen von 1.12.9. Updates sind häufig, lesen Sie also die Update-Notizen vor dem Upgrade und testen Sie zuerst auf einem unkritischen Rechner."
+            "a": "Das jüngste stabile Release ist 1.12.8; am 31. Dezember 2026 erschienen noch Vorabversionen von 1.12.9. Updates sind häufig, lesen Sie also die Update-Notizen vor dem Upgrade und testen Sie zuerst auf einem unkritischen Rechner."
           }
         ]
       },
@@ -637,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Olares eignet sich für Menschen, die einen eigenen Linux-Rechner als selbst gehostete Cloud mit Apps, Dateien und lokalem KI-Assistenten betreiben wollen und mit Kubernetes-basierter Software und einer Aktivierung per Smartphone zurechtkommen.",
-          "Die Vorbehalte: Es ist eine komplette Betriebsumgebung statt einer einzelnen App, es zielt nur auf Linux mit NVIDIA-GPUs, das Projekt veröffentlicht häufig, die oben genannten Datenschutzangaben stammen von Olares selbst, und PromptQuorum hat die Software nicht getestet."
+          "Die Vorbehalte: Es ist eine komplette Betriebsumgebung statt einer einzelnen App, es zielt nur auf Linux mit NVIDIA-GPUs, das Projekt veröffentlicht häufig, die oben genannten Datenschutzangaben stammen von Olares selbst."
         ]
       },
       "sources": {
@@ -661,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -669,11 +784,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-es.webp",
-    "title": "Reseña de Olares: sistema operativo de nube personal de código abierto para agentes de IA locales",
-    "seoTitle": "Olares: nube personal de código abierto con IA local",
+    "title": "Olares Review: nube personal con IA local en un clic",
+    "seoTitle": "Olares Review: nube personal con IA local en un clic",
     "intro": "Olares es un sistema operativo de nube personal de código abierto, basado en Kubernetes, que se ejecuta en un equipo Linux propio. Reúne archivos, aplicaciones y una tienda de apps con una pila de IA local: el asistente Lares, una pasarela de modelos llamada Router y apps de motor para llama.cpp, Ollama, vLLM y SGLang. Esta reseña cubre la instalación, los modelos locales, el tratamiento de datos y las alternativas.",
-    "metaDescription": "Olares es una nube personal AGPL-3.0 sobre Kubernetes para Linux, con el asistente Lares, la pasarela Router y motores LLM locales como Ollama y vLLM.",
-    "twitterDescription": "Reseña de Olares: nube personal de código abierto para Linux con el asistente Lares y motores LLM locales. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Olares es una nube personal gratuita y de código abierto que manejas en lenguaje natural. Instala apps y modelos de IA locales desde su Market en Linux.",
+    "twitterDescription": "Olares Review: apps y modelos de IA local en un clic sobre una nube personal gratuita en tu equipo Linux. Instalación, requisitos y errores comunes.",
     "audience": "Aficionados al home lab y equipos pequeños que pueden dedicar un equipo Linux a una nube autoalojada con IA local y aceptan un paso de activación desde el teléfono.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -688,15 +803,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares es un sistema operativo de nube personal con licencia AGPL-3.0, basado en Kubernetes, que se instala en un equipo Linux dedicado y añade una pila de IA local (el asistente Lares, la pasarela Router y apps de motor para llama.cpp, Ollama, vLLM o SGLang) a una tienda de apps autoalojada.** El software es gratuito; el README indica al menos 4 núcleos de CPU, 8 GB de RAM y un SSD de 150 GB para la instalación con script, y la activación necesita la app móvil LarePass. Esta reseña se basa en el repositorio, la documentación y la política de privacidad, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Olares convierte un equipo Linux propio en una nube personal donde, según el proyecto, las apps y modelos de IA de código abierto se instalan con un clic desde Olares Market.** Es gratis (AGPL-3.0), incluye el asistente Lares, que manejas en lenguaje natural, y pide al menos 4 núcleos, 8 GB de RAM y un SSD de 150 GB para la instalación por script.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Olares ejecuta modelos de IA locales?",
-        "answer": "Sí, según la documentación. El Market de Olares ofrece apps de motor para llama.cpp, Ollama, SGLang, vLLM, Strata y Basalt, la app Router gestiona los modelos y proveedores, y el asistente Lares usa un modelo con soporte de herramientas elegido en Router.",
+        "answer": "Sí, y según el proyecto se instalan con un clic desde Olares Market. El Market de Olares ofrece apps de motor para llama.cpp, Ollama, SGLang, vLLM, Strata y Basalt, la app Router gestiona los modelos y proveedores, y el asistente Lares usa un modelo con soporte de herramientas elegido en Router.",
         "bullets": [
           "Gratuito y de código abierto (AGPL-3.0); tú pones el hardware y la GPU es opcional (solo NVIDIA Turing o posterior).",
           "Se instala en Ubuntu 22.04 a 25.04 o Debian 12/13 con un script de una línea, desde una imagen ISO o con Docker Compose; la activación requiere la app LarePass y un Olares ID.",
-          "La última versión estable es la 1.12.8 del 16 de noviembre de 2026; el 23 de diciembre de 2026 aún se publicaban prelanzamientos de la 1.12.9."
+          "La última versión estable es la 1.12.8 del 16 de noviembre de 2026; el 31 de diciembre de 2026 aún se publicaban prelanzamientos de la 1.12.9."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -719,12 +834,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Cómo instalar y activar Olares",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos y configuración local",
         "anchor": "local-setup"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -767,7 +894,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "IA local: asistente Lares, pasarela Router y apps de motor (llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt) del Market; la GPU es opcional y debe ser NVIDIA.",
           "Más allá de la IA: apps del sistema como Files, Vault, Market, Dashboard y Control Hub, además de VPN privada y proxy inverso para el acceso remoto.",
           "La activación requiere la app LarePass en el teléfono y un Olares ID; la documentación también describe la elección de un nodo de proxy inverso.",
-          "La última versión estable es la 1.12.8 del 16 de noviembre de 2026; el repositorio aún recibió commits el 23 de diciembre de 2026."
+          "La última versión estable es la 1.12.8 del 16 de noviembre de 2026; el repositorio aún recibió commits el 31 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Este análisis se basa en el repositorio, la documentación y la política de privacidad; Olares no se ha probado en la práctica."
+          }
         ]
       },
       "getIt": {
@@ -802,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Instalar Olares en Linux con el script](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "El README indica `curl -fsSL https://olares.sh | bash -` para Ubuntu 22.04 a 25.04 o Debian 12/13 desde una cuenta con sudo, una imagen ISO para un equipo Intel o AMD x86-64 limpio y una guía de Docker Compose. Para la vía del script enumera al menos 4 núcleos de CPU, 8 GB de RAM disponibles y 150 GB de SSD (la instalación falla en un HDD); la GPU no es obligatoria, pero la documentación dice que la mayoría de las apps de IA la necesitan y que solo se admiten GPU NVIDIA (Turing o posterior). La configuración termina con una URL del asistente y una contraseña de un solo uso; la activación vincula el equipo con tu Olares ID mediante la app LarePass. PromptQuorum no ejecutó el instalador. Olares también vende el hardware Olares One, que tiene su propia reseña."
+        "note": "El README indica `curl -fsSL https://olares.sh | bash -` para Ubuntu 22.04 a 25.04 o Debian 12/13 desde una cuenta con sudo, una imagen ISO para un equipo Intel o AMD x86-64 limpio y una guía de Docker Compose. Para la vía del script enumera al menos 4 núcleos de CPU, 8 GB de RAM disponibles y 150 GB de SSD (la instalación falla en un HDD); la GPU no es obligatoria, pero la documentación dice que la mayoría de las apps de IA la necesitan y que solo se admiten GPU NVIDIA (Turing o posterior). La configuración termina con una URL del asistente y una contraseña de un solo uso; la activación vincula el equipo con tu Olares ID mediante la app LarePass. Olares también vende el hardware Olares One, que tiene su propia reseña."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -818,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Olares": "23 de diciembre de 2026"
+            "Olares": "31 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -849,6 +982,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares es un sistema operativo de nube personal: una pila basada en Kubernetes que convierte uno o varios equipos en una plataforma autoalojada con escritorio en el navegador, apps del sistema y una tienda de apps.** Según el README, está pensado para ejecutar agentes de IA y LLM en hardware propio, para particulares y equipos pequeños.",
           "El README nombra Files, Vault, Market, Dashboard y Control Hub como apps del sistema, y enumera VPN privada, proxy inverso, agrupación de GPU con time-slicing, memory-slicing y modos exclusivos, y montajes SMB y NFS en la app Files. Sus casos de uso van de la domótica y el streaming multimedia a los espacios de trabajo de equipos.",
           "En el apartado de IA, la documentación describe Lares, el asistente oficial de Olares, que usa un modelo de chat con soporte de herramientas elegido en Router y actúa mediante herramientas integradas y servidores MCP de apps, dentro de un nivel de acceso que tú seleccionas. El README también menciona OpenClaw como otro agente que puede usar modelos locales en Olares."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar y activar Olares",
+        "numberedItems": [
+          "**Revisa el equipo:** al menos 4 núcleos, 8 GB de RAM y un SSD de 150 GB, con Ubuntu 22.04 a 25.04 o Debian 12/13. Para un equipo x86-64 limpio la documentación recomienda la imagen ISO.",
+          "**Instala la app LarePass** en el móvil; es necesaria para activar Olares.",
+          "**Ejecuta el instalador** con una cuenta con `sudo`: `curl -fsSL https://olares.sh | bash -`.",
+          "**Introduce dominio y Olares ID,** y anota la URL del asistente y la contraseña de un solo uso.",
+          "**Activa:** abre la URL, elige idioma y el nodo de proxy inverso más cercano y escanea el QR con LarePass en la misma red.",
+          "**Guarda la frase mnemónica** de tu Olares ID.",
+          "**Abre Router,** define como predeterminado un modelo local capaz de usar herramientas y empieza con Lares."
         ]
       },
       "details": {
@@ -884,17 +1030,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Primera tarea.** Pide a Lares: «Check this device's configuration.»",
+          "**Chatear y crear.** Ejecuta modelos abiertos para chat, imagen y vídeo en tu hardware.",
+          "**Audio.** Transcribe reuniones, traduce grabaciones y genera voz en local.",
+          "**Hogar y medios.** Conecta la domótica y transmite tu música y tus vídeos.",
+          "**Espacio de equipo.** Da a tu familia o equipo pequeño documentos, automatización y gestión de proyectos."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Olares afirma en su política de privacidad que el contenido que guardas en tu dispositivo Olares permanece en él y no se transmite a la empresa ni es accesible para ella; PromptQuorum no lo verificó ni inspeccionó el tráfico de red.** La activación, el acceso remoto y Olares Space usan servicios que opera Olares."
+          "**Olares afirma en su política de privacidad que el contenido que guardas en tu dispositivo Olares permanece en él y no se transmite a la empresa ni es accesible para ella.** La activación, el acceso remoto y Olares Space usan servicios que opera Olares."
         ],
         "items": [
           "Según la política, LarePass u Olares Space leen información del sistema desde un endpoint olares-info de tu dispositivo: Olares ID, versión de Olares OS, estado del proxy inverso y de la VPN e identificador de la instancia de activación, para conectividad y compatibilidad.",
           "El acceso remoto usa un nodo de proxy inverso o la VPN de LarePass; la documentación te deja elegir el nodo más cercano durante la activación y omite el paso con IP pública. La política dice que las copias de seguridad almacenadas mediante Olares Space están cifradas y que Olares no accede a su contenido.",
           "La política también dice que Olares no opera herramientas de análisis que recojan comportamiento de navegación ni datos del dispositivo, y que las plataformas publicitarias que usa para marketing pueden recopilar datos cuando llegas desde un anuncio.",
           "Lares puede actuar sobre tu sistema dentro del nivel de acceso que elijas. La documentación aconseja empezar con una petición de solo lectura, revisar cada llamada a herramienta propuesta y ejecutar una sola tarea exigente a la vez cuando un modelo comparte la GPU; un modelo solo de chat no puede operar Olares de forma fiable."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Instalar en un disco duro.** Según la documentación, la instalación en HDD falla.",
+          "**Usar una NVIDIA antigua.** Solo se admiten Turing o posteriores; Pascal y Maxwell quedan fuera.",
+          "**Activar desde otra red.** El móvil y el equipo con Olares deben estar en la misma red.",
+          "**Reintentar sin más un script fallido.** La guía pide ejecutar antes `olares-cli uninstall --all`.",
+          "**Usar el instalador genérico en Olares One.** Según la documentación pueden faltar funciones.",
+          "**Saltarse la copia del ID.** Sin la frase mnemónica no se puede recuperar el Olares ID."
         ]
       },
       "vsAlternatives": {
@@ -947,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo instalar Olares en Windows o macOS?",
-            "a": "Las guías de instalación cubren Linux (imagen ISO, script y Docker Compose), además de NVIDIA DGX Spark y Olares One. La vía del script nombra Ubuntu 22.04 a 25.04 y Debian 12/13; PromptQuorum no encontró una guía para Windows ni macOS."
+            "a": "Las guías de instalación cubren Linux (imagen ISO, script y Docker Compose), además de NVIDIA DGX Spark y Olares One. La vía del script nombra Ubuntu 22.04 a 25.04 y Debian 12/13; no citan ningún método para Windows ni macOS."
           },
           {
             "q": "¿Necesito un teléfono para configurarlo?",
@@ -955,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Es estable Olares?",
-            "a": "La última versión estable es la 1.12.8 y el 23 de diciembre de 2026 aún aparecían prelanzamientos de la 1.12.9. Las actualizaciones son frecuentes, así que lee las notas antes de actualizar y prueba primero en un equipo no crítico."
+            "a": "La última versión estable es la 1.12.8 y el 31 de diciembre de 2026 aún aparecían prelanzamientos de la 1.12.9. Las actualizaciones son frecuentes, así que lee las notas antes de actualizar y prueba primero en un equipo no crítico."
           }
         ]
       },
@@ -964,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Olares encaja con quien quiere que un equipo Linux dedicado haga de nube autoalojada con apps, archivos y un asistente de IA local, y se maneja con software basado en Kubernetes y una activación desde el teléfono.",
-          "Las reservas: es un entorno operativo completo y no una sola app, apunta solo a Linux con GPU NVIDIA, el proyecto publica versiones con frecuencia, las declaraciones de privacidad anteriores proceden de la propia Olares, y PromptQuorum no lo probó."
+          "Las reservas: es un entorno operativo completo y no una sola app, apunta solo a Linux con GPU NVIDIA, el proyecto publica versiones con frecuencia, las declaraciones de privacidad anteriores proceden de la propia Olares."
         ]
       },
       "sources": {
@@ -988,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -996,11 +1165,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-fr.webp",
-    "title": "Test d’Olares : système d’exploitation de cloud personnel open source pour agents d’IA locaux",
-    "seoTitle": "Test d’Olares : cloud personnel open source et IA locale",
+    "title": "Olares Review : cloud personnel et IA locale en un clic",
+    "seoTitle": "Olares Review : cloud personnel et IA locale en un clic",
     "intro": "Olares est un système d’exploitation de cloud personnel open source, fondé sur Kubernetes, qui tourne sur une machine Linux que vous possédez. Il réunit fichiers, applications et un catalogue d’apps avec une pile d’IA locale : l’assistant Lares, une passerelle de modèles appelée Router et des apps de moteur pour llama.cpp, Ollama, vLLM et SGLang. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
-    "metaDescription": "Olares est un cloud personnel AGPL-3.0 sur Kubernetes pour Linux : assistant Lares, passerelle Router et moteurs LLM locaux comme Ollama et vLLM.",
-    "twitterDescription": "Test d’Olares : cloud personnel open source pour Linux avec l’assistant Lares et des moteurs LLM locaux. Sources vérifiées, sans test pratique.",
+    "metaDescription": "Olares est un cloud personnel gratuit et open source, piloté en langage courant. Installez apps et modèles d'IA locaux depuis son Market sous Linux.",
+    "twitterDescription": "Olares Review : apps et modèles d'IA locaux en un clic sur un cloud personnel gratuit pour votre machine Linux. Installation, besoins, erreurs fréquentes.",
     "audience": "Adeptes du home lab et petites équipes qui peuvent dédier une machine Linux à un cloud auto-hébergé avec IA locale et acceptent une étape d’activation depuis le téléphone.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1015,15 +1184,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares est un système de cloud personnel sous licence AGPL-3.0, fondé sur Kubernetes, qui s’installe sur une machine Linux dédiée et ajoute une pile d’IA locale (l’assistant Lares, la passerelle Router et des apps de moteur pour llama.cpp, Ollama, vLLM ou SGLang) à un catalogue d’apps auto-hébergé.** Le logiciel est gratuit ; le README indique au moins 4 cœurs de CPU, 8 Go de RAM et un SSD de 150 Go pour l’installation par script, et l’activation exige l’app mobile LarePass. Ce test s’appuie sur le dépôt, la documentation et la politique de confidentialité, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Olares transforme une machine Linux que vous possédez en cloud personnel où, selon le projet, les apps et modèles d'IA open source s'installent en un clic depuis Olares Market.** Il est gratuit (AGPL-3.0), intègre l'assistant Lares que vous pilotez en langage courant et demande au moins 4 cœurs, 8 Go de RAM et un SSD de 150 Go pour l'installation par script.",
     "quickAnswerTop": {
       "fr": {
         "question": "Olares exécute-t-il des modèles d’IA locaux ?",
-        "answer": "Oui, d’après la documentation. Le Market d’Olares propose des apps de moteur pour llama.cpp, Ollama, SGLang, vLLM, Strata et Basalt, l’app Router gère les modèles et les fournisseurs, et l’assistant Lares utilise un modèle compatible avec les outils choisi dans Router.",
+        "answer": "Oui, et selon le projet ils s'installent en un clic depuis Olares Market. Le Market d’Olares propose des apps de moteur pour llama.cpp, Ollama, SGLang, vLLM, Strata et Basalt, l’app Router gère les modèles et les fournisseurs, et l’assistant Lares utilise un modèle compatible avec les outils choisi dans Router.",
         "bullets": [
           "Gratuit et open source (AGPL-3.0) ; le matériel est à votre charge et le GPU est facultatif (NVIDIA Turing ou plus récent uniquement).",
           "Installation sous Ubuntu 22.04 à 25.04 ou Debian 12/13 avec un script d’une ligne, une image ISO ou Docker Compose ; l’activation exige l’app LarePass et un Olares ID.",
-          "La dernière version stable est la 1.12.8 du 16 novembre 2026 ; le 23 décembre 2026, des préversions de la 1.12.9 paraissaient encore."
+          "La dernière version stable est la 1.12.8 du 16 novembre 2026 ; le 31 décembre 2026, des préversions de la 1.12.9 paraissaient encore."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -1046,12 +1215,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Installer et activer Olares",
+        "anchor": "setup"
+      },
+      {
         "label": "Modèles et installation locale",
         "anchor": "local-setup"
       },
       {
+        "label": "Exemples d'utilisation",
+        "anchor": "usage"
+      },
+      {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1094,7 +1275,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "IA locale : assistant Lares, passerelle Router et apps de moteur (llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt) du Market ; le GPU est facultatif et doit être NVIDIA.",
           "Au-delà de l’IA : apps système Files, Vault, Market, Dashboard et Control Hub, plus VPN privé et proxy inverse pour l’accès à distance.",
           "L’activation exige l’app LarePass sur un téléphone et un Olares ID ; la documentation décrit aussi le choix d’un nœud de proxy inverse.",
-          "La dernière version stable est la 1.12.8 du 16 novembre 2026 ; le dépôt a encore reçu des commits le 23 décembre 2026."
+          "La dernière version stable est la 1.12.8 du 16 novembre 2026 ; le dépôt a encore reçu des commits le 31 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Article fondé sur le dépôt, la documentation et la politique de confidentialité ; Olares n'a pas été essayé en pratique."
+          }
         ]
       },
       "getIt": {
@@ -1129,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Installer Olares sous Linux avec le script](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "Le README donne `curl -fsSL https://olares.sh | bash -` pour Ubuntu 22.04 à 25.04 ou Debian 12/13 depuis un compte avec sudo, une image ISO pour une machine Intel ou AMD x86-64 vierge et un guide Docker Compose. Pour la voie par script, il indique au moins 4 cœurs de CPU, 8 Go de RAM disponibles et 150 Go de SSD (l’installation échoue sur un disque dur) ; un GPU n’est pas obligatoire, mais la documentation précise que la plupart des apps d’IA en demandent un et que seuls les GPU NVIDIA (Turing ou plus récent) sont pris en charge. La configuration se termine par une URL d’assistant et un mot de passe à usage unique ; l’activation relie la machine à votre Olares ID via l’app LarePass. PromptQuorum n’a pas exécuté l’installateur. Olares vend aussi le matériel Olares One, couvert par un test distinct."
+        "note": "Le README donne `curl -fsSL https://olares.sh | bash -` pour Ubuntu 22.04 à 25.04 ou Debian 12/13 depuis un compte avec sudo, une image ISO pour une machine Intel ou AMD x86-64 vierge et un guide Docker Compose. Pour la voie par script, il indique au moins 4 cœurs de CPU, 8 Go de RAM disponibles et 150 Go de SSD (l’installation échoue sur un disque dur) ; un GPU n’est pas obligatoire, mais la documentation précise que la plupart des apps d’IA en demandent un et que seuls les GPU NVIDIA (Turing ou plus récent) sont pris en charge. La configuration se termine par une URL d’assistant et un mot de passe à usage unique ; l’activation relie la machine à votre Olares ID via l’app LarePass. Olares vend aussi le matériel Olares One, couvert par un test distinct."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1145,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "Olares": "23 décembre 2026"
+            "Olares": "31 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1176,6 +1363,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares est un système d’exploitation de cloud personnel : une pile fondée sur Kubernetes qui transforme une ou plusieurs machines en plateforme auto-hébergée avec bureau dans le navigateur, apps système et catalogue d’apps.** Selon le README, il est conçu pour exécuter des agents d’IA et des LLM sur du matériel que vous possédez, pour des particuliers et de petites équipes.",
           "Le README cite Files, Vault, Market, Dashboard et Control Hub comme apps système, et énumère VPN privé, proxy inverse, mutualisation des GPU avec time-slicing, memory-slicing et modes exclusifs, ainsi que des montages SMB et NFS dans l’app Files. Ses cas d’usage vont de la domotique et du streaming multimédia aux espaces de travail d’équipe.",
           "Côté IA, la documentation décrit Lares, l’assistant officiel d’Olares, qui utilise un modèle de chat compatible avec les outils choisi dans Router et agit via des outils intégrés et des serveurs MCP d’apps, dans un niveau d’accès que vous sélectionnez. Le README nomme aussi OpenClaw comme autre agent pouvant utiliser des modèles locaux sur Olares."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer et activer Olares",
+        "numberedItems": [
+          "**Vérifiez la machine :** au moins 4 cœurs, 8 Go de RAM et un SSD de 150 Go, sous Ubuntu 22.04 à 25.04 ou Debian 12/13. Pour une machine x86-64 vierge, la documentation recommande l'image ISO.",
+          "**Installez l'app LarePass** sur votre téléphone ; elle est requise pour l'activation.",
+          "**Lancez l'installateur** depuis un compte avec `sudo` : `curl -fsSL https://olares.sh | bash -`.",
+          "**Saisissez domaine et Olares ID,** puis notez l'URL de l'assistant et le mot de passe à usage unique.",
+          "**Activez :** ouvrez l'URL, choisissez la langue et le nœud de reverse proxy le plus proche, puis scannez le QR code avec LarePass sur le même réseau.",
+          "**Sauvegardez la phrase mnémonique** de votre Olares ID.",
+          "**Ouvrez Router,** définissez un modèle local capable d'outils par défaut et lancez Lares."
         ]
       },
       "details": {
@@ -1211,17 +1411,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d'utilisation",
+        "items": [
+          "**Première tâche.** Demandez à Lares : « Check this device's configuration. »",
+          "**Discuter et créer.** Faites tourner des modèles ouverts pour le chat, l'image et la vidéo sur votre matériel.",
+          "**Audio.** Transcrivez des réunions, traduisez des enregistrements et générez de la parole en local.",
+          "**Maison et médias.** Reliez la domotique et diffusez votre musique et vos vidéos.",
+          "**Espace d'équipe.** Proposez à la famille ou à une petite équipe documents, automatisation et gestion de projet."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Olares affirme dans sa politique de confidentialité que le contenu stocké sur votre appareil Olares y reste et n’est ni transmis à la société ni accessible par elle ; PromptQuorum ne l’a pas vérifié et n’a pas inspecté le trafic réseau.** L’activation, l’accès à distance et Olares Space reposent sur des services qu’Olares exploite."
+          "**Olares affirme dans sa politique de confidentialité que le contenu stocké sur votre appareil Olares y reste et n’est ni transmis à la société ni accessible par elle.** L’activation, l’accès à distance et Olares Space reposent sur des services qu’Olares exploite."
         ],
         "items": [
           "D’après la politique, LarePass ou Olares Space lisent des informations système depuis un point d’accès olares-info de votre appareil : Olares ID, version d’Olares OS, état du proxy inverse et du VPN et identifiant d’instance d’activation, pour la connectivité et la compatibilité.",
           "L’accès à distance passe par un nœud de proxy inverse ou le VPN LarePass ; la documentation vous laisse choisir le nœud le plus proche à l’activation et saute l’étape avec une IP publique. La politique indique que les sauvegardes stockées via Olares Space sont chiffrées et qu’Olares n’en consulte pas le contenu.",
           "La politique précise aussi qu’Olares n’exploite pas d’outils d’analyse collectant le comportement de navigation ou des informations sur l’appareil, et que les plateformes publicitaires utilisées pour le marketing peuvent collecter des données quand vous arrivez depuis une annonce.",
           "Lares peut agir sur votre système dans le niveau d’accès choisi. La documentation conseille de commencer par une demande en lecture seule, de relire chaque appel d’outil proposé et de ne lancer qu’une tâche exigeante à la fois quand un modèle partage le GPU ; un modèle uniquement conversationnel ne peut pas piloter Olares de façon fiable."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Installer sur un disque dur.** Selon la documentation, l'installation sur HDD échoue.",
+          "**Utiliser une ancienne carte NVIDIA.** Seules Turing et plus récentes sont prises en charge ; Pascal et Maxwell sont exclues.",
+          "**Activer depuis un autre réseau.** Téléphone et machine Olares doivent être sur le même réseau.",
+          "**Relancer tel quel un script qui a échoué.** Le guide demande d'abord `olares-cli uninstall --all`.",
+          "**Utiliser l'installateur générique sur Olares One.** Selon la documentation, certaines fonctions peuvent alors manquer.",
+          "**Omettre la sauvegarde de l'ID.** Sans la phrase mnémonique, l'Olares ID ne peut pas être récupéré."
         ]
       },
       "vsAlternatives": {
@@ -1274,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je installer Olares sous Windows ou macOS ?",
-            "a": "Les guides d’installation couvrent Linux (image ISO, script et Docker Compose), ainsi que NVIDIA DGX Spark et Olares One. La voie par script cite Ubuntu 22.04 à 25.04 et Debian 12/13 ; PromptQuorum n’a trouvé aucun guide pour Windows ou macOS."
+            "a": "Les guides d’installation couvrent Linux (image ISO, script et Docker Compose), ainsi que NVIDIA DGX Spark et Olares One. La voie par script cite Ubuntu 22.04 à 25.04 et Debian 12/13 ; ils ne citent aucune méthode pour Windows ou macOS."
           },
           {
             "q": "Faut-il un téléphone pour la configuration ?",
@@ -1282,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Olares est-il stable ?",
-            "a": "La dernière version stable est la 1.12.8, et des préversions de la 1.12.9 paraissaient encore le 23 décembre 2026. Les mises à jour sont fréquentes : lisez les notes avant de mettre à niveau et testez d’abord sur une machine non critique."
+            "a": "La dernière version stable est la 1.12.8, et des préversions de la 1.12.9 paraissaient encore le 31 décembre 2026. Les mises à jour sont fréquentes : lisez les notes avant de mettre à niveau et testez d’abord sur une machine non critique."
           }
         ]
       },
@@ -1291,7 +1514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Olares convient à ceux qui veulent qu’une machine Linux dédiée serve de cloud auto-hébergé avec apps, fichiers et assistant d’IA local, et qui sont à l’aise avec un logiciel fondé sur Kubernetes et une activation par téléphone.",
-          "Les réserves : c’est un environnement complet plutôt qu’une seule app, il cible uniquement Linux avec des GPU NVIDIA, le projet publie souvent, les déclarations de confidentialité ci-dessus viennent d’Olares lui-même, et PromptQuorum ne l’a pas testé."
+          "Les réserves : c’est un environnement complet plutôt qu’une seule app, il cible uniquement Linux avec des GPU NVIDIA, le projet publie souvent, les déclarations de confidentialité ci-dessus viennent d’Olares lui-même."
         ]
       },
       "sources": {
@@ -1315,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1323,11 +1546,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-ja.webp",
-    "title": "Olaresレビュー：ローカルAIエージェント向けのオープンソース個人クラウドOS",
-    "seoTitle": "Olaresレビュー：ローカルAI向けの個人クラウドOSを解説",
+    "title": "Olaresレビュー：ワンクリックでローカルAIを導入",
+    "seoTitle": "Olaresレビュー：ワンクリックでローカルAIを導入",
     "intro": "Olaresは、自分のLinuxマシンで動かすKubernetesベースのオープンソース個人クラウドOSです。ファイル、アプリ、アプリマーケットに加え、アシスタントのLares、モデルゲートウェイのRouter、llama.cpp・Ollama・vLLM・SGLang用のエンジンアプリというローカルAIの仕組みをまとめています。このレビューでは導入、ローカルモデル、データの扱い、代替ツールを解説します。",
-    "metaDescription": "OlaresはAGPL-3.0のLinux向け個人クラウドOS。Kubernetesベースで、AIアシスタントLares、Router、OllamaやvLLMなどのローカルLLMエンジンを備えます。",
-    "twitterDescription": "Olaresレビュー：Linux向けのオープンソース個人クラウドOSで、アシスタントLaresとローカルLLMエンジンを備えます。資料で確認、実機テストは未実施です。",
+    "metaDescription": "Olaresは日常の言葉で操作できる無料のオープンソース個人クラウドOS。自分のLinuxマシンに、マーケットからローカルAIアプリとモデルを導入できます。",
+    "twitterDescription": "Olaresレビュー：無料の個人クラウドOSで、ローカルAIアプリとモデルをワンクリック導入。手順、要件、よくある失敗を解説。",
     "audience": "Linuxマシン1台をローカルAI付きのセルフホスト型クラウド専用にでき、スマートフォンでの有効化手順を受け入れられるホームラボ愛好家や小規模チーム。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1342,15 +1565,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OlaresはAGPL-3.0のKubernetesベースの個人クラウドOSで、専用のLinuxマシンにインストールし、セルフホスト型のアプリマーケットにローカルAIの仕組み（アシスタントLares、ゲートウェイRouter、llama.cpp・Ollama・vLLM・SGLangのエンジンアプリ）を加えます。** ソフトウェアは無料で、READMEはスクリプト導入に4コア以上のCPU、8GBのRAM、150GBのSSDを挙げ、有効化にはスマートフォンアプリLarePassが必要です。このレビューはリポジトリ、ドキュメント、プライバシーポリシーに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**Olaresは自分のLinuxマシンを個人クラウドにし、プロジェクトによればオープンソースのAIアプリやモデルをOlaresマーケットからワンクリックで導入できます。** 無料（AGPL-3.0）で、日常の言葉で操作する助手Laresを備え、スクリプト導入には4コア以上、RAM 8GB、150GBのSSDが必要です。",
     "quickAnswerTop": {
       "ja": {
         "question": "OlaresはローカルAIモデルを動かせますか？",
-        "answer": "ドキュメントによれば動かせます。Olaresマーケットにはllama.cpp、Ollama、SGLang、vLLM、Strata、Basaltのエンジンアプリがあり、Routerアプリがモデルとプロバイダーを管理し、アシスタントのLaresはRouterで選んだツール対応モデルを使います。",
+        "answer": "はい。プロジェクトによれば、Olaresマーケットからワンクリックで導入できます。 Olaresマーケットにはllama.cpp、Ollama、SGLang、vLLM、Strata、Basaltのエンジンアプリがあり、Routerアプリがモデルとプロバイダーを管理し、アシスタントのLaresはRouterで選んだツール対応モデルを使います。",
         "bullets": [
           "無料のオープンソース（AGPL-3.0）です。ハードウェアは自分で用意し、GPUは任意です（NVIDIAのTuring世代以降のみ対応）。",
           "Ubuntu 22.04〜25.04またはDebian 12/13に1行のスクリプト、ISOイメージ、Docker Composeのいずれかで導入し、有効化にはLarePassアプリとOlares IDが必要です。",
-          "最新の安定版は2026年11月16日の1.12.8で、2026年12月23日にも1.12.9のプレリリースが公開されていました。"
+          "最新の安定版は2026年11月16日の1.12.8で、2026年12月31日にも1.12.9のプレリリースが公開されていました。"
         ],
         "updatedDate": "2026-12-23"
       }
@@ -1373,12 +1596,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Olaresの導入とアクティベーション",
+        "anchor": "setup"
+      },
+      {
         "label": "モデルとローカル設定",
         "anchor": "local-setup"
       },
       {
+        "label": "使い方の例",
+        "anchor": "usage"
+      },
+      {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1421,7 +1656,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ローカルAI：アシスタントのLares、ゲートウェイのRouter、マーケットのエンジンアプリ（llama.cpp、Ollama、SGLang、vLLM、Strata、Basalt）。GPUは任意で、NVIDIA製に限ります。",
           "AI以外：Files、Vault、Market、Dashboard、Control Hubといったシステムアプリと、リモートアクセス用のプライベートVPNやリバースプロキシ。",
           "有効化にはスマートフォンのLarePassアプリとOlares IDが必要で、ドキュメントにはリバースプロキシノードの選択手順もあります。",
-          "最新の安定版は2026年11月16日の1.12.8で、リポジトリには2026年12月23日にもコミットがありました。"
+          "最新の安定版は2026年11月16日の1.12.8で、リポジトリには2026年12月31日にもコミットがありました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "本記事はリポジトリ、ドキュメント、プライバシーポリシーに基づくもので、実機テストはしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1456,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[スクリプトでLinuxにOlaresを導入する](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "READMEは、sudo権限のあるアカウントでUbuntu 22.04〜25.04またはDebian 12/13に使う`curl -fsSL https://olares.sh | bash -`、新規のIntelまたはAMD x86-64マシン向けのISOイメージ、Docker Composeのガイドを挙げています。スクリプト導入には4コア以上のCPU、8GB以上の空きRAM、150GBのSSDが必要とされ（HDDでは導入に失敗します）、GPUは必須ではありませんが、ドキュメントによればAIアプリの多くはGPUを必要とし、対応するのはNVIDIA製GPU（Turing世代以降）だけです。セットアップの最後にウィザードのURLとワンタイムパスワードが表示され、有効化ではLarePassアプリを通じてマシンとOlares IDを結び付けます。PromptQuorumはインストーラーを実行していません。OlaresはハードウェアのOlares Oneも販売しており、そちらは別のレビューで扱っています。"
+        "note": "READMEは、sudo権限のあるアカウントでUbuntu 22.04〜25.04またはDebian 12/13に使う`curl -fsSL https://olares.sh | bash -`、新規のIntelまたはAMD x86-64マシン向けのISOイメージ、Docker Composeのガイドを挙げています。スクリプト導入には4コア以上のCPU、8GB以上の空きRAM、150GBのSSDが必要とされ（HDDでは導入に失敗します）、GPUは必須ではありませんが、ドキュメントによればAIアプリの多くはGPUを必要とし、対応するのはNVIDIA製GPU（Turing世代以降）だけです。セットアップの最後にウィザードのURLとワンタイムパスワードが表示され、有効化ではLarePassアプリを通じてマシンとOlares IDを結び付けます。OlaresはハードウェアのOlares Oneも販売しており、そちらは別のレビューで扱っています。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1472,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Olares": "2026年12月23日"
+            "Olares": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1503,6 +1744,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olaresは個人クラウドのOSです。Kubernetesベースの仕組みで、1台以上のマシンを、ブラウザのデスクトップ、システムアプリ、アプリマーケットを備えたセルフホスト型の基盤に変えます。** READMEによれば、個人や小規模チームが自分のハードウェアでAIエージェントやLLMを動かすために作られています。",
           "READMEはFiles、Vault、Market、Dashboard、Control Hubをシステムアプリとして挙げ、プライベートVPN、リバースプロキシ、タイムスライスやメモリスライス、排他モードを備えたGPUのプール化、FilesアプリでのSMB・NFSマウントも記載しています。用途はホームオートメーションやメディア配信からチームのワークスペースまで幅広いです。",
           "AI面では、ドキュメントが公式アシスタントのLaresを説明しています。LaresはRouterで選んだツール対応のチャットモデルを使い、内蔵ツールとアプリのMCPサーバーを通じて、自分が選んだアクセスレベルの範囲で動きます。READMEは、Olares上でローカルモデルを使えるもう一つのエージェントとしてOpenClawも挙げています。有効化の際のシステム言語には日本語も選べ、ドキュメントは英語、簡体字中国語、ドイツ語、スペイン語、イタリア語、フランス語、日本語に対応するとしています。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Olaresの導入とアクティベーション",
+        "numberedItems": [
+          "**マシンを確認：**4コア以上、RAM 8GB、150GBのSSD。OSはUbuntu 22.04〜25.04かDebian 12/13。まっさらなx86-64機にはISOイメージが推奨されています。",
+          "**スマートフォンにLarePass**アプリを入れます。アクティベーションに必須です。",
+          "**`sudo`権限のあるアカウントで**インストーラーを実行します：`curl -fsSL https://olares.sh | bash -`。",
+          "**ドメインとOlares IDを入力し、**表示されるウィザードURLと使い捨てパスワードを控えます。",
+          "**アクティベート：**URLを開き、言語と最寄りのリバースプロキシを選び、同じネットワーク上のLarePassでQRコードを読み取ります。",
+          "**Olares IDのニーモニックフレーズ**をバックアップします。",
+          "**Routerを開き、**ツール対応のローカルモデルを既定にしてLaresと会話を始めます。"
         ]
       },
       "details": {
@@ -1538,17 +1792,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使い方の例",
+        "items": [
+          "**最初の依頼。** Laresに「Check this device's configuration.」と頼みます。",
+          "**会話と生成。** 自分のハードでオープンモデルを使い、チャット、画像、動画を扱います。",
+          "**音声。** 会議の文字起こし、録音の翻訳、音声合成をローカルで行います。",
+          "**家とメディア。** ホームオートメーションを接続し、自分の音楽や動画を配信します。",
+          "**チーム用途。** 家族や小さなチームに文書、自動化、プロジェクト管理の場を用意します。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**Olaresはプライバシーポリシーで、Olaresデバイスに保存したコンテンツはそのデバイスに残り、同社へ送信されることも同社がアクセスすることもないと述べています。PromptQuorumはこれを検証しておらず、通信も調べていません。** 有効化、リモートアクセス、Olares SpaceにはOlaresが運用するサービスが関わります。"
+          "**Olaresはプライバシーポリシーで、Olaresデバイスに保存したコンテンツはそのデバイスに残り、同社へ送信されることも同社がアクセスすることもないと述べています。** 有効化、リモートアクセス、Olares SpaceにはOlaresが運用するサービスが関わります。"
         ],
         "items": [
           "ポリシーによれば、LarePassやOlares Spaceはデバイス上のolares-infoエンドポイントからシステム情報（Olares ID、Olares OSのバージョン、リバースプロキシとVPNの状態、有効化インスタンスの識別子）を読み取り、接続性と互換性のために使います。",
           "リモートアクセスはリバースプロキシノードまたはLarePass VPNを使います。ドキュメントでは有効化時に最寄りのノードを選べ、パブリックIPの場合はこの手順が省かれます。ポリシーは、Olares Spaceに保存したバックアップは暗号化され、Olaresは内容にアクセスしないと述べています。",
           "ポリシーはさらに、Olaresは閲覧行動やデバイス情報を収集する分析ツールを運用しておらず、マーケティングに使う広告プラットフォームは広告経由で訪れた際にデータを収集する場合があると述べています。",
           "Laresは選んだアクセスレベルの範囲でシステムを操作できます。ドキュメントは、まず読み取り専用の依頼から始め、提案された各ツール呼び出しを確認し、モデルがGPUを共有するときは負荷の高い作業を一度に1つにするよう勧めています。チャット専用モデルではOlaresを確実に操作できません。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**HDDへの導入。** ドキュメントによればHDDではインストールに失敗します。",
+          "**古いNVIDIA製GPUを使う。** 対応はTuring以降で、PascalやMaxwellは対象外です。",
+          "**別のネットワークからアクティベート。** スマートフォンと本体は同じネットワークに置きます。",
+          "**失敗したスクリプトをそのまま再実行。** ガイドでは先に`olares-cli uninstall --all`を実行します。",
+          "**Olares Oneに汎用インストーラーを使う。** ドキュメントによると一部機能が使えない場合があります。",
+          "**IDのバックアップを省く。** ニーモニックフレーズがないとOlares IDを復元できません。"
         ]
       },
       "vsAlternatives": {
@@ -1601,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "WindowsやmacOSにOlaresを導入できますか？",
-            "a": "導入ガイドが扱うのはLinux（ISOイメージ、スクリプト、Docker Compose）、NVIDIA DGX Spark、Olares Oneです。スクリプト導入ではUbuntu 22.04〜25.04とDebian 12/13が挙げられており、PromptQuorumはWindowsやmacOS向けのガイドを見つけられませんでした。"
+            "a": "導入ガイドが扱うのはLinux（ISOイメージ、スクリプト、Docker Compose）、NVIDIA DGX Spark、Olares Oneです。スクリプト導入ではUbuntu 22.04〜25.04とDebian 12/13が挙げられており、WindowsやmacOS向けの方法は記載されていません。"
           },
           {
             "q": "セットアップにスマートフォンは必要ですか？",
@@ -1609,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Olaresは安定していますか？",
-            "a": "最新の安定版は1.12.8で、2026年12月23日にも1.12.9のプレリリースが出ていました。更新が頻繁なので、アップグレード前に更新ノートを読み、まず重要でないマシンで試してください。"
+            "a": "最新の安定版は1.12.8で、2026年12月31日にも1.12.9のプレリリースが出ていました。更新が頻繁なので、アップグレード前に更新ノートを読み、まず重要でないマシンで試してください。"
           }
         ]
       },
@@ -1618,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Olaresは、Linuxマシン1台をアプリ、ファイル、ローカルAIアシスタント付きのセルフホスト型クラウドにしたい人で、Kubernetesベースのソフトウェアとスマートフォンでの有効化に抵抗がない人に向いています。",
-          "注意点：単一のアプリではなく環境全体であること、対象がNVIDIA製GPUのLinuxに限られること、リリースが頻繁であること、上記のプライバシーに関する記述はOlares自身によるものであること、そしてPromptQuorumが実機でテストしていないことです。"
+          "注意点：単一のアプリではなく環境全体であること、対象がNVIDIA製GPUのLinuxに限られること、リリースが頻繁であること、上記のプライバシーに関する記述はOlares自身によるものであることです。"
         ]
       },
       "sources": {
@@ -1642,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1650,11 +1927,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-zh.webp",
-    "title": "Olares 评测：面向本地 AI 智能体的开源个人云操作系统",
-    "seoTitle": "Olares 评测：支持本地 AI 的开源个人云操作系统",
+    "title": "Olares 评测：一键安装本地 AI 的个人云系统",
+    "seoTitle": "Olares 评测：一键安装本地 AI 的个人云系统",
     "intro": "Olares 是基于 Kubernetes 的开源个人云操作系统，运行在你自己的 Linux 机器上。它把文件、应用和应用市场与一套本地 AI 组件结合在一起：助手 Lares、名为 Router 的模型网关，以及面向 llama.cpp、Ollama、vLLM 和 SGLang 的引擎应用。本评测涵盖安装、本地模型、数据处理和同类工具。",
-    "metaDescription": "Olares 是 AGPL-3.0 许可、基于 Kubernetes 的 Linux 个人云操作系统，带有 AI 助手 Lares、Router 网关，以及 Ollama、vLLM 等本地 LLM 引擎。",
-    "twitterDescription": "Olares 评测：面向 Linux 的开源个人云操作系统，带 Lares 助手和本地 LLM 引擎。已核对资料，没有做实测。",
+    "metaDescription": "Olares 是可用日常语言操作的免费开源个人云操作系统。在自己的 Linux 机器上，从应用市场安装本地 AI 应用和模型。",
+    "twitterDescription": "Olares 评测：在自有 Linux 机器上的免费个人云系统里一键安装本地 AI 应用和模型。含安装步骤、要求与常见错误。",
     "audience": "能把一台 Linux 机器专门用作带本地 AI 的自托管云，并能接受用手机完成激活的家庭实验室爱好者和小型团队。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1669,15 +1946,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares 是 AGPL-3.0 许可、基于 Kubernetes 的个人云操作系统，安装在专用的 Linux 机器上，并在自托管应用市场之上加入本地 AI 组件（助手 Lares、Router 网关，以及 llama.cpp、Ollama、vLLM 或 SGLang 引擎应用）。** 软件免费；README 列出脚本安装至少需要 4 个 CPU 核心、8 GB 内存和 150 GB 固态硬盘，激活需要 LarePass 手机应用。本评测基于仓库、文档和隐私政策，没有做实测。",
+    "leadAnswerBlock": "**Olares 把你自己的 Linux 机器变成个人云，据项目介绍，开源 AI 应用和模型可从 Olares 市场一键安装。** 它免费（AGPL-3.0），带有可用日常语言操作的 Lares 助手；脚本安装至少需要 4 核 CPU、8 GB 内存和 150 GB SSD。",
     "quickAnswerTop": {
       "zh": {
         "question": "Olares 能运行本地 AI 模型吗？",
-        "answer": "根据文档可以。Olares 市场提供 llama.cpp、Ollama、SGLang、vLLM、Strata 和 Basalt 的引擎应用，Router 应用管理模型和提供商，助手 Lares 使用在 Router 中选定的支持工具调用的模型。",
+        "answer": "可以，据项目介绍，可从 Olares 市场一键安装。 Olares 市场提供 llama.cpp、Ollama、SGLang、vLLM、Strata 和 Basalt 的引擎应用，Router 应用管理模型和提供商，助手 Lares 使用在 Router 中选定的支持工具调用的模型。",
         "bullets": [
           "免费开源（AGPL-3.0）；硬件自备，GPU 可选（仅支持 NVIDIA Turing 及更新架构）。",
           "可在 Ubuntu 22.04 至 25.04 或 Debian 12/13 上用一行脚本、ISO 镜像或 Docker Compose 安装；激活需要 LarePass 应用和 Olares ID。",
-          "最新稳定版是 2026 年 11 月 16 日发布的 1.12.8；2026 年 12 月 23 日仍有 1.12.9 预发布版本发布。"
+          "最新稳定版是 2026 年 11 月 16 日发布的 1.12.8；2026 年 12 月 31 日仍有 1.12.9 预发布版本发布。"
         ],
         "updatedDate": "2026-12-23"
       }
@@ -1700,12 +1977,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "安装并激活 Olares",
+        "anchor": "setup"
+      },
+      {
         "label": "模型与本地设置",
         "anchor": "local-setup"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
         "label": "隐私与局限",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1748,7 +2037,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "本地 AI：助手 Lares、Router 网关，以及市场中的引擎应用（llama.cpp、Ollama、SGLang、vLLM、Strata、Basalt）；GPU 可选，且必须是 NVIDIA。",
           "AI 之外：Files、Vault、Market、Dashboard 和 Control Hub 等系统应用，以及用于远程访问的私有 VPN 和反向代理。",
           "激活需要手机上的 LarePass 应用和 Olares ID；文档还介绍了反向代理节点的选择。",
-          "最新稳定版是 2026 年 11 月 16 日的 1.12.8；仓库在 2026 年 12 月 23 日仍有提交。"
+          "最新稳定版是 2026 年 11 月 16 日的 1.12.8；仓库在 2026 年 12 月 31 日仍有提交。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "本文基于代码仓库、文档和隐私政策，未对 Olares 做实测。"
+          }
         ]
       },
       "getIt": {
@@ -1783,7 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[用脚本在 Linux 上安装 Olares](https://www.olares.com/docs/zh/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "README 给出了在 Ubuntu 22.04 至 25.04 或 Debian 12/13 上用具有 sudo 权限的账户运行的 `curl -fsSL https://olares.sh | bash -`、面向全新 Intel 或 AMD x86-64 机器的 ISO 镜像，以及 Docker Compose 指南。脚本方式要求至少 4 个 CPU 核心、8 GB 可用内存和 150 GB 固态硬盘（机械硬盘上安装会失败）；GPU 不是必需的，但文档称大多数 AI 应用需要 GPU，且只支持 NVIDIA GPU（Turing 及更新架构）。安装结束时会给出向导 URL 和一次性密码，激活通过 LarePass 应用把机器与你的 Olares ID 关联。PromptQuorum 没有运行安装程序。Olares 还销售 Olares One 硬件，另有单独的评测。"
+        "note": "README 给出了在 Ubuntu 22.04 至 25.04 或 Debian 12/13 上用具有 sudo 权限的账户运行的 `curl -fsSL https://olares.sh | bash -`、面向全新 Intel 或 AMD x86-64 机器的 ISO 镜像，以及 Docker Compose 指南。脚本方式要求至少 4 个 CPU 核心、8 GB 可用内存和 150 GB 固态硬盘（机械硬盘上安装会失败）；GPU 不是必需的，但文档称大多数 AI 应用需要 GPU，且只支持 NVIDIA GPU（Turing 及更新架构）。安装结束时会给出向导 URL 和一次性密码，激活通过 LarePass 应用把机器与你的 Olares ID 关联。Olares 还销售 Olares One 硬件，另有单独的评测。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1799,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最后更新",
-            "Olares": "2026年12月23日"
+            "Olares": "2026年12月31日"
           },
           {
             "项目": "许可证",
@@ -1830,6 +2125,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares 是一个个人云操作系统：基于 Kubernetes 的软件栈，把一台或多台机器变成带浏览器桌面、系统应用和应用市场的自托管平台。** 据 README，它面向个人和小型团队，用来在自有硬件上运行 AI 智能体和 LLM。",
           "README 把 Files、Vault、Market、Dashboard 和 Control Hub 列为系统应用，并列出私有 VPN、反向代理、支持时间切片、显存切片和独占模式的 GPU 池化，以及 Files 应用中的 SMB 和 NFS 挂载。它的使用场景从家庭自动化和媒体串流到团队工作区。",
           "在 AI 方面，文档介绍了官方助手 Lares：它使用在 Router 中选定的支持工具调用的聊天模型，通过内置工具和应用的 MCP 服务器行动，权限范围由你选择的访问级别限定。README 还提到 OpenClaw 是另一个可在 Olares 上使用本地模型的智能体。"
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "安装并激活 Olares",
+        "numberedItems": [
+          "**检查机器：**至少 4 核 CPU、8 GB 内存、150 GB SSD，系统为 Ubuntu 22.04 至 25.04 或 Debian 12/13。全新的 x86-64 机器文档推荐 ISO 镜像。",
+          "**在手机上安装 LarePass** 应用，激活时必需。",
+          "**用具有 `sudo` 权限的账户**运行安装程序：`curl -fsSL https://olares.sh | bash -`。",
+          "**按提示输入域名和 Olares ID，**记下向导网址和一次性密码。",
+          "**激活：**打开向导网址，选择语言和最近的反向代理节点，在同一网络下用 LarePass 扫描二维码。",
+          "**备份 Olares ID 的助记词。**",
+          "**打开 Router，**把支持工具调用的本地模型设为默认，开始与 Lares 对话。"
         ]
       },
       "details": {
@@ -1865,17 +2173,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**第一个任务。** 对 Lares 说：“Check this device's configuration.”",
+          "**对话与创作。** 在自己的硬件上运行开放模型做聊天、图像和视频。",
+          "**音频。** 在本地转写会议、翻译录音、生成语音。",
+          "**家居与媒体。** 接入智能家居，串流自己的音乐和视频。",
+          "**团队空间。** 为家人或小团队提供文档、自动化和项目工具。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与局限",
         "content": [
-          "**Olares 在隐私政策中称，你存放在 Olares 设备上的内容留在该设备上，不会传输给公司，公司也无法访问；PromptQuorum 没有核实这一点，也没有检查网络流量。** 激活、远程访问和 Olares Space 会用到 Olares 运营的服务。"
+          "**Olares 在隐私政策中称，你存放在 Olares 设备上的内容留在该设备上，不会传输给公司，公司也无法访问；** 激活、远程访问和 Olares Space 会用到 Olares 运营的服务。"
         ],
         "items": [
           "据政策，LarePass 或 Olares Space 会从你设备上的 olares-info 端点读取系统信息：Olares ID、Olares OS 版本、反向代理和 VPN 状态，以及激活实例标识，用于连接和兼容性。",
           "远程访问使用反向代理节点或 LarePass VPN；文档允许在激活时选择最近的节点，公网 IP 时会跳过此步骤。政策称，通过 Olares Space 存储的备份是加密的，Olares 不会访问其内容。",
           "政策还称，Olares 不运营收集浏览行为或设备信息的分析工具，而它用于营销的广告平台在你从广告进入时可能会收集数据。",
           "Lares 可以在你选定的访问级别内操作你的系统。文档建议先从只读请求开始，逐个检查提议的工具调用，模型与其他任务共用 GPU 时一次只运行一个高负载任务；仅聊天的模型无法可靠地操作 Olares。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**装在机械硬盘上。** 文档称装在 HDD 上会失败。",
+          "**使用较老的 NVIDIA 显卡。** 仅支持 Turing 及更新架构，Pascal 和 Maxwell 不行。",
+          "**在另一个网络激活。** 手机和 Olares 机器要在同一网络。",
+          "**脚本失败后直接重试。** 指南要求先运行 `olares-cli uninstall --all`。",
+          "**在 Olares One 上用通用安装程序。** 文档称部分功能可能不可用。",
+          "**不备份 ID。** 没有助记词就无法找回 Olares ID。"
         ]
       },
       "vsAlternatives": {
@@ -1928,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "能在 Windows 或 macOS 上安装 Olares 吗？",
-            "a": "安装指南涵盖 Linux（ISO 镜像、脚本和 Docker Compose），以及 NVIDIA DGX Spark 和 Olares One。脚本方式列出 Ubuntu 22.04 至 25.04 和 Debian 12/13；PromptQuorum 没有找到 Windows 或 macOS 的指南。"
+            "a": "安装指南涵盖 Linux（ISO 镜像、脚本和 Docker Compose），以及 NVIDIA DGX Spark 和 Olares One。脚本方式列出 Ubuntu 22.04 至 25.04 和 Debian 12/13；其中没有列出 Windows 或 macOS 的安装方法。"
           },
           {
             "q": "设置时需要手机吗？",
@@ -1936,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Olares 稳定吗？",
-            "a": "最新稳定版是 1.12.8，2026 年 12 月 23 日仍有 1.12.9 预发布版本出现。更新很频繁，升级前请阅读更新说明，并先在非关键机器上测试。"
+            "a": "最新稳定版是 1.12.8，2026 年 12 月 31 日仍有 1.12.9 预发布版本出现。更新很频繁，升级前请阅读更新说明，并先在非关键机器上测试。"
           }
         ]
       },
@@ -1945,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Olares 适合想把一台专用 Linux 机器当作带应用、文件和本地 AI 助手的自托管云、并能接受基于 Kubernetes 的软件和手机激活的人。",
-          "需要注意：它是一整套运行环境而不是单个应用，只面向使用 NVIDIA GPU 的 Linux，项目发布很频繁，上述隐私说明出自 Olares 自己，而且 PromptQuorum 没有做实测。"
+          "需要注意：它是一整套运行环境而不是单个应用，只面向使用 NVIDIA GPU 的 Linux，项目发布很频繁，上述隐私说明出自 Olares 自己。"
         ]
       },
       "sources": {
@@ -1969,7 +2300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1977,11 +2308,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-pt.webp",
-    "title": "Análise do Olares: sistema operacional de nuvem pessoal de código aberto para agentes de IA locais",
-    "seoTitle": "Olares: nuvem pessoal de código aberto com IA local",
+    "title": "Olares Review: nuvem pessoal com IA local em um clique",
+    "seoTitle": "Olares Review: nuvem pessoal com IA local em um clique",
     "intro": "O Olares é um sistema operacional de nuvem pessoal de código aberto, baseado em Kubernetes, que roda em uma máquina Linux sua. Ele reúne arquivos, aplicativos e uma loja de apps com uma pilha de IA local: o assistente Lares, um gateway de modelos chamado Router e apps de motor para llama.cpp, Ollama, vLLM e SGLang. Esta análise cobre instalação, modelos locais, tratamento de dados e alternativas.",
-    "metaDescription": "O Olares é uma nuvem pessoal AGPL-3.0 sobre Kubernetes para Linux, com o assistente de IA Lares, o gateway Router e motores LLM locais como Ollama e vLLM.",
-    "twitterDescription": "Análise do Olares: nuvem pessoal de código aberto para Linux com o assistente Lares e motores LLM locais. Fontes conferidas, sem teste prático.",
+    "metaDescription": "O Olares é uma nuvem pessoal grátis e de código aberto que você comanda em linguagem natural. Instale apps e modelos de IA locais pelo Market no Linux.",
+    "twitterDescription": "Olares Review: apps e modelos de IA local em um clique numa nuvem pessoal grátis no seu computador Linux. Instalação, requisitos e erros comuns.",
     "audience": "Entusiastas de home lab e equipes pequenas que podem dedicar uma máquina Linux a uma nuvem auto-hospedada com IA local e aceitam um passo de ativação pelo celular.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1996,15 +2327,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Olares é um sistema de nuvem pessoal com licença AGPL-3.0, baseado em Kubernetes, que se instala em uma máquina Linux dedicada e adiciona uma pilha de IA local (o assistente Lares, o gateway Router e apps de motor para llama.cpp, Ollama, vLLM ou SGLang) a uma loja de apps auto-hospedada.** O software é gratuito; o README indica pelo menos 4 núcleos de CPU, 8 GB de RAM e um SSD de 150 GB para a instalação por script, e a ativação exige o app de celular LarePass. Esta análise se baseia no repositório, na documentação e na política de privacidade, não em testes práticos.",
+    "leadAnswerBlock": "**O Olares transforma uma máquina Linux sua em uma nuvem pessoal onde, segundo o projeto, apps e modelos de IA de código aberto são instalados com um clique pelo Olares Market.** É grátis (AGPL-3.0), traz o assistente Lares, que você comanda em linguagem natural, e exige ao menos 4 núcleos, 8 GB de RAM e SSD de 150 GB na instalação por script.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Olares executa modelos de IA locais?",
-        "answer": "Sim, segundo a documentação. O Market do Olares oferece apps de motor para llama.cpp, Ollama, SGLang, vLLM, Strata e Basalt, o app Router gerencia modelos e provedores, e o assistente Lares usa um modelo com suporte a ferramentas escolhido no Router.",
+        "answer": "Sim, e segundo o projeto eles são instalados com um clique pelo Olares Market. O Market do Olares oferece apps de motor para llama.cpp, Ollama, SGLang, vLLM, Strata e Basalt, o app Router gerencia modelos e provedores, e o assistente Lares usa um modelo com suporte a ferramentas escolhido no Router.",
         "bullets": [
           "Gratuito e de código aberto (AGPL-3.0); o hardware é por sua conta e a GPU é opcional (somente NVIDIA Turing ou mais recente).",
           "Instala-se no Ubuntu 22.04 a 25.04 ou Debian 12/13 com um script de uma linha, por imagem ISO ou com Docker Compose; a ativação exige o app LarePass e um Olares ID.",
-          "A versão estável mais recente é a 1.12.8, de 16 de novembro de 2026; em 23 de dezembro de 2026 ainda saíam pré-lançamentos da 1.12.9."
+          "A versão estável mais recente é a 1.12.8, de 16 de novembro de 2026; em 31 de dezembro de 2026 ainda saíam pré-lançamentos da 1.12.9."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -2027,12 +2358,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Como instalar e ativar o Olares",
+        "anchor": "setup"
+      },
+      {
         "label": "Modelos e configuração local",
         "anchor": "local-setup"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2075,7 +2418,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "IA local: assistente Lares, gateway Router e apps de motor (llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt) do Market; a GPU é opcional e precisa ser NVIDIA.",
           "Além da IA: apps de sistema como Files, Vault, Market, Dashboard e Control Hub, mais VPN privada e proxy reverso para acesso remoto.",
           "A ativação exige o app LarePass no celular e um Olares ID; a documentação também descreve a escolha de um nó de proxy reverso.",
-          "A versão estável mais recente é a 1.12.8, de 16 de novembro de 2026; o repositório ainda recebeu commits em 23 de dezembro de 2026."
+          "A versão estável mais recente é a 1.12.8, de 16 de novembro de 2026; o repositório ainda recebeu commits em 31 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Esta análise se baseia no repositório, na documentação e na política de privacidade; o Olares não foi testado na prática."
+          }
         ]
       },
       "getIt": {
@@ -2110,7 +2459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Instalar o Olares no Linux com o script](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "O README indica `curl -fsSL https://olares.sh | bash -` para Ubuntu 22.04 a 25.04 ou Debian 12/13 a partir de uma conta com sudo, uma imagem ISO para uma máquina Intel ou AMD x86-64 nova e um guia de Docker Compose. Para o caminho por script, lista pelo menos 4 núcleos de CPU, 8 GB de RAM disponíveis e 150 GB de SSD (a instalação falha em HDD); a GPU não é obrigatória, mas a documentação diz que a maioria dos apps de IA precisa de uma e que só há suporte a GPUs NVIDIA (Turing ou mais recente). A configuração termina com uma URL do assistente e uma senha de uso único; a ativação liga a máquina ao seu Olares ID pelo app LarePass. O PromptQuorum não executou o instalador. A Olares também vende o hardware Olares One, tratado em uma análise separada."
+        "note": "O README indica `curl -fsSL https://olares.sh | bash -` para Ubuntu 22.04 a 25.04 ou Debian 12/13 a partir de uma conta com sudo, uma imagem ISO para uma máquina Intel ou AMD x86-64 nova e um guia de Docker Compose. Para o caminho por script, lista pelo menos 4 núcleos de CPU, 8 GB de RAM disponíveis e 150 GB de SSD (a instalação falha em HDD); a GPU não é obrigatória, mas a documentação diz que a maioria dos apps de IA precisa de uma e que só há suporte a GPUs NVIDIA (Turing ou mais recente). A configuração termina com uma URL do assistente e uma senha de uso único; a ativação liga a máquina ao seu Olares ID pelo app LarePass. A Olares também vende o hardware Olares One, tratado em uma análise separada."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2126,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Olares": "23 de dezembro de 2026"
+            "Olares": "31 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2157,6 +2506,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O Olares é um sistema operacional de nuvem pessoal: uma pilha baseada em Kubernetes que transforma uma ou mais máquinas em uma plataforma auto-hospedada com área de trabalho no navegador, apps de sistema e loja de apps.** Segundo o README, ele foi feito para rodar agentes de IA e LLMs em hardware próprio, para pessoas e equipes pequenas.",
           "O README cita Files, Vault, Market, Dashboard e Control Hub como apps de sistema e lista VPN privada, proxy reverso, agrupamento de GPUs com time-slicing, memory-slicing e modos exclusivos, e montagens SMB e NFS no app Files. Os casos de uso vão de automação residencial e streaming de mídia a espaços de trabalho de equipes.",
           "Na parte de IA, a documentação descreve o Lares, o assistente oficial do Olares, que usa um modelo de chat com suporte a ferramentas escolhido no Router e age por ferramentas integradas e servidores MCP de apps, dentro de um nível de acesso que você seleciona. O README também cita o OpenClaw como outro agente que pode usar modelos locais no Olares."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar e ativar o Olares",
+        "numberedItems": [
+          "**Confira a máquina:** ao menos 4 núcleos, 8 GB de RAM e SSD de 150 GB, com Ubuntu 22.04 a 25.04 ou Debian 12/13. Para um computador x86-64 limpo a documentação recomenda a imagem ISO.",
+          "**Instale o app LarePass** no celular; ele é necessário para a ativação.",
+          "**Rode o instalador** com uma conta com `sudo`: `curl -fsSL https://olares.sh | bash -`.",
+          "**Informe domínio e Olares ID,** e anote a URL do assistente e a senha de uso único.",
+          "**Ative:** abra a URL, escolha o idioma e o nó de proxy reverso mais próximo e leia o QR code com o LarePass na mesma rede.",
+          "**Guarde a frase mnemônica** do seu Olares ID.",
+          "**Abra o Router,** defina como padrão um modelo local com suporte a ferramentas e comece com o Lares."
         ]
       },
       "details": {
@@ -2192,17 +2554,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Primeira tarefa.** Peça ao Lares: «Check this device's configuration.»",
+          "**Conversar e criar.** Rode modelos abertos para chat, imagem e vídeo no seu hardware.",
+          "**Áudio.** Transcreva reuniões, traduza gravações e gere fala localmente.",
+          "**Casa e mídia.** Conecte a automação residencial e transmita suas músicas e vídeos.",
+          "**Espaço de equipe.** Ofereça à família ou a um time pequeno documentos, automação e gestão de projetos."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A Olares afirma em sua política de privacidade que o conteúdo guardado no seu dispositivo Olares permanece nele e não é transmitido à empresa nem acessível a ela; o PromptQuorum não verificou isso nem inspecionou o tráfego de rede.** Ativação, acesso remoto e Olares Space usam serviços operados pela Olares."
+          "**A Olares afirma em sua política de privacidade que o conteúdo guardado no seu dispositivo Olares permanece nele e não é transmitido à empresa nem acessível a ela.** Ativação, acesso remoto e Olares Space usam serviços operados pela Olares."
         ],
         "items": [
           "Segundo a política, o LarePass ou o Olares Space leem informações do sistema em um endpoint olares-info do seu dispositivo: Olares ID, versão do Olares OS, estado do proxy reverso e da VPN e um identificador da instância de ativação, usados para conectividade e compatibilidade.",
           "O acesso remoto usa um nó de proxy reverso ou a VPN do LarePass; a documentação permite escolher o nó mais próximo na ativação e pula o passo com IP público. A política diz que os backups guardados pelo Olares Space são criptografados e que a Olares não acessa o conteúdo deles.",
           "A política também diz que a Olares não opera ferramentas de análise que coletem comportamento de navegação ou dados do dispositivo, e que as plataformas de anúncios usadas em marketing podem coletar dados quando você chega por um anúncio.",
           "O Lares pode agir no seu sistema dentro do nível de acesso escolhido. A documentação recomenda começar com um pedido somente de leitura, revisar cada chamada de ferramenta proposta e executar uma tarefa pesada por vez quando um modelo divide a GPU; um modelo só de chat não consegue operar o Olares de forma confiável."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Instalar em HD.** Segundo a documentação, a instalação em HDD falha.",
+          "**Usar uma NVIDIA antiga.** Só há suporte de Turing em diante; Pascal e Maxwell ficam de fora.",
+          "**Ativar de outra rede.** Celular e máquina com Olares precisam estar na mesma rede.",
+          "**Repetir um script que falhou.** O guia pede antes `olares-cli uninstall --all`.",
+          "**Usar o instalador genérico no Olares One.** Segundo a documentação, recursos podem faltar.",
+          "**Pular o backup do ID.** Sem a frase mnemônica não dá para recuperar o Olares ID."
         ]
       },
       "vsAlternatives": {
@@ -2255,7 +2640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso instalar o Olares no Windows ou no macOS?",
-            "a": "Os guias de instalação cobrem Linux (imagem ISO, script e Docker Compose), além de NVIDIA DGX Spark e Olares One. O caminho por script cita Ubuntu 22.04 a 25.04 e Debian 12/13; o PromptQuorum não encontrou guia para Windows ou macOS."
+            "a": "Os guias de instalação cobrem Linux (imagem ISO, script e Docker Compose), além de NVIDIA DGX Spark e Olares One. O caminho por script cita Ubuntu 22.04 a 25.04 e Debian 12/13; eles não citam método para Windows ou macOS."
           },
           {
             "q": "Preciso de um celular para configurar?",
@@ -2263,7 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O Olares é estável?",
-            "a": "A versão estável mais recente é a 1.12.8, e pré-lançamentos da 1.12.9 ainda apareciam em 23 de dezembro de 2026. As atualizações são frequentes: leia as notas antes de atualizar e teste primeiro em uma máquina não crítica."
+            "a": "A versão estável mais recente é a 1.12.8, e pré-lançamentos da 1.12.9 ainda apareciam em 31 de dezembro de 2026. As atualizações são frequentes: leia as notas antes de atualizar e teste primeiro em uma máquina não crítica."
           }
         ]
       },
@@ -2272,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Olares serve para quem quer que uma máquina Linux dedicada funcione como nuvem auto-hospedada com apps, arquivos e um assistente de IA local, e se sente à vontade com software baseado em Kubernetes e ativação pelo celular.",
-          "As ressalvas: é um ambiente operacional completo e não um app único, mira apenas Linux com GPUs NVIDIA, o projeto lança versões com frequência, as declarações de privacidade acima vêm da própria Olares, e o PromptQuorum não o testou."
+          "As ressalvas: é um ambiente operacional completo e não um app único, mira apenas Linux com GPUs NVIDIA, o projeto lança versões com frequência, as declarações de privacidade acima vêm da própria Olares."
         ]
       },
       "sources": {
@@ -2296,7 +2681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2304,11 +2689,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-ar.webp",
-    "title": "مراجعة Olares: نظام تشغيل سحابي شخصي مفتوح المصدر لوكلاء الذكاء الاصطناعي المحلي",
-    "seoTitle": "مراجعة Olares: سحابة شخصية مفتوحة المصدر مع ذكاء محلي",
+    "title": "مراجعة Olares: سحابة شخصية وذكاء محلي بنقرة واحدة",
+    "seoTitle": "مراجعة Olares: سحابة شخصية وذكاء محلي بنقرة واحدة",
     "intro": "Olares نظام تشغيل سحابي شخصي مفتوح المصدر مبني على Kubernetes، يعمل على جهاز Linux تملكه. يجمع الملفات والتطبيقات ومتجر التطبيقات مع حزمة ذكاء اصطناعي محلية: المساعد Lares وبوابة نماذج اسمها Router وتطبيقات محركات لـ llama.cpp وOllama وvLLM وSGLang. تغطي هذه المراجعة التثبيت والنماذج المحلية ومعالجة البيانات والبدائل.",
-    "metaDescription": "Olares سحابة شخصية برخصة AGPL-3.0 على Kubernetes لنظام Linux، مع مساعد الذكاء الاصطناعي Lares وبوابة Router ومحركات LLM محلية مثل Ollama وvLLM.",
-    "twitterDescription": "مراجعة Olares: سحابة شخصية مفتوحة المصدر لنظام Linux مع المساعد Lares ومحركات LLM محلية. المصادر مراجعة دون اختبار عملي.",
+    "metaDescription": "Olares نظام سحابي شخصي مجاني ومفتوح المصدر تديره بلغة عادية. ثبّت تطبيقات ونماذج الذكاء المحلي من متجره على جهاز Linux الخاص بك.",
+    "twitterDescription": "مراجعة Olares: تطبيقات ونماذج ذكاء محلي بنقرة واحدة على سحابة شخصية مجانية فوق جهاز Linux. خطوات التثبيت والمتطلبات والأخطاء الشائعة.",
     "audience": "هواة المختبرات المنزلية والفرق الصغيرة القادرة على تخصيص جهاز Linux لسحابة مستضافة ذاتياً مع ذكاء اصطناعي محلي، والتي تقبل خطوة تفعيل عبر الهاتف.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2323,15 +2708,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares نظام تشغيل سحابي شخصي برخصة AGPL-3.0 مبني على Kubernetes، يُثبَّت على جهاز Linux مخصص ويضيف حزمة ذكاء اصطناعي محلية (المساعد Lares وبوابة Router وتطبيقات محركات llama.cpp أو Ollama أو vLLM أو SGLang) إلى متجر تطبيقات مستضاف ذاتياً.** البرنامج مجاني؛ ويذكر README ما لا يقل عن 4 أنوية معالج و8 GB ذاكرة و150 GB قرص SSD للتثبيت بالسكربت، ويحتاج التفعيل إلى تطبيق LarePass على الهاتف. تعتمد هذه المراجعة على المستودع والتوثيق وسياسة الخصوصية، لا على اختبار عملي.",
+    "leadAnswerBlock": "**يحوّل Olares جهاز Linux تملكه إلى سحابة شخصية تُثبَّت فيها، حسب المشروع، تطبيقات ونماذج الذكاء الاصطناعي المفتوحة بنقرة واحدة من متجر Olares.** وهو مجاني (AGPL-3.0) ويضم المساعد Lares الذي تديره بلغة عادية، ويحتاج التثبيت بالسكربت إلى 4 أنوية على الأقل و8 GB من الذاكرة وقرص SSD بسعة 150 GB.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Olares نماذج ذكاء اصطناعي محلية؟",
-        "answer": "نعم، وفق التوثيق. يقدّم متجر Olares تطبيقات محركات لـ llama.cpp وOllama وSGLang وvLLM وStrata وBasalt، ويدير تطبيق Router النماذج والمزوّدين، ويستخدم المساعد Lares نموذجاً يدعم الأدوات يُختار في Router.",
+        "answer": "نعم، وحسب المشروع تُثبَّت من متجر Olares بنقرة واحدة. يقدّم متجر Olares تطبيقات محركات لـ llama.cpp وOllama وSGLang وvLLM وStrata وBasalt، ويدير تطبيق Router النماذج والمزوّدين، ويستخدم المساعد Lares نموذجاً يدعم الأدوات يُختار في Router.",
         "bullets": [
           "مجاني ومفتوح المصدر (AGPL-3.0)؛ العتاد عليك، ووحدة GPU اختيارية (NVIDIA بمعمارية Turing أو أحدث فقط).",
           "يُثبَّت على Ubuntu 22.04 حتى 25.04 أو Debian 12/13 بسكربت من سطر واحد أو بصورة ISO أو بـ Docker Compose؛ ويتطلب التفعيل تطبيق LarePass ومعرّف Olares ID.",
-          "أحدث إصدار مستقر هو 1.12.8 بتاريخ 16 نوفمبر 2026؛ وكانت إصدارات 1.12.9 التمهيدية ما زالت تُنشر في 23 ديسمبر 2026."
+          "أحدث إصدار مستقر هو 1.12.8 بتاريخ 16 نوفمبر 2026؛ وكانت إصدارات 1.12.9 التمهيدية ما زالت تُنشر في 31 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -2354,12 +2739,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "تثبيت Olares وتفعيله",
+        "anchor": "setup"
+      },
+      {
         "label": "النماذج والإعداد المحلي",
         "anchor": "local-setup"
       },
       {
+        "label": "أمثلة استخدام",
+        "anchor": "usage"
+      },
+      {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2402,7 +2799,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الذكاء المحلي: المساعد Lares وبوابة Router وتطبيقات المحركات (llama.cpp وOllama وSGLang وvLLM وStrata وBasalt) من المتجر؛ ووحدة GPU اختيارية ويجب أن تكون من NVIDIA.",
           "ما بعد الذكاء الاصطناعي: تطبيقات النظام Files وVault وMarket وDashboard وControl Hub، مع VPN خاصة ووكيل عكسي للوصول عن بُعد.",
           "يتطلب التفعيل تطبيق LarePass على الهاتف ومعرّف Olares ID؛ ويصف التوثيق أيضاً اختيار عقدة وكيل عكسي.",
-          "أحدث إصدار مستقر هو 1.12.8 بتاريخ 16 نوفمبر 2026؛ وما زال المستودع يتلقى إيداعات في 23 ديسمبر 2026."
+          "أحدث إصدار مستقر هو 1.12.8 بتاريخ 16 نوفمبر 2026؛ وما زال المستودع يتلقى إيداعات في 31 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "تعتمد هذه المراجعة على المستودع والتوثيق وسياسة الخصوصية، ولم يُختبر Olares عمليًا."
+          }
         ]
       },
       "getIt": {
@@ -2437,7 +2840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[تثبيت Olares على Linux بالسكربت](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "يذكر README الأمر `curl -fsSL https://olares.sh | bash -` لأنظمة Ubuntu 22.04 حتى 25.04 أو Debian 12/13 من حساب يملك صلاحية sudo، وصورة ISO لجهاز Intel أو AMD x86-64 جديد، ودليل Docker Compose. وفي مسار السكربت يذكر ما لا يقل عن 4 أنوية معالج و8 GB ذاكرة متاحة و150 GB قرص SSD (يفشل التثبيت على HDD)؛ ووحدة GPU ليست إلزامية، لكن التوثيق يقول إن معظم تطبيقات الذكاء الاصطناعي تحتاج إليها وإن وحدات NVIDIA فقط (Turing أو أحدث) مدعومة. ينتهي الإعداد بعنوان معالج التفعيل وكلمة مرور لمرة واحدة؛ ويربط التفعيل الجهاز بمعرّف Olares ID عبر تطبيق LarePass. لم يشغّل PromptQuorum المثبّت. وتبيع Olares أيضاً عتاد Olares One الذي تتناوله مراجعة منفصلة."
+        "note": "يذكر README الأمر `curl -fsSL https://olares.sh | bash -` لأنظمة Ubuntu 22.04 حتى 25.04 أو Debian 12/13 من حساب يملك صلاحية sudo، وصورة ISO لجهاز Intel أو AMD x86-64 جديد، ودليل Docker Compose. وفي مسار السكربت يذكر ما لا يقل عن 4 أنوية معالج و8 GB ذاكرة متاحة و150 GB قرص SSD (يفشل التثبيت على HDD)؛ ووحدة GPU ليست إلزامية، لكن التوثيق يقول إن معظم تطبيقات الذكاء الاصطناعي تحتاج إليها وإن وحدات NVIDIA فقط (Turing أو أحدث) مدعومة. ينتهي الإعداد بعنوان معالج التفعيل وكلمة مرور لمرة واحدة؛ ويربط التفعيل الجهاز بمعرّف Olares ID عبر تطبيق LarePass. وتبيع Olares أيضاً عتاد Olares One الذي تتناوله مراجعة منفصلة."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2453,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر تحديث",
-            "Olares": "23 ديسمبر 2026"
+            "Olares": "31 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2484,6 +2887,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares نظام تشغيل سحابي شخصي: حزمة مبنية على Kubernetes تحوّل جهازاً أو أكثر إلى منصة مستضافة ذاتياً بسطح مكتب في المتصفح وتطبيقات نظام ومتجر تطبيقات.** وفق README، صُمم لتشغيل وكلاء الذكاء الاصطناعي ونماذج اللغة على عتاد تملكه، للأفراد والفرق الصغيرة.",
           "يسمّي README كلاً من Files وVault وMarket وDashboard وControl Hub تطبيقات نظام، ويدرج VPN خاصة ووكيلاً عكسياً وتجميع وحدات GPU بأوضاع تقسيم الزمن وتقسيم الذاكرة والوضع الحصري، وربط مجلدات SMB وNFS في تطبيق Files. وتتراوح حالات الاستخدام من أتمتة المنزل وبث الوسائط إلى مساحات عمل الفرق.",
           "في جانب الذكاء الاصطناعي يصف التوثيق Lares، المساعد الرسمي لـ Olares، الذي يستخدم نموذج دردشة يدعم الأدوات يُختار في Router ويعمل عبر أدوات مدمجة وخوادم MCP للتطبيقات ضمن مستوى وصول تختاره. ويذكر README أيضاً OpenClaw وكيلاً آخر يمكنه استخدام النماذج المحلية على Olares."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "تثبيت Olares وتفعيله",
+        "numberedItems": [
+          "**تحقق من الجهاز:** 4 أنوية على الأقل و8 GB ذاكرة وقرص SSD بسعة 150 GB، مع Ubuntu 22.04 إلى 25.04 أو Debian 12/13. ولجهاز x86-64 جديد يوصي التوثيق بصورة ISO.",
+          "**ثبّت تطبيق LarePass** على هاتفك، فهو مطلوب للتفعيل.",
+          "**شغّل المثبّت** من حساب له صلاحية `sudo`: `curl -fsSL https://olares.sh | bash -`.",
+          "**أدخل النطاق ومعرّف Olares** عند الطلب، ثم دوّن رابط المعالج وكلمة المرور المؤقتة.",
+          "**فعّل:** افتح الرابط، واختر اللغة وأقرب عقدة وكيل عكسي، ثم امسح رمز QR بتطبيق LarePass على الشبكة نفسها.",
+          "**احفظ العبارة الاستذكارية** لمعرّف Olares.",
+          "**افتح Router** واجعل نموذجًا محليًا يدعم الأدوات افتراضيًا وابدأ محادثة مع Lares."
         ]
       },
       "details": {
@@ -2519,17 +2935,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**أول مهمة.** اطلب من Lares: «Check this device's configuration.»",
+          "**المحادثة والإنشاء.** شغّل نماذج مفتوحة للمحادثة والصور والفيديو على عتادك.",
+          "**الصوت.** انسخ الاجتماعات وترجم التسجيلات وولّد الكلام محليًا.",
+          "**المنزل والوسائط.** اربط أتمتة المنزل وابثّ موسيقاك وفيديوهاتك.",
+          "**مساحة للفريق.** وفّر للعائلة أو لفريق صغير أدوات المستندات والأتمتة والمشاريع."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**تقول Olares في سياسة الخصوصية إن المحتوى الذي تخزّنه على جهاز Olares يبقى عليه ولا يُنقل إلى الشركة ولا تستطيع الوصول إليه؛ ولم يتحقق PromptQuorum من ذلك ولم يفحص حركة الشبكة.** ويستخدم التفعيل والوصول عن بُعد وOlares Space خدمات تشغّلها Olares."
+          "**تقول Olares في سياسة الخصوصية إن المحتوى الذي تخزّنه على جهاز Olares يبقى عليه ولا يُنقل إلى الشركة ولا تستطيع الوصول إليه.** ويستخدم التفعيل والوصول عن بُعد وOlares Space خدمات تشغّلها Olares."
         ],
         "items": [
           "وفق السياسة، يقرأ LarePass أو Olares Space معلومات النظام من نقطة olares-info على جهازك: معرّف Olares ID وإصدار Olares OS وحالة الوكيل العكسي وVPN ومعرّف نسخة التفعيل، لأغراض الاتصال والتوافق.",
           "يستخدم الوصول عن بُعد عقدة وكيل عكسي أو VPN الخاصة بـ LarePass؛ ويتيح التوثيق اختيار أقرب عقدة أثناء التفعيل ويتخطى الخطوة عند وجود IP عام. وتقول السياسة إن النسخ الاحتياطية المخزّنة عبر Olares Space مشفّرة وإن Olares لا تصل إلى محتواها.",
           "وتقول السياسة أيضاً إن Olares لا تشغّل أدوات تحليل تجمع سلوك التصفح أو معلومات الجهاز، وإن منصات الإعلانات التي تستخدمها للتسويق قد تجمع بيانات عند وصولك من إعلان.",
           "يمكن لـ Lares التصرف في نظامك ضمن مستوى الوصول الذي تختاره. ينصح التوثيق بالبدء بطلب للقراءة فقط، ومراجعة كل استدعاء أداة مقترح، وتشغيل مهمة ثقيلة واحدة في كل مرة عندما يشارك نموذج وحدة GPU؛ ولا يستطيع نموذج دردشة فقط تشغيل Olares بموثوقية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**التثبيت على قرص ميكانيكي.** يقول التوثيق إن التثبيت على HDD يفشل.",
+          "**استخدام بطاقة NVIDIA قديمة.** الدعم من Turing فأحدث، ولا يشمل Pascal وMaxwell.",
+          "**التفعيل من شبكة أخرى.** يجب أن يكون الهاتف وجهاز Olares على الشبكة نفسها.",
+          "**إعادة السكربت بعد فشله مباشرة.** يطلب الدليل تشغيل `olares-cli uninstall --all` أولًا.",
+          "**استخدام المثبّت العام على Olares One.** يقول التوثيق إن بعض الميزات قد لا تتوفر.",
+          "**تخطي حفظ المعرّف.** بلا العبارة الاستذكارية لا يمكن استعادة معرّف Olares."
         ]
       },
       "vsAlternatives": {
@@ -2582,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يمكن تثبيت Olares على Windows أو macOS؟",
-            "a": "تغطي أدلة التثبيت نظام Linux (صورة ISO وسكربت وDocker Compose) إضافة إلى NVIDIA DGX Spark وOlares One. يذكر مسار السكربت Ubuntu 22.04 حتى 25.04 وDebian 12/13؛ ولم يجد PromptQuorum دليلاً لنظامي Windows وmacOS."
+            "a": "تغطي أدلة التثبيت نظام Linux (صورة ISO وسكربت وDocker Compose) إضافة إلى NVIDIA DGX Spark وOlares One. يذكر مسار السكربت Ubuntu 22.04 حتى 25.04 وDebian 12/13، ولا تذكر طريقة لنظامي Windows وmacOS."
           },
           {
             "q": "هل أحتاج إلى هاتف للإعداد؟",
@@ -2590,7 +3029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل Olares مستقر؟",
-            "a": "أحدث إصدار مستقر هو 1.12.8، وكانت إصدارات 1.12.9 التمهيدية ما زالت تظهر في 23 ديسمبر 2026. التحديثات متكررة، فاقرأ ملاحظات التحديث قبل الترقية وجرّب أولاً على جهاز غير حرج."
+            "a": "أحدث إصدار مستقر هو 1.12.8، وكانت إصدارات 1.12.9 التمهيدية ما زالت تظهر في 31 ديسمبر 2026. التحديثات متكررة، فاقرأ ملاحظات التحديث قبل الترقية وجرّب أولاً على جهاز غير حرج."
           }
         ]
       },
@@ -2599,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Olares من يريدون جهاز Linux مخصصاً يعمل سحابة مستضافة ذاتياً بتطبيقات وملفات ومساعد ذكاء اصطناعي محلي، ويرتاحون لبرمجيات مبنية على Kubernetes وللتفعيل عبر الهاتف.",
-          "التحفظات: إنه بيئة تشغيل كاملة لا تطبيقاً واحداً، ويستهدف Linux مع وحدات NVIDIA فقط، ويصدر المشروع إصدارات كثيرة، وبيانات الخصوصية أعلاه صادرة عن Olares نفسها، ولم يختبره PromptQuorum."
+          "التحفظات: إنه بيئة تشغيل كاملة لا تطبيقاً واحداً، ويستهدف Linux مع وحدات NVIDIA فقط، ويصدر المشروع إصدارات كثيرة، وبيانات الخصوصية أعلاه صادرة عن Olares نفسها."
         ]
       },
       "sources": {
@@ -2623,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2631,11 +3070,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/olares-review-hero-ko.webp",
-    "title": "Olares 리뷰: 로컬 AI 에이전트를 위한 오픈소스 개인 클라우드 OS",
-    "seoTitle": "Olares 리뷰: 로컬 AI용 개인 클라우드 OS",
+    "title": "Olares 리뷰: 원클릭 로컬 AI 개인 클라우드",
+    "seoTitle": "Olares 리뷰: 원클릭 로컬 AI 개인 클라우드",
     "intro": "Olares는 직접 가진 Linux 머신에서 동작하는 Kubernetes 기반의 오픈소스 개인 클라우드 운영체제입니다. 파일, 앱, 앱 마켓에 더해 어시스턴트 Lares, 모델 게이트웨이 Router, llama.cpp·Ollama·vLLM·SGLang용 엔진 앱으로 이루어진 로컬 AI 구성을 함께 제공합니다. 이 리뷰는 설치, 로컬 모델, 데이터 처리, 대안을 다룹니다.",
-    "metaDescription": "Olares는 AGPL-3.0 라이선스의 Linux용 개인 클라우드 OS입니다. 어시스턴트 Lares, Router, Ollama·vLLM 등 로컬 LLM 엔진을 갖췄습니다.",
-    "twitterDescription": "Olares 리뷰: 어시스턴트 Lares와 로컬 LLM 엔진을 갖춘 Linux용 오픈소스 개인 클라우드 OS. 자료로 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "Olares는 일상 언어로 다루는 무료 오픈소스 개인 클라우드 OS입니다. 내 Linux 머신에서 마켓을 통해 로컬 AI 앱과 모델을 설치합니다.",
+    "twitterDescription": "Olares 리뷰: 무료 개인 클라우드 OS에서 로컬 AI 앱과 모델을 원클릭 설치. 설치 절차, 요구 사양, 흔한 실수를 정리했습니다.",
     "audience": "Linux 머신 한 대를 로컬 AI가 있는 셀프 호스팅 클라우드 전용으로 쓸 수 있고, 휴대폰으로 하는 활성화 절차를 받아들일 수 있는 홈랩 사용자와 소규모 팀.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2650,15 +3089,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Olares는 AGPL-3.0 라이선스의 Kubernetes 기반 개인 클라우드 OS로, 전용 Linux 머신에 설치해 셀프 호스팅 앱 마켓에 로컬 AI 구성(어시스턴트 Lares, 게이트웨이 Router, llama.cpp·Ollama·vLLM·SGLang 엔진 앱)을 더합니다.** 소프트웨어는 무료이며, README는 스크립트 설치에 CPU 4코어 이상, RAM 8GB, SSD 150GB를 제시하고, 활성화에는 휴대폰 앱 LarePass가 필요합니다. 이 리뷰는 저장소, 문서, 개인정보 처리방침을 바탕으로 하며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**Olares는 내 Linux 머신을 개인 클라우드로 바꾸며, 프로젝트에 따르면 오픈소스 AI 앱과 모델을 Olares 마켓에서 한 번의 클릭으로 설치할 수 있습니다.** 무료(AGPL-3.0)이고 일상 언어로 다루는 Lares 어시스턴트가 있으며, 스크립트 설치에는 4코어 이상, RAM 8GB, 150GB SSD가 필요합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Olares는 로컬 AI 모델을 실행하나요?",
-        "answer": "문서에 따르면 그렇습니다. Olares 마켓에는 llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt용 엔진 앱이 있고, Router 앱이 모델과 제공업체를 관리하며, 어시스턴트 Lares는 Router에서 고른 도구 호출 지원 모델을 사용합니다.",
+        "answer": "네. 프로젝트에 따르면 Olares 마켓에서 원클릭으로 설치합니다. Olares 마켓에는 llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt용 엔진 앱이 있고, Router 앱이 모델과 제공업체를 관리하며, 어시스턴트 Lares는 Router에서 고른 도구 호출 지원 모델을 사용합니다.",
         "bullets": [
           "무료 오픈소스(AGPL-3.0)이며 하드웨어는 직접 준비합니다. GPU는 선택 사항입니다(NVIDIA Turing 이상만 지원).",
           "Ubuntu 22.04~25.04 또는 Debian 12/13에 한 줄 스크립트, ISO 이미지, Docker Compose로 설치하며, 활성화에는 LarePass 앱과 Olares ID가 필요합니다.",
-          "최신 안정 버전은 2026년 11월 16일의 1.12.8이며, 2026년 12월 23일에도 1.12.9 사전 릴리스가 게시되고 있었습니다."
+          "최신 안정 버전은 2026년 11월 16일의 1.12.8이며, 2026년 12월 31일에도 1.12.9 사전 릴리스가 게시되고 있었습니다."
         ],
         "updatedDate": "2026-12-23"
       }
@@ -2681,12 +3120,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Olares 설치와 활성화",
+        "anchor": "setup"
+      },
+      {
         "label": "모델과 로컬 설정",
         "anchor": "local-setup"
       },
       {
+        "label": "사용 예시",
+        "anchor": "usage"
+      },
+      {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2729,7 +3180,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "로컬 AI: 어시스턴트 Lares, 게이트웨이 Router, 마켓의 엔진 앱(llama.cpp, Ollama, SGLang, vLLM, Strata, Basalt). GPU는 선택 사항이며 NVIDIA여야 합니다.",
           "AI 외: Files, Vault, Market, Dashboard, Control Hub 같은 시스템 앱과 원격 접속용 프라이빗 VPN·리버스 프록시.",
           "활성화에는 휴대폰의 LarePass 앱과 Olares ID가 필요하며, 문서에는 리버스 프록시 노드를 고르는 절차도 있습니다.",
-          "최신 안정 버전은 2026년 11월 16일의 1.12.8이며, 저장소에는 2026년 12월 23일에도 커밋이 있었습니다."
+          "최신 안정 버전은 2026년 11월 16일의 1.12.8이며, 저장소에는 2026년 12월 31일에도 커밋이 있었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "이 리뷰는 저장소, 문서, 개인정보 처리방침을 바탕으로 하며 Olares를 직접 테스트하지는 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2764,7 +3221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[스크립트로 Linux에 Olares 설치하기](https://www.olares.com/docs/manual/get-started/install-linux-script)"
           }
         ],
-        "note": "README는 sudo 권한이 있는 계정에서 Ubuntu 22.04~25.04 또는 Debian 12/13에 쓰는 `curl -fsSL https://olares.sh | bash -`, 새 Intel 또는 AMD x86-64 머신용 ISO 이미지, Docker Compose 가이드를 제시합니다. 스크립트 방식에는 CPU 4코어 이상, 사용 가능한 RAM 8GB 이상, SSD 150GB가 필요하다고 적혀 있고(HDD에서는 설치가 실패합니다), GPU는 필수가 아니지만 문서에 따르면 대부분의 AI 앱에는 GPU가 필요하며 NVIDIA GPU(Turing 이상)만 지원합니다. 설정이 끝나면 마법사 URL과 일회용 비밀번호가 표시되고, 활성화는 LarePass 앱으로 머신을 Olares ID에 연결합니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다. Olares는 하드웨어 Olares One도 판매하며 이는 별도 리뷰에서 다룹니다."
+        "note": "README는 sudo 권한이 있는 계정에서 Ubuntu 22.04~25.04 또는 Debian 12/13에 쓰는 `curl -fsSL https://olares.sh | bash -`, 새 Intel 또는 AMD x86-64 머신용 ISO 이미지, Docker Compose 가이드를 제시합니다. 스크립트 방식에는 CPU 4코어 이상, 사용 가능한 RAM 8GB 이상, SSD 150GB가 필요하다고 적혀 있고(HDD에서는 설치가 실패합니다), GPU는 필수가 아니지만 문서에 따르면 대부분의 AI 앱에는 GPU가 필요하며 NVIDIA GPU(Turing 이상)만 지원합니다. 설정이 끝나면 마법사 URL과 일회용 비밀번호가 표시되고, 활성화는 LarePass 앱으로 머신을 Olares ID에 연결합니다. Olares는 하드웨어 Olares One도 판매하며 이는 별도 리뷰에서 다룹니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2780,7 +3237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "Olares": "2026년 12월 23일"
+            "Olares": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -2811,6 +3268,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Olares는 개인 클라우드 운영체제입니다. Kubernetes 기반 스택으로 한 대 이상의 머신을 브라우저 데스크톱, 시스템 앱, 앱 마켓을 갖춘 셀프 호스팅 플랫폼으로 바꿉니다.** README에 따르면 개인과 소규모 팀이 자신의 하드웨어에서 AI 에이전트와 LLM을 돌릴 수 있도록 만들어졌습니다.",
           "README는 Files, Vault, Market, Dashboard, Control Hub를 시스템 앱으로 꼽고, 프라이빗 VPN, 리버스 프록시, 타임 슬라이싱·메모리 슬라이싱·전용 모드를 지원하는 GPU 풀링, Files 앱의 SMB·NFS 마운트를 나열합니다. 사용 사례는 홈 오토메이션과 미디어 스트리밍에서 팀 워크스페이스까지 다양합니다.",
           "AI 측면에서 문서는 공식 어시스턴트 Lares를 설명합니다. Lares는 Router에서 고른 도구 호출 지원 채팅 모델을 쓰고, 내장 도구와 앱의 MCP 서버를 통해 사용자가 선택한 접근 수준 안에서 동작합니다. README는 Olares에서 로컬 모델을 쓸 수 있는 또 다른 에이전트로 OpenClaw도 언급합니다."
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Olares 설치와 활성화",
+        "numberedItems": [
+          "**머신 확인:** 4코어 이상, RAM 8GB, 150GB SSD, OS는 Ubuntu 22.04~25.04 또는 Debian 12/13. 새 x86-64 머신에는 문서가 ISO 이미지를 권장합니다.",
+          "**휴대전화에 LarePass** 앱을 설치합니다. 활성화에 필요합니다.",
+          "**`sudo` 권한 계정으로** 설치 프로그램을 실행합니다: `curl -fsSL https://olares.sh | bash -`.",
+          "**도메인과 Olares ID를 입력하고** 마법사 URL과 일회용 비밀번호를 적어 둡니다.",
+          "**활성화:** URL을 열어 언어와 가장 가까운 리버스 프록시 노드를 고른 뒤, 같은 네트워크에서 LarePass로 QR 코드를 스캔합니다.",
+          "**Olares ID의 니모닉 문구**를 백업합니다.",
+          "**Router를 열어** 도구를 지원하는 로컬 모델을 기본으로 지정하고 Lares와 대화를 시작합니다."
         ]
       },
       "details": {
@@ -2846,17 +3316,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예시",
+        "items": [
+          "**첫 작업.** Lares에게 \"Check this device's configuration.\"라고 요청합니다.",
+          "**대화와 생성.** 내 하드웨어에서 오픈 모델로 채팅, 이미지, 영상을 다룹니다.",
+          "**오디오.** 회의 전사, 녹음 번역, 음성 생성을 로컬에서 합니다.",
+          "**홈과 미디어.** 홈 자동화를 연결하고 내 음악과 영상을 스트리밍합니다.",
+          "**팀 공간.** 가족이나 소규모 팀에 문서, 자동화, 프로젝트 도구를 제공합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**Olares는 개인정보 처리방침에서 Olares 기기에 저장한 콘텐츠는 그 기기에 남으며 회사로 전송되지도 회사가 접근할 수도 없다고 밝힙니다. PromptQuorum은 이를 검증하지 않았고 네트워크 트래픽도 조사하지 않았습니다.** 활성화, 원격 접속, Olares Space에는 Olares가 운영하는 서비스가 쓰입니다."
+          "**Olares는 개인정보 처리방침에서 Olares 기기에 저장한 콘텐츠는 그 기기에 남으며 회사로 전송되지도 회사가 접근할 수도 없다고 밝힙니다. ** 활성화, 원격 접속, Olares Space에는 Olares가 운영하는 서비스가 쓰입니다."
         ],
         "items": [
           "방침에 따르면 LarePass나 Olares Space는 기기의 olares-info 엔드포인트에서 시스템 정보(Olares ID, Olares OS 버전, 리버스 프록시·VPN 상태, 활성화 인스턴스 식별자)를 읽으며, 연결과 호환성 목적으로 씁니다.",
           "원격 접속은 리버스 프록시 노드나 LarePass VPN을 사용합니다. 문서는 활성화할 때 가장 가까운 노드를 고르게 하며 공인 IP이면 이 단계를 건너뜁니다. 방침은 Olares Space로 저장한 백업이 암호화되며 Olares가 내용에 접근하지 않는다고 밝힙니다.",
           "방침은 또 Olares가 탐색 행동이나 기기 정보를 수집하는 분석 도구를 운영하지 않으며, 마케팅에 쓰는 광고 플랫폼은 광고를 통해 방문할 때 데이터를 수집할 수 있다고 밝힙니다.",
           "Lares는 선택한 접근 수준 안에서 시스템에 작업을 할 수 있습니다. 문서는 읽기 전용 요청부터 시작하고, 제안된 도구 호출을 하나씩 확인하며, 모델이 GPU를 공유할 때는 부하가 큰 작업을 한 번에 하나만 실행하라고 권합니다. 채팅 전용 모델은 Olares를 안정적으로 조작할 수 없습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**HDD에 설치하기.** 문서에 따르면 HDD에서는 설치가 실패합니다.",
+          "**오래된 NVIDIA 카드 사용.** Turing 이후만 지원하며 Pascal, Maxwell은 제외됩니다.",
+          "**다른 네트워크에서 활성화.** 휴대전화와 Olares 머신은 같은 네트워크여야 합니다.",
+          "**실패한 스크립트를 그대로 재실행.** 가이드는 먼저 `olares-cli uninstall --all` 실행을 안내합니다.",
+          "**Olares One에 범용 설치 프로그램 사용.** 문서에 따르면 일부 기능을 쓸 수 없을 수 있습니다.",
+          "**ID 백업 생략.** 니모닉 문구가 없으면 Olares ID를 복구할 수 없습니다."
         ]
       },
       "vsAlternatives": {
@@ -2909,7 +3402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Windows나 macOS에 Olares를 설치할 수 있나요?",
-            "a": "설치 가이드는 Linux(ISO 이미지, 스크립트, Docker Compose)와 NVIDIA DGX Spark, Olares One을 다룹니다. 스크립트 방식은 Ubuntu 22.04~25.04와 Debian 12/13을 제시하며, PromptQuorum은 Windows나 macOS용 가이드를 찾지 못했습니다."
+            "a": "설치 가이드는 Linux(ISO 이미지, 스크립트, Docker Compose)와 NVIDIA DGX Spark, Olares One을 다룹니다. 스크립트 방식은 Ubuntu 22.04~25.04와 Debian 12/13을 제시하며, Windows나 macOS용 설치 방법은 나와 있지 않습니다."
           },
           {
             "q": "설정에 휴대폰이 필요한가요?",
@@ -2917,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Olares는 안정적인가요?",
-            "a": "최신 안정 버전은 1.12.8이며, 2026년 12월 23일에도 1.12.9 사전 릴리스가 나오고 있었습니다. 업데이트가 잦으니 업그레이드 전에 업데이트 노트를 읽고 먼저 중요하지 않은 머신에서 시험해 보세요."
+            "a": "최신 안정 버전은 1.12.8이며, 2026년 12월 31일에도 1.12.9 사전 릴리스가 나오고 있었습니다. 업데이트가 잦으니 업그레이드 전에 업데이트 노트를 읽고 먼저 중요하지 않은 머신에서 시험해 보세요."
           }
         ]
       },
@@ -2926,7 +3419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Olares는 Linux 머신 한 대를 앱, 파일, 로컬 AI 어시스턴트가 있는 셀프 호스팅 클라우드로 쓰고 싶고, Kubernetes 기반 소프트웨어와 휴대폰 활성화가 부담스럽지 않은 사람에게 맞습니다.",
-          "유의할 점: 앱 하나가 아니라 운영 환경 전체이고, NVIDIA GPU를 쓰는 Linux만 대상으로 하며, 프로젝트가 자주 릴리스하고, 위의 개인정보 관련 설명은 Olares 자신의 것이며, PromptQuorum이 직접 테스트하지 않았다는 점입니다."
+          "유의할 점: 앱 하나가 아니라 운영 환경 전체이고, NVIDIA GPU를 쓰는 Linux만 대상으로 하며, 프로젝트가 자주 릴리스하고, 위의 개인정보 관련 설명은 Olares 자신의 것이라는 점입니다."
         ]
       },
       "sources": {
@@ -2949,5 +3442,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
