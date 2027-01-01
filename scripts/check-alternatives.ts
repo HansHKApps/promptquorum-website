@@ -25,6 +25,14 @@ const sample = localAiApps[0]
 if (isRecommendable({ ...sample, lastUpstreamUpdate: '2000-01-01', upstreamStatus: undefined, staleWarningSnoozeUntil: undefined })) fail('stale app offered')
 if (isRecommendable({ ...sample, upstreamStatus: { state: 'archived' } })) fail('archived app offered')
 
+// 1c. reader-facing text exists in all 9 site languages
+const LANGS = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko'] as const
+for (const app of ALL_CLOUD_APPS) {
+  for (const text of [app.summary, app.gapNote, ...app.localMatches.map((m) => m.note)]) {
+    if (text && LANGS.some((l) => !text[l]?.trim())) fail(`${app.id}: missing translation: ${text.en}`)
+  }
+}
+
 // 2. matcher behaviour
 const cases: Array<[string, string]> = [
   ['Midjourney', 'midjourney'],
