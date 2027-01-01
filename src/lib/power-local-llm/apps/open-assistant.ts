@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against: github.com/open-assistant-org/open-assistant (README, LICENSE, install.sh,
 // docker-compose.yml, pyproject.toml, docs, releases), docs.open-assistant.org and open-assistant.org (home, privacy-policy, tos).
 // HQ: privacy policy and terms name no company or country; no imprint -> no flag.
-// Last upstream update: v1.8.2, 2026-12-24 -> NOT stale.
+// Last upstream update: v1.8.3, 2026-12-31 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -46,12 +46,12 @@ export const app: ToolRecord = {
   reviewSlug: 'open-assistant-review',
   pqReview: {
     date: '2026-12-25',
-    version: '1.8.2',
+    version: '1.8.3',
     versionSourceUrl: 'https://github.com/open-assistant-org/open-assistant/releases',
   },
   compare: { localLlm: true, memory: true, toolUse: true, voice: true }, // README + LLM guide (Ollama/vLLM); whisper.md for voice messages
   verdict: 'Best for one technically confident person who wants a self-hosted assistant with mail and calendar access and will add their own sign-in layer; limited by no authentication on the settings and browser APIs, a non-commercial BUSL-1.1 licence and terminal-based setup; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // GitHub release v1.8.2
+  lastUpstreamUpdate: '2026-12-31', // GitHub release v1.8.3
   lastUpstreamUpdateSource: 'https://github.com/open-assistant-org/open-assistant/releases',
 }
