@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 944,
+    "totalCount": 945,
     "capped": true
   },
   "llama.cpp": {
@@ -6283,6 +6283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
         "url": "/power-local-llm/refto-review",
@@ -6299,9 +6307,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
+        "slug": "vocaldi-review",
+        "title": "Vocaldi Review: Replay a Dictation and Transcribe It Again",
+        "url": "/power-local-llm/vocaldi-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voiceflow-review",
+        "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
+        "url": "/power-local-llm/voiceflow-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
       },
@@ -6336,25 +6352,9 @@
         "url": "/power-local-llm/audiosmith-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "separatevocals-review",
-        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
-        "url": "/power-local-llm/separatevocals-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voxtmini-review",
-        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
-        "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 596,
+    "totalCount": 598,
     "capped": true
   },
   "Piper TTS": {
@@ -8438,7 +8438,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -13564,7 +13564,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14910,7 +14910,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14918,7 +14918,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14926,7 +14926,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14934,7 +14934,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15160,7 +15160,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15168,7 +15168,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15208,7 +15208,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -15756,7 +15756,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15794,7 +15794,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 206,
+    "totalCount": 207,
     "capped": true
   },
   "DoodleNote": {
@@ -18448,7 +18448,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18456,7 +18456,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36848,7 +36848,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -36870,7 +36870,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36878,7 +36878,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36886,7 +36886,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37330,7 +37330,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -37338,7 +37338,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -37346,7 +37346,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -41602,7 +41602,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41632,7 +41632,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41640,7 +41640,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41648,7 +41648,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41656,7 +41656,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41694,7 +41694,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41702,7 +41702,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41710,7 +41710,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41718,7 +41718,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -46459,6 +46459,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
@@ -46480,17 +46488,9 @@
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crisp-video-review",
-        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
-        "url": "/power-local-llm/crisp-video-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 396,
     "capped": true
   },
   "AutoRAG": {
@@ -47560,7 +47560,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47568,7 +47568,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47576,7 +47576,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47584,21 +47584,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 5,
     "capped": false
   },
   "AutoSubs": {
@@ -47692,7 +47684,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47700,7 +47692,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47708,7 +47700,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47716,7 +47708,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47738,7 +47730,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47746,7 +47738,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47754,7 +47746,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47776,59 +47768,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
     ],
     "totalCount": 2,
-    "capped": false
-  },
-  "Vocal2Midi": {
-    "articles": [
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
-        "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
-        "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
-        "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
-        "url": "/power-local-llm/best-local-ai-music-audio-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      }
-    ],
-    "totalCount": 5,
     "capped": false
   },
   "Crisp Video": {
@@ -49040,7 +48986,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49048,7 +48994,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49056,7 +49002,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49072,7 +49018,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -49834,7 +49780,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-mac",
-        "title": "Best Local AI Music and Audio Apps for Mac: 10 Picks for Songs, Stems and Plug-Ins",
+        "title": "Best Local AI Music and Audio Apps for Mac: 9 Picks for Songs, Stems and Plug-Ins",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49842,7 +49788,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-for-windows",
-        "title": "Best Local AI Music and Audio Apps for Windows: 10 Picks by Graphics Card and Plug-In Format",
+        "title": "Best Local AI Music and Audio Apps for Windows: 9 Picks by Graphics Card and Plug-In Format",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49850,7 +49796,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps-open-source",
-        "title": "Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers",
+        "title": "Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers",
         "url": "/power-local-llm/best-local-ai-music-audio-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49858,7 +49804,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51227,6 +51173,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "inboxly-review",
         "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
         "url": "/power-local-llm/inboxly-review",
@@ -51256,17 +51210,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1077,
+    "totalCount": 1079,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -52852,7 +52798,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-music-audio-apps",
-        "title": "Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup",
+        "title": "Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup",
         "url": "/power-local-llm/best-local-ai-music-audio-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -55517,6 +55463,72 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "VoiceFlow": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voiceflow-review",
+        "title": "VoiceFlow Review: Every Dictation Shows Where Its Text Went",
+        "url": "/power-local-llm/voiceflow-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Vocaldi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocaldi-review",
+        "title": "Vocaldi Review: Replay a Dictation and Transcribe It Again",
+        "url": "/power-local-llm/vocaldi-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "IA Locale Facile Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ia-locale-facile-studio-review",
+        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
+        "url": "/power-local-llm/ia-locale-facile-studio-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

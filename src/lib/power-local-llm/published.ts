@@ -1830,6 +1830,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'fully-local-transcribe-review',
   'kea-voice-review',
   'local-transcriber-review',
+  'voiceflow-review',
+  'vocaldi-review',
+  'ia-locale-facile-studio-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

@@ -1256,6 +1256,9 @@ import { app as app_ai_go } from './apps/ai-go'
 import { app as app_fully_local_transcribe } from './apps/fully-local-transcribe'
 import { app as app_kea_voice } from './apps/kea-voice'
 import { app as app_local_transcriber } from './apps/local-transcriber'
+import { app as app_voiceflow } from './apps/voiceflow'
+import { app as app_vocaldi } from './apps/vocaldi'
+import { app as app_ia_locale_facile_studio } from './apps/ia-locale-facile-studio'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2500,6 +2503,9 @@ export const localAiApps: ToolRecord[] = [
   app_fully_local_transcribe,
   app_kea_voice,
   app_local_transcriber,
+  app_voiceflow,
+  app_vocaldi,
+  app_ia_locale_facile_studio,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -1664,4 +1664,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'fully-local-transcribe-review': 'fully-local-transcribe-review',
   'kea-voice-review': 'kea-voice-review',
   'local-transcriber-review': 'local-transcriber-review',
+  'voiceflow-review': 'voiceflow-review',
+  'vocaldi-review': 'vocaldi-review',
+  'ia-locale-facile-studio-review': 'ia-locale-facile-studio-review',
 }

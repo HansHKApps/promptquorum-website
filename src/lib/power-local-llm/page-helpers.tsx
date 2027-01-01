@@ -1903,6 +1903,8 @@ const HUB_THEMES: Array<{
       'local-transcriber-review',
       'kea-voice-review',
       'fully-local-transcribe-review',
+      'vocaldi-review',
+      'voiceflow-review',
       'vocatim-review',
       'viska-review',
       'thoth-ai-scribe-review',
@@ -2214,6 +2216,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'ia-locale-facile-studio-review',
       'localpix-review',
       'conjure-review',
       'kokon-review',

@@ -5054,11 +5054,6 @@
     "urlSlug": "separatevocals-review",
     "url": "/power-local-llm/separatevocals-review"
   },
-  "vocal2midi": {
-    "cluster": "power-local-llm",
-    "urlSlug": "vocal2midi-review",
-    "url": "/power-local-llm/vocal2midi-review"
-  },
   "crisp-video": {
     "cluster": "power-local-llm",
     "urlSlug": "crisp-video-review",
@@ -6179,24 +6174,19 @@
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
   },
-  "ai-go": {
+  "voiceflow": {
     "cluster": "power-local-llm",
-    "urlSlug": "ai-go-review",
-    "url": "/power-local-llm/ai-go-review"
+    "urlSlug": "voiceflow-review",
+    "url": "/power-local-llm/voiceflow-review"
   },
-  "fully-local-transcribe": {
+  "vocaldi": {
     "cluster": "power-local-llm",
-    "urlSlug": "fully-local-transcribe-review",
-    "url": "/power-local-llm/fully-local-transcribe-review"
+    "urlSlug": "vocaldi-review",
+    "url": "/power-local-llm/vocaldi-review"
   },
-  "kea-voice": {
+  "ia-locale-facile-studio": {
     "cluster": "power-local-llm",
-    "urlSlug": "kea-voice-review",
-    "url": "/power-local-llm/kea-voice-review"
-  },
-  "local-transcriber": {
-    "cluster": "power-local-llm",
-    "urlSlug": "local-transcriber-review",
-    "url": "/power-local-llm/local-transcriber-review"
+    "urlSlug": "ia-locale-facile-studio-review",
+    "url": "/power-local-llm/ia-locale-facile-studio-review"
   }
 }
