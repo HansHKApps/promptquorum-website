@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: release [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) is from 18 December 2026 and the latest commit from 22 December 2026, so no stale-project warning applies.",
+          "Maintenance: release [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) is from 18 December 2026 and the latest commit from 22 December 2026.",
           "Memory is plain Markdown files on the phone.",
           "It can write small apps, run Python and act on reminders.",
           "Origin: a fork of the nanobot project, narrowed to Android."
@@ -365,7 +365,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "On-device chat, not an agent on your files"
           }
         ],
-        "note": "Facts from each app's directory entry."
       },
       "faq": {
         "id": "faq",
@@ -551,7 +550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) stammt vom 18. Dezember 2026, der letzte Commit vom 22. Dezember 2026; ein Veraltungshinweis entfällt.",
+          "Pflege: Version [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) stammt vom 18. Dezember 2026, der letzte Commit vom 22. Dezember 2026.",
           "Das Gedächtnis besteht aus Markdown-Dateien auf dem Telefon.",
           "Die App kann kleine Apps schreiben, Python ausführen und auf Erinnerungen reagieren.",
           "Herkunft: ein auf Android zugeschnittener Fork des Projekts nanobot."
@@ -773,7 +772,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Chat auf dem Gerät, kein Agent für Ihre Dateien"
           }
         ],
-        "note": "Angaben aus den jeweiligen Verzeichniseinträgen."
       },
       "faq": {
         "id": "faq",
@@ -959,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) es del 18 de diciembre de 2026 y el último commit del 22 de diciembre de 2026; no procede aviso de proyecto parado.",
+          "Mantenimiento: la versión [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) es del 18 de diciembre de 2026 y el último commit del 22 de diciembre de 2026.",
           "La memoria son archivos Markdown en el teléfono.",
           "Puede crear miniapps, ejecutar Python y actuar según recordatorios.",
           "Origen: un fork del proyecto nanobot centrado en Android."
@@ -1181,7 +1179,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia clave": "Chat en el dispositivo, no un agente de archivos"
           }
         ],
-        "note": "Datos de la ficha de cada app en el directorio."
       },
       "faq": {
         "id": "faq",
@@ -1367,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) date du 18 décembre 2026 et le dernier commit du 22 décembre 2026 ; aucun avertissement d’abandon.",
+          "Maintenance : la version [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) date du 18 décembre 2026 et le dernier commit du 22 décembre 2026.",
           "La mémoire est constituée de fichiers Markdown sur le téléphone.",
           "Il peut créer de petites applications, exécuter Python et agir sur rappel.",
           "Origine : un fork du projet nanobot recentré sur Android."
@@ -1589,7 +1586,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Chat local, pas un agent sur vos fichiers"
           }
         ],
-        "note": "Données issues des fiches de l’annuaire."
       },
       "faq": {
         "id": "faq",
@@ -1775,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：[v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)は2026年12月18日公開、最新コミットは2026年12月22日で、放置の警告は不要です。",
+          "保守状況：[v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)は2026年12月18日公開、最新コミットは2026年12月22日です。",
           "記憶は端末内のMarkdownファイルです。",
           "小さなアプリの作成、Python実行、リマインダーでの動作ができます。",
           "由来：nanobotをAndroid向けに絞ったフォークです。"
@@ -1997,7 +1993,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "端末内チャットでファイル操作型ではない"
           }
         ],
-        "note": "各アプリの掲載情報に基づきます。"
       },
       "faq": {
         "id": "faq",
@@ -2183,7 +2178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) é de 18 de dezembro de 2026 e o último commit de 22 de dezembro de 2026; não há aviso de projeto parado.",
+          "Manutenção: a versão [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) é de 18 de dezembro de 2026 e o último commit de 22 de dezembro de 2026.",
           "A memória são arquivos Markdown no celular.",
           "Ele cria pequenos apps, executa Python e age por lembretes.",
           "Origem: um fork do projeto nanobot voltado ao Android."
@@ -2405,7 +2400,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Chat no aparelho, não um agente de arquivos"
           }
         ],
-        "note": "Dados das fichas de cada app no diretório."
       },
       "faq": {
         "id": "faq",
@@ -2591,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: الإصدار [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) بتاريخ 18 ديسمبر 2026 وآخر commit بتاريخ 22 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: الإصدار [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) بتاريخ 18 ديسمبر 2026 وآخر commit بتاريخ 22 ديسمبر 2026.",
           "الذاكرة ملفات Markdown على الهاتف.",
           "يمكنه إنشاء تطبيقات صغيرة وتشغيل Python والعمل وفق التذكيرات.",
           "الأصل: تفرّع من مشروع nanobot مخصّص لنظام Android."
@@ -2813,7 +2807,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأساسي": "محادثة على الجهاز لا وكيل على ملفاتك"
           }
         ],
-        "note": "البيانات من صفحة كل تطبيق في الدليل."
       },
       "faq": {
         "id": "faq",
@@ -2999,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：[v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) 发布于 2026年12月18日，最新提交为 2026年12月22日，无需停更警告。",
+          "维护情况：[v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) 发布于 2026年12月18日，最新提交为 2026年12月22日。",
           "记忆以 Markdown 文件保存在手机上。",
           "可编写小应用、运行 Python、按提醒行动。",
           "来源：nanobot 项目面向 Android 的分支。"
@@ -3221,7 +3214,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "端侧聊天，并非操作文件的智能体"
           }
         ],
-        "note": "数据来自各应用的目录条目。"
       },
       "faq": {
         "id": "faq",
@@ -3407,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)은 2026년 12월 18일, 최신 커밋은 2026년 12월 22일이어서 방치 경고는 해당하지 않습니다.",
+          "유지 관리: [v3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)은 2026년 12월 18일, 최신 커밋은 2026년 12월 22일입니다.",
           "기억은 휴대전화의 Markdown 파일입니다.",
           "작은 앱 작성, Python 실행, 알림 기반 작업이 가능합니다.",
           "출처: nanobot 프로젝트를 Android에 맞춘 포크입니다."
@@ -3629,7 +3621,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "기기 내 채팅이며 파일 에이전트는 아님"
           }
         ],
-        "note": "각 앱의 디렉터리 정보입니다."
       },
       "faq": {
         "id": "faq",

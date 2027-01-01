@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap is a free, MIT-licensed proxy that loads local AI models on demand behind one OpenAI- and Anthropic-compatible address, so you keep your own model servers and switch between them by name.** Set a listen address and an API key before you share it on a network.",
+    "leadAnswerBlock": "**llama-swap is a free, MIT-licensed proxy that loads local AI models on demand behind one OpenAI- and Anthropic-compatible address, so you keep your own model servers and switch between them by name.** By default it asks for no API key and listens on every network interface, so set both before you use it on a shared network.",
     "quickAnswerTop": {
       "en": {
         "question": "What makes llama-swap worth using?",
@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap ist ein kostenloser Proxy unter MIT-Lizenz, der lokale KI-Modelle nach Bedarf hinter einer OpenAI- und Anthropic-kompatiblen Adresse lädt: Sie behalten Ihre Modellserver und wechseln per Name.** Stellen Sie Listen-Adresse und API-Key ein, bevor Sie ihn im Netz teilen.",
+    "leadAnswerBlock": "**llama-swap ist ein kostenloser Proxy unter MIT-Lizenz, der lokale KI-Modelle nach Bedarf hinter einer OpenAI- und Anthropic-kompatiblen Adresse lädt: Sie behalten Ihre Modellserver und wechseln per Name.** Standardmäßig verlangt er keinen API-Key und lauscht auf jeder Netzwerkschnittstelle; stellen Sie beides ein, bevor Sie ihn in einem gemeinsam genutzten Netz verwenden.",
     "quickAnswerTop": {
       "de": {
         "question": "Warum lohnt sich llama-swap?",
@@ -840,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap est un proxy gratuit sous licence MIT qui charge à la demande des modèles d’IA locale derrière une adresse compatible OpenAI et Anthropic : vous gardez vos serveurs de modèles et passez de l’un à l’autre par leur nom.** Réglez l’adresse d’écoute et une clé API avant de le partager sur un réseau.",
+    "leadAnswerBlock": "**llama-swap est un proxy gratuit sous licence MIT qui charge à la demande des modèles d’IA locale derrière une adresse compatible OpenAI et Anthropic : vous gardez vos serveurs de modèles et passez de l’un à l’autre par leur nom.** Par défaut, il ne demande pas de clé API et écoute sur toutes les interfaces réseau : réglez les deux avant de l’utiliser sur un réseau partagé.",
     "quickAnswerTop": {
       "fr": {
         "question": "Pourquoi utiliser llama-swap ?",
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap es un proxy gratuito con licencia MIT que carga modelos de IA local bajo demanda tras una dirección compatible con OpenAI y Anthropic: conservas tus servidores de modelos y cambias entre ellos por nombre.** Configura la dirección de escucha y una clave API antes de compartirlo en una red.",
+    "leadAnswerBlock": "**llama-swap es un proxy gratuito con licencia MIT que carga modelos de IA local bajo demanda tras una dirección compatible con OpenAI y Anthropic: conservas tus servidores de modelos y cambias entre ellos por nombre.** Por defecto no pide clave API y escucha en todas las interfaces de red: configura ambas cosas antes de usarlo en una red compartida.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Por qué merece la pena usar llama-swap?",
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O llama-swap é um proxy gratuito com licença MIT que carrega modelos de IA local sob demanda atrás de um endereço compatível com OpenAI e Anthropic: você mantém seus servidores de modelos e alterna entre eles pelo nome.** Defina o endereço de escuta e uma chave de API antes de compartilhar na rede.",
+    "leadAnswerBlock": "**O llama-swap é um proxy gratuito com licença MIT que carrega modelos de IA local sob demanda atrás de um endereço compatível com OpenAI e Anthropic: você mantém seus servidores de modelos e alterna entre eles pelo nome.** Por padrão, ele não exige chave de API e escuta em todas as interfaces de rede: configure os dois antes de usá-lo em uma rede compartilhada.",
     "quickAnswerTop": {
       "pt": {
         "question": "Por que vale a pena usar o llama-swap?",
@@ -1941,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swapは、OpenAI・Anthropic互換の一つのアドレスの裏でローカルAIのモデルを必要に応じて読み込む無料のMITライセンス製プロキシです。自分のモデルサーバーのまま、名前で切り替えられます。** ネットワークで共有する前に、待ち受けアドレスとAPIキーを設定してください。",
+    "leadAnswerBlock": "**llama-swapは、OpenAI・Anthropic互換の一つのアドレスの裏でローカルAIのモデルを必要に応じて読み込む無料のMITライセンス製プロキシです。自分のモデルサーバーのまま、名前で切り替えられます。**初期設定ではAPIキーを要求せず、すべてのネットワークインターフェースで待ち受けるため、共有ネットワークで使う前に両方を設定してください。",
     "quickAnswerTop": {
       "ja": {
         "question": "llama-swapを使う価値は何ですか？",
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap 是一款免费的 MIT 许可代理，在一个兼容 OpenAI 和 Anthropic 的地址后面按需加载本地 AI 模型，你保留自己的模型服务，按名称切换。** 在网络上共享前，请先设置监听地址和 API 密钥。",
+    "leadAnswerBlock": "**llama-swap 是一款免费的 MIT 许可代理，在一个兼容 OpenAI 和 Anthropic 的地址后面按需加载本地 AI 模型，你保留自己的模型服务，按名称切换。**默认情况下它不要求 API 密钥，并在所有网络接口上监听，因此在共享网络中使用前请先设置这两项。",
     "quickAnswerTop": {
       "zh": {
         "question": "llama-swap 值得使用的理由是什么？",
@@ -2675,7 +2675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap وكيل مجاني برخصة MIT يحمّل نماذج الذكاء الاصطناعي المحلي عند الطلب خلف عنوان متوافق مع OpenAI وAnthropic، فتحتفظ بخوادمك وتنتقل بينها بالاسم.** اضبط عنوان الاستماع ومفتاح API قبل مشاركته على الشبكة.",
+    "leadAnswerBlock": "**llama-swap وكيل مجاني برخصة MIT يحمّل نماذج الذكاء الاصطناعي المحلي عند الطلب خلف عنوان متوافق مع OpenAI وAnthropic، فتحتفظ بخوادمك وتنتقل بينها بالاسم.** افتراضيًا لا يطلب مفتاح API ويستمع على جميع واجهات الشبكة، لذا اضبط الأمرين قبل استخدامه على شبكة مشتركة.",
     "quickAnswerTop": {
       "ar": {
         "question": "ما الذي يجعل llama-swap جديرًا بالاستخدام؟",
@@ -3042,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**llama-swap은 OpenAI·Anthropic 호환 주소 하나 뒤에서 로컬 AI 모델을 필요할 때 불러오는 무료 MIT 라이선스 프록시입니다. 쓰던 모델 서버를 그대로 두고 이름으로 전환합니다.** 네트워크에 공유하기 전에 대기 주소와 API 키를 설정하십시오.",
+    "leadAnswerBlock": "**llama-swap은 OpenAI·Anthropic 호환 주소 하나 뒤에서 로컬 AI 모델을 필요할 때 불러오는 무료 MIT 라이선스 프록시입니다. 쓰던 모델 서버를 그대로 두고 이름으로 전환합니다.** 기본 설정에서는 API 키를 요구하지 않고 모든 네트워크 인터페이스에서 수신하므로, 공유 네트워크에서 쓰기 전에 두 가지를 설정하십시오.",
     "quickAnswerTop": {
       "ko": {
         "question": "llama-swap을 써 볼 만한 이유는 무엇인가요?",

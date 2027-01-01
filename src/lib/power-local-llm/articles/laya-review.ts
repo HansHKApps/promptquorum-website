@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Laya encaja con profesionales que quieren un único flujo de escritorio para las notificaciones de trabajo, con respuestas y acciones preparadas por la IA para aprobar, y que valoran poder usar modelos locales mediante Ollama o LM Studio.",
-          "Las reservas: necesita acceso a sus cuentas de trabajo, según su política de privacidad los componentes incluidos pueden enviar telemetría anónima y los datos van a los modelos en la nube que configure, PromptQuorum no encontró empresa ni país, el proyecto es joven."
+          "Las reservas: necesita acceso a sus cuentas de trabajo, según su política de privacidad, los componentes incluidos pueden enviar telemetría anónima y los datos van a los modelos en la nube que configure, PromptQuorum no encontró empresa ni país, el proyecto es joven."
         ]
       },
       "sources": {
@@ -1509,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Laya convient aux professionnels qui veulent un seul flux de bureau pour leurs notifications de travail, avec des réponses et des actions préparées par l’IA à valider, et qui apprécient de pouvoir utiliser des modèles locaux via Ollama ou LM Studio.",
-          "Les réserves : elle a besoin d’accéder à vos comptes de travail, selon sa politique de confidentialité des composants intégrés peuvent envoyer une télémétrie anonyme et des données partent vers les modèles cloud que vous configurez, PromptQuorum n’a trouvé ni société ni pays, le projet est jeune."
+          "Les réserves : elle a besoin d’accéder à vos comptes de travail, selon sa politique de confidentialité, des composants intégrés peuvent envoyer une télémétrie anonyme et des données partent vers les modèles cloud que vous configurez, PromptQuorum n’a trouvé ni société ni pays, le projet est jeune."
         ]
       },
       "sources": {
@@ -2649,7 +2649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Laya combina com profissionais que querem um único fluxo de desktop para as notificações de trabalho, com respostas e ações preparadas pela IA para aprovação, e que valorizam poder usar modelos locais via Ollama ou LM Studio.",
-          "As ressalvas: ele precisa de acesso às suas contas de trabalho, segundo a política de privacidade componentes incluídos podem enviar telemetria anônima e dados vão para os modelos na nuvem que você configurar, a PromptQuorum não encontrou empresa nem país, o projeto é novo."
+          "As ressalvas: ele precisa de acesso às suas contas de trabalho, segundo a política de privacidade, componentes incluídos podem enviar telemetria anônima e dados vão para os modelos na nuvem que você configurar, a PromptQuorum não encontrou empresa nem país, o projeto é novo."
         ]
       },
       "sources": {

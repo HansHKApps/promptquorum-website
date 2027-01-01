@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Free and open source under the MIT licence; install with Homebrew.",
           "One built-in model of about 3 billion parameters with a context window of 4096 tokens on macOS 26.",
-          "Latest release read: 1.20.0 on 24 November 2026; latest repository update on 28 December 2026."
+          "Latest release: 1.20.0 on 24 November 2026; latest repository update on 28 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Needs: Apple silicon Mac, macOS 26 (Tahoe) or later and Apple Intelligence enabled.",
           "Model: one built-in model of about 3 billion parameters; context window of 4096 tokens on macOS 26 (input and output together).",
           "Modes: command-line tool, interactive chat, and an OpenAI-compatible server on localhost; MCP tools are supported.",
-          "Latest release read: 1.20.0 on 24 November 2026; latest repository update on 28 December 2026."
+          "Latest release: 1.20.0 on 24 November 2026; latest repository update on 28 December 2026."
         ],
         "callouts": [
           {
@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Get apfel",
         "content": [
-          "**Install apfel with Homebrew, or build it from source with Swift 6.3 and the macOS 27 SDK.** The project site, the GitHub repository and the Homebrew formula are the primary sources used for this review."
+          "**Install apfel with Homebrew, or build it from source with Swift 6.3 and the macOS 27 SDK.**"
         ],
         "columns": [
           "Item",
@@ -435,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Kostenlos und quelloffen unter der MIT-Lizenz; Installation mit Homebrew.",
           "Ein eingebautes Modell mit rund 3 Milliarden Parametern und einem Kontextfenster von 4096 Token unter macOS 26.",
-          "Gelesene aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 28. Dezember 2026."
+          "Aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 28. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voraussetzung: Mac mit Apple Silicon, macOS 26 (Tahoe) oder neuer und aktivierte Apple Intelligence.",
           "Modell: ein eingebautes Modell mit rund 3 Milliarden Parametern; Kontextfenster von 4096 Token unter macOS 26 (Ein- und Ausgabe zusammen).",
           "Modi: Kommandozeilenwerkzeug, interaktiver Chat und ein OpenAI-kompatibler Server auf localhost; MCP-Werkzeuge werden unterstützt.",
-          "Gelesene aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 28. Dezember 2026."
+          "Aktuelle Version: 1.20.0 vom 24. November 2026; letzte Repository-Aktualisierung am 28. Dezember 2026."
         ],
         "callouts": [
           {
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "apfel bekommen",
         "content": [
-          "**Installieren Sie apfel mit Homebrew oder bauen Sie es aus dem Quellcode mit Swift 6.3 und dem macOS-27-SDK.** Die Projektseite, das GitHub-Repository und die Homebrew-Formel sind die Primärquellen dieser Rezension."
+          "**Installieren Sie apfel mit Homebrew oder bauen Sie es aus dem Quellcode mit Swift 6.3 und dem macOS-27-SDK.**"
         ],
         "columns": [
           "Angebot",
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratis y de código abierto con licencia MIT; se instala con Homebrew.",
           "Un modelo integrado de unos 3.000 millones de parámetros con una ventana de contexto de 4096 tokens en macOS 26.",
-          "Última versión leída: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 28 de diciembre de 2026."
+          "Última versión: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 28 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Requisitos: Mac con Apple silicon, macOS 26 (Tahoe) o posterior y Apple Intelligence activada.",
           "Modelo: un modelo integrado de unos 3.000 millones de parámetros; ventana de contexto de 4096 tokens en macOS 26 (entrada y salida juntas).",
           "Modos: herramienta de línea de comandos, chat interactivo y un servidor compatible con OpenAI en localhost; admite herramientas MCP.",
-          "Última versión leída: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 28 de diciembre de 2026."
+          "Última versión: 1.20.0 del 24 de noviembre de 2026; última actualización del repositorio el 28 de diciembre de 2026."
         ],
         "callouts": [
           {
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Conseguir apfel",
         "content": [
-          "**Instala apfel con Homebrew, o compílalo desde el código fuente con Swift 6.3 y el SDK de macOS 27.** El sitio del proyecto, el repositorio de GitHub y la fórmula de Homebrew son las fuentes primarias de esta reseña."
+          "**Instala apfel con Homebrew, o compílalo desde el código fuente con Swift 6.3 y el SDK de macOS 27.**"
         ],
         "columns": [
           "Elemento",
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratuit et open source sous licence MIT ; installation avec Homebrew.",
           "Un modèle intégré d’environ 3 milliards de paramètres, avec une fenêtre de contexte de 4096 jetons sous macOS 26.",
-          "Dernière version lue : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 28 décembre 2026."
+          "Dernière version : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 28 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Prérequis : Mac à puce Apple, macOS 26 (Tahoe) ou ultérieur et Apple Intelligence activée.",
           "Modèle : un modèle intégré d’environ 3 milliards de paramètres ; fenêtre de contexte de 4096 jetons sous macOS 26 (entrée et sortie ensemble).",
           "Modes : outil de ligne de commande, chat interactif et serveur compatible OpenAI sur localhost ; les outils MCP sont pris en charge.",
-          "Dernière version lue : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 28 décembre 2026."
+          "Dernière version : 1.20.0 du 24 novembre 2026 ; dernière mise à jour du dépôt le 28 décembre 2026."
         ],
         "callouts": [
           {
@@ -1307,7 +1307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Obtenir apfel",
         "content": [
-          "**Installez apfel avec Homebrew, ou compilez-le depuis les sources avec Swift 6.3 et le SDK macOS 27.** Le site du projet, le dépôt GitHub et la formule Homebrew sont les sources primaires de cet article."
+          "**Installez apfel avec Homebrew, ou compilez-le depuis les sources avec Swift 6.3 et le SDK macOS 27.**"
         ],
         "columns": [
           "Élément",
@@ -1593,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MITライセンスの無料オープンソース。Homebrewでインストールします。",
           "約30億パラメータの内蔵モデルが1つで、macOS 26ではコンテキストウィンドウは4096トークンです。",
-          "確認した最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月28日です。"
+          "最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月28日です。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "必要なもの：Apple siliconのMac、macOS 26（Tahoe）以降、有効化したApple Intelligence。",
           "モデル：約30億パラメータの内蔵モデルが1つ。macOS 26ではコンテキストウィンドウは4096トークン（入力と出力の合計）です。",
           "モード：コマンドラインツール、対話チャット、localhost上のOpenAI互換サーバー。MCPツールにも対応します。",
-          "確認した最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月28日です。"
+          "最新リリース：1.20.0（2026年11月24日公開）。リポジトリの最終更新は2026年12月28日です。"
         ],
         "callouts": [
           {
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "apfelを入手する",
         "content": [
-          "**apfelはHomebrewでインストールするか、Swift 6.3とmacOS 27 SDKでソースからビルドします。**本レビューの一次情報は、プロジェクトのサイト、GitHubリポジトリ、Homebrewの定義です。"
+          "**apfelはHomebrewでインストールするか、Swift 6.3とmacOS 27 SDKでソースからビルドします。**"
         ],
         "columns": [
           "項目",
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "免费开源，MIT 许可；用 Homebrew 安装。",
           "内置一个约 30 亿参数的模型，在 macOS 26 上上下文窗口为 4096 个 token。",
-          "已读取的最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月28日。"
+          "最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月28日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2066,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "要求：Apple silicon 的 Mac、macOS 26（Tahoe）或更高版本，并开启 Apple Intelligence。",
           "模型：内置一个约 30 亿参数的模型；macOS 26 上上下文窗口为 4096 个 token（输入与输出合计）。",
           "模式：命令行工具、交互式聊天，以及 localhost 上兼容 OpenAI 的服务器；支持 MCP 工具。",
-          "已读取的最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月28日。"
+          "最新版本：1.20.0，发布于 2026年11月24日；仓库最近一次更新为 2026年12月28日。"
         ],
         "callouts": [
           {
@@ -2079,7 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "获取 apfel",
         "content": [
-          "**用 Homebrew 安装 apfel，或使用 Swift 6.3 和 macOS 27 SDK 从源码构建。**项目网站、GitHub 仓库和 Homebrew 配方是本评测的一手来源。"
+          "**用 Homebrew 安装 apfel，或使用 Swift 6.3 和 macOS 27 SDK 从源码构建。**"
         ],
         "columns": [
           "项目",
@@ -2365,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Grátis e de código aberto com licença MIT; instala-se com o Homebrew.",
           "Um modelo integrado de cerca de 3 bilhões de parâmetros, com janela de contexto de 4096 tokens no macOS 26.",
-          "Última versão lida: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 28 de dezembro de 2026."
+          "Última versão: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 28 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Requisitos: Mac com Apple silicon, macOS 26 (Tahoe) ou posterior e Apple Intelligence ativada.",
           "Modelo: um modelo integrado de cerca de 3 bilhões de parâmetros; janela de contexto de 4096 tokens no macOS 26 (entrada e saída juntas).",
           "Modos: ferramenta de linha de comando, chat interativo e servidor compatível com a OpenAI em localhost; ferramentas MCP são compatíveis.",
-          "Última versão lida: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 28 de dezembro de 2026."
+          "Última versão: 1.20.0, de 24 de novembro de 2026; última atualização do repositório em 28 de dezembro de 2026."
         ],
         "callouts": [
           {
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Baixar o apfel",
         "content": [
-          "**Instale o apfel com o Homebrew, ou compile-o a partir do código-fonte com o Swift 6.3 e o SDK do macOS 27.** O site do projeto, o repositório no GitHub e a fórmula do Homebrew são as fontes primárias desta análise."
+          "**Instale o apfel com o Homebrew, ou compile-o a partir do código-fonte com o Swift 6.3 e o SDK do macOS 27.**"
         ],
         "columns": [
           "Item",
@@ -2751,7 +2751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مجاني ومفتوح المصدر بترخيص MIT؛ يُثبَّت عبر Homebrew.",
           "نموذج مضمّن واحد بنحو 3 مليارات معامل ونافذة سياق من 4096 رمزًا على macOS 26.",
-          "آخر إصدار قُرئ: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 28 ديسمبر 2026."
+          "آخر إصدار: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 28 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "المتطلبات: Mac بمعالج Apple silicon وmacOS 26 (Tahoe) أو أحدث مع تفعيل Apple Intelligence.",
           "النموذج: نموذج مضمّن واحد بنحو 3 مليارات معامل؛ نافذة سياق من 4096 رمزًا على macOS 26 (للإدخال والإخراج معًا).",
           "الأوضاع: أداة سطر أوامر ودردشة تفاعلية وخادم متوافق مع OpenAI على localhost؛ وأدوات MCP مدعومة.",
-          "آخر إصدار قُرئ: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 28 ديسمبر 2026."
+          "آخر إصدار: 1.20.0 بتاريخ 24 نوفمبر 2026؛ وآخر تحديث للمستودع في 28 ديسمبر 2026."
         ],
         "callouts": [
           {
@@ -2851,7 +2851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "الحصول على apfel",
         "content": [
-          "**ثبّت apfel عبر Homebrew، أو ابنِه من الشيفرة المصدرية باستخدام Swift 6.3 وحزمة تطوير macOS 27.** موقع المشروع ومستودع GitHub وصيغة Homebrew هي المصادر الأولية لهذه المراجعة."
+          "**ثبّت apfel عبر Homebrew، أو ابنِه من الشيفرة المصدرية باستخدام Swift 6.3 وحزمة تطوير macOS 27.**"
         ],
         "columns": [
           "البند",
@@ -3137,7 +3137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "MIT 라이선스의 무료 오픈소스이며 Homebrew로 설치합니다.",
           "약 30억 매개변수의 내장 모델 하나가 있고, macOS 26에서 컨텍스트 윈도우는 4096토큰입니다.",
-          "확인한 최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 28일입니다."
+          "최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 28일입니다."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "필요한 것: Apple silicon Mac, macOS 26(Tahoe) 이상, 켜 둔 Apple Intelligence.",
           "모델: 약 30억 매개변수의 내장 모델 하나. macOS 26에서 컨텍스트 윈도우는 4096토큰(입력과 출력 합계)입니다.",
           "모드: 명령줄 도구, 대화형 채팅, localhost의 OpenAI 호환 서버. MCP 도구도 지원합니다.",
-          "확인한 최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 28일입니다."
+          "최신 릴리스: 1.20.0(2026년 11월 24일), 저장소 마지막 업데이트는 2026년 12월 28일입니다."
         ],
         "callouts": [
           {
@@ -3237,7 +3237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "apfel 받기",
         "content": [
-          "**apfel은 Homebrew로 설치하거나 Swift 6.3과 macOS 27 SDK로 소스에서 빌드합니다.** 프로젝트 사이트, GitHub 저장소, Homebrew 정의가 이 리뷰의 1차 출처입니다."
+          "**apfel은 Homebrew로 설치하거나 Swift 6.3과 macOS 27 SDK로 소스에서 빌드합니다.**"
         ],
         "columns": [
           "항목",

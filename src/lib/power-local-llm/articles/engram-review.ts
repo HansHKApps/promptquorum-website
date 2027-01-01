@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 3.10.0 was released on 31 December 2026 and the main branch had commits on 1 January 2027, so no stale-project warning applies.",
+          "Maintenance: version 3.10.0 was released on 31 December 2026 and the main branch had commits on 1 January 2027.",
           "Agents: setup commands for Claude Code, Codex, OpenCode, Gemini CLI, Cursor and others.",
           "Sharing is optional: Git Sync files or a self-hosted Engram Cloud.",
           "Install from the Gentleman-Programming/engram repository; other products share the Engram name."
@@ -577,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 3.10.0 erschien am 31. Dezember 2026, im Hauptzweig gab es am 1. Januar 2027 Commits; keine Warnung wegen Stillstands.",
+          "Pflege: Version 3.10.0 erschien am 31. Dezember 2026, im Hauptzweig gab es am 1. Januar 2027 Commits.",
           "Agenten: Einrichtungsbefehle für Claude Code, Codex, OpenCode, Gemini CLI, Cursor und weitere.",
           "Teilen ist optional: Git-Sync-Dateien oder eine selbst gehostete Engram Cloud.",
           "Installieren Sie aus dem Repository Gentleman-Programming/engram; auch andere Produkte heißen Engram."
@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Suivi : la version 3.10.0 date du 31 décembre 2026 et la branche principale recevait des commits le 1er janvier 2027 ; aucun avertissement d'abandon.",
+          "Suivi : la version 3.10.0 date du 31 décembre 2026 et la branche principale recevait des commits le 1er janvier 2027.",
           "Agents : commandes d'installation pour Claude Code, Codex, OpenCode, Gemini CLI, Cursor et d'autres.",
           "Partage facultatif : fichiers Git Sync ou Engram Cloud auto-hébergé.",
           "Installez depuis le dépôt Gentleman-Programming/engram ; d’autres produits portent aussi le nom Engram."
@@ -1279,7 +1279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 3.10.0 es del 31 de diciembre de 2026 y la rama principal tenía cambios el 1 de enero de 2027, sin aviso de abandono.",
+          "Mantenimiento: la versión 3.10.0 es del 31 de diciembre de 2026 y la rama principal tenía cambios el 1 de enero de 2027.",
           "Agentes: comandos de instalación para Claude Code, Codex, OpenCode, Gemini CLI, Cursor y otros.",
           "Compartir es opcional: archivos de Git Sync o un Engram Cloud autoalojado.",
           "Instala desde el repositorio Gentleman-Programming/engram; otros productos comparten el nombre Engram."
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 3.10.0 é de 31 de dezembro de 2026 e o ramo principal recebia commits em 25 de dezembro de 2026, sem aviso de abandono.",
+          "Manutenção: a versão 3.10.0 é de 31 de dezembro de 2026 e o ramo principal recebia commits em 1º de janeiro de 2027.",
           "Agentes: comandos de configuração para Claude Code, Codex, OpenCode, Gemini CLI, Cursor e outros.",
           "Compartilhar é opcional: arquivos do Git Sync ou um Engram Cloud auto-hospedado.",
           "Instale a partir do repositório Gentleman-Programming/engram; outros produtos também se chamam Engram."
@@ -1981,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：3.10.0は2026年12月31日公開で、2027年1月1日にもコミットがあり、更新停止の警告はありません。",
+          "保守状況：3.10.0は2026年12月31日公開で、2027年1月1日にもコミットがあり。",
           "対応：Claude Code、Codex、OpenCode、Gemini CLI、Cursorなどの設定コマンドがあります。",
           "共有は任意で、Git SyncのファイルかセルフホストのEngram Cloudを使います。",
           "Gentleman-Programming/engramリポジトリから導入してください。Engramという名前の製品はほかにもあります。"
@@ -2332,7 +2332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：3.10.0 发布于 2026年12月31日，主分支在 2027年1月1日仍有提交，因此无需停更提醒。",
+          "维护情况：3.10.0 发布于 2026年12月31日，主分支在 2027年1月1日仍有提交。",
           "支持智能体：提供 Claude Code、Codex、OpenCode、Gemini CLI、Cursor 等的配置命令。",
           "共享为可选项：Git Sync 文件或自托管的 Engram Cloud。",
           "请从 Gentleman-Programming/engram 仓库安装；还有其他产品也叫 Engram。"
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 3.10.0 في 31 ديسمبر 2026 وكان الفرع الرئيسي يتلقى تعديلات في 1 يناير 2027، فلا ينطبق تحذير التوقف.",
+          "الصيانة: صدر الإصدار 3.10.0 في 31 ديسمبر 2026 وكان الفرع الرئيسي يتلقى تعديلات في 1 يناير 2027.",
           "الوكلاء: أوامر إعداد لـ Claude Code وCodex وOpenCode وGemini CLI وCursor وغيرها.",
           "المشاركة اختيارية: ملفات Git Sync أو Engram Cloud مستضاف ذاتيًا.",
           "ثبّت من مستودع Gentleman-Programming/engram؛ فهناك منتجات أخرى تحمل اسم Engram."
@@ -3034,7 +3034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 3.10.0은 2026년 12월 31일에 출시되었고 2027년 1월 1일에도 커밋이 있어 중단 경고는 없습니다.",
+          "유지 관리: 3.10.0은 2026년 12월 31일에 출시되었고 2027년 1월 1일에도 커밋이 있었습니다.",
           "지원 에이전트: Claude Code, Codex, OpenCode, Gemini CLI, Cursor 등의 설정 명령 제공.",
           "공유는 선택 사항: Git Sync 파일 또는 자체 호스팅 Engram Cloud.",
           "Gentleman-Programming/engram 저장소에서 설치하세요. Engram이라는 이름의 제품은 또 있습니다."

@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server is MIT-licensed; Desktop is proprietary and free for personal use and education.",
           "MCP is described as experimental in the documentation and is off by default.",
-          "Latest GitHub release read: 3.0.1, published on 26 November 2026."
+          "Latest GitHub release: 3.0.1, published on 26 November 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Notes are Markdown files in a folder; the Server runs from Docker or a single binary, Desktop installs on macOS, Windows and Linux.",
           "Semantic search is optional, off by default and, per the documentation, runs locally with a downloaded embedding model of about 220 MB.",
           "MCP server: experimental and off by default, so you decide whether an assistant can read your pages.",
-          "Latest GitHub release read: 3.0.1, published on 26 November 2026; the download page lists Desktop 3.0.2."
+          "Latest GitHub release: 3.0.1, published on 26 November 2026; the download page lists Desktop 3.0.2."
         ],
         "callouts": [
           {
@@ -436,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server steht unter der MIT-Lizenz; Desktop ist proprietär und für den privaten Gebrauch und die Ausbildung kostenlos.",
           "MCP wird in der Dokumentation als experimentell beschrieben und ist standardmäßig aus.",
-          "Zuletzt gelesenes GitHub-Release: 3.0.1 vom 26. November 2026."
+          "Neuestes GitHub-Release: 3.0.1 vom 26. November 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Notizen sind Markdown-Dateien in einem Ordner; der Server läuft mit Docker oder als einzelne Binärdatei, Desktop wird unter macOS, Windows und Linux installiert.",
           "Die semantische Suche ist optional, standardmäßig aus und läuft laut Dokumentation lokal mit einem heruntergeladenen Embedding-Modell von etwa 220 MB.",
           "MCP-Server: experimentell und standardmäßig aus; Sie entscheiden also, ob ein Assistent Ihre Seiten lesen darf.",
-          "Zuletzt gelesenes GitHub-Release: 3.0.1 vom 26. November 2026; die Download-Seite nennt Desktop 3.0.2."
+          "Neuestes GitHub-Release: 3.0.1 vom 26. November 2026; die Download-Seite nennt Desktop 3.0.2."
         ],
         "callouts": [
           {
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server tiene licencia MIT; Desktop es propietario y gratuito para uso personal y educativo.",
           "La documentación describe MCP como experimental y viene desactivado por defecto.",
-          "Última versión de GitHub leída: 3.0.1, publicada el 26 de noviembre de 2026."
+          "Última versión de GitHub: 3.0.1, publicada el 26 de noviembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las notas son archivos Markdown en una carpeta; el servidor se ejecuta con Docker o como un único binario y Desktop se instala en macOS, Windows y Linux.",
           "La búsqueda semántica es opcional, está desactivada por defecto y, según la documentación, se ejecuta en local con un modelo de embeddings descargado de unos 220 MB.",
           "Servidor MCP: experimental y desactivado de serie, así que tú decides si un asistente puede leer tus páginas.",
-          "Última versión de GitHub leída: 3.0.1, publicada el 26 de noviembre de 2026; la página de descarga indica Desktop 3.0.2."
+          "Última versión de GitHub: 3.0.1, publicada el 26 de noviembre de 2026; la página de descarga indica Desktop 3.0.2."
         ],
         "callouts": [
           {
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server est sous licence MIT ; Desktop est propriétaire et gratuit pour un usage personnel et éducatif.",
           "La documentation décrit MCP comme expérimental ; il est désactivé par défaut.",
-          "Dernière version GitHub lue : 3.0.1, publiée le 26 novembre 2026."
+          "Dernière version GitHub : 3.0.1, publiée le 26 novembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les notes sont des fichiers Markdown dans un dossier ; le serveur tourne avec Docker ou en binaire unique, Desktop s’installe sur macOS, Windows et Linux.",
           "La recherche sémantique est optionnelle, désactivée par défaut et, selon la documentation, s’exécute en local avec un modèle d’embeddings téléchargé d’environ 220 Mo.",
           "Serveur MCP : expérimental et désactivé par défaut ; c’est vous qui décidez si un assistant peut lire vos pages.",
-          "Dernière version GitHub lue : 3.0.1, publiée le 26 novembre 2026 ; la page de téléchargement indique Desktop 3.0.2."
+          "Dernière version GitHub : 3.0.1, publiée le 26 novembre 2026 ; la page de téléchargement indique Desktop 3.0.2."
         ],
         "callouts": [
           {
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet ServerはMIT。Desktopはプロプライエタリで、個人利用と教育利用は無料。",
           "MCPはドキュメントで実験的とされ、初期状態ではオフ。",
-          "確認したGitHubの最新リリース：2026年11月26日公開の3.0.1。"
+          "GitHubの最新リリース：2026年11月26日公開の3.0.1。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server 为 MIT 许可；Desktop 为专有软件，个人和教育使用免费。",
           "文档将 MCP 描述为实验性功能，默认关闭。",
-          "已查看的 GitHub 最新发行版：2026 年 11 月 26 日发布的 3.0.1。"
+          "GitHub 最新发行版：2026 年 11 月 26 日发布的 3.0.1。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2371,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "O SilverBullet Server tem licença MIT; o Desktop é proprietário e grátis para uso pessoal e educacional.",
           "A documentação descreve o MCP como experimental, e ele vem desativado.",
-          "Última versão do GitHub lida: 3.0.1, publicada em 26 de novembro de 2026."
+          "Última versão do GitHub: 3.0.1, publicada em 26 de novembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2458,7 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As notas são arquivos Markdown em uma pasta; o servidor roda com Docker ou como um único binário, e o Desktop instala em macOS, Windows e Linux.",
           "A busca semântica é opcional, vem desativada e, segundo a documentação, roda localmente com um modelo de embeddings baixado de cerca de 220 MB.",
           "Servidor MCP: experimental e desativado por padrão, então você decide se um assistente pode ler suas páginas.",
-          "Última versão do GitHub lida: 3.0.1, publicada em 26 de novembro de 2026; a página de download lista o Desktop 3.0.2."
+          "Última versão do GitHub: 3.0.1, publicada em 26 de novembro de 2026; a página de download lista o Desktop 3.0.2."
         ],
         "callouts": [
           {
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server برخصة MIT؛ أما Desktop فبرنامج مملوك ومجاني للاستخدام الشخصي والتعليمي.",
           "تصف الوثائق MCP بأنه تجريبي وهو معطّل افتراضيًا.",
-          "آخر إصدار على GitHub قُرئ: 3.0.1 المنشور في 26 نوفمبر 2026."
+          "آخر إصدار على GitHub: 3.0.1 المنشور في 26 نوفمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2845,7 +2845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الملاحظات ملفات Markdown في مجلد؛ ويعمل الخادم بواسطة Docker أو كملف تنفيذي واحد، ويُثبَّت Desktop على macOS وWindows وLinux.",
           "البحث الدلالي اختياري ومعطّل افتراضيًا، ويعمل محليًا بحسب الوثائق بنموذج تضمين محمَّل بحجم نحو 220 ميغابايت.",
           "خادم MCP: تجريبي ومعطَّل افتراضيًا، فأنت من يقرر هل يقرأ المساعد صفحاتك.",
-          "آخر إصدار على GitHub قُرئ هو 3.0.1 المنشور في 26 نوفمبر 2026؛ وتذكر صفحة التنزيل Desktop 3.0.2."
+          "آخر إصدار على GitHub هو 3.0.1 المنشور في 26 نوفمبر 2026؛ وتذكر صفحة التنزيل Desktop 3.0.2."
         ],
         "callouts": [
           {
@@ -3145,7 +3145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "SilverBullet Server는 MIT 라이선스이고, Desktop은 독점 소프트웨어이며 개인용과 교육용은 무료입니다.",
           "문서는 MCP를 실험적 기능으로 설명하며 기본값은 꺼짐입니다.",
-          "확인한 GitHub 최신 릴리스: 2026년 11월 26일 공개된 3.0.1."
+          "GitHub 최신 릴리스: 2026년 11월 26일 공개된 3.0.1."
         ],
         "updatedDate": "2026-12-22"
       }

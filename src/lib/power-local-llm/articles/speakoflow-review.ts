@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Free and MIT-licensed, according to the repository.",
           "Windows, macOS (Apple silicon and Intel) and Linux.",
-          "Latest release read: 2.2.0, published on 21 October 2026."
+          "Latest release: 2.2.0, published on 21 October 2026."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Kostenlos und unter MIT-Lizenz, laut Repository.",
           "Windows, macOS (Apple Silicon und Intel) und Linux.",
-          "Gelesene aktuelle Version: 2.2.0, veröffentlicht am 21. Oktober 2026."
+          "Aktuelle Version: 2.2.0, veröffentlicht am 21. Oktober 2026."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -902,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratis y con licencia MIT, según el repositorio.",
           "Windows, macOS (Apple silicon e Intel) y Linux.",
-          "Última versión leída: 2.2.0, publicada el 21 de octubre de 2026."
+          "Última versión: 2.2.0, publicada el 21 de octubre de 2026."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Gratuit et sous licence MIT, selon le dépôt.",
           "Windows, macOS (Apple silicon et Intel) et Linux.",
-          "Dernière version lue : 2.2.0, publiée le 21 octobre 2026."
+          "Dernière version : 2.2.0, publiée le 21 octobre 2026."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "リポジトリによれば、無料でMITライセンス。",
           "Windows、macOS（Apple siliconとIntel）、Linux。",
-          "確認した最新リリース：2.2.0、2026年10月21日公開。"
+          "最新リリース：2.2.0、2026年10月21日公開。"
         ],
         "updatedDate": "2026-12-24"
       }
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "据代码仓库，免费并采用 MIT 许可。",
           "Windows、macOS（Apple 芯片和 Intel）及 Linux。",
-          "已读取的最新版本：2.2.0，发布于 2026年10月21日。"
+          "最新版本：2.2.0，发布于 2026年10月21日。"
         ],
         "updatedDate": "2026-12-24"
       }
@@ -2606,7 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Grátis e com licença MIT, segundo o repositório.",
           "Windows, macOS (Apple silicon e Intel) e Linux.",
-          "Última versão lida: 2.2.0, publicada em 21 de outubro de 2026."
+          "Última versão: 2.2.0, publicada em 21 de outubro de 2026."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -3032,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "مجاني وبترخيص MIT بحسب المستودع.",
           "ويندوز وmacOS (Apple silicon وIntel) ولينكس.",
-          "آخر إصدار اطلعنا عليه: 2.2.0، نُشر في 21 أكتوبر 2026."
+          "آخر إصدار: 2.2.0، نُشر في 21 أكتوبر 2026."
         ],
         "updatedDate": "2026-12-24"
       }
@@ -3458,7 +3458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "저장소에 따르면 무료이며 MIT 라이선스입니다.",
           "Windows, macOS(Apple silicon과 Intel), Linux.",
-          "확인한 최신 버전: 2.2.0, 2026년 10월 21일 공개."
+          "최신 버전: 2.2.0, 2026년 10월 21일 공개."
         ],
         "updatedDate": "2026-12-24"
       }

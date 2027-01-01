@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 1.72.3 was released on 31 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 1.72.3 was released on 31 December 2026.",
           "Licence and browsers: GPL-3.0; Chrome, Edge and Firefox.",
           "Local option: Ollama or an OpenAI-compatible server such as LM Studio.",
           "Price: free plan, plus Pro and Ultra subscriptions."
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 1.72.3 erschien am 31. Dezember 2026, ein Veraltungshinweis entfällt daher.",
+          "Pflege: Version 1.72.3 erschien am 31. Dezember 2026.",
           "Lizenz und Browser: GPL-3.0; Chrome, Edge und Firefox.",
           "Lokale Option: Ollama oder ein OpenAI-kompatibler Server wie LM Studio.",
           "Preis: kostenloser Tarif sowie Pro- und Ultra-Abo."
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 1.72.3 est sortie le 31 décembre 2026, aucun avertissement d’abandon ne s’applique.",
+          "Maintenance : la version 1.72.3 est sortie le 31 décembre 2026.",
           "Licence et navigateurs : GPL-3.0 ; Chrome, Edge et Firefox.",
           "Option locale : Ollama ou un serveur compatible OpenAI comme LM Studio.",
           "Prix : formule gratuite, plus abonnements Pro et Ultra."
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.72.3 se publicó el 31 de diciembre de 2026, así que no hay aviso de proyecto abandonado.",
+          "Mantenimiento: la versión 1.72.3 se publicó el 31 de diciembre de 2026.",
           "Licencia y navegadores: GPL-3.0; Chrome, Edge y Firefox.",
           "Opción local: Ollama o un servidor compatible con OpenAI como LM Studio.",
           "Precio: plan gratuito y suscripciones Pro y Ultra."
@@ -1656,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 1.72.3 saiu em 31 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 1.72.3 saiu em 31 de dezembro de 2026.",
           "Licença e navegadores: GPL-3.0; Chrome, Edge e Firefox.",
           "Opção local: Ollama ou servidor compatível com OpenAI como o LM Studio.",
           "Preço: plano gratuito e assinaturas Pro e Ultra."
@@ -2018,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：バージョン1.72.3は2026年12月31日に公開され、開発停滞の警告は不要です。",
+          "保守状況：バージョン1.72.3は2026年12月31日に公開され。",
           "ライセンスと対応ブラウザー：GPL-3.0、Chrome・Edge・Firefox。",
           "ローカルの選択肢：Ollama、またはLM StudioなどのOpenAI互換サーバー。",
           "料金：無料プランと、ProとUltraの定期購読。"
@@ -2380,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护状况：1.72.3 版本发布于 2026 年 12 月 31 日，因此不适用停更警告。",
+          "维护状况：1.72.3 版本发布于 2026 年 12 月 31 日。",
           "许可与浏览器：GPL-3.0；Chrome、Edge 和 Firefox。",
           "本地选项：Ollama，或 LM Studio 等 OpenAI 兼容服务器。",
           "价格：免费方案，另有 Pro 和 Ultra 订阅。"
@@ -2742,7 +2742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 1.72.3 في 31 ديسمبر 2026، لذلك لا ينطبق تحذير توقف المشروع.",
+          "الصيانة: صدر الإصدار 1.72.3 في 31 ديسمبر 2026.",
           "الترخيص والمتصفحات: GPL-3.0؛ Chrome وEdge وFirefox.",
           "الخيار المحلي: Ollama أو خادم متوافق مع OpenAI مثل LM Studio.",
           "السعر: خطة مجانية واشتراكا Pro وUltra."
@@ -3104,7 +3104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 버전 1.72.3이 2026년 12월 31일에 공개되어 업데이트 중단 경고 대상이 아닙니다.",
+          "유지 관리: 버전 1.72.3이 2026년 12월 31일에 공개되었습니다.",
           "라이선스와 브라우저: GPL-3.0, Chrome·Edge·Firefox.",
           "로컬 선택지: Ollama 또는 LM Studio 같은 OpenAI 호환 서버.",
           "가격: 무료 요금제와 Pro·Ultra 구독."

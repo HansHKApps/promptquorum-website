@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "TypeWhisper Features",
         "anchor": "key-features"
       },
       {
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) was released on 30 December 2026 and Windows 1.3.1 on 23 December 2026; no stale-project warning applies.",
+          "Maintenance: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) was released on 30 December 2026 and Windows 1.3.1 on 23 December 2026.",
           "Licence: the core is GPLv3 and free, including internal use at work per the pricing page; Commercial plans start at €5 a month.",
           "Versions differ: macOS 1.9.2, Windows 1.3.1, iOS 1.3.2 and Android 1.2.1.",
           "Maker: the legal notice names Marco Hillger in Zeuthen, Germany as responsible for the site and the project."
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "TypeWhisper Features",
         "content": [
           "**These are the features the website and docs describe.**"
         ],
@@ -484,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "url": "https://www.typewhisper.com/en/",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "macOS, Windows, iOS, iPadOS, Android",
-          "softwareVersion": "1.9.0",
+          "softwareVersion": "1.9.2",
           "license": "https://www.gnu.org/licenses/gpl-3.0.html",
           "offers": {
             "@type": "Offer",
@@ -532,7 +532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "title": "TypeWhisper-Rezension: lokal diktieren auf Mac und Windows",
     "seoTitle": "TypeWhisper-Rezension: lokal diktieren auf Mac und Windows",
-    "intro": "[TypeWhisper](https://www.typewhisper.com/de/) ist eine Diktier-App für macOS, Windows, iPhone, iPad und Android, die laut Website lokale Engines auf dem Gerät ausführt und Cloud-Anbieter erst nutzt, wenn Sie einen hinzufügen. Der Kern ist unter GPLv3 kostenlos, einige Funktionen erfordern eine Commercial-Lizenz ab 5 € im Monat. Diese Rezension gibt Website, Dokumentation, Changelog, Datenschutzerklärung und Impressum wieder, gelesen am 26.",
+    "intro": "[TypeWhisper](https://www.typewhisper.com/de/) ist eine Diktier-App für macOS, Windows, iPhone, iPad und Android, die laut Website lokale Engines auf dem Gerät ausführt und Cloud-Anbieter erst nutzt, wenn Sie einen hinzufügen. Der Kern ist unter GPLv3 kostenlos, einige Funktionen erfordern eine Commercial-Lizenz ab 5 € im Monat. Diese Rezension stützt sich auf Website, Dokumentation, Changelog, Datenschutzerklärung und Impressum.",
     "metaDescription": "TypeWhisper-Rezension: kostenloses GPLv3-Diktieren mit lokalen Modellen auf Mac und Windows, laut Hersteller ohne Konto. Einrichtung und Anforderungen.",
     "twitterDescription": "TypeWhisper-Rezension: kostenloses GPLv3-Diktieren mit lokalen Modellen auf Mac und Windows, laut Hersteller ohne Konto. Einrichtung und Anforderungen.",
     "audience": "Menschen, die wissen möchten, was TypeWhisper auf dem Gerät leistet, welche Funktionen eine Commercial-Lizenz brauchen, wie sich die Plattformen in der Version unterscheiden und was die Quellen offenlassen.",
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "Von den Quellen bestätigte Funktionen",
+        "label": "Funktionen von TypeWhisper",
         "anchor": "key-features"
       },
       {
@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) erschien am 30. Dezember 2026, Windows 1.3.1 am 23. Dezember 2026; eine Veraltungswarnung entfällt.",
+          "Pflege: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) erschien am 30. Dezember 2026, Windows 1.3.1 am 23. Dezember 2026.",
           "Lizenz: Der Kern steht unter GPLv3 und ist kostenlos, laut Preisseite auch für den internen Einsatz im Beruf; Commercial-Pläne beginnen bei 5 € im Monat.",
           "Versionen weichen ab: macOS 1.9.2, Windows 1.3.1, iOS 1.3.2 und Android 1.2.1.",
           "Hersteller: Das Impressum nennt Marco Hillger in Zeuthen, Deutschland, als Verantwortlichen für Website und Projekt."
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Von den Quellen bestätigte Funktionen",
+        "title": "Funktionen von TypeWhisper",
         "content": [
           "**Diese Funktionen beschreiben Website und Dokumentation.**"
         ],
@@ -1046,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones de TypeWhisper",
         "anchor": "key-features"
       },
       {
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) salió el 30 de diciembre de 2026 y Windows 1.3.1 el 23 de diciembre de 2026; no corresponde aviso de proyecto abandonado.",
+          "Mantenimiento: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) salió el 30 de diciembre de 2026 y Windows 1.3.1 el 23 de diciembre de 2026.",
           "Licencia: el núcleo es GPLv3 y gratuito, también para uso interno en el trabajo según la página de precios; los planes Commercial empiezan en 5 € al mes.",
           "Las versiones difieren: macOS 1.9.2, Windows 1.3.1, iOS 1.3.2 y Android 1.2.1.",
           "Desarrollador: el aviso legal nombra a Marco Hillger, en Zeuthen (Alemania), como responsable del sitio y del proyecto."
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones de TypeWhisper",
         "content": [
           "**Estas son las funciones que describen la web y la documentación.**"
         ],
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions de TypeWhisper",
         "anchor": "key-features"
       },
       {
@@ -1532,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) est sorti le 30 décembre 2026 et Windows 1.3.1 le 23 décembre 2026 ; aucun avertissement de projet à l’abandon.",
+          "Maintenance : macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) est sorti le 30 décembre 2026 et Windows 1.3.1 le 23 décembre 2026.",
           "Licence : le noyau est sous GPLv3 et gratuit, y compris pour un usage interne au travail selon la page tarifaire ; les offres Commercial commencent à 5 € par mois.",
           "Les versions diffèrent : macOS 1.9.2, Windows 1.3.1, iOS 1.3.2 et Android 1.2.1.",
           "Éditeur : les mentions légales désignent Marco Hillger, à Zeuthen (Allemagne), comme responsable du site et du projet."
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions de TypeWhisper",
         "content": [
           "**Voici les fonctions décrites par le site et la documentation.**"
         ],
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "情報源で確認できた機能",
+        "label": "TypeWhisperの機能",
         "anchor": "key-features"
       },
       {
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2)は2026年12月30日、Windows 1.3.1は2026年12月23日公開です。放置の警告は該当しません。",
+          "メンテナンス：macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2)は2026年12月30日、Windows 1.3.1は2026年12月23日公開です。",
           "ライセンス：コアはGPLv3で無料、料金ページによると職場での社内利用も含まれます。Commercialプランは月額€5からです。",
           "バージョンは環境ごとに異なります：macOS 1.9.2、Windows 1.3.1、iOS 1.3.2、Android 1.2.1。",
           "開発元：法的表示はドイツ・ツォイテンのMarco Hillgerをサイトとプロジェクトの責任者としています。"
@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できた機能",
+        "title": "TypeWhisperの機能",
         "content": [
           "**公式サイトとドキュメントが説明する機能です。**"
         ],
@@ -2360,7 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Recursos do TypeWhisper",
         "anchor": "key-features"
       },
       {
@@ -2408,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) saiu em 30 de dezembro de 2026 e Windows 1.3.1 em 23 de dezembro de 2026; não cabe aviso de projeto parado.",
+          "Manutenção: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) saiu em 30 de dezembro de 2026 e Windows 1.3.1 em 23 de dezembro de 2026.",
           "Licença: o núcleo é GPLv3 e gratuito, inclusive para uso interno no trabalho segundo a página de preços; os planos Commercial começam em € 5 por mês.",
           "As versões diferem: macOS 1.9.2, Windows 1.3.1, iOS 1.3.2 e Android 1.2.1.",
           "Desenvolvedor: o aviso legal cita Marco Hillger, em Zeuthen (Alemanha), como responsável pelo site e pelo projeto."
@@ -2583,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Recursos do TypeWhisper",
         "content": [
           "**Estes são os recursos descritos pelo site e pela documentação.**"
         ],
@@ -2798,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "الميزات التي أكدتها المصادر",
+        "label": "ميزات TypeWhisper",
         "anchor": "key-features"
       },
       {
@@ -2846,7 +2846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) في 30 ديسمبر 2026 وWindows 1.3.1 في 23 ديسمبر 2026؛ ولا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: صدر macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) في 30 ديسمبر 2026 وWindows 1.3.1 في 23 ديسمبر 2026.",
           "الترخيص: النواة بترخيص GPLv3 ومجانية، وتشمل الاستخدام الداخلي في العمل وفق صفحة الأسعار؛ وتبدأ خطط Commercial من €5 شهريًا.",
           "تختلف الإصدارات: macOS 1.9.2 وWindows 1.3.1 وiOS 1.3.2 وAndroid 1.2.1.",
           "الجهة المطوّرة: يذكر الإشعار القانوني Marco Hillger في تسويتن (Zeuthen) بألمانيا مسؤولًا عن الموقع والمشروع."
@@ -3021,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "الميزات التي أكدتها المصادر",
+        "title": "ميزات TypeWhisper",
         "content": [
           "**هذه هي الميزات التي يصفها الموقع والتوثيق.**"
         ],
@@ -3236,7 +3236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "来源已证实的功能",
+        "label": "TypeWhisper 功能",
         "anchor": "key-features"
       },
       {
@@ -3284,7 +3284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) 发布于 2026年12月30日，Windows 1.3.1 发布于 2026年12月23日，无需停更提示。",
+          "维护情况：macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2) 发布于 2026年12月30日，Windows 1.3.1 发布于 2026年12月23日。",
           "许可：核心按 GPLv3 免费，定价页称也包括工作中的内部使用；Commercial 方案每月 €5 起。",
           "各平台版本不同：macOS 1.9.2、Windows 1.3.1、iOS 1.3.2、Android 1.2.1。",
           "开发者：法律声明指明德国措伊滕的 Marco Hillger 为网站和项目负责人。"
@@ -3459,7 +3459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源已证实的功能",
+        "title": "TypeWhisper 功能",
         "content": [
           "**以下是官网和文档介绍的功能。**"
         ],
@@ -3674,7 +3674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
-        "label": "출처로 확인된 기능",
+        "label": "TypeWhisper 기능",
         "anchor": "key-features"
       },
       {
@@ -3722,7 +3722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2)는 2026년 12월 30일, Windows 1.3.1은 2026년 12월 23일에 나왔습니다. 방치 경고는 해당하지 않습니다.",
+          "유지 관리: macOS [1.9.2](https://github.com/TypeWhisper/typewhisper-mac/releases/tag/v1.9.2)는 2026년 12월 30일, Windows 1.3.1은 2026년 12월 23일에 나왔습니다.",
           "라이선스: 코어는 GPLv3로 무료이며 가격 페이지에 따르면 업무상 내부 사용도 포함됩니다. Commercial 요금제는 월 €5부터입니다.",
           "버전은 플랫폼마다 다릅니다: macOS 1.9.2, Windows 1.3.1, iOS 1.3.2, Android 1.2.1.",
           "개발자: 법적 고지에는 독일 초이텐의 Marco Hillger가 사이트와 프로젝트 책임자로 적혀 있습니다."
@@ -3897,7 +3897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인된 기능",
+        "title": "TypeWhisper 기능",
         "content": [
           "**웹사이트와 문서가 설명하는 기능입니다.**"
         ],
