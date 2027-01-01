@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against vieneu.io (llms.txt, privacy policy, terms, download page, footer),
 // github.com/pnnbao97/VieNeu-TTS (README, LICENSE, releases, source) and huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo.
 // Open repository = v3 Turbo (local). v4 is proprietary and cloud-only. The Windows desktop app is freemium.
-// Last upstream update: 2026-12-23 (release v3.9.1) -> NOT stale. 2026-12-25 commit is README only (not counted).
+// Last upstream update: 2026-12-27 (commit on main; package 3.9.2 on PyPI 2026-12-26) -> NOT stale. Checked 2027-01-01.
 
 import type { ToolRecord } from './types'
 
@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // repository and v3 Turbo model; v4 is proprietary
   price: 'freemium', // open package free; desktop app unlocks all voices and features with a paid licence
   hardware: null,
-  stars: 4000,
+  stars: 4150,
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['audio'],
@@ -44,15 +44,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'vieneu-tts-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '3.9.1',
-    versionSourceUrl: 'https://github.com/pnnbao97/VieNeu-TTS/releases/tag/v3.9.1',
+    date: '2027-01-01',
+    version: '3.9.2',
+    versionSourceUrl: 'https://pypi.org/project/vieneu/',
   },
   compare: { languages: 2, voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true, },
   verdict: 'Best for people who need Vietnamese speech on their own hardware; limited by two languages and by the newer v4 model being proprietary and cloud-only.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/pnnbao97/VieNeu-TTS/releases/tag/v3.9.1',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-27',
+  lastUpstreamUpdateSource: 'https://github.com/pnnbao97/VieNeu-TTS/commits/main',
   hqCountry: 'VN', // site footer operator: Darkly Technologies Company Limited, Ho Chi Minh City; terms under Vietnamese law (privacy policy and terms read)
   hqCountrySource: 'https://www.vieneu.io/#/legal/privacy',
 }

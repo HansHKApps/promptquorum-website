@@ -8,6 +8,9 @@
 // HQ: Italy — privacy policy and Terms of Service state Tiledesk S.r.l., Soleto (LE), Italian law (no separate impressum page; footer
 // carries the same registered office).
 
+// 2027-01-01: all github.com/Tiledesk repositories return 404 (org shows no public repositories); GitHub link removed. npm 3.9.1
+// (2026-12-28) still downloadable.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -29,10 +32,9 @@ export const app: ToolRecord = {
   url: 'tiledesk.com',
   storeLinks: {
     web: 'https://tiledesk.com',
-    github: 'https://github.com/Tiledesk/tiledesk',
   },
   installEffort: 'terminal-setup',
-  installEvidence: 'github.com/Tiledesk/tiledesk docker-compose/README.md: download docker-compose.yml with curl, run docker-compose up, then add models in Settings > Integrations; labelled beta; Helm chart for Kubernetes; no desktop installer; checked 2026-12-25',
+  installEvidence: 'github.com/Tiledesk/tiledesk docker-compose/README.md (read 2026-12-25; repository returned 404 on 2027-01-01): download docker-compose.yml with curl, run docker-compose up, then add models in Settings > Integrations; labelled beta; Helm chart for Kubernetes; no desktop installer; checked 2026-12-25',
   tagline: {
     en: 'Open-source AI agent and live chat platform with a visual flow builder; self-host it with Docker and connect your own Ollama server',
     de: 'Open-Source-Plattform für KI-Agenten und Live-Chat mit visuellem Flow-Builder; per Docker selbst hosten und eigenen Ollama-Server anbinden',
@@ -45,13 +47,13 @@ export const app: ToolRecord = {
     ko: '시각적 플로 빌더를 갖춘 오픈 소스 AI 에이전트·라이브 채팅 플랫폼. Docker로 직접 호스팅하고 자체 Ollama 서버를 연결',
   },
   reviewSlug: 'tiledesk-review',
-  pqReview: { date: '2026-12-25', version: '3.9.0', versionSourceUrl: 'https://www.npmjs.com/package/@tiledesk/tiledesk-server' },
+  pqReview: { date: '2027-01-01', version: '3.9.1', versionSourceUrl: 'https://www.npmjs.com/package/@tiledesk/tiledesk-server' },
   // Comparison attributes (workflow-node-builders segment), verified 2026-12-25; missing key = not stated, never false.
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, mcp: true, sharedInbox: true },
-  verdict: 'Best for teams that want customer-chat agents with human handoff on their own server and can run a multi-container Docker stack; the Community Compose setup is labelled beta, ships a documented default admin login and is not a local-only setup until you configure your own models.',
+  verdict: 'Best for teams that want customer-chat agents with human handoff on their own server and can run a multi-container Docker stack; the Community Compose setup is labelled beta, ships a documented default admin login and is not a local-only setup until you configure your own models. The public GitHub repositories were not reachable on 2027-01-01.',
   hqCountry: 'IT',
   hqCountrySource: 'https://tiledesk.com/privacy-html/',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/Tiledesk/tiledesk-dashboard/commits/master',
+  lastUpstreamUpdate: '2026-12-28',
+  lastUpstreamUpdateSource: 'https://www.npmjs.com/package/@tiledesk/tiledesk-server',
 }
