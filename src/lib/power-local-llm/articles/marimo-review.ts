@@ -229,7 +229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Software:** Python 3.11 or newer.",
           "**Systems:** Windows, macOS and Linux.",
-          "**Local models:** memory and GPU needs come from the model you serve in Ollama or LM Studio; the sources read give no minimum for marimo."
+          "**Local models:** memory and GPU needs come from the model you serve in Ollama or LM Studio; the marimo pages listed under Sources give no minimum for marimo itself."
         ]
       },
       "localAi": {
@@ -643,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Software:** Python 3.11 oder neuer.",
           "**Systeme:** Windows, macOS und Linux.",
-          "**Lokale Modelle:** Speicher- und GPU-Bedarf ergeben sich aus dem Modell in Ollama oder LM Studio; die gelesenen Quellen nennen für marimo kein Minimum."
+          "**Lokale Modelle:** Speicher- und GPU-Bedarf ergeben sich aus dem Modell in Ollama oder LM Studio; die unter Quellen genannten marimo-Seiten nennen für marimo selbst kein Minimum."
         ]
       },
       "localAi": {
@@ -761,9 +761,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterführende Artikel",
         "items": [
-          "[Zed-Test](/de/power-local-llm/zed-review) — Code-Editor, der mit lokalen Modellen arbeitet.",
-          "[dux-Test](/de/power-local-llm/dux-review) — Antworten lokaler KI zu Ihren Datendateien.",
-          "[Chat2DB-Test](/de/power-local-llm/chat2db-review) — Datenbank-Client mit KI-Hilfe.",
+          "[Zed-Rezension](/de/power-local-llm/zed-review) — Code-Editor, der mit lokalen Modellen arbeitet.",
+          "[dux-Rezension](/de/power-local-llm/dux-review) — Antworten lokaler KI zu Ihren Datendateien.",
+          "[Chat2DB-Rezension](/de/power-local-llm/chat2db-review) — Datenbank-Client mit KI-Hilfe.",
           "[Verzeichnis lokaler LLM-Software](/de/directory) — der gesamte Katalog lokaler KI-Werkzeuge."
         ]
       }
@@ -1057,7 +1057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Logiciel :** Python 3.11 ou plus récent.",
           "**Systèmes :** Windows, macOS et Linux.",
-          "**Modèles locaux :** mémoire et GPU dépendent du modèle servi par Ollama ou LM Studio ; les sources lues n’indiquent aucun minimum pour marimo."
+          "**Modèles locaux :** mémoire et GPU dépendent du modèle servi par Ollama ou LM Studio ; les pages marimo citées dans les sources n’indiquent aucun minimum pour marimo lui-même."
         ]
       },
       "localAi": {
@@ -1471,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Software:** Python 3.11 o posterior.",
           "**Sistemas:** Windows, macOS y Linux.",
-          "**Modelos locales:** la memoria y la GPU dependen del modelo servido por Ollama o LM Studio; las fuentes leídas no fijan un mínimo para marimo."
+          "**Modelos locales:** la memoria y la GPU dependen del modelo servido por Ollama o LM Studio; las páginas de marimo citadas en las fuentes no fijan un mínimo para marimo."
         ]
       },
       "localAi": {
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Software:** Python 3.11 ou mais novo.",
           "**Sistemas:** Windows, macOS e Linux.",
-          "**Modelos locais:** memória e GPU dependem do modelo servido pelo Ollama ou LM Studio; as fontes lidas não indicam mínimo para o marimo."
+          "**Modelos locais:** memória e GPU dependem do modelo servido pelo Ollama ou LM Studio; as páginas do marimo listadas nas fontes não indicam mínimo para o próprio marimo."
         ]
       },
       "localAi": {
@@ -2299,7 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**ソフトウェア：**Python 3.11以上。",
           "**対応OS：**Windows、macOS、Linux。",
-          "**ローカルモデル：**メモリとGPUはOllamaやLM Studioで動かすモデル次第です。確認した情報源にmarimoの最低要件はありません。"
+          "**ローカルモデル：**メモリとGPUはOllamaやLM Studioで動かすモデル次第です。出典に挙げたmarimoのページにmarimo自体の最低要件はありません。"
         ]
       },
       "localAi": {
@@ -2713,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**软件：**Python 3.11 或更高版本。",
           "**系统：**Windows、macOS 和 Linux。",
-          "**本地模型：**内存和 GPU 需求取决于 Ollama 或 LM Studio 中运行的模型；所查阅的来源未给出 marimo 的最低要求。"
+          "**本地模型：**内存和 GPU 需求取决于 Ollama 或 LM Studio 中运行的模型；来源中列出的 marimo 页面未给出 marimo 本身的最低要求。"
         ]
       },
       "localAi": {
@@ -3127,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**البرمجيات:** Python 3.11 أو أحدث.",
           "**الأنظمة:** Windows وmacOS وLinux.",
-          "**النماذج المحلية:** تحدد ذاكرة ومعالج رسومات النموذج المشغَّل في Ollama أو LM Studio؛ ولا تذكر المصادر المقروءة حداً أدنى لـ marimo."
+          "**النماذج المحلية:** تحدد ذاكرة ومعالج رسومات النموذج المشغَّل في Ollama أو LM Studio؛ ولا تذكر صفحات marimo المدرجة في المصادر حداً أدنى لـ marimo نفسه."
         ]
       },
       "localAi": {
@@ -3541,7 +3541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**소프트웨어:** Python 3.11 이상.",
           "**운영체제:** Windows, macOS, Linux.",
-          "**로컬 모델:** 메모리와 GPU는 Ollama나 LM Studio에서 돌리는 모델에 달렸으며, 읽은 출처에는 marimo의 최소 사양이 없습니다."
+          "**로컬 모델:** 메모리와 GPU는 Ollama나 LM Studio에서 돌리는 모델에 달렸으며, 출처에 적은 marimo 페이지에는 marimo 자체의 최소 사양이 없습니다."
         ]
       },
       "localAi": {

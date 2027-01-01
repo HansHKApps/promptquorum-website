@@ -233,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Desktop builds:** macOS on Apple silicon or Intel, Windows x64, Linux x64 archive.",
           "**Container:** any machine that runs Docker.",
-          "**Models:** memory and GPU needs depend on the model you serve; the sources read give no minimum."
+          "**Models:** memory and GPU needs depend on the model you serve; the project’s documentation gives no minimum."
         ]
       },
       "localModels": {
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Desktop-Builds:** macOS auf Apple Silicon oder Intel, Windows x64, Linux-x64-Archiv.",
           "**Container:** jeder Rechner mit Docker.",
-          "**Modelle:** Speicher- und GPU-Bedarf hängen vom Modell ab; die gelesenen Quellen nennen kein Minimum."
+          "**Modelle:** Speicher- und GPU-Bedarf hängen vom Modell ab; die Projektdokumentation nennt kein Minimum."
         ]
       },
       "localModels": {
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Versions bureau :** macOS Apple Silicon ou Intel, Windows x64, archive Linux x64.",
           "**Conteneur :** toute machine avec Docker.",
-          "**Modèles :** mémoire et GPU dépendent du modèle servi ; les sources lues n’indiquent aucun minimum."
+          "**Modèles :** mémoire et GPU dépendent du modèle servi ; la documentation du projet n’indique aucun minimum."
         ]
       },
       "localModels": {
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Escritorio:** macOS con Apple Silicon o Intel, Windows x64, archivo Linux x64.",
           "**Contenedor:** cualquier equipo con Docker.",
-          "**Modelos:** la memoria y la GPU dependen del modelo servido; las fuentes leídas no fijan un mínimo."
+          "**Modelos:** la memoria y la GPU dependen del modelo servido; la documentación del proyecto no fija un mínimo."
         ]
       },
       "localModels": {
@@ -1749,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Desktop:** macOS em Apple Silicon ou Intel, Windows x64, arquivo Linux x64.",
           "**Contêiner:** qualquer máquina com Docker.",
-          "**Modelos:** memória e GPU dependem do modelo servido; as fontes lidas não indicam um mínimo."
+          "**Modelos:** memória e GPU dependem do modelo servido; a documentação do projeto não indica um mínimo."
         ]
       },
       "localModels": {
@@ -2112,7 +2112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**デスクトップ版：**Apple SiliconまたはIntelのmacOS、Windows x64、Linux x64アーカイブ。",
           "**コンテナ：**Dockerが動くマシン。",
-          "**モデル：**メモリとGPUは提供するモデルによります。確認した情報源に最低要件はありません。"
+          "**モデル：**メモリとGPUは提供するモデルによります。プロジェクトの資料に最低要件の記載はありません。"
         ]
       },
       "localModels": {
@@ -2475,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**桌面版：**Apple 芯片或 Intel 的 macOS、Windows x64、Linux x64 压缩包。",
           "**容器：**任何能运行 Docker 的机器。",
-          "**模型：**内存与 GPU 需求取决于所提供的模型；所查阅的来源未给出最低要求。"
+          "**模型：**内存与 GPU 需求取决于所提供的模型；项目文档未给出最低要求。"
         ]
       },
       "localModels": {
@@ -2838,7 +2838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**سطح المكتب:** macOS على Apple Silicon أو Intel، وWindows x64، وأرشيف Linux x64.",
           "**الحاوية:** أي جهاز يشغّل Docker.",
-          "**النماذج:** تعتمد الذاكرة ومعالج الرسومات على النموذج المقدَّم؛ ولا تذكر المصادر المقروءة حداً أدنى."
+          "**النماذج:** تعتمد الذاكرة ومعالج الرسومات على النموذج المقدَّم؛ ولا تذكر وثائق المشروع حداً أدنى."
         ]
       },
       "localModels": {
@@ -3201,7 +3201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**데스크톱:** Apple Silicon 또는 Intel macOS, Windows x64, Linux x64 압축 파일.",
           "**컨테이너:** Docker가 돌아가는 모든 기기.",
-          "**모델:** 메모리와 GPU는 제공하는 모델에 달렸으며, 읽은 출처에는 최소 사양이 없습니다."
+          "**모델:** 메모리와 GPU는 제공하는 모델에 달렸으며, 프로젝트 문서에는 최소 사양이 없습니다."
         ]
       },
       "localModels": {

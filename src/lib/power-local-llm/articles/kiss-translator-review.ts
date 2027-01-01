@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "Features",
         "anchor": "key-features"
       },
       {
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Features",
         "content": [
           "**These items come from the project's README.**"
         ],
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Who is behind it?",
-            "a": "It is published on GitHub by the user fishjar; the pages we read name no company or country."
+            "a": "It is published on GitHub by the user fishjar; its site and README name no company or country."
           }
         ]
       },
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Durch Quellen belegte Funktionen",
+        "label": "Funktionen",
         "anchor": "key-features"
       },
       {
@@ -751,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Durch Quellen belegte Funktionen",
+        "title": "Funktionen",
         "content": [
           "**Die Punkte stammen aus der README des Projekts.**"
         ],
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wer steckt dahinter?",
-            "a": "Veröffentlicht wird er auf GitHub von der Person fishjar; die gelesenen Seiten nennen weder Firma noch Land."
+            "a": "Veröffentlicht wird er auf GitHub von der Person fishjar; Website und README nennen weder Firma noch Land."
           }
         ]
       },
@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions",
         "anchor": "key-features"
       },
       {
@@ -1158,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions",
         "content": [
           "**Ces points viennent du README du projet.**"
         ],
@@ -1272,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Qui est derrière ?",
-            "a": "Il est publié sur GitHub par l’utilisateur fishjar ; les pages consultées ne citent ni entreprise ni pays."
+            "a": "Il est publié sur GitHub par l’utilisateur fishjar ; le site et le README ne citent ni entreprise ni pays."
           }
         ]
       },
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones",
         "anchor": "key-features"
       },
       {
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones",
         "content": [
           "**Estos puntos salen del README del proyecto.**"
         ],
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Quién está detrás?",
-            "a": "Lo publica en GitHub el usuario fishjar; las páginas leídas no citan empresa ni país."
+            "a": "Lo publica en GitHub el usuario fishjar; la web y el README no citan empresa ni país."
           }
         ]
       },
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Recursos",
         "anchor": "key-features"
       },
       {
@@ -1972,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Recursos",
         "content": [
           "**Os itens vêm do README do projeto.**"
         ],
@@ -2086,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quem está por trás?",
-            "a": "É publicado no GitHub pelo usuário fishjar; as páginas lidas não citam empresa nem país."
+            "a": "É publicado no GitHub pelo usuário fishjar; o site e o README não citam empresa nem país."
           }
         ]
       },
@@ -2197,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できた機能",
+        "label": "機能",
         "anchor": "key-features"
       },
       {
@@ -2379,7 +2379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できた機能",
+        "title": "機能",
         "content": [
           "**以下はプロジェクトのREADMEに基づきます。**"
         ],
@@ -2604,7 +2604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源可证实的功能",
+        "label": "功能",
         "anchor": "key-features"
       },
       {
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源可证实的功能",
+        "title": "功能",
         "content": [
           "**以下内容来自项目的 README。**"
         ],
@@ -2900,7 +2900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "开发者是谁？",
-            "a": "由 GitHub 用户 fishjar 发布；查阅的页面没有写公司或国家。"
+            "a": "由 GitHub 用户 fishjar 发布；官网和 README 没有写公司或国家。"
           }
         ]
       },
@@ -3011,7 +3011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "الميزات المؤكدة من المصادر",
+        "label": "الميزات",
         "anchor": "key-features"
       },
       {
@@ -3193,7 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "الميزات المؤكدة من المصادر",
+        "title": "الميزات",
         "content": [
           "**هذه البنود من ملف README الخاص بالمشروع.**"
         ],
@@ -3307,7 +3307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "من يقف خلفه؟",
-            "a": "ينشره على GitHub المستخدم fishjar، ولا تذكر الصفحات المقروءة شركة ولا بلداً."
+            "a": "ينشره على GitHub المستخدم fishjar، ولا يذكر الموقع ولا ملف README شركة ولا بلداً."
           }
         ]
       },
@@ -3418,7 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인한 기능",
+        "label": "기능",
         "anchor": "key-features"
       },
       {
@@ -3600,7 +3600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인한 기능",
+        "title": "기능",
         "content": [
           "**다음 항목은 프로젝트의 README에 근거합니다.**"
         ],

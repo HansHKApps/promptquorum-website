@@ -170,7 +170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Free plan: the free Lite plan runs on [Voxta Cloud](https://voxta.ai) only, and local AI belongs to Voxta Full, which comes with the paid plans.",
           "Known limit: the [hardware guide](https://doc.voxta.ai/docs/server/hardware) says a fully local setup needs a GPU, with NVIDIA the smooth path, 12 GB of video memory the comfortable start and AMD only through KoboldCpp with ROCm.",
           "Be careful: the [Content Hub rules](https://doc.voxta.ai/docs/hub/ratings) rate community characters up to an explicit level that needs an 18+ confirmation, and the docs list voice services that can clone a voice from a short sample, so use only voices you have the right to use.",
-          "Read the [terms](https://voxta.ai/terms): they set mandatory arbitration in Wyoming and cap liability at the greater of $500 or your spending in the last 24 months.",
+          "Read the [terms](https://voxta.ai/terms): they set mandatory arbitration in Wyoming and cap liability at the greater of $500 or your spending in the last 24 months. The licence is for personal use: enterprise deployments, kiosks and resale need a separate commercial licence.",
           "Alternatives: [SillyTavern](/local-llms/sillytavern-review), [Open-LLM-VTuber](/power-local-llm/open-llm-vtuber-review) or [RisuAI](/power-local-llm/risuai-review)."
         ]
       },
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Gratis-Plan: Der kostenlose Lite-Plan läuft nur in der [Voxta Cloud](https://voxta.ai); lokale KI gehört zu Voxta Full, das in den Bezahlplänen enthalten ist.",
           "Bekannte Grenze: Laut [Hardware-Anleitung](https://doc.voxta.ai/docs/server/hardware) braucht ein rein lokaler Aufbau eine GPU; NVIDIA ist der reibungslose Weg, 12 GB Grafikspeicher der komfortable Einstieg, AMD geht nur über KoboldCpp mit ROCm.",
           "Vorsicht: Die [Regeln des Content Hubs](https://doc.voxta.ai/docs/hub/ratings) stufen Community-Charaktere bis zu einer expliziten Stufe ein, für die eine Bestätigung ab 18 Jahren nötig ist; außerdem nennt die Doku Sprachdienste, die eine Stimme aus einer kurzen Probe klonen können – verwenden Sie nur Stimmen, zu deren Nutzung Sie berechtigt sind.",
-          "Lesen Sie die [Nutzungsbedingungen](https://voxta.ai/terms): Sie sehen ein verbindliches Schiedsverfahren in Wyoming vor und begrenzen die Haftung auf den höheren Betrag aus $500 oder Ihren Ausgaben der letzten 24 Monate.",
+          "Lesen Sie die [Nutzungsbedingungen](https://voxta.ai/terms): Sie sehen ein verbindliches Schiedsverfahren in Wyoming vor und begrenzen die Haftung auf den höheren Betrag aus $500 oder Ihren Ausgaben der letzten 24 Monate. Die Lizenz gilt für die private Nutzung: Unternehmenseinsatz, Kioske und Weiterverkauf brauchen eine separate kommerzielle Lizenz.",
           "Alternativen: [SillyTavern](/de/local-llms/sillytavern-review), [Open-LLM-VTuber](/de/power-local-llm/open-llm-vtuber-review) oder [RisuAI](/de/power-local-llm/risuai-review)."
         ]
       },
@@ -1216,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Offre gratuite : l’offre gratuite Lite ne tourne que sur [Voxta Cloud](https://voxta.ai), et l’IA locale relève de Voxta Full, inclus dans les abonnements payants.",
           "Limite connue : selon le [guide matériel](https://doc.voxta.ai/docs/server/hardware), une installation entièrement locale exige un GPU ; NVIDIA est la voie la plus simple, 12 Go de mémoire vidéo le point de départ confortable, et AMD passe uniquement par KoboldCpp avec ROCm.",
           "Prudence : les [règles du Content Hub](https://doc.voxta.ai/docs/hub/ratings) classent les personnages de la communauté jusqu’à un niveau explicite qui exige une confirmation de majorité, et la documentation cite des services vocaux capables de cloner une voix à partir d’un court échantillon ; n’utilisez que des voix dont vous avez le droit de vous servir.",
-          "Lisez les [conditions d’utilisation](https://voxta.ai/terms) : elles prévoient un arbitrage obligatoire dans le Wyoming et plafonnent la responsabilité au plus élevé de $500 ou de vos dépenses des 24 derniers mois.",
+          "Lisez les [conditions d’utilisation](https://voxta.ai/terms) : elles prévoient un arbitrage obligatoire dans le Wyoming et plafonnent la responsabilité au plus élevé de $500 ou de vos dépenses des 24 derniers mois. La licence couvre l’usage personnel : les déploiements en entreprise, les bornes et la revente exigent une licence commerciale distincte.",
           "Alternatives : [SillyTavern](/fr/local-llms/sillytavern-review), [Open-LLM-VTuber](/fr/power-local-llm/open-llm-vtuber-review) ou [RisuAI](/fr/power-local-llm/risuai-review)."
         ]
       },
@@ -1705,7 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plan gratuito: el plan gratuito Lite solo funciona en [Voxta Cloud](https://voxta.ai), y la IA local pertenece a Voxta Full, que viene con los planes de pago.",
           "Límite conocido: según la [guía de hardware](https://doc.voxta.ai/docs/server/hardware), una configuración totalmente local necesita una GPU; NVIDIA es el camino fácil, 12 GB de memoria de vídeo el punto de partida cómodo y AMD solo mediante KoboldCpp con ROCm.",
           "Cuidado: las [reglas del Content Hub](https://doc.voxta.ai/docs/hub/ratings) clasifican los personajes de la comunidad hasta un nivel explícito que exige confirmar que eres mayor de 18 años, y la documentación enumera servicios de voz que pueden clonar una voz a partir de una muestra breve; usa solo voces que tengas derecho a usar.",
-          "Lee los [términos](https://voxta.ai/terms): establecen arbitraje obligatorio en Wyoming y limitan la responsabilidad a lo mayor entre $500 y lo que hayas gastado en los últimos 24 meses.",
+          "Lee los [términos](https://voxta.ai/terms): establecen arbitraje obligatorio en Wyoming y limitan la responsabilidad a lo mayor entre $500 y lo que hayas gastado en los últimos 24 meses. La licencia es para uso personal: los despliegues empresariales, los quioscos y la reventa requieren una licencia comercial aparte.",
           "Alternativas: [SillyTavern](/es/local-llms/sillytavern-review), [Open-LLM-VTuber](/es/power-local-llm/open-llm-vtuber-review) o [RisuAI](/es/power-local-llm/risuai-review)."
         ]
       },
@@ -2194,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Plano gratuito: o plano gratuito Lite roda apenas na [Voxta Cloud](https://voxta.ai), e a IA local pertence ao Voxta Full, incluído nos planos pagos.",
           "Limite conhecido: segundo o [guia de hardware](https://doc.voxta.ai/docs/server/hardware), uma configuração totalmente local exige uma GPU; NVIDIA é o caminho fácil, 12 GB de memória de vídeo o ponto de partida confortável e AMD só via KoboldCpp com ROCm.",
           "Cuidado: as [regras do Content Hub](https://doc.voxta.ai/docs/hub/ratings) classificam personagens da comunidade até um nível explícito que exige confirmação de maioridade, e a documentação lista serviços de voz que podem clonar uma voz a partir de uma amostra curta; use apenas vozes que você tenha direito de usar.",
-          "Leia os [termos](https://voxta.ai/terms): eles preveem arbitragem obrigatória em Wyoming e limitam a responsabilidade ao maior valor entre $500 e o que você gastou nos últimos 24 meses.",
+          "Leia os [termos](https://voxta.ai/terms): eles preveem arbitragem obrigatória em Wyoming e limitam a responsabilidade ao maior valor entre $500 e o que você gastou nos últimos 24 meses. A licença é para uso pessoal: implantações corporativas, quiosques e revenda exigem uma licença comercial separada.",
           "Alternativas: [SillyTavern](/pt/local-llms/sillytavern-review), [Open-LLM-VTuber](/pt/power-local-llm/open-llm-vtuber-review) ou [RisuAI](/pt/power-local-llm/risuai-review)."
         ]
       },
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "無料プラン：無料のLiteプランは[Voxta Cloud](https://voxta.ai)専用で、ローカルAIは有料プランに付属するVoxta Fullの機能です。",
           "既知の制限：[ハードウェアガイド](https://doc.voxta.ai/docs/server/hardware)によると、完全ローカル構成にはGPUが必要で、NVIDIAが最もスムーズ、快適な出発点はビデオメモリ12 GB、AMDはKoboldCppとROCmを使う場合のみです。",
           "注意点：[Content Hubの規則](https://doc.voxta.ai/docs/hub/ratings)では、コミュニティのキャラクターが露骨な表現を含む区分まで格付けされ、閲覧には18歳以上の確認が必要です。またドキュメントには短いサンプルから声をクローンできる音声サービスが載っているため、使用権のある声だけを使ってください。",
-          "[利用規約](https://voxta.ai/terms)も確認してください。ワイオミング州での強制仲裁を定め、責任の上限を$500か過去24か月の支払額のいずれか大きい方としています。",
+          "[利用規約](https://voxta.ai/terms)も確認してください。ワイオミング州での強制仲裁を定め、責任の上限を$500か過去24か月の支払額のいずれか大きい方としています。ライセンスは個人利用向けで、企業での導入、キオスク端末、再販には別途の商用ライセンスが必要です。",
           "代替候補：[SillyTavern](/ja/local-llms/sillytavern-review)、[Open-LLM-VTuber](/ja/power-local-llm/open-llm-vtuber-review)、[RisuAI](/ja/power-local-llm/risuai-review)。"
         ]
       },
@@ -3172,7 +3172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "免费方案：免费的 Lite 方案只在 [Voxta Cloud](https://voxta.ai) 上运行，本地 AI 属于 Voxta Full，随付费方案提供。",
           "已知限制：据[硬件指南](https://doc.voxta.ai/docs/server/hardware)，完全本地的配置需要 GPU，NVIDIA 最顺畅，12 GB 显存是舒适起点，AMD 只能通过 KoboldCpp 搭配 ROCm。",
           "注意：[Content Hub 规则](https://doc.voxta.ai/docs/hub/ratings)把社区角色分级到露骨级别，浏览需确认年满 18 岁；文档还列出可根据短样本克隆声音的语音服务，请只使用你有权使用的声音。",
-          "请阅读[使用条款](https://voxta.ai/terms)：其中约定在怀俄明州进行强制仲裁，并把责任上限定为 $500 与你过去 24 个月支出两者中的较高者。",
+          "请阅读[使用条款](https://voxta.ai/terms)：其中约定在怀俄明州进行强制仲裁，并把责任上限定为 $500 与你过去 24 个月支出两者中的较高者。该许可仅限个人使用：企业部署、自助终端和转售需要另行取得商业许可。",
           "替代方案：[SillyTavern](/zh/local-llms/sillytavern-review)、[Open-LLM-VTuber](/zh/power-local-llm/open-llm-vtuber-review) 或 [RisuAI](/zh/power-local-llm/risuai-review)。"
         ]
       },
@@ -3661,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الخطة المجانية: خطة Lite المجانية تعمل على [Voxta Cloud](https://voxta.ai) فقط، والذكاء الاصطناعي المحلي جزء من Voxta Full المرفقة بالخطط المدفوعة.",
           "قيد معروف: وفق [دليل العتاد](https://doc.voxta.ai/docs/server/hardware) يحتاج الإعداد المحلي بالكامل إلى GPU؛ وNVIDIA هي الطريق السلس، و12 GB من ذاكرة الفيديو بداية مريحة، وAMD فقط عبر KoboldCpp مع ROCm.",
           "احذر: تصنّف [قواعد Content Hub](https://doc.voxta.ai/docs/hub/ratings) شخصيات المجتمع حتى مستوى صريح يتطلب تأكيد بلوغ 18 عامًا، كما تذكر الوثائق خدمات صوتية تستطيع استنساخ صوت من عيّنة قصيرة، فاستخدم فقط أصواتًا لديك الحق في استخدامها.",
-          "اقرأ [الشروط](https://voxta.ai/terms): فهي تنص على تحكيم إلزامي في وايومنغ وتحدّد المسؤولية بالأكبر بين $500 وما أنفقته في آخر 24 شهرًا.",
+          "اقرأ [الشروط](https://voxta.ai/terms): فهي تنص على تحكيم إلزامي في وايومنغ وتحدّد المسؤولية بالأكبر بين $500 وما أنفقته في آخر 24 شهرًا. الترخيص للاستخدام الشخصي: يتطلب النشر في المؤسسات وأجهزة الأكشاك وإعادة البيع ترخيصًا تجاريًا منفصلًا.",
           "البدائل: [SillyTavern](/ar/local-llms/sillytavern-review) أو [Open-LLM-VTuber](/ar/power-local-llm/open-llm-vtuber-review) أو [RisuAI](/ar/power-local-llm/risuai-review)."
         ]
       },
@@ -4150,7 +4150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "무료 플랜: 무료 Lite 플랜은 [Voxta Cloud](https://voxta.ai)에서만 실행되며, 로컬 AI는 유료 플랜에 포함된 Voxta Full의 기능입니다.",
           "알려진 제한: [하드웨어 가이드](https://doc.voxta.ai/docs/server/hardware)에 따르면 완전 로컬 구성에는 GPU가 필요하고, NVIDIA가 가장 순조로우며, 무난한 출발점은 비디오 메모리 12 GB이고, AMD는 KoboldCpp와 ROCm을 거쳐야만 가능합니다.",
           "주의: [Content Hub 규칙](https://doc.voxta.ai/docs/hub/ratings)은 커뮤니티 캐릭터를 노골적인 수준까지 등급으로 나누고 18세 이상 확인을 요구하며, 문서에는 짧은 샘플로 목소리를 복제할 수 있는 음성 서비스도 나오므로 사용 권한이 있는 목소리만 쓰십시오.",
-          "[이용 약관](https://voxta.ai/terms)도 읽어 보십시오. 와이오밍주에서의 강제 중재를 정하고, 책임 한도를 $500와 최근 24개월 지출액 중 큰 쪽으로 제한합니다.",
+          "[이용 약관](https://voxta.ai/terms)도 읽어 보십시오. 와이오밍주에서의 강제 중재를 정하고, 책임 한도를 $500와 최근 24개월 지출액 중 큰 쪽으로 제한합니다. 라이선스는 개인 용도이며, 기업 배포, 키오스크, 재판매에는 별도의 상업용 라이선스가 필요합니다.",
           "대안: [SillyTavern](/ko/local-llms/sillytavern-review), [Open-LLM-VTuber](/ko/power-local-llm/open-llm-vtuber-review), [RisuAI](/ko/power-local-llm/risuai-review)."
         ]
       },

@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise is an iPhone, iPad and Mac app that, per its maker, runs open language models on the device with no account and no server of its own.",
     "metaDescription": "Mortise review: ask your PDFs and Office files questions on iPhone, iPad or Mac, with page or slide citations per the maker. $4.99 once, setup, models.",
     "twitterDescription": "Mortise review: ask your PDFs and Office files questions on iPhone, iPad or Mac, with page or slide citations per the maker. $4.99 once, setup, models.",
-    "audience": "People who want to know whether Mortise runs on their device, what the one-time price covers, what can leave the device, and which claims the sources leave unconfirmed.",
+    "audience": "People who want to know whether Mortise runs on their device, what the one-time price covers, what can leave the device, and which claims are the maker’s own.",
     "readTime": "7 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Features Confirmed by the Sources",
+        "label": "Features",
         "anchor": "key-features"
       },
       {
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Features",
         "content": [
           "**These features are described in the store listing, website, models page and privacy policy.**"
         ],
@@ -558,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise ist eine App für iPhone, iPad und Mac, die laut Hersteller offene Sprachmodelle auf dem Gerät ausführt, ohne Konto und ohne eigenen Server.",
     "metaDescription": "Mortise Rezension: Fragen an PDFs und Office-Dateien auf iPhone, iPad oder Mac, laut Hersteller mit Seiten- oder Folienangabe. Einmalkauf, Einrichtung.",
     "twitterDescription": "Mortise Rezension: Fragen an PDFs und Office-Dateien auf iPhone, iPad oder Mac, laut Hersteller mit Seiten- oder Folienangabe. Einmalkauf, Einrichtung.",
-    "audience": "Menschen, die wissen möchten, ob Mortise auf ihrem Gerät läuft, was der Einmalpreis abdeckt, was das Gerät verlassen kann und welche Aussagen die Quellen offenlassen.",
+    "audience": "Menschen, die wissen möchten, ob Mortise auf ihrem Gerät läuft, was der Einmalpreis abdeckt, was das Gerät verlassen kann und welche Aussagen nur vom Hersteller stammen.",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Von den Quellen bestätigte Funktionen",
+        "label": "Funktionen",
         "anchor": "key-features"
       },
       {
@@ -860,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Von den Quellen bestätigte Funktionen",
+        "title": "Funktionen",
         "content": [
           "**Diese Funktionen beschreiben Store-Eintrag, Website, Modellseite und Datenschutzerklärung.**"
         ],
@@ -1020,7 +1020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise es una app para iPhone, iPad y Mac que, según su desarrollador, ejecuta modelos de lenguaje abiertos en el dispositivo, sin cuenta y sin servidor propio.",
     "metaDescription": "Reseña de Mortise: pregunta a tus PDF y archivos de Office en iPhone, iPad o Mac, con la página o diapositiva citada según el desarrollador. Pago único.",
     "twitterDescription": "Reseña de Mortise: pregunta a tus PDF y archivos de Office en iPhone, iPad o Mac, con la página o diapositiva citada según el desarrollador. Pago único.",
-    "audience": "Personas que quieren saber si Mortise funciona en su dispositivo, qué cubre el pago único, qué puede salir del dispositivo y qué afirmaciones las fuentes dejan sin confirmar.",
+    "audience": "Personas que quieren saber si Mortise funciona en su dispositivo, qué cubre el pago único, qué puede salir del dispositivo y qué afirmaciones son solo del desarrollador.",
     "readTime": "7 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1089,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Funciones confirmadas por las fuentes",
+        "label": "Funciones",
         "anchor": "key-features"
       },
       {
@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones",
         "content": [
           "**Estas funciones se describen en la ficha, el sitio web, la página de modelos y la política de privacidad.**"
         ],
@@ -1482,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise est une application pour iPhone, iPad et Mac qui, selon son éditeur, exécute des modèles de langage ouverts sur l’appareil, sans compte et sans serveur propre.",
     "metaDescription": "Avis Mortise : interrogez PDF et fichiers Office sur iPhone, iPad ou Mac, avec la page ou la diapo citée selon l’éditeur. Achat unique, installation.",
     "twitterDescription": "Avis Mortise : interrogez PDF et fichiers Office sur iPhone, iPad ou Mac, avec la page ou la diapo citée selon l’éditeur. Achat unique, installation.",
-    "audience": "Les personnes qui veulent savoir si Mortise tourne sur leur appareil, ce que couvre le prix unique, ce qui peut quitter l’appareil et quelles affirmations les sources laissent sans confirmation.",
+    "audience": "Les personnes qui veulent savoir si Mortise tourne sur leur appareil, ce que couvre le prix unique, ce qui peut quitter l’appareil et quelles affirmations ne viennent que de l’éditeur.",
     "readTime": "7 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Fonctions confirmées par les sources",
+        "label": "Fonctions",
         "anchor": "key-features"
       },
       {
@@ -1784,7 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions",
         "content": [
           "**Ces fonctions sont décrites dans la fiche, le site, la page des modèles et la politique de confidentialité.**"
         ],
@@ -1944,7 +1944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortiseは、開発元によるとアカウントも専用サーバーもなしでオープンな言語モデルを端末上で動かすiPhone・iPad・Mac向けアプリです。",
     "metaDescription": "Mortiseレビュー：iPhone・iPad・MacでPDFやOffice書類に質問でき、開発元によればページやスライドを示します。買い切り、設定手順、対応モデル。",
     "twitterDescription": "Mortiseレビュー：iPhone・iPad・MacでPDFやOffice書類に質問でき、開発元によればページやスライドを示します。買い切り、設定手順、対応モデル。",
-    "audience": "Mortiseが自分の端末で動くか、買い切り価格に何が含まれるか、端末の外に出得るデータ、情報源では確認できなかった主張を知りたい人。",
+    "audience": "Mortiseが自分の端末で動くか、買い切り価格に何が含まれるか、端末の外に出得るデータ、どの主張が開発元自身によるものかを知りたい人。",
     "readTime": "7分で読める",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2013,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "情報源で確認できた機能",
+        "label": "機能",
         "anchor": "key-features"
       },
       {
@@ -2246,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できた機能",
+        "title": "機能",
         "content": [
           "**以下の機能は、掲載情報、公式サイト、モデルページ、プライバシーポリシーに記載されています。**"
         ],
@@ -2406,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "O Mortise é um app para iPhone, iPad e Mac que, segundo o desenvolvedor, executa modelos de linguagem abertos no aparelho, sem conta e sem servidor próprio.",
     "metaDescription": "Análise do Mortise: pergunte a PDFs e arquivos do Office no iPhone, iPad ou Mac, com a página ou slide citado segundo o desenvolvedor. Compra única.",
     "twitterDescription": "Análise do Mortise: pergunte a PDFs e arquivos do Office no iPhone, iPad ou Mac, com a página ou slide citado segundo o desenvolvedor. Compra única.",
-    "audience": "Pessoas que querem saber se o Mortise roda no seu aparelho, o que o preço único cobre, o que pode sair do aparelho e quais afirmações as fontes deixam sem confirmação.",
+    "audience": "Pessoas que querem saber se o Mortise roda no seu aparelho, o que o preço único cobre, o que pode sair do aparelho e quais afirmações são apenas do desenvolvedor.",
     "readTime": "7 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2475,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "Recursos confirmados pelas fontes",
+        "label": "Recursos",
         "anchor": "key-features"
       },
       {
@@ -2708,7 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Recursos",
         "content": [
           "**Estes recursos são descritos na página da loja, no site, na página de modelos e na política de privacidade.**"
         ],
@@ -2868,7 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise تطبيق لأجهزة iPhone وiPad وMac يشغّل، بحسب مطوّره، نماذج لغوية مفتوحة على الجهاز دون حساب ودون خادم خاص به.",
     "metaDescription": "مراجعة Mortise: اسأل ملفات PDF وOffice على iPhone أو iPad أو Mac مع ذكر الصفحة أو الشريحة بحسب المطوّر. شراء لمرة واحدة وإعداد ونماذج.",
     "twitterDescription": "مراجعة Mortise: اسأل ملفات PDF وOffice على iPhone أو iPad أو Mac مع ذكر الصفحة أو الشريحة بحسب المطوّر. شراء لمرة واحدة وإعداد ونماذج.",
-    "audience": "من يريد معرفة هل يعمل Mortise على جهازه وماذا يغطي السعر الواحد وما الذي قد يغادر الجهاز وأي ادعاءات تركتها المصادر دون تأكيد.",
+    "audience": "من يريد معرفة هل يعمل Mortise على جهازه وماذا يغطي السعر الواحد وما الذي قد يغادر الجهاز وأي ادعاءات مصدرها المطوّر وحده.",
     "readTime": "7 دقائق للقراءة",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2937,7 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "الميزات التي أكدتها المصادر",
+        "label": "الميزات",
         "anchor": "key-features"
       },
       {
@@ -3170,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "الميزات التي أكدتها المصادر",
+        "title": "الميزات",
         "content": [
           "**هذه المزايا موصوفة في صفحة المتجر والموقع وصفحة النماذج وسياسة الخصوصية.**"
         ],
@@ -3330,7 +3330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise 是一款适用于 iPhone、iPad 和 Mac 的应用，据开发者介绍，它无需账号、没有自己的服务器，直接在设备上运行开放语言模型。",
     "metaDescription": "Mortise 评测：在 iPhone、iPad 或 Mac 上向 PDF 和 Office 文件提问，据开发者称回答注明页码或幻灯片。买断价格、设置步骤和模型。",
     "twitterDescription": "Mortise 评测：在 iPhone、iPad 或 Mac 上向 PDF 和 Office 文件提问，据开发者称回答注明页码或幻灯片。买断价格、设置步骤和模型。",
-    "audience": "想知道 Mortise 能否在自己设备上运行、一次性价格包含什么、哪些数据可能离开设备，以及哪些说法来源未能证实的读者。",
+    "audience": "想知道 Mortise 能否在自己设备上运行、一次性价格包含什么、哪些数据可能离开设备，以及哪些说法仅出自开发者的读者。",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3399,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "来源已证实的功能",
+        "label": "功能",
         "anchor": "key-features"
       },
       {
@@ -3632,7 +3632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "来源已证实的功能",
+        "title": "功能",
         "content": [
           "**以下功能见于商店页面、官网、模型页面和隐私政策。**"
         ],
@@ -3792,7 +3792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Mortise는 개발사에 따르면 계정과 자체 서버 없이 오픈 언어 모델을 기기에서 실행하는 iPhone·iPad·Mac용 앱입니다.",
     "metaDescription": "Mortise 리뷰: iPhone, iPad, Mac에서 PDF와 Office 문서에 질문하고, 개발사에 따르면 페이지·슬라이드를 알려 줍니다. 한 번 결제, 설정, 모델.",
     "twitterDescription": "Mortise 리뷰: iPhone, iPad, Mac에서 PDF와 Office 문서에 질문하고, 개발사에 따르면 페이지·슬라이드를 알려 줍니다. 한 번 결제, 설정, 모델.",
-    "audience": "Mortise가 내 기기에서 동작하는지, 일회성 가격에 무엇이 포함되는지, 기기 밖으로 나갈 수 있는 데이터, 출처로 확인되지 않은 주장을 알고 싶은 분.",
+    "audience": "Mortise가 내 기기에서 동작하는지, 일회성 가격에 무엇이 포함되는지, 기기 밖으로 나갈 수 있는 데이터, 개발사 자체의 주장이 무엇인지 알고 싶은 분.",
     "readTime": "7분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3861,7 +3861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-models"
       },
       {
-        "label": "출처로 확인된 기능",
+        "label": "기능",
         "anchor": "key-features"
       },
       {
@@ -4094,7 +4094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       "features": {
         "id": "key-features",
-        "title": "출처로 확인된 기능",
+        "title": "기능",
         "content": [
           "**다음 기능은 스토어 정보, 공식 사이트, 모델 페이지, 개인정보 처리방침에 설명되어 있습니다.**"
         ],

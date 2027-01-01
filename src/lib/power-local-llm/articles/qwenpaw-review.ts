@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Deployed locally, QwenPaw keeps its data on your machine; cloud providers and channels receive what you send through them.**"
+          "**According to the project, a local deployment keeps QwenPaw’s data on your machine, apart from the anonymous usage data described below; cloud providers and channels receive what you send through them.**"
         ],
         "items": [
           "The README says a local deployment keeps data on your machine, with no third-party hosting and no data upload.",
@@ -693,7 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Lokal betrieben behält QwenPaw seine Daten auf Ihrem Rechner; Cloud-Anbieter und Kanäle erhalten, was Sie darüber senden.**"
+          "**Laut Projekt bleiben die Daten von QwenPaw bei lokalem Betrieb auf Ihrem Rechner, abgesehen von den unten beschriebenen anonymen Nutzungsdaten; Cloud-Anbieter und Kanäle erhalten, was Sie darüber senden.**"
         ],
         "items": [
           "Laut README bleiben die Daten bei lokaler Bereitstellung auf Ihrem Rechner, ohne Hosting durch Dritte und ohne Datenupload.",
@@ -784,8 +784,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[LobsterAI Test](/de/power-local-llm/lobsterai-review) — ein Desktop-Agent für Dateien und Aufgaben.",
-          "[Ollama Test](/de/power-local-llm/ollama-review) — eine Laufzeit, die QwenPaw nutzen kann.",
+          "[LobsterAI-Rezension](/de/power-local-llm/lobsterai-review) — ein Desktop-Agent für Dateien und Aufgaben.",
+          "[Ollama-Rezension](/de/power-local-llm/ollama-review) — eine Laufzeit, die QwenPaw nutzen kann.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Desplegado en local, QwenPaw guarda sus datos en tu equipo; los proveedores en la nube y los canales reciben lo que envías por ellos.**"
+          "**Según el proyecto, un despliegue local mantiene los datos de QwenPaw en tu equipo, salvo los datos de uso anónimos descritos abajo; los proveedores en la nube y los canales reciben lo que envías por ellos.**"
         ],
         "items": [
           "El README dice que un despliegue local mantiene los datos en tu equipo, sin alojamiento de terceros ni subida de datos.",
@@ -1471,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Déployé en local, QwenPaw garde ses données sur votre machine ; les fournisseurs cloud et les canaux reçoivent ce que vous leur envoyez.**"
+          "**Selon le projet, un déploiement local garde les données de QwenPaw sur votre machine, hormis les données d’usage anonymes décrites ci-dessous ; les fournisseurs cloud et les canaux reçoivent ce que vous leur envoyez.**"
         ],
         "items": [
           "Le README indique qu’un déploiement local garde les données sur votre machine, sans hébergement tiers ni envoi de données.",
@@ -1562,8 +1562,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de LobsterAI](/fr/power-local-llm/lobsterai-review) — un agent de bureau pour fichiers et tâches.",
-          "[Test d’Ollama](/fr/power-local-llm/ollama-review) — un runtime utilisable avec QwenPaw.",
+          "[Avis sur LobsterAI](/fr/power-local-llm/lobsterai-review) — un agent de bureau pour fichiers et tâches.",
+          "[Avis sur Ollama](/fr/power-local-llm/ollama-review) — un runtime utilisable avec QwenPaw.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1860,7 +1860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ローカルで展開すればQwenPawのデータは自分のPCに残りますが、クラウドのプロバイダーやチャネルには送った内容が渡ります。**"
+          "**プロジェクトによると、ローカルで展開すればQwenPawのデータは、下記の匿名の利用データを除いて自分のPCに残りますが、クラウドのプロバイダーやチャネルには送った内容が渡ります。**"
         ],
         "items": [
           "READMEは、ローカル展開ならデータは自分のマシンに残り、第三者のホスティングもデータのアップロードもないと説明しています。",
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**本地部署时，QwenPaw 的数据留在你的电脑上；云端提供商和聊天渠道会收到你通过它们发送的内容。**"
+          "**据项目介绍，本地部署时 QwenPaw 的数据留在你的电脑上（下述匿名使用数据除外）；云端提供商和聊天渠道会收到你通过它们发送的内容。**"
         ],
         "items": [
           "README 称，本地部署时数据留在你的机器上，没有第三方托管，也不上传数据。",
@@ -2638,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Implantado em local, o QwenPaw mantém seus dados no seu computador; provedores na nuvem e canais recebem o que você envia por eles.**"
+          "**Segundo o projeto, uma implantação local mantém os dados do QwenPaw no seu computador, exceto os dados de uso anônimos descritos abaixo; provedores na nuvem e canais recebem o que você envia por eles.**"
         ],
         "items": [
           "O README diz que uma implantação local mantém os dados no seu computador, sem hospedagem de terceiros nem envio de dados.",
@@ -3027,7 +3027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**عند النشر محلياً يُبقي QwenPaw بياناته على جهازك؛ أما مزودو السحابة والقنوات فيتلقون ما ترسله عبرهم.**"
+          "**وفقاً للمشروع، يُبقي النشر المحلي بيانات QwenPaw على جهازك، باستثناء بيانات الاستخدام المجهولة الموضحة أدناه؛ أما مزودو السحابة والقنوات فيتلقون ما ترسله عبرهم.**"
         ],
         "items": [
           "يقول README إن النشر المحلي يُبقي البيانات على جهازك، دون استضافة من طرف ثالث ودون رفع بيانات.",
@@ -3416,7 +3416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**로컬로 배포하면 QwenPaw의 데이터는 내 컴퓨터에 남지만, 클라우드 제공업체와 채널은 그곳으로 보낸 내용을 받습니다.**"
+          "**프로젝트에 따르면 로컬로 배포하면 QwenPaw의 데이터는 아래에 설명한 익명 사용 데이터를 제외하고 내 컴퓨터에 남지만, 클라우드 제공업체와 채널은 그곳으로 보낸 내용을 받습니다.**"
         ],
         "items": [
           "README는 로컬 배포 시 데이터가 내 기기에 남고 제3자 호스팅도 데이터 업로드도 없다고 설명합니다.",

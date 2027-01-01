@@ -457,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/docsgpt-review-hero-de.webp",
     "title": "DocsGPT Rezension: Dokumenten-KI mit SSO und Team-Kontingenten",
     "seoTitle": "DocsGPT Rezension: MIT-Dokumenten-KI mit SSO und Teams",
-    "intro": "DocsGPT ist eine Open-Source-Plattform, die Fragen zu Ihren Dokumenten mit Quellenangaben beantwortet und KI-Agenten ausführt. Sie können sie selbst hosten und mit einem lokalen Modell verbinden. Dieser Test zeigt Installation, lokale Einrichtung, Datenverkehr und Alternativen.",
+    "intro": "DocsGPT ist eine Open-Source-Plattform, die Fragen zu Ihren Dokumenten mit Quellenangaben beantwortet und KI-Agenten ausführt. Sie können sie selbst hosten und mit einem lokalen Modell verbinden. Diese Rezension zeigt Installation, lokale Einrichtung, Datenverkehr und Alternativen.",
     "metaDescription": "DocsGPT Rezension: Das MIT-lizenzierte Selbsthosting enthält laut Projekt SSO, Teams und Kontingente. Antworten mit Quellen, Ollama-Setup, Preise.",
     "twitterDescription": "DocsGPT Rezension: Das MIT-lizenzierte Selbsthosting enthält laut Projekt SSO, Teams und Kontingente. Antworten mit Quellen, Ollama-Setup, Preise.",
     "audience": "Selbsthoster und Teams, die Antworten aus eigenen Dokumenten wollen und Docker oder einen Terminal-Installer nutzen können.",
@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[AnythingLLM, PrivateGPT und Open WebUI im Vergleich](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — Optionen für Dokumentenchat.",
-          "[RAGFlow Test](/de/power-local-llm/ragflow-document-understanding-rag-review) — Dokumentenanalyse und Suche.",
+          "[RAGFlow-Rezension](/de/power-local-llm/ragflow-document-understanding-rag-review) — Dokumentenanalyse und Suche.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
