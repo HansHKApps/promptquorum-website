@@ -8,6 +8,7 @@
 // Price/licence: free, GPL-3.0 (LICENSE file starts "GNU GENERAL PUBLIC LICENSE Version 3"; README badge GPLv3; ATN listing GPL v3.0); donation optional (PayPal link on the maker's page).
 // HQ: NOT set. Maker "Mic" (m@micz.it), GitHub profile location "Europe"; privacy policy, micz.it/privacy and the add-on privacy page name no operator, address, country or governing law -> left unset (owner rule: no flag when not clear).
 // Last upstream update: latest release v5.3.0 on 2026-11-28 (GitHub releases, manifest 5.3.0); last commit on the default branch main 2026-12-19 (PRIVACY.md added); dev branch has merges up to 2026-12-24 -> 2026-12-19 recorded, NOT stale.
+// Re-read 2027-01-01: release v5.3.1 and last commit on main 2026-12-28 (GitHub API); Thunderbird Add-ons listing still showed 5.3.0.
 
 import type { ToolRecord } from './types'
 
@@ -47,14 +48,14 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'thunderai-review',
   pqReview: {
-    date: '2026-12-24',
-    version: '5.3.0',
-    versionSourceUrl: 'https://github.com/micz/ThunderAI/releases/tag/v5.3.0',
+    date: '2027-01-01',
+    version: '5.3.1',
+    versionSourceUrl: 'https://github.com/micz/ThunderAI/releases/tag/v5.3.1',
   },
   verdict: 'Best for Thunderbird users who want AI help with email and are willing to pick a provider: a local Ollama or OpenAI-compatible server if you want mail to stay on your own machine, according to the maker, or a cloud provider if you do not; limited by the fact that the add-on has no model of its own, that cloud options send email content to that provider, and that behaviour is not hands-on tested by PromptQuorum.',
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { emailTools: true, summarize: true, ollama: true, customEndpoint: true },
   lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-19', // newer of release v5.3.0 (2026-11-28) and the last commit on the default branch main (2026-12-19, PRIVACY.md); GitHub API read 2026-12-24
+  lastUpstreamUpdate: '2026-12-28', // release v5.3.1 and last commit on main, GitHub API read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/micz/ThunderAI/commits/main',
 }

@@ -1,13 +1,13 @@
 // Fish Speech Review: local text-to-speech and voice cloning
 // Slug: fish-speech-review
 // Facts read 2026-12-18 from the repository, licences, install guide, terms and plan page. Not hands-on tested, no network capture.
-// Stale-project warning is OFF (repo updated 2026-12-07).
+// Stale-project warning is OFF (last main-branch commit 2026-10-29, read 2027-01-01; recheck after 2027-01-29).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-en.webp",
-    "title": "Fish Speech Review: Local Voice Cloning and Text-to-Speech",
-    "seoTitle": "Fish Speech Review: Local Text-to-Speech and Cloning",
+    "title": "Fish Speech Review: Fish Audio Voice Cloning on Your GPU",
+    "seoTitle": "Fish Speech Review: Fish Audio Voice Cloning on Your GPU",
     "intro": "Fish Speech is a text-to-speech project with voice cloning whose models you can run on your own GPU. This review covers the hardware it needs, what its licence allows, how it differs from the hosted Fish Audio service and what to use instead.",
-    "metaDescription": "Fish Speech runs text-to-speech and voice cloning on your own GPU. Check the VRAM needs, the licence limits on commercial use and the alternatives.",
-    "twitterDescription": "Fish Speech review: local voice cloning, hardware needs and licence limits. Sources checked, not hands-on tested.",
+    "metaDescription": "Fish Speech clones a voice from 10–30 seconds of audio on your own GPU, says Fish Audio. VRAM needs, setup steps, licence terms and alternatives.",
+    "twitterDescription": "Fish Speech review: per Fish Audio, 10–30 seconds of reference audio is enough to clone a voice on your own GPU. Hardware, setup and licence terms.",
     "audience": "Developers and hobbyists with an NVIDIA GPU who want speech generation on their own hardware.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -40,11 +40,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech is a text-to-speech project from Fish Audio whose models run on your own GPU and can clone a voice from a short recording.** This review is based on the repository, licences and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**Fish Speech can clone a voice on your own GPU from 10–30 seconds of reference audio with its S2-Pro model, according to developer Fish Audio.** It is a text-to-speech project with downloadable models; the fish.audio website is a separate cloud service.",
     "quickAnswerTop": {
       "en": {
         "question": "Can you use Fish Speech at home and for business?",
-        "answer": "At home, yes, if you have a large NVIDIA GPU. For business, read the licence first, because the two current models have different terms.",
+        "answer": "Yes: according to the developer, 10–30 seconds of reference audio is enough for S2-Pro to reproduce a voice on your own GPU. At home you need a large card; for business, read the licence first, because the two current models have different terms.",
         "bullets": [
           "S2-Pro needs at least 24 GB of GPU memory, Drama 3 at least 48 GB.",
           "No desktop installer was found; setup is Python or Docker.",
@@ -73,6 +73,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Models and Licences",
         "anchor": "models"
+      },
+      {
+        "label": "How to Set Up Fish Speech",
+        "anchor": "setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data and Limits",
@@ -120,6 +132,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence terms differ between Drama 3 and S2-Pro.",
           "The fish.audio website is a separate, paid cloud service.",
           "The newest release, Drama 3, is marked as a pre-release."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Not hands-on tested: this review is based on the repository, licences and documentation."
+          }
         ]
       },
       "getIt": {
@@ -170,7 +188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Fish Speech": "7 December 2026"
+            "Fish Speech": "29 October 2026"
           },
           {
             "Attribute": "Type",
@@ -199,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Fish Speech Does",
         "content": [
           "**Fish Speech turns text into speech and can imitate a voice from a reference recording.** It supports several speakers in one text and control through natural-language instructions.",
-          "The developer lists about a hundred languages for S2-Pro and about 80 languages and dialects for Drama 3. PromptQuorum did not test voice quality in any of them.",
+          "The developer lists about a hundred languages for S2-Pro and about 80 languages and dialects for Drama 3.",
           "Drama 3 is the newer model and is published as a beta. The last release marked stable is the much older V1.5.1."
         ]
       },
@@ -247,6 +265,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Fish Speech",
+        "content": [
+          "**The steps follow the developer's install guide for Linux or WSL with an NVIDIA GPU and S2-Pro.**"
+        ],
+        "numberedItems": [
+          "Install the system packages: `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "Clone the repository with `git clone https://github.com/fishaudio/fish-speech` and open the folder.",
+          "Create an environment: `conda create -n fish-speech python=3.12`, then `conda activate fish-speech`.",
+          "Install the GPU build: `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "Install the Hugging Face CLI with `pip install -U \"huggingface_hub[cli]\"` and download the weights: `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "Start the API server on your own machine only: `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "Source: [install guide](https://speech.fish.audio/install/) and [inference guide](https://speech.fish.audio/inference/). The developer's example listens on 0.0.0.0; 127.0.0.1 keeps the server on this computer. Docker images with a web interface are also documented."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Save a voice once.** Upload a short recording and its transcript to `/v1/references/add`, then call it by name with `--reference_id`.",
+          "**Direct the delivery.** With S2-Pro, inline tags such as `[pause]`, `[excited]` or `[whisper]` change how a passage is read.",
+          "**Dialogue.** Drama 3 takes speaker tags `<|speaker:0|>` to `<|speaker:15|>` for several voices in one text.",
+          "**Build it into a script.** The API server answers on `/v1/tts` and can return WAV, PCM, MP3 or Opus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Drama 3 on the wrong hardware.** It runs on NVIDIA GPUs only, not on CPU, Apple MPS or AMD ROCm.",
+          "**Reference audio without a transcript.** Cloning needs the text of the recording as well.",
+          "**Using `--compile` where it is not supported.** It does not work with Drama 3, and the guide lists it as unsupported on Windows and macOS.",
+          "**Old GPU without bfloat16.** For S2-Pro, try the `--half` option.",
+          "**An open server.** If other computers need access, set `--api-key` before listening on 0.0.0.0."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data and Limits",
@@ -255,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Text and audio used on fish.audio are processed by the company’s cloud service under its own terms. Its paid Plus plan was listed at $11 a month on 18 December 2026.",
-          "We found no statement from the developer that the self-hosted software works fully offline, and PromptQuorum did not inspect its network traffic.",
+          "We found no statement from the developer that the self-hosted software works fully offline.",
           "Both licences require you to follow the law when using outputs. Do not clone a real person’s voice without their consent.",
           "Distributing the software or a product built on it carries attribution duties, including “Built with Fish Audio”.",
           "The licence names 39 AI, INC., while the website terms name Hanabi AI Inc., registered in Delaware."
@@ -348,9 +403,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/fishaudio/fish-speech",
+    "nugget": {
+      "angle": "Voice cloning on your own GPU from a very short recording",
+      "fact": "The developer's README says 10–30 seconds of reference audio is enough to reproduce a timbre (S2-Pro).",
+      "sourceUrl": "https://github.com/fishaudio/fish-speech",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -358,11 +420,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-de.webp",
-    "title": "Fish Speech Test: Lokales Voice Cloning und Text-to-Speech",
-    "seoTitle": "Fish Speech Test: Lokales Text-to-Speech und Klonen",
+    "title": "Fish Speech Test: Fish-Audio-Stimmklon auf eigener GPU",
+    "seoTitle": "Fish Speech Test: Fish-Audio-Stimmklon auf eigener GPU",
     "intro": "Fish Speech ist ein Text-to-Speech-Projekt mit Voice Cloning, dessen Modelle auf Ihrer eigenen GPU laufen können. Dieser Test behandelt Hardwarebedarf, Lizenzgrenzen, den Unterschied zum gehosteten Dienst Fish Audio und Alternativen.",
-    "metaDescription": "Fish Speech erzeugt Sprache und klont Stimmen auf Ihrer eigenen GPU. VRAM-Bedarf, Lizenzgrenzen für die kommerzielle Nutzung und Alternativen.",
-    "twitterDescription": "Fish Speech im Test: lokales Voice Cloning, Hardware und Lizenzgrenzen. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "Fish Speech klont laut Fish Audio eine Stimme aus 10–30 Sekunden Audio auf Ihrer eigenen GPU. VRAM-Bedarf, Einrichtung, Lizenz und Alternativen.",
+    "twitterDescription": "Fish Speech im Test: Laut Fish Audio reichen 10–30 Sekunden Audio, um eine Stimme auf der eigenen GPU zu klonen. Hardware, Einrichtung und Lizenz.",
     "audience": "Entwickler und Hobbyanwender mit NVIDIA-GPU, die Sprache auf eigener Hardware erzeugen möchten.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -383,11 +445,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech ist ein Text-to-Speech-Projekt von Fish Audio, dessen Modelle auf Ihrer eigenen GPU laufen und eine Stimme aus einer kurzen Aufnahme nachbilden können.** Dieser Test stützt sich auf Repository, Lizenzen und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Fish Speech klont laut Entwickler Fish Audio eine Stimme auf Ihrer eigenen GPU mit dem Modell S2-Pro aus 10–30 Sekunden Referenzaudio.** Es ist ein Text-to-Speech-Projekt mit herunterladbaren Modellen; die Website fish.audio ist ein separater Cloud-Dienst.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann man Fish Speech privat und geschäftlich nutzen?",
-        "answer": "Privat ja, sofern Sie eine große NVIDIA-GPU haben. Geschäftlich sollten Sie zuerst die Lizenz lesen, denn die beiden aktuellen Modelle haben unterschiedliche Bedingungen.",
+        "answer": "Ja: Laut Entwickler reichen S2-Pro 10–30 Sekunden Referenzaudio, um eine Stimme auf Ihrer eigenen GPU nachzubilden. Privat brauchen Sie eine große Karte; für Unternehmen gilt: erst die Lizenz lesen, denn die beiden aktuellen Modelle haben verschiedene Bedingungen.",
         "bullets": [
           "S2-Pro braucht mindestens 24 GB GPU-Speicher, Drama 3 mindestens 48 GB.",
           "Ein Desktop-Installer war nicht zu finden; die Einrichtung läuft über Python oder Docker.",
@@ -416,6 +478,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelle und Lizenzen",
         "anchor": "models"
+      },
+      {
+        "label": "Fish Speech einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Daten und Grenzen",
@@ -463,6 +537,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3 und S2-Pro haben unterschiedliche Lizenzbedingungen.",
           "Die Website fish.audio ist ein separater, kostenpflichtiger Cloud-Dienst.",
           "Die neueste Version, Drama 3, ist als Vorabversion gekennzeichnet."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Nicht selbst getestet: Dieser Test stützt sich auf Repository, Lizenzen und Dokumentation."
+          }
         ]
       },
       "getIt": {
@@ -513,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Fish Speech": "7. Dezember 2026"
+            "Fish Speech": "29. Oktober 2026"
           },
           {
             "Merkmal": "Art",
@@ -542,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was Fish Speech macht",
         "content": [
           "**Fish Speech wandelt Text in Sprache um und kann eine Stimme anhand einer Referenzaufnahme nachahmen.** Es unterstützt mehrere Sprecher in einem Text und Steuerung über Anweisungen in natürlicher Sprache.",
-          "Der Entwickler nennt für S2-Pro rund hundert Sprachen und für Drama 3 rund 80 Sprachen und Dialekte. PromptQuorum hat die Sprachqualität in keiner davon getestet.",
+          "Der Entwickler nennt für S2-Pro rund hundert Sprachen und für Drama 3 rund 80 Sprachen und Dialekte.",
           "Drama 3 ist das neuere Modell und als Beta veröffentlicht. Die letzte als stabil markierte Version ist die deutlich ältere V1.5.1."
         ]
       },
@@ -590,6 +670,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Fish Speech einrichten",
+        "content": [
+          "**Die Schritte folgen der Installationsanleitung des Entwicklers für Linux oder WSL mit NVIDIA-GPU und S2-Pro.**"
+        ],
+        "numberedItems": [
+          "Systempakete installieren: `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "Das Repository mit `git clone https://github.com/fishaudio/fish-speech` klonen und den Ordner öffnen.",
+          "Umgebung anlegen: `conda create -n fish-speech python=3.12`, dann `conda activate fish-speech`.",
+          "GPU-Variante installieren: `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "Die Hugging-Face-CLI mit `pip install -U \"huggingface_hub[cli]\"` installieren und die Gewichte laden: `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "Den API-Server nur auf dem eigenen Rechner starten: `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "Quelle: [Installationsanleitung](https://speech.fish.audio/install/) und [Inferenz-Anleitung](https://speech.fish.audio/inference/). Das Beispiel des Entwicklers lauscht auf 0.0.0.0; 127.0.0.1 hält den Server auf diesem Rechner. Docker-Images mit Weboberfläche sind ebenfalls dokumentiert."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Stimme einmal speichern.** Eine kurze Aufnahme samt Transkript an `/v1/references/add` senden und dann mit `--reference_id` aufrufen.",
+          "**Vortrag steuern.** Bei S2-Pro ändern Tags wie `[pause]`, `[excited]` oder `[whisper]` im Text die Sprechweise.",
+          "**Dialoge.** Drama 3 nimmt die Sprecher-Tags `<|speaker:0|>` bis `<|speaker:15|>` für mehrere Stimmen in einem Text.",
+          "**In Skripte einbauen.** Der API-Server antwortet auf `/v1/tts` und liefert WAV, PCM, MP3 oder Opus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Drama 3 auf falscher Hardware.** Es läuft nur auf NVIDIA-GPUs, nicht auf CPU, Apple MPS oder AMD ROCm.",
+          "**Referenzaudio ohne Transkript.** Zum Klonen wird auch der Text der Aufnahme gebraucht.",
+          "**`--compile`, wo es nicht unterstützt wird.** Mit Drama 3 geht es nicht, und unter Windows und macOS nennt die Anleitung es als nicht unterstützt.",
+          "**Ältere GPU ohne bfloat16.** Bei S2-Pro die Option `--half` probieren.",
+          "**Offener Server.** Brauchen andere Rechner Zugriff, vor dem Lauschen auf 0.0.0.0 `--api-key` setzen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Daten und Grenzen",
@@ -598,11 +715,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Texte und Audio auf fish.audio verarbeitet der Cloud-Dienst des Unternehmens nach eigenen Bedingungen. Der Plus-Tarif stand am 18. Dezember 2026 mit 11 USD pro Monat auf der Seite.",
-          "Eine Angabe des Entwicklers, dass die selbst gehostete Software vollständig offline arbeitet, fanden wir nicht; PromptQuorum hat den Datenverkehr nicht untersucht.",
+          "Eine Angabe des Entwicklers, dass die selbst gehostete Software vollständig offline arbeitet, fanden wir nicht.",
           "Beide Lizenzen verlangen die Einhaltung des Rechts bei der Nutzung der Ergebnisse. Klonen Sie keine Stimme einer echten Person ohne deren Einwilligung.",
           "Wer die Software oder ein darauf aufbauendes Produkt weitergibt, hat Namensnennungspflichten, darunter „Built with Fish Audio“.",
           "Die Lizenz nennt 39 AI, INC., die Nutzungsbedingungen der Website Hanabi AI Inc. mit Registrierung in Delaware."
-        ]
+        ],
+        "note": "Preise in US-Dollar; die Preise in Deutschland können abweichen."
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -693,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -704,8 +822,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Fish Speech: clonación de voz y texto a voz en local",
     "seoTitle": "Fish Speech: texto a voz y clonación de voz en local",
     "intro": "Fish Speech es un proyecto de texto a voz con clonación cuyos modelos puedes ejecutar en tu propia GPU. Aquí ves el hardware que pide, qué permite su licencia, en qué se diferencia del servicio alojado Fish Audio y qué alternativas hay.",
-    "metaDescription": "Fish Speech genera voz y clona voces en tu propia GPU. Consulta la VRAM necesaria, los límites de la licencia para uso comercial y las alternativas.",
-    "twitterDescription": "Análisis de Fish Speech: clonación de voz local, hardware y licencia. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Fish Speech clona una voz con 10–30 segundos de audio en tu propia GPU, según Fish Audio. VRAM necesaria, instalación, licencia y alternativas.",
+    "twitterDescription": "Fish Speech: según Fish Audio, bastan 10–30 segundos de audio para clonar una voz en tu propia GPU. Hardware, instalación y condiciones de licencia.",
     "audience": "Desarrolladores y aficionados con GPU NVIDIA que quieren generar voz en su propio hardware.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -726,11 +844,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech es un proyecto de texto a voz de Fish Audio cuyos modelos se ejecutan en tu propia GPU y pueden imitar una voz a partir de una grabación corta.** Este análisis se basa en el repositorio, las licencias y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**Fish Speech puede clonar una voz en tu propia GPU con 10–30 segundos de audio de referencia con su modelo S2-Pro, según su desarrollador, Fish Audio.** Es un proyecto de texto a voz con modelos descargables; la web fish.audio es un servicio en la nube aparte.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Se puede usar Fish Speech en casa y en una empresa?",
-        "answer": "En casa sí, si tienes una GPU NVIDIA grande. En una empresa, lee antes la licencia, porque los dos modelos actuales tienen condiciones distintas.",
+        "answer": "Sí: según el desarrollador, con S2-Pro bastan 10–30 segundos de audio de referencia para reproducir una voz en tu propia GPU. En casa necesitas una tarjeta grande; para una empresa, lee antes la licencia, porque los dos modelos actuales tienen condiciones distintas.",
         "bullets": [
           "S2-Pro pide al menos 24 GB de memoria de GPU y Drama 3 al menos 48 GB.",
           "No se encontró instalador de escritorio; se instala con Python o Docker.",
@@ -759,6 +877,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos y licencias",
         "anchor": "models"
+      },
+      {
+        "label": "Cómo instalar Fish Speech",
+        "anchor": "setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datos y límites",
@@ -806,6 +936,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3 y S2-Pro tienen licencias distintas.",
           "La web fish.audio es un servicio en la nube aparte y de pago.",
           "La versión más nueva, Drama 3, figura como versión preliminar."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sin pruebas propias: esta reseña se basa en el repositorio, las licencias y la documentación."
+          }
         ]
       },
       "getIt": {
@@ -856,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Fish Speech": "7 de diciembre de 2026"
+            "Fish Speech": "29 de octubre de 2026"
           },
           {
             "Atributo": "Tipo",
@@ -885,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qué hace Fish Speech",
         "content": [
           "**Fish Speech convierte texto en voz y puede imitar una voz a partir de una grabación de referencia.** Admite varios hablantes en un texto y control mediante instrucciones en lenguaje natural.",
-          "El desarrollador indica unos cien idiomas para S2-Pro y unos 80 idiomas y dialectos para Drama 3. PromptQuorum no ha probado la calidad en ninguno.",
+          "El desarrollador indica unos cien idiomas para S2-Pro y unos 80 idiomas y dialectos para Drama 3.",
           "Drama 3 es el modelo más nuevo y se publica como beta. La última versión marcada como estable es la V1.5.1, mucho más antigua."
         ]
       },
@@ -933,6 +1069,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Fish Speech",
+        "content": [
+          "**Los pasos siguen la guía de instalación del desarrollador para Linux o WSL con GPU NVIDIA y S2-Pro.**"
+        ],
+        "numberedItems": [
+          "Instala los paquetes del sistema: `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "Clona el repositorio con `git clone https://github.com/fishaudio/fish-speech` y abre la carpeta.",
+          "Crea un entorno: `conda create -n fish-speech python=3.12` y después `conda activate fish-speech`.",
+          "Instala la versión para GPU: `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "Instala la CLI de Hugging Face con `pip install -U \"huggingface_hub[cli]\"` y descarga los pesos: `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "Inicia el servidor API solo en tu equipo: `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "Fuente: [guía de instalación](https://speech.fish.audio/install/) y [guía de inferencia](https://speech.fish.audio/inference/). El ejemplo del desarrollador escucha en 0.0.0.0; con 127.0.0.1 el servidor queda en este equipo. También hay imágenes Docker documentadas con interfaz web."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Guarda una voz una vez.** Envía una grabación corta y su transcripción a `/v1/references/add` y llámala con `--reference_id`.",
+          "**Dirige la interpretación.** Con S2-Pro, etiquetas como `[pause]`, `[excited]` o `[whisper]` cambian la lectura de un pasaje.",
+          "**Diálogos.** Drama 3 admite etiquetas de hablante de `<|speaker:0|>` a `<|speaker:15|>` para varias voces en un texto.",
+          "**Intégralo en un script.** El servidor API responde en `/v1/tts` y devuelve WAV, PCM, MP3 u Opus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Drama 3 en hardware equivocado.** Solo funciona en GPU NVIDIA, no en CPU, Apple MPS ni AMD ROCm.",
+          "**Audio de referencia sin transcripción.** Para clonar también hace falta el texto de la grabación.",
+          "**Usar `--compile` donde no se admite.** No funciona con Drama 3 y la guía lo indica como no compatible con Windows y macOS.",
+          "**GPU antigua sin bfloat16.** Con S2-Pro, prueba la opción `--half`.",
+          "**Servidor abierto.** Si otros equipos necesitan acceso, define `--api-key` antes de escuchar en 0.0.0.0."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datos y límites",
@@ -941,11 +1114,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "El texto y el audio usados en fish.audio los procesa el servicio en la nube de la empresa según sus condiciones. El plan Plus figuraba a 11 USD al mes el 18 de diciembre de 2026.",
-          "El desarrollador no afirma que el software autoalojado funcione totalmente sin conexión, y PromptQuorum no ha inspeccionado su tráfico.",
+          "El desarrollador no afirma que el software autoalojado funcione totalmente sin conexión.",
           "Ambas licencias exigen cumplir la ley al usar los resultados. No clones la voz de una persona real sin su consentimiento.",
           "Distribuir el software o un producto basado en él conlleva obligaciones de atribución, como «Built with Fish Audio».",
           "La licencia nombra a 39 AI, INC. y las condiciones de la web a Hanabi AI Inc., registrada en Delaware."
-        ]
+        ],
+        "note": "Los precios en tu país pueden variar según impuestos locales."
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -1036,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1044,11 +1218,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-fr.webp",
-    "title": "Fish Speech : clonage vocal et synthèse vocale en local",
-    "seoTitle": "Fish Speech : synthèse et clonage vocal en local",
+    "title": "Fish Speech Test : clonage vocal Fish Audio sur votre GPU",
+    "seoTitle": "Fish Speech Test : clonage vocal Fish Audio sur votre GPU",
     "intro": "Fish Speech est un projet de synthèse vocale avec clonage dont les modèles peuvent tourner sur votre propre GPU. Voici le matériel requis, ce que permet la licence, la différence avec le service hébergé Fish Audio et les alternatives.",
-    "metaDescription": "Fish Speech génère de la parole et clone des voix sur votre propre GPU. VRAM requise, limites de licence pour l’usage commercial et alternatives.",
-    "twitterDescription": "Avis sur Fish Speech : clonage vocal local, matériel et licence. Sources vérifiées, sans test pratique.",
+    "metaDescription": "Selon Fish Audio, Fish Speech clone une voix à partir de 10 à 30 s d’audio sur votre GPU. VRAM requise, installation, licence et alternatives.",
+    "twitterDescription": "Test de Fish Speech : selon Fish Audio, 10 à 30 secondes d’audio suffisent pour cloner une voix sur votre GPU. Matériel, installation et licence.",
     "audience": "Développeurs et amateurs disposant d’un GPU NVIDIA qui veulent générer de la parole sur leur matériel.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1069,11 +1243,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech est un projet de synthèse vocale de Fish Audio dont les modèles tournent sur votre GPU et peuvent imiter une voix à partir d’un court enregistrement.** Cet avis s’appuie sur le dépôt, les licences et la documentation, sans test pratique.",
+    "leadAnswerBlock": "**Fish Speech peut cloner une voix sur votre propre GPU à partir de 10 à 30 secondes d’audio de référence avec son modèle S2-Pro, selon son développeur Fish Audio.** C’est un projet de synthèse vocale aux modèles téléchargeables ; le site fish.audio est un service cloud distinct.",
     "quickAnswerTop": {
       "fr": {
         "question": "Peut-on utiliser Fish Speech chez soi et en entreprise ?",
-        "answer": "Chez soi, oui, avec un gros GPU NVIDIA. En entreprise, lisez d’abord la licence, car les deux modèles actuels ont des conditions différentes.",
+        "answer": "Oui : selon le développeur, 10 à 30 secondes d’audio de référence suffisent à S2-Pro pour reproduire une voix sur votre GPU. Chez vous, il faut une grosse carte ; pour une entreprise, lisez d’abord la licence, car les deux modèles actuels ont des conditions différentes.",
         "bullets": [
           "S2-Pro demande au moins 24 Go de mémoire GPU, Drama 3 au moins 48 Go.",
           "Aucun installateur de bureau trouvé ; installation par Python ou Docker.",
@@ -1102,6 +1276,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles et licences",
         "anchor": "models"
+      },
+      {
+        "label": "Comment installer Fish Speech",
+        "anchor": "setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Données et limites",
@@ -1149,6 +1335,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3 et S2-Pro ont des licences différentes.",
           "Le site fish.audio est un service cloud distinct et payant.",
           "La version la plus récente, Drama 3, est une préversion."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Non testé par nos soins : cet article s’appuie sur le dépôt, les licences et la documentation."
+          }
         ]
       },
       "getIt": {
@@ -1199,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "Fish Speech": "7 décembre 2026"
+            "Fish Speech": "29 octobre 2026"
           },
           {
             "Critère": "Type",
@@ -1228,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que fait Fish Speech",
         "content": [
           "**Fish Speech transforme du texte en parole et peut imiter une voix à partir d’un enregistrement de référence.** Il gère plusieurs locuteurs dans un texte et un pilotage par instructions en langage naturel.",
-          "Le développeur annonce une centaine de langues pour S2-Pro et environ 80 langues et dialectes pour Drama 3. PromptQuorum n’en a testé aucune.",
+          "Le développeur annonce une centaine de langues pour S2-Pro et environ 80 langues et dialectes pour Drama 3.",
           "Drama 3 est le modèle le plus récent, publié en bêta. La dernière version marquée stable est la V1.5.1, bien plus ancienne."
         ]
       },
@@ -1276,6 +1468,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Comment installer Fish Speech",
+        "content": [
+          "**Les étapes suivent le guide d’installation du développeur pour Linux ou WSL avec un GPU NVIDIA et S2-Pro.**"
+        ],
+        "numberedItems": [
+          "Installez les paquets système : `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "Clonez le dépôt avec `git clone https://github.com/fishaudio/fish-speech` et ouvrez le dossier.",
+          "Créez un environnement : `conda create -n fish-speech python=3.12`, puis `conda activate fish-speech`.",
+          "Installez la version GPU : `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "Installez la CLI Hugging Face avec `pip install -U \"huggingface_hub[cli]\"` et téléchargez les poids : `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "Démarrez le serveur API sur votre machine uniquement : `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "Source : [guide d’installation](https://speech.fish.audio/install/) et [guide d’inférence](https://speech.fish.audio/inference/). L’exemple du développeur écoute sur 0.0.0.0 ; 127.0.0.1 garde le serveur sur cet ordinateur. Des images Docker avec interface web sont aussi documentées."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Enregistrez une voix une fois.** Envoyez un court enregistrement et sa transcription à `/v1/references/add`, puis appelez-la avec `--reference_id`.",
+          "**Dirigez l’interprétation.** Avec S2-Pro, des balises comme `[pause]`, `[excited]` ou `[whisper]` changent la lecture d’un passage.",
+          "**Dialogues.** Drama 3 accepte les balises de locuteur `<|speaker:0|>` à `<|speaker:15|>` pour plusieurs voix dans un texte.",
+          "**Intégrez-le à un script.** Le serveur API répond sur `/v1/tts` et renvoie du WAV, PCM, MP3 ou Opus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Drama 3 sur le mauvais matériel.** Il ne tourne que sur GPU NVIDIA, pas sur CPU, Apple MPS ni AMD ROCm.",
+          "**Audio de référence sans transcription.** Le clonage demande aussi le texte de l’enregistrement.",
+          "**Utiliser `--compile` là où il n’est pas pris en charge.** Il ne fonctionne pas avec Drama 3, et le guide l’indique comme non pris en charge sous Windows et macOS.",
+          "**GPU ancien sans bfloat16.** Avec S2-Pro, essayez l’option `--half`.",
+          "**Serveur ouvert.** Si d’autres machines doivent y accéder, définissez `--api-key` avant d’écouter sur 0.0.0.0."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Données et limites",
@@ -1284,11 +1513,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Les textes et audios utilisés sur fish.audio sont traités par le service cloud de l’entreprise selon ses conditions. L’offre Plus était affichée à 11 USD par mois le 18 décembre 2026.",
-          "Le développeur n’indique pas que le logiciel auto-hébergé fonctionne entièrement hors ligne, et PromptQuorum n’a pas analysé son trafic.",
+          "Le développeur n’indique pas que le logiciel auto-hébergé fonctionne entièrement hors ligne.",
           "Les deux licences imposent de respecter la loi dans l’usage des résultats. Ne clonez pas la voix d’une personne réelle sans son consentement.",
           "Diffuser le logiciel ou un produit qui l’utilise impose des mentions, dont « Built with Fish Audio ».",
           "La licence cite 39 AI, INC., les conditions du site Hanabi AI Inc., enregistrée au Delaware."
-        ]
+        ],
+        "note": "Prix en dollars US ; les prix en France peuvent varier."
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -1379,7 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1390,8 +1620,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Fish Speechレビュー：ローカル音声合成と音声クローン",
     "seoTitle": "Fish Speechレビュー：ローカル音声合成とクローン",
     "intro": "Fish Speechは音声クローンに対応した音声合成プロジェクトで、モデルは自分のGPUで実行できます。必要なハードウェア、ライセンスの範囲、クラウド版Fish Audioとの違い、代替ツールを説明します。",
-    "metaDescription": "Fish Speechは自分のGPUで音声合成と音声クローンを実行できます。必要なVRAM、商用利用のライセンス制限、代替ツールを解説します。",
-    "twitterDescription": "Fish Speechレビュー：ローカル音声クローン、必要環境、ライセンス。出典確認済み、実機テストなし。",
+    "metaDescription": "Fish Audioによると、Fish Speechは10〜30秒の音声から自分のGPUで声を複製できます。必要VRAM、導入手順、ライセンス、代替を解説。",
+    "twitterDescription": "Fish Speechレビュー：開発元によると10〜30秒の参照音声で自分のGPU上に声を再現できます。必要環境、導入手順、ライセンス条件を解説。",
     "audience": "NVIDIA GPUを持ち、手元の環境で音声を生成したい開発者や愛好者。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1412,11 +1642,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish SpeechはFish Audioの音声合成プロジェクトで、モデルは自分のGPUで動き、短い録音から声を模倣できます。** 本記事はリポジトリ、ライセンス、ドキュメントに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**開発元のFish Audioによると、Fish SpeechはS2-Proモデルで10〜30秒の参照音声から自分のGPUで声を複製できます。**モデルをダウンロードして使う音声合成プロジェクトで、Webサイトfish.audioは別のクラウドサービスです。",
     "quickAnswerTop": {
       "ja": {
         "question": "Fish Speechは個人でも仕事でも使えますか？",
-        "answer": "大容量のNVIDIA GPUがあれば個人利用は可能です。仕事で使う場合は、現行2モデルで条件が異なるため、先にライセンスを確認してください。",
+        "answer": "使えます。開発元によると、S2-Proは10〜30秒の参照音声で自分のGPU上に声を再現できます。自宅では大容量のGPUが必要です。業務利用では先にライセンスを確認してください。現行の2モデルは条件が異なります。",
         "bullets": [
           "S2-Proは24GB以上、Drama 3は48GB以上のGPUメモリが必要です。",
           "デスクトップ用インストーラーは見つからず、PythonまたはDockerで導入します。",
@@ -1445,6 +1675,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "モデルとライセンス",
         "anchor": "models"
+      },
+      {
+        "label": "Fish Speechの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データと制限",
@@ -1492,6 +1734,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3とS2-Proはライセンス条件が異なります。",
           "fish.audioのサイトは別の有料クラウドサービスです。",
           "最新のDrama 3はプレリリース扱いです。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "実機テストはしていません。本記事はリポジトリ、ライセンス、ドキュメントに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1542,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Fish Speech": "2026年12月7日"
+            "Fish Speech": "2026年10月29日"
           },
           {
             "項目": "種類",
@@ -1571,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fish Speechでできること",
         "content": [
           "**Fish Speechは文章を音声に変換し、参照録音をもとに声を模倣できます。** 1つの文章内の複数話者と、自然言語の指示による制御に対応します。",
-          "開発者はS2-Proで約100言語、Drama 3で約80の言語・方言を挙げています。PromptQuorumはいずれの品質も検証していません。",
+          "開発者はS2-Proで約100言語、Drama 3で約80の言語・方言を挙げています。",
           "Drama 3は新しいモデルで、ベータとして公開されています。安定版とされる最後のリリースは、かなり古いV1.5.1です。"
         ]
       },
@@ -1619,6 +1867,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Fish Speechの導入手順",
+        "content": [
+          "**手順は開発元のインストールガイドに沿っています（LinuxまたはWSL、NVIDIA GPU、S2-Pro）。**"
+        ],
+        "numberedItems": [
+          "システムパッケージを入れます：`apt install portaudio19-dev libsox-dev ffmpeg`。",
+          "`git clone https://github.com/fishaudio/fish-speech` でリポジトリを取得し、そのフォルダを開きます。",
+          "環境を作成します：`conda create -n fish-speech python=3.12`、続けて `conda activate fish-speech`。",
+          "GPU版をインストールします：`pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`。",
+          "`pip install -U \"huggingface_hub[cli]\"` でHugging Face CLIを入れ、重みを取得します：`hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`。",
+          "APIサーバーを自分のPC内だけで起動します：`python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`。"
+        ],
+        "note": "出典：[インストールガイド](https://speech.fish.audio/install/)と[推論ガイド](https://speech.fish.audio/inference/)。開発元の例は0.0.0.0で待ち受けます。127.0.0.1ならサーバーはこのPC内にとどまります。Web UI付きのDockerイメージも案内されています。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**声を一度登録する。** 短い録音とその書き起こしを `/v1/references/add` に送り、`--reference_id` で呼び出します。",
+          "**読み方を指定する。** S2-Proでは `[pause]`、`[excited]`、`[whisper]` などのタグで読み方が変わります。",
+          "**会話を作る。** Drama 3は `<|speaker:0|>` から `<|speaker:15|>` の話者タグで、1つの文章に複数の声を使えます。",
+          "**スクリプトに組み込む。** APIサーバーは `/v1/tts` で応答し、WAV、PCM、MP3、Opusを返せます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**Drama 3を非対応の環境で使う。** 動くのはNVIDIA GPUのみで、CPU、Apple MPS、AMD ROCmは非対応です。",
+          "**参照音声の書き起こしがない。** 複製には録音内容のテキストも必要です。",
+          "**非対応の環境で `--compile` を使う。** Drama 3では使えず、WindowsとmacOSも非対応と記載されています。",
+          "**bfloat16のない古いGPU。** S2-Proでは `--half` を試してください。",
+          "**サーバーを公開したままにする。** 他のPCから使うなら、0.0.0.0で待ち受ける前に `--api-key` を設定してください。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データと制限",
@@ -1627,11 +1912,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "fish.audioで使う文章と音声は、同社のクラウドで独自の規約に基づき処理されます。2026年12月18日時点のPlusプランは月額11米ドルでした。",
-          "自己ホスト版が完全にオフラインで動くとは開発者は述べておらず、PromptQuorumは通信を調査していません。",
+          "自己ホスト版が完全にオフラインで動くとは開発者は述べていません。",
           "両ライセンスは出力の利用で法令順守を求めます。実在の人の声を同意なくクローンしないでください。",
           "ソフトや派生製品を配布する場合は「Built with Fish Audio」などの表示義務があります。",
           "ライセンスは39 AI, INC.を、サイトの規約はデラウェア州登記のHanabi AI Inc.を名指ししています。"
-        ]
+        ],
+        "note": "価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -1722,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -1730,11 +2016,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-zh.webp",
-    "title": "Fish Speech评测：本地语音克隆与文字转语音",
-    "seoTitle": "Fish Speech评测：本地部署文字转语音与语音克隆",
+    "title": "Fish Speech评测：Fish Audio 本地语音克隆",
+    "seoTitle": "Fish Speech评测：Fish Audio 本地语音克隆",
     "intro": "Fish Speech是支持语音克隆的文字转语音项目，模型可以在你自己的GPU上运行。本文介绍硬件需求、许可证范围、与托管服务Fish Audio的区别以及替代工具。",
-    "metaDescription": "Fish Speech可在自有GPU上生成语音、克隆声音。本文介绍S2-Pro与Drama 3所需的显存、许可证对商业使用的限制、与云服务fish.audio的区别以及可替代的工具。",
-    "twitterDescription": "Fish Speech评测：本地语音克隆、硬件需求与许可证限制。已核对来源，未亲自实测。",
+    "metaDescription": "据开发商 Fish Audio 介绍，Fish Speech 用10至30秒音频即可在自有GPU上克隆声音。本文说明显存需求、安装步骤、许可证与替代工具。",
+    "twitterDescription": "Fish Speech评测：开发商称10至30秒参考音频即可在自有GPU上克隆声音。介绍硬件需求、安装步骤与许可证条款。",
     "audience": "拥有NVIDIA显卡、想在自己硬件上生成语音的开发者和爱好者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1755,11 +2041,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech是Fish Audio的文字转语音项目，模型在你自己的GPU上运行，可根据一段短录音模仿声音。** 本文依据代码仓库、许可证和文档撰写，未做实机测试。",
+    "leadAnswerBlock": "**据开发商 Fish Audio 介绍，Fish Speech 的 S2-Pro 模型只需10至30秒参考音频，就能在你自己的GPU上克隆声音。**它是可下载模型的文字转语音项目；fish.audio 网站是另一项云服务。",
     "quickAnswerTop": {
       "zh": {
         "question": "Fish Speech能在家用和商用吗？",
-        "answer": "有大显存NVIDIA显卡就可以个人使用。商用前请先阅读许可证，因为两个现行模型的条款不同。",
+        "answer": "可以。开发商称，S2-Pro 用10至30秒参考音频就能在你自己的GPU上复现音色。家用需要大显存显卡；商用请先阅读许可证，因为两款现行模型的条款不同。",
         "bullets": [
           "S2-Pro至少需要24GB显存，Drama 3至少需要48GB。",
           "未找到桌面安装包，需用Python或Docker部署。",
@@ -1788,6 +2074,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "模型与许可证",
         "anchor": "models"
+      },
+      {
+        "label": "如何安装 Fish Speech",
+        "anchor": "setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据与限制",
@@ -1835,6 +2133,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3与S2-Pro的许可条款不同。",
           "fish.audio网站是单独的付费云服务。",
           "最新的Drama 3标记为预发布版。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "未亲自实测：本文依据代码仓库、许可证和文档撰写。"
+          }
         ]
       },
       "getIt": {
@@ -1885,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最近更新",
-            "Fish Speech": "2026年12月7日"
+            "Fish Speech": "2026年10月29日"
           },
           {
             "项目": "类型",
@@ -1914,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fish Speech能做什么",
         "content": [
           "**Fish Speech把文字转成语音，并可依据参考录音模仿声音。** 支持一段文本中的多位说话人，以及用自然语言指令进行控制。",
-          "开发者称S2-Pro支持约一百种语言，Drama 3支持约80种语言和方言。PromptQuorum未测试其中任何一种的效果。",
+          "开发者称S2-Pro支持约一百种语言，Drama 3支持约80种语言和方言。",
           "Drama 3是较新的模型，以测试版发布。最后一个标记为稳定的版本是年代早得多的V1.5.1。"
         ]
       },
@@ -1962,6 +2266,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Fish Speech",
+        "content": [
+          "**以下步骤依据开发商的安装指南（Linux 或 WSL、NVIDIA GPU、S2-Pro）。**"
+        ],
+        "numberedItems": [
+          "安装系统依赖：`apt install portaudio19-dev libsox-dev ffmpeg`。",
+          "用 `git clone https://github.com/fishaudio/fish-speech` 克隆仓库并进入该目录。",
+          "创建环境：`conda create -n fish-speech python=3.12`，然后 `conda activate fish-speech`。",
+          "安装GPU版本：`pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`。",
+          "用 `pip install -U \"huggingface_hub[cli]\"` 安装 Hugging Face CLI，并下载权重：`hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`。",
+          "仅在本机启动API服务器：`python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`。"
+        ],
+        "note": "来源：[安装指南](https://speech.fish.audio/install/)和[推理指南](https://speech.fish.audio/inference/)。开发商示例监听 0.0.0.0；使用 127.0.0.1 则服务器只对本机开放。官方也提供带网页界面的 Docker 镜像。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**声音保存一次。** 将一段短录音及其文字稿发送到 `/v1/references/add`，之后用 `--reference_id` 调用。",
+          "**控制语气。** 在 S2-Pro 中用 `[pause]`、`[excited]`、`[whisper]` 等标签改变朗读方式。",
+          "**制作对话。** Drama 3 支持 `<|speaker:0|>` 至 `<|speaker:15|>` 说话人标签，一段文本可用多个声音。",
+          "**接入脚本。** API服务器在 `/v1/tts` 响应请求，可返回 WAV、PCM、MP3 或 Opus。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**在不支持的硬件上运行 Drama 3。** 它仅支持 NVIDIA GPU，不支持 CPU、Apple MPS 和 AMD ROCm。",
+          "**参考音频没有文字稿。** 克隆还需要录音对应的文本。",
+          "**在不支持的环境使用 `--compile`。** Drama 3 不支持，指南也注明 Windows 和 macOS 不支持。",
+          "**老显卡没有 bfloat16。** S2-Pro 可尝试 `--half` 选项。",
+          "**服务器对外开放。** 如需其他电脑访问，监听 0.0.0.0 前请先设置 `--api-key`。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据与限制",
@@ -1970,7 +2311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "在fish.audio上使用的文本和音频由该公司的云服务按其条款处理。2026年12月18日页面显示Plus套餐为每月11美元。",
-          "开发者并未声明自部署软件可完全离线运行，PromptQuorum也未检查其网络流量。",
+          "开发者并未声明自部署软件可完全离线运行。",
           "两份许可证都要求在使用生成结果时遵守法律。未经同意，请勿克隆真实人物的声音。",
           "分发该软件或基于它的产品需履行署名义务，包括标注“Built with Fish Audio”。",
           "许可证署名为39 AI, INC.，而网站条款写的是在特拉华州注册的Hanabi AI Inc.。"
@@ -2065,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2073,11 +2414,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-pt.webp",
-    "title": "Fish Speech: clonagem de voz e texto para fala local",
-    "seoTitle": "Fish Speech: texto para fala e clonagem de voz local",
+    "title": "Análise do Fish Speech: voz clonada na sua própria GPU",
+    "seoTitle": "Análise do Fish Speech: voz clonada na sua própria GPU",
     "intro": "O Fish Speech é um projeto de texto para fala com clonagem de voz cujos modelos podem rodar na sua própria GPU. Veja o hardware exigido, o que a licença permite, a diferença para o serviço hospedado Fish Audio e as alternativas.",
-    "metaDescription": "O Fish Speech gera fala e clona vozes na sua própria GPU. Veja a VRAM necessária, os limites da licença para uso comercial e as alternativas.",
-    "twitterDescription": "Análise do Fish Speech: clonagem de voz local, hardware e licença. Fontes conferidas, sem teste próprio.",
+    "metaDescription": "Segundo a Fish Audio, o Fish Speech clona uma voz com 10–30 segundos de áudio na sua GPU. VRAM necessária, instalação, licença e alternativas.",
+    "twitterDescription": "Análise do Fish Speech: segundo a Fish Audio, 10–30 segundos de áudio bastam para clonar uma voz na sua GPU. Hardware, instalação e licença.",
     "audience": "Desenvolvedores e entusiastas com placa NVIDIA que querem gerar fala no próprio hardware.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2098,11 +2439,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**O Fish Speech é um projeto de texto para fala da Fish Audio cujos modelos rodam na sua GPU e conseguem imitar uma voz a partir de uma gravação curta.** Esta análise se baseia no repositório, nas licenças e na documentação, sem teste próprio.",
+    "leadAnswerBlock": "**O Fish Speech consegue clonar uma voz na sua própria GPU com 10–30 segundos de áudio de referência com o modelo S2-Pro, segundo a desenvolvedora Fish Audio.** É um projeto de texto para voz com modelos para download; o site fish.audio é um serviço em nuvem separado.",
     "quickAnswerTop": {
       "pt": {
         "question": "Dá para usar o Fish Speech em casa e na empresa?",
-        "answer": "Em casa, sim, se você tiver uma placa NVIDIA grande. Na empresa, leia antes a licença, porque os dois modelos atuais têm condições diferentes.",
+        "answer": "Sim: segundo a desenvolvedora, 10–30 segundos de áudio de referência bastam para o S2-Pro reproduzir uma voz na sua GPU. Em casa, você precisa de uma placa grande; para empresas, leia antes a licença, porque os dois modelos atuais têm termos diferentes.",
         "bullets": [
           "O S2-Pro exige ao menos 24 GB de memória de GPU; o Drama 3, ao menos 48 GB.",
           "Não foi encontrado instalador de desktop; a instalação é via Python ou Docker.",
@@ -2131,6 +2472,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos e licenças",
         "anchor": "models"
+      },
+      {
+        "label": "Como instalar o Fish Speech",
+        "anchor": "setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Dados e limites",
@@ -2178,6 +2531,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3 e S2-Pro têm licenças diferentes.",
           "O site fish.audio é um serviço de nuvem separado e pago.",
           "A versão mais nova, Drama 3, é uma pré-versão."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Sem teste próprio: esta análise se baseia no repositório, nas licenças e na documentação."
+          }
         ]
       },
       "getIt": {
@@ -2228,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Fish Speech": "7 de dezembro de 2026"
+            "Fish Speech": "29 de outubro de 2026"
           },
           {
             "Atributo": "Tipo",
@@ -2257,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que o Fish Speech faz",
         "content": [
           "**O Fish Speech transforma texto em fala e pode imitar uma voz a partir de uma gravação de referência.** Aceita vários locutores em um texto e controle por instruções em linguagem natural.",
-          "O desenvolvedor cita cerca de cem idiomas para o S2-Pro e cerca de 80 idiomas e dialetos para o Drama 3. A PromptQuorum não testou a qualidade em nenhum.",
+          "O desenvolvedor cita cerca de cem idiomas para o S2-Pro e cerca de 80 idiomas e dialetos para o Drama 3.",
           "O Drama 3 é o modelo mais novo e saiu como beta. A última versão marcada como estável é a V1.5.1, bem mais antiga."
         ]
       },
@@ -2305,6 +2664,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Fish Speech",
+        "content": [
+          "**Os passos seguem o guia de instalação da desenvolvedora para Linux ou WSL com GPU NVIDIA e S2-Pro.**"
+        ],
+        "numberedItems": [
+          "Instale os pacotes do sistema: `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "Clone o repositório com `git clone https://github.com/fishaudio/fish-speech` e abra a pasta.",
+          "Crie um ambiente: `conda create -n fish-speech python=3.12` e depois `conda activate fish-speech`.",
+          "Instale a versão para GPU: `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "Instale a CLI do Hugging Face com `pip install -U \"huggingface_hub[cli]\"` e baixe os pesos: `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "Inicie o servidor de API apenas no seu computador: `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "Fonte: [guia de instalação](https://speech.fish.audio/install/) e [guia de inferência](https://speech.fish.audio/inference/). O exemplo da desenvolvedora escuta em 0.0.0.0; com 127.0.0.1 o servidor fica neste computador. Também há imagens Docker documentadas com interface web."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Salve uma voz uma vez.** Envie uma gravação curta e a transcrição para `/v1/references/add` e chame-a com `--reference_id`.",
+          "**Dirija a interpretação.** No S2-Pro, marcações como `[pause]`, `[excited]` ou `[whisper]` mudam a leitura de um trecho.",
+          "**Diálogos.** O Drama 3 aceita marcações de falante de `<|speaker:0|>` a `<|speaker:15|>` para várias vozes em um texto.",
+          "**Use em um script.** O servidor de API responde em `/v1/tts` e devolve WAV, PCM, MP3 ou Opus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Drama 3 no hardware errado.** Ele só roda em GPU NVIDIA, não em CPU, Apple MPS ou AMD ROCm.",
+          "**Áudio de referência sem transcrição.** A clonagem também precisa do texto da gravação.",
+          "**Usar `--compile` onde não há suporte.** Não funciona com o Drama 3, e o guia indica que não há suporte no Windows e no macOS.",
+          "**GPU antiga sem bfloat16.** No S2-Pro, tente a opção `--half`.",
+          "**Servidor aberto.** Se outros computadores precisarem de acesso, defina `--api-key` antes de escutar em 0.0.0.0."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Dados e limites",
@@ -2313,11 +2709,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Textos e áudios usados no fish.audio são processados pelo serviço de nuvem da empresa conforme os termos dela. O plano Plus aparecia a US$ 11 por mês em 18 de dezembro de 2026.",
-          "O desenvolvedor não afirma que o software auto-hospedado funcione totalmente offline, e a PromptQuorum não inspecionou o tráfego.",
+          "O desenvolvedor não afirma que o software auto-hospedado funcione totalmente offline.",
           "As duas licenças exigem cumprir a lei ao usar os resultados. Não clone a voz de uma pessoa real sem consentimento.",
           "Distribuir o software ou um produto baseado nele traz obrigações de crédito, como “Built with Fish Audio”.",
           "A licença cita a 39 AI, INC., e os termos do site citam a Hanabi AI Inc., registrada em Delaware."
-        ]
+        ],
+        "note": "Os preços no Brasil podem variar bastante devido a impostos de importação."
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -2408,7 +2805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2416,11 +2813,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-ar.webp",
-    "title": "مراجعة Fish Speech: استنساخ الصوت وتحويل النص محليًا",
-    "seoTitle": "مراجعة Fish Speech: تحويل النص إلى كلام محليًا",
+    "title": "مراجعة Fish Speech: استنساخ صوت Fish Audio على GPU",
+    "seoTitle": "مراجعة Fish Speech: استنساخ صوت Fish Audio على GPU",
     "intro": "Fish Speech مشروع لتحويل النص إلى كلام مع استنساخ الصوت، ويمكن تشغيل نماذجه على معالج رسوميات خاص بك. تشرح المراجعة العتاد المطلوب وحدود الترخيص والفرق عن خدمة Fish Audio السحابية والبدائل.",
-    "metaDescription": "يولّد Fish Speech الكلام ويستنسخ الأصوات على معالج الرسوميات لديك. تعرّف على الذاكرة المطلوبة وقيود الترخيص التجاري والبدائل المتاحة.",
-    "twitterDescription": "مراجعة Fish Speech: استنساخ صوت محلي والعتاد وقيود الترخيص. المصادر مدققة دون اختبار عملي.",
+    "metaDescription": "بحسب Fish Audio، يستنسخ Fish Speech صوتًا من 10 إلى 30 ثانية من التسجيل على بطاقتك الرسومية. الذاكرة المطلوبة والتثبيت والترخيص والبدائل.",
+    "twitterDescription": "مراجعة Fish Speech: بحسب Fish Audio تكفي 10 إلى 30 ثانية من الصوت المرجعي لاستنساخ صوت على بطاقتك. العتاد والتثبيت وشروط الترخيص.",
     "audience": "المطورون والهواة أصحاب بطاقات NVIDIA الذين يريدون توليد الكلام على أجهزتهم.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2441,11 +2838,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech مشروع من Fish Audio لتحويل النص إلى كلام، تعمل نماذجه على معالج الرسوميات لديك ويمكنه محاكاة صوت من تسجيل قصير.** تعتمد المراجعة على المستودع والتراخيص والوثائق دون اختبار عملي.",
+    "leadAnswerBlock": "**بحسب المطوّر Fish Audio، يستطيع Fish Speech بنموذج S2-Pro استنساخ صوت على بطاقتك الرسومية من 10 إلى 30 ثانية من الصوت المرجعي.** وهو مشروع لتحويل النص إلى كلام بنماذج قابلة للتنزيل، أما موقع fish.audio فخدمة سحابية منفصلة.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يمكن استخدام Fish Speech في المنزل وفي العمل؟",
-        "answer": "في المنزل نعم إن كانت لديك بطاقة NVIDIA كبيرة. أما في العمل فاقرأ الترخيص أولًا لأن النموذجين الحاليين يخضعان لشروط مختلفة.",
+        "answer": "نعم: بحسب المطوّر تكفي 10 إلى 30 ثانية من الصوت المرجعي ليعيد S2-Pro إنتاج صوت على بطاقتك الرسومية. في المنزل تحتاج إلى بطاقة كبيرة، وللأعمال اقرأ الترخيص أولًا لأن شروط النموذجين الحاليين مختلفة.",
         "bullets": [
           "يحتاج S2-Pro إلى 24 GB على الأقل من ذاكرة GPU، ويحتاج Drama 3 إلى 48 GB.",
           "لم نعثر على مثبّت لسطح المكتب، والإعداد يتم عبر Python أو Docker.",
@@ -2474,6 +2871,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج والتراخيص",
         "anchor": "models"
+      },
+      {
+        "label": "كيفية تثبيت Fish Speech",
+        "anchor": "setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البيانات والقيود",
@@ -2521,6 +2930,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تختلف شروط الترخيص بين Drama 3 و S2-Pro.",
           "موقع fish.audio خدمة سحابية منفصلة ومدفوعة.",
           "أحدث إصدار، Drama 3، مصنّف كإصدار تمهيدي."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم نختبره عمليًا: تستند هذه المراجعة إلى المستودع والتراخيص والوثائق."
+          }
         ]
       },
       "getIt": {
@@ -2571,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "آخر تحديث",
-            "Fish Speech": "7 ديسمبر 2026"
+            "Fish Speech": "29 أكتوبر 2026"
           },
           {
             "السمة": "النوع",
@@ -2600,7 +3015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ماذا يفعل Fish Speech",
         "content": [
           "**يحوّل Fish Speech النص إلى كلام ويمكنه محاكاة صوت اعتمادًا على تسجيل مرجعي.** يدعم عدة متحدثين في النص الواحد والتحكم بتعليمات بلغة طبيعية.",
-          "يذكر المطوّر نحو مئة لغة لنموذج S2-Pro ونحو 80 لغة ولهجة لنموذج Drama 3. لم تختبر PromptQuorum الجودة في أي منها.",
+          "يذكر المطوّر نحو مئة لغة لنموذج S2-Pro ونحو 80 لغة ولهجة لنموذج Drama 3.",
           "Drama 3 هو النموذج الأحدث ومنشور بوصفه نسخة تجريبية. أما آخر إصدار مصنّف مستقرًا فهو V1.5.1 الأقدم بكثير."
         ]
       },
@@ -2648,6 +3063,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت Fish Speech",
+        "content": [
+          "**تتبع الخطوات دليل التثبيت من المطوّر لنظام Linux أو WSL مع بطاقة NVIDIA ونموذج S2-Pro.**"
+        ],
+        "numberedItems": [
+          "ثبّت حزم النظام: `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "انسخ المستودع بالأمر `git clone https://github.com/fishaudio/fish-speech` وافتح المجلد.",
+          "أنشئ بيئة: `conda create -n fish-speech python=3.12` ثم `conda activate fish-speech`.",
+          "ثبّت نسخة GPU: `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "ثبّت أداة Hugging Face بالأمر `pip install -U \"huggingface_hub[cli]\"` ونزّل الأوزان: `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "شغّل خادم API على جهازك فقط: `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "المصدر: [دليل التثبيت](https://speech.fish.audio/install/) و[دليل الاستدلال](https://speech.fish.audio/inference/). مثال المطوّر يستمع على 0.0.0.0، أما 127.0.0.1 فيبقي الخادم على هذا الجهاز. وتتوفر أيضًا صور Docker موثقة بواجهة ويب."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**احفظ الصوت مرة واحدة.** أرسل تسجيلًا قصيرًا ونصه إلى `/v1/references/add` ثم استدعه بالخيار `--reference_id`.",
+          "**وجّه الأداء.** في S2-Pro تغيّر وسوم مثل `[pause]` و`[excited]` و`[whisper]` طريقة قراءة المقطع.",
+          "**الحوارات.** يقبل Drama 3 وسوم المتحدثين من `<|speaker:0|>` إلى `<|speaker:15|>` لعدة أصوات في نص واحد.",
+          "**أدمجه في برنامج نصي.** يستجيب خادم API على `/v1/tts` ويعيد WAV أو PCM أو MP3 أو Opus."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تشغيل Drama 3 على عتاد غير مدعوم.** يعمل على بطاقات NVIDIA فقط، وليس على CPU أو Apple MPS أو AMD ROCm.",
+          "**صوت مرجعي بلا نص.** يحتاج الاستنساخ إلى نص التسجيل أيضًا.",
+          "**استخدام `--compile` حيث لا يُدعم.** لا يعمل مع Drama 3، ويذكر الدليل أنه غير مدعوم على Windows وmacOS.",
+          "**بطاقة قديمة بلا bfloat16.** مع S2-Pro جرّب الخيار `--half`.",
+          "**خادم مفتوح.** إذا احتاجت أجهزة أخرى إلى الوصول، فاضبط `--api-key` قبل الاستماع على 0.0.0.0."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "البيانات والقيود",
@@ -2656,7 +3108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "النصوص والملفات الصوتية على fish.audio تعالجها خدمة الشركة السحابية وفق شروطها. ظهرت خطة Plus بسعر 11 دولارًا شهريًا في 18 ديسمبر 2026.",
-          "لا يذكر المطوّر أن البرنامج المستضاف ذاتيًا يعمل دون اتصال تمامًا، ولم تفحص PromptQuorum حركة بياناته.",
+          "لا يذكر المطوّر أن البرنامج المستضاف ذاتيًا يعمل دون اتصال تمامًا.",
           "يشترط الترخيصان الالتزام بالقانون عند استخدام المخرجات. لا تستنسخ صوت شخص حقيقي دون موافقته.",
           "توزيع البرنامج أو منتج مبني عليه يفرض التزامات نسبة، منها عبارة \"Built with Fish Audio\".",
           "يسمّي الترخيص 39 AI, INC.، بينما تسمّي شروط الموقع Hanabi AI Inc. المسجلة في Delaware."
@@ -2751,7 +3203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-18",
@@ -2759,11 +3211,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-18",
     "theme": "Overview & Reference",
     "heroImage": "/images/fish-speech-review-hero-ko.webp",
-    "title": "Fish Speech 리뷰: 로컬 음성 복제와 텍스트 음성 변환",
-    "seoTitle": "Fish Speech 리뷰: 로컬 음성 합성과 음성 복제",
+    "title": "Fish Speech 리뷰: GPU의 Fish Audio 음성 복제",
+    "seoTitle": "Fish Speech 리뷰: GPU의 Fish Audio 음성 복제",
     "intro": "Fish Speech는 음성 복제를 지원하는 텍스트 음성 변환 프로젝트로, 모델을 자신의 GPU에서 실행할 수 있습니다. 필요한 하드웨어, 라이선스 범위, 호스팅 서비스 Fish Audio와의 차이, 대안을 설명합니다.",
-    "metaDescription": "Fish Speech는 자신의 GPU에서 음성을 생성하고 목소리를 복제합니다. 필요한 VRAM, 상업적 이용에 대한 라이선스 제한, 대안을 정리했습니다.",
-    "twitterDescription": "Fish Speech 리뷰: 로컬 음성 복제, 하드웨어, 라이선스 제한. 출처를 확인했으며 직접 테스트하지 않았습니다.",
+    "metaDescription": "Fish Audio에 따르면 Fish Speech는 10~30초 음성으로 내 GPU에서 목소리를 복제합니다. 필요 VRAM, 설치 단계, 라이선스와 대안을 정리했습니다.",
+    "twitterDescription": "Fish Speech 리뷰: 개발사에 따르면 10~30초의 참조 음성이면 내 GPU에서 목소리를 복제할 수 있습니다. 하드웨어, 설치, 라이선스 조건.",
     "audience": "NVIDIA GPU를 갖고 자체 하드웨어에서 음성을 생성하려는 개발자와 취미 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2784,11 +3236,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "NVIDIA GPU 24 GB",
       "NVIDIA GPU 48 GB"
     ],
-    "leadAnswerBlock": "**Fish Speech는 Fish Audio의 텍스트 음성 변환 프로젝트로, 모델이 사용자의 GPU에서 실행되며 짧은 녹음으로 목소리를 흉내 낼 수 있습니다.** 이 리뷰는 직접 테스트가 아니라 저장소, 라이선스, 문서를 바탕으로 합니다.",
+    "leadAnswerBlock": "**개발사 Fish Audio에 따르면 Fish Speech는 S2-Pro 모델로 10~30초의 참조 음성으로 내 GPU에서 목소리를 복제할 수 있습니다.** 모델을 내려받아 쓰는 텍스트 음성 변환 프로젝트이며, fish.audio 웹사이트는 별도의 클라우드 서비스입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Fish Speech를 가정과 업무에서 쓸 수 있습니까?",
-        "answer": "대용량 NVIDIA GPU가 있으면 개인 용도로는 가능합니다. 업무용이라면 현재 두 모델의 조건이 다르므로 라이선스를 먼저 읽어야 합니다.",
+        "answer": "가능합니다. 개발사에 따르면 S2-Pro는 10~30초의 참조 음성만으로 내 GPU에서 목소리를 재현합니다. 가정에서는 메모리가 큰 GPU가 필요하고, 업무에 쓰려면 먼저 라이선스를 확인하세요. 현행 두 모델의 조건이 다릅니다.",
         "bullets": [
           "S2-Pro는 24GB 이상, Drama 3는 48GB 이상의 GPU 메모리가 필요합니다.",
           "데스크톱 설치 프로그램은 찾지 못했으며 Python 또는 Docker로 설치합니다.",
@@ -2817,6 +3269,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "모델과 라이선스",
         "anchor": "models"
+      },
+      {
+        "label": "Fish Speech 설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "활용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터와 제한",
@@ -2864,6 +3328,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Drama 3와 S2-Pro는 라이선스 조건이 다릅니다.",
           "fish.audio 웹사이트는 별도의 유료 클라우드 서비스입니다.",
           "최신 Drama 3는 사전 릴리스로 표시되어 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "직접 테스트하지 않았습니다. 이 리뷰는 저장소, 라이선스, 문서를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2914,7 +3384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최종 업데이트",
-            "Fish Speech": "2026년 12월 7일"
+            "Fish Speech": "2026년 10월 29일"
           },
           {
             "항목": "유형",
@@ -2943,7 +3413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fish Speech가 하는 일",
         "content": [
           "**Fish Speech는 글을 음성으로 바꾸고 참조 녹음을 바탕으로 목소리를 흉내 냅니다.** 한 글 안의 여러 화자와 자연어 지시를 통한 제어를 지원합니다.",
-          "개발자는 S2-Pro에 약 100개 언어, Drama 3에 약 80개 언어와 방언을 명시합니다. PromptQuorum은 어느 언어의 품질도 시험하지 않았습니다.",
+          "개발자는 S2-Pro에 약 100개 언어, Drama 3에 약 80개 언어와 방언을 명시합니다.",
           "Drama 3는 더 새로운 모델이며 베타로 공개되었습니다. 안정 버전으로 표시된 마지막 릴리스는 훨씬 오래된 V1.5.1입니다."
         ]
       },
@@ -2991,6 +3461,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Fish Speech 설치 방법",
+        "content": [
+          "**아래 단계는 개발사의 설치 안내를 따릅니다(Linux 또는 WSL, NVIDIA GPU, S2-Pro).**"
+        ],
+        "numberedItems": [
+          "시스템 패키지를 설치합니다: `apt install portaudio19-dev libsox-dev ffmpeg`.",
+          "`git clone https://github.com/fishaudio/fish-speech` 로 저장소를 받고 해당 폴더를 엽니다.",
+          "환경을 만듭니다: `conda create -n fish-speech python=3.12`, 이어서 `conda activate fish-speech`.",
+          "GPU 버전을 설치합니다: `pip install --extra-index-url https://download.pytorch.org/whl/cu129 -e \".[cu129]\"`.",
+          "`pip install -U \"huggingface_hub[cli]\"` 로 Hugging Face CLI를 설치하고 가중치를 받습니다: `hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro`.",
+          "API 서버를 내 컴퓨터에서만 실행합니다: `python tools/api_server.py --listen 127.0.0.1:8080 --llama-checkpoint-path checkpoints/s2-pro --decoder-checkpoint-path checkpoints/s2-pro/codec.pth --decoder-config-name modded_dac_vq`."
+        ],
+        "note": "출처: [설치 안내](https://speech.fish.audio/install/), [추론 안내](https://speech.fish.audio/inference/). 개발사 예시는 0.0.0.0에서 수신합니다. 127.0.0.1을 쓰면 서버가 이 컴퓨터 안에 머뭅니다. 웹 UI가 포함된 Docker 이미지도 안내되어 있습니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "활용 예시",
+        "items": [
+          "**목소리를 한 번 저장하기.** 짧은 녹음과 받아쓴 글을 `/v1/references/add` 로 보내고 `--reference_id` 로 불러옵니다.",
+          "**말투 지정하기.** S2-Pro에서는 `[pause]`, `[excited]`, `[whisper]` 같은 태그로 읽는 방식이 바뀝니다.",
+          "**대화 만들기.** Drama 3는 `<|speaker:0|>` 부터 `<|speaker:15|>` 까지의 화자 태그로 한 글에 여러 목소리를 씁니다.",
+          "**스크립트에 연결하기.** API 서버는 `/v1/tts` 로 응답하며 WAV, PCM, MP3, Opus를 반환합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**지원하지 않는 하드웨어에서 Drama 3 실행.** NVIDIA GPU에서만 동작하며 CPU, Apple MPS, AMD ROCm은 지원하지 않습니다.",
+          "**받아쓴 글 없는 참조 음성.** 복제에는 녹음의 텍스트도 필요합니다.",
+          "**지원하지 않는 환경에서 `--compile` 사용.** Drama 3에서는 쓸 수 없고, Windows와 macOS도 미지원으로 안내됩니다.",
+          "**bfloat16이 없는 구형 GPU.** S2-Pro에서는 `--half` 옵션을 써 보세요.",
+          "**열린 서버.** 다른 컴퓨터의 접속이 필요하면 0.0.0.0으로 수신하기 전에 `--api-key` 를 설정하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터와 제한",
@@ -2999,11 +3506,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "fish.audio에서 사용하는 글과 음성은 회사의 클라우드에서 자체 약관에 따라 처리됩니다. 2026년 12월 18일 기준 Plus 요금제는 월 11달러였습니다.",
-          "개발자는 자체 호스팅 소프트웨어가 완전히 오프라인으로 작동한다고 밝히지 않았으며 PromptQuorum은 통신을 검사하지 않았습니다.",
+          "개발자는 자체 호스팅 소프트웨어가 완전히 오프라인으로 작동한다고 밝히지 않았습니다.",
           "두 라이선스 모두 결과물 이용 시 법률 준수를 요구합니다. 동의 없이 실존 인물의 목소리를 복제하지 마십시오.",
           "소프트웨어나 이를 기반으로 한 제품을 배포하면 \"Built with Fish Audio\" 표시 등의 의무가 있습니다.",
           "라이선스에는 39 AI, INC.가, 웹사이트 약관에는 델라웨어에 등록된 Hanabi AI Inc.가 명시되어 있습니다."
-        ]
+        ],
+        "note": "가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
@@ -3093,5 +3601,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
