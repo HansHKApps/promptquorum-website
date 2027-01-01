@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: release 3.3.4 on 24 December 2026, so no stale-project warning applies.",
+          "Maintenance: release 3.3.4 on 24 December 2026.",
           "Models: local Parakeet and Pocket TTS by default for speech; the language model defaults to the Wingman cloud service.",
           "Licence: the Core backend is GPL-3.0; the desktop client interface is not open source.",
           "Account: needed for the cloud service."
@@ -631,7 +631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Wartung: Release 3.3.4 am 24. Dezember 2026, daher kein Hinweis auf ein verwaistes Projekt.",
+          "Wartung: Release 3.3.4 am 24. Dezember 2026.",
           "Modelle: Parakeet und Pocket TTS für Sprache laufen standardmäßig lokal, das Sprachmodell standardmäßig in der Wingman-Cloud.",
           "Lizenz: Das Core-Backend ist GPL-3.0, die Oberfläche des Desktop-Clients ist nicht quelloffen.",
           "Konto: für den Cloud-Dienst nötig."
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : version 3.3.4 le 24 décembre 2026, aucun avertissement de projet abandonné.",
+          "Maintenance : version 3.3.4 le 24 décembre 2026.",
           "Modèles : Parakeet et Pocket TTS locaux par défaut pour la voix ; le modèle de langage passe par défaut par le cloud Wingman.",
           "Licence : le backend Core est sous GPL-3.0 ; l’interface du client de bureau n’est pas open source.",
           "Compte : requis pour le service cloud."
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: versión 3.3.4 el 24 de diciembre de 2026, sin aviso de proyecto abandonado.",
+          "Mantenimiento: versión 3.3.4 el 24 de diciembre de 2026.",
           "Modelos: Parakeet y Pocket TTS locales por defecto para la voz; el modelo de lenguaje usa por defecto la nube de Wingman.",
           "Licencia: el backend Core es GPL-3.0; la interfaz del cliente de escritorio no es de código abierto.",
           "Cuenta: necesaria para el servicio en la nube."
@@ -1807,7 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: versão 3.3.4 em 24 de dezembro de 2026, sem aviso de projeto parado.",
+          "Manutenção: versão 3.3.4 em 24 de dezembro de 2026.",
           "Modelos: Parakeet e Pocket TTS locais por padrão para a voz; o modelo de linguagem usa por padrão a nuvem do Wingman.",
           "Licença: o backend Core é GPL-3.0; a interface do cliente de desktop não é de código aberto.",
           "Conta: necessária para o serviço em nuvem."
@@ -2199,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：2026年12月24日のリリース3.3.4があり、停滞の警告は対象外です。",
+          "保守状況：2026年12月24日のリリース3.3.4があります。",
           "モデル：音声はParakeetとPocket TTSが既定でローカル、言語モデルは既定でWingmanのクラウドです。",
           "ライセンス：CoreバックエンドはGPL-3.0で、デスクトップ版の画面はオープンソースではありません。",
           "アカウント：クラウドサービスの利用に必要です。"
@@ -2591,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护状态：2026年12月24日发布 3.3.4，不适用停更警告。",
+          "维护状态：2026年12月24日发布 3.3.4。",
           "模型：语音默认用本地 Parakeet 和 Pocket TTS；语言模型默认走 Wingman 云服务。",
           "许可：Core 后端为 GPL-3.0，桌面客户端界面并非开源。",
           "账号：使用云服务需要账号。"
@@ -2983,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: الإصدار 3.3.4 في 24 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: الإصدار 3.3.4 في 24 ديسمبر 2026.",
           "النماذج: Parakeet وPocket TTS محليان افتراضياً للصوت، ونموذج اللغة يستخدم افتراضياً سحابة Wingman.",
           "الرخصة: واجهة Core الخلفية برخصة GPL-3.0، وواجهة تطبيق سطح المكتب ليست مفتوحة المصدر.",
           "الحساب: لازم للخدمة السحابية."
@@ -3375,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "관리 상태: 2026년 12월 24일 릴리스 3.3.4가 있어 방치 경고 대상이 아닙니다.",
+          "관리 상태: 2026년 12월 24일 릴리스 3.3.4가 있습니다.",
           "모델: 음성은 기본이 로컬 Parakeet과 Pocket TTS이고, 언어 모델은 기본이 Wingman 클라우드입니다.",
           "라이선스: Core 백엔드는 GPL-3.0이며 데스크톱 클라이언트 화면은 오픈 소스가 아닙니다.",
           "계정: 클라우드 서비스에 필요합니다."

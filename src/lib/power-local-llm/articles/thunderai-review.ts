@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybrid: the maker offers cloud providers and local servers; the one you pick decides where your email goes.",
-          "Maintenance: version 5.3.1 was released on 28 December 2026 and the main branch last changed on 28 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 5.3.1 was released on 28 December 2026 and the main branch last changed on 28 December 2026.",
           "Licence: GPL-3.0, according to the repository; the maker publishes the source on GitHub.",
           "Cost: the add-on is free; the maker asks for optional donations, and API providers bill their own usage.",
           "Privacy: the maker says ThunderAI has no telemetry and the developer receives none of your data; automatic features send mail to your chosen service."
@@ -775,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybrid: Der Hersteller bietet Cloud-Anbieter und lokale Server an; der gewählte Anbieter bestimmt, wohin Ihre E-Mails gehen.",
-          "Pflege: Version 5.3.1 erschien am 28. Dezember 2026, der Hauptzweig wurde zuletzt am 28. Dezember 2026 geändert, daher gilt keine Warnung vor einem veralteten Projekt.",
+          "Pflege: Version 5.3.1 erschien am 28. Dezember 2026, der Hauptzweig wurde zuletzt am 28. Dezember 2026 geändert.",
           "Lizenz: GPL-3.0 laut Repository; der Hersteller veröffentlicht den Quellcode auf GitHub.",
           "Kosten: Das Add-on ist kostenlos; der Hersteller bittet um freiwillige Spenden, und API-Anbieter berechnen ihre Nutzung selbst.",
           "Datenschutz: Laut Hersteller hat ThunderAI keine Telemetrie, und der Entwickler erhält keine Ihrer Daten; automatische Funktionen schicken E-Mails an den von Ihnen gewählten Dienst."
@@ -1312,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Híbrido: el desarrollador ofrece proveedores en la nube y servidores locales; el que elijas decide adónde va tu correo.",
-          "Mantenimiento: la versión 5.3.1 se publicó el 28 de diciembre de 2026 y la rama principal cambió por última vez el 28 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.",
+          "Mantenimiento: la versión 5.3.1 se publicó el 28 de diciembre de 2026 y la rama principal cambió por última vez el 28 de diciembre de 2026.",
           "Licencia: GPL-3.0 según el repositorio; el desarrollador publica el código fuente en GitHub.",
           "Coste: el complemento es gratuito; el desarrollador pide donaciones opcionales y los proveedores de API facturan su propio uso.",
           "Privacidad: según el desarrollador, ThunderAI no tiene telemetría y el desarrollador no recibe ninguno de tus datos; las funciones automáticas envían el correo al servicio que elijas."
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybride : le développeur propose des fournisseurs cloud et des serveurs locaux ; celui que vous choisissez détermine où vont vos e-mails.",
-          "Maintenance : la version 5.3.1 est sortie le 28 décembre 2026 et la branche principale a changé pour la dernière fois le 28 décembre 2026, donc aucun avertissement de projet inactif ne s’applique.",
+          "Maintenance : la version 5.3.1 est sortie le 28 décembre 2026 et la branche principale a changé pour la dernière fois le 28 décembre 2026.",
           "Licence : GPL-3.0 d’après le dépôt ; le développeur publie le code source sur GitHub.",
           "Coût : le module est gratuit ; le développeur demande des dons facultatifs, et les fournisseurs d’API facturent leur propre usage.",
           "Confidentialité : selon le développeur, ThunderAI n’a pas de télémétrie et le développeur ne reçoit aucune de vos données ; les fonctions automatiques envoient vos e-mails au service que vous avez choisi."
@@ -2386,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ハイブリッド：開発者はクラウドの提供元とローカルサーバーの両方を用意しており、どれを選ぶかでメールの行き先が決まります。",
-          "メンテナンス：バージョン5.3.1は2026年12月28日に公開され、メインブランチは2026年12月28日に最後に更新されたため、停止プロジェクトの警告は付きません。",
+          "メンテナンス：バージョン5.3.1は2026年12月28日に公開され、メインブランチは2026年12月28日に最後に更新されました。",
           "ライセンス：リポジトリによるとGPL-3.0で、開発者はGitHubでソースコードを公開しています。",
           "費用：アドオンは無料で、開発者は任意の寄付を求めています。APIの提供元は各自の利用分を請求します。",
           "プライバシー：開発者によると、ThunderAIにはテレメトリがなく、開発者にあなたのデータは届きません。自動機能は、選んだサービスにメールを送ります。"
@@ -2923,7 +2923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "混合型：开发者同时提供云端提供方和本地服务器，你选哪一个，邮件就发往哪里。",
-          "维护情况：5.3.1 版于 2026 年 12 月 28 日发布，主分支最近一次变更是 2026 年 12 月 28 日，因此不适用项目停更警告。",
+          "维护情况：5.3.1 版于 2026 年 12 月 28 日发布，主分支最近一次变更是 2026 年 12 月 28 日。",
           "许可证：据代码仓库为 GPL-3.0；开发者在 GitHub 上公开源代码。",
           "费用：附加组件免费，开发者请求自愿捐赠；API 提供方各自对使用量计费。",
           "隐私：据开发者称，ThunderAI 没有遥测，开发者收不到你的任何数据；自动功能会把邮件发送给你选择的服务。"
@@ -3460,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Híbrido: o desenvolvedor oferece provedores na nuvem e servidores locais; o que você escolher decide para onde vão seus e-mails.",
-          "Manutenção: a versão 5.3.1 foi lançada em 28 de dezembro de 2026 e a ramificação principal mudou pela última vez em 28 de dezembro de 2026, então não se aplica aviso de projeto parado.",
+          "Manutenção: a versão 5.3.1 foi lançada em 28 de dezembro de 2026 e a ramificação principal mudou pela última vez em 28 de dezembro de 2026.",
           "Licença: GPL-3.0 segundo o repositório; o desenvolvedor publica o código-fonte no GitHub.",
           "Custo: o complemento é gratuito; o desenvolvedor pede doações opcionais, e os provedores de API cobram o próprio uso.",
           "Privacidade: segundo o desenvolvedor, o ThunderAI não tem telemetria e o desenvolvedor não recebe nenhum dado seu; os recursos automáticos enviam e-mails ao serviço que você escolheu."
@@ -3997,7 +3997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "هجين: يوفّر المطوّر مزوّدين سحابيين وخوادم محلية، والخيار الذي تعتمده يحدد وجهة بريدك.",
-          "الصيانة: صدر الإصدار 5.3.1 في 28 ديسمبر 2026 وتغيّر الفرع الرئيسي آخر مرة في 28 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: صدر الإصدار 5.3.1 في 28 ديسمبر 2026 وتغيّر الفرع الرئيسي آخر مرة في 28 ديسمبر 2026.",
           "الترخيص: GPL-3.0 بحسب المستودع؛ وينشر المطوّر الشيفرة المصدرية على GitHub.",
           "التكلفة: الإضافة مجانية؛ ويطلب المطوّر تبرعات اختيارية، ويحاسب مزوّدو واجهات API على استخدامهم.",
           "الخصوصية: بحسب المطوّر، لا يحتوي ThunderAI على قياس عن بُعد ولا يستلم المطوّر شيئًا من بياناتك؛ وترسل الميزات التلقائية البريد إلى الخدمة التي اخترتها."
@@ -4534,7 +4534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "하이브리드: 개발자는 클라우드 제공자와 로컬 서버를 모두 제공하며, 선택한 쪽이 이메일의 행선지를 정합니다.",
-          "유지보수: 5.3.1 버전은 2026년 12월 28일에 출시되었고 메인 브랜치는 2026년 12월 28일에 마지막으로 변경되어, 중단된 프로젝트 경고는 해당되지 않습니다.",
+          "유지보수: 5.3.1 버전은 2026년 12월 28일에 출시되었고 메인 브랜치는 2026년 12월 28일에 마지막으로 변경되었습니다.",
           "라이선스: 저장소에 따르면 GPL-3.0이며, 개발자는 GitHub에 소스 코드를 공개합니다.",
           "비용: 부가 기능은 무료이고 개발자는 자발적 기부를 요청하며, API 제공자는 각자의 사용량을 청구합니다.",
           "개인정보: 개발자에 따르면 ThunderAI에는 원격 분석이 없고 개발자는 사용자의 데이터를 받지 않습니다. 자동 기능은 선택한 서비스로 이메일을 보냅니다."

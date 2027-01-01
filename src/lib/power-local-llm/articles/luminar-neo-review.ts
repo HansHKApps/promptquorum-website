@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: the newest release notes entry (Luminar 1.29.3) is dated 22 December 2026, two days before this review, so no stale warning applies.",
+          "Maintenance: the newest release notes entry (Luminar 1.29.3) is dated 22 December 2026, two days before this review.",
           "Maker: Shinyfields Limited, trading as Skylum, with its registered address in Limassol, Cyprus, according to its privacy policy; Skylum Software USA, Inc. is a listed affiliate.",
           "Scope: photo editing with AI tools and an AI Assistant for edits described in plain language, per Skylum; it is not a chat or language-model client. Luminar Mobile and Luminar on Web are separate products and not covered.",
           "Price: one-time plans in euros on Skylum’s pricing page; AI tools are included for one year, per Skylum."
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Der neueste Eintrag der Release Notes (Luminar 1.29.3) ist auf den 22. Dezember 2026 datiert, zwei Tage vor dieser Rezension; eine Veraltet-Warnung gilt daher nicht.",
+          "Pflege: Der neueste Eintrag der Release Notes (Luminar 1.29.3) ist auf den 22. Dezember 2026 datiert, zwei Tage vor dieser Rezension.",
           "Hersteller: Shinyfields Limited, handelnd als Skylum, mit eingetragener Adresse in Limassol, Zypern, laut Datenschutzerklärung; Skylum Software USA, Inc. wird als Tochtergesellschaft aufgeführt.",
           "Umfang: Fotobearbeitung mit KI-Werkzeugen und einem KI-Assistenten für in Alltagssprache beschriebene Änderungen, laut Skylum; kein Chat- oder Sprachmodell-Client. Luminar Mobile und Luminar on Web sind eigene Produkte und hier nicht behandelt.",
           "Preis: Einmalkauf-Tarife in Euro auf der Preisseite von Skylum; KI-Werkzeuge sind laut Skylum ein Jahr lang enthalten."
@@ -1149,7 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la entrada más reciente de las notas de versión (Luminar 1.29.3) es del 22 de diciembre de 2026, dos días antes de esta reseña, así que no se aplica ninguna advertencia de abandono.",
+          "Mantenimiento: la entrada más reciente de las notas de versión (Luminar 1.29.3) es del 22 de diciembre de 2026, dos días antes de esta reseña.",
           "Fabricante: Shinyfields Limited, que opera como Skylum, con domicilio registrado en Limassol, Chipre, según su política de privacidad; Skylum Software USA, Inc. figura como filial.",
           "Alcance: edición de fotos con herramientas de IA y un asistente de IA para ediciones descritas en lenguaje natural, según Skylum; no es un cliente de chat ni de modelos de lenguaje. Luminar Mobile y Luminar on Web son productos aparte y no se tratan aquí.",
           "Precio: planes de pago único en euros en la página de precios de Skylum; las herramientas de IA están incluidas durante un año, según Skylum."
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la dernière entrée des notes de version (Luminar 1.29.3) date du 22 décembre 2026, deux jours avant cet article ; aucun avertissement d’abandon ne s’applique.",
+          "Maintenance : la dernière entrée des notes de version (Luminar 1.29.3) date du 22 décembre 2026, deux jours avant cet article.",
           "Éditeur : Shinyfields Limited, exerçant sous le nom Skylum, dont l’adresse enregistrée est à Limassol, Chypre, selon sa politique de confidentialité ; Skylum Software USA, Inc. y figure comme affiliée.",
           "Périmètre : retouche photo avec outils d’IA et un assistant IA pour des modifications décrites en langage courant, selon Skylum ; ce n’est pas un client de chat ni de modèle de langage. Luminar Mobile et Luminar on Web sont des produits distincts, non couverts ici.",
           "Prix : formules à paiement unique en euros sur la page des prix de Skylum ; les outils d’IA sont inclus pendant un an, selon Skylum."
@@ -2159,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：リリースノートの最新項目（Luminar 1.29.3）は2026年12月22日付で、このレビューの2日前のため、更新停止の警告は表示していません。",
+          "メンテナンス：リリースノートの最新項目（Luminar 1.29.3）は2026年12月22日付で、このレビューの2日前です。",
           "提供元：プライバシーポリシーによると、Skylumの名称で事業を行うShinyfields Limited（登録住所はキプロスのリマソール）。Skylum Software USA, Inc.が関連会社として記載されています。",
           "対象範囲：Skylumによると、AIツールと、自然な言葉で指示した編集を適用するAIアシスタントを備えた写真編集ソフトで、チャットや言語モデルのクライアントではありません。Luminar MobileとLuminar on Webは別製品のため扱いません。",
           "価格：Skylumの価格ページにあるユーロの買い切りプラン。Skylumによると、AIツールは1年間含まれます。"
@@ -2664,7 +2664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a entrada mais recente das notas de versão (Luminar 1.29.3) é de 22 de dezembro de 2026, dois dias antes desta análise; nenhum aviso de abandono se aplica.",
+          "Manutenção: a entrada mais recente das notas de versão (Luminar 1.29.3) é de 22 de dezembro de 2026, dois dias antes desta análise.",
           "Fabricante: Shinyfields Limited, que atua como Skylum, com endereço registrado em Limassol, Chipre, segundo sua política de privacidade; a Skylum Software USA, Inc. consta como afiliada.",
           "Escopo: edição de fotos com ferramentas de IA e um assistente de IA para edições descritas em linguagem comum, segundo a Skylum; não é um cliente de chat nem de modelo de linguagem. Luminar Mobile e Luminar on Web são produtos separados e não são tratados aqui.",
           "Preço: planos de pagamento único em euros na página de preços da Skylum; as ferramentas de IA estão incluídas por um ano, segundo a Skylum."
@@ -3169,7 +3169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: أحدث إدخال في ملاحظات الإصدار (Luminar 1.29.3) مؤرخ في 22 ديسمبر 2026، أي قبل يومين من هذه المراجعة، لذلك لا ينطبق تحذير التوقف.",
+          "الصيانة: أحدث إدخال في ملاحظات الإصدار (Luminar 1.29.3) مؤرخ في 22 ديسمبر 2026، أي قبل يومين من هذه المراجعة.",
           "الجهة المصنِّعة: Shinyfields Limited التي تعمل باسم Skylum، وعنوانها المسجل في ليماسول بقبرص بحسب سياسة الخصوصية؛ وتُذكر Skylum Software USA, Inc. كشركة تابعة.",
           "النطاق: تحرير صور بأدوات ذكاء اصطناعي ومساعد ذكاء اصطناعي لتعديلات تُوصَف بلغة عادية، بحسب Skylum؛ وهو ليس عميل دردشة أو نموذج لغوي. Luminar Mobile وLuminar on Web منتجان منفصلان ولا تغطيهما المراجعة.",
           "السعر: خطط دفع لمرة واحدة باليورو في صفحة أسعار Skylum؛ وأدوات الذكاء الاصطناعي مشمولة لمدة عام بحسب Skylum."
@@ -3674,7 +3674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：发布说明的最新条目（Luminar 1.29.3）日期为 2026 年 12 月 22 日，比本评测早两天，因此不适用停更警告。",
+          "维护情况：发布说明的最新条目（Luminar 1.29.3）日期为 2026 年 12 月 22 日，比本评测早两天。",
           "厂商：据其隐私政策，Shinyfields Limited 以 Skylum 名义运营，注册地址在塞浦路斯利马索尔；Skylum Software USA, Inc. 被列为关联公司。",
           "范围：据 Skylum 称，这是带 AI 工具和 AI 助手（可按自然语言描述的编辑要求操作）的照片编辑软件，并非聊天或语言模型客户端。Luminar Mobile 和 Luminar on Web 是独立产品，本文不涉及。",
           "价格：Skylum 价格页面上的欧元买断制方案；据 Skylum 称，AI 工具包含一年。"
@@ -4179,7 +4179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 릴리스 노트의 최신 항목(Luminar 1.29.3)은 이 리뷰보다 이틀 앞선 2026년 12월 22일자이므로 개발 중단 경고는 적용되지 않습니다.",
+          "유지 관리: 릴리스 노트의 최신 항목(Luminar 1.29.3)은 이 리뷰보다 이틀 앞선 2026년 12월 22일자입니다.",
           "제작사: 개인정보 처리방침에 따르면 Skylum 명칭으로 사업하는 Shinyfields Limited이며 등록 주소는 키프로스 리마솔입니다. Skylum Software USA, Inc.는 계열사로 기재되어 있습니다.",
           "범위: Skylum에 따르면 AI 도구와, 일상 언어로 설명한 편집을 적용하는 AI 어시스턴트를 갖춘 사진 편집기이며 채팅이나 언어 모델 클라이언트가 아닙니다. Luminar Mobile과 Luminar on Web은 별도 제품이므로 다루지 않습니다.",
           "가격: Skylum 가격 페이지의 유로 일회성 요금제이며, Skylum에 따르면 AI 도구가 1년간 포함됩니다."

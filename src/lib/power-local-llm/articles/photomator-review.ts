@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator gives you a one-tap starting edit from a machine-learning model that, per the maker’s App Store listing, was trained on 20 million professional photos, and you can fine-tune every adjustment it makes.** It runs on Mac, iPhone, iPad and Apple Vision Pro, and one licence covers them all. The newest version, 3.4.15, is dated 27 August 2026, more than 90 days ago, so a maintenance warning applies.",
+    "leadAnswerBlock": "**Photomator gives you a one-tap starting edit from a machine-learning model that, per the maker’s App Store listing, was trained on 20 million professional photos, and you can fine-tune every adjustment it makes.** It runs on Mac, iPhone, iPad and Apple Vision Pro, and one licence covers them all. The newest version, 3.4.15, is dated 27 August 2026, more than 90 days ago, so check for a newer version before relying on it.",
     "quickAnswerTop": {
       "en": {
         "question": "What makes Photomator worth trying?",
@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution, Denoise, Smart Deband and AI masking are in the same app.",
           "Batch workflows apply edits to many photos at once.",
           "Closed source; subscription or one-time lifetime licence, per the App Store listing.",
-          "Newest version 3.4.15, dated 27 August 2026: maintenance warning on."
+          "Newest version 3.4.15, dated 27 August 2026: check for a newer version before relying on it."
         ],
         "updatedDate": "2026-12"
       }
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: the newest App Store version, 3.4.15, is dated 27 August 2026, 119 days before this review, so the maintenance warning is on.",
+          "Maintenance: the newest App Store version, 3.4.15, is dated 27 August 2026, 119 days before this review.",
           "Maker: the footer of the Photomator page names Apple Inc., Cupertino, California, as corporate address and carries a copyright line for Apple Inc.",
           "Scope: photo editing and photo management with ML-assisted tools; it is not a chat or language-model assistant.",
           "Platforms: Mac, iPhone, iPad and Apple Vision Pro; the maker lists no Windows or Android version.",
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is it still maintained?",
-            "a": "The newest App Store version, 3.4.15, is dated 27 August 2026, more than 90 days before this review, so the maintenance warning is on. The version history also lists 3.4.14 (9 April 2026) and 3.4.13 (28 January 2026)."
+            "a": "The newest App Store version, 3.4.15, is dated 27 August 2026, more than 90 days before this review. The version history also lists 3.4.14 (9 April 2026) and 3.4.13 (28 January 2026)."
           }
         ]
       },
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator liefert per Tipp eine erste Bearbeitung aus einem ML-Modell, das laut App-Store-Eintrag mit 20 Millionen Profifotos trainiert wurde, und jede Anpassung lässt sich nachregeln.** Die App läuft auf Mac, iPhone, iPad und Apple Vision Pro, eine Lizenz gilt für alle. Die neueste Version 3.4.15 stammt vom 27. August 2026, liegt also mehr als 90 Tage zurück, daher gilt eine Wartungswarnung.",
+    "leadAnswerBlock": "**Photomator liefert per Tipp eine erste Bearbeitung aus einem ML-Modell, das laut App-Store-Eintrag mit 20 Millionen Profifotos trainiert wurde, und jede Anpassung lässt sich nachregeln.** Die App läuft auf Mac, iPhone, iPad und Apple Vision Pro, eine Lizenz gilt für alle. Die neueste Version 3.4.15 stammt vom 27. August 2026, liegt also mehr als 90 Tage zurück; prüfen Sie vor der Nutzung, ob es eine neuere Version gibt.",
     "quickAnswerTop": {
       "de": {
         "question": "Warum lohnt sich ein Blick auf Photomator?",
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution, Denoise, Smart Deband und KI-Masken stecken in derselben App.",
           "Stapel-Workflows bearbeiten viele Fotos auf einmal.",
           "Nicht quelloffen; Abonnement oder einmalige Lifetime-Lizenz, laut App-Store-Eintrag.",
-          "Neueste Version 3.4.15 vom 27. August 2026: Wartungswarnung aktiv."
+          "Neueste Version 3.4.15 vom 27. August 2026: vor der Nutzung auf eine neuere Version prüfen."
         ],
         "updatedDate": "2026-12"
       }
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Wartung: Die neueste App-Store-Version 3.4.15 stammt vom 27. August 2026, 119 Tage vor dieser Rezension, daher ist die Wartungswarnung aktiv.",
+          "Wartung: Die neueste App-Store-Version 3.4.15 stammt vom 27. August 2026, 119 Tage vor dieser Rezension.",
           "Hersteller: Der Fuß der Photomator-Seite nennt Apple Inc., Cupertino, Kalifornien, als Firmenadresse und enthält einen Copyright-Vermerk für Apple Inc.",
           "Umfang: Fotobearbeitung und Fotoverwaltung mit ML-gestützten Werkzeugen; kein Chat- oder Sprachmodell-Assistent.",
           "Plattformen: Mac, iPhone, iPad und Apple Vision Pro; der Hersteller nennt keine Windows- oder Android-Version.",
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wird es noch gepflegt?",
-            "a": "Die neueste App-Store-Version 3.4.15 stammt vom 27. August 2026, liegt also mehr als 90 Tage vor dieser Rezension, daher ist die Wartungswarnung aktiv. Der Versionsverlauf nennt außerdem 3.4.14 (9. April 2026) und 3.4.13 (28. Januar 2026)."
+            "a": "Die neueste App-Store-Version 3.4.15 stammt vom 27. August 2026, liegt also mehr als 90 Tage vor dieser Rezension. Der Versionsverlauf nennt außerdem 3.4.14 (9. April 2026) und 3.4.13 (28. Januar 2026)."
           }
         ]
       },
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator te da con un toque una primera edición a partir de un modelo de aprendizaje automático entrenado, según la ficha de la App Store, con 20 millones de fotos profesionales, y puedes retocar cada ajuste.** Funciona en Mac, iPhone, iPad y Apple Vision Pro con una sola licencia. La versión más reciente, la 3.4.15, es del 27 de agosto de 2026, hace más de 90 días, así que se aplica un aviso de mantenimiento.",
+    "leadAnswerBlock": "**Photomator te da con un toque una primera edición a partir de un modelo de aprendizaje automático entrenado, según la ficha de la App Store, con 20 millones de fotos profesionales, y puedes retocar cada ajuste.** Funciona en Mac, iPhone, iPad y Apple Vision Pro con una sola licencia. La versión más reciente, la 3.4.15, es del 27 de agosto de 2026, hace más de 90 días, así que comprueba si hay una versión más reciente antes de depender de ella.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Por qué merece la pena probar Photomator?",
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution, Denoise, Smart Deband y máscaras con IA están en la misma app.",
           "Los flujos por lotes editan muchas fotos a la vez.",
           "Código cerrado; suscripción o licencia de por vida de pago único, según la ficha de la App Store.",
-          "Última versión 3.4.15, del 27 de agosto de 2026: aviso de mantenimiento activado."
+          "Última versión 3.4.15, del 27 de agosto de 2026: comprueba si hay una versión más reciente."
         ],
         "updatedDate": "2026-12"
       }
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión más reciente de la App Store, la 3.4.15, es del 27 de agosto de 2026, 119 días antes de este análisis, así que el aviso de mantenimiento está activado.",
+          "Mantenimiento: la versión más reciente de la App Store, la 3.4.15, es del 27 de agosto de 2026, 119 días antes de este análisis.",
           "Fabricante: el pie de la página de Photomator indica Apple Inc., Cupertino, California, como dirección corporativa e incluye un aviso de copyright de Apple Inc.",
           "Alcance: edición y gestión de fotos con herramientas asistidas por ML; no es un asistente de chat ni de modelos de lenguaje.",
           "Plataformas: Mac, iPhone, iPad y Apple Vision Pro; el fabricante no indica versión para Windows ni Android.",
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Sigue recibiendo mantenimiento?",
-            "a": "La versión más reciente de la App Store, la 3.4.15, es del 27 de agosto de 2026, más de 90 días antes de este análisis, así que el aviso de mantenimiento está activado. El historial de versiones también enumera la 3.4.14 (9 de abril de 2026) y la 3.4.13 (28 de enero de 2026)."
+            "a": "La versión más reciente de la App Store, la 3.4.15, es del 27 de agosto de 2026, más de 90 días antes de este análisis. El historial de versiones también enumera la 3.4.14 (9 de abril de 2026) y la 3.4.13 (28 de enero de 2026)."
           }
         ]
       },
@@ -1452,7 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator propose en un geste une première retouche issue d’un modèle de machine learning formé, selon la fiche App Store, sur 20 millions de photos professionnelles, et chaque réglage reste modifiable.** L’app fonctionne sur Mac, iPhone, iPad et Apple Vision Pro, avec une seule licence pour tous. La version la plus récente, la 3.4.15, date du 27 août 2026, soit plus de 90 jours, donc une alerte de maintenance s’applique.",
+    "leadAnswerBlock": "**Photomator propose en un geste une première retouche issue d’un modèle de machine learning formé, selon la fiche App Store, sur 20 millions de photos professionnelles, et chaque réglage reste modifiable.** L’app fonctionne sur Mac, iPhone, iPad et Apple Vision Pro, avec une seule licence pour tous. La version la plus récente, la 3.4.15, date du 27 août 2026, soit plus de 90 jours ; vérifiez s’il existe une version plus récente avant de vous y fier.",
     "quickAnswerTop": {
       "fr": {
         "question": "Qu’est-ce qui donne envie d’essayer Photomator ?",
@@ -1462,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution, Denoise, Smart Deband et masques IA sont dans la même app.",
           "Les flux par lots traitent de nombreuses photos à la fois.",
           "Code fermé ; abonnement ou licence à vie en paiement unique, selon la fiche App Store.",
-          "Version la plus récente 3.4.15, du 27 août 2026 : alerte de maintenance activée."
+          "Version la plus récente 3.4.15, du 27 août 2026 : vérifiez s’il existe une version plus récente."
         ],
         "updatedDate": "2026-12"
       }
@@ -1545,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit 119 jours avant cette review, donc l’alerte de maintenance est activée.",
+          "Maintenance : la version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit 119 jours avant cette review.",
           "Éditeur : le pied de page de la page Photomator indique Apple Inc., Cupertino, Californie, comme adresse de l’entreprise et porte une mention de copyright d’Apple Inc.",
           "Périmètre : retouche et gestion de photos avec des outils assistés par ML ; ce n’est pas un assistant de chat ni de modèle de langage.",
           "Plateformes : Mac, iPhone, iPad et Apple Vision Pro ; l’éditeur n’indique aucune version Windows ou Android.",
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Est-il toujours maintenu ?",
-            "a": "La version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit plus de 90 jours avant cette review, donc l’alerte de maintenance est activée. L’historique des versions cite aussi la 3.4.14 (9 avril 2026) et la 3.4.13 (28 janvier 2026)."
+            "a": "La version la plus récente de l’App Store, la 3.4.15, date du 27 août 2026, soit plus de 90 jours avant cette review. L’historique des versions cite aussi la 3.4.14 (9 avril 2026) et la 3.4.13 (28 janvier 2026)."
           }
         ]
       },
@@ -1891,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomatorは、App Storeの掲載内容によると2000万枚のプロ写真で学習した機械学習モデルがワンタップで下地の補正を作り、各調整はすべて後から微調整できます。** Mac、iPhone、iPad、Apple Vision Proに対応し、1つのライセンスで全デバイスを使えます。最新バージョン3.4.15は2026年8月27日付で90日以上前のため、メンテナンス警告が出ています。",
+    "leadAnswerBlock": "**Photomatorは、App Storeの掲載内容によると2000万枚のプロ写真で学習した機械学習モデルがワンタップで下地の補正を作り、各調整はすべて後から微調整できます。** Mac、iPhone、iPad、Apple Vision Proに対応し、1つのライセンスで全デバイスを使えます。最新バージョン3.4.15は2026年8月27日付で90日以上前のものです。利用前に新しいバージョンがないか確認してください。",
     "quickAnswerTop": {
       "ja": {
         "question": "Photomatorを試す価値はどこにありますか。",
@@ -1901,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution、Denoise、Smart Deband、AIマスクも同じアプリにあります。",
           "一括ワークフローで多数の写真をまとめて編集できます。",
           "クローズドソース。サブスクリプションか買い切りライセンス（App Storeの掲載内容による）。",
-          "最新バージョン3.4.15は2026年8月27日付：メンテナンス警告あり。"
+          "最新バージョン3.4.15は2026年8月27日付：利用前に新しいバージョンを確認してください。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：App Storeの最新バージョン3.4.15は2026年8月27日付で、このレビューの119日前のため、メンテナンス警告を表示しています。",
+          "メンテナンス：App Storeの最新バージョン3.4.15は2026年8月27日付で、このレビューの119日前です。",
           "メーカー：Photomatorのページのフッターには、会社所在地としてApple Inc.（米国カリフォルニア州クパチーノ）が記載され、Apple Inc.の著作権表示があります。",
           "対象範囲：MLを活用したツールによる写真編集と写真管理。チャットや言語モデルのアシスタントではありません。",
           "対応プラットフォーム：Mac、iPhone、iPad、Apple Vision Pro。メーカーはWindows版やAndroid版を挙げていません。",
@@ -2264,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "まだメンテナンスされていますか。",
-            "a": "App Storeの最新バージョン3.4.15は2026年8月27日付で、このレビューの90日以上前のため、メンテナンス警告を表示しています。バージョン履歴には3.4.14（2026年4月9日）と3.4.13（2026年1月28日）もあります。"
+            "a": "App Storeの最新バージョン3.4.15は2026年8月27日付で、このレビューの90日以上前です。バージョン履歴には3.4.14（2026年4月9日）と3.4.13（2026年1月28日）もあります。"
           }
         ]
       },
@@ -2330,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Photomator entrega em um toque uma primeira edição vinda de um modelo de aprendizado de máquina treinado, segundo a página da App Store, com 20 milhões de fotos profissionais, e você pode refinar cada ajuste.** Roda no Mac, iPhone, iPad e Apple Vision Pro com uma única licença. A versão mais recente, a 3.4.15, é de 27 de agosto de 2026, há mais de 90 dias, então vale um aviso de manutenção.",
+    "leadAnswerBlock": "**O Photomator entrega em um toque uma primeira edição vinda de um modelo de aprendizado de máquina treinado, segundo a página da App Store, com 20 milhões de fotos profissionais, e você pode refinar cada ajuste.** Roda no Mac, iPhone, iPad e Apple Vision Pro com uma única licença. A versão mais recente, a 3.4.15, é de 27 de agosto de 2026, há mais de 90 dias, então confira se há uma versão mais nova antes de depender dele.",
     "quickAnswerTop": {
       "pt": {
         "question": "Por que vale a pena experimentar o Photomator?",
@@ -2340,7 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution, Denoise, Smart Deband e máscaras com IA estão no mesmo app.",
           "Fluxos em lote editam muitas fotos de uma vez.",
           "Código fechado; assinatura ou licença vitalícia de pagamento único, conforme a página da App Store.",
-          "Versão mais recente 3.4.15, de 27 de agosto de 2026: aviso de manutenção ativado."
+          "Versão mais recente 3.4.15, de 27 de agosto de 2026: confira se há uma versão mais nova."
         ],
         "updatedDate": "2026-12"
       }
@@ -2423,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão mais recente da App Store, a 3.4.15, é de 27 de agosto de 2026, 119 dias antes desta análise, então o aviso de manutenção está ativado.",
+          "Manutenção: a versão mais recente da App Store, a 3.4.15, é de 27 de agosto de 2026, 119 dias antes desta análise.",
           "Fabricante: o rodapé da página do Photomator indica a Apple Inc., Cupertino, Califórnia, como endereço corporativo e traz um aviso de direitos autorais da Apple Inc.",
           "Escopo: edição e gerenciamento de fotos com ferramentas assistidas por ML; não é um assistente de chat nem de modelo de linguagem.",
           "Plataformas: Mac, iPhone, iPad e Apple Vision Pro; o fabricante não lista versão para Windows nem Android.",
@@ -2703,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ainda recebe manutenção?",
-            "a": "A versão mais recente da App Store, a 3.4.15, é de 27 de agosto de 2026, mais de 90 dias antes desta análise, então o aviso de manutenção está ativado. O histórico de versões também lista a 3.4.14 (9 de abril de 2026) e a 3.4.13 (28 de janeiro de 2026)."
+            "a": "A versão mais recente da App Store, a 3.4.15, é de 27 de agosto de 2026, mais de 90 dias antes desta análise. O histórico de versões também lista a 3.4.14 (9 de abril de 2026) e a 3.4.13 (28 de janeiro de 2026)."
           }
         ]
       },
@@ -2769,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**يمنحك Photomator بلمسة واحدة تعديلًا أوليًا من نموذج تعلم آلي تدرّب، وفق صفحة App Store، على 20 مليون صورة احترافية، ويمكنك ضبط كل تعديل يجريه.** يعمل على Mac وiPhone وiPad وApple Vision Pro بترخيص واحد. أحدث إصدار، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل أكثر من 90 يومًا، لذلك ينطبق تحذير صيانة.",
+    "leadAnswerBlock": "**يمنحك Photomator بلمسة واحدة تعديلًا أوليًا من نموذج تعلم آلي تدرّب، وفق صفحة App Store، على 20 مليون صورة احترافية، ويمكنك ضبط كل تعديل يجريه.** يعمل على Mac وiPhone وiPad وApple Vision Pro بترخيص واحد. أحدث إصدار، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل أكثر من 90 يومًا، لذا تحقّق من وجود إصدار أحدث قبل الاعتماد عليه.",
     "quickAnswerTop": {
       "ar": {
         "question": "ما الذي يجعل Photomator يستحق التجربة؟",
@@ -2779,7 +2779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أدوات Super Resolution وDenoise وSmart Deband وأقنعة الذكاء الاصطناعي في التطبيق نفسه.",
           "تعالج مسارات العمل الدفعية صورًا كثيرة دفعة واحدة.",
           "مغلق المصدر؛ اشتراك أو ترخيص دائم يُدفع مرة واحدة، وفق صفحة App Store.",
-          "أحدث إصدار 3.4.15 مؤرخ في 27 أغسطس 2026: تحذير الصيانة مفعّل."
+          "أحدث إصدار 3.4.15 مؤرخ في 27 أغسطس 2026: تحقّق من وجود إصدار أحدث قبل الاعتماد عليه."
         ],
         "updatedDate": "2026-12"
       }
@@ -2862,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: أحدث إصدار في App Store، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل 119 يومًا من هذه المراجعة، لذلك تحذير الصيانة مفعّل.",
+          "الصيانة: أحدث إصدار في App Store، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل 119 يومًا من هذه المراجعة.",
           "الجهة المطوّرة: يذكر تذييل صفحة Photomator شركة Apple Inc. في كوبرتينو بولاية كاليفورنيا عنوانًا للشركة، ويتضمن إشعار حقوق نشر لصالح Apple Inc.",
           "النطاق: تحرير الصور وإدارتها بأدوات مدعومة بالتعلم الآلي؛ وليس مساعد دردشة ولا نموذجًا لغويًا.",
           "المنصات: Mac وiPhone وiPad وApple Vision Pro؛ ولا تذكر الجهة المطوّرة إصدارًا لـ Windows أو Android.",
@@ -3142,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل ما زال يُصان؟",
-            "a": "أحدث إصدار في App Store، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل أكثر من 90 يومًا من هذه المراجعة، لذلك تحذير الصيانة مفعّل. ويذكر سجل الإصدارات أيضًا 3.4.14 (9 أبريل 2026) و3.4.13 (28 يناير 2026)."
+            "a": "أحدث إصدار في App Store، 3.4.15، مؤرخ في 27 أغسطس 2026، أي قبل أكثر من 90 يومًا من هذه المراجعة. ويذكر سجل الإصدارات أيضًا 3.4.14 (9 أبريل 2026) و3.4.13 (28 يناير 2026)."
           }
         ]
       },
@@ -3208,7 +3208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator 用机器学习一键给出初步修图，据 App Store 页面介绍，该模型用 2000 万张专业照片训练，而且每一项调整都能再微调。** 它支持 Mac、iPhone、iPad 和 Apple Vision Pro，一个许可证通用。最新版本 3.4.15 发布于 2026 年 8 月 27 日，距今已超过 90 天，因此适用维护警告。",
+    "leadAnswerBlock": "**Photomator 用机器学习一键给出初步修图，据 App Store 页面介绍，该模型用 2000 万张专业照片训练，而且每一项调整都能再微调。** 它支持 Mac、iPhone、iPad 和 Apple Vision Pro，一个许可证通用。最新版本 3.4.15 发布于 2026 年 8 月 27 日，距今已超过 90 天；依赖它之前，请先查看是否有更新版本。",
     "quickAnswerTop": {
       "zh": {
         "question": "Photomator 为什么值得一试？",
@@ -3218,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution、Denoise、Smart Deband 和 AI 蒙版都在同一应用中。",
           "批量工作流可一次处理大量照片。",
           "闭源；订阅或一次性买断终身许可证（据 App Store 页面）。",
-          "最新版本 3.4.15 发布于 2026 年 8 月 27 日：已启用维护警告。"
+          "最新版本 3.4.15 发布于 2026 年 8 月 27 日：使用前请查看是否有更新版本。"
         ],
         "updatedDate": "2026-12"
       }
@@ -3301,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：App Store 最新版本 3.4.15 发布于 2026 年 8 月 27 日，比本评测早 119 天，因此已启用维护警告。",
+          "维护情况：App Store 最新版本 3.4.15 发布于 2026 年 8 月 27 日，比本评测早 119 天。",
           "开发者：Photomator 页面页脚将 Apple Inc.（美国加利福尼亚州库比蒂诺）列为公司地址，并带有 Apple Inc. 的版权声明。",
           "范围：借助机器学习工具进行照片编辑与照片管理；不是聊天或语言模型助手。",
           "平台：Mac、iPhone、iPad 和 Apple Vision Pro；开发者未列出 Windows 或 Android 版本。",
@@ -3581,7 +3581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "它还在维护吗？",
-            "a": "App Store 最新版本 3.4.15 发布于 2026 年 8 月 27 日，比本评测早 90 多天，因此已启用维护警告。版本历史还列出 3.4.14（2026 年 4 月 9 日）和 3.4.13（2026 年 1 月 28 日）。"
+            "a": "App Store 最新版本 3.4.15 发布于 2026 年 8 月 27 日，比本评测早 90 多天。版本历史还列出 3.4.14（2026 年 4 月 9 日）和 3.4.13（2026 年 1 月 28 日）。"
           }
         ]
       },
@@ -3647,7 +3647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Photomator는 App Store 정보에 따르면 프로 사진 2000만 장으로 학습한 머신러닝 모델이 한 번의 탭으로 초벌 보정을 만들어 주고, 모든 조정값을 다시 다듬을 수 있습니다.** Mac, iPhone, iPad, Apple Vision Pro에서 동작하며 라이선스 하나로 모두 사용합니다. 최신 버전 3.4.15는 2026년 8월 27일자로 90일 넘게 지났으므로 유지보수 경고가 적용됩니다.",
+    "leadAnswerBlock": "**Photomator는 App Store 정보에 따르면 프로 사진 2000만 장으로 학습한 머신러닝 모델이 한 번의 탭으로 초벌 보정을 만들어 주고, 모든 조정값을 다시 다듬을 수 있습니다.** Mac, iPhone, iPad, Apple Vision Pro에서 동작하며 라이선스 하나로 모두 사용합니다. 최신 버전 3.4.15는 2026년 8월 27일자로 90일 넘게 지났으므로, 의존하기 전에 새 버전이 있는지 확인하십시오.",
     "quickAnswerTop": {
       "ko": {
         "question": "Photomator를 써 볼 만한 이유는 무엇입니까?",
@@ -3657,7 +3657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Super Resolution, Denoise, Smart Deband, AI 마스크가 같은 앱에 있습니다.",
           "일괄 워크플로로 많은 사진을 한 번에 편집합니다.",
           "비공개 소스. 구독 또는 1회 결제 평생 라이선스(App Store 정보 기준).",
-          "최신 버전 3.4.15는 2026년 8월 27일자: 유지보수 경고 표시."
+          "최신 버전 3.4.15는 2026년 8월 27일자: 새 버전이 있는지 확인하십시오."
         ],
         "updatedDate": "2026-12"
       }
@@ -3740,7 +3740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: App Store 최신 버전 3.4.15는 2026년 8월 27일자로 이 리뷰보다 119일 전이므로 유지보수 경고를 표시합니다.",
+          "유지보수: App Store 최신 버전 3.4.15는 2026년 8월 27일자로 이 리뷰보다 119일 전입니다.",
           "제작사: Photomator 페이지 하단에 회사 주소로 Apple Inc.(미국 캘리포니아주 쿠퍼티노)가 적혀 있고 Apple Inc. 저작권 표시가 있습니다.",
           "범위: ML 지원 도구를 갖춘 사진 편집·관리 앱이며, 채팅이나 언어 모델 어시스턴트가 아닙니다.",
           "플랫폼: Mac, iPhone, iPad, Apple Vision Pro. 제작사는 Windows나 Android 버전을 밝히지 않았습니다.",
@@ -4020,7 +4020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "아직 유지보수되고 있습니까?",
-            "a": "App Store 최신 버전 3.4.15는 2026년 8월 27일자로 이 리뷰보다 90일 넘게 앞서므로 유지보수 경고를 표시합니다. 버전 기록에는 3.4.14(2026년 4월 9일)와 3.4.13(2026년 1월 28일)도 있습니다."
+            "a": "App Store 최신 버전 3.4.15는 2026년 8월 27일자로 이 리뷰보다 90일 넘게 앞섭니다. 버전 기록에는 3.4.14(2026년 4월 9일)와 3.4.13(2026년 1월 28일)도 있습니다."
           }
         ]
       },

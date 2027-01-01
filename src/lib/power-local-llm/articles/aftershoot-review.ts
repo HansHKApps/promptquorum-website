@@ -137,7 +137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: the newest dated desktop release (2.26.0) is from 21 December 2026, so no stale warning applies.",
+          "Maintenance: the newest dated desktop release (2.26.0) is from 21 December 2026.",
           "Maker: Aftershoot Inc. of Lewes, Delaware, United States, according to its privacy policy; a group company in India develops and supports the service.",
           "Scope: photo culling, editing, retouching and client galleries for photographers; it is not a chat or language-model assistant.",
           "Platforms: Mac (Intel and M-chip) and Windows; Aftershoot says it is available on desktops only.",
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Das neueste datierte Desktop-Release (2.26.0) stammt vom 21. Dezember 2026; eine Veraltet-Warnung gilt daher nicht.",
+          "Pflege: Das neueste datierte Desktop-Release (2.26.0) stammt vom 21. Dezember 2026.",
           "Hersteller: Aftershoot Inc. in Lewes, Delaware, USA, laut Datenschutzerklärung; eine Konzerngesellschaft in Indien entwickelt und betreut den Dienst.",
           "Umfang: Fotoauswahl, Bearbeitung, Retusche und Kundengalerien für Fotografen; kein Chat- oder Sprachmodell-Assistent.",
           "Plattformen: Mac (Intel und M-Chip) und Windows; laut Aftershoot nur für Desktops.",
@@ -1124,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión de escritorio más reciente con fecha (2.26.0) es del 21 de diciembre de 2026, así que no se aplica ningún aviso de proyecto abandonado.",
+          "Mantenimiento: la versión de escritorio más reciente con fecha (2.26.0) es del 21 de diciembre de 2026.",
           "Fabricante: Aftershoot Inc., de Lewes, Delaware, Estados Unidos, según su política de privacidad; una empresa del grupo en India desarrolla y da soporte al servicio.",
           "Alcance: selección, edición, retoque y galerías para clientes dirigidos a fotógrafos; no es un asistente de chat ni de modelo de lenguaje.",
           "Plataformas: Mac (Intel y chip M) y Windows; Aftershoot dice que solo está disponible para ordenadores de escritorio.",
@@ -1578,7 +1578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version de bureau datée la plus récente (2.26.0) date du 21 décembre 2026 ; aucun avertissement de projet délaissé ne s’applique donc.",
+          "Maintenance : la version de bureau datée la plus récente (2.26.0) date du 21 décembre 2026.",
           "Éditeur : Aftershoot Inc. de Lewes, Delaware, États-Unis, selon sa politique de confidentialité ; une société du groupe en Inde développe et assure le service.",
           "Périmètre : tri, édition, retouche et galeries clients pour photographes ; ce n’est pas un assistant de chat ni de modèle de langage.",
           "Plateformes : Mac (Intel et puce M) et Windows ; Aftershoot indique qu’elle n’existe que pour ordinateurs de bureau.",
@@ -2032,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：日付付きの最新デスクトップリリース（2.26.0）は2026年12月21日のもので、開発停滞の警告は該当しません。",
+          "メンテナンス：日付付きの最新デスクトップリリース（2.26.0）は2026年12月21日のものです。",
           "開発元：プライバシーポリシーによると、米国デラウェア州ルイスのAftershoot Inc.。インドのグループ会社がサービスを開発・サポートしています。",
           "対象範囲：写真家向けのセレクト、編集、レタッチ、クライアント用ギャラリー。チャットや言語モデルのアシスタントではありません。",
           "対応環境：Mac（IntelとMチップ）とWindows。Aftershootはデスクトップ専用としています。",
@@ -2486,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão de desktop mais recente com data (2.26.0) é de 21 de dezembro de 2026, então nenhum aviso de projeto parado se aplica.",
+          "Manutenção: a versão de desktop mais recente com data (2.26.0) é de 21 de dezembro de 2026.",
           "Fabricante: Aftershoot Inc., de Lewes, Delaware, Estados Unidos, segundo a política de privacidade; uma empresa do grupo na Índia desenvolve e dá suporte ao serviço.",
           "Escopo: seleção, edição, retoque e galerias para clientes voltados a fotógrafos; não é um assistente de chat nem de modelo de linguagem.",
           "Plataformas: Mac (Intel e chip M) e Windows; o Aftershoot diz que está disponível apenas para desktops.",
@@ -2940,7 +2940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: أحدث إصدار مؤرخ لسطح المكتب (2.26.0) بتاريخ 21 ديسمبر 2026، لذلك لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: أحدث إصدار مؤرخ لسطح المكتب (2.26.0) بتاريخ 21 ديسمبر 2026.",
           "المطوّر: Aftershoot Inc. في لويس بولاية ديلاوير الأمريكية بحسب سياسة الخصوصية؛ وتطوّر شركة تابعة للمجموعة في الهند الخدمة وتدعمها.",
           "النطاق: اختيار الصور وتحريرها وتنقيحها ومعارض العملاء للمصورين؛ وليس مساعد دردشة ولا نموذجًا لغويًا.",
           "المنصات: Mac (Intel ورقاقة M) وWindows؛ وتقول Aftershoot إنه متاح لأجهزة سطح المكتب فقط.",
@@ -3394,7 +3394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护：带日期的最新桌面版本（2.26.0）发布于 2026 年 12 月 21 日，因此不适用停更警告。",
+          "维护：带日期的最新桌面版本（2.26.0）发布于 2026 年 12 月 21 日。",
           "开发商：据隐私政策，为美国特拉华州刘易斯的 Aftershoot Inc.；印度的一家集团公司负责开发和支持该服务。",
           "范围：面向摄影师的筛选、编辑、修饰和客户图库；不是聊天或语言模型助手。",
           "平台：Mac（Intel 和 M 芯片）与 Windows；Aftershoot 称仅提供桌面版。",
@@ -3848,7 +3848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 날짜가 있는 최신 데스크톱 릴리스(2.26.0)는 2026년 12월 21일이므로 개발 중단 경고는 해당되지 않습니다.",
+          "유지 관리: 날짜가 있는 최신 데스크톱 릴리스(2.26.0)는 2026년 12월 21일입니다.",
           "개발사: 개인정보 처리방침에 따르면 미국 델라웨어주 루이스의 Aftershoot Inc.이며, 인도의 그룹 회사가 서비스를 개발하고 지원합니다.",
           "범위: 사진가를 위한 선별, 편집, 보정, 고객 갤러리이며 채팅이나 언어 모델 어시스턴트가 아닙니다.",
           "플랫폼: Mac(Intel 및 M 칩)과 Windows. Aftershoot는 데스크톱 전용이라고 밝힙니다.",

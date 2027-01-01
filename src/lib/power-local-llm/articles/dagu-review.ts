@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o Dagu",
         "content": "**Decida quem terá conta e o que os fluxos podem acessar.**",
         "items": [
-          "Segundo a [página de preços](https://dagu.sh/pricing), na edição Community todos os usuários são administradores. Papéis de acesso, login único e auditoria exigem o plano Team (50 dólares por mês) ou Pro (150 dólares por mês). Os preços no Brasil podem variar bastante devido a impostos de importação.",
+          "Segundo a [página de preços](https://dagu.sh/pricing), na edição Community todos os usuários são administradores. Papéis de acesso, login único e auditoria exigem o plano Team (50 dólares por mês) ou Pro (150 dólares por mês). Os preços são em dólares americanos; o valor final no Brasil depende do câmbio e dos impostos aplicáveis.",
           "Os fluxos executam comandos reais. O [README](https://github.com/dagucloud/dagu#readme) avisa que montar o socket do Docker dá a eles controle do host.",
           "O app de desktop ainda está em beta; o programa de linha de comando é o caminho mais consolidado."
         ],

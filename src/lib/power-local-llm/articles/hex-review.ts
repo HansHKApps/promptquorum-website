@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 3.9.1 was released on 19 December 2026 and the repository had commits on 25 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 3.9.1 was released on 19 December 2026 and the repository had commits on 25 December 2026.",
           "Maker: Anomaly Innovations, Inc., San Francisco.",
           "Meeting recording with transcripts is included but off until you turn it on.",
           "Extras: a command line, a local API and a read-only MCP server."
@@ -566,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 3.9.1 erschien am 19. Dezember 2026, das Repository hatte noch am 25. Dezember 2026 Commits; eine Warnung wegen Stillstands entfällt.",
+          "Pflege: Version 3.9.1 erschien am 19. Dezember 2026, das Repository hatte noch am 25. Dezember 2026 Commits.",
           "Hersteller: Anomaly Innovations, Inc., San Francisco.",
           "Meeting-Aufnahme mit Transkript ist enthalten, aber bis zur Aktivierung ausgeschaltet.",
           "Extras: Kommandozeile, lokale API und ein MCP-Server nur zum Lesen."
@@ -906,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Suivi : la version 3.9.1 date du 19 décembre 2026 et le dépôt recevait encore des commits le 25 décembre 2026 ; aucun avertissement d'abandon.",
+          "Suivi : la version 3.9.1 date du 19 décembre 2026 et le dépôt recevait encore des commits le 25 décembre 2026.",
           "Éditeur : Anomaly Innovations, Inc., San Francisco.",
           "L'enregistrement de réunions avec transcription est inclus mais désactivé par défaut.",
           "En plus : une ligne de commande, une API locale et un serveur MCP en lecture seule."
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 3.9.1 es del 19 de diciembre de 2026 y el repositorio tenía cambios el 25 de diciembre de 2026, así que no procede aviso de abandono.",
+          "Mantenimiento: la versión 3.9.1 es del 19 de diciembre de 2026 y el repositorio tenía cambios el 25 de diciembre de 2026.",
           "Fabricante: Anomaly Innovations, Inc., San Francisco.",
           "Incluye grabación de reuniones con transcripción, desactivada hasta que la actives.",
           "Extras: línea de comandos, API local y un servidor MCP de solo lectura."
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 3.9.1 é de 19 de dezembro de 2026 e o repositório recebia commits em 25 de dezembro de 2026, portanto não há aviso de abandono.",
+          "Manutenção: a versão 3.9.1 é de 19 de dezembro de 2026 e o repositório recebia commits em 25 de dezembro de 2026.",
           "Fabricante: Anomaly Innovations, Inc., São Francisco.",
           "Inclui gravação de reuniões com transcrição, desligada até você ativar.",
           "Extras: linha de comando, API local e um servidor MCP somente leitura."
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：3.9.1は2026年12月19日公開で、2026年12月25日にもコミットがあり、更新停止の警告は該当しません。",
+          "保守状況：3.9.1は2026年12月19日公開で、2026年12月25日にもコミットがありました。",
           "提供元：Anomaly Innovations, Inc.（サンフランシスコ）。",
           "会議の録音と文字起こし機能があり、有効にするまではオフです。",
           "ほかにコマンドライン、ローカルAPI、読み取り専用のMCPサーバーがあります。"
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：3.9.1 发布于 2026年12月19日，仓库在 2026年12月25日仍有提交，因此无需停更提醒。",
+          "维护情况：3.9.1 发布于 2026年12月19日，仓库在 2026年12月25日仍有提交。",
           "开发方：Anomaly Innovations, Inc.，位于旧金山。",
           "附带会议录音与转写功能，默认关闭，需手动开启。",
           "另有命令行、本地 API 和只读 MCP 服务器。"
@@ -2606,7 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 3.9.1 في 19 ديسمبر 2026 وكان المستودع يتلقى تعديلات في 25 ديسمبر 2026، فلا ينطبق تحذير التوقف.",
+          "الصيانة: صدر الإصدار 3.9.1 في 19 ديسمبر 2026 وكان المستودع يتلقى تعديلات في 25 ديسمبر 2026.",
           "الشركة: Anomaly Innovations, Inc. في سان فرانسيسكو.",
           "يتضمن تسجيل الاجتماعات مع نصوصها، وهو متوقف إلى أن تفعّله.",
           "إضافات: سطر أوامر وواجهة برمجية محلية وخادم MCP للقراءة فقط."
@@ -2946,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 3.9.1은 2026년 12월 19일에 출시되었고 2026년 12월 25일에도 커밋이 있어 중단 경고는 해당하지 않습니다.",
+          "유지 관리: 3.9.1은 2026년 12월 19일에 출시되었고 2026년 12월 25일에도 커밋이 있었습니다.",
           "개발사: 샌프란시스코의 Anomaly Innovations, Inc.",
           "회의 녹음과 전사 기능이 포함되며, 켜기 전에는 꺼져 있습니다.",
           "추가로 명령줄, 로컬 API, 읽기 전용 MCP 서버가 있습니다."

@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Highlight: search by describing a photo, with the CLIP model running on your computer.",
-          "Latest release: v0.2.6 on 17 November 2026, so no stale-project warning applies.",
+          "Latest release: v0.2.6 on 17 November 2026.",
           "Editing includes masks, lens correction, noise reduction and 132 film looks.",
           "Optional sync mirrors the library to a self-hosted Immich server."
         ],
@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Stärke: Fotos per Beschreibung finden, das CLIP-Modell läuft auf Ihrem Rechner.",
-          "Neueste Version: v0.2.6 vom 17. November 2026, daher keine Warnung wegen Inaktivität.",
+          "Neueste Version: v0.2.6 vom 17. November 2026.",
           "Zur Bearbeitung gehören Masken, Objektivkorrektur, Rauschminderung und 132 Filmlooks.",
           "Optional spiegelt ein Sync die Sammlung auf einen eigenen Immich-Server."
         ],
@@ -960,7 +960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Punto fuerte: buscar una foto describiéndola, con el modelo CLIP en tu ordenador.",
-          "Última versión: v0.2.6 del 17 de noviembre de 2026, así que no hay aviso de proyecto abandonado.",
+          "Última versión: v0.2.6 del 17 de noviembre de 2026.",
           "La edición incluye máscaras, corrección de objetivo, reducción de ruido y 132 estilos de película.",
           "Una sincronización opcional replica la fototeca en tu servidor Immich."
         ],
@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Atout : retrouver une photo en la décrivant, avec le modèle CLIP sur votre ordinateur.",
-          "Dernière version : v0.2.6 du 17 novembre 2026, donc aucun avertissement d’inactivité.",
+          "Dernière version : v0.2.6 du 17 novembre 2026.",
           "La retouche comprend masques, correction d’objectif, réduction du bruit et 132 rendus argentiques.",
           "Une synchro facultative réplique la photothèque sur votre serveur Immich."
         ],
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "魅力：写真を言葉で説明して検索でき、CLIPモデルは自分のPCで動きます。",
-          "最新版は2026年11月17日のv0.2.6で、更新停止の警告はありません。",
+          "最新版は2026年11月17日のv0.2.6です。",
           "編集はマスク、レンズ補正、ノイズ低減、132種のフィルムルックに対応します。",
           "任意の同期で自分のImmichサーバーにライブラリを複製できます。"
         ],
@@ -2076,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Destaque: encontrar uma foto descrevendo-a, com o modelo CLIP no seu computador.",
-          "Última versão: v0.2.6, de 17 de novembro de 2026, então não há aviso de projeto parado.",
+          "Última versão: v0.2.6, de 17 de novembro de 2026.",
           "A edição inclui máscaras, correção de lente, redução de ruído e 132 visuais de filme.",
           "Uma sincronização opcional espelha a biblioteca no seu servidor Immich."
         ],
@@ -2448,7 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "أبرز ميزة: البحث عن الصورة بوصفها، ونموذج CLIP يعمل على حاسوبك.",
-          "أحدث إصدار: v0.2.6 بتاريخ 17 نوفمبر 2026، لذا لا ينطبق تحذير توقف المشروع.",
+          "أحدث إصدار: v0.2.6 بتاريخ 17 نوفمبر 2026.",
           "يشمل التحرير الأقنعة وتصحيح العدسة وتقليل الضجيج و132 مظهراً سينمائياً.",
           "مزامنة اختيارية تنسخ المكتبة إلى خادم Immich الخاص بك."
         ],
@@ -2820,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "亮点：用描述搜索照片，CLIP 模型在自己的电脑上运行。",
-          "最新版本：2026年11月17日的 v0.2.6，因此不适用停更提醒。",
+          "最新版本：2026年11月17日的 v0.2.6。",
           "编辑功能包括蒙版、镜头校正、降噪和 132 种胶片风格。",
           "可选同步功能把照片库镜像到自建的 Immich 服务器。"
         ],
@@ -3192,7 +3192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "장점: 설명으로 사진을 검색하며 CLIP 모델이 내 컴퓨터에서 실행됩니다.",
-          "최신 릴리스는 2026년 11월 17일의 v0.2.6이므로 방치 경고는 해당되지 않습니다.",
+          "최신 릴리스는 2026년 11월 17일의 v0.2.6입니다.",
           "편집에는 마스크, 렌즈 보정, 노이즈 감소, 132가지 필름 룩이 있습니다.",
           "선택형 동기화로 내 Immich 서버에 보관함을 복제합니다."
         ],

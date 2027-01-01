@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 1.13.8 was released on 17 November 2026 and the newest commit is dated 16 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 1.13.8 was released on 17 November 2026 and the newest commit is dated 16 December 2026.",
           "Scope: agent workspace, document search, integrations, teams and permissions.",
           "Licence: Apache 2.0; paid support and deployment help are offered.",
           "Operator: Bionic, with a London address in its privacy policy."
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 1.13.8 erschien am 17. November 2026, der neueste Commit ist vom 16. Dezember 2026; eine Veraltet-Warnung gilt nicht.",
+          "Pflege: Version 1.13.8 erschien am 17. November 2026, der neueste Commit ist vom 16. Dezember 2026.",
           "Umfang: Agenten-Arbeitsbereich, Dokumentensuche, Integrationen, Teams und Rechte.",
           "Lizenz: Apache 2.0; bezahlter Support und Einrichtungshilfe werden angeboten.",
           "Betreiber: Bionic, laut Datenschutzerklärung mit Adresse in London."
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 1.13.8 date du 17 novembre 2026 et le dernier commit du 16 décembre 2026 ; aucun avertissement d’inactivité.",
+          "Maintenance : la version 1.13.8 date du 17 novembre 2026 et le dernier commit du 16 décembre 2026.",
           "Périmètre : espace d’agents, recherche documentaire, intégrations, équipes et droits.",
           "Licence : Apache 2.0 ; support payant et aide au déploiement proposés.",
           "Exploitant : Bionic, avec une adresse à Londres dans sa politique de confidentialité."
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.13.8 salió el 17 de noviembre de 2026 y el commit más reciente es del 16 de diciembre de 2026; no hay aviso de inactividad.",
+          "Mantenimiento: la versión 1.13.8 salió el 17 de noviembre de 2026 y el commit más reciente es del 16 de diciembre de 2026.",
           "Alcance: espacio de agentes, búsqueda documental, integraciones, equipos y permisos.",
           "Licencia: Apache 2.0; se ofrece soporte de pago y ayuda para desplegar.",
           "Operador: Bionic, con dirección en Londres según su política de privacidad."
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 1.13.8 saiu em 17 de novembro de 2026 e o commit mais recente é de 16 de dezembro de 2026; não há aviso de projeto parado.",
+          "Manutenção: a versão 1.13.8 saiu em 17 de novembro de 2026 e o commit mais recente é de 16 de dezembro de 2026.",
           "Escopo: espaço de agentes, busca em documentos, integrações, equipes e permissões.",
           "Licença: Apache 2.0; há suporte pago e ajuda na implantação.",
           "Operador: Bionic, com endereço em Londres na política de privacidade."
@@ -1963,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：1.13.8は2026年11月17日公開、最新コミットは2026年12月16日で、停滞警告は該当しません。",
+          "保守状況：1.13.8は2026年11月17日公開、最新コミットは2026年12月16日です。",
           "範囲：エージェント画面、文書検索、連携、チームと権限。",
           "ライセンス：Apache 2.0。有料サポートと導入支援もあります。",
           "運営：Bionic。プライバシーポリシーにロンドンの住所が記載されています。"
@@ -2311,7 +2311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：1.13.8 版发布于 2026年11月17日，最新提交为 2026年12月16日，不适用停滞警告。",
+          "维护情况：1.13.8 版发布于 2026年11月17日，最新提交为 2026年12月16日。",
           "范围：智能体工作台、文档检索、集成、团队与权限。",
           "许可证：Apache 2.0；另提供付费支持和部署协助。",
           "运营方：Bionic，隐私政策中列有伦敦地址。"
@@ -2659,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 1.13.8 في 17 نوفمبر 2026 وأحدث التزام بتاريخ 16 ديسمبر 2026، فلا ينطبق تحذير التوقف.",
+          "الصيانة: صدر الإصدار 1.13.8 في 17 نوفمبر 2026 وأحدث التزام بتاريخ 16 ديسمبر 2026.",
           "النطاق: مساحة وكلاء وبحث في المستندات وتكاملات وفرق وصلاحيات.",
           "الترخيص: Apache 2.0، مع دعم مدفوع ومساعدة في النشر.",
           "المشغّل: Bionic، وتذكر سياسة الخصوصية عنواناً في لندن."
@@ -3007,7 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 1.13.8은 2026년 11월 17일에 출시되었고 최신 커밋은 2026년 12월 16일이므로 방치 경고 대상이 아닙니다.",
+          "유지 관리: 1.13.8은 2026년 11월 17일에 출시되었고 최신 커밋은 2026년 12월 16일입니다.",
           "범위: 에이전트 작업 공간, 문서 검색, 연동, 팀과 권한.",
           "라이선스: Apache 2.0. 유료 지원과 배포 지원도 제공합니다.",
           "운영자: Bionic. 개인정보 처리방침에 런던 주소가 있습니다."

@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 3.8.0 was [released](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) on 3 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 3.8.0 was [released](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) on 3 December 2026.",
           "Main models: PP-OCR for text recognition and PaddleOCR-VL-1.8, a 0.9B vision-language model, for whole documents.",
           "Languages: the project says more than 100.",
           "Agents: an official MCP server is included."
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 3.8.0 [erschien](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) am 3. Dezember 2026, ein Warnhinweis für veraltete Projekte entfällt.",
+          "Pflege: Version 3.8.0 [erschien](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) am 3. Dezember 2026.",
           "Hauptmodelle: PP-OCR für die Texterkennung und PaddleOCR-VL-1.8, ein 0,9B-Vision-Language-Modell, für ganze Dokumente.",
           "Sprachen: laut Projekt mehr als 100.",
           "Agenten: Ein offizieller MCP-Server ist dabei."
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 3.8.0 est [sortie](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) le 3 décembre 2026 ; pas d’avertissement de projet délaissé.",
+          "Maintenance : la version 3.8.0 est [sortie](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) le 3 décembre 2026.",
           "Modèles principaux : PP-OCR pour la reconnaissance de texte et PaddleOCR-VL-1.8, un modèle vision-langage de 0,9B, pour les documents entiers.",
           "Langues : plus de 100 selon le projet.",
           "Agents : un serveur MCP officiel est fourni."
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 3.8.0 se [publicó](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) el 3 de diciembre de 2026, así que no hay aviso de proyecto parado.",
+          "Mantenimiento: la versión 3.8.0 se [publicó](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) el 3 de diciembre de 2026.",
           "Modelos principales: PP-OCR para reconocer texto y PaddleOCR-VL-1.8, un modelo de visión y lenguaje de 0,9B, para documentos completos.",
           "Idiomas: más de 100 según el proyecto.",
           "Agentes: incluye un servidor MCP oficial."
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 3.8.0 foi [lançada](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) em 3 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 3.8.0 foi [lançada](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) em 3 de dezembro de 2026.",
           "Modelos principais: PP-OCR para reconhecer texto e PaddleOCR-VL-1.8, um modelo de visão e linguagem de 0,9B, para documentos inteiros.",
           "Idiomas: mais de 100, segundo o projeto.",
           "Agentes: há um servidor MCP oficial."
@@ -2206,7 +2206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況:バージョン3.8.0が2026年12月3日に[公開](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)されたため、放置の警告は不要です。",
+          "保守状況:バージョン3.8.0が2026年12月3日に[公開](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)されました。",
           "主なモデル:文字認識のPP-OCRと、文書全体を扱う0.9Bの視覚言語モデルPaddleOCR-VL-1.8。",
           "言語:公式は100以上に対応するとしています。",
           "エージェント:公式のMCPサーバーがあります。"
@@ -2604,7 +2604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：3.8.0 版本于 2026年12月3日[发布](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)，无需停更警告。",
+          "维护情况：3.8.0 版本于 2026年12月3日[发布](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)。",
           "主要模型：文字识别用 PP-OCR，整页文档用 0.9B 视觉语言模型 PaddleOCR-VL-1.8。",
           "语言：项目称支持 100 多种。",
           "智能体：提供官方 MCP 服务器。"
@@ -3002,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: [صدر](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) الإصدار 3.8.0 في 3 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: [صدر](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) الإصدار 3.8.0 في 3 ديسمبر 2026.",
           "النماذج الرئيسية: PP-OCR للتعرف على النص، وPaddleOCR-VL-1.8 وهو نموذج رؤية ولغة بحجم 0.9B للمستندات الكاملة.",
           "اللغات: أكثر من 100 وفق المشروع.",
           "الوكلاء: يتوفر خادم MCP رسمي."
@@ -3400,7 +3400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 3.8.0 버전이 2026년 12월 3일 [출시](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)되어 방치 경고는 해당하지 않습니다.",
+          "유지보수: 3.8.0 버전이 2026년 12월 3일 [출시](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)되었습니다.",
           "주요 모델: 문자 인식용 PP-OCR와 문서 전체를 다루는 0.9B 비전 언어 모델 PaddleOCR-VL-1.8.",
           "언어: 프로젝트는 100개 이상이라고 설명합니다.",
           "에이전트: 공식 MCP 서버가 있습니다."

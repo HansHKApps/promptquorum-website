@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Release: v1.4.1, published 22 December 2026 on [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), with code changes on 31 December, so no stale-project warning applies.",
+          "Release: v1.4.1, published 22 December 2026 on [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), with code changes on 31 December.",
           "Platforms: Linux, macOS and Windows; on Intel Macs, pip installs only the slim package, or use Docker.",
           "Cost and licence: self-hosting is free under MIT; the hosted [Hindsight Cloud](https://hindsight.ai/pricing) is billed by usage.",
           "Maker: Vectorize AI, Inc., trading as Hindsight AI and registered in Delaware, according to its [terms](https://hindsight.ai/terms).",
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version: v1.4.1, veröffentlicht am 22. Dezember 2026 auf [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), mit Codeänderungen am 31. Dezember; eine Warnung wegen veralteter Pflege ist daher nicht nötig.",
+          "Version: v1.4.1, veröffentlicht am 22. Dezember 2026 auf [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), mit Codeänderungen am 31. Dezember.",
           "Plattformen: Linux, macOS und Windows; auf Intel-Macs installiert pip nur das Slim-Paket, alternativ Docker.",
           "Kosten und Lizenz: Selbstbetrieb ist unter MIT kostenlos; die gehostete [Hindsight Cloud](https://hindsight.ai/pricing) wird nach Verbrauch abgerechnet.",
           "Anbieter: Vectorize AI, Inc., auftretend als Hindsight AI und in Delaware registriert, laut den [Nutzungsbedingungen](https://hindsight.ai/terms).",
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión: v1.4.1, publicada el 22 de diciembre de 2026 en [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), con cambios de código el 31 de diciembre, así que no hace falta aviso de abandono.",
+          "Versión: v1.4.1, publicada el 22 de diciembre de 2026 en [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), con cambios de código el 31 de diciembre.",
           "Plataformas: Linux, macOS y Windows; en los Mac con Intel, pip solo instala el paquete slim; también sirve Docker.",
           "Coste y licencia: alojarlo tú es gratis bajo MIT; [Hindsight Cloud](https://hindsight.ai/pricing) se factura por uso.",
           "Empresa: Vectorize AI, Inc., que opera como Hindsight AI y está registrada en Delaware, según sus [condiciones](https://hindsight.ai/terms).",
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version : v1.4.1, publiée le 22 décembre 2026 sur [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), avec des changements de code le 31 décembre ; aucun avertissement d'abandon n'est donc nécessaire.",
+          "Version : v1.4.1, publiée le 22 décembre 2026 sur [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), avec des changements de code le 31 décembre.",
           "Plateformes : Linux, macOS et Windows ; sur Mac Intel, pip n'installe que le paquet slim, ou passez par Docker.",
           "Coût et licence : l'auto-hébergement est gratuit sous MIT ; [Hindsight Cloud](https://hindsight.ai/pricing) est facturé à l'usage.",
           "Éditeur : Vectorize AI, Inc., exerçant sous le nom Hindsight AI et immatriculée au Delaware, selon ses [conditions](https://hindsight.ai/terms).",
@@ -1603,7 +1603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "バージョン：v1.4.1は2026年12月22日に[GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)で公開され、12月31日にもコード変更があるため、更新停止の警告は不要です。",
+          "バージョン：v1.4.1は2026年12月22日に[GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)で公開され、12月31日にもコード変更があります。",
           "対応OS：Linux、macOS、Windows。Intel Macではpipで入るのはslimパッケージのみで、Dockerも使えます。",
           "費用とライセンス：自前運用はMITで無料。ホスト型の[Hindsight Cloud](https://hindsight.ai/pricing)は利用量課金です。",
           "開発元：[利用規約](https://hindsight.ai/terms)によると、Hindsight AIの名で事業を行うデラウェア州登録のVectorize AI, Inc.です。",
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão: v1.4.1, publicada em 22 de dezembro de 2026 no [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), com mudanças no código em 31 de dezembro; por isso não há aviso de projeto parado.",
+          "Versão: v1.4.1, publicada em 22 de dezembro de 2026 no [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), com mudanças no código em 31 de dezembro.",
           "Plataformas: Linux, macOS e Windows; em Macs com Intel, o pip instala só o pacote slim; o Docker também serve.",
           "Custo e licença: hospedar você mesmo é gratuito sob MIT; o [Hindsight Cloud](https://hindsight.ai/pricing) é cobrado por uso.",
           "Empresa: Vectorize AI, Inc., que atua como Hindsight AI e é registrada em Delaware, segundo os [termos](https://hindsight.ai/terms).",
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار: v1.4.1، نُشر في 22 ديسمبر 2026 على [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)، مع تغييرات في الشيفرة يوم 31 ديسمبر، لذا لا حاجة إلى تحذير من توقف المشروع.",
+          "الإصدار: v1.4.1، نُشر في 22 ديسمبر 2026 على [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)، مع تغييرات في الشيفرة يوم 31 ديسمبر.",
           "المنصات: Linux وmacOS وWindows، وعلى أجهزة Mac بمعالجات Intel يثبّت pip حزمة slim فقط، ويمكن استخدام Docker.",
           "التكلفة والرخصة: الاستضافة الذاتية مجانية برخصة MIT، أما [Hindsight Cloud](https://hindsight.ai/pricing) المستضاف فيُحاسب حسب الاستخدام.",
           "الشركة: Vectorize AI, Inc. العاملة باسم Hindsight AI والمسجلة في Delaware، وفق [شروطها](https://hindsight.ai/terms).",
@@ -2650,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本：v1.4.1 于2026年12月22日在 [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1) 发布，12月31日仍有代码改动，因此无需停更警告。",
+          "版本：v1.4.1 于2026年12月22日在 [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1) 发布，12月31日仍有代码改动。",
           "平台：Linux、macOS、Windows；Intel 版 Mac 上 pip 只能安装 slim 包，也可使用 Docker。",
           "费用与许可：自托管按 MIT 许可免费；托管版 [Hindsight Cloud](https://hindsight.ai/pricing) 按用量计费。",
           "开发方：据其[服务条款](https://hindsight.ai/terms)，为在特拉华州注册、以 Hindsight AI 名义经营的 Vectorize AI, Inc.。",
@@ -2999,7 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "버전: v1.4.1은 2026년 12월 22일 [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)에 공개되었고 12월 31일에도 코드가 변경되어, 업데이트 중단 경고는 필요하지 않습니다.",
+          "버전: v1.4.1은 2026년 12월 22일 [GitHub](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)에 공개되었고 12월 31일에도 코드가 변경되었습니다.",
           "플랫폼: Linux, macOS, Windows. Intel Mac에서는 pip로 slim 패키지만 설치되며, Docker를 써도 됩니다.",
           "비용과 라이선스: 자체 호스팅은 MIT로 무료이며, 호스팅형 [Hindsight Cloud](https://hindsight.ai/pricing)는 사용량에 따라 과금합니다.",
           "개발사: [이용 약관](https://hindsight.ai/terms)에 따르면 Hindsight AI라는 이름으로 영업하는 델라웨어 등록 법인 Vectorize AI, Inc.입니다.",

@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Is Orange Data Mining?",
         "content": [
           "**Orange is a visual programming toolbox for data mining: you place widgets on a canvas, connect them and inspect the results as tables and plots.** It covers classic methods such as decision trees, clustering and projections, and can be scripted in Python.",
-          "It is developed by the Bioinformatics Laboratory of the University of Ljubljana with an open-source community. The current version is [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) from 8 November 2026 and the latest substantive code change we found is dated 14 December 2026, so no stale-project warning applies."
+          "It is developed by the Bioinformatics Laboratory of the University of Ljubljana with an open-source community. The current version is [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) from 8 November 2026 and the latest substantive code change we found is dated 14 December 2026."
         ]
       },
       "getIt": {
@@ -557,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist Orange Data Mining?",
         "content": [
           "**Orange ist ein Werkzeugkasten für visuelle Programmierung im Data Mining: Sie platzieren Widgets auf einer Fläche, verbinden sie und prüfen die Ergebnisse als Tabellen und Diagramme.** Es deckt klassische Verfahren wie Entscheidungsbäume, Clustering und Projektionen ab und lässt sich mit Python skripten.",
-          "Entwickelt wird es vom Bioinformatics Laboratory der Universität Ljubljana mit einer Open-Source-Gemeinschaft. Aktuell ist Version [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) vom 8. November 2026; die jüngste inhaltliche Codeänderung, die wir fanden, datiert vom 14. Dezember 2026, ein Veraltungshinweis ist nicht nötig."
+          "Entwickelt wird es vom Bioinformatics Laboratory der Universität Ljubljana mit einer Open-Source-Gemeinschaft. Aktuell ist Version [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) vom 8. November 2026; die jüngste inhaltliche Codeänderung, die wir fanden, datiert vom 14. Dezember 2026."
         ]
       },
       "getIt": {
@@ -953,7 +953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qu’est-ce qu’Orange Data Mining ?",
         "content": [
           "**Orange est une boîte à outils de programmation visuelle pour la fouille de données : on place des widgets sur un canevas, on les relie et on examine les résultats en tableaux et graphiques.** Il couvre des méthodes classiques (arbres de décision, clustering, projections) et se scripte en Python.",
-          "Il est développé par le Bioinformatics Laboratory de l’université de Ljubljana avec une communauté open source. La version actuelle est la [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) du 8 novembre 2026 et le dernier changement de fond repéré date du 14 décembre 2026 : aucun avertissement de projet inactif."
+          "Il est développé par le Bioinformatics Laboratory de l’université de Ljubljana avec une communauté open source. La version actuelle est la [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) du 8 novembre 2026 et le dernier changement de fond repéré date du 14 décembre 2026."
         ]
       },
       "getIt": {
@@ -1349,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Qué es Orange Data Mining?",
         "content": [
           "**Orange es una herramienta de programación visual para minería de datos: colocas widgets en un lienzo, los conectas y revisas tablas y gráficos.** Cubre métodos clásicos como árboles de decisión, agrupamiento y proyecciones, y se puede programar en Python.",
-          "Lo desarrolla el Bioinformatics Laboratory de la Universidad de Liubliana con una comunidad de código abierto. La versión actual es la [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) del 8 de noviembre de 2026 y el último cambio sustancial hallado es del 14 de diciembre de 2026, así que no corresponde aviso de inactividad."
+          "Lo desarrolla el Bioinformatics Laboratory de la Universidad de Liubliana con una comunidad de código abierto. La versión actual es la [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) del 8 de noviembre de 2026 y el último cambio sustancial hallado es del 14 de diciembre de 2026."
         ]
       },
       "getIt": {
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que é o Orange Data Mining?",
         "content": [
           "**Orange é uma ferramenta de programação visual para mineração de dados: você posiciona widgets na tela, conecta e examina tabelas e gráficos.** Cobre métodos clássicos como árvores de decisão, agrupamento e projeções, e aceita scripts em Python.",
-          "É desenvolvido pelo Bioinformatics Laboratory da Universidade de Liubliana com uma comunidade de código aberto. A versão atual é a [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0), de 8 de novembro de 2026, e a mudança relevante mais recente é de 14 de dezembro de 2026; não há aviso de projeto parado."
+          "É desenvolvido pelo Bioinformatics Laboratory da Universidade de Liubliana com uma comunidade de código aberto. A versão atual é a [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0), de 8 de novembro de 2026, e a mudança relevante mais recente é de 14 de dezembro de 2026."
         ]
       },
       "getIt": {
@@ -2141,7 +2141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Orange Data Miningとは",
         "content": [
           "**Orangeはデータマイニング用のビジュアルプログラミングツールで、ウィジェットを置いてつなぎ、表やグラフで結果を確認します。** 決定木、クラスタリング、射影などの定番手法を備え、Pythonでスクリプトも書けます。",
-          "開発はリュブリャナ大学のBioinformatics Laboratoryとオープンソースコミュニティです。現行版は2026年11月8日の[3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0)で、確認できた直近の実質的な変更は2026年12月14日のため、更新停止の警告は該当しません。"
+          "開発はリュブリャナ大学のBioinformatics Laboratoryとオープンソースコミュニティです。現行版は2026年11月8日の[3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0)で、確認できた直近の実質的な変更は2026年12月14日です。"
         ]
       },
       "getIt": {
@@ -2537,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Orange Data Mining 是什么？",
         "content": [
           "**Orange 是用于数据挖掘的可视化编程工具：在画布上放置控件并连接，用表格和图表查看结果。** 它涵盖决策树、聚类、投影等经典方法，也可用 Python 编写脚本。",
-          "由卢布尔雅那大学 Bioinformatics Laboratory 与开源社区开发。当前版本为2026年11月8日的 [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0)，查到的最近实质性改动是2026年12月14日，因此不适用停更警告。"
+          "由卢布尔雅那大学 Bioinformatics Laboratory 与开源社区开发。当前版本为2026年11月8日的 [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0)，查到的最近实质性改动是2026年12月14日。"
         ]
       },
       "getIt": {
@@ -2933,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما هو Orange Data Mining؟",
         "content": [
           "**Orange صندوق أدوات للبرمجة المرئية في التنقيب بالبيانات: تضع العناصر على لوحة وتصلها وتفحص النتائج جداول ورسومًا.** يغطي طرقًا معروفة مثل أشجار القرار والتجميع والإسقاطات ويمكن برمجته بلغة Python.",
-          "يطوره Bioinformatics Laboratory في جامعة ليوبليانا مع مجتمع مفتوح المصدر. الإصدار الحالي [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) بتاريخ 8 نوفمبر 2026، وأحدث تغيير جوهري وجدناه بتاريخ 14 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف."
+          "يطوره Bioinformatics Laboratory في جامعة ليوبليانا مع مجتمع مفتوح المصدر. الإصدار الحالي [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0) بتاريخ 8 نوفمبر 2026، وأحدث تغيير جوهري وجدناه بتاريخ 14 ديسمبر 2026."
         ]
       },
       "getIt": {
@@ -3329,7 +3329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Orange Data Mining이란?",
         "content": [
           "**Orange는 데이터 마이닝용 시각적 프로그래밍 도구로, 위젯을 놓고 연결해 표와 그래프로 결과를 확인합니다.** 결정 트리, 군집화, 투영 같은 고전 기법을 제공하며 Python 스크립트도 가능합니다.",
-          "류블랴나 대학교 Bioinformatics Laboratory와 오픈소스 커뮤니티가 개발합니다. 현재 버전은 2026년 11월 8일의 [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0)이며, 확인한 최근 실질 변경이 2026년 12월 14일이어서 방치 경고 대상이 아닙니다."
+          "류블랴나 대학교 Bioinformatics Laboratory와 오픈소스 커뮤니티가 개발합니다. 현재 버전은 2026년 11월 8일의 [3.41.0](https://github.com/biolab/orange3/releases/tag/3.41.0)이며, 확인한 최근 실질 변경이 2026년 12월 14일입니다."
         ]
       },
       "getIt": {

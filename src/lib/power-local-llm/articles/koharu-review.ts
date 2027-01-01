@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Main reason to try it: one app covers detection, OCR, cleanup, translation and lettering on your own GPU, and exports layered PSD, CBZ or PDF.",
-          "Maintenance: version 0.128.0 was published on 23 December 2026 and the code changed on 31 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 0.128.0 was published on 23 December 2026 and the code changed on 31 December 2026.",
           "Licence: MIT or Apache-2.0, per the repository.",
           "Platforms: Windows x64, macOS 26 or later on Apple silicon, and Linux on x86-64 or ARM64.",
           "Models: local Index-Translate 9B by default; Ollama, LM Studio and hosted providers are optional."
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Der wichtigste Grund für einen Versuch: Eine App übernimmt Erkennung, OCR, Bereinigung, Übersetzung und Lettering auf der eigenen GPU und exportiert PSD mit Ebenen, CBZ oder PDF.",
-          "Pflege: Version 0.128.0 erschien am 23. Dezember 2026, der Code wurde am 31. Dezember 2026 geändert; keine Warnung vor einem verwaisten Projekt.",
+          "Pflege: Version 0.128.0 erschien am 23. Dezember 2026, der Code wurde am 31. Dezember 2026 geändert.",
           "Lizenz: MIT oder Apache-2.0, laut Repository.",
           "Plattformen: Windows x64, macOS 26 oder neuer auf Apple Silicon sowie Linux auf x86-64 oder ARM64.",
           "Modelle: standardmäßig lokal Index-Translate 9B; Ollama, LM Studio und gehostete Anbieter optional."
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "La principale raison de l’essayer : une seule application assure détection, OCR, nettoyage, traduction et lettrage sur votre GPU, et exporte en PSD à calques, CBZ ou PDF.",
-          "Suivi : la version 0.128.0 est sortie le 23 décembre 2026 et le code a changé le 31 décembre 2026 ; pas d’avertissement de projet délaissé.",
+          "Suivi : la version 0.128.0 est sortie le 23 décembre 2026 et le code a changé le 31 décembre 2026.",
           "Licence : MIT ou Apache-2.0, selon le dépôt.",
           "Plateformes : Windows x64, macOS 26 ou plus récent sur Apple silicon, et Linux en x86-64 ou ARM64.",
           "Modèles : Index-Translate 9B en local par défaut ; Ollama, LM Studio et services hébergés en option."
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "La razón principal para probarlo: una sola app cubre detección, OCR, limpieza, traducción y rotulación en tu GPU, y exporta PSD por capas, CBZ o PDF.",
-          "Mantenimiento: la versión 0.128.0 salió el 23 de diciembre de 2026 y el código cambió el 31 de diciembre de 2026, así que no se aplica aviso de proyecto parado.",
+          "Mantenimiento: la versión 0.128.0 salió el 23 de diciembre de 2026 y el código cambió el 31 de diciembre de 2026.",
           "Licencia: MIT o Apache-2.0, según el repositorio.",
           "Plataformas: Windows x64, macOS 26 o posterior en Apple silicon y Linux en x86-64 o ARM64.",
           "Modelos: Index-Translate 9B local por defecto; Ollama, LM Studio y proveedores alojados son opcionales."
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "O principal motivo para testar: um único app faz detecção, OCR, limpeza, tradução e letreiramento na sua GPU e exporta PSD com camadas, CBZ ou PDF.",
-          "Manutenção: a versão 0.128.0 saiu em 23 de dezembro de 2026 e o código mudou em 31 de dezembro de 2026, então não há alerta de projeto abandonado.",
+          "Manutenção: a versão 0.128.0 saiu em 23 de dezembro de 2026 e o código mudou em 31 de dezembro de 2026.",
           "Licença: MIT ou Apache-2.0, segundo o repositório.",
           "Plataformas: Windows x64, macOS 26 ou posterior em Apple silicon e Linux em x86-64 ou ARM64.",
           "Modelos: Index-Translate 9B local por padrão; Ollama, LM Studio e provedores hospedados são opcionais."
@@ -2005,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "試す主な理由：検出、OCR、文字消し、翻訳、写植を1つのアプリが自分のGPUで行い、レイヤー付きPSD、CBZ、PDFで書き出せます。",
-          "保守状況：バージョン0.128.0は2026年12月23日公開、コードは2026年12月31日に変更されており、放置の警告は対象外です。",
+          "保守状況：バージョン0.128.0は2026年12月23日公開、コードは2026年12月31日に変更されています。",
           "ライセンス：リポジトリによるとMITまたはApache-2.0。",
           "対応：Windows x64、Apple siliconのmacOS 26以降、x86-64またはARM64のLinux。",
           "モデル：既定はローカルのIndex-Translate 9B。Ollama、LM Studio、ホスト型は任意です。"
@@ -2363,7 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "值得一试的主要理由：一个应用在你的 GPU 上完成检测、OCR、去字、翻译和嵌字，并可导出分层 PSD、CBZ 或 PDF。",
-          "维护情况：0.128.0 版本于 2026年12月23日发布，代码在 2026年12月31日有改动，因此不适用“项目停更”提醒。",
+          "维护情况：0.128.0 版本于 2026年12月23日发布，代码在 2026年12月31日有改动。",
           "许可证：据仓库为 MIT 或 Apache-2.0。",
           "平台：Windows x64、Apple 芯片上的 macOS 26 及以上、x86-64 或 ARM64 的 Linux。",
           "模型：默认本地 Index-Translate 9B；Ollama、LM Studio 和托管服务可选。"
@@ -2721,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "السبب الأبرز لتجربته: تطبيق واحد يقوم بالاكتشاف وOCR والتنظيف والترجمة والكتابة على معالج رسوماتك، ويصدّر PSD بطبقات أو CBZ أو PDF.",
-          "الصيانة: صدر الإصدار 0.128.0 في 23 ديسمبر 2026 وتغيرت الشيفرة في 31 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الصيانة: صدر الإصدار 0.128.0 في 23 ديسمبر 2026 وتغيرت الشيفرة في 31 ديسمبر 2026.",
           "الرخصة: MIT أو Apache-2.0 بحسب المستودع.",
           "المنصات: Windows x64 وmacOS 26 أو أحدث على Apple silicon وLinux على x86-64 أو ARM64.",
           "النماذج: Index-Translate 9B المحلي افتراضيًا، وOllama وLM Studio والخدمات المستضافة اختيارية."
@@ -3079,7 +3079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "써 볼 주된 이유: 앱 하나가 감지, OCR, 지우기, 번역, 식자를 내 GPU에서 처리하고 레이어 PSD, CBZ, PDF로 내보냅니다.",
-          "유지보수: 0.128.0 버전은 2026년 12월 23일 출시, 코드는 2026년 12월 31일에 변경되어 방치 경고 대상이 아닙니다.",
+          "유지보수: 0.128.0 버전은 2026년 12월 23일 출시, 코드는 2026년 12월 31일에 변경되었습니다.",
           "라이선스: 저장소에 따르면 MIT 또는 Apache-2.0.",
           "지원: Windows x64, Apple silicon의 macOS 26 이상, x86-64 또는 ARM64 Linux.",
           "모델: 기본은 로컬 Index-Translate 9B이며 Ollama, LM Studio, 호스팅 제공업체는 선택 사항입니다."

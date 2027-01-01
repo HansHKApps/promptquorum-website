@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Offline option: a built-in llama.cpp panel runs local GGUF models.",
-          "Maintenance: release 12.1.4.12 and the latest commits are dated 25 December 2026, so no stale-project warning applies.",
+          "Maintenance: release 12.1.4.12 and the latest commits are dated 25 December 2026.",
           "Licence: GPL-3.0; the maker asks for voluntary support.",
           "Platform: Windows.",
           "The default configuration file switches on no online translation engine."
@@ -558,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Offline-Option: Ein eingebautes llama.cpp-Feld führt lokale GGUF-Modelle aus.",
-          "Pflege: Version 12.1.4.12 und die neuesten Commits sind vom 25. Dezember 2026, ein Warnhinweis entfällt daher.",
+          "Pflege: Version 12.1.4.12 und die neuesten Commits sind vom 25. Dezember 2026.",
           "Lizenz: GPL-3.0; der Entwickler bittet um freiwillige Unterstützung.",
           "Plattform: Windows.",
           "Die Standardkonfiguration schaltet keinen Online-Übersetzer ein."
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Option hors ligne : un panneau llama.cpp intégré exécute des modèles GGUF locaux.",
-          "Maintenance : la version 12.1.4.12 et les derniers commits datent du 25 décembre 2026, aucun avertissement de projet délaissé ne s’applique.",
+          "Maintenance : la version 12.1.4.12 et les derniers commits datent du 25 décembre 2026.",
           "Licence : GPL-3.0 ; l’auteur sollicite un soutien volontaire.",
           "Plateforme : Windows.",
           "La configuration par défaut n’active aucun traducteur en ligne."
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Opción sin conexión: un panel integrado de llama.cpp ejecuta modelos GGUF locales.",
-          "Mantenimiento: la versión 12.1.4.12 y los últimos commits son del 25 de diciembre de 2026, así que no se aplica aviso de abandono.",
+          "Mantenimiento: la versión 12.1.4.12 y los últimos commits son del 25 de diciembre de 2026.",
           "Licencia: GPL-3.0; el autor pide apoyo voluntario.",
           "Plataforma: Windows.",
           "La configuración por defecto no activa ningún traductor en línea."
@@ -1635,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Opção offline: um painel integrado do llama.cpp executa modelos GGUF locais.",
-          "Manutenção: a versão 12.1.4.12 e os últimos commits são de 25 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 12.1.4.12 e os últimos commits são de 25 de dezembro de 2026.",
           "Licença: GPL-3.0; o autor pede apoio voluntário.",
           "Plataforma: Windows.",
           "A configuração padrão não ativa nenhum tradutor online."
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "オフラインの選択肢：内蔵のllama.cpp項目でローカルのGGUFモデルを実行できます。",
-          "メンテナンス：バージョン12.1.4.12と最新コミットは2026年12月25日付で、更新停止の警告は該当しません。",
+          "メンテナンス：バージョン12.1.4.12と最新コミットは2026年12月25日付です。",
           "ライセンス：GPL-3.0。作者は任意の支援を募っています。",
           "対応環境：Windows。",
           "初期設定ファイルではオンライン翻訳は有効になっていません。"
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "离线选项：内置 llama.cpp 面板可运行本地 GGUF 模型。",
-          "维护情况：12.1.4.12 版与最新提交日期均为 2026年12月25日，不适用停更提醒。",
+          "维护情况：12.1.4.12 版与最新提交日期均为 2026年12月25日。",
           "许可证：GPL-3.0，作者接受自愿赞助。",
           "平台：Windows。",
           "默认配置文件没有启用任何在线翻译引擎。"
@@ -2712,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "خيار دون اتصال: لوحة llama.cpp مدمجة تشغّل نماذج GGUF محلية.",
-          "الصيانة: الإصدار 12.1.4.12 وأحدث التعديلات بتاريخ 25 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الصيانة: الإصدار 12.1.4.12 وأحدث التعديلات بتاريخ 25 ديسمبر 2026.",
           "الترخيص: GPL-3.0، ويطلب المطوّر دعمًا تطوعيًا.",
           "المنصة: Windows.",
           "لا يفعّل ملف الإعدادات الافتراضي أي مترجم عبر الإنترنت."
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "오프라인 선택지: 내장 llama.cpp 항목으로 로컬 GGUF 모델을 실행합니다.",
-          "유지 관리: 12.1.4.12 버전과 최신 커밋이 2026년 12월 25일자여서 방치 경고 대상이 아닙니다.",
+          "유지 관리: 12.1.4.12 버전과 최신 커밋이 2026년 12월 25일자입니다.",
           "라이선스: GPL-3.0이며 개발자는 자발적 후원을 받습니다.",
           "플랫폼: Windows.",
           "기본 설정 파일은 온라인 번역 엔진을 켜지 않습니다."

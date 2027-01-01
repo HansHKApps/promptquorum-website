@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil (listed on the App Store as Private AI Note Taker: Basil) is a meeting recorder and note taker for iPhone, iPad and Apple silicon Macs that, per its maker, transcribes and summarizes on the device without a meeting bot.",
     "metaDescription": "Basil review: records and summarizes meetings on your iPhone, iPad or Mac with no bot joining the call. Setup, requirements, plans and privacy.",
     "twitterDescription": "Meeting notes made on your iPhone, iPad or Mac, with no bot in the call. Setup, requirements, plans and privacy.",
-    "audience": "People who record meetings, lectures or voice notes and want to know which OS Basil needs, what the free plan allows, what leaves the device and which claims the sources leave unconfirmed.",
+    "audience": "People who record meetings, lectures or voice notes and want to know which OS Basil needs, what the free plan allows and what leaves the device.",
     "readTime": "7 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Main reason to try it: per the maker, meetings are transcribed and summarized on the device, and on a Mac a call is captured without a bot joining it.",
-          "Maintenance: version 2.3.1 was released on 8 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 2.3.1 was released on 8 December 2026.",
           "Requirement: iOS 26.0, iPadOS 26.0 or macOS 26.0 or later, per the App Store.",
           "Plans: Free covers 60 minutes a month; Pro, at $15.99 a month in the US store, removes the limit."
         ],
@@ -502,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil (im App Store als Private AI Note Taker: Basil gelistet) ist ein Meeting-Rekorder und Notizprogramm für iPhone, iPad und Macs mit Apple Silicon, das laut Hersteller auf dem Gerät und ohne Meeting-Bot transkribiert und zusammenfasst.",
     "metaDescription": "Basil Review: nimmt Meetings auf iPhone, iPad oder Mac auf und fasst sie zusammen, ohne Bot im Gespräch. Einrichtung, Voraussetzungen, Tarife, Datenschutz.",
     "twitterDescription": "Meeting-Notizen direkt auf iPhone, iPad oder Mac, ohne Bot im Gespräch. Einrichtung, Voraussetzungen, Tarife und Datenschutz.",
-    "audience": "Menschen, die Meetings, Vorlesungen oder Sprachnotizen aufnehmen und wissen möchten, welches Betriebssystem Basil braucht, was der Gratistarif erlaubt, was das Gerät verlässt und welche Angaben die Quellen unbestätigt lassen.",
+    "audience": "Menschen, die Meetings, Vorlesungen oder Sprachnotizen aufnehmen und wissen möchten, welches Betriebssystem Basil braucht, was der Gratistarif erlaubt und was das Gerät verlässt.",
     "readTime": "7 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -624,7 +624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Der wichtigste Grund für einen Versuch: Laut Hersteller werden Meetings auf dem Gerät transkribiert und zusammengefasst, und am Mac wird ein Anruf ohne Bot mitgeschnitten.",
-          "Pflege: Version 2.3.1 erschien am 8. Dezember 2026; keine Warnung vor einem verwaisten Projekt.",
+          "Pflege: Version 2.3.1 erschien am 8. Dezember 2026.",
           "Voraussetzung: iOS 26.0, iPadOS 26.0 oder macOS 26.0 oder neuer, laut App Store.",
           "Tarife: Gratis umfasst 60 Minuten im Monat; Pro für 15,99 US-Dollar monatlich (US-Store) hebt die Grenze auf."
         ],
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil (en la App Store figura como Private AI Note Taker: Basil) es un grabador de reuniones y app de notas para iPhone, iPad y Mac con Apple Silicon que, según su desarrollador, transcribe y resume en el dispositivo sin bot de reunión.",
     "metaDescription": "Análisis de Basil: graba y resume reuniones en tu iPhone, iPad o Mac sin ningún bot en la llamada. Instalación, requisitos, planes y privacidad.",
     "twitterDescription": "Notas de reuniones creadas en tu iPhone, iPad o Mac, sin bot en la llamada. Instalación, requisitos, planes y privacidad.",
-    "audience": "Personas que graban reuniones, clases o notas de voz y quieren saber qué sistema exige Basil, qué permite el plan gratuito, qué sale del dispositivo y qué afirmaciones las fuentes dejan sin confirmar.",
+    "audience": "Personas que graban reuniones, clases o notas de voz y quieren saber qué sistema exige Basil, qué permite el plan gratuito y qué sale del dispositivo.",
     "readTime": "7 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "La razón principal para probarlo: según el autor, las reuniones se transcriben y resumen en el dispositivo, y en Mac se capta una llamada sin bot.",
-          "Mantenimiento: la versión 2.3.1 salió el 8 de diciembre de 2026, así que no se aplica aviso de proyecto parado.",
+          "Mantenimiento: la versión 2.3.1 salió el 8 de diciembre de 2026.",
           "Requisito: iOS 26.0, iPadOS 26.0 o macOS 26.0 o posterior, según la App Store.",
           "Planes: Gratis cubre 60 minutos al mes; Pro, a 15,99 dólares al mes en la tienda de EE. UU., elimina el límite."
         ],
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil (listée sur l’App Store sous le nom Private AI Note Taker: Basil) est un enregistreur de réunions et un outil de prise de notes pour iPhone, iPad et Mac Apple Silicon qui, selon son éditeur, transcrit et résume sur l’appareil sans robot de réunion.",
     "metaDescription": "Avis Basil : enregistre et résume vos réunions sur iPhone, iPad ou Mac sans bot dans l’appel. Installation, prérequis, forfaits et confidentialité.",
     "twitterDescription": "Des comptes rendus créés sur iPhone, iPad ou Mac, sans bot dans l’appel. Installation, prérequis, forfaits et confidentialité.",
-    "audience": "Les personnes qui enregistrent réunions, cours ou notes vocales et veulent savoir quel système Basil exige, ce que permet l’offre gratuite, ce qui quitte l’appareil et quelles affirmations les sources laissent non confirmées.",
+    "audience": "Les personnes qui enregistrent réunions, cours ou notes vocales et veulent savoir quel système Basil exige, ce que permet l’offre gratuite et ce qui quitte l’appareil.",
     "readTime": "7 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "La principale raison de l’essayer : selon l’éditeur, les réunions sont transcrites et résumées sur l’appareil, et sur Mac un appel est capté sans bot.",
-          "Suivi : la version 2.3.1 est sortie le 8 décembre 2026 ; pas d’avertissement de projet délaissé.",
+          "Suivi : la version 2.3.1 est sortie le 8 décembre 2026.",
           "Prérequis : iOS 26.0, iPadOS 26.0 ou macOS 26.0 ou plus récent, selon l’App Store.",
           "Forfaits : le gratuit couvre 60 minutes par mois ; Pro, à 15,99 dollars US par mois (boutique américaine), supprime la limite."
         ],
@@ -1735,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil（App Storeでの掲載名はPrivate AI Note Taker: Basil）は、開発元によると、会議のボットを使わずに端末上で文字起こしと要約を行う、iPhone・iPad・Apple Silicon Mac向けの会議レコーダー兼ノートアプリです。",
     "metaDescription": "Basilレビュー。会議にボットを参加させず、iPhone・iPad・Mac上で録音と要約ができるアプリです。導入手順、動作条件、料金プラン、データの扱いを解説します。",
     "twitterDescription": "会議にボットを入れず、iPhone・iPad・Macの端末上で議事録を作成。導入手順、動作条件、料金、データの扱いを解説。",
-    "audience": "会議、講義、音声メモを録音し、Basilに必要なOS、無料プランでできること、端末の外に出るデータ、情報源が未確認のままにしている点を知りたい方。",
+    "audience": "会議、講義、音声メモを録音し、Basilに必要なOS、無料プランでできること、端末の外に出るデータを知りたい方。",
     "readTime": "7分で読める",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1857,7 +1857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "試す主な理由：開発元によると会議は端末上で文字起こし・要約され、Macではボットなしで通話を録れます。",
-          "保守状況：バージョン2.3.1は2026年12月8日公開で、放置の警告は対象外です。",
+          "保守状況：バージョン2.3.1は2026年12月8日公開です。",
           "動作条件：App StoreによるとiOS 26.0、iPadOS 26.0、macOS 26.0以降。",
           "プラン：無料は月60分まで。米国ストアで月15.99米ドルのProは上限がなくなります。"
         ],
@@ -2146,7 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "O Basil (listado na App Store como Private AI Note Taker: Basil) é um gravador de reuniões e app de notas para iPhone, iPad e Mac com Apple Silicon que, segundo o desenvolvedor, transcreve e resume no dispositivo sem bot de reunião.",
     "metaDescription": "Avaliação do Basil: grava e resume reuniões no seu iPhone, iPad ou Mac sem nenhum bot na chamada. Instalação, requisitos, planos e privacidade.",
     "twitterDescription": "Notas de reunião criadas no seu iPhone, iPad ou Mac, sem bot na chamada. Instalação, requisitos, planos e privacidade.",
-    "audience": "Pessoas que gravam reuniões, aulas ou notas de voz e querem saber qual sistema o Basil exige, o que o plano gratuito permite, o que sai do dispositivo e quais afirmações as fontes deixam sem confirmação.",
+    "audience": "Pessoas que gravam reuniões, aulas ou notas de voz e querem saber qual sistema o Basil exige, o que o plano gratuito permite e o que sai do dispositivo.",
     "readTime": "7 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "O principal motivo para testar: segundo o autor, as reuniões são transcritas e resumidas no dispositivo, e no Mac uma chamada é capturada sem bot.",
-          "Manutenção: a versão 2.3.1 saiu em 8 de dezembro de 2026, então não há alerta de projeto abandonado.",
+          "Manutenção: a versão 2.3.1 saiu em 8 de dezembro de 2026.",
           "Requisito: iOS 26.0, iPadOS 26.0 ou macOS 26.0 ou posterior, segundo a App Store.",
           "Planos: o Grátis cobre 60 minutos por mês; o Pro, a 15,99 dólares por mês na loja dos EUA, remove o limite."
         ],
@@ -2557,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil (اسمه في App Store هو Private AI Note Taker: Basil) تطبيق تسجيل اجتماعات وتدوين ملاحظات لأجهزة iPhone وiPad وأجهزة Mac بمعالج Apple، ويقوم بالتفريغ والتلخيص على الجهاز دون روبوت اجتماعات بحسب مطوّره.",
     "metaDescription": "مراجعة Basil: يسجل اجتماعاتك ويلخصها على iPhone أو iPad أو Mac دون انضمام روبوت إلى المكالمة. التثبيت والمتطلبات والخطط والخصوصية.",
     "twitterDescription": "محاضر اجتماعات تُنشأ على iPhone أو iPad أو Mac دون روبوت في المكالمة. التثبيت والمتطلبات والخطط والخصوصية.",
-    "audience": "من يسجّل اجتماعات أو محاضرات أو ملاحظات صوتية ويريد معرفة نظام التشغيل الذي يحتاجه Basil وما تتيحه الخطة المجانية وما يغادر الجهاز وما لم تؤكده المصادر.",
+    "audience": "من يسجّل اجتماعات أو محاضرات أو ملاحظات صوتية ويريد معرفة نظام التشغيل الذي يحتاجه Basil وما تتيحه الخطة المجانية وما يغادر الجهاز.",
     "readTime": "قراءة في 7 دقائق",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2679,7 +2679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "السبب الأبرز لتجربته: بحسب المطوّر تُفرَّغ الاجتماعات وتُلخَّص على الجهاز، وعلى Mac تُلتقط المكالمة دون روبوت.",
-          "الصيانة: صدر الإصدار 2.3.1 في 8 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الصيانة: صدر الإصدار 2.3.1 في 8 ديسمبر 2026.",
           "المتطلبات: iOS 26.0 أو iPadOS 26.0 أو macOS 26.0 أو أحدث بحسب App Store.",
           "الخطط: المجانية 60 دقيقة شهريًا، وخطة Pro بسعر 15.99 دولارًا شهريًا في المتجر الأمريكي تزيل الحد."
         ],
@@ -2968,7 +2968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil（App Store 上的名称为 Private AI Note Taker: Basil）是适用于 iPhone、iPad 和 Apple 芯片 Mac 的会议录音与笔记应用，据开发者称，它在设备上转写并生成摘要，无需会议机器人。",
     "metaDescription": "Basil 评测：无需会议机器人加入通话，即可在 iPhone、iPad 或 Mac 上录音并总结会议。本文介绍安装步骤、系统要求、收费方案、常见错误以及隐私与数据流向。",
     "twitterDescription": "会议记录直接在 iPhone、iPad 或 Mac 上生成，通话里没有机器人。安装步骤、要求、方案与隐私。",
-    "audience": "会录制会议、课程或语音笔记，想了解 Basil 需要什么系统、免费版能做什么、哪些数据会离开设备，以及哪些说法来源未能证实的读者。",
+    "audience": "会录制会议、课程或语音笔记，想了解 Basil 需要什么系统、免费版能做什么、哪些数据会离开设备的读者。",
     "readTime": "阅读约7分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3090,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "值得一试的主要理由：据开发方介绍，会议在设备上转写和总结，Mac 上可在没有机器人的情况下录下通话。",
-          "维护情况：2.3.1 版本于 2026年12月8日发布，因此不适用“项目停更”提醒。",
+          "维护情况：2.3.1 版本于 2026年12月8日发布。",
           "系统要求：据 App Store，需 iOS 26.0、iPadOS 26.0 或 macOS 26.0 及以上。",
           "方案：免费版每月 60 分钟；Pro 在美国区每月 15.99 美元，取消时长限制。"
         ],
@@ -3379,7 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Basil(App Store 표기는 Private AI Note Taker: Basil)은 개발사 설명에 따르면 회의 봇 없이 기기 안에서 받아쓰기와 요약을 처리하는 iPhone, iPad, Apple 실리콘 Mac용 회의 녹음·노트 앱입니다.",
     "metaDescription": "Basil 리뷰: 통화에 봇을 참여시키지 않고 iPhone, iPad, Mac에서 회의를 녹음하고 요약합니다. 설치, 요구 사항, 요금제, 개인정보와 데이터 흐름을 정리했습니다.",
     "twitterDescription": "통화에 봇 없이 iPhone, iPad, Mac에서 회의록을 만듭니다. 설치, 요구 사항, 요금제, 개인정보를 정리했습니다.",
-    "audience": "회의, 강의, 음성 메모를 녹음하면서 Basil에 필요한 OS, 무료 플랜의 범위, 기기 밖으로 나가는 데이터, 출처가 확인하지 못한 부분을 알고 싶은 분.",
+    "audience": "회의, 강의, 음성 메모를 녹음하면서 Basil에 필요한 OS, 무료 플랜의 범위, 기기 밖으로 나가는 데이터를 알고 싶은 분.",
     "readTime": "7분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -3501,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "써 볼 주된 이유: 개발사에 따르면 회의가 기기 안에서 받아쓰기·요약되고, Mac에서는 봇 없이 통화를 담습니다.",
-          "유지보수: 2.3.1 버전은 2026년 12월 8일 출시되어 방치 경고 대상이 아닙니다.",
+          "유지보수: 2.3.1 버전은 2026년 12월 8일 출시되었습니다.",
           "요구 사항: App Store에 따르면 iOS 26.0, iPadOS 26.0 또는 macOS 26.0 이상.",
           "요금제: 무료는 월 60분, 미국 스토어 월 15.99달러의 Pro는 한도가 없습니다."
         ],

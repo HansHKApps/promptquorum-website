@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 1.3.5 was released on 24 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 1.3.5 was released on 24 December 2026.",
           "Status: the project calls it beta.",
           "Licence: the app is Apache 2.0; model weights have their own terms.",
           "Maker: Lightricks Ltd., Jerusalem."
@@ -633,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 1.3.5 erschien am 24. Dezember 2026; eine Veraltet-Warnung gilt nicht.",
+          "Pflege: Version 1.3.5 erschien am 24. Dezember 2026.",
           "Status: Das Projekt nennt sie Beta.",
           "Lizenz: Die App steht unter Apache 2.0; für die Modellgewichte gelten eigene Bedingungen.",
           "Hersteller: Lightricks Ltd., Jerusalem."
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 1.3.5 date du 24 décembre 2026 ; aucun avertissement d’inactivité.",
+          "Maintenance : la version 1.3.5 date du 24 décembre 2026.",
           "Statut : le projet la dit en bêta.",
           "Licence : application sous Apache 2.0 ; les poids ont leurs propres conditions.",
           "Éditeur : Lightricks Ltd., Jérusalem."
@@ -1433,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.3.5 salió el 24 de diciembre de 2026; no hay aviso de inactividad.",
+          "Mantenimiento: la versión 1.3.5 salió el 24 de diciembre de 2026.",
           "Estado: el proyecto la considera beta.",
           "Licencia: la app es Apache 2.0; los pesos tienen condiciones propias.",
           "Fabricante: Lightricks Ltd., Jerusalén."
@@ -1833,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 1.3.5 saiu em 24 de dezembro de 2026; não há aviso de projeto parado.",
+          "Manutenção: a versão 1.3.5 saiu em 24 de dezembro de 2026.",
           "Estado: o projeto o chama de beta.",
           "Licença: o app é Apache 2.0; os pesos têm termos próprios.",
           "Fabricante: Lightricks Ltd., Jerusalém."
@@ -2233,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：1.3.5は2026年12月24日公開で、停滞警告は該当しません。",
+          "保守状況：1.3.5は2026年12月24日公開です。",
           "状態：開発側はベータ版としています。",
           "ライセンス：アプリはApache 2.0、モデルの重みは別の条件。",
           "開発元：エルサレムのLightricks Ltd.。"
@@ -2633,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：1.3.5 版发布于 2026年12月24日，不适用停滞警告。",
+          "维护情况：1.3.5 版发布于 2026年12月24日。",
           "状态：项目称其为测试版。",
           "许可证：应用为 Apache 2.0；模型权重另有条款。",
           "开发商：耶路撒冷的 Lightricks Ltd.。"
@@ -3033,7 +3033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 1.3.5 في 24 ديسمبر 2026، فلا ينطبق تحذير التوقف.",
+          "الصيانة: صدر الإصدار 1.3.5 في 24 ديسمبر 2026.",
           "الحالة: يصفه المشروع بأنه تجريبي.",
           "الترخيص: التطبيق Apache 2.0 ولأوزان النماذج شروطها.",
           "الشركة: Lightricks Ltd. في القدس."
@@ -3433,7 +3433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 1.3.5는 2026년 12월 24일에 출시되어 방치 경고 대상이 아닙니다.",
+          "유지 관리: 1.3.5는 2026년 12월 24일에 출시되었습니다.",
           "상태: 프로젝트는 베타라고 밝힙니다.",
           "라이선스: 앱은 Apache 2.0, 모델 가중치는 별도 조건.",
           "개발사: 예루살렘의 Lightricks Ltd."

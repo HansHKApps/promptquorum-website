@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Release: v0.21.0 on 17 December 2026, so no stale-project warning applies.",
+          "Release: v0.21.0 on 17 December 2026.",
           "Platforms: Android, iOS, web, Linux, macOS, Windows and Raspberry Pi.",
           "APIs: Python, Kotlin and C++ are listed as stable; Swift and JavaScript as early preview.",
           "Flutter support is community-maintained.",
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version: v0.21.0 vom 17. Dezember 2026, daher kein Hinweis auf ein verwaistes Projekt.",
+          "Version: v0.21.0 vom 17. Dezember 2026.",
           "Plattformen: Android, iOS, Web, Linux, macOS, Windows und Raspberry Pi.",
           "APIs: Python, Kotlin und C++ gelten als stabil; Swift und JavaScript als frühe Vorschau.",
           "Die Flutter-Unterstützung pflegt die Community.",
@@ -957,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version : v0.21.0 du 17 décembre 2026, donc pas d’alerte de projet délaissé.",
+          "Version : v0.21.0 du 17 décembre 2026.",
           "Plateformes : Android, iOS, web, Linux, macOS, Windows et Raspberry Pi.",
           "API : Python, Kotlin et C++ sont indiquées stables ; Swift et JavaScript en préversion.",
           "La prise en charge de Flutter est maintenue par la communauté.",
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión: v0.21.0 del 17 de diciembre de 2026, así que no corresponde aviso de proyecto abandonado.",
+          "Versión: v0.21.0 del 17 de diciembre de 2026.",
           "Plataformas: Android, iOS, web, Linux, macOS, Windows y Raspberry Pi.",
           "API: Python, Kotlin y C++ figuran como estables; Swift y JavaScript como vista previa.",
           "El soporte para Flutter lo mantiene la comunidad.",
@@ -1711,7 +1711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão: v0.21.0 de 17 de dezembro de 2026, portanto sem aviso de projeto parado.",
+          "Versão: v0.21.0 de 17 de dezembro de 2026.",
           "Plataformas: Android, iOS, web, Linux, macOS, Windows e Raspberry Pi.",
           "APIs: Python, Kotlin e C++ constam como estáveis; Swift e JavaScript como prévia.",
           "O suporte a Flutter é mantido pela comunidade.",
@@ -2088,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "バージョン：2026年12月17日公開のv0.21.0のため、更新停止の警告は不要です。",
+          "バージョン：2026年12月17日公開のv0.21.0です。",
           "対応環境：Android、iOS、Web、Linux、macOS、Windows、Raspberry Pi。",
           "API：Python、Kotlin、C++は安定版、SwiftとJavaScriptは早期プレビューです。",
           "Flutter対応はコミュニティが保守しています。",
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本：2026年12月17日发布的 v0.21.0，无需停更警告。",
+          "版本：2026年12月17日发布的 v0.21.0。",
           "平台：Android、iOS、网页、Linux、macOS、Windows 和树莓派。",
           "API：Python、Kotlin、C++ 标为稳定版；Swift 和 JavaScript 为早期预览。",
           "Flutter 支持由社区维护。",
@@ -2842,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار: v0.21.0 بتاريخ 17 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الإصدار: v0.21.0 بتاريخ 17 ديسمبر 2026.",
           "المنصات: Android وiOS والويب وLinux وmacOS وWindows وRaspberry Pi.",
           "واجهات البرمجة: Python وKotlin وC++ مستقرة، وSwift وJavaScript في معاينة مبكرة.",
           "دعم Flutter يتولاه المجتمع.",
@@ -3219,7 +3219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "버전: 2026년 12월 17일 공개된 v0.21.0이므로 방치 프로젝트 경고는 해당하지 않습니다.",
+          "버전: 2026년 12월 17일 공개된 v0.21.0입니다.",
           "플랫폼: Android, iOS, 웹, Linux, macOS, Windows, Raspberry Pi.",
           "API: Python, Kotlin, C++는 안정 버전, Swift와 JavaScript는 초기 프리뷰입니다.",
           "Flutter 지원은 커뮤니티가 관리합니다.",

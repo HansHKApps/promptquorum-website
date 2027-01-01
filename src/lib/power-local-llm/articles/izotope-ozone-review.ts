@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Release: version 12.2.0, dated 20 October 2026, so no stale-project warning applies.",
+          "Release: version 12.2.0, dated 20 October 2026.",
           "AI: Master Assistant, plus machine learning in the Advanced-only Unlimiter and neural nets in Stem Focus.",
           "Editions: separate component plug-ins are Advanced-only.",
           "New: 12.2.0 adds a chat assistant for subscribers."
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Stand: Version 12.2.0 vom 20. Oktober 2026, daher kein Warnhinweis.",
+          "Stand: Version 12.2.0 vom 20. Oktober 2026.",
           "KI: Master Assistant sowie maschinelles Lernen im Unlimiter (nur Advanced) und neuronale Netze in Stem Focus.",
           "Editionen: Einzel-Plug-ins gibt es nur in Advanced.",
           "Neu: 12.2.0 bringt einen Chat-Assistenten für Abonnenten."
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión 12.2.0, del 20 de octubre de 2026, sin aviso de abandono.",
+          "Versión 12.2.0, del 20 de octubre de 2026.",
           "IA: Master Assistant, aprendizaje automático en Unlimiter (solo Advanced) y redes neuronales en Stem Focus.",
           "Ediciones: los plug-ins sueltos son solo de Advanced.",
           "Novedad: 12.2.0 añade un asistente de chat para suscriptores."
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version 12.2.0 du 20 octobre 2026 : aucun avertissement d’abandon.",
+          "Version 12.2.0 du 20 octobre 2026.",
           "IA : Master Assistant, apprentissage automatique dans Unlimiter (Advanced seul) et réseaux neuronaux dans Stem Focus.",
           "Éditions : les plug-ins séparés sont réservés à Advanced.",
           "Nouveauté : la 12.2.0 ajoute un assistant conversationnel pour les abonnés."
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "バージョン12.2.0は2026年10月20日付のため、停滞の警告はありません。",
+          "バージョン12.2.0は2026年10月20日付です。",
           "AI：Master Assistantに加え、Unlimiter（Advancedのみ）の機械学習とStem Focusのニューラルネット。",
           "エディション：単体プラグインはAdvancedのみ。",
           "新機能：12.2.0でサブスク加入者向けのチャットアシスタントが追加されました。"
@@ -1964,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão 12.2.0, de 20 de outubro de 2026; sem aviso de abandono.",
+          "Versão 12.2.0, de 20 de outubro de 2026.",
           "IA: Master Assistant, aprendizado de máquina no Unlimiter (só Advanced) e redes neurais no Stem Focus.",
           "Edições: plug-ins avulsos são exclusivos da Advanced.",
           "Novidade: a 12.2.0 acrescenta um assistente de chat para assinantes."
@@ -2317,7 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار 12.2.0 بتاريخ 20 أكتوبر 2026، فلا تحذير من التوقف.",
+          "الإصدار 12.2.0 بتاريخ 20 أكتوبر 2026.",
           "الذكاء الاصطناعي: Master Assistant، وتعلم الآلة في Unlimiter (في Advanced فقط)، وشبكات عصبية في Stem Focus.",
           "النسخ: الإضافات المنفصلة حصرية لـ Advanced.",
           "الجديد: يضيف 12.2.0 مساعد محادثة للمشتركين."
@@ -2670,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "版本 12.2.0，日期 2026年10月20日，不适用停更警告。",
+          "版本 12.2.0，日期 2026年10月20日。",
           "AI：母带助手，加上 Unlimiter（仅 Advanced）的机器学习和 Stem Focus 的神经网络。",
           "版本差异：独立插件为 Advanced 专属。",
           "新增：12.2.0 为订阅用户加入聊天助手。"
@@ -3023,7 +3023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "버전 12.2.0, 2026년 10월 20일자로 방치 경고 대상이 아닙니다.",
+          "버전 12.2.0, 2026년 10월 20일자입니다.",
           "AI: Master Assistant, Unlimiter(Advanced 전용)의 머신러닝, Stem Focus의 신경망.",
           "에디션: 개별 플러그인은 Advanced 전용.",
           "신규: 12.2.0에 구독자용 채팅 어시스턴트가 추가됐습니다."

@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Last update: version 0.8.0 is dated 16 November 2026 in the changelog, so no stale-project warning applies.",
+          "Last update: version 0.8.0 is dated 16 November 2026 in the changelog.",
           "Price and licence: free, MIT, with no paid plan in the sources.",
           "Storage: SQLite or Postgres on your own host; chatz makes no backups itself.",
           "Extras: MCP tools and replies that render charts and tables from a closed set of 26 components."
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Letztes Update: Version 0.8.0 ist im Changelog auf den 16. November 2026 datiert, eine Warnung vor einem verwaisten Projekt ist daher nicht nötig.",
+          "Letztes Update: Version 0.8.0 ist im Changelog auf den 16. November 2026 datiert.",
           "Preis und Lizenz: kostenlos, MIT, in den Quellen ist kein Bezahlplan genannt.",
           "Speicherung: SQLite oder Postgres auf Ihrem Server; Sicherungen erstellt chatz nicht selbst.",
           "Extras: MCP-Tools und Antworten, die Diagramme und Tabellen aus 26 fest vorgegebenen Komponenten darstellen."
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Dernière mise à jour : la version 0.8.0 est datée du 16 novembre 2026 dans le journal des modifications, aucune alerte d’abandon n’est donc nécessaire.",
+          "Dernière mise à jour : la version 0.8.0 est datée du 16 novembre 2026 dans le journal des modifications.",
           "Prix et licence : gratuit, MIT, aucune offre payante dans les sources.",
           "Stockage : SQLite ou Postgres sur votre hôte ; chatz ne fait pas de sauvegardes.",
           "En plus : outils MCP et réponses affichant graphiques et tableaux à partir de 26 composants fixes."
@@ -1196,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Última actualización: la versión 0.8.0 figura con fecha 16 de noviembre de 2026 en el registro de cambios, así que no procede aviso de proyecto abandonado.",
+          "Última actualización: la versión 0.8.0 figura con fecha 16 de noviembre de 2026 en el registro de cambios.",
           "Precio y licencia: gratis, MIT, sin plan de pago en las fuentes.",
           "Almacenamiento: SQLite o Postgres en tu equipo; chatz no hace copias de seguridad.",
           "Extras: herramientas MCP y respuestas con gráficos y tablas a partir de 26 componentes fijos."
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Última atualização: a versão 0.8.0 está datada de 16 de novembro de 2026 no changelog, então não cabe aviso de projeto abandonado.",
+          "Última atualização: a versão 0.8.0 está datada de 16 de novembro de 2026 no changelog.",
           "Preço e licença: gratuito, MIT, sem plano pago nas fontes.",
           "Armazenamento: SQLite ou Postgres no seu servidor; o chatz não faz backups.",
           "Extras: ferramentas MCP e respostas com gráficos e tabelas montados a partir de 26 componentes fixos."
@@ -1858,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "最終更新：変更履歴ではバージョン0.8.0の日付が2026年11月16日で、放置プロジェクトの警告は不要です。",
+          "最終更新：変更履歴ではバージョン0.8.0の日付が2026年11月16日です。",
           "価格とライセンス：無料、MIT。出典に有料プランはありません。",
           "保存先：自分のホスト上のSQLiteまたはPostgres。バックアップはchatz自体では行いません。",
           "追加機能：MCPツールと、26種類の固定部品でグラフや表を描く返答。"
@@ -2189,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "最近更新：更新日志中0.8.0版本的日期是2026年11月16日，因此无需发出项目停滞提醒。",
+          "最近更新：更新日志中0.8.0版本的日期是2026年11月16日。",
           "价格与许可：免费，MIT，资料中没有付费方案。",
           "存储：在自己的主机上用SQLite或Postgres；chatz自身不做备份。",
           "附加功能：MCP工具，以及用26个固定组件在回复中渲染图表和表格。"
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "آخر تحديث: الإصدار 0.8.0 مؤرّخ في سجل التغييرات بـ 16 نوفمبر 2026، فلا حاجة لتحذير من مشروع متوقف.",
+          "آخر تحديث: الإصدار 0.8.0 مؤرّخ في سجل التغييرات بـ 16 نوفمبر 2026.",
           "السعر والترخيص: مجاني برخصة MIT، ولا خطة مدفوعة في المصادر.",
           "التخزين: SQLite أو Postgres على خادمك؛ ولا ينشئ chatz نسخاً احتياطية بنفسه.",
           "إضافات: أدوات MCP وردود ترسم مخططات وجداول من 26 مكوّناً محدداً."
@@ -2851,7 +2851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "최근 업데이트: 변경 기록에서 0.8.0 버전 날짜는 2026년 11월 16일이므로 방치 프로젝트 경고는 필요하지 않습니다.",
+          "최근 업데이트: 변경 기록에서 0.8.0 버전 날짜는 2026년 11월 16일입니다.",
           "가격과 라이선스: 무료, MIT이며 출처에 유료 요금제는 없습니다.",
           "저장: 사용자 서버의 SQLite 또는 Postgres를 씁니다. chatz 자체는 백업하지 않습니다.",
           "추가 기능: MCP 도구, 그리고 26개 고정 구성 요소로 차트와 표를 그리는 답변."

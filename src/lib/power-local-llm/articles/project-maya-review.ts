@@ -245,7 +245,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "Set Up MayaEngine",
         "content": [
-          "**Install, pick a model that fits, then launch the local server.**"
+          "**Install, pick a model that fits, then launch the local server.**",
+          "Windows: the [v2.0.1 release notes](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1) state that the outer .exe installer wrapper is unsigned; the release bundle inside it is Ed25519-signed and verified during installation."
         ],
         "numberedItems": [
           "Download the Linux or Windows installer from [GitHub Releases](https://github.com/mw00/MayaEngine/releases) and run it; the setup wizard starts.",
@@ -705,7 +706,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "MayaEngine einrichten",
         "content": [
-          "**Installieren, ein passendes Modell wählen und den lokalen Server starten.**"
+          "**Installieren, ein passendes Modell wählen und den lokalen Server starten.**",
+          "Windows: Laut den [Release Notes zu v2.0.1](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1) ist die äußere .exe-Hülle des Installers nicht signiert; das darin enthaltene Release-Paket ist mit Ed25519 signiert und wird bei der Installation geprüft."
         ],
         "numberedItems": [
           "Linux- oder Windows-Installer von [GitHub Releases](https://github.com/mw00/MayaEngine/releases) laden und ausführen; der Assistent startet.",
@@ -1165,7 +1167,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "Installer MayaEngine",
         "content": [
-          "**Installez, choisissez un modèle adapté, puis lancez le serveur local.**"
+          "**Installez, choisissez un modèle adapté, puis lancez le serveur local.**",
+          "Windows : selon les [notes de version v2.0.1](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1), l’enveloppe .exe externe de l’installateur n’est pas signée ; le paquet de version qu’elle contient est signé en Ed25519 et vérifié pendant l’installation."
         ],
         "numberedItems": [
           "Téléchargez l’installateur Linux ou Windows sur [GitHub Releases](https://github.com/mw00/MayaEngine/releases) et lancez-le ; l’assistant démarre.",
@@ -1625,7 +1628,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "Configurar MayaEngine",
         "content": [
-          "**Instala, elige un modelo que quepa y arranca el servidor local.**"
+          "**Instala, elige un modelo que quepa y arranca el servidor local.**",
+          "Windows: según las [notas de la versión v2.0.1](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1), el envoltorio .exe exterior del instalador no está firmado; el paquete de la versión que contiene está firmado con Ed25519 y se verifica durante la instalación."
         ],
         "numberedItems": [
           "Descarga el instalador de Linux o Windows desde [GitHub Releases](https://github.com/mw00/MayaEngine/releases) y ejecútalo; se abre el asistente.",
@@ -2085,7 +2089,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "Configurar o MayaEngine",
         "content": [
-          "**Instale, escolha um modelo que caiba e inicie o servidor local.**"
+          "**Instale, escolha um modelo que caiba e inicie o servidor local.**",
+          "Windows: segundo as [notas da versão v2.0.1](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1), o invólucro .exe externo do instalador não é assinado; o pacote da versão dentro dele é assinado com Ed25519 e verificado durante a instalação."
         ],
         "numberedItems": [
           "Baixe o instalador para Linux ou Windows no [GitHub Releases](https://github.com/mw00/MayaEngine/releases) e execute; o assistente abre.",
@@ -2545,7 +2550,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "MayaEngineの導入手順",
         "content": [
-          "**インストールし、収まるモデルを選んでローカルサーバーを起動します。**"
+          "**インストールし、収まるモデルを選んでローカルサーバーを起動します。**",
+          "Windows：[v2.0.1のリリースノート](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1)によると、インストーラー外側の.exeラッパーは署名されていません。内部のリリースバンドルはEd25519で署名され、インストール時に検証されます。"
         ],
         "numberedItems": [
           "[GitHubのリリース](https://github.com/mw00/MayaEngine/releases)からLinuxかWindowsのインストーラーを入手して実行すると、ウィザードが始まります。",
@@ -3005,7 +3011,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "安装MayaEngine",
         "content": [
-          "**安装、选择装得下的模型，然后启动本地服务器。**"
+          "**安装、选择装得下的模型，然后启动本地服务器。**",
+          "Windows：[v2.0.1 发布说明](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1)指出，安装程序外层的 .exe 封装未签名；其内部的发布包使用 Ed25519 签名，并在安装时校验。"
         ],
         "numberedItems": [
           "从[GitHub Releases](https://github.com/mw00/MayaEngine/releases)下载Linux或Windows安装包并运行，随即进入安装向导。",
@@ -3465,7 +3472,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "إعداد MayaEngine",
         "content": [
-          "**ثبّت، واختر نموذجًا يتسع له جهازك، ثم شغّل الخادم المحلي.**"
+          "**ثبّت، واختر نموذجًا يتسع له جهازك، ثم شغّل الخادم المحلي.**",
+          "على Windows: تذكر [ملاحظات الإصدار v2.0.1](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1) أن غلاف المثبّت الخارجي ‎.exe غير موقّع؛ أما حزمة الإصدار داخله فموقّعة بـ Ed25519 ويجري التحقق منها أثناء التثبيت."
         ],
         "numberedItems": [
           "نزّل مثبت Linux أو Windows من [GitHub Releases](https://github.com/mw00/MayaEngine/releases) وشغّله فيبدأ معالج الإعداد.",
@@ -3925,7 +3933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "setup",
         "title": "MayaEngine 설치하기",
         "content": [
-          "**설치하고, 메모리에 맞는 모델을 고른 뒤 로컬 서버를 실행합니다.**"
+          "**설치하고, 메모리에 맞는 모델을 고른 뒤 로컬 서버를 실행합니다.**",
+          "Windows: [v2.0.1 릴리스 노트](https://github.com/mw00/MayaEngine/releases/tag/v2.0.1)에 따르면 설치 프로그램의 바깥쪽 .exe 래퍼는 서명되어 있지 않습니다. 그 안의 릴리스 번들은 Ed25519로 서명되어 설치 중에 검증됩니다."
         ],
         "numberedItems": [
           "[GitHub Releases](https://github.com/mw00/MayaEngine/releases)에서 Linux나 Windows 설치 파일을 받아 실행하면 설정 마법사가 시작됩니다.",

@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 5.0 was released 36 days before this review, so no stale warning applies; the one-time Mac listing is older (3.8, 9 April 2026).",
+          "Maintenance: version 5.0 was released 36 days before this review; the one-time Mac listing is older (3.8, 9 April 2026).",
           "Maker: Apple Inc. is the seller on both App Store listings.",
           "Scope: image editing, design, illustration and painting; it is not a chat or language-model assistant.",
           "Platform: Mac and iPad; Apple's page does not list iPhone, Windows or Linux.",
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 5.0 erschien 36 Tage vor dieser Rezension, daher gilt keine Warnung; der Einmalkauf-Eintrag für den Mac ist älter (3.8, 9. April 2026).",
+          "Pflege: Version 5.0 erschien 36 Tage vor dieser Rezension; der Einmalkauf-Eintrag für den Mac ist älter (3.8, 9. April 2026).",
           "Hersteller: Apple Inc. ist in beiden App-Store-Einträgen der Verkäufer.",
           "Umfang: Bildbearbeitung, Gestaltung, Illustration und Malerei; kein Chat- oder Sprachmodell-Assistent.",
           "Plattform: Mac und iPad; Apples Seite nennt weder iPhone noch Windows oder Linux.",
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 5.0 se publicó 36 días antes de esta reseña, así que no hay advertencia; la ficha de compra única para Mac es más antigua (3.8, 9 de abril de 2026).",
+          "Mantenimiento: la versión 5.0 se publicó 36 días antes de esta reseña; la ficha de compra única para Mac es más antigua (3.8, 9 de abril de 2026).",
           "Fabricante: Apple Inc. figura como vendedor en ambas fichas del App Store.",
           "Alcance: edición de imágenes, diseño, ilustración y pintura; no es un asistente de chat ni de modelo de lenguaje.",
           "Plataforma: Mac e iPad; la página de Apple no menciona iPhone, Windows ni Linux.",
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 5.0 est sortie 36 jours avant cet article, donc aucun avertissement ; la fiche d’achat unique pour Mac est plus ancienne (3.8, 9 avril 2026).",
+          "Maintenance : la version 5.0 est sortie 36 jours avant cet article ; la fiche d’achat unique pour Mac est plus ancienne (3.8, 9 avril 2026).",
           "Éditeur : Apple Inc. est le vendeur sur les deux fiches de l’App Store.",
           "Périmètre : retouche d’images, conception, illustration et peinture ; ce n’est pas un assistant de chat ni de modèle de langage.",
           "Plateforme : Mac et iPad ; la page d’Apple ne mentionne ni iPhone, ni Windows, ni Linux.",
@@ -2132,7 +2132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン5.0はこのレビューの36日前に公開されたため警告はありません。Macの買い切り版の掲載はそれより古い状態です（3.8、2026年4月9日）。",
+          "メンテナンス：バージョン5.0はこのレビューの36日前に公開されました。Macの買い切り版の掲載はそれより古い状態です（3.8、2026年4月9日）。",
           "提供元：2つのApp Store掲載の販売元はいずれもApple Inc.です。",
           "範囲：画像編集、デザイン、イラスト、ペイント。チャットや言語モデルのアシスタントではありません。",
           "対応環境：MacとiPad。Appleのページには iPhone、Windows、Linuxの記載はありません。",
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 5.0 foi lançada 36 dias antes desta análise, então não há aviso; a listagem de compra única para Mac é mais antiga (3.8, 9 de abril de 2026).",
+          "Manutenção: a versão 5.0 foi lançada 36 dias antes desta análise; a listagem de compra única para Mac é mais antiga (3.8, 9 de abril de 2026).",
           "Fabricante: a Apple Inc. é a vendedora nas duas listagens da App Store.",
           "Escopo: edição de imagens, design, ilustração e pintura; não é um assistente de chat nem de modelo de linguagem.",
           "Plataforma: Mac e iPad; a página da Apple não lista iPhone, Windows nem Linux.",
@@ -3086,7 +3086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 5.0 قبل 36 يومًا من هذه المراجعة، فلا ينطبق أي تحذير؛ أما قائمة الشراء لمرة واحدة على Mac فأقدم (3.8 بتاريخ 9 أبريل 2026).",
+          "الصيانة: صدر الإصدار 5.0 قبل 36 يومًا من هذه المراجعة؛ أما قائمة الشراء لمرة واحدة على Mac فأقدم (3.8 بتاريخ 9 أبريل 2026).",
           "الجهة المطورة: Apple Inc. هي البائع في قائمتي App Store.",
           "النطاق: تحرير الصور والتصميم والرسم التوضيحي والرسم؛ وليس مساعد محادثة ولا نموذج لغة.",
           "المنصة: Mac وiPad؛ ولا تذكر صفحة Apple iPhone أو Windows أو Linux.",
@@ -3563,7 +3563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：5.0 版发布于本评测之前 36 天，因此没有警告；Mac 一次性购买页面更旧（3.8，2026 年 4 月 9 日）。",
+          "维护情况：5.0 版发布于本评测之前 36 天；Mac 一次性购买页面更旧（3.8，2026 年 4 月 9 日）。",
           "厂商：两个 App Store 页面的销售方都是 Apple Inc.。",
           "范围：图像编辑、设计、插画和绘画；不是聊天或语言模型助手。",
           "平台：Mac 和 iPad；Apple 的页面没有列出 iPhone、Windows 或 Linux。",
@@ -4040,7 +4040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 5.0은 이 리뷰보다 36일 앞서 출시되어 경고가 없습니다. Mac 일회성 구매 항목은 더 오래되었습니다(3.8, 2026년 4월 9일).",
+          "유지보수: 버전 5.0은 이 리뷰보다 36일 앞서 출시되었습니다. Mac 일회성 구매 항목은 더 오래되었습니다(3.8, 2026년 4월 9일).",
           "제작사: 두 App Store 항목의 판매자는 모두 Apple Inc.입니다.",
           "범위: 이미지 편집, 디자인, 일러스트, 페인팅이며 채팅이나 언어 모델 어시스턴트가 아닙니다.",
           "플랫폼: Mac과 iPad. Apple의 페이지에는 iPhone, Windows, Linux가 나와 있지 않습니다.",

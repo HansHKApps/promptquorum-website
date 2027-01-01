@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Learns your filing: the [automatic matching](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) neural network runs locally and assigns tags, correspondents, types and storage paths.",
-          "Maintenance: version 3.6.3 was [released](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) on 21 December 2026 and code changed on 24 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 3.6.3 was [released](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) on 21 December 2026 and code changed on 24 December 2026.",
           "OCR: the open-source Tesseract engine, running on your server.",
           "Local AI: suggestions and document chat work with Ollama or an OpenAI-compatible API.",
           "Maker: a community project, the successor of Paperless and Paperless-ng."
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Lernt Ihre Ablage: Das neuronale Netz der [automatischen Zuordnung](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) läuft lokal und vergibt Tags, Korrespondenten, Typen und Speicherpfade.",
-          "Pflege: Version 3.6.3 [erschien](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) am 21. Dezember 2026, Code wurde am 24. Dezember 2026 geändert; ein Warnhinweis für veraltete Projekte entfällt.",
+          "Pflege: Version 3.6.3 [erschien](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) am 21. Dezember 2026, Code wurde am 24. Dezember 2026 geändert.",
           "OCR: die Open-Source-Engine Tesseract auf Ihrem Server.",
           "Lokale KI: Vorschläge und Dokumentenchat funktionieren mit Ollama oder einer OpenAI-kompatiblen API.",
           "Hersteller: ein Community-Projekt, Nachfolger von Paperless und Paperless-ng."
@@ -951,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Apprend votre classement : le réseau neuronal de l’[attribution automatique](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) tourne en local et attribue étiquettes, correspondants, types et chemins de stockage.",
-          "Maintenance : la version 3.6.3 est [sortie](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) le 21 décembre 2026 et le code a changé le 24 décembre 2026 ; pas d’avertissement de projet délaissé.",
+          "Maintenance : la version 3.6.3 est [sortie](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) le 21 décembre 2026 et le code a changé le 24 décembre 2026.",
           "OCR : le moteur open source Tesseract, sur votre serveur.",
           "IA locale : suggestions et discussion avec vos documents via Ollama ou une API compatible OpenAI.",
           "Éditeur : un projet communautaire, successeur de Paperless et Paperless-ng."
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Aprende tu forma de archivar: la red neuronal de la [asignación automática](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) corre en local y asigna etiquetas, corresponsales, tipos y rutas de almacenamiento.",
-          "Mantenimiento: la versión 3.6.3 se [publicó](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) el 21 de diciembre de 2026 y el código cambió el 24 de diciembre de 2026, así que no hay aviso de proyecto parado.",
+          "Mantenimiento: la versión 3.6.3 se [publicó](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) el 21 de diciembre de 2026 y el código cambió el 24 de diciembre de 2026.",
           "OCR: el motor de código abierto Tesseract, en tu servidor.",
           "IA local: las sugerencias y el chat funcionan con Ollama o una API compatible con OpenAI.",
           "Autor: un proyecto comunitario, sucesor de Paperless y Paperless-ng."
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Aprende seu arquivamento: a rede neural da [atribuição automática](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) roda localmente e atribui tags, correspondentes, tipos e caminhos de armazenamento.",
-          "Manutenção: a versão 3.6.3 foi [lançada](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) em 21 de dezembro de 2026 e o código mudou em 24 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 3.6.3 foi [lançada](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) em 21 de dezembro de 2026 e o código mudou em 24 de dezembro de 2026.",
           "OCR: o mecanismo de código aberto Tesseract, no seu servidor.",
           "IA local: sugestões e chat com documentos funcionam com Ollama ou uma API compatível com OpenAI.",
           "Autoria: um projeto comunitário, sucessor do Paperless e do Paperless-ng."
@@ -2055,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "整理を学習：[自動割り当て](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching)のニューラルネットはローカルで動き、タグ、差出人、種類、保存先を割り当てます。",
-          "保守状況:バージョン3.6.3が2026年12月21日に[公開](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3)され、コードは2026年12月24日にも更新されているため、放置の警告は不要です。",
+          "保守状況:バージョン3.6.3が2026年12月21日に[公開](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3)され、コードは2026年12月24日にも更新されています。",
           "OCR:オープンソースのTesseractがサーバー上で動きます。",
           "ローカルAI:提案と文書チャットはOllamaかOpenAI互換APIで利用できます。",
           "開発元:PaperlessとPaperless-ngの後継となるコミュニティプロジェクトです。"
@@ -2423,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "学习归档方式：[自动匹配](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching)神经网络在本地运行，分配标签、往来对象、类型和存储路径。",
-          "维护情况：3.6.3 版本于 2026年12月21日[发布](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3)，代码在 2026年12月24日仍有改动，因此无需停更警告。",
+          "维护情况：3.6.3 版本于 2026年12月21日[发布](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3)，代码在 2026年12月24日仍有改动。",
           "OCR：使用开源引擎 Tesseract，在你的服务器上运行。",
           "本地 AI：建议和文档对话支持 Ollama 或兼容 OpenAI 的接口。",
           "开发方：社区项目，是 Paperless 和 Paperless-ng 的继任者。"
@@ -2791,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "يتعلّم أرشفتك: تعمل الشبكة العصبية لـ[المطابقة التلقائية](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) محليًا وتحدد الوسوم والمراسلين والأنواع ومسارات التخزين.",
-          "الصيانة: [صدر](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) الإصدار 3.6.3 في 21 ديسمبر 2026 وتغيّرت الشيفرة في 24 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: [صدر](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3) الإصدار 3.6.3 في 21 ديسمبر 2026 وتغيّرت الشيفرة في 24 ديسمبر 2026.",
           "OCR: محرك Tesseract مفتوح المصدر على خادمك.",
           "الذكاء الاصطناعي المحلي: الاقتراحات ومحادثة المستندات تعمل مع Ollama أو واجهة متوافقة مع OpenAI.",
           "الجهة المطوّرة: مشروع مجتمعي خلف مشروعي Paperless وPaperless-ng."
@@ -3159,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "정리 방식 학습: [자동 매칭](https://github.com/paperless-ngx/paperless-ngx/blob/main/docs/matching.md#automatic-matching) 신경망이 로컬에서 실행되어 태그, 발신처, 유형, 저장 경로를 지정합니다.",
-          "유지보수: 3.6.3 버전이 2026년 12월 21일에 [출시](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3)되었고 2026년 12월 24일에도 코드가 바뀌어, 방치 경고는 해당하지 않습니다.",
+          "유지보수: 3.6.3 버전이 2026년 12월 21일에 [출시](https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3)되었고 2026년 12월 24일에도 코드가 바뀌었습니다.",
           "OCR: 오픈소스 Tesseract 엔진이 내 서버에서 동작합니다.",
           "로컬 AI: 제안과 문서 채팅은 Ollama 또는 OpenAI 호환 API로 작동합니다.",
           "제작: Paperless와 Paperless-ng를 잇는 커뮤니티 프로젝트입니다."

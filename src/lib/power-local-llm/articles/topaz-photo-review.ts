@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: the newest release, v1.8.3, is dated 17 December 2026, seven days before this review, so no stale warning applies.",
+          "Maintenance: the newest release, v1.8.3, is dated 17 December 2026, seven days before this review.",
           "Maker: Topaz Labs Inc. of Dallas, Texas, according to its terms page.",
           "Scope: image enhancement, not a chat or language-model assistant; Topaz Video and Topaz Gigapixel are separate products.",
           "Licence: subscription only; Topaz says access stops when the subscription lapses and the app checks the licence monthly.",
@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is it still maintained?",
-            "a": "Yes, by the evidence read: Topaz published v1.8.3 on 17 December 2026 and v1.8.2 on 19 November 2026, so no stale warning applies."
+            "a": "Yes, by the evidence read: Topaz published v1.8.3 on 17 December 2026 and v1.8.2 on 19 November 2026."
           }
         ]
       },
@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Die neueste Version v1.8.3 ist auf den 17. Dezember 2026 datiert, sieben Tage vor dieser Rezension; eine Veraltet-Warnung gilt daher nicht.",
+          "Pflege: Die neueste Version v1.8.3 ist auf den 17. Dezember 2026 datiert, sieben Tage vor dieser Rezension.",
           "Hersteller: Topaz Labs Inc. in Dallas, Texas, laut den Nutzungsbedingungen.",
           "Umfang: Bildverbesserung, kein Chat- oder Sprachmodell-Assistent; Topaz Video und Topaz Gigapixel sind eigene Produkte.",
           "Lizenz: nur Abo; laut Topaz endet der Zugang, wenn das Abo ausläuft, und die App prüft die Lizenz monatlich.",
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wird es noch gepflegt?",
-            "a": "Ja, nach den gelesenen Belegen: Topaz hat v1.8.3 am 17. Dezember 2026 und v1.8.2 am 19. November 2026 veröffentlicht; eine Veraltet-Warnung gilt daher nicht."
+            "a": "Ja, nach den gelesenen Belegen: Topaz hat v1.8.3 am 17. Dezember 2026 und v1.8.2 am 19. November 2026 veröffentlicht."
           }
         ]
       },
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión más reciente, v1.8.3, es del 17 de diciembre de 2026, siete días antes de esta reseña, así que no se aplica ninguna advertencia de proyecto abandonado.",
+          "Mantenimiento: la versión más reciente, v1.8.3, es del 17 de diciembre de 2026, siete días antes de esta reseña.",
           "Fabricante: Topaz Labs Inc., de Dallas (Texas), según su página de términos.",
           "Alcance: mejora de imágenes, no un asistente de chat ni de modelos de lenguaje; Topaz Video y Topaz Gigapixel son productos aparte.",
           "Licencia: solo por suscripción; según Topaz, el acceso se detiene si la suscripción caduca y la app comprueba la licencia cada mes.",
@@ -1506,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Sigue recibiendo mantenimiento?",
-            "a": "Sí, según las pruebas leídas: Topaz publicó la v1.8.3 el 17 de diciembre de 2026 y la v1.8.2 el 19 de noviembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado."
+            "a": "Sí, según las pruebas leídas: Topaz publicó la v1.8.3 el 17 de diciembre de 2026 y la v1.8.2 el 19 de noviembre de 2026."
           }
         ]
       },
@@ -1680,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version la plus récente, v1.8.3, date du 17 décembre 2026, sept jours avant cet article ; aucun avertissement de projet abandonné ne s’applique.",
+          "Maintenance : la version la plus récente, v1.8.3, date du 17 décembre 2026, sept jours avant cet article.",
           "Éditeur : Topaz Labs Inc., à Dallas (Texas), d’après ses conditions d’utilisation.",
           "Périmètre : amélioration d’images, pas un assistant de chat ni de modèle de langage ; Topaz Video et Topaz Gigapixel sont des produits distincts.",
           "Licence : abonnement uniquement ; selon Topaz, l’accès s’arrête quand l’abonnement expire et l’application vérifie la licence chaque mois.",
@@ -2014,7 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Est-il toujours maintenu ?",
-            "a": "Oui, d’après les éléments consultés : Topaz a publié la v1.8.3 le 17 décembre 2026 et la v1.8.2 le 19 novembre 2026 ; aucun avertissement de projet abandonné ne s’applique."
+            "a": "Oui, d’après les éléments consultés : Topaz a publié la v1.8.3 le 17 décembre 2026 et la v1.8.2 le 19 novembre 2026."
           }
         ]
       },
@@ -2188,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：最新版v1.8.3は、このレビューの7日前にあたる2026年12月17日付のため、更新停止の警告は適用されません。",
+          "メンテナンス：最新版v1.8.3は、このレビューの7日前にあたる2026年12月17日付です。",
           "メーカー：利用規約によれば、米国テキサス州ダラスのTopaz Labs Inc.です。",
           "範囲：画像補正ソフトであり、チャットや言語モデルのアシスタントではありません。Topaz VideoとTopaz Gigapixelは別製品です。",
           "ライセンス：サブスクリプションのみ。Topazによれば、サブスクリプションが失効するとアクセスが止まり、アプリは毎月ライセンスを確認します。",
@@ -2522,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "まだメンテナンスされていますか？",
-            "a": "はい、確認した範囲ではそうです。Topazは2026年12月17日にv1.8.3、2026年11月19日にv1.8.2を公開しており、更新停止の警告は適用されません。"
+            "a": "はい、確認した範囲ではそうです。Topazは2026年12月17日にv1.8.3、2026年11月19日にv1.8.2を公開しています。"
           }
         ]
       },
@@ -2696,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão mais recente, v1.8.3, é de 17 de dezembro de 2026, sete dias antes desta análise, portanto nenhum aviso de projeto abandonado se aplica.",
+          "Manutenção: a versão mais recente, v1.8.3, é de 17 de dezembro de 2026, sete dias antes desta análise.",
           "Fabricante: Topaz Labs Inc., de Dallas, Texas, segundo seus termos de uso.",
           "Escopo: aprimoramento de imagens, não um assistente de chat nem de modelo de linguagem; Topaz Video e Topaz Gigapixel são produtos separados.",
           "Licença: apenas por assinatura; segundo a Topaz, o acesso para quando a assinatura expira e o app verifica a licença todo mês.",
@@ -3030,7 +3030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ainda recebe manutenção?",
-            "a": "Sim, pelas evidências lidas: a Topaz publicou a v1.8.3 em 17 de dezembro de 2026 e a v1.8.2 em 19 de novembro de 2026, portanto nenhum aviso de projeto abandonado se aplica."
+            "a": "Sim, pelas evidências lidas: a Topaz publicou a v1.8.3 em 17 de dezembro de 2026 e a v1.8.2 em 19 de novembro de 2026."
           }
         ]
       },
@@ -3204,7 +3204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：最新版本 v1.8.3 的日期为 2026 年 12 月 17 日，早于本评测七天，因此不适用停止维护警告。",
+          "维护情况：最新版本 v1.8.3 的日期为 2026 年 12 月 17 日，早于本评测七天。",
           "厂商：据其条款页面，为位于美国得克萨斯州达拉斯的 Topaz Labs Inc.。",
           "范围：图像增强，不是聊天或语言模型助手；Topaz Video 和 Topaz Gigapixel 是独立产品。",
           "许可：仅限订阅；据 Topaz 称，订阅失效后即停止访问，应用每月验证一次许可证。",
@@ -3538,7 +3538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "它还在维护吗？",
-            "a": "是的，依据已查阅的证据：Topaz 于 2026 年 12 月 17 日发布 v1.8.3，于 2026 年 11 月 19 日发布 v1.8.2，因此不适用停止维护警告。"
+            "a": "是的，依据已查阅的证据：Topaz 于 2026 年 12 月 17 日发布 v1.8.3，于 2026 年 11 月 19 日发布 v1.8.2。"
           }
         ]
       },
@@ -3712,7 +3712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: أحدث إصدار v1.8.3 مؤرخ في 17 ديسمبر 2026، أي قبل هذه المراجعة بسبعة أيام، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: أحدث إصدار v1.8.3 مؤرخ في 17 ديسمبر 2026، أي قبل هذه المراجعة بسبعة أيام.",
           "الشركة: Topaz Labs Inc. في دالاس بولاية تكساس، وفق صفحة شروطها.",
           "النطاق: تحسين الصور، وليس مساعد دردشة أو نموذج لغة؛ وTopaz Video وTopaz Gigapixel منتجان منفصلان.",
           "الترخيص: بالاشتراك فقط؛ وتذكر Topaz أن الوصول يتوقف عند انتهاء الاشتراك وأن التطبيق يتحقق من الترخيص شهريًا.",
@@ -4046,7 +4046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل ما زال يُصان؟",
-            "a": "نعم وفق الأدلة التي قرأناها: نشرت Topaz الإصدار v1.8.3 في 17 ديسمبر 2026 والإصدار v1.8.2 في 19 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف."
+            "a": "نعم وفق الأدلة التي قرأناها: نشرت Topaz الإصدار v1.8.3 في 17 ديسمبر 2026 والإصدار v1.8.2 في 19 نوفمبر 2026."
           }
         ]
       },
@@ -4220,7 +4220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 최신 릴리스 v1.8.3은 이 리뷰보다 7일 앞선 2026년 12월 17일자이므로 업데이트 중단 경고는 적용되지 않습니다.",
+          "유지보수: 최신 릴리스 v1.8.3은 이 리뷰보다 7일 앞선 2026년 12월 17일자입니다.",
           "제작사: 이용 약관에 따르면 미국 텍사스주 댈러스의 Topaz Labs Inc.입니다.",
           "범위: 이미지 보정 소프트웨어이며 채팅이나 언어 모델 어시스턴트가 아닙니다. Topaz Video와 Topaz Gigapixel은 별도 제품입니다.",
           "라이선스: 구독 전용입니다. Topaz에 따르면 구독이 만료되면 접근이 중단되며 앱은 라이선스를 매월 확인합니다.",
@@ -4554,7 +4554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "아직 유지보수되고 있습니까?",
-            "a": "네, 확인한 근거로는 그렇습니다. Topaz는 2026년 12월 17일에 v1.8.3을, 2026년 11월 19일에 v1.8.2를 공개했으므로 업데이트 중단 경고는 적용되지 않습니다."
+            "a": "네, 확인한 근거로는 그렇습니다. Topaz는 2026년 12월 17일에 v1.8.3을, 2026년 11월 19일에 v1.8.2를 공개했습니다."
           }
         ]
       },

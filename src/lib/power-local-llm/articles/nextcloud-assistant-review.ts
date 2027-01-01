@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Current release 4.3.0 of 15 December 2026, last code change 24 December 2026, so no stale-project warning applies.",
+          "Current release 4.3.0 of 15 December 2026, last code change 24 December 2026.",
           "The local llm2 backend needs an NVIDIA GPU with 8 GB VRAM or a CPU setup, in both cases with at least 12 GB of RAM.",
           "By default, queued AI tasks are processed by background jobs that run every 5 minutes, [per the admin manual](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html).",
           "Nextcloud's [pricing page](https://nextcloud.com/pricing/) lists the Assistant as part of the Enterprise Ultimate subscription; the app itself is open source.",
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Aktuelle Version 4.3.0 vom 15. Dezember 2026, letzte Codeänderung am 24. Dezember 2026; ein Hinweis auf ein veraltetes Projekt entfällt daher.",
+          "Aktuelle Version 4.3.0 vom 15. Dezember 2026, letzte Codeänderung am 24. Dezember 2026.",
           "Das lokale Backend llm2 braucht eine NVIDIA-GPU mit 8 GB VRAM oder einen CPU-Betrieb, in beiden Fällen mit mindestens 12 GB RAM.",
           "Wartende KI-Aufgaben werden standardmäßig von Hintergrundjobs abgearbeitet, die [laut Administrationshandbuch](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html) alle 5 Minuten laufen.",
           "Die [Preisseite](https://nextcloud.com/pricing/) von Nextcloud führt den Assistant im Abonnement Enterprise Ultimate auf; die App selbst ist Open Source.",
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version actuelle 4.3.0 du 15 décembre 2026, dernière modification du code le 24 décembre 2026 : aucun avertissement de projet délaissé ne s’applique.",
+          "Version actuelle 4.3.0 du 15 décembre 2026, dernière modification du code le 24 décembre 2026.",
           "Le moteur local llm2 demande un GPU NVIDIA avec 8 Go de VRAM ou un fonctionnement sur CPU, avec au moins 12 Go de RAM dans les deux cas.",
           "Par défaut, les tâches d’IA en attente sont traitées par des tâches de fond lancées toutes les 5 minutes, [selon le manuel d’administration](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html).",
           "La [page des tarifs](https://nextcloud.com/pricing/) de Nextcloud place l’Assistant dans l’abonnement Enterprise Ultimate ; l’application elle-même est open source.",
@@ -1478,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión actual 4.3.0 del 15 de diciembre de 2026 y último cambio de código el 24 de diciembre de 2026, por lo que no hay aviso de proyecto abandonado.",
+          "Versión actual 4.3.0 del 15 de diciembre de 2026 y último cambio de código el 24 de diciembre de 2026.",
           "El motor local llm2 necesita una GPU NVIDIA con 8 GB de VRAM o funcionar en CPU, en ambos casos con al menos 12 GB de RAM.",
           "Por defecto, las tareas de IA en cola las procesan trabajos en segundo plano que se ejecutan cada 5 minutos, [según el manual de administración](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html).",
           "La [página de precios](https://nextcloud.com/pricing/) de Nextcloud incluye el Assistant en la suscripción Enterprise Ultimate; la app en sí es de código abierto.",
@@ -1901,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão atual 4.3.0, de 15 de dezembro de 2026, e última mudança de código em 24 de dezembro de 2026, portanto não há aviso de projeto parado.",
+          "Versão atual 4.3.0, de 15 de dezembro de 2026, e última mudança de código em 24 de dezembro de 2026.",
           "O motor local llm2 precisa de uma GPU NVIDIA com 8 GB de VRAM ou rodar na CPU, nos dois casos com pelo menos 12 GB de RAM.",
           "Por padrão, tarefas de IA na fila são processadas por rotinas em segundo plano executadas a cada 5 minutos, [segundo o manual de administração](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html).",
           "A [página de preços](https://nextcloud.com/pricing/) da Nextcloud coloca o Assistant na assinatura Enterprise Ultimate; o app em si é de código aberto.",
@@ -2324,7 +2324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "現行版は2026年12月15日の4.3.0、最終コード変更は2026年12月24日で、放置プロジェクトの警告は不要です。",
+          "現行版は2026年12月15日の4.3.0、最終コード変更は2026年12月24日です。",
           "ローカル用llm2はVRAM 8GBのNVIDIA GPUかCPU動作が必要で、どちらもRAM 12GB以上です。",
           "[管理者マニュアル](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html)によると、待機中のAIタスクは標準では5分ごとに動くバックグラウンドジョブが処理します。",
           "Nextcloudの[料金ページ](https://nextcloud.com/pricing/)は、AssistantをEnterprise Ultimateプランに含めています。アプリ自体はオープンソースです。",
@@ -2747,7 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "当前版本4.3.0（2026年12月15日），最后一次代码改动为2026年12月24日，因此不适用项目停滞警告。",
+          "当前版本4.3.0（2026年12月15日），最后一次代码改动为2026年12月24日。",
           "本地后端llm2需要8 GB显存的NVIDIA显卡或用CPU运行，两种方式都要求至少12 GB内存。",
           "[管理员手册](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html)称，默认情况下排队的AI任务由每5分钟运行一次的后台作业处理。",
           "Nextcloud的[定价页面](https://nextcloud.com/pricing/)将Assistant列入Enterprise Ultimate订阅；应用本身开源。",
@@ -3170,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار الحالي 4.3.0 بتاريخ 15 ديسمبر 2026 وآخر تعديل للشيفرة في 24 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الإصدار الحالي 4.3.0 بتاريخ 15 ديسمبر 2026 وآخر تعديل للشيفرة في 24 ديسمبر 2026.",
           "يحتاج المحرك المحلي llm2 إلى معالج رسوميات NVIDIA بذاكرة 8 GB أو التشغيل على المعالج المركزي، وفي الحالتين 12 GB من الذاكرة على الأقل.",
           "بحسب [دليل المسؤول](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html) تُعالَج المهام المنتظرة افتراضياً بوظائف خلفية تعمل كل 5 دقائق.",
           "تُدرج [صفحة الأسعار](https://nextcloud.com/pricing/) في Nextcloud المساعد ضمن اشتراك Enterprise Ultimate؛ أما التطبيق نفسه فمفتوح المصدر.",
@@ -3593,7 +3593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "현재 버전은 2026년 12월 15일의 4.3.0이고 마지막 코드 변경은 2026년 12월 24일이어서 방치 프로젝트 경고는 해당하지 않습니다.",
+          "현재 버전은 2026년 12월 15일의 4.3.0이고 마지막 코드 변경은 2026년 12월 24일입니다.",
           "로컬 백엔드 llm2는 VRAM 8GB의 NVIDIA GPU 또는 CPU 구동이 필요하며, 두 경우 모두 RAM 12GB 이상입니다.",
           "[관리자 매뉴얼](https://docs.nextcloud.com/server/latest/admin_manual/ai/overview.html)에 따르면 대기 중인 AI 작업은 기본적으로 5분마다 도는 백그라운드 작업이 처리합니다.",
           "Nextcloud [요금 페이지](https://nextcloud.com/pricing/)는 Assistant를 Enterprise Ultimate 구독에 포함해 안내합니다. 앱 자체는 오픈소스입니다.",

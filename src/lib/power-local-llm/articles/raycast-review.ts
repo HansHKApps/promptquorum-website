@@ -146,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybrid: Ollama models run on your machine and cloud models run at providers, according to the maker; Local Models needs the Pro plan.",
-          "Maintenance: version 2.18, released 18 December 2026 per the maker's release notes, so no stale-project warning applies.",
+          "Maintenance: version 2.18, released 18 December 2026 per the maker's release notes.",
           "Licence: the app is closed source; the maker publishes extensions in an open repository that GitHub lists as MIT-licensed.",
           "Cost: the maker lists Pro at $10 a month or $96 a year; the Free plan has no AI, and conversations with Ollama models use no AI credits, per the maker.",
           "Cloud parts: the maker says dictation, the Extension AI API, Emoji Search and tools such as image generation still use Raycast AI or ElevenLabs."
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybrid: Ollama-Modelle laufen laut Hersteller auf Ihrem Rechner, Cloud-Modelle bei den Anbietern; Local Models braucht den Pro-Tarif.",
-          "Pflege: Version 2.18, laut Release Notes des Herstellers am 18. Dezember 2026 erschienen, daher gilt keine Warnung vor einem veralteten Projekt.",
+          "Pflege: Version 2.18, laut Release Notes des Herstellers am 18. Dezember 2026 erschienen.",
           "Lizenz: Die App hat geschlossenen Quellcode; der Hersteller veröffentlicht Erweiterungen in einem offenen Repository, das GitHub als MIT-lizenziert ausweist.",
           "Kosten: Der Hersteller nennt Pro mit 10 $ im Monat oder 96 $ im Jahr; der Free-Tarif hat keine KI, und Gespräche mit Ollama-Modellen verbrauchen laut Hersteller keine KI-Credits.",
           "Cloud-Teile: Laut Hersteller nutzen Diktat, die Extension-AI-API, die Emoji-Suche und Tools wie die Bilderzeugung weiterhin Raycast AI oder ElevenLabs."
@@ -1371,7 +1371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Híbrido: los modelos de Ollama se ejecutan en tu equipo y los modelos en la nube en los proveedores, según el fabricante; Local Models requiere el plan Pro.",
-          "Mantenimiento: versión 2.18, publicada el 18 de diciembre de 2026 según las notas de versión del fabricante, así que no hay aviso de proyecto abandonado.",
+          "Mantenimiento: versión 2.18, publicada el 18 de diciembre de 2026 según las notas de versión del fabricante.",
           "Licencia: la app es de código cerrado; el fabricante publica extensiones en un repositorio abierto que GitHub indica con licencia MIT.",
           "Coste: el fabricante lista Pro a 10 $ al mes o 96 $ al año; el plan Free no incluye IA, y las conversaciones con modelos de Ollama no consumen créditos de IA, según el fabricante.",
           "Partes en la nube: el fabricante dice que el dictado, la Extension AI API, la búsqueda de emojis y herramientas como la generación de imágenes siguen usando Raycast AI o ElevenLabs."
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybride : les modèles Ollama tournent sur votre machine et les modèles cloud chez les fournisseurs, selon l’éditeur ; Local Models exige l’offre Pro.",
-          "Maintenance : version 2.18, publiée le 18 décembre 2026 d’après les notes de version de l’éditeur, donc aucun avertissement de projet abandonné.",
+          "Maintenance : version 2.18, publiée le 18 décembre 2026 d’après les notes de version de l’éditeur.",
           "Licence : l’appli est à code fermé ; l’éditeur publie ses extensions dans un dépôt ouvert que GitHub indique sous licence MIT.",
           "Coût : l’éditeur affiche Pro à 10 $ par mois ou 96 $ par an ; l’offre Free n’inclut pas d’IA, et les conversations avec des modèles Ollama ne consomment pas de crédits d’IA, selon l’éditeur.",
           "Parties cloud : l’éditeur indique que la dictée, l’Extension AI API, la recherche d’emojis et des outils comme la génération d’images utilisent toujours Raycast AI ou ElevenLabs."
@@ -2499,7 +2499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ハイブリッド：提供元によると、Ollamaモデルは自分のマシンで、クラウドモデルはプロバイダー側で動きます。Local ModelsにはProプランが必要です。",
-          "メンテナンス：バージョン2.18は提供元のリリースノートで2026年12月18日公開のため、更新停止の警告は出ていません。",
+          "メンテナンス：バージョン2.18は提供元のリリースノートで2026年12月18日公開です。",
           "ライセンス：アプリはクローズドソースです。提供元は拡張機能をオープンなリポジトリで公開しており、GitHubはMITライセンスと表示しています。",
           "費用：提供元はProを月10ドルまたは年96ドルと記載しています。FreeプランにはAIが含まれず、提供元によるとOllamaモデルとの会話はAIクレジットを消費しません。",
           "クラウド部分：提供元によると、音声入力、Extension AI API、絵文字検索、画像生成などのツールは引き続きRaycast AIまたはElevenLabsを使います。"
@@ -3063,7 +3063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Híbrido: os modelos do Ollama rodam no seu computador e os modelos na nuvem nos provedores, segundo o fabricante; Local Models exige o plano Pro.",
-          "Manutenção: versão 2.18, lançada em 18 de dezembro de 2026 segundo as notas de versão do fabricante, portanto não há aviso de projeto parado.",
+          "Manutenção: versão 2.18, lançada em 18 de dezembro de 2026 segundo as notas de versão do fabricante.",
           "Licença: o app é de código fechado; o fabricante publica extensões em um repositório aberto que o GitHub indica como licenciado sob MIT.",
           "Custo: o fabricante lista o Pro a US$ 10 por mês ou US$ 96 por ano; o plano Free não tem IA, e conversas com modelos do Ollama não consomem créditos de IA, segundo o fabricante.",
           "Partes na nuvem: o fabricante diz que o ditado, a Extension AI API, a busca de emojis e ferramentas como a geração de imagens continuam usando o Raycast AI ou a ElevenLabs."
@@ -3627,7 +3627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "هجين: تعمل نماذج Ollama على جهازك وتعمل النماذج السحابية لدى المزوّدين، بحسب الشركة؛ وتتطلب Local Models خطة Pro.",
-          "الصيانة: الإصدار 2.18 صدر في 18 ديسمبر 2026 بحسب ملاحظات الإصدار لدى الشركة، فلا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: الإصدار 2.18 صدر في 18 ديسمبر 2026 بحسب ملاحظات الإصدار لدى الشركة.",
           "الترخيص: التطبيق مغلق المصدر؛ وتنشر الشركة الإضافات في مستودع مفتوح يعرضه GitHub برخصة MIT.",
           "التكلفة: تدرج الشركة خطة Pro بسعر 10 دولارات شهريًا أو 96 دولارًا سنويًا؛ ولا تتضمن الخطة Free ذكاءً اصطناعيًا، والمحادثات مع نماذج Ollama لا تستهلك أرصدة الذكاء الاصطناعي بحسب الشركة.",
           "الأجزاء السحابية: تقول الشركة إن الإملاء وExtension AI API والبحث عن الرموز التعبيرية وأدوات مثل توليد الصور تواصل استخدام Raycast AI أو ElevenLabs."
@@ -4191,7 +4191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "混合：据开发者介绍，Ollama 模型运行在你的设备上，云端模型运行在服务商处；Local Models 需要 Pro 方案。",
-          "维护：版本 2.18，据开发者的发布说明于 2026 年 12 月 18 日发布，因此没有停更警告。",
+          "维护：版本 2.18，据开发者的发布说明于 2026 年 12 月 18 日发布。",
           "许可证：应用本身闭源；开发者把扩展发布在公开仓库，GitHub 显示该仓库为 MIT 许可证。",
           "费用：开发者列出 Pro 每月 $10 或每年 $96；Free 方案不含 AI，据开发者介绍，与 Ollama 模型的对话不消耗 AI 额度。",
           "云端部分：据开发者介绍，听写、Extension AI API、表情搜索以及图像生成等工具仍使用 Raycast AI 或 ElevenLabs。"
@@ -4755,7 +4755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "하이브리드: 개발사에 따르면 Ollama 모델은 내 기기에서, 클라우드 모델은 제공업체에서 실행됩니다. Local Models에는 Pro 요금제가 필요합니다.",
-          "유지 관리: 버전 2.18은 개발사 릴리스 노트에 따르면 2026년 12월 18일에 출시되었으므로 업데이트 중단 경고는 없습니다.",
+          "유지 관리: 버전 2.18은 개발사 릴리스 노트에 따르면 2026년 12월 18일에 출시되었습니다.",
           "라이선스: 앱은 비공개 소스입니다. 개발사는 확장 기능을 공개 저장소에 올리며 GitHub는 이를 MIT 라이선스로 표시합니다.",
           "비용: 개발사는 Pro를 월 10달러 또는 연 96달러로 표기합니다. Free 요금제에는 AI가 없으며, 개발사에 따르면 Ollama 모델과의 대화는 AI 크레딧을 쓰지 않습니다.",
           "클라우드 부분: 개발사에 따르면 받아쓰기, Extension AI API, 이모지 검색, 이미지 생성 같은 도구는 계속 Raycast AI 또는 ElevenLabs를 사용합니다."

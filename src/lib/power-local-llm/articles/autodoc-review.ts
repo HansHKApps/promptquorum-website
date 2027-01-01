@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 1.3.6 was released on 16 December 2026, so no stale-project warning applies.",
+          "Maintenance: version 1.3.6 was released on 16 December 2026.",
           "Setup: the first run downloads local models and runtimes; the README asks for about 10 GB of free space.",
           "Languages: 27 meeting languages on supported hardware; 8 GB computers get English only.",
           "Cost: free; the FAQ says paid team or enterprise tiers may come later.",
@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 1.3.6 erschien am 16. Dezember 2026, daher gilt keine Warnung vor einem veralteten Projekt.",
+          "Pflege: Version 1.3.6 erschien am 16. Dezember 2026.",
           "Einrichtung: Beim ersten Start lädt die App lokale Modelle und Laufzeiten; die README nennt rund 10 GB freien Speicher.",
           "Sprachen: 27 Meeting-Sprachen auf unterstützter Hardware; Rechner mit 8 GB bieten nur Englisch.",
           "Kosten: kostenlos; laut FAQ können später kostenpflichtige Team- oder Enterprise-Stufen folgen.",
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.3.6 salió el 16 de diciembre de 2026, así que no se aplica ningún aviso de proyecto abandonado.",
+          "Mantenimiento: la versión 1.3.6 salió el 16 de diciembre de 2026.",
           "Configuración: el primer arranque descarga modelos y entornos locales; el README pide unos 10 GB libres.",
           "Idiomas: 27 idiomas de reunión en hardware compatible; los equipos de 8 GB solo ofrecen inglés.",
           "Coste: gratis; la FAQ dice que más adelante pueden llegar planes de pago para equipos o empresas.",
@@ -1517,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 1.3.6 est sortie le 16 décembre 2026, aucun avertissement de projet abandonné ne s’applique donc.",
+          "Maintenance : la version 1.3.6 est sortie le 16 décembre 2026.",
           "Mise en route : le premier lancement télécharge des modèles et runtimes locaux ; le README demande environ 10 Go d’espace libre.",
           "Langues : 27 langues de réunion sur le matériel compatible ; les ordinateurs de 8 Go n’offrent que l’anglais.",
           "Coût : gratuit ; la FAQ indique que des offres payantes pour équipes ou entreprises pourraient arriver.",
@@ -1951,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン1.3.6は2026年12月16日に公開されたため、放置プロジェクトの警告は該当しません。",
+          "メンテナンス：バージョン1.3.6は2026年12月16日に公開されました。",
           "セットアップ：初回起動でローカルモデルとランタイムをダウンロードし、READMEは約10GBの空き容量を求めています。",
           "言語：対応ハードウェアで27の会議言語。8GBのパソコンは英語のみです。",
           "費用：無料。FAQによれば、将来チーム向けや企業向けの有料プランが登場する可能性があります。",
@@ -2385,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 1.3.6 saiu em 16 de dezembro de 2026, então não se aplica aviso de projeto abandonado.",
+          "Manutenção: a versão 1.3.6 saiu em 16 de dezembro de 2026.",
           "Configuração: o primeiro uso baixa modelos e runtimes locais; o README pede cerca de 10 GB livres.",
           "Idiomas: 27 idiomas de reunião em hardware compatível; computadores de 8 GB só têm inglês.",
           "Custo: grátis; o FAQ diz que planos pagos para equipes ou empresas podem vir depois.",
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 1.3.6 في 16 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: صدر الإصدار 1.3.6 في 16 ديسمبر 2026.",
           "الإعداد: يحمّل التشغيل الأول نماذج وبيئات تشغيل محلية، ويطلب README نحو 10 GB من المساحة الحرة.",
           "اللغات: 27 لغة اجتماعات على العتاد المدعوم، وأجهزة 8 GB تقتصر على الإنجليزية.",
           "التكلفة: مجاني، وتقول الأسئلة الشائعة إن خططًا مدفوعة للفرق أو المؤسسات قد تأتي لاحقًا.",
@@ -3253,7 +3253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：1.3.6 版于 2026 年 12 月 16 日发布，因此不适用项目停更警告。",
+          "维护情况：1.3.6 版于 2026 年 12 月 16 日发布。",
           "安装：首次运行会下载本地模型和运行环境，README 要求约 10 GB 可用空间。",
           "语言：在受支持的硬件上提供 27 种会议语言；8 GB 电脑仅支持英语。",
           "费用：免费；常见问题称以后可能推出面向团队或企业的付费档。",
@@ -3687,7 +3687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 버전 1.3.6이 2026년 12월 16일에 공개되어 방치된 프로젝트 경고는 해당하지 않습니다.",
+          "유지 관리: 버전 1.3.6이 2026년 12월 16일에 공개되었습니다.",
           "설정: 첫 실행에서 로컬 모델과 런타임을 내려받으며, README는 약 10GB의 여유 공간을 요구합니다.",
           "언어: 지원 하드웨어에서 27개 회의 언어, 8GB 컴퓨터는 영어만 지원합니다.",
           "비용: 무료이며, FAQ에 따르면 이후 팀·기업용 유료 요금제가 나올 수 있습니다.",

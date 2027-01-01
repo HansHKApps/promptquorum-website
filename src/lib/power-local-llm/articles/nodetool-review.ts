@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Main reason to try it: per the maker, the agent can revise one shot while the rest of the film stays in place.",
           "Platforms: desktop app for macOS, Windows and Linux; licence AGPL-3.0.",
           "Local engines: Ollama, MLX on Apple Silicon, llama.cpp, vLLM and LM Studio.",
-          "Version: 0.8.32 of 18 December 2026; the project last changed on 1 January 2027. No stale-project warning applies.",
+          "Version: 0.8.32 of 18 December 2026; the project last changed on 1 January 2027.",
           "Maker: David Bührer, Berlin, according to the site imprint.",
           "Accounts: provider keys, or a ChatGPT, Claude or Google subscription in the desktop app."
         ],
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Der wichtigste Grund für einen Versuch: Laut Anbieter überarbeitet der Agent eine Einstellung, während der restliche Film bleibt.",
           "Plattformen: Desktop-App für macOS, Windows und Linux; Lizenz AGPL-3.0.",
           "Lokale Engines: Ollama, MLX auf Apple Silicon, llama.cpp, vLLM und LM Studio.",
-          "Version: 0.8.32 vom 18. Dezember 2026; letzte Änderung am Projekt am 1. Januar 2027. Keine Warnung vor einem verwaisten Projekt.",
+          "Version: 0.8.32 vom 18. Dezember 2026; letzte Änderung am Projekt am 1. Januar 2027.",
           "Urheber: David Bührer, Berlin, laut Impressum der Website.",
           "Konten: Anbieterschlüssel oder ein ChatGPT-, Claude- oder Google-Abo in der Desktop-App."
         ],
@@ -1018,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La principale raison de l’essayer : selon l’éditeur, l’agent retouche un plan pendant que le reste du film reste en place.",
           "Plateformes : application de bureau pour macOS, Windows et Linux ; licence AGPL-3.0.",
           "Moteurs locaux : Ollama, MLX sur Apple Silicon, llama.cpp, vLLM et LM Studio.",
-          "Version : 0.8.32 du 18 décembre 2026 ; dernier changement du projet le 1er janvier 2027. Pas d’avertissement de projet délaissé.",
+          "Version : 0.8.32 du 18 décembre 2026 ; dernier changement du projet le 1er janvier 2027.",
           "Auteur : David Bührer, Berlin, d’après les mentions légales du site.",
           "Comptes : clés de fournisseurs, ou abonnement ChatGPT, Claude ou Google dans l’application de bureau."
         ],
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La razón principal para probarlo: según el autor, el agente revisa un plano mientras el resto de la película se mantiene.",
           "Plataformas: app de escritorio para macOS, Windows y Linux; licencia AGPL-3.0.",
           "Motores locales: Ollama, MLX en Apple Silicon, llama.cpp, vLLM y LM Studio.",
-          "Versión: 0.8.32 del 18 de diciembre de 2026; el proyecto cambió por última vez el 1 de enero de 2027. No se aplica aviso de proyecto parado.",
+          "Versión: 0.8.32 del 18 de diciembre de 2026; el proyecto cambió por última vez el 1 de enero de 2027.",
           "Autor: David Bührer, Berlín, según el aviso legal de la web.",
           "Cuentas: claves de proveedor, o una suscripción de ChatGPT, Claude o Google en la app de escritorio."
         ],
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O principal motivo para testar: segundo o autor, o agente revisa um plano enquanto o resto do filme permanece.",
           "Plataformas: app de desktop para macOS, Windows e Linux; licença AGPL-3.0.",
           "Mecanismos locais: Ollama, MLX no Apple Silicon, llama.cpp, vLLM e LM Studio.",
-          "Versão: 0.8.32 de 18 de dezembro de 2026; o projeto mudou pela última vez em 1º de janeiro de 2027. Não há alerta de projeto abandonado.",
+          "Versão: 0.8.32 de 18 de dezembro de 2026; o projeto mudou pela última vez em 1º de janeiro de 2027.",
           "Autor: David Bührer, Berlim, segundo o expediente do site.",
           "Contas: chaves de provedor ou uma assinatura ChatGPT, Claude ou Google no app de desktop."
         ],
@@ -2215,7 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "試す主な理由：開発元によると、エージェントは1カットを直しても映像の残りはそのままです。",
           "対応：macOS、Windows、Linuxのデスクトップアプリ。ライセンスはAGPL-3.0。",
           "ローカルエンジン：Ollama、Apple SiliconのMLX、llama.cpp、vLLM、LM Studio。",
-          "バージョン：2026年12月18日の0.8.32。プロジェクトの最終変更は2027年1月1日で、放置の警告は対象外です。",
+          "バージョン：2026年12月18日の0.8.32。プロジェクトの最終変更は2027年1月1日です。",
           "開発者：サイトの運営者情報によるとベルリンのDavid Bührer。",
           "アカウント：プロバイダーのキー、またはデスクトップアプリでChatGPT、Claude、Googleのサブスクリプション。"
         ],
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "值得一试的主要理由：据开发方介绍，智能体修改一个镜头时，影片其余部分保持不变。",
           "平台：macOS、Windows、Linux 桌面应用；许可证 AGPL-3.0。",
           "本地引擎：Ollama、Apple Silicon 上的 MLX、llama.cpp、vLLM 和 LM Studio。",
-          "版本：2026年12月18日的 0.8.32；项目最近一次改动为 2027年1月1日，因此不适用“项目停更”提醒。",
+          "版本：2026年12月18日的 0.8.32；项目最近一次改动为 2027年1月1日。",
           "作者：据网站版本说明，为柏林的 David Bührer。",
           "账号：服务商密钥，或在桌面应用中使用 ChatGPT、Claude 或 Google 订阅。"
         ],
@@ -3013,7 +3013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "السبب الأبرز لتجربته: بحسب المطوّر، يعدّل الوكيل لقطة بينما يبقى بقية الفيلم في مكانه.",
           "المنصات: تطبيق سطح مكتب لأنظمة macOS وWindows وLinux، برخصة AGPL-3.0.",
           "المحركات المحلية: Ollama وMLX على Apple Silicon وllama.cpp وvLLM وLM Studio.",
-          "الإصدار: 0.8.32 بتاريخ 18 ديسمبر 2026، وآخر تغيير في المشروع 1 يناير 2027، فلا ينطبق تحذير المشروع المهمل.",
+          "الإصدار: 0.8.32 بتاريخ 18 ديسمبر 2026، وآخر تغيير في المشروع 1 يناير 2027.",
           "المطوّر: David Bührer من برلين بحسب بيانات الموقع القانونية.",
           "الحسابات: مفاتيح المزوّدين، أو اشتراك ChatGPT أو Claude أو Google في تطبيق سطح المكتب."
         ],
@@ -3412,7 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "써 볼 주된 이유: 개발사에 따르면 에이전트가 한 장면을 고쳐도 영상의 나머지는 그대로입니다.",
           "지원: macOS, Windows, Linux 데스크톱 앱. 라이선스는 AGPL-3.0.",
           "로컬 엔진: Ollama, Apple Silicon의 MLX, llama.cpp, vLLM, LM Studio.",
-          "버전: 2026년 12월 18일의 0.8.32. 프로젝트 마지막 변경은 2027년 1월 1일이라 방치 경고 대상이 아닙니다.",
+          "버전: 2026년 12월 18일의 0.8.32. 프로젝트 마지막 변경은 2027년 1월 1일입니다.",
           "개발자: 사이트의 운영자 정보에 따르면 베를린의 David Bührer.",
           "계정: 제공업체 키, 또는 데스크톱 앱에서 ChatGPT, Claude, Google 구독."
         ],

@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.8.0 is dated December 14, 2026, so no stale-project warning applies.",
+          "Maintenance: version 0.8.0 is dated December 14, 2026.",
           "Licence: MIT.",
           "Local use: supported through a model server that you run.",
           "Caution: the agent can use a terminal and run code, and the app has account and wallet features."
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.8.0 ist auf den 14. Dezember 2026 datiert, daher gilt keine Warnung wegen Stillstands.",
+          "Pflege: Version 0.8.0 ist auf den 14. Dezember 2026 datiert.",
           "Lizenz: MIT.",
           "Lokale Nutzung: über einen Modellserver, den Sie selbst betreiben.",
           "Vorsicht: Der Agent kann Terminal und Code ausführen, und die App hat Konto- und Wallet-Funktionen."
@@ -1076,7 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 0.8.0 date du 14 décembre 2026, aucun avertissement d’abandon ne s’applique.",
+          "Maintenance : la version 0.8.0 date du 14 décembre 2026.",
           "Licence : MIT.",
           "Usage local : via un serveur de modèles que vous exécutez.",
           "Prudence : l’agent peut utiliser un terminal et exécuter du code, et l’app comporte compte et portefeuille."
@@ -1506,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.8.0 es del 14 de diciembre de 2026, así que no hay aviso de proyecto parado.",
+          "Mantenimiento: la versión 0.8.0 es del 14 de diciembre de 2026.",
           "Licencia: MIT.",
           "Uso local: mediante un servidor de modelos que tú ejecutas.",
           "Precaución: el agente puede usar terminal y ejecutar código, y la app tiene cuenta y monedero."
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.8.0 é de 14 de dezembro de 2026, então não há aviso de projeto parado.",
+          "Manutenção: a versão 0.8.0 é de 14 de dezembro de 2026.",
           "Licença: MIT.",
           "Uso local: por um servidor de modelos que você mesmo roda.",
           "Atenção: o agente pode usar terminal e executar código, e o app tem conta e carteira."
@@ -2366,7 +2366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "保守状況：バージョン0.8.0は2026年12月14日付で、更新停滞の警告は該当しません。",
+          "保守状況：バージョン0.8.0は2026年12月14日付です。",
           "ライセンス：MIT。",
           "ローカル利用：自分で動かすモデルサーバー経由。",
           "注意：エージェントは端末操作やコード実行が可能で、アプリにはアカウントとウォレットの機能があります。"
@@ -2796,7 +2796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.8.0 版日期为2026年12月14日，不适用停更警告。",
+          "维护情况：0.8.0 版日期为2026年12月14日。",
           "许可证：MIT。",
           "本地使用：通过您自己运行的模型服务器。",
           "注意：智能体可操作终端、执行代码，应用还带有账户和钱包功能。"
@@ -3226,7 +3226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: الإصدار 0.8.0 مؤرخ في 14 ديسمبر 2026، فلا ينطبق تحذير التوقف.",
+          "الصيانة: الإصدار 0.8.0 مؤرخ في 14 ديسمبر 2026.",
           "الرخصة: MIT.",
           "الاستخدام المحلي: عبر خادم نماذج تشغّله أنت.",
           "تنبيه: يستطيع الوكيل استخدام الطرفية وتنفيذ الشيفرة، وللتطبيق ميزات حساب ومحفظة."
@@ -3656,7 +3656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 0.8.0 버전은 2026년 12월 14일자이므로 업데이트 중단 경고 대상이 아닙니다.",
+          "유지보수: 0.8.0 버전은 2026년 12월 14일자입니다.",
           "라이선스: MIT.",
           "로컬 사용: 직접 실행하는 모델 서버를 통해 가능합니다.",
           "주의: 에이전트는 터미널과 코드를 실행할 수 있고, 앱에는 계정과 지갑 기능이 있습니다."
