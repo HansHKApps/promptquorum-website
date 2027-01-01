@@ -64,6 +64,7 @@
     "seo:log": "node scripts/seo-log-change.mjs",
     "test:directory-date": "node scripts/test-directory-date.mjs",
     "test:app-activity": "node scripts/test-app-activity.mjs",
+    "test:reader-prompt": "npx -y tsx@4.21.0 scripts/test-reader-prompt.ts",
     "test:askhans-experiment": "npx -y tsx@4.21.0 scripts/test-askhans-experiment.tsx",
     "test:tracking-events": "npx -y tsx@4.21.0 scripts/test-tracking-events.tsx",
     "test:click-tracking": "npx -y tsx@4.21.0 scripts/test-click-tracking.tsx",
