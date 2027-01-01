@@ -21,13 +21,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-en.webp',
     title: 'Strata Review: A 125B-Parameter Open Model on a Gaming PC',
-    seoTitle: "Strata Review: Check Before You Install",
+    seoTitle: "Strata Review: Large Open Models on a Gaming PC",
     intro:
       "Strata is an MIT-licensed engine, desktop app and Terminal tool that runs large open models on your own computer by sharing the work between graphics memory, RAM and the SSD. This review reflects the project’s README, install, model and safety guides and the v0.2.42 release, as checked on 24 December 2026.",
     metaDescription:
-      "Strata’s Windows installer is unsigned, and its chat agent reads files without asking. What to check first, memory needs by model and alternatives.",
+      "Strata runs large open models on your own computer. Memory needs by model, installation, permission modes and alternatives.",
     twitterDescription:
-      "Strata’s Windows installer is unsigned, and its chat agent reads files without asking. What to check first, memory needs by model and alternatives.",
+      "Strata runs large open models on your own computer. Memory needs by model, installation, permission modes and alternatives.",
     audience:
       'People with a gaming PC or a high-memory Mac who want to know what Strata needs, what it costs, how it installs and which of its speed and privacy claims the sources leave unconfirmed.',
     readTime: '9 min read',
@@ -379,13 +379,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-de.webp',
     title: 'Strata-Rezension: Ein Open-Modell mit 125B Parametern auf dem Gaming-PC',
-    seoTitle: "Strata-Test: Vor der Installation prüfen",
+    seoTitle: "Strata-Test: Große Modelle auf dem Gaming-PC",
     intro:
       "Strata ist eine unter MIT lizenzierte Engine, Desktop-App und Terminal-Anwendung, die große offene Modelle auf dem eigenen Rechner ausführt, indem sie die Arbeit auf Grafikspeicher, RAM und SSD verteilt. Dieser Test gibt README, Installations-, Modell- und Sicherheitsanleitung des Projekts sowie das Release v0.2.42 wieder, Stand 24. Dezember 2026.",
     metaDescription:
-      "Der Windows-Installer von Strata ist unsigniert, und der Chat-Agent liest Dateien ohne Rückfrage. Was vorab zu prüfen ist, Speicherbedarf, Alternativen.",
+      "Strata führt große offene Modelle auf dem eigenen Rechner aus. Speicherbedarf je Modell, Installation, Berechtigungsmodi und Alternativen.",
     twitterDescription:
-      "Der Windows-Installer von Strata ist unsigniert, und der Chat-Agent liest Dateien ohne Rückfrage. Was vorab zu prüfen ist, Speicherbedarf, Alternativen.",
+      "Strata führt große offene Modelle auf dem eigenen Rechner aus. Speicherbedarf je Modell, Installation, Berechtigungsmodi und Alternativen.",
     audience:
       'Menschen mit einem Gaming-PC oder einem Mac mit viel Speicher, die wissen möchten, was Strata benötigt, was es kostet, wie es sich installiert und welche Geschwindigkeits- und Datenschutzangaben die Quellen unbestätigt lassen.',
     readTime: '9 Min. Lesezeit',
@@ -705,13 +705,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-es.webp',
     title: 'Reseña de Strata: un modelo abierto de 125B en un PC gamer',
-    seoTitle: "Análisis de Strata: revisa esto antes de instalar",
+    seoTitle: "Análisis de Strata: grandes modelos en un PC gaming",
     intro:
       "Strata es un motor, una aplicación de escritorio y una herramienta de terminal con licencia MIT que ejecuta grandes modelos abiertos en tu propio ordenador repartiendo el trabajo entre la memoria gráfica, la RAM y el SSD. Este análisis recoge el README, las guías de instalación, modelos y seguridad del proyecto y la versión v0.2.42, consultados el 24 de diciembre de 2026.",
     metaDescription:
-      "El instalador de Strata para Windows no está firmado y su agente de chat lee archivos sin preguntar. Qué revisar antes, memoria por modelo y alternativas.",
+      "Strata ejecuta grandes modelos abiertos en tu propio ordenador. Memoria por modelo, instalación, modos de permiso y alternativas.",
     twitterDescription:
-      "El instalador de Strata para Windows no está firmado y su agente de chat lee archivos sin preguntar. Qué revisar antes, memoria por modelo y alternativas.",
+      "Strata ejecuta grandes modelos abiertos en tu propio ordenador. Memoria por modelo, instalación, modos de permiso y alternativas.",
     audience:
       'Personas con un PC gamer o un Mac con mucha memoria que quieren saber qué necesita Strata, cuánto cuesta, cómo se instala y qué afirmaciones de velocidad y privacidad no confirman las fuentes.',
     readTime: '9 min de lectura',
@@ -1031,13 +1031,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-fr.webp',
     title: 'Test de Strata : un modèle ouvert de 125B sur un PC de jeu',
-    seoTitle: "Test de Strata : à vérifier avant d’installer",
+    seoTitle: "Test de Strata : de grands modèles sur un PC gamer",
     intro:
       "Strata est un moteur, une application de bureau et un outil Terminal sous licence MIT qui fait tourner de grands modèles ouverts sur votre propre ordinateur en répartissant le travail entre la mémoire graphique, la RAM et le SSD. Ce test reprend le README, les guides d’installation, de modèles et de sécurité du projet ainsi que la version v0.2.42, consultés le 24 décembre 2026.",
     metaDescription:
-      "L’installateur Windows de Strata n’est pas signé et son agent de chat lit des fichiers sans demander. À vérifier avant, mémoire par modèle, alternatives.",
+      "Strata exécute de grands modèles ouverts sur votre ordinateur. Mémoire par modèle, installation, modes d’autorisation et alternatives.",
     twitterDescription:
-      "L’installateur Windows de Strata n’est pas signé et son agent de chat lit des fichiers sans demander. À vérifier avant, mémoire par modèle, alternatives.",
+      "Strata exécute de grands modèles ouverts sur votre ordinateur. Mémoire par modèle, installation, modes d’autorisation et alternatives.",
     audience:
       'Les personnes qui possèdent un PC de jeu ou un Mac à grande mémoire et veulent savoir ce que Strata exige, ce qu’il coûte, comment il s’installe et quelles affirmations de vitesse et de confidentialité les sources ne confirment pas.',
     readTime: '9 min de lecture',
@@ -1357,13 +1357,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ja.webp',
     title: 'Strataレビュー：ゲーミングPCで動く125Bパラメータのオープンモデル',
-    seoTitle: "Strataレビュー：導入前の確認点",
+    seoTitle: "Strataレビュー：ゲーミングPCで大型モデル",
     intro:
       "Strataは、MITライセンスのエンジン、デスクトップアプリ、ターミナルツールです。処理をグラフィックスメモリ、RAM、SSDに分担させ、大規模なオープンモデルを自分のコンピュータで動かします。このレビューは、プロジェクトのREADME、インストール・モデル・安全性の各ガイド、v0.2.42リリースを2026年12月24日に確認した内容に基づきます。",
     metaDescription:
-      "StrataのWindows版インストーラーは未署名で、チャットエージェントは確認なしにファイルを読みます。事前確認の要点、モデル別メモリ、代替候補を紹介します。",
+      "Strataは大型のオープンモデルを自分のPCで動かします。モデル別の必要メモリ、インストール方法、権限モード、代替候補を紹介します。",
     twitterDescription:
-      "StrataのWindows版インストーラーは未署名で、チャットエージェントは確認なしにファイルを読みます。事前確認の要点、モデル別メモリ、代替候補を紹介します。",
+      "Strataは大型のオープンモデルを自分のPCで動かします。モデル別の必要メモリ、インストール方法、権限モード、代替候補を紹介します。",
     audience:
       'ゲーミングPCまたは大容量メモリのMacをお持ちで、Strataに必要な環境、費用、インストール方法、そして速度やプライバシーに関する主張のうち情報源で確認できない点を知りたい方。',
     readTime: '9分で読める',
@@ -1683,13 +1683,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-pt.webp',
     title: 'Análise do Strata: um modelo aberto de 125B parâmetros em um PC gamer',
-    seoTitle: "Análise do Strata: o que ver antes de instalar",
+    seoTitle: "Análise do Strata: modelos grandes em um PC gamer",
     intro:
       "O Strata é um motor, um aplicativo de desktop e uma ferramenta de terminal sob licença MIT que executa grandes modelos abertos no seu próprio computador, dividindo o trabalho entre a memória gráfica, a RAM e o SSD. Esta análise reflete o README, os guias de instalação, modelos e segurança do projeto e a versão v0.2.42, consultados em 24 de dezembro de 2026.",
     metaDescription:
-      "O instalador do Strata para Windows não é assinado e o agente de chat lê arquivos sem perguntar. O que checar antes, memória por modelo e alternativas.",
+      "O Strata roda grandes modelos abertos no seu próprio computador. Memória por modelo, instalação, modos de permissão e alternativas.",
     twitterDescription:
-      "O instalador do Strata para Windows não é assinado e o agente de chat lê arquivos sem perguntar. O que checar antes, memória por modelo e alternativas.",
+      "O Strata roda grandes modelos abertos no seu próprio computador. Memória por modelo, instalação, modos de permissão e alternativas.",
     audience:
       'Pessoas com um PC gamer ou um Mac com bastante memória que querem saber o que o Strata exige, quanto custa, como é instalado e quais afirmações de velocidade e privacidade as fontes deixam sem confirmação.',
     readTime: '9 min de leitura',
@@ -2009,13 +2009,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ar.webp',
     title: 'مراجعة Strata: نموذج مفتوح بـ 125 مليار معامل على حاسوب ألعاب',
-    seoTitle: "مراجعة Strata: ما تتحقق منه قبل التثبيت",
+    seoTitle: "مراجعة Strata: نماذج كبيرة على حاسوب الألعاب",
     intro:
       "Strata محرك وتطبيق سطح مكتب وأداة طرفية برخصة MIT، يشغّل نماذج مفتوحة كبيرة على حاسوبك الخاص بتوزيع العمل بين ذاكرة الرسوميات والذاكرة العشوائية وقرص SSD. تعكس هذه المراجعة ملف README وأدلة التثبيت والنماذج والأمان الخاصة بالمشروع والإصدار v0.2.42، كما اطّلعنا عليها في 24 ديسمبر 2026.",
     metaDescription:
-      "مثبّت Strata على Windows غير موقّع، ووكيل المحادثة يقرأ الملفات دون استئذان. ما يجب فحصه أولًا، والذاكرة لكل نموذج، والبدائل.",
+      "يشغّل Strata نماذج مفتوحة كبيرة على حاسوبك. الذاكرة المطلوبة لكل نموذج، والتثبيت، وأوضاع الأذونات، والبدائل.",
     twitterDescription:
-      "مثبّت Strata على Windows غير موقّع، ووكيل المحادثة يقرأ الملفات دون استئذان. ما يجب فحصه أولًا، والذاكرة لكل نموذج، والبدائل.",
+      "يشغّل Strata نماذج مفتوحة كبيرة على حاسوبك. الذاكرة المطلوبة لكل نموذج، والتثبيت، وأوضاع الأذونات، والبدائل.",
     audience:
       'من لديهم حاسوب ألعاب أو جهاز Mac بذاكرة كبيرة ويريدون معرفة ما يحتاجه Strata وكلفته وطريقة تثبيته وأي ادعاءات السرعة والخصوصية فيه لا تؤكدها المصادر.',
     readTime: '9 دقائق للقراءة',
@@ -2335,13 +2335,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-zh.webp',
     title: 'Strata 评测：在游戏电脑上运行 125B 参数开源模型',
-    seoTitle: "Strata 评测：安装前要确认什么",
+    seoTitle: "Strata 评测：在游戏电脑上运行大模型",
     intro:
       "Strata 是一款采用 MIT 许可证的引擎、桌面应用和终端工具。它把工作分配给显存、内存和 SSD，让大型开源模型在你自己的电脑上运行。本评测依据项目的 README、安装、模型与安全指南以及 v0.2.42 版本，核对日期为 2026年12月24日。",
     metaDescription:
-      "Strata 的 Windows 安装包未签名，其聊天代理读取文件时不会询问。本页介绍安装前应检查的事项、各模型所需内存，以及 Ollama 等替代方案。",
+      "Strata 可在自己的电脑上运行大型开放模型。本页介绍各模型所需内存、安装方法、权限模式以及替代方案。",
     twitterDescription:
-      "Strata 的 Windows 安装包未签名，其聊天代理读取文件时不会询问。本页介绍安装前应检查的事项、各模型所需内存，以及 Ollama 等替代方案。",
+      "Strata 可在自己的电脑上运行大型开放模型。本页介绍各模型所需内存、安装方法、权限模式以及替代方案。",
     audience:
       '拥有游戏电脑或大内存 Mac，想了解 Strata 的配置要求、费用、安装方式，以及哪些速度和隐私说法在来源中未能证实的读者。',
     readTime: '阅读约9分钟',
@@ -2661,13 +2661,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ko.webp',
     title: 'Strata 리뷰: 게이밍 PC에서 125B 파라미터 오픈 모델 실행',
-    seoTitle: "Strata 리뷰: 설치 전에 확인할 점",
+    seoTitle: "Strata 리뷰: 게이밍 PC에서 대형 모델 실행",
     intro:
       "Strata는 MIT 라이선스의 엔진, 데스크톱 앱, 터미널 도구입니다. 그래픽 메모리, RAM, SSD에 작업을 나눠 대형 오픈 모델을 내 컴퓨터에서 실행합니다. 이 리뷰는 2026년 12월 24일에 확인한 프로젝트의 README, 설치·모델·안전 가이드와 v0.2.42 릴리스를 바탕으로 합니다.",
     metaDescription:
-      "Strata의 Windows 설치 파일은 서명되지 않았고 채팅 에이전트는 묻지 않고 파일을 읽습니다. 설치 전 확인 사항, 모델별 메모리, 대안을 정리했습니다.",
+      "Strata는 대형 오픈 모델을 내 컴퓨터에서 실행합니다. 모델별 필요 메모리, 설치 방법, 권한 모드, 대안을 정리했습니다.",
     twitterDescription:
-      "Strata의 Windows 설치 파일은 서명되지 않았고 채팅 에이전트는 묻지 않고 파일을 읽습니다. 설치 전 확인 사항, 모델별 메모리, 대안을 정리했습니다.",
+      "Strata는 대형 오픈 모델을 내 컴퓨터에서 실행합니다. 모델별 필요 메모리, 설치 방법, 권한 모드, 대안을 정리했습니다.",
     audience:
       '게이밍 PC나 고용량 메모리 Mac을 가진 독자 가운데 Strata에 무엇이 필요한지, 비용은 얼마인지, 어떻게 설치하는지, 속도와 개인정보 보호에 관한 어떤 주장을 출처로 확인할 수 없는지 알고 싶은 분.',
     readTime: '9분 읽기',
