@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Formate:** TensorRT, PyTorch, ONNX, OpenVINO, Python und RAPIDS FIL; nicht jedes Backend läuft auf jeder Plattform.",
           "**Eigene Modelle:** Sie werden aus einem Repository-Ordner auf Ihrem Rechner geladen.",
-          "**Sprachmodelle:** Für LLM-Anwendungen verweist NVIDIA auf [Dynamo](/power-local-llm/dynamo-review)."
+          "**Sprachmodelle:** Für LLM-Anwendungen verweist NVIDIA auf [Dynamo](/de/power-local-llm/dynamo-review)."
         ]
       },
       "features": {
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Formats :** TensorRT, PyTorch, ONNX, OpenVINO, Python et RAPIDS FIL ; tous les backends ne tournent pas partout.",
           "**Vos modèles :** ils sont chargés depuis un dossier de votre machine.",
-          "**Modèles de langage :** NVIDIA oriente les usages LLM vers [Dynamo](/power-local-llm/dynamo-review)."
+          "**Modèles de langage :** NVIDIA oriente les usages LLM vers [Dynamo](/fr/power-local-llm/dynamo-review)."
         ]
       },
       "features": {
@@ -1356,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Formatos:** TensorRT, PyTorch, ONNX, OpenVINO, Python y RAPIDS FIL; no todos los backends funcionan en todas las plataformas.",
           "**Tus modelos:** se cargan desde una carpeta de tu equipo.",
-          "**Modelos de lenguaje:** NVIDIA remite los usos con LLM a [Dynamo](/power-local-llm/dynamo-review)."
+          "**Modelos de lenguaje:** NVIDIA remite los usos con LLM a [Dynamo](/es/power-local-llm/dynamo-review)."
         ]
       },
       "features": {
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Formatos:** TensorRT, PyTorch, ONNX, OpenVINO, Python e RAPIDS FIL; nem todo backend roda em toda plataforma.",
           "**Seus modelos:** são carregados de uma pasta na sua máquina.",
-          "**Modelos de linguagem:** a NVIDIA direciona usos com LLM ao [Dynamo](/power-local-llm/dynamo-review)."
+          "**Modelos de linguagem:** a NVIDIA direciona usos com LLM ao [Dynamo](/pt/power-local-llm/dynamo-review)."
         ]
       },
       "features": {
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**形式：** TensorRT、PyTorch、ONNX、OpenVINO、Python、RAPIDS FIL。すべての環境で全バックエンドが動くわけではありません。",
           "**自分のモデル：** 手元のリポジトリフォルダーから読み込みます。",
-          "**言語モデル：** NVIDIAはLLM用途に[Dynamo](/power-local-llm/dynamo-review)を案内しています。"
+          "**言語モデル：** NVIDIAはLLM用途に[Dynamo](/ja/power-local-llm/dynamo-review)を案内しています。"
         ]
       },
       "features": {
@@ -2406,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**格式：** TensorRT、PyTorch、ONNX、OpenVINO、Python 和 RAPIDS FIL；并非每个后端都支持所有平台。",
           "**自有模型：** 从本机的模型仓库目录加载。",
-          "**语言模型：** NVIDIA 将 LLM 场景指向 [Dynamo](/power-local-llm/dynamo-review)。"
+          "**语言模型：** NVIDIA 将 LLM 场景指向 [Dynamo](/zh/power-local-llm/dynamo-review)。"
         ]
       },
       "features": {
@@ -2756,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**الصيغ:** TensorRT وPyTorch وONNX وOpenVINO وPython وRAPIDS FIL، ولا يعمل كل محرك على كل منصة.",
           "**نماذجك:** تُحمَّل من مجلد على جهازك.",
-          "**نماذج اللغة:** توجّه NVIDIA استخدامات LLM إلى [Dynamo](/power-local-llm/dynamo-review)."
+          "**نماذج اللغة:** توجّه NVIDIA استخدامات LLM إلى [Dynamo](/ar/power-local-llm/dynamo-review)."
         ]
       },
       "features": {
@@ -3106,7 +3106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**형식:** TensorRT, PyTorch, ONNX, OpenVINO, Python, RAPIDS FIL. 모든 플랫폼에서 모든 백엔드가 되는 것은 아닙니다.",
           "**내 모델:** 내 컴퓨터의 저장소 폴더에서 불러옵니다.",
-          "**언어 모델:** NVIDIA는 LLM 용도에 [Dynamo](/power-local-llm/dynamo-review)를 안내합니다."
+          "**언어 모델:** NVIDIA는 LLM 용도에 [Dynamo](/ko/power-local-llm/dynamo-review)를 안내합니다."
         ]
       },
       "features": {

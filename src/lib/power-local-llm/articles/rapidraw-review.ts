@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was ist RapidRAW?",
         "content": [
           "**RapidRAW ist ein in Rust gebauter Fotoeditor mit Bibliothek, der auf der GPU rechnet.** Bearbeitungen liegen in kleinen Begleitdateien neben jedem Foto. Kataloge aus Lightroom Classic, Capture One, darktable und digiKam liest er ein, ohne in sie zu schreiben.",
-          "Version 1.7.4 brachte eine vollständige Fotobibliothek mit intelligenten Alben, Stichwörtern, Suche und Dublettenfund. Frühere Versionen haben auch Videobearbeitung ergänzt."
+          "Version 1.7.4 brachte eine vollständige Fotobibliothek mit intelligenten Alben, Stichwörtern, Suche und Dublettenfund. Neuere Versionen haben auch Videobearbeitung ergänzt."
         ]
       },
       "getIt": {

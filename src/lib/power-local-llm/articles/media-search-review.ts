@@ -2359,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Media Search 适合使用较新 64 位 ARM 手机、想按含义搜索自己的照片、视频、音频和文档、愿意从 GitHub 安装 APK 并能授予“所有文件访问”权限的 Android 用户。",
-          "需要注意：这是单个开发者的早期 0.1.x 版本，以 APK 而非应用商店分发，据 README 发布版构建默认使用调试密钥库，需要下载 462 MiB 的模型并获得广泛的文件访问权限，仅支持 Android，"
+          "需要注意：这是单个开发者的早期 0.1.x 版本，以 APK 而非应用商店分发，据 README 发布版构建默认使用调试密钥库，需要下载 462 MiB 的模型并获得广泛的文件访问权限，仅支持 Android。"
         ]
       },
       "sources": {

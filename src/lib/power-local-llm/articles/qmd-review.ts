@@ -166,7 +166,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Known problems: the [changelog](https://github.com/tobi/qmd/blob/main/CHANGELOG.md) lists as unreleased a fix so that embeddings cover the whole text of a chunk; after it ships, run `qmd embed --force`. Users also report a [freeze on Apple M5 Max](https://github.com/tobi/qmd/issues/735) and [slow vector search on large collections](https://github.com/tobi/qmd/issues/952).",
           "Be careful: the optional HTTP server has no authentication. It listens on localhost by default; the README says to add your own before exposing it.",
           "Alternatives: [Smart Connections](/power-local-llm/smart-connections-review) if your notes live in Obsidian, [Khoj](/power-local-llm/khoj-ai-second-brain-review) if you want a chat assistant over your files.",
-          "What this page adds: download size, open reports, the remote options and three alternatives in one place."
         ],
         "note": "Read on December 25, 2026; issue entries are user reports."
       },
@@ -624,7 +623,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Bekannte Probleme: Das [Änderungsprotokoll](https://github.com/tobi/qmd/blob/main/CHANGELOG.md) führt als noch unveröffentlicht eine Korrektur, damit Embeddings den ganzen Text eines Abschnitts erfassen; nach deren Erscheinen ist `qmd embed --force` nötig. Nutzer berichten außerdem von einem [Hänger auf dem Apple M5 Max](https://github.com/tobi/qmd/issues/735) und [langsamer Vektorsuche bei großen Sammlungen](https://github.com/tobi/qmd/issues/952).",
           "Vorsicht: Der optionale HTTP-Server hat keine Anmeldung. Er lauscht standardmäßig auf localhost; laut README sollten Sie vor einer Freigabe selbst eine davorsetzen.",
           "Alternativen: [Smart Connections](/de/power-local-llm/smart-connections-review), wenn Ihre Notizen in Obsidian liegen, [Khoj](/de/power-local-llm/khoj-ai-second-brain-review), wenn Sie einen Chat-Assistenten über Ihren Dateien möchten.",
-          "Was diese Seite ergänzt: Downloadgröße, offene Berichte, die entfernten Optionen und drei Alternativen an einem Ort."
         ],
         "note": "Gelesen am 25. Dezember 2026; die Issue-Einträge sind Nutzerberichte."
       },
@@ -1022,7 +1020,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Problemas conocidos: el [registro de cambios](https://github.com/tobi/qmd/blob/main/CHANGELOG.md) lista como no publicada una corrección para que los embeddings cubran todo el texto de cada fragmento; cuando salga, hay que ejecutar `qmd embed --force`. Usuarios informan además de un [bloqueo en Apple M5 Max](https://github.com/tobi/qmd/issues/735) y de [búsqueda vectorial lenta en colecciones grandes](https://github.com/tobi/qmd/issues/952).",
           "Precaución: el servidor HTTP opcional no tiene autenticación. Por defecto escucha en localhost; el README pide añadir la tuya antes de exponerlo.",
           "Alternativas: [Smart Connections](/es/power-local-llm/smart-connections-review) si tus notas viven en Obsidian, [Khoj](/es/power-local-llm/khoj-ai-second-brain-review) si quieres un asistente de chat sobre tus archivos.",
-          "Lo que aporta esta página: tamaño de la descarga, informes abiertos, las opciones remotas y tres alternativas en un solo lugar."
         ],
         "note": "Leído el 25 de diciembre de 2026; las incidencias son informes de usuarios."
       },
@@ -1420,7 +1417,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Problèmes connus : le [journal des modifications](https://github.com/tobi/qmd/blob/main/CHANGELOG.md) classe comme non publié un correctif pour que les embeddings couvrent tout le texte d’un extrait ; après sa sortie, lancez `qmd embed --force`. Des utilisateurs signalent aussi un [blocage sur Apple M5 Max](https://github.com/tobi/qmd/issues/735) et une [recherche vectorielle lente sur les grandes collections](https://github.com/tobi/qmd/issues/952).",
           "Prudence : le serveur HTTP facultatif n’a pas d’authentification. Il écoute par défaut sur localhost ; le README demande d’en ajouter une avant de l’exposer.",
           "Alternatives : [Smart Connections](/fr/power-local-llm/smart-connections-review) si vos notes sont dans Obsidian, [Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) si vous voulez un assistant de discussion sur vos fichiers.",
-          "Ce que cette page apporte : taille du téléchargement, signalements ouverts, options distantes et trois alternatives au même endroit."
         ],
         "note": "Lu le 25 décembre 2026 ; les tickets sont des signalements d’utilisateurs."
       },
@@ -1818,7 +1814,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "既知の問題：[変更履歴](https://github.com/tobi/qmd/blob/main/CHANGELOG.md)には、チャンク全体を埋め込みに反映する修正が未リリースとして記載されています。公開後は`qmd embed --force`を実行します。利用者からは[Apple M5 Maxでの停止](https://github.com/tobi/qmd/issues/735)と[大きなコレクションでベクトル検索が遅い](https://github.com/tobi/qmd/issues/952)という報告もあります。",
           "注意：任意のHTTPサーバーには認証がありません。既定ではlocalhostで待ち受けます。READMEは、外部に公開する前に独自の認証を置くよう求めています。",
           "代替：メモがObsidianにあるなら[Smart Connections](/ja/power-local-llm/smart-connections-review)、ファイルに質問するチャット型なら[Khoj](/ja/power-local-llm/khoj-ai-second-brain-review)。",
-          "このページの追加情報：ダウンロード量、未解決の報告、外部サービスの選択肢、代替3つをまとめています。"
         ],
         "note": "2026年12月25日時点の内容です。Issueは利用者の報告です。"
       },
@@ -2074,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "RAG & Document Chat",
     "title": "Análise do QMD: busca híbrida local para notas e agentes",
     "seoTitle": "Análise QMD: busca híbrida local para notas e agentes",
-    "intro": "O QMD é um buscador de código aberto para a linha de comando que indexa suas notas em Markdown, transcrições e documentação; Tobias Lütke o publica como [tobi/qmd](https://github.com/tobi/qmd). A versão mais recente é a 2.9.0 e o repositório foi atualizado pela última vez em 19 de dezembro de 2026. A",
+    "intro": "O QMD é um buscador de código aberto para a linha de comando que indexa suas notas em Markdown, transcrições e documentação; Tobias Lütke o publica como [tobi/qmd](https://github.com/tobi/qmd). A versão mais recente é a 2.9.0 e o repositório foi atualizado pela última vez em 19 de dezembro de 2026.",
     "metaDescription": "O QMD busca em suas notas Markdown com palavras-chave, vetores e reordenação no seu computador e atende agentes de IA via MCP. Instalação e modelos.",
     "twitterDescription": "Busque suas notas por palavras-chave, vetores e reordenação na sua máquina e deixe seu agente de IA consultá-las via MCP.",
     "audience": "Para quem quer buscar nas próprias notas e documentos, ou dar essa busca a um agente de programação, e precisa saber antes o tamanho do download e os problemas em aberto.",
@@ -2216,7 +2211,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Problemas conhecidos: o [registro de mudanças](https://github.com/tobi/qmd/blob/main/CHANGELOG.md) lista como não publicada uma correção para que os embeddings cubram todo o texto de cada trecho; quando sair, rode `qmd embed --force`. Usuários também relatam um [travamento no Apple M5 Max](https://github.com/tobi/qmd/issues/735) e [busca vetorial lenta em coleções grandes](https://github.com/tobi/qmd/issues/952).",
           "Cuidado: o servidor HTTP opcional não tem autenticação. Por padrão escuta em localhost; o README pede que você adicione a sua antes de expô-lo.",
           "Alternativas: [Smart Connections](/pt/power-local-llm/smart-connections-review) se suas notas ficam no Obsidian, [Khoj](/pt/power-local-llm/khoj-ai-second-brain-review) se quiser um assistente de conversa sobre seus arquivos.",
-          "O que esta página acrescenta: tamanho do download, relatos em aberto, opções remotas e três alternativas em um só lugar."
         ],
         "note": "Lido em 25 de dezembro de 2026; as issues são relatos de usuários."
       },
@@ -2472,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "RAG & Document Chat",
     "title": "مراجعة QMD: بحث هجين محلي للملاحظات والوكلاء",
     "seoTitle": "مراجعة QMD: بحث هجين محلي في ملاحظاتك",
-    "intro": "QMD محرك بحث مفتوح المصدر يعمل من سطر الأوامر على ملاحظاتك بصيغة Markdown ومحاضر الاجتماعات والوثائق، وينشره Tobias Lütke باسم [tobi/qmd](https://github.com/tobi/qmd). أحدث إصدار هو 2.9.0، وكان آخر تحديث للمستودع في 19 ديسمبر 2026. لم تثبّت",
+    "intro": "QMD محرك بحث مفتوح المصدر يعمل من سطر الأوامر على ملاحظاتك بصيغة Markdown ومحاضر الاجتماعات والوثائق، وينشره Tobias Lütke باسم [tobi/qmd](https://github.com/tobi/qmd). أحدث إصدار هو 2.9.0، وكان آخر تحديث للمستودع في 19 ديسمبر 2026.",
     "metaDescription": "يبحث QMD في ملاحظات Markdown بالكلمات والمتجهات وإعادة الترتيب على جهازك، ويخدم وكلاء الذكاء الاصطناعي عبر MCP.",
     "twitterDescription": "ابحث في ملاحظاتك بالكلمات والمتجهات وإعادة الترتيب على جهازك، ودع وكيلك يستعلم عبر MCP.",
     "audience": "لمن يريد البحث في ملاحظاته ووثائقه على جهازه أو منح وكيل برمجة هذه القدرة، ويحتاج إلى معرفة حجم التنزيل والمشكلات المفتوحة أولًا.",
@@ -2614,7 +2608,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "مشكلات معروفة: يذكر [سجل التغييرات](https://github.com/tobi/qmd/blob/main/CHANGELOG.md) ضمن غير المنشور إصلاحًا يجعل التضمينات تغطي نص المقطع كاملًا، وبعد صدوره شغّل `qmd embed --force`. ويبلّغ مستخدمون أيضًا عن [تجمّد على Apple M5 Max](https://github.com/tobi/qmd/issues/735) و[بطء البحث المتجهي في المجموعات الكبيرة](https://github.com/tobi/qmd/issues/952).",
           "انتبه: خادم HTTP الاختياري بلا مصادقة. يستمع افتراضيًا على localhost، ويطلب README إضافة مصادقتك قبل إتاحته للشبكة.",
           "البدائل: [Smart Connections](/ar/power-local-llm/smart-connections-review) إذا كانت ملاحظاتك في Obsidian، و[Khoj](/ar/power-local-llm/khoj-ai-second-brain-review) إذا أردت مساعد محادثة فوق ملفاتك.",
-          "ما تضيفه هذه الصفحة: حجم التنزيل والبلاغات المفتوحة والخيارات البعيدة وثلاثة بدائل في مكان واحد."
         ],
         "note": "تمت القراءة في 25 ديسمبر 2026؛ البلاغات من مستخدمين."
       },
@@ -3012,7 +3005,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "已知问题：[更新日志](https://github.com/tobi/qmd/blob/main/CHANGELOG.md)把“让嵌入覆盖整段文本”的修复列为尚未发布，发布后需运行 `qmd embed --force`。也有用户报告 [在 Apple M5 Max 上卡死](https://github.com/tobi/qmd/issues/735) 和 [大型集合中向量搜索缓慢](https://github.com/tobi/qmd/issues/952)。",
           "注意：可选的 HTTP 服务器没有身份验证。默认只监听 localhost；README 要求对外开放前自行加上认证。",
           "替代方案：笔记在 Obsidian 中可看 [Smart Connections](/zh/power-local-llm/smart-connections-review)；想要针对文件的聊天助手可看 [Khoj](/zh/power-local-llm/khoj-ai-second-brain-review)。",
-          "本页补充：下载体积、未解决的报告、远程选项和三个替代工具集中呈现。"
         ],
         "note": "内容读取于 2026年12月25日；问题条目为用户报告。"
       },
@@ -3410,7 +3402,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "알려진 문제: [변경 기록](https://github.com/tobi/qmd/blob/main/CHANGELOG.md)은 임베딩이 조각의 전체 텍스트를 반영하도록 하는 수정을 미출시로 표시합니다. 출시 후에는 `qmd embed --force`를 실행해야 합니다. 사용자들은 [Apple M5 Max에서의 멈춤](https://github.com/tobi/qmd/issues/735)과 [큰 컬렉션의 느린 벡터 검색](https://github.com/tobi/qmd/issues/952)도 보고합니다.",
           "주의: 선택 사항인 HTTP 서버에는 인증이 없습니다. 기본적으로 localhost에서만 대기하며, README는 외부에 노출하기 전에 자체 인증을 두라고 합니다.",
           "대안: 노트가 Obsidian에 있다면 [Smart Connections](/ko/power-local-llm/smart-connections-review), 파일에 질문하는 채팅 도우미를 원한다면 [Khoj](/ko/power-local-llm/khoj-ai-second-brain-review).",
-          "이 페이지가 더하는 내용: 내려받기 용량, 미해결 보고, 원격 옵션, 대안 세 가지를 한곳에 모았습니다."
         ],
         "note": "2026년 12월 25일에 읽은 내용입니다. 이슈 항목은 사용자 보고입니다."
       },

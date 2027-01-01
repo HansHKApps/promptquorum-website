@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/videolingo-review-hero-de.webp",
     "title": "VideoLingo Review: zweisprachige Untertitel und Vertonung in einer App",
     "seoTitle": "VideoLingo Review: zweisprachige Untertitel und Vertonung",
-    "intro": "VideoLingo ist ein Open-Source-Werkzeug, das aus einem Video zweisprachige Untertitel und auf Wunsch eine vertonte Fassung macht. Die Spracherkennung läuft standardmäßig auf Ihrem Rechner; Übersetzung und die meisten Sprecherstimmen laufen über KI-Dienste Ihrer Wahl. Dieser Test behandelt Einrichtung, lokale Schritte, abfließende Daten und Alternativen.",
+    "intro": "VideoLingo ist ein Open-Source-Werkzeug, das aus einem Video zweisprachige Untertitel und auf Wunsch eine vertonte Fassung macht. Die Spracherkennung läuft standardmäßig auf Ihrem Rechner; Übersetzung und die meisten Sprecherstimmen laufen über KI-Dienste Ihrer Wahl. Diese Rezension behandelt Einrichtung, lokale Schritte, abfließende Daten und Alternativen.",
     "metaDescription": "VideoLingo erstellt aus einem Video zweisprachige Untertitel und KI-Vertonung, mit Spracherkennung auf Ihrem Rechner. Einrichtung, Hardware, Datenfluss.",
     "twitterDescription": "VideoLingo Review: eine quelloffene Kette vom Video zu zweisprachigen Untertiteln und Vertonung, mit Spracherkennung auf dem eigenen Rechner.",
     "audience": "Videoproduzenten und Übersetzer, die zweisprachige Untertitel oder Vertonung wollen und ein skriptbasiertes Setup samt KI-Dienst einrichten können.",
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**VideoLingo vereint Spracherkennung, Untertitelübersetzung, Untertitelteilung und Vertonung in einer Browseroberfläche.** Es schreibt Untertiteldateien und kann ein Video mit Untertiteln oder Vertonung erzeugen. Es kann außerdem ein YouTube-Video per yt-dlp laden oder Ihre eigene SRT-Datei übernehmen.",
           "Die Übersetzung nutzt eine Terminologieliste (eigene plus KI-erzeugte), einen direkten Übersetzungsdurchgang mit optionaler Reflexion und Umformulierung sowie eine Untertitelteilung mit Längenlimits. Sie können jeden Schritt pausieren, fortsetzen oder stoppen. Die README nennt acht Eingabesprachen; die Sprachen der Vertonung hängen von der Stimm-Engine ab.",
-          "Die Website videolingo.io bietet außerdem eine gehostete Version mit eigenen Tarifen an. Dieser Test behandelt das Open-Source-Programm, das Sie selbst ausführen."
+          "Die Website videolingo.io bietet außerdem eine gehostete Version mit eigenen Tarifen an. Diese Rezension behandelt das Open-Source-Programm, das Sie selbst ausführen."
         ]
       },
       "hardware": {
@@ -1304,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/videolingo-review-hero-fr.webp",
     "title": "VideoLingo Review : sous-titres bilingues et doublage dans une seule appli",
     "seoTitle": "VideoLingo Review : sous-titres bilingues et doublage",
-    "intro": "VideoLingo est un outil libre qui transforme une vidéo en sous-titres bilingues et, en option, en version doublée. La reconnaissance vocale tourne par défaut sur votre ordinateur ; la traduction et la plupart des voix de doublage passent par des services d’IA que vous choisissez. Ce test couvre l’installation, les étapes locales, ce qui quitte votre machine et les alternatives.",
+    "intro": "VideoLingo est un outil libre qui transforme une vidéo en sous-titres bilingues et, en option, en version doublée. La reconnaissance vocale tourne par défaut sur votre ordinateur ; la traduction et la plupart des voix de doublage passent par des services d’IA que vous choisissez. Cette revue couvre l’installation, les étapes locales, ce qui quitte votre machine et les alternatives.",
     "metaDescription": "VideoLingo tire d’une vidéo des sous-titres bilingues et un doublage par IA, avec reconnaissance vocale sur votre ordinateur. Installation et matériel.",
     "twitterDescription": "VideoLingo Review : une chaîne libre qui va de la vidéo aux sous-titres bilingues et au doublage, avec reconnaissance vocale sur votre ordinateur.",
     "audience": "Créateurs de vidéos et traducteurs qui veulent des sous-titres bilingues ou un doublage et savent mettre en place une installation par script et connecter un service d’IA.",
@@ -1541,7 +1541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**VideoLingo réunit reconnaissance vocale, traduction des sous-titres, découpage des sous-titres et doublage dans une seule interface de navigateur.** Il produit des fichiers de sous-titres et peut générer une vidéo sous-titrée ou doublée. Il peut aussi récupérer une vidéo YouTube avec yt-dlp ou reprendre votre propre fichier SRT.",
           "La traduction s’appuie sur une liste de terminologie (la vôtre plus celle générée par l’IA), une passe de traduction directe avec réflexion et reformulation en option, et un découpage des sous-titres avec limites de longueur. Vous pouvez mettre en pause, reprendre ou arrêter à chaque étape. Le README cite huit langues d’entrée ; les langues de doublage dépendent du moteur de voix.",
-          "Le site videolingo.io propose aussi une version hébergée avec ses propres formules. Ce test porte sur le programme libre que vous exécutez vous-même."
+          "Le site videolingo.io propose aussi une version hébergée avec ses propres formules. Cette revue porte sur le programme libre que vous exécutez vous-même."
         ]
       },
       "hardware": {

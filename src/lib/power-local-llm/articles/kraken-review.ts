@@ -576,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Pflege: Version [7.3](https://github.com/mittagessen/kraken/releases/tag/7.3) stammt vom 4. Dezember 2026, daher keine Warnung wegen Stillstands.",
-          "Schriften: rechtsläufige, bidirektionale und von oben nach unten laufende Schrift wird unterstützt.",
+          "Schriften: linksläufige, bidirektionale und von oben nach unten laufende Schrift wird unterstützt.",
           "Ausgabe: ALTO, PageXML, abbyyXML und hOCR mit Wortrahmen.",
           "Training: Layout- und Erkennungsmodelle lassen sich mit eigenen Seiten trainieren."
         ],
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "**Layout:** trainierbare Zeilenerkennung und Lesereihenfolge.",
-          "**Schriften:** rechtsläufiger und vertikaler Text.",
+          "**Schriften:** linksläufiger und vertikaler Text.",
           "**Formate:** strukturierte XML-Ausgabe für Archive und Editionen.",
           "**Erweiterungen:** ein Plugin-System für Segmentierung und Erkennung."
         ]

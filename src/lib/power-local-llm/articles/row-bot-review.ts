@@ -1,7 +1,7 @@
 // Row-Bot Review: local-first open-source desktop AI assistant (formerly Thoth)
 // Slug: row-bot-review
 // Facts read 2026-12-22 from the siddsachar/row-bot repository (README, LICENSE, GitHub API, releases v5.5.2), row-bot.ai (home, docs, privacy and safety page, contact). Not hands-on tested, no network capture.
-// Stale-project warning is OFF (last commit 2026-12-22, release v5.5.2 2026-12-16).
+// Stale-project warning is OFF (last commit 2026-12-22, release v5.5.2 2026-12-22).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -204,7 +204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Row-Bot": "5.5.2 (released 16 December 2026)"
+            "Row-Bot": "5.5.2 (released 22 December 2026)"
           },
           {
             "Attribute": "Last updated",
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Row-Bot": "5.5.2 (veröffentlicht am 16. Dezember 2026)"
+            "Row-Bot": "5.5.2 (veröffentlicht am 22. Dezember 2026)"
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Row-Bot": "5.5.2 (publicada el 16 de diciembre de 2026)"
+            "Row-Bot": "5.5.2 (publicada el 22 de diciembre de 2026)"
           },
           {
             "Atributo": "Última actualización",
@@ -1405,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Row-Bot": "5.5.2 (publiée le 16 décembre 2026)"
+            "Row-Bot": "5.5.2 (publiée le 22 décembre 2026)"
           },
           {
             "Critère": "Dernière mise à jour",
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Row-Bot": "5.5.2（2026年12月16日公開）"
+            "Row-Bot": "5.5.2（2026年12月22日公開）"
           },
           {
             "項目": "最終更新",
@@ -2201,7 +2201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Row-Bot": "5.5.2（2026年12月16日发布）"
+            "Row-Bot": "5.5.2（2026年12月22日发布）"
           },
           {
             "项目": "最近更新",
@@ -2599,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Row-Bot": "5.5.2 (lançada em 16 de dezembro de 2026)"
+            "Row-Bot": "5.5.2 (lançada em 22 de dezembro de 2026)"
           },
           {
             "Atributo": "Última atualização",
@@ -2997,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Row-Bot": "5.5.2 (صدر في 16 ديسمبر 2026)"
+            "Row-Bot": "5.5.2 (صدر في 22 ديسمبر 2026)"
           },
           {
             "البند": "آخر تحديث",
@@ -3395,7 +3395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Row-Bot": "5.5.2(2026년 12월 16일 출시)"
+            "Row-Bot": "5.5.2(2026년 12월 22일 출시)"
           },
           {
             "항목": "최근 업데이트",

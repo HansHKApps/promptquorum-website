@@ -850,9 +850,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[OpenCode Test](/de/power-local-llm/opencode-review) — ein Terminal-Coding-Agent mit Unterstützung für lokale Modelle.",
-          "[Multica Test](/de/power-local-llm/multica-review) — Arbeit von Coding-Agenten zuweisen und prüfen.",
-          "[Mission Control Test](/de/power-local-llm/mission-control-review) — eine selbst gehostete Steuerzentrale für Agent-Runtimes.",
+          "[OpenCode Review](/de/power-local-llm/opencode-review) — ein Terminal-Coding-Agent mit Unterstützung für lokale Modelle.",
+          "[Multica Review](/de/power-local-llm/multica-review) — Arbeit von Coding-Agenten zuweisen und prüfen.",
+          "[Mission Control Review](/de/power-local-llm/mission-control-review) — eine selbst gehostete Steuerzentrale für Agent-Runtimes.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere Tools für lokale KI."
         ]
       }
@@ -2242,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "列出 12 种引擎，从 Claude Code、Codex 到 OpenCode、Qwen，另可自定义命令。",
           "智能体、记忆和任务都是你所选文件夹中的普通文件；把它们连起来的共享 hive 是一个本地 git 仓库。",
           "应用另有任务看板、共享记忆搜索、定时任务、Webhook、Slack 会话以及 MCP 服务器和技能。",
-          "0.6.6 版发布于 2026 年 12 月 22 日；README 称 GitHub 上的发布版本现以源代码形式提供。",
+          "0.6.6 版发布于 2026 年 12 月 23 日；README 称 GitHub 上的发布版本现以源代码形式提供。",
           "据 README，断路器会监控智能体的循环和失控支出。"
         ],
         "callouts": [
@@ -2256,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "如何获取 Munder Difflin",
         "content": [
-          "**从 harnessmd.com/download 下载适合你系统的安装包，并确认至少已安装并登录一个受支持的智能体命令行工具。** 下载页列出的是 2026 年 12 月 22 日发布的 0.6.6 版。"
+          "**从 harnessmd.com/download 下载适合你系统的安装包，并确认至少已安装并登录一个受支持的智能体命令行工具。** 下载页列出的是 2026 年 12 月 23 日发布的 0.6.6 版。"
         ],
         "columns": [
           "项目",
@@ -2322,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最后更新",
-            "Munder Difflin": "2026 年 12 月 22 日"
+            "Munder Difflin": "2026 年 12 月 23 日"
           },
           {
             "项目": "许可证",

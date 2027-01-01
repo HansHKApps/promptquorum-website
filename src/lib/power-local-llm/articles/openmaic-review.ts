@@ -168,7 +168,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Security history: the project has published [security advisories](https://github.com/THU-MAIC/OpenMAIC/security/advisories), some rated high or critical, each with a patched version. The [1.7.1 release](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1) says every deployment should upgrade.",
           "The hosted site is a separate service: your topics and files go to it, and we found no privacy-policy page there.",
           "Alternatives: [DeepTutor](/power-local-llm/deeptutor-review) for one-to-one tutoring or [Open Notebook](/power-local-llm/open-notebook-review) for notes from your sources.",
-          "What this page adds: access protection, update advice and the local model options together."
         ]
       },
       "overview": {
@@ -641,7 +640,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sicherheitshistorie: Das Projekt hat [Sicherheitshinweise](https://github.com/THU-MAIC/OpenMAIC/security/advisories) veröffentlicht, teils hoch oder kritisch eingestuft, jeweils mit korrigierter Version. Laut [Release 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1) sollte jede Installation aktualisieren.",
           "Die gehostete Seite ist ein eigener Dienst: Themen und Dateien gehen dorthin, und wir fanden dort keine Datenschutzerklärung.",
           "Alternativen: [DeepTutor](/de/power-local-llm/deeptutor-review) für Einzelbetreuung oder [Open Notebook](/de/power-local-llm/open-notebook-review) für Notizen aus Quellen.",
-          "Was diese Seite ergänzt: Zugangsschutz, Update-Rat und lokale Modelle an einem Ort."
         ]
       },
       "overview": {
@@ -1026,7 +1024,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Historique de sécurité : le projet a publié des [avis](https://github.com/THU-MAIC/OpenMAIC/security/advisories), certains élevés ou critiques, chacun avec une version corrigée. La [version 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1) demande à toute installation de se mettre à jour.",
           "Le site hébergé est un service distinct : vos sujets et fichiers y sont envoyés, et nous n’y avons trouvé aucune politique de confidentialité.",
           "Alternatives : [DeepTutor](/fr/power-local-llm/deeptutor-review) pour un tutorat individuel ou [Open Notebook](/fr/power-local-llm/open-notebook-review) pour des notes sur sources.",
-          "Ce que cette page ajoute : protection, mises à jour et modèles locaux réunis."
         ]
       },
       "overview": {
@@ -1411,7 +1408,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Historial de seguridad: el proyecto ha publicado [avisos](https://github.com/THU-MAIC/OpenMAIC/security/advisories), algunos altos o críticos, cada uno con versión corregida. La [versión 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1) pide actualizar a toda instalación.",
           "El sitio alojado es un servicio aparte: tus temas y archivos se envían allí y no hallamos política de privacidad.",
           "Alternativas: [DeepTutor](/es/power-local-llm/deeptutor-review) para tutoría individual u [Open Notebook](/es/power-local-llm/open-notebook-review) para notas sobre fuentes.",
-          "Lo que aporta esta página: protección, actualizaciones y modelos locales juntos."
         ]
       },
       "overview": {
@@ -1796,7 +1792,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Histórico de segurança: o projeto publicou [avisos](https://github.com/THU-MAIC/OpenMAIC/security/advisories), alguns altos ou críticos, cada um com versão corrigida. A [versão 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1) pede que toda instalação atualize.",
           "O site hospedado é um serviço à parte: seus temas e arquivos vão para lá e não achamos política de privacidade.",
           "Alternativas: [DeepTutor](/pt/power-local-llm/deeptutor-review) para tutoria individual ou [Open Notebook](/pt/power-local-llm/open-notebook-review) para notas sobre fontes.",
-          "O que esta página acrescenta: proteção, atualizações e modelos locais juntos."
         ]
       },
       "overview": {
@@ -2181,7 +2176,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "セキュリティの経緯：公開済みの[勧告](https://github.com/THU-MAIC/OpenMAIC/security/advisories)には深刻度が高いものや緊急のものがあり、それぞれ修正版があります。[1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1)は全環境の更新を求めています。",
           "ホスト版は別サービスです。テーマやファイルは送信され、プライバシーポリシーのページは見つかりませんでした。",
           "代替：一対一の学習支援は[DeepTutor](/ja/power-local-llm/deeptutor-review)、資料ベースのノートは[Open Notebook](/ja/power-local-llm/open-notebook-review)。",
-          "このページの役割：保護、更新、ローカルモデルをまとめています。"
         ]
       },
       "overview": {
@@ -2566,7 +2560,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "安全记录：项目公布过多条[安全公告](https://github.com/THU-MAIC/OpenMAIC/security/advisories)，有高危和严重级别，均给出修复版本。[1.7.1 版本](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1)要求所有部署升级。",
           "在线版是单独的服务：主题和文件会发送过去，我们未找到隐私政策页面。",
           "替代选择：一对一辅导可看 [DeepTutor](/zh/power-local-llm/deeptutor-review)，基于资料的笔记可看 [Open Notebook](/zh/power-local-llm/open-notebook-review)。",
-          "本页补充：把访问防护、升级建议和本地模型放在一起。"
         ]
       },
       "overview": {
@@ -2951,7 +2944,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "السجل الأمني: نشر المشروع [تنبيهات](https://github.com/THU-MAIC/OpenMAIC/security/advisories) بعضها عالي الخطورة أو حرج، ولكل منها إصدار مصحح. ويطلب [الإصدار 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1) من كل تثبيت الترقية.",
           "الموقع المستضاف خدمة منفصلة: تُرسل إليه موضوعاتك وملفاتك ولم نجد فيه سياسة خصوصية.",
           "البدائل: [DeepTutor](/ar/power-local-llm/deeptutor-review) للتعليم الفردي أو [Open Notebook](/ar/power-local-llm/open-notebook-review) لملاحظات المصادر.",
-          "ما تضيفه هذه الصفحة: الحماية والتحديث والنماذج المحلية معا."
         ]
       },
       "overview": {
@@ -3336,7 +3328,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "보안 이력: 프로젝트가 공개한 [권고](https://github.com/THU-MAIC/OpenMAIC/security/advisories) 중에는 높음 또는 심각 등급이 있으며 각각 수정 버전이 있습니다. [1.7.1 릴리스](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1)는 모든 설치의 업그레이드를 권합니다.",
           "호스팅 사이트는 별도 서비스입니다. 주제와 파일이 전송되며 개인정보 처리방침 페이지는 찾지 못했습니다.",
           "대안: 일대일 학습 지원은 [DeepTutor](/ko/power-local-llm/deeptutor-review), 출처 기반 노트는 [Open Notebook](/ko/power-local-llm/open-notebook-review)입니다.",
-          "이 페이지의 보탬: 보호, 업데이트, 로컬 모델 정보를 함께 정리했습니다."
         ]
       },
       "overview": {

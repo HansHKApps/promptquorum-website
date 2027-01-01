@@ -9,7 +9,7 @@
 //   Local models (Ollama, LM Studio, vLLM) are set in Settings -> Agents & Models (README), e.g. OpenCode on Ollama. Some Pro/Max features use the vendor's cloud (privacy policy section 4).
 // Telemetry/account: sources differ (README + TELEMETRY.md: source builds send nothing, opt-out; privacy policy: usage events required from 0.5.8; download page: no account for the solo path). The review states each, attributed.
 // HQ: HarnessMD Inc., "a Delaware company"; terms section 16: "governed by the laws of the State of Delaware, United States" (harnessmd.com/terms); contact page: "Country: United States".
-// Last upstream update: 2026-12-22 (version 0.6.5 published on the download page, GitHub push the same day) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-23 (version 0.6.6 published on the download page) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -34,11 +34,11 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://harnessmd.com/terms',
   installEffort: 'installer',
-  installEvidence: 'harnessmd.com/download on 2026-12-23 offers version 0.6.5 (published 2026-12-22): macOS universal .dmg (357 MB), Windows x64 setup.exe (235 MB), Linux x86_64 .AppImage (290 MB). GitHub Releases v0.5.5 (2026-10-01) lists Munder-Difflin-0.5.5-mac-universal.dmg, -win-x64-setup.exe, -win-x64-portable.exe and -linux-x86_64.AppImage; the README says later releases ship as source code. At least one agent CLI (Claude Code, Codex, OpenCode, Antigravity) must be installed or installed through the in-app guide. Installers not run.',
+  installEvidence: 'harnessmd.com/download on 2027-01-01 offers version 0.6.6 (published 2026-12-23): macOS universal .dmg (357 MB), Windows x64 setup.exe (235 MB), Linux x86_64 .AppImage (290 MB). GitHub Releases v0.5.5 (2026-10-01) lists Munder-Difflin-0.5.5-mac-universal.dmg, -win-x64-setup.exe, -win-x64-portable.exe and -linux-x86_64.AppImage; the README says later releases ship as source code. At least one agent CLI (Claude Code, Codex, OpenCode, Antigravity) must be installed or installed through the in-app guide. Installers not run.',
   mcpSupport: true, // README: "MCP servers and skills. Add tools to an agent from the catalog or by hand."
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://harnessmd.com/download',
-  pqReview: { date: '2026-12-23', version: '0.6.5', versionSourceUrl: 'https://harnessmd.com/download' },
+  pqReview: { date: '2026-12-23', version: '0.6.6', versionSourceUrl: 'https://harnessmd.com/download' },
   // compare (coding assistants segment): localLlm and ollama true <- README "local models (Ollama, LM Studio, vLLM) go in Settings -> Agents & Models" with OpenCode on Ollama as the example;
   // agentMode true <- every agent is a real CLI agent process working on tasks; mcp true <- README "MCP servers and skills". vscode, jetbrains, autocomplete omitted: not stated ("—", never "no").
   compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, desktopApp: true },
