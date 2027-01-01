@@ -54,3 +54,11 @@ Write patch dirs under /private/tmp/claude-501/s/338733481640/scratchpad/patch/<
 need them. The pilot page (whispering-review) shows the target shape: sections setup, hardware, localModels, usage,
 commonMistakes, vsAlternatives; one "not hands-on tested" note in tldr.callouts. Do not copy its wording.
 Do not run git commands and do not edit shared files other than your own pages' tiles.
+
+## Faults the batch 1 reviews found (do not repeat)
+- Cutting a disclaimer emptied or broke the bold first sentence of the privacy section. Read every paragraph you shorten, in all 9 locales.
+- A hedged safety answer ("it depends on the server") became a flat "Yes". Never make a safety answer stronger than its source.
+- DE/FR text called the article a "Test"/"ce test". We did not test hands-on: write Rezension / cet article.
+- Licence: read the repo's README and NOTICE for extra restrictions before naming a licence.
+- Invoke the risk-checker skill on every file. A judgement from the regex scan is not a PASS.
+- Do not delete pictures or heroImage fields; the main session handles pictures.
