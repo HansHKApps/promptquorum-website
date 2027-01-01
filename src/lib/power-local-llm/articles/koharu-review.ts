@@ -13,16 +13,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Productivity & Knowledge Tools",
     "originalSource": "https://koharu.rs",
     "nugget": {
-      "angle": "crash reports with screenshots, no off switch",
-      "fact": "The maintainer states that official builds send crash and error reports that include a window screenshot, logs and a machine ID, with no consent prompt or toggle.",
-      "sourceUrl": "https://github.com/koharu-rs/koharu/issues/1961",
-      "readDate": "2026-12-25"
+      "angle": "whole manga translation pipeline on your own GPU with layered PSD export",
+      "fact": "Koharu runs detection, OCR, inpainting, translation and typesetting with local models (Index-Translate 9B via llama.cpp by default) and exports layered PSD, CBZ and PDF.",
+      "sourceUrl": "https://koharu.rs/models/providers",
+      "readDate": "2027-01-01"
     },
-    "title": "Koharu: Crash Screenshots Have No Off Switch, Dev Says",
-    "seoTitle": "Koharu: Crash Screenshots Have No Off Switch, Dev Says",
-    "intro": "Koharu is an open-source desktop manga translator that detects, reads, erases and re-letters comic text with models on your own GPU. This review rests on the official site, hardware and provider pages, privacy page, GitHub repository, source code and issue tracker, read on 25 December 2026; PromptQuorum has not installed or tested it.",
-    "metaDescription": "Koharu translates manga with local AI on your GPU, but its maintainer says official builds send crash reports with window screenshots, with no toggle.",
-    "twitterDescription": "Koharu translates manga with local AI on your GPU, but its maintainer says official builds send crash reports with window screenshots, with no toggle.",
+    "title": "Koharu Review: Translate and Letter Manga on Your Own GPU",
+    "seoTitle": "Koharu Review: Translate and Letter Manga on Your Own GPU",
+    "intro": "Koharu is an open-source desktop manga translator that detects, reads, erases and re-letters comic text with models on your own GPU. This review rests on the official site and documentation, privacy page, GitHub repository, source code and issue tracker.",
+    "metaDescription": "Koharu review: free open-source manga translator that runs OCR, cleanup, translation and lettering on your own GPU. Setup, hardware, models, privacy.",
+    "twitterDescription": "One free app reads, cleans, translates and letters manga pages with local AI on your own GPU, with layered PSD export.",
     "audience": "Manga readers and translators with a supported GPU who want local page translation and need to know what the official builds report back.",
     "readTime": "5 min read",
     "educationalLevel": "Beginner",
@@ -43,11 +43,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharu translates manga pages with local AI models on your own GPU.** **Its maintainer says official builds also send error reports that include a screenshot of the window, with no switch to turn this off.**",
+    "leadAnswerBlock": "**Koharu translates and letters manga pages with local AI models on your own GPU: it finds the speech bubbles, reads the text, removes it and writes the translation in, with layered PSD export.** It is free and open source. Its maintainer says official builds also send error reports that include a screenshot of the window, with no switch to turn this off.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Koharu keep everything on my computer?",
-        "answer": "Not in the official builds. Translation can run locally, but the maintainer states that crash and error reports, including a window screenshot, are sent automatically.",
+        "question": "Can Koharu translate manga with a local model?",
+        "answer": "Yes. By default it uses a local Index-Translate 9B model through llama.cpp, and text detection, OCR and cleanup also run on your machine. Per the maintainer, official builds do send crash and error reports, including a window screenshot.",
         "bullets": [
           "The maintainer says there will be no consent prompt or toggle.",
           "The maintainer says a build from source without the reporting key sends nothing.",
@@ -72,6 +72,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Get It",
         "anchor": "get-it"
+      },
+      {
+        "label": "Set Up Koharu",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -118,15 +138,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 0.128.0 was published on 23 December 2026 and the code changed on 25 December 2026, so no stale-project warning applies.",
+          "Main reason to try it: one app covers detection, OCR, cleanup, translation and lettering on your own GPU, and exports layered PSD, CBZ or PDF.",
+          "Maintenance: version 0.128.0 was published on 23 December 2026 and the code changed on 31 December 2026, so no stale-project warning applies.",
           "Licence: MIT or Apache-2.0, per the repository.",
           "Platforms: Windows x64, macOS 26 or later on Apple silicon, and Linux on x86-64 or ARM64.",
-          "Reporting: the maintainer says official builds send crash reports with screenshots and offer no opt-out."
+          "Models: local Index-Translate 9B by default; Ollama, LM Studio and hosted providers are optional."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Based on the official pages, repository and a maintainer comment dated 9 December 2026, checked on 25 December 2026. PromptQuorum did not run Koharu or inspect its network traffic."
+            "text": "This review is based on the sources listed below, read on 1 January 2027, and a maintainer comment dated 9 December 2026. PromptQuorum has not hands-on tested Koharu."
           }
         ]
       },
@@ -191,6 +212,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "The Linux AppImage needs GTK 4. A supported GPU is required on every platform."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Set Up Koharu",
+        "content": "**From download to first exported page in six steps** ([install](https://koharu.rs/installation), [quickstart](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "Install from [GitHub Releases](https://github.com/koharu-rs/koharu/releases/latest), or with `winget install --id mayocream.koharu` on Windows and `brew install --cask koharu` on macOS.",
+          "Check your GPU and driver against the [hardware page](https://koharu.rs/hardware).",
+          "Create a project, then import pages with **File → Import Pages**.",
+          "Choose a model and a target language in the processing selector.",
+          "Keep all four stages selected and click **Run**; the first run downloads runtimes and models.",
+          "Review the text, adjust fonts, and export with **File → Export Project**."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "content": "**Koharu needs a supported GPU; there is no CPU-only mode** ([hardware](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA: Turing class or newer with an R580-series or newer driver.",
+          "AMD: ROCm 10.2 on x86-64 Windows and Linux, depending on the exact card and driver.",
+          "Apple silicon Macs use Metal; macOS 26 or later.",
+          "Vulkan also works; detection, OCR and LaMa then run on the processor, which is slower.",
+          "Models stay loaded, so memory use adds up; a model that does not fit fails with a message naming the free memory."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "Local Model Support",
+        "content": "**Local translation runs inside the app through llama.cpp, with Index-Translate 9B as the default** ([providers](https://koharu.rs/models/providers)). Other listed local families include Hy-MT3, PLaMo 3 Translate, Sakura, Gemma 4 and Qwen. Ollama, LM Studio or one OpenAI-compatible server can be connected with a base URL. Each local model downloads from Hugging Face the first time it runs."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "content": "**Typical tasks from the documentation.**",
+        "items": [
+          "Translate one page, correct the OCR and wording, and export a layered PSD for further lettering.",
+          "Set a scope and rerun only the stages that need work across a chapter.",
+          "Paint over missed source lettering with **Remove** to inpaint that area.",
+          "Let an AI agent work on a project through the MCP server."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "content": "**From the [troubleshooting guide](https://koharu.rs/reference/troubleshooting).**",
+        "items": [
+          "Out of memory: choose a smaller model or lighter models for the other stages.",
+          "A compatible server that fails: end the base URL where `/v1` does, and turn **Vision** off for text-only models.",
+          "A first run that stalls: GitHub, PyPI, AMD and Hugging Face must be reachable.",
+          "Sharing a log without redacting file names, page text and credentials."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
@@ -238,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Self-hosted machine translation API for plain text"
           }
         ],
-        "note": "Scope differs widely; none of these was tested against Koharu."
+        "note": "Scope differs widely between these tools."
       },
       "faq": {
         "id": "faq",
@@ -255,6 +328,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Does it run without a graphics card?",
             "a": "No. The hardware page says there is no CPU-only mode."
+          },
+          {
+            "q": "Is Koharu safe to use?",
+            "a": "Weigh one point first: per the maintainer, official builds send crash and error reports with a window screenshot and offer no toggle, so do not open sensitive material in them. The source is public, and a build from source without the reporting key sends nothing, according to the maintainer."
           }
         ]
       },
@@ -274,7 +351,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub repository](https://github.com/koharu-rs/koharu)",
           "[Release 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -291,8 +371,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Koharu: Crash Screenshots Have No Off Switch, Dev Says",
-      "description": "Koharu translates manga with local AI on your GPU, but its maintainer says official builds send crash reports with window screenshots, with no toggle.",
+      "headline": "Koharu Review: Translate and Letter Manga on Your Own GPU",
+      "description": "Koharu review: free open-source manga translator that runs OCR, cleanup, translation and lettering on your own GPU. Setup, hardware, models, privacy.",
       "url": "https://www.promptquorum.com/power-local-llm/koharu-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -312,7 +392,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Local manga translation software"
         }
       ],
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.promptquorum.com/power-local-llm/koharu-review"
@@ -350,11 +452,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu: Absturz-Screenshots ohne Schalter, so Entwickler",
-    "seoTitle": "Koharu: Absturz-Screenshots ohne Schalter, so Entwickler",
-    "intro": "Koharu ist ein quelloffener Manga-Übersetzer für den Desktop, der Comictext mit Modellen auf der eigenen GPU erkennt, liest, entfernt und neu setzt. Diese Rezension stützt sich auf die offizielle Seite, die Hardware- und Anbieterseiten, die Datenschutzseite, das GitHub-Repository, den Quellcode und den Issue-Tracker, gelesen am 25. Dezember 2026; PromptQuorum hat die App weder installiert noch getestet.",
-    "metaDescription": "Koharu übersetzt Manga mit lokaler KI auf der GPU, doch laut Maintainer senden offizielle Builds Absturzberichte mit Fenster-Screenshot ohne Schalter.",
-    "twitterDescription": "Koharu übersetzt Manga mit lokaler KI auf der GPU, doch laut Maintainer senden offizielle Builds Absturzberichte mit Fenster-Screenshot ohne Schalter.",
+    "title": "Koharu Review: Manga auf der eigenen GPU übersetzen",
+    "seoTitle": "Koharu Review: Manga auf der eigenen GPU übersetzen",
+    "intro": "Koharu ist ein quelloffener Manga-Übersetzer für den Desktop, der Comictext mit Modellen auf der eigenen GPU erkennt, liest, entfernt und neu setzt. Diese Rezension stützt sich auf offizielle Seite und Dokumentation, Datenschutzseite, GitHub-Repository, Quellcode und Issue-Tracker.",
+    "metaDescription": "Koharu Review: freier Open-Source-Manga-Übersetzer mit OCR, Bereinigung, Übersetzung und Lettering auf der eigenen GPU. Einrichtung, Hardware, Datenschutz.",
+    "twitterDescription": "Eine kostenlose App liest, säubert, übersetzt und lettert Mangaseiten mit lokaler KI auf Ihrer GPU, mit PSD-Export mit Ebenen.",
     "audience": "Manga-Leser und Übersetzer mit unterstützter GPU, die lokal übersetzen wollen und wissen müssen, was die offiziellen Builds zurückmelden.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -375,11 +477,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharu übersetzt Mangaseiten mit lokalen KI-Modellen auf der eigenen GPU.** **Laut Maintainer senden offizielle Builds außerdem Fehlerberichte mit Screenshot des Fensters, ohne Möglichkeit zum Abschalten.**",
+    "leadAnswerBlock": "**Koharu übersetzt und lettert Mangaseiten mit lokalen KI-Modellen auf der eigenen GPU: Die App findet die Sprechblasen, liest den Text, entfernt ihn und setzt die Übersetzung ein, mit PSD-Export mit Ebenen.** Sie ist kostenlos und quelloffen. Laut Maintainer senden offizielle Builds außerdem Fehlerberichte mit Screenshot des Fensters, ohne Möglichkeit zum Abschalten.",
     "quickAnswerTop": {
       "de": {
-        "question": "Bleibt bei Koharu alles auf meinem Rechner?",
-        "answer": "Bei offiziellen Builds nicht. Die Übersetzung kann lokal laufen, doch laut Maintainer werden Absturz- und Fehlerberichte samt Fenster-Screenshot automatisch gesendet.",
+        "question": "Kann Koharu Manga mit einem lokalen Modell übersetzen?",
+        "answer": "Ja. Standardmäßig nutzt die App ein lokales Index-Translate-9B-Modell über llama.cpp; auch Texterkennung, OCR und Bereinigung laufen auf Ihrem Rechner. Laut Maintainer senden offizielle Builds allerdings Absturz- und Fehlerberichte mit Screenshot des Fensters.",
         "bullets": [
           "Laut Maintainer wird es weder Einwilligungsabfrage noch Schalter geben.",
           "Ein selbst gebauter Build ohne Berichtsschlüssel sendet laut Maintainer nichts.",
@@ -404,6 +506,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Bezugsquelle",
         "anchor": "get-it"
+      },
+      {
+        "label": "Koharu einrichten",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -450,15 +572,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 0.128.0 erschien am 23. Dezember 2026, der Code wurde am 25. Dezember 2026 geändert; kein Warnhinweis nötig.",
-          "Lizenz: MIT oder Apache-2.0 laut Repository.",
+          "Der wichtigste Grund für einen Versuch: Eine App übernimmt Erkennung, OCR, Bereinigung, Übersetzung und Lettering auf der eigenen GPU und exportiert PSD mit Ebenen, CBZ oder PDF.",
+          "Pflege: Version 0.128.0 erschien am 23. Dezember 2026, der Code wurde am 31. Dezember 2026 geändert; keine Warnung vor einem verwaisten Projekt.",
+          "Lizenz: MIT oder Apache-2.0, laut Repository.",
           "Plattformen: Windows x64, macOS 26 oder neuer auf Apple Silicon sowie Linux auf x86-64 oder ARM64.",
-          "Berichte: Laut Maintainer senden offizielle Builds Absturzberichte mit Screenshots ohne Widerspruchsmöglichkeit."
+          "Modelle: standardmäßig lokal Index-Translate 9B; Ollama, LM Studio und gehostete Anbieter optional."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage sind die offiziellen Seiten, das Repository und ein Maintainer-Kommentar vom 9. Dezember 2026, geprüft am 25. Dezember 2026. PromptQuorum hat Koharu nicht ausgeführt und den Netzwerkverkehr nicht untersucht."
+            "text": "Diese Rezension beruht auf den unten genannten Quellen, gelesen am 1. Januar 2027, und einem Kommentar des Maintainers vom 9. Dezember 2026. PromptQuorum hat Koharu nicht selbst getestet."
           }
         ]
       },
@@ -523,6 +646,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Das Linux-AppImage benötigt GTK 4. Auf jeder Plattform ist eine unterstützte GPU nötig."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Koharu einrichten",
+        "content": "**Vom Download bis zur ersten exportierten Seite in sechs Schritten** ([Installation](https://koharu.rs/installation), [Schnellstart](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "Über [GitHub Releases](https://github.com/koharu-rs/koharu/releases/latest) installieren, oder unter Windows mit `winget install --id mayocream.koharu` und unter macOS mit `brew install --cask koharu`.",
+          "GPU und Treiber mit der [Hardware-Seite](https://koharu.rs/hardware) abgleichen.",
+          "Ein Projekt anlegen und Seiten über **File → Import Pages** importieren.",
+          "In der Verarbeitungsauswahl Modell und Zielsprache wählen.",
+          "Alle vier Stufen ausgewählt lassen und **Run** klicken; beim ersten Lauf werden Laufzeiten und Modelle geladen.",
+          "Text prüfen, Schriften anpassen und über **File → Export Project** exportieren."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "content": "**Koharu braucht eine unterstützte GPU; einen reinen CPU-Modus gibt es nicht** ([Hardware](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA: Turing-Klasse oder neuer mit Treiber der R580-Reihe oder neuer.",
+          "AMD: ROCm 10.2 unter x86-64 Windows und Linux, abhängig von Karte und Treiber.",
+          "Macs mit Apple Silicon nutzen Metal; macOS 26 oder neuer.",
+          "Vulkan funktioniert ebenfalls; Erkennung, OCR und LaMa laufen dann langsamer auf dem Prozessor.",
+          "Modelle bleiben geladen, der Speicherbedarf summiert sich; passt ein Modell nicht, nennt die Fehlermeldung den freien Speicher."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "Unterstützung lokaler Modelle",
+        "content": "**Die lokale Übersetzung läuft in der App über llama.cpp, Standard ist Index-Translate 9B** ([Anbieter](https://koharu.rs/models/providers)). Weitere lokale Familien sind unter anderem Hy-MT3, PLaMo 3 Translate, Sakura, Gemma 4 und Qwen. Ollama, LM Studio oder ein OpenAI-kompatibler Server lassen sich über eine Basis-URL anbinden. Jedes lokale Modell wird beim ersten Start von Hugging Face geladen."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "content": "**Typische Aufgaben aus der Dokumentation.**",
+        "items": [
+          "Eine Seite übersetzen, OCR und Wortlaut korrigieren und als PSD mit Ebenen zum Weiterlettern exportieren.",
+          "Einen Bereich festlegen und im ganzen Kapitel nur die nötigen Stufen neu ausführen.",
+          "Übersehene Originalschrift mit **Remove** übermalen, um die Stelle zu retuschieren.",
+          "Einen KI-Agenten über den MCP-Server am Projekt arbeiten lassen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "content": "**Aus der [Anleitung zur Fehlersuche](https://koharu.rs/reference/troubleshooting).**",
+        "items": [
+          "Zu wenig Speicher: ein kleineres Modell oder leichtere Modelle für die anderen Stufen wählen.",
+          "Ein kompatibler Server scheitert: Die Basis-URL muss bei `/v1` enden, und **Vision** bei reinen Textmodellen ausschalten.",
+          "Der erste Lauf hängt: GitHub, PyPI, AMD und Hugging Face müssen erreichbar sein.",
+          "Ein Log teilen, ohne Dateinamen, Seitentext und Zugangsdaten zu schwärzen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
@@ -570,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Selbst gehostete Übersetzungs-API für reinen Text"
           }
         ],
-        "note": "Der Umfang unterscheidet sich stark; keine dieser Apps wurde gegen Koharu getestet."
+        "note": "Der Funktionsumfang dieser Werkzeuge unterscheidet sich stark."
       },
       "faq": {
         "id": "faq",
@@ -587,6 +762,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Läuft sie ohne Grafikkarte?",
             "a": "Nein. Laut Hardware-Seite gibt es keinen reinen CPU-Modus."
+          },
+          {
+            "q": "Ist Koharu sicher?",
+            "a": "Wägen Sie zuerst einen Punkt ab: Laut Maintainer senden offizielle Builds Absturz- und Fehlerberichte mit Fenster-Screenshot ohne Schalter; öffnen Sie darin kein vertrauliches Material. Der Quellcode ist öffentlich, und ein selbst gebautes Programm ohne den Meldeschlüssel sendet laut Maintainer nichts."
           }
         ]
       },
@@ -606,7 +785,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub-Repository](https://github.com/koharu-rs/koharu)",
           "[Release 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -628,11 +810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu : captures sans désactivation, selon son auteur",
-    "seoTitle": "Koharu : captures sans désactivation, selon son auteur",
-    "intro": "Koharu est un traducteur de mangas de bureau open source qui détecte, lit, efface et relettre le texte avec des modèles exécutés sur votre GPU. Cette fiche s’appuie sur le site officiel, les pages matériel et fournisseurs, la page de confidentialité, le dépôt GitHub, le code source et le suivi des tickets, consultés le 25 décembre 2026 ; PromptQuorum ne l’a ni installé ni testé.",
-    "metaDescription": "Koharu traduit les mangas avec une IA locale sur GPU, mais son mainteneur indique que les versions officielles envoient des captures lors des erreurs.",
-    "twitterDescription": "Koharu traduit les mangas avec une IA locale sur GPU, mais son mainteneur indique que les versions officielles envoient des captures lors des erreurs.",
+    "title": "Koharu : avis, traduire des mangas sur votre propre GPU",
+    "seoTitle": "Koharu : avis, traduire des mangas sur votre propre GPU",
+    "intro": "Koharu est un traducteur de mangas open source pour ordinateur qui détecte, lit, efface et relettre le texte avec des modèles sur votre GPU. Cet avis repose sur le site et la documentation officiels, la page de confidentialité, le dépôt GitHub, le code source et le suivi des tickets.",
+    "metaDescription": "Avis Koharu : traducteur de mangas libre qui assure OCR, nettoyage, traduction et lettrage sur votre GPU. Installation, matériel, modèles et vie privée.",
+    "twitterDescription": "Une application gratuite lit, nettoie, traduit et lettre les planches avec une IA locale sur votre GPU, avec export PSD à calques.",
     "audience": "Lecteurs et traducteurs de mangas équipés d’un GPU compatible qui veulent traduire en local et savoir ce que les versions officielles remontent.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",
@@ -653,11 +835,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharu traduit des pages de manga avec des modèles d’IA locaux sur votre GPU.** **Son mainteneur indique que les versions officielles envoient aussi des rapports d’erreur avec une capture de la fenêtre, sans moyen de le désactiver.**",
+    "leadAnswerBlock": "**Koharu traduit et lettre des planches de manga avec des modèles d’IA locaux sur votre GPU : il repère les bulles, lit le texte, l’efface et inscrit la traduction, avec export PSD à calques.** Il est gratuit et open source. Selon le mainteneur, les versions officielles envoient aussi des rapports d’erreur avec une capture de la fenêtre, sans option pour l’arrêter.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Tout reste-t-il sur mon ordinateur avec Koharu ?",
-        "answer": "Pas avec les versions officielles. La traduction peut être locale, mais selon le mainteneur les rapports de plantage et d’erreur, avec capture de fenêtre, partent automatiquement.",
+        "question": "Koharu peut-il traduire des mangas avec un modèle local ?",
+        "answer": "Oui. Par défaut, il utilise un modèle local Index-Translate 9B via llama.cpp, et la détection, l’OCR et le nettoyage tournent aussi sur votre machine. Selon le mainteneur, les versions officielles envoient toutefois des rapports de plantage avec capture de la fenêtre.",
         "bullets": [
           "Selon le mainteneur, il n’y aura ni demande de consentement ni interrupteur.",
           "Une version compilée sans la clé de rapport n’envoie rien, d’après le mainteneur.",
@@ -682,6 +864,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Où l’obtenir",
         "anchor": "get-it"
+      },
+      {
+        "label": "Installer Koharu",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -728,15 +930,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Suivi : version 0.128.0 publiée le 23 décembre 2026, code modifié le 25 décembre 2026, aucun avertissement requis.",
-          "Licence : MIT ou Apache-2.0 selon le dépôt.",
-          "Plateformes : Windows x64, macOS 26 ou plus sur Apple silicon, Linux x86-64 ou ARM64.",
-          "Rapports : selon le mainteneur, les versions officielles envoient des plantages avec captures, sans refus possible."
+          "La principale raison de l’essayer : une seule application assure détection, OCR, nettoyage, traduction et lettrage sur votre GPU, et exporte en PSD à calques, CBZ ou PDF.",
+          "Suivi : la version 0.128.0 est sortie le 23 décembre 2026 et le code a changé le 31 décembre 2026 ; pas d’avertissement de projet délaissé.",
+          "Licence : MIT ou Apache-2.0, selon le dépôt.",
+          "Plateformes : Windows x64, macOS 26 ou plus récent sur Apple silicon, et Linux en x86-64 ou ARM64.",
+          "Modèles : Index-Translate 9B en local par défaut ; Ollama, LM Studio et services hébergés en option."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Fondé sur les pages officielles, le dépôt et un commentaire du mainteneur daté du 9 décembre 2026, vérifiés le 25 décembre 2026. PromptQuorum n’a pas exécuté Koharu ni analysé son trafic réseau."
+            "text": "Cet avis repose sur les sources listées ci-dessous, consultées le 1er janvier 2027, et sur un commentaire du mainteneur du 9 décembre 2026. PromptQuorum n’a pas testé Koharu en pratique."
           }
         ]
       },
@@ -801,6 +1004,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "L’AppImage Linux nécessite GTK 4. Un GPU compatible est requis partout."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Installer Koharu",
+        "content": "**Du téléchargement à la première planche exportée en six étapes** ([installation](https://koharu.rs/installation), [démarrage](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "Installez depuis les [versions GitHub](https://github.com/koharu-rs/koharu/releases/latest), ou avec `winget install --id mayocream.koharu` sous Windows et `brew install --cask koharu` sous macOS.",
+          "Comparez votre GPU et son pilote à la [page matériel](https://koharu.rs/hardware).",
+          "Créez un projet puis importez les pages via **File → Import Pages**.",
+          "Choisissez un modèle et une langue cible dans le sélecteur de traitement.",
+          "Laissez les quatre étapes cochées et cliquez sur **Run** ; le premier lancement télécharge moteurs et modèles.",
+          "Relisez le texte, ajustez les polices et exportez via **File → Export Project**."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "content": "**Koharu exige un GPU pris en charge ; il n’y a pas de mode processeur seul** ([matériel](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA : génération Turing ou plus récente avec un pilote série R580 ou plus récent.",
+          "AMD : ROCm 10.2 sous Windows et Linux x86-64, selon la carte et le pilote.",
+          "Les Mac Apple silicon utilisent Metal ; macOS 26 ou plus récent.",
+          "Vulkan fonctionne aussi ; détection, OCR et LaMa tournent alors sur le processeur, plus lentement.",
+          "Les modèles restent chargés, la mémoire s’additionne ; un modèle trop gros échoue en indiquant la mémoire libre."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "Prise en charge des modèles locaux",
+        "content": "**La traduction locale tourne dans l’application via llama.cpp, avec Index-Translate 9B par défaut** ([fournisseurs](https://koharu.rs/models/providers)). Parmi les autres familles locales figurent Hy-MT3, PLaMo 3 Translate, Sakura, Gemma 4 et Qwen. Ollama, LM Studio ou un serveur compatible OpenAI se connectent par une URL de base. Chaque modèle local est téléchargé depuis Hugging Face au premier lancement."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "content": "**Tâches courantes d’après la documentation.**",
+        "items": [
+          "Traduire une planche, corriger l’OCR et le texte, puis exporter un PSD à calques pour poursuivre le lettrage.",
+          "Définir une portée et relancer uniquement les étapes nécessaires sur un chapitre.",
+          "Peindre un lettrage oublié avec **Remove** pour reconstituer la zone.",
+          "Laisser un agent IA travailler sur un projet via le serveur MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "content": "**D’après le [guide de dépannage](https://koharu.rs/reference/troubleshooting).**",
+        "items": [
+          "Mémoire insuffisante : choisissez un modèle plus petit ou des modèles plus légers pour les autres étapes.",
+          "Serveur compatible en échec : l’URL de base doit s’arrêter à `/v1`, et **Vision** doit être désactivé pour un modèle texte.",
+          "Premier lancement bloqué : GitHub, PyPI, AMD et Hugging Face doivent être accessibles.",
+          "Partager un journal sans masquer noms de fichiers, texte des planches et identifiants."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
@@ -848,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "API de traduction auto-hébergée pour du texte brut"
           }
         ],
-        "note": "Les périmètres diffèrent beaucoup ; aucune n’a été testée face à Koharu."
+        "note": "La portée de ces outils diffère beaucoup."
       },
       "faq": {
         "id": "faq",
@@ -865,6 +1120,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Fonctionne-t-il sans carte graphique ?",
             "a": "Non. La page matériel indique qu’il n’existe pas de mode processeur seul."
+          },
+          {
+            "q": "Koharu est-il sûr ?",
+            "a": "Pesez d’abord un point : selon le mainteneur, les versions officielles envoient des rapports de plantage avec capture de la fenêtre, sans réglage pour l’arrêter ; n’y ouvrez rien de confidentiel. Le code est public, et une compilation sans la clé de rapport n’envoie rien, selon le mainteneur."
           }
         ]
       },
@@ -884,7 +1143,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Dépôt GitHub](https://github.com/koharu-rs/koharu)",
           "[Version 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -906,11 +1168,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu: capturas de error sin apagado, según su autor",
-    "seoTitle": "Koharu: capturas de error sin apagado, según su autor",
-    "intro": "Koharu es un traductor de manga de escritorio y código abierto que detecta, lee, borra y vuelve a rotular el texto con modelos en tu propia GPU. Esta reseña se basa en el sitio oficial, las páginas de hardware y proveedores, la página de privacidad, el repositorio de GitHub, el código fuente y las incidencias, leídos el 25 de diciembre de 2026; PromptQuorum no lo ha instalado ni probado.",
-    "metaDescription": "Koharu traduce manga con IA local en tu GPU, pero su mantenedor indica que las versiones oficiales envían informes de error con captura de ventana.",
-    "twitterDescription": "Koharu traduce manga con IA local en tu GPU, pero su mantenedor indica que las versiones oficiales envían informes de error con captura de ventana.",
+    "title": "Análisis de Koharu: traduce manga en tu propia GPU",
+    "seoTitle": "Análisis de Koharu: traduce manga en tu propia GPU",
+    "intro": "Koharu es un traductor de manga de escritorio y de código abierto que detecta, lee, borra y vuelve a rotular el texto con modelos en tu GPU. Este análisis se basa en la web y la documentación oficiales, la página de privacidad, el repositorio de GitHub, el código fuente y las incidencias.",
+    "metaDescription": "Análisis de Koharu: traductor de manga gratuito y de código abierto con OCR, limpieza, traducción y rotulación en tu GPU. Instalación y privacidad.",
+    "twitterDescription": "Una app gratuita lee, limpia, traduce y rotula páginas de manga con IA local en tu GPU, con exportación PSD por capas.",
     "audience": "Lectores y traductores de manga con GPU compatible que quieren traducir en local y saber qué envían las versiones oficiales.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Beginner",
@@ -931,11 +1193,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharu traduce páginas de manga con modelos de IA locales en tu GPU.** **Su mantenedor indica que las versiones oficiales además envían informes de error con una captura de la ventana, sin forma de desactivarlo.**",
+    "leadAnswerBlock": "**Koharu traduce y rotula páginas de manga con modelos de IA locales en tu GPU: localiza los bocadillos, lee el texto, lo borra y escribe la traducción, con exportación PSD por capas.** Es gratuito y de código abierto. Según el mantenedor, las versiones oficiales también envían informes de errores con una captura de la ventana, sin opción para desactivarlo.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Se queda todo en mi ordenador con Koharu?",
-        "answer": "No en las versiones oficiales. La traducción puede ser local, pero según el mantenedor los informes de fallos y errores, con captura de ventana, se envían automáticamente.",
+        "question": "¿Puede Koharu traducir manga con un modelo local?",
+        "answer": "Sí. Por defecto usa un modelo local Index-Translate 9B mediante llama.cpp, y la detección, el OCR y la limpieza también se ejecutan en tu equipo. Según el mantenedor, las versiones oficiales sí envían informes de fallos con captura de la ventana.",
         "bullets": [
           "Según el mantenedor, no habrá aviso de consentimiento ni interruptor.",
           "Una compilación sin la clave de informes no envía nada, según el mantenedor.",
@@ -960,6 +1222,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Cómo obtenerlo",
         "anchor": "get-it"
+      },
+      {
+        "label": "Instalar Koharu",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Soporte para modelos locales",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores frecuentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1006,15 +1288,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 0.128.0 se publicó el 23 de diciembre de 2026 y el código cambió el 25 de diciembre de 2026, sin aviso de proyecto parado.",
-          "Licencia: MIT o Apache-2.0 según el repositorio.",
-          "Plataformas: Windows x64, macOS 26 o posterior en Apple silicon y Linux x86-64 o ARM64.",
-          "Informes: según el mantenedor, las versiones oficiales envían fallos con capturas y no permiten rechazarlo."
+          "La razón principal para probarlo: una sola app cubre detección, OCR, limpieza, traducción y rotulación en tu GPU, y exporta PSD por capas, CBZ o PDF.",
+          "Mantenimiento: la versión 0.128.0 salió el 23 de diciembre de 2026 y el código cambió el 31 de diciembre de 2026, así que no se aplica aviso de proyecto parado.",
+          "Licencia: MIT o Apache-2.0, según el repositorio.",
+          "Plataformas: Windows x64, macOS 26 o posterior en Apple silicon y Linux en x86-64 o ARM64.",
+          "Modelos: Index-Translate 9B local por defecto; Ollama, LM Studio y proveedores alojados son opcionales."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Basado en las páginas oficiales, el repositorio y un comentario del mantenedor del 9 de diciembre de 2026, revisados el 25 de diciembre de 2026. PromptQuorum no ha ejecutado Koharu ni inspeccionado su tráfico de red."
+            "text": "Este análisis se basa en las fuentes citadas abajo, consultadas el 1 de enero de 2027, y en un comentario del mantenedor del 9 de diciembre de 2026. PromptQuorum no ha probado Koharu en la práctica."
           }
         ]
       },
@@ -1079,6 +1362,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "El AppImage de Linux necesita GTK 4. En todas las plataformas hace falta una GPU compatible."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Instalar Koharu",
+        "content": "**De la descarga a la primera página exportada en seis pasos** ([instalación](https://koharu.rs/installation), [inicio rápido](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "Instala desde las [versiones de GitHub](https://github.com/koharu-rs/koharu/releases/latest), o con `winget install --id mayocream.koharu` en Windows y `brew install --cask koharu` en macOS.",
+          "Compara tu GPU y controlador con la [página de hardware](https://koharu.rs/hardware).",
+          "Crea un proyecto e importa páginas con **File → Import Pages**.",
+          "Elige un modelo y un idioma de destino en el selector de procesamiento.",
+          "Deja marcadas las cuatro etapas y pulsa **Run**; la primera ejecución descarga motores y modelos.",
+          "Revisa el texto, ajusta las fuentes y exporta con **File → Export Project**."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": "**Koharu necesita una GPU compatible; no hay modo solo CPU** ([hardware](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA: clase Turing o posterior con controlador de la serie R580 o posterior.",
+          "AMD: ROCm 10.2 en Windows y Linux x86-64, según la tarjeta y el controlador.",
+          "Los Mac con Apple silicon usan Metal; macOS 26 o posterior.",
+          "Vulkan también funciona; detección, OCR y LaMa se ejecutan entonces en el procesador, más despacio.",
+          "Los modelos permanecen cargados, así que la memoria se acumula; si uno no cabe, el error indica la memoria libre."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "Soporte para modelos locales",
+        "content": "**La traducción local se ejecuta dentro de la app con llama.cpp, con Index-Translate 9B por defecto** ([proveedores](https://koharu.rs/models/providers)). Entre otras familias locales figuran Hy-MT3, PLaMo 3 Translate, Sakura, Gemma 4 y Qwen. Ollama, LM Studio o un servidor compatible con OpenAI se conectan con una URL base. Cada modelo local se descarga de Hugging Face la primera vez."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "content": "**Tareas habituales según la documentación.**",
+        "items": [
+          "Traducir una página, corregir OCR y texto y exportar un PSD por capas para seguir rotulando.",
+          "Definir un alcance y repetir solo las etapas necesarias en un capítulo.",
+          "Pintar rotulación olvidada con **Remove** para reconstruir la zona.",
+          "Dejar que un agente de IA trabaje en un proyecto mediante el servidor MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores frecuentes",
+        "content": "**De la [guía de solución de problemas](https://koharu.rs/reference/troubleshooting).**",
+        "items": [
+          "Falta de memoria: elige un modelo menor o modelos más ligeros en las otras etapas.",
+          "Servidor compatible que falla: la URL base debe terminar en `/v1`, y desactiva **Vision** en modelos solo de texto.",
+          "Primera ejecución atascada: GitHub, PyPI, AMD y Hugging Face deben ser accesibles.",
+          "Compartir un registro sin ocultar nombres de archivo, texto de las páginas y credenciales."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
@@ -1126,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia clave": "API de traducción autoalojada para texto plano"
           }
         ],
-        "note": "El alcance difiere mucho; ninguna se probó frente a Koharu."
+        "note": "El alcance de estas herramientas difiere mucho."
       },
       "faq": {
         "id": "faq",
@@ -1143,6 +1478,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Funciona sin tarjeta gráfica?",
             "a": "No. La página de hardware dice que no hay modo solo CPU."
+          },
+          {
+            "q": "¿Es seguro usar Koharu?",
+            "a": "Valora primero un punto: según el mantenedor, las versiones oficiales envían informes de fallos con captura de la ventana y sin ajuste para desactivarlo, así que no abras material sensible en ellas. El código es público y una compilación propia sin la clave de envío no manda nada, según el mantenedor."
           }
         ]
       },
@@ -1162,7 +1501,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Repositorio de GitHub](https://github.com/koharu-rs/koharu)",
           "[Versión 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -1184,11 +1526,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu envia capturas em erros sem opção, diz o autor",
-    "seoTitle": "Koharu envia capturas em erros sem opção, diz o autor",
-    "intro": "O Koharu é um tradutor de mangá para desktop e de código aberto que detecta, lê, apaga e reescreve o texto com modelos na sua própria GPU. Esta análise se baseia no site oficial, nas páginas de hardware e provedores, na página de privacidade, no repositório do GitHub, no código-fonte e nos chamados, lidos em 25 de dezembro de 2026; a PromptQuorum não o instalou nem testou.",
-    "metaDescription": "O Koharu traduz mangá com IA local na GPU, mas o mantenedor diz que as versões oficiais enviam relatórios de erro com captura da janela, sem opção.",
-    "twitterDescription": "O Koharu traduz mangá com IA local na GPU, mas o mantenedor diz que as versões oficiais enviam relatórios de erro com captura da janela, sem opção.",
+    "title": "Avaliação do Koharu: traduza mangá na sua própria GPU",
+    "seoTitle": "Avaliação do Koharu: traduza mangá na sua própria GPU",
+    "intro": "O Koharu é um tradutor de mangá de desktop e de código aberto que detecta, lê, apaga e reescreve o texto com modelos na sua GPU. Esta análise se baseia no site e na documentação oficiais, na página de privacidade, no repositório do GitHub, no código-fonte e nas issues.",
+    "metaDescription": "Avaliação do Koharu: tradutor de mangá gratuito e de código aberto com OCR, limpeza, tradução e letreiramento na sua GPU. Instalação e privacidade.",
+    "twitterDescription": "Um app gratuito lê, limpa, traduz e letreira páginas de mangá com IA local na sua GPU, com exportação em PSD com camadas.",
     "audience": "Leitores e tradutores de mangá com GPU compatível que querem traduzir localmente e saber o que as versões oficiais enviam.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Beginner",
@@ -1209,11 +1551,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**O Koharu traduz páginas de mangá com modelos de IA locais na sua GPU.** **O mantenedor diz que as versões oficiais também enviam relatórios de erro com uma captura da janela, sem como desligar.**",
+    "leadAnswerBlock": "**O Koharu traduz e letreira páginas de mangá com modelos de IA locais na sua GPU: encontra os balões, lê o texto, apaga e escreve a tradução, com exportação em PSD com camadas.** É gratuito e de código aberto. Segundo o mantenedor, as versões oficiais também enviam relatórios de erro com captura da janela, sem opção para desligar.",
     "quickAnswerTop": {
       "pt": {
-        "question": "Com o Koharu, tudo fica no meu computador?",
-        "answer": "Não nas versões oficiais. A tradução pode ser local, mas segundo o mantenedor os relatórios de falha e erro, com captura da janela, são enviados automaticamente.",
+        "question": "O Koharu traduz mangá com um modelo local?",
+        "answer": "Sim. Por padrão ele usa um modelo local Index-Translate 9B via llama.cpp, e detecção, OCR e limpeza também rodam na sua máquina. Segundo o mantenedor, as versões oficiais enviam, porém, relatórios de falha com captura da janela.",
         "bullets": [
           "Segundo o mantenedor, não haverá pedido de consentimento nem chave para desligar.",
           "Uma compilação sem a chave de relatórios não envia nada, diz o mantenedor.",
@@ -1238,6 +1580,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Como obter",
         "anchor": "get-it"
+      },
+      {
+        "label": "Instalar o Koharu",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1284,15 +1646,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 0.128.0 saiu em 23 de dezembro de 2026 e o código mudou em 25 de dezembro de 2026, sem aviso de projeto parado.",
+          "O principal motivo para testar: um único app faz detecção, OCR, limpeza, tradução e letreiramento na sua GPU e exporta PSD com camadas, CBZ ou PDF.",
+          "Manutenção: a versão 0.128.0 saiu em 23 de dezembro de 2026 e o código mudou em 31 de dezembro de 2026, então não há alerta de projeto abandonado.",
           "Licença: MIT ou Apache-2.0, segundo o repositório.",
-          "Plataformas: Windows x64, macOS 26 ou superior em Apple silicon e Linux x86-64 ou ARM64.",
-          "Relatórios: segundo o mantenedor, as versões oficiais enviam falhas com capturas e não permitem recusar."
+          "Plataformas: Windows x64, macOS 26 ou posterior em Apple silicon e Linux em x86-64 ou ARM64.",
+          "Modelos: Index-Translate 9B local por padrão; Ollama, LM Studio e provedores hospedados são opcionais."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Baseado nas páginas oficiais, no repositório e em um comentário do mantenedor de 9 de dezembro de 2026, conferidos em 25 de dezembro de 2026. A PromptQuorum não executou o Koharu nem inspecionou o tráfego de rede."
+            "text": "Esta análise se baseia nas fontes listadas abaixo, lidas em 1º de janeiro de 2027, e em um comentário do mantenedor de 9 de dezembro de 2026. A PromptQuorum não testou o Koharu na prática."
           }
         ]
       },
@@ -1357,6 +1720,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "O AppImage do Linux precisa do GTK 4. Em todas as plataformas é necessária uma GPU compatível."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Instalar o Koharu",
+        "content": "**Do download à primeira página exportada em seis passos** ([instalação](https://koharu.rs/installation), [início rápido](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "Instale pelas [versões do GitHub](https://github.com/koharu-rs/koharu/releases/latest), ou com `winget install --id mayocream.koharu` no Windows e `brew install --cask koharu` no macOS.",
+          "Compare sua GPU e o driver com a [página de hardware](https://koharu.rs/hardware).",
+          "Crie um projeto e importe páginas em **File → Import Pages**.",
+          "Escolha um modelo e um idioma de destino no seletor de processamento.",
+          "Deixe as quatro etapas marcadas e clique em **Run**; a primeira execução baixa os motores e modelos.",
+          "Revise o texto, ajuste as fontes e exporte em **File → Export Project**."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "content": "**O Koharu precisa de uma GPU compatível; não há modo só CPU** ([hardware](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA: classe Turing ou mais nova com driver da série R580 ou posterior.",
+          "AMD: ROCm 10.2 no Windows e Linux x86-64, conforme a placa e o driver.",
+          "Macs com Apple silicon usam Metal; macOS 26 ou posterior.",
+          "Vulkan também funciona; detecção, OCR e LaMa rodam então no processador, mais devagar.",
+          "Os modelos ficam carregados, então a memória se acumula; se um não couber, o erro informa a memória livre."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "Suporte a modelos locais",
+        "content": "**A tradução local roda dentro do app via llama.cpp, com Index-Translate 9B como padrão** ([provedores](https://koharu.rs/models/providers)). Entre outras famílias locais estão Hy-MT3, PLaMo 3 Translate, Sakura, Gemma 4 e Qwen. Ollama, LM Studio ou um servidor compatível com OpenAI se conectam por uma URL base. Cada modelo local é baixado do Hugging Face na primeira vez."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "content": "**Tarefas comuns segundo a documentação.**",
+        "items": [
+          "Traduzir uma página, corrigir OCR e texto e exportar um PSD com camadas para continuar o letreiramento.",
+          "Definir um escopo e repetir só as etapas necessárias em um capítulo.",
+          "Pintar letras esquecidas com **Remove** para reconstruir a área.",
+          "Deixar um agente de IA trabalhar em um projeto pelo servidor MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "content": "**Do [guia de solução de problemas](https://koharu.rs/reference/troubleshooting).**",
+        "items": [
+          "Falta de memória: escolha um modelo menor ou modelos mais leves nas outras etapas.",
+          "Servidor compatível falhando: a URL base deve terminar em `/v1`, e desligue **Vision** em modelos só de texto.",
+          "Primeira execução travada: GitHub, PyPI, AMD e Hugging Face precisam estar acessíveis.",
+          "Compartilhar um log sem ocultar nomes de arquivo, texto das páginas e credenciais."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
@@ -1404,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "API de tradução auto-hospedada para texto puro"
           }
         ],
-        "note": "O escopo varia muito; nenhum foi testado contra o Koharu."
+        "note": "O escopo dessas ferramentas varia muito."
       },
       "faq": {
         "id": "faq",
@@ -1421,6 +1836,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Roda sem placa de vídeo?",
             "a": "Não. A página de hardware diz que não há modo só com CPU."
+          },
+          {
+            "q": "É seguro usar o Koharu?",
+            "a": "Pese primeiro um ponto: segundo o mantenedor, as versões oficiais enviam relatórios de falha com captura da janela e sem opção de desligar, então não abra material sensível nelas. O código é público, e uma compilação própria sem a chave de envio não manda nada, segundo o mantenedor."
           }
         ]
       },
@@ -1440,7 +1859,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Repositório no GitHub](https://github.com/koharu-rs/koharu)",
           "[Versão 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -1462,11 +1884,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharuは画面画像を送信、停止設定なしと開発者",
-    "seoTitle": "Koharuは画面画像を送信、停止設定なしと開発者",
-    "intro": "Koharuは、漫画の文字の検出、読み取り、消去、写植を自分のGPU上のモデルで行うオープンソースのデスクトップ翻訳ソフトです。本レビューは公式サイト、ハードウェアと提供元のページ、プライバシーページ、GitHubリポジトリ、ソースコード、Issueを2026年12月25日に閲覧した内容に基づきます。PromptQuorumは導入も動作確認もしていません。",
-    "metaDescription": "Koharuは漫画をGPU上のローカルAIで翻訳しますが、開発者によると公式版は画面の画像を含むエラー報告を自動送信し、無効にする設定はありません。",
-    "twitterDescription": "Koharuは漫画をGPU上のローカルAIで翻訳しますが、開発者によると公式版は画面の画像を含むエラー報告を自動送信し、無効にする設定はありません。",
+    "title": "Koharuレビュー：自分のGPUで漫画を翻訳",
+    "seoTitle": "Koharuレビュー：自分のGPUで漫画を翻訳",
+    "intro": "Koharuは、漫画の文字の検出、読み取り、消去、写植を自分のGPU上のモデルで行うオープンソースのデスクトップ翻訳ソフトです。本レビューは公式サイトとドキュメント、プライバシーページ、GitHubリポジトリ、ソースコード、Issueに基づきます。",
+    "metaDescription": "Koharuレビュー。OCR、文字消し、翻訳、写植を自分のGPU上で行う無料のオープンソース漫画翻訳ソフトです。導入手順、必要なハードウェア、モデル、プライバシーを解説します。",
+    "twitterDescription": "1つの無料アプリが漫画ページの読み取り、文字消し、翻訳、写植を自分のGPUのローカルAIで行い、レイヤー付きPSDで書き出せます。",
     "audience": "対応GPUを持ち、漫画をローカルで翻訳したい読者や翻訳者で、公式版が何を送信するかを知りたい人向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Beginner",
@@ -1487,11 +1909,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharuは、自分のGPU上のローカルAIモデルで漫画のページを翻訳します。** **開発者によると、公式版はウィンドウの画面画像を含むエラー報告も送信し、停止する方法はありません。**",
+    "leadAnswerBlock": "**Koharuは自分のGPU上のローカルAIモデルで漫画ページを翻訳して写植します。吹き出しを見つけ、文字を読み取り、消して訳文を入れ、レイヤー付きPSDで書き出せます。** 無料のオープンソースです。開発者によると、公式版はウィンドウの画面画像を含むエラー報告も送信し、停止する方法はありません。",
     "quickAnswerTop": {
       "ja": {
-        "question": "Koharuはすべて自分のPC内で処理しますか？",
-        "answer": "公式版ではそうではありません。翻訳はローカルで実行できますが、開発者によるとクラッシュやエラーの報告は画面画像とともに自動送信されます。",
+        "question": "Koharuはローカルモデルで漫画を翻訳できますか。",
+        "answer": "できます。既定ではllama.cpp経由のローカルモデルIndex-Translate 9Bを使い、文字検出、OCR、文字消しも自分のマシンで動きます。ただし開発者によると、公式版は画面画像を含むクラッシュ報告を送信します。",
         "bullets": [
           "開発者は、同意確認も停止スイッチも設けないとしています。",
           "報告用キーなしでソースからビルドすれば何も送らないと述べています。",
@@ -1516,6 +1938,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "入手方法",
         "anchor": "get-it"
+      },
+      {
+        "label": "Koharuの導入手順",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1562,15 +2004,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "更新状況：バージョン0.128.0は2026年12月23日公開、コードは2026年12月25日にも更新され、停滞の警告は不要です。",
+          "試す主な理由：検出、OCR、文字消し、翻訳、写植を1つのアプリが自分のGPUで行い、レイヤー付きPSD、CBZ、PDFで書き出せます。",
+          "保守状況：バージョン0.128.0は2026年12月23日公開、コードは2026年12月31日に変更されており、放置の警告は対象外です。",
           "ライセンス：リポジトリによるとMITまたはApache-2.0。",
-          "対応環境：Windows x64、Apple silicon上のmacOS 26以降、x86-64またはARM64のLinux。",
-          "報告：開発者によると、公式版は画面画像付きのクラッシュ報告を送り、拒否できません。"
+          "対応：Windows x64、Apple siliconのmacOS 26以降、x86-64またはARM64のLinux。",
+          "モデル：既定はローカルのIndex-Translate 9B。Ollama、LM Studio、ホスト型は任意です。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "公式ページ、リポジトリ、2026年12月9日付の開発者コメントに基づき、2026年12月25日に確認しました。PromptQuorumは実行も通信の調査もしていません。"
+            "text": "本レビューは下記の出典（2027年1月1日確認）と2026年12月9日の開発者コメントに基づきます。PromptQuorumはKoharuの実機検証をしていません。"
           }
         ]
       },
@@ -1635,6 +2078,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "LinuxのAppImageにはGTK 4が必要です。どのOSでも対応GPUが必要です。"
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Koharuの導入手順",
+        "content": "**ダウンロードから最初のページの書き出しまで6つの手順です**（[インストール](https://koharu.rs/installation)、[クイックスタート](https://koharu.rs/quickstart)）。",
+        "numberedItems": [
+          "[GitHubのリリース](https://github.com/koharu-rs/koharu/releases/latest)から入れるか、Windowsは `winget install --id mayocream.koharu`、macOSは `brew install --cask koharu` を使います。",
+          "GPUとドライバーを[ハードウェアのページ](https://koharu.rs/hardware)で確認します。",
+          "プロジェクトを作り、**File → Import Pages** でページを読み込みます。",
+          "処理の選択欄でモデルと翻訳先の言語を選びます。",
+          "4つの工程を選んだまま **Run** を押します。初回はランタイムとモデルをダウンロードします。",
+          "本文を確認して書体を調整し、**File → Export Project** で書き出します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "content": "**Koharuには対応GPUが必要で、CPUのみのモードはありません**（[ハードウェア](https://koharu.rs/hardware)）。",
+        "items": [
+          "NVIDIA：Turing世代以降で、R580系以降のドライバー。",
+          "AMD：x86-64のWindowsとLinuxでROCm 10.2。カードとドライバーによります。",
+          "Apple siliconのMacはMetalを使用。macOS 26以降。",
+          "Vulkanでも動きますが、検出、OCR、LaMaはCPUで動くため遅くなります。",
+          "モデルは読み込んだままになるためメモリは積み上がり、収まらない場合は空きメモリを示すエラーになります。"
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "ローカルモデル対応",
+        "content": "**ローカル翻訳はアプリ内のllama.cppで動き、既定はIndex-Translate 9Bです**（[提供元](https://koharu.rs/models/providers)）。ほかにHy-MT3、PLaMo 3 Translate、Sakura、Gemma 4、Qwenなどがあります。Ollama、LM Studio、OpenAI互換サーバーはベースURLで接続できます。各モデルは初回実行時にHugging Faceから取得します。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "content": "**ドキュメントにある代表的な使い方です。**",
+        "items": [
+          "1ページを翻訳し、OCRと訳文を直して、続きの写植用にレイヤー付きPSDで書き出す。",
+          "範囲を指定し、章全体で必要な工程だけを再実行する。",
+          "消し残した原文は **Remove** で塗って修復する。",
+          "MCPサーバー経由でAIエージェントにプロジェクトを作業させる。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "content": "**[トラブルシューティング](https://koharu.rs/reference/troubleshooting)に基づきます。**",
+        "items": [
+          "メモリ不足：小さいモデルか、他の工程に軽いモデルを選びます。",
+          "互換サーバーが失敗する：ベースURLは `/v1` までにし、テキスト専用モデルでは **Vision** をオフにします。",
+          "初回実行が止まる：GitHub、PyPI、AMD、Hugging Faceに接続できる必要があります。",
+          "ファイル名、ページの文章、認証情報を伏せずにログを共有する。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
@@ -1682,7 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "テキスト向けの自己ホスト型翻訳API"
           }
         ],
-        "note": "用途は大きく異なります。いずれもKoharuとの比較テストはしていません。"
+        "note": "これらのツールは対象範囲が大きく異なります。"
       },
       "faq": {
         "id": "faq",
@@ -1699,6 +2194,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "グラフィックボードなしで動きますか？",
             "a": "いいえ。ハードウェアページにはCPUのみのモードはないとあります。"
+          },
+          {
+            "q": "Koharuは安全ですか。",
+            "a": "まず1点を確認してください。開発者によると、公式版は画面画像を含むクラッシュ報告を送信し、停止設定はありません。機密の内容は開かないでください。ソースは公開されており、開発者によると報告用のキーなしで自分でビルドすれば何も送信されません。"
           }
         ]
       },
@@ -1718,7 +2217,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHubリポジトリ](https://github.com/koharu-rs/koharu)",
           "[リリース 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -1740,11 +2242,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu漫画翻译：维护者称出错时上传截图且无法关闭",
-    "seoTitle": "Koharu漫画翻译：维护者称出错时上传截图且无法关闭",
-    "intro": "Koharu 是一款开源桌面漫画翻译软件，用本机 GPU 上的模型完成文字检测、识别、擦除和嵌字。本评测依据官网、硬件与服务商页面、隐私页面、GitHub 仓库、源代码和问题追踪（2026年12月25日阅读）；PromptQuorum 未安装或测试该软件。",
-    "metaDescription": "Koharu 用 GPU 上的本地 AI 翻译漫画，但维护者表示官方版本会自动发送包含窗口截图的崩溃和错误报告，且不提供关闭开关，安装前请务必了解清楚。",
-    "twitterDescription": "Koharu 用 GPU 上的本地 AI 翻译漫画，但维护者表示官方版本会自动发送包含窗口截图的崩溃和错误报告，且不提供关闭开关，安装前请务必了解清楚。",
+    "title": "Koharu 评测：在自己的 GPU 上翻译漫画",
+    "seoTitle": "Koharu 评测：在自己的 GPU 上翻译漫画",
+    "intro": "Koharu 是一款开源桌面漫画翻译软件，用你 GPU 上的模型检测、读取、擦除并重新嵌入漫画文字。本评测依据官方网站与文档、隐私页面、GitHub 仓库、源代码和问题追踪。",
+    "metaDescription": "Koharu 评测：一款免费开源的漫画翻译软件，在你自己的 GPU 上完成文字识别、去字、翻译和嵌字。本文介绍安装步骤、硬件要求、本地模型、常见错误以及隐私与错误报告。",
+    "twitterDescription": "一款免费应用用你 GPU 上的本地 AI 完成漫画页面的识别、去字、翻译和嵌字，并可导出分层 PSD。",
     "audience": "拥有受支持显卡、想在本机翻译漫画，并需要了解官方版本会回传哪些信息的读者和译者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Beginner",
@@ -1765,11 +2267,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharu 用本机 GPU 上的本地 AI 模型翻译漫画页面。** **维护者表示，官方版本还会发送包含窗口截图的错误报告，且无法关闭。**",
+    "leadAnswerBlock": "**Koharu 用你自己 GPU 上的本地 AI 模型翻译漫画并嵌字：找出对话框、读取文字、去除原文并写入译文，还能导出分层 PSD。** 它免费且开源。据维护者称，官方版本还会发送包含窗口截图的错误报告，且没有关闭开关。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Koharu 会把所有内容留在我的电脑上吗？",
-        "answer": "官方版本不会。翻译可以在本机完成，但维护者称崩溃和错误报告（含窗口截图）会自动发送。",
+        "question": "Koharu 能用本地模型翻译漫画吗？",
+        "answer": "可以。默认通过 llama.cpp 使用本地 Index-Translate 9B 模型，文字检测、OCR 和去字也在你的机器上运行。不过维护者称官方版本会发送带窗口截图的崩溃与错误报告。",
         "bullets": [
           "维护者表示不会提供同意提示或开关。",
           "维护者称用源码编译且不带上报密钥则不发送任何内容。",
@@ -1794,6 +2296,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "获取方式",
         "anchor": "get-it"
+      },
+      {
+        "label": "安装 Koharu",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -1840,15 +2362,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：0.128.0 版发布于2026年12月23日，代码在2026年12月25日仍有改动，无需停更提示。",
-          "许可证：仓库标明 MIT 或 Apache-2.0。",
+          "值得一试的主要理由：一个应用在你的 GPU 上完成检测、OCR、去字、翻译和嵌字，并可导出分层 PSD、CBZ 或 PDF。",
+          "维护情况：0.128.0 版本于 2026年12月23日发布，代码在 2026年12月31日有改动，因此不适用“项目停更”提醒。",
+          "许可证：据仓库为 MIT 或 Apache-2.0。",
           "平台：Windows x64、Apple 芯片上的 macOS 26 及以上、x86-64 或 ARM64 的 Linux。",
-          "上报：维护者称官方版本发送带截图的崩溃报告，且不能拒绝。"
+          "模型：默认本地 Index-Translate 9B；Ollama、LM Studio 和托管服务可选。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "依据官方页面、仓库以及维护者2026年12月9日的评论，于2026年12月25日核对。PromptQuorum 没有运行 Koharu，也未检查其网络流量。"
+            "text": "本评测基于下列来源（查阅于 2027年1月1日）以及维护者 2026年12月9日的评论。PromptQuorum 未对 Koharu 做过实机测试。"
           }
         ]
       },
@@ -1913,6 +2436,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Linux 的 AppImage 需要 GTK 4。所有平台都需要受支持的 GPU。"
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "安装 Koharu",
+        "content": "**从下载到导出第一页共六步**（[安装](https://koharu.rs/installation)、[快速入门](https://koharu.rs/quickstart)）。",
+        "numberedItems": [
+          "从 [GitHub Releases](https://github.com/koharu-rs/koharu/releases/latest) 安装，Windows 也可用 `winget install --id mayocream.koharu`，macOS 可用 `brew install --cask koharu`。",
+          "对照[硬件页面](https://koharu.rs/hardware)检查显卡和驱动。",
+          "新建项目，通过 **File → Import Pages** 导入页面。",
+          "在处理选择器中选定模型和目标语言。",
+          "保持四个阶段全部勾选，点击 **Run**；首次运行会下载运行库和模型。",
+          "校对文字、调整字体，再用 **File → Export Project** 导出。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "content": "**Koharu 需要受支持的 GPU，没有纯 CPU 模式**（[硬件](https://koharu.rs/hardware)）。",
+        "items": [
+          "NVIDIA：Turing 架构或更新，驱动为 R580 系列或更新。",
+          "AMD：x86-64 Windows 和 Linux 上的 ROCm 10.2，取决于具体显卡和驱动。",
+          "Apple 芯片 Mac 使用 Metal；需 macOS 26 及以上。",
+          "Vulkan 也可用，但检测、OCR 和 LaMa 会在 CPU 上运行，速度较慢。",
+          "模型会一直保持加载，内存占用叠加；放不下时报错会显示剩余内存。"
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "本地模型支持",
+        "content": "**本地翻译在应用内通过 llama.cpp 运行，默认模型是 Index-Translate 9B**（[提供方](https://koharu.rs/models/providers)）。其他本地系列包括 Hy-MT3、PLaMo 3 Translate、Sakura、Gemma 4 和 Qwen。Ollama、LM Studio 或 OpenAI 兼容服务器可通过基础 URL 连接。每个本地模型首次运行时从 Hugging Face 下载。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "content": "**文档中的常见用法。**",
+        "items": [
+          "翻译一页，修正 OCR 和措辞，导出分层 PSD 继续嵌字。",
+          "设定范围，在整章中只重跑需要的阶段。",
+          "用 **Remove** 涂掉漏掉的原文以修复该区域。",
+          "通过 MCP 服务器让 AI 智能体处理项目。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "content": "**来自[故障排查指南](https://koharu.rs/reference/troubleshooting)。**",
+        "items": [
+          "内存不足：换更小的模型，或让其他阶段使用更轻的模型。",
+          "兼容服务器失败：基础 URL 应到 `/v1` 为止，纯文本模型请关闭 **Vision**。",
+          "首次运行卡住：需能访问 GitHub、PyPI、AMD 和 Hugging Face。",
+          "分享日志前没有遮盖文件名、页面文字和凭据。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
@@ -1960,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "自托管的纯文本翻译 API"
           }
         ],
-        "note": "各自用途差别很大；均未与 Koharu 做过对比测试。"
+        "note": "这些工具的适用范围差别很大。"
       },
       "faq": {
         "id": "faq",
@@ -1977,6 +2552,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "没有显卡能运行吗？",
             "a": "不能。硬件页面称没有纯 CPU 模式。"
+          },
+          {
+            "q": "使用 Koharu 安全吗？",
+            "a": "请先权衡一点：据维护者称，官方版本会发送带窗口截图的崩溃与错误报告且没有开关，请勿在其中打开敏感内容。源代码公开；据维护者称，自行编译且不带上报密钥的版本不会发送任何内容。"
           }
         ]
       },
@@ -1996,7 +2575,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub 仓库](https://github.com/koharu-rs/koharu)",
           "[0.128.0 版本发布](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -2018,11 +2600,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu يرسل لقطات الأخطاء بلا خيار إيقاف، وفق مشرفه",
-    "seoTitle": "Koharu يرسل لقطات الأخطاء بلا خيار إيقاف، وفق مشرفه",
-    "intro": "Koharu برنامج مكتبي مفتوح المصدر لترجمة المانغا يكتشف النص ويقرؤه ويمحوه ويعيد كتابته بنماذج تعمل على معالج الرسوميات لديك. تستند هذه المراجعة إلى الموقع الرسمي وصفحتي العتاد والمزوّدين وصفحة الخصوصية ومستودع GitHub والشفرة المصدرية وسجل البلاغات، المقروءة في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum البرنامج ولم تختبره.",
-    "metaDescription": "يترجم Koharu المانغا بذكاء اصطناعي محلي، لكن مشرفه يقول إن النسخ الرسمية ترسل تقارير أخطاء مع لقطة للنافذة دون خيار لإيقافها.",
-    "twitterDescription": "يترجم Koharu المانغا بذكاء اصطناعي محلي، لكن مشرفه يقول إن النسخ الرسمية ترسل تقارير أخطاء مع لقطة للنافذة دون خيار لإيقافها.",
+    "title": "مراجعة Koharu: ترجمة المانغا على معالج رسوماتك",
+    "seoTitle": "مراجعة Koharu: ترجمة المانغا على معالج رسوماتك",
+    "intro": "Koharu مترجم مانغا لسطح المكتب مفتوح المصدر يكتشف النص ويقرؤه ويمحوه ويعيد كتابته بنماذج على معالج رسوماتك. تستند هذه المراجعة إلى الموقع والتوثيق الرسميين وصفحة الخصوصية ومستودع GitHub والشيفرة المصدرية وسجل المشكلات.",
+    "metaDescription": "مراجعة Koharu: مترجم مانغا مجاني مفتوح المصدر يقوم بالتعرف على النص وتنظيفه وترجمته وكتابته على معالج رسوماتك. التثبيت والعتاد والخصوصية.",
+    "twitterDescription": "تطبيق مجاني يقرأ صفحات المانغا وينظفها ويترجمها ويكتب الترجمة بذكاء اصطناعي محلي على معالج رسوماتك، مع تصدير PSD بطبقات.",
     "audience": "قرّاء المانغا ومترجموها ممن لديهم معالج رسوميات مدعوم ويريدون الترجمة محليًا ومعرفة ما ترسله النسخ الرسمية.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2043,11 +2625,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**يترجم Koharu صفحات المانغا بنماذج ذكاء اصطناعي محلية على معالج الرسوميات لديك.** **ويقول مشرفه إن النسخ الرسمية ترسل أيضًا تقارير أخطاء تتضمن لقطة للنافذة دون طريقة لإيقاف ذلك.**",
+    "leadAnswerBlock": "**يترجم Koharu صفحات المانغا ويكتبها بنماذج ذكاء اصطناعي محلية على معالج رسوماتك: يحدد فقاعات الكلام ويقرأ النص ويزيله ويكتب الترجمة، مع تصدير PSD بطبقات.** وهو مجاني ومفتوح المصدر. وبحسب مشرفه ترسل النسخ الرسمية أيضًا تقارير أخطاء تتضمن لقطة للنافذة، دون خيار لإيقافها.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يبقى كل شيء على حاسوبي مع Koharu؟",
-        "answer": "ليس في النسخ الرسمية. يمكن أن تجري الترجمة محليًا، لكن وفق المشرف تُرسل تقارير الأعطال والأخطاء مع لقطة النافذة تلقائيًا.",
+        "question": "هل يستطيع Koharu ترجمة المانغا بنموذج محلي؟",
+        "answer": "نعم. يستخدم افتراضيًا النموذج المحلي Index-Translate 9B عبر llama.cpp، ويعمل اكتشاف النص وOCR والتنظيف على جهازك أيضًا. غير أن المشرف يقول إن النسخ الرسمية ترسل تقارير أعطال مع لقطة للنافذة.",
         "bullets": [
           "يقول المشرف إنه لن يكون هناك طلب موافقة ولا مفتاح إيقاف.",
           "ويقول إن البناء من المصدر دون مفتاح التقارير لا يرسل شيئًا.",
@@ -2072,6 +2654,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "طريقة الحصول عليه",
         "anchor": "get-it"
+      },
+      {
+        "label": "إعداد Koharu",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "أمثلة للاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2118,15 +2720,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 0.128.0 في 23 ديسمبر 2026 وتغيّرت الشفرة في 25 ديسمبر 2026، فلا حاجة إلى تحذير توقف.",
-          "الترخيص: MIT أو Apache-2.0 وفق المستودع.",
-          "المنصات: Windows x64 وmacOS 26 أو أحدث على Apple silicon وLinux بمعمارية x86-64 أو ARM64.",
-          "التقارير: وفق المشرف ترسل النسخ الرسمية تقارير أعطال مع لقطات دون إمكانية الرفض."
+          "السبب الأبرز لتجربته: تطبيق واحد يقوم بالاكتشاف وOCR والتنظيف والترجمة والكتابة على معالج رسوماتك، ويصدّر PSD بطبقات أو CBZ أو PDF.",
+          "الصيانة: صدر الإصدار 0.128.0 في 23 ديسمبر 2026 وتغيرت الشيفرة في 31 ديسمبر 2026، فلا ينطبق تحذير المشروع المهمل.",
+          "الرخصة: MIT أو Apache-2.0 بحسب المستودع.",
+          "المنصات: Windows x64 وmacOS 26 أو أحدث على Apple silicon وLinux على x86-64 أو ARM64.",
+          "النماذج: Index-Translate 9B المحلي افتراضيًا، وOllama وLM Studio والخدمات المستضافة اختيارية."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "استنادًا إلى الصفحات الرسمية والمستودع وتعليق للمشرف بتاريخ 9 ديسمبر 2026، روجعت في 25 ديسمبر 2026. لم تشغّل PromptQuorum برنامج Koharu ولم تفحص حركة شبكته."
+            "text": "تستند هذه المراجعة إلى المصادر المدرجة أدناه، وقد قُرئت في 1 يناير 2027، وإلى تعليق للمشرف بتاريخ 9 ديسمبر 2026. لم تختبر PromptQuorum أداة Koharu عمليًا."
           }
         ]
       },
@@ -2191,6 +2794,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "يتطلب ملف AppImage في Linux مكتبة GTK 4، ويلزم معالج رسوميات مدعوم على كل المنصات."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "إعداد Koharu",
+        "content": "**من التنزيل إلى تصدير أول صفحة في ست خطوات** ([التثبيت](https://koharu.rs/installation)، [البدء السريع](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "ثبّت من [إصدارات GitHub](https://github.com/koharu-rs/koharu/releases/latest)، أو بالأمر `winget install --id mayocream.koharu` على Windows و`brew install --cask koharu` على macOS.",
+          "قارن معالج رسوماتك وتعريفه بـ[صفحة العتاد](https://koharu.rs/hardware).",
+          "أنشئ مشروعًا واستورد الصفحات من **File → Import Pages**.",
+          "اختر نموذجًا ولغة الهدف من محدد المعالجة.",
+          "أبقِ المراحل الأربع محددة واضغط **Run**؛ يُنزّل التشغيل الأول المكتبات والنماذج.",
+          "راجع النص واضبط الخطوط وصدّر عبر **File → Export Project**."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "content": "**يحتاج Koharu إلى معالج رسوميات مدعوم، ولا يوجد وضع للمعالج المركزي وحده** ([العتاد](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA: جيل Turing أو أحدث مع تعريف من سلسلة R580 أو أحدث.",
+          "AMD: ‏ROCm 10.2 على Windows وLinux بمعمارية x86-64 بحسب البطاقة والتعريف.",
+          "تستخدم أجهزة Mac بمعالج Apple silicon تقنية Metal؛ وتتطلب macOS 26 أو أحدث.",
+          "يعمل Vulkan أيضًا، لكن الاكتشاف وOCR وLaMa تعمل حينها على المعالج المركزي ببطء أكبر.",
+          "تبقى النماذج محمّلة فتتراكم الذاكرة؛ وإن لم يتسع نموذج يظهر خطأ يذكر الذاكرة المتاحة."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "دعم النماذج المحلية",
+        "content": "**تعمل الترجمة المحلية داخل التطبيق عبر llama.cpp، والافتراضي Index-Translate 9B** ([المزوّدون](https://koharu.rs/models/providers)). ومن العائلات المحلية الأخرى Hy-MT3 وPLaMo 3 Translate وSakura وGemma 4 وQwen. يمكن ربط Ollama أو LM Studio أو خادم متوافق مع OpenAI بعنوان أساسي. ويُنزَّل كل نموذج محلي من Hugging Face عند أول تشغيل."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة للاستخدام",
+        "content": "**مهام شائعة من التوثيق.**",
+        "items": [
+          "ترجمة صفحة وتصحيح OCR والصياغة ثم تصدير PSD بطبقات لمتابعة الكتابة.",
+          "تحديد نطاق وإعادة تشغيل المراحل اللازمة فقط في فصل كامل.",
+          "طلاء النص الأصلي الفائت بأداة **Remove** لإصلاح المنطقة.",
+          "ترك وكيل ذكاء اصطناعي يعمل على مشروع عبر خادم MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "content": "**من [دليل استكشاف الأخطاء](https://koharu.rs/reference/troubleshooting).**",
+        "items": [
+          "نفاد الذاكرة: اختر نموذجًا أصغر أو نماذج أخف للمراحل الأخرى.",
+          "فشل خادم متوافق: يجب أن ينتهي العنوان الأساسي عند `/v1`، وأوقف **Vision** للنماذج النصية.",
+          "توقف التشغيل الأول: يجب الوصول إلى GitHub وPyPI وAMD وHugging Face.",
+          "مشاركة السجل دون إخفاء أسماء الملفات ونص الصفحات وبيانات الدخول."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
@@ -2238,7 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأساسي": "واجهة ترجمة آلية مستضافة ذاتيًا للنصوص العادية"
           }
         ],
-        "note": "يختلف النطاق كثيرًا؛ ولم يُختبر أي منها مقابل Koharu."
+        "note": "يختلف نطاق هذه الأدوات كثيرًا."
       },
       "faq": {
         "id": "faq",
@@ -2255,6 +2910,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "هل يعمل دون بطاقة رسوميات؟",
             "a": "لا. تقول صفحة العتاد إنه لا يوجد وضع للمعالج المركزي وحده."
+          },
+          {
+            "q": "هل استخدام Koharu آمن؟",
+            "a": "ابدأ بنقطة واحدة: بحسب المشرف ترسل النسخ الرسمية تقارير أعطال مع لقطة للنافذة دون إعداد لإيقافها، فلا تفتح فيها موادّ حساسة. الشيفرة علنية، وبحسب المشرف لا ترسل النسخة المبنية من المصدر دون مفتاح الإبلاغ أي شيء."
           }
         ]
       },
@@ -2274,7 +2933,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[مستودع GitHub](https://github.com/koharu-rs/koharu)",
           "[الإصدار 0.128.0](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
@@ -2296,11 +2958,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Koharu, 오류 시 화면 전송·끄기 불가 (개발자 설명)",
-    "seoTitle": "Koharu, 오류 시 화면 전송·끄기 불가 (개발자 설명)",
-    "intro": "Koharu는 내 GPU의 모델로 만화 글자를 감지, 인식, 삭제, 재식자하는 오픈소스 데스크톱 만화 번역기입니다. 이 리뷰는 공식 사이트, 하드웨어·제공업체 페이지, 개인정보 페이지, GitHub 저장소, 소스 코드, 이슈를 2026년 12월 25일에 확인한 내용을 근거로 하며, PromptQuorum은 설치하거나 시험하지 않았습니다.",
-    "metaDescription": "Koharu는 GPU의 로컬 AI로 만화를 번역하지만, 관리자에 따르면 공식 빌드는 창 스크린샷이 담긴 오류 보고를 자동 전송하며 끄는 설정이 없습니다.",
-    "twitterDescription": "Koharu는 GPU의 로컬 AI로 만화를 번역하지만, 관리자에 따르면 공식 빌드는 창 스크린샷이 담긴 오류 보고를 자동 전송하며 끄는 설정이 없습니다.",
+    "title": "Koharu 리뷰: 내 GPU에서 만화 번역하기",
+    "seoTitle": "Koharu 리뷰: 내 GPU에서 만화 번역하기",
+    "intro": "Koharu는 내 GPU의 모델로 만화 글자를 감지하고 읽고 지우고 다시 식자하는 오픈 소스 데스크톱 번역기입니다. 이 리뷰는 공식 사이트와 문서, 개인정보 페이지, GitHub 저장소, 소스 코드, 이슈를 바탕으로 합니다.",
+    "metaDescription": "Koharu 리뷰: 글자 인식, 지우기, 번역, 식자를 내 GPU에서 처리하는 무료 오픈 소스 만화 번역기입니다. 설치, 하드웨어, 로컬 모델, 개인정보를 정리했습니다.",
+    "twitterDescription": "무료 앱 하나가 내 GPU의 로컬 AI로 만화 페이지를 읽고 지우고 번역해 식자하며, 레이어 PSD로 내보냅니다.",
     "audience": "지원 GPU가 있고 만화를 로컬에서 번역하려 하며 공식 빌드가 무엇을 전송하는지 알아야 하는 독자와 번역자에게 맞습니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Beginner",
@@ -2321,11 +2983,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Apple silicon",
       "AMD ROCm"
     ],
-    "leadAnswerBlock": "**Koharu는 내 GPU의 로컬 AI 모델로 만화 페이지를 번역합니다.** **관리자에 따르면 공식 빌드는 창 스크린샷이 포함된 오류 보고도 전송하며 끄는 방법이 없습니다.**",
+    "leadAnswerBlock": "**Koharu는 내 GPU의 로컬 AI 모델로 만화 페이지를 번역하고 식자합니다. 말풍선을 찾아 글자를 읽고 지운 뒤 번역문을 넣으며, 레이어 PSD로 내보낼 수 있습니다.** 무료 오픈 소스입니다. 관리자에 따르면 공식 빌드는 창 스크린샷이 포함된 오류 보고도 전송하며 끄는 설정이 없습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Koharu는 모든 것을 내 컴퓨터에만 둡니까?",
-        "answer": "공식 빌드는 그렇지 않습니다. 번역은 로컬에서 할 수 있지만 관리자에 따르면 충돌·오류 보고가 창 스크린샷과 함께 자동 전송됩니다.",
+        "question": "Koharu는 로컬 모델로 만화를 번역할 수 있습니까?",
+        "answer": "가능합니다. 기본적으로 llama.cpp를 통해 로컬 Index-Translate 9B 모델을 사용하며, 글자 감지, OCR, 지우기도 내 컴퓨터에서 실행됩니다. 다만 관리자에 따르면 공식 빌드는 창 스크린샷이 담긴 충돌 보고를 전송합니다.",
         "bullets": [
           "관리자는 동의 창이나 끄기 스위치를 두지 않겠다고 밝혔습니다.",
           "보고용 키 없이 소스에서 빌드하면 아무것도 보내지 않는다고 합니다.",
@@ -2350,6 +3012,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "다운로드 방법",
         "anchor": "get-it"
+      },
+      {
+        "label": "Koharu 설정",
+        "anchor": "setup-steps"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-model-support"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -2396,15 +3078,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 0.128.0 버전이 2026년 12월 23일에 나왔고 코드는 2026년 12월 25일에도 바뀌어 중단 경고가 필요 없습니다.",
-          "라이선스: 저장소 기준 MIT 또는 Apache-2.0.",
-          "플랫폼: Windows x64, Apple silicon의 macOS 26 이상, x86-64 또는 ARM64 Linux.",
-          "보고: 관리자에 따르면 공식 빌드는 스크린샷이 담긴 충돌 보고를 보내며 거부할 수 없습니다."
+          "써 볼 주된 이유: 앱 하나가 감지, OCR, 지우기, 번역, 식자를 내 GPU에서 처리하고 레이어 PSD, CBZ, PDF로 내보냅니다.",
+          "유지보수: 0.128.0 버전은 2026년 12월 23일 출시, 코드는 2026년 12월 31일에 변경되어 방치 경고 대상이 아닙니다.",
+          "라이선스: 저장소에 따르면 MIT 또는 Apache-2.0.",
+          "지원: Windows x64, Apple silicon의 macOS 26 이상, x86-64 또는 ARM64 Linux.",
+          "모델: 기본은 로컬 Index-Translate 9B이며 Ollama, LM Studio, 호스팅 제공업체는 선택 사항입니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "공식 페이지, 저장소, 2026년 12월 9일자 관리자 댓글을 근거로 2026년 12월 25일에 확인했습니다. PromptQuorum은 Koharu를 실행하거나 네트워크 통신을 검사하지 않았습니다."
+            "text": "이 리뷰는 아래 출처(2027년 1월 1일 확인)와 2026년 12월 9일 관리자 댓글을 바탕으로 합니다. PromptQuorum은 Koharu를 직접 시험하지 않았습니다."
           }
         ]
       },
@@ -2469,6 +3152,58 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Linux AppImage는 GTK 4가 필요합니다. 모든 플랫폼에서 지원 GPU가 필요합니다."
       },
+      "setup": {
+        "id": "setup-steps",
+        "title": "Koharu 설정",
+        "content": "**내려받기부터 첫 페이지 내보내기까지 여섯 단계입니다**([설치](https://koharu.rs/installation), [빠른 시작](https://koharu.rs/quickstart)).",
+        "numberedItems": [
+          "[GitHub 릴리스](https://github.com/koharu-rs/koharu/releases/latest)에서 설치하거나, Windows는 `winget install --id mayocream.koharu`, macOS는 `brew install --cask koharu`를 씁니다.",
+          "GPU와 드라이버를 [하드웨어 페이지](https://koharu.rs/hardware)에서 확인합니다.",
+          "프로젝트를 만들고 **File → Import Pages**로 페이지를 가져옵니다.",
+          "처리 선택기에서 모델과 대상 언어를 고릅니다.",
+          "네 단계를 모두 선택한 채 **Run**을 누릅니다. 첫 실행 때 런타임과 모델을 내려받습니다.",
+          "글을 검토하고 글꼴을 조정한 뒤 **File → Export Project**로 내보냅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "content": "**Koharu에는 지원 GPU가 필요하며 CPU 전용 모드는 없습니다**([하드웨어](https://koharu.rs/hardware)).",
+        "items": [
+          "NVIDIA: Turing 세대 이상, R580 계열 이상의 드라이버.",
+          "AMD: x86-64 Windows와 Linux의 ROCm 10.2, 카드와 드라이버에 따라 다릅니다.",
+          "Apple silicon Mac은 Metal을 사용하며 macOS 26 이상입니다.",
+          "Vulkan도 되지만 감지, OCR, LaMa는 CPU에서 실행되어 더 느립니다.",
+          "모델은 계속 올라가 있어 메모리가 누적되며, 들어가지 않으면 남은 메모리를 알려 주는 오류가 납니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-model-support",
+        "title": "로컬 모델 지원",
+        "content": "**로컬 번역은 앱 안에서 llama.cpp로 실행되며 기본 모델은 Index-Translate 9B입니다**([제공업체](https://koharu.rs/models/providers)). 그 밖에 Hy-MT3, PLaMo 3 Translate, Sakura, Gemma 4, Qwen 등이 있습니다. Ollama, LM Studio 또는 OpenAI 호환 서버는 기본 URL로 연결합니다. 각 로컬 모델은 처음 실행할 때 Hugging Face에서 내려받습니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "content": "**문서에 나오는 대표적인 작업입니다.**",
+        "items": [
+          "한 페이지를 번역해 OCR과 문장을 고치고 레이어 PSD로 내보내 식자를 이어 갑니다.",
+          "범위를 정해 챕터 전체에서 필요한 단계만 다시 실행합니다.",
+          "놓친 원문은 **Remove**로 칠해 그 부분을 복원합니다.",
+          "MCP 서버로 AI 에이전트가 프로젝트를 작업하게 합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "content": "**[문제 해결 안내서](https://koharu.rs/reference/troubleshooting)에서 가져왔습니다.**",
+        "items": [
+          "메모리 부족: 더 작은 모델이나 다른 단계에 가벼운 모델을 고릅니다.",
+          "호환 서버 실패: 기본 URL은 `/v1`까지로 하고 텍스트 전용 모델은 **Vision**을 끕니다.",
+          "첫 실행이 멈춤: GitHub, PyPI, AMD, Hugging Face에 접속할 수 있어야 합니다.",
+          "파일 이름, 페이지 글, 인증 정보를 가리지 않고 로그를 공유합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
@@ -2516,7 +3251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "일반 텍스트용 자체 호스팅 번역 API"
           }
         ],
-        "note": "범위가 크게 다르며, 어느 것도 Koharu와 비교 시험하지 않았습니다."
+        "note": "이 도구들은 다루는 범위가 크게 다릅니다."
       },
       "faq": {
         "id": "faq",
@@ -2533,6 +3268,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "그래픽 카드 없이 실행됩니까?",
             "a": "아니요. 하드웨어 페이지는 CPU 전용 모드가 없다고 밝힙니다."
+          },
+          {
+            "q": "Koharu는 안전합니까?",
+            "a": "먼저 한 가지를 따져 보십시오. 관리자에 따르면 공식 빌드는 창 스크린샷이 담긴 충돌 보고를 전송하며 끄는 설정이 없으므로 민감한 자료는 열지 마십시오. 소스는 공개되어 있고, 관리자에 따르면 보고용 키 없이 직접 빌드한 프로그램은 아무것도 보내지 않습니다."
           }
         ]
       },
@@ -2552,7 +3291,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub 저장소](https://github.com/koharu-rs/koharu)",
           "[0.128.0 릴리스](https://github.com/koharu-rs/koharu/releases/tag/0.128.0)",
           "[GitHub issue #1961](https://github.com/koharu-rs/koharu/issues/1961)",
-          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)"
+          "[sentry.rs (0.128.0)](https://github.com/koharu-rs/koharu/blob/0.128.0/crates/koharu/src/sentry.rs)",
+          "[Installation](https://koharu.rs/installation)",
+          "[Quickstart](https://koharu.rs/quickstart)",
+          "[Troubleshooting](https://koharu.rs/reference/troubleshooting)"
         ]
       },
       "relatedReading": {
