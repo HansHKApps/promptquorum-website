@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-en.webp",
-    "title": "Vegaflow Review: Private Voice Agent for macOS with a Built-In On-Device Model",
-    "seoTitle": "Vegaflow Review: Private Mac Voice Agent, On-Device Model",
+    "title": "Vegaflow Review: Press Space and Your Mac Does the Task",
+    "seoTitle": "Vegaflow Review: Press Space and Your Mac Does the Task",
     "intro": "Vegaflow is a voice agent for the Mac: you press Space, say what you want and it opens apps, clicks, types and searches for you. According to its website, speech recognition, screen reading and the built-in model all run on your Mac, there is no telemetry, and an optional bigger model needs your own API key or server. It is closed-source software for macOS 26 or later on Apple silicon. This review covers the model, the data flow and the limits.",
-    "metaDescription": "Vegaflow is a closed-source voice agent for macOS 26 on Apple silicon: a built-in on-device model clicks, types and searches by voice. Data flow, account, safety controls and limits checked.",
-    "twitterDescription": "Vegaflow review: Mac voice agent with a built-in on-device model and no telemetry according to its website; closed source, account required. Sources checked, not hands-on tested.",
+    "metaDescription": "Vegaflow is a Mac voice agent: press Space, say the task and it opens apps, clicks and types with a built-in on-device model, no telemetry per its site.",
+    "twitterDescription": "Vegaflow is a Mac voice agent: press Space, say the task and it opens apps, clicks and types with a built-in on-device model, no telemetry per its site.",
     "audience": "Mac users on Apple silicon with macOS 26 who want to control apps by voice with an on-device model and need to know what stays on the Mac, what needs an account and what is closed source.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow is a closed-source voice agent for macOS 26 or later on Apple silicon: you press Space and say what you want, and it opens apps, clicks, types and searches; according to its website the speech recognition, screen reading and built-in model all run on your Mac, with no API key and no telemetry.** An optional bigger model needs your own API key or an Ollama or OpenAI-compatible server, and then the request and a text description of the screen go to that provider. The app needs a Vegaflow account, the website states no price and no company address, and this review rests on the website, its policies and the update feed, not on hands-on testing.",
+    "leadAnswerBlock": "**Vegaflow lets you run your Mac by voice: press Space, say what you want and it opens apps, clicks, types and searches, with a built-in model that according to its website runs on your Mac with no API key.** It needs macOS 26 or later on Apple silicon and a Vegaflow account; the source is closed and the website states no price.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Vegaflow run its AI model on the Mac?",
@@ -65,8 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "How to Set Up Vegaflow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Editions and AI",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -113,6 +129,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "According to the website and privacy policy, speech recognition, screen reading and the built-in model run on your Mac, with no telemetry, analytics or crash reports.",
           "An optional bigger model uses your own API key (Anthropic, OpenAI, Gemini, DeepSeek and others) or an Ollama or OpenAI-compatible server; only the requests Vegaflow judges to need it are sent, with a text description of your screen.",
           "It controls apps on your behalf: it asks before sending, paying or deleting, and the terms warn that the AI can mishear or misread and should not be relied on alone where mistakes are costly."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the website, privacy policy, terms and update feed. PromptQuorum has not installed or tested Vegaflow."
+          }
         ]
       },
       "getIt": {
@@ -191,12 +213,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "It needs the macOS permissions Microphone, Speech Recognition, Accessibility and Screen Recording, according to the privacy policy. The website shows examples such as opening Safari, searching YouTube, playing the first video and placing a window on the left half."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Vegaflow",
+        "numberedItems": [
+          "Download the Mac app from [vegaflow.dev/download](https://vegaflow.dev/download).",
+          "Install it and sign in with a Vegaflow account.",
+          "Allow Microphone, Speech Recognition, Accessibility and Screen Recording.",
+          "Let the built-in models download once, when first needed.",
+          "Press Space, say a request and confirm anything that sends, pays or deletes."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Mac:** Apple silicon with macOS 26 or later.",
+          "**Download:** the update feed lists a file of about 600 MB for version 0.2.11; the models download later.",
+          "**Memory:** the website names no RAM requirement."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "Model and Data Flow",
         "content": [
-          "**By default Vegaflow keeps the whole loop on the Mac: a speech model on the Mac recognises your voice, the app reads the front window through macOS accessibility, and a built-in model decides what to do.** The privacy policy says audio is not recorded or kept and no screenshots are kept.",
-          "PromptQuorum did not install Vegaflow or run its model."
+          "**By default Vegaflow keeps the whole loop on the Mac: a speech model on the Mac recognises your voice, the app reads the front window through macOS accessibility, and a built-in model decides what to do.** The privacy policy says audio is not recorded or kept and no screenshots are kept."
         ],
         "columns": [
           "Item",
@@ -225,6 +266,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Apps and web:** “open Safari”, then “search YouTube for rain sounds”.",
+          "**Playback:** “play the first video” or “pause”.",
+          "**Windows:** “put this window on the left half”."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**A feature stops working.** The privacy policy says turning off one of the four Mac permissions disables the features that need it.",
+          "**Expecting uninstall to clear the log.** To delete local data, quit the app and remove `~/Library/Application Support/Vegaflow`.",
+          "**Assuming your own server stays private.** With a server someone else runs, requests and screen text go there under its terms."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
@@ -237,7 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "If you add your own key or server, then after you finish speaking your request and a text description of the screen (button names, window titles, selected text) go to that provider for the requests Vegaflow decides need it, under its terms and at your cost.",
           "A text log of your requests and what the app learns about your apps and pages stays in its folder on your Mac, capped at a few megabytes; removing the app does not delete it.",
           "The terms say you are responsible for what you ask it to do, that it waits for your OK before sending, paying or deleting, and that AI can mishear you or misread the screen.",
-          "The policy and terms name no company, address or governing law, and the software is closed source, so these statements cannot be checked in code. PromptQuorum did not inspect network traffic."
+          "The policy and terms name no company, address or governing law, and the software is closed source, so these statements cannot be checked in code."
         ]
       },
       "vsAlternatives": {
@@ -293,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Vegaflow suits Mac users on Apple silicon and macOS 26 who want to drive apps by voice with an on-device model, and who accept an account and closed-source software.",
-          "The reservations: it works on Macs with macOS 26 and Apple silicon only, it is closed source with no stated price, company or governing law, it needs broad permissions including Accessibility and Screen Recording, it can make mistakes according to its own terms, and it was not hands-on tested."
+          "The reservations: it works on Macs with macOS 26 and Apple silicon only, it is closed source with no stated price, company or governing law, it needs broad permissions including Accessibility and Screen Recording, it can make mistakes according to its own terms."
         ]
       },
       "sources": {
@@ -314,9 +373,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "press Space and say the task",
+      "fact": "Vegaflow opens apps, clicks, types and searches by voice with a built-in model that its website says runs on the Mac with no API key.",
+      "sourceUrl": "https://vegaflow.dev",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -324,11 +389,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-de.webp",
-    "title": "Vegaflow im Test: Privater Sprachagent für macOS mit eingebautem Modell auf dem Gerät",
-    "seoTitle": "Vegaflow im Test: Privater Mac-Sprachagent, Modell auf dem Gerät",
+    "title": "Vegaflow Review: Leertaste drücken, der Mac erledigt es",
+    "seoTitle": "Vegaflow Review: Leertaste drücken, der Mac erledigt es",
     "intro": "Vegaflow ist ein Sprachagent für den Mac: Sie drücken die Leertaste, sagen, was Sie wollen, und er öffnet Apps, klickt, tippt und sucht für Sie. Laut Website laufen Spracherkennung, Bildschirmlesen und das eingebaute Modell auf Ihrem Mac, es gibt keine Telemetrie, und ein optionales größeres Modell braucht Ihren eigenen API-Schlüssel oder Server. Es ist proprietäre Software für macOS 26 oder neuer auf Apple Silicon. Der Test behandelt Modell, Datenfluss und Grenzen.",
-    "metaDescription": "Vegaflow ist ein proprietärer Sprachagent für macOS 26 auf Apple Silicon: Ein eingebautes Modell auf dem Gerät klickt, tippt und sucht per Sprache. Datenfluss, Konto, Sicherheitsfunktionen und Grenzen geprüft.",
-    "twitterDescription": "Vegaflow im Test: Mac-Sprachagent mit eingebautem Modell auf dem Gerät, laut Website ohne Telemetrie; Closed Source, Konto nötig. Quellen geprüft, nicht praktisch getestet.",
+    "metaDescription": "Vegaflow ist ein Sprachagent für den Mac: Leertaste drücken, Aufgabe sagen, und er öffnet Apps, klickt und tippt mit einem Modell auf dem Gerät.",
+    "twitterDescription": "Vegaflow ist ein Sprachagent für den Mac: Leertaste drücken, Aufgabe sagen, und er öffnet Apps, klickt und tippt mit einem Modell auf dem Gerät.",
     "audience": "Mac-Nutzer mit Apple Silicon und macOS 26, die Apps per Sprache mit einem Modell auf dem Gerät steuern wollen und wissen müssen, was auf dem Mac bleibt, was ein Konto braucht und was Closed Source ist.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -343,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow ist ein proprietärer Sprachagent für macOS 26 oder neuer auf Apple Silicon: Sie drücken die Leertaste und sagen, was Sie wollen, und er öffnet Apps, klickt, tippt und sucht; laut Website laufen Spracherkennung, Bildschirmlesen und das eingebaute Modell auf Ihrem Mac, ohne API-Schlüssel und ohne Telemetrie.** Ein optionales größeres Modell braucht Ihren eigenen API-Schlüssel oder einen Ollama- oder OpenAI-kompatiblen Server, und dann gehen die Anfrage und eine Textbeschreibung des Bildschirms an diesen Anbieter. Die App braucht ein Vegaflow-Konto, die Website nennt weder Preis noch Firmenadresse, und der Test beruht auf Website, Richtlinien und Update-Feed, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**Mit Vegaflow steuern Sie den Mac per Stimme: Leertaste drücken, Wunsch sagen, und die App öffnet Programme, klickt, tippt und sucht, mit einem eingebauten Modell, das laut Website ohne API-Schlüssel auf dem Mac läuft.** Nötig sind macOS 26 oder neuer auf Apple Silicon und ein Vegaflow-Konto; der Code ist proprietär, ein Preis wird nicht genannt.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft das KI-Modell von Vegaflow auf dem Mac?",
@@ -374,8 +439,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "Vegaflow einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Editionen und KI",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -422,6 +503,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut Website und Datenschutzerklärung laufen Spracherkennung, Bildschirmlesen und das eingebaute Modell auf Ihrem Mac, ohne Telemetrie, Analysen oder Absturzberichte.",
           "Ein optionales größeres Modell nutzt Ihren eigenen API-Schlüssel (Anthropic, OpenAI, Gemini, DeepSeek und andere) oder einen Ollama- oder OpenAI-kompatiblen Server; nur Anfragen, die Vegaflow dafür für nötig hält, werden mit einer Textbeschreibung Ihres Bildschirms gesendet.",
           "Es steuert Apps in Ihrem Auftrag: Vor Senden, Bezahlen oder Löschen fragt es nach, und die Nutzungsbedingungen warnen, dass die KI sich verhören oder den Bildschirm falsch lesen kann und man sich bei teuren Fehlern nicht allein darauf verlassen soll."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Website, Datenschutzerklärung, Nutzungsbedingungen und Update-Feed. PromptQuorum hat Vegaflow nicht installiert oder ausprobiert."
+          }
         ]
       },
       "getIt": {
@@ -500,12 +587,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut Datenschutzerklärung braucht er die macOS-Berechtigungen Mikrofon, Spracherkennung, Bedienungshilfen und Bildschirmaufnahme. Die Website zeigt Beispiele wie Safari öffnen, auf YouTube suchen, das erste Video abspielen und ein Fenster auf die linke Hälfte setzen."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Vegaflow einrichten",
+        "numberedItems": [
+          "Die Mac-App von [vegaflow.dev/download](https://vegaflow.dev/download) laden.",
+          "Installieren und mit einem Vegaflow-Konto anmelden.",
+          "Mikrofon, Spracherkennung, Bedienungshilfen und Bildschirmaufnahme erlauben.",
+          "Die eingebauten Modelle beim ersten Bedarf einmal laden lassen.",
+          "Leertaste drücken, Wunsch sagen und alles bestätigen, was sendet, bezahlt oder löscht."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Mac:** Apple Silicon mit macOS 26 oder neuer.",
+          "**Download:** Der Update-Feed nennt für Version 0.2.11 eine Datei von rund 600 MB; Modelle kommen später.",
+          "**Arbeitsspeicher:** Die Website nennt keine RAM-Vorgabe."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "Modell und Datenfluss",
         "content": [
-          "**Standardmäßig hält Vegaflow die ganze Schleife auf dem Mac: Ein Sprachmodell auf dem Mac erkennt Ihre Stimme, die App liest das vorderste Fenster über die macOS-Bedienungshilfen, und ein eingebautes Modell entscheidet, was zu tun ist.** Laut Datenschutzerklärung wird Audio weder aufgezeichnet noch gespeichert, und es werden keine Screenshots aufbewahrt.",
-          "PromptQuorum hat Vegaflow nicht installiert und sein Modell nicht betrieben."
+          "**Standardmäßig hält Vegaflow die ganze Schleife auf dem Mac: Ein Sprachmodell auf dem Mac erkennt Ihre Stimme, die App liest das vorderste Fenster über die macOS-Bedienungshilfen, und ein eingebautes Modell entscheidet, was zu tun ist.** Laut Datenschutzerklärung wird Audio weder aufgezeichnet noch gespeichert, und es werden keine Screenshots aufbewahrt."
         ],
         "columns": [
           "Punkt",
@@ -534,6 +640,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Apps und Web:** „open Safari“, dann „search YouTube for rain sounds“.",
+          "**Wiedergabe:** „play the first video“ oder „pause“.",
+          "**Fenster:** „put this window on the left half“."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Eine Funktion reagiert nicht.** Laut Datenschutzerklärung schaltet das Entziehen einer der vier Mac-Berechtigungen die zugehörigen Funktionen ab.",
+          "**Deinstallieren löscht das Protokoll nicht.** App beenden und `~/Library/Application Support/Vegaflow` entfernen.",
+          "**Eigener Server ist nicht automatisch privat.** Betreibt ihn jemand anderes, gehen Anfrage und Bildschirmtext dorthin, zu dessen Bedingungen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
@@ -546,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Wenn Sie einen eigenen Schlüssel oder Server eintragen, gehen nach dem Ende Ihrer Äußerung Ihre Anfrage und eine Textbeschreibung des Bildschirms (Schaltflächennamen, Fenstertitel, markierter Text) an diesen Anbieter, und zwar für die Anfragen, die Vegaflow dafür für nötig hält, nach dessen Bedingungen und auf Ihre Kosten.",
           "Ein Textprotokoll Ihrer Anfragen und das, was die App über Ihre Apps und Seiten lernt, bleibt im eigenen Ordner auf Ihrem Mac, begrenzt auf einige Megabyte; das Entfernen der App löscht es nicht.",
           "Laut Nutzungsbedingungen sind Sie für Ihre Aufträge verantwortlich, die App wartet vor Senden, Bezahlen oder Löschen auf Ihre Zustimmung, und KI kann sich verhören oder den Bildschirm falsch lesen.",
-          "Erklärung und Bedingungen nennen weder Firma, Adresse noch anwendbares Recht, und die Software ist Closed Source, sodass sich diese Angaben nicht im Code prüfen lassen. PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "Erklärung und Bedingungen nennen weder Firma, Adresse noch anwendbares Recht, und die Software ist Closed Source, sodass sich diese Angaben nicht im Code prüfen lassen."
         ]
       },
       "vsAlternatives": {
@@ -602,7 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Vegaflow eignet sich für Mac-Nutzer mit Apple Silicon und macOS 26, die Apps per Sprache mit einem Modell auf dem Gerät steuern wollen und ein Konto sowie Closed-Source-Software akzeptieren.",
-          "Die Vorbehalte: Es läuft nur auf Macs mit macOS 26 und Apple Silicon, es ist Closed Source ohne genannten Preis, Firma oder anwendbares Recht, es braucht weitreichende Berechtigungen einschließlich Bedienungshilfen und Bildschirmaufnahme, es kann laut eigenen Bedingungen Fehler machen, und es wurde nicht praktisch getestet."
+          "Die Vorbehalte: Es läuft nur auf Macs mit macOS 26 und Apple Silicon, es ist Closed Source ohne genannten Preis, Firma oder anwendbares Recht, es braucht weitreichende Berechtigungen einschließlich Bedienungshilfen und Bildschirmaufnahme, es kann laut eigenen Bedingungen Fehler machen."
         ]
       },
       "sources": {
@@ -625,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -633,11 +757,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-es.webp",
-    "title": "Reseña de Vegaflow: agente de voz privado para macOS con modelo integrado en el dispositivo",
-    "seoTitle": "Reseña de Vegaflow: agente de voz privado para Mac, modelo local",
+    "title": "Vegaflow Review: pulsa Espacio y el Mac hace la tarea",
+    "seoTitle": "Vegaflow Review: pulsa Espacio y el Mac hace la tarea",
     "intro": "Vegaflow es un agente de voz para Mac: pulsas la barra espaciadora, dices lo que quieres y abre apps, hace clic, escribe y busca por ti. Según su sitio web, el reconocimiento de voz, la lectura de la pantalla y el modelo integrado se ejecutan en tu Mac, no hay telemetría y un modelo mayor opcional necesita tu propia clave de API o servidor. Es software propietario para macOS 26 o posterior con Apple silicon. Esta reseña cubre el modelo, el flujo de datos y los límites.",
-    "metaDescription": "Vegaflow es un agente de voz propietario para macOS 26 con Apple silicon: un modelo integrado en el dispositivo hace clic, escribe y busca por voz. Flujo de datos, cuenta, controles de seguridad y límites revisados.",
-    "twitterDescription": "Reseña de Vegaflow: agente de voz para Mac con modelo integrado en el dispositivo, sin telemetría según su web; código cerrado, cuenta obligatoria. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "Vegaflow es un agente de voz para Mac: pulsa Espacio, di la tarea y abre apps, hace clic y escribe con un modelo integrado en el dispositivo.",
+    "twitterDescription": "Vegaflow es un agente de voz para Mac: pulsa Espacio, di la tarea y abre apps, hace clic y escribe con un modelo integrado en el dispositivo.",
     "audience": "Usuarios de Mac con Apple silicon y macOS 26 que quieren controlar apps por voz con un modelo en el dispositivo y necesitan saber qué se queda en el Mac, qué exige cuenta y qué es de código cerrado.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -652,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow es un agente de voz de código cerrado para macOS 26 o posterior con Apple silicon: pulsas la barra espaciadora y dices lo que quieres, y abre apps, hace clic, escribe y busca; según su sitio web, el reconocimiento de voz, la lectura de la pantalla y el modelo integrado se ejecutan en tu Mac, sin clave de API ni telemetría.** Un modelo mayor opcional necesita tu propia clave de API o un servidor Ollama o compatible con OpenAI, y entonces la petición y una descripción en texto de la pantalla van a ese proveedor. La app requiere una cuenta de Vegaflow, el sitio no indica precio ni dirección de la empresa, y esta reseña se basa en el sitio, sus políticas y el feed de actualizaciones, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Con Vegaflow manejas el Mac con la voz: pulsa Espacio, di lo que quieres y abre apps, hace clic, escribe y busca, con un modelo integrado que según su web se ejecuta en el Mac sin clave API.** Requiere macOS 26 o posterior en Apple silicon y una cuenta de Vegaflow; el código es cerrado y la web no indica precio.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Vegaflow ejecuta su modelo de IA en el Mac?",
@@ -683,8 +807,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "Cómo configurar Vegaflow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Ediciones e IA",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -731,6 +871,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Según el sitio y la política de privacidad, el reconocimiento de voz, la lectura de la pantalla y el modelo integrado se ejecutan en tu Mac, sin telemetría, analítica ni informes de fallos.",
           "Un modelo mayor opcional usa tu propia clave de API (Anthropic, OpenAI, Gemini, DeepSeek y otros) o un servidor Ollama o compatible con OpenAI; solo se envían las peticiones que Vegaflow considera que lo necesitan, con una descripción en texto de tu pantalla.",
           "Controla apps en tu nombre: pregunta antes de enviar, pagar o borrar, y los términos advierten de que la IA puede entender mal o leer mal la pantalla y de que no conviene fiarse solo de ella cuando un error sale caro."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en la web, la política de privacidad, los términos y el canal de actualizaciones. PromptQuorum no ha instalado ni probado Vegaflow."
+          }
         ]
       },
       "getIt": {
@@ -809,12 +955,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Según la política de privacidad necesita los permisos de macOS Micrófono, Reconocimiento de voz, Accesibilidad y Grabación de pantalla. El sitio muestra ejemplos como abrir Safari, buscar en YouTube, reproducir el primer vídeo y colocar una ventana en la mitad izquierda."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Vegaflow",
+        "numberedItems": [
+          "Descarga la app de Mac en [vegaflow.dev/download](https://vegaflow.dev/download).",
+          "Instálala e inicia sesión con una cuenta de Vegaflow.",
+          "Permite Micrófono, Reconocimiento de voz, Accesibilidad y Grabación de pantalla.",
+          "Deja que los modelos integrados se descarguen una vez, cuando hagan falta.",
+          "Pulsa Espacio, di la petición y confirma lo que envíe, pague o borre."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Mac:** Apple silicon con macOS 26 o posterior.",
+          "**Descarga:** el canal de actualizaciones indica un archivo de unos 600 MB para la 0.2.11; los modelos se bajan después.",
+          "**Memoria:** la web no indica requisito de RAM."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "Modelo y flujo de datos",
         "content": [
-          "**Por defecto Vegaflow mantiene todo el ciclo en el Mac: un modelo de voz en el Mac reconoce tu voz, la app lee la ventana en primer plano mediante la accesibilidad de macOS y un modelo integrado decide qué hacer.** La política de privacidad dice que el audio no se graba ni se conserva y que no se guardan capturas de pantalla.",
-          "PromptQuorum no instaló Vegaflow ni ejecutó su modelo."
+          "**Por defecto Vegaflow mantiene todo el ciclo en el Mac: un modelo de voz en el Mac reconoce tu voz, la app lee la ventana en primer plano mediante la accesibilidad de macOS y un modelo integrado decide qué hacer.** La política de privacidad dice que el audio no se graba ni se conserva y que no se guardan capturas de pantalla."
         ],
         "columns": [
           "Elemento",
@@ -843,6 +1008,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Apps y web:** «open Safari» y luego «search YouTube for rain sounds».",
+          "**Reproducción:** «play the first video» o «pause».",
+          "**Ventanas:** «put this window on the left half»."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Una función deja de responder.** Según la política, quitar uno de los cuatro permisos desactiva sus funciones.",
+          "**Desinstalar no borra el registro.** Cierra la app y elimina `~/Library/Application Support/Vegaflow`.",
+          "**Un servidor propio no siempre es privado.** Si lo gestiona otra persona, la petición y el texto de pantalla van allí, bajo sus condiciones."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
@@ -855,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Si añades tu propia clave o servidor, cuando terminas de hablar tu petición y una descripción en texto de la pantalla (nombres de botones, títulos de ventana, texto seleccionado) van a ese proveedor, solo para las peticiones que Vegaflow decide que lo necesitan, bajo sus condiciones y a tu cargo.",
           "Un registro de texto de tus peticiones y lo que la app aprende de tus apps y páginas se queda en su carpeta de tu Mac, limitado a unos megabytes; quitar la app no lo borra.",
           "Según los términos, eres responsable de lo que le pides, la app espera tu confirmación antes de enviar, pagar o borrar, y la IA puede entenderte mal o leer mal la pantalla.",
-          "La política y los términos no nombran empresa, dirección ni ley aplicable, y el software es de código cerrado, así que estas afirmaciones no se pueden comprobar en el código. PromptQuorum no inspeccionó el tráfico de red."
+          "La política y los términos no nombran empresa, dirección ni ley aplicable, y el software es de código cerrado, así que estas afirmaciones no se pueden comprobar en el código."
         ]
       },
       "vsAlternatives": {
@@ -911,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Vegaflow encaja con usuarios de Mac con Apple silicon y macOS 26 que quieren manejar apps por voz con un modelo en el dispositivo y aceptan una cuenta y software de código cerrado.",
-          "Las reservas: solo funciona en Macs con macOS 26 y Apple silicon, es de código cerrado y sin precio, empresa ni ley aplicable indicados, necesita permisos amplios, incluidos Accesibilidad y Grabación de pantalla, puede cometer errores según sus propios términos y no se probó en la práctica."
+          "Las reservas: solo funciona en Macs con macOS 26 y Apple silicon, es de código cerrado y sin precio, empresa ni ley aplicable indicados, necesita permisos amplios, incluidos Accesibilidad y Grabación de pantalla y puede cometer errores según sus propios términos."
         ]
       },
       "sources": {
@@ -934,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -942,11 +1125,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-fr.webp",
-    "title": "Test de Vegaflow : agent vocal privé pour macOS avec modèle intégré sur l’appareil",
-    "seoTitle": "Test de Vegaflow : agent vocal privé pour Mac, modèle local",
+    "title": "Vegaflow Review : Espace, et votre Mac fait la tâche",
+    "seoTitle": "Vegaflow Review : Espace, et votre Mac fait la tâche",
     "intro": "Vegaflow est un agent vocal pour Mac : vous appuyez sur la barre d’espace, dites ce que vous voulez, et il ouvre des applis, clique, tape et cherche pour vous. Selon son site, la reconnaissance vocale, la lecture de l’écran et le modèle intégré tournent sur votre Mac, il n’y a pas de télémétrie, et un modèle plus gros en option exige votre propre clé d’API ou serveur. C’est un logiciel propriétaire pour macOS 26 ou plus récent sur Apple silicon. Ce test couvre le modèle, le flux de données et les limites.",
-    "metaDescription": "Vegaflow est un agent vocal propriétaire pour macOS 26 sur Apple silicon : un modèle intégré sur l’appareil clique, tape et cherche à la voix. Flux de données, compte, contrôles de sécurité et limites vérifiés.",
-    "twitterDescription": "Test de Vegaflow : agent vocal pour Mac avec modèle intégré sur l’appareil, sans télémétrie selon son site ; code fermé, compte requis. Sources vérifiées, non testé en pratique.",
+    "metaDescription": "Vegaflow est un agent vocal pour Mac : appuyez sur Espace, dites la tâche, il ouvre des applis, clique et tape avec un modèle intégré sur l’appareil.",
+    "twitterDescription": "Vegaflow est un agent vocal pour Mac : appuyez sur Espace, dites la tâche, il ouvre des applis, clique et tape avec un modèle intégré sur l’appareil.",
     "audience": "Utilisateurs de Mac sur Apple silicon avec macOS 26 qui veulent piloter des applis à la voix avec un modèle sur l’appareil et ont besoin de savoir ce qui reste sur le Mac, ce qui exige un compte et ce qui est en code fermé.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -961,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow est un agent vocal en code fermé pour macOS 26 ou plus récent sur Apple silicon : vous appuyez sur la barre d’espace et dites ce que vous voulez, et il ouvre des applis, clique, tape et cherche ; selon son site, la reconnaissance vocale, la lecture de l’écran et le modèle intégré tournent sur votre Mac, sans clé d’API ni télémétrie.** Un modèle plus gros en option exige votre propre clé d’API ou un serveur Ollama ou compatible OpenAI, et la requête et une description textuelle de l’écran partent alors chez ce fournisseur. L’appli exige un compte Vegaflow, le site n’indique ni prix ni adresse de la société, et ce test repose sur le site, ses politiques et le flux de mises à jour, pas sur un test pratique.",
+    "leadAnswerBlock": "**Avec Vegaflow, vous pilotez le Mac à la voix : appuyez sur Espace, dites ce que vous voulez, et il ouvre des applis, clique, tape et cherche, avec un modèle intégré qui, selon son site, tourne sur le Mac sans clé API.** Il faut macOS 26 ou plus sur Apple silicon et un compte Vegaflow ; le code est fermé et le site n’indique aucun prix.",
     "quickAnswerTop": {
       "fr": {
         "question": "Vegaflow exécute-t-il son modèle d’IA sur le Mac ?",
@@ -992,8 +1175,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "Installer Vegaflow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Éditions et IA",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1040,6 +1239,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Selon le site et la politique de confidentialité, la reconnaissance vocale, la lecture de l’écran et le modèle intégré tournent sur votre Mac, sans télémétrie, analyse d’usage ni rapport de plantage.",
           "Un modèle plus gros en option utilise votre propre clé d’API (Anthropic, OpenAI, Gemini, DeepSeek et d’autres) ou un serveur Ollama ou compatible OpenAI ; seules les requêtes que Vegaflow juge concernées sont envoyées, avec une description textuelle de votre écran.",
           "Il pilote des applis pour vous : il demande avant d’envoyer, de payer ou de supprimer, et les conditions préviennent que l’IA peut mal entendre ou mal lire l’écran et qu’il ne faut pas s’y fier seul quand une erreur coûterait cher."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basé sur le site, la politique de confidentialité, les conditions et le flux de mise à jour. PromptQuorum n’a ni installé ni testé Vegaflow."
+          }
         ]
       },
       "getIt": {
@@ -1118,12 +1323,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Selon la politique de confidentialité, il demande les autorisations macOS Micro, Reconnaissance vocale, Accessibilité et Enregistrement de l’écran. Le site montre des exemples comme ouvrir Safari, chercher sur YouTube, lancer la première vidéo et placer une fenêtre sur la moitié gauche."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Vegaflow",
+        "numberedItems": [
+          "Téléchargez l’appli Mac sur [vegaflow.dev/download](https://vegaflow.dev/download).",
+          "Installez-la et connectez-vous avec un compte Vegaflow.",
+          "Autorisez Micro, Reconnaissance vocale, Accessibilité et Enregistrement de l’écran.",
+          "Laissez les modèles intégrés se télécharger une fois, au premier besoin.",
+          "Appuyez sur Espace, dites la demande et confirmez tout envoi, paiement ou suppression."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**Mac :** Apple silicon avec macOS 26 ou plus.",
+          "**Téléchargement :** le flux de mise à jour indique un fichier d’environ 600 Mo pour la 0.2.11 ; les modèles arrivent ensuite.",
+          "**Mémoire :** le site n’indique aucune exigence de RAM."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "Modèle et flux de données",
         "content": [
-          "**Par défaut, Vegaflow garde toute la boucle sur le Mac : un modèle vocal sur le Mac reconnaît votre voix, l’appli lit la fenêtre au premier plan via l’accessibilité de macOS et un modèle intégré décide de ce qu’il faut faire.** La politique de confidentialité indique que l’audio n’est ni enregistré ni conservé et qu’aucune capture d’écran n’est gardée.",
-          "PromptQuorum n’a pas installé Vegaflow ni fait tourner son modèle."
+          "**Par défaut, Vegaflow garde toute la boucle sur le Mac : un modèle vocal sur le Mac reconnaît votre voix, l’appli lit la fenêtre au premier plan via l’accessibilité de macOS et un modèle intégré décide de ce qu’il faut faire.** La politique de confidentialité indique que l’audio n’est ni enregistré ni conservé et qu’aucune capture d’écran n’est gardée."
         ],
         "columns": [
           "Élément",
@@ -1152,6 +1376,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "**Applis et web :** « open Safari », puis « search YouTube for rain sounds ».",
+          "**Lecture :** « play the first video » ou « pause ».",
+          "**Fenêtres :** « put this window on the left half »."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Une fonction ne marche plus.** Selon la politique, retirer l’une des quatre autorisations désactive les fonctions concernées.",
+          "**Désinstaller n’efface pas le journal.** Quittez l’appli et supprimez `~/Library/Application Support/Vegaflow`.",
+          "**Un serveur à soi n’est pas toujours privé.** S’il est géré par un tiers, la demande et le texte de l’écran lui sont envoyés, à ses conditions."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
@@ -1164,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Si vous ajoutez votre propre clé ou serveur, une fois que vous avez fini de parler, votre demande et une description textuelle de l’écran (noms de boutons, titres de fenêtres, texte sélectionné) partent chez ce fournisseur pour les requêtes que Vegaflow juge concernées, selon ses conditions et à vos frais.",
           "Un journal textuel de vos demandes et ce que l’appli apprend de vos applis et pages reste dans son dossier sur votre Mac, limité à quelques mégaoctets ; supprimer l’appli ne l’efface pas.",
           "Selon les conditions, vous êtes responsable de ce que vous demandez, l’appli attend votre accord avant d’envoyer, de payer ou de supprimer, et l’IA peut mal vous entendre ou mal lire l’écran.",
-          "La politique et les conditions ne nomment ni société, ni adresse, ni droit applicable, et le logiciel est en code fermé : ces affirmations ne peuvent pas être vérifiées dans le code. PromptQuorum n’a pas inspecté le trafic réseau."
+          "La politique et les conditions ne nomment ni société, ni adresse, ni droit applicable, et le logiciel est en code fermé : ces affirmations ne peuvent pas être vérifiées dans le code."
         ]
       },
       "vsAlternatives": {
@@ -1220,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Vegaflow convient aux utilisateurs de Mac sur Apple silicon avec macOS 26 qui veulent piloter des applis à la voix avec un modèle sur l’appareil et acceptent un compte et un logiciel en code fermé.",
-          "Les réserves : il ne fonctionne que sur les Mac avec macOS 26 et Apple silicon, il est en code fermé sans prix, société ni droit applicable indiqués, il demande de larges autorisations dont Accessibilité et Enregistrement de l’écran, il peut se tromper selon ses propres conditions, et il n’a pas été testé en pratique."
+          "Les réserves : il ne fonctionne que sur les Mac avec macOS 26 et Apple silicon, il est en code fermé sans prix, société ni droit applicable indiqués, il demande de larges autorisations dont Accessibilité et Enregistrement de l’écran, il peut se tromper selon ses propres conditions."
         ]
       },
       "sources": {
@@ -1243,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1251,11 +1493,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-ja.webp",
-    "title": "Vegaflowレビュー：デバイス内蔵モデルで動くmacOS向けプライベート音声エージェント",
-    "seoTitle": "Vegaflowレビュー：プライベートなMac音声エージェント、オンデバイスモデル",
+    "title": "Vegaflowレビュー：スペースを押してMacに任せる",
+    "seoTitle": "Vegaflowレビュー：スペースを押してMacに任せる",
     "intro": "Vegaflowは、Mac向けの音声エージェントです。スペースキーを押して頼みたいことを話すと、アプリを開き、クリックし、入力し、検索してくれます。公式サイトによると、音声認識、画面の読み取り、内蔵モデルはすべてMac上で動作し、テレメトリはなく、より大きなモデルを使うには自分のAPIキーまたはサーバーが必要です。Apple siliconのmacOS 26以降向けのクローズドソースのソフトウェアです。このレビューでは、モデル、データの流れ、制約を確認します。",
-    "metaDescription": "VegaflowはApple siliconのmacOS 26向けのクローズドソース音声エージェント。内蔵のオンデバイスモデルが音声でクリック、入力、検索を行います。データの流れ、アカウント、安全機能、制約を確認。",
-    "twitterDescription": "Vegaflowレビュー：内蔵のオンデバイスモデルで動くMac用音声エージェント。公式サイトによるとテレメトリなし。クローズドソースでアカウントが必要。出典を確認済み、実機テストは未実施。",
+    "metaDescription": "VegaflowはMac向け音声エージェントです。スペースキーを押して用件を話すと、内蔵のオンデバイスモデルでアプリを開き、クリックや入力を行います。公式サイトによるとテレメトリはありません。",
+    "twitterDescription": "VegaflowはMac向け音声エージェントです。スペースキーを押して用件を話すと、内蔵のオンデバイスモデルでアプリを開き、クリックや入力を行います。公式サイトによるとテレメトリはありません。",
     "audience": "Apple siliconでmacOS 26を使うMacユーザーで、オンデバイスモデルで音声操作したく、Macに残るもの、アカウントが必要な点、クローズドソースである点を知りたい方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1270,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflowは、Apple siliconのmacOS 26以降向けのクローズドソースの音声エージェントで、スペースキーを押して頼みたいことを話すと、アプリを開き、クリックし、入力し、検索します。公式サイトによると、音声認識、画面の読み取り、内蔵モデルはすべてMac上で動作し、APIキーもテレメトリも不要です。** より大きなモデルを使うには自分のAPIキー、またはOllamaかOpenAI互換のサーバーが必要で、その場合はリクエストと画面のテキスト説明がそのプロバイダーに送られます。アプリにはVegaflowのアカウントが必要で、サイトには価格も会社の住所も記載がなく、このレビューはサイト、ポリシー、アップデートフィードに基づいており、実機テストは行っていません。",
+    "leadAnswerBlock": "**VegaflowならMacを声で操作できます。スペースキーを押して話すと、アプリを開き、クリック、入力、検索を行います。公式サイトによると内蔵モデルはMac上で動き、APIキーは不要です。** Apple silicon搭載でmacOS 26以降と、Vegaflowアカウントが必要です。クローズドソースで、価格の記載はありません。",
     "quickAnswerTop": {
       "ja": {
         "question": "VegaflowはAIモデルをMac上で動かしますか？",
@@ -1301,8 +1543,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "Vegaflowのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "エディションとAI",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "活用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1349,6 +1607,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "公式サイトとプライバシーポリシーによると、音声認識、画面の読み取り、内蔵モデルはMac上で動作し、テレメトリ、分析、クラッシュレポートはありません。",
           "より大きなモデルは任意で、自分のAPIキー（Anthropic、OpenAI、Gemini、DeepSeekなど）またはOllamaかOpenAI互換サーバーを使います。必要とVegaflowが判断したリクエストだけが、画面のテキスト説明とともに送られます。",
           "あなたに代わってアプリを操作します。送信、支払い、削除の前には確認し、利用規約はAIが聞き間違えたり画面を読み違えたりすることがあり、ミスが高くつく場面ではそれだけに頼らないよう注意しています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "公式サイト、プライバシーポリシー、利用規約、更新フィードに基づきます。PromptQuorumはVegaflowをインストールも検証もしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1427,12 +1691,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "プライバシーポリシーによると、macOSの権限としてマイク、音声認識、アクセシビリティ、画面収録が必要です。サイトには、Safariを開く、YouTubeで検索する、最初の動画を再生する、ウィンドウを左半分に置く、といった例が載っています。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Vegaflowのセットアップ手順",
+        "numberedItems": [
+          "[vegaflow.dev/download](https://vegaflow.dev/download)からMac版を入手します。",
+          "インストールしてVegaflowアカウントでサインインします。",
+          "マイク、音声認識、アクセシビリティ、画面収録を許可します。",
+          "内蔵モデルは初回に一度だけダウンロードされます。",
+          "スペースキーを押して依頼を話し、送信・支払い・削除は確認します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**Mac：** Apple silicon搭載でmacOS 26以降。",
+          "**ダウンロード：** 更新フィードでは0.2.11のファイルは約600 MBです。モデルは後で取得します。",
+          "**メモリ：** 公式サイトにRAM要件の記載はありません。"
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "モデルとデータの流れ",
         "content": [
-          "**既定では、Vegaflowはすべての処理をMac上で完結させます。Mac上の音声モデルが声を認識し、アプリがmacOSのアクセシビリティ経由で最前面のウィンドウを読み取り、内蔵モデルが何をするかを決めます。** プライバシーポリシーによると、音声は録音も保存もされず、スクリーンショットも保持されません。",
-          "PromptQuorumはVegaflowをインストールしておらず、そのモデルを動かしてもいません。"
+          "**既定では、Vegaflowはすべての処理をMac上で完結させます。Mac上の音声モデルが声を認識し、アプリがmacOSのアクセシビリティ経由で最前面のウィンドウを読み取り、内蔵モデルが何をするかを決めます。** プライバシーポリシーによると、音声は録音も保存もされず、スクリーンショットも保持されません。"
         ],
         "columns": [
           "項目",
@@ -1461,6 +1744,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "活用例",
+        "items": [
+          "**アプリとウェブ：** 「open Safari」、続けて「search YouTube for rain sounds」。",
+          "**再生：** 「play the first video」や「pause」。",
+          "**ウィンドウ：** 「put this window on the left half」。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**機能が動かなくなる。** ポリシーによると、4つのMac権限のいずれかをオフにすると関連機能が止まります。",
+          "**アンインストールではログは消えない。** アプリを終了して`~/Library/Application Support/Vegaflow`を削除します。",
+          "**自前サーバーが常に非公開とは限らない。** 他者が運営するサーバーには依頼と画面の文章が送られ、その規約が適用されます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
@@ -1473,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "自分のキーまたはサーバーを追加すると、話し終えた後に、Vegaflowが必要と判断したリクエストについて、リクエストと画面のテキスト説明（ボタン名、ウィンドウタイトル、選択テキスト）が、そのプロバイダーの規約に従い自己負担でそのプロバイダーに送られます。",
           "依頼のテキストログと、アプリが使用アプリやページについて学習した内容は、Mac上のアプリ専用フォルダーに数MBを上限として保存されます。アプリを削除してもログは消えません。",
           "利用規約によると、依頼内容の責任は利用者にあり、送信、支払い、削除の前には確認があり、AIは聞き間違いや画面の読み違いをすることがあります。",
-          "ポリシーと規約には会社名、住所、準拠法の記載がなく、ソフトウェアはクローズドソースのため、これらの記述をコードで確認することはできません。PromptQuorumはネットワーク通信を検査していません。"
+          "ポリシーと規約には会社名、住所、準拠法の記載がなく、ソフトウェアはクローズドソースのため、これらの記述をコードで確認することはできません。"
         ]
       },
       "vsAlternatives": {
@@ -1529,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Vegaflowは、Apple siliconとmacOS 26のMacで、オンデバイスモデルによる音声操作を試したく、アカウントとクローズドソースのソフトウェアを受け入れられる方に向いています。",
-          "留意点：macOS 26とApple siliconのMacでしか動かないこと、クローズドソースで価格、会社、準拠法の記載がないこと、アクセシビリティや画面収録を含む広い権限が必要なこと、自らの規約でもミスがあり得るとしていること、そして実機テストを行っていないことです。"
+          "留意点：macOS 26とApple siliconのMacでしか動かないこと、クローズドソースで価格、会社、準拠法の記載がないこと、アクセシビリティや画面収録を含む広い権限が必要なこと、自らの規約でもミスがあり得るとしていることです。"
         ]
       },
       "sources": {
@@ -1552,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1560,11 +1861,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-zh.webp",
-    "title": "Vegaflow 评测：内置设备端模型的 macOS 私密语音智能体",
-    "seoTitle": "Vegaflow 评测：私密 Mac 语音智能体，设备端模型",
+    "title": "Vegaflow 评测：按空格键，让 Mac 完成任务",
+    "seoTitle": "Vegaflow 评测：按空格键，让 Mac 完成任务",
     "intro": "Vegaflow 是一款 Mac 语音智能体：按下空格键，说出你想做的事，它就会为你打开应用、点击、输入和搜索。据其官网介绍，语音识别、屏幕读取和内置模型都在你的 Mac 上运行，没有遥测；更大的可选模型需要你自己的 API 密钥或服务器。它是面向 Apple silicon、macOS 26 或更高版本的闭源软件。本文评测涵盖模型、数据流向和限制。",
-    "metaDescription": "Vegaflow 是面向 Apple silicon 上 macOS 26 的闭源语音智能体：内置设备端模型通过语音点击、输入和搜索。已核查数据流向、账号、安全控制和限制。",
-    "twitterDescription": "Vegaflow 评测：内置设备端模型的 Mac 语音智能体，据官网无遥测；闭源，需要账号。来源已核查，未做实际测试。",
+    "metaDescription": "Vegaflow 是 Mac 语音智能体：按下空格键说出任务，内置的设备端模型会打开应用、点击和输入；官网称没有遥测。本文介绍要求、设置、数据流向和常见问题。",
+    "twitterDescription": "Vegaflow 是 Mac 语音智能体：按下空格键说出任务，内置的设备端模型会打开应用、点击和输入；官网称没有遥测。本文介绍要求、设置、数据流向和常见问题。",
     "audience": "使用 Apple silicon 和 macOS 26 的 Mac 用户，想用设备端模型通过语音控制应用，并需要了解哪些数据留在 Mac、哪些需要账号、哪些是闭源。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1579,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow 是面向 Apple silicon 上 macOS 26 或更高版本的闭源语音智能体：按下空格键说出你想做的事，它就会打开应用、点击、输入和搜索；据官网介绍，语音识别、屏幕读取和内置模型都在你的 Mac 上运行，无需 API 密钥，也没有遥测。** 更大的可选模型需要你自己的 API 密钥，或 Ollama、OpenAI 兼容服务器，届时请求和屏幕的文字描述会发送给该提供方。应用需要 Vegaflow 账号，官网没有给出价格和公司地址，本文基于官网、其政策和更新源，并非实际测试所得。",
+    "leadAnswerBlock": "**Vegaflow 让你用语音操作 Mac：按下空格键说出需求，它会打开应用、点击、输入和搜索；官网称内置模型在 Mac 上运行，无需 API 密钥。** 需要搭载 Apple 芯片的 macOS 26 或更高版本以及 Vegaflow 账号；软件闭源，官网未标价格。",
     "quickAnswerTop": {
       "zh": {
         "question": "Vegaflow 在 Mac 上运行它的 AI 模型吗？",
@@ -1610,8 +1911,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "如何设置 Vegaflow",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "版本与 AI",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1658,6 +1975,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据官网和隐私政策，语音识别、屏幕读取和内置模型都在你的 Mac 上运行，没有遥测、分析或崩溃报告。",
           "更大的可选模型使用你自己的 API 密钥（Anthropic、OpenAI、Gemini、DeepSeek 等）或 Ollama、OpenAI 兼容服务器；只有 Vegaflow 判断需要的请求才会连同屏幕的文字描述一起发送。",
           "它会代你操作应用：发送、付款或删除前会先询问，条款提醒 AI 可能听错或看错屏幕，出错代价高时不要只依赖它。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据官网、隐私政策、服务条款和更新源撰写。PromptQuorum 未安装或测试 Vegaflow。"
+          }
         ]
       },
       "getIt": {
@@ -1736,12 +2059,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据隐私政策，它需要 macOS 的麦克风、语音识别、辅助功能和屏幕录制权限。官网展示的示例包括打开 Safari、在 YouTube 上搜索、播放第一个视频，以及把窗口放在左半边。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 Vegaflow",
+        "numberedItems": [
+          "从 [vegaflow.dev/download](https://vegaflow.dev/download) 下载 Mac 应用。",
+          "安装后用 Vegaflow 账号登录。",
+          "授予麦克风、语音识别、辅助功能和屏幕录制权限。",
+          "首次需要时内置模型会下载一次。",
+          "按空格键说出请求，并确认任何发送、付款或删除操作。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**Mac：** Apple 芯片，macOS 26 或更高。",
+          "**下载：** 更新源显示 0.2.11 安装文件约 600 MB，模型之后下载。",
+          "**内存：** 官网未写明内存要求。"
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "模型与数据流向",
         "content": [
-          "**默认情况下，Vegaflow 把整个流程都留在 Mac 上：Mac 上的语音模型识别你的声音，应用通过 macOS 辅助功能读取前台窗口，内置模型决定要做什么。** 隐私政策称音频既不录制也不保存，也不保留截图。",
-          "PromptQuorum 没有安装 Vegaflow，也没有运行它的模型。"
+          "**默认情况下，Vegaflow 把整个流程都留在 Mac 上：Mac 上的语音模型识别你的声音，应用通过 macOS 辅助功能读取前台窗口，内置模型决定要做什么。** 隐私政策称音频既不录制也不保存，也不保留截图。"
         ],
         "columns": [
           "项目",
@@ -1770,6 +2112,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**应用与网页：** “open Safari”，然后“search YouTube for rain sounds”。",
+          "**播放：** “play the first video”或“pause”。",
+          "**窗口：** “put this window on the left half”。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**某项功能失效。** 隐私政策称关闭四项 Mac 权限之一会停用相关功能。",
+          "**卸载不会清除日志。** 请退出应用并删除 `~/Library/Application Support/Vegaflow`。",
+          "**自有服务器未必私密。** 若由他人运行，请求和屏幕文字会发往该服务器，适用其条款。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
@@ -1782,7 +2142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "如果你添加了自己的密钥或服务器，在你说完话之后，Vegaflow 判断需要的请求会连同屏幕的文字描述（按钮名称、窗口标题、所选文字）发送给该提供方，适用其条款，费用由你承担。",
           "你的请求文字日志以及应用对你所用应用和页面的学习内容保存在 Mac 上它自己的文件夹中，上限为几兆字节；仅删除应用不会清除这些数据。",
           "据使用条款，你要对自己的请求负责，发送、付款或删除前它会等待你的确认，AI 可能听错你的话或看错屏幕。",
-          "政策和条款没有写明公司、地址或适用法律，软件又是闭源的，因此这些说法无法在代码中核实。PromptQuorum 没有检查网络流量。"
+          "政策和条款没有写明公司、地址或适用法律，软件又是闭源的，因此这些说法无法在代码中核实。"
         ]
       },
       "vsAlternatives": {
@@ -1838,7 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Vegaflow 适合使用 Apple silicon 和 macOS 26 的 Mac 用户，想用设备端模型通过语音控制应用，并且接受账号和闭源软件。",
-          "需要留意：它只能在 macOS 26 和 Apple silicon 的 Mac 上运行；它是闭源的，没有给出价格、公司或适用法律；它需要包括辅助功能和屏幕录制在内的广泛权限；按其自身条款它可能出错；另外本文没有做实际测试。"
+          "需要留意：它只能在 macOS 26 和 Apple silicon 的 Mac 上运行；它是闭源的，没有给出价格、公司或适用法律；它需要包括辅助功能和屏幕录制在内的广泛权限；按其自身条款它可能出错。"
         ]
       },
       "sources": {
@@ -1861,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1869,11 +2229,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-pt.webp",
-    "title": "Análise do Vegaflow: agente de voz privado para macOS com modelo integrado no dispositivo",
-    "seoTitle": "Análise do Vegaflow: agente de voz privado para Mac, modelo local",
+    "title": "Vegaflow Review: aperte Espaço e o Mac faz a tarefa",
+    "seoTitle": "Vegaflow Review: aperte Espaço e o Mac faz a tarefa",
     "intro": "O Vegaflow é um agente de voz para Mac: você pressiona a barra de espaço, diz o que quer e ele abre apps, clica, digita e pesquisa por você. Segundo o site, o reconhecimento de voz, a leitura da tela e o modelo integrado rodam no seu Mac, não há telemetria e um modelo maior opcional exige sua própria chave de API ou servidor. É um software proprietário para macOS 26 ou mais recente em Apple silicon. Esta análise cobre o modelo, o fluxo de dados e os limites.",
-    "metaDescription": "O Vegaflow é um agente de voz proprietário para macOS 26 em Apple silicon: um modelo integrado no dispositivo clica, digita e pesquisa por voz. Fluxo de dados, conta, controles de segurança e limites verificados.",
-    "twitterDescription": "Análise do Vegaflow: agente de voz para Mac com modelo integrado no dispositivo, sem telemetria segundo o site; código fechado, conta obrigatória. Fontes verificadas, sem teste prático.",
+    "metaDescription": "Vegaflow é um agente de voz para Mac: aperte Espaço, diga a tarefa e ele abre apps, clica e digita com um modelo integrado no próprio aparelho.",
+    "twitterDescription": "Vegaflow é um agente de voz para Mac: aperte Espaço, diga a tarefa e ele abre apps, clica e digita com um modelo integrado no próprio aparelho.",
     "audience": "Usuários de Mac com Apple silicon e macOS 26 que querem controlar apps por voz com um modelo no dispositivo e precisam saber o que fica no Mac, o que exige conta e o que é código fechado.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1888,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Vegaflow é um agente de voz de código fechado para macOS 26 ou mais recente em Apple silicon: você pressiona a barra de espaço e diz o que quer, e ele abre apps, clica, digita e pesquisa; segundo o site, o reconhecimento de voz, a leitura da tela e o modelo integrado rodam no seu Mac, sem chave de API e sem telemetria.** Um modelo maior opcional exige sua própria chave de API ou um servidor Ollama ou compatível com OpenAI, e então o pedido e uma descrição em texto da tela vão para esse provedor. O app exige uma conta Vegaflow, o site não informa preço nem endereço da empresa, e esta análise se baseia no site, nas políticas e no feed de atualizações, não em teste prático.",
+    "leadAnswerBlock": "**Com o Vegaflow você controla o Mac pela voz: aperte Espaço, diga o que quer e ele abre apps, clica, digita e pesquisa, com um modelo integrado que, segundo o site, roda no Mac sem chave de API.** Exige macOS 26 ou superior em Apple silicon e uma conta Vegaflow; o código é fechado e o site não informa preço.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Vegaflow executa seu modelo de IA no Mac?",
@@ -1919,8 +2279,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "Como configurar o Vegaflow",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Edições e IA",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -1967,6 +2343,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Segundo o site e a política de privacidade, o reconhecimento de voz, a leitura da tela e o modelo integrado rodam no seu Mac, sem telemetria, análises ou relatórios de falhas.",
           "Um modelo maior opcional usa sua própria chave de API (Anthropic, OpenAI, Gemini, DeepSeek e outros) ou um servidor Ollama ou compatível com OpenAI; só os pedidos que o Vegaflow considera necessários são enviados, com uma descrição em texto da sua tela.",
           "Ele controla apps em seu nome: pergunta antes de enviar, pagar ou apagar, e os termos alertam que a IA pode ouvir mal ou ler mal a tela e que não se deve confiar só nela quando um erro sai caro."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Com base no site, na política de privacidade, nos termos e no canal de atualização. A PromptQuorum não instalou nem testou o Vegaflow."
+          }
         ]
       },
       "getIt": {
@@ -2045,12 +2427,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Segundo a política de privacidade, ele precisa das permissões do macOS Microfone, Reconhecimento de Fala, Acessibilidade e Gravação de Tela. O site mostra exemplos como abrir o Safari, pesquisar no YouTube, reproduzir o primeiro vídeo e colocar uma janela na metade esquerda."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Vegaflow",
+        "numberedItems": [
+          "Baixe o app para Mac em [vegaflow.dev/download](https://vegaflow.dev/download).",
+          "Instale e entre com uma conta Vegaflow.",
+          "Permita Microfone, Reconhecimento de Fala, Acessibilidade e Gravação de Tela.",
+          "Deixe os modelos integrados baixarem uma vez, no primeiro uso.",
+          "Aperte Espaço, diga o pedido e confirme o que enviar, pagar ou apagar."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**Mac:** Apple silicon com macOS 26 ou superior.",
+          "**Download:** o canal de atualização lista um arquivo de cerca de 600 MB para a 0.2.11; os modelos vêm depois.",
+          "**Memória:** o site não informa requisito de RAM."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "Modelo e fluxo de dados",
         "content": [
-          "**Por padrão, o Vegaflow mantém todo o ciclo no Mac: um modelo de voz no Mac reconhece sua voz, o app lê a janela em primeiro plano pela acessibilidade do macOS e um modelo integrado decide o que fazer.** A política de privacidade diz que o áudio não é gravado nem guardado e que nenhuma captura de tela é mantida.",
-          "A PromptQuorum não instalou o Vegaflow nem executou seu modelo."
+          "**Por padrão, o Vegaflow mantém todo o ciclo no Mac: um modelo de voz no Mac reconhece sua voz, o app lê a janela em primeiro plano pela acessibilidade do macOS e um modelo integrado decide o que fazer.** A política de privacidade diz que o áudio não é gravado nem guardado e que nenhuma captura de tela é mantida."
         ],
         "columns": [
           "Item",
@@ -2079,6 +2480,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Apps e web:** “open Safari” e depois “search YouTube for rain sounds”.",
+          "**Reprodução:** “play the first video” ou “pause”.",
+          "**Janelas:** “put this window on the left half”."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Um recurso para de funcionar.** Segundo a política, desativar uma das quatro permissões desliga os recursos que dependem dela.",
+          "**Desinstalar não apaga o registro.** Feche o app e remova `~/Library/Application Support/Vegaflow`.",
+          "**Servidor próprio nem sempre é privado.** Se outra pessoa o opera, o pedido e o texto da tela vão para lá, sob os termos dela."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
@@ -2091,7 +2510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Se você adicionar sua própria chave ou servidor, depois que você termina de falar seu pedido e uma descrição em texto da tela (nomes de botões, títulos de janelas, texto selecionado) vão para esse provedor, só nos pedidos que o Vegaflow decide que precisam, sob os termos dele e por sua conta.",
           "Um registro em texto dos seus pedidos e o que o app aprende sobre seus apps e páginas ficam na própria pasta no seu Mac, limitados a alguns megabytes; remover o app não os apaga.",
           "Segundo os termos, você é responsável pelo que pede, o app espera seu OK antes de enviar, pagar ou apagar, e a IA pode ouvir mal ou ler mal a tela.",
-          "A política e os termos não citam empresa, endereço nem lei aplicável, e o software é de código fechado, então essas afirmações não podem ser verificadas no código. A PromptQuorum não inspecionou o tráfego de rede."
+          "A política e os termos não citam empresa, endereço nem lei aplicável, e o software é de código fechado, então essas afirmações não podem ser verificadas no código."
         ]
       },
       "vsAlternatives": {
@@ -2147,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Vegaflow serve para usuários de Mac com Apple silicon e macOS 26 que querem controlar apps por voz com um modelo no dispositivo e aceitam uma conta e software de código fechado.",
-          "As ressalvas: ele só funciona em Macs com macOS 26 e Apple silicon, é de código fechado e sem preço, empresa ou lei aplicável informados, exige permissões amplas, incluindo Acessibilidade e Gravação de Tela, pode errar segundo seus próprios termos e não foi testado na prática."
+          "As ressalvas: ele só funciona em Macs com macOS 26 e Apple silicon, é de código fechado e sem preço, empresa ou lei aplicável informados, exige permissões amplas, incluindo Acessibilidade e Gravação de Tela e pode errar segundo seus próprios termos."
         ]
       },
       "sources": {
@@ -2170,7 +2589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2178,11 +2597,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-ar.webp",
-    "title": "مراجعة Vegaflow: وكيل صوتي خاص لنظام macOS بنموذج مدمج يعمل على الجهاز",
-    "seoTitle": "مراجعة Vegaflow: وكيل صوتي خاص لـMac بنموذج على الجهاز",
+    "title": "مراجعة Vegaflow: اضغط المسافة ودع Mac ينفذ",
+    "seoTitle": "مراجعة Vegaflow: اضغط المسافة ودع Mac ينفذ",
     "intro": "Vegaflow وكيل صوتي لأجهزة Mac: تضغط مفتاح المسافة وتقول ما تريد فيفتح التطبيقات وينقر ويكتب ويبحث نيابةً عنك. وبحسب موقعه يعمل التعرف على الصوت وقراءة الشاشة والنموذج المدمج على جهاز Mac لديك، ولا يوجد قياس عن بُعد، ويحتاج النموذج الأكبر الاختياري إلى مفتاح API أو خادم خاص بك. وهو برنامج مغلق المصدر لنظام macOS 26 أو أحدث على Apple silicon. تغطي المراجعة النموذج وتدفق البيانات والقيود.",
-    "metaDescription": "Vegaflow وكيل صوتي مغلق المصدر لنظام macOS 26 على Apple silicon: نموذج مدمج على الجهاز ينقر ويكتب ويبحث بالصوت. راجعنا تدفق البيانات والحساب وضوابط الأمان والقيود.",
-    "twitterDescription": "مراجعة Vegaflow: وكيل صوتي لـMac بنموذج مدمج على الجهاز، بلا قياس عن بُعد بحسب موقعه؛ مغلق المصدر ويتطلب حسابًا. المصادر مراجَعة ولم يُختبر عمليًا.",
+    "metaDescription": "Vegaflow وكيل صوتي لأجهزة Mac: اضغط المسافة وقل المهمة فيفتح التطبيقات وينقر ويكتب بنموذج مدمج على الجهاز، دون قياس عن بُعد بحسب موقعه.",
+    "twitterDescription": "Vegaflow وكيل صوتي لأجهزة Mac: اضغط المسافة وقل المهمة فيفتح التطبيقات وينقر ويكتب بنموذج مدمج على الجهاز، دون قياس عن بُعد بحسب موقعه.",
     "audience": "مستخدمو Mac على Apple silicon مع macOS 26 الذين يريدون التحكم بالتطبيقات بالصوت عبر نموذج على الجهاز ويحتاجون إلى معرفة ما يبقى على Mac وما يتطلب حسابًا وما هو مغلق المصدر.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2197,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow وكيل صوتي مغلق المصدر لنظام macOS 26 أو أحدث على Apple silicon: تضغط مفتاح المسافة وتقول ما تريد فيفتح التطبيقات وينقر ويكتب ويبحث؛ وبحسب موقعه يعمل التعرف على الصوت وقراءة الشاشة والنموذج المدمج على جهاز Mac لديك، دون مفتاح API ودون قياس عن بُعد.** يحتاج النموذج الأكبر الاختياري إلى مفتاح API خاص بك أو خادم Ollama أو خادم متوافق مع OpenAI، وعندها يذهب الطلب ووصف نصي للشاشة إلى ذلك المزوّد. يتطلب التطبيق حساب Vegaflow، ولا يذكر الموقع سعرًا ولا عنوانًا للشركة، وتستند المراجعة إلى الموقع وسياساته وتغذية التحديثات، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**يتيح Vegaflow التحكم في Mac بالصوت: اضغط المسافة وقل ما تريد فيفتح التطبيقات وينقر ويكتب ويبحث، بنموذج مدمج يعمل على الجهاز دون مفتاح API بحسب موقعه.** يتطلب macOS 26 أو أحدث على Apple silicon وحساب Vegaflow؛ وهو مغلق المصدر ولا يذكر الموقع سعرًا.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Vegaflow نموذج الذكاء الاصطناعي على جهاز Mac؟",
@@ -2228,8 +2647,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "إعداد Vegaflow",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "الإصدارات والذكاء",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2276,6 +2711,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بحسب الموقع وسياسة الخصوصية يعمل التعرف على الصوت وقراءة الشاشة والنموذج المدمج على جهاز Mac لديك، دون قياس عن بُعد أو تحليلات أو تقارير أعطال.",
           "يستخدم النموذج الأكبر الاختياري مفتاح API خاصًا بك (Anthropic وOpenAI وGemini وDeepSeek وغيرها) أو خادم Ollama أو خادمًا متوافقًا مع OpenAI؛ ولا تُرسل إلا الطلبات التي يرى Vegaflow أنها تحتاج إليه، مع وصف نصي لشاشتك.",
           "يتحكم في التطبيقات نيابةً عنك: يسأل قبل الإرسال أو الدفع أو الحذف، وتحذّر الشروط من أن الذكاء الاصطناعي قد يسيء السمع أو قراءة الشاشة وألا يُعتمد عليه وحده حين يكون الخطأ مكلفًا."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "يستند إلى الموقع وسياسة الخصوصية وشروط الاستخدام وموجز التحديثات. لم يثبّت PromptQuorum تطبيق Vegaflow ولم يختبره."
+          }
         ]
       },
       "getIt": {
@@ -2354,12 +2795,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "وبحسب سياسة الخصوصية يحتاج إلى أذونات macOS التالية: الميكروفون والتعرف على الكلام وإمكانية الوصول وتسجيل الشاشة. ويعرض الموقع أمثلة مثل فتح Safari والبحث في YouTube وتشغيل أول فيديو ووضع نافذة في النصف الأيسر."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Vegaflow",
+        "numberedItems": [
+          "نزّل تطبيق Mac من [vegaflow.dev/download](https://vegaflow.dev/download).",
+          "ثبّته وسجّل الدخول بحساب Vegaflow.",
+          "اسمح بالميكروفون والتعرف على الكلام وإمكانية الوصول وتسجيل الشاشة.",
+          "دع النماذج المدمجة تُنزَّل مرة واحدة عند أول حاجة.",
+          "اضغط المسافة وقل طلبك وأكّد ما يرسل أو يدفع أو يحذف."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**الجهاز:** Apple silicon ونظام macOS 26 أو أحدث.",
+          "**التنزيل:** يذكر موجز التحديثات ملفًا بحجم نحو 600 MB للإصدار 0.2.11، والنماذج تأتي لاحقًا.",
+          "**الذاكرة:** لا يذكر الموقع متطلبًا للذاكرة."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "النموذج وتدفق البيانات",
         "content": [
-          "**افتراضيًا يُبقي Vegaflow الحلقة كلها على جهاز Mac: نموذج صوتي على الجهاز يتعرف على صوتك، ويقرأ التطبيق النافذة الأمامية عبر إمكانية الوصول في macOS، ويقرر نموذج مدمج ما يجب فعله.** وتقول سياسة الخصوصية إن الصوت لا يُسجَّل ولا يُحفظ ولا تُحتفظ لقطات الشاشة.",
-          "لم تثبّت PromptQuorum تطبيق Vegaflow ولم تشغّل نموذجه."
+          "**افتراضيًا يُبقي Vegaflow الحلقة كلها على جهاز Mac: نموذج صوتي على الجهاز يتعرف على صوتك، ويقرأ التطبيق النافذة الأمامية عبر إمكانية الوصول في macOS، ويقرر نموذج مدمج ما يجب فعله.** وتقول سياسة الخصوصية إن الصوت لا يُسجَّل ولا يُحفظ ولا تُحتفظ لقطات الشاشة."
         ],
         "columns": [
           "البند",
@@ -2388,6 +2848,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**التطبيقات والويب:** «open Safari» ثم «search YouTube for rain sounds».",
+          "**التشغيل:** «play the first video» أو «pause».",
+          "**النوافذ:** «put this window on the left half»."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**توقف ميزة ما.** تقول سياسة الخصوصية إن إيقاف أحد أذونات Mac الأربعة يعطّل الميزات المرتبطة به.",
+          "**إلغاء التثبيت لا يمسح السجل.** أغلق التطبيق واحذف `~/Library/Application Support/Vegaflow`.",
+          "**الخادم الخاص ليس خاصًا دائمًا.** إذا كان يشغّله غيرك فإن الطلب ونص الشاشة يذهبان إليه وفق شروطه."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
@@ -2400,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "إذا أضفت مفتاحك أو خادمك الخاص، فبعد أن تنتهي من الكلام يذهب طلبك ووصف نصي للشاشة (أسماء الأزرار وعناوين النوافذ والنص المحدد) إلى ذلك المزوّد للطلبات التي يقرر Vegaflow أنها تحتاج إليه، وفق شروطه وعلى نفقتك.",
           "يبقى سجل نصي لطلباتك وما يتعلمه التطبيق عن تطبيقاتك وصفحاتك في مجلده على جهاز Mac بحدّ أقصى بضعة ميغابايت؛ ولا يؤدي حذف التطبيق وحده إلى مسحه.",
           "بحسب شروط الاستخدام أنت مسؤول عما تطلبه، وينتظر التطبيق موافقتك قبل الإرسال أو الدفع أو الحذف، وقد يسيء الذكاء الاصطناعي سماعك أو قراءة الشاشة.",
-          "لا تذكر السياسة ولا الشروط شركة أو عنوانًا أو قانونًا واجب التطبيق، والبرنامج مغلق المصدر، فلا يمكن التحقق من هذه الأقوال في الشيفرة. ولم تفحص PromptQuorum حركة الشبكة."
+          "لا تذكر السياسة ولا الشروط شركة أو عنوانًا أو قانونًا واجب التطبيق، والبرنامج مغلق المصدر، فلا يمكن التحقق من هذه الأقوال في الشيفرة."
         ]
       },
       "vsAlternatives": {
@@ -2456,7 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Vegaflow مستخدمي Mac على Apple silicon مع macOS 26 الذين يريدون التحكم بالتطبيقات بالصوت عبر نموذج على الجهاز ويقبلون الحساب والبرنامج مغلق المصدر.",
-          "التحفظات: يعمل فقط على أجهزة Mac بنظام macOS 26 وApple silicon، وهو مغلق المصدر دون ذكر السعر أو الشركة أو القانون الواجب التطبيق، ويحتاج إلى أذونات واسعة منها إمكانية الوصول وتسجيل الشاشة، وقد يخطئ بحسب شروطه نفسها، ولم يُختبر عمليًا."
+          "التحفظات: يعمل فقط على أجهزة Mac بنظام macOS 26 وApple silicon، وهو مغلق المصدر دون ذكر السعر أو الشركة أو القانون الواجب التطبيق، ويحتاج إلى أذونات واسعة منها إمكانية الوصول وتسجيل الشاشة، وقد يخطئ بحسب شروطه نفسها."
         ]
       },
       "sources": {
@@ -2479,7 +2957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2487,11 +2965,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/vegaflow-review-hero-ko.webp",
-    "title": "Vegaflow 리뷰: 기기 내장 모델로 동작하는 macOS용 프라이빗 음성 에이전트",
-    "seoTitle": "Vegaflow 리뷰: 프라이빗 Mac 음성 에이전트, 온디바이스 모델",
+    "title": "Vegaflow 리뷰: 스페이스를 누르면 Mac이 실행",
+    "seoTitle": "Vegaflow 리뷰: 스페이스를 누르면 Mac이 실행",
     "intro": "Vegaflow는 Mac용 음성 에이전트입니다. 스페이스바를 누르고 원하는 것을 말하면 앱을 열고, 클릭하고, 입력하고, 검색해 줍니다. 공식 웹사이트에 따르면 음성 인식, 화면 읽기, 내장 모델이 모두 내 Mac에서 실행되고 텔레메트리가 없으며, 더 큰 모델을 쓰려면 내 API 키나 서버가 필요합니다. Apple silicon의 macOS 26 이상을 위한 비공개 소스 소프트웨어입니다. 이 리뷰에서는 모델, 데이터 흐름, 제약을 다룹니다.",
-    "metaDescription": "Vegaflow는 Apple silicon의 macOS 26용 비공개 소스 음성 에이전트로, 내장 온디바이스 모델이 음성으로 클릭, 입력, 검색을 합니다. 데이터 흐름, 계정, 안전 장치, 제약을 확인했습니다.",
-    "twitterDescription": "Vegaflow 리뷰: 내장 온디바이스 모델을 쓰는 Mac 음성 에이전트, 웹사이트에 따르면 텔레메트리 없음. 비공개 소스이며 계정 필요. 출처 확인 완료, 직접 테스트하지 않음.",
+    "metaDescription": "Vegaflow는 Mac용 음성 에이전트입니다. 스페이스바를 누르고 말하면 내장 온디바이스 모델로 앱을 열고 클릭하고 입력합니다. 웹사이트에 따르면 텔레메트리가 없습니다.",
+    "twitterDescription": "Vegaflow는 Mac용 음성 에이전트입니다. 스페이스바를 누르고 말하면 내장 온디바이스 모델로 앱을 열고 클릭하고 입력합니다. 웹사이트에 따르면 텔레메트리가 없습니다.",
     "audience": "Apple silicon과 macOS 26을 쓰는 Mac 사용자로, 온디바이스 모델로 음성 제어를 하고 싶으며 Mac에 남는 것, 계정이 필요한 것, 비공개 소스인 부분을 알아야 하는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2506,7 +2984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Vegaflow는 Apple silicon의 macOS 26 이상용 비공개 소스 음성 에이전트로, 스페이스바를 누르고 원하는 것을 말하면 앱을 열고 클릭하고 입력하고 검색합니다. 웹사이트에 따르면 음성 인식, 화면 읽기, 내장 모델이 모두 내 Mac에서 실행되며 API 키도 텔레메트리도 필요 없습니다.** 더 큰 모델을 쓰려면 내 API 키나 Ollama 또는 OpenAI 호환 서버가 필요하며, 이 경우 요청과 화면의 텍스트 설명이 해당 제공업체로 전송됩니다. 앱에는 Vegaflow 계정이 필요하고, 사이트에는 가격과 회사 주소가 나와 있지 않으며, 이 리뷰는 웹사이트, 정책, 업데이트 피드를 바탕으로 했고 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**Vegaflow로 Mac을 음성으로 다룰 수 있습니다. 스페이스바를 누르고 말하면 앱을 열고 클릭, 입력, 검색하며, 웹사이트에 따르면 내장 모델은 API 키 없이 Mac에서 실행됩니다.** Apple silicon의 macOS 26 이상과 Vegaflow 계정이 필요합니다. 비공개 소스이며 웹사이트에 가격은 없습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Vegaflow는 AI 모델을 Mac에서 실행합니까?",
@@ -2537,8 +3015,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-vegaflow"
       },
       {
+        "label": "Vegaflow 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "에디션과 AI",
         "anchor": "model-and-data-flow"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2585,6 +3079,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "웹사이트와 개인정보 처리방침에 따르면 음성 인식, 화면 읽기, 내장 모델이 내 Mac에서 실행되며 텔레메트리, 분석, 충돌 보고가 없습니다.",
           "더 큰 모델은 선택 사항으로 내 API 키(Anthropic, OpenAI, Gemini, DeepSeek 등)나 Ollama 또는 OpenAI 호환 서버를 씁니다. Vegaflow가 필요하다고 판단한 요청만 화면의 텍스트 설명과 함께 전송됩니다.",
           "내 대신 앱을 조작합니다. 전송, 결제, 삭제 전에 먼저 묻고, 약관은 AI가 잘못 듣거나 화면을 잘못 읽을 수 있으며 실수가 큰 비용이 되는 경우에는 AI에만 의존하지 말라고 경고합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "웹사이트, 개인정보처리방침, 이용약관, 업데이트 피드를 바탕으로 합니다. PromptQuorum은 Vegaflow를 설치하거나 테스트하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2663,12 +3163,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개인정보 처리방침에 따르면 macOS 권한으로 마이크, 음성 인식, 손쉬운 사용, 화면 기록이 필요합니다. 웹사이트에는 Safari 열기, YouTube 검색, 첫 번째 동영상 재생, 창을 왼쪽 절반에 놓기 같은 예시가 나와 있습니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Vegaflow 설정 방법",
+        "numberedItems": [
+          "[vegaflow.dev/download](https://vegaflow.dev/download)에서 Mac 앱을 받습니다.",
+          "설치한 뒤 Vegaflow 계정으로 로그인합니다.",
+          "마이크, 음성 인식, 손쉬운 사용, 화면 녹화 권한을 허용합니다.",
+          "내장 모델은 처음 필요할 때 한 번 내려받습니다.",
+          "스페이스바를 누르고 요청을 말하며, 전송·결제·삭제는 확인합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**Mac:** Apple silicon, macOS 26 이상.",
+          "**다운로드:** 업데이트 피드에는 0.2.11 파일이 약 600 MB로 나와 있고 모델은 나중에 받습니다.",
+          "**메모리:** 웹사이트에 RAM 요구 사항은 없습니다."
+        ]
+      },
       "details": {
         "id": "model-and-data-flow",
         "title": "모델과 데이터 흐름",
         "content": [
-          "**기본적으로 Vegaflow는 전체 과정을 Mac 안에 둡니다. Mac의 음성 모델이 목소리를 인식하고, 앱이 macOS 접근성으로 맨 앞 창을 읽으며, 내장 모델이 무엇을 할지 결정합니다.** 개인정보 처리방침에 따르면 오디오는 녹음하거나 보관하지 않고 스크린샷도 보관하지 않습니다.",
-          "PromptQuorum은 Vegaflow를 설치하지 않았고 그 모델을 실행해 보지도 않았습니다."
+          "**기본적으로 Vegaflow는 전체 과정을 Mac 안에 둡니다. Mac의 음성 모델이 목소리를 인식하고, 앱이 macOS 접근성으로 맨 앞 창을 읽으며, 내장 모델이 무엇을 할지 결정합니다.** 개인정보 처리방침에 따르면 오디오는 녹음하거나 보관하지 않고 스크린샷도 보관하지 않습니다."
         ],
         "columns": [
           "항목",
@@ -2697,6 +3216,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**앱과 웹:** “open Safari” 다음 “search YouTube for rain sounds”.",
+          "**재생:** “play the first video” 또는 “pause”.",
+          "**창:** “put this window on the left half”."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**기능이 멈춤.** 개인정보처리방침에 따르면 네 가지 Mac 권한 중 하나를 끄면 해당 기능이 중지됩니다.",
+          "**삭제해도 로그는 남음.** 앱을 종료하고 `~/Library/Application Support/Vegaflow`를 지웁니다.",
+          "**직접 지정한 서버가 항상 비공개는 아님.** 타인이 운영하면 요청과 화면 텍스트가 그곳의 약관에 따라 전송됩니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
@@ -2709,7 +3246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "내 키나 서버를 추가하면, 말을 마친 뒤 Vegaflow가 필요하다고 판단한 요청에 대해 요청과 화면의 텍스트 설명(버튼 이름, 창 제목, 선택한 텍스트)이 해당 제공업체의 약관에 따라 내 비용으로 그 제공업체에 전송됩니다.",
           "요청의 텍스트 로그와 앱이 내 앱과 페이지에 대해 학습한 내용은 Mac의 앱 전용 폴더에 몇 MB 한도로 저장됩니다. 앱만 삭제해서는 지워지지 않습니다.",
           "이용약관에 따르면 요청한 내용은 사용자의 책임이고, 전송, 결제, 삭제 전에는 사용자의 확인을 기다리며, AI는 잘못 듣거나 화면을 잘못 읽을 수 있습니다.",
-          "방침과 약관에는 회사, 주소, 준거법이 나와 있지 않고 소프트웨어는 비공개 소스여서 이런 설명을 코드로 확인할 수 없습니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "방침과 약관에는 회사, 주소, 준거법이 나와 있지 않고 소프트웨어는 비공개 소스여서 이런 설명을 코드로 확인할 수 없습니다."
         ]
       },
       "vsAlternatives": {
@@ -2765,7 +3302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Vegaflow는 Apple silicon과 macOS 26의 Mac에서 온디바이스 모델로 앱을 음성 제어하고 싶고 계정과 비공개 소스 소프트웨어를 받아들일 수 있는 사용자에게 맞습니다.",
-          "유의할 점: macOS 26과 Apple silicon의 Mac에서만 동작하고, 비공개 소스이며 가격, 회사, 준거법이 나와 있지 않고, 손쉬운 사용과 화면 기록을 포함한 폭넓은 권한이 필요하며, 자체 약관에서도 실수할 수 있다고 하고, 직접 테스트하지 않았습니다."
+          "유의할 점: macOS 26과 Apple silicon의 Mac에서만 동작하고, 비공개 소스이며 가격, 회사, 준거법이 나와 있지 않고, 손쉬운 사용과 화면 기록을 포함한 폭넓은 권한이 필요하며, 자체 약관에서도 실수할 수 있다고 합니다."
         ]
       },
       "sources": {
@@ -2787,5 +3324,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

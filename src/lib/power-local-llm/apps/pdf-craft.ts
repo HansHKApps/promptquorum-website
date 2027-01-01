@@ -16,7 +16,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium', // library free; hosted service and vendor OCR are billed
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true },
-  stars: 6953, // GitHub API 2026-12-25
+  stars: 6979, // GitHub API 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['docs'],
@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.7.1', versionSourceUrl: 'https://pypi.org/project/pdf-craft/2.7.1/' },
   verdict: 'Best for Python users converting scanned books who have an NVIDIA CUDA GPU or accept sending pages to an OCR service; the default install and the hosted website are not local, and PromptQuorum did not test conversion quality.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-18', // newer of release 2.7.1 (2026-12-12) and last commit (2026-12-18)
+  lastUpstreamUpdate: '2026-12-28', // latest code commit (read 2027-01-01); release 2.7.1 is 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/oomol-lab/pdf-craft/commits/main',
 }

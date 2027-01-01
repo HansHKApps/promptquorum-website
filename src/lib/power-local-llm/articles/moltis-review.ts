@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-en.webp",
-    "title": "Moltis Review: Personal AI Agent Server with Local Model Support",
-    "seoTitle": "Moltis Review: Personal AI Agent Server for Ollama",
+    "title": "Moltis Review: One Rust Binary for Your Personal AI Agent",
+    "seoTitle": "Moltis Review: One Rust Binary for Your Personal AI Agent",
     "intro": "Moltis is an open-source personal AI agent server written in Rust and shipped as a single binary. It adds voice input and output, long-term memory, sandboxed command execution, MCP and chat channels, and can use local models through Ollama, LM Studio or built-in GGUF support. This review covers installation, local models, data handling and alternatives.",
-    "metaDescription": "Moltis is an MIT-licensed personal AI agent server in one Rust binary with voice, memory, sandboxed commands, MCP and chat channels. Works with Ollama.",
-    "twitterDescription": "Moltis review: an open-source personal AI agent server in one Rust binary with voice and local models via Ollama. Sources checked, not hands-on tested.",
+    "metaDescription": "Moltis is a free MIT-licensed agent server in one Rust binary that can run GGUF models itself or use Ollama, with voice, memory and sandboxed tools.",
+    "twitterDescription": "Moltis is a free MIT-licensed agent server in one Rust binary that can run GGUF models itself or use Ollama, with voice, memory and sandboxed tools.",
     "audience": "People comfortable with a self-hosted server who want one agent with voice, memory, sandboxed commands and chat channels and who accept that the project calls itself alpha.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,12 +34,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis is an MIT-licensed personal AI agent server that ships as one Rust binary and can use local models through Ollama, LM Studio or built-in GGUF support, but the project calls itself alpha.** The software is free; model usage is billed by the provider you pick, or costs only your own hardware with a local model. This review is based on the repository, documentation and website, not on hands-on testing.",
+    "leadAnswerBlock": "**Moltis is an MIT-licensed personal AI agent server in one Rust binary that can run GGUF models itself or use Ollama or LM Studio, on hardware you own.** **The project’s website asks you to treat it as alpha.** The software is free; model usage is billed by the provider you pick, or costs only your own hardware with a local model.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Moltis work with local models?",
         "answer": "Yes, per the documentation. Moltis detects Ollama at its default local address, works with LM Studio or any OpenAI-compatible local server and can run GGUF models itself; the docs say the built-in local models have no tool calling.",
         "bullets": [
+          "One Rust binary that can run GGUF models itself.",
           "Free MIT-licensed server: install script, Homebrew, Docker, or signed desktop and CLI builds.",
           "Voice input and output with cloud and local speech providers, plus memory, scheduling and sandboxed commands.",
           "The website tells readers to treat Moltis as alpha and to avoid giving it broad system access."
@@ -65,8 +66,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "How to Set Up Moltis",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Models and Local Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,6 +131,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voice: 8 text-to-speech and 7 speech-to-text providers, cloud and local.",
           "Channels and tools: Telegram, Signal, WhatsApp, Discord, Teams, Slack, Matrix and Nostr, plus MCP servers, browser automation and cron jobs.",
           "The latest stable release is 20261023.01 from 23 October 2026; the repository still received commits on 22 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Moltis; this review rests on its repository, documentation and website."
+          }
         ]
       },
       "getIt": {
@@ -197,6 +220,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Messages can arrive from Telegram, Signal, WhatsApp, Discord, Microsoft Teams, Slack, Matrix and Nostr. Native iOS and Android clients and a macOS desktop app connect to a running server."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Moltis",
+        "content": [
+          "**The order follows the official quickstart.**"
+        ],
+        "numberedItems": [
+          "Install with `curl -fsSL https://www.moltis.org/install.sh | sh` or `brew install moltis-org/tap/moltis`.",
+          "Start it with `moltis` and open the address shown, by default `http://localhost:13131`.",
+          "Open Settings, then Providers, and add a provider, Ollama, or Local LLM with a model from the list or Hugging Face.",
+          "Open the Chat tab and send a first message.",
+          "Optional: connect Telegram or Discord, or add MCP servers."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "The [local model docs](https://docs.moltis.org/local-llm.html) suggest model sizes by RAM: about 1B models at 4 GB, 3B at 8 GB, 7B to 8B at 16 GB and 14B from 32 GB.",
+          "GPU acceleration: Metal on macOS; CUDA and Vulkan need a build with the matching feature.",
+          "MLX models run on Apple Silicon Macs only."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Models and Local Setup",
@@ -226,11 +272,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**A chat-app assistant:** message your agent from Telegram or Discord.",
+          "**Small automations:** schedule recurring tasks with cron and let tools run in the sandbox.",
+          "**Extra tools:** connect MCP servers, for example for a code host."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting tool use from the built-in local model.** The docs say it cannot call tools, so file operations, shell commands and memory search are off.",
+          "**Loading a model too large for your RAM.** The docs advise a smaller tier or a stronger quantisation when memory runs out.",
+          "**Building without the GPU feature.** CUDA and Vulkan are not in every build; check before blaming slow replies."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The README says your keys never leave your machine and that every command runs in a sandboxed container, never on your host; PromptQuorum did not verify these claims or inspect network traffic.** Prompts still go to whichever model provider you connect."
+          "**The README says your keys never leave your machine and that every command runs in a sandboxed container, never on your host.** Prompts still go to whichever model provider you connect."
         ],
         "items": [
           "With Ollama, LM Studio or a built-in GGUF model, inference can stay on your own machine; with a cloud provider, prompts go to that provider, and chat-channel messages pass through the service you connect, such as Telegram or Slack.",
@@ -289,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does it speak and listen?",
-            "a": "The README lists voice input and output with 8 text-to-speech and 7 speech-to-text providers, and the website says both cloud and local providers are supported; PromptQuorum did not test the voice quality."
+            "a": "The README lists voice input and output with 8 text-to-speech and 7 speech-to-text providers, and the website says both cloud and local providers are supported."
           },
           {
             "q": "Is Moltis stable?",
@@ -306,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Moltis suits people comfortable with a self-hosted server who want one agent with voice, memory, sandboxed commands, MCP and chat channels on Ollama, LM Studio or built-in GGUF models.",
-          "The reservations: the project calls itself alpha, built-in local models have no tool calling according to its docs, PromptQuorum found no privacy policy or company details on the website, the latest stable release is from 23 October 2026 and PromptQuorum did not test it."
+          "The reservations: the project calls itself alpha, built-in local models have no tool calling according to its docs, PromptQuorum found no privacy policy or company details on the website, the latest stable release is from 23 October 2026."
         ]
       },
       "sources": {
@@ -316,7 +380,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — features, install commands, security claims.",
           "[Documentation](https://docs.moltis.org) — providers, local models, voice, quickstart.",
           "[Website](https://www.moltis.org) — positioning, voice, alpha notice.",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — version 20261023.01 and installer files."
+          "[Releases](https://github.com/moltis-org/moltis/releases) — version 20261023.01 and installer files.",
+          "[Quickstart](https://docs.moltis.org/quickstart.html) and [local model documentation](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -328,9 +393,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "one Rust binary for a personal AI agent that can run models itself",
+      "fact": "Moltis ships as one Rust binary and can run GGUF models itself or use Ollama or LM Studio.",
+      "sourceUrl": "https://docs.moltis.org/local-llm.html",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -338,11 +409,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-de.webp",
-    "title": "Moltis Test: Persönlicher KI-Agent-Server mit Unterstützung für lokale Modelle",
-    "seoTitle": "Moltis Test: Persönlicher KI-Agent-Server in Rust",
+    "title": "Moltis Review: Ihr KI-Agent als eine Rust-Binärdatei",
+    "seoTitle": "Moltis Review: Ihr KI-Agent als eine Rust-Binärdatei",
     "intro": "Moltis ist ein quelloffener, persönlicher KI-Agent-Server in Rust, der als einzelne Binärdatei kommt. Er bringt Sprachein- und -ausgabe, Langzeitgedächtnis, Befehle in einer Sandbox, MCP und Chat-Kanäle mit und kann lokale Modelle über Ollama, LM Studio oder eingebaute GGUF-Unterstützung nutzen. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
-    "metaDescription": "Moltis: persönlicher KI-Agent-Server (MIT) in einer Rust-Datei mit Sprache, Gedächtnis, Sandbox-Befehlen, MCP und Chat-Kanälen. Lokale Modelle via Ollama.",
-    "twitterDescription": "Moltis im Test: quelloffener persönlicher KI-Agent-Server in einer Rust-Binärdatei, mit Sprache und lokalen Modellen via Ollama. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "Moltis ist ein kostenloser Agent-Server unter MIT-Lizenz in einer Rust-Datei: GGUF-Modelle selbst ausführen oder Ollama nutzen, mit Sprache und Gedächtnis.",
+    "twitterDescription": "Moltis ist ein kostenloser Agent-Server unter MIT-Lizenz in einer Rust-Datei: GGUF-Modelle selbst ausführen oder Ollama nutzen, mit Sprache und Gedächtnis.",
     "audience": "Menschen, die einen selbst gehosteten Server betreiben können und einen Agenten mit Sprache, Gedächtnis, Sandbox-Befehlen und Chat-Kanälen wollen und akzeptieren, dass sich das Projekt selbst als Alpha bezeichnet.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -357,12 +428,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis ist ein persönlicher KI-Agent-Server unter MIT-Lizenz, der als eine Rust-Binärdatei kommt und lokale Modelle über Ollama, LM Studio oder eingebaute GGUF-Unterstützung nutzen kann, doch das Projekt bezeichnet sich selbst als Alpha.** Die Software ist kostenlos; die Modellnutzung rechnet der gewählte Anbieter ab, bei einem lokalen Modell fallen nur Kosten für die eigene Hardware an. Dieser Test stützt sich auf Repository, Dokumentation und Website, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Moltis ist ein persönlicher KI-Agent-Server unter MIT-Lizenz in einer Rust-Binärdatei, der GGUF-Modelle selbst ausführen oder Ollama oder LM Studio nutzen kann, auf eigener Hardware.** **Die Projektwebsite rät, ihn als Alpha zu behandeln.** Die Software ist kostenlos; die Modellnutzung rechnet der gewählte Anbieter ab, bei einem lokalen Modell fallen nur Kosten für die eigene Hardware an.",
     "quickAnswerTop": {
       "de": {
         "question": "Funktioniert Moltis mit lokalen Modellen?",
         "answer": "Ja, laut Dokumentation. Moltis erkennt Ollama an der Standardadresse, arbeitet mit LM Studio oder jedem OpenAI-kompatiblen lokalen Server und kann GGUF-Modelle selbst ausführen; laut Doku unterstützen die eingebauten lokalen Modelle kein Tool Calling.",
         "bullets": [
+          "Eine Rust-Binärdatei, die GGUF-Modelle selbst ausführen kann.",
           "Kostenloser Server unter MIT-Lizenz: Installationsskript, Homebrew, Docker oder signierte Desktop- und CLI-Builds.",
           "Sprachein- und -ausgabe mit Cloud- und lokalen Sprachanbietern, dazu Gedächtnis, Zeitplanung und Befehle in einer Sandbox.",
           "Die Website rät, Moltis als Alpha zu behandeln und ihm keinen weitreichenden Systemzugriff zu geben."
@@ -388,8 +460,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Moltis einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelle und lokale Einrichtung",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -437,6 +525,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sprache: 8 Text-to-Speech- und 7 Speech-to-Text-Anbieter, Cloud und lokal.",
           "Kanäle und Werkzeuge: Telegram, Signal, WhatsApp, Discord, Teams, Slack, Matrix und Nostr, dazu MCP-Server, Browser-Automatisierung und Cron-Jobs.",
           "Das jüngste stabile Release ist 20261023.01 vom 23. Oktober 2026; im Repository gab es am 22. Dezember 2026 weiter Commits."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Moltis nicht selbst ausprobiert; diese Rezension stützt sich auf Repository, Dokumentation und Website."
+          }
         ]
       },
       "getIt": {
@@ -520,6 +614,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Nachrichten können aus Telegram, Signal, WhatsApp, Discord, Microsoft Teams, Slack, Matrix und Nostr kommen. Native iOS- und Android-Clients sowie eine macOS-Desktop-App verbinden sich mit einem laufenden Server."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Moltis einrichten",
+        "content": [
+          "**Die Reihenfolge folgt dem offiziellen Quickstart.**"
+        ],
+        "numberedItems": [
+          "Mit `curl -fsSL https://www.moltis.org/install.sh | sh` oder `brew install moltis-org/tap/moltis` installieren.",
+          "Mit `moltis` starten und die angezeigte Adresse öffnen, standardmäßig `http://localhost:13131`.",
+          "Unter Settings → Providers einen Anbieter, Ollama oder Local LLM mit einem Modell aus der Liste oder von Hugging Face hinzufügen.",
+          "Den Tab Chat öffnen und eine erste Nachricht senden.",
+          "Optional: Telegram oder Discord anbinden oder MCP-Server hinzufügen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "Die [Doku zu lokalen Modellen](https://docs.moltis.org/local-llm.html) empfiehlt nach Arbeitsspeicher: etwa 1B-Modelle bei 4 GB, 3B bei 8 GB, 7B bis 8B bei 16 GB und 14B ab 32 GB.",
+          "GPU-Beschleunigung: Metal unter macOS; CUDA und Vulkan brauchen einen Build mit der passenden Funktion.",
+          "MLX-Modelle laufen nur auf Macs mit Apple Silicon."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelle und lokale Einrichtung",
@@ -549,11 +666,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Assistent in der Chat-App:** den Agenten per Telegram oder Discord anschreiben.",
+          "**Kleine Automationen:** wiederkehrende Aufgaben per Cron planen und Werkzeuge in der Sandbox laufen lassen.",
+          "**Zusätzliche Werkzeuge:** MCP-Server anbinden, etwa für eine Code-Plattform."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Werkzeugnutzung vom eingebauten lokalen Modell erwarten.** Laut Doku kann es keine Werkzeuge aufrufen; Dateioperationen, Shell-Befehle und Gedächtnissuche sind dann aus.",
+          "**Ein zu großes Modell laden.** Bei Speichermangel rät die Doku zu einer kleineren Stufe oder stärkerer Quantisierung.",
+          "**Ohne GPU-Funktion bauen.** CUDA und Vulkan stecken nicht in jedem Build; vor der Fehlersuche bei Langsamkeit prüfen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut README verlassen Ihre Schlüssel nie Ihren Rechner, und jeder Befehl läuft in einem Sandbox-Container, nie auf Ihrem Host; PromptQuorum hat diese Angaben nicht überprüft und den Datenverkehr nicht untersucht.** Prompts gehen weiterhin an den Modellanbieter, den Sie anbinden."
+          "**Laut README verlassen Ihre Schlüssel nie Ihren Rechner, und jeder Befehl läuft in einem Sandbox-Container, nie auf Ihrem Host.** Prompts gehen weiterhin an den Modellanbieter, den Sie anbinden."
         ],
         "items": [
           "Mit Ollama, LM Studio oder einem eingebauten GGUF-Modell kann die Inferenz auf Ihrem eigenen Rechner bleiben; bei einem Cloud-Anbieter gehen Prompts an diesen Anbieter, und Chat-Nachrichten laufen über den angebundenen Dienst wie Telegram oder Slack.",
@@ -612,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann es sprechen und zuhören?",
-            "a": "Das README nennt Sprachein- und -ausgabe mit 8 Text-to-Speech- und 7 Speech-to-Text-Anbietern, und laut Website werden Cloud- und lokale Anbieter unterstützt; die Sprachqualität hat PromptQuorum nicht getestet."
+            "a": "Das README nennt Sprachein- und -ausgabe mit 8 Text-to-Speech- und 7 Speech-to-Text-Anbietern, und laut Website werden Cloud- und lokale Anbieter unterstützt."
           },
           {
             "q": "Ist Moltis stabil?",
@@ -629,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Moltis eignet sich für Menschen, die einen selbst gehosteten Server betreiben können und einen Agenten mit Sprache, Gedächtnis, Sandbox-Befehlen, MCP und Chat-Kanälen auf Ollama, LM Studio oder eingebauten GGUF-Modellen wollen.",
-          "Die Vorbehalte: Das Projekt nennt sich Alpha, eingebaute lokale Modelle haben laut Doku kein Tool Calling, PromptQuorum fand auf der Website weder Datenschutzerklärung noch Firmenangaben, das jüngste stabile Release stammt vom 23. Oktober 2026, und PromptQuorum hat die Software nicht getestet."
+          "Die Vorbehalte: Das Projekt nennt sich Alpha, eingebaute lokale Modelle haben laut Doku kein Tool Calling, PromptQuorum fand auf der Website weder Datenschutzerklärung noch Firmenangaben, das jüngste stabile Release stammt vom 23. Oktober 2026."
         ]
       },
       "sources": {
@@ -639,7 +774,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — Funktionen, Installationsbefehle, Sicherheitsangaben.",
           "[Dokumentation](https://docs.moltis.org) — Anbieter, lokale Modelle, Sprache, Schnellstart.",
           "[Website](https://www.moltis.org) — Positionierung, Sprache, Alpha-Hinweis.",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — Version 20261023.01 und Installationsdateien."
+          "[Releases](https://github.com/moltis-org/moltis/releases) — Version 20261023.01 und Installationsdateien.",
+          "[Quickstart](https://docs.moltis.org/quickstart.html) und [Doku zu lokalen Modellen](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -653,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -661,11 +797,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-es.webp",
-    "title": "Moltis: reseña del servidor de agente de IA personal con modelos locales",
-    "seoTitle": "Moltis: reseña del servidor de agente de IA personal",
+    "title": "Moltis Review: tu agente de IA en un solo binario Rust",
+    "seoTitle": "Moltis Review: tu agente de IA en un solo binario Rust",
     "intro": "Moltis es un servidor de agente de IA personal de código abierto, escrito en Rust y distribuido como un único binario. Añade entrada y salida de voz, memoria a largo plazo, ejecución de comandos en sandbox, MCP y canales de chat, y puede usar modelos locales con Ollama, LM Studio o compatibilidad GGUF integrada. Esta reseña cubre instalación, modelos locales, tratamiento de datos y alternativas.",
-    "metaDescription": "Moltis: servidor de agente de IA personal MIT en un binario Rust con voz, memoria, comandos en sandbox, MCP y canales de chat. Modelos locales con Ollama.",
-    "twitterDescription": "Reseña de Moltis: servidor de agente de IA personal de código abierto en un binario de Rust, con voz y modelos locales vía Ollama. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Moltis es un servidor de agente gratuito con licencia MIT en un binario Rust: ejecuta modelos GGUF o usa Ollama, con voz, memoria y herramientas.",
+    "twitterDescription": "Moltis es un servidor de agente gratuito con licencia MIT en un binario Rust: ejecuta modelos GGUF o usa Ollama, con voz, memoria y herramientas.",
     "audience": "Personas que se manejan con un servidor autoalojado y quieren un agente con voz, memoria, comandos en sandbox y canales de chat, y aceptan que el proyecto se describe a sí mismo como alfa.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -680,12 +816,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis es un servidor de agente de IA personal con licencia MIT que se distribuye como un binario de Rust y puede usar modelos locales con Ollama, LM Studio o compatibilidad GGUF integrada, pero el propio proyecto se declara alfa.** El software es gratuito; el uso de modelos lo factura el proveedor que elijas y, con un modelo local, solo cuesta tu propio hardware. Esta reseña se basa en el repositorio, la documentación y el sitio web, no en pruebas propias.",
+    "leadAnswerBlock": "**Moltis es un servidor de agente de IA personal con licencia MIT, en un binario de Rust, que ejecuta modelos GGUF por sí mismo o usa Ollama o LM Studio, en tu propio hardware.** **La web del proyecto pide tratarlo como alfa.** El software es gratuito; el uso de modelos lo factura el proveedor que elijas y, con un modelo local, solo cuesta tu propio hardware.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Moltis funciona con modelos locales?",
         "answer": "Sí, según la documentación. Moltis detecta Ollama en su dirección local por defecto, funciona con LM Studio o cualquier servidor local compatible con OpenAI y puede ejecutar modelos GGUF por sí mismo; la documentación dice que los modelos locales integrados no admiten tool calling.",
         "bullets": [
+          "Un único binario en Rust que puede ejecutar modelos GGUF por sí mismo.",
           "Servidor gratuito con licencia MIT: script de instalación, Homebrew, Docker o compilaciones firmadas de escritorio y CLI.",
           "Entrada y salida de voz con proveedores de voz en la nube y locales, además de memoria, programación y comandos en sandbox.",
           "El sitio web pide tratar Moltis como alfa y no darle acceso amplio al sistema."
@@ -711,8 +848,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Cómo configurar Moltis",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelos y configuración local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -760,6 +913,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voz: 8 proveedores de texto a voz y 7 de voz a texto, en la nube y locales.",
           "Canales y herramientas: Telegram, Signal, WhatsApp, Discord, Teams, Slack, Matrix y Nostr, además de servidores MCP, automatización del navegador y tareas cron.",
           "La última versión estable es la 20261023.01 del 23 de octubre de 2026; el repositorio siguió recibiendo commits el 22 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Moltis en la práctica; este análisis se basa en su repositorio, documentación y web."
+          }
         ]
       },
       "getIt": {
@@ -843,6 +1002,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Los mensajes pueden llegar desde Telegram, Signal, WhatsApp, Discord, Microsoft Teams, Slack, Matrix y Nostr. Clientes nativos de iOS y Android y una app de escritorio para macOS se conectan a un servidor en marcha."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar Moltis",
+        "content": [
+          "**El orden sigue la guía de inicio oficial.**"
+        ],
+        "numberedItems": [
+          "Instala con `curl -fsSL https://www.moltis.org/install.sh | sh` o `brew install moltis-org/tap/moltis`.",
+          "Arráncalo con `moltis` y abre la dirección que muestra, por defecto `http://localhost:13131`.",
+          "En Settings → Providers añade un proveedor, Ollama o Local LLM con un modelo de la lista o de Hugging Face.",
+          "Abre la pestaña Chat y envía un primer mensaje.",
+          "Opcional: conecta Telegram o Discord, o añade servidores MCP."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "La [documentación de modelos locales](https://docs.moltis.org/local-llm.html) sugiere según la RAM: unos 1B con 4 GB, 3B con 8 GB, 7B a 8B con 16 GB y 14B desde 32 GB.",
+          "Aceleración por GPU: Metal en macOS; CUDA y Vulkan requieren compilar con la función correspondiente.",
+          "Los modelos MLX solo funcionan en Mac con Apple Silicon."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos y configuración local",
@@ -872,11 +1054,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Asistente en el chat:** escribe al agente por Telegram o Discord.",
+          "**Pequeñas automatizaciones:** programa tareas con cron y deja que las herramientas corran en el sandbox.",
+          "**Herramientas extra:** conecta servidores MCP, por ejemplo para un alojamiento de código."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Esperar herramientas del modelo local integrado.** Según la documentación no puede llamarlas: archivos, comandos y búsqueda en memoria quedan desactivados.",
+          "**Cargar un modelo demasiado grande.** Si falta memoria, la documentación aconseja un nivel menor o más cuantización.",
+          "**Compilar sin la función de GPU.** CUDA y Vulkan no vienen en todas las compilaciones; revísalo si va lento."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**El README dice que tus claves nunca salen de tu equipo y que cada comando se ejecuta en un contenedor sandbox, nunca en tu host; PromptQuorum no verificó estas afirmaciones ni inspeccionó el tráfico de red.** Los prompts siguen yendo al proveedor de modelos que conectes."
+          "**El README dice que tus claves nunca salen de tu equipo y que cada comando se ejecuta en un contenedor sandbox, nunca en tu host.** Los prompts siguen yendo al proveedor de modelos que conectes."
         ],
         "items": [
           "Con Ollama, LM Studio o un modelo GGUF integrado, la inferencia puede quedarse en tu equipo; con un proveedor en la nube, los prompts van a ese proveedor, y los mensajes de los canales de chat pasan por el servicio que conectes, como Telegram o Slack.",
@@ -935,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Habla y escucha?",
-            "a": "El README menciona entrada y salida de voz con 8 proveedores de texto a voz y 7 de voz a texto, y el sitio web dice que se admiten proveedores en la nube y locales; PromptQuorum no probó la calidad de la voz."
+            "a": "El README menciona entrada y salida de voz con 8 proveedores de texto a voz y 7 de voz a texto, y el sitio web dice que se admiten proveedores en la nube y locales."
           },
           {
             "q": "¿Moltis es estable?",
@@ -952,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Moltis encaja con quien se maneja con un servidor autoalojado y quiere un agente con voz, memoria, comandos en sandbox, MCP y canales de chat con Ollama, LM Studio o modelos GGUF integrados.",
-          "Las reservas: el proyecto se declara alfa, los modelos locales integrados no tienen tool calling según su documentación, PromptQuorum no encontró en el sitio web política de privacidad ni datos de la empresa, la última versión estable es del 23 de octubre de 2026 y PromptQuorum no lo probó."
+          "Las reservas: el proyecto se declara alfa, los modelos locales integrados no tienen tool calling según su documentación, PromptQuorum no encontró en el sitio web política de privacidad ni datos de la empresa, la última versión estable es del 23 de octubre de 2026."
         ]
       },
       "sources": {
@@ -962,7 +1162,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — funciones, comandos de instalación, afirmaciones de seguridad.",
           "[Documentación](https://docs.moltis.org) — proveedores, modelos locales, voz, inicio rápido.",
           "[Sitio web](https://www.moltis.org) — posicionamiento, voz, aviso de alfa.",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — versión 20261023.01 y archivos de instalación."
+          "[Releases](https://github.com/moltis-org/moltis/releases) — versión 20261023.01 y archivos de instalación.",
+          "[Guía de inicio](https://docs.moltis.org/quickstart.html) y [documentación de modelos locales](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -976,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -984,11 +1185,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-fr.webp",
-    "title": "Test de Moltis : serveur d’agent d’IA personnel avec modèles locaux",
-    "seoTitle": "Test de Moltis : serveur d’agent d’IA personnel en Rust",
+    "title": "Moltis Review : votre agent IA en un seul binaire Rust",
+    "seoTitle": "Moltis Review : votre agent IA en un seul binaire Rust",
     "intro": "Moltis est un serveur d’agent d’IA personnel open source, écrit en Rust et livré en un seul binaire. Il apporte la voix en entrée et en sortie, une mémoire à long terme, l’exécution de commandes en bac à sable, MCP et des canaux de messagerie, et peut utiliser des modèles locaux via Ollama, LM Studio ou la prise en charge GGUF intégrée. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
-    "metaDescription": "Moltis : serveur d’agent d’IA personnel MIT en un binaire Rust, avec voix, mémoire, commandes en sandbox, MCP et canaux de chat. Modèles locaux via Ollama.",
-    "twitterDescription": "Test de Moltis : serveur d’agent d’IA personnel open source en un binaire Rust, avec voix et modèles locaux via Ollama. Sources vérifiées, sans test pratique.",
+    "metaDescription": "Moltis est un serveur d’agent gratuit sous licence MIT en un binaire Rust : il exécute des modèles GGUF ou utilise Ollama, avec voix et mémoire.",
+    "twitterDescription": "Moltis est un serveur d’agent gratuit sous licence MIT en un binaire Rust : il exécute des modèles GGUF ou utilise Ollama, avec voix et mémoire.",
     "audience": "Les personnes à l’aise avec un serveur auto-hébergé qui veulent un agent avec voix, mémoire, commandes en bac à sable et canaux de messagerie, et acceptent que le projet se dise lui-même en alpha.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1003,12 +1204,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis est un serveur d’agent d’IA personnel sous licence MIT, livré en un binaire Rust et capable d’utiliser des modèles locaux via Ollama, LM Studio ou la prise en charge GGUF intégrée, mais le projet se déclare lui-même en alpha.** Le logiciel est gratuit ; l’usage des modèles est facturé par le fournisseur choisi, ou ne coûte que votre matériel avec un modèle local. Ce test repose sur le dépôt, la documentation et le site web, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Moltis est un serveur d’agent d’IA personnel sous licence MIT, en un binaire Rust, qui exécute lui-même des modèles GGUF ou utilise Ollama ou LM Studio, sur votre matériel.** **Le site du projet demande de le traiter comme une alpha.** Le logiciel est gratuit ; l’usage des modèles est facturé par le fournisseur choisi, ou ne coûte que votre matériel avec un modèle local.",
     "quickAnswerTop": {
       "fr": {
         "question": "Moltis fonctionne-t-il avec des modèles locaux ?",
         "answer": "Oui, selon la documentation. Moltis détecte Ollama à son adresse locale par défaut, fonctionne avec LM Studio ou tout serveur local compatible OpenAI et peut exécuter lui-même des modèles GGUF ; la doc indique que les modèles locaux intégrés ne gèrent pas l’appel d’outils.",
         "bullets": [
+          "Un seul binaire Rust qui peut exécuter lui-même des modèles GGUF.",
           "Serveur gratuit sous licence MIT : script d’installation, Homebrew, Docker ou builds signés de bureau et de CLI.",
           "Voix en entrée et en sortie avec des fournisseurs vocaux cloud et locaux, plus mémoire, planification et commandes en bac à sable.",
           "Le site demande de traiter Moltis comme alpha et de ne pas lui donner un large accès au système."
@@ -1034,8 +1236,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Installer Moltis",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modèles et installation locale",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1083,6 +1301,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voix : 8 fournisseurs de synthèse vocale et 7 de reconnaissance vocale, cloud et locaux.",
           "Canaux et outils : Telegram, Signal, WhatsApp, Discord, Teams, Slack, Matrix et Nostr, plus serveurs MCP, automatisation du navigateur et tâches cron.",
           "La dernière version stable est 20261023.01, du 23 octobre 2026 ; le dépôt recevait encore des commits le 22 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas essayé Moltis en pratique ; cet article repose sur le dépôt, la documentation et le site web."
+          }
         ]
       },
       "getIt": {
@@ -1166,6 +1390,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les messages peuvent arriver de Telegram, Signal, WhatsApp, Discord, Microsoft Teams, Slack, Matrix et Nostr. Des clients natifs iOS et Android et une app de bureau macOS se connectent à un serveur en cours d’exécution."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Moltis",
+        "content": [
+          "**L’ordre suit le guide de démarrage officiel.**"
+        ],
+        "numberedItems": [
+          "Installez avec `curl -fsSL https://www.moltis.org/install.sh | sh` ou `brew install moltis-org/tap/moltis`.",
+          "Lancez `moltis` et ouvrez l’adresse affichée, par défaut `http://localhost:13131`.",
+          "Dans Settings → Providers, ajoutez un fournisseur, Ollama ou Local LLM avec un modèle de la liste ou de Hugging Face.",
+          "Ouvrez l’onglet Chat et envoyez un premier message.",
+          "Facultatif : connectez Telegram ou Discord, ou ajoutez des serveurs MCP."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "La [documentation des modèles locaux](https://docs.moltis.org/local-llm.html) propose selon la RAM : environ 1B à 4 Go, 3B à 8 Go, 7B à 8B à 16 Go et 14B à partir de 32 Go.",
+          "Accélération GPU : Metal sous macOS ; CUDA et Vulkan demandent une compilation avec l’option correspondante.",
+          "Les modèles MLX ne tournent que sur Mac Apple Silicon."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modèles et installation locale",
@@ -1195,11 +1442,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "**Assistant dans une messagerie :** écrivez à l’agent via Telegram ou Discord.",
+          "**Petites automatisations :** planifiez des tâches avec cron et exécutez les outils dans le bac à sable.",
+          "**Outils supplémentaires :** branchez des serveurs MCP, par exemple pour un hébergeur de code."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Attendre des appels d’outils du modèle local intégré.** Selon la doc, il n’en fait pas : fichiers, commandes shell et recherche en mémoire sont désactivés.",
+          "**Charger un modèle trop gros pour la RAM.** La doc conseille un palier plus petit ou une quantification plus forte.",
+          "**Compiler sans l’option GPU.** CUDA et Vulkan ne sont pas dans toutes les versions ; vérifiez avant d’accuser la lenteur."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Le README affirme que vos clés ne quittent jamais votre machine et que chaque commande s’exécute dans un conteneur en bac à sable, jamais sur votre hôte ; PromptQuorum n’a pas vérifié ces affirmations ni inspecté le trafic réseau.** Les prompts partent toujours vers le fournisseur de modèles que vous connectez."
+          "**Le README affirme que vos clés ne quittent jamais votre machine et que chaque commande s’exécute dans un conteneur en bac à sable, jamais sur votre hôte.** Les prompts partent toujours vers le fournisseur de modèles que vous connectez."
         ],
         "items": [
           "Avec Ollama, LM Studio ou un modèle GGUF intégré, l’inférence peut rester sur votre machine ; avec un fournisseur cloud, les prompts vont chez ce fournisseur, et les messages des canaux de chat transitent par le service connecté, comme Telegram ou Slack.",
@@ -1258,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Peut-il parler et écouter ?",
-            "a": "Le README mentionne la voix en entrée et en sortie avec 8 fournisseurs de synthèse vocale et 7 de reconnaissance vocale, et le site dit que les fournisseurs cloud et locaux sont pris en charge ; PromptQuorum n’a pas testé la qualité vocale."
+            "a": "Le README mentionne la voix en entrée et en sortie avec 8 fournisseurs de synthèse vocale et 7 de reconnaissance vocale, et le site dit que les fournisseurs cloud et locaux sont pris en charge."
           },
           {
             "q": "Moltis est-il stable ?",
@@ -1275,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Moltis convient à ceux qui savent gérer un serveur auto-hébergé et veulent un agent avec voix, mémoire, commandes en bac à sable, MCP et canaux de messagerie sur Ollama, LM Studio ou des modèles GGUF intégrés.",
-          "Les réserves : le projet se déclare alpha, les modèles locaux intégrés n’ont pas d’appel d’outils selon sa doc, PromptQuorum n’a trouvé sur le site ni politique de confidentialité ni coordonnées d’entreprise, la dernière version stable date du 23 octobre 2026, et aucun essai par PromptQuorum."
+          "Les réserves : le projet se déclare alpha, les modèles locaux intégrés n’ont pas d’appel d’outils selon sa doc, PromptQuorum n’a trouvé sur le site ni politique de confidentialité ni coordonnées d’entreprise, la dernière version stable date du 23 octobre 2026."
         ]
       },
       "sources": {
@@ -1285,7 +1550,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — fonctions, commandes d’installation, affirmations de sécurité.",
           "[Documentation](https://docs.moltis.org) — fournisseurs, modèles locaux, voix, démarrage rapide.",
           "[Site web](https://www.moltis.org) — positionnement, voix, avertissement alpha.",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — version 20261023.01 et fichiers d’installation."
+          "[Releases](https://github.com/moltis-org/moltis/releases) — version 20261023.01 et fichiers d’installation.",
+          "[Guide de démarrage](https://docs.moltis.org/quickstart.html) et [documentation des modèles locaux](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -1299,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1307,11 +1573,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-ja.webp",
-    "title": "Moltisレビュー：ローカルモデル対応の個人用AIエージェントサーバー",
-    "seoTitle": "Moltisレビュー：個人用AIエージェントサーバー",
+    "title": "Moltisレビュー：Rust単一バイナリの個人AIエージェント",
+    "seoTitle": "Moltisレビュー：Rust単一バイナリの個人AIエージェント",
     "intro": "Moltisは、Rustで書かれ単一バイナリで配布されるオープンソースの個人用AIエージェントサーバーです。音声の入出力、長期記憶、サンドボックス内のコマンド実行、MCP、チャット連携を備え、Ollama、LM Studio、内蔵のGGUF対応でローカルモデルを使えます。このレビューでは導入、ローカルモデル、データの扱い、代替候補を扱います。",
-    "metaDescription": "MoltisはMITライセンスの個人用AIエージェントサーバーで、Rust製の単一バイナリで動作します。音声、記憶、サンドボックス実行、MCP、チャット連携に対応し、Ollamaのローカルモデルも使えます。",
-    "twitterDescription": "Moltisレビュー：Rust製の単一バイナリで動くオープンソースの個人用AIエージェントサーバー。音声とOllamaのローカルモデルに対応。資料で確認しましたが、実機テストはしていません。",
+    "metaDescription": "MoltisはMITライセンスの無料エージェントサーバーです。Rust製の単一バイナリで、GGUFモデルを自ら実行でき、Ollamaにも対応。音声、記憶、サンドボックス実行を備えます。",
+    "twitterDescription": "MoltisはMITライセンスの無料エージェントサーバーです。Rust製の単一バイナリで、GGUFモデルを自ら実行でき、Ollamaにも対応。音声、記憶、サンドボックス実行を備えます。",
     "audience": "自己ホスト型サーバーを運用でき、音声、記憶、サンドボックス内のコマンド、チャット連携を備えたエージェントがほしく、プロジェクト自身がアルファ版としている点を受け入れられる人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1326,12 +1592,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**MoltisはMITライセンスの個人用AIエージェントサーバーで、Rust製の単一バイナリとして配布され、Ollama、LM Studio、内蔵のGGUF対応でローカルモデルを使えますが、プロジェクト自身がアルファ版としています。** ソフトウェアは無料で、モデルの利用料は選んだプロバイダーが請求し、ローカルモデルなら自分のハードウェアの費用だけです。このレビューはリポジトリ、ドキュメント、公式サイトに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**MoltisはMITライセンスの個人用AIエージェントサーバーで、Rust製の単一バイナリです。GGUFモデルを自ら実行することも、OllamaやLM Studioを使うこともでき、自分のハードウェアで動きます。** **公式サイトはアルファ版として扱うよう求めています。** ソフトウェアは無料で、モデルの利用料は選んだプロバイダーが請求し、ローカルモデルなら自分のハードウェアの費用だけです。",
     "quickAnswerTop": {
       "ja": {
         "question": "Moltisはローカルモデルで動きますか？",
         "answer": "ドキュメントによると動きます。MoltisはOllamaを既定のローカルアドレスで検出し、LM StudioやOpenAI互換のローカルサーバーと連携し、GGUFモデルを自分で実行することもできます。ただしドキュメントには、内蔵のローカルモデルはツール呼び出しに対応しないとあります。",
         "bullets": [
+          "Rustの単一バイナリで、GGUFモデルを自分で実行できます。",
           "MITライセンスの無料サーバー。インストールスクリプト、Homebrew、Docker、署名済みのデスクトップ版とCLI版があります。",
           "クラウドとローカルの音声プロバイダーによる音声の入出力に加え、記憶、スケジュール実行、サンドボックス内のコマンド実行があります。",
           "公式サイトは、Moltisをアルファ版として扱い、広いシステム権限を与えないよう勧めています。"
@@ -1357,8 +1624,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Moltisのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "モデルとローカル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "活用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1406,6 +1689,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "音声：音声合成8種、音声認識7種のプロバイダー。クラウドとローカルの両方があります。",
           "チャット連携とツール：Telegram、Signal、WhatsApp、Discord、Teams、Slack、Matrix、Nostr、さらにMCPサーバー、ブラウザ自動操作、cronジョブ。",
           "最新の安定版リリースは2026年10月23日の20261023.01で、リポジトリには2026年12月22日にもコミットがありました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはMoltisの実機テストをしていません。本レビューはリポジトリ、ドキュメント、公式サイトに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1489,6 +1778,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "メッセージはTelegram、Signal、WhatsApp、Discord、Microsoft Teams、Slack、Matrix、Nostrから届きます。ネイティブのiOS・AndroidクライアントとmacOS向けデスクトップアプリは、動作中のサーバーに接続します。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Moltisのセットアップ手順",
+        "content": [
+          "**公式クイックスタートに沿った順番です。**"
+        ],
+        "numberedItems": [
+          "`curl -fsSL https://www.moltis.org/install.sh | sh`または`brew install moltis-org/tap/moltis`で導入します。",
+          "`moltis`で起動し、表示されるアドレス（標準は`http://localhost:13131`）を開きます。",
+          "Settings → Providersで、プロバイダー、Ollama、またはLocal LLM（一覧やHugging Faceのモデル）を追加します。",
+          "Chatタブを開いて最初のメッセージを送ります。",
+          "任意：TelegramやDiscordを接続するか、MCPサーバーを追加します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "[ローカルモデルの文書](https://docs.moltis.org/local-llm.html)はRAM別の目安を示します。4 GBで約1B、8 GBで3B、16 GBで7B〜8B、32 GB以上で14Bです。",
+          "GPU高速化：macOSはMetal。CUDAとVulkanは対応機能を有効にしたビルドが必要です。",
+          "MLXモデルはApple Silicon搭載Macのみです。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "モデルとローカル設定",
@@ -1518,11 +1830,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "活用例",
+        "items": [
+          "**チャットアプリの助手：** TelegramやDiscordからエージェントに話しかけます。",
+          "**小さな自動化：** cronで定期タスクを組み、ツールはサンドボックスで実行します。",
+          "**ツールの追加：** MCPサーバー（コードホスティングなど）を接続します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**内蔵ローカルモデルにツール実行を期待する。** 文書によるとツール呼び出しはできず、ファイル操作、シェル、記憶検索は無効になります。",
+          "**RAMに対して大きすぎるモデルを読み込む。** 不足時は小さい区分か強い量子化が勧められています。",
+          "**GPU機能なしでビルドする。** CUDAやVulkanは全ビルドに含まれないため、遅いときは確認してください。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**READMEは、キーがマシンの外に出ることはなく、すべてのコマンドはホストではなくサンドボックスのコンテナで実行されると述べています。PromptQuorumはこれらを検証しておらず、通信内容も調べていません。** プロンプトは、接続したモデルプロバイダーには送られます。"
+          "**READMEは、キーがマシンの外に出ることはなく、すべてのコマンドはホストではなくサンドボックスのコンテナで実行されると述べています。** プロンプトは、接続したモデルプロバイダーには送られます。"
         ],
         "items": [
           "Ollama、LM Studio、内蔵GGUFモデルなら推論は自分のマシン上にとどめられますが、クラウドのプロバイダーではプロンプトがそのプロバイダーに渡り、チャット連携のメッセージはTelegramやSlackなど接続したサービスを経由します。",
@@ -1581,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "話したり聞いたりできますか？",
-            "a": "READMEには音声合成8種と音声認識7種のプロバイダーによる音声入出力が載っており、公式サイトはクラウドとローカルの両方に対応するとしています。音声の品質はPromptQuorumでは試していません。"
+            "a": "READMEには音声合成8種と音声認識7種のプロバイダーによる音声入出力が載っており、公式サイトはクラウドとローカルの両方に対応するとしています。"
           },
           {
             "q": "Moltisは安定していますか？",
@@ -1598,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Moltisは、自己ホスト型サーバーを運用でき、音声、記憶、サンドボックス内のコマンド、MCP、チャット連携を備えたエージェントをOllama、LM Studio、内蔵GGUFモデルで使いたい人に向いています。",
-          "留意点：プロジェクト自身がアルファ版としており、ドキュメントによると内蔵のローカルモデルはツール呼び出しに非対応で、公式サイトではプライバシーポリシーも会社情報も見つからず、最新の安定版は2026年10月23日のもので、PromptQuorumは試していません。"
+          "留意点：プロジェクト自身がアルファ版としており、ドキュメントによると内蔵のローカルモデルはツール呼び出しに非対応で、公式サイトではプライバシーポリシーも会社情報も見つからず、最新の安定版は2026年10月23日のものです。"
         ]
       },
       "sources": {
@@ -1608,7 +1938,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — 機能、インストールコマンド、セキュリティに関する記載。",
           "[ドキュメント](https://docs.moltis.org) — プロバイダー、ローカルモデル、音声、クイックスタート。",
           "[公式サイト](https://www.moltis.org) — 位置づけ、音声、アルファ版の注意書き。",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — バージョン20261023.01とインストールファイル。"
+          "[Releases](https://github.com/moltis-org/moltis/releases) — バージョン20261023.01とインストールファイル。",
+          "[クイックスタート](https://docs.moltis.org/quickstart.html)と[ローカルモデルの文書](https://docs.moltis.org/local-llm.html)。"
         ]
       },
       "relatedReading": {
@@ -1622,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1630,11 +1961,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-zh.webp",
-    "title": "Moltis 评测：支持本地模型的个人 AI 智能体服务器",
-    "seoTitle": "Moltis 评测：个人 AI 智能体服务器与 Ollama",
+    "title": "Moltis 评测：单个 Rust 文件的个人 AI 智能体",
+    "seoTitle": "Moltis 评测：单个 Rust 文件的个人 AI 智能体",
     "intro": "Moltis 是一款用 Rust 编写、以单个可执行文件发布的开源个人 AI 智能体服务器。它提供语音输入输出、长期记忆、沙箱命令执行、MCP 和聊天渠道，并可通过 Ollama、LM Studio 或内置 GGUF 支持使用本地模型。本文介绍安装、本地模型、数据处理和同类工具。",
-    "metaDescription": "Moltis 是采用 MIT 许可的个人 AI 智能体服务器，Rust 单一可执行文件，支持语音、记忆、沙箱命令、MCP 和聊天渠道，可通过 Ollama 使用本地模型。介绍安装与隐私。",
-    "twitterDescription": "Moltis 评测：Rust 单一可执行文件的开源个人 AI 智能体服务器，支持语音和 Ollama 本地模型。已核对来源，未做实测。",
+    "metaDescription": "Moltis 是采用 MIT 许可的免费智能体服务器，单个 Rust 可执行文件即可运行，可自行运行 GGUF 模型或接入 Ollama，提供语音、记忆和沙箱工具。本文介绍安装与硬件建议。",
+    "twitterDescription": "Moltis 是采用 MIT 许可的免费智能体服务器，单个 Rust 可执行文件即可运行，可自行运行 GGUF 模型或接入 Ollama，提供语音、记忆和沙箱工具。本文介绍安装与硬件建议。",
     "audience": "能运行自托管服务器，并想要一个带语音、记忆、沙箱命令和聊天渠道的智能体，且接受项目自称处于 Alpha 阶段的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1649,12 +1980,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis 是采用 MIT 许可的个人 AI 智能体服务器，以单个 Rust 可执行文件发布，可通过 Ollama、LM Studio 或内置 GGUF 支持使用本地模型，但项目自称处于 Alpha 阶段。** 软件免费；模型用量由你选择的提供商计费，使用本地模型则只需承担自己的硬件成本。本文基于代码仓库、文档和官网，未做实际测试。",
+    "leadAnswerBlock": "**Moltis 是采用 MIT 许可的个人 AI 智能体服务器，以单个 Rust 可执行文件发布，可自行运行 GGUF 模型，也可使用 Ollama 或 LM Studio，运行在你自己的硬件上。** **项目官网建议按 Alpha 版本对待。** 软件免费；模型用量由你选择的提供商计费，使用本地模型则只需承担自己的硬件成本。",
     "quickAnswerTop": {
       "zh": {
         "question": "Moltis 支持本地模型吗？",
         "answer": "据文档支持。Moltis 会在默认本地地址检测 Ollama，可配合 LM Studio 或任何兼容 OpenAI 的本地服务器，也能自行运行 GGUF 模型；文档称内置本地模型不支持工具调用。",
         "bullets": [
+          "单个 Rust 二进制文件，可自行运行 GGUF 模型。",
           "免费的 MIT 许可服务端：安装脚本、Homebrew、Docker，或已签名的桌面版与 CLI 版。",
           "支持云端和本地语音提供商的语音输入输出，另有记忆、定时任务和沙箱命令执行。",
           "官网建议把 Moltis 当作 Alpha 软件，并避免给予它过宽的系统权限。"
@@ -1680,8 +2012,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "如何设置 Moltis",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "模型与本地设置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与局限",
@@ -1729,6 +2077,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "语音：8 个文字转语音和 7 个语音转文字提供商，云端和本地都有。",
           "渠道与工具：Telegram、Signal、WhatsApp、Discord、Teams、Slack、Matrix 和 Nostr，另有 MCP 服务器、浏览器自动化和 cron 任务。",
           "最新稳定版为 2026 年 10 月 23 日的 20261023.01；仓库在 2026 年 12 月 22 日仍有提交。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Moltis 做实测；本文依据代码仓库、文档和官网。"
+          }
         ]
       },
       "getIt": {
@@ -1812,6 +2166,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "消息可来自 Telegram、Signal、WhatsApp、Discord、Microsoft Teams、Slack、Matrix 和 Nostr。原生 iOS 与 Android 客户端以及 macOS 桌面应用会连接到正在运行的服务器。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 Moltis",
+        "content": [
+          "**步骤顺序依据官方快速入门。**"
+        ],
+        "numberedItems": [
+          "用 `curl -fsSL https://www.moltis.org/install.sh | sh` 或 `brew install moltis-org/tap/moltis` 安装。",
+          "运行 `moltis`，打开显示的地址，默认是 `http://localhost:13131`。",
+          "在 Settings → Providers 中添加提供商、Ollama，或添加 Local LLM 并从列表或 Hugging Face 选择模型。",
+          "打开 Chat 标签页发送第一条消息。",
+          "可选：连接 Telegram 或 Discord，或添加 MCP 服务器。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "[本地模型文档](https://docs.moltis.org/local-llm.html)按内存给出建议：4 GB 约 1B 模型，8 GB 为 3B，16 GB 为 7B–8B，32 GB 起为 14B。",
+          "GPU 加速：macOS 用 Metal；CUDA 和 Vulkan 需要启用相应功能编译。",
+          "MLX 模型仅支持 Apple Silicon 版 Mac。"
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "模型与本地设置",
@@ -1841,11 +2218,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**聊天应用助手：** 通过 Telegram 或 Discord 给智能体发消息。",
+          "**小型自动化：** 用 cron 安排定期任务，工具在沙箱中运行。",
+          "**扩展工具：** 连接 MCP 服务器，例如代码托管平台。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**指望内置本地模型调用工具。** 文档称它不能调用工具，文件操作、命令执行和记忆检索会被禁用。",
+          "**加载超出内存的模型。** 内存不足时，文档建议换更小档位或更高量化。",
+          "**编译时未启用 GPU 功能。** 并非所有版本都含 CUDA 和 Vulkan，速度慢时请先确认。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与局限",
         "content": [
-          "**README 称你的密钥不会离开你的机器，每条命令都在沙箱容器中运行而不是在宿主机上；PromptQuorum 未验证这些说法，也未检查网络流量。** 提示词仍会发送到你所连接的模型提供商。"
+          "**README 称你的密钥不会离开你的机器，每条命令都在沙箱容器中运行而不是在宿主机上。** 提示词仍会发送到你所连接的模型提供商。"
         ],
         "items": [
           "使用 Ollama、LM Studio 或内置 GGUF 模型时，推理可以留在你自己的机器上；使用云端提供商时，提示词会交给该提供商，聊天渠道的消息则经过你所连接的服务，如 Telegram 或 Slack。",
@@ -1904,7 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "它能说话和听吗？",
-            "a": "README 列出了由 8 个文字转语音和 7 个语音转文字提供商支持的语音输入输出，官网称云端和本地提供商都受支持；PromptQuorum 未测试语音质量。"
+            "a": "README 列出了由 8 个文字转语音和 7 个语音转文字提供商支持的语音输入输出，官网称云端和本地提供商都受支持。"
           },
           {
             "q": "Moltis 稳定吗？",
@@ -1921,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Moltis 适合能运行自托管服务器，并想在 Ollama、LM Studio 或内置 GGUF 模型上使用带语音、记忆、沙箱命令、MCP 和聊天渠道的智能体的用户。",
-          "需要注意：项目自称 Alpha，文档称内置本地模型不支持工具调用，PromptQuorum 在官网上未找到隐私政策和公司信息，最新稳定版发布于 2026 年 10 月 23 日，PromptQuorum 未做实测。"
+          "需要注意：项目自称 Alpha，文档称内置本地模型不支持工具调用，PromptQuorum 在官网上未找到隐私政策和公司信息，最新稳定版发布于 2026 年 10 月 23 日。"
         ]
       },
       "sources": {
@@ -1931,7 +2326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — 功能、安装命令、安全相关说法。",
           "[文档](https://docs.moltis.org) — 提供商、本地模型、语音、快速入门。",
           "[官网](https://www.moltis.org) — 定位、语音、Alpha 提示。",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — 20261023.01 版本与安装文件。"
+          "[Releases](https://github.com/moltis-org/moltis/releases) — 20261023.01 版本与安装文件。",
+          "[快速入门](https://docs.moltis.org/quickstart.html)和[本地模型文档](https://docs.moltis.org/local-llm.html)。"
         ]
       },
       "relatedReading": {
@@ -1945,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1953,11 +2349,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-pt.webp",
-    "title": "Moltis: análise do servidor de agente de IA pessoal com modelos locais",
-    "seoTitle": "Moltis: análise do servidor de agente de IA pessoal",
+    "title": "Moltis Review: seu agente de IA em um binário Rust",
+    "seoTitle": "Moltis Review: seu agente de IA em um binário Rust",
     "intro": "Moltis é um servidor de agente de IA pessoal de código aberto, escrito em Rust e distribuído como um único binário. Ele traz entrada e saída de voz, memória de longo prazo, execução de comandos em sandbox, MCP e canais de chat, e pode usar modelos locais via Ollama, LM Studio ou suporte a GGUF embutido. Esta análise cobre instalação, modelos locais, tratamento de dados e alternativas.",
-    "metaDescription": "Moltis: servidor de agente de IA pessoal MIT em um binário Rust com voz, memória, comandos em sandbox, MCP e canais de chat. Modelos locais via Ollama.",
-    "twitterDescription": "Análise do Moltis: servidor de agente de IA pessoal de código aberto em um binário Rust, com voz e modelos locais via Ollama. Fontes conferidas, sem testes próprios.",
+    "metaDescription": "O Moltis é um servidor de agente gratuito com licença MIT em um binário Rust: roda modelos GGUF ou usa o Ollama, com voz, memória e ferramentas.",
+    "twitterDescription": "O Moltis é um servidor de agente gratuito com licença MIT em um binário Rust: roda modelos GGUF ou usa o Ollama, com voz, memória e ferramentas.",
     "audience": "Pessoas que sabem manter um servidor auto-hospedado e querem um agente com voz, memória, comandos em sandbox e canais de chat, aceitando que o projeto se descreve como alfa.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1972,12 +2368,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis é um servidor de agente de IA pessoal com licença MIT, distribuído como um binário Rust e capaz de usar modelos locais via Ollama, LM Studio ou suporte a GGUF embutido, mas o próprio projeto se declara alfa.** O software é gratuito; o uso de modelos é cobrado pelo provedor escolhido e, com um modelo local, custa apenas o seu hardware. Esta análise se baseia no repositório, na documentação e no site, não em testes próprios.",
+    "leadAnswerBlock": "**Moltis é um servidor de agente de IA pessoal com licença MIT, em um binário Rust, que roda modelos GGUF sozinho ou usa Ollama ou LM Studio, no seu hardware.** **O site do projeto pede que ele seja tratado como alfa.** O software é gratuito; o uso de modelos é cobrado pelo provedor escolhido e, com um modelo local, custa apenas o seu hardware.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Moltis funciona com modelos locais?",
         "answer": "Sim, segundo a documentação. O Moltis detecta o Ollama no endereço local padrão, funciona com o LM Studio ou qualquer servidor local compatível com OpenAI e pode executar modelos GGUF por conta própria; a documentação diz que os modelos locais embutidos não têm tool calling.",
         "bullets": [
+          "Um único binário em Rust que roda modelos GGUF sozinho.",
           "Servidor gratuito com licença MIT: script de instalação, Homebrew, Docker ou builds assinados de desktop e CLI.",
           "Entrada e saída de voz com provedores de voz na nuvem e locais, além de memória, agendamento e comandos em sandbox.",
           "O site pede para tratar o Moltis como alfa e evitar dar a ele amplo acesso ao sistema."
@@ -2003,8 +2400,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Como configurar o Moltis",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "Modelos e configuração local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2052,6 +2465,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voz: 8 provedores de texto para fala e 7 de fala para texto, na nuvem e locais.",
           "Canais e ferramentas: Telegram, Signal, WhatsApp, Discord, Teams, Slack, Matrix e Nostr, além de servidores MCP, automação do navegador e tarefas cron.",
           "A última versão estável é a 20261023.01, de 23 de outubro de 2026; o repositório ainda recebeu commits em 22 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o Moltis na prática; esta análise se baseia no repositório, na documentação e no site."
+          }
         ]
       },
       "getIt": {
@@ -2135,6 +2554,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As mensagens podem chegar pelo Telegram, Signal, WhatsApp, Discord, Microsoft Teams, Slack, Matrix e Nostr. Clientes nativos para iOS e Android e um app de desktop para macOS se conectam a um servidor em execução."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Moltis",
+        "content": [
+          "**A ordem segue o guia de início oficial.**"
+        ],
+        "numberedItems": [
+          "Instale com `curl -fsSL https://www.moltis.org/install.sh | sh` ou `brew install moltis-org/tap/moltis`.",
+          "Inicie com `moltis` e abra o endereço mostrado, por padrão `http://localhost:13131`.",
+          "Em Settings → Providers, adicione um provedor, o Ollama ou Local LLM com um modelo da lista ou do Hugging Face.",
+          "Abra a aba Chat e envie a primeira mensagem.",
+          "Opcional: conecte Telegram ou Discord, ou adicione servidores MCP."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "A [documentação de modelos locais](https://docs.moltis.org/local-llm.html) sugere por RAM: cerca de 1B com 4 GB, 3B com 8 GB, 7B a 8B com 16 GB e 14B a partir de 32 GB.",
+          "Aceleração por GPU: Metal no macOS; CUDA e Vulkan exigem compilar com o recurso correspondente.",
+          "Modelos MLX só rodam em Macs com Apple Silicon."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "Modelos e configuração local",
@@ -2164,11 +2606,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Assistente no chat:** converse com o agente por Telegram ou Discord.",
+          "**Pequenas automações:** agende tarefas com cron e deixe as ferramentas rodarem no sandbox.",
+          "**Ferramentas extras:** conecte servidores MCP, por exemplo para hospedagem de código."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar ferramentas do modelo local embutido.** Segundo a documentação ele não as chama: arquivos, comandos de shell e busca na memória ficam desativados.",
+          "**Carregar um modelo grande demais.** Faltando memória, a documentação indica um nível menor ou mais quantização.",
+          "**Compilar sem o recurso de GPU.** CUDA e Vulkan não vêm em toda versão; verifique se estiver lento."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O README diz que suas chaves nunca saem da sua máquina e que cada comando roda em um contêiner sandbox, nunca no seu host; o PromptQuorum não verificou essas afirmações nem inspecionou o tráfego de rede.** Os prompts continuam indo para o provedor de modelos que você conectar."
+          "**O README diz que suas chaves nunca saem da sua máquina e que cada comando roda em um contêiner sandbox, nunca no seu host.** Os prompts continuam indo para o provedor de modelos que você conectar."
         ],
         "items": [
           "Com Ollama, LM Studio ou um modelo GGUF embutido, a inferência pode ficar na sua máquina; com um provedor na nuvem, os prompts vão para esse provedor, e as mensagens dos canais de chat passam pelo serviço conectado, como Telegram ou Slack.",
@@ -2227,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ele fala e escuta?",
-            "a": "O README cita entrada e saída de voz com 8 provedores de texto para fala e 7 de fala para texto, e o site diz que provedores na nuvem e locais são suportados; o PromptQuorum não testou a qualidade da voz."
+            "a": "O README cita entrada e saída de voz com 8 provedores de texto para fala e 7 de fala para texto, e o site diz que provedores na nuvem e locais são suportados."
           },
           {
             "q": "O Moltis é estável?",
@@ -2244,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Moltis serve para quem sabe manter um servidor auto-hospedado e quer um agente com voz, memória, comandos em sandbox, MCP e canais de chat com Ollama, LM Studio ou modelos GGUF embutidos.",
-          "As ressalvas: o projeto se declara alfa, os modelos locais embutidos não têm tool calling segundo a documentação, o PromptQuorum não encontrou no site política de privacidade nem dados da empresa, a última versão estável é de 23 de outubro de 2026 e o PromptQuorum não a testou."
+          "As ressalvas: o projeto se declara alfa, os modelos locais embutidos não têm tool calling segundo a documentação, o PromptQuorum não encontrou no site política de privacidade nem dados da empresa, a última versão estável é de 23 de outubro de 2026."
         ]
       },
       "sources": {
@@ -2254,7 +2714,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — recursos, comandos de instalação, afirmações de segurança.",
           "[Documentação](https://docs.moltis.org) — provedores, modelos locais, voz, início rápido.",
           "[Site](https://www.moltis.org) — posicionamento, voz, aviso de alfa.",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — versão 20261023.01 e arquivos de instalação."
+          "[Releases](https://github.com/moltis-org/moltis/releases) — versão 20261023.01 e arquivos de instalação.",
+          "[Guia de início](https://docs.moltis.org/quickstart.html) e [documentação de modelos locais](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -2268,7 +2729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2276,11 +2737,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-ar.webp",
-    "title": "مراجعة Moltis: خادم وكيل ذكاء اصطناعي شخصي يدعم النماذج المحلية",
-    "seoTitle": "مراجعة Moltis: خادم وكيل ذكاء اصطناعي شخصي",
+    "title": "مراجعة Moltis: وكيلك الذكي في ملف Rust واحد",
+    "seoTitle": "مراجعة Moltis: وكيلك الذكي في ملف Rust واحد",
     "intro": "Moltis خادم وكيل ذكاء اصطناعي شخصي مفتوح المصدر مكتوب بلغة Rust ويأتي في ملف تنفيذي واحد. يضيف إدخالاً وإخراجاً صوتيين وذاكرة طويلة الأمد وتنفيذ أوامر في بيئة معزولة ودعم MCP وقنوات دردشة، ويمكنه استخدام نماذج محلية عبر Ollama أو LM Studio أو دعم GGUF المدمج. تغطي هذه المراجعة التثبيت والنماذج المحلية ومعالجة البيانات والبدائل.",
-    "metaDescription": "Moltis خادم وكيل ذكاء اصطناعي شخصي برخصة MIT في ملف Rust واحد، بدعم الصوت والذاكرة وأوامر البيئة المعزولة وMCP وقنوات الدردشة. نماذج محلية عبر Ollama.",
-    "twitterDescription": "مراجعة Moltis: خادم وكيل ذكاء اصطناعي شخصي مفتوح المصدر في ملف Rust واحد بدعم الصوت ونماذج Ollama المحلية. راجعنا المصادر دون اختبار عملي.",
+    "metaDescription": "Moltis خادم وكيل مجاني برخصة MIT في ملف Rust واحد: يشغّل نماذج GGUF بنفسه أو يستخدم Ollama، مع الصوت والذاكرة وأدوات معزولة.",
+    "twitterDescription": "Moltis خادم وكيل مجاني برخصة MIT في ملف Rust واحد: يشغّل نماذج GGUF بنفسه أو يستخدم Ollama، مع الصوت والذاكرة وأدوات معزولة.",
     "audience": "من يستطيعون تشغيل خادم مستضاف ذاتياً ويريدون وكيلاً بصوت وذاكرة وأوامر معزولة وقنوات دردشة، ويقبلون أن المشروع يصف نفسه بأنه في مرحلة ألفا.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2295,12 +2756,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis خادم وكيل ذكاء اصطناعي شخصي برخصة MIT يأتي في ملف Rust تنفيذي واحد ويمكنه استخدام نماذج محلية عبر Ollama أو LM Studio أو دعم GGUF المدمج، لكن المشروع يصف نفسه بأنه في مرحلة ألفا.** البرنامج مجاني؛ ويحاسبك مزوّد النماذج الذي تختاره على الاستخدام، أما النموذج المحلي فلا يكلّف إلا عتادك. تستند هذه المراجعة إلى المستودع والتوثيق والموقع، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**Moltis خادم وكيل ذكاء اصطناعي شخصي برخصة MIT في ملف Rust تنفيذي واحد، يشغّل نماذج GGUF بنفسه أو يستخدم Ollama أو LM Studio على عتادك.** **ويطلب موقع المشروع التعامل معه بوصفه نسخة ألفا.** البرنامج مجاني؛ ويحاسبك مزوّد النماذج الذي تختاره على الاستخدام، أما النموذج المحلي فلا يكلّف إلا عتادك.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Moltis مع نماذج محلية؟",
         "answer": "نعم بحسب التوثيق. يكتشف Moltis برنامج Ollama على عنوانه المحلي الافتراضي، ويعمل مع LM Studio أو أي خادم محلي متوافق مع OpenAI، ويستطيع تشغيل نماذج GGUF بنفسه؛ ويذكر التوثيق أن النماذج المحلية المدمجة لا تدعم استدعاء الأدوات.",
         "bullets": [
+          "ملف Rust تنفيذي واحد يستطيع تشغيل نماذج GGUF بنفسه.",
           "خادم مجاني برخصة MIT: سكربت تثبيت أو Homebrew أو Docker أو إصدارات موقّعة لسطح المكتب وسطر الأوامر.",
           "إدخال وإخراج صوتيان بمزوّدين سحابيين ومحليين، إضافة إلى الذاكرة والجدولة وتنفيذ الأوامر في بيئة معزولة.",
           "يطلب الموقع التعامل مع Moltis على أنه ألفا وتجنّب منحه صلاحيات واسعة على النظام."
@@ -2326,8 +2788,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "إعداد Moltis",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "النماذج والإعداد المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2375,6 +2853,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الصوت: 8 مزوّدين لتحويل النص إلى كلام و7 لتحويل الكلام إلى نص، سحابيون ومحليون.",
           "القنوات والأدوات: Telegram وSignal وWhatsApp وDiscord وTeams وSlack وMatrix وNostr، إضافة إلى خوادم MCP وأتمتة المتصفح ومهام cron.",
           "أحدث إصدار مستقر هو 20261023.01 بتاريخ 23 أكتوبر 2026؛ وما زال المستودع يتلقى إيداعات في 22 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum برنامج Moltis عمليًا؛ تستند هذه المراجعة إلى المستودع والتوثيق والموقع."
+          }
         ]
       },
       "getIt": {
@@ -2458,6 +2942,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يمكن أن تصل الرسائل من Telegram وSignal وWhatsApp وDiscord وMicrosoft Teams وSlack وMatrix وNostr. وتتصل عملاء iOS وAndroid الأصليون وتطبيق سطح المكتب لنظام macOS بخادم قيد التشغيل."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Moltis",
+        "content": [
+          "**يتبع الترتيب دليل البدء السريع الرسمي.**"
+        ],
+        "numberedItems": [
+          "ثبّت بالأمر `curl -fsSL https://www.moltis.org/install.sh | sh` أو `brew install moltis-org/tap/moltis`.",
+          "شغّله بالأمر `moltis` وافتح العنوان الظاهر، وهو افتراضيًا `http://localhost:13131`.",
+          "من Settings ثم Providers أضف مزوّدًا أو Ollama أو Local LLM مع نموذج من القائمة أو Hugging Face.",
+          "افتح تبويب Chat وأرسل أول رسالة.",
+          "اختياري: اربط Telegram أو Discord أو أضف خوادم MCP."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "يقترح [توثيق النماذج المحلية](https://docs.moltis.org/local-llm.html) بحسب الذاكرة: نحو 1B مع 4 GB، و3B مع 8 GB، و7B إلى 8B مع 16 GB، و14B من 32 GB.",
+          "تسريع الرسوميات: Metal على macOS، أما CUDA وVulkan فيتطلبان بناءً بالخاصية المقابلة.",
+          "نماذج MLX تعمل على أجهزة Mac بمعالج Apple Silicon فقط."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "النماذج والإعداد المحلي",
@@ -2487,11 +2994,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**مساعد في تطبيقات المحادثة:** راسل الوكيل عبر Telegram أو Discord.",
+          "**أتمتة صغيرة:** جدول مهامًا متكررة عبر cron ودع الأدوات تعمل في الحاوية المعزولة.",
+          "**أدوات إضافية:** اربط خوادم MCP، مثلًا لمنصة استضافة شيفرة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**توقّع استدعاء الأدوات من النموذج المحلي المدمج.** بحسب التوثيق لا يستدعيها، فتتعطل عمليات الملفات وأوامر الصدفة وبحث الذاكرة.",
+          "**تحميل نموذج أكبر من الذاكرة.** ينصح التوثيق بفئة أصغر أو تكميم أقوى.",
+          "**البناء دون خاصية الرسوميات.** لا تتضمن كل النسخ CUDA وVulkan؛ تحقق عند البطء."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يقول README إن مفاتيحك لا تغادر جهازك أبداً وإن كل أمر يعمل داخل حاوية معزولة لا على مضيفك؛ ولم تتحقق PromptQuorum من هذه الادعاءات ولم تفحص حركة الشبكة.** وتذهب الأوامر النصية مع ذلك إلى مزوّد النماذج الذي تربطه."
+          "**يقول README إن مفاتيحك لا تغادر جهازك أبداً وإن كل أمر يعمل داخل حاوية معزولة لا على مضيفك.** وتذهب الأوامر النصية مع ذلك إلى مزوّد النماذج الذي تربطه."
         ],
         "items": [
           "مع Ollama أو LM Studio أو نموذج GGUF مدمج يمكن أن يبقى الاستدلال على جهازك؛ ومع مزوّد سحابي تذهب الأوامر النصية إلى ذلك المزوّد، وتمر رسائل قنوات الدردشة عبر الخدمة التي تربطها مثل Telegram أو Slack.",
@@ -2550,7 +3075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يتحدث ويستمع؟",
-            "a": "يذكر README إدخالاً وإخراجاً صوتيين عبر 8 مزوّدين لتحويل النص إلى كلام و7 لتحويل الكلام إلى نص، ويقول الموقع إن المزوّدين السحابيين والمحليين مدعومون؛ ولم تختبر PromptQuorum جودة الصوت."
+            "a": "يذكر README إدخالاً وإخراجاً صوتيين عبر 8 مزوّدين لتحويل النص إلى كلام و7 لتحويل الكلام إلى نص، ويقول الموقع إن المزوّدين السحابيين والمحليين مدعومون."
           },
           {
             "q": "هل Moltis مستقر؟",
@@ -2567,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Moltis من يستطيعون تشغيل خادم مستضاف ذاتياً ويريدون وكيلاً بصوت وذاكرة وأوامر معزولة ودعم MCP وقنوات دردشة مع Ollama أو LM Studio أو نماذج GGUF المدمجة.",
-          "التحفظات: المشروع يصف نفسه بأنه ألفا، والنماذج المحلية المدمجة بلا استدعاء أدوات بحسب توثيقه، ولم تجد PromptQuorum في الموقع سياسة خصوصية ولا بيانات عن الشركة، وأحدث إصدار مستقر بتاريخ 23 أكتوبر 2026، ولم تختبره PromptQuorum."
+          "التحفظات: المشروع يصف نفسه بأنه ألفا، والنماذج المحلية المدمجة بلا استدعاء أدوات بحسب توثيقه، ولم تجد PromptQuorum في الموقع سياسة خصوصية ولا بيانات عن الشركة، وأحدث إصدار مستقر بتاريخ 23 أكتوبر 2026."
         ]
       },
       "sources": {
@@ -2577,7 +3102,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — الميزات وأوامر التثبيت وادعاءات الأمان.",
           "[التوثيق](https://docs.moltis.org) — المزوّدون والنماذج المحلية والصوت والبدء السريع.",
           "[الموقع](https://www.moltis.org) — التموضع والصوت وتنبيه ألفا.",
-          "[الإصدارات](https://github.com/moltis-org/moltis/releases) — الإصدار 20261023.01 وملفات التثبيت."
+          "[الإصدارات](https://github.com/moltis-org/moltis/releases) — الإصدار 20261023.01 وملفات التثبيت.",
+          "[دليل البدء السريع](https://docs.moltis.org/quickstart.html) و[توثيق النماذج المحلية](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -2591,7 +3117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2599,11 +3125,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/moltis-review-hero-ko.webp",
-    "title": "Moltis 리뷰: 로컬 모델을 지원하는 개인용 AI 에이전트 서버",
-    "seoTitle": "Moltis 리뷰: 개인용 AI 에이전트 서버와 Ollama",
+    "title": "Moltis 리뷰: Rust 파일 하나로 쓰는 개인 AI 에이전트",
+    "seoTitle": "Moltis 리뷰: Rust 파일 하나로 쓰는 개인 AI 에이전트",
     "intro": "Moltis는 Rust로 작성되어 실행 파일 하나로 배포되는 오픈소스 개인용 AI 에이전트 서버입니다. 음성 입출력, 장기 기억, 샌드박스 명령 실행, MCP, 채팅 채널을 갖추고 Ollama, LM Studio, 내장 GGUF 지원으로 로컬 모델을 쓸 수 있습니다. 설치, 로컬 모델, 데이터 처리, 대안을 다룹니다.",
-    "metaDescription": "Rust 파일 하나로 동작하는 MIT 라이선스 개인용 AI 에이전트 서버 Moltis. 음성, 기억, 샌드박스 명령, MCP, 채팅 채널을 지원하며 Ollama 로컬 모델도 씁니다.",
-    "twitterDescription": "Moltis 리뷰: Rust 실행 파일 하나로 동작하는 오픈소스 개인용 AI 에이전트 서버. 음성과 Ollama 로컬 모델 지원. 자료로 확인했고 직접 테스트하지는 않았습니다.",
+    "metaDescription": "Moltis는 MIT 라이선스의 무료 에이전트 서버로, Rust 실행 파일 하나로 GGUF 모델을 직접 돌리거나 Ollama를 쓰며 음성, 기억, 샌드박스 도구를 제공합니다.",
+    "twitterDescription": "Moltis는 MIT 라이선스의 무료 에이전트 서버로, Rust 실행 파일 하나로 GGUF 모델을 직접 돌리거나 Ollama를 쓰며 음성, 기억, 샌드박스 도구를 제공합니다.",
     "audience": "자체 호스팅 서버를 운영할 수 있고, 음성, 기억, 샌드박스 명령, 채팅 채널을 갖춘 에이전트를 원하며, 프로젝트 스스로 알파라고 밝히는 점을 받아들일 수 있는 사람.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2618,12 +3144,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Moltis는 Rust 실행 파일 하나로 배포되는 MIT 라이선스 개인용 AI 에이전트 서버로, Ollama, LM Studio, 내장 GGUF 지원으로 로컬 모델을 쓸 수 있지만 프로젝트 스스로 알파라고 밝힙니다.** 소프트웨어는 무료이고, 모델 사용료는 고른 제공업체가 청구하며 로컬 모델이면 내 하드웨어 비용만 듭니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 했으며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**Moltis는 Rust 실행 파일 하나로 배포되는 MIT 라이선스 개인용 AI 에이전트 서버로, GGUF 모델을 직접 실행하거나 Ollama·LM Studio를 써서 내 하드웨어에서 동작합니다.** **프로젝트 웹사이트는 알파로 간주해 달라고 밝힙니다.** 소프트웨어는 무료이고, 모델 사용료는 고른 제공업체가 청구하며 로컬 모델이면 내 하드웨어 비용만 듭니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Moltis는 로컬 모델로 동작하나요?",
         "answer": "문서에 따르면 그렇습니다. Moltis는 기본 로컬 주소에서 Ollama를 감지하고, LM Studio나 OpenAI 호환 로컬 서버와 함께 동작하며, GGUF 모델을 직접 실행할 수도 있습니다. 다만 문서는 내장 로컬 모델이 도구 호출을 지원하지 않는다고 밝힙니다.",
         "bullets": [
+          "Rust 단일 바이너리로 GGUF 모델을 직접 실행할 수 있습니다.",
           "MIT 라이선스의 무료 서버: 설치 스크립트, Homebrew, Docker 또는 서명된 데스크톱·CLI 빌드.",
           "클라우드와 로컬 음성 제공업체를 쓰는 음성 입출력에 더해 기억, 예약 실행, 샌드박스 명령 실행.",
           "웹사이트는 Moltis를 알파로 취급하고 넓은 시스템 권한을 주지 말라고 안내합니다."
@@ -2649,8 +3176,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is"
       },
       {
+        "label": "Moltis 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
         "label": "모델과 로컬 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2698,6 +3241,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "음성: 음성 합성 8종, 음성 인식 7종 제공업체. 클라우드와 로컬 모두 있습니다.",
           "채널과 도구: Telegram, Signal, WhatsApp, Discord, Teams, Slack, Matrix, Nostr, 그리고 MCP 서버, 브라우저 자동화, cron 작업.",
           "최신 안정 릴리스는 2026년 10월 23일의 20261023.01이며, 저장소에는 2026년 12월 22일에도 커밋이 있었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Moltis를 직접 테스트하지 않았습니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2781,6 +3330,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "메시지는 Telegram, Signal, WhatsApp, Discord, Microsoft Teams, Slack, Matrix, Nostr에서 올 수 있습니다. 네이티브 iOS·Android 클라이언트와 macOS 데스크톱 앱은 실행 중인 서버에 연결합니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Moltis 설정 방법",
+        "content": [
+          "**공식 빠른 시작 안내의 순서입니다.**"
+        ],
+        "numberedItems": [
+          "`curl -fsSL https://www.moltis.org/install.sh | sh` 또는 `brew install moltis-org/tap/moltis`로 설치합니다.",
+          "`moltis`로 실행하고 표시되는 주소(기본 `http://localhost:13131`)를 엽니다.",
+          "Settings → Providers에서 제공업체, Ollama, 또는 Local LLM(목록이나 Hugging Face의 모델)을 추가합니다.",
+          "Chat 탭에서 첫 메시지를 보냅니다.",
+          "선택: Telegram·Discord를 연결하거나 MCP 서버를 추가합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "[로컬 모델 문서](https://docs.moltis.org/local-llm.html)는 RAM별로 4 GB에 약 1B, 8 GB에 3B, 16 GB에 7B–8B, 32 GB 이상에 14B를 제안합니다.",
+          "GPU 가속: macOS는 Metal, CUDA와 Vulkan은 해당 기능을 켠 빌드가 필요합니다.",
+          "MLX 모델은 Apple Silicon Mac에서만 동작합니다."
+        ]
+      },
       "details": {
         "id": "local-setup",
         "title": "모델과 로컬 설정",
@@ -2810,11 +3382,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**메신저 비서:** Telegram이나 Discord로 에이전트에게 말을 겁니다.",
+          "**작은 자동화:** cron으로 반복 작업을 예약하고 도구는 샌드박스에서 실행합니다.",
+          "**도구 확장:** 코드 호스팅 등 MCP 서버를 연결합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**내장 로컬 모델에 도구 사용을 기대하기.** 문서에 따르면 도구 호출이 안 되어 파일 작업, 셸 명령, 기억 검색이 꺼집니다.",
+          "**RAM보다 큰 모델 불러오기.** 메모리가 부족하면 문서는 더 작은 등급이나 강한 양자화를 권합니다.",
+          "**GPU 기능 없이 빌드하기.** CUDA와 Vulkan은 모든 빌드에 있지 않으니 느릴 때 확인하십시오."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**README는 키가 내 기기를 떠나지 않으며 모든 명령이 호스트가 아니라 샌드박스 컨테이너에서 실행된다고 밝힙니다. PromptQuorum은 이 주장을 검증하지 않았고 네트워크 트래픽도 점검하지 않았습니다.** 프롬프트는 연결한 모델 제공업체로 전송됩니다."
+          "**README는 키가 내 기기를 떠나지 않으며 모든 명령이 호스트가 아니라 샌드박스 컨테이너에서 실행된다고 밝힙니다.** 프롬프트는 연결한 모델 제공업체로 전송됩니다."
         ],
         "items": [
           "Ollama, LM Studio, 내장 GGUF 모델을 쓰면 추론이 내 기기에 머물 수 있고, 클라우드 제공업체를 쓰면 프롬프트가 그 제공업체로 가며, 채팅 채널 메시지는 Telegram이나 Slack 같은 연결한 서비스를 거칩니다.",
@@ -2873,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "말하고 들을 수 있나요?",
-            "a": "README는 음성 합성 8종과 음성 인식 7종 제공업체를 통한 음성 입출력을 밝히고, 웹사이트는 클라우드와 로컬 제공업체를 모두 지원한다고 말합니다. 음성 품질은 PromptQuorum이 테스트하지 않았습니다."
+            "a": "README는 음성 합성 8종과 음성 인식 7종 제공업체를 통한 음성 입출력을 밝히고, 웹사이트는 클라우드와 로컬 제공업체를 모두 지원한다고 말합니다."
           },
           {
             "q": "Moltis는 안정적인가요?",
@@ -2890,7 +3480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Moltis는 자체 호스팅 서버를 운영할 수 있고, 음성, 기억, 샌드박스 명령, MCP, 채팅 채널을 갖춘 에이전트를 Ollama, LM Studio, 내장 GGUF 모델로 쓰고 싶은 사람에게 맞습니다.",
-          "유의할 점: 프로젝트 스스로 알파라고 밝히고, 문서에 따르면 내장 로컬 모델은 도구 호출이 없으며, PromptQuorum은 웹사이트에서 개인정보처리방침과 회사 정보를 찾지 못했고, 최신 안정 릴리스는 2026년 10월 23일 것이며, PromptQuorum은 직접 테스트하지 않았습니다."
+          "유의할 점: 프로젝트 스스로 알파라고 밝히고, 문서에 따르면 내장 로컬 모델은 도구 호출이 없으며, PromptQuorum은 웹사이트에서 개인정보처리방침과 회사 정보를 찾지 못했고, 최신 안정 릴리스는 2026년 10월 23일 것입니다."
         ]
       },
       "sources": {
@@ -2900,7 +3490,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README](https://github.com/moltis-org/moltis#readme) — 기능, 설치 명령, 보안 관련 설명.",
           "[문서](https://docs.moltis.org) — 제공업체, 로컬 모델, 음성, 빠른 시작.",
           "[웹사이트](https://www.moltis.org) — 포지셔닝, 음성, 알파 안내.",
-          "[Releases](https://github.com/moltis-org/moltis/releases) — 버전 20261023.01과 설치 파일."
+          "[Releases](https://github.com/moltis-org/moltis/releases) — 버전 20261023.01과 설치 파일.",
+          "[빠른 시작](https://docs.moltis.org/quickstart.html)과 [로컬 모델 문서](https://docs.moltis.org/local-llm.html)."
         ]
       },
       "relatedReading": {
@@ -2913,5 +3504,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

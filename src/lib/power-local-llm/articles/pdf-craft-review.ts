@@ -7,28 +7,28 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craft Review: Local OCR Needs an NVIDIA CUDA GPU",
-    "seoTitle": "PDF Craft Review: Local OCR Needs an NVIDIA CUDA GPU",
-    "intro": "PDF Craft is an MIT-licensed Python library from OOMOL that turns scanned PDFs into Markdown or EPUB, with a paid hosted service on its [official website](https://pdfcraft.ai). This review is based on the website, the documentation, the pricing page and the source repository, read on 25 December 2026; PromptQuorum has not installed or tested PDF Craft.",
-    "metaDescription": "PDF Craft review: scanned PDF to Markdown or EPUB. On-device OCR needs an NVIDIA GPU; the default install and the website send pages to a service.",
-    "twitterDescription": "PDF Craft review: scanned PDFs to Markdown or EPUB. Local OCR needs an NVIDIA CUDA GPU.",
+    "title": "PDF Craft Review: Turn Scanned Books Into Markdown or EPUB",
+    "seoTitle": "PDF Craft Review: Turn Scanned Books Into Markdown or EPUB",
+    "intro": "PDF Craft is an MIT-licensed Python library from OOMOL that turns scanned PDFs into Markdown or EPUB, with a paid hosted service on its [official website](https://pdfcraft.ai). This review is based on the website, the documentation, the pricing page and the source repository.",
+    "metaDescription": "PDF Craft turns scanned PDFs into Markdown or EPUB with chapters, footnotes and tables. Free MIT library; OCR on your NVIDIA GPU or a remote service.",
+    "twitterDescription": "PDF Craft turns scanned PDFs into Markdown or EPUB with chapters, footnotes and tables. Free MIT library; OCR on your NVIDIA GPU or a remote service.",
     "audience": "Python users with scanned books or papers who need to know whether their pages leave the computer.",
     "readTime": "5 min read",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
     "originalSource": "https://pdfcraft.ai",
     "nugget": {
-      "angle": "Local versus remote OCR",
-      "fact": "The standard pip install uses a remote OCR service; on-device OCR needs the pdf-craft[local] extra and a CUDA-capable NVIDIA GPU.",
-      "sourceUrl": "https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md",
-      "readDate": "2026-12-25"
+      "angle": "scanned books to Markdown or EPUB",
+      "fact": "PDF Craft converts scanned books into Markdown or EPUB and, per its README, recognizes chapters, footnotes, tables, formulas and images.",
+      "sourceUrl": "https://github.com/oomol-lab/pdf-craft#readme",
+      "readDate": "2027-01-01"
     },
     "primaryTerm": "PDF Craft review",
     "targetKeywords": [
@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF Craft converts scanned PDFs to Markdown or EPUB and can run OCR on your own NVIDIA GPU.** **The default install and the hosted website instead send pages to a remote service.**",
+    "leadAnswerBlock": "**PDF Craft turns scanned books and papers into editable Markdown or EPUB, keeping chapters, footnotes, tables, formulas and images, according to its README.** **OCR can run on your own NVIDIA GPU with the local extra; the standard install and the website send pages to a remote service.**",
     "quickAnswerTop": {
       "en": {
         "question": "Does PDF Craft run locally?",
@@ -57,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11 to 3.13 and Poppler; NVIDIA CUDA for local OCR.",
           "MIT library; hosted service billed in credits.",
-          "Version 2.7.1; latest repository change 18 December 2026."
+          "Version 2.7.1; latest code change 28 December 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -80,16 +80,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up PDF Craft",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
       },
       {
-        "label": "Data Flow and Privacy",
-        "anchor": "privacy"
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Data Flow and Privacy",
+        "anchor": "privacy"
       },
       {
         "label": "Competitors and Alternatives",
@@ -128,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 2.7.1 was published on 12 December 2026 and the repository changed again on 18 December 2026.",
+          "Maintenance: version 2.7.1 was published on 12 December 2026 and the code changed again on 28 December 2026.",
           "Local OCR: DeepSeek OCR, DeepSeek OCR 2 or Unlimited OCR on a CUDA GPU.",
           "Remote: the standard install and [pdfcraft.ai](https://pdfcraft.ai) send pages to a service.",
           "Translation uses a separate language model, which may be remote even if OCR is local."
@@ -136,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Based on the website, documentation, pricing page and repository, read on 25 December 2026. Conversion quality was not tested."
+            "text": "Based on the website, documentation, pricing page and repository. PromptQuorum has not installed or tested PDF Craft."
           }
         ]
       },
@@ -145,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install PDF Craft",
         "content": "**Decide between local and remote OCR before you feed it private documents.**",
         "items": [
-          "Not said up front: `pip install pdf-craft`, the quick-start command, uses remote OCR. On-device OCR needs the `[local]` extra, a matching CUDA PyTorch build and model files, per the [installation guide](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
+          "Install choice: `pip install pdf-craft`, the quick-start command, uses remote OCR. On-device OCR needs the `[local]` extra, a matching CUDA PyTorch build and model files, per the [installation guide](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
           "Hardware: the [maker's own comparison](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) says Macs and computers without an NVIDIA GPU cannot use local mode. No minimum VRAM figure is published.",
           "Translation: the [README](https://github.com/oomol-lab/pdf-craft) notes that using a remote language model for translation or table-of-contents analysis still sends that content out.",
           "Cost of the website: the [pricing page](https://pdfcraft.ai/recharge/) sets 1 credit at 1 US dollar; the maker lists 0.90 dollars per 100 pages for standard conversion and offers optional subscriptions.",
@@ -203,11 +219,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Version reviewed: 2.7.1. Translated PDF output also needs Ghostscript and suitable local fonts."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up PDF Craft",
+        "numberedItems": [
+          "Install Python 3.11 to 3.13 and Poppler.",
+          "In a virtual environment run `pip install \"pdf-craft[local]\"` for local OCR, or `pip install pdf-craft` for remote OCR.",
+          "For local OCR, check `nvidia-smi` and install a CUDA build of PyTorch.",
+          "Pick an OCR configuration, then call `convert_pdf_to_markdown` or `convert_pdf_to_epub`.",
+          "Try one representative page first and compare it with the scan."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware Requirements",
+        "items": [
+          "**Local OCR:** a CUDA-capable NVIDIA GPU, a matching PyTorch build and disk space for model files.",
+          "**Memory:** the docs ask for adequate VRAM and give no minimum figure.",
+          "**Remote OCR:** no GPU needed; you need the service URL and credentials."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "OCR model",
+          "Runs"
+        ],
+        "rows": [
+          {
+            "OCR model": "DeepSeek OCR",
+            "Runs": "On your NVIDIA GPU or a remote service"
+          },
+          {
+            "OCR model": "DeepSeek OCR 2",
+            "Runs": "On your NVIDIA GPU or a remote service"
+          },
+          {
+            "OCR model": "Unlimited OCR",
+            "Runs": "On your NVIDIA GPU or Baidu’s service"
+          },
+          {
+            "OCR model": "MiniCPM-OCR",
+            "Runs": "ModelBest API or a self-hosted MiniCPM-OCR service"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Features Confirmed by the Sources",
+        "title": "Key Features",
         "content": [
-          "**Each feature below is described by the maker; none was tested.**"
+          "**The maker describes these features.**"
         ],
         "items": [
           "**PDF to Markdown or EPUB.** With images, chapters and footnotes.",
@@ -217,28 +279,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API and MCP.** The hosted service has a REST API and a remote MCP server."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Edit a scanned book:** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**Make an e-book:** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**Read in another language:** add a translator for a translated or bilingual EPUB."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**“Poppler not found in PATH”.** Install Poppler and check `pdfinfo -v` in the same environment.",
+          "**Local OCR cannot use CUDA.** `torch.cuda.is_available()` must be true; a CPU-only PyTorch wheel will not work.",
+          "**Setting `local_only=True` too early.** It blocks downloads, so use it only once the model is cached.",
+          "**Out of memory.** Test one page, then lower `dpi` or pick another OCR preset.",
+          "**Running an old version.** The 2.7.1 notes report a security fix in PDF write-back, so upgrade."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**Where pages go depends on the path you choose.** Local OCR processes pages on your GPU; remote OCR sends them to the configured provider; the website uploads the file to OOMOL.",
           "The [privacy policy](https://oomol.com/privacy) names Oomol Studio Limited in Hong Kong as data controller and says private content is not used to train AI models. Models download from Hugging Face on first use."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum did not inspect network traffic or the hosted service."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**OCR accuracy.** No scan was converted; the maker says results depend on scan quality, layout and model.",
-          "**Memory need.** No VRAM minimum is published.",
-          "**Hosted retention.** How long uploaded files are kept was not verified.",
-          "**Speed.** No timing was measured."
         ]
       },
       "vsAlternatives": {
@@ -271,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Also reads Office and web formats"
           }
         ],
-        "note": "Check current terms on each review; none was tested against PDF Craft."
+        "note": "Check the current terms on each review page."
       },
       "faq": {
         "id": "faq",
@@ -308,7 +374,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — license and README, checked 25 December 2026.",
           "[Installation guide](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md) and [OCR backends](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — checked 25 December 2026.",
           "[Pricing page](https://pdfcraft.ai/recharge/) and [cost comparison](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — checked 25 December 2026.",
-          "[About page](https://pdfcraft.ai/about/) and [privacy policy](https://oomol.com/privacy) — checked 25 December 2026."
+          "[About page](https://pdfcraft.ai/about/) and [privacy policy](https://oomol.com/privacy) — checked 25 December 2026.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -324,18 +392,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craft Test: Lokale OCR nur mit NVIDIA-Grafikkarte",
-    "seoTitle": "PDF Craft Test: Lokale OCR nur mit NVIDIA-Grafikkarte",
-    "intro": "PDF Craft ist eine Python-Bibliothek von OOMOL unter MIT-Lizenz, die gescannte PDFs in Markdown oder EPUB umwandelt; auf der [offiziellen Website](https://pdfcraft.ai) gibt es zusätzlich einen kostenpflichtigen Online-Dienst. Grundlage sind Website, Dokumentation, Preisseite und Quellcode, gelesen am 25. Dezember 2026; PromptQuorum hat PDF Craft nicht installiert oder getestet.",
-    "metaDescription": "PDF Craft im Check: Scans als Markdown oder EPUB. Lokale OCR braucht eine NVIDIA-Grafikkarte; Standardinstallation und Website senden Seiten aus.",
-    "twitterDescription": "PDF Craft: gescannte PDFs in Markdown oder EPUB. Lokale OCR braucht eine NVIDIA-CUDA-Grafikkarte.",
+    "title": "PDF Craft Review: Gescannte Bücher zu Markdown und EPUB",
+    "seoTitle": "PDF Craft Review: Gescannte Bücher zu Markdown und EPUB",
+    "intro": "PDF Craft ist eine Python-Bibliothek von OOMOL unter MIT-Lizenz, die gescannte PDFs in Markdown oder EPUB umwandelt; auf der [offiziellen Website](https://pdfcraft.ai) gibt es zusätzlich einen kostenpflichtigen Online-Dienst. Diese Rezension stützt sich auf Website, Dokumentation, Preisseite und Quellcode-Repository.",
+    "metaDescription": "PDF Craft macht aus gescannten PDFs Markdown oder EPUB mit Kapiteln, Fußnoten und Tabellen. Freie MIT-Bibliothek; OCR auf NVIDIA-GPU oder per Dienst.",
+    "twitterDescription": "PDF Craft macht aus gescannten PDFs Markdown oder EPUB mit Kapiteln, Fußnoten und Tabellen. Freie MIT-Bibliothek; OCR auf NVIDIA-GPU oder per Dienst.",
     "audience": "Python-Nutzer mit gescannten Büchern oder Aufsätzen, die wissen wollen, ob ihre Seiten den Rechner verlassen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -359,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF Craft wandelt gescannte PDFs in Markdown oder EPUB um und kann die OCR auf der eigenen NVIDIA-Grafikkarte ausführen.** **Standardinstallation und Online-Dienst senden die Seiten dagegen an einen entfernten Server.**",
+    "leadAnswerBlock": "**PDF Craft verwandelt gescannte Bücher und Fachtexte in bearbeitbares Markdown oder EPUB und behält laut README Kapitel, Fußnoten, Tabellen, Formeln und Bilder.** **Mit dem local-Extra läuft die OCR auf der eigenen NVIDIA-GPU; Standardinstallation und Website senden Seiten an einen entfernten Dienst.**",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft PDF Craft lokal?",
@@ -367,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11 bis 3.13 und Poppler; NVIDIA CUDA für lokale OCR.",
           "Bibliothek unter MIT; Online-Dienst wird in Credits abgerechnet.",
-          "Version 2.7.1; letzte Änderung im Repository am 18. Dezember 2026."
+          "Version 2.7.1; letzte Codeänderung am 28. Dezember 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -390,16 +458,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "PDF Craft einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funktionen laut Quellen",
         "anchor": "key-features"
       },
       {
-        "label": "Datenfluss und Datenschutz",
-        "anchor": "privacy"
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
-        "label": "Was wir nicht prüfen konnten",
-        "anchor": "who-should-not-use"
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Datenfluss und Datenschutz",
+        "anchor": "privacy"
       },
       {
         "label": "Alternativen im Vergleich",
@@ -438,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 2.7.1 erschien am 12. Dezember 2026, das Repository wurde am 18. Dezember 2026 erneut geändert.",
+          "Pflegestand: Version 2.7.1 erschien am 12. Dezember 2026, am 28. Dezember 2026 wurde der Code erneut geändert.",
           "Lokale OCR: DeepSeek OCR, DeepSeek OCR 2 oder Unlimited OCR auf einer CUDA-Grafikkarte.",
           "Entfernt: Standardinstallation und [pdfcraft.ai](https://pdfcraft.ai) senden Seiten an einen Dienst.",
           "Die Übersetzung nutzt ein eigenes Sprachmodell, das auch bei lokaler OCR entfernt laufen kann."
@@ -446,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Grundlage sind Website, Dokumentation, Preisseite und Repository, gelesen am 25. Dezember 2026. Die Umwandlungsqualität wurde nicht getestet."
+            "text": "Grundlage sind Website, Dokumentation, Preisseite und Repository. PromptQuorum hat PDF Craft nicht installiert oder ausprobiert."
           }
         ]
       },
@@ -455,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Bevor Sie PDF Craft installieren",
         "content": "**Entscheiden Sie zwischen lokaler und entfernter OCR, bevor Sie private Dokumente verarbeiten.**",
         "items": [
-          "Nicht gleich sichtbar: `pip install pdf-craft`, der Befehl aus dem Schnellstart, nutzt entfernte OCR. OCR auf dem Gerät braucht den Zusatz `[local]`, ein passendes PyTorch mit CUDA und Modelldateien, siehe [Installationsanleitung](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
+          "Wahl der Installation: `pip install pdf-craft`, der Befehl aus dem Schnellstart, nutzt entfernte OCR. OCR auf dem Gerät braucht den Zusatz `[local]`, ein passendes PyTorch mit CUDA und Modelldateien, siehe [Installationsanleitung](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
           "Hardware: Laut dem [Vergleich des Entwicklers](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) können Macs und Rechner ohne NVIDIA-Grafikkarte den lokalen Modus nicht nutzen. Ein Mindestwert für den Grafikspeicher ist nicht veröffentlicht.",
           "Übersetzung: Laut [README](https://github.com/oomol-lab/pdf-craft) werden Inhalte auch dann nach außen gesendet, wenn für Übersetzung oder Inhaltsverzeichnis ein entferntes Sprachmodell dient.",
           "Kosten der Website: Auf der [Preisseite](https://pdfcraft.ai/recharge/) entspricht 1 Credit 1 US-Dollar; der Entwickler nennt 0,90 US-Dollar je 100 Seiten für die Standardumwandlung und bietet optionale Abos.",
@@ -513,11 +597,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Geprüfte Version: 2.7.1. Für übersetzte PDFs braucht es zusätzlich Ghostscript und passende lokale Schriften."
       },
+      "setup": {
+        "id": "setup",
+        "title": "PDF Craft einrichten",
+        "numberedItems": [
+          "Python 3.11 bis 3.13 und Poppler installieren.",
+          "In einer virtuellen Umgebung `pip install \"pdf-craft[local]\"` für lokale OCR oder `pip install pdf-craft` für Remote-OCR ausführen.",
+          "Für lokale OCR `nvidia-smi` prüfen und ein CUDA-PyTorch installieren.",
+          "Eine OCR-Konfiguration wählen und `convert_pdf_to_markdown` oder `convert_pdf_to_epub` aufrufen.",
+          "Erst eine typische Seite umwandeln und mit dem Scan vergleichen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "**Lokale OCR:** NVIDIA-GPU mit CUDA, passendes PyTorch und Platz für Modelldateien.",
+          "**Speicher:** Die Doku verlangt ausreichend VRAM, nennt aber keine Mindestgröße.",
+          "**Remote-OCR:** keine GPU nötig, dafür Dienst-URL und Zugangsdaten."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "OCR-Modell",
+          "Läuft"
+        ],
+        "rows": [
+          {
+            "OCR-Modell": "DeepSeek OCR",
+            "Läuft": "Auf eigener NVIDIA-GPU oder als Remote-Dienst"
+          },
+          {
+            "OCR-Modell": "DeepSeek OCR 2",
+            "Läuft": "Auf eigener NVIDIA-GPU oder als Remote-Dienst"
+          },
+          {
+            "OCR-Modell": "Unlimited OCR",
+            "Läuft": "Auf eigener NVIDIA-GPU oder im Baidu-Dienst"
+          },
+          {
+            "OCR-Modell": "MiniCPM-OCR",
+            "Läuft": "ModelBest-API oder selbst gehosteter MiniCPM-OCR-Dienst"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Funktionen laut Quellen",
+        "title": "Wichtige Funktionen",
         "content": [
-          "**Jede Funktion unten beschreibt der Entwickler; keine wurde getestet.**"
+          "**Diese Funktionen beschreibt der Anbieter.**"
         ],
         "items": [
           "**PDF zu Markdown oder EPUB.** Mit Bildern, Kapiteln und Fußnoten.",
@@ -527,28 +657,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API und MCP.** Der Online-Dienst bietet eine REST-API und einen entfernten MCP-Server."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Gescanntes Buch bearbeiten:** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**E-Book erzeugen:** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**In anderer Sprache lesen:** einen Übersetzer ergänzen, für ein übersetztes oder zweisprachiges EPUB."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**„Poppler not found in PATH“.** Poppler installieren und `pdfinfo -v` in derselben Umgebung prüfen.",
+          "**Lokale OCR findet kein CUDA.** `torch.cuda.is_available()` muss true sein; ein reines CPU-PyTorch reicht nicht.",
+          "**`local_only=True` zu früh gesetzt.** Es blockiert Downloads; erst nutzen, wenn das Modell im Cache liegt.",
+          "**Speicher reicht nicht.** Eine Seite testen, dann `dpi` senken oder ein anderes Preset wählen.",
+          "**Alte Version.** Die Notizen zu 2.7.1 melden eine Sicherheitskorrektur beim PDF-Rückschreiben, also aktualisieren."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Wohin die Seiten gehen, hängt vom gewählten Weg ab.** Lokale OCR verarbeitet sie auf Ihrer Grafikkarte; entfernte OCR sendet sie an den eingestellten Anbieter; die Website lädt die Datei zu OOMOL hoch.",
           "Die [Datenschutzerklärung](https://oomol.com/privacy) nennt Oomol Studio Limited in Hongkong als Verantwortlichen und gibt an, private Inhalte nicht zum Training von KI-Modellen zu nutzen. Modelle werden beim ersten Gebrauch von Hugging Face geladen."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum hat weder den Netzwerkverkehr noch den Online-Dienst untersucht."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht prüfen konnten",
-        "items": [
-          "**OCR-Genauigkeit.** Kein Scan wurde umgewandelt; laut Entwickler hängt das Ergebnis von Scanqualität, Layout und Modell ab.",
-          "**Speicherbedarf.** Ein Mindestwert für den Grafikspeicher ist nicht veröffentlicht.",
-          "**Speicherdauer online.** Wie lange hochgeladene Dateien bleiben, wurde nicht geprüft.",
-          "**Geschwindigkeit.** Es wurde keine Zeit gemessen."
         ]
       },
       "vsAlternatives": {
@@ -581,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wesentlicher Unterschied": "Liest auch Office- und Webformate"
           }
         ],
-        "note": "Prüfen Sie die aktuellen Bedingungen im jeweiligen Testbericht; keine wurde gegen PDF Craft getestet."
+        "note": "Aktuelle Bedingungen stehen in den jeweiligen Rezensionen."
       },
       "faq": {
         "id": "faq",
@@ -618,7 +752,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — Lizenz und README, geprüft am 25. Dezember 2026.",
           "[Installationsanleitung](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md) und [OCR-Backends](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — geprüft am 25. Dezember 2026.",
           "[Preisseite](https://pdfcraft.ai/recharge/) und [Kostenvergleich](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — geprüft am 25. Dezember 2026.",
-          "[Über-uns-Seite](https://pdfcraft.ai/about/) und [Datenschutzerklärung](https://oomol.com/privacy) — geprüft am 25. Dezember 2026."
+          "[Über-uns-Seite](https://pdfcraft.ai/about/) und [Datenschutzerklärung](https://oomol.com/privacy) — geprüft am 25. Dezember 2026.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -634,18 +770,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "Avis PDF Craft : OCR local avec une carte NVIDIA CUDA",
-    "seoTitle": "Avis PDF Craft : OCR local avec une carte NVIDIA CUDA",
-    "intro": "PDF Craft est une bibliothèque Python d'OOMOL sous licence MIT qui transforme des PDF numérisés en Markdown ou EPUB, avec un service hébergé payant sur son [site officiel](https://pdfcraft.ai). Cet avis repose sur le site, la documentation, la page des tarifs et le code source, lus le 25 décembre 2026 ; PromptQuorum n'a ni installé ni testé PDF Craft.",
-    "metaDescription": "Avis PDF Craft : PDF numérisés en Markdown ou EPUB. L'OCR local exige une carte NVIDIA ; l'installation standard et le site envoient les pages.",
-    "twitterDescription": "PDF Craft : des PDF numérisés vers Markdown ou EPUB. L'OCR local exige une carte NVIDIA CUDA.",
+    "title": "PDF Craft Review : des livres scannés en Markdown ou EPUB",
+    "seoTitle": "PDF Craft Review : des livres scannés en Markdown ou EPUB",
+    "intro": "PDF Craft est une bibliothèque Python d'OOMOL sous licence MIT qui transforme des PDF numérisés en Markdown ou EPUB, avec un service hébergé payant sur son [site officiel](https://pdfcraft.ai). Cet article repose sur le site, la documentation, la page des tarifs et le dépôt du code.",
+    "metaDescription": "PDF Craft convertit des PDF scannés en Markdown ou EPUB avec chapitres, notes et tableaux. Bibliothèque MIT ; OCR sur GPU NVIDIA ou service distant.",
+    "twitterDescription": "PDF Craft convertit des PDF scannés en Markdown ou EPUB avec chapitres, notes et tableaux. Bibliothèque MIT ; OCR sur GPU NVIDIA ou service distant.",
     "audience": "Utilisateurs de Python avec des livres ou articles numérisés qui veulent savoir si leurs pages quittent l'ordinateur.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Beginner",
@@ -669,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF Craft convertit des PDF numérisés en Markdown ou EPUB et peut exécuter l'OCR sur votre propre carte NVIDIA.** **L'installation standard et le service en ligne envoient au contraire les pages à un serveur distant.**",
+    "leadAnswerBlock": "**PDF Craft transforme des livres et articles scannés en Markdown ou EPUB modifiables, en conservant selon son README chapitres, notes, tableaux, formules et images.** **Avec l’extra local, l’OCR tourne sur votre GPU NVIDIA ; l’installation standard et le site envoient les pages à un service distant.**",
     "quickAnswerTop": {
       "fr": {
         "question": "PDF Craft fonctionne-t-il en local ?",
@@ -677,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11 à 3.13 et Poppler ; NVIDIA CUDA pour l’OCR local.",
           "Bibliothèque MIT ; service hébergé facturé en crédits.",
-          "Version 2.7.1 ; dernière modification du dépôt le 18 décembre 2026."
+          "Version 2.7.1 ; dernière modification du code le 28 décembre 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -700,16 +836,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer PDF Craft",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
       },
       {
-        "label": "Flux de données et confidentialité",
-        "anchor": "privacy"
+        "label": "Exemples d’usage",
+        "anchor": "usage-examples"
       },
       {
-        "label": "Ce que nous n'avons pas pu vérifier",
-        "anchor": "who-should-not-use"
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Flux de données et confidentialité",
+        "anchor": "privacy"
       },
       {
         "label": "Concurrents et alternatives",
@@ -748,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 2.7.1 date du 12 décembre 2026 et le dépôt a encore changé le 18 décembre 2026.",
+          "Maintenance : la version 2.7.1 est sortie le 12 décembre 2026 et le code a de nouveau changé le 28 décembre 2026.",
           "OCR local : DeepSeek OCR, DeepSeek OCR 2 ou Unlimited OCR sur carte CUDA.",
           "À distance : l'installation standard et [pdfcraft.ai](https://pdfcraft.ai) envoient les pages à un service.",
           "La traduction utilise un modèle de langue distinct, parfois distant même si l’OCR est local."
@@ -756,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Fondé sur le site, la documentation, les tarifs et le dépôt, lus le 25 décembre 2026. La qualité de conversion n’a pas été testée."
+            "text": "Basé sur le site, la documentation, la page des tarifs et le dépôt. PromptQuorum n’a ni installé ni testé PDF Craft."
           }
         ]
       },
@@ -765,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d'installer PDF Craft",
         "content": "**Choisissez entre OCR local et distant avant d'y confier des documents privés.**",
         "items": [
-          "Non annoncé d'emblée : `pip install pdf-craft`, la commande du démarrage rapide, utilise un OCR distant. L'OCR sur l'appareil exige le module `[local]`, une version de PyTorch avec CUDA et des fichiers de modèles, voir le [guide d'installation](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
+          "Choix d’installation : `pip install pdf-craft`, la commande du démarrage rapide, utilise un OCR distant. L'OCR sur l'appareil exige le module `[local]`, une version de PyTorch avec CUDA et des fichiers de modèles, voir le [guide d'installation](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
           "Matériel : d'après le [comparatif de l'éditeur](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/), les Mac et les ordinateurs sans carte NVIDIA ne peuvent pas utiliser le mode local. Aucune VRAM minimale n'est publiée.",
           "Traduction : le [README](https://github.com/oomol-lab/pdf-craft) précise qu'un modèle distant pour la traduction ou l'analyse de la table des matières envoie ce contenu à l'extérieur.",
           "Coût du site : sur la [page des tarifs](https://pdfcraft.ai/recharge/), 1 crédit vaut 1 dollar américain ; l'éditeur indique 0,90 dollar pour 100 pages en conversion standard et propose des abonnements facultatifs.",
@@ -823,11 +975,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Version examinée : 2.7.1. La sortie en PDF traduit demande aussi Ghostscript et des polices locales adaptées."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer PDF Craft",
+        "numberedItems": [
+          "Installez Python 3.11 à 3.13 et Poppler.",
+          "Dans un environnement virtuel, lancez `pip install \"pdf-craft[local]\"` pour l’OCR local, ou `pip install pdf-craft` pour l’OCR distant.",
+          "Pour le local, vérifiez `nvidia-smi` et installez un PyTorch CUDA.",
+          "Choisissez une configuration OCR puis appelez `convert_pdf_to_markdown` ou `convert_pdf_to_epub`.",
+          "Essayez d’abord une page représentative et comparez-la au scan."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Configuration matérielle",
+        "items": [
+          "**OCR local :** GPU NVIDIA compatible CUDA, PyTorch adapté et place disque pour les modèles.",
+          "**Mémoire :** la documentation demande assez de VRAM sans donner de minimum.",
+          "**OCR distant :** pas de GPU requis, mais une URL de service et des identifiants."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "columns": [
+          "Modèle OCR",
+          "Exécution"
+        ],
+        "rows": [
+          {
+            "Modèle OCR": "DeepSeek OCR",
+            "Exécution": "Votre GPU NVIDIA ou un service distant"
+          },
+          {
+            "Modèle OCR": "DeepSeek OCR 2",
+            "Exécution": "Votre GPU NVIDIA ou un service distant"
+          },
+          {
+            "Modèle OCR": "Unlimited OCR",
+            "Exécution": "Votre GPU NVIDIA ou le service de Baidu"
+          },
+          {
+            "Modèle OCR": "MiniCPM-OCR",
+            "Exécution": "API ModelBest ou service MiniCPM-OCR auto-hébergé"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Fonctions confirmées par les sources",
+        "title": "Fonctions principales",
         "content": [
-          "**Chaque fonction est décrite par l'éditeur ; aucune n'a été testée.**"
+          "**Ces fonctions sont décrites par l’éditeur.**"
         ],
         "items": [
           "**PDF vers Markdown ou EPUB.** Avec images, chapitres et notes.",
@@ -837,28 +1035,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API et MCP.** Le service hébergé propose une API REST et un serveur MCP distant."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’usage",
+        "items": [
+          "**Modifier un livre scanné :** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**Créer un livre numérique :** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**Lire dans une autre langue :** ajoutez un traducteur pour un EPUB traduit ou bilingue."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**« Poppler not found in PATH ».** Installez Poppler et vérifiez `pdfinfo -v` dans le même environnement.",
+          "**CUDA indisponible.** `torch.cuda.is_available()` doit renvoyer true ; un PyTorch CPU ne suffit pas.",
+          "**`local_only=True` trop tôt.** Il bloque les téléchargements ; utilisez-le une fois le modèle en cache.",
+          "**Mémoire insuffisante.** Testez une page, puis baissez `dpi` ou changez de préréglage.",
+          "**Ancienne version.** Les notes de la 2.7.1 signalent un correctif de sécurité sur la réécriture PDF : mettez à jour."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**La destination des pages dépend du chemin choisi.** L’OCR local les traite sur votre carte graphique ; l’OCR distant les envoie au fournisseur configuré ; le site transfère le fichier à OOMOL.",
           "La [politique de confidentialité](https://oomol.com/privacy) désigne Oomol Studio Limited à Hong Kong comme responsable et indique que les contenus privés ne servent pas à entraîner des modèles d’IA. Les modèles se téléchargent depuis Hugging Face à la première utilisation."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum n’a examiné ni le trafic réseau ni le service hébergé."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n'avons pas pu vérifier",
-        "items": [
-          "**Précision de l’OCR.** Aucun scan n’a été converti ; selon l’éditeur, le résultat dépend du scan, de la mise en page et du modèle.",
-          "**Mémoire.** Aucune VRAM minimale n’est publiée.",
-          "**Conservation en ligne.** La durée de conservation des fichiers envoyés n’a pas été vérifiée.",
-          "**Vitesse.** Aucun temps n’a été mesuré."
         ]
       },
       "vsAlternatives": {
@@ -891,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Lit aussi les formats Office et web"
           }
         ],
-        "note": "Vérifiez les conditions actuelles dans chaque avis ; aucun n’a été comparé par un test."
+        "note": "Vérifiez les conditions actuelles sur chaque page."
       },
       "faq": {
         "id": "faq",
@@ -928,7 +1130,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — licence et README, consultés le 25 décembre 2026.",
           "[Guide d'installation](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md) et [moteurs OCR](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — consultés le 25 décembre 2026.",
           "[Page des tarifs](https://pdfcraft.ai/recharge/) et [comparatif des coûts](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — consultés le 25 décembre 2026.",
-          "[Page À propos](https://pdfcraft.ai/about/) et [politique de confidentialité](https://oomol.com/privacy) — consultées le 25 décembre 2026."
+          "[Page À propos](https://pdfcraft.ai/about/) et [politique de confidentialité](https://oomol.com/privacy) — consultées le 25 décembre 2026.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -944,18 +1148,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craft: OCR local solo con una GPU NVIDIA CUDA",
-    "seoTitle": "PDF Craft: OCR local solo con una GPU NVIDIA CUDA",
-    "intro": "PDF Craft es una biblioteca de Python de OOMOL con licencia MIT que convierte PDF escaneados en Markdown o EPUB, con un servicio alojado de pago en su [sitio web oficial](https://pdfcraft.ai). Este análisis se basa en el sitio, la documentación, la página de precios y el código fuente, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado PDF Craft.",
-    "metaDescription": "Análisis de PDF Craft: PDF escaneados a Markdown o EPUB. El OCR local exige GPU NVIDIA; la instalación estándar y la web envían las páginas fuera.",
-    "twitterDescription": "PDF Craft: de PDF escaneados a Markdown o EPUB. El OCR local necesita una GPU NVIDIA CUDA.",
+    "title": "PDF Craft Review: libros escaneados a Markdown o EPUB",
+    "seoTitle": "PDF Craft Review: libros escaneados a Markdown o EPUB",
+    "intro": "PDF Craft es una biblioteca de Python de OOMOL con licencia MIT que convierte PDF escaneados en Markdown o EPUB, con un servicio alojado de pago en su [sitio web oficial](https://pdfcraft.ai). Este análisis se basa en la web, la documentación, la página de precios y el repositorio de código.",
+    "metaDescription": "PDF Craft convierte PDF escaneados en Markdown o EPUB con capítulos, notas y tablas. Biblioteca MIT; OCR en tu GPU NVIDIA o en un servicio remoto.",
+    "twitterDescription": "PDF Craft convierte PDF escaneados en Markdown o EPUB con capítulos, notas y tablas. Biblioteca MIT; OCR en tu GPU NVIDIA o en un servicio remoto.",
     "audience": "Usuarios de Python con libros o artículos escaneados que quieren saber si sus páginas salen del equipo.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Beginner",
@@ -979,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF Craft convierte PDF escaneados en Markdown o EPUB y puede ejecutar el OCR en tu propia GPU NVIDIA.** **En cambio, la instalación estándar y el servicio web envían las páginas a un servidor remoto.**",
+    "leadAnswerBlock": "**PDF Craft convierte libros y artículos escaneados en Markdown o EPUB editables y conserva, según su README, capítulos, notas, tablas, fórmulas e imágenes.** **Con el extra local, el OCR corre en tu GPU NVIDIA; la instalación estándar y la web envían las páginas a un servicio remoto.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿PDF Craft funciona en local?",
@@ -987,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11 a 3.13 y Poppler; NVIDIA CUDA para OCR local.",
           "Biblioteca MIT; servicio alojado cobrado en créditos.",
-          "Versión 2.7.1; último cambio en el repositorio el 18 de diciembre de 2026."
+          "Versión 2.7.1; último cambio de código el 28 de diciembre de 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1010,16 +1214,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo configurar PDF Craft",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
       },
       {
-        "label": "Flujo de datos y privacidad",
-        "anchor": "privacy"
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Flujo de datos y privacidad",
+        "anchor": "privacy"
       },
       {
         "label": "Competidores y alternativas",
@@ -1058,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 2.7.1 se publicó el 12 de diciembre de 2026 y el repositorio cambió de nuevo el 18 de diciembre de 2026.",
+          "Mantenimiento: la versión 2.7.1 se publicó el 12 de diciembre de 2026 y el código cambió de nuevo el 28 de diciembre de 2026.",
           "OCR local: DeepSeek OCR, DeepSeek OCR 2 o Unlimited OCR en una GPU CUDA.",
           "Remoto: la instalación estándar y [pdfcraft.ai](https://pdfcraft.ai) envían las páginas a un servicio.",
           "La traducción usa un modelo de lenguaje aparte, que puede ser remoto aunque el OCR sea local."
@@ -1066,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Basado en el sitio, la documentación, los precios y el repositorio, leídos el 25 de diciembre de 2026. No se probó la calidad de conversión."
+            "text": "Basado en la web, la documentación, la página de precios y el repositorio. PromptQuorum no ha instalado ni probado PDF Craft."
           }
         ]
       },
@@ -1075,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar PDF Craft",
         "content": "**Decide entre OCR local o remoto antes de darle documentos privados.**",
         "items": [
-          "Lo que no se dice de entrada: `pip install pdf-craft`, el comando del inicio rápido, usa OCR remoto. El OCR en el equipo requiere el extra `[local]`, un PyTorch compatible con CUDA y archivos de modelo, según la [guía de instalación](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
+          "Elección de instalación: `pip install pdf-craft`, el comando del inicio rápido, usa OCR remoto. El OCR en el equipo requiere el extra `[local]`, un PyTorch compatible con CUDA y archivos de modelo, según la [guía de instalación](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
           "Hardware: según la [comparativa del autor](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/), los Mac y los equipos sin GPU NVIDIA no pueden usar el modo local. No se publica un mínimo de VRAM.",
           "Traducción: el [README](https://github.com/oomol-lab/pdf-craft) advierte que usar un modelo remoto para traducir o analizar el índice sigue enviando ese contenido fuera.",
           "Coste de la web: en la [página de precios](https://pdfcraft.ai/recharge/) 1 crédito equivale a 1 dólar estadounidense; el autor indica 0,90 dólares por 100 páginas en la conversión estándar y ofrece suscripciones opcionales.",
@@ -1133,11 +1353,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Versión analizada: 2.7.1. Para generar un PDF traducido también hacen falta Ghostscript y fuentes locales adecuadas."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo configurar PDF Craft",
+        "numberedItems": [
+          "Instala Python 3.11 a 3.13 y Poppler.",
+          "En un entorno virtual ejecuta `pip install \"pdf-craft[local]\"` para OCR local o `pip install pdf-craft` para OCR remoto.",
+          "Para OCR local, comprueba `nvidia-smi` e instala un PyTorch con CUDA.",
+          "Elige una configuración de OCR y llama a `convert_pdf_to_markdown` o `convert_pdf_to_epub`.",
+          "Prueba primero una página representativa y compárala con el escaneo."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**OCR local:** GPU NVIDIA con CUDA, PyTorch adecuado y espacio para los modelos.",
+          "**Memoria:** la documentación pide VRAM suficiente sin dar un mínimo.",
+          "**OCR remoto:** sin GPU; necesitas la URL del servicio y las credenciales."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "columns": [
+          "Modelo OCR",
+          "Dónde corre"
+        ],
+        "rows": [
+          {
+            "Modelo OCR": "DeepSeek OCR",
+            "Dónde corre": "En tu GPU NVIDIA o en un servicio remoto"
+          },
+          {
+            "Modelo OCR": "DeepSeek OCR 2",
+            "Dónde corre": "En tu GPU NVIDIA o en un servicio remoto"
+          },
+          {
+            "Modelo OCR": "Unlimited OCR",
+            "Dónde corre": "En tu GPU NVIDIA o en el servicio de Baidu"
+          },
+          {
+            "Modelo OCR": "MiniCPM-OCR",
+            "Dónde corre": "API de ModelBest o servicio MiniCPM-OCR propio"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Funciones confirmadas por las fuentes",
+        "title": "Funciones principales",
         "content": [
-          "**Cada función la describe el autor; ninguna se ha probado.**"
+          "**Estas funciones las describe el autor.**"
         ],
         "items": [
           "**De PDF a Markdown o EPUB.** Con imágenes, capítulos y notas.",
@@ -1147,28 +1413,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API y MCP.** El servicio alojado tiene una API REST y un servidor MCP remoto."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Editar un libro escaneado:** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**Crear un libro electrónico:** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**Leer en otro idioma:** añade un traductor para un EPUB traducido o bilingüe."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**«Poppler not found in PATH».** Instala Poppler y comprueba `pdfinfo -v` en el mismo entorno.",
+          "**El OCR local no usa CUDA.** `torch.cuda.is_available()` debe ser true; un PyTorch solo CPU no sirve.",
+          "**`local_only=True` demasiado pronto.** Bloquea descargas; úsalo cuando el modelo ya esté en caché.",
+          "**Sin memoria.** Prueba una página y baja `dpi` o cambia de preajuste.",
+          "**Versión antigua.** Las notas de la 2.7.1 citan una corrección de seguridad al reescribir PDF: actualiza."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**El destino de las páginas depende de la vía elegida.** El OCR local las procesa en tu GPU; el remoto las envía al proveedor configurado; la web sube el archivo a OOMOL.",
           "La [política de privacidad](https://oomol.com/privacy) nombra a Oomol Studio Limited, en Hong Kong, como responsable y dice que el contenido privado no se usa para entrenar modelos de IA. Los modelos se descargan de Hugging Face al primer uso."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum no inspeccionó el tráfico de red ni el servicio alojado."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Precisión del OCR.** No se convirtió ningún escaneo; según el autor, el resultado depende del escaneo, la maquetación y el modelo.",
-          "**Memoria.** No se publica un mínimo de VRAM.",
-          "**Conservación en línea.** No se verificó cuánto se guardan los archivos subidos.",
-          "**Velocidad.** No se midieron tiempos."
         ]
       },
       "vsAlternatives": {
@@ -1201,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "También lee formatos Office y web"
           }
         ],
-        "note": "Comprueba las condiciones actuales en cada análisis; ninguno se probó frente a PDF Craft."
+        "note": "Consulta las condiciones actuales en cada análisis."
       },
       "faq": {
         "id": "faq",
@@ -1238,7 +1508,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — licencia y README, consultados el 25 de diciembre de 2026.",
           "[Guía de instalación](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md) y [motores OCR](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — consultados el 25 de diciembre de 2026.",
           "[Página de precios](https://pdfcraft.ai/recharge/) y [comparativa de costes](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — consultadas el 25 de diciembre de 2026.",
-          "[Página Acerca de](https://pdfcraft.ai/about/) y [política de privacidad](https://oomol.com/privacy) — consultadas el 25 de diciembre de 2026."
+          "[Página Acerca de](https://pdfcraft.ai/about/) y [política de privacidad](https://oomol.com/privacy) — consultadas el 25 de diciembre de 2026.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -1254,18 +1526,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craft: o OCR local só roda com GPU NVIDIA CUDA",
-    "seoTitle": "PDF Craft: o OCR local só roda com GPU NVIDIA CUDA",
-    "intro": "O PDF Craft é uma biblioteca Python da OOMOL, sob licença MIT, que transforma PDFs digitalizados em Markdown ou EPUB, com um serviço hospedado pago no [site oficial](https://pdfcraft.ai). Esta análise se baseia no site, na documentação, na página de preços e no código-fonte, lidos em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o PDF Craft.",
-    "metaDescription": "Análise do PDF Craft: PDF digitalizado em Markdown ou EPUB. O OCR local exige GPU NVIDIA; a instalação padrão e o site enviam as páginas para fora.",
-    "twitterDescription": "PDF Craft: de PDFs digitalizados para Markdown ou EPUB. O OCR local precisa de GPU NVIDIA CUDA.",
+    "title": "PDF Craft Review: livros escaneados em Markdown ou EPUB",
+    "seoTitle": "PDF Craft Review: livros escaneados em Markdown ou EPUB",
+    "intro": "O PDF Craft é uma biblioteca Python da OOMOL, sob licença MIT, que transforma PDFs digitalizados em Markdown ou EPUB, com um serviço hospedado pago no [site oficial](https://pdfcraft.ai). Esta análise se baseia no site, na documentação, na página de preços e no repositório do código.",
+    "metaDescription": "PDF Craft transforma PDFs escaneados em Markdown ou EPUB com capítulos, notas e tabelas. Biblioteca MIT; OCR na sua GPU NVIDIA ou serviço remoto.",
+    "twitterDescription": "PDF Craft transforma PDFs escaneados em Markdown ou EPUB com capítulos, notas e tabelas. Biblioteca MIT; OCR na sua GPU NVIDIA ou serviço remoto.",
     "audience": "Usuários de Python com livros ou artigos digitalizados que querem saber se as páginas saem do computador.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Beginner",
@@ -1289,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**O PDF Craft converte PDFs digitalizados em Markdown ou EPUB e pode rodar o OCR na sua própria GPU NVIDIA.** **Já a instalação padrão e o serviço on-line enviam as páginas a um servidor remoto.**",
+    "leadAnswerBlock": "**O PDF Craft transforma livros e artigos escaneados em Markdown ou EPUB editáveis, mantendo, segundo o README, capítulos, notas, tabelas, fórmulas e imagens.** **Com o extra local, o OCR roda na sua GPU NVIDIA; a instalação padrão e o site enviam as páginas a um serviço remoto.**",
     "quickAnswerTop": {
       "pt": {
         "question": "O PDF Craft roda localmente?",
@@ -1297,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11 a 3.13 e Poppler; NVIDIA CUDA para OCR local.",
           "Biblioteca MIT; serviço hospedado cobrado em créditos.",
-          "Versão 2.7.1; última alteração no repositório em 18 de dezembro de 2026."
+          "Versão 2.7.1; última mudança no código em 28 de dezembro de 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -1320,16 +1592,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o PDF Craft",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
       },
       {
-        "label": "Fluxo de dados e privacidade",
-        "anchor": "privacy"
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "Fluxo de dados e privacidade",
+        "anchor": "privacy"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -1368,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 2.7.1 saiu em 12 de dezembro de 2026 e o repositório mudou de novo em 18 de dezembro de 2026.",
+          "Manutenção: a versão 2.7.1 saiu em 12 de dezembro de 2026 e o código mudou de novo em 28 de dezembro de 2026.",
           "OCR local: DeepSeek OCR, DeepSeek OCR 2 ou Unlimited OCR em GPU CUDA.",
           "Remoto: a instalação padrão e o [pdfcraft.ai](https://pdfcraft.ai) enviam as páginas a um serviço.",
           "A tradução usa um modelo de linguagem separado, que pode ser remoto mesmo com OCR local."
@@ -1376,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Com base no site, na documentação, nos preços e no repositório, lidos em 25 de dezembro de 2026. A qualidade da conversão não foi testada."
+            "text": "Com base no site, na documentação, na página de preços e no repositório. A PromptQuorum não instalou nem testou o PDF Craft."
           }
         ]
       },
@@ -1385,7 +1673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o PDF Craft",
         "content": "**Escolha entre OCR local e remoto antes de entregar documentos privados.**",
         "items": [
-          "O que não aparece de cara: `pip install pdf-craft`, o comando do início rápido, usa OCR remoto. O OCR no aparelho exige o extra `[local]`, um PyTorch compatível com CUDA e arquivos de modelo, conforme o [guia de instalação](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
+          "Escolha da instalação: `pip install pdf-craft`, o comando do início rápido, usa OCR remoto. O OCR no aparelho exige o extra `[local]`, um PyTorch compatível com CUDA e arquivos de modelo, conforme o [guia de instalação](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
           "Hardware: segundo o [comparativo do autor](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/), Macs e computadores sem GPU NVIDIA não podem usar o modo local. Não há VRAM mínima publicada.",
           "Tradução: o [README](https://github.com/oomol-lab/pdf-craft) avisa que usar um modelo remoto para traduzir ou analisar o sumário ainda envia esse conteúdo para fora.",
           "Custo do site: na [página de preços](https://pdfcraft.ai/recharge/), 1 crédito vale 1 dólar americano; o autor informa 0,90 dólar por 100 páginas na conversão padrão e oferece assinaturas opcionais.",
@@ -1443,11 +1731,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Versão analisada: 2.7.1. Para gerar PDF traduzido também são necessários o Ghostscript e fontes locais adequadas."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o PDF Craft",
+        "numberedItems": [
+          "Instale Python 3.11 a 3.13 e o Poppler.",
+          "Em um ambiente virtual rode `pip install \"pdf-craft[local]\"` para OCR local ou `pip install pdf-craft` para OCR remoto.",
+          "Para OCR local, confira `nvidia-smi` e instale um PyTorch com CUDA.",
+          "Escolha uma configuração de OCR e chame `convert_pdf_to_markdown` ou `convert_pdf_to_epub`.",
+          "Teste primeiro uma página representativa e compare com o scan."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "Requisitos de hardware",
+        "items": [
+          "**OCR local:** GPU NVIDIA com CUDA, PyTorch compatível e espaço para os modelos.",
+          "**Memória:** a documentação pede VRAM suficiente sem informar um mínimo.",
+          "**OCR remoto:** sem GPU; é preciso a URL do serviço e as credenciais."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "columns": [
+          "Modelo OCR",
+          "Onde roda"
+        ],
+        "rows": [
+          {
+            "Modelo OCR": "DeepSeek OCR",
+            "Onde roda": "Na sua GPU NVIDIA ou em serviço remoto"
+          },
+          {
+            "Modelo OCR": "DeepSeek OCR 2",
+            "Onde roda": "Na sua GPU NVIDIA ou em serviço remoto"
+          },
+          {
+            "Modelo OCR": "Unlimited OCR",
+            "Onde roda": "Na sua GPU NVIDIA ou no serviço da Baidu"
+          },
+          {
+            "Modelo OCR": "MiniCPM-OCR",
+            "Onde roda": "API da ModelBest ou serviço MiniCPM-OCR próprio"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "Recursos confirmados pelas fontes",
+        "title": "Principais recursos",
         "content": [
-          "**Cada recurso é descrito pelo autor; nenhum foi testado.**"
+          "**Estes recursos são descritos pelo autor.**"
         ],
         "items": [
           "**De PDF para Markdown ou EPUB.** Com imagens, capítulos e notas.",
@@ -1457,28 +1791,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API e MCP.** O serviço hospedado tem API REST e um servidor MCP remoto."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Editar um livro escaneado:** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**Gerar um e-book:** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**Ler em outro idioma:** adicione um tradutor para um EPUB traduzido ou bilíngue."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**“Poppler not found in PATH”.** Instale o Poppler e confira `pdfinfo -v` no mesmo ambiente.",
+          "**OCR local sem CUDA.** `torch.cuda.is_available()` precisa ser true; um PyTorch só de CPU não serve.",
+          "**`local_only=True` cedo demais.** Ele bloqueia downloads; use com o modelo já em cache.",
+          "**Falta de memória.** Teste uma página e reduza `dpi` ou troque o preset.",
+          "**Versão antiga.** As notas da 2.7.1 citam uma correção de segurança na regravação de PDF: atualize."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**O destino das páginas depende do caminho escolhido.** O OCR local as processa na sua GPU; o remoto as envia ao provedor configurado; o site sobe o arquivo para a OOMOL.",
           "A [política de privacidade](https://oomol.com/privacy) indica a Oomol Studio Limited, em Hong Kong, como controladora e diz que o conteúdo privado não é usado para treinar modelos de IA. Os modelos são baixados do Hugging Face no primeiro uso."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "O PromptQuorum não inspecionou o tráfego de rede nem o serviço hospedado."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Precisão do OCR.** Nenhum documento foi convertido; segundo o autor, o resultado depende da digitalização, do layout e do modelo.",
-          "**Memória.** Não há VRAM mínima publicada.",
-          "**Retenção on-line.** Não se verificou por quanto tempo os arquivos enviados são guardados.",
-          "**Velocidade.** Nenhum tempo foi medido."
         ]
       },
       "vsAlternatives": {
@@ -1511,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Também lê formatos Office e web"
           }
         ],
-        "note": "Confira os termos atuais em cada análise; nenhum foi testado contra o PDF Craft."
+        "note": "Confira os termos atuais em cada análise."
       },
       "faq": {
         "id": "faq",
@@ -1548,7 +1886,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — licença e README, consultados em 25 de dezembro de 2026.",
           "[Guia de instalação](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md) e [motores de OCR](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — consultados em 25 de dezembro de 2026.",
           "[Página de preços](https://pdfcraft.ai/recharge/) e [comparativo de custos](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — consultados em 25 de dezembro de 2026.",
-          "[Página Sobre](https://pdfcraft.ai/about/) e [política de privacidade](https://oomol.com/privacy) — consultadas em 25 de dezembro de 2026."
+          "[Página Sobre](https://pdfcraft.ai/about/) e [política de privacidade](https://oomol.com/privacy) — consultadas em 25 de dezembro de 2026.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -1564,18 +1904,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craftレビュー：端末内OCRはNVIDIA GPU必須",
-    "seoTitle": "PDF Craftレビュー：端末内OCRはNVIDIA GPU必須",
-    "intro": "PDF Craftは、スキャンしたPDFをMarkdownやEPUBに変換する、OOMOL製のMITライセンスのPythonライブラリで、[公式サイト](https://pdfcraft.ai)には有料のオンラインサービスもあります。この記事は2026年12月25日に読んだ公式サイト、ドキュメント、料金ページ、ソースコードに基づきます。PromptQuorumはPDF Craftをインストールもテストもしていません。",
-    "metaDescription": "PDF Craftレビュー：スキャンPDFをMarkdownやEPUBに変換。端末内OCRにはNVIDIA GPUが必要で、標準インストールと公式サイトはページを外部に送ります。",
-    "twitterDescription": "PDF CraftはスキャンPDFをMarkdownやEPUBに変換。端末内OCRはNVIDIA CUDA GPUが必要です。",
+    "title": "PDF Craftレビュー：スキャン本をEPUBに",
+    "seoTitle": "PDF Craftレビュー：スキャン本をEPUBに",
+    "intro": "PDF Craftは、スキャンしたPDFをMarkdownやEPUBに変換する、OOMOL製のMITライセンスのPythonライブラリで、[公式サイト](https://pdfcraft.ai)には有料のオンラインサービスもあります。本レビューは公式サイト、ドキュメント、料金ページ、ソースリポジトリに基づきます。",
+    "metaDescription": "PDF CraftはスキャンPDFを章や脚注、表を保ってMarkdownやEPUBに変換します。MITの無料ライブラリで、OCRはNVIDIA GPUか外部サービスを使います。",
+    "twitterDescription": "PDF CraftはスキャンPDFを章や脚注、表を保ってMarkdownやEPUBに変換します。MITの無料ライブラリで、OCRはNVIDIA GPUか外部サービスを使います。",
     "audience": "スキャンした書籍や論文があり、ページがPCの外に出るか知りたいPythonユーザー。",
     "readTime": "5分で読める",
     "educationalLevel": "Beginner",
@@ -1599,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF CraftはスキャンPDFをMarkdownやEPUBに変換し、OCRを自分のNVIDIA GPUで実行できます。** **一方、標準インストールとオンラインサービスはページを外部のサーバーに送ります。**",
+    "leadAnswerBlock": "**PDF Craftは、スキャンした書籍や論文を編集できるMarkdownやEPUBに変換します。READMEによると章、脚注、表、数式、画像を保ちます。** **local版ならOCRは自分のNVIDIA GPUで動きます。標準インストールとWebサイトはページを外部サービスに送ります。**",
     "quickAnswerTop": {
       "ja": {
         "question": "PDF Craftはローカルで動きますか？",
@@ -1607,7 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11〜3.13とPoppler。端末内OCRにはNVIDIA CUDA。",
           "ライブラリはMIT。オンラインサービスはクレジット制。",
-          "バージョン2.7.1、リポジトリの最新変更は2026年12月18日。"
+          "バージョン2.7.1。最新のコード変更は2026年12月28日。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1630,16 +1970,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "PDF Craftのセットアップ手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
         "label": "情報源で確認できる機能",
         "anchor": "key-features"
       },
       {
-        "label": "データの流れとプライバシー",
-        "anchor": "privacy"
+        "label": "活用例",
+        "anchor": "usage-examples"
       },
       {
-        "label": "確認できなかったこと",
-        "anchor": "who-should-not-use"
+        "label": "よくある間違い",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "データの流れとプライバシー",
+        "anchor": "privacy"
       },
       {
         "label": "競合と代替ツール",
@@ -1678,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "更新状況：バージョン2.7.1は2026年12月12日公開で、12月18日にもリポジトリが更新されています。",
+          "保守状況：2.7.1は2026年12月12日公開、12月28日にもコードが変更されています。",
           "端末内OCR：CUDA GPUでDeepSeek OCR、DeepSeek OCR 2、Unlimited OCR。",
           "外部処理：標準インストールと[pdfcraft.ai](https://pdfcraft.ai)はページをサービスに送ります。",
           "翻訳は別の言語モデルを使い、OCRが端末内でも外部になる場合があります。"
@@ -1686,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "公式サイト、ドキュメント、料金ページ、リポジトリを2026年12月25日に確認した内容です。変換品質は試していません。"
+            "text": "公式サイト、ドキュメント、料金ページ、リポジトリに基づきます。PromptQuorumはPDF Craftをインストールも検証もしていません。"
           }
         ]
       },
@@ -1695,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "PDF Craftを入れる前に",
         "content": "**個人の文書を扱う前に、端末内OCRか外部OCRかを決めてください。**",
         "items": [
-          "最初は目立たない点：クイックスタートの`pip install pdf-craft`は外部OCRを使います。端末内OCRには`[local]`、CUDA対応のPyTorch、モデルファイルが必要です（[インストール案内](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)）。",
+          "インストール方法の選択：クイックスタートの`pip install pdf-craft`は外部OCRを使います。端末内OCRには`[local]`、CUDA対応のPyTorch、モデルファイルが必要です（[インストール案内](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)）。",
           "ハードウェア：[開発者の比較記事](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/)によると、MacやNVIDIA GPUのないPCはローカルモードを使えません。必要なVRAMの最小値は公表されていません。",
           "翻訳：[README](https://github.com/oomol-lab/pdf-craft)によると、翻訳や目次解析に外部の言語モデルを使えば、その内容は外部に送られます。",
           "サイトの費用：[料金ページ](https://pdfcraft.ai/recharge/)では1クレジットが1米ドルで、標準変換は100ページあたり0.90ドルと開発者は示しています。任意の定期プランもあります。",
@@ -1753,11 +2109,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "確認した版は2.7.1です。翻訳PDFの出力にはGhostscriptと適したフォントも必要です。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "PDF Craftのセットアップ手順",
+        "numberedItems": [
+          "Python 3.11～3.13とPopplerを入れます。",
+          "仮想環境でローカルOCRなら`pip install \"pdf-craft[local]\"`、リモートOCRなら`pip install pdf-craft`を実行します。",
+          "ローカルOCRは`nvidia-smi`を確認し、CUDA版PyTorchを入れます。",
+          "OCR設定を選び、`convert_pdf_to_markdown`か`convert_pdf_to_epub`を呼びます。",
+          "まず代表的な1ページを変換し、スキャンと見比べます。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "ハードウェア要件",
+        "items": [
+          "**ローカルOCR：** CUDA対応NVIDIA GPU、対応するPyTorch、モデル用の空き容量。",
+          "**メモリ：** ドキュメントは十分なVRAMを求めますが、最低値は示していません。",
+          "**リモートOCR：** GPU不要。サービスのURLと認証情報が必要です。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "columns": [
+          "OCRモデル",
+          "実行場所"
+        ],
+        "rows": [
+          {
+            "OCRモデル": "DeepSeek OCR",
+            "実行場所": "自分のNVIDIA GPUまたはリモートサービス"
+          },
+          {
+            "OCRモデル": "DeepSeek OCR 2",
+            "実行場所": "自分のNVIDIA GPUまたはリモートサービス"
+          },
+          {
+            "OCRモデル": "Unlimited OCR",
+            "実行場所": "自分のNVIDIA GPUまたはBaiduのサービス"
+          },
+          {
+            "OCRモデル": "MiniCPM-OCR",
+            "実行場所": "ModelBest APIか自前のMiniCPM-OCRサービス"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "情報源で確認できる機能",
+        "title": "主な機能",
         "content": [
-          "**以下は開発者の説明にある機能で、いずれも試していません。**"
+          "**以下は開発元が説明している機能です。**"
         ],
         "items": [
           "**PDFからMarkdownやEPUBへ。** 画像、章、脚注を含みます。",
@@ -1767,28 +2169,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**APIとMCP。** オンラインサービスにはREST APIとリモートMCPサーバーがあります。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "活用例",
+        "items": [
+          "**スキャン本を編集：** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`。",
+          "**電子書籍を作成：** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`。",
+          "**別の言語で読む：** 翻訳器を追加して翻訳版や対訳EPUBを作ります。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある間違い",
+        "items": [
+          "**「Poppler not found in PATH」。** Popplerを入れ、同じ環境で`pdfinfo -v`を確認します。",
+          "**CUDAが使えない。** `torch.cuda.is_available()`がtrueである必要があります。CPU版PyTorchでは動きません。",
+          "**`local_only=True`が早すぎる。** ダウンロードを止めるため、モデルの取得後に使います。",
+          "**メモリ不足。** 1ページで試し、`dpi`を下げるか別のプリセットにします。",
+          "**古いバージョン。** 2.7.1のノートはPDF書き戻しのセキュリティ修正を挙げています。更新してください。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**ページの送り先は選んだ方法で決まります。** 端末内OCRはGPUで処理し、外部OCRは設定した事業者に送り、公式サイトはファイルをOOMOLにアップロードします。",
           "[プライバシーポリシー](https://oomol.com/privacy)は、香港のOomol Studio Limitedを管理者とし、非公開の内容をAIモデルの学習に使わないとしています。モデルは初回にHugging Faceから取得します。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorumは通信内容もオンラインサービスも調べていません。"
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかったこと",
-        "items": [
-          "**OCR精度。** 変換は行っていません。開発者は、結果はスキャン品質、レイアウト、モデルに左右されるとしています。",
-          "**必要メモリ。** VRAMの最小値は公表されていません。",
-          "**保存期間。** アップロードしたファイルの保存期間は確認していません。",
-          "**速度。** 時間は測っていません。"
         ]
       },
       "vsAlternatives": {
@@ -1821,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "OfficeやWeb形式も読める"
           }
         ],
-        "note": "最新の条件は各レビューで確認してください。比較テストはしていません。"
+        "note": "最新の条件は各レビューページで確認してください。"
       },
       "faq": {
         "id": "faq",
@@ -1858,7 +2264,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — ライセンスとREADME。2026年12月25日確認。",
           "[インストール案内](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)と[OCRバックエンド](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — 2026年12月25日確認。",
           "[料金ページ](https://pdfcraft.ai/recharge/)と[費用の比較](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — 2026年12月25日確認。",
-          "[会社情報](https://pdfcraft.ai/about/)と[プライバシーポリシー](https://oomol.com/privacy) — 2026年12月25日確認。"
+          "[会社情報](https://pdfcraft.ai/about/)と[プライバシーポリシー](https://oomol.com/privacy) — 2026年12月25日確認。",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -1874,18 +2282,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craft评测：本地OCR需NVIDIA显卡",
-    "seoTitle": "PDF Craft评测：本地OCR需NVIDIA显卡",
-    "intro": "PDF Craft是OOMOL推出的MIT许可Python库，可将扫描版PDF转换为Markdown或EPUB，其[官方网站](https://pdfcraft.ai)另有付费托管服务。本文依据2026年12月25日阅读的官网、文档、价格页和源代码撰写；PromptQuorum未安装也未测试PDF Craft。",
-    "metaDescription": "PDF Craft评测：扫描PDF转Markdown或EPUB。本地OCR需要NVIDIA显卡；标准安装和官网服务会把页面发送到远程服务器处理，处理敏感文档前请先确认。",
-    "twitterDescription": "PDF Craft：扫描PDF转Markdown或EPUB，本地OCR需要NVIDIA CUDA显卡。",
+    "title": "PDF Craft 评测：扫描书转电子书与文本格式",
+    "seoTitle": "PDF Craft 评测：扫描书转电子书与文本格式",
+    "intro": "PDF Craft是OOMOL推出的MIT许可Python库，可将扫描版PDF转换为Markdown或EPUB，其[官方网站](https://pdfcraft.ai)另有付费托管服务。本文依据官网、文档、价格页面和源代码仓库撰写。",
+    "metaDescription": "PDF Craft 将扫描 PDF 转为保留章节、脚注和表格的 Markdown 或 EPUB。MIT 开源 Python 库，OCR 可用本机 NVIDIA 显卡或远程服务，本文说明设置方法。",
+    "twitterDescription": "PDF Craft 将扫描 PDF 转为保留章节、脚注和表格的 Markdown 或 EPUB。MIT 开源 Python 库，OCR 可用本机 NVIDIA 显卡或远程服务，本文说明设置方法。",
     "audience": "手头有扫描书籍或论文、想知道页面是否会离开电脑的Python用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Beginner",
@@ -1909,7 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF Craft把扫描版PDF转换为Markdown或EPUB，并可在您自己的NVIDIA显卡上运行OCR。** **而标准安装和在线服务会把页面发送到远程服务器。**",
+    "leadAnswerBlock": "**PDF Craft 把扫描的书籍和论文转换为可编辑的 Markdown 或 EPUB，README 称会保留章节、脚注、表格、公式和图片。** **安装 local 扩展后，OCR 可在你自己的 NVIDIA 显卡上运行；标准安装和网站会把页面发送到远程服务。**",
     "quickAnswerTop": {
       "zh": {
         "question": "PDF Craft能在本地运行吗？",
@@ -1917,7 +2325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "需要Python 3.11至3.13和Poppler；本地OCR需NVIDIA CUDA。",
           "库采用MIT许可证；托管服务按点数计费。",
-          "版本2.7.1；仓库最近改动为2026年12月18日。"
+          "版本 2.7.1；最近代码改动为2026年12月28日。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1940,16 +2348,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何设置 PDF Craft",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
         "label": "来源可证实的功能",
         "anchor": "key-features"
       },
       {
-        "label": "数据流向与隐私",
-        "anchor": "privacy"
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
-        "label": "我们未能核实的内容",
-        "anchor": "who-should-not-use"
+        "label": "常见错误",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "数据流向与隐私",
+        "anchor": "privacy"
       },
       {
         "label": "同类工具与替代方案",
@@ -1988,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：2.7.1版于2026年12月12日发布，仓库在12月18日又有改动。",
+          "维护状态：2.7.1 于2026年12月12日发布，12月28日代码仍有改动。",
           "本地OCR：在CUDA显卡上运行DeepSeek OCR、DeepSeek OCR 2或Unlimited OCR。",
           "远程处理：标准安装和[pdfcraft.ai](https://pdfcraft.ai)会把页面发给服务。",
           "翻译使用单独的语言模型，即使OCR在本地，翻译也可能在远程。"
@@ -1996,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "依据官网、文档、价格页和仓库，阅读日期2026年12月25日。转换质量未经测试。"
+            "text": "依据官网、文档、价格页面和仓库撰写。PromptQuorum 未安装或测试 PDF Craft。"
           }
         ]
       },
@@ -2005,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 PDF Craft 之前",
         "content": "**交给它私密文档前，先决定用本地还是远程OCR。**",
         "items": [
-          "容易忽略：快速上手里的`pip install pdf-craft`使用远程OCR。本机OCR需要`[local]`扩展、匹配CUDA的PyTorch和模型文件，见[安装指南](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)。",
+          "安装方式：快速上手里的`pip install pdf-craft`使用远程OCR。本机OCR需要`[local]`扩展、匹配CUDA的PyTorch和模型文件，见[安装指南](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)。",
           "硬件：[开发者的对比文章](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/)称，Mac和没有NVIDIA显卡的电脑无法使用本地模式。未公布最低显存要求。",
           "翻译：[README](https://github.com/oomol-lab/pdf-craft)指出，翻译或目录分析若使用远程语言模型，相应内容仍会发送出去。",
           "官网费用：[价格页](https://pdfcraft.ai/recharge/)规定1点数等于1美元；开发者标注标准转换每100页0.90美元，并提供可选订阅。",
@@ -2063,11 +2487,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "本文对应版本2.7.1。输出翻译版PDF还需要Ghostscript和合适的本地字体。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 PDF Craft",
+        "numberedItems": [
+          "安装 Python 3.11 至 3.13 和 Poppler。",
+          "在虚拟环境中运行：本地 OCR 用 `pip install \"pdf-craft[local]\"`，远程 OCR 用 `pip install pdf-craft`。",
+          "本地 OCR 需先检查 `nvidia-smi` 并安装 CUDA 版 PyTorch。",
+          "选择 OCR 配置，调用 `convert_pdf_to_markdown` 或 `convert_pdf_to_epub`。",
+          "先用一页有代表性的页面测试，并与扫描件对照。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "硬件要求",
+        "items": [
+          "**本地 OCR：** 支持 CUDA 的 NVIDIA 显卡、匹配的 PyTorch 和存放模型的磁盘空间。",
+          "**显存：** 文档要求显存充足，但未给出最低值。",
+          "**远程 OCR：** 无需显卡，需要服务地址和凭据。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "OCR 模型",
+          "运行位置"
+        ],
+        "rows": [
+          {
+            "OCR 模型": "DeepSeek OCR",
+            "运行位置": "本机 NVIDIA 显卡或远程服务"
+          },
+          {
+            "OCR 模型": "DeepSeek OCR 2",
+            "运行位置": "本机 NVIDIA 显卡或远程服务"
+          },
+          {
+            "OCR 模型": "Unlimited OCR",
+            "运行位置": "本机 NVIDIA 显卡或百度服务"
+          },
+          {
+            "OCR 模型": "MiniCPM-OCR",
+            "运行位置": "ModelBest API 或自建 MiniCPM-OCR 服务"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "来源可证实的功能",
+        "title": "主要功能",
         "content": [
-          "**以下功能来自开发者说明，均未测试。**"
+          "**以下功能来自开发方的说明。**"
         ],
         "items": [
           "**PDF转Markdown或EPUB。** 包含图片、章节和脚注。",
@@ -2077,28 +2547,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API与MCP。** 托管服务提供REST API和远程MCP服务器。"
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**编辑扫描书：** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`。",
+          "**制作电子书：** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`。",
+          "**换语言阅读：** 添加翻译器生成译文或双语 EPUB。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**“Poppler not found in PATH”。** 安装 Poppler，并在同一环境检查 `pdfinfo -v`。",
+          "**本地 OCR 无法用 CUDA。** `torch.cuda.is_available()` 须为 true；仅 CPU 版 PyTorch 不行。",
+          "**过早设置 `local_only=True`。** 它会阻止下载，模型缓存好后再用。",
+          "**显存不足。** 先测一页，再降低 `dpi` 或换预设。",
+          "**版本过旧。** 2.7.1 发布说明提到 PDF 回写的安全修复，请升级。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**页面去向取决于所选方式。** 本地OCR在显卡上处理；远程OCR发给所配置的服务商；官网会把文件上传至OOMOL。",
           "[隐私政策](https://oomol.com/privacy)称数据控制者为香港的Oomol Studio Limited，并表示不使用私人内容训练AI模型。模型在首次使用时从Hugging Face下载。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum未检查网络流量，也未检查托管服务。"
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们未能核实的内容",
-        "items": [
-          "**OCR准确度。** 未转换任何扫描件；开发者称结果取决于扫描质量、版式和模型。",
-          "**显存需求。** 未公布最低显存。",
-          "**在线保存期限。** 上传文件保存多久未经核实。",
-          "**速度。** 未做计时。"
         ]
       },
       "vsAlternatives": {
@@ -2131,7 +2605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "还能读取Office和网页格式"
           }
         ],
-        "note": "现行条款请查看各评测；未与PDF Craft做对比测试。"
+        "note": "请在各评测页面核实当前条款。"
       },
       "faq": {
         "id": "faq",
@@ -2168,7 +2642,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — 许可证与README，2026年12月25日查阅。",
           "[安装指南](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)和[OCR后端说明](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — 2026年12月25日查阅。",
           "[价格页](https://pdfcraft.ai/recharge/)和[费用对比](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — 2026年12月25日查阅。",
-          "[关于页面](https://pdfcraft.ai/about/)和[隐私政策](https://oomol.com/privacy) — 2026年12月25日查阅。"
+          "[关于页面](https://pdfcraft.ai/about/)和[隐私政策](https://oomol.com/privacy) — 2026年12月25日查阅。",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -2184,18 +2660,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "مراجعة PDF Craft: التعرف المحلي يتطلب بطاقة NVIDIA",
-    "seoTitle": "مراجعة PDF Craft: التعرف المحلي يتطلب بطاقة NVIDIA",
-    "intro": "PDF Craft مكتبة Python برخصة MIT من OOMOL تحوّل ملفات PDF الممسوحة إلى Markdown أو EPUB، ويقدم [الموقع الرسمي](https://pdfcraft.ai) خدمة مستضافة مدفوعة. تستند هذه المراجعة إلى الموقع والتوثيق وصفحة الأسعار والشيفرة المصدرية، وقُرئت في 25 ديسمبر 2026؛ ولم يثبّت PromptQuorum أداة PDF Craft ولم يختبرها.",
-    "metaDescription": "مراجعة PDF Craft: تحويل PDF الممسوح إلى Markdown أو EPUB. التعرف المحلي يحتاج بطاقة NVIDIA، أما التثبيت القياسي والموقع فيرسلان الصفحات.",
-    "twitterDescription": "PDF Craft: من PDF ممسوح إلى Markdown أو EPUB. التعرف المحلي يحتاج بطاقة NVIDIA CUDA.",
+    "title": "مراجعة PDF Craft: كتب ممسوحة إلى Markdown أو EPUB",
+    "seoTitle": "مراجعة PDF Craft: كتب ممسوحة إلى Markdown أو EPUB",
+    "intro": "PDF Craft مكتبة Python برخصة MIT من OOMOL تحوّل ملفات PDF الممسوحة إلى Markdown أو EPUB، ويقدم [الموقع الرسمي](https://pdfcraft.ai) خدمة مستضافة مدفوعة. تستند هذه المراجعة إلى الموقع والوثائق وصفحة الأسعار ومستودع الشيفرة.",
+    "metaDescription": "يحوّل PDF Craft ملفات PDF الممسوحة إلى Markdown أو EPUB مع الفصول والحواشي والجداول. مكتبة MIT مجانية، والتعرف على بطاقة NVIDIA أو خدمة بعيدة.",
+    "twitterDescription": "يحوّل PDF Craft ملفات PDF الممسوحة إلى Markdown أو EPUB مع الفصول والحواشي والجداول. مكتبة MIT مجانية، والتعرف على بطاقة NVIDIA أو خدمة بعيدة.",
     "audience": "مستخدمو Python الذين لديهم كتب أو أبحاث ممسوحة ويريدون معرفة إن كانت صفحاتهم تغادر الحاسوب.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -2219,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**يحوّل PDF Craft ملفات PDF الممسوحة إلى Markdown أو EPUB ويمكنه تشغيل التعرف على النص على بطاقة NVIDIA لديك.** **أما التثبيت القياسي والخدمة عبر الإنترنت فيرسلان الصفحات إلى خادم بعيد.**",
+    "leadAnswerBlock": "**يحوّل PDF Craft الكتب والأبحاث الممسوحة ضوئيًا إلى Markdown أو EPUB قابلة للتحرير، ويحافظ بحسب README على الفصول والحواشي والجداول والمعادلات والصور.** **مع إضافة local يعمل OCR على بطاقة NVIDIA لديك؛ أما التثبيت القياسي والموقع فيرسلان الصفحات إلى خدمة بعيدة.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل PDF Craft محليًا؟",
@@ -2227,7 +2703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python من 3.11 إلى 3.13 وPoppler؛ وNVIDIA CUDA للتعرف المحلي.",
           "المكتبة برخصة MIT؛ والخدمة المستضافة بنظام رصيد.",
-          "الإصدار 2.7.1، وآخر تغيير في المستودع في 18 ديسمبر 2026."
+          "الإصدار 2.7.1؛ وآخر تغيير في الشيفرة في 28 ديسمبر 2026."
         ],
         "updatedDate": "2026-12"
       }
@@ -2250,16 +2726,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد PDF Craft",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
         "label": "ميزات تؤكدها المصادر",
         "anchor": "key-features"
       },
       {
-        "label": "تدفق البيانات والخصوصية",
-        "anchor": "privacy"
+        "label": "أمثلة الاستخدام",
+        "anchor": "usage-examples"
       },
       {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "تدفق البيانات والخصوصية",
+        "anchor": "privacy"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2298,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 2.7.1 في 12 ديسمبر 2026 وتغير المستودع مجددًا في 18 ديسمبر 2026.",
+          "الصيانة: صدر الإصدار 2.7.1 في 12 ديسمبر 2026 وتغيرت الشيفرة مجددًا في 28 ديسمبر 2026.",
           "التعرف المحلي: DeepSeek OCR أو DeepSeek OCR 2 أو Unlimited OCR على بطاقة CUDA.",
           "المعالجة البعيدة: التثبيت القياسي و[pdfcraft.ai](https://pdfcraft.ai) يرسلان الصفحات إلى خدمة.",
           "تستخدم الترجمة نموذج لغة منفصلًا قد يكون بعيدًا حتى لو كان التعرف محليًا."
@@ -2306,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "يستند هذا إلى الموقع والتوثيق وصفحة الأسعار والمستودع، وقُرئت في 25 ديسمبر 2026. لم تُختبر جودة التحويل."
+            "text": "يستند إلى الموقع والوثائق وصفحة الأسعار والمستودع. لم يثبّت PromptQuorum أداة PDF Craft ولم يختبرها."
           }
         ]
       },
@@ -2315,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت PDF Craft",
         "content": "**اختر بين التعرف المحلي والبعيد قبل أن تعطيها مستندات خاصة.**",
         "items": [
-          "ما لا يظهر أولًا: الأمر `pip install pdf-craft` في البدء السريع يستخدم تعرفًا بعيدًا. التعرف على الجهاز يحتاج إضافة `[local]` وPyTorch متوافقًا مع CUDA وملفات النماذج، وفق [دليل التثبيت](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
+          "اختيار التثبيت: الأمر `pip install pdf-craft` في البدء السريع يستخدم تعرفًا بعيدًا. التعرف على الجهاز يحتاج إضافة `[local]` وPyTorch متوافقًا مع CUDA وملفات النماذج، وفق [دليل التثبيت](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md).",
           "العتاد: تقول [مقارنة المطور](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) إن أجهزة Mac والحواسيب بلا بطاقة NVIDIA لا تستطيع استخدام الوضع المحلي. ولا يُنشر حد أدنى لذاكرة الفيديو.",
           "الترجمة: يشير [README](https://github.com/oomol-lab/pdf-craft) إلى أن استخدام نموذج بعيد للترجمة أو تحليل الفهرس يرسل ذلك المحتوى للخارج.",
           "تكلفة الموقع: في [صفحة الأسعار](https://pdfcraft.ai/recharge/) يساوي الرصيد الواحد دولارًا أمريكيًا؛ ويذكر المطور 0.90 دولار لكل 100 صفحة في التحويل القياسي مع اشتراكات اختيارية.",
@@ -2373,11 +2865,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "الإصدار المراجَع 2.7.1. يحتاج إخراج PDF مترجم أيضًا إلى Ghostscript وخطوط محلية مناسبة."
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد PDF Craft",
+        "numberedItems": [
+          "ثبّت Python من 3.11 إلى 3.13 وأداة Poppler.",
+          "في بيئة افتراضية شغّل `pip install \"pdf-craft[local]\"` للتعرف المحلي أو `pip install pdf-craft` للتعرف البعيد.",
+          "للمحلي تحقق من `nvidia-smi` وثبّت PyTorch بدعم CUDA.",
+          "اختر إعداد OCR ثم استدعِ `convert_pdf_to_markdown` أو `convert_pdf_to_epub`.",
+          "جرّب أولًا صفحة نموذجية وقارنها بالمسح."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "متطلبات العتاد",
+        "items": [
+          "**التعرف المحلي:** بطاقة NVIDIA تدعم CUDA وPyTorch مناسب ومساحة للنماذج.",
+          "**الذاكرة:** تطلب الوثائق ذاكرة رسوميات كافية دون حد أدنى معلن.",
+          "**التعرف البعيد:** لا يلزم GPU، بل عنوان الخدمة وبيانات الدخول."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "نموذج OCR",
+          "مكان التشغيل"
+        ],
+        "rows": [
+          {
+            "نموذج OCR": "DeepSeek OCR",
+            "مكان التشغيل": "على بطاقة NVIDIA لديك أو خدمة بعيدة"
+          },
+          {
+            "نموذج OCR": "DeepSeek OCR 2",
+            "مكان التشغيل": "على بطاقة NVIDIA لديك أو خدمة بعيدة"
+          },
+          {
+            "نموذج OCR": "Unlimited OCR",
+            "مكان التشغيل": "على بطاقة NVIDIA لديك أو خدمة Baidu"
+          },
+          {
+            "نموذج OCR": "MiniCPM-OCR",
+            "مكان التشغيل": "واجهة ModelBest أو خدمة MiniCPM-OCR مستضافة ذاتيًا"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "ميزات تؤكدها المصادر",
+        "title": "أهم الميزات",
         "content": [
-          "**كل ميزة أدناه يصفها المطور، ولم تُختبر أي منها.**"
+          "**هذه الميزات كما يصفها المطوّر.**"
         ],
         "items": [
           "**من PDF إلى Markdown أو EPUB.** مع الصور والفصول والحواشي.",
@@ -2387,28 +2925,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API وMCP.** للخدمة المستضافة واجهة REST وخادم MCP بعيد."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة الاستخدام",
+        "items": [
+          "**تحرير كتاب ممسوح:** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**إنشاء كتاب إلكتروني:** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**القراءة بلغة أخرى:** أضف مترجمًا للحصول على EPUB مترجم أو ثنائي اللغة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**«Poppler not found in PATH».** ثبّت Poppler وتحقق من `pdfinfo -v` في البيئة نفسها.",
+          "**التعرف المحلي لا يستخدم CUDA.** يجب أن تكون `torch.cuda.is_available()` صحيحة، ونسخة PyTorch للمعالج وحده لا تكفي.",
+          "**ضبط `local_only=True` مبكرًا.** يمنع التنزيل، فاستخدمه بعد حفظ النموذج.",
+          "**نفاد الذاكرة.** جرّب صفحة واحدة ثم خفّض `dpi` أو غيّر الإعداد المسبق.",
+          "**إصدار قديم.** تذكر ملاحظات 2.7.1 إصلاحًا أمنيًا في إعادة كتابة PDF، فحدّث."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**وجهة الصفحات تعتمد على المسار المختار.** التعرف المحلي يعالجها على بطاقتك، والبعيد يرسلها إلى المزود المضبوط، والموقع يرفع الملف إلى OOMOL.",
           "تسمي [سياسة الخصوصية](https://oomol.com/privacy) شركة Oomol Studio Limited في هونغ كونغ مسؤولة عن البيانات، وتقول إن المحتوى الخاص لا يُستخدم لتدريب نماذج الذكاء الاصطناعي. وتُنزّل النماذج من Hugging Face عند أول استخدام."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "لم يفحص PromptQuorum حركة الشبكة ولا الخدمة المستضافة."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**دقة التعرف.** لم يُحوَّل أي مسح؛ ويقول المطور إن النتيجة تعتمد على جودة المسح والتخطيط والنموذج.",
-          "**الذاكرة.** لا يُنشر حد أدنى لذاكرة الفيديو.",
-          "**مدة الحفظ.** لم يُتحقق من مدة حفظ الملفات المرفوعة.",
-          "**السرعة.** لم يُقس أي زمن."
         ]
       },
       "vsAlternatives": {
@@ -2441,7 +2983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "يقرأ أيضًا صيغ Office والويب"
           }
         ],
-        "note": "تحقق من الشروط الحالية في كل مراجعة؛ ولم تُختبر أي منها مقابل PDF Craft."
+        "note": "تحقق من الشروط الحالية في كل صفحة مراجعة."
       },
       "faq": {
         "id": "faq",
@@ -2478,7 +3020,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — الرخصة وREADME، روجعا في 25 ديسمبر 2026.",
           "[دليل التثبيت](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md) و[محركات التعرف](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — روجعا في 25 ديسمبر 2026.",
           "[صفحة الأسعار](https://pdfcraft.ai/recharge/) و[مقارنة التكلفة](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — روجعتا في 25 ديسمبر 2026.",
-          "[صفحة التعريف](https://pdfcraft.ai/about/) و[سياسة الخصوصية](https://oomol.com/privacy) — روجعتا في 25 ديسمبر 2026."
+          "[صفحة التعريف](https://pdfcraft.ai/about/) و[سياسة الخصوصية](https://oomol.com/privacy) — روجعتا في 25 ديسمبر 2026.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -2494,18 +3038,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Productivity & Knowledge Tools",
-    "title": "PDF Craft 리뷰: 로컬 OCR에는 NVIDIA GPU 필요",
-    "seoTitle": "PDF Craft 리뷰: 로컬 OCR에는 NVIDIA GPU 필요",
-    "intro": "PDF Craft는 스캔 PDF를 Markdown이나 EPUB로 바꾸는 OOMOL의 MIT 라이선스 Python 라이브러리이며, [공식 웹사이트](https://pdfcraft.ai)에는 유료 호스팅 서비스도 있습니다. 이 글은 2026년 12월 25일에 읽은 웹사이트, 문서, 요금 페이지, 소스 코드를 바탕으로 합니다. PromptQuorum은 PDF Craft를 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "PDF Craft 리뷰: 스캔 PDF를 Markdown·EPUB로 변환합니다. 로컬 OCR은 NVIDIA GPU가 필요하고, 기본 설치와 웹사이트는 페이지를 외부로 보냅니다.",
-    "twitterDescription": "PDF Craft는 스캔 PDF를 Markdown·EPUB로 변환하며, 로컬 OCR에는 NVIDIA CUDA GPU가 필요합니다.",
+    "title": "PDF Craft 리뷰: 스캔 책을 Markdown·EPUB으로",
+    "seoTitle": "PDF Craft 리뷰: 스캔 책을 Markdown·EPUB으로",
+    "intro": "PDF Craft는 스캔 PDF를 Markdown이나 EPUB로 바꾸는 OOMOL의 MIT 라이선스 Python 라이브러리이며, [공식 웹사이트](https://pdfcraft.ai)에는 유료 호스팅 서비스도 있습니다. 이 리뷰는 웹사이트, 문서, 요금 페이지, 소스 저장소를 바탕으로 합니다.",
+    "metaDescription": "PDF Craft는 스캔 PDF를 장, 각주, 표를 살린 Markdown이나 EPUB으로 바꿉니다. MIT 무료 라이브러리로, OCR은 NVIDIA GPU나 원격 서비스를 씁니다.",
+    "twitterDescription": "PDF Craft는 스캔 PDF를 장, 각주, 표를 살린 Markdown이나 EPUB으로 바꿉니다. MIT 무료 라이브러리로, OCR은 NVIDIA GPU나 원격 서비스를 씁니다.",
     "audience": "스캔한 책이나 논문이 있고 페이지가 컴퓨터 밖으로 나가는지 알고 싶은 Python 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Beginner",
@@ -2529,7 +3073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA GPU"
     ],
-    "leadAnswerBlock": "**PDF Craft는 스캔 PDF를 Markdown이나 EPUB로 바꾸며 OCR을 자신의 NVIDIA GPU에서 실행할 수 있습니다.** **반면 기본 설치와 온라인 서비스는 페이지를 원격 서버로 보냅니다.**",
+    "leadAnswerBlock": "**PDF Craft는 스캔한 책과 논문을 편집 가능한 Markdown이나 EPUB으로 변환하며, README에 따르면 장, 각주, 표, 수식, 이미지를 보존합니다.** **local 확장을 설치하면 OCR이 내 NVIDIA GPU에서 실행됩니다. 표준 설치와 웹사이트는 페이지를 원격 서비스로 보냅니다.**",
     "quickAnswerTop": {
       "ko": {
         "question": "PDF Craft는 로컬에서 실행됩니까?",
@@ -2537,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Python 3.11~3.13과 Poppler, 로컬 OCR에는 NVIDIA CUDA.",
           "라이브러리는 MIT, 호스팅 서비스는 크레딧 과금.",
-          "버전 2.7.1, 저장소의 최근 변경은 2026년 12월 18일."
+          "버전 2.7.1, 최근 코드 변경은 2026년 12월 28일."
         ],
         "updatedDate": "2026-12"
       }
@@ -2560,16 +3104,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "PDF Craft 설정 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware-requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
         "label": "출처에서 확인되는 기능",
         "anchor": "key-features"
       },
       {
-        "label": "데이터 흐름과 개인정보",
-        "anchor": "privacy"
+        "label": "사용 예",
+        "anchor": "usage-examples"
       },
       {
-        "label": "확인하지 못한 것",
-        "anchor": "who-should-not-use"
+        "label": "자주 하는 실수",
+        "anchor": "common-mistakes"
+      },
+      {
+        "label": "데이터 흐름과 개인정보",
+        "anchor": "privacy"
       },
       {
         "label": "경쟁 도구와 대안",
@@ -2608,7 +3168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지 관리: 2.7.1 버전은 2026년 12월 12일에 공개되었고 18일에도 저장소가 변경되었습니다.",
+          "유지 관리: 2.7.1은 2026년 12월 12일 공개되었고 12월 28일에도 코드가 변경되었습니다.",
           "로컬 OCR: CUDA GPU에서 DeepSeek OCR, DeepSeek OCR 2, Unlimited OCR.",
           "원격: 기본 설치와 [pdfcraft.ai](https://pdfcraft.ai)는 페이지를 서비스로 보냅니다.",
           "번역은 별도의 언어 모델을 써서 OCR이 로컬이어도 원격일 수 있습니다."
@@ -2616,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "웹사이트, 문서, 요금 페이지, 저장소를 2026년 12월 25일에 확인했습니다. 변환 품질은 테스트하지 않았습니다."
+            "text": "웹사이트, 문서, 요금 페이지, 저장소를 바탕으로 합니다. PromptQuorum은 PDF Craft를 설치하거나 테스트하지 않았습니다."
           }
         ]
       },
@@ -2625,7 +3185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "PDF Craft 설치 전에",
         "content": "**사적인 문서를 넣기 전에 로컬 OCR과 원격 OCR 중에서 정하십시오.**",
         "items": [
-          "처음에는 드러나지 않는 점: 빠른 시작의 `pip install pdf-craft`는 원격 OCR을 씁니다. 기기 내 OCR에는 `[local]` 구성, CUDA 호환 PyTorch, 모델 파일이 필요합니다([설치 안내](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)).",
+          "설치 방식 선택: 빠른 시작의 `pip install pdf-craft`는 원격 OCR을 씁니다. 기기 내 OCR에는 `[local]` 구성, CUDA 호환 PyTorch, 모델 파일이 필요합니다([설치 안내](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)).",
           "하드웨어: [개발자의 비교 글](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/)에 따르면 Mac과 NVIDIA GPU가 없는 PC는 로컬 모드를 쓸 수 없습니다. 최소 VRAM은 공개되어 있지 않습니다.",
           "번역: [README](https://github.com/oomol-lab/pdf-craft)에 따르면 번역이나 목차 분석에 원격 언어 모델을 쓰면 해당 내용이 외부로 전송됩니다.",
           "웹사이트 비용: [요금 페이지](https://pdfcraft.ai/recharge/)에서 1크레딧은 1미국달러이며, 개발자는 표준 변환을 100쪽당 0.90달러로 안내하고 선택형 구독도 제공합니다.",
@@ -2683,11 +3243,57 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "확인한 버전은 2.7.1입니다. 번역 PDF를 만들려면 Ghostscript와 적절한 로컬 글꼴도 필요합니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "PDF Craft 설정 방법",
+        "numberedItems": [
+          "Python 3.11~3.13과 Poppler를 설치합니다.",
+          "가상 환경에서 로컬 OCR은 `pip install \"pdf-craft[local]\"`, 원격 OCR은 `pip install pdf-craft`를 실행합니다.",
+          "로컬 OCR은 `nvidia-smi`를 확인하고 CUDA용 PyTorch를 설치합니다.",
+          "OCR 설정을 고른 뒤 `convert_pdf_to_markdown` 또는 `convert_pdf_to_epub`를 호출합니다.",
+          "대표 페이지 한 장을 먼저 변환해 스캔본과 비교합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware-requirements",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "**로컬 OCR:** CUDA 지원 NVIDIA GPU, 맞는 PyTorch, 모델 저장 공간.",
+          "**메모리:** 문서는 충분한 VRAM을 요구하지만 최소값은 밝히지 않습니다.",
+          "**원격 OCR:** GPU가 필요 없고 서비스 URL과 인증 정보가 필요합니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "OCR 모델",
+          "실행 위치"
+        ],
+        "rows": [
+          {
+            "OCR 모델": "DeepSeek OCR",
+            "실행 위치": "내 NVIDIA GPU 또는 원격 서비스"
+          },
+          {
+            "OCR 모델": "DeepSeek OCR 2",
+            "실행 위치": "내 NVIDIA GPU 또는 원격 서비스"
+          },
+          {
+            "OCR 모델": "Unlimited OCR",
+            "실행 위치": "내 NVIDIA GPU 또는 Baidu 서비스"
+          },
+          {
+            "OCR 모델": "MiniCPM-OCR",
+            "실행 위치": "ModelBest API 또는 자체 호스팅 MiniCPM-OCR 서비스"
+          }
+        ]
+      },
       "features": {
         "id": "key-features",
-        "title": "출처에서 확인되는 기능",
+        "title": "주요 기능",
         "content": [
-          "**아래 기능은 개발자의 설명이며 테스트하지 않았습니다.**"
+          "**다음 기능은 개발사의 설명입니다.**"
         ],
         "items": [
           "**PDF를 Markdown·EPUB로.** 이미지, 장, 각주 포함.",
@@ -2697,28 +3303,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**API와 MCP.** 호스팅 서비스에는 REST API와 원격 MCP 서버가 있습니다."
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**스캔 책 편집:** `craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")`.",
+          "**전자책 만들기:** `craft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")`.",
+          "**다른 언어로 읽기:** 번역기를 추가해 번역본이나 대역 EPUB을 만듭니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "자주 하는 실수",
+        "items": [
+          "**“Poppler not found in PATH”.** Poppler를 설치하고 같은 환경에서 `pdfinfo -v`를 확인합니다.",
+          "**로컬 OCR이 CUDA를 못 씀.** `torch.cuda.is_available()`가 true여야 하며 CPU 전용 PyTorch로는 안 됩니다.",
+          "**`local_only=True`를 너무 일찍 설정.** 다운로드를 막으므로 모델이 캐시된 뒤에 씁니다.",
+          "**메모리 부족.** 한 페이지로 시험한 뒤 `dpi`를 낮추거나 프리셋을 바꿉니다.",
+          "**오래된 버전.** 2.7.1 노트는 PDF 되쓰기의 보안 수정을 알립니다. 업데이트하십시오."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**페이지의 행선지는 선택한 방식에 따라 다릅니다.** 로컬 OCR은 GPU에서 처리하고, 원격 OCR은 설정한 사업자에게 보내며, 웹사이트는 파일을 OOMOL에 업로드합니다.",
           "[개인정보 처리방침](https://oomol.com/privacy)은 홍콩의 Oomol Studio Limited를 처리자로 밝히며, 비공개 콘텐츠는 AI 모델 학습에 쓰지 않는다고 합니다. 모델은 처음 사용할 때 Hugging Face에서 내려받습니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum은 네트워크 통신과 호스팅 서비스를 점검하지 않았습니다."
-          }
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 것",
-        "items": [
-          "**OCR 정확도.** 변환한 스캔이 없습니다. 개발자는 결과가 스캔 품질, 레이아웃, 모델에 달려 있다고 합니다.",
-          "**메모리.** 최소 VRAM이 공개되어 있지 않습니다.",
-          "**온라인 보관 기간.** 업로드 파일의 보관 기간은 확인하지 않았습니다.",
-          "**속도.** 시간을 재지 않았습니다."
         ]
       },
       "vsAlternatives": {
@@ -2751,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "Office·웹 형식도 읽음"
           }
         ],
-        "note": "최신 조건은 각 리뷰에서 확인하십시오. PDF Craft와 비교 테스트는 하지 않았습니다."
+        "note": "각 리뷰 페이지에서 최신 조건을 확인하십시오."
       },
       "faq": {
         "id": "faq",
@@ -2788,7 +3398,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) — 라이선스와 README. 2026년 12월 25일 확인.",
           "[설치 안내](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/INSTALLATION.md)와 [OCR 백엔드](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/OCR_BACKENDS.md) — 2026년 12월 25일 확인.",
           "[요금 페이지](https://pdfcraft.ai/recharge/)와 [비용 비교](https://pdfcraft.ai/blog/self-hosted-vs-cloud-pdf-craft/) — 2026년 12월 25일 확인.",
-          "[소개 페이지](https://pdfcraft.ai/about/)와 [개인정보 처리방침](https://oomol.com/privacy) — 2026년 12월 25일 확인."
+          "[소개 페이지](https://pdfcraft.ai/about/)와 [개인정보 처리방침](https://oomol.com/privacy) — 2026년 12월 25일 확인.",
+          "[Troubleshooting](https://github.com/oomol-lab/pdf-craft/blob/main/docs/en/TROUBLESHOOTING.md)",
+          "[Release 2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)"
         ]
       },
       "relatedReading": {
@@ -2803,5 +3415,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

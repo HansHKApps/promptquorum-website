@@ -3,6 +3,7 @@
 // Facts read 2026-12-25 from frontporchai.app (home, privacy.html, docs/install, docs/getting-started, docs/faq) and the GitHub
 // repository linux4life1/front-porch-AI (README, latest release v1.7.2 of 2026-12-07, Rawhide commits to 2026-12-23). No hands-on test.
 // The community hub "The Stoop" is 18+ with adult cards hidden by default; the entry stays factual and non-explicit.
+// 2027-01-01 review refresh: latest release v1.8.0 (2026-12-28); docs now give macOS 13.3 Ventura as the minimum.
 // HQ: privacy policy names no country and there is no imprint; the maintainer's own GitHub profile gives San Clemente, California.
 // Last upstream update: 2026-12-23 (substantive Rawhide commits and nightly pre-release) -> NOT stale.
 
@@ -43,10 +44,10 @@ export const app: ToolRecord = {
     ko: '로컬 모델로 캐릭터 채팅을 하는 무료 오픈소스 데스크톱 앱. Intel Mac은 원격 API 필요',
   },
   reviewSlug: 'front-porch-ai-review',
-  pqReview: { date: '2026-12-25', version: '1.7.2', versionSourceUrl: 'https://github.com/linux4life1/front-porch-AI/releases/latest' },
+  pqReview: { date: '2027-01-01', version: '1.8.0', versionSourceUrl: 'https://github.com/linux4life1/front-porch-AI/releases/latest' },
   compare: { lorebooks: true, groupChats: true }, // README: lorebook activation engine; group scenes
   verdict: 'Best for people who want a free, open-source character chat app that sets up its own local model engine; not suited to local use on Intel Macs, and hub sign-in enables opt-out analytics.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/linux4life1/front-porch-AI/commits/Rawhide',
 }
