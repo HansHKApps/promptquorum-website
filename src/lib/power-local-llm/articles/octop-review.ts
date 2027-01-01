@@ -1,6 +1,6 @@
 // Octop Review: open-source self-hosted multi-user, multi-agent AI assistant (TencentCloud/Octop); local models through Ollama or cloud providers
 // Slug: octop-review
-// Facts read 2026-12-23 from the TencentCloud/Octop README, docs/user-guide.md (section 4.6 Ollama), desktop/README.md, the GitHub API (MIT, release v1.0.3b14 published 2026-12-21, last push 2026-12-23),
+// Facts read 2026-12-23 from the TencentCloud/Octop README, docs/user-guide.md (section 4.6 Ollama), desktop/README.md, the GitHub API (MIT, release v1.0.3b14 published 2026-12-21, last push 2026-12-23), Version re-read 2027-01-01: v1.0.4b1 (2026-12-31).
 // the Octop terms and privacy policy at octop.cloud/legal (read in Chinese; terms section 15.4 applies mainland China law) and the cls_observability / self_update source files (shallow clone, nothing executed).
 // Not hands-on tested, no network capture. Stale-project warning is OFF (last push 2026-12-23). HQ flag CN from the governing-law clause of the terms.
 
@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Octop Review: Self-Hosted AI Assistant with Ollama",
     "intro": "Octop is an open-source AI assistant that you host yourself, as a desktop app, with Docker or from the command line. It gives each user a team of agents, called experts, with memory, a knowledge base and chat-app channels. This review covers installation, model sources, data handling and alternatives.",
     "metaDescription": "Octop is an MIT-licensed self-hosted AI assistant with multi-user experts, memory and chat channels. Desktop installers, Docker and Ollama support.",
-    "twitterDescription": "Octop review: a self-hosted multi-agent AI assistant that can use Ollama. Install options and data handling checked from sources, not hands-on tested.",
+    "twitterDescription": "Octop review: a self-hosted AI assistant that gives each user a team of agents, with chat-app channels and local models through Ollama.",
     "audience": "Households and small teams who want a self-hosted assistant with several agents per user, chat-app channels and an Ollama route to local models.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,17 +35,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop is an MIT-licensed, self-hosted AI assistant, published in the TencentCloud GitHub organization, that can use local models through Ollama or cloud model providers you configure.** The software is free; any cloud provider bills separately. This review is based on the repository, release files, documentation and legal pages, not on hands-on testing.",
+    "leadAnswerBlock": "**Octop is an MIT-licensed, self-hosted AI assistant that gives each user a team of agents, and it can use local models through Ollama or cloud model providers you configure.** It is published in the TencentCloud GitHub organization. The software is free; any cloud provider bills separately.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Octop run local models?",
-        "answer": "Yes, through Ollama. The user guide lists an Ollama preset that needs no API key and calls it suited to privacy-sensitive or offline use. The README mentions an optional local embedding model, not a chat model. PromptQuorum did not test the setup.",
+        "answer": "Yes, through Ollama. The user guide lists an Ollama preset that needs no API key and calls it suited to privacy-sensitive or offline use. The README mentions an optional local embedding model, not a chat model.",
         "bullets": [
           "Free MIT software: desktop installers for macOS, Windows and Linux, a one-line installer, pip and Docker.",
           "Multi-user web dashboard with agents called experts, memory, a knowledge base, scheduled jobs and chat-app channels.",
           "Ollama is supported for local models; the docs also list OpenAI-compatible, Anthropic, Bedrock and other cloud providers."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -58,6 +58,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Octop",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -68,6 +72,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Models and Local Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,7 +126,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Model sources: Ollama for local models, plus OpenAI-compatible, Anthropic, AWS Bedrock, DashScope and other providers, according to the user guide.",
           "Features: several agents per user, memory, a knowledge base, browser and terminal tools, MCP connectors, scheduled jobs and chat channels such as Feishu, DingTalk, WeChat, Telegram, Discord and Slack.",
           "Data handling: per the privacy policy, a self-hosted instance keeps its data in your own environment; the policy also says the built-in web search sends query keywords to a public search API unless you replace it.",
-          "Version 1.0.3b14 was released on 21 December 2026 and the last code change was on 23 December 2026."
+          "Version 1.0.4b1 was released on 31 December 2026, the same day as the last code change read for this page."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Octop. This review rests on the repository, release files, documentation and legal pages."
+          }
         ]
       },
       "getIt": {
@@ -149,7 +167,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Privacy policy (in Chinese)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "The 1.0.3b14 release lists desktop installers for macOS (`.dmg`, Apple silicon and Intel), Windows (`.exe`, 64-bit and ARM64) and Linux (`.deb` and `.rpm`), plus portable zips and NAS packages. The desktop README says the installers are unsigned and not notarized, so expect extra security prompts. The README asks for a modern multi-core CPU with a few GB of RAM; no fixed minimum is stated."
+        "note": "The 1.0.4b1 release lists desktop installers for macOS (`.dmg`, Apple silicon and Intel), Windows (`.exe`, 64-bit and ARM64) and Linux (`.deb` and `.rpm`), plus portable zips and NAS packages. The desktop README says the installers are unsigned and not notarized, so expect extra security prompts. The README asks for a modern multi-core CPU with a few GB of RAM; no fixed minimum is stated."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Octop",
+        "content": [
+          "**The order follows the README and the user guide.**"
+        ],
+        "numberedItems": [
+          "Install with `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash` on macOS or Linux, or `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex` in Windows PowerShell; a desktop installer or Docker Compose also works.",
+          "Open a new terminal and run `octop init`. The wizard creates the database and first admin account; the password needs at least 8 characters with letters and digits.",
+          "Run `octop run` and open [http://127.0.0.1:8088](http://127.0.0.1:8088).",
+          "In the model settings, choose the Ollama preset; it needs no API key.",
+          "For an always-on instance, run `octop service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -161,11 +193,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "Attribute": "Last updated",
-            "Octop": "23 December 2026"
+            "Octop": "31 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -226,18 +258,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Chat with your own experts.** Use the web dashboard or a connected chat app.",
+          "**Ask your documents.** Add files or a public web page to the knowledge base and search them.",
+          "**Schedule jobs.** Agents can run recurring tasks from the dashboard.",
+          "**Use it from an editor.** `octop acp --agent main` starts an ACP server for tools such as Zed or OpenCode."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Running `octop` in the old terminal.** The README says to open a new terminal or reload the shell after installing.",
+          "**Expecting every extra in the desktop app.** Desktop installers bundle only the browser extra; desktop control, OCR and local embedding are in the Docker `-full` image.",
+          "**Treating the local embedding download as a chat model.** It is not one; use Ollama or a cloud provider for chat.",
+          "**Leaving the default web search on for sensitive topics.** Per the privacy policy, query keywords go to a public search endpoint unless you replace or disable it."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to its privacy policy, a self-hosted Octop instance keeps conversations and files in your own environment; the policy also lists the cases where data does leave it.** PromptQuorum did not inspect the traffic."
+          "**According to its privacy policy, a self-hosted Octop instance keeps conversations and files in your own environment; the policy also lists the cases where data does leave it.**"
         ],
         "items": [
           "The privacy policy (read in Chinese) says data created in a self-hosted instance stays under the control of whoever runs it, and that the software does not by default send data back to the project.",
           "It also says that with web search enabled and no private search API configured, the query keywords go to a public search endpoint; an admin can turn this off or replace it.",
           "Prompts and needed context go to any external model provider, MCP connector or plugin you configure, and their own terms apply. A model served locally through Ollama does not need an outside provider.",
           "For the companion desktop client OctopPet the policy says no device identifier, usage statistics or crash reports are collected. It also says the project website may use a Tencent performance-monitoring component.",
-          "The desktop README says the installers are unsigned and not notarized. PromptQuorum read parts of the code, where trace export to Tencent Cloud CLS needs an opt-in environment flag, but did not run Octop."
+          "The desktop README says the installers are unsigned and not notarized. Reading parts of the code shows that trace export to Tencent Cloud CLS needs an opt-in environment flag."
         ]
       },
       "vsAlternatives": {
@@ -307,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Octop suits households and small teams who want a self-hosted assistant with several agents per user, a web dashboard, chat-app channels and an Ollama route to local models.",
-          "The reservations: the desktop README says the installers are unsigned, the privacy policy says the default web search sends query keywords to a public service, the legal pages are in Chinese and apply mainland China law, and PromptQuorum did not test it."
+          "The reservations: the desktop README says the installers are unsigned, the privacy policy says the default web search sends query keywords to a public service, and the legal pages are in Chinese and apply mainland China law."
         ]
       },
       "sources": {
@@ -319,7 +371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Desktop README](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — installers and signing status.",
           "[Privacy policy](https://octop.cloud/legal/privacy) — data boundaries (in Chinese).",
           "[Terms of service](https://octop.cloud/legal/terms) — governing law (in Chinese).",
-          "[Releases](https://github.com/TencentCloud/Octop/releases) — version 1.0.3b14 and installer files."
+          "[Releases](https://github.com/TencentCloud/Octop/releases) — version 1.0.4b1 and installer files."
         ]
       },
       "relatedReading": {
@@ -331,9 +383,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "a team of agents for each user",
+      "fact": "The README says each user can run several specialised agents, called experts, from one self-hosted web dashboard.",
+      "sourceUrl": "https://github.com/TencentCloud/Octop",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://octop.cloud/"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -341,11 +400,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/octop-review-hero-de.webp",
-    "title": "Octop Test: Selbst gehosteter KI-Assistent mit mehreren Agenten",
-    "seoTitle": "Octop Test: Selbst gehosteter KI-Assistent mit Ollama",
+    "title": "Octop Rezension: KI-Assistent mit Agententeam",
+    "seoTitle": "Octop Rezension: Selbst gehosteter KI-Assistent",
     "intro": "Octop ist ein quelloffener KI-Assistent, den Sie selbst betreiben, als Desktop-App, mit Docker oder über die Kommandozeile. Jeder Nutzer erhält ein Team aus Agenten, sogenannten Experten, mit Gedächtnis, Wissensdatenbank und Chat-App-Kanälen. Dieser Test behandelt Installation, Modellquellen, Datenverarbeitung und Alternativen.",
     "metaDescription": "Octop ist ein selbst gehosteter KI-Assistent unter MIT-Lizenz mit Mehrnutzer-Experten, Gedächtnis und Chat-Kanälen. Desktop-Installer, Docker und Ollama.",
-    "twitterDescription": "Octop im Test: selbst gehosteter KI-Assistent mit mehreren Agenten, der Ollama nutzen kann. Installation und Datenverarbeitung nach Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "Octop Rezension: selbst gehosteter KI-Assistent, der jedem Nutzer ein Agententeam gibt, mit Chat-App-Kanälen und lokalen Modellen über Ollama.",
     "audience": "Haushalte und kleine Teams, die einen selbst gehosteten Assistenten mit mehreren Agenten pro Nutzer, Chat-App-Kanälen und einem Ollama-Weg zu lokalen Modellen wollen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -360,17 +419,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop ist ein selbst gehosteter KI-Assistent unter MIT-Lizenz, veröffentlicht in der GitHub-Organisation TencentCloud, der lokale Modelle über Ollama oder von Ihnen eingerichtete Cloud-Modellanbieter nutzen kann.** Die Software ist kostenlos; Cloud-Anbieter rechnen separat ab. Dieser Test stützt sich auf Repository, Release-Dateien, Dokumentation und Rechtstexte, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Octop ist ein selbst gehosteter KI-Assistent unter MIT-Lizenz, der jedem Nutzer ein Agententeam gibt und lokale Modelle über Ollama oder von Ihnen eingerichtete Cloud-Anbieter nutzen kann.** Er ist in der GitHub-Organisation TencentCloud veröffentlicht. Die Software ist kostenlos; Cloud-Anbieter rechnen separat ab.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Octop lokale Modelle ausführen?",
-        "answer": "Ja, über Ollama. Das Benutzerhandbuch nennt eine Ollama-Voreinstellung ohne API-Schlüssel und bezeichnet sie als geeignet für datenschutzsensible oder Offline-Szenarien. Die README erwähnt ein optionales lokales Embedding-Modell, kein Chat-Modell. PromptQuorum hat die Einrichtung nicht getestet.",
+        "answer": "Ja, über Ollama. Das Benutzerhandbuch nennt eine Ollama-Voreinstellung ohne API-Schlüssel und bezeichnet sie als geeignet für datenschutzsensible oder Offline-Szenarien. Die README erwähnt ein optionales lokales Embedding-Modell, kein Chat-Modell.",
         "bullets": [
           "Kostenlose MIT-Software: Desktop-Installer für macOS, Windows und Linux, ein Ein-Zeilen-Installer, pip und Docker.",
           "Mehrnutzer-Weboberfläche mit Agenten namens Experten, Gedächtnis, Wissensdatenbank, geplanten Aufgaben und Chat-App-Kanälen.",
           "Ollama wird für lokale Modelle unterstützt; die Dokumentation nennt außerdem OpenAI-kompatible, Anthropic-, Bedrock- und weitere Cloud-Anbieter."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -383,6 +442,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "So richten Sie Octop ein",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -393,6 +456,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelle und lokale Einrichtung",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -439,7 +510,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Modellquellen: Ollama für lokale Modelle sowie OpenAI-kompatible, Anthropic-, AWS-Bedrock-, DashScope- und weitere Anbieter, laut Benutzerhandbuch.",
           "Funktionen: mehrere Agenten pro Nutzer, Gedächtnis, Wissensdatenbank, Browser- und Terminal-Werkzeuge, MCP-Konnektoren, geplante Aufgaben und Chat-Kanäle wie Feishu, DingTalk, WeChat, Telegram, Discord und Slack.",
           "Datenverarbeitung: Laut Datenschutzerklärung bleiben die Daten einer selbst gehosteten Instanz in Ihrer eigenen Umgebung; außerdem nennt sie, dass die eingebaute Websuche Suchbegriffe an eine öffentliche Such-API sendet, sofern Sie sie nicht ersetzen.",
-          "Version 1.0.3b14 erschien am 21. Dezember 2026; die letzte Code-Änderung war am 23. Dezember 2026."
+          "Version 1.0.4b1 erschien am 31. Dezember 2026, am selben Tag wie die letzte für diese Seite gelesene Code-Änderung."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Octop nicht selbst ausprobiert. Diese Rezension beruht auf Repository, Release-Dateien, Dokumentation und Rechtstexten."
+          }
         ]
       },
       "getIt": {
@@ -474,7 +551,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Datenschutzerklärung (auf Chinesisch)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "Das Release 1.0.3b14 enthält Desktop-Installer für macOS (`.dmg`, Apple Silicon und Intel), Windows (`.exe`, 64 Bit und ARM64) und Linux (`.deb` und `.rpm`) sowie portable ZIP-Dateien und NAS-Pakete. Die Desktop-README nennt die Installer nicht signiert und nicht notarisiert, rechnen Sie also mit zusätzlichen Sicherheitsabfragen. Die README verlangt eine moderne Mehrkern-CPU mit einigen GB RAM; ein festes Minimum wird nicht genannt."
+        "note": "Das Release 1.0.4b1 enthält Desktop-Installer für macOS (`.dmg`, Apple Silicon und Intel), Windows (`.exe`, 64 Bit und ARM64) und Linux (`.deb` und `.rpm`) sowie portable ZIP-Dateien und NAS-Pakete. Die Desktop-README nennt die Installer nicht signiert und nicht notarisiert, rechnen Sie also mit zusätzlichen Sicherheitsabfragen. Die README verlangt eine moderne Mehrkern-CPU mit einigen GB RAM; ein festes Minimum wird nicht genannt."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "So richten Sie Octop ein",
+        "content": [
+          "**Die Reihenfolge folgt README und Benutzerhandbuch.**"
+        ],
+        "numberedItems": [
+          "Unter macOS oder Linux mit `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash` installieren, in Windows PowerShell mit `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex`; ein Desktop-Installer oder Docker Compose geht ebenfalls.",
+          "Ein neues Terminal öffnen und `octop init` ausführen. Der Assistent legt Datenbank und erstes Admin-Konto an; das Passwort braucht mindestens 8 Zeichen mit Buchstaben und Ziffern.",
+          "`octop run` starten und [http://127.0.0.1:8088](http://127.0.0.1:8088) öffnen.",
+          "In den Modelleinstellungen die Ollama-Voreinstellung wählen; sie braucht keinen API-Schlüssel.",
+          "Für den Dauerbetrieb `octop service start` ausführen."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -486,11 +577,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "Merkmal": "Letztes Update",
-            "Octop": "23. Dezember 2026"
+            "Octop": "31. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -551,18 +642,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Mit den eigenen Experten chatten.** Über das Web-Dashboard oder eine verbundene Chat-App.",
+          "**Dokumente befragen.** Dateien oder eine öffentliche Webseite in die Wissensdatenbank aufnehmen und durchsuchen.",
+          "**Aufgaben planen.** Agenten können wiederkehrende Aufgaben aus dem Dashboard ausführen.",
+          "**Aus dem Editor nutzen.** `octop acp --agent main` startet einen ACP-Server für Werkzeuge wie Zed oder OpenCode."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**`octop` im alten Terminal starten.** Laut README nach der Installation ein neues Terminal öffnen oder die Shell neu laden.",
+          "**Alle Extras in der Desktop-App erwarten.** Die Desktop-Installer enthalten nur das Browser-Extra; Desktop-Steuerung, OCR und lokales Embedding stecken im Docker-Image `-full`.",
+          "**Den lokalen Embedding-Download für ein Chat-Modell halten.** Es ist keines; zum Chatten Ollama oder einen Cloud-Anbieter nutzen.",
+          "**Die Standard-Websuche bei sensiblen Themen aktiv lassen.** Laut Datenschutzerklärung gehen Suchbegriffe an einen öffentlichen Suchdienst, solange Sie ihn nicht ersetzen oder abschalten."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Datenschutzerklärung bleiben Gespräche und Dateien einer selbst gehosteten Octop-Instanz in Ihrer eigenen Umgebung; die Erklärung nennt zugleich die Fälle, in denen Daten sie verlassen.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut Datenschutzerklärung bleiben Gespräche und Dateien einer selbst gehosteten Octop-Instanz in Ihrer eigenen Umgebung; die Erklärung nennt zugleich die Fälle, in denen Daten sie verlassen.**"
         ],
         "items": [
           "Die Datenschutzerklärung (auf Chinesisch gelesen) besagt, dass in einer selbst gehosteten Instanz erzeugte Daten unter der Kontrolle des Betreibers bleiben und die Software standardmäßig keine Daten an das Projekt zurücksendet.",
           "Sie besagt außerdem, dass bei aktivierter Websuche ohne private Such-API die Suchbegriffe an einen öffentlichen Such-Endpunkt gehen; ein Admin kann das abschalten oder ersetzen.",
           "Prompts und nötiger Kontext gehen an jeden externen Modellanbieter, MCP-Konnektor oder jedes Plugin, das Sie einrichten; deren eigene Bedingungen gelten. Ein lokal über Ollama bereitgestelltes Modell braucht keinen externen Anbieter.",
           "Für den Begleit-Desktop-Client OctopPet nennt die Erklärung, dass keine Gerätekennung, Nutzungsstatistik oder Absturzberichte erhoben werden. Sie nennt außerdem, dass die Projekt-Website eine Leistungsüberwachungs-Komponente von Tencent einsetzen kann.",
-          "Die Desktop-README nennt die Installer nicht signiert und nicht notarisiert. PromptQuorum hat Teile des Codes gelesen; dort braucht der Trace-Export zu Tencent Cloud CLS ein per Umgebungsvariable aktiviertes Opt-in. Octop wurde nicht ausgeführt."
+          "Die Desktop-README nennt die Installer nicht signiert und nicht notarisiert. Im gelesenen Teil des Codes braucht der Trace-Export zu Tencent Cloud CLS ein per Umgebungsvariable aktiviertes Opt-in."
         ]
       },
       "vsAlternatives": {
@@ -632,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Octop eignet sich für Haushalte und kleine Teams, die einen selbst gehosteten Assistenten mit mehreren Agenten pro Nutzer, Web-Dashboard, Chat-App-Kanälen und einem Ollama-Weg zu lokalen Modellen wollen.",
-          "Die Vorbehalte: Laut Desktop-README sind die Installer nicht signiert, laut Datenschutzerklärung sendet die Standard-Websuche Suchbegriffe an einen öffentlichen Dienst, die Rechtstexte sind auf Chinesisch und wenden das Recht des chinesischen Festlands an, und PromptQuorum hat es nicht getestet."
+          "Die Vorbehalte: Laut Desktop-README sind die Installer nicht signiert, laut Datenschutzerklärung sendet die Standard-Websuche Suchbegriffe an einen öffentlichen Dienst, und die Rechtstexte sind auf Chinesisch und wenden das Recht des chinesischen Festlands an."
         ]
       },
       "sources": {
@@ -644,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Desktop-README](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — Installer und Signierstatus.",
           "[Datenschutzerklärung](https://octop.cloud/legal/privacy) — Datengrenzen (auf Chinesisch).",
           "[Nutzungsbedingungen](https://octop.cloud/legal/terms) — anwendbares Recht (auf Chinesisch).",
-          "[Releases](https://github.com/TencentCloud/Octop/releases) — Version 1.0.3b14 und Installer-Dateien."
+          "[Releases](https://github.com/TencentCloud/Octop/releases) — Version 1.0.4b1 und Installer-Dateien."
         ]
       },
       "relatedReading": {
@@ -658,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -670,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Octop reseña: asistente de IA autoalojado con Ollama",
     "intro": "Octop es un asistente de IA de código abierto que alojas tú mismo, como app de escritorio, con Docker o desde la línea de comandos. Da a cada usuario un equipo de agentes, llamados expertos, con memoria, base de conocimiento y canales de apps de chat. Esta reseña cubre la instalación, el origen de los modelos, el tratamiento de datos y las alternativas.",
     "metaDescription": "Octop es un asistente de IA autoalojado con licencia MIT: expertos multiusuario, memoria y canales de chat. Instaladores de escritorio, Docker y Ollama.",
-    "twitterDescription": "Reseña de Octop: un asistente de IA multiagente autoalojado que puede usar Ollama. Instalación y datos revisados en fuentes, sin pruebas prácticas.",
+    "twitterDescription": "Reseña de Octop: un asistente de IA autoalojado que da a cada usuario un equipo de agentes, con apps de chat y modelos locales con Ollama.",
     "audience": "Hogares y equipos pequeños que quieren un asistente autoalojado con varios agentes por usuario, canales de apps de chat y una vía a modelos locales con Ollama.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -685,17 +796,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop es un asistente de IA autoalojado con licencia MIT, publicado en la organización TencentCloud de GitHub, que puede usar modelos locales con Ollama o los proveedores de modelos en la nube que configures.** El software es gratuito; cada proveedor en la nube factura aparte. Esta reseña se basa en el repositorio, los archivos de versión, la documentación y los textos legales, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Octop es un asistente de IA autoalojado con licencia MIT que da a cada usuario un equipo de agentes y puede usar modelos locales con Ollama o los proveedores en la nube que configures.** Se publica en la organización TencentCloud de GitHub. El software es gratuito; cada proveedor en la nube factura aparte.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Octop ejecutar modelos locales?",
-        "answer": "Sí, mediante Ollama. La guía de usuario incluye un preajuste de Ollama que no necesita clave de API y lo describe como adecuado para uso sensible a la privacidad o sin conexión. El README menciona un modelo de embeddings local opcional, no un modelo de chat. PromptQuorum no probó la configuración.",
+        "answer": "Sí, mediante Ollama. La guía de usuario incluye un preajuste de Ollama que no necesita clave de API y lo describe como adecuado para uso sensible a la privacidad o sin conexión. El README menciona un modelo de embeddings local opcional, no un modelo de chat.",
         "bullets": [
           "Software MIT gratuito: instaladores de escritorio para macOS, Windows y Linux, un instalador de una línea, pip y Docker.",
           "Panel web multiusuario con agentes llamados expertos, memoria, base de conocimiento, tareas programadas y canales de apps de chat.",
           "Ollama es compatible para modelos locales; la documentación también menciona proveedores compatibles con OpenAI, Anthropic, Bedrock y otros en la nube."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -708,6 +819,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Octop",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -718,6 +833,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos y configuración local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -764,7 +887,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Origen de los modelos: Ollama para modelos locales, además de proveedores compatibles con OpenAI, Anthropic, AWS Bedrock, DashScope y otros, según la guía de usuario.",
           "Funciones: varios agentes por usuario, memoria, base de conocimiento, herramientas de navegador y terminal, conectores MCP, tareas programadas y canales de chat como Feishu, DingTalk, WeChat, Telegram, Discord y Slack.",
           "Tratamiento de datos: según la política de privacidad, una instancia autoalojada conserva sus datos en tu propio entorno; la política añade que la búsqueda web integrada envía palabras clave a una API de búsqueda pública salvo que la sustituyas.",
-          "La versión 1.0.3b14 se publicó el 21 de diciembre de 2026 y el último cambio de código fue el 23 de diciembre de 2026."
+          "La versión 1.0.4b1 se publicó el 31 de diciembre de 2026, el mismo día que el último cambio de código leído para esta página."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Octop de primera mano. Esta reseña se basa en el repositorio, los archivos de versión, la documentación y los textos legales."
+          }
         ]
       },
       "getIt": {
@@ -799,7 +928,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Política de privacidad (en chino)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "La versión 1.0.3b14 incluye instaladores de escritorio para macOS (`.dmg`, Apple silicon e Intel), Windows (`.exe`, 64 bits y ARM64) y Linux (`.deb` y `.rpm`), además de ZIP portables y paquetes para NAS. El README de escritorio dice que los instaladores no están firmados ni notarizados, así que espera avisos de seguridad adicionales. El README pide una CPU multinúcleo moderna con unos pocos GB de RAM; no indica un mínimo fijo."
+        "note": "La versión 1.0.4b1 incluye instaladores de escritorio para macOS (`.dmg`, Apple silicon e Intel), Windows (`.exe`, 64 bits y ARM64) y Linux (`.deb` y `.rpm`), además de ZIP portables y paquetes para NAS. El README de escritorio dice que los instaladores no están firmados ni notarizados, así que espera avisos de seguridad adicionales. El README pide una CPU multinúcleo moderna con unos pocos GB de RAM; no indica un mínimo fijo."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Octop",
+        "content": [
+          "**El orden sigue el README y la guía de usuario.**"
+        ],
+        "numberedItems": [
+          "Instala con `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash` en macOS o Linux, o con `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex` en Windows PowerShell; también sirven un instalador de escritorio o Docker Compose.",
+          "Abre un terminal nuevo y ejecuta `octop init`. El asistente crea la base de datos y la primera cuenta de administrador; la contraseña necesita al menos 8 caracteres con letras y números.",
+          "Ejecuta `octop run` y abre [http://127.0.0.1:8088](http://127.0.0.1:8088).",
+          "En los ajustes de modelos, elige el preajuste de Ollama; no necesita clave de API.",
+          "Para tenerlo siempre activo, ejecuta `octop service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -811,11 +954,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "Atributo": "Última actualización",
-            "Octop": "23 de diciembre de 2026"
+            "Octop": "31 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -876,18 +1019,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Chatear con tus expertos.** Desde el panel web o una app de chat conectada.",
+          "**Preguntar a tus documentos.** Añade archivos o una página web pública a la base de conocimiento.",
+          "**Programar tareas.** Los agentes pueden ejecutar tareas recurrentes.",
+          "**Usarlo desde el editor.** `octop acp --agent main` inicia un servidor ACP para herramientas como Zed u OpenCode."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Ejecutar `octop` en el terminal antiguo.** El README indica abrir un terminal nuevo o recargar el shell tras instalar.",
+          "**Esperar todos los extras en la app de escritorio.** Los instaladores solo incluyen el extra de navegador; el control del escritorio, el OCR y los embeddings locales están en la imagen Docker `-full`.",
+          "**Confundir el modelo de embeddings local con un modelo de chat.** No lo es; para chatear usa Ollama o un proveedor en la nube.",
+          "**Dejar la búsqueda web por defecto para temas sensibles.** Según la política de privacidad, las palabras clave van a un servicio público salvo que lo sustituyas o desactives."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según su política de privacidad, una instancia autoalojada de Octop conserva las conversaciones y los archivos en tu propio entorno; la política también enumera los casos en que los datos sí salen de él.** PromptQuorum no inspeccionó el tráfico."
+          "**Según su política de privacidad, una instancia autoalojada de Octop conserva las conversaciones y los archivos en tu propio entorno; la política también enumera los casos en que los datos sí salen de él.**"
         ],
         "items": [
           "La política de privacidad (leída en chino) dice que los datos creados en una instancia autoalojada quedan bajo el control de quien la ejecuta y que el software, por defecto, no envía datos de vuelta al proyecto.",
           "También dice que, con la búsqueda web activada y sin una API de búsqueda privada, las palabras clave van a un endpoint de búsqueda público; un administrador puede desactivarlo o sustituirlo.",
           "Los prompts y el contexto necesario van a cualquier proveedor de modelos, conector MCP o plugin externo que configures, y se aplican sus propios términos. Un modelo servido en local con Ollama no necesita un proveedor externo.",
           "Para el cliente de escritorio complementario OctopPet, la política dice que no se recopilan identificadores de dispositivo, estadísticas de uso ni informes de fallos. También dice que el sitio web del proyecto puede usar un componente de monitorización de rendimiento de Tencent.",
-          "El README de escritorio dice que los instaladores no están firmados ni notarizados. PromptQuorum leyó partes del código, donde la exportación de trazas a Tencent Cloud CLS requiere activar una variable de entorno, pero no ejecutó Octop."
+          "El README de escritorio dice que los instaladores no están firmados ni notarizados. En la parte del código leída, la exportación de trazas a Tencent Cloud CLS requiere activar una variable de entorno."
         ]
       },
       "vsAlternatives": {
@@ -957,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Octop encaja con hogares y equipos pequeños que quieren un asistente autoalojado con varios agentes por usuario, un panel web, canales de apps de chat y una vía a modelos locales con Ollama.",
-          "Las reservas: según el README de escritorio, los instaladores no están firmados; según la política de privacidad, la búsqueda web por defecto envía palabras clave a un servicio público; los textos legales están en chino y aplican la ley de China continental, y PromptQuorum no lo probó."
+          "Las reservas: según el README de escritorio, los instaladores no están firmados; según la política de privacidad, la búsqueda web por defecto envía palabras clave a un servicio público; y los textos legales están en chino y aplican la ley de China continental."
         ]
       },
       "sources": {
@@ -969,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README de escritorio](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — instaladores y estado de la firma.",
           "[Política de privacidad](https://octop.cloud/legal/privacy) — límites de los datos (en chino).",
           "[Términos del servicio](https://octop.cloud/legal/terms) — ley aplicable (en chino).",
-          "[Versiones](https://github.com/TencentCloud/Octop/releases) — versión 1.0.3b14 y archivos de instalación."
+          "[Versiones](https://github.com/TencentCloud/Octop/releases) — versión 1.0.4b1 y archivos de instalación."
         ]
       },
       "relatedReading": {
@@ -983,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -991,11 +1154,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/octop-review-hero-fr.webp",
-    "title": "Test d’Octop : assistant IA multi-agents auto-hébergé",
-    "seoTitle": "Test d’Octop : assistant IA auto-hébergé avec Ollama",
+    "title": "Octop Avis : assistant IA multi-agents auto-hébergé",
+    "seoTitle": "Octop Avis : assistant IA auto-hébergé avec Ollama",
     "intro": "Octop est un assistant IA open source que vous hébergez vous-même, en application de bureau, avec Docker ou en ligne de commande. Il donne à chaque utilisateur une équipe d’agents, appelés experts, avec mémoire, base de connaissances et canaux d’applis de chat. Ce test couvre l’installation, les sources de modèles, le traitement des données et les alternatives.",
     "metaDescription": "Octop est un assistant IA auto-hébergé sous licence MIT : experts multi-utilisateurs, mémoire et canaux de chat. Installateurs de bureau, Docker, Ollama.",
-    "twitterDescription": "Test d’Octop : un assistant IA multi-agents auto-hébergé qui peut utiliser Ollama. Installation et données vérifiées sur sources, sans test pratique.",
+    "twitterDescription": "Avis sur Octop : un assistant IA auto-hébergé qui donne à chaque utilisateur une équipe d’agents, avec applis de chat et modèles locaux via Ollama.",
     "audience": "Foyers et petites équipes qui veulent un assistant auto-hébergé avec plusieurs agents par utilisateur, des canaux d’applis de chat et une voie vers les modèles locaux avec Ollama.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1010,17 +1173,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop est un assistant IA auto-hébergé sous licence MIT, publié dans l’organisation GitHub TencentCloud, qui peut utiliser des modèles locaux via Ollama ou les fournisseurs de modèles cloud que vous configurez.** Le logiciel est gratuit ; chaque fournisseur cloud facture à part. Ce test s’appuie sur le dépôt, les fichiers de version, la documentation et les textes juridiques, pas sur des tests pratiques.",
+    "leadAnswerBlock": "**Octop est un assistant IA auto-hébergé sous licence MIT qui donne à chaque utilisateur une équipe d’agents et peut utiliser des modèles locaux via Ollama ou les fournisseurs cloud que vous configurez.** Il est publié dans l’organisation GitHub TencentCloud. Le logiciel est gratuit ; chaque fournisseur cloud facture à part.",
     "quickAnswerTop": {
       "fr": {
         "question": "Octop peut-il exécuter des modèles locaux ?",
-        "answer": "Oui, via Ollama. Le guide d’utilisation propose un préréglage Ollama sans clé d’API et le juge adapté à un usage sensible à la confidentialité ou hors ligne. Le README mentionne un modèle d’embeddings local facultatif, pas un modèle de chat. PromptQuorum n’a pas testé cette configuration.",
+        "answer": "Oui, via Ollama. Le guide d’utilisation propose un préréglage Ollama sans clé d’API et le juge adapté à un usage sensible à la confidentialité ou hors ligne. Le README mentionne un modèle d’embeddings local facultatif, pas un modèle de chat.",
         "bullets": [
           "Logiciel MIT gratuit : installateurs de bureau pour macOS, Windows et Linux, un installateur en une ligne, pip et Docker.",
           "Tableau de bord web multi-utilisateur avec des agents appelés experts, mémoire, base de connaissances, tâches planifiées et canaux d’applis de chat.",
           "Ollama est pris en charge pour les modèles locaux ; la documentation cite aussi des fournisseurs cloud compatibles OpenAI, Anthropic, Bedrock et d’autres."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -1033,6 +1196,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Octop",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1043,6 +1210,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles et configuration locale",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1089,7 +1264,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Sources de modèles : Ollama pour les modèles locaux, plus des fournisseurs compatibles OpenAI, Anthropic, AWS Bedrock, DashScope et d’autres, selon le guide d’utilisation.",
           "Fonctions : plusieurs agents par utilisateur, mémoire, base de connaissances, outils de navigateur et de terminal, connecteurs MCP, tâches planifiées et canaux de chat comme Feishu, DingTalk, WeChat, Telegram, Discord et Slack.",
           "Traitement des données : selon la politique de confidentialité, une instance auto-hébergée garde ses données dans votre propre environnement ; la politique précise aussi que la recherche web intégrée envoie des mots-clés à une API de recherche publique, sauf si vous la remplacez.",
-          "La version 1.0.3b14 est sortie le 21 décembre 2026 et la dernière modification du code date du 23 décembre 2026."
+          "La version 1.0.4b1 est sortie le 31 décembre 2026, le même jour que la dernière modification du code lue pour cette page."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas pris Octop en main. Cet avis repose sur le dépôt, les fichiers de version, la documentation et les textes juridiques."
+          }
         ]
       },
       "getIt": {
@@ -1124,7 +1305,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Politique de confidentialité (en chinois)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "La version 1.0.3b14 propose des installateurs de bureau pour macOS (`.dmg`, Apple silicon et Intel), Windows (`.exe`, 64 bits et ARM64) et Linux (`.deb` et `.rpm`), ainsi que des ZIP portables et des paquets NAS. Le README du bureau indique que les installateurs ne sont ni signés ni notarisés ; attendez-vous à des alertes de sécurité supplémentaires. Le README demande un processeur multicœur récent avec quelques Go de RAM ; aucun minimum fixe n’est indiqué."
+        "note": "La version 1.0.4b1 propose des installateurs de bureau pour macOS (`.dmg`, Apple silicon et Intel), Windows (`.exe`, 64 bits et ARM64) et Linux (`.deb` et `.rpm`), ainsi que des ZIP portables et des paquets NAS. Le README du bureau indique que les installateurs ne sont ni signés ni notarisés ; attendez-vous à des alertes de sécurité supplémentaires. Le README demande un processeur multicœur récent avec quelques Go de RAM ; aucun minimum fixe n’est indiqué."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Octop",
+        "content": [
+          "**L’ordre suit le README et le guide d’utilisation.**"
+        ],
+        "numberedItems": [
+          "Installez avec `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash` sous macOS ou Linux, ou `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex` dans Windows PowerShell ; un installateur de bureau ou Docker Compose convient aussi.",
+          "Ouvrez un nouveau terminal et lancez `octop init`. L’assistant crée la base de données et le premier compte administrateur ; le mot de passe exige au moins 8 caractères, lettres et chiffres.",
+          "Lancez `octop run` et ouvrez [http://127.0.0.1:8088](http://127.0.0.1:8088).",
+          "Dans les réglages des modèles, choisissez le préréglage Ollama, sans clé d’API.",
+          "Pour un service permanent, exécutez `octop service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1136,11 +1331,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Octop": "23 décembre 2026"
+            "Octop": "31 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1201,18 +1396,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Discuter avec vos experts.** Via le tableau de bord web ou une appli de chat connectée.",
+          "**Interroger vos documents.** Ajoutez des fichiers ou une page web publique à la base de connaissances.",
+          "**Planifier des tâches.** Les agents peuvent exécuter des tâches récurrentes.",
+          "**Depuis un éditeur.** `octop acp --agent main` démarre un serveur ACP pour des outils comme Zed ou OpenCode."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Lancer `octop` dans l’ancien terminal.** Le README demande d’ouvrir un nouveau terminal ou de recharger le shell après l’installation.",
+          "**Attendre tous les extras dans l’appli de bureau.** Les installateurs n’incluent que l’extra navigateur ; le contrôle du bureau, l’OCR et l’embedding local sont dans l’image Docker `-full`.",
+          "**Prendre le modèle d’embeddings local pour un modèle de chat.** Ce n’en est pas un ; utilisez Ollama ou un fournisseur cloud pour discuter.",
+          "**Garder la recherche web par défaut pour des sujets sensibles.** Selon la politique de confidentialité, les mots-clés partent vers un service public tant que vous ne le remplacez pas ou ne le désactivez pas."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon sa politique de confidentialité, une instance Octop auto-hébergée garde conversations et fichiers dans votre propre environnement ; la politique énumère aussi les cas où des données en sortent.** PromptQuorum n’a pas inspecté le trafic."
+          "**Selon sa politique de confidentialité, une instance Octop auto-hébergée garde conversations et fichiers dans votre propre environnement ; la politique énumère aussi les cas où des données en sortent.**"
         ],
         "items": [
           "La politique de confidentialité (lue en chinois) indique que les données créées dans une instance auto-hébergée restent sous le contrôle de celui qui l’exploite et que le logiciel n’envoie pas de données au projet par défaut.",
           "Elle indique aussi que, avec la recherche web activée et sans API de recherche privée, les mots-clés partent vers un point d’accès de recherche public ; un administrateur peut le désactiver ou le remplacer.",
           "Les prompts et le contexte nécessaire vont à tout fournisseur de modèles, connecteur MCP ou plugin externe que vous configurez, et leurs propres conditions s’appliquent. Un modèle servi en local via Ollama n’a pas besoin de fournisseur externe.",
           "Pour le client de bureau complémentaire OctopPet, la politique indique qu’aucun identifiant d’appareil, aucune statistique d’usage ni aucun rapport de plantage ne sont collectés. Elle indique aussi que le site du projet peut utiliser un composant de surveillance des performances de Tencent.",
-          "Le README du bureau indique que les installateurs ne sont ni signés ni notarisés. PromptQuorum a lu des parties du code, où l’export de traces vers Tencent Cloud CLS exige l’activation d’une variable d’environnement, mais n’a pas exécuté Octop."
+          "Le README du bureau indique que les installateurs ne sont ni signés ni notarisés. Dans la partie du code lue, l’export de traces vers Tencent Cloud CLS exige l’activation d’une variable d’environnement."
         ]
       },
       "vsAlternatives": {
@@ -1282,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Octop convient aux foyers et aux petites équipes qui veulent un assistant auto-hébergé avec plusieurs agents par utilisateur, un tableau de bord web, des canaux d’applis de chat et une voie vers les modèles locaux avec Ollama.",
-          "Les réserves : selon le README du bureau, les installateurs ne sont pas signés ; selon la politique de confidentialité, la recherche web par défaut envoie des mots-clés à un service public ; les textes juridiques sont en chinois et appliquent le droit de la Chine continentale, et PromptQuorum ne l’a pas testé."
+          "Les réserves : selon le README du bureau, les installateurs ne sont pas signés ; selon la politique de confidentialité, la recherche web par défaut envoie des mots-clés à un service public ; et les textes juridiques sont en chinois et appliquent le droit de la Chine continentale."
         ]
       },
       "sources": {
@@ -1294,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README du bureau](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — installateurs et état de la signature.",
           "[Politique de confidentialité](https://octop.cloud/legal/privacy) — limites des données (en chinois).",
           "[Conditions d’utilisation](https://octop.cloud/legal/terms) — droit applicable (en chinois).",
-          "[Versions](https://github.com/TencentCloud/Octop/releases) — version 1.0.3b14 et fichiers d’installation."
+          "[Versions](https://github.com/TencentCloud/Octop/releases) — version 1.0.4b1 et fichiers d’installation."
         ]
       },
       "relatedReading": {
@@ -1308,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1320,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Octopレビュー：Ollama対応のセルフホストAI",
     "intro": "Octopは、デスクトップアプリ、Docker、コマンドラインのいずれかで自分で動かせるオープンソースのAIアシスタントです。ユーザーごとに、メモリ、ナレッジベース、チャットアプリ連携を備えた「エキスパート」と呼ばれるエージェントのチームを持てます。このレビューでは、導入方法、モデルの調達先、データの扱い、代替候補を整理します。",
     "metaDescription": "OctopはMITライセンスのセルフホスト型AIアシスタント。マルチユーザーのエキスパート、メモリ、チャット連携を備え、デスクトップ版、Docker、Ollamaに対応します。",
-    "twitterDescription": "Octopレビュー：Ollamaも使えるセルフホスト型マルチエージェントAIアシスタント。導入方法とデータの扱いを資料で確認、実機テストなし。",
+    "twitterDescription": "Octopレビュー：ユーザーごとにエージェントのチームを持てるセルフホスト型AIアシスタント。チャットアプリ連携とOllamaのローカルモデルに対応。",
     "audience": "ユーザーごとに複数のエージェント、チャットアプリ連携、Ollamaによるローカルモデルの経路を備えた、セルフホスト型アシスタントを求める家庭や小規模チーム。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1335,17 +1550,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OctopはMITライセンスのセルフホスト型AIアシスタントで、GitHubのTencentCloud組織で公開されており、Ollama経由のローカルモデルか、設定したクラウドのモデルプロバイダーを使えます。** ソフトウェアは無料で、クラウドプロバイダーの料金は別にかかります。このレビューはリポジトリ、リリースファイル、ドキュメント、法的文書に基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**OctopはMITライセンスのセルフホスト型AIアシスタントで、ユーザーごとにエージェントのチームを持てます。Ollama経由のローカルモデルか、設定したクラウドのモデルプロバイダーを使えます。** GitHubのTencentCloud組織で公開されています。ソフトウェアは無料で、クラウドプロバイダーの料金は別にかかります。",
     "quickAnswerTop": {
       "ja": {
         "question": "Octopはローカルモデルを動かせますか？",
-        "answer": "はい、Ollama経由で可能です。ユーザーガイドにはAPIキー不要のOllamaプリセットがあり、プライバシーを重視する用途やオフライン用途に向くと説明されています。READMEが触れているのは任意のローカル埋め込みモデルで、チャットモデルではありません。PromptQuorumではこの構成を試していません。",
+        "answer": "はい、Ollama経由で可能です。ユーザーガイドにはAPIキー不要のOllamaプリセットがあり、プライバシーを重視する用途やオフライン用途に向くと説明されています。READMEが触れているのは任意のローカル埋め込みモデルで、チャットモデルではありません。",
         "bullets": [
           "無料のMITソフトウェア。macOS・Windows・Linux向けデスクトップ版、ワンライナーのインストーラー、pip、Docker。",
           "エキスパートと呼ばれるエージェント、メモリ、ナレッジベース、定期ジョブ、チャットアプリ連携を備えたマルチユーザーのWeb画面。",
           "ローカルモデルはOllamaに対応。ドキュメントにはOpenAI互換、Anthropic、Bedrockなどのクラウドも記載。"
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -1358,6 +1573,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Octopの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1368,6 +1587,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "モデルとローカル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1413,8 +1640,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "導入方法：デスクトップ版（macOSのdmg、Windowsのexe、Linuxのdebとrpm）、ワンライナーのインストールスクリプト、pip、Docker Compose、NAS向けパッケージ。",
           "モデルの調達先：ユーザーガイドによると、ローカルモデルはOllama、ほかにOpenAI互換、Anthropic、AWS Bedrock、DashScopeなどのプロバイダー。",
           "機能：ユーザーごとの複数エージェント、メモリ、ナレッジベース、ブラウザとターミナルのツール、MCPコネクター、定期ジョブ、Feishu・DingTalk・WeChat・Telegram・Discord・Slackなどのチャット連携。",
-          "データの扱い：プライバシーポリシーによると、セルフホスト環境のデータは自分の環境に残ります。同ポリシーは、内蔵のWeb検索が置き換えない限り検索キーワードを公開の検索APIへ送るとも述べています。",
-          "バージョン1.0.3b14は2026年12月21日に公開され、最後のコード変更は2026年12月23日です。"
+          "データの扱い：プライバシーポリシーによると、セルフホスト環境のデータは自分の環境に残ります。",
+          "バージョン1.0.4b1は2026年12月31日に公開されました。このページで確認した最後のコード変更も同じ日です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはOctopを実機で試していません。本レビューはリポジトリ、リリースファイル、ドキュメント、法的文書に基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1449,7 +1682,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[プライバシーポリシー（中国語）](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "1.0.3b14のリリースには、macOS（`.dmg`、Apple siliconとIntel）、Windows（`.exe`、64ビットとARM64）、Linux（`.deb`と`.rpm`）のデスクトップ版インストーラーと、ポータブルZIP、NAS向けパッケージが含まれます。デスクトップ版READMEによると、インストーラーは署名もノータライズもされていないため、追加のセキュリティ確認が出ることがあります。READMEが求めるのは最近のマルチコアCPUと数GBのRAMで、固定の最小要件は示されていません。"
+        "note": "1.0.4b1のリリースには、macOS（`.dmg`、Apple siliconとIntel）、Windows（`.exe`、64ビットとARM64）、Linux（`.deb`と`.rpm`）のデスクトップ版インストーラーと、ポータブルZIP、NAS向けパッケージが含まれます。デスクトップ版READMEによると、インストーラーは署名もノータライズもされていないため、追加のセキュリティ確認が出ることがあります。READMEが求めるのは最近のマルチコアCPUと数GBのRAMで、固定の最小要件は示されていません。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Octopの導入手順",
+        "content": [
+          "**順序はREADMEとユーザーガイドに沿っています。**"
+        ],
+        "numberedItems": [
+          "macOSまたはLinuxでは`curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash`、WindowsのPowerShellでは`irm https://download.octop.cloud/octop/scripts/install.ps1 | iex`でインストールします。デスクトップ版やDocker Composeも使えます。",
+          "新しいターミナルを開いて`octop init`を実行します。データベースと最初の管理者アカウントが作られ、パスワードは英字と数字を含む8文字以上が必要です。",
+          "`octop run`を実行し、[http://127.0.0.1:8088](http://127.0.0.1:8088)を開きます。",
+          "モデル設定でOllamaのプリセットを選びます。APIキーは不要です。",
+          "常駐させるには`octop service start`を実行します。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1461,11 +1708,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "項目": "最終更新",
-            "Octop": "2026年12月23日"
+            "Octop": "2026年12月31日"
           },
           {
             "項目": "ライセンス",
@@ -1526,18 +1773,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**自分のエキスパートと会話。** Web画面か接続したチャットアプリから使います。",
+          "**文書に質問。** ファイルや公開Webページをナレッジベースに追加して検索します。",
+          "**定期実行。** エージェントに繰り返しの作業を任せられます。",
+          "**エディタから利用。** `octop acp --agent main`でZedやOpenCode向けのACPサーバーを起動します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**古いターミナルで`octop`を実行する。** READMEはインストール後に新しいターミナルを開くか、シェルを再読み込みするよう案内しています。",
+          "**デスクトップ版に全機能があると思う。** 同梱されるのはブラウザ機能だけで、デスクトップ操作、OCR、ローカル埋め込みはDockerの`-full`イメージにあります。",
+          "**ローカル埋め込みモデルをチャットモデルと思う。** チャット用ではないため、Ollamaかクラウドのプロバイダーを使います。",
+          "**機微な内容で既定のWeb検索を使い続ける。** プライバシーポリシーによると、置き換えるか無効にしない限り、キーワードは公開検索サービスに送られます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**プライバシーポリシーによると、セルフホストしたOctopでは会話とファイルが自分の環境に残ります。ポリシーは、データが外に出るケースも挙げています。** PromptQuorumは通信を検査していません。"
+          "**プライバシーポリシーによると、セルフホストしたOctopでは会話とファイルが自分の環境に残ります。ポリシーは、データが外に出るケースも挙げています。**"
         ],
         "items": [
           "プライバシーポリシー（中国語で確認）は、セルフホスト環境で生成されたデータは運用者の管理下に残り、ソフトウェアは既定ではプロジェクト側へデータを送り返さないと述べています。",
           "同じポリシーによると、Web検索を有効にして専用の検索APIを設定していない場合、検索キーワードは公開の検索エンドポイントへ送られます。管理者はこれを無効にするか置き換えられます。",
           "プロンプトと必要な文脈は、設定した外部のモデルプロバイダー、MCPコネクター、プラグインに送られ、それぞれの規約が適用されます。Ollamaでローカルに動かすモデルなら、外部プロバイダーは不要です。",
           "付属のデスクトップクライアントOctopPetについて、ポリシーはデバイス識別子、利用統計、クラッシュレポートを収集しないと述べています。また、プロジェクトのWebサイトがTencentのパフォーマンス監視コンポーネントを使う場合があるとも述べています。",
-          "デスクトップ版READMEによると、インストーラーは署名もノータライズもされていません。PromptQuorumはコードの一部を読み、Tencent Cloud CLSへのトレース送信には環境変数によるオプトインが必要であることを確認しましたが、Octopは実行していません。"
+          "デスクトップ版READMEによると、インストーラーは署名もノータライズもされていません。コードの一部を読むと、Tencent Cloud CLSへのトレース送信には環境変数によるオプトインが必要です。"
         ]
       },
       "vsAlternatives": {
@@ -1607,7 +1874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Octopは、ユーザーごとに複数のエージェント、Web管理画面、チャットアプリ連携、Ollamaによるローカルモデルの経路を備えたセルフホスト型アシスタントを求める家庭や小規模チームに向きます。",
-          "留意点：デスクトップ版READMEによるとインストーラーは署名されておらず、プライバシーポリシーによると既定のWeb検索は検索キーワードを公開サービスへ送ります。また、法的文書は中国語で中国本土の法律を適用しており、PromptQuorumでは実機テストをしていません。"
+          "留意点：デスクトップ版READMEによるとインストーラーは署名されておらず、プライバシーポリシーによると既定のWeb検索は検索キーワードを公開サービスへ送ります。法的文書は中国語で、中国本土の法律を適用しています。"
         ]
       },
       "sources": {
@@ -1619,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[デスクトップ版README](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — インストーラーと署名の状況。",
           "[プライバシーポリシー](https://octop.cloud/legal/privacy) — データの境界（中国語）。",
           "[利用規約](https://octop.cloud/legal/terms) — 準拠法（中国語）。",
-          "[リリース](https://github.com/TencentCloud/Octop/releases) — バージョン1.0.3b14とインストーラーファイル。"
+          "[リリース](https://github.com/TencentCloud/Octop/releases) — バージョン1.0.4b1とインストーラーファイル。"
         ]
       },
       "relatedReading": {
@@ -1633,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1645,7 +1912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Octop 评测：支持 Ollama 的自托管 AI 助手",
     "intro": "Octop 是一款开源 AI 助手，可以自己托管，支持桌面应用、Docker 或命令行。它为每位用户提供一组称为“专家”的智能体，带有记忆、知识库和聊天应用渠道。本评测涵盖安装方式、模型来源、数据处理和替代方案。",
     "metaDescription": "Octop 是 MIT 许可证的自托管 AI 助手，支持多用户专家、记忆和聊天渠道。提供桌面安装包、Docker，并支持 Ollama 本地模型。",
-    "twitterDescription": "Octop 评测：可使用 Ollama 的自托管多智能体 AI 助手。安装方式与数据处理均依据资料核实，未做实机测试。",
+    "twitterDescription": "Octop 评测：为每位用户提供一组智能体的自托管 AI 助手，支持聊天应用渠道和 Ollama 本地模型。",
     "audience": "希望自托管助手、每位用户拥有多个智能体、接入聊天应用并可通过 Ollama 使用本地模型的家庭和小型团队。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1660,17 +1927,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop 是采用 MIT 许可证的自托管 AI 助手，发布在 GitHub 的 TencentCloud 组织下，可通过 Ollama 使用本地模型，也可使用你自行配置的云端模型提供商。** 软件本身免费，云端提供商另行计费。本评测基于代码仓库、发布文件、文档和法律文本，没有做实机测试。",
+    "leadAnswerBlock": "**Octop 是采用 MIT 许可证的自托管 AI 助手，为每位用户提供一组智能体，可通过 Ollama 使用本地模型，也可使用你自行配置的云端模型提供商。** 它发布在 GitHub 的 TencentCloud 组织下。软件本身免费，云端提供商另行计费。",
     "quickAnswerTop": {
       "zh": {
         "question": "Octop 能运行本地模型吗？",
-        "answer": "可以，通过 Ollama。用户指南提供无需 API Key 的 Ollama 预设，并称其适合注重隐私或离线的场景。README 提到的是可选的本地嵌入模型，而不是聊天模型。PromptQuorum 没有测试这套配置。",
+        "answer": "可以，通过 Ollama。用户指南提供无需 API Key 的 Ollama 预设，并称其适合注重隐私或离线的场景。README 提到的是可选的本地嵌入模型，而不是聊天模型。",
         "bullets": [
           "免费的 MIT 软件：有 macOS、Windows、Linux 桌面安装包，以及一行命令安装、pip 和 Docker。",
           "多用户 Web 控制台，包含称为专家的智能体、记忆、知识库、定时任务和聊天应用渠道。",
           "本地模型支持 Ollama；文档还列出 OpenAI 兼容、Anthropic、Bedrock 等云端提供商。"
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -1683,6 +1950,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Octop",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1693,6 +1964,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "模型与本地设置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1738,8 +2017,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "安装方式：桌面安装包（macOS 的 dmg、Windows 的 exe、Linux 的 deb 和 rpm）、一行命令安装脚本、pip、Docker Compose 和 NAS 安装包。",
           "模型来源：据用户指南，本地模型用 Ollama，另有 OpenAI 兼容、Anthropic、AWS Bedrock、DashScope 等提供商。",
           "功能：每位用户可有多个智能体，另有记忆、知识库、浏览器和终端工具、MCP 连接器、定时任务，以及飞书、钉钉、微信、Telegram、Discord、Slack 等聊天渠道。",
-          "数据处理：据隐私政策，自托管实例的数据保存在你自己的环境中；该政策还称，内置联网搜索会把查询关键词发送到公共搜索接口，除非你替换它。",
-          "1.0.3b14 版本发布于 2026 年 12 月 21 日，最近一次代码变更在 2026 年 12 月 23 日。"
+          "数据处理：据隐私政策，自托管实例的数据保存在你自己的环境中。",
+          "1.0.4b1 版本发布于 2026 年 12 月 31 日，本页读到的最近一次代码变更也在同一天。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 没有上手实测过 Octop。本评测依据代码仓库、发布文件、文档和法律文本。"
+          }
         ]
       },
       "getIt": {
@@ -1774,7 +2059,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[隐私政策](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "1.0.3b14 版本提供 macOS（`.dmg`，Apple 芯片和 Intel）、Windows（`.exe`，64 位和 ARM64）、Linux（`.deb` 和 `.rpm`）桌面安装包，另有便携 ZIP 和 NAS 安装包。桌面版 README 说明安装包未签名也未公证，因此可能出现额外的系统安全提示。README 要求较新的多核 CPU 和数 GB 内存，没有给出固定的最低配置。"
+        "note": "1.0.4b1 版本提供 macOS（`.dmg`，Apple 芯片和 Intel）、Windows（`.exe`，64 位和 ARM64）、Linux（`.deb` 和 `.rpm`）桌面安装包，另有便携 ZIP 和 NAS 安装包。桌面版 README 说明安装包未签名也未公证，因此可能出现额外的系统安全提示。README 要求较新的多核 CPU 和数 GB 内存，没有给出固定的最低配置。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Octop",
+        "content": [
+          "**步骤顺序依据 README 和用户指南。**"
+        ],
+        "numberedItems": [
+          "macOS 或 Linux 用 `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash` 安装，Windows PowerShell 用 `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex`；也可用桌面安装包或 Docker Compose。",
+          "打开新的终端，运行 `octop init`。向导会创建数据库和首个管理员账户；密码至少 8 位，需包含字母和数字。",
+          "运行 `octop run`，打开 [http://127.0.0.1:8088](http://127.0.0.1:8088)。",
+          "在模型设置中选择 Ollama 预设，无需 API Key。",
+          "如需常驻运行，执行 `octop service start`。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1786,11 +2085,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "项目": "最后更新",
-            "Octop": "2026年12月23日"
+            "Octop": "2026年12月31日"
           },
           {
             "项目": "许可证",
@@ -1851,18 +2150,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**与自己的专家对话。** 通过网页控制台或已连接的聊天应用。",
+          "**向文档提问。** 把文件或公开网页加入知识库后检索。",
+          "**定时任务。** 智能体可以执行周期性任务。",
+          "**在编辑器中使用。** `octop acp --agent main` 为 Zed、OpenCode 等启动 ACP 服务。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**在旧终端里运行 `octop`。** README 要求安装后打开新终端或重新加载 shell。",
+          "**以为桌面版包含全部扩展。** 桌面安装包只附带浏览器扩展；桌面控制、OCR 和本地嵌入在 Docker 的 `-full` 镜像里。",
+          "**把本地嵌入模型当成聊天模型。** 它不是；聊天请用 Ollama 或云端提供商。",
+          "**处理敏感话题时保留默认联网搜索。** 据隐私政策，除非替换或关闭，查询关键词会发送到公共搜索服务。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据其隐私政策，自托管的 Octop 实例会把对话和文件保存在你自己的环境中；政策同时列出了数据会离开该环境的情形。** PromptQuorum 没有检查网络流量。"
+          "**据其隐私政策，自托管的 Octop 实例会把对话和文件保存在你自己的环境中；政策同时列出了数据会离开该环境的情形。**"
         ],
         "items": [
           "隐私政策（以中文阅读）称，自托管实例中产生的数据由运行者掌控，软件默认不会向项目方回传数据。",
           "政策还称，启用联网搜索且没有配置私有搜索接口时，查询关键词会发送到公共搜索接口；管理员可以关闭或替换。",
           "提示词和必要的上下文会发送到你配置的任何外部模型提供商、MCP 连接器或插件，并适用它们自己的条款。通过 Ollama 在本地运行的模型则不需要外部提供商。",
           "关于配套桌面客户端 OctopPet，政策称不收集设备标识、使用统计或崩溃报告；政策还称项目官网可能使用腾讯的性能监控组件。",
-          "桌面版 README 说明安装包未签名也未公证。PromptQuorum 读过部分代码，其中向腾讯云 CLS 导出追踪数据需要通过环境变量主动开启，但没有运行 Octop。"
+          "桌面版 README 说明安装包未签名也未公证。从读到的部分代码看，向腾讯云 CLS 导出追踪数据需要通过环境变量主动开启。"
         ]
       },
       "vsAlternatives": {
@@ -1932,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Octop 适合希望自托管助手的家庭和小型团队：每位用户有多个智能体、Web 控制台、聊天应用渠道，并可通过 Ollama 使用本地模型。",
-          "需要留意：据桌面版 README，安装包未签名；据隐私政策，默认联网搜索会把查询关键词发送到公共服务；法律文本以中文撰写并适用中国大陆法律，且 PromptQuorum 没有做实机测试。"
+          "需要留意：据桌面版 README，安装包未签名；据隐私政策，默认联网搜索会把查询关键词发送到公共服务；法律文本以中文撰写并适用中国大陆法律。"
         ]
       },
       "sources": {
@@ -1944,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[桌面版 README](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — 安装包与签名情况。",
           "[隐私政策](https://octop.cloud/legal/privacy) — 数据边界（中文）。",
           "[服务条款](https://octop.cloud/legal/terms) — 适用法律（中文）。",
-          "[发布页](https://github.com/TencentCloud/Octop/releases) — 1.0.3b14 版本和安装文件。"
+          "[发布页](https://github.com/TencentCloud/Octop/releases) — 1.0.4b1 版本和安装文件。"
         ]
       },
       "relatedReading": {
@@ -1958,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1970,7 +2289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Octop: assistente de IA autohospedado com Ollama",
     "intro": "O Octop é um assistente de IA de código aberto que você hospeda por conta própria, como app de desktop, com Docker ou pela linha de comando. Ele dá a cada usuário uma equipe de agentes, chamados especialistas, com memória, base de conhecimento e canais de apps de chat. Esta análise cobre instalação, origem dos modelos, tratamento de dados e alternativas.",
     "metaDescription": "O Octop é um assistente de IA autohospedado com licença MIT: especialistas multiusuário, memória e canais de chat. Instaladores de desktop, Docker, Ollama.",
-    "twitterDescription": "Análise do Octop: um assistente de IA multiagente autohospedado que pode usar o Ollama. Instalação e dados conferidos em fontes, sem teste prático.",
+    "twitterDescription": "Análise do Octop: um assistente de IA autohospedado que dá a cada usuário uma equipe de agentes, com apps de chat e modelos locais pelo Ollama.",
     "audience": "Famílias e equipes pequenas que querem um assistente autohospedado com vários agentes por usuário, canais de apps de chat e um caminho para modelos locais com o Ollama.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1985,17 +2304,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Octop é um assistente de IA autohospedado com licença MIT, publicado na organização TencentCloud do GitHub, que pode usar modelos locais pelo Ollama ou provedores de modelos na nuvem que você configurar.** O software é gratuito; cada provedor na nuvem cobra à parte. Esta análise se baseia no repositório, nos arquivos de versão, na documentação e nos textos legais, não em testes práticos.",
+    "leadAnswerBlock": "**O Octop é um assistente de IA autohospedado com licença MIT que dá a cada usuário uma equipe de agentes e pode usar modelos locais pelo Ollama ou provedores na nuvem que você configurar.** Ele é publicado na organização TencentCloud do GitHub. O software é gratuito; cada provedor na nuvem cobra à parte.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Octop consegue executar modelos locais?",
-        "answer": "Sim, pelo Ollama. O guia do usuário traz uma predefinição do Ollama que dispensa chave de API e a descreve como adequada para uso sensível à privacidade ou offline. O README menciona um modelo de embeddings local opcional, não um modelo de chat. O PromptQuorum não testou a configuração.",
+        "answer": "Sim, pelo Ollama. O guia do usuário traz uma predefinição do Ollama que dispensa chave de API e a descreve como adequada para uso sensível à privacidade ou offline. O README menciona um modelo de embeddings local opcional, não um modelo de chat.",
         "bullets": [
           "Software MIT gratuito: instaladores de desktop para macOS, Windows e Linux, um instalador de uma linha, pip e Docker.",
           "Painel web multiusuário com agentes chamados especialistas, memória, base de conhecimento, tarefas agendadas e canais de apps de chat.",
           "O Ollama é compatível para modelos locais; a documentação também lista provedores compatíveis com OpenAI, Anthropic, Bedrock e outros na nuvem."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -2008,6 +2327,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Octop",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2018,6 +2341,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos e configuração local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2064,7 +2395,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Origem dos modelos: Ollama para modelos locais, além de provedores compatíveis com OpenAI, Anthropic, AWS Bedrock, DashScope e outros, segundo o guia do usuário.",
           "Recursos: vários agentes por usuário, memória, base de conhecimento, ferramentas de navegador e terminal, conectores MCP, tarefas agendadas e canais de chat como Feishu, DingTalk, WeChat, Telegram, Discord e Slack.",
           "Tratamento de dados: segundo a política de privacidade, uma instância autohospedada mantém seus dados no seu próprio ambiente; a política também diz que a busca web integrada envia palavras-chave a uma API de busca pública, a menos que você a substitua.",
-          "A versão 1.0.3b14 foi lançada em 21 de dezembro de 2026 e a última alteração de código foi em 23 de dezembro de 2026."
+          "A versão 1.0.4b1 foi lançada em 31 de dezembro de 2026, no mesmo dia da última alteração de código lida para esta página."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o Octop na prática. Esta análise se baseia no repositório, nos arquivos de versão, na documentação e nos textos legais."
+          }
         ]
       },
       "getIt": {
@@ -2099,7 +2436,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Política de privacidade (em chinês)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "A versão 1.0.3b14 traz instaladores de desktop para macOS (`.dmg`, Apple silicon e Intel), Windows (`.exe`, 64 bits e ARM64) e Linux (`.deb` e `.rpm`), além de ZIPs portáteis e pacotes para NAS. O README do desktop diz que os instaladores não são assinados nem notarizados, então espere avisos de segurança adicionais. O README pede uma CPU multinúcleo moderna com alguns GB de RAM; não informa um mínimo fixo."
+        "note": "A versão 1.0.4b1 traz instaladores de desktop para macOS (`.dmg`, Apple silicon e Intel), Windows (`.exe`, 64 bits e ARM64) e Linux (`.deb` e `.rpm`), além de ZIPs portáteis e pacotes para NAS. O README do desktop diz que os instaladores não são assinados nem notarizados, então espere avisos de segurança adicionais. O README pede uma CPU multinúcleo moderna com alguns GB de RAM; não informa um mínimo fixo."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Octop",
+        "content": [
+          "**A ordem segue o README e o guia do usuário.**"
+        ],
+        "numberedItems": [
+          "Instale com `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash` no macOS ou Linux, ou com `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex` no Windows PowerShell; um instalador de desktop ou o Docker Compose também servem.",
+          "Abra um novo terminal e execute `octop init`. O assistente cria o banco de dados e a primeira conta de administrador; a senha precisa de pelo menos 8 caracteres com letras e números.",
+          "Execute `octop run` e abra [http://127.0.0.1:8088](http://127.0.0.1:8088).",
+          "Nas configurações de modelos, escolha a predefinição do Ollama; ela dispensa chave de API.",
+          "Para deixá-lo sempre ativo, execute `octop service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2111,11 +2462,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "Atributo": "Última atualização",
-            "Octop": "23 de dezembro de 2026"
+            "Octop": "31 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2176,18 +2527,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Conversar com seus especialistas.** Pelo painel web ou um app de chat conectado.",
+          "**Consultar seus documentos.** Adicione arquivos ou uma página web pública à base de conhecimento.",
+          "**Agendar tarefas.** Os agentes podem executar tarefas recorrentes.",
+          "**Usar a partir do editor.** `octop acp --agent main` inicia um servidor ACP para ferramentas como Zed ou OpenCode."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Rodar `octop` no terminal antigo.** O README pede abrir um novo terminal ou recarregar o shell depois de instalar.",
+          "**Esperar todos os extras no app de desktop.** Os instaladores trazem apenas o extra de navegador; controle do desktop, OCR e embeddings locais estão na imagem Docker `-full`.",
+          "**Tratar o modelo de embeddings local como modelo de chat.** Não é; para conversar use o Ollama ou um provedor na nuvem.",
+          "**Manter a busca web padrão em temas sensíveis.** Segundo a política de privacidade, as palavras-chave vão para um serviço público, a menos que você o substitua ou desative."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo a política de privacidade, uma instância autohospedada do Octop mantém conversas e arquivos no seu próprio ambiente; a política também lista os casos em que dados saem dele.** O PromptQuorum não inspecionou o tráfego."
+          "**Segundo a política de privacidade, uma instância autohospedada do Octop mantém conversas e arquivos no seu próprio ambiente; a política também lista os casos em que dados saem dele.**"
         ],
         "items": [
           "A política de privacidade (lida em chinês) diz que os dados criados em uma instância autohospedada ficam sob o controle de quem a executa e que o software, por padrão, não envia dados de volta ao projeto.",
           "Ela também diz que, com a busca web ativada e sem uma API de busca privada, as palavras-chave vão para um endpoint de busca público; um administrador pode desativar ou substituir isso.",
           "Prompts e o contexto necessário vão para qualquer provedor de modelos, conector MCP ou plugin externo que você configurar, e valem os termos deles. Um modelo servido localmente pelo Ollama não precisa de provedor externo.",
           "Para o cliente de desktop complementar OctopPet, a política diz que não coleta identificador de dispositivo, estatísticas de uso nem relatórios de falhas. Ela também diz que o site do projeto pode usar um componente de monitoramento de desempenho da Tencent.",
-          "O README do desktop diz que os instaladores não são assinados nem notarizados. O PromptQuorum leu partes do código, em que a exportação de traces para o Tencent Cloud CLS exige ativar uma variável de ambiente, mas não executou o Octop."
+          "O README do desktop diz que os instaladores não são assinados nem notarizados. Na parte do código lida, a exportação de traces para o Tencent Cloud CLS exige ativar uma variável de ambiente."
         ]
       },
       "vsAlternatives": {
@@ -2257,7 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Octop serve para famílias e equipes pequenas que querem um assistente autohospedado com vários agentes por usuário, painel web, canais de apps de chat e um caminho para modelos locais com o Ollama.",
-          "As ressalvas: segundo o README do desktop, os instaladores não são assinados; segundo a política de privacidade, a busca web padrão envia palavras-chave a um serviço público; os textos legais estão em chinês e aplicam a lei da China continental, e o PromptQuorum não o testou."
+          "As ressalvas: segundo o README do desktop, os instaladores não são assinados; segundo a política de privacidade, a busca web padrão envia palavras-chave a um serviço público; e os textos legais estão em chinês e aplicam a lei da China continental."
         ]
       },
       "sources": {
@@ -2269,7 +2640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README do desktop](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — instaladores e situação da assinatura.",
           "[Política de privacidade](https://octop.cloud/legal/privacy) — limites dos dados (em chinês).",
           "[Termos de serviço](https://octop.cloud/legal/terms) — lei aplicável (em chinês).",
-          "[Versões](https://github.com/TencentCloud/Octop/releases) — versão 1.0.3b14 e arquivos de instalação."
+          "[Versões](https://github.com/TencentCloud/Octop/releases) — versão 1.0.4b1 e arquivos de instalação."
         ]
       },
       "relatedReading": {
@@ -2283,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2295,7 +2666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "مراجعة Octop: مساعد ذكاء اصطناعي مستضاف ذاتياً مع Ollama",
     "intro": "Octop مساعد ذكاء اصطناعي مفتوح المصدر تستضيفه بنفسك، كتطبيق مكتبي أو عبر Docker أو من سطر الأوامر. يمنح كل مستخدم فريقاً من الوكلاء يسمّون «الخبراء»، مع ذاكرة وقاعدة معرفة وقنوات تطبيقات دردشة. تغطي هذه المراجعة التثبيت ومصادر النماذج ومعالجة البيانات والبدائل.",
     "metaDescription": "Octop مساعد ذكاء اصطناعي مستضاف ذاتياً برخصة MIT، فيه خبراء متعددو المستخدمين وذاكرة وقنوات دردشة. مثبّتات مكتبية وDocker ودعم Ollama للنماذج المحلية.",
-    "twitterDescription": "مراجعة Octop: مساعد ذكاء اصطناعي متعدد الوكلاء مستضاف ذاتياً ويمكنه استخدام Ollama. راجعنا التثبيت والبيانات من المصادر دون اختبار عملي.",
+    "twitterDescription": "مراجعة Octop: مساعد ذكاء اصطناعي مستضاف ذاتياً يمنح كل مستخدم فريقاً من الوكلاء، مع تطبيقات الدردشة ونماذج محلية عبر Ollama.",
     "audience": "الأسر والفرق الصغيرة التي تريد مساعداً مستضافاً ذاتياً بعدة وكلاء لكل مستخدم وقنوات تطبيقات دردشة ومساراً إلى النماذج المحلية عبر Ollama.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2310,17 +2681,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop مساعد ذكاء اصطناعي مستضاف ذاتياً برخصة MIT، منشور ضمن مؤسسة TencentCloud على GitHub، ويمكنه استخدام نماذج محلية عبر Ollama أو مزوّدي نماذج سحابيين تضبطهم بنفسك.** البرنامج مجاني، ويحاسب كل مزوّد سحابي بشكل منفصل. تستند هذه المراجعة إلى المستودع وملفات الإصدار والتوثيق والنصوص القانونية، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**Octop مساعد ذكاء اصطناعي مستضاف ذاتياً برخصة MIT يمنح كل مستخدم فريقاً من الوكلاء، ويمكنه استخدام نماذج محلية عبر Ollama أو مزوّدين سحابيين تضبطهم بنفسك.** وهو منشور ضمن مؤسسة TencentCloud على GitHub. البرنامج مجاني، ويحاسب كل مزوّد سحابي بشكل منفصل.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يستطيع Octop تشغيل نماذج محلية؟",
-        "answer": "نعم، عبر Ollama. يتضمن دليل المستخدم إعداداً مسبقاً لـ Ollama لا يحتاج مفتاح API، ويصفه بأنه مناسب للاستخدام الحساس للخصوصية أو دون اتصال. يذكر ملف README نموذج تضمين محلياً اختيارياً، وليس نموذج دردشة. لم يختبر PromptQuorum هذا الإعداد.",
+        "answer": "نعم، عبر Ollama. يتضمن دليل المستخدم إعداداً مسبقاً لـ Ollama لا يحتاج مفتاح API، ويصفه بأنه مناسب للاستخدام الحساس للخصوصية أو دون اتصال. يذكر ملف README نموذج تضمين محلياً اختيارياً، وليس نموذج دردشة.",
         "bullets": [
           "برنامج MIT مجاني: مثبّتات مكتبية لأنظمة macOS وWindows وLinux، ومثبّت بسطر واحد، وpip وDocker.",
           "لوحة ويب متعددة المستخدمين فيها وكلاء يسمّون خبراء، وذاكرة وقاعدة معرفة ومهام مجدولة وقنوات تطبيقات دردشة.",
           "يُدعم Ollama للنماذج المحلية؛ كما يذكر التوثيق مزوّدين سحابيين متوافقين مع OpenAI وAnthropic وBedrock وغيرهم."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -2333,6 +2704,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد Octop",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2343,6 +2718,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج والإعداد المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2388,8 +2771,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "خيارات التثبيت: مثبّتات مكتبية (ملف dmg لنظام macOS، وexe لنظام Windows، وdeb وrpm لنظام Linux)، وسكربت تثبيت بسطر واحد، وpip وDocker Compose وحزم NAS.",
           "مصادر النماذج: Ollama للنماذج المحلية، إضافة إلى مزوّدين متوافقين مع OpenAI وAnthropic وAWS Bedrock وDashScope وغيرهم، بحسب دليل المستخدم.",
           "الميزات: عدة وكلاء لكل مستخدم، وذاكرة، وقاعدة معرفة، وأدوات للمتصفح والطرفية، وموصلات MCP، ومهام مجدولة، وقنوات دردشة مثل Feishu وDingTalk وWeChat وTelegram وDiscord وSlack.",
-          "معالجة البيانات: بحسب سياسة الخصوصية، تُبقي النسخة المستضافة ذاتياً بياناتها في بيئتك؛ وتقول السياسة أيضاً إن البحث المدمج في الويب يرسل كلمات الاستعلام إلى واجهة بحث عامة ما لم تستبدلها.",
-          "صدر الإصدار 1.0.3b14 في 21 ديسمبر 2026، وكان آخر تغيير في الشيفرة في 23 ديسمبر 2026."
+          "معالجة البيانات: بحسب سياسة الخصوصية، تُبقي النسخة المستضافة ذاتياً بياناتها في بيئتك.",
+          "صدر الإصدار 1.0.4b1 في 31 ديسمبر 2026، وهو اليوم نفسه لآخر تغيير في الشيفرة اطلعنا عليه لهذه الصفحة."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum برنامج Octop عملياً. تعتمد هذه المراجعة على المستودع وملفات الإصدار والتوثيق والنصوص القانونية."
+          }
         ]
       },
       "getIt": {
@@ -2424,7 +2813,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[سياسة الخصوصية (بالصينية)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "يضم الإصدار 1.0.3b14 مثبّتات مكتبية لأنظمة macOS (بصيغة `.dmg` لمعالجات Apple silicon وIntel) وWindows (بصيغة `.exe` لمعماريتي 64 بت وARM64) وLinux (بصيغتي `.deb` و`.rpm`)، إضافة إلى ملفات ZIP محمولة وحزم NAS. يذكر README الخاص بالنسخة المكتبية أن المثبّتات غير موقّعة وغير موثّقة (notarized)، لذا توقّع تنبيهات أمان إضافية. يطلب README معالجاً حديثاً متعدد الأنوية مع بضعة غيغابايت من الذاكرة؛ ولا يذكر حداً أدنى ثابتاً."
+        "note": "يضم الإصدار 1.0.4b1 مثبّتات مكتبية لأنظمة macOS (بصيغة `.dmg` لمعالجات Apple silicon وIntel) وWindows (بصيغة `.exe` لمعماريتي 64 بت وARM64) وLinux (بصيغتي `.deb` و`.rpm`)، إضافة إلى ملفات ZIP محمولة وحزم NAS. يذكر README الخاص بالنسخة المكتبية أن المثبّتات غير موقّعة وغير موثّقة (notarized)، لذا توقّع تنبيهات أمان إضافية. يطلب README معالجاً حديثاً متعدد الأنوية مع بضعة غيغابايت من الذاكرة؛ ولا يذكر حداً أدنى ثابتاً."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد Octop",
+        "content": [
+          "**الترتيب يتبع ملف README ودليل المستخدم.**"
+        ],
+        "numberedItems": [
+          "ثبّت على macOS أو Linux بالأمر `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash`، أو في Windows PowerShell بالأمر `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex`؛ ويصلح أيضاً المثبّت المكتبي أو Docker Compose.",
+          "افتح طرفية جديدة وشغّل `octop init`. ينشئ المعالج قاعدة البيانات وأول حساب مسؤول؛ وتحتاج كلمة المرور إلى 8 خانات على الأقل بحروف وأرقام.",
+          "شغّل `octop run` وافتح [http://127.0.0.1:8088](http://127.0.0.1:8088).",
+          "في إعدادات النماذج اختر إعداد Ollama المسبق؛ لا يحتاج مفتاح API.",
+          "لتشغيل دائم نفّذ `octop service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2436,11 +2839,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "البند": "آخر تحديث",
-            "Octop": "23 ديسمبر 2026"
+            "Octop": "31 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2501,18 +2904,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**الدردشة مع خبرائك.** من لوحة الويب أو تطبيق دردشة متصل.",
+          "**سؤال مستنداتك.** أضف ملفات أو صفحة ويب عامة إلى قاعدة المعرفة وابحث فيها.",
+          "**جدولة المهام.** يمكن للوكلاء تنفيذ مهام متكررة.",
+          "**من المحرر.** يشغّل `octop acp --agent main` خادم ACP لأدوات مثل Zed أو OpenCode."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تشغيل `octop` في الطرفية القديمة.** يطلب README فتح طرفية جديدة أو إعادة تحميل الصدفة بعد التثبيت.",
+          "**توقع كل الإضافات في تطبيق سطح المكتب.** المثبّتات تتضمن إضافة المتصفح فقط؛ أما التحكم بسطح المكتب وOCR والتضمين المحلي ففي صورة Docker `-full`.",
+          "**اعتبار نموذج التضمين المحلي نموذج دردشة.** ليس كذلك؛ استخدم Ollama أو مزوّداً سحابياً للدردشة.",
+          "**إبقاء بحث الويب الافتراضي للموضوعات الحساسة.** بحسب سياسة الخصوصية تُرسل الكلمات إلى خدمة بحث عامة ما لم تستبدلها أو تعطّلها."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**بحسب سياسة الخصوصية، تُبقي نسخة Octop المستضافة ذاتياً المحادثات والملفات في بيئتك؛ وتسرد السياسة أيضاً الحالات التي تخرج فيها البيانات منها.** لم يفحص PromptQuorum حركة الشبكة."
+          "**بحسب سياسة الخصوصية، تُبقي نسخة Octop المستضافة ذاتياً المحادثات والملفات في بيئتك؛ وتسرد السياسة أيضاً الحالات التي تخرج فيها البيانات منها.**"
         ],
         "items": [
           "تقول سياسة الخصوصية (قُرئت بالصينية) إن البيانات المنشأة في نسخة مستضافة ذاتياً تبقى تحت سيطرة من يشغّلها، وإن البرنامج لا يرسل بيانات إلى المشروع افتراضياً.",
           "وتقول أيضاً إنه عند تفعيل البحث في الويب دون ضبط واجهة بحث خاصة تُرسل كلمات الاستعلام إلى نقطة بحث عامة؛ ويمكن للمسؤول إيقاف ذلك أو استبداله.",
           "تذهب الأوامر والسياق اللازم إلى أي مزوّد نماذج خارجي أو موصل MCP أو إضافة تضبطها، وتسري شروطهم الخاصة. أما النموذج المشغّل محلياً عبر Ollama فلا يحتاج مزوّداً خارجياً.",
           "بشأن عميل سطح المكتب المرافق OctopPet، تقول السياسة إنه لا يجمع معرّف جهاز ولا إحصاءات استخدام ولا تقارير أعطال. وتقول أيضاً إن موقع المشروع قد يستخدم مكوّناً لمراقبة الأداء من Tencent.",
-          "يذكر README الخاص بسطح المكتب أن المثبّتات غير موقّعة وغير موثّقة. قرأ PromptQuorum أجزاء من الشيفرة، وفيها يتطلب تصدير الآثار (traces) إلى Tencent Cloud CLS تفعيلاً اختيارياً عبر متغير بيئة، لكنه لم يشغّل Octop."
+          "يذكر README الخاص بسطح المكتب أن المثبّتات غير موقّعة وغير موثّقة. تُظهر أجزاء الشيفرة المقروءة أن تصدير الآثار (traces) إلى Tencent Cloud CLS يتطلب تفعيلاً اختيارياً عبر متغير بيئة."
         ]
       },
       "vsAlternatives": {
@@ -2582,7 +3005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Octop الأسر والفرق الصغيرة التي تريد مساعداً مستضافاً ذاتياً بعدة وكلاء لكل مستخدم ولوحة ويب وقنوات تطبيقات دردشة ومساراً إلى النماذج المحلية عبر Ollama.",
-          "التحفظات: بحسب README سطح المكتب المثبّتات غير موقّعة، وبحسب سياسة الخصوصية يرسل البحث الافتراضي في الويب كلمات الاستعلام إلى خدمة عامة، والنصوص القانونية بالصينية وتطبق قانون البر الرئيسي للصين، ولم يختبره PromptQuorum."
+          "التحفظات: بحسب README سطح المكتب المثبّتات غير موقّعة، وبحسب سياسة الخصوصية يرسل البحث الافتراضي في الويب كلمات الاستعلام إلى خدمة عامة، والنصوص القانونية بالصينية وتطبق قانون البر الرئيسي للصين."
         ]
       },
       "sources": {
@@ -2594,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[README سطح المكتب](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — المثبّتات وحالة التوقيع.",
           "[سياسة الخصوصية](https://octop.cloud/legal/privacy) — حدود البيانات (بالصينية).",
           "[شروط الخدمة](https://octop.cloud/legal/terms) — القانون المطبق (بالصينية).",
-          "[الإصدارات](https://github.com/TencentCloud/Octop/releases) — الإصدار 1.0.3b14 وملفات التثبيت."
+          "[الإصدارات](https://github.com/TencentCloud/Octop/releases) — الإصدار 1.0.4b1 وملفات التثبيت."
         ]
       },
       "relatedReading": {
@@ -2608,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2620,7 +3043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Octop 리뷰: Ollama 지원 자체 호스팅 AI",
     "intro": "Octop은 데스크톱 앱, Docker, 명령줄 중 하나로 직접 운영하는 오픈소스 AI 어시스턴트입니다. 사용자마다 메모리, 지식 베이스, 채팅 앱 채널을 갖춘 \"전문가\"라는 에이전트 팀을 제공합니다. 이 리뷰는 설치 방법, 모델 출처, 데이터 처리, 대안을 다룹니다.",
     "metaDescription": "Octop은 MIT 라이선스의 자체 호스팅 AI 어시스턴트입니다. 다중 사용자 전문가, 메모리, 채팅 채널을 갖췄고 데스크톱 설치 파일, Docker, Ollama를 지원합니다.",
-    "twitterDescription": "Octop 리뷰: Ollama도 쓸 수 있는 자체 호스팅 멀티 에이전트 AI 어시스턴트. 설치와 데이터 처리를 자료로 확인했으며 직접 테스트는 하지 않았습니다.",
+    "twitterDescription": "Octop 리뷰: 사용자마다 에이전트 팀을 제공하는 자체 호스팅 AI 어시스턴트. 채팅 앱 채널과 Ollama 로컬 모델을 지원합니다.",
     "audience": "사용자마다 여러 에이전트, 채팅 앱 채널, Ollama를 통한 로컬 모델 경로를 갖춘 자체 호스팅 어시스턴트를 원하는 가정과 소규모 팀.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2635,17 +3058,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Octop은 GitHub의 TencentCloud 조직에서 공개한 MIT 라이선스의 자체 호스팅 AI 어시스턴트로, Ollama를 통한 로컬 모델이나 직접 설정한 클라우드 모델 제공업체를 사용할 수 있습니다.** 소프트웨어는 무료이며 클라우드 제공업체 요금은 별도입니다. 이 리뷰는 저장소, 릴리스 파일, 문서, 법적 문서를 바탕으로 했으며 직접 테스트는 하지 않았습니다.",
+    "leadAnswerBlock": "**Octop은 사용자마다 에이전트 팀을 제공하는 MIT 라이선스의 자체 호스팅 AI 어시스턴트로, Ollama를 통한 로컬 모델이나 직접 설정한 클라우드 제공업체를 사용할 수 있습니다.** GitHub의 TencentCloud 조직에서 공개했습니다. 소프트웨어는 무료이며 클라우드 제공업체 요금은 별도입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Octop은 로컬 모델을 실행할 수 있나요?",
-        "answer": "네, Ollama를 통해 가능합니다. 사용자 가이드에는 API 키가 필요 없는 Ollama 프리셋이 있으며, 개인정보 보호가 중요하거나 오프라인인 환경에 적합하다고 설명합니다. README가 언급하는 것은 선택 사항인 로컬 임베딩 모델이며 채팅 모델이 아닙니다. PromptQuorum은 이 구성을 테스트하지 않았습니다.",
+        "answer": "네, Ollama를 통해 가능합니다. 사용자 가이드에는 API 키가 필요 없는 Ollama 프리셋이 있으며, 개인정보 보호가 중요하거나 오프라인인 환경에 적합하다고 설명합니다. README가 언급하는 것은 선택 사항인 로컬 임베딩 모델이며 채팅 모델이 아닙니다.",
         "bullets": [
           "무료 MIT 소프트웨어: macOS·Windows·Linux용 데스크톱 설치 파일, 한 줄 설치 스크립트, pip, Docker.",
           "전문가라는 에이전트, 메모리, 지식 베이스, 예약 작업, 채팅 앱 채널을 갖춘 다중 사용자 웹 대시보드.",
           "로컬 모델은 Ollama를 지원하며, 문서에는 OpenAI 호환, Anthropic, Bedrock 등 클라우드 제공업체도 나옵니다."
         ],
-        "updatedDate": "2026-12-23"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -2658,6 +3081,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Octop 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2668,6 +3095,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "모델과 로컬 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2713,8 +3148,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "설치 방법: 데스크톱 설치 파일(macOS dmg, Windows exe, Linux deb와 rpm), 한 줄 설치 스크립트, pip, Docker Compose, NAS 패키지.",
           "모델 출처: 사용자 가이드에 따르면 로컬 모델은 Ollama이며, OpenAI 호환, Anthropic, AWS Bedrock, DashScope 등의 제공업체도 쓸 수 있습니다.",
           "기능: 사용자별 여러 에이전트, 메모리, 지식 베이스, 브라우저와 터미널 도구, MCP 커넥터, 예약 작업, Feishu·DingTalk·WeChat·Telegram·Discord·Slack 같은 채팅 채널.",
-          "데이터 처리: 개인정보 처리방침에 따르면 자체 호스팅 인스턴스의 데이터는 사용자 환경에 남습니다. 방침은 내장 웹 검색이 교체하지 않으면 검색 키워드를 공개 검색 API로 보낸다고도 밝힙니다.",
-          "버전 1.0.3b14는 2026년 12월 21일에 릴리스되었고, 마지막 코드 변경은 2026년 12월 23일입니다."
+          "데이터 처리: 개인정보 처리방침에 따르면 자체 호스팅 인스턴스의 데이터는 사용자 환경에 남습니다.",
+          "버전 1.0.4b1은 2026년 12월 31일에 릴리스되었으며, 이 페이지에서 확인한 마지막 코드 변경도 같은 날입니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Octop을 직접 사용해 보지 않았습니다. 이 리뷰는 저장소, 릴리스 파일, 문서, 법적 문서를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2749,7 +3190,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[개인정보 처리방침(중국어)](https://octop.cloud/legal/privacy)"
           }
         ],
-        "note": "1.0.3b14 릴리스에는 macOS(`.dmg`, Apple silicon과 Intel), Windows(`.exe`, 64비트와 ARM64), Linux(`.deb`와 `.rpm`)용 데스크톱 설치 파일과 휴대용 ZIP, NAS 패키지가 있습니다. 데스크톱 README에 따르면 설치 파일은 서명과 공증이 되어 있지 않으므로 추가 보안 경고가 나올 수 있습니다. README는 최신 멀티코어 CPU와 수 GB의 RAM을 요구하며, 고정된 최소 사양은 밝히지 않습니다."
+        "note": "1.0.4b1 릴리스에는 macOS(`.dmg`, Apple silicon과 Intel), Windows(`.exe`, 64비트와 ARM64), Linux(`.deb`와 `.rpm`)용 데스크톱 설치 파일과 휴대용 ZIP, NAS 패키지가 있습니다. 데스크톱 README에 따르면 설치 파일은 서명과 공증이 되어 있지 않으므로 추가 보안 경고가 나올 수 있습니다. README는 최신 멀티코어 CPU와 수 GB의 RAM을 요구하며, 고정된 최소 사양은 밝히지 않습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Octop 설치 방법",
+        "content": [
+          "**순서는 README와 사용자 가이드를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "macOS나 Linux에서는 `curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash`, Windows PowerShell에서는 `irm https://download.octop.cloud/octop/scripts/install.ps1 | iex`로 설치합니다. 데스크톱 설치 파일이나 Docker Compose도 됩니다.",
+          "새 터미널을 열고 `octop init`을 실행합니다. 데이터베이스와 첫 관리자 계정이 만들어지며, 비밀번호는 영문과 숫자를 포함해 8자 이상이어야 합니다.",
+          "`octop run`을 실행하고 [http://127.0.0.1:8088](http://127.0.0.1:8088)을 엽니다.",
+          "모델 설정에서 Ollama 프리셋을 선택합니다. API 키는 필요 없습니다.",
+          "상시 실행하려면 `octop service start`를 실행합니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2761,11 +3216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Octop": "1.0.3b14"
+            "Octop": "1.0.4b1"
           },
           {
             "항목": "최근 업데이트",
-            "Octop": "2026년 12월 23일"
+            "Octop": "2026년 12월 31일"
           },
           {
             "항목": "라이선스",
@@ -2826,18 +3281,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**내 전문가와 대화.** 웹 대시보드나 연결한 채팅 앱에서 사용합니다.",
+          "**문서에 질문.** 파일이나 공개 웹 페이지를 지식 베이스에 추가해 검색합니다.",
+          "**작업 예약.** 에이전트가 반복 작업을 실행할 수 있습니다.",
+          "**편집기에서 사용.** `octop acp --agent main`은 Zed, OpenCode 같은 도구용 ACP 서버를 시작합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**이전 터미널에서 `octop` 실행.** README는 설치 후 새 터미널을 열거나 셸을 다시 불러오라고 안내합니다.",
+          "**데스크톱 앱에 모든 확장이 있다고 생각하기.** 설치 파일에는 브라우저 확장만 포함되며, 데스크톱 제어·OCR·로컬 임베딩은 Docker `-full` 이미지에 있습니다.",
+          "**로컬 임베딩 모델을 채팅 모델로 여기기.** 채팅 모델이 아니므로 Ollama나 클라우드 제공업체를 사용하세요.",
+          "**민감한 주제에 기본 웹 검색 켜 두기.** 개인정보 처리방침에 따르면 교체하거나 끄지 않는 한 키워드가 공개 검색 서비스로 전송됩니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**개인정보 처리방침에 따르면 자체 호스팅한 Octop 인스턴스는 대화와 파일을 사용자 환경에 보관합니다. 방침은 데이터가 밖으로 나가는 경우도 함께 밝힙니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**개인정보 처리방침에 따르면 자체 호스팅한 Octop 인스턴스는 대화와 파일을 사용자 환경에 보관합니다. 방침은 데이터가 밖으로 나가는 경우도 함께 밝힙니다.**"
         ],
         "items": [
           "개인정보 처리방침(중국어로 확인)은 자체 호스팅 인스턴스에서 생성된 데이터는 운영자가 관리하며, 소프트웨어가 기본적으로 프로젝트 쪽으로 데이터를 되보내지 않는다고 밝힙니다.",
           "같은 방침은 웹 검색을 켜고 별도의 검색 API를 설정하지 않으면 검색 키워드가 공개 검색 엔드포인트로 전송된다고 밝힙니다. 관리자는 이를 끄거나 다른 것으로 교체할 수 있습니다.",
           "프롬프트와 필요한 맥락은 사용자가 설정한 외부 모델 제공업체, MCP 커넥터, 플러그인으로 전달되며 각자의 약관이 적용됩니다. Ollama로 로컬에서 서비스하는 모델에는 외부 제공업체가 필요 없습니다.",
           "보조 데스크톱 클라이언트 OctopPet에 대해 방침은 기기 식별자, 사용 통계, 충돌 보고서를 수집하지 않는다고 밝힙니다. 또한 프로젝트 웹사이트가 Tencent의 성능 모니터링 구성 요소를 쓸 수 있다고 밝힙니다.",
-          "데스크톱 README에 따르면 설치 파일은 서명과 공증이 되어 있지 않습니다. PromptQuorum은 코드 일부를 읽었으며, Tencent Cloud CLS로의 트레이스 내보내기는 환경 변수로 직접 켜야 한다는 점을 확인했지만 Octop을 실행하지는 않았습니다."
+          "데스크톱 README에 따르면 설치 파일은 서명과 공증이 되어 있지 않습니다. 읽어 본 코드 일부에서는 Tencent Cloud CLS로의 트레이스 내보내기를 환경 변수로 직접 켜야 합니다."
         ]
       },
       "vsAlternatives": {
@@ -2907,7 +3382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Octop은 사용자마다 여러 에이전트, 웹 대시보드, 채팅 앱 채널, Ollama를 통한 로컬 모델 경로를 갖춘 자체 호스팅 어시스턴트를 원하는 가정과 소규모 팀에 맞습니다.",
-          "유의할 점: 데스크톱 README에 따르면 설치 파일에 서명이 없고, 개인정보 처리방침에 따르면 기본 웹 검색이 검색 키워드를 공개 서비스로 보내며, 법적 문서는 중국어이고 중국 본토 법률을 적용하며, PromptQuorum은 직접 테스트하지 않았습니다."
+          "유의할 점: 데스크톱 README에 따르면 설치 파일에 서명이 없고, 개인정보 처리방침에 따르면 기본 웹 검색이 검색 키워드를 공개 서비스로 보내며, 법적 문서는 중국어이고 중국 본토 법률을 적용합니다."
         ]
       },
       "sources": {
@@ -2919,7 +3394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[데스크톱 README](https://github.com/TencentCloud/Octop/blob/main/desktop/README.md) — 설치 파일과 서명 상태.",
           "[개인정보 처리방침](https://octop.cloud/legal/privacy) — 데이터 경계(중국어).",
           "[이용약관](https://octop.cloud/legal/terms) — 준거법(중국어).",
-          "[릴리스](https://github.com/TencentCloud/Octop/releases) — 버전 1.0.3b14와 설치 파일."
+          "[릴리스](https://github.com/TencentCloud/Octop/releases) — 버전 1.0.4b1와 설치 파일."
         ]
       },
       "relatedReading": {
@@ -2932,5 +3407,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -2,7 +2,7 @@
 // Slug: ocak-review
 // Companion to: koboldcpp-review, lemonade-review, candle-vllm-review, ollama-review
 // Sources (all read 2026-12-25, no hands-on testing): ocak.mechres.dev (robots.txt allows all agents),
-// github.com/Mechres/ocak (README, docs/SERVER.md, LICENSE), GitHub release v0.19.0 of 2026-12-25.
+// github.com/Mechres/ocak (README, docs/SERVER.md, LICENSE), GitHub release v0.22.1 of 2026-12-31 (re-read 2027-01-01).
 // Research notes: docs/name-search-facts/ocak.md. No founder badge.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -10,7 +10,7 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -19,16 +19,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "originalSource": "https://ocak.mechres.dev/",
     "nugget": {
-      "angle": "platform support",
-      "fact": "The Ocak site says there is no macOS or Apple Silicon version and no ARM64 binary, and the README requires a Vulkan 1.3 graphics driver.",
+      "angle": "own GPU kernels",
+      "fact": "The README says Ocak runs GGUF models on AMD, NVIDIA and Intel GPUs through its own Vulkan compute kernels, with no CUDA, ROCm or llama.cpp needed to build or run.",
       "sourceUrl": "https://github.com/Mechres/ocak",
-      "readDate": "2026-12-25"
+      "readDate": "2027-01-01"
     },
-    "title": "Ocak Has No Mac or ARM Build: Check Your GPU First",
-    "seoTitle": "Ocak Has No Mac or ARM Build: Check Your GPU First",
-    "intro": "Ocak is a free, open-source LLM inference engine and API server written in Rust. It runs GGUF models on the graphics card through its own Vulkan code and offers OpenAI- and Anthropic-style APIs. This review is based on the [official site](https://ocak.mechres.dev/), the [GitHub repository](https://github.com/Mechres/ocak) and its latest release, read on 25 December 2026; PromptQuorum has not installed or tested Ocak.",
-    "metaDescription": "Ocak review: a Rust LLM engine with its own Vulkan kernels, built for Windows and Linux x86-64 only. Install scripts, GPU needs and unverified points.",
-    "twitterDescription": "Ocak review: which systems it runs on, what the Vulkan 1.3 requirement means for your graphics card, how the install scripts work and what is unverified.",
+    "title": "Ocak Review: Rust LLM Engine for AMD, NVIDIA and Intel",
+    "seoTitle": "Ocak Review: Rust LLM Engine for AMD, NVIDIA and Intel",
+    "intro": "Ocak is a free, open-source LLM inference engine and API server written in Rust. Its gold point, according to the maker: it runs GGUF models on AMD, NVIDIA and Intel graphics cards through its own Vulkan code, without CUDA, ROCm or llama.cpp. This review is based on the [official site](https://ocak.mechres.dev/) and the [GitHub repository](https://github.com/Mechres/ocak), read on 1 January 2027.",
+    "metaDescription": "Ocak review: a free Rust LLM engine with its own Vulkan kernels that runs GGUF models on AMD, NVIDIA and Intel cards. Setup, hardware and limits.",
+    "twitterDescription": "Ocak review: own Vulkan code instead of CUDA or ROCm, setup steps, hardware needs, model support and alternatives.",
     "audience": "People with an AMD, Intel or NVIDIA graphics card on Windows or Linux who want to know what Ocak needs, what it installs and which claims are the maker’s own.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -45,17 +45,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak is an inference engine and server for Windows and Linux on x86-64, with no Mac or ARM build.** **It needs a Vulkan 1.3 graphics driver; without one it falls back to a slow CPU mode.**",
+    "leadAnswerBlock": "**According to its maker, Ocak runs GGUF models on AMD, NVIDIA and Intel cards through its own Vulkan code, with no CUDA, ROCm or llama.cpp to install.** **It runs on Windows and Linux on x86-64 and needs a Vulkan 1.3 driver, with a CPU mode as fallback.**",
     "quickAnswerTop": {
       "en": {
         "question": "Will Ocak run on my computer?",
-        "answer": "Only if it is a Windows or Linux PC with an x86-64 processor. The site says there is no macOS or Apple Silicon version and no ARM64 binary. For the graphics card, the README asks for a Vulkan 1.3 driver with 16-bit float and 8-bit integer support; older cards are rejected and can use a CPU mode.",
+        "answer": "Yes on a Windows or Linux PC with an x86-64 processor: the README says Ocak needs a Vulkan 1.3 graphics driver, or you can use its CPU backend. The site says there is no macOS or Apple Silicon version and no ARM64 binary.",
         "bullets": [
           "It is free and open source under the MIT license.",
           "The README lists installers for Linux and Windows and a build from source.",
           "The server listens on 127.0.0.1, port 8090 by default."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -76,20 +76,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Ocak",
+        "anchor": "setup"
+      },
+      {
         "label": "Platforms and Graphics Cards",
         "anchor": "platforms"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
         "label": "Install Scripts, Network and Access",
         "anchor": "security"
       },
       {
-        "label": "Who Should Use It",
-        "anchor": "who-should-use"
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
+        "label": "Who Should Use It",
+        "anchor": "who-should-use"
       },
       {
         "label": "Competitors and Alternatives",
@@ -128,15 +140,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Current release: version 0.19.0, published on 25 December 2026 on GitHub.",
-          "Platforms: Windows and Linux on x86-64 only, with Vulkan 1.3 and a CPU fallback.",
-          "Cost: free under the MIT license.",
-          "Maker: the site names no company or person as operator."
+          "Current release: version 0.22.1, published on 31 December 2026 on GitHub.",
+          "Graphics: its own Vulkan code for AMD, NVIDIA and Intel cards; no CUDA or ROCm needed.",
+          "Platforms: Windows and Linux on x86-64.",
+          "Cost: free under the MIT license."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Based on published sources only, read on 25 December 2026. PromptQuorum installed and ran nothing, so speed, stability and graphics card support are not assessed; the speeds quoted are the maker’s own."
+            "text": "PromptQuorum has not hands-on tested Ocak. This review rests on the project’s published sources, read on 1 January 2027; speed figures are the maker’s own."
           }
         ]
       },
@@ -145,13 +157,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install Ocak",
         "content": "**Check your system and read the install script before you run it.**",
         "items": [
-          "System: Windows or Linux with an x86-64 processor only; the [site](https://ocak.mechres.dev/) says there is no macOS or Apple Silicon version and no ARM64 binary.",
-          "Graphics driver: the [README](https://github.com/Mechres/ocak) needs Vulkan 1.3 with 16-bit float, 8-bit integer and 8-bit storage support; older cards such as the GTX 750 Ti are rejected, and `--backend cpu` is the slow fallback.",
+          "System: Windows or Linux with an x86-64 processor; the [site](https://ocak.mechres.dev/) says there is no macOS or Apple Silicon version and no ARM64 binary.",
+          "Graphics driver: the [README](https://github.com/Mechres/ocak) asks for Vulkan 1.3 with 8-bit integer and 8-bit storage support; `--backend cpu` is the slower fallback. Older cards without 16-bit float, such as the GTX 750 Ti, also work, except with Qwen4.",
           "Install command: the one-line installers pipe a script from GitHub into your shell; open `install.sh` or `install.ps1` in the repository first.",
-          "Release notes: the [v0.19.0 release](https://github.com/Mechres/ocak/releases/tag/v0.19.0) says Windows, NVIDIA and Intel were not tested by the maker for that release.",
-          "What this page adds: the platform limits, the install-script caveat and four alternatives in one place."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested Ocak."
+          "Maker: the site names no company or person as operator and we found no privacy policy or imprint."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -159,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Ocak is an LLM inference engine and API server, not a chat app on its own: it loads the model and your other tools do the talking.** According to the [README](https://github.com/Mechres/ocak), it is written from scratch in Rust and runs GGUF models on the graphics card through its own Vulkan compute code, with an optional HIP backend on Linux and an x86-64 CPU fallback. The source is on GitHub under the MIT license.",
           "The server offers OpenAI-style chat, completions, embeddings and audio endpoints and Anthropic-style messages, and a built-in web page at `/ui` with chat, a model menu and a Hugging Face download page. The command `ocak connect` writes settings for Claude Code, OpenCode and Pi; the README says Codex is not supported.",
-          "Models outside its 43 listed architectures can be served through a managed `llama-server` bridge, according to the README, which needs a llama.cpp build on your machine."
+          "Models outside its 50 listed architectures can be served through a managed `llama-server` bridge, according to the README, which needs a llama.cpp build on your machine."
         ]
       },
       "getIt": {
@@ -206,18 +216,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "Free"
           }
         ],
-        "note": "Commands and paths per the README, read on 25 December 2026. The site page we read showed version 0.17.0 while GitHub Releases lists 0.19.0 of 25 December 2026."
+        "note": "Commands and paths per the README, read on 1 January 2027. The latest release is 0.22.1 of 31 December 2026."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Ocak",
+        "content": [
+          "**The order follows the README.**"
+        ],
+        "numberedItems": [
+          "Install with the one-line script or unpack the archive from GitHub Releases.",
+          "Run `ocak hw` to see what Ocak detects on your machine.",
+          "Run `ocak chat`, or start `ocakd` and open `http://127.0.0.1:8090`; both offer two or three models that suit your card, RAM and free disk space.",
+          "Check a model before downloading with `ocak assess owner/repo:Q4_K_M`, then fetch it with `ocak pull owner/repo`.",
+          "Point an OpenAI-compatible client at `http://127.0.0.1:8090/v1`, or run `ocak connect claude` for Claude Code."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "Platforms and Graphics Cards",
         "content": [
           "**Ocak targets Vulkan on Windows and Linux, and the README names the cards it was verified on.** The maker develops on an AMD Radeon RX 6700 XT with 12 GB; the README also lists other AMD cards, Intel Iris Xe and NVIDIA cards, and says the Windows checks used an RTX 3080 Ti and an RX 7600 XT.",
-          "The HIP backend for AMD works on Linux only, and on Windows the README says Vulkan is slower for large mixture-of-experts models. Reading GPU temperature and power from the driver is Linux-only too."
+          "The HIP backend for AMD is developed on Linux; the README calls it experimental on Windows. Live load, temperature and power readings work for NVIDIA cards on Windows, not yet for AMD and Intel cards there."
         ],
         "items": [
-          "The README’s speed tables and its comparison with llama.cpp come from the maker’s own test machine; PromptQuorum did not repeat them.",
-          "Open GitHub issues at the time of reading include a device-lost error on an RDNA4 card and an out-of-memory report on Vulkan."
+          "The README’s speed tables and its comparison with llama.cpp come from the maker’s own test machine.",
+          "Open issues are reports from users: a device-lost error on an RDNA4 card and an out-of-memory error on a 16 GB card at very long context."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Feature",
+          "What the README says"
+        ],
+        "rows": [
+          {
+            "Feature": "Format",
+            "What the README says": "GGUF files, such as from Hugging Face"
+          },
+          {
+            "Feature": "Architectures",
+            "What the README says": "50 run natively"
+          },
+          {
+            "Feature": "Families",
+            "What the README says": "Qwen, Gemma, Llama, gpt-oss, Mistral and more"
+          },
+          {
+            "Feature": "Other models",
+            "What the README says": "Through a managed llama-server bridge"
+          },
+          {
+            "Feature": "Inputs",
+            "What the README says": "Text; image and audio on some models"
+          }
+        ],
+        "note": "Source: [README](https://github.com/Mechres/ocak), read on 1 January 2027. The bridge needs a llama.cpp build on your machine."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Coding agent on your own card.** `ocak connect claude` writes the Claude Code settings; `opencode` and `pi` work the same way.",
+          "**One question without a server.** `ocak run --model <file.gguf> --prompt \"...\"` prints the answer.",
+          "**Large mixture-of-experts models.** According to the v0.22.1 notes, gpt-oss-120b runs on a 12 GB card with 32 GB of RAM and an NVMe SSD, at a few tokens per second."
         ]
       },
       "security": {
@@ -232,6 +296,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "`ocak connect` keeps a `.ocak-backup` copy of the settings file before its first change, according to the README."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Building with an old shader compiler.** The README says the packaged ones on Ubuntu 22.04 and 24.04 are too old; use `glslc` from the Vulkan SDK.",
+          "**Expecting Codex to work.** `ocak connect` does not support it.",
+          "**Opening the server to the network without a key.** Binding a non-loopback address needs `--api-key`.",
+          "**Using HIP on Windows.** The README calls it experimental and recommends Vulkan."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "Who Should Use It",
@@ -239,16 +313,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Windows or Linux users with an AMD, Intel or NVIDIA card** who want a GPU engine without installing CUDA or ROCm.",
           "**Developers who point Claude Code, OpenCode or an OpenAI client at a local model** and want one server for it.",
           "**Tinkerers who read Rust and shader code** and like to compare engines on their own card."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Speed claims.** The README shows decode speeds and a comparison with llama.cpp on the maker’s RX 6700 XT; PromptQuorum measured nothing.",
-          "**Windows, NVIDIA and Intel.** The v0.19.0 release notes say these were not tested by the maker for that release.",
-          "**Which version is current.** The site page we read showed 0.17.0, while GitHub lists 0.19.0 of 25 December 2026; releases are frequent.",
-          "**Company details.** The site names no company, and we found no imprint or privacy page, so we show no company location."
         ]
       },
       "vsAlternatives": {
@@ -282,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Command-line runtime with a model library and an OpenAI-compatible API"
           }
         ],
-        "note": "Based on our reviews and the projects’ own descriptions; none of these was tested against Ocak."
+        "note": "Based on our reviews and the projects’ own descriptions."
       },
       "faq": {
         "id": "faq",
@@ -305,15 +369,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Ocak is worth a look if you run Windows or Linux on x86-64 with a recent graphics card and want a Rust engine with its own Vulkan code. Check the Vulkan 1.3 requirement first, read the install script before you run it, and treat the speed numbers as the maker’s own. This review rests on published sources; nothing was run."
+        "content": "Ocak is a good fit if you run Windows or Linux on x86-64 and want a Rust engine with its own Vulkan code for your AMD, NVIDIA or Intel card. Check the Vulkan requirement first, read the install script before you run it, and treat the speed numbers as the maker’s own."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Ocak website](https://ocak.mechres.dev/) — read on 25 December 2026.",
-          "[GitHub repository](https://github.com/Mechres/ocak) — README, server documentation and license, read on 25 December 2026.",
-          "[GitHub release v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — published on 25 December 2026, release notes."
+          "[Ocak website](https://ocak.mechres.dev/) — read on 1 January 2027.",
+          "[GitHub repository](https://github.com/Mechres/ocak) — README, server documentation and license, read on 1 January 2027.",
+          "[GitHub release v0.22.1](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — published on 31 December 2026, release notes."
         ]
       },
       "relatedReading": {
@@ -331,8 +395,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Ocak Has No Mac or ARM Build: Check Your GPU First",
-      "description": "Ocak review: a Rust LLM engine with its own Vulkan kernels, built for Windows and Linux x86-64 only. Install scripts, GPU needs and unverified points.",
+      "headline": "Ocak Review: Rust LLM Engine for AMD, NVIDIA and Intel",
+      "description": "Ocak review: a free Rust LLM engine with its own Vulkan kernels that runs GGUF models on AMD, NVIDIA and Intel cards. Setup, hardware and limits.",
       "url": "https://www.promptquorum.com/power-local-llm/ocak-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -355,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Ocak",
           "applicationCategory": "DeveloperApplication",
           "operatingSystem": "Windows, Linux",
-          "softwareVersion": "0.19.0",
+          "softwareVersion": "0.22.1",
           "license": "https://opensource.org/licenses/MIT",
           "url": "https://ocak.mechres.dev/",
           "offers": {
@@ -395,18 +459,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak: kein Mac- und kein ARM-Build, erst die GPU prüfen",
-    "seoTitle": "Ocak: kein Mac- und kein ARM-Build, erst die GPU prüfen",
-    "intro": "Ocak ist eine kostenlose, quelloffene LLM-Inferenz-Engine mit API-Server, in Rust geschrieben. Sie führt GGUF-Modelle über eigenen Vulkan-Code auf der Grafikkarte aus und bietet APIs im Stil von OpenAI und Anthropic. Diese Rezension stützt sich auf die [offizielle Website](https://ocak.mechres.dev/), das [GitHub-Repository](https://github.com/Mechres/ocak) und das neueste Release, gelesen am 25. Dezember 2026; PromptQuorum hat Ocak weder installiert noch getestet.",
-    "metaDescription": "Ocak-Rezension: Rust-LLM-Engine mit eigenem Vulkan-Code, nur für Windows und Linux auf x86-64. Installationsskripte, GPU-Anforderungen und Ungeprüftes.",
-    "twitterDescription": "Ocak-Rezension: auf welchen Systemen es läuft, was die Vulkan-1.3-Anforderung für Ihre Grafikkarte bedeutet, wie die Installationsskripte arbeiten und was ungeprüft bleibt.",
+    "title": "Ocak Rezension: Rust-LLM-Engine für AMD, NVIDIA und Intel",
+    "seoTitle": "Ocak Rezension: Rust-LLM-Engine für AMD, NVIDIA und Intel",
+    "intro": "Ocak ist eine kostenlose, quelloffene LLM-Inferenz-Engine mit API-Server, geschrieben in Rust. Der besondere Punkt laut Hersteller: Sie führt GGUF-Modelle auf Grafikkarten von AMD, NVIDIA und Intel über eigenen Vulkan-Code aus, ohne CUDA, ROCm oder llama.cpp. Diese Rezension stützt sich auf die [offizielle Website](https://ocak.mechres.dev/) und das [GitHub-Repository](https://github.com/Mechres/ocak), gelesen am 1. Januar 2027.",
+    "metaDescription": "Ocak Rezension: kostenlose Rust-LLM-Engine mit eigenen Vulkan-Kernels, die GGUF-Modelle auf AMD, NVIDIA und Intel ausführt. Einrichtung und Grenzen.",
+    "twitterDescription": "Ocak Rezension: eigener Vulkan-Code statt CUDA oder ROCm, Einrichtung, Hardware, Modelle und Alternativen.",
     "audience": "Menschen mit AMD-, Intel- oder NVIDIA-Grafikkarte unter Windows oder Linux, die wissen möchten, was Ocak braucht, was es installiert und welche Angaben vom Hersteller selbst stammen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -423,17 +487,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak ist eine Inferenz-Engine mit Server für Windows und Linux auf x86-64, ohne Mac- oder ARM-Build.** **Es braucht einen Vulkan-1.3-Grafiktreiber; ohne ihn bleibt nur ein langsamer CPU-Modus.**",
+    "leadAnswerBlock": "**Laut Hersteller führt Ocak GGUF-Modelle auf Karten von AMD, NVIDIA und Intel über eigenen Vulkan-Code aus, ohne dass CUDA, ROCm oder llama.cpp nötig sind.** **Es läuft unter Windows und Linux auf x86-64 und braucht einen Vulkan-1.3-Treiber, mit einem CPU-Modus als Rückfalloption.**",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Ocak auf meinem Computer?",
-        "answer": "Nur auf einem Windows- oder Linux-PC mit x86-64-Prozessor. Laut Website gibt es keine Version für macOS oder Apple Silicon und kein ARM64-Programm. Für die Grafikkarte verlangt das README einen Vulkan-1.3-Treiber mit 16-Bit-Gleitkomma- und 8-Bit-Ganzzahlunterstützung; ältere Karten werden abgelehnt und können einen CPU-Modus nutzen.",
+        "answer": "Ja auf einem Windows- oder Linux-PC mit x86-64-Prozessor: Laut README braucht Ocak einen Vulkan-1.3-Grafiktreiber, alternativ gibt es das CPU-Backend. Laut Website gibt es keine Version für macOS oder Apple Silicon und kein ARM64-Programm.",
         "bullets": [
           "Es ist kostenlos und quelloffen unter der MIT-Lizenz.",
           "Das README nennt Installer für Linux und Windows sowie den Bau aus dem Quellcode.",
           "Der Server lauscht standardmäßig auf 127.0.0.1, Port 8090."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -454,20 +518,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "So richten Sie Ocak ein",
+        "anchor": "setup"
+      },
+      {
         "label": "Plattformen und Grafikkarten",
         "anchor": "platforms"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
         "label": "Installationsskripte, Netzwerk und Zugriff",
         "anchor": "security"
       },
       {
-        "label": "Für wen sich das eignet",
-        "anchor": "who-should-use"
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "Was wir nicht prüfen konnten",
-        "anchor": "who-should-not-use"
+        "label": "Für wen sich das eignet",
+        "anchor": "who-should-use"
       },
       {
         "label": "Wettbewerber und Alternativen",
@@ -506,15 +582,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Aktuelle Version: 0.19.0, am 25. Dezember 2026 auf GitHub veröffentlicht.",
-          "Plattformen: nur Windows und Linux auf x86-64, mit Vulkan 1.3 und CPU-Ausweichmodus.",
-          "Kosten: kostenlos unter der MIT-Lizenz.",
-          "Hersteller: Die Website nennt weder ein Unternehmen noch eine Person als Betreiber."
+          "Aktuelle Version: 0.22.1, am 31. Dezember 2026 auf GitHub veröffentlicht.",
+          "Grafik: eigener Vulkan-Code für Karten von AMD, NVIDIA und Intel; weder CUDA noch ROCm nötig.",
+          "Plattformen: Windows und Linux auf x86-64.",
+          "Preis: kostenlos unter der MIT-Lizenz."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Nur auf Basis veröffentlichter Quellen, gelesen am 25. Dezember 2026. PromptQuorum hat nichts installiert oder ausgeführt; Geschwindigkeit, Stabilität und Grafikkarten-Unterstützung sind nicht bewertet, genannte Geschwindigkeiten stammen vom Hersteller."
+            "text": "PromptQuorum hat Ocak nicht selbst ausprobiert. Diese Rezension beruht auf den veröffentlichten Quellen des Projekts, gelesen am 1. Januar 2027; Geschwindigkeitswerte stammen vom Hersteller."
           }
         ]
       },
@@ -523,13 +599,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Bevor Sie Ocak installieren",
         "content": "**Prüfen Sie Ihr System und lesen Sie das Installationsskript, bevor Sie es ausführen.**",
         "items": [
-          "System: nur Windows oder Linux mit x86-64-Prozessor; laut [Website](https://ocak.mechres.dev/) gibt es keine Version für macOS oder Apple Silicon und kein ARM64-Programm.",
-          "Grafiktreiber: Das [README](https://github.com/Mechres/ocak) verlangt Vulkan 1.3 mit Unterstützung für 16-Bit-Gleitkomma, 8-Bit-Ganzzahlen und 8-Bit-Speicher; ältere Karten wie die GTX 750 Ti werden abgelehnt, `--backend cpu` ist der langsame Ausweichweg.",
-          "Installationsbefehl: Die Einzeiler-Installer leiten ein Skript von GitHub direkt in Ihre Shell; öffnen Sie vorher `install.sh` oder `install.ps1` im Repository.",
-          "Release-Hinweise: Laut [Release v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) hat der Hersteller Windows, NVIDIA und Intel für dieses Release nicht getestet.",
-          "Was diese Seite ergänzt: die Plattformgrenzen, den Hinweis zum Installationsskript und vier Alternativen an einer Stelle."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat Ocak nicht installiert oder getestet."
+          "System: Windows oder Linux mit x86-64-Prozessor; laut [Website](https://ocak.mechres.dev/) gibt es keine Version für macOS oder Apple Silicon und kein ARM64-Programm.",
+          "Grafiktreiber: Das [README](https://github.com/Mechres/ocak) verlangt Vulkan 1.3 mit 8-Bit-Integer- und 8-Bit-Speicher-Unterstützung; `--backend cpu` ist der langsamere Ausweg. Ältere Karten ohne 16-Bit-Float wie die GTX 750 Ti laufen ebenfalls, außer mit Qwen4.",
+          "Installationsbefehl: Die Einzeiler leiten ein Skript von GitHub direkt in Ihre Shell; öffnen Sie vorher `install.sh` oder `install.ps1` im Repository.",
+          "Anbieter: Die Website nennt weder Firma noch Person als Betreiber, und wir fanden weder Datenschutzerklärung noch Impressum."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -537,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Ocak ist eine LLM-Inferenz-Engine mit API-Server und keine eigenständige Chat-App: Es lädt das Modell, Ihre anderen Werkzeuge führen das Gespräch.** Laut [README](https://github.com/Mechres/ocak) ist es von Grund auf in Rust geschrieben und führt GGUF-Modelle über eigenen Vulkan-Compute-Code auf der Grafikkarte aus, mit optionalem HIP-Backend unter Linux und einem x86-64-CPU-Ausweichmodus. Der Quellcode liegt auf GitHub unter der MIT-Lizenz.",
           "Der Server bietet Endpunkte im OpenAI-Stil für Chat, Completions, Embeddings und Audio, Nachrichten im Anthropic-Stil und eine eingebaute Webseite unter `/ui` mit Chat, Modellmenü und einer Download-Seite für Hugging Face. Der Befehl `ocak connect` schreibt Einstellungen für Claude Code, OpenCode und Pi; Codex wird laut README nicht unterstützt.",
-          "Modelle außerhalb der 43 genannten Architekturen lassen sich laut README über eine verwaltete `llama-server`-Brücke bedienen, die einen llama.cpp-Build auf Ihrem Rechner voraussetzt."
+          "Modelle außerhalb der 50 genannten Architekturen lassen sich laut README über eine verwaltete `llama-server`-Brücke bedienen, die einen llama.cpp-Build auf Ihrem Rechner voraussetzt."
         ]
       },
       "getIt": {
@@ -584,18 +658,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezug": "Kostenlos"
           }
         ],
-        "note": "Befehle und Pfade laut README, gelesen am 25. Dezember 2026. Die gelesene Website-Seite zeigte Version 0.17.0, während GitHub Releases 0.19.0 vom 25. Dezember 2026 listet."
+        "note": "Befehle und Pfade laut README, gelesen am 1. Januar 2027. Die neueste Version ist 0.22.1 vom 31. Dezember 2026."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "So richten Sie Ocak ein",
+        "content": [
+          "**Die Reihenfolge folgt dem README.**"
+        ],
+        "numberedItems": [
+          "Mit dem Einzeiler installieren oder das Archiv von GitHub Releases entpacken.",
+          "`ocak hw` ausführen und prüfen, was Ocak auf Ihrem Rechner erkennt.",
+          "`ocak chat` starten oder `ocakd` starten und `http://127.0.0.1:8090` öffnen; beides schlägt zwei oder drei Modelle vor, die zu Karte, RAM und freiem Speicherplatz passen.",
+          "Vor dem Download mit `ocak assess owner/repo:Q4_K_M` prüfen, dann mit `ocak pull owner/repo` laden.",
+          "Einen OpenAI-kompatiblen Client auf `http://127.0.0.1:8090/v1` richten oder für Claude Code `ocak connect claude` ausführen."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "Plattformen und Grafikkarten",
         "content": [
           "**Ocak setzt unter Windows und Linux auf Vulkan, und das README nennt die Karten, auf denen es geprüft wurde.** Der Hersteller entwickelt auf einer AMD Radeon RX 6700 XT mit 12 GB; das README nennt außerdem weitere AMD-Karten, Intel Iris Xe und NVIDIA-Karten und gibt für die Windows-Prüfungen eine RTX 3080 Ti und eine RX 7600 XT an.",
-          "Das HIP-Backend für AMD läuft nur unter Linux, und unter Windows ist Vulkan laut README bei großen Mixture-of-Experts-Modellen langsamer. Auch das Auslesen von GPU-Temperatur und Leistung über den Treiber gibt es nur unter Linux."
+          "Das HIP-Backend für AMD wird unter Linux entwickelt; unter Windows nennt das README es experimentell. Live-Werte zu Last, Temperatur und Leistung gibt es unter Windows für NVIDIA-Karten, dort noch nicht für AMD und Intel."
         ],
         "items": [
-          "Die Geschwindigkeitstabellen und der Vergleich mit llama.cpp im README stammen vom Testrechner des Herstellers; PromptQuorum hat sie nicht wiederholt.",
-          "Zu den offenen GitHub-Issues zum Zeitpunkt des Lesens gehören ein Device-lost-Fehler auf einer RDNA4-Karte und ein Speichermangel-Bericht unter Vulkan."
+          "Die Geschwindigkeitstabellen im README und der Vergleich mit llama.cpp stammen vom Testrechner des Herstellers.",
+          "Offene Issues sind Nutzerberichte: ein Device-Lost-Fehler auf einer RDNA4-Karte und ein Speichermangel auf einer 16-GB-Karte bei sehr langem Kontext."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "Merkmal",
+          "Laut README"
+        ],
+        "rows": [
+          {
+            "Merkmal": "Format",
+            "Laut README": "GGUF-Dateien, etwa von Hugging Face"
+          },
+          {
+            "Merkmal": "Architekturen",
+            "Laut README": "50 laufen nativ"
+          },
+          {
+            "Merkmal": "Familien",
+            "Laut README": "Qwen, Gemma, Llama, gpt-oss, Mistral u. a."
+          },
+          {
+            "Merkmal": "Andere Modelle",
+            "Laut README": "Über eine verwaltete llama-server-Brücke"
+          },
+          {
+            "Merkmal": "Eingaben",
+            "Laut README": "Text; Bild und Audio bei manchen Modellen"
+          }
+        ],
+        "note": "Quelle: [README](https://github.com/Mechres/ocak), gelesen am 1. Januar 2027. Die Brücke braucht einen llama.cpp-Build auf Ihrem Rechner."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Coding-Agent auf der eigenen Karte.** `ocak connect claude` schreibt die Einstellungen für Claude Code; `opencode` und `pi` funktionieren genauso.",
+          "**Eine Frage ohne Server.** `ocak run --model <datei.gguf> --prompt \"...\"` gibt die Antwort aus.",
+          "**Große Mixture-of-Experts-Modelle.** Laut den Notizen zu v0.22.1 läuft gpt-oss-120b auf einer 12-GB-Karte mit 32 GB RAM und NVMe-SSD mit wenigen Tokens pro Sekunde."
         ]
       },
       "security": {
@@ -610,6 +738,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "`ocak connect` legt laut README vor der ersten Änderung eine Kopie `.ocak-backup` der Einstellungsdatei an."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Mit altem Shader-Compiler bauen.** Laut README sind die Paketversionen unter Ubuntu 22.04 und 24.04 zu alt; nehmen Sie `glslc` aus dem Vulkan SDK.",
+          "**Codex erwarten.** `ocak connect` unterstützt Codex nicht.",
+          "**Den Server ohne Schlüssel ins Netz öffnen.** Eine Nicht-Loopback-Adresse braucht `--api-key`.",
+          "**HIP unter Windows nutzen.** Das README nennt es experimentell und empfiehlt Vulkan."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "Für wen sich das eignet",
@@ -617,16 +755,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Windows- oder Linux-Nutzer mit AMD-, Intel- oder NVIDIA-Karte,** die eine GPU-Engine ohne CUDA oder ROCm wollen.",
           "**Entwickler, die Claude Code, OpenCode oder einen OpenAI-Client auf ein lokales Modell richten** und dafür einen Server wollen.",
           "**Tüftler, die Rust- und Shader-Code lesen** und Engines gern auf der eigenen Karte vergleichen."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht prüfen konnten",
-        "items": [
-          "**Geschwindigkeitsangaben.** Das README zeigt Decode-Geschwindigkeiten und einen Vergleich mit llama.cpp auf der RX 6700 XT des Herstellers; PromptQuorum hat nichts gemessen.",
-          "**Windows, NVIDIA und Intel.** Laut Release-Hinweisen zu v0.19.0 hat der Hersteller diese für das Release nicht getestet.",
-          "**Welche Version aktuell ist.** Die gelesene Website-Seite zeigte 0.17.0, GitHub listet 0.19.0 vom 25. Dezember 2026; Releases erscheinen häufig.",
-          "**Firmenangaben.** Die Website nennt kein Unternehmen, und wir haben weder Impressum noch Datenschutzseite gefunden; deshalb geben wir keinen Firmensitz an."
         ]
       },
       "vsAlternatives": {
@@ -660,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Kommandozeilen-Runtime mit Modellbibliothek und OpenAI-kompatibler API"
           }
         ],
-        "note": "Grundlage sind unsere Rezensionen und die Angaben der Projekte; keines wurde gegen Ocak getestet."
+        "note": "Auf Basis unserer Rezensionen und der Beschreibungen der Projekte."
       },
       "faq": {
         "id": "faq",
@@ -683,15 +811,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Ocak lohnt einen Blick, wenn Sie Windows oder Linux auf x86-64 mit einer aktuellen Grafikkarte nutzen und eine Rust-Engine mit eigenem Vulkan-Code möchten. Prüfen Sie zuerst die Vulkan-1.3-Anforderung, lesen Sie das Installationsskript vor dem Ausführen und behandeln Sie die Geschwindigkeitswerte als Angaben des Herstellers. Diese Rezension beruht auf veröffentlichten Quellen; es wurde nichts ausgeführt."
+        "content": "Ocak passt gut, wenn Sie Windows oder Linux auf x86-64 nutzen und eine Rust-Engine mit eigenem Vulkan-Code für Ihre Karte von AMD, NVIDIA oder Intel suchen. Prüfen Sie zuerst die Vulkan-Anforderung, lesen Sie das Installationsskript vor dem Ausführen und betrachten Sie die Geschwindigkeitswerte als Herstellerangaben."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Ocak-Website](https://ocak.mechres.dev/) — gelesen am 25. Dezember 2026.",
-          "[GitHub-Repository](https://github.com/Mechres/ocak) — README, Server-Dokumentation und Lizenz, gelesen am 25. Dezember 2026.",
-          "[GitHub-Release v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — veröffentlicht am 25. Dezember 2026, Release-Hinweise."
+          "[Ocak-Website](https://ocak.mechres.dev/) — gelesen am 1. Januar 2027.",
+          "[GitHub-Repository](https://github.com/Mechres/ocak) — README, Serverdokumentation und Lizenz, gelesen am 1. Januar 2027.",
+          "[GitHub-Release v0.22.1](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — veröffentlicht am 31. Dezember 2026, Release Notes."
         ]
       },
       "relatedReading": {
@@ -707,18 +835,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak no tiene versión para Mac ni ARM: revisa tu GPU antes",
-    "seoTitle": "Ocak no tiene versión para Mac ni ARM: revisa tu GPU antes",
-    "intro": "Ocak es un motor de inferencia LLM y servidor de API gratuito y de código abierto, escrito en Rust. Ejecuta modelos GGUF en la tarjeta gráfica con código Vulkan propio y ofrece APIs al estilo de OpenAI y Anthropic. Esta reseña se basa en el [sitio oficial](https://ocak.mechres.dev/), el [repositorio de GitHub](https://github.com/Mechres/ocak) y su última versión, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Ocak.",
-    "metaDescription": "Reseña de Ocak: motor LLM en Rust con Vulkan propio, solo para Windows y Linux x86-64. Scripts de instalación, requisitos de GPU y puntos sin verificar.",
-    "twitterDescription": "Reseña de Ocak: en qué sistemas funciona, qué implica el requisito de Vulkan 1.3 para tu tarjeta gráfica, cómo actúan los scripts de instalación y qué no está verificado.",
+    "title": "Ocak Reseña: motor LLM en Rust para AMD, NVIDIA e Intel",
+    "seoTitle": "Ocak Reseña: motor LLM en Rust para AMD, NVIDIA e Intel",
+    "intro": "Ocak es un motor de inferencia LLM y servidor de API gratuito y de código abierto escrito en Rust. Su punto fuerte, según el autor: ejecuta modelos GGUF en tarjetas AMD, NVIDIA e Intel con su propio código Vulkan, sin CUDA, ROCm ni llama.cpp. Esta reseña se basa en el [sitio oficial](https://ocak.mechres.dev/) y el [repositorio de GitHub](https://github.com/Mechres/ocak), consultados el 1 de enero de 2027.",
+    "metaDescription": "Reseña de Ocak: motor LLM gratuito en Rust con núcleos Vulkan propios que ejecuta modelos GGUF en AMD, NVIDIA e Intel. Instalación, hardware y límites.",
+    "twitterDescription": "Reseña de Ocak: código Vulkan propio en lugar de CUDA o ROCm, instalación, hardware, modelos y alternativas.",
     "audience": "Personas con una tarjeta gráfica AMD, Intel o NVIDIA en Windows o Linux que quieren saber qué necesita Ocak, qué instala y qué datos son del propio autor.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -735,17 +863,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak es un motor de inferencia con servidor para Windows y Linux en x86-64, sin versión para Mac ni ARM.** **Necesita un controlador gráfico con Vulkan 1.3; sin él solo queda un modo de CPU lento.**",
+    "leadAnswerBlock": "**Según su autor, Ocak ejecuta modelos GGUF en tarjetas AMD, NVIDIA e Intel con su propio código Vulkan, sin instalar CUDA, ROCm ni llama.cpp.** **Funciona en Windows y Linux x86-64 y requiere un controlador Vulkan 1.3, con un modo CPU de respaldo.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿Funcionará Ocak en mi ordenador?",
-        "answer": "Solo si es un PC con Windows o Linux y procesador x86-64. El sitio dice que no hay versión para macOS ni Apple Silicon ni binario ARM64. Para la tarjeta gráfica, el README pide un controlador Vulkan 1.3 con compatibilidad para coma flotante de 16 bits y enteros de 8 bits; las tarjetas más antiguas se rechazan y pueden usar un modo de CPU.",
+        "answer": "Sí en un PC con Windows o Linux y procesador x86-64: según el README, necesita un controlador gráfico Vulkan 1.3, o puedes usar el backend de CPU. El sitio dice que no hay versión para macOS ni Apple Silicon ni binario ARM64.",
         "bullets": [
           "Es gratuito y de código abierto con licencia MIT.",
           "El README indica instaladores para Linux y Windows y la compilación desde el código.",
           "El servidor escucha por defecto en 127.0.0.1, puerto 8090."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -766,20 +894,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Ocak",
+        "anchor": "setup"
+      },
+      {
         "label": "Plataformas y tarjetas gráficas",
         "anchor": "platforms"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Scripts de instalación, red y acceso",
         "anchor": "security"
       },
       {
-        "label": "Para quién es",
-        "anchor": "who-should-use"
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
+        "label": "Para quién es",
+        "anchor": "who-should-use"
       },
       {
         "label": "Competidores y alternativas",
@@ -818,15 +958,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versión actual: 0.19.0, publicada el 25 de diciembre de 2026 en GitHub.",
-          "Plataformas: solo Windows y Linux en x86-64, con Vulkan 1.3 y un modo de CPU alternativo.",
-          "Coste: gratuito con licencia MIT.",
-          "Autor: el sitio no nombra ninguna empresa ni persona como responsable."
+          "Versión actual: 0.22.1, publicada el 31 de diciembre de 2026 en GitHub.",
+          "Gráficos: código Vulkan propio para tarjetas AMD, NVIDIA e Intel; no hace falta CUDA ni ROCm.",
+          "Plataformas: Windows y Linux en x86-64.",
+          "Precio: gratis con licencia MIT."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Basado solo en fuentes publicadas, leídas el 25 de diciembre de 2026. PromptQuorum no instaló ni ejecutó nada, así que no se evalúan la velocidad, la estabilidad ni la compatibilidad de tarjetas; las velocidades citadas son del propio autor."
+            "text": "PromptQuorum no ha probado Ocak de primera mano. Esta reseña se basa en las fuentes publicadas del proyecto, consultadas el 1 de enero de 2027; las cifras de velocidad son del autor."
           }
         ]
       },
@@ -835,13 +975,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar Ocak",
         "content": "**Comprueba tu sistema y lee el script de instalación antes de ejecutarlo.**",
         "items": [
-          "Sistema: solo Windows o Linux con procesador x86-64; según el [sitio](https://ocak.mechres.dev/) no hay versión para macOS ni Apple Silicon ni binario ARM64.",
-          "Controlador gráfico: el [README](https://github.com/Mechres/ocak) exige Vulkan 1.3 con compatibilidad para coma flotante de 16 bits, enteros de 8 bits y almacenamiento de 8 bits; las tarjetas antiguas como la GTX 750 Ti se rechazan y `--backend cpu` es la alternativa lenta.",
-          "Comando de instalación: los instaladores de una línea canalizan un script de GitHub a tu shell; abre antes `install.sh` o `install.ps1` en el repositorio.",
-          "Notas de la versión: según la [versión v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0), el autor no probó Windows, NVIDIA ni Intel en esa versión.",
-          "Lo que añade esta página: los límites de plataforma, la advertencia sobre el script de instalación y cuatro alternativas en un solo lugar."
-        ],
-        "note": "Leído el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Ocak."
+          "Sistema: Windows o Linux con procesador x86-64; el [sitio](https://ocak.mechres.dev/) dice que no hay versión para macOS ni Apple Silicon ni binario ARM64.",
+          "Controlador gráfico: el [README](https://github.com/Mechres/ocak) pide Vulkan 1.3 con enteros de 8 bits y almacenamiento de 8 bits; `--backend cpu` es la alternativa más lenta. Las tarjetas antiguas sin coma flotante de 16 bits, como la GTX 750 Ti, también funcionan, salvo con Qwen4.",
+          "Comando de instalación: los instaladores de una línea envían un script de GitHub a tu shell; abre antes `install.sh` o `install.ps1` en el repositorio.",
+          "Autor: el sitio no nombra ninguna empresa ni persona como responsable, y no encontramos política de privacidad ni aviso legal."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -849,7 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Ocak es un motor de inferencia LLM con servidor de API, no una aplicación de chat por sí sola: carga el modelo y tus otras herramientas conversan.** Según el [README](https://github.com/Mechres/ocak), está escrito desde cero en Rust y ejecuta modelos GGUF en la tarjeta gráfica con código de cómputo Vulkan propio, con un backend HIP opcional en Linux y un modo de CPU x86-64 alternativo. El código está en GitHub con licencia MIT.",
           "El servidor ofrece puntos de acceso al estilo OpenAI para chat, completions, embeddings y audio, mensajes al estilo Anthropic y una página web integrada en `/ui` con chat, menú de modelos y una página de descargas de Hugging Face. El comando `ocak connect` escribe la configuración para Claude Code, OpenCode y Pi; según el README, Codex no es compatible.",
-          "Los modelos fuera de sus 43 arquitecturas listadas pueden servirse mediante un puente `llama-server` gestionado, según el README, que requiere una compilación de llama.cpp en tu equipo."
+          "Los modelos fuera de sus 50 arquitecturas listadas pueden servirse mediante un puente `llama-server` gestionado, según el README, que requiere una compilación de llama.cpp en tu equipo."
         ]
       },
       "getIt": {
@@ -896,18 +1034,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo obtenerlo": "Gratis"
           }
         ],
-        "note": "Comandos y rutas según el README, leídos el 25 de diciembre de 2026. La página del sitio que leímos mostraba la versión 0.17.0, mientras que GitHub Releases lista la 0.19.0 del 25 de diciembre de 2026."
+        "note": "Comandos y rutas según el README, consultado el 1 de enero de 2027. La última versión es la 0.22.1 del 31 de diciembre de 2026."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Ocak",
+        "content": [
+          "**El orden sigue el README.**"
+        ],
+        "numberedItems": [
+          "Instala con el script de una línea o descomprime el archivo de GitHub Releases.",
+          "Ejecuta `ocak hw` para ver qué detecta Ocak en tu equipo.",
+          "Ejecuta `ocak chat`, o arranca `ocakd` y abre `http://127.0.0.1:8090`; ambos proponen dos o tres modelos adecuados a tu tarjeta, RAM y espacio libre.",
+          "Comprueba un modelo antes de descargarlo con `ocak assess owner/repo:Q4_K_M` y descárgalo con `ocak pull owner/repo`.",
+          "Apunta un cliente compatible con OpenAI a `http://127.0.0.1:8090/v1`, o usa `ocak connect claude` para Claude Code."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "Plataformas y tarjetas gráficas",
         "content": [
           "**Ocak apunta a Vulkan en Windows y Linux, y el README nombra las tarjetas en las que se verificó.** El autor desarrolla en una AMD Radeon RX 6700 XT de 12 GB; el README menciona además otras tarjetas AMD, Intel Iris Xe y tarjetas NVIDIA, e indica que las comprobaciones en Windows usaron una RTX 3080 Ti y una RX 7600 XT.",
-          "El backend HIP para AMD solo funciona en Linux, y en Windows el README dice que Vulkan es más lento con modelos grandes de mezcla de expertos. Leer la temperatura y la potencia de la GPU desde el controlador también es exclusivo de Linux."
+          "El backend HIP para AMD se desarrolla en Linux; el README lo llama experimental en Windows. En Windows, las lecturas de carga, temperatura y consumo funcionan con tarjetas NVIDIA, aún no con AMD ni Intel."
         ],
         "items": [
-          "Las tablas de velocidad del README y su comparación con llama.cpp proceden del equipo de pruebas del autor; PromptQuorum no las repitió.",
-          "Entre los issues abiertos de GitHub en el momento de la lectura hay un error de dispositivo perdido en una tarjeta RDNA4 y un informe de falta de memoria en Vulkan."
+          "Las tablas de velocidad del README y la comparación con llama.cpp proceden del equipo de pruebas del autor.",
+          "Las incidencias abiertas son informes de usuarios: un error de dispositivo perdido en una tarjeta RDNA4 y falta de memoria en una de 16 GB con un contexto muy largo."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "columns": [
+          "Aspecto",
+          "Según el README"
+        ],
+        "rows": [
+          {
+            "Aspecto": "Formato",
+            "Según el README": "Archivos GGUF, p. ej. de Hugging Face"
+          },
+          {
+            "Aspecto": "Arquitecturas",
+            "Según el README": "50 de forma nativa"
+          },
+          {
+            "Aspecto": "Familias",
+            "Según el README": "Qwen, Gemma, Llama, gpt-oss, Mistral y más"
+          },
+          {
+            "Aspecto": "Otros modelos",
+            "Según el README": "Mediante un puente llama-server gestionado"
+          },
+          {
+            "Aspecto": "Entradas",
+            "Según el README": "Texto; imagen y audio en algunos modelos"
+          }
+        ],
+        "note": "Fuente: [README](https://github.com/Mechres/ocak), consultado el 1 de enero de 2027. El puente necesita una compilación de llama.cpp en tu equipo."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Agente de código en tu tarjeta.** `ocak connect claude` escribe la configuración de Claude Code; `opencode` y `pi` funcionan igual.",
+          "**Una pregunta sin servidor.** `ocak run --model <archivo.gguf> --prompt \"...\"` muestra la respuesta.",
+          "**Modelos grandes de mezcla de expertos.** Según las notas de la v0.22.1, gpt-oss-120b funciona en una tarjeta de 12 GB con 32 GB de RAM y SSD NVMe, a pocos tokens por segundo."
         ]
       },
       "security": {
@@ -922,6 +1114,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Según el README, `ocak connect` guarda una copia `.ocak-backup` del archivo de ajustes antes del primer cambio."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Compilar con un compilador de shaders antiguo.** Según el README, los de Ubuntu 22.04 y 24.04 son demasiado viejos; usa `glslc` del Vulkan SDK.",
+          "**Esperar que Codex funcione.** `ocak connect` no lo admite.",
+          "**Abrir el servidor a la red sin clave.** Una dirección no local requiere `--api-key`.",
+          "**Usar HIP en Windows.** El README lo llama experimental y recomienda Vulkan."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "Para quién es",
@@ -929,16 +1131,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Usuarios de Windows o Linux con tarjeta AMD, Intel o NVIDIA** que quieren un motor para GPU sin instalar CUDA ni ROCm.",
           "**Desarrolladores que apuntan Claude Code, OpenCode o un cliente OpenAI a un modelo local** y quieren un servidor para ello.",
           "**Aficionados que leen código Rust y de shaders** y comparan motores en su propia tarjeta."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Afirmaciones de velocidad.** El README muestra velocidades de decodificación y una comparación con llama.cpp en la RX 6700 XT del autor; PromptQuorum no midió nada.",
-          "**Windows, NVIDIA e Intel.** Las notas de la versión v0.19.0 dicen que el autor no los probó en esa versión.",
-          "**Qué versión es la actual.** La página del sitio que leímos mostraba 0.17.0, mientras GitHub lista la 0.19.0 del 25 de diciembre de 2026; las versiones son frecuentes.",
-          "**Datos de la empresa.** El sitio no nombra ninguna empresa y no encontramos aviso legal ni página de privacidad, así que no indicamos ubicación."
         ]
       },
       "vsAlternatives": {
@@ -972,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Entorno de línea de comandos con biblioteca de modelos y una API compatible con OpenAI"
           }
         ],
-        "note": "Basado en nuestras reseñas y en las descripciones de los propios proyectos; ninguno se probó frente a Ocak."
+        "note": "Según nuestras reseñas y las descripciones de los proyectos."
       },
       "faq": {
         "id": "faq",
@@ -995,15 +1187,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Ocak merece una mirada si usas Windows o Linux en x86-64 con una tarjeta gráfica reciente y quieres un motor en Rust con código Vulkan propio. Comprueba primero el requisito de Vulkan 1.3, lee el script de instalación antes de ejecutarlo y trata las cifras de velocidad como datos del propio autor. Esta reseña se apoya en fuentes publicadas; no se ejecutó nada."
+        "content": "Ocak encaja si usas Windows o Linux x86-64 y quieres un motor en Rust con código Vulkan propio para tu tarjeta AMD, NVIDIA o Intel. Comprueba primero el requisito de Vulkan, lee el script antes de ejecutarlo y toma las cifras de velocidad como datos del autor."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de Ocak](https://ocak.mechres.dev/) — leído el 25 de diciembre de 2026.",
-          "[Repositorio de GitHub](https://github.com/Mechres/ocak) — README, documentación del servidor y licencia, leídos el 25 de diciembre de 2026.",
-          "[Versión v0.19.0 de GitHub](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — publicada el 25 de diciembre de 2026, notas de la versión."
+          "[Sitio de Ocak](https://ocak.mechres.dev/) — consultado el 1 de enero de 2027.",
+          "[Repositorio de GitHub](https://github.com/Mechres/ocak) — README, documentación del servidor y licencia, consultados el 1 de enero de 2027.",
+          "[Versión v0.22.1 en GitHub](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — publicada el 31 de diciembre de 2026, notas de versión."
         ]
       },
       "relatedReading": {
@@ -1019,18 +1211,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak sans version Mac ni ARM : vérifiez d’abord le GPU",
-    "seoTitle": "Ocak sans version Mac ni ARM : vérifiez d’abord le GPU",
-    "intro": "Ocak est un moteur d’inférence LLM et serveur d’API gratuit et open source, écrit en Rust. Il exécute des modèles GGUF sur la carte graphique avec son propre code Vulkan et propose des API dans le style d’OpenAI et d’Anthropic. Cet avis s’appuie sur le [site officiel](https://ocak.mechres.dev/), le [dépôt GitHub](https://github.com/Mechres/ocak) et sa dernière version, lus le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Ocak.",
-    "metaDescription": "Avis Ocak : moteur LLM en Rust avec code Vulkan maison, réservé à Windows et Linux x86-64. Scripts d’installation, exigences GPU et points non vérifiés.",
-    "twitterDescription": "Avis Ocak : sur quels systèmes il tourne, ce que l’exigence Vulkan 1.3 signifie pour votre carte graphique, comment fonctionnent les scripts d’installation et ce qui reste non vérifié.",
+    "title": "Ocak Avis : moteur LLM Rust pour GPU AMD, NVIDIA et Intel",
+    "seoTitle": "Ocak Avis : moteur LLM Rust pour GPU AMD, NVIDIA et Intel",
+    "intro": "Ocak est un moteur d’inférence LLM et serveur d’API gratuit et open source écrit en Rust. Son point fort selon son auteur : il exécute des modèles GGUF sur les cartes AMD, NVIDIA et Intel avec son propre code Vulkan, sans CUDA, ROCm ni llama.cpp. Cet avis s’appuie sur le [site officiel](https://ocak.mechres.dev/) et le [dépôt GitHub](https://github.com/Mechres/ocak), consultés le 1er janvier 2027.",
+    "metaDescription": "Avis sur Ocak : moteur LLM gratuit en Rust avec ses propres noyaux Vulkan, qui exécute des modèles GGUF sur AMD, NVIDIA et Intel. Installation et limites.",
+    "twitterDescription": "Avis sur Ocak : son propre code Vulkan au lieu de CUDA ou ROCm, installation, matériel, modèles et alternatives.",
     "audience": "Personnes dotées d’une carte graphique AMD, Intel ou NVIDIA sous Windows ou Linux qui veulent savoir ce dont Ocak a besoin, ce qu’il installe et quelles informations viennent de l’éditeur lui-même.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1047,17 +1239,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak est un moteur d’inférence avec serveur pour Windows et Linux en x86-64, sans version Mac ni ARM.** **Il exige un pilote graphique Vulkan 1.3 ; sans lui, il ne reste qu’un mode CPU lent.**",
+    "leadAnswerBlock": "**Selon son auteur, Ocak exécute des modèles GGUF sur les cartes AMD, NVIDIA et Intel avec son propre code Vulkan, sans CUDA, ROCm ni llama.cpp à installer.** **Il fonctionne sous Windows et Linux en x86-64 et demande un pilote Vulkan 1.3, avec un mode CPU en secours.**",
     "quickAnswerTop": {
       "fr": {
-        "question": "Ocak fonctionnera-t-il sur mon ordinateur ?",
-        "answer": "Seulement sur un PC Windows ou Linux avec processeur x86-64. Le site indique qu’il n’y a ni version macOS ou Apple Silicon ni binaire ARM64. Côté carte graphique, le README demande un pilote Vulkan 1.3 prenant en charge les flottants 16 bits et les entiers 8 bits ; les cartes plus anciennes sont refusées et peuvent utiliser un mode CPU.",
+        "question": "Ocak fonctionne-t-il sur mon ordinateur ?",
+        "answer": "Oui sur un PC Windows ou Linux à processeur x86-64 : selon le README, il faut un pilote graphique Vulkan 1.3, ou bien le backend CPU. Le site indique qu’il n’existe ni version macOS ou Apple Silicon ni binaire ARM64.",
         "bullets": [
           "Il est gratuit et open source sous licence MIT.",
           "Le README cite des installateurs pour Linux et Windows et une compilation depuis les sources.",
           "Le serveur écoute par défaut sur 127.0.0.1, port 8090."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1078,20 +1270,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Ocak",
+        "anchor": "setup"
+      },
+      {
         "label": "Plateformes et cartes graphiques",
         "anchor": "platforms"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
       },
       {
         "label": "Scripts d’installation, réseau et accès",
         "anchor": "security"
       },
       {
-        "label": "Pour qui",
-        "anchor": "who-should-use"
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "Ce que nous n’avons pas vérifié",
-        "anchor": "who-should-not-use"
+        "label": "Pour qui",
+        "anchor": "who-should-use"
       },
       {
         "label": "Concurrents et alternatives",
@@ -1130,30 +1334,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Version actuelle : 0.19.0, publiée le 25 décembre 2026 sur GitHub.",
-          "Plateformes : Windows et Linux en x86-64 uniquement, avec Vulkan 1.3 et un repli sur le CPU.",
-          "Coût : gratuit sous licence MIT.",
-          "Éditeur : le site ne nomme ni société ni personne comme responsable."
+          "Version actuelle : 0.22.1, publiée le 31 décembre 2026 sur GitHub.",
+          "Graphismes : son propre code Vulkan pour les cartes AMD, NVIDIA et Intel ; ni CUDA ni ROCm nécessaires.",
+          "Plateformes : Windows et Linux en x86-64.",
+          "Prix : gratuit sous licence MIT."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Fondé uniquement sur des sources publiées, lues le 25 décembre 2026. PromptQuorum n’a rien installé ni exécuté ; la vitesse, la stabilité et la prise en charge des cartes ne sont donc pas évaluées, et les vitesses citées sont celles de l’éditeur."
+            "text": "PromptQuorum n’a pas pris Ocak en main. Cet avis repose sur les sources publiées du projet, consultées le 1er janvier 2027 ; les chiffres de vitesse viennent de l’auteur."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Avant d’installer Ocak",
-        "content": "**Vérifiez votre système et lisez le script d’installation avant de l’exécuter.**",
+        "content": "**Vérifiez votre système et lisez le script d’installation avant de le lancer.**",
         "items": [
-          "Système : Windows ou Linux avec processeur x86-64 uniquement ; selon le [site](https://ocak.mechres.dev/), il n’existe ni version macOS ou Apple Silicon ni binaire ARM64.",
-          "Pilote graphique : le [README](https://github.com/Mechres/ocak) exige Vulkan 1.3 avec prise en charge des flottants 16 bits, des entiers 8 bits et du stockage 8 bits ; les cartes plus anciennes comme la GTX 750 Ti sont refusées, et `--backend cpu` sert de repli lent.",
-          "Commande d’installation : les installateurs en une ligne envoient un script GitHub directement à votre shell ; ouvrez d’abord `install.sh` ou `install.ps1` dans le dépôt.",
-          "Notes de version : selon la [version v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0), l’éditeur n’a pas testé Windows, NVIDIA ni Intel pour cette version.",
-          "Ce que cette page apporte : les limites de plateforme, la réserve sur le script d’installation et quatre alternatives au même endroit."
-        ],
-        "note": "Lu le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Ocak."
+          "Système : Windows ou Linux avec processeur x86-64 ; le [site](https://ocak.mechres.dev/) indique qu’il n’existe ni version macOS ou Apple Silicon ni binaire ARM64.",
+          "Pilote graphique : le [README](https://github.com/Mechres/ocak) demande Vulkan 1.3 avec entiers 8 bits et stockage 8 bits ; `--backend cpu` est le repli plus lent. Les cartes anciennes sans flottants 16 bits, comme la GTX 750 Ti, fonctionnent aussi, sauf avec Qwen4.",
+          "Commande d’installation : les installeurs en une ligne envoient un script de GitHub dans votre shell ; ouvrez d’abord `install.sh` ou `install.ps1` dans le dépôt.",
+          "Auteur : le site ne nomme aucune société ni personne comme exploitant, et nous n’avons trouvé ni politique de confidentialité ni mentions légales."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -1161,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Ocak est un moteur d’inférence LLM avec serveur d’API, pas une application de chat à lui seul : il charge le modèle et vos autres outils tiennent la conversation.** Selon le [README](https://github.com/Mechres/ocak), il est écrit de zéro en Rust et exécute des modèles GGUF sur la carte graphique avec son propre code de calcul Vulkan, avec un backend HIP optionnel sous Linux et un repli CPU x86-64. Le code source est sur GitHub sous licence MIT.",
           "Le serveur propose des points d’accès de style OpenAI pour le chat, les complétions, les embeddings et l’audio, des messages de style Anthropic et une page web intégrée sur `/ui` avec chat, menu de modèles et page de téléchargement Hugging Face. La commande `ocak connect` écrit les réglages pour Claude Code, OpenCode et Pi ; selon le README, Codex n’est pas pris en charge.",
-          "Les modèles hors de ses 43 architectures listées peuvent passer par un pont `llama-server` géré, selon le README, qui suppose une compilation de llama.cpp sur votre machine."
+          "Les modèles hors de ses 50 architectures listées peuvent passer par un pont `llama-server` géré, selon le README, qui suppose une compilation de llama.cpp sur votre machine."
         ]
       },
       "getIt": {
@@ -1208,18 +1410,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "Gratuit"
           }
         ],
-        "note": "Commandes et chemins selon le README, lus le 25 décembre 2026. La page du site que nous avons lue affichait la version 0.17.0, alors que GitHub Releases liste la 0.19.0 du 25 décembre 2026."
+        "note": "Commandes et chemins selon le README, consulté le 1er janvier 2027. La dernière version est la 0.22.1 du 31 décembre 2026."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Ocak",
+        "content": [
+          "**L’ordre suit le README.**"
+        ],
+        "numberedItems": [
+          "Installez avec le script en une ligne ou décompressez l’archive des GitHub Releases.",
+          "Lancez `ocak hw` pour voir ce qu’Ocak détecte sur votre machine.",
+          "Lancez `ocak chat`, ou démarrez `ocakd` et ouvrez `http://127.0.0.1:8090` ; les deux proposent deux ou trois modèles adaptés à votre carte, à la RAM et à l’espace disque libre.",
+          "Vérifiez un modèle avant de le télécharger avec `ocak assess owner/repo:Q4_K_M`, puis récupérez-le avec `ocak pull owner/repo`.",
+          "Pointez un client compatible OpenAI vers `http://127.0.0.1:8090/v1`, ou lancez `ocak connect claude` pour Claude Code."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "Plateformes et cartes graphiques",
         "content": [
           "**Ocak vise Vulkan sous Windows et Linux, et le README nomme les cartes sur lesquelles il a été vérifié.** L’éditeur développe sur une AMD Radeon RX 6700 XT de 12 Go ; le README cite aussi d’autres cartes AMD, l’Intel Iris Xe et des cartes NVIDIA, et indique que les vérifications sous Windows ont utilisé une RTX 3080 Ti et une RX 7600 XT.",
-          "Le backend HIP pour AMD ne fonctionne que sous Linux, et sous Windows le README dit que Vulkan est plus lent avec les grands modèles à mélange d’experts. La lecture de la température et de la puissance du GPU via le pilote est elle aussi réservée à Linux."
+          "Le backend HIP pour AMD est développé sous Linux ; le README le dit expérimental sous Windows. Sous Windows, la charge, la température et la puissance s’affichent pour les cartes NVIDIA, pas encore pour les cartes AMD et Intel."
         ],
         "items": [
-          "Les tableaux de vitesse du README et sa comparaison avec llama.cpp viennent de la machine de test de l’éditeur ; PromptQuorum ne les a pas refaits.",
-          "Parmi les issues GitHub ouvertes lors de la lecture figurent une erreur de périphérique perdu sur une carte RDNA4 et un rapport de mémoire insuffisante sous Vulkan."
+          "Les tableaux de vitesse du README et la comparaison avec llama.cpp proviennent de la machine de test de l’auteur.",
+          "Les tickets ouverts sont des signalements d’utilisateurs : une erreur « device lost » sur une carte RDNA4 et un manque de mémoire sur une carte 16 Go avec un très long contexte."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "columns": [
+          "Point",
+          "Selon le README"
+        ],
+        "rows": [
+          {
+            "Point": "Format",
+            "Selon le README": "Fichiers GGUF, par exemple de Hugging Face"
+          },
+          {
+            "Point": "Architectures",
+            "Selon le README": "50 exécutées nativement"
+          },
+          {
+            "Point": "Familles",
+            "Selon le README": "Qwen, Gemma, Llama, gpt-oss, Mistral, etc."
+          },
+          {
+            "Point": "Autres modèles",
+            "Selon le README": "Via une passerelle llama-server gérée"
+          },
+          {
+            "Point": "Entrées",
+            "Selon le README": "Texte ; image et audio sur certains modèles"
+          }
+        ],
+        "note": "Source : [README](https://github.com/Mechres/ocak), consulté le 1er janvier 2027. La passerelle demande une compilation de llama.cpp sur votre machine."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Agent de code sur votre carte.** `ocak connect claude` écrit les réglages de Claude Code ; `opencode` et `pi` fonctionnent de même.",
+          "**Une question sans serveur.** `ocak run --model <fichier.gguf> --prompt \"...\"` affiche la réponse.",
+          "**Grands modèles à experts.** Selon les notes de la v0.22.1, gpt-oss-120b tourne sur une carte 12 Go avec 32 Go de RAM et un SSD NVMe, à quelques tokens par seconde."
         ]
       },
       "security": {
@@ -1234,6 +1490,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Selon le README, `ocak connect` garde une copie `.ocak-backup` du fichier de réglages avant la première modification."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Compiler avec un compilateur de shaders ancien.** Selon le README, ceux d’Ubuntu 22.04 et 24.04 sont trop vieux ; utilisez `glslc` du Vulkan SDK.",
+          "**Attendre la prise en charge de Codex.** `ocak connect` ne le gère pas.",
+          "**Ouvrir le serveur au réseau sans clé.** Une adresse non locale exige `--api-key`.",
+          "**Utiliser HIP sous Windows.** Le README le dit expérimental et recommande Vulkan."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "Pour qui",
@@ -1241,16 +1507,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Utilisateurs de Windows ou Linux avec une carte AMD, Intel ou NVIDIA** qui veulent un moteur GPU sans installer CUDA ni ROCm.",
           "**Développeurs qui pointent Claude Code, OpenCode ou un client OpenAI vers un modèle local** et veulent un seul serveur pour cela.",
           "**Bricoleurs qui lisent du code Rust et de shaders** et comparent volontiers les moteurs sur leur propre carte."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n’avons pas vérifié",
-        "items": [
-          "**Les vitesses annoncées.** Le README montre des vitesses de décodage et une comparaison avec llama.cpp sur la RX 6700 XT de l’éditeur ; PromptQuorum n’a rien mesuré.",
-          "**Windows, NVIDIA et Intel.** Les notes de version v0.19.0 disent que l’éditeur ne les a pas testés pour cette version.",
-          "**Quelle version est à jour.** La page du site que nous avons lue affichait 0.17.0, alors que GitHub liste la 0.19.0 du 25 décembre 2026 ; les versions sont fréquentes.",
-          "**Les informations sur l’entreprise.** Le site ne nomme aucune société et nous n’avons trouvé ni mentions légales ni page de confidentialité ; nous n’indiquons donc aucun lieu."
         ]
       },
       "vsAlternatives": {
@@ -1284,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Environnement en ligne de commande avec bibliothèque de modèles et API compatible OpenAI"
           }
         ],
-        "note": "D’après nos avis et les descriptions des projets eux-mêmes ; aucun n’a été testé face à Ocak."
+        "note": "D’après nos avis et les descriptions des projets."
       },
       "faq": {
         "id": "faq",
@@ -1307,15 +1563,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Ocak mérite un coup d’œil si vous utilisez Windows ou Linux en x86-64 avec une carte graphique récente et voulez un moteur Rust avec son propre code Vulkan. Vérifiez d’abord l’exigence Vulkan 1.3, lisez le script d’installation avant de l’exécuter et considérez les chiffres de vitesse comme ceux de l’éditeur. Cet avis repose sur des sources publiées ; rien n’a été exécuté."
+        "content": "Ocak convient si vous êtes sous Windows ou Linux en x86-64 et voulez un moteur Rust avec son propre code Vulkan pour votre carte AMD, NVIDIA ou Intel. Vérifiez d’abord l’exigence Vulkan, lisez le script avant de le lancer et considérez les vitesses comme des chiffres de l’auteur."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site web d’Ocak](https://ocak.mechres.dev/) — lu le 25 décembre 2026.",
-          "[Dépôt GitHub](https://github.com/Mechres/ocak) — README, documentation du serveur et licence, lus le 25 décembre 2026.",
-          "[Version GitHub v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — publiée le 25 décembre 2026, notes de version."
+          "[Site d’Ocak](https://ocak.mechres.dev/) — consulté le 1er janvier 2027.",
+          "[Dépôt GitHub](https://github.com/Mechres/ocak) — README, documentation serveur et licence, consultés le 1er janvier 2027.",
+          "[Version GitHub v0.22.1](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — publiée le 31 décembre 2026, notes de version."
         ]
       },
       "relatedReading": {
@@ -1331,18 +1587,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "OcakにMac版とARM版はない：先にGPUを確認",
-    "seoTitle": "OcakにMac版とARM版はない：先にGPUを確認",
-    "intro": "Ocakは、Rustで書かれた無料のオープンソースのLLM推論エンジン兼APIサーバーです。独自のVulkanコードでGGUFモデルをグラフィックスカード上で動かし、OpenAI風とAnthropic風のAPIを備えます。このレビューは[公式サイト](https://ocak.mechres.dev/)、[GitHubリポジトリ](https://github.com/Mechres/ocak)と最新リリースを2026年12月25日に読んだ内容に基づいており、PromptQuorumはOcakをインストールもテストもしていません。",
-    "metaDescription": "Ocakのレビュー。独自のVulkanコードを持つRust製LLMエンジンで、対応はWindowsとLinuxのx86-64のみ。インストールスクリプト、GPU要件、確認できなかった点。",
-    "twitterDescription": "Ocakのレビュー：動作するシステム、Vulkan 1.3要件がお使いのグラフィックスカードに意味すること、インストールスクリプトの仕組み、未確認の点をまとめました。",
+    "title": "Ocakレビュー：AMD/NVIDIA/Intel対応LLM",
+    "seoTitle": "Ocakレビュー：AMD/NVIDIA/Intel対応LLM",
+    "intro": "OcakはRustで書かれた無料のオープンソースLLM推論エンジン兼APIサーバーです。開発者によれば最大の特長は、CUDA・ROCm・llama.cppなしで、独自のVulkanコードによりAMD・NVIDIA・IntelのGPU上でGGUFモデルを動かせることです。本レビューは[公式サイト](https://ocak.mechres.dev/)と[GitHubリポジトリ](https://github.com/Mechres/ocak)（2027年1月1日確認）に基づきます。",
+    "metaDescription": "Ocakレビュー：独自のVulkanカーネルでGGUFモデルをAMD・NVIDIA・IntelのGPUで動かす無料のRust製LLMエンジン。導入手順、必要な環境、注意点。",
+    "twitterDescription": "Ocakレビュー：CUDAやROCmの代わりに独自のVulkanコード。導入手順、ハードウェア、対応モデル、代替ツール。",
     "audience": "WindowsまたはLinuxでAMD、Intel、NVIDIAのグラフィックスカードを使い、Ocakに必要なもの、導入されるもの、開発元自身の主張がどれかを知りたい方。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1359,17 +1615,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**OcakはWindowsとLinuxのx86-64向けの推論エンジン兼サーバーで、Mac版もARM版もありません。** **Vulkan 1.3対応のグラフィックスドライバーが必要で、なければ低速なCPUモードのみとなります。**",
+    "leadAnswerBlock": "**開発者によると、OcakはCUDA・ROCm・llama.cppを入れなくても、独自のVulkanコードでAMD・NVIDIA・IntelのGPU上でGGUFモデルを動かします。****WindowsとLinuxのx86-64で動作し、Vulkan 1.3ドライバーが必要で、代替としてCPUモードがあります。**",
     "quickAnswerTop": {
       "ja": {
         "question": "Ocakは自分のパソコンで動きますか？",
-        "answer": "x86-64プロセッサーのWindowsまたはLinuxのパソコンに限られます。公式サイトによると、macOSやApple Silicon向けのバージョンも、ARM64のバイナリもありません。グラフィックスカードについては、READMEが16ビット浮動小数点と8ビット整数に対応したVulkan 1.3ドライバーを求めており、古いカードは拒否されますが、CPUモードを使えます。",
+        "answer": "x86-64プロセッサーを搭載したWindowsまたはLinuxのPCなら動きます。READMEによれば、Vulkan 1.3対応のグラフィックドライバーが必要で、CPUバックエンドも使えます。公式サイトによると、macOS・Apple Silicon版とARM64バイナリはありません。",
         "bullets": [
           "無料で、MITライセンスのオープンソースです。",
           "READMEにはLinuxとWindows向けのインストーラーとソースからのビルドが載っています。",
           "サーバーは既定で127.0.0.1のポート8090で待ち受けます。"
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1390,20 +1646,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Ocakの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "対応環境とグラフィックスカード",
         "anchor": "platforms"
+      },
+      {
+        "label": "対応するローカルモデル",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
       },
       {
         "label": "インストールスクリプト、ネットワーク、アクセス",
         "anchor": "security"
       },
       {
-        "label": "向いている人",
-        "anchor": "who-should-use"
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "確認できなかった点",
-        "anchor": "who-should-not-use"
+        "label": "向いている人",
+        "anchor": "who-should-use"
       },
       {
         "label": "競合と代替",
@@ -1442,30 +1710,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "現在のバージョン：0.19.0、2026年12月25日にGitHubで公開。",
-          "対応環境：x86-64のWindowsとLinuxのみ。Vulkan 1.3とCPUへの代替モードあり。",
-          "費用：MITライセンスで無料。",
-          "開発元：サイトに運営者として企業名も個人名も記載がありません。"
+          "最新版：2026年12月31日にGitHubで公開されたバージョン0.22.1。",
+          "GPU：AMD・NVIDIA・Intel向けの独自Vulkanコード。CUDAやROCmは不要。",
+          "対応環境：x86-64のWindowsとLinux。",
+          "料金：MITライセンスで無料。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "公開情報のみに基づき、2026年12月25日に読みました。PromptQuorumは何もインストール・実行していないため、速度、安定性、対応カードは評価しておらず、記載の速度は開発元のものです。"
+            "text": "PromptQuorumはOcakを実機で試していません。本レビューはプロジェクトの公開情報（2027年1月1日確認）に基づきます。速度の数値は開発者によるものです。"
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Ocakをインストールする前に",
-        "content": "**実行する前に、お使いの環境を確認し、インストールスクリプトを読んでください。**",
+        "content": "**実行前に自分の環境を確認し、インストールスクリプトを読んでください。**",
         "items": [
-          "環境：x86-64のWindowsまたはLinuxのみ。[公式サイト](https://ocak.mechres.dev/)によると、macOSやApple Silicon向けも、ARM64のバイナリもありません。",
-          "グラフィックスドライバー：[README](https://github.com/Mechres/ocak)は、16ビット浮動小数点、8ビット整数、8ビットストレージに対応したVulkan 1.3を求めます。GTX 750 Tiのような古いカードは拒否され、低速な代替として`--backend cpu`があります。",
-          "インストールコマンド：1行インストーラーはGitHubのスクリプトをそのままシェルに渡します。先にリポジトリの`install.sh`または`install.ps1`を開いて確認してください。",
-          "リリースノート：[v0.19.0のリリース](https://github.com/Mechres/ocak/releases/tag/v0.19.0)によると、開発元はこのリリースでWindows、NVIDIA、Intelをテストしていません。",
-          "このページの追加点：対応環境の制限、インストールスクリプトの注意点、4つの代替ツールを1か所にまとめました。"
-        ],
-        "note": "2026年12月25日に読みました。PromptQuorumはOcakをインストールもテストもしていません。"
+          "システム：x86-64プロセッサーのWindowsまたはLinux。[公式サイト](https://ocak.mechres.dev/)によると、macOS・Apple Silicon版とARM64バイナリはありません。",
+          "グラフィックドライバー：[README](https://github.com/Mechres/ocak)は8ビット整数と8ビットストレージに対応したVulkan 1.3を求めています。遅めの代替は`--backend cpu`です。GTX 750 Tiのような16ビット浮動小数点非対応の旧型カードでも、Qwen4以外は動きます。",
+          "インストールコマンド：ワンライナーはGitHubのスクリプトをそのままシェルに流します。先にリポジトリの`install.sh`または`install.ps1`を確認してください。",
+          "開発元：サイトには運営する会社や個人の記載がなく、プライバシーポリシーや特定商取引法表記に当たるページも見つかりませんでした。"
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -1520,18 +1786,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "無料"
           }
         ],
-        "note": "コマンドとパスはREADMEによるもので、2026年12月25日に読みました。読んだサイトのページはバージョン0.17.0を示していましたが、GitHub Releasesには2026年12月25日付の0.19.0があります。"
+        "note": "コマンドとパスはREADME（2027年1月1日確認）に基づきます。最新版は2026年12月31日の0.22.1です。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Ocakの導入手順",
+        "content": [
+          "**順序はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "ワンライナーでインストールするか、GitHub Releasesのアーカイブを展開します。",
+          "`ocak hw`で、Ocakが認識するハードウェアを確認します。",
+          "`ocak chat`を実行するか、`ocakd`を起動して`http://127.0.0.1:8090`を開きます。どちらもGPU・RAM・空き容量に合うモデルを2～3個提案します。",
+          "ダウンロード前に`ocak assess owner/repo:Q4_K_M`で確認し、`ocak pull owner/repo`で取得します。",
+          "OpenAI互換クライアントを`http://127.0.0.1:8090/v1`に向けるか、Claude Code向けに`ocak connect claude`を実行します。"
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "対応環境とグラフィックスカード",
         "content": [
           "**OcakはWindowsとLinuxでVulkanを対象とし、READMEは検証したカードを挙げています。** 開発元は12 GBのAMD Radeon RX 6700 XTで開発しています。READMEは他のAMDカード、Intel Iris Xe、NVIDIAカードも挙げ、Windowsでの確認にはRTX 3080 TiとRX 7600 XTを使ったとしています。",
-          "AMD向けのHIPバックエンドはLinuxのみで、Windowsでは大型のMixture-of-ExpertsモデルでVulkanが遅いとREADMEにあります。ドライバー経由でのGPU温度や電力の読み取りもLinuxのみです。"
+          "AMD向けのHIPバックエンドはLinuxで開発されており、READMEはWindowsでは実験的としています。Windowsで負荷・温度・電力を表示できるのはNVIDIAカードで、AMDとIntelはまだ対応していません。"
         ],
         "items": [
-          "READMEの速度表とllama.cppとの比較は開発元のテストマシンによるもので、PromptQuorumは再現していません。",
-          "読んだ時点で開いていたGitHubのIssueには、RDNA4カードでのデバイスロストエラーと、Vulkanでのメモリ不足の報告があります。"
+          "READMEの速度表とllama.cppとの比較は、開発者のテスト機の結果です。",
+          "未解決のIssueは利用者の報告です。RDNA4カードでのデバイスロストエラーや、16GBカードで非常に長いコンテキストを使うとメモリ不足になる例があります。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応するローカルモデル",
+        "columns": [
+          "項目",
+          "READMEの記載"
+        ],
+        "rows": [
+          {
+            "項目": "形式",
+            "READMEの記載": "Hugging Faceなどで入手できるGGUF"
+          },
+          {
+            "項目": "アーキテクチャ",
+            "READMEの記載": "50種類をネイティブ実行"
+          },
+          {
+            "項目": "ファミリー",
+            "READMEの記載": "Qwen、Gemma、Llama、gpt-oss、Mistralなど"
+          },
+          {
+            "項目": "その他のモデル",
+            "READMEの記載": "管理されたllama-serverブリッジ経由"
+          },
+          {
+            "項目": "入力",
+            "READMEの記載": "テキスト。一部モデルは画像・音声も可"
+          }
+        ],
+        "note": "出典：[README](https://github.com/Mechres/ocak)（2027年1月1日確認）。ブリッジには自分のPCでビルドしたllama.cppが必要です。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**自分のGPUでコーディングエージェント。** `ocak connect claude`がClaude Codeの設定を書き込みます。`opencode`と`pi`も同様です。",
+          "**サーバーなしで一問。** `ocak run --model <file.gguf> --prompt \"...\"`で回答を表示します。",
+          "**大きなMoEモデル。** v0.22.1のリリースノートによると、12GBカード、32GB RAM、NVMe SSDでgpt-oss-120bが毎秒数トークンで動きます。"
         ]
       },
       "security": {
@@ -1546,6 +1866,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "READMEによると、`ocak connect`は最初の変更の前に設定ファイルの`.ocak-backup`コピーを残します。"
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**古いシェーダーコンパイラーでビルドする。** READMEによるとUbuntu 22.04/24.04の付属版は古すぎます。Vulkan SDKの`glslc`を使ってください。",
+          "**Codexが使えると考える。** `ocak connect`は対応していません。",
+          "**キーなしでサーバーをネットワークに公開する。** ループバック以外のアドレスには`--api-key`が必要です。",
+          "**WindowsでHIPを使う。** READMEは実験的とし、Vulkanを勧めています。"
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "向いている人",
@@ -1553,16 +1883,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**AMD、Intel、NVIDIAのカードを使うWindowsまたはLinuxのユーザー**で、CUDAやROCmを入れずにGPUエンジンを使いたい方。",
           "**Claude Code、OpenCode、OpenAIクライアントをローカルモデルに向ける開発者**で、そのためのサーバーを1つ用意したい方。",
           "**Rustやシェーダーのコードを読める愛好家**で、自分のカードでエンジンを比べたい方。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかった点",
-        "items": [
-          "**速度の主張。** READMEは開発元のRX 6700 XTでのデコード速度とllama.cppとの比較を示しています。PromptQuorumは何も測定していません。",
-          "**Windows、NVIDIA、Intel。** v0.19.0のリリースノートによると、開発元はこのリリースでこれらをテストしていません。",
-          "**どのバージョンが最新か。** 読んだサイトのページは0.17.0でしたが、GitHubには2026年12月25日付の0.19.0があり、リリースは頻繁です。",
-          "**会社情報。** サイトに企業名はなく、法的表示やプライバシーのページも見つからなかったため、所在地は記載しません。"
         ]
       },
       "vsAlternatives": {
@@ -1596,7 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "モデルライブラリとOpenAI互換APIを持つコマンドラインのランタイム"
           }
         ],
-        "note": "当サイトのレビューと各プロジェクトの説明に基づいています。いずれもOcakとの比較テストはしていません。"
+        "note": "当サイトのレビューと各プロジェクトの説明に基づきます。"
       },
       "faq": {
         "id": "faq",
@@ -1619,15 +1939,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "結論",
-        "content": "x86-64のWindowsまたはLinuxで比較的新しいグラフィックスカードを使い、独自のVulkanコードを持つRust製エンジンを試したいなら、Ocakは見る価値があります。まずVulkan 1.3の要件を確認し、実行前にインストールスクリプトを読み、速度の数値は開発元自身のものとして扱ってください。このレビューは公開情報に基づいており、実行はしていません。"
+        "content": "x86-64のWindowsかLinuxで、AMD・NVIDIA・IntelのGPU向けに独自のVulkanコードを持つRust製エンジンを探しているなら、Ocakは有力な選択肢です。まずVulkanの要件を確認し、実行前にスクリプトを読み、速度の数値は開発者によるものとして受け取ってください。"
       },
       "sources": {
         "id": "sources",
         "title": "出典",
         "items": [
-          "[Ocak公式サイト](https://ocak.mechres.dev/) — 2026年12月25日に閲覧。",
-          "[GitHubリポジトリ](https://github.com/Mechres/ocak) — README、サーバーのドキュメント、ライセンスを2026年12月25日に閲覧。",
-          "[GitHubリリースv0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — 2026年12月25日公開、リリースノート。"
+          "[Ocak公式サイト](https://ocak.mechres.dev/) — 2027年1月1日確認。",
+          "[GitHubリポジトリ](https://github.com/Mechres/ocak) — README、サーバー文書、ライセンス（2027年1月1日確認）。",
+          "[GitHubリリースv0.22.1](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — 2026年12月31日公開のリリースノート。"
         ]
       },
       "relatedReading": {
@@ -1643,18 +1963,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak 没有 Mac 和 ARM 版：先查显卡",
-    "seoTitle": "Ocak 没有 Mac 和 ARM 版：先查显卡",
-    "intro": "Ocak 是用 Rust 编写的免费开源 LLM 推理引擎和 API 服务器。它用自有的 Vulkan 代码在显卡上运行 GGUF 模型，并提供 OpenAI 和 Anthropic 风格的 API。本评价基于[官网](https://ocak.mechres.dev/)、[GitHub 仓库](https://github.com/Mechres/ocak)及其最新发布版，阅读于2026年12月25日；PromptQuorum 没有安装或测试过 Ocak。",
-    "metaDescription": "Ocak 评价：用 Rust 编写、带自有 Vulkan 代码的 LLM 引擎，仅支持 x86-64 的 Windows 和 Linux。安装脚本、显卡要求和未能核实的内容。",
-    "twitterDescription": "Ocak 评价：它能在哪些系统运行、Vulkan 1.3 要求对你的显卡意味着什么、安装脚本如何工作，以及哪些内容尚未核实。",
+    "title": "Ocak 评测：AMD/NVIDIA/Intel 显卡 LLM",
+    "seoTitle": "Ocak 评测：AMD/NVIDIA/Intel 显卡 LLM",
+    "intro": "Ocak 是用 Rust 编写的免费开源 LLM 推理引擎和 API 服务器。据作者介绍，它的亮点是：用自带的 Vulkan 代码在 AMD、NVIDIA 和 Intel 显卡上运行 GGUF 模型，无需 CUDA、ROCm 或 llama.cpp。本评测依据[官方网站](https://ocak.mechres.dev/)和[GitHub 仓库](https://github.com/Mechres/ocak)，于 2027 年 1 月 1 日查阅。",
+    "metaDescription": "Ocak 评测：免费的 Rust LLM 引擎，用自带 Vulkan 内核在 AMD、NVIDIA、Intel 显卡上运行 GGUF 模型。安装步骤、硬件要求与限制。",
+    "twitterDescription": "Ocak 评测：以自带 Vulkan 代码替代 CUDA 或 ROCm，安装步骤、硬件要求、模型支持与替代方案。",
     "audience": "在 Windows 或 Linux 上使用 AMD、Intel 或 NVIDIA 显卡，想了解 Ocak 需要什么、会安装什么、哪些说法来自开发者自己的读者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1671,17 +1991,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak 是面向 x86-64 的 Windows 和 Linux 的推理引擎与服务器，没有 Mac 或 ARM 版本。** **它需要支持 Vulkan 1.3 的显卡驱动；没有的话只剩速度很慢的 CPU 模式。**",
+    "leadAnswerBlock": "**据作者介绍，Ocak 用自带的 Vulkan 代码在 AMD、NVIDIA 和 Intel 显卡上运行 GGUF 模型，无需安装 CUDA、ROCm 或 llama.cpp。** **它运行于 x86-64 的 Windows 和 Linux，需要 Vulkan 1.3 驱动，并提供 CPU 模式作为后备。**",
     "quickAnswerTop": {
       "zh": {
         "question": "Ocak 能在我的电脑上运行吗？",
-        "answer": "只有 x86-64 处理器的 Windows 或 Linux 电脑可以。官网称没有 macOS 或 Apple Silicon 版本，也没有 ARM64 程序。对于显卡，README 要求支持 16 位浮点和 8 位整数的 Vulkan 1.3 驱动；较旧的显卡会被拒绝，但可使用 CPU 模式。",
+        "answer": "只要是 x86-64 处理器的 Windows 或 Linux 电脑即可：README 称需要 Vulkan 1.3 显卡驱动，也可以使用 CPU 后端。官网说明没有 macOS 或 Apple Silicon 版本，也没有 ARM64 可执行文件。",
         "bullets": [
           "免费，采用 MIT 许可证开源。",
           "README 列出了 Linux 和 Windows 的安装程序以及从源码构建的方式。",
           "服务器默认监听 127.0.0.1，端口 8090。"
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -1702,20 +2022,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Ocak",
+        "anchor": "setup"
+      },
+      {
         "label": "平台与显卡",
         "anchor": "platforms"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
         "label": "安装脚本、网络与访问",
         "anchor": "security"
       },
       {
-        "label": "适合谁",
-        "anchor": "who-should-use"
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "我们无法核实的内容",
-        "anchor": "who-should-not-use"
+        "label": "适合谁",
+        "anchor": "who-should-use"
       },
       {
         "label": "竞品与替代方案",
@@ -1754,30 +2086,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "当前版本：0.19.0，2026年12月25日在 GitHub 发布。",
-          "平台：仅限 x86-64 的 Windows 和 Linux，需要 Vulkan 1.3，另有 CPU 备用模式。",
-          "费用：MIT 许可证，免费。",
-          "开发者：官网未列出任何公司或个人作为运营方。"
+          "当前版本：0.22.1，2026 年 12 月 31 日发布于 GitHub。",
+          "显卡：自带 Vulkan 代码，支持 AMD、NVIDIA、Intel；无需 CUDA 或 ROCm。",
+          "平台：x86-64 的 Windows 和 Linux。",
+          "价格：MIT 许可，免费。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "仅基于已公开的资料，阅读于2026年12月25日。PromptQuorum 没有安装或运行任何内容，因此未评估速度、稳定性和显卡支持；文中的速度均为开发者自己的数据。"
+            "text": "PromptQuorum 没有上手实测过 Ocak。本评测依据项目公开资料（2027 年 1 月 1 日查阅）；速度数据来自作者本人。"
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "安装 Ocak 之前",
-        "content": "**运行之前，请先确认你的系统，并阅读安装脚本。**",
+        "content": "**运行前请确认系统环境，并先阅读安装脚本。**",
         "items": [
-          "系统：仅限 x86-64 的 Windows 或 Linux；据[官网](https://ocak.mechres.dev/)，没有 macOS 或 Apple Silicon 版本，也没有 ARM64 程序。",
-          "显卡驱动：[README](https://github.com/Mechres/ocak) 要求支持 16 位浮点、8 位整数和 8 位存储的 Vulkan 1.3；GTX 750 Ti 等较旧显卡会被拒绝，`--backend cpu` 是较慢的备用方案。",
-          "安装命令：一行安装程序会把 GitHub 上的脚本直接交给你的 shell；请先在仓库中打开 `install.sh` 或 `install.ps1` 查看。",
-          "发布说明：据 [v0.19.0 发布版](https://github.com/Mechres/ocak/releases/tag/v0.19.0)，开发者在该版本中没有测试 Windows、NVIDIA 和 Intel。",
-          "本页补充：平台限制、安装脚本的注意事项，以及四个替代方案。"
-        ],
-        "note": "阅读于2026年12月25日；PromptQuorum 没有安装或测试过 Ocak。"
+          "系统：x86-64 处理器的 Windows 或 Linux；[官网](https://ocak.mechres.dev/)称没有 macOS 或 Apple Silicon 版本，也没有 ARM64 可执行文件。",
+          "显卡驱动：[README](https://github.com/Mechres/ocak) 要求 Vulkan 1.3，且支持 8 位整数与 8 位存储；较慢的后备方案是 `--backend cpu`。GTX 750 Ti 这类不支持 16 位浮点的旧卡也能用，但不能运行 Qwen4。",
+          "安装命令：单行安装命令会把 GitHub 上的脚本直接送入你的终端；请先在仓库中查看 `install.sh` 或 `install.ps1`。",
+          "作者信息：网站没有写明运营公司或个人，我们也未找到隐私政策或法律声明页面。"
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -1785,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Ocak 是 LLM 推理引擎和 API 服务器，本身不是聊天应用：它负责加载模型，对话由你的其他工具完成。** 据 [README](https://github.com/Mechres/ocak)，它用 Rust 从零编写，通过自有的 Vulkan 计算代码在显卡上运行 GGUF 模型，在 Linux 上有可选的 HIP 后端，并有 x86-64 的 CPU 备用模式。源码在 GitHub 上，采用 MIT 许可证。",
           "服务器提供 OpenAI 风格的聊天、补全、嵌入和音频端点，以及 Anthropic 风格的消息接口；`/ui` 提供内置网页，含聊天、模型菜单和 Hugging Face 下载页面。`ocak connect` 命令会为 Claude Code、OpenCode 和 Pi 写入设置；README 称不支持 Codex。",
-          "据 README，列出的 43 种架构之外的模型可以通过受管的 `llama-server` 桥接提供，但这需要你的电脑上有 llama.cpp 的构建。"
+          "据 README，列出的 50 种架构之外的模型可以通过受管的 `llama-server` 桥接提供，但这需要你的电脑上有 llama.cpp 的构建。"
         ]
       },
       "getIt": {
@@ -1832,18 +2162,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "免费"
           }
         ],
-        "note": "命令和路径依据 README，阅读于2026年12月25日。我们读到的官网页面显示版本 0.17.0，而 GitHub Releases 列有2026年12月25日的 0.19.0。"
+        "note": "命令与路径依据 README（2027 年 1 月 1 日查阅）。最新版本为 2026 年 12 月 31 日发布的 0.22.1。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Ocak",
+        "content": [
+          "**步骤顺序依据 README。**"
+        ],
+        "numberedItems": [
+          "用单行脚本安装，或解压 GitHub Releases 中的压缩包。",
+          "运行 `ocak hw`，查看 Ocak 识别到的硬件。",
+          "运行 `ocak chat`，或启动 `ocakd` 后打开 `http://127.0.0.1:8090`；两者都会推荐两三个适合你显卡、内存和磁盘空间的模型。",
+          "下载前用 `ocak assess owner/repo:Q4_K_M` 检查，再用 `ocak pull owner/repo` 下载。",
+          "把兼容 OpenAI 的客户端指向 `http://127.0.0.1:8090/v1`，或运行 `ocak connect claude` 接入 Claude Code。"
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "平台与显卡",
         "content": [
           "**Ocak 在 Windows 和 Linux 上以 Vulkan 为目标，README 列出了验证过的显卡。** 开发者在 12 GB 的 AMD Radeon RX 6700 XT 上开发；README 还列出其他 AMD 显卡、Intel Iris Xe 和 NVIDIA 显卡，并称 Windows 上的验证使用了 RTX 3080 Ti 和 RX 7600 XT。",
-          "面向 AMD 的 HIP 后端只能在 Linux 上使用；README 称在 Windows 上，运行大型混合专家模型时 Vulkan 更慢。通过驱动读取 GPU 温度和功耗同样只限 Linux。"
+          "面向 AMD 的 HIP 后端在 Linux 上开发，README 称其在 Windows 上属于实验功能。在 Windows 上，NVIDIA 显卡可显示实时负载、温度和功耗，AMD 和 Intel 显卡暂不支持。"
         ],
         "items": [
-          "README 中的速度表以及与 llama.cpp 的对比来自开发者自己的测试机器；PromptQuorum 没有复现。",
-          "阅读时 GitHub 上未关闭的 issue 包括 RDNA4 显卡上的设备丢失错误和 Vulkan 下的显存不足报告。"
+          "README 中的速度表和与 llama.cpp 的对比来自作者自己的测试机。",
+          "未关闭的 Issue 属于用户报告：RDNA4 显卡上的设备丢失错误，以及 16 GB 显卡在超长上下文下显存不足。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "项目",
+          "README 的说明"
+        ],
+        "rows": [
+          {
+            "项目": "格式",
+            "README 的说明": "GGUF 文件，如来自 Hugging Face"
+          },
+          {
+            "项目": "架构",
+            "README 的说明": "原生支持 50 种"
+          },
+          {
+            "项目": "系列",
+            "README 的说明": "Qwen、Gemma、Llama、gpt-oss、Mistral 等"
+          },
+          {
+            "项目": "其他模型",
+            "README 的说明": "通过托管的 llama-server 桥接"
+          },
+          {
+            "项目": "输入",
+            "README 的说明": "文本；部分模型支持图像和音频"
+          }
+        ],
+        "note": "来源：[README](https://github.com/Mechres/ocak)（2027 年 1 月 1 日查阅）。桥接需要本机编译好的 llama.cpp。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**在自己的显卡上跑编程代理。** `ocak connect claude` 会写入 Claude Code 配置；`opencode` 和 `pi` 同理。",
+          "**不启服务器问一个问题。** `ocak run --model <file.gguf> --prompt \"...\"` 直接输出答案。",
+          "**大型混合专家模型。** 据 v0.22.1 发布说明，gpt-oss-120b 可在 12 GB 显卡、32 GB 内存加 NVMe 固态硬盘上运行，速度为每秒几个 token。"
         ]
       },
       "security": {
@@ -1858,6 +2242,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据 README，`ocak connect` 在首次修改前会保留设置文件的 `.ocak-backup` 副本。"
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**用过旧的着色器编译器构建。** README 称 Ubuntu 22.04 和 24.04 自带版本过旧；请使用 Vulkan SDK 中的 `glslc`。",
+          "**以为支持 Codex。** `ocak connect` 不支持。",
+          "**不设密钥就把服务器开放到网络。** 绑定非回环地址需要 `--api-key`。",
+          "**在 Windows 上使用 HIP。** README 称其为实验功能，建议使用 Vulkan。"
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "适合谁",
@@ -1865,16 +2259,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**使用 AMD、Intel 或 NVIDIA 显卡的 Windows 或 Linux 用户**，想要不装 CUDA 或 ROCm 的 GPU 引擎。",
           "**把 Claude Code、OpenCode 或 OpenAI 客户端指向本地模型的开发者**，想为此用一个服务器。",
           "**能读 Rust 和着色器代码的爱好者**，喜欢在自己的显卡上比较引擎。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们无法核实的内容",
-        "items": [
-          "**速度说法。** README 展示了开发者 RX 6700 XT 上的解码速度以及与 llama.cpp 的对比；PromptQuorum 未做任何测量。",
-          "**Windows、NVIDIA 和 Intel。** v0.19.0 的发布说明称，开发者在该版本中没有测试这些平台。",
-          "**哪个版本是最新的。** 我们读到的官网页面显示 0.17.0，而 GitHub 列有2026年12月25日的 0.19.0；发布很频繁。",
-          "**公司信息。** 官网没有提及任何公司，我们也没有找到法律声明或隐私页面，因此不标注所在地。"
         ]
       },
       "vsAlternatives": {
@@ -1908,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "带模型库和 OpenAI 兼容 API 的命令行运行时"
           }
         ],
-        "note": "依据我们的评价和各项目自己的说明；均未与 Ocak 做对比测试。"
+        "note": "依据我们的评测和各项目自己的介绍。"
       },
       "faq": {
         "id": "faq",
@@ -1931,15 +2315,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "如果你在 x86-64 的 Windows 或 Linux 上使用较新的显卡，并想试试带自有 Vulkan 代码的 Rust 引擎，Ocak 值得一看。请先确认 Vulkan 1.3 的要求，运行前先读安装脚本，并把速度数字当作开发者自己的数据。本文基于公开资料，未运行任何程序。"
+        "content": "如果你使用 x86-64 的 Windows 或 Linux，想为 AMD、NVIDIA 或 Intel 显卡找一个自带 Vulkan 代码的 Rust 引擎，Ocak 很合适。请先确认 Vulkan 要求，运行前阅读脚本，并把速度数据看作作者自己的结果。"
       },
       "sources": {
         "id": "sources",
         "title": "来源",
         "items": [
-          "[Ocak 官网](https://ocak.mechres.dev/) — 阅读于2026年12月25日。",
-          "[GitHub 仓库](https://github.com/Mechres/ocak) — README、服务器文档和许可证，阅读于2026年12月25日。",
-          "[GitHub 发布版 v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — 2026年12月25日发布，发布说明。"
+          "[Ocak 官网](https://ocak.mechres.dev/) — 2027 年 1 月 1 日查阅。",
+          "[GitHub 仓库](https://github.com/Mechres/ocak) — README、服务器文档与许可，2027 年 1 月 1 日查阅。",
+          "[GitHub v0.22.1 版本](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — 2026 年 12 月 31 日发布说明。"
         ]
       },
       "relatedReading": {
@@ -1955,18 +2339,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak não tem versão para Mac nem ARM: veja a GPU antes",
-    "seoTitle": "Ocak não tem versão para Mac nem ARM: veja a GPU antes",
-    "intro": "O Ocak é um motor de inferência de LLM e servidor de API gratuito e de código aberto, escrito em Rust. Ele executa modelos GGUF na placa de vídeo com código Vulkan próprio e oferece APIs no estilo da OpenAI e da Anthropic. Esta análise se baseia no [site oficial](https://ocak.mechres.dev/), no [repositório do GitHub](https://github.com/Mechres/ocak) e em sua versão mais recente, lidos em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Ocak.",
-    "metaDescription": "Análise do Ocak: motor LLM em Rust com Vulkan próprio, só para Windows e Linux x86-64. Scripts de instalação, requisitos de GPU e pontos não verificados.",
-    "twitterDescription": "Análise do Ocak: em quais sistemas roda, o que o requisito Vulkan 1.3 significa para sua placa de vídeo, como funcionam os scripts de instalação e o que não foi verificado.",
+    "title": "Ocak Análise: motor LLM em Rust para AMD, NVIDIA e Intel",
+    "seoTitle": "Ocak Análise: motor LLM em Rust para AMD, NVIDIA e Intel",
+    "intro": "O Ocak é um motor de inferência LLM e servidor de API gratuito e de código aberto escrito em Rust. O ponto forte, segundo o autor: executa modelos GGUF em placas AMD, NVIDIA e Intel com o seu próprio código Vulkan, sem CUDA, ROCm ou llama.cpp. Esta análise baseia-se no [site oficial](https://ocak.mechres.dev/) e no [repositório no GitHub](https://github.com/Mechres/ocak), lidos em 1 de janeiro de 2027.",
+    "metaDescription": "Análise do Ocak: motor LLM gratuito em Rust com kernels Vulkan próprios que executa modelos GGUF em AMD, NVIDIA e Intel. Instalação, hardware e limites.",
+    "twitterDescription": "Análise do Ocak: código Vulkan próprio em vez de CUDA ou ROCm, instalação, hardware, modelos e alternativas.",
     "audience": "Pessoas com placa de vídeo AMD, Intel ou NVIDIA no Windows ou Linux que querem saber o que o Ocak exige, o que instala e quais informações vêm do próprio autor.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1983,17 +2367,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Ocak é um motor de inferência com servidor para Windows e Linux em x86-64, sem versão para Mac nem ARM.** **Ele exige um driver gráfico com Vulkan 1.3; sem isso, resta só um modo de CPU lento.**",
+    "leadAnswerBlock": "**Segundo o autor, o Ocak executa modelos GGUF em placas AMD, NVIDIA e Intel com o seu próprio código Vulkan, sem precisar de CUDA, ROCm ou llama.cpp.** **Funciona em Windows e Linux x86-64 e exige um driver Vulkan 1.3, com um modo CPU como alternativa.**",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Ocak vai rodar no meu computador?",
-        "answer": "Só se for um PC com Windows ou Linux e processador x86-64. O site diz que não há versão para macOS nem Apple Silicon e nenhum binário ARM64. Para a placa de vídeo, o README pede um driver Vulkan 1.3 com suporte a ponto flutuante de 16 bits e inteiros de 8 bits; placas mais antigas são recusadas e podem usar um modo de CPU.",
+        "question": "O Ocak funciona no meu computador?",
+        "answer": "Sim num PC com Windows ou Linux e processador x86-64: segundo o README, é preciso um driver gráfico Vulkan 1.3, ou use o backend de CPU. O site diz que não há versão para macOS ou Apple Silicon nem binário ARM64.",
         "bullets": [
           "É gratuito e de código aberto sob a licença MIT.",
           "O README lista instaladores para Linux e Windows e a compilação a partir do código-fonte.",
           "O servidor escuta por padrão em 127.0.0.1, porta 8090."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2014,20 +2398,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Ocak",
+        "anchor": "setup"
+      },
+      {
         "label": "Plataformas e placas de vídeo",
         "anchor": "platforms"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Scripts de instalação, rede e acesso",
         "anchor": "security"
       },
       {
-        "label": "Para quem serve",
-        "anchor": "who-should-use"
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
+        "label": "Para quem serve",
+        "anchor": "who-should-use"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -2066,30 +2462,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Versão atual: 0.19.0, publicada em 25 de dezembro de 2026 no GitHub.",
-          "Plataformas: só Windows e Linux em x86-64, com Vulkan 1.3 e um modo de CPU alternativo.",
-          "Custo: gratuito sob a licença MIT.",
-          "Autor: o site não cita nenhuma empresa nem pessoa como responsável."
+          "Versão atual: 0.22.1, publicada em 31 de dezembro de 2026 no GitHub.",
+          "Gráficos: código Vulkan próprio para placas AMD, NVIDIA e Intel; sem necessidade de CUDA ou ROCm.",
+          "Plataformas: Windows e Linux em x86-64.",
+          "Preço: gratuito sob a licença MIT."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Baseado apenas em fontes publicadas, lidas em 25 de dezembro de 2026. A PromptQuorum não instalou nem executou nada, então velocidade, estabilidade e suporte a placas não foram avaliados; as velocidades citadas são do próprio autor."
+            "text": "O PromptQuorum não testou o Ocak na prática. Esta análise baseia-se nas fontes publicadas do projeto, lidas em 1 de janeiro de 2027; os números de velocidade são do autor."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Antes de instalar o Ocak",
-        "content": "**Confira seu sistema e leia o script de instalação antes de executá-lo.**",
+        "content": "**Verifique o seu sistema e leia o script de instalação antes de o executar.**",
         "items": [
-          "Sistema: só Windows ou Linux com processador x86-64; segundo o [site](https://ocak.mechres.dev/), não há versão para macOS nem Apple Silicon e nenhum binário ARM64.",
-          "Driver gráfico: o [README](https://github.com/Mechres/ocak) exige Vulkan 1.3 com suporte a ponto flutuante de 16 bits, inteiros de 8 bits e armazenamento de 8 bits; placas antigas como a GTX 750 Ti são recusadas, e `--backend cpu` é a alternativa lenta.",
-          "Comando de instalação: os instaladores de uma linha enviam um script do GitHub direto ao seu shell; abra antes `install.sh` ou `install.ps1` no repositório.",
-          "Notas da versão: segundo a [versão v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0), o autor não testou Windows, NVIDIA nem Intel nessa versão.",
-          "O que esta página acrescenta: os limites de plataforma, o aviso sobre o script de instalação e quatro alternativas em um só lugar."
-        ],
-        "note": "Lido em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Ocak."
+          "Sistema: Windows ou Linux com processador x86-64; o [site](https://ocak.mechres.dev/) diz que não há versão para macOS ou Apple Silicon nem binário ARM64.",
+          "Driver gráfico: o [README](https://github.com/Mechres/ocak) pede Vulkan 1.3 com inteiros de 8 bits e armazenamento de 8 bits; `--backend cpu` é a alternativa mais lenta. Placas antigas sem ponto flutuante de 16 bits, como a GTX 750 Ti, também funcionam, exceto com Qwen4.",
+          "Comando de instalação: os instaladores de uma linha enviam um script do GitHub para o seu shell; abra antes o `install.sh` ou `install.ps1` no repositório.",
+          "Autor: o site não indica nenhuma empresa ou pessoa como responsável, e não encontrámos política de privacidade nem ficha legal."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -2097,7 +2491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**O Ocak é um motor de inferência de LLM com servidor de API, não um aplicativo de chat por si só: ele carrega o modelo e suas outras ferramentas conversam.** Segundo o [README](https://github.com/Mechres/ocak), foi escrito do zero em Rust e executa modelos GGUF na placa de vídeo com código de computação Vulkan próprio, com um backend HIP opcional no Linux e um modo de CPU x86-64 alternativo. O código-fonte está no GitHub sob a licença MIT.",
           "O servidor oferece pontos de acesso no estilo OpenAI para chat, completions, embeddings e áudio, mensagens no estilo Anthropic e uma página web integrada em `/ui` com chat, menu de modelos e uma página de downloads do Hugging Face. O comando `ocak connect` grava as configurações para Claude Code, OpenCode e Pi; segundo o README, o Codex não é compatível.",
-          "Modelos fora das 43 arquiteturas listadas podem ser atendidos por uma ponte `llama-server` gerenciada, segundo o README, que exige uma compilação do llama.cpp na sua máquina."
+          "Modelos fora das 50 arquiteturas listadas podem ser atendidos por uma ponte `llama-server` gerenciada, segundo o README, que exige uma compilação do llama.cpp na sua máquina."
         ]
       },
       "getIt": {
@@ -2144,18 +2538,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "Grátis"
           }
         ],
-        "note": "Comandos e caminhos conforme o README, lidos em 25 de dezembro de 2026. A página do site que lemos mostrava a versão 0.17.0, enquanto o GitHub Releases lista a 0.19.0 de 25 de dezembro de 2026."
+        "note": "Comandos e caminhos segundo o README, lido em 1 de janeiro de 2027. A versão mais recente é a 0.22.1, de 31 de dezembro de 2026."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Ocak",
+        "content": [
+          "**A ordem segue o README.**"
+        ],
+        "numberedItems": [
+          "Instale com o script de uma linha ou extraia o arquivo dos GitHub Releases.",
+          "Execute `ocak hw` para ver o que o Ocak deteta na sua máquina.",
+          "Execute `ocak chat`, ou inicie `ocakd` e abra `http://127.0.0.1:8090`; ambos sugerem dois ou três modelos adequados à placa, à RAM e ao espaço livre.",
+          "Verifique um modelo antes de o descarregar com `ocak assess owner/repo:Q4_K_M` e obtenha-o com `ocak pull owner/repo`.",
+          "Aponte um cliente compatível com OpenAI para `http://127.0.0.1:8090/v1`, ou use `ocak connect claude` para o Claude Code."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "Plataformas e placas de vídeo",
         "content": [
           "**O Ocak mira o Vulkan no Windows e no Linux, e o README nomeia as placas em que foi verificado.** O autor desenvolve em uma AMD Radeon RX 6700 XT de 12 GB; o README cita também outras placas AMD, a Intel Iris Xe e placas NVIDIA, e diz que as verificações no Windows usaram uma RTX 3080 Ti e uma RX 7600 XT.",
-          "O backend HIP para AMD funciona só no Linux, e no Windows o README diz que o Vulkan é mais lento com modelos grandes de mistura de especialistas. Ler a temperatura e a potência da GPU pelo driver também é exclusivo do Linux."
+          "O backend HIP para AMD é desenvolvido no Linux; o README chama-lhe experimental no Windows. No Windows, as leituras de carga, temperatura e consumo funcionam em placas NVIDIA, ainda não em AMD e Intel."
         ],
         "items": [
-          "As tabelas de velocidade do README e sua comparação com o llama.cpp vêm da máquina de testes do autor; a PromptQuorum não as repetiu.",
-          "Entre as issues abertas no GitHub no momento da leitura há um erro de dispositivo perdido em uma placa RDNA4 e um relato de falta de memória no Vulkan."
+          "As tabelas de velocidade do README e a comparação com o llama.cpp vêm da máquina de testes do autor.",
+          "Os problemas em aberto são relatos de utilizadores: um erro de dispositivo perdido numa placa RDNA4 e falta de memória numa placa de 16 GB com contexto muito longo."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "columns": [
+          "Aspeto",
+          "Segundo o README"
+        ],
+        "rows": [
+          {
+            "Aspeto": "Formato",
+            "Segundo o README": "Ficheiros GGUF, p. ex. do Hugging Face"
+          },
+          {
+            "Aspeto": "Arquiteturas",
+            "Segundo o README": "50 executadas nativamente"
+          },
+          {
+            "Aspeto": "Famílias",
+            "Segundo o README": "Qwen, Gemma, Llama, gpt-oss, Mistral e outras"
+          },
+          {
+            "Aspeto": "Outros modelos",
+            "Segundo o README": "Através de uma ponte llama-server gerida"
+          },
+          {
+            "Aspeto": "Entradas",
+            "Segundo o README": "Texto; imagem e áudio em alguns modelos"
+          }
+        ],
+        "note": "Fonte: [README](https://github.com/Mechres/ocak), lido em 1 de janeiro de 2027. A ponte precisa de uma compilação do llama.cpp na sua máquina."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Agente de programação na sua placa.** `ocak connect claude` grava as definições do Claude Code; `opencode` e `pi` funcionam da mesma forma.",
+          "**Uma pergunta sem servidor.** `ocak run --model <ficheiro.gguf> --prompt \"...\"` mostra a resposta.",
+          "**Grandes modelos de mistura de especialistas.** Segundo as notas da v0.22.1, o gpt-oss-120b corre numa placa de 12 GB com 32 GB de RAM e SSD NVMe, a poucos tokens por segundo."
         ]
       },
       "security": {
@@ -2170,6 +2618,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Segundo o README, o `ocak connect` guarda uma cópia `.ocak-backup` do arquivo de configurações antes da primeira alteração."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Compilar com um compilador de shaders antigo.** Segundo o README, os do Ubuntu 22.04 e 24.04 são demasiado antigos; use o `glslc` do Vulkan SDK.",
+          "**Esperar que o Codex funcione.** O `ocak connect` não o suporta.",
+          "**Abrir o servidor à rede sem chave.** Um endereço não local exige `--api-key`.",
+          "**Usar HIP no Windows.** O README chama-lhe experimental e recomenda Vulkan."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "Para quem serve",
@@ -2177,16 +2635,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Usuários de Windows ou Linux com placa AMD, Intel ou NVIDIA** que querem um motor de GPU sem instalar CUDA nem ROCm.",
           "**Desenvolvedores que apontam o Claude Code, o OpenCode ou um cliente OpenAI para um modelo local** e querem um servidor para isso.",
           "**Entusiastas que leem código Rust e de shaders** e gostam de comparar motores na própria placa."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Afirmações de velocidade.** O README mostra velocidades de decodificação e uma comparação com o llama.cpp na RX 6700 XT do autor; a PromptQuorum não mediu nada.",
-          "**Windows, NVIDIA e Intel.** As notas da versão v0.19.0 dizem que o autor não os testou nessa versão.",
-          "**Qual versão é a atual.** A página do site que lemos mostrava 0.17.0, enquanto o GitHub lista a 0.19.0 de 25 de dezembro de 2026; as versões são frequentes.",
-          "**Dados da empresa.** O site não cita nenhuma empresa e não encontramos aviso legal nem página de privacidade, então não indicamos localização."
         ]
       },
       "vsAlternatives": {
@@ -2220,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Ambiente de linha de comando com biblioteca de modelos e API compatível com OpenAI"
           }
         ],
-        "note": "Baseado em nossas análises e nas descrições dos próprios projetos; nenhum foi testado em comparação com o Ocak."
+        "note": "Com base nas nossas análises e nas descrições dos projetos."
       },
       "faq": {
         "id": "faq",
@@ -2243,15 +2691,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Ocak vale uma olhada se você usa Windows ou Linux em x86-64 com uma placa de vídeo recente e quer um motor em Rust com código Vulkan próprio. Confira primeiro o requisito de Vulkan 1.3, leia o script de instalação antes de executá-lo e trate os números de velocidade como do próprio autor. Esta análise se baseia em fontes publicadas; nada foi executado."
+        "content": "O Ocak é uma boa escolha se usa Windows ou Linux x86-64 e quer um motor em Rust com código Vulkan próprio para a sua placa AMD, NVIDIA ou Intel. Verifique primeiro o requisito do Vulkan, leia o script antes de o executar e trate os números de velocidade como dados do autor."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Ocak](https://ocak.mechres.dev/) — lido em 25 de dezembro de 2026.",
-          "[Repositório do GitHub](https://github.com/Mechres/ocak) — README, documentação do servidor e licença, lidos em 25 de dezembro de 2026.",
-          "[Versão v0.19.0 do GitHub](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — publicada em 25 de dezembro de 2026, notas da versão."
+          "[Site do Ocak](https://ocak.mechres.dev/) — lido em 1 de janeiro de 2027.",
+          "[Repositório no GitHub](https://github.com/Mechres/ocak) — README, documentação do servidor e licença, lidos em 1 de janeiro de 2027.",
+          "[Versão v0.22.1 no GitHub](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — publicada em 31 de dezembro de 2026, notas de versão."
         ]
       },
       "relatedReading": {
@@ -2267,18 +2715,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak بلا نسخة لماك أو ARM: افحص بطاقتك الرسومية أولًا",
-    "seoTitle": "Ocak بلا نسخة لماك أو ARM: افحص بطاقتك الرسومية أولًا",
-    "intro": "Ocak محرك استدلال LLM وخادم واجهات برمجية مجاني ومفتوح المصدر، مكتوب بلغة Rust. يشغّل نماذج GGUF على البطاقة الرسومية بشيفرة Vulkan خاصة به ويقدّم واجهات برمجية على نمط OpenAI وAnthropic. تستند هذه المراجعة إلى [الموقع الرسمي](https://ocak.mechres.dev/) و[مستودع GitHub](https://github.com/Mechres/ocak) وأحدث إصدار فيه، وقد قُرئت في 25 ديسمبر 2026؛ ولم تثبّت PromptQuorum أداة Ocak ولم تختبرها.",
-    "metaDescription": "مراجعة Ocak: محرك LLM مكتوب بلغة Rust بشيفرة Vulkan خاصة به، لويندوز ولينكس على x86-64 فقط. سكربتات التثبيت ومتطلبات البطاقة وما لم نتحقق منه.",
-    "twitterDescription": "مراجعة Ocak: الأنظمة التي يعمل عليها، وما يعنيه شرط Vulkan 1.3 لبطاقتك الرسومية، وكيف تعمل سكربتات التثبيت، وما لم يُتحقق منه.",
+    "title": "مراجعة Ocak: محرك LLM بلغة Rust لـ AMD وNVIDIA وIntel",
+    "seoTitle": "مراجعة Ocak: محرك LLM بلغة Rust لـ AMD وNVIDIA وIntel",
+    "intro": "Ocak محرك استدلال LLM وخادم واجهة برمجية مجاني ومفتوح المصدر مكتوب بلغة Rust. وأبرز ما يميزه وفق مطوّره أنه يشغّل نماذج GGUF على بطاقات AMD وNVIDIA وIntel بشيفرة Vulkan خاصة به، دون CUDA أو ROCm أو llama.cpp. تستند هذه المراجعة إلى [الموقع الرسمي](https://ocak.mechres.dev/) و[مستودع GitHub](https://github.com/Mechres/ocak) بعد قراءتهما في 1 يناير 2027.",
+    "metaDescription": "مراجعة Ocak: محرك LLM مجاني بلغة Rust بنوى Vulkan خاصة به يشغّل نماذج GGUF على بطاقات AMD وNVIDIA وIntel، مع خطوات الإعداد والمتطلبات.",
+    "twitterDescription": "مراجعة Ocak: شيفرة Vulkan خاصة بدلاً من CUDA أو ROCm، مع الإعداد والعتاد ودعم النماذج والبدائل.",
     "audience": "أصحاب بطاقات AMD أو Intel أو NVIDIA على ويندوز أو لينكس ممن يريدون معرفة ما يحتاجه Ocak وما يثبّته وأي الادعاءات صادرة عن مطوّره نفسه.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2295,17 +2743,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak محرك استدلال وخادم لويندوز ولينكس على x86-64، بلا نسخة لماك أو ARM.** **يحتاج إلى تعريف رسوميات يدعم Vulkan 1.3؛ وبدونه لا يبقى سوى وضع المعالج البطيء.**",
+    "leadAnswerBlock": "**وفق مطوّره، يشغّل Ocak نماذج GGUF على بطاقات AMD وNVIDIA وIntel بشيفرة Vulkan خاصة به، دون الحاجة إلى تثبيت CUDA أو ROCm أو llama.cpp.** **يعمل على Windows وLinux بمعالج x86-64 ويحتاج إلى برنامج تشغيل Vulkan 1.3، مع وضع المعالج المركزي كبديل.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Ocak على حاسوبي؟",
-        "answer": "فقط إذا كان حاسوب ويندوز أو لينكس بمعالج x86-64. يقول الموقع إنه لا توجد نسخة لـ macOS أو Apple Silicon ولا ملف تنفيذي لـ ARM64. أما للبطاقة الرسومية فيطلب README تعريف Vulkan 1.3 يدعم الفاصلة العائمة 16 بت والأعداد الصحيحة 8 بت؛ وتُرفض البطاقات الأقدم ويمكنها استخدام وضع المعالج.",
+        "answer": "نعم على حاسوب Windows أو Linux بمعالج x86-64: يذكر ملف README أنه يحتاج إلى برنامج تشغيل رسوميات يدعم Vulkan 1.3، أو يمكنك استخدام وضع المعالج المركزي. ويقول الموقع إنه لا توجد نسخة لنظام macOS أو Apple Silicon ولا ملف ARM64.",
         "bullets": [
           "مجاني ومفتوح المصدر برخصة MIT.",
           "يذكر README مثبّتات لينكس وويندوز والبناء من المصدر.",
           "يستمع الخادم افتراضيًا على 127.0.0.1 والمنفذ 8090."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2326,20 +2774,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد Ocak",
+        "anchor": "setup"
+      },
+      {
         "label": "المنصات والبطاقات الرسومية",
         "anchor": "platforms"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
       },
       {
         "label": "سكربتات التثبيت والشبكة والوصول",
         "anchor": "security"
       },
       {
-        "label": "لمن يناسب",
-        "anchor": "who-should-use"
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
+        "label": "لمن يناسب",
+        "anchor": "who-should-use"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2378,30 +2838,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الإصدار الحالي: 0.19.0، نُشر في 25 ديسمبر 2026 على GitHub.",
-          "المنصات: ويندوز ولينكس على x86-64 فقط، مع Vulkan 1.3 ووضع احتياطي على المعالج.",
-          "التكلفة: مجاني برخصة MIT.",
-          "المطوّر: لا يذكر الموقع أي شركة أو شخص بصفته الجهة المشغّلة."
+          "الإصدار الحالي: 0.22.1، نُشر في 31 ديسمبر 2026 على GitHub.",
+          "الرسوميات: شيفرة Vulkan خاصة لبطاقات AMD وNVIDIA وIntel دون حاجة إلى CUDA أو ROCm.",
+          "المنصات: Windows وLinux على x86-64.",
+          "السعر: مجاني برخصة MIT."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "استنادًا إلى مصادر منشورة فقط، قُرئت في 25 ديسمبر 2026. لم تثبّت PromptQuorum شيئًا ولم تشغّله، لذا لم تُقيَّم السرعة ولا الاستقرار ولا دعم البطاقات؛ والسرعات المذكورة من المطوّر نفسه."
+            "text": "لم يختبر PromptQuorum برنامج Ocak عملياً. تعتمد هذه المراجعة على المصادر المنشورة للمشروع المقروءة في 1 يناير 2027، وأرقام السرعة من المطوّر نفسه."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "قبل تثبيت Ocak",
-        "content": "**افحص نظامك واقرأ سكربت التثبيت قبل تشغيله.**",
+        "content": "**تحقق من نظامك واقرأ سكربت التثبيت قبل تشغيله.**",
         "items": [
-          "النظام: ويندوز أو لينكس بمعالج x86-64 فقط؛ ويقول [الموقع](https://ocak.mechres.dev/) إنه لا توجد نسخة لـ macOS أو Apple Silicon ولا ملف تنفيذي لـ ARM64.",
-          "تعريف الرسوميات: يشترط [README](https://github.com/Mechres/ocak) إصدار Vulkan 1.3 مع دعم الفاصلة العائمة 16 بت والأعداد الصحيحة 8 بت والتخزين 8 بت؛ وتُرفض البطاقات الأقدم مثل GTX 750 Ti، ويبقى `--backend cpu` بديلًا بطيئًا.",
-          "أمر التثبيت: تمرّر المثبّتات ذات السطر الواحد سكربتًا من GitHub مباشرة إلى الصدفة؛ افتح `install.sh` أو `install.ps1` في المستودع أولًا.",
-          "ملاحظات الإصدار: بحسب [إصدار v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) لم يختبر المطوّر ويندوز وNVIDIA وIntel في هذا الإصدار.",
-          "ما تضيفه هذه الصفحة: حدود المنصات، والتنبيه بشأن سكربت التثبيت، وأربعة بدائل في مكان واحد."
-        ],
-        "note": "قُرئ في 25 ديسمبر 2026؛ ولم تثبّت PromptQuorum أداة Ocak ولم تختبرها."
+          "النظام: Windows أو Linux بمعالج x86-64؛ ويقول [الموقع](https://ocak.mechres.dev/) إنه لا توجد نسخة لنظام macOS أو Apple Silicon ولا ملف ARM64.",
+          "برنامج تشغيل الرسوميات: يشترط [README](https://github.com/Mechres/ocak) Vulkan 1.3 مع دعم الأعداد الصحيحة والتخزين بدقة 8 بت، والبديل الأبطأ `--backend cpu`. وتعمل البطاقات القديمة التي لا تدعم الفاصلة العائمة 16 بت، مثل GTX 750 Ti، باستثناء Qwen4.",
+          "أمر التثبيت: أوامر السطر الواحد تمرّر سكربتاً من GitHub إلى الطرفية مباشرة؛ افتح `install.sh` أو `install.ps1` في المستودع أولاً.",
+          "المطوّر: لا يذكر الموقع شركة أو شخصاً مشغّلاً، ولم نجد سياسة خصوصية أو صفحة بيانات قانونية."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -2456,18 +2914,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "طريقة الحصول": "مجاني"
           }
         ],
-        "note": "الأوامر والمسارات وفق README، قُرئت في 25 ديسمبر 2026. أظهرت صفحة الموقع التي قرأناها الإصدار 0.17.0، بينما يسرد GitHub Releases الإصدار 0.19.0 بتاريخ 25 ديسمبر 2026."
+        "note": "الأوامر والمسارات وفق README المقروء في 1 يناير 2027. أحدث إصدار هو 0.22.1 بتاريخ 31 ديسمبر 2026."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد Ocak",
+        "content": [
+          "**الترتيب يتبع ملف README.**"
+        ],
+        "numberedItems": [
+          "ثبّت بالأمر ذي السطر الواحد أو فك الأرشيف من GitHub Releases.",
+          "شغّل `ocak hw` لترى ما يتعرف عليه Ocak في جهازك.",
+          "شغّل `ocak chat` أو ابدأ `ocakd` وافتح `http://127.0.0.1:8090`؛ وكلاهما يقترح نموذجين أو ثلاثة تلائم بطاقتك وذاكرتك ومساحة القرص.",
+          "تحقق من النموذج قبل تنزيله عبر `ocak assess owner/repo:Q4_K_M` ثم نزّله بـ`ocak pull owner/repo`.",
+          "وجّه عميلاً متوافقاً مع OpenAI إلى `http://127.0.0.1:8090/v1` أو شغّل `ocak connect claude` لأجل Claude Code."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "المنصات والبطاقات الرسومية",
         "content": [
           "**يستهدف Ocak تقنية Vulkan على ويندوز ولينكس، ويذكر README البطاقات التي جرى التحقق عليها.** يطوّر صاحبه على بطاقة AMD Radeon RX 6700 XT بسعة 12 غيغابايت؛ ويذكر README أيضًا بطاقات AMD أخرى وIntel Iris Xe وبطاقات NVIDIA، ويقول إن فحوص ويندوز استخدمت RTX 3080 Ti وRX 7600 XT.",
-          "واجهة HIP الخاصة بـ AMD تعمل على لينكس فقط، وعلى ويندوز يقول README إن Vulkan أبطأ مع نماذج خليط الخبراء الكبيرة. وقراءة حرارة وقدرة وحدة الرسوميات من التعريف خاصة بلينكس أيضًا."
+          "تُطوَّر خلفية HIP الخاصة ببطاقات AMD على Linux، ويصفها README بالتجريبية على Windows. وعلى Windows تظهر قراءات الحمل والحرارة والطاقة لبطاقات NVIDIA، وليس بعد لبطاقات AMD وIntel."
         ],
         "items": [
-          "جداول السرعة في README ومقارنته مع llama.cpp من جهاز الاختبار لدى المطوّر؛ ولم تكرّرها PromptQuorum.",
-          "من بين مشكلات GitHub المفتوحة وقت القراءة خطأ فقدان الجهاز على بطاقة RDNA4 وبلاغ نفاد الذاكرة على Vulkan."
+          "جداول السرعة في README والمقارنة مع llama.cpp من جهاز اختبار المطوّر.",
+          "المشكلات المفتوحة بلاغات من مستخدمين: خطأ فقدان الجهاز على بطاقة RDNA4، ونفاد الذاكرة على بطاقة 16 غيغابايت مع سياق طويل جداً."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "العنصر",
+          "وفق README"
+        ],
+        "rows": [
+          {
+            "العنصر": "الصيغة",
+            "وفق README": "ملفات GGUF مثل التي على Hugging Face"
+          },
+          {
+            "العنصر": "البنيات",
+            "وفق README": "50 تعمل أصلياً"
+          },
+          {
+            "العنصر": "العائلات",
+            "وفق README": "Qwen وGemma وLlama وgpt-oss وMistral وغيرها"
+          },
+          {
+            "العنصر": "نماذج أخرى",
+            "وفق README": "عبر جسر llama-server مُدار"
+          },
+          {
+            "العنصر": "المدخلات",
+            "وفق README": "نص، وصورة وصوت في بعض النماذج"
+          }
+        ],
+        "note": "المصدر: [README](https://github.com/Mechres/ocak) بعد قراءته في 1 يناير 2027. ويحتاج الجسر إلى بناء llama.cpp على جهازك."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**وكيل برمجة على بطاقتك.** يكتب `ocak connect claude` إعدادات Claude Code، ويعمل `opencode` و`pi` بالطريقة نفسها.",
+          "**سؤال واحد دون خادم.** يعرض `ocak run --model <file.gguf> --prompt \"...\"` الإجابة.",
+          "**نماذج خبراء كبيرة.** وفق ملاحظات v0.22.1، يعمل gpt-oss-120b على بطاقة 12 غيغابايت مع ذاكرة 32 غيغابايت وقرص NVMe بمعدل بضعة رموز في الثانية."
         ]
       },
       "security": {
@@ -2482,6 +2994,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "وفق README يحتفظ `ocak connect` بنسخة `.ocak-backup` من ملف الإعدادات قبل أول تعديل."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**البناء بمترجم تظليل قديم.** يذكر README أن النسخ المرفقة في Ubuntu 22.04 و24.04 قديمة جداً؛ استخدم `glslc` من Vulkan SDK.",
+          "**توقع دعم Codex.** لا يدعمه `ocak connect`.",
+          "**فتح الخادم على الشبكة دون مفتاح.** العنوان غير المحلي يتطلب `--api-key`.",
+          "**استخدام HIP على Windows.** يصفه README بالتجريبي ويوصي بـVulkan."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "لمن يناسب",
@@ -2489,16 +3011,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**مستخدمو ويندوز أو لينكس ببطاقة AMD أو Intel أو NVIDIA** ممن يريدون محرك وحدة رسوميات دون تثبيت CUDA أو ROCm.",
           "**المطوّرون الذين يوجّهون Claude Code أو OpenCode أو عميل OpenAI إلى نموذج محلي** ويريدون خادمًا واحدًا لذلك.",
           "**الهواة الذين يقرؤون شيفرة Rust والمظلّلات** ويحبون مقارنة المحركات على بطاقتهم."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**ادعاءات السرعة.** يعرض README سرعات فك التشفير ومقارنة مع llama.cpp على RX 6700 XT لدى المطوّر؛ ولم تقِس PromptQuorum شيئًا.",
-          "**ويندوز وNVIDIA وIntel.** تقول ملاحظات إصدار v0.19.0 إن المطوّر لم يختبرها في هذا الإصدار.",
-          "**أي إصدار هو الحالي.** أظهرت صفحة الموقع التي قرأناها 0.17.0 بينما يسرد GitHub الإصدار 0.19.0 بتاريخ 25 ديسمبر 2026؛ والإصدارات متكررة.",
-          "**بيانات الشركة.** لا يذكر الموقع أي شركة ولم نجد صفحة بيانات قانونية أو خصوصية، لذا لا نذكر موقعًا."
         ]
       },
       "vsAlternatives": {
@@ -2532,7 +3044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الأساسي": "بيئة تشغيل بسطر الأوامر مع مكتبة نماذج وواجهة متوافقة مع OpenAI"
           }
         ],
-        "note": "استنادًا إلى مراجعاتنا ووصف المشاريع نفسها؛ ولم يُختبر أي منها مقابل Ocak."
+        "note": "استناداً إلى مراجعاتنا وأوصاف المشاريع نفسها."
       },
       "faq": {
         "id": "faq",
@@ -2555,15 +3067,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الحكم",
-        "content": "يستحق Ocak نظرة إن كنت تستخدم ويندوز أو لينكس على x86-64 مع بطاقة رسومية حديثة وتريد محرك Rust بشيفرة Vulkan خاصة. افحص شرط Vulkan 1.3 أولًا، واقرأ سكربت التثبيت قبل تشغيله، وتعامل مع أرقام السرعة على أنها من المطوّر نفسه. تستند هذه المراجعة إلى مصادر منشورة؛ ولم يُشغَّل شيء."
+        "content": "يناسبك Ocak إن كنت تستخدم Windows أو Linux على x86-64 وتريد محركاً بلغة Rust بشيفرة Vulkan خاصة لبطاقة AMD أو NVIDIA أو Intel. تحقق أولاً من متطلب Vulkan، واقرأ السكربت قبل تشغيله، وتعامل مع أرقام السرعة بوصفها من المطوّر."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Ocak](https://ocak.mechres.dev/) — قُرئ في 25 ديسمبر 2026.",
-          "[مستودع GitHub](https://github.com/Mechres/ocak) — README ووثائق الخادم والرخصة، قُرئت في 25 ديسمبر 2026.",
-          "[إصدار GitHub v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — نُشر في 25 ديسمبر 2026، ملاحظات الإصدار."
+          "[موقع Ocak](https://ocak.mechres.dev/) — قُرئ في 1 يناير 2027.",
+          "[مستودع GitHub](https://github.com/Mechres/ocak) — README ووثائق الخادم والرخصة، قُرئت في 1 يناير 2027.",
+          "[إصدار GitHub v0.22.1](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — نُشر في 31 ديسمبر 2026 مع ملاحظاته."
         ]
       },
       "relatedReading": {
@@ -2579,18 +3091,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Ocak은 Mac·ARM 버전이 없습니다: GPU부터 확인",
-    "seoTitle": "Ocak은 Mac·ARM 버전이 없습니다: GPU부터 확인",
-    "intro": "Ocak은 Rust로 작성된 무료 오픈소스 LLM 추론 엔진이자 API 서버입니다. 자체 Vulkan 코드로 GGUF 모델을 그래픽 카드에서 실행하고 OpenAI 및 Anthropic 방식의 API를 제공합니다. 이 리뷰는 [공식 사이트](https://ocak.mechres.dev/), [GitHub 저장소](https://github.com/Mechres/ocak)와 최신 릴리스를 2026년 12월 25일에 읽은 내용에 근거하며, PromptQuorum은 Ocak을 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "Ocak 리뷰: 자체 Vulkan 코드를 쓰는 Rust LLM 엔진으로 x86-64 Windows와 Linux만 지원합니다. 설치 스크립트, GPU 요건, 확인하지 못한 점을 정리했습니다.",
-    "twitterDescription": "Ocak 리뷰: 어떤 시스템에서 돌아가는지, Vulkan 1.3 요건이 그래픽 카드에 뜻하는 바, 설치 스크립트의 동작, 확인하지 못한 점을 정리했습니다.",
+    "title": "Ocak 리뷰: AMD·NVIDIA·Intel용 LLM 엔진",
+    "seoTitle": "Ocak 리뷰: AMD·NVIDIA·Intel용 LLM 엔진",
+    "intro": "Ocak은 Rust로 작성된 무료 오픈소스 LLM 추론 엔진 겸 API 서버입니다. 개발자에 따르면 가장 큰 장점은 CUDA, ROCm, llama.cpp 없이 자체 Vulkan 코드로 AMD·NVIDIA·Intel GPU에서 GGUF 모델을 실행한다는 점입니다. 이 리뷰는 [공식 사이트](https://ocak.mechres.dev/)와 [GitHub 저장소](https://github.com/Mechres/ocak)(2027년 1월 1일 확인)를 바탕으로 합니다.",
+    "metaDescription": "Ocak 리뷰: 자체 Vulkan 커널로 AMD·NVIDIA·Intel GPU에서 GGUF 모델을 실행하는 무료 Rust LLM 엔진. 설치 단계, 하드웨어 요건, 제한 사항.",
+    "twitterDescription": "Ocak 리뷰: CUDA나 ROCm 대신 자체 Vulkan 코드. 설치, 하드웨어, 모델 지원, 대안.",
     "audience": "Windows나 Linux에서 AMD, Intel, NVIDIA 그래픽 카드를 쓰며 Ocak이 무엇을 요구하고 무엇을 설치하며 어떤 주장이 개발자 자신의 것인지 알고 싶은 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2607,17 +3119,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Ocak은 x86-64 Windows와 Linux용 추론 엔진 겸 서버이며 Mac이나 ARM 버전은 없습니다.** **Vulkan 1.3을 지원하는 그래픽 드라이버가 필요하고, 없으면 느린 CPU 모드만 남습니다.**",
+    "leadAnswerBlock": "**개발자에 따르면 Ocak은 CUDA, ROCm, llama.cpp를 설치하지 않고도 자체 Vulkan 코드로 AMD·NVIDIA·Intel GPU에서 GGUF 모델을 실행합니다.** **x86-64 Windows와 Linux에서 동작하며 Vulkan 1.3 드라이버가 필요하고, 대안으로 CPU 모드가 있습니다.**",
     "quickAnswerTop": {
       "ko": {
-        "question": "Ocak이 내 컴퓨터에서 실행되나요?",
-        "answer": "x86-64 프로세서를 쓰는 Windows 또는 Linux PC에서만 가능합니다. 공식 사이트에 따르면 macOS나 Apple Silicon 버전과 ARM64 바이너리는 없습니다. 그래픽 카드에 대해 README는 16비트 부동소수점과 8비트 정수를 지원하는 Vulkan 1.3 드라이버를 요구하며, 오래된 카드는 거부되지만 CPU 모드를 쓸 수 있습니다.",
+        "question": "Ocak은 내 컴퓨터에서 실행될까요?",
+        "answer": "x86-64 프로세서를 쓰는 Windows 또는 Linux PC라면 실행됩니다. README에 따르면 Vulkan 1.3 그래픽 드라이버가 필요하며 CPU 백엔드도 사용할 수 있습니다. 공식 사이트에 따르면 macOS·Apple Silicon 버전과 ARM64 바이너리는 없습니다.",
         "bullets": [
           "무료이며 MIT 라이선스의 오픈소스입니다.",
           "README에는 Linux와 Windows용 설치 프로그램과 소스 빌드가 나와 있습니다.",
           "서버는 기본으로 127.0.0.1의 8090 포트에서 대기합니다."
         ],
-        "updatedDate": "2026-12"
+        "updatedDate": "2027-01"
       }
     },
     "toc": [
@@ -2638,20 +3150,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Ocak 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "플랫폼과 그래픽 카드",
         "anchor": "platforms"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
       },
       {
         "label": "설치 스크립트, 네트워크, 접근",
         "anchor": "security"
       },
       {
-        "label": "적합한 사용자",
-        "anchor": "who-should-use"
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "확인하지 못한 내용",
-        "anchor": "who-should-not-use"
+        "label": "적합한 사용자",
+        "anchor": "who-should-use"
       },
       {
         "label": "경쟁 도구와 대안",
@@ -2690,30 +3214,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "현재 버전: 0.19.0, 2026년 12월 25일 GitHub에 공개.",
-          "플랫폼: x86-64 Windows와 Linux만 지원하며 Vulkan 1.3과 CPU 대체 모드가 있습니다.",
-          "비용: MIT 라이선스로 무료.",
-          "개발자: 사이트에 운영 주체로 회사나 개인의 이름이 없습니다."
+          "최신 버전: 2026년 12월 31일 GitHub에 공개된 0.22.1.",
+          "그래픽: AMD·NVIDIA·Intel용 자체 Vulkan 코드, CUDA·ROCm 불필요.",
+          "플랫폼: x86-64 Windows와 Linux.",
+          "가격: MIT 라이선스로 무료."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "공개된 자료만 근거로 2026년 12월 25일에 읽었습니다. PromptQuorum은 아무것도 설치하거나 실행하지 않았으므로 속도, 안정성, 카드 지원은 평가하지 않았으며, 언급된 속도는 개발자의 수치입니다."
+            "text": "PromptQuorum은 Ocak을 직접 사용해 보지 않았습니다. 이 리뷰는 프로젝트의 공개 자료(2027년 1월 1일 확인)를 바탕으로 하며, 속도 수치는 개발자가 제시한 것입니다."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Ocak 설치 전에",
-        "content": "**실행하기 전에 시스템을 확인하고 설치 스크립트를 읽어 보십시오.**",
+        "content": "**실행하기 전에 시스템을 확인하고 설치 스크립트를 읽어 보세요.**",
         "items": [
-          "시스템: x86-64 Windows 또는 Linux만 지원하며, [공식 사이트](https://ocak.mechres.dev/)에 따르면 macOS나 Apple Silicon 버전과 ARM64 바이너리는 없습니다.",
-          "그래픽 드라이버: [README](https://github.com/Mechres/ocak)는 16비트 부동소수점, 8비트 정수, 8비트 스토리지를 지원하는 Vulkan 1.3을 요구합니다. GTX 750 Ti 같은 오래된 카드는 거부되며 느린 대안으로 `--backend cpu`가 있습니다.",
-          "설치 명령: 한 줄 설치 프로그램은 GitHub의 스크립트를 그대로 셸에 넘깁니다. 먼저 저장소의 `install.sh` 또는 `install.ps1`을 열어 확인하십시오.",
-          "릴리스 노트: [v0.19.0 릴리스](https://github.com/Mechres/ocak/releases/tag/v0.19.0)에 따르면 개발자는 이 릴리스에서 Windows, NVIDIA, Intel을 테스트하지 않았습니다.",
-          "이 페이지가 더하는 내용: 플랫폼 제한, 설치 스크립트 유의점, 대안 네 가지를 한곳에 정리했습니다."
-        ],
-        "note": "2026년 12월 25일에 읽었습니다. PromptQuorum은 Ocak을 설치하거나 테스트하지 않았습니다."
+          "시스템: x86-64 프로세서의 Windows 또는 Linux. [공식 사이트](https://ocak.mechres.dev/)에 따르면 macOS·Apple Silicon 버전과 ARM64 바이너리는 없습니다.",
+          "그래픽 드라이버: [README](https://github.com/Mechres/ocak)는 8비트 정수와 8비트 저장을 지원하는 Vulkan 1.3을 요구하며, 느린 대안은 `--backend cpu`입니다. GTX 750 Ti처럼 16비트 부동소수점을 지원하지 않는 구형 카드도 Qwen4를 제외하면 동작합니다.",
+          "설치 명령: 한 줄 설치 명령은 GitHub의 스크립트를 바로 셸에 넘깁니다. 먼저 저장소의 `install.sh`나 `install.ps1`을 확인하세요.",
+          "개발자 정보: 사이트에는 운영 회사나 개인이 명시되어 있지 않으며 개인정보처리방침이나 법적 고지 페이지도 찾지 못했습니다."
+        ]
       },
       "overview": {
         "id": "what-is-ocak",
@@ -2768,18 +3290,72 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "받는 방법": "무료"
           }
         ],
-        "note": "명령과 경로는 README에 따른 것으로 2026년 12월 25일에 읽었습니다. 읽은 사이트 페이지에는 버전 0.17.0이 표시되었으나 GitHub Releases에는 2026년 12월 25일자 0.19.0이 있습니다."
+        "note": "명령과 경로는 README(2027년 1월 1일 확인) 기준입니다. 최신 릴리스는 2026년 12월 31일의 0.22.1입니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Ocak 설치 방법",
+        "content": [
+          "**순서는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "한 줄 스크립트로 설치하거나 GitHub Releases의 압축 파일을 풉니다.",
+          "`ocak hw`로 Ocak이 인식하는 하드웨어를 확인합니다.",
+          "`ocak chat`을 실행하거나 `ocakd`를 시작한 뒤 `http://127.0.0.1:8090`을 엽니다. 둘 다 GPU, RAM, 디스크 여유에 맞는 모델 두세 개를 제안합니다.",
+          "내려받기 전에 `ocak assess owner/repo:Q4_K_M`로 확인한 뒤 `ocak pull owner/repo`로 받습니다.",
+          "OpenAI 호환 클라이언트를 `http://127.0.0.1:8090/v1`에 연결하거나 Claude Code용으로 `ocak connect claude`를 실행합니다."
+        ]
       },
       "platforms": {
         "id": "platforms",
         "title": "플랫폼과 그래픽 카드",
         "content": [
           "**Ocak은 Windows와 Linux에서 Vulkan을 대상으로 하며 README는 검증한 카드를 밝힙니다.** 개발자는 12 GB AMD Radeon RX 6700 XT에서 개발합니다. README에는 다른 AMD 카드, Intel Iris Xe, NVIDIA 카드도 나오고, Windows 확인에는 RTX 3080 Ti와 RX 7600 XT를 썼다고 합니다.",
-          "AMD용 HIP 백엔드는 Linux에서만 동작하고, README에 따르면 Windows에서는 큰 전문가 혼합 모델에서 Vulkan이 더 느립니다. 드라이버로 GPU 온도와 전력을 읽는 기능도 Linux 전용입니다."
+          "AMD용 HIP 백엔드는 Linux에서 개발되며, README는 Windows에서는 실험적이라고 설명합니다. Windows에서는 NVIDIA 카드의 부하·온도·전력 수치를 볼 수 있고, AMD와 Intel 카드는 아직 지원되지 않습니다."
         ],
         "items": [
-          "README의 속도 표와 llama.cpp와의 비교는 개발자의 테스트 PC에서 나온 것이며 PromptQuorum은 재현하지 않았습니다.",
-          "읽은 시점에 열려 있던 GitHub 이슈에는 RDNA4 카드의 디바이스 손실 오류와 Vulkan 메모리 부족 보고가 있습니다."
+          "README의 속도 표와 llama.cpp 비교는 개발자의 테스트 컴퓨터 결과입니다.",
+          "열려 있는 이슈는 사용자 보고입니다. RDNA4 카드의 디바이스 손실 오류와, 16GB 카드에서 매우 긴 컨텍스트를 쓸 때의 메모리 부족 사례가 있습니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "항목",
+          "README 설명"
+        ],
+        "rows": [
+          {
+            "항목": "형식",
+            "README 설명": "Hugging Face 등의 GGUF 파일"
+          },
+          {
+            "항목": "아키텍처",
+            "README 설명": "50종을 네이티브 실행"
+          },
+          {
+            "항목": "모델 계열",
+            "README 설명": "Qwen, Gemma, Llama, gpt-oss, Mistral 등"
+          },
+          {
+            "항목": "기타 모델",
+            "README 설명": "관리형 llama-server 브리지 사용"
+          },
+          {
+            "항목": "입력",
+            "README 설명": "텍스트, 일부 모델은 이미지·음성"
+          }
+        ],
+        "note": "출처: [README](https://github.com/Mechres/ocak)(2027년 1월 1일 확인). 브리지에는 직접 빌드한 llama.cpp가 필요합니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**내 GPU로 코딩 에이전트.** `ocak connect claude`가 Claude Code 설정을 작성합니다. `opencode`와 `pi`도 같은 방식입니다.",
+          "**서버 없이 질문 하나.** `ocak run --model <file.gguf> --prompt \"...\"`가 답을 출력합니다.",
+          "**대형 MoE 모델.** v0.22.1 릴리스 노트에 따르면 12GB 카드, 32GB RAM, NVMe SSD에서 gpt-oss-120b가 초당 몇 토큰 속도로 실행됩니다."
         ]
       },
       "security": {
@@ -2794,6 +3370,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README에 따르면 `ocak connect`는 첫 변경 전에 설정 파일의 `.ocak-backup` 사본을 남깁니다."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**오래된 셰이더 컴파일러로 빌드.** README에 따르면 Ubuntu 22.04와 24.04 패키지 버전은 너무 오래되었습니다. Vulkan SDK의 `glslc`를 쓰세요.",
+          "**Codex 지원을 기대.** `ocak connect`는 지원하지 않습니다.",
+          "**키 없이 서버를 네트워크에 공개.** 루프백이 아닌 주소에는 `--api-key`가 필요합니다.",
+          "**Windows에서 HIP 사용.** README는 실험적이라고 하며 Vulkan을 권장합니다."
+        ]
+      },
       "whoShouldUse": {
         "id": "who-should-use",
         "title": "적합한 사용자",
@@ -2801,16 +3387,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**AMD, Intel, NVIDIA 카드를 쓰는 Windows 또는 Linux 사용자**로 CUDA나 ROCm 설치 없이 GPU 엔진을 원하는 분.",
           "**Claude Code, OpenCode, OpenAI 클라이언트를 로컬 모델에 연결하는 개발자**로 그 용도의 서버가 필요한 분.",
           "**Rust와 셰이더 코드를 읽을 수 있는 애호가**로 자신의 카드에서 엔진을 비교하고 싶은 분."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 내용",
-        "items": [
-          "**속도 주장.** README는 개발자의 RX 6700 XT에서의 디코딩 속도와 llama.cpp와의 비교를 보여 줍니다. PromptQuorum은 아무것도 측정하지 않았습니다.",
-          "**Windows, NVIDIA, Intel.** v0.19.0 릴리스 노트에 따르면 개발자는 이 릴리스에서 이들을 테스트하지 않았습니다.",
-          "**어느 버전이 최신인지.** 읽은 사이트 페이지에는 0.17.0이 표시되었으나 GitHub에는 2026년 12월 25일자 0.19.0이 있으며 릴리스가 잦습니다.",
-          "**회사 정보.** 사이트에 회사 이름이 없고 사업자 정보나 개인정보 페이지도 찾지 못해 소재지를 적지 않습니다."
         ]
       },
       "vsAlternatives": {
@@ -2844,7 +3420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "주요 차이": "모델 라이브러리와 OpenAI 호환 API를 갖춘 명령줄 런타임"
           }
         ],
-        "note": "당사 리뷰와 각 프로젝트의 자체 설명에 근거합니다. 어느 것도 Ocak과 비교 테스트하지 않았습니다."
+        "note": "당사 리뷰와 각 프로젝트의 설명을 바탕으로 합니다."
       },
       "faq": {
         "id": "faq",
@@ -2867,15 +3443,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "x86-64 Windows나 Linux에서 비교적 최신 그래픽 카드를 쓰고 자체 Vulkan 코드를 가진 Rust 엔진을 시험해 보고 싶다면 Ocak을 살펴볼 만합니다. 먼저 Vulkan 1.3 요건을 확인하고, 실행 전에 설치 스크립트를 읽고, 속도 수치는 개발자 자신의 것으로 받아들이십시오. 이 리뷰는 공개 자료에 근거하며 실행은 하지 않았습니다."
+        "content": "x86-64 Windows나 Linux에서 AMD·NVIDIA·Intel GPU용 자체 Vulkan 코드를 가진 Rust 엔진을 원한다면 Ocak이 잘 맞습니다. 먼저 Vulkan 요건을 확인하고 실행 전에 스크립트를 읽으며, 속도 수치는 개발자의 결과로 받아들이세요."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Ocak 공식 사이트](https://ocak.mechres.dev/) — 2026년 12월 25일에 읽음.",
-          "[GitHub 저장소](https://github.com/Mechres/ocak) — README, 서버 문서, 라이선스를 2026년 12월 25일에 읽음.",
-          "[GitHub 릴리스 v0.19.0](https://github.com/Mechres/ocak/releases/tag/v0.19.0) — 2026년 12월 25일 공개, 릴리스 노트."
+          "[Ocak 사이트](https://ocak.mechres.dev/) — 2027년 1월 1일 확인.",
+          "[GitHub 저장소](https://github.com/Mechres/ocak) — README, 서버 문서, 라이선스, 2027년 1월 1일 확인.",
+          "[GitHub 릴리스 v0.22.1](https://github.com/Mechres/ocak/releases/tag/v0.22.1) — 2026년 12월 31일 공개 릴리스 노트."
         ]
       },
       "relatedReading": {
@@ -2890,5 +3466,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

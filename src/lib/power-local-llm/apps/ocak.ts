@@ -2,7 +2,7 @@
 // Added 2026-12-25 from the owner's list. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts read 2026-12-25 (nothing installed or run): ocak.mechres.dev (home incl. FAQ, robots.txt allows all agents),
 // github.com/Mechres/ocak (README, docs/SERVER.md, LICENSE, releases). MIT.
-// Note: site showed 0.17.0 while GitHub Releases lists v0.19.0 (2026-12-25). v0.19.0 notes: Windows, NVIDIA and Intel not tested by the maker.
+// Re-read 2027-01-01: latest release v0.22.1 (2026-12-31).
 // HQ: unset — no privacy, terms, about or imprint page on the site names a country.
 // Last upstream update: GitHub release v0.19.0, 2026-12-25 -> not stale.
 // No compare segment names Ocak, so no `compare` block.
@@ -49,11 +49,11 @@ export const app: ToolRecord = {
   reviewSlug: 'ocak-review',
   pqReview: {
     date: '2026-12-25',
-    version: '0.19.0',
-    versionSourceUrl: 'https://github.com/Mechres/ocak/releases/tag/v0.19.0',
+    version: '0.22.1',
+    versionSourceUrl: 'https://github.com/Mechres/ocak/releases/tag/v0.22.1',
   },
   verdict: 'Best for Windows or Linux x86-64 users with a recent Vulkan 1.3 graphics card who want a Rust engine with its own GPU code; not for Mac or ARM, and the speed numbers are the maker’s own.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // GitHub release v0.19.0
+  lastUpstreamUpdate: '2027-01-01', // GitHub last push (release v0.22.1 of 2026-12-31)
   lastUpstreamUpdateSource: 'https://github.com/Mechres/ocak/releases',
 }

@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Meme Search Review: Self-Hosted Image Search, Local AI",
     "intro": "Meme Search is an open-source search engine for your own picture folders, built for memes. Small vision-language models in a Docker stack write a text description of each image, and you search those descriptions by keyword or by meaning. This review covers installation, memory needs, the privacy limits and what to compare.",
     "metaDescription": "Meme Search is an Apache-2.0 image search for Docker Compose: local vision-language models describe your memes so you can search by content and text.",
-    "twitterDescription": "Meme Search review: a self-hosted meme finder with local AI descriptions and vector search. Sources checked, not hands-on tested.",
+    "twitterDescription": "Meme Search review: a self-hosted meme finder with local AI descriptions and vector search. Setup, memory needs and alternatives.",
     "audience": "Self-hosters and meme collectors who want to search a large image folder by what the pictures show or say, without a cloud service, and can run Docker Compose.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search is a self-hosted search engine that describes your memes with local AI models and lets you search the descriptions by keyword or by meaning.** It installs with Docker Compose, and its web interface has no user login. This review is based on the website, README and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**Meme Search is a self-hosted search engine that describes your memes with local AI models and lets you search the descriptions by keyword or by meaning.** It installs with Docker Compose, and its web interface has no user login.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Meme Search describe images locally?",
@@ -62,6 +62,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Meme Search",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -72,6 +76,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Models and Memory",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -119,6 +131,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Search combines keyword and vector search in PostgreSQL with pgvector, plus tags, filters and bulk description generation.",
           "The web interface has no user authentication and binds to the loopback address by default; exposing it is documented as unsupported.",
           "A read-only Search API, a command-line client and an experimental Chromium popup are included."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Meme Search. This review rests on the website, README and repository."
+          }
         ]
       },
       "getIt": {
@@ -158,6 +176,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "A terminal and Docker are required; no installer, desktop app or hosted option was found on 23 December 2026. The project site and repository have no privacy policy or terms page."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Meme Search",
+        "content": [
+          "**The order follows the README.**"
+        ],
+        "numberedItems": [
+          "Install Docker and Docker Compose.",
+          "Clone [the repository](https://github.com/meme-search/meme-search) with `git clone` and run `docker compose up`.",
+          "Open `http://localhost:3000` and drag, drop or paste images on the upload page.",
+          "Start description generation; the first run downloads the selected model.",
+          "To index your own folders, add them as volume mounts for both the web and the image-to-text service, then register the path under Settings."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -255,11 +287,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Find a meme by meaning.** Describe what the picture shows and let vector search match the generated descriptions.",
+          "**Keyword and tag filtering.** Add tags by hand and narrow results by tag or directory path.",
+          "**Command line.** The project ships a read-only Search API and a dependency-free Python CLI."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Mounting a folder in only one service.** The README adds the same folder to both `meme_search` and `image_to_text_generator`.",
+          "**Mounting outside the expected path.** It must sit inside `/rails/public/memes` in the web service and `/app/public/memes` in the generator.",
+          "**Expecting Delete to work on read-only mounts.** With `:ro`, the web UI cannot remove the source files.",
+          "**Opening the web UI to the internet.** It has no login, and the README says direct public exposure is unsupported."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the README, image-to-text extraction, vector embedding and search run locally by default, and the web interface has no login.** PromptQuorum did not inspect the traffic."
+          "**According to the README, image-to-text extraction, vector embedding and search run locally by default, and the web interface has no login.**"
         ],
         "items": [
           "The optional OpenAI-compatible mode (`IMAGE_DESCRIPTION_PROVIDER=openai`) sends the images chosen for description to the endpoint you configure; embeddings, metadata and search stay local, per the README.",
@@ -358,9 +409,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "local vision models describe memes",
+      "fact": "The README says small local vision-language models write a description of each image, which you can search by keyword or by meaning; image-to-text, embeddings and search run locally by default.",
+      "sourceUrl": "https://github.com/meme-search/meme-search",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://github.com/meme-search/meme-search"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -368,11 +426,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/meme-search-review-hero-de.webp",
-    "title": "Meme Search Test: Selbst gehostete Bildsuche mit lokaler KI",
-    "seoTitle": "Meme Search Test: Selbst gehostete Bildsuche, lokale KI",
+    "title": "Meme Search Rezension: Bildsuche mit lokaler KI",
+    "seoTitle": "Meme Search Rezension: Bildsuche mit lokaler KI",
     "intro": "Meme Search ist eine Open-Source-Suchmaschine für eigene Bildordner, gebaut für Memes. Kleine Bild-Sprach-Modelle in einem Docker-Stack schreiben zu jedem Bild eine Textbeschreibung, die Sie per Stichwort oder nach Bedeutung durchsuchen. Dieser Test behandelt Installation, Speicherbedarf, Datenschutzgrenzen und Alternativen.",
     "metaDescription": "Meme Search ist eine Apache-2.0-Bildsuche für Docker Compose: lokale Bild-Sprach-Modelle beschreiben Ihre Memes, sodass Sie nach Inhalt und Text suchen.",
-    "twitterDescription": "Meme Search im Test: selbst gehosteter Meme-Finder mit lokalen KI-Beschreibungen und Vektorsuche. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "Meme Search Rezension: selbst gehosteter Meme-Finder mit lokalen KI-Beschreibungen und Vektorsuche. Einrichtung, Speicherbedarf und Alternativen.",
     "audience": "Selbsthoster und Meme-Sammler, die einen großen Bildordner danach durchsuchen wollen, was die Bilder zeigen oder sagen, ohne Cloud-Dienst und mit Docker Compose.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -391,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search ist eine selbst gehostete Suchmaschine, die Ihre Memes mit lokalen KI-Modellen beschreibt und die Beschreibungen per Stichwort oder nach Bedeutung durchsuchbar macht.** Die Installation erfolgt mit Docker Compose, und die Weboberfläche hat keine Benutzeranmeldung. Dieser Test stützt sich auf Website, README und Repository, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Meme Search ist eine selbst gehostete Suchmaschine, die Ihre Memes mit lokalen KI-Modellen beschreibt und die Beschreibungen per Stichwort oder nach Bedeutung durchsuchbar macht.** Die Installation erfolgt mit Docker Compose, und die Weboberfläche hat keine Benutzeranmeldung.",
     "quickAnswerTop": {
       "de": {
         "question": "Beschreibt Meme Search Bilder lokal?",
@@ -414,6 +472,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "So richten Sie Meme Search ein",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -424,6 +486,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelle und Speicher",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -471,6 +541,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Suche kombiniert Stichwort- und Vektorsuche in PostgreSQL mit pgvector, dazu Tags, Filter und Massenerzeugung von Beschreibungen.",
           "Die Weboberfläche hat keine Benutzerauthentifizierung und bindet standardmäßig an die Loopback-Adresse; eine Freigabe nach außen gilt als nicht unterstützt.",
           "Enthalten sind eine schreibgeschützte Such-API, ein Kommandozeilen-Client und ein experimentelles Chromium-Popup."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Meme Search nicht selbst ausprobiert. Diese Rezension beruht auf Website, README und Repository."
+          }
         ]
       },
       "getIt": {
@@ -510,6 +586,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Terminal und Docker sind erforderlich; am 23. Dezember 2026 wurde weder ein Installer noch eine Desktop-App oder ein gehostetes Angebot gefunden. Projektseite und Repository enthalten keine Datenschutzerklärung und keine Nutzungsbedingungen."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "So richten Sie Meme Search ein",
+        "content": [
+          "**Die Reihenfolge folgt dem README.**"
+        ],
+        "numberedItems": [
+          "Docker und Docker Compose installieren.",
+          "[Das Repository](https://github.com/meme-search/meme-search) mit `git clone` klonen und `docker compose up` ausführen.",
+          "`http://localhost:3000` öffnen und Bilder auf der Upload-Seite ziehen oder einfügen.",
+          "Die Beschreibungen erzeugen lassen; der erste Lauf lädt das gewählte Modell herunter.",
+          "Eigene Ordner als Volume-Mounts sowohl für den Web-Dienst als auch für den Bild-zu-Text-Dienst eintragen und den Pfad in den Einstellungen registrieren."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -607,11 +697,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Ein Meme nach Bedeutung finden.** Beschreiben Sie den Inhalt; die Vektorsuche gleicht ihn mit den erzeugten Beschreibungen ab.",
+          "**Stichwort- und Tag-Filter.** Tags von Hand vergeben und Treffer nach Tag oder Ordnerpfad eingrenzen.",
+          "**Kommandozeile.** Das Projekt liefert eine schreibgeschützte Search-API und eine abhängigkeitsfreie Python-CLI."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Den Ordner nur in einem Dienst einbinden.** Das README trägt ihn in `meme_search` und `image_to_text_generator` ein.",
+          "**Außerhalb des erwarteten Pfads einbinden.** Er muss im Web-Dienst unter `/rails/public/memes` und im Generator unter `/app/public/memes` liegen.",
+          "**Löschen bei schreibgeschützten Mounts erwarten.** Mit `:ro` kann die Weboberfläche die Quelldateien nicht entfernen.",
+          "**Die Weboberfläche ins Internet stellen.** Sie hat keine Anmeldung; laut README wird direkte öffentliche Erreichbarkeit nicht unterstützt."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut README laufen Bild-zu-Text-Extraktion, Vektor-Embedding und Suche standardmäßig lokal, und die Weboberfläche hat keine Anmeldung.** PromptQuorum hat den Datenverkehr nicht untersucht."
+          "**Laut README laufen Bild-zu-Text-Extraktion, Vektor-Embedding und Suche standardmäßig lokal, und die Weboberfläche hat keine Anmeldung.**"
         ],
         "items": [
           "Der optionale OpenAI-kompatible Modus (`IMAGE_DESCRIPTION_PROVIDER=openai`) sendet die zur Beschreibung ausgewählten Bilder an den von Ihnen konfigurierten Endpunkt; Embeddings, Metadaten und Suche bleiben laut README lokal.",
@@ -712,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -721,10 +830,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/meme-search-review-hero-es.webp",
     "title": "Meme Search, análisis: búsqueda de imágenes autoalojada con IA local",
-    "seoTitle": "Meme Search: búsqueda de imágenes autoalojada, IA local",
+    "seoTitle": "Meme Search Reseña: búsqueda de imágenes con IA local",
     "intro": "Meme Search es un buscador de código abierto para tus propias carpetas de imágenes, pensado para memes. Pequeños modelos de visión y lenguaje dentro de un stack de Docker escriben una descripción de cada imagen, y tú buscas en esas descripciones por palabra clave o por significado. Este análisis cubre la instalación, la memoria necesaria, los límites de privacidad y las alternativas.",
     "metaDescription": "Meme Search es un buscador de imágenes Apache-2.0 para Docker Compose: modelos locales de visión y lenguaje describen tus memes y los buscas por contenido.",
-    "twitterDescription": "Análisis de Meme Search: buscador de memes autoalojado con descripciones de IA local y búsqueda vectorial. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Reseña de Meme Search: buscador de memes autoalojado con descripciones de IA local y búsqueda vectorial. Instalación, memoria y alternativas.",
     "audience": "Autoalojadores y coleccionistas de memes que quieren buscar en una carpeta grande de imágenes por lo que muestran o dicen, sin servicio en la nube, y pueden usar Docker Compose.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -743,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search es un buscador autoalojado que describe tus memes con modelos de IA local y permite buscar en las descripciones por palabra clave o por significado.** Se instala con Docker Compose y su interfaz web no tiene inicio de sesión. Este análisis se basa en el sitio web, el README y el repositorio, no en pruebas propias.",
+    "leadAnswerBlock": "**Meme Search es un buscador autoalojado que describe tus memes con modelos de IA local y permite buscar en las descripciones por palabra clave o por significado.** Se instala con Docker Compose y su interfaz web no tiene inicio de sesión.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Meme Search describe las imágenes en local?",
@@ -766,6 +875,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Meme Search",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -776,6 +889,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos y memoria",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -823,6 +944,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La búsqueda combina palabras clave y búsqueda vectorial en PostgreSQL con pgvector, además de etiquetas, filtros y generación masiva de descripciones.",
           "La interfaz web no tiene autenticación de usuarios y se enlaza por defecto a la dirección de loopback; exponerla se documenta como no admitido.",
           "Incluye una API de búsqueda de solo lectura, un cliente de línea de comandos y una ventana emergente experimental para Chromium."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Meme Search de primera mano. Esta reseña se basa en el sitio web, el README y el repositorio."
+          }
         ]
       },
       "getIt": {
@@ -862,6 +989,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Hacen falta una terminal y Docker; el 23 de diciembre de 2026 no se encontró instalador, app de escritorio ni opción alojada. El sitio y el repositorio del proyecto no tienen política de privacidad ni términos."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Meme Search",
+        "content": [
+          "**El orden sigue el README.**"
+        ],
+        "numberedItems": [
+          "Instala Docker y Docker Compose.",
+          "Clona [el repositorio](https://github.com/meme-search/meme-search) con `git clone` y ejecuta `docker compose up`.",
+          "Abre `http://localhost:3000` y arrastra o pega imágenes en la página de subida.",
+          "Genera las descripciones; la primera vez descarga el modelo elegido.",
+          "Para indexar tus carpetas, móntalas como volúmenes en el servicio web y en el de imagen a texto, y registra la ruta en Ajustes."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -959,11 +1100,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Encontrar un meme por su significado.** Describe la imagen y la búsqueda vectorial la compara con las descripciones generadas.",
+          "**Filtros por palabra y etiqueta.** Añade etiquetas a mano y acota por etiqueta o ruta de carpeta.",
+          "**Línea de comandos.** El proyecto incluye una API de búsqueda de solo lectura y un CLI de Python sin dependencias."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Montar la carpeta en un solo servicio.** El README la añade a `meme_search` y a `image_to_text_generator`.",
+          "**Montarla fuera de la ruta prevista.** Debe quedar en `/rails/public/memes` en el servicio web y `/app/public/memes` en el generador.",
+          "**Esperar borrar archivos en montajes de solo lectura.** Con `:ro`, la interfaz no puede eliminar los originales.",
+          "**Publicar la interfaz en internet.** No tiene inicio de sesión y el README indica que la exposición pública no está admitida."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según el README, la extracción de texto de imágenes, los embeddings vectoriales y la búsqueda se ejecutan en local por defecto, y la interfaz web no tiene inicio de sesión.** PromptQuorum no inspeccionó el tráfico."
+          "**Según el README, la extracción de texto de imágenes, los embeddings vectoriales y la búsqueda se ejecutan en local por defecto, y la interfaz web no tiene inicio de sesión.**"
         ],
         "items": [
           "El modo opcional compatible con OpenAI (`IMAGE_DESCRIPTION_PROVIDER=openai`) envía las imágenes elegidas para describir al endpoint que configures; los embeddings, los metadatos y la búsqueda siguen siendo locales, según el README.",
@@ -1064,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1072,11 +1232,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/meme-search-review-hero-fr.webp",
-    "title": "Test de Meme Search : recherche d’images auto-hébergée avec IA locale",
-    "seoTitle": "Meme Search : recherche d’images auto-hébergée, IA locale",
+    "title": "Meme Search Avis : recherche d’images avec IA locale",
+    "seoTitle": "Meme Search Avis : recherche d’images avec IA locale",
     "intro": "Meme Search est un moteur de recherche open source pour vos propres dossiers d’images, conçu pour les mèmes. De petits modèles vision-langage, dans une pile Docker, rédigent une description de chaque image, que vous interrogez par mot-clé ou par sens. Ce test couvre l’installation, la mémoire nécessaire, les limites de confidentialité et les alternatives.",
     "metaDescription": "Meme Search est une recherche d’images Apache-2.0 pour Docker Compose : des modèles vision-langage locaux décrivent vos mèmes pour chercher par contenu.",
-    "twitterDescription": "Test de Meme Search : un chercheur de mèmes auto-hébergé avec descriptions par IA locale et recherche vectorielle. Sources vérifiées, non testé en pratique.",
+    "twitterDescription": "Avis sur Meme Search : un chercheur de mèmes auto-hébergé avec descriptions par IA locale et recherche vectorielle. Installation, mémoire et alternatives.",
     "audience": "Auto-hébergeurs et collectionneurs de mèmes qui veulent chercher dans un grand dossier d’images selon ce qu’elles montrent ou disent, sans service cloud, et qui savent utiliser Docker Compose.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1095,7 +1255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search est un moteur de recherche auto-hébergé qui décrit vos mèmes avec des modèles d’IA locale et permet d’interroger ces descriptions par mot-clé ou par sens.** Il s’installe avec Docker Compose et son interface web n’a pas de connexion utilisateur. Ce test repose sur le site, le README et le dépôt, non sur un test pratique.",
+    "leadAnswerBlock": "**Meme Search est un moteur de recherche auto-hébergé qui décrit vos mèmes avec des modèles d’IA locale et permet d’interroger ces descriptions par mot-clé ou par sens.** Il s’installe avec Docker Compose et son interface web n’a pas de connexion utilisateur.",
     "quickAnswerTop": {
       "fr": {
         "question": "Meme Search décrit-il les images en local ?",
@@ -1118,6 +1278,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Meme Search",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1128,6 +1292,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles et mémoire",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1175,6 +1347,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La recherche combine mots-clés et recherche vectorielle dans PostgreSQL avec pgvector, avec étiquettes, filtres et génération groupée de descriptions.",
           "L’interface web n’a pas d’authentification utilisateur et écoute par défaut sur l’adresse de bouclage ; l’exposer est documenté comme non pris en charge.",
           "Une API de recherche en lecture seule, un client en ligne de commande et une fenêtre contextuelle Chromium expérimentale sont inclus."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas pris Meme Search en main. Cet avis repose sur le site, le README et le dépôt."
+          }
         ]
       },
       "getIt": {
@@ -1214,6 +1392,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "Un terminal et Docker sont nécessaires ; le 23 décembre 2026, aucun installateur, application de bureau ni offre hébergée n’a été trouvé. Le site et le dépôt du projet n’ont ni politique de confidentialité ni conditions d’utilisation."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Meme Search",
+        "content": [
+          "**L’ordre suit le README.**"
+        ],
+        "numberedItems": [
+          "Installez Docker et Docker Compose.",
+          "Clonez [le dépôt](https://github.com/meme-search/meme-search) avec `git clone` puis lancez `docker compose up`.",
+          "Ouvrez `http://localhost:3000` et glissez ou collez des images sur la page d’envoi.",
+          "Lancez la génération des descriptions ; la première télécharge le modèle choisi.",
+          "Pour indexer vos dossiers, ajoutez-les en volumes au service web et au service image-vers-texte, puis enregistrez le chemin dans les réglages."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1311,11 +1503,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Retrouver un mème par le sens.** Décrivez l’image ; la recherche vectorielle la compare aux descriptions générées.",
+          "**Filtres par mots-clés et tags.** Ajoutez des tags à la main et affinez par tag ou chemin de dossier.",
+          "**Ligne de commande.** Le projet fournit une API de recherche en lecture seule et un CLI Python sans dépendances."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Monter le dossier dans un seul service.** Le README l’ajoute à `meme_search` et à `image_to_text_generator`.",
+          "**Monter hors du chemin attendu.** Il doit se trouver sous `/rails/public/memes` côté web et `/app/public/memes` côté générateur.",
+          "**Attendre la suppression sur un montage en lecture seule.** Avec `:ro`, l’interface ne peut pas supprimer les fichiers sources.",
+          "**Exposer l’interface sur Internet.** Elle n’a pas de connexion et le README indique que l’exposition publique n’est pas prise en charge."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**D’après le README, l’extraction image-vers-texte, les embeddings vectoriels et la recherche s’exécutent en local par défaut, et l’interface web n’a pas de connexion.** PromptQuorum n’a pas inspecté le trafic réseau."
+          "**D’après le README, l’extraction image-vers-texte, les embeddings vectoriels et la recherche s’exécutent en local par défaut, et l’interface web n’a pas de connexion.**"
         ],
         "items": [
           "Le mode facultatif compatible OpenAI (`IMAGE_DESCRIPTION_PROVIDER=openai`) envoie les images choisies pour description au point d’accès que vous configurez ; les embeddings, les métadonnées et la recherche restent locaux, selon le README.",
@@ -1416,7 +1627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1428,7 +1639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Meme Searchレビュー：ローカルAI画像検索ツール",
     "intro": "Meme Searchは、自分の画像フォルダを検索するためのオープンソースの検索エンジンで、ミーム向けに作られています。Dockerスタック内の小型の画像言語モデルが各画像の説明文を書き、その説明文をキーワードや意味で検索します。このレビューでは、インストール、必要メモリ、プライバシー面の制限、比較対象を扱います。",
     "metaDescription": "Meme SearchはDocker Compose向けのApache-2.0画像検索です。ローカルの画像言語モデルがミームを説明し、内容と文字で検索できます。",
-    "twitterDescription": "Meme Searchレビュー：ローカルAIによる説明文とベクトル検索を備えたセルフホスト型ミーム検索。情報源を確認済みで、実機検証は未実施です。",
+    "twitterDescription": "Meme Searchレビュー：ローカルAIの説明文とベクトル検索を備えたセルフホスト型ミーム検索。導入、メモリ要件、代替ツール。",
     "audience": "クラウドサービスを使わず、大量の画像フォルダを「写っているもの」や「書かれている文字」で検索したい、Docker Composeを扱えるセルフホスト派やミーム収集家向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1447,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Searchは、ミームをローカルのAIモデルで説明文にし、その説明文をキーワードや意味で検索できるセルフホスト型の検索エンジンです。** Docker Composeでインストールし、Webインターフェースにはユーザーログインがありません。このレビューは公式サイト、README、リポジトリに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**Meme Searchは、ミームをローカルのAIモデルで説明文にし、その説明文をキーワードや意味で検索できるセルフホスト型の検索エンジンです。** Docker Composeでインストールし、Webインターフェースにはユーザーログインがありません。",
     "quickAnswerTop": {
       "ja": {
         "question": "Meme Searchは画像をローカルで説明しますか。",
@@ -1470,6 +1681,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Meme Searchの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1480,6 +1695,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "モデルとメモリ",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1527,6 +1750,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "検索はPostgreSQLとpgvectorによるキーワード検索とベクトル検索を組み合わせ、タグ、フィルタ、説明文の一括生成も備えています。",
           "Webインターフェースにはユーザー認証がなく、既定ではループバックアドレスに限定されます。外部公開は非対応と明記されています。",
           "読み取り専用の検索API、コマンドラインクライアント、実験的なChromiumポップアップが付属します。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはMeme Searchを実機で試していません。本レビューは公式サイト、README、リポジトリに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1566,6 +1795,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "ターミナルとDockerが必要です。2026年12月23日時点で、インストーラー、デスクトップアプリ、ホスト型の提供は見つかりませんでした。プロジェクトのサイトとリポジトリには、プライバシーポリシーも利用規約もありません。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Meme Searchの導入手順",
+        "content": [
+          "**順序はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "DockerとDocker Composeをインストールします。",
+          "[リポジトリ](https://github.com/meme-search/meme-search)を`git clone`し、`docker compose up`を実行します。",
+          "`http://localhost:3000`を開き、アップロードページに画像をドラッグするか貼り付けます。",
+          "説明文の生成を始めます。初回は選んだモデルをダウンロードします。",
+          "自分のフォルダを索引するには、Webサービスと画像テキスト化サービスの両方にボリュームとして追加し、設定でパスを登録します。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1663,11 +1906,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**意味でミームを探す。** 写っている内容を書くと、ベクトル検索が生成された説明文と照合します。",
+          "**キーワードとタグで絞り込む。** タグを手で付け、タグやフォルダパスで絞れます。",
+          "**コマンドライン。** 読み取り専用の検索APIと依存関係のないPython CLIが付属します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**片方のサービスにだけフォルダをマウントする。** READMEは`meme_search`と`image_to_text_generator`の両方に追加します。",
+          "**想定外のパスにマウントする。** Web側は`/rails/public/memes`、生成側は`/app/public/memes`の中に置きます。",
+          "**読み取り専用マウントで削除できると思う。** `:ro`では画面から元ファイルを削除できません。",
+          "**Web画面をインターネットに公開する。** ログイン機能がなく、READMEは直接公開を非対応としています。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**READMEによると、画像からのテキスト抽出、ベクトル埋め込み、検索は初期設定でローカルで動き、Webインターフェースにはログインがありません。** PromptQuorumは通信内容を調べていません。"
+          "**READMEによると、画像からのテキスト抽出、ベクトル埋め込み、検索は初期設定でローカルで動き、Webインターフェースにはログインがありません。**"
         ],
         "items": [
           "任意のOpenAI互換モード（`IMAGE_DESCRIPTION_PROVIDER=openai`）では、説明文の生成に選んだ画像を設定したエンドポイントに送ります。READMEによると、埋め込み、メタデータ、検索はローカルのままです。",
@@ -1768,7 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1780,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Meme Search 评测：本地 AI 自托管图片搜索",
     "intro": "Meme Search 是一款开源搜索引擎，用来搜索你自己的图片文件夹，专为表情包（meme）设计。Docker 栈中的小型视觉语言模型为每张图片生成文字描述，你可以按关键词或语义搜索这些描述。本评测涵盖安装、内存需求、隐私限制以及可对比的工具。",
     "metaDescription": "Meme Search 是适用于 Docker Compose 的 Apache-2.0 图片搜索：本地视觉语言模型为表情包生成描述，可按内容和文字搜索。",
-    "twitterDescription": "Meme Search 评测：带本地 AI 描述和向量搜索的自托管表情包搜索工具。已核对来源，未做实际测试。",
+    "twitterDescription": "Meme Search 评测：带本地 AI 描述和向量搜索的自托管表情包搜索工具。安装步骤、内存需求与替代方案。",
     "audience": "想不依赖云服务、按画面内容或图中文字搜索大量图片文件夹，并且会用 Docker Compose 的自托管用户和表情包收藏者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1799,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search 是一款自托管搜索引擎，用本地 AI 模型为你的表情包生成描述，并可按关键词或语义搜索这些描述。** 它通过 Docker Compose 安装，网页界面没有用户登录。本评测基于官网、README 和代码仓库，未做实际测试。",
+    "leadAnswerBlock": "**Meme Search 是一款自托管搜索引擎，用本地 AI 模型为你的表情包生成描述，并可按关键词或语义搜索这些描述。** 它通过 Docker Compose 安装，网页界面没有用户登录。",
     "quickAnswerTop": {
       "zh": {
         "question": "Meme Search 会在本地描述图片吗？",
@@ -1822,6 +2084,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Meme Search",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1832,6 +2098,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "模型与内存",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1879,6 +2153,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "搜索在带 pgvector 的 PostgreSQL 中结合关键词和向量搜索，另有标签、筛选和批量生成描述。",
           "网页界面没有用户认证，默认只绑定回环地址；对外暴露被文档标明为不受支持。",
           "附带只读搜索 API、命令行客户端和实验性的 Chromium 弹窗。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 没有上手实测过 Meme Search。本评测依据官网、README 和代码仓库。"
+          }
         ]
       },
       "getIt": {
@@ -1918,6 +2198,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "需要终端和 Docker；截至 2026 年 12 月 23 日，未发现安装程序、桌面应用或托管服务。项目网站和仓库都没有隐私政策或服务条款页面。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Meme Search",
+        "content": [
+          "**步骤顺序依据 README。**"
+        ],
+        "numberedItems": [
+          "安装 Docker 和 Docker Compose。",
+          "用 `git clone` 克隆[代码仓库](https://github.com/meme-search/meme-search)，然后运行 `docker compose up`。",
+          "打开 `http://localhost:3000`，在上传页面拖放或粘贴图片。",
+          "开始生成描述；首次运行会下载所选模型。",
+          "要索引自己的文件夹，请在网页服务和图片转文字服务中都挂载该目录，再在设置中登记路径。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2015,11 +2309,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**按语义找表情包。** 描述画面内容，向量搜索会与生成的描述匹配。",
+          "**关键词和标签筛选。** 手动添加标签，按标签或目录路径缩小结果。",
+          "**命令行。** 项目提供只读搜索 API 和无依赖的 Python CLI。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**只在一个服务里挂载文件夹。** README 在 `meme_search` 和 `image_to_text_generator` 两处都添加。",
+          "**挂载到错误路径。** 网页服务中应位于 `/rails/public/memes` 下，生成服务中位于 `/app/public/memes` 下。",
+          "**以为只读挂载也能删除。** 使用 `:ro` 时网页界面无法删除源文件。",
+          "**把网页界面开放到公网。** 它没有登录功能，README 称不支持直接公开访问。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据 README，图片转文字、向量嵌入和搜索默认都在本地运行，网页界面没有登录。** PromptQuorum 未检查网络流量。"
+          "**据 README，图片转文字、向量嵌入和搜索默认都在本地运行，网页界面没有登录。**"
         ],
         "items": [
           "可选的兼容 OpenAI 模式（`IMAGE_DESCRIPTION_PROVIDER=openai`）会把为生成描述而选定的图片发送到你配置的端点；据 README，嵌入、元数据和搜索仍留在本地。",
@@ -2120,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2129,10 +2442,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/meme-search-review-hero-pt.webp",
     "title": "Meme Search, análise: busca de imagens auto-hospedada com IA local",
-    "seoTitle": "Meme Search: busca de imagens auto-hospedada, IA local",
+    "seoTitle": "Meme Search Análise: busca de imagens com IA local",
     "intro": "Meme Search é um mecanismo de busca de código aberto para as suas próprias pastas de imagens, feito para memes. Pequenos modelos de visão e linguagem em uma stack Docker escrevem uma descrição de cada imagem, e você pesquisa essas descrições por palavra-chave ou por significado. Esta análise cobre a instalação, a memória necessária, os limites de privacidade e as alternativas.",
     "metaDescription": "Meme Search é uma busca de imagens Apache-2.0 para Docker Compose: modelos locais de visão e linguagem descrevem seus memes para buscar por conteúdo.",
-    "twitterDescription": "Análise do Meme Search: localizador de memes auto-hospedado com descrições de IA local e busca vetorial. Fontes verificadas, sem teste prático.",
+    "twitterDescription": "Análise do Meme Search: buscador de memes auto-hospedado com descrições de IA local e busca vetorial. Instalação, memória e alternativas.",
     "audience": "Quem faz self-hosting e colecionadores de memes que querem pesquisar uma pasta grande de imagens pelo que elas mostram ou dizem, sem serviço em nuvem, e sabem usar Docker Compose.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2151,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Meme Search é um mecanismo de busca auto-hospedado que descreve seus memes com modelos de IA local e permite pesquisar essas descrições por palavra-chave ou por significado.** Ele é instalado com Docker Compose e a interface web não tem login de usuário. Esta análise se baseia no site, no README e no repositório, não em testes práticos.",
+    "leadAnswerBlock": "**O Meme Search é um mecanismo de busca auto-hospedado que descreve seus memes com modelos de IA local e permite pesquisar essas descrições por palavra-chave ou por significado.** Ele é instalado com Docker Compose e a interface web não tem login de usuário.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Meme Search descreve as imagens localmente?",
@@ -2174,6 +2487,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Meme Search",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2184,6 +2501,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos e memória",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2231,6 +2556,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A busca combina palavra-chave e busca vetorial no PostgreSQL com pgvector, além de tags, filtros e geração de descrições em lote.",
           "A interface web não tem autenticação de usuário e, por padrão, escuta apenas o endereço de loopback; expô-la é documentado como não suportado.",
           "Há uma API de busca somente leitura, um cliente de linha de comando e um pop-up experimental para Chromium."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o Meme Search na prática. Esta análise baseia-se no site, no README e no repositório."
+          }
         ]
       },
       "getIt": {
@@ -2270,6 +2601,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "São necessários terminal e Docker; em 23 de dezembro de 2026 não foi encontrado instalador, app para desktop nem opção hospedada. O site e o repositório do projeto não têm política de privacidade nem termos de uso."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Meme Search",
+        "content": [
+          "**A ordem segue o README.**"
+        ],
+        "numberedItems": [
+          "Instale o Docker e o Docker Compose.",
+          "Clone [o repositório](https://github.com/meme-search/meme-search) com `git clone` e execute `docker compose up`.",
+          "Abra `http://localhost:3000` e arraste ou cole imagens na página de envio.",
+          "Gere as descrições; a primeira vez baixa o modelo escolhido.",
+          "Para indexar suas pastas, monte-as como volumes no serviço web e no de imagem para texto e registre o caminho nas Configurações."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2367,11 +2712,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Encontrar um meme pelo significado.** Descreva a imagem e a busca vetorial compara com as descrições geradas.",
+          "**Filtros por palavra e tag.** Adicione tags manualmente e refine por tag ou caminho de pasta.",
+          "**Linha de comando.** O projeto traz uma API de busca somente leitura e uma CLI Python sem dependências."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Montar a pasta em apenas um serviço.** O README a adiciona a `meme_search` e `image_to_text_generator`.",
+          "**Montar fora do caminho esperado.** Deve ficar em `/rails/public/memes` no serviço web e `/app/public/memes` no gerador.",
+          "**Esperar excluir arquivos em montagem somente leitura.** Com `:ro`, a interface não remove os originais.",
+          "**Expor a interface na internet.** Não há login e o README diz que a exposição pública não é suportada."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo o README, a extração de texto das imagens, os embeddings vetoriais e a busca rodam localmente por padrão, e a interface web não tem login.** O PromptQuorum não inspecionou o tráfego de rede."
+          "**Segundo o README, a extração de texto das imagens, os embeddings vetoriais e a busca rodam localmente por padrão, e a interface web não tem login.**"
         ],
         "items": [
           "O modo opcional compatível com OpenAI (`IMAGE_DESCRIPTION_PROVIDER=openai`) envia as imagens escolhidas para descrição ao endpoint que você configurar; embeddings, metadados e busca continuam locais, segundo o README.",
@@ -2472,7 +2836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2484,7 +2848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "مراجعة Meme Search: بحث صور ذاتي الاستضافة بذكاء محلي",
     "intro": "Meme Search محرك بحث مفتوح المصدر لمجلدات الصور الخاصة بك، صُمّم للميمات. تكتب نماذج رؤية ولغة صغيرة داخل حزمة Docker وصفًا نصيًا لكل صورة، ثم تبحث في هذه الأوصاف بالكلمات المفتاحية أو بالمعنى. تغطي هذه المراجعة التثبيت واحتياج الذاكرة وحدود الخصوصية وما يمكن مقارنته به.",
     "metaDescription": "Meme Search محرك بحث صور بترخيص Apache-2.0 لـ Docker Compose: نماذج رؤية ولغة محلية تصف ميماتك لتبحث عنها بالمحتوى والنص، على خادمك الخاص دون سحابة.",
-    "twitterDescription": "مراجعة Meme Search: باحث ميمات مستضاف ذاتيًا بأوصاف من ذكاء اصطناعي محلي وبحث متجهي. المصادر مفحوصة دون تجربة عملية.",
+    "twitterDescription": "مراجعة Meme Search: باحث ميمات مستضاف ذاتياً بأوصاف من ذكاء اصطناعي محلي وبحث متجهي، مع الإعداد ومتطلبات الذاكرة والبدائل.",
     "audience": "المستضيفون الذاتيون وجامعو الميمات الذين يريدون البحث في مجلد صور كبير بحسب ما تُظهره الصور أو تقوله، دون خدمة سحابية، ويستطيعون تشغيل Docker Compose.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2503,7 +2867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search محرك بحث مستضاف ذاتيًا يصف ميماتك بنماذج ذكاء اصطناعي محلي ويتيح البحث في الأوصاف بالكلمات المفتاحية أو بالمعنى.** يُثبَّت عبر Docker Compose، وواجهته على الويب بلا تسجيل دخول للمستخدمين. تعتمد المراجعة على الموقع وملف README والمستودع، لا على تجربة عملية.",
+    "leadAnswerBlock": "**Meme Search محرك بحث مستضاف ذاتيًا يصف ميماتك بنماذج ذكاء اصطناعي محلي ويتيح البحث في الأوصاف بالكلمات المفتاحية أو بالمعنى.** يُثبَّت عبر Docker Compose، وواجهته على الويب بلا تسجيل دخول للمستخدمين.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يصف Meme Search الصور محليًا؟",
@@ -2526,6 +2890,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد Meme Search",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2536,6 +2904,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج والذاكرة",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2583,6 +2959,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يجمع البحث بين الكلمات المفتاحية والبحث المتجهي في PostgreSQL مع pgvector، إضافة إلى الوسوم والمرشحات وتوليد الأوصاف دفعة واحدة.",
           "لا تتضمن واجهة الويب مصادقة للمستخدمين وترتبط افتراضيًا بعنوان loopback؛ ويُوثَّق كشفها للخارج بأنه غير مدعوم.",
           "يتضمن واجهة بحث للقراءة فقط وعميل سطر أوامر ونافذة منبثقة تجريبية لمتصفح Chromium."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum برنامج Meme Search عملياً. تعتمد هذه المراجعة على الموقع وملف README والمستودع."
+          }
         ]
       },
       "getIt": {
@@ -2622,6 +3004,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "يلزم طرفية وDocker؛ وفي 23 ديسمبر 2026 لم يُعثر على مثبّت أو تطبيق سطح مكتب أو خيار مستضاف. ولا يتضمن موقع المشروع ولا مستودعه سياسة خصوصية أو شروط استخدام."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد Meme Search",
+        "content": [
+          "**الترتيب يتبع ملف README.**"
+        ],
+        "numberedItems": [
+          "ثبّت Docker وDocker Compose.",
+          "استنسخ [المستودع](https://github.com/meme-search/meme-search) بـ`git clone` ثم شغّل `docker compose up`.",
+          "افتح `http://localhost:3000` واسحب الصور أو الصقها في صفحة الرفع.",
+          "ابدأ توليد الأوصاف؛ أول مرة تنزّل النموذج المختار.",
+          "لفهرسة مجلداتك أضفها كوحدات تخزين لخدمة الويب ولخدمة تحويل الصورة إلى نص، ثم سجّل المسار في الإعدادات."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2719,11 +3115,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**البحث عن ميم بالمعنى.** صف ما في الصورة فيطابقه البحث المتجهي مع الأوصاف المولّدة.",
+          "**التصفية بالكلمات والوسوم.** أضف الوسوم يدوياً وضيّق النتائج بالوسم أو مسار المجلد.",
+          "**سطر الأوامر.** يوفّر المشروع واجهة بحث للقراءة فقط وأداة Python دون اعتماديات."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**ربط المجلد بخدمة واحدة فقط.** يضيفه README إلى `meme_search` و`image_to_text_generator`.",
+          "**ربطه خارج المسار المتوقع.** يجب أن يكون داخل `/rails/public/memes` في خدمة الويب و`/app/public/memes` في المولّد.",
+          "**توقع الحذف مع ربط للقراءة فقط.** مع `:ro` لا تستطيع الواجهة حذف الملفات الأصلية.",
+          "**فتح الواجهة للإنترنت.** لا تتضمن تسجيل دخول ويذكر README أن النشر العام المباشر غير مدعوم."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**بحسب README، يعمل استخراج النص من الصور والتضمين المتجهي والبحث محليًا افتراضيًا، ولا تتضمن واجهة الويب تسجيل دخول.** لم تفحص PromptQuorum حركة الشبكة."
+          "**بحسب README، يعمل استخراج النص من الصور والتضمين المتجهي والبحث محليًا افتراضيًا، ولا تتضمن واجهة الويب تسجيل دخول.**"
         ],
         "items": [
           "يرسل الوضع الاختياري المتوافق مع OpenAI (`IMAGE_DESCRIPTION_PROVIDER=openai`) الصور المختارة للوصف إلى نقطة النهاية التي تضبطها؛ وتبقى التضمينات والبيانات الوصفية والبحث محلية بحسب README.",
@@ -2824,7 +3239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2836,7 +3251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "Meme Search 리뷰: 로컬 AI 이미지 검색",
     "intro": "Meme Search는 내 이미지 폴더를 검색하는 오픈소스 검색 엔진으로, 밈을 위해 만들어졌습니다. Docker 스택 안의 작은 비전-언어 모델이 이미지마다 설명문을 쓰고, 그 설명문을 키워드나 의미로 검색합니다. 이 리뷰는 설치, 메모리 요구 사항, 개인정보 측면의 한계, 비교 대상을 다룹니다.",
     "metaDescription": "Meme Search는 Docker Compose용 Apache-2.0 이미지 검색으로, 로컬 비전-언어 모델이 밈을 설명해 내용과 글자로 찾을 수 있습니다.",
-    "twitterDescription": "Meme Search 리뷰: 로컬 AI 설명문과 벡터 검색을 갖춘 셀프 호스팅 밈 검색. 출처를 확인했으며 직접 테스트는 하지 않았습니다.",
+    "twitterDescription": "Meme Search 리뷰: 로컬 AI 설명문과 벡터 검색을 갖춘 셀프 호스팅 밈 검색. 설치, 메모리 요건, 대안.",
     "audience": "클라우드 서비스 없이 큰 이미지 폴더를 이미지에 담긴 내용이나 글자로 검색하고 싶고 Docker Compose를 다룰 수 있는 셀프 호스팅 사용자와 밈 수집가입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2855,7 +3270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Moondream2"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Meme Search는 로컬 AI 모델로 밈을 설명문으로 만들고, 그 설명문을 키워드나 의미로 검색하게 해 주는 셀프 호스팅 검색 엔진입니다.** Docker Compose로 설치하며, 웹 인터페이스에는 사용자 로그인이 없습니다. 이 리뷰는 공식 사이트, README, 저장소를 바탕으로 하며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**Meme Search는 로컬 AI 모델로 밈을 설명문으로 만들고, 그 설명문을 키워드나 의미로 검색하게 해 주는 셀프 호스팅 검색 엔진입니다.** Docker Compose로 설치하며, 웹 인터페이스에는 사용자 로그인이 없습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Meme Search는 이미지를 로컬에서 설명합니까?",
@@ -2878,6 +3293,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Meme Search 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2888,6 +3307,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "모델과 메모리",
         "anchor": "models-and-memory"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2935,6 +3362,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "검색은 pgvector가 있는 PostgreSQL에서 키워드 검색과 벡터 검색을 결합하며, 태그, 필터, 설명문 일괄 생성도 제공합니다.",
           "웹 인터페이스에는 사용자 인증이 없고 기본적으로 루프백 주소에만 바인딩됩니다. 외부 공개는 지원하지 않는다고 문서에 적혀 있습니다.",
           "읽기 전용 검색 API, 명령줄 클라이언트, 실험적인 Chromium 팝업이 포함되어 있습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Meme Search를 직접 사용해 보지 않았습니다. 이 리뷰는 공식 사이트, README, 저장소를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2974,6 +3407,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "note": "터미널과 Docker가 필요합니다. 2026년 12월 23일 기준으로 설치 프로그램, 데스크톱 앱, 호스팅 서비스는 찾지 못했습니다. 프로젝트 사이트와 저장소에는 개인정보 처리방침이나 이용약관 페이지가 없습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Meme Search 설치 방법",
+        "content": [
+          "**순서는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Docker와 Docker Compose를 설치합니다.",
+          "`git clone`으로 [저장소](https://github.com/meme-search/meme-search)를 받고 `docker compose up`을 실행합니다.",
+          "`http://localhost:3000`을 열고 업로드 페이지에 이미지를 끌어 놓거나 붙여 넣습니다.",
+          "설명문 생성을 시작합니다. 첫 실행에서 선택한 모델을 내려받습니다.",
+          "내 폴더를 색인하려면 웹 서비스와 이미지-텍스트 서비스 모두에 볼륨으로 추가하고 설정에서 경로를 등록합니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3071,11 +3518,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**의미로 밈 찾기.** 그림 내용을 설명하면 벡터 검색이 생성된 설명문과 대조합니다.",
+          "**키워드와 태그 필터.** 태그를 직접 달고 태그나 폴더 경로로 좁힙니다.",
+          "**명령줄.** 읽기 전용 검색 API와 의존성 없는 Python CLI를 제공합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**한 서비스에만 폴더를 마운트.** README는 `meme_search`와 `image_to_text_generator` 모두에 추가합니다.",
+          "**예상 밖의 경로에 마운트.** 웹 서비스는 `/rails/public/memes`, 생성기는 `/app/public/memes` 안이어야 합니다.",
+          "**읽기 전용 마운트에서 삭제를 기대.** `:ro`에서는 웹 화면에서 원본을 지울 수 없습니다.",
+          "**웹 화면을 인터넷에 공개.** 로그인 기능이 없으며 README는 직접 공개를 지원하지 않는다고 합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**README에 따르면 이미지에서 텍스트 추출, 벡터 임베딩, 검색은 기본적으로 로컬에서 실행되며, 웹 인터페이스에는 로그인이 없습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**README에 따르면 이미지에서 텍스트 추출, 벡터 임베딩, 검색은 기본적으로 로컬에서 실행되며, 웹 인터페이스에는 로그인이 없습니다.**"
         ],
         "items": [
           "선택 사항인 OpenAI 호환 모드(`IMAGE_DESCRIPTION_PROVIDER=openai`)는 설명문 생성을 위해 선택한 이미지를 설정한 엔드포인트로 보냅니다. README에 따르면 임베딩, 메타데이터, 검색은 로컬에 남습니다.",
@@ -3175,5 +3641,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

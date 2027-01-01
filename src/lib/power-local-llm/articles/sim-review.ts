@@ -1,6 +1,6 @@
 // Sim Review: open-source AI agent workflow builder, self-hostable with Docker; AI angle = Agent blocks can use provider keys or local model servers (Ollama, vLLM, LM Studio, LiteLLM)
 // Slug: sim-review
-// Facts read 2026-12-23 from sim.ai (pricing, privacy policy, terms), the GitHub repo and API (simstudioai/sim: Apache-2.0 except apps/sim/ee, release v0.9.90 published 2026-12-23, last commit 2026-12-23),
+// Facts read 2026-12-23 from sim.ai (pricing, privacy policy, terms), the GitHub repo and API (simstudioai/sim: Apache-2.0 except apps/sim/ee, release v0.9.94 published 2026-12-23, last commit 2026-12-23),
 // and the self-hosting docs sources (self-hosting/index.mdx, chat.mdx, scaling.mdx telemetry section, environment-variables.mdx).
 // Not hands-on tested; no local model was connected. Stale-project warning is OFF. HQ flag US from the privacy policy (Sim Studio, Inc., Delaware corporation, San Francisco).
 
@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-en.webp",
-    "title": "Sim Review: Open-Source AI Agent Workflow Builder You Can Self-Host",
+    "title": "Sim Review: Self-Hosted AI Agent Workflow Builder",
     "seoTitle": "Sim Review: Self-Hosted AI Agent Workflow Builder",
     "intro": "Sim is an open-source platform for building AI agent workflows in a visual builder or in code, with 280+ integrations. You can self-host it with Docker and point its Agent blocks at your own Ollama, vLLM, LM Studio or LiteLLM server. This review separates what runs on your own server from what still calls a cloud service.",
     "metaDescription": "Sim is an Apache-2.0 AI agent workflow builder you can self-host with Docker. Agent blocks can use local Ollama, vLLM, LM Studio or LiteLLM.",
-    "twitterDescription": "Sim review: self-hostable AI agent workflow builder whose Agent blocks can use a local Ollama, vLLM, LM Studio or LiteLLM server. Sources checked, not hands-on tested.",
+    "twitterDescription": "Sim review: self-hostable AI agent workflow builder whose Agent blocks can use a local Ollama, vLLM, LM Studio or LiteLLM server.",
     "audience": "Builders who want to run AI agent workflows on their own server and need to know which parts can use local models.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,11 +35,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim is an open-source AI agent workflow builder that you can self-host with Docker, and its Agent blocks can call local model servers such as Ollama, vLLM, LM Studio and LiteLLM.** Its built-in Chat assistant is a separate service on Sim Cloud. This review is based on the website, documentation and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**Sim is an open-source AI agent workflow builder that you can self-host with Docker, and its Agent blocks can call local model servers such as Ollama, vLLM, LM Studio and LiteLLM.** Its built-in Chat assistant is a separate service on Sim Cloud.",
     "quickAnswerTop": {
       "en": {
         "question": "Can Sim run with a local model?",
-        "answer": "According to the self-hosting docs, yes: you set OLLAMA_URL, VLLM_BASE_URL (vLLM or LM Studio) or LITELLM_BASE_URL, and the models then appear in the picker. PromptQuorum did not connect a local model.",
+        "answer": "According to the self-hosting docs, yes: you set OLLAMA_URL, VLLM_BASE_URL (vLLM or LM Studio) or LITELLM_BASE_URL, and the models then appear in the picker.",
         "bullets": [
           "A self-hosted install runs the app, a realtime server, PostgreSQL with pgvector, Redis and a scheduler.",
           "Chat needs an API key from Sim Cloud, so it is not a local feature.",
@@ -58,6 +58,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Sim",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -68,6 +72,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Local Models and Cloud Parts",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -115,6 +127,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The license is Apache-2.0, except the enterprise features, which have a separate license.",
           "Self-hosting installs with npx sim-setup and needs Node.js 20+ and Docker.",
           "Chat, the built-in assistant, connects to Sim Cloud with an API key even on a self-hosted install."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Sim. This review rests on the website, documentation and repository."
+          }
         ]
       },
       "getIt": {
@@ -159,6 +177,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloud has a free plan, and a macOS desktop app exists for Sim Cloud or a self-hosted Sim; this review focuses on self-hosting."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Sim",
+        "content": [
+          "**The order follows the README.**"
+        ],
+        "numberedItems": [
+          "Install Node.js 20+ and Docker.",
+          "Run `npx sim-setup`; it writes a `sim/` directory with a Compose file and a generated `.env`.",
+          "Optionally connect a Chat API key from Sim Cloud during setup.",
+          "Open `http://localhost:3000` and build your first agent.",
+          "For a local model, set `OLLAMA_URL`, `VLLM_BASE_URL` or `LITELLM_BASE_URL` as the self-hosting docs describe."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -169,11 +201,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "Attribute": "Last updated",
-            "Sim": "23 December 2026"
+            "Sim": "1 January 2027"
           },
           {
             "Attribute": "License",
@@ -216,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**A self-hosted Sim can send Agent block requests to a model server on your own network.** The docs describe OLLAMA_URL for Ollama, VLLM_BASE_URL for vLLM or LM Studio, and LITELLM_BASE_URL for a LiteLLM proxy; the models then appear in the model picker as ollama/, vllm/ or litellm/ entries.",
           "The docs also describe an optional Ollama container for the Compose stack, and note that inside a container localhost is the container itself, so a server on the Docker host needs host.docker.internal.",
-          "Chat, Inbox and the Assistant in Sim Search run on a separate service. A self-hosted Sim reaches the one on Sim Cloud with an API key, and the docs say chat content goes to Sim's model providers. PromptQuorum did not test any local model or these services."
+          "Chat, Inbox and the Assistant in Sim Search run on a separate service. A self-hosted Sim reaches the one on Sim Cloud with an API key, and the docs say chat content goes to Sim's model providers."
         ],
         "columns": [
           "Part",
@@ -245,17 +277,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Approval workflow.** Build an agent on the canvas and add a Human block so a person approves before the run continues.",
+          "**From your coding tool.** Reach workflows through Sim’s MCP endpoint from Claude Code or Codex.",
+          "**Code or CLI.** Change the same workflows in code or run them from the Sim CLI."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Using localhost inside a container.** The docs note that inside a container localhost is the container itself.",
+          "**Expecting Chat to be local.** It runs on a separate service and needs a Sim Cloud key.",
+          "**Assuming telemetry is off with plain docker run.** Per the docs, only sim-setup installs switch it off by default."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Per the self-hosting docs, the editor and execution engine run inside your deployment; what leaves it depends on the model provider, the integrations and the Chat service you turn on.** PromptQuorum did not inspect the code paths or the network traffic."
+          "**Per the self-hosting docs, the editor and execution engine run inside your deployment; what leaves it depends on the model provider, the integrations and the Chat service you turn on.**"
         ],
         "items": [
           "The self-hosting docs say installs created with sim-setup have telemetry off by default (NEXT_TELEMETRY_DISABLED=1), while a plain docker run sends anonymous telemetry to a Sim endpoint unless you set it.",
           "The privacy policy names Sim Studio, Inc., a Delaware corporation with its principal place of business in San Francisco, and says it may collect usage data about how the service is accessed.",
           "The docs say Chat content goes to Sim's model providers; Agent block requests go to whichever provider or local server you configure.",
-          "Each model provider or integration you connect has its own terms, which PromptQuorum did not review."
+          "Each model provider or integration you connect has its own terms."
         ]
       },
       "vsAlternatives": {
@@ -320,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Sim suits builders who want agent workflows with approvals and logs on their own server, and who are fine running separate model servers for local models.",
-          "The reservations: Chat and some features rely on Sim Cloud, enterprise features need a separate license, the stack has several services, and PromptQuorum did not test any workflow or local model."
+          "The reservations: Chat and some features rely on Sim Cloud, enterprise features need a separate license, and the stack has several services."
         ]
       },
       "sources": {
@@ -333,7 +383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Scaling docs](https://docs.sim.ai/platform/self-hosting/scaling) — telemetry settings.",
           "[Sim pricing](https://www.sim.ai/pricing) — plans.",
           "[Privacy policy](https://www.sim.ai/privacy) — company name and address.",
-          "[Release v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — version."
+          "[Release v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — version."
         ]
       },
       "relatedReading": {
@@ -345,9 +395,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "self-hosted agent workflows with local model servers",
+      "fact": "The self-hosting docs say Agent blocks of a self-hosted Sim can use Ollama, vLLM, LM Studio or LiteLLM servers.",
+      "sourceUrl": "https://docs.sim.ai/platform/self-hosting",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://www.sim.ai/"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -355,11 +412,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-de.webp",
-    "title": "Sim Test: Open-Source-Builder für KI-Agenten-Workflows zum Selbsthosten",
-    "seoTitle": "Sim Test: Selbst gehosteter Builder für KI-Agenten",
+    "title": "Sim Rezension: KI-Agenten selbst hosten",
+    "seoTitle": "Sim Rezension: KI-Agenten selbst hosten",
     "intro": "Sim ist eine Open-Source-Plattform, mit der Sie KI-Agenten-Workflows in einem visuellen Builder oder per Code bauen, mit über 280 Integrationen. Sie können es mit Docker selbst hosten und die Agent-Blöcke auf Ihren eigenen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server richten. Dieser Test trennt, was auf Ihrem Server läuft, von dem, was weiter einen Cloud-Dienst aufruft.",
     "metaDescription": "Sim ist ein Apache-2.0-Builder für KI-Agenten, selbst hostbar mit Docker. Agent-Blöcke können lokal Ollama, vLLM, LM Studio oder LiteLLM nutzen.",
-    "twitterDescription": "Sim im Test: selbst hostbarer Builder für KI-Agenten-Workflows, dessen Agent-Blöcke einen lokalen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server nutzen können. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "Sim im Test: selbst hostbarer Builder für KI-Agenten-Workflows, dessen Agent-Blöcke einen lokalen Ollama-, vLLM-, LM-Studio- oder LiteLLM-Server nutzen können.",
     "audience": "Entwickler, die KI-Agenten-Workflows auf einem eigenen Server betreiben wollen und wissen müssen, welche Teile lokale Modelle nutzen können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -374,11 +431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim ist ein Open-Source-Builder für KI-Agenten-Workflows, den Sie mit Docker selbst hosten können, und seine Agent-Blöcke können lokale Modellserver wie Ollama, vLLM, LM Studio und LiteLLM aufrufen.** Der eingebaute Chat-Assistent ist ein eigener Dienst in Sim Cloud. Dieser Test stützt sich auf Website, Dokumentation und Repository, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Sim ist ein Open-Source-Builder für KI-Agenten-Workflows, den Sie mit Docker selbst hosten können, und seine Agent-Blöcke können lokale Modellserver wie Ollama, vLLM, LM Studio und LiteLLM aufrufen.** Der eingebaute Chat-Assistent ist ein eigener Dienst in Sim Cloud.",
     "quickAnswerTop": {
       "de": {
         "question": "Kann Sim mit einem lokalen Modell laufen?",
-        "answer": "Laut Selbsthosting-Doku ja: Sie setzen OLLAMA_URL, VLLM_BASE_URL (vLLM oder LM Studio) oder LITELLM_BASE_URL, und die Modelle erscheinen dann in der Auswahl. PromptQuorum hat kein lokales Modell angebunden.",
+        "answer": "Laut Selbsthosting-Doku ja: Sie setzen OLLAMA_URL, VLLM_BASE_URL (vLLM oder LM Studio) oder LITELLM_BASE_URL, und die Modelle erscheinen dann in der Auswahl.",
         "bullets": [
           "Eine selbst gehostete Installation führt die App, einen Realtime-Server, PostgreSQL mit pgvector, Redis und einen Scheduler aus.",
           "Der Chat braucht einen API-Schlüssel von Sim Cloud und ist daher keine lokale Funktion.",
@@ -397,6 +454,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "So richten Sie Sim ein",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -407,6 +468,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Lokale Modelle und Cloud-Teile",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -454,6 +523,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Lizenz ist Apache-2.0, außer den Enterprise-Funktionen, für die eine eigene Lizenz gilt.",
           "Selbsthosting wird mit npx sim-setup installiert und braucht Node.js 20+ und Docker.",
           "Der Chat, der eingebaute Assistent, verbindet sich auch bei selbst gehosteter Installation per API-Schlüssel mit Sim Cloud."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Sim nicht selbst ausprobiert. Diese Rezension beruht auf Website, Dokumentation und Repository."
+          }
         ]
       },
       "getIt": {
@@ -498,6 +573,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloud hat einen kostenlosen Tarif, und eine macOS-Desktop-App gibt es für Sim Cloud oder ein selbst gehostetes Sim; dieser Test konzentriert sich auf das Selbsthosting."
       },
+      "setup": {
+        "id": "setup",
+        "title": "So richten Sie Sim ein",
+        "content": [
+          "**Die Reihenfolge folgt dem README.**"
+        ],
+        "numberedItems": [
+          "Node.js 20+ und Docker installieren.",
+          "`npx sim-setup` ausführen; es legt ein `sim/`-Verzeichnis mit Compose-Datei und erzeugter `.env` an.",
+          "Optional beim Einrichten einen Chat-API-Schlüssel von Sim Cloud verbinden.",
+          "`http://localhost:3000` öffnen und den ersten Agenten bauen.",
+          "Für ein lokales Modell `OLLAMA_URL`, `VLLM_BASE_URL` oder `LITELLM_BASE_URL` wie in der Selbsthosting-Doku setzen."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -508,11 +597,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "Merkmal": "Letztes Update",
-            "Sim": "23. Dezember 2026"
+            "Sim": "1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -555,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Ein selbst gehostetes Sim kann Anfragen der Agent-Blöcke an einen Modellserver in Ihrem eigenen Netzwerk senden.** Die Doku beschreibt OLLAMA_URL für Ollama, VLLM_BASE_URL für vLLM oder LM Studio und LITELLM_BASE_URL für einen LiteLLM-Proxy; die Modelle erscheinen dann in der Modellauswahl als ollama/-, vllm/- oder litellm/-Einträge.",
           "Die Doku beschreibt außerdem einen optionalen Ollama-Container für den Compose-Stack und weist darauf hin, dass localhost in einem Container der Container selbst ist; ein Server auf dem Docker-Host braucht daher host.docker.internal.",
-          "Chat, Inbox und der Assistent in Sim Search laufen in einem eigenen Dienst. Ein selbst gehostetes Sim erreicht den Dienst in Sim Cloud per API-Schlüssel, und laut Doku gehen Chat-Inhalte an die Modellanbieter von Sim. PromptQuorum hat weder ein lokales Modell noch diese Dienste getestet."
+          "Chat, Inbox und der Assistent in Sim Search laufen in einem eigenen Dienst. Ein selbst gehostetes Sim erreicht den Dienst in Sim Cloud per API-Schlüssel, und laut Doku gehen Chat-Inhalte an die Modellanbieter von Sim."
         ],
         "columns": [
           "Teil",
@@ -584,17 +673,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Workflow mit Freigabe.** Auf der Fläche einen Agenten bauen und mit einem Human-Block eine Freigabe einfügen.",
+          "**Aus dem Coding-Werkzeug.** Workflows über den MCP-Endpunkt von Sim aus Claude Code oder Codex ansprechen.",
+          "**Code oder CLI.** Dieselben Workflows im Code ändern oder über die Sim-CLI starten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Im Container localhost verwenden.** Laut Doku ist localhost dort der Container selbst.",
+          "**Einen lokalen Chat erwarten.** Chat läuft als eigener Dienst und braucht einen Sim-Cloud-Schlüssel.",
+          "**Telemetrie bei reinem docker run für aus halten.** Laut Doku schalten nur Installationen über sim-setup sie standardmäßig ab."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Selbsthosting-Doku laufen Editor und Ausführungs-Engine in Ihrer Installation; was sie verlässt, hängt vom Modellanbieter, den Integrationen und dem aktivierten Chat-Dienst ab.** PromptQuorum hat weder die Codepfade noch den Netzwerkverkehr geprüft."
+          "**Laut Selbsthosting-Doku laufen Editor und Ausführungs-Engine in Ihrer Installation; was sie verlässt, hängt vom Modellanbieter, den Integrationen und dem aktivierten Chat-Dienst ab.**"
         ],
         "items": [
           "Laut Selbsthosting-Doku haben mit sim-setup erstellte Installationen Telemetrie standardmäßig aus (NEXT_TELEMETRY_DISABLED=1), während ein einfaches docker run anonyme Telemetrie an einen Sim-Endpunkt sendet, sofern Sie es nicht setzen.",
           "Die Datenschutzerklärung nennt Sim Studio, Inc., eine Delaware-Gesellschaft mit Hauptsitz in San Francisco, und sagt, sie könne Nutzungsdaten dazu erheben, wie der Dienst aufgerufen wird.",
           "Laut Doku gehen Chat-Inhalte an die Modellanbieter von Sim; Anfragen der Agent-Blöcke gehen an den Anbieter oder lokalen Server, den Sie konfigurieren.",
-          "Jeder angebundene Modellanbieter und jede Integration hat eigene Bedingungen, die PromptQuorum nicht geprüft hat."
+          "Jeder Modellanbieter und jede Integration, die Sie anbinden, hat eigene Bedingungen."
         ]
       },
       "vsAlternatives": {
@@ -659,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Sim passt zu Entwicklern, die Agenten-Workflows mit Freigaben und Logs auf einem eigenen Server wollen und bereit sind, für lokale Modelle separate Modellserver zu betreiben.",
-          "Die Vorbehalte: Chat und einige Funktionen hängen von Sim Cloud ab, Enterprise-Funktionen brauchen eine eigene Lizenz, der Stack besteht aus mehreren Diensten, und PromptQuorum hat weder einen Workflow noch ein lokales Modell getestet."
+          "Die Vorbehalte: Chat und einige Funktionen hängen von Sim Cloud ab, Enterprise-Funktionen brauchen eine eigene Lizenz, und der Stack besteht aus mehreren Diensten."
         ]
       },
       "sources": {
@@ -672,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Skalierungs-Doku](https://docs.sim.ai/platform/self-hosting/scaling) — Telemetrie-Einstellungen.",
           "[Sim-Preise](https://www.sim.ai/pricing) — Tarife.",
           "[Datenschutzerklärung](https://www.sim.ai/privacy) — Firmenname und Adresse.",
-          "[Release v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — Version."
+          "[Release v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — Version."
         ]
       },
       "relatedReading": {
@@ -686,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -694,11 +801,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-es.webp",
-    "title": "Reseña de Sim: creador de flujos de agentes de IA de código abierto que puedes autoalojar",
-    "seoTitle": "Reseña de Sim: creador de agentes de IA autoalojado",
+    "title": "Sim Reseña: creador de agentes de IA autoalojable",
+    "seoTitle": "Sim Reseña: creador de agentes de IA autoalojable",
     "intro": "Sim es una plataforma de código abierto para crear flujos de trabajo de agentes de IA en un editor visual o con código, con más de 280 integraciones. Puedes autoalojarla con Docker y apuntar sus bloques Agent a tu propio servidor Ollama, vLLM, LM Studio o LiteLLM. Esta reseña separa lo que se ejecuta en tu servidor de lo que sigue llamando a un servicio en la nube.",
     "metaDescription": "Sim es un creador de agentes de IA Apache-2.0, autoalojable con Docker. Sus bloques Agent pueden usar Ollama, vLLM, LM Studio o LiteLLM en local.",
-    "twitterDescription": "Reseña de Sim: creador de flujos de agentes de IA autoalojable cuyos bloques Agent pueden usar un servidor local Ollama, vLLM, LM Studio o LiteLLM. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Reseña de Sim: creador de flujos de agentes de IA autoalojable cuyos bloques Agent pueden usar un servidor local Ollama, vLLM, LM Studio o LiteLLM.",
     "audience": "Desarrolladores que quieren ejecutar flujos de agentes de IA en su propio servidor y necesitan saber qué partes pueden usar modelos locales.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -713,11 +820,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim es un creador de flujos de agentes de IA de código abierto que puedes autoalojar con Docker, y sus bloques Agent pueden llamar a servidores de modelos locales como Ollama, vLLM, LM Studio y LiteLLM.** Su asistente de chat integrado es un servicio aparte en Sim Cloud. Esta reseña se basa en el sitio web, la documentación y el repositorio, no en pruebas propias.",
+    "leadAnswerBlock": "**Sim es un creador de flujos de agentes de IA de código abierto que puedes autoalojar con Docker, y sus bloques Agent pueden llamar a servidores de modelos locales como Ollama, vLLM, LM Studio y LiteLLM.** Su asistente de chat integrado es un servicio aparte en Sim Cloud.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede Sim funcionar con un modelo local?",
-        "answer": "Según la documentación de autoalojamiento, sí: defines OLLAMA_URL, VLLM_BASE_URL (vLLM o LM Studio) o LITELLM_BASE_URL, y los modelos aparecen en el selector. PromptQuorum no conectó ningún modelo local.",
+        "answer": "Según la documentación de autoalojamiento, sí: defines OLLAMA_URL, VLLM_BASE_URL (vLLM o LM Studio) o LITELLM_BASE_URL, y los modelos aparecen en el selector.",
         "bullets": [
           "Una instalación autoalojada ejecuta la aplicación, un servidor en tiempo real, PostgreSQL con pgvector, Redis y un planificador.",
           "El chat necesita una clave de API de Sim Cloud, así que no es una función local.",
@@ -736,6 +843,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar Sim",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -746,6 +857,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos locales y partes en la nube",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -793,6 +912,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La licencia es Apache-2.0, salvo las funciones empresariales, que tienen una licencia aparte.",
           "El autoalojamiento se instala con npx sim-setup y requiere Node.js 20+ y Docker.",
           "El chat, el asistente integrado, se conecta a Sim Cloud con una clave de API incluso en una instalación autoalojada."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Sim de primera mano. Esta reseña se basa en el sitio web, la documentación y el repositorio."
+          }
         ]
       },
       "getIt": {
@@ -837,6 +962,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloud tiene un plan gratuito, y existe una app de escritorio para macOS para Sim Cloud o para un Sim autoalojado; esta reseña se centra en el autoalojamiento."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Sim",
+        "content": [
+          "**El orden sigue el README.**"
+        ],
+        "numberedItems": [
+          "Instala Node.js 20+ y Docker.",
+          "Ejecuta `npx sim-setup`; crea un directorio `sim/` con el archivo Compose y un `.env` generado.",
+          "Opcionalmente, conecta durante la instalación una clave de API de Chat de Sim Cloud.",
+          "Abre `http://localhost:3000` y crea tu primer agente.",
+          "Para un modelo local define `OLLAMA_URL`, `VLLM_BASE_URL` o `LITELLM_BASE_URL` como indica la documentación."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -847,11 +986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "Atributo": "Última actualización",
-            "Sim": "23 de diciembre de 2026"
+            "Sim": "1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -894,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Un Sim autoalojado puede enviar las solicitudes de los bloques Agent a un servidor de modelos de tu propia red.** La documentación describe OLLAMA_URL para Ollama, VLLM_BASE_URL para vLLM o LM Studio y LITELLM_BASE_URL para un proxy LiteLLM; los modelos aparecen entonces en el selector como entradas ollama/, vllm/ o litellm/.",
           "La documentación también describe un contenedor Ollama opcional para la pila Compose y advierte de que, dentro de un contenedor, localhost es el propio contenedor, por lo que un servidor en el host de Docker necesita host.docker.internal.",
-          "El chat, Inbox y el asistente de Sim Search se ejecutan en un servicio aparte. Un Sim autoalojado llega al de Sim Cloud con una clave de API, y la documentación dice que el contenido del chat va a los proveedores de modelos de Sim. PromptQuorum no probó ningún modelo local ni estos servicios."
+          "El chat, Inbox y el asistente de Sim Search se ejecutan en un servicio aparte. Un Sim autoalojado llega al de Sim Cloud con una clave de API, y la documentación dice que el contenido del chat va a los proveedores de modelos de Sim."
         ],
         "columns": [
           "Parte",
@@ -923,17 +1062,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Flujo con aprobación.** Construye un agente en el lienzo y añade un bloque Human para aprobar antes de continuar.",
+          "**Desde tu herramienta de código.** Accede a los flujos por el endpoint MCP de Sim desde Claude Code o Codex.",
+          "**Código o CLI.** Cambia los mismos flujos en código o ejecútalos con el CLI de Sim."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Usar localhost dentro de un contenedor.** La documentación avisa de que ahí localhost es el propio contenedor.",
+          "**Esperar un Chat local.** Funciona como servicio aparte y necesita una clave de Sim Cloud.",
+          "**Dar por apagada la telemetría con docker run.** Según la documentación, solo las instalaciones con sim-setup la desactivan por defecto."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según la documentación de autoalojamiento, el editor y el motor de ejecución funcionan dentro de tu despliegue; lo que sale de él depende del proveedor de modelos, las integraciones y el servicio de chat que actives.** PromptQuorum no inspeccionó las rutas del código ni el tráfico de red."
+          "**Según la documentación de autoalojamiento, el editor y el motor de ejecución funcionan dentro de tu despliegue; lo que sale de él depende del proveedor de modelos, las integraciones y el servicio de chat que actives.**"
         ],
         "items": [
           "La documentación de autoalojamiento dice que las instalaciones creadas con sim-setup tienen la telemetría desactivada por defecto (NEXT_TELEMETRY_DISABLED=1), mientras que un docker run simple envía telemetría anónima a un endpoint de Sim salvo que lo configures.",
           "La política de privacidad nombra a Sim Studio, Inc., una sociedad de Delaware con sede principal en San Francisco, y dice que puede recopilar datos de uso sobre cómo se accede al servicio.",
           "Según la documentación, el contenido del chat va a los proveedores de modelos de Sim; las solicitudes de los bloques Agent van al proveedor o servidor local que configures.",
-          "Cada proveedor de modelos o integración que conectes tiene sus propios términos, que PromptQuorum no revisó."
+          "Cada proveedor de modelos o integración que conectes tiene sus propias condiciones."
         ]
       },
       "vsAlternatives": {
@@ -998,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Sim encaja con desarrolladores que quieren flujos de agentes con aprobaciones y registros en su propio servidor y no les importa ejecutar servidores de modelos aparte para usar modelos locales.",
-          "Las reservas: el chat y algunas funciones dependen de Sim Cloud, las funciones empresariales requieren una licencia aparte, la pila tiene varios servicios y PromptQuorum no probó ningún flujo ni modelo local."
+          "Las reservas: el chat y algunas funciones dependen de Sim Cloud, las funciones empresariales requieren una licencia aparte y la pila tiene varios servicios."
         ]
       },
       "sources": {
@@ -1011,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentación de escalado](https://docs.sim.ai/platform/self-hosting/scaling) — ajustes de telemetría.",
           "[Precios de Sim](https://www.sim.ai/pricing) — planes.",
           "[Política de privacidad](https://www.sim.ai/privacy) — nombre de la empresa y dirección.",
-          "[Versión v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — versión."
+          "[Versión v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — versión."
         ]
       },
       "relatedReading": {
@@ -1025,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1033,11 +1190,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-fr.webp",
-    "title": "Sim : test du créateur de workflows d’agents IA open source auto-hébergeable",
-    "seoTitle": "Sim : test du créateur d’agents IA auto-hébergé",
+    "title": "Sim Avis : des agents d’IA à auto-héberger",
+    "seoTitle": "Sim Avis : des agents d’IA à auto-héberger",
     "intro": "Sim est une plateforme open source pour créer des workflows d’agents IA dans un éditeur visuel ou en code, avec plus de 280 intégrations. Vous pouvez l’auto-héberger avec Docker et diriger ses blocs Agent vers votre propre serveur Ollama, vLLM, LM Studio ou LiteLLM. Ce test distingue ce qui tourne sur votre serveur de ce qui appelle encore un service cloud.",
     "metaDescription": "Sim est un créateur d’agents IA Apache-2.0, auto-hébergeable avec Docker. Ses blocs Agent peuvent utiliser Ollama, vLLM, LM Studio ou LiteLLM en local.",
-    "twitterDescription": "Test de Sim : créateur de workflows d’agents IA auto-hébergeable dont les blocs Agent peuvent utiliser un serveur local Ollama, vLLM, LM Studio ou LiteLLM. Sources vérifiées, sans test pratique.",
+    "twitterDescription": "Test de Sim : créateur de workflows d’agents IA auto-hébergeable dont les blocs Agent peuvent utiliser un serveur local Ollama, vLLM, LM Studio ou LiteLLM.",
     "audience": "Développeurs qui veulent exécuter des workflows d’agents IA sur leur propre serveur et doivent savoir quelles parties peuvent utiliser des modèles locaux.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1052,11 +1209,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim est un créateur de workflows d’agents IA open source que vous pouvez auto-héberger avec Docker, et ses blocs Agent peuvent appeler des serveurs de modèles locaux comme Ollama, vLLM, LM Studio et LiteLLM.** Son assistant de chat intégré est un service distinct sur Sim Cloud. Ce test s’appuie sur le site web, la documentation et le dépôt, pas sur des tests pratiques.",
+    "leadAnswerBlock": "**Sim est un créateur de workflows d’agents IA open source que vous pouvez auto-héberger avec Docker, et ses blocs Agent peuvent appeler des serveurs de modèles locaux comme Ollama, vLLM, LM Studio et LiteLLM.** Son assistant de chat intégré est un service distinct sur Sim Cloud.",
     "quickAnswerTop": {
       "fr": {
         "question": "Sim peut-il fonctionner avec un modèle local ?",
-        "answer": "Selon la documentation d’auto-hébergement, oui : vous définissez OLLAMA_URL, VLLM_BASE_URL (vLLM ou LM Studio) ou LITELLM_BASE_URL, et les modèles apparaissent alors dans le sélecteur. PromptQuorum n’a connecté aucun modèle local.",
+        "answer": "Selon la documentation d’auto-hébergement, oui : vous définissez OLLAMA_URL, VLLM_BASE_URL (vLLM ou LM Studio) ou LITELLM_BASE_URL, et les modèles apparaissent alors dans le sélecteur.",
         "bullets": [
           "Une installation auto-hébergée exécute l’application, un serveur temps réel, PostgreSQL avec pgvector, Redis et un planificateur.",
           "Le chat nécessite une clé d’API de Sim Cloud ; ce n’est donc pas une fonction locale.",
@@ -1075,6 +1232,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Sim",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1085,6 +1246,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles locaux et parties cloud",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1132,6 +1301,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La licence est Apache-2.0, sauf pour les fonctions entreprise, qui ont une licence distincte.",
           "L’auto-hébergement s’installe avec npx sim-setup et nécessite Node.js 20+ et Docker.",
           "Le chat, l’assistant intégré, se connecte à Sim Cloud avec une clé d’API, même sur une installation auto-hébergée."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas pris Sim en main. Cet avis repose sur le site, la documentation et le dépôt."
+          }
         ]
       },
       "getIt": {
@@ -1176,6 +1351,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloud propose une offre gratuite, et une application de bureau macOS existe pour Sim Cloud ou un Sim auto-hébergé ; ce test se concentre sur l’auto-hébergement."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Sim",
+        "content": [
+          "**L’ordre suit le README.**"
+        ],
+        "numberedItems": [
+          "Installez Node.js 20+ et Docker.",
+          "Lancez `npx sim-setup` ; il crée un dossier `sim/` avec un fichier Compose et un `.env` généré.",
+          "Au besoin, reliez pendant l’installation une clé d’API de chat de Sim Cloud.",
+          "Ouvrez `http://localhost:3000` et créez votre premier agent.",
+          "Pour un modèle local, définissez `OLLAMA_URL`, `VLLM_BASE_URL` ou `LITELLM_BASE_URL` selon la documentation."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En bref",
@@ -1186,11 +1375,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Sim": "23 décembre 2026"
+            "Sim": "1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1233,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Un Sim auto-hébergé peut envoyer les requêtes des blocs Agent à un serveur de modèles de votre propre réseau.** La documentation décrit OLLAMA_URL pour Ollama, VLLM_BASE_URL pour vLLM ou LM Studio et LITELLM_BASE_URL pour un proxy LiteLLM ; les modèles apparaissent alors dans le sélecteur sous la forme ollama/, vllm/ ou litellm/.",
           "La documentation décrit aussi un conteneur Ollama facultatif pour la pile Compose et rappelle que, dans un conteneur, localhost désigne le conteneur lui-même ; un serveur sur l’hôte Docker nécessite donc host.docker.internal.",
-          "Le chat, Inbox et l’assistant de Sim Search s’exécutent dans un service distinct. Un Sim auto-hébergé joint celui de Sim Cloud avec une clé d’API, et la documentation indique que le contenu du chat est envoyé aux fournisseurs de modèles de Sim. PromptQuorum n’a testé ni modèle local ni ces services."
+          "Le chat, Inbox et l’assistant de Sim Search s’exécutent dans un service distinct. Un Sim auto-hébergé joint celui de Sim Cloud avec une clé d’API, et la documentation indique que le contenu du chat est envoyé aux fournisseurs de modèles de Sim."
         ],
         "columns": [
           "Élément",
@@ -1262,17 +1451,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Flux avec validation.** Construisez un agent sur le canevas et ajoutez un bloc Human pour valider avant la suite.",
+          "**Depuis votre outil de code.** Accédez aux flux via le point d’accès MCP de Sim depuis Claude Code ou Codex.",
+          "**Code ou CLI.** Modifiez les mêmes flux en code ou lancez-les avec le CLI Sim."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Utiliser localhost dans un conteneur.** La documentation rappelle qu’il désigne le conteneur lui-même.",
+          "**Attendre un chat local.** Il tourne sur un service distinct et demande une clé Sim Cloud.",
+          "**Croire la télémétrie coupée avec docker run.** Selon la documentation, seules les installations sim-setup la coupent par défaut."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon la documentation d’auto-hébergement, l’éditeur et le moteur d’exécution tournent dans votre déploiement ; ce qui en sort dépend du fournisseur de modèles, des intégrations et du service de chat que vous activez.** PromptQuorum n’a inspecté ni les chemins du code ni le trafic réseau."
+          "**Selon la documentation d’auto-hébergement, l’éditeur et le moteur d’exécution tournent dans votre déploiement ; ce qui en sort dépend du fournisseur de modèles, des intégrations et du service de chat que vous activez.**"
         ],
         "items": [
           "La documentation d’auto-hébergement indique que les installations créées avec sim-setup ont la télémétrie désactivée par défaut (NEXT_TELEMETRY_DISABLED=1), alors qu’un simple docker run envoie une télémétrie anonyme vers un point d’accès de Sim sauf réglage contraire.",
           "La politique de confidentialité nomme Sim Studio, Inc., société du Delaware dont le siège principal est à San Francisco, et indique qu’elle peut collecter des données d’usage sur l’accès au service.",
           "Selon la documentation, le contenu du chat est envoyé aux fournisseurs de modèles de Sim ; les requêtes des blocs Agent vont vers le fournisseur ou le serveur local que vous configurez.",
-          "Chaque fournisseur de modèles ou intégration que vous connectez a ses propres conditions, que PromptQuorum n’a pas examinées."
+          "Chaque fournisseur de modèles ou intégration que vous connectez a ses propres conditions."
         ]
       },
       "vsAlternatives": {
@@ -1337,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Sim convient aux développeurs qui veulent des workflows d’agents avec validations et journaux sur leur propre serveur et acceptent d’exploiter des serveurs de modèles distincts pour les modèles locaux.",
-          "Les réserves : le chat et certaines fonctions dépendent de Sim Cloud, les fonctions entreprise exigent une licence distincte, la pile compte plusieurs services, et PromptQuorum n’a testé ni workflow ni modèle local."
+          "Les réserves : le chat et certaines fonctions dépendent de Sim Cloud, les fonctions entreprise exigent une licence distincte et la pile compte plusieurs services."
         ]
       },
       "sources": {
@@ -1350,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentation sur le passage à l’échelle](https://docs.sim.ai/platform/self-hosting/scaling) — réglages de télémétrie.",
           "[Tarifs de Sim](https://www.sim.ai/pricing) — offres.",
           "[Politique de confidentialité](https://www.sim.ai/privacy) — nom de la société et adresse.",
-          "[Version v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — version."
+          "[Version v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — version."
         ]
       },
       "relatedReading": {
@@ -1364,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1372,11 +1579,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-ja.webp",
-    "title": "Simレビュー：セルフホストできるオープンソースのAIエージェントワークフロービルダー",
-    "seoTitle": "Simレビュー：セルフホストできるAIエージェントビルダー",
+    "title": "Simレビュー：自分で動かすAIエージェント",
+    "seoTitle": "Simレビュー：自分で動かすAIエージェント",
     "intro": "Simは、ビジュアルビルダーまたはコードでAIエージェントのワークフローを作れるオープンソースのプラットフォームで、280以上の連携に対応します。Dockerでセルフホストでき、Agentブロックを自分のOllama、vLLM、LM Studio、LiteLLMサーバーに向けられます。このレビューでは、自分のサーバーで動く部分と、クラウドサービスを呼び出す部分を分けて整理します。",
     "metaDescription": "SimはDockerでセルフホストできるApache-2.0のAIエージェントビルダー。AgentブロックはOllama、vLLM、LM Studio、LiteLLMを利用できます。",
-    "twitterDescription": "Simレビュー：セルフホスト可能なAIエージェントワークフロービルダー。AgentブロックはローカルのOllama、vLLM、LM Studio、LiteLLMサーバーを利用可能。情報源を確認済みで、実機テストはしていません。",
+    "twitterDescription": "Simレビュー：セルフホスト可能なAIエージェントワークフロービルダー。AgentブロックはローカルのOllama、vLLM、LM Studio、LiteLLMサーバーを利用可能。",
     "audience": "AIエージェントのワークフローを自分のサーバーで動かしたく、どの部分でローカルモデルを使えるかを知りたい開発者向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1391,11 +1598,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Simは、DockerでセルフホストできるオープンソースのAIエージェントワークフロービルダーで、AgentブロックからOllama、vLLM、LM Studio、LiteLLMなどのローカルモデルサーバーを呼び出せます。** 組み込みのChatアシスタントはSim Cloud上の別サービスです。このレビューはウェブサイト、ドキュメント、リポジトリに基づいており、実機テストは行っていません。",
+    "leadAnswerBlock": "**Simは、DockerでセルフホストできるオープンソースのAIエージェントワークフロービルダーで、AgentブロックからOllama、vLLM、LM Studio、LiteLLMなどのローカルモデルサーバーを呼び出せます。** 組み込みのChatアシスタントはSim Cloud上の別サービスです。",
     "quickAnswerTop": {
       "ja": {
         "question": "Simはローカルモデルで動かせますか？",
-        "answer": "セルフホスト向けドキュメントによると、動かせます。OLLAMA_URL、VLLM_BASE_URL（vLLMまたはLM Studio）、LITELLM_BASE_URLを設定すると、モデルが選択画面に表示されます。PromptQuorumはローカルモデルを接続していません。",
+        "answer": "セルフホスト向けドキュメントによると、動かせます。OLLAMA_URL、VLLM_BASE_URL（vLLMまたはLM Studio）、LITELLM_BASE_URLを設定すると、モデルが選択画面に表示されます。",
         "bullets": [
           "セルフホスト環境では、アプリ、リアルタイムサーバー、pgvector付きPostgreSQL、Redis、スケジューラーが動きます。",
           "ChatにはSim CloudのAPIキーが必要なため、ローカル機能ではありません。",
@@ -1414,6 +1621,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Simの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1424,6 +1635,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "ローカルモデルとクラウド側の部分",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1471,6 +1690,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ライセンスはApache-2.0ですが、エンタープライズ機能は別ライセンスです。",
           "セルフホストはnpx sim-setupで導入し、Node.js 20以上とDockerが必要です。",
           "組み込みアシスタントのChatは、セルフホスト環境でもAPIキーでSim Cloudに接続します。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはSimを実機で試していません。本レビューは公式サイト、ドキュメント、リポジトリに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1515,6 +1740,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloudには無料プランがあり、Sim Cloudまたはセルフホストしたsim向けのmacOSデスクトップアプリもあります。このレビューはセルフホストを中心に扱います。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Simの導入手順",
+        "content": [
+          "**順序はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "Node.js 20以上とDockerをインストールします。",
+          "`npx sim-setup`を実行すると、Composeファイルと生成された`.env`を含む`sim/`ディレクトリが作られます。",
+          "必要なら設定時にSim CloudのChat APIキーを接続します。",
+          "`http://localhost:3000`を開いて最初のエージェントを作ります。",
+          "ローカルモデルはドキュメントに沿って`OLLAMA_URL`、`VLLM_BASE_URL`、`LITELLM_BASE_URL`を設定します。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要表",
@@ -1525,11 +1764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "項目": "最終更新",
-            "Sim": "2026年12月23日"
+            "Sim": "2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1572,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**セルフホストしたSimは、Agentブロックのリクエストを自分のネットワーク内のモデルサーバーに送れます。** ドキュメントでは、OllamaにはOLLAMA_URL、vLLMまたはLM StudioにはVLLM_BASE_URL、LiteLLMプロキシにはLITELLM_BASE_URLを使うと説明しています。モデルはモデル選択画面にollama/、vllm/、litellm/の項目として表示されます。",
           "ドキュメントにはComposeスタック用の任意のOllamaコンテナーの説明もあり、コンテナー内のlocalhostはコンテナー自身を指すため、Dockerホスト上のサーバーにはhost.docker.internalが必要だと注意しています。",
-          "Chat、Inbox、Sim SearchのAssistantは別サービスで動きます。セルフホストしたSimはAPIキーでSim Cloud上のサービスに接続し、ドキュメントによればチャットの内容はSimのモデル提供元に送られます。PromptQuorumは、ローカルモデルもこれらのサービスも試していません。"
+          "Chat、Inbox、Sim SearchのAssistantは別サービスで動きます。セルフホストしたSimはAPIキーでSim Cloud上のサービスに接続し、ドキュメントによればチャットの内容はSimのモデル提供元に送られます。"
         ],
         "columns": [
           "部分",
@@ -1601,17 +1840,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**承認付きの流れ。** キャンバスでエージェントを作り、Humanブロックで続行前の承認を入れます。",
+          "**コーディングツールから。** SimのMCPエンドポイントでClaude CodeやCodexから利用します。",
+          "**コードやCLI。** 同じワークフローをコードで変更し、Sim CLIから実行できます。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**コンテナ内でlocalhostを使う。** ドキュメントによると、そこでのlocalhostはコンテナ自身です。",
+          "**Chatがローカルだと思う。** 別サービスで動き、Sim Cloudのキーが必要です。",
+          "**docker runでもテレメトリが無効だと思う。** 既定で無効になるのはsim-setupの導入だけです。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**セルフホスト向けドキュメントによると、エディターと実行エンジンは自分の環境内で動きます。外へ出るものは、モデル提供元、連携、有効にしたChatサービスによって変わります。** PromptQuorumは、コードの経路もネットワーク通信も確認していません。"
+          "**セルフホスト向けドキュメントによると、エディターと実行エンジンは自分の環境内で動きます。外へ出るものは、モデル提供元、連携、有効にしたChatサービスによって変わります。**"
         ],
         "items": [
           "セルフホスト向けドキュメントによると、sim-setupで作った環境ではテレメトリーが既定でオフ（NEXT_TELEMETRY_DISABLED=1）ですが、単純なdocker runでは設定しない限り匿名のテレメトリーがSimのエンドポイントに送られます。",
           "プライバシーポリシーには、Sim Studio, Inc.（デラウェア州法人、主たる事業所はサンフランシスコ）と記載され、サービスへのアクセス方法に関する利用データを収集する場合があると述べています。",
           "ドキュメントによると、Chatの内容はSimのモデル提供元に送られます。Agentブロックのリクエストは、設定したプロバイダーまたはローカルサーバーに送られます。",
-          "接続するモデル提供元や連携には、それぞれ独自の規約があり、PromptQuorumは確認していません。"
+          "接続するモデル提供元や連携サービスには、それぞれの利用条件があります。"
         ]
       },
       "vsAlternatives": {
@@ -1676,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Simは、承認とログを備えたエージェントのワークフローを自分のサーバーで動かしたく、ローカルモデルのために別のモデルサーバーを運用してもよい開発者に向いています。",
-          "留意点：Chatと一部の機能はSim Cloudに依存し、エンタープライズ機能は別ライセンスが必要で、構成は複数のサービスからなります。PromptQuorumはワークフローもローカルモデルも試していません。"
+          "留意点：Chatと一部の機能はSim Cloudに依存し、エンタープライズ機能は別ライセンスが必要で、構成は複数のサービスからなります。"
         ]
       },
       "sources": {
@@ -1689,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[スケーリングのドキュメント](https://docs.sim.ai/platform/self-hosting/scaling) — テレメトリー設定。",
           "[Simの料金](https://www.sim.ai/pricing) — プラン。",
           "[プライバシーポリシー](https://www.sim.ai/privacy) — 会社名と所在地。",
-          "[リリースv0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — バージョン。"
+          "[リリースv0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — バージョン。"
         ]
       },
       "relatedReading": {
@@ -1703,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1711,11 +1968,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-zh.webp",
-    "title": "Sim 评测：可自托管的开源 AI 智能体工作流构建器",
+    "title": "Sim 评测：可自托管的 AI 智能体构建器",
     "seoTitle": "Sim 评测：可自托管的 AI 智能体构建器",
     "intro": "Sim 是一个开源平台，可在可视化构建器或代码中搭建 AI 智能体工作流，提供 280 多种集成。你可以用 Docker 自托管，并让其 Agent 模块连接自己的 Ollama、vLLM、LM Studio 或 LiteLLM 服务器。本评测区分哪些部分运行在你自己的服务器上，哪些仍会调用云服务。",
     "metaDescription": "Sim 是可用 Docker 自托管的 Apache-2.0 AI 智能体工作流构建器。Agent 模块可使用 Ollama、vLLM、LM Studio 或 LiteLLM；Chat 需要 Sim Cloud。",
-    "twitterDescription": "Sim 评测：可自托管的 AI 智能体工作流构建器，Agent 模块可使用本地 Ollama、vLLM、LM Studio 或 LiteLLM 服务器。已核对来源，未做实际测试。",
+    "twitterDescription": "Sim 评测：可自托管的 AI 智能体工作流构建器，Agent 模块可使用本地 Ollama、vLLM、LM Studio 或 LiteLLM 服务器。",
     "audience": "想在自己的服务器上运行 AI 智能体工作流、并需要了解哪些部分可使用本地模型的开发者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1730,11 +1987,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim 是可用 Docker 自托管的开源 AI 智能体工作流构建器，其 Agent 模块可调用 Ollama、vLLM、LM Studio 和 LiteLLM 等本地模型服务器。** 内置的 Chat 助手是 Sim Cloud 上的独立服务。本评测基于官网、文档和代码仓库，未做实际测试。",
+    "leadAnswerBlock": "**Sim 是可用 Docker 自托管的开源 AI 智能体工作流构建器，其 Agent 模块可调用 Ollama、vLLM、LM Studio 和 LiteLLM 等本地模型服务器。** 内置的 Chat 助手是 Sim Cloud 上的独立服务。",
     "quickAnswerTop": {
       "zh": {
         "question": "Sim 能配合本地模型使用吗？",
-        "answer": "根据自托管文档可以：设置 OLLAMA_URL、VLLM_BASE_URL（vLLM 或 LM Studio）或 LITELLM_BASE_URL 后，模型会出现在选择器中。PromptQuorum 没有连接过本地模型。",
+        "answer": "根据自托管文档可以：设置 OLLAMA_URL、VLLM_BASE_URL（vLLM 或 LM Studio）或 LITELLM_BASE_URL 后，模型会出现在选择器中。",
         "bullets": [
           "自托管安装会运行应用、实时服务器、带 pgvector 的 PostgreSQL、Redis 和调度器。",
           "Chat 需要 Sim Cloud 的 API 密钥，因此不属于本地功能。",
@@ -1753,6 +2010,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 Sim",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1763,6 +2024,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "本地模型与云端部分",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1810,6 +2079,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "许可证为 Apache-2.0，企业功能除外，企业功能另有许可证。",
           "自托管用 npx sim-setup 安装，需要 Node.js 20+ 和 Docker。",
           "内置助手 Chat 即使在自托管安装中，也通过 API 密钥连接 Sim Cloud。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 没有上手实测过 Sim。本评测依据官网、文档和代码仓库。"
+          }
         ]
       },
       "getIt": {
@@ -1854,6 +2129,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloud 有免费方案，另有可用于 Sim Cloud 或自托管 Sim 的 macOS 桌面应用；本评测重点关注自托管。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Sim",
+        "content": [
+          "**步骤顺序依据 README。**"
+        ],
+        "numberedItems": [
+          "安装 Node.js 20+ 和 Docker。",
+          "运行 `npx sim-setup`，它会生成包含 Compose 文件和 `.env` 的 `sim/` 目录。",
+          "安装时可选择接入 Sim Cloud 的 Chat API 密钥。",
+          "打开 `http://localhost:3000` 创建第一个智能体。",
+          "使用本地模型时，按自托管文档设置 `OLLAMA_URL`、`VLLM_BASE_URL` 或 `LITELLM_BASE_URL`。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1864,11 +2153,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "项目": "最后更新",
-            "Sim": "2026年12月23日"
+            "Sim": "2027 年 1 月 1 日"
           },
           {
             "项目": "许可证",
@@ -1911,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**自托管的 Sim 可以把 Agent 模块的请求发送到你自己网络中的模型服务器。** 文档说明：Ollama 用 OLLAMA_URL，vLLM 或 LM Studio 用 VLLM_BASE_URL，LiteLLM 代理用 LITELLM_BASE_URL；模型随后在选择器中以 ollama/、vllm/ 或 litellm/ 条目出现。",
           "文档还介绍了可选的 Compose 内 Ollama 容器，并提醒容器内的 localhost 指容器自身，因此 Docker 主机上的服务器需要使用 host.docker.internal。",
-          "Chat、Inbox 和 Sim Search 中的 Assistant 运行在独立服务上。自托管的 Sim 通过 API 密钥连接 Sim Cloud 上的服务，文档称聊天内容会发送给 Sim 的模型提供商。PromptQuorum 没有测试任何本地模型或这些服务。"
+          "Chat、Inbox 和 Sim Search 中的 Assistant 运行在独立服务上。自托管的 Sim 通过 API 密钥连接 Sim Cloud 上的服务，文档称聊天内容会发送给 Sim 的模型提供商。"
         ],
         "columns": [
           "部分",
@@ -1940,17 +2229,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**带审批的流程。** 在画布上搭建智能体，加入 Human 模块，在继续运行前由人审批。",
+          "**从编程工具调用。** 通过 Sim 的 MCP 端点在 Claude Code 或 Codex 中使用工作流。",
+          "**代码或命令行。** 用代码修改同一套工作流，或通过 Sim CLI 运行。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**在容器内用 localhost。** 文档指出容器内的 localhost 就是容器自己。",
+          "**以为 Chat 在本地运行。** 它是独立服务，需要 Sim Cloud 密钥。",
+          "**以为 docker run 下遥测是关的。** 据文档，只有 sim-setup 安装默认关闭。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据自托管文档，编辑器和执行引擎运行在你的部署内部；哪些数据会离开，取决于模型提供商、集成以及你启用的 Chat 服务。** PromptQuorum 没有检查代码路径或网络流量。"
+          "**据自托管文档，编辑器和执行引擎运行在你的部署内部；哪些数据会离开，取决于模型提供商、集成以及你启用的 Chat 服务。**"
         ],
         "items": [
           "自托管文档称，用 sim-setup 创建的安装默认关闭遥测（NEXT_TELEMETRY_DISABLED=1），而简单的 docker run 若不设置，会向 Sim 的端点发送匿名遥测。",
           "隐私政策写明 Sim Studio, Inc. 是特拉华州公司，主要营业地点在旧金山，并称可能收集服务访问方式的使用数据。",
           "文档称 Chat 内容会发送给 Sim 的模型提供商；Agent 模块的请求则发送给你配置的提供商或本地服务器。",
-          "你连接的每个模型提供商或集成都有自己的条款，PromptQuorum 未审阅。"
+          "你接入的每个模型提供商或集成都有各自的条款。"
         ]
       },
       "vsAlternatives": {
@@ -2015,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Sim 适合希望在自己的服务器上运行带审批和日志的智能体工作流、并愿意为本地模型另行运行模型服务器的开发者。",
-          "需要注意：Chat 和部分功能依赖 Sim Cloud，企业功能需要单独许可证，整套系统由多个服务组成，PromptQuorum 没有测试任何工作流或本地模型。"
+          "需要注意：Chat 和部分功能依赖 Sim Cloud，企业功能需要单独许可证，整套系统由多个服务组成。"
         ]
       },
       "sources": {
@@ -2028,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[扩展文档](https://docs.sim.ai/platform/self-hosting/scaling) — 遥测设置。",
           "[Sim 价格](https://www.sim.ai/pricing) — 方案。",
           "[隐私政策](https://www.sim.ai/privacy) — 公司名称和地址。",
-          "[版本 v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — 版本。"
+          "[版本 v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — 版本。"
         ]
       },
       "relatedReading": {
@@ -2042,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2050,11 +2357,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-pt.webp",
-    "title": "Análise do Sim: construtor de fluxos de agentes de IA de código aberto que você pode auto-hospedar",
-    "seoTitle": "Análise do Sim: construtor de agentes de IA auto-hospedado",
+    "title": "Sim Análise: agentes de IA auto-hospedados",
+    "seoTitle": "Sim Análise: agentes de IA auto-hospedados",
     "intro": "O Sim é uma plataforma de código aberto para criar fluxos de trabalho de agentes de IA em um editor visual ou em código, com mais de 280 integrações. Você pode auto-hospedá-lo com Docker e apontar os blocos Agent para o seu próprio servidor Ollama, vLLM, LM Studio ou LiteLLM. Esta análise separa o que roda no seu servidor do que ainda chama um serviço na nuvem.",
     "metaDescription": "O Sim é um construtor de agentes de IA Apache-2.0, auto-hospedável com Docker. Os blocos Agent podem usar Ollama, vLLM, LM Studio ou LiteLLM local.",
-    "twitterDescription": "Análise do Sim: construtor de fluxos de agentes de IA auto-hospedável cujos blocos Agent podem usar um servidor local Ollama, vLLM, LM Studio ou LiteLLM. Fontes verificadas, sem testes próprios.",
+    "twitterDescription": "Análise do Sim: construtor de fluxos de agentes de IA auto-hospedável cujos blocos Agent podem usar um servidor local Ollama, vLLM, LM Studio ou LiteLLM.",
     "audience": "Desenvolvedores que querem rodar fluxos de agentes de IA no próprio servidor e precisam saber quais partes podem usar modelos locais.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2069,11 +2376,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Sim é um construtor de fluxos de agentes de IA de código aberto que você pode auto-hospedar com Docker, e seus blocos Agent podem chamar servidores de modelos locais como Ollama, vLLM, LM Studio e LiteLLM.** O assistente de chat integrado é um serviço separado no Sim Cloud. Esta análise se baseia no site, na documentação e no repositório, não em testes próprios.",
+    "leadAnswerBlock": "**O Sim é um construtor de fluxos de agentes de IA de código aberto que você pode auto-hospedar com Docker, e seus blocos Agent podem chamar servidores de modelos locais como Ollama, vLLM, LM Studio e LiteLLM.** O assistente de chat integrado é um serviço separado no Sim Cloud.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Sim pode rodar com um modelo local?",
-        "answer": "Segundo a documentação de auto-hospedagem, sim: você define OLLAMA_URL, VLLM_BASE_URL (vLLM ou LM Studio) ou LITELLM_BASE_URL, e os modelos aparecem no seletor. O PromptQuorum não conectou nenhum modelo local.",
+        "answer": "Segundo a documentação de auto-hospedagem, sim: você define OLLAMA_URL, VLLM_BASE_URL (vLLM ou LM Studio) ou LITELLM_BASE_URL, e os modelos aparecem no seletor.",
         "bullets": [
           "Uma instalação auto-hospedada executa o aplicativo, um servidor em tempo real, PostgreSQL com pgvector, Redis e um agendador.",
           "O chat precisa de uma chave de API do Sim Cloud, então não é um recurso local.",
@@ -2092,6 +2399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o Sim",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2102,6 +2413,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos locais e partes na nuvem",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2149,6 +2468,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A licença é Apache-2.0, exceto os recursos empresariais, que têm uma licença separada.",
           "A auto-hospedagem é instalada com npx sim-setup e exige Node.js 20+ e Docker.",
           "O chat, o assistente integrado, conecta-se ao Sim Cloud com uma chave de API mesmo numa instalação auto-hospedada."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o Sim na prática. Esta análise baseia-se no site, na documentação e no repositório."
+          }
         ]
       },
       "getIt": {
@@ -2193,6 +2518,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "O Sim Cloud tem um plano gratuito, e existe um app de desktop para macOS para o Sim Cloud ou para um Sim auto-hospedado; esta análise se concentra na auto-hospedagem."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Sim",
+        "content": [
+          "**A ordem segue o README.**"
+        ],
+        "numberedItems": [
+          "Instale o Node.js 20+ e o Docker.",
+          "Execute `npx sim-setup`; cria um diretório `sim/` com o ficheiro Compose e um `.env` gerado.",
+          "Opcionalmente, ligue durante a instalação uma chave de API de Chat do Sim Cloud.",
+          "Abra `http://localhost:3000` e crie o primeiro agente.",
+          "Para um modelo local, defina `OLLAMA_URL`, `VLLM_BASE_URL` ou `LITELLM_BASE_URL` como indica a documentação."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2203,11 +2542,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "Atributo": "Última atualização",
-            "Sim": "23 de dezembro de 2026"
+            "Sim": "1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2250,7 +2589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Um Sim auto-hospedado pode enviar as solicitações dos blocos Agent a um servidor de modelos da sua própria rede.** A documentação descreve OLLAMA_URL para o Ollama, VLLM_BASE_URL para vLLM ou LM Studio e LITELLM_BASE_URL para um proxy LiteLLM; os modelos aparecem então no seletor como entradas ollama/, vllm/ ou litellm/.",
           "A documentação também descreve um contêiner Ollama opcional para a pilha Compose e avisa que, dentro de um contêiner, localhost é o próprio contêiner, então um servidor no host do Docker precisa de host.docker.internal.",
-          "O chat, o Inbox e o Assistant do Sim Search rodam em um serviço separado. Um Sim auto-hospedado alcança o do Sim Cloud com uma chave de API, e a documentação diz que o conteúdo do chat vai para os provedores de modelos do Sim. O PromptQuorum não testou nenhum modelo local nem esses serviços."
+          "O chat, o Inbox e o Assistant do Sim Search rodam em um serviço separado. Um Sim auto-hospedado alcança o do Sim Cloud com uma chave de API, e a documentação diz que o conteúdo do chat vai para os provedores de modelos do Sim."
         ],
         "columns": [
           "Parte",
@@ -2279,17 +2618,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Fluxo com aprovação.** Construa um agente na tela e acrescente um bloco Human para aprovar antes de continuar.",
+          "**A partir da sua ferramenta de código.** Aceda aos fluxos pelo endpoint MCP do Sim no Claude Code ou Codex.",
+          "**Código ou CLI.** Altere os mesmos fluxos em código ou execute-os com o CLI do Sim."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Usar localhost dentro de um contentor.** A documentação lembra que aí localhost é o próprio contentor.",
+          "**Esperar um Chat local.** Corre num serviço separado e precisa de uma chave do Sim Cloud.",
+          "**Assumir que a telemetria está desligada com docker run.** Segundo a documentação, só as instalações com sim-setup a desligam por omissão."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo a documentação de auto-hospedagem, o editor e o mecanismo de execução rodam dentro da sua implantação; o que sai dela depende do provedor de modelos, das integrações e do serviço de chat que você ativar.** O PromptQuorum não inspecionou os caminhos do código nem o tráfego de rede."
+          "**Segundo a documentação de auto-hospedagem, o editor e o mecanismo de execução rodam dentro da sua implantação; o que sai dela depende do provedor de modelos, das integrações e do serviço de chat que você ativar.**"
         ],
         "items": [
           "A documentação de auto-hospedagem diz que instalações criadas com sim-setup têm a telemetria desativada por padrão (NEXT_TELEMETRY_DISABLED=1), enquanto um docker run simples envia telemetria anônima a um endpoint do Sim, a menos que você configure o contrário.",
           "A política de privacidade cita a Sim Studio, Inc., uma empresa de Delaware com sede principal em San Francisco, e diz que ela pode coletar dados de uso sobre como o serviço é acessado.",
           "Segundo a documentação, o conteúdo do chat vai para os provedores de modelos do Sim; as solicitações dos blocos Agent vão para o provedor ou servidor local que você configurar.",
-          "Cada provedor de modelos ou integração que você conectar tem seus próprios termos, que o PromptQuorum não revisou."
+          "Cada fornecedor de modelos ou integração que ligar tem os seus próprios termos."
         ]
       },
       "vsAlternatives": {
@@ -2354,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Sim combina com desenvolvedores que querem fluxos de agentes com aprovações e logs no próprio servidor e não se importam em rodar servidores de modelos à parte para usar modelos locais.",
-          "As ressalvas: o chat e alguns recursos dependem do Sim Cloud, os recursos empresariais exigem uma licença separada, a pilha tem vários serviços e o PromptQuorum não testou nenhum fluxo nem modelo local."
+          "As ressalvas: o chat e alguns recursos dependem do Sim Cloud, os recursos empresariais exigem uma licença separada e a pilha tem vários serviços."
         ]
       },
       "sources": {
@@ -2367,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentação de escalabilidade](https://docs.sim.ai/platform/self-hosting/scaling) — configurações de telemetria.",
           "[Preços do Sim](https://www.sim.ai/pricing) — planos.",
           "[Política de privacidade](https://www.sim.ai/privacy) — nome da empresa e endereço.",
-          "[Versão v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — versão."
+          "[Versão v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — versão."
         ]
       },
       "relatedReading": {
@@ -2381,7 +2738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2389,11 +2746,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-ar.webp",
-    "title": "مراجعة Sim: منشئ مفتوح المصدر لمسارات عمل وكلاء الذكاء الاصطناعي يمكنك استضافته بنفسك",
-    "seoTitle": "مراجعة Sim: منشئ وكلاء الذكاء الاصطناعي المستضاف ذاتيًا",
+    "title": "مراجعة Sim: وكلاء ذكاء اصطناعي على خادمك",
+    "seoTitle": "مراجعة Sim: وكلاء ذكاء اصطناعي على خادمك",
     "intro": "Sim منصة مفتوحة المصدر لبناء مسارات عمل وكلاء الذكاء الاصطناعي في منشئ مرئي أو بالشيفرة، مع أكثر من 280 تكاملًا. يمكنك استضافته ذاتيًا بواسطة Docker وتوجيه كتل Agent إلى خادم Ollama أو vLLM أو LM Studio أو LiteLLM الخاص بك. تفصل هذه المراجعة بين ما يعمل على خادمك وما لا يزال يستدعي خدمة سحابية.",
     "metaDescription": "Sim منشئ وكلاء ذكاء اصطناعي برخصة Apache-2.0 يُستضاف ذاتيًا بـ Docker، ويمكن لكتل Agent استخدام نماذج Ollama وvLLM وLM Studio وLiteLLM المحلية.",
-    "twitterDescription": "مراجعة Sim: منشئ مسارات عمل لوكلاء الذكاء الاصطناعي قابل للاستضافة الذاتية، وتستطيع كتل Agent فيه استخدام خادم Ollama أو vLLM أو LM Studio أو LiteLLM محلي. المصادر مفحوصة دون اختبار عملي.",
+    "twitterDescription": "مراجعة Sim: منشئ مسارات عمل لوكلاء الذكاء الاصطناعي قابل للاستضافة الذاتية، وتستطيع كتل Agent فيه استخدام خادم Ollama أو vLLM أو LM Studio أو LiteLLM محلي.",
     "audience": "المطورون الذين يريدون تشغيل مسارات عمل وكلاء الذكاء الاصطناعي على خادمهم ويحتاجون إلى معرفة الأجزاء التي تستطيع استخدام نماذج محلية.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2408,11 +2765,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim منشئ مفتوح المصدر لمسارات عمل وكلاء الذكاء الاصطناعي يمكنك استضافته ذاتيًا بواسطة Docker، وتستطيع كتل Agent فيه استدعاء خوادم نماذج محلية مثل Ollama وvLLM وLM Studio وLiteLLM.** أما مساعد الدردشة المدمج فهو خدمة منفصلة على Sim Cloud. تستند هذه المراجعة إلى الموقع والتوثيق والمستودع، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**Sim منشئ مفتوح المصدر لمسارات عمل وكلاء الذكاء الاصطناعي يمكنك استضافته ذاتيًا بواسطة Docker، وتستطيع كتل Agent فيه استدعاء خوادم نماذج محلية مثل Ollama وvLLM وLM Studio وLiteLLM.** أما مساعد الدردشة المدمج فهو خدمة منفصلة على Sim Cloud.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Sim مع نموذج محلي؟",
-        "answer": "وفق توثيق الاستضافة الذاتية، نعم: تضبط OLLAMA_URL أو VLLM_BASE_URL (لـ vLLM أو LM Studio) أو LITELLM_BASE_URL، فتظهر النماذج في قائمة الاختيار. لم يربط PromptQuorum أي نموذج محلي.",
+        "answer": "وفق توثيق الاستضافة الذاتية، نعم: تضبط OLLAMA_URL أو VLLM_BASE_URL (لـ vLLM أو LM Studio) أو LITELLM_BASE_URL، فتظهر النماذج في قائمة الاختيار.",
         "bullets": [
           "يشغّل التثبيت المستضاف ذاتيًا التطبيق وخادم الوقت الفعلي وPostgreSQL مع pgvector وRedis ومجدولًا.",
           "تحتاج الدردشة إلى مفتاح API من Sim Cloud، فهي ليست ميزة محلية.",
@@ -2431,6 +2788,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد Sim",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2441,6 +2802,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج المحلية والأجزاء السحابية",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2488,6 +2857,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الرخصة Apache-2.0، باستثناء ميزات المؤسسات التي لها رخصة منفصلة.",
           "تُثبَّت الاستضافة الذاتية بالأمر npx sim-setup وتتطلب Node.js 20+ وDocker.",
           "الدردشة، وهي المساعد المدمج، تتصل بـ Sim Cloud بمفتاح API حتى في التثبيت المستضاف ذاتيًا."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum برنامج Sim عملياً. تعتمد هذه المراجعة على الموقع والتوثيق والمستودع."
+          }
         ]
       },
       "getIt": {
@@ -2532,6 +2907,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "لدى Sim Cloud خطة مجانية، ويوجد تطبيق سطح مكتب لنظام macOS يعمل مع Sim Cloud أو مع Sim مستضاف ذاتيًا؛ وتركز هذه المراجعة على الاستضافة الذاتية."
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد Sim",
+        "content": [
+          "**الترتيب يتبع ملف README.**"
+        ],
+        "numberedItems": [
+          "ثبّت Node.js 20+ وDocker.",
+          "شغّل `npx sim-setup` فينشئ مجلد `sim/` فيه ملف Compose وملف `.env` مولّد.",
+          "يمكنك أثناء الإعداد ربط مفتاح Chat API من Sim Cloud.",
+          "افتح `http://localhost:3000` وأنشئ أول وكيل.",
+          "للنموذج المحلي اضبط `OLLAMA_URL` أو `VLLM_BASE_URL` أو `LITELLM_BASE_URL` وفق التوثيق."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "نظرة سريعة",
@@ -2542,11 +2931,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "البند": "آخر تحديث",
-            "Sim": "23 ديسمبر 2026"
+            "Sim": "1 يناير 2027"
           },
           {
             "البند": "الرخصة",
@@ -2589,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**يستطيع Sim المستضاف ذاتيًا إرسال طلبات كتل Agent إلى خادم نماذج في شبكتك.** يصف التوثيق OLLAMA_URL لـ Ollama وVLLM_BASE_URL لـ vLLM أو LM Studio وLITELLM_BASE_URL لوكيل LiteLLM؛ وتظهر النماذج بعدها في قائمة الاختيار بصيغة ollama/ أو vllm/ أو litellm/.",
           "ويصف التوثيق أيضًا حاوية Ollama اختيارية لحزمة Compose، وينبّه إلى أن localhost داخل الحاوية يعني الحاوية نفسها، فيحتاج الخادم الموجود على مضيف Docker إلى host.docker.internal.",
-          "تعمل الدردشة وInbox والمساعد في Sim Search على خدمة منفصلة. ويصل Sim المستضاف ذاتيًا إلى الخدمة الموجودة في Sim Cloud بمفتاح API، ويقول التوثيق إن محتوى الدردشة يذهب إلى مزوّدي النماذج لدى Sim. لم يختبر PromptQuorum أي نموذج محلي ولا هذه الخدمات."
+          "تعمل الدردشة وInbox والمساعد في Sim Search على خدمة منفصلة. ويصل Sim المستضاف ذاتيًا إلى الخدمة الموجودة في Sim Cloud بمفتاح API، ويقول التوثيق إن محتوى الدردشة يذهب إلى مزوّدي النماذج لدى Sim."
         ],
         "columns": [
           "الجزء",
@@ -2618,17 +3007,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**مسار بموافقة.** ابنِ وكيلاً على اللوحة وأضف كتلة Human ليوافق شخص قبل المتابعة.",
+          "**من أداة البرمجة.** استخدم المسارات عبر نقطة MCP في Sim من Claude Code أو Codex.",
+          "**شيفرة أو CLI.** عدّل المسارات نفسها بالشيفرة أو شغّلها بأداة Sim CLI."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**استخدام localhost داخل حاوية.** يوضح التوثيق أنه يشير هناك إلى الحاوية نفسها.",
+          "**توقع دردشة محلية.** تعمل خدمة منفصلة وتحتاج إلى مفتاح Sim Cloud.",
+          "**افتراض أن القياس عن بعد متوقف مع docker run.** وفق التوثيق لا تعطّله افتراضياً إلا تثبيتات sim-setup."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**وفق توثيق الاستضافة الذاتية، يعمل المحرر ومحرك التنفيذ داخل نشرك؛ وما يغادره يعتمد على مزوّد النماذج والتكاملات وخدمة الدردشة التي تفعّلها.** لم يفحص PromptQuorum مسارات الشيفرة ولا حركة الشبكة."
+          "**وفق توثيق الاستضافة الذاتية، يعمل المحرر ومحرك التنفيذ داخل نشرك؛ وما يغادره يعتمد على مزوّد النماذج والتكاملات وخدمة الدردشة التي تفعّلها.**"
         ],
         "items": [
           "يقول توثيق الاستضافة الذاتية إن التثبيتات التي أنشأها sim-setup تكون القياسات عن بُعد فيها معطّلة افتراضيًا (NEXT_TELEMETRY_DISABLED=1)، بينما يرسل docker run البسيط قياسات مجهولة إلى نقطة تابعة لـ Sim ما لم تضبطه.",
           "تذكر سياسة الخصوصية شركة Sim Studio, Inc. وهي شركة مسجلة في ديلاوير ومقرها الرئيسي في سان فرانسيسكو، وتقول إنها قد تجمع بيانات استخدام عن كيفية الوصول إلى الخدمة.",
           "يقول التوثيق إن محتوى الدردشة يذهب إلى مزوّدي النماذج لدى Sim؛ أما طلبات كتل Agent فتذهب إلى المزوّد أو الخادم المحلي الذي تضبطه.",
-          "لكل مزوّد نماذج أو تكامل تربطه شروطه الخاصة، ولم يراجعها PromptQuorum."
+          "لكل مزوّد نماذج أو تكامل تربطه شروطه الخاصة."
         ]
       },
       "vsAlternatives": {
@@ -2693,7 +3100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Sim المطورين الذين يريدون مسارات وكلاء مع موافقات وسجلات على خادمهم ولا يمانعون تشغيل خوادم نماذج منفصلة للنماذج المحلية.",
-          "التحفظات: تعتمد الدردشة وبعض الميزات على Sim Cloud، وتحتاج ميزات المؤسسات إلى رخصة منفصلة، وتتألف الحزمة من عدة خدمات، ولم يختبر PromptQuorum أي مسار عمل أو نموذج محلي."
+          "التحفظات: تعتمد الدردشة وبعض الميزات على Sim Cloud، وتحتاج ميزات المؤسسات إلى رخصة منفصلة، وتتألف الحزمة من عدة خدمات."
         ]
       },
       "sources": {
@@ -2706,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[توثيق التوسّع](https://docs.sim.ai/platform/self-hosting/scaling) — إعدادات القياس عن بُعد.",
           "[أسعار Sim](https://www.sim.ai/pricing) — الخطط.",
           "[سياسة الخصوصية](https://www.sim.ai/privacy) — اسم الشركة وعنوانها.",
-          "[الإصدار v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — الإصدار."
+          "[الإصدار v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — الإصدار."
         ]
       },
       "relatedReading": {
@@ -2720,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2728,11 +3135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/sim-review-hero-ko.webp",
-    "title": "Sim 리뷰: 직접 호스팅할 수 있는 오픈소스 AI 에이전트 워크플로 빌더",
-    "seoTitle": "Sim 리뷰: 자체 호스팅 AI 에이전트 워크플로 빌더",
+    "title": "Sim 리뷰: 직접 호스팅 AI 에이전트 빌더",
+    "seoTitle": "Sim 리뷰: 직접 호스팅 AI 에이전트 빌더",
     "intro": "Sim은 시각적 빌더나 코드로 AI 에이전트 워크플로를 만드는 오픈소스 플랫폼으로, 280개 이상의 연동을 제공합니다. Docker로 직접 호스팅할 수 있으며 Agent 블록을 직접 운영하는 Ollama, vLLM, LM Studio, LiteLLM 서버에 연결할 수 있습니다. 이 리뷰는 자체 서버에서 동작하는 부분과 여전히 클라우드 서비스를 호출하는 부분을 구분합니다.",
     "metaDescription": "Sim은 Docker로 직접 호스팅하는 Apache-2.0 AI 에이전트 빌더입니다. Agent 블록은 Ollama, vLLM, LM Studio, LiteLLM을 쓸 수 있습니다.",
-    "twitterDescription": "Sim 리뷰: Agent 블록이 로컬 Ollama, vLLM, LM Studio, LiteLLM 서버를 쓸 수 있는 자체 호스팅 AI 에이전트 워크플로 빌더. 출처를 확인했으며 직접 테스트하지는 않았습니다.",
+    "twitterDescription": "Sim 리뷰: Agent 블록이 로컬 Ollama, vLLM, LM Studio, LiteLLM 서버를 쓸 수 있는 자체 호스팅 AI 에이전트 워크플로 빌더.",
     "audience": "AI 에이전트 워크플로를 자체 서버에서 운영하려 하며 어느 부분이 로컬 모델을 쓸 수 있는지 알아야 하는 개발자입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2747,11 +3154,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Sim은 Docker로 직접 호스팅할 수 있는 오픈소스 AI 에이전트 워크플로 빌더이며, Agent 블록은 Ollama, vLLM, LM Studio, LiteLLM 같은 로컬 모델 서버를 호출할 수 있습니다.** 내장 Chat 어시스턴트는 Sim Cloud의 별도 서비스입니다. 이 리뷰는 웹사이트, 문서, 저장소를 바탕으로 하며 직접 테스트하지는 않았습니다.",
+    "leadAnswerBlock": "**Sim은 Docker로 직접 호스팅할 수 있는 오픈소스 AI 에이전트 워크플로 빌더이며, Agent 블록은 Ollama, vLLM, LM Studio, LiteLLM 같은 로컬 모델 서버를 호출할 수 있습니다.** 내장 Chat 어시스턴트는 Sim Cloud의 별도 서비스입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Sim을 로컬 모델로 실행할 수 있나요?",
-        "answer": "자체 호스팅 문서에 따르면 가능합니다. OLLAMA_URL, VLLM_BASE_URL(vLLM 또는 LM Studio), LITELLM_BASE_URL을 설정하면 모델이 선택기에 나타납니다. PromptQuorum은 로컬 모델을 연결해 보지 않았습니다.",
+        "answer": "자체 호스팅 문서에 따르면 가능합니다. OLLAMA_URL, VLLM_BASE_URL(vLLM 또는 LM Studio), LITELLM_BASE_URL을 설정하면 모델이 선택기에 나타납니다.",
         "bullets": [
           "자체 호스팅 설치에서는 앱, 실시간 서버, pgvector가 있는 PostgreSQL, Redis, 스케줄러가 실행됩니다.",
           "Chat에는 Sim Cloud의 API 키가 필요하므로 로컬 기능이 아닙니다.",
@@ -2770,6 +3177,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Sim 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2780,6 +3191,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "로컬 모델과 클라우드 부분",
         "anchor": "local-ai-tools"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2827,6 +3246,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "라이선스는 Apache-2.0이며, 엔터프라이즈 기능은 별도 라이선스입니다.",
           "자체 호스팅은 npx sim-setup으로 설치하며 Node.js 20+와 Docker가 필요합니다.",
           "내장 어시스턴트인 Chat은 자체 호스팅 설치에서도 API 키로 Sim Cloud에 연결됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Sim을 직접 사용해 보지 않았습니다. 이 리뷰는 웹사이트, 문서, 저장소를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2871,6 +3296,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Sim Cloud에는 무료 플랜이 있으며, Sim Cloud 또는 자체 호스팅 Sim에서 쓸 수 있는 macOS 데스크톱 앱도 있습니다. 이 리뷰는 자체 호스팅에 초점을 맞춥니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Sim 설치 방법",
+        "content": [
+          "**순서는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Node.js 20+와 Docker를 설치합니다.",
+          "`npx sim-setup`을 실행하면 Compose 파일과 생성된 `.env`가 있는 `sim/` 디렉터리가 만들어집니다.",
+          "설정 중에 선택적으로 Sim Cloud의 Chat API 키를 연결합니다.",
+          "`http://localhost:3000`을 열고 첫 에이전트를 만듭니다.",
+          "로컬 모델은 문서대로 `OLLAMA_URL`, `VLLM_BASE_URL`, `LITELLM_BASE_URL`을 설정합니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -2881,11 +3320,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Sim": "0.9.90"
+            "Sim": "0.9.94"
           },
           {
             "항목": "최근 업데이트",
-            "Sim": "2026년 12월 23일"
+            "Sim": "2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2928,7 +3367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**자체 호스팅한 Sim은 Agent 블록의 요청을 내 네트워크의 모델 서버로 보낼 수 있습니다.** 문서는 Ollama에는 OLLAMA_URL, vLLM 또는 LM Studio에는 VLLM_BASE_URL, LiteLLM 프록시에는 LITELLM_BASE_URL을 설명하며, 모델은 선택기에 ollama/, vllm/, litellm/ 항목으로 나타납니다.",
           "문서는 Compose 스택용 선택적 Ollama 컨테이너도 설명하며, 컨테이너 안의 localhost는 컨테이너 자신이므로 Docker 호스트의 서버에는 host.docker.internal이 필요하다고 안내합니다.",
-          "Chat, Inbox, Sim Search의 Assistant는 별도 서비스에서 실행됩니다. 자체 호스팅 Sim은 API 키로 Sim Cloud의 서비스에 연결하며, 문서에 따르면 채팅 내용은 Sim의 모델 제공업체로 전송됩니다. PromptQuorum은 로컬 모델도 이 서비스들도 테스트하지 않았습니다."
+          "Chat, Inbox, Sim Search의 Assistant는 별도 서비스에서 실행됩니다. 자체 호스팅 Sim은 API 키로 Sim Cloud의 서비스에 연결하며, 문서에 따르면 채팅 내용은 Sim의 모델 제공업체로 전송됩니다."
         ],
         "columns": [
           "부분",
@@ -2957,17 +3396,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**승인 워크플로.** 캔버스에서 에이전트를 만들고 Human 블록으로 계속 실행 전 승인을 넣습니다.",
+          "**코딩 도구에서.** Sim의 MCP 엔드포인트로 Claude Code나 Codex에서 워크플로를 씁니다.",
+          "**코드 또는 CLI.** 같은 워크플로를 코드로 바꾸거나 Sim CLI로 실행합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**컨테이너 안에서 localhost 사용.** 문서에 따르면 거기서 localhost는 컨테이너 자신입니다.",
+          "**Chat이 로컬이라고 기대.** 별도 서비스이며 Sim Cloud 키가 필요합니다.",
+          "**docker run에서도 원격 분석이 꺼졌다고 생각.** 기본으로 끄는 것은 sim-setup 설치뿐입니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**자체 호스팅 문서에 따르면 편집기와 실행 엔진은 내 배포 환경 안에서 실행되며, 밖으로 나가는 데이터는 모델 제공업체, 연동, 활성화한 Chat 서비스에 따라 달라집니다.** PromptQuorum은 코드 경로나 네트워크 트래픽을 점검하지 않았습니다."
+          "**자체 호스팅 문서에 따르면 편집기와 실행 엔진은 내 배포 환경 안에서 실행되며, 밖으로 나가는 데이터는 모델 제공업체, 연동, 활성화한 Chat 서비스에 따라 달라집니다.**"
         ],
         "items": [
           "자체 호스팅 문서에 따르면 sim-setup으로 만든 설치는 텔레메트리가 기본으로 꺼져 있으며(NEXT_TELEMETRY_DISABLED=1), 단순한 docker run은 설정하지 않으면 익명 텔레메트리를 Sim의 엔드포인트로 보냅니다.",
           "개인정보 처리방침은 Sim Studio, Inc.를 델라웨어주 법인이며 주된 사업장이 샌프란시스코라고 밝히고, 서비스 접근 방식에 관한 사용 데이터를 수집할 수 있다고 설명합니다.",
           "문서에 따르면 Chat 내용은 Sim의 모델 제공업체로 전송되며, Agent 블록의 요청은 설정한 제공업체나 로컬 서버로 전송됩니다.",
-          "연결하는 모델 제공업체와 연동에는 각자의 약관이 있으며, PromptQuorum은 이를 검토하지 않았습니다."
+          "연결하는 모델 제공업체나 연동 서비스마다 자체 약관이 있습니다."
         ]
       },
       "vsAlternatives": {
@@ -3032,7 +3489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Sim은 승인과 로그가 있는 에이전트 워크플로를 자체 서버에서 운영하려 하고, 로컬 모델을 위해 별도의 모델 서버를 운영해도 괜찮은 개발자에게 적합합니다.",
-          "유의할 점: Chat과 일부 기능은 Sim Cloud에 의존하고, 엔터프라이즈 기능에는 별도 라이선스가 필요하며, 구성에 여러 서비스가 포함되고, PromptQuorum은 워크플로나 로컬 모델을 테스트하지 않았습니다."
+          "유의할 점: Chat과 일부 기능은 Sim Cloud에 의존하고, 엔터프라이즈 기능에는 별도 라이선스가 필요하며, 구성에 여러 서비스가 포함됩니다."
         ]
       },
       "sources": {
@@ -3045,7 +3502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[확장 문서](https://docs.sim.ai/platform/self-hosting/scaling) — 텔레메트리 설정.",
           "[Sim 가격](https://www.sim.ai/pricing) — 플랜.",
           "[개인정보 처리방침](https://www.sim.ai/privacy) — 회사명과 주소.",
-          "[릴리스 v0.9.90](https://github.com/simstudioai/sim/releases/tag/v0.9.90) — 버전."
+          "[릴리스 v0.9.94](https://github.com/simstudioai/sim/releases/tag/v0.9.94) — 버전."
         ]
       },
       "relatedReading": {
@@ -3058,5 +3515,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

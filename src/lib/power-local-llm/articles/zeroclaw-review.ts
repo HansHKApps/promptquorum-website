@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-en.webp",
-    "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
-    "seoTitle": "ZeroClaw Review: Rust AI Agent Runtime for Ollama",
+    "title": "ZeroClaw Review: Rust AI Agent Runtime for Local Models",
+    "seoTitle": "ZeroClaw Review: Rust AI Agent Runtime for Local Models",
     "intro": "ZeroClaw is an open-source personal AI agent runtime written in Rust and shipped as a single binary. It answers you across 30+ chat channels, acts through shell, browser and HTTP tools behind approvals and sandboxes, and can use local models through Ollama, LM Studio, llama.cpp or vLLM. This review covers installation, local models, data handling and alternatives.",
     "metaDescription": "ZeroClaw is a personal AI agent runtime (MIT or Apache-2.0) in one Rust binary: 30+ chat channels, tool approvals and local models via Ollama.",
-    "twitterDescription": "ZeroClaw review: an open-source personal AI agent runtime in one Rust binary with 30+ chat channels and local models via Ollama. Sources checked, not hands-on tested.",
+    "twitterDescription": "ZeroClaw review: an open-source personal AI agent runtime in one Rust binary with 30+ chat channels and local models via Ollama.",
     "audience": "People comfortable with a self-hosted agent who want one assistant across many chat apps, with approvals before risky shell and file actions, and who accept a pre-1.0 project.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw is a personal AI agent runtime, licensed MIT or Apache-2.0 according to its README, that ships as one Rust binary and can use local models through Ollama, LM Studio, llama.cpp or vLLM, but it is a pre-1.0 project that changes quickly.** The software is free; model usage is billed by the provider you pick, or costs only your own hardware with a local model. This review is based on the repository, documentation and website, not on hands-on testing.",
+    "leadAnswerBlock": "**ZeroClaw is a personal AI agent runtime in one Rust binary that can use local models through Ollama, LM Studio, llama.cpp or vLLM, according to its README.** The software is free and dual-licensed MIT or Apache-2.0; model usage is billed by the provider you pick, or costs only your own hardware with a local model.",
     "quickAnswerTop": {
       "en": {
         "question": "Does ZeroClaw work with local models?",
@@ -57,6 +57,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up ZeroClaw",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -67,6 +71,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Models and Local Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,6 +126,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Channels: 30+ per the README, including Telegram, Discord, Matrix, email, voice and webhooks, plus a web dashboard and ACP for editors.",
           "Tools: shell, browser, HTTP, hardware and MCP servers, with approvals, workspace limits and optional tool receipts.",
           "The latest release is v0.9.1 from 13 December 2026; the repository still received commits on 23 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested ZeroClaw. This review rests on the repository, documentation and website."
+          }
         ]
       },
       "getIt": {
@@ -148,7 +166,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[ZeroClaw quickstart](https://docs.zeroclaw.com/master/en/getting-started/quickstart.html)"
           }
         ],
-        "note": "The README lists an install script for Unix (`curl ... | sh`, then `zeroclaw quickstart`) and a prebuilt PowerShell path for Windows; the macOS guide adds Homebrew (`brew install zeroclaw`) and the Windows guide a Docker image (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). Release v0.9.1 also lists desktop bundles (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); the docs describe the desktop app as a thin shell over a local gateway. PromptQuorum did not check code signing or run the installers. No fixed hardware minimum was found; the website says it runs on hardware as small as a Raspberry Pi."
+        "note": "The README lists an install script for Unix (`curl ... | sh`, then `zeroclaw quickstart`) and a prebuilt PowerShell path for Windows; the macOS guide adds Homebrew (`brew install zeroclaw`) and the Windows guide a Docker image (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). Release v0.9.1 also lists desktop bundles (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); the docs describe the desktop app as a thin shell over a local gateway. No fixed hardware minimum was found; the website says it runs on hardware as small as a Raspberry Pi."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up ZeroClaw",
+        "content": [
+          "**The order follows the README.**"
+        ],
+        "numberedItems": [
+          "Install with the Unix script or the prebuilt PowerShell path for Windows.",
+          "Run `zeroclaw quickstart` to pick a model provider and write a working config.",
+          "Start a chat with `zeroclaw agent -a <alias>`.",
+          "For an always-on agent, run `zeroclaw service install`, then `zeroclaw service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -164,7 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "ZeroClaw": "23 December 2026"
+            "ZeroClaw": "1 January 2027"
           },
           {
             "Attribute": "Licence",
@@ -226,11 +257,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Chat from your phone.** Connect a channel such as Telegram or Discord and talk to the agent there.",
+          "**Dashboard.** The web dashboard covers chat, memory browsing, config editing and cron jobs.",
+          "**Routines.** The SOP engine runs procedures from webhooks, cron or MQTT, with approval gates."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Installing a look-alike.** The README says [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) is the only official repository and other ZeroClaw packages or domains are unauthorized.",
+          "**Turning on YOLO mode on a normal machine.** It skips the safety gates and is meant for trusted dev environments.",
+          "**Upgrading without reading the release notes.** The project is before 1.0 and lists breaking changes."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**The project docs say there is no telemetry, no cloud tenancy and no licence server, and that your keys and conversation history stay on your machine; PromptQuorum did not verify these claims or inspect network traffic.** Prompts still go to whichever model provider you connect."
+          "**The project docs say there is no telemetry, no cloud tenancy and no licence server, and that your keys and conversation history stay on your machine.** Prompts still go to whichever model provider you connect."
         ],
         "items": [
           "With Ollama, LM Studio, llama.cpp or vLLM, inference can stay on your own machine; with a cloud provider, prompts go to that provider, and chat-channel messages pass through the service you connect, such as Telegram or Discord.",
@@ -306,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "ZeroClaw suits people comfortable with a self-hosted agent who want one assistant across many chat apps, with approvals before risky shell and file actions, on Ollama, LM Studio, llama.cpp, vLLM or cloud models.",
-          "The reservations: it is pre-1.0 and its release notes list breaking changes, an agent with shell access is a privileged process that needs careful permissions, PromptQuorum found no privacy policy or company details on zeroclaw.com, and it did not test the software."
+          "The reservations: it is pre-1.0 and its release notes list breaking changes, an agent with shell access is a privileged process that needs careful permissions, and PromptQuorum found no privacy policy or company details on zeroclaw.com."
         ]
       },
       "sources": {
@@ -328,9 +377,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
-    }
+    },
+    "nugget": {
+      "angle": "one Rust binary, local models",
+      "fact": "The README says ZeroClaw is a single Rust binary that reaches you on 30+ channels and can use local model servers such as Ollama.",
+      "sourceUrl": "https://github.com/zeroclaw-labs/zeroclaw",
+      "readDate": "2027-01-01"
+    },
+    "originalSource": "https://www.zeroclaw.com/"
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -338,11 +394,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-de.webp",
-    "title": "ZeroClaw Test: Persönliche KI-Agent-Laufzeit mit Unterstützung für lokale Modelle",
-    "seoTitle": "ZeroClaw Test: KI-Agent-Laufzeit in Rust mit Ollama",
+    "title": "ZeroClaw Rezension: KI-Agent in Rust für lokale Modelle",
+    "seoTitle": "ZeroClaw Rezension: KI-Agent in Rust für lokale Modelle",
     "intro": "ZeroClaw ist eine quelloffene, persönliche KI-Agent-Laufzeit in Rust, die als einzelne Binärdatei kommt. Sie antwortet Ihnen über mehr als 30 Chat-Kanäle, handelt über Shell-, Browser- und HTTP-Werkzeuge hinter Freigaben und Sandboxes und kann lokale Modelle über Ollama, LM Studio, llama.cpp oder vLLM nutzen. Dieser Test zeigt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
     "metaDescription": "ZeroClaw: persönliche KI-Agent-Laufzeit (MIT oder Apache-2.0) in einer Rust-Datei: über 30 Chat-Kanäle, Tool-Freigaben und lokale Modelle via Ollama.",
-    "twitterDescription": "ZeroClaw im Test: quelloffene persönliche KI-Agent-Laufzeit in einer Rust-Binärdatei mit über 30 Chat-Kanälen und lokalen Modellen via Ollama. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "ZeroClaw Rezension: quelloffene KI-Agent-Laufzeit in einer Rust-Binärdatei mit über 30 Chat-Kanälen und lokalen Modellen via Ollama.",
     "audience": "Menschen, die einen selbst gehosteten Agenten betreiben können und einen Assistenten über viele Chat-Apps wollen, mit Freigaben vor riskanten Shell- und Dateiaktionen, und die ein Projekt vor Version 1.0 akzeptieren.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -357,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw ist eine persönliche KI-Agent-Laufzeit laut README unter MIT- oder Apache-2.0-Lizenz, die als eine Rust-Binärdatei kommt und lokale Modelle über Ollama, LM Studio, llama.cpp oder vLLM nutzen kann, doch es ist ein Projekt vor Version 1.0, das sich schnell ändert.** Die Software ist kostenlos; die Modellnutzung rechnet der gewählte Anbieter ab, bei einem lokalen Modell fallen nur Kosten für die eigene Hardware an. Dieser Test stützt sich auf Repository, Dokumentation und Website, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**ZeroClaw ist eine persönliche KI-Agent-Laufzeit in einer Rust-Binärdatei, die laut README lokale Modelle über Ollama, LM Studio, llama.cpp oder vLLM nutzen kann.** Die Software ist kostenlos und steht unter MIT oder Apache-2.0; die Modellnutzung rechnet der gewählte Anbieter ab, bei einem lokalen Modell fallen nur Kosten für die eigene Hardware an.",
     "quickAnswerTop": {
       "de": {
         "question": "Funktioniert ZeroClaw mit lokalen Modellen?",
@@ -380,6 +436,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "So richten Sie ZeroClaw ein",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -390,6 +450,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelle und lokale Einrichtung",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -437,6 +505,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Kanäle: laut README über 30, darunter Telegram, Discord, Matrix, E-Mail, Sprache und Webhooks, dazu ein Web-Dashboard und ACP für Editoren.",
           "Werkzeuge: Shell, Browser, HTTP, Hardware und MCP-Server, mit Freigaben, Workspace-Grenzen und optionalen Tool-Receipts.",
           "Das jüngste Release ist v0.9.1 vom 13. Dezember 2026; im Repository gab es am 23. Dezember 2026 weiter Commits."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat ZeroClaw nicht selbst ausprobiert. Diese Rezension beruht auf Repository, Dokumentation und Website."
+          }
         ]
       },
       "getIt": {
@@ -471,7 +545,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[ZeroClaw-Quickstart](https://docs.zeroclaw.com/master/en/getting-started/quickstart.html)"
           }
         ],
-        "note": "Das README nennt ein Installationsskript für Unix (`curl ... | sh`, danach `zeroclaw quickstart`) und einen vorkompilierten PowerShell-Weg für Windows; die macOS-Anleitung ergänzt Homebrew (`brew install zeroclaw`), die Windows-Anleitung ein Docker-Image (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). Release v0.9.1 listet außerdem Desktop-Pakete (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); laut Doku ist die Desktop-App eine dünne Hülle um ein lokales Gateway. PromptQuorum hat weder die Code-Signatur geprüft noch die Installer ausgeführt. Eine feste Hardware-Mindestanforderung wurde nicht gefunden; laut Website läuft es auch auf Hardware so klein wie ein Raspberry Pi."
+        "note": "Das README nennt ein Installationsskript für Unix (`curl ... | sh`, danach `zeroclaw quickstart`) und einen vorkompilierten PowerShell-Weg für Windows; die macOS-Anleitung ergänzt Homebrew (`brew install zeroclaw`), die Windows-Anleitung ein Docker-Image (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). Release v0.9.1 listet außerdem Desktop-Pakete (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); laut Doku ist die Desktop-App eine dünne Hülle um ein lokales Gateway. Eine feste Hardware-Mindestanforderung wurde nicht gefunden; laut Website läuft es auch auf Hardware so klein wie ein Raspberry Pi."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "So richten Sie ZeroClaw ein",
+        "content": [
+          "**Die Reihenfolge folgt dem README.**"
+        ],
+        "numberedItems": [
+          "Mit dem Unix-Skript oder dem vorkompilierten PowerShell-Weg für Windows installieren.",
+          "`zeroclaw quickstart` ausführen, einen Modellanbieter wählen und so eine funktionierende Konfiguration anlegen.",
+          "Mit `zeroclaw agent -a <alias>` chatten.",
+          "Für einen dauerhaft laufenden Agenten `zeroclaw service install` und dann `zeroclaw service start` ausführen."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -487,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "ZeroClaw": "23. Dezember 2026"
+            "ZeroClaw": "1. Januar 2027"
           },
           {
             "Merkmal": "Lizenz",
@@ -549,11 +636,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Vom Handy chatten.** Einen Kanal wie Telegram oder Discord verbinden und dort mit dem Agenten sprechen.",
+          "**Dashboard.** Das Web-Dashboard umfasst Chat, Gedächtnisansicht, Konfiguration und Cron-Jobs.",
+          "**Routinen.** Die SOP-Engine führt Abläufe per Webhook, Cron oder MQTT aus, mit Freigabestufen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Eine Nachahmung installieren.** Laut README ist [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) das einzige offizielle Repository; andere ZeroClaw-Pakete oder -Domains sind nicht autorisiert.",
+          "**YOLO-Modus auf einem normalen Rechner aktivieren.** Er überspringt die Sicherheitsstufen und ist für vertrauenswürdige Entwicklungsumgebungen gedacht.",
+          "**Ohne Release-Notes aktualisieren.** Das Projekt ist vor Version 1.0 und nennt Breaking Changes."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Projektdoku gibt es keine Telemetrie, keine Cloud-Mandantenschaft und keinen Lizenzserver, und Ihre Schlüssel und Ihr Gesprächsverlauf bleiben auf Ihrem Rechner; PromptQuorum hat diese Angaben nicht überprüft und den Datenverkehr nicht untersucht.** Prompts gehen weiterhin an den Modellanbieter, den Sie anbinden."
+          "**Laut Projektdoku gibt es keine Telemetrie, keine Cloud-Mandantenschaft und keinen Lizenzserver, und Ihre Schlüssel und Ihr Gesprächsverlauf bleiben auf Ihrem Rechner.** Prompts gehen weiterhin an den Modellanbieter, den Sie anbinden."
         ],
         "items": [
           "Mit Ollama, LM Studio, llama.cpp oder vLLM kann die Inferenz auf Ihrem eigenen Rechner bleiben; bei einem Cloud-Anbieter gehen Prompts an diesen Anbieter, und Chat-Nachrichten laufen über den angebundenen Dienst wie Telegram oder Discord.",
@@ -629,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "ZeroClaw eignet sich für Menschen, die einen selbst gehosteten Agenten betreiben können und einen Assistenten über viele Chat-Apps wollen, mit Freigaben vor riskanten Shell- und Dateiaktionen, auf Ollama, LM Studio, llama.cpp, vLLM oder Cloud-Modellen.",
-          "Die Vorbehalte: Es liegt vor Version 1.0 und die Release-Notes nennen Breaking Changes, ein Agent mit Shell-Zugriff ist ein privilegierter Prozess und braucht sorgfältig gesetzte Rechte, PromptQuorum fand auf zeroclaw.com weder Datenschutzerklärung noch Firmenangaben, und PromptQuorum hat die Software nicht getestet."
+          "Die Vorbehalte: Es liegt vor Version 1.0 und die Release-Notes nennen Breaking Changes, ein Agent mit Shell-Zugriff ist ein privilegierter Prozess und braucht sorgfältig gesetzte Rechte, und PromptQuorum fand auf zeroclaw.com weder Datenschutzerklärung noch Firmenangaben."
         ]
       },
       "sources": {
@@ -653,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -661,11 +766,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-es.webp",
-    "title": "Reseña de ZeroClaw: entorno de agente de IA personal con modelos locales",
-    "seoTitle": "ZeroClaw: agente de IA en Rust con Ollama y chat",
+    "title": "ZeroClaw Reseña: agente de IA en Rust con modelos locales",
+    "seoTitle": "ZeroClaw Reseña: agente de IA en Rust con modelos locales",
     "intro": "ZeroClaw es un entorno de ejecución de agente de IA personal de código abierto, escrito en Rust y distribuido como un único binario. Responde en más de 30 canales de chat, actúa con herramientas de shell, navegador y HTTP tras aprobaciones y sandboxes, y puede usar modelos locales con Ollama, LM Studio, llama.cpp o vLLM. Esta reseña cubre la instalación, los modelos locales, el tratamiento de datos y las alternativas.",
     "metaDescription": "ZeroClaw es un agente de IA personal (MIT o Apache-2.0) en un binario Rust: más de 30 canales de chat, aprobaciones y modelos locales vía Ollama.",
-    "twitterDescription": "Reseña de ZeroClaw: entorno de agente de IA personal de código abierto en un binario de Rust con más de 30 canales de chat y modelos locales con Ollama. Fuentes revisadas, sin pruebas propias.",
+    "twitterDescription": "Reseña de ZeroClaw: entorno de agente de IA personal de código abierto en un binario de Rust, más de 30 canales de chat y modelos locales con Ollama.",
     "audience": "Personas que se sienten cómodas con un agente autoalojado y quieren un asistente en muchas apps de chat, con aprobaciones antes de acciones de shell y archivos de riesgo, y que aceptan un proyecto anterior a la versión 1.0.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -680,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw es un entorno de agente de IA personal con licencia MIT o Apache-2.0 según su README, distribuido como un binario de Rust, que puede usar modelos locales con Ollama, LM Studio, llama.cpp o vLLM, pero es un proyecto anterior a la versión 1.0 que cambia con rapidez.** El software es gratuito; el uso de modelos lo factura el proveedor que elijas, o solo cuesta tu propio hardware con un modelo local. Esta reseña se basa en el repositorio, la documentación y el sitio web, no en pruebas propias.",
+    "leadAnswerBlock": "**ZeroClaw es un entorno de agente de IA personal en un único binario de Rust que, según su README, puede usar modelos locales con Ollama, LM Studio, llama.cpp o vLLM.** El software es gratuito, con licencia MIT o Apache-2.0; el uso de modelos lo factura el proveedor que elijas, o solo cuesta tu hardware con un modelo local.",
     "quickAnswerTop": {
       "es": {
         "question": "¿ZeroClaw funciona con modelos locales?",
@@ -703,6 +808,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar ZeroClaw",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -713,6 +822,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos y configuración local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -760,6 +877,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Canales: más de 30 según el README, entre ellos Telegram, Discord, Matrix, correo, voz y webhooks, además de un panel web y ACP para editores.",
           "Herramientas: shell, navegador, HTTP, hardware y servidores MCP, con aprobaciones, límites de workspace y recibos de herramientas opcionales.",
           "La última versión es v0.9.1, del 13 de diciembre de 2026; el repositorio siguió recibiendo commits el 23 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado ZeroClaw de primera mano. Esta reseña se basa en el repositorio, la documentación y el sitio web."
+          }
         ]
       },
       "getIt": {
@@ -794,7 +917,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Quickstart de ZeroClaw](https://docs.zeroclaw.com/master/es/getting-started/quickstart.html)"
           }
         ],
-        "note": "El README indica un script de instalación para Unix (`curl ... | sh`, luego `zeroclaw quickstart`) y una vía PowerShell precompilada para Windows; la guía de macOS añade Homebrew (`brew install zeroclaw`) y la de Windows una imagen de Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). La versión v0.9.1 también lista paquetes de escritorio (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); según la documentación, la app de escritorio es una capa fina sobre un gateway local. PromptQuorum no comprobó la firma del código ni ejecutó los instaladores. No se encontró un requisito mínimo de hardware; el sitio web dice que funciona en hardware tan pequeño como una Raspberry Pi."
+        "note": "El README indica un script de instalación para Unix (`curl ... | sh`, luego `zeroclaw quickstart`) y una vía PowerShell precompilada para Windows; la guía de macOS añade Homebrew (`brew install zeroclaw`) y la de Windows una imagen de Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). La versión v0.9.1 también lista paquetes de escritorio (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); según la documentación, la app de escritorio es una capa fina sobre un gateway local. No se encontró un requisito mínimo de hardware; el sitio web dice que funciona en hardware tan pequeño como una Raspberry Pi."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar ZeroClaw",
+        "content": [
+          "**El orden sigue el README.**"
+        ],
+        "numberedItems": [
+          "Instala con el script de Unix o la vía PowerShell precompilada para Windows.",
+          "Ejecuta `zeroclaw quickstart` para elegir proveedor de modelos y crear una configuración válida.",
+          "Chatea con `zeroclaw agent -a <alias>`.",
+          "Para un agente siempre activo, ejecuta `zeroclaw service install` y luego `zeroclaw service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -810,7 +946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "ZeroClaw": "23 de diciembre de 2026"
+            "ZeroClaw": "1 de enero de 2027"
           },
           {
             "Atributo": "Licencia",
@@ -872,11 +1008,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Chatear desde el móvil.** Conecta un canal como Telegram o Discord.",
+          "**Panel web.** Incluye chat, memoria, configuración y tareas cron.",
+          "**Rutinas.** El motor de procedimientos ejecuta tareas por webhook, cron o MQTT, con aprobaciones."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Instalar una imitación.** Según el README, [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) es el único repositorio oficial; otros paquetes o dominios ZeroClaw no están autorizados.",
+          "**Activar el modo YOLO en un equipo normal.** Omite las barreras de seguridad y está pensado para entornos de desarrollo de confianza.",
+          "**Actualizar sin leer las notas de versión.** El proyecto es anterior a la 1.0 y anuncia cambios incompatibles."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**La documentación del proyecto dice que no hay telemetría, ni tenencia en la nube, ni servidor de licencias, y que tus claves y tu historial de conversaciones permanecen en tu equipo; PromptQuorum no verificó estas afirmaciones ni inspeccionó el tráfico de red.** Los prompts siguen yendo al proveedor de modelos que conectes."
+          "**La documentación del proyecto dice que no hay telemetría, ni tenencia en la nube, ni servidor de licencias, y que tus claves y tu historial de conversaciones permanecen en tu equipo.** Los prompts siguen yendo al proveedor de modelos que conectes."
         ],
         "items": [
           "Con Ollama, LM Studio, llama.cpp o vLLM, la inferencia puede quedarse en tu propio equipo; con un proveedor en la nube, los prompts van a ese proveedor, y los mensajes de chat pasan por el servicio que conectes, como Telegram o Discord.",
@@ -952,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "ZeroClaw encaja con personas que se sienten cómodas con un agente autoalojado y quieren un asistente en muchas apps de chat, con aprobaciones antes de acciones de shell y archivos de riesgo, sobre Ollama, LM Studio, llama.cpp, vLLM o modelos en la nube.",
-          "Las reservas: es anterior a la versión 1.0 y sus notas de versión mencionan cambios incompatibles, un agente con acceso al shell es un proceso privilegiado que necesita permisos bien ajustados, PromptQuorum no encontró en zeroclaw.com política de privacidad ni datos de la empresa, y no probó el software."
+          "Las reservas: es anterior a la versión 1.0 y sus notas de versión mencionan cambios incompatibles, un agente con acceso al shell es un proceso privilegiado que necesita permisos bien ajustados, y PromptQuorum no encontró en zeroclaw.com política de privacidad ni datos de la empresa."
         ]
       },
       "sources": {
@@ -976,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -984,11 +1138,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-fr.webp",
-    "title": "Test de ZeroClaw : environnement d’agent d’IA personnel avec modèles locaux",
-    "seoTitle": "Test de ZeroClaw : agent d’IA personnel en Rust et Ollama",
+    "title": "ZeroClaw Avis : agent d’IA en Rust pour modèles locaux",
+    "seoTitle": "ZeroClaw Avis : agent d’IA en Rust pour modèles locaux",
     "intro": "ZeroClaw est un environnement d’exécution d’agent d’IA personnel open source, écrit en Rust et livré en un seul binaire. Il vous répond sur plus de 30 canaux de messagerie, agit via des outils shell, navigateur et HTTP derrière des validations et des bacs à sable, et peut utiliser des modèles locaux avec Ollama, LM Studio, llama.cpp ou vLLM. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
     "metaDescription": "ZeroClaw : environnement d’agent d’IA personnel (MIT ou Apache-2.0) en un binaire Rust : 30+ canaux de chat, validations et modèles locaux via Ollama.",
-    "twitterDescription": "Test de ZeroClaw : environnement d’agent d’IA personnel open source en un binaire Rust, plus de 30 canaux de messagerie et modèles locaux via Ollama. Sources vérifiées, pas de test pratique.",
+    "twitterDescription": "Avis sur ZeroClaw : environnement d’agent d’IA personnel open source en un binaire Rust, plus de 30 canaux de messagerie et modèles locaux via Ollama.",
     "audience": "Les personnes à l’aise avec un agent auto-hébergé qui veulent un assistant sur de nombreuses applications de messagerie, avec validation avant les actions shell et fichiers à risque, et qui acceptent un projet antérieur à la version 1.0.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1003,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw est un environnement d’agent d’IA personnel sous licence MIT ou Apache-2.0 selon son README, livré en un binaire Rust, qui peut utiliser des modèles locaux via Ollama, LM Studio, llama.cpp ou vLLM, mais c’est un projet antérieur à la version 1.0 qui évolue vite.** Le logiciel est gratuit ; l’usage des modèles est facturé par le fournisseur choisi, ou ne coûte que votre propre matériel avec un modèle local. Ce test repose sur le dépôt, la documentation et le site web, pas sur un test pratique.",
+    "leadAnswerBlock": "**ZeroClaw est un environnement d’agent d’IA personnel en un seul binaire Rust qui, selon son README, peut utiliser des modèles locaux via Ollama, LM Studio, llama.cpp ou vLLM.** Le logiciel est gratuit, sous licence MIT ou Apache-2.0 ; l’usage des modèles est facturé par le fournisseur choisi, ou ne coûte que votre matériel avec un modèle local.",
     "quickAnswerTop": {
       "fr": {
         "question": "ZeroClaw fonctionne-t-il avec des modèles locaux ?",
@@ -1026,6 +1180,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer ZeroClaw",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1036,6 +1194,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèles et installation locale",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1083,6 +1249,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Canaux : plus de 30 selon le README, dont Telegram, Discord, Matrix, e-mail, voix et webhooks, plus un tableau de bord web et ACP pour les éditeurs.",
           "Outils : shell, navigateur, HTTP, matériel et serveurs MCP, avec validations, limites d’espace de travail et reçus d’outils en option.",
           "La dernière version est la v0.9.1 du 13 décembre 2026 ; le dépôt recevait encore des commits le 23 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas pris ZeroClaw en main. Cet avis repose sur le dépôt, la documentation et le site web."
+          }
         ]
       },
       "getIt": {
@@ -1117,7 +1289,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Quickstart de ZeroClaw](https://docs.zeroclaw.com/master/fr/getting-started/quickstart.html)"
           }
         ],
-        "note": "Le README indique un script d’installation pour Unix (`curl ... | sh`, puis `zeroclaw quickstart`) et une voie PowerShell précompilée pour Windows ; le guide macOS ajoute Homebrew (`brew install zeroclaw`) et le guide Windows une image Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). La version v0.9.1 liste aussi des paquets de bureau (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`) ; selon la documentation, l’application de bureau est une fine couche au-dessus d’une passerelle locale. PromptQuorum n’a ni vérifié la signature du code ni exécuté les installeurs. Aucun minimum matériel fixe n’a été trouvé ; le site web dit que l’outil fonctionne sur du matériel aussi petit qu’un Raspberry Pi."
+        "note": "Le README indique un script d’installation pour Unix (`curl ... | sh`, puis `zeroclaw quickstart`) et une voie PowerShell précompilée pour Windows ; le guide macOS ajoute Homebrew (`brew install zeroclaw`) et le guide Windows une image Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). La version v0.9.1 liste aussi des paquets de bureau (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`) ; selon la documentation, l’application de bureau est une fine couche au-dessus d’une passerelle locale. Aucun minimum matériel fixe n’a été trouvé ; le site web dit que l’outil fonctionne sur du matériel aussi petit qu’un Raspberry Pi."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer ZeroClaw",
+        "content": [
+          "**L’ordre suit le README.**"
+        ],
+        "numberedItems": [
+          "Installez avec le script Unix ou la voie PowerShell précompilée pour Windows.",
+          "Lancez `zeroclaw quickstart` pour choisir un fournisseur de modèles et créer une configuration fonctionnelle.",
+          "Discutez avec `zeroclaw agent -a <alias>`.",
+          "Pour un agent permanent, exécutez `zeroclaw service install` puis `zeroclaw service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1133,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "ZeroClaw": "23 décembre 2026"
+            "ZeroClaw": "1er janvier 2027"
           },
           {
             "Critère": "Licence",
@@ -1195,11 +1380,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Discuter depuis votre téléphone.** Connectez un canal comme Telegram ou Discord.",
+          "**Tableau de bord.** Il couvre le chat, la mémoire, la configuration et les tâches cron.",
+          "**Routines.** Le moteur de procédures lance des tâches par webhook, cron ou MQTT, avec des validations."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Installer une imitation.** Selon le README, [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) est le seul dépôt officiel ; les autres paquets ou domaines ZeroClaw ne sont pas autorisés.",
+          "**Activer le mode YOLO sur une machine ordinaire.** Il contourne les garde-fous et vise des environnements de développement de confiance.",
+          "**Mettre à jour sans lire les notes de version.** Le projet est antérieur à la 1.0 et signale des ruptures."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**La documentation du projet indique l’absence de télémétrie, de multi-location cloud et de serveur de licences, et que vos clés et votre historique de conversation restent sur votre machine ; PromptQuorum n’a pas vérifié ces affirmations ni inspecté le trafic réseau.** Les prompts partent toujours vers le fournisseur de modèles que vous connectez."
+          "**La documentation du projet indique l’absence de télémétrie, de multi-location cloud et de serveur de licences, et que vos clés et votre historique de conversation restent sur votre machine.** Les prompts partent toujours vers le fournisseur de modèles que vous connectez."
         ],
         "items": [
           "Avec Ollama, LM Studio, llama.cpp ou vLLM, l’inférence peut rester sur votre propre machine ; avec un fournisseur cloud, les prompts partent chez ce fournisseur, et les messages de chat transitent par le service connecté, comme Telegram ou Discord.",
@@ -1275,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "ZeroClaw convient aux personnes à l’aise avec un agent auto-hébergé qui veulent un assistant sur de nombreuses applications de messagerie, avec validation avant les actions shell et fichiers à risque, sur Ollama, LM Studio, llama.cpp, vLLM ou des modèles cloud.",
-          "Les réserves : il est antérieur à la version 1.0 et ses notes de version listent des changements incompatibles, un agent ayant accès au shell est un processus privilégié qui exige des permissions soignées, PromptQuorum n’a trouvé sur zeroclaw.com ni politique de confidentialité ni informations sur la société, et n’a pas testé le logiciel."
+          "Les réserves : il est antérieur à la version 1.0 et ses notes de version listent des changements incompatibles, un agent ayant accès au shell est un processus privilégié qui exige des permissions soignées, et PromptQuorum n’a trouvé sur zeroclaw.com ni politique de confidentialité ni informations sur la société."
         ]
       },
       "sources": {
@@ -1299,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1307,11 +1510,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-ja.webp",
-    "title": "ZeroClawレビュー：ローカルモデル対応の個人用AIエージェント実行環境",
-    "seoTitle": "ZeroClawレビュー：Rust製のAIエージェント実行環境",
+    "title": "ZeroClawレビュー：ローカルモデル対応AIエージェント",
+    "seoTitle": "ZeroClawレビュー：ローカルモデル対応AIエージェント",
     "intro": "ZeroClawはRustで書かれ、単一のバイナリで配布されるオープンソースの個人用AIエージェント実行環境です。30以上のチャット連携で応答し、シェル、ブラウザ、HTTPのツールを承認とサンドボックスの背後で動かし、Ollama、LM Studio、llama.cpp、vLLMを通じてローカルモデルも使えます。このレビューでは、導入、ローカルモデル、データの扱い、代替ツールを扱います。",
     "metaDescription": "ZeroClawはMITまたはApache-2.0の個人用AIエージェント実行環境。Rust製の単一バイナリで、30以上のチャット連携とOllamaのローカルモデルに対応します。",
-    "twitterDescription": "ZeroClawレビュー：Rust製の単一バイナリで動くオープンソースの個人用AIエージェント実行環境。30以上のチャット連携とOllamaのローカルモデルに対応。資料で確認、実機テストは未実施です。",
+    "twitterDescription": "ZeroClawレビュー：Rust製の単一バイナリで動くオープンソースの個人用AIエージェント実行環境。30以上のチャット連携とOllamaのローカルモデルに対応。",
     "audience": "セルフホスト型のエージェントを運用でき、多くのチャットアプリから使える1つのアシスタントを望み、危険なシェルやファイル操作の前に承認を求めたい人。1.0より前のプロジェクトであることを受け入れられる人。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1326,7 +1529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClawはREADMEによるとMITまたはApache-2.0ライセンスの個人用AIエージェント実行環境で、Rust製の単一バイナリとして配布され、Ollama、LM Studio、llama.cpp、vLLMでローカルモデルを使えますが、1.0より前のプロジェクトで変更が速い点に注意が必要です。** ソフトウェアは無料で、モデルの利用料は選んだプロバイダーの請求になり、ローカルモデルなら自分のハードウェアのコストだけです。このレビューはリポジトリ、ドキュメント、公式サイトに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**ZeroClawはRust製の単一バイナリで動く個人用AIエージェント実行環境で、READMEによればOllama、LM Studio、llama.cpp、vLLMを通じてローカルモデルを利用できます。**ソフトウェアはMITまたはApache-2.0で無料です。モデルの利用料は選んだプロバイダーの請求になり、ローカルモデルなら自分のハードウェアのコストだけです。",
     "quickAnswerTop": {
       "ja": {
         "question": "ZeroClawはローカルモデルで動きますか？",
@@ -1349,6 +1552,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "ZeroClawの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1359,6 +1566,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "モデルとローカル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使い方の例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくあるつまずき",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1406,6 +1621,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "チャンネル：READMEでは30以上で、Telegram、Discord、Matrix、メール、音声、Webhookなどに加え、Webダッシュボードとエディター向けのACPがあります。",
           "ツール：シェル、ブラウザ、HTTP、ハードウェア、MCPサーバー。承認、ワークスペース制限、任意のツールレシートを備えます。",
           "最新リリースは2026年12月13日のv0.9.1で、リポジトリには2026年12月23日にもコミットがありました。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはZeroClawを実機で試していません。本レビューはリポジトリ、ドキュメント、公式サイトに基づきます。"
+          }
         ]
       },
       "getIt": {
@@ -1440,7 +1661,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[ZeroClawクイックスタート](https://docs.zeroclaw.com/master/ja/getting-started/quickstart.html)"
           }
         ],
-        "note": "READMEにはUnix向けのインストールスクリプト（`curl ... | sh`の後に`zeroclaw quickstart`）とWindows向けのビルド済みPowerShell手順があり、macOS向けガイドにHomebrew（`brew install zeroclaw`）、Windows向けガイドにDockerイメージ（`ghcr.io/zeroclaw-labs/zeroclaw:latest`）が載っています。リリースv0.9.1にはデスクトップパッケージ（`ZeroClaw.dmg`、`ZeroClaw-windows-x64-setup.exe`、`ZeroClaw-windows-x64.msi`、`ZeroClaw-linux-x86_64.AppImage`、`ZeroClaw-linux-amd64.deb`）も並び、ドキュメントによればデスクトップアプリはローカルのゲートウェイをかぶせた薄いシェルです。PromptQuorumはコード署名の確認もインストーラーの実行もしていません。固定のハードウェア要件は見つからず、公式サイトはRaspberry Piほど小さな機器でも動くと述べています。"
+        "note": "READMEにはUnix向けのインストールスクリプト（`curl ... | sh`の後に`zeroclaw quickstart`）とWindows向けのビルド済みPowerShell手順があり、macOS向けガイドにHomebrew（`brew install zeroclaw`）、Windows向けガイドにDockerイメージ（`ghcr.io/zeroclaw-labs/zeroclaw:latest`）が載っています。リリースv0.9.1にはデスクトップパッケージ（`ZeroClaw.dmg`、`ZeroClaw-windows-x64-setup.exe`、`ZeroClaw-windows-x64.msi`、`ZeroClaw-linux-x86_64.AppImage`、`ZeroClaw-linux-amd64.deb`）も並び、ドキュメントによればデスクトップアプリはローカルのゲートウェイをかぶせた薄いシェルです。固定のハードウェア要件は見つからず、公式サイトはRaspberry Piほど小さな機器でも動くと述べています。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "ZeroClawの導入手順",
+        "content": [
+          "**順序はREADMEに沿っています。**"
+        ],
+        "numberedItems": [
+          "Unix用スクリプト、またはWindows向けのビルド済みPowerShell手順でインストールします。",
+          "`zeroclaw quickstart`でモデルプロバイダーを選び、動作する設定を作成します。",
+          "`zeroclaw agent -a <alias>`でチャットします。",
+          "常駐させるには`zeroclaw service install`の後に`zeroclaw service start`を実行します。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1456,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "ZeroClaw": "2026年12月23日"
+            "ZeroClaw": "2027年1月1日"
           },
           {
             "項目": "ライセンス",
@@ -1518,11 +1752,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使い方の例",
+        "items": [
+          "**スマートフォンから会話。** TelegramやDiscordなどを接続します。",
+          "**ダッシュボード。** チャット、記憶の閲覧、設定編集、cronを扱えます。",
+          "**定型手順。** SOPエンジンがWebhook、cron、MQTTから承認付きで実行します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくあるつまずき",
+        "items": [
+          "**偽物を入れる。** READMEは[github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)が唯一の公式リポジトリで、他のZeroClawパッケージやドメインは無許可としています。",
+          "**普段使いのPCでYOLOモードを使う。** 安全確認を省くため、信頼できる開発環境向けです。",
+          "**リリースノートを読まずに更新する。** 1.0前で互換性のない変更があります。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**プロジェクトのドキュメントは、テレメトリー、クラウドのテナンシー、ライセンスサーバーはなく、キーや会話履歴はあなたのマシンに残ると述べています。PromptQuorumはこの記述を検証しておらず、通信も調べていません。** プロンプトは、接続したモデルプロバイダーには送られます。"
+          "**プロジェクトのドキュメントは、テレメトリー、クラウドのテナンシー、ライセンスサーバーはなく、キーや会話履歴はあなたのマシンに残ると述べています。** プロンプトは、接続したモデルプロバイダーには送られます。"
         ],
         "items": [
           "Ollama、LM Studio、llama.cpp、vLLMなら推論は自分のマシンに留められます。クラウドのプロバイダーを使うとプロンプトはそのプロバイダーに送られ、チャットのメッセージはTelegramやDiscordなど接続したサービスを経由します。",
@@ -1598,7 +1850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "ZeroClawは、セルフホスト型のエージェントを運用でき、多くのチャットアプリから使える1つのアシスタントを、危険なシェルやファイル操作の前に承認を求める形で、Ollama、LM Studio、llama.cpp、vLLM、クラウドモデルで使いたい人に向いています。",
-          "注意点：1.0より前でリリースノートに互換性のない変更が載っていること、シェルにアクセスできるエージェントは特権を持つプロセスで権限の設定に注意が要ること、PromptQuorumがzeroclaw.comでプライバシーポリシーも会社情報も見つけられなかったこと、そして実機でテストしていないことです。"
+          "注意点：1.0より前でリリースノートに互換性のない変更が載っていること、シェルにアクセスできるエージェントは特権を持つプロセスで権限の設定に注意が要ること、PromptQuorumがzeroclaw.comでプライバシーポリシーも会社情報も見つけられなかったことです。"
         ]
       },
       "sources": {
@@ -1622,7 +1874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1630,11 +1882,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-zh.webp",
-    "title": "ZeroClaw 评测：支持本地模型的个人 AI 智能体运行时",
-    "seoTitle": "ZeroClaw 评测：Rust 个人 AI 智能体运行时",
+    "title": "ZeroClaw 评测：支持本地模型的 AI 智能体",
+    "seoTitle": "ZeroClaw 评测：支持本地模型的 AI 智能体",
     "intro": "ZeroClaw 是开源的个人 AI 智能体运行时，用 Rust 编写，以单一可执行文件发布。它通过 30 多个聊天渠道回复你，借助 Shell、浏览器和 HTTP 工具执行任务，并把这些工具放在审批和沙箱之后，也可通过 Ollama、LM Studio、llama.cpp 或 vLLM 使用本地模型。本评测涵盖安装、本地模型、数据处理和同类工具。",
     "metaDescription": "ZeroClaw 是 MIT 或 Apache-2.0 许可的个人 AI 智能体运行时，Rust 单一可执行文件，支持 30 多个聊天渠道，可通过 Ollama 使用本地模型。",
-    "twitterDescription": "ZeroClaw 评测：开源个人 AI 智能体运行时，Rust 单一可执行文件，支持 30 多个聊天渠道和 Ollama 本地模型。已核对资料，未做实测。",
+    "twitterDescription": "ZeroClaw 评测：开源个人 AI 智能体运行时，Rust 单一可执行文件，支持 30 多个聊天渠道和 Ollama 本地模型。",
     "audience": "能自行运维自托管智能体、希望一个助手覆盖多个聊天应用、并要求在高风险 Shell 和文件操作前先审批的人，并且能接受尚未到 1.0 的项目。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1649,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw 是按其 README 采用 MIT 或 Apache-2.0 许可的个人 AI 智能体运行时，以 Rust 单一可执行文件发布，可通过 Ollama、LM Studio、llama.cpp 或 vLLM 使用本地模型，但它是尚未到 1.0 的项目，变化很快。** 软件免费；模型用量由你选择的提供商计费，使用本地模型则只花自己的硬件成本。本评测基于仓库、文档和官网，没有做实测。",
+    "leadAnswerBlock": "**ZeroClaw 是以 Rust 单一可执行文件运行的个人 AI 智能体运行时，据其 README，可通过 Ollama、LM Studio、llama.cpp 或 vLLM 使用本地模型。**软件免费，采用 MIT 或 Apache-2.0 许可；模型用量由所选提供商计费，使用本地模型则只有自己的硬件成本。",
     "quickAnswerTop": {
       "zh": {
         "question": "ZeroClaw 能用本地模型吗？",
@@ -1672,6 +1924,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何安装 ZeroClaw",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1682,6 +1938,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "模型与本地设置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与局限",
@@ -1729,6 +1993,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "渠道：README 称 30 多个，包括 Telegram、Discord、Matrix、邮件、语音和 Webhook，另有网页仪表盘和面向编辑器的 ACP。",
           "工具：Shell、浏览器、HTTP、硬件和 MCP 服务器，带审批、工作区限制和可选的工具回执。",
           "最新版本是 2026 年 12 月 13 日的 v0.9.1；仓库在 2026 年 12 月 23 日仍有提交。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 没有上手实测过 ZeroClaw。本评测依据代码仓库、文档和官网。"
+          }
         ]
       },
       "getIt": {
@@ -1763,7 +2033,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[ZeroClaw 快速入门](https://docs.zeroclaw.com/master/zh-CN/getting-started/quickstart.html)"
           }
         ],
-        "note": "README 列出了 Unix 的安装脚本（`curl ... | sh`，然后运行 `zeroclaw quickstart`）和 Windows 的预编译 PowerShell 方式；macOS 指南补充了 Homebrew（`brew install zeroclaw`），Windows 指南补充了 Docker 镜像（`ghcr.io/zeroclaw-labs/zeroclaw:latest`）。v0.9.1 发布还列出桌面安装包（`ZeroClaw.dmg`、`ZeroClaw-windows-x64-setup.exe`、`ZeroClaw-windows-x64.msi`、`ZeroClaw-linux-x86_64.AppImage`、`ZeroClaw-linux-amd64.deb`）；文档称桌面应用是本地网关之上的一层薄外壳。PromptQuorum 没有核查代码签名，也没有运行这些安装程序。未找到固定的硬件下限；官网称它可在小到树莓派的硬件上运行。"
+        "note": "README 列出了 Unix 的安装脚本（`curl ... | sh`，然后运行 `zeroclaw quickstart`）和 Windows 的预编译 PowerShell 方式；macOS 指南补充了 Homebrew（`brew install zeroclaw`），Windows 指南补充了 Docker 镜像（`ghcr.io/zeroclaw-labs/zeroclaw:latest`）。v0.9.1 发布还列出桌面安装包（`ZeroClaw.dmg`、`ZeroClaw-windows-x64-setup.exe`、`ZeroClaw-windows-x64.msi`、`ZeroClaw-linux-x86_64.AppImage`、`ZeroClaw-linux-amd64.deb`）；文档称桌面应用是本地网关之上的一层薄外壳。未找到固定的硬件下限；官网称它可在小到树莓派的硬件上运行。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 ZeroClaw",
+        "content": [
+          "**步骤顺序依据 README。**"
+        ],
+        "numberedItems": [
+          "用 Unix 脚本安装，或使用 Windows 的预编译 PowerShell 方式。",
+          "运行 `zeroclaw quickstart`，选择模型提供商并生成可用配置。",
+          "用 `zeroclaw agent -a <alias>` 开始聊天。",
+          "如需常驻运行，执行 `zeroclaw service install`，再执行 `zeroclaw service start`。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1779,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最后更新",
-            "ZeroClaw": "2026年12月23日"
+            "ZeroClaw": "2027 年 1 月 1 日"
           },
           {
             "项目": "许可证",
@@ -1841,11 +2124,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**在手机上聊天。** 连接 Telegram 或 Discord 等渠道。",
+          "**网页控制台。** 包含聊天、记忆浏览、配置编辑和定时任务。",
+          "**流程自动化。** SOP 引擎可由 Webhook、cron 或 MQTT 触发，带审批环节。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**安装了仿冒包。** README 称 [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) 是唯一官方仓库，其他 ZeroClaw 软件包或域名均未获授权。",
+          "**在日常电脑上开启 YOLO 模式。** 它跳过安全关卡，仅适合受信任的开发环境。",
+          "**不看发布说明就升级。** 项目尚未到 1.0，存在不兼容变更。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与局限",
         "content": [
-          "**项目文档称没有遥测、没有云端租户体系、没有许可证服务器，你的密钥和对话历史都留在你的机器上；PromptQuorum 没有核实这些说法，也没有检查网络流量。** 提示词仍会发送到你连接的模型提供商。"
+          "**项目文档称没有遥测、没有云端租户体系、没有许可证服务器，你的密钥和对话历史都留在你的机器上。** 提示词仍会发送到你连接的模型提供商。"
         ],
         "items": [
           "使用 Ollama、LM Studio、llama.cpp 或 vLLM 时，推理可以留在你自己的机器上；使用云端提供商时，提示词会发送给该提供商，聊天消息则经过你接入的服务，例如 Telegram 或 Discord。",
@@ -1921,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "ZeroClaw 适合能自行运维自托管智能体、希望一个助手覆盖多个聊天应用、并要求在高风险 Shell 和文件操作前先审批，且使用 Ollama、LM Studio、llama.cpp、vLLM 或云端模型的人。",
-          "需要注意：它尚未到 1.0，发布说明列出了不兼容变更；能访问 Shell 的智能体是特权进程，需要谨慎设置权限；PromptQuorum 在 zeroclaw.com 上没有找到隐私政策和公司信息；PromptQuorum 也没有做实测。"
+          "需要注意：它尚未到 1.0，发布说明列出了不兼容变更；能访问 Shell 的智能体是特权进程，需要谨慎设置权限；PromptQuorum 在 zeroclaw.com 上没有找到隐私政策和公司信息。"
         ]
       },
       "sources": {
@@ -1945,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1953,11 +2254,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-pt.webp",
-    "title": "ZeroClaw: análise do ambiente de agente de IA pessoal com modelos locais",
-    "seoTitle": "ZeroClaw: análise do agente de IA pessoal em Rust",
+    "title": "ZeroClaw Análise: agente de IA em Rust com modelos locais",
+    "seoTitle": "ZeroClaw Análise: agente de IA em Rust com modelos locais",
     "intro": "O ZeroClaw é um ambiente de execução de agente de IA pessoal de código aberto, escrito em Rust e distribuído como um único binário. Ele responde em mais de 30 canais de chat, age com ferramentas de shell, navegador e HTTP atrás de aprovações e sandboxes e pode usar modelos locais com Ollama, LM Studio, llama.cpp ou vLLM. Esta análise cobre instalação, modelos locais, tratamento de dados e alternativas.",
     "metaDescription": "ZeroClaw: ambiente de agente de IA pessoal (MIT ou Apache-2.0) em um binário Rust, com mais de 30 canais de chat, aprovações e modelos locais via Ollama.",
-    "twitterDescription": "Análise do ZeroClaw: ambiente de agente de IA pessoal de código aberto em um binário Rust, com mais de 30 canais de chat e modelos locais via Ollama. Fontes conferidas, sem teste prático.",
+    "twitterDescription": "Análise do ZeroClaw: ambiente de agente de IA pessoal de código aberto num binário Rust, com mais de 30 canais de chat e modelos locais via Ollama.",
     "audience": "Pessoas à vontade com um agente auto-hospedado que querem um assistente em vários apps de chat, com aprovação antes de ações de shell e arquivos de risco, e que aceitam um projeto anterior à versão 1.0.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1972,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O ZeroClaw é um ambiente de agente de IA pessoal com licença MIT ou Apache-2.0 segundo o README, distribuído como um binário Rust, que pode usar modelos locais com Ollama, LM Studio, llama.cpp ou vLLM, mas é um projeto anterior à versão 1.0 que muda rápido.** O software é gratuito; o uso de modelos é cobrado pelo provedor escolhido, ou custa apenas o seu próprio hardware com um modelo local. Esta análise se baseia no repositório, na documentação e no site, não em testes práticos.",
+    "leadAnswerBlock": "**O ZeroClaw é um ambiente de agente de IA pessoal num único binário Rust que, segundo o README, pode usar modelos locais com Ollama, LM Studio, llama.cpp ou vLLM.** O software é gratuito, com licença MIT ou Apache-2.0; o uso de modelos é cobrado pelo fornecedor escolhido, ou custa apenas o seu hardware com um modelo local.",
     "quickAnswerTop": {
       "pt": {
         "question": "O ZeroClaw funciona com modelos locais?",
@@ -1995,6 +2296,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o ZeroClaw",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2005,6 +2310,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelos e configuração local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2052,6 +2365,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Canais: mais de 30 segundo o README, incluindo Telegram, Discord, Matrix, e-mail, voz e webhooks, além de um painel web e ACP para editores.",
           "Ferramentas: shell, navegador, HTTP, hardware e servidores MCP, com aprovações, limites de workspace e recibos de ferramentas opcionais.",
           "A versão mais recente é a v0.9.1, de 13 de dezembro de 2026; o repositório ainda recebeu commits em 23 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "O PromptQuorum não testou o ZeroClaw na prática. Esta análise baseia-se no repositório, na documentação e no site."
+          }
         ]
       },
       "getIt": {
@@ -2086,7 +2405,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Quickstart do ZeroClaw](https://docs.zeroclaw.com/master/en/getting-started/quickstart.html)"
           }
         ],
-        "note": "O README indica um script de instalação para Unix (`curl ... | sh`, depois `zeroclaw quickstart`) e um caminho PowerShell pré-compilado para Windows; o guia do macOS acrescenta o Homebrew (`brew install zeroclaw`) e o do Windows uma imagem Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). A versão v0.9.1 também lista pacotes de desktop (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); segundo a documentação, o app de desktop é uma camada fina sobre um gateway local. O PromptQuorum não verificou a assinatura do código nem executou os instaladores. Não foi encontrado um requisito mínimo fixo de hardware; o site diz que ele roda em hardware tão pequeno quanto um Raspberry Pi."
+        "note": "O README indica um script de instalação para Unix (`curl ... | sh`, depois `zeroclaw quickstart`) e um caminho PowerShell pré-compilado para Windows; o guia do macOS acrescenta o Homebrew (`brew install zeroclaw`) e o do Windows uma imagem Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). A versão v0.9.1 também lista pacotes de desktop (`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`); segundo a documentação, o app de desktop é uma camada fina sobre um gateway local. Não foi encontrado um requisito mínimo fixo de hardware; o site diz que ele roda em hardware tão pequeno quanto um Raspberry Pi."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o ZeroClaw",
+        "content": [
+          "**A ordem segue o README.**"
+        ],
+        "numberedItems": [
+          "Instale com o script Unix ou o caminho PowerShell pré-compilado para Windows.",
+          "Execute `zeroclaw quickstart` para escolher o fornecedor de modelos e criar uma configuração funcional.",
+          "Converse com `zeroclaw agent -a <alias>`.",
+          "Para um agente sempre ativo, execute `zeroclaw service install` e depois `zeroclaw service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2102,7 +2434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "ZeroClaw": "23 de dezembro de 2026"
+            "ZeroClaw": "1 de janeiro de 2027"
           },
           {
             "Atributo": "Licença",
@@ -2164,11 +2496,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Conversar pelo telemóvel.** Ligue um canal como Telegram ou Discord.",
+          "**Painel web.** Inclui chat, memória, configuração e tarefas cron.",
+          "**Rotinas.** O motor de procedimentos executa tarefas por webhook, cron ou MQTT, com aprovações."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Instalar uma imitação.** Segundo o README, [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) é o único repositório oficial; outros pacotes ou domínios ZeroClaw não são autorizados.",
+          "**Ativar o modo YOLO numa máquina normal.** Ignora as proteções e destina-se a ambientes de desenvolvimento de confiança.",
+          "**Atualizar sem ler as notas de versão.** O projeto é anterior à 1.0 e anuncia quebras de compatibilidade."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**A documentação do projeto diz que não há telemetria, locação em nuvem nem servidor de licenças, e que suas chaves e seu histórico de conversas ficam na sua máquina; o PromptQuorum não verificou essas afirmações nem inspecionou o tráfego de rede.** Os prompts continuam indo para o provedor de modelos que você conectar."
+          "**A documentação do projeto diz que não há telemetria, locação em nuvem nem servidor de licenças, e que suas chaves e seu histórico de conversas ficam na sua máquina.** Os prompts continuam indo para o provedor de modelos que você conectar."
         ],
         "items": [
           "Com Ollama, LM Studio, llama.cpp ou vLLM, a inferência pode ficar na sua própria máquina; com um provedor na nuvem, os prompts vão para esse provedor, e as mensagens de chat passam pelo serviço que você conectar, como Telegram ou Discord.",
@@ -2244,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O ZeroClaw serve para quem está à vontade com um agente auto-hospedado e quer um assistente em vários apps de chat, com aprovação antes de ações de shell e arquivos de risco, em Ollama, LM Studio, llama.cpp, vLLM ou modelos na nuvem.",
-          "As ressalvas: é anterior à versão 1.0 e suas notas de versão listam mudanças incompatíveis, um agente com acesso ao shell é um processo privilegiado que exige permissões bem ajustadas, o PromptQuorum não encontrou em zeroclaw.com política de privacidade nem dados da empresa e não testou o software."
+          "As ressalvas: é anterior à versão 1.0 e as notas de versão listam mudanças incompatíveis, um agente com acesso ao shell é um processo privilegiado que exige permissões bem ajustadas, e o PromptQuorum não encontrou em zeroclaw.com política de privacidade nem dados da empresa."
         ]
       },
       "sources": {
@@ -2268,7 +2618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2276,11 +2626,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-ar.webp",
-    "title": "مراجعة ZeroClaw: بيئة تشغيل وكيل ذكاء اصطناعي شخصي تدعم النماذج المحلية",
-    "seoTitle": "مراجعة ZeroClaw: وكيل ذكاء اصطناعي شخصي بلغة Rust",
+    "title": "مراجعة ZeroClaw: وكيل ذكاء اصطناعي بلغة Rust",
+    "seoTitle": "مراجعة ZeroClaw: وكيل ذكاء اصطناعي بلغة Rust",
     "intro": "ZeroClaw بيئة تشغيل وكيل ذكاء اصطناعي شخصي مفتوحة المصدر، مكتوبة بلغة Rust ومتاحة كملف تنفيذي واحد. يرد عليك عبر أكثر من 30 قناة دردشة، وينفّذ المهام بأدوات الصدفة والمتصفح وHTTP خلف موافقات وبيئات معزولة، ويمكنه استخدام النماذج المحلية عبر Ollama أو LM Studio أو llama.cpp أو vLLM. تغطي هذه المراجعة التثبيت والنماذج المحلية ومعالجة البيانات والبدائل.",
     "metaDescription": "ZeroClaw بيئة وكيل ذكاء اصطناعي شخصي برخصة MIT أو Apache-2.0 في ملف Rust واحد، بأكثر من 30 قناة دردشة وموافقات للأدوات ونماذج محلية عبر Ollama.",
-    "twitterDescription": "مراجعة ZeroClaw: بيئة وكيل ذكاء اصطناعي شخصي مفتوحة المصدر في ملف Rust واحد بأكثر من 30 قناة دردشة ونماذج محلية عبر Ollama. المصادر مراجعة دون اختبار عملي.",
+    "twitterDescription": "مراجعة ZeroClaw: بيئة وكيل ذكاء اصطناعي شخصي مفتوحة المصدر في ملف Rust واحد بأكثر من 30 قناة دردشة ونماذج محلية عبر Ollama.",
     "audience": "من يرتاحون لتشغيل وكيل مستضاف ذاتياً ويريدون مساعداً واحداً عبر تطبيقات دردشة كثيرة مع موافقة قبل إجراءات الصدفة والملفات الخطرة، ويقبلون مشروعاً لم يصل بعد إلى الإصدار 1.0.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2295,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw بيئة وكيل ذكاء اصطناعي شخصي برخصة MIT أو Apache-2.0 وفق README، تأتي كملف Rust تنفيذي واحد ويمكنها استخدام النماذج المحلية عبر Ollama أو LM Studio أو llama.cpp أو vLLM، لكنه مشروع لم يصل بعد إلى الإصدار 1.0 ويتغير بسرعة.** البرنامج مجاني؛ وتحاسبك على استخدام النماذج الجهة التي تختارها، أو تتحمل فقط تكلفة جهازك مع نموذج محلي. تعتمد هذه المراجعة على المستودع والتوثيق والموقع، لا على اختبار عملي.",
+    "leadAnswerBlock": "**ZeroClaw بيئة تشغيل وكيل ذكاء اصطناعي شخصي في ملف Rust تنفيذي واحد، ويمكنها وفق README استخدام النماذج المحلية عبر Ollama أو LM Studio أو llama.cpp أو vLLM.** البرنامج مجاني برخصة MIT أو Apache-2.0؛ وتحاسبك على استخدام النماذج الجهة التي تختارها، أو تتحمل تكلفة جهازك فقط مع نموذج محلي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل ZeroClaw مع النماذج المحلية؟",
@@ -2318,6 +2668,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "كيفية إعداد ZeroClaw",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2328,6 +2682,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "النماذج والإعداد المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2375,6 +2737,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "القنوات: أكثر من 30 وفق README، منها Telegram وDiscord وMatrix والبريد والصوت وWebhook، إضافة إلى لوحة ويب وبروتوكول ACP للمحررات.",
           "الأدوات: الصدفة والمتصفح وHTTP والعتاد وخوادم MCP، مع موافقات وحدود لمساحة العمل وإيصالات أدوات اختيارية.",
           "أحدث إصدار هو v0.9.1 بتاريخ 13 ديسمبر 2026؛ وما زال المستودع يتلقى إيداعات في 23 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم يختبر PromptQuorum برنامج ZeroClaw عملياً. تعتمد هذه المراجعة على المستودع والتوثيق والموقع."
+          }
         ]
       },
       "getIt": {
@@ -2409,7 +2777,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[البدء السريع في ZeroClaw](https://docs.zeroclaw.com/master/en/getting-started/quickstart.html)"
           }
         ],
-        "note": "يذكر README سكربت تثبيت لأنظمة Unix (`curl ... | sh` ثم `zeroclaw quickstart`) ومساراً مبنياً مسبقاً عبر PowerShell لنظام Windows؛ ويضيف دليل macOS أداة Homebrew (`brew install zeroclaw`) ودليل Windows صورة Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). كما يدرج الإصدار v0.9.1 حزم سطح المكتب (`ZeroClaw.dmg` و`ZeroClaw-windows-x64-setup.exe` و`ZeroClaw-windows-x64.msi` و`ZeroClaw-linux-x86_64.AppImage` و`ZeroClaw-linux-amd64.deb`)؛ ووفق التوثيق فإن تطبيق سطح المكتب غلاف رقيق فوق بوابة محلية. لم يتحقق PromptQuorum من توقيع الشيفرة ولم يشغّل المثبّتات. لم يُعثر على حد أدنى ثابت للعتاد؛ ويقول الموقع إنه يعمل على عتاد صغير بحجم Raspberry Pi."
+        "note": "يذكر README سكربت تثبيت لأنظمة Unix (`curl ... | sh` ثم `zeroclaw quickstart`) ومساراً مبنياً مسبقاً عبر PowerShell لنظام Windows؛ ويضيف دليل macOS أداة Homebrew (`brew install zeroclaw`) ودليل Windows صورة Docker (`ghcr.io/zeroclaw-labs/zeroclaw:latest`). كما يدرج الإصدار v0.9.1 حزم سطح المكتب (`ZeroClaw.dmg` و`ZeroClaw-windows-x64-setup.exe` و`ZeroClaw-windows-x64.msi` و`ZeroClaw-linux-x86_64.AppImage` و`ZeroClaw-linux-amd64.deb`)؛ ووفق التوثيق فإن تطبيق سطح المكتب غلاف رقيق فوق بوابة محلية. لم يُعثر على حد أدنى ثابت للعتاد؛ ويقول الموقع إنه يعمل على عتاد صغير بحجم Raspberry Pi."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية إعداد ZeroClaw",
+        "content": [
+          "**الترتيب يتبع ملف README.**"
+        ],
+        "numberedItems": [
+          "ثبّت بسكربت Unix أو بمسار PowerShell المبني مسبقاً لنظام Windows.",
+          "شغّل `zeroclaw quickstart` لاختيار مزوّد النماذج وإنشاء إعداد صالح.",
+          "ابدأ المحادثة بـ`zeroclaw agent -a <alias>`.",
+          "لتشغيل دائم نفّذ `zeroclaw service install` ثم `zeroclaw service start`."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2425,7 +2806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر تحديث",
-            "ZeroClaw": "23 ديسمبر 2026"
+            "ZeroClaw": "1 يناير 2027"
           },
           {
             "البند": "الرخصة",
@@ -2487,11 +2868,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**المحادثة من الهاتف.** اربط قناة مثل Telegram أو Discord.",
+          "**لوحة التحكم.** تشمل الدردشة وتصفح الذاكرة وتعديل الإعداد ومهام cron.",
+          "**الإجراءات.** يشغّل محرك SOP مهاماً عبر webhook أو cron أو MQTT مع موافقات."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تثبيت نسخة مقلدة.** يقول README إن [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) هو المستودع الرسمي الوحيد وأن أي حزم أو نطاقات أخرى باسم ZeroClaw غير مصرح بها.",
+          "**تفعيل وضع YOLO على جهاز عادي.** يتجاوز حواجز الأمان وهو مخصص لبيئات تطوير موثوقة.",
+          "**الترقية دون قراءة ملاحظات الإصدار.** المشروع قبل 1.0 ويعلن تغييرات غير متوافقة."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**يقول توثيق المشروع إنه لا توجد قياسات عن بُعد ولا إيجار سحابي ولا خادم تراخيص، وإن مفاتيحك وسجل محادثاتك يبقيان على جهازك؛ لم يتحقق PromptQuorum من هذه الادعاءات ولم يفحص حركة الشبكة.** وتظل المطالبات تذهب إلى مزوّد النماذج الذي تربطه."
+          "**يقول توثيق المشروع إنه لا توجد قياسات عن بُعد ولا إيجار سحابي ولا خادم تراخيص، وإن مفاتيحك وسجل محادثاتك يبقيان على جهازك.** وتظل المطالبات تذهب إلى مزوّد النماذج الذي تربطه."
         ],
         "items": [
           "مع Ollama أو LM Studio أو llama.cpp أو vLLM يمكن أن يبقى الاستدلال على جهازك؛ ومع مزوّد سحابي تذهب المطالبات إلى ذلك المزوّد، وتمر رسائل الدردشة عبر الخدمة التي تربطها مثل Telegram أو Discord.",
@@ -2567,7 +2966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب ZeroClaw من يرتاحون لتشغيل وكيل مستضاف ذاتياً ويريدون مساعداً واحداً عبر تطبيقات دردشة كثيرة مع موافقة قبل إجراءات الصدفة والملفات الخطرة، على Ollama أو LM Studio أو llama.cpp أو vLLM أو نماذج سحابية.",
-          "التحفظات: المشروع سابق للإصدار 1.0 وتذكر ملاحظات إصداره تغييرات غير متوافقة، والوكيل ذو الوصول إلى الصدفة عملية ذات امتيازات تتطلب ضبطاً دقيقاً للأذونات، ولم يجد PromptQuorum على zeroclaw.com سياسة خصوصية ولا بيانات عن الشركة، ولم يختبر البرنامج."
+          "التحفظات: المشروع سابق للإصدار 1.0 وتذكر ملاحظات إصداره تغييرات غير متوافقة، والوكيل ذو الوصول إلى الصدفة عملية ذات امتيازات تتطلب ضبطاً دقيقاً للأذونات، ولم يجد PromptQuorum على zeroclaw.com سياسة خصوصية ولا بيانات عن الشركة."
         ]
       },
       "sources": {
@@ -2591,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2599,11 +2998,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/zeroclaw-review-hero-ko.webp",
-    "title": "ZeroClaw 리뷰: 로컬 모델을 지원하는 개인용 AI 에이전트 런타임",
-    "seoTitle": "ZeroClaw 리뷰: Rust 기반 개인용 AI 에이전트",
+    "title": "ZeroClaw 리뷰: 로컬 모델용 AI 에이전트",
+    "seoTitle": "ZeroClaw 리뷰: 로컬 모델용 AI 에이전트",
     "intro": "ZeroClaw는 Rust로 작성되어 실행 파일 하나로 배포되는 오픈소스 개인용 AI 에이전트 런타임입니다. 30개 이상의 채팅 채널로 응답하고, 셸·브라우저·HTTP 도구를 승인과 샌드박스 뒤에서 실행하며, Ollama, LM Studio, llama.cpp, vLLM을 통해 로컬 모델도 쓸 수 있습니다. 이 리뷰는 설치, 로컬 모델, 데이터 처리, 대안을 다룹니다.",
     "metaDescription": "ZeroClaw는 MIT 또는 Apache-2.0 라이선스의 개인용 AI 에이전트 런타임입니다. Rust 실행 파일 하나로 30개 이상의 채팅 채널과 Ollama 로컬 모델을 지원합니다.",
-    "twitterDescription": "ZeroClaw 리뷰: Rust 실행 파일 하나로 동작하는 오픈소스 개인용 AI 에이전트 런타임. 30개 이상의 채팅 채널과 Ollama 로컬 모델을 지원합니다. 자료로 확인했으며 직접 테스트하지는 않았습니다.",
+    "twitterDescription": "ZeroClaw 리뷰: Rust 실행 파일 하나로 동작하는 오픈소스 개인용 AI 에이전트 런타임. 30개 이상의 채팅 채널과 Ollama 로컬 모델을 지원합니다.",
     "audience": "셀프 호스팅 에이전트를 운영할 수 있고, 여러 채팅 앱에서 쓰는 어시스턴트 하나를 원하며, 위험한 셸·파일 작업 전에 승인을 받고 싶고, 1.0 이전 프로젝트를 받아들일 수 있는 사람.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2618,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**ZeroClaw는 README 기준 MIT 또는 Apache-2.0 라이선스의 개인용 AI 에이전트 런타임으로, Rust 실행 파일 하나로 배포되며 Ollama, LM Studio, llama.cpp, vLLM으로 로컬 모델을 쓸 수 있지만, 1.0 이전 프로젝트라 변화가 빠릅니다.** 소프트웨어는 무료이며, 모델 사용료는 선택한 제공업체가 청구하거나 로컬 모델이면 본인 하드웨어 비용만 듭니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 하며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**ZeroClaw는 Rust 실행 파일 하나로 동작하는 개인용 AI 에이전트 런타임으로, README에 따르면 Ollama, LM Studio, llama.cpp, vLLM을 통해 로컬 모델을 쓸 수 있습니다.** 소프트웨어는 MIT 또는 Apache-2.0으로 무료이며, 모델 사용료는 선택한 제공업체가 청구하거나 로컬 모델이면 본인 하드웨어 비용만 듭니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "ZeroClaw는 로컬 모델과 함께 쓸 수 있나요?",
@@ -2641,6 +3040,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "ZeroClaw 설치 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2651,6 +3054,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "모델과 로컬 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2698,6 +3109,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "채널: README 기준 30개 이상이며 Telegram, Discord, Matrix, 이메일, 음성, 웹훅 등이 있고, 웹 대시보드와 편집기용 ACP도 있습니다.",
           "도구: 셸, 브라우저, HTTP, 하드웨어, MCP 서버. 승인, 작업 공간 제한, 선택형 도구 영수증을 갖춥니다.",
           "최신 릴리스는 2026년 12월 13일의 v0.9.1이며, 저장소에는 2026년 12월 23일에도 커밋이 있었습니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 ZeroClaw를 직접 사용해 보지 않았습니다. 이 리뷰는 저장소, 문서, 웹사이트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2732,7 +3149,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[ZeroClaw 퀵스타트](https://docs.zeroclaw.com/master/en/getting-started/quickstart.html)"
           }
         ],
-        "note": "README에는 Unix용 설치 스크립트(`curl ... | sh` 후 `zeroclaw quickstart`)와 Windows용 사전 빌드 PowerShell 방식이 있고, macOS 가이드에는 Homebrew(`brew install zeroclaw`), Windows 가이드에는 Docker 이미지(`ghcr.io/zeroclaw-labs/zeroclaw:latest`)가 추가로 나옵니다. 릴리스 v0.9.1에는 데스크톱 패키지(`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`)도 올라 있으며, 문서에 따르면 데스크톱 앱은 로컬 게이트웨이 위의 얇은 셸입니다. PromptQuorum은 코드 서명을 확인하지 않았고 설치 프로그램을 실행하지도 않았습니다. 고정된 하드웨어 최소 사양은 찾지 못했으며, 웹사이트는 Raspberry Pi만큼 작은 하드웨어에서도 동작한다고 밝힙니다."
+        "note": "README에는 Unix용 설치 스크립트(`curl ... | sh` 후 `zeroclaw quickstart`)와 Windows용 사전 빌드 PowerShell 방식이 있고, macOS 가이드에는 Homebrew(`brew install zeroclaw`), Windows 가이드에는 Docker 이미지(`ghcr.io/zeroclaw-labs/zeroclaw:latest`)가 추가로 나옵니다. 릴리스 v0.9.1에는 데스크톱 패키지(`ZeroClaw.dmg`, `ZeroClaw-windows-x64-setup.exe`, `ZeroClaw-windows-x64.msi`, `ZeroClaw-linux-x86_64.AppImage`, `ZeroClaw-linux-amd64.deb`)도 올라 있으며, 문서에 따르면 데스크톱 앱은 로컬 게이트웨이 위의 얇은 셸입니다. 고정된 하드웨어 최소 사양은 찾지 못했으며, 웹사이트는 Raspberry Pi만큼 작은 하드웨어에서도 동작한다고 밝힙니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "ZeroClaw 설치 방법",
+        "content": [
+          "**순서는 README를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "Unix 스크립트 또는 Windows용 사전 빌드 PowerShell 방식으로 설치합니다.",
+          "`zeroclaw quickstart`로 모델 제공업체를 고르고 동작하는 설정을 만듭니다.",
+          "`zeroclaw agent -a <alias>`로 대화합니다.",
+          "상시 실행하려면 `zeroclaw service install` 후 `zeroclaw service start`를 실행합니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2748,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "ZeroClaw": "2026년 12월 23일"
+            "ZeroClaw": "2027년 1월 1일"
           },
           {
             "항목": "라이선스",
@@ -2810,11 +3240,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**휴대폰에서 대화.** Telegram이나 Discord 같은 채널을 연결합니다.",
+          "**대시보드.** 채팅, 메모리 탐색, 설정 편집, cron 작업을 다룹니다.",
+          "**절차 자동화.** SOP 엔진이 webhook, cron, MQTT로 승인 단계와 함께 실행합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**유사 패키지를 설치.** README는 [github.com/zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)가 유일한 공식 저장소이며 다른 ZeroClaw 패키지나 도메인은 승인되지 않았다고 합니다.",
+          "**일상용 PC에서 YOLO 모드를 켜기.** 안전 단계를 건너뛰며 신뢰하는 개발 환경용입니다.",
+          "**릴리스 노트를 읽지 않고 업데이트.** 1.0 이전이라 호환되지 않는 변경이 있습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**프로젝트 문서는 텔레메트리, 클라우드 테넌시, 라이선스 서버가 없고 키와 대화 기록이 사용자의 기기에 남는다고 밝힙니다. PromptQuorum은 이 주장을 검증하지 않았고 네트워크 트래픽도 조사하지 않았습니다.** 프롬프트는 연결한 모델 제공업체로는 계속 전달됩니다."
+          "**프로젝트 문서는 텔레메트리, 클라우드 테넌시, 라이선스 서버가 없고 키와 대화 기록이 사용자의 기기에 남는다고 밝힙니다.** 프롬프트는 연결한 모델 제공업체로는 계속 전달됩니다."
         ],
         "items": [
           "Ollama, LM Studio, llama.cpp, vLLM을 쓰면 추론을 자신의 기기에 둘 수 있습니다. 클라우드 제공업체를 쓰면 프롬프트가 그 제공업체로 전달되고, 채팅 메시지는 Telegram이나 Discord처럼 연결한 서비스를 거칩니다.",
@@ -2890,7 +3338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "ZeroClaw는 셀프 호스팅 에이전트를 운영할 수 있고, 여러 채팅 앱에서 쓰는 어시스턴트 하나를 위험한 셸·파일 작업 전 승인과 함께 Ollama, LM Studio, llama.cpp, vLLM 또는 클라우드 모델로 쓰고 싶은 사람에게 맞습니다.",
-          "유의할 점: 1.0 이전이고 릴리스 노트에 호환되지 않는 변경이 적혀 있으며, 셸에 접근하는 에이전트는 권한이 큰 프로세스라 권한을 신중히 설정해야 하고, PromptQuorum이 zeroclaw.com에서 개인정보 처리방침과 회사 정보를 찾지 못했으며, 직접 테스트하지 않았다는 점입니다."
+          "유의할 점: 1.0 이전이고 릴리스 노트에 호환되지 않는 변경이 적혀 있으며, 셸에 접근하는 에이전트는 권한이 큰 프로세스라 권한을 신중히 설정해야 하고, PromptQuorum이 zeroclaw.com에서 개인정보 처리방침과 회사 정보를 찾지 못했다는 점입니다."
         ]
       },
       "sources": {
@@ -2913,5 +3361,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
