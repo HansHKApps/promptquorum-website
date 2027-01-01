@@ -34,7 +34,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'هذه تطبيقات دردشة. تتوقف جودة الإجابات على النموذج والعتاد. وقد ترسل التطبيقات الهجينة بيانات إلى مزوّدين سحابيين.',
       '채팅 앱 목록입니다. 답변 품질은 모델과 하드웨어에 따라 다릅니다. 하이브리드 앱은 클라우드로 데이터를 보낼 수도 있습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'ChatGPT (vendor site)', url: 'https://chatgpt.com' }],
+    sources: [{ label: 'ChatGPT', url: 'https://chatgpt.com' }],
   },
   {
     id: 'wispr-flow',
@@ -64,7 +64,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تختلف الأنظمة المدعومة واللغات وتنقيح النص كثيرًا. تأكد من أن التطبيق يعمل على جهازك.',
       '지원 운영체제, 언어, 문장 다듬기 기능은 크게 다릅니다. 사용하는 기기에서 실행되는지 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Wispr Flow (vendor site)', url: 'https://wisprflow.ai' }],
+    sources: [{ label: 'Wispr Flow', url: 'https://wisprflow.ai' }],
   },
   {
     id: 'github-copilot',
@@ -94,7 +94,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'لا توفّر كل الأدوات الإكمال التلقائي داخل السطر. تتوقف الجودة على النموذج المحلي.',
       '모든 도구가 인라인 자동 완성을 제공하지는 않습니다. 제안 품질은 로컬 모델에 따라 다릅니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'GitHub Copilot (vendor site)', url: 'https://github.com/features/copilot' }],
+    sources: [{ label: 'GitHub Copilot', url: 'https://github.com/features/copilot' }],
   },
   {
     id: 'cursor',
@@ -124,7 +124,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تطلب بعض المحررات حسابًا أو تتصل بنماذج سحابية افتراضيًا. راجع الإعدادات.',
       '계정이 필요하거나 기본적으로 클라우드 모델에 연결되는 편집기도 있습니다. 설정을 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Cursor (vendor site)', url: 'https://cursor.com' }],
+    sources: [{ label: 'Cursor', url: 'https://cursor.com' }],
   },
   {
     id: 'claude-code',
@@ -154,7 +154,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تحتاج البرمجة بالوكلاء إلى نموذج قوي. النماذج المحلية الصغيرة تخطئ أكثر، وبعض الأدوات تستخدم السحابة افتراضيًا.',
       '에이전트 방식 코딩에는 성능 좋은 모델이 필요합니다. 작은 로컬 모델은 실수가 더 많고, 일부 도구는 기본값이 클라우드입니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Claude Code (vendor site)', url: 'https://www.anthropic.com/claude-code' }],
+    sources: [{ label: 'Claude Code', url: 'https://www.anthropic.com/claude-code' }],
   },
   {
     id: 'lovable',
@@ -184,7 +184,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تختلف الاستضافة والنشر بنقرة واحدة. تقبل بعض الأدوات نماذج سحابية، فتحقّق من وجهة أوامرك.',
       '호스팅과 원클릭 배포 방식은 다릅니다. 클라우드 모델도 쓸 수 있으니 프롬프트가 어디로 전송되는지 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Lovable / v0 / bolt.new (vendor site)', url: 'https://lovable.dev' }],
+    sources: [{ label: 'Lovable / v0 / bolt.new', url: 'https://lovable.dev' }],
   },
   {
     id: 'perplexity',
@@ -214,7 +214,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'يظل البحث في الويب عبر الإنترنت حتى لو كان النموذج محليًا.',
       '모델이 로컬에서 실행되어도 웹 검색은 인터넷을 거칩니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Perplexity (vendor site)', url: 'https://www.perplexity.ai' }],
+    sources: [{ label: 'Perplexity', url: 'https://www.perplexity.ai' }],
   },
   {
     id: 'notebooklm',
@@ -244,7 +244,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'معظمها للمحادثة مع المستندات. الملخصات الصوتية وميزات NotebookLM الأخرى متوفرة في القليل منها.',
       '대부분 문서와 대화하는 앱입니다. 오디오 요약 등 NotebookLM의 부가 기능은 일부만 제공합니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'NotebookLM (vendor site)', url: 'https://notebooklm.google.com' }],
+    sources: [{ label: 'NotebookLM', url: 'https://notebooklm.google.com' }],
   },
   {
     id: 'deepl',
@@ -274,7 +274,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تستخدم أدوات عدة محرّكًا عبر الإنترنت افتراضيًا. بدّل إلى المحرّك المحلي ليبقى النص على جهازك.',
       '기본값이 온라인 엔진인 도구도 있습니다. 텍스트를 기기에 남기려면 로컬 엔진으로 바꾸십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'DeepL / Google Translate (vendor site)', url: 'https://www.deepl.com' }],
+    sources: [{ label: 'DeepL / Google Translate', url: 'https://www.deepl.com' }],
   },
   {
     id: 'grammarly',
@@ -304,7 +304,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'قلة من تطبيقات الدليل تذكر التدقيق أو إعادة الصياغة، ولا يغني أي منها تمامًا.',
       '교정이나 문장 다시 쓰기를 설명한 앱은 소수이며, 완전히 대체하는 앱은 없습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Grammarly (vendor site)', url: 'https://www.grammarly.com' }],
+    sources: [{ label: 'Grammarly', url: 'https://www.grammarly.com' }],
   },
   {
     id: 'notion',
@@ -334,7 +334,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تعوّض مساحة العمل، لا ميزات الذكاء الاصطناعي بالضرورة. وبعضها يرسل طلبات الذكاء الاصطناعي إلى السحابة.',
       '작업 공간을 대체하며 Notion의 AI 기능까지 대체하지는 않을 수 있습니다. 일부는 AI 요청을 클라우드로 보냅니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Notion (vendor site)', url: 'https://www.notion.com' }],
+    sources: [{ label: 'Notion', url: 'https://www.notion.com' }],
   },
   {
     id: 'gamma',
@@ -364,7 +364,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'قد تكون القوالب والمشاركة عبر الإنترنت أبسط في الأدوات المحلية.',
       '로컬 도구는 디자인 템플릿과 온라인 공유 기능이 더 단순할 수 있습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Gamma (vendor site)', url: 'https://gamma.app' }],
+    sources: [{ label: 'Gamma', url: 'https://gamma.app' }],
   },
   {
     id: 'google-photos',
@@ -394,7 +394,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'لا تنسخ كلها صور الهاتف تلقائيًا، وعليك إدارة نسخك الاحتياطية.',
       '모든 앱이 휴대전화를 자동 백업하지는 않으며, 백업은 직접 관리해야 합니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Google Photos (vendor site)', url: 'https://photos.google.com' }],
+    sources: [{ label: 'Google Photos', url: 'https://photos.google.com' }],
   },
   {
     id: 'remove-bg',
@@ -424,7 +424,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تتوقف دقة الحواف على النموذج. افحص الشعر والتفاصيل الدقيقة.',
       '가장자리 품질은 모델에 따라 다릅니다. 머리카락과 미세한 부분을 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'remove.bg (vendor site)', url: 'https://www.remove.bg' }],
+    sources: [{ label: 'remove.bg', url: 'https://www.remove.bg' }],
   },
   {
     id: 'magnific',
@@ -454,7 +454,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تكبّر معظم الأدوات المحلية الصور وتنظّفها، ولا تولّد تفاصيل جديدة من أمر نصي.',
       '대부분의 로컬 도구는 이미지를 키우고 정리하며, 프롬프트로 새 디테일을 만들어 내지는 않습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Magnific (vendor site)', url: 'https://magnific.com' }],
+    sources: [{ label: 'Magnific', url: 'https://magnific.com' }],
   },
   {
     id: 'suno',
@@ -484,7 +484,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'بعض الأدوات تنتج مقاطع متكررة أو موسيقى دون غناء فقط. تحقّق من رخصة النموذج قبل الاستخدام التجاري.',
       '루프나 연주곡만 만드는 도구도 있습니다. 상업적으로 쓰기 전에 모델 라이선스를 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Suno (vendor site)', url: 'https://suno.com' }],
+    sources: [{ label: 'Suno', url: 'https://suno.com' }],
   },
   {
     id: 'opus-clip',
@@ -514,7 +514,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تحتاج أدوات عدة إلى نموذج لغوي محلي أو سحابي لاختيار المقاطع.',
       '클립 선정에 클라우드나 로컬 언어 모델이 필요한 도구가 있습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'OpusClip (vendor site)', url: 'https://www.opus.pro' }],
+    sources: [{ label: 'OpusClip', url: 'https://www.opus.pro' }],
   },
   {
     id: 'runway',
@@ -544,7 +544,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'يتطلب توليد الفيديو محليًا بطاقة رسوميات قوية. ولا تزال تطبيقات عدة ترسل التوليد إلى السحابة.',
       '로컬 영상 생성에는 고성능 그래픽 카드가 필요합니다. 일부 앱은 여전히 생성 작업을 클라우드로 보냅니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Runway (vendor site)', url: 'https://runwayml.com' }],
+    sources: [{ label: 'Runway', url: 'https://runwayml.com' }],
   },
   {
     id: 'heygen',
@@ -574,7 +574,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تغطي الترجمة والدبلجة فقط، دون مزامنة الشفاه أو الشخصيات المتحدثة.',
       '번역과 더빙을 다루며, 립싱크와 말하는 아바타는 포함되지 않습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'HeyGen (vendor site)', url: 'https://www.heygen.com' }],
+    sources: [{ label: 'HeyGen', url: 'https://www.heygen.com' }],
   },
   {
     id: 'ring-nest',
@@ -604,7 +604,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تحتاج هذه المسجلات إلى كاميرات توفّر بثًا محليًا. قد لا توفّره كثير من كاميرات Ring وNest، فتحقّق أولًا.',
       '이 녹화기는 로컬 영상 스트림을 제공하는 카메라가 필요합니다. Ring과 Nest 카메라 상당수는 지원하지 않을 수 있으니 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Ring / Nest (vendor site)', url: 'https://ring.com' }],
+    sources: [{ label: 'Ring / Nest', url: 'https://ring.com' }],
   },
   {
     id: 'zapier',
@@ -634,7 +634,7 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'تختلف الموصلات الجاهزة بين الأدوات، وعليك استضافتها وتحديثها.',
       '제공되는 커넥터는 도구마다 다르며, 호스팅과 업데이트는 직접 해야 합니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Zapier (vendor site)', url: 'https://zapier.com' }],
+    sources: [{ label: 'Zapier', url: 'https://zapier.com' }],
   },
   {
     id: 'character-ai',
@@ -664,6 +664,6 @@ export const MORE_CLOUD_APPS: CloudApp[] = [
       'لا يوجد مقابل محلي لمكتبة الشخصيات في الخدمة المستضافة. وتسمح بعض التطبيقات بمحتوى للبالغين.',
       '호스팅 서비스의 공유 캐릭터 라이브러리에 해당하는 로컬 기능은 없습니다. 성인 콘텐츠를 허용하는 앱도 있습니다.'),
     verifiedAt: VERIFIED,
-    sources: [{ label: 'Character.AI (vendor site)', url: 'https://character.ai' }],
+    sources: [{ label: 'Character.AI', url: 'https://character.ai' }],
   },
 ]

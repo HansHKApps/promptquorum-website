@@ -13,7 +13,7 @@ const VERIFIED = '2026-10-03'
 
 const src = (label: string, url: string): CloudAppSource => ({ label, url })
 
-const GUIDE = src('PromptQuorum: local voice and audio tools compared', '/power-local-llm/local-llm-voice-audio-compared')
+const GUIDE = src('PromptQuorum', '/power-local-llm/local-llm-voice-audio-compared')
 
 export const VOICE_CLOUD_APPS: CloudApp[] = [
   {
@@ -51,7 +51,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'تختلف مكتبة الأصوات المستضافة واستوديو الدبلجة عن الأدوات المحلية. تتوقف جودة الصوت واللغات على النموذج وعتادك.',
       '호스팅 음성 라이브러리와 더빙 스튜디오는 로컬 도구와 방식이 다릅니다. 음질과 지원 언어는 모델과 하드웨어에 따라 달라집니다.'),
     verifiedAt: VERIFIED,
-    sources: [src('ElevenLabs (vendor site)', 'https://elevenlabs.io'), GUIDE],
+    sources: [src('ElevenLabs', 'https://elevenlabs.io'), GUIDE],
   },
   {
     id: 'openai-tts',
@@ -86,7 +86,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'توفّر هذه التطبيقات واجهة برمجية محلية، لكن ليست كلها متوافقة مع OpenAI. تحقّق من الصيغة قبل التبديل.',
       '이 앱들은 로컬 API를 제공하지만 모두 OpenAI 호환은 아닙니다. 전환 전에 형식을 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [src('OpenAI text-to-speech docs (vendor)', 'https://platform.openai.com/docs/guides/text-to-speech'), GUIDE],
+    sources: [src('OpenAI text-to-speech', 'https://platform.openai.com/docs/guides/text-to-speech'), GUIDE],
   },
   {
     id: 'openai-whisper-api',
@@ -121,7 +121,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'ليست كل التطبيقات هنا تستخدم Whisper أو توفّر نقطة وصول متوافقة مع OpenAI. تتوقف الدقة والسرعة على النموذج والعتاد.',
       '모든 앱이 Whisper를 쓰거나 OpenAI 호환 엔드포인트를 제공하는 것은 아닙니다. 정확도와 속도는 모델과 하드웨어에 따라 다릅니다.'),
     verifiedAt: VERIFIED,
-    sources: [src('OpenAI speech-to-text docs (vendor)', 'https://platform.openai.com/docs/guides/speech-to-text'), GUIDE],
+    sources: [src('OpenAI speech-to-text', 'https://platform.openai.com/docs/guides/speech-to-text'), GUIDE],
   },
   {
     id: 'otter-ai',
@@ -156,7 +156,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'يختلف ربط التقويم ومساحات العمل المشتركة والبحث على مستوى الفريق بين التطبيقات. تحقّق من الميزات التي تحتاجها.',
       '캘린더 연동, 공유 작업 공간, 팀 전체 검색은 앱마다 다릅니다. 필요한 기능을 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [src('Otter.ai (vendor site)', 'https://otter.ai'), GUIDE],
+    sources: [src('Otter.ai', 'https://otter.ai'), GUIDE],
   },
   {
     id: 'murf-ai',
@@ -191,7 +191,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'لا يوجد مقابل محلي مطابق لاستوديو المتصفح وأصواته؛ وتختلف الأصوات حسب النموذج.',
       '브라우저 스튜디오와 기본 제공 음성을 그대로 대체하는 것은 없으며, 음성은 모델마다 다릅니다.'),
     verifiedAt: VERIFIED,
-    sources: [src('Murf (vendor site)', 'https://murf.ai'), GUIDE],
+    sources: [src('Murf', 'https://murf.ai'), GUIDE],
   },
   {
     id: 'speechify',
@@ -228,7 +228,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'بعض الأدوات قارئات جاهزة وبعضها محرّكات تحتاج إلى واجهة. تحقّق من صيغ الملفات التي يقرؤها كل منها.',
       '바로 쓸 수 있는 읽기 앱도 있고 화면이 따로 필요한 엔진도 있습니다. 지원 파일 형식을 확인하십시오.'),
     verifiedAt: VERIFIED,
-    sources: [src('Speechify (vendor site)', 'https://speechify.com'), GUIDE],
+    sources: [src('Speechify', 'https://speechify.com'), GUIDE],
   },
   {
     id: 'descript',
@@ -263,7 +263,7 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'يحرّر Rescript بحذف الكلمات من النص المفرّغ، ولا يغطي بقية ميزات استوديو Descript.',
       'Rescript는 전사 텍스트의 단어를 지워 편집합니다. Descript의 나머지 스튜디오 기능은 제공하지 않습니다.'),
     verifiedAt: VERIFIED,
-    sources: [src('Descript (vendor site)', 'https://www.descript.com'), GUIDE],
+    sources: [src('Descript', 'https://www.descript.com'), GUIDE],
   },
   {
     id: 'amazon-polly',
@@ -297,6 +297,6 @@ export const VOICE_CLOUD_APPS: CloudApp[] = [
       'لا مقابل محليًا للتوسّع المُدار وضمانات الخدمة وكتالوج أصوات المزوّد.',
       '관리형 확장, 서비스 보증, 공급사의 음성 카탈로그에 해당하는 로컬 기능은 없습니다.'),
     verifiedAt: VERIFIED,
-    sources: [src('Amazon Polly (vendor site)', 'https://aws.amazon.com/polly/'), GUIDE],
+    sources: [src('Amazon Polly', 'https://aws.amazon.com/polly/'), GUIDE],
   },
 ]
