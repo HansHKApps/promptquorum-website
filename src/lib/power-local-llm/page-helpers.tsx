@@ -1952,6 +1952,7 @@ const HUB_THEMES: Array<{
       'neuralnote-review',
       'waveprompt-review',
       'separatevocals-review',
+      'vocal2midi-review',
       'autosubs-review',
       'openutau-review',
       'vexa-review',

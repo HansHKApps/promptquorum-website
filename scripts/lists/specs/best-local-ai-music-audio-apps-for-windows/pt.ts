@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de música e áudio com IA local para Windows: 9 opções por placa de vídeo e formato de plug-in',
+  title: 'Melhores apps de música e áudio com IA local para Windows: 10 opções por placa de vídeo e formato de plug-in',
   seoTitle: 'Melhores apps de música e áudio com IA local para Windows',
-  metaDescription: 'Nove apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.',
-  twitterDescription: 'Qual app de IA local escolher para música, stems ou reparo de áudio em um PC com Windows? Nove apps por placa de vídeo e formato de plug-in, com preço e licença dos registros dos apps.',
-  intro: 'Nove apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um PC com Windows: {app:ultimate-vocal-remover}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} e {app:openutau}. Esta lista é para Windows, então ordena por placa de vídeo, instalador e formato de plug-in; a [lista para todos os dispositivos](/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os {N} apps de Windows marcados como music-audio ou stem-separation-cleanup.',
+  metaDescription: 'Dez apps de música e áudio com IA local para Windows: Ultimate Vocal Remover, Remiqora, Mirli e mais. Placa de vídeo, plug-in, preço e licença.',
+  twitterDescription: 'Qual app de IA local escolher para música, stems ou reparo de áudio em um PC com Windows? Dez apps por placa de vídeo e formato de plug-in, com preço e licença dos registros dos apps.',
+  intro: 'Dez apps cobrem as principais formas de criar música, separar stems ou reparar áudio com IA local em um PC com Windows: {app:ultimate-vocal-remover}, {app:vocal2midi}, {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:yovoice}, {app:audioghost-ai}, {app:neural-amp-modeler}, {app:izotope-rx} e {app:openutau}. Esta lista é para Windows, então ordena por placa de vídeo, instalador e formato de plug-in; a [lista para todos os dispositivos](/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os {N} apps de Windows marcados como music-audio ou stem-separation-cleanup.',
   audience: 'Usuários de Windows que querem criar música, separar stems ou reparar gravações com modelos que rodam no próprio PC',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de música com IA local para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de música e áudio com IA local escolhidos para Windows por placa de vídeo, instalador e formato de plug-in, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Dez apps de música e áudio com IA local escolhidos para Windows por placa de vídeo, instalador e formato de plug-in, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Estes apps fazem o trabalho no seu próprio PC em vez de em um serviço web. Uma placa de vídeo (GPU) torna alguns deles práticos, um plug-in roda dentro do seu software de música e a separação de stems divide uma música pronta em partes como voz e bateria. Alguns apps também oferecem opções on-line, então confira a coluna «Execução».',
     items: [
       'Separar stems: {app:ultimate-vocal-remover}, com um instalador de Windows para cada tipo de placa de vídeo.',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**O OpenUtau é um editor gratuito com licença MIT que cria vozes cantadas a partir das notas que você escreve.** [O site do desenvolvedor](https://www.openutau.com) oferece instaladores para Windows (x64 e arm64) e uma versão portátil e indica suporte ao DiffSinger, e o [README](https://github.com/stakira/OpenUtau) descreve um sucessor aberto do UTAU para Windows, macOS e Linux que aceita cantores de IA ENUNU.',
       skip: 'Pule se você quer música a partir de um texto: você adiciona os voicebanks por conta própria, então leia os termos de cada voicebank antes de publicar uma música.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'Do canto ao MIDI com letra',
+      bestFor: 'Transformar um take cantado em notas com letra',
+      why: '**O Vocal2Midi é uma ferramenta gratuita para computador que converte uma gravação de voz em MIDI ou em um projeto de síntese de canto, com a letra alinhada às notas.** O [README](https://github.com/Xiantaidu/Vocal2Midi) informa letras em chinês, japonês, inglês e cantonês, modelos locais e exportações como USTX, VSQX e SVP.',
+      skip: 'Evite se você quer um instalador de duplo clique: é preciso preparar o Python e colocar os modelos, e a ferramenta espera uma voz, não uma mixagem completa.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

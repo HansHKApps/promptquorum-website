@@ -182,6 +182,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Singing voice synthesis"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Turning a sung take into notes with lyrics"
     }
   ],
   "de": [
@@ -224,6 +228,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Gesangssynthese"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Eine gesungene Aufnahme als Noten mit Text"
     }
   ],
   "fr": [
@@ -266,6 +274,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Synthèse de voix chantée"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformer une prise chantée en notes avec paroles"
     }
   ],
   "ja": [
@@ -308,6 +320,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "歌ったテイクを歌詞付きのノートにする"
     }
   ],
   "zh": [
@@ -350,6 +366,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "把演唱录音变成带词音符"
     }
   ],
   "es": [
@@ -392,6 +412,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntesis de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Convertir una toma cantada en notas con letra"
     }
   ],
   "pt": [
@@ -434,6 +458,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntese de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformar um take cantado em notas com letra"
     }
   ],
   "ar": [
@@ -476,6 +504,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "تركيب الغناء"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "تحويل أداء غنائي إلى نغمات مع الكلمات"
     }
   ],
   "ko": [
@@ -518,6 +550,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "가창 합성"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "부른 테이크를 가사가 있는 음표로 바꾸기"
     }
   ]
 }
@@ -534,11 +570,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup`,
+    title: `Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup`,
     seoTitle: `Best Local AI Music and Audio Apps for Songs and Stems`,
-    intro: `Ten apps cover most ways to make music, split stems or clean up audio with local AI on your own device: ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('murmur', 'en')}, ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('separatevocals', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('izotope-rx', 'en')}, ${reviewLink('nextgenup', 'en')} and ${reviewLink('openutau', 'en')}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged music-audio or stem-separation-cleanup.`,
-    metaDescription: `Ten local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
-    twitterDescription: `Which local AI app should you pick for music, stems or audio cleanup? Ten apps that run on your own device, by job and platform, with price and licence from the app records.`,
+    intro: `Eleven apps cover most ways to make music, split stems or clean up audio with local AI on your own device: ${reviewLink('remiqora', 'en')}, ${reviewLink('vocal2midi', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('waveprompt', 'en')}, ${reviewLink('murmur', 'en')}, ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('separatevocals', 'en')}, ${reviewLink('audioghost-ai', 'en')}, ${reviewLink('izotope-rx', 'en')}, ${reviewLink('nextgenup', 'en')} and ${reviewLink('openutau', 'en')}. This list tells you which one to pick for songs, for stems or for repair work. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged music-audio or stem-separation-cleanup.`,
+    metaDescription: `Eleven local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
+    twitterDescription: `Which local AI app should you pick for music, stems or audio cleanup? Eleven apps that run on your own device, by job and platform, with price and licence from the app records.`,
     audience: `Musicians, podcasters and video makers who want to generate music, separate stems or clean up recordings on their own computer or phone`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -582,7 +618,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: Paid Audio Repair for Noise, Reverb and Dialogue`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: Free Android App With Vocal Splitter and Audio Cleaning`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Free Editor for Sung Voices`, anchor: 'pick-openutau' },
-      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`, anchor: 'pick-vocal2midi' },
+      { label: `Comparison of the 11 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Music and Audio Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -597,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ten local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Eleven local AI music and audio apps are picked by job, from generating music to splitting stems and cleaning up recordings, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `These apps do their work on your own computer or phone instead of on a web service. Stem separation splits a finished song into parts such as vocals and drums. Some apps also offer online options, so check the Runs column.` },
         ],
         items: [
@@ -717,9 +754,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want finished music from a text prompt or a full mixing program: the README says it offers minimal mixing and is not a DAW replacement. Voicebanks come with their own terms, so read them before you publish a song.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`,
+        content: [
+          `**Vocal2Midi is a free desktop tool that turns a vocal recording into MIDI or a singing synthesis project with the lyrics aligned to the notes.** Its [README](https://github.com/Xiantaidu/Vocal2Midi) lists Chinese, Japanese, English and Cantonese lyrics, local models and exports including USTX, VSQX and SVP.`,
+          `${factsLine('vocal2midi', 'en', LABELS.en)}`,
+          `Skip it if you want a double-click installer: you set up Python and place the models yourself, and it expects a vocal recording, not a full mix.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 10 Picks`,
+        title: `Comparison of the 11 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -801,8 +847,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup`,
-      description: `Ten local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
+      headline: `Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup`,
+      description: `Eleven local AI apps that make music, split stems or clean up audio on your own device: Remiqora, Mirli, Murmur and more. Price, platforms and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -822,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps: 10 Picks for Songs, Stems and Cleanup`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Music and Audio Apps: 11 Picks for Songs, Stems and Cleanup`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -834,11 +880,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung`,
+    title: `Beste lokale KI-Musik- und Audio-Apps: 11 Empfehlungen für Songs, Stems und Bereinigung`,
     seoTitle: `Beste lokale KI-Musik- und Audio-Apps für Songs und Stems`,
-    intro: `Zehn Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('murmur', 'de')}, ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('separatevocals', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('izotope-rx', 'de')}, ${reviewLink('nextgenup', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
-    metaDescription: `Zehn lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
-    twitterDescription: `Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Zehn Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Elf Apps decken die meisten Wege ab, mit lokaler KI auf dem eigenen Gerät Musik zu erzeugen, Stems zu trennen oder Audio zu bereinigen: ${reviewLink('remiqora', 'de')}, ${reviewLink('vocal2midi', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('waveprompt', 'de')}, ${reviewLink('murmur', 'de')}, ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('separatevocals', 'de')}, ${reviewLink('audioghost-ai', 'de')}, ${reviewLink('izotope-rx', 'de')}, ${reviewLink('nextgenup', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste sagt Ihnen, welche Sie für Songs, für Stems oder für Reparaturarbeiten wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag music-audio oder stem-separation-cleanup auf.`,
+    metaDescription: `Elf lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
+    twitterDescription: `Welche lokale KI-App passt für Musik, Stems oder Audio-Bereinigung? Elf Apps, die auf Ihrem eigenen Gerät laufen, nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Musiker, Podcaster und Videoproduzenten, die auf dem eigenen Computer oder Smartphone Musik erzeugen, Stems trennen oder Aufnahmen bereinigen möchten`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -882,7 +928,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: Kostenpflichtige Audio-Reparatur für Rauschen, Hall und Dialog`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: Kostenlose Android-App mit Vocal-Splitter und Audio-Bereinigung`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Kostenloser Editor für Singstimmen`, anchor: 'pick-openutau' },
-      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`, anchor: 'pick-vocal2midi' },
+      { label: `Vergleich der 11 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Musik- und Audio-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -897,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Zehn lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Elf lokale KI-Apps für Musik und Audio, nach Aufgabe ausgewählt, vom Erzeugen von Musik über die Stem-Trennung bis zur Bereinigung von Aufnahmen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diese Apps erledigen ihre Arbeit auf Ihrem eigenen Computer oder Smartphone statt bei einem Webdienst. Stem-Trennung zerlegt einen fertigen Song in Teile wie Gesang und Schlagzeug. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -1017,9 +1064,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie fertige Musik aus einem Text-Prompt oder ein vollständiges Mischprogramm wollen: Laut README bietet es nur minimales Mischen und ersetzt keine DAW. Voicebanks haben eigene Bedingungen; lesen Sie diese, bevor Sie einen Song veröffentlichen.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`,
+        content: [
+          `**Vocal2Midi ist ein kostenloses Desktop-Werkzeug, das eine Gesangsaufnahme in MIDI oder ein Gesangssynthese-Projekt mit zugeordnetem Text umwandelt.** Die [README](https://github.com/Xiantaidu/Vocal2Midi) nennt Liedtexte auf Chinesisch, Japanisch, Englisch und Kantonesisch, lokale Modelle und Exporte wie USTX, VSQX und SVP.`,
+          `${factsLine('vocal2midi', 'de', LABELS.de)}`,
+          `Weniger passend, wenn Sie einen Installer per Doppelklick wollen: Python und Modelle richten Sie selbst ein, und erwartet wird eine Gesangsaufnahme, keine ganze Mischung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 10 Empfehlungen`,
+        title: `Vergleich der 11 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1101,8 +1157,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung`,
-      description: `Zehn lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
+      headline: `Beste lokale KI-Musik- und Audio-Apps: 11 Empfehlungen für Songs, Stems und Bereinigung`,
+      description: `Elf lokale KI-Apps, die auf Ihrem Gerät Musik erzeugen, Stems trennen oder Audio bereinigen: Remiqora, Mirli, Murmur u. a. Preis, Plattformen, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1122,7 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps: 10 Empfehlungen für Songs, Stems und Bereinigung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Musik- und Audio-Apps: 11 Empfehlungen für Songs, Stems und Bereinigung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1134,11 +1190,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage`,
+    title: `Meilleures applications de musique et d’audio en IA locale : 11 choix pour chansons, stems et nettoyage`,
     seoTitle: `Meilleures applications de musique et d’audio en IA locale`,
-    intro: `Dix applications couvrent la plupart des façons de créer de la musique, de séparer des stems ou de nettoyer de l’audio avec une IA locale sur votre propre appareil : ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('murmur', 'fr')}, ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('separatevocals', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('izotope-rx', 'fr')}, ${reviewLink('nextgenup', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vous dit laquelle choisir pour des chansons, des stems ou des travaux de réparation. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche du répertoire de chaque application, et le tableau final présente les ${N} applications portant le tag music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Dix applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
-    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou le nettoyage audio ? Dix applications qui tournent sur votre appareil, par tâche et plateforme, avec prix et licence tirés des fiches.`,
+    intro: `Onze applications couvrent la plupart des façons de créer de la musique, de séparer des stems ou de nettoyer de l’audio avec une IA locale sur votre propre appareil : ${reviewLink('remiqora', 'fr')}, ${reviewLink('vocal2midi', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('waveprompt', 'fr')}, ${reviewLink('murmur', 'fr')}, ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('separatevocals', 'fr')}, ${reviewLink('audioghost-ai', 'fr')}, ${reviewLink('izotope-rx', 'fr')}, ${reviewLink('nextgenup', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste vous dit laquelle choisir pour des chansons, des stems ou des travaux de réparation. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche du répertoire de chaque application, et le tableau final présente les ${N} applications portant le tag music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Onze applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
+    twitterDescription: `Quelle application d’IA locale choisir pour la musique, les stems ou le nettoyage audio ? Onze applications qui tournent sur votre appareil, par tâche et plateforme, avec prix et licence tirés des fiches.`,
     audience: `Musiciens, podcasteurs et créateurs de vidéos qui veulent générer de la musique, séparer des stems ou nettoyer des enregistrements sur leur ordinateur ou leur téléphone`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1182,7 +1238,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: Réparation audio payante pour le bruit, la réverbération et les dialogues`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: Application Android gratuite avec séparateur de voix et nettoyage audio`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Éditeur gratuit pour voix chantées`, anchor: 'pick-openutau' },
-      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`, anchor: 'pick-vocal2midi' },
+      { label: `Comparaison des 11 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de musique et d’audio du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1197,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Dix applications d’IA locale pour la musique et l’audio, choisies par tâche, de la génération de musique à la séparation des stems et au nettoyage d’enregistrements, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Onze applications d’IA locale pour la musique et l’audio, choisies par tâche, de la génération de musique à la séparation des stems et au nettoyage d’enregistrements, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Ces applications font leur travail sur votre propre ordinateur ou téléphone plutôt que sur un service web. La séparation des stems découpe un morceau terminé en parties comme le chant et la batterie. Certaines applications proposent aussi des options en ligne ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1317,9 +1374,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez de la musique terminée à partir d’une consigne texte ou un programme de mixage complet : d’après le README, il n’offre qu’un mixage minimal et ne remplace pas une station de travail audio numérique. Les banques de voix ont leurs propres conditions ; lisez-les avant de publier un morceau.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`,
+        content: [
+          `**Vocal2Midi est un outil de bureau gratuit qui convertit un enregistrement vocal en MIDI ou en projet de synthèse vocale, paroles calées sur les notes.** Son [README](https://github.com/Xiantaidu/Vocal2Midi) annonce des paroles en chinois, japonais, anglais et cantonais, des modèles locaux et des exports comme USTX, VSQX et SVP.`,
+          `${factsLine('vocal2midi', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez un installateur en double-clic : vous configurez Python et placez les modèles vous-même, et l’outil attend une voix, pas un mixage complet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 10 choix`,
+        title: `Comparaison des 11 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1401,8 +1467,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage`,
-      description: `Dix applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
+      headline: `Meilleures applications de musique et d’audio en IA locale : 11 choix pour chansons, stems et nettoyage`,
+      description: `Onze applications d’IA locale pour créer de la musique, séparer les stems ou nettoyer l’audio sur votre appareil : Remiqora, Mirli, Murmur. Prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1422,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale : 10 choix pour chansons, stems et nettoyage`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de musique et d’audio en IA locale : 11 choix pour chansons, stems et nettoyage`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1434,11 +1500,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修`,
-    seoTitle: `ローカルAI音楽・音声アプリおすすめ10選｜作曲・ステム分離`,
-    intro: `音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の10のアプリでカバーできます。${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('murmur', 'ja')}、${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('separatevocals', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('nextgenup', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた${N}個のアプリをすべて載せています。`,
-    metaDescription: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える10のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
-    twitterDescription: `音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く10のアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `ローカルAIで使える音楽・オーディオアプリおすすめ11選｜作曲・ステム分離・音声補修`,
+    seoTitle: `ローカルAI音楽・音声アプリおすすめ11選｜作曲・ステム分離`,
+    intro: `音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の11のアプリでカバーできます。${reviewLink('remiqora', 'ja')}、${reviewLink('vocal2midi', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('waveprompt', 'ja')}、${reviewLink('murmur', 'ja')}、${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('separatevocals', 'ja')}、${reviewLink('audioghost-ai', 'ja')}、${reviewLink('izotope-rx', 'ja')}、${reviewLink('nextgenup', 'ja')}、${reviewLink('openutau', 'ja')}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた${N}個のアプリをすべて載せています。`,
+    metaDescription: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える11のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
+    twitterDescription: `音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く11のアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `自分のパソコンやスマートフォンで、音楽の生成、ステム分離、録音のノイズ除去をしたい音楽制作者、ポッドキャスター、動画制作者`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1482,7 +1548,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: ノイズ・残響・会話の補修向け有料ツール`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: ボーカル分離と音声クリーニング付きの無料Androidアプリ`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: 歌声合成向けの無料エディタ`, anchor: 'pick-openutau' },
-      { label: `10の候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`, anchor: 'pick-vocal2midi' },
+      { label: `11の候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の音楽・オーディオアプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1497,7 +1564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `音楽の生成からステム分離、録音の補修まで、用途別に選んだ10のローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `音楽の生成からステム分離、録音の補修まで、用途別に選んだ11のローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `これらのアプリは、ウェブサービスではなく自分のパソコンやスマートフォンの上で処理を行います。ステム分離は、完成した曲をボーカルやドラムなどのパートに分けることです。オンラインの機能を任意で使えるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1617,9 +1684,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `テキストの指示から完成した音楽を作りたい場合や、本格的なミキシングソフトが欲しい場合は見送ってください。READMEは、ミキシング機能は最小限でDAWの代わりにはならないとしています。音源（ボイスバンク）にはそれぞれ利用条件があるため、曲を公開する前に読んでください。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`,
+        content: [
+          `**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。`,
+          `${factsLine('vocal2midi', 'ja', LABELS.ja)}`,
+          `ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `10の候補の比較`,
+        title: `11の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1701,8 +1777,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修`,
-      description: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える10のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
+      headline: `ローカルAIで使える音楽・オーディオアプリおすすめ11選｜作曲・ステム分離・音声補修`,
+      description: `音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える11のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1722,7 +1798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIで使える音楽・オーディオアプリおすすめ11選｜作曲・ステム分離・音声補修`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -1734,11 +1810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐`,
-    seoTitle: `最佳本地AI音乐与音频应用：作曲、分轨、修复10款推荐`,
-    intro: `下面10款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('murmur', 'zh')}、${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('separatevocals', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('izotope-rx', 'zh')}、${reviewLink('nextgenup', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 ${N} 款应用。`,
-    metaDescription: `本文介绍10款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
-    twitterDescription: `音乐、分轨或音频清理该选哪款本地AI应用？10款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。`,
+    title: `最佳本地AI音乐与音频应用：11款适合作曲、分轨和音频修复的应用推荐`,
+    seoTitle: `最佳本地AI音乐与音频应用：作曲、分轨、修复11款推荐`,
+    intro: `下面11款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：${reviewLink('remiqora', 'zh')}、${reviewLink('vocal2midi', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('waveprompt', 'zh')}、${reviewLink('murmur', 'zh')}、${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('separatevocals', 'zh')}、${reviewLink('audioghost-ai', 'zh')}、${reviewLink('izotope-rx', 'zh')}、${reviewLink('nextgenup', 'zh')} 和 ${reviewLink('openutau', 'zh')}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 ${N} 款应用。`,
+    metaDescription: `本文介绍11款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
+    twitterDescription: `音乐、分轨或音频清理该选哪款本地AI应用？11款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。`,
     audience: `想在自己的电脑或手机上生成音乐、分离分轨或清理录音的音乐人、播客作者和视频创作者`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1782,7 +1858,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: 付费的噪声、混响和对白修复软件`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: 免费的 Android 应用，带人声分离和音频清理`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: 免费的歌声合成编辑器`, anchor: 'pick-openutau' },
-      { label: `10款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`, anchor: 'pick-vocal2midi' },
+      { label: `11款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款音乐与音频应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1797,7 +1874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `10款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `11款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `这些应用在你自己的电脑或手机上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分。有些应用还提供可选的在线功能，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1917,9 +1994,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想用文字提示直接得到成品音乐，或需要完整的混音软件，请跳过：按 README 所说，它只提供最基本的混音，不能替代 DAW。音源库（voicebank）有各自的使用条款，发布歌曲前请先阅读。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`,
+        content: [
+          `**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。`,
+          `${factsLine('vocal2midi', 'zh', LABELS.zh)}`,
+          `如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `10款推荐应用对比`,
+        title: `11款推荐应用对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -2001,8 +2087,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐`,
-      description: `本文介绍10款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
+      headline: `最佳本地AI音乐与音频应用：11款适合作曲、分轨和音频修复的应用推荐`,
+      description: `本文介绍11款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -2022,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地AI音乐与音频应用：11款适合作曲、分轨和音频修复的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2034,11 +2120,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza`,
+    title: `Mejores apps de música y audio con IA local: 11 opciones para canciones, stems y limpieza`,
     seoTitle: `Mejores apps de IA local para música, audio y stems`,
-    intro: `Diez apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('murmur', 'es')}, ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('separatevocals', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('izotope-rx', 'es')}, ${reviewLink('nextgenup', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta music-audio o stem-separation-cleanup.`,
-    metaDescription: `Diez apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
-    twitterDescription: `¿Qué app de IA local elegir para música, stems o limpieza de audio? Diez apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.`,
+    intro: `Once apps cubren la mayoría de las formas de crear música, separar stems o limpiar audio con IA local en tu propio equipo: ${reviewLink('remiqora', 'es')}, ${reviewLink('vocal2midi', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('waveprompt', 'es')}, ${reviewLink('murmur', 'es')}, ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('separatevocals', 'es')}, ${reviewLink('audioghost-ai', 'es')}, ${reviewLink('izotope-rx', 'es')}, ${reviewLink('nextgenup', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista te dice cuál elegir para canciones, para stems o para trabajos de reparación. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta music-audio o stem-separation-cleanup.`,
+    metaDescription: `Once apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
+    twitterDescription: `¿Qué app de IA local elegir para música, stems o limpieza de audio? Once apps que funcionan en tu propio equipo, por tarea y plataforma, con precio y licencia de los registros.`,
     audience: `Músicos, podcasters y creadores de video que quieren generar música, separar stems o limpiar grabaciones en su propio equipo o teléfono`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2082,7 +2168,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: Reparación de audio de pago para ruido, reverberación y diálogos`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: App gratuita para Android con separador de voz y limpieza de audio`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Editor gratuito para voces cantadas`, anchor: 'pick-openutau' },
-      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparación de las 11 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de música y audio del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2097,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Diez apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Once apps de IA local para música y audio, elegidas por tarea, desde generar música hasta separar stems y limpiar grabaciones, con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `Estas apps hacen su trabajo en tu propio equipo o teléfono en lugar de en un servicio web. La separación de stems divide una canción terminada en partes como la voz y la batería. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2217,9 +2304,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres música terminada a partir de un texto o un programa de mezcla completo: según el README, ofrece solo una mezcla mínima y no sustituye a una DAW. Los bancos de voces tienen sus propios términos; léelos antes de publicar una canción.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`,
+        content: [
+          `**Vocal2Midi es una herramienta de escritorio gratuita que convierte una grabación de voz en MIDI o en un proyecto de síntesis de canto, con la letra alineada a las notas.** Su [README](https://github.com/Xiantaidu/Vocal2Midi) indica letras en chino, japonés, inglés y cantonés, modelos locales y exportaciones como USTX, VSQX y SVP.`,
+          `${factsLine('vocal2midi', 'es', LABELS.es)}`,
+          `No es para ti si buscas un instalador de doble clic: tienes que preparar Python y colocar los modelos, y espera una grabación de voz, no una mezcla completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 10 opciones`,
+        title: `Comparación de las 11 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2301,8 +2397,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza`,
-      description: `Diez apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
+      headline: `Mejores apps de música y audio con IA local: 11 opciones para canciones, stems y limpieza`,
+      description: `Once apps de IA local que crean música, separan stems o limpian audio en tu propio equipo: Remiqora, Mirli, Murmur y más. Precio, plataformas y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2322,7 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local: 10 opciones para canciones, stems y limpieza`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de música y audio con IA local: 11 opciones para canciones, stems y limpieza`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2334,11 +2430,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de música e áudio com IA local: 10 opções para músicas, stems e limpeza`,
+    title: `Melhores apps de música e áudio com IA local: 11 opções para músicas, stems e limpeza`,
     seoTitle: `Melhores apps de IA local para música, áudio e stems`,
-    intro: `Dez apps cobrem a maioria das formas de criar música, separar stems ou limpar áudio com IA local no seu próprio dispositivo: ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('murmur', 'pt')}, ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('separatevocals', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('izotope-rx', 'pt')}, ${reviewLink('nextgenup', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista diz qual você deve escolher para músicas, para stems ou para trabalhos de reparo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps com a etiqueta music-audio ou stem-separation-cleanup.`,
-    metaDescription: `Dez apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
-    twitterDescription: `Qual app de IA local escolher para música, stems ou limpeza de áudio? Dez apps que rodam no seu próprio dispositivo, por tarefa e plataforma, com preço e licença dos registros.`,
+    intro: `Onze apps cobrem a maioria das formas de criar música, separar stems ou limpar áudio com IA local no seu próprio dispositivo: ${reviewLink('remiqora', 'pt')}, ${reviewLink('vocal2midi', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('waveprompt', 'pt')}, ${reviewLink('murmur', 'pt')}, ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('separatevocals', 'pt')}, ${reviewLink('audioghost-ai', 'pt')}, ${reviewLink('izotope-rx', 'pt')}, ${reviewLink('nextgenup', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista diz qual você deve escolher para músicas, para stems ou para trabalhos de reparo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps com a etiqueta music-audio ou stem-separation-cleanup.`,
+    metaDescription: `Onze apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
+    twitterDescription: `Qual app de IA local escolher para música, stems ou limpeza de áudio? Onze apps que rodam no seu próprio dispositivo, por tarefa e plataforma, com preço e licença dos registros.`,
     audience: `Músicos, podcasters e criadores de vídeo que querem gerar música, separar stems ou limpar gravações no próprio computador ou celular`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2382,7 +2478,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: Reparo de áudio pago para ruído, reverberação e diálogos`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: App gratuito para Android com separador de voz e limpeza de áudio`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: Editor gratuito para vozes cantadas`, anchor: 'pick-openutau' },
-      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparação das 11 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de música e áudio do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2397,7 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Dez apps de IA local para música e áudio, escolhidos por tarefa, de gerar música a separar stems e limpar gravações, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Onze apps de IA local para música e áudio, escolhidos por tarefa, de gerar música a separar stems e limpar gravações, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Esses apps fazem o trabalho no seu próprio computador ou celular, em vez de em um serviço web. A separação de stems divide uma música pronta em partes como voz e bateria. Alguns apps também oferecem opções online, então confira a coluna «Execução».` },
         ],
         items: [
@@ -2517,9 +2614,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se você quer música pronta a partir de um texto ou um programa de mixagem completo: segundo o README, ele oferece só mixagem mínima e não substitui uma DAW. Os bancos de voz têm termos próprios; leia-os antes de publicar uma música.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`,
+        content: [
+          `**O Vocal2Midi é uma ferramenta gratuita para computador que converte uma gravação de voz em MIDI ou em um projeto de síntese de canto, com a letra alinhada às notas.** O [README](https://github.com/Xiantaidu/Vocal2Midi) informa letras em chinês, japonês, inglês e cantonês, modelos locais e exportações como USTX, VSQX e SVP.`,
+          `${factsLine('vocal2midi', 'pt', LABELS.pt)}`,
+          `Evite se você quer um instalador de duplo clique: é preciso preparar o Python e colocar os modelos, e a ferramenta espera uma voz, não uma mixagem completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 10 opções`,
+        title: `Comparação das 11 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2601,8 +2707,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de música e áudio com IA local: 10 opções para músicas, stems e limpeza`,
-      description: `Dez apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
+      headline: `Melhores apps de música e áudio com IA local: 11 opções para músicas, stems e limpeza`,
+      description: `Onze apps de IA local que criam música, separam stems ou limpam áudio no seu computador: Remiqora, Mirli, Murmur e mais. Preço, plataformas e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2622,7 +2728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local: 10 opções para músicas, stems e limpeza`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de música e áudio com IA local: 11 opções para músicas, stems e limpeza`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2634,11 +2740,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 10 خيارات للأغاني والمسارات وتنظيف الصوت`,
-    seoTitle: `أفضل 10 تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي`,
-    intro: `تغطي عشرة تطبيقات معظم طرق إنتاج الموسيقى أو فصل المسارات أو تنظيف الصوت بالذكاء الاصطناعي المحلي على جهازك: ${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('murmur', 'ar')} و${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('separatevocals', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('nextgenup', 'ar')} و${reviewLink('openutau', 'ar')}. تخبرك هذه القائمة أيّها تختار للأغاني أو لفصل المسارات أو لأعمال الإصلاح. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
-    metaDescription: `عشرة تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
-    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار للموسيقى أو فصل المسارات أو تنظيف الصوت؟ عشرة تطبيقات تعمل على جهازك حسب المهمة والمنصة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 11 خيارًا للأغاني والمسارات وتنظيف الصوت`,
+    seoTitle: `أفضل 11 تطبيقًا موسيقى وصوت بالذكاء الاصطناعي المحلي`,
+    intro: `تغطي أحد عشر تطبيقًا معظم طرق إنتاج الموسيقى أو فصل المسارات أو تنظيف الصوت بالذكاء الاصطناعي المحلي على جهازك: ${reviewLink('remiqora', 'ar')} و${reviewLink('vocal2midi', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('waveprompt', 'ar')} و${reviewLink('murmur', 'ar')} و${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('separatevocals', 'ar')} و${reviewLink('audioghost-ai', 'ar')} و${reviewLink('izotope-rx', 'ar')} و${reviewLink('nextgenup', 'ar')} و${reviewLink('openutau', 'ar')}. تخبرك هذه القائمة أيّها تختار للأغاني أو لفصل المسارات أو لأعمال الإصلاح. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة music-audio أو stem-separation-cleanup.`,
+    metaDescription: `أحد عشر تطبيقًا ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
+    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي تختار للموسيقى أو فصل المسارات أو تنظيف الصوت؟ أحد عشر تطبيقًا تعمل على جهازك حسب المهمة والمنصة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `الموسيقيون ومقدمو البودكاست وصنّاع الفيديو الذين يريدون إنتاج الموسيقى أو فصل المسارات أو تنظيف التسجيلات على حاسوبهم أو هاتفهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2682,6 +2788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: إصلاح صوتي مدفوع للضجيج والصدى والحوار`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: تطبيق Android مجاني مع فاصل للصوت البشري وتنظيف الصوت`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: محرر مجاني للأصوات المغنّاة`, anchor: 'pick-openutau' },
+      { label: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`, anchor: 'pick-vocal2midi' },
       { label: `مقارنة الخيارات العشرة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الموسيقى والصوت الـ ${N} في الدليل`, anchor: 'all-apps' },
@@ -2697,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `عشرة تطبيقات ذكاء اصطناعي محلي للموسيقى والصوت، اخترناها حسب المهمة، من إنتاج الموسيقى إلى فصل المسارات وتنظيف التسجيلات، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `أحد عشر تطبيقًا ذكاء اصطناعي محلي للموسيقى والصوت، اخترناها حسب المهمة، من إنتاج الموسيقى إلى فصل المسارات وتنظيف التسجيلات، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `تنجز هذه التطبيقات عملها على حاسوبك أو هاتفك بدل خدمة على الويب. يقسّم فصل المسارات أغنية جاهزة إلى أجزاء مثل الغناء والطبول. تقدّم بعض التطبيقات أيضًا خيارات عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -2817,6 +2924,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت موسيقى جاهزة من وصف نصي أو برنامج مزج متكاملًا: بحسب README يوفر مزجًا بالحد الأدنى ولا يحل محل محطة عمل صوتية رقمية. ولبنوك الأصوات شروطها الخاصة، فاقرأها قبل نشر أغنية.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`,
+        content: [
+          `**‏Vocal2Midi أداة مكتبية مجانية تحوّل تسجيلًا صوتيًا إلى MIDI أو مشروع غناء اصطناعي مع مطابقة الكلمات للنغمات.** يذكر ملف [README](https://github.com/Xiantaidu/Vocal2Midi) كلمات بالصينية واليابانية والإنجليزية والكانتونية ونماذج محلية وتصديرًا إلى USTX وVSQX وSVP.`,
+          `${factsLine('vocal2midi', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن أردت مثبّتًا بنقرة مزدوجة: عليك إعداد Python ووضع النماذج بنفسك، وهي تتوقع صوتًا غنائيًا لا مزيجًا كاملًا.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
         title: `مقارنة الخيارات العشرة`,
@@ -2901,8 +3017,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 10 خيارات للأغاني والمسارات وتنظيف الصوت`,
-      description: `عشرة تطبيقات ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
+      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 11 خيارًا للأغاني والمسارات وتنظيف الصوت`,
+      description: `أحد عشر تطبيقًا ذكاء اصطناعي محلي تُنتج الموسيقى أو تفصل المسارات أو تنظّف الصوت على جهازك: Remiqora وMirli وMurmur. قارن السعر والمنصات والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2922,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 10 خيارات للأغاني والمسارات وتنظيف الصوت`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 11 خيارًا للأغاني والمسارات وتنظيف الصوت`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },
@@ -2934,11 +3050,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선`,
-    seoTitle: `로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 10선`,
-    intro: `내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 10개로 해결됩니다. ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('murmur', 'ko')}, ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('separatevocals', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('nextgenup', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 ${N}개 앱이 모두 있습니다.`,
-    metaDescription: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 10개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
-    twitterDescription: `음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 10개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 11선`,
+    seoTitle: `로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 11선`,
+    intro: `내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 11개로 해결됩니다. ${reviewLink('remiqora', 'ko')}, ${reviewLink('vocal2midi', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('waveprompt', 'ko')}, ${reviewLink('murmur', 'ko')}, ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('separatevocals', 'ko')}, ${reviewLink('audioghost-ai', 'ko')}, ${reviewLink('izotope-rx', 'ko')}, ${reviewLink('nextgenup', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 ${N}개 앱이 모두 있습니다.`,
+    metaDescription: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 11개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
+    twitterDescription: `음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 11개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `자신의 컴퓨터나 스마트폰에서 음악을 만들거나 스템을 분리하거나 녹음을 정리하려는 음악 제작자, 팟캐스터, 영상 제작자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2982,7 +3098,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('izotope-rx').name}: 노이즈, 잔향, 대사 보정용 유료 오디오 복원 도구`, anchor: 'pick-izotope-rx' },
       { label: `${toolOf('nextgenup').name}: 보컬 분리와 오디오 정리가 있는 무료 Android 앱`, anchor: 'pick-nextgenup' },
       { label: `${toolOf('openutau').name}: 노래하는 목소리를 만드는 무료 편집기`, anchor: 'pick-openutau' },
-      { label: `추천 10개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`, anchor: 'pick-vocal2midi' },
+      { label: `추천 11개 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 음악·오디오 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2997,7 +3114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 10개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.` },
+          { type: 'one-sentence', text: `음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 11개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.` },
           { type: 'plain-terms', text: `이 앱들은 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬과 드럼 같은 부분으로 나누는 일입니다. 온라인 기능을 선택적으로 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.` },
         ],
         items: [
@@ -3117,9 +3234,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `텍스트 지시만으로 완성된 음악을 원하거나 본격적인 믹싱 프로그램이 필요하다면 건너뛰십시오. README는 믹싱 기능이 최소한이며 DAW를 대체하지 않는다고 밝힙니다. 보이스뱅크에는 각자의 이용 조건이 있으므로 곡을 공개하기 전에 읽으십시오.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`,
+        content: [
+          `**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.`,
+          `${factsLine('vocal2midi', 'ko', LABELS.ko)}`,
+          `더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 10개 비교`,
+        title: `추천 11개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3201,8 +3327,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선`,
-      description: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 10개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
+      headline: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 11선`,
+      description: `내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 11개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3222,7 +3348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 11선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps' },
       ],
     },
   },

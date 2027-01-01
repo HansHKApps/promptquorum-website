@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地AI音乐与音频应用推荐：9款适合作曲、分轨和插件的选择',
-  seoTitle: 'Mac 本地AI音乐与音频应用：作曲、分轨9款推荐',
-  metaDescription: '本文介绍9款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。',
-  twitterDescription: '在 Mac 上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按芯片、macOS 版本和插件格式介绍，价格与许可证来自应用记录。',
-  intro: '下面9款应用涵盖了在 Mac 上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:remiqora}、{app:audiosmith}、{app:ultimate-vocal-remover}、{app:mirli}、{app:waveprompt}、{app:neuralnote}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Mac，所以按芯片、macOS 版本，以及应用是独立窗口还是音乐软件里的插件来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签、支持 Mac 的全部 {N} 款应用。',
+  title: 'Mac 本地AI音乐与音频应用推荐：10款适合作曲、分轨和插件的选择',
+  seoTitle: 'Mac 本地AI音乐与音频应用：作曲、分轨10款推荐',
+  metaDescription: '本文介绍10款可在 Mac 上生成音乐、分离分轨或修复音频的本地AI应用：Remiqora、AudioSmith 等，按芯片、macOS、插件格式、价格和许可证比较。',
+  twitterDescription: '在 Mac 上生成音乐、分轨或修复音频，该选哪款本地AI应用？10款应用按芯片、macOS 版本和插件格式介绍，价格与许可证来自应用记录。',
+  intro: '下面10款应用涵盖了在 Mac 上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:remiqora}、{app:vocal2midi}、{app:audiosmith}、{app:ultimate-vocal-remover}、{app:mirli}、{app:waveprompt}、{app:neuralnote}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Mac，所以按芯片、macOS 版本，以及应用是独立窗口还是音乐软件里的插件来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签、支持 Mac 的全部 {N} 款应用。',
   audience: '想用在自己 Mac 上运行的模型生成音乐、分离分轨或修复录音的 Mac 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Mac 本地AI音乐应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这9款适合 Mac 的本地AI音乐与音频应用按芯片、macOS 版本和用途挑选，价格、平台和许可证来自各应用的目录记录。',
+    one: '这10款适合 Mac 的本地AI音乐与音频应用按芯片、macOS 版本和用途挑选，价格、平台和许可证来自各应用的目录记录。',
     plain: '这些应用在你自己的 Mac 上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分，插件则在你的音乐软件里运行。有些应用还提供在线选项，所以请查看“运行方式”一列。',
     items: [
       'Apple silicon 上生成歌曲：{app:remiqora}，或 Mac 专用工作室 {app:audiosmith}。Intel Mac 上：{app:mirli}。 {app:waveprompt} 在 Apple silicon 上还能生成循环片段和人声乐句。',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau 是一款采用 MIT 许可证的免费编辑器，可根据你写的音符合成歌声。** [开发者网站](https://www.openutau.com)提供 macOS arm64 的 DMG，并列出 DiffSinger 支持；[README](https://github.com/stakira/OpenUtau) 描述它是可在 Windows、macOS 和 Linux 上运行的开源 UTAU 后继者，支持 ENUNU AI 歌手。',
       skip: '如果你用的是 Intel Mac，请跳过，因为网站只列出 macOS 的 arm64 版本；如果你想根据文字提示直接生成音乐，也请跳过：声库需要你自己添加，所以发布歌曲前请先阅读每个声库自己的条款。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '演唱转带歌词的 MIDI',
+      bestFor: '把演唱录音变成带词音符',
+      why: '**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。',
+      skip: '如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。',
+    },
   ],
   table: {
-    title: '9 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

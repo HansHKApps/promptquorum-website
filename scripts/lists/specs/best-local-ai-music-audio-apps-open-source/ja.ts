@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'オープンソースのローカルAI音楽・オーディオアプリおすすめ8選｜ライセンスと適用範囲で選ぶ',
-  seoTitle: 'オープンソースのローカルAI音楽アプリ8選｜ライセンスで選ぶ',
-  metaDescription: 'オープンソースのローカルAI音楽・オーディオアプリ8つを紹介します。Ultimate Vocal Remover、RemiqoraやMirliなどをライセンスと適用範囲、対応OS、価格で比較します。',
-  twitterDescription: '音楽、ステム分離、音声補修にはどのオープンソースのローカルAIアプリを選ぶか。ライセンスとその適用範囲で8つを紹介します。対応OSと価格はアプリ記録に基づきます。',
-  intro: 'ローカルAIで使えるオープンソースの音楽・オーディオアプリは、次の8つでほぼカバーできます。{app:ultimate-vocal-remover}、{app:remiqora}、{app:mirli}、{app:audiosmith}、{app:yovoice}、{app:neuralnote}、{app:neural-amp-modeler}、{app:openutau}です。オープンソースアプリのライセンスは、通常アプリのコードに適用され、アプリがダウンロードするモデルには適用されないため、このリストはライセンスと、そのライセンスが何をカバーするかで整理しています。より広い範囲は[全デバイス向けのリスト](/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupタグが付いた無料でオープンソースライセンスのアプリ{N}件をすべて掲載しています。',
+  title: 'オープンソースのローカルAI音楽・オーディオアプリおすすめ9選｜ライセンスと適用範囲で選ぶ',
+  seoTitle: 'オープンソースのローカルAI音楽アプリ9選｜ライセンスで選ぶ',
+  metaDescription: 'オープンソースのローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、RemiqoraやMirliなどをライセンスと適用範囲、対応OS、価格で比較します。',
+  twitterDescription: '音楽、ステム分離、音声補修にはどのオープンソースのローカルAIアプリを選ぶか。ライセンスとその適用範囲で9つを紹介します。対応OSと価格はアプリ記録に基づきます。',
+  intro: 'ローカルAIで使えるオープンソースの音楽・オーディオアプリは、次の9つでほぼカバーできます。{app:ultimate-vocal-remover}、{app:vocal2midi}、{app:remiqora}、{app:mirli}、{app:audiosmith}、{app:yovoice}、{app:neuralnote}、{app:neural-amp-modeler}、{app:openutau}です。オープンソースアプリのライセンスは、通常アプリのコードに適用され、アプリがダウンロードするモデルには適用されないため、このリストはライセンスと、そのライセンスが何をカバーするかで整理しています。より広い範囲は[全デバイス向けのリスト](/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupタグが付いた無料でオープンソースライセンスのアプリ{N}件をすべて掲載しています。',
   audience: 'ソースコードが公開された音楽・ステム・オーディオアプリを探し、どのライセンスが何をカバーするのか知りたい方',
   readTime: '7分で読める',
   primaryTerm: 'オープンソース ローカルAI音楽アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'オープンソースのローカルAI音楽・オーディオアプリ8つをライセンスで選び、ライセンスの適用範囲、対応OS、価格を開発者のリポジトリとアプリ記録から読み取りました。',
+    one: 'オープンソースのローカルAI音楽・オーディオアプリ9つをライセンスで選び、ライセンスの適用範囲、対応OS、価格を開発者のリポジトリとアプリ記録から読み取りました。',
     plain: 'ここでのオープンソースとは、アプリのコードがMIT、Apache-2.0、AGPL-3.0などのライセンスで公開されていることです。そのライセンスはコードに適用され、アプリがダウンロードするAIモデルや生成される音楽には別の条件がある場合があります。オンラインのオプションを備えたアプリもあるため、「動作環境」列を確認してください。',
     items: [
       'ステム分離：{app:ultimate-vocal-remover}。コードはMITライセンス、各モデルは別のライセンスです。',
@@ -104,9 +104,16 @@ export const copy: ListCopy = {
       why: '**OpenUtauは、書いた音符から歌声を作る無料のエディターです。** [リポジトリ](https://github.com/openutau/OpenUtau)はMITライセンスで、[開発者のサイト](https://www.openutau.com)はWindows（x64とarm64）のインストーラーとMac arm64のDMGを提供し、DiffSingerへの対応を挙げています。',
       skip: 'テキストのプロンプトから音楽を作りたい場合は見送ってください。ボイスバンクは自分で追加し、ボイスバンクごとに条件があるため、曲を公開する前にお読みください。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '歌声を歌詞付きMIDIに',
+      bestFor: '歌ったテイクを歌詞付きのノートにする',
+      why: '**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。',
+      skip: 'ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。',
   },
   how: {

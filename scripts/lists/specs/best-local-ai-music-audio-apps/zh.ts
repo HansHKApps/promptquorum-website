@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地AI音乐与音频应用：10款适合作曲、分轨和音频修复的应用推荐',
-  seoTitle: '最佳本地AI音乐与音频应用：作曲、分轨、修复10款推荐',
-  metaDescription: '本文介绍10款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。',
-  twitterDescription: '音乐、分轨或音频清理该选哪款本地AI应用？10款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。',
-  intro: '下面10款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:separatevocals}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup} 和 {app:openutau}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 {N} 款应用。',
+  title: '最佳本地AI音乐与音频应用：11款适合作曲、分轨和音频修复的应用推荐',
+  seoTitle: '最佳本地AI音乐与音频应用：作曲、分轨、修复11款推荐',
+  metaDescription: '本文介绍11款可在自己设备上生成音乐、分离分轨或清理音频的本地AI应用：Remiqora、Mirli、Murmur 等。按价格、平台和许可证逐项比较。',
+  twitterDescription: '音乐、分轨或音频清理该选哪款本地AI应用？11款在自己设备上运行的应用，按用途和平台介绍，价格与许可证来自应用记录。',
+  intro: '下面11款应用涵盖了在自己设备上用本地AI生成音乐、分离分轨或清理音频的大多数方式：{app:remiqora}、{app:vocal2midi}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:separatevocals}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup} 和 {app:openutau}。这份列表告诉你，做歌曲、分轨或修复音频时该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出了带有 music-audio 或 stem-separation-cleanup 标签的全部 {N} 款应用。',
   audience: '想在自己的电脑或手机上生成音乐、分离分轨或清理录音的音乐人、播客作者和视频创作者',
   readTime: '阅读约7分钟',
   primaryTerm: '本地AI音乐应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '10款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。',
+    one: '11款本地AI音乐与音频应用按用途挑选，从生成音乐到分离分轨、清理录音；价格、平台和许可证读取自各应用的目录记录。',
     plain: '这些应用在你自己的电脑或手机上完成处理，而不是交给网络服务。分轨分离是把一首成品歌曲拆成人声、鼓等部分。有些应用还提供可选的在线功能，请查看“运行方式”一列。',
     items: [
       '生成音乐：电脑上用 {app:remiqora} 或 {app:mirli}，iPhone 上用 {app:murmur}。 {app:waveprompt} 在 Mac 或 Windows 电脑上还能生成循环片段和人声乐句。',
@@ -123,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau 是一款采用 MIT 许可证的免费编辑器，可根据你写的音符合成歌声。** 它的 [README](https://github.com/stakira/OpenUtau) 介绍这是 UTAU 的开放继任者、面向 Windows、macOS 和 Linux 的歌声合成平台，带有音素化器、内置重采样器，并支持 ENUNU 的 AI 歌手；[开发者网站](https://openutau.com)还列出了对 DiffSinger 的支持。',
       skip: '如果你想用文字提示直接得到成品音乐，或需要完整的混音软件，请跳过：按 README 所说，它只提供最基本的混音，不能替代 DAW。音源库（voicebank）有各自的使用条款，发布歌曲前请先阅读。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '演唱转带歌词的 MIDI',
+      bestFor: '把演唱录音变成带词音符',
+      why: '**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。',
+      skip: '如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。',
+    },
   ],
   table: {
-    title: '10款推荐应用对比',
+    title: '11款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

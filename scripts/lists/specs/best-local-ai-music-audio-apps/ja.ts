@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIで使える音楽・オーディオアプリおすすめ10選｜作曲・ステム分離・音声補修',
-  seoTitle: 'ローカルAI音楽・音声アプリおすすめ10選｜作曲・ステム分離',
-  metaDescription: '音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える10のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: '音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く10のアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の10のアプリでカバーできます。{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:separatevocals}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup}、{app:openutau}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAIで使える音楽・オーディオアプリおすすめ11選｜作曲・ステム分離・音声補修',
+  seoTitle: 'ローカルAI音楽・音声アプリおすすめ11選｜作曲・ステム分離',
+  metaDescription: '音楽の生成、ステム分離、音声のノイズ除去を自分の端末で行える11のローカルAIアプリを紹介します。Remiqora、Mirli、Murmurなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: '音楽、ステム、音声補修にはどのローカルAIアプリを選ぶべきか。自分の端末で動く11のアプリを、用途とプラットフォーム別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '音楽の生成、ステム分離、音声の補修を自分の端末でローカルAIに任せる方法は、ほとんどが次の11のアプリでカバーできます。{app:remiqora}、{app:vocal2midi}、{app:mirli}、{app:waveprompt}、{app:murmur}、{app:ultimate-vocal-remover}、{app:separatevocals}、{app:audioghost-ai}、{app:izotope-rx}、{app:nextgenup}、{app:openutau}です。このリストは、曲づくり、ステム分離、補修作業のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いた{N}個のアプリをすべて載せています。',
   audience: '自分のパソコンやスマートフォンで、音楽の生成、ステム分離、録音のノイズ除去をしたい音楽制作者、ポッドキャスター、動画制作者',
   readTime: '7分で読める',
   primaryTerm: 'ローカルAI音楽アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '音楽の生成からステム分離、録音の補修まで、用途別に選んだ10のローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '音楽の生成からステム分離、録音の補修まで、用途別に選んだ11のローカルAIの音楽・オーディオアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'これらのアプリは、ウェブサービスではなく自分のパソコンやスマートフォンの上で処理を行います。ステム分離は、完成した曲をボーカルやドラムなどのパートに分けることです。オンラインの機能を任意で使えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '音楽を生成する：パソコンなら{app:remiqora}か{app:mirli}、iPhoneなら{app:murmur}。{app:waveprompt}はMacまたはWindowsパソコンでループと歌唱フレーズも作れます。',
@@ -123,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OpenUtauは、自分で書いた音符から歌声を合成する、MITライセンスの無料エディタです。** [README](https://github.com/stakira/OpenUtau)は、UTAU（ウタウ）の後継となるオープンな歌声合成プラットフォームとして、Windows、macOS、Linux向けに、音素化ツール、内蔵リサンプラー、ENUNUのAI歌唱のサポートを説明しており、[提供元のサイト](https://openutau.com)はDiffSingerのサポートも挙げています。',
       skip: 'テキストの指示から完成した音楽を作りたい場合や、本格的なミキシングソフトが欲しい場合は見送ってください。READMEは、ミキシング機能は最小限でDAWの代わりにはならないとしています。音源（ボイスバンク）にはそれぞれ利用条件があるため、曲を公開する前に読んでください。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '歌声を歌詞付きMIDIに',
+      bestFor: '歌ったテイクを歌詞付きのノートにする',
+      why: '**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。',
+      skip: 'ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。',
+    },
   ],
   table: {
-    title: '10の候補の比較',
+    title: '11の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

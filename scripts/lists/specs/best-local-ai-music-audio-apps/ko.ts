@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 10선',
-  seoTitle: '로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 10선',
-  metaDescription: '내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 10개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.',
-  twitterDescription: '음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 10개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 10개로 해결됩니다. {app:remiqora}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup}, {app:openutau}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 {N}개 앱이 모두 있습니다.',
+  title: '로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 11선',
+  seoTitle: '로컬 AI 음악·오디오 앱 추천: 작곡·스템 분리 11선',
+  metaDescription: '내 기기에서 음악을 만들고, 스템을 분리하고, 오디오를 정리하는 로컬 AI 앱 11개를 소개합니다. Remiqora, Mirli, Murmur 등을 가격·플랫폼·라이선스로 비교합니다.',
+  twitterDescription: '음악, 스템, 오디오 정리에는 어떤 로컬 AI 앱을 골라야 할까요? 내 기기에서 실행되는 앱 11개를 용도와 플랫폼별로 소개하며, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '내 기기에서 로컬 AI로 음악을 만들거나 스템을 분리하거나 오디오를 정리하는 방법은 대부분 다음 앱 11개로 해결됩니다. {app:remiqora}, {app:vocal2midi}, {app:mirli}, {app:waveprompt}, {app:murmur}, {app:ultimate-vocal-remover}, {app:separatevocals}, {app:audioghost-ai}, {app:izotope-rx}, {app:nextgenup}, {app:openutau}입니다. 이 목록은 곡 만들기, 스템 분리, 오디오 보정에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 {N}개 앱이 모두 있습니다.',
   audience: '자신의 컴퓨터나 스마트폰에서 음악을 만들거나 스템을 분리하거나 녹음을 정리하려는 음악 제작자, 팟캐스터, 영상 제작자',
   readTime: '7분 읽기',
   primaryTerm: '로컬 AI 음악 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 10개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
+    one: '음악 생성부터 스템 분리, 녹음 정리까지 용도별로 고른 로컬 AI 음악·오디오 앱 11개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
     plain: '이 앱들은 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬과 드럼 같은 부분으로 나누는 일입니다. 온라인 기능을 선택적으로 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
       '음악 생성: 컴퓨터에서는 {app:remiqora} 또는 {app:mirli}, iPhone에서는 {app:murmur}. {app:waveprompt}는 Mac 또는 Windows PC에서 루프와 보컬 구절을 더합니다.',
@@ -123,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau는 직접 쓴 음표로 노래하는 목소리를 합성하는 MIT 라이선스의 무료 편집기입니다.** [README](https://github.com/stakira/OpenUtau)는 UTAU의 후속인 오픈 가창 합성 플랫폼으로서 Windows, macOS, Linux용이며 음소 변환기, 내장 리샘플러, ENUNU AI 가수 지원이 있다고 설명하고, [제작사 사이트](https://openutau.com)는 DiffSinger 지원도 안내합니다.',
       skip: '텍스트 지시만으로 완성된 음악을 원하거나 본격적인 믹싱 프로그램이 필요하다면 건너뛰십시오. README는 믹싱 기능이 최소한이며 DAW를 대체하지 않는다고 밝힙니다. 보이스뱅크에는 각자의 이용 조건이 있으므로 곡을 공개하기 전에 읽으십시오.',
     },
+    {
+      slug: 'vocal2midi',
+      role: '노래를 가사 포함 MIDI로',
+      bestFor: '부른 테이크를 가사가 있는 음표로 바꾸기',
+      why: '**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.',
+      skip: '더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.',
+    },
   ],
   table: {
-    title: '추천 10개 비교',
+    title: '추천 11개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

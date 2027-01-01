@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 9선',
-  seoTitle: 'Mac용 로컬 AI 음악·오디오 앱 추천: 9선 비교',
-  metaDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 9개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 칩, macOS 버전, 플러그인 형식별 9개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.',
-  intro: 'Mac에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx}, {app:openutau}입니다. 이 목록은 Mac 전용이므로 칩, macOS 버전, 그리고 앱이 독립 창으로 쓰이는지 음악 소프트웨어 안의 플러그인으로 쓰이는지에 따라 정리했습니다. 다른 기기는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Mac 앱 {N}개가 모두 실려 있습니다.',
+  title: 'Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 10선',
+  seoTitle: 'Mac용 로컬 AI 음악·오디오 앱 추천: 10선 비교',
+  metaDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원을 하는 로컬 AI 앱 10개를 소개합니다. Remiqora, AudioSmith 등을 칩, macOS, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Mac에서 음악 생성, 스템 분리, 오디오 복원에 어떤 로컬 AI 앱을 고를까요? 칩, macOS 버전, 플러그인 형식별 10개 앱을 소개하며, 가격과 라이선스는 앱 기록 기준입니다.',
+  intro: 'Mac에서 로컬 AI로 음악을 만들고, 스템을 분리하고, 오디오를 복원하는 주요 방법은 다음 10개 앱으로 대부분 해결됩니다. {app:remiqora}, {app:vocal2midi}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx}, {app:openutau}입니다. 이 목록은 Mac 전용이므로 칩, macOS 버전, 그리고 앱이 독립 창으로 쓰이는지 음악 소프트웨어 안의 플러그인으로 쓰이는지에 따라 정리했습니다. 다른 기기는 [전체 기기용 목록](/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 Mac 앱 {N}개가 모두 실려 있습니다.',
   audience: '자신의 Mac에서 실행되는 모델로 음악을 만들고 스템을 분리하거나 녹음을 복원하려는 Mac 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Mac용 로컬 AI 음악 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 로컬 AI 음악·오디오 앱 9개를 칩, macOS 버전, 작업에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 로컬 AI 음악·오디오 앱 10개를 칩, macOS 버전, 작업에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '이 앱들은 웹 서비스가 아니라 사용자의 Mac에서 작업을 처리합니다. 스템 분리는 완성된 곡을 보컬, 드럼 같은 부분으로 나누는 것이고, 플러그인은 음악 소프트웨어 안에서 실행됩니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.',
     items: [
       'Apple silicon에서 곡 생성: {app:remiqora}, 또는 Mac 전용 스튜디오인 {app:audiosmith}. Intel Mac에서는 {app:mirli}. {app:waveprompt}는 Apple silicon에서 루프와 보컬 구절을 더합니다.',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau는 직접 쓴 음표로 노래하는 목소리를 만드는 MIT 라이선스의 무료 편집기입니다.** [개발자 사이트](https://www.openutau.com)는 macOS arm64용 DMG를 제공하고 DiffSinger 지원을 명시하며, [README](https://github.com/stakira/OpenUtau)는 Windows, macOS, Linux에서 동작하는 UTAU의 오픈 후속작으로 ENUNU AI 가수를 지원한다고 설명합니다.',
       skip: 'Intel Mac을 쓰신다면 건너뛰십시오. 사이트는 macOS용으로 arm64 버전만 안내합니다. 텍스트 프롬프트로 음악을 만들고 싶은 경우에도 맞지 않습니다. 보이스뱅크는 직접 추가해야 하므로, 곡을 공개하기 전에 각 보이스뱅크의 이용 조건을 읽으십시오.',
     },
+    {
+      slug: 'vocal2midi',
+      role: '노래를 가사 포함 MIDI로',
+      bestFor: '부른 테이크를 가사가 있는 음표로 바꾸기',
+      why: '**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.',
+      skip: '더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.',
+    },
   ],
   table: {
-    title: '추천 앱 9개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
