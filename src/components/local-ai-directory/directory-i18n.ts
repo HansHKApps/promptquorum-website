@@ -888,6 +888,17 @@ const DIR_UI = {
   altSources: {
     en: 'Sources', de: 'Quellen', fr: 'Sources', ja: '出典', zh: '来源', es: 'Fuentes', pt: 'Fontes', ar: 'المصادر', ko: '출처',
   },
+  altAutoNote: {
+    en: 'Apps with a closeness label were compared by hand. The others are included automatically from their directory category and features.',
+    de: 'Apps mit Nähe-Kennzeichnung wurden einzeln verglichen. Die übrigen werden automatisch anhand ihrer Kategorie und Funktionen im Verzeichnis aufgenommen.',
+    fr: 'Les applications portant une indication de proximité ont été comparées une à une. Les autres sont ajoutées automatiquement selon leur catégorie et leurs fonctions dans l’annuaire.',
+    ja: '近さのラベルが付いたアプリは個別に比較したものです。その他は、ディレクトリのカテゴリーと機能に基づいて自動的に掲載しています。',
+    zh: '带有接近程度标签的应用经过逐一比较；其余应用根据目录中的类别和功能自动收录。',
+    es: 'Las apps con etiqueta de cercanía se compararon una a una. Las demás se incluyen automáticamente según su categoría y funciones en el directorio.',
+    pt: 'Os apps com indicação de proximidade foram comparados um a um. Os demais entram automaticamente pela categoria e pelos recursos no diretório.',
+    ar: 'التطبيقات التي تحمل وسم القرب قورنت يدويًا، أما الباقية فتُدرج تلقائيًا حسب فئتها وميزاتها في الدليل.',
+    ko: '근접도 표시가 있는 앱은 직접 비교한 것입니다. 나머지는 디렉터리의 카테고리와 기능에 따라 자동으로 포함됩니다.',
+  },
   altDisclaimer: {
     en: "Closeness reflects tool type and workflow, not output quality. Image or audio results depend on the model you load and your hardware. Data may be outdated; report corrections.",
     de: "Die Nähe beschreibt Werkzeugtyp und Workflow, nicht die Ergebnisqualität. Bild- oder Audioergebnisse hängen vom geladenen Modell und deiner Hardware ab. Daten können veraltet sein; Korrekturen bitte melden.",

@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { createHash, timingSafeEqual } from 'crypto'
 import { SafeRatelimit } from '@/lib/safe-ratelimit'
 import { redis } from '@/lib/redis'
+import { localAiApps } from '@/lib/power-local-llm/apps-barrel'
+import { resolveMatches } from '@/lib/power-local-llm/alternatives/resolve'
 import { ALL_CLOUD_APPS, isLoggableQuery, matchCloudApp, normalizeQuery, MAX_LOGGED_MISS_WORDS } from '@/lib/power-local-llm/alternatives/match'
 
 // Cloud-app → local-alternative lookup: anonymous search log (image + voice/audio pilot).
@@ -99,10 +101,10 @@ export async function GET(req: NextRequest) {
     category: app.category,
     name: app.name,
     count: Number((hitCounts ?? {})[app.id] ?? 0),
-    mappedLocalTools: app.localMatches.length,
+    mappedLocalTools: resolveMatches(app, localAiApps).length,
   })).sort((x, y) => y.count - x.count)
 
-  const knownGaps = ALL_CLOUD_APPS.filter((a) => a.localMatches.length === 0).map((a) => ({ appId: a.id, name: a.name, gapNote: a.gapNote?.en ?? '' }))
+  const knownGaps = ALL_CLOUD_APPS.filter((a) => resolveMatches(a, localAiApps).length === 0).map((a) => ({ appId: a.id, name: a.name, gapNote: a.gapNote?.en ?? '' }))
 
   if (new URL(req.url).searchParams.get('format') === 'csv') {
     const lines = ['query,count,last_seen,status', ...misses.map((m) => [m.query, m.count, m.lastSeen, m.status].map(csvCell).join(','))]
