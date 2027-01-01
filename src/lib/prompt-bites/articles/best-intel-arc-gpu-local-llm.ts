@@ -3,6 +3,7 @@ import type { PromptBiteArticle } from '../types'
 
 export const article: Partial<Record<Language, PromptBiteArticle>> = {
   en: {
+    originalSource: 'none',
     designSkin: 'hub',
     theme: 'Hardware-Specific',
     title: 'Best Intel Arc GPU for Local LLMs: Arc B580 12GB',
@@ -20,7 +21,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     affiliatePage: true,
     siblingBites: ['best-gpu-under-300-local-llm', 'mlx-vs-ollama-vs-llamacpp'],
     is_living_page: false,
-    leadAnswerBlock: '**The best Intel Arc GPU for local LLMs is the Arc B580 12GB: from $379.99 new, at about 70 tok/s on a 7B model in llama.cpp.** Buy it new: the in-store price at [Micro Center](https://vga.live/gpus/arc-b580) on 1 January 2027 was below the $402 used median. This is our editorial pick, ranked on memory, documented software support, speed and price. Speed: [llama.cpp Vulkan scoreboard](https://github.com/ggml-org/llama.cpp/discussions/10879), community-submitted, Llama 2 7B Q4_0, not our tests. Used price: median of 32 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)).',
+    leadAnswerBlock: '**The best Intel Arc GPU for local LLMs is the Arc B580 12GB: from $379.99 new, at about 70 tok/s on a 7B model in llama.cpp.** Buy it new: the in-store price at [Micro Center](https://vga.live/gpus/arc-b580) on 1 January 2027 was below the $402 used median. This is our editorial pick, ranked on memory, documented software support, speed and cost. Speed: [llama.cpp Vulkan scoreboard](https://github.com/ggml-org/llama.cpp/discussions/10879), community-submitted, Llama 2 7B Q4_0, not our tests. Used price: median of 32 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)).',
     toc: [
       { label: 'Best Pick: Intel Arc B580 12GB', anchor: '#best-pick' },
       { label: 'Intel Arc B580 vs an NVIDIA RTX 3060 12GB', anchor: '#comparison' },
@@ -106,7 +107,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: 'Best Alternatives',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>: the budget choice if 10 GB is enough. No store tracked by <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> had it new on 1 January 2027; the latest restock, $289.99 at Newegg on 29 December, sold out after about four hours. Used, the typical eBay US price was $320 including shipping (9 sales, 18–29 December, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). With 10 GB, plan on 7B–8B models; a 14B model at Q4 is very tight.',
+          '<strong>Intel Arc B570 10GB</strong>: the budget choice if 10 GB is enough. No store tracked by <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> had it new on 1 January 2027; the latest restock, $289.99 at Newegg on 29 December, sold out within hours. Used, the typical eBay US price was $320 including shipping (9 sales, 18–29 December, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). With 10 GB, plan on 7B–8B models; a 14B model at Q4 is very tight.',
           '<strong>Intel Arc A770 16GB</strong>: pick it only if you need 16 GB. The used median was $450 including shipping (9 sales, 18–29 December, <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>), and the scoreboard shows about 53 tok/s on the 7B test against 70 for the B580. The llama.cpp SYCL docs list it as supported.',
         ],
         affiliateLinks: [
@@ -264,7 +265,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: 'أفضل البدائل',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>: الخيار الاقتصادي إن كفتك 10 GB. في 1 يناير 2027 لم يكن لدى أي متجر يتابعه <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> بطاقة جديدة منها؛ وآخر إعادة توفير بسعر 289.99 دولارًا لدى Newegg في 29 ديسمبر نفدت خلال نحو أربع ساعات. والمستعملة كان سعرها المعتاد على eBay الأمريكي 320 دولارًا شاملًا الشحن (9 مبيعات، 18–29 ديسمبر، <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). مع 10 GB خطط لنماذج 7B–8B، ونموذج 14B بصيغة Q4 ضيق جدًا.',
+          '<strong>Intel Arc B570 10GB</strong>: الخيار الاقتصادي إن كفتك 10 GB. في 1 يناير 2027 لم يكن لدى أي متجر يتابعه <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> بطاقة جديدة منها؛ وآخر إعادة توفير بسعر 289.99 دولارًا لدى Newegg في 29 ديسمبر نفدت خلال ساعات. والمستعملة كان سعرها المعتاد على eBay الأمريكي 320 دولارًا شاملًا الشحن (9 مبيعات، 18–29 ديسمبر، <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). مع 10 GB خطط لنماذج 7B–8B، ونموذج 14B بصيغة Q4 ضيق جدًا.',
           '<strong>Intel Arc A770 16GB</strong>: فقط إن احتجت إلى 16 GB. بلغ وسيط المستعملة 450 دولارًا شاملًا الشحن (9 مبيعات، 18–29 ديسمبر، <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>)، ويظهر الجدول نحو 53 توكن/ث في اختبار 7B مقابل 70 لبطاقة B580. وتوثيق SYCL في llama.cpp يدرجها مدعومة.',
         ],
         affiliateLinks: [
@@ -422,7 +423,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: 'Beste Alternativen',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>: die Sparwahl, wenn 10 GB reichen. Am 1. Januar 2027 hatte kein von <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> erfasster Händler sie neu; der letzte Nachschub, 289,99 $ bei Newegg am 29. Dezember, war nach etwa vier Stunden ausverkauft. Gebraucht lag der typische Preis bei eBay USA inklusive Versand bei 320 $ (9 Verkäufe, 18.–29. Dezember, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Planen Sie bei 10 GB mit 7B–8B-Modellen; ein 14B-Modell in Q4 ist sehr knapp.',
+          '<strong>Intel Arc B570 10GB</strong>: die Sparwahl, wenn 10 GB reichen. Am 1. Januar 2027 hatte kein von <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> erfasster Händler sie neu; der letzte Nachschub, 289,99 $ bei Newegg am 29. Dezember, war innerhalb weniger Stunden ausverkauft. Gebraucht lag der typische Preis bei eBay USA inklusive Versand bei 320 $ (9 Verkäufe, 18.–29. Dezember, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Planen Sie bei 10 GB mit 7B–8B-Modellen; ein 14B-Modell in Q4 ist sehr knapp.',
           '<strong>Intel Arc A770 16GB</strong>: nur, wenn Sie 16 GB brauchen. Der Gebraucht-Median lag inklusive Versand bei 450 $ (9 Verkäufe, 18.–29. Dezember, <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>), und die Bestenliste zeigt im 7B-Test rund 53 Token/s gegenüber 70 bei der B580. Die SYCL-Dokumentation von llama.cpp führt sie als unterstützt.',
         ],
         affiliateLinks: [
@@ -580,7 +581,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: 'Mejores Alternativas',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>: la opción económica si te bastan 10 GB. El 1 de enero de 2027 ninguna tienda seguida por <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> la tenía nueva; la última reposición, a $289.99 en Newegg el 29 de diciembre, se agotó en unas cuatro horas. Usada, el precio típico en eBay EE. UU. era $320 con envío (9 ventas, 18–29 de diciembre, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Con 10 GB, cuenta con modelos 7B–8B; un 14B en Q4 va muy justo.',
+          '<strong>Intel Arc B570 10GB</strong>: la opción económica si te bastan 10 GB. El 1 de enero de 2027 ninguna tienda seguida por <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> la tenía nueva; la última reposición, a $289.99 en Newegg el 29 de diciembre, se agotó en pocas horas. Usada, el precio típico en eBay EE. UU. era $320 con envío (9 ventas, 18–29 de diciembre, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Con 10 GB, cuenta con modelos 7B–8B; un 14B en Q4 va muy justo.',
           '<strong>Intel Arc A770 16GB</strong>: solo si necesitas 16 GB. La mediana usada era $450 con envío (9 ventas, 18–29 de diciembre, <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>) y la clasificación muestra unos 53 tok/s en la prueba 7B frente a 70 de la B580. La documentación SYCL de llama.cpp la incluye como compatible.',
         ],
         affiliateLinks: [
@@ -738,7 +739,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: 'Meilleures alternatives',
         content: [
-          '<strong>Intel Arc B570 10 Go</strong> : le choix économique si 10 Go suffisent. Le 1er janvier 2027, aucun magasin suivi par <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> ne l’avait neuve ; le dernier réassort, à 289,99 $ chez Newegg le 29 décembre, s’est écoulé en quatre heures environ. D’occasion, le prix typique sur eBay aux États-Unis était de 320 $ livraison comprise (9 ventes, 18–29 décembre, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Avec 10 Go, tablez sur des modèles 7B–8B ; un 14B en Q4 est très juste.',
+          '<strong>Intel Arc B570 10 Go</strong> : le choix économique si 10 Go suffisent. Le 1er janvier 2027, aucun magasin suivi par <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> ne l’avait neuve ; le dernier réassort, à 289,99 $ chez Newegg le 29 décembre, s’est écoulé en quelques heures. D’occasion, le prix typique sur eBay aux États-Unis était de 320 $ livraison comprise (9 ventes, 18–29 décembre, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Avec 10 Go, tablez sur des modèles 7B–8B ; un 14B en Q4 est très juste.',
           '<strong>Intel Arc A770 16 Go</strong> : seulement si vous avez besoin de 16 Go. La médiane d’occasion était de 450 $ livraison comprise (9 ventes, 18–29 décembre, <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>), et le classement indique environ 53 tokens/s au test 7B contre 70 pour la B580. La documentation SYCL de llama.cpp l’indique comme prise en charge.',
         ],
         affiliateLinks: [
@@ -896,7 +897,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: '代替候補',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>：10GBで足りる場合の節約候補です。2027年1月1日には<a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a>が追跡する販売店に新品在庫がありませんでした。直近の再入荷（12月29日、Neweggで289.99ドル）は約4時間で売り切れました。中古の米国eBayの目安は送料込み320ドルです（12月18〜29日の9件、<a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>）。10GBでは7B〜8Bモデルが目安で、Q4の14Bはかなり窮屈です。',
+          '<strong>Intel Arc B570 10GB</strong>：10GBで足りる場合の節約候補です。2027年1月1日には<a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a>が追跡する販売店に新品在庫がありませんでした。直近の再入荷（12月29日、Neweggで289.99ドル）は数時間で売り切れました。中古の米国eBayの目安は送料込み320ドルです（12月18〜29日の9件、<a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>）。10GBでは7B〜8Bモデルが目安で、Q4の14Bはかなり窮屈です。',
           '<strong>Intel Arc A770 16GB</strong>：16GBが必要な場合のみ選びます。中古の中央値は送料込み450ドル（12月18〜29日の9件、<a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>）で、スコアボードの7Bテストは約53 tok/s（B580は70）です。llama.cppのSYCLドキュメントでは対応GPUです。',
         ],
         affiliateLinks: [
@@ -1039,7 +1040,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: '최고의 대안',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>: 10GB로 충분하면 고를 수 있는 절약형입니다. 2027년 1월 1일에는 <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a>가 추적하는 매장에 신품 재고가 없었습니다. 최근 재입고(12월 29일 Newegg, 289.99달러)는 약 4시간 만에 품절되었습니다. 중고는 미국 eBay 통상가가 배송비 포함 320달러였습니다(12월 18~29일 9건, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). 10GB는 7B~8B 모델용으로 생각하십시오. Q4 14B는 매우 빠듯합니다.',
+          '<strong>Intel Arc B570 10GB</strong>: 10GB로 충분하면 고를 수 있는 절약형입니다. 2027년 1월 1일에는 <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a>가 추적하는 매장에 신품 재고가 없었습니다. 최근 재입고(12월 29일 Newegg, 289.99달러)는 몇 시간 만에 품절되었습니다. 중고는 미국 eBay 통상가가 배송비 포함 320달러였습니다(12월 18~29일 9건, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). 10GB는 7B~8B 모델용으로 생각하십시오. Q4 14B는 매우 빠듯합니다.',
           '<strong>Intel Arc A770 16GB</strong>: 16GB가 필요할 때만 선택하십시오. 중고 중앙값은 배송비 포함 450달러였고(12월 18~29일 9건, <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>), 스코어보드의 7B 테스트는 약 53 tok/s로 B580의 70보다 낮습니다. llama.cpp SYCL 문서에는 지원 GPU로 나옵니다.',
         ],
         affiliateLinks: [
@@ -1188,7 +1189,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: 'Melhores Alternativas',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>: a opção econômica se 10 GB bastarem. Em 1º de janeiro de 2027, nenhuma loja acompanhada pela <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> a tinha nova; a última reposição, por US$ 289,99 na Newegg em 29 de dezembro, esgotou em cerca de quatro horas. Usada, o preço típico no eBay dos EUA era US$ 320 com frete (9 vendas, 18–29 de dezembro, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Com 10 GB, conte com modelos 7B–8B; um 14B em Q4 fica muito apertado.',
+          '<strong>Intel Arc B570 10GB</strong>: a opção econômica se 10 GB bastarem. Em 1º de janeiro de 2027, nenhuma loja acompanhada pela <a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a> a tinha nova; a última reposição, por US$ 289,99 na Newegg em 29 de dezembro, esgotou em poucas horas. Usada, o preço típico no eBay dos EUA era US$ 320 com frete (9 vendas, 18–29 de dezembro, <a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>). Com 10 GB, conte com modelos 7B–8B; um 14B em Q4 fica muito apertado.',
           '<strong>Intel Arc A770 16GB</strong>: só se você precisar de 16 GB. A mediana das usadas era US$ 450 com frete (9 vendas, 18–29 de dezembro, <a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>), e o placar mostra cerca de 53 tok/s no teste 7B contra 70 da B580. A documentação SYCL do llama.cpp a lista como compatível.',
         ],
         affiliateLinks: [
@@ -1346,7 +1347,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'alternatives',
         title: '最佳替代选择',
         content: [
-          '<strong>Intel Arc B570 10GB</strong>：如果10GB够用，这是省钱之选。2027年1月1日，<a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a>跟踪的门店均无全新现货；最近一次补货（12月29日Newegg，289.99美元）约四小时售罄。二手在eBay美国的常见价为含运费320美元（12月18–29日9笔，<a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>）。10GB请按7B–8B模型规划；Q4的14B模型非常吃紧。',
+          '<strong>Intel Arc B570 10GB</strong>：如果10GB够用，这是省钱之选。2027年1月1日，<a href="https://vga.live/gpus/arc-b570" class="text-primary hover:underline">vga.live</a>跟踪的门店均无全新现货；最近一次补货（12月29日Newegg，289.99美元）数小时内售罄。二手在eBay美国的常见价为含运费320美元（12月18–29日9笔，<a href="https://gpusold.com/gpu/arc-b570" class="text-primary hover:underline">GPUsold</a>）。10GB请按7B–8B模型规划；Q4的14B模型非常吃紧。',
           '<strong>Intel Arc A770 16GB</strong>：仅在需要16GB时选择。二手中位价含运费450美元（12月18–29日9笔，<a href="https://gpusold.com/gpu/arc-a770" class="text-primary hover:underline">GPUsold</a>），排行榜7B测试约53 tok/s，低于B580的70。llama.cpp的SYCL文档将其列为支持。',
         ],
         affiliateLinks: [
