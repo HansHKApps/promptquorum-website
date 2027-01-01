@@ -10,7 +10,7 @@
 //   "qa":        { "question": "", "answer": "", "bullets": [] },
 //   "sections":  { "<key>": { "id": "...", "title": "...", ... } or null to remove },
 //   "order":     [ "<section key>", ... ]   (optional; keys not listed keep their place at the end)
-//   "tocLabels": { "<anchor>": "<label>" }  (optional; otherwise the old label or the section title)
+//   "tocLabels": { "<anchor>": "<label>" }  (optional; otherwise the old label if the title is unchanged, else the title)
 // }
 // The article is rewritten from its data, so the header comments and imports stay and every locale is re-serialised.
 // dateModified is never touched here.
@@ -65,7 +65,7 @@ async function main() {
           ...extra,
           ...Object.values(a.sections)
             .filter((s: any) => !s.isTldr && s.title && s.id)
-            .map((s: any) => ({ label: p.tocLabels?.[s.id] ?? old[s.id] ?? s.title, anchor: s.id })),
+            .map((s: any) => ({ label: p.tocLabels?.[s.id] ?? (Object.values(before).some((b: any) => b.id === s.id && b.title === s.title) ? old[s.id] : undefined) ?? s.title, anchor: s.id })),
         ]
       }
       if (p.sections.faq) delete a.faqSchema
@@ -92,7 +92,8 @@ async function main() {
   const body = JSON.stringify(mark(article), null, 2).replace(/"__AUTHOR__"/g, 'authorRef()')
   const rest = Object.keys(mod).filter((k) => k !== 'article')
   if (rest.length) throw new Error(`other exports in file (${rest.join(', ')}): edit by hand`)
-  fs.writeFileSync(file!, src.slice(0, at) + decl + body + '\n')
+  // site scripts match unquoted keys (en: {), so strip quotes from identifier keys
+  fs.writeFileSync(file!, src.slice(0, at) + decl + body.replace(/^(\s*)"([A-Za-z_][A-Za-z0-9_]*)":/gm, '$1$2:') + '\n')
   console.log(`${slug}: patched ${langs.join(' ')}`)
 }
 

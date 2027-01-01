@@ -70,11 +70,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Before You Install Hob",
+        label: "Before You Install Wainscot",
         anchor: "before-you-install"
       },
       {
-        label: "What Is Hob?",
+        label: "What Is Wainscot?",
         anchor: "what-is-hob"
       },
       {
@@ -508,11 +508,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Vor der Installation von Hob",
+        label: "Vor der Installation von Wainscot",
         anchor: "before-you-install"
       },
       {
-        label: "Was ist Hob?",
+        label: "Was ist Wainscot?",
         anchor: "what-is-hob"
       },
       {
@@ -883,11 +883,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Avant d’installer Hob",
+        label: "Avant d’installer Wainscot",
         anchor: "before-you-install"
       },
       {
-        label: "Qu’est-ce que Hob ?",
+        label: "Qu’est-ce que Wainscot ?",
         anchor: "what-is-hob"
       },
       {
@@ -1258,11 +1258,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Antes de instalar Hob",
+        label: "Antes de instalar Wainscot",
         anchor: "before-you-install"
       },
       {
-        label: "¿Qué es Hob?",
+        label: "¿Qué es Wainscot?",
         anchor: "what-is-hob"
       },
       {
@@ -1633,11 +1633,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Antes de instalar o Hob",
+        label: "Antes de instalar o Wainscot",
         anchor: "before-you-install"
       },
       {
-        label: "O que é o Hob?",
+        label: "O que é o Wainscot?",
         anchor: "what-is-hob"
       },
       {
@@ -2008,11 +2008,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Hobをインストールする前に",
+        label: "Wainscotをインストールする前に",
         anchor: "before-you-install"
       },
       {
-        label: "Hobとは？",
+        label: "Wainscotとは？",
         anchor: "what-is-hob"
       },
       {
@@ -2383,11 +2383,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "安装Hob之前",
+        label: "安装Wainscot之前",
         anchor: "before-you-install"
       },
       {
-        label: "Hob是什么？",
+        label: "Wainscot是什么？",
         anchor: "what-is-hob"
       },
       {
@@ -2758,11 +2758,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "قبل تثبيت Hob",
+        label: "قبل تثبيت Wainscot",
         anchor: "before-you-install"
       },
       {
-        label: "ما هو Hob؟",
+        label: "ما هو Wainscot؟",
         anchor: "what-is-hob"
       },
       {
@@ -3133,11 +3133,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "quick-answer"
       },
       {
-        label: "Hob 설치 전에 확인할 것",
+        label: "Wainscot 설치 전에 확인할 것",
         anchor: "before-you-install"
       },
       {
-        label: "Hob란 무엇입니까?",
+        label: "Wainscot란 무엇입니까?",
         anchor: "what-is-hob"
       },
       {

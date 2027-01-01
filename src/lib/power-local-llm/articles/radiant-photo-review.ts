@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Features the Sources Describe",
+        label: "Key Features",
         anchor: "key-features"
       },
       {
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Funktionen laut den Quellen",
+        label: "Wichtige Funktionen",
         anchor: "key-features"
       },
       {
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Funciones que describen las fuentes",
+        label: "Funciones principales",
         anchor: "key-features"
       },
       {
@@ -1259,7 +1259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Fonctions décrites par les sources",
+        label: "Fonctions principales",
         anchor: "key-features"
       },
       {
@@ -1631,7 +1631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "情報源が説明している機能",
+        label: "主な機能",
         anchor: "key-features"
       },
       {
@@ -2003,7 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Recursos descritos pelas fontes",
+        label: "Principais recursos",
         anchor: "key-features"
       },
       {
@@ -2375,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "الميزات التي تصفها المصادر",
+        label: "أبرز المزايا",
         anchor: "key-features"
       },
       {
@@ -2747,7 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "资料中描述的功能",
+        label: "主要功能",
         anchor: "key-features"
       },
       {
@@ -3119,7 +3119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "자료에 나온 기능",
+        label: "주요 기능",
         anchor: "key-features"
       },
       {
