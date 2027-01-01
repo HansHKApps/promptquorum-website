@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Can Vexa run entirely on your own servers?",
-        answer: "What sets it apart is that transcripts land in your own Postgres and object storage when you self-host. The documentation says yes, when you point Vexa at your own transcription unit or endpoint and your own language model. The quickstart instead hands you a hosted transcription token.",
+        answer: "The documentation says yes, when you point Vexa at your own transcription unit or endpoint and your own language model. The quickstart instead hands you a hosted transcription token. What sets it apart is that transcripts land in your own Postgres and object storage when you self-host.",
         bullets: [
           "Runs as Docker containers or on Kubernetes.",
           "A hosted service is also sold.",
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Features in the Sources",
+        label: "Vexa Features",
         anchor: "key-features"
       },
       {
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "What We Could Not Verify",
+        label: "Check Before Production Use",
         anchor: "who-should-not-use"
       },
       {
@@ -169,8 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Raw copies.** The [README](https://github.com/Vexa-ai/vexa) says bots also keep a raw copy of sound, captions and speaker events in your object storage, by default in Compose and Lite, even when recording is off. Set `VEXA_CAPTURE_SIGNAL_DEFAULT=false` in `meetings/shared/deploy/compose/.env` and run `make all` again; existing copies stay until you delete the meeting or they reach the size limit (50 GiB).",
           "**Bot browser.** By default the bot’s browser hides that it is automated, per the [README](https://github.com/Vexa-ai/vexa); it still joins under the name you give it. `BOT_HIDE_AUTOMATION=false` launches a plain browser, and Google Meet may then refuse more guest bots.",
           "**Alternatives.** For a desktop tool without a meeting bot, see the table below."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -288,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Features in the Sources",
+        title: "Vexa Features",
         content: [
           "**These functions are described by the project.**"
         ],
@@ -542,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Läuft Vexa vollständig auf eigenen Servern?",
-        answer: "Das Besondere: Beim Selbsthosting landen die Transkripte in Ihrer eigenen Postgres-Datenbank und Ihrem Objektspeicher. Laut Dokumentation ja, wenn Sie Vexa auf eine eigene Transkriptionseinheit oder einen eigenen Endpunkt und ein eigenes Sprachmodell richten. Der Schnellstart gibt Ihnen stattdessen ein Token für gehostete Transkription.",
+        answer: "Laut Dokumentation ja, wenn Sie Vexa auf eine eigene Transkriptionseinheit oder einen eigenen Endpunkt und ein eigenes Sprachmodell richten. Der Schnellstart gibt Ihnen stattdessen ein Token für gehostete Transkription. Das Besondere: Beim Selbsthosting landen die Transkripte in Ihrer eigenen Postgres-Datenbank und Ihrem Objektspeicher.",
         bullets: [
           "Läuft als Docker-Container oder auf Kubernetes.",
           "Ein gehosteter Dienst wird ebenfalls verkauft.",
@@ -581,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Funktionen laut Quellen",
+        label: "Funktionen von Vexa",
         anchor: "key-features"
       },
       {
@@ -597,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Was wir nicht prüfen konnten",
+        label: "Vor dem Produktivbetrieb prüfen",
         anchor: "who-should-not-use"
       },
       {
@@ -661,8 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Rohkopien.** Laut [README](https://github.com/Vexa-ai/vexa) speichern die Bots zusätzlich eine Rohkopie von Ton, Untertiteln und Sprecherereignissen in Ihrem Objektspeicher, in Compose und Lite standardmäßig, auch wenn die Aufzeichnung aus ist. Setzen Sie `VEXA_CAPTURE_SIGNAL_DEFAULT=false` in `meetings/shared/deploy/compose/.env` und führen Sie `make all` erneut aus; vorhandene Kopien bleiben, bis Sie das Meeting löschen oder die Größengrenze (50 GiB) erreicht ist.",
           "**Bot-Browser.** Standardmäßig verbirgt der Browser des Bots laut [README](https://github.com/Vexa-ai/vexa), dass er automatisiert ist; er tritt weiterhin unter dem gewählten Namen bei. Mit `BOT_HIDE_AUTOMATION=false` startet ein normaler Browser, Google Meet kann dann mehr Gast-Bots ablehnen.",
           "**Alternativen.** Für ein Desktop-Werkzeug ohne Meeting-Bot siehe die Tabelle unten."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -780,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funktionen laut Quellen",
+        title: "Funktionen von Vexa",
         content: [
           "**Diese Funktionen beschreibt das Projekt.**"
         ],
@@ -844,19 +842,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            App: "[Meetily](/power-local-llm/meetily-review)",
+            App: "[Meetily](/de/power-local-llm/meetily-review)",
             Plattformen: "Mac, Windows, Linux",
             "Preis / Lizenz": "Freemium / MIT",
             Hauptunterschied: "Desktop-App mit lokaler Aufnahme, ohne Meeting-Bot"
           },
           {
-            App: "[Anarlog](/power-local-llm/anarlog-review)",
+            App: "[Anarlog](/de/power-local-llm/anarlog-review)",
             Plattformen: "Mac, Windows, Linux",
             "Preis / Lizenz": "Freemium / MIT",
             Hauptunterschied: "Meeting-Notizbuch ohne Bot"
           },
           {
-            App: "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            App: "[TranscriptionSuite](/de/power-local-llm/transcriptionsuite-review)",
             Plattformen: "Mac, Windows, Linux",
             "Preis / Lizenz": "Kostenlos / GPL-3.0",
             Hauptunterschied: "Lokale Spracherkennung mit Sprecherlabels"
@@ -916,11 +914,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Vexa Review : bot de réunion et transcription en direct",
-    seoTitle: "Vexa Review : bot de réunion et transcription en direct",
+    title: "Avis Vexa : bot de réunion et transcription en direct",
+    seoTitle: "Avis Vexa : bot de réunion et transcription en direct",
     intro: "[Vexa](https://vexa.ai) est un bot de réunion open source avec API de transcription, édité par Vexa.ai Inc. pour Google Meet, Microsoft Teams, Zoom et Jitsi, avec une maturité différente selon la plateforme. Cet article porte sur Vexa 1.0 (tag v1.0.2, 27 décembre 2026), d’après des pages consultées en décembre 2026 et janvier 2027.",
-    metaDescription: "Vexa Review : bot de réunion auto-hébergeable, transcription en direct par intervenant via API et MCP. Installation, voix locale et erreurs fréquentes.",
-    twitterDescription: "Vexa Review : bot de réunion auto-hébergeable, transcription en direct par intervenant via API et MCP. Installation, voix locale et erreurs fréquentes.",
+    metaDescription: "Avis Vexa : bot de réunion auto-hébergeable, transcription en direct par intervenant via API et MCP. Installation, voix locale et erreurs fréquentes.",
+    twitterDescription: "Avis Vexa : bot de réunion auto-hébergeable, transcription en direct par intervenant via API et MCP. Installation, voix locale et erreurs fréquentes.",
     audience: "Développeurs et équipes informatiques qui veulent exploiter eux-mêmes un bot de réunion et doivent savoir où part l’audio et quelles protections ajouter.",
     readTime: "5 min de lecture",
     educationalLevel: "Intermediate",
@@ -944,7 +942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Vexa peut-il tourner entièrement sur vos serveurs ?",
-        answer: "Son atout : en auto-hébergement, les transcriptions arrivent dans votre propre base Postgres et votre stockage objet. La documentation répond oui, si vous dirigez Vexa vers votre propre unité ou point d’accès de transcription et votre propre modèle. Le démarrage rapide fournit plutôt un jeton de transcription hébergée.",
+        answer: "La documentation répond oui, si vous dirigez Vexa vers votre propre unité ou point d’accès de transcription et votre propre modèle. Le démarrage rapide fournit plutôt un jeton de transcription hébergée. Son atout : en auto-hébergement, les transcriptions arrivent dans votre propre base Postgres et votre stockage objet.",
         bullets: [
           "S’exécute en conteneurs Docker ou sur Kubernetes.",
           "Un service hébergé est aussi vendu.",
@@ -983,7 +981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Fonctions selon les sources",
+        label: "Fonctions de Vexa",
         anchor: "key-features"
       },
       {
@@ -999,7 +997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Ce que nous n’avons pas pu vérifier",
+        label: "À vérifier avant la production",
         anchor: "who-should-not-use"
       },
       {
@@ -1063,8 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Copies brutes.** Selon le [README](https://github.com/Vexa-ai/vexa), les bots conservent aussi une copie brute du son, des sous-titres et des événements d’intervenants dans votre stockage objet, par défaut avec Compose et Lite, même quand l’enregistrement est désactivé. Mettez `VEXA_CAPTURE_SIGNAL_DEFAULT=false` dans `meetings/shared/deploy/compose/.env` puis relancez `make all` ; les copies existantes restent jusqu’à la suppression de la réunion ou la limite de taille (50 Gio).",
           "**Navigateur du bot.** Par défaut, selon le [README](https://github.com/Vexa-ai/vexa), le navigateur du bot masque son automatisation ; il rejoint toujours sous le nom choisi. `BOT_HIDE_AUTOMATION=false` lance un navigateur ordinaire, et Google Meet peut alors refuser davantage de bots invités.",
           "**Alternatives.** Pour un outil de bureau sans bot, voir le tableau plus bas."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -1182,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Fonctions selon les sources",
+        title: "Fonctions de Vexa",
         content: [
           "**Ces fonctions sont décrites par le projet.**"
         ],
@@ -1246,19 +1243,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Application: "[Meetily](/power-local-llm/meetily-review)",
+            Application: "[Meetily](/fr/power-local-llm/meetily-review)",
             Plateformes: "Mac, Windows, Linux",
             "Prix / licence": "Freemium / MIT",
             "Différence clé": "Application de bureau, enregistrement local sans bot"
           },
           {
-            Application: "[Anarlog](/power-local-llm/anarlog-review)",
+            Application: "[Anarlog](/fr/power-local-llm/anarlog-review)",
             Plateformes: "Mac, Windows, Linux",
             "Prix / licence": "Freemium / MIT",
             "Différence clé": "Bloc-notes de réunion sans bot"
           },
           {
-            Application: "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            Application: "[TranscriptionSuite](/fr/power-local-llm/transcriptionsuite-review)",
             Plateformes: "Mac, Windows, Linux",
             "Prix / licence": "Gratuit / GPL-3.0",
             "Différence clé": "Reconnaissance vocale locale avec intervenants"
@@ -1318,11 +1315,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Vexa Review: bot de reuniones con transcripción en vivo",
-    seoTitle: "Vexa Review: bot de reuniones con transcripción en vivo",
+    title: "Reseña de Vexa: bot de reuniones con transcripción en vivo",
+    seoTitle: "Reseña de Vexa: bot de reuniones con transcripción en vivo",
     intro: "[Vexa](https://vexa.ai) es un bot de reuniones de código abierto con API de transcripción, de Vexa.ai Inc., para Google Meet, Microsoft Teams, Zoom y Jitsi, con distinta madurez según la plataforma. Esta reseña cubre Vexa 1.0 (etiqueta v1.0.2, 27 de diciembre de 2026), con páginas leídas en diciembre de 2026 y enero de 2027.",
-    metaDescription: "Vexa Review: bot de reuniones autoalojable con transcripción en vivo por hablante vía API y MCP. Instalación, voz local y errores habituales.",
-    twitterDescription: "Vexa Review: bot de reuniones autoalojable con transcripción en vivo por hablante vía API y MCP. Instalación, voz local y errores habituales.",
+    metaDescription: "Reseña de Vexa: bot de reuniones autoalojable con transcripción en vivo por hablante vía API y MCP. Instalación, voz local y errores habituales.",
+    twitterDescription: "Reseña de Vexa: bot de reuniones autoalojable con transcripción en vivo por hablante vía API y MCP. Instalación, voz local y errores habituales.",
     audience: "Desarrolladores y equipos de TI que quieren operar un bot de reuniones y necesitan saber a dónde va el audio y qué protecciones añadir.",
     readTime: "5 min de lectura",
     educationalLevel: "Intermediate",
@@ -1346,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Puede Vexa funcionar por completo en tus servidores?",
-        answer: "Su rasgo distintivo: al autoalojarlo, las transcripciones quedan en tu propia base Postgres y tu almacenamiento de objetos. La documentación dice que sí, si apuntas Vexa a tu propia unidad o endpoint de transcripción y a tu propio modelo. El inicio rápido te da en cambio un token de transcripción alojada.",
+        answer: "La documentación dice que sí, si apuntas Vexa a tu propia unidad o endpoint de transcripción y a tu propio modelo. El inicio rápido te da en cambio un token de transcripción alojada. Su rasgo distintivo: al autoalojarlo, las transcripciones quedan en tu propia base Postgres y tu almacenamiento de objetos.",
         bullets: [
           "Se ejecuta en contenedores Docker o en Kubernetes.",
           "También se vende un servicio alojado.",
@@ -1385,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Funciones según las fuentes",
+        label: "Funciones de Vexa",
         anchor: "key-features"
       },
       {
@@ -1401,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Lo que no pudimos verificar",
+        label: "Qué comprobar antes de producción",
         anchor: "who-should-not-use"
       },
       {
@@ -1465,8 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Copias en bruto.** Según el [README](https://github.com/Vexa-ai/vexa), los bots guardan además una copia en bruto del sonido, los subtítulos y los eventos de hablante en tu almacenamiento de objetos, por defecto en Compose y Lite, incluso con la grabación desactivada. Pon `VEXA_CAPTURE_SIGNAL_DEFAULT=false` en `meetings/shared/deploy/compose/.env` y vuelve a ejecutar `make all`; las copias existentes permanecen hasta borrar la reunión o alcanzar el límite de tamaño (50 GiB).",
           "**Navegador del bot.** Por defecto, según el [README](https://github.com/Vexa-ai/vexa), el navegador del bot oculta que está automatizado; sigue entrando con el nombre que le pongas. `BOT_HIDE_AUTOMATION=false` abre un navegador normal y Google Meet puede entonces rechazar más bots invitados.",
           "**Alternativas.** Para una herramienta de escritorio sin bot, mira la tabla."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -1584,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Funciones según las fuentes",
+        title: "Funciones de Vexa",
         content: [
           "**Estas funciones las describe el proyecto.**"
         ],
@@ -1648,19 +1644,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            App: "[Meetily](/power-local-llm/meetily-review)",
+            App: "[Meetily](/es/power-local-llm/meetily-review)",
             Plataformas: "Mac, Windows, Linux",
             "Precio / licencia": "Freemium / MIT",
             "Diferencia clave": "App de escritorio con grabación local, sin bot"
           },
           {
-            App: "[Anarlog](/power-local-llm/anarlog-review)",
+            App: "[Anarlog](/es/power-local-llm/anarlog-review)",
             Plataformas: "Mac, Windows, Linux",
             "Precio / licencia": "Freemium / MIT",
             "Diferencia clave": "Bloc de reuniones sin bot"
           },
           {
-            App: "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            App: "[TranscriptionSuite](/es/power-local-llm/transcriptionsuite-review)",
             Plataformas: "Mac, Windows, Linux",
             "Precio / licencia": "Gratis / GPL-3.0",
             "Diferencia clave": "Voz a texto local con etiquetas de hablante"
@@ -1720,11 +1716,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Voice, Speech & Multimodal",
-    title: "Vexa Review: bot de reunião com transcrição ao vivo",
-    seoTitle: "Vexa Review: bot de reunião com transcrição ao vivo",
+    title: "Análise do Vexa: bot de reunião com transcrição ao vivo",
+    seoTitle: "Análise do Vexa: bot de reunião com transcrição ao vivo",
     intro: "[Vexa](https://vexa.ai) é um bot de reuniões de código aberto com API de transcrição, da Vexa.ai Inc., para Google Meet, Microsoft Teams, Zoom e Jitsi, com maturidade diferente em cada plataforma. Esta análise cobre o Vexa 1.0 (tag v1.0.2, 27 de dezembro de 2026), com páginas lidas em dezembro de 2026 e janeiro de 2027.",
-    metaDescription: "Vexa Review: bot de reunião auto-hospedável com transcrição ao vivo por participante via API e MCP. Instalação, voz local e erros mais comuns.",
-    twitterDescription: "Vexa Review: bot de reunião auto-hospedável com transcrição ao vivo por participante via API e MCP. Instalação, voz local e erros mais comuns.",
+    metaDescription: "Análise do Vexa: bot de reunião auto-hospedável com transcrição ao vivo por participante via API e MCP. Instalação, voz local e erros mais comuns.",
+    twitterDescription: "Análise do Vexa: bot de reunião auto-hospedável com transcrição ao vivo por participante via API e MCP. Instalação, voz local e erros mais comuns.",
     audience: "Desenvolvedores e equipes de TI que querem operar um bot de reuniões e precisam saber para onde vai o áudio e quais proteções acrescentar.",
     readTime: "5 min de leitura",
     educationalLevel: "Intermediate",
@@ -1748,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Vexa pode rodar inteiramente nos seus servidores?",
-        answer: "O diferencial: ao auto-hospedar, as transcrições ficam no seu próprio Postgres e no seu armazenamento de objetos. A documentação diz que sim, se você apontar o Vexa para sua própria unidade ou endpoint de transcrição e seu próprio modelo. O início rápido, porém, entrega um token de transcrição hospedada.",
+        answer: "A documentação diz que sim, se você apontar o Vexa para sua própria unidade ou endpoint de transcrição e seu próprio modelo. O início rápido, porém, entrega um token de transcrição hospedada. O diferencial: ao auto-hospedar, as transcrições ficam no seu próprio Postgres e no seu armazenamento de objetos.",
         bullets: [
           "Roda em contêineres Docker ou no Kubernetes.",
           "Também há um serviço hospedado pago.",
@@ -1787,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "Recursos segundo as fontes",
+        label: "Recursos do Vexa",
         anchor: "key-features"
       },
       {
@@ -1803,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "O que não conseguimos verificar",
+        label: "O que checar antes de usar em produção",
         anchor: "who-should-not-use"
       },
       {
@@ -1867,8 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Cópias brutas.** Segundo o [README](https://github.com/Vexa-ai/vexa), os bots também guardam uma cópia bruta de som, legendas e eventos de participantes no seu armazenamento de objetos, por padrão no Compose e no Lite, mesmo com a gravação desligada. Defina `VEXA_CAPTURE_SIGNAL_DEFAULT=false` em `meetings/shared/deploy/compose/.env` e rode `make all` de novo; as cópias existentes ficam até você apagar a reunião ou atingir o limite de tamanho (50 GiB).",
           "**Navegador do bot.** Por padrão, segundo o [README](https://github.com/Vexa-ai/vexa), o navegador do bot esconde que é automatizado; ele continua entrando com o nome que você der. `BOT_HIDE_AUTOMATION=false` abre um navegador comum, e o Google Meet pode então recusar mais bots convidados.",
           "**Alternativas.** Para uma ferramenta de desktop sem bot, veja a tabela."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -1986,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "Recursos segundo as fontes",
+        title: "Recursos do Vexa",
         content: [
           "**Estas funções são descritas pelo projeto.**"
         ],
@@ -2050,19 +2045,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            App: "[Meetily](/power-local-llm/meetily-review)",
+            App: "[Meetily](/pt/power-local-llm/meetily-review)",
             Plataformas: "Mac, Windows, Linux",
             "Preço / licença": "Freemium / MIT",
             "Diferença principal": "App de desktop com gravação local, sem bot"
           },
           {
-            App: "[Anarlog](/power-local-llm/anarlog-review)",
+            App: "[Anarlog](/pt/power-local-llm/anarlog-review)",
             Plataformas: "Mac, Windows, Linux",
             "Preço / licença": "Freemium / MIT",
             "Diferença principal": "Bloco de notas de reunião sem bot"
           },
           {
-            App: "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            App: "[TranscriptionSuite](/pt/power-local-llm/transcriptionsuite-review)",
             Plataformas: "Mac, Windows, Linux",
             "Preço / licença": "Grátis / GPL-3.0",
             "Diferença principal": "Fala para texto local com identificação de falantes"
@@ -2150,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Vexaは自社サーバーだけで動かせますか？",
-        answer: "特長は、自前運用なら文字起こしが自分のPostgresとオブジェクトストレージに保存されることです。ドキュメントによれば、自前の文字起こしユニットかエンドポイントと自前の言語モデルを指定すれば可能です。クイックスタートではホスト型文字起こしのトークンが案内されます。",
+        answer: "ドキュメントによれば、自前の文字起こしユニットかエンドポイントと自前の言語モデルを指定すれば可能です。クイックスタートではホスト型文字起こしのトークンが案内されます。特長は、自前運用なら文字起こしが自分のPostgresとオブジェクトストレージに保存されることです。",
         bullets: [
           "DockerコンテナかKubernetesで動作します。",
           "ホスト型サービスも販売されています。",
@@ -2189,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "情報源に記載された機能",
+        label: "Vexaの機能",
         anchor: "key-features"
       },
       {
@@ -2205,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "確認できなかったこと",
+        label: "本番投入前の確認事項",
         anchor: "who-should-not-use"
       },
       {
@@ -2269,8 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**生データの写し。** [README](https://github.com/Vexa-ai/vexa)によると、ボットは音声・字幕・話者イベントの生の写しもオブジェクトストレージに保存します。ComposeとLiteでは既定で有効で、録音がオフでも保存されます。`meetings/shared/deploy/compose/.env`で`VEXA_CAPTURE_SIGNAL_DEFAULT=false`を設定して`make all`を再実行してください。既存の写しは会議を削除するか容量上限（50 GiB）に達するまで残ります。",
           "**ボットのブラウザー。** [README](https://github.com/Vexa-ai/vexa)によると、既定ではボットのブラウザーは自動操作であることを隠します。参加時の名前は指定どおりです。`BOT_HIDE_AUTOMATION=false`で通常のブラウザーになりますが、Google Meetがゲストのボットを拒否しやすくなる可能性があります。",
           "**代替案。** ボットなしのデスクトップ型は下の表を参照。"
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -2388,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "情報源に記載された機能",
+        title: "Vexaの機能",
         content: [
           "**以下はプロジェクトが説明している機能です。**"
         ],
@@ -2452,19 +2446,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "アプリ": "[Meetily](/power-local-llm/meetily-review)",
+            "アプリ": "[Meetily](/ja/power-local-llm/meetily-review)",
             "対応環境": "Mac、Windows、Linux",
             "価格 / ライセンス": "フリーミアム / MIT",
             "主な違い": "ボットなしでローカル録音するデスクトップアプリ"
           },
           {
-            "アプリ": "[Anarlog](/power-local-llm/anarlog-review)",
+            "アプリ": "[Anarlog](/ja/power-local-llm/anarlog-review)",
             "対応環境": "Mac、Windows、Linux",
             "価格 / ライセンス": "フリーミアム / MIT",
             "主な違い": "ボット不要の会議ノート"
           },
           {
-            "アプリ": "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            "アプリ": "[TranscriptionSuite](/ja/power-local-llm/transcriptionsuite-review)",
             "対応環境": "Mac、Windows、Linux",
             "価格 / ライセンス": "無料 / GPL-3.0",
             "主な違い": "話者ラベル付きのローカル音声認識"
@@ -2552,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Vexa 能完全运行在自己的服务器上吗？",
-        answer: "它的特点是：自托管时，转写写入你自己的 Postgres 和对象存储。文档称可以：把 Vexa 指向自己的转写单元或端点以及自己的语言模型即可。快速入门则默认提供托管转写令牌。",
+        answer: "文档称可以：把 Vexa 指向自己的转写单元或端点以及自己的语言模型即可。快速入门则默认提供托管转写令牌。它的特点是：自托管时，转写写入你自己的 Postgres 和对象存储。",
         bullets: [
           "以 Docker 容器或 Kubernetes 运行。",
           "同时也出售托管服务。",
@@ -2591,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "来源中列出的功能",
+        label: "Vexa 的功能",
         anchor: "key-features"
       },
       {
@@ -2607,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "我们无法核实的内容",
+        label: "投入生产前需确认",
         anchor: "who-should-not-use"
       },
       {
@@ -2671,8 +2665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**原始副本。** [README](https://github.com/Vexa-ai/vexa) 称，机器人还会在你的对象存储中保留声音、字幕和发言人事件的原始副本；Compose 和 Lite 默认开启，即使录音关闭也会保存。在 `meetings/shared/deploy/compose/.env` 中设置 `VEXA_CAPTURE_SIGNAL_DEFAULT=false` 并重新运行 `make all`；已有副本会保留到删除会议或达到容量上限（50 GiB）。",
           "**机器人浏览器。** [README](https://github.com/Vexa-ai/vexa) 称，机器人浏览器默认隐藏自动化痕迹；它仍以你指定的名称加入。`BOT_HIDE_AUTOMATION=false` 会启动普通浏览器，Google Meet 届时可能拒绝更多访客机器人。",
           "**替代方案。** 不需要机器人的桌面工具见下表。"
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -2790,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "来源中列出的功能",
+        title: "Vexa 的功能",
         content: [
           "**以下功能来自项目自身的说明。**"
         ],
@@ -2854,19 +2847,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "应用": "[Meetily](/power-local-llm/meetily-review)",
+            "应用": "[Meetily](/zh/power-local-llm/meetily-review)",
             "平台": "Mac、Windows、Linux",
             "价格 / 许可": "免费增值 / MIT",
             "主要区别": "本地录音的桌面应用，无会议机器人"
           },
           {
-            "应用": "[Anarlog](/power-local-llm/anarlog-review)",
+            "应用": "[Anarlog](/zh/power-local-llm/anarlog-review)",
             "平台": "Mac、Windows、Linux",
             "价格 / 许可": "免费增值 / MIT",
             "主要区别": "无机器人的会议笔记"
           },
           {
-            "应用": "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            "应用": "[TranscriptionSuite](/zh/power-local-llm/transcriptionsuite-review)",
             "平台": "Mac、Windows、Linux",
             "价格 / 许可": "免费 / GPL-3.0",
             "主要区别": "带发言人标签的本地语音识别"
@@ -2954,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يمكن تشغيل Vexa بالكامل على خوادمك؟",
-        answer: "ما يميزه أن النصوص تُحفظ في قاعدة Postgres وتخزين الكائنات لديك عند الاستضافة الذاتية. تقول الوثائق نعم عند توجيهه إلى وحدة أو نقطة نسخ خاصة بك ونموذج لغوي خاص بك. أما البدء السريع فيمنحك رمزاً لنسخ مستضاف.",
+        answer: "تقول الوثائق نعم عند توجيهه إلى وحدة أو نقطة نسخ خاصة بك ونموذج لغوي خاص بك. أما البدء السريع فيمنحك رمزاً لنسخ مستضاف. ما يميزه أن النصوص تُحفظ في قاعدة Postgres وتخزين الكائنات لديك عند الاستضافة الذاتية.",
         bullets: [
           "يعمل بحاويات Docker أو على Kubernetes.",
           "وتُباع أيضاً خدمة مستضافة.",
@@ -2993,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "المزايا الواردة في المصادر",
+        label: "مزايا Vexa",
         anchor: "key-features"
       },
       {
@@ -3009,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "ما لم نتمكن من التحقق منه",
+        label: "ما يجب التحقق منه قبل الإنتاج",
         anchor: "who-should-not-use"
       },
       {
@@ -3073,8 +3066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**نسخ خام.** بحسب [README](https://github.com/Vexa-ai/vexa) تحتفظ الروبوتات أيضاً بنسخة خام من الصوت والترجمات وأحداث المتحدثين في تخزين الكائنات لديك، افتراضياً مع Compose وLite، حتى عند إيقاف التسجيل. اضبط `VEXA_CAPTURE_SIGNAL_DEFAULT=false` في `meetings/shared/deploy/compose/.env` ثم شغّل `make all` مجدداً؛ وتبقى النسخ الموجودة حتى تحذف الاجتماع أو تبلغ حد الحجم (50 GiB).",
           "**متصفح الروبوت.** بحسب [README](https://github.com/Vexa-ai/vexa) يخفي متصفح الروبوت افتراضياً أنه آلي، ويظل ينضم بالاسم الذي تختاره. يشغّل `BOT_HIDE_AUTOMATION=false` متصفحاً عادياً، وقد يرفض Google Meet حينها روبوتات ضيوف أكثر.",
           "**البدائل.** لأداة مكتبية بلا روبوت انظر الجدول أدناه."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -3192,7 +3184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "المزايا الواردة في المصادر",
+        title: "مزايا Vexa",
         content: [
           "**هذه الوظائف كما يصفها المشروع.**"
         ],
@@ -3256,19 +3248,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "التطبيق": "[Meetily](/power-local-llm/meetily-review)",
+            "التطبيق": "[Meetily](/ar/power-local-llm/meetily-review)",
             "المنصات": "Mac وWindows وLinux",
             "السعر / الترخيص": "فريميوم / MIT",
             "الفرق الأساسي": "تطبيق مكتبي يسجّل محلياً دون روبوت"
           },
           {
-            "التطبيق": "[Anarlog](/power-local-llm/anarlog-review)",
+            "التطبيق": "[Anarlog](/ar/power-local-llm/anarlog-review)",
             "المنصات": "Mac وWindows وLinux",
             "السعر / الترخيص": "فريميوم / MIT",
             "الفرق الأساسي": "دفتر اجتماعات دون روبوت"
           },
           {
-            "التطبيق": "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            "التطبيق": "[TranscriptionSuite](/ar/power-local-llm/transcriptionsuite-review)",
             "المنصات": "Mac وWindows وLinux",
             "السعر / الترخيص": "مجاني / GPL-3.0",
             "الفرق الأساسي": "تعرف محلي على الكلام مع تمييز المتحدثين"
@@ -3356,7 +3348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Vexa를 자체 서버에서만 실행할 수 있습니까?",
-        answer: "특징은 직접 호스팅하면 전사가 사용자의 Postgres와 객체 저장소에 저장된다는 점입니다. 문서에 따르면 자체 전사 장치나 엔드포인트와 자체 언어 모델을 지정하면 가능합니다. 빠른 시작은 호스팅 전사 토큰을 안내합니다.",
+        answer: "문서에 따르면 자체 전사 장치나 엔드포인트와 자체 언어 모델을 지정하면 가능합니다. 빠른 시작은 호스팅 전사 토큰을 안내합니다. 특징은 직접 호스팅하면 전사가 사용자의 Postgres와 객체 저장소에 저장된다는 점입니다.",
         bullets: [
           "Docker 컨테이너나 Kubernetes에서 실행됩니다.",
           "호스팅 서비스도 판매합니다.",
@@ -3395,7 +3387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "local-models"
       },
       {
-        label: "출처에 나온 기능",
+        label: "Vexa의 기능",
         anchor: "key-features"
       },
       {
@@ -3411,7 +3403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "확인하지 못한 것",
+        label: "운영 전에 확인할 것",
         anchor: "who-should-not-use"
       },
       {
@@ -3475,8 +3467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**원본 사본.** [README](https://github.com/Vexa-ai/vexa)에 따르면 봇은 소리, 자막, 화자 이벤트의 원본 사본도 객체 저장소에 보관합니다. Compose와 Lite에서는 기본으로 켜져 있고 녹음을 꺼도 저장됩니다. `meetings/shared/deploy/compose/.env`에 `VEXA_CAPTURE_SIGNAL_DEFAULT=false`를 설정하고 `make all`을 다시 실행하십시오. 기존 사본은 회의를 삭제하거나 용량 한도(50 GiB)에 이를 때까지 남습니다.",
           "**봇 브라우저.** [README](https://github.com/Vexa-ai/vexa)에 따르면 봇 브라우저는 기본적으로 자동화 흔적을 숨기며, 지정한 이름으로 참석합니다. `BOT_HIDE_AUTOMATION=false`는 일반 브라우저를 실행하며, 이 경우 Google Meet이 게스트 봇을 더 많이 거절할 수 있습니다.",
           "**대안.** 봇 없는 데스크톱 도구는 아래 표를 참고하십시오."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-vexa",
@@ -3594,7 +3585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       features: {
         id: "key-features",
-        title: "출처에 나온 기능",
+        title: "Vexa의 기능",
         content: [
           "**다음은 프로젝트가 설명하는 기능입니다.**"
         ],
@@ -3658,19 +3649,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "앱": "[Meetily](/power-local-llm/meetily-review)",
+            "앱": "[Meetily](/ko/power-local-llm/meetily-review)",
             "플랫폼": "Mac, Windows, Linux",
             "가격 / 라이선스": "부분 유료 / MIT",
             "핵심 차이": "봇 없이 로컬 녹음하는 데스크톱 앱"
           },
           {
-            "앱": "[Anarlog](/power-local-llm/anarlog-review)",
+            "앱": "[Anarlog](/ko/power-local-llm/anarlog-review)",
             "플랫폼": "Mac, Windows, Linux",
             "가격 / 라이선스": "부분 유료 / MIT",
             "핵심 차이": "봇 없는 회의 노트"
           },
           {
-            "앱": "[TranscriptionSuite](/power-local-llm/transcriptionsuite-review)",
+            "앱": "[TranscriptionSuite](/ko/power-local-llm/transcriptionsuite-review)",
             "플랫폼": "Mac, Windows, Linux",
             "가격 / 라이선스": "무료 / GPL-3.0",
             "핵심 차이": "화자 라벨이 있는 로컬 음성 인식"

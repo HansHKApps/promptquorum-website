@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "What is Frona and how much does it cost?",
-        answer: "Its distinctive point, per the maker, is that every agent, MCP server, app and channel has its own sandbox policies. Frona is a self-hosted platform for running AI agents that you talk to in a web chat or through messaging apps. According to the maker, there is no hosted version, so you run it yourself with Docker or Podman; PromptQuorum found no price, plan or paid tier on the maker's documentation or repository. The source code is public on GitHub under the Business Source License 1.1, which the licence file itself says is not an open-source licence: it allows use except as an \"Agent Platform Service\" offered to third parties, and the code converts to Apache-2.0 on 28 February 2029.",
+        answer: "Frona is a self-hosted platform for running AI agents that you talk to in a web chat or through messaging apps. According to the maker, there is no hosted version, so you run it yourself with Docker or Podman; PromptQuorum found no price, plan or paid tier on the maker's documentation or repository. The source code is public on GitHub under the Business Source License 1.1, which the licence file itself says is not an open-source licence: it allows use except as an \"Agent Platform Service\" offered to third parties, and the code converts to Apache-2.0 on 28 February 2029. Its distinctive point, per the maker, is that every agent, MCP server, app and channel has its own sandbox policies.",
         bullets: [
           "Licence: BSL 1.1 per the LICENSE file, licensor Frona Labs, Apache-2.0 from 28 February 2029",
           "GitHub repository has roughly 205 stars; current release v2026.12.0 (15 December 2026), last upstream update 15 December 2026",
@@ -461,7 +461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Was ist Frona und was kostet es?",
-        answer: "Die Besonderheit laut Hersteller: Jeder Agent, MCP-Server, jede App und jeder Kanal hat eigene Sandbox-Regeln. Frona ist eine selbst gehostete Plattform, auf der KI-Agenten laufen, mit denen Sie in einem Web-Chat oder über Messaging-Apps sprechen. Laut Hersteller gibt es keine gehostete Version, Sie betreiben es also selbst mit Docker oder Podman; PromptQuorum fand in der Dokumentation und im Repository des Herstellers weder Preis noch Tarif noch Bezahlstufe. Der Quellcode ist auf GitHub unter der Business Source License 1.1 öffentlich, die laut Lizenzdatei selbst keine Open-Source-Lizenz ist: Sie erlaubt die Nutzung außer als „Agent Platform Service\" für Dritte, und der Code wird am 28. Februar 2029 zu Apache-2.0.",
+        answer: "Frona ist eine selbst gehostete Plattform, auf der KI-Agenten laufen, mit denen Sie in einem Web-Chat oder über Messaging-Apps sprechen. Laut Hersteller gibt es keine gehostete Version, Sie betreiben es also selbst mit Docker oder Podman; PromptQuorum fand in der Dokumentation und im Repository des Herstellers weder Preis noch Tarif noch Bezahlstufe. Der Quellcode ist auf GitHub unter der Business Source License 1.1 öffentlich, die laut Lizenzdatei selbst keine Open-Source-Lizenz ist: Sie erlaubt die Nutzung außer als „Agent Platform Service\" für Dritte, und der Code wird am 28. Februar 2029 zu Apache-2.0. Die Besonderheit laut Hersteller: Jeder Agent, MCP-Server, jede App und jeder Kanal hat eigene Sandbox-Regeln.",
         bullets: [
           "Lizenz: BSL 1.1 laut LICENSE-Datei, Lizenzgeber Frona Labs, Apache-2.0 ab dem 28. Februar 2029",
           "Das GitHub-Repository hat rund 205 Sterne; aktuelles Release v2026.12.0 (15. Dezember 2026), letzte Aktualisierung des Projekts am 15. Dezember 2026",
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "get-it"
       },
       {
-        label: "Frona einrichten",
+        label: "So richten Sie Frona ein",
         anchor: "setup"
       },
       {
@@ -625,7 +625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       setup: {
         id: "setup",
-        title: "Frona einrichten",
+        title: "So richten Sie Frona ein",
         content: "**Die Reihenfolge folgt dem Quickstart des Herstellers.**",
         numberedItems: [
           "Installieren Sie Docker mit Compose v2 oder Podman mit einem Compose-Anbieter.",
@@ -850,10 +850,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: "Advanced",
     audience: "Les personnes à l'aise avec Docker qui veulent une plateforme d'assistant auto-hébergée dont les agents naviguent sur le web, exécutent du code et leur répondent depuis des applications de messagerie dans des sandboxes, éventuellement avec un modèle Ollama local, ainsi que celles qui comparent des plateformes d'agents auto-hébergées",
     primaryTerm: "Frona",
-    title: "Frona Review : des agents IA en sandbox chez vous",
-    seoTitle: "Frona Review : des agents IA en sandbox chez vous",
+    title: "Avis Frona : des agents IA en sandbox chez vous",
+    seoTitle: "Avis Frona : des agents IA en sandbox chez vous",
     intro: "Frona ([frona.ai](https://frona.ai), code source sur [github.com/fronalabs/frona](https://github.com/fronalabs/frona)) est une plateforme d'assistant IA personnel auto-hébergée qui, selon son éditeur, vous permet de « créer des agents autonomes qui naviguent sur le web, exécutent du code, construisent des applications, passent des appels téléphoniques, se délèguent du travail et se souviennent du contexte d'une conversation à l'autre ». Vous la déployez avec Docker Compose sur votre propre serveur et ouvrez un chat web ; les agents exécutent leurs commandes dans des sandboxes, et le modèle derrière eux vient du fournisseur que vous connectez, y compris un point d'accès Ollama local. Ce test présente ce que fait Frona, le fonctionnement de ses agents, de sa sandbox et de sa mémoire, ce que l'éditeur dit de la confidentialité et de la sécurité, sa licence BSL 1.1 et son prix, ainsi que la comparaison avec d'autres plateformes d'agents du répertoire PromptQuorum.",
-    metaDescription: "Frona Review : agents IA en sandbox sur votre serveur, avec mémoire, canaux de chat et Ollama. Licence BSL 1.1, étapes d'installation et configuration.",
+    metaDescription: "Avis Frona : agents IA en sandbox sur votre serveur, avec mémoire, canaux de chat et Ollama. Licence BSL 1.1, étapes d'installation et configuration.",
     readTime: "9 min de lecture",
     targetKeywords: [
       "Test de Frona",
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Qu'est-ce que Frona et combien ça coûte ?",
-        answer: "Sa particularité, selon l'éditeur : chaque agent, serveur MCP, application et canal a ses propres règles de sandbox. Frona est une plateforme auto-hébergée pour exécuter des agents IA avec lesquels vous discutez dans un chat web ou via des applications de messagerie. Selon l'éditeur, il n'existe pas de version hébergée : vous l'exécutez vous-même avec Docker ou Podman ; PromptQuorum n'a trouvé ni prix, ni formule, ni offre payante dans la documentation ou le dépôt de l'éditeur. Le code source est public sur GitHub sous la Business Source License 1.1, qui, selon le fichier de licence lui-même, n'est pas une licence open source : elle autorise l'usage sauf en tant que « Agent Platform Service » proposé à des tiers, et le code passe sous Apache-2.0 le 28 février 2029.",
+        answer: "Frona est une plateforme auto-hébergée pour exécuter des agents IA avec lesquels vous discutez dans un chat web ou via des applications de messagerie. Selon l'éditeur, il n'existe pas de version hébergée : vous l'exécutez vous-même avec Docker ou Podman ; PromptQuorum n'a trouvé ni prix, ni formule, ni offre payante dans la documentation ou le dépôt de l'éditeur. Le code source est public sur GitHub sous la Business Source License 1.1, qui, selon le fichier de licence lui-même, n'est pas une licence open source : elle autorise l'usage sauf en tant que « Agent Platform Service » proposé à des tiers, et le code passe sous Apache-2.0 le 28 février 2029. Sa particularité, selon l'éditeur : chaque agent, serveur MCP, application et canal a ses propres règles de sandbox.",
         bullets: [
           "Licence : BSL 1.1 selon le fichier LICENSE, concédant Frona Labs, Apache-2.0 à partir du 28 février 2029",
           "Le dépôt GitHub compte environ 205 étoiles ; version actuelle v2026.12.0 (15 décembre 2026), dernière mise à jour du projet le 15 décembre 2026",
@@ -1255,10 +1255,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: "Advanced",
     audience: "Personas que se manejan con Docker y quieren una plataforma de asistente autoalojada cuyos agentes naveguen por la web, ejecuten código y les respondan desde apps de mensajería dentro de sandboxes, opcionalmente con un modelo local de Ollama, y quienes comparan plataformas de agentes autoalojadas",
     primaryTerm: "Frona",
-    title: "Frona Review: agentes de IA en sandbox en tu servidor",
-    seoTitle: "Frona Review: agentes de IA en sandbox en tu servidor",
+    title: "Reseña de Frona: agentes de IA en sandbox en tu servidor",
+    seoTitle: "Reseña de Frona: agentes de IA en sandbox en tu servidor",
     intro: "Frona ([frona.ai](https://frona.ai), código fuente en [github.com/fronalabs/frona](https://github.com/fronalabs/frona)) es una plataforma de asistente de IA personal autoalojada que, según su creador, te permite «crear agentes autónomos que navegan por la web, ejecutan código, crean aplicaciones, hacen llamadas telefónicas, se delegan trabajo entre sí y recuerdan el contexto entre conversaciones». La despliegas con Docker Compose en tu propio servidor y abres un chat web; los agentes ejecutan sus comandos dentro de sandboxes, y el modelo que hay detrás procede del proveedor que conectes, incluido un endpoint local de Ollama. Esta reseña explica qué hace Frona, cómo funcionan sus agentes, su sandbox y su memoria, qué dice el creador sobre privacidad y seguridad, su licencia BSL 1.1 y su precio, y cómo se compara con otras plataformas de agentes del directorio de PromptQuorum.",
-    metaDescription: "Frona Review: agentes de IA en sandbox en tu propio servidor, con memoria, canales de chat y Ollama. Licencia BSL 1.1, pasos de instalación y requisitos.",
+    metaDescription: "Reseña de Frona: agentes de IA en sandbox en tu servidor, con memoria, canales de chat y Ollama. Licencia BSL 1.1, pasos de instalación y requisitos.",
     readTime: "9 min de lectura",
     targetKeywords: [
       "Reseña de Frona",
@@ -1271,7 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Qué es Frona y cuánto cuesta?",
-        answer: "Su rasgo distintivo, según el creador: cada agente, servidor MCP, app y canal tiene sus propias reglas de sandbox. Frona es una plataforma autoalojada para ejecutar agentes de IA con los que hablas en un chat web o a través de apps de mensajería. Según el creador, no existe una versión alojada, así que la ejecutas tú con Docker o Podman; PromptQuorum no encontró precio, plan ni nivel de pago en la documentación ni en el repositorio del creador. El código fuente es público en GitHub con la Business Source License 1.1, que según el propio archivo de licencia no es una licencia de código abierto: permite el uso salvo como «Agent Platform Service» ofrecido a terceros, y el código pasa a Apache-2.0 el 28 de febrero de 2029.",
+        answer: "Frona es una plataforma autoalojada para ejecutar agentes de IA con los que hablas en un chat web o a través de apps de mensajería. Según el creador, no existe una versión alojada, así que la ejecutas tú con Docker o Podman; PromptQuorum no encontró precio, plan ni nivel de pago en la documentación ni en el repositorio del creador. El código fuente es público en GitHub con la Business Source License 1.1, que según el propio archivo de licencia no es una licencia de código abierto: permite el uso salvo como «Agent Platform Service» ofrecido a terceros, y el código pasa a Apache-2.0 el 28 de febrero de 2029. Su rasgo distintivo, según el creador: cada agente, servidor MCP, app y canal tiene sus propias reglas de sandbox.",
         bullets: [
           "Licencia: BSL 1.1 según el archivo LICENSE, licenciante Frona Labs, Apache-2.0 a partir del 28 de febrero de 2029",
           "El repositorio de GitHub tiene unas 205 estrellas; versión actual v2026.12.0 (15 de diciembre de 2026), última actualización del proyecto el 15 de diciembre de 2026",
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Fronaとは何で、いくらかかりますか？",
-        answer: "開発元によると、エージェント、MCPサーバー、アプリ、チャネルのそれぞれに専用のサンドボックス規則がある点が特徴です。Fronaは、Webチャットやメッセージアプリを通じて話しかけるAIエージェントを動かすセルフホスト型の基盤です。開発元によるとホスト版はないため、DockerまたはPodmanで自分で動かします。PromptQuorumは、開発元のドキュメントとリポジトリに価格、プラン、有料版を見つけられませんでした。ソースコードはBusiness Source License 1.1でGitHubに公開されていますが、ライセンスファイル自体がオープンソースライセンスではないと記しています。第三者に提供する「Agent Platform Service」としての利用を除き使用でき、コードは2029年2月28日にApache-2.0へ切り替わります。",
+        answer: "Fronaは、Webチャットやメッセージアプリを通じて話しかけるAIエージェントを動かすセルフホスト型の基盤です。開発元によるとホスト版はないため、DockerまたはPodmanで自分で動かします。PromptQuorumは、開発元のドキュメントとリポジトリに価格、プラン、有料版を見つけられませんでした。ソースコードはBusiness Source License 1.1でGitHubに公開されていますが、ライセンスファイル自体がオープンソースライセンスではないと記しています。第三者に提供する「Agent Platform Service」としての利用を除き使用でき、コードは2029年2月28日にApache-2.0へ切り替わります。開発元によると、エージェント、MCPサーバー、アプリ、チャネルのそれぞれに専用のサンドボックス規則がある点が特徴です。",
         bullets: [
           "ライセンス：LICENSEファイルによるとBSL 1.1、ライセンサーはFrona Labs、2029年2月28日からApache-2.0",
           "GitHubリポジトリのスター数は約205、現在のリリースはv2026.12.0（2026年12月15日）、プロジェクトの最終更新は2026年12月15日",
@@ -2081,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Frona 是什么，价格如何？",
-        answer: "据开发者介绍，其特色是每个智能体、MCP 服务器、应用和渠道都有各自的沙箱策略。Frona 是一个自托管平台，用来运行你通过网页聊天或消息应用与之对话的 AI 智能体。据开发者介绍，它没有托管版本，需要你用 Docker 或 Podman 自行运行；PromptQuorum 在开发者的文档和仓库中没有找到价格、套餐或付费层级。源码以 Business Source License 1.1 公开在 GitHub 上，许可证文件本身说明它不是开源许可证：除作为向第三方提供的“Agent Platform Service”外均可使用，代码将于 2029 年 2 月 28 日转为 Apache-2.0。",
+        answer: "Frona 是一个自托管平台，用来运行你通过网页聊天或消息应用与之对话的 AI 智能体。据开发者介绍，它没有托管版本，需要你用 Docker 或 Podman 自行运行；PromptQuorum 在开发者的文档和仓库中没有找到价格、套餐或付费层级。源码以 Business Source License 1.1 公开在 GitHub 上，许可证文件本身说明它不是开源许可证：除作为向第三方提供的“Agent Platform Service”外均可使用，代码将于 2029 年 2 月 28 日转为 Apache-2.0。据开发者介绍，其特色是每个智能体、MCP 服务器、应用和渠道都有各自的沙箱策略。",
         bullets: [
           "许可证：据 LICENSE 文件为 BSL 1.1，许可方为 Frona Labs，自 2029 年 2 月 28 日起为 Apache-2.0",
           "GitHub 仓库约有 205 个星标；当前版本 v2026.12.0（2026 年 12 月 15 日），项目最近一次更新为 2026 年 12 月 15 日",
@@ -2470,10 +2470,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: "Advanced",
     audience: "Pessoas que se sentem à vontade com Docker e querem uma plataforma de assistente auto-hospedada cujos agentes naveguem na web, executem código e respondam por aplicativos de mensagem dentro de sandboxes, opcionalmente com um modelo local do Ollama, e quem compara plataformas de agentes auto-hospedadas",
     primaryTerm: "Frona",
-    title: "Frona Review: agentes de IA em sandbox no seu servidor",
-    seoTitle: "Frona Review: agentes de IA em sandbox no seu servidor",
+    title: "Análise do Frona: agentes de IA em sandbox no seu servidor",
+    seoTitle: "Análise do Frona: agentes de IA em sandbox no seu servidor",
     intro: "O Frona ([frona.ai](https://frona.ai), código-fonte em [github.com/fronalabs/frona](https://github.com/fronalabs/frona)) é uma plataforma de assistente de IA pessoal auto-hospedada que, segundo o criador, permite «criar agentes autônomos que navegam na web, executam código, criam aplicativos, fazem ligações telefônicas, delegam trabalho entre si e lembram o contexto entre conversas». Você o implanta com Docker Compose no seu próprio servidor e abre um chat web; os agentes executam seus comandos dentro de sandboxes, e o modelo por trás vem do provedor que você conectar, incluindo um endpoint local do Ollama. Esta análise cobre o que o Frona faz, como funcionam seus agentes, a sandbox e a memória, o que o criador diz sobre privacidade e segurança, a licença BSL 1.1 e o preço, e como ele se compara a outras plataformas de agentes do diretório do PromptQuorum.",
-    metaDescription: "Frona Review: agentes de IA em sandbox no seu próprio servidor, com memória, canais de chat e Ollama. Licença BSL 1.1, instalação e requisitos.",
+    metaDescription: "Análise do Frona: agentes de IA em sandbox no seu próprio servidor, com memória, canais de chat e Ollama. Licença BSL 1.1, instalação e requisitos.",
     readTime: "9 min de leitura",
     targetKeywords: [
       "Análise do Frona",
@@ -2486,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O que é o Frona e quanto custa?",
-        answer: "O diferencial, segundo o criador: cada agente, servidor MCP, aplicativo e canal tem suas próprias regras de sandbox. O Frona é uma plataforma auto-hospedada para executar agentes de IA com os quais você conversa em um chat web ou por aplicativos de mensagem. Segundo o criador, não existe versão hospedada, então você mesmo o executa com Docker ou Podman; o PromptQuorum não encontrou preço, plano nem nível pago na documentação ou no repositório do criador. O código-fonte é público no GitHub sob a Business Source License 1.1, que, segundo o próprio arquivo de licença, não é uma licença de código aberto: ela permite o uso, exceto como «Agent Platform Service» oferecido a terceiros, e o código passa para Apache-2.0 em 28 de fevereiro de 2029.",
+        answer: "O Frona é uma plataforma auto-hospedada para executar agentes de IA com os quais você conversa em um chat web ou por aplicativos de mensagem. Segundo o criador, não existe versão hospedada, então você mesmo o executa com Docker ou Podman; o PromptQuorum não encontrou preço, plano nem nível pago na documentação ou no repositório do criador. O código-fonte é público no GitHub sob a Business Source License 1.1, que, segundo o próprio arquivo de licença, não é uma licença de código aberto: ela permite o uso, exceto como «Agent Platform Service» oferecido a terceiros, e o código passa para Apache-2.0 em 28 de fevereiro de 2029. O diferencial, segundo o criador: cada agente, servidor MCP, aplicativo e canal tem suas próprias regras de sandbox.",
         bullets: [
           "Licença: BSL 1.1 segundo o arquivo LICENSE, licenciante Frona Labs, Apache-2.0 a partir de 28 de fevereiro de 2029",
           "O repositório do GitHub tem cerca de 205 estrelas; versão atual v2026.12.0 (15 de dezembro de 2026), última atualização do projeto em 15 de dezembro de 2026",
@@ -2891,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "ما هي Frona وكم تبلغ تكلفتها؟",
-        answer: "ما يميّزها بحسب الجهة المطوِّرة أن لكل وكيل وخادم MCP وتطبيق وقناة قواعد عزل خاصة. Frona منصة مستضافة ذاتياً لتشغيل وكلاء ذكاء اصطناعي تتحدث إليهم في دردشة على الويب أو عبر تطبيقات المراسلة. بحسب الجهة المطوِّرة لا توجد نسخة مستضافة، لذا تشغّلها بنفسك بواسطة Docker أو Podman؛ ولم يجد PromptQuorum سعراً أو خطة أو مستوى مدفوعاً في وثائق الجهة المطوِّرة أو مستودعها. الشيفرة المصدرية متاحة علناً على GitHub بترخيص Business Source License 1.1، وهو بحسب ملف الترخيص نفسه ليس ترخيصاً مفتوح المصدر: فهو يسمح بالاستخدام إلا بوصفه «Agent Platform Service» يُقدَّم لأطراف ثالثة، وتتحول الشيفرة إلى Apache-2.0 في 28 فبراير 2029.",
+        answer: "Frona منصة مستضافة ذاتياً لتشغيل وكلاء ذكاء اصطناعي تتحدث إليهم في دردشة على الويب أو عبر تطبيقات المراسلة. بحسب الجهة المطوِّرة لا توجد نسخة مستضافة، لذا تشغّلها بنفسك بواسطة Docker أو Podman؛ ولم يجد PromptQuorum سعراً أو خطة أو مستوى مدفوعاً في وثائق الجهة المطوِّرة أو مستودعها. الشيفرة المصدرية متاحة علناً على GitHub بترخيص Business Source License 1.1، وهو بحسب ملف الترخيص نفسه ليس ترخيصاً مفتوح المصدر: فهو يسمح بالاستخدام إلا بوصفه «Agent Platform Service» يُقدَّم لأطراف ثالثة، وتتحول الشيفرة إلى Apache-2.0 في 28 فبراير 2029. ما يميّزها بحسب الجهة المطوِّرة أن لكل وكيل وخادم MCP وتطبيق وقناة قواعد عزل خاصة.",
         bullets: [
           "الترخيص: BSL 1.1 بحسب ملف LICENSE، والجهة المرخِّصة Frona Labs، ويصبح الترخيص Apache-2.0 في 28 فبراير 2029 بحسب الملف نفسه",
           "يضم مستودع GitHub نحو 205 نجمة؛ الإصدار الحالي v2026.12.0 (15 ديسمبر 2026)، وآخر تحديث للمشروع في 15 ديسمبر 2026",
@@ -3296,7 +3296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Frona란 무엇이며 비용은 얼마입니까?",
-        answer: "개발자에 따르면 에이전트, MCP 서버, 앱, 채널마다 고유한 샌드박스 정책이 있다는 점이 특징입니다. Frona는 웹 채팅이나 메시징 앱으로 대화하는 AI 에이전트를 실행하는 셀프호스팅 플랫폼입니다. 개발자에 따르면 호스팅 버전은 없으므로 Docker 또는 Podman으로 직접 실행해야 하며, PromptQuorum은 개발자의 문서와 저장소에서 가격, 요금제, 유료 등급을 찾지 못했습니다. 소스 코드는 GitHub에 Business Source License 1.1로 공개되어 있으며, 라이선스 파일 자체가 이를 오픈소스 라이선스가 아니라고 밝힙니다. 제3자에게 제공하는 \"Agent Platform Service\"로 쓰는 경우를 제외하고 사용할 수 있으며, 코드는 2029년 2월 28일에 Apache-2.0으로 전환됩니다.",
+        answer: "Frona는 웹 채팅이나 메시징 앱으로 대화하는 AI 에이전트를 실행하는 셀프호스팅 플랫폼입니다. 개발자에 따르면 호스팅 버전은 없으므로 Docker 또는 Podman으로 직접 실행해야 하며, PromptQuorum은 개발자의 문서와 저장소에서 가격, 요금제, 유료 등급을 찾지 못했습니다. 소스 코드는 GitHub에 Business Source License 1.1로 공개되어 있으며, 라이선스 파일 자체가 이를 오픈소스 라이선스가 아니라고 밝힙니다. 제3자에게 제공하는 \"Agent Platform Service\"로 쓰는 경우를 제외하고 사용할 수 있으며, 코드는 2029년 2월 28일에 Apache-2.0으로 전환됩니다. 개발자에 따르면 에이전트, MCP 서버, 앱, 채널마다 고유한 샌드박스 정책이 있다는 점이 특징입니다.",
         bullets: [
           "라이선스: LICENSE 파일 기준 BSL 1.1, 라이선서는 Frona Labs, 2029년 2월 28일부터 Apache-2.0",
           "GitHub 저장소의 별은 약 205개, 현재 릴리스는 v2026.12.0(2026년 12월 15일), 프로젝트의 마지막 업데이트는 2026년 12월 15일",

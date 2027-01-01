@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Does Browser MCP run locally?",
-        answer: "Its strength, per the maker, is that agents use your real, signed-in browser after one approval. The server and the extension do: the background process listens only on 127.0.0.1, per the maker. The model is not included, so where page content goes depends on the AI app you connect.",
+        answer: "The server and the extension do: the background process listens only on 127.0.0.1, per the maker. The model is not included, so where page content goes depends on the AI app you connect. Its strength, per the maker, is that agents use your real, signed-in browser after one approval.",
         bullets: [
           "Works with Chrome and other Chromium browsers such as Edge and Brave, not Firefox.",
           "Needs Node.js 20 or later for the MCP server.",
@@ -475,7 +475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Läuft Browser MCP lokal?",
-        answer: "Die Stärke laut Anbieter: Agenten nutzen nach einer einzigen Freigabe Ihren echten, angemeldeten Browser. Server und Erweiterung ja: Der Hintergrundprozess lauscht laut Anbieter nur auf 127.0.0.1. Ein Modell ist nicht enthalten, deshalb hängt der Weg der Seiteninhalte von der verbundenen KI-App ab.",
+        answer: "Server und Erweiterung ja: Der Hintergrundprozess lauscht laut Anbieter nur auf 127.0.0.1. Ein Modell ist nicht enthalten, deshalb hängt der Weg der Seiteninhalte von der verbundenen KI-App ab. Die Stärke laut Anbieter: Agenten nutzen nach einer einzigen Freigabe Ihren echten, angemeldeten Browser.",
         bullets: [
           "Funktioniert mit Chrome und anderen Chromium-Browsern wie Edge und Brave, nicht mit Firefox.",
           "Der MCP-Server benötigt Node.js 20 oder neuer.",
@@ -811,11 +811,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/browser-mcp-review-hero-es.webp",
-    title: "Browser MCP Review: agentes en tu Chrome con tu sesión",
-    seoTitle: "Browser MCP Review: agentes en tu Chrome con tu sesión",
+    title: "Reseña de Browser MCP: agentes en tu Chrome con tu sesión",
+    seoTitle: "Reseña de Browser MCP: agentes en tu Chrome con tu sesión",
     intro: "Browser MCP es una extensión de Chrome de código abierto y un servidor MCP que permiten que apps de IA como Claude Code, Cursor o VS Code usen tu propio navegador con las sesiones iniciadas. Su responsable es [Road to Ramen LLC](https://browsermcp.io/terms). Este análisis se basa en la web y la documentación oficiales, el repositorio de código, el registro npm y la ficha de Chrome Web Store, leídos el 25 de diciembre de 2026.",
-    metaDescription: "Browser MCP Review: tus apps de IA trabajan en tu Chrome con sesión iniciada, en pestañas que ves y detienes. Instalación, datos, archivos y alternativas.",
-    twitterDescription: "Browser MCP Review: tus apps de IA trabajan en tu Chrome con sesión iniciada, en pestañas que ves y detienes. Instalación, datos, archivos y alternativas.",
+    metaDescription: "Reseña de Browser MCP: tus apps de IA trabajan en tu Chrome con sesión iniciada, en pestañas que ves y detienes. Instalación, datos y alternativas.",
+    twitterDescription: "Reseña de Browser MCP: tus apps de IA trabajan en tu Chrome con sesión iniciada, en pestañas que ves y detienes. Instalación, datos y alternativas.",
     audience: "Usuarios de apps de IA compatibles con MCP que quieren saber a qué puede acceder Browser MCP en su equipo y qué datos salen de él.",
     readTime: "5 min de lectura",
     educationalLevel: "Intermediate",
@@ -836,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: "¿Browser MCP funciona en local?",
-        answer: "Su punto fuerte, según el fabricante: tras una sola aprobación, los agentes usan tu navegador real con tus sesiones. El servidor y la extensión sí: según el fabricante, el proceso en segundo plano solo escucha en 127.0.0.1. No incluye modelo, así que el destino del contenido depende de la app de IA que conectes.",
+        answer: "El servidor y la extensión sí: según el fabricante, el proceso en segundo plano solo escucha en 127.0.0.1. No incluye modelo, así que el destino del contenido depende de la app de IA que conectes. Su punto fuerte, según el fabricante: tras una sola aprobación, los agentes usan tu navegador real con tus sesiones.",
         bullets: [
           "Funciona con Chrome y otros navegadores Chromium como Edge y Brave, no con Firefox.",
           "El servidor MCP necesita Node.js 20 o posterior.",
@@ -1172,11 +1172,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/browser-mcp-review-hero-fr.webp",
-    title: "Browser MCP Review : des agents dans votre Chrome connecté",
-    seoTitle: "Browser MCP Review : des agents dans votre Chrome connecté",
+    title: "Avis Browser MCP : des agents dans votre Chrome connecté",
+    seoTitle: "Avis Browser MCP : des agents dans votre Chrome connecté",
     intro: "Browser MCP réunit une extension Chrome open source et un serveur MCP qui permettent à des applications d’IA comme Claude Code, Cursor ou VS Code d’utiliser votre propre navigateur, avec vos sessions ouvertes. Il est édité par [Road to Ramen LLC](https://browsermcp.io/terms). Cet avis s’appuie sur le site et la documentation officiels, le dépôt de code, le registre npm et la fiche du Chrome Web Store, lus le 25 décembre 2026.",
-    metaDescription: "Browser MCP Review : vos applis d’IA agissent dans votre Chrome connecté, dans des onglets visibles et stoppables. Installation, données et alternatives.",
-    twitterDescription: "Browser MCP Review : vos applis d’IA agissent dans votre Chrome connecté, dans des onglets visibles et stoppables. Installation, données et alternatives.",
+    metaDescription: "Avis Browser MCP : vos applis d’IA agissent dans votre Chrome connecté, dans des onglets visibles et stoppables. Installation, données et alternatives.",
+    twitterDescription: "Avis Browser MCP : vos applis d’IA agissent dans votre Chrome connecté, dans des onglets visibles et stoppables. Installation, données et alternatives.",
     audience: "Utilisateurs d’applications d’IA compatibles MCP qui veulent savoir à quoi Browser MCP accède sur leur ordinateur et ce qui en sort.",
     readTime: "5 min de lecture",
     educationalLevel: "Intermediate",
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Browser MCP fonctionne-t-il en local ?",
-        answer: "Son atout, selon l’éditeur : après une seule autorisation, les agents utilisent votre vrai navigateur connecté. Le serveur et l’extension, oui : d’après l’éditeur, le processus d’arrière-plan n’écoute que sur 127.0.0.1. Aucun modèle n’est fourni, le trajet du contenu dépend donc de l’application d’IA connectée.",
+        answer: "Le serveur et l’extension, oui : d’après l’éditeur, le processus d’arrière-plan n’écoute que sur 127.0.0.1. Aucun modèle n’est fourni, le trajet du contenu dépend donc de l’application d’IA connectée. Son atout, selon l’éditeur : après une seule autorisation, les agents utilisent votre vrai navigateur connecté.",
         bullets: [
           "Fonctionne avec Chrome et d’autres navigateurs Chromium comme Edge et Brave, pas avec Firefox.",
           "Le serveur MCP exige Node.js 20 ou plus récent.",
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: "Browser MCPはローカルで動きますか？",
-        answer: "提供元によると、一度の許可だけでエージェントがログイン済みの実際のブラウザを使える点が強みです。サーバーと拡張機能はローカルで動きます。提供元によると常駐プロセスは127.0.0.1のみで待ち受けます。モデルは含まれないため、ページ内容の行き先は接続するAIアプリ次第です。",
+        answer: "サーバーと拡張機能はローカルで動きます。提供元によると常駐プロセスは127.0.0.1のみで待ち受けます。モデルは含まれないため、ページ内容の行き先は接続するAIアプリ次第です。提供元によると、一度の許可だけでエージェントがログイン済みの実際のブラウザを使える点が強みです。",
         bullets: [
           "ChromeやEdge、BraveなどのChromium系ブラウザで動作し、Firefoxは非対応です。",
           "MCPサーバーにはNode.js 20以降が必要です。",
@@ -1894,11 +1894,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
     heroImage: "/images/browser-mcp-review-hero-pt.webp",
-    title: "Browser MCP Review: agentes no seu Chrome já conectado",
-    seoTitle: "Browser MCP Review: agentes no seu Chrome já conectado",
+    title: "Análise do Browser MCP: agentes no seu Chrome já conectado",
+    seoTitle: "Análise do Browser MCP: agentes no seu Chrome já conectado",
     intro: "O Browser MCP é uma extensão de código aberto para o Chrome com um servidor MCP que permite que apps de IA como Claude Code, Cursor ou VS Code usem o seu próprio navegador, com as contas já conectadas. O responsável é a [Road to Ramen LLC](https://browsermcp.io/terms). Esta análise se baseia no site e na documentação oficiais, no repositório de código, no registro npm e na página da Chrome Web Store, lidos em 25 de dezembro de 2026.",
-    metaDescription: "Browser MCP Review: apps de IA trabalham no seu Chrome já conectado, em abas que você vê e interrompe. Instalação, dados, arquivos e alternativas.",
-    twitterDescription: "Browser MCP Review: apps de IA trabalham no seu Chrome já conectado, em abas que você vê e interrompe. Instalação, dados, arquivos e alternativas.",
+    metaDescription: "Análise do Browser MCP: apps de IA trabalham no seu Chrome já conectado, em abas que você vê e interrompe. Instalação, dados, arquivos e alternativas.",
+    twitterDescription: "Análise do Browser MCP: apps de IA trabalham no seu Chrome já conectado, em abas que você vê e interrompe. Instalação, dados, arquivos e alternativas.",
     audience: "Usuários de apps de IA compatíveis com MCP que querem saber o que o Browser MCP alcança no computador e o que sai dele.",
     readTime: "5 min de leitura",
     educationalLevel: "Intermediate",
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: "O Browser MCP roda localmente?",
-        answer: "O ponto forte, segundo o fabricante: após uma única aprovação, os agentes usam o seu navegador real com as contas conectadas. O servidor e a extensão, sim: segundo o fabricante, o processo em segundo plano escuta apenas em 127.0.0.1. Não há modelo incluído, então o destino do conteúdo depende do app de IA conectado.",
+        answer: "O servidor e a extensão, sim: segundo o fabricante, o processo em segundo plano escuta apenas em 127.0.0.1. Não há modelo incluído, então o destino do conteúdo depende do app de IA conectado. O ponto forte, segundo o fabricante: após uma única aprovação, os agentes usam o seu navegador real com as contas conectadas.",
         bullets: [
           "Funciona com o Chrome e outros navegadores Chromium, como Edge e Brave, mas não com o Firefox.",
           "O servidor MCP exige Node.js 20 ou mais recente.",
@@ -2280,7 +2280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: "هل يعمل Browser MCP محلياً؟",
-        answer: "ميزته بحسب المطوّر أن الوكلاء يستخدمون متصفحك الحقيقي بجلساتك بعد موافقة واحدة. الخادم والإضافة نعم: بحسب المطوّر لا تستمع العملية الخلفية إلا على 127.0.0.1. ولا يتضمن نموذجاً، لذا يتوقف مصير محتوى الصفحات على تطبيق الذكاء الاصطناعي الذي تربطه.",
+        answer: "الخادم والإضافة نعم: بحسب المطوّر لا تستمع العملية الخلفية إلا على 127.0.0.1. ولا يتضمن نموذجاً، لذا يتوقف مصير محتوى الصفحات على تطبيق الذكاء الاصطناعي الذي تربطه. ميزته بحسب المطوّر أن الوكلاء يستخدمون متصفحك الحقيقي بجلساتك بعد موافقة واحدة.",
         bullets: [
           "يعمل مع Chrome ومتصفحات Chromium الأخرى مثل Edge وBrave، لا مع Firefox.",
           "يحتاج خادم MCP إلى Node.js بالإصدار 20 أو أحدث.",
@@ -2641,7 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: "Browser MCP 是在本地运行的吗？",
-        answer: "据开发方介绍，其优势在于只需批准一次，代理即可使用你真实的已登录浏览器。服务器和扩展是：开发方称后台进程只监听 127.0.0.1。它不含模型，所以页面内容流向哪里取决于你连接的 AI 应用。",
+        answer: "服务器和扩展是：开发方称后台进程只监听 127.0.0.1。它不含模型，所以页面内容流向哪里取决于你连接的 AI 应用。据开发方介绍，其优势在于只需批准一次，代理即可使用你真实的已登录浏览器。",
         bullets: [
           "支持 Chrome 以及 Edge、Brave 等 Chromium 浏览器，不支持 Firefox。",
           "MCP 服务器需要 Node.js 20 或更高版本。",
@@ -3002,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: "Browser MCP는 로컬에서 실행됩니까?",
-        answer: "개발사에 따르면 한 번만 승인하면 에이전트가 로그인된 실제 브라우저를 사용하는 것이 강점입니다. 서버와 확장 프로그램은 그렇습니다. 개발사에 따르면 백그라운드 프로세스는 127.0.0.1에서만 수신합니다. 모델은 포함되지 않으므로 페이지 내용이 어디로 가는지는 연결한 AI 앱에 달려 있습니다.",
+        answer: "서버와 확장 프로그램은 그렇습니다. 개발사에 따르면 백그라운드 프로세스는 127.0.0.1에서만 수신합니다. 모델은 포함되지 않으므로 페이지 내용이 어디로 가는지는 연결한 AI 앱에 달려 있습니다. 개발사에 따르면 한 번만 승인하면 에이전트가 로그인된 실제 브라우저를 사용하는 것이 강점입니다.",
         bullets: [
           "Chrome과 Edge, Brave 같은 Chromium 브라우저에서 작동하며 Firefox는 지원하지 않습니다.",
           "MCP 서버에는 Node.js 20 이상이 필요합니다.",

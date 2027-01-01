@@ -490,7 +490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Windows",
       "Linux"
     ],
-    leadAnswerBlock: "**Crush ist ein kostenloser Coding-Agent im Terminal, der die [Modelle eines lokalen Servers](https://crush.charm.land/providers/local) wie Ollama, llama.cpp oder LM Studio automatisch findet.** Er arbeitet auch mit Cloud-APIs, und Sie können das Modell mitten in der Sitzung wechseln. **Vor dem Firmeneinsatz zwei Punkte prüfen: Die Lizenz ist FSL-1.1-MIT, also quelloffen einsehbar, und Nutzungsmetriken sind an, bis Sie sie abschalten.**",
+    leadAnswerBlock: "**Crush ist ein kostenloser Coding-Agent im Terminal, der die [Modelle eines lokalen Servers](https://crush.charm.land/providers/local) wie Ollama, llama.cpp oder LM Studio automatisch findet.** Er arbeitet auch mit Cloud-APIs, und Sie können das Modell mitten in der Sitzung wechseln. **Vor dem Firmeneinsatz zwei Punkte prüfen: Die Lizenz ist FSL-1.1-MIT, also „source-available“ mit einsehbarem Code, und Nutzungsmetriken sind an, bis Sie sie abschalten.**",
     quickAnswerTop: {
       de: {
         question: "Kann Crush ein lokales Modell nutzen?",

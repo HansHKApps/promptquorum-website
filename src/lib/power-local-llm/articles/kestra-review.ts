@@ -536,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: "Kann Kestra ein lokales KI-Modell nutzen?",
-        answer: "Ja: Die Dokumentation nennt Ollama als Anbieter für den AI Copilot in der Open-Source-Edition, der Copilot kann Flows also mit deinem eigenen Modell schreiben und ändern.",
+        answer: "Ja: Die Dokumentation nennt Ollama als Anbieter für den AI Copilot in der Open-Source-Edition, der Copilot kann Flows also mit Ihrem eigenen Modell schreiben und ändern.",
         bullets: [
           "Ein Docker-Befehl startet eine lokale Instanz.",
           "Mindestens 2 vCPUs und 4 GiB Arbeitsspeicher.",

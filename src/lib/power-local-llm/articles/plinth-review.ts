@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "What We Could Not Verify",
+        label: "Check Before You Rely on It",
         anchor: "who-should-not-use"
       },
       {
@@ -172,12 +172,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install Plinth",
         content: "**Plinth is young software with an unsigned Windows installer and engines the maker only ran on one graphics card; check the SHA-256 and read the sharing settings before you rely on it.**",
         items: [
-          "What the quick install does not show: per the [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), the Windows installer has no code signature, there is no macOS version, and Linux was tested on Ubuntu 24.04 in WSL2 only.",
+          "Installer and platforms: per the [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), the Windows installer has no code signature, there is no macOS version, and Linux was tested on Ubuntu 24.04 in WSL2 only.",
           "Known limit: per the [engine notes](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md), Strata, PolyStrata and Basalt were only run on one RTX 5070 Ti 16 GB with one model; AMD, Intel and CUDA 12 packages were downloaded and checked but never run on those cards.",
           "Sharing: LAN access is off by default; per the [privacy notes](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md), when you turn it on it needs no key by default and travels over plain HTTP, so use it only on a network you trust.",
           "Alternatives: [LM Studio](/power-local-llm/lm-studio-review), [Ollama](/power-local-llm/ollama-review), [Jan](/power-local-llm/jan-review) or [Strata](/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -605,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Was wir nicht überprüfen konnten",
+        label: "Vor dem Einsatz prüfen",
         anchor: "who-should-not-use"
       },
       {
@@ -663,12 +662,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Bevor Sie Plinth installieren",
         content: "**Plinth ist junge Software mit unsigniertem Windows-Installer und Engines, die der Hersteller nur auf einer Grafikkarte ausgeführt hat; prüfen Sie den SHA-256-Wert und die Freigabeeinstellungen, bevor Sie sich darauf verlassen.**",
         items: [
-          "Was die schnelle Installation nicht zeigt: Laut [README](https://github.com/Scorp1o117/plinth/blob/main/README.md) hat der Windows-Installer keine Code-Signatur, es gibt keine macOS-Version, und Linux wurde nur unter Ubuntu 24.04 in WSL2 getestet.",
+          "Installer und Plattformen: Laut [README](https://github.com/Scorp1o117/plinth/blob/main/README.md) hat der Windows-Installer keine Code-Signatur, es gibt keine macOS-Version, und Linux wurde nur unter Ubuntu 24.04 in WSL2 getestet.",
           "Bekannte Grenze: Laut den [Engine-Hinweisen](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md) liefen Strata, PolyStrata und Basalt nur auf einer RTX 5070 Ti mit 16 GB und einem Modell; AMD-, Intel- und CUDA-12-Pakete wurden geladen und geprüft, aber nie auf diesen Karten ausgeführt.",
           "Freigabe: Der LAN-Zugriff ist standardmäßig aus; laut den [Datenschutzhinweisen](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md) braucht er nach dem Einschalten standardmäßig keinen Schlüssel und läuft über unverschlüsseltes HTTP, nutzen Sie ihn also nur in einem vertrauenswürdigen Netz.",
           "Alternativen: [LM Studio](/de/power-local-llm/lm-studio-review), [Ollama](/de/power-local-llm/ollama-review), [Jan](/de/power-local-llm/jan-review) oder [Strata](/de/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -935,8 +933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Easiest Desktop Apps",
-    title: "Plinth Review: comprueba y sirve modelos locales",
-    seoTitle: "Plinth Review: comprueba y sirve modelos locales",
+    title: "Reseña de Plinth: comprueba y sirve modelos locales",
+    seoTitle: "Reseña de Plinth: comprueba y sirve modelos locales",
     intro: "Plinth 0.2.9 es una app de escritorio gratuita de SC117 para Windows y Linux que lee la cabecera de un archivo de modelo, te dice si cabe en tu PC, lo descarga, lo inicia con uno de cuatro motores y ofrece APIs locales compatibles con OpenAI y Anthropic. Esta reseña se basa en el [sitio oficial](https://plinth.sc117.org/?lang=en), el [repositorio de GitHub](https://github.com/Scorp1o117/plinth) y la versión v0.2.9, consultados el 1 de enero de 2027.",
     metaDescription: "Plinth es una app gratuita de código abierto para Windows y Linux que comprueba si un modelo cabe en tu PC, lo descarga y lo sirve por API locales.",
     twitterDescription: "Plinth es una app gratuita de código abierto para Windows y Linux que comprueba si un modelo cabe en tu PC, lo descarga y lo sirve por API locales.",
@@ -1024,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Lo que no pudimos verificar",
+        label: "Qué comprobar antes de confiar en él",
         anchor: "who-should-not-use"
       },
       {
@@ -1082,12 +1080,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar Plinth",
         content: "**Plinth es un software joven con instalador de Windows sin firmar y motores que su autor solo ejecutó en una tarjeta gráfica; comprueba el SHA-256 y revisa los ajustes de uso compartido antes de depender de él.**",
         items: [
-          "Lo que no muestra una instalación rápida: según el [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), el instalador de Windows no tiene firma de código, no hay versión para macOS y Linux solo se probó en Ubuntu 24.04 dentro de WSL2.",
+          "Instalador y plataformas: según el [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), el instalador de Windows no tiene firma de código, no hay versión para macOS y Linux solo se probó en Ubuntu 24.04 dentro de WSL2.",
           "Límite conocido: según las [notas de los motores](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md), Strata, PolyStrata y Basalt solo se ejecutaron en una RTX 5070 Ti de 16 GB con un modelo; los paquetes para AMD, Intel y CUDA 12 se descargaron y comprobaron, pero nunca se ejecutaron en esas tarjetas.",
           "Compartir: el acceso por LAN está desactivado por defecto; según las [notas de privacidad](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md), al activarlo no pide clave por defecto y viaja por HTTP sin cifrar, así que úsalo solo en una red de confianza.",
           "Alternativas: [LM Studio](/es/power-local-llm/lm-studio-review), [Ollama](/es/power-local-llm/ollama-review), [Jan](/es/power-local-llm/jan-review) o [Strata](/es/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -1354,8 +1351,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Easiest Desktop Apps",
-    title: "Plinth Review : vérifier et servir des modèles locaux",
-    seoTitle: "Plinth Review : vérifier et servir des modèles locaux",
+    title: "Avis Plinth : vérifier et servir des modèles locaux",
+    seoTitle: "Avis Plinth : vérifier et servir des modèles locaux",
     intro: "Plinth 0.2.9 est une application de bureau gratuite de SC117 pour Windows et Linux qui lit l’en-tête d’un fichier de modèle, vous dit s’il tient sur votre PC, le télécharge, le lance avec l’un de quatre moteurs et expose des API locales compatibles OpenAI et Anthropic. Cet article s’appuie sur le [site officiel](https://plinth.sc117.org/?lang=en), le [dépôt GitHub](https://github.com/Scorp1o117/plinth) et la version v0.2.9, consultés le 1er janvier 2027.",
     metaDescription: "Plinth est une appli open source gratuite pour Windows et Linux qui vérifie si un modèle tient sur votre PC, le télécharge et le sert par API locale.",
     twitterDescription: "Plinth est une appli open source gratuite pour Windows et Linux qui vérifie si un modèle tient sur votre PC, le télécharge et le sert par API locale.",
@@ -1443,7 +1440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "Ce que nous n’avons pas pu vérifier",
+        label: "À vérifier avant de s’y fier",
         anchor: "who-should-not-use"
       },
       {
@@ -1501,12 +1498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer Plinth",
         content: "**Plinth est un logiciel jeune, avec un installateur Windows non signé et des moteurs que l’auteur n’a fait tourner que sur une carte graphique ; vérifiez le SHA-256 et les réglages de partage avant de vous y fier.**",
         items: [
-          "Ce que l’installation rapide ne montre pas : selon le [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), l’installateur Windows n’a pas de signature de code, il n’existe pas de version macOS et Linux n’a été testé que sous Ubuntu 24.04 dans WSL2.",
+          "Installeur et plateformes : selon le [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), l’installateur Windows n’a pas de signature de code, il n’existe pas de version macOS et Linux n’a été testé que sous Ubuntu 24.04 dans WSL2.",
           "Limite connue : selon les [notes sur les moteurs](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md), Strata, PolyStrata et Basalt n’ont tourné que sur une RTX 5070 Ti de 16 Go avec un modèle ; les paquets AMD, Intel et CUDA 12 ont été téléchargés et vérifiés, mais jamais exécutés sur ces cartes.",
           "Partage : l’accès réseau local est désactivé par défaut ; selon les [notes de confidentialité](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md), une fois activé il n’exige pas de clé par défaut et circule en HTTP non chiffré : réservez-le à un réseau de confiance.",
           "Alternatives : [LM Studio](/fr/power-local-llm/lm-studio-review), [Ollama](/fr/power-local-llm/ollama-review), [Jan](/fr/power-local-llm/jan-review) ou [Strata](/fr/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -1862,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "確認できなかったこと",
+        label: "使う前に確認すること",
         anchor: "who-should-not-use"
       },
       {
@@ -1920,12 +1916,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Plinthをインストールする前に",
         content: "**Plinthは登場して間もないソフトウェアで、Windowsインストーラーは署名がなく、エンジンは開発者が1枚のグラフィックスカードでしか動かしていません。頼る前にSHA-256と共有設定を確認してください。**",
         items: [
-          "簡単なインストールでは分からない点：[README](https://github.com/Scorp1o117/plinth/blob/main/README.ja.md)によると、Windowsインストーラーにはコード署名がなく、macOS版はなく、LinuxはWSL2上のUbuntu 24.04でのみテストされています。",
+          "インストーラーと対応環境：[README](https://github.com/Scorp1o117/plinth/blob/main/README.ja.md)によると、Windowsインストーラーにはコード署名がなく、macOS版はなく、LinuxはWSL2上のUbuntu 24.04でのみテストされています。",
           "既知の制限：[エンジンの説明](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md)によると、Strata、PolyStrata、BasaltはRTX 5070 Ti 16 GB 1枚と1つのモデルでしか動かしておらず、AMD、Intel、CUDA 12用パッケージはダウンロードと検証までで、そのカード上では実行されていません。",
           "共有：LAN接続は既定でオフです。[プライバシーの説明](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md)によると、オンにしても既定ではキーが不要で、暗号化されないHTTPで通信するため、信頼できるネットワークでのみ使ってください。",
           "代替：[LM Studio](/ja/power-local-llm/lm-studio-review)、[Ollama](/ja/power-local-llm/ollama-review)、[Jan](/ja/power-local-llm/jan-review)、[Strata](/ja/power-local-llm/strata-review)。"
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -2192,8 +2187,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Easiest Desktop Apps",
-    title: "Plinth Review: verifique e execute modelos locais",
-    seoTitle: "Plinth Review: verifique e execute modelos locais",
+    title: "Análise do Plinth: verifique e execute modelos locais",
+    seoTitle: "Análise do Plinth: verifique e execute modelos locais",
     intro: "O Plinth 0.2.9 é um app de desktop gratuito da SC117 para Windows e Linux que lê o cabeçalho de um arquivo de modelo, diz se ele cabe no seu PC, baixa, inicia com um de quatro motores e oferece APIs locais compatíveis com OpenAI e Anthropic. Esta análise se baseia no [site oficial](https://plinth.sc117.org/?lang=en), no [repositório do GitHub](https://github.com/Scorp1o117/plinth) e na versão v0.2.9, consultados em 1º de janeiro de 2027.",
     metaDescription: "Plinth é um app gratuito de código aberto para Windows e Linux que verifica se um modelo cabe no seu PC, baixa e o serve aos seus apps por APIs locais.",
     twitterDescription: "Plinth é um app gratuito de código aberto para Windows e Linux que verifica se um modelo cabe no seu PC, baixa e o serve aos seus apps por APIs locais.",
@@ -2281,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "O que não conseguimos verificar",
+        label: "O que checar antes de confiar nele",
         anchor: "who-should-not-use"
       },
       {
@@ -2339,12 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o Plinth",
         content: "**O Plinth é um software jovem com instalador do Windows sem assinatura e motores que o autor só rodou em uma placa de vídeo; confira o SHA-256 e as configurações de compartilhamento antes de depender dele.**",
         items: [
-          "O que a instalação rápida não mostra: segundo o [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), o instalador do Windows não tem assinatura de código, não há versão para macOS e o Linux só foi testado no Ubuntu 24.04 dentro do WSL2.",
+          "Instalador e plataformas: segundo o [README](https://github.com/Scorp1o117/plinth/blob/main/README.md), o instalador do Windows não tem assinatura de código, não há versão para macOS e o Linux só foi testado no Ubuntu 24.04 dentro do WSL2.",
           "Limite conhecido: segundo as [notas dos motores](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md), Strata, PolyStrata e Basalt só rodaram em uma RTX 5070 Ti de 16 GB com um modelo; os pacotes para AMD, Intel e CUDA 12 foram baixados e conferidos, mas nunca rodaram nessas placas.",
           "Compartilhamento: o acesso pela LAN vem desativado; segundo as [notas de privacidade](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md), ao ativá-lo ele não exige chave por padrão e trafega em HTTP sem criptografia, então use apenas em uma rede de confiança.",
           "Alternativas: [LM Studio](/pt/power-local-llm/lm-studio-review), [Ollama](/pt/power-local-llm/ollama-review), [Jan](/pt/power-local-llm/jan-review) ou [Strata](/pt/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -2700,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "ما لم نتمكن من التحقق منه",
+        label: "تحقّق قبل الاعتماد عليه",
         anchor: "who-should-not-use"
       },
       {
@@ -2758,12 +2752,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت Plinth",
         content: "**Plinth برنامج حديث بمثبّت Windows غير موقّع ومحركات لم يشغّلها الصانع إلا على بطاقة رسوميات واحدة؛ تحقق من SHA-256 وراجع إعدادات المشاركة قبل الاعتماد عليه.**",
         items: [
-          "ما لا يظهره التثبيت السريع: بحسب [README](https://github.com/Scorp1o117/plinth/blob/main/README.md)، مثبّت Windows بلا توقيع برمجي، ولا توجد نسخة macOS، واختُبر Linux على Ubuntu 24.04 داخل WSL2 فقط.",
+          "المثبّت والأنظمة: بحسب [README](https://github.com/Scorp1o117/plinth/blob/main/README.md)، مثبّت Windows بلا توقيع برمجي، ولا توجد نسخة macOS، واختُبر Linux على Ubuntu 24.04 داخل WSL2 فقط.",
           "حد معروف: بحسب [ملاحظات المحركات](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md)، لم تُشغَّل Strata وPolyStrata وBasalt إلا على RTX 5070 Ti بذاكرة 16 غيغابايت وبنموذج واحد؛ ونُزّلت حزم AMD وIntel وCUDA 12 وفُحصت لكنها لم تُشغَّل قط على تلك البطاقات.",
           "المشاركة: الوصول عبر الشبكة المحلية معطّل افتراضيًا؛ وبحسب [ملاحظات الخصوصية](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md)، لا يطلب مفتاحًا افتراضيًا عند تفعيله ويعمل عبر HTTP غير مشفّر، فاستخدمه في شبكة موثوقة فقط.",
           "البدائل: [LM Studio](/ar/power-local-llm/lm-studio-review) أو [Ollama](/ar/power-local-llm/ollama-review) أو [Jan](/ar/power-local-llm/jan-review) أو [Strata](/ar/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -3119,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "我们无法核实的内容",
+        label: "使用前请确认",
         anchor: "who-should-not-use"
       },
       {
@@ -3177,12 +3170,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 Plinth 之前",
         content: "**Plinth 是较新的软件，Windows 安装包未签名，引擎也只在一块显卡上被开发者运行过；依赖它之前，先核对 SHA-256 并查看共享设置。**",
         items: [
-          "快速安装看不到的内容：据 [README](https://github.com/Scorp1o117/plinth/blob/main/README.zh-CN.md)，Windows 安装包没有代码签名，没有 macOS 版，Linux 只在 WSL2 的 Ubuntu 24.04 上测过。",
+          "安装程序与平台：据 [README](https://github.com/Scorp1o117/plinth/blob/main/README.zh-CN.md)，Windows 安装包没有代码签名，没有 macOS 版，Linux 只在 WSL2 的 Ubuntu 24.04 上测过。",
           "已知限制：据[引擎说明](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.zh-CN.md)，Strata、PolyStrata 和 Basalt 只在一块 16 GB 的 RTX 5070 Ti 上用一个模型跑过；AMD、Intel 和 CUDA 12 的软件包只下载并校验过，从未在这些显卡上运行。",
           "共享：局域网访问默认关闭；据[隐私说明](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.zh-CN.md)，开启后默认不要求密钥，且通过未加密的 HTTP 传输，因此只应在可信网络中使用。",
           "替代方案：[LM Studio](/zh/power-local-llm/lm-studio-review)、[Ollama](/zh/power-local-llm/ollama-review)、[Jan](/zh/power-local-llm/jan-review)或[Strata](/zh/power-local-llm/strata-review)。"
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
@@ -3538,7 +3530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         anchor: "who-should-use"
       },
       {
-        label: "확인하지 못한 것",
+        label: "믿고 쓰기 전에 확인할 것",
         anchor: "who-should-not-use"
       },
       {
@@ -3596,12 +3588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Plinth 설치 전에",
         content: "**Plinth는 비교적 새로운 소프트웨어로 Windows 설치 파일에 서명이 없고 엔진은 개발자가 그래픽카드 한 장에서만 실행했습니다. 의지하기 전에 SHA-256과 공유 설정을 확인하세요.**",
         items: [
-          "간단한 설치에서는 보이지 않는 점: [README](https://github.com/Scorp1o117/plinth/blob/main/README.ko.md)에 따르면 Windows 설치 파일에는 코드 서명이 없고 macOS 버전은 없으며 Linux는 WSL2의 Ubuntu 24.04에서만 테스트되었습니다.",
+          "설치 파일과 플랫폼: [README](https://github.com/Scorp1o117/plinth/blob/main/README.ko.md)에 따르면 Windows 설치 파일에는 코드 서명이 없고 macOS 버전은 없으며 Linux는 WSL2의 Ubuntu 24.04에서만 테스트되었습니다.",
           "알려진 한계: [엔진 설명](https://github.com/Scorp1o117/plinth/blob/main/docs/engines.md)에 따르면 Strata, PolyStrata, Basalt는 16 GB RTX 5070 Ti 한 장과 모델 하나로만 실행되었고, AMD, Intel, CUDA 12 패키지는 내려받아 확인만 했을 뿐 해당 카드에서는 실행하지 않았습니다.",
           "공유: LAN 접속은 기본적으로 꺼져 있습니다. [개인정보 설명](https://github.com/Scorp1o117/plinth/blob/main/docs/network-and-privacy.md)에 따르면 켜도 기본적으로 키가 필요 없고 암호화되지 않은 HTTP로 통신하므로 신뢰할 수 있는 네트워크에서만 쓰세요.",
           "대안: [LM Studio](/ko/power-local-llm/lm-studio-review), [Ollama](/ko/power-local-llm/ollama-review), [Jan](/ko/power-local-llm/jan-review), [Strata](/ko/power-local-llm/strata-review)."
-        ],
-        note: ""
+        ]
       },
       overview: {
         id: "what-is-plinth",
