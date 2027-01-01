@@ -1623,3 +1623,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-24,batch6-s4,/balcony-solar/how-to-register-balcony-solar,1941,1968,46,19,2.4,1.0,0,52f4a7cc1,40d1c78c4,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
 2026-12-24,batch6-s4,/balcony-solar/how-balcony-solar-became-legal-in-the-us,5339,5487,298,150,5.6,2.8,0,52f4a7cc1,174e9bbb3,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
 2026-12-24,batch6,/balcony-solar/best-balcony-solar-microinverters,2116,2711,784,189,37.1,8.9,5,716566063,a8ddb825d,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
+2027-01-01,ai-computers,https://www.promptquorum.com/local-llms/nvidia-dgx-spark-local-ai-workstation,2073,2432,742,383,35.8,18.5,95,391309dfe,f78b5b0d9,added,2,3,dgx spark price|nvidia dgx spark price

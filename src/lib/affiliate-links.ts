@@ -191,6 +191,51 @@ export function getAffiliateProduct(key: AffiliateProductKey): AffiliateProduct 
   return product
 }
 
+// ── AI computer buy links (machine pages under /local-llms/) ─────────────────
+// One place for every machine's maker and shop links, keyed machine -> shop ->
+// page language. Plain links: no affiliate IDs. Add IDs here when contracts exist;
+// rel="sponsored" and the disclosure then follow from the URL (tracking/affiliate.ts).
+// A click sends machine (product_name), shop (partner), page and language to Umami.
+const MACHINES = {
+  'nvidia-dgx-spark': {
+    name: 'NVIDIA DGX Spark',
+    shops: {
+      nvidia: {
+        en: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/',
+        de: 'https://www.nvidia.com/de-de/products/workstations/dgx-spark/',
+        fr: 'https://www.nvidia.com/fr-fr/products/workstations/dgx-spark/',
+        ja: 'https://www.nvidia.com/ja-jp/products/workstations/dgx-spark/',
+        zh: 'https://www.nvidia.com/zh-cn/products/workstations/dgx-spark/',
+        es: 'https://www.nvidia.com/es-es/products/workstations/dgx-spark/',
+        pt: 'https://www.nvidia.com/pt-br/products/workstations/dgx-spark/',
+        ko: 'https://www.nvidia.com/ko-kr/products/workstations/dgx-spark/',
+      },
+      geizhals: {
+        de: 'https://geizhals.de/pny-nvidia-dgx-spark-dgxspark-founedit-eu-a3552134.html',
+      },
+      iamnuc: {
+        fr: 'https://iamnuc.com/fr/dgx-spark/23810-dgx-spark-3760153658165.html',
+      },
+      pccomponentes: {
+        es: 'https://www.pccomponentes.com/mini-pc-pc-sobremesa-nvidia-dgx-spark-gb10-128gb-4tb-ssd-nvidia-blackwell-dgx-os-wifi7-bluetooth-54',
+      },
+      danawa: {
+        ko: 'https://prod.danawa.com/info/?pcode=122686466',
+      },
+    },
+  },
+} as const
+
+export type MachineKey = keyof typeof MACHINES
+
+/** Buy-box link entry for a machine page. Throws when the shop has no link for that language. */
+export function machineBuyLink(machine: MachineKey, shop: string, lang: string, label: string) {
+  const { name, shops } = MACHINES[machine]
+  const url = (shops as Record<string, Record<string, string>>)[shop]?.[lang]
+  if (!url) throw new Error(`No buy link for ${machine} / ${shop} / ${lang}`)
+  return { url, productName: name, productCategory: 'ai-computer', label }
+}
+
 // Per-link disclosure marker rendered beside each product link, so the
 // commercial nature is clear at the point of click (EU/EEA transparency).
 //
