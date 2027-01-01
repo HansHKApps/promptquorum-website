@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Related Reading',
         items: [
-          '[Best GPU Under $500 for Local LLMs](/local-llms/best-gpu-for-llm-inference-under-500): used RTX 3060 12GB first, Arc B580 second, used RX 7800 XT third (editorial)',
+          '[Best GPU Under $500 for Local LLMs](/local-llms/best-gpu-for-llm-inference-under-500): used RTX 3060 12GB first, Arc B580 second (editorial)',
           '[Which GPU Near $600 for Local LLMs?](/prompt-bites/best-gpu-under-600-local-llm): an RTX 4060 Ti 16GB only if you find it near $600 (editorial)',
           '[Best Ollama Models for RTX 3060 12GB](/prompt-bites/best-ollama-models-rtx-3060-12gb): what to run once you have the card',
           '[GPU Buying Guide for Local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm): options across other budgets',
@@ -361,7 +361,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Weiterführende Artikel',
         items: [
-          '[Beste GPU unter 500 $ für lokale LLMs](/de/local-llms/best-gpu-for-llm-inference-under-500): gebrauchte RTX 3060 12GB vorn, Arc B580 auf Platz zwei, gebrauchte RX 7800 XT auf Platz drei (redaktionell)',
+          '[Beste GPU unter 500 $ für lokale LLMs](/de/local-llms/best-gpu-for-llm-inference-under-500): gebrauchte RTX 3060 12GB vorn, Arc B580 auf Platz zwei (redaktionell)',
           '[Welche GPU um 600 $ für lokale LLMs?](/de/prompt-bites/best-gpu-under-600-local-llm): eine RTX 4060 Ti 16GB nur, wenn Sie sie nahe 600 $ finden (redaktionell)',
           '[Beste Ollama-Modelle für RTX 3060 12GB](/de/prompt-bites/best-ollama-models-rtx-3060-12gb): was nach dem Kauf läuft',
           '[GPU-Kaufberatung für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm): Optionen für andere Budgets',
@@ -544,7 +544,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Lectures complémentaires',
         items: [
-          '[Meilleur GPU à moins de 500 $ pour LLM locaux](/fr/local-llms/best-gpu-for-llm-inference-under-500) : RTX 3060 12 Go d’occasion en tête, Arc B580 deuxième, RX 7800 XT d’occasion troisième (choix éditorial)',
+          '[Meilleur GPU à moins de 500 $ pour LLM locaux](/fr/local-llms/best-gpu-for-llm-inference-under-500) : RTX 3060 12 Go d’occasion en tête, Arc B580 deuxième (choix éditorial)',
           '[Quel GPU autour de 600 $ pour les LLM locaux ?](/fr/prompt-bites/best-gpu-under-600-local-llm) : une RTX 4060 Ti 16 Go seulement si vous la trouvez près de 600 $ (choix éditorial)',
           '[Meilleurs modèles Ollama pour RTX 3060 12 Go](/fr/prompt-bites/best-ollama-models-rtx-3060-12gb) : que lancer une fois la carte en main',
           '[Guide d’achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm) : les options pour d’autres budgets',
@@ -728,7 +728,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '関連記事',
         items: [
-          '[500ドル以下のローカルLLM向けGPU](/ja/local-llms/best-gpu-for-llm-inference-under-500)：1位は中古RTX 3060 12GB、2位はArc B580、3位は中古RX 7800 XT（編集上の順位）',
+          '[500ドル以下のローカルLLM向けGPU](/ja/local-llms/best-gpu-for-llm-inference-under-500)：1位は中古RTX 3060 12GB、2位はArc B580（編集上の順位）',
           '[600ドル前後ならどのGPU？](/ja/prompt-bites/best-gpu-under-600-local-llm)：RTX 4060 Ti 16GBは600ドル近くで見つかる場合のみ（編集上の判断）',
           '[RTX 3060 12GB向けのOllamaモデル](/ja/prompt-bites/best-ollama-models-rtx-3060-12gb)：カードを手に入れたら試すモデル',
           '[ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm)：ほかの予算の選択肢',
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '相关阅读',
         items: [
-          '[500美元以内本地LLM显卡](/zh/local-llms/best-gpu-for-llm-inference-under-500)：第一为二手RTX 3060 12GB，第二为Arc B580，第三为二手RX 7800 XT（编辑排序）',
+          '[500美元以内本地LLM显卡](/zh/local-llms/best-gpu-for-llm-inference-under-500)：第一为二手RTX 3060 12GB，第二为Arc B580（编辑排序）',
           '[600美元左右该选哪款显卡？](/zh/prompt-bites/best-gpu-under-600-local-llm)：仅当RTX 4060 Ti 16GB接近600美元时才选它（编辑观点）',
           '[适合RTX 3060 12GB的Ollama模型](/zh/prompt-bites/best-ollama-models-rtx-3060-12gb)：拿到显卡后可以运行什么',
           '[本地LLM显卡购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm)：其他预算的选择',
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Lecturas relacionadas',
         items: [
-          '[Mejor GPU por menos de $500 para LLM locales](/es/local-llms/best-gpu-for-llm-inference-under-500): primero la RTX 3060 12GB usada, segunda la Arc B580 y tercera la RX 7800 XT usada (editorial)',
+          '[Mejor GPU por menos de $500 para LLM locales](/es/local-llms/best-gpu-for-llm-inference-under-500): primero la RTX 3060 12GB usada, segunda la Arc B580 (editorial)',
           '[¿Qué GPU cerca de $600 para LLM locales?](/es/prompt-bites/best-gpu-under-600-local-llm): una RTX 4060 Ti 16GB solo si la encuentras cerca de $600 (editorial)',
           '[Mejores modelos de Ollama para RTX 3060 12GB](/es/prompt-bites/best-ollama-models-rtx-3060-12gb): qué ejecutar cuando tengas la tarjeta',
           '[Guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm): opciones para otros presupuestos',
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'Leituras relacionadas',
         items: [
-          '[Melhor GPU abaixo de US$ 500 para LLMs locais](/pt/local-llms/best-gpu-for-llm-inference-under-500): RTX 3060 12GB usada em primeiro, Arc B580 em segundo e RX 7800 XT usada em terceiro (editorial)',
+          '[Melhor GPU abaixo de US$ 500 para LLMs locais](/pt/local-llms/best-gpu-for-llm-inference-under-500): RTX 3060 12GB usada em primeiro, Arc B580 em segundo (editorial)',
           '[Qual GPU perto de US$ 600 para LLMs locais?](/pt/prompt-bites/best-gpu-under-600-local-llm): uma RTX 4060 Ti 16GB só se você a encontrar perto de US$ 600 (editorial)',
           '[Melhores modelos do Ollama para RTX 3060 12GB](/pt/prompt-bites/best-ollama-models-rtx-3060-12gb): o que rodar depois de ter a placa',
           '[Guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm): opções para outros orçamentos',
@@ -1460,7 +1460,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: 'قراءات ذات صلة',
         items: [
-          '[أفضل بطاقة تحت 500 دولار للنماذج المحلية](/ar/local-llms/best-gpu-for-llm-inference-under-500): الأولى RTX 3060 12GB المستعملة، ثم Arc B580، ثم RX 7800 XT المستعملة (ترتيب تحريري)',
+          '[أفضل بطاقة تحت 500 دولار للنماذج المحلية](/ar/local-llms/best-gpu-for-llm-inference-under-500): الأولى RTX 3060 12GB المستعملة، ثم Arc B580 (ترتيب تحريري)',
           '[أي بطاقة قرب 600 دولار؟](/ar/prompt-bites/best-gpu-under-600-local-llm): ‏RTX 4060 Ti 16GB فقط إذا وجدتها قرب 600 دولار (رأي تحريري)',
           '[أفضل نماذج Ollama لبطاقة RTX 3060 12GB](/ar/prompt-bites/best-ollama-models-rtx-3060-12gb): ما تشغّله بعد اقتناء البطاقة',
           '[دليل شراء بطاقات الرسومات للنماذج المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm): خيارات لميزانيات أخرى',
@@ -1644,7 +1644,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'related',
         title: '관련 읽을거리',
         items: [
-          '[500달러 이하 로컬 LLM GPU](/ko/local-llms/best-gpu-for-llm-inference-under-500): 1순위 중고 RTX 3060 12GB, 2순위 Arc B580, 3순위 중고 RX 7800 XT(편집부 순위)',
+          '[500달러 이하 로컬 LLM GPU](/ko/local-llms/best-gpu-for-llm-inference-under-500): 1순위 중고 RTX 3060 12GB, 2순위 Arc B580 (편집부 순위)',
           '[600달러 안팎에서는 어떤 GPU입니까?](/ko/prompt-bites/best-gpu-under-600-local-llm): RTX 4060 Ti 16GB는 600달러에 가깝게 구할 때만(편집부 의견)',
           '[RTX 3060 12GB용 Ollama 모델](/ko/prompt-bites/best-ollama-models-rtx-3060-12gb): 카드를 구한 뒤 실행할 모델',
           '[로컬 LLM GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm): 다른 예산의 선택지',
