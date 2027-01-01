@@ -8,6 +8,7 @@
 // Not hands-on tested, no network capture. Last upstream update 2026-12-23 (GitHub release entry and last push) => under 90 days: no stale warning.
 // HQ flag NOT set: terms and refund policy name ActionNow, LLC but no page gives an address, country or governing law.
 // Price: free, so no local-currency prices apply (currency n/a in all locales). No star counts typed in the text. Voice cloning consent note and attributed safety-control statements in all 9 locales.
+// 2027-01-01 claim re-check: privacy policy now dated 2027-01-01 and covers all ActNow apps (paid ones send a computer identifier; AudioSmith none), wording narrowed to AudioSmith; NeuTTS Mini 1 runs on CPU/Neural Engine (not MLX) and is not in the README models table (changelog 0.5.5).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -155,8 +156,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Local route: the maker says all models run on your Mac’s GPU through MLX and work offline once downloaded.",
-          "Privacy: the maker’s privacy policy says the apps collect no usage data, crash reports or identifiers. Optional cloud translation or writing providers and a phone-calls feature are opt-in, according to the README.",
+          "Local route: the maker says the models run on your Mac (speech models through MLX on Apple silicon; NeuTTS Mini 1 on the CPU and Neural Engine) and work offline once downloaded.",
+          "Privacy: the maker’s privacy policy says AudioSmith collects no usage statistics, does not send crash reports by itself and sends no computer identifier. Optional cloud translation or writing providers and a phone-calls feature are opt-in, according to the README.",
           "Voice cloning needs the consent of the person whose voice is cloned (this is not legal advice).",
           "Models: most listed weights are Apache-2.0 or MIT, but OmniVoice is CC BY-NC 4.0 (non-commercial) and a few others add conditions of use.",
           "Code and price: AGPL-3.0 and free, according to the maker’s site; Apple silicon Macs with macOS 15 or later only.",
@@ -225,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribute: "Runs",
-            AudioSmith: "Local on Apple silicon (MLX)"
+            AudioSmith: "Local on Apple silicon"
           },
           {
             Attribute: "Voice cloning",
@@ -297,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Local Models and Your Data",
         content: [
-          "**The maker says speech is made and recognised on your Mac and that the engine never connects to the network.** Its [README](https://github.com/hehehai/AudioSmith) adds that the app needs no account and works offline once models are downloaded, and the [ActNow privacy policy](https://actnow.dev/legal/privacy) (last updated 26 December 2026) says the apps keep voices, recordings and results on your Mac and collect no usage data, crash reports or identifiers.",
+          "**The maker says speech is made and recognised on your Mac and that the engine never connects to the network.** Its [README](https://github.com/hehehai/AudioSmith) adds that the app needs no account and works offline once models are downloaded, and the [ActNow privacy policy](https://actnow.dev/legal/privacy) (last updated 1 January 2027) says AudioSmith keeps your voices, recordings and results on your computer unless you use a feature that sends them to a service you choose, collects no usage statistics and does not send crash reports by itself.",
           "**The app still uses the network for a few things, according to the README.** These are model downloads from Hugging Face or a mirror, ffmpeg and yt-dlp when you download them, videos from links you paste, a daily update check against actnow.dev, feedback you choose to send, and a cloud writing or translation provider only if you set one up. A setting limits writing help and translation to local models. The Calls feature, an AI phone agent, needs your own Twilio account and a public tunnel.",
           "The README says the local API listens on 127.0.0.1 unless you share it on your network with a PIN. The privacy policy says update checks are counted without being linked to you, using a keyed hash of the IP address. Downloading from the ActNow website involves an account and the website’s own data handling, described in the same policy."
         ]
@@ -314,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "Models and Their Licences",
         content: [
-          "**Model weights keep their own licences, separate from the AGPL-3.0 licence of the app.** The README lists the following; check each model’s own page before commercial use."
+          "**Model weights keep their own licences, separate from the AGPL-3.0 licence of the app.** The README lists the following, except NeuTTS Mini 1, which is taken from the 0.5.5 changelog; check each model’s own page before commercial use."
         ],
         columns: [
           "Model",
@@ -383,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Licence: "NeuTTS Open License 1.1 (revenue limit)"
           }
         ],
-        note: "Source: the Models table in the [README](https://github.com/hehehai/AudioSmith). The README says the app asks you to accept the OmniVoice licence before downloading it and asks you to review the ACE Music licence and acceptable use policy first. NeuTTS Mini 1 arrived in 0.5.5; its [licence](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) allows commercial use only below an annual revenue of one million US dollars."
+        note: "Sources: the Models table in the [README](https://github.com/hehehai/AudioSmith) and, for NeuTTS Mini 1, the [changelog](https://actnow.dev/audiosmith/changelog). The README says the app asks you to accept the OmniVoice licence before downloading it and asks you to review the ACE Music licence and acceptable use policy first. NeuTTS Mini 1 arrived in 0.5.5; its [licence](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) allows commercial use only below an annual revenue of one million US dollars."
       },
       usage: {
         id: "usage-examples",
@@ -532,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith on GitHub](https://github.com/hehehai/AudioSmith) — README, models table, privacy section, licence.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — installer files and release history.",
           "[ActNow download page](https://actnow.dev/download/audiosmith) — download and account requirement.",
-          "[ActNow privacy policy](https://actnow.dev/legal/privacy) — data handling, update checks, last updated 26 December 2026.",
+          "[ActNow privacy policy](https://actnow.dev/legal/privacy) — data handling, update checks, last updated 1 January 2027.",
           "[ActNow terms of service](https://actnow.dev/legal/terms) — company name, open-source apps.",
           "[ActNow refund policy](https://actnow.dev/legal/refunds) — company name on payments.",
           "[Release v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5) and the NeuTTS [licence text](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — newest release and licence condition."
@@ -686,8 +687,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Lokaler Weg: Laut Entwickler laufen alle Modelle über MLX auf der GPU Ihres Macs und funktionieren nach dem Herunterladen offline.",
-          "Datenschutz: Die Datenschutzerklärung des Entwicklers besagt, dass die Apps keine Nutzungsdaten, Absturzberichte oder Kennungen erheben. Optionale Cloud-Anbieter für Übersetzung oder Schreibhilfe und eine Telefonfunktion sind laut README freiwillig zuzuschalten.",
+          "Lokaler Weg: Laut Entwickler laufen die Modelle auf Ihrem Mac (die Sprachmodelle über MLX auf Apple Silicon, NeuTTS Mini 1 auf CPU und Neural Engine) und funktionieren nach dem Herunterladen offline.",
+          "Datenschutz: Laut der Datenschutzerklärung des Entwicklers erhebt AudioSmith keine Nutzungsstatistiken, sendet nicht von sich aus Absturzberichte und übermittelt keine Computerkennung. Optionale Cloud-Anbieter für Übersetzung oder Schreibhilfe und eine Telefonfunktion sind laut README freiwillig zuzuschalten.",
           "Das Klonen einer Stimme erfordert die Einwilligung der Person, deren Stimme geklont wird (keine Rechtsberatung).",
           "Modelle: Die meisten genannten Gewichte stehen unter Apache-2.0 oder MIT, doch OmniVoice steht unter CC BY-NC 4.0 (nichtkommerziell), und einige weitere haben Nutzungsbedingungen.",
           "Code und Preis: laut Website des Entwicklers AGPL-3.0 und kostenlos; nur Macs mit Apple Silicon und macOS 15 oder neuer.",
@@ -756,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Merkmal: "Läuft",
-            AudioSmith: "Lokal auf Apple Silicon (MLX)"
+            AudioSmith: "Lokal auf Apple Silicon"
           },
           {
             Merkmal: "Stimmklonen",
@@ -828,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Lokale Modelle und Ihre Daten",
         content: [
-          "**Laut Entwickler wird Sprache auf Ihrem Mac erzeugt und erkannt, und die Engine baut nie eine Verbindung zum Netzwerk auf.** Die [README](https://github.com/hehehai/AudioSmith) ergänzt, dass die App kein Konto braucht und nach dem Herunterladen der Modelle offline funktioniert; die [ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) (zuletzt aktualisiert am 26. Dezember 2026) besagt, dass die Apps Stimmen, Aufnahmen und Ergebnisse auf Ihrem Mac behalten und keine Nutzungsdaten, Absturzberichte oder Kennungen erheben.",
+          "**Laut Entwickler wird Sprache auf Ihrem Mac erzeugt und erkannt, und die Engine baut nie eine Verbindung zum Netzwerk auf.** Die [README](https://github.com/hehehai/AudioSmith) ergänzt, dass die App kein Konto braucht und nach dem Herunterladen der Modelle offline funktioniert; die [ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) (zuletzt aktualisiert am 1. Januar 2027) besagt, dass AudioSmith Ihre Stimmen, Aufnahmen und Ergebnisse auf Ihrem Computer behält, sofern Sie keine Funktion nutzen, die sie an einen von Ihnen gewählten Dienst sendet, keine Nutzungsstatistiken erhebt und Absturzberichte nicht von sich aus sendet.",
           "**Laut README nutzt die App das Netzwerk dennoch für einige Dinge.** Dazu gehören Modell-Downloads von Hugging Face oder einem Spiegelserver, ffmpeg und yt-dlp, wenn Sie sie herunterladen, Videos von eingefügten Links, eine tägliche Update-Prüfung bei actnow.dev, Feedback, das Sie selbst senden, sowie ein Cloud-Anbieter für Schreibhilfe oder Übersetzung nur, wenn Sie einen einrichten. Eine Einstellung beschränkt Schreibhilfe und Übersetzung auf lokale Modelle. Die Funktion „Calls“, ein KI-Telefonagent, braucht ein eigenes Twilio-Konto und einen öffentlichen Tunnel.",
           "Laut README lauscht die lokale API auf 127.0.0.1, sofern Sie sie nicht mit einer PIN in Ihrem Netzwerk freigeben. Die Datenschutzerklärung besagt, dass Update-Prüfungen gezählt werden, ohne sie mit Ihnen zu verknüpfen, über einen Hash der IP-Adresse mit Schlüssel. Der Download über die ActNow-Website bringt ein Konto und die eigene Datenverarbeitung der Website mit sich, die in derselben Erklärung beschrieben ist."
         ]
@@ -845,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "Modelle und ihre Lizenzen",
         content: [
-          "**Modellgewichte behalten ihre eigenen Lizenzen, unabhängig von der AGPL-3.0-Lizenz der App.** Die README listet die folgenden; prüfen Sie vor kommerzieller Nutzung die Seite des jeweiligen Modells."
+          "**Modellgewichte behalten ihre eigenen Lizenzen, unabhängig von der AGPL-3.0-Lizenz der App.** Die README listet die folgenden, außer NeuTTS Mini 1, das aus dem Changelog zu 0.5.5 stammt; prüfen Sie vor kommerzieller Nutzung die Seite des jeweiligen Modells."
         ],
         columns: [
           "Modell",
@@ -914,7 +915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Lizenz: "NeuTTS Open License 1.1 (Umsatzgrenze)"
           }
         ],
-        note: "Quelle: die Modelltabelle in der [README](https://github.com/hehehai/AudioSmith). Laut README bittet die App Sie, die OmniVoice-Lizenz vor dem Herunterladen zu akzeptieren, und bittet Sie, die ACE-Music-Lizenz und die Nutzungsrichtlinie vorher zu prüfen. NeuTTS Mini 1 kam mit 0.5.5; seine [Lizenz](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) erlaubt kommerzielle Nutzung nur unter 1 Million US-Dollar Jahresumsatz."
+        note: "Quellen: die Modelltabelle in der [README](https://github.com/hehehai/AudioSmith) und für NeuTTS Mini 1 das [Changelog](https://actnow.dev/audiosmith/changelog). Laut README bittet die App Sie, die OmniVoice-Lizenz vor dem Herunterladen zu akzeptieren, und bittet Sie, die ACE-Music-Lizenz und die Nutzungsrichtlinie vorher zu prüfen. NeuTTS Mini 1 kam mit 0.5.5; seine [Lizenz](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) erlaubt kommerzielle Nutzung nur unter 1 Million US-Dollar Jahresumsatz."
       },
       usage: {
         id: "usage-examples",
@@ -1063,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith auf GitHub](https://github.com/hehehai/AudioSmith) — README, Modelltabelle, Datenschutzabschnitt, Lizenz.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — Installationsdateien und Versionsverlauf.",
           "[ActNow-Downloadseite](https://actnow.dev/download/audiosmith) — Download und Kontopflicht.",
-          "[ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) — Datenverarbeitung, Update-Prüfungen, zuletzt aktualisiert am 26. Dezember 2026.",
+          "[ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) — Datenverarbeitung, Update-Prüfungen, zuletzt aktualisiert am 1. Januar 2027.",
           "[ActNow-Nutzungsbedingungen](https://actnow.dev/legal/terms) — Firmenname, Open-Source-Apps.",
           "[ActNow-Rückerstattungsrichtlinie](https://actnow.dev/legal/refunds) — Firmenname bei Zahlungen.",
           "[Release v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5) und der NeuTTS-[Lizenztext](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — neueste Version und Lizenzbedingung."
@@ -1217,8 +1218,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Vía local: el desarrollador dice que todos los modelos se ejecutan en la GPU de tu Mac mediante MLX y funcionan sin conexión una vez descargados.",
-          "Privacidad: la política de privacidad del desarrollador dice que las apps no recopilan datos de uso, informes de fallos ni identificadores. Los proveedores en la nube opcionales para traducción o redacción y una función de llamadas telefónicas son opcionales, según el README.",
+          "Vía local: el desarrollador dice que los modelos se ejecutan en tu Mac (los de voz mediante MLX en Apple silicon; NeuTTS Mini 1 en la CPU y el Neural Engine) y funcionan sin conexión una vez descargados.",
+          "Privacidad: la política de privacidad del desarrollador dice que AudioSmith no recopila estadísticas de uso, no envía por sí solo informes de fallos ni envía ningún identificador del equipo. Los proveedores en la nube opcionales para traducción o redacción y una función de llamadas telefónicas son opcionales, según el README.",
           "Clonar una voz requiere el consentimiento de la persona cuya voz se clona (esto no es asesoramiento legal).",
           "Modelos: la mayoría de los pesos listados son Apache-2.0 o MIT, pero OmniVoice es CC BY-NC 4.0 (no comercial) y algunos más añaden condiciones de uso.",
           "Código y precio: AGPL-3.0 y gratuito, según el sitio del desarrollador; solo Mac con Apple silicon y macOS 15 o posterior.",
@@ -1287,7 +1288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: "Se ejecuta",
-            AudioSmith: "En local en Apple silicon (MLX)"
+            AudioSmith: "En local en Apple silicon"
           },
           {
             Atributo: "Clonación de voz",
@@ -1359,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Modelos locales y tus datos",
         content: [
-          "**El desarrollador dice que la voz se genera y se reconoce en tu Mac y que el motor nunca se conecta a la red.** Su [README](https://github.com/hehehai/AudioSmith) añade que la app no necesita cuenta y funciona sin conexión una vez descargados los modelos, y la [política de privacidad de ActNow](https://actnow.dev/legal/privacy) (última actualización: 26 de diciembre de 2026) dice que las apps conservan voces, grabaciones y resultados en tu Mac y no recopilan datos de uso, informes de fallos ni identificadores.",
+          "**El desarrollador dice que la voz se genera y se reconoce en tu Mac y que el motor nunca se conecta a la red.** Su [README](https://github.com/hehehai/AudioSmith) añade que la app no necesita cuenta y funciona sin conexión una vez descargados los modelos, y la [política de privacidad de ActNow](https://actnow.dev/legal/privacy) (última actualización: 1 de enero de 2027) dice que AudioSmith conserva tus voces, grabaciones y resultados en tu equipo salvo que uses una función que los envíe a un servicio elegido por ti, no recopila estadísticas de uso y no envía informes de fallos por sí solo.",
           "**Según el README, la app sí usa la red para algunas cosas.** Son las descargas de modelos desde Hugging Face o un espejo, ffmpeg y yt-dlp cuando los descargas, vídeos de enlaces que pegas, una comprobación diaria de actualizaciones en actnow.dev, comentarios que decides enviar y un proveedor en la nube de redacción o traducción solo si lo configuras. Un ajuste limita la ayuda de redacción y la traducción a modelos locales. La función Calls, un agente telefónico de IA, necesita tu propia cuenta de Twilio y un túnel público.",
           "El README dice que la API local escucha en 127.0.0.1, salvo que la compartas en tu red con un PIN. La política de privacidad dice que las comprobaciones de actualización se cuentan sin vincularlas contigo, mediante un hash con clave de la dirección IP. Descargar desde el sitio de ActNow implica una cuenta y el tratamiento de datos propio del sitio, descrito en la misma política."
         ]
@@ -1376,7 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "Modelos y sus licencias",
         content: [
-          "**Los pesos de los modelos conservan sus propias licencias, distintas de la licencia AGPL-3.0 de la app.** El README enumera los siguientes; consulta la página de cada modelo antes de un uso comercial."
+          "**Los pesos de los modelos conservan sus propias licencias, distintas de la licencia AGPL-3.0 de la app.** El README enumera los siguientes, salvo NeuTTS Mini 1, que procede del registro de cambios de la 0.5.5; consulta la página de cada modelo antes de un uso comercial."
         ],
         columns: [
           "Modelo",
@@ -1445,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Licencia: "NeuTTS Open License 1.1 (límite de ingresos)"
           }
         ],
-        note: "Fuente: la tabla de modelos del [README](https://github.com/hehehai/AudioSmith). El README dice que la app te pide aceptar la licencia de OmniVoice antes de descargarlo y te pide revisar antes la licencia y la política de uso aceptable de ACE Music. NeuTTS Mini 1 llegó con la 0.5.5; su [licencia](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) permite el uso comercial solo por debajo de 1 millón de dólares estadounidenses de ingresos anuales."
+        note: "Fuentes: la tabla de modelos del [README](https://github.com/hehehai/AudioSmith) y, para NeuTTS Mini 1, el [registro de cambios](https://actnow.dev/audiosmith/changelog). El README dice que la app te pide aceptar la licencia de OmniVoice antes de descargarlo y te pide revisar antes la licencia y la política de uso aceptable de ACE Music. NeuTTS Mini 1 llegó con la 0.5.5; su [licencia](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) permite el uso comercial solo por debajo de 1 millón de dólares estadounidenses de ingresos anuales."
       },
       usage: {
         id: "usage-examples",
@@ -1594,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith en GitHub](https://github.com/hehehai/AudioSmith) — README, tabla de modelos, sección de privacidad, licencia.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — archivos de instalación e historial de versiones.",
           "[Página de descarga de ActNow](https://actnow.dev/download/audiosmith) — descarga y requisito de cuenta.",
-          "[Política de privacidad de ActNow](https://actnow.dev/legal/privacy) — tratamiento de datos, comprobaciones de actualización, última actualización el 26 de diciembre de 2026.",
+          "[Política de privacidad de ActNow](https://actnow.dev/legal/privacy) — tratamiento de datos, comprobaciones de actualización, última actualización el 1 de enero de 2027.",
           "[Términos de servicio de ActNow](https://actnow.dev/legal/terms) — nombre de la empresa, apps de código abierto.",
           "[Política de reembolso de ActNow](https://actnow.dev/legal/refunds) — nombre de la empresa en los pagos.",
           "[Versión v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5) y el [texto de la licencia NeuTTS](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — última versión y condición de licencia."
@@ -1748,8 +1749,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Voie locale : l’éditeur indique que tous les modèles s’exécutent sur le GPU de votre Mac via MLX et fonctionnent hors ligne une fois téléchargés.",
-          "Confidentialité : la politique de l’éditeur indique que les applis ne collectent ni données d’usage, ni rapports de plantage, ni identifiants. Les fournisseurs cloud facultatifs de traduction ou de rédaction et une fonction d’appels téléphoniques sont optionnels, d’après le README.",
+          "Voie locale : l’éditeur indique que les modèles s’exécutent sur votre Mac (les modèles vocaux via MLX sur Apple silicon ; NeuTTS Mini 1 sur le CPU et le Neural Engine) et fonctionnent hors ligne une fois téléchargés.",
+          "Confidentialité : la politique de l’éditeur indique qu’AudioSmith ne collecte aucune statistique d’usage, n’envoie pas de lui-même de rapports de plantage et ne transmet aucun identifiant de l’ordinateur. Les fournisseurs cloud facultatifs de traduction ou de rédaction et une fonction d’appels téléphoniques sont optionnels, d’après le README.",
           "Cloner une voix exige le consentement de la personne dont la voix est clonée (ceci n’est pas un conseil juridique).",
           "Modèles : la plupart des poids listés sont sous Apache-2.0 ou MIT, mais OmniVoice est sous CC BY-NC 4.0 (non commercial) et quelques autres ajoutent des conditions d’usage.",
           "Code et prix : AGPL-3.0 et gratuit, selon le site de l’éditeur ; uniquement les Mac Apple silicon sous macOS 15 ou plus récent.",
@@ -1818,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribut: "Exécution",
-            AudioSmith: "En local sur Apple silicon (MLX)"
+            AudioSmith: "En local sur Apple silicon"
           },
           {
             Attribut: "Clonage de voix",
@@ -1890,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Modèles locaux et vos données",
         content: [
-          "**L’éditeur affirme que la parole est produite et reconnue sur votre Mac et que le moteur ne se connecte jamais au réseau.** Son [README](https://github.com/hehehai/AudioSmith) ajoute que l’appli n’exige aucun compte et fonctionne hors ligne une fois les modèles téléchargés, et la [politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) (dernière mise à jour le 26 décembre 2026) indique que les applis gardent voix, enregistrements et résultats sur votre Mac et ne collectent ni données d’usage, ni rapports de plantage, ni identifiants.",
+          "**L’éditeur affirme que la parole est produite et reconnue sur votre Mac et que le moteur ne se connecte jamais au réseau.** Son [README](https://github.com/hehehai/AudioSmith) ajoute que l’appli n’exige aucun compte et fonctionne hors ligne une fois les modèles téléchargés, et la [politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) (dernière mise à jour le 1er janvier 2027) indique qu’AudioSmith garde vos voix, enregistrements et résultats sur votre ordinateur, sauf si vous utilisez une fonction qui les envoie à un service de votre choix, ne collecte aucune statistique d’usage et n’envoie pas de lui-même de rapports de plantage.",
           "**Selon le README, l’appli utilise tout de même le réseau pour quelques opérations.** Il s’agit des téléchargements de modèles depuis Hugging Face ou un miroir, de ffmpeg et yt-dlp lorsque vous les téléchargez, des vidéos issues de liens que vous collez, d’une vérification quotidienne des mises à jour auprès d’actnow.dev, des retours que vous choisissez d’envoyer, et d’un fournisseur cloud de rédaction ou de traduction uniquement si vous en configurez un. Un réglage limite l’aide à la rédaction et la traduction aux modèles locaux. La fonction Calls, un agent téléphonique d’IA, exige votre propre compte Twilio et un tunnel public.",
           "Selon le README, l’API locale écoute sur 127.0.0.1, sauf si vous la partagez sur votre réseau avec un code PIN. La politique de confidentialité indique que les vérifications de mise à jour sont comptées sans être reliées à vous, au moyen d’un hachage à clé de l’adresse IP. Le téléchargement depuis le site d’ActNow implique un compte et le traitement de données propre au site, décrits dans la même politique."
         ]
@@ -1907,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "Modèles et leurs licences",
         content: [
-          "**Les poids des modèles conservent leur propre licence, distincte de la licence AGPL-3.0 de l’appli.** Le README liste les suivants ; consultez la page de chaque modèle avant tout usage commercial."
+          "**Les poids des modèles conservent leur propre licence, distincte de la licence AGPL-3.0 de l’appli.** Le README liste les suivants, sauf NeuTTS Mini 1, tiré des notes de la version 0.5.5 ; consultez la page de chaque modèle avant tout usage commercial."
         ],
         columns: [
           "Modèle",
@@ -1976,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Licence: "NeuTTS Open License 1.1 (seuil de revenus)"
           }
         ],
-        note: "Source : le tableau des modèles du [README](https://github.com/hehehai/AudioSmith). Selon le README, l’appli vous demande d’accepter la licence d’OmniVoice avant de le télécharger et vous invite à consulter au préalable la licence et la politique d’usage acceptable d’ACE Music. NeuTTS Mini 1 est arrivé avec la 0.5.5 ; sa [licence](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) n’autorise l’usage commercial qu’en dessous de 1 million de dollars US de revenus annuels."
+        note: "Sources : le tableau des modèles du [README](https://github.com/hehehai/AudioSmith) et, pour NeuTTS Mini 1, les [notes de version](https://actnow.dev/audiosmith/changelog). Selon le README, l’appli vous demande d’accepter la licence d’OmniVoice avant de le télécharger et vous invite à consulter au préalable la licence et la politique d’usage acceptable d’ACE Music. NeuTTS Mini 1 est arrivé avec la 0.5.5 ; sa [licence](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) n’autorise l’usage commercial qu’en dessous de 1 million de dollars US de revenus annuels."
       },
       usage: {
         id: "usage-examples",
@@ -2125,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith sur GitHub](https://github.com/hehehai/AudioSmith) — README, tableau des modèles, section confidentialité, licence.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — fichiers d’installation et historique des versions.",
           "[Page de téléchargement d’ActNow](https://actnow.dev/download/audiosmith) — téléchargement et exigence de compte.",
-          "[Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) — traitement des données, vérifications de mise à jour, dernière mise à jour le 26 décembre 2026.",
+          "[Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) — traitement des données, vérifications de mise à jour, dernière mise à jour le 1er janvier 2027.",
           "[Conditions d’utilisation d’ActNow](https://actnow.dev/legal/terms) — nom de la société, applis open source.",
           "[Politique de remboursement d’ActNow](https://actnow.dev/legal/refunds) — nom de la société sur les paiements.",
           "[Version v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5) et le [texte de licence NeuTTS](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — dernière version et condition de licence."
@@ -2279,8 +2280,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "ローカル実行：開発元によると、すべてのモデルはMLX経由でMacのGPU上で動作し、ダウンロード後はオフラインで使えます。",
-          "プライバシー：開発元のプライバシーポリシーには、アプリは利用データ、クラッシュレポート、識別子を収集しないとあります。READMEによると、翻訳や文章作成用のクラウド事業者と電話通話機能は任意で有効にするものです。",
+          "ローカル実行：開発元によると、モデルはMac上で動作し（音声モデルはApple silicon上のMLX経由、NeuTTS Mini 1はCPUとNeural Engine）、ダウンロード後はオフラインで使えます。",
+          "プライバシー：開発元のプライバシーポリシーによると、AudioSmithは利用統計を収集せず、クラッシュレポートを自動送信せず、コンピューターの識別子も送りません。READMEによると、翻訳や文章作成用のクラウド事業者と電話通話機能は任意で有効にするものです。",
           "声のクローンには、その声の持ち主の同意が必要です（法的助言ではありません）。",
           "モデル：記載されている重みの大半はApache-2.0またはMITですが、OmniVoiceはCC BY-NC 4.0（非商用）で、他にも利用条件が付くものがあります。",
           "コードと価格：開発元のサイトによると、AGPL-3.0で無料です。対象はApple silicon搭載でmacOS 15以降のMacのみです。",
@@ -2349,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "動作方式",
-            AudioSmith: "Apple silicon上でローカル実行（MLX）"
+            AudioSmith: "Apple silicon上でローカル実行"
           },
           {
             "項目": "声のクローン",
@@ -2421,7 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "ローカルモデルとデータ",
         content: [
-          "**開発元は、音声はMac上で生成・認識され、エンジンはネットワークに接続しないとしています。** [README](https://github.com/hehehai/AudioSmith)には、アプリにアカウントは不要で、モデルをダウンロードした後はオフラインで動作するとあります。また、[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy)（2026年12月26日更新）には、アプリは声、録音、結果をMac上に保持し、利用データ、クラッシュレポート、識別子を収集しないと書かれています。",
+          "**開発元は、音声はMac上で生成・認識され、エンジンはネットワークに接続しないとしています。** [README](https://github.com/hehehai/AudioSmith)には、アプリにアカウントは不要で、モデルをダウンロードした後はオフラインで動作するとあります。また、[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy)（2027年1月1日更新）には、AudioSmithは、選んだサービスに送る機能を使わない限り声、録音、結果をコンピューター上に保持し、利用統計を収集せず、クラッシュレポートを自動送信しないと書かれています。",
           "**READMEによると、それでもアプリはいくつかの場面でネットワークを使います。** Hugging Faceまたはそのミラーからのモデルのダウンロード、ダウンロードを選んだ場合のffmpegとyt-dlp、貼り付けたリンクの動画、actnow.devへの1日1回の更新確認、ユーザーが送ると選んだフィードバック、そして設定した場合に限る文章作成や翻訳のクラウド事業者です。設定により、文章作成支援と翻訳をローカルモデルだけに限定できます。AI電話エージェントであるCalls機能には自分のTwilioアカウントと公開トンネルが必要です。",
           "READMEによると、ローカルAPIは、PIN付きでネットワークに共有しない限り127.0.0.1で待ち受けます。プライバシーポリシーによると、更新確認は、IPアドレスの鍵付きハッシュを使って、利用者と結び付けずに集計されます。ActNowのサイトからのダウンロードにはアカウントとサイト自体のデータ処理が伴い、同じポリシーに記載されています。"
         ]
@@ -2438,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "モデルとそのライセンス",
         content: [
-          "**モデルの重みは、アプリのAGPL-3.0とは別に、それぞれ独自のライセンスを持ちます。** READMEは次のモデルを挙げています。商用利用の前に、各モデルのページを確認してください。"
+          "**モデルの重みは、アプリのAGPL-3.0とは別に、それぞれ独自のライセンスを持ちます。** READMEは次のモデルを挙げています（NeuTTS Mini 1のみ0.5.5の変更履歴に基づきます）。商用利用の前に、各モデルのページを確認してください。"
         ],
         columns: [
           "モデル",
@@ -2507,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "ライセンス": "NeuTTS Open License 1.1（売上制限あり）"
           }
         ],
-        note: "出典：[README](https://github.com/hehehai/AudioSmith)のモデル表。READMEによると、アプリはOmniVoiceのダウンロード前にそのライセンスへの同意を求め、ACE Musicについては事前にライセンスと利用規定を確認するよう案内します。NeuTTS Mini 1は0.5.5で追加されました。その[ライセンス](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt)では、年間売上100万米ドル未満の場合にのみ商用利用できます。"
+        note: "出典：[README](https://github.com/hehehai/AudioSmith)のモデル表。NeuTTS Mini 1は[変更履歴](https://actnow.dev/audiosmith/changelog)です。READMEによると、アプリはOmniVoiceのダウンロード前にそのライセンスへの同意を求め、ACE Musicについては事前にライセンスと利用規定を確認するよう案内します。NeuTTS Mini 1は0.5.5で追加されました。その[ライセンス](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt)では、年間売上100万米ドル未満の場合にのみ商用利用できます。"
       },
       usage: {
         id: "usage-examples",
@@ -2656,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHubのAudioSmith](https://github.com/hehehai/AudioSmith) — README、モデル表、プライバシーの項、ライセンス。",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — インストーラーとリリース履歴。",
           "[ActNowのダウンロードページ](https://actnow.dev/download/audiosmith) — ダウンロードとアカウントの要件。",
-          "[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy) — データの扱い、更新確認、2026年12月26日更新。",
+          "[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy) — データの扱い、更新確認、2027年1月1日更新。",
           "[ActNowの利用規約](https://actnow.dev/legal/terms) — 会社名、オープンソースアプリ。",
           "[ActNowの返金ポリシー](https://actnow.dev/legal/refunds) — 支払いに表示される会社名。",
           "[リリースv0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5)とNeuTTSの[ライセンス本文](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — 最新版とライセンス条件。"
@@ -2810,8 +2811,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "本地运行：开发者称所有模型通过 MLX 在 Mac 的 GPU 上运行，下载后可离线使用。",
-          "隐私：开发者的隐私政策称这些应用不收集使用数据、崩溃报告或标识符。根据 README，可选的云端翻译或写作服务以及电话通话功能都需要自行开启。",
+          "本地运行：开发者称模型在你的 Mac 上运行（语音模型通过 Apple 芯片上的 MLX，NeuTTS Mini 1 使用 CPU 和神经网络引擎），下载后可离线使用。",
+          "隐私：开发者的隐私政策称 AudioSmith 不收集使用统计数据，不会自行发送崩溃报告，也不发送电脑标识符。根据 README，可选的云端翻译或写作服务以及电话通话功能都需要自行开启。",
           "克隆声音需要声音所有者本人的同意（这不是法律意见）。",
           "模型：所列权重大多为 Apache-2.0 或 MIT，但 OmniVoice 为 CC BY-NC 4.0（非商业），另有几个模型附带使用条件。",
           "代码与价格：据开发者网站，AGPL-3.0 且免费；仅支持 Apple silicon 且 macOS 15 或更高版本的 Mac。",
@@ -2880,7 +2881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "运行方式",
-            AudioSmith: "在 Apple silicon 本地运行（MLX）"
+            AudioSmith: "在 Apple silicon 本地运行"
           },
           {
             "属性": "声音克隆",
@@ -2952,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "本地模型与你的数据",
         content: [
-          "**开发者称语音在你的 Mac 上生成和识别，引擎从不连接网络。** [README](https://github.com/hehehai/AudioSmith) 补充说，应用无需账号，模型下载后可离线使用；[ActNow 隐私政策](https://actnow.dev/legal/privacy)（最后更新于 2026 年 12 月 26 日）称这些应用把声音、录音和结果保留在你的 Mac 上，不收集使用数据、崩溃报告或标识符。",
+          "**开发者称语音在你的 Mac 上生成和识别，引擎从不连接网络。** [README](https://github.com/hehehai/AudioSmith) 补充说，应用无需账号，模型下载后可离线使用；[ActNow 隐私政策](https://actnow.dev/legal/privacy)（最后更新于 2027 年 1 月 1 日）称 AudioSmith 把你的声音、录音和结果保留在你的电脑上（除非你使用会把它们发送到你所选服务的功能），不收集使用统计数据，也不会自行发送崩溃报告。",
           "**据 README，应用仍会在少数情况下使用网络。** 包括从 Hugging Face 或其镜像下载模型、在你下载时获取 ffmpeg 和 yt-dlp、处理你粘贴的链接中的视频、每天向 actnow.dev 检查一次更新、你主动发送的反馈，以及仅在你自行设置后才使用的云端写作或翻译服务。有一项设置可把写作辅助和翻译限制为本地模型。通话（Calls）功能是 AI 电话代理，需要你自己的 Twilio 账号和一个公共隧道。",
           "README 称本地 API 监听 127.0.0.1，除非你用 PIN 码把它共享到你的网络。隐私政策称更新检查会被计数，但不会与你关联，使用的是 IP 地址的带密钥哈希。通过 ActNow 网站下载涉及账号和网站自身的数据处理，同一份政策中有说明。"
         ]
@@ -2969,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "模型及其许可证",
         content: [
-          "**模型权重保留各自的许可证，与应用的 AGPL-3.0 许可证相互独立。** README 列出以下模型；商用前请查看各模型自己的页面。"
+          "**模型权重保留各自的许可证，与应用的 AGPL-3.0 许可证相互独立。** README 列出以下模型（NeuTTS Mini 1 除外，其信息来自 0.5.5 更新日志）；商用前请查看各模型自己的页面。"
         ],
         columns: [
           "模型",
@@ -3038,7 +3039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "许可证": "NeuTTS Open License 1.1（有营收上限）"
           }
         ],
-        note: "来源：[README](https://github.com/hehehai/AudioSmith) 中的模型表。README 称，应用会在下载 OmniVoice 前请你接受其许可证，并请你先查看 ACE Music 的许可证和使用政策。NeuTTS Mini 1 随 0.5.5 加入；其[许可证](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt)仅允许年营收低于 100 万美元者商用。"
+        note: "来源：[README](https://github.com/hehehai/AudioSmith) 中的模型表；NeuTTS Mini 1 来自[更新日志](https://actnow.dev/audiosmith/changelog)。README 称，应用会在下载 OmniVoice 前请你接受其许可证，并请你先查看 ACE Music 的许可证和使用政策。NeuTTS Mini 1 随 0.5.5 加入；其[许可证](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt)仅允许年营收低于 100 万美元者商用。"
       },
       usage: {
         id: "usage-examples",
@@ -3187,7 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub 上的 AudioSmith](https://github.com/hehehai/AudioSmith) — README、模型表、隐私部分、许可证。",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 安装文件和版本历史。",
           "[ActNow 下载页](https://actnow.dev/download/audiosmith) — 下载和账号要求。",
-          "[ActNow 隐私政策](https://actnow.dev/legal/privacy) — 数据处理、更新检查，最后更新于 2026 年 12 月 26 日。",
+          "[ActNow 隐私政策](https://actnow.dev/legal/privacy) — 数据处理、更新检查，最后更新于 2027 年 1 月 1 日。",
           "[ActNow 服务条款](https://actnow.dev/legal/terms) — 公司名称、开源应用。",
           "[ActNow 退款政策](https://actnow.dev/legal/refunds) — 付款上的公司名称。",
           "[v0.5.5 版本](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5)与 NeuTTS [许可证全文](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — 最新版本与许可条件。"
@@ -3341,8 +3342,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Caminho local: o desenvolvedor diz que todos os modelos rodam na GPU do seu Mac via MLX e funcionam offline depois de baixados.",
-          "Privacidade: a política de privacidade do desenvolvedor diz que os apps não coletam dados de uso, relatórios de falha nem identificadores. Provedores em nuvem opcionais para tradução ou redação e um recurso de chamadas telefônicas são opcionais, segundo o README.",
+          "Caminho local: o desenvolvedor diz que os modelos rodam no seu Mac (os de fala via MLX no Apple silicon; o NeuTTS Mini 1 na CPU e no Neural Engine) e funcionam offline depois de baixados.",
+          "Privacidade: a política de privacidade do desenvolvedor diz que o AudioSmith não coleta estatísticas de uso, não envia relatórios de falha por conta própria e não envia nenhum identificador do computador. Provedores em nuvem opcionais para tradução ou redação e um recurso de chamadas telefônicas são opcionais, segundo o README.",
           "Clonar uma voz exige o consentimento da pessoa cuja voz é clonada (isto não é aconselhamento jurídico).",
           "Modelos: a maioria dos pesos listados é Apache-2.0 ou MIT, mas o OmniVoice é CC BY-NC 4.0 (não comercial) e alguns outros acrescentam condições de uso.",
           "Código e preço: AGPL-3.0 e gratuito, segundo o site do desenvolvedor; apenas Macs com Apple silicon e macOS 15 ou posterior.",
@@ -3411,7 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: "Executa",
-            AudioSmith: "Localmente em Apple silicon (MLX)"
+            AudioSmith: "Localmente em Apple silicon"
           },
           {
             Atributo: "Clonagem de voz",
@@ -3483,7 +3484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "Modelos locais e seus dados",
         content: [
-          "**O desenvolvedor diz que a fala é gerada e reconhecida no seu Mac e que o motor nunca se conecta à rede.** O [README](https://github.com/hehehai/AudioSmith) acrescenta que o app não exige conta e funciona offline depois que os modelos são baixados, e a [política de privacidade da ActNow](https://actnow.dev/legal/privacy) (última atualização em 26 de dezembro de 2026) diz que os apps mantêm vozes, gravações e resultados no seu Mac e não coletam dados de uso, relatórios de falha nem identificadores.",
+          "**O desenvolvedor diz que a fala é gerada e reconhecida no seu Mac e que o motor nunca se conecta à rede.** O [README](https://github.com/hehehai/AudioSmith) acrescenta que o app não exige conta e funciona offline depois que os modelos são baixados, e a [política de privacidade da ActNow](https://actnow.dev/legal/privacy) (última atualização em 1º de janeiro de 2027) diz que o AudioSmith mantém suas vozes, gravações e resultados no seu computador, a menos que você use um recurso que os envie a um serviço escolhido por você, não coleta estatísticas de uso e não envia relatórios de falha por conta própria.",
           "**Segundo o README, o app ainda usa a rede para algumas coisas.** São elas: downloads de modelos do Hugging Face ou de um espelho, ffmpeg e yt-dlp quando você os baixa, vídeos de links que você cola, uma verificação diária de atualizações em actnow.dev, feedback que você escolhe enviar e um provedor em nuvem de redação ou tradução somente se você configurar um. Uma configuração limita a ajuda de redação e a tradução a modelos locais. O recurso Calls, um agente telefônico de IA, exige sua própria conta Twilio e um túnel público.",
           "O README diz que a API local escuta em 127.0.0.1, a menos que você a compartilhe na sua rede com um PIN. A política de privacidade diz que as verificações de atualização são contadas sem serem vinculadas a você, por meio de um hash com chave do endereço IP. Baixar pelo site da ActNow envolve uma conta e o tratamento de dados do próprio site, descrito na mesma política."
         ]
@@ -3500,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "Modelos e suas licenças",
         content: [
-          "**Os pesos dos modelos mantêm suas próprias licenças, separadas da licença AGPL-3.0 do app.** O README lista os seguintes; consulte a página de cada modelo antes de qualquer uso comercial."
+          "**Os pesos dos modelos mantêm suas próprias licenças, separadas da licença AGPL-3.0 do app.** O README lista os seguintes, exceto o NeuTTS Mini 1, que vem do changelog da 0.5.5; consulte a página de cada modelo antes de qualquer uso comercial."
         ],
         columns: [
           "Modelo",
@@ -3569,7 +3570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Licença": "NeuTTS Open License 1.1 (limite de receita)"
           }
         ],
-        note: "Fonte: a tabela de modelos do [README](https://github.com/hehehai/AudioSmith). O README diz que o app pede que você aceite a licença do OmniVoice antes de baixá-lo e pede que você revise antes a licença e a política de uso aceitável do ACE Music. O NeuTTS Mini 1 chegou na 0.5.5; sua [licença](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) permite uso comercial só abaixo de 1 milhão de dólares de receita anual."
+        note: "Fontes: a tabela de modelos do [README](https://github.com/hehehai/AudioSmith) e, para o NeuTTS Mini 1, o [changelog](https://actnow.dev/audiosmith/changelog). O README diz que o app pede que você aceite a licença do OmniVoice antes de baixá-lo e pede que você revise antes a licença e a política de uso aceitável do ACE Music. O NeuTTS Mini 1 chegou na 0.5.5; sua [licença](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) permite uso comercial só abaixo de 1 milhão de dólares de receita anual."
       },
       usage: {
         id: "usage-examples",
@@ -3718,7 +3719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith no GitHub](https://github.com/hehehai/AudioSmith) — README, tabela de modelos, seção de privacidade, licença.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — arquivos de instalação e histórico de versões.",
           "[Página de download da ActNow](https://actnow.dev/download/audiosmith) — download e exigência de conta.",
-          "[Política de privacidade da ActNow](https://actnow.dev/legal/privacy) — tratamento de dados, verificações de atualização, última atualização em 26 de dezembro de 2026.",
+          "[Política de privacidade da ActNow](https://actnow.dev/legal/privacy) — tratamento de dados, verificações de atualização, última atualização em 1º de janeiro de 2027.",
           "[Termos de serviço da ActNow](https://actnow.dev/legal/terms) — nome da empresa, apps de código aberto.",
           "[Política de reembolso da ActNow](https://actnow.dev/legal/refunds) — nome da empresa nos pagamentos.",
           "[Versão v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5) e o [texto da licença NeuTTS](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — versão mais recente e condição de licença."
@@ -3872,8 +3873,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "المسار المحلي: يقول المطوّر إن جميع النماذج تعمل على معالج الرسوميات في جهاز Mac عبر MLX وتعمل دون إنترنت بعد تنزيلها.",
-          "الخصوصية: تقول سياسة الخصوصية لدى المطوّر إن التطبيقات لا تجمع بيانات استخدام ولا تقارير أعطال ولا معرّفات. وبحسب README فإن مزوّدي الترجمة أو الكتابة السحابيين الاختياريين وميزة المكالمات الهاتفية اختيارية ولا تُفعَّل إلا بإعدادك.",
+          "المسار المحلي: يقول المطوّر إن النماذج تعمل على جهاز Mac الخاص بك (نماذج الكلام عبر MLX على Apple silicon، وNeuTTS Mini 1 على المعالج المركزي وNeural Engine) وتعمل دون إنترنت بعد تنزيلها.",
+          "الخصوصية: تقول سياسة الخصوصية لدى المطوّر إن AudioSmith لا يجمع إحصاءات استخدام، ولا يرسل تقارير الأعطال من تلقاء نفسه، ولا يرسل أي معرّف للحاسوب. وبحسب README فإن مزوّدي الترجمة أو الكتابة السحابيين الاختياريين وميزة المكالمات الهاتفية اختيارية ولا تُفعَّل إلا بإعدادك.",
           "استنساخ الصوت يتطلب موافقة صاحب الصوت (هذه ليست استشارة قانونية).",
           "النماذج: معظم الأوزان المذكورة بترخيص Apache-2.0 أو MIT، لكن OmniVoice بترخيص CC BY-NC 4.0 (غير تجاري) وتضيف نماذج أخرى شروط استخدام.",
           "الشيفرة والسعر: AGPL-3.0 ومجاني بحسب موقع المطوّر؛ لأجهزة Mac بمعالج Apple silicon وmacOS 15 أو أحدث فقط.",
@@ -3942,7 +3943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "التشغيل",
-            AudioSmith: "محليًا على Apple silicon (MLX)"
+            AudioSmith: "محليًا على Apple silicon"
           },
           {
             "السمة": "استنساخ الصوت",
@@ -4014,7 +4015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "النماذج المحلية وبياناتك",
         content: [
-          "**يقول المطوّر إن الكلام يُولَّد ويُعرَّف على جهاز Mac الخاص بك وإن المحرك لا يتصل بالشبكة أبدًا.** ويضيف [README](https://github.com/hehehai/AudioSmith) أن التطبيق لا يحتاج إلى حساب ويعمل دون إنترنت بعد تنزيل النماذج، وتقول [سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) (آخر تحديث في 26 ديسمبر 2026) إن التطبيقات تُبقي الأصوات والتسجيلات والنتائج على جهاز Mac ولا تجمع بيانات استخدام ولا تقارير أعطال ولا معرّفات.",
+          "**يقول المطوّر إن الكلام يُولَّد ويُعرَّف على جهاز Mac الخاص بك وإن المحرك لا يتصل بالشبكة أبدًا.** ويضيف [README](https://github.com/hehehai/AudioSmith) أن التطبيق لا يحتاج إلى حساب ويعمل دون إنترنت بعد تنزيل النماذج، وتقول [سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) (آخر تحديث في 1 يناير 2027) إن AudioSmith يُبقي أصواتك وتسجيلاتك ونتائجك على حاسوبك ما لم تستخدم ميزة ترسلها إلى خدمة تختارها، ولا يجمع إحصاءات استخدام، ولا يرسل تقارير الأعطال من تلقاء نفسه.",
           "**بحسب README، يستخدم التطبيق الشبكة مع ذلك في أمور قليلة.** وهي تنزيل النماذج من Hugging Face أو من مرآة له، وتنزيل ffmpeg وyt-dlp عندما تنزّلهما، ومقاطع الفيديو من الروابط التي تلصقها، وفحص يومي للتحديثات لدى actnow.dev، والملاحظات التي تختار إرسالها، ومزوّد كتابة أو ترجمة سحابي فقط إذا أعددته. ويقيّد إعداد واحد المساعدة في الكتابة والترجمة بالنماذج المحلية. أما ميزة Calls، وهي وكيل هاتفي بالذكاء الاصطناعي، فتحتاج إلى حساب Twilio خاص بك ونفق عام.",
           "يقول README إن واجهة API المحلية تستمع على 127.0.0.1 ما لم تشاركها على شبكتك برمز PIN. وتقول سياسة الخصوصية إن فحوص التحديث تُحسب دون ربطها بك، باستخدام تجزئة بمفتاح لعنوان IP. والتنزيل من موقع ActNow يتضمن حسابًا ومعالجة بيانات خاصة بالموقع، موصوفة في السياسة نفسها."
         ]
@@ -4031,7 +4032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "النماذج وتراخيصها",
         content: [
-          "**تحتفظ أوزان النماذج بتراخيصها الخاصة، المنفصلة عن ترخيص AGPL-3.0 للتطبيق.** يسرد README النماذج التالية؛ راجع صفحة كل نموذج قبل أي استخدام تجاري."
+          "**تحتفظ أوزان النماذج بتراخيصها الخاصة، المنفصلة عن ترخيص AGPL-3.0 للتطبيق.** يسرد README النماذج التالية، باستثناء NeuTTS Mini 1 المأخوذ من سجل تغييرات الإصدار 0.5.5؛ راجع صفحة كل نموذج قبل أي استخدام تجاري."
         ],
         columns: [
           "النموذج",
@@ -4100,7 +4101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الترخيص": "NeuTTS Open License 1.1 (حد للإيرادات)"
           }
         ],
-        note: "المصدر: جدول النماذج في [README](https://github.com/hehehai/AudioSmith). يقول README إن التطبيق يطلب منك قبول ترخيص OmniVoice قبل تنزيله، ويطلب منك مراجعة ترخيص ACE Music وسياسة الاستخدام المقبول أولًا. أُضيف NeuTTS Mini 1 في الإصدار 0.5.5، ويسمح [ترخيصه](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) بالاستخدام التجاري فقط لمن تقل إيراداته السنوية عن مليون دولار أمريكي."
+        note: "المصادر: جدول النماذج في [README](https://github.com/hehehai/AudioSmith)، ولنموذج NeuTTS Mini 1 [سجل التغييرات](https://actnow.dev/audiosmith/changelog). يقول README إن التطبيق يطلب منك قبول ترخيص OmniVoice قبل تنزيله، ويطلب منك مراجعة ترخيص ACE Music وسياسة الاستخدام المقبول أولًا. أُضيف NeuTTS Mini 1 في الإصدار 0.5.5، ويسمح [ترخيصه](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) بالاستخدام التجاري فقط لمن تقل إيراداته السنوية عن مليون دولار أمريكي."
       },
       usage: {
         id: "usage-examples",
@@ -4249,7 +4250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith على GitHub](https://github.com/hehehai/AudioSmith) — README وجدول النماذج وقسم الخصوصية والترخيص.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — ملفات التثبيت وسجل الإصدارات.",
           "[صفحة تنزيل ActNow](https://actnow.dev/download/audiosmith) — التنزيل وشرط الحساب.",
-          "[سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) — معالجة البيانات وفحوص التحديث، آخر تحديث في 26 ديسمبر 2026.",
+          "[سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) — معالجة البيانات وفحوص التحديث، آخر تحديث في 1 يناير 2027.",
           "[شروط خدمة ActNow](https://actnow.dev/legal/terms) — اسم الشركة والتطبيقات مفتوحة المصدر.",
           "[سياسة الاسترداد لدى ActNow](https://actnow.dev/legal/refunds) — اسم الشركة في المدفوعات.",
           "[الإصدار v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5) و[نص ترخيص NeuTTS](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — أحدث إصدار وشرط الترخيص."
@@ -4403,8 +4404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "로컬 실행: 개발자는 모든 모델이 MLX를 통해 Mac의 GPU에서 실행되고 내려받은 뒤에는 오프라인으로 작동한다고 설명합니다.",
-          "개인정보: 개발자의 개인정보 처리방침은 앱이 사용 데이터, 충돌 보고서, 식별자를 수집하지 않는다고 밝힙니다. README에 따르면 번역·글쓰기용 클라우드 제공업체와 전화 통화 기능은 사용자가 직접 켜야 하는 선택 사항입니다.",
+          "로컬 실행: 개발자는 모델이 Mac에서 실행되며(음성 모델은 Apple silicon의 MLX를 통해, NeuTTS Mini 1은 CPU와 Neural Engine에서) 내려받은 뒤에는 오프라인으로 작동한다고 설명합니다.",
+          "개인정보: 개발자의 개인정보 처리방침은 AudioSmith가 사용 통계를 수집하지 않고, 충돌 보고서를 스스로 보내지 않으며, 컴퓨터 식별자를 전송하지 않는다고 밝힙니다. README에 따르면 번역·글쓰기용 클라우드 제공업체와 전화 통화 기능은 사용자가 직접 켜야 하는 선택 사항입니다.",
           "음성 복제에는 목소리 주인의 동의가 필요합니다(법률 자문이 아닙니다).",
           "모델: 나열된 가중치는 대부분 Apache-2.0 또는 MIT이지만 OmniVoice는 CC BY-NC 4.0(비상업용)이며, 일부 모델에는 사용 조건이 더 붙습니다.",
           "코드와 가격: 개발자 사이트에 따르면 AGPL-3.0이며 무료입니다. Apple silicon에 macOS 15 이상인 Mac만 지원합니다.",
@@ -4473,7 +4474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "실행 방식",
-            AudioSmith: "Apple silicon에서 로컬 실행(MLX)"
+            AudioSmith: "Apple silicon에서 로컬 실행"
           },
           {
             "항목": "음성 복제",
@@ -4545,7 +4546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "privacy",
         title: "로컬 모델과 내 데이터",
         content: [
-          "**개발자는 음성이 Mac에서 생성·인식되며 엔진이 네트워크에 연결하지 않는다고 밝힙니다.** [README](https://github.com/hehehai/AudioSmith)는 앱에 계정이 필요 없고 모델을 내려받은 뒤에는 오프라인으로 작동한다고 덧붙이며, [ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy)(2026년 12월 26일 최종 업데이트)은 앱이 목소리, 녹음, 결과를 Mac에 보관하고 사용 데이터, 충돌 보고서, 식별자를 수집하지 않는다고 밝힙니다.",
+          "**개발자는 음성이 Mac에서 생성·인식되며 엔진이 네트워크에 연결하지 않는다고 밝힙니다.** [README](https://github.com/hehehai/AudioSmith)는 앱에 계정이 필요 없고 모델을 내려받은 뒤에는 오프라인으로 작동한다고 덧붙이며, [ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy)(2027년 1월 1일 최종 업데이트)은 AudioSmith가 사용자가 선택한 서비스로 보내는 기능을 쓰지 않는 한 목소리, 녹음, 결과를 컴퓨터에 보관하고, 사용 통계를 수집하지 않으며, 충돌 보고서를 스스로 보내지 않는다고 밝힙니다.",
           "**README에 따르면 앱은 그래도 몇 가지 경우에 네트워크를 사용합니다.** Hugging Face 또는 미러에서 모델 내려받기, 사용자가 내려받을 때의 ffmpeg와 yt-dlp, 붙여 넣은 링크의 영상, actnow.dev에 대한 하루 한 번의 업데이트 확인, 사용자가 직접 보내기로 한 피드백, 그리고 사용자가 설정한 경우에 한한 글쓰기·번역용 클라우드 제공업체입니다. 설정 하나로 글쓰기 지원과 번역을 로컬 모델로만 제한할 수 있습니다. AI 전화 에이전트인 Calls 기능은 본인의 Twilio 계정과 공개 터널이 필요합니다.",
           "README에 따르면 로컬 API는 PIN을 걸어 네트워크에 공유하지 않는 한 127.0.0.1에서만 수신합니다. 개인정보 처리방침에 따르면 업데이트 확인은 IP 주소의 키 해시를 사용해 사용자와 연결하지 않고 집계됩니다. ActNow 웹사이트에서 내려받으면 계정과 사이트 자체의 데이터 처리가 따르며, 같은 처리방침에 설명되어 있습니다."
         ]
@@ -4562,7 +4563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "models-licences",
         title: "모델과 라이선스",
         content: [
-          "**모델 가중치는 앱의 AGPL-3.0과 별개로 각자의 라이선스를 유지합니다.** README는 다음 모델을 나열합니다. 상업적으로 쓰기 전에 각 모델의 페이지를 확인하십시오."
+          "**모델 가중치는 앱의 AGPL-3.0과 별개로 각자의 라이선스를 유지합니다.** README는 다음 모델을 나열합니다(NeuTTS Mini 1은 0.5.5 변경 기록에 따른 것입니다). 상업적으로 쓰기 전에 각 모델의 페이지를 확인하십시오."
         ],
         columns: [
           "모델",
@@ -4631,7 +4632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "라이선스": "NeuTTS Open License 1.1(매출 한도)"
           }
         ],
-        note: "출처: [README](https://github.com/hehehai/AudioSmith)의 모델 표. README에 따르면 앱은 OmniVoice를 내려받기 전에 그 라이선스에 동의하도록 요청하고, ACE Music은 먼저 라이선스와 허용 사용 정책을 검토하라고 안내합니다. NeuTTS Mini 1은 0.5.5에 추가되었으며, [라이선스](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt)상 연 매출 100만 미국 달러 미만일 때만 상업적 사용이 가능합니다."
+        note: "출처: [README](https://github.com/hehehai/AudioSmith)의 모델 표, NeuTTS Mini 1은 [변경 기록](https://actnow.dev/audiosmith/changelog). README에 따르면 앱은 OmniVoice를 내려받기 전에 그 라이선스에 동의하도록 요청하고, ACE Music은 먼저 라이선스와 허용 사용 정책을 검토하라고 안내합니다. NeuTTS Mini 1은 0.5.5에 추가되었으며, [라이선스](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt)상 연 매출 100만 미국 달러 미만일 때만 상업적 사용이 가능합니다."
       },
       usage: {
         id: "usage-examples",
@@ -4780,7 +4781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[GitHub의 AudioSmith](https://github.com/hehehai/AudioSmith) — README, 모델 표, 개인정보 항목, 라이선스.",
           "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 설치 파일과 릴리스 기록.",
           "[ActNow 다운로드 페이지](https://actnow.dev/download/audiosmith) — 다운로드와 계정 요구 사항.",
-          "[ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy) — 데이터 처리, 업데이트 확인, 2026년 12월 26일 최종 업데이트.",
+          "[ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy) — 데이터 처리, 업데이트 확인, 2027년 1월 1일 최종 업데이트.",
           "[ActNow 이용 약관](https://actnow.dev/legal/terms) — 회사명, 오픈소스 앱.",
           "[ActNow 환불 정책](https://actnow.dev/legal/refunds) — 결제에 표시되는 회사명.",
           "[릴리스 v0.5.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.5)와 NeuTTS [라이선스 원문](https://github.com/hehehai/AudioSmith/blob/main/third_party/licenses/texts/NeuTTS-Open-License-1.1.txt) — 최신 버전과 라이선스 조건."
