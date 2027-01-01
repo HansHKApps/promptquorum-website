@@ -6178,5 +6178,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
+  },
+  "huiyi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "huiyi-review",
+    "url": "/power-local-llm/huiyi-review"
   }
 }

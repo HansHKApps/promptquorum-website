@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 944,
+    "totalCount": 945,
     "capped": true
   },
   "llama.cpp": {
@@ -6283,6 +6283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "huiyi-review",
+        "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
+        "url": "/power-local-llm/huiyi-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "refto-review",
         "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
         "url": "/power-local-llm/refto-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/separatevocals-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voxtmini-review",
-        "title": "VoxtMini Review: Free Mac Voice Input With Local Models",
-        "url": "/power-local-llm/voxtmini-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 596,
+    "totalCount": 597,
     "capped": true
   },
   "Piper TTS": {
@@ -51195,6 +51195,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "huiyi-review",
+        "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
+        "url": "/power-local-llm/huiyi-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -51256,17 +51264,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1077,
+    "totalCount": 1078,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55517,6 +55517,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "HuiYi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "huiyi-review",
+        "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
+        "url": "/power-local-llm/huiyi-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }
