@@ -10,6 +10,7 @@ import { matchCloudApp, SUPPORTED_APPS, type MatchResult } from '@/lib/power-loc
 import type { CloudAppCategory, MatchTier } from '@/lib/power-local-llm/alternatives/types'
 import { t, type DirUi } from './directory-ui-client'
 import { featureReviewUrl } from './reviewLinks'
+import { useRenderNow } from './renderNow'
 
 interface Props {
   apps: ToolRecord[]
@@ -47,13 +48,14 @@ function hardwareText(tool: ToolRecord, variesLabel: string): string | null {
 }
 
 export function CloudAlternativeLookup({ apps, lang, ui, onOpenTool, onBrowseApps }: Props) {
+  const now = useRenderNow()
   const [query, setQuery] = useState('')
   const [submitted, setSubmitted] = useState('')
   const [miss, setMiss] = useState(false)
   const [selectedId, setSelectedId] = useState<string>(SIDEBAR_APPS[0]?.id ?? '')
   const [expanded, setExpanded] = useState(false)
   const [open, setOpen] = useState(true)
-  const lists = useMemo(() => new Map(SUPPORTED_APPS.map((c) => [c.id, resolveMatches(c, apps)])), [apps])
+  const lists = useMemo(() => new Map(SUPPORTED_APPS.map((c) => [c.id, resolveMatches(c, apps, now)])), [apps, now])
   const selected = SUPPORTED_APPS.find((a) => a.id === selectedId) ?? SIDEBAR_APPS[0]
 
   // Per-viewer convenience only: remember a collapsed panel. Storage may be unavailable, so it never gates rendering.

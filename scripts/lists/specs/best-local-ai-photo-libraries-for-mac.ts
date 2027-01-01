@@ -29,7 +29,7 @@ export const en: ListCopy = {
     bullets: [
       'Free desktop library on Apple silicon or Intel: digiKam. Free Apple silicon apps: PictoPy for face grouping and Rollfilm for search by description.',
       'Link or move an Apple Photos library: Mylio Photos links to it, Ente Photos describes an export from Photos and an upload.',
-      'Search by description for a one-time price: Excire Foto. A Mac-only library for pictures, PDFs and web pages: Refto.',
+      'Search by description for a one-time price: Excire Foto. A Mac library for pictures, PDFs and web pages: Refto.',
       'A browser library served from your Mac: PhotoPrism, which runs in Docker.',
       'Retouching and RAW development are a different job: see the [photo editing and upscaling list](/power-local-llm/best-local-photo-editing-upscaling-apps).',
     ],
@@ -42,7 +42,7 @@ export const en: ListCopy = {
       'Free desktop library with Mac installers for Apple silicon and Intel: {app:digikam}. A link to your Apple Photos library: {app:mylio-photos}.',
       'Search by description for a one-time price: {app:excire-foto}. A backup service with a Mac app: {app:ente-photos}.',
       'Free apps with an Apple silicon build: {app:pictopy} for face grouping and {app:rollfilm} for search by description.',
-      'A Mac-only library for pictures and documents: {app:refto}. A browser library served from your Mac: {app:photoprism}.',
+      'A Mac library for pictures and documents: {app:refto}. A browser library served from your Mac: {app:photoprism}.',
       'Face grouping handles data about identifiable people; read Common Mistakes before you switch it on.',
     ],
   },
@@ -104,10 +104,10 @@ export const en: ListCopy = {
     },
     {
       slug: 'refto',
-      role: 'Mac-Only Library for Pictures, PDFs and Web Pages',
+      role: 'Mac Library for Pictures, PDFs and Web Pages',
       bestFor: 'One Mac library for pictures and documents',
-      why: '**Refto is a Mac-only library that keeps pictures, videos, audio, PDFs and web pages together and finds them by what they show and say.** [The maker’s page](https://refto.one) requires macOS 15 or later on Apple silicon and says the AI runs on the Mac by default and the library stays on your Mac. Its [privacy policy](https://refto.one/privacy) describes an optional Cloud AI (beta) that is off until you turn it on and then sends scaled-down copies of the items you choose to a cloud service. The [pricing page](https://refto.one/pricing) lists a free trial on each Mac, then a one-time purchase with updates included.',
-      skip: 'Skip it if you need face or people search or have an Intel Mac: the maker’s pages do not mention face recognition and name only Apple silicon. A free Refto account is needed to download the trial.',
+      why: '**Refto is a library for Mac (and, in beta, Windows) that keeps pictures, videos, audio, PDFs and web pages together and finds them by what they show and say.** [The maker’s page](https://refto.one) requires macOS 15 or later on Apple silicon and says the AI runs on the Mac by default and the library stays on your Mac. Its [privacy policy](https://refto.one/privacy) describes an optional Cloud AI (beta) that is off until you turn it on and then sends scaled-down copies of the items you choose to a cloud service. The [pricing page](https://refto.one/pricing) lists a free trial on each Mac, then a one-time purchase with updates included.',
+      skip: 'Skip it if you need face or people search or have an Intel Mac: the maker’s pages do not mention face recognition and for Macs name only Apple silicon. A free Refto account is needed to download the trial.',
     },
     {
       slug: 'photoprism',

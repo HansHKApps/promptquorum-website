@@ -32,6 +32,7 @@ import { LastUpdatedBadge } from './LastUpdatedBadge'
 import { t, type DirUi } from './directory-ui-client'
 import { HqFlag } from './HqFlag'
 import { AppLink as Link } from '@/components/AppLink'
+import { useRenderNow } from './renderNow'
 
 function DetailRow({ label, value }: { label: string; value: ReactNode }) {
   if (value == null || value === '') return null
@@ -173,6 +174,7 @@ export function ToolDrawer({
   onOpenSlug: (slug: string) => void
   onRequestHardware?: () => void
 }) {
+  const now = useRenderNow()
   const open = app != null
   const [copied, setCopied] = useState(false)
   const [licenseModalOpen, setLicenseModalOpen] = useState(false)
@@ -291,7 +293,7 @@ export function ToolDrawer({
               </Dialog.Description>
 
               {(() => {
-                const activity = getToolActivity(app)
+                const activity = getToolActivity(app, now)
                 if (activity !== 'quiet' && activity !== 'dead') return null
                 return (
                   <div
@@ -315,7 +317,7 @@ export function ToolDrawer({
               )}
 
               {(() => {
-                const freshness = app.upstreamStatus ? 'fresh' : getListingFreshness(app.lastVerifiedDate ?? app.addedDate)
+                const freshness = app.upstreamStatus ? 'fresh' : getListingFreshness(app.lastVerifiedDate ?? app.addedDate, now)
                 if (freshness === 'fresh') return null
                 return (
                   <span
@@ -329,7 +331,7 @@ export function ToolDrawer({
                 )
               })()}
 
-              {isFounderStarActive(app.founderReviewedDate) && (
+              {isFounderStarActive(app.founderReviewedDate, now) && (
                 <div className="flex items-start gap-2 rounded-xl border border-hub-amber-edge bg-hub-amber-tint p-3 mb-5">
                   <StarIcon className="h-4 w-4 mt-0.5 shrink-0 text-hub-amber" />
                   <p className="text-xs text-hub-amber-ink">

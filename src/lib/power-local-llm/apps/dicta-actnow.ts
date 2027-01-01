@@ -5,7 +5,7 @@
 // Notes:
 // - Product page: "Every model runs on the Mac with MLX"; internet only for model downloads, pasted links, update checks and licence/trial checks. Agents (MCP) are optional: what an agent reads goes to that agent's AI provider.
 // - Version 0.1.1 (stable, 2026-12-21) per product page and changelog; beta 0.1.2-beta.1 (2026-12-24) is on the changelog and the download page (read 2026-12-28); the review describes stable 0.1.1 and names the beta.
-// - Closed source (terms: "licensed, not sold"; no Dicta repository). Price: one-time licence code, early-bird $5.99 (2 Macs) / $7.99 (3 Macs) through 2027-12-31, regular $8.99 shown beside it; 15-day free trial per Mac; billed in USD via Stripe.
+// - Closed source (terms: "licensed, not sold"; no Dicta repository). Price: one-time licence code, $8.99 (2 Macs) / $11.99 (3 Macs), read 2027-01-01 on actnow.dev/pricing (the introductory price ended 2026-12-31, maker correction); 15-day free trial per Mac; billed in USD via Stripe.
 // - HQ flag left unset: privacy policy, Dicta Recorder policy and terms name no country or address (terms mention "ActionNow, LLC", no jurisdiction); footer says only "© 2026 ActNow".
 // - Meeting recording: the product page describes what Dicta tells the user; it does not say whether other participants are notified. Review adds a consent note.
 // Last upstream update: 2026-12-24 (changelog 0.1.2-beta.1; stable 0.1.1 on 2026-12-21) -> NOT stale (3-month rule). Re-read 2026-12-29: prices ($5.99 / $7.99 early-bird, $8.99 regular), versions and dates unchanged; no newer Dicta entry on the changelog.
@@ -22,7 +22,7 @@ export const app: ToolRecord = {
   worksWith: ['Whisper', 'MLX', 'Claude', 'Codex', 'Cursor'], // Whisper named on the product page; agents named for the optional MCP feature
   engine: 'builtin',
   license: 'Proprietary (closed source)', // terms: "licensed, not sold"; no public Dicta repository
-  price: 'paid', // one-time licence code, 15-day free trial per Mac; actnow.dev/dicta, re-read 2026-12-28 ($5.99 / $7.99 early-bird, $8.99 regular, 15-day trial)
+  price: 'paid', // one-time licence code, 15-day free trial per Mac; actnow.dev/pricing, read 2027-01-01 ($8.99 / $11.99, 15-day trial)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: null, variesByModel: true }, // product page: 16 GB recommended, 8 GB works with lighter models; about 8 GB disk (5.6 GB lighter models)
   stars: null, // no public repository
   addedDate: '2026-12-22',
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   compare: { languages: 99, realtime: true, speakerLabels: true }, // product page: multilingual transcription covers 99 languages; live captions; speaker identification (2026-12-22)
   lastUpstreamUpdate: '2026-12-24', // changelog 2026-12-28: 0.1.2-beta.1 on 2026-12-24; stable 0.1.1 on 2026-12-21
   lastUpstreamUpdateSource: 'https://actnow.dev/changelog',
-  pqReview: { date: '2026-12-29', version: '0.1.1', versionSourceUrl: 'https://actnow.dev/changelog' },
+  pqReview: { date: '2027-01-01', version: '0.1.1', versionSourceUrl: 'https://actnow.dev/changelog' },
   tagline: {
     en: 'Paid one-time Mac app that records meetings, transcribes files and links and writes summaries with on-device models; Apple silicon only',
     de: 'Einmalig bezahlte Mac-App, die Meetings aufnimmt, Dateien und Links transkribiert und Zusammenfassungen mit Modellen auf dem Gerät schreibt; nur Apple Silicon',
@@ -50,7 +50,8 @@ export const app: ToolRecord = {
     ko: '회의 녹음, 파일·링크 변환, 요약을 기기 내 모델로 처리하는 일회성 결제 Mac 앱. Apple Silicon 전용',
   },
   reviewSlug: 'dicta-actnow-review',
-  founderReviewedDate: '2026-12-28', // maker (York, ActNow) sent corrections 2026-12-28, applied; badge set on the owner's instruction
+  founderReviewedDate: '2027-01-01', // maker (York, ActNow): round 1 2026-12-28, price correction 2027-01-01 (current one-time prices; introductory price ended 2026-12-31)
+  founderReviewDates: ['2026-12-28', '2027-01-01'],
   founder: {
     who: {
       en: "York, maker of Dicta (ActNow)",
@@ -98,5 +99,5 @@ export const app: ToolRecord = {
       ko: ["Dicta는 통화에 봇을 초대하지 않고 회의 기록을 글로 남기고 싶은 분들을 위한 앱입니다. Mac에서 실행되는 모델로 받아쓰기, 화자 구분, 요약 작성을 처리합니다. 15일 동안 사용해 본 뒤 한 번만 구매하시면 되며, 구독은 없습니다."],
     },
   },
-  lastVerifiedDate: '2026-12-29',
+  lastVerifiedDate: '2027-01-01',
 }
