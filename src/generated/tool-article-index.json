@@ -20113,6 +20113,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ostt-review",
+        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
+        "url": "/power-local-llm/ostt-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -20166,17 +20174,9 @@
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "heynixi-review",
-        "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
-        "url": "/power-local-llm/heynixi-review",
-        "dateModified": "2026-12-30",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 629,
+    "totalCount": 630,
     "capped": true
   },
   "Qdrant": {
@@ -46435,6 +46435,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ostt-review",
+        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
+        "url": "/power-local-llm/ostt-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "akatheon-review",
         "title": "Akatheon Review: One Shared Memory for Your AI Agents",
         "url": "/power-local-llm/akatheon-review",
@@ -46480,17 +46488,9 @@
         "url": "/power-local-llm/cedesk-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crisp-video-review",
-        "title": "Crisp Video Review: Local AI Video Upscaler for Mac and PC",
-        "url": "/power-local-llm/crisp-video-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 396,
     "capped": true
   },
   "AutoRAG": {
@@ -51203,6 +51203,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ostt-review",
+        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
+        "url": "/power-local-llm/ostt-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -51256,17 +51264,9 @@
         "url": "/power-local-llm/refto-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tabroost-review",
-        "title": "Tabroost Review: Claude Code Can Ask Your Browser for RAM",
-        "url": "/power-local-llm/tabroost-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1079,
+    "totalCount": 1080,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55558,6 +55558,28 @@
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OSTT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ostt-review",
+        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
+        "url": "/power-local-llm/ostt-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,

@@ -6188,5 +6188,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "resume-matcher-review",
     "url": "/power-local-llm/resume-matcher-review"
+  },
+  "ostt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ostt-review",
+    "url": "/power-local-llm/ostt-review"
   }
 }

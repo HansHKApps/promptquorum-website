@@ -1662,4 +1662,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'why-local-llm-refuses-harmless-requests': 'why-local-llm-refuses-harmless-requests',
   'huiyi-review': 'huiyi-review',
   'resume-matcher-review': 'resume-matcher-review',
+  'ostt-review': 'ostt-review',
 }
