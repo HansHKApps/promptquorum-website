@@ -45,11 +45,11 @@ export const app: ToolRecord = {
     ko: '로컬 AI 마스크·노이즈 제거·객체 제거와 사진 라이브러리를 갖춘 무료 GPU RAW 편집기, 유료 클라우드는 선택',
   },
   reviewSlug: 'rapidraw-review',
-  pqReview: { date: '2026-12-25', version: '1.7.4', versionSourceUrl: 'https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4' },
+  pqReview: { date: '2027-01-01', version: '1.7.5', versionSourceUrl: 'https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5' },
   // Photo-editing segment from the README and docs, read 2026-12-25 (missing key = not stated, never false).
   compare: { upscaling: true, denoise: true, objectRemoval: true, batch: true },
   verdict: 'Best for photographers who want a free RAW editor and library with AI masks that run locally and can accept unsigned builds and fast release cycles.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/CyberTimon/RapidRAW/commits/main',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-27',
+  lastUpstreamUpdateSource: 'https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5',
 }

@@ -7,7 +7,7 @@
 //   Chat/Inbox/Assistant run on a separate "Mothership" service that a self-hosted Sim reaches on Sim Cloud with COPILOT_API_KEY (docs: chat content goes to Sim's model providers).
 //   -> locality 'hybrid', engine 'external'.
 // HQ: US. Privacy policy (https://www.sim.ai/privacy): "Sim Studio, Inc. is a Delaware corporation with its principal place of business at 80 Langton Street, San Francisco"; terms: California governing law.
-// Last upstream update: 2026-12-23 (last commit and release v0.9.90) -> NOT stale (3-month rule).
+// Last upstream update: 2027-01-01 (commit and release v0.9.94) -> not stale.
 // Price: Sim Cloud Free/Pro/Max/Enterprise (pricing page); self-hosting free; enterprise features need a license. Review states no dollar amounts.
 // compare (workflow-builders segment): visualBuilder, localLlm, ollama (docs "Local models"), dockerDeploy (docs Docker Compose), mcp (README MCP section). apiServer omitted: not confirmed as a local API server.
 // Hardware: docs requirements table, evaluation tier: 2 CPU cores, 12 GiB RAM, 20 GiB SSD (before any local model).
@@ -36,10 +36,10 @@ export const app: ToolRecord = {
   installEvidence: 'README quickstart, checked 2026-12-23: "npx sim-setup" (needs Node.js 20+ and Docker) writes a Compose file and .env and starts Sim on localhost:3000; Docker Compose and Helm guides in docs.sim.ai/platform/self-hosting. Sim Cloud (hosted) and a macOS desktop app also exist; the one-command tier is for the self-hosted server.',
   hqCountry: 'US',
   hqCountrySource: 'https://www.sim.ai/privacy',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/simstudioai/sim',
   mcpSupport: true, // README MCP section: Sim MCP endpoint, and docs "Using MCP tools"
-  pqReview: { date: '2026-12-23', version: '0.9.90', versionSourceUrl: 'https://github.com/simstudioai/sim/releases/tag/v0.9.90' },
+  pqReview: { date: '2026-12-23', version: '0.9.94', versionSourceUrl: 'https://github.com/simstudioai/sim/releases/tag/v0.9.94' },
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, mcp: true },
   tagline: {
     en: 'Open-source AI agent workflow builder you can self-host with Docker; Agent blocks can use a local Ollama, vLLM, LM Studio or LiteLLM server, while the Chat assistant uses Sim Cloud',

@@ -2,7 +2,7 @@
 // Added 2026-12-25. Not hands-on tested; no maker outreach; no founder badge. Review: sdai-review.
 // Sources read 2026-12-25: github.com/ShiftHackZ/SDAI-KMP (README, releases, commits), sdai.moroz.cc (/privacy.html, /providers/*),
 // Apple iTunes lookup id6778314183 (1.4.0, free, iOS 17.0+, 17+).
-// HQ: unset (privacy policy names a developer, no country). Release 1.4.0 2026-12-05 -> NOT stale.
+// HQ: unset (privacy policy names a developer, no country). GitHub release 1.4.1 2026-12-31 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -30,7 +30,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=com.shifthackz.aisdv1.app',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store id6778314183 (1.4.0, free, iOS 17.0+); Google Play, F-Droid and GitHub Releases 1.4.0 APKs (2026-12-05); read 2026-12-25',
+  installEvidence: 'App Store id6778314183 (1.4.0, free, iOS 17.0+); Google Play, F-Droid and GitHub Releases 1.4.1 APKs (2026-12-31); read 2027-01-01',
   tagline: {
     en: 'Open-source Android and iOS app that generates images with on-device models, your own image server or hosted APIs',
     de: 'Open-Source-App für Android und iOS, die Bilder mit Modellen auf dem Gerät, dem eigenen Server oder Cloud-APIs erzeugt',
@@ -43,10 +43,10 @@ export const app: ToolRecord = {
     ko: '기기 내 모델, 내 이미지 서버, 클라우드 API로 이미지를 만드는 오픈 소스 Android·iOS 앱',
   },
   reviewSlug: 'sdai-review',
-  pqReview: { date: '2026-12-25', version: '1.4.0', versionSourceUrl: 'https://github.com/ShiftHackZ/SDAI-KMP/releases/tag/1.4.0' },
+  pqReview: { date: '2027-01-01', version: '1.4.1', versionSourceUrl: 'https://github.com/ShiftHackZ/SDAI-KMP/releases/tag/1.4.1' },
   compare: { inpainting: true, videoGeneration: false, nodeWorkflow: false },
   verdict: 'Best for people who want one phone app for their own image server plus on-device experiments; limited by early-stage local engines, different features per platform and an unofficial ChatGPT sign-in option.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-05',
-  lastUpstreamUpdateSource: 'https://github.com/ShiftHackZ/SDAI-KMP/releases/tag/1.4.0',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/ShiftHackZ/SDAI-KMP/releases/tag/1.4.1',
 }

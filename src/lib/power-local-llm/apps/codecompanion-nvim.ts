@@ -34,8 +34,8 @@ export const app: ToolRecord = {
   installEffort: 'terminal-setup',
   installEvidence: 'Installation guide: added with a Neovim plugin manager (vim.pack, lazy.nvim, packer) and configured in Lua; needs Neovim 0.12+, curl and plenary.nvim. Checked 2026-12-25.',
   compare: { localLlm: true, ollama: true, vscode: false, jetbrains: false, agentMode: true, mcp: true }, // autocomplete left unset: no inline completion documented
-  lastUpstreamUpdate: '2026-12-22',
-  lastUpstreamUpdateSource: 'https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.7.0',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/olimorris/codecompanion.nvim/commits/main',
   pqReview: { date: '2026-12-25', version: '20.7.0', versionSourceUrl: 'https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.7.0' },
   tagline: {
     en: 'Apache-2.0 Neovim plugin for chat, inline edits and agent tools with cloud models or local ones via Ollama and OpenAI-compatible servers',

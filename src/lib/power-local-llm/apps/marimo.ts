@@ -3,6 +3,7 @@
 // Facts read 2026-12-25: marimo.io, marimo.io/about, marimo.io/blog/joining-coreweave, marimo.io/pages/legal/terms, the repository
 // (README, LICENSE, docs: ai_completion, llm_providers, installation, security, mcp) and GitHub releases/commits.
 // Freshness: release 0.26.1 (2026-12-03); last substantive commit 2026-12-23 -> not stale.
+// Re-checked 2027-01-01: commits to 2026-12-30, release still 0.26.1.
 
 import type { ToolRecord } from './types'
 
@@ -45,6 +46,6 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://marimo.io/pages/legal/terms', // Marimo Inc., governing law State of New York
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-30', // GitHub API read 2027-01-01: commits to 2026-12-30, latest release 0.26.1 on 2026-12-03; stale warning off
   lastUpstreamUpdateSource: 'https://github.com/marimo-team/marimo/commits/main',
 }

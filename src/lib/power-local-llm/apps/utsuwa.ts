@@ -30,7 +30,7 @@ export const app: ToolRecord = {
   engine: 'external', // chat, speech and transcription providers are configured by the user; no built-in model is claimed (semantic memory embeddings run on-device via Transformers.js)
   license: 'AGPL-3.0',
   price: 'free', // home page: "Free and open source"; no paid tier found on the pages read
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirement stated; depends on the chosen providers and models
+  hardware: { ramGb: 8, vramGb: null, cpuOnly: null, variesByModel: true }, // docs local LLM guide: a 3B model needs 8 GB RAM, 8B models 16 GB (read 2027-01-01)
   stars: 175, // GitHub API, 2026-12-24
   addedDate: '2026-12-24',
   status: 'listed',

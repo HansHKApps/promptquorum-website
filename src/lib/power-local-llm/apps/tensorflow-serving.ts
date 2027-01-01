@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   compare: { nvidiaGpu: true, cpuInference: true },
   verdict: 'Best for teams that already export TensorFlow SavedModels and want versioned serving with batching; limited by unencrypted gRPC unless SSL or ALTS is configured, and no chat interface.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22', // latest commit on master; release 2.22.0 is 2026-12-16
-  lastUpstreamUpdateSource: 'https://github.com/tensorflow/serving/commits/master',
+  lastUpstreamUpdate: '2027-01-01', // latest commit on master; release 2.22.0 is 2026-12-16
+  lastUpstreamUpdateSource: 'https://github.com/tensorflow/serving/commits',
 }

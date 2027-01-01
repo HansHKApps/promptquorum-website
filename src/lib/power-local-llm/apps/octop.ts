@@ -5,7 +5,7 @@
 // locality 'hybrid': the platform and its data (SQLite by default, ~/.octop) run on the user's own machine or server; models come from Ollama (local, no API key) or cloud providers the user configures.
 // Desktop installers are "unsigned and not notarized" per desktop/README.md. The privacy policy says the built-in web search sends query keywords to a public search endpoint unless replaced.
 // HQ: CN. Terms of service section 15.4 (octop.cloud/legal/terms): "适用中华人民共和国大陆地区法律" (the laws of mainland China govern); the privacy policy names "the Octop project (Tencent)" as the operator of the website and release channels.
-// Last upstream update: 2026-12-23 (last push to main; latest release v1.0.3b14 on 2026-12-21) -> 0 days, NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (commit on main and release v1.0.4b1, read 2027-01-01) -> not stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -50,11 +50,11 @@ export const app: ToolRecord = {
   reviewSlug: 'octop-review',
   pqReview: {
     date: '2026-12-23',
-    version: '1.0.3b14',
-    versionSourceUrl: 'https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b14',
+    version: '1.0.4b1',
+    versionSourceUrl: 'https://github.com/TencentCloud/Octop/releases/tag/v1.0.4b1',
   },
   verdict: 'Best for households and small teams who want a self-hosted assistant with several agents per user, a web dashboard and chat-app channels, with an Ollama route to local models; the desktop installers are unsigned, the default web search sends query keywords to a public service per the privacy policy, and PromptQuorum did not test it hands-on.',
   lastVerifiedDate: '2026-12-23',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API: last push to the default branch main 2026-12-23; latest release v1.0.3b14 on 2026-12-21
+  lastUpstreamUpdate: '2026-12-31', // GitHub API, read 2027-01-01: commit on main and release v1.0.4b1, both 2026-12-31
   lastUpstreamUpdateSource: 'https://github.com/TencentCloud/Octop',
 }

@@ -76,10 +76,13 @@ https://www.promptquorum.com/local-llms
 https://www.promptquorum.com/local-llms/70b-models-consumer-hardware
 https://www.promptquorum.com/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai
 https://www.promptquorum.com/local-llms/amd-ryzen-ai-halo-local-ai-workstation
+https://www.promptquorum.com/local-llms/apple-mac-studio-local-ai-workstation
 https://www.promptquorum.com/local-llms/apple-on-device-ai-vs-local-llms
 https://www.promptquorum.com/local-llms/apple-silicon-local-llm-guide
 https://www.promptquorum.com/local-llms/apple-silicon-m5-local-llm
 https://www.promptquorum.com/local-llms/apple-silicon-whisper-metal-benchmark
+https://www.promptquorum.com/local-llms/asus-ascent-gx10-local-ai-workstation
+https://www.promptquorum.com/local-llms/beelink-gtr9-pro-local-ai-workstation
 https://www.promptquorum.com/local-llms/best-7b-models-consumer-hardware
 https://www.promptquorum.com/local-llms/best-ai-agent-framework
 https://www.promptquorum.com/local-llms/best-ai-code-review-tools
@@ -274,6 +277,7 @@ https://www.promptquorum.com/power-local-llm/aipoch-open-science-review
 https://www.promptquorum.com/power-local-llm/airi-review
 https://www.promptquorum.com/power-local-llm/airunner-review
 https://www.promptquorum.com/power-local-llm/aiursoft-ollama-gateway-review
+https://www.promptquorum.com/power-local-llm/akatheon-review
 https://www.promptquorum.com/power-local-llm/algernon-review
 https://www.promptquorum.com/power-local-llm/alh-pro-review
 https://www.promptquorum.com/power-local-llm/aloe-scribe-review
@@ -522,6 +526,7 @@ https://www.promptquorum.com/power-local-llm/candle-vllm-review
 https://www.promptquorum.com/power-local-llm/capka-review
 https://www.promptquorum.com/power-local-llm/captain-memo-review
 https://www.promptquorum.com/power-local-llm/captionshaper-review
+https://www.promptquorum.com/power-local-llm/caretaky-review
 https://www.promptquorum.com/power-local-llm/castmates-review
 https://www.promptquorum.com/power-local-llm/cc-switch-review
 https://www.promptquorum.com/power-local-llm/cedesk-review
@@ -648,6 +653,7 @@ https://www.promptquorum.com/power-local-llm/docsgpt-review
 https://www.promptquorum.com/power-local-llm/docspell-review
 https://www.promptquorum.com/power-local-llm/dodaios-review
 https://www.promptquorum.com/power-local-llm/dodari-review
+https://www.promptquorum.com/power-local-llm/dognugget-review
 https://www.promptquorum.com/power-local-llm/dograh-review
 https://www.promptquorum.com/power-local-llm/dontkeep-review
 https://www.promptquorum.com/power-local-llm/doodlenote-review
@@ -1585,6 +1591,7 @@ https://www.promptquorum.com/power-local-llm/total-agent-memory-review
 https://www.promptquorum.com/power-local-llm/tradingagents-review
 https://www.promptquorum.com/power-local-llm/trailsnap-review
 https://www.promptquorum.com/power-local-llm/transcribe-offline-review
+https://www.promptquorum.com/power-local-llm/transcribeit-review
 https://www.promptquorum.com/power-local-llm/transcriptionsuite-review
 https://www.promptquorum.com/power-local-llm/translate-books-with-llms-review
 https://www.promptquorum.com/power-local-llm/translate-it-review
@@ -1662,6 +1669,7 @@ https://www.promptquorum.com/power-local-llm/voicely-review
 https://www.promptquorum.com/power-local-llm/voicestudio-review
 https://www.promptquorum.com/power-local-llm/voicetypr-review
 https://www.promptquorum.com/power-local-llm/void-review
+https://www.promptquorum.com/power-local-llm/voik-review
 https://www.promptquorum.com/power-local-llm/voltip-review
 https://www.promptquorum.com/power-local-llm/voquill-review
 https://www.promptquorum.com/power-local-llm/vortelio-review
@@ -1988,3 +1996,13 @@ https://www.promptquorum.com/smart-home/thread-14-wifi-7-routers-guide
 https://www.promptquorum.com/smart-home/what-is-a-smart-home
 https://www.promptquorum.com/smart-home/why-local-smart-home-beats-cloud
 https://www.promptquorum.com/terms
+https://www.promptquorum.com/zh-tw/local-llms/best-cpu-only-llm
+https://www.promptquorum.com/zh-tw/local-llms/best-local-llms
+https://www.promptquorum.com/zh-tw/local-llms/fastest-local-llms-low-end-pcs
+https://www.promptquorum.com/zh-tw/local-llms/small-local-llm-models
+https://www.promptquorum.com/zh-tw/power-local-llm/best-local-llm-apps-android
+https://www.promptquorum.com/zh-tw/power-local-llm/best-local-llm-creative-writing
+https://www.promptquorum.com/zh-tw/power-local-llm/locally-uncensored-review
+https://www.promptquorum.com/zh-tw/power-local-llm/strata-review
+https://www.promptquorum.com/zh-tw/power-local-llm/uncensored-local-llm-creative-writing-ethics
+https://www.promptquorum.com/zh-tw/smart-home/best-mini-pc-home-assistant-local-ai

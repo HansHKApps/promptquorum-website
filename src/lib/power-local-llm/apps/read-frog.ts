@@ -3,6 +3,7 @@
 // about pages; llms-full.txt) and the GitHub repo mengxi-ream/read-frog (GPL-3.0, Releases, commits).
 // Release v1.71.1 published 2026-12-24; newest commit 2026-12-25. Country from the About page ("Canada-based").
 // No hands-on testing by PromptQuorum.
+// Re-read 2027-01-01: release v1.72.3 (2026-12-31), commit 2027-01-01, privacy policy dated 2026-12-31.
 
 import type { ToolRecord } from './types'
 
@@ -28,7 +29,7 @@ export const app: ToolRecord = {
     web: 'https://readfrog.app',
   },
   installEffort: 'hosted', // browser extension from the add-on store
-  installEvidence: 'Chrome Web Store, Edge Add-ons and Firefox Add-ons listings linked from www.readfrog.app; release v1.71.1 (2026-12-24); checked 2026-12-25',
+  installEvidence: 'Chrome Web Store, Edge Add-ons and Firefox Add-ons listings linked from www.readfrog.app; release v1.72.3 (2026-12-31); checked 2027-01-01',
   tagline: {
     en: 'GPL-3.0 browser extension for in-page and subtitle translation; starts on cloud AI, with Ollama or LM Studio as options you set up',
     de: 'GPL-3.0-Erweiterung für Seiten- und Untertitelübersetzung; startet mit Cloud-KI, Ollama oder LM Studio richten Sie selbst ein',
@@ -43,14 +44,14 @@ export const app: ToolRecord = {
   compare: { localEngine: true, webPages: true, subtitles: true, ollama: true }, // docs, read 2026-12-25
   reviewSlug: 'read-frog-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.71.1',
+    date: '2027-01-01',
+    version: '1.72.3',
     versionSourceUrl: 'https://github.com/mengxi-ream/read-frog/releases/latest',
   },
   verdict: 'For language learners who want in-page translation; it starts on cloud AI or machine translation, so local use needs setup, and analytics is on by default in Chrome and Edge.',
   hqCountry: 'CA',
   hqCountrySource: 'https://www.readfrog.app/en/about',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // newest commit (release v1.71.1 2026-12-24)
+  lastUpstreamUpdate: '2027-01-01', // newest commit (release v1.72.3 2026-12-31)
   lastUpstreamUpdateSource: 'https://github.com/mengxi-ream/read-frog/commits/main',
 }

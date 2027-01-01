@@ -1,5 +1,6 @@
 // Local AI App Directory — Mirli (formerly Soundbox), local speech, music and sound-effect studio
 // Added 2026-12-25 from the owner's list. No maker outreach; no founder badge.
+// 2027-01-01 review refresh: latest release v0.11.1 (2026-12-29).
 // Facts read 2026-12-25: mirli.app (/, /download, /press), GitHub README ("Mirli was formerly Soundbox, and the repository keeps that name"),
 // docs/PRIVACY.md, docs/DESKTOP.md, releases API (v0.10.0, 2026-12-16). No privacy-policy or impressum page on mirli.app (404): no HQ flag.
 
@@ -41,12 +42,12 @@ export const app: ToolRecord = {
     ko: '오픈 모델로 음성, 음성 복제, 음악, 효과음을 만드는 로컬 스튜디오와 MCP 서버',
   },
   reviewSlug: 'mirli-review',
-  pqReview: { version: '0.10.0', date: '2026-12-25', versionSourceUrl: 'https://github.com/mirli-ai/soundbox/releases' },
+  pqReview: { version: '0.11.1', date: '2027-01-01', versionSourceUrl: 'https://github.com/mirli-ai/soundbox/releases' },
   // Comparison attributes from the README on 2026-12-25; a missing key = not stated there, never false.
   compare: { voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true, desktopApp: true, musicGeneration: true },
   mcpSupport: true,
   verdict: 'Best for people who want one local app for voices, music and effects and will read each model licence before selling output; audio quality was not tested by PromptQuorum and CPU-only generation is slow.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/mirli-ai/soundbox/commits/main',
 }

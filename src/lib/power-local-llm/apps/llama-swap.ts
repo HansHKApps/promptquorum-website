@@ -2,7 +2,8 @@
 // Added 2026-12-25 (app intake). No maker outreach — independent PromptQuorum entry; no founder badge. No hands-on test.
 // Sources (read 2026-12-25): llama-swap.ai, github.com/mostlygeek/llama-swap (README, docs/config.example.yaml, llama-swap.go,
 // internal/config, release v286 of 2026-12-23, commits on main up to 2026-12-24, MIT LICENSE.md).
-// Last upstream update: 2026-12-24 (commit on main) -> NOT stale (3-month rule).
+// Re-read 2027-01-01: release v287 (2026-12-29), latest commit on main 2026-12-30.
+// Last upstream update: 2026-12-30 (commit on main) -> NOT stale (3-month rule).
 // HQ: unset — no privacy policy or impressum (llama-swap.ai/privacy is a 404).
 
 import type { ToolRecord } from './types'
@@ -43,11 +44,11 @@ export const app: ToolRecord = {
     ko: '로컬 AI 모델 서버를 필요할 때 불러오고 교체하는 MIT 라이선스 프록시. OpenAI·Anthropic 호환 API',
   },
   reviewSlug: 'llama-swap-review',
-  pqReview: { date: '2026-12-25', version: 'v286', versionSourceUrl: 'https://github.com/mostlygeek/llama-swap/releases/tag/v286' },
+  pqReview: { date: '2027-01-01', version: 'v287', versionSourceUrl: 'https://github.com/mostlygeek/llama-swap/releases/tag/v287' },
   // Comparison attributes from the README on 2026-12-25; a missing key = not stated there, never false.
   compare: { openaiApi: true, localModels: true, headless: true },
-  verdict: 'Best for people who run several local models on one machine and want to keep their own server commands; limited by manual YAML setup, a wait while models load and default settings with no API key on all network interfaces. Not tested by PromptQuorum.',
+  verdict: 'Best for people who run several local models on one machine and want to keep their own server commands; limited by manual YAML setup, a wait while models load and default settings with no API key on all network interfaces.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/mostlygeek/llama-swap/commits/main',
 }
