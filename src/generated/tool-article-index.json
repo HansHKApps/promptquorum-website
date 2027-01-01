@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 919,
+    "totalCount": 920,
     "capped": true
   },
   "llama.cpp": {
@@ -909,6 +909,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "caretaky-review",
+        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
+        "url": "/power-local-llm/caretaky-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "timesheetme-review",
         "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
         "url": "/power-local-llm/timesheetme-review",
@@ -970,17 +978,9 @@
         "url": "/power-local-llm/best-local-ai-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants-for-mac",
-        "title": "Best Local AI Code Assistants for Mac: 8 Picks for VS Code, JetBrains, Zed and More",
-        "url": "/power-local-llm/best-local-ai-code-assistants-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 441,
+    "totalCount": 442,
     "capped": true
   },
   "Atomic Chat": {
@@ -1128,7 +1128,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 81,
+    "totalCount": 82,
     "capped": true
   },
   "GPT4All": {
@@ -3400,7 +3400,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -3408,7 +3408,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -5832,7 +5832,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -9740,7 +9740,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Zed": {
@@ -10118,7 +10118,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10126,7 +10126,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10380,7 +10380,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -13334,7 +13334,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13342,7 +13342,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13354,6 +13354,14 @@
         "url": "/power-local-llm/local-mcp-servers-compared",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "caretaky-review",
+        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
+        "url": "/power-local-llm/caretaky-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -13372,7 +13380,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "LibreDB Studio": {
@@ -15716,7 +15724,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15724,7 +15732,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20902,7 +20910,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -24146,7 +24154,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30078,7 +30086,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32582,7 +32590,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -32590,7 +32598,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -33030,7 +33038,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33046,7 +33054,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -33260,7 +33268,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33268,7 +33276,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39294,7 +39302,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39302,7 +39310,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39416,7 +39424,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39424,7 +39432,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40764,7 +40772,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40848,7 +40856,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40886,7 +40894,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40894,7 +40902,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40902,7 +40910,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41222,7 +41230,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41230,7 +41238,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41876,7 +41884,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43570,7 +43578,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44146,7 +44154,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44154,7 +44162,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44622,7 +44630,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44630,7 +44638,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45484,7 +45492,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 8 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50911,6 +50919,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "caretaky-review",
+        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
+        "url": "/power-local-llm/caretaky-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "transcribeit-review",
         "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
         "url": "/power-local-llm/transcribeit-review",
@@ -50972,17 +50988,9 @@
         "url": "/power-local-llm/dicta-actnow-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ghosty-notes-review",
-        "title": "Ghosty Notes Review: Mac Meeting Notes Agents Can Search",
-        "url": "/power-local-llm/ghosty-notes-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 1072,
+    "totalCount": 1073,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -53430,7 +53438,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 8 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53453,6 +53461,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "caretaky-review",
+        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
+        "url": "/power-local-llm/caretaky-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
         "title": "Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
@@ -53460,7 +53476,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "openSkydive": {
@@ -55081,6 +55097,44 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Caretaky": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "caretaky-review",
+        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
+        "url": "/power-local-llm/caretaky-review",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-mac",
+        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "url": "/power-local-llm/best-local-mcp-servers-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-windows",
+        "title": "Best Local MCP Servers for Windows: 9 Picks for Desktop Control, Memory, Code and Containers",
+        "url": "/power-local-llm/best-local-mcp-servers-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers",
+        "title": "Best MCP Servers and Skills for Local AI: 9 Picks for Files, Mail, Code and Browser",
+        "url": "/power-local-llm/best-local-mcp-servers",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
     "capped": false
   },
   "CeDesk": {
