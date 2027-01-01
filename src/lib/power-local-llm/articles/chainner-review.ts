@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-en.webp",
-    "title": "chaiNNer Review: Free Node-Based Image Editor for Local AI Upscaling",
-    "seoTitle": "chaiNNer Review: Free GPL-3.0 Image Editor, Local AI",
+    "title": "chaiNNer Review: Chain AI Upscalers on Your Own GPU",
+    "seoTitle": "chaiNNer Review: Free Node Editor for Local AI Upscaling",
     "intro": "chaiNNer is a free, open-source desktop editor where you connect nodes into image-processing pipelines. It started as an AI upscaler and runs models through PyTorch, NCNN, ONNX or TensorRT on your own hardware. It covers Windows, macOS and Linux. This review covers setup, GPU support, privacy and limits.",
-    "metaDescription": "chaiNNer is a free GPL-3.0 node-based image editor for Windows, macOS and Linux that runs AI upscaling models locally via PyTorch, NCNN, ONNX or TensorRT. Setup and limits checked.",
-    "twitterDescription": "chaiNNer review: free open-source node editor that chains local AI upscaling, face restoration and background removal on your own GPU or CPU. Sources checked, not hands-on tested.",
+    "metaDescription": "chaiNNer review: a free GPL-3.0 node editor that chains AI upscalers and batch-processes folders on your own GPU or CPU. Setup, safety and limits.",
+    "twitterDescription": "chaiNNer review: a free open-source node editor that chains local AI upscaling and image steps on your own GPU or CPU.",
     "audience": "People who upscale or batch-process images with community AI models, who want a visual pipeline instead of scripts, and who need to know the hardware and setup requirements.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer is a free, open-source node-based image editor that runs AI models such as upscalers on your own computer.** You drag nodes onto a canvas, connect them and press run; models run through PyTorch, NCNN, ONNX or TensorRT. The code is GPL-3.0 and the app runs on Windows, macOS and Linux. This review rests on the website, the repository and release notes, not on hands-on testing.",
+    "leadAnswerBlock": "**chaiNNer lets you chain AI upscalers and other image steps into one visual pipeline and run it on a whole folder, on your own GPU or CPU.** It is free, GPL-3.0 licensed, and runs on Windows, macOS and Linux with PyTorch, NCNN, ONNX or TensorRT.",
     "quickAnswerTop": {
       "en": {
         "question": "Does chaiNNer run its AI models locally?",
-        "answer": "Yes, according to the project: models run on your own CPU or GPU through PyTorch, NCNN, ONNX or TensorRT, and no cloud service is named. On first start it downloads its own Python environment and the framework packages you choose.",
+        "answer": "Yes, according to the project: models run on your own CPU or GPU through PyTorch, NCNN, ONNX or TensorRT, and no cloud service is named. On first start it downloads its own Python environment and the framework packages you choose. You can chain several of them into one pipeline and run it on a whole folder.",
         "bullets": [
           "GPL-3.0, free; installers for Windows, macOS and Linux.",
           "GPU paths: NVIDIA via CUDA or TensorRT, AMD via NCNN or ROCm on Linux, Apple Silicon via MPS.",
@@ -67,6 +67,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Setup and GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Set Up chaiNNer",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware and System Requirements",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -114,6 +134,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Models are community-trained; the project points to OpenModelDB for them.",
           "First start downloads an isolated Python build and the framework packages you pick in the Dependency Manager.",
           "Latest release read: 0.26.1, published on 27 October 2026; the download page labels it Alpha."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested chaiNNer or inspected its network traffic. The facts here come from the website, the repository and the release notes."
+          }
         ]
       },
       "getIt": {
@@ -202,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Setup, Frameworks and GPU Support",
         "content": [
           "**Pick a neural-network framework in the Dependency Manager before you run an AI node.** The README offers PyTorch, NCNN, ONNX and TensorRT; all other Python dependencies are installed automatically.",
-          "GPU support depends on the framework and vendor. PromptQuorum did not test any combination."
+          "GPU support depends on the framework and vendor."
         ],
         "columns": [
           "Hardware",
@@ -231,11 +257,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up chaiNNer",
+        "content": [
+          "**Install the app, add a framework, then build a chain.**"
+        ],
+        "numberedItems": [
+          "Download the installer from the [download page](https://chainner.app/download) or [GitHub Releases](https://github.com/chaiNNer-org/chaiNNer/releases).",
+          "Open chaiNNer; it sets up its own Python environment on first start.",
+          "Install PyTorch, NCNN, ONNX or TensorRT in the Dependency Manager (top right).",
+          "Download a model, for example from [OpenModelDB](https://openmodeldb.info/).",
+          "Drag nodes onto the canvas, connect them and press the green run button."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware and System Requirements",
+        "items": [
+          "Windows 8.1 and older and macOS 10.x and older are not supported.",
+          "Every framework has a CPU fallback; a GPU and its memory limit which models run comfortably.",
+          "For NCNN, pick the right GPU in the settings; it may default to integrated graphics."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "items": [
+          "PyTorch models run through the Spandrel package the project maintains.",
+          "NCNN and ONNX run super-resolution models; ONNX also covers background removal (u2net, isnet).",
+          "TensorRT needs models converted to engine files and is for NVIDIA GPUs.",
+          "Community models can be found on OpenModelDB."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Batch upscaling:** load a folder of images, upscale each and save the results.",
+          "**Restore and resize:** chain an upscaler with resizing and colour steps.",
+          "**Background removal:** use the ONNX background-removal nodes."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Running an AI node with no framework:** install one in the Dependency Manager first.",
+          "**Black output with NCNN on non-NVIDIA GPUs:** set a tiling amount manually, as the README suggests.",
+          "**Mixing Load Images and Load Video:** the two batch nodes cannot share a chain.",
+          "**Clipboard nodes on Linux:** install xclip or wl-copy."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**chaiNNer names no cloud service, but PromptQuorum found no privacy policy.** The privacy and terms pages on chainner.app return not-found, and PromptQuorum did not inspect network traffic."
+          "**chaiNNer names no cloud service: according to the README, images and models are processed on your machine.** The privacy and terms pages on chainner.app returned not-found on 22 December 2026."
         ],
         "items": [
           "Images and models are processed on your machine through the frameworks you install, according to the README.",
@@ -285,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does chaiNNer need an internet connection?",
-            "a": "It downloads its Python environment and framework packages when you set it up, and you download models yourself. PromptQuorum did not test offline use after that."
+            "a": "It downloads its Python environment and framework packages when you set it up, and you download models yourself."
           },
           {
             "q": "Which GPUs does it support?",
@@ -294,6 +372,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Can it process video?",
             "a": "The README mentions a Load Video node for processing video, and it says Load Images and Load Video cannot be combined in one chain."
+          },
+          {
+            "q": "Is chaiNNer safe to install?",
+            "a": "The code is open source under GPL-3.0 and installers come from chainner.app or the project’s GitHub Releases. No privacy policy page was found."
           }
         ]
       },
@@ -302,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "chaiNNer suits people who upscale or batch-process images with community models and prefer a visual pipeline to scripts, on their own hardware.",
-          "The reservations: the download page labels the release Alpha, setup depends on the right framework and GPU combination, no privacy policy exists, and it was not hands-on tested."
+          "The points to weigh: the download page labels the release Alpha, setup depends on the right framework and GPU combination, and no privacy policy page was found."
         ]
       },
       "sources": {
@@ -324,9 +406,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/chaiNNer-org/chaiNNer",
+    "nugget": {
+      "angle": "chain AI upscalers into one visual batch pipeline",
+      "fact": "chaiNNer connects nodes into image pipelines; the Load Images node processes a folder; models run through PyTorch, NCNN, ONNX or TensorRT on your own hardware.",
+      "sourceUrl": "https://github.com/chaiNNer-org/chaiNNer",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -334,11 +423,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-de.webp",
-    "title": "chaiNNer im Test: Kostenloser knotenbasierter Bildeditor für lokales KI-Upscaling",
-    "seoTitle": "chaiNNer im Test: Gratis-Bildeditor GPL-3.0, lokale KI",
+    "title": "chaiNNer Rezension: KI-Upscaler auf eigener GPU verketten",
+    "seoTitle": "chaiNNer Rezension: Node-Editor für lokales KI-Upscaling",
     "intro": "chaiNNer ist ein kostenloser, quelloffener Desktop-Editor, in dem Sie Knoten zu Bildverarbeitungs-Pipelines verbinden. Er begann als KI-Upscaler und führt Modelle über PyTorch, NCNN, ONNX oder TensorRT auf Ihrer eigenen Hardware aus. Er läuft unter Windows, macOS und Linux. Der Test behandelt Einrichtung, GPU-Unterstützung, Datenschutz und Grenzen.",
-    "metaDescription": "chaiNNer: kostenloser knotenbasierter Bildeditor (GPL-3.0) für Windows, macOS und Linux, der KI-Upscaling-Modelle lokal über PyTorch, NCNN, ONNX oder TensorRT ausführt. Einrichtung geprüft.",
-    "twitterDescription": "chaiNNer im Test: kostenloser quelloffener Knoteneditor, der lokales KI-Upscaling, Gesichtsrestaurierung und Hintergrundentfernung auf Ihrer GPU oder CPU verkettet. Quellen geprüft, nicht praktisch getestet.",
+    "metaDescription": "chaiNNer Rezension: freier GPL-3.0-Node-Editor, der KI-Upscaler verkettet und Ordner auf eigener GPU oder CPU verarbeitet. Einrichtung, Sicherheit.",
+    "twitterDescription": "chaiNNer Rezension: freier Open-Source-Node-Editor für lokales KI-Upscaling auf eigener GPU oder CPU.",
     "audience": "Menschen, die Bilder mit Community-KI-Modellen hochskalieren oder stapelweise verarbeiten, eine visuelle Pipeline statt Skripten wollen und die Hardware- und Einrichtungsanforderungen kennen müssen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -353,11 +442,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer ist ein kostenloser, quelloffener knotenbasierter Bildeditor, der KI-Modelle wie Upscaler auf Ihrem eigenen Computer ausführt.** Sie ziehen Knoten auf eine Arbeitsfläche, verbinden sie und starten den Lauf; die Modelle laufen über PyTorch, NCNN, ONNX oder TensorRT. Der Code steht unter GPL-3.0, die App läuft unter Windows, macOS und Linux. Der Test beruht auf Website, Repository und Release Notes, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**Mit chaiNNer verketten Sie KI-Upscaler und weitere Bildschritte zu einer visuellen Pipeline und wenden sie auf einen ganzen Ordner an, auf eigener GPU oder CPU.** Es ist kostenlos, steht unter GPL-3.0 und läuft unter Windows, macOS und Linux mit PyTorch, NCNN, ONNX oder TensorRT.",
     "quickAnswerTop": {
       "de": {
         "question": "Führt chaiNNer seine KI-Modelle lokal aus?",
-        "answer": "Ja, laut Projekt: Die Modelle laufen über PyTorch, NCNN, ONNX oder TensorRT auf Ihrer eigenen CPU oder GPU, und es wird kein Cloud-Dienst genannt. Beim ersten Start lädt die App eine eigene Python-Umgebung und die gewählten Framework-Pakete herunter.",
+        "answer": "Ja, laut Projekt: Die Modelle laufen über PyTorch, NCNN, ONNX oder TensorRT auf Ihrer eigenen CPU oder GPU, und es wird kein Cloud-Dienst genannt. Beim ersten Start lädt die App eine eigene Python-Umgebung und die gewählten Framework-Pakete herunter. Mehrere davon lassen sich zu einer Pipeline verketten und auf einen ganzen Ordner anwenden.",
         "bullets": [
           "GPL-3.0, kostenlos; Installer für Windows, macOS und Linux.",
           "GPU-Wege: NVIDIA über CUDA oder TensorRT, AMD über NCNN oder ROCm unter Linux, Apple Silicon über MPS.",
@@ -386,6 +475,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Einrichtung und GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "chaiNNer einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware- und Systemanforderungen",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Unterstützte lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -433,6 +542,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Modelle stammen aus der Community; das Projekt verweist dafür auf OpenModelDB.",
           "Der erste Start lädt eine isolierte Python-Umgebung und die im Dependency Manager gewählten Framework-Pakete herunter.",
           "Zuletzt gelesenes Release: 0.26.1 vom 27. Oktober 2026; die Download-Seite kennzeichnet es als Alpha."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat chaiNNer nicht selbst getestet und den Netzwerkverkehr nicht geprüft. Die Angaben stammen von Website, Repository und Release-Notizen."
+          }
         ]
       },
       "getIt": {
@@ -521,7 +636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Einrichtung, Frameworks und GPU-Unterstützung",
         "content": [
           "**Wählen Sie im Dependency Manager ein Framework für neuronale Netze, bevor Sie einen KI-Knoten ausführen.** Das README bietet PyTorch, NCNN, ONNX und TensorRT an; alle übrigen Python-Abhängigkeiten werden automatisch installiert.",
-          "Die GPU-Unterstützung hängt von Framework und Hersteller ab. PromptQuorum hat keine Kombination getestet."
+          "Die GPU-Unterstützung hängt von Framework und Hersteller ab."
         ],
         "columns": [
           "Hardware",
@@ -550,11 +665,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "chaiNNer einrichten",
+        "content": [
+          "**App installieren, ein Framework hinzufügen, dann eine Kette bauen.**"
+        ],
+        "numberedItems": [
+          "Installer von der [Download-Seite](https://chainner.app/download) oder den [GitHub-Releases](https://github.com/chaiNNer-org/chaiNNer/releases) laden.",
+          "chaiNNer öffnen; beim ersten Start richtet es eine eigene Python-Umgebung ein.",
+          "Im Dependency Manager (oben rechts) PyTorch, NCNN, ONNX oder TensorRT installieren.",
+          "Ein Modell laden, etwa von [OpenModelDB](https://openmodeldb.info/).",
+          "Knoten auf die Fläche ziehen, verbinden und den grünen Run-Knopf drücken."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware- und Systemanforderungen",
+        "items": [
+          "Windows 8.1 und älter sowie macOS 10.x und älter werden nicht unterstützt.",
+          "Jedes Framework hat eine CPU-Ausweichlösung; GPU und Speicher bestimmen, welche Modelle flüssig laufen.",
+          "Bei NCNN in den Einstellungen die richtige GPU wählen; sonst wird oft die integrierte Grafik genutzt."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützte lokale Modelle",
+        "items": [
+          "PyTorch-Modelle laufen über das vom Projekt gepflegte Paket Spandrel.",
+          "NCNN und ONNX führen Super-Resolution-Modelle aus; ONNX auch Hintergrundentfernung (u2net, isnet).",
+          "TensorRT braucht in Engine-Dateien konvertierte Modelle und ist für NVIDIA-GPUs.",
+          "Community-Modelle finden sich bei OpenModelDB."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Stapel hochskalieren:** einen Bilderordner laden, jedes Bild hochskalieren und speichern.",
+          "**Restaurieren und skalieren:** Upscaler mit Größen- und Farbschritten verketten.",
+          "**Hintergrund entfernen:** die ONNX-Knoten zur Hintergrundentfernung nutzen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**KI-Knoten ohne Framework ausführen:** zuerst eines im Dependency Manager installieren.",
+          "**Schwarze Ausgabe mit NCNN auf Nicht-NVIDIA-GPUs:** laut README eine Kachelgröße manuell setzen.",
+          "**Load Images und Load Video mischen:** beide Stapelknoten passen nicht in eine Kette.",
+          "**Zwischenablage-Knoten unter Linux:** xclip oder wl-copy installieren."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**chaiNNer nennt keinen Cloud-Dienst, aber PromptQuorum fand keine Datenschutzerklärung.** Die Seiten für Datenschutz und Bedingungen auf chainner.app liefern „nicht gefunden“, und PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+          "**chaiNNer nennt keinen Cloud-Dienst: Laut README werden Bilder und Modelle auf Ihrem Rechner verarbeitet.** Die Datenschutz- und Nutzungsseiten auf chainner.app waren am 22. Dezember 2026 nicht auffindbar."
         ],
         "items": [
           "Bilder und Modelle werden laut README auf Ihrem Rechner über die installierten Frameworks verarbeitet.",
@@ -604,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Braucht chaiNNer eine Internetverbindung?",
-            "a": "Es lädt bei der Einrichtung seine Python-Umgebung und Framework-Pakete herunter, und Modelle laden Sie selbst. PromptQuorum hat den Offline-Betrieb danach nicht getestet."
+            "a": "Es lädt bei der Einrichtung seine Python-Umgebung und Framework-Pakete herunter, und Modelle laden Sie selbst."
           },
           {
             "q": "Welche GPUs werden unterstützt?",
@@ -613,6 +780,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kann es Videos verarbeiten?",
             "a": "Das README nennt einen Knoten Load Video für Videos und sagt, dass Load Images und Load Video nicht in einer Kette kombiniert werden können."
+          },
+          {
+            "q": "Ist die Installation von chaiNNer sicher?",
+            "a": "Der Code ist unter GPL-3.0 quelloffen, Installer kommen von chainner.app oder den GitHub-Releases des Projekts. Eine Datenschutzerklärung wurde nicht gefunden."
           }
         ]
       },
@@ -621,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "chaiNNer eignet sich für Menschen, die Bilder mit Community-Modellen auf eigener Hardware hochskalieren oder stapelweise verarbeiten und eine visuelle Pipeline Skripten vorziehen.",
-          "Die Vorbehalte: Die Download-Seite kennzeichnet das Release als Alpha, die Einrichtung hängt von der passenden Kombination aus Framework und GPU ab, es gibt keine Datenschutzerklärung, und es wurde nicht praktisch getestet."
+          "Abzuwägen: Die Download-Seite kennzeichnet die Version als Alpha, die Einrichtung hängt von passendem Framework und GPU ab, und eine Datenschutzerklärung wurde nicht gefunden."
         ]
       },
       "sources": {
@@ -645,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -653,11 +824,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-es.webp",
-    "title": "Reseña de chaiNNer: editor de imágenes por nodos gratuito para escalado con IA en local",
-    "seoTitle": "Reseña de chaiNNer: editor gratis GPL-3.0, IA local",
+    "title": "chaiNNer: reseña, encadena escaladores de IA en tu GPU",
+    "seoTitle": "chaiNNer: reseña, editor por nodos para escalado local",
     "intro": "chaiNNer es un editor de escritorio gratuito y de código abierto en el que conectas nodos para formar flujos de procesado de imágenes. Nació como escalador con IA y ejecuta modelos con PyTorch, NCNN, ONNX o TensorRT en tu propio hardware. Funciona en Windows, macOS y Linux. Esta reseña cubre instalación, compatibilidad con GPU, privacidad y límites.",
-    "metaDescription": "chaiNNer es un editor de imágenes por nodos gratis (GPL-3.0) para Windows, macOS y Linux que ejecuta modelos de escalado con IA en local con PyTorch, NCNN, ONNX o TensorRT. Instalación revisada.",
-    "twitterDescription": "Reseña de chaiNNer: editor de nodos gratuito y de código abierto que encadena escalado con IA, restauración de rostros y eliminación de fondo en tu GPU o CPU. Fuentes revisadas, sin pruebas prácticas.",
+    "metaDescription": "Reseña de chaiNNer: editor por nodos GPL-3.0 gratuito que encadena escaladores de IA y procesa carpetas en tu GPU o CPU. Instalación y seguridad.",
+    "twitterDescription": "Reseña de chaiNNer: editor gratuito y abierto por nodos para escalar con IA en tu propia GPU o CPU.",
     "audience": "Personas que escalan o procesan imágenes por lotes con modelos de IA de la comunidad, que prefieren un flujo visual a los scripts y necesitan conocer los requisitos de hardware e instalación.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -672,11 +843,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer es un editor de imágenes por nodos, gratuito y de código abierto, que ejecuta modelos de IA como escaladores en tu propio ordenador.** Arrastras nodos a un lienzo, los conectas y pulsas ejecutar; los modelos funcionan con PyTorch, NCNN, ONNX o TensorRT. El código es GPL-3.0 y la app funciona en Windows, macOS y Linux. Esta reseña se basa en el sitio web, el repositorio y las notas de versión, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Con chaiNNer encadenas escaladores de IA y otros pasos en un flujo visual y lo aplicas a una carpeta entera, en tu propia GPU o CPU.** Es gratis, con licencia GPL-3.0, y funciona en Windows, macOS y Linux con PyTorch, NCNN, ONNX o TensorRT.",
     "quickAnswerTop": {
       "es": {
         "question": "¿chaiNNer ejecuta sus modelos de IA en local?",
-        "answer": "Sí, según el proyecto: los modelos se ejecutan en tu propia CPU o GPU con PyTorch, NCNN, ONNX o TensorRT, y no se cita ningún servicio en la nube. En el primer arranque descarga su propio entorno de Python y los paquetes de los marcos que elijas.",
+        "answer": "Sí, según el proyecto: los modelos se ejecutan en tu propia CPU o GPU con PyTorch, NCNN, ONNX o TensorRT, y no se cita ningún servicio en la nube. En el primer arranque descarga su propio entorno de Python y los paquetes de los marcos que elijas. Puedes encadenar varios en un solo flujo y aplicarlo a una carpeta entera.",
         "bullets": [
           "GPL-3.0, gratis; instaladores para Windows, macOS y Linux.",
           "Rutas de GPU: NVIDIA con CUDA o TensorRT, AMD con NCNN o ROCm en Linux, Apple Silicon con MPS.",
@@ -705,6 +876,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Instalación y GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Configurar chaiNNer",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware y sistema",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -752,6 +943,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Los modelos los entrena la comunidad; el proyecto remite a OpenModelDB.",
           "El primer arranque descarga una versión aislada de Python y los paquetes de los marcos que elijas en el Dependency Manager.",
           "Última versión leída: 0.26.1, publicada el 27 de octubre de 2026; la página de descargas la marca como Alpha."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado chaiNNer en la práctica ni ha revisado su tráfico de red. Los datos salen de la web, el repositorio y las notas de versión."
+          }
         ]
       },
       "getIt": {
@@ -840,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Instalación, marcos y compatibilidad con GPU",
         "content": [
           "**Elige un marco de redes neuronales en el Dependency Manager antes de ejecutar un nodo de IA.** El README ofrece PyTorch, NCNN, ONNX y TensorRT; el resto de dependencias de Python se instalan solas.",
-          "La compatibilidad con GPU depende del marco y del fabricante. PromptQuorum no probó ninguna combinación."
+          "La compatibilidad con GPU depende del marco y del fabricante."
         ],
         "columns": [
           "Hardware",
@@ -869,11 +1066,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar chaiNNer",
+        "content": [
+          "**Instala la aplicación, añade un framework y crea una cadena.**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de la [página de descargas](https://chainner.app/download) o de [GitHub Releases](https://github.com/chaiNNer-org/chaiNNer/releases).",
+          "Abre chaiNNer; en el primer arranque prepara su propio entorno de Python.",
+          "Instala PyTorch, NCNN, ONNX o TensorRT en el Dependency Manager (arriba a la derecha).",
+          "Descarga un modelo, por ejemplo de [OpenModelDB](https://openmodeldb.info/).",
+          "Arrastra nodos, conéctalos y pulsa el botón verde de ejecutar."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware y sistema",
+        "items": [
+          "Windows 8.1 o anterior y macOS 10.x o anterior no son compatibles.",
+          "Cada framework tiene respaldo en CPU; la GPU y su memoria limitan los modelos cómodos.",
+          "Con NCNN elige la GPU correcta en ajustes; puede tomar la gráfica integrada."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "items": [
+          "Los modelos de PyTorch usan el paquete Spandrel que mantiene el proyecto.",
+          "NCNN y ONNX ejecutan modelos de superresolución; ONNX también quita fondos (u2net, isnet).",
+          "TensorRT necesita modelos convertidos a motor y es para GPU NVIDIA.",
+          "Hay modelos de la comunidad en OpenModelDB."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Escalado por lotes:** carga una carpeta, escala cada imagen y guarda.",
+          "**Restaurar y redimensionar:** encadena un escalador con pasos de tamaño y color.",
+          "**Quitar fondos:** usa los nodos ONNX de eliminación de fondo."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Ejecutar un nodo de IA sin framework:** instala uno antes en el Dependency Manager.",
+          "**Salida negra con NCNN en GPU no NVIDIA:** fija a mano el tamaño de teselas, como sugiere el README.",
+          "**Mezclar Load Images y Load Video:** esos dos nodos por lotes no van en una misma cadena.",
+          "**Nodos de portapapeles en Linux:** instala xclip o wl-copy."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**chaiNNer no cita ningún servicio en la nube, pero PromptQuorum no encontró política de privacidad.** Las páginas de privacidad y condiciones de chainner.app devuelven «no encontrado», y PromptQuorum no inspeccionó el tráfico de red."
+          "**chaiNNer no nombra ningún servicio en la nube: según el README, imágenes y modelos se procesan en tu equipo.** Las páginas de privacidad y condiciones de chainner.app no se encontraron el 22 de diciembre de 2026."
         ],
         "items": [
           "Según el README, las imágenes y los modelos se procesan en tu equipo con los marcos que instales.",
@@ -923,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Necesita conexión a internet?",
-            "a": "Descarga su entorno de Python y los paquetes de los marcos al configurarlo, y los modelos los descargas tú. PromptQuorum no probó el uso sin conexión después."
+            "a": "Descarga su entorno de Python y los paquetes de los marcos al configurarlo, y los modelos los descargas tú."
           },
           {
             "q": "¿Qué GPU admite?",
@@ -932,6 +1181,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Puede procesar vídeo?",
             "a": "El README menciona un nodo Load Video para procesar vídeo y dice que Load Images y Load Video no se pueden combinar en una misma cadena."
+          },
+          {
+            "q": "¿Es seguro instalar chaiNNer?",
+            "a": "El código es abierto bajo GPL-3.0 y los instaladores vienen de chainner.app o de los GitHub Releases del proyecto. No se encontró política de privacidad."
           }
         ]
       },
@@ -940,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "chaiNNer encaja con quienes escalan o procesan imágenes por lotes con modelos de la comunidad en su propio hardware y prefieren un flujo visual a los scripts.",
-          "Las reservas: la página de descargas marca la versión como Alpha, la instalación depende de acertar con la combinación de marco y GPU, no hay política de privacidad y no se probó en la práctica."
+          "Puntos a valorar: la página de descargas marca la versión como Alpha, la configuración depende del framework y la GPU adecuados y no se encontró página de privacidad."
         ]
       },
       "sources": {
@@ -964,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -972,11 +1225,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-fr.webp",
-    "title": "Test de chaiNNer : éditeur d’images à nœuds gratuit pour l’upscaling IA en local",
-    "seoTitle": "Test de chaiNNer : éditeur gratuit GPL-3.0, IA locale",
+    "title": "chaiNNer : avis, enchaîner des upscalers IA sur votre GPU",
+    "seoTitle": "chaiNNer : avis, éditeur à nœuds pour l’upscaling local",
     "intro": "chaiNNer est un éditeur de bureau gratuit et open source où l’on relie des nœuds pour former des pipelines de traitement d’images. Né comme outil d’upscaling par IA, il exécute des modèles avec PyTorch, NCNN, ONNX ou TensorRT sur votre propre matériel. Il fonctionne sous Windows, macOS et Linux. Ce test couvre l’installation, la prise en charge des GPU, la confidentialité et les limites.",
-    "metaDescription": "chaiNNer : éditeur d’images à nœuds gratuit (GPL-3.0) pour Windows, macOS et Linux, qui exécute des modèles d’upscaling IA en local via PyTorch, NCNN, ONNX ou TensorRT. Installation vérifiée.",
-    "twitterDescription": "Test de chaiNNer : éditeur à nœuds gratuit et open source qui enchaîne upscaling IA, restauration de visages et détourage sur votre GPU ou CPU. Sources vérifiées, pas de test pratique.",
+    "metaDescription": "Avis chaiNNer : éditeur à nœuds GPL-3.0 gratuit qui enchaîne des upscalers IA et traite des dossiers sur votre GPU ou CPU. Installation et sécurité.",
+    "twitterDescription": "Avis chaiNNer : éditeur open source gratuit à nœuds pour l’upscaling IA local sur votre GPU ou CPU.",
     "audience": "Personnes qui agrandissent ou traitent des images par lots avec des modèles d’IA communautaires, préfèrent un pipeline visuel aux scripts et doivent connaître le matériel et l’installation requis.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -991,11 +1244,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer est un éditeur d’images à nœuds, gratuit et open source, qui exécute des modèles d’IA comme des upscalers sur votre propre ordinateur.** Vous glissez des nœuds sur un plan de travail, les reliez et lancez l’exécution ; les modèles tournent via PyTorch, NCNN, ONNX ou TensorRT. Le code est sous GPL-3.0 et l’appli fonctionne sous Windows, macOS et Linux. Ce test s’appuie sur le site web, le dépôt et les notes de version, pas sur un test pratique.",
+    "leadAnswerBlock": "**chaiNNer enchaîne des upscalers IA et d’autres traitements dans un pipeline visuel et l’applique à un dossier entier, sur votre propre GPU ou CPU.** Il est gratuit, sous licence GPL-3.0, et fonctionne sous Windows, macOS et Linux avec PyTorch, NCNN, ONNX ou TensorRT.",
     "quickAnswerTop": {
       "fr": {
         "question": "chaiNNer exécute-t-il ses modèles d’IA en local ?",
-        "answer": "Oui, selon le projet : les modèles tournent sur votre propre CPU ou GPU via PyTorch, NCNN, ONNX ou TensorRT, et aucun service cloud n’est cité. Au premier démarrage, l’appli télécharge son propre environnement Python et les paquets des frameworks que vous choisissez.",
+        "answer": "Oui, selon le projet : les modèles tournent sur votre propre CPU ou GPU via PyTorch, NCNN, ONNX ou TensorRT, et aucun service cloud n’est cité. Au premier démarrage, l’appli télécharge son propre environnement Python et les paquets des frameworks que vous choisissez. Vous pouvez en enchaîner plusieurs dans un même pipeline et l’appliquer à un dossier entier.",
         "bullets": [
           "GPL-3.0, gratuit ; installateurs pour Windows, macOS et Linux.",
           "Voies GPU : NVIDIA via CUDA ou TensorRT, AMD via NCNN ou ROCm sous Linux, Apple Silicon via MPS.",
@@ -1024,6 +1277,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Installation et GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Installer chaiNNer",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle et système",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1071,6 +1344,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les modèles sont entraînés par la communauté ; le projet renvoie vers OpenModelDB.",
           "Le premier démarrage télécharge une version isolée de Python et les paquets des frameworks choisis dans le Dependency Manager.",
           "Dernière version lue : 0.26.1, publiée le 27 octobre 2026 ; la page de téléchargement la qualifie d’Alpha."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé chaiNNer en pratique ni inspecté son trafic réseau. Les informations viennent du site, du dépôt et des notes de version."
+          }
         ]
       },
       "getIt": {
@@ -1159,7 +1438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Installation, frameworks et prise en charge des GPU",
         "content": [
           "**Choisissez un framework de réseaux de neurones dans le Dependency Manager avant d’exécuter un nœud d’IA.** Le README propose PyTorch, NCNN, ONNX et TensorRT ; les autres dépendances Python s’installent automatiquement.",
-          "La prise en charge des GPU dépend du framework et du fabricant. PromptQuorum n’a testé aucune combinaison."
+          "La prise en charge des GPU dépend du framework et du fabricant."
         ],
         "columns": [
           "Matériel",
@@ -1188,11 +1467,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer chaiNNer",
+        "content": [
+          "**Installez l’application, ajoutez un framework, puis créez une chaîne.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installateur depuis la [page de téléchargement](https://chainner.app/download) ou les [GitHub Releases](https://github.com/chaiNNer-org/chaiNNer/releases).",
+          "Ouvrez chaiNNer ; au premier lancement il prépare son propre environnement Python.",
+          "Installez PyTorch, NCNN, ONNX ou TensorRT dans le Dependency Manager (en haut à droite).",
+          "Téléchargez un modèle, par exemple sur [OpenModelDB](https://openmodeldb.info/).",
+          "Déposez des nœuds, reliez-les et appuyez sur le bouton vert d’exécution."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle et système",
+        "items": [
+          "Windows 8.1 et antérieurs et macOS 10.x et antérieurs ne sont pas pris en charge.",
+          "Chaque framework a un repli sur CPU ; le GPU et sa mémoire limitent les modèles confortables.",
+          "Avec NCNN, choisissez le bon GPU dans les réglages ; il peut viser la puce intégrée."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "items": [
+          "Les modèles PyTorch passent par le paquet Spandrel maintenu par le projet.",
+          "NCNN et ONNX exécutent des modèles de super-résolution ; ONNX aussi le détourage (u2net, isnet).",
+          "TensorRT exige des modèles convertis en moteurs et concerne les GPU NVIDIA.",
+          "Des modèles communautaires sont sur OpenModelDB."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Upscaling par lot :** chargez un dossier, agrandissez chaque image et enregistrez.",
+          "**Restaurer et redimensionner :** enchaînez un upscaler avec des étapes de taille et de couleur.",
+          "**Détourage :** utilisez les nœuds ONNX de suppression d’arrière-plan."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Lancer un nœud IA sans framework :** installez-en un d’abord dans le Dependency Manager.",
+          "**Sortie noire avec NCNN sur GPU non NVIDIA :** fixez manuellement la taille des tuiles, selon le README.",
+          "**Mélanger Load Images et Load Video :** ces deux nœuds de lot ne vont pas dans une même chaîne.",
+          "**Nœuds presse-papiers sous Linux :** installez xclip ou wl-copy."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**chaiNNer ne cite aucun service cloud, mais PromptQuorum n’a trouvé aucune politique de confidentialité.** Les pages de confidentialité et de conditions de chainner.app renvoient « introuvable », et PromptQuorum n’a pas inspecté le trafic réseau."
+          "**chaiNNer ne cite aucun service cloud : selon le README, images et modèles sont traités sur votre machine.** Les pages confidentialité et conditions de chainner.app étaient introuvables le 22 décembre 2026."
         ],
         "items": [
           "Selon le README, les images et les modèles sont traités sur votre machine par les frameworks que vous installez.",
@@ -1242,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "chaiNNer a-t-il besoin d’internet ?",
-            "a": "Il télécharge son environnement Python et des paquets de frameworks à l’installation, et vous téléchargez les modèles vous-même. PromptQuorum n’a pas testé l’usage hors ligne ensuite."
+            "a": "Il télécharge son environnement Python et des paquets de frameworks à l’installation, et vous téléchargez les modèles vous-même."
           },
           {
             "q": "Quels GPU sont pris en charge ?",
@@ -1251,6 +1582,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Peut-il traiter des vidéos ?",
             "a": "Le README mentionne un nœud Load Video pour traiter des vidéos et précise que Load Images et Load Video ne peuvent pas être combinés dans une même chaîne."
+          },
+          {
+            "q": "Peut-on installer chaiNNer sans risque ?",
+            "a": "Le code est open source sous GPL-3.0 et les installateurs viennent de chainner.app ou des GitHub Releases du projet. Aucune politique de confidentialité n’a été trouvée."
           }
         ]
       },
@@ -1259,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "chaiNNer convient aux personnes qui agrandissent ou traitent des images par lots avec des modèles communautaires sur leur propre matériel et préfèrent un pipeline visuel aux scripts.",
-          "Les réserves : la page de téléchargement qualifie la version d’Alpha, l’installation dépend de la bonne combinaison de framework et de GPU, il n’y a pas de politique de confidentialité et l’outil n’a pas été testé en pratique."
+          "À mettre en balance : la page de téléchargement classe la version en Alpha, l’installation dépend du bon duo framework et GPU, et aucune page de confidentialité n’a été trouvée."
         ]
       },
       "sources": {
@@ -1283,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1291,11 +1626,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-ja.webp",
-    "title": "chaiNNerレビュー：ローカルAIアップスケール向けの無料ノードベース画像エディター",
-    "seoTitle": "chaiNNerレビュー：無料のGPL-3.0画像エディター",
+    "title": "chaiNNerレビュー：自分のGPUでAI拡大をつなぐ",
+    "seoTitle": "chaiNNerレビュー：AI拡大のノード編集",
     "intro": "chaiNNerは、ノードをつないで画像処理のパイプラインを作る、無料のオープンソース・デスクトップエディターです。もとはAIアップスケーラーとして生まれ、PyTorch、NCNN、ONNX、TensorRT経由で自分のハードウェア上でモデルを動かします。Windows、macOS、Linuxに対応します。このレビューでは、セットアップ、GPU対応、プライバシー、制約を確認します。",
-    "metaDescription": "chaiNNerはWindows・macOS・Linux対応の無料ノードベース画像エディター（GPL-3.0）。PyTorch、NCNN、ONNX、TensorRTでAIアップスケールをローカル実行。セットアップを確認。",
-    "twitterDescription": "chaiNNerのレビュー：ローカルのAIアップスケール、顔の復元、背景除去を自分のGPUやCPUでつなぐ、無料のオープンソース・ノードエディター。出典確認済み、実機検証なし。",
+    "metaDescription": "chaiNNerレビュー：無料のGPL-3.0ノードエディター。AIアップスケーラーをつなぎ、フォルダーを自分のGPUやCPUで一括処理。導入と安全性も解説。",
+    "twitterDescription": "chaiNNerレビュー：AIアップスケールを自分のGPUやCPUで動かせる無料のオープンソース・ノードエディターです。",
     "audience": "コミュニティ製のAIモデルで画像を拡大したり一括処理したりする人で、スクリプトより視覚的なパイプラインを好み、必要なハードウェアやセットアップを知りたい人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1310,11 +1645,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNerは、アップスケーラーなどのAIモデルを自分のPC上で動かす、無料のオープンソース・ノードベース画像エディターです。** ノードをキャンバスに置いてつなぎ、実行ボタンを押します。モデルはPyTorch、NCNN、ONNX、TensorRTで動きます。コードはGPL-3.0で、Windows、macOS、Linuxで動作します。このレビューはWebサイト、リポジトリ、リリースノートに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**chaiNNerは、AIアップスケーラーなどの処理を1本の視覚的なパイプラインにつなぎ、フォルダーごと自分のGPUやCPUで実行できます。** 無料でGPL-3.0、Windows・macOS・Linuxに対応し、PyTorch、NCNN、ONNX、TensorRTを使えます。",
     "quickAnswerTop": {
       "ja": {
         "question": "chaiNNerはAIモデルをローカルで動かしますか？",
-        "answer": "プロジェクトによれば動かします。モデルはPyTorch、NCNN、ONNX、TensorRT経由で自分のCPUまたはGPU上で動作し、クラウドサービスの記載はありません。初回起動時に、専用のPython環境と選んだフレームワークのパッケージをダウンロードします。",
+        "answer": "プロジェクトによれば動かします。モデルはPyTorch、NCNN、ONNX、TensorRT経由で自分のCPUまたはGPU上で動作し、クラウドサービスの記載はありません。初回起動時に、専用のPython環境と選んだフレームワークのパッケージをダウンロードします。複数のモデルを1本のパイプラインにつなぎ、フォルダー全体に実行できます。",
         "bullets": [
           "GPL-3.0で無料。Windows、macOS、Linux用インストーラーあり。",
           "GPU経路：NVIDIAはCUDAまたはTensorRT、AMDはNCNN（Linuxではrocmも）、Apple SiliconはMPS。",
@@ -1343,6 +1678,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "設定とGPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "chaiNNerの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェアとOS",
+        "anchor": "hardware"
+      },
+      {
+        "label": "対応ローカルモデル",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制約",
@@ -1390,6 +1745,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "モデルはコミュニティが学習したもので、プロジェクトはOpenModelDBを案内しています。",
           "初回起動時に、独立したPython環境と、Dependency Managerで選んだフレームワークのパッケージをダウンロードします。",
           "確認した最新リリースは2026年10月27日公開の0.26.1で、ダウンロードページではAlphaと表示されています。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはchaiNNerを実機で検証しておらず、通信も調べていません。情報は公式サイト、リポジトリ、リリースノートによります。"
+          }
         ]
       },
       "getIt": {
@@ -1478,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "セットアップ、フレームワーク、GPU対応",
         "content": [
           "**AIノードを動かす前に、Dependency Managerでニューラルネットワークのフレームワークを選びます。** READMEはPyTorch、NCNN、ONNX、TensorRTを挙げており、そのほかのPython依存関係は自動でインストールされます。",
-          "GPU対応はフレームワークとメーカーによって異なります。PromptQuorumはどの組み合わせも試していません。"
+          "GPU対応はフレームワークとメーカーによって異なります。"
         ],
         "columns": [
           "ハードウェア",
@@ -1507,11 +1868,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "chaiNNerの導入手順",
+        "content": [
+          "**アプリを入れ、フレームワークを追加して、チェーンを作ります。**"
+        ],
+        "numberedItems": [
+          "[ダウンロードページ](https://chainner.app/download)か[GitHubのリリース](https://github.com/chaiNNer-org/chaiNNer/releases)からインストーラーを入手します。",
+          "chaiNNerを起動すると、初回に専用のPython環境を整えます。",
+          "右上のDependency ManagerでPyTorch、NCNN、ONNX、TensorRTのいずれかを入れます。",
+          "[OpenModelDB](https://openmodeldb.info/)などからモデルを入手します。",
+          "ノードを置いてつなぎ、緑の実行ボタンを押します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェアとOS",
+        "items": [
+          "Windows 8.1以前とmacOS 10.x以前は非対応です。",
+          "どのフレームワークもCPUで代替できます。快適に動くモデルはGPUとそのメモリ次第です。",
+          "NCNNでは設定で使うGPUを選びます。内蔵グラフィックスになっている場合があります。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応ローカルモデル",
+        "items": [
+          "PyTorchのモデルは、プロジェクトが保守するSpandrelで動きます。",
+          "NCNNとONNXは超解像モデル、ONNXは背景除去（u2net、isnet）にも対応します。",
+          "TensorRTはエンジン形式への変換が必要で、NVIDIAのGPU向けです。",
+          "コミュニティのモデルはOpenModelDBにあります。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**一括アップスケール：** 画像フォルダーを読み込み、順に拡大して保存します。",
+          "**復元とリサイズ：** アップスケーラーにサイズや色の処理をつなぎます。",
+          "**背景除去：** ONNXの背景除去ノードを使います。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**フレームワークなしでAIノードを実行：** 先にDependency Managerで入れます。",
+          "**NVIDIA以外のGPUでNCNNの出力が黒い：** READMEのとおり、タイルサイズを手動で設定します。",
+          "**Load ImagesとLoad Videoの併用：** この2つの一括ノードは同じチェーンに置けません。",
+          "**Linuxのクリップボードノード：** xclipかwl-copyを入れます。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**chaiNNerはクラウドサービスに触れていませんが、PromptQuorumはプライバシーポリシーを見つけられませんでした。** chainner.appのプライバシーと利用規約のページは「見つかりません」となり、ネットワーク通信の確認も行っていません。"
+          "**chaiNNerはクラウドサービスを挙げていません。READMEによると画像とモデルは手元で処理されます。** chainner.appのプライバシーと利用規約のページは2026年12月22日時点で見つかりませんでした。"
         ],
         "items": [
           "READMEによると、画像とモデルは自分のPC上で、インストールしたフレームワークによって処理されます。",
@@ -1561,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "インターネット接続は必要ですか？",
-            "a": "セットアップ時にPython環境とフレームワークのパッケージをダウンロードし、モデルは自分でダウンロードします。その後のオフライン利用はPromptQuorumでは試していません。"
+            "a": "セットアップ時にPython環境とフレームワークのパッケージをダウンロードし、モデルは自分でダウンロードします。"
           },
           {
             "q": "対応GPUは？",
@@ -1570,6 +1983,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "動画も処理できますか？",
             "a": "READMEには動画処理用のLoad Videoノードがあり、Load ImagesとLoad Videoは同じチェーンで併用できないとあります。"
+          },
+          {
+            "q": "chaiNNerは安全にインストールできますか？",
+            "a": "コードはGPL-3.0で公開され、インストーラーはchainner.appかプロジェクトのGitHubリリースから入手できます。プライバシーポリシーは見つかりませんでした。"
           }
         ]
       },
@@ -1578,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "chaiNNerは、コミュニティ製モデルで画像を自分のハードウェア上で拡大・一括処理したく、スクリプトより視覚的なパイプラインを好む人に向いています。",
-          "留保点：ダウンロードページがリリースをAlphaと表示していること、フレームワークとGPUの組み合わせ次第でセットアップが変わること、プライバシーポリシーがないこと、実機での検証を行っていないこと。"
+          "検討する点：ダウンロードページはAlpha版と表示し、導入は適切なフレームワークとGPUに左右され、プライバシーのページは見つかりませんでした。"
         ]
       },
       "sources": {
@@ -1602,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1610,11 +2027,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-zh.webp",
-    "title": "chaiNNer 评测：用于本地 AI 放大的免费节点式图像编辑器",
-    "seoTitle": "chaiNNer 评测：免费 GPL-3.0 图像编辑器，本地 AI",
+    "title": "chaiNNer评测：在自己的显卡上串联AI放大",
+    "seoTitle": "chaiNNer评测：本地AI放大节点编辑器",
     "intro": "chaiNNer 是一款免费的开源桌面编辑器，把节点连接起来即可搭建图像处理流程。它最初是 AI 放大工具，通过 PyTorch、NCNN、ONNX 或 TensorRT 在你自己的硬件上运行模型，支持 Windows、macOS 和 Linux。本评测涵盖安装、GPU 支持、隐私和限制。",
-    "metaDescription": "chaiNNer 是支持 Windows、macOS、Linux 的免费节点式图像编辑器（GPL-3.0），通过 PyTorch、NCNN、ONNX 或 TensorRT 在本地运行 AI 放大模型。已核查安装与限制。",
-    "twitterDescription": "chaiNNer 评测：免费开源的节点编辑器，在你自己的 GPU 或 CPU 上串联本地 AI 放大、人脸修复和抠除背景。已核查来源，未实机测试。",
+    "metaDescription": "chaiNNer评测：免费GPL-3.0节点编辑器，可串联AI放大模型，在自己的显卡或CPU上批量处理整个文件夹。含安装步骤与安全性说明。",
+    "twitterDescription": "chaiNNer评测：在自己的显卡或CPU上运行AI放大的免费开源节点编辑器。",
     "audience": "用社区 AI 模型放大或批量处理图片、想用可视化流程代替脚本、需要了解硬件和安装要求的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1629,11 +2046,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer 是一款免费开源的节点式图像编辑器，可在你自己的电脑上运行放大器等 AI 模型。** 把节点拖到画布上连起来，点击运行即可；模型通过 PyTorch、NCNN、ONNX 或 TensorRT 运行。代码采用 GPL-3.0，应用支持 Windows、macOS 和 Linux。本评测依据网站、代码仓库和发行说明，未做实机测试。",
+    "leadAnswerBlock": "**chaiNNer 可以把 AI 放大等图像步骤串成一条可视化流程，在你自己的显卡或 CPU 上处理整个文件夹。** 它免费、采用 GPL-3.0，支持 Windows、macOS 和 Linux，以及 PyTorch、NCNN、ONNX、TensorRT。",
     "quickAnswerTop": {
       "zh": {
         "question": "chaiNNer 在本地运行 AI 模型吗？",
-        "answer": "据项目介绍是的：模型通过 PyTorch、NCNN、ONNX 或 TensorRT 在你自己的 CPU 或 GPU 上运行，没有提到任何云服务。首次启动时，它会下载自带的 Python 环境和你选择的框架软件包。",
+        "answer": "据项目介绍是的：模型通过 PyTorch、NCNN、ONNX 或 TensorRT 在你自己的 CPU 或 GPU 上运行，没有提到任何云服务。首次启动时，它会下载自带的 Python 环境和你选择的框架软件包。可以把多个模型串成一条流程，处理整个文件夹。",
         "bullets": [
           "GPL-3.0，免费；提供 Windows、macOS、Linux 安装包。",
           "GPU 路径：NVIDIA 用 CUDA 或 TensorRT，AMD 用 NCNN（Linux 上还可用 ROCm），Apple Silicon 用 MPS。",
@@ -1662,6 +2079,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "安装与 GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "安装 chaiNNer",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件与系统要求",
+        "anchor": "hardware"
+      },
+      {
+        "label": "支持的本地模型",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1709,6 +2146,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "模型由社区训练，项目指向 OpenModelDB。",
           "首次启动会下载独立的 Python 环境，以及你在 Dependency Manager 中选择的框架软件包。",
           "已查看的最新版本为 2026 年 10 月 27 日发布的 0.26.1，下载页面将其标为 Alpha。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 chaiNNer 做实机测试，也未检查其网络流量。信息来自官网、代码仓库和版本说明。"
+          }
         ]
       },
       "getIt": {
@@ -1797,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装、框架与 GPU 支持",
         "content": [
           "**运行 AI 节点之前，需要先在 Dependency Manager 中选好神经网络框架。** README 提供 PyTorch、NCNN、ONNX 和 TensorRT；其他 Python 依赖会自动安装。",
-          "GPU 支持取决于框架和厂商。PromptQuorum 未测试任何组合。"
+          "GPU 支持取决于框架和厂商。"
         ],
         "columns": [
           "硬件",
@@ -1826,11 +2269,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "安装 chaiNNer",
+        "content": [
+          "**安装应用，添加框架，然后搭建节点链。**"
+        ],
+        "numberedItems": [
+          "从[下载页](https://chainner.app/download)或 [GitHub Releases](https://github.com/chaiNNer-org/chaiNNer/releases) 下载安装包。",
+          "打开 chaiNNer，首次启动会准备自带的 Python 环境。",
+          "在右上角的 Dependency Manager 安装 PyTorch、NCNN、ONNX 或 TensorRT。",
+          "下载模型，例如从 [OpenModelDB](https://openmodeldb.info/)。",
+          "把节点拖到画布上连接，点击绿色运行按钮。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件与系统要求",
+        "items": [
+          "不支持 Windows 8.1 及更早版本，以及 macOS 10.x 及更早版本。",
+          "各框架都有 CPU 回退；能否流畅运行取决于显卡及显存。",
+          "使用 NCNN 时请在设置中选对显卡，它可能默认用核显。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "支持的本地模型",
+        "items": [
+          "PyTorch 模型通过项目维护的 Spandrel 运行。",
+          "NCNN 和 ONNX 运行超分辨率模型；ONNX 还支持抠除背景（u2net、isnet）。",
+          "TensorRT 需要把模型转换为引擎文件，适用于 NVIDIA 显卡。",
+          "社区模型可在 OpenModelDB 查找。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**批量放大：** 读取一个文件夹，逐张放大并保存。",
+          "**修复与缩放：** 把放大模型与尺寸、色彩步骤串联。",
+          "**抠除背景：** 使用 ONNX 背景去除节点。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**没有框架就运行AI节点：** 先在 Dependency Manager 中安装。",
+          "**非NVIDIA显卡用NCNN输出全黑：** 按 README 手动设置分块大小。",
+          "**混用 Load Images 和 Load Video：** 两个批处理节点不能放在同一条链中。",
+          "**Linux 剪贴板节点：** 需安装 xclip 或 wl-copy。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**chaiNNer 没有提到任何云服务，但 PromptQuorum 未找到隐私政策。** chainner.app 的隐私和条款页面返回“未找到”，PromptQuorum 也未检查网络流量。"
+          "**chaiNNer 未提及任何云服务：据 README，图片和模型在本机处理。** 2026年12月22日时 chainner.app 的隐私与条款页面无法找到。"
         ],
         "items": [
           "据 README，图片和模型在你的电脑上通过你安装的框架处理。",
@@ -1880,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "chaiNNer 需要联网吗？",
-            "a": "安装时会下载 Python 环境和框架软件包，模型需自行下载。之后能否离线使用，PromptQuorum 未测试。"
+            "a": "安装时会下载 Python 环境和框架软件包，模型需自行下载。"
           },
           {
             "q": "支持哪些 GPU？",
@@ -1889,6 +2384,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "能处理视频吗？",
             "a": "README 提到用于处理视频的 Load Video 节点，并说明 Load Images 和 Load Video 不能用在同一条链里。"
+          },
+          {
+            "q": "安装 chaiNNer 安全吗？",
+            "a": "代码以 GPL-3.0 开源，安装包来自 chainner.app 或项目的 GitHub Releases。未找到隐私政策。"
           }
         ]
       },
@@ -1897,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "chaiNNer 适合想用社区模型在自己硬件上放大或批量处理图片，并且更喜欢可视化流程而非脚本的用户。",
-          "需要保留的地方：下载页面将版本标为 Alpha，安装是否顺利取决于框架与 GPU 的搭配，没有隐私政策，也未做实机测试。"
+          "需要权衡：下载页把版本标为 Alpha；安装取决于合适的框架和显卡组合；未找到隐私页面。"
         ]
       },
       "sources": {
@@ -1921,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1929,11 +2428,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-pt.webp",
-    "title": "Análise do chaiNNer: editor de imagens por nós gratuito para ampliação com IA local",
-    "seoTitle": "Análise do chaiNNer: editor grátis GPL-3.0, IA local",
+    "title": "chaiNNer: análise, encadeie upscalers de IA na sua GPU",
+    "seoTitle": "chaiNNer: análise, editor por nós para upscaling local",
     "intro": "O chaiNNer é um editor de desktop gratuito e de código aberto em que você conecta nós para montar fluxos de processamento de imagens. Nasceu como ampliador com IA e executa modelos com PyTorch, NCNN, ONNX ou TensorRT no seu próprio hardware. Funciona no Windows, macOS e Linux. Esta análise cobre instalação, suporte a GPU, privacidade e limites.",
-    "metaDescription": "O chaiNNer é um editor de imagens por nós grátis (GPL-3.0) para Windows, macOS e Linux que executa modelos de ampliação com IA localmente via PyTorch, NCNN, ONNX ou TensorRT. Instalação verificada.",
-    "twitterDescription": "Análise do chaiNNer: editor de nós gratuito e de código aberto que encadeia ampliação com IA, restauração de rostos e remoção de fundo na sua GPU ou CPU. Fontes verificadas, sem testes práticos.",
+    "metaDescription": "Análise do chaiNNer: editor por nós GPL-3.0 grátis que encadeia upscalers de IA e processa pastas na sua GPU ou CPU. Instalação e segurança.",
+    "twitterDescription": "Análise do chaiNNer: editor gratuito e aberto por nós para ampliar com IA na sua própria GPU ou CPU.",
     "audience": "Pessoas que ampliam ou processam imagens em lote com modelos de IA da comunidade, preferem um fluxo visual a scripts e precisam saber os requisitos de hardware e instalação.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1948,11 +2447,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O chaiNNer é um editor de imagens por nós, gratuito e de código aberto, que executa modelos de IA como ampliadores no seu próprio computador.** Você arrasta nós para uma tela, conecta e clica em executar; os modelos rodam via PyTorch, NCNN, ONNX ou TensorRT. O código é GPL-3.0 e o app roda no Windows, macOS e Linux. Esta análise se baseia no site, no repositório e nas notas de versão, não em testes práticos.",
+    "leadAnswerBlock": "**Com o chaiNNer você encadeia upscalers de IA e outras etapas num fluxo visual e aplica a uma pasta inteira, na sua própria GPU ou CPU.** É grátis, sob licença GPL-3.0, e roda em Windows, macOS e Linux com PyTorch, NCNN, ONNX ou TensorRT.",
     "quickAnswerTop": {
       "pt": {
         "question": "O chaiNNer executa seus modelos de IA localmente?",
-        "answer": "Sim, segundo o projeto: os modelos rodam na sua própria CPU ou GPU via PyTorch, NCNN, ONNX ou TensorRT, e nenhum serviço na nuvem é citado. Na primeira abertura, ele baixa seu próprio ambiente Python e os pacotes dos frameworks que você escolher.",
+        "answer": "Sim, segundo o projeto: os modelos rodam na sua própria CPU ou GPU via PyTorch, NCNN, ONNX ou TensorRT, e nenhum serviço na nuvem é citado. Na primeira abertura, ele baixa seu próprio ambiente Python e os pacotes dos frameworks que você escolher. Dá para encadear vários num só fluxo e aplicá-lo a uma pasta inteira.",
         "bullets": [
           "GPL-3.0, grátis; instaladores para Windows, macOS e Linux.",
           "Caminhos de GPU: NVIDIA com CUDA ou TensorRT, AMD com NCNN ou ROCm no Linux, Apple Silicon com MPS.",
@@ -1981,6 +2480,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Instalação e GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Configurar o chaiNNer",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware e sistema",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Modelos locais compatíveis",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2028,6 +2547,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Os modelos são treinados pela comunidade; o projeto indica o OpenModelDB.",
           "A primeira abertura baixa um Python isolado e os pacotes dos frameworks escolhidos no Dependency Manager.",
           "Última versão lida: 0.26.1, publicada em 27 de outubro de 2026; a página de download a marca como Alpha."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o chaiNNer na prática nem inspecionou o tráfego de rede. As informações vêm do site, do repositório e das notas de versão."
+          }
         ]
       },
       "getIt": {
@@ -2116,7 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Instalação, frameworks e suporte a GPU",
         "content": [
           "**Escolha um framework de redes neurais no Dependency Manager antes de executar um nó de IA.** O README oferece PyTorch, NCNN, ONNX e TensorRT; as demais dependências do Python são instaladas automaticamente.",
-          "O suporte a GPU depende do framework e do fabricante. A PromptQuorum não testou nenhuma combinação."
+          "O suporte a GPU depende do framework e do fabricante."
         ],
         "columns": [
           "Hardware",
@@ -2145,11 +2670,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o chaiNNer",
+        "content": [
+          "**Instale o aplicativo, adicione um framework e monte uma cadeia.**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador na [página de download](https://chainner.app/download) ou no [GitHub Releases](https://github.com/chaiNNer-org/chaiNNer/releases).",
+          "Abra o chaiNNer; no primeiro início ele prepara o próprio ambiente Python.",
+          "Instale PyTorch, NCNN, ONNX ou TensorRT no Dependency Manager (canto superior direito).",
+          "Baixe um modelo, por exemplo no [OpenModelDB](https://openmodeldb.info/).",
+          "Arraste nós, conecte-os e aperte o botão verde de executar."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware e sistema",
+        "items": [
+          "Windows 8.1 ou anterior e macOS 10.x ou anterior não são suportados.",
+          "Todo framework tem alternativa em CPU; a GPU e sua memória limitam os modelos confortáveis.",
+          "Com NCNN, escolha a GPU certa nas configurações; ele pode usar o vídeo integrado."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais compatíveis",
+        "items": [
+          "Modelos PyTorch usam o pacote Spandrel mantido pelo projeto.",
+          "NCNN e ONNX rodam modelos de super-resolução; ONNX também remove fundos (u2net, isnet).",
+          "O TensorRT exige modelos convertidos em engine e é para GPUs NVIDIA.",
+          "Há modelos da comunidade no OpenModelDB."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Upscaling em lote:** carregue uma pasta, amplie cada imagem e salve.",
+          "**Restaurar e redimensionar:** encadeie um upscaler com etapas de tamanho e cor.",
+          "**Remover fundos:** use os nós ONNX de remoção de fundo."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Rodar um nó de IA sem framework:** instale um antes no Dependency Manager.",
+          "**Saída preta com NCNN em GPU não NVIDIA:** defina o tamanho dos blocos manualmente, como sugere o README.",
+          "**Misturar Load Images e Load Video:** esses dois nós de lote não cabem na mesma cadeia.",
+          "**Nós de área de transferência no Linux:** instale xclip ou wl-copy."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**O chaiNNer não cita nenhum serviço na nuvem, mas a PromptQuorum não encontrou política de privacidade.** As páginas de privacidade e termos do chainner.app retornam «não encontrado», e a PromptQuorum não inspecionou o tráfego de rede."
+          "**O chaiNNer não cita nenhum serviço de nuvem: segundo o README, imagens e modelos são processados no seu computador.** As páginas de privacidade e termos do chainner.app não foram encontradas em 22 de dezembro de 2026."
         ],
         "items": [
           "Segundo o README, imagens e modelos são processados na sua máquina pelos frameworks que você instala.",
@@ -2199,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O chaiNNer precisa de internet?",
-            "a": "Ele baixa o ambiente Python e os pacotes dos frameworks na configuração, e você baixa os modelos. A PromptQuorum não testou o uso offline depois disso."
+            "a": "Ele baixa o ambiente Python e os pacotes dos frameworks na configuração, e você baixa os modelos."
           },
           {
             "q": "Quais GPUs ele suporta?",
@@ -2208,6 +2785,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Ele processa vídeo?",
             "a": "O README menciona um nó Load Video para vídeo e diz que Load Images e Load Video não podem ser combinados na mesma cadeia."
+          },
+          {
+            "q": "É seguro instalar o chaiNNer?",
+            "a": "O código é aberto sob GPL-3.0 e os instaladores vêm do chainner.app ou dos GitHub Releases do projeto. Não se achou política de privacidade."
           }
         ]
       },
@@ -2216,7 +2797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O chaiNNer serve a quem amplia ou processa imagens em lote com modelos da comunidade no próprio hardware e prefere um fluxo visual a scripts.",
-          "As ressalvas: a página de download marca a versão como Alpha, a instalação depende da combinação certa de framework e GPU, não há política de privacidade e não foi testado na prática."
+          "Pontos a pesar: a página de download marca a versão como Alpha, a configuração depende do framework e da GPU certos e não se achou página de privacidade."
         ]
       },
       "sources": {
@@ -2240,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2248,11 +2829,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-ar.webp",
-    "title": "مراجعة chaiNNer: محرّر صور مجاني قائم على العُقد لتكبير الصور بالذكاء الاصطناعي محليًا",
-    "seoTitle": "مراجعة chaiNNer: محرر صور مجاني GPL-3.0 وذكاء محلي",
+    "title": "مراجعة chaiNNer: سلسل محسّنات الدقة على بطاقتك",
+    "seoTitle": "مراجعة chaiNNer: محرر عُقد لتكبير الصور محليًا",
     "intro": "chaiNNer محرّر مكتبي مجاني ومفتوح المصدر تربط فيه العُقد لبناء مسارات معالجة الصور. بدأ أداةَ تكبير بالذكاء الاصطناعي ويشغّل النماذج عبر PyTorch أو NCNN أو ONNX أو TensorRT على عتادك أنت. يعمل على Windows وmacOS وLinux. تغطي المراجعة الإعداد ودعم وحدات GPU والخصوصية والحدود.",
-    "metaDescription": "chaiNNer محرّر صور مجاني قائم على العُقد (GPL-3.0) لأنظمة Windows وmacOS وLinux يشغّل نماذج التكبير بالذكاء الاصطناعي محليًا عبر PyTorch أو NCNN أو ONNX أو TensorRT. راجعنا الإعداد.",
-    "twitterDescription": "مراجعة chaiNNer: محرّر عُقد مجاني ومفتوح المصدر يربط التكبير المحلي بالذكاء الاصطناعي وترميم الوجوه وإزالة الخلفية على GPU أو CPU لديك. المصادر مراجعة ولم يُجرَّب عمليًا.",
+    "metaDescription": "مراجعة chaiNNer: محرر عُقد مجاني (GPL-3.0) يربط محسّنات الدقة ويعالج مجلدات كاملة على GPU أو CPU لديك. خطوات الإعداد ومعلومات السلامة.",
+    "twitterDescription": "مراجعة chaiNNer: محرر عُقد مجاني مفتوح المصدر لتكبير الصور بالذكاء الاصطناعي على GPU أو CPU لديك.",
     "audience": "من يكبّرون الصور أو يعالجونها بالدفعات بنماذج ذكاء اصطناعي من المجتمع، ويفضّلون مسارًا مرئيًا على السكربتات، ويحتاجون إلى معرفة متطلبات العتاد والإعداد.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2267,11 +2848,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer محرّر صور مجاني ومفتوح المصدر قائم على العُقد يشغّل نماذج ذكاء اصطناعي مثل المكبّرات على حاسوبك أنت.** تسحب العُقد إلى لوحة وتربطها ثم تضغط تشغيل؛ وتعمل النماذج عبر PyTorch أو NCNN أو ONNX أو TensorRT. الشيفرة برخصة GPL-3.0 ويعمل التطبيق على Windows وmacOS وLinux. تستند المراجعة إلى الموقع والمستودع وملاحظات الإصدار، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يتيح لك chaiNNer ربط محسّنات الدقة وخطوات الصور الأخرى في مسار مرئي وتطبيقه على مجلد كامل، على GPU أو CPU لديك.** وهو مجاني برخصة GPL-3.0 ويعمل على Windows وmacOS وLinux مع PyTorch وNCNN وONNX وTensorRT.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل chaiNNer نماذج الذكاء الاصطناعي محليًا؟",
-        "answer": "نعم بحسب المشروع: تعمل النماذج على وحدة CPU أو GPU الخاصة بك عبر PyTorch أو NCNN أو ONNX أو TensorRT، ولا تُذكر أي خدمة سحابية. وعند أول تشغيل ينزّل بيئة Python خاصة به وحزم الأطر التي تختارها.",
+        "answer": "نعم بحسب المشروع: تعمل النماذج على وحدة CPU أو GPU الخاصة بك عبر PyTorch أو NCNN أو ONNX أو TensorRT، ولا تُذكر أي خدمة سحابية. وعند أول تشغيل ينزّل بيئة Python خاصة به وحزم الأطر التي تختارها. ويمكنك ربط عدة نماذج في مسار واحد وتطبيقه على مجلد كامل.",
         "bullets": [
           "GPL-3.0 ومجاني؛ مثبّتات لـ Windows وmacOS وLinux.",
           "مسارات GPU: NVIDIA عبر CUDA أو TensorRT، وAMD عبر NCNN (وROCm على Linux)، وApple Silicon عبر MPS.",
@@ -2300,6 +2881,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الإعداد وGPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "إعداد chaiNNer",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد والنظام",
+        "anchor": "hardware"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والحدود",
@@ -2347,6 +2948,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "النماذج من تدريب المجتمع، ويشير المشروع إلى OpenModelDB.",
           "يحمّل أول تشغيل بيئة Python معزولة وحزم الأطر التي تختارها في Dependency Manager.",
           "آخر إصدار قُرئ هو 0.26.1 المنشور في 27 أكتوبر 2026، وتصفه صفحة التنزيل بأنه Alpha."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum برنامج chaiNNer عمليًا ولم تفحص حركة الشبكة. المعلومات من الموقع والمستودع وملاحظات الإصدارات."
+          }
         ]
       },
       "getIt": {
@@ -2435,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الإعداد والأطر ودعم وحدات GPU",
         "content": [
           "**اختر إطارًا للشبكات العصبية في Dependency Manager قبل تشغيل أي عقدة ذكاء اصطناعي.** يقدّم README الأطر PyTorch وNCNN وONNX وTensorRT؛ وتُثبَّت بقية تبعيات Python تلقائيًا.",
-          "يتوقف دعم GPU على الإطار والمصنّع. لم تجرّب PromptQuorum أي تركيبة."
+          "يتوقف دعم GPU على الإطار والمصنّع."
         ],
         "columns": [
           "العتاد",
@@ -2464,11 +3071,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد chaiNNer",
+        "content": [
+          "**ثبّت التطبيق وأضف إطار عمل ثم ابنِ السلسلة.**"
+        ],
+        "numberedItems": [
+          "نزّل المثبّت من [صفحة التنزيل](https://chainner.app/download) أو من [إصدارات GitHub](https://github.com/chaiNNer-org/chaiNNer/releases).",
+          "افتح chaiNNer؛ عند أول تشغيل يجهّز بيئة Python خاصة به.",
+          "ثبّت PyTorch أو NCNN أو ONNX أو TensorRT من Dependency Manager (أعلى اليمين).",
+          "نزّل نموذجًا، مثلًا من [OpenModelDB](https://openmodeldb.info/).",
+          "اسحب العُقد وصِلها واضغط زر التشغيل الأخضر."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد والنظام",
+        "items": [
+          "لا يُدعم Windows 8.1 وما قبله ولا macOS 10.x وما قبله.",
+          "لكل إطار بديل على CPU؛ وتحدد البطاقة وذاكرتها النماذج المريحة.",
+          "مع NCNN اختر المعالج الرسومي الصحيح في الإعدادات فقد يختار المدمج."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "items": [
+          "تعمل نماذج PyTorch عبر حزمة Spandrel التي يصونها المشروع.",
+          "يشغّل NCNN وONNX نماذج رفع الدقة، ويدعم ONNX إزالة الخلفية (u2net وisnet).",
+          "يحتاج TensorRT إلى تحويل النماذج إلى ملفات محرك وهو لبطاقات NVIDIA.",
+          "تتوفر نماذج المجتمع في OpenModelDB."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**تكبير دفعي:** حمّل مجلدًا وكبّر كل صورة واحفظها.",
+          "**ترميم وتغيير الحجم:** اربط محسّن الدقة بخطوات الحجم واللون.",
+          "**إزالة الخلفية:** استخدم عقد ONNX لإزالة الخلفية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تشغيل عقدة ذكاء دون إطار عمل:** ثبّت واحدًا أولًا من Dependency Manager.",
+          "**مخرجات سوداء مع NCNN على بطاقات غير NVIDIA:** اضبط حجم البلاطة يدويًا كما يقترح README.",
+          "**خلط Load Images وLoad Video:** لا تجتمع عقدتا الدفعات في سلسلة واحدة.",
+          "**عقد الحافظة على Linux:** ثبّت xclip أو wl-copy."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**لا يذكر chaiNNer أي خدمة سحابية، لكن PromptQuorum لم تجد سياسة خصوصية.** صفحتا الخصوصية والشروط في chainner.app تعيدان «غير موجود»، ولم تفحص PromptQuorum حركة الشبكة."
+          "**لا يذكر chaiNNer أي خدمة سحابية: وفق README تُعالَج الصور والنماذج على جهازك.** ولم يُعثر على صفحتي الخصوصية والشروط في chainner.app في 22 ديسمبر 2026."
         ],
         "items": [
           "بحسب README تُعالَج الصور والنماذج على جهازك عبر الأطر التي تثبّتها.",
@@ -2518,7 +3177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يحتاج chaiNNer إلى اتصال بالإنترنت؟",
-            "a": "ينزّل بيئة Python وحزم الأطر عند الإعداد، وتنزّل النماذج بنفسك. ولم تجرّب PromptQuorum الاستخدام دون اتصال بعد ذلك."
+            "a": "ينزّل بيئة Python وحزم الأطر عند الإعداد، وتنزّل النماذج بنفسك."
           },
           {
             "q": "ما وحدات GPU المدعومة؟",
@@ -2527,6 +3186,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "هل يعالج الفيديو؟",
             "a": "يذكر README عقدة Load Video لمعالجة الفيديو، ويقول إنه لا يمكن الجمع بين Load Images وLoad Video في سلسلة واحدة."
+          },
+          {
+            "q": "هل تثبيت chaiNNer آمن؟",
+            "a": "الشيفرة مفتوحة بترخيص GPL-3.0 والمثبتات من chainner.app أو إصدارات GitHub للمشروع. لم يُعثر على سياسة خصوصية."
           }
         ]
       },
@@ -2535,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب chaiNNer من يكبّرون الصور أو يعالجونها بالدفعات بنماذج المجتمع على عتادهم الخاص ويفضّلون مسارًا مرئيًا على السكربتات.",
-          "التحفظات: صفحة التنزيل تصف الإصدار بأنه Alpha، ويتوقف الإعداد على اختيار تركيبة مناسبة من الإطار وGPU، ولا توجد سياسة خصوصية، ولم يُجرَّب عمليًا."
+          "ما يجب موازنته: تصف صفحة التنزيل الإصدار بأنه Alpha، ويعتمد الإعداد على إطار العمل والمعالج الرسومي المناسبين، ولم توجد صفحة خصوصية."
         ]
       },
       "sources": {
@@ -2559,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2567,11 +3230,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/chainner-review-hero-ko.webp",
-    "title": "chaiNNer 리뷰: 로컬 AI 업스케일을 위한 무료 노드 기반 이미지 편집기",
-    "seoTitle": "chaiNNer 리뷰: 무료 GPL-3.0 이미지 편집기",
+    "title": "chaiNNer 리뷰: 내 GPU에서 AI 업스케일러 연결",
+    "seoTitle": "chaiNNer 리뷰: 로컬 AI 업스케일 노드 편집기",
     "intro": "chaiNNer는 노드를 이어 이미지 처리 파이프라인을 만드는 무료 오픈소스 데스크톱 편집기입니다. AI 업스케일러로 시작했으며 PyTorch, NCNN, ONNX, TensorRT로 내 하드웨어에서 모델을 실행합니다. Windows, macOS, Linux를 지원합니다. 이 리뷰는 설치, GPU 지원, 개인정보, 한계를 다룹니다.",
-    "metaDescription": "chaiNNer는 Windows·macOS·Linux용 무료 노드 기반 이미지 편집기(GPL-3.0)로, PyTorch·NCNN·ONNX·TensorRT로 AI 업스케일 모델을 로컬에서 실행합니다. 설치와 한계를 확인했습니다.",
-    "twitterDescription": "chaiNNer 리뷰: 로컬 AI 업스케일, 얼굴 복원, 배경 제거를 내 GPU나 CPU에서 이어 붙이는 무료 오픈소스 노드 편집기. 출처 확인, 직접 테스트하지 않았습니다.",
+    "metaDescription": "chaiNNer 리뷰: 무료 GPL-3.0 노드 편집기로 AI 업스케일러를 연결해 폴더 전체를 내 GPU나 CPU에서 처리합니다. 설치와 안전성 안내.",
+    "twitterDescription": "chaiNNer 리뷰: 내 GPU나 CPU에서 AI 업스케일을 실행하는 무료 오픈소스 노드 편집기.",
     "audience": "커뮤니티 AI 모델로 이미지를 확대하거나 일괄 처리하려는 사람, 스크립트보다 시각적 파이프라인을 선호하며 필요한 하드웨어와 설치 요건을 알고 싶은 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2586,11 +3249,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**chaiNNer는 업스케일러 같은 AI 모델을 내 컴퓨터에서 실행하는 무료 오픈소스 노드 기반 이미지 편집기입니다.** 노드를 캔버스에 놓고 이은 뒤 실행을 누르며, 모델은 PyTorch, NCNN, ONNX, TensorRT로 동작합니다. 코드는 GPL-3.0이고 Windows, macOS, Linux에서 실행됩니다. 이 리뷰는 웹사이트, 저장소, 릴리스 노트를 근거로 했으며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**chaiNNer는 AI 업스케일러 등 이미지 작업을 하나의 시각적 파이프라인으로 연결해 폴더 전체에 내 GPU나 CPU로 적용합니다.** 무료이며 GPL-3.0이고 Windows, macOS, Linux에서 PyTorch, NCNN, ONNX, TensorRT를 지원합니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "chaiNNer는 AI 모델을 로컬에서 실행합니까?",
-        "answer": "프로젝트에 따르면 그렇습니다. 모델은 PyTorch, NCNN, ONNX, TensorRT를 통해 내 CPU나 GPU에서 실행되며, 클라우드 서비스는 언급되지 않습니다. 처음 시작할 때 자체 Python 환경과 선택한 프레임워크 패키지를 내려받습니다.",
+        "answer": "프로젝트에 따르면 그렇습니다. 모델은 PyTorch, NCNN, ONNX, TensorRT를 통해 내 CPU나 GPU에서 실행되며, 클라우드 서비스는 언급되지 않습니다. 처음 시작할 때 자체 Python 환경과 선택한 프레임워크 패키지를 내려받습니다. 여러 모델을 하나의 파이프라인으로 연결해 폴더 전체에 적용할 수 있습니다.",
         "bullets": [
           "GPL-3.0이며 무료입니다. Windows, macOS, Linux 설치 파일이 있습니다.",
           "GPU 경로: NVIDIA는 CUDA 또는 TensorRT, AMD는 NCNN(Linux에서는 ROCm도), Apple Silicon은 MPS.",
@@ -2619,6 +3282,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "설치와 GPU",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "chaiNNer 설치하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 및 시스템 요구 사항",
+        "anchor": "hardware"
+      },
+      {
+        "label": "지원하는 로컬 모델",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2666,6 +3349,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "모델은 커뮤니티가 학습한 것이며 프로젝트는 OpenModelDB를 안내합니다.",
           "처음 시작할 때 독립된 Python 환경과 Dependency Manager에서 고른 프레임워크 패키지를 내려받습니다.",
           "확인한 최신 릴리스는 2026년 10월 27일 공개된 0.26.1이며, 다운로드 페이지에는 Alpha로 표시됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 chaiNNer를 직접 테스트하거나 네트워크 트래픽을 점검하지 않았습니다. 내용은 웹사이트, 저장소, 릴리스 노트를 바탕으로 합니다."
+          }
         ]
       },
       "getIt": {
@@ -2754,7 +3443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "설치, 프레임워크, GPU 지원",
         "content": [
           "**AI 노드를 실행하기 전에 Dependency Manager에서 신경망 프레임워크를 고릅니다.** README는 PyTorch, NCNN, ONNX, TensorRT를 제시하며, 나머지 Python 의존성은 자동으로 설치됩니다.",
-          "GPU 지원은 프레임워크와 제조사에 따라 다릅니다. PromptQuorum은 어떤 조합도 테스트하지 않았습니다."
+          "GPU 지원은 프레임워크와 제조사에 따라 다릅니다."
         ],
         "columns": [
           "하드웨어",
@@ -2783,11 +3472,63 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "chaiNNer 설치하기",
+        "content": [
+          "**앱을 설치하고 프레임워크를 추가한 뒤 체인을 만듭니다.**"
+        ],
+        "numberedItems": [
+          "[다운로드 페이지](https://chainner.app/download)나 [GitHub Releases](https://github.com/chaiNNer-org/chaiNNer/releases)에서 설치 파일을 받습니다.",
+          "chaiNNer를 열면 첫 실행 때 전용 Python 환경을 준비합니다.",
+          "오른쪽 위 Dependency Manager에서 PyTorch, NCNN, ONNX, TensorRT를 설치합니다.",
+          "[OpenModelDB](https://openmodeldb.info/) 등에서 모델을 받습니다.",
+          "노드를 끌어 연결하고 녹색 실행 버튼을 누릅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 및 시스템 요구 사항",
+        "items": [
+          "Windows 8.1 이하와 macOS 10.x 이하는 지원하지 않습니다.",
+          "모든 프레임워크에 CPU 대체 경로가 있으며, GPU와 메모리가 원활히 돌릴 모델을 좌우합니다.",
+          "NCNN은 설정에서 GPU를 확인하세요. 내장 그래픽이 선택될 수 있습니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "지원하는 로컬 모델",
+        "items": [
+          "PyTorch 모델은 프로젝트가 관리하는 Spandrel로 실행됩니다.",
+          "NCNN과 ONNX는 초해상도 모델을, ONNX는 배경 제거(u2net, isnet)도 실행합니다.",
+          "TensorRT는 엔진 파일로 변환해야 하며 NVIDIA GPU용입니다.",
+          "커뮤니티 모델은 OpenModelDB에서 찾을 수 있습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "items": [
+          "**일괄 업스케일:** 폴더를 불러와 이미지마다 확대해 저장합니다.",
+          "**복원과 크기 조정:** 업스케일러에 크기·색상 단계를 연결합니다.",
+          "**배경 제거:** ONNX 배경 제거 노드를 사용합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**프레임워크 없이 AI 노드 실행:** 먼저 Dependency Manager에서 설치하세요.",
+          "**NVIDIA가 아닌 GPU에서 NCNN 출력이 검게 나옴:** README처럼 타일 크기를 직접 설정하세요.",
+          "**Load Images와 Load Video 혼용:** 두 일괄 노드는 한 체인에 둘 수 없습니다.",
+          "**Linux 클립보드 노드:** xclip이나 wl-copy를 설치하세요."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**chaiNNer는 클라우드 서비스를 언급하지 않지만, PromptQuorum은 개인정보 처리방침을 찾지 못했습니다.** chainner.app의 개인정보 및 약관 페이지는 “찾을 수 없음”으로 응답하며, PromptQuorum은 네트워크 트래픽을 확인하지 않았습니다."
+          "**chaiNNer는 클라우드 서비스를 명시하지 않으며, README에 따르면 이미지와 모델은 내 컴퓨터에서 처리됩니다.** 2026년 12월 22일 기준 chainner.app의 개인정보·약관 페이지는 찾을 수 없었습니다."
         ],
         "items": [
           "README에 따르면 이미지와 모델은 설치한 프레임워크로 내 컴퓨터에서 처리됩니다.",
@@ -2837,7 +3578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "인터넷 연결이 필요합니까?",
-            "a": "설정할 때 Python 환경과 프레임워크 패키지를 내려받고, 모델은 직접 내려받습니다. 그 뒤 오프라인 사용은 PromptQuorum이 테스트하지 않았습니다."
+            "a": "설정할 때 Python 환경과 프레임워크 패키지를 내려받고, 모델은 직접 내려받습니다."
           },
           {
             "q": "어떤 GPU를 지원합니까?",
@@ -2846,6 +3587,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "동영상도 처리할 수 있습니까?",
             "a": "README에는 동영상 처리용 Load Video 노드가 있으며, Load Images와 Load Video는 한 체인에서 함께 쓸 수 없다고 나와 있습니다."
+          },
+          {
+            "q": "chaiNNer는 안전하게 설치할 수 있나요?",
+            "a": "코드는 GPL-3.0 오픈소스이며 설치 파일은 chainner.app이나 프로젝트의 GitHub Releases에서 받습니다. 개인정보 처리방침은 찾지 못했습니다."
           }
         ]
       },
@@ -2854,7 +3599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "chaiNNer는 커뮤니티 모델로 이미지를 자기 하드웨어에서 확대하거나 일괄 처리하고, 스크립트보다 시각적 파이프라인을 선호하는 사람에게 맞습니다.",
-          "유의할 점: 다운로드 페이지가 릴리스를 Alpha로 표시하고, 설치는 프레임워크와 GPU 조합에 좌우되며, 개인정보 처리방침이 없고, 직접 테스트하지 않았습니다."
+          "따져볼 점: 다운로드 페이지는 Alpha로 표시하고, 설치는 알맞은 프레임워크와 GPU에 달려 있으며, 개인정보 페이지를 찾지 못했습니다."
         ]
       },
       "sources": {
@@ -2877,5 +3622,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

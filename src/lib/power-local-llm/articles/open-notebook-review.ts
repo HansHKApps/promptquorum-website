@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-en.webp",
-    "title": "Open Notebook Review: Self-Hosted Research Notebook",
-    "seoTitle": "Open Notebook Review: Self-Hosted NotebookLM Option",
+    "title": "Open Notebook Review: NotebookLM Alternative, 4 Voices",
+    "seoTitle": "Open Notebook Review: Open Source NotebookLM Podcasts",
     "intro": "Open Notebook is an open-source research notebook that answers questions about your sources with citations and can turn notes into podcasts. You host it yourself with Docker and choose local or cloud models. This review covers setup, the local model route, what leaves your machine and what to compare.",
-    "metaDescription": "Open Notebook is an MIT-licensed, self-hosted research notebook with cited answers and podcasts. Local setup with Ollama, data flow and alternatives.",
-    "twitterDescription": "Open Notebook review: self-hosted research notebook with a local model option. Sources checked, not hands-on tested.",
+    "metaDescription": "Open Notebook review: a free MIT-licensed NotebookLM-style app with cited answers and podcasts for up to four speakers. Local setup with Ollama.",
+    "twitterDescription": "Open Notebook review: self-hosted, cited answers and podcasts with up to four speakers, with local or cloud models.",
     "audience": "Researchers and self-hosters who want a NotebookLM-style notebook on their own server and can use Docker and a terminal.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -38,11 +38,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook is a self-hosted research notebook that answers from your sources with citations and generates podcasts, using local or cloud models.** The model is your choice, so documents stay local only if you pick a local engine. This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**Open Notebook turns your own sources into podcasts with one to four speakers and answers with citations, on a server you host yourself, according to the project.** You choose the model: Ollama, LM Studio or a cloud provider. Documents stay local only with a local engine.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Open Notebook run fully locally?",
-        "answer": "It can. Connect Ollama, LM Studio or another OpenAI-compatible server instead of a cloud provider; the documentation describes a setup with no cloud API keys.",
+        "answer": "It can. Connect Ollama, LM Studio or another OpenAI-compatible server instead of a cloud provider; the documentation describes a setup with no cloud API keys. For podcasts, the project lists one to four speakers with custom profiles; locally that needs a speech server next to Ollama.",
         "bullets": [
           "MIT licence, free to self-host; cloud providers bill you directly.",
           "Runs through Docker Compose on macOS, Windows and Linux.",
@@ -71,6 +71,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Local Model Setup",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Set Up Open Notebook",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacy and Limits",
@@ -118,6 +134,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Podcasts can use one to four speakers; there is also a REST API and MCP documentation.",
           "Version 1.16.0 was released on 29 November 2026.",
           "The interface is available in about 16 languages."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum has not hands-on tested Open Notebook. The facts here come from the repository, its documentation and the website, read on 1 January 2027."
+          }
         ]
       },
       "getIt": {
@@ -168,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "Open Notebook": "18 December 2026"
+            "Open Notebook": "29 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -234,11 +256,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up Open Notebook",
+        "content": [
+          "**The local route runs Open Notebook and Ollama together in Docker.**"
+        ],
+        "numberedItems": [
+          "Install Docker Desktop (macOS, Windows) or Docker Engine with Compose (Linux).",
+          "Download docker-compose.yml from the [repository](https://github.com/lfnovo/open-notebook) and set OPEN_NOTEBOOK_ENCRYPTION_KEY to a long random secret in a .env file.",
+          "Add an Ollama service in docker-compose.override.yml, then run docker compose up -d ([local quick start](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "Pull a chat model and an embedding model, for example qwen3 and nomic-embed-text.",
+          "Open http://localhost:8502, add Ollama with the base URL http://ollama:11434 and click Auto-assign Defaults."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "items": [
+          "At least 8 GB of RAM and a few GB of disk for the models, per the local quick start.",
+          "Local models run on the CPU unless you set up GPU access, so small models are slower than cloud ones.",
+          "On a smaller machine the documentation suggests llama3.2 (about 2 GB) or gemma3:1b."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Research chat:** add PDFs, web pages or videos to a notebook and ask questions with cited answers.",
+          "**Audio briefing:** turn notes into a podcast with one to four speaker profiles.",
+          "**Scripting:** work with notebooks through the REST API or the MCP integration."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Using localhost as the Ollama address:** inside the container it must be http://ollama:11434.",
+          "**Downloading no models:** nothing is pulled automatically; you need a chat and an embedding model.",
+          "**Leaving ports open on a shared network:** bind them to 127.0.0.1 or set OPEN_NOTEBOOK_PASSWORD.",
+          "**Expecting local podcast voices from Ollama:** it offers no speech models."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Self-hosting keeps data on your server; where the model runs decides what leaves it.** PromptQuorum did not inspect the traffic."
+          ""
         ],
         "items": [
           "With local models, the README says nothing leaves your machine; cloud providers receive the text sent to them.",
@@ -337,9 +401,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "originalSource": "https://github.com/lfnovo/open-notebook",
+    "nugget": {
+      "angle": "podcasts with one to four speakers from your own sources",
+      "fact": "The README lists 1-4 speaker podcasts with custom profiles and cited answers on a self-hosted server with a choice of models.",
+      "sourceUrl": "https://github.com/lfnovo/open-notebook",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -347,11 +418,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-de.webp",
-    "title": "Open Notebook Test: Selbst gehostetes Recherche-Notizbuch",
-    "seoTitle": "Open Notebook Test: NotebookLM selbst hosten mit Ollama",
+    "title": "Open Notebook Rezension: NotebookLM-Alternative, Podcasts",
+    "seoTitle": "Open Notebook Rezension: NotebookLM selbst hosten",
     "intro": "Open Notebook ist ein Open-Source-Recherche-Notizbuch, das Fragen zu Ihren Quellen mit Quellenangaben beantwortet und Notizen in Podcasts verwandeln kann. Sie hosten es selbst mit Docker und wählen lokale oder Cloud-Modelle. Dieser Test zeigt Einrichtung, lokale Modelle, Datenverkehr und Alternativen.",
-    "metaDescription": "Open Notebook ist ein selbst gehostetes MIT-Recherche-Notizbuch mit Quellenangaben und Podcasts. Lokales Setup mit Ollama, Datenfluss, Alternativen.",
-    "twitterDescription": "Open Notebook im Test: selbst gehostetes Recherche-Notizbuch mit lokaler Modelloption. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "Open Notebook Rezension: freie MIT-App im NotebookLM-Stil mit Antworten samt Quellen und Podcasts für bis zu vier Sprecher. Setup mit Ollama.",
+    "twitterDescription": "Open Notebook Rezension: selbst gehostet, Antworten mit Quellen und Podcasts mit bis zu vier Sprechern, lokal oder in der Cloud.",
     "audience": "Rechercheure und Selbsthoster, die ein NotebookLM-ähnliches Notizbuch auf dem eigenen Server wollen und Docker sowie ein Terminal nutzen können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -369,11 +440,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook ist ein selbst gehostetes Recherche-Notizbuch, das aus Ihren Quellen mit Quellenangaben antwortet und Podcasts erzeugt, mit lokalen oder Cloud-Modellen.** Das Modell wählen Sie selbst, Dokumente bleiben also nur bei einer lokalen Engine lokal. Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**Open Notebook macht aus Ihren Quellen laut Projekt Podcasts mit ein bis vier Sprechern und antwortet mit Quellenangaben, auf einem Server, den Sie selbst betreiben.** Das Modell wählen Sie: Ollama, LM Studio oder ein Cloud-Anbieter. Dokumente bleiben nur mit lokaler Engine lokal.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Open Notebook vollständig lokal?",
-        "answer": "Das ist möglich. Verbinden Sie Ollama, LM Studio oder einen anderen OpenAI-kompatiblen Server statt eines Cloud-Anbieters; die Dokumentation beschreibt ein Setup ohne Cloud-API-Schlüssel.",
+        "answer": "Das ist möglich. Verbinden Sie Ollama, LM Studio oder einen anderen OpenAI-kompatiblen Server statt eines Cloud-Anbieters; die Dokumentation beschreibt ein Setup ohne Cloud-API-Schlüssel. Für Podcasts nennt das Projekt ein bis vier Sprecher mit eigenen Profilen; lokal braucht es dafür einen Sprachserver neben Ollama.",
         "bullets": [
           "MIT-Lizenz, Selbsthosting kostenlos; Cloud-Anbieter rechnen direkt mit Ihnen ab.",
           "Läuft über Docker Compose auf macOS, Windows und Linux.",
@@ -402,6 +473,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Lokales Modell einrichten",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Open Notebook einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware-Anforderungen",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenschutz und Grenzen",
@@ -449,6 +536,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Podcasts können ein bis vier Sprecher haben; dazu gibt es eine REST-API und MCP-Dokumentation.",
           "Version 1.16.0 erschien am 29. November 2026.",
           "Die Oberfläche gibt es in rund 16 Sprachen."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum hat Open Notebook nicht selbst getestet. Die Angaben stammen aus Repository, Dokumentation und Website, gelesen am 1. Januar 2027."
+          }
         ]
       },
       "getIt": {
@@ -499,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Update",
-            "Open Notebook": "18. Dezember 2026"
+            "Open Notebook": "29. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -565,11 +658,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Open Notebook einrichten",
+        "content": [
+          "**Die lokale Variante betreibt Open Notebook und Ollama gemeinsam in Docker.**"
+        ],
+        "numberedItems": [
+          "Docker Desktop (macOS, Windows) oder Docker Engine mit Compose (Linux) installieren.",
+          "docker-compose.yml aus dem [Repository](https://github.com/lfnovo/open-notebook) laden und in einer .env-Datei OPEN_NOTEBOOK_ENCRYPTION_KEY auf ein langes Zufallsgeheimnis setzen.",
+          "In docker-compose.override.yml einen Ollama-Dienst ergänzen und docker compose up -d ausführen ([Schnellstart lokal](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "Ein Chat-Modell und ein Embedding-Modell laden, etwa qwen3 und nomic-embed-text.",
+          "http://localhost:8502 öffnen, Ollama mit der Basis-URL http://ollama:11434 hinzufügen und Auto-assign Defaults wählen."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware-Anforderungen",
+        "items": [
+          "Laut lokalem Schnellstart mindestens 8 GB RAM und einige GB Speicherplatz für die Modelle.",
+          "Lokale Modelle laufen auf der CPU, solange kein GPU-Zugriff eingerichtet ist; kleine Modelle sind langsamer als Cloud-Modelle.",
+          "Für schwächere Rechner nennt die Dokumentation llama3.2 (etwa 2 GB) oder gemma3:1b."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Recherche-Chat:** PDFs, Webseiten oder Videos in ein Notizbuch legen und Fragen mit Quellenangaben stellen.",
+          "**Audio-Briefing:** Notizen in einen Podcast mit ein bis vier Sprecherprofilen umwandeln.",
+          "**Automatisieren:** über REST-API oder MCP-Anbindung mit Notizbüchern arbeiten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**localhost als Ollama-Adresse:** im Container muss es http://ollama:11434 sein.",
+          "**Keine Modelle laden:** nichts wird automatisch geholt; nötig sind Chat- und Embedding-Modell.",
+          "**Offene Ports im gemeinsamen Netz:** an 127.0.0.1 binden oder OPEN_NOTEBOOK_PASSWORD setzen.",
+          "**Lokale Podcast-Stimmen von Ollama erwarten:** Ollama hat keine Sprachmodelle."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Selbsthosting hält Daten auf Ihrem Server; wo das Modell läuft, entscheidet, was ihn verlässt.** PromptQuorum hat den Datenverkehr nicht geprüft."
+          ""
         ],
         "items": [
           "Bei lokalen Modellen verlässt laut README nichts Ihren Rechner; Cloud-Anbieter erhalten den an sie gesendeten Text.",
@@ -670,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -678,11 +813,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-es.webp",
-    "title": "Open Notebook: cuaderno de investigación autoalojado",
-    "seoTitle": "Open Notebook: alternativa a NotebookLM con Ollama",
+    "title": "Open Notebook: reseña, alternativa a NotebookLM, pódcast",
+    "seoTitle": "Open Notebook: reseña, alternativa a NotebookLM",
     "intro": "Open Notebook es un cuaderno de investigación de código abierto que responde sobre tus fuentes con citas y puede convertir notas en pódcasts. Lo alojas tú con Docker y eliges modelos locales o en la nube. Esta reseña cubre la instalación, la vía local, qué sale de tu equipo y con qué compararlo.",
-    "metaDescription": "Open Notebook es un cuaderno de investigación autoalojado con licencia MIT, citas y pódcasts. Configuración local con Ollama, datos y alternativas.",
-    "twitterDescription": "Reseña de Open Notebook: cuaderno de investigación autoalojado con opción de modelo local. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Reseña de Open Notebook: app MIT gratuita al estilo NotebookLM, respuestas con citas y pódcast de hasta cuatro voces. Instalación local con Ollama.",
+    "twitterDescription": "Reseña de Open Notebook: autoalojado, respuestas con citas y pódcast de hasta cuatro voces, con modelos locales o en la nube.",
     "audience": "Investigadores y autoalojadores que quieren un cuaderno al estilo NotebookLM en su propio servidor y pueden usar Docker y una terminal.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -700,11 +835,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook es un cuaderno de investigación autoalojado que responde desde tus fuentes con citas y genera pódcasts, con modelos locales o en la nube.** El modelo lo eliges tú, así que los documentos solo se quedan en local si usas un motor local. Esta reseña se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**Según el proyecto, Open Notebook convierte tus fuentes en pódcast de una a cuatro voces y responde con citas, en un servidor que alojas tú.** Tú eliges el modelo: Ollama, LM Studio o un proveedor en la nube. Los documentos solo quedan en local con un motor local.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Open Notebook funciona totalmente en local?",
-        "answer": "Puede. Conecta Ollama, LM Studio u otro servidor compatible con OpenAI en lugar de un proveedor en la nube; la documentación describe una instalación sin claves de API en la nube.",
+        "answer": "Puede. Conecta Ollama, LM Studio u otro servidor compatible con OpenAI en lugar de un proveedor en la nube; la documentación describe una instalación sin claves de API en la nube. Para pódcast, el proyecto indica de una a cuatro voces con perfiles propios; en local hace falta un servidor de voz además de Ollama.",
         "bullets": [
           "Licencia MIT, gratis para autoalojar; los proveedores en la nube te cobran directamente.",
           "Funciona con Docker Compose en macOS, Windows y Linux.",
@@ -733,6 +868,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configurar Open Notebook",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidad y límites",
@@ -780,6 +931,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Los pódcasts admiten de uno a cuatro locutores; hay API REST y documentación MCP.",
           "La versión 1.16.0 se publicó el 29 de noviembre de 2026.",
           "La interfaz está disponible en unos 16 idiomas."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum no ha probado Open Notebook en la práctica. Los datos salen del repositorio, la documentación y la web, leídos el 1 de enero de 2027."
+          }
         ]
       },
       "getIt": {
@@ -830,7 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "Open Notebook": "18 de diciembre de 2026"
+            "Open Notebook": "29 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -896,11 +1053,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar Open Notebook",
+        "content": [
+          "**La vía local ejecuta Open Notebook y Ollama juntos en Docker.**"
+        ],
+        "numberedItems": [
+          "Instala Docker Desktop (macOS, Windows) o Docker Engine con Compose (Linux).",
+          "Descarga docker-compose.yml del [repositorio](https://github.com/lfnovo/open-notebook) y define OPEN_NOTEBOOK_ENCRYPTION_KEY con un secreto largo y aleatorio en un archivo .env.",
+          "Añade un servicio de Ollama en docker-compose.override.yml y ejecuta docker compose up -d ([inicio local](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "Descarga un modelo de chat y uno de embeddings, por ejemplo qwen3 y nomic-embed-text.",
+          "Abre http://localhost:8502, añade Ollama con la URL http://ollama:11434 y pulsa Auto-assign Defaults."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Al menos 8 GB de RAM y algunos GB de disco para los modelos, según el inicio local.",
+          "Los modelos locales usan la CPU si no configuras la GPU; los modelos pequeños son más lentos que los de la nube.",
+          "En un equipo modesto la documentación sugiere llama3.2 (unos 2 GB) o gemma3:1b."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Chat de investigación:** añade PDF, páginas web o vídeos a un cuaderno y pregunta con respuestas citadas.",
+          "**Resumen en audio:** convierte notas en un pódcast con una a cuatro voces.",
+          "**Automatizar:** usa los cuadernos mediante la API REST o la integración MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Usar localhost para Ollama:** dentro del contenedor debe ser http://ollama:11434.",
+          "**No descargar modelos:** no se baja nada automáticamente; hacen falta uno de chat y uno de embeddings.",
+          "**Dejar puertos abiertos en una red compartida:** átalos a 127.0.0.1 o define OPEN_NOTEBOOK_PASSWORD.",
+          "**Esperar voces locales de Ollama:** no ofrece modelos de voz."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Autoalojar mantiene los datos en tu servidor; dónde se ejecuta el modelo decide qué sale de él.** PromptQuorum no inspeccionó el tráfico."
+          ""
         ],
         "items": [
           "Con modelos locales, el README dice que nada sale de tu equipo; los proveedores en la nube reciben el texto que se les envía.",
@@ -1001,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1009,11 +1208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-fr.webp",
-    "title": "Open Notebook : carnet de recherche auto-hébergé",
-    "seoTitle": "Open Notebook : alternative à NotebookLM avec Ollama",
+    "title": "Open Notebook : avis, alternative à NotebookLM, podcasts",
+    "seoTitle": "Open Notebook : avis, alternative NotebookLM locale",
     "intro": "Open Notebook est un carnet de recherche open source qui répond sur vos sources avec des citations et peut transformer des notes en podcasts. Vous l’hébergez vous-même avec Docker et choisissez des modèles locaux ou cloud. Ce test couvre l’installation, la voie locale, ce qui quitte votre machine et les alternatives.",
-    "metaDescription": "Open Notebook est un carnet de recherche auto-hébergé sous licence MIT, avec citations et podcasts. Installation locale avec Ollama, données, alternatives.",
-    "twitterDescription": "Test d’Open Notebook : carnet de recherche auto-hébergé avec option de modèle local. Sources vérifiées, non testé en pratique.",
+    "metaDescription": "Avis Open Notebook : application MIT gratuite façon NotebookLM, réponses sourcées et podcasts jusqu’à quatre voix. Installation locale avec Ollama.",
+    "twitterDescription": "Avis Open Notebook : auto-hébergé, réponses sourcées et podcasts jusqu’à quatre voix, avec modèles locaux ou cloud.",
     "audience": "Chercheurs et auto-hébergeurs qui veulent un carnet de type NotebookLM sur leur propre serveur et savent utiliser Docker et un terminal.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1031,11 +1230,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook est un carnet de recherche auto-hébergé qui répond à partir de vos sources avec des citations et génère des podcasts, avec des modèles locaux ou cloud.** Le modèle est votre choix : vos documents ne restent locaux qu’avec un moteur local. Ce test s’appuie sur le dépôt et la documentation, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**Selon le projet, Open Notebook transforme vos sources en podcasts à une, deux, trois ou quatre voix et répond avec citations, sur un serveur que vous hébergez.** Vous choisissez le modèle : Ollama, LM Studio ou un fournisseur cloud. Les documents ne restent locaux qu’avec un moteur local.",
     "quickAnswerTop": {
       "fr": {
         "question": "Open Notebook fonctionne-t-il entièrement en local ?",
-        "answer": "C’est possible. Connectez Ollama, LM Studio ou un autre serveur compatible OpenAI plutôt qu’un fournisseur cloud ; la documentation décrit une installation sans clé d’API cloud.",
+        "answer": "C’est possible. Connectez Ollama, LM Studio ou un autre serveur compatible OpenAI plutôt qu’un fournisseur cloud ; la documentation décrit une installation sans clé d’API cloud. Pour les podcasts, le projet indique une à quatre voix avec des profils personnalisés ; en local, il faut un serveur vocal en plus d’Ollama.",
         "bullets": [
           "Licence MIT, gratuit à auto-héberger ; les fournisseurs cloud vous facturent directement.",
           "Fonctionne avec Docker Compose sous macOS, Windows et Linux.",
@@ -1064,6 +1263,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modèle local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Installer Open Notebook",
+        "anchor": "setup"
+      },
+      {
+        "label": "Matériel requis",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Confidentialité et limites",
@@ -1111,6 +1326,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les podcasts acceptent un à quatre intervenants ; une API REST et une documentation MCP existent.",
           "La version 1.16.0 est sortie le 29 novembre 2026.",
           "L’interface existe dans environ 16 langues."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum n’a pas testé Open Notebook en pratique. Les informations viennent du dépôt, de la documentation et du site, lus le 1er janvier 2027."
+          }
         ]
       },
       "getIt": {
@@ -1161,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Dernière mise à jour",
-            "Open Notebook": "18 décembre 2026"
+            "Open Notebook": "29 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1227,11 +1448,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Open Notebook",
+        "content": [
+          "**La voie locale exécute Open Notebook et Ollama ensemble dans Docker.**"
+        ],
+        "numberedItems": [
+          "Installer Docker Desktop (macOS, Windows) ou Docker Engine avec Compose (Linux).",
+          "Télécharger docker-compose.yml depuis le [dépôt](https://github.com/lfnovo/open-notebook) et définir OPEN_NOTEBOOK_ENCRYPTION_KEY avec un long secret aléatoire dans un fichier .env.",
+          "Ajouter un service Ollama dans docker-compose.override.yml, puis lancer docker compose up -d ([démarrage local](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "Télécharger un modèle de chat et un modèle d’embedding, par exemple qwen3 et nomic-embed-text.",
+          "Ouvrir http://localhost:8502, ajouter Ollama avec l’URL http://ollama:11434 et choisir Auto-assign Defaults."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Matériel requis",
+        "items": [
+          "Au moins 8 Go de RAM et quelques Go de disque pour les modèles, selon le démarrage local.",
+          "Les modèles locaux tournent sur le CPU sans accès GPU configuré ; les petits modèles sont plus lents que le cloud.",
+          "Sur une machine modeste, la documentation propose llama3.2 (environ 2 Go) ou gemma3:1b."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Chat de recherche :** ajoutez PDF, pages web ou vidéos à un carnet et posez des questions avec citations.",
+          "**Briefing audio :** transformez des notes en podcast avec une à quatre voix.",
+          "**Automatisation :** pilotez les carnets par l’API REST ou l’intégration MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Utiliser localhost pour Ollama :** dans le conteneur, il faut http://ollama:11434.",
+          "**Ne télécharger aucun modèle :** rien n’est récupéré automatiquement ; il faut un modèle de chat et un d’embedding.",
+          "**Laisser les ports ouverts sur un réseau partagé :** liez-les à 127.0.0.1 ou définissez OPEN_NOTEBOOK_PASSWORD.",
+          "**Attendre des voix locales d’Ollama :** il ne propose pas de modèles vocaux."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**L’auto-hébergement garde les données sur votre serveur ; l’endroit où tourne le modèle décide de ce qui en sort.** PromptQuorum n’a pas inspecté le trafic."
+          ""
         ],
         "items": [
           "Avec des modèles locaux, le README indique que rien ne quitte votre machine ; les fournisseurs cloud reçoivent le texte qui leur est envoyé.",
@@ -1332,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1343,8 +1606,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Open Notebookレビュー：自分で運用するリサーチノート",
     "seoTitle": "Open Notebook：自分で運用するNotebookLM代替",
     "intro": "Open Notebookは、追加した情報源について出典付きで答え、ノートをポッドキャストにできるオープンソースのリサーチノートです。Dockerで自分で運用し、ローカルモデルかクラウドを選べます。このレビューでは導入、ローカルモデル、外部に出るデータ、比較対象を扱います。",
-    "metaDescription": "Open NotebookはMITライセンスの自己ホスト型リサーチノートで、出典付き回答とポッドキャスト生成に対応。Ollamaでのローカル設定、データの流れ、料金、代替候補を整理します。",
-    "twitterDescription": "Open Notebookレビュー：ローカルモデルも選べる自己ホスト型リサーチノート。情報源を確認、実機テストは未実施。",
+    "metaDescription": "Open Notebookレビュー：無料のMITライセンス版NotebookLM風アプリ。出典付き回答と最大4人のポッドキャスト生成、Ollamaでのローカル導入手順。",
+    "twitterDescription": "Open Notebookレビュー：自分で運用でき、出典付き回答と最大4人のポッドキャストを生成。ローカルかクラウドのモデルを選べます。",
     "audience": "NotebookLM型のノートを自分のサーバーで動かしたく、Dockerとターミナルを使える研究者・セルフホスト利用者向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1362,11 +1625,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebookは、追加した情報源から出典付きで答え、ポッドキャストも作れる自己ホスト型のリサーチノートで、ローカルモデルもクラウドも使えます。** モデルは利用者が選ぶため、文書が手元に残るのはローカルエンジンを選んだ場合だけです。このレビューはリポジトリと公式ドキュメントに基づき、実機テストはしていません。",
+    "leadAnswerBlock": "**プロジェクトによると、Open Notebookは自分の資料から1～4人の話者のポッドキャストを作り、出典付きで回答します。動くのは自分で運用するサーバーです。** モデルはOllama、LM Studio、クラウドから選べます。資料がローカルに残るのはローカルのエンジンを使う場合だけです。",
     "quickAnswerTop": {
       "ja": {
         "question": "Open Notebookは完全にローカルで動きますか？",
-        "answer": "動かせます。クラウドの代わりにOllama、LM Studio、またはOpenAI互換サーバーを接続します。ドキュメントにはクラウドのAPIキーが不要な構成が載っています。",
+        "answer": "動かせます。クラウドの代わりにOllama、LM Studio、またはOpenAI互換サーバーを接続します。ドキュメントにはクラウドのAPIキーが不要な構成が載っています。ポッドキャストは話者プロフィールを1～4人分使えます。ローカルで作るにはOllamaに加えて音声サーバーが必要です。",
         "bullets": [
           "MITライセンスで自己ホストは無料。クラウドの料金は事業者から直接請求されます。",
           "macOS、Windows、LinuxでDocker Composeにより動作します。",
@@ -1395,6 +1658,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "ローカルモデル設定",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Open Notebookの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "プライバシーと制限",
@@ -1442,6 +1721,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ポッドキャストは1〜4人の話者に対応し、REST APIとMCPのドキュメントもあります。",
           "バージョン1.16.0は2026年11月29日に公開されました。",
           "画面は約16言語で利用できます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorumはOpen Notebookを実機で検証していません。情報はリポジトリ、ドキュメント、サイトによるもので、2027年1月1日に確認しました。"
+          }
         ]
       },
       "getIt": {
@@ -1492,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "Open Notebook": "2026年12月18日"
+            "Open Notebook": "2026年12月29日"
           },
           {
             "項目": "ライセンス",
@@ -1558,11 +1843,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Open Notebookの導入手順",
+        "content": [
+          "**ローカル構成ではOpen NotebookとOllamaをDockerで一緒に動かします。**"
+        ],
+        "numberedItems": [
+          "Docker Desktop（macOS、Windows）かCompose付きDocker Engine（Linux）を入れます。",
+          "[リポジトリ](https://github.com/lfnovo/open-notebook)からdocker-compose.ymlを取得し、.envでOPEN_NOTEBOOK_ENCRYPTION_KEYに長いランダムな値を設定します。",
+          "docker-compose.override.ymlにOllamaサービスを追加し、docker compose up -dを実行します（[ローカル導入ガイド](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)）。",
+          "qwen3とnomic-embed-textのように、チャット用と埋め込み用のモデルを取得します。",
+          "http://localhost:8502を開き、ベースURL http://ollama:11434 でOllamaを追加して、Auto-assign Defaultsを押します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "items": [
+          "ローカル導入ガイドによると、RAM 8GB以上とモデル用の数GBのディスクが必要です。",
+          "GPUを設定しなければローカルモデルはCPUで動くため、小型モデルはクラウドより遅くなります。",
+          "性能の低いPCではllama3.2（約2GB）やgemma3:1bが案内されています。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**調査チャット：** PDF、Webページ、動画をノートブックに追加し、出典付きで質問します。",
+          "**音声まとめ：** ノートを1～4人の話者のポッドキャストにします。",
+          "**自動化：** REST APIやMCP連携でノートブックを扱います。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**Ollamaのアドレスにlocalhostを使う：** コンテナ内では http://ollama:11434 を指定します。",
+          "**モデルを取得していない：** 自動では入りません。チャット用と埋め込み用が必要です。",
+          "**共有ネットワークでポートを開いたままにする：** 127.0.0.1に限定するかOPEN_NOTEBOOK_PASSWORDを設定します。",
+          "**Ollamaにローカル音声を期待する：** 音声モデルはありません。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**自己ホストならデータは自分のサーバーに置けますが、外へ出るかどうかはモデルの動く場所で決まります。** PromptQuorumは通信内容を調べていません。"
+          "**自己ホストならデータは自分のサーバーに置けますが、外へ出るかどうかはモデルの動く場所で決まります。"
         ],
         "items": [
           "ローカルモデルなら何も外に出ないとREADMEにあります。クラウドプロバイダーには送信したテキストが届きます。",
@@ -1663,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -1671,11 +1998,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-zh.webp",
-    "title": "Open Notebook 评测：自托管研究笔记本",
-    "seoTitle": "Open Notebook：自托管的 NotebookLM 替代",
+    "title": "Open Notebook评测：NotebookLM替代，带播客",
+    "seoTitle": "Open Notebook评测：开源 NotebookLM 播客",
     "intro": "Open Notebook 是一款开源研究笔记本，能基于你添加的资料给出带引用的回答，并把笔记生成播客。你用 Docker 自行托管，并选择本地或云端模型。本文涵盖安装、本地模型方案、哪些数据会离开本机以及同类工具。",
-    "metaDescription": "Open Notebook 是 MIT 许可的自托管研究笔记本，支持带引用的回答和播客生成。涵盖 Ollama 本地配置、数据流向、价格与同类工具。",
-    "twitterDescription": "Open Notebook 评测：支持本地模型的自托管研究笔记本。已核对来源，未做实际测试。",
+    "metaDescription": "Open Notebook评测：免费MIT开源的NotebookLM类应用，带引用回答，可生成最多四人播客。附Ollama本地部署步骤。",
+    "twitterDescription": "Open Notebook评测：自托管，带引用回答和最多四人播客，可用本地或云端模型。",
     "audience": "想在自己服务器上运行 NotebookLM 式笔记本、并会使用 Docker 和终端的研究者与自托管用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1693,11 +2020,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook 是一款自托管研究笔记本，能基于你的资料给出带引用的回答并生成播客，可使用本地或云端模型。** 模型由你选择，因此只有选用本地引擎时文档才会留在本机。本文基于代码仓库和官方文档，未做实际测试。",
+    "leadAnswerBlock": "**据项目介绍，Open Notebook能把你自己的资料做成一到四位主讲人的播客，并给出带引用的回答，运行在你自己托管的服务器上。** 模型可选 Ollama、LM Studio 或云服务商。只有使用本地引擎时文档才留在本地。",
     "quickAnswerTop": {
       "zh": {
         "question": "Open Notebook 能完全在本地运行吗？",
-        "answer": "可以。把 Ollama、LM Studio 或其他兼容 OpenAI 的服务器接入，而不是云服务商；文档描述了无需云端 API 密钥的配置。",
+        "answer": "可以。把 Ollama、LM Studio 或其他兼容 OpenAI 的服务器接入，而不是云服务商；文档描述了无需云端 API 密钥的配置。播客支持一到四位主讲人及自定义人物设定；在本地生成还需要在 Ollama 之外运行语音服务器。",
         "bullets": [
           "MIT 许可，自托管免费；云服务商直接向你收费。",
           "通过 Docker Compose 在 macOS、Windows 和 Linux 上运行。",
@@ -1726,6 +2053,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "本地模型配置",
         "anchor": "local-setup"
+      },
+      {
+        "label": "部署 Open Notebook",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "隐私与限制",
@@ -1773,6 +2116,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "播客支持一到四位讲述者；另有 REST API 和 MCP 文档。",
           "1.16.0 版于 2026 年 11 月 29 日发布。",
           "界面提供约 16 种语言。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum 未对 Open Notebook 做实机测试。信息来自代码仓库、文档和官网，读取于2027年1月1日。"
+          }
         ]
       },
       "getIt": {
@@ -1823,7 +2172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "最后更新",
-            "Open Notebook": "2026年12月18日"
+            "Open Notebook": "2026年12月29日"
           },
           {
             "项目": "许可证",
@@ -1889,11 +2238,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "部署 Open Notebook",
+        "content": [
+          "**本地方案在 Docker 中同时运行 Open Notebook 和 Ollama。**"
+        ],
+        "numberedItems": [
+          "安装 Docker Desktop（macOS、Windows）或带 Compose 的 Docker Engine（Linux）。",
+          "从[代码仓库](https://github.com/lfnovo/open-notebook)下载 docker-compose.yml，并在 .env 中把 OPEN_NOTEBOOK_ENCRYPTION_KEY 设为长随机密钥。",
+          "在 docker-compose.override.yml 中加入 Ollama 服务，然后运行 docker compose up -d（[本地快速开始](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)）。",
+          "拉取一个对话模型和一个嵌入模型，例如 qwen3 和 nomic-embed-text。",
+          "打开 http://localhost:8502，以基础地址 http://ollama:11434 添加 Ollama，点击 Auto-assign Defaults。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "items": [
+          "本地快速开始称至少需要 8GB 内存和几 GB 磁盘存放模型。",
+          "未配置 GPU 时本地模型在 CPU 上运行，小模型比云端慢。",
+          "配置较低的电脑，文档建议 llama3.2（约2GB）或 gemma3:1b。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**研究对话：** 把 PDF、网页或视频加入笔记本，提问并获得带引用的回答。",
+          "**音频简报：** 把笔记做成一到四人的播客。",
+          "**自动化：** 通过 REST API 或 MCP 集成操作笔记本。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**把 localhost 当作 Ollama 地址：** 容器内应使用 http://ollama:11434。",
+          "**没有下载模型：** 不会自动拉取，需要对话模型和嵌入模型。",
+          "**在共享网络上开放端口：** 绑定到 127.0.0.1 或设置 OPEN_NOTEBOOK_PASSWORD。",
+          "**指望 Ollama 提供本地语音：** 它没有语音模型。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管让数据留在你的服务器上；模型在哪里运行，决定了哪些数据会离开。** PromptQuorum 没有检查网络流量。"
+          "**自托管让数据留在你的服务器上；模型在哪里运行，决定了哪些数据会离开。"
         ],
         "items": [
           "使用本地模型时，README 称没有任何内容离开你的机器；云服务商会收到发送给它们的文本。",
@@ -1994,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2002,11 +2393,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-pt.webp",
-    "title": "Open Notebook: caderno de pesquisa auto-hospedado",
-    "seoTitle": "Open Notebook: alternativa ao NotebookLM com Ollama",
+    "title": "Open Notebook: análise, alternativa ao NotebookLM",
+    "seoTitle": "Open Notebook: análise, alternativa ao NotebookLM",
     "intro": "O Open Notebook é um caderno de pesquisa de código aberto que responde sobre suas fontes com citações e pode transformar notas em podcasts. Você o hospeda com Docker e escolhe modelos locais ou na nuvem. Esta análise cobre a instalação, a via local, o que sai do seu computador e com o que comparar.",
-    "metaDescription": "O Open Notebook é um caderno de pesquisa auto-hospedado com licença MIT, citações e podcasts. Configuração local com Ollama, dados e alternativas.",
-    "twitterDescription": "Análise do Open Notebook: caderno de pesquisa auto-hospedado com opção de modelo local. Fontes verificadas, sem teste próprio.",
+    "metaDescription": "Análise do Open Notebook: app MIT gratuito no estilo NotebookLM, respostas com citações e podcasts de até quatro vozes. Instalação local com Ollama.",
+    "twitterDescription": "Análise do Open Notebook: auto-hospedado, respostas com citações e podcasts de até quatro vozes, local ou na nuvem.",
     "audience": "Pesquisadores e quem hospeda por conta própria e quer um caderno no estilo NotebookLM no próprio servidor, usando Docker e terminal.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2024,11 +2415,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Open Notebook é um caderno de pesquisa auto-hospedado que responde a partir das suas fontes com citações e gera podcasts, com modelos locais ou na nuvem.** O modelo é escolha sua, então os documentos só ficam locais com um motor local. Esta análise se baseia no repositório e na documentação, não em testes próprios.",
+    "leadAnswerBlock": "**Segundo o projeto, o Open Notebook transforma suas fontes em podcasts de uma a quatro vozes e responde com citações, num servidor que você mesmo hospeda.** Você escolhe o modelo: Ollama, LM Studio ou um provedor na nuvem. Os documentos só ficam locais com um motor local.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Open Notebook roda totalmente local?",
-        "answer": "Pode. Conecte o Ollama, o LM Studio ou outro servidor compatível com OpenAI em vez de um provedor na nuvem; a documentação descreve uma configuração sem chaves de API na nuvem.",
+        "answer": "Pode. Conecte o Ollama, o LM Studio ou outro servidor compatível com OpenAI em vez de um provedor na nuvem; a documentação descreve uma configuração sem chaves de API na nuvem. Para podcasts, o projeto indica de uma a quatro vozes com perfis próprios; localmente é preciso um servidor de voz além do Ollama.",
         "bullets": [
           "Licença MIT, gratuito para auto-hospedar; provedores na nuvem cobram direto de você.",
           "Roda com Docker Compose no macOS, Windows e Linux.",
@@ -2057,6 +2448,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Modelo local",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Configurar o Open Notebook",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Privacidade e limites",
@@ -2104,6 +2511,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Os podcasts aceitam de um a quatro locutores; há API REST e documentação MCP.",
           "A versão 1.16.0 foi lançada em 29 de novembro de 2026.",
           "A interface está disponível em cerca de 16 idiomas."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "A PromptQuorum não testou o Open Notebook na prática. As informações vêm do repositório, da documentação e do site, lidos em 1º de janeiro de 2027."
+          }
         ]
       },
       "getIt": {
@@ -2154,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "Open Notebook": "18 de dezembro de 2026"
+            "Open Notebook": "29 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2220,11 +2633,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o Open Notebook",
+        "content": [
+          "**O caminho local roda o Open Notebook e o Ollama juntos no Docker.**"
+        ],
+        "numberedItems": [
+          "Instale o Docker Desktop (macOS, Windows) ou o Docker Engine com Compose (Linux).",
+          "Baixe o docker-compose.yml do [repositório](https://github.com/lfnovo/open-notebook) e defina OPEN_NOTEBOOK_ENCRYPTION_KEY com um segredo longo e aleatório num arquivo .env.",
+          "Adicione um serviço do Ollama em docker-compose.override.yml e rode docker compose up -d ([início local](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "Baixe um modelo de chat e um de embeddings, por exemplo qwen3 e nomic-embed-text.",
+          "Abra http://localhost:8502, adicione o Ollama com a URL http://ollama:11434 e clique em Auto-assign Defaults."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "items": [
+          "Pelo menos 8 GB de RAM e alguns GB de disco para os modelos, segundo o início local.",
+          "Modelos locais rodam na CPU se a GPU não for configurada; modelos pequenos são mais lentos que os da nuvem.",
+          "Em máquinas modestas a documentação sugere llama3.2 (cerca de 2 GB) ou gemma3:1b."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Chat de pesquisa:** adicione PDFs, páginas ou vídeos a um caderno e pergunte com respostas citadas.",
+          "**Resumo em áudio:** transforme notas num podcast com uma a quatro vozes.",
+          "**Automatizar:** use os cadernos pela API REST ou pela integração MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Usar localhost para o Ollama:** dentro do contêiner deve ser http://ollama:11434.",
+          "**Não baixar modelos:** nada é baixado automaticamente; é preciso um de chat e um de embeddings.",
+          "**Deixar portas abertas numa rede compartilhada:** ligue-as a 127.0.0.1 ou defina OPEN_NOTEBOOK_PASSWORD.",
+          "**Esperar vozes locais do Ollama:** ele não oferece modelos de voz."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Auto-hospedar mantém os dados no seu servidor; onde o modelo roda decide o que sai dele.** A PromptQuorum não inspecionou o tráfego."
+          ""
         ],
         "items": [
           "Com modelos locais, o README diz que nada sai do seu computador; provedores na nuvem recebem o texto enviado a eles.",
@@ -2325,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2333,11 +2788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-ar.webp",
-    "title": "مراجعة Open Notebook: دفتر بحث على خادمك",
-    "seoTitle": "Open Notebook: بديل NotebookLM على خادمك مع Ollama",
+    "title": "مراجعة Open Notebook: بديل NotebookLM محلي مع بودكاست",
+    "seoTitle": "مراجعة Open Notebook: بديل NotebookLM مع بودكاست",
     "intro": "Open Notebook دفتر بحث مفتوح المصدر يجيب عن أسئلتك حول مصادرك مع الإشارة إلى المراجع، ويمكنه تحويل الملاحظات إلى بودكاست. تستضيفه بنفسك عبر Docker وتختار نماذج محلية أو سحابية. تغطي المراجعة الإعداد والمسار المحلي وما يغادر جهازك والبدائل.",
-    "metaDescription": "Open Notebook دفتر بحث مستضاف ذاتيًا برخصة MIT يقدّم إجابات موثّقة بالمصادر وتوليد بودكاست. الإعداد المحلي مع Ollama وتدفق البيانات والسعر والبدائل.",
-    "twitterDescription": "مراجعة Open Notebook: دفتر بحث مستضاف ذاتيًا مع خيار نموذج محلي. راجعنا المصادر دون اختبار عملي.",
+    "metaDescription": "مراجعة Open Notebook: تطبيق MIT مجاني على غرار NotebookLM بإجابات موثّقة وبودكاست حتى أربعة متحدثين، مع إعداد محلي بواسطة Ollama.",
+    "twitterDescription": "مراجعة Open Notebook: على خادمك، إجابات بالمصادر وبودكاست حتى أربعة متحدثين بنماذج محلية أو سحابية.",
     "audience": "الباحثون ومن يستضيفون بأنفسهم ويريدون دفترًا بأسلوب NotebookLM على خادمهم ويستطيعون استخدام Docker والطرفية.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2355,11 +2810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook دفتر بحث مستضاف ذاتيًا يجيب من مصادرك مع المراجع ويولّد بودكاست، بنماذج محلية أو سحابية.** النموذج من اختيارك، فلا تبقى المستندات محلية إلا إذا اخترت محركًا محليًا. تستند المراجعة إلى المستودع والوثائق لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**وفق المشروع، يحوّل Open Notebook مصادرك إلى بودكاست بمتحدث واحد حتى أربعة ويجيب مع ذكر المصادر، على خادم تستضيفه بنفسك.** أنت تختار النموذج: Ollama أو LM Studio أو مزوّدًا سحابيًا. ولا تبقى المستندات محلية إلا مع محرك محلي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Open Notebook محليًا بالكامل؟",
-        "answer": "يمكن ذلك. صِل Ollama أو LM Studio أو خادمًا آخر متوافقًا مع OpenAI بدل مزوّد سحابي؛ وتصف الوثائق إعدادًا بلا مفاتيح API سحابية.",
+        "answer": "يمكن ذلك. صِل Ollama أو LM Studio أو خادمًا آخر متوافقًا مع OpenAI بدل مزوّد سحابي؛ وتصف الوثائق إعدادًا بلا مفاتيح API سحابية. للبودكاست يذكر المشروع من متحدث إلى أربعة بملفات مخصصة؛ ومحليًا يلزم خادم صوت إلى جانب Ollama.",
         "bullets": [
           "رخصة MIT، الاستضافة الذاتية مجانية؛ والمزوّدون السحابيون يحاسبونك مباشرة.",
           "يعمل عبر Docker Compose على macOS وWindows وLinux.",
@@ -2388,6 +2843,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "إعداد النموذج المحلي",
         "anchor": "local-setup"
+      },
+      {
+        "label": "إعداد Open Notebook",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "الخصوصية والقيود",
@@ -2435,6 +2906,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يدعم البودكاست من متحدث إلى أربعة، وتتوفر واجهة REST ووثائق MCP.",
           "صدر الإصدار 1.16.0 في 29 نوفمبر 2026.",
           "تتوفر الواجهة بنحو 16 لغة."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "لم تختبر PromptQuorum تطبيق Open Notebook عمليًا. المعلومات من المستودع والوثائق والموقع، وقُرئت في 1 يناير 2027."
+          }
         ]
       },
       "getIt": {
@@ -2485,7 +2962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "آخر تحديث",
-            "Open Notebook": "18 ديسمبر 2026"
+            "Open Notebook": "29 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
@@ -2551,11 +3028,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Open Notebook",
+        "content": [
+          "**المسار المحلي يشغّل Open Notebook وOllama معًا في Docker.**"
+        ],
+        "numberedItems": [
+          "ثبّت Docker Desktop ‏(macOS وWindows) أو Docker Engine مع Compose ‏(Linux).",
+          "نزّل docker-compose.yml من [المستودع](https://github.com/lfnovo/open-notebook) واضبط OPEN_NOTEBOOK_ENCRYPTION_KEY بسرّ عشوائي طويل في ملف ‎.env.",
+          "أضف خدمة Ollama في docker-compose.override.yml ثم شغّل docker compose up -d ‏([البدء المحلي](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "نزّل نموذج دردشة ونموذج تضمين، مثل qwen3 وnomic-embed-text.",
+          "افتح http://localhost:8502 وأضف Ollama بعنوان http://ollama:11434 ثم اختر Auto-assign Defaults."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "items": [
+          "8 GB من RAM على الأقل وبضعة GB للنماذج، وفق دليل البدء المحلي.",
+          "تعمل النماذج المحلية على CPU ما لم تُعدّ وصول GPU، فالنماذج الصغيرة أبطأ من السحابية.",
+          "للأجهزة الأضعف تقترح الوثائق llama3.2 ‏(نحو 2 GB) أو gemma3:1b."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**دردشة بحثية:** أضف ملفات PDF أو صفحات أو مقاطع فيديو إلى دفتر واسأل مع إجابات موثقة.",
+          "**ملخص صوتي:** حوّل الملاحظات إلى بودكاست بمتحدث حتى أربعة.",
+          "**الأتمتة:** تعامل مع الدفاتر عبر REST API أو تكامل MCP."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**استخدام localhost لـ Ollama:** داخل الحاوية يجب أن يكون http://ollama:11434.",
+          "**عدم تنزيل النماذج:** لا يُنزَّل شيء تلقائيًا؛ يلزم نموذج دردشة ونموذج تضمين.",
+          "**ترك المنافذ مفتوحة في شبكة مشتركة:** اربطها بـ 127.0.0.1 أو اضبط OPEN_NOTEBOOK_PASSWORD.",
+          "**توقع أصوات محلية من Ollama:** لا يوفر نماذج صوتية."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**تُبقي الاستضافة الذاتية بياناتك على خادمك؛ ومكان تشغيل النموذج يحدد ما يغادره.** لم تفحص PromptQuorum حركة الشبكة."
+          ""
         ],
         "items": [
           "مع النماذج المحلية يقول README إن شيئًا لا يغادر جهازك؛ أما المزوّدون السحابيون فيتلقون النص المرسل إليهم.",
@@ -2656,7 +3175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-20",
@@ -2664,11 +3183,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-20",
     "theme": "Overview & Reference",
     "heroImage": "/images/open-notebook-review-hero-ko.webp",
-    "title": "Open Notebook 리뷰: 직접 호스팅하는 리서치 노트북",
-    "seoTitle": "Open Notebook: 직접 호스팅하는 NotebookLM 대안",
+    "title": "Open Notebook 리뷰: 팟캐스트 NotebookLM 대안",
+    "seoTitle": "Open Notebook 리뷰: 오픈소스 NotebookLM 팟캐스트",
     "intro": "Open Notebook은 추가한 자료를 바탕으로 출처가 달린 답변을 주고 노트를 팟캐스트로 만들 수 있는 오픈소스 리서치 노트북입니다. Docker로 직접 호스팅하며 로컬 또는 클라우드 모델을 고릅니다. 설치, 로컬 모델, 외부로 나가는 데이터, 비교 대상을 다룹니다.",
-    "metaDescription": "Open Notebook은 MIT 라이선스의 자체 호스팅 리서치 노트북으로 출처 달린 답변과 팟캐스트를 지원합니다. Ollama 로컬 설정, 데이터 흐름, 가격, 대안을 정리합니다.",
-    "twitterDescription": "Open Notebook 리뷰: 로컬 모델도 쓸 수 있는 자체 호스팅 리서치 노트북. 출처 확인, 직접 테스트는 하지 않음.",
+    "metaDescription": "Open Notebook 리뷰: 무료 MIT 라이선스 NotebookLM형 앱으로 출처가 달린 답변과 최대 4인 팟캐스트를 제공합니다. Ollama 로컬 설치 안내.",
+    "twitterDescription": "Open Notebook 리뷰: 직접 호스팅하며 출처 답변과 최대 4인 팟캐스트를 만듭니다. 로컬 또는 클라우드 모델 사용.",
     "audience": "NotebookLM 같은 노트북을 자기 서버에서 쓰고 싶고 Docker와 터미널을 다룰 수 있는 연구자와 셀프 호스팅 사용자용입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2686,11 +3205,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nomic-embed-text"
     ],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Open Notebook은 자료에서 출처가 달린 답을 주고 팟캐스트도 만드는 자체 호스팅 리서치 노트북이며, 로컬 또는 클라우드 모델을 쓸 수 있습니다.** 모델은 사용자가 고르므로 문서가 로컬에 남는 것은 로컬 엔진을 선택했을 때뿐입니다. 이 리뷰는 저장소와 문서를 근거로 하며 직접 테스트하지 않았습니다.",
+    "leadAnswerBlock": "**프로젝트에 따르면 Open Notebook은 내 자료를 1~4명 화자의 팟캐스트로 만들고 출처와 함께 답하며, 직접 호스팅하는 서버에서 동작합니다.** 모델은 Ollama, LM Studio, 클라우드 중에서 고릅니다. 문서가 로컬에 남는 것은 로컬 엔진을 쓸 때뿐입니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Open Notebook은 완전히 로컬로 실행되나요?",
-        "answer": "가능합니다. 클라우드 제공업체 대신 Ollama, LM Studio 또는 다른 OpenAI 호환 서버를 연결하면 되며, 문서에는 클라우드 API 키가 필요 없는 구성이 설명되어 있습니다.",
+        "answer": "가능합니다. 클라우드 제공업체 대신 Ollama, LM Studio 또는 다른 OpenAI 호환 서버를 연결하면 되며, 문서에는 클라우드 API 키가 필요 없는 구성이 설명되어 있습니다. 팟캐스트는 1~4명의 화자 프로필을 지원하며, 로컬에서 만들려면 Ollama 외에 음성 서버가 필요합니다.",
         "bullets": [
           "MIT 라이선스, 자체 호스팅은 무료이며 클라우드 요금은 제공업체가 직접 청구합니다.",
           "macOS, Windows, Linux에서 Docker Compose로 실행됩니다.",
@@ -2719,6 +3238,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "로컬 모델 설정",
         "anchor": "local-setup"
+      },
+      {
+        "label": "Open Notebook 설치하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "개인정보와 한계",
@@ -2766,6 +3301,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "팟캐스트는 1~4명의 화자를 지원하며 REST API와 MCP 문서도 있습니다.",
           "버전 1.16.0은 2026년 11월 29일에 출시되었습니다.",
           "인터페이스는 약 16개 언어로 제공됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "PromptQuorum은 Open Notebook을 직접 테스트하지 않았습니다. 내용은 저장소, 문서, 웹사이트를 2027년 1월 1일에 확인한 것입니다."
+          }
         ]
       },
       "getIt": {
@@ -2816,7 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최근 업데이트",
-            "Open Notebook": "2026년 12월 18일"
+            "Open Notebook": "2026년 12월 29일"
           },
           {
             "항목": "라이선스",
@@ -2882,11 +3423,53 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Open Notebook 설치하기",
+        "content": [
+          "**로컬 구성은 Docker에서 Open Notebook과 Ollama를 함께 실행합니다.**"
+        ],
+        "numberedItems": [
+          "Docker Desktop(macOS, Windows) 또는 Compose가 포함된 Docker Engine(Linux)을 설치합니다.",
+          "[저장소](https://github.com/lfnovo/open-notebook)에서 docker-compose.yml을 받고 .env 파일의 OPEN_NOTEBOOK_ENCRYPTION_KEY에 긴 임의 값을 넣습니다.",
+          "docker-compose.override.yml에 Ollama 서비스를 추가하고 docker compose up -d를 실행합니다([로컬 빠른 시작](https://github.com/lfnovo/open-notebook/blob/main/docs/0-START-HERE/quick-start-local.md)).",
+          "qwen3와 nomic-embed-text처럼 채팅 모델과 임베딩 모델을 내려받습니다.",
+          "http://localhost:8502를 열고 기본 URL http://ollama:11434로 Ollama를 추가한 뒤 Auto-assign Defaults를 누릅니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "items": [
+          "로컬 빠른 시작에 따르면 RAM 8GB 이상과 모델용 수 GB의 디스크가 필요합니다.",
+          "GPU를 설정하지 않으면 로컬 모델은 CPU에서 돌아 작은 모델도 클라우드보다 느립니다.",
+          "사양이 낮은 PC에는 llama3.2(약 2GB)나 gemma3:1b를 안내합니다."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "items": [
+          "**리서치 채팅:** PDF, 웹페이지, 영상을 노트북에 넣고 출처가 달린 답을 받습니다.",
+          "**오디오 브리핑:** 노트를 1~4명 화자의 팟캐스트로 만듭니다.",
+          "**자동화:** REST API나 MCP 연동으로 노트북을 다룹니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**Ollama 주소에 localhost 사용:** 컨테이너 안에서는 http://ollama:11434를 써야 합니다.",
+          "**모델을 받지 않음:** 자동으로 받지 않으며 채팅과 임베딩 모델이 필요합니다.",
+          "**공유 네트워크에 포트 개방:** 127.0.0.1에 바인딩하거나 OPEN_NOTEBOOK_PASSWORD를 설정하세요.",
+          "**Ollama 로컬 음성 기대:** 음성 모델이 없습니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**자체 호스팅은 데이터를 내 서버에 두지만, 외부로 나가는 범위는 모델이 어디서 실행되는지에 달려 있습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          ""
         ],
         "items": [
           "로컬 모델을 쓰면 아무것도 기기를 벗어나지 않는다고 README는 밝힙니다. 클라우드 제공업체는 전송된 텍스트를 받습니다.",
@@ -2986,5 +3569,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

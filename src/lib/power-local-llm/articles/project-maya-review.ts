@@ -1,11 +1,11 @@
-// Project Maya Review: local inference engine for large MoE models. Slug: project-maya-review. Sources read 2026-12-25, no hands-on testing: mayaengine.dev, GitHub README, SECURITY.md, LICENSES.md, releases.
+// Project Maya Review: local inference engine for large MoE models. Slug: project-maya-review. Sources read 2027-01-01 (v2.0.0), no hands-on testing: mayaengine.dev, GitHub README, SECURITY.md, LICENSES.md, releases.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
@@ -13,17 +13,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-25",
     "originalSource": "https://mayaengine.dev",
     "nugget": {
-      "angle": "needs RAM, not just VRAM",
-      "fact": "The 8 GB VRAM entry point is only the GPU part: the model tables list combined RAM and VRAM from about 48 GB to 224 GB for many files.",
-      "sourceUrl": "https://github.com/mw00/project-maya/blob/main/README.md",
-      "readDate": "2026-12-25"
+      "angle": "up to 748B models on your own GPU",
+      "fact": "The README says Maya keeps the most used experts on the GPU, the next ones in RAM and the rest on the NVMe SSD, and runs models up to 748B parameters.",
+      "sourceUrl": "https://github.com/mw00/MayaEngine",
+      "readDate": "2027-01-01"
     },
     "theme": "Overview & Reference",
-    "title": "Project Maya Needs RAM, Not Just VRAM: Check First",
-    "seoTitle": "Project Maya Needs RAM, Not Just VRAM: Check First",
-    "intro": "Project Maya (MayaEngine) is a free engine that runs large mixture-of-experts models on your own GPU, RAM and SSD. PromptQuorum has not installed or tested it; this review uses the maker's own pages.",
-    "metaDescription": "Project Maya is a free engine for running 26B to 748B models at home. An 8 GB card is only part of it: check RAM, disk, API key and licence first.",
-    "twitterDescription": "Project Maya runs very large open models on home hardware. The 8 GB VRAM figure is only part of the bill. Check this first.",
+    "title": "Project Maya Review: Run Up to 748B Models on Your Own GPU",
+    "seoTitle": "Project Maya Review (MayaEngine): 748B Models at Home",
+    "intro": "Project Maya, now published as MayaEngine, is a free open-source engine that runs large mixture-of-experts models on your own GPU, RAM and SSD. This review covers installation, memory needs, supported models and alternatives.",
+    "metaDescription": "Project Maya review: MayaEngine 2.0 runs open models up to 748B on your GPU, RAM and SSD, with installers for Linux and Windows. Setup and memory needs.",
+    "twitterDescription": "Project Maya review: MayaEngine 2.0 runs very large open models on your own GPU, RAM and SSD. Setup, memory needs and alternatives.",
     "audience": "People with a gaming or workstation PC who want to run very large open models and need to know the real memory and setup cost.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -47,15 +47,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya (version 1.2.41, released 25 December 2026) is a free, mostly MIT-licensed engine that splits large open models across graphics memory, system RAM and an NVMe SSD.** **Entry starts at 8 GB of VRAM, but the model decides how much RAM you also need.**",
+    "leadAnswerBlock": "**Project Maya runs open models of up to 748 billion parameters on your own GPU: according to the project, it keeps the busiest parts of a model on the graphics card, the next ones in RAM and the rest on an NVMe SSD.** Version 2.0.0 (31 December 2026), published as MayaEngine, is free and comes with installers for Linux and Windows.",
     "quickAnswerTop": {
       "en": {
         "question": "Is an 8 GB graphics card enough for Project Maya?",
-        "answer": "Only for some setups. The project says it runs from 8 GB of VRAM, while its model tables list combined RAM and VRAM from tens of gigabytes to more than 200 GB.",
+        "answer": "Yes for some models: the project lists Mistral 5 Nano Maya-XS for an 8 GB GPU with 24 to 32 GB of RAM, and Hy4.1-Flash for cards from 8 GB with about 56 to 64 GB of RAM and VRAM together.",
         "bullets": [
-          "You build it from source with a setup script; there is no installer to download.",
+          "Standalone installers for Linux and Windows since version 2.0.0.",
           "Chat in the browser or connect tools over OpenAI- and Anthropic-compatible APIs.",
-          "Model files run from tens to hundreds of gigabytes.",
+          "Six model families from 26B to 748B parameters.",
           "The server listens only on your own PC unless you change the host."
         ],
         "updatedDate": "2026-12"
@@ -83,8 +83,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Set Up MayaEngine",
+        "anchor": "setup"
+      },
+      {
+        "label": "Supported Local Models",
+        "anchor": "local-models"
+      },
+      {
         "label": "Features",
         "anchor": "key-features"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Privacy",
@@ -119,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya is a local server and browser interface for running very large open models on consumer and workstation GPUs."
+            "text": "Project Maya (MayaEngine) is a local server and browser interface for running very large open models on consumer and workstation GPUs."
           },
           {
             "type": "plain-terms",
@@ -127,43 +143,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 1.2.41 was published on 25 December 2026, so no stale-project warning applies.",
-          "Hardware: NVIDIA and AMD are the main targets; Intel Arc is a preview and Apple Silicon is experimental.",
-          "Licence: MIT, except the Qwen4 and Mistral 5 Nano engines, which use the Project Maya Attribution License 1.0.",
-          "Price: free; the maker asks for sponsorship but lists no paid plan."
+          "Maintenance: version 2.0.0 was published on 31 December 2026.",
+          "Hardware: NVIDIA and AMD are the main targets; Intel Arc is a preview.",
+          "Licence: engine and model modules Apache-2.0, app MIT; model weights keep their own terms.",
+          "Price: free; the maker asks for sponsorship and offers optional paid services."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Sources read on 25 December 2026; PromptQuorum has not installed or tested Project Maya."
+            "text": "PromptQuorum has not hands-on tested Project Maya. The facts here come from the project's repository and website, read on 1 January 2027."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Before You Install Project Maya",
-        "content": "**Look up your exact model in the memory tables before you download anything, because the files are very large.**",
+        "content": "**Look up your exact model in the memory table before you download anything, because the files are very large.**",
         "items": [
-          "Memory: per the [README](https://github.com/mw00/project-maya/blob/main/README.md), GLM-5.3-Flash Maya-XS needs a 73.4 GB file and 64 GB of RAM plus a 24 GB card; the recommended DeepSeek V4.1 file is 283 GB with about 128 GB of RAM and VRAM.",
-          "Network: the [security notes](https://github.com/mw00/project-maya/blob/main/SECURITY.md) say the server listens on this PC only and sets no API key by default. Set a key before opening it to your network.",
-          "Modified weights: the README offers opt-in refusal ablation for some models and one GLM file edited by a third party. Leave both alone unless you want that behaviour.",
-          "Alternatives: [KoboldCpp](/power-local-llm/koboldcpp-review) or [Ollama](/power-local-llm/ollama-review) for ordinary-sized models, [exo](/power-local-llm/exo-review) to pool several machines.",
-          "What this page adds: memory examples, platform maturity, network defaults and licence exceptions together."
+          "Memory: per the [README](https://github.com/mw00/MayaEngine), GLM-5.3-Flash Maya-XS is a 73.4 GB file for PCs with 64 GB of RAM and a 24 GB card; DeepSeek V4.1 1214 Maya-XS is 283 GB with about 121 GB of memory.",
+          "Network: the [security notes](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) say the server listens on this PC only and sets no API key by default. Set a key before opening it to your network.",
+          "Upgrading: version 2.0.0 drops some older models and macOS Metal. Stay on v1.2.48 if you need them."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "What Is Project Maya?",
         "content": [
-          "**Project Maya is an inference engine with a browser dashboard for mixture-of-experts models from 26B to 748B parameters.** It serves chat, a live monitor, settings and a model download page at a local address, port 8080.",
-          "Coding agents and other clients can connect through OpenAI, Anthropic and Responses APIs or an Ollama-style model API. It also takes images, PDFs and documents on supported models and can connect MCP servers."
+          "**Project Maya is an inference engine with a browser dashboard for six mixture-of-experts model families from 26B to 748B parameters.** It serves chat, a live monitor, settings and a model page at a local address, port 8080.",
+          "Coding agents and other clients connect through OpenAI- and Anthropic-compatible APIs with tool calls. Supported models can read pictures."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Get It",
         "content": [
-          "**You clone the repository and run the setup script on your own machine.**"
+          "**Download the installer for your system from GitHub Releases, or run the setup script from a source checkout.**"
         ],
         "columns": [
           "Option",
@@ -172,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Download",
-            "How to get it": "[Repository and quick start](https://github.com/mw00/project-maya#quick-start); Linux: ./setup.sh, Windows: START-MAYA.bat"
+            "How to get it": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh or MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "Option": "Price",
@@ -184,21 +198,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Privacy policy",
-            "How to get it": "No separate page found; the [security notes](https://github.com/mw00/project-maya/blob/main/SECURITY.md) list every network connection"
+            "How to get it": "The [security notes](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) list the network connections"
           },
           {
             "Option": "Source code",
-            "How to get it": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "How to get it": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "A terminal is required to install it. Releases carry no installer files. Setup asks before it downloads model files, and the first build time depends on the hardware and model."
+        "note": "The installers verify the signed release index and file hashes, according to the project. Model files are downloaded separately and are large."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "Requirements",
         "content": [
-          "**The project asks for a supported GPU, a fast SSD and more system RAM than a typical PC has for the larger models.**"
+          "**The project asks for a supported GPU, a fast NVMe SSD and enough RAM and VRAM together for your model.**"
         ],
         "columns": [
           "Item",
@@ -211,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "AMD",
-            "What the sources say": "RX 7900 XT/XTX, RX 9070 and listed others"
+            "What the sources say": "RX 7900 XT/XTX, RX 9070, Strix Halo and others"
           },
           {
             "Item": "Intel Arc",
@@ -219,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "System RAM",
-            "What the sources say": "Start with 32 GB, more for big models"
+            "What the sources say": "32 GB runs it; more is faster"
           },
           {
             "Item": "Software",
@@ -227,15 +241,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up MayaEngine",
+        "content": [
+          "**Install, pick a model that fits, then launch the local server.**"
+        ],
+        "numberedItems": [
+          "Download the Linux or Windows installer from [GitHub Releases](https://github.com/mw00/MayaEngine/releases) and run it; the setup wizard starts.",
+          "Pick a model and a Maya quant that fit your RAM and VRAM; the setup downloads it after asking.",
+          "Start the server with ./maya.sh launch (Windows: START-MAYA.bat launch).",
+          "Open http://127.0.0.1:8080 in your browser, or point a client at the API."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Supported Local Models",
+        "content": [
+          "**Version 2.0.0 runs six model families on your own hardware.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash (321B) and DeepSeek-V4.1-Flash (748B).",
+          "Hy4.1-Flash and Hy4-Flash (220B), Mistral 5 Nano (95B).",
+          "Qwen4-35B-A3B and Inkling 2 Mini (26B).",
+          "Every model’s weights carry their own licence terms; read them before use."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features",
         "items": [
-          "**Setup picker.** The script suggests a model file that fits the PC.",
-          "**Turbo and loop guard.** One switch trades some quality for speed; a guard stops repetition on supported models.",
+          "**Setup wizard.** It checks the PC and installs nothing system-wide.",
           "**Parallel requests.** Supported setups serve up to eight at once.",
-          "**Multiple GPUs.** Layers can be split across cards, within engine limits.",
-          "**Importing files.** Existing model files can be imported instead of downloaded again."
+          "**Multiple GPUs.** Several cards can share one model.",
+          "**Model files.** Supported local weights can be linked instead of downloaded again.",
+          "**Rollback.** A previous v2 release can be restored from the command line."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Coding agent backend:** point a tool that speaks the OpenAI or Anthropic API at the local server.",
+          "**Several sessions:** supported setups answer up to eight requests at once, according to the project.",
+          "**Share at home:** open the server to your network with an API key."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Too little free RAM:** the project says answers are slow with a busy SSD when RAM for the experts runs short; close programs or add RAM.",
+          "**Windows answers suddenly slower:** the card is too full and Windows moves GPU memory to RAM; leave more VRAM free in the Models settings.",
+          "**Port 8080 in use:** Maya may already be running, or start it with --port 8081.",
+          "**Opening the server without a key:** set --api-key before using --host 0.0.0.0."
         ]
       },
       "privacy": {
@@ -248,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "These are the maker's statements. PromptQuorum has not inspected the engine's network traffic."
+            "text": "These are the maker's statements about what Maya contacts on the network."
           }
         ]
       },
@@ -282,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Simple runtime with a large model library"
           }
         ],
-        "note": "None of these was tested against Project Maya; check each project page before choosing."
+        "note": "Check each project page before choosing."
       },
       "faq": {
         "id": "faq",
@@ -290,36 +349,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Does Project Maya run on a Mac?",
-            "a": "Only experimentally on Apple Silicon. The maker says Macs are so far tested only on virtual Macs on GitHub."
+            "a": "Not in version 2.0.0: macOS Metal is not included. The legacy experimental build for Apple Silicon is in v1.2.48."
           },
           {
             "q": "Can it run on a CPU alone?",
-            "a": "The README names a CPU fallback for Qwen4-35B-A3B only."
+            "a": "The README lists CPU support for Qwen4-35B-A3B."
           },
           {
-            "q": "Is there a Docker image?",
-            "a": "The README says there is no official image; a build recipe is in its documentation."
+            "q": "How do I update it?",
+            "a": "Version 2.0.0 updates from the command line with ./maya.sh update --index URL, or from an offline bundle with ./setup.sh --from bundle.zip."
           },
           {
             "q": "How do I report a slow or wrong answer?",
-            "a": "Run the report option right after the problem, review the text file and attach it to a GitHub issue."
+            "a": "Run ./maya.sh --bench-export maya-report.json to capture a hardware and settings snapshot, check it and attach it to a GitHub issue."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Project Maya is a fast-moving project for people who already have serious memory and are comfortable building software. Check the memory table first, keep the server local or set an API key, and read the licence if you plan to reuse the Qwen4 or Mistral engines. PromptQuorum has not tested its speed or output quality."
+        "content": "Project Maya is a strong pick if you want to run very large open models at home and have the memory and NVMe space for them: one engine, installers for Linux and Windows, and OpenAI- and Anthropic-compatible APIs. Check the memory table first and set an API key before opening the server."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
           "[MayaEngine website](https://mayaengine.dev/)",
-          "[Project Maya repository and README](https://github.com/mw00/project-maya)",
-          "[Security notes and network connections](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[Licences](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[Releases](https://github.com/mw00/project-maya/releases)"
+          "[Project Maya repository and README](https://github.com/mw00/MayaEngine)",
+          "[Security notes and network connections](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[Licences](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[Releases](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -336,13 +395,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya Needs RAM, Not Just VRAM: Check First",
-      "description": "Project Maya is a free engine for running 26B to 748B models at home. An 8 GB card is only part of it: check RAM, disk, API key and licence first.",
+      "headline": "Project Maya Review: Run Up to 748B Models on Your Own GPU",
+      "description": "Project Maya review: MayaEngine 2.0 runs open models up to 748B on your GPU, RAM and SSD, with installers for Linux and Windows. Setup and memory needs.",
       "url": "https://www.promptquorum.com/power-local-llm/project-maya-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -391,18 +472,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya braucht RAM, nicht nur VRAM: erst prüfen",
-    "seoTitle": "Project Maya braucht RAM, nicht nur VRAM: erst prüfen",
-    "intro": "Project Maya (MayaEngine) ist eine kostenlose Engine, die große Mixture-of-Experts-Modelle auf eigener GPU, RAM und SSD ausführt. PromptQuorum hat sie nicht installiert oder getestet; das Review stützt sich auf die Angaben des Anbieters.",
-    "metaDescription": "Project Maya ist eine kostenlose Engine für Modelle von 26B bis 748B zu Hause. Eine 8-GB-Karte reicht nicht allein: RAM, Platz und Lizenz prüfen.",
-    "twitterDescription": "Project Maya führt sehr große offene Modelle auf Heimhardware aus. Die 8 GB VRAM sind nur ein Teil der Rechnung.",
+    "title": "Project Maya Rezension: Modelle bis 748B auf eigener GPU",
+    "seoTitle": "Project Maya Rezension (MayaEngine): 748B zuhause",
+    "intro": "Project Maya, jetzt als MayaEngine veröffentlicht, ist eine kostenlose Open-Source-Engine, die große Mixture-of-Experts-Modelle auf eigener GPU, RAM und SSD ausführt. Diese Rezension behandelt Installation, Speicherbedarf, Modelle und Alternativen.",
+    "metaDescription": "Project Maya Rezension: MayaEngine 2.0 führt Modelle bis 748B auf GPU, RAM und SSD aus, mit Installern für Linux und Windows. Einrichtung und Speicher.",
+    "twitterDescription": "Project Maya Rezension: MayaEngine 2.0 führt sehr große offene Modelle auf eigener GPU, RAM und SSD aus. Einrichtung, Speicherbedarf, Alternativen.",
     "audience": "Menschen mit Gaming- oder Workstation-PC, die sehr große offene Modelle ausführen wollen und den echten Speicher- und Einrichtungsaufwand kennen müssen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -426,16 +507,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya (Version 1.2.41, veröffentlicht am 25. Dezember 2026) ist eine kostenlose, überwiegend MIT-lizenzierte Engine, die große offene Modelle auf Grafikspeicher, Arbeitsspeicher und NVMe-SSD verteilt.** **Der Einstieg beginnt bei 8 GB VRAM, doch das Modell bestimmt, wie viel RAM Sie zusätzlich brauchen.**",
+    "leadAnswerBlock": "**Project Maya führt offene Modelle mit bis zu 748 Milliarden Parametern auf Ihrer eigenen GPU aus: Laut Projekt bleiben die meistgenutzten Teile auf der Grafikkarte, die nächsten im RAM und der Rest auf einer NVMe-SSD.** Version 2.0.0 (31. Dezember 2026), als MayaEngine veröffentlicht, ist kostenlos und bringt Installer für Linux und Windows mit.",
     "quickAnswerTop": {
       "de": {
-        "question": "Reicht eine 8-GB-Grafikkarte für Project Maya?",
-        "answer": "Nur für manche Konfigurationen. Das Projekt nennt 8 GB VRAM als Untergrenze, die Modelltabellen führen aber RAM plus VRAM von einigen Dutzend bis über 200 GB.",
+        "question": "Reicht eine Grafikkarte mit 8 GB für Project Maya?",
+        "answer": "Für einige Modelle ja: Das Projekt nennt Mistral 5 Nano Maya-XS für eine 8-GB-GPU mit 24 bis 32 GB RAM und Hy4.1-Flash für Karten ab 8 GB mit etwa 56 bis 64 GB RAM plus VRAM.",
         "bullets": [
-          "Sie bauen die Software mit einem Setup-Skript aus dem Quellcode; einen Installer gibt es nicht.",
+          "Seit Version 2.0.0 eigene Installer für Linux und Windows.",
           "Chat im Browser oder Anbindung über OpenAI- und Anthropic-kompatible APIs.",
-          "Modelldateien umfassen Dutzende bis Hunderte Gigabyte.",
-          "Der Server lauscht nur auf Ihrem PC, solange Sie den Host nicht ändern."
+          "Sechs Modellfamilien von 26B bis 748B Parametern.",
+          "Der Server ist nur auf dem eigenen PC erreichbar, solange Sie den Host nicht ändern."
         ],
         "updatedDate": "2026-12"
       }
@@ -462,8 +543,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "MayaEngine einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Unterstützte lokale Modelle",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -498,51 +595,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya ist ein lokaler Server mit Browseroberfläche, um sehr große offene Modelle auf Consumer- und Workstation-GPUs auszuführen."
+            "text": "Project Maya (MayaEngine) ist ein lokaler Server mit Browser-Oberfläche für sehr große offene Modelle auf Consumer- und Workstation-GPUs."
           },
           {
             "type": "plain-terms",
-            "text": "Die am häufigsten genutzten Teile eines großen Modells liegen auf der Grafikkarte, der Rest im Speicher oder auf einer schnellen SSD. So läuft auch ein Modell, das nicht auf die Karte passt."
+            "text": "Die meistgenutzten Teile eines großen Modells bleiben auf der Grafikkarte, der Rest im Arbeitsspeicher oder auf einer schnellen SSD; so läuft auch ein Modell, das nicht auf die Karte passt."
           }
         ],
         "items": [
-          "Pflege: Version 1.2.41 erschien am 25. Dezember 2026, daher gilt keine Warnung vor einem stillstehenden Projekt.",
-          "Hardware: NVIDIA und AMD stehen im Mittelpunkt; Intel Arc ist eine Vorschau, Apple Silicon experimentell.",
-          "Lizenz: MIT, ausgenommen die Qwen4- und Mistral-5-Nano-Engines unter der Project Maya Attribution License 1.0.",
-          "Preis: kostenlos; der Entwickler bittet um Sponsoring, nennt aber keinen Bezahltarif."
+          "Pflege: Version 2.0.0 erschien am 31. Dezember 2026.",
+          "Hardware: NVIDIA und AMD sind die Hauptziele; Intel Arc ist eine Vorschau.",
+          "Lizenz: Engine und Modellmodule Apache-2.0, App MIT; Modellgewichte behalten eigene Bedingungen.",
+          "Preis: kostenlos; der Entwickler bittet um Sponsoring und bietet optionale Bezahldienste."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Quellen gelesen am 25. Dezember 2026; PromptQuorum hat Project Maya weder installiert noch getestet."
+            "text": "PromptQuorum hat Project Maya nicht selbst getestet. Die Angaben stammen aus Repository und Website des Projekts, gelesen am 1. Januar 2027."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Bevor Sie Project Maya installieren",
-        "content": "**Prüfen Sie Ihr Modell in den Speichertabellen, bevor Sie etwas herunterladen, denn die Dateien sind sehr groß.**",
+        "content": "**Suchen Sie Ihr Modell in der Speichertabelle, bevor Sie etwas laden; die Dateien sind sehr groß.**",
         "items": [
-          "Speicher: Laut [README](https://github.com/mw00/project-maya/blob/main/README.md) braucht GLM-5.3-Flash Maya-XS eine 73,4-GB-Datei sowie 64 GB RAM plus eine 24-GB-Karte; die empfohlene DeepSeek-V4.1-Datei ist 283 GB groß und braucht etwa 128 GB RAM und VRAM.",
-          "Netzwerk: Laut [Sicherheitshinweisen](https://github.com/mw00/project-maya/blob/main/SECURITY.md) lauscht der Server nur auf diesem PC und setzt standardmäßig keinen API-Schlüssel. Vergeben Sie einen, bevor Sie ihn im Netzwerk öffnen.",
-          "Veränderte Gewichte: Das README bietet für manche Modelle eine optionale Refusal Ablation und eine von Dritten bearbeitete GLM-Datei. Lassen Sie beides, wenn Sie dieses Verhalten nicht wollen.",
-          "Alternativen: [KoboldCpp](/de/power-local-llm/koboldcpp-review) oder [Ollama](/de/power-local-llm/ollama-review) für Modelle normaler Größe, [exo](/de/power-local-llm/exo-review), um mehrere Rechner zu bündeln.",
-          "Was diese Seite ergänzt: Speicherbeispiele, Reifegrad der Plattformen, Netzwerk-Voreinstellungen und Lizenzausnahmen an einer Stelle."
+          "Speicher: Laut [README](https://github.com/mw00/MayaEngine) ist GLM-5.3-Flash Maya-XS eine 73,4-GB-Datei für PCs mit 64 GB RAM und einer 24-GB-Karte; DeepSeek V4.1 1214 Maya-XS hat 283 GB bei etwa 121 GB Speicher.",
+          "Netzwerk: Laut [Sicherheitshinweisen](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) lauscht der Server nur auf diesem PC und setzt standardmäßig keinen API-Schlüssel. Setzen Sie einen, bevor Sie ihn fürs Netz öffnen.",
+          "Upgrade: Version 2.0.0 entfernt einige ältere Modelle und macOS Metal. Bleiben Sie bei v1.2.48, wenn Sie diese brauchen."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "Was ist Project Maya?",
         "content": [
-          "**Project Maya ist eine Inferenz-Engine mit Browser-Dashboard für Mixture-of-Experts-Modelle von 26B bis 748B Parametern.** Sie bietet Chat, einen Live-Monitor, Einstellungen und eine Seite zum Modell-Download unter einer lokalen Adresse, Port 8080.",
-          "Coding-Agenten und andere Clients verbinden sich über OpenAI-, Anthropic- und Responses-APIs oder eine Modell-API im Ollama-Stil. Bei unterstützten Modellen nimmt sie auch Bilder, PDFs und Dokumente an und kann MCP-Server einbinden."
+          "**Project Maya ist eine Inferenz-Engine mit Browser-Dashboard für sechs Mixture-of-Experts-Modellfamilien von 26B bis 748B Parametern.** Chat, Live-Monitor, Einstellungen und Modellseite laufen lokal auf Port 8080.",
+          "Coding-Agenten und andere Clients verbinden sich über OpenAI- und Anthropic-kompatible APIs mit Tool-Aufrufen. Unterstützte Modelle lesen auch Bilder."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Download",
         "content": [
-          "**Sie klonen das Repository und starten das Setup-Skript auf Ihrem Rechner.**"
+          "**Laden Sie den Installer für Ihr System von GitHub Releases oder starten Sie das Setup-Skript aus dem Quellcode.**"
         ],
         "columns": [
           "Option",
@@ -551,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Download",
-            "So bekommen Sie es": "[Repository und Schnellstart](https://github.com/mw00/project-maya#quick-start); Linux: ./setup.sh, Windows: START-MAYA.bat"
+            "So bekommen Sie es": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh oder MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "Option": "Preis",
@@ -563,21 +658,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Datenschutzerklärung",
-            "So bekommen Sie es": "Keine eigene Seite gefunden; die [Sicherheitshinweise](https://github.com/mw00/project-maya/blob/main/SECURITY.md) nennen alle Netzwerkverbindungen"
+            "So bekommen Sie es": "Die [Sicherheitshinweise](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) listen die Netzwerkverbindungen"
           },
           {
             "Option": "Quellcode",
-            "So bekommen Sie es": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "So bekommen Sie es": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "Zur Installation ist ein Terminal nötig. Die Releases enthalten keine Installationsdateien. Das Setup fragt vor dem Modell-Download nach; die Dauer des ersten Builds hängt von Hardware und Modell ab."
+        "note": "Die Installer prüfen laut Projekt den signierten Release-Index und die Datei-Hashes. Modelldateien werden separat geladen und sind groß."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "Voraussetzungen",
         "content": [
-          "**Verlangt werden eine unterstützte GPU, eine schnelle SSD und für große Modelle mehr RAM, als ein üblicher PC hat.**"
+          "**Das Projekt verlangt eine unterstützte GPU, eine schnelle NVMe-SSD und genug RAM plus VRAM für Ihr Modell.**"
         ],
         "columns": [
           "Punkt",
@@ -590,7 +685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "AMD",
-            "Was die Quellen sagen": "RX 7900 XT/XTX, RX 9070 und weitere"
+            "Was die Quellen sagen": "RX 7900 XT/XTX, RX 9070, Strix Halo u. a."
           },
           {
             "Punkt": "Intel Arc",
@@ -598,7 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Arbeitsspeicher",
-            "Was die Quellen sagen": "Ab 32 GB, für große Modelle mehr"
+            "Was die Quellen sagen": "32 GB reichen; mehr ist schneller"
           },
           {
             "Punkt": "Software",
@@ -606,15 +701,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "MayaEngine einrichten",
+        "content": [
+          "**Installieren, ein passendes Modell wählen und den lokalen Server starten.**"
+        ],
+        "numberedItems": [
+          "Linux- oder Windows-Installer von [GitHub Releases](https://github.com/mw00/MayaEngine/releases) laden und ausführen; der Assistent startet.",
+          "Modell und Maya-Quant passend zu RAM und VRAM wählen; das Setup lädt es nach Rückfrage.",
+          "Server mit ./maya.sh launch starten (Windows: START-MAYA.bat launch).",
+          "http://127.0.0.1:8080 im Browser öffnen oder einen Client mit der API verbinden."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützte lokale Modelle",
+        "content": [
+          "**Version 2.0.0 führt sechs Modellfamilien auf eigener Hardware aus.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash (321B) und DeepSeek-V4.1-Flash (748B).",
+          "Hy4.1-Flash und Hy4-Flash (220B), Mistral 5 Nano (95B).",
+          "Qwen4-35B-A3B und Inkling 2 Mini (26B).",
+          "Die Gewichte haben eigene Lizenzbedingungen; lesen Sie diese vor der Nutzung."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funktionen",
         "items": [
-          "**Modellauswahl.** Das Skript schlägt eine passende Modelldatei für den PC vor.",
-          "**Turbo und Schleifenschutz.** Ein Schalter tauscht etwas Qualität gegen Tempo; ein Schutz stoppt Wiederholungen bei unterstützten Modellen.",
-          "**Parallele Anfragen.** Unterstützte Konfigurationen bedienen bis zu acht gleichzeitig.",
-          "**Mehrere GPUs.** Layer lassen sich im Rahmen der Engine auf Karten verteilen.",
-          "**Import.** Vorhandene Modelldateien können übernommen statt neu geladen werden."
+          "**Setup-Assistent.** Er prüft den PC und installiert nichts systemweit.",
+          "**Parallele Anfragen.** Unterstützte Setups bedienen bis zu acht gleichzeitig.",
+          "**Mehrere GPUs.** Mehrere Karten teilen sich ein Modell.",
+          "**Modelldateien.** Vorhandene Gewichte lassen sich verknüpfen statt neu laden.",
+          "**Rollback.** Eine frühere v2-Version lässt sich per Kommandozeile wiederherstellen."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Backend für Coding-Agenten:** ein Tool mit OpenAI- oder Anthropic-API auf den lokalen Server richten.",
+          "**Mehrere Sitzungen:** Unterstützte Setups beantworten laut Projekt bis zu acht Anfragen gleichzeitig.",
+          "**Im Heimnetz teilen:** den Server mit API-Schlüssel fürs Netz öffnen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Zu wenig freier RAM:** Laut Projekt wird es langsam und die SSD dauerhaft belastet, wenn RAM für die Experts fehlt; Programme schließen oder RAM ergänzen.",
+          "**Windows plötzlich langsamer:** Die Karte ist zu voll und Windows lagert GPU-Speicher ins RAM aus; in den Modell-Einstellungen mehr VRAM frei lassen.",
+          "**Port 8080 belegt:** Maya läuft eventuell schon, sonst mit --port 8081 starten.",
+          "**Server ohne Schlüssel öffnen:** --api-key setzen, bevor Sie --host 0.0.0.0 nutzen."
         ]
       },
       "privacy": {
@@ -627,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Das sind Angaben des Anbieters. PromptQuorum hat den Netzwerkverkehr der Engine nicht untersucht."
+            "text": "Das sind die Angaben des Entwicklers dazu, welche Netzwerkverbindungen Maya aufbaut."
           }
         ]
       },
@@ -661,44 +801,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Einfache Laufzeit mit großer Modellbibliothek"
           }
         ],
-        "note": "Keine dieser Lösungen wurde gegen Project Maya getestet; prüfen Sie vor der Wahl die jeweilige Projektseite."
+        "note": "Prüfen Sie vor der Wahl die jeweilige Projektseite."
       },
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
         "faqs": [
           {
-            "q": "Läuft Project Maya auf einem Mac?",
-            "a": "Auf Apple Silicon nur experimentell. Der Entwickler sagt, Macs seien bislang nur auf virtuellen Macs bei GitHub getestet."
+            "q": "Läuft Project Maya auf dem Mac?",
+            "a": "Nicht in Version 2.0.0: macOS Metal ist nicht enthalten. Der ältere experimentelle Build für Apple Silicon steckt in v1.2.48."
           },
           {
-            "q": "Läuft es nur mit der CPU?",
-            "a": "Das README nennt einen CPU-Ausweichweg nur für Qwen4-35B-A3B."
+            "q": "Läuft es nur auf der CPU?",
+            "a": "Die README nennt CPU-Unterstützung für Qwen4-35B-A3B."
           },
           {
-            "q": "Gibt es ein Docker-Image?",
-            "a": "Laut README gibt es kein offizielles Image; eine Bauanleitung steht in der Dokumentation."
+            "q": "Wie aktualisiere ich es?",
+            "a": "Version 2.0.0 wird per Kommandozeile mit ./maya.sh update --index URL oder aus einem Offline-Paket mit ./setup.sh --from bundle.zip aktualisiert."
           },
           {
             "q": "Wie melde ich eine langsame oder falsche Antwort?",
-            "a": "Starten Sie direkt danach die Berichtsoption, prüfen Sie die Textdatei und hängen Sie sie an ein GitHub-Issue an."
+            "a": "Mit ./maya.sh --bench-export maya-report.json einen Hardware- und Einstellungsbericht erzeugen, prüfen und an ein GitHub-Issue hängen."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Project Maya ist ein schnell wachsendes Projekt für Menschen, die bereits viel Speicher haben und Software selbst bauen. Prüfen Sie zuerst die Speichertabelle, lassen Sie den Server lokal oder setzen Sie einen API-Schlüssel und lesen Sie die Lizenz, wenn Sie die Qwen4- oder Mistral-Engines weiterverwenden wollen. Tempo und Ausgabequalität hat PromptQuorum nicht getestet."
+        "content": "Project Maya ist eine starke Wahl, wenn Sie sehr große offene Modelle zuhause betreiben wollen und genug Speicher und NVMe-Platz haben: eine Engine, Installer für Linux und Windows sowie OpenAI- und Anthropic-kompatible APIs. Prüfen Sie zuerst die Speichertabelle und setzen Sie einen API-Schlüssel, bevor Sie den Server öffnen."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
           "[MayaEngine-Website](https://mayaengine.dev/)",
-          "[Project-Maya-Repository und README](https://github.com/mw00/project-maya)",
-          "[Sicherheitshinweise und Netzwerkverbindungen](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[Lizenzen](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[Releases](https://github.com/mw00/project-maya/releases)"
+          "[Project-Maya-Repository und README](https://github.com/mw00/MayaEngine)",
+          "[Sicherheitshinweise und Netzwerkverbindungen](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[Lizenzen](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[Releases](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -715,13 +855,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya braucht RAM, nicht nur VRAM: erst prüfen",
-      "description": "Project Maya ist eine kostenlose Engine für Modelle von 26B bis 748B zu Hause. Eine 8-GB-Karte reicht nicht allein: RAM, Platz und Lizenz prüfen.",
+      "headline": "Project Maya Rezension: Modelle bis 748B auf eigener GPU",
+      "description": "Project Maya Rezension: MayaEngine 2.0 führt Modelle bis 748B auf GPU, RAM und SSD aus, mit Installern für Linux und Windows. Einrichtung und Speicher.",
       "url": "https://www.promptquorum.com/de/power-local-llm/project-maya-review",
       "inLanguage": "de",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -770,18 +932,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya exige de la RAM, pas seulement de la VRAM",
-    "seoTitle": "Project Maya exige de la RAM, pas seulement de la VRAM",
-    "intro": "Project Maya (MayaEngine) est un moteur gratuit qui exécute de grands modèles à mélange d’experts sur votre GPU, votre RAM et votre SSD. PromptQuorum ne l’a ni installé ni testé ; cet avis repose sur les pages de l’éditeur.",
-    "metaDescription": "Project Maya est un moteur gratuit pour les modèles de 26B à 748B chez soi. Une carte de 8 Go ne suffit pas seule : vérifiez RAM, disque et licence.",
-    "twitterDescription": "Project Maya exécute de très grands modèles ouverts chez vous. Les 8 Go de VRAM ne sont qu’une partie de la facture.",
+    "title": "Project Maya : avis, des modèles jusqu’à 748B sur votre GPU",
+    "seoTitle": "Project Maya : avis, MayaEngine et modèles 748B",
+    "intro": "Project Maya, désormais publié sous le nom MayaEngine, est un moteur gratuit et open source qui exécute de grands modèles mixture-of-experts sur votre GPU, votre RAM et votre SSD. Cet avis couvre l’installation, la mémoire, les modèles et les alternatives.",
+    "metaDescription": "Avis Project Maya : MayaEngine 2.0 exécute des modèles ouverts jusqu’à 748B sur GPU, RAM et SSD, avec installateurs Linux et Windows. Mémoire et réglages.",
+    "twitterDescription": "Avis Project Maya : MayaEngine 2.0 exécute de très grands modèles ouverts sur votre GPU, RAM et SSD. Installation, mémoire, alternatives.",
     "audience": "Propriétaires d’un PC de jeu ou d’une station de travail qui veulent exécuter de très grands modèles ouverts et connaître le vrai coût en mémoire et en installation.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -805,16 +967,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya (version 1.2.41, publiée le 25 décembre 2026) est un moteur gratuit, en grande partie sous licence MIT, qui répartit de grands modèles ouverts entre mémoire graphique, RAM et SSD NVMe.** **L’entrée commence à 8 Go de VRAM, mais c’est le modèle qui fixe la RAM nécessaire en plus.**",
+    "leadAnswerBlock": "**Project Maya exécute sur votre propre GPU des modèles ouverts allant jusqu’à 748 milliards de paramètres : selon le projet, les parties les plus sollicitées restent sur la carte graphique, les suivantes en RAM et le reste sur un SSD NVMe.** La version 2.0.0 (31 décembre 2026), publiée sous le nom MayaEngine, est gratuite et fournit des installateurs Linux et Windows.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Une carte graphique de 8 Go suffit-elle ?",
-        "answer": "Seulement pour certaines configurations. Le projet annonce un minimum de 8 Go de VRAM, mais ses tableaux indiquent RAM plus VRAM de quelques dizaines à plus de 200 Go.",
+        "question": "Une carte graphique de 8 Go suffit-elle pour Project Maya ?",
+        "answer": "Oui pour certains modèles : le projet cite Mistral 5 Nano Maya-XS pour un GPU de 8 Go avec 24 à 32 Go de RAM, et Hy4.1-Flash à partir de cartes de 8 Go avec environ 56 à 64 Go de RAM et VRAM.",
         "bullets": [
-          "Vous compilez depuis le code source avec un script ; aucun installateur n’est proposé.",
-          "Discussion dans le navigateur ou outils reliés par des API compatibles OpenAI et Anthropic.",
-          "Les fichiers de modèles pèsent de dizaines à des centaines de gigaoctets.",
-          "Le serveur n’écoute que sur votre PC tant que vous ne changez pas l’hôte."
+          "Installateurs autonomes Linux et Windows depuis la version 2.0.0.",
+          "Chat dans le navigateur ou outils via des API compatibles OpenAI et Anthropic.",
+          "Six familles de modèles de 26B à 748B paramètres.",
+          "Le serveur n’écoute que votre PC tant que vous ne changez pas l’hôte."
         ],
         "updatedDate": "2026-12"
       }
@@ -841,8 +1003,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Installer MayaEngine",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modèles locaux pris en charge",
+        "anchor": "local-models"
+      },
+      {
         "label": "Fonctions",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -877,51 +1055,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya est un serveur local avec interface web pour exécuter de très grands modèles ouverts sur des GPU grand public ou professionnels."
+            "text": "Project Maya (MayaEngine) est un serveur local avec interface web pour exécuter de très grands modèles ouverts sur des GPU grand public ou de station de travail."
           },
           {
             "type": "plain-terms",
-            "text": "Les parties les plus sollicitées du modèle restent sur la carte graphique, le reste en mémoire ou sur un SSD rapide : un modèle trop gros pour la carte peut ainsi tourner."
+            "text": "Les parties les plus utilisées d’un grand modèle restent sur la carte graphique, le reste en mémoire ou sur un SSD rapide : un modèle qui ne tient pas sur la carte peut ainsi tourner."
           }
         ],
         "items": [
-          "Maintenance : la version 1.2.41 date du 25 décembre 2026, aucune alerte de projet à l’abandon ne s’applique.",
-          "Matériel : NVIDIA et AMD en priorité ; Intel Arc en préversion et Apple Silicon expérimental.",
-          "Licence : MIT, sauf les moteurs Qwen4 et Mistral 5 Nano sous Project Maya Attribution License 1.0.",
-          "Prix : gratuit ; l’auteur demande un parrainage mais n’affiche aucune offre payante."
+          "Maintenance : la version 2.0.0 est parue le 31 décembre 2026.",
+          "Matériel : NVIDIA et AMD sont les cibles principales ; Intel Arc est en préversion.",
+          "Licence : moteur et modules de modèles Apache-2.0, application MIT ; les poids gardent leurs propres conditions.",
+          "Prix : gratuit ; l’auteur sollicite du parrainage et propose des services payants facultatifs."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Sources consultées le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Project Maya."
+            "text": "PromptQuorum n’a pas testé Project Maya en pratique. Les informations viennent du dépôt et du site du projet, lus le 1er janvier 2027."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Avant d’installer Project Maya",
-        "content": "**Cherchez votre modèle dans les tableaux de mémoire avant tout téléchargement : les fichiers sont énormes.**",
+        "content": "**Cherchez votre modèle dans le tableau mémoire avant de télécharger, car les fichiers sont très volumineux.**",
         "items": [
-          "Mémoire : selon le [README](https://github.com/mw00/project-maya/blob/main/README.md), GLM-5.3-Flash Maya-XS demande un fichier de 73,4 Go, 64 Go de RAM et une carte de 24 Go ; le fichier DeepSeek V4.1 conseillé pèse 283 Go avec environ 128 Go de RAM et de VRAM.",
-          "Réseau : selon les [notes de sécurité](https://github.com/mw00/project-maya/blob/main/SECURITY.md), le serveur n’écoute que sur ce PC et ne définit aucune clé API par défaut. Définissez-en une avant de l’ouvrir au réseau.",
-          "Poids modifiés : le README propose pour certains modèles une ablation des refus en option et un fichier GLM retouché par un tiers. N’y touchez pas sans vouloir ce comportement.",
-          "Alternatives : [KoboldCpp](/fr/power-local-llm/koboldcpp-review) ou [Ollama](/fr/power-local-llm/ollama-review) pour des modèles de taille courante, [exo](/fr/power-local-llm/exo-review) pour réunir plusieurs machines.",
-          "Ce que cette page apporte : exemples de mémoire, maturité par plateforme, réglages réseau et exceptions de licence réunis."
+          "Mémoire : selon le [README](https://github.com/mw00/MayaEngine), GLM-5.3-Flash Maya-XS pèse 73,4 Go et vise des PC avec 64 Go de RAM et une carte de 24 Go ; DeepSeek V4.1 1214 Maya-XS pèse 283 Go pour environ 121 Go de mémoire.",
+          "Réseau : selon les [notes de sécurité](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md), le serveur n’écoute que ce PC et ne définit aucune clé API par défaut. Définissez-en une avant de l’ouvrir au réseau.",
+          "Mise à niveau : la 2.0.0 retire d’anciens modèles et macOS Metal. Restez en v1.2.48 si vous en avez besoin."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "Qu’est-ce que Project Maya ?",
         "content": [
-          "**Project Maya est un moteur d’inférence avec tableau de bord web pour des modèles à mélange d’experts de 26B à 748B paramètres.** Il propose discussion, moniteur en direct, réglages et page de téléchargement des modèles à une adresse locale, port 8080.",
-          "Les agents de code et autres clients se connectent par les API OpenAI, Anthropic et Responses ou une API de modèles façon Ollama. Sur les modèles compatibles, il accepte images, PDF et documents et peut relier des serveurs MCP."
+          "**Project Maya est un moteur d’inférence avec tableau de bord web pour six familles de modèles mixture-of-experts de 26B à 748B paramètres.** Chat, moniteur, réglages et page des modèles sont servis localement sur le port 8080.",
+          "Les agents de code et autres clients se connectent via des API compatibles OpenAI et Anthropic avec appels d’outils. Les modèles compatibles lisent les images."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Téléchargement",
         "content": [
-          "**Vous clonez le dépôt et lancez le script d’installation sur votre machine.**"
+          "**Téléchargez l’installateur de votre système sur GitHub Releases, ou lancez le script d’installation depuis les sources.**"
         ],
         "columns": [
           "Option",
@@ -930,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "Téléchargement",
-            "Comment l’obtenir": "[Dépôt et démarrage rapide](https://github.com/mw00/project-maya#quick-start) ; Linux : ./setup.sh, Windows : START-MAYA.bat"
+            "Comment l’obtenir": "[Releases](https://github.com/mw00/MayaEngine/releases) : maya-engine-2.0.0-linux-x86_64.sh ou MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "Option": "Prix",
@@ -942,21 +1118,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Politique de confidentialité",
-            "Comment l’obtenir": "Pas de page dédiée trouvée ; les [notes de sécurité](https://github.com/mw00/project-maya/blob/main/SECURITY.md) listent les connexions réseau"
+            "Comment l’obtenir": "Les [notes de sécurité](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) listent les connexions réseau"
           },
           {
             "Option": "Code source",
-            "Comment l’obtenir": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "Comment l’obtenir": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "Un terminal est nécessaire pour l’installer. Les releases ne contiennent aucun installateur. Le script demande confirmation avant de télécharger un modèle ; la première compilation dépend du matériel et du modèle."
+        "note": "Selon le projet, les installateurs vérifient l’index signé et les empreintes des fichiers. Les fichiers de modèles se téléchargent à part et sont volumineux."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "Configuration requise",
         "content": [
-          "**Il faut un GPU pris en charge, un SSD rapide et, pour les grands modèles, plus de RAM qu’un PC courant.**"
+          "**Le projet demande un GPU pris en charge, un SSD NVMe rapide et assez de RAM et de VRAM pour votre modèle.**"
         ],
         "columns": [
           "Élément",
@@ -969,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "AMD",
-            "Ce que disent les sources": "RX 7900 XT/XTX, RX 9070 et autres listés"
+            "Ce que disent les sources": "RX 7900 XT/XTX, RX 9070, Strix Halo, etc."
           },
           {
             "Élément": "Intel Arc",
@@ -977,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "RAM système",
-            "Ce que disent les sources": "32 Go au départ, plus pour les gros"
+            "Ce que disent les sources": "32 Go suffisent ; plus est plus rapide"
           },
           {
             "Élément": "Logiciel",
@@ -985,15 +1161,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer MayaEngine",
+        "content": [
+          "**Installez, choisissez un modèle adapté, puis lancez le serveur local.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installateur Linux ou Windows sur [GitHub Releases](https://github.com/mw00/MayaEngine/releases) et lancez-le ; l’assistant démarre.",
+          "Choisissez un modèle et un quant Maya adaptés à votre RAM et VRAM ; l’installation le télécharge après confirmation.",
+          "Démarrez le serveur avec ./maya.sh launch (Windows : START-MAYA.bat launch).",
+          "Ouvrez http://127.0.0.1:8080 ou connectez un client à l’API."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modèles locaux pris en charge",
+        "content": [
+          "**La version 2.0.0 exécute six familles de modèles sur votre matériel.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash (321B) et DeepSeek-V4.1-Flash (748B).",
+          "Hy4.1-Flash et Hy4-Flash (220B), Mistral 5 Nano (95B).",
+          "Qwen4-35B-A3B et Inkling 2 Mini (26B).",
+          "Les poids ont leurs propres licences : lisez-les avant usage."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions",
         "items": [
-          "**Choix du modèle.** Le script propose un fichier adapté au PC.",
-          "**Turbo et garde anti-boucle.** Un bouton échange un peu de qualité contre de la vitesse ; une garde stoppe les répétitions.",
-          "**Requêtes parallèles.** Certaines configurations en servent jusqu’à huit.",
-          "**Plusieurs GPU.** Les couches peuvent être réparties entre cartes, dans les limites du moteur.",
-          "**Import.** Des fichiers déjà présents peuvent être importés au lieu d’être retéléchargés."
+          "**Assistant d’installation.** Il vérifie le PC et n’installe rien à l’échelle du système.",
+          "**Requêtes parallèles.** Jusqu’à huit à la fois sur les configurations compatibles.",
+          "**Plusieurs GPU.** Plusieurs cartes se partagent un modèle.",
+          "**Fichiers de modèles.** Des poids déjà présents peuvent être liés sans nouveau téléchargement.",
+          "**Retour arrière.** Une version v2 précédente se restaure en ligne de commande."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Backend d’agent de code :** pointez un outil compatible OpenAI ou Anthropic vers le serveur local.",
+          "**Plusieurs sessions :** selon le projet, les configurations compatibles traitent jusqu’à huit requêtes à la fois.",
+          "**Partage à la maison :** ouvrez le serveur au réseau avec une clé API."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Trop peu de RAM libre :** selon le projet, tout ralentit avec un SSD très sollicité ; fermez des programmes ou ajoutez de la RAM.",
+          "**Windows soudain plus lent :** la carte est trop remplie et Windows déporte la mémoire GPU en RAM ; laissez plus de VRAM libre dans les réglages des modèles.",
+          "**Port 8080 occupé :** Maya tourne peut-être déjà, sinon utilisez --port 8081.",
+          "**Ouvrir le serveur sans clé :** définissez --api-key avant --host 0.0.0.0."
         ]
       },
       "privacy": {
@@ -1006,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Il s’agit des déclarations de l’éditeur. PromptQuorum n’a pas inspecté le trafic réseau du moteur."
+            "text": "Ce sont les déclarations de l’auteur sur les connexions réseau de Maya."
           }
         ]
       },
@@ -1040,7 +1261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Environnement simple avec grand catalogue"
           }
         ],
-        "note": "Aucune de ces solutions n’a été comparée en test à Project Maya ; consultez chaque page de projet avant de choisir."
+        "note": "Vérifiez la page de chaque projet avant de choisir."
       },
       "faq": {
         "id": "faq",
@@ -1048,36 +1269,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Project Maya fonctionne-t-il sur Mac ?",
-            "a": "Uniquement de façon expérimentale sur Apple Silicon. L’auteur indique que les Mac ne sont testés que sur des machines virtuelles GitHub."
+            "a": "Pas en version 2.0.0 : macOS Metal n’est pas inclus. L’ancienne version expérimentale Apple Silicon est dans la v1.2.48."
           },
           {
-            "q": "Peut-il tourner sur le seul processeur ?",
-            "a": "Le README ne cite un repli sur CPU que pour Qwen4-35B-A3B."
+            "q": "Peut-il tourner sur le seul CPU ?",
+            "a": "Le README indique la prise en charge du CPU pour Qwen4-35B-A3B."
           },
           {
-            "q": "Existe-t-il une image Docker ?",
-            "a": "Selon le README, il n’y a pas d’image officielle ; la documentation donne une recette."
+            "q": "Comment le mettre à jour ?",
+            "a": "La 2.0.0 se met à jour en ligne de commande avec ./maya.sh update --index URL, ou depuis un paquet hors ligne avec ./setup.sh --from bundle.zip."
           },
           {
             "q": "Comment signaler une réponse lente ou fausse ?",
-            "a": "Lancez aussitôt l’option de rapport, relisez le fichier texte et joignez-le à une issue GitHub."
+            "a": "Lancez ./maya.sh --bench-export maya-report.json pour capturer matériel et réglages, relisez le fichier et joignez-le à une issue GitHub."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Project Maya évolue vite et vise ceux qui disposent déjà de beaucoup de mémoire et savent compiler un logiciel. Vérifiez d’abord le tableau mémoire, gardez le serveur local ou fixez une clé API, et lisez la licence si vous comptez réutiliser les moteurs Qwen4 ou Mistral. PromptQuorum n’a testé ni la vitesse ni la qualité."
+        "content": "Project Maya est un choix solide pour exécuter chez soi de très grands modèles ouverts, si vous avez la mémoire et l’espace NVMe : un seul moteur, des installateurs Linux et Windows et des API compatibles OpenAI et Anthropic. Consultez d’abord le tableau mémoire et définissez une clé API avant d’ouvrir le serveur."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
           "[Site MayaEngine](https://mayaengine.dev/)",
-          "[Dépôt et README de Project Maya](https://github.com/mw00/project-maya)",
-          "[Notes de sécurité et connexions réseau](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[Licences](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[Versions publiées](https://github.com/mw00/project-maya/releases)"
+          "[Dépôt et README de Project Maya](https://github.com/mw00/MayaEngine)",
+          "[Notes de sécurité et connexions réseau](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[Licences](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[Versions publiées](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -1094,13 +1315,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya exige de la RAM, pas seulement de la VRAM",
-      "description": "Project Maya est un moteur gratuit pour les modèles de 26B à 748B chez soi. Une carte de 8 Go ne suffit pas seule : vérifiez RAM, disque et licence.",
+      "headline": "Project Maya : avis, des modèles jusqu’à 748B sur votre GPU",
+      "description": "Avis Project Maya : MayaEngine 2.0 exécute des modèles ouverts jusqu’à 748B sur GPU, RAM et SSD, avec installateurs Linux et Windows. Mémoire et réglages.",
       "url": "https://www.promptquorum.com/fr/power-local-llm/project-maya-review",
       "inLanguage": "fr",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1149,18 +1392,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya pide RAM, no solo VRAM: compruébalo antes",
-    "seoTitle": "Project Maya pide RAM, no solo VRAM: compruébalo antes",
-    "intro": "Project Maya (MayaEngine) es un motor gratuito que ejecuta grandes modelos de mezcla de expertos en tu GPU, RAM y SSD. PromptQuorum no lo ha instalado ni probado; este análisis usa las páginas del creador.",
-    "metaDescription": "Project Maya es un motor gratuito para modelos de 26B a 748B en casa. Una tarjeta de 8 GB no basta por sí sola: revisa RAM, disco, clave y licencia.",
-    "twitterDescription": "Project Maya ejecuta modelos abiertos muy grandes en casa. Los 8 GB de VRAM son solo parte de la cuenta.",
+    "title": "Project Maya: reseña, modelos de hasta 748B en tu GPU",
+    "seoTitle": "Project Maya: reseña, MayaEngine y modelos 748B",
+    "intro": "Project Maya, publicado ahora como MayaEngine, es un motor gratuito y de código abierto que ejecuta grandes modelos mixture-of-experts en tu GPU, RAM y SSD. Esta reseña cubre instalación, memoria, modelos y alternativas.",
+    "metaDescription": "Reseña de Project Maya: MayaEngine 2.0 ejecuta modelos abiertos de hasta 748B en GPU, RAM y SSD, con instaladores para Linux y Windows. Memoria y ajustes.",
+    "twitterDescription": "Reseña de Project Maya: MayaEngine 2.0 ejecuta modelos abiertos muy grandes en tu GPU, RAM y SSD. Instalación, memoria y alternativas.",
     "audience": "Quien tiene un PC de juegos o estación de trabajo, quiere ejecutar modelos abiertos muy grandes y necesita saber el coste real de memoria e instalación.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1184,15 +1427,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya (versión 1.2.41, publicada el 25 de diciembre de 2026) es un motor gratuito, mayormente con licencia MIT, que reparte modelos abiertos grandes entre memoria gráfica, RAM y SSD NVMe.** **Se entra desde 8 GB de VRAM, pero el modelo decide cuánta RAM necesitas además.**",
+    "leadAnswerBlock": "**Project Maya ejecuta en tu propia GPU modelos abiertos de hasta 748.000 millones de parámetros: según el proyecto, las partes más usadas quedan en la tarjeta gráfica, las siguientes en la RAM y el resto en un SSD NVMe.** La versión 2.0.0 (31 de diciembre de 2026), publicada como MayaEngine, es gratuita e incluye instaladores para Linux y Windows.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Basta una tarjeta de 8 GB para Project Maya?",
-        "answer": "Solo en algunas configuraciones. El proyecto dice que funciona desde 8 GB de VRAM, pero sus tablas indican RAM más VRAM desde decenas hasta más de 200 GB.",
+        "answer": "Para algunos modelos sí: el proyecto indica Mistral 5 Nano Maya-XS para una GPU de 8 GB con 24 a 32 GB de RAM, y Hy4.1-Flash desde tarjetas de 8 GB con unos 56 a 64 GB de RAM más VRAM.",
         "bullets": [
-          "Se compila desde el código con un script; no hay instalador para descargar.",
-          "Chat en el navegador o herramientas conectadas por API compatibles con OpenAI y Anthropic.",
-          "Los archivos de modelos ocupan de decenas a cientos de gigabytes.",
+          "Instaladores propios para Linux y Windows desde la versión 2.0.0.",
+          "Chat en el navegador o herramientas por APIs compatibles con OpenAI y Anthropic.",
+          "Seis familias de modelos de 26B a 748B parámetros.",
           "El servidor solo escucha en tu PC mientras no cambies el host."
         ],
         "updatedDate": "2026-12"
@@ -1220,8 +1463,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Configurar MayaEngine",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locales compatibles",
+        "anchor": "local-models"
+      },
+      {
         "label": "Funciones",
         "anchor": "key-features"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -1256,51 +1515,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya es un servidor local con interfaz web para ejecutar modelos abiertos muy grandes en GPU de consumo o de trabajo."
+            "text": "Project Maya (MayaEngine) es un servidor local con interfaz web para ejecutar modelos abiertos muy grandes en GPU de consumo y de estación de trabajo."
           },
           {
             "type": "plain-terms",
-            "text": "Deja en la tarjeta gráfica las partes más usadas del modelo y el resto en memoria o en un SSD rápido, así puede funcionar uno que no cabe en la tarjeta."
+            "text": "Las partes más usadas de un modelo grande quedan en la tarjeta gráfica y el resto en memoria o en un SSD rápido, así que un modelo que no cabe en la tarjeta puede funcionar."
           }
         ],
         "items": [
-          "Mantenimiento: la versión 1.2.41 es del 25 de diciembre de 2026, así que no aplica ningún aviso de proyecto abandonado.",
-          "Hardware: NVIDIA y AMD son lo principal; Intel Arc está en vista previa y Apple Silicon es experimental.",
-          "Licencia: MIT, salvo los motores Qwen4 y Mistral 5 Nano, con Project Maya Attribution License 1.0.",
-          "Precio: gratis; el autor pide patrocinio pero no anuncia planes de pago."
+          "Mantenimiento: la versión 2.0.0 se publicó el 31 de diciembre de 2026.",
+          "Hardware: NVIDIA y AMD son los objetivos principales; Intel Arc está en vista previa.",
+          "Licencia: motor y módulos de modelos Apache-2.0, aplicación MIT; los pesos mantienen sus condiciones.",
+          "Precio: gratis; el autor pide patrocinio y ofrece servicios de pago opcionales."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Fuentes consultadas el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Project Maya."
+            "text": "PromptQuorum no ha probado Project Maya en la práctica. Los datos salen del repositorio y la web del proyecto, leídos el 1 de enero de 2027."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Antes de instalar Project Maya",
-        "content": "**Busca tu modelo en las tablas de memoria antes de descargar nada, porque los archivos son enormes.**",
+        "content": "**Busca tu modelo en la tabla de memoria antes de descargar nada, porque los archivos son muy grandes.**",
         "items": [
-          "Memoria: según el [README](https://github.com/mw00/project-maya/blob/main/README.md), GLM-5.3-Flash Maya-XS requiere un archivo de 73,4 GB y 64 GB de RAM más una tarjeta de 24 GB; el archivo DeepSeek V4.1 recomendado ocupa 283 GB con unos 128 GB de RAM y VRAM.",
-          "Red: las [notas de seguridad](https://github.com/mw00/project-maya/blob/main/SECURITY.md) dicen que el servidor solo escucha en este PC y no fija clave API por defecto. Pon una antes de abrirlo a tu red.",
-          "Pesos modificados: el README ofrece en algunos modelos una eliminación opcional de rechazos y un archivo GLM editado por un tercero. No los uses si no quieres ese comportamiento.",
-          "Alternativas: [KoboldCpp](/es/power-local-llm/koboldcpp-review) u [Ollama](/es/power-local-llm/ollama-review) para modelos de tamaño normal, [exo](/es/power-local-llm/exo-review) para unir varios equipos.",
-          "Lo que añade esta página: ejemplos de memoria, madurez por plataforma, ajustes de red y excepciones de licencia juntos."
+          "Memoria: según el [README](https://github.com/mw00/MayaEngine), GLM-5.3-Flash Maya-XS ocupa 73,4 GB y apunta a PC con 64 GB de RAM y una tarjeta de 24 GB; DeepSeek V4.1 1214 Maya-XS ocupa 283 GB con unos 121 GB de memoria.",
+          "Red: según las [notas de seguridad](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md), el servidor escucha solo en este PC y no define clave de API por defecto. Define una antes de abrirlo a la red.",
+          "Actualizar: la 2.0.0 elimina algunos modelos antiguos y macOS Metal. Sigue en la v1.2.48 si los necesitas."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "¿Qué es Project Maya?",
         "content": [
-          "**Project Maya es un motor de inferencia con panel web para modelos de mezcla de expertos de 26B a 748B parámetros.** Ofrece chat, monitor en vivo, ajustes y una página de descarga de modelos en una dirección local, puerto 8080.",
-          "Los agentes de programación y otros clientes se conectan por las API de OpenAI, Anthropic y Responses o una API de modelos al estilo Ollama. En modelos compatibles admite imágenes, PDF y documentos y puede conectar servidores MCP."
+          "**Project Maya es un motor de inferencia con panel web para seis familias de modelos mixture-of-experts de 26B a 748B parámetros.** Chat, monitor, ajustes y página de modelos se sirven en local en el puerto 8080.",
+          "Los agentes de programación y otros clientes se conectan por APIs compatibles con OpenAI y Anthropic con llamadas a herramientas. Los modelos compatibles leen imágenes."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Descarga",
         "content": [
-          "**Clonas el repositorio y ejecutas el script de instalación en tu equipo.**"
+          "**Descarga el instalador de tu sistema desde GitHub Releases o ejecuta el script de instalación desde el código.**"
         ],
         "columns": [
           "Opción",
@@ -1309,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opción": "Descarga",
-            "Cómo obtenerlo": "[Repositorio e inicio rápido](https://github.com/mw00/project-maya#quick-start); Linux: ./setup.sh, Windows: START-MAYA.bat"
+            "Cómo obtenerlo": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh o MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "Opción": "Precio",
@@ -1321,21 +1578,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Política de privacidad",
-            "Cómo obtenerlo": "No se encontró página propia; las [notas de seguridad](https://github.com/mw00/project-maya/blob/main/SECURITY.md) listan las conexiones de red"
+            "Cómo obtenerlo": "Las [notas de seguridad](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) listan las conexiones de red"
           },
           {
             "Opción": "Código fuente",
-            "Cómo obtenerlo": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "Cómo obtenerlo": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "Para instalarlo hace falta una terminal. Las releases no incluyen instaladores. El script pregunta antes de descargar un modelo; la primera compilación depende del hardware y del modelo."
+        "note": "Según el proyecto, los instaladores verifican el índice firmado y los hashes. Los archivos de modelos se descargan aparte y son grandes."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "Requisitos",
         "content": [
-          "**Hace falta una GPU compatible, un SSD rápido y, para modelos grandes, más RAM que un PC corriente.**"
+          "**El proyecto pide una GPU compatible, un SSD NVMe rápido y RAM más VRAM suficientes para tu modelo.**"
         ],
         "columns": [
           "Aspecto",
@@ -1344,11 +1601,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Aspecto": "NVIDIA",
-            "Qué dicen las fuentes": "V100 o RTX 20 en adelante, hasta 16 GPU"
+            "Qué dicen las fuentes": "V100 o RTX 20 y posteriores, hasta 16 GPU"
           },
           {
             "Aspecto": "AMD",
-            "Qué dicen las fuentes": "RX 7900 XT/XTX, RX 9070 y otras listadas"
+            "Qué dicen las fuentes": "RX 7900 XT/XTX, RX 9070, Strix Halo y otras"
           },
           {
             "Aspecto": "Intel Arc",
@@ -1356,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Aspecto": "RAM del sistema",
-            "Qué dicen las fuentes": "32 GB para empezar, más si es grande"
+            "Qué dicen las fuentes": "Con 32 GB funciona; más es más rápido"
           },
           {
             "Aspecto": "Software",
@@ -1364,15 +1621,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar MayaEngine",
+        "content": [
+          "**Instala, elige un modelo que quepa y arranca el servidor local.**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de Linux o Windows desde [GitHub Releases](https://github.com/mw00/MayaEngine/releases) y ejecútalo; se abre el asistente.",
+          "Elige un modelo y un quant Maya acordes con tu RAM y VRAM; la instalación lo descarga tras preguntar.",
+          "Arranca el servidor con ./maya.sh launch (Windows: START-MAYA.bat launch).",
+          "Abre http://127.0.0.1:8080 o conecta un cliente a la API."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locales compatibles",
+        "content": [
+          "**La versión 2.0.0 ejecuta seis familias de modelos en tu hardware.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash (321B) y DeepSeek-V4.1-Flash (748B).",
+          "Hy4.1-Flash y Hy4-Flash (220B), Mistral 5 Nano (95B).",
+          "Qwen4-35B-A3B e Inkling 2 Mini (26B).",
+          "Los pesos tienen sus propias licencias: léelas antes de usarlos."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones",
         "items": [
-          "**Selector de modelo.** El script sugiere un archivo que quepa en el PC.",
-          "**Turbo y control de bucles.** Un botón cambia algo de calidad por velocidad; un control frena las repeticiones.",
-          "**Peticiones en paralelo.** Algunas configuraciones atienden hasta ocho a la vez.",
-          "**Varias GPU.** Las capas se pueden repartir entre tarjetas, con los límites del motor.",
-          "**Importación.** Se pueden importar archivos que ya tienes en vez de descargarlos otra vez."
+          "**Asistente de instalación.** Revisa el PC y no instala nada a nivel de sistema.",
+          "**Peticiones en paralelo.** Hasta ocho a la vez en configuraciones compatibles.",
+          "**Varias GPU.** Varias tarjetas comparten un modelo.",
+          "**Archivos de modelo.** Los pesos locales se pueden enlazar sin descargarlos de nuevo.",
+          "**Vuelta atrás.** Se puede restaurar una versión v2 anterior desde la consola."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Backend para agentes de código:** apunta una herramienta con API de OpenAI o Anthropic al servidor local.",
+          "**Varias sesiones:** según el proyecto, las configuraciones compatibles atienden hasta ocho peticiones a la vez.",
+          "**Compartir en casa:** abre el servidor a la red con una clave de API."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Poca RAM libre:** según el proyecto, todo va lento con el SSD ocupado; cierra programas o añade RAM.",
+          "**Windows de pronto más lento:** la tarjeta está demasiado llena y Windows pasa memoria de GPU a la RAM; deja más VRAM libre en los ajustes de modelos.",
+          "**Puerto 8080 ocupado:** quizá Maya ya está en marcha; si no, usa --port 8081.",
+          "**Abrir el servidor sin clave:** define --api-key antes de usar --host 0.0.0.0."
         ]
       },
       "privacy": {
@@ -1385,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Son declaraciones del creador. PromptQuorum no ha inspeccionado el tráfico de red del motor."
+            "text": "Son las declaraciones del autor sobre las conexiones de red de Maya."
           }
         ]
       },
@@ -1419,7 +1721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Entorno sencillo con gran catálogo"
           }
         ],
-        "note": "Ninguna de estas opciones se probó frente a Project Maya; revisa cada proyecto antes de elegir."
+        "note": "Revisa la página de cada proyecto antes de elegir."
       },
       "faq": {
         "id": "faq",
@@ -1427,36 +1729,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Funciona Project Maya en Mac?",
-            "a": "Solo de forma experimental en Apple Silicon. El autor dice que los Mac solo se han probado en máquinas virtuales de GitHub."
+            "a": "No en la versión 2.0.0: no incluye macOS Metal. La compilación experimental antigua para Apple Silicon está en la v1.2.48."
           },
           {
             "q": "¿Puede funcionar solo con CPU?",
-            "a": "El README menciona una alternativa en CPU únicamente para Qwen4-35B-A3B."
+            "a": "El README indica soporte de CPU para Qwen4-35B-A3B."
           },
           {
-            "q": "¿Hay imagen de Docker?",
-            "a": "Según el README no hay imagen oficial; la documentación incluye una receta."
+            "q": "¿Cómo se actualiza?",
+            "a": "La 2.0.0 se actualiza por consola con ./maya.sh update --index URL, o desde un paquete sin conexión con ./setup.sh --from bundle.zip."
           },
           {
             "q": "¿Cómo informo de una respuesta lenta o errónea?",
-            "a": "Ejecuta la opción de informe justo después, revisa el archivo de texto y adjúntalo a una incidencia en GitHub."
+            "a": "Ejecuta ./maya.sh --bench-export maya-report.json para capturar hardware y ajustes, revisa el archivo y adjúntalo a un issue de GitHub."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Project Maya es un proyecto muy activo para quien ya tiene mucha memoria y se maneja compilando software. Mira primero la tabla de memoria, mantén el servidor local o pon una clave API y lee la licencia si piensas reutilizar los motores Qwen4 o Mistral. PromptQuorum no ha probado su velocidad ni su calidad."
+        "content": "Project Maya es una opción fuerte si quieres ejecutar en casa modelos abiertos muy grandes y tienes memoria y espacio NVMe: un solo motor, instaladores para Linux y Windows y APIs compatibles con OpenAI y Anthropic. Revisa antes la tabla de memoria y define una clave de API antes de abrir el servidor."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
           "[Web de MayaEngine](https://mayaengine.dev/)",
-          "[Repositorio y README de Project Maya](https://github.com/mw00/project-maya)",
-          "[Notas de seguridad y conexiones de red](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[Licencias](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[Versiones publicadas](https://github.com/mw00/project-maya/releases)"
+          "[Repositorio y README de Project Maya](https://github.com/mw00/MayaEngine)",
+          "[Notas de seguridad y conexiones de red](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[Licencias](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[Versiones publicadas](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -1473,13 +1775,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya pide RAM, no solo VRAM: compruébalo antes",
-      "description": "Project Maya es un motor gratuito para modelos de 26B a 748B en casa. Una tarjeta de 8 GB no basta por sí sola: revisa RAM, disco, clave y licencia.",
+      "headline": "Project Maya: reseña, modelos de hasta 748B en tu GPU",
+      "description": "Reseña de Project Maya: MayaEngine 2.0 ejecuta modelos abiertos de hasta 748B en GPU, RAM y SSD, con instaladores para Linux y Windows. Memoria y ajustes.",
       "url": "https://www.promptquorum.com/es/power-local-llm/project-maya-review",
       "inLanguage": "es",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1528,18 +1852,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya exige RAM, não só VRAM: confira antes",
-    "seoTitle": "Project Maya exige RAM, não só VRAM: confira antes",
-    "intro": "O Project Maya (MayaEngine) é um motor gratuito que roda grandes modelos de mistura de especialistas na sua GPU, RAM e SSD. O PromptQuorum não o instalou nem testou; esta análise usa as páginas do desenvolvedor.",
-    "metaDescription": "Project Maya é um motor gratuito para modelos de 26B a 748B em casa. Uma placa de 8 GB não basta sozinha: confira RAM, disco, chave de API e licença.",
-    "twitterDescription": "Project Maya roda modelos abertos enormes em casa. Os 8 GB de VRAM são só parte da conta.",
+    "title": "Project Maya: análise, modelos de até 748B na sua GPU",
+    "seoTitle": "Project Maya: análise, MayaEngine e modelos 748B",
+    "intro": "O Project Maya, agora publicado como MayaEngine, é um motor gratuito e de código aberto que roda grandes modelos mixture-of-experts na sua GPU, RAM e SSD. Esta análise cobre instalação, memória, modelos e alternativas.",
+    "metaDescription": "Análise do Project Maya: o MayaEngine 2.0 roda modelos abertos de até 748B na GPU, RAM e SSD, com instaladores para Linux e Windows. Memória e ajustes.",
+    "twitterDescription": "Análise do Project Maya: o MayaEngine 2.0 roda modelos abertos muito grandes na sua GPU, RAM e SSD. Instalação, memória e alternativas.",
     "audience": "Quem tem um PC gamer ou estação de trabalho, quer rodar modelos abertos muito grandes e precisa saber o custo real de memória e instalação.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1563,16 +1887,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**O Project Maya (versão 1.2.41, publicada em 25 de dezembro de 2026) é um motor gratuito, em grande parte sob licença MIT, que divide modelos abertos grandes entre memória de vídeo, RAM e SSD NVMe.** **A entrada começa em 8 GB de VRAM, mas o modelo define quanta RAM você precisa além disso.**",
+    "leadAnswerBlock": "**O Project Maya roda na sua própria GPU modelos abertos de até 748 bilhões de parâmetros: segundo o projeto, as partes mais usadas ficam na placa de vídeo, as seguintes na RAM e o restante num SSD NVMe.** A versão 2.0.0 (31 de dezembro de 2026), publicada como MayaEngine, é gratuita e traz instaladores para Linux e Windows.",
     "quickAnswerTop": {
       "pt": {
-        "question": "Uma placa de 8 GB basta para o Project Maya?",
-        "answer": "Só em algumas configurações. O projeto diz rodar a partir de 8 GB de VRAM, mas as tabelas indicam RAM mais VRAM de dezenas até mais de 200 GB.",
+        "question": "Uma placa de 8 GB é suficiente para o Project Maya?",
+        "answer": "Para alguns modelos, sim: o projeto cita o Mistral 5 Nano Maya-XS para uma GPU de 8 GB com 24 a 32 GB de RAM e o Hy4.1-Flash a partir de placas de 8 GB com cerca de 56 a 64 GB de RAM mais VRAM.",
         "bullets": [
-          "Você compila a partir do código com um script; não há instalador para baixar.",
-          "Chat no navegador ou ferramentas ligadas por APIs compatíveis com OpenAI e Anthropic.",
-          "Os arquivos de modelo têm de dezenas a centenas de gigabytes.",
-          "O servidor só escuta no seu PC enquanto você não mudar o host."
+          "Instaladores próprios para Linux e Windows desde a versão 2.0.0.",
+          "Chat no navegador ou ferramentas por APIs compatíveis com OpenAI e Anthropic.",
+          "Seis famílias de modelos de 26B a 748B parâmetros.",
+          "O servidor só atende o seu PC enquanto você não mudar o host."
         ],
         "updatedDate": "2026-12"
       }
@@ -1599,8 +1923,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Configurar o MayaEngine",
+        "anchor": "setup"
+      },
+      {
+        "label": "Modelos locais compatíveis",
+        "anchor": "local-models"
+      },
+      {
         "label": "Recursos",
         "anchor": "key-features"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -1635,51 +1975,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "O Project Maya é um servidor local com interface web para rodar modelos abertos muito grandes em GPUs domésticas ou de trabalho."
+            "text": "O Project Maya (MayaEngine) é um servidor local com interface web para rodar modelos abertos muito grandes em GPUs de consumo e de estação de trabalho."
           },
           {
             "type": "plain-terms",
-            "text": "Ele mantém as partes mais usadas do modelo na placa de vídeo e o resto na memória ou em um SSD rápido, para rodar um modelo que não cabe na placa."
+            "text": "As partes mais usadas de um modelo grande ficam na placa de vídeo e o resto na memória ou num SSD rápido, então um modelo que não cabe na placa ainda pode rodar."
           }
         ],
         "items": [
-          "Manutenção: a versão 1.2.41 é de 25 de dezembro de 2026, então não há aviso de projeto parado.",
-          "Hardware: NVIDIA e AMD são o foco; Intel Arc está em prévia e Apple Silicon é experimental.",
-          "Licença: MIT, exceto os motores Qwen4 e Mistral 5 Nano, sob a Project Maya Attribution License 1.0.",
-          "Preço: gratuito; o autor pede patrocínio, mas não lista plano pago."
+          "Manutenção: a versão 2.0.0 saiu em 31 de dezembro de 2026.",
+          "Hardware: NVIDIA e AMD são os alvos principais; Intel Arc está em prévia.",
+          "Licença: motor e módulos de modelo Apache-2.0, aplicativo MIT; os pesos mantêm seus próprios termos.",
+          "Preço: gratuito; o autor pede patrocínio e oferece serviços pagos opcionais."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Fontes lidas em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o Project Maya."
+            "text": "A PromptQuorum não testou o Project Maya na prática. As informações vêm do repositório e do site do projeto, lidos em 1º de janeiro de 2027."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Antes de instalar o Project Maya",
-        "content": "**Procure seu modelo nas tabelas de memória antes de baixar qualquer coisa, porque os arquivos são enormes.**",
+        "content": "**Procure seu modelo na tabela de memória antes de baixar, pois os arquivos são muito grandes.**",
         "items": [
-          "Memória: segundo o [README](https://github.com/mw00/project-maya/blob/main/README.md), o GLM-5.3-Flash Maya-XS pede um arquivo de 73,4 GB e 64 GB de RAM mais uma placa de 24 GB; o arquivo DeepSeek V4.1 recomendado tem 283 GB, com cerca de 128 GB de RAM e VRAM.",
-          "Rede: as [notas de segurança](https://github.com/mw00/project-maya/blob/main/SECURITY.md) dizem que o servidor só escuta neste PC e não define chave de API por padrão. Defina uma antes de abri-lo à rede.",
-          "Pesos modificados: o README oferece em alguns modelos a remoção opcional de recusas e um arquivo GLM editado por terceiros. Deixe de lado se não quiser esse comportamento.",
-          "Alternativas: [KoboldCpp](/pt/power-local-llm/koboldcpp-review) ou [Ollama](/pt/power-local-llm/ollama-review) para modelos de tamanho comum, [exo](/pt/power-local-llm/exo-review) para unir várias máquinas.",
-          "O que esta página acrescenta: exemplos de memória, maturidade por plataforma, padrões de rede e exceções de licença juntos."
+          "Memória: segundo o [README](https://github.com/mw00/MayaEngine), o GLM-5.3-Flash Maya-XS tem 73,4 GB e mira PCs com 64 GB de RAM e uma placa de 24 GB; o DeepSeek V4.1 1214 Maya-XS tem 283 GB com cerca de 121 GB de memória.",
+          "Rede: segundo as [notas de segurança](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md), o servidor escuta apenas neste PC e não define chave de API por padrão. Defina uma antes de abri-lo à rede.",
+          "Atualização: a 2.0.0 remove alguns modelos antigos e o macOS Metal. Fique na v1.2.48 se precisar deles."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "O que é o Project Maya?",
         "content": [
-          "**O Project Maya é um motor de inferência com painel web para modelos de mistura de especialistas de 26B a 748B parâmetros.** Oferece chat, monitor ao vivo, configurações e uma página de download de modelos em um endereço local, porta 8080.",
-          "Agentes de código e outros clientes conectam pelas APIs OpenAI, Anthropic e Responses ou uma API de modelos no estilo Ollama. Em modelos compatíveis aceita imagens, PDFs e documentos e pode ligar servidores MCP."
+          "**O Project Maya é um motor de inferência com painel web para seis famílias de modelos mixture-of-experts de 26B a 748B parâmetros.** Chat, monitor, ajustes e página de modelos rodam localmente na porta 8080.",
+          "Agentes de código e outros clientes se conectam por APIs compatíveis com OpenAI e Anthropic com chamadas de ferramentas. Modelos compatíveis leem imagens."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "Download",
         "content": [
-          "**Você clona o repositório e roda o script de instalação na sua máquina.**"
+          "**Baixe o instalador do seu sistema no GitHub Releases ou rode o script de instalação a partir do código.**"
         ],
         "columns": [
           "Opção",
@@ -1688,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opção": "Download",
-            "Como obter": "[Repositório e início rápido](https://github.com/mw00/project-maya#quick-start); Linux: ./setup.sh, Windows: START-MAYA.bat"
+            "Como obter": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh ou MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "Opção": "Preço",
@@ -1700,21 +2038,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Política de privacidade",
-            "Como obter": "Nenhuma página própria encontrada; as [notas de segurança](https://github.com/mw00/project-maya/blob/main/SECURITY.md) listam as conexões de rede"
+            "Como obter": "As [notas de segurança](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) listam as conexões de rede"
           },
           {
             "Opção": "Código-fonte",
-            "Como obter": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "Como obter": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "É preciso usar um terminal para instalar. As releases não trazem instaladores. O script pergunta antes de baixar um modelo; a primeira compilação depende do hardware e do modelo."
+        "note": "Segundo o projeto, os instaladores verificam o índice assinado e os hashes. Os arquivos de modelo são baixados à parte e são grandes."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "Requisitos",
         "content": [
-          "**É preciso uma GPU compatível, um SSD rápido e, para modelos grandes, mais RAM que um PC comum.**"
+          "**O projeto pede uma GPU compatível, um SSD NVMe rápido e RAM mais VRAM suficientes para o seu modelo.**"
         ],
         "columns": [
           "Item",
@@ -1723,11 +2061,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Item": "NVIDIA",
-            "O que dizem as fontes": "V100 ou RTX 20 em diante, até 16 GPUs"
+            "O que dizem as fontes": "V100 ou RTX 20 ou mais novas, até 16 GPUs"
           },
           {
             "Item": "AMD",
-            "O que dizem as fontes": "RX 7900 XT/XTX, RX 9070 e outras listadas"
+            "O que dizem as fontes": "RX 7900 XT/XTX, RX 9070, Strix Halo e outras"
           },
           {
             "Item": "Intel Arc",
@@ -1735,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "RAM do sistema",
-            "O que dizem as fontes": "32 GB para começar, mais se for grande"
+            "O que dizem as fontes": "32 GB funcionam; mais é mais rápido"
           },
           {
             "Item": "Software",
@@ -1743,15 +2081,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o MayaEngine",
+        "content": [
+          "**Instale, escolha um modelo que caiba e inicie o servidor local.**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador para Linux ou Windows no [GitHub Releases](https://github.com/mw00/MayaEngine/releases) e execute; o assistente abre.",
+          "Escolha um modelo e um quant Maya compatíveis com sua RAM e VRAM; a instalação baixa após confirmar.",
+          "Inicie o servidor com ./maya.sh launch (Windows: START-MAYA.bat launch).",
+          "Abra http://127.0.0.1:8080 ou conecte um cliente à API."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Modelos locais compatíveis",
+        "content": [
+          "**A versão 2.0.0 roda seis famílias de modelos no seu hardware.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash (321B) e DeepSeek-V4.1-Flash (748B).",
+          "Hy4.1-Flash e Hy4-Flash (220B), Mistral 5 Nano (95B).",
+          "Qwen4-35B-A3B e Inkling 2 Mini (26B).",
+          "Os pesos têm licenças próprias: leia antes de usar."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos",
         "items": [
-          "**Seletor de modelo.** O script sugere um arquivo que caiba no PC.",
-          "**Turbo e proteção contra loops.** Um botão troca um pouco de qualidade por velocidade; uma proteção interrompe repetições.",
-          "**Pedidos paralelos.** Algumas configurações atendem até oito de uma vez.",
-          "**Várias GPUs.** As camadas podem ser divididas entre placas, dentro dos limites do motor.",
-          "**Importação.** Arquivos que você já tem podem ser importados em vez de baixados de novo."
+          "**Assistente de instalação.** Verifica o PC e não instala nada no sistema.",
+          "**Pedidos em paralelo.** Até oito ao mesmo tempo em configurações compatíveis.",
+          "**Várias GPUs.** Várias placas dividem um modelo.",
+          "**Arquivos de modelo.** Pesos já existentes podem ser vinculados sem baixar de novo.",
+          "**Reverter.** Uma versão v2 anterior pode ser restaurada pela linha de comando."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Backend para agentes de código:** aponte uma ferramenta com API da OpenAI ou Anthropic para o servidor local.",
+          "**Várias sessões:** segundo o projeto, configurações compatíveis atendem até oito pedidos ao mesmo tempo.",
+          "**Compartilhar em casa:** abra o servidor à rede com uma chave de API."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Pouca RAM livre:** segundo o projeto, tudo fica lento com o SSD ocupado; feche programas ou adicione RAM.",
+          "**Windows de repente mais lento:** a placa está cheia demais e o Windows move memória da GPU para a RAM; deixe mais VRAM livre nos ajustes de modelos.",
+          "**Porta 8080 em uso:** talvez o Maya já esteja rodando; senão, use --port 8081.",
+          "**Abrir o servidor sem chave:** defina --api-key antes de usar --host 0.0.0.0."
         ]
       },
       "privacy": {
@@ -1764,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "São declarações do desenvolvedor. O PromptQuorum não inspecionou o tráfego de rede do motor."
+            "text": "São as declarações do autor sobre as conexões de rede do Maya."
           }
         ]
       },
@@ -1798,44 +2181,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Ambiente simples com grande catálogo"
           }
         ],
-        "note": "Nenhuma dessas opções foi testada contra o Project Maya; confira cada projeto antes de escolher."
+        "note": "Confira a página de cada projeto antes de escolher."
       },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
         "faqs": [
           {
-            "q": "O Project Maya roda em Mac?",
-            "a": "Só de forma experimental em Apple Silicon. O autor diz que Macs foram testados apenas em máquinas virtuais do GitHub."
+            "q": "O Project Maya roda no Mac?",
+            "a": "Não na versão 2.0.0: o macOS Metal não está incluído. A antiga versão experimental para Apple Silicon está na v1.2.48."
           },
           {
-            "q": "Roda só com a CPU?",
-            "a": "O README cita uma alternativa em CPU apenas para o Qwen4-35B-A3B."
+            "q": "Roda só com CPU?",
+            "a": "O README indica suporte de CPU para o Qwen4-35B-A3B."
           },
           {
-            "q": "Existe imagem Docker?",
-            "a": "Segundo o README não há imagem oficial; a documentação traz uma receita."
+            "q": "Como atualizar?",
+            "a": "A 2.0.0 é atualizada pela linha de comando com ./maya.sh update --index URL, ou por um pacote offline com ./setup.sh --from bundle.zip."
           },
           {
-            "q": "Como relato uma resposta lenta ou errada?",
-            "a": "Rode a opção de relatório logo depois, revise o arquivo de texto e anexe-o a uma issue no GitHub."
+            "q": "Como relatar uma resposta lenta ou errada?",
+            "a": "Rode ./maya.sh --bench-export maya-report.json para capturar hardware e ajustes, revise o arquivo e anexe a uma issue no GitHub."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Project Maya é um projeto muito ativo para quem já tem bastante memória e sabe compilar software. Veja primeiro a tabela de memória, deixe o servidor local ou defina uma chave de API e leia a licença se pretende reutilizar os motores Qwen4 ou Mistral. O PromptQuorum não testou velocidade nem qualidade."
+        "content": "O Project Maya é uma ótima escolha para rodar em casa modelos abertos muito grandes, se você tiver memória e espaço NVMe: um único motor, instaladores para Linux e Windows e APIs compatíveis com OpenAI e Anthropic. Consulte antes a tabela de memória e defina uma chave de API antes de abrir o servidor."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
           "[Site da MayaEngine](https://mayaengine.dev/)",
-          "[Repositório e README do Project Maya](https://github.com/mw00/project-maya)",
-          "[Notas de segurança e conexões de rede](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[Licenças](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[Versões publicadas](https://github.com/mw00/project-maya/releases)"
+          "[Repositório e README do Project Maya](https://github.com/mw00/MayaEngine)",
+          "[Notas de segurança e conexões de rede](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[Licenças](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[Versões publicadas](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -1852,13 +2235,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya exige RAM, não só VRAM: confira antes",
-      "description": "Project Maya é um motor gratuito para modelos de 26B a 748B em casa. Uma placa de 8 GB não basta sozinha: confira RAM, disco, chave de API e licença.",
+      "headline": "Project Maya: análise, modelos de até 748B na sua GPU",
+      "description": "Análise do Project Maya: o MayaEngine 2.0 roda modelos abertos de até 748B na GPU, RAM e SSD, com instaladores para Linux e Windows. Memória e ajustes.",
       "url": "https://www.promptquorum.com/pt/power-local-llm/project-maya-review",
       "inLanguage": "pt-BR",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -1907,18 +2312,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Mayaは VRAM だけでなくRAMも必要",
-    "seoTitle": "Project Mayaは VRAM だけでなくRAMも必要",
-    "intro": "Project Maya（MayaEngine）は、大型のMixture-of-ExpertsモデルをGPU・RAM・SSDで動かす無料エンジンです。PromptQuorumはインストールもテストもしておらず、開発者の公開情報に基づいています。",
-    "metaDescription": "Project Mayaは26B〜748Bの大型モデルを自宅で動かす無料エンジンです。8GBのGPUだけでは足りません。RAM、容量、APIキー、ライセンスを先に確認しましょう。",
-    "twitterDescription": "Project Mayaは大型のオープンモデルを自宅で動かします。VRAM 8GBは必要条件の一部にすぎません。",
+    "title": "Project Mayaレビュー：748Bまでのモデルを手元のGPUで",
+    "seoTitle": "Project Mayaレビュー：748Bを自宅で実行",
+    "intro": "Project Mayaは現在MayaEngineとして公開されている無料のオープンソースエンジンで、大規模なMixture-of-Expertsモデルを手元のGPU、RAM、SSDで動かします。このレビューは導入、必要メモリ、対応モデル、代替を扱います。",
+    "metaDescription": "Project Mayaレビュー：MayaEngine 2.0はGPU、RAM、SSDを使い最大748Bのオープンモデルを実行。LinuxとWindows用インストーラー、導入手順と必要メモリ。",
+    "twitterDescription": "Project Mayaレビュー：MayaEngine 2.0は巨大なオープンモデルを自分のGPU、RAM、SSDで実行。導入手順と代替ツール。",
     "audience": "ゲーミングPCやワークステーションで超大型のオープンモデルを動かしたく、実際の必要メモリと導入の手間を知りたい人。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1942,16 +2347,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya（バージョン1.2.41、2026年12月25日公開）は大部分がMITライセンスの無料エンジンで、大型のオープンモデルをグラフィックメモリ、システムRAM、NVMe SSDに分散します。** **下限はVRAM 8GBですが、追加で必要なRAM量はモデル次第です。**",
+    "leadAnswerBlock": "**Project Mayaは、最大7480億パラメータのオープンモデルを自分のGPUで動かします。プロジェクトによると、よく使う部分をグラフィックカードに、次をRAMに、残りをNVMe SSDに置きます。** MayaEngineとして公開されたバージョン2.0.0（2026年12月31日）は無料で、LinuxとWindows用のインストーラーがあります。",
     "quickAnswerTop": {
       "ja": {
-        "question": "VRAM 8GBのグラフィックカードで足りますか？",
-        "answer": "一部の構成に限られます。下限は8GBとされていますが、モデル表のRAMとVRAMの合計は数十GBから200GB超まであります。",
+        "question": "8GBのグラフィックカードでProject Mayaは動きますか？",
+        "answer": "一部のモデルなら動きます。プロジェクトはMistral 5 Nano Maya-XSを8GBのGPUとRAM 24～32GB向け、Hy4.1-FlashをVRAM 8GB以上でRAMとVRAM合計約56～64GB向けとしています。",
         "bullets": [
-          "セットアップスクリプトでソースから構築します。インストーラーはありません。",
-          "ブラウザーで会話するか、OpenAI・Anthropic互換APIでツールを接続します。",
-          "モデルファイルは数十〜数百GBあります。",
-          "ホストを変えない限り、サーバーは自分のPCだけで待ち受けます。"
+          "バージョン2.0.0からLinuxとWindows用の単体インストーラーがあります。",
+          "ブラウザーでチャットするか、OpenAI・Anthropic互換APIで接続します。",
+          "26Bから748Bまでの6つのモデルファミリー。",
+          "ホストを変更しない限り、サーバーは自分のPCでのみ待ち受けます。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1978,8 +2383,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "MayaEngineの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "対応ローカルモデル",
+        "anchor": "local-models"
+      },
+      {
         "label": "主な機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れとプライバシー",
@@ -2014,51 +2435,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Mayaは、超大型のオープンモデルを民生用やワークステーション用GPUで動かすローカルサーバーとブラウザー画面です。"
+            "text": "Project Maya（MayaEngine）は、民生・ワークステーション向けGPUで巨大なオープンモデルを動かすローカルサーバーとブラウザー画面です。"
           },
           {
             "type": "plain-terms",
-            "text": "よく使う部分をグラフィックカードに、残りをメモリや高速SSDに置くので、カードに収まらないモデルも動かせます。"
+            "text": "大きなモデルのよく使う部分をグラフィックカードに、残りをメモリや高速SSDに置くため、カードに収まらないモデルも動かせます。"
           }
         ],
         "items": [
-          "更新状況：バージョン1.2.41は2026年12月25日公開で、更新停止の警告は不要です。",
-          "対応：主対象はNVIDIAとAMD。Intel Arcはプレビュー、Apple Siliconは実験段階です。",
-          "ライセンス：MIT。ただしQwen4とMistral 5 NanoのエンジンはProject Maya Attribution License 1.0です。",
-          "料金：無料。開発者はスポンサーを募っていますが有料プランは示していません。"
+          "メンテナンス：バージョン2.0.0は2026年12月31日に公開されました。",
+          "ハードウェア：NVIDIAとAMDが主な対象で、Intel Arcはプレビューです。",
+          "ライセンス：エンジンとモデルモジュールはApache-2.0、アプリはMIT。モデルの重みは各自の条件に従います。",
+          "価格：無料。作者はスポンサーを募り、任意の有料サービスもあります。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "出典は2026年12月25日に確認しました。PromptQuorumはProject Mayaをインストール・テストしていません。"
+            "text": "PromptQuorumはProject Mayaを実機で検証していません。情報はプロジェクトのリポジトリとサイトによるもので、2027年1月1日に確認しました。"
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Project Mayaをインストールする前に",
-        "content": "**ファイルは非常に大きいので、ダウンロード前に使いたいモデルをメモリ表で確認してください。**",
+        "content": "**ファイルが非常に大きいため、ダウンロード前にメモリ表で使うモデルを確認してください。**",
         "items": [
-          "メモリ：[README](https://github.com/mw00/project-maya/blob/main/README.md)によると、GLM-5.3-Flash Maya-XSは73.4GBのファイルとRAM 64GB＋24GBカードが必要です。推奨のDeepSeek V4.1は283GBで、RAMとVRAMを合わせて約128GBです。",
-          "ネットワーク：[セキュリティ説明](https://github.com/mw00/project-maya/blob/main/SECURITY.md)では、既定でこのPCのみ待ち受け、APIキーは未設定です。ネットワークに公開する前に設定してください。",
-          "改変された重み：一部モデルには任意の拒否応答除去、GLMには第三者が編集したファイルがあります。その挙動が必要でなければ使わないでください。",
-          "代替候補：通常サイズなら[KoboldCpp](/ja/power-local-llm/koboldcpp-review)や[Ollama](/ja/power-local-llm/ollama-review)、複数台をまとめるなら[exo](/ja/power-local-llm/exo-review)。",
-          "このページで分かること：必要メモリの例、対応状況、通信の初期設定、ライセンスの例外をまとめています。"
+          "メモリ：[README](https://github.com/mw00/MayaEngine)によると、GLM-5.3-Flash Maya-XSは73.4GBでRAM 64GBと24GBカードのPC向け、DeepSeek V4.1 1214 Maya-XSは283GBでメモリ約121GBです。",
+          "ネットワーク：[セキュリティ資料](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)によると、サーバーはこのPCだけで待ち受け、既定でAPIキーはありません。ネットワークに公開する前にキーを設定してください。",
+          "アップグレード：2.0.0では一部の旧モデルとmacOS Metalがなくなります。必要ならv1.2.48を使い続けてください。"
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "Project Mayaとは",
         "content": [
-          "**Project Mayaは、26B〜748BのMixture-of-Expertsモデル向けの、ブラウザー管理画面を持つ推論エンジンです。** ローカルアドレスのポート8080で、チャット、ライブモニター、設定、モデルのダウンロード画面を提供します。",
-          "コーディングエージェントなどはOpenAI・Anthropic・ResponsesのAPIやOllama風のモデルAPIで接続できます。対応モデルでは画像・PDF・文書を扱え、MCPサーバーも接続できます。"
+          "**Project Mayaは、26Bから748Bまでの6つのMixture-of-Expertsモデルファミリーに対応する、ブラウザー画面付きの推論エンジンです。** チャット、ライブモニター、設定、モデル画面はローカルの8080番で提供されます。",
+          "コーディングエージェントなどはツール呼び出し対応のOpenAI・Anthropic互換APIで接続します。対応モデルは画像も読めます。"
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "入手方法",
         "content": [
-          "**リポジトリを複製し、手元のマシンでセットアップスクリプトを実行します。**"
+          "**GitHubのリリースから使用環境のインストーラーを入手するか、ソースからセットアップスクリプトを実行します。**"
         ],
         "columns": [
           "項目",
@@ -2067,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "ダウンロード",
-            "入手方法": "[リポジトリとクイックスタート](https://github.com/mw00/project-maya#quick-start)。Linux：./setup.sh、Windows：START-MAYA.bat"
+            "入手方法": "[Releases](https://github.com/mw00/MayaEngine/releases)：maya-engine-2.0.0-linux-x86_64.sh または MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "項目": "料金",
@@ -2079,21 +2498,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "プライバシーポリシー",
-            "入手方法": "専用ページは見つかりません。[セキュリティ説明](https://github.com/mw00/project-maya/blob/main/SECURITY.md)に通信先が列挙されています"
+            "入手方法": "[セキュリティ資料](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)に通信先の一覧があります"
           },
           {
             "項目": "ソースコード",
-            "入手方法": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "入手方法": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "インストールにはターミナル操作が必要です。リリースにインストーラーは含まれません。モデルのダウンロード前に確認があり、初回の構築時間は構成で変わります。"
+        "note": "プロジェクトによると、インストーラーは署名付きインデックスとハッシュを検証します。モデルファイルは別途ダウンロードし、サイズは大きめです。"
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "動作要件",
         "content": [
-          "**対応GPUと高速SSDに加え、大型モデルでは一般的なPCを超えるRAMが必要です。**"
+          "**対応GPU、高速なNVMe SSD、そしてモデルに足りるRAMとVRAMが必要です。**"
         ],
         "columns": [
           "項目",
@@ -2102,35 +2521,80 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "NVIDIA",
-            "出典の記載": "V100またはRTX 20以降、最大16基"
+            "出典の記載": "V100またはRTX 20以降、最大16枚"
           },
           {
             "項目": "AMD",
-            "出典の記載": "RX 7900 XT/XTX、RX 9070など"
+            "出典の記載": "RX 7900 XT/XTX、RX 9070、Strix Haloなど"
           },
           {
             "項目": "Intel Arc",
-            "出典の記載": "単体のA/Bシリーズ、8GB以上（プレビュー）"
+            "出典の記載": "単体のA/Bシリーズ、8GB以上、プレビュー"
           },
           {
             "項目": "システムRAM",
-            "出典の記載": "まず32GB、大型モデルはそれ以上"
+            "出典の記載": "32GBで動作、多いほど高速"
           },
           {
             "項目": "ソフトウェア",
-            "出典の記載": "Linux x86-64かWindows 10/11、Python 3.10以上"
+            "出典の記載": "Linux x86-64またはWindows 10/11、Python 3.10以上"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "MayaEngineの導入手順",
+        "content": [
+          "**インストールし、収まるモデルを選んでローカルサーバーを起動します。**"
+        ],
+        "numberedItems": [
+          "[GitHubのリリース](https://github.com/mw00/MayaEngine/releases)からLinuxかWindowsのインストーラーを入手して実行すると、ウィザードが始まります。",
+          "RAMとVRAMに合うモデルとMaya量子化を選びます。確認後にダウンロードされます。",
+          "./maya.sh launch（Windowsは START-MAYA.bat launch）でサーバーを起動します。",
+          "ブラウザーで http://127.0.0.1:8080 を開くか、クライアントをAPIに接続します。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "対応ローカルモデル",
+        "content": [
+          "**バージョン2.0.0は6つのモデルファミリーを手元のハードウェアで動かします。**"
+        ],
+        "items": [
+          "GLM-5.3-Flash（321B）とDeepSeek-V4.1-Flash（748B）。",
+          "Hy4.1-Flash・Hy4-Flash（220B）、Mistral 5 Nano（95B）。",
+          "Qwen4-35B-A3BとInkling 2 Mini（26B）。",
+          "重みには個別のライセンスがあります。使う前に確認してください。"
         ]
       },
       "features": {
         "id": "key-features",
         "title": "主な機能",
         "items": [
-          "**モデル提案。** スクリプトがPCに収まるファイルを提案します。",
-          "**Turboとループ防止。** 品質を少し下げて速度を上げる切り替えと、繰り返しを止める機能があります。",
-          "**同時リクエスト。** 対応構成では最大8件を処理します。",
-          "**複数GPU。** エンジンの範囲内でレイヤーを分割できます。",
-          "**取り込み。** 手元のモデルファイルを再取得せず利用できます。"
+          "**セットアップウィザード。** PCを確認し、システム全体には何も入れません。",
+          "**並列リクエスト。** 対応構成で最大8件を同時処理します。",
+          "**複数GPU。** 複数枚で1つのモデルを分担します。",
+          "**モデルファイル。** 手元の重みをリンクして再ダウンロードを避けられます。",
+          "**ロールバック。** 以前のv2リリースをコマンドで復元できます。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**コーディングエージェントの接続先：** OpenAIかAnthropicのAPIに対応するツールをローカルサーバーに向けます。",
+          "**複数セッション：** プロジェクトによると、対応構成は同時に最大8件に応答します。",
+          "**家庭内で共有：** APIキーを設定してネットワークに公開します。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**空きRAM不足：** プロジェクトによると、SSDが常に動いて遅くなります。他のアプリを閉じるかRAMを増やします。",
+          "**Windowsで急に遅くなる：** カードがいっぱいでGPUメモリがRAMに移っています。モデル設定でVRAMの空きを増やします。",
+          "**8080番が使用中：** すでに起動している可能性があります。--port 8081で起動できます。",
+          "**キーなしで公開：** --host 0.0.0.0の前に--api-keyを設定します。"
         ]
       },
       "privacy": {
@@ -2143,7 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上は開発者の説明です。PromptQuorumは通信内容を確認していません。"
+            "text": "Mayaの通信先についての作者による説明です。"
           }
         ]
       },
@@ -2177,44 +2641,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "豊富なモデル一覧を持つ手軽な実行環境"
           }
         ],
-        "note": "いずれもProject Mayaと比較テストはしていません。選ぶ前に各プロジェクトを確認してください。"
+        "note": "選ぶ前に各プロジェクトのページを確認してください。"
       },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
         "faqs": [
           {
-            "q": "Macで動きますか？",
-            "a": "Apple Siliconで実験的に対応します。開発者によると、MacはGitHubの仮想環境でのみ確認されています。"
+            "q": "MacでProject Mayaは動きますか？",
+            "a": "バージョン2.0.0ではmacOS Metalは含まれません。Apple Silicon向けの旧実験版はv1.2.48にあります。"
           },
           {
             "q": "CPUだけで動きますか？",
-            "a": "READMEがCPUでの代替を挙げるのはQwen4-35B-A3Bのみです。"
+            "a": "READMEはQwen4-35B-A3BのCPU対応を記載しています。"
           },
           {
-            "q": "日本語の説明はありますか？",
-            "a": "リポジトリに日本語版README（README.ja.md）があります。"
+            "q": "更新方法は？",
+            "a": "2.0.0はコマンドの./maya.sh update --index URL、またはオフラインパッケージと./setup.sh --from bundle.zipで更新します。"
           },
           {
-            "q": "回答が遅い・おかしい場合はどう報告しますか？",
-            "a": "直後にレポート機能を実行し、テキストを確認してGitHubのIssueに添付します。"
+            "q": "遅い・誤った回答はどう報告しますか？",
+            "a": "./maya.sh --bench-export maya-report.jsonでハードウェアと設定を出力し、確認してGitHubのIssueに添付します。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "まとめ",
-        "content": "Project Mayaは、十分なメモリがあり自分でビルドできる人向けの、更新が非常に速いプロジェクトです。まずメモリ表を確認し、サーバーはローカルのままかAPIキーを設定し、Qwen4やMistralのエンジンを再利用するならライセンスを読んでください。速度や出力品質はPromptQuorumでは確認していません。"
+        "content": "巨大なオープンモデルを自宅で動かしたく、メモリとNVMeの空きがあるなら、Project Mayaは有力な選択肢です。1つのエンジン、LinuxとWindowsのインストーラー、OpenAI・Anthropic互換APIがそろいます。まずメモリ表を確認し、公開前にAPIキーを設定してください。"
       },
       "sources": {
         "id": "sources",
         "title": "出典",
         "items": [
           "[MayaEngine公式サイト](https://mayaengine.dev/)",
-          "[Project MayaのリポジトリとREADME](https://github.com/mw00/project-maya)",
-          "[セキュリティと通信先](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[ライセンス](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[リリース一覧](https://github.com/mw00/project-maya/releases)"
+          "[Project MayaのリポジトリとREADME](https://github.com/mw00/MayaEngine)",
+          "[セキュリティと通信先](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[ライセンス](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[リリース一覧](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -2231,13 +2695,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Mayaは VRAM だけでなくRAMも必要",
-      "description": "Project Mayaは26B〜748Bの大型モデルを自宅で動かす無料エンジンです。8GBのGPUだけでは足りません。RAM、容量、APIキー、ライセンスを先に確認しましょう。",
+      "headline": "Project Mayaレビュー：748Bまでのモデルを手元のGPUで",
+      "description": "Project Mayaレビュー：MayaEngine 2.0はGPU、RAM、SSDを使い最大748Bのオープンモデルを実行。LinuxとWindows用インストーラー、導入手順と必要メモリ。",
       "url": "https://www.promptquorum.com/ja/power-local-llm/project-maya-review",
       "inLanguage": "ja",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -2286,18 +2772,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya 评测：不只看显存，还要看内存",
-    "seoTitle": "Project Maya 评测：不只看显存，还要看内存",
-    "intro": "Project Maya（MayaEngine）是免费引擎，用显卡、内存和固态硬盘运行大型专家混合模型。PromptQuorum 未安装或测试过它，本文依据开发者公开资料。",
-    "metaDescription": "Project Maya 是在家运行 26B 到 748B 大模型的免费引擎。只有 8 GB 显卡并不够，下载前请先核对内存、硬盘空间、API 密钥和许可证。",
-    "twitterDescription": "Project Maya 能在家用硬件上跑超大开放模型，8 GB 显存只是账单的一部分。",
+    "title": "Project Maya评测：在自己的GPU上运行748B大模型",
+    "seoTitle": "Project Maya评测：在家运行748B大模型",
+    "intro": "Project Maya现以MayaEngine名义发布，是一款免费开源引擎，用你自己的GPU、内存和SSD运行大型MoE模型。本评测介绍安装、内存需求、支持的模型和替代方案。",
+    "metaDescription": "Project Maya评测：MayaEngine 2.0利用GPU、内存和SSD运行最大748B的开源模型，提供Linux与Windows安装包。含安装步骤、内存需求与替代方案。",
+    "twitterDescription": "Project Maya评测：MayaEngine 2.0用自己的GPU、内存和SSD运行超大开源模型。安装、内存需求与替代方案。",
     "audience": "想用游戏电脑或工作站运行超大开放模型、需要了解真实内存与安装成本的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -2321,16 +2807,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya（版本 1.2.41，2026年12月25日发布）是主要采用 MIT 许可证的免费引擎，把大型开放模型分配到显存、系统内存和 NVMe 固态硬盘上。** **门槛从 8 GB 显存起，但还需要多少内存由模型决定。**",
+    "leadAnswerBlock": "**Project Maya可在你自己的GPU上运行最高7480亿参数的开源模型：据项目介绍，最常用的部分放在显卡，其次放在内存，其余放在NVMe固态硬盘。** 以MayaEngine发布的2.0.0版（2026年12月31日）免费，提供Linux和Windows安装包。",
     "quickAnswerTop": {
       "zh": {
-        "question": "8 GB 显卡够用吗？",
-        "answer": "只适用于部分配置。项目称最低 8 GB 显存，但模型表中内存加显存从几十 GB 到 200 GB 以上。",
+        "question": "8GB显存的显卡够用Project Maya吗？",
+        "answer": "部分模型可以：项目将Mistral 5 Nano Maya-XS列为适合8GB显卡加24至32GB内存，Hy4.1-Flash适合8GB起的显卡、内存与显存合计约56至64GB。",
         "bullets": [
-          "用安装脚本从源码构建，没有可直接下载的安装包。",
-          "可在浏览器中聊天，或通过兼容 OpenAI、Anthropic 的 API 接入工具。",
-          "模型文件从几十到数百 GB。",
-          "不改主机设置时，服务只监听本机。"
+          "自2.0.0版起提供Linux和Windows独立安装包。",
+          "可在浏览器聊天，或通过兼容OpenAI和Anthropic的API接入工具。",
+          "六个模型系列，参数规模26B到748B。",
+          "除非修改主机地址，服务器只在本机监听。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2357,8 +2843,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "安装MayaEngine",
+        "anchor": "setup"
+      },
+      {
+        "label": "支持的本地模型",
+        "anchor": "local-models"
+      },
+      {
         "label": "主要功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与隐私",
@@ -2393,51 +2895,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya 是在消费级和工作站显卡上运行超大开放模型的本地服务与浏览器界面。"
+            "text": "Project Maya（MayaEngine）是一个本地服务器加浏览器界面，用于在消费级和工作站GPU上运行超大开源模型。"
           },
           {
             "type": "plain-terms",
-            "text": "它把模型最常用的部分放在显卡上，其余放在内存或高速固态硬盘上，让放不进显卡的模型也能运行。"
+            "text": "大模型中最常用的部分放在显卡上，其余放在内存或高速SSD，因此装不进显卡的模型也能运行。"
           }
         ],
         "items": [
-          "维护情况：1.2.41 于 2026年12月25日发布，不适用停更警告。",
-          "硬件：以 NVIDIA 和 AMD 为主，Intel Arc 为预览，Apple Silicon 为实验性支持。",
-          "许可证：MIT，但 Qwen4 与 Mistral 5 Nano 引擎采用 Project Maya Attribution License 1.0。",
-          "价格：免费；作者征集赞助，未列出付费方案。"
+          "维护：2.0.0版于2026年12月31日发布。",
+          "硬件：以NVIDIA和AMD为主，Intel Arc为预览。",
+          "许可证：引擎和模型模块为Apache-2.0，应用为MIT；模型权重保留各自条款。",
+          "价格：免费；作者接受赞助，并提供可选的付费服务。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "来源查阅日期为2026年12月25日；PromptQuorum 未安装或测试过 Project Maya。"
+            "text": "PromptQuorum未对Project Maya做实机测试。信息来自项目仓库和官网，读取于2027年1月1日。"
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "安装 Project Maya 之前",
-        "content": "**模型文件非常大，下载前请先在内存表中查到你要用的模型。**",
+        "content": "**文件很大，下载前请先在内存表中查看你要用的模型。**",
         "items": [
-          "内存：据 [README](https://github.com/mw00/project-maya/blob/main/README.md)，GLM-5.3-Flash Maya-XS 文件为 73.4 GB，需 64 GB 内存加 24 GB 显卡；推荐的 DeepSeek V4.1 文件为 283 GB，内存加显存约 128 GB。",
-          "网络：[安全说明](https://github.com/mw00/project-maya/blob/main/SECURITY.md)称服务默认只监听本机且未设置 API 密钥，向局域网开放前请先设置。",
-          "修改过的权重：部分模型提供可选的拒答消除，GLM 还有一个由第三方改动的文件，不需要这种行为就不要用。",
-          "替代选择：常规大小模型可看 [KoboldCpp](/zh/power-local-llm/koboldcpp-review) 或 [Ollama](/zh/power-local-llm/ollama-review)，多机组合可看 [exo](/zh/power-local-llm/exo-review)。",
-          "本页补充：内存示例、各平台成熟度、网络默认值和许可证例外汇总。"
+          "内存：据[README](https://github.com/mw00/MayaEngine)，GLM-5.3-Flash Maya-XS为73.4GB，适合64GB内存加24GB显卡；DeepSeek V4.1 1214 Maya-XS为283GB，需约121GB内存。",
+          "网络：[安全说明](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)称服务器只在本机监听，默认没有API密钥。向网络开放前请先设置密钥。",
+          "升级：2.0.0移除了部分旧模型和macOS Metal。如需使用，请停留在v1.2.48。"
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "Project Maya 是什么",
         "content": [
-          "**Project Maya 是面向 26B 到 748B 参数专家混合模型的推理引擎，带浏览器控制台。** 在本机 8080 端口提供聊天、实时监控、设置和模型下载页面。",
-          "编程智能体等客户端可通过 OpenAI、Anthropic、Responses API 或 Ollama 风格的模型 API 连接。支持的模型还能处理图片、PDF 和文档，并可接入 MCP 服务器。"
+          "**Project Maya是带浏览器仪表盘的推理引擎，支持26B到748B的六个MoE模型系列。** 聊天、实时监控、设置和模型页面在本机8080端口提供。",
+          "编程代理等客户端可通过支持工具调用的OpenAI和Anthropic兼容API连接。支持的模型可读取图片。"
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "获取方式",
         "content": [
-          "**克隆仓库后在自己的机器上运行安装脚本。**"
+          "**从GitHub Releases下载对应系统的安装包，或从源码运行安装脚本。**"
         ],
         "columns": [
           "项目",
@@ -2446,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "下载",
-            "获取方式": "[仓库与快速开始](https://github.com/mw00/project-maya#quick-start)；Linux：./setup.sh，Windows：START-MAYA.bat"
+            "获取方式": "[Releases](https://github.com/mw00/MayaEngine/releases)：maya-engine-2.0.0-linux-x86_64.sh或MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "项目": "价格",
@@ -2458,21 +2958,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "隐私政策",
-            "获取方式": "未找到单独页面；[安全说明](https://github.com/mw00/project-maya/blob/main/SECURITY.md)列出了全部网络连接"
+            "获取方式": "[安全说明](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)列出了网络连接"
           },
           {
             "项目": "源代码",
-            "获取方式": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "获取方式": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "安装需要使用终端。发布版本不含安装包。脚本在下载模型前会询问，首次构建时间取决于硬件和模型。"
+        "note": "项目称安装包会校验签名索引和文件哈希。模型文件需另行下载，体积很大。"
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "运行要求",
         "content": [
-          "**需要受支持的显卡和高速固态硬盘，大模型还需要远超普通电脑的内存。**"
+          "**需要受支持的GPU、高速NVMe固态硬盘，以及足够容纳模型的内存与显存。**"
         ],
         "columns": [
           "项目",
@@ -2481,35 +2981,80 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "NVIDIA",
-            "来源说明": "V100 或 RTX 20 及以上，最多 16 卡"
+            "来源说明": "V100或RTX 20及更新，最多16卡"
           },
           {
             "项目": "AMD",
-            "来源说明": "RX 7900 XT/XTX、RX 9070 等"
+            "来源说明": "RX 7900 XT/XTX、RX 9070、Strix Halo等"
           },
           {
             "项目": "Intel Arc",
-            "来源说明": "独立 A/B 系列，8 GB+，预览版"
+            "来源说明": "独立A/B系列，8GB以上，预览"
           },
           {
             "项目": "系统内存",
-            "来源说明": "从 32 GB 起，大模型更多"
+            "来源说明": "32GB可运行，越大越快"
           },
           {
             "项目": "软件",
-            "来源说明": "Linux x86-64 或 Windows 10/11，Python 3.10+"
+            "来源说明": "Linux x86-64或Windows 10/11，Python 3.10+"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "安装MayaEngine",
+        "content": [
+          "**安装、选择装得下的模型，然后启动本地服务器。**"
+        ],
+        "numberedItems": [
+          "从[GitHub Releases](https://github.com/mw00/MayaEngine/releases)下载Linux或Windows安装包并运行，随即进入安装向导。",
+          "按内存和显存选择模型与Maya量化版本，确认后下载。",
+          "用./maya.sh launch启动服务器（Windows：START-MAYA.bat launch）。",
+          "在浏览器打开http://127.0.0.1:8080，或让客户端连接API。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "支持的本地模型",
+        "content": [
+          "**2.0.0版可在自己的硬件上运行六个模型系列。**"
+        ],
+        "items": [
+          "GLM-5.3-Flash（321B）与DeepSeek-V4.1-Flash（748B）。",
+          "Hy4.1-Flash和Hy4-Flash（220B）、Mistral 5 Nano（95B）。",
+          "Qwen4-35B-A3B与Inkling 2 Mini（26B）。",
+          "权重各有许可条款，使用前请阅读。"
         ]
       },
       "features": {
         "id": "key-features",
         "title": "主要功能",
         "items": [
-          "**模型推荐。** 脚本推荐能装下的模型文件。",
-          "**Turbo 与防循环。** 一键以少量质量换速度，并可阻止重复输出。",
-          "**并发请求。** 支持的配置最多同时处理八个。",
-          "**多显卡。** 在引擎限制内把层分到多张卡。",
-          "**导入文件。** 已有模型文件可直接导入，不必重新下载。"
+          "**安装向导。** 检查电脑，不做系统级安装。",
+          "**并行请求。** 支持的配置最多同时处理八个。",
+          "**多GPU。** 多张显卡共同承载一个模型。",
+          "**模型文件。** 可链接现有权重，避免重复下载。",
+          "**回滚。** 可通过命令行恢复之前的v2版本。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**编程代理后端：** 让支持OpenAI或Anthropic API的工具指向本地服务器。",
+          "**多个会话：** 项目称支持的配置可同时应答最多八个请求。",
+          "**家中共享：** 设置API密钥后向局域网开放。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**空闲内存不足：** 项目称此时SSD持续忙碌、速度变慢；请关闭程序或加内存。",
+          "**Windows突然变慢：** 显卡过满，Windows把显存挪到内存；在模型设置中多留显存。",
+          "**8080端口被占用：** 可能Maya已在运行，否则用--port 8081。",
+          "**无密钥开放服务器：** 使用--host 0.0.0.0前先设置--api-key。"
         ]
       },
       "privacy": {
@@ -2522,7 +3067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "以上为开发者的说法。PromptQuorum 未检查该引擎的网络流量。"
+            "text": "以上是作者对Maya网络连接的说明。"
           }
         ]
       },
@@ -2556,44 +3101,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "上手简单、模型库丰富的运行环境"
           }
         ],
-        "note": "以上工具均未与 Project Maya 做过对比测试，选择前请查看各项目页面。"
+        "note": "选择前请查看各项目页面。"
       },
       "faq": {
         "id": "faq",
         "title": "常见问题",
         "faqs": [
           {
-            "q": "能在 Mac 上运行吗？",
-            "a": "仅在 Apple Silicon 上实验性支持。作者称目前只在 GitHub 的虚拟 Mac 上测试过。"
+            "q": "Project Maya能在Mac上运行吗？",
+            "a": "2.0.0版不含macOS Metal。旧版Apple芯片实验构建在v1.2.48中。"
           },
           {
-            "q": "只用 CPU 能运行吗？",
-            "a": "README 仅为 Qwen4-35B-A3B 提到 CPU 后备方案。"
+            "q": "只用CPU能运行吗？",
+            "a": "README列出Qwen4-35B-A3B支持CPU。"
           },
           {
-            "q": "有中文文档吗？",
-            "a": "仓库提供中文版 README（README.zh-CN.md）。"
+            "q": "如何更新？",
+            "a": "2.0.0用命令./maya.sh update --index URL更新，或用离线包配合./setup.sh --from bundle.zip。"
           },
           {
-            "q": "回答慢或出错怎么反馈？",
-            "a": "问题出现后立即运行报告选项，检查生成的文本文件并附到 GitHub Issue。"
+            "q": "回答慢或错误如何反馈？",
+            "a": "运行./maya.sh --bench-export maya-report.json导出硬件与设置信息，检查后附到GitHub Issue。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Project Maya 更新很快，适合内存充足、能自行构建软件的用户。先看内存表，让服务保持本机访问或设置 API 密钥；若要复用 Qwen4 或 Mistral 引擎请阅读许可证。速度与输出质量 PromptQuorum 未做测试。"
+        "content": "如果你想在家运行超大开源模型，并有足够内存和NVMe空间，Project Maya值得选择：一个引擎、Linux和Windows安装包，以及兼容OpenAI和Anthropic的API。请先查看内存表，开放服务器前设置API密钥。"
       },
       "sources": {
         "id": "sources",
         "title": "来源",
         "items": [
           "[MayaEngine 官网](https://mayaengine.dev/)",
-          "[Project Maya 仓库与 README](https://github.com/mw00/project-maya)",
-          "[安全说明与网络连接](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[许可证](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[版本发布](https://github.com/mw00/project-maya/releases)"
+          "[Project Maya 仓库与 README](https://github.com/mw00/MayaEngine)",
+          "[安全说明与网络连接](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[许可证](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[版本发布](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -2610,13 +3155,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya 评测：不只看显存，还要看内存",
-      "description": "Project Maya 是在家运行 26B 到 748B 大模型的免费引擎。只有 8 GB 显卡并不够，下载前请先核对内存、硬盘空间、API 密钥和许可证。",
+      "headline": "Project Maya评测：在自己的GPU上运行748B大模型",
+      "description": "Project Maya评测：MayaEngine 2.0利用GPU、内存和SSD运行最大748B的开源模型，提供Linux与Windows安装包。含安装步骤、内存需求与替代方案。",
       "url": "https://www.promptquorum.com/zh/power-local-llm/project-maya-review",
       "inLanguage": "zh",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -2665,18 +3232,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya يحتاج إلى RAM وليس VRAM فقط: تحقّق أولاً",
-    "seoTitle": "Project Maya يحتاج إلى RAM وليس VRAM فقط: تحقّق أولاً",
-    "intro": "Project Maya (MayaEngine) محرك مجاني يشغّل نماذج خليط الخبراء الكبيرة على GPU وRAM وSSD. لم تثبّته PromptQuorum ولم تختبره؛ تعتمد المراجعة على صفحات المطوّر.",
-    "metaDescription": "Project Maya محرك مجاني لتشغيل نماذج من 26B إلى 748B في المنزل. بطاقة 8 GB وحدها لا تكفي: تحقّق من RAM والقرص ومفتاح API والترخيص.",
-    "twitterDescription": "يشغّل Project Maya نماذج مفتوحة ضخمة على عتاد منزلي، وذاكرة 8 GB ليست سوى جزء من المطلوب.",
+    "title": "مراجعة Project Maya: نماذج حتى 748B على معالجك الرسومي",
+    "seoTitle": "مراجعة Project Maya: نماذج 748B في المنزل",
+    "intro": "يُنشر Project Maya الآن باسم MayaEngine، وهو محرك مجاني مفتوح المصدر يشغّل نماذج mixture-of-experts الكبيرة على GPU وRAM وSSD لديك. تغطي هذه المراجعة التثبيت والذاكرة والنماذج والبدائل.",
+    "metaDescription": "مراجعة Project Maya: يشغّل MayaEngine 2.0 نماذج مفتوحة حتى 748B على GPU والذاكرة وSSD مع مثبتات لـ Linux وWindows. خطوات الإعداد ومتطلبات الذاكرة.",
+    "twitterDescription": "مراجعة Project Maya: يشغّل MayaEngine 2.0 نماذج مفتوحة ضخمة على GPU والذاكرة وSSD. الإعداد والمتطلبات والبدائل.",
     "audience": "أصحاب حواسيب الألعاب أو محطات العمل الراغبون في تشغيل نماذج مفتوحة ضخمة ومعرفة الكلفة الفعلية للذاكرة والإعداد.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2700,15 +3267,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya (الإصدار 1.2.41، صدر في 25 ديسمبر 2026) محرك مجاني بترخيص MIT في معظمه، يوزّع النماذج المفتوحة الكبيرة بين ذاكرة البطاقة وذاكرة النظام وقرص NVMe.** **يبدأ من 8 GB من VRAM، لكن النموذج هو ما يحدد مقدار RAM الإضافي.**",
+    "leadAnswerBlock": "**يشغّل Project Maya نماذج مفتوحة تصل إلى 748 مليار معامل على معالجك الرسومي: وفق المشروع، تبقى الأجزاء الأكثر استخدامًا على بطاقة الرسوم، والتالية في RAM، والباقي على قرص NVMe SSD.** الإصدار 2.0.0 (31 ديسمبر 2026) المنشور باسم MayaEngine مجاني ويأتي بمثبتات لـ Linux وWindows.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل تكفي بطاقة رسوميات بسعة 8 GB؟",
-        "answer": "لبعض الإعدادات فقط. يقول المشروع إنه يعمل من 8 GB، لكن جداول النماذج تذكر مجموع RAM وVRAM من عشرات إلى أكثر من 200 GB.",
+        "question": "هل تكفي بطاقة رسوم بسعة 8 GB لتشغيل Project Maya؟",
+        "answer": "نعم لبعض النماذج: يذكر المشروع Mistral 5 Nano Maya-XS لبطاقة 8 GB مع 24 إلى 32 GB من RAM، وHy4.1-Flash لبطاقات من 8 GB مع نحو 56 إلى 64 GB من RAM وVRAM معًا.",
         "bullets": [
-          "تبنيه من الشيفرة المصدرية بنص إعداد؛ لا يوجد مثبّت للتنزيل.",
-          "تحادثه في المتصفح أو تربط أدوات عبر واجهات متوافقة مع OpenAI وAnthropic.",
-          "تتراوح ملفات النماذج بين عشرات ومئات الغيغابايت.",
+          "مثبتات مستقلة لـ Linux وWindows منذ الإصدار 2.0.0.",
+          "دردشة في المتصفح أو ربط الأدوات عبر واجهات متوافقة مع OpenAI وAnthropic.",
+          "ست عائلات نماذج من 26B إلى 748B معامل.",
           "يستمع الخادم على حاسوبك فقط ما لم تغيّر المضيف."
         ],
         "updatedDate": "2026-12"
@@ -2736,8 +3303,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "إعداد MayaEngine",
+        "anchor": "setup"
+      },
+      {
+        "label": "النماذج المحلية المدعومة",
+        "anchor": "local-models"
+      },
+      {
         "label": "الميزات",
         "anchor": "key-features"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2772,51 +3355,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya خادم محلي بواجهة متصفح لتشغيل نماذج مفتوحة ضخمة على بطاقات المستهلك ومحطات العمل."
+            "text": "Project Maya ‏(MayaEngine) خادم محلي بواجهة متصفح لتشغيل نماذج مفتوحة ضخمة على معالجات رسومية للمستهلكين ومحطات العمل."
           },
           {
             "type": "plain-terms",
-            "text": "يُبقي أكثر أجزاء النموذج استخداماً في البطاقة والباقي في الذاكرة أو على SSD سريع، فيعمل نموذج لا تتسع له البطاقة."
+            "text": "تبقى الأجزاء الأكثر استخدامًا من النموذج الكبير على بطاقة الرسوم والباقي في الذاكرة أو على SSD سريع، فيمكن تشغيل نموذج لا تتسع له البطاقة."
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 1.2.41 في 25 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.",
-          "العتاد: NVIDIA وAMD أساساً؛ Intel Arc في مرحلة معاينة وApple Silicon تجريبي.",
-          "الترخيص: MIT، باستثناء محرّكي Qwen4 وMistral 5 Nano برخصة Project Maya Attribution License 1.0.",
-          "السعر: مجاني؛ يطلب المطوّر الرعاية ولا يعرض خطة مدفوعة."
+          "الصيانة: صدر الإصدار 2.0.0 في 31 ديسمبر 2026.",
+          "العتاد: NVIDIA وAMD هما الهدف الرئيسي، وIntel Arc معاينة.",
+          "الترخيص: المحرك ووحدات النماذج Apache-2.0 والتطبيق MIT، وأوزان النماذج لها شروطها.",
+          "السعر: مجاني؛ يطلب المطور الرعاية ويقدم خدمات مدفوعة اختيارية."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "قُرئت المصادر في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum تطبيق Project Maya ولم تختبره."
+            "text": "لم تختبر PromptQuorum أداة Project Maya عمليًا. المعلومات من مستودع المشروع وموقعه، وقُرئت في 1 يناير 2027."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "قبل تثبيت Project Maya",
-        "content": "**ابحث عن نموذجك في جداول الذاكرة قبل أي تنزيل، فالملفات ضخمة.**",
+        "content": "**ابحث عن نموذجك في جدول الذاكرة قبل تنزيل أي شيء، فالملفات ضخمة جدًا.**",
         "items": [
-          "الذاكرة: وفق [README](https://github.com/mw00/project-maya/blob/main/README.md)، يحتاج GLM-5.3-Flash Maya-XS إلى ملف بحجم 73.4 GB و64 GB من RAM مع بطاقة 24 GB؛ وملف DeepSeek V4.1 الموصى به 283 GB مع نحو 128 GB من RAM وVRAM.",
-          "الشبكة: تقول [ملاحظات الأمان](https://github.com/mw00/project-maya/blob/main/SECURITY.md) إن الخادم يستمع على هذا الحاسوب فقط ولا يضبط مفتاح API افتراضياً. اضبط مفتاحاً قبل فتحه للشبكة.",
-          "الأوزان المعدّلة: يعرض README لبعض النماذج إزالة اختيارية لحالات الرفض وملف GLM عدّله طرف ثالث. لا تستخدمهما ما لم ترد هذا السلوك.",
-          "البدائل: [KoboldCpp](/ar/power-local-llm/koboldcpp-review) أو [Ollama](/ar/power-local-llm/ollama-review) للنماذج المعتادة، و[exo](/ar/power-local-llm/exo-review) لجمع عدة أجهزة.",
-          "ما تضيفه هذه الصفحة: أمثلة الذاكرة ونضج كل منصة وإعدادات الشبكة واستثناءات الترخيص معاً."
+          "الذاكرة: وفق [README](https://github.com/mw00/MayaEngine) حجم GLM-5.3-Flash Maya-XS يبلغ 73.4 GB لأجهزة بـ 64 GB من RAM وبطاقة 24 GB؛ وDeepSeek V4.1 1214 Maya-XS يبلغ 283 GB مع نحو 121 GB من الذاكرة.",
+          "الشبكة: وفق [ملاحظات الأمان](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) يستمع الخادم على هذا الجهاز فقط ولا يضبط مفتاح API افتراضيًا. اضبط مفتاحًا قبل فتحه للشبكة.",
+          "الترقية: يزيل 2.0.0 بعض النماذج القديمة وmacOS Metal. ابقَ على v1.2.48 إن احتجت إليها."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "ما هو Project Maya؟",
         "content": [
-          "**Project Maya محرك استدلال بلوحة تحكم في المتصفح لنماذج خليط الخبراء من 26B إلى 748B معامل.** يوفر المحادثة ومراقباً حياً والإعدادات وصفحة تنزيل النماذج على عنوان محلي، المنفذ 8080.",
-          "تتصل وكلاء البرمجة وغيرها عبر واجهات OpenAI وAnthropic وResponses أو واجهة نماذج بأسلوب Ollama. وفي النماذج المدعومة يقبل الصور وملفات PDF والمستندات ويربط خوادم MCP."
+          "**Project Maya محرك استدلال بلوحة تحكم في المتصفح لست عائلات نماذج mixture-of-experts من 26B إلى 748B معامل.** تُقدَّم الدردشة والمراقبة والإعدادات وصفحة النماذج محليًا على المنفذ 8080.",
+          "تتصل وكلاء البرمجة وغيرها عبر واجهات متوافقة مع OpenAI وAnthropic مع استدعاء الأدوات. وتقرأ النماذج المدعومة الصور."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "التنزيل",
         "content": [
-          "**تنسخ المستودع وتشغّل نص الإعداد على جهازك.**"
+          "**نزّل المثبت المناسب لنظامك من GitHub Releases، أو شغّل سكربت الإعداد من المصدر.**"
         ],
         "columns": [
           "الخيار",
@@ -2825,7 +3406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخيار": "التنزيل",
-            "طريقة الحصول عليه": "[المستودع والبدء السريع](https://github.com/mw00/project-maya#quick-start)؛ Linux: ./setup.sh، وWindows: START-MAYA.bat"
+            "طريقة الحصول عليه": "[Releases](https://github.com/mw00/MayaEngine/releases): ‏maya-engine-2.0.0-linux-x86_64.sh أو MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "الخيار": "السعر",
@@ -2837,21 +3418,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "سياسة الخصوصية",
-            "طريقة الحصول عليه": "لم نجد صفحة مستقلة؛ [ملاحظات الأمان](https://github.com/mw00/project-maya/blob/main/SECURITY.md) تسرد اتصالات الشبكة"
+            "طريقة الحصول عليه": "تسرد [ملاحظات الأمان](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md) اتصالات الشبكة"
           },
           {
             "الخيار": "الشيفرة المصدرية",
-            "طريقة الحصول عليه": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "طريقة الحصول عليه": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "يتطلب التثبيت استخدام الطرفية. لا تحتوي الإصدارات على مثبّتات. يسأل النص قبل تنزيل أي نموذج، ومدة البناء الأول تعتمد على العتاد والنموذج."
+        "note": "وفق المشروع تتحقق المثبتات من الفهرس الموقّع وبصمات الملفات. تُنزَّل ملفات النماذج منفصلة وهي كبيرة."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "المتطلبات",
         "content": [
-          "**تحتاج إلى GPU مدعوم وSSD سريع، وللنماذج الكبيرة إلى RAM أكثر من حاسوب عادي.**"
+          "**يلزم معالج رسومي مدعوم وقرص NVMe سريع وذاكرة RAM وVRAM كافية لنموذجك.**"
         ],
         "columns": [
           "البند",
@@ -2860,35 +3441,80 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "NVIDIA",
-            "ما تقوله المصادر": "V100 أو RTX 20 فأحدث، حتى 16 بطاقة"
+            "ما تقوله المصادر": "V100 أو RTX 20 وأحدث، حتى 16 بطاقة"
           },
           {
             "البند": "AMD",
-            "ما تقوله المصادر": "RX 7900 XT/XTX وRX 9070 وغيرها"
+            "ما تقوله المصادر": "RX 7900 XT/XTX وRX 9070 وStrix Halo وغيرها"
           },
           {
             "البند": "Intel Arc",
-            "ما تقوله المصادر": "فئتا A/B المنفصلتان، 8 GB+، معاينة"
+            "ما تقوله المصادر": "سلسلة A/B المنفصلة، 8 GB فأكثر، معاينة"
           },
           {
             "البند": "ذاكرة النظام",
-            "ما تقوله المصادر": "ابدأ بـ 32 GB وأكثر للنماذج الكبيرة"
+            "ما تقوله المصادر": "32 GB تكفي، والمزيد أسرع"
           },
           {
             "البند": "البرمجيات",
-            "ما تقوله المصادر": "Linux x86-64 أو Windows 10/11 وPython 3.10+"
+            "ما تقوله المصادر": "Linux x86-64 أو Windows 10/11، ‏Python 3.10+"
           }
+        ]
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد MayaEngine",
+        "content": [
+          "**ثبّت، واختر نموذجًا يتسع له جهازك، ثم شغّل الخادم المحلي.**"
+        ],
+        "numberedItems": [
+          "نزّل مثبت Linux أو Windows من [GitHub Releases](https://github.com/mw00/MayaEngine/releases) وشغّله فيبدأ معالج الإعداد.",
+          "اختر نموذجًا وتكميم Maya يناسبان RAM وVRAM؛ ينزّله الإعداد بعد سؤالك.",
+          "شغّل الخادم بالأمر ./maya.sh launch ‏(Windows: ‏START-MAYA.bat launch).",
+          "افتح http://127.0.0.1:8080 في المتصفح أو اربط عميلًا بالواجهة."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "النماذج المحلية المدعومة",
+        "content": [
+          "**يشغّل الإصدار 2.0.0 ست عائلات نماذج على عتادك.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash ‏(321B) وDeepSeek-V4.1-Flash ‏(748B).",
+          "Hy4.1-Flash وHy4-Flash ‏(220B) وMistral 5 Nano ‏(95B).",
+          "Qwen4-35B-A3B وInkling 2 Mini ‏(26B).",
+          "للأوزان تراخيصها الخاصة، فاقرأها قبل الاستخدام."
         ]
       },
       "features": {
         "id": "key-features",
         "title": "الميزات",
         "items": [
-          "**اختيار النموذج.** يقترح النص ملفاً يناسب الحاسوب.",
-          "**Turbo وحماية التكرار.** زر يبادل بعض الجودة بالسرعة، وحماية توقف التكرار.",
-          "**طلبات متوازية.** تخدم بعض الإعدادات حتى ثمانية معاً.",
-          "**عدة بطاقات.** يمكن توزيع الطبقات بينها ضمن حدود المحرك.",
-          "**استيراد الملفات.** يمكن استيراد ملفات موجودة بدلاً من تنزيلها مجدداً."
+          "**معالج الإعداد.** يفحص الجهاز ولا يثبّت شيئًا على مستوى النظام.",
+          "**طلبات متوازية.** حتى ثمانية معًا في الإعدادات المدعومة.",
+          "**عدة معالجات رسومية.** تتقاسم البطاقات نموذجًا واحدًا.",
+          "**ملفات النماذج.** يمكن ربط الأوزان المحلية دون إعادة تنزيلها.",
+          "**الرجوع.** يمكن استعادة إصدار v2 سابق من سطر الأوامر."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**خلفية لوكيل برمجة:** وجّه أداة تدعم واجهة OpenAI أو Anthropic إلى الخادم المحلي.",
+          "**عدة جلسات:** وفق المشروع تجيب الإعدادات المدعومة عن ثمانية طلبات في وقت واحد.",
+          "**مشاركة منزلية:** افتح الخادم للشبكة مع مفتاح API."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**قلة الذاكرة الحرة:** وفق المشروع يصبح الأداء بطيئًا مع انشغال SSD؛ أغلق البرامج أو زد RAM.",
+          "**بطء مفاجئ في Windows:** البطاقة ممتلئة فينقل Windows ذاكرة الرسوم إلى RAM؛ اترك VRAM أكثر في إعدادات النماذج.",
+          "**المنفذ 8080 مستخدم:** ربما يعمل Maya بالفعل، وإلا فاستخدم ‎--port 8081.",
+          "**فتح الخادم دون مفتاح:** اضبط ‎--api-key قبل استخدام ‎--host 0.0.0.0."
         ]
       },
       "privacy": {
@@ -2901,7 +3527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "هذه تصريحات المطوّر، ولم تفحص PromptQuorum حركة بيانات المحرك."
+            "text": "هذه تصريحات المطور بشأن اتصالات Maya بالشبكة."
           }
         ]
       },
@@ -2935,44 +3561,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "بيئة بسيطة بمكتبة نماذج كبيرة"
           }
         ],
-        "note": "لم تُقارَن هذه الأدوات بـ Project Maya بالاختبار؛ راجع صفحة كل مشروع قبل الاختيار."
+        "note": "راجع صفحة كل مشروع قبل الاختيار."
       },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
         "faqs": [
           {
-            "q": "هل يعمل على Mac؟",
-            "a": "بشكل تجريبي فقط على Apple Silicon. يقول المطوّر إن أجهزة Mac اختُبرت حتى الآن على أجهزة GitHub الافتراضية فقط."
+            "q": "هل يعمل Project Maya على Mac؟",
+            "a": "ليس في الإصدار 2.0.0: لا يتضمن macOS Metal. البناء التجريبي القديم لـ Apple Silicon موجود في v1.2.48."
           },
           {
-            "q": "هل يعمل على المعالج وحده؟",
-            "a": "يذكر README بديلاً على CPU لنموذج Qwen4-35B-A3B فقط."
+            "q": "هل يعمل على المعالج المركزي وحده؟",
+            "a": "يذكر README دعم CPU لنموذج Qwen4-35B-A3B."
           },
           {
-            "q": "هل توجد صورة Docker؟",
-            "a": "يقول README إنه لا توجد صورة رسمية، وتتضمن الوثائق طريقة البناء."
+            "q": "كيف أحدّثه؟",
+            "a": "يُحدَّث 2.0.0 من سطر الأوامر بـ ./maya.sh update --index URL أو من حزمة دون اتصال مع ./setup.sh --from bundle.zip."
           },
           {
             "q": "كيف أبلّغ عن إجابة بطيئة أو خاطئة؟",
-            "a": "شغّل خيار التقرير بعد المشكلة مباشرةً، وراجع الملف النصي وأرفقه ببلاغ على GitHub."
+            "a": "شغّل ./maya.sh --bench-export maya-report.json لالتقاط العتاد والإعدادات وراجع الملف وأرفقه بمشكلة على GitHub."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Project Maya مشروع سريع التطور لمن يملك ذاكرة كبيرة ويجيد بناء البرامج. راجع جدول الذاكرة أولاً، وأبقِ الخادم محلياً أو اضبط مفتاح API، واقرأ الترخيص إن أردت إعادة استخدام محرّكي Qwen4 أو Mistral. لم تختبر PromptQuorum سرعته أو جودة إجاباته."
+        "content": "Project Maya خيار قوي إذا أردت تشغيل نماذج مفتوحة ضخمة في المنزل ولديك الذاكرة ومساحة NVMe: محرك واحد ومثبتات لـ Linux وWindows وواجهات متوافقة مع OpenAI وAnthropic. راجع جدول الذاكرة أولًا واضبط مفتاح API قبل فتح الخادم."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
           "[موقع MayaEngine](https://mayaengine.dev/)",
-          "[مستودع Project Maya وملف README](https://github.com/mw00/project-maya)",
-          "[ملاحظات الأمان واتصالات الشبكة](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[التراخيص](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[الإصدارات](https://github.com/mw00/project-maya/releases)"
+          "[مستودع Project Maya وملف README](https://github.com/mw00/MayaEngine)",
+          "[ملاحظات الأمان واتصالات الشبكة](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[التراخيص](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[الإصدارات](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -2989,13 +3615,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya يحتاج إلى RAM وليس VRAM فقط: تحقّق أولاً",
-      "description": "Project Maya محرك مجاني لتشغيل نماذج من 26B إلى 748B في المنزل. بطاقة 8 GB وحدها لا تكفي: تحقّق من RAM والقرص ومفتاح API والترخيص.",
+      "headline": "مراجعة Project Maya: نماذج حتى 748B على معالجك الرسومي",
+      "description": "مراجعة Project Maya: يشغّل MayaEngine 2.0 نماذج مفتوحة حتى 748B على GPU والذاكرة وSSD مع مثبتات لـ Linux وWindows. خطوات الإعداد ومتطلبات الذاكرة.",
       "url": "https://www.promptquorum.com/ar/power-local-llm/project-maya-review",
       "inLanguage": "ar",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -3044,18 +3692,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Overview & Reference",
-    "title": "Project Maya는 VRAM뿐 아니라 RAM도 필요",
-    "seoTitle": "Project Maya는 VRAM뿐 아니라 RAM도 필요",
-    "intro": "Project Maya(MayaEngine)는 대형 Mixture-of-Experts 모델을 GPU, RAM, SSD로 실행하는 무료 엔진입니다. PromptQuorum은 설치하거나 테스트하지 않았으며 개발자의 공개 자료를 바탕으로 합니다.",
-    "metaDescription": "Project Maya는 26B~748B 대형 모델을 집에서 돌리는 무료 엔진입니다. 8GB 그래픽카드만으로는 부족하니 RAM, 저장 공간, API 키, 라이선스를 먼저 확인하십시오.",
-    "twitterDescription": "Project Maya는 초대형 오픈 모델을 가정용 하드웨어에서 실행합니다. VRAM 8GB는 요구 조건의 일부일 뿐입니다.",
+    "title": "Project Maya 리뷰: 748B 모델을 내 GPU에서 실행",
+    "seoTitle": "Project Maya 리뷰: 748B 모델을 집에서 실행",
+    "intro": "Project Maya는 현재 MayaEngine으로 배포되는 무료 오픈소스 엔진으로, 대형 MoE 모델을 사용자의 GPU, RAM, SSD에서 실행합니다. 이 리뷰는 설치, 메모리, 지원 모델, 대안을 다룹니다.",
+    "metaDescription": "Project Maya 리뷰: MayaEngine 2.0은 GPU, RAM, SSD로 최대 748B 오픈 모델을 실행하며 Linux와 Windows 설치 파일을 제공합니다. 설정과 메모리 요구.",
+    "twitterDescription": "Project Maya 리뷰: MayaEngine 2.0은 초대형 오픈 모델을 내 GPU, RAM, SSD에서 실행합니다. 설치, 메모리, 대안 안내.",
     "audience": "게이밍 PC나 워크스테이션에서 초대형 오픈 모델을 돌리고 싶고 실제 메모리와 설치 부담을 알아야 하는 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -3079,16 +3727,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Intel Arc",
       "Apple Silicon"
     ],
-    "leadAnswerBlock": "**Project Maya(버전 1.2.41, 2026년 12월 25일 출시)는 대부분 MIT 라이선스인 무료 엔진으로, 대형 오픈 모델을 그래픽 메모리, 시스템 RAM, NVMe SSD에 나눠 올립니다.** **최소 VRAM은 8GB지만 추가로 필요한 RAM은 모델이 결정합니다.**",
+    "leadAnswerBlock": "**Project Maya는 최대 7,480억 파라미터의 오픈 모델을 사용자의 GPU에서 실행합니다. 프로젝트에 따르면 가장 자주 쓰는 부분은 그래픽 카드, 그다음은 RAM, 나머지는 NVMe SSD에 둡니다.** MayaEngine으로 공개된 2.0.0 버전(2026년 12월 31일)은 무료이며 Linux와 Windows 설치 파일을 제공합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "8GB 그래픽카드로 충분합니까?",
-        "answer": "일부 구성에서만 그렇습니다. 최소 8GB라고 하지만 모델 표의 RAM과 VRAM 합계는 수십 GB에서 200GB 이상까지입니다.",
+        "question": "8GB 그래픽 카드로 Project Maya를 쓸 수 있나요?",
+        "answer": "일부 모델은 가능합니다. 프로젝트는 Mistral 5 Nano Maya-XS를 8GB GPU와 RAM 24~32GB용으로, Hy4.1-Flash를 8GB 이상 카드와 RAM+VRAM 약 56~64GB용으로 안내합니다.",
         "bullets": [
-          "설치 스크립트로 소스에서 빌드하며 내려받는 설치 프로그램은 없습니다.",
-          "브라우저에서 대화하거나 OpenAI·Anthropic 호환 API로 도구를 연결합니다.",
-          "모델 파일은 수십에서 수백 GB입니다.",
-          "호스트를 바꾸지 않으면 서버는 내 PC에서만 접속을 받습니다."
+          "2.0.0 버전부터 Linux와 Windows용 단독 설치 파일을 제공합니다.",
+          "브라우저에서 채팅하거나 OpenAI, Anthropic 호환 API로 연결합니다.",
+          "26B에서 748B까지 6개 모델 계열.",
+          "호스트를 바꾸지 않으면 서버는 내 PC에서만 접속됩니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -3115,8 +3763,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "MayaEngine 설치하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "지원하는 로컬 모델",
+        "anchor": "local-models"
+      },
+      {
         "label": "주요 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -3151,51 +3815,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "snippetBlocks": [
           {
             "type": "one-sentence",
-            "text": "Project Maya는 초대형 오픈 모델을 일반용·워크스테이션 GPU에서 실행하는 로컬 서버와 브라우저 화면입니다."
+            "text": "Project Maya(MayaEngine)는 소비자용 및 워크스테이션 GPU에서 초대형 오픈 모델을 실행하는 로컬 서버와 브라우저 화면입니다."
           },
           {
             "type": "plain-terms",
-            "text": "자주 쓰는 부분은 그래픽카드에, 나머지는 메모리나 빠른 SSD에 두어 카드에 다 들어가지 않는 모델도 실행합니다."
+            "text": "큰 모델에서 자주 쓰는 부분은 그래픽 카드에, 나머지는 메모리나 빠른 SSD에 두므로 카드에 들어가지 않는 모델도 실행할 수 있습니다."
           }
         ],
         "items": [
-          "유지 관리: 1.2.41은 2026년 12월 25일에 출시되어 업데이트 중단 경고가 적용되지 않습니다.",
-          "하드웨어: NVIDIA와 AMD가 중심이며 Intel Arc는 프리뷰, Apple Silicon은 실험 단계입니다.",
-          "라이선스: MIT이며 Qwen4와 Mistral 5 Nano 엔진은 Project Maya Attribution License 1.0입니다.",
-          "가격: 무료이며 개발자는 후원을 요청하지만 유료 요금제는 없습니다."
+          "유지 관리: 2.0.0 버전이 2026년 12월 31일에 공개되었습니다.",
+          "하드웨어: NVIDIA와 AMD가 주요 대상이며 Intel Arc는 프리뷰입니다.",
+          "라이선스: 엔진과 모델 모듈은 Apache-2.0, 앱은 MIT이며 모델 가중치는 각자의 조건을 따릅니다.",
+          "가격: 무료. 제작자는 후원을 요청하며 선택형 유료 서비스가 있습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "출처는 2026년 12월 25일에 확인했습니다. PromptQuorum은 Project Maya를 설치하거나 테스트하지 않았습니다."
+            "text": "PromptQuorum은 Project Maya를 직접 테스트하지 않았습니다. 내용은 프로젝트 저장소와 웹사이트를 2027년 1월 1일에 확인한 것입니다."
           }
         ]
       },
       "beforeYouInstall": {
         "id": "before-you-install",
         "title": "Project Maya 설치 전에 확인할 점",
-        "content": "**파일이 매우 크므로 내려받기 전에 사용할 모델을 메모리 표에서 확인하십시오.**",
+        "content": "**파일이 매우 크므로 내려받기 전에 메모리 표에서 사용할 모델을 확인하세요.**",
         "items": [
-          "메모리: [README](https://github.com/mw00/project-maya/blob/main/README.md)에 따르면 GLM-5.3-Flash Maya-XS는 73.4GB 파일에 RAM 64GB와 24GB 카드가 필요하며, 권장 DeepSeek V4.1 파일은 283GB로 RAM과 VRAM 합계 약 128GB입니다.",
-          "네트워크: [보안 안내](https://github.com/mw00/project-maya/blob/main/SECURITY.md)는 서버가 기본적으로 이 PC에서만 접속을 받고 API 키가 설정되지 않는다고 밝힙니다. 네트워크에 열기 전에 설정하십시오.",
-          "수정된 가중치: 일부 모델에는 선택형 거부 제거 기능이, GLM에는 제3자가 편집한 파일이 있습니다. 그런 동작을 원하지 않으면 쓰지 마십시오.",
-          "대안: 일반 크기 모델은 [KoboldCpp](/ko/power-local-llm/koboldcpp-review)나 [Ollama](/ko/power-local-llm/ollama-review), 여러 대를 묶으려면 [exo](/ko/power-local-llm/exo-review)를 보십시오.",
-          "이 페이지가 더하는 것: 메모리 예시, 플랫폼별 성숙도, 네트워크 기본값, 라이선스 예외를 한곳에 정리했습니다."
+          "메모리: [README](https://github.com/mw00/MayaEngine)에 따르면 GLM-5.3-Flash Maya-XS는 73.4GB로 RAM 64GB와 24GB 카드 PC용이며, DeepSeek V4.1 1214 Maya-XS는 283GB에 메모리 약 121GB가 필요합니다.",
+          "네트워크: [보안 문서](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)에 따르면 서버는 이 PC에서만 접속을 받으며 기본 API 키가 없습니다. 네트워크에 열기 전에 키를 설정하세요.",
+          "업그레이드: 2.0.0은 일부 이전 모델과 macOS Metal을 제외합니다. 필요하면 v1.2.48을 유지하세요."
         ]
       },
       "overview": {
         "id": "what-is-project-maya",
         "title": "Project Maya란 무엇입니까",
         "content": [
-          "**Project Maya는 26B~748B 파라미터의 Mixture-of-Experts 모델을 위한 추론 엔진이며 브라우저 대시보드를 제공합니다.** 로컬 주소 8080 포트에서 채팅, 실시간 모니터, 설정, 모델 다운로드 화면을 씁니다.",
-          "코딩 에이전트 등은 OpenAI, Anthropic, Responses API나 Ollama 방식 모델 API로 연결합니다. 지원 모델은 이미지, PDF, 문서를 받고 MCP 서버도 연결합니다."
+          "**Project Maya는 26B에서 748B까지 6개 MoE 모델 계열을 위한 브라우저 대시보드가 있는 추론 엔진입니다.** 채팅, 실시간 모니터, 설정, 모델 화면이 로컬 8080 포트에서 제공됩니다.",
+          "코딩 에이전트 등은 도구 호출을 지원하는 OpenAI, Anthropic 호환 API로 연결합니다. 지원 모델은 이미지도 읽습니다."
         ]
       },
       "getIt": {
         "id": "get-it",
         "title": "받는 방법",
         "content": [
-          "**저장소를 복제한 뒤 자신의 컴퓨터에서 설치 스크립트를 실행합니다.**"
+          "**GitHub Releases에서 운영체제용 설치 파일을 받거나 소스에서 설치 스크립트를 실행합니다.**"
         ],
         "columns": [
           "항목",
@@ -3204,7 +3866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "다운로드",
-            "받는 방법": "[저장소와 빠른 시작](https://github.com/mw00/project-maya#quick-start). Linux: ./setup.sh, Windows: START-MAYA.bat"
+            "받는 방법": "[Releases](https://github.com/mw00/MayaEngine/releases): maya-engine-2.0.0-linux-x86_64.sh 또는 MayaEngine-Setup-2.0.0-win-x64.exe"
           },
           {
             "항목": "가격",
@@ -3216,21 +3878,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "개인정보 처리방침",
-            "받는 방법": "별도 페이지는 확인되지 않았습니다. [보안 안내](https://github.com/mw00/project-maya/blob/main/SECURITY.md)에 네트워크 연결이 정리되어 있습니다"
+            "받는 방법": "[보안 문서](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)에 네트워크 연결이 정리되어 있습니다"
           },
           {
             "항목": "소스 코드",
-            "받는 방법": "[github.com/mw00/project-maya](https://github.com/mw00/project-maya)"
+            "받는 방법": "[github.com/mw00/MayaEngine](https://github.com/mw00/MayaEngine)"
           }
         ],
-        "note": "설치에는 터미널 사용이 필요합니다. 릴리스에는 설치 파일이 없습니다. 모델을 내려받기 전에 확인을 요청하며 첫 빌드 시간은 하드웨어와 모델에 따라 다릅니다."
+        "note": "프로젝트에 따르면 설치 파일은 서명된 릴리스 색인과 파일 해시를 검증합니다. 모델 파일은 별도로 받으며 용량이 큽니다."
       },
       "requirements": {
         "id": "requirements",
         "itemHeadings": true,
         "title": "요구 사양",
         "content": [
-          "**지원 GPU와 빠른 SSD가 필요하고 큰 모델은 일반 PC보다 많은 RAM을 요구합니다.**"
+          "**지원되는 GPU, 빠른 NVMe SSD, 모델에 충분한 RAM과 VRAM이 필요합니다.**"
         ],
         "columns": [
           "항목",
@@ -3243,15 +3905,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "AMD",
-            "출처의 설명": "RX 7900 XT/XTX, RX 9070 등"
+            "출처의 설명": "RX 7900 XT/XTX, RX 9070, Strix Halo 등"
           },
           {
             "항목": "Intel Arc",
-            "출처의 설명": "외장 A/B 시리즈 8GB 이상, 프리뷰"
+            "출처의 설명": "외장 A/B 시리즈, 8GB 이상, 프리뷰"
           },
           {
             "항목": "시스템 RAM",
-            "출처의 설명": "32GB부터, 큰 모델은 더 필요"
+            "출처의 설명": "32GB로 실행, 많을수록 빠름"
           },
           {
             "항목": "소프트웨어",
@@ -3259,15 +3921,60 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "MayaEngine 설치하기",
+        "content": [
+          "**설치하고, 메모리에 맞는 모델을 고른 뒤 로컬 서버를 실행합니다.**"
+        ],
+        "numberedItems": [
+          "[GitHub Releases](https://github.com/mw00/MayaEngine/releases)에서 Linux나 Windows 설치 파일을 받아 실행하면 설정 마법사가 시작됩니다.",
+          "RAM과 VRAM에 맞는 모델과 Maya 양자화를 고르면 확인 후 내려받습니다.",
+          "./maya.sh launch로 서버를 시작합니다(Windows: START-MAYA.bat launch).",
+          "브라우저에서 http://127.0.0.1:8080을 열거나 클라이언트를 API에 연결합니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "지원하는 로컬 모델",
+        "content": [
+          "**2.0.0 버전은 6개 모델 계열을 내 하드웨어에서 실행합니다.**"
+        ],
+        "items": [
+          "GLM-5.3-Flash(321B)와 DeepSeek-V4.1-Flash(748B).",
+          "Hy4.1-Flash와 Hy4-Flash(220B), Mistral 5 Nano(95B).",
+          "Qwen4-35B-A3B와 Inkling 2 Mini(26B).",
+          "가중치마다 라이선스가 있으니 사용 전에 읽으세요."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "주요 기능",
         "items": [
-          "**모델 추천.** 스크립트가 PC에 맞는 파일을 제안합니다.",
-          "**Turbo와 반복 방지.** 품질을 약간 낮추고 속도를 높이는 스위치와 반복 차단이 있습니다.",
-          "**동시 요청.** 지원 구성은 최대 8건을 처리합니다.",
-          "**다중 GPU.** 엔진 한도 안에서 레이어를 여러 카드에 나눕니다.",
-          "**파일 가져오기.** 이미 있는 모델 파일을 다시 받지 않고 씁니다."
+          "**설정 마법사.** PC를 점검하며 시스템 전체에 설치하지 않습니다.",
+          "**병렬 요청.** 지원 구성에서 최대 8개를 동시에 처리합니다.",
+          "**다중 GPU.** 여러 카드가 하나의 모델을 나눠 맡습니다.",
+          "**모델 파일.** 기존 가중치를 연결해 다시 받지 않아도 됩니다.",
+          "**롤백.** 이전 v2 릴리스를 명령줄에서 복원할 수 있습니다."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "items": [
+          "**코딩 에이전트 백엔드:** OpenAI나 Anthropic API를 지원하는 도구를 로컬 서버에 연결합니다.",
+          "**여러 세션:** 프로젝트에 따르면 지원 구성은 최대 8개 요청에 동시에 답합니다.",
+          "**집에서 공유:** API 키를 설정하고 네트워크에 엽니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**여유 RAM 부족:** 프로젝트에 따르면 SSD가 계속 바쁘고 느려집니다. 프로그램을 닫거나 RAM을 늘리세요.",
+          "**Windows에서 갑자기 느려짐:** 카드가 가득 차 GPU 메모리가 RAM으로 옮겨집니다. 모델 설정에서 VRAM 여유를 늘리세요.",
+          "**8080 포트 사용 중:** Maya가 이미 실행 중일 수 있으며, 아니면 --port 8081을 사용하세요.",
+          "**키 없이 서버 열기:** --host 0.0.0.0 전에 --api-key를 설정하세요."
         ]
       },
       "privacy": {
@@ -3280,7 +3987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "이는 개발자의 설명입니다. PromptQuorum은 엔진의 네트워크 트래픽을 검사하지 않았습니다."
+            "text": "Maya의 네트워크 연결에 대한 제작자의 설명입니다."
           }
         ]
       },
@@ -3314,44 +4021,44 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "핵심 차이": "모델 목록이 큰 간편 실행 환경"
           }
         ],
-        "note": "어느 것도 Project Maya와 비교 테스트하지 않았습니다. 고르기 전에 각 프로젝트를 확인하십시오."
+        "note": "선택하기 전에 각 프로젝트 페이지를 확인하세요."
       },
       "faq": {
         "id": "faq",
         "title": "자주 묻는 질문",
         "faqs": [
           {
-            "q": "Mac에서 실행됩니까?",
-            "a": "Apple Silicon에서 실험적으로만 지원합니다. 개발자는 Mac을 지금까지 GitHub 가상 환경에서만 시험했다고 밝힙니다."
+            "q": "Project Maya는 Mac에서 실행되나요?",
+            "a": "2.0.0에는 macOS Metal이 포함되지 않습니다. Apple Silicon용 이전 실험 빌드는 v1.2.48에 있습니다."
           },
           {
-            "q": "CPU만으로 실행됩니까?",
-            "a": "README는 Qwen4-35B-A3B에 한해 CPU 대체 경로를 언급합니다."
+            "q": "CPU만으로 실행할 수 있나요?",
+            "a": "README는 Qwen4-35B-A3B의 CPU 지원을 안내합니다."
           },
           {
-            "q": "Docker 이미지가 있습니까?",
-            "a": "README에 따르면 공식 이미지는 없고 문서에 빌드 방법이 있습니다."
+            "q": "업데이트는 어떻게 하나요?",
+            "a": "2.0.0은 ./maya.sh update --index URL 명령이나 오프라인 패키지와 ./setup.sh --from bundle.zip으로 업데이트합니다."
           },
           {
-            "q": "답변이 느리거나 틀리면 어떻게 알립니까?",
-            "a": "문제 직후 보고 옵션을 실행하고 텍스트 파일을 확인한 뒤 GitHub 이슈에 첨부합니다."
+            "q": "느리거나 틀린 답은 어떻게 신고하나요?",
+            "a": "./maya.sh --bench-export maya-report.json로 하드웨어와 설정 정보를 저장해 확인한 뒤 GitHub 이슈에 첨부합니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "Project Maya는 메모리가 충분하고 직접 빌드할 수 있는 사람을 위한, 발전이 빠른 프로젝트입니다. 먼저 메모리 표를 확인하고 서버는 로컬로 두거나 API 키를 설정하며, Qwen4나 Mistral 엔진을 재사용하려면 라이선스를 읽으십시오. 속도와 출력 품질은 PromptQuorum이 확인하지 않았습니다."
+        "content": "초대형 오픈 모델을 집에서 실행하고 싶고 메모리와 NVMe 공간이 있다면 Project Maya는 좋은 선택입니다. 하나의 엔진, Linux와 Windows 설치 파일, OpenAI 및 Anthropic 호환 API를 갖췄습니다. 먼저 메모리 표를 확인하고 서버를 열기 전에 API 키를 설정하세요."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
           "[MayaEngine 웹사이트](https://mayaengine.dev/)",
-          "[Project Maya 저장소와 README](https://github.com/mw00/project-maya)",
-          "[보안 안내와 네트워크 연결](https://github.com/mw00/project-maya/blob/main/SECURITY.md)",
-          "[라이선스](https://github.com/mw00/project-maya/blob/main/LICENSES.md)",
-          "[릴리스](https://github.com/mw00/project-maya/releases)"
+          "[Project Maya 저장소와 README](https://github.com/mw00/MayaEngine)",
+          "[보안 안내와 네트워크 연결](https://github.com/mw00/MayaEngine/blob/main/SECURITY.md)",
+          "[라이선스](https://github.com/mw00/MayaEngine/blob/main/LICENSES.md)",
+          "[릴리스](https://github.com/mw00/MayaEngine/releases)"
         ]
       },
       "relatedReading": {
@@ -3368,13 +4075,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Project Maya는 VRAM뿐 아니라 RAM도 필요",
-      "description": "Project Maya는 26B~748B 대형 모델을 집에서 돌리는 무료 엔진입니다. 8GB 그래픽카드만으로는 부족하니 RAM, 저장 공간, API 키, 라이선스를 먼저 확인하십시오.",
+      "headline": "Project Maya 리뷰: 748B 모델을 내 GPU에서 실행",
+      "description": "Project Maya 리뷰: MayaEngine 2.0은 GPU, RAM, SSD로 최대 748B 오픈 모델을 실행하며 Linux와 Windows 설치 파일을 제공합니다. 설정과 메모리 요구.",
       "url": "https://www.promptquorum.com/ko/power-local-llm/project-maya-review",
       "inLanguage": "ko",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -3422,5 +4151,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         }
       ]
     }
-  },
+  }
 }

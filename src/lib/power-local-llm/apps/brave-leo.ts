@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MPL-2.0', // brave/brave-browser repository
   price: 'freemium', // Free tier plus Leo Premium (price not listed on brave.com/leo)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // BYOM blog suggests an 8 GB RAM laptop for llama3 via Ollama, no fixed requirement
-  stars: 24568, // github.com/brave/brave-browser, GitHub API 2026-12-22
+  stars: 24674, // github.com/brave/brave-browser, GitHub API 2027-01-01
   addedDate: '2026-12-22',
   status: 'listed',
   uses: ['chat'],
@@ -48,14 +48,14 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://brave.com/privacy/browser/',
   reviewSlug: 'brave-leo-review',
   pqReview: {
-    date: '2026-12-22',
+    date: '2027-01-01',
     version: '1.101.68',
     versionSourceUrl: 'https://github.com/brave/brave-browser/releases/tag/v1.101.68',
   },
   verdict: 'Best for people who already use the Brave browser and want a built-in assistant, with an optional desktop bring-your-own-model path to a local Ollama model; the default models run on Brave\'s servers, mobile local-model support was not confirmed and PromptQuorum did not test it hands-on.',
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { fullBrowser: true, pageChat: true, ollama: true, customEndpoint: true },
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
   lastUpstreamUpdate: '2026-12-22', // GitHub release v1.101.68 of brave/brave-browser
   lastUpstreamUpdateSource: 'https://github.com/brave/brave-browser/releases/tag/v1.101.68',
 }

@@ -17,6 +17,7 @@
 // - Compare: customEndpoint, mcp, fileChat, voice (desktop-chat) and visionInput, voice (mobile-chat) are set from the README feature list. ollama is not set (the README names Ollama only as a web-search service, not as a model provider),
 //   builtInEngine/offline/importModels/modelDownloads are not documented, so they stay unset (never false).
 // - Platform roundups: iOS and Android → added to best-local-llm-apps-iphone-2026 and best-local-llm-apps-android-2026 (9 locales, intake step 4b).
+// 2027-01-01: release 1.3.11 (2026-12-28; App Store 1.3.11 dated 2026-12-29), 5264 stars (GitHub API).
 // Last upstream update: 2026-12-20 (newer of latest release 2026-12-14 and last push 2026-12-20; GitHub API 2026-12-22) → NOT stale (3-month rule; 2 days).
 
 import type { ToolRecord } from './types'
@@ -33,7 +34,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0', // GitHub API and LICENSE file
   price: 'free', // App Store US: Free; GitHub builds free; providers billed separately
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // models run at the provider or your own endpoint; no minimum stated
-  stars: 5142,
+  stars: 5264,
   addedDate: '2026-12-22',
   status: 'listed',
   uses: ['chat', 'agent', 'phone'],
@@ -61,11 +62,11 @@ export const app: ToolRecord = {
   compare: { customEndpoint: true, mcp: true, fileChat: true, voice: true, visionInput: true },
   reviewSlug: 'kelivo-review',
   pqReview: {
-    date: '2026-12-22',
-    version: '1.3.10',
-    versionSourceUrl: 'https://github.com/Chevey339/kelivo/releases/tag/v1.3.10',
+    date: '2027-01-01',
+    version: '1.3.11',
+    versionSourceUrl: 'https://github.com/Chevey339/kelivo/releases/tag/v1.3.11',
   },
-  lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-20', // last commit on main 2026-12-20T04:51Z, pushed_at 2026-12-20; latest release v1.3.10 published 2026-12-14
-  lastUpstreamUpdateSource: 'https://github.com/Chevey339/kelivo (last push 2026-12-20; latest release v1.3.10, 2026-12-14)',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-28', // release v1.3.11 published 2026-12-28 (GitHub API, read 2027-01-01)
+  lastUpstreamUpdateSource: 'https://github.com/Chevey339/kelivo/releases/tag/v1.3.11',
 }

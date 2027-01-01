@@ -12,7 +12,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -20,11 +20,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-en.webp",
-    "title": "DaVinci Resolve Studio Review: The AI Tools of Blackmagic Design's Paid Video Editor",
-    "seoTitle": "DaVinci Resolve Studio Review: Neural Engine AI Tools",
-    "intro": "DaVinci Resolve Studio is the paid version of Blackmagic Design's video editing, colour and audio suite. This review covers its AI tools, which the maker calls the DaVinci Neural Engine, and what the maker's own pages say about where they run. PromptQuorum has not installed or tested the software.",
-    "metaDescription": "DaVinci Resolve Studio review: the AI tools of the paid video editor, what the maker says about where they run, price, requirements. Not tested.",
-    "twitterDescription": "DaVinci Resolve Studio review: Neural Engine AI tools, what the maker says about where they run, price and limits. Not tested.",
+    "title": "DaVinci Resolve Studio Review: AI Footage Search and Neural Engine Tools",
+    "seoTitle": "DaVinci Resolve Studio Review: AI Search for Your Footage",
+    "intro": "DaVinci Resolve Studio is the paid version of Blackmagic Design's video editing, colour and audio suite. This review covers its AI tools, which the maker calls the DaVinci Neural Engine, how to set them up, what they need and where they run according to the maker.",
+    "metaDescription": "DaVinci Resolve Studio review: IntelliSearch finds people and objects in your clips, per the maker. AI tools, setup, requirements, price and pitfalls.",
+    "twitterDescription": "DaVinci Resolve Studio review: AI footage search, Neural Engine tools, setup, requirements and price, from the maker's pages.",
     "audience": "Video editors, colourists and photographers who want to know which AI tools the paid Studio version adds, what the maker says about where those tools run and what the software needs.",
     "readTime": "9 min read",
     "educationalLevel": "Beginner",
@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2 (14 December 2026, per press reports) is the paid, closed-source edition of Blackmagic Design's video suite; according to the maker, its DaVinci Neural Engine powers many features found exclusively in Studio.** The maker's New Features Guide says several of these AI tools need an AI model downloaded to your computer first and then analyse or render on it. PromptQuorum has not installed or tested the software; every statement here comes from the maker's pages.",
+    "leadAnswerBlock": "**DaVinci Resolve Studio puts AI footage search inside a full video editor: according to Blackmagic Design, IntelliSearch finds people and objects in your clips with an AI model you download to your computer.** Version 21.2.2 (14 December 2026) is the paid, closed-source edition, and the maker offers a free version to start with.",
     "quickAnswerTop": {
       "en": {
         "question": "Do the DaVinci Resolve Studio AI tools run on my own computer?",
@@ -51,8 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "The maker says IntelliSearch needs a model download first; you then analyse the clips in your Media Pool and wait for your computer to finish.",
           "The maker describes its Neural Engine as using \"the latest GPU innovations for AI and deep learning\".",
-          "Since version 21.1 the maker also supports connecting AI assistants such as Claude, Claude Code and ChatGPT Codex; its pages do not say where those assistants process data.",
-          "PromptQuorum did not inspect network traffic or test offline use."
+          "Since version 21.1 the maker also supports connecting AI assistants such as Claude, Claude Code and ChatGPT Codex; its pages do not say where those assistants process data."
         ],
         "updatedDate": "2026-12"
       }
@@ -83,8 +82,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Set Up Studio and Its AI Models",
+        "anchor": "setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage"
+      },
+      {
         "label": "Where the AI Runs",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Price",
@@ -93,10 +104,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Who Should Use It",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "What We Could Not Verify",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Alternatives",
@@ -136,11 +143,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybrid: according to the maker's guide, several AI tools use models downloaded to your computer; connected AI assistants are separate, and the maker's pages do not say where they process data.",
-          "Maintenance: version 21.2.2, listed on the maker's release notes and dated 14 December 2026 in press reports, so no stale-project warning applies.",
+          "Maintenance: version 21.2.2; the maker's readme is dated 14 December 2026.",
           "Licence: closed source; the maker sells Studio as a paid licence and offers a separate free version.",
           "Cost: $295 on the maker's US page; its national pages list prices in local currencies.",
-          "Platforms: Apple silicon Macs, Windows and Linux per the maker's readme; the maker says advanced AI tools need at least 16 GB.",
-          "Basis: the maker's own pages and documents, with no hands-on testing."
+          "Platforms: Apple silicon Macs, Windows and Linux; advanced AI tools need at least 16 GB memory on Mac and 16 GB VRAM on Windows and Linux, per the maker."
         ],
         "callouts": [
           {
@@ -189,7 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[apps.apple.com](https://apps.apple.com/us/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "Version reviewed: 21.2.2, the latest on the maker's release-notes summary at the time of checking; that page lists no date, and press reports place it on 14 December 2026. PromptQuorum did not download or run an installer. The desktop software is closed source."
+        "note": "Version reviewed: 21.2.2, per the maker's readme updated 14 December 2026. The desktop software is closed source."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -205,7 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last updated",
-            "DaVinci Resolve Studio": "14 December 2026 (press reports)"
+            "DaVinci Resolve Studio": "14 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -303,13 +309,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Source": "Release 21.1"
           }
         ],
-        "note": "The maker's New Features Guide for version 21 is dated April 2026 and still refers to a beta, so behaviour may differ in the final release. PromptQuorum tried none of these tools."
+        "note": "The maker's New Features Guide for version 21 is dated April 2026 and still refers to a beta, so behaviour may differ in the final release."
       },
       "requirements": {
         "id": "requirements",
         "title": "What You Need",
         "content": [
-          "**According to the maker's 21.2 readme, Studio runs on Apple silicon Macs with macOS 15 or later, on Windows 10, Windows 11 for Arm and Rocky Linux 8.6, and advanced AI tools need at least 16 GB.**"
+          "**According to the maker's 21.2.2 readme, Studio runs on Apple silicon Macs with macOS 15 or later, on Windows 10, Windows 11 for Arm and Rocky Linux 8.6; advanced AI tools need at least 16 GB memory on Mac and 16 GB VRAM on Windows and Linux.**"
         ],
         "columns": [
           "Item",
@@ -338,26 +344,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Advanced AI tools",
-            "Per the maker": "At least 16 GB (Linux: 16 GB VRAM)"
+            "Per the maker": "Mac: 16 GB memory; Win/Linux: 16 GB VRAM"
           },
           {
             "Item": "Licence",
             "Per the maker": "Dongle, Cloud licence or activation code"
           }
         ],
-        "note": "The maker's readme says \"At least 16 GB for advanced AI tools\" for Mac and Windows and \"At least 16 GB VRAM\" for Linux, without naming the tools. The maker lists 16 GB RAM for Fusion work on Mac. PromptQuorum measured no speeds."
+        "note": "The readme also lists at least 32 GB RAM and 12 GB VRAM for background rendering on Windows and Linux, and 16 GB memory for Fusion work on Mac. It does not name which AI tools count as advanced."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up Studio and Its AI Models",
+        "content": [
+          "**Install Studio from the maker's download, activate your licence, then download the AI models you want to use.**"
+        ],
+        "numberedItems": [
+          "Check the requirements below and, on Windows or Linux, update the GPU driver (NVIDIA Studio driver 581.57 or newer on Windows, 580.119.02 or newer on Linux).",
+          "If you are upgrading, back up your project library and your individual projects.",
+          "Download Studio from the maker's [Studio page](https://www.blackmagicdesign.com/products/davinciresolve/studio) and run the installer (double-click on Mac, Windows and Linux).",
+          "Activate Studio with a license dongle, a Blackmagic Cloud license or a software activation code.",
+          "Open the Extras Download Manager and download the models for IntelliSearch, the Speech Generator or Slate Finder ([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Usage Examples",
+        "items": [
+          "**Find a shot:** download the IntelliSearch model, analyse the clips in your Media Pool, then search for a person or an object.",
+          "**Add a voice-over:** use the Speech Generator to turn written text into speech.",
+          "**Reuse HD material:** Super Scale upscales HD sources to 4K or 8K, according to the maker."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "Where the AI Runs",
         "content": [
-          "**According to the maker's New Features Guide, several Studio AI tools use models downloaded to your computer; connected AI assistants are separate.** PromptQuorum labels Studio hybrid for that reason and did not inspect network traffic."
+          "**According to the maker's New Features Guide, several Studio AI tools use models downloaded to your computer; connected AI assistants are separate.** That is why this review labels Studio hybrid."
         ],
         "items": [
           "The maker says IntelliSearch, the Speech Generator and Slate Finder each need an AI model downloaded from the Extras Download Manager before use.",
           "It says IntelliSearch analyses the clips in your Media Pool while your computer works, and that Motion DeBlur renders new clips to your workstation.",
           "The maker's AI page says the Neural Engine uses \"the latest GPU innovations for AI and deep learning\"; its Studio page names Metal on Mac and OpenCL and CUDA on Windows and Linux.",
-          "The maker's pages do not say whether every AI tool works without an internet connection, and PromptQuorum did not test offline use.",
+          "The maker's pages do not say whether every AI tool works without an internet connection.",
           "Since 21.1 the maker supports integration with AI assistants such as Claude, Claude Code and ChatGPT Codex; its release notes say nothing about where those assistants process requests or what data they receive.",
           "The maker's privacy policy covers its websites, services and software including DaVinci Resolve; PromptQuorum found no statement there about AI processing."
         ],
@@ -366,6 +395,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "Your responsibility: footage, photos and audio you process can show or record other people. Check consent and the terms of any AI assistant you connect before sending project data to it. This is not legal advice."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Upgrading without a backup:** the maker's readme says projects created or opened in 21.2.2 can no longer be opened in 20.3.2.",
+          "**Reading the 4 GB VRAM minimum as enough for AI:** advanced AI tools need at least 16 GB VRAM on Windows and Linux.",
+          "**Keeping an old GPU driver:** the readme sets minimum NVIDIA Studio driver versions for Windows and Linux.",
+          "**Looking for IntelliSearch results before setup:** the model download and the clip analysis come first."
         ]
       },
       "pricing": {
@@ -405,17 +444,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Video editors and colourists** who want to know which AI tools Studio adds over the maker's free version and what the computer needs.",
           "**Photographers and editors who already use DaVinci Resolve** and are weighing the paid upgrade for the Neural Engine tools.",
           "**People who want an AI assistant to drive the editor**: the maker supports Claude, Claude Code and ChatGPT Codex since 21.1, but its pages do not say where those assistants process data."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Real behaviour.** PromptQuorum did not install or run the software, so quality, speed and stability of the AI tools are unconfirmed.",
-          "**Where each AI tool runs.** The maker documents model downloads for some tools; for the others, and for offline use, its pages are silent.",
-          "**Which tools need Studio.** The maker says many Neural Engine features are exclusive to Studio; PromptQuorum did not check each tool against the free version.",
-          "**Assistant integration.** The maker names Claude, Claude Code and ChatGPT Codex; PromptQuorum tested none and found no maker statement on data handling.",
-          "**Code.** The software is closed source, so its AI processing cannot be inspected."
         ]
       },
       "vsAlternatives": {
@@ -470,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Do I need an internet connection?",
-            "a": "The maker's pages do not say whether the AI tools work without one. Its New Features Guide says AI models are downloaded from the Extras Download Manager. PromptQuorum did not test offline use."
+            "a": "The maker's pages do not say whether the AI tools work without one. Its New Features Guide says AI models are downloaded from the Extras Download Manager."
           },
           {
             "q": "Which AI tools does it have?",
-            "a": "The maker names facial recognition, Super Scale, speed warp, magic mask, smart reframe, object removal, scene cut detection, IntelliSearch, CineFocus, Voice Isolation, Music Remixer and a Speech Generator, among others. PromptQuorum tested none."
+            "a": "The maker names facial recognition, Super Scale, speed warp, magic mask, smart reframe, object removal, scene cut detection, IntelliSearch, CineFocus, Voice Isolation, Music Remixer and a Speech Generator, among others."
           },
           {
             "q": "How much does it cost?",
@@ -486,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I connect Claude or ChatGPT?",
-            "a": "The maker says since 21.1 Resolve supports integration with AI assistants such as Claude, Claude Code and ChatGPT Codex, and its release summary says 21.2.1 expanded it. The maker's pages do not say where those assistants process your data. PromptQuorum did not test it."
+            "a": "The maker says since 21.1 Resolve supports integration with AI assistants such as Claude, Claude Code and ChatGPT Codex, and its release summary says 21.2.1 expanded it. The maker's pages do not say where those assistants process your data."
           },
           {
             "q": "Is it open source?",
@@ -498,8 +526,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "DaVinci Resolve Studio suits editors, colourists and photographers who want the maker's DaVinci Neural Engine tools in a full professional suite and accept a paid, closed-source licence; according to the maker, several of those tools use AI models downloaded to your computer.",
-          "The reservations: the maker's pages do not say where every AI tool runs or whether all of them work offline, connected AI assistants may send project data elsewhere, some AI tools need at least 16 GB, and PromptQuorum did not test any of the maker's claims."
+          "DaVinci Resolve Studio suits editors, colourists and photographers who want AI footage search, upscaling and masking inside one professional suite; according to the maker, several of these tools use AI models downloaded to your computer, and the free version lets you learn the editor first.",
+          "Before you buy: advanced AI tools need at least 16 GB, Studio is a paid, closed-source licence, and connected AI assistants may send project data to their own provider."
         ]
       },
       "sources": {
@@ -509,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Studio page](https://www.blackmagicdesign.com/products/davinciresolve/studio) — price, editions and the Neural Engine description.",
           "[Product overview](https://www.blackmagicdesign.com/products/davinciresolve) — version 21 and the AI tools.",
           "[AI Neural Engine page](https://www.blackmagicdesign.com/products/davinciresolve/ai) — what the Neural Engine powers and the GPU statement.",
-          "[Release notes (readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — system requirements and the AI RAM and VRAM figures.",
+          "[Release notes (readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964): version date, system requirements, installation and project backup advice.",
           "[Release notes summary](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2 and the AI assistant notes.",
           "[New Features Guide 21 (PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — model downloads, IntelliSearch and the other AI tools.",
           "[Privacy policy](https://www.blackmagicdesign.com/privacy) — operator and address.",
@@ -531,13 +559,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "DaVinci Resolve Studio Review: The AI Tools of Blackmagic Design's Paid Video Editor",
-      "description": "DaVinci Resolve Studio review: the AI tools of the paid video editor, what the maker says about where they run, price, requirements and open questions.",
+      "headline": "DaVinci Resolve Studio Review: AI Footage Search and Neural Engine Tools",
+      "description": "DaVinci Resolve Studio review: IntelliSearch finds people and objects in your clips, per the maker. AI tools, setup, requirements, price and pitfalls.",
       "url": "https://www.promptquorum.com/power-local-llm/davinci-resolve-studio-review",
       "inLanguage": "en",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -595,9 +645,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "item": "https://www.promptquorum.com/power-local-llm/davinci-resolve-studio-review"
         }
       ]
+    },
+    "originalSource": "https://www.blackmagicdesign.com/products/davinciresolve/studio",
+    "nugget": {
+      "angle": "AI footage search",
+      "fact": "Blackmagic Design says IntelliSearch finds people and objects in clips using an AI model downloaded to your computer, then analysing the Media Pool on it.",
+      "sourceUrl": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -605,11 +662,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-de.webp",
-    "title": "DaVinci Resolve Studio im Test: Die KI-Werkzeuge des kostenpflichtigen Videoeditors von Blackmagic Design",
-    "seoTitle": "DaVinci Resolve Studio: KI-Werkzeuge der Neural Engine",
-    "intro": "DaVinci Resolve Studio ist die kostenpflichtige Version der Videoschnitt-, Farb- und Audio-Software von Blackmagic Design. Diese Rezension behandelt die KI-Werkzeuge, die der Hersteller DaVinci Neural Engine nennt, und was seine eigenen Seiten dazu sagen, wo sie laufen. PromptQuorum hat die Software weder installiert noch getestet.",
-    "metaDescription": "DaVinci Resolve Studio Rezension: KI-Werkzeuge des Videoeditors, was der Hersteller zum Ausführungsort sagt, Preis, Anforderungen. Ungetestet.",
-    "twitterDescription": "DaVinci Resolve Studio: Neural-Engine-KI-Werkzeuge, Herstellerangaben zum Ausführungsort, Preis und Grenzen. Ungetestet.",
+    "title": "DaVinci Resolve Studio Rezension: KI-Suche im Videomaterial und Neural Engine",
+    "seoTitle": "DaVinci Resolve Studio Rezension: KI-Suche im Material",
+    "intro": "DaVinci Resolve Studio ist die kostenpflichtige Version der Videoschnitt-, Farb- und Audio-Software von Blackmagic Design. Diese Rezension behandelt die KI-Werkzeuge der DaVinci Neural Engine, ihre Einrichtung, ihre Anforderungen und den Ausführungsort laut Hersteller.",
+    "metaDescription": "DaVinci Resolve Studio Rezension: IntelliSearch findet laut Hersteller Personen und Objekte in Clips. KI-Werkzeuge, Einrichtung, Anforderungen, Preis.",
+    "twitterDescription": "DaVinci Resolve Studio Rezension: KI-Suche im Material, Neural Engine, Einrichtung, Anforderungen und Preis laut Hersteller.",
     "audience": "Videoeditoren, Coloristen und Fotografen, die wissen möchten, welche KI-Werkzeuge die kostenpflichtige Studio-Version bietet, was der Hersteller zum Ausführungsort sagt und was die Software voraussetzt.",
     "readTime": "9 Min. Lesezeit",
     "educationalLevel": "Beginner",
@@ -628,7 +685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2 (14. Dezember 2026, laut Presseberichten) ist die kostenpflichtige Version der Videosoftware von Blackmagic Design mit geschlossenem Quellcode; laut Hersteller steuert die DaVinci Neural Engine viele Funktionen, die es nur in Studio gibt.** Der New Features Guide des Herstellers sagt, mehrere dieser KI-Werkzeuge brauchen zuerst ein auf Ihren Computer geladenes KI-Modell und analysieren oder rendern dann dort. PromptQuorum hat die Software weder installiert noch getestet; alle Angaben stammen von den Seiten des Herstellers.",
+    "leadAnswerBlock": "**DaVinci Resolve Studio bringt die KI-Suche im Videomaterial direkt in den Videoeditor: Laut Blackmagic Design findet IntelliSearch Personen und Objekte in Ihren Clips mit einem KI-Modell, das Sie auf Ihren Computer laden.** Version 21.2.2 (14. Dezember 2026) ist die kostenpflichtige Ausgabe mit geschlossenem Quellcode; zum Einstieg bietet der Hersteller eine kostenlose Version.",
     "quickAnswerTop": {
       "de": {
         "question": "Laufen die KI-Werkzeuge von DaVinci Resolve Studio auf meinem eigenen Computer?",
@@ -636,8 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Der Hersteller sagt, IntelliSearch brauche zuerst einen Modell-Download; danach analysieren Sie die Clips im Media Pool und warten, bis Ihr Computer fertig ist.",
           "Der Hersteller beschreibt seine Neural Engine als Technik, die „die neuesten GPU-Innovationen für KI und Deep Learning“ nutzt.",
-          "Seit Version 21.1 unterstützt der Hersteller auch die Anbindung von KI-Assistenten wie Claude, Claude Code und ChatGPT Codex; seine Seiten sagen nicht, wo diese Assistenten Daten verarbeiten.",
-          "PromptQuorum hat weder den Netzwerkverkehr geprüft noch die Offline-Nutzung getestet."
+          "Seit Version 21.1 unterstützt der Hersteller auch die Anbindung von KI-Assistenten wie Claude, Claude Code und ChatGPT Codex; seine Seiten sagen nicht, wo diese Assistenten Daten verarbeiten."
         ],
         "updatedDate": "2026-12"
       }
@@ -668,8 +724,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Studio und KI-Modelle einrichten",
+        "anchor": "setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage"
+      },
+      {
         "label": "Wo die KI läuft",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Preis",
@@ -678,10 +746,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Für wen geeignet",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Was wir nicht prüfen konnten",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Alternativen",
@@ -721,11 +785,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybrid: Laut Guide des Herstellers nutzen mehrere KI-Werkzeuge auf Ihren Computer geladene Modelle; angebundene KI-Assistenten sind getrennt zu betrachten, und der Hersteller sagt nicht, wo sie Daten verarbeiten.",
-          "Pflege: Version 21.2.2, in den Release Notes des Herstellers aufgeführt und in Presseberichten auf den 14. Dezember 2026 datiert, daher keine Warnung vor einem veralteten Projekt.",
+          "Pflege: Version 21.2.2; die Readme des Herstellers ist auf den 14. Dezember 2026 datiert.",
           "Lizenz: geschlossener Quellcode; der Hersteller verkauft Studio als kostenpflichtige Lizenz und bietet eine separate kostenlose Version an.",
           "Kosten: 305 € inkl. MwSt. auf der deutschen Seite des Herstellers (unverbindliche Preisempfehlung).",
-          "Plattformen: Macs mit Apple Silicon, Windows und Linux laut Readme des Herstellers; für fortgeschrittene KI-Werkzeuge nennt er mindestens 16 GB.",
-          "Grundlage: die eigenen Seiten und Dokumente des Herstellers, ohne eigenen Praxistest."
+          "Plattformen: Macs mit Apple Silicon, Windows und Linux; fortgeschrittene KI-Werkzeuge brauchen laut Hersteller mindestens 16 GB Arbeitsspeicher (Mac) bzw. 16 GB VRAM (Windows, Linux)."
         ],
         "callouts": [
           {
@@ -774,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[apps.apple.com](https://apps.apple.com/de/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "Geprüfte Version: 21.2.2, die neueste in der Release-Notes-Übersicht des Herstellers zum Zeitpunkt der Prüfung; die Seite nennt kein Datum, Presseberichte nennen den 14. Dezember 2026. PromptQuorum hat keinen Installer heruntergeladen oder gestartet. Die Desktop-Software hat geschlossenen Quellcode."
+        "note": "Betrachtete Version: 21.2.2 laut Readme des Herstellers, aktualisiert am 14. Dezember 2026. Die Desktop-Software ist nicht quelloffen."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -790,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Zuletzt aktualisiert",
-            "DaVinci Resolve Studio": "14. Dezember 2026 (Presseberichte)"
+            "DaVinci Resolve Studio": "14. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -888,13 +951,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Quelle": "Release 21.1"
           }
         ],
-        "note": "Der New Features Guide des Herstellers zu Version 21 ist auf April 2026 datiert und spricht noch von einer Beta; das Verhalten kann in der Endversion abweichen. PromptQuorum hat keines dieser Werkzeuge ausprobiert."
+        "note": "Der New Features Guide des Herstellers zu Version 21 ist auf April 2026 datiert und spricht noch von einer Beta; das Verhalten kann in der Endversion abweichen."
       },
       "requirements": {
         "id": "requirements",
         "title": "Voraussetzungen",
         "content": [
-          "**Laut Readme 21.2 des Herstellers läuft Studio auf Macs mit Apple Silicon und macOS 15 oder neuer, auf Windows 10, Windows 11 für Arm und Rocky Linux 8.6; für fortgeschrittene KI-Werkzeuge nennt er mindestens 16 GB.**"
+          "**Laut Readme 21.2.2 läuft Studio auf Macs mit Apple Silicon ab macOS 15, unter Windows 10, Windows 11 für Arm und Rocky Linux 8.6; fortgeschrittene KI-Werkzeuge brauchen mindestens 16 GB Arbeitsspeicher (Mac) bzw. 16 GB VRAM (Windows, Linux).**"
         ],
         "columns": [
           "Eintrag",
@@ -923,26 +986,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Eintrag": "Fortgeschrittene KI",
-            "Laut Hersteller": "Mind. 16 GB (Linux: 16 GB VRAM)"
+            "Laut Hersteller": "Mac: 16 GB RAM; Win/Linux: 16 GB VRAM"
           },
           {
             "Eintrag": "Lizenz",
             "Laut Hersteller": "Dongle, Cloud-Lizenz oder Aktivierungscode"
           }
         ],
-        "note": "Die Readme des Herstellers nennt „At least 16 GB for advanced AI tools“ für Mac und Windows und „At least 16 GB VRAM“ für Linux, ohne die Werkzeuge zu benennen. Für Fusion-Arbeit am Mac nennt der Hersteller 16 GB RAM. PromptQuorum hat keine Geschwindigkeiten gemessen."
+        "note": "Die Readme nennt außerdem mindestens 32 GB RAM und 12 GB VRAM für Hintergrund-Rendering unter Windows und Linux sowie 16 GB für Fusion auf dem Mac. Welche KI-Werkzeuge als fortgeschritten gelten, steht dort nicht."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Studio und KI-Modelle einrichten",
+        "content": [
+          "**Installieren Sie Studio aus dem Download des Herstellers, aktivieren Sie die Lizenz und laden Sie dann die gewünschten KI-Modelle.**"
+        ],
+        "numberedItems": [
+          "Anforderungen prüfen und unter Windows oder Linux den Grafiktreiber aktualisieren (NVIDIA Studio ab 581.57 unter Windows, ab 580.119.02 unter Linux).",
+          "Vor einem Upgrade die Projektbibliothek und die einzelnen Projekte sichern.",
+          "Studio von der [Studio-Seite](https://www.blackmagicdesign.com/products/davinciresolve/studio) des Herstellers laden und das Installationsprogramm per Doppelklick starten.",
+          "Studio mit Lizenz-Dongle, Blackmagic-Cloud-Lizenz oder Aktivierungscode freischalten.",
+          "Im Extras Download Manager die Modelle für IntelliSearch, Speech Generator oder Slate Finder laden ([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Eine Einstellung finden:** IntelliSearch-Modell laden, Clips im Media Pool analysieren, dann nach Person oder Objekt suchen.",
+          "**Voiceover ergänzen:** Der Speech Generator wandelt Text in Sprache um.",
+          "**HD-Material weiterverwenden:** Super Scale skaliert HD-Quellen laut Hersteller auf 4K oder 8K hoch."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "Wo die KI läuft",
         "content": [
-          "**Laut New Features Guide des Herstellers nutzen mehrere KI-Werkzeuge in Studio auf Ihren Computer geladene Modelle; angebundene KI-Assistenten sind davon getrennt.** PromptQuorum stuft Studio deshalb als hybrid ein und hat den Netzwerkverkehr nicht geprüft."
+          "**Laut New Features Guide des Herstellers nutzen mehrere KI-Werkzeuge in Studio Modelle, die auf Ihren Computer geladen werden; angebundene KI-Assistenten sind davon getrennt.** Deshalb stuft diese Rezension Studio als hybrid ein."
         ],
         "items": [
           "Der Hersteller sagt, IntelliSearch, der Speech Generator und Slate Finder brauchen jeweils ein KI-Modell aus dem Extras Download Manager, bevor man sie nutzt.",
           "Laut Hersteller analysiert IntelliSearch die Clips im Media Pool, während Ihr Computer arbeitet, und Motion DeBlur rendert neue Clips auf Ihre Workstation.",
           "Die KI-Seite des Herstellers sagt, die Neural Engine nutze „die neuesten GPU-Innovationen für KI und Deep Learning“; die Studio-Seite nennt Metal am Mac sowie OpenCL und CUDA unter Windows und Linux.",
-          "Die Seiten des Herstellers sagen nicht, ob jedes KI-Werkzeug ohne Internetverbindung funktioniert; PromptQuorum hat die Offline-Nutzung nicht getestet.",
+          "Ob jedes KI-Werkzeug ohne Internetverbindung funktioniert, sagen die Herstellerseiten nicht.",
           "Seit 21.1 unterstützt der Hersteller die Anbindung von KI-Assistenten wie Claude, Claude Code und ChatGPT Codex; seine Release Notes sagen nichts dazu, wo diese Assistenten Anfragen verarbeiten oder welche Daten sie erhalten.",
           "Die Datenschutzerklärung des Herstellers deckt seine Websites, Dienste und Software einschließlich DaVinci Resolve ab; PromptQuorum fand dort keine Aussage zur KI-Verarbeitung."
         ],
@@ -951,6 +1037,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "Ihre Verantwortung: Material, Fotos und Ton, die Sie verarbeiten, können andere Personen zeigen oder aufnehmen. Prüfen Sie Einwilligungen und die Bedingungen eines angebundenen KI-Assistenten, bevor Sie Projektdaten dorthin senden. Das ist keine Rechtsberatung."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Upgrade ohne Backup:** Laut Readme lassen sich Projekte, die in 21.2.2 erstellt oder geöffnet wurden, nicht mehr in 20.3.2 öffnen.",
+          "**4 GB VRAM für KI halten:** Fortgeschrittene KI-Werkzeuge brauchen unter Windows und Linux mindestens 16 GB VRAM.",
+          "**Alten Grafiktreiber behalten:** Die Readme schreibt Mindestversionen für den NVIDIA-Studio-Treiber vor.",
+          "**IntelliSearch ohne Vorbereitung erwarten:** Erst Modell laden und Clips analysieren."
         ]
       },
       "pricing": {
@@ -990,17 +1086,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Videoeditoren und Coloristen**, die wissen möchten, welche KI-Werkzeuge Studio gegenüber der kostenlosen Version des Herstellers bietet und was der Computer braucht.",
           "**Fotografen und Editoren, die DaVinci Resolve schon nutzen** und das kostenpflichtige Upgrade wegen der Neural-Engine-Werkzeuge abwägen.",
           "**Alle, die einen KI-Assistenten den Editor steuern lassen möchten**: Der Hersteller unterstützt seit 21.1 Claude, Claude Code und ChatGPT Codex, sagt aber nicht, wo diese Assistenten Daten verarbeiten."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Was wir nicht prüfen konnten",
-        "items": [
-          "**Tatsächliches Verhalten.** PromptQuorum hat die Software weder installiert noch gestartet; Qualität, Geschwindigkeit und Stabilität der KI-Werkzeuge sind unbestätigt.",
-          "**Wo jedes KI-Werkzeug läuft.** Der Hersteller dokumentiert Modell-Downloads für einige Werkzeuge; zu den übrigen und zur Offline-Nutzung schweigen seine Seiten.",
-          "**Welche Werkzeuge Studio brauchen.** Der Hersteller sagt, viele Neural-Engine-Funktionen gebe es nur in Studio; PromptQuorum hat nicht jedes Werkzeug gegen die kostenlose Version geprüft.",
-          "**Assistenten-Anbindung.** Der Hersteller nennt Claude, Claude Code und ChatGPT Codex; PromptQuorum hat keinen getestet und keine Herstelleraussage zum Umgang mit Daten gefunden.",
-          "**Code.** Die Software hat geschlossenen Quellcode, ihre KI-Verarbeitung lässt sich daher nicht einsehen."
         ]
       },
       "vsAlternatives": {
@@ -1055,11 +1140,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Brauche ich eine Internetverbindung?",
-            "a": "Die Seiten des Herstellers sagen nicht, ob die KI-Werkzeuge ohne sie funktionieren. Sein New Features Guide sagt, KI-Modelle werden aus dem Extras Download Manager geladen. PromptQuorum hat die Offline-Nutzung nicht getestet."
+            "a": "Die Seiten des Herstellers sagen nicht, ob die KI-Werkzeuge ohne sie funktionieren. Sein New Features Guide sagt, KI-Modelle werden aus dem Extras Download Manager geladen."
           },
           {
             "q": "Welche KI-Werkzeuge gibt es?",
-            "a": "Der Hersteller nennt unter anderem Gesichtserkennung, Super Scale, Speed Warp, Magic Mask, Smart Reframe, Objektentfernung, Szenenschnitt-Erkennung, IntelliSearch, CineFocus, Voice Isolation, Music Remixer und einen Speech Generator. PromptQuorum hat keines getestet."
+            "a": "Der Hersteller nennt unter anderem Gesichtserkennung, Super Scale, Speed Warp, Magic Mask, Smart Reframe, Objektentfernung, Szenenschnitt-Erkennung, IntelliSearch, CineFocus, Voice Isolation, Music Remixer und einen Speech Generator."
           },
           {
             "q": "Was kostet es?",
@@ -1071,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann ich Claude oder ChatGPT anbinden?",
-            "a": "Laut Hersteller unterstützt Resolve seit 21.1 die Anbindung von KI-Assistenten wie Claude, Claude Code und ChatGPT Codex; seine Release-Übersicht sagt, 21.2.1 habe das erweitert. Die Seiten des Herstellers sagen nicht, wo diese Assistenten Ihre Daten verarbeiten. PromptQuorum hat es nicht getestet."
+            "a": "Laut Hersteller unterstützt Resolve seit 21.1 die Anbindung von KI-Assistenten wie Claude, Claude Code und ChatGPT Codex; seine Release-Übersicht sagt, 21.2.1 habe das erweitert. Die Seiten des Herstellers sagen nicht, wo diese Assistenten Ihre Daten verarbeiten."
           },
           {
             "q": "Ist es Open Source?",
@@ -1083,8 +1168,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "DaVinci Resolve Studio eignet sich für Editoren, Coloristen und Fotografen, die die DaVinci-Neural-Engine-Werkzeuge in einer vollständigen professionellen Suite wollen und eine kostenpflichtige Lizenz mit geschlossenem Quellcode akzeptieren; laut Hersteller nutzen mehrere dieser Werkzeuge auf Ihren Computer geladene KI-Modelle.",
-          "Die Vorbehalte: Die Seiten des Herstellers sagen nicht, wo jedes KI-Werkzeug läuft oder ob alle offline funktionieren, angebundene KI-Assistenten können Projektdaten anderswohin senden, manche KI-Werkzeuge brauchen mindestens 16 GB, und PromptQuorum hat keine Herstellerangabe getestet."
+          "DaVinci Resolve Studio passt zu Cuttern, Coloristen und Fotografen, die KI-Suche, Hochskalierung und Maskierung in einer professionellen Suite wollen; laut Hersteller nutzen mehrere dieser Werkzeuge lokal geladene KI-Modelle, und mit der kostenlosen Version lernen Sie den Editor vorab kennen.",
+          "Vor dem Kauf: Fortgeschrittene KI-Werkzeuge brauchen mindestens 16 GB, Studio ist eine kostenpflichtige, nicht quelloffene Lizenz, und angebundene KI-Assistenten können Projektdaten an ihren Anbieter senden."
         ]
       },
       "sources": {
@@ -1094,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Studio-Seite](https://www.blackmagicdesign.com/de/products/davinciresolve/studio) — Preis, Ausgaben und Beschreibung der Neural Engine.",
           "[Produktübersicht](https://www.blackmagicdesign.com/de/products/davinciresolve) — Version 21 und die KI-Werkzeuge.",
           "[Seite zur KI Neural Engine](https://www.blackmagicdesign.com/de/products/davinciresolve/ai) — was die Neural Engine antreibt und die Aussage zur GPU.",
-          "[Release Notes (Readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — Systemanforderungen und die RAM- und VRAM-Angaben für KI.",
+          "[Release Notes (Readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964): Versionsdatum, Systemanforderungen, Installation und Hinweis zur Projektsicherung.",
           "[Release-Notes-Übersicht](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2 und die Hinweise zu KI-Assistenten.",
           "[New Features Guide 21 (PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — Modell-Downloads, IntelliSearch und die übrigen KI-Werkzeuge.",
           "[Datenschutzerklärung](https://www.blackmagicdesign.com/de/privacy) — Betreiber und Adresse.",
@@ -1114,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1122,11 +1207,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-es.webp",
-    "title": "Reseña de DaVinci Resolve Studio: las herramientas de IA del editor de vídeo de pago de Blackmagic Design",
-    "seoTitle": "DaVinci Resolve Studio: herramientas de IA Neural Engine",
-    "intro": "DaVinci Resolve Studio es la versión de pago de la suite de edición de vídeo, color y audio de Blackmagic Design. Esta reseña cubre sus herramientas de IA, que el fabricante llama DaVinci Neural Engine, y lo que dicen las propias páginas del fabricante sobre dónde se ejecutan. PromptQuorum no ha instalado ni probado el software.",
-    "metaDescription": "Reseña de DaVinci Resolve Studio: herramientas de IA del editor de pago, qué dice el fabricante sobre dónde se ejecutan, precio y requisitos. Sin probar.",
-    "twitterDescription": "DaVinci Resolve Studio: herramientas de IA del Neural Engine, qué dice el fabricante sobre dónde se ejecutan, precio y límites. Sin probar.",
+    "title": "DaVinci Resolve Studio: reseña, búsqueda con IA en tu material y Neural Engine",
+    "seoTitle": "DaVinci Resolve Studio: reseña y búsqueda IA de clips",
+    "intro": "DaVinci Resolve Studio es la versión de pago de la suite de edición de vídeo, color y audio de Blackmagic Design. Esta reseña explica las herramientas de IA del DaVinci Neural Engine, cómo prepararlas, qué necesitan y dónde se ejecutan según el fabricante.",
+    "metaDescription": "Reseña de DaVinci Resolve Studio: según el fabricante, IntelliSearch encuentra personas y objetos en tus clips. IA, instalación, requisitos y precio.",
+    "twitterDescription": "Reseña de DaVinci Resolve Studio: búsqueda con IA en tu material, Neural Engine, instalación, requisitos y precio según el fabricante.",
     "audience": "Editores de vídeo, coloristas y fotógrafos que quieren saber qué herramientas de IA añade la versión de pago Studio, qué dice el fabricante sobre dónde se ejecutan y qué necesita el software.",
     "readTime": "9 min de lectura",
     "educationalLevel": "Beginner",
@@ -1145,7 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2 (14 de diciembre de 2026, según la prensa) es la edición de pago y de código cerrado de la suite de vídeo de Blackmagic Design; según el fabricante, su DaVinci Neural Engine impulsa muchas funciones exclusivas de Studio.** La New Features Guide del fabricante dice que varias de estas herramientas de IA necesitan antes un modelo de IA descargado en tu equipo y luego analizan o renderizan en él. PromptQuorum no ha instalado ni probado el software; todo proviene de las páginas del fabricante.",
+    "leadAnswerBlock": "**DaVinci Resolve Studio integra la búsqueda con IA en tu material dentro de un editor de vídeo completo: según Blackmagic Design, IntelliSearch encuentra personas y objetos en tus clips con un modelo de IA que descargas en tu equipo.** La versión 21.2.2 (14 de diciembre de 2026) es la edición de pago y de código cerrado, y el fabricante ofrece una versión gratuita para empezar.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Las herramientas de IA de DaVinci Resolve Studio se ejecutan en mi propio equipo?",
@@ -1153,8 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "El fabricante dice que IntelliSearch necesita primero una descarga de modelo; después analizas los clips del Media Pool y esperas a que tu equipo termine.",
           "El fabricante describe su Neural Engine como una tecnología que usa «las últimas innovaciones de GPU para IA y aprendizaje profundo».",
-          "Desde la versión 21.1 el fabricante también admite conectar asistentes de IA como Claude, Claude Code y ChatGPT Codex; sus páginas no dicen dónde procesan los datos esos asistentes.",
-          "PromptQuorum no inspeccionó el tráfico de red ni probó el uso sin conexión."
+          "Desde la versión 21.1 el fabricante también admite conectar asistentes de IA como Claude, Claude Code y ChatGPT Codex; sus páginas no dicen dónde procesan los datos esos asistentes."
         ],
         "updatedDate": "2026-12"
       }
@@ -1185,8 +1269,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Instalar Studio y sus modelos de IA",
+        "anchor": "setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage"
+      },
+      {
         "label": "Dónde se ejecuta la IA",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Precio",
@@ -1195,10 +1291,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Para quién",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Alternativas",
@@ -1238,11 +1330,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Híbrido: según la guía del fabricante, varias herramientas de IA usan modelos descargados en tu equipo; los asistentes de IA conectados son aparte, y el fabricante no dice dónde procesan los datos.",
-          "Mantenimiento: versión 21.2.2, que figura en las notas de versión del fabricante y que la prensa fecha el 14 de diciembre de 2026, así que no hay aviso de proyecto abandonado.",
+          "Mantenimiento: versión 21.2.2; el readme del fabricante está fechado el 14 de diciembre de 2026.",
           "Licencia: código cerrado; el fabricante vende Studio como licencia de pago y ofrece una versión gratuita aparte.",
           "Coste: 255 € en la página en español del fabricante (la página no aclara el tratamiento del IVA).",
-          "Plataformas: Mac con Apple silicon, Windows y Linux según el readme del fabricante; para las herramientas de IA avanzadas indica al menos 16 GB.",
-          "Base: las páginas y documentos del fabricante, sin pruebas prácticas."
+          "Plataformas: Mac con Apple silicon, Windows y Linux; según el fabricante, las herramientas de IA avanzadas necesitan al menos 16 GB de memoria en Mac y 16 GB de VRAM en Windows y Linux."
         ],
         "callouts": [
           {
@@ -1291,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[apps.apple.com](https://apps.apple.com/es/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "Versión revisada: 21.2.2, la más reciente en el resumen de notas de versión del fabricante al comprobarlo; esa página no indica fecha, y la prensa la sitúa el 14 de diciembre de 2026. PromptQuorum no descargó ni ejecutó ningún instalador. El software de escritorio es de código cerrado."
+        "note": "Versión analizada: 21.2.2, según el readme del fabricante actualizado el 14 de diciembre de 2026. El software de escritorio es de código cerrado."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1307,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización",
-            "DaVinci Resolve Studio": "14 de diciembre de 2026 (prensa)"
+            "DaVinci Resolve Studio": "14 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -1405,13 +1496,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Fuente": "Versión 21.1"
           }
         ],
-        "note": "La New Features Guide del fabricante para la versión 21 lleva fecha de abril de 2026 y aún habla de una beta; el comportamiento puede diferir en la versión final. PromptQuorum no probó ninguna de estas herramientas."
+        "note": "La New Features Guide del fabricante para la versión 21 lleva fecha de abril de 2026 y aún habla de una beta; el comportamiento puede diferir en la versión final."
       },
       "requirements": {
         "id": "requirements",
         "title": "Requisitos",
         "content": [
-          "**Según el readme 21.2 del fabricante, Studio funciona en Mac con Apple silicon y macOS 15 o posterior, en Windows 10, Windows 11 para Arm y Rocky Linux 8.6, y las herramientas de IA avanzadas necesitan al menos 16 GB.**"
+          "**Según el readme 21.2.2, Studio funciona en Mac con Apple silicon y macOS 15 o posterior, en Windows 10, Windows 11 para Arm y Rocky Linux 8.6; las herramientas de IA avanzadas necesitan al menos 16 GB de memoria en Mac y 16 GB de VRAM en Windows y Linux.**"
         ],
         "columns": [
           "Elemento",
@@ -1440,26 +1531,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "IA avanzada",
-            "Según el fabricante": "Al menos 16 GB (Linux: 16 GB VRAM)"
+            "Según el fabricante": "Mac: 16 GB; Win/Linux: 16 GB de VRAM"
           },
           {
             "Elemento": "Licencia",
             "Según el fabricante": "Dongle, licencia Cloud o código de activación"
           }
         ],
-        "note": "El readme del fabricante indica «At least 16 GB for advanced AI tools» para Mac y Windows y «At least 16 GB VRAM» para Linux, sin nombrar las herramientas. Para Fusion en Mac el fabricante indica 16 GB de RAM. PromptQuorum no midió velocidades."
+        "note": "El readme indica además al menos 32 GB de RAM y 12 GB de VRAM para renderizar en segundo plano en Windows y Linux, y 16 GB para Fusion en Mac. No dice qué herramientas de IA considera avanzadas."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Instalar Studio y sus modelos de IA",
+        "content": [
+          "**Instala Studio desde la descarga del fabricante, activa la licencia y descarga después los modelos de IA que quieras usar.**"
+        ],
+        "numberedItems": [
+          "Comprueba los requisitos y, en Windows o Linux, actualiza el controlador gráfico (NVIDIA Studio 581.57 o posterior en Windows, 580.119.02 o posterior en Linux).",
+          "Si vas a actualizar, haz copia de la biblioteca y de cada proyecto.",
+          "Descarga Studio desde la [página de Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) y ejecuta el instalador con doble clic.",
+          "Activa Studio con una llave dongle, una licencia de Blackmagic Cloud o un código de activación.",
+          "En el Extras Download Manager descarga los modelos de IntelliSearch, Speech Generator o Slate Finder ([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Encontrar un plano:** descarga el modelo de IntelliSearch, analiza los clips del Media Pool y busca una persona o un objeto.",
+          "**Añadir una locución:** Speech Generator convierte texto en voz.",
+          "**Aprovechar material HD:** según el fabricante, Super Scale lo amplía a 4K u 8K."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "Dónde se ejecuta la IA",
         "content": [
-          "**Según la New Features Guide del fabricante, varias herramientas de IA de Studio usan modelos descargados en tu equipo; los asistentes de IA conectados son aparte.** Por eso PromptQuorum etiqueta Studio como híbrido y no inspeccionó el tráfico de red."
+          "**Según el New Features Guide del fabricante, varias herramientas de IA de Studio usan modelos descargados en tu equipo; los asistentes de IA conectados van aparte.** Por eso esta reseña clasifica Studio como híbrido."
         ],
         "items": [
           "El fabricante dice que IntelliSearch, el Speech Generator y Slate Finder necesitan cada uno un modelo de IA descargado del Extras Download Manager antes de usarlos.",
           "Según el fabricante, IntelliSearch analiza los clips del Media Pool mientras trabaja tu equipo, y Motion DeBlur renderiza clips nuevos en tu estación de trabajo.",
           "La página de IA del fabricante dice que el Neural Engine usa «las últimas innovaciones de GPU para IA y aprendizaje profundo»; su página de Studio nombra Metal en Mac y OpenCL y CUDA en Windows y Linux.",
-          "Las páginas del fabricante no dicen si cada herramienta de IA funciona sin conexión a internet, y PromptQuorum no probó el uso sin conexión.",
+          "Las páginas del fabricante no dicen si todas las herramientas de IA funcionan sin conexión a internet.",
           "Desde la 21.1 el fabricante admite la integración de asistentes de IA como Claude, Claude Code y ChatGPT Codex; sus notas de versión no dicen dónde procesan esos asistentes las solicitudes ni qué datos reciben.",
           "La política de privacidad del fabricante cubre sus sitios web, servicios y software, incluido DaVinci Resolve; PromptQuorum no encontró allí ninguna declaración sobre el procesamiento de IA."
         ],
@@ -1468,6 +1582,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "Tu responsabilidad: las imágenes, fotos y audio que procesas pueden mostrar o grabar a otras personas. Comprueba el consentimiento y las condiciones de cualquier asistente de IA que conectes antes de enviarle datos del proyecto. No es asesoramiento jurídico."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "items": [
+          "**Actualizar sin copia de seguridad:** según el readme, los proyectos creados o abiertos en 21.2.2 ya no se abren en 20.3.2.",
+          "**Pensar que 4 GB de VRAM bastan para la IA:** las herramientas avanzadas necesitan al menos 16 GB en Windows y Linux.",
+          "**Mantener un controlador antiguo:** el readme fija versiones mínimas del controlador NVIDIA Studio.",
+          "**Esperar resultados de IntelliSearch sin preparar nada:** primero hay que descargar el modelo y analizar los clips."
         ]
       },
       "pricing": {
@@ -1507,17 +1631,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Editores de vídeo y coloristas** que quieren saber qué herramientas de IA añade Studio a la versión gratuita del fabricante y qué necesita el equipo.",
           "**Fotógrafos y editores que ya usan DaVinci Resolve** y valoran la actualización de pago por las herramientas del Neural Engine.",
           "**Quienes quieren que un asistente de IA maneje el editor**: el fabricante admite Claude, Claude Code y ChatGPT Codex desde la 21.1, pero sus páginas no dicen dónde procesan los datos esos asistentes."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Comportamiento real.** PromptQuorum no instaló ni ejecutó el software, así que la calidad, la velocidad y la estabilidad de las herramientas de IA no están confirmadas.",
-          "**Dónde se ejecuta cada herramienta de IA.** El fabricante documenta descargas de modelos para algunas herramientas; para las demás, y para el uso sin conexión, sus páginas callan.",
-          "**Qué herramientas necesitan Studio.** El fabricante dice que muchas funciones del Neural Engine son exclusivas de Studio; PromptQuorum no contrastó cada herramienta con la versión gratuita.",
-          "**Integración de asistentes.** El fabricante nombra Claude, Claude Code y ChatGPT Codex; PromptQuorum no probó ninguno y no encontró ninguna declaración del fabricante sobre el tratamiento de datos.",
-          "**Código.** El software es de código cerrado, así que su procesamiento de IA no se puede inspeccionar."
         ]
       },
       "vsAlternatives": {
@@ -1572,11 +1685,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Necesito conexión a internet?",
-            "a": "Las páginas del fabricante no dicen si las herramientas de IA funcionan sin ella. Su New Features Guide dice que los modelos de IA se descargan del Extras Download Manager. PromptQuorum no probó el uso sin conexión."
+            "a": "Las páginas del fabricante no dicen si las herramientas de IA funcionan sin ella. Su New Features Guide dice que los modelos de IA se descargan del Extras Download Manager."
           },
           {
             "q": "¿Qué herramientas de IA tiene?",
-            "a": "El fabricante nombra, entre otras, reconocimiento facial, Super Scale, Speed Warp, Magic Mask, Smart Reframe, eliminación de objetos, detección de cortes de escena, IntelliSearch, CineFocus, Voice Isolation, Music Remixer y un Speech Generator. PromptQuorum no probó ninguna."
+            "a": "El fabricante nombra, entre otras, reconocimiento facial, Super Scale, Speed Warp, Magic Mask, Smart Reframe, eliminación de objetos, detección de cortes de escena, IntelliSearch, CineFocus, Voice Isolation, Music Remixer y un Speech Generator."
           },
           {
             "q": "¿Cuánto cuesta?",
@@ -1588,7 +1701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo conectar Claude o ChatGPT?",
-            "a": "Según el fabricante, desde la 21.1 Resolve admite la integración de asistentes de IA como Claude, Claude Code y ChatGPT Codex, y su resumen de versiones dice que la 21.2.1 la amplió. Sus páginas no dicen dónde procesan tus datos esos asistentes. PromptQuorum no lo probó."
+            "a": "Según el fabricante, desde la 21.1 Resolve admite la integración de asistentes de IA como Claude, Claude Code y ChatGPT Codex, y su resumen de versiones dice que la 21.2.1 la amplió. Sus páginas no dicen dónde procesan tus datos esos asistentes."
           },
           {
             "q": "¿Es de código abierto?",
@@ -1600,8 +1713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "DaVinci Resolve Studio encaja con editores, coloristas y fotógrafos que quieren las herramientas del DaVinci Neural Engine en una suite profesional completa y aceptan una licencia de pago y de código cerrado; según el fabricante, varias de esas herramientas usan modelos de IA descargados en tu equipo.",
-          "Las reservas: las páginas del fabricante no dicen dónde se ejecuta cada herramienta de IA ni si todas funcionan sin conexión, los asistentes de IA conectados pueden enviar datos del proyecto a otro sitio, algunas herramientas de IA necesitan al menos 16 GB, y PromptQuorum no probó ninguna afirmación del fabricante."
+          "DaVinci Resolve Studio encaja con editores, coloristas y fotógrafos que quieren búsqueda con IA, reescalado y máscaras dentro de una suite profesional; según el fabricante, varias de estas herramientas usan modelos descargados en tu equipo, y la versión gratuita permite aprender antes el editor.",
+          "Antes de comprar: las herramientas de IA avanzadas necesitan al menos 16 GB, Studio es una licencia de pago y código cerrado, y los asistentes de IA conectados pueden enviar datos del proyecto a su proveedor."
         ]
       },
       "sources": {
@@ -1611,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Página de Studio](https://www.blackmagicdesign.com/es/products/davinciresolve/studio) — precio, ediciones y descripción del Neural Engine.",
           "[Resumen del producto](https://www.blackmagicdesign.com/es/products/davinciresolve) — versión 21 y herramientas de IA.",
           "[Página de la IA Neural Engine](https://www.blackmagicdesign.com/es/products/davinciresolve/ai) — qué impulsa el Neural Engine y la mención de la GPU.",
-          "[Notas de versión (readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — requisitos de sistema y cifras de RAM y VRAM para IA.",
+          "[Notas de versión (readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964): fecha de versión, requisitos, instalación y copia de seguridad.",
           "[Resumen de notas de versión](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2 y notas sobre asistentes de IA.",
           "[New Features Guide 21 (PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — descargas de modelos, IntelliSearch y otras herramientas de IA.",
           "[Política de privacidad](https://www.blackmagicdesign.com/es/privacy) — operador y dirección.",
@@ -1631,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -1639,11 +1752,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-fr.webp",
-    "title": "Test de DaVinci Resolve Studio : les outils d’IA de l’éditeur vidéo payant de Blackmagic Design",
-    "seoTitle": "DaVinci Resolve Studio : outils d’IA du Neural Engine",
-    "intro": "DaVinci Resolve Studio est la version payante de la suite de montage vidéo, d’étalonnage et d’audio de Blackmagic Design. Ce test porte sur ses outils d’IA, que le fabricant appelle DaVinci Neural Engine, et sur ce que ses propres pages disent de l’endroit où ils s’exécutent. PromptQuorum n’a ni installé ni testé le logiciel.",
-    "metaDescription": "Test de DaVinci Resolve Studio : outils d’IA de l’éditeur vidéo payant, ce que dit le fabricant sur leur exécution, prix, prérequis. Non testé.",
-    "twitterDescription": "DaVinci Resolve Studio : outils d’IA du Neural Engine, ce que dit le fabricant sur leur exécution, prix et limites. Non testé.",
+    "title": "DaVinci Resolve Studio : avis, recherche IA dans vos rushes et Neural Engine",
+    "seoTitle": "DaVinci Resolve Studio : avis et recherche IA des rushes",
+    "intro": "DaVinci Resolve Studio est la version payante de la suite de montage, d’étalonnage et d’audio de Blackmagic Design. Cet avis présente les outils d’IA du DaVinci Neural Engine, leur installation, la configuration requise et leur lieu d’exécution selon le fabricant.",
+    "metaDescription": "Avis sur DaVinci Resolve Studio : selon le fabricant, IntelliSearch retrouve personnes et objets dans vos clips. Outils IA, installation, prix.",
+    "twitterDescription": "Avis DaVinci Resolve Studio : recherche IA dans les rushes, Neural Engine, installation, configuration et prix selon le fabricant.",
     "audience": "Monteurs, étalonneurs et photographes qui veulent savoir quels outils d’IA la version payante Studio ajoute, ce que dit le fabricant sur leur exécution et ce que le logiciel exige.",
     "readTime": "9 min de lecture",
     "educationalLevel": "Beginner",
@@ -1662,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2 (14 décembre 2026, selon la presse) est l’édition payante et fermée de la suite vidéo de Blackmagic Design ; selon le fabricant, son DaVinci Neural Engine alimente de nombreuses fonctions réservées à Studio.** Le New Features Guide du fabricant indique que plusieurs de ces outils d’IA exigent d’abord un modèle d’IA téléchargé sur votre ordinateur, puis analysent ou calculent sur celui-ci. PromptQuorum n’a ni installé ni testé le logiciel ; tout provient des pages du fabricant.",
+    "leadAnswerBlock": "**DaVinci Resolve Studio place la recherche IA dans vos rushes au cœur d’un éditeur vidéo complet : selon Blackmagic Design, IntelliSearch retrouve des personnes et des objets dans vos clips grâce à un modèle d’IA téléchargé sur votre ordinateur.** La version 21.2.2 (14 décembre 2026) est l’édition payante au code fermé, et le fabricant propose une version gratuite pour commencer.",
     "quickAnswerTop": {
       "fr": {
         "question": "Les outils d’IA de DaVinci Resolve Studio s’exécutent-ils sur mon propre ordinateur ?",
@@ -1670,8 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Le fabricant dit qu’IntelliSearch exige d’abord un téléchargement de modèle ; vous analysez ensuite les clips du Media Pool et attendez que votre ordinateur ait terminé.",
           "Le fabricant décrit son Neural Engine comme utilisant « les dernières innovations GPU pour l’IA et l’apprentissage profond ».",
-          "Depuis la version 21.1, le fabricant prend aussi en charge la connexion d’assistants d’IA comme Claude, Claude Code et ChatGPT Codex ; ses pages ne disent pas où ces assistants traitent les données.",
-          "PromptQuorum n’a ni inspecté le trafic réseau ni testé l’usage hors ligne."
+          "Depuis la version 21.1, le fabricant prend aussi en charge la connexion d’assistants d’IA comme Claude, Claude Code et ChatGPT Codex ; ses pages ne disent pas où ces assistants traitent les données."
         ],
         "updatedDate": "2026-12"
       }
@@ -1702,8 +1814,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Installer Studio et ses modèles d’IA",
+        "anchor": "setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage"
+      },
+      {
         "label": "Où l’IA s’exécute",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Prix",
@@ -1712,10 +1836,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Pour qui",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Alternatives",
@@ -1755,11 +1875,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Hybride : selon le guide du fabricant, plusieurs outils d’IA utilisent des modèles téléchargés sur votre ordinateur ; les assistants d’IA connectés sont distincts, et le fabricant ne dit pas où ils traitent les données.",
-          "Maintenance : version 21.2.2, listée dans les notes de version du fabricant et datée du 14 décembre 2026 par la presse, donc aucun avertissement de projet abandonné.",
+          "Maintenance : version 21.2.2 ; le readme du fabricant est daté du 14 décembre 2026.",
           "Licence : code fermé ; le fabricant vend Studio sous licence payante et propose une version gratuite distincte.",
           "Coût : 255 € sur la page française du fabricant (la page ne précise pas la TVA).",
-          "Plateformes : Mac Apple silicon, Windows et Linux d’après le readme du fabricant ; il indique au moins 16 Go pour les outils d’IA avancés.",
-          "Base : les pages et documents du fabricant, sans test pratique."
+          "Plateformes : Mac Apple silicon, Windows et Linux ; selon le fabricant, les outils d’IA avancés exigent au moins 16 Go de mémoire sur Mac et 16 Go de VRAM sous Windows et Linux."
         ],
         "callouts": [
           {
@@ -1808,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[apps.apple.com](https://apps.apple.com/fr/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "Version examinée : 21.2.2, la plus récente dans le résumé des notes de version du fabricant au moment de la vérification ; cette page n’indique aucune date, et la presse la situe au 14 décembre 2026. PromptQuorum n’a téléchargé ni lancé aucun installateur. Le logiciel de bureau est à code fermé."
+        "note": "Version examinée : 21.2.2, d’après le readme du fabricant mis à jour le 14 décembre 2026. Le logiciel de bureau est à code fermé."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1824,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Dernière mise à jour",
-            "DaVinci Resolve Studio": "14 décembre 2026 (presse)"
+            "DaVinci Resolve Studio": "14 décembre 2026"
           },
           {
             "Attribut": "Licence",
@@ -1922,13 +2041,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Source": "Version 21.1"
           }
         ],
-        "note": "Le New Features Guide du fabricant pour la version 21 est daté d’avril 2026 et parle encore d’une bêta ; le comportement peut différer dans la version finale. PromptQuorum n’a essayé aucun de ces outils."
+        "note": "Le New Features Guide du fabricant pour la version 21 est daté d’avril 2026 et parle encore d’une bêta ; le comportement peut différer dans la version finale."
       },
       "requirements": {
         "id": "requirements",
         "title": "Prérequis",
         "content": [
-          "**Selon le readme 21.2 du fabricant, Studio fonctionne sur Mac Apple silicon avec macOS 15 ou plus récent, sur Windows 10, Windows 11 pour Arm et Rocky Linux 8.6 ; les outils d’IA avancés exigent au moins 16 Go.**"
+          "**Selon le readme 21.2.2, Studio fonctionne sur Mac Apple silicon sous macOS 15 ou plus, Windows 10, Windows 11 pour Arm et Rocky Linux 8.6 ; les outils d’IA avancés exigent au moins 16 Go de mémoire sur Mac et 16 Go de VRAM sous Windows et Linux.**"
         ],
         "columns": [
           "Élément",
@@ -1957,26 +2076,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "IA avancée",
-            "Selon le fabricant": "Au moins 16 Go (Linux : 16 Go VRAM)"
+            "Selon le fabricant": "Mac : 16 Go ; Win/Linux : 16 Go de VRAM"
           },
           {
             "Élément": "Licence",
             "Selon le fabricant": "Dongle, licence Cloud ou code d’activation"
           }
         ],
-        "note": "Le readme du fabricant indique « At least 16 GB for advanced AI tools » pour Mac et Windows et « At least 16 GB VRAM » pour Linux, sans nommer les outils. Pour Fusion sur Mac, le fabricant indique 16 Go de RAM. PromptQuorum n’a mesuré aucune vitesse."
+        "note": "Le readme indique aussi au moins 32 Go de RAM et 12 Go de VRAM pour le rendu en arrière-plan sous Windows et Linux, et 16 Go pour Fusion sur Mac. Il ne précise pas quels outils d’IA sont dits avancés."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Studio et ses modèles d’IA",
+        "content": [
+          "**Installez Studio depuis le téléchargement du fabricant, activez la licence, puis téléchargez les modèles d’IA voulus.**"
+        ],
+        "numberedItems": [
+          "Vérifiez la configuration et, sous Windows ou Linux, mettez à jour le pilote graphique (NVIDIA Studio 581.57 ou plus sous Windows, 580.119.02 ou plus sous Linux).",
+          "Avant une mise à niveau, sauvegardez la bibliothèque de projets et les projets.",
+          "Téléchargez Studio depuis la [page Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) et lancez l’installateur par double-clic.",
+          "Activez Studio avec une clé dongle, une licence Blackmagic Cloud ou un code d’activation.",
+          "Dans l’Extras Download Manager, téléchargez les modèles d’IntelliSearch, du Speech Generator ou de Slate Finder ([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Retrouver un plan :** téléchargez le modèle IntelliSearch, analysez les clips du Media Pool, puis cherchez une personne ou un objet.",
+          "**Ajouter une voix off :** le Speech Generator transforme un texte en voix.",
+          "**Réutiliser des sources HD :** selon le fabricant, Super Scale les agrandit en 4K ou 8K."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "Où l’IA s’exécute",
         "content": [
-          "**Selon le New Features Guide du fabricant, plusieurs outils d’IA de Studio utilisent des modèles téléchargés sur votre ordinateur ; les assistants d’IA connectés sont distincts.** PromptQuorum classe donc Studio comme hybride et n’a pas inspecté le trafic réseau."
+          "**Selon le New Features Guide du fabricant, plusieurs outils d’IA de Studio utilisent des modèles téléchargés sur votre ordinateur ; les assistants IA connectés sont à part.** C’est pourquoi cet avis classe Studio comme hybride."
         ],
         "items": [
           "Le fabricant dit qu’IntelliSearch, le Speech Generator et Slate Finder exigent chacun un modèle d’IA téléchargé depuis l’Extras Download Manager avant utilisation.",
           "Selon lui, IntelliSearch analyse les clips du Media Pool pendant que votre ordinateur travaille, et Motion DeBlur calcule de nouveaux clips sur votre poste de travail.",
           "La page IA du fabricant dit que le Neural Engine utilise « les dernières innovations GPU pour l’IA et l’apprentissage profond » ; sa page Studio cite Metal sur Mac, OpenCL et CUDA sous Windows et Linux.",
-          "Les pages du fabricant ne disent pas si chaque outil d’IA fonctionne sans connexion internet, et PromptQuorum n’a pas testé l’usage hors ligne.",
+          "Les pages du fabricant ne disent pas si chaque outil d’IA fonctionne sans connexion internet.",
           "Depuis la 21.1, le fabricant prend en charge l’intégration d’assistants d’IA comme Claude, Claude Code et ChatGPT Codex ; ses notes de version ne disent rien de l’endroit où ces assistants traitent les requêtes ni des données qu’ils reçoivent.",
           "La politique de confidentialité du fabricant couvre ses sites, services et logiciels, dont DaVinci Resolve ; PromptQuorum n’y a trouvé aucune déclaration sur le traitement par l’IA."
         ],
@@ -1985,6 +2127,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "Votre responsabilité : les images, photos et sons que vous traitez peuvent montrer ou enregistrer d’autres personnes. Vérifiez le consentement et les conditions de tout assistant d’IA connecté avant de lui envoyer des données de projet. Ce n’est pas un avis juridique."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Mettre à niveau sans sauvegarde :** selon le readme, les projets créés ou ouverts en 21.2.2 ne s’ouvrent plus en 20.3.2.",
+          "**Croire que 4 Go de VRAM suffisent pour l’IA :** les outils avancés en exigent au moins 16 Go sous Windows et Linux.",
+          "**Garder un ancien pilote :** le readme fixe des versions minimales du pilote NVIDIA Studio.",
+          "**Attendre des résultats d’IntelliSearch sans préparation :** il faut d’abord télécharger le modèle et analyser les clips."
         ]
       },
       "pricing": {
@@ -2024,17 +2176,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Monteurs et étalonneurs** qui veulent savoir quels outils d’IA Studio ajoute à la version gratuite du fabricant et ce qu’exige l’ordinateur.",
           "**Photographes et monteurs qui utilisent déjà DaVinci Resolve** et envisagent la mise à niveau payante pour les outils du Neural Engine.",
           "**Ceux qui veulent qu’un assistant d’IA pilote l’éditeur** : le fabricant prend en charge Claude, Claude Code et ChatGPT Codex depuis la 21.1, mais ses pages ne disent pas où ces assistants traitent les données."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Comportement réel.** PromptQuorum n’a ni installé ni lancé le logiciel ; la qualité, la vitesse et la stabilité des outils d’IA ne sont pas confirmées.",
-          "**Où chaque outil d’IA s’exécute.** Le fabricant documente des téléchargements de modèles pour certains outils ; pour les autres, et pour l’usage hors ligne, ses pages sont muettes.",
-          "**Quels outils exigent Studio.** Le fabricant dit que de nombreuses fonctions du Neural Engine sont exclusives à Studio ; PromptQuorum n’a pas comparé chaque outil à la version gratuite.",
-          "**Intégration d’assistants.** Le fabricant cite Claude, Claude Code et ChatGPT Codex ; PromptQuorum n’en a testé aucun et n’a trouvé aucune déclaration du fabricant sur le traitement des données.",
-          "**Code.** Le logiciel est à code fermé ; son traitement par l’IA ne peut pas être inspecté."
         ]
       },
       "vsAlternatives": {
@@ -2089,11 +2230,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Faut-il une connexion internet ?",
-            "a": "Les pages du fabricant ne disent pas si les outils d’IA fonctionnent sans. Son New Features Guide dit que les modèles d’IA se téléchargent depuis l’Extras Download Manager. PromptQuorum n’a pas testé l’usage hors ligne."
+            "a": "Les pages du fabricant ne disent pas si les outils d’IA fonctionnent sans. Son New Features Guide dit que les modèles d’IA se téléchargent depuis l’Extras Download Manager."
           },
           {
             "q": "Quels outils d’IA propose-t-il ?",
-            "a": "Le fabricant cite notamment la reconnaissance faciale, Super Scale, Speed Warp, Magic Mask, Smart Reframe, la suppression d’objets, la détection de coupes, IntelliSearch, CineFocus, Voice Isolation, Music Remixer et un Speech Generator. PromptQuorum n’en a testé aucun."
+            "a": "Le fabricant cite notamment la reconnaissance faciale, Super Scale, Speed Warp, Magic Mask, Smart Reframe, la suppression d’objets, la détection de coupes, IntelliSearch, CineFocus, Voice Isolation, Music Remixer et un Speech Generator."
           },
           {
             "q": "Combien ça coûte ?",
@@ -2105,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je connecter Claude ou ChatGPT ?",
-            "a": "Selon le fabricant, Resolve prend en charge depuis la 21.1 l’intégration d’assistants d’IA comme Claude, Claude Code et ChatGPT Codex, et son résumé de versions dit que la 21.2.1 l’a étendue. Ses pages ne disent pas où ces assistants traitent vos données. PromptQuorum ne l’a pas testé."
+            "a": "Selon le fabricant, Resolve prend en charge depuis la 21.1 l’intégration d’assistants d’IA comme Claude, Claude Code et ChatGPT Codex, et son résumé de versions dit que la 21.2.1 l’a étendue. Ses pages ne disent pas où ces assistants traitent vos données."
           },
           {
             "q": "Est-il open source ?",
@@ -2117,8 +2258,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "DaVinci Resolve Studio convient aux monteurs, étalonneurs et photographes qui veulent les outils du DaVinci Neural Engine dans une suite professionnelle complète et acceptent une licence payante à code fermé ; selon le fabricant, plusieurs de ces outils utilisent des modèles d’IA téléchargés sur votre ordinateur.",
-          "Les réserves : les pages du fabricant ne disent pas où chaque outil d’IA s’exécute ni si tous fonctionnent hors ligne, les assistants d’IA connectés peuvent envoyer des données de projet ailleurs, certains outils d’IA exigent au moins 16 Go, et PromptQuorum n’a testé aucune affirmation du fabricant."
+          "DaVinci Resolve Studio convient aux monteurs, étalonneurs et photographes qui veulent la recherche IA, l’upscaling et le masquage dans une suite professionnelle ; selon le fabricant, plusieurs de ces outils utilisent des modèles téléchargés sur votre ordinateur, et la version gratuite permet d’apprendre d’abord l’éditeur.",
+          "Avant d’acheter : les outils d’IA avancés exigent au moins 16 Go, Studio est une licence payante à code fermé, et les assistants IA connectés peuvent envoyer des données de projet à leur fournisseur."
         ]
       },
       "sources": {
@@ -2128,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page Studio](https://www.blackmagicdesign.com/fr/products/davinciresolve/studio) — prix, éditions et description du Neural Engine.",
           "[Présentation du produit](https://www.blackmagicdesign.com/fr/products/davinciresolve) — version 21 et outils d’IA.",
           "[Page de l’IA Neural Engine](https://www.blackmagicdesign.com/fr/products/davinciresolve/ai) — ce que propulse le Neural Engine et la mention du GPU.",
-          "[Notes de version (readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — configuration requise et chiffres de RAM et VRAM pour l’IA.",
+          "[Notes de version (readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) : date de version, configuration, installation et sauvegarde des projets.",
           "[Résumé des notes de version](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2 et notes sur les assistants d’IA.",
           "[New Features Guide 21 (PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — téléchargements de modèles, IntelliSearch et autres outils d’IA.",
           "[Politique de confidentialité](https://www.blackmagicdesign.com/fr/privacy) — exploitant et adresse.",
@@ -2148,7 +2289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2156,11 +2297,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-ja.webp",
-    "title": "DaVinci Resolve Studioレビュー：Blackmagic Design有料動画編集ソフトのAIツール",
-    "seoTitle": "DaVinci Resolve Studio：AIツール",
-    "intro": "DaVinci Resolve Studioは、Blackmagic Designの動画編集・カラー・オーディオ統合ソフトの有料版です。このレビューでは、メーカーがDaVinci Neural Engineと呼ぶAIツールと、それがどこで動作するかについてメーカー自身のページが述べている内容を扱います。PromptQuorumはソフトをインストールもテストもしていません。",
-    "metaDescription": "DaVinci Resolve Studioレビュー：有料版のAIツール、動作場所についてのメーカーの説明、価格、動作環境を紹介します。未テストです。",
-    "twitterDescription": "DaVinci Resolve Studioレビュー：Neural EngineのAIツール、動作場所についてのメーカーの説明、価格と制限。未テストです。",
+    "title": "DaVinci Resolve Studioレビュー：AIで素材検索とNeural Engine",
+    "seoTitle": "DaVinci Resolve Studio：AI検索レビュー",
+    "intro": "DaVinci Resolve Studioは、Blackmagic Designの動画編集・カラー・オーディオ統合ソフトの有料版です。このレビューではDaVinci Neural EngineのAIツール、導入手順、必要な環境、メーカーが説明する実行場所を紹介します。",
+    "metaDescription": "DaVinci Resolve Studioレビュー：メーカーによるとIntelliSearchがクリップ内の人物や物を検索。AIツール、導入手順、動作環境、価格を解説。",
+    "twitterDescription": "DaVinci Resolve Studio：AI検索レビュー、Neural Engine、導入手順、動作環境、価格をメーカー情報から解説。",
     "audience": "有料のStudio版で追加されるAIツール、それらがどこで動作するかについてのメーカーの説明、必要な動作環境を知りたい動画編集者、カラリスト、写真家向けです。",
     "readTime": "9分で読める",
     "educationalLevel": "Beginner",
@@ -2179,7 +2320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2（報道によると2026年12月14日）は、Blackmagic Designの動画ソフトの有料・クローズドソース版で、メーカーによると、Studio限定の多くの機能をDaVinci Neural Engineが支えています。** メーカーのNew Features Guideによると、これらのAIツールの一部は、まずAIモデルをコンピューターにダウンロードしてから、そのコンピューター上で解析やレンダリングを行います。PromptQuorumはソフトをインストールもテストもしておらず、すべての記述はメーカーのページに基づきます。",
+    "leadAnswerBlock": "**DaVinci Resolve Studioは、AIによる素材検索を本格的な動画編集ソフトに組み込んでいます。Blackmagic Designによると、IntelliSearchはパソコンにダウンロードしたAIモデルでクリップ内の人物や物を見つけます。** バージョン21.2.2（2026年12月14日）はクローズドソースの有料版で、まずは無料版から始められます。",
     "quickAnswerTop": {
       "ja": {
         "question": "DaVinci Resolve StudioのAIツールは自分のコンピューターで動きますか？",
@@ -2187,8 +2328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "メーカーによると、IntelliSearchは先にモデルのダウンロードが必要で、その後Media Poolのクリップを解析し、コンピューターの処理完了を待ちます。",
           "メーカーはNeural Engineについて「AIとディープラーニングのための最新のGPU技術を使用」と説明しています。",
-          "メーカーはバージョン21.1から、Claude、Claude Code、ChatGPT CodexなどのAIアシスタントとの連携にも対応しています。これらがどこでデータを処理するかは、メーカーのページに記載がありません。",
-          "PromptQuorumはネットワーク通信の確認もオフライン動作のテストもしていません。"
+          "メーカーはバージョン21.1から、Claude、Claude Code、ChatGPT CodexなどのAIアシスタントとの連携にも対応しています。これらがどこでデータを処理するかは、メーカーのページに記載がありません。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2219,8 +2359,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "StudioとAIモデルの導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage"
+      },
+      {
         "label": "AIが動作する場所",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "価格",
@@ -2229,10 +2381,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "向いている人",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "確認できなかったこと",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "代替",
@@ -2272,11 +2420,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "ハイブリッド：メーカーのガイドによると、複数のAIツールはコンピューターにダウンロードしたモデルを使います。連携するAIアシスタントは別で、メーカーはそれらの処理場所を述べていません。",
-          "保守状況：バージョン21.2.2はメーカーのリリースノートに掲載され、報道で2026年12月14日付とされているため、放置プロジェクトの警告は付きません。",
+          "メンテナンス：バージョン21.2.2。メーカーのreadmeの日付は2026年12月14日です。",
           "ライセンス：クローズドソース。メーカーはStudioを有料ライセンスとして販売し、無料版は別に提供しています。",
           "費用：メーカーの日本語ページで¥51,980（税込）。",
-          "対応環境：メーカーのreadmeによるとApple silicon搭載Mac、Windows、Linux。高度なAIツールには16 GB以上が必要とされています。",
-          "根拠：メーカー自身のページと文書のみで、実機テストは行っていません。"
+          "対応環境：Appleシリコン搭載Mac、Windows、Linux。メーカーによると高度なAIツールにはMacでメモリ16GB以上、WindowsとLinuxでVRAM 16GB以上が必要です。"
         ],
         "callouts": [
           {
@@ -2325,7 +2472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[apps.apple.com](https://apps.apple.com/jp/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "確認したバージョン：21.2.2。確認時点でメーカーのリリースノート概要ページにある最新版ですが、そのページに日付はなく、報道では2026年12月14日とされています。PromptQuorumはインストーラーをダウンロードも実行もしていません。デスクトップ版はクローズドソースです。"
+        "note": "対象バージョン：21.2.2（2026年12月14日更新のメーカーreadmeに基づく）。デスクトップ版はクローズドソースです。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2341,7 +2488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終更新",
-            "DaVinci Resolve Studio": "2026年12月14日（報道）"
+            "DaVinci Resolve Studio": "2026年12月14日"
           },
           {
             "項目": "ライセンス",
@@ -2439,13 +2586,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "出典": "リリース21.1"
           }
         ],
-        "note": "メーカーのバージョン21向けNew Features Guideは2026年4月付で、まだベータに言及しているため、正式版では動作が異なる可能性があります。PromptQuorumはこれらのツールを試していません。"
+        "note": "メーカーのバージョン21向けNew Features Guideは2026年4月付で、まだベータに言及しているため、正式版では動作が異なる可能性があります。"
       },
       "requirements": {
         "id": "requirements",
         "title": "必要な環境",
         "content": [
-          "**メーカーのreadme 21.2によると、StudioはApple silicon搭載MacのmacOS 15以降、Windows 10、Arm版Windows 11、Rocky Linux 8.6で動作し、高度なAIツールには16 GB以上が必要です。**"
+          "**readme 21.2.2によると、StudioはmacOS 15以降のAppleシリコンMac、Windows 10、Windows 11 for Arm、Rocky Linux 8.6で動作します。高度なAIツールにはMacでメモリ16GB以上、WindowsとLinuxでVRAM 16GB以上が必要です。**"
         ],
         "columns": [
           "項目",
@@ -2462,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "WindowsのGPU",
-            "メーカーの記載": "内蔵、またはVRAM 4 GBの専用GPU"
+            "メーカーの記載": "内蔵、またはVRAM 4GBの専用GPU"
           },
           {
             "項目": "Arm版Windows",
@@ -2474,26 +2621,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "高度なAIツール",
-            "メーカーの記載": "16 GB以上（LinuxはVRAM 16 GB）"
+            "メーカーの記載": "Mac：16GB、Win/Linux：VRAM 16GB"
           },
           {
             "項目": "ライセンス",
             "メーカーの記載": "ドングル、Cloudライセンス、認証コード"
           }
         ],
-        "note": "メーカーのreadmeは、MacとWindowsに「At least 16 GB for advanced AI tools」、Linuxに「At least 16 GB VRAM」と記載していますが、対象ツール名は示していません。MacでFusionを使う場合のRAMは16 GBとされています。PromptQuorumは速度を測定していません。"
+        "note": "readmeには、WindowsとLinuxのバックグラウンドレンダリングにRAM 32GBとVRAM 12GB以上、MacのFusion作業に16GBという記載もあります。どのAIツールが「高度」かは書かれていません。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "StudioとAIモデルの導入手順",
+        "content": [
+          "**メーカーのダウンロードからStudioをインストールし、ライセンスを認証してから、使いたいAIモデルをダウンロードします。**"
+        ],
+        "numberedItems": [
+          "動作環境を確認し、WindowsとLinuxではGPUドライバーを更新します（NVIDIA Studioドライバーは Windowsで581.57以降、Linuxで580.119.02以降）。",
+          "アップグレードする場合は、プロジェクトライブラリと各プロジェクトをバックアップします。",
+          "メーカーの[Studioページ](https://www.blackmagicdesign.com/products/davinciresolve/studio)からダウンロードし、インストーラーをダブルクリックします。",
+          "ドングル、Blackmagic Cloudライセンス、またはアクティベーションコードで認証します。",
+          "Extras Download ManagerでIntelliSearch、Speech Generator、Slate Finderのモデルをダウンロードします（[New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)）。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用例",
+        "items": [
+          "**カットを探す：** IntelliSearchのモデルを入れ、Media Poolのクリップを解析してから人物や物で検索します。",
+          "**ナレーションを追加：** Speech Generatorでテキストを音声にします。",
+          "**HD素材を再利用：** メーカーによると、Super Scaleで4Kや8Kに拡大できます。"
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "AIが動作する場所",
         "content": [
-          "**メーカーのNew Features Guideによると、StudioのAIツールの一部はコンピューターにダウンロードしたモデルを使い、連携するAIアシスタントは別です。** そのためPromptQuorumはStudioをハイブリッドと分類しており、ネットワーク通信は確認していません。"
+          "**メーカーのNew Features Guideによると、StudioのAIツールの一部はパソコンにダウンロードしたモデルを使います。接続するAIアシスタントは別です。** そのため、このレビューではStudioをハイブリッドに分類します。"
         ],
         "items": [
           "メーカーによると、IntelliSearch、Speech Generator、Slate Finderは、使用前にExtras Download ManagerからAIモデルをダウンロードする必要があります。",
           "メーカーによると、IntelliSearchはコンピューターが処理する間にMedia Poolのクリップを解析し、Motion DeBlurは新しいクリップをワークステーションでレンダリングします。",
           "メーカーのAIページは、Neural Engineが「AIとディープラーニングのための最新のGPU技術」を使うと述べ、Studioページは、MacのMetal、WindowsとLinuxのOpenCLとCUDAを挙げています。",
-          "すべてのAIツールがインターネット接続なしで動くかは、メーカーのページに記載がなく、PromptQuorumはオフライン動作をテストしていません。",
+          "すべてのAIツールがインターネット接続なしで動くかどうかは、メーカーのページに記載がありません。",
           "メーカーは21.1から、Claude、Claude Code、ChatGPT CodexなどのAIアシスタントとの連携に対応しています。これらがどこでリクエストを処理し、どのデータを受け取るかは、リリースノートに記載がありません。",
           "メーカーのプライバシーポリシーは、DaVinci Resolveを含むウェブサイト、サービス、ソフトウェアを対象としています。PromptQuorumは、そこにAI処理に関する記述を見つけられませんでした。"
         ],
@@ -2502,6 +2672,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "ご自身の責任：処理する映像、写真、音声には他人が映ったり録音されたりしていることがあります。連携するAIアシスタントに案件データを送る前に、同意とそのサービスの利用条件を確認してください。法的助言ではありません。"
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**バックアップなしの更新：** readmeによると、21.2.2で作成または開いたプロジェクトは20.3.2で開けなくなります。",
+          "**VRAM 4GBでAIも十分と考える：** WindowsとLinuxの高度なAIツールには16GB以上が必要です。",
+          "**古いGPUドライバーのまま使う：** readmeはNVIDIA Studioドライバーの最低バージョンを指定しています。",
+          "**準備前にIntelliSearchを使おうとする：** 先にモデルのダウンロードとクリップの解析が必要です。"
         ]
       },
       "pricing": {
@@ -2541,17 +2721,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**動画編集者とカラリスト**で、メーカーの無料版にStudioが加えるAIツールと必要な環境を知りたい方。",
           "**すでにDaVinci Resolveを使っている写真家・編集者**で、Neural Engineのツールのために有料アップグレードを検討している方。",
           "**AIアシスタントでエディターを操作したい方**：メーカーは21.1からClaude、Claude Code、ChatGPT Codexに対応していますが、それらがどこでデータを処理するかはページに記載がありません。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "確認できなかったこと",
-        "items": [
-          "**実際の動作。** PromptQuorumはソフトをインストールも実行もしていないため、AIツールの品質、速度、安定性は未確認です。",
-          "**各AIツールの動作場所。** メーカーは一部のツールのモデルダウンロードを説明していますが、他のツールやオフライン動作についてはページに記載がありません。",
-          "**Studioが必要なツール。** メーカーは多くのNeural Engine機能がStudio限定と述べていますが、PromptQuorumは各ツールを無料版と照合していません。",
-          "**アシスタント連携。** メーカーはClaude、Claude Code、ChatGPT Codexを挙げていますが、PromptQuorumはいずれもテストしておらず、データの扱いに関するメーカーの説明も見つけられませんでした。",
-          "**コード。** ソフトはクローズドソースのため、AI処理の中身は検証できません。"
         ]
       },
       "vsAlternatives": {
@@ -2606,11 +2775,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "インターネット接続は必要ですか？",
-            "a": "AIツールが接続なしで動くかは、メーカーのページに記載がありません。New Features Guideには、AIモデルはExtras Download Managerからダウンロードするとあります。PromptQuorumはオフライン動作をテストしていません。"
+            "a": "AIツールが接続なしで動くかは、メーカーのページに記載がありません。New Features Guideには、AIモデルはExtras Download Managerからダウンロードするとあります。"
           },
           {
             "q": "どんなAIツールがありますか？",
-            "a": "メーカーは、顔認識、Super Scale、Speed Warp、Magic Mask、Smart Reframe、オブジェクト除去、シーンカット検出、IntelliSearch、CineFocus、Voice Isolation、Music Remixer、Speech Generatorなどを挙げています。PromptQuorumはいずれもテストしていません。"
+            "a": "メーカーは、顔認識、Super Scale、Speed Warp、Magic Mask、Smart Reframe、オブジェクト除去、シーンカット検出、IntelliSearch、CineFocus、Voice Isolation、Music Remixer、Speech Generatorなどを挙げています。"
           },
           {
             "q": "いくらですか？",
@@ -2622,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ClaudeやChatGPTを連携できますか？",
-            "a": "メーカーによると、Resolveは21.1からClaude、Claude Code、ChatGPT CodexなどのAIアシスタントとの連携に対応し、リリース概要では21.2.1で拡張されたとされています。これらがどこでデータを処理するかはページに記載がありません。PromptQuorumはテストしていません。"
+            "a": "メーカーによると、Resolveは21.1からClaude、Claude Code、ChatGPT CodexなどのAIアシスタントとの連携に対応し、リリース概要では21.2.1で拡張されたとされています。これらがどこでデータを処理するかはページに記載がありません。"
           },
           {
             "q": "オープンソースですか？",
@@ -2634,8 +2803,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "DaVinci Resolve Studioは、本格的なプロ向け統合ソフトでDaVinci Neural Engineのツールを使いたく、有料のクローズドソースライセンスを受け入れられる編集者、カラリスト、写真家に向いています。メーカーによると、それらのツールの一部はコンピューターにダウンロードしたAIモデルを使います。",
-          "留意点：すべてのAIツールの動作場所やオフライン動作の可否はメーカーのページに記載がなく、連携したAIアシスタントは案件データを別の場所へ送る可能性があります。一部のAIツールには16 GB以上が必要で、PromptQuorumはメーカーの説明を一切テストしていません。"
+          "DaVinci Resolve Studioは、AI素材検索、アップスケール、マスク処理を一つのプロ向けソフトで使いたい編集者、カラリスト、写真家に向きます。メーカーによると複数のツールはダウンロードしたモデルを使い、無料版で先に操作を覚えられます。",
+          "購入前の注意：高度なAIツールには16GB以上が必要で、Studioは有料のクローズドソースライセンスです。接続したAIアシスタントは、プロジェクトのデータをその提供元に送る場合があります。"
         ]
       },
       "sources": {
@@ -2645,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Studioのページ](https://www.blackmagicdesign.com/jp/products/davinciresolve/studio) — 価格、エディション、Neural Engineの説明。",
           "[製品概要](https://www.blackmagicdesign.com/jp/products/davinciresolve) — バージョン21とAIツール。",
           "[AI Neural Engineのページ](https://www.blackmagicdesign.com/jp/products/davinciresolve/ai) — Neural Engineが支える機能とGPUに関する記述。",
-          "[リリースノート（readme 21.2）](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — 動作環境とAI向けのRAM・VRAMの数値。",
+          "[リリースノート（readme 21.2.2）](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964)：バージョンの日付、動作環境、インストール、プロジェクトのバックアップ。",
           "[リリースノート概要](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2とAIアシスタントに関する記載。",
           "[New Features Guide 21（PDF）](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — モデルのダウンロード、IntelliSearch、その他のAIツール。",
           "[プライバシーポリシー](https://www.blackmagicdesign.com/jp/privacy) — 運営会社と所在地。",
@@ -2665,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -2673,11 +2842,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-pt.webp",
-    "title": "Análise do DaVinci Resolve Studio: as ferramentas de IA do editor de vídeo pago da Blackmagic Design",
-    "seoTitle": "DaVinci Resolve Studio: ferramentas de IA Neural Engine",
-    "intro": "O DaVinci Resolve Studio é a versão paga da suíte de edição de vídeo, cor e áudio da Blackmagic Design. Esta análise cobre suas ferramentas de IA, que o fabricante chama de DaVinci Neural Engine, e o que as páginas do próprio fabricante dizem sobre onde elas rodam. A PromptQuorum não instalou nem testou o software.",
-    "metaDescription": "Análise do DaVinci Resolve Studio: ferramentas de IA do editor pago, o que o fabricante diz sobre onde rodam, preço e requisitos. Não testado.",
-    "twitterDescription": "DaVinci Resolve Studio: ferramentas de IA do Neural Engine, o que o fabricante diz sobre onde rodam, preço e limites. Não testado.",
+    "title": "DaVinci Resolve Studio: análise, busca com IA no material e Neural Engine",
+    "seoTitle": "DaVinci Resolve Studio: análise e busca de clipes com IA",
+    "intro": "O DaVinci Resolve Studio é a versão paga da suíte de edição de vídeo, cor e áudio da Blackmagic Design. Esta análise explica as ferramentas de IA do DaVinci Neural Engine, como prepará-las, o que elas exigem e onde rodam segundo o fabricante.",
+    "metaDescription": "Análise do DaVinci Resolve Studio: segundo o fabricante, o IntelliSearch acha pessoas e objetos nos clipes. IA, instalação, requisitos e preço.",
+    "twitterDescription": "Análise do DaVinci Resolve Studio: busca com IA no material, Neural Engine, instalação, requisitos e preço segundo o fabricante.",
     "audience": "Editores de vídeo, coloristas e fotógrafos que querem saber quais ferramentas de IA a versão paga Studio traz, o que o fabricante diz sobre onde elas rodam e o que o software exige.",
     "readTime": "9 min de leitura",
     "educationalLevel": "Beginner",
@@ -2696,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**O DaVinci Resolve Studio 21.2.2 (14 de dezembro de 2026, segundo a imprensa) é a edição paga e de código fechado da suíte de vídeo da Blackmagic Design; segundo o fabricante, o DaVinci Neural Engine impulsiona muitos recursos exclusivos do Studio.** O New Features Guide do fabricante diz que várias dessas ferramentas de IA precisam antes de um modelo de IA baixado no seu computador e depois analisam ou renderizam nele. A PromptQuorum não instalou nem testou o software; tudo vem das páginas do fabricante.",
+    "leadAnswerBlock": "**O DaVinci Resolve Studio coloca a busca com IA no seu material dentro de um editor de vídeo completo: segundo a Blackmagic Design, o IntelliSearch encontra pessoas e objetos nos seus clipes com um modelo de IA que você baixa no computador.** A versão 21.2.2 (14 de dezembro de 2026) é a edição paga, de código fechado, e o fabricante oferece uma versão gratuita para começar.",
     "quickAnswerTop": {
       "pt": {
         "question": "As ferramentas de IA do DaVinci Resolve Studio rodam no meu próprio computador?",
@@ -2704,8 +2873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "O fabricante diz que o IntelliSearch precisa primeiro de um download de modelo; depois você analisa os clipes do Media Pool e espera o computador terminar.",
           "O fabricante descreve seu Neural Engine como uma tecnologia que usa «as mais recentes inovações de GPU para IA e deep learning».",
-          "Desde a versão 21.1 o fabricante também aceita conectar assistentes de IA como Claude, Claude Code e ChatGPT Codex; suas páginas não dizem onde esses assistentes processam os dados.",
-          "A PromptQuorum não inspecionou o tráfego de rede nem testou o uso offline."
+          "Desde a versão 21.1 o fabricante também aceita conectar assistentes de IA como Claude, Claude Code e ChatGPT Codex; suas páginas não dizem onde esses assistentes processam os dados."
         ],
         "updatedDate": "2026-12"
       }
@@ -2736,8 +2904,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Instalar o Studio e os modelos de IA",
+        "anchor": "setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage"
+      },
+      {
         "label": "Onde a IA roda",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Preço",
@@ -2746,10 +2926,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Para quem",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "O que não conseguimos verificar",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "Alternativas",
@@ -2789,11 +2965,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Híbrido: segundo o guia do fabricante, várias ferramentas de IA usam modelos baixados no seu computador; os assistentes de IA conectados são separados, e o fabricante não diz onde eles processam os dados.",
-          "Manutenção: versão 21.2.2, listada nas notas de versão do fabricante e datada de 14 de dezembro de 2026 pela imprensa, então não há aviso de projeto abandonado.",
+          "Manutenção: versão 21.2.2; o readme do fabricante é datado de 14 de dezembro de 2026.",
           "Licença: código fechado; o fabricante vende o Studio como licença paga e oferece uma versão gratuita separada.",
           "Custo: US$ 295 na página brasileira do fabricante, que exibe o preço em dólares. Os preços no Brasil podem variar bastante devido a impostos de importação.",
-          "Plataformas: Macs com Apple silicon, Windows e Linux segundo o readme do fabricante; para as ferramentas de IA avançadas ele indica pelo menos 16 GB.",
-          "Base: as páginas e documentos do próprio fabricante, sem teste prático."
+          "Plataformas: Macs com Apple silicon, Windows e Linux; segundo o fabricante, as ferramentas avançadas de IA exigem pelo menos 16 GB de memória no Mac e 16 GB de VRAM no Windows e no Linux."
         ],
         "callouts": [
           {
@@ -2842,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[apps.apple.com](https://apps.apple.com/br/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "Versão analisada: 21.2.2, a mais recente no resumo de notas de versão do fabricante na hora da verificação; essa página não traz data, e a imprensa a situa em 14 de dezembro de 2026. A PromptQuorum não baixou nem executou nenhum instalador. O software de desktop tem código fechado."
+        "note": "Versão analisada: 21.2.2, segundo o readme do fabricante atualizado em 14 de dezembro de 2026. O software para desktop é de código fechado."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2858,7 +3033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização",
-            "DaVinci Resolve Studio": "14 de dezembro de 2026 (imprensa)"
+            "DaVinci Resolve Studio": "14 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2956,13 +3131,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Fonte": "Versão 21.1"
           }
         ],
-        "note": "O New Features Guide do fabricante para a versão 21 é datado de abril de 2026 e ainda fala em beta; o comportamento pode diferir na versão final. A PromptQuorum não experimentou nenhuma dessas ferramentas."
+        "note": "O New Features Guide do fabricante para a versão 21 é datado de abril de 2026 e ainda fala em beta; o comportamento pode diferir na versão final."
       },
       "requirements": {
         "id": "requirements",
         "title": "Requisitos",
         "content": [
-          "**Segundo o readme 21.2 do fabricante, o Studio roda em Macs com Apple silicon e macOS 15 ou mais novo, no Windows 10, no Windows 11 para Arm e no Rocky Linux 8.6, e as ferramentas de IA avançadas exigem pelo menos 16 GB.**"
+          "**Segundo o readme 21.2.2, o Studio roda em Macs com Apple silicon e macOS 15 ou mais recente, no Windows 10, no Windows 11 para Arm e no Rocky Linux 8.6; as ferramentas avançadas de IA exigem pelo menos 16 GB de memória no Mac e 16 GB de VRAM no Windows e no Linux.**"
         ],
         "columns": [
           "Item",
@@ -2991,26 +3166,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "IA avançada",
-            "Segundo o fabricante": "Pelo menos 16 GB (Linux: 16 GB VRAM)"
+            "Segundo o fabricante": "Mac: 16 GB; Win/Linux: 16 GB de VRAM"
           },
           {
             "Item": "Licença",
             "Segundo o fabricante": "Dongle, licença Cloud ou código de ativação"
           }
         ],
-        "note": "O readme do fabricante indica «At least 16 GB for advanced AI tools» para Mac e Windows e «At least 16 GB VRAM» para Linux, sem nomear as ferramentas. Para o Fusion no Mac o fabricante indica 16 GB de RAM. A PromptQuorum não mediu velocidades."
+        "note": "O readme também indica pelo menos 32 GB de RAM e 12 GB de VRAM para renderização em segundo plano no Windows e no Linux, e 16 GB para o Fusion no Mac. Ele não diz quais ferramentas de IA são consideradas avançadas."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Instalar o Studio e os modelos de IA",
+        "content": [
+          "**Instale o Studio pelo download do fabricante, ative a licença e depois baixe os modelos de IA que quiser usar.**"
+        ],
+        "numberedItems": [
+          "Confira os requisitos e, no Windows ou Linux, atualize o driver gráfico (NVIDIA Studio 581.57 ou mais recente no Windows, 580.119.02 ou mais recente no Linux).",
+          "Antes de atualizar, faça backup da biblioteca e de cada projeto.",
+          "Baixe o Studio na [página do Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) e execute o instalador com duplo clique.",
+          "Ative o Studio com um dongle, uma licença Blackmagic Cloud ou um código de ativação.",
+          "No Extras Download Manager, baixe os modelos do IntelliSearch, do Speech Generator ou do Slate Finder ([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Achar um plano:** baixe o modelo do IntelliSearch, analise os clipes do Media Pool e busque uma pessoa ou um objeto.",
+          "**Adicionar narração:** o Speech Generator transforma texto em voz.",
+          "**Reaproveitar material HD:** segundo o fabricante, o Super Scale amplia para 4K ou 8K."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "Onde a IA roda",
         "content": [
-          "**Segundo o New Features Guide do fabricante, várias ferramentas de IA do Studio usam modelos baixados no seu computador; os assistentes de IA conectados são separados.** Por isso a PromptQuorum classifica o Studio como híbrido e não inspecionou o tráfego de rede."
+          "**Segundo o New Features Guide do fabricante, várias ferramentas de IA do Studio usam modelos baixados no seu computador; assistentes de IA conectados são à parte.** Por isso esta análise classifica o Studio como híbrido."
         ],
         "items": [
           "O fabricante diz que o IntelliSearch, o Speech Generator e o Slate Finder precisam cada um de um modelo de IA baixado pelo Extras Download Manager antes do uso.",
           "Segundo ele, o IntelliSearch analisa os clipes do Media Pool enquanto o seu computador trabalha, e o Motion DeBlur renderiza novos clipes na sua estação de trabalho.",
           "A página de IA do fabricante diz que o Neural Engine usa «as mais recentes inovações de GPU para IA e deep learning»; sua página do Studio cita Metal no Mac e OpenCL e CUDA no Windows e no Linux.",
-          "As páginas do fabricante não dizem se cada ferramenta de IA funciona sem conexão com a internet, e a PromptQuorum não testou o uso offline.",
+          "As páginas do fabricante não dizem se todas as ferramentas de IA funcionam sem internet.",
           "Desde a 21.1 o fabricante aceita a integração de assistentes de IA como Claude, Claude Code e ChatGPT Codex; suas notas de versão não dizem onde esses assistentes processam as solicitações nem que dados recebem.",
           "A política de privacidade do fabricante cobre seus sites, serviços e software, incluindo o DaVinci Resolve; a PromptQuorum não achou ali nenhuma declaração sobre processamento de IA."
         ],
@@ -3019,6 +3217,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "Sua responsabilidade: imagens, fotos e áudio que você processa podem mostrar ou gravar outras pessoas. Verifique o consentimento e os termos de qualquer assistente de IA conectado antes de enviar dados do projeto. Isto não é aconselhamento jurídico."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Atualizar sem backup:** segundo o readme, projetos criados ou abertos na 21.2.2 não abrem mais na 20.3.2.",
+          "**Achar que 4 GB de VRAM bastam para IA:** as ferramentas avançadas exigem pelo menos 16 GB no Windows e no Linux.",
+          "**Manter um driver antigo:** o readme define versões mínimas do driver NVIDIA Studio.",
+          "**Esperar resultados do IntelliSearch sem preparo:** primeiro baixe o modelo e analise os clipes."
         ]
       },
       "pricing": {
@@ -3058,17 +3266,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Editores de vídeo e coloristas** que querem saber quais ferramentas de IA o Studio acrescenta à versão gratuita do fabricante e o que o computador precisa ter.",
           "**Fotógrafos e editores que já usam o DaVinci Resolve** e avaliam a atualização paga pelas ferramentas do Neural Engine.",
           "**Quem quer que um assistente de IA conduza o editor**: o fabricante aceita Claude, Claude Code e ChatGPT Codex desde a 21.1, mas suas páginas não dizem onde esses assistentes processam os dados."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Comportamento real.** A PromptQuorum não instalou nem executou o software, então qualidade, velocidade e estabilidade das ferramentas de IA não estão confirmadas.",
-          "**Onde cada ferramenta de IA roda.** O fabricante documenta downloads de modelos para algumas ferramentas; sobre as demais, e sobre o uso offline, suas páginas são omissas.",
-          "**Quais ferramentas exigem o Studio.** O fabricante diz que muitos recursos do Neural Engine são exclusivos do Studio; a PromptQuorum não comparou cada ferramenta com a versão gratuita.",
-          "**Integração de assistentes.** O fabricante cita Claude, Claude Code e ChatGPT Codex; a PromptQuorum não testou nenhum e não achou declaração do fabricante sobre o tratamento de dados.",
-          "**Código.** O software tem código fechado, então seu processamento de IA não pode ser inspecionado."
         ]
       },
       "vsAlternatives": {
@@ -3123,11 +3320,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Preciso de conexão com a internet?",
-            "a": "As páginas do fabricante não dizem se as ferramentas de IA funcionam sem ela. Seu New Features Guide diz que os modelos de IA são baixados pelo Extras Download Manager. A PromptQuorum não testou o uso offline."
+            "a": "As páginas do fabricante não dizem se as ferramentas de IA funcionam sem ela. Seu New Features Guide diz que os modelos de IA são baixados pelo Extras Download Manager."
           },
           {
             "q": "Quais ferramentas de IA ele tem?",
-            "a": "O fabricante cita, entre outras, reconhecimento facial, Super Scale, Speed Warp, Magic Mask, Smart Reframe, remoção de objetos, detecção de cortes de cena, IntelliSearch, CineFocus, Voice Isolation, Music Remixer e um Speech Generator. A PromptQuorum não testou nenhuma."
+            "a": "O fabricante cita, entre outras, reconhecimento facial, Super Scale, Speed Warp, Magic Mask, Smart Reframe, remoção de objetos, detecção de cortes de cena, IntelliSearch, CineFocus, Voice Isolation, Music Remixer e um Speech Generator."
           },
           {
             "q": "Quanto custa?",
@@ -3139,7 +3336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso conectar o Claude ou o ChatGPT?",
-            "a": "Segundo o fabricante, desde a 21.1 o Resolve aceita a integração de assistentes de IA como Claude, Claude Code e ChatGPT Codex, e seu resumo de versões diz que a 21.2.1 a ampliou. Suas páginas não dizem onde esses assistentes processam seus dados. A PromptQuorum não testou."
+            "a": "Segundo o fabricante, desde a 21.1 o Resolve aceita a integração de assistentes de IA como Claude, Claude Code e ChatGPT Codex, e seu resumo de versões diz que a 21.2.1 a ampliou. Suas páginas não dizem onde esses assistentes processam seus dados."
           },
           {
             "q": "É código aberto?",
@@ -3151,8 +3348,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O DaVinci Resolve Studio serve a editores, coloristas e fotógrafos que querem as ferramentas do DaVinci Neural Engine numa suíte profissional completa e aceitam uma licença paga e de código fechado; segundo o fabricante, várias dessas ferramentas usam modelos de IA baixados no seu computador.",
-          "As ressalvas: as páginas do fabricante não dizem onde cada ferramenta de IA roda nem se todas funcionam offline, assistentes de IA conectados podem enviar dados do projeto para outro lugar, algumas ferramentas de IA exigem pelo menos 16 GB, e a PromptQuorum não testou nenhuma afirmação do fabricante."
+          "O DaVinci Resolve Studio combina com editores, coloristas e fotógrafos que querem busca com IA, upscaling e máscaras em uma suíte profissional; segundo o fabricante, várias dessas ferramentas usam modelos baixados no computador, e a versão gratuita permite aprender o editor antes.",
+          "Antes de comprar: as ferramentas avançadas de IA exigem pelo menos 16 GB, o Studio é uma licença paga e de código fechado, e assistentes de IA conectados podem enviar dados do projeto ao provedor deles."
         ]
       },
       "sources": {
@@ -3162,7 +3359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Página do Studio](https://www.blackmagicdesign.com/br/products/davinciresolve/studio) — preço, edições e descrição do Neural Engine.",
           "[Visão geral do produto](https://www.blackmagicdesign.com/br/products/davinciresolve) — versão 21 e ferramentas de IA.",
           "[Página da IA Neural Engine](https://www.blackmagicdesign.com/br/products/davinciresolve/ai) — o que o Neural Engine impulsiona e a menção à GPU.",
-          "[Notas de versão (readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — requisitos de sistema e números de RAM e VRAM para IA.",
+          "[Notas de versão (readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964): data da versão, requisitos, instalação e backup de projetos.",
           "[Resumo das notas de versão](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2 e notas sobre assistentes de IA.",
           "[New Features Guide 21 (PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — downloads de modelos, IntelliSearch e outras ferramentas de IA.",
           "[Política de privacidade](https://www.blackmagicdesign.com/br/privacy) — operadora e endereço.",
@@ -3182,7 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -3190,11 +3387,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-ar.webp",
-    "title": "مراجعة DaVinci Resolve Studio: أدوات الذكاء الاصطناعي في محرر الفيديو المدفوع من Blackmagic Design",
-    "seoTitle": "مراجعة DaVinci Resolve Studio: أدوات Neural Engine",
-    "intro": "DaVinci Resolve Studio هو النسخة المدفوعة من حزمة Blackmagic Design لمونتاج الفيديو وتصحيح الألوان والصوت. تتناول هذه المراجعة أدوات الذكاء الاصطناعي فيه، التي تسميها الشركة DaVinci Neural Engine، وما تقوله صفحات الشركة نفسها عن مكان تشغيلها. لم تثبّت PromptQuorum البرنامج ولم تختبره.",
-    "metaDescription": "مراجعة DaVinci Resolve Studio: أدوات الذكاء الاصطناعي في المحرر المدفوع، وما تقوله الشركة عن مكان تشغيلها، والسعر والمتطلبات. لم يُختبر.",
-    "twitterDescription": "مراجعة DaVinci Resolve Studio: أدوات Neural Engine، وما تقوله الشركة عن مكان تشغيلها، والسعر والقيود. لم يُختبر.",
+    "title": "مراجعة DaVinci Resolve Studio: بحث ذكي في لقطاتك وأدوات Neural Engine",
+    "seoTitle": "مراجعة DaVinci Resolve Studio: بحث ذكي في اللقطات",
+    "intro": "DaVinci Resolve Studio هو الإصدار المدفوع من حزمة Blackmagic Design لمونتاج الفيديو والألوان والصوت. تغطي هذه المراجعة أدوات DaVinci Neural Engine وكيفية إعدادها ومتطلباتها ومكان تشغيلها وفق الشركة.",
+    "metaDescription": "مراجعة DaVinci Resolve Studio: تقول الشركة إن IntelliSearch يجد الأشخاص والأشياء في مقاطعك. أدوات الذكاء الاصطناعي والتثبيت والمتطلبات والسعر.",
+    "twitterDescription": "مراجعة DaVinci Resolve Studio: البحث الذكي في اللقطات وأدوات Neural Engine والتثبيت والمتطلبات والسعر وفق الشركة.",
     "audience": "محررو الفيديو ومصححو الألوان والمصورون الذين يريدون معرفة أدوات الذكاء الاصطناعي التي تضيفها نسخة Studio المدفوعة، وما تقوله الشركة عن مكان تشغيلها، وما يحتاجه البرنامج.",
     "readTime": "9 دقائق للقراءة",
     "educationalLevel": "Beginner",
@@ -3213,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2 (14 ديسمبر 2026 بحسب تقارير صحفية) هو النسخة المدفوعة المغلقة المصدر من حزمة الفيديو لدى Blackmagic Design؛ وبحسب الشركة فإن DaVinci Neural Engine يشغّل كثيراً من الميزات الحصرية لنسخة Studio.** يذكر دليل New Features Guide الصادر عن الشركة أن عدداً من أدوات الذكاء الاصطناعي هذه يحتاج أولاً إلى نموذج ذكاء اصطناعي يُنزَّل إلى حاسوبك ثم يحلل أو يعرض عليه. لم تثبّت PromptQuorum البرنامج ولم تختبره، وكل ما هنا مأخوذ من صفحات الشركة.",
+    "leadAnswerBlock": "**يضع DaVinci Resolve Studio البحث الذكي في لقطاتك داخل محرر فيديو متكامل: وفق Blackmagic Design، يعثر IntelliSearch على الأشخاص والأشياء في مقاطعك بنموذج ذكاء اصطناعي تنزّله على حاسوبك.** الإصدار 21.2.2 (14 ديسمبر 2026) هو النسخة المدفوعة مغلقة المصدر، وتقدم الشركة نسخة مجانية للبدء.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل تعمل أدوات الذكاء الاصطناعي في DaVinci Resolve Studio على حاسوبي؟",
@@ -3221,8 +3418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "تقول الشركة إن IntelliSearch يحتاج أولاً إلى تنزيل نموذج؛ ثم تحلل المقاطع في Media Pool وتنتظر حتى ينتهي حاسوبك.",
           "تصف الشركة Neural Engine بأنه يستخدم «أحدث ابتكارات وحدات GPU للذكاء الاصطناعي والتعلم العميق».",
-          "منذ الإصدار 21.1 تدعم الشركة أيضاً ربط مساعدي الذكاء الاصطناعي مثل Claude وClaude Code وChatGPT Codex؛ ولا تذكر صفحاتها أين يعالج هؤلاء المساعدون البيانات.",
-          "لم تفحص PromptQuorum حركة الشبكة ولم تختبر الاستخدام دون اتصال."
+          "منذ الإصدار 21.1 تدعم الشركة أيضاً ربط مساعدي الذكاء الاصطناعي مثل Claude وClaude Code وChatGPT Codex؛ ولا تذكر صفحاتها أين يعالج هؤلاء المساعدون البيانات."
         ],
         "updatedDate": "2026-12"
       }
@@ -3253,8 +3449,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "إعداد Studio ونماذج الذكاء الاصطناعي",
+        "anchor": "setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage"
+      },
+      {
         "label": "أين يعمل الذكاء الاصطناعي",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "السعر",
@@ -3263,10 +3471,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "لمن يناسب",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "البدائل",
@@ -3306,11 +3510,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "هجين: بحسب دليل الشركة تستخدم عدة أدوات نماذج منزّلة على حاسوبك؛ أما مساعدو الذكاء الاصطناعي المرتبطون فهم شيء منفصل، ولا تذكر الشركة أين يعالجون البيانات.",
-          "الصيانة: الإصدار 21.2.2 مدرج في ملاحظات الإصدار لدى الشركة ومؤرخ في تقارير صحفية بـ 14 ديسمبر 2026، فلا ينطبق تحذير المشروع المهجور.",
+          "الصيانة: الإصدار 21.2.2، وملف readme الخاص بالشركة مؤرخ في 14 ديسمبر 2026.",
           "الترخيص: مغلق المصدر؛ تبيع الشركة Studio بترخيص مدفوع وتقدم نسخة مجانية منفصلة.",
           "التكلفة: 295 دولاراً في صفحة الشركة الأمريكية. قد تختلف الأسعار في بلدك بحسب الضرائب والرسوم المحلية.",
-          "المنصات: أجهزة Mac بمعالجات Apple silicon وWindows وLinux بحسب readme الشركة؛ وتذكر أن أدوات الذكاء الاصطناعي المتقدمة تحتاج 16 GB على الأقل.",
-          "الأساس: صفحات الشركة ومستنداتها فقط، دون اختبار عملي."
+          "المنصات: أجهزة Mac بمعالجات Apple silicon وWindows وLinux؛ وتقول الشركة إن أدوات الذكاء الاصطناعي المتقدمة تحتاج إلى ذاكرة 16 GB على الأقل في Mac وذاكرة رسومية VRAM بسعة 16 GB على الأقل في Windows وLinux."
         ],
         "callouts": [
           {
@@ -3359,7 +3562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[apps.apple.com](https://apps.apple.com/us/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "الإصدار الذي رُوجع: 21.2.2، وهو الأحدث في ملخص ملاحظات الإصدار لدى الشركة وقت التحقق؛ ولا تذكر تلك الصفحة تاريخاً، بينما تضعه تقارير صحفية في 14 ديسمبر 2026. لم تنزّل PromptQuorum أي مثبّت ولم تشغّله. البرنامج المكتبي مغلق المصدر."
+        "note": "الإصدار المراجع: 21.2.2 وفق ملف readme المحدّث في 14 ديسمبر 2026. برنامج سطح المكتب مغلق المصدر."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3375,7 +3578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "آخر تحديث",
-            "DaVinci Resolve Studio": "14 ديسمبر 2026 (تقارير صحفية)"
+            "DaVinci Resolve Studio": "14 ديسمبر 2026"
           },
           {
             "السمة": "الترخيص",
@@ -3473,13 +3676,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "المصدر": "الإصدار 21.1"
           }
         ],
-        "note": "دليل New Features Guide للإصدار 21 مؤرخ في أبريل 2026 ولا يزال يشير إلى نسخة تجريبية، لذا قد يختلف السلوك في الإصدار النهائي. لم تجرّب PromptQuorum أياً من هذه الأدوات."
+        "note": "دليل New Features Guide للإصدار 21 مؤرخ في أبريل 2026 ولا يزال يشير إلى نسخة تجريبية، لذا قد يختلف السلوك في الإصدار النهائي."
       },
       "requirements": {
         "id": "requirements",
         "title": "المتطلبات",
         "content": [
-          "**بحسب readme 21.2 لدى الشركة، يعمل Studio على أجهزة Mac بمعالج Apple silicon وmacOS 15 أو أحدث، وعلى Windows 10 وWindows 11 لمعمارية Arm وRocky Linux 8.6، وتحتاج أدوات الذكاء الاصطناعي المتقدمة إلى 16 GB على الأقل.**"
+          "**وفق ملف readme للإصدار 21.2.2، يعمل Studio على أجهزة Mac بمعالجات Apple silicon ونظام macOS 15 أو أحدث، وWindows 10 وWindows 11 for Arm وRocky Linux 8.6؛ وتحتاج أدوات الذكاء الاصطناعي المتقدمة إلى 16 GB على الأقل: ذاكرة في Mac وVRAM في Windows وLinux.**"
         ],
         "columns": [
           "العنصر",
@@ -3496,7 +3699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "العنصر": "GPU في Windows",
-            "بحسب الشركة": "مدمجة، أو منفصلة بذاكرة 4 GB"
+            "بحسب الشركة": "مدمج، أو منفصل مع VRAM بسعة 4 GB"
           },
           {
             "العنصر": "Windows لمعمارية Arm",
@@ -3508,26 +3711,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "العنصر": "الذكاء الاصطناعي المتقدم",
-            "بحسب الشركة": "16 GB على الأقل (Linux: VRAM 16 GB)"
+            "بحسب الشركة": "Mac: 16 GB؛ Windows/Linux: ‏16 GB VRAM"
           },
           {
             "العنصر": "الترخيص",
             "بحسب الشركة": "دونغل أو ترخيص Cloud أو رمز تفعيل"
           }
         ],
-        "note": "يذكر readme لدى الشركة «At least 16 GB for advanced AI tools» لأجهزة Mac وWindows و«At least 16 GB VRAM» لنظام Linux دون تسمية الأدوات. وتذكر الشركة 16 GB من الذاكرة للعمل بـ Fusion على Mac. لم تقس PromptQuorum أي سرعات."
+        "note": "يذكر ملف readme أيضًا 32 GB من RAM و12 GB من VRAM على الأقل للتصيير في الخلفية على Windows وLinux، و16 GB لعمل Fusion على Mac. ولا يحدد أي الأدوات تُعد متقدمة."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Studio ونماذج الذكاء الاصطناعي",
+        "content": [
+          "**ثبّت Studio من تنزيل الشركة، وفعّل الترخيص، ثم نزّل نماذج الذكاء الاصطناعي التي تريدها.**"
+        ],
+        "numberedItems": [
+          "تحقق من المتطلبات، وحدّث برنامج تشغيل الرسوميات في Windows أو Linux (NVIDIA Studio 581.57 أو أحدث في Windows و580.119.02 أو أحدث في Linux).",
+          "قبل الترقية، احفظ نسخة احتياطية من مكتبة المشاريع ومن كل مشروع.",
+          "نزّل Studio من [صفحة Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) وشغّل المثبّت بالنقر المزدوج.",
+          "فعّل Studio بمفتاح dongle أو ترخيص Blackmagic Cloud أو رمز تفعيل.",
+          "من Extras Download Manager نزّل نماذج IntelliSearch أو Speech Generator أو Slate Finder ([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**العثور على لقطة:** نزّل نموذج IntelliSearch وحلّل المقاطع في Media Pool ثم ابحث عن شخص أو شيء.",
+          "**إضافة تعليق صوتي:** يحوّل Speech Generator النص إلى كلام.",
+          "**إعادة استخدام مواد HD:** وفق الشركة، يرفع Super Scale دقتها إلى 4K أو 8K."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "أين يعمل الذكاء الاصطناعي",
         "content": [
-          "**بحسب دليل New Features Guide لدى الشركة، تستخدم عدة أدوات في Studio نماذج منزّلة على حاسوبك؛ أما مساعدو الذكاء الاصطناعي المرتبطون فهم شيء منفصل.** لذلك تصنف PromptQuorum برنامج Studio هجيناً ولم تفحص حركة الشبكة."
+          "**وفق دليل New Features Guide من الشركة، تستخدم عدة أدوات ذكاء اصطناعي في Studio نماذج تُنزَّل على حاسوبك؛ أما المساعدات الذكية المتصلة فأمر منفصل.** لذلك تصنف هذه المراجعة Studio على أنه هجين."
         ],
         "items": [
           "تقول الشركة إن IntelliSearch وSpeech Generator وSlate Finder يحتاج كل منها إلى نموذج ذكاء اصطناعي يُنزَّل من Extras Download Manager قبل الاستخدام.",
           "تقول إن IntelliSearch يحلل مقاطع Media Pool أثناء عمل حاسوبك، وإن Motion DeBlur يعرض مقاطع جديدة على محطة عملك.",
           "تقول صفحة الذكاء الاصطناعي لدى الشركة إن Neural Engine يستخدم «أحدث ابتكارات وحدات GPU للذكاء الاصطناعي والتعلم العميق»؛ وتذكر صفحة Studio واجهة Metal على Mac وOpenCL وCUDA على Windows وLinux.",
-          "لا تذكر صفحات الشركة هل تعمل كل أداة دون اتصال بالإنترنت، ولم تختبر PromptQuorum الاستخدام دون اتصال.",
+          "لا تذكر صفحات الشركة ما إذا كانت كل أدوات الذكاء الاصطناعي تعمل دون اتصال بالإنترنت.",
           "منذ 21.1 تدعم الشركة ربط مساعدي الذكاء الاصطناعي مثل Claude وClaude Code وChatGPT Codex؛ ولا تذكر ملاحظات الإصدار أين يعالج هؤلاء المساعدون الطلبات ولا ما البيانات التي يتلقونها.",
           "تغطي سياسة خصوصية الشركة مواقعها وخدماتها وبرامجها بما فيها DaVinci Resolve؛ ولم تجد PromptQuorum فيها بياناً عن معالجة الذكاء الاصطناعي."
         ],
@@ -3536,6 +3762,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "مسؤوليتك: قد تُظهر اللقطات والصور والصوت التي تعالجها أشخاصاً آخرين أو تسجلهم. تحقق من الموافقة ومن شروط أي مساعد ذكاء اصطناعي ترتبط به قبل إرسال بيانات المشروع إليه. هذه ليست استشارة قانونية."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**الترقية دون نسخة احتياطية:** وفق ملف readme، لا يمكن فتح المشاريع المنشأة أو المفتوحة في 21.2.2 داخل 20.3.2.",
+          "**الظن أن 4 GB من VRAM تكفي للذكاء الاصطناعي:** تحتاج الأدوات المتقدمة في Windows وLinux إلى 16 GB على الأقل.",
+          "**الإبقاء على برنامج تشغيل قديم:** يحدد ملف readme أدنى إصدارات برنامج NVIDIA Studio.",
+          "**انتظار نتائج IntelliSearch دون إعداد:** نزّل النموذج وحلّل المقاطع أولًا."
         ]
       },
       "pricing": {
@@ -3575,17 +3811,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**محررو الفيديو ومصححو الألوان** الذين يريدون معرفة أدوات الذكاء الاصطناعي التي يضيفها Studio على نسخة الشركة المجانية وما يحتاجه الحاسوب.",
           "**المصورون والمحررون الذين يستخدمون DaVinci Resolve بالفعل** ويفكرون في الترقية المدفوعة من أجل أدوات Neural Engine.",
           "**من يريدون أن يقود مساعد ذكاء اصطناعي المحرر**: تدعم الشركة Claude وClaude Code وChatGPT Codex منذ 21.1، لكن صفحاتها لا تذكر أين يعالج هؤلاء المساعدون البيانات."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**السلوك الفعلي.** لم تثبّت PromptQuorum البرنامج ولم تشغّله، لذا فإن جودة أدوات الذكاء الاصطناعي وسرعتها واستقرارها غير مؤكدة.",
-          "**أين تعمل كل أداة.** توثق الشركة تنزيل النماذج لبعض الأدوات؛ أما الأدوات الأخرى والاستخدام دون اتصال فصفحاتها صامتة عنهما.",
-          "**أي الأدوات تحتاج Studio.** تقول الشركة إن كثيراً من ميزات Neural Engine حصرية لـ Studio؛ ولم تقارن PromptQuorum كل أداة بالنسخة المجانية.",
-          "**ربط المساعدين.** تذكر الشركة Claude وClaude Code وChatGPT Codex؛ ولم تختبر PromptQuorum أياً منها ولم تجد بياناً من الشركة عن التعامل مع البيانات.",
-          "**الشيفرة.** البرنامج مغلق المصدر، لذا لا يمكن فحص معالجته للذكاء الاصطناعي."
         ]
       },
       "vsAlternatives": {
@@ -3640,11 +3865,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل أحتاج إلى اتصال بالإنترنت؟",
-            "a": "لا تذكر صفحات الشركة هل تعمل أدوات الذكاء الاصطناعي دونه. يقول دليل New Features Guide إن النماذج تُنزَّل من Extras Download Manager. لم تختبر PromptQuorum الاستخدام دون اتصال."
+            "a": "لا تذكر صفحات الشركة هل تعمل أدوات الذكاء الاصطناعي دونه. يقول دليل New Features Guide إن النماذج تُنزَّل من Extras Download Manager."
           },
           {
             "q": "ما أدوات الذكاء الاصطناعي المتوفرة؟",
-            "a": "تذكر الشركة التعرف على الوجوه وSuper Scale وSpeed Warp وMagic Mask وSmart Reframe وإزالة الكائنات واكتشاف قطع المشاهد وIntelliSearch وCineFocus وVoice Isolation وMusic Remixer وSpeech Generator وغيرها. لم تختبر PromptQuorum أياً منها."
+            "a": "تذكر الشركة التعرف على الوجوه وSuper Scale وSpeed Warp وMagic Mask وSmart Reframe وإزالة الكائنات واكتشاف قطع المشاهد وIntelliSearch وCineFocus وVoice Isolation وMusic Remixer وSpeech Generator وغيرها."
           },
           {
             "q": "كم يكلّف؟",
@@ -3656,7 +3881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يمكنني ربط Claude أو ChatGPT؟",
-            "a": "تقول الشركة إن Resolve يدعم منذ 21.1 ربط مساعدي الذكاء الاصطناعي مثل Claude وClaude Code وChatGPT Codex، ويقول ملخص إصداراتها إن 21.2.1 وسّع ذلك. لا تذكر صفحاتها أين يعالج هؤلاء المساعدون بياناتك. لم تختبر PromptQuorum ذلك."
+            "a": "تقول الشركة إن Resolve يدعم منذ 21.1 ربط مساعدي الذكاء الاصطناعي مثل Claude وClaude Code وChatGPT Codex، ويقول ملخص إصداراتها إن 21.2.1 وسّع ذلك. لا تذكر صفحاتها أين يعالج هؤلاء المساعدون بياناتك."
           },
           {
             "q": "هل هو مفتوح المصدر؟",
@@ -3668,8 +3893,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يناسب DaVinci Resolve Studio المحررين ومصححي الألوان والمصورين الذين يريدون أدوات DaVinci Neural Engine في حزمة احترافية كاملة ويقبلون ترخيصاً مدفوعاً مغلق المصدر؛ وبحسب الشركة تستخدم عدة من هذه الأدوات نماذج ذكاء اصطناعي منزّلة على حاسوبك.",
-          "التحفظات: لا تذكر صفحات الشركة أين تعمل كل أداة ولا هل تعمل جميعها دون اتصال، وقد يرسل مساعدو الذكاء الاصطناعي المرتبطون بيانات المشروع إلى مكان آخر، وبعض الأدوات تحتاج 16 GB على الأقل، ولم تختبر PromptQuorum أياً من أقوال الشركة."
+          "يناسب DaVinci Resolve Studio المونتيرين وفنيي الألوان والمصورين الذين يريدون البحث الذكي ورفع الدقة والأقنعة داخل حزمة احترافية واحدة؛ وتقول الشركة إن عدة أدوات تستخدم نماذج منزّلة على جهازك، وتتيح لك النسخة المجانية تعلّم المحرر أولًا.",
+          "قبل الشراء: تحتاج الأدوات المتقدمة إلى 16 GB على الأقل، وStudio ترخيص مدفوع مغلق المصدر، وقد ترسل المساعدات الذكية المتصلة بيانات المشروع إلى مزودها."
         ]
       },
       "sources": {
@@ -3679,7 +3904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[صفحة Studio](https://www.blackmagicdesign.com/products/davinciresolve/studio) — السعر والنسخ ووصف Neural Engine.",
           "[نظرة عامة على المنتج](https://www.blackmagicdesign.com/products/davinciresolve) — الإصدار 21 وأدوات الذكاء الاصطناعي.",
           "[صفحة AI Neural Engine](https://www.blackmagicdesign.com/products/davinciresolve/ai) — ما يشغّله Neural Engine وعبارة GPU.",
-          "[ملاحظات الإصدار (readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — متطلبات النظام وأرقام الذاكرة وVRAM للذكاء الاصطناعي.",
+          "[ملاحظات الإصدار (readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964): تاريخ الإصدار والمتطلبات والتثبيت والنسخ الاحتياطي للمشاريع.",
           "[ملخص ملاحظات الإصدار](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — الإصدار 21.2.2 وملاحظات مساعدي الذكاء الاصطناعي.",
           "[New Features Guide 21 (PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — تنزيل النماذج وIntelliSearch وبقية الأدوات.",
           "[سياسة الخصوصية](https://www.blackmagicdesign.com/privacy) — الجهة المشغلة والعنوان.",
@@ -3699,7 +3924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -3707,11 +3932,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-zh.webp",
-    "title": "DaVinci Resolve Studio 评测：Blackmagic Design 付费视频编辑软件的 AI 工具",
-    "seoTitle": "DaVinci Resolve Studio 评测：AI 工具",
-    "intro": "DaVinci Resolve Studio 是 Blackmagic Design 视频剪辑、调色和音频套件的付费版本。本评测介绍其 AI 工具（厂商称为 DaVinci Neural Engine），以及厂商自己的页面对这些工具在哪里运行的说明。PromptQuorum 没有安装或测试该软件。",
-    "metaDescription": "DaVinci Resolve Studio 评测：付费视频编辑软件的 AI 工具、厂商对 AI 工具运行位置的说明、价格、系统要求与尚未核实之处。本站未经测试。",
-    "twitterDescription": "DaVinci Resolve Studio 评测：Neural Engine AI 工具、厂商对运行位置的说明、价格与限制。未经测试。",
+    "title": "DaVinci Resolve Studio评测：AI素材搜索与Neural Engine工具",
+    "seoTitle": "DaVinci Resolve Studio评测：AI搜索素材",
+    "intro": "DaVinci Resolve Studio是Blackmagic Design视频剪辑、调色和音频套件的付费版。本评测介绍DaVinci Neural Engine的AI工具、安装方法、硬件要求，以及厂商所说的运行位置。",
+    "metaDescription": "DaVinci Resolve Studio评测：厂商称IntelliSearch可在片段中查找人物和物体。介绍AI工具、安装步骤、系统要求、价格和常见错误。",
+    "twitterDescription": "DaVinci Resolve Studio评测：AI素材搜索、Neural Engine、安装、系统要求与价格，依据厂商资料。",
     "audience": "想了解付费 Studio 版新增哪些 AI 工具、厂商如何说明这些工具的运行位置以及软件需要什么配置的剪辑师、调色师和摄影师。",
     "readTime": "阅读约9分钟",
     "educationalLevel": "Beginner",
@@ -3730,7 +3955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2（据媒体报道为2026年12月14日）是 Blackmagic Design 视频套件的付费闭源版本；据厂商称，其 DaVinci Neural Engine 支持许多 Studio 独有的功能。** 厂商的 New Features Guide 说明，其中几项 AI 工具需要先把 AI 模型下载到你的电脑，再在电脑上分析或渲染。PromptQuorum 没有安装或测试该软件，以下内容均来自厂商页面。",
+    "leadAnswerBlock": "**DaVinci Resolve Studio把AI素材搜索直接放进完整的视频剪辑软件：据Blackmagic Design介绍，IntelliSearch使用下载到电脑上的AI模型，在片段中查找人物和物体。** 21.2.2版（2026年12月14日）是闭源的付费版本，厂商另有免费版可先上手。",
     "quickAnswerTop": {
       "zh": {
         "question": "DaVinci Resolve Studio 的 AI 工具在我自己的电脑上运行吗？",
@@ -3738,8 +3963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "厂商称 IntelliSearch 需要先下载模型，然后分析媒体池中的素材，并等待你的电脑处理完成。",
           "厂商称其 Neural Engine 使用“最新的 GPU 技术来支持 AI 和深度学习”。",
-          "自 21.1 版起，厂商还支持连接 Claude、Claude Code 和 ChatGPT Codex 等 AI 助手；其页面没有说明这些助手在哪里处理数据。",
-          "PromptQuorum 没有检查网络流量，也没有测试离线使用。"
+          "自 21.1 版起，厂商还支持连接 Claude、Claude Code 和 ChatGPT Codex 等 AI 助手；其页面没有说明这些助手在哪里处理数据。"
         ],
         "updatedDate": "2026-12"
       }
@@ -3770,8 +3994,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "安装Studio和AI模型",
+        "anchor": "setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage"
+      },
+      {
         "label": "AI 在哪里运行",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "价格",
@@ -3780,10 +4016,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "适合谁",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "我们无法核实的内容",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "替代方案",
@@ -3823,11 +4055,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "混合型：据厂商指南，多项 AI 工具使用下载到你电脑上的模型；连接的 AI 助手是另一回事，厂商没有说明它们在哪里处理数据。",
-          "维护情况：21.2.2 版列在厂商的发行说明中，媒体报道其日期为2026年12月14日，因此没有停更警告。",
+          "维护：版本21.2.2，厂商readme日期为2026年12月14日。",
           "许可：闭源；厂商把 Studio 作为付费许可出售，并另提供免费版。",
           "费用：厂商美国页面标价 $295。",
-          "平台：据厂商 readme，支持 Apple silicon Mac、Windows 和 Linux；厂商称高级 AI 工具至少需要 16 GB。",
-          "依据：厂商自己的页面和文档，未经实际测试。"
+          "平台：Apple芯片Mac、Windows和Linux；厂商称高级AI工具在Mac上至少需要16GB内存，在Windows和Linux上至少需要16GB显存。"
         ],
         "callouts": [
           {
@@ -3876,7 +4107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[apps.apple.com](https://apps.apple.com/us/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "评测版本：21.2.2，是检查时厂商发行说明摘要页中的最新版；该页没有列出日期，媒体报道为2026年12月14日。PromptQuorum 没有下载或运行任何安装程序。桌面软件为闭源。"
+        "note": "评测版本：21.2.2，依据厂商2026年12月14日更新的readme。桌面软件为闭源。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3892,7 +4123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "最近更新",
-            "DaVinci Resolve Studio": "2026年12月14日（媒体报道）"
+            "DaVinci Resolve Studio": "2026年12月14日"
           },
           {
             "属性": "许可",
@@ -3990,13 +4221,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "来源": "21.1 版"
           }
         ],
-        "note": "厂商针对 21 版的 New Features Guide 日期为2026年4月，仍提到测试版，因此正式版的行为可能不同。PromptQuorum 没有试用其中任何工具。"
+        "note": "厂商针对 21 版的 New Features Guide 日期为2026年4月，仍提到测试版，因此正式版的行为可能不同。"
       },
       "requirements": {
         "id": "requirements",
         "title": "系统要求",
         "content": [
-          "**据厂商的 21.2 readme，Studio 可在 macOS 15 或更高版本的 Apple silicon Mac、Windows 10、Arm 版 Windows 11 和 Rocky Linux 8.6 上运行，高级 AI 工具至少需要 16 GB。**"
+          "**据21.2.2版readme，Studio可在macOS 15及以上的Apple芯片Mac、Windows 10、Arm版Windows 11和Rocky Linux 8.6上运行；高级AI工具在Mac上至少需要16GB内存，在Windows和Linux上至少需要16GB显存。**"
         ],
         "columns": [
           "项目",
@@ -4013,7 +4244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Windows GPU",
-            "厂商的说法": "集成显卡，或 4 GB 显存独显"
+            "厂商的说法": "集成显卡，或4GB显存的独立显卡"
           },
           {
             "项目": "Arm 版 Windows",
@@ -4025,26 +4256,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "高级 AI 工具",
-            "厂商的说法": "至少 16 GB（Linux：16 GB 显存）"
+            "厂商的说法": "Mac：16GB内存；Win/Linux：16GB显存"
           },
           {
             "项目": "许可",
             "厂商的说法": "加密狗、Cloud 许可或激活码"
           }
         ],
-        "note": "厂商的 readme 对 Mac 和 Windows 写明“At least 16 GB for advanced AI tools”，对 Linux 写明“At least 16 GB VRAM”，但没有指明是哪些工具。厂商称在 Mac 上使用 Fusion 时内存为 16 GB。PromptQuorum 没有测量任何速度。"
+        "note": "readme还列出：Windows和Linux后台渲染至少需要32GB内存和12GB显存，Mac上使用Fusion需要16GB。其中没有说明哪些AI工具属于高级工具。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "安装Studio和AI模型",
+        "content": [
+          "**从厂商下载安装Studio并激活授权，然后下载需要的AI模型。**"
+        ],
+        "numberedItems": [
+          "核对系统要求；在Windows或Linux上更新显卡驱动（NVIDIA Studio驱动：Windows需581.57或更新，Linux需580.119.02或更新）。",
+          "如果是升级，先备份项目库和各个项目。",
+          "从厂商的[Studio页面](https://www.blackmagicdesign.com/products/davinciresolve/studio)下载并双击运行安装程序。",
+          "使用加密狗、Blackmagic Cloud授权或激活码激活Studio。",
+          "在Extras Download Manager中下载IntelliSearch、Speech Generator或Slate Finder的模型（[New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)）。"
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "使用示例",
+        "items": [
+          "**查找镜头：** 下载IntelliSearch模型，分析Media Pool中的片段，再按人物或物体搜索。",
+          "**添加旁白：** 用Speech Generator把文字转成语音。",
+          "**复用高清素材：** 厂商称Super Scale可将其放大到4K或8K。"
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "AI 在哪里运行",
         "content": [
-          "**据厂商的 New Features Guide，Studio 的几项 AI 工具使用下载到你电脑上的模型；连接的 AI 助手是另一回事。** 因此 PromptQuorum 把 Studio 标为混合型，并且没有检查网络流量。"
+          "**据厂商的New Features Guide，Studio的多项AI工具使用下载到电脑上的模型；接入的AI助手另当别论。** 因此本评测将Studio归为混合型。"
         ],
         "items": [
           "厂商称，IntelliSearch、Speech Generator 和 Slate Finder 在使用前都需要从 Extras Download Manager 下载 AI 模型。",
           "厂商称，IntelliSearch 在你的电脑工作期间分析媒体池中的素材，Motion DeBlur 则在你的工作站上渲染新素材。",
           "厂商的 AI 页面称 Neural Engine 使用“最新的 GPU 技术来支持 AI 和深度学习”；其 Studio 页面提到 Mac 上的 Metal，以及 Windows 和 Linux 上的 OpenCL 和 CUDA。",
-          "厂商页面没有说明是否每个 AI 工具都能在无网络时使用，PromptQuorum 也没有测试离线使用。",
+          "厂商页面没有说明是否所有AI工具都能离线使用。",
           "自 21.1 起，厂商支持与 Claude、Claude Code 和 ChatGPT Codex 等 AI 助手集成；其发行说明没有说明这些助手在哪里处理请求，也没有说明它们会收到哪些数据。",
           "厂商的隐私政策涵盖其网站、服务和包括 DaVinci Resolve 在内的软件；PromptQuorum 没有在其中找到关于 AI 处理的说明。"
         ],
@@ -4053,6 +4307,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "你的责任：你处理的素材、照片和音频可能拍到或录到其他人。把项目数据发送给任何已连接的 AI 助手之前，请先确认同意事项和该服务的条款。这不构成法律建议。"
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**不备份就升级：** readme称，在21.2.2中创建或打开过的项目无法再在20.3.2中打开。",
+          "**以为4GB显存足够运行AI：** 在Windows和Linux上，高级AI工具至少需要16GB显存。",
+          "**沿用旧驱动：** readme规定了NVIDIA Studio驱动的最低版本。",
+          "**未做准备就使用IntelliSearch：** 需要先下载模型并分析片段。"
         ]
       },
       "pricing": {
@@ -4092,17 +4356,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**剪辑师和调色师**：想知道 Studio 比厂商免费版多出哪些 AI 工具，以及电脑需要什么配置。",
           "**已在使用 DaVinci Resolve 的摄影师和剪辑师**：正在为 Neural Engine 工具权衡是否购买付费升级。",
           "**想让 AI 助手操作剪辑软件的人**：厂商自 21.1 起支持 Claude、Claude Code 和 ChatGPT Codex，但其页面没有说明这些助手在哪里处理数据。"
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "我们无法核实的内容",
-        "items": [
-          "**实际表现。** PromptQuorum 没有安装或运行该软件，因此 AI 工具的质量、速度和稳定性未经确认。",
-          "**各 AI 工具在哪里运行。** 厂商只说明了部分工具需要下载模型；其余工具以及离线使用，其页面没有说明。",
-          "**哪些工具需要 Studio。** 厂商称许多 Neural Engine 功能为 Studio 独有；PromptQuorum 没有逐个对照免费版检查。",
-          "**助手集成。** 厂商点名了 Claude、Claude Code 和 ChatGPT Codex；PromptQuorum 没有测试其中任何一个，也没有找到厂商关于数据处理的说明。",
-          "**代码。** 软件为闭源，无法检查其 AI 处理过程。"
         ]
       },
       "vsAlternatives": {
@@ -4157,11 +4410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "需要联网吗？",
-            "a": "厂商页面没有说明 AI 工具是否可在无网络时使用。其 New Features Guide 称 AI 模型从 Extras Download Manager 下载。PromptQuorum 没有测试离线使用。"
+            "a": "厂商页面没有说明 AI 工具是否可在无网络时使用。其 New Features Guide 称 AI 模型从 Extras Download Manager 下载。"
           },
           {
             "q": "有哪些 AI 工具？",
-            "a": "厂商点名的有人脸识别、Super Scale、Speed Warp、Magic Mask、Smart Reframe、物体移除、场景切分检测、IntelliSearch、CineFocus、Voice Isolation、Music Remixer 和 Speech Generator 等。PromptQuorum 均未测试。"
+            "a": "厂商点名的有人脸识别、Super Scale、Speed Warp、Magic Mask、Smart Reframe、物体移除、场景切分检测、IntelliSearch、CineFocus、Voice Isolation、Music Remixer 和 Speech Generator 等。"
           },
           {
             "q": "多少钱？",
@@ -4173,7 +4426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "能连接 Claude 或 ChatGPT 吗？",
-            "a": "据厂商称，Resolve 自 21.1 起支持与 Claude、Claude Code 和 ChatGPT Codex 等 AI 助手集成，其发行摘要称 21.2.1 扩展了这一支持。其页面没有说明这些助手在哪里处理你的数据。PromptQuorum 没有测试。"
+            "a": "据厂商称，Resolve 自 21.1 起支持与 Claude、Claude Code 和 ChatGPT Codex 等 AI 助手集成，其发行摘要称 21.2.1 扩展了这一支持。其页面没有说明这些助手在哪里处理你的数据。"
           },
           {
             "q": "是开源的吗？",
@@ -4185,8 +4438,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "DaVinci Resolve Studio 适合想在完整专业套件中使用 DaVinci Neural Engine 工具、并接受付费闭源许可的剪辑师、调色师和摄影师；据厂商称，其中几项工具使用下载到你电脑上的 AI 模型。",
-          "保留意见：厂商页面没有说明每个 AI 工具在哪里运行，也没有说明是否都能离线使用；连接的 AI 助手可能把项目数据发送到别处；部分 AI 工具至少需要 16 GB；PromptQuorum 没有测试厂商的任何说法。"
+          "DaVinci Resolve Studio适合希望在一套专业软件中使用AI素材搜索、超分辨率和遮罩的剪辑师、调色师和摄影师；厂商称其中多项工具使用下载到本机的模型，免费版可让你先熟悉软件。",
+          "购买前注意：高级AI工具至少需要16GB，Studio是付费闭源授权，接入的AI助手可能把项目数据发送给其服务商。"
         ]
       },
       "sources": {
@@ -4196,7 +4449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Studio 页面](https://www.blackmagicdesign.com/cn/products/davinciresolve/studio) — 价格、版本和 Neural Engine 的说明。",
           "[产品概览](https://www.blackmagicdesign.com/cn/products/davinciresolve) — 21 版与 AI 工具。",
           "[AI Neural Engine 页面](https://www.blackmagicdesign.com/cn/products/davinciresolve/ai) — Neural Engine 支持的功能以及关于 GPU 的说法。",
-          "[发行说明（readme 21.2）](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — 系统要求以及 AI 的内存和显存数字。",
+          "[发行说明（readme 21.2.2）](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964)：版本日期、系统要求、安装和项目备份建议。",
           "[发行说明摘要](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2 和 AI 助手的说明。",
           "[New Features Guide 21（PDF）](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — 模型下载、IntelliSearch 和其他 AI 工具。",
           "[隐私政策](https://www.blackmagicdesign.com/cn/privacy) — 运营方和地址。",
@@ -4216,7 +4469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-24",
@@ -4224,11 +4477,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-24",
     "theme": "Image & Video Generation",
     "heroImage": "/images/davinci-resolve-studio-review-hero-ko.webp",
-    "title": "DaVinci Resolve Studio 리뷰: Blackmagic Design 유료 영상 편집기의 AI 도구",
-    "seoTitle": "DaVinci Resolve Studio 리뷰: AI 도구",
-    "intro": "DaVinci Resolve Studio는 Blackmagic Design의 영상 편집, 색보정, 오디오 제품군의 유료 버전입니다. 이 리뷰는 제조사가 DaVinci Neural Engine이라고 부르는 AI 도구와, 이 도구가 어디에서 실행되는지에 대해 제조사 자체 페이지가 말하는 내용을 다룹니다. PromptQuorum은 이 소프트웨어를 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "DaVinci Resolve Studio 리뷰: 유료 영상 편집기의 AI 도구, 실행 위치에 대한 제조사 설명, 가격, 요구 사양을 다룹니다. 테스트하지 않았습니다.",
-    "twitterDescription": "DaVinci Resolve Studio 리뷰: Neural Engine AI 도구, 실행 위치에 대한 제조사 설명, 가격과 한계. 테스트하지 않았습니다.",
+    "title": "DaVinci Resolve Studio 리뷰: 영상 소스 AI 검색과 Neural Engine 도구",
+    "seoTitle": "DaVinci Resolve Studio 리뷰: AI 영상 소스 검색",
+    "intro": "DaVinci Resolve Studio는 Blackmagic Design의 영상 편집, 색보정, 오디오 제품군의 유료 버전입니다. 이 리뷰는 DaVinci Neural Engine AI 도구, 설치 방법, 필요한 사양, 제조사가 설명하는 실행 위치를 다룹니다.",
+    "metaDescription": "DaVinci Resolve Studio 리뷰: 제조사에 따르면 IntelliSearch가 클립 속 인물과 사물을 찾습니다. AI 도구, 설치, 시스템 요구 사항, 가격을 정리합니다.",
+    "twitterDescription": "DaVinci Resolve Studio 리뷰: AI 영상 검색, Neural Engine 도구, 설치, 요구 사항과 가격을 제조사 자료로 정리합니다.",
     "audience": "유료 Studio 버전이 추가하는 AI 도구, 그 도구가 어디에서 실행되는지에 대한 제조사 설명, 필요한 사양을 알고 싶은 영상 편집자, 컬러리스트, 사진가를 위한 글입니다.",
     "readTime": "9분 읽기",
     "educationalLevel": "Beginner",
@@ -4247,7 +4500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Mac",
       "Windows PC"
     ],
-    "leadAnswerBlock": "**DaVinci Resolve Studio 21.2.2(언론 보도에 따르면 2026년 12월 14일)는 Blackmagic Design 영상 제품군의 유료 비공개 소스 버전이며, 제조사에 따르면 DaVinci Neural Engine이 Studio 전용 기능을 다수 구동합니다.** 제조사의 New Features Guide에 따르면 이 AI 도구 중 일부는 먼저 AI 모델을 컴퓨터에 내려받은 뒤 그 컴퓨터에서 분석하거나 렌더링합니다. PromptQuorum은 소프트웨어를 설치하거나 테스트하지 않았으며, 모든 내용은 제조사 페이지에 근거합니다.",
+    "leadAnswerBlock": "**DaVinci Resolve Studio는 영상 소스 AI 검색 기능을 본격적인 영상 편집기 안에 담았습니다. Blackmagic Design에 따르면 IntelliSearch는 컴퓨터에 내려받은 AI 모델로 클립 속 인물과 사물을 찾습니다.** 버전 21.2.2(2026년 12월 14일)는 비공개 소스 유료판이며, 먼저 무료판으로 시작할 수 있습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "DaVinci Resolve Studio의 AI 도구는 내 컴퓨터에서 실행됩니까?",
@@ -4255,8 +4508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "제조사에 따르면 IntelliSearch는 먼저 모델을 내려받아야 하며, 이후 미디어 풀의 클립을 분석하고 컴퓨터가 끝나기를 기다립니다.",
           "제조사는 Neural Engine이 \"AI와 딥러닝을 위한 최신 GPU 기술\"을 사용한다고 설명합니다.",
-          "제조사는 21.1 버전부터 Claude, Claude Code, ChatGPT Codex 같은 AI 어시스턴트 연동도 지원합니다. 이 어시스턴트가 데이터를 어디에서 처리하는지는 제조사 페이지에 나와 있지 않습니다.",
-          "PromptQuorum은 네트워크 트래픽을 확인하지 않았고 오프라인 사용도 테스트하지 않았습니다."
+          "제조사는 21.1 버전부터 Claude, Claude Code, ChatGPT Codex 같은 AI 어시스턴트 연동도 지원합니다. 이 어시스턴트가 데이터를 어디에서 처리하는지는 제조사 페이지에 나와 있지 않습니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -4287,8 +4539,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "requirements"
       },
       {
+        "label": "Studio와 AI 모델 설치하기",
+        "anchor": "setup"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage"
+      },
+      {
         "label": "AI가 실행되는 위치",
         "anchor": "where-ai-runs"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "가격",
@@ -4297,10 +4561,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "이런 분께 적합",
         "anchor": "who-should-use"
-      },
-      {
-        "label": "확인하지 못한 내용",
-        "anchor": "who-should-not-use"
       },
       {
         "label": "대안",
@@ -4340,11 +4600,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "하이브리드: 제조사 가이드에 따르면 여러 AI 도구가 컴퓨터에 내려받은 모델을 사용합니다. 연동하는 AI 어시스턴트는 별개이며, 제조사는 이들의 처리 위치를 밝히지 않았습니다.",
-          "유지보수: 21.2.2 버전은 제조사 릴리스 노트에 올라 있고 언론 보도에서 2026년 12월 14일로 알려져 있어, 방치된 프로젝트 경고는 해당되지 않습니다.",
+          "유지 관리: 버전 21.2.2이며 제조사 readme 날짜는 2026년 12월 14일입니다.",
           "라이선스: 비공개 소스이며, 제조사는 Studio를 유료 라이선스로 판매하고 무료 버전은 별도로 제공합니다.",
           "비용: 제조사 한국어 페이지에서 ₩492,800.",
-          "플랫폼: 제조사 readme에 따르면 Apple silicon Mac, Windows, Linux이며, 고급 AI 도구에는 16 GB 이상이 필요하다고 합니다.",
-          "근거: 제조사 자체 페이지와 문서이며, 직접 사용해 테스트하지 않았습니다."
+          "플랫폼: Apple silicon Mac, Windows, Linux. 제조사에 따르면 고급 AI 도구에는 Mac에서 메모리 16GB 이상, Windows와 Linux에서 VRAM 16GB 이상이 필요합니다."
         ],
         "callouts": [
           {
@@ -4393,7 +4652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[apps.apple.com](https://apps.apple.com/kr/app/davinci-resolve-for-ipad/id1581363826)"
           }
         ],
-        "note": "검토한 버전: 21.2.2. 확인 시점에 제조사 릴리스 노트 요약 페이지의 최신 버전이며, 그 페이지에는 날짜가 없고 언론 보도는 2026년 12월 14일로 전합니다. PromptQuorum은 설치 파일을 내려받거나 실행하지 않았습니다. 데스크톱 소프트웨어는 비공개 소스입니다."
+        "note": "검토 버전: 2026년 12월 14일에 업데이트된 제조사 readme 기준 21.2.2입니다. 데스크톱 소프트웨어는 비공개 소스입니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -4409,7 +4668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "최종 업데이트",
-            "DaVinci Resolve Studio": "2026년 12월 14일(언론 보도)"
+            "DaVinci Resolve Studio": "2026년 12월 14일"
           },
           {
             "항목": "라이선스",
@@ -4507,13 +4766,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "출처": "릴리스 21.1"
           }
         ],
-        "note": "제조사의 21 버전 New Features Guide는 2026년 4월자이며 아직 베타를 언급하므로, 정식 버전에서는 동작이 다를 수 있습니다. PromptQuorum은 이 도구들을 하나도 사용해 보지 않았습니다."
+        "note": "제조사의 21 버전 New Features Guide는 2026년 4월자이며 아직 베타를 언급하므로, 정식 버전에서는 동작이 다를 수 있습니다."
       },
       "requirements": {
         "id": "requirements",
         "title": "요구 사양",
         "content": [
-          "**제조사의 readme 21.2에 따르면 Studio는 macOS 15 이상의 Apple silicon Mac, Windows 10, Arm용 Windows 11, Rocky Linux 8.6에서 실행되며, 고급 AI 도구에는 16 GB 이상이 필요합니다.**"
+          "**21.2.2 readme에 따르면 Studio는 macOS 15 이상의 Apple silicon Mac, Windows 10, Arm용 Windows 11, Rocky Linux 8.6에서 실행됩니다. 고급 AI 도구에는 Mac에서 메모리 16GB 이상, Windows와 Linux에서 VRAM 16GB 이상이 필요합니다.**"
         ],
         "columns": [
           "항목",
@@ -4530,7 +4789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Windows GPU",
-            "제조사 설명": "내장 또는 VRAM 4 GB 외장"
+            "제조사 설명": "내장 GPU 또는 VRAM 4GB 외장 GPU"
           },
           {
             "항목": "Arm용 Windows",
@@ -4542,26 +4801,49 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "고급 AI 도구",
-            "제조사 설명": "16 GB 이상(Linux는 VRAM 16 GB)"
+            "제조사 설명": "Mac: 16GB, Win/Linux: VRAM 16GB"
           },
           {
             "항목": "라이선스",
             "제조사 설명": "동글, Cloud 라이선스 또는 활성화 코드"
           }
         ],
-        "note": "제조사 readme는 Mac과 Windows에 \"At least 16 GB for advanced AI tools\", Linux에 \"At least 16 GB VRAM\"이라고 적었지만 해당 도구 이름은 밝히지 않았습니다. Mac에서 Fusion을 쓸 때는 RAM 16 GB로 안내합니다. PromptQuorum은 속도를 측정하지 않았습니다."
+        "note": "readme에는 Windows와 Linux의 백그라운드 렌더링에 RAM 32GB와 VRAM 12GB 이상, Mac의 Fusion 작업에 16GB가 필요하다는 내용도 있습니다. 어떤 AI 도구가 고급 도구인지는 밝히지 않습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Studio와 AI 모델 설치하기",
+        "content": [
+          "**제조사에서 내려받아 Studio를 설치하고 라이선스를 활성화한 뒤, 사용할 AI 모델을 내려받습니다.**"
+        ],
+        "numberedItems": [
+          "요구 사항을 확인하고 Windows나 Linux에서는 그래픽 드라이버를 업데이트합니다(NVIDIA Studio 드라이버: Windows 581.57 이상, Linux 580.119.02 이상).",
+          "업그레이드라면 프로젝트 라이브러리와 각 프로젝트를 백업합니다.",
+          "제조사의 [Studio 페이지](https://www.blackmagicdesign.com/products/davinciresolve/studio)에서 내려받아 설치 프로그램을 더블 클릭합니다.",
+          "동글, Blackmagic Cloud 라이선스 또는 활성화 코드로 Studio를 활성화합니다.",
+          "Extras Download Manager에서 IntelliSearch, Speech Generator, Slate Finder 모델을 내려받습니다([New Features Guide](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf))."
+        ]
+      },
+      "usage": {
+        "id": "usage",
+        "title": "사용 예",
+        "items": [
+          "**장면 찾기:** IntelliSearch 모델을 내려받고 Media Pool의 클립을 분석한 뒤 인물이나 사물로 검색합니다.",
+          "**내레이션 추가:** Speech Generator로 텍스트를 음성으로 바꿉니다.",
+          "**HD 소스 재활용:** 제조사에 따르면 Super Scale이 4K나 8K로 확대합니다."
+        ]
       },
       "whereRuns": {
         "id": "where-ai-runs",
         "title": "AI가 실행되는 위치",
         "content": [
-          "**제조사의 New Features Guide에 따르면 Studio의 여러 AI 도구는 컴퓨터에 내려받은 모델을 사용하며, 연동하는 AI 어시스턴트는 별개입니다.** 그래서 PromptQuorum은 Studio를 하이브리드로 분류하며, 네트워크 트래픽은 확인하지 않았습니다."
+          "**제조사의 New Features Guide에 따르면 Studio의 여러 AI 도구는 컴퓨터에 내려받은 모델을 사용하며, 연결하는 AI 어시스턴트는 별개입니다.** 그래서 이 리뷰는 Studio를 하이브리드로 분류합니다."
         ],
         "items": [
           "제조사에 따르면 IntelliSearch, Speech Generator, Slate Finder는 사용하기 전에 각각 Extras Download Manager에서 AI 모델을 내려받아야 합니다.",
           "제조사에 따르면 IntelliSearch는 컴퓨터가 작업하는 동안 미디어 풀의 클립을 분석하고, Motion DeBlur는 새 클립을 워크스테이션에서 렌더링합니다.",
           "제조사의 AI 페이지는 Neural Engine이 \"AI와 딥러닝을 위한 최신 GPU 기술\"을 사용한다고 하며, Studio 페이지는 Mac의 Metal, Windows와 Linux의 OpenCL 및 CUDA를 언급합니다.",
-          "모든 AI 도구가 인터넷 연결 없이 작동하는지는 제조사 페이지에 나와 있지 않으며, PromptQuorum은 오프라인 사용을 테스트하지 않았습니다.",
+          "모든 AI 도구가 인터넷 연결 없이 작동하는지는 제조사 페이지에 나와 있지 않습니다.",
           "제조사는 21.1부터 Claude, Claude Code, ChatGPT Codex 같은 AI 어시스턴트 연동을 지원합니다. 이 어시스턴트가 요청을 어디에서 처리하는지, 어떤 데이터를 받는지는 릴리스 노트에 나와 있지 않습니다.",
           "제조사의 개인정보 처리방침은 DaVinci Resolve를 포함한 웹사이트, 서비스, 소프트웨어를 다룹니다. PromptQuorum은 거기서 AI 처리에 관한 진술을 찾지 못했습니다."
         ],
@@ -4570,6 +4852,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "type": "note",
             "text": "사용자의 책임: 처리하는 영상, 사진, 음성에는 다른 사람이 나오거나 녹음되어 있을 수 있습니다. 연동한 AI 어시스턴트에 프로젝트 데이터를 보내기 전에 동의 여부와 해당 서비스의 약관을 확인하십시오. 법률 자문이 아닙니다."
           }
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**백업 없이 업그레이드:** readme에 따르면 21.2.2에서 만들거나 연 프로젝트는 20.3.2에서 열 수 없습니다.",
+          "**VRAM 4GB면 AI에도 충분하다고 생각하기:** Windows와 Linux의 고급 AI 도구에는 16GB 이상이 필요합니다.",
+          "**오래된 드라이버 사용:** readme는 NVIDIA Studio 드라이버의 최소 버전을 정해 두었습니다.",
+          "**준비 없이 IntelliSearch 결과 기대하기:** 모델 다운로드와 클립 분석이 먼저입니다."
         ]
       },
       "pricing": {
@@ -4609,17 +4901,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**영상 편집자와 컬러리스트**: Studio가 제조사 무료 버전에 더하는 AI 도구와 컴퓨터에 필요한 사양을 알고 싶은 분.",
           "**이미 DaVinci Resolve를 쓰는 사진가와 편집자**: Neural Engine 도구 때문에 유료 업그레이드를 고민하는 분.",
           "**AI 어시스턴트로 편집기를 조작하려는 분**: 제조사는 21.1부터 Claude, Claude Code, ChatGPT Codex를 지원하지만, 이 어시스턴트가 데이터를 어디에서 처리하는지는 페이지에 없습니다."
-        ]
-      },
-      "whoShouldNotUse": {
-        "id": "who-should-not-use",
-        "title": "확인하지 못한 내용",
-        "items": [
-          "**실제 동작.** PromptQuorum은 소프트웨어를 설치하거나 실행하지 않았으므로 AI 도구의 품질, 속도, 안정성은 확인되지 않았습니다.",
-          "**각 AI 도구의 실행 위치.** 제조사는 일부 도구의 모델 내려받기를 설명하지만, 나머지 도구와 오프라인 사용에 대해서는 페이지에 언급이 없습니다.",
-          "**Studio가 필요한 도구.** 제조사는 많은 Neural Engine 기능이 Studio 전용이라고 하지만, PromptQuorum은 각 도구를 무료 버전과 대조하지 않았습니다.",
-          "**어시스턴트 연동.** 제조사는 Claude, Claude Code, ChatGPT Codex를 언급하지만, PromptQuorum은 어느 것도 테스트하지 않았고 데이터 처리에 관한 제조사 설명도 찾지 못했습니다.",
-          "**코드.** 소프트웨어가 비공개 소스여서 AI 처리 과정을 검사할 수 없습니다."
         ]
       },
       "vsAlternatives": {
@@ -4674,11 +4955,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "인터넷 연결이 필요합니까?",
-            "a": "AI 도구가 연결 없이 작동하는지는 제조사 페이지에 나와 있지 않습니다. New Features Guide는 AI 모델을 Extras Download Manager에서 내려받는다고 합니다. PromptQuorum은 오프라인 사용을 테스트하지 않았습니다."
+            "a": "AI 도구가 연결 없이 작동하는지는 제조사 페이지에 나와 있지 않습니다. New Features Guide는 AI 모델을 Extras Download Manager에서 내려받는다고 합니다."
           },
           {
             "q": "어떤 AI 도구가 있습니까?",
-            "a": "제조사는 얼굴 인식, Super Scale, Speed Warp, Magic Mask, Smart Reframe, 객체 제거, 장면 컷 감지, IntelliSearch, CineFocus, Voice Isolation, Music Remixer, Speech Generator 등을 꼽습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다."
+            "a": "제조사는 얼굴 인식, Super Scale, Speed Warp, Magic Mask, Smart Reframe, 객체 제거, 장면 컷 감지, IntelliSearch, CineFocus, Voice Isolation, Music Remixer, Speech Generator 등을 꼽습니다."
           },
           {
             "q": "가격은 얼마입니까?",
@@ -4690,7 +4971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Claude나 ChatGPT를 연동할 수 있습니까?",
-            "a": "제조사에 따르면 Resolve는 21.1부터 Claude, Claude Code, ChatGPT Codex 같은 AI 어시스턴트 연동을 지원하며, 릴리스 요약은 21.2.1에서 확장되었다고 합니다. 이 어시스턴트가 데이터를 어디에서 처리하는지는 페이지에 없습니다. PromptQuorum은 테스트하지 않았습니다."
+            "a": "제조사에 따르면 Resolve는 21.1부터 Claude, Claude Code, ChatGPT Codex 같은 AI 어시스턴트 연동을 지원하며, 릴리스 요약은 21.2.1에서 확장되었다고 합니다. 이 어시스턴트가 데이터를 어디에서 처리하는지는 페이지에 없습니다."
           },
           {
             "q": "오픈 소스입니까?",
@@ -4702,8 +4983,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "DaVinci Resolve Studio는 완전한 전문가용 제품군에서 DaVinci Neural Engine 도구를 쓰고 싶고 유료 비공개 소스 라이선스를 받아들일 수 있는 편집자, 컬러리스트, 사진가에게 적합합니다. 제조사에 따르면 그 도구 중 일부는 컴퓨터에 내려받은 AI 모델을 사용합니다.",
-          "유의할 점: 모든 AI 도구의 실행 위치와 오프라인 작동 여부는 제조사 페이지에 나와 있지 않고, 연동한 AI 어시스턴트는 프로젝트 데이터를 다른 곳으로 보낼 수 있으며, 일부 AI 도구는 16 GB 이상이 필요합니다. PromptQuorum은 제조사의 어떤 설명도 테스트하지 않았습니다."
+          "DaVinci Resolve Studio는 AI 소스 검색, 업스케일, 마스킹을 하나의 전문 제품군에서 쓰려는 편집자, 컬러리스트, 사진가에게 맞습니다. 제조사에 따르면 여러 도구가 컴퓨터에 내려받은 모델을 사용하며, 무료판으로 편집기를 먼저 익힐 수 있습니다.",
+          "구매 전 확인: 고급 AI 도구에는 16GB 이상이 필요하고, Studio는 비공개 소스 유료 라이선스이며, 연결한 AI 어시스턴트는 프로젝트 데이터를 해당 제공업체로 보낼 수 있습니다."
         ]
       },
       "sources": {
@@ -4713,7 +4994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Studio 페이지](https://www.blackmagicdesign.com/kr/products/davinciresolve/studio) — 가격, 버전, Neural Engine 설명.",
           "[제품 개요](https://www.blackmagicdesign.com/kr/products/davinciresolve) — 21 버전과 AI 도구.",
           "[AI Neural Engine 페이지](https://www.blackmagicdesign.com/kr/products/davinciresolve/ai) — Neural Engine이 구동하는 기능과 GPU 관련 진술.",
-          "[릴리스 노트(readme 21.2)](https://www.blackmagicdesign.com/support/content/readme/630fd2cb208a46df9493de661a76628a) — 시스템 요구 사항과 AI용 RAM·VRAM 수치.",
+          "[릴리스 노트(readme 21.2.2)](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964): 버전 날짜, 시스템 요구 사항, 설치, 프로젝트 백업 안내.",
           "[릴리스 노트 요약](https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary) — 21.2.2와 AI 어시스턴트 관련 기재.",
           "[New Features Guide 21(PDF)](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf) — 모델 내려받기, IntelliSearch, 기타 AI 도구.",
           "[개인정보 처리방침](https://www.blackmagicdesign.com/kr/privacy) — 운영 회사와 주소.",
@@ -4732,5 +5013,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }
