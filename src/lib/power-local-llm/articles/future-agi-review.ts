@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Per its README, Future AGI plays simulated users, in text or voice and each with a persona, against your AI agent and grades every call goal by goal.** The open-source core also traces runs and adds more than 130 built-in evals and a gateway, and you can host it with Docker. Self-hosted installs send telemetry by default, so decide about it before creating the first account.",
+    leadAnswerBlock: "**Per its README, Future AGI plays simulated users, in text or voice and each with a persona, against your AI agent and grades every call goal by goal.** The open-source core also traces runs and adds more than 130 built-in evals and a gateway, and you can host it with Docker. Self-hosted installs send telemetry by default, including the email addresses of administrator accounts, so decide about it before creating the first account.",
     quickAnswerTop: {
       en: {
         question: "Can Future AGI test my agent before real users do?",
@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Before You Install Future AGI",
         content: "**Several settings deserve a decision before real data goes in.**",
         items: [
-          "Telemetry: the README and the [installation guide](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) describe it as on by default. They differ on the opt-out: the README says an opted-out install still sends one registration without email addresses, the guide says containers that read the setting send nothing.",
+          "Telemetry: the README and the [installation guide](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) describe it as on by default. They differ on the opt-out: the README says an opted-out install still sends one registration without email addresses, the guide says containers that read the setting send nothing. To opt out, install with `./bin/install --no-telemetry`, or set `FUTURE_AGI_TELEMETRY_DISABLED=true` in `.env` on a running install.",
           "Secrets: per the guide, without `bin/install` the compose files fall back to passwords published in the repository, ClickHouse has none, and ports 8000 and 8090 listen on all interfaces.",
           "Local models: private provider URLs are refused until you set `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true`, and the guide warns that this opens those networks to anyone who can add a provider.",
           "Deployment mode: the guide lists no supported way to move Standalone data to the Distributed or Kubernetes setup later."
@@ -394,7 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: "2026-12-25",
     next_refresh_due: "2027-06-25",
     theme: "Local AI Agents & Tool Use",
-    title: "Future AGI im Überblick: Agenten mit simulierten Nutzern prüfen",
+    title: "Future AGI Rezension: Agenten mit simulierten Nutzern prüfen",
     seoTitle: "Future AGI Rezension: Agenten mit simulierten Nutzern",
     intro: "Future AGI ist eine Plattform, mit der Sie KI-Agenten nachverfolgen, bewerten und testen, entweder selbst per Docker betrieben oder als Cloud.",
     metaDescription: "Future AGI lässt simulierte Nutzer per Text oder Sprache auf Ihren KI-Agenten los und bewertet jeden Anruf. Apache-2.0-Kern, Docker und Einrichtung.",
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Laut README spielt Future AGI simulierte Nutzer mit eigenem Profil per Text oder Sprache gegen Ihren KI-Agenten durch und bewertet jeden Anruf Ziel für Ziel.** Der quelloffene Kern zeichnet außerdem Läufe auf, bringt mehr als 130 eingebaute Evals und ein Gateway mit und lässt sich per Docker selbst hosten. Selbst gehostete Installationen senden standardmäßig Telemetrie, entscheiden Sie darüber also vor dem ersten Konto.",
+    leadAnswerBlock: "**Laut README spielt Future AGI simulierte Nutzer mit eigenem Profil per Text oder Sprache gegen Ihren KI-Agenten durch und bewertet jeden Anruf Ziel für Ziel.** Der quelloffene Kern zeichnet außerdem Läufe auf, bringt mehr als 130 eingebaute Evals und ein Gateway mit und lässt sich per Docker selbst hosten. Selbst gehostete Installationen senden standardmäßig Telemetrie, auch die E-Mail-Adressen der Administratorkonten, entscheiden Sie darüber also vor dem ersten Konto.",
     quickAnswerTop: {
       de: {
         question: "Kann Future AGI meinen Agenten prüfen, bevor echte Nutzer ihn verwenden?",
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Bevor Sie Future AGI installieren",
         content: "**Einige Einstellungen sollten geklärt sein, bevor echte Daten hineinkommen.**",
         items: [
-          "Telemetrie: README und [Installationsanleitung](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) beschreiben sie als voreingestellt. Beim Abschalten widersprechen sie sich: Laut README sendet eine abgemeldete Installation noch eine Registrierung ohne E-Mail-Adressen, laut Anleitung senden Container, die die Einstellung lesen, nichts.",
+          "Telemetrie: README und [Installationsanleitung](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) beschreiben sie als voreingestellt. Beim Abschalten widersprechen sie sich: Laut README sendet eine abgemeldete Installation noch eine Registrierung ohne E-Mail-Adressen, laut Anleitung senden Container, die die Einstellung lesen, nichts. Zum Abschalten installieren Sie mit `./bin/install --no-telemetry` oder setzen bei einer laufenden Installation `FUTURE_AGI_TELEMETRY_DISABLED=true` in `.env`.",
           "Geheimnisse: Ohne `bin/install` greifen die Compose-Dateien laut Anleitung auf im Repository veröffentlichte Passwörter zurück, ClickHouse hat keines, und die Ports 8000 und 8090 lauschen auf allen Schnittstellen.",
           "Lokale Modelle: Private Anbieter-URLs werden abgelehnt, bis `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true` gesetzt ist; die Anleitung warnt, dass dann jeder, der Anbieter anlegen darf, diese Netze erreicht.",
           "Betriebsart: Die Anleitung nennt keinen unterstützten Weg, Standalone-Daten später in die verteilte oder die Kubernetes-Variante zu übernehmen."
@@ -734,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Selon son README, Future AGI confronte votre agent IA à des utilisateurs simulés, en texte ou en voix, chacun avec sa personnalité, et note chaque appel objectif par objectif.** Le cœur open source trace aussi les exécutions, propose plus de 130 évaluations intégrées et une passerelle, et s’auto-héberge avec Docker. Les installations auto-hébergées envoient par défaut de la télémétrie : décidez-en avant de créer le premier compte.",
+    leadAnswerBlock: "**Selon son README, Future AGI confronte votre agent IA à des utilisateurs simulés, en texte ou en voix, chacun avec sa personnalité, et note chaque appel objectif par objectif.** Le cœur open source trace aussi les exécutions, propose plus de 130 évaluations intégrées et une passerelle, et s’auto-héberge avec Docker. Les installations auto-hébergées envoient par défaut de la télémétrie, dont les adresses e-mail des comptes administrateurs : décidez-en avant de créer le premier compte.",
     quickAnswerTop: {
       fr: {
         question: "Future AGI peut-il éprouver mon agent avant de vrais utilisateurs ?",
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Avant d’installer Future AGI",
         content: "**Quelques réglages méritent une décision avant d’y mettre de vraies données.**",
         items: [
-          "Télémétrie : le README et le [guide d’installation](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) la disent active par défaut. Ils divergent sur la désactivation : selon le README, une installation désinscrite envoie encore un enregistrement sans adresse e-mail ; selon le guide, les conteneurs qui lisent le réglage n’envoient rien.",
+          "Télémétrie : le README et le [guide d’installation](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) la disent active par défaut. Ils divergent sur la désactivation : selon le README, une installation désinscrite envoie encore un enregistrement sans adresse e-mail ; selon le guide, les conteneurs qui lisent le réglage n’envoient rien. Pour la désactiver, installez avec `./bin/install --no-telemetry` ou définissez `FUTURE_AGI_TELEMETRY_DISABLED=true` dans `.env` sur une installation en service.",
           "Secrets : d’après le guide, sans `bin/install`, les fichiers compose reprennent des mots de passe publiés dans le dépôt, ClickHouse n’en a aucun, et les ports 8000 et 8090 écoutent sur toutes les interfaces.",
           "Modèles locaux : les URL privées de fournisseurs sont refusées tant que `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true` n’est pas défini ; le guide prévient que quiconque peut ajouter un fournisseur atteindra alors ces réseaux.",
           "Mode de déploiement : le guide n’indique aucune méthode prise en charge pour migrer les données Standalone vers la version distribuée ou Kubernetes."
@@ -1056,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Según su README, Future AGI enfrenta tu agente de IA a usuarios simulados, por texto o voz y cada uno con su personalidad, y califica cada llamada objetivo por objetivo.** El núcleo de código abierto también traza ejecuciones, incluye más de 130 evaluaciones integradas y una pasarela, y puede autoalojarse con Docker. Las instalaciones autoalojadas envían telemetría por defecto, así que decídelo antes de crear la primera cuenta.",
+    leadAnswerBlock: "**Según su README, Future AGI enfrenta tu agente de IA a usuarios simulados, por texto o voz y cada uno con su personalidad, y califica cada llamada objetivo por objetivo.** El núcleo de código abierto también traza ejecuciones, incluye más de 130 evaluaciones integradas y una pasarela, y puede autoalojarse con Docker. Las instalaciones autoalojadas envían telemetría por defecto, incluidos los correos de las cuentas de administrador, así que decídelo antes de crear la primera cuenta.",
     quickAnswerTop: {
       es: {
         question: "¿Puede Future AGI probar mi agente antes que los usuarios reales?",
@@ -1160,7 +1160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar Future AGI",
         content: "**Varios ajustes merecen una decisión antes de meter datos reales.**",
         items: [
-          "Telemetría: el README y la [guía de instalación](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) la describen como activada por defecto. Difieren sobre la baja: según el README, una instalación dada de baja aún envía un registro sin correos; según la guía, los contenedores que leen el ajuste no envían nada.",
+          "Telemetría: el README y la [guía de instalación](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) la describen como activada por defecto. Difieren sobre la baja: según el README, una instalación dada de baja aún envía un registro sin correos; según la guía, los contenedores que leen el ajuste no envían nada. Para desactivarla, instala con `./bin/install --no-telemetry` o define `FUTURE_AGI_TELEMETRY_DISABLED=true` en `.env` en una instalación en marcha.",
           "Secretos: según la guía, sin `bin/install` los archivos compose recurren a contraseñas publicadas en el repositorio, ClickHouse no tiene ninguna y los puertos 8000 y 8090 escuchan en todas las interfaces.",
           "Modelos locales: las URL privadas de proveedor se rechazan hasta definir `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true`; la guía advierte que entonces cualquiera que pueda añadir proveedores llega a esas redes.",
           "Modalidad: la guía no ofrece una vía admitida para pasar después los datos de Standalone a la versión distribuida o a Kubernetes."
@@ -1378,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Segundo o README, o Future AGI coloca usuários simulados, por texto ou voz e cada um com sua persona, contra seu agente de IA e avalia cada chamada objetivo por objetivo.** O núcleo de código aberto também rastreia execuções, traz mais de 130 avaliações embutidas e um gateway, e pode ser auto-hospedado com Docker. Instalações auto-hospedadas enviam telemetria por padrão, então decida antes de criar a primeira conta.",
+    leadAnswerBlock: "**Segundo o README, o Future AGI coloca usuários simulados, por texto ou voz e cada um com sua persona, contra seu agente de IA e avalia cada chamada objetivo por objetivo.** O núcleo de código aberto também rastreia execuções, traz mais de 130 avaliações embutidas e um gateway, e pode ser auto-hospedado com Docker. Instalações auto-hospedadas enviam telemetria por padrão, incluindo os e-mails das contas de administrador, então decida antes de criar a primeira conta.",
     quickAnswerTop: {
       pt: {
         question: "O Future AGI pode testar meu agente antes dos usuários reais?",
@@ -1482,7 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Antes de instalar o Future AGI",
         content: "**Alguns ajustes pedem uma decisão antes de entrar com dados reais.**",
         items: [
-          "Telemetria: o README e o [guia de instalação](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) dizem que vem ligada. Eles divergem sobre a desativação: pelo README, uma instalação desativada ainda envia um registro sem e-mails; pelo guia, os contêineres que leem a configuração não enviam nada.",
+          "Telemetria: o README e o [guia de instalação](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) dizem que vem ligada. Eles divergem sobre a desativação: pelo README, uma instalação desativada ainda envia um registro sem e-mails; pelo guia, os contêineres que leem a configuração não enviam nada. Para desativar, instale com `./bin/install --no-telemetry` ou defina `FUTURE_AGI_TELEMETRY_DISABLED=true` no `.env` de uma instalação em execução.",
           "Segredos: segundo o guia, sem o `bin/install` os arquivos compose recorrem a senhas publicadas no repositório, o ClickHouse não tem nenhuma e as portas 8000 e 8090 escutam em todas as interfaces.",
           "Modelos locais: URLs privadas de provedor são recusadas até você definir `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true`; o guia avisa que então quem puder adicionar provedores alcança essas redes.",
           "Modo de implantação: o guia não traz caminho suportado para levar depois os dados do Standalone para a versão distribuída ou Kubernetes."
@@ -1700,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**READMEによると、Future AGIはそれぞれ人物設定を持つ模擬ユーザーがテキストや音声でAIエージェントと対話し、すべての通話を目標ごとに採点します。** オープンソースのコアは実行の追跡、130を超える組み込み評価、ゲートウェイも備え、Dockerで自社ホストできます。自社ホストでは標準でテレメトリが送信されるため、最初のアカウントを作る前に判断してください。",
+    leadAnswerBlock: "**READMEによると、Future AGIはそれぞれ人物設定を持つ模擬ユーザーがテキストや音声でAIエージェントと対話し、すべての通話を目標ごとに採点します。** オープンソースのコアは実行の追跡、130を超える組み込み評価、ゲートウェイも備え、Dockerで自社ホストできます。自社ホストでは、管理者アカウントのメールアドレスを含むテレメトリが標準で送信されるため、最初のアカウントを作る前に判断してください。",
     quickAnswerTop: {
       ja: {
         question: "実際のユーザーより先にFuture AGIでエージェントを検証できますか？",
@@ -1804,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Future AGIを導入する前に",
         content: "**本番データを入れる前に、次の設定を確認してください。**",
         items: [
-          "テレメトリ：READMEと[導入ガイド](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md)はいずれも初期状態で有効と説明しています。無効化後の扱いは食い違い、READMEはメールを含まない登録が一度送られるとし、ガイドは設定を読むコンテナは何も送らないとしています。",
+          "テレメトリ：READMEと[導入ガイド](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md)はいずれも初期状態で有効と説明しています。無効化後の扱いは食い違い、READMEはメールを含まない登録が一度送られるとし、ガイドは設定を読むコンテナは何も送らないとしています。無効にするには`./bin/install --no-telemetry`でインストールするか、稼働中の環境では`.env`に`FUTURE_AGI_TELEMETRY_DISABLED=true`を設定します。",
           "秘密情報：ガイドによると、`bin/install` を使わない場合はリポジトリで公開されている既定パスワードが使われ、ClickHouseにはパスワードがなく、8000番と8090番ポートは全インターフェースで待ち受けます。",
           "ローカルモデル：プライベートURLの接続先は `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true` を設定するまで拒否されます。設定すると接続先を追加できる人がそのネットワークに到達できる、とガイドは注意しています。",
           "構成：Standaloneのデータを後から分散構成やKubernetesへ移す公式な方法は、ガイドに示されていません。"
@@ -2022,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**据其 README，Future AGI 让带有人设的模拟用户用文字或语音与你的 AI 代理对话，并按目标逐项为每次通话评分。** 开源核心还能追踪运行过程，内置 130 多个评估器和一个网关，可用 Docker 自托管。自托管默认发送遥测数据，请在创建首个账号前决定。",
+    leadAnswerBlock: "**据其 README，Future AGI 让带有人设的模拟用户用文字或语音与你的 AI 代理对话，并按目标逐项为每次通话评分。** 开源核心还能追踪运行过程，内置 130 多个评估器和一个网关，可用 Docker 自托管。自托管默认发送遥测数据（包括管理员账号的邮箱地址），请在创建首个账号前决定。",
     quickAnswerTop: {
       zh: {
         question: "Future AGI 能在真实用户之前检验我的代理吗？",
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "安装 Future AGI 之前",
         content: "**放入真实数据前,有几项设置需要先做决定。**",
         items: [
-          "遥测:README 和[安装指南](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md)都说明默认开启。两者对关闭后的描述不一致:README 称关闭后仍会发送一次不含邮箱的注册,指南称读取该设置的容器不发送任何内容。",
+          "遥测:README 和[安装指南](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md)都说明默认开启。两者对关闭后的描述不一致:README 称关闭后仍会发送一次不含邮箱的注册,指南称读取该设置的容器不发送任何内容。要关闭遥测，可用 `./bin/install --no-telemetry` 安装，或在运行中的实例的 `.env` 里设置 `FUTURE_AGI_TELEMETRY_DISABLED=true`。",
           "密钥:指南称,若不使用 `bin/install`,compose 文件会退回到仓库中公开的默认密码,ClickHouse 没有密码,8000 和 8090 端口监听所有网络接口。",
           "本地模型:私有网络的提供商地址默认被拒绝,需设置 `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true`;指南提醒,之后能添加提供商的人即可访问这些网络。",
           "部署模式:指南没有给出把 Standalone 数据迁移到分布式或 Kubernetes 版本的受支持方法。"
@@ -2344,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**بحسب README، يضع Future AGI مستخدمين محاكَين، نصًا أو صوتًا ولكل منهم شخصية، أمام وكيلك الذكي ويقيّم كل مكالمة هدفًا بهدف.** وتتبّع نواته المفتوحة المصدر عمليات التشغيل، وتضم أكثر من 130 تقييمًا مدمجًا وبوابة، ويمكن استضافتها ذاتيًا عبر Docker. ترسل التثبيتات الذاتية القياس عن بُعد افتراضيًا، فقرّر بشأنه قبل إنشاء أول حساب.",
+    leadAnswerBlock: "**بحسب README، يضع Future AGI مستخدمين محاكَين، نصًا أو صوتًا ولكل منهم شخصية، أمام وكيلك الذكي ويقيّم كل مكالمة هدفًا بهدف.** وتتبّع نواته المفتوحة المصدر عمليات التشغيل، وتضم أكثر من 130 تقييمًا مدمجًا وبوابة، ويمكن استضافتها ذاتيًا عبر Docker. ترسل التثبيتات الذاتية القياس عن بُعد افتراضيًا، ومنه عناوين البريد الإلكتروني لحسابات المسؤولين، فقرّر بشأنه قبل إنشاء أول حساب.",
     quickAnswerTop: {
       ar: {
         question: "هل يستطيع Future AGI فحص وكيلي قبل المستخدمين الحقيقيين؟",
@@ -2448,7 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "قبل تثبيت Future AGI",
         content: "**هناك إعدادات ينبغي حسمها قبل إدخال بيانات حقيقية.**",
         items: [
-          "القياس عن بُعد: يصفه README و[دليل التثبيت](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) بأنه مفعّل افتراضياً، لكنهما يختلفان بشأن إيقافه: يقول README إن تسجيلاً واحداً بلا عناوين بريد يُرسل رغم ذلك، ويقول الدليل إن الحاويات التي تقرأ الإعداد لا ترسل شيئاً.",
+          "القياس عن بُعد: يصفه README و[دليل التثبيت](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) بأنه مفعّل افتراضياً، لكنهما يختلفان بشأن إيقافه: يقول README إن تسجيلاً واحداً بلا عناوين بريد يُرسل رغم ذلك، ويقول الدليل إن الحاويات التي تقرأ الإعداد لا ترسل شيئاً. لإيقافه، ثبّت باستخدام `./bin/install --no-telemetry` أو اضبط `FUTURE_AGI_TELEMETRY_DISABLED=true` في `.env` على تثبيت قيد التشغيل.",
           "الأسرار: بحسب الدليل، من دون `bin/install` تعود ملفات compose إلى كلمات مرور منشورة في المستودع، ولا كلمة مرور لـ ClickHouse، ويستمع المنفذان 8000 و8090 على كل الواجهات.",
           "النماذج المحلية: تُرفض عناوين المزوّدين الخاصة حتى تضبط `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true`، ويحذّر الدليل من أن من يستطيع إضافة مزوّد يصل حينها إلى تلك الشبكات.",
           "وضع النشر: لا يذكر الدليل طريقة مدعومة لنقل بيانات Standalone لاحقاً إلى النسخة الموزعة أو Kubernetes."
@@ -2665,7 +2665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**README에 따르면 Future AGI는 페르소나를 가진 모의 사용자가 텍스트나 음성으로 AI 에이전트와 대화하게 하고 모든 통화를 목표별로 채점합니다.** 오픈 소스 코어는 실행 추적, 130개가 넘는 내장 평가, 게이트웨이도 제공하며 Docker로 셀프 호스팅할 수 있습니다. 셀프 호스팅은 기본적으로 텔레메트리를 보내므로 첫 계정을 만들기 전에 결정하세요.",
+    leadAnswerBlock: "**README에 따르면 Future AGI는 페르소나를 가진 모의 사용자가 텍스트나 음성으로 AI 에이전트와 대화하게 하고 모든 통화를 목표별로 채점합니다.** 오픈 소스 코어는 실행 추적, 130개가 넘는 내장 평가, 게이트웨이도 제공하며 Docker로 셀프 호스팅할 수 있습니다. 셀프 호스팅은 기본적으로 관리자 계정의 이메일 주소를 포함한 텔레메트리를 보내므로 첫 계정을 만들기 전에 결정하세요.",
     quickAnswerTop: {
       ko: {
         question: "실제 사용자보다 먼저 Future AGI로 에이전트를 검증할 수 있나요?",
@@ -2769,7 +2769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Future AGI 설치 전에 확인할 점",
         content: "**실제 데이터를 넣기 전에 다음 설정을 먼저 확인하세요.**",
         items: [
-          "원격 측정: README와 [설치 안내서](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) 모두 기본으로 켜져 있다고 설명합니다. 끈 뒤의 동작 설명은 서로 다릅니다. README는 이메일 없는 등록이 한 번 전송된다고 하고, 안내서는 설정을 읽는 컨테이너는 아무것도 보내지 않는다고 합니다.",
+          "원격 측정: README와 [설치 안내서](https://github.com/future-agi/future-agi/blob/main/INSTALLATION.md) 모두 기본으로 켜져 있다고 설명합니다. 끈 뒤의 동작 설명은 서로 다릅니다. README는 이메일 없는 등록이 한 번 전송된다고 하고, 안내서는 설정을 읽는 컨테이너는 아무것도 보내지 않는다고 합니다. 끄려면 `./bin/install --no-telemetry`로 설치하거나, 실행 중인 설치에서는 `.env`에 `FUTURE_AGI_TELEMETRY_DISABLED=true`를 설정하세요.",
           "비밀 값: 안내서에 따르면 `bin/install` 없이 실행하면 저장소에 공개된 기본 비밀번호가 쓰이고, ClickHouse는 비밀번호가 없으며, 8000번과 8090번 포트는 모든 인터페이스에서 대기합니다.",
           "로컬 모델: 사설 공급자 URL은 `AGENTCC_ALLOW_PRIVATE_PROVIDER_URLS=true`를 설정하기 전까지 거부됩니다. 설정하면 공급자를 추가할 수 있는 사람이 해당 네트워크에 접근할 수 있다고 안내서는 경고합니다.",
           "배포 방식: Standalone 데이터를 나중에 분산형이나 Kubernetes 구성으로 옮기는 지원 방법은 안내서에 없습니다."

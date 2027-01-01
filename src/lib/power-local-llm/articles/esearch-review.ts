@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: "Is eSearch offline by default?",
-        answer: "Its text recognition is: the OCR runs on your computer. According to the source code, a single recognised line is then opened in a web search or translator unless you change the setting.",
+        answer: "Its text recognition is offline: the OCR runs on your computer. According to the source code, a single recognised line is then opened in a web search or translator unless you change the setting.",
         bullets: [
           "Text with about 20% or more Chinese characters goes to a search, Bing by default.",
           "Other single lines go to a web translator, DeepL by default.",

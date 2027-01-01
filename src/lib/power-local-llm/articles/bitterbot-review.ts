@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: "2027-06-23",
     theme: "Overview & Reference",
     heroImage: "/images/bitterbot-review-hero-de.webp",
-    title: "Bitterbot im Überblick: Agentengedächtnis, das Fakten aktualisiert",
+    title: "Bitterbot Rezension: Agentengedächtnis, das Fakten aktualisiert",
     seoTitle: "Bitterbot Rezension: Gedächtnis, das Fakten aktualisiert",
     intro: "Bitterbot ist ein quelloffener persönlicher KI-Agent, der auf Ihrem eigenen Rechner oder Server läuft. Er behält Gedächtnis über Gespräche hinweg, arbeitet über Browser, Code-Werkzeuge und Chat-Apps wie Telegram und WhatsApp und kann Modelle lokal über Ollama oder vLLM ausführen. Diese Rezension behandelt Installation, Modellquellen, Netzwerkverbindungen und Alternativen.",
     metaDescription: "Bitterbot ist ein kostenloser MIT-Agent, dessen Gedächtnis wiederholte Fakten stärkt und veraltete ersetzt. Ollama-Einrichtung, Netzwerk, Alternativen.",

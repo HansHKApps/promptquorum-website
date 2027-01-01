@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Get Bloks",
-        content: "**Bloks installs with a downloaded installer on all three desktop systems**: a DMG on macOS, an EXE on Windows, and an AppImage or DEB package on Linux, per the v3.4.1 release assets read on 24 December 2026.",
+        content: "**Bloks installs with a downloaded installer on all three desktop systems**: a DMG on macOS, an EXE on Windows, and an AppImage or DEB package on Linux, per the v3.4.1 release assets read on 1 January 2027.",
         columns: [
           "Platform",
           "How to get it"
@@ -377,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Bloks GitHub Releases",
-            description: "Confirms version 3.4.1, installers per platform and release history, read on 24 December 2026."
+            description: "Confirms version 3.4.1, installers per platform and release history, read on 1 January 2027."
           }
         ]
       },
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: "Intermediate",
     audience: "Menschen, die bereits ein Claude-Code-, Codex- oder Gemini-Abo bezahlen (oder Ollama betreiben) und eine kostenlose Desktop-App suchen, um mehrere KI-Agenten zu organisieren, ihre Arbeit zu planen und Aktionen vom Smartphone aus freizugeben, sowie alle, die Desktop-Agenten-Apps vergleichen",
     primaryTerm: "Bloks",
-    title: "Bloks im Überblick: KI-Agenten anschreiben, per Handy freigeben",
+    title: "Bloks Rezension: KI-Agenten anschreiben, per Handy freigeben",
     seoTitle: "Bloks Rezension: KI-Agenten per Smartphone freigeben",
     intro: "Bloks ([bloks.dev](https://bloks.dev), Quellcode unter [github.com/hamedgitty/bloks](https://github.com/hamedgitty/bloks)) ist eine kostenlose Desktop-App für macOS, Windows und Linux, die laut Hersteller „ein Team von KI-Agenten ist, das auf Ihrem Rechner lebt\". Sie sieht aus wie eine Messaging-App: Jeder Agent ist ein Kontakt, jeder Raum ein Gruppenchat, und die Agenten arbeiten neben Ihren Dateien mit einer Engine Ihrer Wahl, etwa einem Claude-Code-, Codex- oder Gemini-Abo, einem API-Schlüssel oder einem lokalen Modell über Ollama. Diese Rezension behandelt, was Bloks leistet, wie Engines, Räume und Routinen funktionieren, was der Hersteller zu Datenschutz und Sicherheit sagt, die Lizenz FSL-1.1-MIT und die Preise sowie den Vergleich mit anderen Agenten-Apps im PromptQuorum-Verzeichnis.",
     metaDescription: "Bloks ist eine kostenlose Desktop-App mit KI-Agenten als Chat-Kontakten und Freigaben per Smartphone. Engines, Ollama, Lizenz und Alternativen.",
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Bloks herunterladen",
-        content: "**Bloks wird auf allen drei Desktop-Systemen mit einem heruntergeladenen Installer installiert**: einer DMG unter macOS, einer EXE unter Windows und einem AppImage oder DEB-Paket unter Linux, laut den am 24. Dezember 2026 gelesenen Release-Dateien von v3.4.1.",
+        content: "**Bloks wird auf allen drei Desktop-Systemen mit einem heruntergeladenen Installer installiert**: einer DMG unter macOS, einer EXE unter Windows und einem AppImage oder DEB-Paket unter Linux, laut den am 1. Januar 2027 gelesenen Release-Dateien von v3.4.1.",
         columns: [
           "Plattform",
           "Bezugsquelle"
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Bloks GitHub Releases",
-            description: "Bestätigt Version 3.4.1, Installer pro Plattform und Release-Historie, gelesen am 24. Dezember 2026."
+            description: "Bestätigt Version 3.4.1, Installer pro Plattform und Release-Historie, gelesen am 1. Januar 2027."
           }
         ]
       },
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Obtenir Bloks",
-        content: "**Bloks s'installe avec un installateur téléchargé sur les trois systèmes de bureau** : un DMG sous macOS, un EXE sous Windows et un AppImage ou paquet DEB sous Linux, d'après les fichiers de la version v3.4.1 lus le 24 décembre 2026.",
+        content: "**Bloks s'installe avec un installateur téléchargé sur les trois systèmes de bureau** : un DMG sous macOS, un EXE sous Windows et un AppImage ou paquet DEB sous Linux, d'après les fichiers de la version v3.4.1 lus le 1er janvier 2027.",
         columns: [
           "Plateforme",
           "Où l'obtenir"
@@ -1127,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Versions GitHub de Bloks",
-            description: "Confirme la version 3.4.1, les installateurs par plateforme et l'historique des versions, lus le 24 décembre 2026."
+            description: "Confirme la version 3.4.1, les installateurs par plateforme et l'historique des versions, lus le 1er janvier 2027."
           }
         ]
       },
@@ -1296,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Obtener Bloks",
-        content: "**Bloks se instala con un instalador descargado en los tres sistemas de escritorio**: un DMG en macOS, un EXE en Windows y un AppImage o paquete DEB en Linux, según los archivos de la versión v3.4.1 leídos el 24 de diciembre de 2026.",
+        content: "**Bloks se instala con un instalador descargado en los tres sistemas de escritorio**: un DMG en macOS, un EXE en Windows y un AppImage o paquete DEB en Linux, según los archivos de la versión v3.4.1 leídos el 1 de enero de 2027.",
         columns: [
           "Plataforma",
           "Cómo obtenerlo"
@@ -1499,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Versiones de Bloks en GitHub",
-            description: "Confirma la versión 3.4.1, los instaladores por plataforma y el historial de versiones, leídos el 24 de diciembre de 2026."
+            description: "Confirma la versión 3.4.1, los instaladores por plataforma y el historial de versiones, leídos el 1 de enero de 2027."
           }
         ]
       },
@@ -1668,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Bloksを入手する",
-        content: "**Bloksは、3つのデスクトップOSのすべてでダウンロードしたインストーラーで導入できます。** macOSはDMG、WindowsはEXE、LinuxはAppImageまたはDEBパッケージで、2026年12月24日に確認したv3.4.1のリリースアセットによります。",
+        content: "**Bloksは、3つのデスクトップOSのすべてでダウンロードしたインストーラーで導入できます。** macOSはDMG、WindowsはEXE、LinuxはAppImageまたはDEBパッケージで、2027年1月1日に確認したv3.4.1のリリースアセットによります。",
         columns: [
           "プラットフォーム",
           "入手方法"
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "BloksのGitHubリリース",
-            description: "バージョン3.4.1、プラットフォームごとのインストーラー、リリース履歴を確認。2026年12月24日に確認。"
+            description: "バージョン3.4.1、プラットフォームごとのインストーラー、リリース履歴を確認。2027年1月1日に確認。"
           }
         ]
       },
@@ -2040,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "获取 Bloks",
-        content: "**Bloks 在全部三个桌面系统上都通过下载的安装程序安装**：macOS 为 DMG，Windows 为 EXE，Linux 为 AppImage 或 DEB 包，依据是 2026 年 12 月 24 日查阅的 v3.4.1 发布资源。",
+        content: "**Bloks 在全部三个桌面系统上都通过下载的安装程序安装**：macOS 为 DMG，Windows 为 EXE，Linux 为 AppImage 或 DEB 包，依据是 2027 年 1 月 1 日查阅的 v3.4.1 发布资源。",
         columns: [
           "平台",
           "获取方式"
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Bloks GitHub 发布页",
-            description: "确认版本 3.4.1、各平台安装程序和发布历史，查阅于 2026 年 12 月 24 日。"
+            description: "确认版本 3.4.1、各平台安装程序和发布历史，查阅于 2027 年 1 月 1 日。"
           }
         ]
       },
@@ -2412,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Obter o Bloks",
-        content: "**O Bloks é instalado com um instalador baixado nos três sistemas de desktop**: um DMG no macOS, um EXE no Windows e um AppImage ou pacote DEB no Linux, segundo os arquivos da versão v3.4.1 lidos em 24 de dezembro de 2026.",
+        content: "**O Bloks é instalado com um instalador baixado nos três sistemas de desktop**: um DMG no macOS, um EXE no Windows e um AppImage ou pacote DEB no Linux, segundo os arquivos da versão v3.4.1 lidos em 1º de janeiro de 2027.",
         columns: [
           "Plataforma",
           "Como obter"
@@ -2615,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Versões do Bloks no GitHub",
-            description: "Confirma a versão 3.4.1, os instaladores por plataforma e o histórico de versões, lidos em 24 de dezembro de 2026."
+            description: "Confirma a versão 3.4.1, os instaladores por plataforma e o histórico de versões, lidos em 1º de janeiro de 2027."
           }
         ]
       },
@@ -2784,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "الحصول على Bloks",
-        content: "**يُثبَّت Bloks بمثبّت يُنزَّل على أنظمة سطح المكتب الثلاثة جميعها**: ملف DMG على macOS وملف EXE على Windows وحزمة AppImage أو DEB على Linux، بحسب ملفات الإصدار v3.4.1 التي قُرئت في 24 ديسمبر 2026.",
+        content: "**يُثبَّت Bloks بمثبّت يُنزَّل على أنظمة سطح المكتب الثلاثة جميعها**: ملف DMG على macOS وملف EXE على Windows وحزمة AppImage أو DEB على Linux، بحسب ملفات الإصدار v3.4.1 التي قُرئت في 1 يناير 2027.",
         columns: [
           "المنصة",
           "طريقة الحصول عليه"
@@ -2987,7 +2987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "إصدارات Bloks على GitHub",
-            description: "تؤكد الإصدار 3.4.1 والمثبّتات لكل منصة وسجل الإصدارات، قُرئت في 24 ديسمبر 2026."
+            description: "تؤكد الإصدار 3.4.1 والمثبّتات لكل منصة وسجل الإصدارات، قُرئت في 1 يناير 2027."
           }
         ]
       },
@@ -3156,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: "get-it",
         title: "Bloks 받기",
-        content: "**Bloks는 세 가지 데스크톱 시스템 모두에서 내려받은 설치 프로그램으로 설치합니다.** macOS는 DMG, Windows는 EXE, Linux는 AppImage 또는 DEB 패키지이며, 2026년 12월 24일에 확인한 v3.4.1 릴리스 파일에 근거합니다.",
+        content: "**Bloks는 세 가지 데스크톱 시스템 모두에서 내려받은 설치 프로그램으로 설치합니다.** macOS는 DMG, Windows는 EXE, Linux는 AppImage 또는 DEB 패키지이며, 2027년 1월 1일에 확인한 v3.4.1 릴리스 파일에 근거합니다.",
         columns: [
           "플랫폼",
           "받는 방법"
@@ -3359,7 +3359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: "https://github.com/hamedgitty/bloks/releases",
             title: "Bloks GitHub 릴리스",
-            description: "버전 3.4.1, 플랫폼별 설치 프로그램, 릴리스 이력을 확인, 2026년 12월 24일에 확인."
+            description: "버전 3.4.1, 플랫폼별 설치 프로그램, 릴리스 이력을 확인, 2027년 1월 1일에 확인."
           }
         ]
       },

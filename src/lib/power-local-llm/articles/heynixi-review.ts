@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: "**Mit HeyNixi diktieren Sie in die aktive App und seit Version 0.7 auch per Sprache klicken, tippen und scrollen.** Laut Hersteller läuft die Spracherkennung auf Ihrem Rechner. Es ist eine kostenlose Beta für Windows, Mac und Linux.",
+    leadAnswerBlock: "**Mit HeyNixi diktieren Sie in die aktive App; seit Version 0.7 können Sie auch per Sprache klicken, tippen und scrollen.** Laut Hersteller läuft die Spracherkennung auf Ihrem Rechner. Es ist eine kostenlose Beta für Windows, Mac und Linux.",
     quickAnswerTop: {
       de: {
         question: "Ist HeyNixi kostenlos?",
