@@ -51,4 +51,6 @@ CREATE TABLE IF NOT EXISTS feedback_maker_codes (
   created_at timestamptz NOT NULL DEFAULT now());
 ALTER TABLE feedback ADD COLUMN IF NOT EXISTS reply_to uuid;
 ALTER TABLE feedback ADD COLUMN IF NOT EXISTS sent_to_maker_at timestamptz;
+ALTER TABLE feedback ADD COLUMN IF NOT EXISTS writer_text text;
+ALTER TABLE feedback ADD COLUMN IF NOT EXISTS edited_at timestamptz;
 `

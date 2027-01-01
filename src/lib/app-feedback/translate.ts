@@ -7,8 +7,8 @@ const NAMES: Record<(typeof LOCALES)[number], string> = {
   en: 'English', de: 'German', fr: 'French', es: 'Spanish', pt: 'Brazilian Portuguese', ja: 'Japanese', zh: 'Simplified Chinese', ko: 'Korean', ar: 'Arabic',
 }
 
-export async function translateFeedback(text: string, fromLang: string): Promise<Record<string, string>> {
-  const targets = LOCALES.filter((l) => l !== fromLang.slice(0, 2))
+export async function translateFeedback(text: string, fromLang: string, only?: readonly string[]): Promise<Record<string, string>> {
+  const targets = LOCALES.filter((l) => l !== fromLang.slice(0, 2) && (!only || only.includes(l)))
   const client = new Anthropic({ apiKey: process.env.APP_FEEDBACK_ANTHROPIC_API_KEY || process.env.ANTHROPIC_API_KEY, maxRetries: 2, timeout: 45_000 })
   const res = await client.messages.create({
     model: process.env.APP_FEEDBACK_MODEL || CHECK_MODEL,

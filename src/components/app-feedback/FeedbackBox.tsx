@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { COMMON_FIELDS, SET_FIELDS, type SetKey } from '@/lib/app-feedback/forms'
 import { fieldLabel, optionLabel, tr, type Lang } from '@/lib/app-feedback/labels'
+import { proposeCorrection } from '@/lib/app-feedback/propose'
 
 const CONTACT = 'hello@promptquorum.com'
 type Result =
@@ -45,6 +46,8 @@ export function FeedbackBox({ app, appName, set, lang }: { app: string; appName:
   const [accepted, setAccepted] = useState(false)
   const [website, setWebsite] = useState('')
   const [busy, setBusy] = useState(false)
+  /** set while the writer is asked to confirm the corrected text; `text` keeps what they wrote */
+  const [proposal, setProposal] = useState<string | null>(null)
   const [result, setResult] = useState<Result | null>(null)
   const [sent, setSent] = useState<Sent | null>(null)
   const [stars, setStars] = useState(0)
@@ -107,9 +110,21 @@ export function FeedbackBox({ app, appName, set, lang }: { app: string; appName:
     if (text.trim().length < 40 || !accepted || (needsWorks && !works)) return setResult({ type: 'error', key: 'e_required' })
     setBusy(true)
     setResult(null)
+    const corrected = await proposeCorrection(text, (signal) => fetch('/api/app-feedback/correct', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ app, lang, text }), signal,
+    }))
+    if (corrected === null) return submit(text)
+    setProposal(corrected)
+    setBusy(false)
+  }
+
+  async function submit(confirmed: string) {
+    if (confirmed.trim().length < 40) return setResult({ type: 'error', key: 'e_required' })
+    setBusy(true)
+    setResult(null)
     try {
       const res = await post('/api/app-feedback', {
-        app, kind: tab, lang, text, name: name || undefined, works: tab === 'feedback' && works ? works : undefined,
+        app, kind: tab, lang, text: confirmed, name: name || undefined, works: tab === 'feedback' && works ? works : undefined,
         claimsMaker: claimsMaker || !!makerCode, accepted, answers: Object.fromEntries(Object.entries(answers).filter(([, v]) => v)),
         elapsedMs: Date.now() - openedAt.current, website: website || undefined, makerCode: makerCode || undefined,
         replyTo: new URLSearchParams(location.search).get('reply') ?? undefined,
@@ -118,6 +133,7 @@ export function FeedbackBox({ app, appName, set, lang }: { app: string; appName:
       if (res.status === 429) return setResult({ type: 'error', key: 'e_rate' })
       if (!res.ok) return setResult({ type: 'error', key: 'e_server' })
       if (data.result === 'rejected') return setResult({ type: 'error', key: data.reason === 'link' ? 'e_link' : data.reason === 'duplicate' ? 'e_duplicate' : 'e_server' })
+      setProposal(null)
       setSent({ id: data.id, token: data.deleteToken })
       setResult(data.result === 'fail' ? { type: 'fail', explanation: data.explanation } : { type: 'pass' })
       if (data.result !== 'fail') store.set(draftKey, '{}')
@@ -202,6 +218,22 @@ export function FeedbackBox({ app, appName, set, lang }: { app: string; appName:
               </>
             )}
           </div>
+        ) : proposal !== null ? (
+          <form className="mt-3 space-y-3" onSubmit={(e) => { e.preventDefault(); submit(proposal) }}>
+            <label className="block text-sm font-semibold">
+              {tr('corrected', lang)}
+              <textarea className={`${input} font-normal`} rows={6} maxLength={2000} dir="auto" autoFocus value={proposal} onChange={(e) => setProposal(e.target.value)} />
+            </label>
+            <div className="text-sm">
+              <p className="font-semibold">{tr('yourOwn', lang)}</p>
+              <p className="whitespace-pre-line rounded-lg bg-gray-100 p-2 text-gray-700" dir="auto">{text}</p>
+            </div>
+            {result?.type === 'error' && <p className="text-sm font-semibold text-red-700" role="alert">{tr(result.key, lang)}</p>}
+            <div className="flex flex-wrap gap-2">
+              <button type="submit" className={primary} disabled={busy}>{busy ? tr('sending', lang) : tr('sendCorrected', lang)}</button>
+              <button type="button" className={button} disabled={busy} onClick={() => submit(text)}>{tr('keepMine', lang)}</button>
+            </div>
+          </form>
         ) : (
           <form className="mt-3 space-y-3" onSubmit={(e) => { e.preventDefault(); send() }}>
             <div className="flex gap-2">
