@@ -7,13 +7,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://www.neuralampmodeler.com",
     "nugget": {
-      "angle": "two separate installers for the same engine",
-      "fact": "The website offers Gateway, a fork of the plugin whose installers are hosted on Google Drive, while the open-source plugin publishes its own installers on GitHub.",
-      "sourceUrl": "https://github.com/sdatkinson/NeuralAmpModelerPlugin#pre-built-installers",
-      "readDate": "2026-12-25"
+      "angle": "model your own amp for free",
+      "fact": "The NAM trainer builds a model of your own amp or pedal from a reamped test file, locally with a graphical trainer; the project is free and open source.",
+      "sourceUrl": "https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -21,11 +21,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Neural Amp Modeler Review: Free Local AI Amp Plugin",
-    "seoTitle": "Neural Amp Modeler: Gateway or the Open-Source Plugin?",
-    "intro": "Neural Amp Modeler (NAM) is free, open-source software that uses neural networks to model guitar amps and pedals, played through a plugin on your computer. Latest releases: Gateway 1.1.2 on 11 December 2026, based on the plugin version 0.8.2 of 10 December 2026. This review reports the official website and repositories; PromptQuorum has not installed or tested NAM.",
-    "metaDescription": "Neural Amp Modeler is a free guitar amp modeling plugin with two installers: Gateway from the website and the open-source build on GitHub. Compare them.",
-    "twitterDescription": "Neural Amp Modeler is a free guitar amp modeling plugin with two installers: Gateway from the website and the open-source build on GitHub. Compare them.",
+    "title": "Neural Amp Modeler Review: Model Your Own Amp for Free",
+    "seoTitle": "Neural Amp Modeler Review: Free Gateway Amp Plugin",
+    "intro": "Neural Amp Modeler (NAM) is free, open-source software that uses neural networks to model guitar amps and pedals, played through a plugin on your computer. Latest releases: Gateway 1.1.2 on 11 December 2026, based on the plugin version 0.8.2 of 10 December 2026.",
+    "metaDescription": "Neural Amp Modeler is worth a try: free, open-source amp modeling. Train a model of your own amp or pedal and play it in the Gateway plugin.",
+    "twitterDescription": "Neural Amp Modeler is worth a try: free, open-source amp modeling. Train a model of your own amp or pedal and play it in the Gateway plugin.",
     "audience": "Guitarists and bassists who want free amp and pedal modeling on their computer and need to know which download to take.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -39,16 +39,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nam vst3 download",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler is a free local AI amp modeling plugin that comes as two different downloads.** The website offers Gateway, a fork made by the same developer, and GitHub carries the open-source plugin.",
+    "leadAnswerBlock": "**Neural Amp Modeler lets you make a free AI model of your own amp or pedal: reamp one test file and its local trainer does the rest.** To just play tones, load community models in Gateway, the developer’s free plugin for Windows and macOS.",
     "quickAnswerTop": {
       "en": {
-        "question": "Which Neural Amp Modeler download should you take?",
-        "answer": "Gateway is the installer the developer points to on the website, hosted on Google Drive. The open-source plugin has its own macOS and Windows files on GitHub. We found no public source repository for Gateway.",
+        "question": "Is Neural Amp Modeler worth it?",
+        "answer": "Yes if you want amp tones without paying: the software is free and open source, and you can train models of your own gear at home. Gateway plays all open-source NAM file types, including the newer A2 design, which the developer says uses less CPU.",
         "bullets": [
           "Free, with optional donations.",
           "Windows 10 (64-bit) or later and macOS 10.15 or later.",
-          "Plays trained models of amps and pedals.",
-          "You can train your own models."
+          "Plays trained models of amps, pedals and cabinets.",
+          "Local graphical trainer for your own gear."
         ],
         "updatedDate": "2026-12"
       }
@@ -71,20 +71,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up Neural Amp Modeler",
+        "anchor": "setup"
+      },
+      {
         "label": "Requirements",
         "anchor": "requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
       },
       {
-        "label": "Data Flow and Privacy",
-        "anchor": "privacy"
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "What We Could Not Verify",
-        "anchor": "not-verified"
+        "label": "Data Flow and Privacy",
+        "anchor": "privacy"
       },
       {
         "label": "Competitors and Alternatives",
@@ -146,8 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Source: we found no public source repository for Gateway.",
           "Known issue: the README says a crash before the window opens can happen on Windows with a dedicated graphics card while integrated graphics is used.",
           "Privacy: no privacy policy was found on the website."
-        ],
-        "note": "Read on 25 December 2026; PromptQuorum has not installed or tested NAM."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -195,6 +206,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gateway 1.1.2 fixes a CPU performance regression in A2 models, according to the announcement."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Neural Amp Modeler",
+        "content": [
+          "**Playing takes a few minutes; training your own model needs Python on your computer.**"
+        ],
+        "numberedItems": [
+          "Download the Gateway installer for Windows or macOS from the [Gateway page](https://www.neuralampmodeler.com/gateway) and install it.",
+          "Open the standalone app, or load the VST3 or AudioUnit plugin in your DAW.",
+          "Connect your guitar through an audio interface.",
+          "Load a model file (.nam) and, if you use one, a cabinet file in the cab slot.",
+          "To train your own: install Miniconda, run `pip install neural-amp-modeler`, then type `nam`."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "Requirements",
@@ -228,11 +253,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Task",
+          "Where it runs"
+        ],
+        "rows": [
+          {
+            "Task": "Playing a .nam model",
+            "Where it runs": "In the plugin or app on your computer"
+          },
+          {
+            "Task": "Training with the graphical trainer (`nam`)",
+            "Where it runs": "On your computer; NVIDIA GPU or Apple Silicon can speed it up"
+          },
+          {
+            "Task": "Training in Google Colab",
+            "Where it runs": "On Google’s servers, with your uploaded audio"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Practice rig:** standalone app, one amp model, one cabinet file.",
+          "**Recording:** plugin in your DAW on the dry guitar track, so you can swap the amp model later.",
+          "**Capture your amp:** download the test file in the trainer, reamp it, render it, click Train."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**These features are described by the developer; none has been tested here.**"
+          "**Gateway supports all open-source NAM file types, including the newest A2 design, per the developer.**"
         ],
         "items": [
           "**Amp and pedal models** played in real time through the plugin.",
@@ -243,33 +299,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A2 models**, the newer design with lower CPU use, per the developer."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Wrong format for training.** The trainer tutorial asks for 48 kHz, 24-bit, and a render of the same length as the input file.",
+          "**Crash before the window opens on Windows.** The README says to set the app or DAW to use the dedicated graphics card.",
+          "**Complex routing in the standalone.** The README says the plugin inside a DAW is the more reliable choice.",
+          "**Looking for an official Linux build.** The README points to a third-party LV2 plugin."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
           "**Models run inside the plugin on your computer, so your guitar signal is processed locally.** The sources read here contain no privacy policy and no statement about network use.",
           "Training on Google Colab uploads your recordings to Google's service; the local trainer keeps the work on your machine."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum has not inspected the software's network traffic or audited the code."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "What We Could Not Verify",
-        "items": [
-          "**Sound accuracy and latency.** No independent benchmark was read, and PromptQuorum ran none.",
-          "**Gateway formats and source.** The download page read here does not list plugin formats, and no Gateway repository was found.",
-          "**Installer signing.** Not stated in the sources.",
-          "**Legal operator.** No impressum or terms were found."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "Competitors and Alternatives",
+        "title": "Neural Amp Modeler vs AIDA-X and Guitarix",
         "itemHeadings": true,
         "columns": [
           "App",
@@ -279,25 +329,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[iZotope Ozone](/power-local-llm/izotope-ozone-review)",
-            "Platforms": "Mac, Windows",
-            "Price / license": "Paid / closed source",
-            "Key difference": "Mastering plugin suite; it does not model guitar amps"
-          },
-          {
-            "App": "[sonible smart:EQ](/power-local-llm/sonible-smarteq-review)",
-            "Platforms": "Mac, Windows",
-            "Price / license": "Paid / closed source",
-            "Key difference": "Adaptive equalizer plugin; it does not model guitar amps"
-          },
-          {
-            "App": "[Ultimate Vocal Remover](/power-local-llm/ultimate-vocal-remover-review)",
+            "App": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "Platforms": "Mac, Windows, Linux",
-            "Price / license": "Free / MIT",
-            "Key difference": "Vocal and stem separation; it does not model guitar amps"
+            "Price / license": "Free / GPL-3.0",
+            "Key difference": "Open-source amp model player with a built-in cabinet loader; CLAP, LV2, VST2, VST3 and standalone. Its builds are unsigned, per the README."
+          },
+          {
+            "App": "[Guitarix](https://guitarix.org)",
+            "Platforms": "Linux",
+            "Price / license": "Free",
+            "Key difference": "Free virtual guitar amplifier for Linux with built-in effect modules, running on JACK."
           }
         ],
-        "note": "None of these is an amp modeler; they are other local audio tools in our directory, listed for context."
+        "note": "Pick NAM to capture your own gear, AIDA-X for a player with Linux builds, Guitarix for a full Linux amp and effects rack."
       },
       "faq": {
         "id": "faq",
@@ -331,7 +375,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — version 1.1.2 and changes, updated 11 December 2026.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — platforms, formats and rough edges, read 25 December 2026.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — release files, 10 December 2026.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — training options, read 25 December 2026."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — training options, read 25 December 2026.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — read 1 January 2027.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — read 1 January 2027.",
+          "[Guitarix](https://guitarix.org) — read 1 January 2027."
         ]
       },
       "relatedReading": {
@@ -348,8 +395,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Neural Amp Modeler Review: Free Local AI Amp Plugin",
-      "description": "Neural Amp Modeler is a free guitar amp modeling plugin with two installers: Gateway from the website and the open-source build on GitHub. Compare them.",
+      "headline": "Neural Amp Modeler Review: Model Your Own Amp for Free",
+      "description": "Neural Amp Modeler is worth a try: free, open-source amp modeling. Train a model of your own amp or pedal and play it in the Gateway plugin.",
       "url": "https://www.promptquorum.com/power-local-llm/neural-amp-modeler-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -395,24 +442,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Neural Amp Modeler Review: Free Local AI Amp Plugin",
+          "name": "Neural Amp Modeler Review: Model Your Own Amp for Free",
           "item": "https://www.promptquorum.com/power-local-llm/neural-amp-modeler-review"
         }
       ]
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Neural Amp Modeler Review: Verstärker mit lokaler KI",
-    "seoTitle": "Neural Amp Modeler: Gateway oder das Open-Source-Plugin?",
-    "intro": "Neural Amp Modeler (NAM) ist kostenlose Open-Source-Software, die Gitarrenverstärker und Pedale mit neuronalen Netzen nachbildet und als Plugin am Rechner spielt. Neueste Versionen: Gateway 1.1.2 vom 11. Dezember 2026 auf Basis von Plugin 0.8.2 vom 10. Dezember 2026. Dieser Test gibt Website und Repositorys wieder; PromptQuorum hat NAM nicht installiert oder getestet.",
-    "metaDescription": "Neural Amp Modeler ist ein kostenloses Gitarrenverstärker-Plugin mit zwei Installern: Gateway von der Website und die Open-Source-Version auf GitHub.",
-    "twitterDescription": "Neural Amp Modeler ist ein kostenloses Gitarrenverstärker-Plugin mit zwei Installern: Gateway von der Website und die Open-Source-Version auf GitHub.",
+    "title": "Neural Amp Modeler Review: Eigenen Amp gratis modellieren",
+    "seoTitle": "Neural Amp Modeler Review: Gratis-Amp-Plugin Gateway",
+    "intro": "Neural Amp Modeler (NAM) ist kostenlose Open-Source-Software, die Gitarrenverstärker und Pedale mit neuronalen Netzen nachbildet und als Plugin am Rechner spielt. Neueste Versionen: Gateway 1.1.2 vom 11. Dezember 2026 auf Basis von Plugin 0.8.2 vom 10. Dezember 2026.",
+    "metaDescription": "Neural Amp Modeler lohnt sich: kostenlose Open-Source-Ampsimulation. Trainieren Sie ein Modell Ihres Verstärkers und spielen Sie es in Gateway.",
+    "twitterDescription": "Neural Amp Modeler lohnt sich: kostenlose Open-Source-Ampsimulation. Trainieren Sie ein Modell Ihres Verstärkers und spielen Sie es in Gateway.",
     "audience": "Gitarristinnen und Bassisten, die Verstärker und Pedale kostenlos am Rechner nachbilden und wissen wollen, welchen Download sie nehmen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -426,16 +473,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nam vst3 download",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler ist ein kostenloses Verstärker-Plugin mit lokaler KI, das als zwei verschiedene Downloads erscheint.** Die Website bietet Gateway an, einen Fork desselben Entwicklers, GitHub das Open-Source-Plugin.",
+    "leadAnswerBlock": "**Mit Neural Amp Modeler erstellen Sie kostenlos ein KI-Modell Ihres eigenen Verstärkers oder Pedals: eine Testdatei reampen, den Rest erledigt der lokale Trainer.** Wer nur spielen will, lädt Community-Modelle in Gateway, das kostenlose Plugin des Entwicklers für Windows und macOS.",
     "quickAnswerTop": {
       "de": {
-        "question": "Welchen Download von Neural Amp Modeler sollte man nehmen?",
-        "answer": "Gateway ist der Installer, auf den der Entwickler auf der Website verweist, gehostet bei Google Drive. Das Open-Source-Plugin hat eigene Dateien für macOS und Windows auf GitHub. Ein öffentliches Quellcode-Repository für Gateway fanden wir nicht.",
+        "question": "Lohnt sich Neural Amp Modeler?",
+        "answer": "Ja, wenn Sie Amp-Sounds ohne Kosten wollen: Die Software ist kostenlos und quelloffen, und Sie können Modelle Ihrer eigenen Geräte zu Hause trainieren. Gateway spielt alle offenen NAM-Dateitypen, auch die neuere A2-Bauart, die laut Entwickler weniger CPU braucht.",
         "bullets": [
           "Kostenlos, Spenden freiwillig.",
           "Windows 10 (64-Bit) oder neuer und macOS 10.15 oder neuer.",
-          "Spielt trainierte Modelle von Verstärkern und Pedalen.",
-          "Eigene Modelle lassen sich trainieren."
+          "Spielt trainierte Modelle von Verstärkern, Pedalen und Boxen.",
+          "Lokaler Trainer mit Oberfläche für eigenes Equipment."
         ],
         "updatedDate": "2026-12"
       }
@@ -458,20 +505,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Neural Amp Modeler einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Voraussetzungen",
         "anchor": "requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
         "label": "Von den Quellen bestätigte Funktionen",
         "anchor": "key-features"
       },
       {
-        "label": "Datenfluss und Datenschutz",
-        "anchor": "privacy"
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "Was wir nicht überprüfen konnten",
-        "anchor": "not-verified"
+        "label": "Datenfluss und Datenschutz",
+        "anchor": "privacy"
       },
       {
         "label": "Wettbewerber und Alternativen",
@@ -533,8 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Quellcode: Ein öffentliches Repository für Gateway fanden wir nicht.",
           "Bekanntes Problem: Laut README kann unter Windows ein Absturz vor dem Öffnen des Fensters auftreten, wenn eine eigene Grafikkarte vorhanden ist und die integrierte Grafik genutzt wird.",
           "Datenschutz: Auf der Website fanden wir keine Datenschutzerklärung."
-        ],
-        "note": "Gelesen am 25. Dezember 2026; PromptQuorum hat NAM nicht installiert oder getestet."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -582,6 +640,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gateway 1.1.2 behebt laut Ankündigung eine CPU-Verschlechterung bei A2-Modellen."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Neural Amp Modeler einrichten",
+        "content": [
+          "**Spielen geht in wenigen Minuten; für eigene Modelle brauchen Sie Python auf dem Rechner.**"
+        ],
+        "numberedItems": [
+          "Den Gateway-Installer für Windows oder macOS von der [Gateway-Seite](https://www.neuralampmodeler.com/gateway) laden und installieren.",
+          "Die eigenständige App öffnen oder das VST3- bzw. AudioUnit-Plugin in der DAW laden.",
+          "Die Gitarre über ein Audio-Interface anschließen.",
+          "Eine Modelldatei (.nam) laden und bei Bedarf eine Boxendatei in den Cab-Slot.",
+          "Zum Trainieren: Miniconda installieren, `pip install neural-amp-modeler` ausführen und `nam` eingeben."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "Voraussetzungen",
@@ -615,11 +687,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "Aufgabe",
+          "Wo sie läuft"
+        ],
+        "rows": [
+          {
+            "Aufgabe": "Ein .nam-Modell spielen",
+            "Wo sie läuft": "Im Plugin oder in der App auf Ihrem Rechner"
+          },
+          {
+            "Aufgabe": "Training mit dem grafischen Trainer (`nam`)",
+            "Wo sie läuft": "Auf Ihrem Rechner; NVIDIA-GPU oder Apple Silicon können beschleunigen"
+          },
+          {
+            "Aufgabe": "Training in Google Colab",
+            "Wo sie läuft": "Auf Googles Servern, mit Ihren hochgeladenen Aufnahmen"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Üben:** eigenständige App, ein Amp-Modell, eine Boxendatei.",
+          "**Aufnehmen:** Plugin in der DAW auf der trockenen Gitarrenspur, so lässt sich das Modell später tauschen.",
+          "**Eigenen Amp erfassen:** Testdatei im Trainer laden, reampen, rendern, auf Train klicken."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
         "content": [
-          "**Diese Funktionen beschreibt der Entwickler; keine wurde hier getestet.**"
+          "**Laut Entwickler unterstützt Gateway alle offenen NAM-Dateitypen, auch die neueste A2-Bauart.**"
         ],
         "items": [
           "**Verstärker- und Pedalmodelle**, in Echtzeit im Plugin gespielt.",
@@ -630,33 +733,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A2-Modelle**, die neuere Bauart mit laut Entwickler geringerer CPU-Last."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Falsches Format beim Training.** Die Anleitung verlangt 48 kHz, 24 Bit und einen Render in der Länge der Eingangsdatei.",
+          "**Absturz unter Windows vor dem Fenster.** Laut README App oder DAW auf die eigene Grafikkarte einstellen.",
+          "**Komplexes Routing in der Standalone-App.** Laut README ist das Plugin in einer DAW zuverlässiger.",
+          "**Offizielle Linux-Version gesucht.** Das README verweist auf ein LV2-Plugin eines Drittanbieters."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Die Modelle laufen im Plugin auf Ihrem Rechner, das Gitarrensignal wird also lokal verarbeitet.** Die gelesenen Quellen enthalten weder eine Datenschutzerklärung noch Angaben zur Netzwerknutzung.",
           "Beim Training in Google Colab laden Sie Ihre Aufnahmen zu Googles Dienst hoch; der lokale Trainer bleibt auf Ihrem Rechner."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum hat weder den Netzwerkverkehr geprüft noch den Code auditiert."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "Was wir nicht überprüfen konnten",
-        "items": [
-          "**Klangtreue und Latenz.** Ein unabhängiger Benchmark wurde nicht gelesen, PromptQuorum hat keinen durchgeführt.",
-          "**Formate und Quellcode von Gateway.** Die gelesene Download-Seite nennt keine Plugin-Formate, und ein Gateway-Repository fanden wir nicht.",
-          "**Signierung der Installer.** In den Quellen nicht angegeben.",
-          "**Rechtlicher Betreiber.** Weder Impressum noch Nutzungsbedingungen gefunden."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "Wettbewerber und Alternativen",
+        "title": "Neural Amp Modeler vs. AIDA-X und Guitarix",
         "itemHeadings": true,
         "columns": [
           "App",
@@ -666,25 +763,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[iZotope Ozone](/de/power-local-llm/izotope-ozone-review)",
-            "Plattformen": "Mac, Windows",
-            "Preis / Lizenz": "Kostenpflichtig / Closed Source",
-            "Wichtigster Unterschied": "Mastering-Plugin-Suite; sie bildet keine Gitarrenverstärker nach"
-          },
-          {
-            "App": "[sonible smart:EQ](/de/power-local-llm/sonible-smarteq-review)",
-            "Plattformen": "Mac, Windows",
-            "Preis / Lizenz": "Kostenpflichtig / Closed Source",
-            "Wichtigster Unterschied": "Adaptives Equalizer-Plugin; es bildet keine Gitarrenverstärker nach"
-          },
-          {
-            "App": "[Ultimate Vocal Remover](/de/power-local-llm/ultimate-vocal-remover-review)",
+            "App": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "Plattformen": "Mac, Windows, Linux",
-            "Preis / Lizenz": "Kostenlos / MIT",
-            "Wichtigster Unterschied": "Gesangs- und Stem-Trennung; keine Verstärkernachbildung"
+            "Preis / Lizenz": "Kostenlos / GPL-3.0",
+            "Wichtigster Unterschied": "Quelloffener Player für Amp-Modelle mit Boxenlader; CLAP, LV2, VST2, VST3 und Standalone. Die Builds sind laut README nicht signiert."
+          },
+          {
+            "App": "[Guitarix](https://guitarix.org)",
+            "Plattformen": "Linux",
+            "Preis / Lizenz": "Kostenlos",
+            "Wichtigster Unterschied": "Kostenloser virtueller Gitarrenverstärker für Linux mit eingebauten Effektmodulen auf JACK-Basis."
           }
         ],
-        "note": "Keines davon ist ein Amp-Modeler; es sind andere lokale Audiowerkzeuge aus unserem Verzeichnis zur Einordnung."
+        "note": "NAM, um eigenes Equipment zu erfassen; AIDA-X als Player mit Linux-Builds; Guitarix als komplettes Amp- und Effektrack unter Linux."
       },
       "faq": {
         "id": "faq",
@@ -718,7 +809,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — Version 1.1.2 und Änderungen, Stand 11. Dezember 2026.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — Plattformen, Formate und Schwachstellen, gelesen am 25. Dezember 2026.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — Release-Dateien, 10. Dezember 2026.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — Trainingsmöglichkeiten, gelesen am 25. Dezember 2026."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — Trainingsmöglichkeiten, gelesen am 25. Dezember 2026.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — gelesen am 1. Januar 2027.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — gelesen am 1. Januar 2027.",
+          "[Guitarix](https://guitarix.org) — gelesen am 1. Januar 2027."
         ]
       },
       "relatedReading": {
@@ -733,18 +827,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Test de Neural Amp Modeler : ampli guitare à IA locale",
-    "seoTitle": "Neural Amp Modeler : Gateway ou le plugin libre ?",
-    "intro": "Neural Amp Modeler (NAM) est un logiciel libre et gratuit qui simule des amplis et pédales de guitare avec des réseaux de neurones, via un plugin sur votre ordinateur. Dernières versions : Gateway 1.1.2 du 11 décembre 2026, basé sur le plugin 0.8.2 du 10 décembre 2026. Ce test reprend le site et les dépôts officiels ; PromptQuorum n’a ni installé ni testé NAM.",
-    "metaDescription": "Neural Amp Modeler est un plugin gratuit d’ampli guitare à deux installateurs : Gateway depuis le site et la version libre sur GitHub. Comparez.",
-    "twitterDescription": "Neural Amp Modeler est un plugin gratuit d’ampli guitare à deux installateurs : Gateway depuis le site et la version libre sur GitHub. Comparez.",
+    "title": "Neural Amp Modeler Review : modélisez votre ampli gratuit",
+    "seoTitle": "Neural Amp Modeler Review : plugin ampli Gateway gratuit",
+    "intro": "Neural Amp Modeler (NAM) est un logiciel libre et gratuit qui simule des amplis et pédales de guitare avec des réseaux de neurones, via un plugin sur votre ordinateur. Dernières versions : Gateway 1.1.2 du 11 décembre 2026, basé sur le plugin 0.8.2 du 10 décembre 2026.",
+    "metaDescription": "Neural Amp Modeler vaut le détour : modélisation d’ampli gratuite et libre. Entraînez un modèle de votre ampli et jouez-le dans Gateway.",
+    "twitterDescription": "Neural Amp Modeler vaut le détour : modélisation d’ampli gratuite et libre. Entraînez un modèle de votre ampli et jouez-le dans Gateway.",
     "audience": "Guitaristes et bassistes qui veulent simuler amplis et pédales gratuitement sur ordinateur et savoir quel téléchargement choisir.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -758,16 +852,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "télécharger nam vst3",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler est un plugin gratuit d’ampli à IA locale proposé en deux téléchargements différents.** Le site propose Gateway, un fork du même développeur, et GitHub le plugin libre.",
+    "leadAnswerBlock": "**Neural Amp Modeler permet de créer gratuitement un modèle IA de votre propre ampli ou pédale : réampez un fichier de test, l’entraîneur local fait le reste.** Pour jouer seulement, chargez des modèles de la communauté dans Gateway, le plugin gratuit du développeur pour Windows et macOS.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Quel téléchargement de Neural Amp Modeler choisir ?",
-        "answer": "Gateway est l’installateur vers lequel le développeur renvoie sur le site, hébergé sur Google Drive. Le plugin libre a ses propres fichiers macOS et Windows sur GitHub. Nous n’avons trouvé aucun dépôt source public pour Gateway.",
+        "question": "Neural Amp Modeler vaut-il le coup ?",
+        "answer": "Oui si vous voulez des sons d’ampli sans payer : le logiciel est gratuit et libre, et vous pouvez entraîner chez vous des modèles de votre matériel. Gateway lit tous les types de fichiers NAM libres, y compris l’architecture A2, moins gourmande en CPU selon le développeur.",
         "bullets": [
           "Gratuit, dons facultatifs.",
           "Windows 10 (64 bits) ou plus récent et macOS 10.15 ou plus récent.",
-          "Lit des modèles entraînés d’amplis et de pédales.",
-          "On peut entraîner ses propres modèles."
+          "Lit des modèles entraînés d’amplis, de pédales et de baffles.",
+          "Entraîneur local avec interface pour votre matériel."
         ],
         "updatedDate": "2026-12"
       }
@@ -790,20 +884,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer Neural Amp Modeler",
+        "anchor": "setup"
+      },
+      {
         "label": "Configuration requise",
         "anchor": "requirements"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
       },
       {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
       },
       {
-        "label": "Flux de données et confidentialité",
-        "anchor": "privacy"
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "Ce que nous n’avons pas pu vérifier",
-        "anchor": "not-verified"
+        "label": "Flux de données et confidentialité",
+        "anchor": "privacy"
       },
       {
         "label": "Concurrents et alternatives",
@@ -865,8 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Source : nous n’avons trouvé aucun dépôt public pour Gateway.",
           "Problème connu : selon le README, un plantage avant l’ouverture de la fenêtre peut survenir sous Windows avec une carte graphique dédiée quand la puce intégrée est utilisée.",
           "Confidentialité : aucune politique de confidentialité trouvée sur le site."
-        ],
-        "note": "Lu le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé NAM."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -914,6 +1019,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Selon l’annonce, Gateway 1.1.2 corrige une régression de performance processeur des modèles A2."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Neural Amp Modeler",
+        "content": [
+          "**Jouer prend quelques minutes ; entraîner votre modèle demande Python sur l’ordinateur.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’installateur Gateway pour Windows ou macOS sur la [page Gateway](https://www.neuralampmodeler.com/gateway) et installez-le.",
+          "Ouvrez l’application autonome ou chargez le plugin VST3 ou AudioUnit dans votre DAW.",
+          "Branchez la guitare via une interface audio.",
+          "Chargez un fichier de modèle (.nam) et, au besoin, un fichier de baffle dans l’emplacement cab.",
+          "Pour entraîner : installez Miniconda, lancez `pip install neural-amp-modeler`, puis tapez `nam`."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "Configuration requise",
@@ -947,11 +1066,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "columns": [
+          "Tâche",
+          "Où elle s’exécute"
+        ],
+        "rows": [
+          {
+            "Tâche": "Jouer un modèle .nam",
+            "Où elle s’exécute": "Dans le plugin ou l’application sur votre ordinateur"
+          },
+          {
+            "Tâche": "Entraînement avec l’interface (`nam`)",
+            "Où elle s’exécute": "Sur votre ordinateur ; un GPU NVIDIA ou Apple Silicon peut l’accélérer"
+          },
+          {
+            "Tâche": "Entraînement dans Google Colab",
+            "Où elle s’exécute": "Sur les serveurs de Google, avec votre audio envoyé"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Répétition :** application autonome, un modèle d’ampli, un fichier de baffle.",
+          "**Enregistrement :** plugin dans la DAW sur la piste guitare sèche, pour changer de modèle plus tard.",
+          "**Capturer votre ampli :** téléchargez le fichier de test dans l’entraîneur, réampez, exportez, cliquez sur Train."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Ces fonctions sont décrites par le développeur ; aucune n’a été testée ici.**"
+          "**Selon le développeur, Gateway prend en charge tous les types de fichiers NAM libres, dont la nouvelle architecture A2.**"
         ],
         "items": [
           "**Modèles d’amplis et de pédales** joués en temps réel dans le plugin.",
@@ -962,33 +1112,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modèles A2**, l’architecture récente moins gourmande en processeur selon le développeur."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Mauvais format à l’entraînement.** Le tutoriel demande 48 kHz, 24 bits et un rendu de même longueur que le fichier d’entrée.",
+          "**Plantage avant la fenêtre sous Windows.** Le README conseille d’affecter la carte graphique dédiée à l’application ou à la DAW.",
+          "**Routage complexe en autonome.** Le README juge le plugin dans une DAW plus fiable.",
+          "**Chercher une version Linux officielle.** Le README renvoie à un plugin LV2 tiers."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
           "**Les modèles s’exécutent dans le plugin sur votre ordinateur, le signal de guitare est donc traité en local.** Les sources lues ne contiennent ni politique de confidentialité ni indication sur l’usage du réseau.",
           "Un entraînement sur Google Colab envoie vos enregistrements au service de Google ; l’entraîneur local garde le travail sur votre machine."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum n’a ni inspecté le trafic réseau ni audité le code."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "Ce que nous n’avons pas pu vérifier",
-        "items": [
-          "**Fidélité sonore et latence.** Aucun test indépendant lu, et PromptQuorum n’en a fait aucun.",
-          "**Formats et source de Gateway.** La page de téléchargement lue ne liste pas de formats, et aucun dépôt Gateway n’a été trouvé.",
-          "**Signature des installateurs.** Non indiquée dans les sources.",
-          "**Responsable légal.** Ni mentions légales ni conditions trouvées."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "Concurrents et alternatives",
+        "title": "Neural Amp Modeler face à AIDA-X et Guitarix",
         "itemHeadings": true,
         "columns": [
           "Application",
@@ -998,25 +1142,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Application": "[iZotope Ozone](/fr/power-local-llm/izotope-ozone-review)",
-            "Plateformes": "Mac, Windows",
-            "Prix / licence": "Payant / code fermé",
-            "Différence principale": "Suite de mastering ; elle ne simule pas d’amplis guitare"
-          },
-          {
-            "Application": "[sonible smart:EQ](/fr/power-local-llm/sonible-smarteq-review)",
-            "Plateformes": "Mac, Windows",
-            "Prix / licence": "Payant / code fermé",
-            "Différence principale": "Égaliseur adaptatif ; il ne simule pas d’amplis guitare"
-          },
-          {
-            "Application": "[Ultimate Vocal Remover](/fr/power-local-llm/ultimate-vocal-remover-review)",
+            "Application": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "Plateformes": "Mac, Windows, Linux",
-            "Prix / licence": "Gratuit / MIT",
-            "Différence principale": "Séparation de voix et de pistes ; pas de simulation d’ampli"
+            "Prix / licence": "Gratuit / GPL-3.0",
+            "Différence principale": "Lecteur de modèles d’ampli libre avec chargeur de baffle ; CLAP, LV2, VST2, VST3 et autonome. Les builds ne sont pas signés, selon le README."
+          },
+          {
+            "Application": "[Guitarix](https://guitarix.org)",
+            "Plateformes": "Linux",
+            "Prix / licence": "Gratuit",
+            "Différence principale": "Ampli guitare virtuel gratuit pour Linux avec modules d’effets intégrés, sur JACK."
           }
         ],
-        "note": "Aucun n’est un simulateur d’ampli ; ce sont d’autres outils audio locaux de notre annuaire, cités pour le contexte."
+        "note": "NAM pour capturer votre matériel, AIDA-X pour un lecteur avec builds Linux, Guitarix pour un rack complet sous Linux."
       },
       "faq": {
         "id": "faq",
@@ -1050,7 +1188,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — version 1.1.2 et changements, mise à jour le 11 décembre 2026.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — plateformes, formats et limites, lus le 25 décembre 2026.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — fichiers de la version, 10 décembre 2026.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — options d’entraînement, lues le 25 décembre 2026."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — options d’entraînement, lues le 25 décembre 2026.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — consulté le 1er janvier 2027.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — consulté le 1er janvier 2027.",
+          "[Guitarix](https://guitarix.org) — consulté le 1er janvier 2027."
         ]
       },
       "relatedReading": {
@@ -1065,18 +1206,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Análisis de Neural Amp Modeler: amplificador con IA local",
-    "seoTitle": "Neural Amp Modeler: ¿Gateway o el plugin abierto?",
-    "intro": "Neural Amp Modeler (NAM) es software gratuito de código abierto que modela amplificadores y pedales de guitarra con redes neuronales, mediante un plugin en tu ordenador. Últimas versiones: Gateway 1.1.2 del 11 de diciembre de 2026, basado en el plugin 0.8.2 del 10 de diciembre de 2026. Este análisis recoge la web y los repositorios oficiales; PromptQuorum no ha instalado ni probado NAM.",
-    "metaDescription": "Neural Amp Modeler es un plugin gratuito de amplificador de guitarra con dos instaladores: Gateway desde la web y la versión abierta en GitHub.",
-    "twitterDescription": "Neural Amp Modeler es un plugin gratuito de amplificador de guitarra con dos instaladores: Gateway desde la web y la versión abierta en GitHub.",
+    "title": "Neural Amp Modeler Review: modela tu propio ampli gratis",
+    "seoTitle": "Neural Amp Modeler Review: plugin de ampli Gateway gratis",
+    "intro": "Neural Amp Modeler (NAM) es software gratuito de código abierto que modela amplificadores y pedales de guitarra con redes neuronales, mediante un plugin en tu ordenador. Últimas versiones: Gateway 1.1.2 del 11 de diciembre de 2026, basado en el plugin 0.8.2 del 10 de diciembre de 2026.",
+    "metaDescription": "Neural Amp Modeler merece la pena: modelado de amplificadores gratis y abierto. Entrena un modelo de tu ampli y tócalo en el plugin Gateway.",
+    "twitterDescription": "Neural Amp Modeler merece la pena: modelado de amplificadores gratis y abierto. Entrena un modelo de tu ampli y tócalo en el plugin Gateway.",
     "audience": "Guitarristas y bajistas que quieren simular amplificadores y pedales gratis en su ordenador y saber qué descarga elegir.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1090,16 +1231,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "descargar nam vst3",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler es un plugin gratuito de amplificador con IA local que se ofrece en dos descargas distintas.** La web ofrece Gateway, una bifurcación del mismo desarrollador, y GitHub el plugin abierto.",
+    "leadAnswerBlock": "**Neural Amp Modeler te permite crear gratis un modelo de IA de tu propio amplificador o pedal: reamplificas un archivo de prueba y el entrenador local hace el resto.** Si solo quieres tocar, carga modelos de la comunidad en Gateway, el plugin gratuito del desarrollador para Windows y macOS.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Qué descarga de Neural Amp Modeler conviene?",
-        "answer": "Gateway es el instalador al que remite el desarrollador en la web, alojado en Google Drive. El plugin abierto tiene sus propios archivos de macOS y Windows en GitHub. No encontramos un repositorio público de Gateway.",
+        "question": "¿Merece la pena Neural Amp Modeler?",
+        "answer": "Sí, si quieres sonidos de amplificador sin pagar: el software es gratuito y de código abierto, y puedes entrenar en casa modelos de tu equipo. Gateway reproduce todos los tipos de archivo NAM abiertos, incluido el diseño A2, que según el desarrollador gasta menos CPU.",
         "bullets": [
           "Gratis, con donaciones opcionales.",
           "Windows 10 (64 bits) o posterior y macOS 10.15 o posterior.",
-          "Reproduce modelos entrenados de amplificadores y pedales.",
-          "Puedes entrenar tus propios modelos."
+          "Reproduce modelos entrenados de amplificadores, pedales y pantallas.",
+          "Entrenador local con interfaz para tu equipo."
         ],
         "updatedDate": "2026-12"
       }
@@ -1122,20 +1263,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar y configurar Neural Amp Modeler",
+        "anchor": "setup"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
       },
       {
-        "label": "Flujo de datos y privacidad",
-        "anchor": "privacy"
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "Lo que no pudimos verificar",
-        "anchor": "not-verified"
+        "label": "Flujo de datos y privacidad",
+        "anchor": "privacy"
       },
       {
         "label": "Competidores y alternativas",
@@ -1197,8 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Código: no encontramos un repositorio público de Gateway.",
           "Problema conocido: según el README, en Windows puede fallar antes de abrir la ventana si hay tarjeta gráfica dedicada y se usan los gráficos integrados.",
           "Privacidad: no se encontró política de privacidad en la web."
-        ],
-        "note": "Leído el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado NAM."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -1246,6 +1398,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Según el anuncio, Gateway 1.1.2 corrige una regresión de rendimiento de CPU en los modelos A2."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar y configurar Neural Amp Modeler",
+        "content": [
+          "**Tocar lleva unos minutos; para entrenar tu propio modelo necesitas Python en el equipo.**"
+        ],
+        "numberedItems": [
+          "Descarga el instalador de Gateway para Windows o macOS desde la [página de Gateway](https://www.neuralampmodeler.com/gateway) e instálalo.",
+          "Abre la aplicación independiente o carga el plugin VST3 o AudioUnit en tu DAW.",
+          "Conecta la guitarra mediante una interfaz de audio.",
+          "Carga un archivo de modelo (.nam) y, si quieres, un archivo de pantalla en la ranura cab.",
+          "Para entrenar: instala Miniconda, ejecuta `pip install neural-amp-modeler` y escribe `nam`."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "Requisitos",
@@ -1279,11 +1445,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "columns": [
+          "Tarea",
+          "Dónde se ejecuta"
+        ],
+        "rows": [
+          {
+            "Tarea": "Tocar un modelo .nam",
+            "Dónde se ejecuta": "En el plugin o la aplicación de tu equipo"
+          },
+          {
+            "Tarea": "Entrenamiento con la interfaz (`nam`)",
+            "Dónde se ejecuta": "En tu equipo; una GPU NVIDIA o Apple Silicon pueden acelerarlo"
+          },
+          {
+            "Tarea": "Entrenamiento en Google Colab",
+            "Dónde se ejecuta": "En los servidores de Google, con tu audio subido"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Ensayo:** aplicación independiente, un modelo de ampli y un archivo de pantalla.",
+          "**Grabación:** plugin en la DAW sobre la pista de guitarra sin procesar, para cambiar de modelo después.",
+          "**Capturar tu ampli:** descarga el archivo de prueba en el entrenador, reamplifícalo, expórtalo y pulsa Train."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**El desarrollador describe estas funciones; ninguna se ha probado aquí.**"
+          "**Según el desarrollador, Gateway admite todos los tipos de archivo NAM abiertos, incluido el diseño A2 más reciente.**"
         ],
         "items": [
           "**Modelos de amplificadores y pedales** en tiempo real en el plugin.",
@@ -1294,33 +1491,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modelos A2**, el diseño nuevo con menor uso de CPU según el desarrollador."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Formato equivocado al entrenar.** El tutorial pide 48 kHz, 24 bits y un render de la misma duración que el archivo de entrada.",
+          "**Cierre en Windows antes de abrir la ventana.** El README indica asignar la tarjeta gráfica dedicada a la aplicación o la DAW.",
+          "**Rutas complejas en la versión independiente.** Según el README, el plugin dentro de una DAW es más fiable.",
+          "**Buscar una versión oficial para Linux.** El README remite a un plugin LV2 de terceros."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
           "**Los modelos se ejecutan en el plugin en tu ordenador, así que la señal de guitarra se procesa en local.** Las fuentes leídas no contienen política de privacidad ni declaración sobre el uso de red.",
           "Entrenar en Google Colab sube tus grabaciones al servicio de Google; el entrenador local mantiene el trabajo en tu equipo."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum no ha inspeccionado el tráfico de red ni auditado el código."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "Lo que no pudimos verificar",
-        "items": [
-          "**Fidelidad y latencia.** No se leyó ninguna prueba independiente y PromptQuorum no hizo ninguna.",
-          "**Formatos y código de Gateway.** La página de descarga leída no indica formatos y no hallamos repositorio de Gateway.",
-          "**Firma de los instaladores.** No consta en las fuentes.",
-          "**Responsable legal.** No se encontró aviso legal ni condiciones."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "Competidores y alternativas",
+        "title": "Neural Amp Modeler frente a AIDA-X y Guitarix",
         "itemHeadings": true,
         "columns": [
           "App",
@@ -1330,25 +1521,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[iZotope Ozone](/es/power-local-llm/izotope-ozone-review)",
-            "Plataformas": "Mac, Windows",
-            "Precio / licencia": "De pago / código cerrado",
-            "Diferencia clave": "Suite de masterización; no modela amplificadores de guitarra"
-          },
-          {
-            "App": "[sonible smart:EQ](/es/power-local-llm/sonible-smarteq-review)",
-            "Plataformas": "Mac, Windows",
-            "Precio / licencia": "De pago / código cerrado",
-            "Diferencia clave": "Ecualizador adaptativo; no modela amplificadores de guitarra"
-          },
-          {
-            "App": "[Ultimate Vocal Remover](/es/power-local-llm/ultimate-vocal-remover-review)",
+            "App": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "Plataformas": "Mac, Windows, Linux",
-            "Precio / licencia": "Gratis / MIT",
-            "Diferencia clave": "Separación de voces y pistas; no modela amplificadores"
+            "Precio / licencia": "Gratis / GPL-3.0",
+            "Diferencia clave": "Reproductor de modelos de ampli de código abierto con cargador de pantalla; CLAP, LV2, VST2, VST3 e independiente. Según el README, sus builds no están firmados."
+          },
+          {
+            "App": "[Guitarix](https://guitarix.org)",
+            "Plataformas": "Linux",
+            "Precio / licencia": "Gratis",
+            "Diferencia clave": "Amplificador virtual de guitarra gratuito para Linux con módulos de efectos, sobre JACK."
           }
         ],
-        "note": "Ninguno es un simulador de amplificador; son otras herramientas de audio local de nuestro directorio, como contexto."
+        "note": "NAM para capturar tu equipo, AIDA-X como reproductor con builds para Linux, Guitarix como rack completo en Linux."
       },
       "faq": {
         "id": "faq",
@@ -1382,7 +1567,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — versión 1.1.2 y cambios, actualizada el 11 de diciembre de 2026.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — plataformas, formatos y limitaciones, leídos el 25 de diciembre de 2026.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — archivos de la versión, 10 de diciembre de 2026.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — opciones de entrenamiento, leídas el 25 de diciembre de 2026."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — opciones de entrenamiento, leídas el 25 de diciembre de 2026.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — consultado el 1 de enero de 2027.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — consultado el 1 de enero de 2027.",
+          "[Guitarix](https://guitarix.org) — consultado el 1 de enero de 2027."
         ]
       },
       "relatedReading": {
@@ -1397,18 +1585,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Análise do Neural Amp Modeler: amplificador com IA local",
-    "seoTitle": "Neural Amp Modeler: Gateway ou o plugin de código aberto?",
-    "intro": "O Neural Amp Modeler (NAM) é um software gratuito de código aberto que modela amplificadores e pedais de guitarra com redes neurais, por meio de um plugin no computador. Versões mais recentes: Gateway 1.1.2, de 11 de dezembro de 2026, baseado no plugin 0.8.2, de 10 de dezembro de 2026. Esta análise reúne o site e os repositórios oficiais; o PromptQuorum não instalou nem testou o NAM.",
-    "metaDescription": "O Neural Amp Modeler é um plugin grátis de amplificador de guitarra com dois instaladores: o Gateway no site e a versão aberta no GitHub. Compare.",
-    "twitterDescription": "O Neural Amp Modeler é um plugin grátis de amplificador de guitarra com dois instaladores: o Gateway no site e a versão aberta no GitHub. Compare.",
+    "title": "Neural Amp Modeler Review: modele seu amplificador de graça",
+    "seoTitle": "Neural Amp Modeler Review: plugin de amp Gateway grátis",
+    "intro": "O Neural Amp Modeler (NAM) é um software gratuito de código aberto que modela amplificadores e pedais de guitarra com redes neurais, por meio de um plugin no computador. Versões mais recentes: Gateway 1.1.2, de 11 de dezembro de 2026, baseado no plugin 0.8.2, de 10 de dezembro de 2026.",
+    "metaDescription": "Neural Amp Modeler vale a pena: modelagem de amplificador grátis e de código aberto. Treine um modelo do seu amp e toque no plugin Gateway.",
+    "twitterDescription": "Neural Amp Modeler vale a pena: modelagem de amplificador grátis e de código aberto. Treine um modelo do seu amp e toque no plugin Gateway.",
     "audience": "Guitarristas e baixistas que querem simular amplificadores e pedais de graça no computador e saber qual download pegar.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1422,16 +1610,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "baixar nam vst3",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**O Neural Amp Modeler é um plugin grátis de amplificador com IA local que vem em dois downloads diferentes.** O site oferece o Gateway, um fork do mesmo desenvolvedor, e o GitHub traz o plugin aberto.",
+    "leadAnswerBlock": "**Com o Neural Amp Modeler você cria de graça um modelo de IA do seu próprio amplificador ou pedal: faça o reamp de um arquivo de teste e o treinador local faz o resto.** Se quiser só tocar, carregue modelos da comunidade no Gateway, o plugin gratuito do desenvolvedor para Windows e macOS.",
     "quickAnswerTop": {
       "pt": {
-        "question": "Qual download do Neural Amp Modeler escolher?",
-        "answer": "O Gateway é o instalador indicado pelo desenvolvedor no site, hospedado no Google Drive. O plugin aberto tem seus próprios arquivos para macOS e Windows no GitHub. Não encontramos repositório público do Gateway.",
+        "question": "Vale a pena usar o Neural Amp Modeler?",
+        "answer": "Sim, se você quer timbres de amplificador sem pagar: o software é gratuito e de código aberto, e dá para treinar em casa modelos do seu equipamento. O Gateway toca todos os tipos de arquivo NAM abertos, inclusive o formato A2, que segundo o desenvolvedor usa menos CPU.",
         "bullets": [
           "Grátis, com doações opcionais.",
-          "Windows 10 (64 bits) ou mais novo e macOS 10.15 ou mais novo.",
-          "Toca modelos treinados de amplificadores e pedais.",
-          "Dá para treinar seus próprios modelos."
+          "Windows 10 (64 bits) ou mais recente e macOS 10.15 ou mais recente.",
+          "Toca modelos treinados de amplificadores, pedais e caixas.",
+          "Treinador local com interface para o seu equipamento."
         ],
         "updatedDate": "2026-12"
       }
@@ -1454,20 +1642,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como configurar o Neural Amp Modeler",
+        "anchor": "setup"
+      },
+      {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
       },
       {
-        "label": "Fluxo de dados e privacidade",
-        "anchor": "privacy"
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "O que não conseguimos verificar",
-        "anchor": "not-verified"
+        "label": "Fluxo de dados e privacidade",
+        "anchor": "privacy"
       },
       {
         "label": "Concorrentes e alternativas",
@@ -1529,8 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Código: não encontramos repositório público do Gateway.",
           "Problema conhecido: segundo o README, no Windows pode haver falha antes de abrir a janela quando há placa de vídeo dedicada e os gráficos integrados estão em uso.",
           "Privacidade: não encontramos política de privacidade no site."
-        ],
-        "note": "Lido em 25 de dezembro de 2026; o PromptQuorum não instalou nem testou o NAM."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -1578,6 +1777,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Segundo o anúncio, o Gateway 1.1.2 corrige uma queda de desempenho de CPU em modelos A2."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o Neural Amp Modeler",
+        "content": [
+          "**Tocar leva poucos minutos; para treinar seu modelo é preciso Python no computador.**"
+        ],
+        "numberedItems": [
+          "Baixe o instalador do Gateway para Windows ou macOS na [página do Gateway](https://www.neuralampmodeler.com/gateway) e instale.",
+          "Abra o aplicativo independente ou carregue o plugin VST3 ou AudioUnit na sua DAW.",
+          "Ligue a guitarra por uma interface de áudio.",
+          "Carregue um arquivo de modelo (.nam) e, se quiser, um arquivo de caixa no slot cab.",
+          "Para treinar: instale o Miniconda, rode `pip install neural-amp-modeler` e digite `nam`."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "Requisitos",
@@ -1611,11 +1824,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "columns": [
+          "Tarefa",
+          "Onde roda"
+        ],
+        "rows": [
+          {
+            "Tarefa": "Tocar um modelo .nam",
+            "Onde roda": "No plugin ou aplicativo do seu computador"
+          },
+          {
+            "Tarefa": "Treino com a interface (`nam`)",
+            "Onde roda": "No seu computador; GPU NVIDIA ou Apple Silicon podem acelerar"
+          },
+          {
+            "Tarefa": "Treino no Google Colab",
+            "Onde roda": "Nos servidores do Google, com o seu áudio enviado"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Estudo:** aplicativo independente, um modelo de amp e um arquivo de caixa.",
+          "**Gravação:** plugin na DAW na pista da guitarra limpa, para trocar o modelo depois.",
+          "**Capturar seu amp:** baixe o arquivo de teste no treinador, faça o reamp, exporte e clique em Train."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**O desenvolvedor descreve estes recursos; nenhum foi testado aqui.**"
+          "**Segundo o desenvolvedor, o Gateway aceita todos os tipos de arquivo NAM abertos, inclusive o formato A2 mais novo.**"
         ],
         "items": [
           "**Modelos de amplificadores e pedais** em tempo real no plugin.",
@@ -1626,33 +1870,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Modelos A2**, o projeto mais novo, com menor uso de CPU segundo o desenvolvedor."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Formato errado no treino.** O tutorial pede 48 kHz, 24 bits e um render com o mesmo tamanho do arquivo de entrada.",
+          "**Travamento no Windows antes da janela.** O README manda usar a placa de vídeo dedicada no aplicativo ou na DAW.",
+          "**Roteamento complexo no aplicativo independente.** Segundo o README, o plugin numa DAW é mais confiável.",
+          "**Procurar uma versão oficial para Linux.** O README indica um plugin LV2 de terceiros."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**Os modelos rodam no plugin no seu computador, então o sinal da guitarra é processado localmente.** As fontes lidas não têm política de privacidade nem declaração sobre uso de rede.",
           "Treinar no Google Colab envia suas gravações ao serviço do Google; o treinador local mantém o trabalho na sua máquina."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "O PromptQuorum não inspecionou o tráfego de rede nem auditou o código."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "O que não conseguimos verificar",
-        "items": [
-          "**Fidelidade e latência.** Nenhum teste independente foi lido, e o PromptQuorum não fez nenhum.",
-          "**Formatos e código do Gateway.** A página de download lida não lista formatos, e não achamos repositório do Gateway.",
-          "**Assinatura dos instaladores.** Não informada nas fontes.",
-          "**Responsável legal.** Não encontramos aviso legal nem termos."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "Concorrentes e alternativas",
+        "title": "Neural Amp Modeler vs AIDA-X e Guitarix",
         "itemHeadings": true,
         "columns": [
           "App",
@@ -1662,25 +1900,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[iZotope Ozone](/pt/power-local-llm/izotope-ozone-review)",
-            "Plataformas": "Mac, Windows",
-            "Preço / licença": "Pago / código fechado",
-            "Principal diferença": "Suíte de masterização; não modela amplificadores de guitarra"
-          },
-          {
-            "App": "[sonible smart:EQ](/pt/power-local-llm/sonible-smarteq-review)",
-            "Plataformas": "Mac, Windows",
-            "Preço / licença": "Pago / código fechado",
-            "Principal diferença": "Equalizador adaptativo; não modela amplificadores de guitarra"
-          },
-          {
-            "App": "[Ultimate Vocal Remover](/pt/power-local-llm/ultimate-vocal-remover-review)",
+            "App": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "Plataformas": "Mac, Windows, Linux",
-            "Preço / licença": "Grátis / MIT",
-            "Principal diferença": "Separação de voz e faixas; não modela amplificadores"
+            "Preço / licença": "Grátis / GPL-3.0",
+            "Principal diferença": "Player de modelos de amp de código aberto com carregador de caixa; CLAP, LV2, VST2, VST3 e independente. Segundo o README, os builds não são assinados."
+          },
+          {
+            "App": "[Guitarix](https://guitarix.org)",
+            "Plataformas": "Linux",
+            "Preço / licença": "Grátis",
+            "Principal diferença": "Amplificador virtual de guitarra gratuito para Linux com módulos de efeitos, sobre JACK."
           }
         ],
-        "note": "Nenhum deles é um simulador de amplificador; são outras ferramentas de áudio local do nosso diretório, para contexto."
+        "note": "NAM para capturar seu equipamento, AIDA-X como player com builds para Linux, Guitarix como rack completo no Linux."
       },
       "faq": {
         "id": "faq",
@@ -1714,7 +1946,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — versão 1.1.2 e mudanças, atualizada em 11 de dezembro de 2026.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — plataformas, formatos e arestas, lidos em 25 de dezembro de 2026.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — arquivos da versão, 10 de dezembro de 2026.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — opções de treino, lidas em 25 de dezembro de 2026."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — opções de treino, lidas em 25 de dezembro de 2026.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — lido em 1º de janeiro de 2027.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — lido em 1º de janeiro de 2027.",
+          "[Guitarix](https://guitarix.org) — lido em 1º de janeiro de 2027."
         ]
       },
       "relatedReading": {
@@ -1729,18 +1964,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Neural Amp Modelerレビュー：ローカルAIアンプ",
-    "seoTitle": "NAMはGatewayとオープン版のどちらを選ぶ？",
-    "intro": "Neural Amp Modeler（NAM）は、ニューラルネットワークでギターアンプやペダルを再現する無料のオープンソースソフトで、PC上のプラグインで演奏します。最新版は2026年12月11日のGateway 1.1.2で、12月10日のプラグイン0.8.2がベースです。本稿は公式サイトとリポジトリをまとめたもので、PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "Neural Amp Modelerは無料のギターアンプ再現プラグインで、公式サイトのGatewayとGitHubのオープンソース版という2つのインストーラーがあります。違いを確認。",
-    "twitterDescription": "Neural Amp Modelerは無料のギターアンプ再現プラグインで、公式サイトのGatewayとGitHubのオープンソース版という2つのインストーラーがあります。違いを確認。",
+    "title": "Neural Amp Modelerレビュー：自分の音を無料で",
+    "seoTitle": "Neural Amp Modelerレビュー：無料プラグイン",
+    "intro": "Neural Amp Modeler（NAM）は、ニューラルネットワークでギターアンプやペダルを再現する無料のオープンソースソフトで、PC上のプラグインで演奏します。最新版は2026年12月11日のGateway 1.1.2で、12月10日のプラグイン0.8.2がベースです。",
+    "metaDescription": "Neural Amp Modelerは試す価値あり。無料のオープンソースで、自分のアンプやペダルのモデルを学習し、Gatewayプラグインで演奏できます。",
+    "twitterDescription": "Neural Amp Modelerは試す価値あり。無料のオープンソースで、自分のアンプやペダルのモデルを学習し、Gatewayプラグインで演奏できます。",
     "audience": "無料でアンプやエフェクターをPC上で再現したく、どれをダウンロードすべきか知りたいギタリストとベーシスト。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1754,16 +1989,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nam vst3 ダウンロード",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modelerは無料のローカルAIアンプ再現プラグインで、2種類のダウンロードがあります。** 公式サイトは同じ開発者のフォーク版Gatewayを、GitHubはオープンソース版を配布しています。",
+    "leadAnswerBlock": "**Neural Amp Modelerなら、テスト音源を1本リアンプするだけで、自分のアンプやペダルのAIモデルをローカル学習ツールで無料で作れます。** 演奏だけなら、開発者の無料プラグインGateway（Windows・macOS）にコミュニティのモデルを読み込みます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "Neural Amp Modelerはどれをダウンロードすべきですか。",
-        "answer": "開発者がサイトで案内しているのはGoogle Driveに置かれたGatewayです。オープンソース版はGitHubにmacOSとWindows用の配布物があります。Gatewayの公開ソースは見当たりませんでした。",
+        "question": "Neural Amp Modelerは使う価値がありますか。",
+        "answer": "お金をかけずにアンプの音が欲しいなら、あります。無料のオープンソースで、手持ちの機材のモデルを自宅で学習できます。Gatewayは公開されているNAMの全ファイル形式に対応し、開発者によるとCPU負荷の低いA2方式も再生できます。",
         "bullets": [
           "無料。寄付は任意。",
           "Windows 10（64ビット）以降とmacOS 10.15以降。",
-          "学習済みのアンプやペダルのモデルを再生。",
-          "自分のモデルも学習可能。"
+          "学習済みのアンプ・ペダル・キャビのモデルを再生。",
+          "自分の機材向けのローカルGUI学習ツール。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1786,20 +2021,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Neural Amp Modelerの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "動作要件",
         "anchor": "requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
       },
       {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
       },
       {
-        "label": "データの流れとプライバシー",
-        "anchor": "privacy"
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "確認できなかったこと",
-        "anchor": "not-verified"
+        "label": "データの流れとプライバシー",
+        "anchor": "privacy"
       },
       {
         "label": "競合と代替手段",
@@ -1861,8 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ソース：Gatewayの公開リポジトリは見当たりませんでした。",
           "既知の問題：READMEによると、専用グラフィックボードがあるWindowsで内蔵グラフィックを使うと、画面が出る前に落ちる場合があります。",
           "プライバシー：サイトにプライバシーポリシーは見当たりません。"
-        ],
-        "note": "2026年12月25日に確認。PromptQuorumはNAMを導入もテストもしていません。"
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -1910,6 +2156,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "告知によると、Gateway 1.1.2はA2モデルのCPU性能の低下を修正しています。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "Neural Amp Modelerの導入手順",
+        "content": [
+          "**演奏は数分で始められます。自分のモデルの学習にはPythonが必要です。**"
+        ],
+        "numberedItems": [
+          "[Gatewayのページ](https://www.neuralampmodeler.com/gateway)からWindowsかmacOS用のインストーラーを入手して導入します。",
+          "単体アプリを開くか、DAWでVST3またはAudioUnitプラグインを読み込みます。",
+          "オーディオインターフェース経由でギターをつなぎます。",
+          "モデルファイル（.nam）を読み込み、必要ならキャビ枠にキャビのファイルを入れます。",
+          "学習する場合はMinicondaを入れ、`pip install neural-amp-modeler`を実行して`nam`と入力します。"
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "動作要件",
@@ -1943,11 +2203,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "columns": [
+          "作業",
+          "実行場所"
+        ],
+        "rows": [
+          {
+            "作業": ".namモデルの演奏",
+            "実行場所": "PC上のプラグインまたはアプリ"
+          },
+          {
+            "作業": "GUI学習ツール（`nam`）での学習",
+            "実行場所": "PC上。NVIDIA GPUやApple Siliconで高速化できます"
+          },
+          {
+            "作業": "Google Colabでの学習",
+            "実行場所": "Googleのサーバー上。音声をアップロードします"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**練習：**単体アプリにアンプモデルとキャビのファイルを1つずつ。",
+          "**録音：**DAWで素のギタートラックに挿せば、後からモデルを差し替えられます。",
+          "**自分のアンプを取り込む：**学習ツールからテスト音源を入手し、リアンプして書き出し、Trainを押します。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下は開発者の説明で、当サイトでは未テストです。**"
+          "**開発者によると、Gatewayは最新のA2方式を含むオープンソースNAMの全ファイル形式に対応します。**"
         ],
         "items": [
           "**アンプとペダルのモデル**をプラグインでリアルタイム再生。",
@@ -1958,33 +2249,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A2モデル：**開発者によるとCPU負荷の低い新方式。"
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**学習用の形式違い。**手順書は48 kHz・24ビット、入力ファイルと同じ長さの書き出しを求めています。",
+          "**Windowsで画面が出る前に落ちる。**READMEはアプリやDAWに専用グラフィックボードを使わせる方法を案内しています。",
+          "**単体アプリでの複雑な配線。**READMEはDAW内のプラグインの方が安定するとしています。",
+          "**公式のLinux版を探す。**READMEは第三者のLV2プラグインを案内しています。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
           "**モデルはPC上のプラグイン内で動くため、ギター信号はローカルで処理されます。** 確認した情報源にはプライバシーポリシーも通信に関する記述もありません。",
           "Google Colabで学習すると録音がGoogleのサービスにアップロードされます。ローカルの学習ツールなら自分のPC内で完結します。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorumは通信の確認もコードの監査もしていません。"
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "確認できなかったこと",
-        "items": [
-          "**再現度と遅延。**独立した測定は確認しておらず、当サイトも行っていません。",
-          "**Gatewayの形式とソース。**確認したダウンロードページに形式の記載はなく、リポジトリもありません。",
-          "**インストーラーの署名。**情報源に記載がありません。",
-          "**運営者情報。**特定商取引表示や利用規約は見当たりません。"
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "競合と代替手段",
+        "title": "Neural Amp ModelerとAIDA-X・Guitarixの比較",
         "itemHeadings": true,
         "columns": [
           "アプリ",
@@ -1994,25 +2279,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "アプリ": "[iZotope Ozone](/ja/power-local-llm/izotope-ozone-review)",
-            "対応環境": "Mac, Windows",
-            "価格・ライセンス": "有料／非公開ソース",
-            "主な違い": "マスタリング用プラグイン集。ギターアンプは再現しません"
-          },
-          {
-            "アプリ": "[sonible smart:EQ](/ja/power-local-llm/sonible-smarteq-review)",
-            "対応環境": "Mac, Windows",
-            "価格・ライセンス": "有料／非公開ソース",
-            "主な違い": "適応型イコライザー。ギターアンプは再現しません"
-          },
-          {
-            "アプリ": "[Ultimate Vocal Remover](/ja/power-local-llm/ultimate-vocal-remover-review)",
+            "アプリ": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "対応環境": "Mac, Windows, Linux",
-            "価格・ライセンス": "無料／MIT",
-            "主な違い": "ボーカルとステムの分離。アンプ再現はしません"
+            "価格・ライセンス": "無料 / GPL-3.0",
+            "主な違い": "キャビ読み込み付きのオープンソースのアンプモデルプレーヤー。CLAP、LV2、VST2、VST3、単体版。READMEによるとビルドは未署名です。"
+          },
+          {
+            "アプリ": "[Guitarix](https://guitarix.org)",
+            "対応環境": "Linux",
+            "価格・ライセンス": "無料",
+            "主な違い": "JACK上で動くLinux向けの無料仮想ギターアンプ。エフェクトモジュール内蔵。"
           }
         ],
-        "note": "いずれもアンプ再現ソフトではありません。参考として当サイトの一覧にある別のローカル音声ツールを挙げています。"
+        "note": "自分の機材を取り込むならNAM、Linux版もあるプレーヤーならAIDA-X、Linuxでアンプと効果器を一式そろえるならGuitarixです。"
       },
       "faq": {
         "id": "faq",
@@ -2046,7 +2325,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — バージョン1.1.2と変更点。2026年12月11日更新。",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — 対応環境、形式、注意点。2026年12月25日確認。",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — 配布ファイル。2026年12月10日。",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — 学習の方法。2026年12月25日確認。"
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — 学習の方法。2026年12月25日確認。",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — 2027年1月1日確認。",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — 2027年1月1日確認。",
+          "[Guitarix](https://guitarix.org) — 2027年1月1日確認。"
         ]
       },
       "relatedReading": {
@@ -2061,18 +2343,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Neural Amp Modeler 评测：免费的本地 AI 音箱模拟",
-    "seoTitle": "Neural Amp Modeler：Gateway 还是开源版",
-    "intro": "Neural Amp Modeler（NAM）是免费开源软件，用神经网络模拟吉他音箱和单块效果器，通过电脑上的插件演奏。最新版本为 2026 年 12 月 11 日的 Gateway 1.1.2，基于 12 月 10 日的插件 0.8.2。本评测依据官网和代码仓库；PromptQuorum 未安装或测试过 NAM。",
-    "metaDescription": "Neural Amp Modeler 是免费的吉他音箱模拟插件，有两个安装包：官网的 Gateway 与 GitHub 上的开源版本。下载前请先了解两者的区别和系统要求。",
-    "twitterDescription": "Neural Amp Modeler 是免费的吉他音箱模拟插件，有两个安装包：官网的 Gateway 与 GitHub 上的开源版本。下载前请先了解两者的区别和系统要求。",
+    "title": "Neural Amp Modeler 评测：免费建模自己的音箱",
+    "seoTitle": "Neural Amp Modeler 评测：免费插件",
+    "intro": "Neural Amp Modeler（NAM）是免费开源软件，用神经网络模拟吉他音箱和单块效果器，通过电脑上的插件演奏。最新版本为 2026 年 12 月 11 日的 Gateway 1.1.2，基于 12 月 10 日的插件 0.8.2。",
+    "metaDescription": "Neural Amp Modeler 值得一试：免费开源的音箱建模。为自己的音箱或效果器训练模型，并在 Gateway 插件中演奏。",
+    "twitterDescription": "Neural Amp Modeler 值得一试：免费开源的音箱建模。为自己的音箱或效果器训练模型，并在 Gateway 插件中演奏。",
     "audience": "想在电脑上免费模拟音箱和效果器，并希望知道该下载哪一个版本的吉他手和贝斯手。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2086,16 +2368,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nam vst3 下载",
       "neural amp modeler 训练"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler 是免费的本地 AI 音箱模拟插件，有两种不同的下载版本。** 官网提供同一开发者的分支版 Gateway，GitHub 提供开源插件。",
+    "leadAnswerBlock": "**Neural Amp Modeler 让你免费为自己的音箱或效果器制作 AI 模型：把一段测试音频做 reamp，本地训练器完成其余工作。** 只想弹奏的话，在开发者的免费插件 Gateway（Windows 和 macOS）中载入社区模型即可。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Neural Amp Modeler 该下载哪个版本？",
-        "answer": "开发者在官网指向的是存放在 Google Drive 上的 Gateway。开源插件在 GitHub 上有自己的 macOS 和 Windows 文件。我们未找到 Gateway 的公开源码仓库。",
+        "question": "Neural Amp Modeler 值得用吗？",
+        "answer": "如果你想免费获得音箱音色，值得：软件免费开源，可以在家为自己的设备训练模型。Gateway 支持所有开源 NAM 文件类型，包括据开发者称 CPU 占用更低的 A2 架构。",
         "bullets": [
-          "免费，捐赠自愿。",
-          "支持 Windows 10（64 位）及以上和 macOS 10.15 及以上。",
-          "播放已训练的音箱和效果器模型。",
-          "可以训练自己的模型。"
+          "免费，可自愿捐赠。",
+          "Windows 10（64 位）或更高版本，macOS 10.15 或更高版本。",
+          "播放训练好的音箱、效果器和箱体模型。",
+          "带图形界面的本地训练器。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2118,20 +2400,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何设置 Neural Amp Modeler",
+        "anchor": "setup"
+      },
+      {
         "label": "系统要求",
         "anchor": "requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
         "label": "来源确认的功能",
         "anchor": "key-features"
       },
       {
-        "label": "数据流向与隐私",
-        "anchor": "privacy"
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "我们无法核实的内容",
-        "anchor": "not-verified"
+        "label": "数据流向与隐私",
+        "anchor": "privacy"
       },
       {
         "label": "同类产品与替代方案",
@@ -2193,8 +2487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "源码：未找到 Gateway 的公开仓库。",
           "已知问题：README 称，在装有独立显卡但使用集成显卡的 Windows 上，可能在窗口出现前崩溃。",
           "隐私：官网未找到隐私政策。"
-        ],
-        "note": "读取于 2026 年 12 月 25 日；PromptQuorum 未安装或测试 NAM。"
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -2242,6 +2535,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "公告称 Gateway 1.1.2 修复了 A2 模型的 CPU 性能回退。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 Neural Amp Modeler",
+        "content": [
+          "**弹奏几分钟即可开始；训练自己的模型需要电脑上有 Python。**"
+        ],
+        "numberedItems": [
+          "从 [Gateway 页面](https://www.neuralampmodeler.com/gateway)下载 Windows 或 macOS 安装程序并安装。",
+          "打开独立应用，或在 DAW 中加载 VST3 或 AudioUnit 插件。",
+          "通过音频接口连接吉他。",
+          "载入模型文件（.nam），需要时在 cab 插槽载入箱体文件。",
+          "训练模型：安装 Miniconda，运行 `pip install neural-amp-modeler`，然后输入 `nam`。"
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "系统要求",
@@ -2275,11 +2582,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "任务",
+          "运行位置"
+        ],
+        "rows": [
+          {
+            "任务": "播放 .nam 模型",
+            "运行位置": "电脑上的插件或应用"
+          },
+          {
+            "任务": "用图形训练器（`nam`）训练",
+            "运行位置": "你的电脑；NVIDIA GPU 或 Apple Silicon 可加速"
+          },
+          {
+            "任务": "在 Google Colab 训练",
+            "运行位置": "Google 服务器，需上传音频"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**练琴：**独立应用，加一个音箱模型和一个箱体文件。",
+          "**录音：**在 DAW 的干声吉他轨上挂插件，之后可随时换模型。",
+          "**采集自己的音箱：**在训练器中下载测试文件，reamp 并导出，点击 Train。"
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "来源确认的功能",
         "content": [
-          "**以下功能为开发者描述，本站均未测试。**"
+          "**据开发者称，Gateway 支持所有开源 NAM 文件类型，包括最新的 A2 架构。**"
         ],
         "items": [
           "**音箱和效果器模型：**在插件中实时演奏。",
@@ -2290,33 +2628,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A2 模型：**开发者称 CPU 占用更低的新结构。"
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**训练音频格式不对。**教程要求 48 kHz、24 位，导出长度与输入文件一致。",
+          "**Windows 上窗口出现前崩溃。**README 建议让应用或 DAW 使用独立显卡。",
+          "**在独立版里做复杂路由。**README 称在 DAW 中使用插件更可靠。",
+          "**寻找官方 Linux 版。**README 指向第三方 LV2 插件。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
           "**模型在电脑上的插件内运行，因此吉他信号在本地处理。** 所读资料中没有隐私政策，也没有关于联网的说明。",
           "在 Google Colab 上训练会把录音上传到 Google 的服务；本地训练器则在自己的电脑上完成。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum 未检查网络流量，也未审计代码。"
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "我们无法核实的内容",
-        "items": [
-          "**还原度与延迟。**未阅读到独立评测，本站也未做过。",
-          "**Gateway 的格式与源码。**所读下载页未列出插件格式，也未找到 Gateway 仓库。",
-          "**安装包签名。**资料未说明。",
-          "**运营主体。**未找到法律声明或使用条款。"
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "同类产品与替代方案",
+        "title": "Neural Amp Modeler 对比 AIDA-X 与 Guitarix",
         "itemHeadings": true,
         "columns": [
           "应用",
@@ -2326,25 +2658,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "应用": "[iZotope Ozone](/zh/power-local-llm/izotope-ozone-review)",
-            "平台": "Mac, Windows",
-            "价格／许可证": "付费／闭源",
-            "主要区别": "母带处理插件套装；不模拟吉他音箱"
-          },
-          {
-            "应用": "[sonible smart:EQ](/zh/power-local-llm/sonible-smarteq-review)",
-            "平台": "Mac, Windows",
-            "价格／许可证": "付费／闭源",
-            "主要区别": "自适应均衡器插件；不模拟吉他音箱"
-          },
-          {
-            "应用": "[Ultimate Vocal Remover](/zh/power-local-llm/ultimate-vocal-remover-review)",
+            "应用": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "平台": "Mac, Windows, Linux",
-            "价格／许可证": "免费／MIT",
-            "主要区别": "人声与分轨分离；不模拟音箱"
+            "价格／许可证": "免费 / GPL-3.0",
+            "主要区别": "开源音箱模型播放器，带箱体载入；支持 CLAP、LV2、VST2、VST3 和独立版。README 称其安装包未签名。"
+          },
+          {
+            "应用": "[Guitarix](https://guitarix.org)",
+            "平台": "Linux",
+            "价格／许可证": "免费",
+            "主要区别": "基于 JACK 的免费 Linux 虚拟吉他音箱，内置效果模块。"
           }
         ],
-        "note": "它们都不是音箱模拟器，只是本站目录中的其他本地音频工具，仅供参考。"
+        "note": "想采集自己的设备选 NAM，想要带 Linux 版本的播放器选 AIDA-X，想要完整的 Linux 音箱与效果机架选 Guitarix。"
       },
       "faq": {
         "id": "faq",
@@ -2378,7 +2704,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — 版本 1.1.2 及改动，2026 年 12 月 11 日更新。",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — 平台、格式与已知问题，读取于 2026 年 12 月 25 日。",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — 发布文件，2026 年 12 月 10 日。",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — 训练方式，读取于 2026 年 12 月 25 日。"
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — 训练方式，读取于 2026 年 12 月 25 日。",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — 2027年1月1日查阅。",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — 2027年1月1日查阅。",
+          "[Guitarix](https://guitarix.org) — 2027年1月1日查阅。"
         ]
       },
       "relatedReading": {
@@ -2393,18 +2722,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "مراجعة Neural Amp Modeler: مضخم بذكاء اصطناعي محلي",
-    "seoTitle": "Neural Amp Modeler: ‏Gateway أم الإضافة مفتوحة المصدر؟",
-    "intro": "Neural Amp Modeler ‏(NAM) برنامج مجاني مفتوح المصدر يحاكي مضخمات الغيتار ودواساته بالشبكات العصبية عبر إضافة على حاسوبك. أحدث الإصدارات: Gateway 1.1.2 بتاريخ 11 ديسمبر 2026، وهو مبني على الإضافة 0.8.2 بتاريخ 10 ديسمبر 2026. تنقل هذه المراجعة ما في الموقع والمستودعات الرسمية؛ لم يثبّت PromptQuorum البرنامج ولم يختبره.",
-    "metaDescription": "Neural Amp Modeler إضافة مجانية لمحاكاة مضخمات الغيتار بمثبّتين: Gateway من الموقع ونسخة مفتوحة المصدر على GitHub. قارن بينهما.",
-    "twitterDescription": "Neural Amp Modeler إضافة مجانية لمحاكاة مضخمات الغيتار بمثبّتين: Gateway من الموقع ونسخة مفتوحة المصدر على GitHub. قارن بينهما.",
+    "title": "مراجعة Neural Amp Modeler: حاكِ مضخمك مجاناً",
+    "seoTitle": "مراجعة Neural Amp Modeler: إضافة Gateway المجانية",
+    "intro": "Neural Amp Modeler ‏(NAM) برنامج مجاني مفتوح المصدر يحاكي مضخمات الغيتار ودواساته بالشبكات العصبية عبر إضافة على حاسوبك. أحدث الإصدارات: Gateway 1.1.2 بتاريخ 11 ديسمبر 2026، وهو مبني على الإضافة 0.8.2 بتاريخ 10 ديسمبر 2026.",
+    "metaDescription": "Neural Amp Modeler يستحق التجربة: محاكاة مضخمات مجانية ومفتوحة المصدر. درّب نموذجاً لمضخمك أو دواستك واعزفه في إضافة Gateway.",
+    "twitterDescription": "Neural Amp Modeler يستحق التجربة: محاكاة مضخمات مجانية ومفتوحة المصدر. درّب نموذجاً لمضخمك أو دواستك واعزفه في إضافة Gateway.",
     "audience": "عازفو الغيتار والباص الذين يريدون محاكاة المضخمات والدواسات مجاناً على الحاسوب ومعرفة أي تنزيل يختارون.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2418,16 +2747,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "تنزيل nam vst3",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler إضافة مجانية لمحاكاة المضخمات بذكاء اصطناعي محلي تأتي بتنزيلين مختلفين.** يقدّم الموقع Gateway، وهي تفريعة من المطوّر نفسه، ويحمل GitHub الإضافة مفتوحة المصدر.",
+    "leadAnswerBlock": "**يتيح لك Neural Amp Modeler صنع نموذج ذكاء اصطناعي مجاني لمضخمك أو دواستك: أعد تمرير ملف اختبار واحد عبر الجهاز ويتولى المدرّب المحلي الباقي.** وللعزف فقط حمّل نماذج المجتمع في Gateway، إضافة المطوّر المجانية لنظامي Windows وmacOS.",
     "quickAnswerTop": {
       "ar": {
-        "question": "أي تنزيل من Neural Amp Modeler تختار؟",
-        "answer": "Gateway هو المثبّت الذي يشير إليه المطوّر في الموقع وتستضيفه Google Drive. للإضافة المفتوحة ملفاتها الخاصة لـ macOS وWindows على GitHub. لم نجد مستودع شيفرة عاماً لـ Gateway.",
+        "question": "هل يستحق Neural Amp Modeler الاستخدام؟",
+        "answer": "نعم إن أردت أصوات المضخمات دون دفع: البرنامج مجاني ومفتوح المصدر، ويمكنك تدريب نماذج لأجهزتك في البيت. يشغّل Gateway كل أنواع ملفات NAM المفتوحة، ومنها بنية A2 التي تستهلك المعالج أقل بحسب المطوّر.",
         "bullets": [
           "مجاني، والتبرع اختياري.",
           "Windows 10 (64 بت) أو أحدث وmacOS 10.15 أو أحدث.",
-          "يشغّل نماذج مدرّبة للمضخمات والدواسات.",
-          "يمكنك تدريب نماذجك."
+          "يشغّل نماذج مدرّبة للمضخمات والدواسات والصناديق.",
+          "مدرّب محلي بواجهة رسومية لأجهزتك."
         ],
         "updatedDate": "2026-12"
       }
@@ -2450,20 +2779,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد Neural Amp Modeler",
+        "anchor": "setup"
+      },
+      {
         "label": "المتطلبات",
         "anchor": "requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
       },
       {
         "label": "ميزات أكدتها المصادر",
         "anchor": "key-features"
       },
       {
-        "label": "تدفق البيانات والخصوصية",
-        "anchor": "privacy"
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "ما لم نتمكن من التحقق منه",
-        "anchor": "not-verified"
+        "label": "تدفق البيانات والخصوصية",
+        "anchor": "privacy"
       },
       {
         "label": "المنافسون والبدائل",
@@ -2525,8 +2866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الشيفرة: لم نجد مستودعاً عاماً لـ Gateway.",
           "مشكلة معروفة: يذكر README أن تعطلاً قبل ظهور النافذة قد يحدث على Windows مع بطاقة رسوميات مستقلة حين تُستخدم الرسوميات المدمجة.",
           "الخصوصية: لم نجد سياسة خصوصية في الموقع."
-        ],
-        "note": "قُرئت المصادر في 25 ديسمبر 2026؛ لم يثبّت PromptQuorum البرنامج ولم يختبره."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -2574,6 +2914,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "بحسب الإعلان، يصلح Gateway 1.1.2 تراجعاً في أداء المعالج في نماذج A2."
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد Neural Amp Modeler",
+        "content": [
+          "**العزف يبدأ خلال دقائق، أما تدريب نموذجك فيحتاج إلى Python على حاسوبك.**"
+        ],
+        "numberedItems": [
+          "نزّل مثبّت Gateway لنظام Windows أو macOS من [صفحة Gateway](https://www.neuralampmodeler.com/gateway) وثبّته.",
+          "افتح التطبيق المستقل أو حمّل إضافة VST3 أو AudioUnit في محطة العمل الصوتية.",
+          "صِل الغيتار عبر واجهة صوتية.",
+          "حمّل ملف نموذج (.nam)، ومعه عند الحاجة ملف صندوق في خانة cab.",
+          "للتدريب: ثبّت Miniconda ثم نفّذ `pip install neural-amp-modeler` واكتب `nam`."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "المتطلبات",
@@ -2607,11 +2961,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "المهمة",
+          "مكان التنفيذ"
+        ],
+        "rows": [
+          {
+            "المهمة": "عزف نموذج .nam",
+            "مكان التنفيذ": "في الإضافة أو التطبيق على حاسوبك"
+          },
+          {
+            "المهمة": "التدريب بالمدرّب الرسومي (`nam`)",
+            "مكان التنفيذ": "على حاسوبك، وقد يسرّعه معالج NVIDIA الرسومي أو Apple Silicon"
+          },
+          {
+            "المهمة": "التدريب في Google Colab",
+            "مكان التنفيذ": "على خوادم Google بعد رفع تسجيلك"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**التمرين:** التطبيق المستقل مع نموذج مضخم وملف صندوق.",
+          "**التسجيل:** الإضافة على مسار الغيتار الخام في محطة العمل، فتستطيع تبديل النموذج لاحقاً.",
+          "**التقاط مضخمك:** نزّل ملف الاختبار من المدرّب، مرّره عبر المضخم، صدّره واضغط Train."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "ميزات أكدتها المصادر",
         "content": [
-          "**هذه الميزات بحسب وصف المطوّر، ولم تُختبر هنا.**"
+          "**بحسب المطوّر، يدعم Gateway كل أنواع ملفات NAM المفتوحة، ومنها بنية A2 الأحدث.**"
         ],
         "items": [
           "**نماذج المضخمات والدواسات** تعمل آنياً داخل الإضافة.",
@@ -2622,33 +3007,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**نماذج A2**، التصميم الأحدث الأقل استهلاكاً للمعالج بحسب المطوّر."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**صيغة خاطئة عند التدريب.** يطلب الدليل 48 kHz و24 بت وملفاً ناتجاً بطول ملف الإدخال.",
+          "**تعطل قبل ظهور النافذة على Windows.** ينصح README بتوجيه التطبيق أو محطة العمل إلى بطاقة الرسوميات المستقلة.",
+          "**توجيه معقد في التطبيق المستقل.** بحسب README الإضافة داخل محطة العمل أوثق.",
+          "**البحث عن نسخة Linux رسمية.** يشير README إلى إضافة LV2 من طرف ثالث."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**تعمل النماذج داخل الإضافة على حاسوبك، فتُعالَج إشارة الغيتار محلياً.** لا تتضمن المصادر المقروءة سياسة خصوصية ولا بياناً عن استخدام الشبكة.",
           "التدريب على Google Colab يرفع تسجيلاتك إلى خدمة Google، أما أداة التدريب المحلية فتبقي العمل على جهازك."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "لم يفحص PromptQuorum حركة الشبكة ولم يدقق الشيفرة."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "ما لم نتمكن من التحقق منه",
-        "items": [
-          "**دقة الصوت والتأخير.** لم نقرأ اختباراً مستقلاً ولم يجرِ PromptQuorum اختباراً.",
-          "**صيغ Gateway وشيفرته.** لا تذكر صفحة التنزيل الصيغ، ولم نجد مستودعاً لـ Gateway.",
-          "**توقيع المثبّتات.** غير مذكور في المصادر.",
-          "**الجهة المشغّلة قانونياً.** لم نجد بياناً قانونياً أو شروط استخدام."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "المنافسون والبدائل",
+        "title": "Neural Amp Modeler مقابل AIDA-X وGuitarix",
         "itemHeadings": true,
         "columns": [
           "التطبيق",
@@ -2658,25 +3037,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "التطبيق": "[iZotope Ozone](/ar/power-local-llm/izotope-ozone-review)",
-            "المنصات": "Mac, Windows",
-            "السعر / الترخيص": "مدفوع / مغلق المصدر",
-            "الفرق الأساسي": "حزمة إضافات للماسترينغ؛ لا تحاكي مضخمات الغيتار"
-          },
-          {
-            "التطبيق": "[sonible smart:EQ](/ar/power-local-llm/sonible-smarteq-review)",
-            "المنصات": "Mac, Windows",
-            "السعر / الترخيص": "مدفوع / مغلق المصدر",
-            "الفرق الأساسي": "معادل صوت تكيفي؛ لا يحاكي مضخمات الغيتار"
-          },
-          {
-            "التطبيق": "[Ultimate Vocal Remover](/ar/power-local-llm/ultimate-vocal-remover-review)",
+            "التطبيق": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "المنصات": "Mac, Windows, Linux",
-            "السعر / الترخيص": "مجاني / MIT",
-            "الفرق الأساسي": "فصل الغناء والمسارات؛ لا يحاكي المضخمات"
+            "السعر / الترخيص": "مجاني / GPL-3.0",
+            "الفرق الأساسي": "مشغّل مفتوح المصدر لنماذج المضخمات مع محمّل صناديق، بصيغ CLAP وLV2 وVST2 وVST3 وتطبيق مستقل. بحسب README حزمه غير موقّعة."
+          },
+          {
+            "التطبيق": "[Guitarix](https://guitarix.org)",
+            "المنصات": "Linux",
+            "السعر / الترخيص": "مجاني",
+            "الفرق الأساسي": "مضخم غيتار افتراضي مجاني لنظام Linux بوحدات مؤثرات مدمجة، يعمل فوق JACK."
           }
         ],
-        "note": "ليس أي منها محاكي مضخمات؛ إنها أدوات صوت محلية أخرى في دليلنا ذُكرت للسياق."
+        "note": "اختر NAM لالتقاط أجهزتك، وAIDA-X مشغّلاً يتوفر لنظام Linux، وGuitarix رفّاً كاملاً للمضخمات والمؤثرات على Linux."
       },
       "faq": {
         "id": "faq",
@@ -2710,7 +3083,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — الإصدار 1.1.2 والتغييرات، حُدّث في 11 ديسمبر 2026.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — المنصات والصيغ والعيوب، قُرئت في 25 ديسمبر 2026.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — ملفات الإصدار، 10 ديسمبر 2026.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — خيارات التدريب، قُرئت في 25 ديسمبر 2026."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — خيارات التدريب، قُرئت في 25 ديسمبر 2026.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — قُرئ في 1 يناير 2027.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — قُرئ في 1 يناير 2027.",
+          "[Guitarix](https://guitarix.org) — قُرئ في 1 يناير 2027."
         ]
       },
       "relatedReading": {
@@ -2725,18 +3101,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Neural Amp Modeler 리뷰: 로컬 AI 앰프 플러그인",
-    "seoTitle": "Neural Amp Modeler: Gateway와 오픈소스 중 선택",
-    "intro": "Neural Amp Modeler(NAM)는 신경망으로 기타 앰프와 페달을 모델링하는 무료 오픈소스 소프트웨어로, 컴퓨터의 플러그인으로 연주합니다. 최신 버전은 2026년 12월 11일의 Gateway 1.1.2이며 12월 10일의 플러그인 0.8.2를 기반으로 합니다. 이 리뷰는 공식 사이트와 저장소를 정리한 것이며 PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "Neural Amp Modeler는 무료 기타 앰프 모델링 플러그인으로, 공식 사이트의 Gateway와 GitHub의 오픈소스 버전 두 설치 파일이 있습니다. 차이를 확인하세요.",
-    "twitterDescription": "Neural Amp Modeler는 무료 기타 앰프 모델링 플러그인으로, 공식 사이트의 Gateway와 GitHub의 오픈소스 버전 두 설치 파일이 있습니다. 차이를 확인하세요.",
+    "title": "Neural Amp Modeler 리뷰: 내 앰프 무료 모델링",
+    "seoTitle": "Neural Amp Modeler 리뷰: 무료 앰프 플러그인",
+    "intro": "Neural Amp Modeler(NAM)는 신경망으로 기타 앰프와 페달을 모델링하는 무료 오픈소스 소프트웨어로, 컴퓨터의 플러그인으로 연주합니다. 최신 버전은 2026년 12월 11일의 Gateway 1.1.2이며 12월 10일의 플러그인 0.8.2를 기반으로 합니다.",
+    "metaDescription": "Neural Amp Modeler는 써 볼 만합니다. 무료 오픈소스이며, 내 앰프나 페달의 모델을 학습해 Gateway 플러그인으로 연주할 수 있습니다.",
+    "twitterDescription": "Neural Amp Modeler는 써 볼 만합니다. 무료 오픈소스이며, 내 앰프나 페달의 모델을 학습해 Gateway 플러그인으로 연주할 수 있습니다.",
     "audience": "컴퓨터에서 앰프와 페달을 무료로 재현하고 어떤 파일을 받아야 할지 알고 싶은 기타·베이스 연주자.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2750,16 +3126,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "nam vst3 다운로드",
       "neural amp modeler trainer"
     ],
-    "leadAnswerBlock": "**Neural Amp Modeler는 두 가지 다운로드로 제공되는 무료 로컬 AI 앰프 모델링 플러그인입니다.** 사이트는 같은 개발자의 포크인 Gateway를, GitHub는 오픈소스 플러그인을 제공합니다.",
+    "leadAnswerBlock": "**Neural Amp Modeler를 쓰면 테스트 파일 하나를 리앰핑해 내 앰프나 페달의 AI 모델을 로컬 트레이너로 무료로 만들 수 있습니다.** 연주만 하려면 개발자의 무료 플러그인 Gateway(Windows, macOS)에 커뮤니티 모델을 불러오면 됩니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Neural Amp Modeler는 어떤 것을 받아야 하나요?",
-        "answer": "개발자가 사이트에서 안내하는 것은 Google Drive에 올려 둔 Gateway입니다. 오픈소스 플러그인은 GitHub에 macOS와 Windows 파일이 따로 있습니다. Gateway의 공개 소스 저장소는 찾지 못했습니다.",
+        "question": "Neural Amp Modeler는 쓸 만합니까?",
+        "answer": "비용 없이 앰프 톤을 원한다면 그렇습니다. 무료 오픈소스이며 집에서 내 장비의 모델을 학습할 수 있습니다. Gateway는 공개된 NAM 파일 형식을 모두 재생하며, 개발자에 따르면 CPU를 덜 쓰는 A2 구조도 지원합니다.",
         "bullets": [
           "무료이며 기부는 선택입니다.",
           "Windows 10(64비트) 이상, macOS 10.15 이상.",
-          "학습된 앰프·페달 모델을 재생합니다.",
-          "직접 모델을 학습할 수 있습니다."
+          "학습된 앰프, 페달, 캐비닛 모델을 재생합니다.",
+          "내 장비를 위한 로컬 GUI 트레이너가 있습니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -2782,20 +3158,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Neural Amp Modeler 설정 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "요구 사항",
         "anchor": "requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
       },
       {
         "label": "출처로 확인한 기능",
         "anchor": "key-features"
       },
       {
-        "label": "데이터 흐름과 개인정보",
-        "anchor": "privacy"
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
-        "label": "확인하지 못한 점",
-        "anchor": "not-verified"
+        "label": "데이터 흐름과 개인정보",
+        "anchor": "privacy"
       },
       {
         "label": "경쟁 도구와 대안",
@@ -2857,8 +3245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "소스: Gateway의 공개 저장소는 찾지 못했습니다.",
           "알려진 문제: README에 따르면 전용 그래픽 카드가 있는 Windows에서 내장 그래픽을 쓰면 창이 뜨기 전에 종료될 수 있습니다.",
           "개인정보: 사이트에서 개인정보 처리방침을 찾지 못했습니다."
-        ],
-        "note": "2026년 12월 25일에 확인. PromptQuorum은 NAM을 설치하거나 테스트하지 않았습니다."
+        ]
       },
       "overview": {
         "id": "what-is-neural-amp-modeler",
@@ -2906,6 +3293,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "공지에 따르면 Gateway 1.1.2는 A2 모델의 CPU 성능 저하를 고쳤습니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Neural Amp Modeler 설정 방법",
+        "content": [
+          "**연주는 몇 분이면 시작할 수 있고, 직접 학습하려면 Python이 필요합니다.**"
+        ],
+        "numberedItems": [
+          "[Gateway 페이지](https://www.neuralampmodeler.com/gateway)에서 Windows 또는 macOS 설치 파일을 받아 설치합니다.",
+          "단독 앱을 열거나 DAW에서 VST3 또는 AudioUnit 플러그인을 불러옵니다.",
+          "오디오 인터페이스로 기타를 연결합니다.",
+          "모델 파일(.nam)을 불러오고 필요하면 cab 슬롯에 캐비닛 파일을 넣습니다.",
+          "학습하려면 Miniconda를 설치하고 `pip install neural-amp-modeler`를 실행한 뒤 `nam`을 입력합니다."
+        ]
+      },
       "requirements": {
         "id": "requirements",
         "title": "요구 사항",
@@ -2939,11 +3340,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "작업",
+          "실행 위치"
+        ],
+        "rows": [
+          {
+            "작업": ".nam 모델 연주",
+            "실행 위치": "내 컴퓨터의 플러그인 또는 앱"
+          },
+          {
+            "작업": "GUI 트레이너(`nam`) 학습",
+            "실행 위치": "내 컴퓨터. NVIDIA GPU나 Apple Silicon으로 빨라질 수 있습니다"
+          },
+          {
+            "작업": "Google Colab 학습",
+            "실행 위치": "Google 서버. 녹음을 업로드합니다"
+          }
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**연습:** 단독 앱에 앰프 모델 하나와 캐비닛 파일 하나.",
+          "**녹음:** DAW의 원음 기타 트랙에 걸어 두면 나중에 모델을 바꿀 수 있습니다.",
+          "**내 앰프 캡처:** 트레이너에서 테스트 파일을 받아 리앰핑하고 내보낸 뒤 Train을 누릅니다."
+        ]
+      },
       "features": {
         "id": "key-features",
         "title": "출처로 확인한 기능",
         "content": [
-          "**아래 기능은 개발자의 설명이며 여기서 테스트하지 않았습니다.**"
+          "**개발자에 따르면 Gateway는 최신 A2 구조를 포함한 모든 오픈소스 NAM 파일 형식을 지원합니다.**"
         ],
         "items": [
           "**앰프·페달 모델**을 플러그인에서 실시간 연주.",
@@ -2954,33 +3386,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A2 모델:** 개발자에 따르면 CPU 사용이 적은 새 구조."
         ]
       },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**학습용 형식 오류.** 안내서는 48 kHz, 24비트, 입력 파일과 같은 길이의 렌더를 요구합니다.",
+          "**Windows에서 창이 뜨기 전 종료.** README는 앱이나 DAW가 외장 그래픽 카드를 쓰도록 설정하라고 합니다.",
+          "**단독 앱의 복잡한 라우팅.** README에 따르면 DAW 안의 플러그인이 더 안정적입니다.",
+          "**공식 Linux 버전 찾기.** README는 서드파티 LV2 플러그인을 안내합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**모델은 컴퓨터의 플러그인 안에서 실행되므로 기타 신호는 로컬에서 처리됩니다.** 확인한 자료에는 개인정보 처리방침이나 네트워크 사용에 대한 설명이 없습니다.",
           "Google Colab에서 학습하면 녹음이 Google 서비스에 업로드되며, 로컬 학습기는 작업이 내 컴퓨터에 남습니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "PromptQuorum은 네트워크 트래픽을 점검하거나 코드를 감사하지 않았습니다."
-          }
-        ]
-      },
-      "notVerified": {
-        "id": "not-verified",
-        "title": "확인하지 못한 점",
-        "items": [
-          "**재현 정확도와 지연.** 독립적인 벤치마크를 읽지 못했고 PromptQuorum도 실시하지 않았습니다.",
-          "**Gateway의 형식과 소스.** 확인한 다운로드 페이지에는 형식이 없고 저장소도 찾지 못했습니다.",
-          "**설치 파일 서명.** 자료에 언급이 없습니다.",
-          "**법적 운영 주체.** 법적 고지나 이용 약관을 찾지 못했습니다."
         ]
       },
       "vsAlternatives": {
         "id": "vs-alternatives",
-        "title": "경쟁 도구와 대안",
+        "title": "Neural Amp Modeler와 AIDA-X, Guitarix 비교",
         "itemHeadings": true,
         "columns": [
           "앱",
@@ -2990,25 +3416,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "앱": "[iZotope Ozone](/ko/power-local-llm/izotope-ozone-review)",
-            "플랫폼": "Mac, Windows",
-            "가격 / 라이선스": "유료 / 비공개 소스",
-            "주요 차이": "마스터링 플러그인 모음; 기타 앰프는 모델링하지 않음"
-          },
-          {
-            "앱": "[sonible smart:EQ](/ko/power-local-llm/sonible-smarteq-review)",
-            "플랫폼": "Mac, Windows",
-            "가격 / 라이선스": "유료 / 비공개 소스",
-            "주요 차이": "적응형 이퀄라이저; 기타 앰프는 모델링하지 않음"
-          },
-          {
-            "앱": "[Ultimate Vocal Remover](/ko/power-local-llm/ultimate-vocal-remover-review)",
+            "앱": "[AIDA-X](https://github.com/AidaDSP/AIDA-X)",
             "플랫폼": "Mac, Windows, Linux",
-            "가격 / 라이선스": "무료 / MIT",
-            "주요 차이": "보컬·스템 분리; 앰프 모델링은 없음"
+            "가격 / 라이선스": "무료 / GPL-3.0",
+            "주요 차이": "캐비닛 로더가 있는 오픈소스 앰프 모델 플레이어. CLAP, LV2, VST2, VST3, 단독 앱. README에 따르면 빌드는 서명되지 않았습니다."
+          },
+          {
+            "앱": "[Guitarix](https://guitarix.org)",
+            "플랫폼": "Linux",
+            "가격 / 라이선스": "무료",
+            "주요 차이": "JACK 기반의 무료 Linux 가상 기타 앰프로 이펙트 모듈이 내장되어 있습니다."
           }
         ],
-        "note": "모두 앰프 모델러가 아니며, 참고용으로 디렉터리에 있는 다른 로컬 오디오 도구를 적었습니다."
+        "note": "내 장비를 캡처하려면 NAM, Linux 빌드가 있는 플레이어는 AIDA-X, Linux용 앰프와 이펙트 랙 전체는 Guitarix가 맞습니다."
       },
       "faq": {
         "id": "faq",
@@ -3042,7 +3462,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Gateway v1.1 announcement](https://www.neuralampmodeler.com/post/gateway-v1-1-is-released) — 버전 1.1.2와 변경 사항, 2026년 12월 11일 갱신.",
           "[Plugin README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) — 플랫폼, 형식, 한계, 2026년 12월 25일 확인.",
           "[Plugin release v0.8.2](https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2) — 릴리스 파일, 2026년 12월 10일.",
-          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — 학습 방법, 2026년 12월 25일 확인."
+          "[Trainer repository](https://github.com/sdatkinson/neural-amp-modeler) — 학습 방법, 2026년 12월 25일 확인.",
+          "[NAM trainer: GUI tutorial](https://neural-amp-modeler.readthedocs.io/en/latest/tutorials/gui.html) — 2027년 1월 1일 확인.",
+          "[AIDA-X repository](https://github.com/AidaDSP/AIDA-X) — 2027년 1월 1일 확인.",
+          "[Guitarix](https://guitarix.org) — 2027년 1월 1일 확인."
         ]
       },
       "relatedReading": {
@@ -3056,5 +3479,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

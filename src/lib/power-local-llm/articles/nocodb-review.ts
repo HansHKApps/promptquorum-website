@@ -8,7 +8,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -16,11 +16,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-en.webp",
-    "title": "NocoDB Review: No-Code Database with Self-Hosted AI Options",
-    "seoTitle": "NocoDB Review: No-Code Database and Its Self-Hosted AI",
+    "title": "NocoDB Review: A Self-Hosted Spreadsheet for Your Database",
+    "seoTitle": "NocoDB Review: Self-Hosted Spreadsheet on Your Database",
     "intro": "NocoDB is a no-code platform that puts tables, internal apps, workflows and an AI assistant on top of your own database. It is not a local AI app: its AI features call a model you connect, which can be an endpoint you host yourself. This review covers the AI angle, what self-hosting changes and what to compare.",
-    "metaDescription": "NocoDB is a no-code database you self-host with Docker. Its AI features use OpenAI-compatible model endpoints, including self-hosted ones, on licensed self-hosted plans.",
-    "twitterDescription": "NocoDB review: self-hostable no-code database whose AI features can use your own OpenAI-compatible endpoint. Sources checked, not hands-on tested.",
+    "metaDescription": "NocoDB is worth it if you run PostgreSQL or MySQL: spreadsheet views on your live tables, no import, with a free Community edition you host.",
+    "twitterDescription": "NocoDB is worth it if you run PostgreSQL or MySQL: spreadsheet views on your live tables, no import, with a free Community edition you host.",
     "audience": "Teams and self-hosters who run internal data tools and want to know whether NocoDB's AI features can use a model they host themselves.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -35,11 +35,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB is a self-hostable no-code database whose AI features call a model you connect, which can be a model you host yourself.** It is a database tool first, and the documentation says self-hosted AI needs a Business plan or above. This review is based on the website, documentation and repository, not on hands-on testing.",
+    "leadAnswerBlock": "**NocoDB puts spreadsheet-style views on top of the PostgreSQL or MySQL database you already run: according to the project, you skip the import and work on the live tables.** It is a no-code database you can host yourself, with a free Community edition; its AI features call a model you connect, and the docs put self-hosted AI on the Business plan and above.",
     "quickAnswerTop": {
       "en": {
-        "question": "Can NocoDB use a local model?",
-        "answer": "According to NocoDB, its OpenAI-compatible integration accepts any endpoint that speaks the OpenAI API, including models you host yourself; the docs do not name Ollama, and PromptQuorum did not test one.",
+        "question": "Can NocoDB work on the database I already have?",
+        "answer": "Yes. According to the project you connect PostgreSQL, MySQL, SQL Server or Oracle and work on the live tables. Its AI features can call an OpenAI-compatible endpoint, including a model you host yourself; the docs do not name Ollama.",
         "bullets": [
           "Runs with Docker; the Community edition is free to self-host.",
           "The docs say self-hosted deployments (Business plan and above) must configure their own AI integration.",
@@ -58,8 +58,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up NocoDB",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
       },
       {
         "label": "What It Does",
@@ -70,8 +78,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -115,6 +131,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The Community edition license allows internal business and personal or non-commercial use, with limits on offering NocoDB to others.",
           "NocoDB itself needs at least 2 vCPU, 2 GB RAM and 10 GB disk; a local model needs its own hardware.",
           "Prebuilt binaries are no longer published, so installation goes through Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the website, documentation and repository, read up to 1 January 2027; not hands-on tested."
+          }
         ]
       },
       "getIt": {
@@ -161,7 +183,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[License text](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "The iPhone and iPad app signs in to NocoDB Cloud or to your own server; the README lists an Android app as coming soon."
+        "note": "The mobile app for iPhone, iPad and Android (8.0 or later) signs in to NocoDB Cloud or to your own server."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up NocoDB",
+        "content": [
+          "**You need Docker and a terminal.**"
+        ],
+        "numberedItems": [
+          "Install Docker (Docker Desktop on Mac or Windows).",
+          "For a quick start run `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`; on a Linux server, `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` sets up PostgreSQL and Redis.",
+          "Open http://localhost:8080, or your server address, and create a project.",
+          "To use your own data, click Connect to DB on the project page, enter the connection and press Test connection.",
+          "For AI, add an [OpenAI-compatible connection](https://nocodb.com/platform/integrations/openai-compatible) with base URL, API key and model names."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -185,7 +221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Platform",
-            "NocoDB": "Docker on Linux, macOS, Windows; iPhone and iPad app"
+            "NocoDB": "Docker on Linux, macOS, Windows; apps for iPhone, iPad and Android"
           },
           {
             "Attribute": "Hardware",
@@ -205,6 +241,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**NocoDB itself is light: the [self-hosting docs](https://nocodb.com/docs/self-hosting) give 2 vCPU, 2 GB RAM and 10 GB disk as the minimum.**"
+        ],
+        "items": [
+          "**Production:** 4 vCPU, 8 GB RAM and 50 GB disk or more are recommended.",
+          "**Local model:** NocoDB runs no model itself, so the model server needs its own hardware."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "What NocoDB Does",
@@ -219,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "AI Features and Model Connections",
         "content": [
           "**NocoDB's AI features call a model you connect; no model runs inside NocoDB itself.** NocoAI is an assistant that builds tables, fields, views, workflows and dashboards, answers questions about your data and edits records, and asks for approval before destructive actions or publishing.",
-          "The OpenAI-compatible integration takes an API base URL and an API key, then you choose which models to offer. NocoDB says it works with any endpoint that speaks the OpenAI API, including models you host yourself; its docs do not name Ollama, vLLM or LM Studio, and PromptQuorum did not test a local model.",
+          "The OpenAI-compatible integration takes an API base URL and an API key, then you choose which models to offer. NocoDB says it works with any endpoint that speaks the OpenAI API, including models you host yourself; its docs do not name Ollama, vLLM or LM Studio.",
           "On NocoDB Cloud, NocoAI needs a Plus plan or above and runs on included credits or your own key. For self-hosted deployments the docs say you must configure your own AI integration, and they put that at the Business plan and above."
         ],
         "columns": [
@@ -249,11 +296,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Edit an existing database:** browse live tables as a grid, kanban board, calendar or form.",
+          "**Ask NocoAI:** for example, show the records updated in the last 7 days, or build a dashboard of open tasks by status.",
+          "**Fill a column:** an AI field writes or extracts a value for each record."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**According to the docs, a self-hosted install keeps records in the database you connect; whether prompts leave it depends on the model endpoint you configure.** PromptQuorum did not inspect the traffic, and the docs do not say what NocoDB sends to the endpoint."
+          "**According to the docs, a self-hosted install keeps records in the database you connect; whether prompts leave it depends on the model endpoint you configure.** The docs do not say what NocoDB sends to the endpoint."
         ],
         "items": [
           "Telemetry is on by default; the environment-variable docs say NC_DISABLE_TELE turns it off, and ask users to leave it on.",
@@ -261,6 +317,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "NocoDB's privacy policy says AI observability and quality-assurance providers may process conversation content, inputs and outputs, and refers readers to the NocoAI Terms, which PromptQuorum did not read.",
           "In its report of 16 December 2026, NocoDB says an attacker reached parts of NocoDB Cloud's infrastructure; license details for some self-hosted installs were exposed and are being reissued, and no published Docker image was altered. The 2026.12.0 release notes recommend upgrading.",
           "Offering NocoDB to third parties as a hosted service may need a commercial license, according to the self-hosting docs."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Changing production data by accident.** With Allow Data Write/Edit on, edits go to the connected database ([docs](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**Skipping the encryption key.** Set NC_CONNECTION_ENCRYPT_KEY to encrypt database credentials, and do not change it later by hand ([docs](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**Running an old version.** The [2026.12.0 release](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) strongly recommends upgrading after the December cloud incident.",
+          "**Expecting AI on the free self-hosted edition.** The docs place self-hosted AI on Business and above."
         ]
       },
       "vsAlternatives": {
@@ -307,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is there a mobile app?",
-            "a": "Yes for iPhone and iPad; the App Store app connects to NocoDB Cloud or your own server. The README lists Android as coming soon."
+            "a": "Yes. The docs list apps for iPhone, iPad and Android 8.0 or later; they connect to NocoDB Cloud or your own server."
           },
           {
             "q": "Can it run without internet?",
@@ -346,9 +412,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "work on your existing database without importing",
+      "fact": "According to the project, you can connect the PostgreSQL or MySQL database you already run and build on the live tables without importing them.",
+      "sourceUrl": "https://github.com/nocodb/nocodb",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -356,11 +428,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-de.webp",
-    "title": "NocoDB Test: No-Code-Datenbank mit KI-Optionen für Selbsthoster",
-    "seoTitle": "NocoDB Test: No-Code-Datenbank und ihre selbst gehostete KI",
+    "title": "NocoDB Review: Selbst gehostete Tabellen für Ihre Datenbank",
+    "seoTitle": "NocoDB Review: Tabellenansicht für Ihre Datenbank",
     "intro": "NocoDB ist eine No-Code-Plattform, die Tabellen, interne Apps, Workflows und einen KI-Assistenten auf Ihre eigene Datenbank setzt. Es ist keine App für lokale KI: Die KI-Funktionen rufen ein Modell auf, das Sie anbinden und das auch ein selbst betriebener Endpunkt sein kann. Dieser Test zeigt die KI-Seite, was Selbsthosting ändert und was sich zum Vergleichen lohnt.",
-    "metaDescription": "NocoDB ist eine No-Code-Datenbank zum Selbsthosten mit Docker. Die KI-Funktionen nutzen OpenAI-kompatible Modell-Endpunkte, auch selbst betriebene, in lizenzierten Tarifen.",
-    "twitterDescription": "NocoDB im Test: selbst hostbare No-Code-Datenbank, deren KI-Funktionen einen eigenen OpenAI-kompatiblen Endpunkt nutzen können. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "NocoDB lohnt sich bei PostgreSQL oder MySQL: Tabellenansichten auf Ihren Live-Daten ohne Import, mit kostenloser Community-Edition zum Selbsthosten.",
+    "twitterDescription": "NocoDB lohnt sich bei PostgreSQL oder MySQL: Tabellenansichten auf Ihren Live-Daten ohne Import, mit kostenloser Community-Edition zum Selbsthosten.",
     "audience": "Teams und Selbsthoster mit internen Datenwerkzeugen, die wissen wollen, ob die KI-Funktionen von NocoDB ein selbst betriebenes Modell nutzen können.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -375,11 +447,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB ist eine selbst hostbare No-Code-Datenbank, deren KI-Funktionen ein von Ihnen angebundenes Modell aufrufen, das auch selbst betrieben sein kann.** Es ist zuerst ein Datenbankwerkzeug, und laut Dokumentation braucht KI beim Selbsthosting einen Business-Tarif oder höher. Dieser Test stützt sich auf Website, Dokumentation und Repository, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**NocoDB legt Tabellenansichten auf die PostgreSQL- oder MySQL-Datenbank, die Sie schon betreiben: Laut Projekt entfällt der Import, und Sie arbeiten auf den Live-Tabellen.** Es ist eine selbst hostbare No-Code-Datenbank mit kostenloser Community-Edition; die KI-Funktionen rufen ein von Ihnen angebundenes Modell auf, und laut Doku gibt es selbst gehostete KI ab dem Business-Plan.",
     "quickAnswerTop": {
       "de": {
-        "question": "Kann NocoDB ein lokales Modell nutzen?",
-        "answer": "Laut NocoDB akzeptiert die OpenAI-kompatible Integration jeden Endpunkt, der die OpenAI-API spricht, auch selbst betriebene Modelle; die Doku nennt Ollama nicht, und PromptQuorum hat keines getestet.",
+        "question": "Arbeitet NocoDB mit meiner vorhandenen Datenbank?",
+        "answer": "Ja. Laut Projekt binden Sie PostgreSQL, MySQL, SQL Server oder Oracle an und arbeiten auf den Live-Tabellen. Die KI-Funktionen können einen OpenAI-kompatiblen Endpunkt aufrufen, auch ein selbst betriebenes Modell; die Doku nennt Ollama nicht.",
         "bullets": [
           "Läuft mit Docker; die Community-Edition ist zum Selbsthosten kostenlos.",
           "Laut Doku müssen selbst gehostete Installationen (ab Business-Tarif) ihre eigene KI-Anbindung einrichten.",
@@ -398,8 +470,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "NocoDB einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware"
       },
       {
         "label": "Funktionen",
@@ -410,8 +490,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -455,6 +543,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Lizenz der Community-Edition erlaubt interne geschäftliche sowie persönliche oder nichtkommerzielle Nutzung, mit Grenzen beim Anbieten an Dritte.",
           "NocoDB selbst braucht mindestens 2 vCPU, 2 GB RAM und 10 GB Speicher; ein lokales Modell braucht eigene Hardware.",
           "Fertige Binärdateien werden nicht mehr veröffentlicht, die Installation läuft über Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Website, Dokumentation und Repository, gelesen bis zum 1. Januar 2027; nicht praktisch getestet."
+          }
         ]
       },
       "getIt": {
@@ -501,7 +595,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Lizenztext](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "Die App für iPhone und iPad meldet sich bei NocoDB Cloud oder an Ihrem eigenen Server an; laut README ist eine Android-App in Vorbereitung."
+        "note": "Die Mobil-App für iPhone, iPad und Android (ab 8.0) meldet sich bei NocoDB Cloud oder an Ihrem eigenen Server an."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "NocoDB einrichten",
+        "content": [
+          "**Sie brauchen Docker und ein Terminal.**"
+        ],
+        "numberedItems": [
+          "Docker installieren (auf Mac oder Windows Docker Desktop).",
+          "Für den Schnellstart `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest` ausführen; auf einem Linux-Server richtet `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` PostgreSQL und Redis ein.",
+          "http://localhost:8080 oder Ihre Serveradresse öffnen und ein Projekt anlegen.",
+          "Für eigene Daten auf der Projektseite Connect to DB wählen, Verbindung eintragen und Test connection drücken.",
+          "Für KI eine [OpenAI-kompatible Verbindung](https://nocodb.com/platform/integrations/openai-compatible) mit Basis-URL, API-Schlüssel und Modellnamen anlegen."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -525,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Plattform",
-            "NocoDB": "Docker unter Linux, macOS, Windows; App für iPhone und iPad"
+            "NocoDB": "Docker unter Linux, macOS, Windows; Apps für iPhone, iPad und Android"
           },
           {
             "Merkmal": "Hardware",
@@ -545,6 +653,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardwareanforderungen",
+        "content": [
+          "**NocoDB selbst ist genügsam: Die [Selbsthosting-Doku](https://nocodb.com/docs/self-hosting) nennt 2 vCPU, 2 GB RAM und 10 GB Speicher als Minimum.**"
+        ],
+        "items": [
+          "**Produktivbetrieb:** empfohlen sind 4 vCPU, 8 GB RAM und mindestens 50 GB Speicher.",
+          "**Lokales Modell:** NocoDB führt selbst kein Modell aus; der Modellserver braucht eigene Hardware."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "Was NocoDB kann",
@@ -559,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "KI-Funktionen und Modellanbindung",
         "content": [
           "**Die KI-Funktionen von NocoDB rufen ein von Ihnen angebundenes Modell auf; in NocoDB selbst läuft kein Modell.** NocoAI ist ein Assistent, der Tabellen, Felder, Ansichten, Workflows und Dashboards baut, Fragen zu Ihren Daten beantwortet und Datensätze bearbeitet, und der vor zerstörerischen Aktionen oder dem Veröffentlichen um Freigabe bittet.",
-          "Die OpenAI-kompatible Integration braucht eine API-Basis-URL und einen API-Schlüssel, danach wählen Sie die angebotenen Modelle. NocoDB sagt, sie funktioniere mit jedem Endpunkt, der die OpenAI-API spricht, auch mit selbst betriebenen Modellen; die Doku nennt weder Ollama noch vLLM oder LM Studio, und PromptQuorum hat kein lokales Modell getestet.",
+          "Die OpenAI-kompatible Integration braucht eine API-Basis-URL und einen API-Schlüssel, danach wählen Sie die angebotenen Modelle. NocoDB sagt, sie funktioniere mit jedem Endpunkt, der die OpenAI-API spricht, auch mit selbst betriebenen Modellen; die Doku nennt weder Ollama noch vLLM oder LM Studio.",
           "In NocoDB Cloud braucht NocoAI einen Plus-Tarif oder höher und läuft mit enthaltenen Credits oder Ihrem eigenen Schlüssel. Für selbst gehostete Installationen müssen Sie laut Doku Ihre eigene KI-Anbindung einrichten, und sie verortet das beim Business-Tarif und darüber."
         ],
         "columns": [
@@ -589,11 +708,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Bestehende Datenbank bearbeiten:** Live-Tabellen als Raster, Kanban, Kalender oder Formular ansehen.",
+          "**NocoAI fragen:** etwa die in den letzten 7 Tagen geänderten Datensätze zeigen oder ein Dashboard offener Aufgaben bauen.",
+          "**Spalte füllen:** Ein KI-Feld schreibt oder extrahiert je Datensatz einen Wert."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Laut Doku liegen die Datensätze bei einer selbst gehosteten Installation in der von Ihnen angebundenen Datenbank; ob Prompts sie verlassen, hängt vom konfigurierten Modell-Endpunkt ab.** PromptQuorum hat den Datenverkehr nicht geprüft, und die Doku sagt nicht, was NocoDB an den Endpunkt sendet."
+          "**Laut Doku liegen die Datensätze bei einer selbst gehosteten Installation in der von Ihnen angebundenen Datenbank; ob Prompts sie verlassen, hängt vom konfigurierten Modell-Endpunkt ab.** Die Doku sagt nicht, was NocoDB an den Endpunkt sendet."
         ],
         "items": [
           "Telemetrie ist standardmäßig aktiv; laut Doku zu den Umgebungsvariablen schaltet NC_DISABLE_TELE sie ab, und sie bittet, sie eingeschaltet zu lassen.",
@@ -601,6 +729,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut Datenschutzerklärung von NocoDB können Anbieter für KI-Beobachtung und Qualitätssicherung Gesprächsinhalte, Eingaben und Ausgaben verarbeiten; sie verweist auf die NocoAI-Bedingungen, die PromptQuorum nicht gelesen hat.",
           "In seinem Bericht vom 16. Dezember 2026 schreibt NocoDB, ein Angreifer habe Teile der Infrastruktur von NocoDB Cloud erreicht; Lizenzdaten einiger selbst gehosteter Installationen seien offengelegt worden und würden neu ausgestellt, und kein veröffentlichtes Docker-Image sei verändert worden. Die Release Notes zu 2026.12.0 empfehlen das Update.",
           "Wer NocoDB Dritten als gehosteten Dienst anbietet, braucht laut Selfhosting-Doku womöglich eine kommerzielle Lizenz."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Produktivdaten versehentlich ändern.** Mit Allow Data Write/Edit gehen Änderungen in die angebundene Datenbank ([Doku](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**Ohne Verschlüsselungsschlüssel arbeiten.** Setzen Sie NC_CONNECTION_ENCRYPT_KEY, um Datenbank-Zugangsdaten zu verschlüsseln, und ändern Sie ihn später nicht von Hand ([Doku](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**Eine alte Version betreiben.** Das [Release 2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) empfiehlt nach dem Cloud-Vorfall im Dezember dringend das Upgrade.",
+          "**KI in der kostenlosen Selbsthosting-Edition erwarten.** Laut Doku gibt es sie erst ab Business."
         ]
       },
       "vsAlternatives": {
@@ -647,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Gibt es eine mobile App?",
-            "a": "Ja für iPhone und iPad; die App aus dem App Store verbindet sich mit NocoDB Cloud oder Ihrem eigenen Server. Android ist laut README in Vorbereitung."
+            "a": "Ja. Die Doku nennt Apps für iPhone, iPad und Android ab 8.0; sie verbinden sich mit NocoDB Cloud oder Ihrem eigenen Server."
           },
           {
             "q": "Läuft es ohne Internet?",
@@ -688,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -696,11 +834,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-es.webp",
-    "title": "Reseña de NocoDB: base de datos sin código con opciones de IA autoalojada",
-    "seoTitle": "NocoDB: base de datos sin código y su IA autoalojada",
+    "title": "NocoDB Review: hoja de cálculo autoalojada para tu base",
+    "seoTitle": "NocoDB Review: hoja de cálculo sobre tu base de datos",
     "intro": "NocoDB es una plataforma sin código que añade tablas, aplicaciones internas, flujos de trabajo y un asistente de IA sobre tu propia base de datos. No es una app de IA local: sus funciones de IA llaman a un modelo que tú conectas, que puede ser un endpoint alojado por ti. Esta reseña cubre el enfoque de IA, qué cambia al autoalojarla y con qué compararla.",
-    "metaDescription": "NocoDB es una base de datos sin código que se autoaloja con Docker. Sus funciones de IA usan endpoints compatibles con OpenAI, también propios, en planes autoalojados con licencia.",
-    "twitterDescription": "Reseña de NocoDB: base de datos sin código autoalojable cuyas funciones de IA pueden usar tu propio endpoint compatible con OpenAI. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "NocoDB compensa con PostgreSQL o MySQL: vistas tipo hoja de cálculo sobre tus datos en vivo, sin importar, y edición Community gratis para alojar.",
+    "twitterDescription": "NocoDB compensa con PostgreSQL o MySQL: vistas tipo hoja de cálculo sobre tus datos en vivo, sin importar, y edición Community gratis para alojar.",
     "audience": "Equipos y personas que alojan sus propias herramientas de datos internas y quieren saber si la IA de NocoDB puede usar un modelo alojado por ellos.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -715,11 +853,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB es una base de datos sin código autoalojable cuyas funciones de IA llaman a un modelo que tú conectas, que puede ser un modelo alojado por ti.** Es sobre todo una herramienta de bases de datos, y la documentación dice que la IA autoalojada requiere un plan Business o superior. Esta reseña se basa en el sitio web, la documentación y el repositorio, no en pruebas prácticas.",
+    "leadAnswerBlock": "**NocoDB pone vistas tipo hoja de cálculo sobre la base PostgreSQL o MySQL que ya usas: según el proyecto, no hay que importar y trabajas sobre las tablas en vivo.** Es una base sin código autoalojable con edición Community gratuita; sus funciones de IA llaman a un modelo que conectas, y la documentación sitúa la IA autoalojada en el plan Business o superior.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Puede NocoDB usar un modelo local?",
-        "answer": "Según NocoDB, su integración compatible con OpenAI acepta cualquier endpoint que hable la API de OpenAI, incluidos modelos que alojes tú; la documentación no nombra Ollama y PromptQuorum no probó ninguno.",
+        "question": "¿NocoDB funciona con la base que ya tengo?",
+        "answer": "Sí. Según el proyecto, conectas PostgreSQL, MySQL, SQL Server u Oracle y trabajas sobre las tablas en vivo. Sus funciones de IA pueden llamar a un endpoint compatible con OpenAI, incluido un modelo que alojes tú; la documentación no nombra Ollama.",
         "bullets": [
           "Se ejecuta con Docker; la edición Community es gratuita para autoalojar.",
           "La documentación dice que las instalaciones autoalojadas (plan Business o superior) deben configurar su propia integración de IA.",
@@ -738,8 +876,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar NocoDB",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
       },
       {
         "label": "Qué hace",
@@ -750,8 +896,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -795,6 +949,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La licencia de la edición Community permite uso empresarial interno y uso personal o no comercial, con límites para ofrecer NocoDB a terceros.",
           "NocoDB necesita como mínimo 2 vCPU, 2 GB de RAM y 10 GB de disco; un modelo local necesita su propio hardware.",
           "Ya no se publican binarios precompilados, así que la instalación pasa por Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en la web, la documentación y el repositorio, leídos hasta el 1 de enero de 2027; no probado en la práctica."
+          }
         ]
       },
       "getIt": {
@@ -841,7 +1001,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Texto de la licencia](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "La app para iPhone y iPad inicia sesión en NocoDB Cloud o en tu propio servidor; el README indica que una app de Android llegará pronto."
+        "note": "La app móvil para iPhone, iPad y Android (8.0 o posterior) inicia sesión en NocoDB Cloud o en tu propio servidor."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar NocoDB",
+        "content": [
+          "**Necesitas Docker y una terminal.**"
+        ],
+        "numberedItems": [
+          "Instala Docker (Docker Desktop en Mac o Windows).",
+          "Para empezar rápido ejecuta `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`; en un servidor Linux, `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` monta PostgreSQL y Redis.",
+          "Abre http://localhost:8080 o la dirección de tu servidor y crea un proyecto.",
+          "Para tus datos, pulsa Connect to DB en la página del proyecto, introduce la conexión y pulsa Test connection.",
+          "Para la IA, añade una [conexión compatible con OpenAI](https://nocodb.com/platform/integrations/openai-compatible) con URL base, clave de API y nombres de modelos."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -865,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Plataforma",
-            "NocoDB": "Docker en Linux, macOS, Windows; app para iPhone y iPad"
+            "NocoDB": "Docker en Linux, macOS, Windows; apps para iPhone, iPad y Android"
           },
           {
             "Atributo": "Hardware",
@@ -885,6 +1059,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**NocoDB es ligero: la [documentación de autoalojamiento](https://nocodb.com/docs/self-hosting) indica como mínimo 2 vCPU, 2 GB de RAM y 10 GB de disco.**"
+        ],
+        "items": [
+          "**Producción:** se recomiendan 4 vCPU, 8 GB de RAM y 50 GB de disco o más.",
+          "**Modelo local:** NocoDB no ejecuta modelos, así que el servidor del modelo necesita su propio hardware."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "Qué hace NocoDB",
@@ -899,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Funciones de IA y conexiones de modelos",
         "content": [
           "**Las funciones de IA de NocoDB llaman a un modelo que tú conectas; ningún modelo se ejecuta dentro de NocoDB.** NocoAI es un asistente que crea tablas, campos, vistas, flujos de trabajo y paneles, responde preguntas sobre tus datos y edita registros, y pide aprobación antes de acciones destructivas o de publicar.",
-          "La integración compatible con OpenAI pide una URL base de API y una clave de API, y luego eliges qué modelos ofrecer. NocoDB dice que funciona con cualquier endpoint que hable la API de OpenAI, incluidos modelos que alojes tú; su documentación no nombra Ollama, vLLM ni LM Studio, y PromptQuorum no probó ningún modelo local.",
+          "La integración compatible con OpenAI pide una URL base de API y una clave de API, y luego eliges qué modelos ofrecer. NocoDB dice que funciona con cualquier endpoint que hable la API de OpenAI, incluidos modelos que alojes tú; su documentación no nombra Ollama, vLLM ni LM Studio.",
           "En NocoDB Cloud, NocoAI requiere un plan Plus o superior y funciona con créditos incluidos o con tu propia clave. Para instalaciones autoalojadas, la documentación dice que debes configurar tu propia integración de IA, y lo sitúa en el plan Business y superiores."
         ],
         "columns": [
@@ -929,11 +1114,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Editar una base existente:** ve las tablas como cuadrícula, kanban, calendario o formulario.",
+          "**Preguntar a NocoAI:** por ejemplo, mostrar los registros cambiados en los últimos 7 días o crear un panel de tareas abiertas.",
+          "**Rellenar una columna:** un campo de IA escribe o extrae un valor por registro."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Según la documentación, una instalación autoalojada guarda los registros en la base de datos que conectas; que los prompts salgan de ella depende del endpoint de modelo que configures.** PromptQuorum no inspeccionó el tráfico, y la documentación no dice qué envía NocoDB al endpoint."
+          "**Según la documentación, una instalación autoalojada guarda los registros en la base de datos que conectas; que los prompts salgan de ella depende del endpoint de modelo que configures.** La documentación no dice qué envía NocoDB al endpoint."
         ],
         "items": [
           "La telemetría viene activada por defecto; según la documentación de variables de entorno, NC_DISABLE_TELE la desactiva, y pide mantenerla activada.",
@@ -941,6 +1135,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La política de privacidad de NocoDB dice que proveedores de observabilidad y control de calidad de la IA pueden procesar el contenido de las conversaciones, las entradas y las salidas, y remite a las condiciones de NocoAI, que PromptQuorum no leyó.",
           "En su informe del 16 de diciembre de 2026, NocoDB dice que un atacante accedió a partes de la infraestructura de NocoDB Cloud; se expusieron datos de licencia de algunas instalaciones autoalojadas, que se están reemitiendo, y ninguna imagen de Docker publicada fue alterada. Las notas de la versión 2026.12.0 recomiendan actualizar.",
           "Ofrecer NocoDB a terceros como servicio alojado puede requerir una licencia comercial, según la documentación de autoalojamiento."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Cambiar datos de producción sin querer.** Con Allow Data Write/Edit, los cambios van a la base conectada ([docs](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**No poner clave de cifrado.** Define NC_CONNECTION_ENCRYPT_KEY para cifrar las credenciales de bases y no la cambies a mano después ([docs](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**Usar una versión antigua.** La [versión 2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) recomienda encarecidamente actualizar tras el incidente en la nube de diciembre.",
+          "**Esperar IA en la edición gratuita autoalojada.** La documentación la reserva a Business o superior."
         ]
       },
       "vsAlternatives": {
@@ -987,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Hay app móvil?",
-            "a": "Sí para iPhone y iPad; la app de la App Store se conecta a NocoDB Cloud o a tu propio servidor. El README indica que Android llegará pronto."
+            "a": "Sí. La documentación cita apps para iPhone, iPad y Android 8.0 o posterior, que se conectan a NocoDB Cloud o a tu servidor."
           },
           {
             "q": "¿Funciona sin internet?",
@@ -1028,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1036,11 +1240,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-fr.webp",
-    "title": "NocoDB : test de la base de données sans code et de ses options d’IA auto-hébergée",
-    "seoTitle": "NocoDB : base sans code et son IA auto-hébergée",
+    "title": "NocoDB Review : un tableur auto-hébergé pour votre base",
+    "seoTitle": "NocoDB Review : un tableur sur votre base de données",
     "intro": "NocoDB est une plateforme sans code qui ajoute tables, applications internes, workflows et un assistant d’IA au-dessus de votre propre base de données. Ce n’est pas une application d’IA locale : ses fonctions d’IA appellent un modèle que vous connectez, qui peut être un point d’accès que vous hébergez vous-même. Ce test couvre l’aspect IA, ce que change l’auto-hébergement et ce qu’il faut comparer.",
-    "metaDescription": "NocoDB est une base de données sans code auto-hébergeable avec Docker. Ses fonctions d’IA utilisent des points d’accès compatibles OpenAI, y compris auto-hébergés, dans les offres sous licence.",
-    "twitterDescription": "Test de NocoDB : base sans code auto-hébergeable dont les fonctions d’IA peuvent utiliser votre propre point d’accès compatible OpenAI. Sources vérifiées, sans essai pratique.",
+    "metaDescription": "NocoDB vaut le coup avec PostgreSQL ou MySQL : des vues tableur sur vos données en direct, sans import, et une édition Community gratuite à héberger.",
+    "twitterDescription": "NocoDB vaut le coup avec PostgreSQL ou MySQL : des vues tableur sur vos données en direct, sans import, et une édition Community gratuite à héberger.",
     "audience": "Équipes et auto-hébergeurs qui exploitent des outils de données internes et veulent savoir si l’IA de NocoDB peut utiliser un modèle qu’ils hébergent eux-mêmes.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1055,11 +1259,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB est une base de données sans code auto-hébergeable dont les fonctions d’IA appellent un modèle que vous connectez, qui peut être un modèle que vous hébergez.** C’est d’abord un outil de base de données, et la documentation indique que l’IA auto-hébergée exige une offre Business ou supérieure. Ce test s’appuie sur le site web, la documentation et le dépôt, pas sur un essai pratique.",
+    "leadAnswerBlock": "**NocoDB pose des vues de type tableur sur la base PostgreSQL ou MySQL que vous exploitez déjà : selon le projet, pas d’import, vous travaillez sur les tables en direct.** C’est une base sans code auto-hébergeable avec une édition Community gratuite ; ses fonctions d’IA appellent un modèle que vous connectez, et la documentation réserve l’IA auto-hébergée à l’offre Business et au-delà.",
     "quickAnswerTop": {
       "fr": {
-        "question": "NocoDB peut-il utiliser un modèle local ?",
-        "answer": "Selon NocoDB, son intégration compatible OpenAI accepte tout point d’accès qui parle l’API OpenAI, y compris des modèles que vous hébergez ; la documentation ne cite pas Ollama et PromptQuorum n’en a pas testé.",
+        "question": "NocoDB fonctionne-t-il avec ma base existante ?",
+        "answer": "Oui. Selon le projet, vous connectez PostgreSQL, MySQL, SQL Server ou Oracle et travaillez sur les tables en direct. Ses fonctions d’IA peuvent appeler un point d’accès compatible OpenAI, y compris un modèle que vous hébergez ; la documentation ne cite pas Ollama.",
         "bullets": [
           "Fonctionne avec Docker ; l’édition Community est gratuite à auto-héberger.",
           "La documentation indique que les déploiements auto-hébergés (offre Business et au-delà) doivent configurer leur propre intégration d’IA.",
@@ -1078,8 +1282,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer NocoDB",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
       },
       {
         "label": "Fonctions",
@@ -1090,8 +1302,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1135,6 +1355,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La licence de l’édition Community autorise l’usage professionnel interne et l’usage personnel ou non commercial, avec des limites pour proposer NocoDB à des tiers.",
           "NocoDB lui-même exige au moins 2 vCPU, 2 Go de RAM et 10 Go de disque ; un modèle local a besoin de son propre matériel.",
           "Les binaires précompilés ne sont plus publiés : l’installation passe par Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Fondé sur le site, la documentation et le dépôt, lus jusqu’au 1er janvier 2027 ; non testé en pratique."
+          }
         ]
       },
       "getIt": {
@@ -1181,7 +1407,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Texte de la licence](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "L’application pour iPhone et iPad se connecte à NocoDB Cloud ou à votre propre serveur ; le README annonce une application Android prochainement."
+        "note": "L’application mobile pour iPhone, iPad et Android (8.0 ou plus) se connecte à NocoDB Cloud ou à votre serveur."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer NocoDB",
+        "content": [
+          "**Il faut Docker et un terminal.**"
+        ],
+        "numberedItems": [
+          "Installez Docker (Docker Desktop sur Mac ou Windows).",
+          "Pour démarrer vite, lancez `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest` ; sur un serveur Linux, `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` met en place PostgreSQL et Redis.",
+          "Ouvrez http://localhost:8080 ou l’adresse de votre serveur et créez un projet.",
+          "Pour vos données, cliquez sur Connect to DB sur la page du projet, saisissez la connexion puis Test connection.",
+          "Pour l’IA, ajoutez une [connexion compatible OpenAI](https://nocodb.com/platform/integrations/openai-compatible) avec URL de base, clé d’API et noms de modèles."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1205,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "Plateforme",
-            "NocoDB": "Docker sous Linux, macOS, Windows ; application iPhone et iPad"
+            "NocoDB": "Docker sous Linux, macOS, Windows ; applications iPhone, iPad et Android"
           },
           {
             "Critère": "Matériel",
@@ -1225,6 +1465,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**NocoDB est léger : la [documentation d’auto-hébergement](https://nocodb.com/docs/self-hosting) indique au minimum 2 vCPU, 2 Go de RAM et 10 Go de disque.**"
+        ],
+        "items": [
+          "**En production :** 4 vCPU, 8 Go de RAM et 50 Go de disque ou plus sont recommandés.",
+          "**Modèle local :** NocoDB n’exécute aucun modèle, le serveur de modèle a besoin de son propre matériel."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "Ce que fait NocoDB",
@@ -1239,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fonctions d’IA et connexions de modèles",
         "content": [
           "**Les fonctions d’IA de NocoDB appellent un modèle que vous connectez ; aucun modèle ne tourne dans NocoDB lui-même.** NocoAI est un assistant qui crée des tables, champs, vues, workflows et tableaux de bord, répond aux questions sur vos données et modifie des enregistrements, et demande une validation avant les actions destructrices ou la publication.",
-          "L’intégration compatible OpenAI demande une URL de base d’API et une clé d’API, puis vous choisissez les modèles proposés. NocoDB affirme qu’elle fonctionne avec tout point d’accès qui parle l’API OpenAI, y compris des modèles que vous hébergez ; sa documentation ne cite ni Ollama, ni vLLM, ni LM Studio, et PromptQuorum n’a testé aucun modèle local.",
+          "L’intégration compatible OpenAI demande une URL de base d’API et une clé d’API, puis vous choisissez les modèles proposés. NocoDB affirme qu’elle fonctionne avec tout point d’accès qui parle l’API OpenAI, y compris des modèles que vous hébergez ; sa documentation ne cite ni Ollama, ni vLLM, ni LM Studio.",
           "Sur NocoDB Cloud, NocoAI exige une offre Plus ou supérieure et fonctionne avec des crédits inclus ou votre propre clé. Pour les déploiements auto-hébergés, la documentation indique que vous devez configurer votre propre intégration d’IA, et la situe à partir de l’offre Business."
         ],
         "columns": [
@@ -1269,11 +1520,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Éditer une base existante :** consultez les tables en grille, kanban, calendrier ou formulaire.",
+          "**Demander à NocoAI :** par exemple afficher les enregistrements modifiés ces 7 derniers jours ou bâtir un tableau de bord des tâches ouvertes.",
+          "**Remplir une colonne :** un champ IA rédige ou extrait une valeur par enregistrement."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Selon la documentation, une installation auto-hébergée conserve les enregistrements dans la base que vous connectez ; que les prompts la quittent dépend du point d’accès de modèle que vous configurez.** PromptQuorum n’a pas inspecté le trafic, et la documentation ne dit pas ce que NocoDB envoie au point d’accès."
+          "**Selon la documentation, une installation auto-hébergée conserve les enregistrements dans la base que vous connectez ; que les prompts la quittent dépend du point d’accès de modèle que vous configurez.** La documentation ne dit pas ce que NocoDB envoie au point d’accès."
         ],
         "items": [
           "La télémétrie est activée par défaut ; selon la documentation des variables d’environnement, NC_DISABLE_TELE la désactive, et elle demande de la laisser active.",
@@ -1281,6 +1541,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La politique de confidentialité de NocoDB indique que des prestataires d’observabilité et d’assurance qualité de l’IA peuvent traiter le contenu des conversations, les entrées et les sorties, et renvoie aux conditions de NocoAI, que PromptQuorum n’a pas lues.",
           "Dans son rapport du 16 décembre 2026, NocoDB indique qu’un attaquant a atteint une partie de l’infrastructure de NocoDB Cloud ; des données de licence de certaines installations auto-hébergées ont été exposées et sont réémises, et aucune image Docker publiée n’a été modifiée. Les notes de la version 2026.12.0 recommandent la mise à jour.",
           "Proposer NocoDB à des tiers comme service hébergé peut exiger une licence commerciale, selon la documentation d’auto-hébergement."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Modifier la production par mégarde.** Avec Allow Data Write/Edit, les changements vont dans la base connectée ([doc](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**Oublier la clé de chiffrement.** Définissez NC_CONNECTION_ENCRYPT_KEY pour chiffrer les identifiants de base et ne la changez pas à la main ensuite ([doc](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**Rester sur une ancienne version.** La [version 2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) recommande vivement la mise à jour après l’incident cloud de décembre.",
+          "**Attendre l’IA dans l’édition gratuite auto-hébergée.** La documentation la réserve à Business et au-delà."
         ]
       },
       "vsAlternatives": {
@@ -1327,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Existe-t-il une application mobile ?",
-            "a": "Oui pour iPhone et iPad ; l’application de l’App Store se connecte à NocoDB Cloud ou à votre propre serveur. Le README annonce Android prochainement."
+            "a": "Oui. La documentation cite des applications iPhone, iPad et Android 8.0 ou plus, reliées à NocoDB Cloud ou à votre serveur."
           },
           {
             "q": "Peut-il fonctionner sans internet ?",
@@ -1368,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1376,11 +1646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-ja.webp",
-    "title": "NocoDBレビュー：セルフホストAIの選択肢があるノーコードデータベース",
-    "seoTitle": "NocoDBレビュー：ノーコードDBとセルフホストAIの選択肢",
+    "title": "NocoDBレビュー：自分のDBを表計算のように扱う",
+    "seoTitle": "NocoDBレビュー：DBを表計算風に操作",
     "intro": "NocoDBは、自分のデータベースの上にテーブル、社内アプリ、ワークフロー、AIアシスタントを重ねるノーコードプラットフォームです。ローカルAIアプリではなく、AI機能は自分で接続したモデルを呼び出し、そのモデルは自前で運用するエンドポイントでも構いません。このレビューでは、AIの位置づけ、セルフホストで変わる点、比較先を扱います。",
-    "metaDescription": "NocoDBはDockerでセルフホストできるノーコードデータベース。AI機能はOpenAI互換のモデルエンドポイント（自前運用も可）を使い、ライセンス付きのセルフホストプランで利用できます。",
-    "twitterDescription": "NocoDBレビュー：セルフホストできるノーコードデータベース。AI機能は自前のOpenAI互換エンドポイントを使えます。情報源を確認、実機テストは未実施。",
+    "metaDescription": "PostgreSQLやMySQLがあるならNocoDBは使う価値あり。インポート不要で実データを表計算風に扱え、無料のCommunity版を自分で運用できます。",
+    "twitterDescription": "PostgreSQLやMySQLがあるならNocoDBは使う価値あり。インポート不要で実データを表計算風に扱え、無料のCommunity版を自分で運用できます。",
     "audience": "社内のデータツールを運用していて、NocoDBのAI機能が自前で動かすモデルを使えるかどうか知りたいチームやセルフホスターに向けた内容です。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1395,11 +1665,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDBはセルフホストできるノーコードデータベースで、AI機能は自分で接続したモデルを呼び出します。そのモデルは自前で運用してもかまいません。** まずデータベースツールであり、ドキュメントによればセルフホストでAIを使うにはBusinessプラン以上が必要です。このレビューは公式サイト、ドキュメント、リポジトリに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**NocoDBは、すでに使っているPostgreSQLやMySQLに表計算風の画面をかぶせます。プロジェクトによればインポート不要で、実テーブルをそのまま扱えます。** 無料のCommunity版があるセルフホスト型ノーコードデータベースです。AI機能は自分で接続するモデルを呼び出し、ドキュメントではセルフホストのAIはBusinessプラン以上とされます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "NocoDBはローカルモデルを使えますか？",
-        "answer": "NocoDBによれば、OpenAI互換の連携はOpenAI APIで話せるエンドポイントなら何でも受け付け、自前で運用するモデルも含まれます。ドキュメントにOllamaの記載はなく、PromptQuorumも試していません。",
+        "question": "NocoDBは今あるデータベースで使えますか？",
+        "answer": "はい。プロジェクトによれば、PostgreSQL、MySQL、SQL Server、Oracleを接続して実テーブルを操作できます。AI機能はOpenAI互換のエンドポイントを呼び出せ、自前のモデルも使えます。ドキュメントにOllamaの記載はありません。",
         "bullets": [
           "Dockerで動作し、Communityエディションはセルフホストなら無料です。",
           "ドキュメントによれば、セルフホスト環境（Businessプラン以上）では自前のAI連携を設定する必要があります。",
@@ -1418,8 +1688,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "NocoDBの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "ハードウェア要件",
+        "anchor": "hardware"
       },
       {
         "label": "できること",
@@ -1430,8 +1708,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1475,6 +1761,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Communityエディションのライセンスは社内業務での利用と個人・非商用利用を認め、第三者への提供には制限があります。",
           "NocoDB自体に必要なのは最低2 vCPU、RAM 2 GB、ディスク10 GBで、ローカルモデルには別のハードウェアが要ります。",
           "ビルド済みバイナリは公開されなくなり、導入はDocker経由です。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "公式サイト、ドキュメント、リポジトリ（2027年1月1日までに確認）に基づきます。実機テストはしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1521,7 +1813,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[ライセンス本文](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "iPhone・iPad用アプリはNocoDB Cloudか自分のサーバーにサインインして使います。READMEではAndroidアプリは近日公開とされています。"
+        "note": "iPhone・iPad・Android（8.0以降）のモバイルアプリは、NocoDB Cloudか自分のサーバーにサインインして使います。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "NocoDBの導入手順",
+        "content": [
+          "**Dockerとターミナルが必要です。**"
+        ],
+        "numberedItems": [
+          "Dockerを入れます（MacやWindowsはDocker Desktop）。",
+          "手早く試すなら`docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`を実行します。Linuxサーバーでは`bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick`でPostgreSQLとRedisも構成されます。",
+          "http://localhost:8080 かサーバーのアドレスを開き、プロジェクトを作ります。",
+          "自分のデータはプロジェクト画面のConnect to DBで接続情報を入れ、Test connectionで確認します。",
+          "AIは[OpenAI互換の接続](https://nocodb.com/platform/integrations/openai-compatible)にベースURL、APIキー、モデル名を登録します。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1545,7 +1851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "対応環境",
-            "NocoDB": "DockerでLinux・macOS・Windows、iPhone・iPad用アプリ"
+            "NocoDB": "DockerでLinux・macOS・Windows、iPhone・iPad・Android用アプリ"
           },
           {
             "項目": "必要環境",
@@ -1565,6 +1871,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "ハードウェア要件",
+        "content": [
+          "**NocoDB本体は軽量です。[セルフホストのドキュメント](https://nocodb.com/docs/self-hosting)は最低2 vCPU、RAM 2 GB、ディスク10 GBとしています。**"
+        ],
+        "items": [
+          "**本番運用：**4 vCPU、RAM 8 GB、ディスク50 GB以上が推奨です。",
+          "**ローカルモデル：**NocoDB自体はモデルを実行しないため、モデル用サーバーに別のハードウェアが必要です。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "NocoDBでできること",
@@ -1579,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "AI機能とモデル接続",
         "content": [
           "**NocoDBのAI機能は、自分で接続したモデルを呼び出します。モデルがNocoDBの中で動くことはありません。** NocoAIは、テーブル・フィールド・ビュー・ワークフロー・ダッシュボードを作り、データに関する質問に答え、レコードを編集するアシスタントで、破壊的な操作や公開の前には承認を求めます。",
-          "OpenAI互換の連携では、APIのベースURLとAPIキーを入力し、提供するモデルを選びます。NocoDBによれば、OpenAI APIで話せるエンドポイントなら、自前で運用するモデルを含め何でも使えます。ドキュメントにOllama、vLLM、LM Studioの記載はなく、PromptQuorumはローカルモデルを試していません。",
+          "OpenAI互換の連携では、APIのベースURLとAPIキーを入力し、提供するモデルを選びます。NocoDBによれば、OpenAI APIで話せるエンドポイントなら、自前で運用するモデルを含め何でも使えます。ドキュメントにOllama、vLLM、LM Studioの記載はありません。",
           "NocoDB CloudではNocoAIにPlus以上のプランが必要で、付属のクレジットか自分のキーで動きます。セルフホスト環境では、ドキュメントによれば自前のAI連携を設定する必要があり、それはBusinessプラン以上とされています。"
         ],
         "columns": [
@@ -1609,11 +1926,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**既存データベースの編集：**実テーブルをグリッド、カンバン、カレンダー、フォームで表示。",
+          "**NocoAIに依頼：**直近7日に更新されたレコードの表示や、未完了タスクのダッシュボード作成。",
+          "**列の自動入力：**AIフィールドがレコードごとに値を書いたり抽出したりします。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**ドキュメントによれば、セルフホスト環境ではレコードは自分で接続したデータベースに保存されます。プロンプトがそこから出るかどうかは、設定したモデルのエンドポイント次第です。** PromptQuorumは通信内容を検査しておらず、NocoDBがエンドポイントに何を送るかはドキュメントに書かれていません。"
+          "**ドキュメントによれば、セルフホスト環境ではレコードは自分で接続したデータベースに保存されます。プロンプトがそこから出るかどうかは、設定したモデルのエンドポイント次第です。** NocoDBがエンドポイントに何を送るかはドキュメントに書かれていません。"
         ],
         "items": [
           "テレメトリは初期状態で有効です。環境変数のドキュメントによればNC_DISABLE_TELEで無効にでき、有効のままにするよう求めています。",
@@ -1621,6 +1947,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "NocoDBのプライバシーポリシーによれば、AIの監視・品質保証を担う事業者が会話の内容、入力、出力を処理することがあり、詳細はNocoAI利用規約を参照するよう案内しています。PromptQuorumはその規約を読んでいません。",
           "2026年12月16日の報告で、NocoDBは攻撃者がNocoDB Cloudのインフラの一部に到達したと述べています。一部のセルフホスト環境のライセンス情報が流出して再発行中であり、公開済みのDockerイメージは改ざんされていないとのことです。2026.12.0のリリースノートはアップデートを推奨しています。",
           "セルフホストのドキュメントによれば、NocoDBをホスティングサービスとして第三者に提供するには商用ライセンスが必要になる場合があります。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**本番データをうっかり変更する。**Allow Data Write/Editが有効だと編集は接続先DBに反映されます（[ドキュメント](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)）。",
+          "**暗号化キーを設定しない。**DB接続の認証情報を暗号化するためNC_CONNECTION_ENCRYPT_KEYを設定し、後から手で変えないでください（[ドキュメント](https://nocodb.com/docs/self-hosting/environment-variables)）。",
+          "**古い版のまま使う。**12月のクラウド事故を受け、[2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0)は早めの更新を強く勧めています。",
+          "**無料のセルフホスト版でAIを期待する。**ドキュメントではBusiness以上です。"
         ]
       },
       "vsAlternatives": {
@@ -1667,7 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "モバイルアプリはありますか？",
-            "a": "iPhoneとiPad用はあり、App StoreのアプリはNocoDB Cloudか自分のサーバーに接続します。READMEではAndroid版は近日公開とされています。"
+            "a": "はい。ドキュメントではiPhone、iPad、Android 8.0以降のアプリがあり、NocoDB Cloudか自分のサーバーに接続します。"
           },
           {
             "q": "インターネットなしで動きますか？",
@@ -1708,7 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -1716,11 +2052,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-zh.webp",
-    "title": "NocoDB 评测：带自托管 AI 选项的无代码数据库",
-    "seoTitle": "NocoDB 评测：无代码数据库及其自托管 AI 选项",
+    "title": "NocoDB 评测：把自己的数据库当表格用",
+    "seoTitle": "NocoDB 评测：数据库上的自托管表格",
     "intro": "NocoDB 是一个无代码平台，在你自己的数据库之上提供表格、内部应用、工作流和 AI 助手。它不是本地 AI 应用：其 AI 功能会调用你接入的模型，这个模型可以是你自己托管的接口。本评测介绍 AI 方面的定位、自托管带来的变化以及可对比的同类工具。",
-    "metaDescription": "NocoDB 是可用 Docker 自托管的无代码数据库。其 AI 功能使用兼容 OpenAI 的模型接口（含自托管接口），适用于带许可的自托管方案。",
-    "twitterDescription": "NocoDB 评测：可自托管的无代码数据库，AI 功能可使用你自己的兼容 OpenAI 的接口。已核对来源，未做实机测试。",
+    "metaDescription": "如果你在用 PostgreSQL 或 MySQL，NocoDB 值得一试：无需导入即可在实时数据上使用表格视图，免费社区版可自托管。",
+    "twitterDescription": "如果你在用 PostgreSQL 或 MySQL，NocoDB 值得一试：无需导入即可在实时数据上使用表格视图，免费社区版可自托管。",
     "audience": "运行内部数据工具、想知道 NocoDB 的 AI 功能能否使用自己托管的模型的团队和自托管用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1735,11 +2071,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB 是可自托管的无代码数据库，其 AI 功能会调用你接入的模型，这个模型可以由你自己托管。** 它首先是数据库工具，文档称自托管使用 AI 需要 Business 及以上方案。本评测依据官网、文档和代码仓库，未做实机测试。",
+    "leadAnswerBlock": "**NocoDB 可以在你现有的 PostgreSQL 或 MySQL 数据库上加一层表格视图：项目称无需导入，直接操作实时数据表。** 它是可自托管的无代码数据库，有免费社区版；AI 功能调用你接入的模型，文档称自托管 AI 需 Business 及以上方案。",
     "quickAnswerTop": {
       "zh": {
-        "question": "NocoDB 能使用本地模型吗？",
-        "answer": "据 NocoDB 介绍，其兼容 OpenAI 的集成接受任何支持 OpenAI API 的接口，包括你自己托管的模型；文档没有提到 Ollama，PromptQuorum 也没有测试过。",
+        "question": "NocoDB 能用我现有的数据库吗？",
+        "answer": "可以。项目称可接入 PostgreSQL、MySQL、SQL Server 或 Oracle，直接操作实时数据表。AI 功能可调用兼容 OpenAI 的接口，包括你自己托管的模型；文档没有提到 Ollama。",
         "bullets": [
           "用 Docker 运行；Community 版自托管免费。",
           "文档称自托管部署（Business 及以上方案）需要自行配置 AI 集成。",
@@ -1758,8 +2094,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何设置 NocoDB",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
       },
       {
         "label": "功能",
@@ -1770,8 +2114,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "隐私与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1815,6 +2167,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Community 版的许可允许内部商业用途以及个人或非商业用途，向他人提供 NocoDB 有限制。",
           "NocoDB 本身至少需要 2 vCPU、2 GB 内存和 10 GB 磁盘；本地模型需要自己的硬件。",
           "不再发布预编译二进制文件，安装需通过 Docker。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据官网、文档和代码仓库（阅读截至 2027 年 1 月 1 日）；未经实机测试。"
+          }
         ]
       },
       "getIt": {
@@ -1861,7 +2219,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[许可证全文](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "iPhone 和 iPad 应用可登录 NocoDB Cloud 或你自己的服务器；README 称 Android 应用即将推出。"
+        "note": "iPhone、iPad 和 Android（8.0 及以上）移动应用可登录 NocoDB Cloud 或你自己的服务器。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 NocoDB",
+        "content": [
+          "**需要 Docker 和终端。**"
+        ],
+        "numberedItems": [
+          "安装 Docker（Mac 或 Windows 用 Docker Desktop）。",
+          "快速体验执行 `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`；在 Linux 服务器上用 `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` 可一并配置 PostgreSQL 和 Redis。",
+          "打开 http://localhost:8080 或服务器地址，创建项目。",
+          "接入自有数据时，在项目页点击 Connect to DB，填写连接信息并点击 Test connection。",
+          "使用 AI 时，添加[兼容 OpenAI 的连接](https://nocodb.com/platform/integrations/openai-compatible)，填写基础 URL、API 密钥和模型名。"
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1885,7 +2257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "平台",
-            "NocoDB": "Docker（Linux、macOS、Windows）；iPhone 和 iPad 应用"
+            "NocoDB": "Docker（Linux、macOS、Windows）；iPhone、iPad 和 Android 应用"
           },
           {
             "项目": "硬件",
@@ -1905,6 +2277,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**NocoDB 本身很轻量：[自托管文档](https://nocodb.com/docs/self-hosting)给出的最低要求是 2 vCPU、2 GB 内存和 10 GB 磁盘。**"
+        ],
+        "items": [
+          "**生产环境：**建议 4 vCPU、8 GB 内存和 50 GB 以上磁盘。",
+          "**本地模型：**NocoDB 本身不运行模型，模型服务器需要单独的硬件。"
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "NocoDB 能做什么",
@@ -1919,7 +2302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "AI 功能与模型连接",
         "content": [
           "**NocoDB 的 AI 功能会调用你接入的模型，NocoDB 自身不运行任何模型。** NocoAI 是一个助手，可创建表格、字段、视图、工作流和仪表板，回答关于数据的问题并编辑记录，并在执行破坏性操作或发布前请求确认。",
-          "兼容 OpenAI 的集成需要填写 API 基础 URL 和 API 密钥，然后选择要提供的模型。NocoDB 称它适用于任何支持 OpenAI API 的接口，包括你自己托管的模型；文档没有提到 Ollama、vLLM 或 LM Studio，PromptQuorum 也没有测试过本地模型。",
+          "兼容 OpenAI 的集成需要填写 API 基础 URL 和 API 密钥，然后选择要提供的模型。NocoDB 称它适用于任何支持 OpenAI API 的接口，包括你自己托管的模型；文档没有提到 Ollama、vLLM 或 LM Studio。",
           "在 NocoDB Cloud 上，NocoAI 需要 Plus 及以上方案，使用包含的积分或你自己的密钥。对于自托管部署，文档称你必须配置自己的 AI 集成，并把这一条放在 Business 及以上方案。"
         ],
         "columns": [
@@ -1949,11 +2332,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**编辑现有数据库：**以表格、看板、日历或表单查看实时数据。",
+          "**让 NocoAI 处理：**例如显示最近 7 天更新的记录，或生成未完成任务仪表板。",
+          "**自动填列：**AI 字段为每条记录撰写或提取一个值。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**据文档，自托管安装把记录保存在你接入的数据库中；提示词是否离开，取决于你配置的模型接口。** PromptQuorum 未检查网络流量，文档也没有说明 NocoDB 会向接口发送什么。"
+          "**据文档，自托管安装把记录保存在你接入的数据库中；提示词是否离开，取决于你配置的模型接口。** 文档没有说明 NocoDB 会向接口发送什么。"
         ],
         "items": [
           "遥测默认开启；据环境变量文档，NC_DISABLE_TELE 可将其关闭，文档同时请用户保持开启。",
@@ -1961,6 +2353,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "NocoDB 的隐私政策称，AI 可观测性和质量保证服务商可能处理对话内容、输入和输出，并指引读者查看 NocoAI 条款，PromptQuorum 没有读过这些条款。",
           "在 2026 年 12 月 16 日的报告中，NocoDB 称有攻击者访问了 NocoDB Cloud 基础设施的一部分；部分自托管安装的许可信息被暴露，正在重新签发，已发布的 Docker 镜像未被改动。2026.12.0 的发布说明建议升级。",
           "据自托管文档，把 NocoDB 作为托管服务提供给第三方，可能需要商业许可。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**误改生产数据。**开启 Allow Data Write/Edit 后，修改会写入所接入的数据库（[文档](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)）。",
+          "**不设置加密密钥。**设置 NC_CONNECTION_ENCRYPT_KEY 以加密数据库凭据，之后不要手动改动（[文档](https://nocodb.com/docs/self-hosting/environment-variables)）。",
+          "**继续用旧版本。**十二月云端事件之后，[2026.12.0 版](https://github.com/nocodb/nocodb/releases/tag/2026.12.0)强烈建议升级。",
+          "**以为免费自托管版带 AI。**文档称需 Business 及以上。"
         ]
       },
       "vsAlternatives": {
@@ -2007,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "有手机应用吗？",
-            "a": "有 iPhone 和 iPad 版，App Store 应用可连接 NocoDB Cloud 或你自己的服务器。README 称 Android 版即将推出。"
+            "a": "有。文档列出 iPhone、iPad 和 Android 8.0 及以上的应用，可连接 NocoDB Cloud 或你自己的服务器。"
           },
           {
             "q": "能离线运行吗？",
@@ -2048,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2056,11 +2458,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-pt.webp",
-    "title": "Análise do NocoDB: banco de dados no-code com opções de IA auto-hospedada",
-    "seoTitle": "NocoDB: banco de dados no-code e sua IA auto-hospedada",
+    "title": "NocoDB Review: planilha auto-hospedada para seu banco",
+    "seoTitle": "NocoDB Review: planilha sobre o seu banco de dados",
     "intro": "O NocoDB é uma plataforma no-code que coloca tabelas, aplicativos internos, fluxos de trabalho e um assistente de IA sobre o seu próprio banco de dados. Não é um app de IA local: os recursos de IA chamam um modelo que você conecta, que pode ser um endpoint hospedado por você. Esta análise cobre o lado da IA, o que muda ao auto-hospedar e com o que comparar.",
-    "metaDescription": "O NocoDB é um banco de dados no-code que você auto-hospeda com Docker. Os recursos de IA usam endpoints compatíveis com OpenAI, inclusive próprios, em planos auto-hospedados com licença.",
-    "twitterDescription": "Análise do NocoDB: banco de dados no-code auto-hospedável cujos recursos de IA podem usar seu próprio endpoint compatível com OpenAI. Fontes verificadas, sem teste prático.",
+    "metaDescription": "O NocoDB compensa com PostgreSQL ou MySQL: visões de planilha sobre os dados ao vivo, sem importar, e edição Community grátis para hospedar.",
+    "twitterDescription": "O NocoDB compensa com PostgreSQL ou MySQL: visões de planilha sobre os dados ao vivo, sem importar, e edição Community grátis para hospedar.",
     "audience": "Equipes e pessoas que hospedam as próprias ferramentas de dados internas e querem saber se a IA do NocoDB pode usar um modelo hospedado por elas.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2075,11 +2477,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O NocoDB é um banco de dados no-code auto-hospedável cujos recursos de IA chamam um modelo que você conecta, que pode ser um modelo hospedado por você.** É antes de tudo uma ferramenta de banco de dados, e a documentação diz que a IA auto-hospedada exige o plano Business ou superior. Esta análise se baseia no site, na documentação e no repositório, não em testes práticos.",
+    "leadAnswerBlock": "**O NocoDB coloca visões de planilha sobre o banco PostgreSQL ou MySQL que você já usa: segundo o projeto, não há importação e você trabalha nas tabelas ao vivo.** É um banco no-code auto-hospedável com edição Community gratuita; os recursos de IA chamam um modelo que você conecta, e a documentação coloca a IA auto-hospedada no plano Business ou acima.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O NocoDB pode usar um modelo local?",
-        "answer": "Segundo o NocoDB, a integração compatível com OpenAI aceita qualquer endpoint que fale a API da OpenAI, inclusive modelos que você hospede; a documentação não cita o Ollama e o PromptQuorum não testou nenhum.",
+        "question": "O NocoDB funciona com o banco que já tenho?",
+        "answer": "Sim. Segundo o projeto, você conecta PostgreSQL, MySQL, SQL Server ou Oracle e trabalha nas tabelas ao vivo. Os recursos de IA podem chamar um endpoint compatível com OpenAI, inclusive um modelo que você hospede; a documentação não cita o Ollama.",
         "bullets": [
           "Roda com Docker; a edição Community é gratuita para auto-hospedar.",
           "A documentação diz que instalações auto-hospedadas (plano Business ou superior) precisam configurar a própria integração de IA.",
@@ -2098,8 +2500,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o NocoDB",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
       },
       {
         "label": "O que faz",
@@ -2110,8 +2520,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2155,6 +2573,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A licença da edição Community permite uso empresarial interno e uso pessoal ou não comercial, com limites para oferecer o NocoDB a terceiros.",
           "O NocoDB em si exige no mínimo 2 vCPU, 2 GB de RAM e 10 GB de disco; um modelo local precisa do próprio hardware.",
           "Binários prontos não são mais publicados, então a instalação passa pelo Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Com base no site, na documentação e no repositório, lidos até 1 de janeiro de 2027; não testado na prática."
+          }
         ]
       },
       "getIt": {
@@ -2201,7 +2625,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Texto da licença](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "O app para iPhone e iPad entra no NocoDB Cloud ou no seu próprio servidor; o README informa que um app Android está chegando."
+        "note": "O app móvel para iPhone, iPad e Android (8.0 ou mais novo) entra no NocoDB Cloud ou no seu próprio servidor."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o NocoDB",
+        "content": [
+          "**Você precisa de Docker e de um terminal.**"
+        ],
+        "numberedItems": [
+          "Instale o Docker (Docker Desktop no Mac ou Windows).",
+          "Para começar rápido, rode `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`; num servidor Linux, `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` configura PostgreSQL e Redis.",
+          "Abra http://localhost:8080 ou o endereço do servidor e crie um projeto.",
+          "Para seus dados, clique em Connect to DB na página do projeto, informe a conexão e clique em Test connection.",
+          "Para IA, adicione uma [conexão compatível com OpenAI](https://nocodb.com/platform/integrations/openai-compatible) com URL base, chave de API e nomes de modelos."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2225,7 +2663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Plataforma",
-            "NocoDB": "Docker em Linux, macOS, Windows; app para iPhone e iPad"
+            "NocoDB": "Docker em Linux, macOS, Windows; apps para iPhone, iPad e Android"
           },
           {
             "Atributo": "Hardware",
@@ -2245,6 +2683,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**O NocoDB é leve: a [documentação de auto-hospedagem](https://nocodb.com/docs/self-hosting) indica no mínimo 2 vCPU, 2 GB de RAM e 10 GB de disco.**"
+        ],
+        "items": [
+          "**Produção:** recomendam-se 4 vCPU, 8 GB de RAM e 50 GB de disco ou mais.",
+          "**Modelo local:** o NocoDB não executa modelos, então o servidor do modelo precisa de hardware próprio."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "O que o NocoDB faz",
@@ -2259,7 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Recursos de IA e conexões de modelos",
         "content": [
           "**Os recursos de IA do NocoDB chamam um modelo que você conecta; nenhum modelo roda dentro do próprio NocoDB.** O NocoAI é um assistente que cria tabelas, campos, visualizações, fluxos de trabalho e painéis, responde perguntas sobre seus dados e edita registros, e pede aprovação antes de ações destrutivas ou de publicar.",
-          "A integração compatível com OpenAI pede uma URL base da API e uma chave de API, e depois você escolhe quais modelos oferecer. O NocoDB diz que ela funciona com qualquer endpoint que fale a API da OpenAI, inclusive modelos que você hospede; a documentação não cita Ollama, vLLM nem LM Studio, e o PromptQuorum não testou nenhum modelo local.",
+          "A integração compatível com OpenAI pede uma URL base da API e uma chave de API, e depois você escolhe quais modelos oferecer. O NocoDB diz que ela funciona com qualquer endpoint que fale a API da OpenAI, inclusive modelos que você hospede; a documentação não cita Ollama, vLLM nem LM Studio.",
           "No NocoDB Cloud, o NocoAI exige o plano Plus ou superior e usa créditos incluídos ou sua própria chave. Para instalações auto-hospedadas, a documentação diz que você precisa configurar a própria integração de IA, e a coloca no plano Business e acima."
         ],
         "columns": [
@@ -2289,11 +2738,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Editar um banco existente:** veja as tabelas como grade, kanban, calendário ou formulário.",
+          "**Perguntar ao NocoAI:** por exemplo, mostrar os registros alterados nos últimos 7 dias ou montar um painel de tarefas abertas.",
+          "**Preencher uma coluna:** um campo de IA escreve ou extrai um valor por registro."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Segundo a documentação, uma instalação auto-hospedada guarda os registros no banco de dados que você conecta; se os prompts saem dele depende do endpoint de modelo que você configurar.** O PromptQuorum não inspecionou o tráfego, e a documentação não diz o que o NocoDB envia ao endpoint."
+          "**Segundo a documentação, uma instalação auto-hospedada guarda os registros no banco de dados que você conecta; se os prompts saem dele depende do endpoint de modelo que você configurar.** A documentação não diz o que o NocoDB envia ao endpoint."
         ],
         "items": [
           "A telemetria vem ativada por padrão; segundo a documentação das variáveis de ambiente, NC_DISABLE_TELE a desativa, e pede que ela seja mantida ativa.",
@@ -2301,6 +2759,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A política de privacidade do NocoDB diz que provedores de observabilidade e garantia de qualidade da IA podem processar o conteúdo das conversas, as entradas e as saídas, e remete aos termos do NocoAI, que o PromptQuorum não leu.",
           "No relatório de 16 de dezembro de 2026, o NocoDB diz que um invasor alcançou partes da infraestrutura do NocoDB Cloud; dados de licença de algumas instalações auto-hospedadas foram expostos e estão sendo reemitidos, e nenhuma imagem Docker publicada foi alterada. As notas da versão 2026.12.0 recomendam atualizar.",
           "Oferecer o NocoDB a terceiros como serviço hospedado pode exigir uma licença comercial, segundo a documentação de auto-hospedagem."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Alterar dados de produção sem querer.** Com Allow Data Write/Edit, as mudanças vão para o banco conectado ([docs](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**Não definir a chave de criptografia.** Defina NC_CONNECTION_ENCRYPT_KEY para criptografar as credenciais de bancos e não a altere à mão depois ([docs](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**Rodar uma versão antiga.** A [versão 2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) recomenda fortemente atualizar após o incidente na nuvem em dezembro.",
+          "**Esperar IA na edição gratuita auto-hospedada.** A documentação a reserva ao Business ou acima."
         ]
       },
       "vsAlternatives": {
@@ -2347,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Existe app móvel?",
-            "a": "Sim, para iPhone e iPad; o app da App Store se conecta ao NocoDB Cloud ou ao seu próprio servidor. O README informa que o Android está chegando."
+            "a": "Sim. A documentação cita apps para iPhone, iPad e Android 8.0 ou mais novo, que se conectam ao NocoDB Cloud ou ao seu servidor."
           },
           {
             "q": "Funciona sem internet?",
@@ -2388,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2396,11 +2864,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-ar.webp",
-    "title": "مراجعة NocoDB: قاعدة بيانات بلا كود مع خيارات ذكاء اصطناعي ذاتية الاستضافة",
-    "seoTitle": "مراجعة NocoDB: قاعدة بيانات بلا كود وذكاؤها ذاتي الاستضافة",
+    "title": "مراجعة NocoDB: جدول ذاتي الاستضافة لقاعدة بياناتك",
+    "seoTitle": "مراجعة NocoDB: جدول فوق قاعدة بياناتك",
     "intro": "NocoDB منصة بلا كود تضع الجداول والتطبيقات الداخلية وسير العمل ومساعد ذكاء اصطناعي فوق قاعدة بياناتك الخاصة. وهي ليست تطبيق ذكاء اصطناعي محليًا: تستدعي ميزاتها نموذجًا تربطه بنفسك، ويمكن أن يكون نقطة وصول تستضيفها أنت. تتناول هذه المراجعة جانب الذكاء الاصطناعي وما يتغير بالاستضافة الذاتية وما يمكن مقارنته.",
-    "metaDescription": "NocoDB قاعدة بيانات بلا كود تستضيفها بنفسك بـ Docker. تستخدم ميزاتها نقاط نماذج متوافقة مع OpenAI، ومنها المستضافة ذاتيًا، في خطط الاستضافة الذاتية المرخّصة.",
-    "twitterDescription": "مراجعة NocoDB: قاعدة بيانات بلا كود قابلة للاستضافة الذاتية يمكن لميزاتها استخدام نقطة وصول متوافقة مع OpenAI خاصة بك. المصادر مراجعة دون تجربة عملية.",
+    "metaDescription": "يستحق NocoDB التجربة مع PostgreSQL أو MySQL: عروض جدولية على بياناتك الحية دون استيراد، ونسخة Community مجانية تستضيفها بنفسك.",
+    "twitterDescription": "يستحق NocoDB التجربة مع PostgreSQL أو MySQL: عروض جدولية على بياناتك الحية دون استيراد، ونسخة Community مجانية تستضيفها بنفسك.",
     "audience": "فرق ومستخدمو استضافة ذاتية يشغّلون أدوات بيانات داخلية ويريدون معرفة هل تستطيع ميزات NocoDB استخدام نموذج يستضيفونه بأنفسهم.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2415,11 +2883,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB قاعدة بيانات بلا كود قابلة للاستضافة الذاتية، وتستدعي ميزاتها نموذجًا تربطه بنفسك، ويمكن أن يكون نموذجًا تستضيفه أنت.** هي أداة قواعد بيانات أولًا، ويقول التوثيق إن الذكاء الاصطناعي في الاستضافة الذاتية يتطلب خطة Business أو أعلى. تستند هذه المراجعة إلى الموقع والتوثيق والمستودع، لا إلى تجربة عملية.",
+    "leadAnswerBlock": "**يضع NocoDB عروضاً شبيهة بالجداول فوق قاعدة PostgreSQL أو MySQL التي تشغّلها أصلاً: يقول المشروع إنه لا حاجة للاستيراد وتعمل على الجداول الحية.** هو قاعدة بيانات بلا كود قابلة للاستضافة الذاتية مع نسخة Community مجانية؛ وميزات الذكاء الاصطناعي تستدعي نموذجاً تربطه، ويضع التوثيق الذكاء ذاتي الاستضافة في خطة Business فأعلى.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يستطيع NocoDB استخدام نموذج محلي؟",
-        "answer": "بحسب NocoDB، يقبل تكاملها المتوافق مع OpenAI أي نقطة وصول تتحدث بواجهة OpenAI، بما فيها النماذج التي تستضيفها بنفسك؛ ولا يذكر التوثيق Ollama، ولم تجرّب PromptQuorum أيًّا منها.",
+        "question": "هل يعمل NocoDB مع قاعدة بياناتي الحالية؟",
+        "answer": "نعم. يقول المشروع إنك تربط PostgreSQL أو MySQL أو SQL Server أو Oracle وتعمل على الجداول الحية. ويمكن لميزات الذكاء الاصطناعي استدعاء نقطة وصول متوافقة مع OpenAI، بما فيها نموذج تستضيفه بنفسك؛ ولا يذكر التوثيق Ollama.",
         "bullets": [
           "يعمل بـ Docker؛ وإصدار Community مجاني للاستضافة الذاتية.",
           "يقول التوثيق إن عمليات النشر ذاتية الاستضافة (خطة Business وما فوقها) تُعدّ تكامل الذكاء الاصطناعي بنفسها.",
@@ -2438,8 +2906,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد NocoDB",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
       },
       {
         "label": "ماذا يفعل",
@@ -2450,8 +2926,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2495,6 +2979,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يسمح ترخيص إصدار Community بالاستخدام التجاري الداخلي والاستخدام الشخصي أو غير التجاري، مع قيود على تقديم NocoDB للآخرين.",
           "يحتاج NocoDB نفسه إلى 2 vCPU و2 GB ذاكرة و10 GB قرص على الأقل؛ والنموذج المحلي يحتاج عتادًا خاصًا به.",
           "لم تعد الملفات التنفيذية الجاهزة تُنشر، فيتم التثبيت عبر Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "يستند إلى الموقع والتوثيق والمستودع المقروءة حتى 1 يناير 2027؛ دون تجربة عملية."
+          }
         ]
       },
       "getIt": {
@@ -2541,7 +3031,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[نص الترخيص](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "يسجّل تطبيق iPhone وiPad الدخول إلى NocoDB Cloud أو إلى خادمك الخاص؛ ويذكر README أن تطبيق Android قادم قريبًا."
+        "note": "يسجّل تطبيق الهاتف لـ iPhone وiPad وAndroid (8.0 أو أحدث) الدخول إلى NocoDB Cloud أو إلى خادمك."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد NocoDB",
+        "content": [
+          "**تحتاج إلى Docker وسطر أوامر.**"
+        ],
+        "numberedItems": [
+          "ثبّت Docker (Docker Desktop على Mac أو Windows).",
+          "للبدء السريع نفّذ `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`؛ وعلى خادم Linux يجهّز `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick` PostgreSQL وRedis.",
+          "افتح http://localhost:8080 أو عنوان خادمك وأنشئ مشروعاً.",
+          "لبياناتك اضغط Connect to DB في صفحة المشروع وأدخل الاتصال ثم Test connection.",
+          "للذكاء الاصطناعي أضف [اتصالاً متوافقاً مع OpenAI](https://nocodb.com/platform/integrations/openai-compatible) بعنوان أساسي ومفتاح API وأسماء النماذج."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2565,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "المنصة",
-            "NocoDB": "Docker على Linux وmacOS وWindows؛ تطبيق iPhone وiPad"
+            "NocoDB": "Docker على Linux وmacOS وWindows؛ تطبيقات iPhone وiPad وAndroid"
           },
           {
             "البند": "العتاد",
@@ -2585,6 +3089,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**NocoDB خفيف: يذكر [توثيق الاستضافة الذاتية](https://nocodb.com/docs/self-hosting) حداً أدنى 2 vCPU وذاكرة 2 GB وقرص 10 GB.**"
+        ],
+        "items": [
+          "**الإنتاج:** يوصى بـ 4 vCPU وذاكرة 8 GB وقرص 50 GB أو أكثر.",
+          "**النموذج المحلي:** لا يشغّل NocoDB أي نموذج، فيحتاج خادم النموذج إلى عتاد خاص."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "ماذا يفعل NocoDB",
@@ -2599,7 +3114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ميزات الذكاء الاصطناعي واتصالات النماذج",
         "content": [
           "**تستدعي ميزات الذكاء الاصطناعي في NocoDB نموذجًا تربطه بنفسك، ولا يعمل أي نموذج داخل NocoDB نفسه.** NocoAI مساعد ينشئ الجداول والحقول وطرق العرض وسير العمل ولوحات المعلومات، ويجيب عن أسئلة حول بياناتك ويعدّل السجلات، ويطلب موافقتك قبل الإجراءات المدمّرة أو النشر.",
-          "يطلب التكامل المتوافق مع OpenAI عنوانًا أساسيًا لواجهة API ومفتاح API، ثم تختار النماذج التي تُعرض. يقول NocoDB إنه يعمل مع أي نقطة وصول تتحدث بواجهة OpenAI، بما فيها النماذج التي تستضيفها بنفسك؛ ولا يذكر التوثيق Ollama ولا vLLM ولا LM Studio، ولم تجرّب PromptQuorum نموذجًا محليًا.",
+          "يطلب التكامل المتوافق مع OpenAI عنوانًا أساسيًا لواجهة API ومفتاح API، ثم تختار النماذج التي تُعرض. يقول NocoDB إنه يعمل مع أي نقطة وصول تتحدث بواجهة OpenAI، بما فيها النماذج التي تستضيفها بنفسك؛ ولا يذكر التوثيق Ollama ولا vLLM ولا LM Studio.",
           "في NocoDB Cloud يتطلب NocoAI خطة Plus أو أعلى ويعمل برصيد مضمّن أو بمفتاحك الخاص. وفي عمليات النشر ذاتية الاستضافة يقول التوثيق إنه عليك إعداد تكامل الذكاء الاصطناعي بنفسك، ويضع ذلك عند خطة Business وما فوقها."
         ],
         "columns": [
@@ -2629,11 +3144,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**تحرير قاعدة قائمة:** اعرض الجداول الحية شبكةً أو كانبان أو تقويماً أو نموذجاً.",
+          "**اسأل NocoAI:** مثلاً عرض السجلات المحدّثة خلال 7 أيام أو بناء لوحة للمهام المفتوحة.",
+          "**ملء عمود:** يكتب حقل الذكاء الاصطناعي قيمة لكل سجل أو يستخرجها."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**بحسب التوثيق، يحفظ التثبيت ذاتي الاستضافة السجلات في قاعدة البيانات التي تربطها؛ وخروج المطالبات منها يعتمد على نقطة وصول النموذج التي تضبطها.** لم تفحص PromptQuorum حركة الشبكة، ولا يوضح التوثيق ما الذي يرسله NocoDB إلى نقطة الوصول."
+          "**بحسب التوثيق، يحفظ التثبيت ذاتي الاستضافة السجلات في قاعدة البيانات التي تربطها؛ وخروج المطالبات منها يعتمد على نقطة وصول النموذج التي تضبطها.** ولا يوضح التوثيق ما الذي يرسله NocoDB إلى نقطة الوصول."
         ],
         "items": [
           "القياس عن بُعد مفعّل افتراضيًا؛ وبحسب توثيق متغيرات البيئة يوقفه NC_DISABLE_TELE، ويطلب إبقاءه مفعّلًا.",
@@ -2641,6 +3165,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تقول سياسة خصوصية NocoDB إن مزوّدي مراقبة الذكاء الاصطناعي وضمان الجودة قد يعالجون محتوى المحادثات والمدخلات والمخرجات، وتحيل إلى شروط NocoAI التي لم تقرأها PromptQuorum.",
           "في تقريره المؤرخ 16 ديسمبر 2026 يقول NocoDB إن مهاجمًا وصل إلى أجزاء من بنية NocoDB Cloud التحتية؛ وانكشفت بيانات ترخيص لبعض التثبيتات ذاتية الاستضافة ويجري إعادة إصدارها، ولم تُعدَّل أي صورة Docker منشورة. وتوصي ملاحظات الإصدار 2026.12.0 بالتحديث.",
           "قد يتطلب تقديم NocoDB لأطراف ثالثة كخدمة مستضافة ترخيصًا تجاريًا، بحسب توثيق الاستضافة الذاتية."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تغيير بيانات الإنتاج دون قصد.** مع Allow Data Write/Edit تذهب التعديلات إلى القاعدة المتصلة ([التوثيق](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**إهمال مفتاح التشفير.** اضبط NC_CONNECTION_ENCRYPT_KEY لتشفير بيانات اعتماد القواعد ولا تغيّره يدوياً لاحقاً ([التوثيق](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**تشغيل إصدار قديم.** يوصي [الإصدار 2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) بشدة بالترقية بعد حادثة السحابة في ديسمبر.",
+          "**توقع الذكاء الاصطناعي في النسخة المجانية ذاتية الاستضافة.** يضعه التوثيق في Business فأعلى."
         ]
       },
       "vsAlternatives": {
@@ -2687,7 +3221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يوجد تطبيق جوال؟",
-            "a": "نعم لـ iPhone وiPad؛ ويتصل تطبيق App Store بـ NocoDB Cloud أو بخادمك. ويذكر README أن Android قادم قريبًا."
+            "a": "نعم. يذكر التوثيق تطبيقات لـ iPhone وiPad وAndroid 8.0 أو أحدث تتصل بـ NocoDB Cloud أو بخادمك."
           },
           {
             "q": "هل يعمل دون إنترنت؟",
@@ -2728,7 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-23",
@@ -2736,11 +3270,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "Overview & Reference",
     "heroImage": "/images/nocodb-review-hero-ko.webp",
-    "title": "NocoDB 리뷰: 자체 호스팅 AI 옵션이 있는 노코드 데이터베이스",
-    "seoTitle": "NocoDB 리뷰: 노코드 DB와 자체 호스팅 AI 옵션",
+    "title": "NocoDB 리뷰: 내 데이터베이스를 스프레드시트처럼",
+    "seoTitle": "NocoDB 리뷰: DB 위의 셀프 호스팅 스프레드시트",
     "intro": "NocoDB는 내 데이터베이스 위에 테이블, 내부 앱, 워크플로, AI 어시스턴트를 얹는 노코드 플랫폼입니다. 로컬 AI 앱은 아니며, AI 기능은 직접 연결한 모델을 호출하고 그 모델은 직접 운영하는 엔드포인트일 수도 있습니다. 이 리뷰는 AI 측면, 자체 호스팅으로 달라지는 점, 비교 대상을 다룹니다.",
-    "metaDescription": "NocoDB는 Docker로 자체 호스팅하는 노코드 데이터베이스입니다. AI 기능은 OpenAI 호환 모델 엔드포인트(자체 운영 포함)를 사용하며 라이선스가 있는 자체 호스팅 플랜에서 쓸 수 있습니다.",
-    "twitterDescription": "NocoDB 리뷰: 자체 호스팅 가능한 노코드 데이터베이스이며 AI 기능은 직접 운영하는 OpenAI 호환 엔드포인트를 쓸 수 있습니다. 출처 확인, 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "PostgreSQL이나 MySQL을 쓴다면 NocoDB는 써볼 만합니다. 가져오기 없이 실데이터를 표로 다루고 무료 Community판을 직접 운영합니다.",
+    "twitterDescription": "PostgreSQL이나 MySQL을 쓴다면 NocoDB는 써볼 만합니다. 가져오기 없이 실데이터를 표로 다루고 무료 Community판을 직접 운영합니다.",
     "audience": "내부 데이터 도구를 운영하면서 NocoDB의 AI 기능이 직접 호스팅하는 모델을 쓸 수 있는지 알고 싶은 팀과 자체 호스팅 사용자를 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2755,11 +3289,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**NocoDB는 자체 호스팅 가능한 노코드 데이터베이스이며, AI 기능은 직접 연결한 모델을 호출하고 그 모델은 직접 호스팅할 수도 있습니다.** 우선은 데이터베이스 도구이고, 문서에 따르면 자체 호스팅 환경에서 AI를 쓰려면 Business 플랜 이상이 필요합니다. 이 리뷰는 웹사이트, 문서, 저장소를 바탕으로 하며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**NocoDB는 이미 운영 중인 PostgreSQL이나 MySQL 위에 스프레드시트형 보기를 올립니다. 프로젝트에 따르면 가져오기 없이 실시간 테이블에서 작업합니다.** 무료 Community판이 있는 셀프 호스팅 노코드 데이터베이스이며, AI 기능은 연결한 모델을 호출하고 문서상 셀프 호스팅 AI는 Business 요금제 이상입니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "NocoDB는 로컬 모델을 쓸 수 있습니까?",
-        "answer": "NocoDB에 따르면 OpenAI 호환 통합은 OpenAI API로 통신하는 모든 엔드포인트를 받으며, 직접 호스팅하는 모델도 포함됩니다. 문서에는 Ollama가 언급되지 않으며 PromptQuorum도 시험하지 않았습니다.",
+        "question": "NocoDB는 기존 데이터베이스에서 쓸 수 있나요?",
+        "answer": "네. 프로젝트에 따르면 PostgreSQL, MySQL, SQL Server, Oracle을 연결해 실시간 테이블에서 작업합니다. AI 기능은 직접 호스팅한 모델을 포함한 OpenAI 호환 엔드포인트를 호출할 수 있으며, 문서에는 Ollama가 언급되지 않습니다.",
         "bullets": [
           "Docker로 실행하며 Community 에디션은 자체 호스팅 시 무료입니다.",
           "문서에 따르면 자체 호스팅 환경(Business 플랜 이상)에서는 자체 AI 통합을 설정해야 합니다.",
@@ -2778,8 +3312,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "NocoDB 설정 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
       },
       {
         "label": "주요 기능",
@@ -2790,8 +3332,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "local-ai-tools"
       },
       {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2835,6 +3385,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Community 에디션 라이선스는 내부 업무용과 개인·비상업적 사용을 허용하며, 제3자에게 제공하는 데에는 제한이 있습니다.",
           "NocoDB 자체에는 최소 2 vCPU, RAM 2 GB, 디스크 10 GB가 필요하며, 로컬 모델에는 별도 하드웨어가 필요합니다.",
           "미리 빌드된 바이너리는 더 이상 배포되지 않아 설치는 Docker로 합니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "웹사이트, 문서, 저장소(2027년 1월 1일까지 확인)에 근거하며 직접 테스트하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2881,7 +3437,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[라이선스 전문](https://github.com/nocodb/nocodb/blob/develop/LICENSE.md)"
           }
         ],
-        "note": "iPhone·iPad 앱은 NocoDB Cloud 또는 내 서버에 로그인해 사용하며, README는 Android 앱이 곧 나온다고 밝힙니다."
+        "note": "iPhone, iPad, Android(8.0 이상) 모바일 앱은 NocoDB Cloud 또는 내 서버에 로그인해 사용합니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "NocoDB 설정 방법",
+        "content": [
+          "**Docker와 터미널이 필요합니다.**"
+        ],
+        "numberedItems": [
+          "Docker를 설치합니다(Mac, Windows는 Docker Desktop).",
+          "빠르게 시작하려면 `docker run -d --name noco -v \"$(pwd)\"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest`을 실행합니다. Linux 서버에서는 `bash <(curl -sSL https://install.nocodb.com/noco.sh) --quick`이 PostgreSQL과 Redis까지 구성합니다.",
+          "http://localhost:8080 또는 서버 주소를 열고 프로젝트를 만듭니다.",
+          "내 데이터는 프로젝트 화면에서 Connect to DB를 눌러 연결 정보를 넣고 Test connection을 누릅니다.",
+          "AI를 쓰려면 기본 URL, API 키, 모델 이름으로 [OpenAI 호환 연결](https://nocodb.com/platform/integrations/openai-compatible)을 추가합니다."
+        ]
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2905,7 +3475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "플랫폼",
-            "NocoDB": "Docker(Linux, macOS, Windows), iPhone·iPad 앱"
+            "NocoDB": "Docker(Linux, macOS, Windows), iPhone·iPad·Android 앱"
           },
           {
             "항목": "사양",
@@ -2925,6 +3495,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**NocoDB 자체는 가볍습니다. [셀프 호스팅 문서](https://nocodb.com/docs/self-hosting)의 최소 사양은 2 vCPU, RAM 2 GB, 디스크 10 GB입니다.**"
+        ],
+        "items": [
+          "**운영 환경:** 4 vCPU, RAM 8 GB, 디스크 50 GB 이상을 권장합니다.",
+          "**로컬 모델:** NocoDB는 모델을 직접 실행하지 않으므로 모델 서버에 별도 하드웨어가 필요합니다."
+        ]
+      },
       "whatIs": {
         "id": "what-is-nocodb",
         "title": "NocoDB가 하는 일",
@@ -2939,7 +3520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "AI 기능과 모델 연결",
         "content": [
           "**NocoDB의 AI 기능은 직접 연결한 모델을 호출하며, NocoDB 안에서 모델이 실행되지는 않습니다.** NocoAI는 테이블, 필드, 뷰, 워크플로, 대시보드를 만들고 데이터에 관한 질문에 답하며 레코드를 편집하는 어시스턴트로, 파괴적인 작업이나 게시 전에 승인을 요청합니다.",
-          "OpenAI 호환 통합에는 API 기본 URL과 API 키를 입력한 뒤 제공할 모델을 고릅니다. NocoDB는 OpenAI API로 통신하는 모든 엔드포인트와 작동하며 직접 호스팅하는 모델도 포함된다고 설명합니다. 문서에는 Ollama, vLLM, LM Studio가 언급되지 않으며 PromptQuorum도 로컬 모델을 시험하지 않았습니다.",
+          "OpenAI 호환 통합에는 API 기본 URL과 API 키를 입력한 뒤 제공할 모델을 고릅니다. NocoDB는 OpenAI API로 통신하는 모든 엔드포인트와 작동하며 직접 호스팅하는 모델도 포함된다고 설명합니다. 문서에는 Ollama, vLLM, LM Studio가 언급되지 않습니다.",
           "NocoDB Cloud에서는 NocoAI에 Plus 플랜 이상이 필요하며 포함된 크레딧이나 내 키로 동작합니다. 자체 호스팅 환경에서는 문서에 따르면 자체 AI 통합을 설정해야 하며, 이를 Business 플랜 이상으로 안내합니다."
         ],
         "columns": [
@@ -2969,11 +3550,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**기존 DB 편집:** 실시간 테이블을 그리드, 칸반, 캘린더, 양식으로 봅니다.",
+          "**NocoAI에 요청:** 최근 7일간 바뀐 레코드 보기나 미완료 작업 대시보드 만들기.",
+          "**열 채우기:** AI 필드가 레코드마다 값을 작성하거나 추출합니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**문서에 따르면 자체 호스팅 설치는 레코드를 연결한 데이터베이스에 저장하며, 프롬프트가 밖으로 나가는지는 설정한 모델 엔드포인트에 달려 있습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았으며, NocoDB가 엔드포인트로 무엇을 보내는지는 문서에 나와 있지 않습니다."
+          "**문서에 따르면 자체 호스팅 설치는 레코드를 연결한 데이터베이스에 저장하며, 프롬프트가 밖으로 나가는지는 설정한 모델 엔드포인트에 달려 있습니다.** NocoDB가 엔드포인트로 무엇을 보내는지는 문서에 나와 있지 않습니다."
         ],
         "items": [
           "텔레메트리는 기본으로 켜져 있습니다. 환경 변수 문서에 따르면 NC_DISABLE_TELE로 끌 수 있으며, 문서는 켜 두기를 권합니다.",
@@ -2981,6 +3571,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "NocoDB의 개인정보 처리방침에 따르면 AI 관측·품질 보증 업체가 대화 내용, 입력, 출력을 처리할 수 있으며, 자세한 내용은 NocoAI 약관을 참조하라고 안내합니다. PromptQuorum은 이 약관을 읽지 않았습니다.",
           "2026년 12월 16일 보고서에서 NocoDB는 공격자가 NocoDB Cloud 인프라 일부에 접근했다고 밝혔습니다. 일부 자체 호스팅 설치의 라이선스 정보가 노출되어 재발급 중이며, 게시된 Docker 이미지는 변경되지 않았다고 합니다. 2026.12.0 릴리스 노트는 업데이트를 권장합니다.",
           "자체 호스팅 문서에 따르면 NocoDB를 호스팅 서비스로 제3자에게 제공하려면 상용 라이선스가 필요할 수 있습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**운영 데이터를 실수로 바꿈.** Allow Data Write/Edit를 켜면 수정이 연결한 DB에 반영됩니다([문서](https://nocodb.com/docs/product-docs/data-sources/connect-to-data-source)).",
+          "**암호화 키를 설정하지 않음.** DB 자격 증명을 암호화하도록 NC_CONNECTION_ENCRYPT_KEY를 설정하고 나중에 손으로 바꾸지 마세요([문서](https://nocodb.com/docs/self-hosting/environment-variables)).",
+          "**구버전 사용.** 12월 클라우드 사고 이후 [2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0)은 업그레이드를 강력히 권합니다.",
+          "**무료 셀프 호스팅판에서 AI를 기대함.** 문서상 Business 이상입니다."
         ]
       },
       "vsAlternatives": {
@@ -3027,7 +3627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "모바일 앱이 있습니까?",
-            "a": "iPhone과 iPad용이 있으며 App Store 앱은 NocoDB Cloud 또는 내 서버에 연결됩니다. README는 Android 앱이 곧 나온다고 밝힙니다."
+            "a": "있습니다. 문서에는 iPhone, iPad, Android 8.0 이상 앱이 나와 있으며 NocoDB Cloud나 내 서버에 연결됩니다."
           },
           {
             "q": "인터넷 없이 동작합니까?",
@@ -3067,5 +3667,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

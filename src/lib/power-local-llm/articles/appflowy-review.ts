@@ -1,13 +1,13 @@
 // AppFlowy Review: open-source docs, databases and projects workspace with local workspaces, cloud sync and a self-hosted edition
 // Slug: appflowy-review
-// Facts read 2026-12-22 from the GitHub repository (README, LICENSE, releases 0.15.0-0.15.3, API), appflowy.com (home, pricing, download), the AppFlowy-Cloud licence files and the App Store listing. Privacy policy and terms pages returned no readable text. Not hands-on tested, no network capture.
-// Stale-project warning is OFF (release 0.15.3 on 2026-12-11). HQ flag unset (no policy source read).
+// Facts read 2026-12-22 from the GitHub repository (README, LICENSE, releases 0.15.0-0.16.0, API; Local AI blog and source code 2027-01-01), appflowy.com (home, pricing, download), the AppFlowy-Cloud licence files and the App Store listing. Privacy policy and terms pages returned no readable text. Not hands-on tested, no network capture.
+// Stale-project warning is OFF (release 0.16.0 on 2026-12-23). HQ flag unset (no policy source read).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-en.webp",
-    "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
-    "seoTitle": "AppFlowy Review: Open-Source Workspace, AGPL-3.0, Free Plan",
+    "title": "AppFlowy Review: Free Open-Source Workspace With Local AI",
+    "seoTitle": "AppFlowy Review: Free, AGPL-3.0, Local AI via Ollama",
     "intro": "AppFlowy is an open-source workspace for documents, databases and projects, built with Flutter and Rust. It runs on macOS, Windows, Linux, iOS and Android, offers a free Personal plan and a self-hosted edition, and includes AI features. This review covers editions, AI and privacy limits.",
-    "metaDescription": "AppFlowy is an AGPL-3.0 workspace for docs, databases and projects on desktop and mobile, with a free plan, Pro at $12 per member and a self-hosted edition. Sources checked.",
-    "twitterDescription": "AppFlowy review: open-source Notion alternative with a free plan, a self-hosted edition and AI features. Sources checked, not hands-on tested.",
+    "metaDescription": "AppFlowy is worth a try as an open-source Notion alternative: free Personal plan, local AI through Ollama on desktop, and a self-hosted edition.",
+    "twitterDescription": "AppFlowy is worth a try as an open-source Notion alternative: free Personal plan, local AI through Ollama on desktop, and a self-hosted edition.",
     "audience": "People who want an open-source docs and project workspace on desktop and phone, who care where the data lives, and who want to know what the AI features need.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy is an open-source workspace for documents, databases and projects that runs on macOS, Windows, Linux, iOS and Android.** The client is AGPL-3.0, a free Personal plan exists, and a self-hosted edition is sold under a separate licence. This review is based on the repository, the website and the release notes, not on hands-on testing.",
+    "leadAnswerBlock": "**AppFlowy is an open-source alternative to Notion whose AI can run on your own computer through Ollama, and the maker says this Local AI is free.** It covers documents, databases and projects on macOS, Windows, Linux, iOS and Android; the client is AGPL-3.0, with a free Personal plan and a separately licensed self-hosted edition.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does AppFlowy keep my data on my own machine?",
-        "answer": "Only partly. Cloud workspaces sync through AppFlowy's servers, while the website says a self-hosted instance stays on your own infrastructure. The release notes also mention local workspaces, but some features need a server connection.",
+        "question": "Can AppFlowy run AI on my own computer?",
+        "answer": "Yes, in the desktop app: AppFlowy says its Local AI is free and runs through Ollama on macOS (M1 or later), Windows 10 or later and Linux. Cloud workspaces still sync through AppFlowy's servers, while the website says a self-hosted instance stays on your own infrastructure.",
         "bullets": [
           "AGPL-3.0 client; Personal plan $0, Pro $12 per member and month billed annually.",
           "Desktop apps for macOS, Windows and Linux, plus iOS and Android apps.",
-          "Latest release read: 0.15.3, published on 11 December 2026."
+          "Latest release read: 0.16.0, published on 23 December 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -57,6 +57,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "How to Set Up AppFlowy",
+        "anchor": "setup"
+      },
+      {
         "label": "At a Glance",
         "anchor": "at-a-glance"
       },
@@ -65,12 +69,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "AI and Limits",
+        "label": "Local AI with Ollama",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
       },
       {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -112,8 +124,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Client licence: AGPL-3.0; the paid self-hosted edition has its own licence agreement.",
           "Personal plan: free, 1 workspace owner, 100 MB storage, 7 days of version history.",
           "Pro plan: $12 per member and month billed annually, unlimited storage, 90 days of version history.",
-          "The release notes for 0.15.0 mention Ollama models; PromptQuorum found no setup guide for local models.",
-          "Latest release read: 0.15.3, published on 11 December 2026."
+          "The desktop app has Local AI through Ollama, which the maker announced as free in April 2025.",
+          "Latest release read: 0.16.0, published on 23 December 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the repository, source code, website and release notes, read up to 1 January 2027; not hands-on tested."
+          }
         ]
       },
       "getIt": {
@@ -154,6 +172,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Self-hosting follows the guide linked above. The paid self-hosted edition is covered by a separate software licence agreement from APPFLOWY PTE. LTD., granted per server for one year."
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up AppFlowy",
+        "content": [
+          "**Install the app first; Ollama is only needed for Local AI.**"
+        ],
+        "numberedItems": [
+          "Download the app from the [download page](https://appflowy.com/download) or the app store on your phone.",
+          "Use AppFlowy Cloud, or run your own server with the [self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production).",
+          "For Local AI, install Ollama and run `ollama pull llama3.1` and `ollama pull nomic-embed-text`.",
+          "Keep Ollama running; the default address is http://localhost:11434.",
+          "Turn on Local AI in the desktop app settings."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "At a Glance",
@@ -164,11 +196,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "Attribute": "Released",
-            "AppFlowy": "11 December 2026"
+            "AppFlowy": "23 December 2026"
           },
           {
             "Attribute": "Last commit on main",
@@ -198,14 +230,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowy combines documents, databases and project views in one workspace.** The README calls it the open-source alternative to Notion and says it is built with Flutter and Rust.",
           "Pro adds unlimited members charged per member, timeline with dependencies, dashboards, custom team spaces, permission groups, unlimited forms and charts, and PDF export with subpages.",
-          "Release 0.15.3 added Google Calendar-based meeting reminders on macOS and Windows and linked database views; release 0.15.0 added dashboards that combine views from several databases."
+          "Release 0.15.3 added Google Calendar-based meeting reminders on macOS and Windows and linked database views; release 0.15.0 added dashboards that combine views from several databases.",
+          "Release 0.16.0 added a document outline, repeating database templates, offline Mermaid diagrams and transcription in Japanese, Korean, Mandarin and Cantonese."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "AI and Limits",
+        "title": "Local AI with Ollama",
         "content": [
-          "**AppFlowy's AI features are part of the workspace plans, and the pages read do not describe how local models are set up.** The pricing page lists AI meeting notes, AI transcript and AI responses as a limited trial on Personal and names the AI search entry Local AI."
+          "**AppFlowy can send its AI features to a model on your own computer through Ollama.** The [maker's announcement](https://appflowy.com/blog/appflowy_local_ai_ollama) lists AI chat and writing tools such as summarize, fix spelling and continue writing, on macOS (M1 or later), Windows 10 or later and Linux. In the [source code](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) the defaults are llama3.1 for chat and nomic-embed-text for embeddings."
         ],
         "columns": [
           "Item",
@@ -220,8 +253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Local models",
-            "What the project says": "Release notes for 0.15.0 mention Ollama models and PDF image reading",
-            "Limit": "No setup guide read"
+            "What the project says": "Ollama on desktop; announced as free",
+            "Limit": "Needs Ollama running and the models downloaded"
           },
           {
             "Item": "Self-hosting",
@@ -235,11 +268,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Draft and polish:** ask AI in a document to continue a text, fix spelling or shorten it.",
+          "**Catch up:** summarize a long page of notes.",
+          "**Plan work:** keep tasks in a database and view them as a board or calendar."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Where your data lives depends on the workspace type, and PromptQuorum could not read the privacy policy.** The privacy and terms pages returned no text when fetched on 22 December 2026, and PromptQuorum did not inspect network traffic."
+          "**Where your data lives depends on the workspace type; the privacy policy page returned no text when fetched.**"
         ],
         "items": [
           "The website says a self-hosted instance runs on your own infrastructure and that the vendor has no access to it.",
@@ -247,6 +289,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The pages read do not name the provider that handles AI requests on the cloud plans.",
           "The meeting reminders in 0.15.3 check a connected Google Calendar, which is an optional connection.",
           "The App Store lists APPFLOWY PTE. LTD as seller; no policy page naming a company country was read."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Local AI does not start.** Check that Ollama is running and both models are installed; some users report trouble even then ([user report](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)).",
+          "**Old self-hosted server.** Desktop 0.16.0 [requires](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 or later.",
+          "**Expecting Ollama on the phone.** This is still an [open feature request](https://github.com/AppFlowy-IO/AppFlowy/issues/8040).",
+          "**Relying on sync without a copy.** An [open user report](https://github.com/AppFlowy-IO/AppFlowy/issues/8455) describes checklist items lost with cloud sync, so keep exports of important pages."
         ]
       },
       "vsAlternatives": {
@@ -293,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does AppFlowy support local AI models?",
-            "a": "The release notes for 0.15.0 mention Ollama models and the pricing page lists Local AI for AI search on Personal. PromptQuorum found no setup guide, so check the documentation before relying on it."
+            "a": "Yes, in the desktop app through Ollama. AppFlowy announced Local AI as free in April 2025; it needs Ollama running and a chat and an embedding model downloaded. The defaults in the source code are llama3.1 and nomic-embed-text."
           },
           {
             "q": "Which platforms does AppFlowy run on?",
@@ -306,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "AppFlowy suits people who want an open-source docs and project workspace on desktop and phone, with a free plan and the option to self-host.",
-          "The reservations: the privacy policy could not be read, the local AI setup is not documented in the pages read, the free plan is small, and the self-hosted edition needs a paid licence."
+          "The reservations: the privacy policy could not be read, local AI is a desktop feature, the free plan is small, and the self-hosted edition needs a paid licence."
         ]
       },
       "sources": {
@@ -314,11 +366,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README and licence.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versions 0.15.0 to 0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versions 0.15.0 to 0.16.0.",
           "[Pricing](https://appflowy.com/pricing) — plans and limits.",
           "[Download](https://appflowy.com/download) — platforms and stores.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — self-hosting steps.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — paid self-hosted licence."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — paid self-hosted licence.",
+          "[Local AI announcement](https://appflowy.com/blog/appflowy_local_ai_ollama) — Ollama integration, April 2025.",
+          "[Local AI source code](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — default server address and models, read 1 January 2027."
         ]
       },
       "relatedReading": {
@@ -329,9 +383,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "open-source Notion alternative with free local AI via Ollama",
+      "fact": "AppFlowy says its Local AI, which runs through Ollama on desktop, is free for everyone.",
+      "sourceUrl": "https://appflowy.com/blog/appflowy_local_ai_ollama",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -339,11 +399,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-de.webp",
-    "title": "AppFlowy Test: Open-Source-Arbeitsbereich für Notizen und Projekte, auf Wunsch selbst gehostet",
-    "seoTitle": "AppFlowy Test: Open-Source-Arbeitsbereich, AGPL-3.0, Gratisplan",
+    "title": "AppFlowy Review: Kostenloser Open-Source-Workspace mit lokaler KI",
+    "seoTitle": "AppFlowy Review: gratis, AGPL-3.0, lokale KI via Ollama",
     "intro": "AppFlowy ist ein quelloffener Arbeitsbereich für Dokumente, Datenbanken und Projekte, gebaut mit Flutter und Rust. Er läuft unter macOS, Windows, Linux, iOS und Android, bietet einen kostenlosen Personal-Plan und eine selbst gehostete Edition und enthält KI-Funktionen. Der Test behandelt Editionen, KI und Datenschutzgrenzen.",
-    "metaDescription": "AppFlowy ist ein AGPL-3.0-Arbeitsbereich für Dokumente, Datenbanken und Projekte auf Desktop und Handy, mit Gratisplan, Pro ab 12 $ pro Mitglied und selbst gehosteter Edition. Quellen geprüft.",
-    "twitterDescription": "AppFlowy im Test: quelloffene Notion-Alternative mit Gratisplan, selbst gehosteter Edition und KI-Funktionen. Quellen geprüft, nicht praktisch getestet.",
+    "metaDescription": "AppFlowy lohnt sich als quelloffene Notion-Alternative: kostenloser Personal-Plan, lokale KI über Ollama am Desktop und Selbsthosting-Edition.",
+    "twitterDescription": "AppFlowy lohnt sich als quelloffene Notion-Alternative: kostenloser Personal-Plan, lokale KI über Ollama am Desktop und Selbsthosting-Edition.",
     "audience": "Menschen, die einen quelloffenen Arbeitsbereich für Dokumente und Projekte auf Desktop und Handy wollen, auf den Speicherort ihrer Daten achten und wissen möchten, was die KI-Funktionen brauchen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -358,15 +418,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy ist ein quelloffener Arbeitsbereich für Dokumente, Datenbanken und Projekte, der unter macOS, Windows, Linux, iOS und Android läuft.** Der Client steht unter AGPL-3.0, es gibt einen kostenlosen Personal-Plan, und eine selbst gehostete Edition wird unter einer eigenen Lizenz verkauft. Der Test beruht auf Repository, Website und Release-Notes, nicht auf praktischem Testen.",
+    "leadAnswerBlock": "**AppFlowy ist eine quelloffene Notion-Alternative, deren KI über Ollama auf Ihrem eigenen Rechner laufen kann, und laut Anbieter ist diese lokale KI kostenlos.** Sie deckt Dokumente, Datenbanken und Projekte unter macOS, Windows, Linux, iOS und Android ab; der Client steht unter AGPL-3.0, mit kostenlosem Personal-Plan und separat lizenzierter Selbsthosting-Edition.",
     "quickAnswerTop": {
       "de": {
-        "question": "Bleiben meine Daten bei AppFlowy auf meinem Rechner?",
-        "answer": "Nur teilweise. Cloud-Arbeitsbereiche werden über die Server von AppFlowy synchronisiert, während eine selbst gehostete Instanz laut Website auf Ihrer eigenen Infrastruktur bleibt. Die Release-Notes erwähnen auch lokale Arbeitsbereiche, doch manche Funktionen brauchen eine Serververbindung.",
+        "question": "Kann die KI von AppFlowy auf meinem Rechner laufen?",
+        "answer": "Ja, in der Desktop-App: Laut AppFlowy ist Local AI kostenlos und läuft über Ollama unter macOS (M1 oder neuer), Windows 10 oder neuer und Linux. Cloud-Arbeitsbereiche werden weiterhin über die Server von AppFlowy synchronisiert, eine selbst gehostete Instanz bleibt laut Website auf Ihrer Infrastruktur.",
         "bullets": [
           "AGPL-3.0-Client; Personal-Plan 0 $, Pro 12 $ pro Mitglied und Monat bei jährlicher Zahlung.",
           "Desktop-Apps für macOS, Windows und Linux sowie Apps für iOS und Android.",
-          "Gelesene aktuelle Version: 0.15.3, veröffentlicht am 11. Dezember 2026."
+          "Gelesene aktuelle Version: 0.16.0, veröffentlicht am 23. Dezember 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -381,6 +441,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "AppFlowy einrichten",
+        "anchor": "setup"
+      },
+      {
         "label": "Auf einen Blick",
         "anchor": "at-a-glance"
       },
@@ -389,12 +453,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "KI und Grenzen",
+        "label": "Lokale KI mit Ollama",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
       },
       {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -436,8 +508,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Client-Lizenz: AGPL-3.0; die kostenpflichtige selbst gehostete Edition hat eine eigene Lizenzvereinbarung.",
           "Personal-Plan: kostenlos, 1 Workspace-Inhaber, 100 MB Speicher, 7 Tage Versionsverlauf.",
           "Pro-Plan: 12 $ pro Mitglied und Monat bei jährlicher Zahlung, unbegrenzter Speicher, 90 Tage Versionsverlauf.",
-          "Die Release-Notes zu 0.15.0 erwähnen Ollama-Modelle; eine Anleitung für lokale Modelle hat PromptQuorum nicht gefunden.",
-          "Gelesene aktuelle Version: 0.15.3, veröffentlicht am 11. Dezember 2026."
+          "Die Desktop-App bietet lokale KI über Ollama, vom Anbieter im April 2025 als kostenlos angekündigt.",
+          "Gelesene aktuelle Version: 0.16.0, veröffentlicht am 23. Dezember 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Repository, Quellcode, Website und Release-Notes, gelesen bis zum 1. Januar 2027; nicht praktisch getestet."
+          }
         ]
       },
       "getIt": {
@@ -478,6 +556,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Das Selbsthosting folgt der oben verlinkten Anleitung. Für die kostenpflichtige selbst gehostete Edition gilt eine eigene Softwarelizenzvereinbarung von APPFLOWY PTE. LTD., erteilt pro Server für ein Jahr."
       },
+      "setup": {
+        "id": "setup",
+        "title": "AppFlowy einrichten",
+        "content": [
+          "**Zuerst die App installieren; Ollama brauchen Sie nur für die lokale KI.**"
+        ],
+        "numberedItems": [
+          "App von der [Download-Seite](https://appflowy.com/download) oder aus dem App-Store des Handys laden.",
+          "AppFlowy Cloud nutzen oder mit der [Selbsthosting-Anleitung](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) einen eigenen Server betreiben.",
+          "Für lokale KI Ollama installieren und `ollama pull llama3.1` sowie `ollama pull nomic-embed-text` ausführen.",
+          "Ollama laufen lassen; die Standardadresse ist http://localhost:11434.",
+          "Local AI in den Einstellungen der Desktop-App einschalten."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Auf einen Blick",
@@ -488,11 +580,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "Merkmal": "Veröffentlicht",
-            "AppFlowy": "11. Dezember 2026"
+            "AppFlowy": "23. Dezember 2026"
           },
           {
             "Merkmal": "Letzter Commit auf main",
@@ -522,14 +614,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowy vereint Dokumente, Datenbanken und Projektansichten in einem Arbeitsbereich.** Die README nennt es die Open-Source-Alternative zu Notion und gibt Flutter und Rust als Basis an.",
           "Pro bringt unbegrenzte Mitglieder mit Abrechnung pro Mitglied, Zeitleiste mit Abhängigkeiten, Dashboards, eigene Team-Spaces, Berechtigungsgruppen, unbegrenzte Formulare und Diagramme sowie PDF-Export mit Unterseiten.",
-          "Version 0.15.3 brachte Meeting-Erinnerungen über Google Kalender unter macOS und Windows sowie verknüpfte Datenbankansichten; Version 0.15.0 brachte Dashboards, die Ansichten mehrerer Datenbanken kombinieren."
+          "Version 0.15.3 brachte Meeting-Erinnerungen über Google Kalender unter macOS und Windows sowie verknüpfte Datenbankansichten; Version 0.15.0 brachte Dashboards, die Ansichten mehrerer Datenbanken kombinieren.",
+          "Version 0.16.0 brachte eine Dokumentgliederung, wiederkehrende Datenbankvorlagen, Offline-Mermaid-Diagramme und Transkription in Japanisch, Koreanisch, Mandarin und Kantonesisch."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "KI und Grenzen",
+        "title": "Lokale KI mit Ollama",
         "content": [
-          "**Die KI-Funktionen von AppFlowy gehören zu den Workspace-Plänen, und die gelesenen Seiten beschreiben nicht, wie lokale Modelle eingerichtet werden.** Die Preisseite nennt KI-Meeting-Notizen, KI-Transkript und KI-Antworten als begrenzte Testphase im Personal-Plan und führt die KI-Suche als Local AI auf."
+          "**AppFlowy kann seine KI-Funktionen über Ollama an ein Modell auf Ihrem Rechner schicken.** Die [Ankündigung des Anbieters](https://appflowy.com/blog/appflowy_local_ai_ollama) nennt KI-Chat und Schreibhilfen wie Zusammenfassen, Rechtschreibkorrektur und Weiterschreiben, unter macOS (M1 oder neuer), Windows 10 oder neuer und Linux. Im [Quellcode](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) sind llama3.1 für den Chat und nomic-embed-text für Embeddings voreingestellt."
         ],
         "columns": [
           "Punkt",
@@ -544,8 +637,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Lokale Modelle",
-            "Laut Projekt": "Release-Notes zu 0.15.0 erwähnen Ollama-Modelle und PDF-Bildlesen",
-            "Grenze": "Keine Anleitung gelesen"
+            "Laut Projekt": "Ollama am Desktop; als kostenlos angekündigt",
+            "Grenze": "Ollama muss laufen und die Modelle müssen geladen sein"
           },
           {
             "Punkt": "Selbsthosting",
@@ -559,11 +652,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Entwerfen und feilen:** die KI im Dokument bitten, weiterzuschreiben, Rechtschreibung zu korrigieren oder zu kürzen.",
+          "**Aufholen:** eine lange Notizseite zusammenfassen.",
+          "**Planen:** Aufgaben in einer Datenbank führen und als Board oder Kalender ansehen."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Wo Ihre Daten liegen, hängt vom Typ des Arbeitsbereichs ab, und PromptQuorum konnte die Datenschutzerklärung nicht lesen.** Die Seiten zu Datenschutz und Nutzungsbedingungen lieferten am 22. Dezember 2026 keinen Text, und PromptQuorum hat den Datenverkehr nicht geprüft."
+          "**Wo Ihre Daten liegen, hängt von der Art des Arbeitsbereichs ab; die Seite mit der Datenschutzerklärung lieferte beim Abruf keinen Text.**"
         ],
         "items": [
           "Laut Website läuft eine selbst gehostete Instanz auf Ihrer eigenen Infrastruktur, und der Anbieter hat darauf keinen Zugriff.",
@@ -571,6 +673,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die gelesenen Seiten nennen nicht den Anbieter, der KI-Anfragen in den Cloud-Plänen verarbeitet.",
           "Die Meeting-Erinnerungen in 0.15.3 prüfen einen verbundenen Google Kalender; diese Verbindung ist optional.",
           "Der App Store nennt APPFLOWY PTE. LTD als Verkäufer; eine Richtlinienseite mit dem Land des Unternehmens wurde nicht gelesen."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Lokale KI startet nicht.** Prüfen Sie, ob Ollama läuft und beide Modelle installiert sind; manche Nutzer berichten auch dann von Problemen ([Nutzerbericht](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)).",
+          "**Alter eigener Server.** Desktop 0.16.0 [setzt](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 oder neuer voraus.",
+          "**Ollama am Handy erwarten.** Das ist noch ein [offener Funktionswunsch](https://github.com/AppFlowy-IO/AppFlowy/issues/8040).",
+          "**Sich ohne Kopie auf die Synchronisierung verlassen.** Ein [offener Nutzerbericht](https://github.com/AppFlowy-IO/AppFlowy/issues/8455) beschreibt verlorene Checklisteneinträge bei der Cloud-Synchronisierung; exportieren Sie wichtige Seiten."
         ]
       },
       "vsAlternatives": {
@@ -617,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Unterstützt AppFlowy lokale KI-Modelle?",
-            "a": "Die Release-Notes zu 0.15.0 erwähnen Ollama-Modelle, und die Preisseite führt Local AI für die KI-Suche im Personal-Plan auf. PromptQuorum hat keine Anleitung gefunden; prüfen Sie die Dokumentation, bevor Sie sich darauf verlassen."
+            "a": "Ja, in der Desktop-App über Ollama. AppFlowy hat Local AI im April 2025 als kostenlos angekündigt; Ollama muss laufen und ein Chat- sowie ein Embedding-Modell geladen sein. Im Quellcode sind llama3.1 und nomic-embed-text voreingestellt."
           },
           {
             "q": "Auf welchen Plattformen läuft AppFlowy?",
@@ -630,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "AppFlowy eignet sich für Nutzer, die einen quelloffenen Arbeitsbereich für Dokumente und Projekte auf Desktop und Handy mit Gratisplan und Selbsthosting-Option wollen.",
-          "Die Vorbehalte: Die Datenschutzerklärung ließ sich nicht lesen, die Einrichtung lokaler KI ist in den gelesenen Seiten nicht dokumentiert, der Gratisplan ist klein, und die selbst gehostete Edition braucht eine bezahlte Lizenz."
+          "Die Vorbehalte: Die Datenschutzerklärung ließ sich nicht lesen, lokale KI ist eine Desktop-Funktion, der Gratisplan ist klein, und die selbst gehostete Edition braucht eine bezahlte Lizenz."
         ]
       },
       "sources": {
@@ -638,11 +750,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README und Lizenz.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — Versionen 0.15.0 bis 0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — Versionen 0.15.0 bis 0.16.0.",
           "[Pricing](https://appflowy.com/pricing) — Pläne und Grenzen.",
           "[Download](https://appflowy.com/download) — Plattformen und Stores.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — Schritte zum Selbsthosting.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — bezahlte selbst gehostete Lizenz."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — bezahlte selbst gehostete Lizenz.",
+          "[Ankündigung Local AI](https://appflowy.com/blog/appflowy_local_ai_ollama) — Ollama-Anbindung, April 2025.",
+          "[Quellcode Local AI](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — Standardadresse und Modelle, gelesen am 1. Januar 2027."
         ]
       },
       "relatedReading": {
@@ -655,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -663,11 +777,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-es.webp",
-    "title": "Reseña de AppFlowy: espacio de trabajo de código abierto para notas y proyectos, con autoalojamiento opcional",
-    "seoTitle": "Reseña de AppFlowy: espacio de código abierto, AGPL-3.0, plan gratis",
+    "title": "AppFlowy Review: espacio gratuito y de código abierto con IA local",
+    "seoTitle": "AppFlowy Review: gratis, AGPL-3.0, IA con Ollama",
     "intro": "AppFlowy es un espacio de trabajo de código abierto para documentos, bases de datos y proyectos, creado con Flutter y Rust. Funciona en macOS, Windows, Linux, iOS y Android, ofrece un plan Personal gratuito y una edición autoalojada e incluye funciones de IA. Esta reseña cubre ediciones, IA y límites de privacidad.",
-    "metaDescription": "AppFlowy es un espacio AGPL-3.0 para documentos, bases de datos y proyectos en escritorio y móvil, con plan gratis, Pro a 12 $ por miembro y edición autoalojada. Fuentes revisadas.",
-    "twitterDescription": "Reseña de AppFlowy: alternativa de código abierto a Notion con plan gratis, edición autoalojada y funciones de IA. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "AppFlowy merece una prueba como alternativa abierta a Notion: plan Personal gratis, IA local con Ollama en el escritorio y edición autoalojada.",
+    "twitterDescription": "AppFlowy merece una prueba como alternativa abierta a Notion: plan Personal gratis, IA local con Ollama en el escritorio y edición autoalojada.",
     "audience": "Personas que quieren un espacio de documentos y proyectos de código abierto en escritorio y móvil, que se fijan en dónde están sus datos y quieren saber qué necesitan las funciones de IA.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -682,15 +796,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy es un espacio de trabajo de código abierto para documentos, bases de datos y proyectos que funciona en macOS, Windows, Linux, iOS y Android.** El cliente es AGPL-3.0, existe un plan Personal gratuito y una edición autoalojada se vende con otra licencia. Esta reseña se basa en el repositorio, el sitio web y las notas de versión, no en pruebas prácticas.",
+    "leadAnswerBlock": "**AppFlowy es una alternativa de código abierto a Notion cuya IA puede funcionar en tu propio equipo mediante Ollama, y el creador dice que esta IA local es gratuita.** Cubre documentos, bases de datos y proyectos en macOS, Windows, Linux, iOS y Android; el cliente es AGPL-3.0, con un plan Personal gratuito y una edición autoalojada con licencia aparte.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿AppFlowy guarda mis datos en mi propio equipo?",
-        "answer": "Solo en parte. Los espacios en la nube se sincronizan por los servidores de AppFlowy, mientras que, según el sitio web, una instancia autoalojada queda en tu propia infraestructura. Las notas de versión también mencionan espacios locales, pero algunas funciones necesitan conexión con un servidor.",
+        "question": "¿La IA de AppFlowy puede funcionar en mi equipo?",
+        "answer": "Sí, en la app de escritorio: según AppFlowy, Local AI es gratuita y usa Ollama en macOS (M1 o posterior), Windows 10 o posterior y Linux. Los espacios en la nube siguen sincronizándose por los servidores de AppFlowy, mientras que una instancia autoalojada, según la web, se queda en tu infraestructura.",
         "bullets": [
           "Cliente AGPL-3.0; plan Personal a 0 $, Pro a 12 $ por miembro y mes con pago anual.",
           "Apps de escritorio para macOS, Windows y Linux, y apps para iOS y Android.",
-          "Última versión leída: 0.15.3, publicada el 11 de diciembre de 2026."
+          "Última versión leída: 0.16.0, publicada el 23 de diciembre de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -705,6 +819,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Cómo instalar AppFlowy",
+        "anchor": "setup"
+      },
+      {
         "label": "De un vistazo",
         "anchor": "at-a-glance"
       },
@@ -713,12 +831,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "IA y límites",
+        "label": "IA local con Ollama",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -760,8 +886,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licencia del cliente: AGPL-3.0; la edición autoalojada de pago tiene su propio acuerdo de licencia.",
           "Plan Personal: gratis, 1 propietario del espacio, 100 MB de almacenamiento, 7 días de historial de versiones.",
           "Plan Pro: 12 $ por miembro y mes con pago anual, almacenamiento ilimitado, 90 días de historial.",
-          "Las notas de la versión 0.15.0 mencionan modelos de Ollama; PromptQuorum no encontró una guía para configurar modelos locales.",
-          "Última versión leída: 0.15.3, publicada el 11 de diciembre de 2026."
+          "La app de escritorio tiene IA local con Ollama, que el creador anunció como gratuita en abril de 2025.",
+          "Última versión leída: 0.16.0, publicada el 23 de diciembre de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en el repositorio, el código fuente, la web y las notas de versión, leídos hasta el 1 de enero de 2027; no probado en la práctica."
+          }
         ]
       },
       "getIt": {
@@ -802,6 +934,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "El autoalojamiento sigue la guía enlazada arriba. La edición autoalojada de pago se rige por un acuerdo de licencia de software de APPFLOWY PTE. LTD., concedido por servidor durante un año."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar AppFlowy",
+        "content": [
+          "**Instala primero la app; Ollama solo hace falta para la IA local.**"
+        ],
+        "numberedItems": [
+          "Descarga la app desde la [página de descarga](https://appflowy.com/download) o la tienda de tu móvil.",
+          "Usa AppFlowy Cloud o monta tu servidor con la [guía de autoalojamiento](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production).",
+          "Para la IA local, instala Ollama y ejecuta `ollama pull llama3.1` y `ollama pull nomic-embed-text`.",
+          "Deja Ollama en marcha; la dirección por defecto es http://localhost:11434.",
+          "Activa Local AI en los ajustes de la app de escritorio."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "De un vistazo",
@@ -812,11 +958,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "Atributo": "Publicada",
-            "AppFlowy": "11 de diciembre de 2026"
+            "AppFlowy": "23 de diciembre de 2026"
           },
           {
             "Atributo": "Último commit en main",
@@ -846,14 +992,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowy reúne documentos, bases de datos y vistas de proyecto en un solo espacio de trabajo.** El README lo describe como la alternativa de código abierto a Notion y dice que está creado con Flutter y Rust.",
           "Pro añade miembros ilimitados con cobro por miembro, cronograma con dependencias, paneles, espacios de equipo personalizados, grupos de permisos, formularios y gráficos ilimitados y exportación a PDF con subpáginas.",
-          "La versión 0.15.3 añadió recordatorios de reuniones con Google Calendar en macOS y Windows y vistas de bases de datos enlazadas; la 0.15.0 añadió paneles que combinan vistas de varias bases de datos."
+          "La versión 0.15.3 añadió recordatorios de reuniones con Google Calendar en macOS y Windows y vistas de bases de datos enlazadas; la 0.15.0 añadió paneles que combinan vistas de varias bases de datos.",
+          "La versión 0.16.0 añadió un esquema del documento, plantillas repetitivas de bases de datos, diagramas Mermaid sin conexión y transcripción en japonés, coreano, mandarín y cantonés."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "IA y límites",
+        "title": "IA local con Ollama",
         "content": [
-          "**Las funciones de IA de AppFlowy forman parte de los planes del espacio de trabajo, y las páginas leídas no describen cómo se configuran los modelos locales.** La página de precios enumera notas de reuniones con IA, transcripción con IA y respuestas con IA como prueba limitada en Personal y nombra la búsqueda con IA como Local AI."
+          "**AppFlowy puede enviar sus funciones de IA a un modelo en tu equipo mediante Ollama.** El [anuncio del creador](https://appflowy.com/blog/appflowy_local_ai_ollama) cita el chat de IA y ayudas de escritura como resumir, corregir ortografía y continuar un texto, en macOS (M1 o posterior), Windows 10 o posterior y Linux. En el [código fuente](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) vienen por defecto llama3.1 para el chat y nomic-embed-text para embeddings."
         ],
         "columns": [
           "Elemento",
@@ -868,8 +1015,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Modelos locales",
-            "Según el proyecto": "Las notas de 0.15.0 mencionan modelos de Ollama y lectura de imágenes en PDF",
-            "Límite": "Sin guía de configuración leída"
+            "Según el proyecto": "Ollama en escritorio; anunciada como gratuita",
+            "Límite": "Requiere Ollama en marcha y los modelos descargados"
           },
           {
             "Elemento": "Autoalojamiento",
@@ -883,11 +1030,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Redactar y pulir:** pide a la IA en un documento que continúe, corrija o acorte un texto.",
+          "**Ponerse al día:** resume una página larga de notas.",
+          "**Organizar:** lleva tareas en una base de datos y míralas como tablero o calendario."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Dónde viven tus datos depende del tipo de espacio de trabajo, y PromptQuorum no pudo leer la política de privacidad.** Las páginas de privacidad y términos no devolvieron texto el 22 de diciembre de 2026, y PromptQuorum no inspeccionó el tráfico de red."
+          "**Dónde quedan tus datos depende del tipo de espacio; la página de la política de privacidad no devolvió texto al consultarla.**"
         ],
         "items": [
           "Según el sitio web, una instancia autoalojada se ejecuta en tu propia infraestructura y el proveedor no tiene acceso a ella.",
@@ -895,6 +1051,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Las páginas leídas no nombran al proveedor que procesa las solicitudes de IA en los planes en la nube.",
           "Los recordatorios de reuniones de la 0.15.3 consultan un Google Calendar conectado; esa conexión es opcional.",
           "La App Store indica a APPFLOWY PTE. LTD como vendedor; no se leyó ninguna página de política que nombre el país de la empresa."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**La IA local no arranca.** Comprueba que Ollama esté en marcha y que ambos modelos estén instalados; algunos usuarios informan de fallos incluso así ([informe](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)).",
+          "**Servidor propio antiguo.** El escritorio 0.16.0 [exige](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 o posterior.",
+          "**Esperar Ollama en el móvil.** Sigue siendo una [petición abierta](https://github.com/AppFlowy-IO/AppFlowy/issues/8040).",
+          "**Fiarse de la sincronización sin copia.** Un [informe abierto](https://github.com/AppFlowy-IO/AppFlowy/issues/8455) describe elementos de listas perdidos con la sincronización en la nube: exporta las páginas importantes."
         ]
       },
       "vsAlternatives": {
@@ -941,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿AppFlowy admite modelos de IA locales?",
-            "a": "Las notas de la versión 0.15.0 mencionan modelos de Ollama y la página de precios enumera Local AI para la búsqueda con IA en Personal. PromptQuorum no encontró una guía de configuración; consulta la documentación antes de depender de ello."
+            "a": "Sí, en la app de escritorio mediante Ollama. AppFlowy anunció Local AI como gratuita en abril de 2025; necesita Ollama en marcha y un modelo de chat y otro de embeddings descargados. El código fuente trae por defecto llama3.1 y nomic-embed-text."
           },
           {
             "q": "¿En qué plataformas funciona AppFlowy?",
@@ -954,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "AppFlowy encaja con quienes quieren un espacio de documentos y proyectos de código abierto en escritorio y móvil, con plan gratis y opción de autoalojar.",
-          "Las reservas: no se pudo leer la política de privacidad, la configuración de IA local no está documentada en las páginas leídas, el plan gratis es pequeño y la edición autoalojada requiere una licencia de pago."
+          "Las reservas: no se pudo leer la política de privacidad, la IA local es una función de escritorio, el plan gratuito es pequeño y la edición autoalojada requiere licencia de pago."
         ]
       },
       "sources": {
@@ -962,11 +1128,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README y licencia.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versiones 0.15.0 a 0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versiones 0.15.0 a 0.16.0.",
           "[Pricing](https://appflowy.com/pricing) — planes y límites.",
           "[Download](https://appflowy.com/download) — plataformas y tiendas.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — pasos de autoalojamiento.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — licencia autoalojada de pago."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — licencia autoalojada de pago.",
+          "[Anuncio de Local AI](https://appflowy.com/blog/appflowy_local_ai_ollama) — integración con Ollama, abril de 2025.",
+          "[Código de Local AI](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — dirección y modelos por defecto, leído el 1 de enero de 2027."
         ]
       },
       "relatedReading": {
@@ -979,7 +1147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -987,11 +1155,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-fr.webp",
-    "title": "Test d’AppFlowy : espace de travail open source pour notes et projets, avec auto-hébergement en option",
-    "seoTitle": "Test d’AppFlowy : espace open source, AGPL-3.0, offre gratuite",
+    "title": "AppFlowy Review : espace open source gratuit avec IA locale",
+    "seoTitle": "AppFlowy Review : gratuit, AGPL-3.0, IA via Ollama",
     "intro": "AppFlowy est un espace de travail open source pour documents, bases de données et projets, conçu avec Flutter et Rust. Il fonctionne sur macOS, Windows, Linux, iOS et Android, propose une offre Personal gratuite et une édition auto-hébergée, et inclut des fonctions d’IA. Ce test couvre les éditions, l’IA et les limites de confidentialité.",
-    "metaDescription": "AppFlowy est un espace AGPL-3.0 pour documents, bases de données et projets sur ordinateur et mobile, avec offre gratuite, Pro à 12 $ par membre et édition auto-hébergée. Sources vérifiées.",
-    "twitterDescription": "Test d’AppFlowy : alternative open source à Notion avec offre gratuite, édition auto-hébergée et fonctions d’IA. Sources vérifiées, sans test pratique.",
+    "metaDescription": "AppFlowy vaut l’essai comme alternative open source à Notion : offre Personal gratuite, IA locale via Ollama sur ordinateur et édition auto-hébergée.",
+    "twitterDescription": "AppFlowy vaut l’essai comme alternative open source à Notion : offre Personal gratuite, IA locale via Ollama sur ordinateur et édition auto-hébergée.",
     "audience": "Personnes qui veulent un espace de documents et de projets open source sur ordinateur et mobile, qui se soucient de l’emplacement de leurs données et veulent savoir ce que demandent les fonctions d’IA.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1006,15 +1174,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy est un espace de travail open source pour documents, bases de données et projets qui fonctionne sur macOS, Windows, Linux, iOS et Android.** Le client est sous AGPL-3.0, une offre Personal gratuite existe et une édition auto-hébergée est vendue sous une licence distincte. Ce test repose sur le dépôt, le site web et les notes de version, pas sur un test pratique.",
+    "leadAnswerBlock": "**AppFlowy est une alternative open source à Notion dont l’IA peut tourner sur votre ordinateur via Ollama, et l’éditeur présente cette IA locale comme gratuite.** Elle gère documents, bases de données et projets sous macOS, Windows, Linux, iOS et Android ; le client est sous AGPL-3.0, avec une offre Personal gratuite et une édition auto-hébergée sous licence séparée.",
     "quickAnswerTop": {
       "fr": {
-        "question": "AppFlowy garde-t-il mes données sur mon propre ordinateur ?",
-        "answer": "En partie seulement. Les espaces cloud se synchronisent via les serveurs d’AppFlowy, alors qu’une instance auto-hébergée reste, selon le site, sur votre propre infrastructure. Les notes de version évoquent aussi des espaces locaux, mais certaines fonctions exigent une connexion à un serveur.",
+        "question": "L’IA d’AppFlowy peut-elle tourner sur mon ordinateur ?",
+        "answer": "Oui, dans l’application de bureau : selon AppFlowy, Local AI est gratuite et passe par Ollama sous macOS (M1 ou plus récent), Windows 10 ou plus récent et Linux. Les espaces cloud restent synchronisés via les serveurs d’AppFlowy, tandis qu’une instance auto-hébergée reste, selon le site, sur votre infrastructure.",
         "bullets": [
           "Client AGPL-3.0 ; offre Personal à 0 $, Pro à 12 $ par membre et par mois en facturation annuelle.",
           "Applications de bureau pour macOS, Windows et Linux, plus applications iOS et Android.",
-          "Dernière version lue : 0.15.3, publiée le 11 décembre 2026."
+          "Dernière version lue : 0.16.0, publiée le 23 décembre 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1029,6 +1197,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Installer AppFlowy",
+        "anchor": "setup"
+      },
+      {
         "label": "En bref",
         "anchor": "at-a-glance"
       },
@@ -1037,12 +1209,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "IA et limites",
+        "label": "IA locale avec Ollama",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
       },
       {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1084,8 +1264,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence du client : AGPL-3.0 ; l’édition auto-hébergée payante a son propre contrat de licence.",
           "Offre Personal : gratuite, 1 propriétaire d’espace, 100 Mo de stockage, 7 jours d’historique des versions.",
           "Offre Pro : 12 $ par membre et par mois en facturation annuelle, stockage illimité, 90 jours d’historique.",
-          "Les notes de la version 0.15.0 mentionnent des modèles Ollama ; PromptQuorum n’a trouvé aucun guide de configuration pour les modèles locaux.",
-          "Dernière version lue : 0.15.3, publiée le 11 décembre 2026."
+          "L’application de bureau propose une IA locale via Ollama, annoncée gratuite par l’éditeur en avril 2025.",
+          "Dernière version lue : 0.16.0, publiée le 23 décembre 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Fondé sur le dépôt, le code source, le site et les notes de version, lus jusqu’au 1er janvier 2027 ; non testé en pratique."
+          }
         ]
       },
       "getIt": {
@@ -1126,6 +1312,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "L’auto-hébergement suit le guide indiqué ci-dessus. L’édition auto-hébergée payante relève d’un contrat de licence logicielle d’APPFLOWY PTE. LTD., accordé par serveur pour un an."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer AppFlowy",
+        "content": [
+          "**Installez d’abord l’application ; Ollama ne sert qu’à l’IA locale.**"
+        ],
+        "numberedItems": [
+          "Téléchargez l’application sur la [page de téléchargement](https://appflowy.com/download) ou dans la boutique de votre téléphone.",
+          "Utilisez AppFlowy Cloud, ou votre propre serveur avec le [guide d’auto-hébergement](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production).",
+          "Pour l’IA locale, installez Ollama puis lancez `ollama pull llama3.1` et `ollama pull nomic-embed-text`.",
+          "Laissez Ollama tourner ; l’adresse par défaut est http://localhost:11434.",
+          "Activez Local AI dans les réglages de l’application de bureau."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "En bref",
@@ -1136,11 +1336,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "Critère": "Publiée le",
-            "AppFlowy": "11 décembre 2026"
+            "AppFlowy": "23 décembre 2026"
           },
           {
             "Critère": "Dernier commit sur main",
@@ -1170,14 +1370,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowy réunit documents, bases de données et vues de projet dans un seul espace de travail.** Le README le présente comme l’alternative open source à Notion et indique qu’il est conçu avec Flutter et Rust.",
           "Pro ajoute des membres illimités facturés par membre, une chronologie avec dépendances, des tableaux de bord, des espaces d’équipe personnalisés, des groupes d’autorisations, des formulaires et graphiques illimités et l’export PDF avec sous-pages.",
-          "La version 0.15.3 a ajouté des rappels de réunion via Google Agenda sous macOS et Windows et des vues de bases de données liées ; la 0.15.0 a ajouté des tableaux de bord combinant les vues de plusieurs bases de données."
+          "La version 0.15.3 a ajouté des rappels de réunion via Google Agenda sous macOS et Windows et des vues de bases de données liées ; la 0.15.0 a ajouté des tableaux de bord combinant les vues de plusieurs bases de données.",
+          "La version 0.16.0 a ajouté un plan de document, des modèles de base de données récurrents, des diagrammes Mermaid hors ligne et la transcription en japonais, coréen, mandarin et cantonais."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "IA et limites",
+        "title": "IA locale avec Ollama",
         "content": [
-          "**Les fonctions d’IA d’AppFlowy font partie des offres de l’espace de travail, et les pages lues ne décrivent pas la configuration de modèles locaux.** La page des tarifs cite les notes de réunion IA, la transcription IA et les réponses IA comme essai limité dans Personal, et nomme la recherche IA Local AI."
+          "**AppFlowy peut confier ses fonctions d’IA à un modèle sur votre ordinateur via Ollama.** L’[annonce de l’éditeur](https://appflowy.com/blog/appflowy_local_ai_ollama) cite le chat IA et des aides à l’écriture (résumer, corriger l’orthographe, poursuivre un texte) sous macOS (M1 ou plus récent), Windows 10 ou plus récent et Linux. Dans le [code source](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs), les modèles par défaut sont llama3.1 pour le chat et nomic-embed-text pour les embeddings."
         ],
         "columns": [
           "Élément",
@@ -1192,8 +1393,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Modèles locaux",
-            "Selon le projet": "Les notes de 0.15.0 mentionnent des modèles Ollama et la lecture d’images PDF",
-            "Limite": "Aucun guide de configuration lu"
+            "Selon le projet": "Ollama sur ordinateur ; annoncée gratuite",
+            "Limite": "Ollama doit tourner et les modèles être téléchargés"
           },
           {
             "Élément": "Auto-hébergement",
@@ -1207,11 +1408,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Rédiger et peaufiner :** demandez à l’IA, dans un document, de poursuivre, corriger ou raccourcir un texte.",
+          "**Rattraper son retard :** résumez une longue page de notes.",
+          "**Organiser :** suivez les tâches dans une base de données, en vue tableau ou calendrier."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**L’emplacement de vos données dépend du type d’espace de travail, et PromptQuorum n’a pas pu lire la politique de confidentialité.** Les pages de confidentialité et de conditions n’ont renvoyé aucun texte le 22 décembre 2026, et PromptQuorum n’a pas inspecté le trafic réseau."
+          "**L’emplacement de vos données dépend du type d’espace ; la page de la politique de confidentialité ne renvoyait aucun texte lors de la lecture.**"
         ],
         "items": [
           "Selon le site, une instance auto-hébergée tourne sur votre propre infrastructure et l’éditeur n’y a pas accès.",
@@ -1219,6 +1429,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les pages lues ne nomment pas le fournisseur qui traite les requêtes d’IA dans les offres cloud.",
           "Les rappels de réunion de la 0.15.3 consultent un Google Agenda connecté ; cette connexion est facultative.",
           "L’App Store indique APPFLOWY PTE. LTD comme vendeur ; aucune page de politique nommant le pays de l’entreprise n’a été lue."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**L’IA locale ne démarre pas.** Vérifiez qu’Ollama tourne et que les deux modèles sont installés ; des utilisateurs signalent des soucis même alors ([signalement](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)).",
+          "**Serveur auto-hébergé ancien.** La version de bureau 0.16.0 [exige](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 ou plus.",
+          "**Attendre Ollama sur le téléphone.** Cela reste une [demande ouverte](https://github.com/AppFlowy-IO/AppFlowy/issues/8040).",
+          "**Se fier à la synchronisation sans copie.** Un [signalement ouvert](https://github.com/AppFlowy-IO/AppFlowy/issues/8455) décrit des éléments de liste perdus avec la synchronisation cloud : exportez les pages importantes."
         ]
       },
       "vsAlternatives": {
@@ -1265,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AppFlowy prend-il en charge des modèles d’IA locaux ?",
-            "a": "Les notes de la version 0.15.0 mentionnent des modèles Ollama et la page des tarifs cite Local AI pour la recherche IA dans Personal. PromptQuorum n’a trouvé aucun guide de configuration ; consultez la documentation avant de vous y fier."
+            "a": "Oui, dans l’application de bureau via Ollama. AppFlowy a annoncé Local AI comme gratuite en avril 2025 ; il faut qu’Ollama tourne et qu’un modèle de chat et un modèle d’embedding soient téléchargés. Par défaut, le code source prévoit llama3.1 et nomic-embed-text."
           },
           {
             "q": "Sur quelles plateformes AppFlowy fonctionne-t-il ?",
@@ -1278,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "AppFlowy convient à ceux qui veulent un espace de documents et de projets open source sur ordinateur et mobile, avec une offre gratuite et la possibilité de l’auto-héberger.",
-          "Les réserves : la politique de confidentialité n’a pas pu être lue, la configuration de l’IA locale n’est pas documentée dans les pages lues, l’offre gratuite est réduite et l’édition auto-hébergée exige une licence payante."
+          "Les réserves : la politique de confidentialité n’a pas pu être lue, l’IA locale est une fonction de bureau, l’offre gratuite est limitée et l’édition auto-hébergée exige une licence payante."
         ]
       },
       "sources": {
@@ -1286,11 +1506,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README et licence.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versions 0.15.0 à 0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versions 0.15.0 à 0.16.0.",
           "[Pricing](https://appflowy.com/pricing) — offres et limites.",
           "[Download](https://appflowy.com/download) — plateformes et boutiques.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — étapes d’auto-hébergement.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — licence auto-hébergée payante."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — licence auto-hébergée payante.",
+          "[Annonce Local AI](https://appflowy.com/blog/appflowy_local_ai_ollama) — intégration d’Ollama, avril 2025.",
+          "[Code source de Local AI](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — adresse et modèles par défaut, lus le 1er janvier 2027."
         ]
       },
       "relatedReading": {
@@ -1303,7 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1311,11 +1533,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-ja.webp",
-    "title": "AppFlowyレビュー：オープンソースのメモ・プロジェクト用ワークスペース（セルフホスト対応）",
-    "seoTitle": "AppFlowyレビュー：オープンソース、AGPL-3.0、無料プラン",
+    "title": "AppFlowyレビュー：ローカルAI対応の無料オープンソース作業空間",
+    "seoTitle": "AppFlowyレビュー：無料・OllamaでローカルAI",
     "intro": "AppFlowyは、ドキュメント・データベース・プロジェクトのためのオープンソースのワークスペースで、FlutterとRustで作られています。macOS、Windows、Linux、iOS、Androidで動作し、無料のPersonalプランとセルフホスト版があり、AI機能も備えます。このレビューでは、エディション、AI、プライバシー上の制約を扱います。",
-    "metaDescription": "AppFlowyはAGPL-3.0のワークスペースで、無料プラン、メンバー1人あたり$12のPro、セルフホスト版があります。出典を確認済みです。",
-    "twitterDescription": "AppFlowyレビュー：無料プラン、セルフホスト版、AI機能を持つオープンソースのNotion代替。出典確認済み、実機テストなし。",
+    "metaDescription": "AppFlowyはNotionのオープンソース代替として試す価値あり。無料プラン、デスクトップでOllamaによるローカルAI、セルフホスト版。",
+    "twitterDescription": "AppFlowyはNotionのオープンソース代替として試す価値あり。無料プラン、デスクトップでOllamaによるローカルAI、セルフホスト版。",
     "audience": "デスクトップとスマホで使えるオープンソースのドキュメント・プロジェクト用ワークスペースを探し、データの置き場所を気にし、AI機能に何が必要かを知りたい方。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1330,15 +1552,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowyは、ドキュメント・データベース・プロジェクトのためのオープンソースのワークスペースで、macOS、Windows、Linux、iOS、Androidで動作します。**クライアントはAGPL-3.0で、無料のPersonalプランがあり、セルフホスト版は別ライセンスで販売されています。このレビューはリポジトリ、公式サイト、リリースノートに基づくもので、実機テストはしていません。",
+    "leadAnswerBlock": "**AppFlowyは、OllamaでAIを自分のPC上で動かせるオープンソースのNotion代替で、開発元はこのローカルAIを無料としています。** macOS、Windows、Linux、iOS、Androidで文書、データベース、プロジェクトを扱えます。クライアントはAGPL-3.0で、無料のPersonalプランと別ライセンスのセルフホスト版があります。",
     "quickAnswerTop": {
       "ja": {
-        "question": "AppFlowyはデータを自分のPCに保存しますか？",
-        "answer": "一部のみです。クラウドのワークスペースはAppFlowyのサーバー経由で同期されます。公式サイトによると、セルフホストのインスタンスは自分のインフラ上に置かれます。リリースノートにはローカルのワークスペースも出てきますが、サーバー接続が必要な機能もあります。",
+        "question": "AppFlowyのAIは自分のPCで動きますか？",
+        "answer": "はい、デスクトップアプリで使えます。開発元によるとLocal AIは無料で、macOS（M1以降）、Windows 10以降、LinuxでOllamaを使います。クラウドのワークスペースはAppFlowyのサーバーで同期され、セルフホストは公式サイトによると自分の環境に置かれます。",
         "bullets": [
           "クライアントはAGPL-3.0。Personalは$0、Proはメンバー1人あたり月$12（年払い）。",
           "macOS・Windows・Linuxのデスクトップアプリと、iOS・Androidアプリ。",
-          "確認した最新リリース：0.15.3（2026年12月11日公開）。"
+          "確認した最新リリース：0.16.0（2026年12月23日公開）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1353,6 +1575,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "AppFlowyの導入手順",
+        "anchor": "setup"
+      },
+      {
         "label": "概要表",
         "anchor": "at-a-glance"
       },
@@ -1361,12 +1587,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "AIと制約",
+        "label": "OllamaによるローカルAI",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
       },
       {
         "label": "プライバシーと制約",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1408,8 +1642,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "クライアントのライセンスはAGPL-3.0。有料のセルフホスト版には別のライセンス契約があります。",
           "Personalプラン：無料、ワークスペース所有者1人、ストレージ100 MB、バージョン履歴7日。",
           "Proプラン：メンバー1人あたり月$12（年払い）、ストレージ無制限、バージョン履歴90日。",
-          "0.15.0のリリースノートにOllamaモデルの記載があります。ローカルモデルの設定ガイドはPromptQuorumでは見つかりませんでした。",
-          "確認した最新リリース：0.15.3（2026年12月11日公開）。"
+          "デスクトップアプリはOllamaによるローカルAIに対応し、開発元は2025年4月に無料と発表しました。",
+          "確認した最新リリース：0.16.0（2026年12月23日公開）。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "リポジトリ、ソースコード、公式サイト、リリースノート（2027年1月1日までに確認）に基づきます。実機テストはしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1450,6 +1690,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "セルフホストは上記のガイドに従います。有料のセルフホスト版には、APPFLOWY PTE. LTD.のソフトウェアライセンス契約が適用され、サーバー単位で1年間付与されます。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "AppFlowyの導入手順",
+        "content": [
+          "**まずアプリを入れます。OllamaはローカルAIを使う場合だけ必要です。**"
+        ],
+        "numberedItems": [
+          "[ダウンロードページ](https://appflowy.com/download)かスマホのストアからアプリを入手します。",
+          "AppFlowy Cloudを使うか、[セルフホストガイド](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production)で自分のサーバーを立てます。",
+          "ローカルAIにはOllamaを入れ、`ollama pull llama3.1`と`ollama pull nomic-embed-text`を実行します。",
+          "Ollamaを起動したままにします。既定のアドレスは http://localhost:11434 です。",
+          "デスクトップアプリの設定でLocal AIをオンにします。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概要表",
@@ -1460,11 +1714,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "項目": "公開日",
-            "AppFlowy": "2026年12月11日"
+            "AppFlowy": "2026年12月23日"
           },
           {
             "項目": "mainの最終コミット",
@@ -1494,14 +1748,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowyは、ドキュメント、データベース、プロジェクトビューを1つのワークスペースにまとめます。**READMEではNotionのオープンソース代替とされ、FlutterとRustで作られていると説明されています。",
           "Proでは、メンバー数無制限（メンバー単位の課金）、依存関係付きタイムライン、ダッシュボード、カスタムのチームスペース、権限グループ、無制限のフォームとチャート、サブページ付きPDFエクスポートが使えます。",
-          "0.15.3ではmacOSとWindowsでGoogleカレンダーを使った会議リマインダーとリンクされたデータベースビューが追加され、0.15.0では複数のデータベースのビューを組み合わせるダッシュボードが追加されました。"
+          "0.15.3ではmacOSとWindowsでGoogleカレンダーを使った会議リマインダーとリンクされたデータベースビューが追加され、0.15.0では複数のデータベースのビューを組み合わせるダッシュボードが追加されました。",
+          "0.16.0では文書アウトライン、繰り返しデータベーステンプレート、オフラインのMermaid図、日本語・韓国語・北京語・広東語の文字起こしが追加されました。"
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "AIと制約",
+        "title": "OllamaによるローカルAI",
         "content": [
-          "**AppFlowyのAI機能はワークスペースのプランに含まれますが、確認したページにはローカルモデルの設定方法が書かれていません。**料金ページでは、AI会議メモ・AI文字起こし・AI回答がPersonalでは限定トライアルとされ、AI検索はLocal AIと記載されています。"
+          "**AppFlowyはOllamaを通じてAI機能を自分のPC上のモデルに向けられます。**[開発元の発表](https://appflowy.com/blog/appflowy_local_ai_ollama)では、AIチャットと要約、スペル修正、続きの執筆などが、macOS（M1以降）、Windows 10以降、Linuxで使えるとされています。[ソースコード](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs)の既定はチャットがllama3.1、埋め込みがnomic-embed-textです。"
         ],
         "columns": [
           "項目",
@@ -1516,8 +1771,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ローカルモデル",
-            "プロジェクトの説明": "0.15.0のリリースノートにOllamaモデルとPDF画像読み取りの記載",
-            "制約": "設定ガイドは未確認"
+            "プロジェクトの説明": "デスクトップでOllama。無料と発表",
+            "制約": "Ollamaの起動とモデルの取得が必要"
           },
           {
             "項目": "セルフホスト",
@@ -1531,11 +1786,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**下書きと推敲：**文書内でAIに続きを書かせる、誤字を直す、短くする。",
+          "**読み返し：**長いメモのページを要約する。",
+          "**予定管理：**タスクをデータベースに置き、ボードやカレンダーで見る。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "プライバシーと制約",
         "content": [
-          "**データの置き場所はワークスペースの種類によって決まりますが、PromptQuorumはプライバシーポリシーを読めませんでした。**プライバシーと利用規約のページは2026年12月22日の取得時に本文を返さず、PromptQuorumはネットワーク通信も検査していません。"
+          "**データの置き場所はワークスペースの種類で変わります。プライバシーポリシーのページは取得時に本文が表示されませんでした。**"
         ],
         "items": [
           "公式サイトによると、セルフホストのインスタンスは自分のインフラ上で動き、ベンダーはアクセスできません。",
@@ -1543,6 +1807,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "確認したページには、クラウドプランでAIリクエストを処理する事業者の名前がありません。",
           "0.15.3の会議リマインダーは連携済みのGoogleカレンダーを参照します。この連携は任意です。",
           "App Storeの販売元はAPPFLOWY PTE. LTDです。会社の所在国を示すポリシーページは読めていません。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**ローカルAIが起動しない。**Ollamaの起動と2つのモデルを確認します。それでも不具合があるという[利用者の報告](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)もあります。",
+          "**古いセルフホストサーバー。**デスクトップ0.16.0には AppFlowy Cloud 0.23.0以降が[必要](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0)です。",
+          "**スマホでOllamaを期待する。**まだ[未対応の要望](https://github.com/AppFlowy-IO/AppFlowy/issues/8040)です。",
+          "**控えなしで同期に頼る。**クラウド同期でチェック項目が失われたという[未解決の利用者報告](https://github.com/AppFlowy-IO/AppFlowy/issues/8455)があります。重要なページは書き出して保管してください。"
         ]
       },
       "vsAlternatives": {
@@ -1589,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AppFlowyはローカルAIモデルに対応していますか？",
-            "a": "0.15.0のリリースノートにOllamaモデルの記載があり、料金ページではPersonalのAI検索にLocal AIと記載されています。設定ガイドは見つからなかったため、利用前にドキュメントを確認してください。"
+            "a": "はい、デスクトップアプリでOllama経由で使えます。開発元は2025年4月にLocal AIを無料と発表しました。Ollamaを起動し、チャット用と埋め込み用のモデルを取得する必要があります。ソースコードの既定はllama3.1とnomic-embed-textです。"
           },
           {
             "q": "AppFlowyはどのプラットフォームで動きますか？",
@@ -1602,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "AppFlowyは、デスクトップとスマホで使えるオープンソースのドキュメント・プロジェクト用ワークスペースを、無料プランとセルフホストの選択肢つきで探している方に向いています。",
-          "注意点：プライバシーポリシーを読めなかったこと、確認したページにローカルAIの設定が書かれていないこと、無料プランが小さいこと、セルフホスト版に有料ライセンスが必要なことです。"
+          "注意点：プライバシーポリシーを読めなかったこと、ローカルAIはデスクトップ向けの機能であること、無料プランが小さいこと、セルフホスト版に有料ライセンスが必要なことです。"
         ]
       },
       "sources": {
@@ -1610,11 +1884,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — READMEとライセンス。",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — バージョン0.15.0〜0.15.3。",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — バージョン0.15.0〜0.16.0。",
           "[Pricing](https://appflowy.com/pricing) — プランと上限。",
           "[Download](https://appflowy.com/download) — 対応環境とストア。",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — セルフホストの手順。",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — 有料セルフホスト版のライセンス。"
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — 有料セルフホスト版のライセンス。",
+          "[Local AIの発表](https://appflowy.com/blog/appflowy_local_ai_ollama) — Ollama連携、2025年4月。",
+          "[Local AIのソースコード](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — 既定のアドレスとモデル、2027年1月1日確認。"
         ]
       },
       "relatedReading": {
@@ -1627,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1635,11 +1911,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-zh.webp",
-    "title": "AppFlowy 评测：开源笔记与项目工作区，可选自托管",
-    "seoTitle": "AppFlowy 评测：开源工作区，AGPL-3.0，有免费版",
+    "title": "AppFlowy 评测：支持本地 AI 的免费开源工作区",
+    "seoTitle": "AppFlowy 评测：免费开源，Ollama 本地 AI",
     "intro": "AppFlowy 是面向文档、数据库和项目的开源工作区，基于 Flutter 和 Rust 构建。它支持 macOS、Windows、Linux、iOS 和 Android，提供免费的 Personal 方案和自托管版本，并包含 AI 功能。本评测涵盖版本、AI 以及隐私方面的限制。",
-    "metaDescription": "AppFlowy 是 AGPL-3.0 工作区，覆盖桌面和手机，提供免费版、每位成员 $12 的 Pro 以及自托管版。已核对来源。",
-    "twitterDescription": "AppFlowy 评测：有免费版、自托管版和 AI 功能的开源 Notion 替代品。已核对来源，未做实机测试。",
+    "metaDescription": "AppFlowy 值得一试的开源 Notion 替代品：免费个人版、桌面端通过 Ollama 使用本地 AI，另有自托管版。",
+    "twitterDescription": "AppFlowy 值得一试的开源 Notion 替代品：免费个人版、桌面端通过 Ollama 使用本地 AI，另有自托管版。",
     "audience": "想要在桌面和手机上使用开源文档与项目工作区、关心数据存放位置、并想了解 AI 功能需要什么的人。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1654,15 +1930,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy 是面向文档、数据库和项目的开源工作区，可在 macOS、Windows、Linux、iOS 和 Android 上运行。**客户端采用 AGPL-3.0，有免费的 Personal 方案，自托管版本则按单独的许可销售。本评测基于代码仓库、官网和发布说明，未做实机测试。",
+    "leadAnswerBlock": "**AppFlowy 是开源的 Notion 替代品，其 AI 可通过 Ollama 在你自己的电脑上运行，开发方称这项本地 AI 免费。** 它在 macOS、Windows、Linux、iOS 和 Android 上管理文档、数据库和项目；客户端采用 AGPL-3.0，有免费个人版和单独授权的自托管版。",
     "quickAnswerTop": {
       "zh": {
-        "question": "AppFlowy 会把数据保存在我自己的电脑上吗？",
-        "answer": "只是部分如此。云端工作区通过 AppFlowy 的服务器同步，而官网称自托管实例保留在你自己的基础设施上。发布说明也提到本地工作区，但部分功能需要连接服务器。",
+        "question": "AppFlowy 的 AI 能在我的电脑上运行吗？",
+        "answer": "可以，在桌面应用中。开发方称 Local AI 免费，在 macOS（M1 及以上）、Windows 10 及以上和 Linux 上通过 Ollama 运行。云端工作区仍通过 AppFlowy 服务器同步，而官网称自托管实例位于你自己的基础设施上。",
         "bullets": [
           "客户端为 AGPL-3.0；Personal 方案 $0，Pro 为每位成员每月 $12（按年付费）。",
           "提供 macOS、Windows、Linux 桌面应用，以及 iOS 和 Android 应用。",
-          "已核对的最新版本：0.15.3，发布于 2026 年 12 月 11 日。"
+          "已核对的最新版本：0.16.0，发布于 2026 年 12 月 23 日。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1677,6 +1953,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "如何设置 AppFlowy",
+        "anchor": "setup"
+      },
+      {
         "label": "概览",
         "anchor": "at-a-glance"
       },
@@ -1685,12 +1965,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "AI 与限制",
+        "label": "用 Ollama 运行本地 AI",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
       },
       {
         "label": "隐私与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1732,8 +2020,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "客户端许可：AGPL-3.0；付费自托管版本另有许可协议。",
           "Personal 方案：免费，1 位工作区所有者，100 MB 存储，7 天版本历史。",
           "Pro 方案：每位成员每月 $12（按年付费），存储不限，90 天版本历史。",
-          "0.15.0 的发布说明提到 Ollama 模型；PromptQuorum 未找到本地模型的设置指南。",
-          "已核对的最新版本：0.15.3，发布于 2026 年 12 月 11 日。"
+          "桌面应用支持通过 Ollama 使用本地 AI，开发方于 2025 年 4 月宣布免费。",
+          "已核对的最新版本：0.16.0，发布于 2026 年 12 月 23 日。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据代码仓库、源代码、官网和版本说明（阅读截至 2027 年 1 月 1 日）；未经实机测试。"
+          }
         ]
       },
       "getIt": {
@@ -1774,6 +2068,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "自托管请按上方链接的指南操作。付费自托管版本适用 APPFLOWY PTE. LTD. 的软件许可协议，按服务器授权，期限一年。"
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 AppFlowy",
+        "content": [
+          "**先安装应用；只有本地 AI 才需要 Ollama。**"
+        ],
+        "numberedItems": [
+          "从[下载页面](https://appflowy.com/download)或手机应用商店获取应用。",
+          "使用 AppFlowy Cloud，或按[自托管指南](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production)搭建自己的服务器。",
+          "使用本地 AI 时安装 Ollama，执行 `ollama pull llama3.1` 和 `ollama pull nomic-embed-text`。",
+          "保持 Ollama 运行；默认地址为 http://localhost:11434。",
+          "在桌面应用设置中开启 Local AI。"
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "概览",
@@ -1784,11 +2092,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "项目": "发布日期",
-            "AppFlowy": "2026 年 12 月 11 日"
+            "AppFlowy": "2026 年 12 月 23 日"
           },
           {
             "项目": "main 最近提交",
@@ -1818,14 +2126,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowy 把文档、数据库和项目视图整合在同一个工作区里。**README 称它是 Notion 的开源替代，并说明其基于 Flutter 和 Rust 构建。",
           "Pro 增加不限成员数（按成员计费）、带依赖关系的时间线、仪表板、自定义团队空间、权限组、不限数量的表单和图表，以及包含子页面的 PDF 导出。",
-          "0.15.3 在 macOS 和 Windows 上加入了基于 Google 日历的会议提醒和关联数据库视图；0.15.0 加入了可组合多个数据库视图的仪表板。"
+          "0.15.3 在 macOS 和 Windows 上加入了基于 Google 日历的会议提醒和关联数据库视图；0.15.0 加入了可组合多个数据库视图的仪表板。",
+          "0.16.0 版新增文档大纲、重复数据库模板、离线 Mermaid 图表，以及日语、韩语、普通话和粤语转写。"
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "AI 与限制",
+        "title": "用 Ollama 运行本地 AI",
         "content": [
-          "**AppFlowy 的 AI 功能包含在工作区方案中，已阅读的页面没有说明如何设置本地模型。**定价页将 AI 会议笔记、AI 转写和 AI 回答列为 Personal 的有限试用，并把 AI 搜索标注为 Local AI。"
+          "**AppFlowy 可通过 Ollama 把 AI 功能交给你电脑上的模型。**[开发方公告](https://appflowy.com/blog/appflowy_local_ai_ollama)列出了 AI 聊天以及总结、修正拼写、续写等写作工具，支持 macOS（M1 及以上）、Windows 10 及以上和 Linux。[源代码](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs)中默认对话模型为 llama3.1，嵌入模型为 nomic-embed-text。"
         ],
         "columns": [
           "项目",
@@ -1840,8 +2149,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "本地模型",
-            "项目方说明": "0.15.0 发布说明提到 Ollama 模型和 PDF 图像读取",
-            "限制": "未读到设置指南"
+            "项目方说明": "桌面端用 Ollama；宣布免费",
+            "限制": "需要 Ollama 运行并下载模型"
           },
           {
             "项目": "自托管",
@@ -1855,11 +2164,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**起草与润色：**在文档中让 AI 续写、纠错或缩短文字。",
+          "**快速回顾：**总结一页很长的笔记。",
+          "**安排工作：**把任务放进数据库，以看板或日历查看。"
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**数据存放在哪里取决于工作区类型，而 PromptQuorum 未能读取隐私政策。**隐私和条款页面在 2026 年 12 月 22 日抓取时没有返回文本，PromptQuorum 也没有检查网络流量。"
+          "**数据存放位置取决于工作区类型；读取时隐私政策页面没有返回任何文字。**"
         ],
         "items": [
           "官网称，自托管实例运行在你自己的基础设施上，厂商无法访问。",
@@ -1867,6 +2185,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "已阅读的页面没有说明云端方案中由谁处理 AI 请求。",
           "0.15.3 的会议提醒会查看已连接的 Google 日历；该连接为可选。",
           "App Store 列出的卖家是 APPFLOWY PTE. LTD；未读到写明公司所在国家的政策页面。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**本地 AI 无法启动。**确认 Ollama 在运行且两个模型已安装；也有[用户报告](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)称即便如此仍有问题。",
+          "**自托管服务器版本过旧。**桌面版 0.16.0 [要求](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 或更高版本。",
+          "**以为手机上也能用 Ollama。**这仍是一项[未完成的功能请求](https://github.com/AppFlowy-IO/AppFlowy/issues/8040)。",
+          "**只靠同步而不留副本。**一条[尚未解决的用户报告](https://github.com/AppFlowy-IO/AppFlowy/issues/8455)称云同步时清单项目丢失，重要页面请导出保存。"
         ]
       },
       "vsAlternatives": {
@@ -1913,7 +2241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AppFlowy 支持本地 AI 模型吗？",
-            "a": "0.15.0 的发布说明提到 Ollama 模型，定价页在 Personal 的 AI 搜索中标注了 Local AI。PromptQuorum 未找到设置指南，使用前请先查阅文档。"
+            "a": "支持，在桌面应用中通过 Ollama。开发方于 2025 年 4 月宣布 Local AI 免费；需要运行 Ollama 并下载对话模型和嵌入模型。源代码中的默认值是 llama3.1 和 nomic-embed-text。"
           },
           {
             "q": "AppFlowy 支持哪些平台？",
@@ -1926,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "AppFlowy 适合想在桌面和手机上使用开源文档与项目工作区、并希望有免费版和自托管选项的人。",
-          "需要注意：隐私政策未能读取，已阅读页面没有记录本地 AI 的设置，免费版额度较小，自托管版本需要付费许可。"
+          "需要注意：隐私政策无法读取；本地 AI 是桌面端功能；免费版额度小；自托管版需要付费许可。"
         ]
       },
       "sources": {
@@ -1934,11 +2262,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README 和许可。",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — 版本 0.15.0 至 0.15.3。",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — 0.15.0 至 0.16.0 版。",
           "[Pricing](https://appflowy.com/pricing) — 方案和限制。",
           "[Download](https://appflowy.com/download) — 平台和应用商店。",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — 自托管步骤。",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — 付费自托管许可。"
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — 付费自托管许可。",
+          "[Local AI 公告](https://appflowy.com/blog/appflowy_local_ai_ollama) — 集成 Ollama，2025 年 4 月。",
+          "[Local AI 源代码](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — 默认地址和模型，2027 年 1 月 1 日阅读。"
         ]
       },
       "relatedReading": {
@@ -1951,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1959,11 +2289,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-pt.webp",
-    "title": "Análise do AppFlowy: espaço de trabalho de código aberto para notas e projetos, com autohospedagem opcional",
-    "seoTitle": "Análise do AppFlowy: espaço de código aberto, AGPL-3.0, plano grátis",
+    "title": "AppFlowy Review: workspace open source grátis com IA local",
+    "seoTitle": "AppFlowy Review: grátis, AGPL-3.0, IA via Ollama",
     "intro": "O AppFlowy é um espaço de trabalho de código aberto para documentos, bancos de dados e projetos, feito com Flutter e Rust. Roda em macOS, Windows, Linux, iOS e Android, oferece um plano Personal gratuito e uma edição autohospedada e inclui recursos de IA. Esta análise cobre edições, IA e limites de privacidade.",
-    "metaDescription": "O AppFlowy é um espaço AGPL-3.0 para documentos, bancos de dados e projetos no desktop e no celular, com plano grátis, Pro a US$ 12 por membro e edição autohospedada. Fontes conferidas.",
-    "twitterDescription": "Análise do AppFlowy: alternativa de código aberto ao Notion com plano grátis, edição autohospedada e recursos de IA. Fontes conferidas, sem teste prático.",
+    "metaDescription": "O AppFlowy vale o teste como alternativa open source ao Notion: plano Personal grátis, IA local via Ollama no desktop e edição auto-hospedada.",
+    "twitterDescription": "O AppFlowy vale o teste como alternativa open source ao Notion: plano Personal grátis, IA local via Ollama no desktop e edição auto-hospedada.",
     "audience": "Pessoas que querem um espaço de documentos e projetos de código aberto no desktop e no celular, que se importam com onde ficam seus dados e querem saber o que os recursos de IA exigem.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1978,15 +2308,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O AppFlowy é um espaço de trabalho de código aberto para documentos, bancos de dados e projetos que roda em macOS, Windows, Linux, iOS e Android.** O cliente é AGPL-3.0, existe um plano Personal gratuito e uma edição autohospedada é vendida sob outra licença. Esta análise se baseia no repositório, no site e nas notas de versão, não em testes práticos.",
+    "leadAnswerBlock": "**O AppFlowy é uma alternativa open source ao Notion cuja IA pode rodar no seu próprio computador via Ollama, e o criador diz que essa IA local é gratuita.** Ele cobre documentos, bancos de dados e projetos em macOS, Windows, Linux, iOS e Android; o cliente é AGPL-3.0, com plano Personal gratuito e uma edição auto-hospedada licenciada à parte.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O AppFlowy mantém meus dados no meu próprio computador?",
-        "answer": "Só em parte. Os espaços na nuvem sincronizam pelos servidores do AppFlowy, enquanto, segundo o site, uma instância autohospedada fica na sua própria infraestrutura. As notas de versão também citam espaços locais, mas alguns recursos exigem conexão com um servidor.",
+        "question": "A IA do AppFlowy pode rodar no meu computador?",
+        "answer": "Sim, no app de desktop: segundo o AppFlowy, o Local AI é gratuito e usa Ollama em macOS (M1 ou mais novo), Windows 10 ou mais novo e Linux. Os espaços na nuvem continuam sincronizando pelos servidores do AppFlowy, enquanto uma instância auto-hospedada fica, segundo o site, na sua infraestrutura.",
         "bullets": [
           "Cliente AGPL-3.0; plano Personal a US$ 0, Pro a US$ 12 por membro por mês com cobrança anual.",
           "Apps de desktop para macOS, Windows e Linux, mais apps para iOS e Android.",
-          "Última versão lida: 0.15.3, publicada em 11 de dezembro de 2026."
+          "Última versão lida: 0.16.0, publicada em 23 de dezembro de 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2001,6 +2331,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Como instalar o AppFlowy",
+        "anchor": "setup"
+      },
+      {
         "label": "Visão geral",
         "anchor": "at-a-glance"
       },
@@ -2009,12 +2343,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "IA e limites",
+        "label": "IA local com Ollama",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
       },
       {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2056,8 +2398,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licença do cliente: AGPL-3.0; a edição autohospedada paga tem acordo de licença próprio.",
           "Plano Personal: grátis, 1 proprietário do espaço, 100 MB de armazenamento, 7 dias de histórico de versões.",
           "Plano Pro: US$ 12 por membro por mês com cobrança anual, armazenamento ilimitado, 90 dias de histórico.",
-          "As notas da versão 0.15.0 citam modelos do Ollama; a PromptQuorum não encontrou um guia para configurar modelos locais.",
-          "Última versão lida: 0.15.3, publicada em 11 de dezembro de 2026."
+          "O app de desktop tem IA local via Ollama, anunciada como gratuita pelo criador em abril de 2025.",
+          "Última versão lida: 0.16.0, publicada em 23 de dezembro de 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Com base no repositório, no código-fonte, no site e nas notas de versão, lidos até 1 de janeiro de 2027; não testado na prática."
+          }
         ]
       },
       "getIt": {
@@ -2098,6 +2446,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "A autohospedagem segue o guia linkado acima. A edição autohospedada paga é regida por um acordo de licença de software da APPFLOWY PTE. LTD., concedido por servidor por um ano."
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o AppFlowy",
+        "content": [
+          "**Instale primeiro o app; o Ollama só é necessário para a IA local.**"
+        ],
+        "numberedItems": [
+          "Baixe o app na [página de download](https://appflowy.com/download) ou na loja do celular.",
+          "Use o AppFlowy Cloud ou rode seu servidor com o [guia de auto-hospedagem](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production).",
+          "Para IA local, instale o Ollama e execute `ollama pull llama3.1` e `ollama pull nomic-embed-text`.",
+          "Mantenha o Ollama ativo; o endereço padrão é http://localhost:11434.",
+          "Ative o Local AI nas configurações do app de desktop."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "Visão geral",
@@ -2108,11 +2470,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "Atributo": "Publicada em",
-            "AppFlowy": "11 de dezembro de 2026"
+            "AppFlowy": "23 de dezembro de 2026"
           },
           {
             "Atributo": "Último commit na main",
@@ -2142,14 +2504,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**O AppFlowy reúne documentos, bancos de dados e visões de projeto em um só espaço de trabalho.** O README o descreve como a alternativa de código aberto ao Notion e diz que é feito com Flutter e Rust.",
           "O Pro adiciona membros ilimitados com cobrança por membro, linha do tempo com dependências, painéis, espaços de equipe personalizados, grupos de permissões, formulários e gráficos ilimitados e exportação em PDF com subpáginas.",
-          "A versão 0.15.3 trouxe lembretes de reunião com o Google Agenda no macOS e no Windows e visões de bancos de dados vinculadas; a 0.15.0 trouxe painéis que combinam visões de vários bancos de dados."
+          "A versão 0.15.3 trouxe lembretes de reunião com o Google Agenda no macOS e no Windows e visões de bancos de dados vinculadas; a 0.15.0 trouxe painéis que combinam visões de vários bancos de dados.",
+          "A versão 0.16.0 trouxe sumário do documento, modelos recorrentes de banco de dados, diagramas Mermaid offline e transcrição em japonês, coreano, mandarim e cantonês."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "IA e limites",
+        "title": "IA local com Ollama",
         "content": [
-          "**Os recursos de IA do AppFlowy fazem parte dos planos do espaço de trabalho, e as páginas lidas não descrevem como configurar modelos locais.** A página de preços lista notas de reunião com IA, transcrição com IA e respostas com IA como teste limitado no Personal e chama a busca com IA de Local AI."
+          "**O AppFlowy pode enviar seus recursos de IA para um modelo no seu computador via Ollama.** O [anúncio do criador](https://appflowy.com/blog/appflowy_local_ai_ollama) cita chat de IA e ajudas de escrita como resumir, corrigir ortografia e continuar o texto, em macOS (M1 ou mais novo), Windows 10 ou mais novo e Linux. No [código-fonte](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) os padrões são llama3.1 para o chat e nomic-embed-text para embeddings."
         ],
         "columns": [
           "Item",
@@ -2164,8 +2527,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Modelos locais",
-            "Segundo o projeto": "As notas da 0.15.0 citam modelos do Ollama e leitura de imagens em PDF",
-            "Limite": "Nenhum guia de configuração lido"
+            "Segundo o projeto": "Ollama no desktop; anunciada como gratuita",
+            "Limite": "Precisa do Ollama ativo e dos modelos baixados"
           },
           {
             "Item": "Autohospedagem",
@@ -2179,11 +2542,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Escrever e revisar:** peça à IA, num documento, para continuar, corrigir ou encurtar um texto.",
+          "**Pôr em dia:** resuma uma página longa de notas.",
+          "**Organizar:** controle tarefas num banco de dados e veja como quadro ou calendário."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Onde seus dados ficam depende do tipo de espaço de trabalho, e a PromptQuorum não conseguiu ler a política de privacidade.** As páginas de privacidade e termos não retornaram texto em 22 de dezembro de 2026, e a PromptQuorum não inspecionou o tráfego de rede."
+          "**Onde seus dados ficam depende do tipo de espaço; a página da política de privacidade não retornou texto na consulta.**"
         ],
         "items": [
           "Segundo o site, uma instância autohospedada roda na sua própria infraestrutura e o fornecedor não tem acesso a ela.",
@@ -2191,6 +2563,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "As páginas lidas não citam o provedor que processa as solicitações de IA nos planos na nuvem.",
           "Os lembretes de reunião da 0.15.3 consultam um Google Agenda conectado; essa conexão é opcional.",
           "A App Store lista a APPFLOWY PTE. LTD como vendedora; nenhuma página de política que cite o país da empresa foi lida."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**A IA local não inicia.** Confira se o Ollama está ativo e os dois modelos instalados; há usuários relatando problemas mesmo assim ([relato](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)).",
+          "**Servidor próprio antigo.** O desktop 0.16.0 [exige](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 ou mais novo.",
+          "**Esperar Ollama no celular.** Ainda é um [pedido aberto](https://github.com/AppFlowy-IO/AppFlowy/issues/8040).",
+          "**Confiar na sincronização sem cópia.** Um [relato aberto](https://github.com/AppFlowy-IO/AppFlowy/issues/8455) descreve itens de listas perdidos na sincronização em nuvem: exporte as páginas importantes."
         ]
       },
       "vsAlternatives": {
@@ -2237,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O AppFlowy aceita modelos de IA locais?",
-            "a": "As notas da versão 0.15.0 citam modelos do Ollama e a página de preços lista Local AI para a busca com IA no Personal. A PromptQuorum não encontrou um guia de configuração; consulte a documentação antes de depender disso."
+            "a": "Sim, no app de desktop via Ollama. O AppFlowy anunciou o Local AI como gratuito em abril de 2025; é preciso o Ollama ativo e um modelo de chat e um de embeddings baixados. Os padrões no código-fonte são llama3.1 e nomic-embed-text."
           },
           {
             "q": "Em quais plataformas o AppFlowy roda?",
@@ -2250,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O AppFlowy serve para quem quer um espaço de documentos e projetos de código aberto no desktop e no celular, com plano grátis e opção de autohospedar.",
-          "As ressalvas: a política de privacidade não pôde ser lida, a configuração de IA local não está documentada nas páginas lidas, o plano grátis é pequeno e a edição autohospedada exige uma licença paga."
+          "As ressalvas: não foi possível ler a política de privacidade, a IA local é um recurso de desktop, o plano grátis é pequeno e a edição auto-hospedada exige licença paga."
         ]
       },
       "sources": {
@@ -2258,11 +2640,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README e licença.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versões 0.15.0 a 0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — versões 0.15.0 a 0.16.0.",
           "[Pricing](https://appflowy.com/pricing) — planos e limites.",
           "[Download](https://appflowy.com/download) — plataformas e lojas.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — etapas de autohospedagem.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — licença autohospedada paga."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — licença autohospedada paga.",
+          "[Anúncio do Local AI](https://appflowy.com/blog/appflowy_local_ai_ollama) — integração com Ollama, abril de 2025.",
+          "[Código do Local AI](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — endereço e modelos padrão, lido em 1 de janeiro de 2027."
         ]
       },
       "relatedReading": {
@@ -2275,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2283,11 +2667,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-ar.webp",
-    "title": "مراجعة AppFlowy: مساحة عمل مفتوحة المصدر للملاحظات والمشاريع مع استضافة ذاتية اختيارية",
-    "seoTitle": "مراجعة AppFlowy: مساحة عمل مفتوحة المصدر، AGPL-3.0، خطة مجانية",
+    "title": "مراجعة AppFlowy: مساحة عمل مجانية مفتوحة المصدر بذكاء محلي",
+    "seoTitle": "مراجعة AppFlowy: مجاني وذكاء محلي عبر Ollama",
     "intro": "AppFlowy مساحة عمل مفتوحة المصدر للمستندات وقواعد البيانات والمشاريع، مبنية بـ Flutter وRust. تعمل على macOS وWindows وLinux وiOS وAndroid، وتقدم خطة Personal مجانية ونسخة مستضافة ذاتيًا، وتتضمن ميزات ذكاء اصطناعي. تتناول هذه المراجعة النسخ والذكاء الاصطناعي وحدود الخصوصية.",
-    "metaDescription": "AppFlowy مساحة عمل بترخيص AGPL-3.0 للمستندات وقواعد البيانات والمشاريع على الحاسوب والهاتف، مع خطة مجانية وPro بـ 12 دولارًا لكل عضو ونسخة مستضافة ذاتيًا. تم التحقق من المصادر.",
-    "twitterDescription": "مراجعة AppFlowy: بديل مفتوح المصدر لـ Notion مع خطة مجانية ونسخة مستضافة ذاتيًا وميزات ذكاء اصطناعي. تم التحقق من المصادر دون اختبار عملي.",
+    "metaDescription": "يستحق AppFlowy التجربة بديلاً مفتوح المصدر عن Notion: خطة Personal مجانية وذكاء محلي عبر Ollama على الحاسوب ونسخة ذاتية الاستضافة.",
+    "twitterDescription": "يستحق AppFlowy التجربة بديلاً مفتوح المصدر عن Notion: خطة Personal مجانية وذكاء محلي عبر Ollama على الحاسوب ونسخة ذاتية الاستضافة.",
     "audience": "من يريد مساحة عمل مفتوحة المصدر للمستندات والمشاريع على الحاسوب والهاتف، ويهتم بمكان بياناته، ويريد معرفة ما تتطلبه ميزات الذكاء الاصطناعي.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2302,15 +2686,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy مساحة عمل مفتوحة المصدر للمستندات وقواعد البيانات والمشاريع، تعمل على macOS وWindows وLinux وiOS وAndroid.** العميل بترخيص AGPL-3.0، وتوجد خطة Personal مجانية، وتُباع النسخة المستضافة ذاتيًا بترخيص منفصل. تستند هذه المراجعة إلى المستودع والموقع وملاحظات الإصدار، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**AppFlowy بديل مفتوح المصدر عن Notion يمكن تشغيل ذكائه الاصطناعي على حاسوبك عبر Ollama، ويقول مطوره إن هذا الذكاء المحلي مجاني.** يغطي المستندات وقواعد البيانات والمشاريع على macOS وWindows وLinux وiOS وAndroid؛ والعميل برخصة AGPL-3.0 مع خطة Personal مجانية ونسخة ذاتية الاستضافة برخصة منفصلة.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يحتفظ AppFlowy ببياناتي على حاسوبي؟",
-        "answer": "جزئيًا فقط. تتزامن مساحات العمل السحابية عبر خوادم AppFlowy، بينما يذكر الموقع أن النسخة المستضافة ذاتيًا تبقى على بنيتك التحتية. وتذكر ملاحظات الإصدار مساحات عمل محلية أيضًا، لكن بعض الميزات تحتاج إلى اتصال بخادم.",
+        "question": "هل يعمل الذكاء الاصطناعي في AppFlowy على حاسوبي؟",
+        "answer": "نعم في تطبيق سطح المكتب: يقول AppFlowy إن Local AI مجاني ويعمل عبر Ollama على macOS (بمعالج M1 أو أحدث) وWindows 10 أو أحدث وLinux. أما المساحات السحابية فتتزامن عبر خوادم AppFlowy، والنسخة ذاتية الاستضافة تبقى وفق الموقع على بنيتك.",
         "bullets": [
           "العميل بترخيص AGPL-3.0؛ خطة Personal بسعر 0 دولار، وPro بـ 12 دولارًا لكل عضو شهريًا بالدفع السنوي.",
           "تطبيقات سطح المكتب لـ macOS وWindows وLinux، وتطبيقات iOS وAndroid.",
-          "آخر إصدار تمت قراءته: 0.15.3، نُشر في 11 ديسمبر 2026."
+          "آخر إصدار تمت قراءته: 0.16.0، نُشر في 23 ديسمبر 2026."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2325,6 +2709,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "إعداد AppFlowy",
+        "anchor": "setup"
+      },
+      {
         "label": "نظرة سريعة",
         "anchor": "at-a-glance"
       },
@@ -2333,12 +2721,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "الذكاء الاصطناعي والحدود",
+        "label": "الذكاء المحلي عبر Ollama",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
       },
       {
         "label": "الخصوصية والحدود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2380,8 +2776,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ترخيص العميل: AGPL-3.0؛ وللنسخة المدفوعة المستضافة ذاتيًا اتفاقية ترخيص خاصة.",
           "خطة Personal: مجانية، مالك مساحة عمل واحد، تخزين 100 MB، سجل إصدارات لمدة 7 أيام.",
           "خطة Pro: 12 دولارًا لكل عضو شهريًا بالدفع السنوي، تخزين غير محدود، سجل إصدارات لمدة 90 يومًا.",
-          "تذكر ملاحظات الإصدار 0.15.0 نماذج Ollama؛ ولم تجد PromptQuorum دليلًا لإعداد النماذج المحلية.",
-          "آخر إصدار تمت قراءته: 0.15.3، نُشر في 11 ديسمبر 2026."
+          "يوفر تطبيق سطح المكتب ذكاءً محلياً عبر Ollama أعلن المطور مجانيته في أبريل 2025.",
+          "آخر إصدار تمت قراءته: 0.16.0، نُشر في 23 ديسمبر 2026."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "يستند إلى المستودع والشيفرة والموقع وملاحظات الإصدارات المقروءة حتى 1 يناير 2027؛ دون تجربة عملية."
+          }
         ]
       },
       "getIt": {
@@ -2422,6 +2824,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "تتبع الاستضافة الذاتية الدليل المرتبط أعلاه. وتخضع النسخة المدفوعة المستضافة ذاتيًا لاتفاقية ترخيص برمجيات من APPFLOWY PTE. LTD.، تُمنح لكل خادم لمدة سنة."
       },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد AppFlowy",
+        "content": [
+          "**ثبّت التطبيق أولاً؛ ولا تحتاج Ollama إلا للذكاء المحلي.**"
+        ],
+        "numberedItems": [
+          "نزّل التطبيق من [صفحة التنزيل](https://appflowy.com/download) أو من متجر هاتفك.",
+          "استخدم AppFlowy Cloud أو شغّل خادمك وفق [دليل الاستضافة الذاتية](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production).",
+          "للذكاء المحلي ثبّت Ollama ونفّذ `ollama pull llama3.1` و`ollama pull nomic-embed-text`.",
+          "أبقِ Ollama قيد التشغيل؛ العنوان الافتراضي http://localhost:11434.",
+          "فعّل Local AI من إعدادات تطبيق سطح المكتب."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "نظرة سريعة",
@@ -2432,11 +2848,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "البند": "تاريخ النشر",
-            "AppFlowy": "11 ديسمبر 2026"
+            "AppFlowy": "23 ديسمبر 2026"
           },
           {
             "البند": "آخر commit على main",
@@ -2466,14 +2882,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**يجمع AppFlowy المستندات وقواعد البيانات وعروض المشاريع في مساحة عمل واحدة.** يصفه ملف README بأنه البديل مفتوح المصدر لـ Notion، ويذكر أنه مبني بـ Flutter وRust.",
           "تضيف Pro أعضاء غير محدودين بالمحاسبة لكل عضو، وجدولًا زمنيًا مع الاعتماديات، ولوحات معلومات، ومساحات فرق مخصصة، ومجموعات صلاحيات، ونماذج ومخططات غير محدودة، وتصدير PDF مع الصفحات الفرعية.",
-          "أضاف الإصدار 0.15.3 تذكيرات اجتماعات عبر Google Calendar على macOS وWindows وعروض قواعد بيانات مرتبطة؛ وأضاف الإصدار 0.15.0 لوحات معلومات تجمع عروض عدة قواعد بيانات."
+          "أضاف الإصدار 0.15.3 تذكيرات اجتماعات عبر Google Calendar على macOS وWindows وعروض قواعد بيانات مرتبطة؛ وأضاف الإصدار 0.15.0 لوحات معلومات تجمع عروض عدة قواعد بيانات.",
+          "أضاف الإصدار 0.16.0 مخططاً للمستند وقوالب قواعد بيانات متكررة ومخططات Mermaid دون اتصال وتفريغاً صوتياً باليابانية والكورية والماندرين والكانتونية."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "الذكاء الاصطناعي والحدود",
+        "title": "الذكاء المحلي عبر Ollama",
         "content": [
-          "**ميزات الذكاء الاصطناعي في AppFlowy جزء من خطط مساحة العمل، والصفحات التي قُرئت لا تصف كيفية إعداد النماذج المحلية.** تدرج صفحة الأسعار ملاحظات الاجتماعات والنسخ النصي والإجابات بالذكاء الاصطناعي كتجربة محدودة في Personal، وتسمّي البحث بالذكاء الاصطناعي Local AI."
+          "**يستطيع AppFlowy توجيه ميزات الذكاء الاصطناعي إلى نموذج على حاسوبك عبر Ollama.** يذكر [إعلان المطور](https://appflowy.com/blog/appflowy_local_ai_ollama) محادثة الذكاء الاصطناعي وأدوات الكتابة مثل التلخيص وتصحيح الإملاء ومتابعة النص على macOS (M1 أو أحدث) وWindows 10 أو أحدث وLinux. وفي [الشيفرة](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) النموذجان الافتراضيان llama3.1 للمحادثة وnomic-embed-text للتضمين."
         ],
         "columns": [
           "البند",
@@ -2488,8 +2905,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "النماذج المحلية",
-            "ما يذكره المشروع": "ملاحظات 0.15.0 تذكر نماذج Ollama وقراءة صور PDF",
-            "الحد": "لم يُقرأ دليل إعداد"
+            "ما يذكره المشروع": "Ollama على سطح المكتب؛ أُعلن مجانياً",
+            "الحد": "يلزم تشغيل Ollama وتنزيل النماذج"
           },
           {
             "البند": "الاستضافة الذاتية",
@@ -2503,11 +2920,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**الصياغة والتنقيح:** اطلب من الذكاء الاصطناعي في المستند متابعة النص أو تصحيحه أو اختصاره.",
+          "**المراجعة السريعة:** لخّص صفحة ملاحظات طويلة.",
+          "**تنظيم العمل:** ضع المهام في قاعدة بيانات واعرضها لوحةً أو تقويماً."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "الخصوصية والحدود",
         "content": [
-          "**يعتمد مكان بياناتك على نوع مساحة العمل، ولم تتمكن PromptQuorum من قراءة سياسة الخصوصية.** لم تعد صفحتا الخصوصية والشروط أي نص عند جلبهما في 22 ديسمبر 2026، ولم تفحص PromptQuorum حركة الشبكة."
+          "**يعتمد مكان بياناتك على نوع المساحة؛ ولم تُظهر صفحة سياسة الخصوصية أي نص عند جلبها.**"
         ],
         "items": [
           "يذكر الموقع أن النسخة المستضافة ذاتيًا تعمل على بنيتك التحتية وأن المزوّد لا يصل إليها.",
@@ -2515,6 +2941,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الصفحات التي قُرئت لا تسمّي المزوّد الذي يعالج طلبات الذكاء الاصطناعي في الخطط السحابية.",
           "تفحص تذكيرات الاجتماعات في 0.15.3 حساب Google Calendar المتصل؛ وهذا الاتصال اختياري.",
           "يذكر App Store شركة APPFLOWY PTE. LTD كبائع؛ ولم تُقرأ صفحة سياسة تسمّي بلد الشركة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**الذكاء المحلي لا يعمل.** تأكد من تشغيل Ollama وتثبيت النموذجين؛ ويوجد [بلاغ من مستخدم](https://github.com/AppFlowy-IO/AppFlowy/issues/8786) عن مشاكل حتى حينها.",
+          "**خادم ذاتي قديم.** يتطلب إصدار سطح المكتب 0.16.0 [وجود](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) AppFlowy Cloud 0.23.0 أو أحدث.",
+          "**توقع Ollama على الهاتف.** ما زال هذا [طلب ميزة مفتوحاً](https://github.com/AppFlowy-IO/AppFlowy/issues/8040).",
+          "**الاعتماد على المزامنة دون نسخة.** يصف [بلاغ مفتوح](https://github.com/AppFlowy-IO/AppFlowy/issues/8455) فقدان عناصر قوائم مع المزامنة السحابية، فصدّر الصفحات المهمة."
         ]
       },
       "vsAlternatives": {
@@ -2561,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يدعم AppFlowy نماذج الذكاء الاصطناعي المحلية؟",
-            "a": "تذكر ملاحظات الإصدار 0.15.0 نماذج Ollama، وتدرج صفحة الأسعار Local AI للبحث بالذكاء الاصطناعي في Personal. لم تجد PromptQuorum دليل إعداد، فراجع الوثائق قبل الاعتماد على ذلك."
+            "a": "نعم في تطبيق سطح المكتب عبر Ollama. أعلن AppFlowy مجانية Local AI في أبريل 2025، ويلزم تشغيل Ollama وتنزيل نموذج محادثة ونموذج تضمين. والافتراضيان في الشيفرة llama3.1 وnomic-embed-text."
           },
           {
             "q": "على أي منصات يعمل AppFlowy؟",
@@ -2574,7 +3010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب AppFlowy من يريد مساحة مستندات ومشاريع مفتوحة المصدر على الحاسوب والهاتف مع خطة مجانية وخيار الاستضافة الذاتية.",
-          "التحفظات: تعذّرت قراءة سياسة الخصوصية، وإعداد الذكاء الاصطناعي المحلي غير موثّق في الصفحات التي قُرئت، والخطة المجانية صغيرة، والنسخة المستضافة ذاتيًا تتطلب ترخيصًا مدفوعًا."
+          "التحفظات: تعذرت قراءة سياسة الخصوصية، والذكاء المحلي ميزة لسطح المكتب، والخطة المجانية صغيرة، والنسخة ذاتية الاستضافة تحتاج رخصة مدفوعة."
         ]
       },
       "sources": {
@@ -2582,11 +3018,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README والترخيص.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — الإصدارات من 0.15.0 إلى 0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — الإصدارات 0.15.0 إلى 0.16.0.",
           "[Pricing](https://appflowy.com/pricing) — الخطط والحدود.",
           "[Download](https://appflowy.com/download) — المنصات والمتاجر.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — خطوات الاستضافة الذاتية.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — ترخيص النسخة المدفوعة المستضافة ذاتيًا."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — ترخيص النسخة المدفوعة المستضافة ذاتيًا.",
+          "[إعلان Local AI](https://appflowy.com/blog/appflowy_local_ai_ollama) — التكامل مع Ollama، أبريل 2025.",
+          "[شيفرة Local AI](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — العنوان والنماذج الافتراضية، قُرئت في 1 يناير 2027."
         ]
       },
       "relatedReading": {
@@ -2599,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2607,11 +3045,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/appflowy-review-hero-ko.webp",
-    "title": "AppFlowy 리뷰: 셀프 호스팅을 선택할 수 있는 오픈소스 노트·프로젝트 워크스페이스",
-    "seoTitle": "AppFlowy 리뷰: 오픈소스 워크스페이스, AGPL-3.0, 무료 플랜",
+    "title": "AppFlowy 리뷰: 로컬 AI를 지원하는 무료 오픈소스 워크스페이스",
+    "seoTitle": "AppFlowy 리뷰: 무료 오픈소스, Ollama 로컬 AI",
     "intro": "AppFlowy는 문서, 데이터베이스, 프로젝트를 위한 오픈소스 워크스페이스로 Flutter와 Rust로 만들었습니다. macOS, Windows, Linux, iOS, Android에서 실행되며 무료 Personal 플랜과 셀프 호스팅 버전, AI 기능을 제공합니다. 이 리뷰는 에디션, AI, 개인정보 관련 한계를 다룹니다.",
-    "metaDescription": "AppFlowy는 AGPL-3.0 워크스페이스로, 무료 플랜과 멤버당 $12의 Pro, 셀프 호스팅 버전을 제공합니다. 출처를 확인했습니다.",
-    "twitterDescription": "AppFlowy 리뷰: 무료 플랜, 셀프 호스팅 버전, AI 기능을 갖춘 오픈소스 Notion 대안. 출처 확인, 직접 테스트하지 않음.",
+    "metaDescription": "AppFlowy는 써볼 만한 오픈소스 Notion 대안입니다. 무료 개인 플랜, 데스크톱의 Ollama 로컬 AI, 셀프 호스팅판.",
+    "twitterDescription": "AppFlowy는 써볼 만한 오픈소스 Notion 대안입니다. 무료 개인 플랜, 데스크톱의 Ollama 로컬 AI, 셀프 호스팅판.",
     "audience": "데스크톱과 휴대폰에서 쓸 오픈소스 문서·프로젝트 워크스페이스를 찾고, 데이터 위치를 중요하게 여기며, AI 기능에 무엇이 필요한지 알고 싶은 사람.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2626,15 +3064,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**AppFlowy는 문서, 데이터베이스, 프로젝트를 위한 오픈소스 워크스페이스로, macOS, Windows, Linux, iOS, Android에서 실행됩니다.** 클라이언트는 AGPL-3.0이고 무료 Personal 플랜이 있으며, 셀프 호스팅 버전은 별도 라이선스로 판매됩니다. 이 리뷰는 저장소, 웹사이트, 릴리스 노트를 바탕으로 했으며 직접 테스트한 것은 아닙니다.",
+    "leadAnswerBlock": "**AppFlowy는 Ollama로 AI를 내 컴퓨터에서 돌릴 수 있는 오픈소스 Notion 대안이며, 개발사는 이 로컬 AI가 무료라고 밝힙니다.** macOS, Windows, Linux, iOS, Android에서 문서, 데이터베이스, 프로젝트를 다룹니다. 클라이언트는 AGPL-3.0이며 무료 Personal 플랜과 별도 라이선스의 셀프 호스팅판이 있습니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "AppFlowy는 데이터를 내 컴퓨터에 보관하나요?",
-        "answer": "일부만 그렇습니다. 클라우드 워크스페이스는 AppFlowy 서버를 거쳐 동기화되며, 웹사이트에 따르면 셀프 호스팅 인스턴스는 직접 운영하는 인프라에 남습니다. 릴리스 노트에는 로컬 워크스페이스도 나오지만 일부 기능은 서버 연결이 필요합니다.",
+        "question": "AppFlowy의 AI를 내 컴퓨터에서 돌릴 수 있나요?",
+        "answer": "네, 데스크톱 앱에서 가능합니다. 개발사에 따르면 Local AI는 무료이며 macOS(M1 이상), Windows 10 이상, Linux에서 Ollama로 동작합니다. 클라우드 워크스페이스는 AppFlowy 서버로 동기화되고, 셀프 호스팅 인스턴스는 사이트에 따르면 사용자 인프라에 남습니다.",
         "bullets": [
           "클라이언트는 AGPL-3.0, Personal 플랜은 $0, Pro는 멤버당 월 $12(연간 결제).",
           "macOS, Windows, Linux 데스크톱 앱과 iOS, Android 앱 제공.",
-          "확인한 최신 릴리스: 0.15.3, 2026년 12월 11일 공개."
+          "확인한 최신 릴리스: 0.16.0, 2026년 12월 23일 공개."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2649,6 +3087,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "AppFlowy 설정 방법",
+        "anchor": "setup"
+      },
+      {
         "label": "한눈에 보기",
         "anchor": "at-a-glance"
       },
@@ -2657,12 +3099,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-appflowy"
       },
       {
-        "label": "AI와 한계",
+        "label": "Ollama로 쓰는 로컬 AI",
         "anchor": "ai-and-limits"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
       },
       {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2704,8 +3154,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "클라이언트 라이선스: AGPL-3.0, 유료 셀프 호스팅 버전에는 별도 라이선스 계약이 있습니다.",
           "Personal 플랜: 무료, 워크스페이스 소유자 1명, 저장 공간 100 MB, 버전 기록 7일.",
           "Pro 플랜: 멤버당 월 $12(연간 결제), 저장 공간 무제한, 버전 기록 90일.",
-          "0.15.0 릴리스 노트에 Ollama 모델이 언급되지만, 로컬 모델 설정 안내는 PromptQuorum에서 찾지 못했습니다.",
-          "확인한 최신 릴리스: 0.15.3, 2026년 12월 11일 공개."
+          "데스크톱 앱은 Ollama 로컬 AI를 지원하며 개발사는 2025년 4월 무료라고 발표했습니다.",
+          "확인한 최신 릴리스: 0.16.0, 2026년 12월 23일 공개."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "저장소, 소스 코드, 웹사이트, 릴리스 노트(2027년 1월 1일까지 확인)에 근거하며 직접 테스트하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2746,6 +3202,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "셀프 호스팅은 위에 연결한 안내를 따릅니다. 유료 셀프 호스팅 버전에는 APPFLOWY PTE. LTD.의 소프트웨어 라이선스 계약이 적용되며 서버당 1년 기간으로 부여됩니다."
       },
+      "setup": {
+        "id": "setup",
+        "title": "AppFlowy 설정 방법",
+        "content": [
+          "**먼저 앱을 설치합니다. Ollama는 로컬 AI에만 필요합니다.**"
+        ],
+        "numberedItems": [
+          "[다운로드 페이지](https://appflowy.com/download)나 휴대폰 스토어에서 앱을 받습니다.",
+          "AppFlowy Cloud를 쓰거나 [셀프 호스팅 가이드](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production)로 직접 서버를 운영합니다.",
+          "로컬 AI를 쓰려면 Ollama를 설치하고 `ollama pull llama3.1`과 `ollama pull nomic-embed-text`를 실행합니다.",
+          "Ollama를 켜 둡니다. 기본 주소는 http://localhost:11434 입니다.",
+          "데스크톱 앱 설정에서 Local AI를 켭니다."
+        ]
+      },
       "atAGlance": {
         "id": "at-a-glance",
         "title": "한눈에 보기",
@@ -2756,11 +3226,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "AppFlowy": "0.15.3"
+            "AppFlowy": "0.16.0"
           },
           {
             "항목": "공개일",
-            "AppFlowy": "2026년 12월 11일"
+            "AppFlowy": "2026년 12월 23일"
           },
           {
             "항목": "main 마지막 커밋",
@@ -2790,14 +3260,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**AppFlowy는 문서, 데이터베이스, 프로젝트 보기를 하나의 워크스페이스에 모읍니다.** README는 Notion의 오픈소스 대안이라고 소개하며 Flutter와 Rust로 만들었다고 밝힙니다.",
           "Pro에서는 멤버 수 무제한(멤버당 과금), 의존 관계가 있는 타임라인, 대시보드, 맞춤 팀 공간, 권한 그룹, 무제한 양식과 차트, 하위 페이지를 포함한 PDF 내보내기를 쓸 수 있습니다.",
-          "0.15.3은 macOS와 Windows에서 Google 캘린더 기반 회의 알림과 연결된 데이터베이스 보기를 추가했고, 0.15.0은 여러 데이터베이스의 보기를 합치는 대시보드를 추가했습니다."
+          "0.15.3은 macOS와 Windows에서 Google 캘린더 기반 회의 알림과 연결된 데이터베이스 보기를 추가했고, 0.15.0은 여러 데이터베이스의 보기를 합치는 대시보드를 추가했습니다.",
+          "0.16.0에서 문서 개요, 반복 데이터베이스 템플릿, 오프라인 Mermaid 다이어그램, 일본어·한국어·표준 중국어·광둥어 전사가 추가되었습니다."
         ]
       },
       "details": {
         "id": "ai-and-limits",
-        "title": "AI와 한계",
+        "title": "Ollama로 쓰는 로컬 AI",
         "content": [
-          "**AppFlowy의 AI 기능은 워크스페이스 플랜에 포함되어 있으며, 확인한 페이지에는 로컬 모델 설정 방법이 나와 있지 않습니다.** 가격 페이지는 AI 회의 노트, AI 전사, AI 답변을 Personal의 제한된 체험으로 표시하고 AI 검색을 Local AI로 적고 있습니다."
+          "**AppFlowy는 Ollama를 통해 AI 기능을 내 컴퓨터의 모델로 보낼 수 있습니다.**[개발사 발표](https://appflowy.com/blog/appflowy_local_ai_ollama)는 AI 채팅과 요약, 맞춤법 교정, 이어 쓰기 같은 글쓰기 도구를 macOS(M1 이상), Windows 10 이상, Linux에서 지원한다고 합니다. [소스 코드](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs)의 기본값은 채팅 llama3.1, 임베딩 nomic-embed-text입니다."
         ],
         "columns": [
           "항목",
@@ -2812,8 +3283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "로컬 모델",
-            "프로젝트 설명": "0.15.0 릴리스 노트에 Ollama 모델과 PDF 이미지 읽기 언급",
-            "한계": "설정 안내는 확인하지 못함"
+            "프로젝트 설명": "데스크톱에서 Ollama, 무료 발표",
+            "한계": "Ollama 실행과 모델 다운로드 필요"
           },
           {
             "항목": "셀프 호스팅",
@@ -2827,11 +3298,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**작성과 다듬기:** 문서에서 AI에게 이어 쓰기, 교정, 줄이기를 요청합니다.",
+          "**다시 보기:** 긴 메모 페이지를 요약합니다.",
+          "**일정 관리:** 작업을 데이터베이스에 넣고 보드나 캘린더로 봅니다."
+        ]
+      },
       "privacy": {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**데이터가 어디에 저장되는지는 워크스페이스 유형에 따라 다르며, PromptQuorum은 개인정보 처리방침을 읽지 못했습니다.** 개인정보와 이용약관 페이지는 2026년 12월 22일에 가져왔을 때 본문을 돌려주지 않았고, PromptQuorum은 네트워크 트래픽도 검사하지 않았습니다."
+          "**데이터 위치는 워크스페이스 유형에 따라 다르며, 개인정보 처리방침 페이지는 가져올 때 본문이 나오지 않았습니다.**"
         ],
         "items": [
           "웹사이트에 따르면 셀프 호스팅 인스턴스는 직접 운영하는 인프라에서 실행되며 공급업체는 접근할 수 없습니다.",
@@ -2839,6 +3319,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "확인한 페이지에는 클라우드 플랜에서 AI 요청을 처리하는 제공자 이름이 나와 있지 않습니다.",
           "0.15.3의 회의 알림은 연결된 Google 캘린더를 확인하며, 이 연결은 선택 사항입니다.",
           "App Store 판매자는 APPFLOWY PTE. LTD로 표시되며, 회사 소재 국가를 밝힌 정책 페이지는 읽지 못했습니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**로컬 AI가 시작되지 않음.** Ollama 실행과 두 모델 설치를 확인하세요. 그래도 문제가 있다는 [사용자 보고](https://github.com/AppFlowy-IO/AppFlowy/issues/8786)도 있습니다.",
+          "**오래된 셀프 호스팅 서버.** 데스크톱 0.16.0은 AppFlowy Cloud 0.23.0 이상이 [필요](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0)합니다.",
+          "**휴대폰에서 Ollama를 기대함.** 아직 [미해결 기능 요청](https://github.com/AppFlowy-IO/AppFlowy/issues/8040)입니다.",
+          "**사본 없이 동기화에 의존함.** 클라우드 동기화로 체크리스트 항목이 사라졌다는 [미해결 사용자 보고](https://github.com/AppFlowy-IO/AppFlowy/issues/8455)가 있으니 중요한 페이지는 내보내 두세요."
         ]
       },
       "vsAlternatives": {
@@ -2885,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AppFlowy는 로컬 AI 모델을 지원하나요?",
-            "a": "0.15.0 릴리스 노트에 Ollama 모델이 언급되고, 가격 페이지는 Personal의 AI 검색에 Local AI를 표시합니다. 설정 안내를 찾지 못했으니 의존하기 전에 문서를 확인하십시오."
+            "a": "네, 데스크톱 앱에서 Ollama를 통해 지원합니다. 개발사는 2025년 4월 Local AI를 무료로 발표했습니다. Ollama를 실행하고 채팅 모델과 임베딩 모델을 받아야 합니다. 소스 코드 기본값은 llama3.1과 nomic-embed-text입니다."
           },
           {
             "q": "AppFlowy는 어떤 플랫폼에서 실행되나요?",
@@ -2898,7 +3388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "AppFlowy는 데스크톱과 휴대폰에서 쓸 오픈소스 문서·프로젝트 워크스페이스를 무료 플랜과 셀프 호스팅 선택지와 함께 원하는 사용자에게 맞습니다.",
-          "유의할 점은 개인정보 처리방침을 읽지 못했고, 확인한 페이지에 로컬 AI 설정이 문서화되어 있지 않으며, 무료 플랜이 작고, 셀프 호스팅 버전에는 유료 라이선스가 필요하다는 것입니다."
+          "주의점: 개인정보 처리방침을 읽을 수 없었고, 로컬 AI는 데스크톱 기능이며, 무료 플랜이 작고, 셀프 호스팅판은 유료 라이선스가 필요합니다."
         ]
       },
       "sources": {
@@ -2906,11 +3396,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[GitHub](https://github.com/AppFlowy-IO/AppFlowy) — README와 라이선스.",
-          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — 버전 0.15.0~0.15.3.",
+          "[Releases](https://github.com/AppFlowy-IO/AppFlowy/releases) — 0.15.0~0.16.0 버전.",
           "[Pricing](https://appflowy.com/pricing) — 플랜과 한도.",
           "[Download](https://appflowy.com/download) — 플랫폼과 스토어.",
           "[Self-hosting guide](https://appflowy.com/docs/Step-by-step-Self-Hosting-Guide---From-Zero-to-Production) — 셀프 호스팅 절차.",
-          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — 유료 셀프 호스팅 라이선스."
+          "[AppFlowy-Cloud licence agreement](https://github.com/AppFlowy-IO/AppFlowy-Cloud/blob/main/SELF_HOST_LICENSE_AGREEMENT.md) — 유료 셀프 호스팅 라이선스.",
+          "[Local AI 발표](https://appflowy.com/blog/appflowy_local_ai_ollama) — Ollama 연동, 2025년 4월.",
+          "[Local AI 소스 코드](https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/rust-lib/flowy-ai/src/local_ai/controller.rs) — 기본 주소와 모델, 2027년 1월 1일 확인."
         ]
       },
       "relatedReading": {
@@ -2922,5 +3414,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

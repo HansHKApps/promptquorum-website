@@ -10,7 +10,8 @@
 //   locality 'hybrid', localLlm in `compare` left unset.
 // - HQ: the privacy policy and terms pages return no readable text (client-rendered); App Store seller is APPFLOWY PTE. LTD and the site's
 //   structured data names Singapore, but no policy source was read -> hqCountry left UNSET, ask the owner.
-// Last upstream update: 2026-12-11 (release 0.15.3; last commit on main 2026-10-28) -> NOT stale (3-month rule).
+// 2027-01-01: Local AI via Ollama confirmed (appflowy.com/blog/appflowy_local_ai_ollama; flowy-ai controller.rs).
+// Last upstream update: 2026-12-23 (release 0.16.0; last commit on main 2026-10-28) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -38,11 +39,11 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=io.appflowy.appflowy',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases 0.15.3 (2026-12-11) has macOS .dmg, Windows installer, Linux AppImage/.deb/.rpm and an Android .apk; iOS App Store and Google Play listings exist (appflowy.com/download). Checked 2026-12-22.',
+  installEvidence: 'GitHub Releases 0.15.3 (2026-12-11) had macOS .dmg, Windows installer, Linux AppImage/.deb/.rpm and an Android .apk; iOS App Store and Google Play listings exist (appflowy.com/download). Checked 2026-12-22.',
   compare: { noteApp: 'AppFlowy (own workspace)' },
-  lastUpstreamUpdate: '2026-12-11',
-  lastUpstreamUpdateSource: 'https://github.com/AppFlowy-IO/AppFlowy/releases',
-  pqReview: { date: '2026-12-22', version: '0.15.3', versionSourceUrl: 'https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3' },
+  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdateSource: 'https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0',
+  pqReview: { date: '2027-01-01', version: '0.16.0', versionSourceUrl: 'https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0' },
   tagline: {
     en: 'Open-source workspace for docs, databases and projects, built with Flutter and Rust; local workspaces or cloud sync, with AI features that include Ollama models',
     de: 'Quelloffener Arbeitsbereich für Dokumente, Datenbanken und Projekte, gebaut mit Flutter und Rust; lokale Arbeitsbereiche oder Cloud-Sync, KI-Funktionen auch mit Ollama-Modellen',

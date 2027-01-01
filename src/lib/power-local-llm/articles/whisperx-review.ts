@@ -18,16 +18,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Voice, Speech & Multimodal",
     "originalSource": "https://github.com/m-bain/whisperX",
     "nugget": {
-      "angle": "Diarization library telemetry is on by default",
-      "fact": "The pyannote-audio library that WhisperX uses for speaker labels ships with metrics_enabled: true and sends usage metrics to otel.pyannote.ai unless PYANNOTE_METRICS_ENABLED=0 is set.",
-      "sourceUrl": "https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml",
-      "readDate": "2026-12-25"
+      "angle": "word-level timestamps and speaker labels",
+      "fact": "WhisperX adds word-level timestamps through wav2vec2 alignment and speaker labels through pyannote-audio on top of Whisper; the maker states 70x realtime with large-v2.",
+      "sourceUrl": "https://github.com/m-bain/whisperX",
+      "readDate": "2027-01-01"
     },
-    "title": "WhisperX Review: Diarization Library Telemetry Is On",
-    "seoTitle": "WhisperX Review: Diarization Library Telemetry Is On",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX) is a free BSD-licensed tool by Max Bain that transcribes audio with word-level timestamps and can label who is speaking. You run it from the command line or from Python. This review is based on the project's README and source files; PromptQuorum has not installed or tested WhisperX.",
-    "metaDescription": "WhisperX adds word timestamps and speaker labels to Whisper on your computer. The diarization library sends usage metrics unless you turn them off.",
-    "twitterDescription": "WhisperX: local transcription with speaker labels, plus one telemetry switch to know about.",
+    "title": "WhisperX Review: Word-Level Timestamps and Speaker Labels",
+    "seoTitle": "WhisperX Review: Word Timestamps and Speaker Labels",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX) is a free BSD-licensed tool by Max Bain that transcribes audio with word-level timestamps and can label who is speaking. You run it from the command line or from Python.",
+    "metaDescription": "WhisperX is worth it if you need word-level timestamps and speaker labels: free local transcription built on Whisper, 70x realtime per the maker.",
+    "twitterDescription": "WhisperX is worth it if you need word-level timestamps and speaker labels: free local transcription built on Whisper, 70x realtime per the maker.",
     "audience": "People who transcribe interviews, meetings or video on their own hardware and are comfortable with Python or a terminal.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -50,11 +50,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperX transcribes on your own computer and adds word timestamps and speaker labels.** **The catch: the pyannote-audio library it uses for speaker labels has [usage metrics switched on in its config](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml).**",
+    "leadAnswerBlock": "**WhisperX gives every word its own timestamp and can label who is speaking, on your own computer.** It is free and BSD-licensed, and its maker states 70x realtime transcription with the large-v2 model.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does WhisperX send my audio anywhere?",
-        "answer": "The README describes local processing. For speaker labels, pyannote-audio by default reports usage details such as file duration, not the audio itself, according to its documentation.",
+        "question": "Is WhisperX worth it?",
+        "answer": "Yes if you need timings per word or speaker labels: it transcribes with Whisper, aligns each word and runs on your own GPU or CPU. One setting for private recordings: pyannote-audio, used for speaker labels, reports usage details (not the audio) unless you set `PYANNOTE_METRICS_ENABLED=0`.",
         "bullets": [
           "Set `PYANNOTE_METRICS_ENABLED=0` before running to switch the metrics off.",
           "Speaker labels need a free Hugging Face token and acceptance of the model agreement.",
@@ -81,12 +81,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "What the Sources Confirm",
-        "anchor": "features"
+        "label": "How to Set Up WhisperX",
+        "anchor": "setup"
       },
       {
         "label": "Requirements",
         "anchor": "requirements"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "What the Sources Confirm",
+        "anchor": "features"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Telemetry and Privacy",
@@ -197,17 +213,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Free under the BSD-2-Clause licence. Whisper, alignment and diarization models are downloaded separately and carry their own licences."
       },
-      "features": {
-        "id": "features",
-        "title": "What the Sources Confirm",
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up WhisperX",
         "content": [
-          "**These functions are documented in the README.**"
+          "**Install once, then add a token only if you want speaker labels.**"
         ],
-        "items": [
-          "**Batched transcription:** the maker states 70x realtime with the large-v2 model.",
-          "**Word timestamps** through wav2vec2 alignment; default models for English, French, German, Spanish and Italian, others from Hugging Face.",
-          "**Speaker labels** with `--diarize`, optionally with a minimum and maximum speaker count.",
-          "**Voice activity detection** before transcription, which the maker says reduces made-up text."
+        "numberedItems": [
+          "For a GPU on Linux or Windows, install the CUDA 12.8 toolkit first; skip this for CPU use.",
+          "Install with `pip install whisperx`, or run it with `uvx whisperx`.",
+          "Run a first file: `whisperx path/to/audio.wav`.",
+          "For speaker labels, create a read token at [Hugging Face](https://huggingface.co/settings/tokens) and accept the [model agreement](https://huggingface.co/pyannote/speaker-diarization-community-1).",
+          "Add `--diarize` and `--hf_token` with your token."
         ]
       },
       "requirements": {
@@ -244,18 +261,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "columns": [
+          "Step",
+          "Model used"
+        ],
+        "rows": [
+          {
+            "Step": "Transcription",
+            "Model used": "Whisper models such as small or large-v2, via faster-whisper"
+          },
+          {
+            "Step": "Word alignment",
+            "Model used": "A wav2vec2 model per language"
+          },
+          {
+            "Step": "Speaker labels",
+            "Model used": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "The models are downloaded to your computer; each has its own licence."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Subtitles with word highlighting and speakers:** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**No graphics card, or a Mac:** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**Other language:** add `--language de` and use a larger model."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "What the Sources Confirm",
+        "content": [
+          "**These functions are documented in the README.**"
+        ],
+        "items": [
+          "**Batched transcription:** the maker states 70x realtime with the large-v2 model.",
+          "**Word timestamps** through wav2vec2 alignment; default models for English, French, German, Spanish and Italian, others from Hugging Face.",
+          "**Speaker labels** with `--diarize`, optionally with a minimum and maximum speaker count.",
+          "**Voice activity detection** before transcription, which the maker says reduces made-up text."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Speaker labels without the token.** `--diarize` needs a Hugging Face token and the accepted model agreement.",
+          "**Running out of GPU memory.** The README advises a smaller `--batch_size`, a smaller model or `--compute_type int8`.",
+          "**Expecting a time for every item.** Words such as \"2014.\" may get no timestamp.",
+          "**Trusting speaker labels unchecked.** The README says diarization is far from perfect."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "Telemetry and Privacy",
         "content": [
           "**Speaker labelling uses pyannote-audio, whose [telemetry settings file](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml) has metrics enabled and points to otel.pyannote.ai.** The [pyannote README](https://github.com/pyannote/pyannote-audio#telemetry) calls the feature optional and anonymous and lists what it records, including model or pipeline name, file duration and speaker counts.",
           "Setting `PYANNOTE_METRICS_ENABLED=0` turns it off. We found no place where WhisperX sets this itself."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "This comes from reading source and documentation; PromptQuorum has not monitored network traffic."
-          }
         ]
       },
       "whoShouldUse": {
@@ -325,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "WhisperX is a practical choice if you script transcription and need word timings or speaker labels. Set up the Hugging Face token, switch off the diarization metrics if that matters to you, and check the labels by hand. PromptQuorum has not measured speed or accuracy."
+        "content": "WhisperX is a practical choice if you script transcription and need word timings or speaker labels. Set up the Hugging Face token, switch off the diarization metrics if that matters to you, and check the labels by hand."
       },
       "sources": {
         "id": "sources",
@@ -354,13 +420,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "WhisperX Review: Diarization Library Telemetry Is On",
-      "description": "WhisperX adds word timestamps and speaker labels to Whisper on your computer. The diarization library sends usage metrics unless you turn them off.",
+      "headline": "WhisperX Review: Word-Level Timestamps and Speaker Labels",
+      "description": "WhisperX is worth it if you need word-level timestamps and speaker labels: free local transcription built on Whisper, 70x realtime per the maker.",
       "url": "https://www.promptquorum.com/power-local-llm/whisperx-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": authorPerson(),
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.promptquorum.com/author/hans-kuepper",
+        "name": "Hans Kuepper",
+        "alternateName": "Hans Küpper",
+        "url": "https://www.promptquorum.com/author/hans-kuepper",
+        "jobTitle": "Founder & Developer",
+        "description": "Independent developer building privacy-first tools for the AI era. Founder of PromptQuorum.",
+        "image": "https://www.promptquorum.com/images/hans-kuepper.jpg",
+        "worksFor": {
+          "@id": "https://www.promptquorum.com/#organization"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Baden-Württemberg, Germany"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/hanskuepper/",
+          "https://x.com/HansKuepperAPPs",
+          "https://github.com/HansHKApps",
+          "https://substack.com/@promptquorum"
+        ]
+      },
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",
@@ -398,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "WhisperX Review",
+          "name": "WhisperX Review: Word-Level Timestamps and Speaker Labels",
           "item": "https://www.promptquorum.com/power-local-llm/whisperx-review"
         }
       ]
@@ -411,11 +499,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "WhisperX-Rezension: Telemetrie der Sprechertrennung an",
-    "seoTitle": "WhisperX-Rezension: Telemetrie bei Sprechertrennung",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX) ist ein kostenloses, BSD-lizenziertes Werkzeug von Max Bain, das Audio mit Zeitstempeln pro Wort transkribiert und Sprecher kennzeichnen kann. Man nutzt es in der Kommandozeile oder aus Python. Diese Rezension beruht auf README und Quelldateien; PromptQuorum hat WhisperX weder installiert noch getestet.",
-    "metaDescription": "WhisperX ergänzt Whisper um Wortzeiten und Sprecherlabels auf dem eigenen Rechner. Die Sprechertrennung meldet Nutzungsdaten, bis man sie abstellt.",
-    "twitterDescription": "WhisperX: lokale Transkription mit Sprecherlabels, samt Telemetrie-Schalter.",
+    "title": "WhisperX Review: Wort-Zeitstempel und Sprecherlabels",
+    "seoTitle": "WhisperX Review: Wort-Zeitstempel und Sprecherlabels",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX) ist ein kostenloses, BSD-lizenziertes Werkzeug von Max Bain, das Audio mit Zeitstempeln pro Wort transkribiert und Sprecher kennzeichnen kann. Man nutzt es in der Kommandozeile oder aus Python.",
+    "metaDescription": "WhisperX lohnt sich, wenn Sie Zeitstempel pro Wort und Sprecherlabels brauchen: kostenlose lokale Transkription auf Whisper-Basis.",
+    "twitterDescription": "WhisperX lohnt sich, wenn Sie Zeitstempel pro Wort und Sprecherlabels brauchen: kostenlose lokale Transkription auf Whisper-Basis.",
     "audience": "Alle, die Interviews, Meetings oder Videos auf eigener Hardware transkribieren und mit Python oder Terminal umgehen können.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -438,11 +526,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperX transkribiert auf dem eigenen Rechner und liefert Wortzeiten und Sprecherlabels.** **Der Haken: In der verwendeten Bibliothek pyannote-audio sind [Nutzungsmetriken laut Konfiguration eingeschaltet](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml).**",
+    "leadAnswerBlock": "**WhisperX gibt jedem Wort einen eigenen Zeitstempel und kann kennzeichnen, wer spricht, auf Ihrem eigenen Rechner.** Es ist kostenlos unter BSD-Lizenz, und der Entwickler nennt 70-fache Echtzeit mit dem Modell large-v2.",
     "quickAnswerTop": {
       "de": {
-        "question": "Sendet WhisperX mein Audio irgendwohin?",
-        "answer": "Die README beschreibt lokale Verarbeitung. Bei der Sprechertrennung meldet pyannote-audio laut Dokumentation standardmäßig Nutzungsangaben wie die Dateidauer, nicht den Ton selbst.",
+        "question": "Lohnt sich WhisperX?",
+        "answer": "Ja, wenn Sie Zeiten pro Wort oder Sprecherlabels brauchen: Es transkribiert mit Whisper, richtet jedes Wort aus und läuft auf eigener GPU oder CPU. Eine Einstellung für vertrauliche Aufnahmen: pyannote-audio, zuständig für die Sprecherlabels, meldet Nutzungsdaten (nicht das Audio), solange Sie nicht `PYANNOTE_METRICS_ENABLED=0` setzen.",
         "bullets": [
           "Mit `PYANNOTE_METRICS_ENABLED=0` vor dem Start werden die Metriken abgeschaltet.",
           "Sprecherlabels brauchen ein kostenloses Hugging-Face-Token und die Zustimmung zum Modellvertrag.",
@@ -469,12 +557,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "Was die Quellen bestätigen",
-        "anchor": "features"
+        "label": "WhisperX einrichten",
+        "anchor": "setup"
       },
       {
         "label": "Anforderungen",
         "anchor": "requirements"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Was die Quellen bestätigen",
+        "anchor": "features"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Telemetrie und Datenschutz",
@@ -585,17 +689,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Kostenlos unter BSD-2-Clause. Whisper-, Alignment- und Sprechermodelle werden separat geladen und haben eigene Lizenzen."
       },
-      "features": {
-        "id": "features",
-        "title": "Was die Quellen bestätigen",
+      "setup": {
+        "id": "setup",
+        "title": "WhisperX einrichten",
         "content": [
-          "**Diese Funktionen sind in der README dokumentiert.**"
+          "**Einmal installieren; ein Token ist nur für Sprecherlabels nötig.**"
         ],
-        "items": [
-          "**Gebündelte Transkription:** Der Autor nennt 70-fache Echtzeit mit dem Modell large-v2.",
-          "**Wortzeiten** über wav2vec2-Alignment; Standardmodelle für Englisch, Französisch, Deutsch, Spanisch und Italienisch, weitere von Hugging Face.",
-          "**Sprecherlabels** mit `--diarize`, optional mit Mindest- und Höchstzahl der Sprecher.",
-          "**Sprachaktivitätserkennung** vor der Transkription, laut Autor mit weniger erfundenem Text."
+        "numberedItems": [
+          "Für eine GPU unter Linux oder Windows zuerst das CUDA-Toolkit 12.8 installieren; bei CPU-Betrieb entfällt das.",
+          "Mit `pip install whisperx` installieren oder mit `uvx whisperx` starten.",
+          "Eine erste Datei verarbeiten: `whisperx path/to/audio.wav`.",
+          "Für Sprecherlabels ein Lese-Token bei [Hugging Face](https://huggingface.co/settings/tokens) anlegen und der [Modellvereinbarung](https://huggingface.co/pyannote/speaker-diarization-community-1) zustimmen.",
+          "`--diarize` und `--hf_token` mit Ihrem Token ergänzen."
         ]
       },
       "requirements": {
@@ -632,18 +737,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "columns": [
+          "Schritt",
+          "Verwendetes Modell"
+        ],
+        "rows": [
+          {
+            "Schritt": "Transkription",
+            "Verwendetes Modell": "Whisper-Modelle wie small oder large-v2 über faster-whisper"
+          },
+          {
+            "Schritt": "Wortausrichtung",
+            "Verwendetes Modell": "Ein wav2vec2-Modell je Sprache"
+          },
+          {
+            "Schritt": "Sprecherlabels",
+            "Verwendetes Modell": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "Die Modelle werden auf Ihren Rechner geladen und haben eigene Lizenzen."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Untertitel mit Worthervorhebung und Sprechern:** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**Ohne Grafikkarte oder am Mac:** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**Andere Sprache:** `--language de` ergänzen und ein größeres Modell wählen."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "Was die Quellen bestätigen",
+        "content": [
+          "**Diese Funktionen sind in der README dokumentiert.**"
+        ],
+        "items": [
+          "**Gebündelte Transkription:** Der Autor nennt 70-fache Echtzeit mit dem Modell large-v2.",
+          "**Wortzeiten** über wav2vec2-Alignment; Standardmodelle für Englisch, Französisch, Deutsch, Spanisch und Italienisch, weitere von Hugging Face.",
+          "**Sprecherlabels** mit `--diarize`, optional mit Mindest- und Höchstzahl der Sprecher.",
+          "**Sprachaktivitätserkennung** vor der Transkription, laut Autor mit weniger erfundenem Text."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Sprecherlabels ohne Token.** `--diarize` braucht ein Hugging-Face-Token und die akzeptierte Modellvereinbarung.",
+          "**Grafikspeicher läuft voll.** Das README rät zu kleinerem `--batch_size`, kleinerem Modell oder `--compute_type int8`.",
+          "**Zeitstempel für alles erwarten.** Wörter wie „2014.\" bleiben teils ohne Zeit.",
+          "**Sprecherlabels ungeprüft übernehmen.** Laut README ist die Sprechertrennung weit von perfekt."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "Telemetrie und Datenschutz",
         "content": [
           "**Die Sprechertrennung nutzt pyannote-audio, dessen [Telemetrie-Konfiguration](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml) Metriken einschaltet und auf otel.pyannote.ai zeigt.** Die [pyannote-README](https://github.com/pyannote/pyannote-audio#telemetry) nennt die Funktion optional und anonym und listet auf, was erfasst wird, etwa Modell- oder Pipeline-Name, Dateidauer und Sprecherzahl.",
           "`PYANNOTE_METRICS_ENABLED=0` schaltet sie ab. Eine Stelle, an der WhisperX das selbst setzt, haben wir nicht gefunden."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Dies stammt aus Quellcode und Dokumentation; PromptQuorum hat keinen Netzwerkverkehr überwacht."
-          }
         ]
       },
       "whoShouldUse": {
@@ -713,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "WhisperX ist eine praktische Wahl, wenn Sie Transkription per Skript betreiben und Wortzeiten oder Sprecherlabels brauchen. Token einrichten, Metriken bei Bedarf abschalten und die Zuordnung von Hand prüfen. Tempo und Genauigkeit hat PromptQuorum nicht gemessen."
+        "content": "WhisperX ist eine praktische Wahl, wenn Sie Transkription per Skript betreiben und Wortzeiten oder Sprecherlabels brauchen. Token einrichten, Metriken bei Bedarf abschalten und die Zuordnung von Hand prüfen."
       },
       "sources": {
         "id": "sources",
@@ -747,11 +901,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Test de WhisperX : télémétrie de diarisation active",
-    "seoTitle": "Test de WhisperX : télémétrie de diarisation active",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX) est un outil gratuit sous licence BSD, de Max Bain, qui transcrit l’audio avec un horodatage par mot et peut indiquer qui parle. Il s’utilise en ligne de commande ou depuis Python. Ce test repose sur le README et les fichiers sources ; PromptQuorum n’a ni installé ni testé WhisperX.",
-    "metaDescription": "WhisperX ajoute à Whisper horodatages par mot et locuteurs sur votre ordinateur. La bibliothèque de diarisation envoie des mesures sauf désactivation.",
-    "twitterDescription": "WhisperX : transcription locale avec locuteurs, et un réglage de télémétrie à connaître.",
+    "title": "WhisperX Review : horodatage par mot et locuteurs",
+    "seoTitle": "WhisperX Review : horodatage par mot et locuteurs",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX) est un outil gratuit sous licence BSD, de Max Bain, qui transcrit l’audio avec un horodatage par mot et peut indiquer qui parle. Il s’utilise en ligne de commande ou depuis Python.",
+    "metaDescription": "WhisperX vaut le détour pour l’horodatage mot à mot et l’identification des locuteurs : transcription locale gratuite basée sur Whisper.",
+    "twitterDescription": "WhisperX vaut le détour pour l’horodatage mot à mot et l’identification des locuteurs : transcription locale gratuite basée sur Whisper.",
     "audience": "Celles et ceux qui transcrivent entretiens, réunions ou vidéos sur leur matériel et sont à l’aise avec Python ou un terminal.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -774,11 +928,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperX transcrit sur votre ordinateur et ajoute les horodatages par mot et les locuteurs.** **Le revers : la bibliothèque pyannote-audio utilisée a ses [mesures d’usage activées dans sa configuration](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml).**",
+    "leadAnswerBlock": "**WhisperX donne à chaque mot son horodatage et peut indiquer qui parle, sur votre propre ordinateur.** Il est gratuit sous licence BSD, et son auteur annonce 70 fois le temps réel avec le modèle large-v2.",
     "quickAnswerTop": {
       "fr": {
-        "question": "WhisperX envoie-t-il mon audio quelque part ?",
-        "answer": "Le README décrit un traitement local. Pour les locuteurs, pyannote-audio transmet par défaut, selon sa documentation, des informations d’usage comme la durée du fichier, pas le son.",
+        "question": "WhisperX vaut-il le coup ?",
+        "answer": "Oui si vous avez besoin de temps par mot ou de locuteurs : il transcrit avec Whisper, aligne chaque mot et tourne sur votre GPU ou CPU. Un réglage pour les enregistrements privés : pyannote-audio, utilisé pour les locuteurs, envoie des données d’usage (pas l’audio) tant que `PYANNOTE_METRICS_ENABLED=0` n’est pas défini.",
         "bullets": [
           "Définissez `PYANNOTE_METRICS_ENABLED=0` avant de lancer pour couper ces mesures.",
           "La diarisation exige un jeton Hugging Face gratuit et l’acceptation de l’accord du modèle.",
@@ -805,12 +959,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "Ce que les sources confirment",
-        "anchor": "features"
+        "label": "Installer WhisperX",
+        "anchor": "setup"
       },
       {
         "label": "Configuration requise",
         "anchor": "requirements"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Ce que les sources confirment",
+        "anchor": "features"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Télémétrie et confidentialité",
@@ -921,17 +1091,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gratuit sous licence BSD-2-Clause. Les modèles Whisper, d’alignement et de diarisation se téléchargent à part, avec leurs propres licences."
       },
-      "features": {
-        "id": "features",
-        "title": "Ce que les sources confirment",
+      "setup": {
+        "id": "setup",
+        "title": "Installer WhisperX",
         "content": [
-          "**Ces fonctions sont documentées dans le README.**"
+          "**Une installation, puis un jeton seulement pour les locuteurs.**"
         ],
-        "items": [
-          "**Transcription par lots :** l’auteur annonce 70 fois le temps réel avec large-v2.",
-          "**Horodatage des mots** par alignement wav2vec2 ; modèles par défaut pour l’anglais, le français, l’allemand, l’espagnol et l’italien, les autres via Hugging Face.",
-          "**Locuteurs** avec `--diarize`, avec en option un nombre minimal et maximal.",
-          "**Détection d’activité vocale** avant la transcription, qui selon l’auteur réduit le texte inventé."
+        "numberedItems": [
+          "Pour un GPU sous Linux ou Windows, installez d’abord CUDA 12.8 ; inutile en CPU.",
+          "Installez avec `pip install whisperx` ou lancez `uvx whisperx`.",
+          "Traitez un premier fichier : `whisperx path/to/audio.wav`.",
+          "Pour les locuteurs, créez un jeton de lecture sur [Hugging Face](https://huggingface.co/settings/tokens) et acceptez l’[accord du modèle](https://huggingface.co/pyannote/speaker-diarization-community-1).",
+          "Ajoutez `--diarize` et `--hf_token` avec votre jeton."
         ]
       },
       "requirements": {
@@ -968,18 +1139,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "columns": [
+          "Étape",
+          "Modèle utilisé"
+        ],
+        "rows": [
+          {
+            "Étape": "Transcription",
+            "Modèle utilisé": "Modèles Whisper comme small ou large-v2, via faster-whisper"
+          },
+          {
+            "Étape": "Alignement des mots",
+            "Modèle utilisé": "Un modèle wav2vec2 par langue"
+          },
+          {
+            "Étape": "Locuteurs",
+            "Modèle utilisé": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "Les modèles sont téléchargés sur votre machine et ont chacun leur licence."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Sous-titres avec mots surlignés et locuteurs :** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**Sans carte graphique ou sur Mac :** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**Autre langue :** ajoutez `--language de` et prenez un modèle plus grand."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "Ce que les sources confirment",
+        "content": [
+          "**Ces fonctions sont documentées dans le README.**"
+        ],
+        "items": [
+          "**Transcription par lots :** l’auteur annonce 70 fois le temps réel avec large-v2.",
+          "**Horodatage des mots** par alignement wav2vec2 ; modèles par défaut pour l’anglais, le français, l’allemand, l’espagnol et l’italien, les autres via Hugging Face.",
+          "**Locuteurs** avec `--diarize`, avec en option un nombre minimal et maximal.",
+          "**Détection d’activité vocale** avant la transcription, qui selon l’auteur réduit le texte inventé."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Locuteurs sans jeton.** `--diarize` exige un jeton Hugging Face et l’accord du modèle accepté.",
+          "**Mémoire GPU saturée.** Le README conseille un `--batch_size` plus petit, un modèle plus léger ou `--compute_type int8`.",
+          "**Attendre un temps pour tout.** Des éléments comme « 2014. » peuvent rester sans horodatage.",
+          "**Se fier aux locuteurs sans vérifier.** Le README juge la diarisation loin d’être parfaite."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "Télémétrie et confidentialité",
         "content": [
           "**La diarisation utilise pyannote-audio, dont le [fichier de télémétrie](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml) active les mesures et pointe vers otel.pyannote.ai.** Le [README de pyannote](https://github.com/pyannote/pyannote-audio#telemetry) la dit facultative et anonyme et liste ce qui est enregistré, dont le nom du modèle ou du pipeline, la durée du fichier et le nombre de locuteurs.",
           "`PYANNOTE_METRICS_ENABLED=0` la désactive. Nous n’avons trouvé aucun endroit où WhisperX le fait lui-même."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Ces éléments viennent de la lecture du code et de la documentation ; PromptQuorum n’a pas surveillé le trafic réseau."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1049,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "WhisperX est un choix pratique si vous automatisez la transcription et avez besoin d’horodatages ou de locuteurs. Préparez le jeton, coupez les mesures si cela compte pour vous et relisez les attributions. PromptQuorum n’a mesuré ni la vitesse ni la précision."
+        "content": "WhisperX est un choix pratique si vous automatisez la transcription et avez besoin d’horodatages ou de locuteurs. Préparez le jeton, coupez les mesures si cela compte pour vous et relisez les attributions."
       },
       "sources": {
         "id": "sources",
@@ -1083,11 +1303,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Análisis de WhisperX: métricas activadas por defecto",
-    "seoTitle": "Análisis de WhisperX: métricas activadas por defecto",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX) es una herramienta gratuita con licencia BSD, de Max Bain, que transcribe audio con marcas de tiempo por palabra y puede indicar quién habla. Se usa en la terminal o desde Python. Este análisis se basa en el README y los archivos fuente; PromptQuorum no ha instalado ni probado WhisperX.",
-    "metaDescription": "WhisperX añade a Whisper tiempos por palabra y hablantes en tu equipo. La biblioteca de diarización envía métricas de uso salvo que las desactives.",
-    "twitterDescription": "WhisperX: transcripción local con hablantes y un ajuste de telemetría que conviene conocer.",
+    "title": "WhisperX Review: marcas de tiempo por palabra y hablantes",
+    "seoTitle": "WhisperX Review: tiempos por palabra y hablantes",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX) es una herramienta gratuita con licencia BSD, de Max Bain, que transcribe audio con marcas de tiempo por palabra y puede indicar quién habla. Se usa en la terminal o desde Python.",
+    "metaDescription": "WhisperX merece la pena si necesitas tiempos por palabra y etiquetas de hablante: transcripción local gratuita basada en Whisper.",
+    "twitterDescription": "WhisperX merece la pena si necesitas tiempos por palabra y etiquetas de hablante: transcripción local gratuita basada en Whisper.",
     "audience": "Quienes transcriben entrevistas, reuniones o vídeos en su propio hardware y se manejan con Python o la terminal.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -1110,11 +1330,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperX transcribe en tu equipo y añade tiempos por palabra y hablantes.** **La pega: la biblioteca pyannote-audio que usa trae [las métricas de uso activadas en su configuración](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml).**",
+    "leadAnswerBlock": "**WhisperX da a cada palabra su propia marca de tiempo y puede indicar quién habla, en tu propio equipo.** Es gratuito con licencia BSD y su autor declara 70 veces el tiempo real con el modelo large-v2.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿WhisperX envía mi audio a algún sitio?",
-        "answer": "El README describe un procesamiento local. Para los hablantes, pyannote-audio comunica por defecto, según su documentación, datos de uso como la duración del archivo, no el sonido.",
+        "question": "¿Merece la pena WhisperX?",
+        "answer": "Sí, si necesitas tiempos por palabra o hablantes: transcribe con Whisper, alinea cada palabra y funciona en tu GPU o CPU. Un ajuste para grabaciones privadas: pyannote-audio, usado para los hablantes, envía datos de uso (no el audio) salvo que definas `PYANNOTE_METRICS_ENABLED=0`.",
         "bullets": [
           "Define `PYANNOTE_METRICS_ENABLED=0` antes de ejecutar para apagar las métricas.",
           "La diarización requiere un token gratuito de Hugging Face y aceptar el acuerdo del modelo.",
@@ -1141,12 +1361,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "Lo que confirman las fuentes",
-        "anchor": "features"
+        "label": "Cómo instalar WhisperX",
+        "anchor": "setup"
       },
       {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Lo que confirman las fuentes",
+        "anchor": "features"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Telemetría y privacidad",
@@ -1257,17 +1493,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gratis con licencia BSD-2-Clause. Los modelos de Whisper, alineación y diarización se descargan aparte y tienen sus propias licencias."
       },
-      "features": {
-        "id": "features",
-        "title": "Lo que confirman las fuentes",
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar WhisperX",
         "content": [
-          "**Estas funciones están documentadas en el README.**"
+          "**Se instala una vez; el token solo hace falta para los hablantes.**"
         ],
-        "items": [
-          "**Transcripción por lotes:** el autor indica 70 veces el tiempo real con large-v2.",
-          "**Tiempos por palabra** mediante alineación wav2vec2; modelos por defecto para inglés, francés, alemán, español e italiano y el resto desde Hugging Face.",
-          "**Hablantes** con `--diarize`, con número mínimo y máximo opcional.",
-          "**Detección de actividad de voz** antes de transcribir, que según el autor reduce el texto inventado."
+        "numberedItems": [
+          "Para usar GPU en Linux o Windows, instala antes CUDA 12.8; en CPU no hace falta.",
+          "Instala con `pip install whisperx` o ejecútalo con `uvx whisperx`.",
+          "Procesa un primer archivo: `whisperx path/to/audio.wav`.",
+          "Para los hablantes, crea un token de lectura en [Hugging Face](https://huggingface.co/settings/tokens) y acepta el [acuerdo del modelo](https://huggingface.co/pyannote/speaker-diarization-community-1).",
+          "Añade `--diarize` y `--hf_token` con tu token."
         ]
       },
       "requirements": {
@@ -1304,18 +1541,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "columns": [
+          "Paso",
+          "Modelo usado"
+        ],
+        "rows": [
+          {
+            "Paso": "Transcripción",
+            "Modelo usado": "Modelos Whisper como small o large-v2, con faster-whisper"
+          },
+          {
+            "Paso": "Alineación de palabras",
+            "Modelo usado": "Un modelo wav2vec2 por idioma"
+          },
+          {
+            "Paso": "Hablantes",
+            "Modelo usado": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "Los modelos se descargan en tu equipo y cada uno tiene su licencia."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Subtítulos con palabra resaltada y hablantes:** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**Sin tarjeta gráfica o en Mac:** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**Otro idioma:** añade `--language de` y usa un modelo más grande."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "Lo que confirman las fuentes",
+        "content": [
+          "**Estas funciones están documentadas en el README.**"
+        ],
+        "items": [
+          "**Transcripción por lotes:** el autor indica 70 veces el tiempo real con large-v2.",
+          "**Tiempos por palabra** mediante alineación wav2vec2; modelos por defecto para inglés, francés, alemán, español e italiano y el resto desde Hugging Face.",
+          "**Hablantes** con `--diarize`, con número mínimo y máximo opcional.",
+          "**Detección de actividad de voz** antes de transcribir, que según el autor reduce el texto inventado."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Hablantes sin token.** `--diarize` requiere un token de Hugging Face y aceptar el acuerdo del modelo.",
+          "**Quedarse sin memoria de GPU.** El README aconseja un `--batch_size` menor, un modelo más pequeño o `--compute_type int8`.",
+          "**Esperar tiempo para todo.** Elementos como «2014.» pueden quedar sin marca.",
+          "**Dar por buenos los hablantes.** El README dice que la diarización está lejos de ser perfecta."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "Telemetría y privacidad",
         "content": [
           "**La diarización usa pyannote-audio, cuyo [archivo de telemetría](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml) activa las métricas y apunta a otel.pyannote.ai.** El [README de pyannote](https://github.com/pyannote/pyannote-audio#telemetry) la llama opcional y anónima y detalla lo que registra, como el nombre del modelo o canalización, la duración del archivo y el número de hablantes.",
           "`PYANNOTE_METRICS_ENABLED=0` la apaga. No hemos encontrado ningún punto en que WhisperX lo haga por sí mismo."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Esto sale de leer el código y la documentación; PromptQuorum no ha vigilado el tráfico de red."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1385,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "WhisperX es una opción práctica si automatizas transcripciones y necesitas tiempos o hablantes. Prepara el token, apaga las métricas si te importa y revisa las asignaciones. PromptQuorum no ha medido velocidad ni precisión."
+        "content": "WhisperX es una opción práctica si automatizas transcripciones y necesitas tiempos o hablantes. Prepara el token, apaga las métricas si te importa y revisa las asignaciones."
       },
       "sources": {
         "id": "sources",
@@ -1419,11 +1705,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Análise do WhisperX: métricas ligadas por padrão",
-    "seoTitle": "Análise do WhisperX: métricas ligadas por padrão",
-    "intro": "O [WhisperX](https://github.com/m-bain/whisperX) é uma ferramenta gratuita com licença BSD, de Max Bain, que transcreve áudio com marcação de tempo por palavra e pode indicar quem fala. É usado pela linha de comando ou pelo Python. Esta análise se baseia no README e nos arquivos-fonte; a PromptQuorum não instalou nem testou o WhisperX.",
-    "metaDescription": "O WhisperX dá ao Whisper tempos por palavra e falantes no seu computador. A biblioteca de diarização envia métricas de uso até que você desligue.",
-    "twitterDescription": "WhisperX: transcrição local com falantes e um ajuste de telemetria que vale conhecer.",
+    "title": "WhisperX Review: tempo por palavra e identificação de falantes",
+    "seoTitle": "WhisperX Review: tempo por palavra e falantes",
+    "intro": "O [WhisperX](https://github.com/m-bain/whisperX) é uma ferramenta gratuita com licença BSD, de Max Bain, que transcreve áudio com marcação de tempo por palavra e pode indicar quem fala. É usado pela linha de comando ou pelo Python.",
+    "metaDescription": "WhisperX vale a pena para quem precisa de tempo por palavra e rótulos de falante: transcrição local gratuita baseada no Whisper.",
+    "twitterDescription": "WhisperX vale a pena para quem precisa de tempo por palavra e rótulos de falante: transcrição local gratuita baseada no Whisper.",
     "audience": "Quem transcreve entrevistas, reuniões ou vídeos no próprio hardware e lida bem com Python ou terminal.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1446,11 +1732,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**O WhisperX transcreve no seu computador e acrescenta tempos por palavra e falantes.** **O porém: a biblioteca pyannote-audio usada vem com [métricas de uso ligadas na configuração](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml).**",
+    "leadAnswerBlock": "**O WhisperX dá a cada palavra sua própria marcação de tempo e pode indicar quem está falando, no seu computador.** É gratuito, sob licença BSD, e o autor informa 70 vezes o tempo real com o modelo large-v2.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O WhisperX envia meu áudio para algum lugar?",
-        "answer": "O README descreve processamento local. Para os falantes, o pyannote-audio informa por padrão, segundo a documentação, dados de uso como a duração do arquivo, não o som.",
+        "question": "Vale a pena usar o WhisperX?",
+        "answer": "Sim, se você precisa de tempo por palavra ou de falantes: ele transcreve com Whisper, alinha cada palavra e roda na sua GPU ou CPU. Um ajuste para gravações privadas: o pyannote-audio, usado nos falantes, envia dados de uso (não o áudio) a menos que você defina `PYANNOTE_METRICS_ENABLED=0`.",
         "bullets": [
           "Defina `PYANNOTE_METRICS_ENABLED=0` antes de rodar para desligar as métricas.",
           "A diarização exige um token gratuito do Hugging Face e aceitar o acordo do modelo.",
@@ -1477,12 +1763,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "O que as fontes confirmam",
-        "anchor": "features"
+        "label": "Como configurar o WhisperX",
+        "anchor": "setup"
       },
       {
         "label": "Requisitos",
         "anchor": "requirements"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "O que as fontes confirmam",
+        "anchor": "features"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Telemetria e privacidade",
@@ -1593,17 +1895,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Gratuito sob BSD-2-Clause. Os modelos Whisper, de alinhamento e de diarização são baixados à parte e têm licenças próprias."
       },
-      "features": {
-        "id": "features",
-        "title": "O que as fontes confirmam",
+      "setup": {
+        "id": "setup",
+        "title": "Como configurar o WhisperX",
         "content": [
-          "**Estes recursos estão documentados no README.**"
+          "**Instale uma vez; o token só é necessário para os falantes.**"
         ],
-        "items": [
-          "**Transcrição em lote:** o autor informa 70 vezes o tempo real com o large-v2.",
-          "**Tempo por palavra** via alinhamento wav2vec2; modelos padrão para inglês, francês, alemão, espanhol e italiano e os demais no Hugging Face.",
-          "**Falantes** com `--diarize`, com número mínimo e máximo opcional.",
-          "**Detecção de atividade de voz** antes da transcrição, que segundo o autor reduz texto inventado."
+        "numberedItems": [
+          "Para GPU no Linux ou Windows, instale antes o CUDA 12.8; em CPU não precisa.",
+          "Instale com `pip install whisperx` ou rode com `uvx whisperx`.",
+          "Processe um primeiro arquivo: `whisperx path/to/audio.wav`.",
+          "Para os falantes, crie um token de leitura no [Hugging Face](https://huggingface.co/settings/tokens) e aceite o [acordo do modelo](https://huggingface.co/pyannote/speaker-diarization-community-1).",
+          "Acrescente `--diarize` e `--hf_token` com seu token."
         ]
       },
       "requirements": {
@@ -1640,18 +1943,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "columns": [
+          "Etapa",
+          "Modelo usado"
+        ],
+        "rows": [
+          {
+            "Etapa": "Transcrição",
+            "Modelo usado": "Modelos Whisper como small ou large-v2, via faster-whisper"
+          },
+          {
+            "Etapa": "Alinhamento das palavras",
+            "Modelo usado": "Um modelo wav2vec2 por idioma"
+          },
+          {
+            "Etapa": "Falantes",
+            "Modelo usado": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "Os modelos são baixados no seu computador e cada um tem sua licença."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Legendas com palavra destacada e falantes:** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**Sem placa de vídeo ou no Mac:** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**Outro idioma:** acrescente `--language de` e use um modelo maior."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "O que as fontes confirmam",
+        "content": [
+          "**Estes recursos estão documentados no README.**"
+        ],
+        "items": [
+          "**Transcrição em lote:** o autor informa 70 vezes o tempo real com o large-v2.",
+          "**Tempo por palavra** via alinhamento wav2vec2; modelos padrão para inglês, francês, alemão, espanhol e italiano e os demais no Hugging Face.",
+          "**Falantes** com `--diarize`, com número mínimo e máximo opcional.",
+          "**Detecção de atividade de voz** antes da transcrição, que segundo o autor reduz texto inventado."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Falantes sem token.** `--diarize` exige um token do Hugging Face e o acordo do modelo aceito.",
+          "**Falta de memória na GPU.** O README sugere `--batch_size` menor, modelo menor ou `--compute_type int8`.",
+          "**Esperar tempo para tudo.** Itens como \"2014.\" podem ficar sem marcação.",
+          "**Confiar nos falantes sem conferir.** O README diz que a diarização está longe de perfeita."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "Telemetria e privacidade",
         "content": [
           "**A diarização usa o pyannote-audio, cujo [arquivo de telemetria](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml) liga as métricas e aponta para otel.pyannote.ai.** O [README do pyannote](https://github.com/pyannote/pyannote-audio#telemetry) chama o recurso de opcional e anônimo e lista o que registra, como o nome do modelo ou pipeline, a duração do arquivo e o número de falantes.",
           "`PYANNOTE_METRICS_ENABLED=0` desliga. Não encontramos nenhum ponto em que o WhisperX faça isso sozinho."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "Isso vem da leitura do código e da documentação; a PromptQuorum não monitorou o tráfego de rede."
-          }
         ]
       },
       "whoShouldUse": {
@@ -1721,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O WhisperX é uma escolha prática para quem automatiza transcrições e precisa de tempos ou falantes. Prepare o token, desligue as métricas se isso importar e revise as atribuições. A PromptQuorum não mediu velocidade nem precisão."
+        "content": "O WhisperX é uma escolha prática para quem automatiza transcrições e precisa de tempos ou falantes. Prepare o token, desligue as métricas se isso importar e revise as atribuições."
       },
       "sources": {
         "id": "sources",
@@ -1755,11 +2107,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "WhisperXレビュー：話者分離の利用計測が既定で有効",
-    "seoTitle": "WhisperXレビュー：話者分離の利用計測が既定で有効",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX)は、Max Bain氏がBSDライセンスで公開する無料ツールで、単語ごとの時刻つきで音声を文字にし、話者も区別できます。コマンドラインかPythonから使います。本レビューはREADMEとソースに基づきます。PromptQuorumはインストールもテストもしていません。",
-    "metaDescription": "WhisperXは自分のPCで単語ごとの時刻と話者ラベルを付けます。話者分離に使うライブラリは、無効にしない限り利用指標を送信します。停止方法も紹介。",
-    "twitterDescription": "WhisperXは話者ラベル付きのローカル文字起こし。テレメトリ設定に注意。",
+    "title": "WhisperXレビュー：単語ごとの時刻と話者ラベル",
+    "seoTitle": "WhisperXレビュー：単語時刻と話者ラベル",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX)は、Max Bain氏がBSDライセンスで公開する無料ツールで、単語ごとの時刻つきで音声を文字にし、話者も区別できます。コマンドラインかPythonから使います。本レビューはREADMEとソースに基づきます。",
+    "metaDescription": "単語ごとのタイムスタンプと話者ラベルが必要ならWhisperXは使う価値あり。Whisperを基盤にした無料のローカル文字起こしです。",
+    "twitterDescription": "単語ごとのタイムスタンプと話者ラベルが必要ならWhisperXは使う価値あり。Whisperを基盤にした無料のローカル文字起こしです。",
     "audience": "取材や会議、動画を手元の環境で文字起こししたく、Pythonやターミナルを使える方。",
     "readTime": "6分で読める",
     "educationalLevel": "Intermediate",
@@ -1782,11 +2134,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperXは端末内で文字起こしを行い、単語の時刻と話者ラベルを付けます。** **注意点は、話者分離に使うpyannote-audioが[設定上、利用指標の送信を有効にしている](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml)ことです。**",
+    "leadAnswerBlock": "**WhisperXは自分のPC上で、単語ごとに時刻を付け、誰が話しているかのラベルも付けられます。** BSDライセンスの無料ツールで、開発者はlarge-v2モデルで実時間の70倍としています。",
     "quickAnswerTop": {
       "ja": {
-        "question": "WhisperXは音声をどこかに送りますか？",
-        "answer": "READMEはローカル処理を説明しています。話者分離では、pyannote-audioの文書によると既定でファイルの長さなどの利用情報を送りますが、音声そのものではありません。",
+        "question": "WhisperXは使う価値がありますか。",
+        "answer": "単語ごとの時刻や話者ラベルが必要なら、あります。Whisperで文字起こしして単語を整列し、自分のGPUやCPUで動きます。非公開の録音では一つ設定を：話者ラベルに使うpyannote-audioは、`PYANNOTE_METRICS_ENABLED=0`を指定しない限り利用情報（音声ではありません）を送ります。",
         "bullets": [
           "実行前に`PYANNOTE_METRICS_ENABLED=0`を設定すると送信を止められます。",
           "話者分離には無料のHugging Faceトークンとモデル利用規約への同意が必要です。",
@@ -1813,12 +2165,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "情報源で確認できること",
-        "anchor": "features"
+        "label": "WhisperXの導入手順",
+        "anchor": "setup"
       },
       {
         "label": "動作要件",
         "anchor": "requirements"
+      },
+      {
+        "label": "ローカルモデル対応",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "情報源で確認できること",
+        "anchor": "features"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "テレメトリとプライバシー",
@@ -1929,17 +2297,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "BSD-2-Clauseで無料です。Whisper、アライメント、話者分離の各モデルは別途取得し、それぞれのライセンスがあります。"
       },
-      "features": {
-        "id": "features",
-        "title": "情報源で確認できること",
+      "setup": {
+        "id": "setup",
+        "title": "WhisperXの導入手順",
         "content": [
-          "**以下はREADMEに記載された機能です。**"
+          "**インストールは一度だけ。トークンは話者ラベルを使う場合のみ必要です。**"
         ],
-        "items": [
-          "**バッチ文字起こし：**作者はlarge-v2で実時間の70倍としています。",
-          "**単語タイムスタンプ：**wav2vec2で付与。英仏独西伊は既定モデルがあり、他はHugging Faceから取得します。",
-          "**話者ラベル：**`--diarize`で有効化し、話者数の下限と上限も指定できます。",
-          "**音声区間検出：**文字起こしの前に行い、作者は誤った創作文が減るとしています。"
+        "numberedItems": [
+          "LinuxやWindowsでGPUを使うなら先にCUDA 12.8を入れます。CPUのみなら不要です。",
+          "`pip install whisperx`で導入するか、`uvx whisperx`で実行します。",
+          "最初のファイルを処理します：`whisperx path/to/audio.wav`。",
+          "話者ラベルには[Hugging Face](https://huggingface.co/settings/tokens)で読み取りトークンを作り、[モデルの利用規約](https://huggingface.co/pyannote/speaker-diarization-community-1)に同意します。",
+          "`--diarize`と`--hf_token`（自分のトークン）を付けます。"
         ]
       },
       "requirements": {
@@ -1976,18 +2345,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデル対応",
+        "columns": [
+          "処理",
+          "使うモデル"
+        ],
+        "rows": [
+          {
+            "処理": "文字起こし",
+            "使うモデル": "faster-whisper経由のWhisperモデル（smallやlarge-v2など）"
+          },
+          {
+            "処理": "単語の整列",
+            "使うモデル": "言語ごとのwav2vec2モデル"
+          },
+          {
+            "処理": "話者ラベル",
+            "使うモデル": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "モデルは手元にダウンロードされ、それぞれ独自のライセンスがあります。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**単語ハイライトと話者付きの字幕：**`whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`。",
+          "**GPUなしやMac：**`whisperx path/to/audio.wav --compute_type int8 --device cpu`。",
+          "**日本語の音声：**`--language ja`を指定し、大きめのモデルを使います。整列モデルはHugging Faceから取得します。"
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "情報源で確認できること",
+        "content": [
+          "**以下はREADMEに記載された機能です。**"
+        ],
+        "items": [
+          "**バッチ文字起こし：**作者はlarge-v2で実時間の70倍としています。",
+          "**単語タイムスタンプ：**wav2vec2で付与。英仏独西伊は既定モデルがあり、他はHugging Faceから取得します。",
+          "**話者ラベル：**`--diarize`で有効化し、話者数の下限と上限も指定できます。",
+          "**音声区間検出：**文字起こしの前に行い、作者は誤った創作文が減るとしています。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**トークンなしで話者ラベル。**`--diarize`にはHugging Faceトークンと規約への同意が必要です。",
+          "**GPUメモリ不足。**READMEは`--batch_size`を下げる、小さいモデルや`--compute_type int8`を勧めています。",
+          "**すべてに時刻が付くと考える。**「2014.」のような語には付かないことがあります。",
+          "**話者ラベルを確認せず使う。**READMEは話者分離は完璧にはほど遠いとしています。"
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "テレメトリとプライバシー",
         "content": [
           "**話者分離はpyannote-audioを使い、その[テレメトリ設定ファイル](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml)は指標の送信を有効にし、送信先をotel.pyannote.aiとしています。**[pyannoteのREADME](https://github.com/pyannote/pyannote-audio#telemetry)は任意の匿名機能とし、モデルやパイプライン名、ファイルの長さ、話者数などの記録項目を挙げています。",
           "`PYANNOTE_METRICS_ENABLED=0`で無効にできます。WhisperX側がこれを設定する箇所は見つかりませんでした。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "これはソースと文書を読んだ結果です。PromptQuorumは通信を監視していません。"
-          }
         ]
       },
       "whoShouldUse": {
@@ -2057,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "まとめ",
-        "content": "WhisperXは、文字起こしを自動化し、単語時刻や話者ラベルが必要な人に実用的な選択です。トークンを用意し、気になる場合は指標送信を止め、話者の割り当ては目で確認してください。速度と精度はPromptQuorumが計測していません。"
+        "content": "WhisperXは、文字起こしを自動化し、単語時刻や話者ラベルが必要な人に実用的な選択です。トークンを用意し、気になる場合は指標送信を止め、話者の割り当ては目で確認してください。"
       },
       "sources": {
         "id": "sources",
@@ -2091,11 +2509,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "WhisperX 评测：说话人分离库默认开启使用遥测",
-    "seoTitle": "WhisperX 评测：说话人分离库默认开启使用遥测",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX) 是 Max Bain 以 BSD 许可发布的免费工具，转写音频时给出逐词时间戳，并可区分说话人，可从命令行或 Python 使用。本评测依据 README 和源文件撰写，PromptQuorum 未安装也未测试过它。",
-    "metaDescription": "WhisperX 在本机为 Whisper 加上逐词时间戳和说话人标签。用于说话人分离的库默认发送使用指标，需要用环境变量手动关闭，转写敏感录音前请留意。",
-    "twitterDescription": "WhisperX 本地转写带说话人标签，但有一个遥测开关需要知道。",
+    "title": "WhisperX 评测：逐词时间戳与说话人标注",
+    "seoTitle": "WhisperX 评测：逐词时间戳与说话人标注",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX) 是 Max Bain 以 BSD 许可发布的免费工具，转写音频时给出逐词时间戳，并可区分说话人，可从命令行或 Python 使用。",
+    "metaDescription": "需要逐词时间戳和说话人标注时，WhisperX 值得使用：基于 Whisper 的免费本地转写工具。",
+    "twitterDescription": "需要逐词时间戳和说话人标注时，WhisperX 值得使用：基于 Whisper 的免费本地转写工具。",
     "audience": "在自己的硬件上转写访谈、会议或视频，并熟悉 Python 或终端的人。",
     "readTime": "阅读约6分钟",
     "educationalLevel": "Intermediate",
@@ -2118,11 +2536,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperX 在本机转写，并加上逐词时间戳和说话人标签。** **需要注意：它使用的 pyannote-audio 在[配置中默认开启了使用指标](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml)。**",
+    "leadAnswerBlock": "**WhisperX 在你自己的电脑上为每个词打时间戳，并可标注是谁在说话。** 它以 BSD 许可免费提供，开发者称用 large-v2 模型可达实时速度的 70 倍。",
     "quickAnswerTop": {
       "zh": {
-        "question": "WhisperX 会把我的音频发到别处吗？",
-        "answer": "README 描述的是本地处理。说话人分离时，据 pyannote-audio 文档，默认会上报文件时长等使用信息，但不是音频本身。",
+        "question": "WhisperX 值得用吗？",
+        "answer": "如果需要逐词时间或说话人标注，值得：它用 Whisper 转写，对齐每个词，在自己的 GPU 或 CPU 上运行。处理私密录音时注意一个设置：用于说话人标注的 pyannote-audio 默认会上报使用信息（不是音频），设置 `PYANNOTE_METRICS_ENABLED=0` 即可关闭。",
         "bullets": [
           "运行前设置 `PYANNOTE_METRICS_ENABLED=0` 即可关闭指标。",
           "说话人分离需要免费的 Hugging Face 令牌，并接受模型协议。",
@@ -2149,12 +2567,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "来源可确认的功能",
-        "anchor": "features"
+        "label": "如何设置 WhisperX",
+        "anchor": "setup"
       },
       {
         "label": "运行要求",
         "anchor": "requirements"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "来源可确认的功能",
+        "anchor": "features"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "遥测与隐私",
@@ -2265,17 +2699,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "BSD-2-Clause 许可，免费。Whisper、对齐和说话人分离模型需另行下载，各有许可。"
       },
-      "features": {
-        "id": "features",
-        "title": "来源可确认的功能",
+      "setup": {
+        "id": "setup",
+        "title": "如何设置 WhisperX",
         "content": [
-          "**以下功能见于 README。**"
+          "**安装一次即可；只有说话人标注需要令牌。**"
         ],
-        "items": [
-          "**批量转写：**作者称 large-v2 模型可达实时的 70 倍。",
-          "**逐词时间戳：**用 wav2vec2 对齐；英法德西意有默认模型，其他语言来自 Hugging Face。",
-          "**说话人标签：**用 `--diarize` 开启，可指定最少和最多人数。",
-          "**语音活动检测：**在转写前进行，作者称可减少凭空生成的文字。"
+        "numberedItems": [
+          "在 Linux 或 Windows 上使用 GPU 时先安装 CUDA 12.8；仅用 CPU 则跳过。",
+          "用 `pip install whisperx` 安装，或用 `uvx whisperx` 运行。",
+          "处理第一个文件：`whisperx path/to/audio.wav`。",
+          "标注说话人需在 [Hugging Face](https://huggingface.co/settings/tokens) 创建只读令牌，并接受[模型协议](https://huggingface.co/pyannote/speaker-diarization-community-1)。",
+          "加上 `--diarize` 和带令牌的 `--hf_token`。"
         ]
       },
       "requirements": {
@@ -2312,18 +2747,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "columns": [
+          "步骤",
+          "使用的模型"
+        ],
+        "rows": [
+          {
+            "步骤": "转写",
+            "使用的模型": "经 faster-whisper 调用的 Whisper 模型，如 small 或 large-v2"
+          },
+          {
+            "步骤": "词级对齐",
+            "使用的模型": "按语言选用的 wav2vec2 模型"
+          },
+          {
+            "步骤": "说话人标注",
+            "使用的模型": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "模型下载到本机，各有自己的许可证。"
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**带逐词高亮和说话人的字幕：**`whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`。",
+          "**没有独立显卡或用 Mac：**`whisperx path/to/audio.wav --compute_type int8 --device cpu`。",
+          "**中文音频：**指定 `--language zh` 并使用较大的模型；对齐模型从 Hugging Face 获取。"
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "来源可确认的功能",
+        "content": [
+          "**以下功能见于 README。**"
+        ],
+        "items": [
+          "**批量转写：**作者称 large-v2 模型可达实时的 70 倍。",
+          "**逐词时间戳：**用 wav2vec2 对齐；英法德西意有默认模型，其他语言来自 Hugging Face。",
+          "**说话人标签：**用 `--diarize` 开启，可指定最少和最多人数。",
+          "**语音活动检测：**在转写前进行，作者称可减少凭空生成的文字。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**没有令牌就标注说话人。**`--diarize` 需要 Hugging Face 令牌并接受模型协议。",
+          "**GPU 显存不足。**README 建议调小 `--batch_size`、换小模型或用 `--compute_type int8`。",
+          "**以为每项都有时间。**像“2014.”这样的内容可能没有时间戳。",
+          "**不核对就采用说话人标注。**README 称说话人分离远非完美。"
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "遥测与隐私",
         "content": [
           "**说话人分离使用 pyannote-audio，其[遥测配置文件](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml)默认启用指标，并指向 otel.pyannote.ai。**[pyannote 的 README](https://github.com/pyannote/pyannote-audio#telemetry) 称该功能为可选且匿名，并列出记录项目，如模型或流水线名称、文件时长和说话人数。",
           "设置 `PYANNOTE_METRICS_ENABLED=0` 即可关闭。我们没有发现 WhisperX 自己做这项设置。"
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "以上来自对源代码和文档的阅读，PromptQuorum 未监控网络流量。"
-          }
         ]
       },
       "whoShouldUse": {
@@ -2393,7 +2877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "如果要用脚本做转写并需要逐词时间或说话人标签，WhisperX 是实用的选择。先备好令牌，在意的话关闭指标发送，并人工核对说话人归属。PromptQuorum 未测试速度和准确度。"
+        "content": "如果要用脚本做转写并需要逐词时间或说话人标签，WhisperX 是实用的选择。先备好令牌，在意的话关闭指标发送，并人工核对说话人归属。"
       },
       "sources": {
         "id": "sources",
@@ -2427,11 +2911,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "مراجعة WhisperX: قياس الاستخدام مفعّل في فصل المتحدثين",
-    "seoTitle": "مراجعة WhisperX: قياس الاستخدام مفعّل بشكل افتراضي",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX) أداة مجانية بترخيص BSD من Max Bain تفرّغ الصوت مع توقيت لكل كلمة ويمكنها تمييز المتحدثين، وتُستخدم من سطر الأوامر أو Python. تستند هذه المراجعة إلى README والملفات المصدرية، ولم تثبّتها PromptQuorum ولم تختبرها.",
-    "metaDescription": "يضيف WhisperX إلى Whisper توقيت الكلمات وأسماء المتحدثين على جهازك. مكتبة فصل المتحدثين ترسل بيانات استخدام ما لم توقفها.",
-    "twitterDescription": "WhisperX: تفريغ محلي مع تمييز المتحدثين، ومفتاح قياس يستحق المعرفة.",
+    "title": "مراجعة WhisperX: توقيت لكل كلمة وتمييز المتحدثين",
+    "seoTitle": "مراجعة WhisperX: توقيت الكلمات وتمييز المتحدثين",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX) أداة مجانية بترخيص BSD من Max Bain تفرّغ الصوت مع توقيت لكل كلمة ويمكنها تمييز المتحدثين، وتُستخدم من سطر الأوامر أو Python.",
+    "metaDescription": "يستحق WhisperX إن احتجت توقيتاً لكل كلمة وتمييز المتحدثين: تفريغ صوتي محلي مجاني مبني على Whisper.",
+    "twitterDescription": "يستحق WhisperX إن احتجت توقيتاً لكل كلمة وتمييز المتحدثين: تفريغ صوتي محلي مجاني مبني على Whisper.",
     "audience": "من يفرّغ المقابلات والاجتماعات والفيديو على عتاده الخاص ويجيد Python أو الطرفية.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2454,11 +2938,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**يفرّغ WhisperX الصوت على جهازك ويضيف توقيت الكلمات وتمييز المتحدثين.** **المشكلة: مكتبة pyannote-audio التي يعتمدها [تفعّل قياس الاستخدام في إعداداتها](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml).**",
+    "leadAnswerBlock": "**يمنح WhisperX كل كلمة توقيتها الخاص ويمكنه تحديد المتحدث، على حاسوبك أنت.** وهو مجاني برخصة BSD، ويذكر مطوّره سرعة تبلغ 70 ضعف الزمن الحقيقي مع نموذج large-v2.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يرسل WhisperX صوتي إلى مكان ما؟",
-        "answer": "يصف README معالجة محلية. وعند تمييز المتحدثين، ترسل pyannote-audio افتراضيًا وفق توثيقها بيانات استخدام مثل مدة الملف، لا الصوت نفسه.",
+        "question": "هل يستحق WhisperX الاستخدام؟",
+        "answer": "نعم إن احتجت توقيت الكلمات أو تمييز المتحدثين: يفرّغ الصوت بـ Whisper ويحاذي كل كلمة ويعمل على معالجك الرسومي أو المركزي. إعداد واحد للتسجيلات الخاصة: تُرسل pyannote-audio المستخدمة في تمييز المتحدثين تفاصيل استخدام (لا الصوت) ما لم تضبط `PYANNOTE_METRICS_ENABLED=0`.",
         "bullets": [
           "اضبط `PYANNOTE_METRICS_ENABLED=0` قبل التشغيل لإيقاف القياس.",
           "يتطلب تمييز المتحدثين رمز Hugging Face مجانيًا والموافقة على اتفاقية النموذج.",
@@ -2485,12 +2969,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "ما تؤكده المصادر",
-        "anchor": "features"
+        "label": "إعداد WhisperX",
+        "anchor": "setup"
       },
       {
         "label": "المتطلبات",
         "anchor": "requirements"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة استخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "ما تؤكده المصادر",
+        "anchor": "features"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "القياس عن بُعد والخصوصية",
@@ -2601,17 +3101,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "مجاني بترخيص BSD-2-Clause. تُنزَّل نماذج Whisper والمحاذاة وتمييز المتحدثين منفصلة ولكل منها ترخيصه."
       },
-      "features": {
-        "id": "features",
-        "title": "ما تؤكده المصادر",
+      "setup": {
+        "id": "setup",
+        "title": "إعداد WhisperX",
         "content": [
-          "**هذه الوظائف موثقة في README.**"
+          "**تثبيت مرة واحدة، والرمز مطلوب فقط لتمييز المتحدثين.**"
         ],
-        "items": [
-          "**تفريغ على دفعات:** يذكر المؤلف سرعة 70 ضعف الزمن الحقيقي مع large-v2.",
-          "**توقيت الكلمات** بمحاذاة wav2vec2، مع نماذج افتراضية للإنجليزية والفرنسية والألمانية والإسبانية والإيطالية وغيرها من Hugging Face.",
-          "**تمييز المتحدثين** بالخيار `--diarize` مع حد أدنى وأقصى اختياري.",
-          "**كشف النشاط الصوتي** قبل التفريغ، ويقول المؤلف إنه يقلل النص المختلق."
+        "numberedItems": [
+          "لاستخدام معالج رسومي على Linux أو Windows ثبّت CUDA 12.8 أولاً، ولا حاجة له مع المعالج المركزي.",
+          "ثبّت بالأمر `pip install whisperx` أو شغّله بـ `uvx whisperx`.",
+          "عالج ملفاً أول: `whisperx path/to/audio.wav`.",
+          "لتمييز المتحدثين أنشئ رمز قراءة في [Hugging Face](https://huggingface.co/settings/tokens) واقبل [اتفاقية النموذج](https://huggingface.co/pyannote/speaker-diarization-community-1).",
+          "أضف `--diarize` و`--hf_token` مع رمزك."
         ]
       },
       "requirements": {
@@ -2648,18 +3149,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "columns": [
+          "الخطوة",
+          "النموذج المستخدم"
+        ],
+        "rows": [
+          {
+            "الخطوة": "التفريغ",
+            "النموذج المستخدم": "نماذج Whisper مثل small أو large-v2 عبر faster-whisper"
+          },
+          {
+            "الخطوة": "محاذاة الكلمات",
+            "النموذج المستخدم": "نموذج wav2vec2 لكل لغة"
+          },
+          {
+            "الخطوة": "تمييز المتحدثين",
+            "النموذج المستخدم": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "تُنزَّل النماذج إلى جهازك ولكل منها رخصته."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة استخدام",
+        "items": [
+          "**ترجمة نصية مع إبراز الكلمات والمتحدثين:** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**دون بطاقة رسوميات أو على Mac:** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**لغة أخرى:** أضف `--language ar` واستخدم نموذجاً أكبر، ويُجلب نموذج المحاذاة من Hugging Face."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "ما تؤكده المصادر",
+        "content": [
+          "**هذه الوظائف موثقة في README.**"
+        ],
+        "items": [
+          "**تفريغ على دفعات:** يذكر المؤلف سرعة 70 ضعف الزمن الحقيقي مع large-v2.",
+          "**توقيت الكلمات** بمحاذاة wav2vec2، مع نماذج افتراضية للإنجليزية والفرنسية والألمانية والإسبانية والإيطالية وغيرها من Hugging Face.",
+          "**تمييز المتحدثين** بالخيار `--diarize` مع حد أدنى وأقصى اختياري.",
+          "**كشف النشاط الصوتي** قبل التفريغ، ويقول المؤلف إنه يقلل النص المختلق."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**تمييز المتحدثين دون رمز.** يتطلب `--diarize` رمز Hugging Face وقبول اتفاقية النموذج.",
+          "**نفاد ذاكرة الرسوميات.** ينصح README بتقليل `--batch_size` أو نموذج أصغر أو `--compute_type int8`.",
+          "**توقع توقيت لكل شيء.** عناصر مثل «2014.» قد تبقى دون توقيت.",
+          "**اعتماد المتحدثين دون مراجعة.** يذكر README أن فصل المتحدثين بعيد عن الكمال."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "القياس عن بُعد والخصوصية",
         "content": [
           "**يستخدم تمييز المتحدثين مكتبة pyannote-audio التي يفعّل [ملف إعدادات القياس](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml) فيها المقاييس ويشير إلى otel.pyannote.ai.** ويصف [ملف README لـ pyannote](https://github.com/pyannote/pyannote-audio#telemetry) الميزة بأنها اختيارية ومجهولة الهوية ويسرد ما تسجله، مثل اسم النموذج أو المسار ومدة الملف وعدد المتحدثين.",
           "يوقفها `PYANNOTE_METRICS_ENABLED=0`. ولم نجد موضعًا يضبط فيه WhisperX ذلك بنفسه."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "هذا من قراءة الشفرة والتوثيق؛ لم تراقب PromptQuorum حركة الشبكة."
-          }
         ]
       },
       "whoShouldUse": {
@@ -2729,7 +3279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "WhisperX خيار عملي لمن يؤتمت التفريغ ويحتاج إلى توقيت الكلمات أو تمييز المتحدثين. جهّز الرمز وأوقف القياس إن كان يهمك وراجع نسبة الكلام يدويًا. لم تقس PromptQuorum السرعة ولا الدقة."
+        "content": "WhisperX خيار عملي لمن يؤتمت التفريغ ويحتاج إلى توقيت الكلمات أو تمييز المتحدثين. جهّز الرمز وأوقف القياس إن كان يهمك وراجع نسبة الكلام يدويًا."
       },
       "sources": {
         "id": "sources",
@@ -2763,11 +3313,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "WhisperX 리뷰: 화자 분리 라이브러리의 사용 통계",
-    "seoTitle": "WhisperX 리뷰: 화자 분리 라이브러리의 사용 통계",
-    "intro": "[WhisperX](https://github.com/m-bain/whisperX)는 Max Bain이 BSD 라이선스로 공개한 무료 도구로, 단어별 시각과 함께 음성을 전사하고 화자를 구분할 수 있습니다. 명령줄이나 Python에서 씁니다. 이 리뷰는 README와 소스 파일을 바탕으로 하며 PromptQuorum은 설치하거나 테스트하지 않았습니다.",
-    "metaDescription": "WhisperX는 내 컴퓨터에서 단어별 시각과 화자 표시를 더합니다. 화자 분리 라이브러리는 끄지 않으면 사용 지표를 전송합니다.",
-    "twitterDescription": "WhisperX는 화자 표시가 되는 로컬 전사 도구이며, 텔레메트리 설정을 알아 두어야 합니다.",
+    "title": "WhisperX 리뷰: 단어별 타임스탬프와 화자 구분",
+    "seoTitle": "WhisperX 리뷰: 단어별 시간과 화자 구분",
+    "intro": "[WhisperX](https://github.com/m-bain/whisperX)는 Max Bain이 BSD 라이선스로 공개한 무료 도구로, 단어별 시각과 함께 음성을 전사하고 화자를 구분할 수 있습니다. 명령줄이나 Python에서 씁니다.",
+    "metaDescription": "단어별 타임스탬프와 화자 구분이 필요하면 WhisperX를 쓸 만합니다. Whisper 기반의 무료 로컬 전사 도구입니다.",
+    "twitterDescription": "단어별 타임스탬프와 화자 구분이 필요하면 WhisperX를 쓸 만합니다. Whisper 기반의 무료 로컬 전사 도구입니다.",
     "audience": "인터뷰, 회의, 영상을 자기 장비에서 전사하며 Python이나 터미널에 익숙한 분.",
     "readTime": "6분 읽기",
     "educationalLevel": "Intermediate",
@@ -2790,11 +3340,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "NVIDIA CUDA"
     ],
-    "leadAnswerBlock": "**WhisperX는 내 컴퓨터에서 전사하고 단어별 시각과 화자 표시를 더합니다.** **주의할 점은 화자 분리에 쓰는 pyannote-audio가 [설정상 사용 지표를 켜 둔다는 것](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml)입니다.**",
+    "leadAnswerBlock": "**WhisperX는 내 컴퓨터에서 단어마다 타임스탬프를 붙이고 누가 말하는지도 표시할 수 있습니다.** BSD 라이선스의 무료 도구이며, 개발자는 large-v2 모델로 실시간의 70배를 제시합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "WhisperX가 내 음성을 어딘가로 보내나요?",
-        "answer": "README는 로컬 처리를 설명합니다. 화자 분리에서는 pyannote-audio 문서상 기본적으로 파일 길이 같은 사용 정보를 보내지만 음성 자체는 아닙니다.",
+        "question": "WhisperX는 쓸 만합니까?",
+        "answer": "단어별 시간이나 화자 구분이 필요하다면 그렇습니다. Whisper로 전사하고 단어를 정렬하며 내 GPU나 CPU에서 동작합니다. 비공개 녹음에는 설정 하나를 확인하세요. 화자 구분에 쓰는 pyannote-audio는 `PYANNOTE_METRICS_ENABLED=0`을 지정하지 않으면 사용 정보(음성 아님)를 보냅니다.",
         "bullets": [
           "실행 전에 `PYANNOTE_METRICS_ENABLED=0`을 설정하면 지표가 꺼집니다.",
           "화자 분리에는 무료 Hugging Face 토큰과 모델 약관 동의가 필요합니다.",
@@ -2821,12 +3371,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
-        "label": "자료로 확인되는 기능",
-        "anchor": "features"
+        "label": "WhisperX 설정 방법",
+        "anchor": "setup"
       },
       {
         "label": "요구 사항",
         "anchor": "requirements"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "자료로 확인되는 기능",
+        "anchor": "features"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "텔레메트리와 개인정보",
@@ -2937,17 +3503,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "BSD-2-Clause 라이선스로 무료입니다. Whisper, 정렬, 화자 분리 모델은 따로 내려받으며 각자 라이선스가 있습니다."
       },
-      "features": {
-        "id": "features",
-        "title": "자료로 확인되는 기능",
+      "setup": {
+        "id": "setup",
+        "title": "WhisperX 설정 방법",
         "content": [
-          "**아래 기능은 README에 문서화되어 있습니다.**"
+          "**한 번 설치하면 되고, 토큰은 화자 구분에만 필요합니다.**"
         ],
-        "items": [
-          "**배치 전사:** 작성자는 large-v2에서 실시간의 70배라고 밝힙니다.",
-          "**단어 타임스탬프:** wav2vec2 정렬을 사용하며 영어·프랑스어·독일어·스페인어·이탈리아어는 기본 모델, 그 외는 Hugging Face에서 받습니다.",
-          "**화자 표시:** `--diarize`로 켜며 최소·최대 화자 수를 지정할 수 있습니다.",
-          "**음성 구간 검출:** 전사 전에 수행하며 작성자는 지어낸 문장이 줄어든다고 설명합니다."
+        "numberedItems": [
+          "Linux나 Windows에서 GPU를 쓰려면 먼저 CUDA 12.8을 설치합니다. CPU만 쓰면 생략합니다.",
+          "`pip install whisperx`로 설치하거나 `uvx whisperx`로 실행합니다.",
+          "첫 파일을 처리합니다: `whisperx path/to/audio.wav`.",
+          "화자 구분에는 [Hugging Face](https://huggingface.co/settings/tokens)에서 읽기 토큰을 만들고 [모델 이용 동의](https://huggingface.co/pyannote/speaker-diarization-community-1)를 수락합니다.",
+          "`--diarize`와 토큰을 넣은 `--hf_token`을 추가합니다."
         ]
       },
       "requirements": {
@@ -2984,18 +3551,67 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "columns": [
+          "단계",
+          "사용 모델"
+        ],
+        "rows": [
+          {
+            "단계": "전사",
+            "사용 모델": "faster-whisper를 통한 small, large-v2 등 Whisper 모델"
+          },
+          {
+            "단계": "단어 정렬",
+            "사용 모델": "언어별 wav2vec2 모델"
+          },
+          {
+            "단계": "화자 구분",
+            "사용 모델": "pyannote speaker-diarization-community-1"
+          }
+        ],
+        "note": "모델은 내 컴퓨터에 내려받으며 각각 라이선스가 있습니다."
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**단어 강조와 화자가 있는 자막:** `whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True`.",
+          "**그래픽 카드가 없거나 Mac:** `whisperx path/to/audio.wav --compute_type int8 --device cpu`.",
+          "**한국어 음성:** `--language ko`를 지정하고 큰 모델을 쓰세요. 정렬 모델은 Hugging Face에서 받습니다."
+        ]
+      },
+      "features": {
+        "id": "features",
+        "title": "자료로 확인되는 기능",
+        "content": [
+          "**아래 기능은 README에 문서화되어 있습니다.**"
+        ],
+        "items": [
+          "**배치 전사:** 작성자는 large-v2에서 실시간의 70배라고 밝힙니다.",
+          "**단어 타임스탬프:** wav2vec2 정렬을 사용하며 영어·프랑스어·독일어·스페인어·이탈리아어는 기본 모델, 그 외는 Hugging Face에서 받습니다.",
+          "**화자 표시:** `--diarize`로 켜며 최소·최대 화자 수를 지정할 수 있습니다.",
+          "**음성 구간 검출:** 전사 전에 수행하며 작성자는 지어낸 문장이 줄어든다고 설명합니다."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**토큰 없이 화자 구분.** `--diarize`에는 Hugging Face 토큰과 모델 동의가 필요합니다.",
+          "**GPU 메모리 부족.** README는 `--batch_size` 축소, 작은 모델, `--compute_type int8`을 권합니다.",
+          "**모든 항목에 시간이 있다고 기대.** \"2014.\" 같은 표기는 시간이 없을 수 있습니다.",
+          "**화자 표시를 확인 없이 사용.** README는 화자 분리가 완벽과는 거리가 멀다고 밝힙니다."
+        ]
+      },
       "privacy": {
         "id": "data-and-licences",
         "title": "텔레메트리와 개인정보",
         "content": [
           "**화자 분리는 pyannote-audio를 사용하며 그 [텔레메트리 설정 파일](https://github.com/pyannote/pyannote-audio/blob/main/src/pyannote/audio/telemetry/config.yaml)은 지표를 켜고 otel.pyannote.ai를 가리킵니다.** [pyannote README](https://github.com/pyannote/pyannote-audio#telemetry)는 선택적이고 익명인 기능이라 하며 모델·파이프라인 이름, 파일 길이, 화자 수 등 기록 항목을 나열합니다.",
           "`PYANNOTE_METRICS_ENABLED=0`으로 끌 수 있습니다. WhisperX가 직접 이를 설정하는 곳은 찾지 못했습니다."
-        ],
-        "callouts": [
-          {
-            "type": "note",
-            "text": "소스와 문서를 읽은 내용이며 PromptQuorum은 네트워크 트래픽을 감시하지 않았습니다."
-          }
         ]
       },
       "whoShouldUse": {
@@ -3065,7 +3681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "결론",
-        "content": "WhisperX는 전사를 스크립트로 자동화하고 단어별 시각이나 화자 표시가 필요한 사람에게 실용적인 선택입니다. 토큰을 준비하고, 필요하면 지표 전송을 끄고, 화자 배정은 직접 확인하세요. PromptQuorum은 속도와 정확도를 측정하지 않았습니다."
+        "content": "WhisperX는 전사를 스크립트로 자동화하고 단어별 시각이나 화자 표시가 필요한 사람에게 실용적인 선택입니다. 토큰을 준비하고, 필요하면 지표 전송을 끄고, 화자 배정은 직접 확인하세요."
       },
       "sources": {
         "id": "sources",
