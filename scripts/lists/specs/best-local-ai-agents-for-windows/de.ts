@@ -110,7 +110,7 @@ export const copy: ListCopy = {
       role: 'Sprachagent mit Mac-App und unsignierter Windows-Beta',
       bestFor: 'Sprachsteuerung, eigenes Modell oder Schlüssel',
       why: '**Voik ist ein proprietärer Sprachagent für macOS 14 oder neuer auf Apple Silicon, der auf Zuruf Apps öffnet, klickt und tippt.** Laut [Website](https://voik.app/) nutzen Sie einen Voik-Tarif, einen eigenen Cloud-Schlüssel oder ein lokales Modell über Ollama oder ein kompatibles Programm, und er soll vor dem Senden, Löschen oder Veröffentlichen nachfragen.',
-      skip: 'Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten. Unter Windows ist es eine Beta: Laut Anbieter ist sie nicht signiert, und Mikrofon, echte KI-Dienste und normale PCs mit Windows 10 und 11 sind noch nicht getestet.',
+      skip: 'Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten. Unter Windows ist es eine Beta: Laut Anbieter ist sie nicht signiert, und Mikrofon, echte KI-Dienste und normale PCs mit Windows 10 und 11 sind noch nicht getestet. Der Gründer beschreibt Voik als Sprachagenten für den Mac.',
     },
   ],
   table: {

@@ -140,7 +140,6 @@
   ],
   "aider": [
     "aichat",
-    "atlarix",
     "blackbox-ai",
     "bodega-one-code",
     "claude-code-local",
@@ -775,7 +774,6 @@
   ],
   "cline": [
     "aider",
-    "atlarix",
     "bodega-one-code",
     "bolt-diy",
     "claude-code-local",
@@ -904,7 +902,6 @@
   ],
   "continue-dev": [
     "aider",
-    "atlarix",
     "bodega-one-code",
     "cline",
     "codegpt",
@@ -2074,7 +2071,6 @@
     "sdmetrics"
   ],
   "kilo-code": [
-    "atlarix",
     "devoxxgenie",
     "frontman",
     "inferpal",
