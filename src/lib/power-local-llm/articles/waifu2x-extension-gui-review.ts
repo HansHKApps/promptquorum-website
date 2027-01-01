@@ -7,13 +7,13 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "originalSource": "https://github.com/AaronFeng753/Waifu2x-Extension-GUI",
     "nugget": {
-      "angle": "free for personal use only",
-      "fact": "The licence file says the program is free for personal use only; commercial use needs the Premium version sold on Patreon.",
-      "sourceUrl": "https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE",
-      "readDate": "2026-12-25"
+      "angle": "upscales and interpolates on your own PC with built-in engines",
+      "fact": "Waifu2x-Extension-GUI bundles several upscaling and frame-interpolation engines in one Windows package, and its README says it uploads nothing.",
+      "sourceUrl": "https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme",
+      "readDate": "2027-01-01"
     },
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
@@ -21,11 +21,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Waifu2x-Extension-GUI Review: Free for Personal Use Only",
-    "seoTitle": "Waifu2x-Extension-GUI Review: Free for Personal Use Only",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) is a Windows program that enlarges images, GIFs and video and adds frames to video. The latest stable release we read is 3.144.01 of 2 December 2026; a beta, 3.144.16, followed on 13 December 2026. This review rests on the project’s GitHub page, release notes, change log, licence file and privacy statement, read on 25 December 2026. PromptQuorum has not installed or tested the software, and the project has no website of its own beyond GitHub.",
-    "metaDescription": "Waifu2x-Extension-GUI review: a Windows video and image upscaler with local engines, free only for personal use. Commercial use needs the Premium version.",
-    "twitterDescription": "Waifu2x-Extension-GUI review: licence limit, Windows-only build, beta releases and what the app sends.",
+    "title": "Waifu2x-Extension-GUI Review: Upscaling on Your Own PC",
+    "seoTitle": "Waifu2x-Extension-GUI Review: Upscaling on Your Own PC",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) is a Windows program that enlarges images, GIFs and video and adds frames to video. The latest stable release we read is 3.144.01 of 2 December 2026; a beta, 3.144.16, followed on 13 December 2026.",
+    "metaDescription": "Waifu2x-Extension-GUI enlarges images, GIFs and video on your own Windows PC with built-in engines. Free for personal use. Setup, GPUs and tips.",
+    "twitterDescription": "Waifu2x-Extension-GUI enlarges images, GIFs and video on your own Windows PC with built-in engines. Free for personal use. Setup, GPUs and tips.",
     "audience": "People with a Windows PC who want to upscale photos, anime or video on their own graphics card.",
     "readTime": "6 min read",
     "educationalLevel": "Intermediate",
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) enlarges images, GIFs and video and interpolates video frames on your own Windows PC.** **According to its licence file it is [free for personal use only](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); commercial use needs the Premium version.**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) enlarges images, GIFs and video and interpolates video frames on your own Windows PC, with several engines built in.** **It is [free for personal use](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); commercial work needs the Premium version.**",
     "quickAnswerTop": {
       "en": {
         "question": "Is Waifu2x-Extension-GUI free?",
@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Version 3.144.01 (stable), 2 December 2026.",
           "Windows x64 build only.",
           "Needs an Intel, AMD or Nvidia graphics card.",
-          "Newest release is a beta."
+          "Files are processed on your PC; the maker says nothing is uploaded."
         ],
         "updatedDate": "2026-12"
       }
@@ -84,8 +84,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Getting Started: Setup Steps",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardware Requirements",
+        "anchor": "hardware"
+      },
+      {
         "label": "Local AI and Features",
         "anchor": "key-features"
+      },
+      {
+        "label": "Local Model Support",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Data Flow and Security",
@@ -131,12 +151,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Latest stable release 3.144.01 on 2 December 2026; beta 3.144.16 on 13 December 2026.",
           "Engines include Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE and, new in 3.144.01, HAT.",
           "Free for personal use only; commercial use needs the Premium version.",
-          "Windows x64 package; we found no macOS or Linux build."
+          "Windows x64 package; needs an Intel, AMD or Nvidia graphics card."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Based on published material only. PromptQuorum has not run the program, so speed, quality and stability are not assessed."
+            "text": "Based on published material only. PromptQuorum has not run the program, so speed, quality and stability are not assessed. Last re-checked on 1 January 2027."
           }
         ]
       },
@@ -145,11 +165,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Before You Install Waifu2x-Extension-GUI",
         "content": "**Check the licence, the Windows-only package and the beta label before you download about 1.5 GB.**",
         "items": [
-          "**Licence:** the licence file says the program is free for personal use only and sends commercial users to the Premium version on Patreon. We did not read the Patreon page, so the Premium price and terms are not covered here. GitHub’s API lists no standard licence for the repository.",
-          "**Platform and size:** the README offers a portable package for Windows x64 PCs with Intel, AMD or Nvidia graphics; the release asset is a 7z archive of about 1.5 GB. We found no macOS or Linux build.",
+          "**Licence:** the licence file says the program is free for personal use only and sends commercial users to the Premium version on Patreon. GitHub’s API lists no standard licence for the repository.",
+          "**Platform and size:** the README offers a portable package for Windows x64 PCs with Intel, AMD or Nvidia graphics; the release asset is a 7z archive of about 1.5 GB. The project’s older Chinese FAQ says no Linux or macOS version is planned.",
           "**Beta first:** the newest release, 3.144.16, is marked beta; the stable release is 3.144.01.",
-          "**Antivirus warnings:** the maker’s release notes (in Chinese) say that as an independent project it may be flagged falsely by some antivirus programs. Download only from the project’s release page.",
-          "**Maintenance:** GitHub lists 94 open issues; the six newest we read were feature suggestions."
+          "**Antivirus warnings:** the maker’s release notes (in Chinese) say that as an independent project it may be flagged falsely by some antivirus programs. Download only from the project’s release page."
         ]
       },
       "overview": {
@@ -185,27 +204,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Premium version (commercial use)",
-            "How to get it": "[Patreon](https://patreon.com/aaronfeng), linked from the README; not read for this review"
+            "How to get it": "[Patreon](https://patreon.com/aaronfeng), linked from the README"
           },
           {
             "Option": "Change log",
             "How to get it": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "No installer step is described: the README says to unzip and start. We did not run it, so we cannot say how long first setup takes."
+        "note": "No installer step is described: the README says to unzip and start. The release notes publish SHA256 values for the download."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Getting Started: Setup Steps",
+        "content": [
+          "**The steps follow the [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) and [release notes](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01).**"
+        ],
+        "numberedItems": [
+          "Download the Win64 7z file from the latest release, about 1.5 GB.",
+          "Compare its SHA256 value with the one in the release notes.",
+          "Unzip it and start the program; no setup wizard is described.",
+          "Press the ? button on the Home tab to open the user guide.",
+          "Add your files, choose a preset or engine and scale, and start."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardware Requirements",
+        "content": [
+          "**You need a Windows x64 PC with an Intel, AMD or Nvidia graphics card.**"
+        ],
+        "items": [
+          "The maker reports testing on an AMD Radeon RX 550, GeForce RTX 3060 and 4060 and Intel UHD 620.",
+          "The README states multi-GPU support for all built-in engines."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Local AI and Features",
         "content": [
-          "**These are the project’s own descriptions and were not tested.**"
+          "**These are the project’s own descriptions.**"
         ],
         "items": [
           "**Engines.** The README lists Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K, ACNet, RTX Video Super Resolution and, since 2 December 2026, HAT, which works with pictures only.",
           "**Frame interpolation.** RIFE, CAIN, DAIN and IFRNet are listed for adding frames to video.",
-          "**Speed.** The change log says Turbo Video streams frames through the pipeline and is 2.2 times faster for Real-ESRGAN video upscaling, a maker claim we did not check.",
+          "**Speed.** The maker says Turbo Video streams frames through the pipeline and is 2.2 times faster for Real-ESRGAN video upscaling.",
           "**Hardware.** The README says it supports AMD, Nvidia and Intel GPUs and was tested on an AMD RX 550, GeForce RTX 3060 and 4060 and an Intel UHD 620.",
           "**Content types.** The README calls out 2D anime and everyday photos and video as supported."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Local Model Support",
+        "content": [
+          "**The upscaling and interpolation engines ship inside the program, so no separate model server such as Ollama is involved.**",
+          "The [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) lists Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN and Anime4K engines among others, and RIFE, CAIN, DAIN and IFRNet for frame interpolation. It says the program uploads nothing."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "content": [
+          "**Typical jobs the project documents:**"
+        ],
+        "items": [
+          "Enlarge an anime picture or a photo, with a ready-made preset.",
+          "Upscale animated GIF, APNG or WebP files.",
+          "Upscale a video and then interpolate frames.",
+          "Try HAT for pictures in the Lab tab (pictures only for now).",
+          "Keep a batch of images and videos in one file list."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "content": [
+          "**From the project’s [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) (in Chinese, marked as not updated for a long time):**"
+        ],
+        "items": [
+          "Running the program as administrator: drag and drop then stops working.",
+          "File names or folders with special characters: English names are the most compatible.",
+          "Transparent PNGs losing transparency: turn on alpha channel detection in the additional settings.",
+          "Adding an integrated graphics chip to multi-GPU processing: it can slow video jobs.",
+          "Looking for output elsewhere: by default it is saved next to the source file."
         ]
       },
       "privacy": {
@@ -217,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum has not inspected network traffic or the downloaded files. Check that you have the right to process any footage you upscale. This is not legal advice."
+            "text": "Check that you have the right to process any footage you upscale. This is not legal advice."
           }
         ]
       },
@@ -251,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Key difference": "Commercial video upscaler"
           }
         ],
-        "note": "Short descriptions from our own reviews; none of these was tested side by side."
+        "note": "Check each project’s current terms."
       },
       "faq": {
         "id": "faq",
@@ -267,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is there a Mac or Linux version?",
-            "a": "The README offers a Windows x64 package; we found no macOS or Linux build."
+            "a": "The README offers a Windows x64 package. The project’s older Chinese FAQ says no Linux or macOS version is planned."
           },
           {
             "q": "Does it work with anime?",
@@ -288,7 +368,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Licence file](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — personal use only, read 25 December 2026",
           "[Change log](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — 3.144.01 and 3.143.01 notes",
           "[Release 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — stable release, assets",
-          "[Release 3.144.16 beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — newest release"
+          "[Release 3.144.16 beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — newest release",
+          "[Project FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — common problems, in Chinese, read 1 January 2027"
         ]
       },
       "relatedReading": {
@@ -305,8 +386,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "schema": {
       "@context": "https://schema.org",
       "@type": "TechArticle",
-      "headline": "Waifu2x-Extension-GUI Review: Free for Personal Use Only",
-      "description": "Waifu2x-Extension-GUI review: a Windows video and image upscaler with local engines, free only for personal use. Commercial use needs the Premium version.",
+      "headline": "Waifu2x-Extension-GUI Review: Upscaling on Your Own PC",
+      "description": "Waifu2x-Extension-GUI enlarges images, GIFs and video on your own Windows PC with built-in engines. Free for personal use. Setup, GPUs and tips.",
       "url": "https://www.promptquorum.com/power-local-llm/waifu2x-extension-gui-review",
       "inLanguage": "en",
       "datePublished": "2026-12-25",
@@ -374,19 +455,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ]
     }
   },
-
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Waifu2x-Extension-GUI Review: Nur privat kostenlos",
-    "seoTitle": "Waifu2x-Extension-GUI Review: Nur privat kostenlos",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) ist ein Windows-Programm, das Bilder, GIFs und Videos vergrößert und Videobilder hinzurechnet. Die neueste gelesene stabile Version ist 3.144.01 vom 2. Dezember 2026; am 13. Dezember 2026 folgte die Beta 3.144.16. Grundlage sind GitHub-Seite, Release-Notizen, Änderungsprotokoll, Lizenzdatei und Datenschutzerklärung des Projekts, gelesen am 25. Dezember 2026. PromptQuorum hat die Software nicht installiert oder getestet; eine eigene Website außer GitHub gibt es nicht.",
-    "metaDescription": "Waifu2x-Extension-GUI: Windows-Upscaler für Bild und Video mit lokalen Engines, nur privat kostenlos. Kommerziell nur mit der Premium-Version.",
-    "twitterDescription": "Waifu2x-Extension-GUI: Lizenzgrenze, nur Windows, Beta-Versionen und was das Programm sendet.",
+    "title": "Waifu2x-Extension-GUI Review: Lokal hochskalieren",
+    "seoTitle": "Waifu2x-Extension-GUI Review: Lokal hochskalieren",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) ist ein Windows-Programm, das Bilder, GIFs und Videos vergrößert und Videobilder hinzurechnet. Die neueste gelesene stabile Version ist 3.144.01 vom 2. Dezember 2026; am 13. Dezember 2026 folgte die Beta 3.144.16.",
+    "metaDescription": "Waifu2x-Extension-GUI vergrößert Bilder, GIFs und Videos auf dem eigenen Windows-PC mit eingebauten Engines. Privat kostenlos. Einrichtung und Tipps.",
+    "twitterDescription": "Waifu2x-Extension-GUI vergrößert Bilder, GIFs und Videos auf dem eigenen Windows-PC mit eingebauten Engines. Privat kostenlos. Einrichtung und Tipps.",
     "audience": "Alle mit Windows-PC, die Fotos, Anime oder Videos auf der eigenen Grafikkarte hochskalieren wollen.",
     "readTime": "6 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -413,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) vergrößert Bilder, GIFs und Videos und berechnet Zwischenbilder auf Ihrem eigenen Windows-PC.** **Laut Lizenzdatei ist es [nur für den privaten Gebrauch kostenlos](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); kommerzielle Nutzung erfordert die Premium-Version.**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) vergrößert Bilder, GIFs und Videos und berechnet Zwischenbilder auf Ihrem eigenen Windows-PC, mit mehreren eingebauten Engines.** **Es ist [für den privaten Gebrauch kostenlos](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); kommerzielle Arbeit erfordert die Premium-Version.**",
     "quickAnswerTop": {
       "de": {
         "question": "Ist Waifu2x-Extension-GUI kostenlos?",
@@ -422,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Version 3.144.01 (stabil), 2. Dezember 2026.",
           "Nur Windows-x64-Paket.",
           "Braucht eine Intel-, AMD- oder Nvidia-Grafikkarte.",
-          "Die neueste Version ist eine Beta."
+          "Die Dateien werden auf Ihrem PC verarbeitet; laut Entwickler wird nichts hochgeladen."
         ],
         "updatedDate": "2026-12"
       }
@@ -445,8 +525,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Erste Schritte: Einrichtung",
+        "anchor": "setup"
+      },
+      {
+        "label": "Hardwareanforderungen",
+        "anchor": "hardware"
+      },
+      {
         "label": "Lokale KI und Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Unterstützung lokaler Modelle",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Datenfluss und Sicherheit",
@@ -492,12 +592,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Neueste stabile Version 3.144.01 vom 2. Dezember 2026; Beta 3.144.16 vom 13. Dezember 2026.",
           "Engines u. a. Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE und neu in 3.144.01 HAT.",
           "Nur privat kostenlos; kommerziell braucht es die Premium-Version.",
-          "Windows-x64-Paket; ein macOS- oder Linux-Build wurde nicht gefunden."
+          "Windows-x64-Paket; braucht eine Intel-, AMD- oder Nvidia-Grafikkarte."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Beruht nur auf veröffentlichten Unterlagen. PromptQuorum hat das Programm nicht betrieben; Tempo, Qualität und Stabilität sind nicht bewertet."
+            "text": "Beruht nur auf veröffentlichten Unterlagen. PromptQuorum hat das Programm nicht betrieben; Tempo, Qualität und Stabilität sind nicht bewertet. Zuletzt am 1. Januar 2027 erneut geprüft."
           }
         ]
       },
@@ -506,11 +606,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vor der Installation von Waifu2x-Extension-GUI",
         "content": "**Prüfen Sie Lizenz, Windows-Beschränkung und Beta-Hinweis, bevor Sie rund 1,5 GB laden.**",
         "items": [
-          "**Lizenz:** Laut Lizenzdatei ist das Programm nur für den privaten Gebrauch kostenlos; gewerbliche Nutzer werden auf die Premium-Version bei Patreon verwiesen. Die Patreon-Seite haben wir nicht gelesen, Preis und Bedingungen der Premium-Version fehlen daher. GitHubs API nennt für das Repository keine Standardlizenz.",
-          "**Plattform und Größe:** Die README bietet ein portables Paket für Windows-x64-PCs mit Intel-, AMD- oder Nvidia-Grafik; das Release-Archiv ist ein 7z von etwa 1,5 GB. Einen macOS- oder Linux-Build fanden wir nicht.",
+          "**Lizenz:** Laut Lizenzdatei ist das Programm nur für den privaten Gebrauch kostenlos; gewerbliche Nutzer werden auf die Premium-Version bei Patreon verwiesen. GitHubs API nennt für das Repository keine Standardlizenz.",
+          "**Plattform und Größe:** Die README bietet ein portables Paket für Windows-x64-PCs mit Intel-, AMD- oder Nvidia-Grafik; das Release-Archiv ist ein 7z von etwa 1,5 GB. Laut der älteren chinesischen FAQ des Projekts ist keine Linux- oder macOS-Version geplant.",
           "**Beta zuerst:** Die neueste Version 3.144.16 ist als Beta markiert; stabil ist 3.144.01.",
-          "**Virenwarnungen:** In den Release-Notizen (auf Chinesisch) schreibt der Entwickler, ein unabhängiges Projekt werde von manchen Virenscannern fälschlich gemeldet. Laden Sie nur von der Release-Seite des Projekts.",
-          "**Pflege:** GitHub zeigt 94 offene Issues; die sechs neuesten, die wir lasen, waren Funktionswünsche."
+          "**Virenwarnungen:** In den Release-Notizen (auf Chinesisch) schreibt der Entwickler, ein unabhängiges Projekt werde von manchen Virenscannern fälschlich gemeldet. Laden Sie nur von der Release-Seite des Projekts."
         ]
       },
       "overview": {
@@ -546,27 +645,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Premium-Version (kommerzielle Nutzung)",
-            "Bezugsweg": "[Patreon](https://patreon.com/aaronfeng), in der README verlinkt; für dieses Review nicht gelesen"
+            "Bezugsweg": "[Patreon](https://patreon.com/aaronfeng), in der README verlinkt"
           },
           {
             "Option": "Änderungsprotokoll",
             "Bezugsweg": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "Ein Installationsschritt wird nicht beschrieben: Laut README entpacken und starten. Wir haben es nicht ausgeführt und können nicht sagen, wie lange die erste Einrichtung dauert."
+        "note": "Ein Installationsschritt wird nicht beschrieben: Laut README entpacken und starten. Die Release-Notizen nennen SHA256-Werte für den Download."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Erste Schritte: Einrichtung",
+        "content": [
+          "**Die Schritte folgen der [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) und den [Release-Notizen](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01).**"
+        ],
+        "numberedItems": [
+          "Laden Sie die Win64-7z-Datei aus dem neuesten Release, etwa 1,5 GB.",
+          "Vergleichen Sie den SHA256-Wert mit dem in den Release-Notizen.",
+          "Entpacken und starten; ein Installationsassistent wird nicht beschrieben.",
+          "Öffnen Sie die Anleitung mit der ?-Taste im Home-Tab.",
+          "Dateien hinzufügen, Preset oder Engine und Skalierung wählen und starten."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Hardwareanforderungen",
+        "content": [
+          "**Sie brauchen einen Windows-x64-PC mit Intel-, AMD- oder Nvidia-Grafikkarte.**"
+        ],
+        "items": [
+          "Der Entwickler nennt Tests mit AMD Radeon RX 550, GeForce RTX 3060 und 4060 sowie Intel UHD 620.",
+          "Laut README unterstützen alle eingebauten Engines mehrere Grafikkarten."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "Lokale KI und Funktionen",
         "content": [
-          "**Dies sind Angaben des Projekts, nicht getestet.**"
+          "**Dies sind Angaben des Projekts.**"
         ],
         "items": [
           "**Engines.** Die README nennt Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K, ACNet, RTX Video Super Resolution und seit dem 2. Dezember 2026 HAT, das nur mit Bildern arbeitet.",
           "**Zwischenbilder.** RIFE, CAIN, DAIN und IFRNet sind zum Hinzufügen von Videobildern aufgeführt.",
-          "**Tempo.** Laut Änderungsprotokoll leitet Turbo Video die Bilder durch die Pipeline und ist beim Real-ESRGAN-Videoupscaling 2,2-mal schneller; das ist eine Herstellerangabe, die wir nicht geprüft haben.",
+          "**Tempo.** Laut Entwickler leitet Turbo Video die Bilder direkt durch die Pipeline und ist beim Real-ESRGAN-Videoupscaling 2,2-mal schneller.",
           "**Hardware.** Laut README werden AMD-, Nvidia- und Intel-GPUs unterstützt; getestet wurde auf AMD RX 550, GeForce RTX 3060 und 4060 sowie Intel UHD 620.",
           "**Inhalte.** Die README nennt 2D-Anime sowie normale Fotos und Videos als unterstützt."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Unterstützung lokaler Modelle",
+        "content": [
+          "**Die Engines zum Hochskalieren und Interpolieren liegen im Programm, ein eigener Modellserver wie Ollama ist nicht beteiligt.**",
+          "Die [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) nennt unter anderem Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN und Anime4K sowie RIFE, CAIN, DAIN und IFRNet für die Zwischenbildberechnung. Laut README wird nichts hochgeladen."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "content": [
+          "**Typische Aufgaben laut Projekt:**"
+        ],
+        "items": [
+          "Ein Anime-Bild oder Foto mit einem fertigen Preset vergrößern.",
+          "Animierte GIF-, APNG- oder WebP-Dateien hochskalieren.",
+          "Ein Video hochskalieren und danach Zwischenbilder berechnen.",
+          "HAT für Bilder im Lab-Tab ausprobieren (vorerst nur Bilder).",
+          "Bilder und Videos gemeinsam in einer Dateiliste abarbeiten."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "content": [
+          "**Aus der [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) des Projekts (auf Chinesisch, als lange nicht aktualisiert gekennzeichnet):**"
+        ],
+        "items": [
+          "Das Programm als Administrator starten: Drag-and-drop funktioniert dann nicht.",
+          "Dateinamen oder Ordner mit Sonderzeichen: Englische Namen sind am verträglichsten.",
+          "Transparente PNGs verlieren die Transparenz: in den Zusatzeinstellungen die Alphakanal-Erkennung einschalten.",
+          "Einen integrierten Grafikchip in die Mehr-GPU-Verarbeitung einbeziehen: Videos können langsamer werden.",
+          "Ausgaben woanders suchen: Standardmäßig liegen sie neben der Quelldatei."
         ]
       },
       "privacy": {
@@ -578,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum hat weder Netzwerkverkehr noch die geladenen Dateien untersucht. Prüfen Sie, ob Sie das hochskalierte Material verarbeiten dürfen. Keine Rechtsberatung."
+            "text": "Prüfen Sie, ob Sie das hochskalierte Material verarbeiten dürfen. Keine Rechtsberatung."
           }
         ]
       },
@@ -612,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Wichtigster Unterschied": "Kommerzieller Video-Upscaler"
           }
         ],
-        "note": "Kurzbeschreibungen aus unseren Reviews; keine davon wurde nebeneinander getestet."
+        "note": "Prüfen Sie die aktuellen Bedingungen jedes Projekts."
       },
       "faq": {
         "id": "faq",
@@ -628,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Gibt es eine Mac- oder Linux-Version?",
-            "a": "Die README bietet ein Windows-x64-Paket; einen macOS- oder Linux-Build fanden wir nicht."
+            "a": "Die README bietet ein Windows-x64-Paket. Laut der älteren chinesischen FAQ des Projekts ist keine Linux- oder macOS-Version geplant."
           },
           {
             "q": "Funktioniert es mit Anime?",
@@ -649,7 +809,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lizenzdatei](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — nur privat, gelesen am 25. Dezember 2026",
           "[Änderungsprotokoll](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — Notizen zu 3.144.01 und 3.143.01",
           "[Release 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — stabile Version, Dateien",
-          "[Release 3.144.16 (Beta)](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — neueste Version"
+          "[Release 3.144.16 (Beta)](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — neueste Version",
+          "[Projekt-FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — häufige Probleme, auf Chinesisch, gelesen am 1. Januar 2027"
         ]
       },
       "relatedReading": {
@@ -664,19 +825,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Avis Waifu2x-Extension-GUI : gratuit en usage personnel",
-    "seoTitle": "Avis Waifu2x-Extension-GUI : gratuit en usage personnel",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) est un programme Windows qui agrandit des images, des GIF et des vidéos et ajoute des images intermédiaires aux vidéos. La dernière version stable lue est la 3.144.01 du 2 décembre 2026 ; une bêta, la 3.144.16, a suivi le 13 décembre 2026. Cet avis s’appuie sur la page GitHub du projet, les notes de version, le journal des modifications, le fichier de licence et la déclaration de confidentialité, lus le 25 décembre 2026. PromptQuorum n’a ni installé ni testé le logiciel, et le projet n’a pas de site propre en dehors de GitHub.",
-    "metaDescription": "Waifu2x-Extension-GUI : upscaler image et vidéo pour Windows, moteurs locaux, gratuit en usage personnel. L’usage commercial exige la version Premium.",
-    "twitterDescription": "Waifu2x-Extension-GUI : limite de licence, Windows seulement, versions bêta et données envoyées.",
+    "title": "Avis Waifu2x-Extension-GUI : agrandir sur votre PC",
+    "seoTitle": "Avis Waifu2x-Extension-GUI : agrandir sur votre PC",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) est un programme Windows qui agrandit des images, des GIF et des vidéos et ajoute des images intermédiaires aux vidéos. La dernière version stable lue est la 3.144.01 du 2 décembre 2026 ; une bêta, la 3.144.16, a suivi le 13 décembre 2026.",
+    "metaDescription": "Waifu2x-Extension-GUI agrandit images, GIF et vidéos sur votre PC Windows avec des moteurs intégrés. Gratuit en usage personnel. Installation et conseils.",
+    "twitterDescription": "Waifu2x-Extension-GUI agrandit images, GIF et vidéos sur votre PC Windows avec des moteurs intégrés. Gratuit en usage personnel. Installation et conseils.",
     "audience": "Les personnes sous Windows qui veulent agrandir photos, animés ou vidéos avec leur propre carte graphique.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Intermediate",
@@ -703,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) agrandit des images, des GIF et des vidéos et interpole des images vidéo sur votre propre PC Windows.** **Selon son fichier de licence, il est [gratuit pour un usage personnel seulement](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) ; l’usage commercial exige la version Premium.**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) agrandit des images, des GIF et des vidéos et interpole des images vidéo sur votre propre PC Windows, avec plusieurs moteurs intégrés.** **Il est [gratuit pour un usage personnel](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) ; un travail commercial exige la version Premium.**",
     "quickAnswerTop": {
       "fr": {
         "question": "Waifu2x-Extension-GUI est-il gratuit ?",
@@ -712,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Version 3.144.01 (stable), 2 décembre 2026.",
           "Paquet Windows x64 uniquement.",
           "Il faut une carte graphique Intel, AMD ou Nvidia.",
-          "La version la plus récente est une bêta."
+          "Les fichiers sont traités sur votre PC ; selon le développeur, rien n’est envoyé."
         ],
         "updatedDate": "2026-12"
       }
@@ -735,8 +895,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Premiers pas : installation",
+        "anchor": "setup"
+      },
+      {
+        "label": "Configuration matérielle",
+        "anchor": "hardware"
+      },
+      {
         "label": "IA locale et fonctions",
         "anchor": "key-features"
+      },
+      {
+        "label": "Prise en charge des modèles locaux",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erreurs courantes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flux de données et sécurité",
@@ -782,12 +962,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Dernière version stable 3.144.01 du 2 décembre 2026 ; bêta 3.144.16 du 13 décembre 2026.",
           "Moteurs : Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE et, nouveau en 3.144.01, HAT.",
           "Gratuit en usage personnel seulement ; l’usage commercial exige la version Premium.",
-          "Paquet Windows x64 ; aucune version macOS ou Linux trouvée."
+          "Paquet Windows x64 ; il faut une carte graphique Intel, AMD ou Nvidia."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Fondé uniquement sur des documents publiés. PromptQuorum n’a pas exécuté le programme : vitesse, qualité et stabilité ne sont pas évaluées."
+            "text": "Fondé uniquement sur des documents publiés. PromptQuorum n’a pas exécuté le programme : vitesse, qualité et stabilité ne sont pas évaluées. Dernière vérification le 1er janvier 2027."
           }
         ]
       },
@@ -796,11 +976,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Avant d’installer Waifu2x-Extension-GUI",
         "content": "**Vérifiez la licence, le paquet réservé à Windows et l’étiquette bêta avant de télécharger environ 1,5 Go.**",
         "items": [
-          "**Licence :** selon le fichier de licence, le programme est gratuit pour un usage personnel seulement et renvoie les utilisateurs commerciaux vers la version Premium sur Patreon. Nous n’avons pas lu la page Patreon : le prix et les conditions Premium ne sont donc pas couverts. L’API de GitHub n’indique aucune licence standard pour le dépôt.",
-          "**Plateforme et taille :** le README propose un paquet portable pour PC Windows x64 avec carte Intel, AMD ou Nvidia ; l’archive de la version est un 7z d’environ 1,5 Go. Nous n’avons trouvé aucune version macOS ou Linux.",
+          "**Licence :** selon le fichier de licence, le programme est gratuit pour un usage personnel seulement et renvoie les utilisateurs commerciaux vers la version Premium sur Patreon. L’API de GitHub n’indique aucune licence standard pour le dépôt.",
+          "**Plateforme et taille :** le README propose un paquet portable pour PC Windows x64 avec carte Intel, AMD ou Nvidia ; l’archive de la version est un 7z d’environ 1,5 Go. Selon l’ancienne FAQ chinoise du projet, aucune version Linux ou macOS n’est prévue.",
           "**Bêta d’abord :** la version la plus récente, 3.144.16, est marquée bêta ; la version stable est la 3.144.01.",
-          "**Alertes antivirus :** les notes de version du développeur (en chinois) disent qu’un projet indépendant peut être signalé à tort par certains antivirus. Téléchargez uniquement depuis la page des versions du projet.",
-          "**Maintenance :** GitHub compte 94 tickets ouverts ; les six plus récents que nous avons lus étaient des suggestions de fonctions."
+          "**Alertes antivirus :** les notes de version du développeur (en chinois) disent qu’un projet indépendant peut être signalé à tort par certains antivirus. Téléchargez uniquement depuis la page des versions du projet."
         ]
       },
       "overview": {
@@ -836,27 +1015,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Version Premium (usage commercial)",
-            "Comment l’obtenir": "[Patreon](https://patreon.com/aaronfeng), lié depuis le README ; non lu pour cet avis"
+            "Comment l’obtenir": "[Patreon](https://patreon.com/aaronfeng), lié depuis le README"
           },
           {
             "Option": "Journal des modifications",
             "Comment l’obtenir": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "Aucune étape d’installation n’est décrite : le README dit de décompresser et de lancer. Nous ne l’avons pas exécuté et ne pouvons pas dire combien de temps prend la première configuration."
+        "note": "Aucune étape d’installation n’est décrite : le README dit de décompresser et de lancer. Les notes de version publient les valeurs SHA256 du téléchargement."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Premiers pas : installation",
+        "content": [
+          "**Les étapes suivent le [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) et les [notes de version](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01).**"
+        ],
+        "numberedItems": [
+          "Téléchargez le fichier 7z Win64 de la dernière version, environ 1,5 Go.",
+          "Comparez sa valeur SHA256 à celle des notes de version.",
+          "Décompressez et lancez ; aucun assistant d’installation n’est décrit.",
+          "Ouvrez le guide avec le bouton ? de l’onglet Accueil.",
+          "Ajoutez vos fichiers, choisissez un préréglage ou un moteur et l’échelle, puis lancez."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Configuration matérielle",
+        "content": [
+          "**Il faut un PC Windows x64 avec une carte graphique Intel, AMD ou Nvidia.**"
+        ],
+        "items": [
+          "Le développeur indique des essais sur AMD Radeon RX 550, GeForce RTX 3060 et 4060 et Intel UHD 620.",
+          "Selon le README, tous les moteurs intégrés gèrent plusieurs cartes graphiques."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "IA locale et fonctions",
         "content": [
-          "**Ce sont les descriptions du projet lui-même, non testées.**"
+          "**Ce sont les descriptions du projet lui-même.**"
         ],
         "items": [
           "**Moteurs.** Le README cite Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K, ACNet, RTX Video Super Resolution et, depuis le 2 décembre 2026, HAT, qui ne traite que les images.",
           "**Interpolation.** RIFE, CAIN, DAIN et IFRNet sont listés pour ajouter des images aux vidéos.",
-          "**Vitesse.** Selon le journal des modifications, Turbo Video fait circuler les images dans le pipeline et accélère de 2,2 fois l’agrandissement vidéo avec Real-ESRGAN ; c’est une affirmation de l’éditeur que nous n’avons pas vérifiée.",
+          "**Vitesse.** Selon le développeur, Turbo Video fait circuler les images dans le pipeline et accélère de 2,2 fois l’agrandissement vidéo avec Real-ESRGAN.",
           "**Matériel.** Le README indique la prise en charge des GPU AMD, Nvidia et Intel ; les tests citent une AMD RX 550, des GeForce RTX 3060 et 4060 et une Intel UHD 620.",
           "**Contenus.** Le README cite l’animation 2D ainsi que les photos et vidéos courantes comme prises en charge."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Prise en charge des modèles locaux",
+        "content": [
+          "**Les moteurs d’agrandissement et d’interpolation sont inclus dans le programme, sans serveur de modèles séparé comme Ollama.**",
+          "Le [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) cite notamment Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN et Anime4K, ainsi que RIFE, CAIN, DAIN et IFRNet pour l’interpolation. Selon lui, rien n’est envoyé."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "content": [
+          "**Tâches courantes documentées par le projet :**"
+        ],
+        "items": [
+          "Agrandir une image d’anime ou une photo avec un préréglage.",
+          "Agrandir des fichiers GIF, APNG ou WebP animés.",
+          "Agrandir une vidéo puis interpoler des images.",
+          "Essayer HAT sur des images dans l’onglet Lab (images seulement pour l’instant).",
+          "Traiter images et vidéos dans une même liste de fichiers."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs courantes",
+        "content": [
+          "**D’après la [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) du projet (en chinois, signalée comme non mise à jour depuis longtemps) :**"
+        ],
+        "items": [
+          "Lancer le programme en administrateur : le glisser-déposer ne fonctionne plus.",
+          "Noms de fichiers ou de dossiers avec des caractères spéciaux : les noms en anglais posent le moins de problèmes.",
+          "PNG transparents qui perdent la transparence : activez la détection du canal alpha dans les réglages supplémentaires.",
+          "Ajouter une puce graphique intégrée au traitement multi-GPU : les vidéos peuvent être plus lentes.",
+          "Chercher les résultats ailleurs : par défaut ils sont enregistrés à côté du fichier source."
         ]
       },
       "privacy": {
@@ -868,7 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum n’a inspecté ni le trafic réseau ni les fichiers téléchargés. Vérifiez que vous avez le droit de traiter les contenus que vous agrandissez. Ceci n’est pas un avis juridique."
+            "text": "Vérifiez que vous avez le droit de traiter les contenus que vous agrandissez. Ceci n’est pas un avis juridique."
           }
         ]
       },
@@ -902,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Différence principale": "Upscaler vidéo commercial"
           }
         ],
-        "note": "Courtes descriptions tirées de nos propres avis ; aucun n’a été testé côte à côte."
+        "note": "Vérifiez les conditions actuelles de chaque projet."
       },
       "faq": {
         "id": "faq",
@@ -918,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Existe-t-il une version Mac ou Linux ?",
-            "a": "Le README propose un paquet Windows x64 ; nous n’avons trouvé aucune version macOS ou Linux."
+            "a": "Le README propose un paquet Windows x64. Selon l’ancienne FAQ chinoise du projet, aucune version Linux ou macOS n’est prévue."
           },
           {
             "q": "Fonctionne-t-il avec les animés ?",
@@ -939,7 +1179,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Fichier de licence](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — usage personnel seulement, lu le 25 décembre 2026",
           "[Journal des modifications](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — notes de 3.144.01 et 3.143.01",
           "[Version 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — version stable, fichiers",
-          "[Version 3.144.16 bêta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — version la plus récente"
+          "[Version 3.144.16 bêta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — version la plus récente",
+          "[FAQ du projet](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — problèmes courants, en chinois, lue le 1er janvier 2027"
         ]
       },
       "relatedReading": {
@@ -954,19 +1195,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Reseña de Waifu2x-Extension-GUI: gratis solo uso personal",
-    "seoTitle": "Reseña de Waifu2x-Extension-GUI: gratis solo uso personal",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) es un programa de Windows que amplía imágenes, GIF y vídeo y añade fotogramas intermedios al vídeo. La última versión estable que leímos es la 3.144.01 del 2 de diciembre de 2026; una beta, la 3.144.16, siguió el 13 de diciembre de 2026. Esta reseña se basa en la página de GitHub del proyecto, las notas de versión, el registro de cambios, el archivo de licencia y la declaración de privacidad, leídos el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado el software, y el proyecto no tiene sitio propio aparte de GitHub.",
-    "metaDescription": "Waifu2x-Extension-GUI: escalador de imagen y vídeo para Windows con motores locales, gratis solo para uso personal. El uso comercial pide Premium.",
-    "twitterDescription": "Waifu2x-Extension-GUI: límite de licencia, solo Windows, versiones beta y qué datos envía.",
+    "title": "Reseña de Waifu2x-Extension-GUI: ampliar en tu PC",
+    "seoTitle": "Reseña de Waifu2x-Extension-GUI: ampliar en tu PC",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) es un programa de Windows que amplía imágenes, GIF y vídeo y añade fotogramas intermedios al vídeo. La última versión estable que leímos es la 3.144.01 del 2 de diciembre de 2026; una beta, la 3.144.16, siguió el 13 de diciembre de 2026.",
+    "metaDescription": "Waifu2x-Extension-GUI amplía imágenes, GIF y vídeo en tu PC con Windows con motores integrados. Gratis para uso personal. Instalación y consejos.",
+    "twitterDescription": "Waifu2x-Extension-GUI amplía imágenes, GIF y vídeo en tu PC con Windows con motores integrados. Gratis para uso personal. Instalación y consejos.",
     "audience": "Personas con un PC con Windows que quieren ampliar fotos, anime o vídeo con su propia tarjeta gráfica.",
     "readTime": "6 min de lectura",
     "educationalLevel": "Intermediate",
@@ -993,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) amplía imágenes, GIF y vídeo e interpola fotogramas en tu propio PC con Windows.** **Según su archivo de licencia es [gratis solo para uso personal](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); el uso comercial requiere la versión Premium.**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) amplía imágenes, GIF y vídeo e interpola fotogramas en tu propio PC con Windows, con varios motores integrados.** **Es [gratis para uso personal](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); el trabajo comercial requiere la versión Premium.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿Es gratis Waifu2x-Extension-GUI?",
@@ -1002,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Versión 3.144.01 (estable), 2 de diciembre de 2026.",
           "Solo paquete para Windows x64.",
           "Necesita una tarjeta gráfica Intel, AMD o Nvidia.",
-          "La versión más reciente es una beta."
+          "Los archivos se procesan en tu PC; según el desarrollador no se sube nada."
         ],
         "updatedDate": "2026-12"
       }
@@ -1025,8 +1265,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Primeros pasos: instalación",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "IA local y funciones",
         "anchor": "key-features"
+      },
+      {
+        "label": "Compatibilidad con modelos locales",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Errores habituales",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Flujo de datos y seguridad",
@@ -1072,12 +1332,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Última versión estable 3.144.01 del 2 de diciembre de 2026; beta 3.144.16 del 13 de diciembre de 2026.",
           "Motores: Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE y, nuevo en 3.144.01, HAT.",
           "Gratis solo para uso personal; el uso comercial requiere la versión Premium.",
-          "Paquete para Windows x64; no encontramos versión para macOS ni Linux."
+          "Paquete para Windows x64; necesita una gráfica Intel, AMD o Nvidia."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Basado solo en material publicado. PromptQuorum no ha ejecutado el programa, así que no se evalúan velocidad, calidad ni estabilidad."
+            "text": "Basado solo en material publicado. PromptQuorum no ha ejecutado el programa, así que no se evalúan velocidad, calidad ni estabilidad. Revisado por última vez el 1 de enero de 2027."
           }
         ]
       },
@@ -1086,11 +1346,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar Waifu2x-Extension-GUI",
         "content": "**Revisa la licencia, el paquete solo para Windows y la etiqueta beta antes de descargar unos 1,5 GB.**",
         "items": [
-          "**Licencia:** según el archivo de licencia, el programa es gratis solo para uso personal y remite a los usuarios comerciales a la versión Premium en Patreon. No leímos la página de Patreon, así que el precio y las condiciones Premium no se cubren aquí. La API de GitHub no indica una licencia estándar para el repositorio.",
-          "**Plataforma y tamaño:** el README ofrece un paquete portátil para PC con Windows x64 con gráficos Intel, AMD o Nvidia; el archivo de la versión es un 7z de unos 1,5 GB. No encontramos una versión para macOS ni Linux.",
+          "**Licencia:** según el archivo de licencia, el programa es gratis solo para uso personal y remite a los usuarios comerciales a la versión Premium en Patreon. La API de GitHub no indica una licencia estándar para el repositorio.",
+          "**Plataforma y tamaño:** el README ofrece un paquete portátil para PC con Windows x64 con gráficos Intel, AMD o Nvidia; el archivo de la versión es un 7z de unos 1,5 GB. Según la antigua FAQ en chino del proyecto, no se prevé versión para Linux ni macOS.",
           "**Primero la beta:** la versión más reciente, 3.144.16, está marcada como beta; la estable es la 3.144.01.",
-          "**Avisos de antivirus:** las notas de versión del desarrollador (en chino) dicen que un proyecto independiente puede ser marcado por error por algunos antivirus. Descarga solo desde la página de versiones del proyecto.",
-          "**Mantenimiento:** GitHub muestra 94 incidencias abiertas; las seis más recientes que leímos eran sugerencias de funciones."
+          "**Avisos de antivirus:** las notas de versión del desarrollador (en chino) dicen que un proyecto independiente puede ser marcado por error por algunos antivirus. Descarga solo desde la página de versiones del proyecto."
         ]
       },
       "overview": {
@@ -1126,27 +1385,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Versión Premium (uso comercial)",
-            "Cómo obtenerlo": "[Patreon](https://patreon.com/aaronfeng), enlazado desde el README; no leído para esta reseña"
+            "Cómo obtenerlo": "[Patreon](https://patreon.com/aaronfeng), enlazado desde el README"
           },
           {
             "Opción": "Registro de cambios",
             "Cómo obtenerlo": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "No se describe ningún paso de instalación: el README dice que se descomprima y se abra. No lo ejecutamos, así que no sabemos cuánto tarda la primera configuración."
+        "note": "No se describe ningún paso de instalación: el README dice que se descomprima y se abra. Las notas de versión publican los valores SHA256 de la descarga."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Primeros pasos: instalación",
+        "content": [
+          "**Los pasos siguen el [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) y las [notas de versión](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01).**"
+        ],
+        "numberedItems": [
+          "Descarga el archivo 7z Win64 de la última versión, unos 1,5 GB.",
+          "Compara su valor SHA256 con el de las notas de versión.",
+          "Descomprímelo y ábrelo; no se describe asistente de instalación.",
+          "Abre la guía con el botón ? de la pestaña Inicio.",
+          "Añade tus archivos, elige un ajuste o motor y la escala, y empieza."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**Necesitas un PC con Windows x64 y una gráfica Intel, AMD o Nvidia.**"
+        ],
+        "items": [
+          "El desarrollador indica pruebas con AMD Radeon RX 550, GeForce RTX 3060 y 4060 e Intel UHD 620.",
+          "Según el README, todos los motores integrados admiten varias gráficas."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "IA local y funciones",
         "content": [
-          "**Son descripciones del propio proyecto y no se probaron.**"
+          "**Son descripciones del propio proyecto.**"
         ],
         "items": [
           "**Motores.** El README cita Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K, ACNet, RTX Video Super Resolution y, desde el 2 de diciembre de 2026, HAT, que solo funciona con imágenes.",
           "**Interpolación.** RIFE, CAIN, DAIN e IFRNet figuran para añadir fotogramas al vídeo.",
-          "**Velocidad.** Según el registro de cambios, Turbo Video pasa los fotogramas por el flujo de proceso y es 2,2 veces más rápido en la ampliación de vídeo con Real-ESRGAN; es una afirmación del desarrollador que no comprobamos.",
+          "**Velocidad.** Según el desarrollador, Turbo Video pasa los fotogramas por el flujo de proceso y es 2,2 veces más rápido en la ampliación de vídeo con Real-ESRGAN.",
           "**Hardware.** El README dice que admite GPU AMD, Nvidia e Intel y que se probó en una AMD RX 550, GeForce RTX 3060 y 4060 y una Intel UHD 620.",
           "**Contenido.** El README cita el anime 2D y las fotos y vídeos habituales como compatibles."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Compatibilidad con modelos locales",
+        "content": [
+          "**Los motores de ampliación e interpolación van dentro del programa; no interviene un servidor de modelos aparte como Ollama.**",
+          "El [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) cita entre otros Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN y Anime4K, y RIFE, CAIN, DAIN e IFRNet para interpolar. Según el README no se sube nada."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "content": [
+          "**Tareas habituales que documenta el proyecto:**"
+        ],
+        "items": [
+          "Ampliar una imagen de anime o una foto con un ajuste predefinido.",
+          "Ampliar archivos GIF, APNG o WebP animados.",
+          "Ampliar un vídeo y después interpolar fotogramas.",
+          "Probar HAT en imágenes en la pestaña Lab (de momento solo imágenes).",
+          "Procesar imágenes y vídeos en una misma lista de archivos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores habituales",
+        "content": [
+          "**De la [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) del proyecto (en chino, marcada como no actualizada desde hace tiempo):**"
+        ],
+        "items": [
+          "Ejecutar el programa como administrador: deja de funcionar arrastrar y soltar.",
+          "Nombres de archivo o carpeta con caracteres especiales: los nombres en inglés son los más compatibles.",
+          "PNG transparentes que pierden la transparencia: activa la detección del canal alfa en los ajustes adicionales.",
+          "Sumar una gráfica integrada al procesado multi-GPU: los vídeos pueden ir más lentos.",
+          "Buscar el resultado en otro sitio: por defecto se guarda junto al archivo original."
         ]
       },
       "privacy": {
@@ -1158,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum no ha inspeccionado el tráfico de red ni los archivos descargados. Comprueba que tienes derecho a procesar el material que amplías. Esto no es asesoramiento jurídico."
+            "text": "Comprueba que tienes derecho a procesar el material que amplías. Esto no es asesoramiento jurídico."
           }
         ]
       },
@@ -1192,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Diferencia principal": "Escalador de vídeo comercial"
           }
         ],
-        "note": "Descripciones breves de nuestras propias reseñas; ninguna se probó una junto a otra."
+        "note": "Consulta las condiciones actuales de cada proyecto."
       },
       "faq": {
         "id": "faq",
@@ -1208,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Hay versión para Mac o Linux?",
-            "a": "El README ofrece un paquete para Windows x64; no encontramos versión para macOS ni Linux."
+            "a": "El README ofrece un paquete para Windows x64. Según la antigua FAQ en chino del proyecto, no se prevé versión para Linux ni macOS."
           },
           {
             "q": "¿Funciona con anime?",
@@ -1229,7 +1549,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Archivo de licencia](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — solo uso personal, leído el 25 de diciembre de 2026",
           "[Registro de cambios](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — notas de 3.144.01 y 3.143.01",
           "[Versión 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — versión estable, archivos",
-          "[Versión 3.144.16 beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — versión más reciente"
+          "[Versión 3.144.16 beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — versión más reciente",
+          "[FAQ del proyecto](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — problemas habituales, en chino, leída el 1 de enero de 2027"
         ]
       },
       "relatedReading": {
@@ -1244,19 +1565,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Análise do Waifu2x-Extension-GUI: grátis só uso pessoal",
-    "seoTitle": "Análise do Waifu2x-Extension-GUI: grátis só uso pessoal",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) é um programa para Windows que amplia imagens, GIFs e vídeos e adiciona quadros intermediários ao vídeo. A última versão estável lida é a 3.144.01 de 2 de dezembro de 2026; uma beta, a 3.144.16, veio em 13 de dezembro de 2026. A análise se baseia na página do projeto no GitHub, nas notas de versão, no registro de alterações, no arquivo de licença e na declaração de privacidade, lidos em 25 de dezembro de 2026. A PromptQuorum não instalou nem testou o software, e o projeto não tem site próprio além do GitHub.",
-    "metaDescription": "Waifu2x-Extension-GUI: ampliador de imagem e vídeo para Windows com motores locais, grátis só para uso pessoal. O uso comercial exige a versão Premium.",
-    "twitterDescription": "Waifu2x-Extension-GUI: limite da licença, só Windows, versões beta e o que ele envia.",
+    "title": "Análise do Waifu2x-Extension-GUI: ampliar no seu PC",
+    "seoTitle": "Análise do Waifu2x-Extension-GUI: ampliar no seu PC",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) é um programa para Windows que amplia imagens, GIFs e vídeos e adiciona quadros intermediários ao vídeo. A última versão estável lida é a 3.144.01 de 2 de dezembro de 2026; uma beta, a 3.144.16, veio em 13 de dezembro de 2026.",
+    "metaDescription": "O Waifu2x-Extension-GUI amplia imagens, GIFs e vídeos no seu PC Windows com motores embutidos. Grátis para uso pessoal. Instalação e dicas.",
+    "twitterDescription": "O Waifu2x-Extension-GUI amplia imagens, GIFs e vídeos no seu PC Windows com motores embutidos. Grátis para uso pessoal. Instalação e dicas.",
     "audience": "Pessoas com PC Windows que querem ampliar fotos, anime ou vídeo na própria placa de vídeo.",
     "readTime": "6 min de leitura",
     "educationalLevel": "Intermediate",
@@ -1283,7 +1603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) amplia imagens, GIFs e vídeos e interpola quadros de vídeo no seu próprio PC com Windows.** **Segundo o arquivo de licença, ele é [grátis só para uso pessoal](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); o uso comercial exige a versão Premium.**",
+    "leadAnswerBlock": "**O [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) amplia imagens, GIFs e vídeos e interpola quadros no seu próprio PC com Windows, com vários motores embutidos.** **É [grátis para uso pessoal](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE); trabalho comercial exige a versão Premium.**",
     "quickAnswerTop": {
       "pt": {
         "question": "O Waifu2x-Extension-GUI é grátis?",
@@ -1292,7 +1612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Versão 3.144.01 (estável), 2 de dezembro de 2026.",
           "Só pacote para Windows x64.",
           "Precisa de placa de vídeo Intel, AMD ou Nvidia.",
-          "A versão mais recente é uma beta."
+          "Os arquivos são processados no seu PC; segundo o desenvolvedor, nada é enviado."
         ],
         "updatedDate": "2026-12"
       }
@@ -1315,8 +1635,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "Primeiros passos: instalação",
+        "anchor": "setup"
+      },
+      {
+        "label": "Requisitos de hardware",
+        "anchor": "hardware"
+      },
+      {
         "label": "IA local e recursos",
         "anchor": "key-features"
+      },
+      {
+        "label": "Suporte a modelos locais",
+        "anchor": "local-models"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Fluxo de dados e segurança",
@@ -1362,12 +1702,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Última versão estável 3.144.01 de 2 de dezembro de 2026; beta 3.144.16 de 13 de dezembro de 2026.",
           "Motores: Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE e, novo na 3.144.01, HAT.",
           "Grátis só para uso pessoal; o uso comercial exige a versão Premium.",
-          "Pacote para Windows x64; não encontramos versão para macOS ou Linux."
+          "Pacote para Windows x64; precisa de placa de vídeo Intel, AMD ou Nvidia."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Baseado apenas em material publicado. A PromptQuorum não executou o programa, então velocidade, qualidade e estabilidade não são avaliadas."
+            "text": "Baseado apenas em material publicado. A PromptQuorum não executou o programa, então velocidade, qualidade e estabilidade não são avaliadas. Conferido pela última vez em 1º de janeiro de 2027."
           }
         ]
       },
@@ -1376,11 +1716,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Antes de instalar o Waifu2x-Extension-GUI",
         "content": "**Confira a licença, o pacote só para Windows e o rótulo beta antes de baixar cerca de 1,5 GB.**",
         "items": [
-          "**Licença:** segundo o arquivo de licença, o programa é grátis só para uso pessoal e encaminha usuários comerciais à versão Premium no Patreon. Não lemos a página do Patreon, então preço e condições da Premium não estão aqui. A API do GitHub não informa licença padrão para o repositório.",
-          "**Plataforma e tamanho:** o README oferece um pacote portátil para PCs Windows x64 com placa Intel, AMD ou Nvidia; o arquivo da versão é um 7z de cerca de 1,5 GB. Não encontramos versão para macOS ou Linux.",
+          "**Licença:** segundo o arquivo de licença, o programa é grátis só para uso pessoal e encaminha usuários comerciais à versão Premium no Patreon. A API do GitHub não informa licença padrão para o repositório.",
+          "**Plataforma e tamanho:** o README oferece um pacote portátil para PCs Windows x64 com placa Intel, AMD ou Nvidia; o arquivo da versão é um 7z de cerca de 1,5 GB. Segundo o antigo FAQ em chinês do projeto, não há versão para Linux ou macOS planejada.",
           "**Beta primeiro:** a versão mais recente, 3.144.16, está marcada como beta; a estável é a 3.144.01.",
-          "**Alertas de antivírus:** as notas de versão do desenvolvedor (em chinês) dizem que um projeto independente pode ser sinalizado por engano por alguns antivírus. Baixe apenas da página de versões do projeto.",
-          "**Manutenção:** o GitHub lista 94 issues abertas; as seis mais recentes que lemos eram sugestões de recursos."
+          "**Alertas de antivírus:** as notas de versão do desenvolvedor (em chinês) dizem que um projeto independente pode ser sinalizado por engano por alguns antivírus. Baixe apenas da página de versões do projeto."
         ]
       },
       "overview": {
@@ -1416,27 +1755,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Versão Premium (uso comercial)",
-            "Como obter": "[Patreon](https://patreon.com/aaronfeng), linkado no README; não lido para esta análise"
+            "Como obter": "[Patreon](https://patreon.com/aaronfeng), linkado no README"
           },
           {
             "Opção": "Registro de alterações",
             "Como obter": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "Nenhuma etapa de instalação é descrita: o README manda descompactar e abrir. Não o executamos e não sabemos quanto tempo leva a primeira configuração."
+        "note": "Nenhuma etapa de instalação é descrita: o README manda descompactar e abrir. As notas de versão publicam os valores SHA256 do download."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Primeiros passos: instalação",
+        "content": [
+          "**Os passos seguem o [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) e as [notas de versão](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01).**"
+        ],
+        "numberedItems": [
+          "Baixe o arquivo 7z Win64 da última versão, cerca de 1,5 GB.",
+          "Compare o valor SHA256 com o das notas de versão.",
+          "Descompacte e abra; não há assistente de instalação descrito.",
+          "Abra o guia com o botão ? na aba Início.",
+          "Adicione os arquivos, escolha um preset ou motor e a escala, e inicie."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "Requisitos de hardware",
+        "content": [
+          "**É preciso um PC com Windows x64 e placa de vídeo Intel, AMD ou Nvidia.**"
+        ],
+        "items": [
+          "O desenvolvedor informa testes com AMD Radeon RX 550, GeForce RTX 3060 e 4060 e Intel UHD 620.",
+          "Segundo o README, todos os motores embutidos aceitam várias placas."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "IA local e recursos",
         "content": [
-          "**São descrições do próprio projeto e não foram testadas.**"
+          "**São descrições do próprio projeto.**"
         ],
         "items": [
           "**Motores.** O README cita Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K, ACNet, RTX Video Super Resolution e, desde 2 de dezembro de 2026, HAT, que só funciona com imagens.",
           "**Interpolação.** RIFE, CAIN, DAIN e IFRNet estão listados para adicionar quadros ao vídeo.",
-          "**Velocidade.** Segundo o registro de alterações, o Turbo Video passa os quadros pelo fluxo de processamento e é 2,2 vezes mais rápido na ampliação de vídeo com Real-ESRGAN; é uma afirmação do desenvolvedor que não verificamos.",
+          "**Velocidade.** Segundo o desenvolvedor, o Turbo Video passa os quadros pelo fluxo de processamento e é 2,2 vezes mais rápido na ampliação de vídeo com Real-ESRGAN.",
           "**Hardware.** O README diz que aceita GPUs AMD, Nvidia e Intel e foi testado em uma AMD RX 550, GeForce RTX 3060 e 4060 e uma Intel UHD 620.",
           "**Conteúdo.** O README cita anime 2D e fotos e vídeos comuns como compatíveis."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "Suporte a modelos locais",
+        "content": [
+          "**Os motores de ampliação e interpolação vêm dentro do programa; não há um servidor de modelos separado como o Ollama.**",
+          "O [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) cita entre outros Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN e Anime4K, além de RIFE, CAIN, DAIN e IFRNet para interpolação. Segundo ele, nada é enviado."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "content": [
+          "**Tarefas comuns documentadas pelo projeto:**"
+        ],
+        "items": [
+          "Ampliar uma imagem de anime ou uma foto com um preset pronto.",
+          "Ampliar arquivos GIF, APNG ou WebP animados.",
+          "Ampliar um vídeo e depois interpolar quadros.",
+          "Testar o HAT em imagens na aba Lab (por enquanto só imagens).",
+          "Processar imagens e vídeos na mesma lista de arquivos."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "content": [
+          "**Do [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) do projeto (em chinês, marcado como sem atualização há muito tempo):**"
+        ],
+        "items": [
+          "Executar o programa como administrador: arrastar e soltar deixa de funcionar.",
+          "Nomes de arquivos ou pastas com caracteres especiais: nomes em inglês são os mais compatíveis.",
+          "PNGs transparentes que perdem a transparência: ative a detecção do canal alfa nas configurações adicionais.",
+          "Incluir o chip gráfico integrado no processamento multi-GPU: vídeos podem ficar mais lentos.",
+          "Procurar o resultado em outro lugar: por padrão ele fica ao lado do arquivo original."
         ]
       },
       "privacy": {
@@ -1448,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "A PromptQuorum não inspecionou o tráfego de rede nem os arquivos baixados. Confira se você tem direito de processar o material que amplia. Isto não é aconselhamento jurídico."
+            "text": "Confira se você tem direito de processar o material que amplia. Isto não é aconselhamento jurídico."
           }
         ]
       },
@@ -1482,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Principal diferença": "Ampliador de vídeo comercial"
           }
         ],
-        "note": "Descrições curtas das nossas próprias análises; nenhum foi testado lado a lado."
+        "note": "Confira os termos atuais de cada projeto."
       },
       "faq": {
         "id": "faq",
@@ -1498,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Existe versão para Mac ou Linux?",
-            "a": "O README oferece um pacote para Windows x64; não encontramos versão para macOS ou Linux."
+            "a": "O README oferece um pacote para Windows x64. Segundo o antigo FAQ em chinês do projeto, não há versão para Linux ou macOS planejada."
           },
           {
             "q": "Funciona com anime?",
@@ -1519,7 +1919,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Arquivo de licença](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — só uso pessoal, lido em 25 de dezembro de 2026",
           "[Registro de alterações](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — notas da 3.144.01 e 3.143.01",
           "[Versão 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — versão estável, arquivos",
-          "[Versão 3.144.16 beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — versão mais recente"
+          "[Versão 3.144.16 beta](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — versão mais recente",
+          "[FAQ do projeto](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — problemas comuns, em chinês, lido em 1º de janeiro de 2027"
         ]
       },
       "relatedReading": {
@@ -1534,19 +1935,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Waifu2x-Extension-GUIレビュー:無料は個人利用のみ",
-    "seoTitle": "Waifu2x-Extension-GUIレビュー:無料は個人利用のみ",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)は、画像・GIF・動画を拡大し、動画のフレームを補間するWindows用ソフトです。確認できた最新の安定版は2026年12月2日の3.144.01で、2026年12月13日にベータ版の3.144.16が公開されました。本記事は2026年12月25日に読んだプロジェクトのGitHubページ、リリースノート、更新履歴、ライセンスファイル、プライバシーに関する記載に基づきます。PromptQuorumはインストールも試用もしておらず、プロジェクトにGitHub以外の専用サイトはありません。",
-    "metaDescription": "Waifu2x-Extension-GUIのレビュー。ローカルエンジンで画像と動画を拡大するWindows用ソフトで、無料は個人利用のみ。商用利用にはPremium版が必要です。",
-    "twitterDescription": "Waifu2x-Extension-GUI:ライセンスの制限、Windows専用、ベータ版、通信内容を整理しました。",
+    "title": "Waifu2x-Extension-GUIレビュー:ローカル拡大",
+    "seoTitle": "Waifu2x-Extension-GUIレビュー:ローカル拡大",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)は、画像・GIF・動画を拡大し、動画のフレームを補間するWindows用ソフトです。確認できた最新の安定版は2026年12月2日の3.144.01で、2026年12月13日にベータ版の3.144.16が公開されました。",
+    "metaDescription": "Waifu2x-Extension-GUIは内蔵エンジンでWindows PC上の画像・GIF・動画を拡大。個人利用は無料。導入手順とコツを紹介。",
+    "twitterDescription": "Waifu2x-Extension-GUIは内蔵エンジンでWindows PC上の画像・GIF・動画を拡大。個人利用は無料。導入手順とコツを紹介。",
     "audience": "Windowsパソコンのグラフィックスカードで写真・アニメ・動画を拡大したい人向け。",
     "readTime": "読了目安6分",
     "educationalLevel": "Intermediate",
@@ -1573,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)は、お使いのWindowsパソコン上で画像・GIF・動画を拡大し、動画のフレームを補間します。** **ライセンスファイルによれば[無料は個人利用のみ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE)で、商用利用にはPremium版が必要です。**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)は複数の内蔵エンジンで、画像・GIF・動画の拡大とフレーム補間をお使いのWindowsパソコン上で行えます。** **[個人利用は無料](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE)で、商用利用にはPremium版が必要です。**",
     "quickAnswerTop": {
       "ja": {
         "question": "Waifu2x-Extension-GUIは無料ですか?",
@@ -1582,7 +1982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "バージョン3.144.01(安定版)、2026年12月2日。",
           "Windows x64版のみ。",
           "Intel、AMD、Nvidiaのグラフィックスが必要。",
-          "最新リリースはベータ版。"
+          "ファイルはパソコン内で処理され、開発者によれば何も送信されません。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1605,8 +2005,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "はじめ方:導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "必要なハードウェア",
+        "anchor": "hardware"
+      },
+      {
         "label": "ローカルAIと機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "ローカルモデルへの対応",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "データの流れと安全性",
@@ -1652,12 +2072,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "最新の安定版は2026年12月2日の3.144.01、ベータ版は2026年12月13日の3.144.16。",
           "エンジンはWaifu2x、Real-ESRGAN、Real-CUGAN、RIFEなど。3.144.01でHATが加わりました。",
           "無料は個人利用のみ。商用利用にはPremium版が必要。",
-          "Windows x64向け。macOS版・Linux版は見つかりませんでした。"
+          "Windows x64向け。Intel、AMD、Nvidiaのグラフィックスが必要。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "公開資料のみに基づきます。PromptQuorumは実行しておらず、速度・画質・安定性は評価していません。"
+            "text": "公開資料のみに基づきます。PromptQuorumは実行しておらず、速度・画質・安定性は評価していません。最終確認は2027年1月1日です。"
           }
         ]
       },
@@ -1666,11 +2086,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Waifu2x-Extension-GUIを入れる前に",
         "content": "**約1.5GBをダウンロードする前に、ライセンス、Windows専用パッケージ、ベータの表記を確認してください。**",
         "items": [
-          "**ライセンス:**ライセンスファイルによれば無料は個人利用のみで、商用利用者はPatreonのPremium版に誘導されます。Patreonのページは読んでいないため、Premium版の価格と条件はここでは扱いません。GitHubのAPIはこのリポジトリに標準的なライセンスを示していません。",
-          "**対応環境とサイズ:**READMEはIntel、AMD、Nvidiaのグラフィックスを持つWindows x64向けのポータブル版を案内しており、リリースのファイルは約1.5GBの7zです。macOS版・Linux版は見つかりませんでした。",
+          "**ライセンス:**ライセンスファイルによれば無料は個人利用のみで、商用利用者はPatreonのPremium版に誘導されます。GitHubのAPIはこのリポジトリに標準的なライセンスを示していません。",
+          "**対応環境とサイズ:**READMEはIntel、AMD、Nvidiaのグラフィックスを持つWindows x64向けのポータブル版を案内しており、リリースのファイルは約1.5GBの7zです。プロジェクトの古い中国語FAQによると、Linux版やmacOS版の予定はありません。",
           "**最新はベータ:**最新リリースの3.144.16はベータ表記で、安定版は3.144.01です。",
-          "**ウイルス対策の警告:**開発者のリリースノート(中国語)には、独立したプロジェクトのため一部のウイルス対策ソフトに誤検知されることがあると書かれています。ダウンロードはプロジェクトのリリースページからのみにしてください。",
-          "**メンテナンス:**GitHubの未解決issueは94件で、確認した新しい6件は機能要望でした。"
+          "**ウイルス対策の警告:**開発者のリリースノート(中国語)には、独立したプロジェクトのため一部のウイルス対策ソフトに誤検知されることがあると書かれています。ダウンロードはプロジェクトのリリースページからのみにしてください。"
         ]
       },
       "overview": {
@@ -1706,27 +2125,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "方法": "Premium版(商用利用)",
-            "入手先": "[Patreon](https://patreon.com/aaronfeng)、READMEからリンク。本レビューでは読んでいません"
+            "入手先": "[Patreon](https://patreon.com/aaronfeng)、READMEからリンク"
           },
           {
             "方法": "更新履歴",
             "入手先": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "インストール手順は記載がなく、READMEは展開して起動するとしています。実行していないため、初回セットアップにかかる時間は分かりません。"
+        "note": "インストール手順は記載がなく、READMEは展開して起動するとしています。リリースノートにはダウンロードのSHA256値が掲載されています。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "はじめ方:導入手順",
+        "content": [
+          "**手順は[README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme)と[リリースノート](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01)に沿っています。**"
+        ],
+        "numberedItems": [
+          "最新リリースからWin64の7zファイル(約1.5GB)をダウンロードします。",
+          "SHA256値をリリースノートの値と照合します。",
+          "展開して起動します。インストールウィザードの記載はありません。",
+          "ホームタブの?ボタンでユーザーガイドを開きます。",
+          "ファイルを追加し、プリセットまたはエンジンと倍率を選んで開始します。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "必要なハードウェア",
+        "content": [
+          "**Intel、AMD、Nvidiaのグラフィックスを持つWindows x64パソコンが必要です。**"
+        ],
+        "items": [
+          "開発者はAMD Radeon RX 550、GeForce RTX 3060・4060、Intel UHD 620で動作確認したとしています。",
+          "READMEによると、内蔵エンジンはすべて複数GPUに対応します。"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "ローカルAIと機能",
         "content": [
-          "**以下はプロジェクト自身の説明で、検証していません。**"
+          "**以下はプロジェクト自身の説明です。**"
         ],
         "items": [
           "**エンジン。**READMEにはWaifu2x、SRMD、RealSR、Real-ESRGAN、Real-CUGAN、Anime4K、ACNet、RTX Video Super Resolutionが挙げられ、2026年12月2日からは画像専用のHATも加わりました。",
           "**フレーム補間。**動画にフレームを足すエンジンとしてRIFE、CAIN、DAIN、IFRNetが挙げられています。",
-          "**速度。**更新履歴によれば、Turbo Videoはフレームをパイプラインに流し、Real-ESRGANでの動画拡大が2.2倍速くなるとのことです。これは開発者の主張で、確認していません。",
+          "**速度。**開発者によれば、Turbo Videoはフレームをパイプラインに直接流し、Real-ESRGANでの動画拡大が2.2倍速くなります。",
           "**ハードウェア。**READMEはAMD、Nvidia、IntelのGPUに対応するとし、AMD RX 550、GeForce RTX 3060・4060、Intel UHD 620で試したと書いています。",
           "**対象。**READMEは2Dアニメと、日常の写真・動画に対応するとしています。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "ローカルモデルへの対応",
+        "content": [
+          "**拡大・補間のエンジンはプログラムに含まれ、Ollamaのような別のモデルサーバーは使いません。**",
+          "[README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme)はWaifu2x、SRMD、RealSR、Real-ESRGAN、Real-CUGAN、Anime4Kなどと、補間用のRIFE、CAIN、DAIN、IFRNetを挙げています。何も送信しないとも書かれています。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "content": [
+          "**プロジェクトが紹介する主な用途:**"
+        ],
+        "items": [
+          "アニメ画像や写真をプリセットで拡大する。",
+          "アニメーションGIF、APNG、WebPを拡大する。",
+          "動画を拡大してからフレームを補間する。",
+          "LabタブでHATを画像に試す(現状は画像のみ)。",
+          "画像と動画を1つのファイルリストでまとめて処理する。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "content": [
+          "**プロジェクトの[FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)より(中国語、長く更新されていないと明記):**"
+        ],
+        "items": [
+          "管理者として実行する:ドラッグ&ドロップが使えなくなります。",
+          "特殊文字を含むファイル名やフォルダー:英語の名前が最も互換性があります。",
+          "透過PNGの透明部分が失われる:追加設定でアルファチャンネルの自動検出を有効にします。",
+          "複数GPU処理に内蔵グラフィックスを含める:動画が遅くなることがあります。",
+          "出力先を探し回る:初期設定では元ファイルと同じ場所に保存されます。"
         ]
       },
       "privacy": {
@@ -1738,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorumはネットワーク通信も取得ファイルも調べていません。拡大する素材を処理する権利があるか確認してください。法的助言ではありません。"
+            "text": "拡大する素材を処理する権利があるか確認してください。法的助言ではありません。"
           }
         ]
       },
@@ -1772,7 +2252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主な違い": "商用の動画アップスケーラー"
           }
         ],
-        "note": "当サイトの各レビューからの短い説明です。並べて比較検証したものはありません。"
+        "note": "各プロジェクトの最新の条件を確認してください。"
       },
       "faq": {
         "id": "faq",
@@ -1788,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "MacやLinux版はありますか?",
-            "a": "READMEが案内するのはWindows x64版で、macOS版・Linux版は見つかりませんでした。"
+            "a": "READMEが案内するのはWindows x64版です。プロジェクトの古い中国語FAQによると、Linux版やmacOS版の予定はありません。"
           },
           {
             "q": "アニメにも使えますか?",
@@ -1809,7 +2289,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ライセンスファイル](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — 個人利用のみ。2026年12月25日閲覧",
           "[更新履歴](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — 3.144.01と3.143.01の記載",
           "[リリース3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — 安定版とファイル",
-          "[リリース3.144.16ベータ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — 最新リリース"
+          "[リリース3.144.16ベータ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — 最新リリース",
+          "[プロジェクトFAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — よくある問題(中国語)、2027年1月1日確認"
         ]
       },
       "relatedReading": {
@@ -1824,19 +2305,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Waifu2x-Extension-GUI 评测:仅个人免费使用",
-    "seoTitle": "Waifu2x-Extension-GUI 评测:仅个人免费使用",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) 是一款 Windows 软件,可放大图片、GIF 和视频,并为视频补帧。我们读到的最新稳定版是 2026年12月2日 发布的 3.144.01,2026年12月13日 又发布了测试版 3.144.16。本评测依据 2026年12月25日 阅读的项目 GitHub 页面、发布说明、更新日志、授权文件和隐私说明。PromptQuorum 没有安装或测试该软件,项目除 GitHub 外没有独立网站。",
-    "metaDescription": "Waifu2x-Extension-GUI 评测:使用本地引擎放大图片和视频的 Windows 软件,仅个人使用免费,商用需购买 Premium 版。",
-    "twitterDescription": "Waifu2x-Extension-GUI:授权限制、仅限 Windows、测试版以及软件发送的数据。",
+    "title": "Waifu2x-Extension-GUI 评测:本地放大",
+    "seoTitle": "Waifu2x-Extension-GUI 评测:本地放大",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) 是一款 Windows 软件,可放大图片、GIF 和视频,并为视频补帧。我们读到的最新稳定版是 2026年12月2日 发布的 3.144.01,2026年12月13日 又发布了测试版 3.144.16。",
+    "metaDescription": "Waifu2x-Extension-GUI 用内置引擎在你的 Windows 电脑上放大图片、GIF 和视频,个人使用免费。含安装步骤与常见问题。",
+    "twitterDescription": "Waifu2x-Extension-GUI 用内置引擎在你的 Windows 电脑上放大图片、GIF 和视频,个人使用免费。含安装步骤与常见问题。",
     "audience": "使用 Windows 电脑、想用自己的显卡放大照片、动漫或视频的人。",
     "readTime": "阅读约 6 分钟",
     "educationalLevel": "Intermediate",
@@ -1863,7 +2343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) 可在你自己的 Windows 电脑上放大图片、GIF 和视频,并为视频补帧。** **按其授权文件,软件[仅限个人免费使用](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE);商用需要 Premium 版。**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) 内置多种引擎,可在你自己的 Windows 电脑上放大图片、GIF 和视频,并为视频补帧。** **[个人使用免费](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE),商用需要 Premium 版。**",
     "quickAnswerTop": {
       "zh": {
         "question": "Waifu2x-Extension-GUI 免费吗?",
@@ -1872,7 +2352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "3.144.01(稳定版),2026年12月2日。",
           "仅提供 Windows x64 版本。",
           "需要 Intel、AMD 或 Nvidia 显卡。",
-          "最新发布为测试版。"
+          "文件在你的电脑上处理;开发者称不会上传任何内容。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1895,8 +2375,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "快速上手:安装步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "硬件要求",
+        "anchor": "hardware"
+      },
+      {
         "label": "本地 AI 与功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "本地模型支持",
+        "anchor": "local-models"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "数据流向与安全",
@@ -1942,12 +2442,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "最新稳定版 3.144.01 于 2026年12月2日 发布;测试版 3.144.16 于 2026年12月13日 发布。",
           "引擎包括 Waifu2x、Real-ESRGAN、Real-CUGAN、RIFE,3.144.01 新增 HAT。",
           "仅个人使用免费;商用需要 Premium 版。",
-          "Windows x64 安装包;未找到 macOS 或 Linux 版本。"
+          "Windows x64 安装包;需要 Intel、AMD 或 Nvidia 显卡。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "仅依据已公开的资料。PromptQuorum 没有运行该程序,因此未评估速度、画质和稳定性。"
+            "text": "仅依据已公开的资料。PromptQuorum 没有运行该程序,因此未评估速度、画质和稳定性。最近一次复查:2027 年 1 月 1 日。"
           }
         ]
       },
@@ -1956,11 +2456,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "安装 Waifu2x-Extension-GUI 之前",
         "content": "**下载约 1.5 GB 之前,请先确认授权、仅限 Windows 的安装包和测试版标注。**",
         "items": [
-          "**授权:**授权文件写明软件仅限个人免费使用,商业用户被引导到 Patreon 上的 Premium 版。我们没有阅读 Patreon 页面,因此这里不涉及 Premium 版的价格和条款。GitHub 的 API 没有为该仓库列出标准授权。",
-          "**平台与体积:**README 提供面向配备 Intel、AMD 或 Nvidia 显卡的 Windows x64 电脑的便携包;发布文件是约 1.5 GB 的 7z 压缩包。我们没有找到 macOS 或 Linux 版本。",
+          "**授权:**授权文件写明软件仅限个人免费使用,商业用户被引导到 Patreon 上的 Premium 版。GitHub 的 API 没有为该仓库列出标准授权。",
+          "**平台与体积:**README 提供面向配备 Intel、AMD 或 Nvidia 显卡的 Windows x64 电脑的便携包;发布文件是约 1.5 GB 的 7z 压缩包。项目较早的中文 FAQ 表示暂无 Linux 或 macOS 版本计划。",
           "**最新为测试版:**最新发布 3.144.16 标为测试版;稳定版是 3.144.01。",
-          "**杀毒软件警告:**开发者的发布说明(中文)称,作为独立项目,它可能被部分杀毒软件误报。请只从项目的发布页下载。",
-          "**维护情况:**GitHub 显示 94 个未解决的 issue;我们读到的最新六个都是功能建议。"
+          "**杀毒软件警告:**开发者的发布说明(中文)称,作为独立项目,它可能被部分杀毒软件误报。请只从项目的发布页下载。"
         ]
       },
       "overview": {
@@ -1996,27 +2495,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "方式": "Premium 版(商用)",
-            "获取途径": "[Patreon](https://patreon.com/aaronfeng),README 中有链接;本评测未阅读"
+            "获取途径": "[Patreon](https://patreon.com/aaronfeng),README 中有链接"
           },
           {
             "方式": "更新日志",
             "获取途径": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "未描述安装步骤:README 说解压后运行即可。我们没有运行它,因此无法说明首次设置需要多久。"
+        "note": "未描述安装步骤:README 说解压后运行即可。发布说明提供了下载文件的 SHA256 值。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "快速上手:安装步骤",
+        "content": [
+          "**步骤依据 [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) 和[发布说明](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01)。**"
+        ],
+        "numberedItems": [
+          "从最新发布中下载 Win64 7z 文件,约 1.5 GB。",
+          "将 SHA256 值与发布说明中的值核对。",
+          "解压后运行;文档未提到安装向导。",
+          "在主页选项卡点击 ? 按钮打开使用教程。",
+          "添加文件,选择预设或引擎和放大倍数,然后开始。"
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "硬件要求",
+        "content": [
+          "**需要配备 Intel、AMD 或 Nvidia 显卡的 Windows x64 电脑。**"
+        ],
+        "items": [
+          "开发者称已在 AMD Radeon RX 550、GeForce RTX 3060 和 4060 以及 Intel UHD 620 上测试。",
+          "README 表示所有内置引擎都支持多显卡。"
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "本地 AI 与功能",
         "content": [
-          "**以下为项目自身的说明,未经测试。**"
+          "**以下为项目自身的说明。**"
         ],
         "items": [
           "**引擎。**README 列出 Waifu2x、SRMD、RealSR、Real-ESRGAN、Real-CUGAN、Anime4K、ACNet、RTX Video Super Resolution,自 2026年12月2日 起还有仅支持图片的 HAT。",
           "**补帧。**列出 RIFE、CAIN、DAIN 和 IFRNet 用于为视频补帧。",
-          "**速度。**更新日志称 Turbo Video 让帧直接在流水线中传递,使用 Real-ESRGAN 放大视频快 2.2 倍;这是开发者的说法,我们未核实。",
+          "**速度。**开发者称 Turbo Video 让帧直接在流水线中传递,使用 Real-ESRGAN 放大视频快 2.2 倍。",
           "**硬件。**README 称支持 AMD、Nvidia 和 Intel 显卡,并在 AMD RX 550、GeForce RTX 3060 和 4060 以及 Intel UHD 620 上测试过。",
           "**内容类型。**README 称支持 2D 动漫以及日常照片和视频。"
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "本地模型支持",
+        "content": [
+          "**放大与补帧引擎都打包在程序内,不需要 Ollama 之类的独立模型服务。**",
+          "[README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) 列出 Waifu2x、SRMD、RealSR、Real-ESRGAN、Real-CUGAN、Anime4K 等,以及用于补帧的 RIFE、CAIN、DAIN 和 IFRNet,并称不会上传任何内容。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "content": [
+          "**项目记载的常见用途:**"
+        ],
+        "items": [
+          "用现成预设放大动漫图片或照片。",
+          "放大动态 GIF、APNG 或 WebP 文件。",
+          "先放大视频,再补帧。",
+          "在 Lab 标签页对图片尝试 HAT(目前仅支持图片)。",
+          "在同一个文件列表中批量处理图片和视频。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "content": [
+          "**来自项目的 [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)(中文,页面注明已很久未更新):**"
+        ],
+        "items": [
+          "以管理员身份运行:拖放添加文件会失效。",
+          "文件名或文件夹含特殊字符:全英文名称兼容性最好。",
+          "透明 PNG 丢失透明度:在附加设置中打开自动检测 alpha 通道。",
+          "多显卡处理时包含核显:视频可能变慢。",
+          "到别处找输出文件:默认保存在源文件同一目录。"
         ]
       },
       "privacy": {
@@ -2028,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum 没有检查网络流量或下载的文件。请确认你有权处理所放大的素材。这不是法律意见。"
+            "text": "请确认你有权处理所放大的素材。这不是法律意见。"
           }
         ]
       },
@@ -2062,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "主要区别": "商业视频放大工具"
           }
         ],
-        "note": "简短描述来自我们自己的评测;它们都没有并排测试过。"
+        "note": "请查看各项目的现行条款。"
       },
       "faq": {
         "id": "faq",
@@ -2078,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "有 Mac 或 Linux 版吗?",
-            "a": "README 提供的是 Windows x64 安装包;我们没有找到 macOS 或 Linux 版本。"
+            "a": "README 提供的是 Windows x64 安装包。项目较早的中文 FAQ 表示暂无 Linux 或 macOS 版本计划。"
           },
           {
             "q": "适用于动漫吗?",
@@ -2099,7 +2659,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[授权文件](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — 仅限个人使用,2026年12月25日 阅读",
           "[更新日志](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — 3.144.01 与 3.143.01 的说明",
           "[发布 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — 稳定版与文件",
-          "[发布 3.144.16 测试版](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — 最新发布"
+          "[发布 3.144.16 测试版](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — 最新发布",
+          "[项目 FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — 常见问题(中文),2027 年 1 月 1 日查阅"
         ]
       },
       "relatedReading": {
@@ -2114,19 +2675,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "مراجعة Waifu2x-Extension-GUI: مجاني للاستخدام الشخصي فقط",
-    "seoTitle": "مراجعة Waifu2x-Extension-GUI: مجاني للاستخدام الشخصي فقط",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) برنامج لنظام ويندوز يكبّر الصور وملفات GIF والفيديو ويضيف إطارات إلى الفيديو. أحدث إصدار مستقر قرأناه هو 3.144.01 بتاريخ 2 ديسمبر 2026، وتبعه إصدار تجريبي 3.144.16 في 13 ديسمبر 2026. تستند المراجعة إلى صفحة المشروع على GitHub وملاحظات الإصدار وسجل التغييرات وملف الترخيص وبيان الخصوصية، وقد قرأناها في 25 ديسمبر 2026. لم يثبّت PromptQuorum البرنامج ولم يختبره، وليس للمشروع موقع خاص خارج GitHub.",
-    "metaDescription": "مراجعة Waifu2x-Extension-GUI: برنامج ويندوز لتكبير الصور والفيديو بمحركات محلية، مجاني للاستخدام الشخصي فقط، والاستخدام التجاري يتطلب نسخة Premium.",
-    "twitterDescription": "Waifu2x-Extension-GUI: حدود الترخيص، ويندوز فقط، نسخ تجريبية، وما يرسله البرنامج.",
+    "title": "مراجعة Waifu2x-Extension-GUI: تكبير على جهازك",
+    "seoTitle": "مراجعة Waifu2x-Extension-GUI: تكبير على جهازك",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) برنامج لنظام ويندوز يكبّر الصور وملفات GIF والفيديو ويضيف إطارات إلى الفيديو. أحدث إصدار مستقر قرأناه هو 3.144.01 بتاريخ 2 ديسمبر 2026، وتبعه إصدار تجريبي 3.144.16 في 13 ديسمبر 2026.",
+    "metaDescription": "يكبّر Waifu2x-Extension-GUI الصور وGIF والفيديو على حاسوب ويندوز بمحركات مدمجة. مجاني للاستخدام الشخصي. خطوات الإعداد ونصائح.",
+    "twitterDescription": "يكبّر Waifu2x-Extension-GUI الصور وGIF والفيديو على حاسوب ويندوز بمحركات مدمجة. مجاني للاستخدام الشخصي. خطوات الإعداد ونصائح.",
     "audience": "من يملك حاسوب ويندوز ويريد تكبير الصور أو الأنمي أو الفيديو على بطاقته الرسومية.",
     "readTime": "6 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2153,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) يكبّر الصور وملفات GIF والفيديو ويستكمل إطارات الفيديو على حاسوب ويندوز الخاص بك.** **بحسب ملف الترخيص فهو [مجاني للاستخدام الشخصي فقط](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE)، أما الاستخدام التجاري فيتطلب نسخة Premium.**",
+    "leadAnswerBlock": "**يكبّر [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) الصور وملفات GIF والفيديو ويستكمل الإطارات على حاسوب ويندوز الخاص بك، بعدة محركات مدمجة.** **وهو [مجاني للاستخدام الشخصي](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE)، أما العمل التجاري فيتطلب نسخة Premium.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل Waifu2x-Extension-GUI مجاني؟",
@@ -2162,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الإصدار 3.144.01 (مستقر)، 2 ديسمبر 2026.",
           "حزمة ويندوز x64 فقط.",
           "يحتاج بطاقة رسومية من Intel أو AMD أو Nvidia.",
-          "أحدث إصدار تجريبي."
+          "تُعالَج الملفات على حاسوبك؛ ويقول المطوّر إنه لا يُرفع شيء."
         ],
         "updatedDate": "2026-12"
       }
@@ -2185,8 +2745,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "البدء: خطوات الإعداد",
+        "anchor": "setup"
+      },
+      {
+        "label": "متطلبات العتاد",
+        "anchor": "hardware"
+      },
+      {
         "label": "الذكاء الاصطناعي المحلي والميزات",
         "anchor": "key-features"
+      },
+      {
+        "label": "دعم النماذج المحلية",
+        "anchor": "local-models"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "تدفق البيانات والأمان",
@@ -2232,12 +2812,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "أحدث إصدار مستقر 3.144.01 في 2 ديسمبر 2026؛ والتجريبي 3.144.16 في 13 ديسمبر 2026.",
           "تشمل المحركات Waifu2x وReal-ESRGAN وReal-CUGAN وRIFE، وأضاف 3.144.01 محرك HAT.",
           "مجاني للاستخدام الشخصي فقط؛ الاستخدام التجاري يتطلب نسخة Premium.",
-          "حزمة ويندوز x64؛ لم نجد نسخة لماك أو لينكس."
+          "حزمة ويندوز x64؛ تحتاج بطاقة رسومية من Intel أو AMD أو Nvidia."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "يستند إلى مواد منشورة فقط. لم يشغّل PromptQuorum البرنامج، لذا لم تُقيَّم السرعة والجودة والاستقرار."
+            "text": "يستند إلى مواد منشورة فقط. لم يشغّل PromptQuorum البرنامج، لذا لم تُقيَّم السرعة والجودة والاستقرار. آخر مراجعة في 1 يناير 2027."
           }
         ]
       },
@@ -2246,11 +2826,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "قبل تثبيت Waifu2x-Extension-GUI",
         "content": "**تحقق من الترخيص والحزمة الخاصة بويندوز ووسم النسخة التجريبية قبل تنزيل نحو 1.5 جيجابايت.**",
         "items": [
-          "**الترخيص:** يذكر ملف الترخيص أن البرنامج مجاني للاستخدام الشخصي فقط ويوجّه المستخدمين التجاريين إلى نسخة Premium على Patreon. لم نقرأ صفحة Patreon، لذا لا يشمل هذا سعر Premium وشروطها. ولا يعرض GitHub API ترخيصًا قياسيًا للمستودع.",
-          "**المنصة والحجم:** يقدّم README حزمة محمولة لحواسيب ويندوز x64 ببطاقات Intel أو AMD أو Nvidia؛ وملف الإصدار أرشيف 7z بحجم نحو 1.5 جيجابايت. لم نجد نسخة لماك أو لينكس.",
+          "**الترخيص:** يذكر ملف الترخيص أن البرنامج مجاني للاستخدام الشخصي فقط ويوجّه المستخدمين التجاريين إلى نسخة Premium على Patreon. ولا يعرض GitHub API ترخيصًا قياسيًا للمستودع.",
+          "**المنصة والحجم:** يقدّم README حزمة محمولة لحواسيب ويندوز x64 ببطاقات Intel أو AMD أو Nvidia؛ وملف الإصدار أرشيف 7z بحجم نحو 1.5 جيجابايت. وتذكر الأسئلة الشائعة الصينية القديمة للمشروع أنه لا خطط لنسخة لينكس أو ماك.",
           "**الأحدث تجريبي:** أحدث إصدار 3.144.16 موسوم بأنه تجريبي؛ والمستقر هو 3.144.01.",
-          "**تحذيرات مضادات الفيروسات:** تقول ملاحظات الإصدار لدى المطوّر (بالصينية) إن المشروع المستقل قد تصنّفه بعض مضادات الفيروسات خطأً. نزّله من صفحة إصدارات المشروع فقط.",
-          "**الصيانة:** يعرض GitHub ‏94 مسألة مفتوحة؛ والست الأحدث التي قرأناها كانت اقتراحات ميزات."
+          "**تحذيرات مضادات الفيروسات:** تقول ملاحظات الإصدار لدى المطوّر (بالصينية) إن المشروع المستقل قد تصنّفه بعض مضادات الفيروسات خطأً. نزّله من صفحة إصدارات المشروع فقط."
         ]
       },
       "overview": {
@@ -2286,27 +2865,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "نسخة Premium (الاستخدام التجاري)",
-            "طريقة الحصول": "[Patreon](https://patreon.com/aaronfeng)، مرتبطة من README؛ لم نقرأها في هذه المراجعة"
+            "طريقة الحصول": "[Patreon](https://patreon.com/aaronfeng)، مرتبطة من README"
           },
           {
             "الخيار": "سجل التغييرات",
             "طريقة الحصول": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "لا تُوصف خطوة تثبيت: يقول README إن عليك فك الضغط ثم التشغيل. لم نشغّله، لذا لا نعرف مدة الإعداد الأول."
+        "note": "لا تُوصف خطوة تثبيت: يقول README إن عليك فك الضغط ثم التشغيل. وتنشر ملاحظات الإصدار قيم SHA256 للتنزيل."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "البدء: خطوات الإعداد",
+        "content": [
+          "**تتبع الخطوات [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) و[ملاحظات الإصدار](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01).**"
+        ],
+        "numberedItems": [
+          "نزّل ملف 7z الخاص بـ Win64 من أحدث إصدار، بحجم نحو 1.5 جيجابايت.",
+          "قارن قيمة SHA256 بما في ملاحظات الإصدار.",
+          "فك الضغط وشغّل البرنامج؛ لا يُذكر معالج تثبيت.",
+          "افتح دليل المستخدم بزر ? في تبويب الصفحة الرئيسية.",
+          "أضف ملفاتك واختر إعدادًا جاهزًا أو محركًا ونسبة التكبير ثم ابدأ."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "متطلبات العتاد",
+        "content": [
+          "**تحتاج حاسوب ويندوز x64 ببطاقة رسومية من Intel أو AMD أو Nvidia.**"
+        ],
+        "items": [
+          "يذكر المطوّر أنه اختبر البرنامج على AMD Radeon RX 550 وGeForce RTX 3060 و4060 وIntel UHD 620.",
+          "وفق README تدعم كل المحركات المدمجة تعدد البطاقات."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "الذكاء الاصطناعي المحلي والميزات",
         "content": [
-          "**هذه أوصاف المشروع نفسه ولم نختبرها.**"
+          "**هذه أوصاف المشروع نفسه.**"
         ],
         "items": [
           "**المحركات.** يذكر README ‏Waifu2x وSRMD وRealSR وReal-ESRGAN وReal-CUGAN وAnime4K وACNet وRTX Video Super Resolution، ومنذ 2 ديسمبر 2026 محرك HAT الذي يعمل مع الصور فقط.",
           "**استكمال الإطارات.** يذكر README ‏RIFE وCAIN وDAIN وIFRNet لإضافة إطارات إلى الفيديو.",
-          "**السرعة.** يقول سجل التغييرات إن Turbo Video يمرّر الإطارات عبر خط المعالجة وإنه أسرع 2.2 مرة في تكبير الفيديو بـ Real-ESRGAN؛ وهذا ادعاء من المطوّر لم نتحقق منه.",
+          "**السرعة.** يقول المطوّر إن Turbo Video يمرّر الإطارات عبر خط المعالجة وإنه أسرع 2.2 مرة في تكبير الفيديو بـ Real-ESRGAN.",
           "**العتاد.** يذكر README دعم بطاقات AMD وNvidia وIntel، وأنه جُرّب على AMD RX 550 وGeForce RTX 3060 و4060 وIntel UHD 620.",
           "**أنواع المحتوى.** يذكر README دعم الأنمي ثنائي الأبعاد والصور ومقاطع الفيديو المعتادة."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "دعم النماذج المحلية",
+        "content": [
+          "**محركات التكبير واستكمال الإطارات مضمّنة في البرنامج، ولا يُستخدم خادم نماذج منفصل مثل Ollama.**",
+          "يذكر [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme) من بينها Waifu2x وSRMD وRealSR وReal-ESRGAN وReal-CUGAN وAnime4K، وRIFE وCAIN وDAIN وIFRNet للإطارات. ويقول إنه لا يُرفع شيء."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "content": [
+          "**مهام شائعة يوثّقها المشروع:**"
+        ],
+        "items": [
+          "تكبير صورة أنمي أو صورة فوتوغرافية بإعداد جاهز.",
+          "تكبير ملفات GIF أو APNG أو WebP المتحركة.",
+          "تكبير فيديو ثم استكمال إطاراته.",
+          "تجربة HAT على الصور في تبويب Lab (الصور فقط حاليًا).",
+          "معالجة الصور والفيديو في قائمة ملفات واحدة."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "content": [
+          "**من [الأسئلة الشائعة](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) للمشروع (بالصينية، ومذكور أنها لم تُحدَّث منذ وقت طويل):**"
+        ],
+        "items": [
+          "تشغيل البرنامج كمسؤول: يتوقف السحب والإفلات عن العمل.",
+          "أسماء ملفات أو مجلدات بأحرف خاصة: الأسماء الإنجليزية هي الأكثر توافقًا.",
+          "فقدان شفافية PNG: فعّل الكشف عن قناة ألفا في الإعدادات الإضافية.",
+          "إشراك البطاقة المدمجة في المعالجة متعددة البطاقات: قد يبطؤ الفيديو.",
+          "البحث عن الناتج في مكان آخر: يُحفظ افتراضيًا بجوار الملف الأصلي."
         ]
       },
       "privacy": {
@@ -2318,7 +2958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "لم يفحص PromptQuorum حركة الشبكة ولا الملفات المنزّلة. تأكد من أن لديك حق معالجة المواد التي تكبّرها. هذه ليست استشارة قانونية."
+            "text": "تأكد من أن لديك حق معالجة المواد التي تكبّرها. هذه ليست استشارة قانونية."
           }
         ]
       },
@@ -2352,7 +2992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الفرق الرئيسي": "مكبّر فيديو تجاري"
           }
         ],
-        "note": "أوصاف موجزة من مراجعاتنا؛ لم يُختبر أي منها جنبًا إلى جنب."
+        "note": "راجع الشروط الحالية لكل مشروع."
       },
       "faq": {
         "id": "faq",
@@ -2368,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل توجد نسخة لماك أو لينكس؟",
-            "a": "يقدّم README حزمة ويندوز x64؛ لم نجد نسخة لماك أو لينكس."
+            "a": "يقدّم README حزمة ويندوز x64. وتذكر الأسئلة الشائعة الصينية القديمة للمشروع أنه لا خطط لنسخة لينكس أو ماك."
           },
           {
             "q": "هل يعمل مع الأنمي؟",
@@ -2389,7 +3029,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[ملف الترخيص](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — للاستخدام الشخصي فقط، قُرئ في 25 ديسمبر 2026",
           "[سجل التغييرات](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — ملاحظات 3.144.01 و3.143.01",
           "[الإصدار 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — الإصدار المستقر والملفات",
-          "[الإصدار 3.144.16 التجريبي](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — أحدث إصدار"
+          "[الإصدار 3.144.16 التجريبي](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — أحدث إصدار",
+          "[الأسئلة الشائعة للمشروع](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — مشكلات شائعة بالصينية، قُرئت في 1 يناير 2027"
         ]
       },
       "relatedReading": {
@@ -2404,19 +3045,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-25",
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Waifu2x-Extension-GUI 리뷰: 무료는 개인 사용만",
-    "seoTitle": "Waifu2x-Extension-GUI 리뷰: 무료는 개인 사용만",
-    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)는 이미지, GIF, 영상을 키우고 영상 프레임을 보간하는 Windows 프로그램입니다. 확인한 최신 안정 버전은 2026년 12월 2일의 3.144.01이며, 2026년 12월 13일에 베타 3.144.16이 나왔습니다. 이 글은 2026년 12월 25일에 읽은 프로젝트의 GitHub 페이지, 릴리스 노트, 변경 기록, 라이선스 파일, 개인정보 안내를 바탕으로 합니다. PromptQuorum은 설치하거나 시험하지 않았고, 프로젝트에는 GitHub 외에 별도 웹사이트가 없습니다.",
-    "metaDescription": "Waifu2x-Extension-GUI 리뷰: 로컬 엔진으로 이미지와 영상을 키우는 Windows 프로그램. 무료는 개인 사용만이며 상업적 사용은 Premium 버전이 필요합니다.",
-    "twitterDescription": "Waifu2x-Extension-GUI: 라이선스 제한, Windows 전용, 베타 버전, 전송되는 정보를 정리했습니다.",
+    "title": "Waifu2x-Extension-GUI 리뷰: 로컬 업스케일",
+    "seoTitle": "Waifu2x-Extension-GUI 리뷰: 로컬 업스케일",
+    "intro": "[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)는 이미지, GIF, 영상을 키우고 영상 프레임을 보간하는 Windows 프로그램입니다. 확인한 최신 안정 버전은 2026년 12월 2일의 3.144.01이며, 2026년 12월 13일에 베타 3.144.16이 나왔습니다.",
+    "metaDescription": "Waifu2x-Extension-GUI는 내장 엔진으로 Windows PC에서 이미지, GIF, 영상을 키웁니다. 개인 사용 무료. 설치 단계와 팁.",
+    "twitterDescription": "Waifu2x-Extension-GUI는 내장 엔진으로 Windows PC에서 이미지, GIF, 영상을 키웁니다. 개인 사용 무료. 설치 단계와 팁.",
     "audience": "Windows PC의 그래픽 카드로 사진, 애니메이션, 영상을 키우고 싶은 사람.",
     "readTime": "읽는 시간 약 6분",
     "educationalLevel": "Intermediate",
@@ -2443,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "AMD",
       "Nvidia"
     ],
-    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)는 내 Windows PC에서 이미지, GIF, 영상을 키우고 영상 프레임을 보간합니다.** **라이선스 파일에 따르면 [무료는 개인 사용만](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) 가능하며, 상업적 사용에는 Premium 버전이 필요합니다.**",
+    "leadAnswerBlock": "**[Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI)는 여러 엔진을 내장해 내 Windows PC에서 이미지, GIF, 영상을 키우고 프레임을 보간합니다.** **[개인 사용은 무료](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE)이며 상업적 작업에는 Premium 버전이 필요합니다.**",
     "quickAnswerTop": {
       "ko": {
         "question": "Waifu2x-Extension-GUI는 무료인가요?",
@@ -2452,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "버전 3.144.01(안정), 2026년 12월 2일.",
           "Windows x64 패키지만 제공.",
           "Intel, AMD 또는 Nvidia 그래픽이 필요.",
-          "최신 릴리스는 베타."
+          "파일은 내 PC에서 처리되며, 개발자에 따르면 아무것도 업로드하지 않습니다."
         ],
         "updatedDate": "2026-12"
       }
@@ -2475,8 +3115,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "get-it"
       },
       {
+        "label": "시작하기: 설치 단계",
+        "anchor": "setup"
+      },
+      {
+        "label": "하드웨어 요구 사항",
+        "anchor": "hardware"
+      },
+      {
         "label": "로컬 AI와 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "로컬 모델 지원",
+        "anchor": "local-models"
+      },
+      {
+        "label": "사용 예시",
+        "anchor": "usage-examples"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "데이터 흐름과 보안",
@@ -2522,12 +3182,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "최신 안정 버전은 2026년 12월 2일의 3.144.01, 베타는 2026년 12월 13일의 3.144.16.",
           "엔진은 Waifu2x, Real-ESRGAN, Real-CUGAN, RIFE 등이며 3.144.01에서 HAT가 추가됨.",
           "무료는 개인 사용만, 상업적 사용에는 Premium 버전이 필요.",
-          "Windows x64 패키지. macOS나 Linux 빌드는 찾지 못했습니다."
+          "Windows x64 패키지. Intel, AMD 또는 Nvidia 그래픽이 필요."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "공개된 자료만 바탕으로 합니다. PromptQuorum은 프로그램을 실행하지 않았으므로 속도, 화질, 안정성은 평가하지 않았습니다."
+            "text": "공개된 자료만 바탕으로 합니다. PromptQuorum은 프로그램을 실행하지 않았으므로 속도, 화질, 안정성은 평가하지 않았습니다. 마지막 확인일은 2027년 1월 1일입니다."
           }
         ]
       },
@@ -2536,11 +3196,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Waifu2x-Extension-GUI를 설치하기 전에",
         "content": "**약 1.5GB를 내려받기 전에 라이선스, Windows 전용 패키지, 베타 표시를 확인하세요.**",
         "items": [
-          "**라이선스:** 라이선스 파일에 따르면 무료는 개인 사용만이며, 상업적 사용자는 Patreon의 Premium 버전으로 안내됩니다. Patreon 페이지는 읽지 않았으므로 Premium 가격과 조건은 다루지 않습니다. GitHub API는 이 저장소에 표준 라이선스를 표시하지 않습니다.",
-          "**플랫폼과 크기:** README는 Intel, AMD, Nvidia 그래픽을 갖춘 Windows x64 PC용 휴대용 패키지를 안내하며, 릴리스 파일은 약 1.5GB의 7z입니다. macOS나 Linux 빌드는 찾지 못했습니다.",
+          "**라이선스:** 라이선스 파일에 따르면 무료는 개인 사용만이며, 상업적 사용자는 Patreon의 Premium 버전으로 안내됩니다. GitHub API는 이 저장소에 표준 라이선스를 표시하지 않습니다.",
+          "**플랫폼과 크기:** README는 Intel, AMD, Nvidia 그래픽을 갖춘 Windows x64 PC용 휴대용 패키지를 안내하며, 릴리스 파일은 약 1.5GB의 7z입니다. 프로젝트의 오래된 중국어 FAQ에 따르면 Linux나 macOS 버전 계획은 없습니다.",
           "**최신은 베타:** 최신 릴리스 3.144.16은 베타로 표시되어 있고, 안정 버전은 3.144.01입니다.",
-          "**백신 경고:** 개발자의 릴리스 노트(중국어)에는 독립 프로젝트라서 일부 백신이 오탐할 수 있다고 적혀 있습니다. 프로젝트의 릴리스 페이지에서만 내려받으세요.",
-          "**유지 관리:** GitHub에는 열린 이슈가 94개 있으며, 확인한 최신 6개는 기능 제안이었습니다."
+          "**백신 경고:** 개발자의 릴리스 노트(중국어)에는 독립 프로젝트라서 일부 백신이 오탐할 수 있다고 적혀 있습니다. 프로젝트의 릴리스 페이지에서만 내려받으세요."
         ]
       },
       "overview": {
@@ -2576,27 +3235,88 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "방법": "Premium 버전(상업적 사용)",
-            "받는 곳": "[Patreon](https://patreon.com/aaronfeng), README에서 링크. 이번 리뷰에서는 읽지 않음"
+            "받는 곳": "[Patreon](https://patreon.com/aaronfeng), README에서 링크"
           },
           {
             "방법": "변경 기록",
             "받는 곳": "[Change_log.md](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md)"
           }
         ],
-        "note": "설치 단계는 설명되어 있지 않고, README는 압축을 풀고 실행하라고 합니다. 직접 실행하지 않았으므로 첫 설정에 걸리는 시간은 알 수 없습니다."
+        "note": "설치 단계는 설명되어 있지 않고, README는 압축을 풀고 실행하라고 합니다. 릴리스 노트에는 다운로드 파일의 SHA256 값이 공개되어 있습니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "시작하기: 설치 단계",
+        "content": [
+          "**단계는 [README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme)와 [릴리스 노트](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01)를 따릅니다.**"
+        ],
+        "numberedItems": [
+          "최신 릴리스에서 Win64 7z 파일(약 1.5GB)을 내려받습니다.",
+          "SHA256 값을 릴리스 노트의 값과 대조합니다.",
+          "압축을 풀고 실행합니다. 설치 마법사는 설명되어 있지 않습니다.",
+          "홈 탭의 ? 버튼으로 사용 설명서를 엽니다.",
+          "파일을 추가하고 프리셋 또는 엔진과 배율을 골라 시작합니다."
+        ]
+      },
+      "hardware": {
+        "id": "hardware",
+        "title": "하드웨어 요구 사항",
+        "content": [
+          "**Intel, AMD 또는 Nvidia 그래픽이 있는 Windows x64 PC가 필요합니다.**"
+        ],
+        "items": [
+          "개발자는 AMD Radeon RX 550, GeForce RTX 3060·4060, Intel UHD 620에서 테스트했다고 밝힙니다.",
+          "README에 따르면 모든 내장 엔진이 다중 GPU를 지원합니다."
+        ]
       },
       "features": {
         "id": "key-features",
         "title": "로컬 AI와 기능",
         "content": [
-          "**프로젝트 자체의 설명이며 직접 시험하지 않았습니다.**"
+          "**프로젝트 자체의 설명입니다.**"
         ],
         "items": [
           "**엔진.** README에는 Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K, ACNet, RTX Video Super Resolution이 나오고, 2026년 12월 2일부터는 이미지만 처리하는 HAT도 추가되었습니다.",
           "**프레임 보간.** 영상에 프레임을 더하는 엔진으로 RIFE, CAIN, DAIN, IFRNet이 나옵니다.",
-          "**속도.** 변경 기록에 따르면 Turbo Video는 프레임을 파이프라인으로 바로 흘려 보내 Real-ESRGAN 영상 확대가 2.2배 빨라집니다. 개발자의 주장이며 확인하지 않았습니다.",
+          "**속도.** 개발자에 따르면 Turbo Video는 프레임을 파이프라인으로 바로 흘려 보내 Real-ESRGAN 영상 확대가 2.2배 빨라집니다.",
           "**하드웨어.** README는 AMD, Nvidia, Intel GPU를 지원하며 AMD RX 550, GeForce RTX 3060과 4060, Intel UHD 620에서 시험했다고 적고 있습니다.",
           "**콘텐츠.** README는 2D 애니메이션과 일상적인 사진·영상을 지원한다고 적고 있습니다."
+        ]
+      },
+      "localModels": {
+        "id": "local-models",
+        "title": "로컬 모델 지원",
+        "content": [
+          "**확대·보간 엔진은 프로그램에 포함되어 있어 Ollama 같은 별도 모델 서버를 쓰지 않습니다.**",
+          "[README](https://github.com/AaronFeng753/Waifu2x-Extension-GUI#readme)는 Waifu2x, SRMD, RealSR, Real-ESRGAN, Real-CUGAN, Anime4K 등과 보간용 RIFE, CAIN, DAIN, IFRNet을 나열하며 아무것도 업로드하지 않는다고 밝힙니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예시",
+        "content": [
+          "**프로젝트에 나온 주요 작업:**"
+        ],
+        "items": [
+          "애니메이션 그림이나 사진을 프리셋으로 확대하기.",
+          "움직이는 GIF, APNG, WebP 확대하기.",
+          "영상을 확대한 뒤 프레임 보간하기.",
+          "Lab 탭에서 사진에 HAT 써 보기(현재는 이미지만).",
+          "이미지와 영상을 하나의 파일 목록에서 일괄 처리하기."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "content": [
+          "**프로젝트 [FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)에서(중국어, 오랫동안 갱신되지 않았다고 표시됨):**"
+        ],
+        "items": [
+          "관리자 권한으로 실행: 드래그 앤 드롭이 작동하지 않습니다.",
+          "특수 문자가 든 파일명이나 폴더: 영문 이름이 가장 잘 호환됩니다.",
+          "투명 PNG의 투명도 손실: 추가 설정에서 알파 채널 자동 감지를 켜세요.",
+          "다중 GPU 처리에 내장 그래픽 포함: 영상 작업이 느려질 수 있습니다.",
+          "출력 파일을 다른 곳에서 찾기: 기본값은 원본 파일 옆에 저장됩니다."
         ]
       },
       "privacy": {
@@ -2608,7 +3328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "PromptQuorum은 네트워크 트래픽이나 내려받은 파일을 검사하지 않았습니다. 확대하는 자료를 처리할 권리가 있는지 확인하세요. 법률 자문이 아닙니다."
+            "text": "확대하는 자료를 처리할 권리가 있는지 확인하세요. 법률 자문이 아닙니다."
           }
         ]
       },
@@ -2642,7 +3362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "핵심 차이": "상용 영상 업스케일러"
           }
         ],
-        "note": "당사 리뷰에서 가져온 짧은 설명이며, 나란히 시험한 제품은 없습니다."
+        "note": "각 프로젝트의 최신 조건을 확인하세요."
       },
       "faq": {
         "id": "faq",
@@ -2658,7 +3378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Mac이나 Linux 버전이 있나요?",
-            "a": "README가 안내하는 것은 Windows x64 패키지이며, macOS나 Linux 빌드는 찾지 못했습니다."
+            "a": "README가 안내하는 것은 Windows x64 패키지입니다. 프로젝트의 오래된 중국어 FAQ에 따르면 Linux나 macOS 버전 계획은 없습니다."
           },
           {
             "q": "애니메이션에도 쓸 수 있나요?",
@@ -2679,7 +3399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[라이선스 파일](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/LICENSE) — 개인 사용만. 2026년 12월 25일 열람",
           "[변경 기록](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/blob/master/Change_log.md) — 3.144.01과 3.143.01 노트",
           "[릴리스 3.144.01](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01) — 안정 버전과 파일",
-          "[릴리스 3.144.16 베타](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — 최신 릴리스"
+          "[릴리스 3.144.16 베타](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta) — 최신 릴리스",
+          "[프로젝트 FAQ](https://github.com/AaronFeng753/Waifu2x-Extension-GUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) — 자주 묻는 문제(중국어), 2027년 1월 1일 확인"
         ]
       },
       "relatedReading": {
@@ -2693,6 +3414,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
-
+  }
 }
