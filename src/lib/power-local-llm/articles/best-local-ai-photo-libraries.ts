@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Searching an Android phone"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "Pictures, PDFs and web pages together"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Suche auf einem Android-Smartphone"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "Bilder, PDFs und Webseiten an einem Ort"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Recherche sur un téléphone Android"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "Images, PDF et pages web réunis"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Androidスマホ内の検索"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "写真、PDF、ウェブページをまとめて管理"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "搜索Android手机"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "图片、PDF和网页一起管理"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Buscar en un móvil Android"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "Imágenes, PDF y páginas web juntos"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Busca em um celular Android"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "Imagens, PDFs e páginas web juntos"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "البحث في هاتف Android"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "الصور وملفات PDF وصفحات الويب معًا"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "media-search",
       "bestFor": "Android 휴대폰 검색"
+    },
+    {
+      "slug": "refto",
+      "bestFor": "사진, PDF, 웹 페이지를 함께 관리"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Best Local AI Photo Library Apps: 8 Picks for Organizing and Searching Photos`,
+    title: `Best Local AI Photo Library Apps: 9 Picks for Organizing and Searching Photos`,
     seoTitle: `Best Local AI Photo Library Apps for Search and Tags`,
-    intro: `Eight apps cover the main ways to organize, search and tag a photo library on your own hardware: ${reviewLink('immich', 'en')}, ${reviewLink('photoprism', 'en')}, ${reviewLink('librephotos', 'en')}, ${reviewLink('digikam', 'en')}, ${reviewLink('ente-photos', 'en')}, ${reviewLink('excire-foto', 'en')}, ${reviewLink('photolife', 'en')} and ${reviewLink('media-search', 'en')}. This list tells you which one to pick for a home server, a desktop computer or an Android phone. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged as photo libraries.`,
-    metaDescription: `Eight apps that organize, search and tag photos on your own computer or server: Immich, PhotoPrism, LibrePhotos, digiKam and more. Price and licence.`,
-    twitterDescription: `Which app should you pick to organize and search your photo library? Eight apps for a home server, a desktop or an Android phone, with price and licence from the app records.`,
+    intro: `Nine apps cover the main ways to organize, search and tag a photo library on your own hardware: ${reviewLink('immich', 'en')}, ${reviewLink('photoprism', 'en')}, ${reviewLink('librephotos', 'en')}, ${reviewLink('digikam', 'en')}, ${reviewLink('ente-photos', 'en')}, ${reviewLink('excire-foto', 'en')}, ${reviewLink('photolife', 'en')}, ${reviewLink('refto', 'en')} and ${reviewLink('media-search', 'en')}. This list tells you which one to pick for a home server, a desktop computer or an Android phone. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged as photo libraries.`,
+    metaDescription: `Nine apps that organize, search and tag photos on your own computer or server: Immich, PhotoPrism, LibrePhotos, digiKam and more. Price and licence.`,
+    twitterDescription: `Which app should you pick to organize and search your photo library? Nine apps for a home server, a desktop or an Android phone, with price and licence from the app records.`,
     audience: `People who want to organize, search and tag their own photo library, including faces and scenes, on a home server, a desktop computer or a phone`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -486,11 +522,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: `What is the best local app to organize and search a photo library?`,
-        answer: `It depends on where the library should live. Immich is the self-hosted pick with iPhone and Android apps, digiKam is the free desktop pick, and Ente Photos is a backup service with optional self-hosting. PhotoPrism and LibrePhotos are the other self-hosted choices, and Excire Foto, PhotoLife and Media Search cover paid desktop use and Android search.`,
+        answer: `It depends on where the library should live. Immich is the self-hosted pick with iPhone and Android apps, digiKam is the free desktop pick, and Ente Photos is a backup service with optional self-hosting. PhotoPrism and LibrePhotos are the other self-hosted choices, and Excire Foto, PhotoLife and Media Search cover paid desktop use and Android search. Refto is another paid choice, for Mac and, in beta, Windows.`,
         bullets: [
           `Home server with phone apps: Immich (free, AGPL-3.0).`,
           `Other self-hosted libraries: PhotoPrism (freemium) and LibrePhotos (free, MIT).`,
-          `Desktop app without a server: digiKam (free; Windows, macOS, Linux), Excire Foto (paid; Windows, macOS) or PhotoLife (paid; Windows).`,
+          `Desktop app without a server: digiKam (free; Windows, macOS, Linux), Excire Foto (paid; Windows, macOS) or PhotoLife (paid; Windows). Also paid: Refto (macOS; Windows beta).`,
           `Backup across devices: Ente Photos (freemium, hybrid). Searching an Android phone: Media Search (free, Apache-2.0).`,
         ],
       },
@@ -506,7 +542,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: Paid Desktop App With Free-Text Search`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: Windows Photo Manager With Face Recognition`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: Free Android App for Search by Meaning`, anchor: 'pick-media-search' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Library for Pictures, PDFs and Web Pages on Mac and Windows`, anchor: 'pick-refto' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Photo Library Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -521,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight photo library apps are picked by where the library lives and what you need to find, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine photo library apps are picked by where the library lives and what you need to find, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A photo library app indexes your pictures so you can browse them by person, place, date or content. “Local” means the indexing and face recognition run on your own computer or server instead of a web service. Some apps also offer hosted backup or optional online parts, so check the Runs column.` },
         ],
         items: [
@@ -529,6 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Free desktop app, no server: ${reviewLink('digikam', 'en')} (Windows, macOS, Linux).`,
           `Backup across devices: ${reviewLink('ente-photos', 'en')}. Paid desktop apps: ${reviewLink('excire-foto', 'en')} (Windows, macOS) and ${reviewLink('photolife', 'en')} (Windows).`,
           `Android search by meaning: ${reviewLink('media-search', 'en')}.`,
+          `A paid library for pictures, PDFs and web pages, on Mac and in beta on Windows: ${reviewLink('refto', 'en')}.`,
           `Face recognition handles data about identifiable people; read Common Mistakes before you switch it on.`,
         ],
       },
@@ -543,6 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Backup across iPhone, Android and desktop, with optional self-hosting:** ${reviewLink('ente-photos', 'en')}.`,
           `**A paid desktop app with free-text search, on Mac or Windows:** ${reviewLink('excire-foto', 'en')}. **Windows only, with face recognition:** ${reviewLink('photolife', 'en')}.`,
           `**Finding files on an Android phone by meaning:** ${reviewLink('media-search', 'en')}.`,
+          `**One library for pictures, PDFs and web pages, on Mac and in beta on Windows:** ${reviewLink('refto', 'en')}.`,
           `**More options in the table:** ${reviewLink('mylio-photos', 'en')} (phone and desktop apps), ${reviewLink('tonfotos', 'en')} and ${reviewLink('pictopy', 'en')} (desktop) and ${reviewLink('facet', 'en')} (self-hosted scoring and culling).`,
           `**One operating system only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) and [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
@@ -619,9 +658,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a full library with backup or a desktop version: it is Android only, and its README describes search, not backup. It installs from a GitHub APK or Obtainium.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Library for Pictures, PDFs and Web Pages on Mac and Windows`,
+        content: [
+          `**Refto is a paid, closed-source library for Mac and, in beta, Windows that keeps pictures, videos, audio, PDFs and web pages together and finds them by what they show and say.** The [download page](https://refto.one/app/download) lists macOS 15 or later on Apple silicon and, as a beta, Windows 10 (2004 or later) or 11, 64-bit. According to the [maker’s site](https://refto.one), the AI runs on your computer by default and the library stays there. Its [privacy policy](https://refto.one/privacy) describes an optional Cloud AI (beta) that is off until you turn it on and then sends scaled-down copies of the items you choose to a cloud service. The [pricing page](https://refto.one/app/pricing) lists a 15-day free trial on each computer, then a one-time purchase with updates included.`,
+          `${factsLine('refto', 'en', LABELS.en)}`,
+          `Skip it if you need face or people search, a phone app, Linux or an Intel Mac: the maker’s pages do not mention face recognition and list no phone app, Linux build or Intel Mac build. The maker says the Windows installer is not code-signed yet, so Windows may warn you, and the download needs a free account.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -630,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `How to Choose`,
         items: [
-          `**Start with where the library should live.** Immich, PhotoPrism and LibrePhotos are server apps; digiKam, Excire Foto and PhotoLife install on a computer; Media Search lives on an Android phone.`,
+          `**Start with where the library should live.** Immich, PhotoPrism and LibrePhotos are server apps; digiKam, Excire Foto, PhotoLife and Refto install on a computer; Media Search lives on an Android phone.`,
           `**Decide how photos get in.** Phone backup needs an app on the phone: Immich and Ente Photos list one. Desktop apps work with the folders and drives of that computer.`,
           `**Separate the kinds of search.** Face grouping, free-text search by description, labels and tags are different features: read the pick’s line above.`,
           `**Check where the work happens.** The Runs column in the table shows Local or Hybrid. Hybrid apps can also use hosted services.`,
@@ -668,12 +716,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local app to organize a photo library?`, a: `It depends on where the library should live. Immich suits a home server with iPhone and Android apps, digiKam suits a free desktop setup on Windows, macOS or Linux, and Ente Photos suits backup across devices. The other picks cover paid desktop apps, more self-hosted libraries and Android search.` },
-          { q: `Which of these apps are free?`, a: `Immich, LibrePhotos, digiKam and Media Search are listed as free. PhotoPrism and Ente Photos are freemium, with a free edition or tier and paid options. Excire Foto and PhotoLife are paid and offer a free trial, according to their makers; check each review for limits and optional paid parts.` },
+          { q: `Which of these apps are free?`, a: `Immich, LibrePhotos, digiKam and Media Search are listed as free. PhotoPrism and Ente Photos are freemium, with a free edition or tier and paid options. Excire Foto and PhotoLife are paid and offer a free trial, according to their makers; check each review for limits and optional paid parts. Refto is paid too, with a 15-day free trial and then a one-time purchase, according to its site.` },
           { q: `Which apps have iPhone or Android apps?`, a: `Immich and Ente Photos have iPhone and Android apps, and Media Search is an Android app. For LibrePhotos, check the documentation for phone-app support, and PhotoPrism’s home page points to its developer guide for mobile apps. The Platforms column in the table shows which tagged apps list iOS or Android.` },
-          { q: `Do I need a server to use these apps?`, a: `Not for all of them. Immich, PhotoPrism and LibrePhotos are server apps; PhotoPrism’s site, for example, lists guides for Docker, Raspberry Pi and Synology NAS. digiKam, Excire Foto and PhotoLife install on a computer, and Media Search runs on an Android phone.` },
-          { q: `Which apps recognize faces?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto and PhotoLife list face or people features on their makers’ pages. Media Search’s README describes search by meaning, not face recognition. Face grouping handles data about identifiable people, so read Common Mistakes before you switch it on.` },
-          { q: `Can I search photos by describing them?`, a: `Several can. Immich lists CLIP search, LibrePhotos uses OpenCLIP for semantic search, Excire Foto lists free-text content search, Ente Photos lists semantic search, and Media Search finds files by meaning with an on-device model. PhotoPrism labels pictures by content and location, and digiKam lists AI-driven tagging.` },
-          { q: `Does local mean my photos stay on my own machine?`, a: `Not automatically. The Runs column shows Local or Hybrid, and a hybrid app such as Ente Photos can use the maker’s hosted service unless you host it yourself. Check where the library and the backup are stored before you add private photos.` },
+          { q: `Do I need a server to use these apps?`, a: `Not for all of them. Immich, PhotoPrism and LibrePhotos are server apps; PhotoPrism’s site, for example, lists guides for Docker, Raspberry Pi and Synology NAS. digiKam, Excire Foto, PhotoLife and Refto install on a computer, and Media Search runs on an Android phone.` },
+          { q: `Which apps recognize faces?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto and PhotoLife list face or people features on their makers’ pages. Media Search’s README describes search by meaning, not face recognition. Face grouping handles data about identifiable people, so read Common Mistakes before you switch it on. The maker’s pages for Refto do not mention face recognition.` },
+          { q: `Can I search photos by describing them?`, a: `Several can. Immich lists CLIP search, LibrePhotos uses OpenCLIP for semantic search, Excire Foto lists free-text content search, Ente Photos lists semantic search, and Media Search finds files by meaning with an on-device model. PhotoPrism labels pictures by content and location, and digiKam lists AI-driven tagging. Refto says it finds pictures by what they show, with models that run on your computer by default.` },
+          { q: `Does local mean my photos stay on my own machine?`, a: `Not automatically. The Runs column shows Local or Hybrid, and a hybrid app such as Ente Photos can use the maker’s hosted service unless you host it yourself. Check where the library and the backup are stored before you add private photos. According to its privacy policy, Refto has an optional Cloud AI that is off until you turn it on.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
         ],
       },
@@ -682,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Sources`,
         items: [
           `Each app’s official website, README or documentation, linked from its PromptQuorum review.`,
-          `Pages read for this list: [Immich README](https://github.com/immich-app/immich) and [quick start](https://docs.immich.app/overview/quick-start), [PhotoPrism editions](https://www.photoprism.app/editions) and [README](https://github.com/photoprism/photoprism), [LibrePhotos documentation](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [Ente README](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) and [Media Search README](https://github.com/sohamw03/media-search).`,
+          `Pages read for this list: [Immich README](https://github.com/immich-app/immich) and [quick start](https://docs.immich.app/overview/quick-start), [PhotoPrism editions](https://www.photoprism.app/editions) and [README](https://github.com/photoprism/photoprism), [LibrePhotos documentation](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [Ente README](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) and [Media Search README](https://github.com/sohamw03/media-search). Pages read for Refto: [website](https://refto.one), [download page](https://refto.one/app/download), [pricing](https://refto.one/app/pricing) and [privacy policy](https://refto.one/privacy).`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
         ],
       },
@@ -703,8 +751,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Photo Library Apps: 8 Picks for Organizing and Searching Photos`,
-      description: `Eight apps that organize, search and tag photos on your own computer or server: Immich, PhotoPrism, LibrePhotos, digiKam and more. Price and licence.`,
+      headline: `Best Local AI Photo Library Apps: 9 Picks for Organizing and Searching Photos`,
+      description: `Nine apps that organize, search and tag photos on your own computer or server: Immich, PhotoPrism, LibrePhotos, digiKam and more. Price and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -724,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Photo Library Apps: 8 Picks for Organizing and Searching Photos`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Photo Library Apps: 9 Picks for Organizing and Searching Photos`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -736,11 +784,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Beste lokale KI-Fotoverwaltung: 8 Empfehlungen zum Ordnen und Durchsuchen von Fotos`,
+    title: `Beste lokale KI-Fotoverwaltung: 9 Empfehlungen zum Ordnen und Durchsuchen von Fotos`,
     seoTitle: `Beste Fotoverwaltung mit lokaler KI für Suche und Tags`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, eine Fotobibliothek auf eigener Hardware zu ordnen, zu durchsuchen und zu taggen: ${reviewLink('immich', 'de')}, ${reviewLink('photoprism', 'de')}, ${reviewLink('librephotos', 'de')}, ${reviewLink('digikam', 'de')}, ${reviewLink('ente-photos', 'de')}, ${reviewLink('excire-foto', 'de')}, ${reviewLink('photolife', 'de')} und ${reviewLink('media-search', 'de')}. Diese Liste sagt Ihnen, welche Sie für einen Heimserver, einen Desktop-Computer oder ein Android-Smartphone wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps auf, die als Fotobibliothek markiert sind.`,
-    metaDescription: `Acht Apps, die Fotos auf Ihrem eigenen Computer oder Server ordnen, durchsuchen und taggen: Immich, PhotoPrism, LibrePhotos, digiKam u. a. Preis, Lizenz.`,
-    twitterDescription: `Welche App passt zu Ihrer Fotobibliothek? Acht Apps für Heimserver, Desktop oder Android-Smartphone, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, eine Fotobibliothek auf eigener Hardware zu ordnen, zu durchsuchen und zu taggen: ${reviewLink('immich', 'de')}, ${reviewLink('photoprism', 'de')}, ${reviewLink('librephotos', 'de')}, ${reviewLink('digikam', 'de')}, ${reviewLink('ente-photos', 'de')}, ${reviewLink('excire-foto', 'de')}, ${reviewLink('photolife', 'de')}, ${reviewLink('refto', 'de')} und ${reviewLink('media-search', 'de')}. Diese Liste sagt Ihnen, welche Sie für einen Heimserver, einen Desktop-Computer oder ein Android-Smartphone wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps auf, die als Fotobibliothek markiert sind.`,
+    metaDescription: `Neun Apps, die Fotos auf Ihrem eigenen Computer oder Server ordnen, durchsuchen und taggen: Immich, PhotoPrism, LibrePhotos, digiKam u. a. Preis, Lizenz.`,
+    twitterDescription: `Welche App passt zu Ihrer Fotobibliothek? Neun Apps für Heimserver, Desktop oder Android-Smartphone, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die ihre eigene Fotobibliothek samt Gesichtern und Motiven auf einem Heimserver, einem Desktop-Computer oder einem Smartphone ordnen, durchsuchen und taggen möchten`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -760,11 +808,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: `Welche lokale App eignet sich am besten, um eine Fotobibliothek zu ordnen und zu durchsuchen?`,
-        answer: `Das hängt davon ab, wo die Bibliothek liegen soll. Immich ist die selbst gehostete Wahl mit iPhone- und Android-Apps, digiKam die kostenlose Desktop-Wahl, und Ente Photos ist ein Backup-Dienst, den Sie auch selbst hosten können. PhotoPrism und LibrePhotos sind weitere selbst gehostete Optionen; Excire Foto, PhotoLife und Media Search decken kostenpflichtige Desktop-Nutzung und die Suche auf Android ab.`,
+        answer: `Das hängt davon ab, wo die Bibliothek liegen soll. Immich ist die selbst gehostete Wahl mit iPhone- und Android-Apps, digiKam die kostenlose Desktop-Wahl, und Ente Photos ist ein Backup-Dienst, den Sie auch selbst hosten können. PhotoPrism und LibrePhotos sind weitere selbst gehostete Optionen; Excire Foto, PhotoLife und Media Search decken kostenpflichtige Desktop-Nutzung und die Suche auf Android ab. Refto ist eine weitere kostenpflichtige Wahl für Mac und, als Beta, Windows.`,
         bullets: [
           `Heimserver mit Smartphone-Apps: Immich (kostenlos, AGPL-3.0).`,
           `Weitere selbst gehostete Bibliotheken: PhotoPrism (Freemium) und LibrePhotos (kostenlos, MIT).`,
-          `Desktop-App ohne Server: digiKam (kostenlos; Windows, macOS, Linux), Excire Foto (kostenpflichtig; Windows, macOS) oder PhotoLife (kostenpflichtig; Windows).`,
+          `Desktop-App ohne Server: digiKam (kostenlos; Windows, macOS, Linux), Excire Foto (kostenpflichtig; Windows, macOS) oder PhotoLife (kostenpflichtig; Windows). Ebenfalls kostenpflichtig: Refto (macOS; Windows als Beta).`,
           `Backup über mehrere Geräte: Ente Photos (Freemium, hybrid). Suche auf einem Android-Smartphone: Media Search (kostenlos, Apache-2.0).`,
         ],
       },
@@ -780,7 +828,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: Kostenpflichtige Desktop-App mit Freitextsuche`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: Windows-Foto-Verwaltung mit Gesichtserkennung`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: Kostenlose Android-App für die Suche nach Bedeutung`, anchor: 'pick-media-search' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Bibliothek für Bilder, PDFs und Webseiten auf Mac und Windows`, anchor: 'pick-refto' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Fotobibliotheks-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -795,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Fotobibliotheks-Apps, danach ausgewählt, wo die Bibliothek liegt und was Sie finden möchten; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Fotobibliotheks-Apps, danach ausgewählt, wo die Bibliothek liegt und was Sie finden möchten; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Eine Fotobibliotheks-App indexiert Ihre Bilder, sodass Sie sie nach Person, Ort, Datum oder Inhalt durchsuchen können. „Lokal“ heißt, dass Indexierung und Gesichtserkennung auf Ihrem eigenen Computer oder Server laufen statt in einem Webdienst. Manche Apps bieten zusätzlich gehostetes Backup oder optionale Online-Teile; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -803,6 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Kostenlose Desktop-App ohne Server: ${reviewLink('digikam', 'de')} (Windows, macOS, Linux).`,
           `Backup über mehrere Geräte: ${reviewLink('ente-photos', 'de')}. Kostenpflichtige Desktop-Apps: ${reviewLink('excire-foto', 'de')} (Windows, macOS) und ${reviewLink('photolife', 'de')} (Windows).`,
           `Android-Suche nach Bedeutung: ${reviewLink('media-search', 'de')}.`,
+          `Eine kostenpflichtige Bibliothek für Bilder, PDFs und Webseiten, auf dem Mac und als Beta unter Windows: ${reviewLink('refto', 'de')}.`,
           `Gesichtserkennung verarbeitet Daten über identifizierbare Personen; lesen Sie „Häufige Fehler“, bevor Sie sie einschalten.`,
         ],
       },
@@ -817,6 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Backup über iPhone, Android und Desktop, mit optionalem Selbst-Hosting:** ${reviewLink('ente-photos', 'de')}.`,
           `**Kostenpflichtige Desktop-App mit Freitextsuche, für Mac oder Windows:** ${reviewLink('excire-foto', 'de')}. **Nur Windows, mit Gesichtserkennung:** ${reviewLink('photolife', 'de')}.`,
           `**Dateien auf einem Android-Smartphone nach Bedeutung finden:** ${reviewLink('media-search', 'de')}.`,
+          `**Eine Bibliothek für Bilder, PDFs und Webseiten, auf dem Mac und als Beta unter Windows:** ${reviewLink('refto', 'de')}.`,
           `**Weitere Optionen in der Tabelle:** ${reviewLink('mylio-photos', 'de')} (Smartphone- und Desktop-Apps), ${reviewLink('tonfotos', 'de')} und ${reviewLink('pictopy', 'de')} (Desktop) sowie ${reviewLink('facet', 'de')} (selbst gehostetes Bewerten und Aussortieren).`,
           `**Nur ein Betriebssystem:** Für [Mac](/de/power-local-llm/best-local-ai-photo-libraries-for-mac) und [Windows](/de/power-local-llm/best-local-ai-photo-libraries-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
@@ -893,9 +944,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine vollständige Bibliothek mit Backup oder eine Desktop-Version wollen: Es gibt sie nur für Android, und die README beschreibt Suche, kein Backup. Installiert wird per GitHub-APK oder Obtainium.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Bibliothek für Bilder, PDFs und Webseiten auf Mac und Windows`,
+        content: [
+          `**Refto ist eine kostenpflichtige Closed-Source-Bibliothek für Mac und, als Beta, Windows, die Bilder, Videos, Audio, PDFs und Webseiten zusammenhält und sie nach dem findet, was sie zeigen und sagen.** Die [Downloadseite](https://refto.one/app/download) nennt macOS 15 oder neuer auf Apple Silicon und, als Beta, Windows 10 (ab 2004) oder 11 mit 64 Bit. Laut der [Website des Herstellers](https://refto.one) läuft die KI standardmäßig auf Ihrem Computer, und die Bibliothek bleibt dort. Die [Datenschutzerklärung](https://refto.one/privacy) beschreibt eine optionale Cloud AI (Beta), die aus ist, bis Sie sie einschalten, und dann verkleinerte Kopien der von Ihnen gewählten Inhalte an einen Cloud-Dienst sendet. Die [Preisseite](https://refto.one/app/pricing) nennt 15 Tage kostenlose Testzeit pro Computer, danach einen Einmalkauf mit enthaltenen Updates.`,
+          `${factsLine('refto', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Gesichts- oder Personensuche, eine Smartphone-App, Linux oder einen Intel-Mac brauchen: Die Seiten des Herstellers erwähnen keine Gesichtserkennung und nennen weder eine Smartphone-App noch eine Version für Linux oder Intel-Macs. Laut Hersteller ist der Windows-Installer noch nicht codesigniert, sodass Windows warnen kann, und für den Download ist ein kostenloses Konto nötig.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -904,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `So wählen Sie`,
         items: [
-          `**Beginnen Sie damit, wo die Bibliothek liegen soll.** Immich, PhotoPrism und LibrePhotos sind Server-Apps; digiKam, Excire Foto und PhotoLife installieren Sie auf einem Computer; Media Search läuft auf einem Android-Smartphone.`,
+          `**Beginnen Sie damit, wo die Bibliothek liegen soll.** Immich, PhotoPrism und LibrePhotos sind Server-Apps; digiKam, Excire Foto, PhotoLife und Refto installieren Sie auf einem Computer; Media Search läuft auf einem Android-Smartphone.`,
           `**Klären Sie, wie die Fotos hineinkommen.** Ein Smartphone-Backup braucht eine App auf dem Smartphone: Immich und Ente Photos nennen eine. Desktop-Apps arbeiten mit den Ordnern und Laufwerken dieses Computers.`,
           `**Unterscheiden Sie die Arten der Suche.** Gesichtsgruppierung, Freitextsuche per Beschreibung sowie Labels und Tags sind verschiedene Funktionen: Lesen Sie die Zeile der jeweiligen Empfehlung.`,
           `**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ in der Tabelle zeigt Lokal oder Hybrid. Hybride Apps können zusätzlich gehostete Dienste nutzen.`,
@@ -942,12 +1002,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche lokale App eignet sich am besten, um eine Fotobibliothek zu ordnen?`, a: `Das hängt davon ab, wo die Bibliothek liegen soll. Immich passt zu einem Heimserver mit iPhone- und Android-Apps, digiKam zu einer kostenlosen Desktop-Lösung unter Windows, macOS oder Linux, und Ente Photos zu einem Backup über mehrere Geräte. Die übrigen Empfehlungen decken kostenpflichtige Desktop-Apps, weitere selbst gehostete Bibliotheken und die Suche auf Android ab.` },
-          { q: `Welche dieser Apps sind kostenlos?`, a: `Immich, LibrePhotos, digiKam und Media Search sind als kostenlos eingetragen. PhotoPrism und Ente Photos sind Freemium, mit kostenloser Edition bzw. kostenlosem Tarif und kostenpflichtigen Optionen. Excire Foto und PhotoLife sind kostenpflichtig und bieten laut ihren Herstellern eine kostenlose Testversion; lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt.` },
+          { q: `Welche dieser Apps sind kostenlos?`, a: `Immich, LibrePhotos, digiKam und Media Search sind als kostenlos eingetragen. PhotoPrism und Ente Photos sind Freemium, mit kostenloser Edition bzw. kostenlosem Tarif und kostenpflichtigen Optionen. Excire Foto und PhotoLife sind kostenpflichtig und bieten laut ihren Herstellern eine kostenlose Testversion; lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. Auch Refto ist kostenpflichtig, laut Website mit 15 Tagen Testzeit und danach einem Einmalkauf.` },
           { q: `Welche Apps gibt es für iPhone oder Android?`, a: `Immich und Ente Photos haben iPhone- und Android-Apps, und Media Search ist eine Android-App. Ob LibrePhotos eine Smartphone-App hat, steht in der Dokumentation, und die Startseite von PhotoPrism verweist für mobile Apps auf den Entwicklerleitfaden. Die Spalte „Plattformen“ der Tabelle zeigt, welche markierten Apps iOS oder Android nennen.` },
-          { q: `Brauche ich einen Server, um diese Apps zu nutzen?`, a: `Nicht bei allen. Immich, PhotoPrism und LibrePhotos sind Server-Apps; die Website von PhotoPrism führt zum Beispiel Anleitungen für Docker, Raspberry Pi und Synology NAS auf. digiKam, Excire Foto und PhotoLife installieren Sie auf einem Computer, und Media Search läuft auf einem Android-Smartphone.` },
-          { q: `Welche Apps erkennen Gesichter?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto und PhotoLife nennen Gesichts- oder Personenfunktionen auf den Seiten ihrer Hersteller. Die README von Media Search beschreibt Suche nach Bedeutung, keine Gesichtserkennung. Die Gruppierung von Gesichtern verarbeitet Daten über identifizierbare Personen; lesen Sie „Häufige Fehler“, bevor Sie sie einschalten.` },
-          { q: `Kann ich Fotos suchen, indem ich sie beschreibe?`, a: `Mehrere können das. Immich nennt die CLIP-Suche, LibrePhotos nutzt OpenCLIP für die semantische Suche, Excire Foto nennt eine Freitext-Inhaltssuche, Ente Photos eine semantische Suche, und Media Search findet Dateien mit einem Modell auf dem Gerät nach Bedeutung. PhotoPrism beschriftet Bilder nach Inhalt und Ort, und digiKam nennt KI-gestütztes Taggen.` },
-          { q: `Heißt lokal, dass meine Fotos auf meinem eigenen Gerät bleiben?`, a: `Nicht automatisch. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App wie Ente Photos kann den gehosteten Dienst des Herstellers nutzen, sofern Sie ihn nicht selbst hosten. Prüfen Sie, wo Bibliothek und Backup liegen, bevor Sie private Fotos hinzufügen.` },
+          { q: `Brauche ich einen Server, um diese Apps zu nutzen?`, a: `Nicht bei allen. Immich, PhotoPrism und LibrePhotos sind Server-Apps; die Website von PhotoPrism führt zum Beispiel Anleitungen für Docker, Raspberry Pi und Synology NAS auf. digiKam, Excire Foto, PhotoLife und Refto installieren Sie auf einem Computer, und Media Search läuft auf einem Android-Smartphone.` },
+          { q: `Welche Apps erkennen Gesichter?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto und PhotoLife nennen Gesichts- oder Personenfunktionen auf den Seiten ihrer Hersteller. Die README von Media Search beschreibt Suche nach Bedeutung, keine Gesichtserkennung. Die Gruppierung von Gesichtern verarbeitet Daten über identifizierbare Personen; lesen Sie „Häufige Fehler“, bevor Sie sie einschalten. Die Herstellerseiten von Refto erwähnen keine Gesichtserkennung.` },
+          { q: `Kann ich Fotos suchen, indem ich sie beschreibe?`, a: `Mehrere können das. Immich nennt die CLIP-Suche, LibrePhotos nutzt OpenCLIP für die semantische Suche, Excire Foto nennt eine Freitext-Inhaltssuche, Ente Photos eine semantische Suche, und Media Search findet Dateien mit einem Modell auf dem Gerät nach Bedeutung. PhotoPrism beschriftet Bilder nach Inhalt und Ort, und digiKam nennt KI-gestütztes Taggen. Refto findet laut Hersteller Bilder nach dem, was sie zeigen, mit Modellen, die standardmäßig auf Ihrem Computer laufen.` },
+          { q: `Heißt lokal, dass meine Fotos auf meinem eigenen Gerät bleiben?`, a: `Nicht automatisch. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App wie Ente Photos kann den gehosteten Dienst des Herstellers nutzen, sofern Sie ihn nicht selbst hosten. Prüfen Sie, wo Bibliothek und Backup liegen, bevor Sie private Fotos hinzufügen. Laut Datenschutzerklärung hat Refto eine optionale Cloud AI, die aus ist, bis Sie sie einschalten.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
       },
@@ -956,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Quellen`,
         items: [
           `Website, README oder Dokumentation jeder App, verlinkt in der jeweiligen PromptQuorum-Rezension.`,
-          `Für diese Liste gelesene Seiten: [Immich-README](https://github.com/immich-app/immich) und [Schnellstart](https://docs.immich.app/overview/quick-start), [PhotoPrism-Editionen](https://www.photoprism.app/editions) und [README](https://github.com/photoprism/photoprism), [LibrePhotos-Dokumentation](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [Ente-README](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) und [Media-Search-README](https://github.com/sohamw03/media-search).`,
+          `Für diese Liste gelesene Seiten: [Immich-README](https://github.com/immich-app/immich) und [Schnellstart](https://docs.immich.app/overview/quick-start), [PhotoPrism-Editionen](https://www.photoprism.app/editions) und [README](https://github.com/photoprism/photoprism), [LibrePhotos-Dokumentation](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [Ente-README](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) und [Media-Search-README](https://github.com/sohamw03/media-search). Für Refto gelesene Seiten: [Website](https://refto.one), [Downloadseite](https://refto.one/app/download), [Preise](https://refto.one/app/pricing) und [Datenschutzerklärung](https://refto.one/privacy).`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
         ],
       },
@@ -977,8 +1037,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Fotoverwaltung: 8 Empfehlungen zum Ordnen und Durchsuchen von Fotos`,
-      description: `Acht Apps, die Fotos auf Ihrem eigenen Computer oder Server ordnen, durchsuchen und taggen: Immich, PhotoPrism, LibrePhotos, digiKam u. a. Preis, Lizenz.`,
+      headline: `Beste lokale KI-Fotoverwaltung: 9 Empfehlungen zum Ordnen und Durchsuchen von Fotos`,
+      description: `Neun Apps, die Fotos auf Ihrem eigenen Computer oder Server ordnen, durchsuchen und taggen: Immich, PhotoPrism, LibrePhotos, digiKam u. a. Preis, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -998,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Fotoverwaltung: 8 Empfehlungen zum Ordnen und Durchsuchen von Fotos`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Fotoverwaltung: 9 Empfehlungen zum Ordnen und Durchsuchen von Fotos`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -1010,11 +1070,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Meilleures photothèques IA locales : 8 choix pour classer et rechercher vos photos`,
+    title: `Meilleures photothèques IA locales : 9 choix pour classer et rechercher vos photos`,
     seoTitle: `Meilleures photothèques IA locales : recherche et tags`,
-    intro: `Huit applications couvrent les principales façons de classer, rechercher et taguer une photothèque sur votre propre matériel : ${reviewLink('immich', 'fr')}, ${reviewLink('photoprism', 'fr')}, ${reviewLink('librephotos', 'fr')}, ${reviewLink('digikam', 'fr')}, ${reviewLink('ente-photos', 'fr')}, ${reviewLink('excire-foto', 'fr')}, ${reviewLink('photolife', 'fr')} et ${reviewLink('media-search', 'fr')}. Cette liste vous dit laquelle choisir pour un serveur domestique, un ordinateur de bureau ou un téléphone Android. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final recense les ${N} applications classées comme photothèques.`,
-    metaDescription: `Huit applications pour classer, rechercher et taguer vos photos sur votre ordinateur ou serveur : Immich, PhotoPrism, LibrePhotos, digiKam… Prix, licence.`,
-    twitterDescription: `Quelle application choisir pour votre photothèque ? Huit applications pour serveur domestique, ordinateur ou téléphone Android, avec prix et licence tirés des fiches.`,
+    intro: `Neuf applications couvrent les principales façons de classer, rechercher et taguer une photothèque sur votre propre matériel : ${reviewLink('immich', 'fr')}, ${reviewLink('photoprism', 'fr')}, ${reviewLink('librephotos', 'fr')}, ${reviewLink('digikam', 'fr')}, ${reviewLink('ente-photos', 'fr')}, ${reviewLink('excire-foto', 'fr')}, ${reviewLink('photolife', 'fr')}, ${reviewLink('refto', 'fr')} et ${reviewLink('media-search', 'fr')}. Cette liste vous dit laquelle choisir pour un serveur domestique, un ordinateur de bureau ou un téléphone Android. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final recense les ${N} applications classées comme photothèques.`,
+    metaDescription: `Neuf applications pour classer, rechercher et taguer vos photos sur votre ordinateur ou serveur : Immich, PhotoPrism, LibrePhotos, digiKam… Prix, licence.`,
+    twitterDescription: `Quelle application choisir pour votre photothèque ? Neuf applications pour serveur domestique, ordinateur ou téléphone Android, avec prix et licence tirés des fiches.`,
     audience: `Les personnes qui veulent classer, rechercher et taguer leur propre photothèque, visages et sujets compris, sur un serveur domestique, un ordinateur ou un téléphone`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1034,11 +1094,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: `Quelle est la meilleure application locale pour classer et rechercher une photothèque ?`,
-        answer: `Cela dépend de l’endroit où la photothèque doit vivre. Immich est le choix auto-hébergé avec des applications iPhone et Android, digiKam le choix gratuit pour ordinateur, et Ente Photos un service de sauvegarde que vous pouvez aussi héberger vous-même. PhotoPrism et LibrePhotos sont les autres options auto-hébergées, et Excire Foto, PhotoLife et Media Search couvrent le bureau payant et la recherche sur Android.`,
+        answer: `Cela dépend de l’endroit où la photothèque doit vivre. Immich est le choix auto-hébergé avec des applications iPhone et Android, digiKam le choix gratuit pour ordinateur, et Ente Photos un service de sauvegarde que vous pouvez aussi héberger vous-même. PhotoPrism et LibrePhotos sont les autres options auto-hébergées, et Excire Foto, PhotoLife et Media Search couvrent le bureau payant et la recherche sur Android. Refto est un autre choix payant, pour Mac et, en bêta, Windows.`,
         bullets: [
           `Serveur domestique avec applications mobiles : Immich (gratuit, AGPL-3.0).`,
           `Autres photothèques auto-hébergées : PhotoPrism (freemium) et LibrePhotos (gratuit, MIT).`,
-          `Application de bureau sans serveur : digiKam (gratuit ; Windows, macOS, Linux), Excire Foto (payant ; Windows, macOS) ou PhotoLife (payant ; Windows).`,
+          `Application de bureau sans serveur : digiKam (gratuit ; Windows, macOS, Linux), Excire Foto (payant ; Windows, macOS) ou PhotoLife (payant ; Windows). Aussi payant : Refto (macOS ; bêta sous Windows).`,
           `Sauvegarde entre appareils : Ente Photos (freemium, hybride). Recherche sur un téléphone Android : Media Search (gratuit, Apache-2.0).`,
         ],
       },
@@ -1054,7 +1114,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: Application de bureau payante avec recherche en texte libre`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: Gestionnaire de photos Windows avec reconnaissance faciale`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: Application Android gratuite pour chercher par le sens`, anchor: 'pick-media-search' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Photothèque pour images, PDF et pages web sur Mac et Windows`, anchor: 'pick-refto' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de photothèque du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1069,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de photothèque choisies selon l’endroit où vit la photothèque et ce que vous cherchez, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applications de photothèque choisies selon l’endroit où vit la photothèque et ce que vous cherchez, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Une application de photothèque indexe vos images pour que vous puissiez les parcourir par personne, lieu, date ou contenu. « Local » signifie que l’indexation et la reconnaissance des visages tournent sur votre propre ordinateur ou serveur plutôt que sur un service web. Certaines applications proposent aussi une sauvegarde hébergée ou des éléments en ligne optionnels ; vérifiez donc la colonne Exécution.` },
         ],
         items: [
@@ -1077,6 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Application de bureau gratuite, sans serveur : ${reviewLink('digikam', 'fr')} (Windows, macOS, Linux).`,
           `Sauvegarde entre appareils : ${reviewLink('ente-photos', 'fr')}. Applications de bureau payantes : ${reviewLink('excire-foto', 'fr')} (Windows, macOS) et ${reviewLink('photolife', 'fr')} (Windows).`,
           `Recherche par le sens sur Android : ${reviewLink('media-search', 'fr')}.`,
+          `Une photothèque payante pour images, PDF et pages web, sur Mac et en bêta sous Windows : ${reviewLink('refto', 'fr')}.`,
           `La reconnaissance faciale traite des données sur des personnes identifiables ; lisez Erreurs fréquentes avant de l’activer.`,
         ],
       },
@@ -1091,6 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Sauvegarde entre iPhone, Android et ordinateur, avec auto-hébergement possible :** ${reviewLink('ente-photos', 'fr')}.`,
           `**Application de bureau payante avec recherche en texte libre, sur Mac ou Windows :** ${reviewLink('excire-foto', 'fr')}. **Windows seulement, avec reconnaissance faciale :** ${reviewLink('photolife', 'fr')}.`,
           `**Retrouver des fichiers sur un téléphone Android par le sens :** ${reviewLink('media-search', 'fr')}.`,
+          `**Une bibliothèque pour images, PDF et pages web, sur Mac et en bêta sous Windows :** ${reviewLink('refto', 'fr')}.`,
           `**D’autres options dans le tableau :** ${reviewLink('mylio-photos', 'fr')} (applications mobiles et de bureau), ${reviewLink('tonfotos', 'fr')} et ${reviewLink('pictopy', 'fr')} (bureau) ainsi que ${reviewLink('facet', 'fr')} (notation et tri auto-hébergés).`,
           `**Un seul système :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-ai-photo-libraries-for-mac) et [Windows](/fr/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
@@ -1167,9 +1230,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une photothèque complète avec sauvegarde ou une version pour ordinateur : elle n’existe que sur Android, et son README décrit la recherche, pas la sauvegarde. Elle s’installe par un APK GitHub ou Obtainium.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Photothèque pour images, PDF et pages web sur Mac et Windows`,
+        content: [
+          `**Refto est une photothèque payante à code fermé pour Mac et, en bêta, Windows qui réunit images, vidéos, audio, PDF et pages web et les retrouve d’après ce qu’ils montrent et disent.** La [page de téléchargement](https://refto.one/app/download) indique macOS 15 ou ultérieur sur puce Apple et, en bêta, Windows 10 (à partir de la 2004) ou 11 en 64 bits. Selon le [site de l’éditeur](https://refto.one), l’IA s’exécute par défaut sur votre ordinateur et la bibliothèque y reste. Sa [politique de confidentialité](https://refto.one/privacy) décrit une Cloud AI facultative (bêta), désactivée tant que vous ne l’activez pas, qui envoie alors des copies réduites des éléments choisis à un service cloud. La [page des tarifs](https://refto.one/app/pricing) mentionne un essai gratuit de 15 jours par ordinateur, puis un achat unique avec mises à jour incluses.`,
+          `${factsLine('refto', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous avez besoin d’une recherche par visage ou par personne, d’une application mobile, de Linux ou d’un Mac Intel : les pages de l’éditeur ne mentionnent pas la reconnaissance des visages et n’indiquent ni application mobile, ni version Linux ou Mac Intel. L’éditeur indique que l’installeur Windows n’est pas encore signé, si bien que Windows peut vous avertir, et le téléchargement demande un compte gratuit.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1178,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Comment choisir`,
         items: [
-          `**Commencez par l’endroit où la photothèque doit vivre.** Immich, PhotoPrism et LibrePhotos sont des applications serveur ; digiKam, Excire Foto et PhotoLife s’installent sur un ordinateur ; Media Search vit sur un téléphone Android.`,
+          `**Commencez par l’endroit où la photothèque doit vivre.** Immich, PhotoPrism et LibrePhotos sont des applications serveur ; digiKam, Excire Foto, PhotoLife et Refto s’installent sur un ordinateur ; Media Search vit sur un téléphone Android.`,
           `**Décidez comment les photos arrivent.** La sauvegarde d’un téléphone exige une application sur le téléphone : Immich et Ente Photos en proposent une. Les applications de bureau travaillent avec les dossiers et disques de cet ordinateur.`,
           `**Distinguez les types de recherche.** Le regroupement des visages, la recherche en texte libre par description, les étiquettes et les tags sont des fonctions différentes : lisez la ligne du choix concerné.`,
           `**Vérifiez où le travail s’effectue.** La colonne Exécution du tableau indique Local ou Hybride. Les applications hybrides peuvent aussi utiliser des services hébergés.`,
@@ -1216,12 +1288,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure application locale pour classer une photothèque ?`, a: `Cela dépend de l’endroit où la photothèque doit vivre. Immich convient à un serveur domestique avec des applications iPhone et Android, digiKam à une solution de bureau gratuite sous Windows, macOS ou Linux, et Ente Photos à une sauvegarde entre appareils. Les autres choix couvrent le bureau payant, d’autres photothèques auto-hébergées et la recherche sur Android.` },
-          { q: `Lesquelles de ces applications sont gratuites ?`, a: `Immich, LibrePhotos, digiKam et Media Search sont indiquées comme gratuites. PhotoPrism et Ente Photos sont freemium, avec une édition ou une offre gratuite et des options payantes. Excire Foto et PhotoLife sont payantes et proposent un essai gratuit, selon leurs éditeurs ; consultez chaque avis pour les limites et les options payantes.` },
+          { q: `Lesquelles de ces applications sont gratuites ?`, a: `Immich, LibrePhotos, digiKam et Media Search sont indiquées comme gratuites. PhotoPrism et Ente Photos sont freemium, avec une édition ou une offre gratuite et des options payantes. Excire Foto et PhotoLife sont payantes et proposent un essai gratuit, selon leurs éditeurs ; consultez chaque avis pour les limites et les options payantes. Refto est aussi payant, avec un essai gratuit de 15 jours puis un achat unique, selon son site.` },
           { q: `Quelles applications existent pour iPhone ou Android ?`, a: `Immich et Ente Photos ont des applications iPhone et Android, et Media Search est une application Android. Pour LibrePhotos, vérifiez dans la documentation si une application mobile existe, et la page d’accueil de PhotoPrism renvoie au guide du développeur pour les applications mobiles. La colonne Plateformes du tableau indique quelles applications recensées mentionnent iOS ou Android.` },
-          { q: `Faut-il un serveur pour utiliser ces applications ?`, a: `Pas pour toutes. Immich, PhotoPrism et LibrePhotos sont des applications serveur ; le site de PhotoPrism propose par exemple des guides pour Docker, Raspberry Pi et Synology NAS. digiKam, Excire Foto et PhotoLife s’installent sur un ordinateur, et Media Search tourne sur un téléphone Android.` },
-          { q: `Quelles applications reconnaissent les visages ?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto et PhotoLife mentionnent des fonctions de visages ou de personnes sur les pages de leurs éditeurs. Le README de Media Search décrit une recherche par le sens, pas une reconnaissance faciale. Le regroupement des visages traite des données sur des personnes identifiables ; lisez Erreurs fréquentes avant de l’activer.` },
-          { q: `Peut-on chercher des photos en les décrivant ?`, a: `Plusieurs le permettent. Immich mentionne la recherche CLIP, LibrePhotos utilise OpenCLIP pour la recherche sémantique, Excire Foto mentionne une recherche de contenu en texte libre, Ente Photos une recherche sémantique, et Media Search retrouve des fichiers par le sens avec un modèle sur l’appareil. PhotoPrism étiquette les images selon leur contenu et leur lieu, et digiKam mentionne l’étiquetage piloté par l’IA.` },
-          { q: `Local veut-il dire que mes photos restent sur mon propre appareil ?`, a: `Pas automatiquement. La colonne Exécution indique Local ou Hybride, et une application hybride comme Ente Photos peut utiliser le service hébergé de l’éditeur, sauf si vous l’hébergez vous-même. Vérifiez où se trouvent la photothèque et la sauvegarde avant d’ajouter des photos privées.` },
+          { q: `Faut-il un serveur pour utiliser ces applications ?`, a: `Pas pour toutes. Immich, PhotoPrism et LibrePhotos sont des applications serveur ; le site de PhotoPrism propose par exemple des guides pour Docker, Raspberry Pi et Synology NAS. digiKam, Excire Foto, PhotoLife et Refto s’installent sur un ordinateur, et Media Search tourne sur un téléphone Android.` },
+          { q: `Quelles applications reconnaissent les visages ?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto et PhotoLife mentionnent des fonctions de visages ou de personnes sur les pages de leurs éditeurs. Le README de Media Search décrit une recherche par le sens, pas une reconnaissance faciale. Le regroupement des visages traite des données sur des personnes identifiables ; lisez Erreurs fréquentes avant de l’activer. Les pages de l’éditeur de Refto ne mentionnent pas la reconnaissance des visages.` },
+          { q: `Peut-on chercher des photos en les décrivant ?`, a: `Plusieurs le permettent. Immich mentionne la recherche CLIP, LibrePhotos utilise OpenCLIP pour la recherche sémantique, Excire Foto mentionne une recherche de contenu en texte libre, Ente Photos une recherche sémantique, et Media Search retrouve des fichiers par le sens avec un modèle sur l’appareil. PhotoPrism étiquette les images selon leur contenu et leur lieu, et digiKam mentionne l’étiquetage piloté par l’IA. Selon son éditeur, Refto retrouve les images d’après ce qu’elles montrent, avec des modèles qui s’exécutent par défaut sur votre ordinateur.` },
+          { q: `Local veut-il dire que mes photos restent sur mon propre appareil ?`, a: `Pas automatiquement. La colonne Exécution indique Local ou Hybride, et une application hybride comme Ente Photos peut utiliser le service hébergé de l’éditeur, sauf si vous l’hébergez vous-même. Vérifiez où se trouvent la photothèque et la sauvegarde avant d’ajouter des photos privées. Selon sa politique de confidentialité, Refto propose une Cloud AI facultative, désactivée tant que vous ne l’activez pas.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
         ],
       },
@@ -1230,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Sources`,
         items: [
           `Site web, README ou documentation de chaque application, liés depuis son avis PromptQuorum.`,
-          `Pages lues pour cette liste : [README d’Immich](https://github.com/immich-app/immich) et [guide de démarrage](https://docs.immich.app/overview/quick-start), [éditions de PhotoPrism](https://www.photoprism.app/editions) et [README](https://github.com/photoprism/photoprism), [documentation de LibrePhotos](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [README d’Ente](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) et [README de Media Search](https://github.com/sohamw03/media-search).`,
+          `Pages lues pour cette liste : [README d’Immich](https://github.com/immich-app/immich) et [guide de démarrage](https://docs.immich.app/overview/quick-start), [éditions de PhotoPrism](https://www.photoprism.app/editions) et [README](https://github.com/photoprism/photoprism), [documentation de LibrePhotos](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [README d’Ente](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) et [README de Media Search](https://github.com/sohamw03/media-search). Pages consultées pour Refto : [site](https://refto.one), [page de téléchargement](https://refto.one/app/download), [tarifs](https://refto.one/app/pricing) et [politique de confidentialité](https://refto.one/privacy).`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que cette page lit.`,
         ],
       },
@@ -1251,8 +1323,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures photothèques IA locales : 8 choix pour classer et rechercher vos photos`,
-      description: `Huit applications pour classer, rechercher et taguer vos photos sur votre ordinateur ou serveur : Immich, PhotoPrism, LibrePhotos, digiKam… Prix, licence.`,
+      headline: `Meilleures photothèques IA locales : 9 choix pour classer et rechercher vos photos`,
+      description: `Neuf applications pour classer, rechercher et taguer vos photos sur votre ordinateur ou serveur : Immich, PhotoPrism, LibrePhotos, digiKam… Prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1272,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures photothèques IA locales : 8 choix pour classer et rechercher vos photos`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures photothèques IA locales : 9 choix pour classer et rechercher vos photos`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -1284,11 +1356,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `ローカルAIで写真を整理・検索するアプリおすすめ8選`,
-    seoTitle: `ローカルAI写真管理アプリおすすめ8選：整理と検索`,
-    intro: `自分のハードウェアで写真ライブラリを整理・検索・タグ付けする主な方法は、${reviewLink('immich', 'ja')}、${reviewLink('photoprism', 'ja')}、${reviewLink('librephotos', 'ja')}、${reviewLink('digikam', 'ja')}、${reviewLink('ente-photos', 'ja')}、${reviewLink('excire-foto', 'ja')}、${reviewLink('photolife', 'ja')}、${reviewLink('media-search', 'ja')} の8本でカバーできます。このリストでは、自宅サーバー、デスクトップのパソコン、Androidスマホのどれに何を選べばよいかを示します。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表には写真ライブラリとして登録された${N}個のアプリすべてを掲載しています。`,
-    metaDescription: `自分のパソコンやサーバーで写真を整理・検索・タグ付けできるアプリ8本を紹介。Immich、PhotoPrism、LibrePhotos、digiKamなど。価格とライセンスも一覧で確認できます。`,
-    twitterDescription: `写真ライブラリにはどのアプリが向いているでしょうか。自宅サーバー、パソコン、Androidスマホ向けの8本を、価格とライセンスつきで紹介します。`,
+    title: `ローカルAIで写真を整理・検索するアプリおすすめ9選`,
+    seoTitle: `ローカルAI写真管理アプリおすすめ9選：整理と検索`,
+    intro: `自分のハードウェアで写真ライブラリを整理・検索・タグ付けする主な方法は、${reviewLink('immich', 'ja')}、${reviewLink('photoprism', 'ja')}、${reviewLink('librephotos', 'ja')}、${reviewLink('digikam', 'ja')}、${reviewLink('ente-photos', 'ja')}、${reviewLink('excire-foto', 'ja')}、${reviewLink('photolife', 'ja')}、${reviewLink('refto', 'ja')}、${reviewLink('media-search', 'ja')} の9本でカバーできます。このリストでは、自宅サーバー、デスクトップのパソコン、Androidスマホのどれに何を選べばよいかを示します。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表には写真ライブラリとして登録された${N}個のアプリすべてを掲載しています。`,
+    metaDescription: `自分のパソコンやサーバーで写真を整理・検索・タグ付けできるアプリ9本を紹介。Immich、PhotoPrism、LibrePhotos、digiKamなど。価格とライセンスも一覧で確認できます。`,
+    twitterDescription: `写真ライブラリにはどのアプリが向いているでしょうか。自宅サーバー、パソコン、Androidスマホ向けの9本を、価格とライセンスつきで紹介します。`,
     audience: `自分の写真ライブラリを、顔や被写体も含めて、自宅サーバー、パソコン、スマホで整理・検索・タグ付けしたい人`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1308,11 +1380,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: `写真ライブラリを整理・検索するのに最適なローカルアプリは？`,
-        answer: `ライブラリをどこに置くかで決まります。ImmichはiPhone・Androidアプリ付きのセルフホスト向け、digiKamは無料のデスクトップ向け、Ente Photosは自分でもホストできるバックアップサービスです。PhotoPrismとLibrePhotosはほかのセルフホスト型で、Excire Foto、PhotoLife、Media Searchは有料のデスクトップ利用とAndroid上の検索に対応します。`,
+        answer: `ライブラリをどこに置くかで決まります。ImmichはiPhone・Androidアプリ付きのセルフホスト向け、digiKamは無料のデスクトップ向け、Ente Photosは自分でもホストできるバックアップサービスです。PhotoPrismとLibrePhotosはほかのセルフホスト型で、Excire Foto、PhotoLife、Media Searchは有料のデスクトップ利用とAndroid上の検索に対応します。Reftoも有料の選択肢で、Macと、ベータ版のWindowsに対応します。`,
         bullets: [
           `スマホアプリ付きの自宅サーバー：Immich（無料、AGPL-3.0）。`,
           `ほかのセルフホスト型：PhotoPrism（フリーミアム）とLibrePhotos（無料、MIT）。`,
-          `サーバー不要のデスクトップアプリ：digiKam（無料、Windows・macOS・Linux）、Excire Foto（有料、Windows・macOS）、PhotoLife（有料、Windows）。`,
+          `サーバー不要のデスクトップアプリ：digiKam（無料、Windows・macOS・Linux）、Excire Foto（有料、Windows・macOS）、PhotoLife（有料、Windows）。有料ではRefto（macOS、Windowsはベータ）もあります。`,
           `複数端末のバックアップ：Ente Photos（フリーミアム、ハイブリッド）。Androidスマホの検索：Media Search（無料、Apache-2.0）。`,
         ],
       },
@@ -1328,7 +1400,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: 自由文検索のある有料デスクトップアプリ`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: 顔認識を備えたWindows写真管理ソフト`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: 意味で探せる無料のAndroidアプリ`, anchor: 'pick-media-search' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: MacとWindowsで使える写真・PDF・ウェブページのライブラリ`, anchor: 'pick-refto' },
+      { label: `9つの候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の写真ライブラリアプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1343,7 +1416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ライブラリの置き場所と探したいものに応じて選んだ写真ライブラリアプリ8本です。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。` },
+          { type: 'one-sentence', text: `ライブラリの置き場所と探したいものに応じて選んだ写真ライブラリアプリ9本です。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。` },
           { type: 'plain-terms', text: `写真ライブラリアプリは、写真を人物・場所・日付・内容で見つけられるようにインデックスを作ります。「ローカル」とは、インデックス作成と顔認識がWebサービスではなく自分のパソコンやサーバーで動くことです。ホスト型のバックアップや任意のオンライン機能を持つアプリもあるため、「動作環境」列を確認してください。` },
         ],
         items: [
@@ -1351,6 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `サーバー不要の無料デスクトップアプリ：${reviewLink('digikam', 'ja')}（Windows・macOS・Linux）。`,
           `複数端末のバックアップ：${reviewLink('ente-photos', 'ja')}。有料のデスクトップアプリ：${reviewLink('excire-foto', 'ja')}（Windows・macOS）、${reviewLink('photolife', 'ja')}（Windows）。`,
           `Androidで意味による検索：${reviewLink('media-search', 'ja')}。`,
+          `写真、PDF、ウェブページをまとめる有料ライブラリ（Mac、Windowsはベータ）：${reviewLink('refto', 'ja')}。`,
           `顔認識は特定できる人物のデータを扱います。オンにする前に「よくある間違い」をお読みください。`,
         ],
       },
@@ -1365,6 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**iPhone・Android・パソコンをまたぐバックアップ（セルフホストも可）：**${reviewLink('ente-photos', 'ja')}。`,
           `**自由文検索のある有料デスクトップアプリ（Mac・Windows）：**${reviewLink('excire-foto', 'ja')}。**Windows専用で、顔認識あり：**${reviewLink('photolife', 'ja')}。`,
           `**Androidスマホ内のファイルを意味で探す：**${reviewLink('media-search', 'ja')}。`,
+          `**写真、PDF、ウェブページを1つのライブラリに（Mac、Windowsはベータ）：**${reviewLink('refto', 'ja')}。`,
           `**表にあるその他の選択肢：**${reviewLink('mylio-photos', 'ja')}（スマホとデスクトップのアプリ）、${reviewLink('tonfotos', 'ja')}と${reviewLink('pictopy', 'ja')}（デスクトップ）、${reviewLink('facet', 'ja')}（セルフホストのスコアリングと選別）。`,
           `**特定のOSだけ：**[Mac](/ja/power-local-llm/best-local-ai-photo-libraries-for-mac)と[Windows](/ja/power-local-llm/best-local-ai-photo-libraries-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
@@ -1441,9 +1516,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `バックアップ付きの本格的なライブラリやデスクトップ版が必要な場合は不向きです。Android専用で、READMEの説明は検索であり、バックアップではありません。GitHubのAPKまたはObtainiumでインストールします。`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: MacとWindowsで使える写真・PDF・ウェブページのライブラリ`,
+        content: [
+          `**Reftoは、画像、動画、音声、PDF、ウェブページを1か所にまとめ、写っているものや語られている内容から探せる、MacとWindows（ベータ）向けの有料・クローズドソースのライブラリです。**[ダウンロードページ](https://refto.one/app/download)には、Appleシリコン搭載のmacOS 15以降と、ベータ版として64ビットのWindows 10（2004以降）または11が記載されています。[提供元のサイト](https://refto.one)によると、AIは標準でお使いのコンピュータ上で動き、ライブラリもそこに残ります。[プライバシーポリシー](https://refto.one/privacy)には、オンにするまで無効な任意のCloud AI（ベータ）があり、オンにすると選んだアイテムの縮小コピーがクラウドサービスに送られると書かれています。[料金ページ](https://refto.one/app/pricing)には、コンピュータごとの15日間の無料体験のあと、アップデート込みの買い切りになると書かれています。`,
+          `${factsLine('refto', 'ja', LABELS.ja)}`,
+          `顔や人物での検索、スマホアプリ、Linux、Intel搭載Macが必要な方には向きません。提供元のページには顔認識への言及がなく、スマホアプリ、Linux版、Intel Mac版の記載もありません。提供元によるとWindows版インストーラーはまだコード署名されていないため、Windowsが警告を出すことがあります。ダウンロードには無料アカウントが必要です。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `9つの候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によります。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1452,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `選び方`,
         items: [
-          `**まずライブラリを置く場所から決めます。** Immich、PhotoPrism、LibrePhotosはサーバー向け、digiKam、Excire Foto、PhotoLifeはパソコンにインストール、Media SearchはAndroidスマホで動きます。`,
+          `**まずライブラリを置く場所から決めます。** Immich、PhotoPrism、LibrePhotosはサーバー向け、digiKam、Excire Foto、PhotoLife、Reftoはパソコンにインストール、Media SearchはAndroidスマホで動きます。`,
           `**写真の取り込み方を決めます。** スマホのバックアップにはスマホ側のアプリが必要で、ImmichとEnte Photosが対応しています。デスクトップアプリは、そのパソコンのフォルダーやドライブを扱います。`,
           `**検索の種類を区別します。** 顔のグループ化、説明文による自由文検索、ラベルやタグは別の機能です。各候補の説明を確認してください。`,
           `**処理がどこで行われるかを確認します。** 表の「動作環境」列にローカルかハイブリッドかが示されています。ハイブリッドのアプリはホスト型サービスも使うことがあります。`,
@@ -1490,12 +1574,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `写真ライブラリを整理するのに最適なローカルアプリは？`, a: `ライブラリをどこに置くかで決まります。ImmichはiPhone・Androidアプリ付きの自宅サーバー向け、digiKamはWindows・macOS・Linuxの無料デスクトップ向け、Ente Photosは複数端末のバックアップ向けです。ほかの候補は、有料のデスクトップアプリ、別のセルフホスト型、Androidの検索をカバーします。` },
-          { q: `これらのアプリのうち無料のものは？`, a: `Immich、LibrePhotos、digiKam、Media Searchは無料として登録されています。PhotoPrismとEnte Photosはフリーミアムで、無料版または無料枠と有料オプションがあります。Excire FotoとPhotoLifeは有料で、各開発元によれば無料体験版があります。制限や有料オプションは各レビューで確認してください。` },
+          { q: `これらのアプリのうち無料のものは？`, a: `Immich、LibrePhotos、digiKam、Media Searchは無料として登録されています。PhotoPrismとEnte Photosはフリーミアムで、無料版または無料枠と有料オプションがあります。Excire FotoとPhotoLifeは有料で、各開発元によれば無料体験版があります。制限や有料オプションは各レビューで確認してください。Reftoも有料で、サイトによると15日間の無料体験のあと買い切りです。` },
           { q: `iPhoneやAndroidのアプリがあるのは？`, a: `ImmichとEnte PhotosにはiPhoneとAndroidのアプリがあり、Media SearchはAndroidアプリです。LibrePhotosのスマホアプリの有無はドキュメントで確認でき、PhotoPrismのトップページはモバイルアプリについて開発者ガイドを案内しています。表の「プラットフォーム」列には、登録された各アプリのiOSとAndroidの有無が示されています。` },
-          { q: `これらのアプリにサーバーは必要ですか？`, a: `すべてに必要なわけではありません。Immich、PhotoPrism、LibrePhotosはサーバー向けで、たとえばPhotoPrismのサイトにはDocker、Raspberry Pi、Synology NAS向けのガイドがあります。digiKam、Excire Foto、PhotoLifeはパソコンにインストールし、Media SearchはAndroidスマホで動きます。` },
-          { q: `顔を認識するアプリは？`, a: `Immich、PhotoPrism、LibrePhotos、digiKam、Ente Photos、Excire Foto、PhotoLifeは、各開発元のページで顔または人物の機能を挙げています。Media SearchのREADMEが説明しているのは意味による検索で、顔認識ではありません。顔のグループ化は特定できる人物のデータを扱うため、オンにする前に「よくある間違い」をお読みください。` },
-          { q: `写真を言葉で説明して検索できますか？`, a: `複数のアプリで可能です。ImmichはCLIP検索、LibrePhotosはOpenCLIPによる意味検索、Excire Fotoは自由文の内容検索、Ente Photosは意味検索を挙げており、Media Searchは端末上のモデルでファイルを意味で探します。PhotoPrismは内容と場所でラベルを付け、digiKamはAIによるタグ付けを挙げています。` },
-          { q: `ローカルなら写真は自分のマシンに残りますか？`, a: `自動的にそうなるわけではありません。「動作環境」列にはローカルかハイブリッドかが示され、Ente Photosのようなハイブリッドのアプリは、自分でホストしない限り開発元のホスト型サービスを使うことがあります。非公開の写真を追加する前に、ライブラリとバックアップの保存場所を確認してください。` },
+          { q: `これらのアプリにサーバーは必要ですか？`, a: `すべてに必要なわけではありません。Immich、PhotoPrism、LibrePhotosはサーバー向けで、たとえばPhotoPrismのサイトにはDocker、Raspberry Pi、Synology NAS向けのガイドがあります。digiKam、Excire Foto、PhotoLife、Reftoはパソコンにインストールし、Media SearchはAndroidスマホで動きます。` },
+          { q: `顔を認識するアプリは？`, a: `Immich、PhotoPrism、LibrePhotos、digiKam、Ente Photos、Excire Foto、PhotoLifeは、各開発元のページで顔または人物の機能を挙げています。Media SearchのREADMEが説明しているのは意味による検索で、顔認識ではありません。顔のグループ化は特定できる人物のデータを扱うため、オンにする前に「よくある間違い」をお読みください。Reftoの提供元のページには、顔認識への言及がありません。` },
+          { q: `写真を言葉で説明して検索できますか？`, a: `複数のアプリで可能です。ImmichはCLIP検索、LibrePhotosはOpenCLIPによる意味検索、Excire Fotoは自由文の内容検索、Ente Photosは意味検索を挙げており、Media Searchは端末上のモデルでファイルを意味で探します。PhotoPrismは内容と場所でラベルを付け、digiKamはAIによるタグ付けを挙げています。提供元によると、Reftoは標準でお使いのコンピュータ上で動くモデルを使い、写っているものから画像を探します。` },
+          { q: `ローカルなら写真は自分のマシンに残りますか？`, a: `自動的にそうなるわけではありません。「動作環境」列にはローカルかハイブリッドかが示され、Ente Photosのようなハイブリッドのアプリは、自分でホストしない限り開発元のホスト型サービスを使うことがあります。非公開の写真を追加する前に、ライブラリとバックアップの保存場所を確認してください。プライバシーポリシーによると、Reftoにはオンにするまで無効な任意のCloud AIがあります。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ますか？`, a: `執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで手数料が発生することはありません。` },
         ],
       },
@@ -1504,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `情報源`,
         items: [
           `各アプリの公式サイト、README、ドキュメント（PromptQuorumのレビューからリンクしています）。`,
-          `このリストのために読んだページ：[ImmichのREADME](https://github.com/immich-app/immich)と[クイックスタート](https://docs.immich.app/overview/quick-start)、[PhotoPrismのエディション](https://www.photoprism.app/editions)と[README](https://github.com/photoprism/photoprism)、[LibrePhotosのドキュメント](https://docs.librephotos.com/)、[digiKam](https://www.digikam.org/)、[EnteのREADME](https://github.com/ente-io/ente)、[Excire Foto](https://excire.com/en/excire-foto/)、[PhotoLife](https://www.lunarship.com/)、[Media SearchのREADME](https://github.com/sohamw03/media-search)。`,
+          `このリストのために読んだページ：[ImmichのREADME](https://github.com/immich-app/immich)と[クイックスタート](https://docs.immich.app/overview/quick-start)、[PhotoPrismのエディション](https://www.photoprism.app/editions)と[README](https://github.com/photoprism/photoprism)、[LibrePhotosのドキュメント](https://docs.librephotos.com/)、[digiKam](https://www.digikam.org/)、[EnteのREADME](https://github.com/ente-io/ente)、[Excire Foto](https://excire.com/en/excire-foto/)、[PhotoLife](https://www.lunarship.com/)、[Media SearchのREADME](https://github.com/sohamw03/media-search)。Reftoについて読んだページ：[公式サイト](https://refto.one)、[ダウンロードページ](https://refto.one/app/download)、[料金](https://refto.one/app/pricing)、[プライバシーポリシー](https://refto.one/privacy)。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み込む記録です。`,
         ],
       },
@@ -1525,8 +1609,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIで写真を整理・検索するアプリおすすめ8選`,
-      description: `自分のパソコンやサーバーで写真を整理・検索・タグ付けできるアプリ8本を紹介。Immich、PhotoPrism、LibrePhotos、digiKamなど。価格とライセンスも一覧で確認できます。`,
+      headline: `ローカルAIで写真を整理・検索するアプリおすすめ9選`,
+      description: `自分のパソコンやサーバーで写真を整理・検索・タグ付けできるアプリ9本を紹介。Immich、PhotoPrism、LibrePhotos、digiKamなど。価格とライセンスも一覧で確認できます。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1546,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIで写真を整理・検索するアプリおすすめ8選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIで写真を整理・検索するアプリおすすめ9選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -1558,11 +1642,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `最佳本地AI照片库应用：8款整理与搜索照片的工具推荐`,
-    seoTitle: `最佳本地AI照片管理应用推荐：8款整理与搜索工具`,
-    intro: `8款应用涵盖了在自己的硬件上整理、搜索和标记照片库的主要方式：${reviewLink('immich', 'zh')}、${reviewLink('photoprism', 'zh')}、${reviewLink('librephotos', 'zh')}、${reviewLink('digikam', 'zh')}、${reviewLink('ente-photos', 'zh')}、${reviewLink('excire-foto', 'zh')}、${reviewLink('photolife', 'zh')} 和 ${reviewLink('media-search', 'zh')}。本榜单告诉你，家用服务器、桌面电脑和Android手机分别该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末表格列出所有标记为照片库的${N}款应用。`,
-    metaDescription: `8款可在自己电脑或服务器上整理、搜索和标记照片的应用：Immich、PhotoPrism、LibrePhotos、digiKam等，附价格与许可证对比。`,
-    twitterDescription: `照片库该选哪款应用？8款适用于家用服务器、桌面电脑或Android手机的应用，价格与许可证均来自应用记录。`,
+    title: `最佳本地AI照片库应用：9款整理与搜索照片的工具推荐`,
+    seoTitle: `最佳本地AI照片管理应用推荐：9款整理与搜索工具`,
+    intro: `9款应用涵盖了在自己的硬件上整理、搜索和标记照片库的主要方式：${reviewLink('immich', 'zh')}、${reviewLink('photoprism', 'zh')}、${reviewLink('librephotos', 'zh')}、${reviewLink('digikam', 'zh')}、${reviewLink('ente-photos', 'zh')}、${reviewLink('excire-foto', 'zh')}、${reviewLink('photolife', 'zh')}、${reviewLink('refto', 'zh')} 和 ${reviewLink('media-search', 'zh')}。本榜单告诉你，家用服务器、桌面电脑和Android手机分别该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末表格列出所有标记为照片库的${N}款应用。`,
+    metaDescription: `9款可在自己电脑或服务器上整理、搜索和标记照片的应用：Immich、PhotoPrism、LibrePhotos、digiKam等，附价格与许可证对比。`,
+    twitterDescription: `照片库该选哪款应用？9款适用于家用服务器、桌面电脑或Android手机的应用，价格与许可证均来自应用记录。`,
     audience: `想在家用服务器、桌面电脑或手机上整理、搜索和标记自己的照片库（包括人脸和场景）的人`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1582,11 +1666,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: `整理和搜索照片库，最好的本地应用是哪款？`,
-        answer: `取决于照片库放在哪里。Immich是带iPhone和Android应用的自托管之选，digiKam是免费的桌面之选，Ente Photos是也可以自己托管的备份服务。PhotoPrism和LibrePhotos是另外两款自托管选择，Excire Foto、PhotoLife和Media Search分别对应付费桌面使用和Android搜索。`,
+        answer: `取决于照片库放在哪里。Immich是带iPhone和Android应用的自托管之选，digiKam是免费的桌面之选，Ente Photos是也可以自己托管的备份服务。PhotoPrism和LibrePhotos是另外两款自托管选择，Excire Foto、PhotoLife和Media Search分别对应付费桌面使用和Android搜索。Refto是另一款付费选择，支持Mac和测试版Windows。`,
         bullets: [
           `带手机应用的家用服务器：Immich（免费，AGPL-3.0）。`,
           `其他自托管照片库：PhotoPrism（免费增值）和LibrePhotos（免费，MIT）。`,
-          `无需服务器的桌面应用：digiKam（免费；Windows、macOS、Linux）、Excire Foto（付费；Windows、macOS）或PhotoLife（付费；Windows）。`,
+          `无需服务器的桌面应用：digiKam（免费；Windows、macOS、Linux）、Excire Foto（付费；Windows、macOS）或PhotoLife（付费；Windows）。付费应用还有Refto（macOS；Windows测试版）。`,
           `跨设备备份：Ente Photos（免费增值，混合）。搜索Android手机：Media Search（免费，Apache-2.0）。`,
         ],
       },
@@ -1602,7 +1686,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: 带自由文本搜索的付费桌面应用`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: 带人脸识别的Windows照片管理器`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: 按含义搜索的免费Android应用`, anchor: 'pick-media-search' },
-      { label: `8款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Mac和Windows上的图片、PDF与网页资料库`, anchor: 'pick-refto' },
+      { label: `9款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款照片库应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1617,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按照片库的存放位置和查找需求挑选的8款照片库应用，价格、平台和许可证均来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按照片库的存放位置和查找需求挑选的9款照片库应用，价格、平台和许可证均来自各应用的目录记录。` },
           { type: 'plain-terms', text: `照片库应用会为你的图片建立索引，方便按人物、地点、日期或内容浏览。“本地”指索引和人脸识别在你自己的电脑或服务器上运行，而不是交给网络服务。有些应用还提供托管备份或可选的在线部分，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1625,6 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `无需服务器的免费桌面应用：${reviewLink('digikam', 'zh')}（Windows、macOS、Linux）。`,
           `跨设备备份：${reviewLink('ente-photos', 'zh')}。付费桌面应用：${reviewLink('excire-foto', 'zh')}（Windows、macOS）和 ${reviewLink('photolife', 'zh')}（Windows）。`,
           `Android上按含义搜索：${reviewLink('media-search', 'zh')}。`,
+          `管理图片、PDF和网页的付费资料库，支持Mac和测试版Windows：${reviewLink('refto', 'zh')}。`,
           `人脸识别会处理可识别个人的数据；开启前请先阅读“常见错误”。`,
         ],
       },
@@ -1639,6 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**跨iPhone、Android和桌面的备份，可选自托管：**${reviewLink('ente-photos', 'zh')}。`,
           `**带自由文本搜索的付费桌面应用，适用于Mac或Windows：**${reviewLink('excire-foto', 'zh')}。**仅限Windows，带人脸识别：**${reviewLink('photolife', 'zh')}。`,
           `**按含义查找Android手机上的文件：**${reviewLink('media-search', 'zh')}。`,
+          `**用一个资料库管理图片、PDF和网页（Mac，Windows为测试版）：**${reviewLink('refto', 'zh')}。`,
           `**表格中的更多选择：**${reviewLink('mylio-photos', 'zh')}（手机与桌面应用）、${reviewLink('tonfotos', 'zh')} 和 ${reviewLink('pictopy', 'zh')}（桌面）以及 ${reviewLink('facet', 'zh')}（自托管的评分与筛选）。`,
           `**只看某一种系统：**[Mac](/zh/power-local-llm/best-local-ai-photo-libraries-for-mac) 和 [Windows](/zh/power-local-llm/best-local-ai-photo-libraries-for-windows) 各有一份单独的列表，有各自的推荐。`,
         ],
@@ -1715,9 +1802,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果想要带备份的完整照片库或桌面版本，就不要选它：它仅限Android，README描述的是搜索而不是备份。安装方式是GitHub上的APK或Obtainium。`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Mac和Windows上的图片、PDF与网页资料库`,
+        content: [
+          `**Refto是一款付费、闭源的资料库软件，支持Mac和Windows（测试版），把图片、视频、音频、PDF和网页放在一起，并按它们呈现和说出的内容查找。**[下载页面](https://refto.one/app/download)列出Apple芯片上的macOS 15及以上版本，以及64位Windows 10（2004或更新）或11的测试版。据[开发者官网](https://refto.one)介绍，AI默认在你的电脑上运行，资料库也留在本机。其[隐私政策](https://refto.one/privacy)说明了可选的Cloud AI（测试版）：开启前一直关闭，开启后会把你所选项目的缩小副本发送到云服务。[价格页面](https://refto.one/app/pricing)写明每台电脑可免费试用15天，之后一次性购买并包含更新。`,
+          `${factsLine('refto', 'zh', LABELS.zh)}`,
+          `如果需要按人脸或人物搜索、手机应用、Linux或Intel Mac，就不要选它：开发者页面没有提到人脸识别，也没有列出手机应用、Linux版或Intel Mac版。开发者称Windows安装程序尚未进行代码签名，因此Windows可能会发出警告；下载需要注册免费账号。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐应用对比`,
+        title: `9款推荐应用对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开PromptQuorum的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1726,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `如何选择`,
         items: [
-          `**先决定照片库放在哪里。** Immich、PhotoPrism和LibrePhotos是服务器应用；digiKam、Excire Foto和PhotoLife安装在电脑上；Media Search运行在Android手机上。`,
+          `**先决定照片库放在哪里。** Immich、PhotoPrism和LibrePhotos是服务器应用；digiKam、Excire Foto、PhotoLife和Refto安装在电脑上；Media Search运行在Android手机上。`,
           `**再决定照片怎么进来。** 备份手机需要手机上的应用，Immich和Ente Photos都提供。桌面应用处理的是那台电脑上的文件夹和磁盘。`,
           `**分清不同类型的搜索。** 人脸分组、按描述的自由文本搜索、标签是不同的功能，请查看上文对应推荐的说明。`,
           `**确认处理在哪里进行。** 表格中的“运行方式”一列显示本地或混合。混合型应用还可能使用托管服务。`,
@@ -1764,12 +1860,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `整理照片库，最好的本地应用是哪款？`, a: `取决于照片库放在哪里。Immich适合带iPhone和Android应用的家用服务器，digiKam适合Windows、macOS或Linux上免费的桌面方案，Ente Photos适合跨设备备份。其余推荐对应付费桌面应用、更多自托管照片库和Android搜索。` },
-          { q: `这些应用里哪些是免费的？`, a: `Immich、LibrePhotos、digiKam和Media Search标注为免费。PhotoPrism和Ente Photos是免费增值，有免费版本或免费额度，也有付费选项。Excire Foto和PhotoLife是付费软件，据开发方称提供免费试用；限制和可选付费部分请查看各自的评测。` },
+          { q: `这些应用里哪些是免费的？`, a: `Immich、LibrePhotos、digiKam和Media Search标注为免费。PhotoPrism和Ente Photos是免费增值，有免费版本或免费额度，也有付费选项。Excire Foto和PhotoLife是付费软件，据开发方称提供免费试用；限制和可选付费部分请查看各自的评测。Refto同样为付费软件，据其官网可免费试用15天，之后买断。` },
           { q: `哪些应用有iPhone或Android版？`, a: `Immich和Ente Photos有iPhone和Android应用，Media Search是Android应用。LibrePhotos是否有手机应用，请查阅其文档，PhotoPrism的首页则把移动应用指向开发者指南。表格的“平台”一列会显示每款已标记应用是否支持iOS和Android。` },
-          { q: `使用这些应用需要服务器吗？`, a: `并非全部需要。Immich、PhotoPrism和LibrePhotos是服务器应用，例如PhotoPrism网站列出了Docker、树莓派和Synology NAS的指南。digiKam、Excire Foto和PhotoLife安装在电脑上，Media Search运行在Android手机上。` },
-          { q: `哪些应用能识别人脸？`, a: `Immich、PhotoPrism、LibrePhotos、digiKam、Ente Photos、Excire Foto和PhotoLife在各自开发方的页面上列出了人脸或人物功能。Media Search的README介绍的是按含义搜索，而不是人脸识别。人脸分组会处理可识别个人的数据，开启前请先阅读“常见错误”。` },
-          { q: `能用文字描述来搜索照片吗？`, a: `有几款可以。Immich列出CLIP搜索，LibrePhotos用OpenCLIP做语义搜索，Excire Foto列出自由文本内容搜索，Ente Photos列出语义搜索，Media Search则用设备上的模型按含义查找文件。PhotoPrism按内容和地点给图片加标签，digiKam列出由AI驱动的标记。` },
-          { q: `“本地”是不是说明照片会留在我自己的设备上？`, a: `不一定。“运行方式”一列显示本地或混合，像Ente Photos这样的混合型应用，除非你自己托管，否则可能使用开发方的托管服务。添加私密照片之前，请先确认照片库和备份存放在哪里。` },
+          { q: `使用这些应用需要服务器吗？`, a: `并非全部需要。Immich、PhotoPrism和LibrePhotos是服务器应用，例如PhotoPrism网站列出了Docker、树莓派和Synology NAS的指南。digiKam、Excire Foto、PhotoLife和Refto安装在电脑上，Media Search运行在Android手机上。` },
+          { q: `哪些应用能识别人脸？`, a: `Immich、PhotoPrism、LibrePhotos、digiKam、Ente Photos、Excire Foto和PhotoLife在各自开发方的页面上列出了人脸或人物功能。Media Search的README介绍的是按含义搜索，而不是人脸识别。人脸分组会处理可识别个人的数据，开启前请先阅读“常见错误”。Refto的开发者页面没有提到人脸识别。` },
+          { q: `能用文字描述来搜索照片吗？`, a: `有几款可以。Immich列出CLIP搜索，LibrePhotos用OpenCLIP做语义搜索，Excire Foto列出自由文本内容搜索，Ente Photos列出语义搜索，Media Search则用设备上的模型按含义查找文件。PhotoPrism按内容和地点给图片加标签，digiKam列出由AI驱动的标记。据开发者介绍，Refto按画面内容查找图片，模型默认在你的电脑上运行。` },
+          { q: `“本地”是不是说明照片会留在我自己的设备上？`, a: `不一定。“运行方式”一列显示本地或混合，像Ente Photos这样的混合型应用，除非你自己托管，否则可能使用开发方的托管服务。添加私密照片之前，请先确认照片库和备份存放在哪里。据其隐私政策，Refto有可选的Cloud AI，开启前一直关闭。` },
           { q: `PromptQuorum会从这些链接获利吗？`, a: `撰写本文时，PromptQuorum与本页的应用没有联盟营销关系，这里的任何链接都不会产生佣金。` },
         ],
       },
@@ -1778,7 +1874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `资料来源`,
         items: [
           `各应用的官方网站、README或文档，可从其PromptQuorum评测中访问。`,
-          `为本榜单查阅的页面：[Immich README](https://github.com/immich-app/immich)和[快速入门](https://docs.immich.app/overview/quick-start)、[PhotoPrism版本页面](https://www.photoprism.app/editions)和[README](https://github.com/photoprism/photoprism)、[LibrePhotos文档](https://docs.librephotos.com/)、[digiKam](https://www.digikam.org/)、[Ente README](https://github.com/ente-io/ente)、[Excire Foto](https://excire.com/en/excire-foto/)、[PhotoLife](https://www.lunarship.com/)以及[Media Search README](https://github.com/sohamw03/media-search)。`,
+          `为本榜单查阅的页面：[Immich README](https://github.com/immich-app/immich)和[快速入门](https://docs.immich.app/overview/quick-start)、[PhotoPrism版本页面](https://www.photoprism.app/editions)和[README](https://github.com/photoprism/photoprism)、[LibrePhotos文档](https://docs.librephotos.com/)、[digiKam](https://www.digikam.org/)、[Ente README](https://github.com/ente-io/ente)、[Excire Foto](https://excire.com/en/excire-foto/)、[PhotoLife](https://www.lunarship.com/)以及[Media Search README](https://github.com/sohamw03/media-search)。关于Refto查阅的页面：[官网](https://refto.one)、[下载页面](https://refto.one/app/download)、[价格](https://refto.one/app/pricing)和[隐私政策](https://refto.one/privacy)。`,
           `[PromptQuorum本地AI应用目录](/zh/directory)：本页读取的记录。`,
         ],
       },
@@ -1799,8 +1895,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地AI照片库应用：8款整理与搜索照片的工具推荐`,
-      description: `8款可在自己电脑或服务器上整理、搜索和标记照片的应用：Immich、PhotoPrism、LibrePhotos、digiKam等，附价格与许可证对比。`,
+      headline: `最佳本地AI照片库应用：9款整理与搜索照片的工具推荐`,
+      description: `9款可在自己电脑或服务器上整理、搜索和标记照片的应用：Immich、PhotoPrism、LibrePhotos、digiKam等，附价格与许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1820,7 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地AI照片库应用：8款整理与搜索照片的工具推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地AI照片库应用：9款整理与搜索照片的工具推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -1832,11 +1928,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mejores apps de biblioteca de fotos con IA local: 8 opciones para organizar y buscar fotos`,
+    title: `Mejores apps de biblioteca de fotos con IA local: 9 opciones para organizar y buscar fotos`,
     seoTitle: `Mejores gestores de fotos con IA local: búsqueda y tags`,
-    intro: `Ocho apps cubren las principales formas de organizar, buscar y etiquetar una biblioteca de fotos en tu propio hardware: ${reviewLink('immich', 'es')}, ${reviewLink('photoprism', 'es')}, ${reviewLink('librephotos', 'es')}, ${reviewLink('digikam', 'es')}, ${reviewLink('ente-photos', 'es')}, ${reviewLink('excire-foto', 'es')}, ${reviewLink('photolife', 'es')} y ${reviewLink('media-search', 'es')}. Esta lista te dice cuál elegir para un servidor doméstico, un equipo de escritorio o un móvil Android. El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio, y la tabla final recoge las ${N} apps etiquetadas como bibliotecas de fotos.`,
-    metaDescription: `Ocho apps para organizar, buscar y etiquetar tus fotos en tu propio equipo o servidor: Immich, PhotoPrism, LibrePhotos, digiKam y más. Precio y licencia.`,
-    twitterDescription: `¿Qué app elegir para tu biblioteca de fotos? Ocho apps para servidor doméstico, escritorio o móvil Android, con precio y licencia tomados de los registros.`,
+    intro: `Nueve apps cubren las principales formas de organizar, buscar y etiquetar una biblioteca de fotos en tu propio hardware: ${reviewLink('immich', 'es')}, ${reviewLink('photoprism', 'es')}, ${reviewLink('librephotos', 'es')}, ${reviewLink('digikam', 'es')}, ${reviewLink('ente-photos', 'es')}, ${reviewLink('excire-foto', 'es')}, ${reviewLink('photolife', 'es')}, ${reviewLink('refto', 'es')} y ${reviewLink('media-search', 'es')}. Esta lista te dice cuál elegir para un servidor doméstico, un equipo de escritorio o un móvil Android. El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio, y la tabla final recoge las ${N} apps etiquetadas como bibliotecas de fotos.`,
+    metaDescription: `Nueve apps para organizar, buscar y etiquetar tus fotos en tu propio equipo o servidor: Immich, PhotoPrism, LibrePhotos, digiKam y más. Precio y licencia.`,
+    twitterDescription: `¿Qué app elegir para tu biblioteca de fotos? Nueve apps para servidor doméstico, escritorio o móvil Android, con precio y licencia tomados de los registros.`,
     audience: `Personas que quieren organizar, buscar y etiquetar su propia biblioteca de fotos, con caras y escenas incluidas, en un servidor doméstico, un equipo de escritorio o un móvil`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1856,11 +1952,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: `¿Cuál es la mejor app local para organizar y buscar una biblioteca de fotos?`,
-        answer: `Depende de dónde quieras que viva la biblioteca. Immich es la opción autoalojada con apps para iPhone y Android, digiKam la opción gratuita de escritorio y Ente Photos un servicio de copia que también puedes alojar tú mismo. PhotoPrism y LibrePhotos son las otras opciones autoalojadas, y Excire Foto, PhotoLife y Media Search cubren el escritorio de pago y la búsqueda en Android.`,
+        answer: `Depende de dónde quieras que viva la biblioteca. Immich es la opción autoalojada con apps para iPhone y Android, digiKam la opción gratuita de escritorio y Ente Photos un servicio de copia que también puedes alojar tú mismo. PhotoPrism y LibrePhotos son las otras opciones autoalojadas, y Excire Foto, PhotoLife y Media Search cubren el escritorio de pago y la búsqueda en Android. Refto es otra opción de pago, para Mac y, en beta, Windows.`,
         bullets: [
           `Servidor doméstico con apps móviles: Immich (gratis, AGPL-3.0).`,
           `Otras bibliotecas autoalojadas: PhotoPrism (freemium) y LibrePhotos (gratis, MIT).`,
-          `App de escritorio sin servidor: digiKam (gratis; Windows, macOS, Linux), Excire Foto (de pago; Windows, macOS) o PhotoLife (de pago; Windows).`,
+          `App de escritorio sin servidor: digiKam (gratis; Windows, macOS, Linux), Excire Foto (de pago; Windows, macOS) o PhotoLife (de pago; Windows). También de pago: Refto (macOS; beta en Windows).`,
           `Copia entre dispositivos: Ente Photos (freemium, híbrido). Buscar en un móvil Android: Media Search (gratis, Apache-2.0).`,
         ],
       },
@@ -1876,7 +1972,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: App de escritorio de pago con búsqueda en texto libre`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: Gestor de fotos para Windows con reconocimiento facial`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: App gratuita para Android que busca por significado`, anchor: 'pick-media-search' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Biblioteca de imágenes, PDF y páginas web en Mac y Windows`, anchor: 'pick-refto' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de biblioteca de fotos del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1891,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de biblioteca de fotos elegidas según dónde vive la biblioteca y qué quieres encontrar, con precio, plataformas y licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de biblioteca de fotos elegidas según dónde vive la biblioteca y qué quieres encontrar, con precio, plataformas y licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Una app de biblioteca de fotos indexa tus imágenes para que puedas explorarlas por persona, lugar, fecha o contenido. «Local» significa que la indexación y el reconocimiento de caras se ejecutan en tu propio equipo o servidor y no en un servicio web. Algunas apps también ofrecen copia alojada o partes en línea opcionales, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -1899,6 +1996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `App de escritorio gratuita, sin servidor: ${reviewLink('digikam', 'es')} (Windows, macOS, Linux).`,
           `Copia entre dispositivos: ${reviewLink('ente-photos', 'es')}. Apps de escritorio de pago: ${reviewLink('excire-foto', 'es')} (Windows, macOS) y ${reviewLink('photolife', 'es')} (Windows).`,
           `Búsqueda por significado en Android: ${reviewLink('media-search', 'es')}.`,
+          `Una biblioteca de pago para imágenes, PDF y páginas web, en Mac y en beta en Windows: ${reviewLink('refto', 'es')}.`,
           `El reconocimiento facial trata datos de personas identificables; lee Errores frecuentes antes de activarlo.`,
         ],
       },
@@ -1913,6 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Copia entre iPhone, Android y escritorio, con autoalojamiento opcional:** ${reviewLink('ente-photos', 'es')}.`,
           `**App de escritorio de pago con búsqueda en texto libre, en Mac o Windows:** ${reviewLink('excire-foto', 'es')}. **Solo Windows, con reconocimiento facial:** ${reviewLink('photolife', 'es')}.`,
           `**Encontrar archivos en un móvil Android por significado:** ${reviewLink('media-search', 'es')}.`,
+          `**Una biblioteca para imágenes, PDF y páginas web, en Mac y en beta en Windows:** ${reviewLink('refto', 'es')}.`,
           `**Más opciones en la tabla:** ${reviewLink('mylio-photos', 'es')} (apps de móvil y escritorio), ${reviewLink('tonfotos', 'es')} y ${reviewLink('pictopy', 'es')} (escritorio) y ${reviewLink('facet', 'es')} (puntuación y selección autoalojadas).`,
           `**Si solo usas un sistema operativo:** hay una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-ai-photo-libraries-for-mac) y [Windows](/es/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
@@ -1989,9 +2088,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres una biblioteca completa con copia de seguridad o una versión de escritorio: es solo para Android y su README describe búsqueda, no copia. Se instala con un APK de GitHub o con Obtainium.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Biblioteca de imágenes, PDF y páginas web en Mac y Windows`,
+        content: [
+          `**Refto es una biblioteca de pago y código cerrado para Mac y, en beta, Windows que reúne imágenes, vídeos, audio, PDF y páginas web y los encuentra por lo que muestran y dicen.** La [página de descarga](https://refto.one/app/download) indica macOS 15 o posterior en Apple silicon y, en beta, Windows 10 (2004 o posterior) u 11 de 64 bits. Según el [sitio del desarrollador](https://refto.one), la IA se ejecuta por defecto en tu equipo y la biblioteca se queda allí. Su [política de privacidad](https://refto.one/privacy) describe una Cloud AI opcional (beta) que está desactivada hasta que la activas y que entonces envía copias reducidas de los elementos que eliges a un servicio en la nube. La [página de precios](https://refto.one/app/pricing) indica una prueba gratuita de 15 días en cada equipo y después una compra única con las actualizaciones incluidas.`,
+          `${factsLine('refto', 'es', LABELS.es)}`,
+          `Descártala si necesitas buscar por rostro o persona, una app para el móvil, Linux o un Mac Intel: las páginas del desarrollador no mencionan el reconocimiento facial ni indican app móvil, versión para Linux o para Mac Intel. El desarrollador dice que el instalador de Windows aún no está firmado, así que Windows puede avisarte, y la descarga requiere una cuenta gratuita.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2000,7 +2108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Cómo elegir`,
         items: [
-          `**Empieza por dónde debe vivir la biblioteca.** Immich, PhotoPrism y LibrePhotos son apps de servidor; digiKam, Excire Foto y PhotoLife se instalan en un equipo; Media Search vive en un móvil Android.`,
+          `**Empieza por dónde debe vivir la biblioteca.** Immich, PhotoPrism y LibrePhotos son apps de servidor; digiKam, Excire Foto, PhotoLife y Refto se instalan en un equipo; Media Search vive en un móvil Android.`,
           `**Decide cómo entran las fotos.** La copia del móvil necesita una app en el móvil: Immich y Ente Photos mencionan una. Las apps de escritorio trabajan con las carpetas y unidades de ese equipo.`,
           `**Distingue los tipos de búsqueda.** La agrupación de caras, la búsqueda en texto libre por descripción y las etiquetas son funciones distintas: lee la línea de la opción correspondiente.`,
           `**Comprueba dónde se hace el trabajo.** La columna Ejecución de la tabla muestra Local o Híbrido. Las apps híbridas también pueden usar servicios alojados.`,
@@ -2038,12 +2146,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor app local para organizar una biblioteca de fotos?`, a: `Depende de dónde quieras que viva la biblioteca. Immich encaja en un servidor doméstico con apps para iPhone y Android, digiKam en una solución de escritorio gratuita en Windows, macOS o Linux, y Ente Photos en una copia entre dispositivos. Las demás opciones cubren apps de escritorio de pago, más bibliotecas autoalojadas y la búsqueda en Android.` },
-          { q: `¿Cuáles de estas apps son gratuitas?`, a: `Immich, LibrePhotos, digiKam y Media Search figuran como gratuitas. PhotoPrism y Ente Photos son freemium, con una edición o nivel gratuito y opciones de pago. Excire Foto y PhotoLife son de pago y, según sus desarrolladores, ofrecen una prueba gratuita; consulta cada reseña para ver los límites y las partes de pago opcionales.` },
+          { q: `¿Cuáles de estas apps son gratuitas?`, a: `Immich, LibrePhotos, digiKam y Media Search figuran como gratuitas. PhotoPrism y Ente Photos son freemium, con una edición o nivel gratuito y opciones de pago. Excire Foto y PhotoLife son de pago y, según sus desarrolladores, ofrecen una prueba gratuita; consulta cada reseña para ver los límites y las partes de pago opcionales. Refto también es de pago, con 15 días de prueba gratuita y después una compra única, según su sitio.` },
           { q: `¿Qué apps tienen versión para iPhone o Android?`, a: `Immich y Ente Photos tienen apps para iPhone y Android, y Media Search es una app para Android. Para LibrePhotos, comprueba en la documentación si existe una app móvil, y la página de inicio de PhotoPrism remite a su guía para desarrolladores en cuanto a apps móviles. La columna Plataformas de la tabla muestra qué apps etiquetadas mencionan iOS o Android.` },
-          { q: `¿Necesito un servidor para usar estas apps?`, a: `No en todas. Immich, PhotoPrism y LibrePhotos son apps de servidor; el sitio de PhotoPrism, por ejemplo, ofrece guías para Docker, Raspberry Pi y Synology NAS. digiKam, Excire Foto y PhotoLife se instalan en un equipo, y Media Search funciona en un móvil Android.` },
-          { q: `¿Qué apps reconocen caras?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto y PhotoLife mencionan funciones de caras o personas en las páginas de sus desarrolladores. El README de Media Search describe una búsqueda por significado, no reconocimiento facial. La agrupación de caras trata datos de personas identificables; lee Errores frecuentes antes de activarla.` },
-          { q: `¿Puedo buscar fotos describiéndolas?`, a: `Varias lo permiten. Immich menciona la búsqueda CLIP, LibrePhotos usa OpenCLIP para la búsqueda semántica, Excire Foto menciona una búsqueda de contenido en texto libre, Ente Photos una búsqueda semántica, y Media Search encuentra archivos por significado con un modelo en el dispositivo. PhotoPrism etiqueta las imágenes por contenido y lugar, y digiKam menciona el etiquetado con IA.` },
-          { q: `¿Local significa que mis fotos se quedan en mi propio equipo?`, a: `No automáticamente. La columna Ejecución muestra Local o Híbrido, y una app híbrida como Ente Photos puede usar el servicio alojado del desarrollador, salvo que lo alojes tú. Comprueba dónde están la biblioteca y la copia antes de añadir fotos privadas.` },
+          { q: `¿Necesito un servidor para usar estas apps?`, a: `No en todas. Immich, PhotoPrism y LibrePhotos son apps de servidor; el sitio de PhotoPrism, por ejemplo, ofrece guías para Docker, Raspberry Pi y Synology NAS. digiKam, Excire Foto, PhotoLife y Refto se instalan en un equipo, y Media Search funciona en un móvil Android.` },
+          { q: `¿Qué apps reconocen caras?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto y PhotoLife mencionan funciones de caras o personas en las páginas de sus desarrolladores. El README de Media Search describe una búsqueda por significado, no reconocimiento facial. La agrupación de caras trata datos de personas identificables; lee Errores frecuentes antes de activarla. Las páginas del desarrollador de Refto no mencionan el reconocimiento facial.` },
+          { q: `¿Puedo buscar fotos describiéndolas?`, a: `Varias lo permiten. Immich menciona la búsqueda CLIP, LibrePhotos usa OpenCLIP para la búsqueda semántica, Excire Foto menciona una búsqueda de contenido en texto libre, Ente Photos una búsqueda semántica, y Media Search encuentra archivos por significado con un modelo en el dispositivo. PhotoPrism etiqueta las imágenes por contenido y lugar, y digiKam menciona el etiquetado con IA. Según su desarrollador, Refto encuentra imágenes por lo que muestran, con modelos que se ejecutan por defecto en tu equipo.` },
+          { q: `¿Local significa que mis fotos se quedan en mi propio equipo?`, a: `No automáticamente. La columna Ejecución muestra Local o Híbrido, y una app híbrida como Ente Photos puede usar el servicio alojado del desarrollador, salvo que lo alojes tú. Comprueba dónde están la biblioteca y la copia antes de añadir fotos privadas. Según su política de privacidad, Refto tiene una Cloud AI opcional que está desactivada hasta que la activas.` },
           { q: `¿PromptQuorum gana dinero con estos enlaces?`, a: `En el momento de escribir esto, PromptQuorum no tiene ninguna relación de afiliación con las apps de esta página, y ningún enlace de aquí genera comisión.` },
         ],
       },
@@ -2052,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Fuentes`,
         items: [
           `Sitio web, README o documentación de cada app, enlazados desde su reseña de PromptQuorum.`,
-          `Páginas leídas para esta lista: [README de Immich](https://github.com/immich-app/immich) y [guía de inicio](https://docs.immich.app/overview/quick-start), [ediciones de PhotoPrism](https://www.photoprism.app/editions) y [README](https://github.com/photoprism/photoprism), [documentación de LibrePhotos](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [README de Ente](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) y [README de Media Search](https://github.com/sohamw03/media-search).`,
+          `Páginas leídas para esta lista: [README de Immich](https://github.com/immich-app/immich) y [guía de inicio](https://docs.immich.app/overview/quick-start), [ediciones de PhotoPrism](https://www.photoprism.app/editions) y [README](https://github.com/photoprism/photoprism), [documentación de LibrePhotos](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [README de Ente](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) y [README de Media Search](https://github.com/sohamw03/media-search). Páginas consultadas sobre Refto: [sitio web](https://refto.one), [página de descarga](https://refto.one/app/download), [precios](https://refto.one/app/pricing) y [política de privacidad](https://refto.one/privacy).`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
         ],
       },
@@ -2073,8 +2181,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de biblioteca de fotos con IA local: 8 opciones para organizar y buscar fotos`,
-      description: `Ocho apps para organizar, buscar y etiquetar tus fotos en tu propio equipo o servidor: Immich, PhotoPrism, LibrePhotos, digiKam y más. Precio y licencia.`,
+      headline: `Mejores apps de biblioteca de fotos con IA local: 9 opciones para organizar y buscar fotos`,
+      description: `Nueve apps para organizar, buscar y etiquetar tus fotos en tu propio equipo o servidor: Immich, PhotoPrism, LibrePhotos, digiKam y más. Precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2094,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de biblioteca de fotos con IA local: 8 opciones para organizar y buscar fotos`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de biblioteca de fotos con IA local: 9 opciones para organizar y buscar fotos`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -2106,11 +2214,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Melhores apps de biblioteca de fotos com IA local: 8 opções para organizar e buscar fotos`,
+    title: `Melhores apps de biblioteca de fotos com IA local: 9 opções para organizar e buscar fotos`,
     seoTitle: `Melhores gerenciadores de fotos com IA local: busca e tags`,
-    intro: `Oito apps cobrem as principais formas de organizar, buscar e etiquetar uma biblioteca de fotos no seu próprio hardware: ${reviewLink('immich', 'pt')}, ${reviewLink('photoprism', 'pt')}, ${reviewLink('librephotos', 'pt')}, ${reviewLink('digikam', 'pt')}, ${reviewLink('ente-photos', 'pt')}, ${reviewLink('excire-foto', 'pt')}, ${reviewLink('photolife', 'pt')} e ${reviewLink('media-search', 'pt')}. Esta lista mostra qual escolher para um servidor doméstico, um computador desktop ou um celular Android. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como bibliotecas de fotos.`,
-    metaDescription: `Oito apps para organizar, buscar e etiquetar suas fotos no seu computador ou servidor: Immich, PhotoPrism, LibrePhotos, digiKam e mais. Preço e licença.`,
-    twitterDescription: `Qual app escolher para a sua biblioteca de fotos? Oito apps para servidor doméstico, desktop ou celular Android, com preço e licença tirados dos registros.`,
+    intro: `Nove apps cobrem as principais formas de organizar, buscar e etiquetar uma biblioteca de fotos no seu próprio hardware: ${reviewLink('immich', 'pt')}, ${reviewLink('photoprism', 'pt')}, ${reviewLink('librephotos', 'pt')}, ${reviewLink('digikam', 'pt')}, ${reviewLink('ente-photos', 'pt')}, ${reviewLink('excire-foto', 'pt')}, ${reviewLink('photolife', 'pt')}, ${reviewLink('refto', 'pt')} e ${reviewLink('media-search', 'pt')}. Esta lista mostra qual escolher para um servidor doméstico, um computador desktop ou um celular Android. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como bibliotecas de fotos.`,
+    metaDescription: `Nove apps para organizar, buscar e etiquetar suas fotos no seu computador ou servidor: Immich, PhotoPrism, LibrePhotos, digiKam e mais. Preço e licença.`,
+    twitterDescription: `Qual app escolher para a sua biblioteca de fotos? Nove apps para servidor doméstico, desktop ou celular Android, com preço e licença tirados dos registros.`,
     audience: `Pessoas que querem organizar, buscar e etiquetar a própria biblioteca de fotos, incluindo rostos e cenas, em um servidor doméstico, um computador desktop ou um celular`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2130,11 +2238,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor app local para organizar e buscar uma biblioteca de fotos?`,
-        answer: `Depende de onde a biblioteca deve ficar. O Immich é a opção auto-hospedada com apps para iPhone e Android, o digiKam é a opção gratuita para desktop, e o Ente Photos é um serviço de backup que você também pode hospedar por conta própria. PhotoPrism e LibrePhotos são as outras opções auto-hospedadas, e Excire Foto, PhotoLife e Media Search cobrem o desktop pago e a busca no Android.`,
+        answer: `Depende de onde a biblioteca deve ficar. O Immich é a opção auto-hospedada com apps para iPhone e Android, o digiKam é a opção gratuita para desktop, e o Ente Photos é um serviço de backup que você também pode hospedar por conta própria. PhotoPrism e LibrePhotos são as outras opções auto-hospedadas, e Excire Foto, PhotoLife e Media Search cobrem o desktop pago e a busca no Android. O Refto é outra opção paga, para Mac e, em beta, Windows.`,
         bullets: [
           `Servidor doméstico com apps de celular: Immich (gratuito, AGPL-3.0).`,
           `Outras bibliotecas auto-hospedadas: PhotoPrism (freemium) e LibrePhotos (gratuito, MIT).`,
-          `App desktop sem servidor: digiKam (gratuito; Windows, macOS, Linux), Excire Foto (pago; Windows, macOS) ou PhotoLife (pago; Windows).`,
+          `App desktop sem servidor: digiKam (gratuito; Windows, macOS, Linux), Excire Foto (pago; Windows, macOS) ou PhotoLife (pago; Windows). Também pago: Refto (macOS; beta no Windows).`,
           `Backup entre dispositivos: Ente Photos (freemium, híbrido). Busca em um celular Android: Media Search (gratuito, Apache-2.0).`,
         ],
       },
@@ -2150,7 +2258,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: App desktop pago com busca em texto livre`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: Gerenciador de fotos para Windows com reconhecimento facial`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: App Android gratuito que busca por significado`, anchor: 'pick-media-search' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Biblioteca de imagens, PDFs e páginas web no Mac e no Windows`, anchor: 'pick-refto' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de biblioteca de fotos do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2165,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de biblioteca de fotos escolhidos conforme o lugar onde a biblioteca fica e o que você quer encontrar, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de biblioteca de fotos escolhidos conforme o lugar onde a biblioteca fica e o que você quer encontrar, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Um app de biblioteca de fotos indexa suas imagens para que você possa navegar por pessoa, lugar, data ou conteúdo. “Local” significa que a indexação e o reconhecimento facial rodam no seu próprio computador ou servidor, e não em um serviço web. Alguns apps também oferecem backup hospedado ou partes online opcionais, então confira a coluna Execução.` },
         ],
         items: [
@@ -2173,6 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `App desktop gratuito, sem servidor: ${reviewLink('digikam', 'pt')} (Windows, macOS, Linux).`,
           `Backup entre dispositivos: ${reviewLink('ente-photos', 'pt')}. Apps desktop pagos: ${reviewLink('excire-foto', 'pt')} (Windows, macOS) e ${reviewLink('photolife', 'pt')} (Windows).`,
           `Busca por significado no Android: ${reviewLink('media-search', 'pt')}.`,
+          `Uma biblioteca paga para imagens, PDFs e páginas web, no Mac e em beta no Windows: ${reviewLink('refto', 'pt')}.`,
           `O reconhecimento facial trata dados de pessoas identificáveis; leia Erros comuns antes de ativá-lo.`,
         ],
       },
@@ -2187,6 +2297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Backup entre iPhone, Android e desktop, com auto-hospedagem opcional:** ${reviewLink('ente-photos', 'pt')}.`,
           `**App desktop pago com busca em texto livre, no Mac ou no Windows:** ${reviewLink('excire-foto', 'pt')}. **Só Windows, com reconhecimento facial:** ${reviewLink('photolife', 'pt')}.`,
           `**Encontrar arquivos em um celular Android por significado:** ${reviewLink('media-search', 'pt')}.`,
+          `**Uma biblioteca para imagens, PDFs e páginas web, no Mac e em beta no Windows:** ${reviewLink('refto', 'pt')}.`,
           `**Mais opções na tabela:** ${reviewLink('mylio-photos', 'pt')} (apps de celular e desktop), ${reviewLink('tonfotos', 'pt')} e ${reviewLink('pictopy', 'pt')} (desktop) e ${reviewLink('facet', 'pt')} (pontuação e seleção auto-hospedadas).`,
           `**Se você usa só um sistema operacional:** há uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-ai-photo-libraries-for-mac) e [Windows](/pt/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
@@ -2263,9 +2374,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule-o se você quer uma biblioteca completa com backup ou uma versão para desktop: ele é só para Android, e o README descreve busca, não backup. A instalação é por um APK do GitHub ou pelo Obtainium.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Biblioteca de imagens, PDFs e páginas web no Mac e no Windows`,
+        content: [
+          `**O Refto é uma biblioteca paga e de código fechado para Mac e, em beta, Windows que reúne imagens, vídeos, áudio, PDFs e páginas web e os encontra pelo que mostram e dizem.** A [página de download](https://refto.one/app/download) indica macOS 15 ou posterior em Apple silicon e, em beta, Windows 10 (2004 ou posterior) ou 11 de 64 bits. Segundo o [site do desenvolvedor](https://refto.one), a IA roda no seu computador por padrão e a biblioteca fica nele. A [política de privacidade](https://refto.one/privacy) descreve o recurso opcional Cloud AI (beta), desativado até você ativá-lo, que então envia cópias reduzidas dos itens escolhidos a um serviço em nuvem. A [página de preços](https://refto.one/app/pricing) cita um teste gratuito de 15 dias em cada computador e, depois, uma compra única com atualizações incluídas.`,
+          `${factsLine('refto', 'pt', LABELS.pt)}`,
+          `Pule se precisar de busca por rosto ou pessoa, app para celular, Linux ou um Mac Intel: as páginas do desenvolvedor não mencionam reconhecimento facial nem indicam app para celular, versão para Linux ou para Mac Intel. O desenvolvedor diz que o instalador para Windows ainda não é assinado, então o Windows pode avisar, e o download exige uma conta gratuita.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar uma informação. Clicar no nome abre a análise do PromptQuorum. Todas as informações vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2274,7 +2394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Como escolher`,
         items: [
-          `**Comece pelo lugar onde a biblioteca deve ficar.** Immich, PhotoPrism e LibrePhotos são apps de servidor; digiKam, Excire Foto e PhotoLife são instalados em um computador; o Media Search fica em um celular Android.`,
+          `**Comece pelo lugar onde a biblioteca deve ficar.** Immich, PhotoPrism e LibrePhotos são apps de servidor; digiKam, Excire Foto, PhotoLife e Refto são instalados em um computador; o Media Search fica em um celular Android.`,
           `**Decida como as fotos entram.** O backup do celular precisa de um app no celular: Immich e Ente Photos citam um. Os apps de desktop trabalham com as pastas e unidades daquele computador.`,
           `**Separe os tipos de busca.** Agrupamento de rostos, busca em texto livre por descrição e rótulos e tags são recursos diferentes: leia a linha da opção correspondente.`,
           `**Confira onde o trabalho acontece.** A coluna Execução da tabela mostra Local ou Híbrido. Apps híbridos também podem usar serviços hospedados.`,
@@ -2312,12 +2432,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor app local para organizar uma biblioteca de fotos?`, a: `Depende de onde a biblioteca deve ficar. O Immich combina com um servidor doméstico com apps para iPhone e Android, o digiKam com uma solução gratuita para desktop no Windows, macOS ou Linux, e o Ente Photos com backup entre dispositivos. As outras opções cobrem apps desktop pagos, mais bibliotecas auto-hospedadas e a busca no Android.` },
-          { q: `Quais destes apps são gratuitos?`, a: `Immich, LibrePhotos, digiKam e Media Search constam como gratuitos. PhotoPrism e Ente Photos são freemium, com uma edição ou nível gratuito e opções pagas. Excire Foto e PhotoLife são pagos e, segundo seus desenvolvedores, oferecem teste gratuito; consulte cada análise para ver limites e partes pagas opcionais.` },
+          { q: `Quais destes apps são gratuitos?`, a: `Immich, LibrePhotos, digiKam e Media Search constam como gratuitos. PhotoPrism e Ente Photos são freemium, com uma edição ou nível gratuito e opções pagas. Excire Foto e PhotoLife são pagos e, segundo seus desenvolvedores, oferecem teste gratuito; consulte cada análise para ver limites e partes pagas opcionais. O Refto também é pago, com 15 dias de teste gratuito e depois uma compra única, segundo o site.` },
           { q: `Quais apps têm versão para iPhone ou Android?`, a: `Immich e Ente Photos têm apps para iPhone e Android, e o Media Search é um app Android. Para o LibrePhotos, confira na documentação se existe um app de celular, e a página inicial do PhotoPrism remete ao guia do desenvolvedor para apps móveis. A coluna Plataformas da tabela mostra quais apps marcados citam iOS ou Android.` },
-          { q: `Preciso de um servidor para usar esses apps?`, a: `Não em todos. Immich, PhotoPrism e LibrePhotos são apps de servidor; o site do PhotoPrism, por exemplo, traz guias para Docker, Raspberry Pi e Synology NAS. digiKam, Excire Foto e PhotoLife são instalados em um computador, e o Media Search roda em um celular Android.` },
-          { q: `Quais apps reconhecem rostos?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto e PhotoLife citam recursos de rostos ou pessoas nas páginas de seus desenvolvedores. O README do Media Search descreve busca por significado, não reconhecimento facial. O agrupamento de rostos trata dados de pessoas identificáveis; leia Erros comuns antes de ativá-lo.` },
-          { q: `Posso buscar fotos descrevendo-as?`, a: `Vários permitem. O Immich cita a busca CLIP, o LibrePhotos usa OpenCLIP para a busca semântica, o Excire Foto cita uma busca de conteúdo em texto livre, o Ente Photos uma busca semântica, e o Media Search encontra arquivos por significado com um modelo no dispositivo. O PhotoPrism rotula imagens por conteúdo e local, e o digiKam cita etiquetagem com IA.` },
-          { q: `Local significa que minhas fotos ficam no meu próprio equipamento?`, a: `Não automaticamente. A coluna Execução mostra Local ou Híbrido, e um app híbrido como o Ente Photos pode usar o serviço hospedado do desenvolvedor, a menos que você o hospede. Confira onde ficam a biblioteca e o backup antes de adicionar fotos privadas.` },
+          { q: `Preciso de um servidor para usar esses apps?`, a: `Não em todos. Immich, PhotoPrism e LibrePhotos são apps de servidor; o site do PhotoPrism, por exemplo, traz guias para Docker, Raspberry Pi e Synology NAS. digiKam, Excire Foto, PhotoLife e Refto são instalados em um computador, e o Media Search roda em um celular Android.` },
+          { q: `Quais apps reconhecem rostos?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto e PhotoLife citam recursos de rostos ou pessoas nas páginas de seus desenvolvedores. O README do Media Search descreve busca por significado, não reconhecimento facial. O agrupamento de rostos trata dados de pessoas identificáveis; leia Erros comuns antes de ativá-lo. As páginas do desenvolvedor do Refto não mencionam reconhecimento facial.` },
+          { q: `Posso buscar fotos descrevendo-as?`, a: `Vários permitem. O Immich cita a busca CLIP, o LibrePhotos usa OpenCLIP para a busca semântica, o Excire Foto cita uma busca de conteúdo em texto livre, o Ente Photos uma busca semântica, e o Media Search encontra arquivos por significado com um modelo no dispositivo. O PhotoPrism rotula imagens por conteúdo e local, e o digiKam cita etiquetagem com IA. Segundo o desenvolvedor, o Refto encontra imagens pelo que mostram, com modelos que rodam no seu computador por padrão.` },
+          { q: `Local significa que minhas fotos ficam no meu próprio equipamento?`, a: `Não automaticamente. A coluna Execução mostra Local ou Híbrido, e um app híbrido como o Ente Photos pode usar o serviço hospedado do desenvolvedor, a menos que você o hospede. Confira onde ficam a biblioteca e o backup antes de adicionar fotos privadas. Segundo a política de privacidade, o Refto tem o Cloud AI opcional, desativado até você ativá-lo.` },
           { q: `O PromptQuorum ganha dinheiro com esses links?`, a: `No momento em que este texto foi escrito, o PromptQuorum não tem relação de afiliado com os apps desta página, e nenhum link aqui gera comissão.` },
         ],
       },
@@ -2326,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Fontes`,
         items: [
           `Site, README ou documentação de cada app, com link na respectiva análise do PromptQuorum.`,
-          `Páginas lidas para esta lista: [README do Immich](https://github.com/immich-app/immich) e [guia de início rápido](https://docs.immich.app/overview/quick-start), [edições do PhotoPrism](https://www.photoprism.app/editions) e [README](https://github.com/photoprism/photoprism), [documentação do LibrePhotos](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [README do Ente](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) e [README do Media Search](https://github.com/sohamw03/media-search).`,
+          `Páginas lidas para esta lista: [README do Immich](https://github.com/immich-app/immich) e [guia de início rápido](https://docs.immich.app/overview/quick-start), [edições do PhotoPrism](https://www.photoprism.app/editions) e [README](https://github.com/photoprism/photoprism), [documentação do LibrePhotos](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [README do Ente](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/) e [README do Media Search](https://github.com/sohamw03/media-search). Páginas lidas sobre o Refto: [site](https://refto.one), [página de download](https://refto.one/app/download), [preços](https://refto.one/app/pricing) e [política de privacidade](https://refto.one/privacy).`,
           `[Diretório de apps de IA local do PromptQuorum](/pt/directory): os registros que esta página lê.`,
         ],
       },
@@ -2347,8 +2467,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de biblioteca de fotos com IA local: 8 opções para organizar e buscar fotos`,
-      description: `Oito apps para organizar, buscar e etiquetar suas fotos no seu computador ou servidor: Immich, PhotoPrism, LibrePhotos, digiKam e mais. Preço e licença.`,
+      headline: `Melhores apps de biblioteca de fotos com IA local: 9 opções para organizar e buscar fotos`,
+      description: `Nove apps para organizar, buscar e etiquetar suas fotos no seu computador ou servidor: Immich, PhotoPrism, LibrePhotos, digiKam e mais. Preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2368,7 +2488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de biblioteca de fotos com IA local: 8 opções para organizar e buscar fotos`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de biblioteca de fotos com IA local: 9 opções para organizar e buscar fotos`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -2380,11 +2500,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 8 خيارات لتنظيم الصور والبحث فيها`,
+    title: `أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 9 خيارات لتنظيم الصور والبحث فيها`,
     seoTitle: `أفضل تطبيقات مكتبة الصور المحلية: تنظيم وبحث ووسوم`,
-    intro: `ثمانية تطبيقات تغطي الطرق الرئيسية لتنظيم مكتبة صور والبحث فيها ووسمها على أجهزتك الخاصة: ${reviewLink('immich', 'ar')} و${reviewLink('photoprism', 'ar')} و${reviewLink('librephotos', 'ar')} و${reviewLink('digikam', 'ar')} و${reviewLink('ente-photos', 'ar')} و${reviewLink('excire-foto', 'ar')} و${reviewLink('photolife', 'ar')} و${reviewLink('media-search', 'ar')}. تخبرك هذه القائمة بما تختاره لخادم منزلي أو حاسوب مكتبي أو هاتف Android. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الموسومة بوصفها مكتبات صور وعددها ${N}.`,
-    metaDescription: `ثمانية تطبيقات لتنظيم صورك والبحث فيها ووسمها على حاسوبك أو خادمك: Immich وPhotoPrism وLibrePhotos وdigiKam وغيرها، مع السعر والرخصة.`,
-    twitterDescription: `أي تطبيق تختار لمكتبة صورك؟ ثمانية تطبيقات لخادم منزلي أو حاسوب مكتبي أو هاتف Android، مع السعر والرخصة من سجلات التطبيقات.`,
+    intro: `تسعة تطبيقات تغطي الطرق الرئيسية لتنظيم مكتبة صور والبحث فيها ووسمها على أجهزتك الخاصة: ${reviewLink('immich', 'ar')} و${reviewLink('photoprism', 'ar')} و${reviewLink('librephotos', 'ar')} و${reviewLink('digikam', 'ar')} و${reviewLink('ente-photos', 'ar')} و${reviewLink('excire-foto', 'ar')} و${reviewLink('photolife', 'ar')} و${reviewLink('refto', 'ar')} و${reviewLink('media-search', 'ar')}. تخبرك هذه القائمة بما تختاره لخادم منزلي أو حاسوب مكتبي أو هاتف Android. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الموسومة بوصفها مكتبات صور وعددها ${N}.`,
+    metaDescription: `تسعة تطبيقات لتنظيم صورك والبحث فيها ووسمها على حاسوبك أو خادمك: Immich وPhotoPrism وLibrePhotos وdigiKam وغيرها، مع السعر والرخصة.`,
+    twitterDescription: `أي تطبيق تختار لمكتبة صورك؟ تسعة تطبيقات لخادم منزلي أو حاسوب مكتبي أو هاتف Android، مع السعر والرخصة من سجلات التطبيقات.`,
     audience: `من يريدون تنظيم مكتبة صورهم الخاصة والبحث فيها ووسمها، بما فيها الوجوه والمشاهد، على خادم منزلي أو حاسوب مكتبي أو هاتف`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2404,11 +2524,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: `ما أفضل تطبيق محلي لتنظيم مكتبة الصور والبحث فيها؟`,
-        answer: `يتوقف الأمر على المكان الذي تريد أن تعيش فيه المكتبة. Immich هو الخيار المستضاف ذاتيا مع تطبيقات لـ iPhone وAndroid، وdigiKam هو الخيار المكتبي المجاني، وEnte Photos خدمة نسخ احتياطي يمكنك استضافتها بنفسك أيضا. أما PhotoPrism وLibrePhotos فخياران آخران مستضافان ذاتيا، وتغطي Excire Foto وPhotoLife وMedia Search الاستخدام المكتبي المدفوع والبحث على Android.`,
+        answer: `يتوقف الأمر على المكان الذي تريد أن تعيش فيه المكتبة. Immich هو الخيار المستضاف ذاتيا مع تطبيقات لـ iPhone وAndroid، وdigiKam هو الخيار المكتبي المجاني، وEnte Photos خدمة نسخ احتياطي يمكنك استضافتها بنفسك أيضا. أما PhotoPrism وLibrePhotos فخياران آخران مستضافان ذاتيا، وتغطي Excire Foto وPhotoLife وMedia Search الاستخدام المكتبي المدفوع والبحث على Android. وRefto خيار مدفوع آخر على Mac، وبإصدار تجريبي على Windows.`,
         bullets: [
           `خادم منزلي مع تطبيقات للهاتف: Immich (مجاني، AGPL-3.0).`,
           `مكتبات أخرى مستضافة ذاتيا: PhotoPrism (فريميوم) وLibrePhotos (مجاني، MIT).`,
-          `تطبيق مكتبي بلا خادم: digiKam (مجاني؛ Windows وmacOS وLinux) أو Excire Foto (مدفوع؛ Windows وmacOS) أو PhotoLife (مدفوع؛ Windows).`,
+          `تطبيق مكتبي بلا خادم: digiKam (مجاني؛ Windows وmacOS وLinux) أو Excire Foto (مدفوع؛ Windows وmacOS) أو PhotoLife (مدفوع؛ Windows). ومن المدفوعة أيضًا Refto (macOS؛ وWindows تجريبي).`,
           `نسخ احتياطي عبر الأجهزة: Ente Photos (فريميوم، هجين). البحث في هاتف Android: Media Search (مجاني، Apache-2.0).`,
         ],
       },
@@ -2424,7 +2544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: تطبيق مكتبي مدفوع مع بحث بالنص الحر`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: مدير صور لـ Windows مع تعرف على الوجوه`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: تطبيق Android مجاني للبحث بالمعنى`, anchor: 'pick-media-search' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: مكتبة للصور وملفات PDF وصفحات الويب على Mac وWindows`, anchor: 'pick-refto' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات مكتبة الصور في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2439,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات لمكتبة الصور اختيرت بحسب مكان وجود المكتبة وما تريد العثور عليه، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات لمكتبة الصور اختيرت بحسب مكان وجود المكتبة وما تريد العثور عليه، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `يفهرس تطبيق مكتبة الصور صورك لتتصفحها بحسب الشخص أو المكان أو التاريخ أو المحتوى. تعني كلمة «محلي» أن الفهرسة والتعرف على الوجوه يعملان على حاسوبك أو خادمك بدلا من خدمة ويب. وتقدم بعض التطبيقات نسخا احتياطيا مستضافا أو أجزاء اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -2447,6 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تطبيق مكتبي مجاني بلا خادم: ${reviewLink('digikam', 'ar')} (Windows وmacOS وLinux).`,
           `نسخ احتياطي عبر الأجهزة: ${reviewLink('ente-photos', 'ar')}. تطبيقان مكتبيان مدفوعان: ${reviewLink('excire-foto', 'ar')} (Windows وmacOS) و${reviewLink('photolife', 'ar')} (Windows).`,
           `البحث بالمعنى على Android: ${reviewLink('media-search', 'ar')}.`,
+          `مكتبة مدفوعة للصور وملفات PDF وصفحات الويب على Mac، وبإصدار تجريبي على Windows: ${reviewLink('refto', 'ar')}.`,
           `يعالج التعرف على الوجوه بيانات أشخاص يمكن التعرف عليهم؛ اقرأ «أخطاء شائعة» قبل تفعيله.`,
         ],
       },
@@ -2461,6 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**نسخ احتياطي عبر iPhone وAndroid وسطح المكتب، مع استضافة ذاتية اختيارية:** ${reviewLink('ente-photos', 'ar')}.`,
           `**تطبيق مكتبي مدفوع مع بحث بالنص الحر على Mac أو Windows:** ${reviewLink('excire-foto', 'ar')}. **Windows فقط مع تعرف على الوجوه:** ${reviewLink('photolife', 'ar')}.`,
           `**العثور على ملفات في هاتف Android بحسب المعنى:** ${reviewLink('media-search', 'ar')}.`,
+          `**مكتبة واحدة للصور وملفات PDF وصفحات الويب على Mac، وتجريبية على Windows:** ${reviewLink('refto', 'ar')}.`,
           `**خيارات أخرى في الجدول:** ${reviewLink('mylio-photos', 'ar')} (تطبيقات للهاتف وسطح المكتب) و${reviewLink('tonfotos', 'ar')} و${reviewLink('pictopy', 'ar')} (سطح المكتب) و${reviewLink('facet', 'ar')} (تقييم وفرز مستضافان ذاتيا).`,
           `**نظام تشغيل واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-ai-photo-libraries-for-mac) و[Windows](/ar/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
@@ -2537,9 +2660,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كنت تريد مكتبة كاملة مع نسخ احتياطي أو نسخة لسطح المكتب: فهو لنظام Android فقط، ويصف README البحث لا النسخ الاحتياطي. ويثبَّت عبر ملف APK من GitHub أو Obtainium.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: مكتبة للصور وملفات PDF وصفحات الويب على Mac وWindows`,
+        content: [
+          `**Refto مكتبة مدفوعة ومغلقة المصدر لنظام Mac، ولـ Windows بإصدار تجريبي، تجمع الصور ومقاطع الفيديو والصوت وملفات PDF وصفحات الويب معًا، وتجدها بحسب ما تُظهره وما تقوله.** تذكر [صفحة التنزيل](https://refto.one/app/download) نظام macOS 15 أو أحدث على Apple silicon، وإصدارًا تجريبيًا لنظام Windows 10 (2004 أو أحدث) أو 11 بنظام 64 بت. وبحسب [موقع المطوّر](https://refto.one) يعمل الذكاء الاصطناعي على حاسوبك افتراضيًا وتبقى المكتبة عليه. وتصف [سياسة الخصوصية](https://refto.one/privacy) ميزة Cloud AI الاختيارية (تجريبية) التي تبقى معطّلة حتى تفعّلها ثم ترسل نسخًا مصغّرة من العناصر التي تختارها إلى خدمة سحابية. وتذكر [صفحة الأسعار](https://refto.one/app/pricing) فترة تجريبية مجانية مدتها 15 يومًا على كل حاسوب، ثم شراءً لمرة واحدة مع التحديثات.`,
+          `${factsLine('refto', 'ar', LABELS.ar)}`,
+          `تجنّبه إذا احتجت إلى بحث بالوجوه أو بالأشخاص، أو إلى تطبيق للهاتف أو Linux أو Mac بشريحة Intel: لا تذكر صفحات المطوّر التعرف على الوجوه، ولا تطبيقًا للهاتف ولا إصدارًا لـ Linux أو لأجهزة Mac بشريحة Intel. ويقول المطوّر إن مثبّت Windows غير موقّع رقميًا بعد، فقد يحذّرك Windows، ويتطلب التنزيل حسابًا مجانيًا.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. يفتح النقر على الاسم مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2548,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `كيف تختار`,
         items: [
-          `**ابدأ بالمكان الذي تريد أن تعيش فيه المكتبة.** Immich وPhotoPrism وLibrePhotos تطبيقات خوادم؛ وdigiKam وExcire Foto وPhotoLife تُثبَّت على حاسوب؛ أما Media Search فيعمل على هاتف Android.`,
+          `**ابدأ بالمكان الذي تريد أن تعيش فيه المكتبة.** Immich وPhotoPrism وLibrePhotos تطبيقات خوادم؛ وdigiKam وExcire Foto وPhotoLife وRefto تُثبَّت على حاسوب؛ أما Media Search فيعمل على هاتف Android.`,
           `**حدد كيف تدخل الصور.** النسخ الاحتياطي للهاتف يحتاج إلى تطبيق على الهاتف: يذكر Immich وEnte Photos تطبيقا كهذا. وتعمل التطبيقات المكتبية مع مجلدات ذلك الحاسوب ومحركاته.`,
           `**ميّز بين أنواع البحث.** تجميع الوجوه والبحث بالنص الحر بحسب الوصف والوسوم ميزات مختلفة: اقرأ سطر الخيار المعني أعلاه.`,
           `**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» في الجدول القيمة محلي أو هجين. وقد تستخدم التطبيقات الهجينة خدمات مستضافة أيضا.`,
@@ -2586,12 +2718,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل تطبيق محلي لتنظيم مكتبة الصور؟`, a: `يتوقف الأمر على المكان الذي تريد أن تعيش فيه المكتبة. يناسب Immich خادما منزليا مع تطبيقات لـ iPhone وAndroid، ويناسب digiKam حلا مكتبيا مجانيا على Windows أو macOS أو Linux، ويناسب Ente Photos النسخ الاحتياطي عبر الأجهزة. وتغطي الخيارات الأخرى التطبيقات المكتبية المدفوعة ومكتبات مستضافة ذاتيا أخرى والبحث على Android.` },
-          { q: `أي هذه التطبيقات مجاني؟`, a: `Immich وLibrePhotos وdigiKam وMedia Search مدرجة بوصفها مجانية. وPhotoPrism وEnte Photos فريميوم، بنسخة أو مستوى مجاني وخيارات مدفوعة. أما Excire Foto وPhotoLife فمدفوعان ويقدمان نسخة تجريبية مجانية بحسب مطوريهما؛ راجع كل مراجعة لمعرفة الحدود والأجزاء المدفوعة الاختيارية.` },
+          { q: `أي هذه التطبيقات مجاني؟`, a: `Immich وLibrePhotos وdigiKam وMedia Search مدرجة بوصفها مجانية. وPhotoPrism وEnte Photos فريميوم، بنسخة أو مستوى مجاني وخيارات مدفوعة. أما Excire Foto وPhotoLife فمدفوعان ويقدمان نسخة تجريبية مجانية بحسب مطوريهما؛ راجع كل مراجعة لمعرفة الحدود والأجزاء المدفوعة الاختيارية. وRefto مدفوع كذلك، بفترة تجريبية مجانية مدتها 15 يومًا ثم شراء لمرة واحدة بحسب موقعه.` },
           { q: `أي التطبيقات لها نسخة لـ iPhone أو Android؟`, a: `لدى Immich وEnte Photos تطبيقات لـ iPhone وAndroid، وMedia Search تطبيق Android. وبالنسبة إلى LibrePhotos فراجع وثائقه لمعرفة هل يوجد تطبيق هاتف، وتحيل الصفحة الرئيسية لـ PhotoPrism إلى دليل المطورين فيما يخص تطبيقات الجوال. ويعرض عمود «المنصات» في الجدول التطبيقات الموسومة التي تذكر iOS أو Android.` },
-          { q: `هل أحتاج إلى خادم لاستخدام هذه التطبيقات؟`, a: `ليس في جميعها. Immich وPhotoPrism وLibrePhotos تطبيقات خوادم؛ ويعرض موقع PhotoPrism مثلا أدلة لـ Docker وRaspberry Pi وSynology NAS. أما digiKam وExcire Foto وPhotoLife فتُثبَّت على حاسوب، ويعمل Media Search على هاتف Android.` },
-          { q: `أي التطبيقات تتعرف على الوجوه؟`, a: `تذكر Immich وPhotoPrism وLibrePhotos وdigiKam وEnte Photos وExcire Foto وPhotoLife ميزات للوجوه أو الأشخاص في صفحات مطوريها. ويصف README الخاص بـ Media Search بحثا بحسب المعنى لا تعرفا على الوجوه. ويعالج تجميع الوجوه بيانات أشخاص يمكن التعرف عليهم؛ اقرأ «أخطاء شائعة» قبل تفعيله.` },
-          { q: `هل يمكنني البحث عن الصور بوصفها؟`, a: `يتيح ذلك عدة تطبيقات. يذكر Immich البحث بـ CLIP، ويستخدم LibrePhotos نموذج OpenCLIP للبحث الدلالي، ويذكر Excire Foto بحثا في المحتوى بالنص الحر، ويذكر Ente Photos بحثا دلاليا، ويعثر Media Search على الملفات بحسب المعنى بنموذج على الجهاز. ويضع PhotoPrism وسوما على الصور بحسب المحتوى والمكان، ويذكر digiKam الوسم بالذكاء الاصطناعي.` },
-          { q: `هل «محلي» يعني أن صوري تبقى على جهازي؟`, a: `ليس تلقائيا. يعرض عمود «التشغيل» القيمة محلي أو هجين، وقد يستخدم تطبيق هجين مثل Ente Photos خدمة المطور المستضافة ما لم تستضفه بنفسك. تحقق من مكان المكتبة والنسخة الاحتياطية قبل إضافة صور خاصة.` },
+          { q: `هل أحتاج إلى خادم لاستخدام هذه التطبيقات؟`, a: `ليس في جميعها. Immich وPhotoPrism وLibrePhotos تطبيقات خوادم؛ ويعرض موقع PhotoPrism مثلا أدلة لـ Docker وRaspberry Pi وSynology NAS. أما digiKam وExcire Foto وPhotoLife وRefto فتُثبَّت على حاسوب، ويعمل Media Search على هاتف Android.` },
+          { q: `أي التطبيقات تتعرف على الوجوه؟`, a: `تذكر Immich وPhotoPrism وLibrePhotos وdigiKam وEnte Photos وExcire Foto وPhotoLife ميزات للوجوه أو الأشخاص في صفحات مطوريها. ويصف README الخاص بـ Media Search بحثا بحسب المعنى لا تعرفا على الوجوه. ويعالج تجميع الوجوه بيانات أشخاص يمكن التعرف عليهم؛ اقرأ «أخطاء شائعة» قبل تفعيله. ولا تذكر صفحات مطوّر Refto التعرف على الوجوه.` },
+          { q: `هل يمكنني البحث عن الصور بوصفها؟`, a: `يتيح ذلك عدة تطبيقات. يذكر Immich البحث بـ CLIP، ويستخدم LibrePhotos نموذج OpenCLIP للبحث الدلالي، ويذكر Excire Foto بحثا في المحتوى بالنص الحر، ويذكر Ente Photos بحثا دلاليا، ويعثر Media Search على الملفات بحسب المعنى بنموذج على الجهاز. ويضع PhotoPrism وسوما على الصور بحسب المحتوى والمكان، ويذكر digiKam الوسم بالذكاء الاصطناعي. وبحسب مطوّره يعثر Refto على الصور بما تُظهره، بنماذج تعمل على حاسوبك افتراضيًا.` },
+          { q: `هل «محلي» يعني أن صوري تبقى على جهازي؟`, a: `ليس تلقائيا. يعرض عمود «التشغيل» القيمة محلي أو هجين، وقد يستخدم تطبيق هجين مثل Ente Photos خدمة المطور المستضافة ما لم تستضفه بنفسك. تحقق من مكان المكتبة والنسخة الاحتياطية قبل إضافة صور خاصة. وبحسب سياسة الخصوصية لدى Refto ميزة Cloud AI اختيارية تبقى معطّلة حتى تفعّلها.` },
           { q: `هل تكسب PromptQuorum مالا من هذه الروابط؟`, a: `وقت كتابة هذه الصفحة لا تربط PromptQuorum بالتطبيقات المذكورة هنا أي علاقة تسويق بالعمولة، ولا يحقق أي رابط هنا عمولة.` },
         ],
       },
@@ -2600,7 +2732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `المصادر`,
         items: [
           `الموقع الرسمي لكل تطبيق أو ملف README أو الوثائق، وهي مرتبطة من مراجعته في PromptQuorum.`,
-          `صفحات قُرئت لهذه القائمة: [README الخاص بـ Immich](https://github.com/immich-app/immich) و[دليل البدء السريع](https://docs.immich.app/overview/quick-start)، و[إصدارات PhotoPrism](https://www.photoprism.app/editions) و[README](https://github.com/photoprism/photoprism)، و[وثائق LibrePhotos](https://docs.librephotos.com/)، و[digiKam](https://www.digikam.org/)، و[README الخاص بـ Ente](https://github.com/ente-io/ente)، و[Excire Foto](https://excire.com/en/excire-foto/)، و[PhotoLife](https://www.lunarship.com/)، و[README الخاص بـ Media Search](https://github.com/sohamw03/media-search).`,
+          `صفحات قُرئت لهذه القائمة: [README الخاص بـ Immich](https://github.com/immich-app/immich) و[دليل البدء السريع](https://docs.immich.app/overview/quick-start)، و[إصدارات PhotoPrism](https://www.photoprism.app/editions) و[README](https://github.com/photoprism/photoprism)، و[وثائق LibrePhotos](https://docs.librephotos.com/)، و[digiKam](https://www.digikam.org/)، و[README الخاص بـ Ente](https://github.com/ente-io/ente)، و[Excire Foto](https://excire.com/en/excire-foto/)، و[PhotoLife](https://www.lunarship.com/)، و[README الخاص بـ Media Search](https://github.com/sohamw03/media-search). صفحات قُرئت عن Refto: [الموقع](https://refto.one) و[صفحة التنزيل](https://refto.one/app/download) و[الأسعار](https://refto.one/app/pricing) و[سياسة الخصوصية](https://refto.one/privacy).`,
           `[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/ar/directory): السجلات التي تقرؤها هذه الصفحة.`,
         ],
       },
@@ -2621,8 +2753,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 8 خيارات لتنظيم الصور والبحث فيها`,
-      description: `ثمانية تطبيقات لتنظيم صورك والبحث فيها ووسمها على حاسوبك أو خادمك: Immich وPhotoPrism وLibrePhotos وdigiKam وغيرها، مع السعر والرخصة.`,
+      headline: `أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 9 خيارات لتنظيم الصور والبحث فيها`,
+      description: `تسعة تطبيقات لتنظيم صورك والبحث فيها ووسمها على حاسوبك أو خادمك: Immich وPhotoPrism وLibrePhotos وdigiKam وغيرها، مع السعر والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2642,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 8 خيارات لتنظيم الصور والبحث فيها`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي: 9 خيارات لتنظيم الصور والبحث فيها`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },
@@ -2654,11 +2786,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `로컬 AI 사진 관리 앱 추천: 사진 정리·검색 8선`,
-    seoTitle: `로컬 AI 사진 관리 앱 추천: 정리·검색·태그 8선`,
-    intro: `내 하드웨어에서 사진 라이브러리를 정리하고 검색하고 태그를 붙이는 주요 방법은 ${reviewLink('immich', 'ko')}, ${reviewLink('photoprism', 'ko')}, ${reviewLink('librephotos', 'ko')}, ${reviewLink('digikam', 'ko')}, ${reviewLink('ente-photos', 'ko')}, ${reviewLink('excire-foto', 'ko')}, ${reviewLink('photolife', 'ko')}, ${reviewLink('media-search', 'ko')}, 이 8개 앱으로 대부분 해결됩니다. 이 목록은 홈 서버, 데스크톱 컴퓨터, Android 휴대폰 중 무엇에 어떤 앱을 고르면 좋은지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 사진 라이브러리로 분류된 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `내 컴퓨터나 서버에서 사진을 정리하고 검색하고 태그를 붙이는 앱 8개를 소개합니다. Immich, PhotoPrism, LibrePhotos, digiKam 등의 가격과 라이선스를 비교하세요.`,
-    twitterDescription: `내 사진 라이브러리에는 어떤 앱이 맞을까요? 홈 서버, 데스크톱, Android 휴대폰용 앱 8개를 앱 기록의 가격과 라이선스와 함께 소개합니다.`,
+    title: `로컬 AI 사진 관리 앱 추천: 사진 정리·검색 9선`,
+    seoTitle: `로컬 AI 사진 관리 앱 추천: 정리·검색·태그 9선`,
+    intro: `내 하드웨어에서 사진 라이브러리를 정리하고 검색하고 태그를 붙이는 주요 방법은 ${reviewLink('immich', 'ko')}, ${reviewLink('photoprism', 'ko')}, ${reviewLink('librephotos', 'ko')}, ${reviewLink('digikam', 'ko')}, ${reviewLink('ente-photos', 'ko')}, ${reviewLink('excire-foto', 'ko')}, ${reviewLink('photolife', 'ko')}, ${reviewLink('refto', 'ko')}, ${reviewLink('media-search', 'ko')}, 이 9개 앱으로 대부분 해결됩니다. 이 목록은 홈 서버, 데스크톱 컴퓨터, Android 휴대폰 중 무엇에 어떤 앱을 고르면 좋은지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 사진 라이브러리로 분류된 앱 ${N}개를 모두 실었습니다.`,
+    metaDescription: `내 컴퓨터나 서버에서 사진을 정리하고 검색하고 태그를 붙이는 앱 9개를 소개합니다. Immich, PhotoPrism, LibrePhotos, digiKam 등의 가격과 라이선스를 비교하세요.`,
+    twitterDescription: `내 사진 라이브러리에는 어떤 앱이 맞을까요? 홈 서버, 데스크톱, Android 휴대폰용 앱 9개를 앱 기록의 가격과 라이선스와 함께 소개합니다.`,
     audience: `홈 서버, 데스크톱 컴퓨터, 휴대폰에서 얼굴과 장면을 포함한 자신의 사진 라이브러리를 정리하고 검색하고 태그를 붙이려는 사람`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2678,11 +2810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: `사진 라이브러리를 정리하고 검색하기에 가장 좋은 로컬 앱은 무엇입니까?`,
-        answer: `라이브러리를 어디에 두느냐에 따라 달라집니다. Immich는 iPhone·Android 앱이 있는 셀프호스팅 선택지이고, digiKam은 무료 데스크톱 선택지이며, Ente Photos는 직접 호스팅할 수도 있는 백업 서비스입니다. PhotoPrism과 LibrePhotos는 다른 셀프호스팅 선택지이고, Excire Foto, PhotoLife, Media Search는 유료 데스크톱 사용과 Android 검색을 맡습니다.`,
+        answer: `라이브러리를 어디에 두느냐에 따라 달라집니다. Immich는 iPhone·Android 앱이 있는 셀프호스팅 선택지이고, digiKam은 무료 데스크톱 선택지이며, Ente Photos는 직접 호스팅할 수도 있는 백업 서비스입니다. PhotoPrism과 LibrePhotos는 다른 셀프호스팅 선택지이고, Excire Foto, PhotoLife, Media Search는 유료 데스크톱 사용과 Android 검색을 맡습니다. Refto는 Mac과 베타 Windows를 지원하는 또 다른 유료 선택지입니다.`,
         bullets: [
           `휴대폰 앱이 있는 홈 서버: Immich (무료, AGPL-3.0).`,
           `다른 셀프호스팅 라이브러리: PhotoPrism (프리미엄)과 LibrePhotos (무료, MIT).`,
-          `서버 없는 데스크톱 앱: digiKam (무료; Windows, macOS, Linux), Excire Foto (유료; Windows, macOS), PhotoLife (유료; Windows).`,
+          `서버 없는 데스크톱 앱: digiKam (무료; Windows, macOS, Linux), Excire Foto (유료; Windows, macOS), PhotoLife (유료; Windows). 유료 앱으로는 Refto(macOS, Windows는 베타)도 있습니다.`,
           `여러 기기 백업: Ente Photos (프리미엄, 하이브리드). Android 휴대폰 검색: Media Search (무료, Apache-2.0).`,
         ],
       },
@@ -2698,7 +2830,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('excire-foto').name}: 자유 문장 검색이 되는 유료 데스크톱 앱`, anchor: 'pick-excire-foto' },
       { label: `${toolOf('photolife').name}: 얼굴 인식을 갖춘 Windows 사진 관리 도구`, anchor: 'pick-photolife' },
       { label: `${toolOf('media-search').name}: 의미로 검색하는 무료 Android 앱`, anchor: 'pick-media-search' },
-      { label: `추천 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('refto').name}: Mac과 Windows에서 쓰는 사진·PDF·웹 페이지 라이브러리`, anchor: 'pick-refto' },
+      { label: `추천 9개 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 사진 라이브러리 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2713,7 +2846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `라이브러리를 어디에 두는지와 무엇을 찾고 싶은지에 따라 고른 사진 라이브러리 앱 8개이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `라이브러리를 어디에 두는지와 무엇을 찾고 싶은지에 따라 고른 사진 라이브러리 앱 9개이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `사진 라이브러리 앱은 사진을 인물, 장소, 날짜, 내용별로 볼 수 있도록 색인을 만듭니다. “로컬”은 색인과 얼굴 인식이 웹 서비스가 아니라 내 컴퓨터나 서버에서 실행된다는 뜻입니다. 일부 앱은 호스팅 백업이나 선택적 온라인 기능도 제공하므로 “실행 방식” 열을 확인하십시오.` },
         ],
         items: [
@@ -2721,6 +2854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `서버 없는 무료 데스크톱 앱: ${reviewLink('digikam', 'ko')} (Windows, macOS, Linux).`,
           `여러 기기 백업: ${reviewLink('ente-photos', 'ko')}. 유료 데스크톱 앱: ${reviewLink('excire-foto', 'ko')} (Windows, macOS), ${reviewLink('photolife', 'ko')} (Windows).`,
           `Android에서 의미로 검색: ${reviewLink('media-search', 'ko')}.`,
+          `사진, PDF, 웹 페이지를 모으는 유료 라이브러리(Mac, Windows는 베타): ${reviewLink('refto', 'ko')}.`,
           `얼굴 인식은 식별 가능한 사람의 데이터를 다룹니다. 켜기 전에 “흔한 실수”를 읽어 보십시오.`,
         ],
       },
@@ -2735,6 +2869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**iPhone, Android, 데스크톱 전반의 백업, 셀프호스팅 선택 가능:** ${reviewLink('ente-photos', 'ko')}.`,
           `**자유 문장 검색이 되는 유료 데스크톱 앱, Mac 또는 Windows:** ${reviewLink('excire-foto', 'ko')}. **Windows 전용, 얼굴 인식 포함:** ${reviewLink('photolife', 'ko')}.`,
           `**Android 휴대폰의 파일을 의미로 찾기:** ${reviewLink('media-search', 'ko')}.`,
+          `**사진, PDF, 웹 페이지를 한 라이브러리에(Mac, Windows는 베타):** ${reviewLink('refto', 'ko')}.`,
           `**표에 있는 다른 선택지:** ${reviewLink('mylio-photos', 'ko')} (휴대폰·데스크톱 앱), ${reviewLink('tonfotos', 'ko')}와 ${reviewLink('pictopy', 'ko')} (데스크톱), ${reviewLink('facet', 'ko')} (셀프호스팅 점수 매기기와 선별).`,
           `**한 가지 운영체제만 쓸 때:** [Mac](/ko/power-local-llm/best-local-ai-photo-libraries-for-mac)과 [Windows](/ko/power-local-llm/best-local-ai-photo-libraries-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
@@ -2811,9 +2946,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `백업이 되는 완전한 라이브러리나 데스크톱 버전이 필요하다면 맞지 않습니다. Android 전용이며 README는 백업이 아니라 검색을 설명합니다. GitHub의 APK나 Obtainium으로 설치합니다.`,
         ],
       },
+      pick_refto: {
+        id: 'pick-refto',
+        title: `${toolOf('refto').name}: Mac과 Windows에서 쓰는 사진·PDF·웹 페이지 라이브러리`,
+        content: [
+          `**Refto는 Mac과 Windows(베타)용 유료 비공개 소스 라이브러리로, 이미지, 동영상, 오디오, PDF, 웹 페이지를 한곳에 모으고 그 안에 보이는 것과 말한 내용으로 찾아 줍니다.** [다운로드 페이지](https://refto.one/app/download)에는 Apple 실리콘의 macOS 15 이상과, 베타로 64비트 Windows 10(2004 이상) 또는 11이 나와 있습니다. [제작사 사이트](https://refto.one)에 따르면 AI는 기본적으로 사용자의 컴퓨터에서 실행되고 라이브러리도 그곳에 남습니다. [개인정보 처리방침](https://refto.one/privacy)에는 켜기 전까지 꺼져 있는 선택 기능 Cloud AI(베타)가 있으며, 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송된다고 나와 있습니다. [가격 페이지](https://refto.one/app/pricing)에는 컴퓨터마다 15일 무료 체험이 있고, 이후 업데이트가 포함된 한 번 결제 방식이라고 나와 있습니다.`,
+          `${factsLine('refto', 'ko', LABELS.ko)}`,
+          `얼굴이나 사람 검색, 휴대폰 앱, Linux, Intel Mac이 필요하면 권하지 않습니다. 제작사 페이지에는 얼굴 인식 언급이 없고 휴대폰 앱, Linux용, Intel Mac용도 나오지 않습니다. 제작사에 따르면 Windows 설치 파일은 아직 코드 서명이 되어 있지 않아 Windows가 경고할 수 있고, 내려받으려면 무료 계정이 필요합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8개 비교`,
+        title: `추천 9개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2822,7 +2966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `고르는 방법`,
         items: [
-          `**라이브러리를 어디에 둘지부터 정하십시오.** Immich, PhotoPrism, LibrePhotos는 서버 앱이고, digiKam, Excire Foto, PhotoLife는 컴퓨터에 설치하며, Media Search는 Android 휴대폰에서 실행됩니다.`,
+          `**라이브러리를 어디에 둘지부터 정하십시오.** Immich, PhotoPrism, LibrePhotos는 서버 앱이고, digiKam, Excire Foto, PhotoLife, Refto는 컴퓨터에 설치하며, Media Search는 Android 휴대폰에서 실행됩니다.`,
           `**사진이 어떻게 들어오는지 정하십시오.** 휴대폰 백업에는 휴대폰용 앱이 필요하며 Immich와 Ente Photos가 제공합니다. 데스크톱 앱은 그 컴퓨터의 폴더와 드라이브를 다룹니다.`,
           `**검색의 종류를 구분하십시오.** 얼굴 그룹화, 설명으로 하는 자유 문장 검색, 라벨과 태그는 서로 다른 기능이므로 해당 추천 항목의 설명을 읽으십시오.`,
           `**작업이 어디에서 이루어지는지 확인하십시오.** 표의 “실행 방식” 열에 로컬 또는 하이브리드가 표시됩니다. 하이브리드 앱은 호스팅 서비스도 사용할 수 있습니다.`,
@@ -2860,12 +3004,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `사진 라이브러리를 정리하기에 가장 좋은 로컬 앱은 무엇입니까?`, a: `라이브러리를 어디에 두느냐에 따라 달라집니다. Immich는 iPhone·Android 앱이 있는 홈 서버에, digiKam은 Windows, macOS, Linux의 무료 데스크톱 환경에, Ente Photos는 여러 기기 백업에 맞습니다. 나머지 추천은 유료 데스크톱 앱, 다른 셀프호스팅 라이브러리, Android 검색을 맡습니다.` },
-          { q: `이 앱들 중 무료인 것은 무엇입니까?`, a: `Immich, LibrePhotos, digiKam, Media Search는 무료로 등록되어 있습니다. PhotoPrism과 Ente Photos는 프리미엄으로, 무료 에디션 또는 무료 구간과 유료 옵션이 있습니다. Excire Foto와 PhotoLife는 유료이며 개발사에 따르면 무료 체험판이 있습니다. 제한과 선택적 유료 부분은 각 리뷰에서 확인하십시오.` },
+          { q: `이 앱들 중 무료인 것은 무엇입니까?`, a: `Immich, LibrePhotos, digiKam, Media Search는 무료로 등록되어 있습니다. PhotoPrism과 Ente Photos는 프리미엄으로, 무료 에디션 또는 무료 구간과 유료 옵션이 있습니다. Excire Foto와 PhotoLife는 유료이며 개발사에 따르면 무료 체험판이 있습니다. 제한과 선택적 유료 부분은 각 리뷰에서 확인하십시오. Refto도 유료이며, 사이트에 따르면 15일 무료 체험 후 한 번 결제합니다.` },
           { q: `iPhone이나 Android 앱이 있는 것은 무엇입니까?`, a: `Immich와 Ente Photos에는 iPhone·Android 앱이 있고, Media Search는 Android 앱입니다. LibrePhotos의 휴대폰 앱 여부는 문서에서 확인할 수 있으며, PhotoPrism 첫 페이지는 모바일 앱에 관해 개발자 가이드를 안내합니다. 표의 “플랫폼” 열에는 분류된 앱마다 iOS와 Android 여부가 표시됩니다.` },
-          { q: `이 앱들을 쓰려면 서버가 필요합니까?`, a: `모두 필요한 것은 아닙니다. Immich, PhotoPrism, LibrePhotos는 서버 앱이며, 예를 들어 PhotoPrism 사이트에는 Docker, Raspberry Pi, Synology NAS용 가이드가 있습니다. digiKam, Excire Foto, PhotoLife는 컴퓨터에 설치하고, Media Search는 Android 휴대폰에서 실행됩니다.` },
-          { q: `얼굴을 인식하는 앱은 무엇입니까?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto, PhotoLife는 각 개발사 페이지에 얼굴 또는 인물 기능을 나열합니다. Media Search의 README가 설명하는 것은 의미 검색이며 얼굴 인식이 아닙니다. 얼굴 그룹화는 식별 가능한 사람의 데이터를 처리하므로 켜기 전에 “흔한 실수”를 읽으십시오.` },
-          { q: `사진을 설명해서 검색할 수 있습니까?`, a: `여러 앱이 가능합니다. Immich는 CLIP 검색을, LibrePhotos는 OpenCLIP 기반 의미 검색을, Excire Foto는 자유 문장 콘텐츠 검색을, Ente Photos는 의미 검색을 나열하며, Media Search는 기기 안의 모델로 파일을 의미로 찾습니다. PhotoPrism은 내용과 장소별로 라벨을 붙이고, digiKam은 AI 기반 태그를 나열합니다.` },
-          { q: `로컬이면 내 사진이 내 기기에만 남습니까?`, a: `자동으로 그렇지는 않습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, Ente Photos 같은 하이브리드 앱은 직접 호스팅하지 않으면 개발사의 호스팅 서비스를 사용할 수 있습니다. 개인 사진을 추가하기 전에 라이브러리와 백업이 어디에 저장되는지 확인하십시오.` },
+          { q: `이 앱들을 쓰려면 서버가 필요합니까?`, a: `모두 필요한 것은 아닙니다. Immich, PhotoPrism, LibrePhotos는 서버 앱이며, 예를 들어 PhotoPrism 사이트에는 Docker, Raspberry Pi, Synology NAS용 가이드가 있습니다. digiKam, Excire Foto, PhotoLife, Refto는 컴퓨터에 설치하고, Media Search는 Android 휴대폰에서 실행됩니다.` },
+          { q: `얼굴을 인식하는 앱은 무엇입니까?`, a: `Immich, PhotoPrism, LibrePhotos, digiKam, Ente Photos, Excire Foto, PhotoLife는 각 개발사 페이지에 얼굴 또는 인물 기능을 나열합니다. Media Search의 README가 설명하는 것은 의미 검색이며 얼굴 인식이 아닙니다. 얼굴 그룹화는 식별 가능한 사람의 데이터를 처리하므로 켜기 전에 “흔한 실수”를 읽으십시오. Refto의 제작사 페이지에는 얼굴 인식 언급이 없습니다.` },
+          { q: `사진을 설명해서 검색할 수 있습니까?`, a: `여러 앱이 가능합니다. Immich는 CLIP 검색을, LibrePhotos는 OpenCLIP 기반 의미 검색을, Excire Foto는 자유 문장 콘텐츠 검색을, Ente Photos는 의미 검색을 나열하며, Media Search는 기기 안의 모델로 파일을 의미로 찾습니다. PhotoPrism은 내용과 장소별로 라벨을 붙이고, digiKam은 AI 기반 태그를 나열합니다. 제작사에 따르면 Refto는 기본적으로 컴퓨터에서 실행되는 모델로, 사진에 보이는 것을 기준으로 이미지를 찾습니다.` },
+          { q: `로컬이면 내 사진이 내 기기에만 남습니까?`, a: `자동으로 그렇지는 않습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, Ente Photos 같은 하이브리드 앱은 직접 호스팅하지 않으면 개발사의 호스팅 서비스를 사용할 수 있습니다. 개인 사진을 추가하기 전에 라이브러리와 백업이 어디에 저장되는지 확인하십시오. 개인정보 처리방침에 따르면 Refto에는 켜기 전까지 꺼져 있는 선택 기능 Cloud AI가 있습니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
         ],
       },
@@ -2874,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `출처`,
         items: [
           `각 앱의 공식 웹사이트, README, 문서이며 PromptQuorum 리뷰에서 링크됩니다.`,
-          `이 목록을 위해 읽은 페이지: [Immich README](https://github.com/immich-app/immich)와 [빠른 시작](https://docs.immich.app/overview/quick-start), [PhotoPrism 에디션](https://www.photoprism.app/editions)과 [README](https://github.com/photoprism/photoprism), [LibrePhotos 문서](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [Ente README](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/), [Media Search README](https://github.com/sohamw03/media-search).`,
+          `이 목록을 위해 읽은 페이지: [Immich README](https://github.com/immich-app/immich)와 [빠른 시작](https://docs.immich.app/overview/quick-start), [PhotoPrism 에디션](https://www.photoprism.app/editions)과 [README](https://github.com/photoprism/photoprism), [LibrePhotos 문서](https://docs.librephotos.com/), [digiKam](https://www.digikam.org/), [Ente README](https://github.com/ente-io/ente), [Excire Foto](https://excire.com/en/excire-foto/), [PhotoLife](https://www.lunarship.com/), [Media Search README](https://github.com/sohamw03/media-search). Refto 관련해 읽은 페이지: [웹사이트](https://refto.one), [다운로드 페이지](https://refto.one/app/download), [가격](https://refto.one/app/pricing), [개인정보 처리방침](https://refto.one/privacy).`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽는 기록입니다.`,
         ],
       },
@@ -2895,8 +3039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 사진 관리 앱 추천: 사진 정리·검색 8선`,
-      description: `내 컴퓨터나 서버에서 사진을 정리하고 검색하고 태그를 붙이는 앱 8개를 소개합니다. Immich, PhotoPrism, LibrePhotos, digiKam 등의 가격과 라이선스를 비교하세요.`,
+      headline: `로컬 AI 사진 관리 앱 추천: 사진 정리·검색 9선`,
+      description: `내 컴퓨터나 서버에서 사진을 정리하고 검색하고 태그를 붙이는 앱 9개를 소개합니다. Immich, PhotoPrism, LibrePhotos, digiKam 등의 가격과 라이선스를 비교하세요.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-photo-libraries',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2916,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 사진 관리 앱 추천: 사진 정리·검색 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-photo-libraries' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 사진 관리 앱 추천: 사진 정리·검색 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-photo-libraries' },
       ],
     },
   },

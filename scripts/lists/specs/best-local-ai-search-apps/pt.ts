@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de busca com IA local: 8 opções para arquivos, notas e a web',
+  title: 'Melhores apps de busca com IA local: 9 opções para arquivos, notas e a web',
   seoTitle: 'Melhores apps de busca com IA local: arquivos e notas',
-  metaDescription: 'Oito apps de busca com IA local para arquivos, notas e web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane e mais. Plataformas, preço e licença.',
-  twitterDescription: 'Qual app de busca com IA local escolher? Oito apps que buscam em seus arquivos, notas, celular ou na web, com preço, plataformas e licença dos registros.',
-  intro: 'Oito apps cobrem quase todas as formas de buscar em seus próprios arquivos, notas e documentos com IA local, ou de obter respostas com fontes da web: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx} e {app:media-search}. Esta lista diz qual escolher para o seu computador, as suas notas ou o seu celular. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta de busca local.',
+  metaDescription: 'Nove apps de busca com IA local para arquivos, notas e web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane e mais. Plataformas, preço e licença.',
+  twitterDescription: 'Qual app de busca com IA local escolher? Nove apps que buscam em seus arquivos, notas, celular ou na web, com preço, plataformas e licença dos registros.',
+  intro: 'Nove apps cobrem quase todas as formas de buscar em seus próprios arquivos, notas e documentos com IA local, ou de obter respostas com fontes da web: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto} e {app:media-search}. Esta lista diz qual escolher para o seu computador, as suas notas ou o seu celular. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta de busca local.',
   audience: 'Pessoas que querem encontrar coisas em seus próprios arquivos, notas e documentos, ou receber respostas com fontes da web, com um app que roda no próprio computador, celular ou servidor',
   readTime: '8 min de leitura',
   primaryTerm: 'busca com IA local',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de busca com IA local, escolhidos pelo que você busca e por onde rodam, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Nove apps de busca com IA local, escolhidos pelo que você busca e por onde rodam, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um app de busca com IA local cria um índice dos seus arquivos, notas ou fontes e encontra coisas pelo significado, e não só por palavras exatas, às vezes com uma resposta que cita suas fontes. “Local” significa que o app e o índice rodam no seu computador, celular ou servidor e podem usar um modelo que você hospeda. Alguns também usam modelos hospedados ou a busca na web, então confira a coluna Execução.',
     items: [
       'Arquivos pelo significado: {app:omni} no Mac, {app:pixafind} no Windows, Mac ou Linux, {app:media-search} no Android.',
       'Pelo terminal: {app:gno} para notas, código e documentos com respostas com fontes, {app:qmd} para notas em Markdown e agentes de programação.',
       'Dentro do Obsidian: {app:smart-connections}. Respostas da web com fontes a partir do seu próprio servidor: {app:vane}.',
       'Uma equipe que busca no Slack, no Drive e em apps de trabalho parecidos: {app:onyx}.',
+      'Imagens, PDFs e páginas salvas em uma biblioteca, no Mac ou no Windows (beta): {app:refto}.',
       'Conversar com poucos documentos é outra tarefa; a página de conversar com seus dados cobre isso.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Respostas com fontes da web, hospedadas por você:** {app:vane}; o {app:morphic} é outro mecanismo de busca com IA e respostas com fontes que você pode hospedar, e o {app:searxng} é um metabuscador que você pode hospedar e que o Vane e o Morphic podem usar na busca na web.',
       '**Arquivos, e-mails e chats com um único agente de busca:** {app:autorag}; segundo o [site](https://dazziapp.com/) dele, sua consulta e os trechos recuperados vão para o provedor de modelo que você escolher, que pode ser um endpoint local do Ollama.',
       '**Os apps de trabalho de uma equipe, como Slack e Drive:** {app:onyx}. **Um celular Android:** {app:media-search}.',
+      '**Imagens, PDFs e páginas web salvas em uma biblioteca:** {app:refto}, um app pago para Mac e, em beta, Windows.',
       '**Conversar com poucos documentos, em vez de buscar em uma biblioteca inteira:** veja [IA local para conversar com seus dados: apps comparados](/power-local-llm/local-ai-chat-with-data-compared). **Buscar no histórico da sua tela:** {app:screenpipe} e {app:screenmind} mantêm um histórico pesquisável da sua tela, o que é outra tarefa.',
       '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**O Media Search é um app gratuito para Android com licença Apache-2.0 que encontra fotos, vídeos, áudio e documentos pelo significado, com um modelo que roda no celular.** O [README](https://github.com/sohamw03/media-search) cita arquivos PDF, Word, Excel, de texto e Markdown entre os documentos e diz que o app não usa a rede depois de um único download do modelo.',
       skip: 'Descarte se você usa um iPhone, porque o README cita só o Android. Ele oferece o GitHub Releases e o Obtainium como formas de instalação e não cita nenhuma loja de apps, e o app pede acesso a todos os arquivos.',
     },
+    {
+      slug: 'refto',
+      role: 'Uma biblioteca para mídia, PDFs e páginas web salvas',
+      bestFor: 'Referências salvas no Mac ou no Windows',
+      why: '**O Refto é um app pago e de código fechado que reúne imagens, vídeos, áudio, PDFs, documentos e páginas web em uma biblioteca e os acha pelo que mostram e dizem.** A [página de download](https://refto.one/app/download) indica macOS 15 ou posterior em Apple silicon e, em beta, Windows 10 (2004 ou posterior) ou 11 de 64 bits. Segundo o [site do desenvolvedor](https://refto.one), a IA roda no seu computador por padrão e a biblioteca fica nele. A [documentação](https://refto.one/app/docs/for-agents) descreve um servidor MCP local integrado, desativado por padrão. A [página de preços](https://refto.one/app/pricing) cita um teste gratuito de 15 dias em cada computador e, depois, uma compra única com atualizações incluídas.',
+      skip: 'Pule se você quer um app gratuito ou de código aberto, Linux ou um Mac Intel: a versão para Windows é uma beta, ainda sem transcrição de fala e sem alguns recursos do Mac. O desenvolvedor diz que o instalador para Windows ainda não é assinado, então o Windows pode avisar, e o download exige uma conta gratuita. A [política de privacidade](https://refto.one/privacy) descreve o recurso opcional Cloud AI (beta), desativado até você ativá-lo, que então envia cópias reduzidas dos itens escolhidos a um serviço em nuvem. Leia a política de privacidade antes de indexar arquivos sensíveis.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -147,10 +156,10 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Qual é o melhor app de busca com IA local?', a: 'Depende do que você busca e do seu sistema. Em um Mac é o Omni, no Windows o PixaFind, pelo terminal o GNO ou o QMD, no Obsidian o Smart Connections, para respostas da web com fontes o Vane e no Android o Media Search.' },
       { q: 'Qual é a diferença entre a busca com IA local e o chat com documentos?', a: 'Um app de busca cria um índice sobre muitos arquivos e encontra o arquivo ou a passagem certa, às vezes com uma resposta que cita suas fontes. Um chat de documentos é feito para fazer perguntas a um ou poucos documentos que você carrega. A [página de conversar com seus dados](/power-local-llm/local-ai-chat-with-data-compared) cobre o chat, e o [guia de recuperação de conhecimento](/power-local-llm/local-llm-knowledge-retrieval-compared) cobre os dois.' },
-      { q: 'Quais apps buscam pelo significado e não só por palavras exatas?', a: 'Omni, PixaFind, GNO, QMD, Smart Connections e Media Search descrevem uma busca por significado nos seus arquivos, e o {app:digup} encontra arquivos a partir de uma descrição. GNO e QMD oferecem ainda a busca simples por palavras-chave e uma mistura das duas. O PixaFind cita PDF, Word, PowerPoint, Excel, EPUB, código-fonte, e-mails e imagens; leia cada análise para saber quais tipos de arquivo o app lê.' },
+      { q: 'Quais apps buscam pelo significado e não só por palavras exatas?', a: 'Omni, PixaFind, GNO, QMD, Smart Connections e Media Search descrevem uma busca por significado nos seus arquivos, e o {app:digup} encontra arquivos a partir de uma descrição. GNO e QMD oferecem ainda a busca simples por palavras-chave e uma mistura das duas. O PixaFind cita PDF, Word, PowerPoint, Excel, EPUB, código-fonte, e-mails e imagens; leia cada análise para saber quais tipos de arquivo o app lê. Segundo o desenvolvedor, o Refto encontra arquivos e páginas salvos pelo que mostram e dizem.' },
       { q: 'Posso obter respostas com fontes a partir dos meus próprios arquivos?', a: 'O [README](https://github.com/gmickel/gno) do GNO lista respostas com citações dos seus próprios documentos. {app:autorag}, {app:vow-ask-your-files} e {app:compunity} dizem nos próprios sites que as respostas mostram as fontes ([Dazzi](https://dazziapp.com/), [Vow](https://vowapps.com/ask-your-files), [Compunity](https://compunity.ai/)), e o [README](https://github.com/ItzCrazyKns/Vane) do Vane descreve fontes citadas nas respostas da web. Confira em cada análise como as fontes aparecem antes de confiar em uma resposta.' },
       { q: 'Quais apps podem buscar na web com um modelo local?', a: 'O [README](https://github.com/ItzCrazyKns/Vane) do Vane diz que a busca na web usa o SearXNG e lista modelos locais pelo Ollama e provedores na nuvem. O [README](https://github.com/miurla/morphic) do {app:morphic} cita o SearXNG entre os provedores de busca e o Ollama entre os provedores de modelos, e o {app:searxng} é um metabuscador que você mesmo pode hospedar. A coluna Execução lista os três como híbridos, então uma pergunta pode sair do seu computador.' },
-      { q: 'Quais apps funcionam com um agente de programação ou com MCP?', a: 'GNO e QMD oferecem um servidor MCP, o Omni oferece linha de comando, MCP e uma API local, e {app:xerj} e {app:autorag} também mencionam o MCP. Assim, um assistente pode buscar no seu índice em vez de abrir os arquivos um a um. Se o assistente é hospedado, o que ele lê pelo índice vai para o serviço dele.' },
+      { q: 'Quais apps funcionam com um agente de programação ou com MCP?', a: 'GNO e QMD oferecem um servidor MCP, o Omni oferece linha de comando, MCP e uma API local, e {app:xerj} e {app:autorag} também mencionam o MCP. Assim, um assistente pode buscar no seu índice em vez de abrir os arquivos um a um. Se o assistente é hospedado, o que ele lê pelo índice vai para o serviço dele. A documentação do Refto descreve um servidor MCP local integrado, desativado por padrão.' },
       { q: 'Que hardware um app de busca com IA local exige?', a: 'Os requisitos variam: o Omni exige um Mac com Apple silicon, o Media Search roda em um celular Android e a [página](https://pixafind.com/) do PixaFind indica um requisito de memória e disco e diz que não é preciso GPU. Os modelos que você baixa e o tamanho do seu índice também contam; por isso, consulte a página do fabricante antes de indexar uma biblioteca grande. Modelos hospedados ou a busca na web levam parte do trabalho para fora do seu computador.' },
       { q: 'O PromptQuorum ganha dinheiro com esses links?', a: 'O PromptQuorum não tem, no momento da redação, nenhuma relação de afiliado com os apps desta página, e nenhum link aqui gera comissão.' },
     ],
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
     items: [
       'Site oficial, README ou página de loja de cada app, linkados na respectiva análise da PromptQuorum.',
       '[Diretório de apps de IA local da PromptQuorum](/directory): os registros que esta página lê.',
-      'Páginas dos fabricantes usadas para as opções: [GNO](https://github.com/gmickel/gno), [Omni](https://hanxiao.io/omni), [PixaFind](https://pixafind.com/), [QMD](https://github.com/tobi/qmd), [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections), [Vane](https://github.com/ItzCrazyKns/Vane), [Onyx](https://github.com/onyx-dot-app/onyx) e [Media Search](https://github.com/sohamw03/media-search).',
+      'Páginas dos fabricantes usadas para as opções: [GNO](https://github.com/gmickel/gno), [Omni](https://hanxiao.io/omni), [PixaFind](https://pixafind.com/), [QMD](https://github.com/tobi/qmd), [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections), [Vane](https://github.com/ItzCrazyKns/Vane), [Onyx](https://github.com/onyx-dot-app/onyx) e [Media Search](https://github.com/sohamw03/media-search). Também usados: [Refto](https://refto.one) e sua [página de download](https://refto.one/app/download).',
     ],
   },
   related: {

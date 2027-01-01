@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 검색 앱 추천 8선: 파일·노트·웹 검색용',
-  seoTitle: '로컬 AI 검색 앱 추천 8선: 파일·노트·웹 검색',
-  metaDescription: '파일, 노트, 웹을 검색하는 로컬 AI 검색 앱 8선: GNO, Omni, PixaFind, QMD, Smart Connections, Vane 등. 플랫폼, 가격, 라이선스를 비교합니다.',
-  twitterDescription: '어떤 로컬 AI 검색 앱을 골라야 할까요? 파일, 노트, 스마트폰, 웹을 검색하는 앱 8개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
-  intro: '내 파일, 노트, 문서를 로컬 AI로 검색하거나 출처가 붙은 웹 답변을 받는 방법은 다음 8개 앱으로 대부분 해결됩니다. {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:media-search}입니다. 이 목록은 내 컴퓨터, 노트, 스마트폰에 맞는 앱을 고르는 데 도움이 됩니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 로컬 검색 태그가 붙은 {N}개 앱이 모두 나옵니다.',
+  title: '로컬 AI 검색 앱 추천 9선: 파일·노트·웹 검색용',
+  seoTitle: '로컬 AI 검색 앱 추천 9선: 파일·노트·웹 검색',
+  metaDescription: '파일, 노트, 웹을 검색하는 로컬 AI 검색 앱 9선: GNO, Omni, PixaFind, QMD, Smart Connections, Vane 등. 플랫폼, 가격, 라이선스를 비교합니다.',
+  twitterDescription: '어떤 로컬 AI 검색 앱을 골라야 할까요? 파일, 노트, 스마트폰, 웹을 검색하는 앱 9개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
+  intro: '내 파일, 노트, 문서를 로컬 AI로 검색하거나 출처가 붙은 웹 답변을 받는 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto}, {app:media-search}입니다. 이 목록은 내 컴퓨터, 노트, 스마트폰에 맞는 앱을 고르는 데 도움이 됩니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 로컬 검색 태그가 붙은 {N}개 앱이 모두 나옵니다.',
   audience: '내 컴퓨터, 스마트폰, 서버에서 실행되는 앱으로 내 파일, 노트, 문서를 찾거나 출처가 붙은 웹 답변을 받고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 검색',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 검색 앱 8개를 무엇을 검색하는지와 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '로컬 AI 검색 앱 9개를 무엇을 검색하는지와 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 AI 검색 앱은 내 파일, 노트, 자료의 색인을 만들어 정확한 단어뿐 아니라 의미로도 찾아 주며, 출처를 밝힌 답변을 주는 앱도 있습니다. “로컬”은 앱과 색인이 내 컴퓨터, 스마트폰, 서버에서 실행되고, 직접 호스팅하는 모델을 쓸 수 있다는 뜻입니다. 호스팅 모델이나 웹 검색을 함께 쓰는 앱도 있으므로 실행 방식 열을 확인하십시오.',
     items: [
       '의미로 파일 찾기: Mac은 {app:omni}, Windows, Mac, Linux는 {app:pixafind}, Android는 {app:media-search}.',
       '터미널에서: 출처가 붙은 답변으로 노트, 코드, 문서를 찾는 {app:gno}, Markdown 노트와 코딩 에이전트용 {app:qmd}.',
       'Obsidian 안에서는 {app:smart-connections}. 내 서버에서 출처가 붙은 웹 답변을 받으려면 {app:vane}.',
       'Slack, Drive 같은 업무 앱을 함께 검색하는 팀에는 {app:onyx}.',
+      '저장한 이미지, PDF, 웹 페이지를 라이브러리 하나에(Mac, Windows는 베타): {app:refto}.',
       '소수의 문서와 대화하는 것은 다른 용도이며, 데이터와 채팅 페이지에서 다룹니다.',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**직접 호스팅하는, 출처가 붙은 웹 답변:** {app:vane}. {app:morphic}은 출처가 붙은 답변을 주는, 직접 호스팅할 수 있는 또 다른 AI 검색 엔진이고, {app:searxng}는 직접 호스팅할 수 있는 메타 검색 엔진으로 Vane과 Morphic이 웹 검색에 쓸 수 있습니다.',
       '**파일, 메일, 채팅을 하나의 검색 에이전트로:** {app:autorag}. [공식 사이트](https://dazziapp.com/)에 따르면 질의와 찾은 발췌문은 내가 고른 모델 제공업체로 전달되며, 로컬 Ollama 엔드포인트도 고를 수 있습니다.',
       '**Slack, Drive 같은 팀의 업무 앱:** {app:onyx}. **Android 스마트폰:** {app:media-search}.',
+      '**저장한 이미지, PDF, 웹 페이지를 라이브러리 하나에:** {app:refto}. Mac과 베타 Windows용 유료 앱입니다.',
       '**라이브러리 전체를 검색하는 대신 소수의 문서와 대화하기:** [로컬 AI로 내 데이터와 채팅: 앱 비교](/power-local-llm/local-ai-chat-with-data-compared)를 보십시오. **화면 기록 검색:** {app:screenpipe}와 {app:screenmind}는 검색할 수 있는 화면 기록을 남기며, 다른 용도입니다.',
       '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-search-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Media Search는 사진, 동영상, 오디오, 문서를 의미로 찾는 무료 Apache-2.0 Android 앱이며, 모델은 스마트폰에서 실행됩니다.** [README](https://github.com/sohamw03/media-search)는 문서로 PDF, Word, Excel, 텍스트, Markdown 파일을 안내하며, 모델을 한 번 내려받은 뒤에는 앱이 네트워크를 사용하지 않는다고 밝힙니다.',
       skip: 'iPhone을 쓴다면 README가 Android만 안내하므로 건너뛰십시오. 설치 방법으로 GitHub Releases와 Obtainium을 안내하며 앱 스토어는 언급하지 않고, 앱은 모든 파일에 대한 접근을 요청합니다.',
     },
+    {
+      slug: 'refto',
+      role: '저장한 미디어, PDF, 웹 페이지를 위한 라이브러리',
+      bestFor: 'Mac이나 Windows에 저장한 자료 찾기',
+      why: '**Refto는 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 라이브러리 하나에 모아 두고 보이는 것과 말한 내용으로 찾아 주는 유료 비공개 소스 앱입니다.** [다운로드 페이지](https://refto.one/app/download)에는 Apple 실리콘의 macOS 15 이상과, 베타로 64비트 Windows 10(2004 이상) 또는 11이 나와 있습니다. [제작사 사이트](https://refto.one)에 따르면 AI는 기본적으로 사용자의 컴퓨터에서 실행되고 라이브러리도 그곳에 남습니다. [문서](https://refto.one/app/docs/for-agents)에는 기본적으로 꺼져 있는 내장 로컬 MCP 서버가 설명되어 있습니다. [가격 페이지](https://refto.one/app/pricing)에는 컴퓨터마다 15일 무료 체험이 있고, 이후 업데이트가 포함된 한 번 결제 방식이라고 나와 있습니다.',
+      skip: '무료 앱이나 오픈소스 앱, Linux, Intel Mac이 필요하면 건너뛰십시오. Windows 버전은 베타이며 아직 음성 받아쓰기 기능과 Mac의 일부 기능이 없습니다. 제작사에 따르면 Windows 설치 파일은 아직 코드 서명이 되어 있지 않아 Windows가 경고할 수 있고, 내려받으려면 무료 계정이 필요합니다. [개인정보 처리방침](https://refto.one/privacy)에는 켜기 전까지 꺼져 있는 선택 기능 Cloud AI(베타)가 있으며, 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송된다고 나와 있습니다. 민감한 파일을 색인하기 전에 개인정보 처리방침을 읽으십시오.',
+    },
   ],
   table: {
-    title: '추천 8선 비교',
+    title: '추천 9선 비교',
     text: '행을 따라 읽으면 앱 하나를 파악할 수 있고, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -147,10 +156,10 @@ export const copy: ListCopy = {
     faqs: [
       { q: '가장 좋은 로컬 AI 검색 앱은 무엇입니까?', a: '무엇을 검색하는지와 어떤 시스템을 쓰는지에 따라 다릅니다. Mac에서는 Omni, Windows에서는 PixaFind, 터미널에서는 GNO나 QMD, Obsidian에서는 Smart Connections, 출처가 붙은 웹 답변은 Vane, Android에서는 Media Search입니다.' },
       { q: '로컬 AI 검색과 문서와의 채팅은 어떻게 다릅니까?', a: '검색 앱은 많은 파일의 색인을 만들어 알맞은 파일이나 구절을 찾고, 출처를 밝힌 답변을 주기도 합니다. 문서 채팅은 불러온 문서 한 개나 소수에 질문하도록 만들어져 있습니다. 채팅은 [데이터와 채팅 페이지](/power-local-llm/local-ai-chat-with-data-compared)에서, 둘 다는 [지식 검색 가이드](/power-local-llm/local-llm-knowledge-retrieval-compared)에서 다룹니다.' },
-      { q: '정확한 단어뿐 아니라 의미로 검색하는 앱은 무엇입니까?', a: 'Omni, PixaFind, GNO, QMD, Smart Connections, Media Search는 파일에 대한 의미 검색을 갖추고 있다고 설명되며, {app:digup}은 설명으로 파일을 찾습니다. GNO와 QMD는 단순 키워드 검색과 둘을 섞은 검색도 지원합니다. PixaFind는 PDF, Word, PowerPoint, Excel, EPUB, 소스 코드, 이메일, 이미지를 읽는다고 밝힙니다. 한국어 문서나 파일 이름으로 시험하기 전에 각 리뷰에서 읽을 수 있는 파일 형식을 확인하십시오. DigUp의 모델은 많은 언어를 지원하지만 품질이 언어마다 같지는 않다고 프로젝트가 밝힙니다.' },
+      { q: '정확한 단어뿐 아니라 의미로 검색하는 앱은 무엇입니까?', a: 'Omni, PixaFind, GNO, QMD, Smart Connections, Media Search는 파일에 대한 의미 검색을 갖추고 있다고 설명되며, {app:digup}은 설명으로 파일을 찾습니다. GNO와 QMD는 단순 키워드 검색과 둘을 섞은 검색도 지원합니다. PixaFind는 PDF, Word, PowerPoint, Excel, EPUB, 소스 코드, 이메일, 이미지를 읽는다고 밝힙니다. 한국어 문서나 파일 이름으로 시험하기 전에 각 리뷰에서 읽을 수 있는 파일 형식을 확인하십시오. DigUp의 모델은 많은 언어를 지원하지만 품질이 언어마다 같지는 않다고 프로젝트가 밝힙니다. 제작사에 따르면 Refto는 저장한 파일과 웹 페이지를 보이는 것과 말한 내용으로 찾습니다.' },
       { q: '내 파일에서 출처가 붙은 답변을 받을 수 있습니까?', a: 'GNO의 [README](https://github.com/gmickel/gno)는 내 문서에서 인용한 답변을 안내합니다. {app:autorag}, {app:vow-ask-your-files}, {app:compunity}는 각자의 사이트에서 답변에 출처를 보여 준다고 밝히며([Dazzi](https://dazziapp.com/), [Vow](https://vowapps.com/ask-your-files), [Compunity](https://compunity.ai/)), Vane의 [README](https://github.com/ItzCrazyKns/Vane)는 웹 답변의 출처 인용을 설명합니다. 답변을 믿기 전에 각 리뷰에서 출처가 어떻게 표시되는지 확인하십시오.' },
       { q: '로컬 모델로 웹을 검색하는 앱은 무엇입니까?', a: 'Vane의 [README](https://github.com/ItzCrazyKns/Vane)는 웹 검색이 SearXNG로 동작한다고 밝히며 Ollama를 통한 로컬 모델과 클라우드 제공업체를 안내합니다. {app:morphic}의 [README](https://github.com/miurla/morphic)는 검색 제공업체로 SearXNG를, 모델 제공업체로 Ollama를 안내하고, {app:searxng}는 직접 호스팅할 수 있는 메타 검색 엔진입니다. 실행 방식 열은 이 셋을 모두 하이브리드로 표시하므로 질문이 내 컴퓨터 밖으로 나갈 수 있습니다.' },
-      { q: '코딩 에이전트나 MCP와 함께 쓸 수 있는 앱은 무엇입니까?', a: 'GNO와 QMD는 MCP 서버를 제공하고, Omni는 명령줄, MCP, 로컬 API를 제공하며, {app:xerj}와 {app:autorag}도 MCP를 언급합니다. 그러면 어시스턴트가 파일을 하나씩 열지 않고 색인을 검색할 수 있습니다. 어시스턴트가 호스팅형이라면 색인을 통해 읽은 내용은 그 서비스로 전달됩니다.' },
+      { q: '코딩 에이전트나 MCP와 함께 쓸 수 있는 앱은 무엇입니까?', a: 'GNO와 QMD는 MCP 서버를 제공하고, Omni는 명령줄, MCP, 로컬 API를 제공하며, {app:xerj}와 {app:autorag}도 MCP를 언급합니다. 그러면 어시스턴트가 파일을 하나씩 열지 않고 색인을 검색할 수 있습니다. 어시스턴트가 호스팅형이라면 색인을 통해 읽은 내용은 그 서비스로 전달됩니다. Refto 문서에는 기본적으로 꺼져 있는 내장 로컬 MCP 서버가 설명되어 있습니다.' },
       { q: '로컬 AI 검색 앱에는 어떤 하드웨어가 필요합니까?', a: '요구 사양은 앱마다 다릅니다. Omni에는 Apple silicon Mac이 필요하고, Media Search는 Android 스마트폰에서 실행되며, PixaFind의 [페이지](https://pixafind.com/)는 메모리와 디스크 요구량을 안내하고 GPU는 필요 없다고 밝힙니다. 내려받는 모델과 색인의 크기도 영향을 주므로, 큰 라이브러리를 색인하기 전에 개발사 페이지를 확인하십시오. 호스팅 모델이나 웹 검색을 쓰면 작업 일부가 내 컴퓨터 밖으로 옮겨 갑니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
     items: [
       '각 앱의 공식 웹사이트, README 또는 스토어 페이지(PromptQuorum 리뷰에서 링크).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록입니다.',
-      '추천 항목에 사용한 개발사 페이지: [GNO](https://github.com/gmickel/gno), [Omni](https://hanxiao.io/omni), [PixaFind](https://pixafind.com/), [QMD](https://github.com/tobi/qmd), [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections), [Vane](https://github.com/ItzCrazyKns/Vane), [Onyx](https://github.com/onyx-dot-app/onyx), [Media Search](https://github.com/sohamw03/media-search).',
+      '추천 항목에 사용한 개발사 페이지: [GNO](https://github.com/gmickel/gno), [Omni](https://hanxiao.io/omni), [PixaFind](https://pixafind.com/), [QMD](https://github.com/tobi/qmd), [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections), [Vane](https://github.com/ItzCrazyKns/Vane), [Onyx](https://github.com/onyx-dot-app/onyx), [Media Search](https://github.com/sohamw03/media-search). [Refto](https://refto.one)와 [다운로드 페이지](https://refto.one/app/download)도 참고했습니다.',
     ],
   },
   related: {
