@@ -4,6 +4,7 @@ import { cleanUp, createMakerCode, handleReport, markSentToMaker, overview, publ
 import { feedbackDb } from '@/lib/app-feedback/db'
 import { ALL_TAG, feedbackTag } from '@/lib/app-feedback/published'
 import { translateFeedback } from '@/lib/app-feedback/translate'
+import { localAiApps } from '@/lib/power-local-llm/apps-barrel'
 
 export const maxDuration = 60
 
@@ -37,9 +38,12 @@ export async function POST(req: NextRequest) {
         if (app) refresh([app])
         return NextResponse.json({ ok: true, published: app !== null })
       }
-      case 'maker-code':
-        if (!/^[a-z0-9-]{1,80}$/.test(String(body.app))) break
-        return NextResponse.json({ code: await createMakerCode(db, body.app) })
+      case 'maker-code': {
+        const page = localAiApps.find((a) => a.slug === body.app)?.reviewSlug
+        if (!page) break
+        const code = await createMakerCode(db, body.app)
+        return NextResponse.json({ code, url: `https://www.promptquorum.com/power-local-llm/${page}?maker=${code}` })
+      }
       case 'sent-to-maker':
         await markSentToMaker(db, ids)
         return NextResponse.json({ ok: true })

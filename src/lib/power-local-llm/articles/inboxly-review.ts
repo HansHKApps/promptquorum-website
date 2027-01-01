@@ -28,6 +28,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Inboxly review",
+    "originalSource": "https://actnow.dev/inboxly",
+    "nugget": {
+      "angle": "all your mail accounts in one inbox, sorted by AI on your Mac",
+      "fact": "Inboxly brings Gmail, iCloud, QQ Mail, 163 and any IMAP account into one inbox, and the maker says its models run on the Mac by default and mail never passes through their servers.",
+      "sourceUrl": "https://actnow.dev/inboxly",
+      "readDate": "2027-01-01"
+    },
     "targetKeywords": [
       "inboxly review",
       "mac email app with local ai",
