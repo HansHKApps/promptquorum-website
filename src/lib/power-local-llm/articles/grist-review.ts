@@ -7,7 +7,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-  en: {
+  "en": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -15,11 +15,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-en.webp",
-    "title": "Grist Review: Open-Source Relational Spreadsheet",
-    "seoTitle": "Grist Review: Open-Source Self-Hosted Airtable Alternative",
+    "title": "Grist Review: Offline, Open-Source Relational Spreadsheet",
+    "seoTitle": "Grist Review: Offline, Open-Source Relational Spreadsheet",
     "intro": "Grist is an open-source relational spreadsheet that mixes typed database columns with spreadsheet formulas. You can use it hosted, self-host the Community edition or run a desktop app. This review covers editions, downloads, how the AI Assistant works, privacy and alternatives.",
-    "metaDescription": "Grist is an open-source relational spreadsheet with Python formulas, self-hosting and an AI Assistant that sends data to OpenAI. Editions, prices, AI.",
-    "twitterDescription": "Grist review: open-source relational spreadsheet, self-hostable, AI Assistant through OpenAI. Sources checked, not hands-on tested.",
+    "metaDescription": "Grist Desktop works offline with no online account, per its README. A free relational spreadsheet with Python formulas: setup, editions, prices, AI.",
+    "twitterDescription": "Grist: open-source relational spreadsheet with a desktop app that works offline, per its README. Setup, editions and AI.",
     "audience": "People who want an Airtable-style spreadsheet-database they can host themselves, and who accept that its AI Assistant is cloud-based by default.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist is an open-source relational spreadsheet: columns are typed like a database, formulas are Python and each document is a SQLite file.** It runs as a hosted service, as a self-hosted server or as a desktop app. Its AI Assistant is cloud-based by default. This review is based on the repository, documentation and policies, not on hands-on testing.",
+    "leadAnswerBlock": "**Grist Desktop lets you open and edit Grist spreadsheets on your own computer without the internet or an online account, according to its README.** Grist is an open-source relational spreadsheet: columns are typed like a database, formulas are Python and each document is a SQLite file. You can also use it hosted or self-host it with Docker, and its optional AI Assistant is cloud-based by default.",
     "quickAnswerTop": {
       "en": {
-        "question": "Does Grist run AI models locally?",
-        "answer": "Not by default. The hosted Assistant sends your question, schema and data to OpenAI. Self-hosters can set another endpoint for the legacy formula assistant, but the docs name no local engine.",
+        "question": "Can I use Grist offline on my own computer?",
+        "answer": "Yes. The Grist Desktop README says it does not need the internet and is not tied to any online account or service. It is Apache-2.0 and has installers for macOS, Windows and Linux. The AI Assistant is a separate matter: on the hosted service it sends your question, schema and data to OpenAI.",
         "bullets": [
           "The Community edition, desktop app and static build are Apache-2.0.",
           "A free hosted plan exists; the Community edition costs nothing.",
@@ -65,12 +65,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "Setup",
+        "anchor": "setup"
+      },
+      {
+        "label": "Usage Examples",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "AI and Endpoints",
         "anchor": "ai-assistant"
       },
       {
         "label": "Privacy and Limits",
         "anchor": "privacy"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -109,11 +121,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Grist Desktop needs no internet and no online account, according to its README.",
           "Formulas are written in Python, and many Excel functions also work.",
           "Widgets, forms, access rules, a REST API and webhooks come with the open-source core.",
           "The newer AI Assistant needs the hosted service or the full edition; the Community edition has the legacy formula assistant.",
           "The full edition is free for individuals and organisations under US$1 million in annual income, via an activation key.",
           "Self-hosting works with one Docker command."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Based on the repositories, documentation, pricing page and policies. PromptQuorum has not installed or tested Grist."
+          }
         ]
       },
       "getIt": {
@@ -168,11 +187,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Grist": "1.7.23 (grist-core, released 28 November 2026); desktop app 0.3.18"
+            "Grist": "1.7.24 (grist-core, released 29 December 2026); desktop app 0.3.19"
           },
           {
             "Attribute": "Last updated",
-            "Grist": "17 December 2026"
+            "Grist": "29 December 2026"
           },
           {
             "Attribute": "Licence",
@@ -206,12 +225,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The Community edition (grist-core), grist-desktop and grist-static are Apache-2.0. Grist Labs also sells a full edition with extras such as audit log streaming and advanced admin controls."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "How to Set Up Grist",
+        "content": [
+          "**Use the desktop app for local files, or run the server with one Docker command.**"
+        ],
+        "numberedItems": [
+          "Desktop: download the installer for macOS, Windows or Linux from [Grist Desktop releases](https://github.com/gristlabs/grist-desktop/releases).",
+          "Server: run `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist` so your work is kept between runs.",
+          "Open localhost:8484; a new install shows the Quick setup page.",
+          "Paste the boot key from the container's startup log to get past the first screen.",
+          "Choose an admin email, how people sign in and who can use the site.",
+          "Create a document, or import CSV, Excel or Airtable data."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Usage Examples",
+        "items": [
+          "**Inventory or invoicing.** Start from the [templates](https://templates.getgrist.com/), which include payroll, inventory and invoicing.",
+          "**Collect answers with a form.** Native forms feed straight into a table.",
+          "**Update data from a bank export.** Incremental imports update existing records without duplicates.",
+          "**Read the file elsewhere.** Any tool that reads SQLite can read numbers and text from a Grist file.",
+          "**Connect AI clients.** The full edition has a built-in MCP server, enabled with `GRIST_MCP_ENABLED`."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "AI: OpenAI by Default, Other Endpoints for Self-Hosters",
         "content": [
           "**Grist AI is cloud-based by default.** On the hosted service the Assistant answers questions about your data and can create or change records, tables, pages and most widgets. It cannot create or change charts, forms, access rules or page layout.",
-          "Self-hosters on the Community edition get the legacy Formula Assistant, which only writes formulas. Environment variables set its endpoint. The README says it works with OpenAI, Llama and many other models through OpenRouter or any OpenAI-compatible endpoint. No local engine such as Ollama is named, and PromptQuorum did not test one."
+          "Self-hosters on the Community edition get the legacy Formula Assistant, which only writes formulas. Environment variables set its endpoint. The README says it works with OpenAI, Llama and many other models through OpenRouter or any OpenAI-compatible endpoint. No local engine such as Ollama is named."
         ],
         "columns": [
           "Setting",
@@ -248,7 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**Self-hosted documents stay on your server, but AI requests go to the provider you configure or, on the hosted service, to OpenAI.** PromptQuorum did not inspect the traffic."
+          "**Self-hosted documents stay on your server, but AI requests go to the provider you configure or, on the hosted service, to OpenAI.**"
         ],
         "items": [
           "The hosted Assistant sends your question, the schema and your data to OpenAI. The docs say neither Grist nor OpenAI uses document content or prompts to train AI models, and some Grist Labs employees may read a request log when a problem is reported.",
@@ -256,6 +301,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The privacy policy says Grist Labs is based in the United States. getgrist.com hosts documents in the US, getgrist.eu in the EU, and the pricing page lists the EU region as early access.",
           "The terms say the software may contact Grist Labs servers for updates, error reports and anonymised usage data. The help centre has a Telemetry page; read it before deploying.",
           "Several features, including the newer AI Assistant, are not in the Community edition. Compare the README's feature list before choosing."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Common Mistakes",
+        "items": [
+          "**Expecting the newer Assistant in the Community edition.** It has the legacy formula assistant only.",
+          "**Assuming AI is local.** OpenAI is the default provider; since 1.7.24 a site can turn the assistant off.",
+          "**Running Docker without a volume.** Share a directory as /persist to keep your work.",
+          "**Changing only the port mapping.** The README says to set the PORT variable too.",
+          "**Webhooks to internal addresses.** Since 1.7.24 they are refused unless you allow the addresses."
         ]
       },
       "vsAlternatives": {
@@ -302,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I use a local model with the Assistant?",
-            "a": "Custom endpoints are documented for the legacy formula assistant. Any OpenAI-compatible URL can be set, but local engines are not named and PromptQuorum did not test one."
+            "a": "Custom endpoints are documented for the legacy formula assistant. Any OpenAI-compatible URL can be set, but local engines are not named."
           },
           {
             "q": "Does it work offline?",
@@ -323,8 +379,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README and licence.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — version 1.7.23.",
-          "[Desktop releases](https://github.com/gristlabs/grist-desktop/releases) — installers for version 0.3.18.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — version 1.7.24.",
+          "[Desktop releases](https://github.com/gristlabs/grist-desktop/releases) — installers for version 0.3.19.",
           "[AI Assistant docs](https://support.getgrist.com/assistant/) — data use and credits.",
           "[Legacy formula assistant](https://support.getgrist.com/ai-assistant-legacy/) — self-hosted setup.",
           "[Pricing](https://www.getgrist.com/pricing/) — plans and editions.",
@@ -340,9 +396,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local AI App Directory](/directory) — more local AI tools."
         ]
       }
+    },
+    "nugget": {
+      "angle": "offline desktop app without an account",
+      "fact": "Grist Desktop does not need the internet and is not tied to any online account or service, according to its README.",
+      "sourceUrl": "https://github.com/gristlabs/grist-desktop#readme",
+      "readDate": "2027-01-01"
     }
   },
-  de: {
+  "de": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -350,11 +412,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-de.webp",
-    "title": "Grist im Test: Quelloffene relationale Tabellenkalkulation",
-    "seoTitle": "Grist im Test: Open-Source-Alternative zu Airtable",
+    "title": "Grist Review: Relationale Tabellen, auch ohne Internet",
+    "seoTitle": "Grist Review: Relationale Tabellen, auch ohne Internet",
     "intro": "Grist ist eine quelloffene relationale Tabellenkalkulation, die typisierte Datenbankspalten mit Tabellenformeln verbindet. Sie lässt sich gehostet nutzen, als Community-Edition selbst betreiben oder als Desktop-App starten. Der Test behandelt Editionen, Downloads, den KI-Assistenten, Datenschutz und Alternativen.",
-    "metaDescription": "Grist ist eine quelloffene relationale Tabellenkalkulation mit Python-Formeln, Selbsthosting und einem KI-Assistenten über OpenAI. Editionen, Preise, KI.",
-    "twitterDescription": "Grist im Test: quelloffene relationale Tabellenkalkulation, selbst hostbar, KI-Assistent über OpenAI. Quellen geprüft, nicht praktisch getestet.",
+    "metaDescription": "Grist Desktop läuft laut README ohne Internet und ohne Onlinekonto. Freie relationale Tabellen mit Python-Formeln: Einrichtung, Editionen, Preise, KI.",
+    "twitterDescription": "Grist: quelloffene relationale Tabellen mit Desktop-App, die laut README offline läuft. Einrichtung, Editionen und KI.",
     "audience": "Menschen, die eine Airtable-ähnliche Tabellen-Datenbank selbst betreiben möchten und akzeptieren, dass der KI-Assistent standardmäßig in der Cloud läuft.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -369,11 +431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist ist eine quelloffene relationale Tabellenkalkulation: Spalten sind wie in einer Datenbank typisiert, Formeln sind Python und jedes Dokument ist eine SQLite-Datei.** Es läuft als gehosteter Dienst, als selbst betriebener Server oder als Desktop-App. Der KI-Assistent arbeitet standardmäßig in der Cloud. Der Test beruht auf Repository, Dokumentation und Richtlinien, nicht auf einem praktischen Test.",
+    "leadAnswerBlock": "**Mit Grist Desktop öffnen und bearbeiten Sie Grist-Tabellen laut README auf Ihrem eigenen Rechner, ohne Internet und ohne Onlinekonto.** Grist ist eine quelloffene relationale Tabellenkalkulation: Spalten sind wie in einer Datenbank typisiert, Formeln sind Python und jedes Dokument ist eine SQLite-Datei. Sie können es auch gehostet nutzen oder mit Docker selbst betreiben; der optionale KI-Assistent läuft standardmäßig in der Cloud.",
     "quickAnswerTop": {
       "de": {
-        "question": "Führt Grist KI-Modelle lokal aus?",
-        "answer": "Standardmäßig nicht. Der gehostete Assistent sendet Frage, Schema und Daten an OpenAI. Selbst-Hoster können für den älteren Formel-Assistenten einen anderen Endpunkt setzen, die Doku nennt aber keine lokale Engine.",
+        "question": "Kann ich Grist offline auf meinem Rechner nutzen?",
+        "answer": "Ja. Laut README braucht Grist Desktop kein Internet und ist an kein Onlinekonto oder einen Dienst gebunden. Die App steht unter Apache-2.0 und hat Installer für macOS, Windows und Linux. Anders beim KI-Assistenten: Im gehosteten Dienst sendet er Frage, Schema und Daten an OpenAI.",
         "bullets": [
           "Community-Edition, Desktop-App und statischer Build stehen unter Apache-2.0.",
           "Es gibt einen kostenlosen gehosteten Tarif; die Community-Edition kostet nichts.",
@@ -400,12 +462,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "Einrichtung",
+        "anchor": "setup"
+      },
+      {
+        "label": "Anwendungsbeispiele",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "KI und Endpunkte",
         "anchor": "ai-assistant"
       },
       {
         "label": "Datenschutz und Grenzen",
         "anchor": "privacy"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativen",
@@ -444,11 +518,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Grist Desktop braucht laut README weder Internet noch Onlinekonto.",
           "Formeln schreibt man in Python, viele Excel-Funktionen funktionieren ebenfalls.",
           "Widgets, Formulare, Zugriffsregeln, eine REST-API und Webhooks gehören zum quelloffenen Kern.",
           "Der neuere KI-Assistent braucht den gehosteten Dienst oder die Vollversion; die Community-Edition hat den älteren Formel-Assistenten.",
           "Die Vollversion ist für Einzelpersonen und Organisationen unter 1 Mio. US-Dollar Jahreseinkommen per Aktivierungsschlüssel kostenlos.",
           "Selbsthosting klappt mit einem Docker-Befehl."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Grundlage sind Repositories, Dokumentation, Preisseite und Richtlinien. PromptQuorum hat Grist weder installiert noch getestet."
+          }
         ]
       },
       "getIt": {
@@ -503,11 +584,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Grist": "1.7.23 (grist-core, veröffentlicht am 28. November 2026); Desktop-App 0.3.18"
+            "Grist": "1.7.24 (grist-core, veröffentlicht am 29. Dezember 2026); Desktop-App 0.3.19"
           },
           {
             "Merkmal": "Letztes Update",
-            "Grist": "17. Dezember 2026"
+            "Grist": "29. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
@@ -529,7 +610,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Merkmal": "Firma",
             "Grist": "Grist Labs, Inc., New York, USA"
           }
-        ]
+        ],
+        "note": "Anbieterpreise in US-Dollar; Preise in Deutschland können abweichen."
       },
       "whatIs": {
         "id": "what-is-grist",
@@ -541,12 +623,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Community-Edition (grist-core), grist-desktop und grist-static stehen unter Apache-2.0. Grist Labs verkauft außerdem eine Vollversion mit Extras wie Audit-Log-Streaming und erweiterten Admin-Kontrollen."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Grist einrichten",
+        "content": [
+          "**Nutzen Sie die Desktop-App für lokale Dateien oder starten Sie den Server mit einem Docker-Befehl.**"
+        ],
+        "numberedItems": [
+          "Desktop: Installer für macOS, Windows oder Linux aus den [Grist-Desktop-Releases](https://github.com/gristlabs/grist-desktop/releases) laden.",
+          "Server: `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist` ausführen, damit Ihre Arbeit erhalten bleibt.",
+          "localhost:8484 öffnen; eine Neuinstallation zeigt die Seite Quick setup.",
+          "Den Boot-Schlüssel aus dem Startprotokoll des Containers einfügen.",
+          "Admin-E-Mail, Anmeldeart und Nutzerkreis festlegen.",
+          "Ein Dokument anlegen oder CSV-, Excel- oder Airtable-Daten importieren."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Anwendungsbeispiele",
+        "items": [
+          "**Lager oder Rechnungen.** Mit den [Vorlagen](https://templates.getgrist.com/) starten, etwa für Lohn, Lager und Rechnungen.",
+          "**Antworten per Formular sammeln.** Native Formulare schreiben direkt in eine Tabelle.",
+          "**Bankexport nachladen.** Inkrementelle Importe aktualisieren vorhandene Datensätze ohne Dubletten.",
+          "**Datei anderswo lesen.** Jedes Werkzeug, das SQLite liest, liest Zahlen und Texte einer Grist-Datei.",
+          "**KI-Clients anbinden.** Die Vollversion hat einen MCP-Server, aktiviert mit `GRIST_MCP_ENABLED`."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "KI: Standardmäßig OpenAI, andere Endpunkte für Selbst-Hoster",
         "content": [
           "**Die KI von Grist läuft standardmäßig in der Cloud.** Im gehosteten Dienst beantwortet der Assistent Fragen zu Ihren Daten und kann Datensätze, Tabellen, Seiten und die meisten Widgets anlegen oder ändern. Diagramme, Formulare, Zugriffsregeln und das Seitenlayout kann er weder anlegen noch ändern.",
-          "Selbst-Hoster der Community-Edition erhalten den älteren Formel-Assistenten, der nur Formeln schreibt. Umgebungsvariablen legen den Endpunkt fest. Laut README funktioniert er mit OpenAI, Llama und vielen weiteren Modellen über OpenRouter oder jeden OpenAI-kompatiblen Endpunkt. Eine lokale Engine wie Ollama wird nicht genannt, und PromptQuorum hat keine getestet."
+          "Selbst-Hoster der Community-Edition erhalten den älteren Formel-Assistenten, der nur Formeln schreibt. Umgebungsvariablen legen den Endpunkt fest. Laut README funktioniert er mit OpenAI, Llama und vielen weiteren Modellen über OpenRouter oder jeden OpenAI-kompatiblen Endpunkt. Eine lokale Engine wie Ollama wird nicht genannt."
         ],
         "columns": [
           "Einstellung",
@@ -583,7 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Selbst gehostete Dokumente bleiben auf Ihrem Server, KI-Anfragen gehen aber an den konfigurierten Anbieter oder im gehosteten Dienst an OpenAI.** PromptQuorum hat den Datenverkehr nicht geprüft."
+          "**Selbst gehostete Dokumente bleiben auf Ihrem Server, KI-Anfragen gehen aber an den konfigurierten Anbieter oder im gehosteten Dienst an OpenAI.**"
         ],
         "items": [
           "Der gehostete Assistent sendet Ihre Frage, das Schema und Ihre Daten an OpenAI. Laut Doku nutzen weder Grist noch OpenAI Dokumentinhalte oder Prompts zum Training von KI-Modellen, und einige Mitarbeitende von Grist Labs können bei gemeldeten Problemen ein Anfrageprotokoll einsehen.",
@@ -591,6 +699,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Die Datenschutzerklärung sagt, dass Grist Labs seinen Sitz in den USA hat. getgrist.com hostet Dokumente in den USA, getgrist.eu in der EU, und die Preisseite führt die EU-Region als Early Access.",
           "Laut Nutzungsbedingungen kann die Software Grist-Labs-Server für Updates, Fehlerberichte und anonymisierte Nutzungsdaten kontaktieren. Das Hilfecenter hat eine Telemetrie-Seite; lesen Sie sie vor dem Einsatz.",
           "Mehrere Funktionen, darunter der neuere KI-Assistent, fehlen in der Community-Edition. Vergleichen Sie vor der Wahl die Funktionsliste im README."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Häufige Fehler",
+        "items": [
+          "**Den neuen Assistenten in der Community-Edition erwarten.** Sie hat nur den älteren Formel-Assistenten.",
+          "**KI für lokal halten.** Standardanbieter ist OpenAI; seit 1.7.24 lässt sich der Assistent je Site abschalten.",
+          "**Docker ohne Volume starten.** Ein Verzeichnis als /persist einbinden, damit die Arbeit bleibt.",
+          "**Nur die Portzuordnung ändern.** Laut README auch die Variable PORT setzen.",
+          "**Webhooks an interne Adressen.** Seit 1.7.24 werden sie abgelehnt, sofern Sie die Adressen nicht freigeben."
         ]
       },
       "vsAlternatives": {
@@ -637,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann ich ein lokales Modell mit dem Assistenten nutzen?",
-            "a": "Eigene Endpunkte sind für den älteren Formel-Assistenten dokumentiert. Jede OpenAI-kompatible URL lässt sich setzen, lokale Engines werden aber nicht genannt, und PromptQuorum hat keine getestet."
+            "a": "Eigene Endpunkte sind für den älteren Formel-Assistenten dokumentiert. Jede OpenAI-kompatible URL lässt sich setzen, lokale Engines werden aber nicht genannt."
           },
           {
             "q": "Funktioniert es offline?",
@@ -658,8 +777,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Quellen",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README und Lizenz.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — Version 1.7.23.",
-          "[Desktop-Releases](https://github.com/gristlabs/grist-desktop/releases) — Installer für Version 0.3.18.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — Version 1.7.24.",
+          "[Desktop-Releases](https://github.com/gristlabs/grist-desktop/releases) — Installer für Version 0.3.19.",
           "[Doku zum KI-Assistenten](https://support.getgrist.com/assistant/) — Datennutzung und Credits.",
           "[Älterer Formel-Assistent](https://support.getgrist.com/ai-assistant-legacy/) — Einrichtung beim Selbsthosting.",
           "[Preise](https://www.getgrist.com/pricing/) — Tarife und Editionen.",
@@ -677,7 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  es: {
+  "es": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -685,11 +804,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-es.webp",
-    "title": "Grist: hoja de cálculo relacional de código abierto",
-    "seoTitle": "Grist: alternativa abierta a Airtable que puedes alojar",
+    "title": "Grist reseña: hoja de cálculo relacional sin conexión",
+    "seoTitle": "Grist reseña: hoja de cálculo relacional sin conexión",
     "intro": "Grist es una hoja de cálculo relacional de código abierto que mezcla columnas tipadas de base de datos con fórmulas de hoja de cálculo. Se puede usar alojada, autoalojar la edición Community o instalar una app de escritorio. Este análisis cubre ediciones, descargas, el asistente de IA, privacidad y alternativas.",
-    "metaDescription": "Grist es una hoja de cálculo relacional de código abierto con fórmulas Python, autoalojamiento y un asistente de IA que usa OpenAI. Ediciones, precios, IA.",
-    "twitterDescription": "Grist: hoja de cálculo relacional de código abierto, autoalojable, asistente de IA vía OpenAI. Fuentes revisadas, sin prueba práctica.",
+    "metaDescription": "Según su README, Grist Desktop funciona sin internet ni cuenta en línea. Hoja de cálculo relacional libre con Python: instalación, ediciones, precios.",
+    "twitterDescription": "Grist: hoja de cálculo relacional de código abierto con app de escritorio sin conexión, según su README. Instalación e IA.",
     "audience": "Personas que quieren una base de datos tipo hoja de cálculo al estilo Airtable alojada por ellas mismas y que aceptan que su asistente de IA funciona en la nube por defecto.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -704,11 +823,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist es una hoja de cálculo relacional de código abierto: las columnas tienen tipo como en una base de datos, las fórmulas son Python y cada documento es un archivo SQLite.** Funciona como servicio alojado, como servidor autoalojado o como app de escritorio. Su asistente de IA funciona en la nube por defecto. Este análisis se basa en el repositorio, la documentación y las políticas, no en una prueba práctica.",
+    "leadAnswerBlock": "**Con Grist Desktop abres y editas hojas de Grist en tu propio equipo, sin internet ni cuenta en línea, según su README.** Grist es una hoja de cálculo relacional de código abierto: las columnas tienen tipo como en una base de datos, las fórmulas son Python y cada documento es un archivo SQLite. También puedes usarlo alojado o autoalojarlo con Docker; su asistente de IA opcional funciona en la nube por defecto.",
     "quickAnswerTop": {
       "es": {
-        "question": "¿Grist ejecuta modelos de IA en local?",
-        "answer": "No por defecto. El asistente alojado envía tu pregunta, el esquema y los datos a OpenAI. Quien autoaloja puede fijar otro endpoint para el asistente de fórmulas heredado, pero la documentación no nombra ningún motor local.",
+        "question": "¿Puedo usar Grist sin conexión en mi equipo?",
+        "answer": "Sí. Según su README, Grist Desktop no necesita internet y no está ligado a ninguna cuenta ni servicio en línea. Tiene licencia Apache-2.0 e instaladores para macOS, Windows y Linux. El asistente de IA es otra cosa: en el servicio alojado envía tu pregunta, el esquema y los datos a OpenAI.",
         "bullets": [
           "La edición Community, la app de escritorio y la versión estática son Apache-2.0.",
           "Hay un plan alojado gratuito; la edición Community no cuesta nada.",
@@ -735,12 +854,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "Instalación",
+        "anchor": "setup"
+      },
+      {
+        "label": "Ejemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "IA y endpoints",
         "anchor": "ai-assistant"
       },
       {
         "label": "Privacidad y límites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -779,11 +910,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Según su README, Grist Desktop no necesita internet ni cuenta en línea.",
           "Las fórmulas se escriben en Python y muchas funciones de Excel también funcionan.",
           "Widgets, formularios, reglas de acceso, una API REST y webhooks vienen con el núcleo de código abierto.",
           "El asistente de IA nuevo requiere el servicio alojado o la edición completa; la edición Community tiene el asistente de fórmulas heredado.",
           "La edición completa es gratuita para particulares y organizaciones con menos de 1 millón de dólares de ingresos anuales, mediante una clave de activación.",
           "El autoalojamiento funciona con un solo comando de Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Basado en los repositorios, la documentación, la página de precios y las políticas. PromptQuorum no ha instalado ni probado Grist."
+          }
         ]
       },
       "getIt": {
@@ -838,11 +976,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versión",
-            "Grist": "1.7.23 (grist-core, publicada el 28 de noviembre de 2026); app de escritorio 0.3.18"
+            "Grist": "1.7.24 (grist-core, publicada el 29 de diciembre de 2026); app de escritorio 0.3.19"
           },
           {
             "Atributo": "Última actualización",
-            "Grist": "17 de diciembre de 2026"
+            "Grist": "29 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
@@ -864,7 +1002,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Atributo": "Empresa",
             "Grist": "Grist Labs, Inc., Nueva York, Estados Unidos"
           }
-        ]
+        ],
+        "note": "Precios del proveedor en dólares estadounidenses. Los precios en tu país pueden variar."
       },
       "whatIs": {
         "id": "what-is-grist",
@@ -876,12 +1015,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La edición Community (grist-core), grist-desktop y grist-static son Apache-2.0. Grist Labs también vende una edición completa con extras como streaming del registro de auditoría y controles de administración avanzados."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Cómo instalar Grist",
+        "content": [
+          "**Usa la app de escritorio para archivos locales o arranca el servidor con un comando de Docker.**"
+        ],
+        "numberedItems": [
+          "Escritorio: descarga el instalador para macOS, Windows o Linux desde las [versiones de Grist Desktop](https://github.com/gristlabs/grist-desktop/releases).",
+          "Servidor: ejecuta `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist` para conservar tu trabajo.",
+          "Abre localhost:8484; una instalación nueva muestra la página Quick setup.",
+          "Pega la clave de arranque que aparece en el registro del contenedor.",
+          "Elige el correo de administrador, el modo de acceso y quién puede usar el sitio.",
+          "Crea un documento o importa datos CSV, Excel o de Airtable."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Ejemplos de uso",
+        "items": [
+          "**Inventario o facturas.** Empieza con las [plantillas](https://templates.getgrist.com/) de nóminas, inventario o facturación.",
+          "**Recoger respuestas con formularios.** Los formularios nativos escriben directamente en una tabla.",
+          "**Actualizar un extracto bancario.** La importación incremental actualiza registros sin duplicados.",
+          "**Leer el archivo en otro sitio.** Cualquier herramienta SQLite lee los números y textos de un archivo Grist.",
+          "**Conectar clientes de IA.** La edición completa tiene un servidor MCP, activado con `GRIST_MCP_ENABLED`."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "IA: OpenAI por defecto, otros endpoints para quien autoaloja",
         "content": [
           "**La IA de Grist funciona en la nube por defecto.** En el servicio alojado, el asistente responde preguntas sobre tus datos y puede crear o modificar registros, tablas, páginas y la mayoría de los widgets. No puede crear ni modificar gráficos, formularios, reglas de acceso ni el diseño de la página.",
-          "Quien autoaloja la edición Community recibe el asistente de fórmulas heredado, que solo escribe fórmulas. Variables de entorno fijan su endpoint. Según el README, funciona con OpenAI, Llama y muchos otros modelos mediante OpenRouter o cualquier endpoint compatible con OpenAI. No se nombra ningún motor local como Ollama y PromptQuorum no probó ninguno."
+          "Quien autoaloja la edición Community recibe el asistente de fórmulas heredado, que solo escribe fórmulas. Variables de entorno fijan su endpoint. Según el README, funciona con OpenAI, Llama y muchos otros modelos mediante OpenRouter o cualquier endpoint compatible con OpenAI. No se nombra ningún motor local como Ollama."
         ],
         "columns": [
           "Ajuste",
@@ -918,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**Los documentos autoalojados permanecen en tu servidor, pero las peticiones de IA van al proveedor que configures o, en el servicio alojado, a OpenAI.** PromptQuorum no inspeccionó el tráfico."
+          "**Los documentos autoalojados permanecen en tu servidor, pero las peticiones de IA van al proveedor que configures o, en el servicio alojado, a OpenAI.**"
         ],
         "items": [
           "El asistente alojado envía tu pregunta, el esquema y tus datos a OpenAI. La documentación dice que ni Grist ni OpenAI usan el contenido de los documentos ni los prompts para entrenar modelos de IA, y que algunos empleados de Grist Labs pueden leer el registro de una petición cuando se informa de un problema.",
@@ -926,6 +1091,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La política de privacidad indica que Grist Labs tiene su sede en Estados Unidos. getgrist.com aloja documentos en EE. UU., getgrist.eu en la UE, y la página de precios presenta la región de la UE como acceso anticipado.",
           "Los términos dicen que el software puede contactar con servidores de Grist Labs para actualizaciones, informes de errores y datos de uso anonimizados. El centro de ayuda tiene una página de telemetría; léela antes de desplegar.",
           "Varias funciones, incluido el asistente de IA nuevo, no están en la edición Community. Compara la lista de funciones del README antes de elegir."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Errores comunes",
+        "items": [
+          "**Esperar el asistente nuevo en la edición Community.** Solo tiene el asistente de fórmulas heredado.",
+          "**Creer que la IA es local.** OpenAI es el proveedor por defecto; desde 1.7.24 un sitio puede desactivar el asistente.",
+          "**Arrancar Docker sin volumen.** Monta una carpeta como /persist para no perder el trabajo.",
+          "**Cambiar solo el puerto mapeado.** El README pide definir también la variable PORT.",
+          "**Webhooks a direcciones internas.** Desde 1.7.24 se rechazan salvo que las autorices."
         ]
       },
       "vsAlternatives": {
@@ -972,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo usar un modelo local con el asistente?",
-            "a": "Los endpoints personalizados están documentados para el asistente de fórmulas heredado. Se puede fijar cualquier URL compatible con OpenAI, pero no se nombran motores locales y PromptQuorum no probó ninguno."
+            "a": "Los endpoints personalizados están documentados para el asistente de fórmulas heredado. Se puede fijar cualquier URL compatible con OpenAI, pero no se nombran motores locales."
           },
           {
             "q": "¿Funciona sin conexión?",
@@ -993,8 +1169,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fuentes",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README y licencia.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — versión 1.7.23.",
-          "[Versiones de escritorio](https://github.com/gristlabs/grist-desktop/releases) — instaladores de la versión 0.3.18.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — versión 1.7.24.",
+          "[Versiones de escritorio](https://github.com/gristlabs/grist-desktop/releases) — instaladores de la versión 0.3.19.",
           "[Documentación del asistente de IA](https://support.getgrist.com/assistant/) — uso de datos y créditos.",
           "[Asistente de fórmulas heredado](https://support.getgrist.com/ai-assistant-legacy/) — configuración al autoalojar.",
           "[Precios](https://www.getgrist.com/pricing/) — planes y ediciones.",
@@ -1012,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  fr: {
+  "fr": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1020,11 +1196,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-fr.webp",
-    "title": "Grist : tableur relationnel open source, test",
-    "seoTitle": "Grist : alternative open source à Airtable à héberger",
+    "title": "Grist avis : tableur relationnel libre, même hors ligne",
+    "seoTitle": "Grist avis : tableur relationnel libre, même hors ligne",
     "intro": "Grist est un tableur relationnel open source qui associe des colonnes typées comme dans une base de données à des formules de tableur. On peut l’utiliser en ligne, auto-héberger l’édition Community ou installer une appli de bureau. Ce test couvre les éditions, les téléchargements, l’assistant IA, la confidentialité et les alternatives.",
-    "metaDescription": "Grist est un tableur relationnel open source avec formules Python, auto-hébergement et assistant IA via OpenAI. Éditions, prix, IA, alternatives.",
-    "twitterDescription": "Test de Grist : tableur relationnel open source, auto-hébergeable, assistant IA via OpenAI. Sources vérifiées, pas de test pratique.",
+    "metaDescription": "Selon son README, Grist Desktop fonctionne sans internet ni compte en ligne. Tableur relationnel libre en Python : installation, éditions, prix, IA.",
+    "twitterDescription": "Grist : tableur relationnel open source avec une appli de bureau hors ligne, selon son README. Installation, éditions et IA.",
     "audience": "Les personnes qui veulent une base de données façon tableur proche d’Airtable, hébergée chez elles, et qui acceptent que l’assistant IA tourne par défaut dans le cloud.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1039,11 +1215,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist est un tableur relationnel open source : les colonnes sont typées comme dans une base de données, les formules sont en Python et chaque document est un fichier SQLite.** Il existe en service hébergé, en serveur auto-hébergé ou en appli de bureau. Son assistant IA tourne par défaut dans le cloud. Ce test s’appuie sur le dépôt, la documentation et les politiques, pas sur un essai pratique.",
+    "leadAnswerBlock": "**Avec Grist Desktop, vous ouvrez et modifiez vos tableurs Grist sur votre ordinateur, sans internet ni compte en ligne, selon son README.** Grist est un tableur relationnel open source : les colonnes sont typées comme dans une base de données, les formules sont en Python et chaque document est un fichier SQLite. Vous pouvez aussi l’utiliser en ligne ou l’auto-héberger avec Docker ; son assistant IA facultatif tourne par défaut dans le cloud.",
     "quickAnswerTop": {
       "fr": {
-        "question": "Grist exécute-t-il des modèles d’IA en local ?",
-        "answer": "Pas par défaut. L’assistant hébergé envoie votre question, le schéma et les données à OpenAI. Les auto-hébergeurs peuvent définir un autre point d’accès pour l’ancien assistant de formules, mais la documentation ne nomme aucun moteur local.",
+        "question": "Puis-je utiliser Grist hors ligne sur mon ordinateur ?",
+        "answer": "Oui. Selon son README, Grist Desktop n’a pas besoin d’internet et n’est lié à aucun compte ni service en ligne. L’appli est sous Apache-2.0, avec des installateurs pour macOS, Windows et Linux. L’assistant IA est à part : sur le service hébergé, il envoie votre question, le schéma et les données à OpenAI.",
         "bullets": [
           "L’édition Community, l’appli de bureau et la version statique sont sous Apache-2.0.",
           "Une offre hébergée gratuite existe ; l’édition Community ne coûte rien.",
@@ -1070,12 +1246,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "Installation",
+        "anchor": "setup"
+      },
+      {
+        "label": "Exemples d’utilisation",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "IA et points d’accès",
         "anchor": "ai-assistant"
       },
       {
         "label": "Confidentialité et limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternatives",
@@ -1114,11 +1302,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Selon son README, Grist Desktop ne demande ni internet ni compte en ligne.",
           "Les formules s’écrivent en Python, et de nombreuses fonctions Excel marchent aussi.",
           "Widgets, formulaires, règles d’accès, API REST et webhooks font partie du cœur open source.",
           "Le nouvel assistant IA exige le service hébergé ou l’édition complète ; l’édition Community garde l’ancien assistant de formules.",
           "L’édition complète est gratuite pour les particuliers et les organisations sous 1 million de dollars de revenus annuels, via une clé d’activation.",
           "L’auto-hébergement tient en une commande Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Fondé sur les dépôts, la documentation, la page des tarifs et les politiques. PromptQuorum n’a ni installé ni testé Grist."
+          }
         ]
       },
       "getIt": {
@@ -1173,11 +1368,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Grist": "1.7.23 (grist-core, publiée le 28 novembre 2026) ; appli de bureau 0.3.18"
+            "Grist": "1.7.24 (grist-core, publiée le 29 décembre 2026) ; appli de bureau 0.3.19"
           },
           {
             "Critère": "Dernière mise à jour",
-            "Grist": "17 décembre 2026"
+            "Grist": "29 décembre 2026"
           },
           {
             "Critère": "Licence",
@@ -1199,7 +1394,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Critère": "Entreprise",
             "Grist": "Grist Labs, Inc., New York, États-Unis"
           }
-        ]
+        ],
+        "note": "Tarifs de l’éditeur en dollars US ; les prix en France peuvent différer."
       },
       "whatIs": {
         "id": "what-is-grist",
@@ -1211,12 +1407,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "L’édition Community (grist-core), grist-desktop et grist-static sont sous Apache-2.0. Grist Labs vend aussi une édition complète avec des extras comme la diffusion du journal d’audit et des contrôles d’administration avancés."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Installer Grist",
+        "content": [
+          "**Utilisez l’appli de bureau pour des fichiers locaux, ou lancez le serveur avec une commande Docker.**"
+        ],
+        "numberedItems": [
+          "Bureau : téléchargez l’installateur pour macOS, Windows ou Linux depuis les [versions de Grist Desktop](https://github.com/gristlabs/grist-desktop/releases).",
+          "Serveur : lancez `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist` pour conserver votre travail.",
+          "Ouvrez localhost:8484 ; une installation neuve affiche la page Quick setup.",
+          "Collez la clé de démarrage trouvée dans le journal du conteneur.",
+          "Choisissez l’e-mail administrateur, le mode de connexion et les utilisateurs autorisés.",
+          "Créez un document ou importez des données CSV, Excel ou Airtable."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemples d’utilisation",
+        "items": [
+          "**Stock ou facturation.** Partez des [modèles](https://templates.getgrist.com/) : paie, stock, facturation.",
+          "**Recueillir des réponses.** Les formulaires natifs alimentent directement un tableau.",
+          "**Mettre à jour un export bancaire.** L’import incrémental actualise les lignes sans doublons.",
+          "**Lire le fichier ailleurs.** Tout outil lisant SQLite lit les nombres et textes d’un fichier Grist.",
+          "**Relier des clients IA.** L’édition complète a un serveur MCP, activé par `GRIST_MCP_ENABLED`."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "IA : OpenAI par défaut, autres points d’accès pour l’auto-hébergement",
         "content": [
           "**L’IA de Grist tourne par défaut dans le cloud.** Sur le service hébergé, l’assistant répond à des questions sur vos données et peut créer ou modifier des enregistrements, des tables, des pages et la plupart des widgets. Il ne peut ni créer ni modifier les graphiques, les formulaires, les règles d’accès ou la mise en page.",
-          "Les auto-hébergeurs de l’édition Community reçoivent l’ancien assistant de formules, qui écrit uniquement des formules. Des variables d’environnement fixent son point d’accès. Selon le README, il fonctionne avec OpenAI, Llama et de nombreux autres modèles via OpenRouter ou tout point d’accès compatible OpenAI. Aucun moteur local comme Ollama n’est nommé, et PromptQuorum n’en a pas testé."
+          "Les auto-hébergeurs de l’édition Community reçoivent l’ancien assistant de formules, qui écrit uniquement des formules. Des variables d’environnement fixent son point d’accès. Selon le README, il fonctionne avec OpenAI, Llama et de nombreux autres modèles via OpenRouter ou tout point d’accès compatible OpenAI. Aucun moteur local comme Ollama n’est nommé."
         ],
         "columns": [
           "Réglage",
@@ -1253,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Les documents auto-hébergés restent sur votre serveur, mais les requêtes d’IA partent vers le fournisseur configuré ou, sur le service hébergé, vers OpenAI.** PromptQuorum n’a pas inspecté le trafic."
+          "**Les documents auto-hébergés restent sur votre serveur, mais les requêtes d’IA partent vers le fournisseur configuré ou, sur le service hébergé, vers OpenAI.**"
         ],
         "items": [
           "L’assistant hébergé envoie votre question, le schéma et vos données à OpenAI. La documentation indique que ni Grist ni OpenAI n’utilisent le contenu des documents ou les prompts pour entraîner des modèles, et que certains employés de Grist Labs peuvent lire le journal d’une requête quand un problème est signalé.",
@@ -1261,6 +1483,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La politique de confidentialité indique que Grist Labs est basée aux États-Unis. getgrist.com héberge les documents aux États-Unis, getgrist.eu dans l’UE, et la page des tarifs classe la région UE en accès anticipé.",
           "Les conditions disent que le logiciel peut contacter les serveurs de Grist Labs pour les mises à jour, les rapports d’erreurs et des données d’usage anonymisées. Le centre d’aide a une page sur la télémétrie ; lisez-la avant de déployer.",
           "Plusieurs fonctions, dont le nouvel assistant IA, ne sont pas dans l’édition Community. Comparez la liste des fonctions du README avant de choisir."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erreurs fréquentes",
+        "items": [
+          "**Attendre le nouvel assistant dans l’édition Community.** Elle n’a que l’ancien assistant de formules.",
+          "**Croire l’IA locale.** OpenAI est le fournisseur par défaut ; depuis la 1.7.24, un site peut couper l’assistant.",
+          "**Lancer Docker sans volume.** Montez un dossier sur /persist pour garder votre travail.",
+          "**Changer seulement le mappage de port.** Le README demande aussi la variable PORT.",
+          "**Webhooks vers des adresses internes.** Depuis la 1.7.24 ils sont refusés sauf autorisation des adresses."
         ]
       },
       "vsAlternatives": {
@@ -1307,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je utiliser un modèle local avec l’assistant ?",
-            "a": "Les points d’accès personnalisés sont documentés pour l’ancien assistant de formules. Toute URL compatible OpenAI peut être définie, mais aucun moteur local n’est nommé et PromptQuorum n’en a pas testé."
+            "a": "Les points d’accès personnalisés sont documentés pour l’ancien assistant de formules. Toute URL compatible OpenAI peut être définie, mais aucun moteur local n’est nommé."
           },
           {
             "q": "Fonctionne-t-il hors ligne ?",
@@ -1328,8 +1561,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Sources",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README et licence.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — version 1.7.23.",
-          "[Versions de bureau](https://github.com/gristlabs/grist-desktop/releases) — installateurs de la version 0.3.18.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — version 1.7.24.",
+          "[Versions de bureau](https://github.com/gristlabs/grist-desktop/releases) — installateurs de la version 0.3.19.",
           "[Documentation de l’assistant IA](https://support.getgrist.com/assistant/) — usage des données et crédits.",
           "[Ancien assistant de formules](https://support.getgrist.com/ai-assistant-legacy/) — configuration en auto-hébergement.",
           "[Tarifs](https://www.getgrist.com/pricing/) — offres et éditions.",
@@ -1347,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ja: {
+  "ja": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1355,11 +1588,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-ja.webp",
-    "title": "Grist レビュー：オープンソースのリレーショナル表計算",
-    "seoTitle": "Grist レビュー：セルフホストできるAirtable代替のOSS",
+    "title": "Grist レビュー：オープンソースの関係型表計算",
+    "seoTitle": "Grist レビュー：オープンソースの関係型表計算",
     "intro": "Gristは、データベースのような型付きの列と表計算の数式を組み合わせた、オープンソースのリレーショナル表計算です。ホスト版の利用、Community版のセルフホスト、デスクトップアプリのいずれも選べます。このレビューでは、エディション、ダウンロード、AIアシスタント、プライバシー、代替ツールを取り上げます。",
-    "metaDescription": "Gristは、Python数式とセルフホストに対応し、AIアシスタントがOpenAIを使うオープンソースのリレーショナル表計算です。エディション、料金、AI設定を解説します。",
-    "twitterDescription": "Gristレビュー：セルフホスト可能なオープンソースのリレーショナル表計算。AIアシスタントはOpenAI経由。情報源は確認済みで、実機テストはしていません。",
+    "metaDescription": "READMEによると、Grist Desktopはインターネットもオンラインアカウントも不要です。Python数式の無料リレーショナル表計算の導入、料金、AIを解説します。",
+    "twitterDescription": "Grist：README記載ではオフラインで動くデスクトップ版を持つオープンソース表計算。導入とAI。",
     "audience": "Airtableのような表計算データベースを自分で運用したい人で、AIアシスタントが標準でクラウド上で動く点を受け入れられる人。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1374,11 +1607,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Gristは、列がデータベースのように型付けされ、数式はPython、各ドキュメントがSQLiteファイルになるオープンソースのリレーショナル表計算です。** ホスト型サービス、セルフホストのサーバー、デスクトップアプリのいずれでも使えます。AIアシスタントは標準でクラウド上で動きます。このレビューは、リポジトリ、ドキュメント、各種ポリシーに基づくもので、実機での検証は行っていません。",
+    "leadAnswerBlock": "**READMEによると、Grist Desktopを使えばインターネットもオンラインアカウントもなしで、Gristの表を自分のパソコンで開いて編集できます。** Gristはオープンソースのリレーショナル表計算で、列はデータベースのように型を持ち、数式はPython、各文書はSQLiteファイルです。ホスト版の利用やDockerでのセルフホストもでき、任意のAIアシスタントは標準でクラウドで動きます。",
     "quickAnswerTop": {
       "ja": {
-        "question": "GristはAIモデルをローカルで動かしますか？",
-        "answer": "標準ではローカルで動きません。ホスト版アシスタントは、質問、スキーマ、データをOpenAIに送ります。セルフホストでは旧式の数式アシスタントに別のエンドポイントを設定できますが、ドキュメントにローカルエンジンの記載はありません。",
+        "question": "Gristは自分のパソコンでオフラインで使えますか？",
+        "answer": "はい。READMEによると、Grist Desktopはインターネットを必要とせず、オンラインのアカウントやサービスにも紐づきません。Apache-2.0で、macOS、Windows、Linux向けのインストーラーがあります。AIアシスタントは別で、ホスト版では質問、スキーマ、データがOpenAIに送られます。",
         "bullets": [
           "Community版、デスクトップアプリ、静的ビルドはApache-2.0です。",
           "無料のホスト版プランがあり、Community版は無料です。",
@@ -1405,12 +1638,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "導入手順",
+        "anchor": "setup"
+      },
+      {
+        "label": "使用例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "AIとエンドポイント",
         "anchor": "ai-assistant"
       },
       {
         "label": "プライバシーと制限",
         "anchor": "privacy"
+      },
+      {
+        "label": "よくある失敗",
+        "anchor": "common-mistakes"
       },
       {
         "label": "代替候補",
@@ -1449,11 +1694,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "READMEによると、Grist Desktopはインターネットもオンラインアカウントも必要ありません。",
           "数式はPythonで書き、Excelの多くの関数も使えます。",
           "ウィジェット、フォーム、アクセスルール、REST API、Webhookはオープンソースの中核に含まれます。",
           "新しいAIアシスタントはホスト版またはフルエディションが必要で、Community版には旧式の数式アシスタントがあります。",
           "フルエディションは、年間収入が100万米ドル未満の個人や組織なら、アクティベーションキーで無料です。",
           "セルフホストはDockerコマンド1つで動きます。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "リポジトリ、ドキュメント、料金ページ、ポリシーに基づきます。PromptQuorumはGristをインストールもテストもしていません。"
+          }
         ]
       },
       "getIt": {
@@ -1508,11 +1760,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Grist": "1.7.23（grist-core、2026年11月28日リリース）、デスクトップアプリ0.3.18"
+            "Grist": "1.7.24（grist-core、2026年12月29日リリース）、デスクトップアプリ0.3.19"
           },
           {
             "項目": "最終更新",
-            "Grist": "2026年12月17日"
+            "Grist": "2026年12月29日"
           },
           {
             "項目": "ライセンス",
@@ -1534,7 +1786,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "項目": "運営会社",
             "Grist": "Grist Labs, Inc.（米国ニューヨーク）"
           }
-        ]
+        ],
+        "note": "価格は提供元の米ドル表示です。日本での価格は税や輸入コストにより異なる場合があります。"
       },
       "whatIs": {
         "id": "what-is-grist",
@@ -1546,12 +1799,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Community版（grist-core）、grist-desktop、grist-staticはApache-2.0です。Grist Labsは、監査ログのストリーミングや高度な管理コントロールなどを加えたフルエディションも販売しています。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Gristの導入手順",
+        "content": [
+          "**ローカルのファイルにはデスクトップアプリ、サーバーはDockerコマンド1つで始められます。**"
+        ],
+        "numberedItems": [
+          "デスクトップ：[Grist Desktopのリリース](https://github.com/gristlabs/grist-desktop/releases)からmacOS、Windows、Linux向けを入手します。",
+          "サーバー：`docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist`を実行すると作業が保存されます。",
+          "localhost:8484を開くと、新規環境ではQuick setup画面が表示されます。",
+          "コンテナの起動ログにあるブートキーを貼り付けます。",
+          "管理者メール、サインイン方法、利用者を設定します。",
+          "文書を作成するか、CSV、Excel、Airtableのデータを取り込みます。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用例",
+        "items": [
+          "**在庫や請求書。** 給与、在庫、請求などの[テンプレート](https://templates.getgrist.com/)から始めます。",
+          "**フォームで回答を集める。** 標準のフォームがそのまま表に書き込みます。",
+          "**銀行明細を取り込み直す。** 増分インポートは重複なく既存の行を更新します。",
+          "**他のツールで読む。** SQLiteを読めるツールなら、Gristファイルの数値と文字を読めます。",
+          "**AIクライアントを接続する。** フルエディションにはMCPサーバーがあり、`GRIST_MCP_ENABLED`で有効にします。"
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "AI：標準はOpenAI、セルフホストでは別のエンドポイントも",
         "content": [
           "**GristのAIは標準でクラウド型です。** ホスト版では、アシスタントがデータに関する質問に答え、レコード、テーブル、ページ、ほとんどのウィジェットを作成・変更できます。グラフ、フォーム、アクセスルール、ページレイアウトは作成も変更もできません。",
-          "Community版をセルフホストする場合は、数式だけを書く旧式の数式アシスタントが使えます。エンドポイントは環境変数で設定します。READMEによると、OpenAI、Llamaなど多くのモデルに、OpenRouterまたはOpenAI互換のエンドポイント経由で対応します。Ollamaのようなローカルエンジンの記載はなく、PromptQuorumも検証していません。"
+          "Community版をセルフホストする場合は、数式だけを書く旧式の数式アシスタントが使えます。エンドポイントは環境変数で設定します。READMEによると、OpenAI、Llamaなど多くのモデルに、OpenRouterまたはOpenAI互換のエンドポイント経由で対応します。Ollamaのようなローカルエンジンの記載はありません。"
         ],
         "columns": [
           "設定",
@@ -1588,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**セルフホストしたドキュメントは自分のサーバーに残りますが、AIのリクエストは設定したプロバイダーへ、ホスト版ではOpenAIへ送られます。** PromptQuorumは通信内容を調べていません。"
+          "**セルフホストしたドキュメントは自分のサーバーに残りますが、AIのリクエストは設定したプロバイダーへ、ホスト版ではOpenAIへ送られます。"
         ],
         "items": [
           "ホスト版アシスタントは、質問、スキーマ、データをOpenAIに送ります。ドキュメントによると、GristもOpenAIも、ドキュメントの内容やプロンプトをAIモデルの学習に使わず、問題の報告があったときは一部のGrist Labs従業員がリクエストのログを見ることがあります。",
@@ -1596,6 +1875,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "プライバシーポリシーは、Grist Labsが米国を拠点とすると述べています。getgrist.comは米国、getgrist.euはEUでドキュメントをホストし、料金ページはEUリージョンを早期アクセスとしています。",
           "利用規約によると、ソフトウェアは更新、エラーレポート、匿名化された利用データのためにGrist Labsのサーバーと通信することがあります。ヘルプセンターにテレメトリーのページがあるので、導入前にお読みください。",
           "新しいAIアシスタントなど、Community版にない機能がいくつかあります。選ぶ前にREADMEの機能一覧を比較してください。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "よくある失敗",
+        "items": [
+          "**Community版で新しいアシスタントを期待する。** 旧式の数式アシスタントのみです。",
+          "**AIがローカルだと思い込む。** 既定はOpenAIです。1.7.24以降はサイト単位でオフにできます。",
+          "**ボリュームなしでDockerを起動する。** /persistにフォルダーを割り当てて作業を残します。",
+          "**ポート割り当てだけを変える。** READMEはPORT変数の指定も求めています。",
+          "**内部アドレスへのWebhook。** 1.7.24以降は許可しない限り拒否されます。"
         ]
       },
       "vsAlternatives": {
@@ -1642,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "アシスタントでローカルモデルを使えますか？",
-            "a": "カスタムエンドポイントは旧式の数式アシスタントについて記載があります。OpenAI互換のURLなら設定できますが、ローカルエンジンの記載はなく、PromptQuorumも検証していません。"
+            "a": "カスタムエンドポイントは旧式の数式アシスタントについて記載があります。OpenAI互換のURLなら設定できますが、ローカルエンジンの記載はありません。"
           },
           {
             "q": "オフラインで使えますか？",
@@ -1663,8 +1953,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "出典",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — READMEとライセンス。",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — バージョン1.7.23。",
-          "[デスクトップのリリース](https://github.com/gristlabs/grist-desktop/releases) — バージョン0.3.18のインストーラー。",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — バージョン1.7.24。",
+          "[デスクトップのリリース](https://github.com/gristlabs/grist-desktop/releases) — バージョン0.3.19のインストーラー。",
           "[AIアシスタントのドキュメント](https://support.getgrist.com/assistant/) — データの扱いとクレジット。",
           "[旧式の数式アシスタント](https://support.getgrist.com/ai-assistant-legacy/) — セルフホストでの設定。",
           "[料金](https://www.getgrist.com/pricing/) — プランとエディション。",
@@ -1682,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  zh: {
+  "zh": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -1690,11 +1980,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-zh.webp",
-    "title": "Grist 评测：开源关系型电子表格",
-    "seoTitle": "Grist 评测：可自托管的开源 Airtable 替代品",
+    "title": "Grist 评测：开源关系型电子表格，桌面版可离线",
+    "seoTitle": "Grist 评测：开源关系型电子表格，桌面版可离线",
     "intro": "Grist 是一款开源的关系型电子表格，把数据库式的类型化列与电子表格公式结合在一起。可以使用托管版、自托管社区版，或安装桌面应用。本文涵盖版本、下载、AI 助手、隐私和同类工具。",
-    "metaDescription": "Grist 是开源关系型电子表格，支持 Python 公式和自托管，AI 助手会把数据发送给 OpenAI。本文介绍版本、价格、AI 设置和替代方案。",
-    "twitterDescription": "Grist 评测：开源关系型电子表格，可自托管，AI 助手通过 OpenAI 运行。来源已核对，未做实际测试。",
+    "metaDescription": "README 称 Grist Desktop 无需联网、无需在线账号。免费的开源关系型电子表格，支持 Python 公式：安装步骤、版本、价格与 AI 设置。",
+    "twitterDescription": "Grist：开源关系型电子表格，README 称桌面版可离线使用。安装、版本与 AI。",
     "audience": "想自己托管类似 Airtable 的表格数据库，并接受 AI 助手默认在云端运行的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1709,11 +1999,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist 是开源的关系型电子表格：列像数据库一样有类型，公式用 Python 编写，每个文档是一个 SQLite 文件。** 它可以作为托管服务、自托管服务器或桌面应用使用。AI 助手默认在云端运行。本文基于代码仓库、文档和政策，并非实际测试。",
+    "leadAnswerBlock": "**README 称，用 Grist Desktop 无需联网、无需在线账号，就能在自己的电脑上打开和编辑 Grist 表格。** Grist 是开源的关系型电子表格：列像数据库一样有类型，公式用 Python，每个文档是一个 SQLite 文件。也可以使用托管版或用 Docker 自托管；可选的 AI 助手默认在云端运行。",
     "quickAnswerTop": {
       "zh": {
-        "question": "Grist 会在本地运行 AI 模型吗？",
-        "answer": "默认不会。托管版助手会把你的提问、表结构和数据发送给 OpenAI。自托管用户可以为旧版公式助手设置其他端点，但文档没有提到本地引擎。",
+        "question": "能在自己的电脑上离线使用 Grist 吗？",
+        "answer": "可以。README 称 Grist Desktop 不需要互联网，也不绑定任何在线账号或服务。它采用 Apache-2.0 许可，提供 macOS、Windows 和 Linux 安装包。AI 助手另当别论：托管服务会把问题、结构和数据发送给 OpenAI。",
         "bullets": [
           "社区版、桌面应用和静态版本采用 Apache-2.0。",
           "有免费的托管方案；社区版免费。",
@@ -1740,12 +2030,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "安装步骤",
+        "anchor": "setup"
+      },
+      {
+        "label": "使用示例",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "AI 与端点",
         "anchor": "ai-assistant"
       },
       {
         "label": "隐私与限制",
         "anchor": "privacy"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "common-mistakes"
       },
       {
         "label": "同类工具",
@@ -1784,11 +2086,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "README 称 Grist Desktop 无需联网，也无需在线账号。",
           "公式用 Python 编写，许多 Excel 函数也可使用。",
           "组件、表单、访问规则、REST API 和 Webhook 都属于开源核心。",
           "新版 AI 助手需要托管服务或完整版；社区版带有旧版公式助手。",
           "年收入低于 100 万美元的个人和组织，可通过激活密钥免费使用完整版。",
           "自托管只需一条 Docker 命令。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "依据代码仓库、文档、价格页面和政策撰写。PromptQuorum 未安装或测试过 Grist。"
+          }
         ]
       },
       "getIt": {
@@ -1843,11 +2152,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "项目": "版本",
-            "Grist": "1.7.23（grist-core，2026 年 11 月 28 日发布）；桌面应用 0.3.18"
+            "Grist": "1.7.24（grist-core，2026 年 12 月 29 日发布）；桌面应用 0.3.19"
           },
           {
             "项目": "最近更新",
-            "Grist": "2026 年 12 月 17 日"
+            "Grist": "2026 年 12 月 29 日"
           },
           {
             "项目": "许可证",
@@ -1881,12 +2190,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "社区版（grist-core）、grist-desktop 和 grist-static 采用 Apache-2.0。Grist Labs 还销售完整版，附带审计日志流式传输和高级管理控制等功能。"
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "如何安装 Grist",
+        "content": [
+          "**本地文件用桌面应用，服务器用一条 Docker 命令启动。**"
+        ],
+        "numberedItems": [
+          "桌面版：从 [Grist Desktop 发布页](https://github.com/gristlabs/grist-desktop/releases)下载 macOS、Windows 或 Linux 安装包。",
+          "服务器：运行 `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist`，以便保留数据。",
+          "打开 localhost:8484；全新安装会显示 Quick setup 页面。",
+          "粘贴容器启动日志里的启动密钥。",
+          "设置管理员邮箱、登录方式和可使用站点的人员。",
+          "新建文档，或导入 CSV、Excel、Airtable 数据。"
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "使用示例",
+        "items": [
+          "**库存或发票。** 从工资、库存、发票等[模板](https://templates.getgrist.com/)开始。",
+          "**用表单收集回答。** 内置表单直接写入数据表。",
+          "**更新银行流水。** 增量导入更新已有记录而不重复。",
+          "**在别处读取文件。** 任何能读 SQLite 的工具都能读取 Grist 文件中的数字和文本。",
+          "**连接 AI 客户端。** 完整版内置 MCP 服务器，用 `GRIST_MCP_ENABLED` 启用。"
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "AI：默认使用 OpenAI，自托管可换其他端点",
         "content": [
           "**Grist 的 AI 默认在云端运行。** 在托管服务上，助手可以回答有关数据的问题，并能创建或修改记录、表、页面和大多数组件。它不能创建或修改图表、表单、访问规则和页面布局。",
-          "自托管社区版的用户得到只写公式的旧版公式助手，端点通过环境变量设置。README 称它可通过 OpenRouter 或任何 OpenAI 兼容端点使用 OpenAI、Llama 等许多模型。文档未提及 Ollama 等本地引擎，PromptQuorum 也没有测试过。"
+          "自托管社区版的用户得到只写公式的旧版公式助手，端点通过环境变量设置。README 称它可通过 OpenRouter 或任何 OpenAI 兼容端点使用 OpenAI、Llama 等许多模型。文档未提及 Ollama 等本地引擎。"
         ],
         "columns": [
           "设置",
@@ -1923,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管的文档留在你的服务器上，但 AI 请求会发往你配置的服务商，托管服务则发往 OpenAI。** PromptQuorum 没有检查网络流量。"
+          "**自托管的文档留在你的服务器上，但 AI 请求会发往你配置的服务商，托管服务则发往 OpenAI。"
         ],
         "items": [
           "托管版助手会把你的提问、表结构和数据发送给 OpenAI。文档称 Grist 和 OpenAI 都不会用文档内容或提示词训练 AI 模型，有问题被反馈时，部分 Grist Labs 员工可能会查看请求日志。",
@@ -1931,6 +2266,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "隐私政策称 Grist Labs 总部位于美国。getgrist.com 在美国托管文档，getgrist.eu 在欧盟托管，价格页面把欧盟区域列为抢先体验。",
           "条款称软件可能为更新、错误报告和匿名使用数据联系 Grist Labs 的服务器。帮助中心有遥测页面，部署前请先阅读。",
           "包括新版 AI 助手在内，若干功能不在社区版中。选择前请对照 README 的功能列表。"
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "常见错误",
+        "items": [
+          "**指望社区版有新版助手。** 社区版只有旧版公式助手。",
+          "**以为 AI 在本地运行。** 默认服务商是 OpenAI；1.7.24 起可按站点关闭助手。",
+          "**不挂载数据卷就运行 Docker。** 把目录挂载为 /persist 才能保留数据。",
+          "**只改端口映射。** README 要求同时设置 PORT 变量。",
+          "**向内网地址发 Webhook。** 1.7.24 起默认拒绝，除非放行这些地址。"
         ]
       },
       "vsAlternatives": {
@@ -1977,7 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "助手能用本地模型吗？",
-            "a": "文档介绍了旧版公式助手的自定义端点。可以设置任何 OpenAI 兼容的 URL，但文档未提及本地引擎，PromptQuorum 也没有测试过。"
+            "a": "文档介绍了旧版公式助手的自定义端点。可以设置任何 OpenAI 兼容的 URL，但文档未提及本地引擎。"
           },
           {
             "q": "能离线使用吗？",
@@ -1998,8 +2344,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "来源",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README 与许可证。",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — 1.7.23 版本。",
-          "[桌面版发布页](https://github.com/gristlabs/grist-desktop/releases) — 0.3.18 版本安装包。",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — 1.7.24 版本。",
+          "[桌面版发布页](https://github.com/gristlabs/grist-desktop/releases) — 0.3.19 版本安装包。",
           "[AI 助手文档](https://support.getgrist.com/assistant/) — 数据使用与额度。",
           "[旧版公式助手](https://support.getgrist.com/ai-assistant-legacy/) — 自托管设置。",
           "[价格](https://www.getgrist.com/pricing/) — 方案与版本。",
@@ -2017,7 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  pt: {
+  "pt": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2025,11 +2371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-pt.webp",
-    "title": "Grist: planilha relacional de código aberto",
-    "seoTitle": "Grist: alternativa aberta ao Airtable que você hospeda",
+    "title": "Grist análise: planilha relacional que roda offline",
+    "seoTitle": "Grist análise: planilha relacional que roda offline",
     "intro": "O Grist é uma planilha relacional de código aberto que une colunas tipadas de banco de dados a fórmulas de planilha. Dá para usá-lo hospedado, rodar a edição Community por conta própria ou instalar um app de desktop. Esta análise cobre edições, downloads, o assistente de IA, privacidade e alternativas.",
-    "metaDescription": "O Grist é uma planilha relacional de código aberto com fórmulas Python, hospedagem própria e assistente de IA via OpenAI. Edições, preços e IA.",
-    "twitterDescription": "Grist: planilha relacional de código aberto, hospedável por conta própria, assistente de IA via OpenAI. Fontes verificadas, sem teste prático.",
+    "metaDescription": "Segundo o README, o Grist Desktop funciona sem internet nem conta online. Planilha relacional livre com Python: instalação, edições, preços e IA.",
+    "twitterDescription": "Grist: planilha relacional de código aberto com app de desktop offline, segundo o README. Instalação, edições e IA.",
     "audience": "Pessoas que querem um banco de dados em formato de planilha, no estilo Airtable, hospedado por elas mesmas, e que aceitam que o assistente de IA roda na nuvem por padrão.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2044,11 +2390,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Grist é uma planilha relacional de código aberto: as colunas têm tipo como em um banco de dados, as fórmulas são em Python e cada documento é um arquivo SQLite.** Funciona como serviço hospedado, servidor próprio ou app de desktop. O assistente de IA roda na nuvem por padrão. Esta análise se baseia no repositório, na documentação e nas políticas, não em um teste prático.",
+    "leadAnswerBlock": "**Com o Grist Desktop você abre e edita planilhas Grist no próprio computador, sem internet nem conta online, segundo o README.** O Grist é uma planilha relacional de código aberto: as colunas têm tipo como num banco de dados, as fórmulas são em Python e cada documento é um arquivo SQLite. Também dá para usá-lo hospedado ou hospedá-lo com Docker; o assistente de IA opcional roda na nuvem por padrão.",
     "quickAnswerTop": {
       "pt": {
-        "question": "O Grist executa modelos de IA localmente?",
-        "answer": "Não por padrão. O assistente hospedado envia sua pergunta, o esquema e os dados à OpenAI. Quem hospeda por conta própria pode definir outro endpoint para o assistente de fórmulas antigo, mas a documentação não cita nenhum motor local.",
+        "question": "Posso usar o Grist offline no meu computador?",
+        "answer": "Sim. Segundo o README, o Grist Desktop não precisa de internet e não está ligado a nenhuma conta ou serviço online. Ele é Apache-2.0 e tem instaladores para macOS, Windows e Linux. O assistente de IA é outra história: no serviço hospedado ele envia sua pergunta, o esquema e os dados à OpenAI.",
         "bullets": [
           "A edição Community, o app de desktop e a versão estática são Apache-2.0.",
           "Existe um plano hospedado gratuito; a edição Community não custa nada.",
@@ -2075,12 +2421,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "Instalação",
+        "anchor": "setup"
+      },
+      {
+        "label": "Exemplos de uso",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "IA e endpoints",
         "anchor": "ai-assistant"
       },
       {
         "label": "Privacidade e limites",
         "anchor": "privacy"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "common-mistakes"
       },
       {
         "label": "Alternativas",
@@ -2119,11 +2477,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "Segundo o README, o Grist Desktop não precisa de internet nem de conta online.",
           "As fórmulas são escritas em Python, e muitas funções do Excel também funcionam.",
           "Widgets, formulários, regras de acesso, uma API REST e webhooks fazem parte do núcleo de código aberto.",
           "O novo assistente de IA exige o serviço hospedado ou a edição completa; a edição Community tem o assistente de fórmulas antigo.",
           "A edição completa é gratuita para pessoas e organizações com menos de US$ 1 milhão de receita anual, por meio de uma chave de ativação.",
           "A hospedagem própria funciona com um único comando Docker."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Baseado nos repositórios, na documentação, na página de preços e nas políticas. O PromptQuorum não instalou nem testou o Grist."
+          }
         ]
       },
       "getIt": {
@@ -2178,11 +2543,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Atributo": "Versão",
-            "Grist": "1.7.23 (grist-core, lançada em 28 de novembro de 2026); app de desktop 0.3.18"
+            "Grist": "1.7.24 (grist-core, lançada em 29 de dezembro de 2026); app de desktop 0.3.19"
           },
           {
             "Atributo": "Última atualização",
-            "Grist": "17 de dezembro de 2026"
+            "Grist": "29 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
@@ -2204,7 +2569,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Atributo": "Empresa",
             "Grist": "Grist Labs, Inc., Nova York, Estados Unidos"
           }
-        ]
+        ],
+        "note": "Preços do fornecedor em dólares americanos. Os preços no Brasil podem variar."
       },
       "whatIs": {
         "id": "what-is-grist",
@@ -2216,12 +2582,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A edição Community (grist-core), o grist-desktop e o grist-static são Apache-2.0. A Grist Labs também vende uma edição completa com extras como streaming do log de auditoria e controles de administração avançados."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Como instalar o Grist",
+        "content": [
+          "**Use o app de desktop para arquivos locais ou suba o servidor com um comando Docker.**"
+        ],
+        "numberedItems": [
+          "Desktop: baixe o instalador para macOS, Windows ou Linux nas [versões do Grist Desktop](https://github.com/gristlabs/grist-desktop/releases).",
+          "Servidor: rode `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist` para preservar o trabalho.",
+          "Abra localhost:8484; uma instalação nova mostra a página Quick setup.",
+          "Cole a chave de inicialização que aparece no log do contêiner.",
+          "Escolha o e-mail do administrador, a forma de login e quem pode usar o site.",
+          "Crie um documento ou importe dados CSV, Excel ou do Airtable."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "Exemplos de uso",
+        "items": [
+          "**Estoque ou faturas.** Comece pelos [modelos](https://templates.getgrist.com/) de folha, estoque e faturamento.",
+          "**Coletar respostas com formulários.** Os formulários nativos gravam direto numa tabela.",
+          "**Atualizar um extrato bancário.** A importação incremental atualiza registros sem duplicar.",
+          "**Ler o arquivo em outro lugar.** Qualquer ferramenta SQLite lê números e textos de um arquivo Grist.",
+          "**Conectar clientes de IA.** A edição completa tem um servidor MCP, ativado com `GRIST_MCP_ENABLED`."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "IA: OpenAI por padrão, outros endpoints para quem hospeda",
         "content": [
           "**A IA do Grist roda na nuvem por padrão.** No serviço hospedado, o assistente responde a perguntas sobre seus dados e pode criar ou alterar registros, tabelas, páginas e a maioria dos widgets. Ele não consegue criar nem alterar gráficos, formulários, regras de acesso ou o layout da página.",
-          "Quem hospeda a edição Community por conta própria recebe o assistente de fórmulas antigo, que só escreve fórmulas. Variáveis de ambiente definem o endpoint. Segundo o README, ele funciona com OpenAI, Llama e muitos outros modelos via OpenRouter ou qualquer endpoint compatível com a OpenAI. Nenhum motor local como o Ollama é citado, e a PromptQuorum não testou nenhum."
+          "Quem hospeda a edição Community por conta própria recebe o assistente de fórmulas antigo, que só escreve fórmulas. Variáveis de ambiente definem o endpoint. Segundo o README, ele funciona com OpenAI, Llama e muitos outros modelos via OpenRouter ou qualquer endpoint compatível com a OpenAI. Nenhum motor local como o Ollama é citado."
         ],
         "columns": [
           "Configuração",
@@ -2258,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Documentos em hospedagem própria ficam no seu servidor, mas as solicitações de IA vão ao provedor configurado ou, no serviço hospedado, à OpenAI.** A PromptQuorum não inspecionou o tráfego."
+          "**Documentos em hospedagem própria ficam no seu servidor, mas as solicitações de IA vão ao provedor configurado ou, no serviço hospedado, à OpenAI.**"
         ],
         "items": [
           "O assistente hospedado envia sua pergunta, o esquema e seus dados à OpenAI. A documentação diz que nem a Grist nem a OpenAI usam o conteúdo dos documentos ou os prompts para treinar modelos de IA, e que alguns funcionários da Grist Labs podem ler o log de uma solicitação quando um problema é relatado.",
@@ -2266,6 +2658,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A política de privacidade diz que a Grist Labs fica nos Estados Unidos. O getgrist.com hospeda documentos nos EUA, o getgrist.eu na UE, e a página de preços lista a região da UE como acesso antecipado.",
           "Os termos dizem que o software pode contatar servidores da Grist Labs para atualizações, relatórios de erros e dados de uso anonimizados. A central de ajuda tem uma página de telemetria; leia-a antes de implantar.",
           "Vários recursos, incluindo o novo assistente de IA, não estão na edição Community. Compare a lista de recursos do README antes de escolher."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Erros comuns",
+        "items": [
+          "**Esperar o novo assistente na edição Community.** Ela só tem o assistente de fórmulas antigo.",
+          "**Achar que a IA é local.** A OpenAI é o provedor padrão; desde a 1.7.24 um site pode desligar o assistente.",
+          "**Rodar o Docker sem volume.** Monte uma pasta como /persist para manter o trabalho.",
+          "**Mudar só o mapeamento de porta.** O README pede definir também a variável PORT.",
+          "**Webhooks para endereços internos.** Desde a 1.7.24 são recusados, a menos que você os libere."
         ]
       },
       "vsAlternatives": {
@@ -2312,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso usar um modelo local com o assistente?",
-            "a": "Endpoints personalizados estão documentados para o assistente de fórmulas antigo. Qualquer URL compatível com a OpenAI pode ser definida, mas motores locais não são citados e a PromptQuorum não testou nenhum."
+            "a": "Endpoints personalizados estão documentados para o assistente de fórmulas antigo. Qualquer URL compatível com a OpenAI pode ser definida, mas motores locais não são citados."
           },
           {
             "q": "Funciona offline?",
@@ -2333,8 +2736,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fontes",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README e licença.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — versão 1.7.23.",
-          "[Versões de desktop](https://github.com/gristlabs/grist-desktop/releases) — instaladores da versão 0.3.18.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — versão 1.7.24.",
+          "[Versões de desktop](https://github.com/gristlabs/grist-desktop/releases) — instaladores da versão 0.3.19.",
           "[Documentação do assistente de IA](https://support.getgrist.com/assistant/) — uso de dados e créditos.",
           "[Assistente de fórmulas antigo](https://support.getgrist.com/ai-assistant-legacy/) — configuração na hospedagem própria.",
           "[Preços](https://www.getgrist.com/pricing/) — planos e edições.",
@@ -2352,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ar: {
+  "ar": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2360,11 +2763,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-ar.webp",
-    "title": "مراجعة Grist: جدول بيانات علائقي مفتوح المصدر",
-    "seoTitle": "مراجعة Grist: بديل Airtable مفتوح المصدر قابل للاستضافة الذاتية",
+    "title": "مراجعة Grist: جدول بيانات علائقي يعمل دون إنترنت",
+    "seoTitle": "مراجعة Grist: جدول بيانات علائقي يعمل دون إنترنت",
     "intro": "Grist جدول بيانات علائقي مفتوح المصدر يجمع بين أعمدة محددة النوع كما في قواعد البيانات وصيغ جداول البيانات. يمكن استخدامه مستضافًا، أو استضافة إصدار Community ذاتيًا، أو تثبيت تطبيق سطح المكتب. تتناول المراجعة الإصدارات والتنزيلات ومساعد الذكاء الاصطناعي والخصوصية والبدائل.",
-    "metaDescription": "Grist جدول بيانات علائقي مفتوح المصدر بصيغ Python واستضافة ذاتية ومساعد ذكاء اصطناعي يرسل البيانات إلى OpenAI. الإصدارات والأسعار وإعداد الذكاء الاصطناعي.",
-    "twitterDescription": "مراجعة Grist: جدول بيانات علائقي مفتوح المصدر وقابل للاستضافة الذاتية، ومساعده الذكي يعمل عبر OpenAI. المصادر مراجَعة دون اختبار عملي.",
+    "metaDescription": "بحسب README يعمل Grist Desktop بلا إنترنت وبلا حساب. جدول بيانات علائقي مفتوح المصدر بصيغ Python: التثبيت والإصدارات والأسعار والذكاء.",
+    "twitterDescription": "Grist: جدول بيانات علائقي مفتوح المصدر مع تطبيق مكتبي يعمل دون إنترنت بحسب README. التثبيت والإصدارات.",
     "audience": "من يريد قاعدة بيانات بشكل جدول على طراز Airtable يستضيفها بنفسه، ويقبل أن مساعد الذكاء الاصطناعي يعمل افتراضيًا في السحابة.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2379,11 +2782,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist جدول بيانات علائقي مفتوح المصدر: الأعمدة محددة النوع كما في قواعد البيانات، والصيغ بلغة Python، وكل مستند ملف SQLite.** يعمل كخدمة مستضافة أو خادم مستضاف ذاتيًا أو تطبيق سطح مكتب. ومساعده الذكي يعمل افتراضيًا في السحابة. تعتمد المراجعة على المستودع والوثائق والسياسات، لا على اختبار عملي.",
+    "leadAnswerBlock": "**بحسب README يتيح لك Grist Desktop فتح جداول Grist وتعديلها على جهازك دون إنترنت ودون حساب على الإنترنت.** وGrist جدول بيانات علائقي مفتوح المصدر: الأعمدة محددة النوع كما في قواعد البيانات، والصيغ بلغة Python، وكل مستند ملف SQLite. ويمكنك أيضاً استخدامه مستضافاً أو استضافته بنفسك عبر Docker، ومساعده الذكي الاختياري يعمل افتراضياً في السحابة.",
     "quickAnswerTop": {
       "ar": {
-        "question": "هل يشغّل Grist نماذج الذكاء الاصطناعي محليًا؟",
-        "answer": "ليس افتراضيًا. يرسل المساعد المستضاف سؤالك ومخطط البيانات والبيانات إلى OpenAI. يمكن لمن يستضيف ذاتيًا ضبط نقطة نهاية أخرى لمساعد الصيغ القديم، لكن الوثائق لا تذكر محركًا محليًا.",
+        "question": "هل يمكنني استخدام Grist دون إنترنت على جهازي؟",
+        "answer": "نعم. بحسب README لا يحتاج Grist Desktop إلى الإنترنت ولا يرتبط بأي حساب أو خدمة على الشبكة. وهو برخصة Apache-2.0 وله مثبّتات لأنظمة macOS وWindows وLinux. أما المساعد الذكي فأمر آخر: في الخدمة المستضافة يرسل سؤالك ومخطط البيانات والبيانات إلى OpenAI.",
         "bullets": [
           "إصدار Community وتطبيق سطح المكتب والنسخة الثابتة بترخيص Apache-2.0.",
           "توجد خطة مستضافة مجانية، وإصدار Community مجاني.",
@@ -2410,12 +2813,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "التثبيت",
+        "anchor": "setup"
+      },
+      {
+        "label": "أمثلة على الاستخدام",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "الذكاء الاصطناعي ونقاط النهاية",
         "anchor": "ai-assistant"
       },
       {
         "label": "الخصوصية والقيود",
         "anchor": "privacy"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "common-mistakes"
       },
       {
         "label": "البدائل",
@@ -2454,11 +2869,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "بحسب README لا يحتاج Grist Desktop إلى إنترنت ولا إلى حساب على الشبكة.",
           "تُكتب الصيغ بلغة Python، وتعمل أيضًا دوال Excel كثيرة.",
           "المكونات والنماذج وقواعد الوصول وواجهة REST وخطافات الويب ضمن النواة المفتوحة المصدر.",
           "المساعد الذكي الأحدث يحتاج إلى الخدمة المستضافة أو الإصدار الكامل، أما إصدار Community ففيه مساعد الصيغ القديم.",
           "الإصدار الكامل مجاني للأفراد والمؤسسات التي يقل دخلها السنوي عن مليون دولار أمريكي عبر مفتاح تفعيل.",
           "الاستضافة الذاتية تعمل بأمر Docker واحد."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "المراجعة مبنية على المستودعات والوثائق وصفحة الأسعار والسياسات. لم يثبّت PromptQuorum تطبيق Grist ولم يختبره."
+          }
         ]
       },
       "getIt": {
@@ -2513,11 +2935,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "البند": "الإصدار",
-            "Grist": "1.7.23 (grist-core، صدر في 28 نوفمبر 2026)؛ تطبيق سطح المكتب 0.3.18"
+            "Grist": "1.7.24 (grist-core، صدر في 29 ديسمبر 2026)؛ تطبيق سطح المكتب 0.3.19"
           },
           {
             "البند": "آخر تحديث",
-            "Grist": "17 ديسمبر 2026"
+            "Grist": "29 ديسمبر 2026"
           },
           {
             "البند": "الترخيص",
@@ -2551,12 +2973,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "إصدار Community (grist-core) وgrist-desktop وgrist-static بترخيص Apache-2.0. وتبيع Grist Labs أيضًا إصدارًا كاملًا بإضافات مثل بث سجل التدقيق وضوابط الإدارة المتقدمة."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "كيفية تثبيت Grist",
+        "content": [
+          "**استخدم تطبيق سطح المكتب للملفات المحلية أو شغّل الخادم بأمر Docker واحد.**"
+        ],
+        "numberedItems": [
+          "سطح المكتب: نزّل المثبّت لنظام macOS أو Windows أو Linux من [إصدارات Grist Desktop](https://github.com/gristlabs/grist-desktop/releases).",
+          "الخادم: نفّذ `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist` كي يبقى عملك محفوظاً.",
+          "افتح localhost:8484 وستظهر صفحة Quick setup في التثبيت الجديد.",
+          "ألصق مفتاح الإقلاع الموجود في سجل تشغيل الحاوية.",
+          "اختر بريد المسؤول وطريقة الدخول ومن يحق له استخدام الموقع.",
+          "أنشئ مستنداً أو استورد بيانات CSV أو Excel أو Airtable."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "أمثلة على الاستخدام",
+        "items": [
+          "**المخزون أو الفواتير.** ابدأ من [القوالب](https://templates.getgrist.com/) للرواتب والمخزون والفوترة.",
+          "**جمع الردود بالنماذج.** النماذج المدمجة تكتب في الجدول مباشرة.",
+          "**تحديث كشف بنكي.** الاستيراد التزايدي يحدّث السجلات دون تكرار.",
+          "**قراءة الملف في مكان آخر.** أي أداة تقرأ SQLite تقرأ أرقام ملف Grist ونصوصه.",
+          "**ربط عملاء الذكاء.** في الإصدار الكامل خادم MCP يُفعّل بالمتغير `GRIST_MCP_ENABLED`."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "الذكاء الاصطناعي: OpenAI افتراضيًا ونقاط نهاية أخرى لمن يستضيف ذاتيًا",
         "content": [
           "**الذكاء الاصطناعي في Grist سحابي افتراضيًا.** في الخدمة المستضافة يجيب المساعد عن أسئلة حول بياناتك ويمكنه إنشاء السجلات والجداول والصفحات ومعظم المكونات أو تعديلها. لا يستطيع إنشاء المخططات والنماذج وقواعد الوصول وتخطيط الصفحة أو تعديلها.",
-          "من يستضيف إصدار Community ذاتيًا يحصل على مساعد الصيغ القديم الذي يكتب الصيغ فقط، وتحدد متغيرات البيئة نقطة نهايته. يقول README إنه يعمل مع OpenAI وLlama ونماذج كثيرة أخرى عبر OpenRouter أو أي نقطة نهاية متوافقة مع OpenAI. لا يُذكر محرك محلي مثل Ollama، ولم تختبر PromptQuorum أيًّا منها."
+          "من يستضيف إصدار Community ذاتيًا يحصل على مساعد الصيغ القديم الذي يكتب الصيغ فقط، وتحدد متغيرات البيئة نقطة نهايته. يقول README إنه يعمل مع OpenAI وLlama ونماذج كثيرة أخرى عبر OpenRouter أو أي نقطة نهاية متوافقة مع OpenAI. لا يُذكر محرك محلي مثل Ollama."
         ],
         "columns": [
           "الإعداد",
@@ -2593,7 +3041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**تبقى المستندات المستضافة ذاتيًا على خادمك، لكن طلبات الذكاء الاصطناعي تذهب إلى المزوّد الذي تضبطه، أو إلى OpenAI في الخدمة المستضافة.** لم تفحص PromptQuorum حركة الشبكة."
+          "**تبقى المستندات المستضافة ذاتيًا على خادمك، لكن طلبات الذكاء الاصطناعي تذهب إلى المزوّد الذي تضبطه، أو إلى OpenAI في الخدمة المستضافة.**"
         ],
         "items": [
           "يرسل المساعد المستضاف سؤالك والمخطط وبياناتك إلى OpenAI. تقول الوثائق إن Grist وOpenAI لا تستخدمان محتوى المستندات أو الأوامر لتدريب نماذج الذكاء الاصطناعي، وإن بعض موظفي Grist Labs قد يطّلعون على سجل الطلب عند الإبلاغ عن مشكلة.",
@@ -2601,6 +3049,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تقول سياسة الخصوصية إن مقر Grist Labs في الولايات المتحدة. يستضيف getgrist.com المستندات في الولايات المتحدة وgetgrist.eu في الاتحاد الأوروبي، وتصنّف صفحة الأسعار منطقة الاتحاد الأوروبي في مرحلة الوصول المبكر.",
           "تقول الشروط إن البرنامج قد يتصل بخوادم Grist Labs للتحديثات وتقارير الأخطاء وبيانات استخدام مجهولة الهوية. في مركز المساعدة صفحة للقياس عن بُعد، فاقرأها قبل النشر.",
           "عدة ميزات، منها المساعد الذكي الأحدث، غير موجودة في إصدار Community. قارن قائمة ميزات README قبل الاختيار."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "أخطاء شائعة",
+        "items": [
+          "**انتظار المساعد الأحدث في إصدار Community.** فيه مساعد الصيغ القديم فقط.",
+          "**الظن بأن الذكاء محلي.** المزوّد الافتراضي OpenAI، ومنذ 1.7.24 يمكن إيقاف المساعد لموقع كامل.",
+          "**تشغيل Docker بلا وحدة تخزين.** اربط مجلداً بالمسار /persist لحفظ عملك.",
+          "**تغيير تعيين المنفذ فقط.** يطلب README ضبط المتغير PORT أيضاً.",
+          "**خطافات ويب إلى عناوين داخلية.** منذ 1.7.24 تُرفض ما لم تسمح بها."
         ]
       },
       "vsAlternatives": {
@@ -2647,7 +3106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يمكنني استخدام نموذج محلي مع المساعد؟",
-            "a": "نقاط النهاية المخصصة موثقة لمساعد الصيغ القديم. يمكن ضبط أي عنوان متوافق مع OpenAI، لكن المحركات المحلية غير مذكورة ولم تختبر PromptQuorum أيًّا منها."
+            "a": "نقاط النهاية المخصصة موثقة لمساعد الصيغ القديم. يمكن ضبط أي عنوان متوافق مع OpenAI، لكن المحركات المحلية غير مذكورة."
           },
           {
             "q": "هل يعمل دون اتصال؟",
@@ -2668,8 +3127,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "المصادر",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README والترخيص.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — الإصدار 1.7.23.",
-          "[إصدارات سطح المكتب](https://github.com/gristlabs/grist-desktop/releases) — مثبّتات الإصدار 0.3.18.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — الإصدار 1.7.24.",
+          "[إصدارات سطح المكتب](https://github.com/gristlabs/grist-desktop/releases) — مثبّتات الإصدار 0.3.19.",
           "[وثائق مساعد الذكاء الاصطناعي](https://support.getgrist.com/assistant/) — استخدام البيانات والأرصدة.",
           "[مساعد الصيغ القديم](https://support.getgrist.com/ai-assistant-legacy/) — الإعداد عند الاستضافة الذاتية.",
           "[الأسعار](https://www.getgrist.com/pricing/) — الخطط والإصدارات.",
@@ -2687,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     }
   },
-  ko: {
+  "ko": {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
@@ -2695,11 +3154,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/grist-review-hero-ko.webp",
-    "title": "Grist 리뷰: 오픈소스 관계형 스프레드시트",
-    "seoTitle": "Grist 리뷰: 직접 호스팅하는 오픈소스 Airtable 대안",
+    "title": "Grist 리뷰: 오픈소스 관계형 스프레드시트, 오프라인",
+    "seoTitle": "Grist 리뷰: 오픈소스 관계형 스프레드시트, 오프라인",
     "intro": "Grist는 데이터베이스처럼 형식이 정해진 열과 스프레드시트 수식을 결합한 오픈소스 관계형 스프레드시트입니다. 호스팅 서비스로 쓰거나 Community 에디션을 직접 호스팅하거나 데스크톱 앱을 설치할 수 있습니다. 이 리뷰는 에디션, 다운로드, AI 어시스턴트, 개인정보, 대안 도구를 다룹니다.",
-    "metaDescription": "Grist는 Python 수식과 셀프 호스팅을 지원하고 AI 어시스턴트가 OpenAI를 사용하는 오픈소스 관계형 스프레드시트입니다. 에디션, 가격, AI 설정을 다룹니다.",
-    "twitterDescription": "Grist 리뷰: 직접 호스팅할 수 있는 오픈소스 관계형 스프레드시트, AI 어시스턴트는 OpenAI 경유. 출처를 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "README에 따르면 Grist Desktop은 인터넷과 온라인 계정 없이 동작합니다. Python 수식을 쓰는 무료 관계형 스프레드시트의 설치, 에디션, 가격, AI를 정리했습니다.",
+    "twitterDescription": "Grist: README 기준 오프라인 데스크톱 앱이 있는 오픈소스 관계형 스프레드시트. 설치와 AI.",
     "audience": "Airtable 같은 스프레드시트형 데이터베이스를 직접 운영하고 싶고, AI 어시스턴트가 기본적으로 클라우드에서 동작한다는 점을 받아들일 수 있는 사용자.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2714,11 +3173,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Grist는 열이 데이터베이스처럼 형식을 가지고, 수식은 Python이며, 문서마다 SQLite 파일 하나인 오픈소스 관계형 스프레드시트입니다.** 호스팅 서비스, 직접 운영하는 서버, 데스크톱 앱으로 쓸 수 있습니다. AI 어시스턴트는 기본적으로 클라우드에서 동작합니다. 이 리뷰는 저장소, 문서, 정책을 바탕으로 하며 직접 테스트한 결과가 아닙니다.",
+    "leadAnswerBlock": "**README에 따르면 Grist Desktop으로 인터넷이나 온라인 계정 없이 내 컴퓨터에서 Grist 문서를 열고 편집할 수 있습니다.** Grist는 오픈소스 관계형 스프레드시트로, 열은 데이터베이스처럼 형식을 갖고 수식은 Python이며 각 문서는 SQLite 파일입니다. 호스팅 서비스로 쓰거나 Docker로 직접 호스팅할 수도 있고, 선택형 AI 어시스턴트는 기본적으로 클라우드에서 동작합니다.",
     "quickAnswerTop": {
       "ko": {
-        "question": "Grist는 AI 모델을 로컬에서 실행합니까?",
-        "answer": "기본적으로는 아닙니다. 호스팅 어시스턴트는 질문, 스키마, 데이터를 OpenAI로 보냅니다. 직접 호스팅하는 경우 이전 방식의 수식 어시스턴트에 다른 엔드포인트를 지정할 수 있지만, 문서에는 로컬 엔진이 언급되어 있지 않습니다.",
+        "question": "Grist를 내 컴퓨터에서 오프라인으로 쓸 수 있습니까?",
+        "answer": "예. README에 따르면 Grist Desktop은 인터넷이 필요 없고 온라인 계정이나 서비스에 묶이지 않습니다. Apache-2.0이며 macOS, Windows, Linux용 설치 파일이 있습니다. AI 어시스턴트는 별개로, 호스팅 서비스에서는 질문, 스키마, 데이터를 OpenAI로 보냅니다.",
         "bullets": [
           "Community 에디션, 데스크톱 앱, 정적 빌드는 Apache-2.0입니다.",
           "무료 호스팅 요금제가 있고 Community 에디션은 무료입니다.",
@@ -2745,12 +3204,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "what-is-grist"
       },
       {
+        "label": "설치 방법",
+        "anchor": "setup"
+      },
+      {
+        "label": "사용 예",
+        "anchor": "usage-examples"
+      },
+      {
         "label": "AI와 엔드포인트",
         "anchor": "ai-assistant"
       },
       {
         "label": "개인정보와 한계",
         "anchor": "privacy"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "common-mistakes"
       },
       {
         "label": "대안",
@@ -2789,11 +3260,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
+          "README에 따르면 Grist Desktop은 인터넷과 온라인 계정이 필요 없습니다.",
           "수식은 Python으로 작성하며 많은 Excel 함수도 쓸 수 있습니다.",
           "위젯, 양식, 접근 규칙, REST API, 웹훅은 오픈소스 핵심에 포함됩니다.",
           "새 AI 어시스턴트는 호스팅 서비스나 전체 에디션이 필요하고, Community 에디션에는 이전 방식의 수식 어시스턴트가 있습니다.",
           "연 수입이 100만 달러 미만인 개인과 조직은 활성화 키로 전체 에디션을 무료로 쓸 수 있습니다.",
           "셀프 호스팅은 Docker 명령 하나로 됩니다."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "저장소, 문서, 가격 페이지, 정책을 바탕으로 합니다. PromptQuorum은 Grist를 설치하거나 테스트하지 않았습니다."
+          }
         ]
       },
       "getIt": {
@@ -2848,11 +3326,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "항목": "버전",
-            "Grist": "1.7.23(grist-core, 2026년 11월 28일 릴리스), 데스크톱 앱 0.3.18"
+            "Grist": "1.7.24(grist-core, 2026년 12월 29일 릴리스), 데스크톱 앱 0.3.19"
           },
           {
             "항목": "최근 업데이트",
-            "Grist": "2026년 12월 17일"
+            "Grist": "2026년 12월 29일"
           },
           {
             "항목": "라이선스",
@@ -2874,7 +3352,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "항목": "회사",
             "Grist": "Grist Labs, Inc.(미국 뉴욕)"
           }
-        ]
+        ],
+        "note": "가격은 공급사의 미국 달러 표시 기준입니다. 한국에서는 가격이 다를 수 있습니다."
       },
       "whatIs": {
         "id": "what-is-grist",
@@ -2886,12 +3365,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Community 에디션(grist-core), grist-desktop, grist-static은 Apache-2.0입니다. Grist Labs는 감사 로그 스트리밍과 고급 관리 제어 같은 기능이 더해진 전체 에디션도 판매합니다."
         ]
       },
+      "setup": {
+        "id": "setup",
+        "title": "Grist 설치 방법",
+        "content": [
+          "**로컬 파일은 데스크톱 앱, 서버는 Docker 명령 하나로 시작합니다.**"
+        ],
+        "numberedItems": [
+          "데스크톱: [Grist Desktop 릴리스](https://github.com/gristlabs/grist-desktop/releases)에서 macOS, Windows, Linux용 설치 파일을 받습니다.",
+          "서버: `docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist`를 실행하면 작업이 보존됩니다.",
+          "localhost:8484를 열면 새 설치에서는 Quick setup 화면이 나옵니다.",
+          "컨테이너 시작 로그의 부트 키를 붙여 넣습니다.",
+          "관리자 이메일, 로그인 방식, 사이트 이용자를 정합니다.",
+          "문서를 만들거나 CSV, Excel, Airtable 데이터를 가져옵니다."
+        ]
+      },
+      "usage": {
+        "id": "usage-examples",
+        "title": "사용 예",
+        "items": [
+          "**재고와 청구서.** 급여, 재고, 청구 등 [템플릿](https://templates.getgrist.com/)에서 시작합니다.",
+          "**양식으로 응답 수집.** 내장 양식이 표에 바로 기록합니다.",
+          "**은행 내역 갱신.** 증분 가져오기는 중복 없이 기존 행을 갱신합니다.",
+          "**다른 도구에서 읽기.** SQLite를 읽는 도구면 Grist 파일의 숫자와 텍스트를 읽습니다.",
+          "**AI 클라이언트 연결.** 전체 에디션에는 MCP 서버가 있고 `GRIST_MCP_ENABLED`로 켭니다."
+        ]
+      },
       "details": {
         "id": "ai-assistant",
         "title": "AI: 기본은 OpenAI, 직접 호스팅은 다른 엔드포인트도 가능",
         "content": [
           "**Grist의 AI는 기본적으로 클라우드 기반입니다.** 호스팅 서비스에서 어시스턴트는 데이터에 관한 질문에 답하고 레코드, 테이블, 페이지, 대부분의 위젯을 만들거나 수정할 수 있습니다. 차트, 양식, 접근 규칙, 페이지 레이아웃은 만들거나 수정할 수 없습니다.",
-          "Community 에디션을 직접 호스팅하면 수식만 작성하는 이전 방식의 수식 어시스턴트를 쓸 수 있으며, 엔드포인트는 환경 변수로 지정합니다. README에 따르면 OpenRouter 또는 OpenAI 호환 엔드포인트를 통해 OpenAI, Llama 등 많은 모델과 함께 동작합니다. Ollama 같은 로컬 엔진은 언급되어 있지 않으며 PromptQuorum도 테스트하지 않았습니다."
+          "Community 에디션을 직접 호스팅하면 수식만 작성하는 이전 방식의 수식 어시스턴트를 쓸 수 있으며, 엔드포인트는 환경 변수로 지정합니다. README에 따르면 OpenRouter 또는 OpenAI 호환 엔드포인트를 통해 OpenAI, Llama 등 많은 모델과 함께 동작합니다. Ollama 같은 로컬 엔진은 언급되어 있지 않습니다."
         ],
         "columns": [
           "설정",
@@ -2928,7 +3433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**직접 호스팅한 문서는 내 서버에 남지만, AI 요청은 설정한 제공자로, 호스팅 서비스에서는 OpenAI로 전송됩니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다."
+          "**직접 호스팅한 문서는 내 서버에 남지만, AI 요청은 설정한 제공자로, 호스팅 서비스에서는 OpenAI로 전송됩니다.**"
         ],
         "items": [
           "호스팅 어시스턴트는 질문, 스키마, 데이터를 OpenAI로 보냅니다. 문서에 따르면 Grist와 OpenAI 모두 문서 내용이나 프롬프트를 AI 모델 학습에 쓰지 않으며, 문제가 보고되면 일부 Grist Labs 직원이 요청 로그를 볼 수 있습니다.",
@@ -2936,6 +3441,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개인정보 처리방침은 Grist Labs가 미국에 기반을 두고 있다고 밝힙니다. getgrist.com은 미국에, getgrist.eu는 EU에 문서를 호스팅하며, 가격 페이지는 EU 리전을 얼리 액세스로 안내합니다.",
           "약관에 따르면 소프트웨어는 업데이트, 오류 보고, 익명화된 사용 데이터를 위해 Grist Labs 서버에 접속할 수 있습니다. 도움말 센터에 텔레메트리 페이지가 있으니 배포 전에 읽어 보십시오.",
           "새 AI 어시스턴트를 포함해 여러 기능이 Community 에디션에는 없습니다. 선택하기 전에 README의 기능 목록을 비교하십시오."
+        ]
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "흔한 실수",
+        "items": [
+          "**Community 에디션에서 새 어시스턴트 기대.** 이전 방식의 수식 어시스턴트만 있습니다.",
+          "**AI가 로컬이라고 생각하기.** 기본 제공자는 OpenAI이며 1.7.24부터 사이트 단위로 끌 수 있습니다.",
+          "**볼륨 없이 Docker 실행.** 폴더를 /persist로 연결해야 작업이 남습니다.",
+          "**포트 매핑만 변경.** README는 PORT 변수도 지정하라고 합니다.",
+          "**내부 주소로 웹훅 보내기.** 1.7.24부터는 허용하지 않으면 거부됩니다."
         ]
       },
       "vsAlternatives": {
@@ -2982,7 +3498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "어시스턴트에 로컬 모델을 쓸 수 있습니까?",
-            "a": "사용자 지정 엔드포인트는 이전 방식의 수식 어시스턴트에 대해 문서화되어 있습니다. OpenAI 호환 URL이면 지정할 수 있지만 로컬 엔진은 언급되지 않으며 PromptQuorum도 테스트하지 않았습니다."
+            "a": "사용자 지정 엔드포인트는 이전 방식의 수식 어시스턴트에 대해 문서화되어 있습니다. OpenAI 호환 URL이면 지정할 수 있지만 로컬 엔진은 언급되지 않습니다."
           },
           {
             "q": "오프라인에서 작동합니까?",
@@ -3003,8 +3519,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "출처",
         "items": [
           "[GitHub](https://github.com/gristlabs/grist-core) — README와 라이선스.",
-          "[Releases](https://github.com/gristlabs/grist-core/releases) — 버전 1.7.23.",
-          "[데스크톱 릴리스](https://github.com/gristlabs/grist-desktop/releases) — 버전 0.3.18 설치 파일.",
+          "[Releases](https://github.com/gristlabs/grist-core/releases) — 버전 1.7.24.",
+          "[데스크톱 릴리스](https://github.com/gristlabs/grist-desktop/releases) — 버전 0.3.19 설치 파일.",
           "[AI 어시스턴트 문서](https://support.getgrist.com/assistant/) — 데이터 사용과 크레딧.",
           "[이전 방식의 수식 어시스턴트](https://support.getgrist.com/ai-assistant-legacy/) — 셀프 호스팅 설정.",
           "[가격](https://www.getgrist.com/pricing/) — 요금제와 에디션.",
@@ -3021,5 +3537,5 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ]
       }
     }
-  },
+  }
 }

@@ -40,9 +40,9 @@ export const app: ToolRecord = {
   },
   installEffort: 'terminal-setup',
   installEvidence: 'README and docs/install.md (read 2026-12-22): npx or npm install -g localdive (Node.js 18+ and uv or pipx), brew install eschatialabs/tap/localdive, scoop install localdive, or uv/pipx from source; then `localdive setup` and `localdive up`. The default profiles also need Python 3.11+ and Ollama running on the same machine.',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/EschatiaLabs/localdive/commits/main',
-  pqReview: { date: '2026-12-22', version: '0.2.5', versionSourceUrl: 'https://github.com/EschatiaLabs/localdive/releases/tag/v0.2.5' },
+  pqReview: { date: '2027-01-01', version: '0.3.0', versionSourceUrl: 'https://github.com/EschatiaLabs/localdive/releases/tag/v0.3.0' },
   tagline: {
     en: 'Free Apache-2.0 open-source assistant for Mac, Windows and Linux that listens, looks at the screen and points, clicks or types with local models through Ollama; also an MCP server, no telemetry or account according to the project',
     de: 'Kostenloser Open-Source-Assistent unter Apache-2.0 für Mac, Windows und Linux, der mit lokalen Modellen über Ollama zuhört, auf den Bildschirm schaut und zeigt, klickt oder tippt; auch als MCP-Server nutzbar, laut Projekt ohne Telemetrie und Konto',
@@ -57,5 +57,5 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true }, // README and docs/install.md; missing key = not stated, never false
   mcpSupport: true, // README: runs as a local MCP server (`localdive mcp`); not tested
   reviewSlug: 'localdive-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

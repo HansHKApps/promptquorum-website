@@ -737,19 +737,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Open WebUI](/local-llms/open-webui-review)",
+            "App": "[Open WebUI](/de/local-llms/open-webui-review)",
             "Plattformen": "Mac, Windows, Linux, Web",
             "Preis / Lizenz": "Kostenlos / Quellcode einsehbar",
             "Hauptunterschied": "Allgemeine Chat-Oberfläche, Markenklausel in der Lizenz"
           },
           {
-            "App": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "App": "[AnythingLLM](/de/power-local-llm/anythingllm-review)",
             "Plattformen": "Mac, Windows, Linux, Web",
             "Preis / Lizenz": "Kostenlos / MIT",
             "Hauptunterschied": "Dokumenten-Chat mit Desktop-App"
           },
           {
-            "App": "[Onyx](/power-local-llm/onyx-review)",
+            "App": "[Onyx](/de/power-local-llm/onyx-review)",
             "Plattformen": "Web, Linux",
             "Preis / Lizenz": "Freemium / MIT-Kern",
             "Hauptunterschied": "Firmensuche mit Konnektoren, Enterprise-Edition"
@@ -1085,19 +1085,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "Application": "[Open WebUI](/local-llms/open-webui-review)",
+            "Application": "[Open WebUI](/fr/local-llms/open-webui-review)",
             "Plateformes": "Mac, Windows, Linux, Web",
             "Prix / licence": "Gratuit / code consultable",
             "Différence clé": "Interface de chat générale, clause de marque dans la licence"
           },
           {
-            "Application": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "Application": "[AnythingLLM](/fr/power-local-llm/anythingllm-review)",
             "Plateformes": "Mac, Windows, Linux, Web",
             "Prix / licence": "Gratuit / MIT",
             "Différence clé": "Chat documentaire avec application de bureau"
           },
           {
-            "Application": "[Onyx](/power-local-llm/onyx-review)",
+            "Application": "[Onyx](/fr/power-local-llm/onyx-review)",
             "Plateformes": "Web, Linux",
             "Prix / licence": "Freemium / cœur MIT",
             "Différence clé": "Recherche d’entreprise avec connecteurs, édition entreprise"
@@ -1433,19 +1433,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Open WebUI](/local-llms/open-webui-review)",
+            "App": "[Open WebUI](/es/local-llms/open-webui-review)",
             "Plataformas": "Mac, Windows, Linux, Web",
             "Precio / licencia": "Gratis / código visible",
             "Diferencia clave": "Interfaz de chat general, cláusula de marca en la licencia"
           },
           {
-            "App": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "App": "[AnythingLLM](/es/power-local-llm/anythingllm-review)",
             "Plataformas": "Mac, Windows, Linux, Web",
             "Precio / licencia": "Gratis / MIT",
             "Diferencia clave": "Chat con documentos y app de escritorio"
           },
           {
-            "App": "[Onyx](/power-local-llm/onyx-review)",
+            "App": "[Onyx](/es/power-local-llm/onyx-review)",
             "Plataformas": "Web, Linux",
             "Precio / licencia": "Freemium / núcleo MIT",
             "Diferencia clave": "Búsqueda empresarial con conectores, edición empresarial"
@@ -1781,19 +1781,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "App": "[Open WebUI](/local-llms/open-webui-review)",
+            "App": "[Open WebUI](/pt/local-llms/open-webui-review)",
             "Plataformas": "Mac, Windows, Linux, Web",
             "Preço / licença": "Grátis / código visível",
             "Diferença principal": "Interface de chat geral, cláusula de marca na licença"
           },
           {
-            "App": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "App": "[AnythingLLM](/pt/power-local-llm/anythingllm-review)",
             "Plataformas": "Mac, Windows, Linux, Web",
             "Preço / licença": "Grátis / MIT",
             "Diferença principal": "Chat com documentos e app de desktop"
           },
           {
-            "App": "[Onyx](/power-local-llm/onyx-review)",
+            "App": "[Onyx](/pt/power-local-llm/onyx-review)",
             "Plataformas": "Web, Linux",
             "Preço / licença": "Freemium / núcleo MIT",
             "Diferença principal": "Busca corporativa com conectores, edição empresarial"
@@ -2129,19 +2129,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "アプリ": "[Open WebUI](/local-llms/open-webui-review)",
+            "アプリ": "[Open WebUI](/ja/local-llms/open-webui-review)",
             "対応環境": "Mac, Windows, Linux, Web",
             "価格 / ライセンス": "無料 / ソース公開",
             "主な違い": "汎用チャット画面。ライセンスにブランド条項"
           },
           {
-            "アプリ": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "アプリ": "[AnythingLLM](/ja/power-local-llm/anythingllm-review)",
             "対応環境": "Mac, Windows, Linux, Web",
             "価格 / ライセンス": "無料 / MIT",
             "主な違い": "文書チャットとデスクトップアプリ"
           },
           {
-            "アプリ": "[Onyx](/power-local-llm/onyx-review)",
+            "アプリ": "[Onyx](/ja/power-local-llm/onyx-review)",
             "対応環境": "Web, Linux",
             "価格 / ライセンス": "フリーミアム / 本体MIT",
             "主な違い": "コネクター付き社内検索。企業版あり"
@@ -2477,19 +2477,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "应用": "[Open WebUI](/local-llms/open-webui-review)",
+            "应用": "[Open WebUI](/zh/local-llms/open-webui-review)",
             "平台": "Mac, Windows, Linux, Web",
             "价格 / 许可": "免费 / 源码可见",
             "主要区别": "通用聊天界面，许可证含品牌条款"
           },
           {
-            "应用": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "应用": "[AnythingLLM](/zh/power-local-llm/anythingllm-review)",
             "平台": "Mac, Windows, Linux, Web",
             "价格 / 许可": "免费 / MIT",
             "主要区别": "文档对话，附桌面应用"
           },
           {
-            "应用": "[Onyx](/power-local-llm/onyx-review)",
+            "应用": "[Onyx](/zh/power-local-llm/onyx-review)",
             "平台": "Web, Linux",
             "价格 / 许可": "免费增值 / 核心 MIT",
             "主要区别": "带连接器的企业搜索，另有企业版"
@@ -2825,19 +2825,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "التطبيق": "[Open WebUI](/local-llms/open-webui-review)",
+            "التطبيق": "[Open WebUI](/ar/local-llms/open-webui-review)",
             "المنصات": "Mac, Windows, Linux, Web",
             "السعر / الترخيص": "مجاني / المصدر متاح",
             "الفرق الأساسي": "واجهة محادثة عامة مع شرط للعلامة التجارية في الترخيص"
           },
           {
-            "التطبيق": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "التطبيق": "[AnythingLLM](/ar/power-local-llm/anythingllm-review)",
             "المنصات": "Mac, Windows, Linux, Web",
             "السعر / الترخيص": "مجاني / MIT",
             "الفرق الأساسي": "محادثة المستندات مع تطبيق مكتبي"
           },
           {
-            "التطبيق": "[Onyx](/power-local-llm/onyx-review)",
+            "التطبيق": "[Onyx](/ar/power-local-llm/onyx-review)",
             "المنصات": "Web, Linux",
             "السعر / الترخيص": "فريميوم / النواة MIT",
             "الفرق الأساسي": "بحث مؤسسي مع موصلات ونسخة للمؤسسات"
@@ -3173,19 +3173,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "rows": [
           {
-            "앱": "[Open WebUI](/local-llms/open-webui-review)",
+            "앱": "[Open WebUI](/ko/local-llms/open-webui-review)",
             "플랫폼": "Mac, Windows, Linux, Web",
             "가격 / 라이선스": "무료 / 소스 공개",
             "핵심 차이": "범용 채팅 화면, 라이선스에 브랜드 조항"
           },
           {
-            "앱": "[AnythingLLM](/power-local-llm/anythingllm-review)",
+            "앱": "[AnythingLLM](/ko/power-local-llm/anythingllm-review)",
             "플랫폼": "Mac, Windows, Linux, Web",
             "가격 / 라이선스": "무료 / MIT",
             "핵심 차이": "문서 채팅과 데스크톱 앱"
           },
           {
-            "앱": "[Onyx](/power-local-llm/onyx-review)",
+            "앱": "[Onyx](/ko/power-local-llm/onyx-review)",
             "플랫폼": "Web, Linux",
             "가격 / 라이선스": "부분 유료 / 핵심 MIT",
             "핵심 차이": "커넥터가 있는 사내 검색, 기업용 버전"
