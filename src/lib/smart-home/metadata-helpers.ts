@@ -1,3 +1,4 @@
+import { pilotHreflang } from '@/lib/pilot/config'
 /**
  * Path-based hreflang/canonical builder for the Smart Home cluster.
  *
@@ -30,6 +31,7 @@ export function smartHomeAlternates(selectedLang: Lang, slug?: string) {
         // hreflang VALUE is the outward-facing locale (pt → pt-BR); the /pt path is unchanged.
         langs.map((l) => [toOutputLocale(l), `${BASE}${pathFor(l, slug)}`])
       ),
+      ...pilotHreflang(pathFor('en', slug)), // 10-language pilot: non-empty only for its source articles
       'x-default': `${BASE}${pathFor('en', slug)}`,
     },
   }

@@ -22,8 +22,11 @@ const localHref = (url: string, lang: PilotLang) => {
 
 const linkClass = 'text-primary font-medium hover:underline'
 
-function inline(text: string, lang: PilotLang): React.ReactNode {
-  return String(text).split(/(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\)|https?:\/\/[^\s,;)\]"]+)/g).map((part, i) => {
+function inline(input: string, lang: PilotLang): React.ReactNode {
+  // A source sentence may carry one unpaired ** (seen in a lead answer); drop it instead of printing it.
+  let text = String(input)
+  if (text.split('**').length % 2 === 0) { const i = text.lastIndexOf('**'); text = text.slice(0, i) + text.slice(i + 2) }
+  return text.split(/(\*\*[\s\S]+?\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\)|https?:\/\/[^\s,;)\]"]+)/g).map((part, i) => {
     if (!part) return null
     if (part.startsWith('**') && part.endsWith('**')) return <strong key={i}>{inline(part.slice(2, -2), lang)}</strong>
     if (part.startsWith('`') && part.endsWith('`')) return <code key={i} className="font-mono text-[0.9em] bg-gray-100 rounded px-1">{part.slice(1, -1)}</code>
@@ -84,10 +87,11 @@ function Bullets({ items, r }: { items: string[]; r: Render }) {
   return <ul className="list-disc ps-5 space-y-2 text-text-secondary text-sm">{items.map((x, i) => <li key={i}>{r(x)}</li>)}</ul>
 }
 
-function Affiliates({ links, lang }: { links: NonNullable<PilotSection['affiliateLinks']>; lang: PilotLang }) {
+// Same fallbacks as the core templates: some ranked-item links carry only a URL and a label.
+function Affiliates({ links, lang, heading }: { links: NonNullable<PilotSection['affiliateLinks']>; lang: PilotLang; heading?: string }) {
   return (
     <div className="flex flex-wrap gap-2.5 my-4">
-      {links.map((l, i) => <AffiliateLink key={i} url={l.url} productName={l.productName} productCategory={l.productCategory} lang={lang} label={l.label} variant="button" />)}
+      {links.map((l, i) => <AffiliateLink key={i} url={l.url} productName={l.productName ?? (heading || l.label || 'Product')} productCategory={l.productCategory ?? 'product'} lang={lang} label={l.label} variant="button" />)}
     </div>
   )
 }
@@ -173,7 +177,7 @@ function Section({ s, t, lang, r, tables }: { s: PilotSection; t: PilotLabels; l
               {item.pros?.length ? <div><p className="text-xs font-bold uppercase text-green-600 mb-1.5">{t.pros}</p><Bullets items={item.pros} r={r} /></div> : null}
               {item.cons?.length ? <div><p className="text-xs font-bold uppercase text-orange-600 mb-1.5">{t.cons}</p><Bullets items={item.cons} r={r} /></div> : null}
             </div>
-            {item.affiliateLinks && <Affiliates links={item.affiliateLinks} lang={lang} />}
+            {item.affiliateLinks && <Affiliates links={item.affiliateLinks} lang={lang} heading={heading} />}
           </div>
         )
       })}
