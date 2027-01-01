@@ -41,8 +41,8 @@ export const app: ToolRecord = {
   reviewSlug: 'hollama-review',
   pqReview: { date: '2026-12-25', version: '0.39.0', versionSourceUrl: 'https://github.com/fmaclen/hollama/releases' },
   compare: { ollama: true, customEndpoint: true, dockerDeploy: true },
-  verdict: 'Best for people who already run Ollama or an OpenAI-compatible server and want a light chat window; limited by the OLLAMA_ORIGINS setup for the hosted web version, no built-in model execution and no document retrieval.',
+  verdict: 'Best for people who already run Ollama or an OpenAI-compatible server and want a light chat window; the hosted web version needs OLLAMA_ORIGINS, models run on your server and document retrieval is an open request.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-11-20',
-  lastUpstreamUpdateSource: 'https://github.com/fmaclen/hollama/releases',
+  lastUpstreamUpdate: '2026-12-07', // GitHub API read 2027-01-01: last push 2026-12-07, latest release 0.39.0 on 2026-11-20; stale warning off
+  lastUpstreamUpdateSource: 'https://github.com/fmaclen/hollama',
 }

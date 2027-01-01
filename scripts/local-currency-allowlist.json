@@ -1,12 +1,16 @@
 {
   "_comment": "Articles exempt from scripts/validate-local-currency.mjs. Key = article file path, value = { reason, date }. Allowed ONLY when every US-dollar price in the EN block is billed by the vendor in USD only (SaaS plans, API prices) so R1 keeps it in USD. The reason (25+ characters) names the prices and who bills them. Never use it for hardware, shop or retail prices, and never for pages where a local price exists. Each entry is reported as 'currency: n/a (allowlisted)' in the run report.",
   "entries": {
-    "src/lib/power-local-llm/articles/appflowy-review.ts": {
-      "reason": "All dollar amounts are vendor-billed USD prices of AppFlowy's own cloud plans and add-ons from its pricing page; no hardware, shop or retail prices.",
+    "src/lib/power-local-llm/articles/docsgpt-review.ts": {
+      "reason": "The only dollar amounts are DocsGPT's own per-seat cloud plan prices, billed by Arc53 in US dollars; no hardware, shop or retail prices.",
       "date": "2027-01-01"
     },
     "src/lib/power-local-llm/articles/atlarix-review.ts": {
       "reason": "All dollar amounts are Atlarix plan and credit prices (Pro $20, credit from $10, former Pro $19), billed by Norah Labs in US dollars only",
+      "date": "2027-01-01"
+    },
+    "src/lib/power-local-llm/articles/appflowy-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices of AppFlowy's own cloud plans and add-ons from its pricing page; no hardware, shop or retail prices.",
       "date": "2027-01-01"
     },
     "src/lib/power-local-llm/articles/backyard-ai-review-local-roleplay-2026.ts": {
@@ -353,8 +357,8 @@
     },
     "src/lib/power-local-llm/articles/transcribeit-review.ts": {
       "reason": "All dollar amounts are TranscribeIt licence prices set and billed by SoftOrbits in US dollars (from 6.99 a month on the product page, 49.99 on the order page); no hardware or shop prices.",
-        "date": "2027-01-01"
-      },
+      "date": "2027-01-01"
+    },
     "src/lib/power-local-llm/articles/voik-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices of Voik ($9, $29, $49, $99 a month, stated in US dollars on voik.app); no hardware or retail prices.",
       "date": "2027-01-01"

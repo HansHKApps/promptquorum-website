@@ -40,9 +40,9 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'GitHub release v2.2.0 (2026-10-21) ships macOS .dmg for Apple silicon and Intel, a Windows x64 setup.exe and .msi, and Linux AppImage and .deb packages (amd64, arm64); the website has per-OS download buttons and the README lists an AUR package. README: the Windows and macOS builds are not signed, macOS needs a one-time Terminal command. Checked 2026-12-24.',
   compare: { languages: 99, realtime: true, speakerLabels: true, cpuUsable: true }, // README/website 2026-12-24: Whisper models for "99" languages, live text in the recording pill and live meeting transcript, meeting transcript labels "Speaker 1, Speaker 2" and separates your voice from the other side, runs "on your graphics card or processor"; local API server not shipped (listed as roadmap idea) -> apiServer unset
-  lastUpstreamUpdate: '2026-10-31',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/AbhishekBarali/SpeakoFlow/commits/main',
-  pqReview: { date: '2026-12-24', version: '2.2.0', versionSourceUrl: 'https://github.com/AbhishekBarali/SpeakoFlow/releases' },
+  pqReview: { date: '2027-01-01', version: '2.2.0', versionSourceUrl: 'https://github.com/AbhishekBarali/SpeakoFlow/releases' },
   tagline: {
     en: 'MIT-licensed desktop app for Windows, macOS and Linux that types your speech into any app, with a voice assistant and meeting notes; free and local by default, with optional cloud providers on your own key, according to the maker',
     de: 'Desktop-App unter MIT-Lizenz für Windows, macOS und Linux, die Ihre Sprache in jede App tippt, mit Sprachassistent und Meeting-Notizen; laut Hersteller kostenlos und standardmäßig lokal, mit optionalen Cloud-Anbietern über Ihren eigenen Schlüssel',

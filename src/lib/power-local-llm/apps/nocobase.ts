@@ -1,15 +1,15 @@
 // Local AI App Directory — NocoBase (layer: no-code / AI business-app platform; self-hosted, Community Edition free, paid editions).
 // Added 2026-12-23 from the owner's request (not hands-on tested). Review: nocobase-review. No maker outreach; no founder-review badge.
 // Sources read 2026-12-23: nocobase.com (redirects to nocode.nocobase.com for the 2.x pages), nocode.docs.nocobase.com (LLM service, AI employees quick start, installation/docker, ai/install-nocobase-app),
-// nocode.nocobase.com/en/pricing, github.com/nocobase/nocobase (README on the default branch "v3" and at tag v2.2.64, LICENSE.txt, GitHub API, Releases).
+// nocode.nocobase.com/en/pricing, github.com/nocobase/nocobase (README on the default branch "v3" and at tag v2.2.68, LICENSE.txt, GitHub API, Releases).
 // Notes:
-// - Two lines exist: the repository's default branch carries NocoBase 3 (beta releases "nocobase-v3-beta/..."); the latest stable release is v2.2.64 (2026-12-23). This tile and the review describe the 2.x stable line.
+// - Two lines exist: the repository's default branch carries NocoBase 3 (beta releases "nocobase-v3-beta/..."); the latest stable release is v2.2.68 (2027-01-01). This tile and the review describe the 2.x stable line.
 // - Locality 'hybrid': the platform is self-hosted (Docker Compose or the `nb` CLI). The docs list Ollama local models next to OpenAI, Gemini, Claude, DeepSeek, Qwen and Kimi as LLM services; nothing is bundled as a model.
 // - License: NocoBase License Agreement = Apache-2.0 plus supplementary terms (LICENSE.txt 4.2; 2.x: brand/version info on the interface must stay, 5.2). GitHub API shows NOASSERTION.
 // - Edition: pricing page says Community is free with "Most AI employee capabilities included"; the docs badge reads "Community Edition+" (not defined on the page). Paid editions are one-time licences.
 // - Install: docs Docker Compose = create compose file, replace APP_KEY, docker compose pull + up -d -> 'terminal-setup'. The `nb init` CLI path is also several steps.
 // - HQ: SG, from the NocoBase License Agreement (LICENSE.txt: NOCOBASE PTE. LTD., principal place of business in Singapore; section 8.1 Singapore law).
-// Last upstream update: 2026-12-23 (newest commit on the default branch and release v2.2.64) -> NOT stale.
+// Last upstream update: 2027-01-01 (release v2.2.68) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -37,9 +37,9 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://github.com/nocobase/nocobase/blob/main/LICENSE.txt',
   mcpSupport: true,
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true },
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/nocobase/nocobase/releases/tag/v2.2.64',
-  pqReview: { date: '2026-12-23', version: '2.2.64', versionSourceUrl: 'https://github.com/nocobase/nocobase/releases/tag/v2.2.64' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/nocobase/nocobase/releases/tag/v2.2.68',
+  pqReview: { date: '2027-01-01', version: '2.2.68', versionSourceUrl: 'https://github.com/nocobase/nocobase/releases/tag/v2.2.68' },
   tagline: {
     en: 'Open-source no-code platform for business apps with AI employees; self-hosted, can use cloud LLMs or local Ollama models',
     de: 'Open-Source-No-Code-Plattform für Geschäftsanwendungen mit KI-Mitarbeitern; selbst gehostet, mit Cloud-LLMs oder lokalen Ollama-Modellen',

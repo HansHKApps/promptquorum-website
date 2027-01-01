@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'docs/Administration/Install.md and Desktop/Install.md (read 2026-12-22): Desktop installs as a disk image (macOS), installer (Windows), AppImage or Flatpak (Linux); Server runs from one Docker container or a single binary.',
   compare: { noteApp: 'SilverBullet (own app)', semanticSearch: true }, // semantic search is opt-in and local per docs/Features/Search.md; no built-in LLM chat
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2027-01-01', // last push, GitHub API 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/silverbulletmd/silverbullet/commits/main',
   pqReview: { date: '2026-12-22', version: '3.0.1', versionSourceUrl: 'https://github.com/silverbulletmd/silverbullet/releases/tag/3.0.1' },
   tagline: {

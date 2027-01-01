@@ -10,7 +10,7 @@
 // - README has an optional ChatGPT account pool under "Advanced usage" with a provider-policy note; secondary feature, not the headline. Mentioned neutrally in the review.
 // - HQ country: NOT set. opencodex.me has no privacy policy, imprint, terms or about page (/privacy, /privacy-policy, /terms, /imprint return 404); the site calls itself an independent community project.
 // - Stars: GitHub API 19214 on 2026-12-25.
-// - Version 2.100.35: latest GitHub release (published 2026-12-23, not a prerelease). Last upstream update 2026-12-23 → NOT stale (3-month rule).
+// - Version 2.100.40: latest GitHub release (published 2026-12-30, not a prerelease). Last upstream update 2026-12-30 → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -37,7 +37,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/lidge-jun/opencodex',
   },
   installEffort: 'one-command',
-  installEvidence: 'Checked 2026-12-25: the installation guide gives one npm command (npm install -g --allow-scripts=bun @bitkyc08/opencodex, then ocx start) and needs Node 18 or newer; GitHub release v2.100.35 also lists OpenCodex-2.100.35-macos.dmg, -windows-x64.msi, -linux-x86_64.AppImage and -linux-amd64.deb, labelled beta in the README. A provider account, API key or local model server is needed. Installers not run.',
+  installEvidence: 'Checked 2026-12-25: the installation guide gives one npm command (npm install -g --allow-scripts=bun @bitkyc08/opencodex, then ocx start) and needs Node 18 or newer; GitHub release v2.100.40 also lists OpenCodex-2.100.40-macos.dmg, -windows-x64.msi, -linux-x86_64.AppImage and -linux-amd64.deb, labelled beta in the README. A provider account, API key or local model server is needed. Installers not run.',
   tagline: {
     en: 'Free, open-source local gateway that lets Codex, Claude Code and other AI coding tools use models from 40+ providers or a local server such as Ollama, with a web dashboard; it runs no model itself.',
     de: 'Kostenloses, quelloffenes lokales Gateway, über das Codex, Claude Code und andere KI-Coding-Tools Modelle von über 40 Anbietern oder einem lokalen Server wie Ollama nutzen, mit Web-Dashboard; es führt selbst kein Modell aus.',
@@ -52,12 +52,12 @@ export const app: ToolRecord = {
   compare: { openaiApi: true, localModels: true, fallback: true, },
   reviewSlug: 'opencodex-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '2.100.35',
-    versionSourceUrl: 'https://github.com/lidge-jun/opencodex/releases/tag/v2.100.35',
+    date: '2027-01-01',
+    version: '2.100.40',
+    versionSourceUrl: 'https://github.com/lidge-jun/opencodex/releases/tag/v2.100.40',
   },
   verdict: 'Best for developers who already use Codex or Claude Code and want one local gateway to reach several providers or a local server; it runs no model itself, reports anonymous usage after a notice unless you opt out, the Windows installer is unsigned, no HQ country or privacy policy was found, and PromptQuorum has not tested it.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API 2026-12-25: latest release v2.100.35 published 2026-12-23T12:09Z
-  lastUpstreamUpdateSource: 'https://github.com/lidge-jun/opencodex (latest release v2.100.35, 2026-12-23)',
+  lastUpstreamUpdate: '2026-12-30', // GitHub API 2027-01-01: latest release v2.100.40 published 2026-12-30T06:23Z
+  lastUpstreamUpdateSource: 'https://github.com/lidge-jun/opencodex (latest release v2.100.40, 2026-12-30)',
 }

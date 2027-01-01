@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   reviewSlug: 'openvino-review',
   pqReview: { date: '2026-12-25', version: '2026.5.1', versionSourceUrl: 'https://github.com/openvinotoolkit/openvino/releases/tag/2026.5.1' },
   compare: { cpuInference: true, appleSilicon: true }, // system requirements CPU list includes Apple silicon (GPU/NPU entries are Intel)
-  verdict: 'Best for developers deploying local AI on Intel CPUs, GPUs or NPUs; anonymous telemetry is on until you opt out, accelerators need separate drivers, and on Apple silicon only the CPU is listed.',
+  verdict: 'Best for developers deploying local AI on Intel CPUs, GPUs or NPUs; one toolkit for CPU, GPU and NPU; anonymous telemetry is on until you opt out, accelerators need separate drivers, and on Apple silicon only the CPU is listed.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/openvinotoolkit/openvino/commits/master',

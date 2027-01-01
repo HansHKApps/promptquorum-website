@@ -44,11 +44,11 @@ export const app: ToolRecord = {
     ko: '기기에서 자막과 음성을 처리하는 무료 오픈소스 영상 편집기. Windows·Mac 빌드는 서명이 없습니다',
   },
   reviewSlug: 'concat-review',
-  pqReview: { date: '2026-12-25', version: '0.2.14', versionSourceUrl: 'https://github.com/jub0t/Concat/releases/tag/v0.2.14' },
+  pqReview: { date: '2027-01-01', version: '0.2.15', versionSourceUrl: 'https://github.com/jub0t/Concat/releases/tag/v0.2.15' },
   // Topic comparison attributes from the README on 2026-12-25; a missing key = not stated, never false.
   compare: { timeline: true, captions: true, voiceover: true, mcp: true },
-  verdict: 'Best for creators who want a free timeline editor with captions and voice tools on their own device; the Windows and macOS builds are unsigned, the project calls itself beta and iPhone builds stopped after 0.2.12.',
+  verdict: 'Best for creators who want a free timeline editor with captions and voice tools on their own device; the Windows and macOS builds are unsigned and iPhone builds stopped after 0.2.12.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // commit on main; latest release v0.2.14 on 2026-12-09
+  lastUpstreamUpdate: '2026-12-31', // repository push; latest release v0.2.15 on 2026-12-27
   lastUpstreamUpdateSource: 'https://github.com/jub0t/Concat/commits/main',
 }

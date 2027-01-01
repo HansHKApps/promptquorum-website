@@ -25,7 +25,7 @@ export const app: ToolRecord = {
   url: 'hob.chat',
   storeLinks: {
     web: 'https://hob.chat',
-    github: 'https://github.com/FrigadeHQ/hob',
+    github: 'https://github.com/FrigadeHQ/wainscot',
   },
   installEffort: 'installer',
   installEvidence: 'Release v0.2.6 assets Hob-mac-arm64.dmg, Hob-windows-x64.exe, Hob-linux-x86_64.AppImage (GitHub releases, 2026-12-25)',
@@ -45,11 +45,11 @@ export const app: ToolRecord = {
     ko: '오픈 모델로 내 컴퓨터에서 파일 작업을 처리하는 무료 오픈소스 데스크톱 비서',
   },
   reviewSlug: 'hob-review',
-  pqReview: { version: '0.2.6', date: '2026-12-25', versionSourceUrl: 'https://github.com/FrigadeHQ/hob/releases' },
+  pqReview: { version: '0.2.6', date: '2027-01-01', versionSourceUrl: 'https://github.com/FrigadeHQ/wainscot/releases' },
   // desktop-chat keys stated by the project; a missing key = not stated, never false. voice = on-device dictation (input).
   compare: { builtInEngine: true, mcp: true, fileChat: true, voice: true },
-  verdict: 'Best for people who want a local assistant that works on their files without choosing models; added MCP servers are not sandboxed, and answer quality was not tested by PromptQuorum.',
+  verdict: 'Renamed Wainscot by its maker on 30 December 2026. Best for people who want a local assistant that works on their files without choosing models; added MCP servers are not sandboxed, and answer quality was not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-10-30',
-  lastUpstreamUpdateSource: 'https://github.com/FrigadeHQ/hob/releases',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/FrigadeHQ/wainscot/commits/main',
 }

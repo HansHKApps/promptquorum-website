@@ -24,9 +24,9 @@ export const app: ToolRecord = {
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['audio', 'chat', 'agent'],
-  url: 'barissencan.com/jarvis',
+  url: 'ilyssa-software.github.io/jarvis',
   storeLinks: {
-    web: 'https://barissencan.com/jarvis/',
+    web: 'https://ilyssa-software.github.io/jarvis/',
     github: 'https://github.com/isair/jarvis',
   },
   installEffort: 'installer',

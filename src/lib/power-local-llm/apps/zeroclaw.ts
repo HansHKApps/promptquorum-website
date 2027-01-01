@@ -56,6 +56,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people comfortable running a self-hosted agent who want one assistant across many chat apps with approvals before risky shell and file actions, on Ollama, LM Studio, llama.cpp, vLLM or cloud models; it is pre-1.0 and changes fast, PromptQuorum found no privacy policy or company details on the website, and it did not test it hands-on.',
   lastVerifiedDate: '2026-12-23',
-  lastUpstreamUpdate: '2026-12-23', // GitHub API: last push 2026-12-23; latest release v0.9.1 on 2026-12-13
+  lastUpstreamUpdate: '2027-01-01', // GitHub API: last commit on main 2027-01-01; latest release v0.9.1 on 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/zeroclaw-labs/zeroclaw',
 }

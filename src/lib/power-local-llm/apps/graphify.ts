@@ -1,7 +1,7 @@
 // Local AI App Directory — Graphify (code knowledge graph for coding assistants, Graphify Labs)
 // Added 2026-12-25 from the owner's list. No maker outreach; no founder badge.
 // Verified 2026-12-25: GitHub repo Graphify-Labs/graphify (homepage graphify.com; graphify.com links back), README, SECURITY.md, graphify.com pricing/privacy/terms, release v0.9.133 (2026-12-23). PyPI package is graphifyy.
-// HQ US: the terms are governed by Delaware law. Last upstream update 2026-12-23 -> NOT stale.
+// HQ US: the terms are governed by Delaware law. Last upstream update 2026-12-30 (release v0.9.139, checked 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { ollama: true, cliTool: true, mcpServer: true, agentPlugin: true, codeContext: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/Graphify-Labs/graphify/releases',
 }

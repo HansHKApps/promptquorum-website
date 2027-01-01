@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0',
   price: 'free',
   hardware: { ramGb: 16, vramGb: null, cpuOnly: false, variesByModel: true }, // README: 16 GB RAM minimum, 32 GB recommended; AMD GPU with Metal required
-  stars: 318, // GitHub API, 2026-12-25
+  stars: 328, // GitHub API, 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['chat', 'agent', 'image', 'audio', 'serve'],

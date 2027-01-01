@@ -46,13 +46,13 @@ export const app: ToolRecord = {
   reviewSlug: 'mortise-review',
   pqReview: {
     date: '2026-12-26',
-    version: '1.32.1',
+    version: '1.34.3',
     versionSourceUrl: 'https://apps.apple.com/us/app/mortise-private-on-device-ai/id6802067148',
   },
   // Comparison attributes from the store listing and website read 2026-12-26 (maker statements); a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true, visionInput: true, multiFormat: true, citations: true },
   verdict: 'Best for owners of recent iPhones, iPads and Macs who want a one-time-purchase local AI app for questions about their own documents; limited by the iOS 26 requirement on iPhone and iPad, compact models, model ratings from the maker’s own test, and privacy and offline claims PromptQuorum could not test.',
   lastVerifiedDate: '2026-12-26',
-  lastUpstreamUpdate: '2026-12-14', // Apple lookup API currentVersionReleaseDate (version 1.32.1), read 2026-12-26; 12 days old, stale warning off
+  lastUpstreamUpdate: '2026-12-28', // Apple lookup API currentVersionReleaseDate (version 1.34.3), read 2027-01-01; stale warning off
   lastUpstreamUpdateSource: 'https://itunes.apple.com/lookup?id=6802067148',
 }

@@ -62,6 +62,6 @@ export const app: ToolRecord = {
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { webPages: true, documents: true, subtitles: true },
   lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-22', // GitHub release v1.36.6, read 2026-12-24
-  lastUpstreamUpdateSource: 'https://github.com/immersive-translate/immersive-translate/releases/tag/v1.36.6',
+  lastUpstreamUpdate: '2026-12-31', // GitHub release v1.36.8, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/immersive-translate/immersive-translate/releases/tag/v1.36.8',
 }

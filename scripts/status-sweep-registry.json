@@ -119,6 +119,12 @@
   ],
   "allow": [
     {
+      "file": "hyperframes-review.ts",
+      "id": "cody-eol-and-price",
+      "re": "59",
+      "reason": "False positive: these are HeyGen plan prices (Max US$59) on the HyperFrames review, not a Sourcegraph Cody price."
+    },
+    {
       "file": "topaz-video-review.ts",
       "id": "cody-eol-and-price",
       "re": "US\\$ ?(59|39) por m",

@@ -1,7 +1,7 @@
 // Local AI App Directory — Mika (layer: Android phone agent)
 // Added 2026-12-25 (app intake batch 19). No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts read 2026-12-25: github.com/wangzan101/Mika (README, releases), mikaphone.com/en/. Not installed or tested.
-// Latest release v0.1.73 (2026-12-24) with APK assets -> NOT stale (3-month rule).
+// Latest release v0.1.74 (2026-12-29, re-checked 2027-01-01) with APK assets -> NOT stale (3-month rule).
 // HQ: no privacy or imprint page on the website names a country -> no flag.
 
 import type { ToolRecord } from './types'
@@ -41,10 +41,10 @@ export const app: ToolRecord = {
     ko: '휴대폰 앱을 직접 조작하는 무료 오픈소스 Android 에이전트. 같은 네트워크의 로컬 모델이나 원하는 제공업체를 사용',
   },
   reviewSlug: 'mika-review',
-  pqReview: { date: '2026-12-25', version: '0.1.73', versionSourceUrl: 'https://github.com/wangzan101/Mika/releases' },
+  pqReview: { date: '2027-01-01', version: '0.1.74', versionSourceUrl: 'https://github.com/wangzan101/Mika/releases' },
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true, sandbox: true },
   verdict: 'Best for Android owners on a spare or well-backed-up phone who want to try an open-source agent with their own local or provider model; limited by an Autonomous mode that is on by default and by behaviour PromptQuorum has not tested.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/wangzan101/Mika/releases',
 }
